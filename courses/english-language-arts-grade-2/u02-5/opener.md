@@ -13,7 +13,14 @@ Four days work on words and then on an article without a model. On day 50 childr
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a repair, the day's work and a five-minute exit. The foundations block continues cycle 9 with the reader *Rob Is Skipping*, a transfer passage on day 51, a 15-minute written check on day 52, and the three sounds of -ed on day 53 (/t/, /d/ and /id/). Every exit is one card you read aloud twice and one ask; you hear the day's rotating six.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 50.** Flip the prefix. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 51.** Parts and senses. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 52.** A blank chart. Collect one named ticket per child and mark each answer separately. Keep the four spellings separate from practice. Check each final letter build.
+- **Day 53.** Choose a route first. Collect one named ticket per child and mark each answer separately. Check each final letter build.
 
 ## The ideas, at an adult's level
 

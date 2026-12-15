@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fossil sentence cards (day 56)
 
-Eight cards, each with a sentence that has a blank and two printed words. Pairs pick the word that fits and point to the thing card or the action card.
+Eight cards, each with a sentence that has a blank and two printed words. Children independently pick the word that fits and point to the thing card or the action card.
 
 1. The ____ rock sat by the path. (quiet, quietly)
 2. The cat crept ____ to the door. (soft, softly)
@@ -17,3 +17,5 @@ Eight cards, each with a sentence that has a blank and two printed words. Pairs 
 6. He wrote his name ____. (neat, neatly)
 7. The ____ dog sat by the door. (sad, sadly)
 8. The girls waited ____. (patient, patiently)
+
+Compare choices only after both partners have marked their own.

@@ -31,4 +31,4 @@ Only the pigs in P26-1 are named as one family.
 
 ## The sitting
 
-Two minutes to launch; twelve to lay and tape the blades and mark the oak card and the pig sheet, one spoken ask at a time; then six groups of five take three minutes each, 30 seconds a child and 30 seconds to change groups. At the turn each child answers the two "exact copies" asks, pointing to their marks; the teacher writes the spoken reason on the child's record. Waiting children draw one thing they saw on the back of their record, then sort the day 23 and 24 packets onto the class chart from picture directions. Nobody is helped with the answer.
+Allow two minutes to launch, three for taping and nine for the remaining nine marks. Then take six groups of five in 18 minutes. One teacher has 30 seconds per child for both claims and a brief note, plus 30 seconds to change each group. Children point through their own evidence. Waiting children draw and sort earlier packets. Use the last three minutes to put supplies away and file blades still taped to each child's record. Give no hints or scores. Keep each record for a feedback cue and revision.
