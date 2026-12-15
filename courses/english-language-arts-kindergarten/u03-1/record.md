@@ -12,8 +12,16 @@ rows: 32
 ---
 # Unit 3 record sheet: trees are alive
 
-Write each child's name down the left. The rotating six for each day are the children you hear for that day's spoken exit; a child outside the six is "not yet heard", never "missed". Each exit column is one look-for in the exit: write 2 when the child does it alone, 1 when it was shown with help, and 0 when it is not yet seen. Leave a cell blank if you did not observe it. A child may pass; leave the cell blank and try another day.
+Make a private roster of 30 names. Rule these columns on a daily sheet. Date every observation. Use 2 for shown, 1 for shown with help and 0 for not yet seen. Keep an unheard turn blank and offer it privately. Do not score practice.
 
-The check days (86, 87, 97, 98 and 99) and the end columns use the same marks. Write the date in the cell for any later attempt. Keep a heard column beside each card so every child has a turn. Turn-taking (G), a second turn (H) and a missing contribution (F) go in separate cells.
+| Name | Topic recall | Signal and retry | E choice a | E response b | Sound recall | Signal and retry | F response | Next group |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
 
-Marks never name a child as an example of a mistake, and the sheet stays in your folder.
+Every child responds to a, b and F on exit days. On 86, 87, 97, 98, 99, 107, 109 and 110 use the assessment columns instead. Keep dated marks for each separate prompt, with the name of the speaker. File original choices before discussion. Keep turn-taking, continuation and contribution separate.
+
+| Name | Item and part | Date heard | Evidence or pointer | Support | Error | Return date | Fresh try |
+|---|---|---|---|---|---|---|---|
+| | | | | | | | |
+
+Use the second grid for T1 to T3, P1 to P5, cycle checks, C1, discussion, research, F1, writing and speaking. Carry an observed part forward without retesting it. Keep the folder private.

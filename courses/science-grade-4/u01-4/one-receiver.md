@@ -15,6 +15,6 @@ The ball might reach the tube, or stop before contact.
 
 Invented for practice. A paper ball rolls toward a still paper tube. Give a conditional motion prediction for their single contact.
 
-If contact occurs: ___________________________________________
+On your own, write one prediction. Then compare ideas.
 
-If contact does not occur: ____________________________________
+If ______________________, then ___________________________________.

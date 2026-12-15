@@ -8,7 +8,7 @@ credit: ours
 
 # Day 1 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. The same train hits the same tower pieces on the same surface. Faster contact scatters more pieces. The pictures show two train speeds. Draw a possible explanation for the tower's different changes.
 

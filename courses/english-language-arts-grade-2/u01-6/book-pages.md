@@ -7,7 +7,7 @@ credit: ours
 ---
 # Book pages (days 27 to 31)
 
-One sheet folded in half and again, so that it makes a cover and four pages. Each child makes one.
+One sheet folded in half and again, so that it makes a cover and four pages. Use the student pages for drafts. Make the final copy after revising the conclusion.
 
 **Cover.** Title: ______________________  By: ______________________
 
