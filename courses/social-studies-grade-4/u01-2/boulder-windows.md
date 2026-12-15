@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.2
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Give every child the maps; pairs cut blank paper windows to match the town/state boxes. These modern invented-pin views differ from earlier historical Boulder cases.
+teacher_note: Cut two frames per child. Scan one underline per view in Together. Each child aligns both frames alone before comparing omissions.
 ---
 # Boulder map windows
 

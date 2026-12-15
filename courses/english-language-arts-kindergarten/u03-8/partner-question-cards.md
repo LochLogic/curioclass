@@ -7,7 +7,7 @@ credit: ours
 ---
 # Partner question cards
 
-Used on day 113. Each card holds one question the partner may ask, with a small picture, read aloud by the teacher and then by the child asking:
+Use after each child has drawn the second detail independently on day 113. Each card holds one question the partner may ask, with a small picture, read aloud by the teacher and then by the child asking:
 
 - Where does it get its food?
 - Where does it live?

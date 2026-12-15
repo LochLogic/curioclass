@@ -7,7 +7,7 @@ credit: ours
 ---
 # Extension card
 
-For a child who showed everything. Print "invented for practice" in small letters at the bottom of each page.
+For a child who showed everything. Work alone during the group visits. Join the schoolyard explanation and complete the same fresh retry. Print "invented for practice" in small letters at the bottom of each page.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 

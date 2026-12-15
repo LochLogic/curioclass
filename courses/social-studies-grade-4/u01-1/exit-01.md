@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Keep hidden until day 1 Exit ticket. Print both exit questions on one half slip. Every stem exactly matches items.csv; teacher-only answers in key-01.md.
+teacher_note: Hold until day 1 Exit ticket. Give each child one half slip for both parts. Save both responses for day 14 after day 2 feedback. Keep key-01.md private.
 ---
 # Held day 1 evidence
 

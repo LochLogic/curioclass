@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan both underlines and the first arrow in turn. Reread the arrow against the outer box and recheck.
+
+**Exit ticket.** Use the Tucson inset with the half slip first. Then uncover Card N and the separate Exit box on Side 2. Collect both responses from everyone.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 11

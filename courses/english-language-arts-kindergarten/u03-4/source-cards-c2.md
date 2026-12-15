@@ -7,22 +7,28 @@ credit: ours
 ---
 # Source cards C2a, C2b and C2c
 
-Three unused cards offered on day 96 for the first animal piece. They are not modeled and their answers are not shown. Say aloud each time: "This card is made up for practice." Read each card twice with its picture. Print "invented for practice" in small letters at the foot of each card.
+Keep the three cards covered until day 96. Say “This card is invented for practice.” Read each twice. Leave the tabs on for revision, source checks and comparison through day 101. Give each child a private choice. Keep all three out of examples.
 
-## Card C2a
+## C2a, circle
 
-**Read:** "A pear tree grows fruit. A deer eats fruit that falls. The deer gets food from the pear tree."
+“An apple tree makes fruit. A deer eats an apple that fell. The deer gets food from the tree.”
 
-**Picture:** a pear tree with fruit on the ground and a deer eating one.
+Draw one deer beside an apple under the tree.
 
-## Card C2b
+Invented for practice.
 
-**Read:** "A woodpecker digs a hole in a tree trunk. The hole is the woodpecker's nest. The woodpecker has a home in the tree."
+## C2b, square
 
-**Picture:** a woodpecker at a hole in a tree trunk.
+“A bird builds its nest in a fork of a tree. The fork holds the nest. The nest shelters the bird's young.”
 
-## Card C2c
+Draw one bird at a nest in a branch fork.
 
-**Read:** "A hazel tree grows nuts. A chipmunk climbs it for nuts. The chipmunk saves the nuts for winter."
+Invented for practice.
 
-**Picture:** a hazel tree with nuts and a chipmunk carrying one.
+## C2c, triangle
+
+“A hickory tree grows nuts. A chipmunk buries nuts. The chipmunk gets food from the hickory.”
+
+Draw one chipmunk burying a hickory nut.
+
+Invented for practice.

@@ -7,27 +7,42 @@ credit: ours
 ---
 # Exit cards, days 95 and 96
 
-Sheet E95 goes with a page of the unit's own texts, read aloud again with its picture covered; it is not made up, so say nothing about practice for it. The sheet is a strip of three pictures. Card E96 is made up: say aloud "This card is made up for practice", read it twice with its picture, and print "invented for practice" in small letters at its foot only.
+Teacher copy. Keep the key and all prompts hidden during teaching. Draw equal choices in the order given on a separate strip for each child. Use plain outlines and one actor per panel. Read labels aloud without emphasis. For invented cases say “This card is invented for practice” and put that notice at the foot. Read the source twice in total.
 
-The sheet and the card use plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. Children do not read the cards; you read the lines aloud. None of these cards is shown in teaching.
+In three minutes read and collect private choices for a. Every child points or shows a position with fingers against the chest. Scan each row before asking b. Take one private phrase, question or point per child, 30 at 15 seconds plus 30 seconds for filing. 
 
-## Day 95 sheet E95: page 6 of The Oak
+## Day 95 card E95
 
-**Read again:** page 6 of The Oak (texts/gk-u3-05-a.md), oak wood for chairs and tables.
+**Topic a.** Read page 6 of The Oak aloud again with its picture covered; today the lesson works We Depend on Trees. Ask: Which person-and-resource drawing fits? Children point to strip E95: oak planks with an arrow to a chair and a table where a girl and her grandfather sit; a table alone; an oak tree alone.
 
-**Mark (item a):** Which person-and-resource drawing fits? Three pictures in a row, each in a ring: oak planks with an arrow to a chair and a table where a girl and her grandfather sit; a table alone; an oak tree alone.
+**Topic b.** On the same reading, ask every child, How do the words connect the people to the oak?
 
-**Spoken, to the day's six (item b):** "How do the words connect the people to the oak?"
+**Foundations F.** Show these words on separate cards in mixed order without pictures. is, it. Read the words. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 96 card E96
 
-**Read:** "Source A: A sloth hangs from a branch of a tree. Source B: A sloth eats leaves from the tree."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E96: "Source A: A sloth hangs from a branch of a tree. Source B: A sloth eats leaves from the tree." Three pictures: a sloth on a branch with a leaf, labeled A and B; a sloth asleep on the ground, labeled A; a branch of leaves with no sloth, labeled B. Ask: "Which two-source picture plan explains how the sloth depends on the tree?"
 
-**Mark (item a):** Which two-source picture plan explains how the sloth depends on the tree? Three pictures in a row, each in a ring: a sloth on a branch with a leaf, labeled A and B; a sloth asleep on the ground, labeled A; a branch of leaves with no sloth, labeled B.
+**Topic b.** On the same reading, ask every child, "What will you take from each source?"
 
-**Spoken, to the day's six (item b):** "What will you take from each source?"
+**Foundations F.** Show only the printed word gum. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Key (teacher)
 
-- Day 95: item a, The oak planks with an arrow to the chair, the table and the people. Not yet: marks the table alone or the oak alone (B, a picture that leaves out the link). Item b, People make chairs and tables from the oak's hard, strong wood. Not yet: says People. Chairs. Oak. (A, three things named, none linked); says The people eat the acorns (D, not stated for people).
-- Day 96: item a, The sloth on a branch with a leaf, labeled A and B. Not yet: marks the sloth on the ground or the branch of leaves with no sloth (B, a plan that uses only one source). Item b, From A, it hangs from the branch; from B, it eats the tree's leaves. Not yet: says Sloths are slow (E, not about the question); swaps the two sources (AI, facts given the wrong source).
+Record a, b and F separately for all 30. Use shown, shown with help or not yet seen. Leave an unheard response open. Record unscored practice descriptively.
+
+### Day 95
+
+- **a.** The oak planks with an arrow to the chair, the table and the people. Watch for choosing the table alone or the oak alone (B).
+
+- **b.** People make chairs and tables from the oak's hard, strong wood. Watch for saying People. Chairs. Oak. (A). says The people eat the acorns (D).
+
+- **F.** Recognizes is, it as whole words in the order presented. Watch for Rebuilds it sound by sound. (S).
+
+### Day 96
+
+- **a.** The sloth on a branch with a leaf, labeled A and B. Watch for choosing the sloth on the ground or the branch of leaves with no sloth (B).
+
+- **b.** From A, it hangs from the branch; from B, it eats the tree's leaves. Watch for saying Sloths are slow (E). swaps the two sources (AI).
+
+- **F.** gum. Watch for gam (U).
