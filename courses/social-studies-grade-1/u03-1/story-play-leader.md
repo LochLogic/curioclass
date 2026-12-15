@@ -40,4 +40,4 @@ Record three marks apart on the record sheet: character judgment, question, reas
 
 ## For the teacher
 
-Kit notices, listens and includes. A miss is met in at most five minutes inside the hook and retrieval with a different made-up story from the repair cards: for more than a third of the class, as a whole class; otherwise a group at the board while the others explain the hook to each other. The kindergarten work behind this retrieval is the "who is in charge" and "I think ... because ..." routine; it is not a verified lesson, only a prior routine to recall.
+Kit notices, listens and includes. A miss is met in at most five minutes inside the hook and retrieval with a different made-up story from the repair cards: for more than a third of the class, as a whole class; otherwise a group at the board while the others point out details of the hook. The kindergarten work behind this retrieval is the "who is in charge" and "I think ... because ..." routine; it is not a verified lesson, only a prior routine to recall.

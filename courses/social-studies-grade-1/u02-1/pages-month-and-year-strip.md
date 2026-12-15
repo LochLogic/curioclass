@@ -9,7 +9,7 @@ credit: ours
 
 The tools of the class calendar. Print on plain paper, black line on white, thick lines, no shading. Say aloud that a calendar is something people made to keep track of days.
 
-## The month page (one for each pair, and a large one for the teacher)
+## The month page (one for each child, and a large one for the teacher)
 
 - **Top strip:** a box for the month name (written by the teacher, read aloud) and a box for the year.
 - **Squares:** seven columns, one for each day of the week, each headed by the weekday name in large print; five or six rows as the month needs, one for each week. Each square holds its number in the corner and an empty space to draw in. The first day of the month sits in its proper column; squares before it and after the last day stay shaded gray and empty.
@@ -18,7 +18,7 @@ The tools of the class calendar. Print on plain paper, black line on white, thic
 
 ## The year strip (day 13 on)
 
-Twelve month pages, small, laid in a row from January at the left to December at the right, each with its name in large print. Under the row: a today marker (a paper arrow the teacher moves) and two pens: a solid pen for records (what happened) and a dotted pen for plans (what will happen). Events go on the page of their month, and within a page on their day. A blank copy of the strip for each pair is kept in an envelope and a spare blank copy is held back for the assessment.
+Twelve month pages, small, laid in a row from January at the left to December at the right, each with its name in large print. Under the row: a today marker (a paper arrow the teacher moves) and two pens: a solid pen for records (what happened) and a dotted pen for plans (what will happen). Events go on the page of their month, and within a page on their day. A blank copy of the strip for each child stays in an envelope. Keep separate fresh strips for each exit and assessment. Add a second row for the assessment pair.
 
 ## For the teacher
 

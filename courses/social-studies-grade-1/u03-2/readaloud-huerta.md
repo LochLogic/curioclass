@@ -7,7 +7,7 @@ credit: our own read-aloud, from a National Park Service page and the Dolores Hu
 ---
 # Dolores Huerta read-aloud (day 24)
 
-Read aloud by the teacher twice, in the past tense, with the four drawings. Say first: "This is our own short telling of two pages: one from the National Park Service and one from the foundation that her community made in her memory. It is about a real person who has died." Print the credit once in large type: "Our telling of a National Park Service page and the Dolores Huerta Foundation's page."
+Read aloud by the teacher twice, in the past tense, with the four drawings. Say first: "This is our own short telling of two pages: one from the National Park Service and one from her community in her memory. It is about a real person who has died." Print the credit once in large type: "Our telling of a National Park Service page and the Dolores Huerta Foundation's page."
 
 ## The four sentences
 
@@ -38,3 +38,7 @@ What kind of source is this? (Our telling of two pages.) Who made it? (Us, from 
 ## For the teacher
 
 Past tense throughout: Dolores Huerta has died. If a child names Cesar Chavez, say one sentence: "Cesar Chavez started the farm workers' union with her; this class studies Huerta's work." The 2026 statements about him are not taught at this age. Tell the farm workers' story plainly, in a calm voice; no one acts out field work or hardship. Do not ask a child about money, a parent's work or home. The memorial's own numbers are not used. The 1962 card goes on the leader strip. The quality the class draws from the action is organizing.
+
+## Compare the accounts aloud
+
+Both sources describe the organizing that began in 1962 and the Filipino farm workers who went on strike in 1965. Use the community memorial for low pay, unsafe work and the changes in union agreements. Give each child the four pictures without the notes.

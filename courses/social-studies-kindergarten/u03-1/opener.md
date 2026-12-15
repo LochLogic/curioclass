@@ -15,7 +15,7 @@ Days 20 and 21 open the unit "Where things are", whose question is *How can we s
 
 Give each child a tray, sheet and position pictures. Day 20 starts with the claim and reason routine from day 19. Then use wonder cards 1 and 2, the puppet and three anonymous wonders. Model the viewpoint and add a second object for between. Together, mark both neighbors. Check every sheet and reverse the tray for a retry. Each child sets and sketches a new arrangement before partners check it.
 
-Day 21 starts with the slips and two neighbors. Compare the room photograph and picture map at the door and one nearby object. Keep the sun up. Check each child's mark for the left object before trying another pair. Children place a toy and draw a neighbor alone. Scribe a short position line on each page, 30 times ten seconds within the nine minutes. Partners check two positions. Each day hear six practice descriptions at 20 seconds apiece during Partners.
+Day 21 starts with the slips and two neighbors. Compare the room photograph and picture map at the door and one nearby object. Keep the sun up. Check each child's mark for the left object before trying another pair. Children place a toy and draw a neighbor alone. Each child lays a position picture under the drawing; scribe a short position line for the repair group and up to six more, about 12 times 25 seconds. Partners check two positions. Each day hear six practice descriptions at 20 seconds apiece during Partners.
 
 Give each child a source and response space. Use the last exit to choose a brief repair group during On your own. Read every label and prompt aloud. Give time for signs, tactile pictures and communication aids.
 
