@@ -27,3 +27,5 @@ For a room where the trays will not give clean numbers. Say aloud that every rec
 **Say (teacher):** "These records stand in for our trays. Read each bar with the ruler. Which design lost less? Which takes more of the path?"
 
 **Key (teacher):** The card wall lost less than the rock barrier, 4 against 6 in the second run, but takes more of the path, 8 against 3.
+
+Each child records both runs. Only wall and rock widths are given. Leave unknown widths blank. For day 19 use the second run for retreat and a separate scale for path width. Wall meets the retreat limit alone. Rocks meet both.

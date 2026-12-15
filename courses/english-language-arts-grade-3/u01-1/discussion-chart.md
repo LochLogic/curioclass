@@ -5,12 +5,12 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# Discussion chart (days 1 to 9, and 17)
+# Discussion chart (through day 39)
 
 Five moves, one line each, with a picture clue. Taught by the teacher on day 1, held by the teacher through day 4, then by partners.
 
 1. **Prepare.** Mark one detail in the text and be ready to say it.
-2. **Wait.** Listen until the speaker finishes. Use the agreed cue to take a turn.
+2. **Wait.** Listen until the speaker finishes. Wait for "Your turn."
 3. **Ask for detail.** "Which part do you mean?"
 4. **Link.** "You said ___; I would add ___."
 5. **Explain.** "Now I see ___ because ___."

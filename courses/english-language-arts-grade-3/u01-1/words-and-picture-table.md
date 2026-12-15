@@ -7,11 +7,11 @@ credit: ours
 ---
 # Words and picture table (days 1, 3 to 7)
 
-Two columns, two rows, drawn on a plain sheet. Children fill it from a marked page.
+Mark your own pages first. Fill both rows before you compare.
 
 | The words say | The picture shows |
 |---|---|
 | (a short quote from the page) | (what the picture adds that the words do not say) |
 | | |
 
-Say aloud: "The words say ___, and the picture shows ___."
+My sentence: "The words say ___, and the picture shows ___."

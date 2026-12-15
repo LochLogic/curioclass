@@ -14,7 +14,9 @@ Five days, 11 to 15. The class meets the question "How can land look the same ev
 
 ## How the days run
 
-Day 11 opens with a five minute hook. Days 12 to 15 open with five minutes of return and repair: hand back the last exit, show one letter most children made, and fix it once. Read each stem aloud, one ask at a time. Children point, draw or say a few words. Mark each exit with one scale: shown, shown with help, not yet seen.
+In the Warm-up, everyone retrieves runoff arrows on day 11 or evidence from the previous ticket on days 12 to 15. Check every prediction or response before releasing the class. Revisit missed details with the children who need them during On your own. On days 13 and 15 model from the chart, scan every answer in Together and leave partner talk until after individual work.
+
+Read each prompt aloud. For teaching exits give everyone their own unseen card. Children point with removable paper tabs, show a model or draw in the space provided. Collect all 30 at once and mark after class. Use shown, shown with help or not yet seen. A pass on public talk still allows a private response.
 
 ## The ideas, at an adult's level
 
