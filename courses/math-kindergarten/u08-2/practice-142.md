@@ -5,7 +5,7 @@ unit: 8.2
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read all practice prompts aloud; keep real solids beside their pictures. Last panel is a single supplied eighteen-square row with seventeen visit marks. Restore one link, not a choice between rows.
+teacher_note: Read all practice prompts aloud; keep real solids beside their pictures. Last panel is a single supplied eighteen-square row with seventeen visit marks. Restore one link, not a choice between rows. Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 142
 
