@@ -6,8 +6,15 @@ version: draft
 credit: All ours.
 stretch: 3
 endlooks: 012
-rows: 28
+exitlooks: 20;21;22;23;24;25;26;27;28;30
+rows: 30
 ---
 # Unit 3 record sheet: our class list
 
-Write each child's name down the left, and beside it the child's group day, 20 to 28: six children to each day, so "today's six" are that day's group, heard for the spoken part of the exit and for the explanations of items 2 and 3 on days 24 to 28. A child outside the day's group is recorded not yet heard for the spoken part. Each E column is one spoken exit: one tick when the child answers it, by pointing, saying or drawing, with a puppet or a partner if that helps. Day 29 has no exit ticket; its seven items below are the evidence. The End columns are the closing check on day 29, one cell for each look-for: 2 when the child does it independently, 1 when it needs a content prompt, 0 when the part was heard and not shown even with prompts, and blank when not yet observed. Never write 0 for a part that was not heard. Put the date in the cell for any attempt after day 29, since day 30 repeats a part. Items 3 and 4 (and the revised model, graph and redrawn map) are scored from the dated records of days 26 to 28, never from first products. A child may pass; leave the cell blank and try again another day.
+Use one row per child. Check all responses from the individual cards, drawings and symbol sentences. Tick each look-for shown, note help and record the error letter beside a miss. Leave an unseen part blank. Keep paper and movable answers separate until recorded. On day 30 use the targeted columns only for the part retried and the school and bridge column for everyone.
+
+Record the six practice conversations separately with date and position word. On days 21 to 26 use new arrangements of people, objects and places. Track near, far, left, right, behind, in front of, between and next to with the viewpoint. Keep day 20 as practice.
+
+For item 2 split the list into five groups of six. Hear rows 1 to 6 on day 24, 7 to 12 on day 25, 13 to 18 on day 26 (also the day 23 sample), 19 to 24 on day 27 and 25 to 30 on day 28. Record the revised comparison and helped centers separately. Add nearby relations and use on days 26 to 28. Collect every child's day 28 map and photo response. The small group for repair changes with the last exit.
+
+Day 29 has no exit. Use the dated revisions from days 26 and 28 for item 4. Keep day 28 location practice separate. Check every picture row, hear every path explanation and scribe each claim beside its source. For each End look-for use 2 for independent, 1 for content help, 0 for an observed miss and blank for unseen. A pass stays blank. Note access supports separately. Date fresh attempts on day 30 without erasing the first record.

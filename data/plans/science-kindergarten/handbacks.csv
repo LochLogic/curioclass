@@ -40,39 +40,39 @@ from_day,to_day,what,where,minutes,error,note
 26,28,s03-X26a,Return and revise,2,E,"match the result picture to the want picture, yes or no"
 27,28,s03-P1a,Read the captions,3,A,the day 27 caption strip for A is read once to the group that shares it and written on the mat
 27,28,s03-P2a,Read the captions,0,B,"the caption strip for B, inside the same three minutes"
-33,34,s04-X33a,Return and repair,3,A,"touch the pot that had water, drooping then watered; the larger group works with the teacher"
-33,34,s04-X33b,Return and repair,2,B,touch the greener plant and say what it had; shares the five minutes with A
-34,35,s04-X34a,Return and repair,3,C,"the two pictures side by side: animals eat, a plant is not fed a meal"
-34,35,s04-X34b,Return and repair,2,D,match each animal to its food card; shares the five minutes with C
-35,36,s04-X35b,Warm-up and repair,2,D,"match each animal to its food card, inside the four minutes with the pattern sheet touch"
-36,37,s04-X36a,Warm-up and repair,2,E,trace the missing line on the grass in the dark forest
-37,38,s04-X37a,Warm-up and repair,2,F,a finger follows the line from the source to a cup on the map
-37,38,s04-X37b,Warm-up and repair,0,F,"the same finger line, inside the same two minutes"
-38,39,s04-X38a,Return and repair,2,G,the slab pictures side by side; a finger on what changed
-38,39,s04-X38b,Return and repair,2,H,the squirrel and the goose side by side; who changed each?
-39,40,s04-X39b,Return and repair,3,I,a liking and a seeing; touch the one that is evidence
-40,41,s04-X40a,Return and repair,2,J,count the plants left on each plan by touching each once
-40,41,s04-X40b,Return and repair,2,I,a liking beside a seeing; touch the one that is evidence
+33,34,s04-X33a,Warm-up,3,A,show the watered pot beside the drooping pot
+33,34,s04-X33b,On your own,2,B,small group compares light in the two watered plant records
+34,35,s04-X34a,Warm-up,3,C,contrast the eating goat with the watered plant
+34,35,s04-X34b,On your own,2,D,match cow and cat to different foods
+35,36,s04-X35b,Warm-up,2,D,match cow and cat to different foods
+36,37,s04-X36a,Warm-up,2,E,trace the missing line on the grass in the dark forest
+37,38,s04-X37a,Warm-up,2,F,a finger follows the line from the source to a cup on the map
+37,38,s04-X37b,Warm-up,0,F,"the same finger line, inside the same two minutes"
+38,39,s04-X38a,Warm-up,2,G,compare the slab before and after root growth
+38,39,s04-X38b,On your own,2,H,small group compares a pictured squirrel digging and a goose grazing
+39,40,s04-X39b,Warm-up,3,I,show the observation rather than the liking
+40,41,s04-X40a,Warm-up,2,J,first two minutes of the same comparison: count trees remaining
+40,41,s04-X40b,Warm-up,1,I,last minute of the same comparison: distinguish observation from liking
 41,43,s04-N4b,Return and revise,2,D,day 41 caption D is read once and written on the mat; each child revises at most two captions
 42,43,s04-M1a,Return and revise,2,E,"day 42 caption E is read once and written on the mat, inside the same four minutes"
-43,44,s04-X43b,Return and repair,5,,"the unit 4 caption strips are read aloud once and each child revises their own argument mat from the caption that fits, at most two, alone"
-44,45,s05-X44a,Return and repair,2,A,"trace the sunlight to the warmer picture, in pairs"
-44,45,s05-X44b,Return and repair,1,H,"compare sun and shade at one look, in pairs"
-45,46,s05-X45a,Return and repair,2,C,swap one sample for the same material
-45,46,s05-X45b,Return and repair,2,G,match the time
-46,47,s05-X46a,Return and repair,2,B,put the two water records side by side
-46,47,s05-X46b,Return and repair,2,H,sun and shade at one look
-47,48,s05-X47a,Return and repair,2,D,trace the shadow edge onto the patch
-47,48,s05-X47b,Return and repair,2,E,choose the covered-and-open comparison over the decoration
-48,49,s05-X48c,Return and repair,2,A,trace the sunlight to the warmer picture
-48,49,s05-X48b,Return and repair,2,B,put the paired water records side by side
-49,50,s05-X49a,Return and repair,2,D,trace the shadow edge
-49,50,s05-X49b,Return and repair,2,F,compare after a shared time
-50,51,s05-X50a,Return and repair,2,D,trace the shadow edge onto the patch
-50,51,s05-X50b,Return and repair,2,E,pick the covered-and-open comparison
-51,52,s05-X51a,Return and repair,2,D,"trace the shadow edge onto the patch, one and a half minutes in the plan"
-51,52,s05-X51b,Return and repair,1,H,"same look, one and a half minutes in the plan"
-52,54,s05-W3c,Return and repair,5,A,"the record picks the two largest groups, two minutes each with the teacher (A with a sunny and shaded pair at one look); everyone else revises the day 54 mat from the sticker alone, inside the same five minutes"
+43,44,s04-X43b,warm-up,5,,"the unit 4 caption strips are read aloud once and each child revises their own argument mat from the caption that fits, at most two, alone"
+44,45,s05-X44a,warm-up,2,A,trace the sunlight to the warmer picture
+44,45,s05-X44b,own,1,H,compare sun and shade at one look
+45,46,s05-X45a,warm-up,2,C,swap one sample for the same material
+45,46,s05-X45b,own,2,G,match the time
+46,47,s05-X46a,warm-up,2,B,put the two water records side by side
+46,47,s05-X46b,own,2,H,sun and shade at one look
+47,48,s05-X47a,warm-up,2,D,trace the shadow edge onto the patch
+47,48,s05-X47b,own,2,E,choose the covered-and-open comparison over the decoration
+48,49,s05-X48c,warm-up,2,A,trace the sunlight to the warmer picture
+48,49,s05-X48b,own,2,B,put the paired water records side by side
+49,50,s05-X49a,warm-up,2,D,trace the shadow edge
+49,50,s05-X49b,own,2,F,compare after a shared time
+50,51,s05-X50a,warm-up,2,D,trace the shadow edge onto the patch
+50,51,s05-X50b,own,2,E,pick the covered-and-open comparison
+51,52,s05-X51a,warm-up,2,D,"trace the shadow edge onto the patch, one and a half minutes in the plan"
+51,52,s05-X51b,warm-up,1,H,"same look, one and a half minutes in the plan"
+52,54,s05-W3c,Return and repair,5,A,First minute for each child's independent D3 revision. Then two largest groups with the teacher for two minutes each. For A compare sun and shade at one look. Others use picture hints independently.
 52,54,s05-W2d,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the bench reason"
 52,54,s05-W2a,Return and repair,0,A,"with the W3c group for A, in the same five minutes; only the children whose rotation gave the concrete reason"
 52,54,s05-W2a,Return and repair,0,H,"with the W3c group for H, same look, in the same five minutes; only the children whose rotation gave the concrete reason"

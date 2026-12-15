@@ -7,21 +7,22 @@ credit: ours
 ---
 # Exit cards 34 to 36
 
-New picture cards for the exits of days 34, 35 and 36, printed "invented for practice" along the bottom edge. Plain line drawings, thick outlines, no writing except that line, no brands. The teacher says "this is a pretend class" and reads every label and prompt aloud. Never used in teaching (rule 4): the taught cases are the school day, seeds, coat, Room 9, Ria, the house and the dated log. The marking scale on the class sheet is one: shown, shown with help, not yet seen.
+Teacher preparation. Give out only the day's pictures and movable pieces, one private set per child. Print "invented for practice" on the edge. Keep the drawings large and plain. Read one direction at a time. All answer at once. Secure each placement with a paper tab or tape before the next prompt. Collect all sets and use key-exits-34-36.md separately.
 
 ## Day 34
 
-**Card set 1, three cards, same size, shuffled:** a caterpillar, a chrysalis and a butterfly. Each child puts one dot, two dots and three dots to show first, next and last. Spoken, rotating group: "Say the order as you point."
-**Card 2, a strip of three squares and one card:** yesterday, today (the marker on it) and tomorrow, and a card of a pretend class sing-along planned for tomorrow. "Where does the card go?"
+Shuffle three equal-sized pictures. Supply six loose dots, the three sequence labels, a sing-along picture and a calendar strip. Read each label as children place it.
+
+Invented for practice. On the shuffled caterpillar, chrysalis and butterfly cards, put one, two and three loose dots to show first, next and last. Invented for practice: a paper strip of three squares labeled yesterday, today and tomorrow, with today's square marked, and one card of a pretend class sing-along planned for tomorrow. Mark: put the card where tomorrow's sing-along goes. On the same pictures, show the order as you point. Place the first, next and last labels as I say them.
 
 ## Day 35
 
-**Record card:** a pretend dated record of a school gym, with a calendar strip and today's marker. Behind the marker, far back, is a card of a climbing rope hung long ago; just behind the marker is a card of a gym class last week; ahead is a card of a new floor mat coming next week. Read aloud only each card's name (a climbing rope, a gym class, a new floor mat), never its time. Each child circles what happened long ago and puts a token on what comes next week. Spoken, rotating group: "How do you know the mat is next week?"
+Prepare a dated strip with today's marker and week boundaries. Place the rope well before this year, the gym class one week behind the marker and the mat one week ahead. Name only rope, gym class and mat. Supply a ring, a token and a movable arrow. Secure the token before asking about the mat.
+
+Invented for practice. On the dated gym strip, put a ring around what happened long ago. Invented for practice: the same gym record of three cards. Mark: put a token on what comes next week. How do you know the mat is next week? Lay an arrow between the two places that tell you.
 
 ## Day 36
 
-**Text read aloud, then three cards shuffled:** "Cooks wash the beans. Cooks boil the beans. Cooks put the beans in a bowl." Cards: washing, boiling, the bowl. Each child puts the cards in order on the strip, left to right. Spoken, rotating group: "What happened first?" and "What happened last?"
+Keep the shuffled pictures out of sight until the text is read. Offer a strip and two label cards. Name the labels separately after securing the order.
 
-## Key (teacher)
-
-34: caterpillar one dot, chrysalis two, butterfly three; the card goes on the tomorrow square, after today. 35: circle the rope (far behind, not the gym class just behind the marker); token on the mat; because it is after today on the calendar. 36: washing, boiling, bowl, left to right; first is washing, last is the bowl.
+Invented for practice, a pretend text read aloud: Cooks wash the beans. Cooks boil the beans. Cooks put the beans in a bowl. Three picture cards of those events, shuffled. Mark: put the cards in order on the strip, left to right. On the bean strip, what happened first? Place the first label. On the bean strip, what happened last? Place the last label.

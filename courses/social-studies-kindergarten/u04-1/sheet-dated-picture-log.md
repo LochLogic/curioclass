@@ -17,6 +17,10 @@ A paper log for each child, with a calendar page showing today's date and a toda
 4. **A plant:** seeds planted a month earlier and a drawing of the plant planned a month later. Labels: last month, next month.
 5. **A tree:** a tree planted a year earlier and another tree planned a year later. Labels: last year, next year.
 
-## How it is used
+## Day 36, work alone
 
-Each child circles the label card for each event, 12 circles in all, and says or points to which one is happening now and which happened then. First read every label aloud once while children point (1 minute). Then the teacher hears the rotating six one at a time, about 50 seconds each (the day 36 exit's spoken parts, then "Which one is happening now?"), and notes their time words. After class the teacher writes feedback on each log: one relation to revisit, drawn as a small picture pair. It is read aloud to each child on day 38, and the child moves or re-circles that relation. Only the revised log is scored for item 2.
+Date each event relative to the actual day of practice. Keep the same anchor on day 38. Mix each set and read all label choices aloud in the first minute. Pair words with familiar symbols, such as a square beside a marked day for yesterday or tomorrow, and a whole outlined row for a week. Show both directions. Each child circles a label per event, twelve in all. Use two different counters to show now and then on the brush row. Keep partners away from the log. Write one private note with a pair of pictures per child afterward (30 x 30 seconds).
+
+## Day 38, return and revise
+
+Read each note privately during independent work (30 x 10 seconds, leaving one minute). Each child moves or re-circles one relation, checks now and then, then shows before and after relative to drying. Keep all marks. Read the revised version for item 2. Record help and leave unseen words open.

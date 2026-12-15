@@ -5,9 +5,9 @@ unit: 4.3
 version: draft, not yet taught
 credit: ours
 ---
-# Caption strips A to J (days 42 and 43)
+# Caption strips A to J (days 41 to 44)
 
-Held back. Ten pre-printed strips for the teacher; children do not read them. After day 41 the teacher writes the strip that fits on each child's needs mat (A to D) and after day 42 on each model mat (E and F). On day 43 strips A to F are each read once to the whole class in the three minutes of Read the captions, and each child listens for the picture hint on their own mats. Claims and impacts (G to J) are written on the mats after day 43 and read on day 44. Each strip is two short sentences: what to look at and what to try. A child revises at most two captions. Plain strips of paper, the letter large at the left, a plain picture hint at the right.
+Held back. Ten pre-printed strips for the teacher; children do not read them. After day 41 the teacher writes the strip that fits on each child's needs mat (A to D) and after day 42 on each model mat (E and F). On day 43 strips A to F are each read once to the whole class in two minutes, 20 seconds each, with one further minute to check every raised hint, and each child listens for the picture hint on their own mats. Claims and impacts (G to J) are written on the mats after day 43 and read on day 44. Each strip is two short sentences: what to look at and what to try. Each child works alone on at most two captions, preserving the original. Give a child with no repair a picture of a link to keep. Plain strips of paper, the letter large at the left, a plain picture hint at the right.
 
 - **A. Picture hint: a watered pot standing up.** "Plants take in water too. Put a drop on the plant."
 - **B. Picture hint: a green plant in sun beside a pale plant in a box.** "Water and light. Say what the green plant had."

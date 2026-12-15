@@ -7,7 +7,7 @@ credit: ours
 ---
 # Place pictures, living-thing cards and marks (day 36)
 
-Pre-cut for each table. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. 
+Prepare table pictures and individual pictures and marks. Each child signals a location for the fish first. Check every vote and trace the missing link. Check each resource mark before children draw alone. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. 
 
 ## Three place pictures (on paper, about half a page each)
 

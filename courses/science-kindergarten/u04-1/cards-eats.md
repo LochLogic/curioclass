@@ -7,7 +7,7 @@ credit: ours
 ---
 # Eats cards and food match cards (day 34)
 
-One set for each table. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. No food is in the room. No graphic feeding picture.
+Use table pictures and individual copies. Keep match cards separate until independent work. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. No food is in the room. No graphic feeding picture.
 
 ## The eats sort (eats or does not eat)
 
@@ -17,7 +17,7 @@ One set for each table. Plain black line drawings on white, thick lines, no shad
 - **E4. The class plant being watered.** Our drawing: a cup of water over the pot.
 - **E5. The shelf plant, now in the light.** Our drawing.
 
-The children sort the cards into two rows, eats and does not eat, count each row, touching each once, and say the last number. The sort is in the teacher key (items s04-P34-1).
+Everyone signals bite or empty hand. Check each vote before moving on. Together sort the cards into two rows, eats and does not eat, count each row, touching each once, and say the last number. The sort is in the teacher key (items s04-P34-1).
 
 ## What the teacher says
 
@@ -25,7 +25,7 @@ The children sort the cards into two rows, eats and does not eat, count each row
 
 ## Food match cards
 
-Six cards in two sets: animals (a squirrel, a rabbit, a goat) and foods (an acorn, clover, grass). The children match each animal to a food it can eat, then say which two differ. A rabbit or a goat can eat both clover and grass, so either line is true. A rotating six says it aloud.
+Six cards in two sets: animals (a squirrel, a rabbit, a goat) and foods (an acorn, clover, grass). Working alone, children link each animal to a food it can eat, then say which two differ. A rabbit or a goat can eat both clover and grass, so either line is true. In Share hear six meal comparisons, 20 seconds each.
 
 ## Teacher background
 
