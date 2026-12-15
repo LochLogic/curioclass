@@ -62,3 +62,18 @@ The school-year pack lists three late links and three overlaps in these units. A
 - Filtered ledger lookups support the planned-only treatment in u13-1.md:363, u14-1.md:332, u15-1.md:318 and u16-1.md:337. Examples include the shape workshop, indoor recess games, Binder clips, closing match, game-rule rounds, trace the try, class park map and cause chain of steps. No written mastery assumed. The unit 15 case rows name the sums but do not supersede the Goal map's order or drawing.
 - The plans include invented cases, privacy and language protections, access routes, paper alternatives and withdrawal dates. Checked source attributions against unit field 10. Source records, final illustrations, day wording, actual classroom timing and later specialty reads were outside this read. Host print rights in s13.md:144-146 and publication rights in s15.md:170 remain marked for checking. The reasons for A and E in s16.md:110,114,145 remain planning hypotheses. No day files or source CSVs inspected.
 - The pre-write course gate stored the baseline. It reported one existing lint line, `style not followed by`, and nonzero runs for `index-reports` and `plan-links`. No new lines reported. The runner handles the post-write gate.
+
+## Fixes applied (2026-12-14)
+
+1. **Applied.** Restored the silent transfer and seven minutes for a two-sided explanation of why 34 + 30 still totals 64.
+2. **Applied.** Restored the unit script and keyed the missing four ones from 51 to 55, before the tens.
+3. **Applied.** Assigned three private processes and compared each relay with that round’s actual speaker.
+4. **Applied.** Changed rehearsal to identifying the side. Reserved a drawing question about length for the badge.
+5. **Applied.** Replaced missing-place rehearsal with complete moves and a separate object clarification on 336.
+6. **Applied.** Labeled each separate response and gave it an individual shape and look-for under its parent item.
+7. **Applied.** Split Mill Card rehearsal across voices, kept the solo summary before explanation and added a third stall fact for selection.
+8. **Applied.** Added K’s effect question, individual cue assignments and a commitment before revealing D or K.
+9. **Applied.** Reserved the first minute of the rank group for the whole-class E317 contrast.
+10. **Applied.** Removed the named row pair and required a directed gap of four with both referents clear.
+11. **Applied.** Changed the E326 starter to easels. Sinks remain exclusive to E325.
+12. **Applied.** Paired each message with a private record of the spoken reference for the next day’s comparison.
