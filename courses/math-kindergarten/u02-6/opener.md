@@ -20,7 +20,7 @@ Read the words aloud. Say “Invented for practice” before a scene. Use one co
 
 Fifteen pairs work at once. Give each partner 45 seconds per turn. A child may pass in public and answer privately by speech, sign, pointing or directing a mark. Record motor support separately. Use the roster in section 2.1. Each five-minute listening group has 30 seconds for setup and six private turns of 45 seconds including notes.
 
-For an eight-minute exit, allow one minute to launch the half slip and two for everyone to begin. Observe six children for 45 seconds each while everyone works. Collect in the last half minute. No additional defense of a paper answer is needed.
+For each exit, allow half a minute to launch the prelaid half slip, the working minutes the day names with everyone alone, and half a minute to collect. Scan every paper without an oral round. No additional defense of a paper answer is needed.
 
 Finish counting conferences with five new children daily through day 39. Give five minutes for correction and five for a fresh transfer on days 37 to 40. Use one task only. Use pockets.md for the pocket task. For this task start at the dot on the longer strip on day 39 and the shorter on day 40. On day 40 allow nine minutes for matching and comparison and four for numeral choices. Then hear ten children privately, 45 seconds per reason and 30 seconds for notes per child. Hold the entire page until both reasons are recorded.
 
