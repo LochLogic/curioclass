@@ -14,15 +14,19 @@ Five days, 82 to 86. The big question is: "How do we know places have changed, a
 
 ## How the days run
 
-Each day is 45 minutes. Days 82, 83, 85 and 86 hold the 5-minute weather record. Two helpers from the rotating six read the thermometer and the rain jar. Only the helpers touch the equipment. The adult checks conditions, empties the jar and handles any ice. Every child may pass in public talk. No one is asked about home or what a family believes. The teacher hears the rotating six at each exit.
+Each day is 45 minutes. Days 82, 83, 85 and 86 hold the 5-minute weather record. Two helpers from the rotating six read the thermometer and the rain jar. Only the helpers touch the equipment. The adult checks conditions, empties the jar and handles any ice. Every child may pass in public talk. No one is asked about home or what a family believes.
+
+Begin with individual recall before the Svalbard reveal. Check every first idea against the map dot. Compare visible roots and inferred soil on day 83. Sort the stump statements by evidence before releasing children to their own cards. During individual work, give seven minutes to the readiness group and three to retrieval misses. A child can attend both. Day 84 checks the kind of find. Day 85 uses the class table to explain extinction and relative order. Day 86 checks the kind at dot A before the regional claims and product F.
+
+Use paper held up for boards. Scan all responses, model a missed link and check again before moving on. Pull a short group from the previous exit during independent work. Leave individual products unaided. Every child answers every exit prompt in writing. Use the half sheet and any covered exit box. Return both parts together. If printing is unavailable, use just the current fallback card with plain paper. Keep later cards hidden. Allow 15 minutes after class per set of 30 teaching tickets.
 
 ## The ideas, at an adult's level
 
 - **A fossil is a find with a kind, a size and a place.** Kinds are plant print, shell, track, bone and trunk. Never a species name.
-- **A guide card turns a find into a place.** Living things needed then what they need now. This steady-patterns idea is stated to children, not proved.
+- **A guide card turns a find into a place.** The needs of similar living things today are clues to past needs. This steady-patterns idea is stated to children, not proved.
 - **Seen and inferred.** A find shows what it shows. An inference goes past it, and a dotted line marks it.
-- **A piece gives at least the size of the whole.** A trunk piece 80 centimeters long gives only a minimum.
-- **Size alone gives no climate.** A big leaf or stump says a big plant grew. The guide card says what it needs.
+- **A fragment gives a minimum size for the whole.** A trunk piece 80 centimeters long gives only a minimum.
+- **Size alone gives no climate.** A large leaf gives its own size. A broad stump shows a broad trunk. The guide card says what it needs.
 - **Extinct means gone everywhere.** It needs a statement from a guide. Missing from one place is not extinct.
 - **Older and younger only.** Deeper is older only when the layers are undisturbed. No dates and no numbers of years.
 - **Deep time is stated plainly.** Land can change very slowly over ages that no one watched.

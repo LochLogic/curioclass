@@ -9,7 +9,11 @@ credit: ours
 
 ## What the section does
 
-Three days, 91 to 93, the course's last unit. Day 91: each child shows their report, about thirty seconds each (claim, two facts, any display correction the child directs, then one listener question), in a fixed circle order with a record column for who was heard. Two circles run in turn, not at once, since the display is on one shared device; a second adult or older helper keeps the waiting circle revising paper reports. A class over twenty-four sends the extra showings to day 90's practice. Day 92 is the unit's check: a printed sheet on an unseen source page (items 2 and 3, about eight minutes each), while items 1 and 4 are scored after class from the retained report, notes, map, spoken and digital versions. Day 93 responds: written notes, four small groups of about four minutes, then a fresh task. This is the course's last day of teaching unit work; nothing hands on from it except the course-level check on day 94.
+Day 91 closes the report project in 40 minutes. Scan every display rehearsal and plan jot before individual revision. Run two circles of fifteen in sequence with one adult. Each trio rotates speaker, questioner and source tracker. The other circle revises independently. Thirty showings at 30 seconds and fourteen extra first entries at 15 seconds take 18.5 minutes. Allow 1.5 minutes for changes. Use the order sheet to record every showing. After discussing a question, scan all exit choices and explanations. No interviews roll into the check.
+
+Day 92 takes 30 minutes. Read for five, give eight minutes each for items 2 and 3 and four for dictation. In five reflection minutes the fourteen first-time users from day 91 make a second entry. Allow 15 seconds plus five to record and change places for each, 280 seconds total. Score the latest evidence after class.
+
+Day 93 takes 30 minutes. Scan every group signal against the feedback note and correct mismatches. Teach up to four groups in turn for 4, 4, 4 and 3 minutes. Each child works alone for eight minutes on the fresh record, then shows their own argument in the two-minute exit. Send the record and bridge choices to day 94.
 
 ## The ideas, at an adult's level
 

@@ -15,4 +15,6 @@ Child: ____________   Day: ______
 
 Try next: (circle a picture)  maker line   helping part   question board
 
-Teacher's one line: ______________________________
+Report:  map and three parts  /  labels  /  claim and two facts
+
+Try this: ______________________________
