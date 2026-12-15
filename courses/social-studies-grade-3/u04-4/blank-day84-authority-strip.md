@@ -15,6 +15,6 @@ Name: ______________________
 | A state government | |
 | The federal government | |
 
-A tribal government is a government, not a town department, because ______________________
+Work alone. Use your strip to write your reason on your page.
 
 You may write, draw, or tell the teacher at the side table.

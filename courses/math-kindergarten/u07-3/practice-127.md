@@ -5,6 +5,7 @@ unit: 7.3
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. Finish the face trace alone after the whole-object correction.
 ---
 # Practice 127
 

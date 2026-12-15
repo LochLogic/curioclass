@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 4.3
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 67. Show: jot. Check every response for shell inference, return to habitat needs.
 ---
 
 # Three separate habitat guides

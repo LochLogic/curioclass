@@ -24,4 +24,4 @@ Each card: who does what, with which adult, in which place.
 | 2 | | | | |
 | 3 | | | | |
 
-Seated, drawing and recording roles are offered on every card. Sort any child idea that fails the check, with the reason, and sort what we do and what adults do.
+Plan your own safe part. Work in threes in sight of the teacher. Make, check or record at your table. Seated roles are available. Sort any child idea that fails the check, with the reason, and sort what we do and what adults do.

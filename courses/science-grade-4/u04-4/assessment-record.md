@@ -8,7 +8,7 @@ credit: ours
 
 # Unit 4 component assessment record
 
-Teacher only. One scale on this record: 2 complete evidence link, 1 relevant but incomplete, 0 attempted without the link. Blank means absent or not yet observed. It is not zero. Repeat this sheet for each component. Never mix formative categories into these cells. Preserve original scores after revision.
+Teacher only. One scale on this record: 2 complete evidence link, 1 relevant but incomplete, 0 attempted without the link. Blank means absent or not yet observed. It is not zero. Repeat this sheet for each component. Never mix formative categories into these cells. Preserve original scores after revision. Mark each day 71 observation once in its reading slot.
 
 Day 71 components: M measurements, T transport observation, R repeated comparison, C control and limit, I freezing control, W wind process, O animal evidence, P rain and plant life. Eight components, sixteen possible points.
 
@@ -16,7 +16,7 @@ Day 72 components: L layer order, E environment order, N near/far match, D defor
 
 Component: ____ Day: ____
 
-| Child | Name | Original 0/1/2 | Observation date | Evidence/error | Feedback returned |
+| Child | Name | Original 0/1/2 | Observation date | Evidence/error | Day 73 feedback returned |
 |---|---|---|---|---|---|
 | 1 | | | | | |
 | 2 | | | | | |

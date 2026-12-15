@@ -12,6 +12,8 @@ Teacher only. Keep separate from student printing.
 
 Shown: the child demonstrates the component independently. Shown with help: content prompting was needed. Not yet seen: no usable evidence or a contradiction after access support. Leave a blank for work not observed. Neutral reading, a scribe or home-language rehearsal alone is access, not content help. Never average components. Retrieval items s05-P93-1 and s05-P93-2 are unscored reminders.
 
+In Warm-up, scan recall before giving reminders. Keep retrieval unscored. In Together, check every response against the named record before proceeding. Use one private cue for the next repair. Mark each independent exit after collection.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 91
@@ -52,6 +54,9 @@ Shown: the child demonstrates the component independently. Shown with help: cont
   - Answer: The rival council controlled access to the park.
   - Wrong: Payment proves the losing council had a free choice. (error N, Cold-solved; accept equivalent supported wording)
   - Wrong: Any other unsupported answer. (error x, No more specific diagnosis from this answer alone)
+- **P91-R** asks: What couldn't the treaty payment alone prove about Mexico's choice?
+  - Answer: Payment could not prove Mexico agreed freely.
+  - Wrong: Payment proved a free sale. (error N, Use a reminder only. Keep retrieval unscored)
 
 ## Day 92
 
@@ -83,6 +88,9 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 - **P92-4** asks: How do rent pressure and economic opportunity differ?
   - Answer: Rising rents can make staying harder; opportunity offers possible improvement elsewhere.
   - Wrong: Every person in both groups had the same reason. (error D, Cold-solved; accept equivalent supported wording)
+- **P92-R** asks: Recall one protection the treaty promised Mexican residents.
+  - Answer: Protection of property or civil rights.
+  - Wrong: It guaranteed everyone received equal treatment. (error x, Use a reminder only. Keep retrieval unscored)
 
 ## Day 93
 
@@ -155,5 +163,8 @@ Shown: the child demonstrates the component independently. Shown with help: cont
   - Answer: Free Black communities ran businesses.
   - Wrong: Every Black person was enslaved. (error P, Cold-solved; accept equivalent supported wording)
   - Wrong: Any other unsupported answer. (error x, No more specific diagnosis from this answer alone)
+- **P94-R** asks: Name one activity of free Black communities in Boston.
+  - Answer: Running businesses or schools, or organizing against slavery.
+  - Wrong: There were no free Black communities. (error P, Use a reminder only. Keep retrieval unscored)
 
 <!-- end keys -->

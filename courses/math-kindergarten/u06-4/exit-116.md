@@ -6,6 +6,7 @@ stretch: 6
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket. Every child marks privately. Each child counts quietly, ticks and records a total. Keep unseen speech open. Sample talk during the six marking minutes. Record only words heard.
 ---
 # Day 116
 

@@ -9,7 +9,7 @@ credit: ours
 
 Keep each new card covered until its exit. Give everyone a clean copy of the picture with its printed labels and credit. Read one prompt at a time. Use the picture for the main mark and the slip for a reason when indicated. Never answer twice. Scan each simultaneous signal before the next prompt. Keep individual numbered dots on the pictures for marking. Passes stay unseen.
 
-For each globe question give each child a round outline copied from a different turn of the class globe, land and water only, north up. Use the south polar view for day 17, the Americas for day 18 and the hemisphere containing the drawn feature for day 19. Credit each outline to Curio Class.
+For each globe question give each child a round outline copied from a different turn of the class globe, land and water only, north up. Use a view turned to Africa, with Antarctica along the bottom, for day 17, the Americas for day 18 and the hemisphere containing the drawn feature for day 19. Credit each outline to Curio Class.
 
 ## Day 17 exit card: World Outline Card F
 

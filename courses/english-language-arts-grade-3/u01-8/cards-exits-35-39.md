@@ -21,4 +21,4 @@ credit: ours
 
 **Day 39 (s01-X39c).** Read these forty-two words alone, with no help.
 
-In the Chalan Beel region of Bangladesh, few roads reach the villages. Boats are the best way to travel all year. A group called Shidhulai Swanirvar Sangstha began in 1998 and sends boats to villages. Some of its boats are library boats.
+In the Chalan Beel region of Bangladesh, rain can leave roads under water. Yet a library can still reach a village. It comes by boat. The boats have flat floors so they can glide through shallow water. A waterproof roof keeps rain

@@ -7,14 +7,34 @@ credit: All ours.
 ---
 # Day 100 practice
 
-1. [[s05-P100-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P100-R]]
 
-2. [[s05-P100-2]]
+[[s05-F100-1]]
 
-__________________________________________________
+[[s05-F100-2]]
 
-__________________________________________________
+[[s05-F100-3]]
+
+**Teach.** Follow the reading and directions.
+
+**Together.** Show each maker and the date the page was read.
+
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
+
+[[s05-F100-4]]
+
+[[s05-F100-5]]
+
+[[s05-F100-6]]
+
+[[s05-P100-1]]
+
+[[s05-P100-2]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.

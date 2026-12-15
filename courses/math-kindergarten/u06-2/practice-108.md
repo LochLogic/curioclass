@@ -5,6 +5,7 @@ unit: 6.2
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Inspect the two groups. Restore individual ones in the full frame before counting extras.
 ---
 # Practice 108
 

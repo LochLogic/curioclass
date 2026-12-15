@@ -9,15 +9,20 @@ credit: All ours.
 
 ## Before class
 
-Print the day’s teaching cards and practice sheet. Print its half-sheet ticket separately and hold it until the exit. Print teacher-key.md for adults only. Never include an answer in a student packet. Use the unit record in u05-1/record.md. Send the English/Spanish family note on day 80.
+Print each teaching day's student page once. Use the cards and practice masters as references. Use paper for board responses when no board is available. Follow the day's print line for separate source copies. Seal each child's half slip and any stimulus until Exit ticket. Keep teacher-key.md, the day key, exit source notes and the unit record in u05-1/record.md private. Send the English and Spanish family note on day 80.
 
 ## Ideas and teaching
 
 Distinguish a national claim from the homes and governments already there. Admission changes state membership. Purchase changes a national claim. Neither a map nor outside signatures establish resident consent. Transport changes access, rather than itself acquiring territory.
 
-Each day is 40 minutes. Follow the named parts on its plan. Preserve teaching time: Return and repair holds one five-minute priority move; the first five work minutes finish it and a fresh retry. More than a third missing means a shared move; otherwise use a small group. Other gaps receive written moves within that same work block.
+Each teaching day takes 40 minutes. In Warm-up everyone retrieves on paper before reminders. Return earlier work privately. If more than a third missed one idea, guide that repair within five minutes. Post the recall prompt and read it aloud. Cover cues and reference pages until everyone has tried. After Teach, use the Together task below. Scan all answers before moving on. Revisit the relevant words or marks and have everyone try again if needed.
 
-Practice classifies, annotates or tests single components. Keep held exit and assessment cases out of teaching and repair. Cover completed examples before independent work. No three-mode assessment explanation, four-row assessment grid, reserved river-trade chain or complete historical two-source argument is rehearsed. Public question-board talk is optional, six single 45-second asks; collect everyone’s paper. Never attempt thirty serial turns in five minutes.
+In On your own, each child holds the source and writes independently. From day 81, use the first five minutes for one flexible group chosen from the last tickets and a fresh retry. Others follow private cues. Protect at least ten more minutes alone. During Partners, revisit the question board. Fifteen pairs compare evidence simultaneously for 45 seconds each way. Silent pointing is fine. Collect every child's paper. Cover practice and give everyone the new paper exit to answer alone.
+
+- Day 80, trip records. Show: mark the page. If dates and durations blur, point to the two times in the log and have everyone try again.
+- Day 81, action pictures. Show: mark the page. If the coin gets a membership label, point to what changed hands and have everyone relabel before continuing.
+- Day 82, river detail. Show: mark the page. If a political claim replaces a resident activity, reread the river verbs and have everyone mark again.
+- Day 83, mountain freight. Show: mark the page. If boats appear, mime a wagon climbing and have everyone choose again before continuing.
 
 ## Words and continuity
 
@@ -39,10 +44,12 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 
 ## Print and fallback
 
-- Day 80: cards-080.md, practice-080.md, exit-080.md and its teacher source record.
-- Day 81: cards-081.md, practice-081.md, exit-081.md and its teacher source record.
-- Day 82: cards-082.md, practice-082.md, exit-082.md and its teacher source record.
-- Day 83: cards-083.md, practice-083.md, exit-083.md and its teacher source record.
+For each teaching day use the matching cards and practice masters. Print these exit pieces separately.
+
+- Day 80. exit-080.md.
+- Day 81. exit-081-stimulus.md, exit-081.md.
+- Day 82. exit-082-stimulus.md, exit-082.md.
+- Day 83. exit-083-stimulus.md, exit-083.md.
 
 Also keep pencils, ruler, plain paper, blank source log, Growth Map notes, equal-year timeline and question board. Detailed geographic outlines come from the checked federal atlas master; never guess borders. For no printer, copy the short summaries and trace the existing masters. For no projector, point to the printed copy. No day depends on a visitor, unopened photo or live page. The sourced printed summaries are the fallback.
 
