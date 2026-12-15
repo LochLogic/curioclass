@@ -23,8 +23,8 @@ A child puts a bottle in the bin that the accepted-materials picture shows (the 
 
 ## How the class chooses
 
-The teacher holds up the three pictures beside the day 55 tally rows. Each is tied to the kind of litter counted most. Children choose by hand, the teacher touching each hand once; a tie goes to the pick-up routine.
+The teacher holds up the three pictures beside the day 55 tally rows. Match each to a counted kind. Start with the largest row. Check what the school accepts. Everyone points to a workable action. Count each hand once. Break ties with the pick-up routine. Keep the numbered pictures for days 57 and 58.
 
 ## Repair picture for error C: the shrubs
 
-Used on day 57 for children who say litter is safe in the shrubs. A row of shrubs at the edge of a field, a nest among the branches, a wrapper pushed under the shrubs (the child is the actor). Beside it, the same edge with an adult in gloves bagging the wrapper. **Caption:** not under the shrubs.
+Use in the day 57 Warm-up and the day 58 small group during On your own for children who hide litter. A row of shrubs at the edge of a field, a nest among the branches, a wrapper pushed under the shrubs (the child is the actor). Beside it, the same edge with an adult in gloves bagging the wrapper. **Caption:** not under the shrubs.
