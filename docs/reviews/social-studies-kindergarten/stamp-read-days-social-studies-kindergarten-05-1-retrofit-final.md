@@ -24,4 +24,6 @@ Checked / not checked:
 The read found 1 FIRM. Fixed and re-checked: 1. d043.md Teach and materials/print lines: removed the unplanned read-aloud.
 Checks after fixes: clean
 
-<!-- read-hashes {"day:social-studies-kindergarten:41": {"courses/social-studies-kindergarten/u05-1/d041.md": "ac601943a10dd26f"}, "day:social-studies-kindergarten:42": {"courses/social-studies-kindergarten/u05-1/d042.md": "0598d0b885200e83"}, "day:social-studies-kindergarten:43": {"courses/social-studies-kindergarten/u05-1/d043.md": "d45da2b23b1812d1"}, "day:social-studies-kindergarten:44": {"courses/social-studies-kindergarten/u05-1/d044.md": "d72de7ac82dcb4e7"}} -->
+Lead fix after the read (gate, 2026-12-15): d043 materials name A Thank-You Wall (materials.csv row 86); d064 Before class says "day 62 and day 63" so the hand-back check finds day 62. Wording only; nothing the read judged changed.
+
+<!-- read-hashes {"day:social-studies-kindergarten:41": {"courses/social-studies-kindergarten/u05-1/d041.md": "ac601943a10dd26f"}, "day:social-studies-kindergarten:42": {"courses/social-studies-kindergarten/u05-1/d042.md": "0598d0b885200e83"}, "day:social-studies-kindergarten:43": {"courses/social-studies-kindergarten/u05-1/d043.md": "adf30e5f2990ce69"}, "day:social-studies-kindergarten:44": {"courses/social-studies-kindergarten/u05-1/d044.md": "d72de7ac82dcb4e7"}} -->
