@@ -35,3 +35,44 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-P3c,own,0,F,Private follow-up by missed component. Keep unheard reasons blank.
 6,7,s01-P3d,own,0,G,Private follow-up by missed component. Keep unheard reasons blank.
 6,7,s01-P3e,own,0,G,Private follow-up by missed component. Keep unheard reasons blank.
+7,8,s02-X7a,own,5,A,"Three minutes to trace, two to name. Shared slot. All retry. Leave unheard speech blank."
+7,8,s02-X7b,own,0,C,"Three minutes to trace, two to name. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8a,own,5,A,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8b,own,0,A,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8c,own,0,N,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8d,own,0,A,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+8,9,s02-X8e,own,0,I,"Two minutes original, three changed. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9a,own,5,G,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9b,own,0,F,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9c,own,0,H,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9d,own,0,H,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9e,own,0,I,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+9,10,s02-X9f,own,0,J,"Three minutes for job and order, two for maker. Shared slot. All retry. Leave unheard speech blank."
+10,11,s02-X10a,Warm-up,5,M,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10b,Warm-up,0,M,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10c,Warm-up,0,M,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10d,Warm-up,0,E,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10e,Warm-up,0,D,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10f,Warm-up,0,E,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+10,11,s02-X10g,Warm-up,0,D,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
+11,13,s02-X11a,Groups,0,A,Give cue in day 11 Exit ticket. File private reminder with day 13 returns after interviews. Shared slot. All retry. Leave unheard speech blank.
+11,13,s02-X11b,Groups,0,A,Give cue in day 11 Exit ticket. File private reminder with day 13 returns after interviews. Shared slot. All retry. Leave unheard speech blank.
+11,13,s02-X11c,Groups,0,O,Give cue in day 11 Exit ticket. File private reminder with day 13 returns after interviews. Shared slot. All retry. Leave unheard speech blank.
+12,13,s02-E1a,Groups,17,A,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E1b,Groups,0,A,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E1c,Groups,0,A,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E1d,Groups,0,B,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E2a,Groups,0,D,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E2b,Groups,0,M,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E2c,Groups,0,M,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E2d,Groups,0,E,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E5,Groups,0,K,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E6,Groups,0,L,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E1e,Groups,0,C,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E3a,Groups,0,G,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E3b,Groups,0,F,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E3c,Groups,0,H,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E3d,Groups,0,H,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E4a,Groups,0,I,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+12,13,s02-E4b,Groups,0,J,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+10,11,pattern retry,own,1,M,Flagged group checks outsider and size claim again.
