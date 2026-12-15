@@ -152,3 +152,81 @@ s02-P34-1,Took the shoe off.,,,K,Replay the familiar scene and try the form agai
 s02-P43-1,The puppet saw everything.,,,N,Replay the familiar scene and try the form again.
 s02-P49-1,Full of clouds.,,,K,Replay the familiar scene and try the form again.
 s02-P50-1,In the gym.,,,K,Replay the familiar scene and try the form again.
+s03-X62,Rainy on the sunny insert.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X63,Wind alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X64,Windy.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X65,Today it is sunny.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X66,"First rain, then sun.",,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X66,"Rain, sun, rain.",,,H,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X67a,"First sunny, then windy, then rainy on the first strip.",,,F,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X67b,You said it ended rainy after a sunny ending.,,,L,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X68a,Move it because the sun shines.,,,E,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X68a,Because it rains.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X68b,Rain alone after a full message.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X69,Net as topic.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X69,Rain and net drops only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X70,Windy. The sign flutters.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71a,Rain for the bright lunch view.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71b,Rain on a sun drawing.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71b,Blank label.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71c,Windy for own sun.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X72a,Rain after hearing sunshine.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X72b,Windy after a sun relay.,,,L,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X73,Stem instead of beam.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X74a,It needs leaves.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X74b,They flowers.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X75a,Water on one side only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X75b,Leaves as intake.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X75c,Names animal without a need.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X76,It needs air and water with no introduction.,,,I,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X77a,It needs leaves from the lamp.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X77b,Detached label with no clear match.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X78a,It needs a tail to drink.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X78b,It a tail.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X79,It's rainy.,,,M,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X80a,It names a part.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X80b,Names a word without checking it.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X81a,Food missing.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X81a,Labels with no visible match.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X81b,Leaves out food shown on own page.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X82a,Sunny porch.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X82b,Only scarf mentioned.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-R85,Leaves as intake.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-R85b,"First sun, then wind, then rain.",,,F,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-I1,Bird.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-I2,Paper model.,,,B,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-I3,Rain and lamp light.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-T,It needs lamp light and jug water without introducing plant.,,,I,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-T,Plant needs lamp light only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-T,Plant needs leaves and water.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-N,"Rain, wind, sun for sun, wind, rain.",,,F,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-N,"Sunny, windy, rainy without time word.",,,H,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-N,"First sun, then wind only.",,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wa,Bird alone.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wb,No name.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wc,Water alone.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wc,Leaves and water as needs.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wd,Both words floating apart without links.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX73,Roof instead of bench.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX74a,It rainy.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX74b,They drops.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX75a,Missing one group.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX75b,Falling drops alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX75c,Sun rays alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX76,Windy hill with flowers bending only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX77a,Sunny without a place.,,,M,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX77b,No label.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX78a,It rainy.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX78b,It wet top.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX80a,Rainy.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX80b,No label judgment.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX81a,Missing shadow label.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX81b,Omits visible labeled bucket.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltI1,Lunch.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltI2,Rain.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltI3,Only leaves moving.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltT,Flag only after naming windy recess.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWa,Rain alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWb,Missing weather name.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWc,Flag alone.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWd,Detached words.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.

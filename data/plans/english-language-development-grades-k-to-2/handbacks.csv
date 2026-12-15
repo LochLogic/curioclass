@@ -64,3 +64,28 @@ from_day,to_day,what,where,minutes,error,note
 59,61,s02-I1a and s02-I1b and s02-I1c and s02-I2 and s02-I3 and s02-I4 and s02-T and s02-S and s02-Sb,Return,2,,All three rosters after visits.
 60,61,s02-W,Return,1,,Revised pages privately.
 61,80,s02-R61,Partners: Partner page repair,8,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+62,63,s03-X62,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+63,64,s03-X63,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+64,65,s03-X64,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+65,66,s03-X65,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+66,67,s03-X66,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+67,68,s03-X67a and s03-X67b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+68,69,s03-X68a and s03-X68b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+69,70,s03-X69,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+70,71,s03-X70,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+71,72,s03-X71a and s03-X71b and s03-X71c,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+72,73,s03-X72a and s03-X72b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+73,74,s03-X73 and s03-AltX73,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+74,75,s03-X74a and s03-X74b and s03-AltX74a and s03-AltX74b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+75,76,s03-X75a and s03-X75b and s03-X75c and s03-AltX75a and s03-AltX75b and s03-AltX75c,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+76,77,s03-X76 and s03-AltX76,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+77,78,s03-X77a and s03-X77b and s03-AltX77a and s03-AltX77b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+78,79,s03-X78a and s03-X78b and s03-AltX78a and s03-AltX78b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+79,80,s03-X79,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+80,81,s03-X80a and s03-X80b and s03-AltX80a and s03-AltX80b,own,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+81,82,s03-X81a and s03-X81b and s03-AltX81a and s03-AltX81b,own,5,,Every child follows private written cues alone during five available minutes. Live follow-up on 85.
+82,85,s03-X82a and s03-X82b,repair,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
+83,84,report draft,self-check,5,,Private written feedback after both oral tasks. Revise before scoring.
+83,85,s03-I1 and s03-I2 and s03-I3 and s03-T and s03-N and s03-AltI1 and s03-AltI2 and s03-AltI3 and s03-AltT,sort,1,,Return all rosters privately. Use only assigned route.
+84,85,s03-Wa and s03-Wb and s03-Wc and s03-Wd and s03-AltWa and s03-AltWb and s03-AltWc and s03-AltWd,sort,1,,Return all rosters privately. Use only assigned route.
+85,113,s03-R85 s03-R85b,Groups: Return and sort,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
