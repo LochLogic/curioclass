@@ -9,59 +9,26 @@ credit: All ours, except attributed source fragments where stated.
 
 # Section 6.1: separate component notes
 
-Use one day only. Partner talk may be passed.
+Use today's prompts with your own student page. You may pass during public talk.
 
 ## Day 100
 
-Name: __________ Date: __________
+**Warm-up.** Record one visible detail in the runoff image.
 
-Record one visible detail in the runoff image.
+**Together.** Invented for practice. Water carries grit across pavement. Label one action arrow. Show your response.
 
-________________________________________________________________
+**On your own.** In the invented anchor, label one arrow showing what moves toward the stream.
 
-________________________________________________________________
-
-___
-In the invented anchor, label one arrow showing what moves toward the stream.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 101
 
-Name: __________ Date: __________
+**Together.** Find the author and date on the Seattle account. Show your response.
 
-Find the author and date on the Seattle account.
+**On your own.** The Seattle account expected enough summer water. Classify this statement as observed or expected.
 
-________________________________________________________________
-
-________________________________________________________________
-
-___
-The Seattle account expected enough summer water. Classify this statement as observed or expected.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 102
 
-Name: __________ Date: __________
+**Together.** Invented for practice. A recorder counted wet patches today. Classify this statement. Show your response.
 
-Use the soil card to explain one effect of ground cover.
+**Together.** Invented for practice. A planner hopes for clearer water next season. Classify this statement. Show your response.
 
-________________________________________________________________
-
-________________________________________________________________
-
-___
-Invented for practice. A planner hopes for clearer water next season. Classify this statement.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
+**On your own.** Use the soil card to explain one effect of ground cover.

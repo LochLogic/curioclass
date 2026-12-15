@@ -9,59 +9,24 @@ credit: All ours, except attributed source fragments where stated.
 
 # Section 6.3: separate component notes
 
-Use one day only. Partner talk may be passed.
+Use today's prompts with your own student page. You may pass during public talk.
 
 ## Day 106
 
-Name: __________ Date: __________
+**Teach.** Check one media portion against your classroom sketch. Mark the planned portion.
 
-Record your assembly action and prototype version.
+**On your own.** Record your assembly action or records-only annotation, naming the prototype version.
 
-________________________________________________________________
-
-________________________________________________________________
-
-___
-Check one media portion against your classroom sketch.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 107
 
-Name: __________ Date: __________
+**Teach.** Show the collection interval on the strip.
 
-Record this trial on one serial slip with units and any problem.
+**Groups.** Record this trial on one serial slip with units and any problem.
 
-________________________________________________________________
+**On your own.** Invented for practice. A cylinder has 20-milliliter marks. Read the seventh mark above zero.
 
-________________________________________________________________
-
-___
-Invented for practice. A cylinder has 20-milliliter marks. Read the fourth mark above zero.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 108
 
-Name: __________ Date: __________
+**Together.** Locate one trial mark on the teacher plot using its serial slip. Show your response.
 
-Locate one trial mark on the teacher plot using its serial slip.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
-Find one fault on an actual trial slip.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
+**On your own.** Find one recorded fault on a retained trial slip.
