@@ -18,7 +18,7 @@ Allow 60 minutes each for Topic and Foundations. Set out folded sheets for respo
 At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
 
 - **Day 43.** Whose words. Collect one named ticket per child and mark each answer separately. Check each final letter build.
-- **Day 44.** Phrase the lines. Hear two readings from each child, 20 seconds each, plus two minutes for transitions. Check each final letter build.
+- **Day 44.** Phrase the lines. Hear two readings from each child, about 55 seconds a child with the change-over (about 28 minutes). Check each final letter build.
 - **Day 45.** An ending for Noor. Collect one named ticket per child and mark each answer separately. Check each final letter build.
 
 ## The ideas, at an adult's level
