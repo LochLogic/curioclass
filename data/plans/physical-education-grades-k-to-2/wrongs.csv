@@ -225,3 +225,13 @@ s04-X42b,Ball stays close but rolls past the disk.,,,D,Tap round. Meet the ball 
 s04-X42c,Changes without a message.,,,E,Sharing round. Offer the next turn from separate spots.
 s04-X42c,Moves before the reply.,,,H,Sharing round. Vary the pause before replying.
 s04-X42c,Hears the reply and switches before the signal.,,,K,Sharing round. Delay go after the reply and switch only on signal.
+s04-P35-1,Toss it.,,,x,Mime rolling at this spot.
+s04-P35-2,Points across another lane.,,,G,Face the open lane.
+s04-P35-3,Right where it hit.,,,B,Continue the swing beyond contact.
+s04-P37-1,Give it a big push.,,,C,Make the push smaller.
+s04-P38-1,As soon as my partner says yes.,,,K,Stay in place after the reply until the teacher signals.
+s04-P36-1,Stops behind the spot.,,,A,Pause beside the spot.
+s04-P37-2,Holds the foot behind the mark.,,,A,Move alongside before swinging.
+s04-P38-2,Points to the tip of the shoe.,,,F,Turn the foot slightly to show the inside edge.
+s04-P39-1,Switches silently.,,,E,Give a word or sign before switching.
+s04-P40-1,Steps behind for a beside reminder.,,,A,Place the resting foot alongside for this reminder.
