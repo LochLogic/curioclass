@@ -23,7 +23,7 @@ ______________________________
 
 ## 3
 
-Write a sentence about Jo acting alone, using herself, in a sentence that is not about drawing.
+Write a sentence about Jo acting alone, using a word ending in self that points back to Jo, in a sentence that is not about drawing.
 
 ______________________________
 

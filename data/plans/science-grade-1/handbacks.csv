@@ -93,19 +93,19 @@ from_day,to_day,what,where,minutes,error,note
 60,61,s07-E60d,Return and repair,0,C,the C table above takes the day 60 gaps for C from this item too
 60,61,s07-E60e,Return and repair,0,A,the A table above takes the day 60 gaps for A from this item too
 60,61,day 60 response sheet with picture comment,Read feedback and revise,5,,Read three common comments. Match cues and revise one picture or label on a separate account. Keep originals.
-9,62,s08-X9a,Return and repair,4,D,"only if many missed it: trace two strips with a finger from the sunrise picture to the sunset picture; one letter, one slot"
-9,62,s08-X9b,Return and repair,0,C,only if many missed it and D did not take the slot; otherwise C is heard at the monthly look
-62,63,s08-X62b,Return and repair,4,A,Pip's equal bars lie under the real strips; children point to the shorter light part
-63,65,s08-X63b,Return and repair,4,A,the A table: Pip's equal bars under the real strips; the teacher visits for 4 minutes
-63,65,s08-X63b,Return and repair,4,B,"the B table: season labels against the strips, light part pointed to; the teacher visits for 4 minutes"
+9,62,s08-X9a,On your own,4,D,"After the first monthly look, trace two strips with the children still choosing dark ends. Take this group first."
+9,62,s08-X9b,On your own,4,C,"If still needed after the first monthly look, compare a report with the whole strip. A second group works alone during the first visit."
+62,63,s08-X62b,Warm-up,4,A,"If many, compare real light parts with equal bars. For a few, use the small group instead."
+63,65,s08-X63b,Return and repair,4,A,Contrast equal bars with the real strips. Allow four minutes at each of the three largest tables. The fourth uses picture moves.
+63,65,s08-X63b,Return and repair,4,B,Match season labels to the light parts. Allow four minutes at each of the three largest tables. The fourth uses picture moves.
 63,65,s08-X63c,Return and repair,0,A,the same A table as s08-X63b
 63,65,s08-X63c,Return and repair,0,B,the same B table as s08-X63b
-63,65,s08-X63a,Return and repair,4,C,the C table: the full-day strip or the evening report; the teacher visits for 4 minutes
+63,65,s08-X63a,Return and repair,4,C,Choose whole-day evidence beside an evening report. Allow four minutes at each of the three largest tables. The fourth uses picture moves.
 64,65,s08-E64a,Return and repair,0,A,gaps by letter go to the A table above
 64,65,s08-E64a,Return and repair,0,B,gaps by letter go to the B table above
 64,65,s08-E64a,Return and repair,0,C,gaps by letter go to the C table above
 64,65,s08-E64a,Return and repair,0,D,the D table traces the light part between its two pictures; it works a picture move card alone unless it is one of the three largest
-64,65,day 64 response sheet with picture comment,Read feedback and revise,5,,the teacher says the three most common picture comments aloud (1 minute); each child fixes one picture or label on the sheet from their own comment (4 minutes); new work is unscored and the original is kept
+64,65,day 64 response sheet with picture comment,Read feedback and revise,5,,Read common cues and scan daylight choices to adjust groups (1 minute). Revise beside the original (4 minutes). Keep both.
 35,37,day 35 sheets with picture-cue feedback,Read feedback and revise,4,,each child hears the picture cue fixed to the day 35 sheet and fixes one mark; new work is unscored and the original is kept
 36,37,day 36 sheets with picture-cue feedback,Read feedback and revise,4,,each child hears the picture cue fixed to the day 36 sheet and fixes one mark; new work is unscored and the original is kept
 35,37,c1-S35a,Return and repair,1,A,three dot cards in a row; slide a finger along the path and say aloud which comes next
@@ -143,3 +143,4 @@ from_day,to_day,what,where,minutes,error,note
 30,31,s04-X30,Warm-up,2,,"Show a repeat with the same tray and tap if many missed. If few, use two minutes during On your own instead."
 31,32,s04-X31a,Warm-up,0,,Use the same band comparison as X31b to check equal starts.
 59,61,s07-P59-4,Return and repair,4,B,Compare the young actions on the two chains at the B table. Keep the shared survival link.
+62,63,s08-X62b,On your own,4,A,"Only for a few, contrast equal bars with real lengths here instead of using the class repair."

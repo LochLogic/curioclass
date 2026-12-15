@@ -8,7 +8,7 @@ credit: ours
 
 # Key-reading cards (days 99 and 100)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Pairs read each key aloud. A pair that misses gets one card again on day 100.
+Invented for practice. Show each count on your page. Use card 3 again with the teacher if needed.
 
 ## Card 1: a picture key
 

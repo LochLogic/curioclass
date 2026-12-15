@@ -19,6 +19,14 @@ Accept equivalent supported wording. A missing response is missing evidence, not
 Wrong answers and error letters remain in wrongs.csv and the generated day key.
 Factual provenance remains in sources.csv and the day Credit sections.
 
+## Checks and collection
+
+- 100. Together, scan all pavement arrows for what moves. Retrace the action if only parts appear. Yard record in the Exit box. Both responses on the ticket.
+- 101. Together, check each Seattle author and date. Revisit the byline before the oral link. Attributions on the ticket, question in the Exit box.
+- 102. Together, check every status label before the next. Revisit time words for a projection.
+
+Check every individual ticket and Exit box. Optional reports supply talk notes only.
+
 ## Day 100
 
 - **s06-P100-notice.** Visible plume or moving water; invisible hazards cannot be identified from appearance.

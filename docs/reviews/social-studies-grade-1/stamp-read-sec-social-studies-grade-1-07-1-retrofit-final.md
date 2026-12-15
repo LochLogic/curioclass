@@ -1,0 +1,23 @@
+STATUS: PASS
+Line: section social-studies-grade-1 7.1
+
+Read cold: docs/courses/social-studies-grade-1/u07-1.md in full and every piece in courses/social-studies-grade-1/u07-1/ (opener, family, record, library hook and three-mat cards, notice-and-guess cards, music note and statements, baseline sheet, helper web, repair cards, exit cards, exit key), against s07.md (in full), days.csv rows 69 to 71, the items rows s07-P69 to s07-X71, DEFAULTS.md, ENGINES.md and the dayshape shape for the course. The plan runs the default `sources` engine on all three days with role-word parts, a Warm-up of retrieval, a `Show:` line in Together with a teacher move behind it, On your own of 7 minutes (floor 5) with a small group named, and an exit every child answers; it carries the citizenship limits of the unit plan faithfully (no status disclosure, two routes not exhaustive, belonging not earned). One FIRM found: the plan routed a 5-minute J/C repair into day 72's 5-minute Warm-up, which must also run the unit plan's retrieval task; fixed. Verdict as found: FAIL on one timing FIRM; after the fix, PASS.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/social-studies-grade-1/u07-1.md:37; courses/social-studies-grade-1/u07-1/cards-repairs-section-7-1.md:20 | FIRM | timing | The J and C repair is set at 5 minutes in day 72's Warm-up, but that Warm-up is 5 minutes in all and must also hold the unit plan's day 72 retrieval task (ssk-talk-together, item s07-P72-1). Arithmetic: return day 71's exit 0.5 + read Ivy and Joe, every child signals, scan 1.5 + repair 5 = 7 minutes in a 5-minute part. | Fixed: the plan row now reads "Day 72 Warm-up (up to 3 minutes, after the retrieval task)" and the repair card heading "(day 72, 3 minutes)". The repair fits 3: read the dated sweeping note 0.3 + Pip's claim 0.3 + sort on the two-sided card 1 + add one adult to the web 0.5 = about 2.1 minutes. More misses than that go to day 72's small group in On your own (already written on d072). |
+| courses/social-studies-grade-1/u07-1/opener.md:35 | SOFT | other | The opener says unit 4's "citizen" "meant a member under a town's rules"; the plan (line 11) says unit 4 uses it for people who vote. The two pages describe the earlier use differently. | Make the opener match the plan: "Unit 4 used "citizen" for people who vote. Here it is the legal tie." |
+
+Counts: 1 FIRM, 1 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: none
+For the layers below: none (the day-level findings are in days-social-studies-grade-1-07-1.md; none is FIRM).
+Checked / not checked:
+- Checked: the plan's fields in order; all three `## Day N` blocks against d069 to d071 (parts, minutes, `Show:`, engine); every plan line against s07.md fields 2, 4, 5, 6 and the day list; exit and practice rows against items.csv; the key page against its rows; facts (Fourteenth Amendment wording, Plyler v. Doe 1982); limits on status disclosure in every piece; repair minutes against the Warm-ups they land in.
+- Not checked: the unit plan's own sources (above this layer); the Spanish family note beyond a read for sense; printed sides (no Chrome).
+The read found 1 FIRM. Fixed and re-checked:
+1. docs/courses/social-studies-grade-1/u07-1.md line 37 and courses/social-studies-grade-1/u07-1/cards-repairs-section-7-1.md line 20: the J and C repair cut from 5 to 3 minutes, after the retrieval task, so day 72's Warm-up holds both.
+Checks after fixes: clean (dayshape report and --plans name no day or plan of this section; lesson.py check has no FAIL for u07-1).
+
+<!-- read-hashes {"section:social-studies-grade-1:7.1": {"courses/social-studies-grade-1/u07-1/cards-exits-69-71.md": "0254ab94bd00aebb", "courses/social-studies-grade-1/u07-1/cards-library-and-three-mats-day-69.md": "c8c599e33d3a61af", "courses/social-studies-grade-1/u07-1/cards-music-note-and-statements-day-71.md": "da4a9d289109fdfe", "courses/social-studies-grade-1/u07-1/cards-notice-and-guess-day-70.md": "60bbca72be6a9659", "courses/social-studies-grade-1/u07-1/cards-repairs-section-7-1.md": "0f58c38ef350c00e", "courses/social-studies-grade-1/u07-1/family.md": "ad6669339832a234", "courses/social-studies-grade-1/u07-1/key-exits-69-71.md": "1042b94648cd6c6d", "courses/social-studies-grade-1/u07-1/opener.md": "a3654424a361cb30", "courses/social-studies-grade-1/u07-1/record.md": "f3d5579b7181ad48", "courses/social-studies-grade-1/u07-1/sheet-baseline-record-day-70.md": "e9bbac469fbd5696", "courses/social-studies-grade-1/u07-1/sheet-helper-web-day-71.md": "75115034146b6526", "docs/courses/social-studies-grade-1/u07-1.md": "36f4e5c82ddbc2e4"}} -->

@@ -7,11 +7,44 @@ credit: ours
 ---
 # Exit cards, days 123 to 125
 
-Rows that open "This card is invented for practice" are made up: say so aloud and print "invented for practice" in small letters at the foot of the card. The other rows reread a passage of the unit's own texts, named in the row. Read the card or passage twice, then ask the one question. Answers and wrong answers are in items.csv; they are not printed here. Where a day has two rows, ask them one after another, one ask each. The first row of each day is marked on paper; the second is spoken and is heard from the rotating six.
+Teacher copy. Read the directions and the passage as printed. Label invented cases aloud. Keep each response private. Every child answers each row. Give the spelling prompt separately at the end of Foundations. Hide spelling models. Mark each response from its own key.
+
+## Day 123
+
+Mix the two choices and number their places. Accept the marked choice or its number on the ticket.
+
+Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
 - **Day 123 (s04-X123v2).** Reread aloud twice the note after the second telling, "Where this fable comes from." Show two picture cards: La Fontaine writing the fable in French; La Fontaine at the start of a long road beside a banner that reads The Beginning. Say: "Mark the picture that shows what the note tells us."
 - **Day 123 (s04-X123bv2).** Same note. Say: "Say who told this telling, as the note says."
+
+**Foundations.** Dictate the word from the teacher key in context. Repeat it once.
+
+- **Day 123 (s04-XF123).** Write the missing word. The sun sends out ______.
+
+## Day 124
+
+Give each child the reserved lines with speaker labels. Accept pointing and note the words shown on each ticket.
+
+Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
+
 - **Day 124 (s04-X124).** Use only with the completed Japanese script. Read the reserved lines of the old man and the greedy neighbor twice. Put each speaker’s name beside their line. Ask: “Point to the speaker who wants a reward. Show the words that tell you.”
 - **Day 124 (s04-X124b).** Using the same two lines, say: “Use each man’s words to tell how their hopes are different.”
+
+**Foundations.** Dictate the word from the teacher key in context. Repeat it once.
+
+- **Day 124 (s04-XF124).** Write the missing word. We ran ______ the field.
+
+## Day 125
+
+Mix the two choices and number their places. Accept the marked choice or its number on the ticket.
+
+Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
+
 - **Day 125 (s04-X125).** This card is invented for practice. Read aloud twice: "Snail says, Let us wait for the rain. Beetle says, Let us move before the rain." Show two picture cards: a waiting snail; a moving beetle. Say: "Mark the picture that matches what Beetle wants."
 - **Day 125 (s04-X125b).** Same card. Say: "Say Snail's line in a voice that fits what Snail wants."
+
+**Foundations.** Dictate the word from the teacher key in context. Repeat it once.
+
+- **Day 125 (s04-XF125).** Write the missing word. Two friends can ______.
+

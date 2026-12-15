@@ -4,13 +4,30 @@ course: english-language-arts-grade-2
 unit: 4.3
 version: draft, not yet taught
 credit: ours
+teacher_note: Allow five minutes per part. Keep the separate entry strip hidden until part three. Copy the draft and entry from the last item. Return with a note on day 131.
 ---
-# Written check sheet, cycle 21 (day 128)
+# Cycle 21 written check, day 128
 
-Fifteen minutes, three parts of five minutes each. The words, the sentence and the draft are read out or handed out from the day's items; nothing is printed here that gives them away.
+Name __________________
 
-- **Spelling.** Write the four words you hear. 1. ___ 2. ___ 3. ___ 4. ___
-- **Sentence.** Write the sentence you hear: ______________________________
-- **Reference.** Look at the entry printed here. Check the draft and correct the word. Write it again: ___
+**Words**
 
-Then mark what you changed.
+1. __________  2. __________
+
+3. __________  4. __________
+
+**Sentence**
+
+___________________________________
+
+___________________________________
+
+**Dictionary**
+
+Look at the entry strip. Fix the draft. Mark what changed.
+
+___________________________________
+
+**After my note**
+
+My correction _______________________

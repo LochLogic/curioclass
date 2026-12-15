@@ -12,13 +12,13 @@ Name: ______ Day: ____
 
 Draw an arrow from each box to the next.
 
-| The hazard | -> | The design | -> | The harm, less |
+| The hazard | -> | Action or design | -> | Harm reduced |
 |---|---|---|---|---|
 | | | | | |
 
 The hazard still happens: yes  no
 
-What the design changes: ______
+What changes: ______
 
 I think ______, because I saw ______, so ______.
 

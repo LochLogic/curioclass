@@ -8,15 +8,34 @@ credit: ours
 
 # Check cards, days 34 and 35
 
-Held back. Not shown, handled or taught from before day 34. Plain black line drawings on white, thick lines, no shading, no brand names, no words except where a card says so. Print "invented for practice" in small letters beneath each card. Read each card aloud twice.
+Keep the two days separate. Give only the weight card at station time on day 34. Keep each board hidden until its own part on day 35. Read the records and claims twice without comment.
 
 ## Weight card (day 34)
 
-Eight pictures in a row, each with a ruler standing beside it. A small weight hangs on a spring above a table. Turns 1 to 6 show the lower edge of the weight at 14, 10, 6, 10, 13 and 10 cm on the ruler. Turns 7 and 8 are blank boxes marked 7 and 8, with the same ruler. The record goes high, middle, low, middle, high, middle; the low and the high turns each come a little closer to the middle than the one before.
+Invented for practice. Each column shows one turn of a weight on a spring. The dot marks its lower edge. Read up from the bottom. The last two turns are hidden.
+
+| cm | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| 15 |  |  |  |  |  |  | | |
+| 14 | ● |  |  |  |  |  | | |
+| 13 |  |  |  |  | ● |  | | |
+| 12 |  |  |  |  |  |  | | |
+| 11 |  |  |  |  |  |  | | |
+| 10 |  | ● |  | ● |  | ● | | |
+| 9 |  |  |  |  |  |  | | |
+| 8 |  |  |  |  |  |  | | |
+| 7 |  |  |  |  |  |  | | |
+| 6 |  |  | ● |  |  |  | | |
+| 5 |  |  |  |  |  |  | | |
+| 4 |  |  |  |  |  |  | | |
+| 3 |  |  |  |  |  |  | | |
+| 2 |  |  |  |  |  |  | | |
+| 1 |  |  |  |  |  |  | | |
+| 0 |  |  |  |  |  |  | | |
 
 ## Board 1: a comb and a foil ball (day 35)
 
-A foil ball hangs on a thread. A plastic comb is rubbed on wool and held at a gap from the ball.
+Invented for practice. A foil ball hangs on a thread. A plastic comb is rubbed on wool and held at a gap from the ball.
 
 - Record 1: gap 2 cm, the ball leans 3 cm toward the comb. Nothing touches.
 - Record 2: gap 6 cm, the ball leans 1 cm toward the comb. Nothing touches.
@@ -31,7 +50,7 @@ Claims:
 
 ## Board 2: two magnets and two washers (day 35)
 
-A magnet hangs on a thread, red end toward you. A second magnet is held beside it. Two washers, steel and brass, are tried beside the hung magnet.
+Invented for practice. A magnet hangs on a thread, red end toward you. A second magnet is held beside it. Two washers, steel and brass, are tried beside the hung magnet.
 
 - Record 1: red end to red end, gap 3 cm, the hung magnet leans 2 cm away.
 - Record 2: red end to blue end, gap 3 cm, the hung magnet leans 2 cm toward.

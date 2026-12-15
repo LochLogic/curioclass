@@ -3,6 +3,7 @@ piece: story
 course: social-studies-grade-3
 unit: 7.5
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Teacher key, exit cards days 158 and 160
@@ -10,6 +11,8 @@ credit: ours
 Teacher only. Keep apart from cards-exits-158-160.md. Marking: shown, shown with help, not yet seen.
 
 For E158b, a so line is one such added line.
+
+Read the fresh card once. Collect every child's individual response. Use the same three marks for each response, shown, shown with help or not yet seen. Keep practice and rehearsal separate. File E158 and E158b for day 160. Collect E160c on the student page with both Bus Card answers.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -35,3 +38,40 @@ For E158b, a so line is one such added line.
   - Wrong: The stop proves the route caused it. (error x, an overlap is taken as proof of cause; no register letter fits)
 
 <!-- end keys -->
+
+## Day 158 observation sheet
+
+Use one row per child in seating order. Tick only observed moves. Record a pass or missing evidence separately. Keep the vote private. Use the first three moves for R8b. Check the correction against the child's work. The last column is practice.
+
+| Child | Restates | Combines | Votes after all turns | Correction | Source and reason |
+|---|---|---|---|---|---|
+| 1 | | | | | |
+| 2 | | | | | |
+| 3 | | | | | |
+| 4 | | | | | |
+| 5 | | | | | |
+| 6 | | | | | |
+| 7 | | | | | |
+| 8 | | | | | |
+| 9 | | | | | |
+| 10 | | | | | |
+| 11 | | | | | |
+| 12 | | | | | |
+| 13 | | | | | |
+| 14 | | | | | |
+| 15 | | | | | |
+| 16 | | | | | |
+| 17 | | | | | |
+| 18 | | | | | |
+| 19 | | | | | |
+| 20 | | | | | |
+| 21 | | | | | |
+| 22 | | | | | |
+| 23 | | | | | |
+| 24 | | | | | |
+| 25 | | | | | |
+| 26 | | | | | |
+| 27 | | | | | |
+| 28 | | | | | |
+| 29 | | | | | |
+| 30 | | | | | |

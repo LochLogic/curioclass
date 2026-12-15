@@ -20,7 +20,7 @@ For reading, cover the art and set aside the exit line. At the table hear the lo
 ## The ideas, at an adult's level
 
 - **An opinion names a place and a liking.** "A pot" names a place. "I would put our tree by the window. I like it there" adds the liking.
-- **A reason is a sentence the writer states.** In the reasons text it follows the word because or then. A child's own liking is said as their own and never as the writer's.
+- **A reason is a sentence the writer states.** In the reasons text the writer names each one: "Here is the first reason. Trees give us shaded places to rest." A child's own liking is said as their own and never as the writer's.
 - **Two texts on one topic need not say the same thing.** One tells why; the other tells what to do.
 
 ## The errors, in plain words

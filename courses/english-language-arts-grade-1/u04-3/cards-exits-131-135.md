@@ -5,126 +5,126 @@ unit: 4.3
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 131 to 135
+# Exit cards and key, section 4.3
 
-Most exits here use named pages of the unit's texts: reread those pages aloud and show the pictures listed. Print "invented for practice" in small letters at the foot of the day 135 bat card only. Plain black line drawings on white, thick lines, no shading, no printed words. Children do not read the cards; you read the lines aloud.
+Teacher copy. Keep keys covered. Draw the choices on the board in a mixed order and number them. Read each case and prompt aloud. Every child signals a choice at chest height on cue. Check each row before moving on. Collect drawings and writing. Visit all 30 desks once for spoken answers, using the lesson times. Record each part. Only the talk sample rotates. On the spelling ticket cover all models, read the complete sentence and repeat the target word.
 
-## Day 131 pages (s04-X131av2, RI.1.9)
+## Day 131
 
-Reread aloud page 1 of Nests Need Space and page 3 of Volunteers Build Bluebird Boxes. Show three pictures: young birds fed in a nest, beside a box wall with small steps; the nest picture twice; a hawk on a city ledge. Say: "Which paired picture fits the two pages?" Hear the day's rotating six.
+**s04-X131av2.** Reread aloud page 1 of Nests Need Space and page 3 of the bluebird box account. Show three pictures: young birds fed in a nest, beside a box wall with small steps; the nest picture twice; a hawk on a city ledge. Say: "Which paired picture fits the two pages?" Take every child's response.
 
-**Right answer:** The young birds in a nest beside the box wall with small steps.
+Key. The young birds in a nest beside the box wall with small steps. Watch for the nest picture twice (S) / the hawk on a city ledge (AA).
 
-## Day 131 pages (s04-X131bv2, RI.1.9)
+**s04-X131bv2.** The same two pages stay open; reread them if the child asks. Say: "What is one thing the pages share?" Take every child's response.
 
-The same two pages stay open; reread them if the child asks. Say: "What is one thing the pages share?" Hear the day's rotating six.
+Key. Both are about young birds and their nest home. Watch for both are pages (AA).
 
-**Right answer:** Both are about young birds and their nest home.
+**s04-X131cv2.** The same two pages stay open; reread them if the child asks. Say: "What is one difference in how the young birds get help?" Take every child's response.
 
-## Day 131 pages (s04-X131cv2, RI.1.9)
+Key. Nests Need Space says the parents bring the young food; the account says people cut small steps so baby birds can climb up to the hole. Watch for they are both about baby birds (S).
 
-The same two pages stay open; reread them if the child asks. Say: "What is one difference?" Hear the day's rotating six.
+**s04-X131d.** Show page 4 of Nests Need Space. Say: "A nest is in a place that causes a problem. What does a child do?" Take every child's response.
 
-**Right answer:** Nests Need Space says the parents bring the young food; the account says people cut small steps so baby birds can climb up to the hole.
+Key. Tells an adult. Watch for takes the nest down (AA).
 
-## Day 131 card (s04-X131d, RI.1.10)
+**Foundations.** Read "A green leaf fell off the tree."
 
-Show page 4 of Nests Need Space. Say: "A nest is in a place that causes a problem. What does a child do?" Hear the day's rotating six.
+**s04-X131f.** Write the word you hear. A green ____________ fell off the tree.
 
-**Right answer:** Tells an adult.
+Key. leaf Watch for lef (x).
 
-## Day 132 pages (s04-X132av2, RI.1.8)
+## Day 132
 
-Reread page 5 of A City Nest: Two Views aloud. Show three pictures: a clear sidewalk with a check mark, a nest on a ledge with a check mark, a hawk with a pigeon. Say: "Which picture shows what the people on this page want?" Hear the day's rotating six.
+**s04-X132av2.** Reread page 5 of A City Nest: Two Views aloud. Show three pictures: a clear sidewalk with a check mark, a nest on a ledge with a check mark, a hawk with a pigeon. Say: "Which picture shows what the people on this page want?" Take every child's response.
 
-**Right answer:** The clear sidewalk with a check mark: people need room to walk.
+Key. The clear sidewalk with a check mark: people need room to walk. Watch for the nest on a ledge with a check mark (AA) / the hawk with a pigeon (AA).
 
-## Day 132 pages (s04-X132bv2, RI.1.8)
+**s04-X132bv2.** Page 5 stays open; reread it if the child asks. Say: "What reason does this page give?" Take every child's response.
 
-Page 5 stays open; reread it if the child asks. Say: "What reason does this page give?" Hear the day's rotating six.
+Key. The street is too crowded with bird watchers, so people need room to walk. Watch for hawks hunt pigeons (C).
 
-**Right answer:** The street is too crowded with bird watchers, so people need room to walk.
+**s04-X132c.** Show pages 2 and 4 of A City Nest: Two Views. Say: "Which page is the side that wants the nest taken down?" Take every child's response.
 
-## Day 132 card (s04-X132c, RI.1.8)
+Key. Page 4. Watch for page 2 (x).
 
-Show pages 2 and 4 of A City Nest: Two Views. Say: "Which page is the side that wants the nest taken down?" Hear the day's rotating six.
+**Foundations.** Read "Dad brings in the mail."
 
-**Right answer:** Page 4.
+**s04-X132f.** Write the word you hear. Dad brings in the ____________.
 
-## Day 133 pages (s04-X133av2, RI.1.8)
+Key. mail Watch for mal (x).
 
-Reread aloud pages 3 and 5 of Nests Need Space. Show three pictures: a parent bird scared off as people come near, beside a tree with no holes; the same pictures under the wrong pages; a plain blue nest. Say: "Which paired-reason picture fits?" Hear the day's rotating six.
+## Day 133
 
-**Right answer:** Under stay back, the parent bird scared off; under nest boxes, the tree with no holes.
+**s04-X133av2.** Reread aloud pages 3 and 5 of Nests Need Space. Show three pictures: a parent bird scared off as people come near, beside a tree with no holes; the same pictures under the wrong pages; a plain blue nest. Say: "Which paired-reason picture fits?" Take every child's response.
 
-## Day 133 pages (s04-X133bv2, RI.1.8)
+Key. Under stay back, the parent bird scared off; under nest boxes, the tree with no holes. Watch for the same pictures under the wrong pages (C) / a plain blue nest (C).
 
-The same pages stay open; reread them if the child asks. Say: "Which reason goes with staying back from a nest?" Hear the day's rotating six.
+**s04-X133bv2.** The same pages stay open; reread them if the child asks. Say: "Which reason goes with staying back from a nest?" Take every child's response.
 
-**Right answer:** Getting too close can scare the parents away.
+Key. Getting too close can scare the parents away. Watch for there are few holes (C).
 
-## Day 133 pages (s04-X133cv2, RI.1.8)
+**s04-X133cv2.** The same pages stay open; reread them if the child asks. Say: "Which reason goes with building nest boxes?" Take every child's response.
 
-The same pages stay open; reread them if the child asks. Say: "Which reason goes with building nest boxes?" Hear the day's rotating six.
+Key. There are few holes for birds like bluebirds. Watch for getting close scares the parents (C).
 
-**Right answer:** There are few holes for birds like bluebirds.
+**s04-X133d.** Show page 3 of A City Nest: Two Views. Say: "Some bird watchers say it is great to see the hawks. Which side are they on?" Take every child's response.
 
-## Day 133 card (s04-X133d, RI.1.8)
+Key. The side that wants the nest left up. Watch for the side that takes the nest down (C).
 
-Show page 3 of A City Nest: Two Views. Say: "Some bird watchers say it is great to see the hawks. Which side are they on?" Hear the day's rotating six.
+**Foundations.** Read "The dog wags its tail."
 
-**Right answer:** The side that wants the nest left up.
+**s04-X133f.** Write the word you hear. The dog wags its ____________.
 
-## Day 134 pages (s04-X134av2, RI.1.8)
+Key. tail Watch for tal (x).
 
-Reread aloud the first part of page 4 of Nests Need Space. Show three pictures: a nest with eggs beside a law book, young birds fed in a nest, a child painting. Say: "Which picture shows a useful reason to leave nests alone?" Hear the day's rotating six.
+## Day 134
 
-**Right answer:** The nest with eggs beside the law book.
+**s04-X134av2.** Reread aloud the first part of page 4 of Nests Need Space. Show three pictures: a nest with eggs beside a law book, young birds fed in a nest, a child painting. Say: "Which picture shows a useful reason to leave nests alone?" Take every child's response.
 
-## Day 134 pages (s04-X134bv2, RI.1.8)
+Key. The nest with eggs beside the law book: wild birds are protected by law. Watch for young birds fed in a nest (C) / a child painting (AA).
 
-The page stays open; reread it if the child asks. Say: "Which words on the page tell why we leave nests alone?" Hear the day's rotating six.
+**s04-X134bv2.** The page stays open; reread it if the child asks. Say: "Which words on the page tell why we leave nests alone?" Take every child's response.
 
-**Right answer:** "Most wild birds are protected by law." (The against the law line also counts.)
+Key. "Most wild birds are protected by law." (The against the law line also counts.) Watch for There is another reason to leave nests alone. (C).
 
-## Day 134 card (s04-X134c, RI.1.8)
+**s04-X134c.** Say: "Two children answer a classmate. The classmate says the nest should stay because the young need it. Child one says: I like hawks. Child two says: You said the young need the nest. Which child says the classmate's reason back?" Take every child's response.
 
-Say: "Two children answer a classmate. The classmate says the nest should stay because the young need it. Child one says: I like hawks. Child two says: You said the young need the nest. Which child says the classmate's reason back?" Hear the day's rotating six.
+Key. Child two. Watch for child one (x).
 
-**Right answer:** Child two.
+**s04-X134d.** Show pages 2 and 3 of A City Nest: Two Views. Say: "One side says the nest should stay. Say one reason that side gives." Take every child's response.
 
-## Day 134 card (s04-X134d, RI.1.8)
+Key. Any reason on pages 2 and 3 (the young need the nest as they grow; the tall building is like a tree; food is easy to find). Watch for the nest is made of sticks (C).
 
-Show pages 2 and 3 of A City Nest: Two Views. Say: "One side says the nest should stay. Say one reason that side gives." Hear the day's rotating six.
+**s04-X134e.** Show pages 4 and 5 of A City Nest: Two Views. Say: "One side says the nest should come down. Say one reason that side gives." Take every child's response.
 
-**Right answer:** Any reason on pages 2 and 3 (the young need the nest as they grow; the tall building is like a tree; food is easy to find).
+Key. Any reason on pages 4 and 5 (bits of the nest fall on the sidewalk; the street is crowded; people need room to walk). Watch for a hawk stands beside the nest (C).
 
-## Day 134 card (s04-X134e, RI.1.8)
+**Foundations.** Read "Find a seat by the door."
 
-Show pages 4 and 5 of A City Nest: Two Views. Say: "One side says the nest should come down. Say one reason that side gives." Hear the day's rotating six.
+**s04-X134f.** Write the word you hear. Find a ____________ by the door.
 
-**Right answer:** Any reason on pages 4 and 5 (bits of the nest fall on the sidewalk; the street is crowded; people need room to walk).
+Key. seat Watch for set (x).
 
-## Day 135 card (s04-X135a, L.1.4a)
+## Day 135
 
-This card is invented for practice. Show the card and read it aloud: "Page A: At the park, a bat hangs from a branch. Page B: At the park, a child swings a bat at a ball." Show three pictures: a bat animal beside a bat for hitting a ball, two bat animals, two bats for hitting a ball. Say: "Which pair of pictures shows the two meanings of bat?" Hear the day's rotating six.
+**s04-X135a.** This card is invented for practice. Show the card and read it aloud: "Page A: At the park, a bat hangs from a branch. Page B: At the park, a child swings a bat at a ball." Show three pictures: a bat animal beside a bat for hitting a ball, two bat animals, two bats for hitting a ball. Say: "Which pair of pictures shows the two meanings of bat?" Take every child's response.
 
-**Right answer:** A bat animal beside a bat for hitting a ball.
+Key. A bat animal beside a bat for hitting a ball. Watch for two bat animals (E) / two bats for hitting a ball (E).
 
-## Day 135 pages (s04-X135bv2, RI.1.9)
+**s04-X135bv2.** Reread aloud the second part of the fourth page of Nests Need Space and the second page of the bluebird box account. Say: "What is one thing the pages share?" Take every child's response.
 
-Reread aloud the second part of page 4 of Nests Need Space and page 2 of Volunteers Build Bluebird Boxes. Say: "What is one thing the pages share?" Hear the day's rotating six.
+Key. In both, grown-ups do a job that helps birds. Watch for the pages are different (AA).
 
-**Right answer:** In both, grown-ups do a job that helps birds.
+**s04-X135cv2.** The same two pages stay open; reread them if the child asks. Say: "What is one difference?" Take every child's response.
 
-## Day 135 pages (s04-X135cv2, RI.1.9)
+Key. On the nest page an adult asks a wildlife office what to do; on the account page the staff cut and drill wood for nest boxes. Watch for both have grown-ups (S).
 
-The same two pages stay open; reread them if the child asks. Say: "What is one difference?" Hear the day's rotating six.
+**s04-X135d.** Same card as stem a stays in view. Say: "Which words on page A tell you what kind of bat it is?" Take every child's response.
 
-**Right answer:** On the nest page an adult asks a wildlife office what to do; on the account page the staff cut and drill wood for nest boxes.
+Key. Hangs from a branch. Watch for at the park (x).
 
-## Day 135 card (s04-X135d, L.1.4a)
+**Foundations.** Read "Put the cups on the tray."
 
-Same card as stem a stays in view. Say: "Which words on page A tell you what kind of bat it is?" Hear the day's rotating six.
+**s04-X135f.** Write the word you hear. Put the cups on the ____________.
 
-**Right answer:** Hangs from a branch.
+Key. tray Watch for tra (x).

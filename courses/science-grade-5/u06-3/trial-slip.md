@@ -23,7 +23,7 @@ Cloudiness category or range: ______ Unresolved reason: __________
 
 Observed problem, or none recorded: _____________________________
 
-My actual controlled action: __________________________________
+My action or records-only status: __________________________________
 
-Keep this slip even when a trial fails.
+Keep this slip even when a trial fails. Check each slip alone after cleanup.
 Do not replace actual data with supplied backup.

@@ -8,7 +8,7 @@ credit: ours
 
 # Statement cards (day 101)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Pairs sort each card: the record shows it, or it goes beyond the record. Use a table of 10 spring rows for the town of Dunmere: 7 windy rows, 3 calm rows.
+Invented for practice. Show one finger for the first choice and two for the second. the record shows it, or it goes beyond the record. Use a table of 10 spring rows for the town of Dunmere: Tuesday windy, Wednesday calm, six more windy and two more calm.
 
 ## The cards
 
@@ -23,6 +23,6 @@ Each card says "invented for practice" in small letters at the bottom. Plain lin
 
 ## The sort
 
-Shows: cards ______. Goes beyond: cards ______.
+Write the card numbers on your student page.
 
 One odd day is not a season.
