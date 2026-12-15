@@ -12,3 +12,5 @@ A teacher-held sheet for the check. It prints the day 139 question in large type
 ## What it prints
 
 The question "Where should the mobile hang?" in large type, and lined space. Nothing else: no boxes, no frame, no sample, no view. The teacher reads the two views aloud twice from the item before the sitting.
+
+Allow two minutes for reading and 18 for writing, including up to nine two-minute dictations to one scribe.
