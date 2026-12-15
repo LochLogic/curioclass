@@ -15,3 +15,5 @@ Print one for each child, one side. The class uses three colors or three marks: 
 | Narrator (N) | ____________________ | ____________________ |
 | Writer (W) | ____________________ | ____________________ |
 | Me | ____________________ | because ____________________ |
+
+Show the label first. Write the four views alone before sharing your view.

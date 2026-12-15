@@ -26,3 +26,5 @@ Print one strip for each child, cut apart and kept at the desk. It is made once.
 My own pair, found in my draft:
 
 one ____________________ more than one ____________________
+
+Use this strip while editing. Put it away before the ticket.
