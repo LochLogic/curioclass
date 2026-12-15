@@ -13,6 +13,10 @@ Teacher only. Print separately from child materials. Use shown, shown with help 
 Q9 is one response. Its claim, evidence, organization and source-support rows refer to that same work. The child writes no additional answers for those component labels. Accept equivalent supported wording throughout.
 
 
+In Warm-up, scan recall before giving reminders. Keep retrieval unscored. In Together, check every response against the named record before proceeding. Use one private cue for the next repair. Mark each independent exit after collection.
+
+For day 103 check the focus sort privately. Return group marks in Groups. Judge only the assigned fresh component, with a written cue the same day. Keep unmatched gaps open.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 98
@@ -42,6 +46,9 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
 - **F98-4** asks: Made-up garden notice, 2026: volunteers meet monthly. Underline evidence of present activity.
   - Answer: Volunteers meet monthly in 2026.
   - Wrong: The garden group vanished. (error M, Cold answer check: Volunteers meet monthly in 2026)
+- **P98-R** asks: Recall one current activity and its community from yesterday's public notices.
+  - Answer: Alaska Native advocacy, Native Hawaiian education or Puerto Rican archives.
+  - Wrong: All these communities vanished. (error M, Use a reminder only. Keep retrieval unscored)
 
 ## Day 99
 
@@ -70,6 +77,9 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
 - **F99-4** asks: Made-up shop opened in 1958. Mark its year on the line.
   - Answer: The eighth mark after 1950.
   - Wrong: Halfway along the line. (error x, Use equal gaps for equal years)
+- **P99-R** asks: What distance did one bar represent on yesterday's practice route?
+  - Answer: 25 kilometers.
+  - Wrong: 100 kilometers. (error x, Use a reminder only. Keep retrieval unscored)
 
 ## Day 100
 
@@ -102,6 +112,9 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
 - **F100-6** asks: Made-up notice: Exhibitors gain stalls; readers lose quiet space. Underline the group losing something.
   - Answer: Readers lose quiet space.
   - Wrong: All groups gained equally. (error R, Cold answer check: Readers lose quiet space)
+- **P100-R** asks: What did the Oregon agreement settle between Britain and the United States?
+  - Answer: A boundary between their national claims.
+  - Wrong: It established everyone's consent. (error B, Use a reminder only. Keep retrieval unscored)
 
 ## Day 101
 
@@ -136,6 +149,9 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
 - **F101-6** asks: Made-up notice: Dancers gain a stage; readers lose quiet space. Match the loss to its group.
   - Answer: Readers lose quiet space.
   - Wrong: Every group gains equally. (error R, Cold answer check: Readers lose quiet space)
+- **P101-R** asks: Recall one sign of continuing government on the Confederated Tribes' page.
+  - Answer: A council, laws or a tribal court.
+  - Wrong: Their government disappeared. (error M, Use a reminder only. Keep retrieval unscored)
 
 ## Day 102
 
@@ -254,5 +270,11 @@ Q9 is one response. Its claim, evidence, organization and source-support rows re
 - **P103-group-continuity** asks: Made-up garden schedule, 2026: volunteers meet weekly. Circle the date and underline the activity.
   - Answer: 2026; volunteers meet weekly.
   - Wrong: The garden group no longer exists. (error M, Cold answer check: 2026; volunteers meet weekly)
+- **P103-group-force** asks: One passenger chose to travel. Another was forced to go. Mark the choice and force words.
+  - Answer: Chose shows choice. Forced shows force.
+  - Wrong: Both chose to travel. (error I, Cold check: Chose shows choice. Forced shows force)
+- **P103-group-division** asks: Settlers in Kansas disagreed about allowing slavery. Mark the place and the group.
+  - Answer: Kansas is the place. Settlers are the group.
+  - Wrong: Kansas is the group. (error x, Cold check: Kansas is the place. Settlers are the group)
 
 <!-- end keys -->

@@ -12,6 +12,8 @@ Teacher only. Keep separate from student printing.
 
 Shown: the child demonstrates the component independently. Shown with help: content prompting was needed. Not yet seen: no usable evidence or a contradiction after access support. Leave unobserved work blank. Neutral reading, exact scribing and home-language rehearsal alone are access. Record content help separately. Retrieval receives descriptive feedback, without a grade. Never average components.
 
+In Warm-up, scan recall before giving reminders. Keep retrieval unscored. In Together, check every response against the named record before proceeding. Use one private cue for the next repair. Mark each independent exit after collection.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 80
@@ -38,6 +40,9 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 - **P80-5** asks: Name evidence another reader needs for one posted question.
   - Answer: A route record for travel, a dated border record for borders, or an affected nation account for effects.
   - Wrong: My favorite color proves the answer. (error U, Cold-solved task-specific misconception. Accept equivalent supported wording)
+- **P80-6** asks: Replace the vague words in one question with its focus words.
+  - Answer: Keeps the question and narrows it to the assigned topic. Accept equivalent wording.
+  - Wrong: How did things change? (error U, The reader still lacks a topic to investigate)
 
 ## Day 81
 
@@ -74,6 +79,12 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 - **K81-1** asks: What does admission change?
   - Answer: It makes a state a member of the United States.
   - Wrong: It only opens a new road. (error A, Cold-solved task-specific misconception. Accept equivalent supported wording)
+- **P81-5** asks: Label each picture with the action it shows.
+  - Answer: The coin means purchase. The new name on the list of states means admission.
+  - Wrong: Coin, admission. (error A, Treats payment as state membership)
+- **P81-R** asks: Name one people whose homeland appeared beside the Oregon claim.
+  - Answer: Cayuse, Umatilla or Walla Walla.
+  - Wrong: The map was empty. (error L, Use a reminder only. Keep retrieval unscored)
 
 ## Day 82
 
@@ -101,6 +112,12 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 - **P82-3** asks: Underline the detail showing that land was ceded.
   - Answer: The Osage Nation describes treaties ceding its land after the Louisiana Purchase.
   - Wrong: The new map proves the land was empty. (error L, Cold-solved task-specific misconception. Accept equivalent supported wording)
+- **P82-4** asks: Add a land detail from the named source and a limit to the claim.
+  - Answer: Link the later land treaties to Osage land and state what remains unknown. Accept any supported limit.
+  - Wrong: The purchase alone tells us all the later land terms. (error B, Treats the outside agreement as enough evidence of later land agreements)
+- **P82-R** asks: What does admitting a state change?
+  - Answer: A state becomes a member of the United States.
+  - Wrong: It buys another country's claim. (error A, Use a reminder only. Keep retrieval unscored)
 
 ## Day 83
 
@@ -134,5 +151,8 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 - **P83-4** asks: Choose one detail that supports the claim that transport affects people.
   - Answer: The historian describes Oneida land loss or displacement; the road caption describes freight movement.
   - Wrong: A bigger border proves everyone benefited. (error C, Cold-solved task-specific misconception. Accept equivalent supported wording)
+- **P83-R** asks: Recall one river activity from the Confederated Tribes' account.
+  - Answer: Fishing, trading or traveling on the rivers.
+  - Wrong: No one used the rivers. (error L, Use a reminder only. Keep retrieval unscored)
 
 <!-- end keys -->

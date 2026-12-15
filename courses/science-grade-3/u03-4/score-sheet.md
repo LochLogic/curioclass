@@ -8,6 +8,8 @@ credit: ours
 
 # Score sheet, 12 points (days 55 to 57)
 
+Keep a separate copy for each child. Return only the feedback checklists on day 58. Give back the scored work on day 59.
+
 Score the fresh work from days 55, 56 and 57 (items 1, 2 and 3), outside lesson minutes. Award a point only when its complete look-for is there. Beside each point, record the revised day 53 portfolio record as repair evidence: shown or not yet. The repair mark is a separate mark, not the score.
 
 | Item | Look-for | End item | Point | Repair mark, not the score |

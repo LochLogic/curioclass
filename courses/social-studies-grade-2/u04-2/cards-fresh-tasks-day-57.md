@@ -17,8 +17,8 @@ Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public doma
 
 ## Group 2: two country cards (invented)
 
-**Country Wen:** A library and a lighthouse. The group matches the library and the lighthouse each to the picture of what it is for. The king's job passes in his family. The king opens the harvest fair, and a council the king picks plans the roads.
-**Country Oba:** Voters mark ballots for a leader. The group sorts Oba under voting and Wen under not voting.
+**Country Wen:** A library and a lighthouse. Match the buildings to these pictures, a ship safe at the coast and a child reading. The king's job passes in his family. The king opens the harvest fair, and a council the king picks plans the roads.
+**Country Oba:** Voters mark ballots for a leader. Sort Wen and Oba by how leaders are chosen.
 
 ## Group 3: three model labels
 
@@ -26,8 +26,21 @@ Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public doma
 
 ## Group 4: Source Card E and a claim
 
-**Source Card E:** A picture of a drum in a window. Credit: "Made by Curio Class", the date line is missing. **Say:** "The card does not say when." The group rebuilds a claim: "I think ___ because ___. Source Card E shows ___, made by ___."
+**Source Card E:** A picture of a drum in a window. Credit: "Made by Curio Class", the date line is missing. Check the date line. The group rebuilds a claim: "I think ___ because ___. Source Card E shows ___, made by ___."
+
+## On your own
+
+Keep these four cases covered during Groups. Each child uses only the matching case. Record the response on the student page.
+
+1. Mangoes. Order these people along the route. A market seller displays mangoes. A cook cuts mangoes. A grower picks mangoes. A boat crew carries crates of mangoes.
+2. Match the clinic and fire tower to their purposes. One picture shows smoke spotted early from above the trees. The other shows a nurse caring for a child.
+3. Bamboo chair. Made in the Philippines. Sold in Germany. Slide a counter and explain one reason for the purchase.
+4. Source Card F. A photograph shows a kite with a price tag in a shop window. Made by Curio Class. Date __________. Use the claim strip.
 
 ## Key (teacher)
+
+Check the independent work separately. For mangoes look for grower, crew, seller and cook in order. Match clinic with care and tower with early warning. The chair goes from the Philippines to Germany with a possible reason such as the maker's skill. Accept a claim supported by the kite photo, naming Source Card F and Curio Class. No date is given.
+
+
 
 Group 1: the island is one country; the chain has four different people, the farmer the maker. Group 2: the library so people can read and borrow books, the lighthouse so ships can find the coast safely, the council runs the government; Oba under voting, Wen not (the king's job passes in the family and the king picks the council). Group 3: kettle Ghana to Spain, mat Chile to Japan, service Brazil to Canada; the service is the song-writing. Group 4: a reason, the named card, the maker, and the date unknown.

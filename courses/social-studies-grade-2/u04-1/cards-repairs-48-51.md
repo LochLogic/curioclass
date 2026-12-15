@@ -17,7 +17,7 @@ Every card prints "invented for practice" where it is made up. Plain black line 
 ## Kelda island pair (error B, day 49 small group)
 
 **Picture:** The Kelda two-map pair, used as a repair. The child points to the key line, then to a border.
-**Say:** "Read the key: the dashed line is a border." Pip: "The map with more colors shows the borders."
+**Say:** "Read each key. The border is dashed on the first map and thick on the second." Pip: "The map with more colors shows the borders."
 
 ## Chess Club and Country Lune (error C, day 50)
 
@@ -56,4 +56,4 @@ Every card prints "invented for practice" where it is made up. Plain black line 
 
 ## Key (teacher)
 
-Each repair names its letter and its right idea as above. The retrieval gap (grade 1 rules and elected leaders, a class rule beside a public rule, a leader chosen by voting matched to its election card) is met in the day 49 Return part when more than a third missed.
+Each repair names its letter and its right idea as above. The retrieval gap (grade 1 rules and elected leaders, a class rule beside a public rule, a leader chosen by voting matched to its election card) is met in the day 49 Warm-up when more than a third missed.

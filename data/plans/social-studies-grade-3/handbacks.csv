@@ -100,32 +100,32 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s03-Q1b s03-Q2b s03-Q3b s03-Q4 s03-Q5b s03-Q6b s03-Q7b s03-Q8b,Grouped,18,,"Three six-minute routes for choice, money and institutions. Provide written component cues. The claims turn is routed from day 65."
 67,68,s03-F68a s03-F68b s03-F68c s03-F68d s03-F68e s03-F68f s03-F68g s03-F68h s03-F68i s03-F68j s03-F68k,Fresh,10,,each child does one new item from the redo bank on the component they missed; not scored
 68,69,s03-F68a s03-F68b s03-F68c s03-F68d s03-F68e s03-F68f s03-F68g s03-F68h s03-F68i s03-F68j s03-F68k,Hand back,2,,the day 68 redo cards come back with a written note before the check starts
-82,83,s04-E82 s04-E82b s04-P82a s04-P82b s04-P82c s04-P82d,Return,5,,the more-missed of C and L from E82
-83,84,s04-E83 s04-E83b s04-P83a s04-P83b s04-P83c s04-P83d s04-P83e s04-P83f,Return,5,,the more-missed of G and O from E83
-84,85,s04-E84 s04-E84b s04-P84a s04-P84b s04-P84c s04-P84d s04-P84e,Return,5,F,F from E84: two named governments compared; the E83 leftovers go to a side table
-85,86,s04-E85 s04-E85b s04-P85a s04-P85b s04-P85c s04-P85d s04-P85e s04-P85f,Retrieval,0,,the day 85 written feedback is returned and read before the supporting-question check; not redone
-72,87,s04-E72 s04-E72b,Feedback,5,R,the written feedback on the saved day 72 exit (a named group and a reason) is returned and read
-88,89,s04-Q1 s04-Q1b s04-Q2 s04-Q3 s04-Q3b s04-Q4 s04-Q4b s04-Q5 s04-Q5b s04-Q6 s04-Q6b s04-Q7 s04-Q7b s04-Q7c s04-Q7d s04-Q7e s04-Q7f s04-Q8 s04-Q8b s04-Q8c s04-Q9 s04-Q9b,Feedback,5,,the day 88 answer sheets and scored records; each child reads the note and the letter if there is one; the biggest gap is marked
-88,89,s04-Q1 s04-Q1b s04-Q2 s04-Q3 s04-Q3b s04-Q4 s04-Q4b s04-Q5 s04-Q5b s04-Q6 s04-Q6b s04-Q7 s04-Q7b s04-Q7c s04-Q7d s04-Q7e s04-Q7f s04-Q8 s04-Q8b s04-Q8c s04-Q9 s04-Q9b,Grouped,24,,"at most four groups of at most eight by the largest gaps, six minutes each and one minute to move; one letter each"
-88,89,s04-F89a s04-F89b s04-F89c s04-F89d s04-F89e s04-F89f s04-F89g s04-F89h s04-F89i s04-F89j s04-F89k s04-F89l s04-F89m s04-F89n s04-F89o s04-F89p s04-F89q s04-F89r,Fresh,10,,each child does one new item from the redo bank on the component they missed; Q8 for those with H or V; not scored
-86,87,s04-E86 s04-E86b s04-P86a s04-P86b s04-P86c s04-P86d s04-P86e s04-P86g s04-P86h s04-P86i,Feedback,0,H,"the day 86 slips, check card and claim are returned with the written note and read with the day 72 notes; H and V go to the day 89 claims group; a missing check card gets its unscored retry in round 1"
-87,89,s04-P87a s04-P87b s04-P87c s04-P87d s04-P87e s04-E87 s04-E87b,Feedback,0,T,the day 87 review sheet and exit are returned with the day 88 note; T goes to the day 89 map group
+82,83,s04-E82 s04-E82b s04-P82a s04-P82b s04-P82c s04-P82d,warm-up,5,,C or L from day 82. Restore the grazing link.
+83,84,s04-E83 s04-E83b s04-P83a s04-P83b s04-P83c s04-P83d s04-P83e s04-P83f,warm-up,5,,G or O from day 83. Match nation and continuing contribution.
+84,85,s04-E84 s04-E84b s04-P84a s04-P84b s04-P84c s04-P84d s04-P84e,warm-up,5,F,F from day 84. Earlier G or O goes to the group during On your own.
+85,86,s04-E85 s04-E85b s04-P85a s04-P85b s04-P85c s04-P85d s04-P85e s04-P85f,warm-up,0,,Return day 85 written feedback before the question check. Q and E go to day 89.
+72,87,s04-E72 s04-E72b,warm-up,5,R,the written feedback on the saved day 72 exit (a named group and a reason) is returned and read
+88,89,s04-Q1 s04-Q1b s04-Q2 s04-Q3 s04-Q3b s04-Q4 s04-Q4b s04-Q5 s04-Q5b s04-Q6 s04-Q6b s04-Q7 s04-Q7b s04-Q7c s04-Q7d s04-Q7e s04-Q7f s04-Q8 s04-Q8b s04-Q8c s04-Q9 s04-Q9b,feedback,5,,the day 88 answer sheets and scored records; each child reads the note and the letter if there is one; the biggest gap is marked
+88,89,s04-Q1 s04-Q1b s04-Q2 s04-Q3 s04-Q3b s04-Q4 s04-Q4b s04-Q5 s04-Q5b s04-Q6 s04-Q6b s04-Q7 s04-Q7b s04-Q7c s04-Q7d s04-Q7e s04-Q7f s04-Q8 s04-Q8b s04-Q8c s04-Q9 s04-Q9b,repair,24,,"Four rounds, five minutes on returned work plus one for transition per round. Keep redo materials covered."
+88,89,s04-F89a s04-F89b s04-F89c s04-F89d s04-F89e s04-F89f s04-F89g s04-F89h s04-F89i s04-F89j s04-F89k s04-F89l s04-F89m s04-F89n s04-F89o s04-F89p s04-F89q s04-F89r,own,10,,"One fresh component per child, alone. Collect it as the exit. Return with a note on day 90."
+86,87,s04-E86 s04-E86b s04-P86a s04-P86b s04-P86c s04-P86d s04-P86e s04-P86g s04-P86h s04-P86i,warm-up,0,H,"Return feedback on the check, claim and Exit box. Retry missing links in guided review. H and V go to review and day 89."
+87,89,s04-P87a s04-P87b s04-P87c s04-P87d s04-P87e s04-E87 s04-E87b,feedback,0,T,the day 87 review sheet and exit are returned with the day 88 note; T goes to the day 89 map group
 89,90,s04-F89a s04-F89b s04-F89c s04-F89d s04-F89e s04-F89f s04-F89g s04-F89h s04-F89i s04-F89j s04-F89k s04-F89l s04-F89m s04-F89n s04-F89o s04-F89p s04-F89q s04-F89r,Retrieval,0,,"the day 89 redo is returned with the written note; read, not redone; never scored"
 61,62,s03-E61 s03-E61b,Warm-up,5,P,Trace a buyer need or local work. Meet the other group during On your own.
 62,63,s03-E62 s03-E62b,Warm-up,5,I,Trace the worker or the supplier. Combine remaining needs with country report support.
 63,64,s03-E63 s03-E63b s03-E63c,Warm-up,5,R,Repair location or scope. Take the other group during On your own.
 64,65,s03-E64 s03-P64a s03-P64b s03-P64d,Warm-up,5,K,Return the comparison and repair evidence or scope. Take the other group during On your own.
 65,66,s03-E65 s03-P65b s03-P65c s03-P65d,Warm-up,2,J,Return the written cues and check the place limit. Continue reading cues in Together.
-72,73,s04-E72 s04-E72b,Retrieval,5,R,"Hand back day 72's exit tickets and the written task, each with a mark. Review (grade 2): who made it, and when. Pairs read the Seed Pot Rec (row rebuilt from the day file)"
-73,74,s04-E73 s04-E73b,Return,5,D,"Hand back day 73's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on the mor (row rebuilt from the day file)"
-74,75,s04-E74 s04-E74b,Return,5,,"Hand back day 74's exit tickets and the written task, each with a mark. Review (day 7): the legend trace. Show the fresh map (a made-up isla (row rebuilt from the day file)"
-75,76,s04-E75a s04-E75b,Return,5,A,"Hand back day 75's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on the mor (row rebuilt from the day file)"
-76,77,s04-E76,Return,5,,"Hand back day 76's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on the mos (row rebuilt from the day file)"
-77,78,s04-E77 s04-E77b,Return,5,,"Hand back day 77's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on the mos (row rebuilt from the day file)"
-78,79,s04-E78 s04-E78b,Return,5,I,"Hand back day 78's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on the mor (row rebuilt from the day file)"
-79,80,s04-E79 s04-E79b,Return,5,J,"Hand back day 79's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on error J (row rebuilt from the day file)"
-80,81,s04-E80 s04-E80b,Return,5,B,"Hand back day 80's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on error B (row rebuilt from the day file)"
-81,82,s04-E81 s04-E81b,Return,5,C,"Hand back day 81's exit tickets and the written task, each with a mark: shown, shown with help or not yet seen. Then five minutes on the mor (row rebuilt from the day file)"
+72,73,s04-E72 s04-E72b,warm-up,3,R,Day 72 R or K after two minutes of Seed Pot retrieval. Save the exit for day 87.
+73,74,s04-E73 s04-E73b,warm-up,5,D,Address the larger D or M gap using maker and limits.
+74,75,s04-E74 s04-E74b,warm-up,5,,Return the day 74 exit. Trace the key from check 1. Take D or M during On your own.
+75,76,s04-E75a s04-E75b,warm-up,5,A,A or T from day 75. Use the island key and the distinction between an area and one place.
+76,77,s04-E76,warm-up,5,,"C, J or L from day 76. Link a river practice to the place."
+77,78,s04-E77 s04-E77b,warm-up,5,,"K, C or L from day 77. Trace present work and expected harvest."
+78,79,s04-E78 s04-E78b,warm-up,5,I,I or P from day 78. Forced removal or the people who stayed.
+79,80,s04-E79 s04-E79b,warm-up,5,J,J from day 79. Compare the two nations' accounts.
+80,81,s04-E80 s04-E80b,warm-up,5,B,B from day 80. Trace the river band and the state line.
+81,82,s04-E81 s04-E81b,warm-up,5,C,C or J from day 81. Link the shore to work or limit the claim.
 60,66,s03-P60a s03-P60b,Independent,10,H,"Use the day 60 cue to revise. Only the revised fresh day 66 record supplies Q9, Q9b and Q9c."
 65,68,s03-E65 s03-P65a,Grouped,6,K,the K group: link two fresh details to a claim and retry (row restored from a transcript 2026-11-21)
 90,91,s05-E90 s05-E90b s05-P90a s05-P90b s05-P90c s05-P90d,Return,5,Y,the Y group: a fresh question card; pairs name a group it touches and why
@@ -239,22 +239,22 @@ from_day,to_day,what,where,minutes,error,note
 63,64,s03-P63a s03-P63b s03-P63c s03-P63d,Warm-up,0,,practice page back from the folder with one written note; no talk time
 64,65,s03-P64c,Warm-up,0,,practice page back from the folder with one written note; no talk time
 67,68,s03-Q1c s03-Q2c s03-Q3c s03-Q5c s03-Q6c s03-Q6d s03-Q7c s03-Q8c s03-Q9 s03-Q9b s03-Q9c s03-Q10 s03-Q11,Feedback,0,,scored from the packet after class; the one note per child covers these parts too
-73,74,s04-P73a s04-P73b s04-P73c s04-P73d s04-P73e s04-P73f s04-P73g,Return,0,,practice page back from the folder with one written note; no talk time
-74,75,s04-P74a s04-P74b s04-P74c s04-P74d s04-P74e,Return,0,,practice page back from the folder with one written note; no talk time
-75,76,s04-P75a s04-P75b s04-P75c s04-P75d s04-P75e,Return,0,,practice page back from the folder with one written note; no talk time
-76,77,s04-P76a s04-P76b s04-P76c s04-P76d,Return,0,,practice page back from the folder with one written note; no talk time
-77,78,s04-P77a s04-P77b s04-P77c s04-P77d,Return,0,,practice page back from the folder with one written note; no talk time
-78,79,s04-P78a s04-P78b s04-P78c s04-P78d,Return,0,,practice page back from the folder with one written note; no talk time
-79,80,s04-P79a s04-P79b s04-P79c,Return,0,,practice page back from the folder with one written note; no talk time
-80,81,s04-P80a s04-P80b s04-P80c s04-P80d,Return,0,,practice page back from the folder with one written note; no talk time
-81,82,s04-P81a s04-P81b s04-P81c s04-P81d,Return,0,,practice page back from the folder with one written note; no talk time
-72,73,s04-P72a s04-P72b s04-P72c s04-P72d s04-P72e s04-P72f s04-P72g s04-P72h,Retrieval,0,,practice page back from the folder with one written note; no talk time
-86,87,s04-P86f,Feedback,0,,practice page back from the folder with one written note; no talk time
+73,74,s04-P73a s04-P73b s04-P73c s04-P73d s04-P73e s04-P73f s04-P73g,warm-up,0,,Return marked practice with a written note at the opening.
+74,75,s04-P74a s04-P74b s04-P74c s04-P74d s04-P74e,warm-up,0,,Return marked practice with a written note at the opening.
+75,76,s04-P75a s04-P75b s04-P75c s04-P75d s04-P75e,warm-up,0,,Return marked practice with a written note at the opening.
+76,77,s04-P76a s04-P76b s04-P76c s04-P76d,warm-up,0,,Return marked practice with a written note at the opening.
+77,78,s04-P77a s04-P77b s04-P77c s04-P77d,warm-up,0,,Return marked practice with a written note at the opening.
+78,79,s04-P78a s04-P78b s04-P78c s04-P78d,warm-up,0,,Return marked practice with a written note at the opening.
+79,80,s04-P79a s04-P79b s04-P79c,warm-up,0,,Return marked practice with a written note at the opening.
+80,81,s04-P80a s04-P80b s04-P80c s04-P80d,warm-up,0,,Return marked practice with a written note at the opening.
+81,82,s04-P81a s04-P81b s04-P81c s04-P81d,warm-up,0,,Return marked practice with a written note at the opening.
+72,73,s04-P72a s04-P72b s04-P72c s04-P72d s04-P72e s04-P72f s04-P72g s04-P72h,warm-up,0,,Return marked practice with a written note at the opening.
+86,87,s04-P86f,warm-up,0,,Spoken partner restatement on day 86. Return any listening note with the written work. No paper response required.
 69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E3 sc1-E3b sc1-E3c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
 69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E3 sc1-E3b sc1-E3c,Groups,20,,"groups by the largest gap, one letter each; fresh cards"
 70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Feedback,0,,same note as day 69: one circled idea and one sentence on the sheet
 70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Groups,0,,heard in the same groups; the economics and claim groups use these results
-71,72,sc1-X71 sc1-X71b,Retrieval,0,,the day 71 slips come back as the pairs settle; heard marks from the groups stay on the record
+71,72,sc1-X71 sc1-X71b,warm-up,0,,Return the day 71 slips during Rain Map retrieval. Keep map-key needs for day 75.
 122,124,sc2-E1 sc2-E1b sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
 122,124,sc2-E1 sc2-E1b sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Groups,15,,"groups by the largest gap, one letter each; fresh cards"
 123,124,sc2-E3 sc2-E3b sc2-E3c sc2-E4 sc2-E4b sc2-E4c,Feedback,0,,same note as day 122: one circled idea and one sentence
