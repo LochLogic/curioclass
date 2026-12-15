@@ -1,0 +1,28 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,On your own,5,,"A. After sink turns, compare pride and drying."
+1,2,s01-X1b,On your own,,A,"A. After sink turns, compare pride and drying."
+1,2,s01-X1c,On your own,,,"A. After sink turns, compare pride and drying."
+2,3,s01-X2a,Warm-up,5,,C. Return together for the bell. Revisit timing during On your own.
+2,3,s01-X2b,Warm-up,,,C. Return together for the bell. Revisit timing during On your own.
+2,3,s01-X2c,Warm-up,,C,C. Return together for the bell. Revisit timing during On your own.
+3,4,s01-X3a,On your own,5,B,B. Keep covered until every wash is complete.
+3,4,s01-X3b,On your own,,,B. Keep covered until every wash is complete.
+4,5,s01-X4a,Rehearse,1,,Return face down in final minute. D repair in day 13 groups.
+4,5,s01-X4b,Rehearse,,,Return face down in final minute. D repair in day 13 groups.
+5,13,s01-E1a,Groups,8,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E1b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E1c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2d,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3d,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E4a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E4b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E4c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E5a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E5b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+2,3,Timing retry after E2,On your own,5,E,Ari after a sneeze. All retry privately.
