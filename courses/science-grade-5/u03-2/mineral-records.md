@@ -11,6 +11,8 @@ credit: All ours.
 
 Name: ____________________ Date: ____________
 
+Show the ruler reading first. Keep your own measurements separate.
+
 [[s03-P49]]
 
 | Known specimen | Gentle scratch result | Length in cm | Actual or supplied |

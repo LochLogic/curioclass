@@ -10,7 +10,7 @@ audience: teacher
 
 # Teacher exit-ticket index
 
-Print only the current day's separate half slip. Hold future slips unseen.
+Print only the current day's separate half slip. Hold future slips unseen. Give one to every child for four minutes of independent work. Collect all thirty before discussion.
 
 - Day 52: [exit-52.md](exit-52.md)
 - Day 53: [exit-53.md](exit-53.md)
