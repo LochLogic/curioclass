@@ -5,16 +5,15 @@ unit: 4.1
 version: draft, not yet taught
 credit: ours
 ---
-# Sort strips, day 121
+# Comparison strips, days 121 and 128
 
-Six strips, each one line about the two tellings, and a three-part mat headed "Only in the first telling", "Only in the second telling" and "In both". Pairs sort the strips and read their mat aloud, differences first.
+Cut out the strips. Put each in one column.
 
-Write the strips from the two texts as follows, one per strip, in plain words a second grader can read:
-1. the grasshopper sings all summer (both);
-2. the grasshopper asks for a few grains (only in the first);
-3. the grasshopper asks to borrow and promises to repay (only in the second);
-4. a narrator says something about the ant (only in the second);
-5. the ant gives a short answer about singing (both, with different words);
-6. the grasshopper is hungry when the cold comes (both).
+Only 01 | Only 02 | Both
 
-Check each strip against the two texts before printing. Mark the mat only with the headings, not the answers.
+- The grasshopper asks to borrow grain.
+- The grasshopper sings in summer.
+- The ant pulls a grain of corn.
+- The grasshopper promises to repay.
+- The grasshopper is hungry in winter.
+- The grasshopper calls to the ant to sing.
