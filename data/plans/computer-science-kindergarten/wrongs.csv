@@ -98,3 +98,27 @@ s02-E3c,Close before inserting.,,,H,Only for the stated response. Do not count a
 s02-E3d,Close first.,,,H,Only for the stated response. Do not count a carried error again.
 s02-E4a,The computer.,,,I,Only for the stated response. Do not count a carried error again.
 s02-E4b,Played it.,,,J,Only for the stated response. Do not count a carried error again.
+s02-P7-1,Keep tapping.,,,L,Practice only. Check the picture cue before interpreting the response.
+s02-P7-2,Soap comes after drying.,,,B,Practice only. Check the picture cue before interpreting the response.
+s02-P7-3,Start with the last motion.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P7-4,Because that is my rule.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P8-1,Spoon.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P8-2,Stay on the star.,,,N,Practice only. Check the picture cue before interpreting the response.
+s02-P8-3,Two moves stop on the star.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P8-4,I fixed it.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P8-5,I did it.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P9-1,Clap before tapping knees.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P9-2,Repeat the whole job without showing a part.,,,F,Practice only. Check the picture cue before interpreting the response.
+s02-P9-3,Draw a new hat to soften the beat.,,,x,Practice only. Check the picture cue before interpreting the response.
+s02-P9-4,Lift play.,,,J,Practice only. Check the picture cue before interpreting the response.
+s02-P9-5,Fill the basket before labeling in this plan.,,,H,Practice only. Check the picture cue before interpreting the response.
+s02-P10-1,Start at fastening.,,,A,Practice only. Check the picture cue before interpreting the response.
+s02-P10-2,Lift the flat label for ridges.,,,E,Practice only. Check the picture cue before interpreting the response.
+s02-P10-3,Group by shape.,,,D,Practice only. Check the picture cue before interpreting the response.
+s02-P10-4,Tall and short without identifying a shared mark.,,,M,Practice only. Check the picture cue before interpreting the response.
+s02-P11-1,Keep size piles.,,,D,Practice only. Check the picture cue before interpreting the response.
+s02-P11-2,Accept the circle as a square.,,,E,Practice only. Check the picture cue before interpreting the response.
+s02-P11-3,Agree all are small.,,,M,Practice only. Check the picture cue before interpreting the response.
+s02-P11-4,Name the intended spot despite tapping elsewhere.,,,O,Practice only. Check the picture cue before interpreting the response.
+s02-P11-5,It worked because we wanted it to.,,,O,Practice only. Check the picture cue before interpreting the response.
+s02-P11-6,I fixed it.,,,x,Practice only. Check the picture cue before interpreting the response.
