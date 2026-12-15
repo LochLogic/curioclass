@@ -18,10 +18,10 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-X11b,Warm-up,4,A,"lay a class chart row where the afternoon was cooler or the same beside one where it was warmer; the class says it varies, so we check each day; if the chart has no such row, say we have not seen every day yet"
 12,13,s02-X12,Warm-up,5,A,"the same repair with a second chart row; the class says it varies, so we check each day"
 13,14,s02-X13,Warm-up,5,B,five squares in a line; each child's partner slides a square into a box as it is counted; the last number says how many
-14,15,s02-X14b,Return and repair,5,C,"a small group with the teacher puts the date square into both rows of the retained live-month sheet and says one day, two rows"
-14,15,s02-X14a,Return and repair,0,B,the rest of the class touch-and-slide five squares in pairs in the same five minutes
-15,16,s02-X15,Return and repair,6,D,the larger error group works with the teacher: the word possible and the might-or-might-not picture beside the answer; the others use the repair cards
-15,16,s02-X15,Return and repair,0,E,"in the same six minutes: order three cards, what we saw, what the forecast says, what may come later; the others use the repair cards"
+14,15,s02-X14b,Warm-up,5,C,Join the two July 15 marks on the retained July exit sheet and correct the day count.
+14,15,s02-X14a,own,2,B,Teacher counts as partner while each child in the small group slides five squares once each.
+15,16,s02-X15,own,3,D,With the small group match possible to the two outcomes on the invented forecast card.
+15,16,s02-X15,own,3,E,"With the small group order the observation, forecast and possible event cards."
 17,19,s02-X17b,Return and revise,3,F,"move the indoor-play card before the storm card; the three minutes are shared by every letter, and a child revises at most two captions"
 17,19,s02-X17a,Return and revise,0,G,"match the squares and replace the claim, inside the same three minutes"
 18,19,s02-W1b,Return and revise,0,B,"touch each square once and replace the count, inside the same three minutes"
@@ -123,3 +123,6 @@ from_day,to_day,what,where,minutes,error,note
 63,64,c2-C3,Return and repair,1,V,"count the trees left by each plan; one rotation of 4 minutes for the largest groups, repair cards for the rest"
 63,64,c2-D1,Return and repair,1,F,"touch and slide each square once; one rotation of 4 minutes for the largest groups, repair cards for the rest"
 63,64,c2-D3,Return and repair,1,G,"lay the day marks side by side; one rotation of 4 minutes for the largest groups, repair cards for the rest"
+4,5,s01-X4,own,2,D,"order approach, touch and change with children who chose the nearby box"
+6,7,s01-X6,own,2,A,check the same load and same box in both drawings with children who proposed two changes
+7,9,s01-X7,Return and repair,0,A,"use the same or different cards in the shared repair slot if largest, otherwise the A repair card"

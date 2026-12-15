@@ -1,35 +1,35 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-R3,supported work,10,,"readiness item 3 bridge: a partner turn with picture cues, then fade the cue"
-1,3,s01-R2,supported work,10,,"readiness item 2 bridge: enact two dolls sharing glue, contrast a helpful rule with an unexplained command"
-1,4,s01-R1,supported work,10,,"readiness item 1 bridge, small group: model a wonder with an object, contrast question and statement, invite a new wonder"
-1,2,s01-X1b,reopen,3,A,two classroom uses of an answer; a small group takes the rest in supported work
-2,3,s01-X2,reopen,3,K,"one picture, one sentence; a small group takes the rest"
-3,4,s01-X3,reopen,3,B,"one picture, one sentence; a small group takes the rest"
-4,5,s01-X4,reopen,3,B,"one picture, one sentence; a small group takes the rest"
-6,7,s01-X6,reopen,3,C,"one picture, one sentence; a small group takes the rest"
+1,2,s01-R3,own,10,,"readiness item 3 bridge: a partner turn with picture cues, then fade the cue"
+1,3,s01-R2,own,10,,"readiness item 2 bridge: enact two dolls sharing glue, contrast a helpful rule with an unexplained command"
+1,4,s01-R1,own,10,,"readiness item 1 bridge, small group: model a wonder with an object, contrast question and statement, invite a new wonder"
+1,2,s01-X1b,warm-up,2,A,Offer two uses of a classroom answer. Continue in the On your own group.
+2,3,s01-X2,warm-up,2,K,Contrast activities with shared needs. Continue in the On your own group.
+3,4,s01-X3,warm-up,1,B,"After the wall, contrast an order with clean clothes. Continue in the On your own group."
+4,5,s01-X4,warm-up,2,B,Name the benefit of the gate. Use the On your own group for remaining B or H.
+6,7,s01-X6,warm-up,3,C,Use a moving reply for C or I and follow up during On your own.
 5,9,Our Class Charter,introduce,,,"three pictured charter rules laid out at the tables for the drawing of why one chosen rule helps (practice, not scored)"
 7,9,practice notes toward s01-E2 s01-E5,assessment,0,,the practice note taken on the one day among days 3 to 7 the child is in the rotating six; the revised attempt is the child's day 9 group
-9,10,record sheet cells for s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6 s01-E7 s01-E8,move groups,13,,"at most four groups from the 0 and 1 cells, by the letter whose move repairs it (s01 field 7)"
-9,10,children not yet heard on day 9,fresh tries,15,,"unheard parts stay not yet observed, never inferred"
-5,11,s02-R11,retrieval,4,,Our Class Charter retrieved after the hook; no score
-7,13,perspective columns,reopen,2,,unit 1 talk circle and perspective columns recalled as retrieval
-11,12,s02-X11,warm-up,3,A,finished and not finished pair of pictures; spoken claim once as review
+9,10,record sheet cells for s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6 s01-E7 s01-E8,own,6,,Up to four table visits by need after the picture step. The sorting table uses the common two-minute exit for its fresh try.
+9,10,children not yet heard on day 9,own,0,,"Within the six table minutes, finish missed parts before coaching. Never infer an unheard part."
+5,11,s02-R11,warm-up,4,,"Charter retrieval after the hook and wonder wall, no score."
+7,13,perspective columns,warm-up,1,,Recall both columns before the puppet contrast.
+11,12,s02-X11,warm-up,2,A,Contrast the unfinished and finished pictures. Reserve the last minute for who benefits.
 12,13,written next step on each picture page,routines,0,,"read to each child privately in routines on days 13 to 15, about fifteen seconds each, outside the day's minutes"
 12,18,s02-E1,conversations,0,,later dated job attempts of days 13 to 17 are scored; the day 12 attempt stays practice
-12,13,s02-X12b,reopen,3,H,"inside the opening 3 minutes: one picture, one sentence for errors A or H; the rest are seen in job routines of days 13 to 17"
-13,14,s02-X13,reconnect,2,G,inside the 2-minute reconnect: puppets give each reason first for error G
-14,15,s02-X14,warm-up,3,J,"inside the 3-minute reopen for errors B, I and J: hear reasons, keep the dissent beside the plan, match each step to an action"
+12,13,s02-X12b,warm-up,2,H,Ask first and finish with puppets. Follow up in independent work and job routines.
+13,14,s02-X13,warm-up,2,G,For G listen to both puppets first. Use the independent work group for remaining G or B.
+14,15,s02-X14,warm-up,3,J,"Use one contrast for J, B or I on the record. Follow up during independent work."
 15,16,s02-X15,warm-up,3,D,point to an action with faces covered
-16,17,s02-X16c s02-X16d,reopen,3,E,inside the 3-minute reopen; the day keeps its minutes
-14,17,Our Decision Record,reopen,2,,read aloud; dissent revisited in the perspective columns
+16,17,s02-X16c s02-X16d,warm-up,2,E,Contrast agreement with action for E or cover looks for D. Continue during independent work.
+14,17,Our Decision Record,warm-up,1,,"Read the recorded decision, then use the remaining two minutes for one story contrast."
 17,18,s02-X17,revise,3,C,each child adds or changes one mark on the day 17 card after hearing the written next step
 17,18,revised did it help judgment on the day 17 card,conversations,0,F,scored on day 18; the evening of day 17 the teacher writes a next step on each card
 14,18,Our Decision Record for s02-E2 s02-E3,conversations,0,,item 2 is read from the dated record; item 3 from the day 17 confirmation
-18,19,record sheet letters A to J,small groups,10,,at most two groups of five minutes by letter; the others work in pairs from a picture card
-18,19,s02-X19 and unfinished observations,fresh try,8,,unheard parts stay not yet observed; a participation gap meets a fresh accessible shared job and decision
-5,6,s01-X5b s01-X5c,reopen,3,B,"one picture, one sentence each for errors B, E and J (the exit is repaired aloud, not returned); a small group takes the rest"
-7,8,s01-X7,reopen,4,D,"one picture, one sentence for error D, then error E: point to the paper ready and say because together"
-9,10,Garden Path for s01-E3,fresh tries,15,,the outside-setting reason for item 3 is heard on day 10 from children whose cell is blank
+18,19,record sheet letters A to J,Groups: repair,10,,"Two visits of five minutes at most, largest need first. Other groups practice with picture cards."
+18,19,s02-X19 and unfinished observations,own,8,,Use the fresh story independently. Record participation separately from actual shared work.
+5,6,s01-X5b s01-X5c,warm-up,3,B,"Use one repair for B, E or J inside the opening. Take the rest during On your own."
+7,8,s01-X7,warm-up,4,D,Compare the reasons for D or E within the opening shared choice. Revisit during On your own.
+9,10,Garden Path for s01-E3,Groups: the picture step,20,,The outside reason is heard for each child within the five picture groups. Leave unheard parts blank.
 20,21,s03-X20,Reopen,2,J,"a game with the day 20 words; the J contrast (one object beside a toy child, then a second); the written position-word next step is read to each pair"
 21,22,s03-X21 and s03-X21b,Reopen,2,K,if many: turn the card the same way up for everyone and name left and right on the page before the place
 22,23,s03-X22,Reopen,1,B,match the same land outline on the globe and the flat map
@@ -129,5 +129,9 @@ from_day,to_day,what,where,minutes,error,note
 62,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 62",Fresh tries,5,,one fresh card per part with a not yet seen cell
 63,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 63",Fresh tries,5,,same cards; unheard parts stay not yet seen in the year-end record
 63,64,year-end record for the grade 1 teacher,Record,4,,"the record by part and what day 64 changed, written for the grade 1 teacher"
-11,12,s02-X11b,warm-up,1,A,heard from three of the six; the child not reached is marked not yet seen and asked in the day 12 job routines
+11,12,s02-X11b,warm-up,1,A,Every child indicates the waiting children or class. Hear outstanding explanations in job routines.
 33,34,fresh tries sc1-X33a to sc1-X33g for children not heard on day 33,"routine slots, days 34 to 36",2,,"the record sheet names them; each is heard once, one card, marked shown, shown with help, not yet seen"
+8,10,s01-X8b,own,0,E,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
+8,10,s01-X8c,own,0,F,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
+8,10,s01-X8b,own,0,L,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
+17,18,s02-P17-2,revise,0,,Return the practice drawing in the same three minutes as the exit feedback.
