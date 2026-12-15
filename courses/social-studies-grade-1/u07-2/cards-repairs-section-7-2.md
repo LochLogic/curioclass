@@ -11,13 +11,13 @@ Each repair card puts a wrong idea beside a right one. The wrong idea is spoken 
 
 ## D: a different view is bad (day 73, 3 minutes)
 
-**Pip:** "The kitchen helper wants it his way, so his way is bad." **Right:** "Both reasons stay on the board: his, and ours." **Retry:** put each reason beside its view and say it back, on a fresh pair: one friend wants to kick the ball, one wants to throw it.
+**Pip:** "The kitchen helper wants it his way, so his way is bad." **Right:** "Both reasons stay on the board: his, and ours." **Retry:** put each reason beside its view and say it back, on a fresh pair: one friend wants to kick to practice foot control, one wants to throw to practice catching.
 
 ## I: only the winning side votes (day 74, 3 minutes)
 
-**Pip:** "Only the side that is winning puts in a slip." **Right:** "Every child puts in one slip, then we count." **Retry:** rehearse one slip each with two paper boxes.
+**Pip:** "Only the side that is winning puts in a slip." **Right:** "Every child puts in one slip, then we count." **Retry:** show one blank slip each. Pass two paper boxes along the rows.
 
-## P: we will fix everything (day 74 plan part)
+## P: we will fix everything (day 74 small group during On your own, two minutes)
 
 **Pip:** "We will fix every problem in the whole school." **Right:** "We start with one small part that is safe and ours." **Retry:** sort four ideas onto "we can" and "adults do": we put our cups in the bin; adults build a new roof; we draw a reminder card; adults repair the road.
 
