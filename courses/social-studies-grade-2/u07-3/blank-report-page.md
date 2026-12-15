@@ -9,7 +9,15 @@ credit: ours
 
 My country: ____________
 
-**Map** (draw it; add a key box; put the water symbol in your key)
+My next change: ________________________
+
+**Map** Draw it with a key for water.
+
+{sketch}
+
+
+
+Key: ____________________
 
 **Land and water** ______________________  [sticker]
 

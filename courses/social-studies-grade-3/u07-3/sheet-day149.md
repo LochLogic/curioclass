@@ -9,15 +9,17 @@ credit: ours
 
 ## Question sort (a frame)
 
-The teacher lists six questions about Tomas Reyes, a baker (made up, for practice). Write L (looks, names, dates) or A (action, change or what went on) beside each.
+Recall an earlier biography. Action ______ Change ______
+
+Listen to six questions about Tomas and the garden club, invented for practice. Show L for looks, names or dates. Show A for action, change or what continued.
 
 ## Questions about my person
 
-My person: ______
+My person: ______ Another choice: ______
 
 A question about my person's action or change: ______
 
-This first question is about my person. I may rewrite it on day 158 after the teacher's note. Day 159 counts it as one of my two questions about a person.
+This first question is about my person. Revise it on day 150. Keep it with the notes for day 158. Day 159 counts it as one of my two questions about a person.
 
 A question about a group my person belonged to or led: ______
 
