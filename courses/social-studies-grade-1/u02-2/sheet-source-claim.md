@@ -7,19 +7,12 @@ credit: ours
 ---
 # Source drawing sheet (day 17)
 
-One sheet for each child, large print, about a page. The teacher reads the words aloud; a child's own mark counts.
+Use the day 17 student page as the sheet. Give each child one source to hold. Read its caption or text aloud.
 
-## Front
+## On your own
 
-- **Our big question** (read aloud, with its picture): How can we find out what our school was like long ago?
-- **My source:** a big empty box to draw one source the class studied (the Johnston photograph, our classroom record or the bus summary) and, inside the box, one detail from it.
-- **Its kind:** a line to copy one kind word, photograph, letter, map, object, building or story people tell.
-- **My claim:** "I think we can find out ___ with a ___, because ___."
+Draw a source and one detail in the large box. Copy a kind word from the board, photograph, calendar or summary. In the small box sketch what you could look for at our school.
 
-## Back
+## Partners
 
-A blank box for a plan of sources to find. Another school's photograph cannot show our school's history. A plan of sources to find is a good answer.
-
-## For the teacher
-
-The teacher writes the child's spoken claim beside the drawing. The rotating six are heard at the table; their words go beside the drawing too. Marks: shown, shown with help, not yet seen. Formal written claims begin in unit 3.
+Point to the detail while telling a partner, "I think we can find out ___ with a ___, because ___." Check the school named in the source. A plan for finding a local record counts. The teacher notes words beside six drawings during practice, 20 seconds each. Every child answers both Cedar prompts independently later. Formal written claims begin in unit 3.
