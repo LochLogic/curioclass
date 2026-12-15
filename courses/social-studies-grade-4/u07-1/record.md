@@ -13,8 +13,8 @@ Leave unobserved work blank. Neutral reading and a scribe are access supports, n
 Record item/component, source evidence, date and the next written move.
 No totals or averages. Regional first-encounter work is practice, never an end score.
 All thirty submit paper. A child may pass public talk.
-At most four 45-second observations fit a four-minute record part.
-Everyone else receives paper feedback in the named receiving block.
+Scan every guided mark or jot before independent work. Keep these observations separate from exit results.
+Return one private cue per child. Record the fresh retry separately. Day 158 papers wait until 160.
 
 | Child | Item/component | Evidence/date | Scale | Next move/day |
 |---|---|---|---|---|

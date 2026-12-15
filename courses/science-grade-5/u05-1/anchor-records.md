@@ -20,10 +20,4 @@ North Cascades records describe a moist marine west and a drier east.
 The invented town beside salt water has a dry freshwater intake.
 This town is invented for practice, not a report of any community.
 
-[[s05-P85]]
-
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
+Keep your first notice and question on your page.

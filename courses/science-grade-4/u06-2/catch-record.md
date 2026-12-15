@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.2
 version: draft, not yet taught
 credit: ours
+teacher_note: one consenting handler per group, with adult, both wearing impact goggles. Use mat and pretested clear enclosure; faces outside, hands below rim. Six groups have three minutes each, including suitable cleaning and drying. All thirty record each release. Check raised tallies. For supplied C use totals only. Adult cleanup takes three minutes after the ticket. No time, distance or individual ability comparisons.
 ---
 
 # Catch observation
@@ -25,7 +26,7 @@ Total releases: ___ Catches: ___ Misses: ___
 
 Visible event order: __________________
 
-Inferred, not directly visible: __________________
+Use the student page for your observation and inference.
 
 ## Catch C
 
@@ -35,9 +36,3 @@ The soft ruler starts moving, then the hand moves toward it.
 
 Use C if protection, hygiene or consent is unavailable.
 Keep any actual record separate. Never rank children.
-
-Teacher: one consenting handler per group, with adult, both wearing impact goggles.
-Use mat and pretested clear enclosure; faces outside, hands below rim.
-Six groups have three minutes each, including suitable cleaning and drying.
-All thirty children record. Adult cleanup takes three minutes.
-No time, distance or individual ability comparisons.

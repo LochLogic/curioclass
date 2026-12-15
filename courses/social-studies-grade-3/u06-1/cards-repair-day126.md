@@ -7,9 +7,17 @@ credit: ours
 ---
 # Repair pictures, day 126
 
-Made up, for practice. The teacher reads every caption aloud. Used in the 10-minute return and repair part, for errors A and B from the readiness page.
+Invented for practice. The teacher reads every caption aloud. Use the first ten minutes of On your own for A and B together. Give the class the picture descriptions without the answers. For a miss above one third, use the worked eagle with all. Check all marks and captions before the strip.
 
-## Picture sort
+## Child copy
+
+- A flag on a pole, a national memorial tower and a lunch box.
+- A pencil box and our country's flag.
+- An eagle spreads its wings. Its strong wings stand for strength and freedom.
+- A town banner shows a heron. It has no words.
+- A school flag shows a lantern. We help each other find the way.
+
+## Teacher copy: picture sort
 
 Three pictures: a flag on a pole; a tall stone memorial tower in a capital city; a lunch box. Ask: name one that stands for the whole country and one that is only an object. A flag stands for the country. A national memorial stands for the country's shared memory. A lunch box is only an object. (Item: [[s06-P126a]])
 
@@ -19,7 +27,7 @@ A pencil box and a flag of the country. Which one stands for the country?
 
 ## Eagle card
 
-A fresh picture: an eagle with wide, strong wings on a seal. The caption says: "The eagle's strong wings stand for strength and freedom." Ask: what does the eagle stand for, and which words in the caption tell you? Right: strength and freedom, from the caption. Not yet: "That is a bald eagle" (B).
+A fresh picture: an eagle with wide, strong wings on a seal. The caption says: "The eagle's strong wings stand for strength and freedom." Ask: what does the eagle stand for, and which words in the caption tell you? Right: strength and freedom, from the caption. Not yet: "That is a bald eagle" (error B).
 
 ## Banner card
 

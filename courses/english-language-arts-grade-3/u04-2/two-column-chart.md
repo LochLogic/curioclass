@@ -7,12 +7,12 @@ credit: ours
 ---
 # Two-column chart (day 126, used again on 127 and 129)
 
-Print one for each pair, one side. The shared point goes in the middle row first.
+Use one sheet each. Write both columns before comparing them.
 
 | | Text A | Text B |
 |---|---|---|
 | Important point | ____________________ | ____________________ |
 | Key detail | ____________________ | ____________________ |
-| A point both share | ________________________________________ | |
+| A point both share | ____________________ | ____________________ |
 
 Source tag for each line: ____________________

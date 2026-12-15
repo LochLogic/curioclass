@@ -5,6 +5,10 @@ unit: 3.8
 version: draft, not yet taught
 credit: ours
 ---
-# Cycle 17 progress sample, teacher-held
+# Cycle 17 sample for day 108, teacher copy
 
-Teacher-held for day 108, taken one child at a time in the rotation. One word card is shown to be read; the card is removed and one other word is dictated. These are held words: they stay in your folder and are not used as chain words before day 108. The two words are the held items named in the unit assessment rows; they are not printed here.
+Keep these words out of practice. Show only the reading card. Hide it before dictation. Bring the spelling into a sentence and then repeat it alone. Keep both marks apart from the word ticket.
+
+Reading card, **cube**. Dictate **these**.
+
+After ten minutes of catch-up, take two groups of fifteen. Allow 30 seconds per reader including a short line and a tick, then two and a half minutes for all fifteen to write together.

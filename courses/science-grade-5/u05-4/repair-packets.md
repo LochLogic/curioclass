@@ -5,11 +5,12 @@ unit: 5.4
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
+audience: teacher
 ---
 
 # Day 99: component repair packets
 
-Use only your assigned component packet. Records are invented for practice.
+Teacher master. Use up to three assigned components on Side 1, one per round. Records are invented for practice.
 
 ![Separate component pictures](repair-pictures.svg)
 

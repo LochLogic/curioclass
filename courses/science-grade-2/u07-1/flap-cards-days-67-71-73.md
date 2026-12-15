@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-2
 unit: 7.1
 version: draft, not yet taught
@@ -11,7 +12,7 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-For repairing error C, a kind that was not seen is not a kind that is not there. Each card has a paper flap that lifts. Two cards; the cases are new and are not any exit. One child follows the same steps one to one with an adult.
+For error C, the first view cannot prove absence. In the day 67 and 71 Warm-ups scan every thumb before and after lifting the flap. Use the shrub in day 73 group C. Each card has a paper flap that lifts. Two cards; the cases are new and are not any exit. One child follows the same steps one to one with an adult.
 
 **Flap card 1, a leaf pile.** First view: a patch of ground with a pile of leaves and a stone. Under the flap, which sits over the leaf pile: a toad sitting still.
 **Flap card 2, a shrub.** First view: a shrub with a few berries on a fence. Under the flap, which sits behind the shrub: a rabbit crouched low.
