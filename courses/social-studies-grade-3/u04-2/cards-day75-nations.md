@@ -7,7 +7,7 @@ credit: ours; each card in our words from the nation's own page (see sources.csv
 ---
 # Day 75: three regional nations
 
-Teacher reads each card aloud twice with its credit. Each nation is named by its own name. Say the three names aloud twice. State names are set apart.
+Teacher reads each card aloud with its credit. Each nation is named by its own name. Say the three names aloud twice. State names are set apart.
 
 **Card 1. The Penobscot Nation.** The Penobscot Nation is in Maine. It calls the Penobscot River the heart of its culture. For thousands of years its people have relied on Maine's rivers for food, drinking water and travel. Today the Nation has a Chief and a Council. Its offices are at Indian Island, Maine. Credit: the Penobscot Nation's own pages.
 

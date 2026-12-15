@@ -23,6 +23,10 @@ Three days of 40 minutes. Day 83 reads what a nation near us shares today, from 
 
 G is saying every nation gave the same thing. U is saying Native peoples gave nothing useful. O is saying the sharing is past only. F is calling a tribal government a town department. E is saying a question proves an answer. Q is a question about looks only.
 
+## Checking the work
+
+Give each child a copy of the sources for independent work. Scan every retrieval mark. Scan each row as the class compares the accounts. Have every child mark agreement and difference on day 85 before ordering events alone. Keep present-day events together. If a mark misses the evidence, trace it to the source and check again. Meet the group flagged by earlier work during On your own. Every child hands in a separate paper exit on teaching days. Allow one child to dictate as others write, draw or mark at the same time.
+
 ## Supplies
 
 The River card, the Dana card, four contribution cards, the contribution table, the Eastern Band card, the governments table, the authority strip, the Bridge Day cards, six event cards and the exit cards for days 83 to 85. The two day 78 Cherokee cards are used again on day 85.

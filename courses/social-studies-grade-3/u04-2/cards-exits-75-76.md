@@ -7,9 +7,11 @@ credit: ours
 ---
 # Exit cards, days 75 and 76
 
-Print "made up, for practice" in small letters at the bottom of each card. Plain black line on white. Each answer is written, drawn or spoken.
+Label only invented cases "made up, for practice". Use black on white. Keep today's source covered until the exit. Give each child the source with the half slip. Read once. Everyone writes, draws or marks independently at the same time. Use one answer space per prompt.
 
 ## Day 75: Exit map, two panels
+
+Answer on the panels. Hand them in with your slip.
 
 Panel 1. A rough New England outline with three numbered dots. Clue words by each dot.
 
