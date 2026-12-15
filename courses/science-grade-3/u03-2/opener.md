@@ -14,7 +14,7 @@ Five days, 42 to 46. Day 42 reads a seed-packet card beside the class record, pr
 
 ## How the days run
 
-Each day is 45 minutes. Days 42, 45 and 46 start with the weather record. Every day has 2 minutes of living records and a short return and repair. Day 44 puts rulers in six groups, one ruler a group, and 3 minutes of clean-up. Every child may pass in public talk.
+Each day takes 45 minutes, including two for living records and five for weather on days 42, 45 and 46. Begin with a visible recall. Day 42 keeps four minutes for the readiness prompt and fifteen for the timing card. Check every interval before comparing records. Check each trait sort and each count against the family or graph before independent work. Day 44 has six rulers and three cleanup minutes. Days 45 and 46 move from the class graph to individual graphs, then to paired explanations. Read the cards aloud. Keep later cards and exit boxes covered. Children may pass in public talk. Collect the slip and any exit box from every child. Mark both after class. Use one brief repair in the Warm-up and give other help during independent work.
 
 ## The ideas, at an adult's level
 
@@ -33,6 +33,10 @@ Each day is 45 minutes. Days 42, 45 and 46 start with the weather record. Every 
 - **G:** looks show the parents. Show a family record beside a picture with none.
 
 Wrong answers are voiced as "someone might say". No child is the example of a mistake.
+
+## Record routines
+
+For weather, record date, temperature, rain or snow, wind direction and sky. Use words below zero. An adult checks conditions, handles ice and empties the jar. Stay indoors during warnings. For living records, keep the lid closed. The adult controls water and daily care between meetings. Log no visible change when appropriate. Use dated, labeled records if observation stops. For tray work use glasses and wash hands. With limited sinks, only the adult handles wet materials.
 
 ## Supplies for the section
 
