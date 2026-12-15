@@ -102,3 +102,46 @@ This is a plan read. Source coverage was checked against the named unit referenc
 | Time | 1 | 0 | 1 |
 | Tool | 0 | 1 | 1 |
 | Total | 9 | 31 | 40 |
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Port Wren now supplies matched add-on trials, prices and boat access. The side extension passes at six units with residual risk.
+2. Applied. Set timed full, mixed and supplied routes for P. Limit day 151 to one timed unresolved view or supplied analysis. Distinguish procedure evidence.
+3. Applied. E140 numbers only the target and keys 2 as nerve and 3 as blood vessel.
+4. Applied. E116 accepts a traveling effect from offshore event to flooding. Displacement is tentative until the day 122 revision.
+5. Applied. Marked day 13 arrows planned only. Introduced nerves on 140 and distinguished the carrier from the bird pathway review.
+6. Applied. Marked both planning routines planned only and supplied prompts, a sample row and the written grade 5 references.
+7. Applied. Retained the pond point and C for twig. Removed B from the sample and specified component feedback in T1b.
+8. Applied. E118 requires quake and wave links on a boundary overlay, with event counts by magnitude band.
+9. Applied. E132 uses unordered records and requires a consequence at the failed route and copy evidence on the message arrow.
+10. Applied. Reserved diagnosis for E133 and replaced the phone repeat with a staffed service schedule and budget on E134.
+11. Applied. Kept the repair code. Day 117 independently encodes and decodes distinct ordered sequences with a new key.
+12. Applied. Changed day 123 signs and outcomes and separated the storm comparisons. Reserved the Ash pattern and counts for 135.
+13. Applied. E127 pairs functions, E128 uses a recipient roster and E129 reserves outdoor coverage. Changed practice and repair examples.
+14. Applied. E157 marks the barrier privately before comparing three route changes. K practice uses cafeteria communication.
+15. Applied. E121 reconstructs a row from three frames and a vertical difference of 12 minus 5 millimeters.
+16. Applied. Day 124 audits supplied criteria. E125 compares middle reductions from a common baseline despite a conflicting single trial.
+17. Applied. E130 tests partial recovery. E131 weighs saved versus received evidence after separate source checks.
+18. Applied. Gave each Reed Bay response and Valley draft and revision its own shape. Kept the timing split and made the portfolio work an audit.
+19. Applied. E136 uses new supply evidence after outline annotations. E137 orders undated wrist evidence with a grip link.
+20. Applied. E141 recovers an off-center feature. E142 reconciles overlapping crops, with the speck caution held until collection.
+21. Applied. E145 repairs a shortcut without naming the missing processing stop.
+22. Applied. Day 146 separates history from activity. E147 revises one tentative label using three pairs before the M2 table.
+23. Applied. Reserved disputed pond routes for E152 and supplied marker arrival evidence after separate supply examples.
+24. Applied. E153 matches roles across a partially hidden return view. E154 links closure and later sensing despite a delay.
+25. Applied. Integrated the ordered interval, mechanism limit, qualified warning and failed-link decisions in the unit and sections.
+26. Applied. E118, E124, E127, E137, E143 and E154 use single evidence products with all required components.
+27. Applied. Split M, P and T1 decisions into separately shaped prompts. T2 uses one annotated prediction with both trials and the wall contrast.
+28. Applied. Fixed the increasing axis and swapped bars only. B has nine high days versus one at A.
+29. Applied. Bound swelling claims to observed signs and separated seabed detection from buoy relay.
+30. Applied. Limited similar size and kind to tracked patches with fixed scales and lineage marks.
+31. Applied. Paired stations before variable choice and added separate calibrated scales, depth marks, dry strips and a timed fallback.
+32. Applied. Require a complete two-minute disposal and eyewear rehearsal before wet work or start with paired views.
+33. Applied. Defined overlay alignment, received points, restoration, reset and saved copies. A separate ambiguous strip tests the limit.
+34. Applied. Added a private keyed oral check and a named roster filed for day 152.
+35. Applied. Reserved a parallel E154 repair in the first round on 156, including E154-only misses, with the final T check protected.
+36. Applied. Aligned the unit and sections to the listed unsigned microscope, conditional live use and equivalent printed comparisons.
+37. Applied. Required verified attributed print summaries with glosses before use. Each account supports its own idea, separate from invented applications.
+38. Applied. Limited equal widths to these histograms and free ordering to the named places.
+39. Applied. Carried two priced Port Alder packages with trial links, continuous paths, coverage and explicit unknowns into the 12-unit audit.
+40. Applied. Used an explicit universal B example and separated a growth-only error. Added a nonsugar nutrient comparison to the fallback.
