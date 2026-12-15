@@ -3,6 +3,7 @@ piece: story
 course: science-grade-1
 unit: 1.2
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Day and night sky cards (day 5)
@@ -20,4 +21,4 @@ Six identical sets of eight cards, one for each group of five, all invented. Say
 | 7 | clear dusk | yes |
 | 8 | cloudy night | no |
 
-The group sorts day and night, then puts a finger on the cards where stars show. The key is in key-cards-sky-day-night.md.
+Read each time. All signal day or night before holders sort. Then all signal stars or blank for each picture. Compare clear and cloudy skies on a miss. Keep this table with you. The key is in key-cards-sky-day-night.md.

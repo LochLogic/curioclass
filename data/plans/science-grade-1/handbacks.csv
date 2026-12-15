@@ -1,14 +1,14 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1a,Return and repair,2,A,lay the day one tracing and today's first dot in order and walk a finger from the first to the second; a third or fewer are heard in a two-minute small group
-2,3,s01-X2b,Return and repair,2,A,"show the three dots of day two on the chart; children trace the order with a finger and say left, middle, right"
-3,4,s01-X3a s01-X3b,Return and repair,2,A,show the chart's three dated dots; a child runs a finger along them and the class says what the next dot would do
-4,5,s01-X4a,Return and repair,2,B,lay yarn from picture to picture on the moon strip in time order
-4,5,s01-X4c,Return and repair,2,C,look at the dated daytime moon picture with its clock picture and say what it shows
-5,6,s01-X5c,Return and repair,2,C,look again at the daytime moon picture and say what it shows
-5,6,s01-X5a,Return and repair,2,D,"say not seen, but still there, with the bright-sky card"
+1,2,s01-X1a,warm-up,2,A,trace day one's morning outline and after-lunch tip in order before the first look
+2,3,s01-X2b,warm-up,2,A,trace day two's dots in clock order as they lie in this view
+3,4,s01-X3a s01-X3b,warm-up,2,A,each child traces the dated dots and continues the sweep
+4,5,s01-X4a,warm-up,2,B,lay yarn from picture to picture on the moon strip in time order
+4,5,s01-X4c,own,2,C,look at the dated daytime moon picture with its clock picture and say what it shows
+5,6,s01-X5c,warm-up,2,C,look again at the daytime moon picture and say what it shows
+5,6,s01-X5a,own,2,D,"say not seen, but still there, with the bright-sky card"
 6,8,s01-X6a,Compare records,2,A,lay the dated marks in order and walk a finger along them; folded into the written feedback because day seven reteaches nothing
 6,8,s01-X6b,Compare records,2,B,lay yarn from picture to picture on the moon strip; folded into the written feedback
-7,8,day seven response sheets with written feedback,Return and repair,5,,each child hears or reads their feedback; at most four groups after the sheet shows who needs what; an adult reads it for one child
+7,8,day seven response sheets with written feedback,Return and repair,5,,"read the cues to everyone and match each child to a picture for the first repair, at most four groups"
 7,8,s01-E1,Compare records,0,A,the same repair as the day six A group; the revised reason is noted on the sheet
 7,8,s01-E2,Compare records,0,B,the same repair as the day six B group
 7,8,s01-E2,Compare records,2,C,compare the daytime moon pictures
@@ -134,3 +134,5 @@ from_day,to_day,what,where,minutes,error,note
 67,68,c2-A67c,Return and repair,1,U,"a plant card and a seed card; lay the arrows plant, seed, young plant"
 67,68,c2-S67a,Return and repair,1,V,two strips lined up at the sunrise pictures; color the light parts and compare
 67,68,c2-S67b,Return and repair,1,W,report card and full-day strip; point to which one shows sunrise and sunset
+2,3,s01-P2-1,warm-up,1,,Return predictions with feedback before tracing the clock order.
+4,5,s01-P4-2,warm-up,1,,Return moon logs with path feedback before revisiting the chart.

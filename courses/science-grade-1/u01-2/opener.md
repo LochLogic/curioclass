@@ -9,11 +9,15 @@ credit: ours
 
 ## What the section does
 
-Four days, 5 to 8. Day 5 sorts day and night sky cards and asks when stars can be seen. Day 6 tests the class's patterns against another school's invented records. Day 7 is the check: each child answers three unfamiliar sheets (a sun sheet, a moon sheet and a farm's star records) with a drawing, a mark and a few words, and the teacher hears group turns. Day 8 returns the sheets with feedback, repairs missed patterns and tries unscored fresh cards. The record sheet notes what each child shows, with one scale: shown, shown with help, not yet seen. Day 7 is the only scored day.
+Four days, 5 to 8. Day 5 sorts day and night sky cards and asks when stars can be seen. Day 6 tests the class's patterns against another school's invented records. Day 7 is the check: each child answers three unfamiliar sheets (a sun sheet, a moon sheet and a farm's star records) with a drawing, a mark and a few words, and the teacher hears group turns. Day 8 returns the sheets with feedback, repairs missed patterns and tries unscored fresh cards. The record sheet notes what each child shows, with one scale: shown, shown with help, not yet seen. Score only revised day 7 work after day 8.
 
 ## How the days run
 
-Each day is 35 minutes. Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. All the cards here are invented for practice, and the teacher says so each time. Real records from another place have not been shown to the class, so we say what the cards show. A child may always pass; a partner may point instead.
+Day 5 takes 33 minutes, day 6 takes 35 and days 7 and 8 take 30 each. Day 5 uses yarn in the Warm-up and the daytime moon in the small group. Day 6 starts with the daytime moon and takes the bright-sky comparison to the small group. Move station packets in unison so the teacher sees every prediction before anyone lifts a flap.
+
+Prepare the pictures from the teacher masters. Read directions aloud. During practice scan every hand or symbol before moving on. On a split, trace the evidence together and try again. For exits show the choices in order from the children's left. Each child points and signals the position with fingers at chest height on cue. Accept matching symbols. Scan six rows of five and note exceptions before the next prompt. Check both bridge symbols. Hear six reasons during practice only.
+
+Day 7 gives all 30 children a reason turn, including the teacher note, in 15 minutes plus three for changes. Return feedback by picture on day 8. Keep first marks visible, score revisions separately and close with unscored fresh work. Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. All the cards here are invented for practice, and the teacher says so each time. Real records from another place have not been shown to the class, so we say what the cards show. Public talk is optional. Each child gives their own response by voice, pointing, symbols or drawing.
 
 ## The ideas, at an adult's level
 

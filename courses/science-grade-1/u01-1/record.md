@@ -12,4 +12,8 @@ rows: 32
 ---
 # Unit 1 record sheet: our class list
 
-Write each child's name down the left. Use one scale in every cell: S for shown, H for shown with help, N for not yet seen. Each E column is one spoken exit and has a cell for each look-for listed under the table; a child may point, say or act it out. The Heard column is for the days, 1 to 8, on which you heard that child's reason (about six children a day, rotating). The End columns are the observation on day 7, one cell for each look-for, and only a child's first unaided try at the sitting counts. Never write N for a part you did not see; leave the cell blank and try another day. Write H when you steadied the cards or read a card aloud, and say so. Day 8 feedback and repair never change an End cell, and the day 8 fresh cards are not scored.
+Enter every child. For each look-for use S for shown, H for shown with help and N for not yet seen after a try. Leave unseen work blank. Reading all prompts aloud is routine. Note individual support separately.
+
+For each exit scan every signal before moving on. Note exceptions by seat, then fill the E cells from those scans and the flagpole tickets. Allow 30 seconds per child after class, 15 minutes for 30, including the drawing check on day 1. Heard records voluntary practice talk only. Everyone gives an individual reason on day 7.
+
+Day 7 End cells hold the first evidence. Preserve them. On day 8 score the revised response sheet after class. Give one point each for pattern, prediction and evidence for each of sun, moon and stars, nine possible. Record the three subtotals on the back after revision. A claim that stars disappear by day gets feedback only. Fresh work gets no score.

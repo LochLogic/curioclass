@@ -376,3 +376,9 @@ s06-X48c,She needs to shout louder.,,,x,"answers with the thing the day rules ou
 s06-X48c,She needs a bigger lamp.,,,x,names a device before the problem is stated
 s06-X50c,Keep the distance the same.,,,x,"keeps the thing the trial must change, so it no longer tests distance; shown with help"
 s06-X50c,"Change both, it does not matter.",,,x,"changes two things, so a difference cannot be traced to the distance; shown with help"
+s01-P1-2,Points above the roof hand.,,,x,chooses the lit side
+s01-P2-2,Points to the base both times.,,,x,follows the stick instead of its shadow
+s01-P4-3,Stops at the last dot.,,,x,does not extend the observed order
+s01-P8-4,Draws all three high.,,,x,ignores the first position
+s01-P8-5,Draws a high moon over the fence.,,,x,reverses the downward path
+s01-P8-6,Draws stars all around the sun.,,,x,uses the night pattern for the bright day

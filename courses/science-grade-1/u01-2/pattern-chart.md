@@ -4,6 +4,7 @@ course: science-grade-1
 unit: 1.2
 version: draft, not yet taught
 credit: ours
+teacher_note: On day 5 scribe the class comparison. Keep the dated paths alongside it for the station tests and the day 7 check.
 ---
 # Class pattern chart
 
@@ -11,4 +12,3 @@ credit: ours
 <tr><td style="border:2px solid #000;height:1.4in;text-align:center;font-size:18pt">sun</td><td style="border:2px solid #000"></td><td style="border:2px solid #000"></td></tr>
 <tr><td style="border:2px solid #000;height:1.4in;text-align:center;font-size:18pt">moon</td><td style="border:2px solid #000"></td><td style="border:2px solid #000"></td></tr>
 <tr><td style="border:2px solid #000;height:1.4in;text-align:center;font-size:18pt">stars</td><td style="border:2px solid #000"></td><td style="border:2px solid #000"></td></tr></table>
-<div style="margin-top:.15in;font-size:14pt">Teacher: the class dictates a line in each box and you draw it. Keep the day 1 sky chart beside it. A child may point to a box.</div>
