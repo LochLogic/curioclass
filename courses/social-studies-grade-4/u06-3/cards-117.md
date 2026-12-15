@@ -14,7 +14,8 @@ The Tribe has its own elected government today. Its account names relocation in 
 
 ## Historical context
 
-The army forced Mescalero Apache people to Bosque Redondo in 1863. They left in 1865.
+The Tribe's account describes relocation to Bosque Redondo in 1863.
+New Mexico's history describes the army forcing Mescalero Apache people there in 1863. They left in 1865.
 The Navajo Long Walk includes forced removals in 1864. Navajo people endured confinement until 1868.
 Navajo leaders pressed for return. The 1868 treaty allowed return to part of their homeland.
 The Navajo Nation has a living government today.

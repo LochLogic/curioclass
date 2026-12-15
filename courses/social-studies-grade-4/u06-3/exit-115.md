@@ -9,8 +9,6 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Use the outline on the back.
+
 Complete the Georgia inset using the source and map parts.
-
-________________________________________________
-
-________________________________________________

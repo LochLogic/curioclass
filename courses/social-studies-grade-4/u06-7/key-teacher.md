@@ -10,6 +10,15 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Teacher only. Hold this file apart from student sources, cards and responses. Use these current item keys and look-fors. Accept a supported alternative where the key allows it.
 
+## Using the key
+
+Check the first mark from everyone in Together. Recheck after pointing back to the source. Judge each child's final paper separately with the exit entries below. Keep the exit source hidden until its turn.
+
+- Day 128. Show: mark the page. Use P128-1 for the guided check. Collect the X128 work from every child.
+- Day 129. Show: mark the page. Use P129-1 for the guided check. Collect the X129 work from every child.
+- Day 130. Show: boards. Use P130-1 for recall, then check the atlas marks and regions. Collect the X130 work from every child.
+- On 131 collect the independent assessment. On 132 check the marked group heading, then use the assigned P132 retry and its marked evidence for the exit cue.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 128

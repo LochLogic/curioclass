@@ -8,6 +8,10 @@ credit: ours
 
 # Section 5.3 opener: Comparing flood models
 
+Continue the investigation begun on day 84. Scan everyone's shared starts before preparation, then the stronger-column locators on day 87 and two-cup entries on day 88. Restore mismatched controls or labels before continuing. Keep the loose-brace example separate from each child's independent flood comparison.
+
+On teaching days, scan every Warm-up response. Use one five-minute repair at most. Meet the next group during On your own, selected from the latest tickets. All thirty answer each exit independently. Reveal one half slip and the covered Exit box together. Allow four minutes to answer and one to collect. Keep all answers private.
+
 Days 86 to 88 join matched investigation, flood protection and cause/effect. Control input water
 and restore the starting bed before comparing designs. The tray shows routes and model wetting,
 not natural discharge or real-building certification. Review design-cycle chart, hazard/design/harm
@@ -20,12 +24,12 @@ Adult installs wet designs, pours below faces and restores bed, inlet, slope, ho
 Splash goggles for everyone nearby during setup/work/cleanup. No tasting. Wipe spills immediately.
 Adult settles sediment, disposes outdoors where permitted, never in drains, then washes hands.
 
-Day 86: six parallel groups make wall/channel/platform dry templates plus house/pour/log guides.
+Day 86: six tables, each with a trio and a pair, make wall/channel/platform dry templates plus house/pour/log guides.
 Each child records contribution. Day 87 uses one level cup, day 88 two successive level cups. Six
 2-minute trials plus eight reset/change minutes fit twenty each day. Read whole cupfuls and whole
 houses. Unreadable routes or soaking: one safe reset within budget, then W, announced invented.
-Keep actual and invented rows separate. Five-minute cleanup includes parallel goggle wipes/bags,
-dry filing and adult wet work/handwashing. Dry student handling avoids a sink queue.
+Keep actual and invented rows separate. After the exit, all keep goggles on for three minutes of adult cleanup and washing.
+Then all wipe and bag goggles together for two minutes. Dry student handling avoids a sink queue.
 
 Keep W's larger-flow page hidden day 87. Two trials per flow/design, three houses. Overtopping,
 bank spill and edge wetting support different improvements. The practice channel's bank spill is
@@ -36,7 +40,7 @@ first score day 92, four points. Design failure itself loses no reasoning credit
 portfolio for copying. E88 separately returns day 89 D/E repair. Before class name teacher-only-exit-key.md.
 
 Practice keeps raw logs separate from improvement labels, never held recommendation revision.
-Hear six voluntary turns only, 4.5 minutes; all return paper. Record descriptive feedback and missing
+Every child returns paper. Keep the detached day 88 Exit box with the slip for day 89. Record descriptive feedback and missing
 firsthand evidence when W replaces testing. Background U5-divert, U5-flood, U5-safety.
 
 Use assessment-record.md for end-of-unit component points, separate from formative categories.
