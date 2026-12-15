@@ -2070,6 +2070,13 @@ def half_slip(h):
     return h.get('exit', '').strip().lower() == 'half'
 
 
+def master_slip(h):
+    """A header `exit: master`: each child's exit is one slip matched to their need, cut from the cutting masters
+    the print line names (a feedback-and-retry day, social studies 5 day 75), so no day slip prints and no slip
+    holding every exit is fitted."""
+    return h.get('exit', '').strip().lower() == 'master'
+
+
 SLIP_W, SLIP_H = 3.504, 4.75   # inches: a slip is 48% of the 7.3 in page and 4.75 in tall (CSS .slip), two rows a page
 SLIP_HALF_W = 7.154            # a half-sheet slip (header `exit: half`) is 98% of the page wide, two to a page
 
@@ -2081,7 +2088,7 @@ def slip_fits(d, course, items, band=True):
     h = d['head']
     byid = {i['item_id']: i for i in items}
     ex = [i for i in items if i['day'] == h.get('day') and i['check'] == 'exit' and i.get('path', '') in ('', 'paper')]
-    if not ex or not CHROME.exists():
+    if not ex or not CHROME.exists() or master_slip(h):
         return None
     refs = {r for r in REF.findall(d['teacher'] + d['student']) + STEPS.findall(d['teacher']) if r in byid}
     credits = sorted({byid[r]['source'] for r in refs if byid[r].get('source')})
@@ -2336,7 +2343,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
             encoding='utf-8')
     # exit ticket, four to a sheet: the paper path only
     ex = [i for i in mine if i['check'] == 'exit' and i.get('path', '') in ('', 'paper')]
-    if ex and row['kind'] != 'Check':
+    if ex and row['kind'] != 'Check' and not master_slip(h):
         one = slip_html(h, ex, foot)
         put(out / (name + '-exit.html'), page(title + ': exit tickets', one * (2 if half_slip(h) else 4), 'student'),
             encoding='utf-8')
