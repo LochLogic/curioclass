@@ -96,3 +96,40 @@ I counted separately voiced tasks with a response pause as separate asks, includ
 Filtered SEL ledger lookups for the named cues and reused cases, including the talk turn card, empty chalk tray, new desk list, Mina's kite and class, feelings faces, “stop, breathe,” four-piece picture, smudged sign, private step check and “I can try, then ask,” returned planned entries. The review qualifiers fit that status. Findings 1 and 16 identify two earlier uses that matter to cold assessment. The course scope and sequence at line 103 confirms that only the calm observation column travels from unit 2 to the mid-year check and closes after day 22.
 
 I checked story attribution and skill wording against the unit records and year cues. The stories are listed as originals. No outside text, live visitor or specific local picture is needed to run the alternatives. This read cannot establish the clarity of unfinished art, the school's local procedure or actual classroom timing. I did not inspect day files or source tables. There is no lower-layer finding.
+
+## Fixes applied (2026-12-14)
+
+- 1. Applied. Restored the shelf gap, reader action and planned case for item 10.
+- 2. Applied. Added a separate ribbon action and helper exit for six children while preserving the watched split.
+- 3. Applied. Added L for a swapped cause and M for the break. H and I require explicit accounts.
+- 4. Applied. Made rushing the problem and spaced taps the evidence of using the tip.
+- 5. Applied. Separated requests out of earshot and delayed the shared reply and correction.
+- 6. Applied. Removed the pickup answer from the spoken setup. The picture carries Dev's act.
+- 7. Applied. Kept the backstage beats hidden until R8 and used repair scenes for solo practice.
+- 8. Applied. Split E11's return into three opening minutes and two solo minutes.
+- 9. Applied. Used the replacement sign to retry the strength, true report and cost before asking for help.
+- 10. Applied. Combined the E17 pull and sixth center check. Moved common feedback to tidy time.
+- 11. Applied. Reserved both observation blocks for item 4. Partners check placement and the teacher reads messages afterward.
+- 12. Applied. Made E18 a live one-signal start with a second supply and a separate finish interval.
+- 13. Applied. Used the same socks in all three endings to distinguish completion from switching.
+- 14. Applied. Separated study from repair with two uses of a wheel and another valid study choice.
+- 15. Applied. Changed E24 to an extra token and the loss of a turn.
+- 16. Applied. Replaced early mat stacking with laying out cushions and updated the planned entry.
+- 17. Applied. Linked loss to sadness and required starting a chosen job on R20.
+- 18. Applied. Contrasted studying and patching with the same moon. Separated the process retry.
+- 19. Applied. Added a private replay before grouping or a universal retry where scanning is impractical.
+- 20. Applied. Distinguished naming from pointing to the puppet at home.
+- 21. Applied. Separated response shapes and linked unit 4's item owners to administration.
+- 22. Applied. Specified a combined five-minute play and notice repair for dual misses.
+- 23. Applied. Added a rising flag as a competing change and keyed the grin to the pinwheel.
+- 24. Applied. Replaced Mika's paper tear with an unfinished building turn in the unit, sections and ledger.
+- 25. Applied. Added covered moves, a freeze and a book replay for uncertain timing.
+- 26. Applied. Put the lost-turn retry before drawing and identified the dual-purpose study practice.
+- 27. Applied. Added a paired Mara retry and independent pick within the seven minutes after the bridge.
+- 28. Applied. Reserved timeline cancellation while allowing equivalent sketches.
+- 29. Applied. Placed the two fallback rounds in separate parts in place of visits.
+- 30. Applied. Carried the single gentle cue through both sections after omission.
+- 31. Applied. Included signs, adult-fetch moves and separate appointments for extra spoken turns.
+- 32. Applied. Staged symbol teaching and included neutral bank readings.
+- 33. Applied. Required checking the guessed chalk activity in the question.
+- 34. Applied. Made E17d a job response to one of two pictured needs.
