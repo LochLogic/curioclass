@@ -67,3 +67,34 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s02-P14-2,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 15,16,s02-P15-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 17,18,s02-P17-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+24,25,s03-X24a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+24,25,s03-X24b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+25,26,s03-X25a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+25,26,s03-X25b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+26,27,s03-X26,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+27,28,s03-X27,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+28,29,s03-X28,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+29,30,s03-X29,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+30,31,s03-X30a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+30,31,s03-X30b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+30,31,s03-X30c,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+31,34,s03-E4a,Groups,3,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+31,34,s03-E4b,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+31,34,s03-E4c,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+31,34,s03-E4d,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+31,32,s03-X31a,assessment,1,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,33,s03-X31a,assessment,1,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,32,s03-X31b,assessment,0,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,33,s03-X31b,assessment,0,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+32,34,s03-E1a,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+32,34,s03-E2a,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+32,34,s03-E3a1,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+32,34,s03-E3a2,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E1b,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E2b,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E3b1,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E3b2,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+34,35,s03-X34a,Warm-up,1,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+34,35,s03-X34b,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+34,35,s03-X34c,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+34,35,s03-X34d,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
