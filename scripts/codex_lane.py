@@ -253,6 +253,23 @@ def cleared():
     return {ln.split('#')[0].strip() for ln in CLEARED.read_text(encoding='utf-8').splitlines()} - {''}
 
 
+
+TRACKING = re.compile(r'[?&](?:oai_link_source|utm_[a-z]+)=[^)\s"&#]*')
+
+
+def strip_tracking(paths):
+    """Drop tracking parameters Codex adds to links (`tel:988?oai_link_source=...`): kit rule "links are plain"
+    (kits/unit-write.md), found on 15 ELD K-2 days by the proof read 2026-12-15."""
+    for p in paths:
+        f = ROOT / p
+        if f.suffix not in ('.md', '.csv') or not f.exists():
+            continue
+        t = f.read_text(encoding='utf-8')
+        n = TRACKING.sub('', t)
+        if n != t:
+            f.write_text(n, encoding='utf-8')
+
+
 class Lane:
     def __init__(self, subj):
         if subj not in LANES:
@@ -715,6 +732,7 @@ class Lane:
                          % (course, ', '.join(outside[:12])))
             if not paths:
                 return ''
+            strip_tracking(paths)
             git('add', '-A', '--', *paths)
             code, out = git('commit', '-q', '-m', 'Codex lane (%s): %s\n\nRun by scripts/codex_lane.py; the gate was re-run '
                             'after the job.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>' % (self.subj, msg),
