@@ -12,7 +12,7 @@ credit: ours
 
 ## Items
 
-Teacher only: give in day 56's final ten minutes, six writing and four collecting/sorting. Reuse s03-R56. Return day 59 in response: five minutes carrying, five design evidence, five fresh explanation. It earns no unit 4 achievement points.
+Teacher only: give in day 56's final ten minutes, six writing and four collecting/sorting. Reuse s03-R56. Return day 59 in Teach and finish in Together: five minutes carrying, five design evidence, five fresh explanation. It earns no unit 4 achievement points.
 
 [[s03-R56]]
 

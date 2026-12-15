@@ -8,24 +8,44 @@ credit: ours
 
 # Exit cards, days 42 to 46
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice. Work alone. Answer on the ticket and in any exit box.
 
 ## Day 42
 
-Card 1: radish. Sown day 0. Sprouts day 4. Roots ready to pull day 28. Our radishes are on day 15 and have leaves. Card 2 (spoken): Max says, "Picking spinach leaves means new plants were made."
+This card is invented for practice. Radish: sown day 0, sprouts day 4, roots ready to pull day 28. Our radishes are on day 15 and have leaves. What stage comes next? Say why.
+
+**Exit box**
+
+Max says picking spinach leaves means new plants were made. What would you need to see?
 
 ## Day 43
 
-Card 1: a family record names Mom cat and Dad cat. Their three kittens all have pointed ears like their parents. One kitten has white paws. Card 2 (spoken): a picture of two red foxes standing in a field beside a fox cub.
+This card is invented for practice. A family record names Mom cat and Dad cat. Their three kittens all have pointed ears like their parents. One kitten has white paws. The other two do not. Why are the kittens alike yet different? Use the words trait and inherited.
+
+**Exit box**
+
+Two red foxes stand beside a fox cub. What would show they are the cub's parents?
 
 ## Day 44
 
-A record: pansy parents have ruffled petals. Their six offspring all have ruffled petals. Petal widths in whole centimeters: 4, 4, 5, 5, 5, 6.
+This record is invented for practice. Pansy parents have ruffled petals. Their six offspring all have ruffled petals. Petal widths in whole centimeters: 4, 4, 5, 5, 5, 6. Which petal feature do both parents and all six young plants have? Use the record to show how you know.
+
+**Exit box**
+
+Look at the pansy record. What is different? Say how you know.
 
 ## Day 45
 
-A record: gerbil parents have long tails. Their four pups all have long tails. Two pups have sandy coats and two have gray coats. A gray gerbil in the next cage looks like the gray pups.
+Invented for practice. Gerbil parents have long tails. All four pups have long tails. Two pups are sandy and two are gray. (a) All four pups have long tails like their parents. (b) A gray gerbil in the next cage is their father. Which does the record support?
 
-## Day 46 (exit ticket, on its own sheet)
+**Exit box**
 
-Squash parents: broad leaves. Young squash with broad leaves: 2 small, 3 medium, 1 large. Duck parents: broad bills. Ducklings with broad bills: 1 short, 2 medium, 3 long.
+Does statement (b) about the gray gerbil go beyond the record? Explain.
+
+## Day 46
+
+These records are invented for practice. Squash parents: broad leaves. Young squash with broad leaves: 2 small, 3 medium, 1 large. Duck parents: broad bills. Ducklings with broad bills: 1 short, 2 medium, 3 long. Make a labeled bar graph for each family.
+
+**Exit box**
+
+Look at the family records and your two graphs. What is alike in each family, and what is different?

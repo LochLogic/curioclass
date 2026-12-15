@@ -10,9 +10,9 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-Three cards, each marked by every child, then six rotating children say why, one card each. A miss: the teacher models observation to claim on a second picture. No heredity and no light mechanism.
+In the Warm-up read the three cards and show only the pictures. Everyone sketches a lamp choice, matching leaves and both water signs on a folded sheet. Scan all three responses before six children explain, one card each. A miss: the teacher models observation to claim on a second picture. No heredity and no light mechanism.
 
-**Card 1: a toy in a dark box.** Two small pictures. Left: a closed box with a toy inside and no lamp, labeled dark. Right: the same box with the lid off and a lamp shining on the toy, labeled lamp on.
+**Card 1: a toy in a dark box.** Two small pictures. Left: an open box with a toy hidden in darkness and no lamp, labeled dark. Right: the same open box and a lamp shining on the toy, labeled lamp on.
 **Say:** "Mark the picture that shows why we can see the toy. Tell us why."
 **Key (teacher):** The lamp-on picture; we see the toy when light shines on it (grade 1 review).
 

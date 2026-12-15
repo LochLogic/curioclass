@@ -22,7 +22,7 @@ Look-fors: L, 2 points: P, then Q, then R, linked to undisturbed layers. | E, 2 
 
 Meets: P, Q, R from oldest to youngest. P was land because of roots. Q was sea because of shells. We do not know R's environment. | Does not meet: Even overturned layers must have their oldest layer lowest. (error F).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E2-match (day 72)
 
@@ -34,7 +34,7 @@ Look-fors: N, 2 points: one for the near and far match linked to ordered fossils
 
 Meets: The near and far layers probably match because their fossils are in the same order. The other one shares only colors. | Does not meet: Matching color alone proves a match. (error G).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E2-deform (day 72)
 
@@ -46,7 +46,7 @@ Look-fors: D, 2 points: one for all layers before both changes; one for leaving 
 
 Meets: All three layers were there first. We cannot tell if they bent or shifted first. | Does not meet: Lowest is always oldest, regardless of overturning. (error F).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E2-cut (day 72)
 
@@ -58,7 +58,7 @@ Look-fors: V, 2 points: one for cutting after displacement, linked to the layer 
 
 Meets: The notch cuts the shifted layers, so it came later. The gravel came after the notch. | Does not meet: This river always occupied this notch, before the layers. (error H).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
 
 ## s04-E2-limit (day 72)
 
@@ -70,7 +70,9 @@ Look-fors: U, 2 points: one for layers before deformation; one for the cut cross
 
 Meets: Layers were there before they bent, and the notch cuts the shifted layers. | Does not meet: Every feature appeared at once because it is visible now. (error x).
 
-Hand back: day 73, Revision.
+Hand back: day 73, On your own: Revision.
+
+Use the generated practice key for the assigned repair. Show: mark the page. Check every response for private task marks, redirect from feedback.
 
 ## s04-P73-revision (day 73)
 
@@ -84,15 +86,17 @@ Hand back: day 74, Launch.
 
 ## s04-P73-change (day 73)
 
-Answer: Specific evidence linked to a changed claim; paired speech or paper equally accepted.
+Answer: Specific evidence linked to a changed claim; collect a personal written or dictated note after partner talk.
 
-Look-fors: Look for the stated observation and its evidence link: Specific evidence linked to a changed claim; paired speech or paper equally accepted.
+Look-fors: Look for the stated observation and its evidence link: Specific evidence linked to a changed claim; collect a personal written or dictated note after partner talk.
 
-Meets: Specific evidence linked to a changed claim; paired speech or paper equally accepted. | Does not meet: My explanation changed because it is longer. (error x).
+Meets: Specific evidence linked to a changed claim; collect a personal written or dictated note after partner talk. | Does not meet: My explanation changed because it is longer. (error x).
 
 Hand back: day 74, Launch.
 
 ## s04-P73-fresh (day 73)
+
+Collect every unscored half slip independently after revision. Preserve all earlier scores.
 
 Answer: Break A came first, because the later cap crosses it without offset. Crack B cuts that cap, so B came later. No exact duration follows.
 

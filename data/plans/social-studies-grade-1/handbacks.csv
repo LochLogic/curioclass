@@ -163,32 +163,32 @@ from_day,to_day,what,where,minutes,error,note
 54,55,s05-E13 s05-E14 s05-E15 s05-E16,Reteach,1,G,item 4 group; a caption says where the government meets
 54,55,s05-E17 s05-E18 s05-E19,Reteach,1,O,item 5 group; one meaning for each symbol; P goes to the same group
 54,55,s05-E20 s05-E21,Reteach,1,T,item 6 group; a claim joined to a source detail
-56,57,s06-X56,Return,4,A,"section 6.1 plan: repair A at the whole class, one new street picture"
-56,57,s06-X56b,Return,0,A,"section 6.1 plan: repair A at the whole class, one new street picture"
-57,58,s06-X57,Return,3,H,read the speaker's words first; retry with a fresh greeting card
-57,58,s06-X57,Return,2,I,two bins; sort four new cards
-58,59,s06-X58,Return,5,B,"weather changes a coat, not a word; sort three new cards"
-59,60,s06-X59,Return,5,C,the Hazel Town cards again; a fresh town
-59,60,s06-X59b,Return,0,C,the Hazel Town cards again; a fresh town
-60,61,s06-X60,Return,2,F,a new calm line from the nation's page in our words
-60,61,s06-X60,Return,2,J,forced removal said plainly once; no picture
-60,61,s06-X60,Return,1,L,a new strip: what a count can show
-61,62,s06-X61,Return,3,G,"two new cards, a liking and a detail"
-61,62,s06-X61,Return,2,M,"a fresh card, a separate detail for each side"
-62,63,s06-X62,Return,5,D,find the detail behind a meaning; retry with a fresh symbol
-63,64,s06-X63,Return,5,K,a hope and not equal for all; sort three statements
-63,64,s06-X63b,Return,0,K,a hope and not equal for all; sort three statements
-64,65,s06-X64,Return,3,C,"belonging is shared country, not sameness"
-64,65,s06-X64,Return,2,E,the choice line; a fresh case with no words said
-65,66,s06-X65,Return,5,D,"say the words, find the detail, say what it expresses; retry with a taught phrase"
-66,68,s06-X66,Reteach,0,M,"item 6 group, from the written move card"
-66,68,s06-X66b,Reteach,0,M,"item 6 group, from the written move card"
-67,68,s06-E1 s06-E2 s06-E3,Reteach,2,A,item 1 group
-67,68,s06-E4 s06-E5,Reteach,2,B,item 2 group; I goes to the same group
-67,68,s06-E6 s06-E7 s06-E8 s06-E9,Reteach,2,D,item 3 group; K goes to the same group
-67,68,s06-E10 s06-E11,Reteach,2,C,item 4 group; E goes to the same group
-67,68,s06-E12 s06-E13,Reteach,1,E,item 5 group; D goes to the same group
-67,68,s06-E14 s06-E15 s06-E16,Reteach,1,G,item 6 group; C and M go to the same group
+56,57,s06-X56,warm-up,4,A,Contrast Ridge Town views. Use the same repair in a small group for a few.
+56,57,s06-X56b,warm-up,0,A,Contrast Ridge Town views. Use the same repair in a small group for a few.
+57,58,s06-X57,warm-up,3,H,Read the speaker before judging the Thistle Market bell.
+57,58,s06-X57,own,2,I,two bins; sort four new cards
+58,59,s06-X58,warm-up,3,B,"weather changes a coat, not a word; sort three new cards"
+59,60,s06-X59,warm-up,5,C,the Hazel Town cards again; a fresh town
+59,60,s06-X59b,warm-up,0,C,the Hazel Town cards again; a fresh town
+60,61,s06-X60,warm-up,2,F,a new calm line from the nation's page in our words
+60,61,s06-X60,own,2,J,forced removal said plainly once; no picture
+60,61,s06-X60,own,1,L,a new strip: what a count can show
+61,62,s06-X61,warm-up,3,G,"two new cards, a liking and a detail"
+61,62,s06-X61,own,2,M,"a fresh card, a separate detail for each side"
+62,63,s06-X62,warm-up,5,D,find the detail behind a meaning; retry with a fresh symbol
+63,64,s06-X63,warm-up,5,K,a hope and not equal for all; sort three statements
+63,64,s06-X63b,warm-up,0,K,a hope and not equal for all; sort three statements
+64,65,s06-X64,warm-up,3,C,"belonging is shared country, not sameness"
+64,65,s06-X64,own,2,E,the choice line; a fresh case with no words said
+65,66,s06-X65,warm-up,5,D,"say the words, find the detail, say what it expresses; retry with a taught phrase"
+66,68,s06-X66,Groups,0,M,Item 6 also takes error C and error G from the exit.
+66,68,s06-X66b,Groups,0,M,Item 6 also takes error C and error G from the exit.
+67,68,s06-E1 s06-E2 s06-E3 s06-E3b,Groups,2,A,item 1 group
+67,68,s06-E4 s06-E5,Groups,2,B,item 2 group; I goes to the same group
+67,68,s06-E6 s06-E7 s06-E8 s06-E9 s06-E6b,Groups,2,D,item 3 group; K goes to the same group
+67,68,s06-E10 s06-E11 s06-E10b,Groups,2,C,item 4 group; E goes to the same group
+67,68,s06-E12 s06-E13 s06-E13b,Groups,1,E,item 5 group; D goes to the same group
+67,68,s06-E14 s06-E15 s06-E16,Groups,1,G,item 6 group; C and M go to the same group
 69,70,s07-X69,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
 69,70,s07-X69b,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
 70,71,s07-X70,Warm-up,4,M,sort four question cards onto a fact we can look for and what someone likes
@@ -246,3 +246,10 @@ from_day,to_day,what,where,minutes,error,note
 29,31,s03-P29-3,Return,0,,Return the written task with its feedback in the minute already counted for the day 29 piece.
 51,52,s05-W51 s05-P51-2,warm-up,0,,Return with the labeled drawing.
 52,53,s05-P52-2,warm-up,0,,Return with the map and feedback for revision.
+57,58,s06-X57b,warm-up,0,H,Return the explanation with the mark. Use the same repair and record only evidence shown.
+58,59,s06-X58b,warm-up,0,B,Return the explanation with the mark. Use the same repair and record only evidence shown.
+60,61,s06-X60b,own,0,J,Return the explanation with the mark. Use the same repair and record only evidence shown.
+61,62,s06-X61b,own,0,M,Return the explanation with the mark. Use the same repair and record only evidence shown.
+62,63,s06-X62b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.
+64,65,s06-X64b,own,0,E,Return the explanation with the mark. Use the same repair and record only evidence shown.
+65,66,s06-X65b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.

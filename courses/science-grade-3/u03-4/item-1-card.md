@@ -8,7 +8,7 @@ credit: ours
 
 # Item 1 card (day 55)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 Read aloud. This is scored work, done alone.
 

@@ -7,25 +7,30 @@ credit: All ours.
 ---
 # Day 80 practice
 
-Equal-century line: 1600 __________ 1700 __________ 1800
+Use the student page for sources, diagrams and answer spaces.
 
-1. [[s05-P80-1]]
+**Warm-up.** Mark your map answer. Then use the century line and colony question.
 
-__________________________________________________
+[[s05-K80]]
 
-__________________________________________________
+[[s05-P80-1]]
 
-2. [[s05-P80-2]]
+[[s05-P80-2]]
 
-__________________________________________________
+**Teach.** Follow the reading and directions.
 
-__________________________________________________
+**Together.** Show each mark before moving on.
 
-3. [[s05-P80-3]]
+[[s05-P80-3]]
 
-__________________________________________________
+**On your own.** Revise your question and match it to evidence.
 
-__________________________________________________
+[[s05-P80-6]]
 
-Question cards: How long was the trip? When did the event happen?
-Evidence cards: journey record with departure and arrival times; dated event record.
+[[s05-P80-4]]
+
+[[s05-P80-5]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.
