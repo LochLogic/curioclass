@@ -1,0 +1,23 @@
+STATUS: PASS
+Line: section science-grade-6 2.4
+
+Read cold: docs/courses/science-grade-6/u02-4.md in full and its pieces (beakers, case-35 to case-39, frames, fronts, motion-key, opener, sketch, strips, times), judged against s02.md, the days.csv, items.csv, wrongs.csv, errors.csv and handbacks.csv rows for days 35 to 39, DEFAULTS.md, ENGINES.md and `dayshape.py shape`. One investigation run, d035 to d039: an engage dye lab (35), explicit explain days (36 and 39), an explore day on paper simulation (37) and an apply day (38). Each `## Day N` block has role-word parts summing to 50 minutes, a Show: line with a teacher move in the I2 part, On your own at or above floor (run IW 87/250 = 35%) with a small group from the last exit, and an exit every child writes. The science is right and kept qualitative: temperature tracks average particle kinetic energy; total thermal energy also depends on amount, material and state; dye does not show particles or rule out currents. Every piece agrees with its key: Dye fronts elapsed 53 and 107 s; the One tick of motion order Cove, Lake, River, Bay against 12.4, 17.6, 26.2 and 32.4 °C; Speed strips counts 2,3,2,1 and 1,2,3,2 against the overlay; Speed bands 14 against 3; Liquid samples key A/C. No FIRM found.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/science-grade-6/u02-4/case-35.md:15 | SOFT | key | The cool shading in Channels runs x 246 to 414, exactly 6 cell widths, but it straddles grid lines (half, five full, half). A child counting colored squares can say seven where the key says six. The warm span (176 to 484) sits on lines. The comparison the key asks for is unaffected, and "accept equivalent evidence" covers it | When the figure is next regenerated, align the cool rect to whole cells (x 232 to 400 or 260 to 428), or add to the key: "accept seven partly colored squares". Not changed in this read (a picture change is not FIRM) |
+| docs/courses/science-grade-6/u02-4.md:150 | SOFT | other | The day 39 Partners line says "Flip each pair for a labeled explanation", but beakers.md has no back. The day has the teacher read Beaker backs from motion-key.md | Write "Turn each pair face down; the teacher reads its Beaker backs line" |
+| docs/courses/science-grade-6/u02-4.md:46 | SOFT | handoff | D is carried to day 40 as one eight-minute On your own slot (handbacks.csv agrees), so day 40 holds the D repair and its own small group inside one On your own | None here; section 2.5's read should confirm that day 40's On your own holds both |
+
+Counts: 0 FIRM, 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: none
+For the layers below: day 39's "I can" line did not copy the plan word for word; fixed in this read. No other day faults.
+Checked / not checked:
+- Checked: plan fields 1 to 11; each Day block against its day (part headings and minutes match exactly for 35 to 39); the run line, phases and explicit reasons; E35 to E39 against s02 field 5's day 39 exit row, items, wrongs and handbacks; every piece's numbers against the keys; safety for day 35 (dye allergies checked privately, the teacher dispenses water at or below 40 °C and takes the dye waste, goggles, no sprays, 12 cups poured in 5 minutes = 25 s a cup).
+- Not checked: unitplan.py; the OpenSciEd lessons 10 to 12 (the teacher editions are unread, as the plan says); the particle-collisions tool (spec only).
+The read found 0 FIRM. Fixed and re-checked: none
+Checks after fixes: clean (dayshape report --verbose and --plans --verbose name no day 35 to 39 and no u02-4 plan day; lesson.py check: 0 failures on u02-4 days)
+
+<!-- read-hashes {"section:science-grade-6:2.4": {"courses/science-grade-6/u02-4/beakers.md": "fded74ff506226af", "courses/science-grade-6/u02-4/case-35.md": "a500ad3e6b93e765", "courses/science-grade-6/u02-4/case-36.md": "c62d8a39bbc8da74", "courses/science-grade-6/u02-4/case-37.md": "b9c6cba5f2e774f2", "courses/science-grade-6/u02-4/case-38.md": "afe7282beb17d1d6", "courses/science-grade-6/u02-4/case-39.md": "7ad338c45eef511e", "courses/science-grade-6/u02-4/frames.md": "88b8129a96d6a572", "courses/science-grade-6/u02-4/fronts.md": "c76b3c42b7c5f887", "courses/science-grade-6/u02-4/motion-key.md": "d25110e7916a8ccc", "courses/science-grade-6/u02-4/opener.md": "f1d9f2c3956c203b", "courses/science-grade-6/u02-4/sketch.md": "e19fabe9d47f5d95", "courses/science-grade-6/u02-4/strips.md": "f4838324ac065c16", "courses/science-grade-6/u02-4/times.md": "12549f2e169c0352", "docs/courses/science-grade-6/u02-4.md": "99e377d1cba1f571"}} -->
