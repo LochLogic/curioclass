@@ -15,7 +15,7 @@ Every card prints "invented for practice". Plain black line drawing on white. Cr
 **Picture, dated 2018:** The same classroom with desks in groups, a wall screen and the same globe on its shelf.
 **Say:** "Which is older? Read the date."
 
-## Pine Cove, 1985 (pairs work)
+## Pine Cove, 1985 (work alone, then compare)
 
 **Picture:** A small sandy beach in a cove, a boat ramp, a wooden fence along the top of the beach and a shed.
 
@@ -29,6 +29,6 @@ Every card prints "invented for practice". Plain black line drawing on white. Cr
 
 The beach. The edge of the water. The boat ramp. The fence. The shed.
 
-## Key (teacher)
+## Chart notes for the teacher
 
 Changed: the beach (wider) and the edge of the water (farther out). Stayed: the boat ramp, the fence and the shed. Why: the reason card. The two pictures alone do not say why. The classroom pair is for retrieval only: the 1998 card is older, the 2018 card is nearer to today.

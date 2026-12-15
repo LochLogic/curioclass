@@ -9,10 +9,12 @@ credit: ours
 
 Name ______________________
 
-**Where on Earth.** Find the place on the globe first. Say where it lies with a compass word. Check the Southern Ocean.
+Check your returned work with a partner. Do the new card alone.
 
-**Land, water and climate.** Say today or many years. Say what the land and water do. Say what people there might need.
+**1. Where on Earth.** Find the place on the globe first. Say where it lies with a compass word. Check the Southern Ocean.
 
-**Change over time.** Read both dates. Say what changed and what stayed. Read why from the card; if the card does not say, say that.
+**2. Land, water and climate.** Say today or many years. Say what the land and water do. Say what people there might need.
 
-**My choice and my source.** I choose ______ because ______. The ______ shows ______, made by ______.
+**3. Change over time.** Read both dates. Say what changed and what stayed. Read why from the card; if the card does not say, say that.
+
+**4. My choice and my source.** I choose ______ because ______. The ______ shows ______, made by ______.
