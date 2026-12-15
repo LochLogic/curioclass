@@ -96,3 +96,4 @@ from_day,to_day,what,where,minutes,error,note
 44,45,s02-M2r,Warm-up,0,,Return with the original in the shared private slot.
 44,45,s02-M3r,Warm-up,0,,Return with the original in the shared private slot.
 50,51,s02-X50,Check,0,,Return with the written case comments. Last four revision minutes.
+34,35,s02-P34-3,Warm-up,0,,Return bath paragraph comments with the exit in the same five minutes.

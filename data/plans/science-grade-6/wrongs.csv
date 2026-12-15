@@ -175,3 +175,36 @@ s02-P28-2,The same blue liquid would always leave a colorless mark.,,,x,Compare 
 s02-P28-3,The outside drops prove leakage.,,,G,Compare colors before interpreting small changes.
 s02-P18-0,I listed only the identical water amounts.,,,x,Compare the walls and tops.
 s02-P19-0,The extra cup produced cold.,,,I,Follow each column from its first reading.
+s02-P29-1,Outside drops prove the cup leaked.,,,G,Check what could have leaked from inside.
+s02-P29-2,The lid blocked every energy route.,,,C,Trace the water route and check the probe separately.
+s02-P29-3,Any loss proves evaporation.,,,L,Check dry bases and spill notes before explaining a loss.
+s02-P31-1,A lid prevents all energy transfer.,,,C,Compare the probe readings with the cover in place.
+s02-P31-2,A balance measures how many degrees the cup warms.,,,x,Identify the unit on each instrument.
+s02-P31-3,Room particles must pass through the wall.,,,E,Keep the seal intact and trace energy separately.
+s02-P31-4,An intact lid blocks every transfer of energy.,,,C,Follow both columns before editing the arrows.
+s02-P32-1,Outside particles have to cross the wall.,,,E,Trace the seal and distinguish the two arrow styles.
+s02-P32-2,The cover stops all energy reaching the water.,,,C,Keep possible routes open until the readings arrive.
+s02-P32-3,The same time guarantees the same energy transfer.,,,F,Subtract each start before comparing and check for other inputs.
+s02-P33-1,Equal times ensure equal energy transfer.,,,F,Track both columns across the same interval.
+s02-P33-2,The ray going straight through warms the film directly.,,,M,Trace each arrow to its end.
+s02-P33-3,The lid blocks all energy transfer in darkness.,,,C,Separate what was blocked from what still touched the cup.
+s02-P34-1,The middle ray passing through warms the film directly.,,,M,Trace to the endpoint inside the film.
+s02-P34-2,Cold will flow into the bath.,,,A,Label both waters before predicting.
+s02-P34-3,Water particles had to cross the cup wall.,,,E,Use both changes and distinguish energy from matter.
+s02-P35-1,Cold moved from the cup into the bath.,,,A,Follow both readings and locate the receiver.
+s02-P35-2,Give the warm cup a larger drop to make the test fair.,,,x,Match amount and release position.
+s02-P35-3,The cool drop took 119 seconds because that was the clock reading.,,,J,Subtract the release reading for each cup.
+s02-P36-1,More spread means a larger dose.,,,N,Check the drop entries before comparing times.
+s02-P36-2,I watched one water particle all the way across.,,,x,Separate the color boundary from an unseen particle.
+s02-P36-3,Cool water particles are motionless.,,,O,Look for arrows in both fields and a caption separating measurement from prediction.
+s02-P37-1,It stays at the dot because cool particles stop.,,,O,Trace from the dot to the arrow tip.
+s02-T37-1,Lake travels farther because it points down.,,,x,Compare lengths over the same tick.
+s02-P37-2,The faster paths have less kinetic energy.,,,P,Use all three paths in each row.
+s02-P38-1,The longer path has less kinetic energy.,,,P,Align the time intervals before comparing lengths.
+s02-P38-2,Each particle has the same average energy so every speed matches.,,,H,Point to two distinct distances in the same row.
+s02-T38-1,Put a single dot at each different length and discard ties.,,,x,Keep eight marks on each strip.
+s02-P38-3,Every particle in a sample has its average energy.,,,H,Use the direction of the shift and the spread within a row.
+s02-P39-1,All particles have the group's average energy.,,,H,Identify separate positions in one row.
+s02-T39-1,The same temperature forces the combined total to stay the same.,,,D,Match stacks on the two copies and count both sets.
+s02-P39-2,Both pairs change only the amount.,,,x,Check the units beside each value.
+s02-P39-3,Equal temperatures force equal total thermal energies.,,,D,"Use the unchanged pattern, the extra particles and the example."
