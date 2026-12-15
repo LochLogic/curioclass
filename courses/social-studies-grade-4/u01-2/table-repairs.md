@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.2
 version: draft 2, not yet taught
 credit: ours
-teacher_note: No one-and-a-half-bar computation in practice. Show teacher-only answers after each attempt.
+teacher_note: Start with the bottom repair. In Together, scan raised sheets one match at a time. Reveal each overlay row only after individual attempts. Hold the combined bar case.
 ---
 # Match and repair the supplied table
 

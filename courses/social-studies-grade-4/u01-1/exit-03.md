@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Keep hidden until day 3 Exit ticket. Print both exit questions on one half slip. Print the Exit Lands Inset for each child. The Exit Physical Map is only on day 3's Side 2. Every stem exactly matches items.csv; teacher-only answers in key-03.md.
+teacher_note: Hold until day 3 Exit ticket. Use Side 2 for the landform labels. Then release the inset for the nation name on the half slip. Collect all three pieces. Keep key-03.md private.
 ---
 # Held day 3 evidence
 

@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Read the cards aloud. Use these printed, credited cards if a local page, visitor or photo is unavailable. Current lands and ancestral homelands differ; no guessed nation boundary.
+teacher_note: Read these public accounts aloud. Distinguish present lands from ancestral homelands. Check traces and matches before each child uses the cards alone.
 ---
 # Landforms and living peoples
 

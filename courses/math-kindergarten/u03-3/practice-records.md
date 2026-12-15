@@ -5,7 +5,7 @@ unit: 3.3
 stretch: 3
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read the day practice prompt aloud. One blank panel for each picture response; no preset answers. Use only the current day practice pictures, not reserved exit or assessment masters.
+teacher_note: Read the day practice prompt aloud. Hold up one panel per guided response. Scan all marks before continuing. Use the back for independent repeats. Leave no preset answers. Use only the current day practice pictures, not reserved exit or assessment masters.
 ---
 # My picture record
 

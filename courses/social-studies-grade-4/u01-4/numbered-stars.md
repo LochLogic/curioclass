@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.4
 version: draft 2, not yet taught
 credit: ours
-teacher_note: The letter grid uses cells. The degree grid uses intersections. Teacher reads existing stars; do not model plotting a supplied pair.
+teacher_note: Display the grids only. Check each label for A before children match B and C alone. Keep plotting for the exit.
 ---
 # Cells and numbered stars
 
