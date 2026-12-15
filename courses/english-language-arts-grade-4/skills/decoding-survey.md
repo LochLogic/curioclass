@@ -78,7 +78,7 @@ Columns 5 and 6 are made-up words throughout. Accept plausible vowel, stress and
 | 16 | private | donate | vehicle | tropical | drunicle | zempical |
 | 17 | breakable | readable | sensible | terrible | drentable | flessible |
 | 18 | prepay | pretest | misprint | misplace | predrent | misflib |
-| 19 | useful | thoughtful | homeless | endless | snempful | gribless |
+| 19 | useful | thoughtful | spotless | endless | snempful | gribless |
 | 20 | goodness | weakness | softly | easily | snabness | vempily |
 | 21 | section | direction | division | discussion | frenction | drission |
 | 22 | shipment | pavement | enjoyment | excitement | glempment | shentment |
