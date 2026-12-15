@@ -5,6 +5,7 @@ unit: 5.4
 version: draft, not yet taught
 credit: ours
 exit: half
+teacher_note: Give one slip per child. Allow four minutes alone and one to collect all thirty. No second item.
 ---
 
 # Day 90 exit ticket
