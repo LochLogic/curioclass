@@ -13,5 +13,8 @@ credit: ours
 | | | | | |
 | | | | | |
 | | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
 
-One line each school day through day 78. Say what we did, not what it caused.
+Enter a dated line for each day of action through day 78. Record what happened.

@@ -10,6 +10,8 @@ credit: All ours.
 
 Before class only; keep private. Read child print aloud. Scale: shown, shown with help, not yet seen. Record heard words separately from paper; never infer a missing spoken component. Every quantity and scene here is invented for practice.
 
+During Together check both group links, the direction pieces move and the unchanged whole ten. Show a missed move again with pieces and check all responses. Use one independent exit record per child, including both story records on day 124 and both splits before the day 125 strip.
+
 ## s07-F123-repair-whole
 
 Correct the total marked on this eight-piece record.

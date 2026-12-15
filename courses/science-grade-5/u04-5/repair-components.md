@@ -9,7 +9,7 @@ credit: All ours.
 
 # Day 81 separate component cards
 
-Teacher cutting master. Assign at most four components, never all cards.
+Check your first marked line against the displayed routes. Use only your assigned cards.
 Five minutes each: compare two, annotate two, submit one. No retry records here.
 
 ## A: centerward

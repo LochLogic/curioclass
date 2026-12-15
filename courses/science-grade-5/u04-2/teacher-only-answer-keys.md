@@ -1,5 +1,5 @@
 ---
-piece: blank
+piece: opener
 course: science-grade-5
 unit: 4.2
 stretch: 4
@@ -11,6 +11,10 @@ audience: teacher
 # Teacher-only solved evidence and samples
 
 Teacher only. Keep apart from every child packet.
+
+Check all raised sheets or signals. On a mismatch trace the evidence and take a second response before release. Collect one independent exit per child.
+
+67, raise the sunlight direction. 68, show the pencil bars. 69, signal illumination before revealing the light. 70, raise the single strip before graphing daylight alone.
 
 ## s04-X67
 
@@ -38,7 +42,7 @@ Meets: Spin shifts apparent sun position and shadow. Later the site turns away f
 
 ## s04-X70
 
-Answer: Paired bars: daylight 12,14,12; darkness 12,10,12 hours. June has two more light and two fewer dark hours than either other month. Spin explains daily cycling; seasonal cause not demanded.
+Answer: Paired bars: daylight 12,14,12; darkness 12,10,12 hours. June has two more light and two fewer dark hours than either other month. Daily-spin or seasonal-cause explanations are not required by this stem.
 
 Look-fors: paired bars with labels and complements | evidenced seasonal contrast
 
@@ -78,19 +82,19 @@ Meets: Lamp-facing half lit; opposite half not lit. Earth center and lamp stay f
 
 ## s04-P69-mark
 
-Answer: Opposite incoming lamp direction; no shadow-to-darkness sequence.
+Answer: Right of the peg, away from the lamp. The shadow extends in the incoming beam's travel direction.
 
-Look-fors: relevant component identified
+Look-fors: shadow mark right of peg | away from lamp source, not opposite beam travel
 
-Meets: Opposite incoming lamp direction; no shadow-to-darkness sequence. | Not yet: Marked evidence does not match the record. (error x)
+Meets: The shadow is right of the peg, away from the lamp. | Not yet: Left of the peg, toward the lamp. (error x)
 
 ## s04-P70-bars
 
-Answer: January nine, May fifteen, September thirteen hours; zero baseline and labels.
+Answer: January 9, May 15, September 13 hours; labeled bars share zero. Daylight increases, then decreases among these samples.
 
-Look-fors: relevant component identified
+Look-fors: zero baseline, month and hour labels, accurate bars | evidenced increase then decrease
 
-Meets: January nine, May fifteen, September thirteen hours; zero baseline and labels. | Not yet: Marked evidence does not match the record. (error x)
+Meets: Bars show January 9, May 15 and September 13 hours. May exceeds January; September falls below May. | Not yet: Every month has equal daylight duration. (error C)
 
 ## s04-P70-strip
 
@@ -99,3 +103,27 @@ Answer: Eight of twenty-four hours remain; separate from monthly graphs.
 Look-fors: relevant component identified
 
 Meets: Eight of twenty-four hours remain; separate from monthly graphs. | Not yet: Marked evidence does not match the record. (error x)
+
+## s04-K67-sun
+
+Answer: North, opposite the southward shadow.
+
+Look-fors: Locate southward ground mark. | Trace backward across stick to north.
+
+Meets: North, opposite the southward shadow. | Not yet: South, beside the shadow. (error x)
+
+## s04-P67-next
+
+Answer: Any clearly labeled prediction separate from an observed mark; later evidence may revise it.
+
+Look-fors: Prediction distinguished from observation.
+
+Meets: Any clearly labeled prediction separate from an observed mark; later evidence may revise it. | Not yet: My predicted mark was measured. (error x)
+
+## s04-K68-pencils
+
+Answer: Two bars start at zero, end at 6 and 8, and have pencil and centimeter labels.
+
+Look-fors: Label equal intervals in centimeters from zero. | Label pencil A and pencil B. | Extend bars to 6 and 8.
+
+Meets: Two bars start at zero, end at 6 and 8, and have pencil and centimeter labels. | Not yet: Bars start at different baselines. (error x)

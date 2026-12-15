@@ -12,6 +12,10 @@ audience: teacher
 
 Teacher only. Keep apart from every child packet.
 
+Check all raised sheets or signals. On a mismatch trace the evidence and take a second response before release. Collect one independent exit per child.
+
+71, signal the count for two dots. 72, raise each midnight arrow. 73, signal the moving part before testing alone. 74, show the raw entry for one plotted observation at a time.
+
 ## s04-X71
 
 Answer: One symbol per evening: winter C=3,D=0; summer C=0,D=3. Include key/group/season labels and explicit zeros. Cause not required; omissions alone are not D.

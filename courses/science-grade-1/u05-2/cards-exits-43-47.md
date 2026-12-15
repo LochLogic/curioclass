@@ -7,26 +7,46 @@ credit: ours
 ---
 # Exit cards, days 43 to 45 and 47
 
-Keep these out of sight until each day's exit. Say "this is invented for practice" first. Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Every card is a schematic and supplies no result. Every child touches a card or shows thumb up or down; the teacher hears a rotating six, 20 seconds each, and writes who on the record sheet. None shows the strip, the class pieces or the day 46 records. Keys and wrong answers are in key-cards-exits-43-47.md (teacher only, never printed for children).
+Keep each day's pictures sealed separately until its exit. On day 47 the fresh evidence begins with private inspection. Prepare one set of movable choices per child. Use bold outlines, one picture per choice and no answer labels. Read only the spoken text. Each child touches and raises a choice or shows a thumb on the same signal. Give no feedback between items. Scan every response in seating order. Accept pointing or an adapted signal. Only the teacher uses the matching key.
 
-## Day 43 (items s05-X43a and s05-X43b)
+## Day 43 (item s05-X43a)
 
-**X43a.** Three trial cards of new pieces in the same beam, each card showing the piece and its screen only: a small wooden board (no patch on the screen), a sheet of tracing paper (a dim patch), a clear page protector (a bright patch). The results are not said aloud. Spoken: "Touch the piece that blocked the light."
+On the wooden board card show a shadow with no bright patch, on the tracing paper card a dim patch and on the protector card a bright patch. Draw the screens without explaining them aloud.
 
-**X43b.** Spoken: "Pip tried three new pieces. Each time Pip moved the flashlight closer, so the patch was easy to see. Is that a fair test? Thumb up for yes, thumb down for no, on show me."
+**Spoken.** Invented for practice. Three trial cards show new pieces held in the same beam, each card showing the piece and its screen: a small wooden board, a sheet of tracing paper, a clear page protector. Touch the piece that blocked the light.
+
+## Day 43 (item s05-X43b)
+
+Put away the piece choices. Signal after reading the entire story.
+
+**Spoken.** Invented for practice. Pip tried three new pieces in the beam. Each time Pip moved the flashlight closer, so the patch was easy to see. Is that a fair test? Thumb up for yes, thumb down for no, on show me.
 
 ## Day 44 (item s05-X44)
 
-Cards: a new shiny tray tried in the beam, a bright patch on the side screen and no patch behind it. Spoken: "Pip says the light went through the tray. Is Pip right? Thumb up for yes, thumb down for no, on show me."
+Show both screens with the tray between them. Signal after the claim.
 
-## Day 45 (items s05-X45a and s05-X45b)
+**Spoken.** Invented for practice. A new shiny tray is held in the beam. A bright patch shows on the side screen and no patch shows on the screen behind the tray. Pip says the light went through the tray. Is Pip right? Thumb up for yes, thumb down for no, on show me.
 
-**X45a.** A fresh six-card record, invented. Five cards are laid in three hoops (lets light through, lets some through, blocks light). The sixth card is held up: a shiny steel bowl turned on its side in the beam, no patch on the screen behind, a bright patch on the side screen. Spoken: "Touch the hoop this card goes in."
+## Day 45 (item s05-X45a)
 
-**X45b.** Two plan pictures; the flashlight is taped in place in both. Plan 1: the screen is taped in place too. Plan 2: the screen is moved for each piece. Spoken: "Touch the plan that is fair."
+Show five new screen records in three hoops, two bright, one dim and two shadows. Give each child three matching hoop pictures to touch and lift. Allow another grouping with an explanation.
 
-## Day 47 (items s05-X47a and s05-X47b), fresh cards, unscored
+**Spoken.** Invented for practice. Five cards of a new record are laid in the class's three hoops. The sixth card is held up: a shiny steel bowl turned on its side in the beam, no patch on the screen behind it, a bright patch on the side screen. Touch the hoop this card goes in.
 
-**X47a.** A firefly glowing on a night with no moon and no lamp, and a leaf hanging on a far branch across the picture, too far for the firefly's glow to reach. Source for the firefly: sources.csv 9L. Spoken: "Touch the one we can see with no other light."
+## Day 45 (item s05-X45b)
 
-**X47b.** Two trial cards: a kitchen-roll sheet in the beam with a dim patch behind it; a baking-tin lid in the beam with a patch at the side and none behind. Spoken: "Touch the piece where light went through."
+Use two separate pictures. Show the change of screen position in plan 2 with an arrow.
+
+**Spoken.** Invented for practice. Two plan pictures for testing a new piece. The flashlight is taped in place in both. Plan 1: the screen is taped in place too. Plan 2: the screen is moved for each piece. Touch the plan that is fair.
+
+## Day 47 (item s05-X47a)
+
+Separate the glowing insect and distant leaf. Allow a closed fist for neither. Firefly source 9L.
+
+**Spoken.** Invented for practice. A firefly glows on a night with no moon and no lamp, and a leaf hangs on a far branch across the picture, too far for the firefly's glow to reach. Touch the one we can see with no other light.
+
+## Day 47 (item s05-X47b)
+
+Show both screen positions. Keep the pieces separate and label them with pictures. The day 47 choices are unscored.
+
+**Spoken.** Invented for practice. Two trial cards. A kitchen-roll sheet in the beam shows a dim patch on the screen behind it; a baking-tin lid in the beam shows a patch on the side screen and none behind. Touch the piece where light went through.
