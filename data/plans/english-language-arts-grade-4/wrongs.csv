@@ -1262,3 +1262,43 @@ s02-K49-recall,An arrow always counts animals.,,,AD,"Revisit the marked feature,
 s02-K49-word,Because the plates cause all the behaviors.,,,V,"Revisit the marked feature, then try independently."
 s02-K50-recall,The sac disappears.,,,A,"Revisit the marked feature, then try independently."
 s02-K50-word,Scope and bio.,,,H,"Revisit the marked feature, then try independently."
+s02-K51-recall,Every guarantees safety.,,,Q,Compare with the stated job or source. Retry the missed step privately.
+s02-P51-inspect,"Yes, because the first words differ.",,,J,Compare with the stated job or source. Retry the missed step privately.
+s02-K51-word,tion,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K52-recall,Shape and feeding overlap.,,,J,Compare with the stated job or source. Retry the missed step privately.
+s02-P52-inspect,Both movements are possible for this armadillo.,,,A,Compare with the stated job or source. Retry the missed step privately.
+s02-K52-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
+s02-K53-recall,The second sentence fully explains the movement.,,,AJ,Compare with the stated job or source. Retry the missed step privately.
+s02-K53-tag,The title is missing.,,,L,Compare with the stated job or source. Retry the missed step privately.
+s02-P53-inspect,Remove the detail about smell.,,,K,Compare with the stated job or source. Retry the missed step privately.
+s02-K53-word,vision,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K54-recall,B.,,,L,Compare with the stated job or source. Retry the missed step privately.
+s02-P54-inspect,Later avoidance starts the path.,,,AD,Compare with the stated job or source. Retry the missed step privately.
+s02-K54-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
+s02-K55-recall,Note.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-P55-inspect,Keep it because curling is movement.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-K55-word,im,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K57-retrieve,Marks a title as the entire opening.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-P57-inspect,Keep Claws grip under How quills detach.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-K57-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
+s02-K58-recall,Remove the smell note.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-P58-inspect,Appearance has no support.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-K58-word,or,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K59-recall,Quill tips.,,,A,Compare with the stated job or source. Retry the missed step privately.
+s02-K59-link,Because misstates the cause.,,,V,Compare with the stated job or source. Retry the missed step privately.
+s02-P59-inspect,Bending changes the topic.,,,W,Compare with the stated job or source. Retry the missed step privately.
+s02-K59-word,inter,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K59-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
+s02-K60-recall,Sharp quills.,,,W,Compare with the stated job or source. Retry the missed step privately.
+s02-P60-inspect,Stepped shows the opposite direction.,,,F,Compare with the stated job or source. Retry the missed step privately.
+s02-K60-feedback,Copy more neatly.,,,AE,Compare with the stated job or source. Retry the missed step privately.
+s02-K60-word,able and inter,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-P60-retry-root,Marks ed and ion.,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-P60-retry-sense,Noise.,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K61-recall,Visitors.,,,Y,Compare with the stated job or source. Retry the missed step privately.
+s02-P61-inspect,Put it before writes.,,,AP,Compare with the stated job or source. Retry the missed step privately.
+s02-K61-word,ing,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K62-sort,Groups by first letter.,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K62-join,Calls stamps the subject.,,,V,Compare with the stated job or source. Retry the missed step privately.
+s02-K57-recall,The category name alone.,,,L,Compare with the stated job or source. Retry the missed step privately.
+s02-K55-purpose,Anything about any armadillo.,,,T,Compare with the stated job or source. Retry the missed step privately.

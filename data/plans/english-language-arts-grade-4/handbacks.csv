@@ -537,3 +537,15 @@ from_day,to_day,what,where,minutes,error,note
 47,49,s02-P47-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
 49,50,s02-P49-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
 50,51,s02-P50-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+51,52,s02-P51-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+52,53,s02-P52-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+53,54,s02-P53-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+54,55,s02-P54-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+55,57,s02-P55-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+57,58,s02-P57-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+58,59,s02-P58-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+59,60,s02-P59-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+60,61,s02-P60-inspect,Return,0,,Return with the existing written cue. Use the same priority repair.
+60,61,s02-P60-retry-root,Return,0,,Return with the existing written cue. Use the same priority repair.
+60,61,s02-P60-retry-sense,Return,0,,Return with the existing written cue. Use the same priority repair.
+61,62,s02-P61-inspect,Launch,0,,Return with the existing written cue. Use the same priority repair.
