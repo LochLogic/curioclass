@@ -105,6 +105,8 @@ One scale: shown; shown with help; not yet seen. Leave unobserved cells blank. A
 | s03-R4 | 2: Later use detail connected. | _____ | _____ | _____ |
 | s03-R4N | 1: Explains one concrete reason knowing how people used the hall long ago matters to the caretaker. | _____ | _____ | _____ |
 
+Use the Warm-up marks to select one immediate repair. In Together check every response before release. Keep partner observations separate from individual paper evidence. Day 57 guides access only until day 59. On day 59 record only the matched retry component. Collect a reflection from everyone and flag unresolved needs for day 60.
+
 Observation rotation: names 1 to 6; 7 to 12; 13 to 18; 19 to 24; 25 to 30. Record the date and any passed public turn. Everyone submits paper. Six single 45-second observations take 4.5 minutes; parallel pairs need 1.5 minutes for one turn each.
 
 Retrieval is unmarked. Record a priority for day 43 without turning it into a readiness score.

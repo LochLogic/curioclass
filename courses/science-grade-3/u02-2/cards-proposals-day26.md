@@ -12,8 +12,8 @@ Each card is labeled "invented for practice" in small letters at the bottom. Pla
 
 ## Proposal 1
 
-A cupboard door with one magnet on the door and one on the frame, red end to blue end. Two washers hang from the handle. Note: holds three washers, opens with one hand, costs 6 tokens.
+A cupboard door with one magnet on the door and one on the frame, red end to blue end. Two tape lengths. Seven making minutes. Note: holds three washers, opens with one hand, costs 6 tokens.
 
 ## Proposal 2
 
-A cupboard door with two magnets on the door and two on the frame, and extra tape. Note: holds two washers, needs two hands to open, costs 9 tokens.
+A cupboard door with two magnets on the door and two on the frame. One tape length. Eight making minutes. Note: holds two washers, needs two hands to open, costs 9 tokens.

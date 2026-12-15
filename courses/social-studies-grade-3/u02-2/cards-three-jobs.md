@@ -7,7 +7,7 @@ credit: ours; sources 2A and 2B
 ---
 # The three jobs, national government (day 28)
 
-Three cards, one job each. Print the source on each card.
+Three cards, one job each. Everyone marks a job before moving on. Print the source on each card.
 
 **Card 1: makes laws.** Congress makes the laws for the whole country. It has two parts: the Senate and the House of Representatives.
 

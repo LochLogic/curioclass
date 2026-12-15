@@ -14,7 +14,7 @@ A drawing preserves the original whole and makes the change visible. Cross-outs 
 
 All totals and initial quantities stay within ten. No comparison problems, unknown-position equations, required counting on or algorithm. Both-addends-unknown work continues in unit 5; fluent within-five recall belongs to unit 8. Read all print aloud; children use pictures, objects, gestures, usual communication methods and paper marks, with no independent reading required.
 
-Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review Partner turns, Counting centers, Paper count-dot record and Return and repair with fresh square cases. Never use an earlier reserved check picture as a model.
+Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review the paper count-dot record with fresh square cases. Never use an earlier reserved check picture as a model.
 
 On day 72 lay a paper square beside the dot that represents it. Slide the square away and draw a stroke through its dot. A partner can still see how many there were at the start. On day 73 point out the difference between a label and an object. Only the marks above the label line belong to the collection.
 
@@ -24,9 +24,17 @@ On day 74 show a row and then a cluster for the same action. Compare what change
 
 Use the practice picture on the student page or its matching master in the practice print index. Give one copy only. Save the exit pictures for the check. Say “Invented for practice.” Rin moves objects. Never move children out of a group. Anyone may pass in public talk.
 
-In Partner turns, 15 pairs work at once for 45 seconds each way. For the eight-minute exit, take one minute to read the task and two for everyone to mark alone. Hear the six names in the record privately for 45 seconds each while others finish. Take the last half minute to collect. Keep unheard words separate from the evidence on paper.
+Open each teaching day with a count. Check every restart. Return the previous exit in Warm-up. Use one repair of at most five minutes. For more than ten matching errors guide the class, otherwise guide those flagged. Through day 78 take the five-minute retry with the group still needing it during On your own. From day 79 include the retry in Warm-up.
 
-Return the daily packet in Return and repair. Use ten minutes through day 78 and five on days 79 to 82. If more than ten children show the same error, guide the class. Otherwise guide one group while others revisit a familiar correction. On day 83 return the day 82 exit during Independent feedback application. Use earlier feedback only.
+Through day 79 give the exit aloud in one minute. All mark alone for two. Use 4.5 minutes for six private talk turns while others finish or tell a partner. Collect all 30 slips in 30 seconds. Keep unheard language open.
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 72. Check for four arrivals beside the starting three.
+- Day 73. Check for the plain group and then the group still on the mat.
+- Day 74. Check for two crosses and two clear marks.
+- Day 75. Check for five crosses among ten.
+- Day 76. Check for one gesture toward the mat and one away.
 
 ## Error letters, in practice
 

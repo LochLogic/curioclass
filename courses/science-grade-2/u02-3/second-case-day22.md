@@ -16,6 +16,6 @@ Six minutes of second-case reasoning. Print "invented for practice" under each c
 
 Two limits: lose at most 4 in a run, and use at most 3 of the path.
 
-**Say (teacher):** "Does the choice from our own trays carry over to this tray? Mark each barrier against both limits. Which meets both?"
+**Say (teacher):** "Does the choice from our own trays carry over to this tray? Show under, at or over for each number. Check both limits. Which meets both?"
 
-**Key (teacher):** The reed screen loses 2 and 3, at or under 4, but uses 4 of the path, over the limit of 3, so it fails the path limit. The board panel loses 4 and 4, at the limit, and uses 1, so it meets both limits. Choose the board panel.
+**Key (teacher):** Scan every answer before the next. Separate the two lines for a miss. The reed screen loses 2 and 3, at or under 4, but uses 4 of the path, over the limit of 3, so it fails the path limit. The board panel loses 4 and 4, at the limit, and uses 1, so it meets both limits. Choose the board panel.

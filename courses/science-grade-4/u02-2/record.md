@@ -10,11 +10,11 @@ credit: ours
 
 Use only shown, shown with help, or not yet seen for each look-for. Blank/unrelated work gets a conference, not an error letter. Absence stays not yet seen with its date. Add error letters beside a category, never in place of it. Many means more than ten of thirty.
 
-Daily look-fors come from teacher-key.md. Record one category per named component on a dated copy. Circle the rotating six; public talk is not a judged item. Papers from everyone supply the independent look. Add dates and preserve originals after revision. Assessment points belong only on assessment-record.md.
+Daily look-fors come from teacher-key.md. Record one category per named component on a dated copy. Use the check column for a recheck or a small-group need. Record independent evidence separately from optional talk. Day 20, check every energy input. Day 21, check the terminal count on every hand. Day 22, check each contact signal and crank input. Day 23, check all four mode labels separately. Add dates and preserve originals after revision. Assessment points belong only on assessment-record.md.
 
 Day: ____  Component: ____
 
-| Child | Name | Category | Error/note | Public turn | Returned day |
+| Child | Name | Category | Error/note | Recheck | Returned day |
 |---|---|---|---|---|---|
 | 1 | | | | | |
 | 2 | | | | | |

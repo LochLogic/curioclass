@@ -8,7 +8,7 @@ credit: All ours.
 
 # Assessment and retry answer keys
 
-Teacher only. Cover until collection. Assessment: 12 + 14 + 10 = 36 points. Retry evidence stays separate.
+Teacher only. Cover until collection. Assessment: 12 + 14 + 10 = 36 points. After class on day 41, check one assigned retry and one written reflection per student. Keep that feedback separate from points.
 
 ## s02-E1
 
@@ -124,4 +124,3 @@ Does not yet: The newcomer cannot affect existing organisms.
 **s02-R41K**
 
 - The newcomer cannot affect existing organisms. (K): Both use limited shared food.
-

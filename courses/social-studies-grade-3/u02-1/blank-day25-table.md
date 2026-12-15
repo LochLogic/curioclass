@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 25 table: our class rule and our town's rules
 
-Write your names at the top. Work with a partner.
+Use your own copy. Mark each row with the class.
 
 | | Our class rule (turn-taking) | Our town's rules |
 |---|---|---|

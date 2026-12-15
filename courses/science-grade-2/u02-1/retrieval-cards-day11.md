@@ -12,15 +12,13 @@ Two sets for the two retrieval parts of day 11. Read each caption aloud. Print "
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names. Children and adults are drawn with a range of skin tones and hair. No one is hurt in any card.
 
-## Source practice: two bird cards
+## Source practice with ducks
 
-**Card 1 picture:** A nest in a bush with a young bird, its beak wide open. Caption: The young bird calls out.
+**Card 1:** Young ducks follow an adult in a line to the water. Caption: The young follow the adult.
 
-**Card 2 picture:** An adult bird on the edge of the same nest, holding a worm toward the young bird. Caption: The adult brings food to the young bird.
+**Card 2:** In the rain the adult spreads its wings over the young. Caption: The adult shelters the young under its wings.
 
-**Say:** "Each card is a source. Mark one fact from each source that helps the young bird stay alive. Write a label for each source on your two-column chart."
-
-**Key (teacher):** Card 1: the young bird calls, which tells the adult it needs food. Card 2: the adult brings food. A label for each source is written on the chart.
+Read both cards. Every child shows a mark in each labeled box. Check for following in the first and sheltering in the second. If needed, model the first labeled column and rescan.
 
 ## Forecast practice: three picture cards
 
@@ -30,6 +28,6 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 **Card C picture:** Children sit at tables inside a bright room. Caption: Indoor time.
 
-**Say:** "A forecast warns of strong wind. Mark the picture of helpers getting ready before it arrives. Then say how the warning helps."
+**Say:** "A forecast warns of strong wind. Show the letter for the picture of helpers getting ready before it arrives. Show how the warning helps."
 
 **Key (teacher):** Card A. The warning tells the helpers to put loose things away before the wind comes.

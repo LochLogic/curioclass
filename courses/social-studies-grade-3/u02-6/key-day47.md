@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 2.6
 version: draft, not yet taught
@@ -7,7 +8,7 @@ credit: ours
 ---
 # Teacher key, day 47
 
-Teacher only. Never given to children.
+Teacher only. Collect every answer sheet. For Q12 and Q13 use the day 40 retry only. Check the slip and partner mark against both observed turns and ballot participation. Never infer an action from the feedback cue or record a ballot choice.
 
 - Local record page sample (what the page shows): Town Council; Town Manager; submit public comments.
 - Q3 to Q3c: no arithmetic is scored.
