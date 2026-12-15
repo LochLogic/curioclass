@@ -8,7 +8,7 @@ credit: ours
 
 # Product C card (day 106, revised on day 107)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Read aloud once. Each child works alone on paper and a copy of the climate model.
+Invented for practice. Read aloud once. Each child works alone on paper and a copy of the climate model.
 
 ## Atlas card
 

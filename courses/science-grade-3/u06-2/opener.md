@@ -15,7 +15,7 @@ Five days, 103 to 107. The big question is: "Does this year's log describe our t
 ## The ideas, at an adult's level
 
 - **Climate is the weather a place usually has over many years.** It includes the range, lowest to highest, and how much it changes from year to year.
-- **One year is one year.** It sits inside the range. It is not the climate.
+- **One year is one year.** A new year can even fall outside an earlier range. It is not the climate.
 - **Two sources are better than one.** The atlas card says where and what kind. The station card says how much, with counts. Combine them.
 - **Cold is told in months below freezing, never in numbers below zero.** No temperature below zero is graphed or compared.
 - **Real records, our words.** The cards for Manaus, Omaha, Utqiagvik and Cairo come from public weather records. The numbers are rounded and the counts are ours. The cards say where the data came from.
@@ -23,7 +23,7 @@ Five days, 103 to 107. The big question is: "Does this year's log describe our t
 
 ## Scoring, outside class
 
-Product C (day 106) gets a six-tick checklist and one question stamp, about 1 minute a child, and is revised on day 107. The six points come from day 115's fresh work; revised C is recorded beside them as a repair mark, not the score. Day 106 has no exit.
+Product C (day 106) gets a six-tick checklist and one question stamp, about 1 minute a child, and is revised on day 107. The six points come from day 115's fresh work; revised C is recorded beside them as a repair mark, not the score. Each child also completes the plateau ticket.
 
 ## The errors, in plain words
 
@@ -36,3 +36,11 @@ Climate strip sheets, printed maps (15), the two-column chart, atlas and station
 ## A room with nothing
 
 The printed map and the cards read aloud. The dated adult record for weather.
+
+## What every child shows
+
+Start with one year beside the strip. Read every prediction. On days 104 and 105 give each child the source cards and a chart. Scan marked details in both columns before independent writing. Check each place on day 106 before releasing C. On day 107 scan each time span, then post five cards at once in six waves.
+
+Everyone retrieves on paper. Use held sheets for boards. Scan all responses and have children correct misses before moving on. Talk is optional. Keep the exit reading copy with the teacher. Withhold the ticket and any folded exit box until the end. Each child answers every part independently. Allow a drawing or recorded response without an interview. After class check both pieces together and choose the next group from the errors.
+
+For the wall distinguish the town’s many-year range from differences between months or two selected years. Give each range units and a time span.
