@@ -93,7 +93,12 @@ def _path(rel):
 # A scope's days.csv columns that the layers below write (2026-12-13): the section and day writers fill `shows`, the
 # goal-to-item trace, as items come to exist. A scope read never judges it, so a scope's stamp leaves it out and
 # writing days no longer turns the scope (and the chain under it) red. Old rows keep their whole-file hash.
-LOWER_COLS = ('shows',)
+# 2026-12-15: every written-day column (data/plans/README.md: the scope's own are day,stretch,unit,kind,goal,skills,
+# codes,assess,school_day,note,retrieves) is the section layer's: a unit's data job adds them to the whole file, which
+# reopened every chain course's scope at its first unit (PE and ELD K-2 proof units). `chain.py regreen` re-spells a
+# held scope stamp to this list with no read.
+LOWER_COLS = ('shows', 'tools', 'supplies', 'safety', 'opens', 'opens_min', 'holds', 'by_hand', 'exit', 'check_min',
+              'tool', 'mark', 'tool_use', 'tool_min', 'leans_on')
 
 
 def drop_columns(data, cols):
