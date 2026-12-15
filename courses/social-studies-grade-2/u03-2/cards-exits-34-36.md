@@ -7,25 +7,44 @@ credit: ours
 ---
 # Exit cards, days 34 to 36
 
-Every card prints "invented for practice" in small letters. Plain black line drawing on white. Reserved: print only on the exit of their day.
+One card per child. Keep each case covered until its turn. Work alone.
 
 ## Day 34 exit card: School Message Case
+
+Invented for practice.
 
 **Picture:** Three posters from another class, side by side.
 **Poster 1:** Do not eat or drink what floodwater touched. Under it: Advice Card C.
 **Poster 2:** Wear yellow boots on rainy days. Under it: Mr. Ray told me this rule.
 **Poster 3:** Count to ten before you leave the room. Under it: We all think this is a good rule.
-**Mark:** Circle the poster that was checked against an Advice Card.
-**Spoken:** With Advice Card C in front of the child: "Point to the line on Advice Card C that says the same as the first poster."
+
+Invented for practice. On the School Message Case, circle the poster that was checked against an Advice Card.
+
+Point to the line on Advice Card C that says the same as the first poster.
+
+Circle first. Then show the line number with fingers.
 
 ## Day 35 exit card: Room 4's Message Card
 
-**Picture:** A card with the words Room 4's message: Listen to the safety officials, and a drawing of a helper in a vest.
-**Mark:** With Advice Card D in front of the child: "Circle the line on Advice Card D that says the same as Room 4's message."
-**Spoken:** "Our poster is hung. What could we check later to see whether it worked?"
+Invented for practice.
+
+**Room 4.** Listen to the safety officials.
+
+Our poster is up. To see if it worked, we could check ___.
+
+Circle the line on D that matches Room 4's message.
+
+Draw or label on the slip. Circle on D.
 
 ## Day 36 exit
 
-**Picture (one strip for each child):** The Action Record's four job pictures in a row: make a panel, say a line, hold the card, keep the record. Under them: I helped by ___.
-**Mark:** On their own job strip, each child circles the picture of the job they did, then finishes the line: I helped by ___. The teacher marks it against the job seen; a child with no circle, or a job not done, is not yet seen.
-**Spoken:** "Our message is up. What could we check in two weeks to see if people read it?"
+**Action Record job strip**
+
+| Make a panel | Say a line | Hold the card | Keep the record |
+|---|---|---|---|
+
+To see if people read our message, in two weeks we could check ___.
+
+On the Action Record, circle the picture of the job you did. Then finish the line: I helped by ___.
+
+Draw or label on the slip. Circle your job on the strip. Finish on the slip.

@@ -9,13 +9,13 @@ item_ids: s03-P50-assemble
 
 # Our chosen systems
 
-Names: __________________ Date: __________________
+Name: __________________ Date: __________________
 
 Complete both chosen system keys for BEND, ROLL, and PRESS, including boundaries and materials.
 
 Leave actual performance blank until trials.
 
-| Message | Card system | Other system |
+| Message | Card system | Sound system |
 |---|---|---|
 | BEND | | |
 | ROLL | | |
@@ -23,12 +23,12 @@ Leave actual performance blank until trials.
 
 Card boundary: ____________________________________
 
-Other boundary: ___________________________________
+Sound boundary: ___________________________________
 
-Receiver repeats each meaning: ____________________
+Shared meanings: ____________________
 
 Our materials: ____________________________________
 
 Our safe receiver positions: _______________________
 
-A possible confusion to test: _______________________
+Keep the diagnostic covered through the picture strip.

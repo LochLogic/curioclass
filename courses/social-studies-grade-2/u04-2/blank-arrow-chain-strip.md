@@ -19,4 +19,4 @@ An arrow runs from where it was made to where it is sold.
 
 Into a country is an import. Out of a country is an export.
 
-Say it to a partner first. A partner or the teacher may write the child's own words. Spelling is never judged.
+Use this strip to help you. Record your answer on your own page first. Then share it.

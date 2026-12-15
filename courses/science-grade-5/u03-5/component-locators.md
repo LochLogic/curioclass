@@ -22,6 +22,6 @@ Teacher only. Reveal after the attempt; never show all routes before a retry.
 - H: Locate what one separation method cannot establish.
 - I: Locate the fixed condition in a familiar valid comparison.
 
-Two minutes compare, two annotate, one submit. More than ten misses replaces a round.
+Scan every first mark privately and redirect score marks to the evidence. Start with the largest group. Each round uses two minutes to compare, two to annotate and one to submit. The final two minutes of round four are independent. More than ten misses replaces a round.
 Prioritize four letter moves, including E58 A/H, then one assigned fresh retry.
 Other gaps remain unresolved. Return retry notes privately after class on day 61.

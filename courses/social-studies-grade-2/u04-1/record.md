@@ -10,4 +10,20 @@ rows: 32
 ---
 # Unit 4 record sheet: our groups
 
-Write each child's name down the left. Group the class into five rotating sixes. The first six are heard at the teacher's table on days 48 and 53, the second six on days 49 and 54, the third six on days 50 and 55, the fourth six on days 51 and 57, and the fifth six on day 52; any child not yet heard is heard in the next supported-work block. Each E column is one exit day: one tick when the child marks the card by circling, boxing or drawing an arrow, and a note when the spoken part was heard. Marking scale: shown, shown with help, not yet seen. The End columns are the day 56 sitting, one cell for each look-for: 2 when the child shows it alone, 1 when it needs a content prompt, 0 when the part was heard and not yet seen. Leave a cell blank when a part was not heard. Item 2b is not asked on day 56: copy into its cells the day 54 revised four-row chart (a contrast in each of the four rows, history, culture, language and government; a card pointed to for each; no row saying everyone does one thing), and keep the first draft too. Each child gives one spoken reason on item 3, item 4 or item 5, by thirds. The four groups for day 57 are items 1 and 5 (A, B, I, R), item 2 (C, D, E, M, N), items 3 and 4 (F, G, H, O) and items 6 and 2b (K). A child may pass; try again another day and put the date in the cell. Never write a count of reminders.
+List each child once. At each exit everyone answers every part. Write the missed letters beside the day's tick, including signals. Use shown, shown with help or not yet seen. Mark unclear answers for another look. Keep the card with the record. Note the rules and voting retrieval on day 48 and the goods and services retrieval on day 52. Record optional day 45 talk separately. Use one Warm-up repair for a widespread gap. Choose the small group afresh for On your own.
+
+| Day | Evidence in order | Errors |
+|---|---|---|
+| 48 | Box, line, Europe, key | A B A B |
+| 49 | Country, missing feature | C C |
+| 50 | Vote, ruler, lights | D M N |
+| 51 | Sentence, craft row, date, everyone | Q E P E |
+| 52 | Work, designer, border, clay | G F G F |
+| 53 | Basket, bowl, reason, person and work | H O F I/R |
+| 54 | Best alternative, agreement | J L |
+| 55 | Claim, source, service | G/K K G |
+| 57 | United States, Kenya, purpose | O O N |
+
+Use three collection stacks A, B and C on day 56. Every child answers all six items. Score each End look-for from the papers after class. Use 2 for shown alone, 1 for shown with help and 0 for not yet seen. Record any support. Item 2b uses the saved revision only. Check all four contrasts, named evidence and limits on everyone claims. Keep both drafts. Missing evidence stays not yet seen.
+
+For day 57 use one priority per child. Group 1 takes items 1 and 5 (A, B, I, R), group 2 item 2 (C, D, E, M, N), group 3 items 3 and 4 (F, G, H, O), group 4 items 6 and 2b (K). Include day 55 service and source needs. Use the group 4 credit check for missing credit errors. Record the independent improvement and what to return on day 58.

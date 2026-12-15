@@ -13,9 +13,9 @@ Invented for practice. Print "invented for practice" on every card.
 
 Tickets, a book and a game. The class ranks them and picks the tickets. The opportunity cost is the book, the next best, not the game.
 
-## Three choices for the pairs to rank
+## Three choices to rank alone
 
-A jump rope, a ball and a box of chalk. The pair ranks them first, second and third, chooses one and names what they gave up and why not the third. The next-best choice is the opportunity cost.
+A jump rope, a ball and a box of chalk. Each child ranks them first, second and third, chooses one and names the next choice. Compare rankings after writing. The next-best choice is the opportunity cost.
 
 ## Frame
 

@@ -11,6 +11,8 @@ credit: All ours.
 
 Name: ____________________ Date: ____________
 
+Show each reading with its unit. Complete your own arrow afterward.
+
 [[s03-P50]]
 
 | Handle | Start, degrees Celsius | Finish, degrees Celsius | Interval | Actual or supplied |
