@@ -417,6 +417,9 @@ class Lane:
                 key = '%s:retro-u%d' % (course, u)
                 if key in self.done():
                     continue
+                if retro_done_on_main(course, u):      # another retrofit lane did it (the per-course split, Dec 15)
+                    self.mark(key)
+                    continue
                 if self.stopped():
                     self.log('STOP seen; lane ends')
                     return
@@ -1420,6 +1423,13 @@ def first_days(steps, step, course, done):
 
 
 PENDING_DAYS = re.compile(r'a piece no day leans on|when it exists:')
+
+
+def retro_done_on_main(course, u):
+    """True when main already holds an ok retrofit commit of this unit from any lane (lanes push through merged PRs)."""
+    code, out = git('log', 'origin/main', '--format=%s', '-F', '--grep', 'retrofit %s u%d (ok' % (course, u))
+    return code == 0 and any(ln.endswith('retrofit %s u%d (ok)' % (course, u)) or
+                             'retrofit %s u%d (ok,' % (course, u) in ln for ln in out.splitlines())
 
 
 def git(*args):
