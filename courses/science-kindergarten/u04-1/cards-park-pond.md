@@ -26,4 +26,4 @@ Three row cards: a water drop, a sun mark, a bite mark. They head the three rows
 
 ## What happens
 
-Pairs sort the cards onto the water, light and food rows, and tick a row when the place supplies it; the placements are in the teacher key. P6 does not supply a need and goes to a note on the question board.
+Check each raised row symbol before moving on. Each child first marks water, light and eating alone on personal copies. Then pairs sort the cards onto the water, light and food rows, and tick a row when the place supplies it; the placements are in the teacher key. P6 does not supply a need and goes to a note on the question board.
