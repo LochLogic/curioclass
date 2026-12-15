@@ -36,3 +36,7 @@ EK-PRO-TR-07,first,identify,Find the first wrong command,4,4.1
 EK-PRO-PD-04,route,create,Build a three-command route,4,4.1
 EK-PRO-VD-05,action,identify,Connect a sign with an action,4,4.1
 EK-SYS-SE-12,sort,differentiate,Sort a pretend detail by privacy,4,4.1
+EK-SOC-CE-16,find,identify,Find a computing device in each setting,5,5.1
+EK-SOC-CE-16,use,describe,Connect a device to a possible task,5,5.1
+EK-SOC-HI-14,order,order,Place the earlier device on the left,5,5.1
+EK-SOC-HI-14,change,describe,Compare visible features,5,5.1

@@ -111,3 +111,26 @@ check trays,27,27 28,private unit folder,student,"One shallow tray per child, fo
 retry sheets,28,28,private unit folder,student,Two single sides. Cut five tiles from side one. Keep a separate half slip for the rack.,no
 check pencils,27,27 28,private unit folder,student,Make marks on individual sheets. Offer directed marking.,no
 glue sticks,27,27,private unit folder,student,Attach the chosen arrow cards. Collect after use.,no
+u5 pointer,29,29,closed unit folder,room,Slide the loose tile.,no
+u5 office,29,29 30,closed unit folder,student,Cut views apart. Enlarge a demonstration set.,no
+u5 cook,29,29 30,closed unit folder,student,Precut. Keep a set for the repair.,no
+u5 actions,29,29 30,closed unit folder,student,Precut. Keep a set for the repair.,no
+u5 work,29,29,closed unit folder,student,Trade after individual matches.,no
+u5 tools,29,29 30,closed unit folder,pair,Prepare 15 sets.,no
+u5 park,29,29 30,closed unit folder,student,Hold for exit and return privately.,no
+u5 calls,30,30 32,closed unit folder,pair,Keep one fixed and one loose strip per pair. Make a teacher model.,no
+u5 baker,30,30,closed unit folder,room,Enlarge the recipe.,no
+u5 profiles,30,30,closed unit folder,student,Hold until exit. Shuffle.,no
+u5 spaces,30,30 31 32,closed unit folder,student,Print fresh copies for each day. One strip then two then two.,no
+u5 places,31,31 32,closed unit folder,student,Fresh check on day 31. Keep private for outstanding turns and return.,no
+u5 pairs,31,31 32,closed unit folder,student,Fresh check on day 31. Keep private for outstanding turns and return.,no
+u5 steps,32,32,closed unit folder,student,"Keep retrieval, repair and retries separate.",no
+u5 repair,32,32,closed unit folder,student,"Keep retrieval, repair and retries separate.",no
+u5 again,32,32,closed unit folder,student,"Keep retrieval, repair and retries separate.",no
+u5 againpairs,32,32,closed unit folder,student,"Keep retrieval, repair and retries separate.",no
+u5 pencils,29,29 30 31 32,closed unit folder,student,Use scrap paper for drawing and folded pockets.,no
+u5 paper,29,29 30 31 32,closed unit folder,student,Use scrap paper for drawing and folded pockets.,no
+u5 glue,30,30 31 32,closed unit folder,student,Glue stick or paper pockets.,no
+u5 record,29,29 30 31 32,closed unit folder,room,Private roster and separate retry copy.,no
+u5 envelopes,29,29 30 31 32,closed unit folder,pair,Separate sets and collect pieces.,no
+u5 outlines,29,29 30 31 32,closed unit folder,room,Prepare dry raised copies in advance as needed. Follow opener.,no

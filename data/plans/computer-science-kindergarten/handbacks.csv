@@ -141,3 +141,13 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s04-P23-5,own,0,x,Return both parts of the hall follow-up privately with day 23 feedback. Leave ambiguous readings open.
 23,24,s04-P23-6,own,0,x,Return both parts of the hall follow-up privately with day 23 feedback. Leave ambiguous readings open.
 28,29,s04-X28,own,1,D,Return the private folder during the one-minute introduction to tool pictures. The rack comparison was shown after collection on day 28. Use support notes when choosing the group.
+29,30,s05-X29,own,5,A,"Everyone retries after the cook match for A, B and E. Include unheard children."
+30,32,s05-X30a,repair,0,C,Immediate feedback for all in the final five minutes of day 30. Return saved strips privately in the day 32 C/D repair after all turns.
+30,32,s05-X30b,repair,0,D,Immediate feedback for all in the final five minutes of day 30. Return saved strips privately in the day 32 C/D repair after all turns.
+31,32,s05-E1a1,repair,2,A,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E1a2,repair,0,A,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E1a3,repair,0,A,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E1b,repair,0,B,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E2a1,repair,3,C,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E2a2,repair,0,C,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
+31,32,s05-E2b,repair,0,D,Finish open private answers first on day 32. Share two minutes for A/B/E and three for C/D. Return to everyone.
