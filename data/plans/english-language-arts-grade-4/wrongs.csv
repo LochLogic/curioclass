@@ -1232,3 +1232,33 @@ s02-P75-spell1,vision,,,N,Spell heard word 1 independently. Keep the entire word
 s02-P75-spell2,audiovisua,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
 s02-P75-parts,revisi,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
 s02-P75-sense,to leave forever,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P39-inspect,It makes the armadillo invisible.,,,A,Reopen the cited lines and compare the marked words with what they support.
+s02-P40-inspect,A warning is not a wall.,,,L,Reopen the cited lines and compare the marked words with what they support.
+s02-P41-inspect,Jointed bands.,,,AJ,Reopen the cited lines and compare the marked words with what they support.
+s02-P42-inspect,Every hunter will avoid it.,,,Q,Reopen the cited lines and compare the marked words with what they support.
+s02-P43-inspect,The fox stamped.,,,AD,Reopen the cited lines and compare the marked words with what they support.
+s02-P45-inspect,The bands curve across the body.,,,C,Reopen the cited lines and compare the marked words with what they support.
+s02-P46-inspect,Animals saved.,,,AL,Reopen the cited lines and compare the marked words with what they support.
+s02-P47-inspect,They are the same type of shield.,,,U,Reopen the cited lines and compare the marked words with what they support.
+s02-P49-inspect,Cross out skunk.,,,A,Reopen the cited lines and compare the marked words with what they support.
+s02-P50-inspect,Ran toward the skunk.,,,F,Reopen the cited lines and compare the marked words with what they support.
+s02-K39-recall,The plates change color.,,,A,"Revisit the marked feature, then try independently."
+s02-K39-word,Therefore.,,,V,"Revisit the marked feature, then try independently."
+s02-K40-recall,Walks.,,,E,"Revisit the marked feature, then try independently."
+s02-K40-word,Tor and ion.,,,H,"Revisit the marked feature, then try independently."
+s02-K41-recall,A chemical defense.,,,L,"Revisit the marked feature, then try independently."
+s02-K41-word,The e in the first syllable.,,,AM,"Revisit the marked feature, then try independently."
+s02-K42-recall,The bands.,,,B,"Revisit the marked feature, then try independently."
+s02-K42-word,Unless.,,,V,"Revisit the marked feature, then try independently."
+s02-K43-recall,The frog.,,,R,"Revisit the marked feature, then try independently."
+s02-K43-word,Sub.,,,H,"Revisit the marked feature, then try independently."
+s02-K45-recall,Add your favorite animal.,,,C,"Revisit the marked feature, then try independently."
+s02-K45-word,Ics.,,,H,"Revisit the marked feature, then try independently."
+s02-K46-recall,Remove The sketch records shape.,,,C,"Revisit the marked feature, then try independently."
+s02-K46-word,The last beat.,,,AM,"Revisit the marked feature, then try independently."
+s02-K47-recall,Escapes.,,,AL,"Revisit the marked feature, then try independently."
+s02-K47-word,So the first causes the second.,,,V,"Revisit the marked feature, then try independently."
+s02-K49-recall,An arrow always counts animals.,,,AD,"Revisit the marked feature, then try independently."
+s02-K49-word,Because the plates cause all the behaviors.,,,V,"Revisit the marked feature, then try independently."
+s02-K50-recall,The sac disappears.,,,A,"Revisit the marked feature, then try independently."
+s02-K50-word,Scope and bio.,,,H,"Revisit the marked feature, then try independently."

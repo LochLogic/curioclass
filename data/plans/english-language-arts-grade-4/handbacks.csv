@@ -477,7 +477,7 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s02-A62a s02-A62b s02-A62c s02-A62d s02-A62e s02-A62f s02-A62g s02-A62h s02-A62i s02-A62j-can s02-A62j-may s02-A62j-must s02-A62k,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
 50,51,s02-X50-oral,Independent,0,,Use the scheduled 18 minutes for the remaining 24 turns. Release no feedback until all have spoken.
 54,55,s02-S54-sense s02-S54-clue s02-S54-root s02-S54-print s02-S54-digital,Return,0,,Use the second five minutes of Return and notebook for independent correction.
-48,50,D48c revised structures,Prepare,5,,Use the first five minutes of Prepare and reflection. Retain the revision for 74.
+48,50,D48c revised structures,Prepare and reflection,5,,Use the first five minutes of Prepare and reflection. Retain the revision for 74.
 59,61,Expert essay after day 60 written feedback,Exchange,0,,Revise independently in the existing rotation before the day 62 judgment.
 51,55,Revised research notes,Return,0,,Use written feedback on earlier entries before completing the notebook.
 57,61,Essay plan and revisions,Exchange,0,,Use the day 60 written note to revise the planned grouping independently.
@@ -526,3 +526,14 @@ from_day,to_day,what,where,minutes,error,note
 73,74,s02-P73-spell1 s02-P73-spell2 s02-P73-parts s02-P73-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
 74,75,s02-P74-spell1 s02-P74-spell2 s02-P74-parts s02-P74-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
 75,77,s02-P75-spell1 s02-P75-spell2 s02-P75-parts s02-P75-sense,Word,5,,Return all four marks privately. Retry one priority in the scheduled group.
+39,40,s02-P39-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+40,41,s02-P40-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+41,42,s02-P41-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+41,42,Armor summary feedback,Return,0,,Return privately with the written next step. Share the existing inspection time.
+42,43,s02-P42-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+43,45,s02-P43-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+45,46,s02-P45-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+46,47,s02-P46-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+47,49,s02-P47-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+49,50,s02-P49-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
+50,51,s02-P50-inspect,Return,0,,Return privately with the written next step. Share the existing inspection time.
