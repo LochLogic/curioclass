@@ -87,4 +87,4 @@ These notes say what a card, map or record shows, or how to record a mark. They 
 
 ### Note on C2-E106-cause
 
-Priority moves: N/O dates and unproved journey; P/Q/R original metadata versus inside clues; S/T permission versus outcome; U/V producing action and arrow direction. Use the matching day 106 model, then cover it. Fresh components do not replace unresolved historical evidence.
+Check each marked detail against the displayed sort. Use Dates for N/O (dates and unproved journey), Clues for P/Q/R (original metadata and inside clues), Kinds for S/T (permission and outcome) and Causes for U/V (producing action and arrow direction). Recheck any mismatch. Cover the group model before independent work. Mark one assigned fresh card per child as the exit evidence and return it with a private cue on day 106. Keep unresolved historical gaps open.

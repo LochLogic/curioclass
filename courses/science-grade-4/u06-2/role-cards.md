@@ -4,11 +4,12 @@ course: science-grade-4
 unit: 6.2
 version: draft, not yet taught
 credit: ours
+teacher_note: use separate matches before moving an information token among role stations. Scan every processing card before the token moves. Everyone returns individual matches.
 ---
 
 # Roles and incoming information
 
-Cut or point to separate cards. Do not join a full touch pathway before day 99's exit.
+Cut or point to separate cards.
 
 | Receiving card | Information card |
 |---|---|
@@ -31,6 +32,3 @@ ________________________________________________________________
 
 ________________________________________________________________
 Part, job, who it helps: ______ / ______ / ______
-
-Teacher: use separate matches before moving an information token among role stations.
-Hear rotating six; everyone returns individual matches.

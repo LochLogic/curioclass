@@ -257,10 +257,10 @@ from_day,to_day,what,where,minutes,error,note
 89,90,delivery/action record,warm-up,0,,"All thirty receive feedback or retained paper; six public turns optional, others use paper evidence."
 90,91,hearing notes,warm-up,0,,"All thirty receive feedback or retained paper; six public turns optional, others use paper evidence."
 91,93,separate consensus notes,Read,0,,Return with E91; no combined map/design practice account.
-93,94,s05-D93,Cat,0,,"Brief written note, no readiness teaching; unfinished warning gaps recorded privately."
-93,95,s05-R93a,readiness,15,,One shared 15-minute Return and repair: readiness part responds to both records. Illumination and sensing notes stay distinct; no day 93 coaching.
-93,95,s05-R93b,readiness,0,,One shared 15-minute Return and repair: readiness part responds to both records. Illumination and sensing notes stay distinct; no day 93 coaching.
-93,94,revised assessment paper,Cat,0,,"Check marked components in day 93 Revision, return private unfinished-needs note; no new score."
+93,94,s05-D93,warm-up,0,,"Brief written note, no readiness teaching; unfinished warning gaps recorded privately."
+93,95,s05-R93a,warm-up,5,,"Shared readiness sequence: five minutes of seeing repair in Warm-up, five modeling input roles in Teach, five for the changed case in Together. Keep the two notes separate."
+93,95,s05-R93b,warm-up,0,,"Shared readiness sequence: five minutes of seeing repair in Warm-up, five modeling input roles in Teach, five for the changed case in Together. Keep the two notes separate."
+93,94,revised assessment paper,warm-up,0,,"Check marked components in day 93 Revision, return private unfinished-needs note; no new score."
 77,78,s05-X77-observe s05-X77-model,warm-up,5,G,Return all papers privately in Warm-up. Use one five-minute move in Warm-up. Keep the slip and Exit box together.
 78,79,s05-X78-land s05-X78-depth,warm-up,5,H,Return all papers privately in Warm-up. Use one five-minute move in Warm-up. Keep the slip and Exit box together.
 79,80,s05-X79-table s05-X79-pattern,warm-up,5,A,Return all papers privately in Warm-up. Use one five-minute move in Warm-up. Keep the slip and Exit box together.
@@ -306,67 +306,67 @@ from_day,to_day,what,where,minutes,error,note
 89,90,student written task,warm-up,0,,"Return timing labels, source labels, delivery/action record and covered Exit box with notes. No extra repair minutes."
 90,91,student written task,warm-up,0,,"Return repair labels, portfolio revision feedback note and hearing notes. Portfolio stays with teacher for first score after day 92."
 91,93,student written task,Read,0,,"Return repair labels, evidence tags, separate consensus notes and covered Exit box. E91 diagnostic repair joins assessment response, never day 92."
-93,94,student written task,Cat,0,,"Return repair record, revision note and D93 with private feedback. No unit 5 reteaching during the cat anchor; unresolved needs stay in handoff."
+93,94,student written task,warm-up,0,,"Return repair record, revision note and D93 with private feedback. No unit 5 reteaching during the cat anchor; unresolved needs stay in handoff."
 91,93,s05-P91-repair s05-P91-tags s05-P91-protect,Read,0,,Return all day 91 written tasks with separate consensus notes in Read feedback; no day 92 repairs.
-94,95,s06-X94 s06-X94-model,Return,0,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-95,96,s06-X95,Return,5,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-96,97,s06-X96,Return,5,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-96,97,s06-X96,Return,5,I,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-96,97,s06-P96 s06-P96-repair s06-P96-input s06-P96-predict,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
-97,98,s06-X97 s06-X97-dark,Return,5,B,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-97,98,s06-X97 s06-X97-dark,Return,5,C,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-97,98,s06-P97 s06-X97-dark s06-P97-repair s06-P97-flash s06-P97-link,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
-98,99,s06-X98,Return,5,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-98,99,s06-X98,Return,5,B,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-98,99,s06-P98 s06-P98-repair s06-P98-talk s06-P98-handoff,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
-99,100,s06-X99,Return,5,D,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-99,100,s06-P99 s06-P99-repair s06-K99-retrieval s06-K99-link; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-100,101,s06-X100,Return,5,D,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-100,101,s06-P100 s06-P100-repair s06-P100-order; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-101,102,s06-X101,Return,5,D,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-101,102,s06-X101,Return,5,E,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-101,102,s06-P101 s06-P101-repair s06-P101-meaning s06-P101-compare; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-102,103,s06-X102,Return,5,D,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-102,103,s06-X102,Return,5,E,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-102,103,s06-P102 s06-P102-repair s06-P102-source; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-103,104,s06-X103 s06-X103-test,Return,5,D,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-103,104,s06-X103 s06-X103-test,Return,5,E,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-103,104,s06-P103 s06-P103-repair s06-P103-meaning s06-P103-limit; individual notes s06-X103-test,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-104,105,s06-X104 s06-X104-question,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-104,105,s06-P104  individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-105,106,s06-X105,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-105,106,s06-X105,Return,5,H,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-105,106,s06-P105  individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-106,107,s06-X106,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-106,107,s06-X106,Return,5,H,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-106,107,s06-P106  individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-107,108,s06-X107,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-107,108,s06-X107,Return,5,H,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-107,108,s06-P107  individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-108,109,s06-X108,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-108,109,s06-X108,Return,5,G,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-108,109,s06-P108  individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-109,110,s06-X109,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-109,110,s06-X109,Return,5,G,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-109,110,s06-P109 s06-P109-inside s06-P109-flower s06-P109-route s06-P109-young; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-110,111,s06-X110,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-110,111,s06-X110,Return,5,G,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-110,111,s06-X110,Return,5,H,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-110,111,s06-P110 s06-P110-inside s06-P110-flower s06-K110 s06-P110-talk; individual notes s06-K110 evidence-location note,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-111,112,s06-X111,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-111,112,s06-X111,Return,5,H,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-111,112,s06-P111 s06-P111-inside s06-P111-flower s06-P111-roots s06-P111-talk s06-P111-coverage; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-112,113,s06-P112-roots,Return,5,H,"Recurring missing-root provenance error in practice, not the new rooted-seedling exit. Use its already reserved five-minute repair."
-112,113,s06-X112 s06-X112-animal,Return,5,F,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
-112,113,s06-P112 s06-P112-inside s06-P112-roots s06-P112-audit s06-P112-question; individual notes,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-113,114,s06-P113 s06-P113-roots s06-P113-inside s06-P113-question,Return,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
-93,96,s05-R93a s05-R93b follow-up,Return,5,D,"Receiving/response recheck after seeing repair, not new readiness."
+94,95,s06-X94 s06-X94-model,warm-up,0,A,Return all papers; repair this letter in shared slot. Missing functions get descriptive feedback.
+95,96,s06-X95,warm-up,5,A,Use one contrast during retrieval. Return written feedback privately.
+96,97,s06-X96,own,5,A,Small group during individual work. Others use the same contrast independently.
+96,97,s06-X96,warm-up,5,I,Use one contrast during retrieval. Return written feedback privately.
+96,97,s06-P96 s06-P96-repair s06-P96-input s06-P96-predict,warm-up,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
+97,98,s06-X97 s06-X97-dark,own,5,B,Small group during individual work. Others use the same contrast independently.
+97,98,s06-X97 s06-X97-dark,warm-up,5,C,Use one contrast during retrieval. Return written feedback privately.
+97,98,s06-P97 s06-X97-dark s06-P97-repair s06-P97-flash s06-P97-link,warm-up,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
+98,99,s06-X98,own,5,A,Small group during individual work. Others use the same contrast independently.
+98,99,s06-X98,warm-up,5,B,Use one contrast during retrieval. Return written feedback privately.
+98,99,s06-P98 s06-P98-repair s06-P98-talk s06-P98-handoff,warm-up,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
+99,100,s06-X99,warm-up,5,D,Use one contrast during retrieval. Return written feedback privately.
+99,100,s06-P99 s06-P99-repair s06-K99-retrieval s06-K99-link; individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+100,101,s06-X100,warm-up,5,D,Use one contrast during retrieval. Return written feedback privately.
+100,101,s06-P100 s06-P100-repair s06-P100-order; individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+101,102,s06-X101,own,5,D,Small group during individual work. Others use the same contrast independently.
+101,102,s06-X101,warm-up,5,E,Use one contrast during retrieval. Return written feedback privately.
+101,102,s06-P101 s06-P101-repair s06-P101-meaning s06-P101-compare; individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+102,103,s06-X102,warm-up,5,D,Use one contrast during retrieval. Return written feedback privately.
+102,103,s06-X102,own,5,E,Small group during individual work. Others use the same contrast independently.
+102,103,s06-P102 s06-P102-repair s06-P102-source; individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+103,104,s06-X103 s06-X103-test,warm-up,5,D,Use one contrast during retrieval. Return written feedback privately.
+103,104,s06-X103 s06-X103-test,own,5,E,Small group during individual work. Others use the same contrast independently.
+103,104,s06-P103 s06-P103-repair s06-P103-meaning s06-P103-limit; individual notes s06-X103-test,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+104,105,s06-X104 s06-X104-question,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+104,105,s06-P104  individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+105,106,s06-X105,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+105,106,s06-X105,own,5,H,Small group during individual work. Others use the same contrast independently.
+105,106,s06-P105  individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+106,107,s06-X106,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+106,107,s06-X106,own,5,H,Small group during individual work. Others use the same contrast independently.
+106,107,s06-P106  individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+107,108,s06-X107,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+107,108,s06-X107,own,5,H,Small group during individual work. Others use the same contrast independently.
+107,108,s06-P107  individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+108,109,s06-X108,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+108,109,s06-X108,own,5,G,Small group during individual work. Others use the same contrast independently.
+108,109,s06-P108  individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+109,110,s06-X109,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+109,110,s06-X109,own,5,G,Small group during individual work. Others use the same contrast independently.
+109,110,s06-P109 s06-P109-inside s06-P109-flower s06-P109-route s06-P109-young; individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+110,111,s06-X110,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+110,111,s06-X110,own,5,G,Small group during individual work. Others use the same contrast independently.
+110,111,s06-X110,own,5,H,Small group during individual work. Others use the same contrast independently.
+110,111,s06-P110 s06-P110-inside s06-P110-flower s06-K110 s06-P110-talk; individual notes s06-K110 evidence-location note,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+111,112,s06-X111,warm-up,5,F,Use one contrast during retrieval. Return written feedback privately.
+111,112,s06-X111,own,5,H,Small group during individual work. Others use the same contrast independently.
+111,112,s06-P111 s06-P111-inside s06-P111-flower s06-P111-roots s06-P111-talk s06-P111-coverage; individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+112,113,s06-P112-roots,warm-up,5,H,Use one contrast during retrieval. Return written feedback privately.
+112,113,s06-X112 s06-X112-animal,own,5,F,Small group during individual work. Others use the same contrast independently.
+112,113,s06-P112 s06-P112-inside s06-P112-roots s06-P112-audit s06-P112-question; individual notes,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+113,114,s06-P113 s06-P113-roots s06-P113-inside s06-P113-question,warm-up,0,,"Return every child's paper, including those not heard in rotating-six talk; feedback shares repair time."
+93,96,s05-R93a s05-R93b follow-up,own,5,D,Small group during individual work. Others use the same contrast independently.
 115,117,s06-E1-model s06-E1-predict s06-E1-test s06-E2-model s06-E2-predict s06-E2-test,Return,2,,"Hold all feedback until 117, none on 116."
-104,105,s06-X104  s06-P104-repair s06-P104-memory s06-P104-cycle s06-P104-jobs s06-P104-label,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
-105,106,s06-P105-repair s06-P105-reason s06-P105-evidence s06-P105-limit,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
-106,107,s06-P106-inside s06-P106-roots s06-P106-reason s06-P106-say,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
-107,108,s06-P107-inside s06-P107-roots s06-P107-link  dated observation tables and individual source tags,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
-108,109,s06-P108-inside s06-P108-roots s06-P108-fruit  individual diagram labels and sequence papers,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
+104,105,s06-X104  s06-P104-repair s06-P104-memory s06-P104-cycle s06-P104-jobs s06-P104-label,warm-up,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
+105,106,s06-P105-repair s06-P105-reason s06-P105-evidence s06-P105-limit,warm-up,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
+106,107,s06-P106-inside s06-P106-roots s06-P106-reason s06-P106-say,warm-up,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
+107,108,s06-P107-inside s06-P107-roots s06-P107-link  dated observation tables and individual source tags,warm-up,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
+108,109,s06-P108-inside s06-P108-roots s06-P108-fruit  individual diagram labels and sequence papers,warm-up,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
 118,120,C-E118-table C-E118-audit C-E118-limit C-E118-add C-E118-compare C-E118-harm C-E118-model C-E118-predict C-E118-test,Return feedback,2,,Return once with feedback. Keep initial evidence separate from revisions.
 119,120,C-E119-select C-E119-predict C-E119-test C-E119-plant C-E119-animal,Return feedback,3,,Return once with feedback. Keep initial evidence separate from revisions.
 1,2,s01-P1 s01-K1 s01-Pq1,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
@@ -406,8 +406,8 @@ from_day,to_day,what,where,minutes,error,note
 92,93,s05-E2; s05-E2-compare; s05-E2-recommend; s05-E2-coverage; s05-E2-improve; s05-E2-risk,Read,0,,Private return during Read feedback; share that five-minute part with the other assessment papers. Then Targeted repair 10 and Revision 15. Retain first score.
 76,78,C-R76-model,Water-location response,0,,"Inside the same ten minutes as C-R76-water: five minutes building raised land, lower water and a connected stream. Gap kept separate."
 116,117,s06-E3 s06-E3-limit s06-E4 s06-E4-limit,Return,3,,Both assessment days share five-minute feedback; retain original marks.
-94,95,s06-X94-model s06-P94 s06-P94-parts s06-P94-materials s06-P94-sort,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
-95,96,s06-P95 s06-P95-ready s06-P95-labels s06-P95-change s06-P94-link,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
+94,95,s06-X94-model s06-P94 s06-P94-parts s06-P94-materials s06-P94-sort,warm-up,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
+95,96,s06-P95 s06-P95-ready s06-P95-labels s06-P95-change s06-P94-link,warm-up,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
 57,58,s04-X57-model,warm-up,5,,One common repair at most. Others use written feedback in individual work.
 59,60,s04-X59-plan,warm-up,5,,One common repair at most. Others use written feedback in individual work.
 59,60,s04-P59-response s04-P59-plan s04-P59-baseline s04-X59-start,warm-up,0,,Return all papers with notes. Preserve originals.
@@ -419,10 +419,11 @@ from_day,to_day,what,where,minutes,error,note
 65,66,s04-X65-distance,warm-up,5,,One common repair at most. Others use written feedback in individual work.
 66,67,s04-X66-model,warm-up,5,,One common repair at most. Others use written feedback in individual work.
 66,67,s04-X65-cause,warm-up,0,,Return all papers with notes. Preserve originals.
-113,114,s06-X113,Return,10,,"Two common letters, five each; others use contrasts in Evidence retrieval."
+113,114,s06-X113,warm-up,5,,First common contrast from E113 or consensus. Keep the ticket distinct from spoken practice.
 43,44,s03-X43 B,own,5,B,Error B on E43: the five-minute height/spacing move in the small group during On your own.
 13,15,s01-X13 and day 14 assessment gaps,On your own: station labels,12,,"Four independent parallel tasks at three minutes each, including feedback. With the previews, twenty minutes total."
 44,45,s03-X44,warm-up,5,A,Return all papers. Trace local motion and the passing pattern for error A.
 46,47,s03-X46,warm-up,5,A,Return all papers. Trace local motion and the passing pattern for error A.
 53,54,s03-T53-encode s03-T53-decode s03-T53-voice,message revision,5,,"Second private revision block for encoding, decoding and voice. Preserve originals for day 55."
 78,79,s05-P78-4,own,5,G,"Persistent cluster gap from day 77, rechecked on day 78. Use the first five minutes of On your own."
+113,114,s06-X113-response s06-P113-plant and E113 feedback,own,5,,Second common need from the same feedback. Use familiar links only.
