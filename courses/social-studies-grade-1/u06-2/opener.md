@@ -13,7 +13,25 @@ Three days, 59 to 61, of 30 minutes. Unit 6 asks: what holds a country of so man
 
 ## How the days run
 
-Day 59: return and repair (5), retrieval (3), teaching (8), supported work (9), exit (3), look back (2). Day 60: return and repair (5), teaching (9), supported work (10), exit (3), look back (3). Day 61: return and repair (5), model a sourced claim (5), supported work (12), exit (3), co-write (5). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+Give each child a source set and read everything aloud. For two choices, one finger means the first and two the second. Scan all signals. Repeat a missed cue before moving on. Use one Warm-up repair, then take any smaller group during On your own. In Partners, listen to six practice turns of 20 seconds. Let children pass or point. Save the fresh exit for the end. All show both responses on cue. Keep five minutes after class for 30 tickets at ten seconds each.
+
+Day 59 runs Warm-up (5), Teach (6), Together (4), On your own (8), Partners (3), Exit ticket (4).
+
+Show: fingers
+
+Read the Hazel Town cards one by one. Everyone shows one finger for shared, two for different for the drum, song, holiday and law. Scan after each. If music counts as one identical act, point to hands and voice and retry.
+
+Day 60 runs Warm-up (5), Teach (8), Together (3), On your own (7), Partners (3), Exit ticket (4).
+
+Show: fingers
+
+Compare the strip and the nation's account on language and government. All raise one finger for a count, two for an account, a fist for neither. Scan after each of three claims. For error L reread the strip label and retry the belief claim.
+
+Day 61 runs Warm-up (5), Teach (5), Together (5), On your own (8), Partners (3), Exit ticket (4).
+
+Show: fingers
+
+Read the Rowan caption again. Everyone signals shared rule, different songs or neither for each claim. Scan each response. For a repeated choice point to "all" and "different" and retry. Co-write two sentences answering the board question from the Constitution and the nation's account.
 
 ## The ideas, at an adult's level
 

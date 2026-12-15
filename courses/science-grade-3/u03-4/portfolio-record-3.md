@@ -8,7 +8,7 @@ credit: ours
 
 # Portfolio record 3 (days 53 and 54)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 Read aloud. Do not predict a future young.
 
@@ -21,5 +21,7 @@ Sunflower parents and six offspring share the same leaf form. Offspring leaf len
 Two sheep parents and four lambs all have wool. The lambs' fleece shades differ.
 
 ## Your task
+
+Work alone. Keep your first work. On day 54 mark the evidence for each change.
 
 Organize both records. Explain the likeness and the variation in each kind. Say which observation shows each.

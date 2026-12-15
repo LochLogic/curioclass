@@ -8,7 +8,7 @@ credit: ours
 
 # Beetle table (day 39)
 
-A class table, filled in after the habitat has passed to each group. Mark each stage solid if the class saw it alive today. Mark it dotted if it is only pictured.
+Record your marks after the adult shows the habitat at all six tables. Mark each stage solid if the class saw it alive today. Mark it dotted if it is only pictured.
 
 | Stage | Seen alive today? (solid or dotted) | What we saw |
 |---|---|---|

@@ -21,16 +21,12 @@ Every card prints "invented for practice". Plain black line drawing on white. Ea
 
 ## Object and work cards (error H, day 41)
 
-Two sorted piles. Things: a hat, a loaf, a toy. Work done for you: a haircut, a lesson, a bus ride.
+Cut apart and mix. Hat, haircut, loaf, lesson, bus ride, toy.
 
 ## Maker and buyer cards (error I, day 41 small group)
 
-Maker pays: clay, tools, workers' time. Buyer pays: the price at the shop. Cards are sorted into two columns.
+Cut apart and mix. Clay, the price at the shop, tools, workers' time. Sort into maker and buyer.
 
 ## Three-box strip (error J)
 
 See the blank three-box strip in section 3.4.
-
-## Key (teacher)
-
-Mill: trees, river, sawyer. Fisher and baker: both jobs in one place. Objects: hat, loaf, toy. Work: haircut, lesson, bus ride. Maker: clay, tools, workers' time. Buyer: the price.

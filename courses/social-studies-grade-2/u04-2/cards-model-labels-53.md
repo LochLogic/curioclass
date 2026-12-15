@@ -12,12 +12,12 @@ Every label prints "invented for practice" and "model". Where a real country is 
 ## Teacher's two labels
 
 **Toy drum:** "Made in Mexico", sold in the United States. **Notebook:** "Made in the United States", sold in Canada.
-The teacher draws each arrow on the wall world map, says in or out from the United States, and names who made, carried, sold and uses. Pip says H ("sold here means made here"), then O ("an import goes out of the buyer's country").
+Model the drum with yarn. For the notebook, check each child’s start and finish separately before tracing it on the wall. Pip says H ("sold here means made here"), then O ("an import goes out of the buyer's country").
 
-## Pairs' three labels
+## Three labels for each child
 
 **Wool rug:** "Made in Turkey", sold in the United States. **Clay lamp:** "Made in the United States", sold in Egypt. **Kite:** "Made in Indonesia", sold in the United States.
-Each pair draws an arrow from where made to where sold, writes IN or OUT seen from the United States, and says "Made in ___, used in ___, so ___" with a reason from day 52.
+Slide a counter for each route alone. Sort each label into IN or OUT from the United States. Use the rug and lamp for the reasons on your page. Compare routes afterward.
 
 ## Key (teacher)
 

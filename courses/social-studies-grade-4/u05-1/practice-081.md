@@ -7,30 +7,38 @@ credit: All ours.
 ---
 # Day 81 practice
 
-Made-up practice map. North is at the top.
+Use the student page for sources, diagrams and answer spaces.
 
-North ↑
+**Warm-up.** Recall first. Use only the assigned repair.
 
-West ← School → East
+[[s05-P81-R]]
 
-South ↓
+**Teach.** Follow the example on your page.
 
-Scale: |____| = 30 kilometers. Compare a route of |____|____|.
+[[s05-K81-1]]
 
-1. [[s05-P81-1]]
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-P81-5]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
 
-2. [[s05-P81-2]]
+[[s05-F81-1]]
 
-__________________________________________________
+[[s05-F81-2]]
 
-__________________________________________________
+[[s05-F81-3]]
 
-3. [[s05-P81-3]]
+[[s05-F81-4]]
 
-__________________________________________________
+[[s05-P81-1]]
 
-__________________________________________________
+[[s05-P81-2]]
+
+[[s05-P81-3]]
+
+[[s05-P81-4]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.

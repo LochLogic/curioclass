@@ -19,7 +19,7 @@ A rough sketch. The teacher draws a large copy on the board.
                          [ island south of Massachusetts ]
 ```
 
-Place three numbered dots from the nation cards. Write each nation's name by its dot.
+Place and show one dot at a time from your cards. Write each nation's name by its dot.
 
 1. A nation by a river in Maine: ______________________
 2. A nation on the shore in Rhode Island: ______________________

@@ -11,4 +11,4 @@ Name ______________________
 
 The government ______________________ so people can ______________________.
 
-Say it to a partner first. A partner or the teacher may write the child's own words. Spelling is never judged.
+Use this strip to help you. Record your answer on your own page first. Then share it.

@@ -5,7 +5,7 @@ unit: 5.3
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Use this once as the student page. Read each row cue and ask separately from the private key. Cover the story and both album pairs until story time. Read the equation prompt before the story. Invented for practice. Rin has four paper stamps. Each goes into the red striped album or the blue dotted album.
+teacher_note: Use this once as the student page in On your own. Clear practice and give no feedback during marking. Read each row cue and ask separately from the private key. Cover the story and both album pairs until story time. Read the equation prompt before the story. Invented for practice. Rin has four paper stamps. Each goes into the red striped album or the blue dotted album.
 ---
 # Day 100 · Invented for practice
 

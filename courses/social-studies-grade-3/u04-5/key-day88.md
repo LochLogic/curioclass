@@ -92,4 +92,4 @@ For Q7, "what did they agree to?" is not a question the passage answers: it prin
 
 - Teacher note, Record D (not for children): background, not from the page: treaties between the United States and nations were often made under pressure. The passage prints only who made the agreement and where; it does not say the two sides were equal. Do not add a claim to the child page.
 
-Marking: the look-fors for each prompt are in items.csv (steps). Each look-for is scored 2 when the child shows it alone, 1 when it needs a content prompt, and 0 when it is missing. Q9 and Q9b are scored from the day 72 card revised on day 87 and not before.
+Marking: the look-fors for each prompt are in items.csv (steps). Use 2 for an accurate answer with the requested link, 1 for partial evidence and 0 for missing or contradicted work. Check the two marks on Record A. Allow six minutes per child after class. Q9 and Q9b are scored from the day 72 card revised on day 87 after written feedback. A first attempt on day 87 stays unscored.
