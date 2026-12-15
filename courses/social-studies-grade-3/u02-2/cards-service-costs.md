@@ -7,7 +7,7 @@ credit: ours
 ---
 # What do services cost? (day 31)
 
-Invented for practice. Four service cards shown with a jar of counters.
+Invented for practice. Show your clean water cost on your page. Four service cards shown with a jar of counters.
 
 1. School books.
 2. Snow clearing.

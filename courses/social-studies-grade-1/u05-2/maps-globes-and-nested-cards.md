@@ -19,4 +19,4 @@ The world pictures show real places. Say aloud: "This is the real Earth." The ou
 
 ## Paired globe views (day 50)
 
-The same printed views from day 46, now with names. Add the continent and ocean names beside the land and water. Pairs put a token on our continent and on the nearest ocean, and nested cards in order.
+The same printed views from day 46, now with names. Add the continent and ocean names beside the land and water. Give each child a copy. Add a leader line to a larger United States inset on both prints, with our state outlined and our town labeled by a dot. Show coastlines with wave marks on water. Leave continent and ocean choices unmarked. Use tokens after independent work.

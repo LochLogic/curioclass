@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 22 tool and material word cards
 
-Six word cards and two heading cards for each pair. A child sorts the words under the headings and says why.
+Six word cards and two heading cards for each child. A child sorts the words under the headings and says why.
 
 | Heading card | Word cards |
 |---|---|

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Class Decision Record (day 40)
 
-Written by the class. No names.
+Check against the tally. No names or individual choices.
 
 Date: ______________
 

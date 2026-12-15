@@ -23,4 +23,4 @@ A small corner label (DP, DY1, DY2, DA) is for the adult. No conclusion is drawn
 
 ## Spoken
 
-The teacher models one link and one difference: "Alike in floppy ears; different in the white marking." Pairs draw a link line for each shared feature and a ring round each difference. The dog and each puppy share floppy ears, fur, four legs and a long tail; the markings differ. Day 24 keeps this packet for the repair.
+Keep DY2 and DA covered until day 25. Read the captions. Link floppy ears on DP and DY1. Ring the white chest and paws. Everyone shows one finger for a match in position or two for different positions. Scan all hands, point back to the markings and repeat on misses. Pairs rehearse with links and rings. Check every raised drawing of a matching feature. Trace both ears if needed and try again. Leave the large copy visible for the independent drawings. For the day 24 Warm-up prepare a fresh DP and DY1 picture per child. Keep the packets for later comparisons.

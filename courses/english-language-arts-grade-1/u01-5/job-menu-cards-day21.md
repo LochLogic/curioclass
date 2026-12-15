@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 21 job menu cards
 
-Three invented picture cards. A child points to the job the class could help. Under each picture print one word. You read it aloud.
+Three invented picture cards. Choose a job alone. Draw and label it. Under each picture print one word. You read it aloud.
 
 | Card | Word | Picture |
 |---|---|---|

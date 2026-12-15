@@ -7,4 +7,12 @@ credit: ours
 ---
 # Day 1 placement card
 
-Unscored. Read aloud: "A jar holds pencils. The jar sits on a mat." Show the printed sentence in large letters. Say: "Point to the first word." Then: "Say the sentence back in your own words." Note on the record sheet what the child pointed to and said. This card is made up for practice. Print "invented for practice" in small letters at the foot.
+First collect the unscored spelling slip from everyone. Take six groups of five for 90 seconds each. Give each child one task, 15 seconds each plus 15 seconds per group to move. Vary the order.
+
+**Invented for practice**
+
+A jar holds pencils. The jar sits on a mat.
+
+Point to the first word. Retell one sentence. Name a letter and its sound from s, a, m or t. Read mat. Read the.
+
+Note only the observed task. Confirm gaps at the reading table on days 2 to 5.

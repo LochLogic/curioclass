@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 2.2
 version: draft
 credit: ours
+teacher_note: Exit ticket only. One individual response per child. Return on day 24.
 ---
 
 # Day 23 exit ticket

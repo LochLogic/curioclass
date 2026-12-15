@@ -8,7 +8,9 @@ credit: ours
 
 # Section 2.4 private keys
 
-TEACHER ONLY. Read privately in Before class. Keep these keys off child desks and displays.
+TEACHER ONLY. Keep answers private.
+
+Day 30, check every habitat link. Day 31, check the source matches. Day 32, read each habitat line. Day 33, check every collection label. Day 34, scan all finger counts. Day 35, check the evidence on every arrow. Revisit the matching evidence and check again before releasing the class. Collect all 30 individual paper responses at each exit.
 
 Use shown, shown with help, not yet seen on the formative record. Blank work gets a conference, not an error letter. Return notes with the next named ticket repair.
 
@@ -55,3 +57,16 @@ Wrong D: Improvement needs no tests.
 Gas and sunlight each have four shares; wind has two. Order the four-share bars before wind, with either tied bar first. Label the resources and share scale; key one grid square represents one share.
 
 Wrong x: Wind has four shares. Confer using the two-share wind record.
+
+## s02-P34-claim
+
+In Partners, listen for two positive rows with distinct natural origins. Coal and wind work for Colorado, coal and gas for invented P. Equal shares do not merge two origins. This oral rehearsal stays separate from s02-X34 in the covered practice box and s02-X34-graph on the ticket. Return both papers day 35.
+
+## Warm-up marks
+
+- s02-P30-repair. Mark the original test and matching retest. Identify missing evidence if a set is absent. Give feedback on the spot.
+- s02-P31-repair. Accept sunlight, wind, oil or uranium as natural and a battery or wire as made. Give feedback on the spot.
+- s02-P32-repair. Natural gas is nonrenewable. Formation takes much longer than a human lifetime. Give feedback on the spot.
+- s02-P33-repair. Burning fuel can release air pollutants. Accept a supported example from the returned source. Give feedback on the spot.
+- s02-P34-repair. Noise fell while bird collisions stayed unchanged in that trial. Give feedback on the spot.
+- s02-P35-repair. Wind is replenished. Turbine blades can injure birds or bats. Give feedback on the spot.

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Five settings (day 36)
 
-Invented for practice. Print "invented for practice" on every card. The family is made up. Nobody tells about their own home. Ten cards, two for each mat: FAMILY, SCHOOL, WORKPLACE, VOLUNTEER GROUP, GOVERNMENT. Teacher only: odd cards are benefits, even cards are difficulties. Print only the situation, with no number, and shuffle each pair.
+Invented for practice. Print "invented for practice" on every card. The family is made up. Nobody tells about their own home. Ten cards, two for each mat: FAMILY, SCHOOL, WORKPLACE, VOLUNTEER GROUP, GOVERNMENT. Shuffle all ten without numbers. Show one finger for a benefit or two for a difficulty. Fill your own record.
 
 1. A made-up family shares the chores, so all the chores get done.
 2. The made-up family disagrees about who does the dishes.
@@ -17,8 +17,8 @@ Invented for practice. Print "invented for practice" on every card. The family i
 6. The crew members work different hours and miss each other.
 7. A volunteer group of twenty can clean the whole beach in one morning.
 8. Only a few of the twenty can come every week.
-9. A town can pay together for a new park that no family could build.
-10. People in the town want the park in different places.
+9. The town plows every road after a storm with shared trucks and workers.
+10. Council members disagree about how many plow trucks to buy.
 
 ## Five mats
 

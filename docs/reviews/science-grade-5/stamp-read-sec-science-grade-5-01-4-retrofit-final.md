@@ -1,0 +1,26 @@
+STATUS: PASS
+Line: section science-grade-5 1.4
+
+Read docs/courses/science-grade-5/u01-4.md in full and the pieces of days 12 to 17 in courses/science-grade-5/u01-4/ (anomaly-sheet, assessment-a, assessment-b, assessment-key, evidence-locator, exit-12 to exit-15, n11 to n14, next-readiness, opener, practical-card, raw-log, record, response-repairs, retries, teacher-key, trial-plan), against s01.md (fields 5, 6, 7, U3, U6), days.csv rows 12 to 17, items.csv, handbacks.csv, frame.md, DEFAULTS.md and ENGINES.md. check1-42-teacher.md is day 42's key and was left alone, as was d042. As found, days 12 to 14 run investigation, day 15 runs explicit within its floors (Warm-up 5, Teach plus Together 15, On your own 15, Partners 6), day 16 is a Check, and day 17 runs respond (On your own 5 + 8 = 13, floor 11). Every `Show:` has a move, the groups come from the last exit, and the assessment keys solve cold: Q3 122 + 12 = 134, 138/138, 130 + 15 = 145; Q4 both readings fall 3 g; R17b 118 + 8 = 126. Day 16 arithmetic: 30 x 45 s = 22 min 30 s inside 6 x 4 = 24 min plus 4 transition minutes = 28. Day 17: 5 + 9 + 1 = 15 for the parallel repairs. No FIRM.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/science-grade-5/u01-4/opener.md:15 | SOFT | engine | "Review rotating six heard": a form ENGINES.md says never meets I2; no day uses it | Delete "rotating six heard and" |
+| docs/courses/science-grade-5/u01-4.md:153 | SOFT | one-adult | Day 16 offers "read stems or scribe" while the one adult observes the station for the whole 28 minutes; scribing cannot happen then | Read all stems aloud once before the first visit; scribe only in the final 17 minutes |
+| docs/courses/science-grade-5/u01-4.md:164 | SOFT | timing | Day 17 Feedback is 5 minutes: 4 + 1 minutes of private return, plus marking routes and a 30-sheet scan | Put papers on desks before class; children mark routes while reading |
+| docs/courses/science-grade-5/u01-4.md:122 | SOFT | timing | Day 14 Teach gives 2 of its 5 minutes to the teacher inspecting the soil tray alone, leaving 3 to teach | Inspect the tray before class, or during the Groups queue |
+| docs/courses/science-grade-5/u01-4.md:108 | SOFT | engine | Day 13 explains routes with the particle model only by quiet rehearsal; no every-child show of a gas route before the X13 model exit | One `Show: boards` line in Launch: point to where gas can go in each apparatus |
+| docs/courses/science-grade-5/u01-4.md:141 | SOFT | engine | Day 15 On your own is 15 minutes of locating and silent rehearsal (days.csv bars written practice); thin solo work | Keep as days.csv sets it; consider one written evidence line per record |
+
+Counts: 0 FIRM, 6 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: none
+For the layers below: none (SOFT only). lesson.py NOTEs on d016 are information: E2 prints before E3; the plan's day 16 block names 103 (N14), which the day reaches through n14-comparison.md.
+Checked / not checked:
+- Checked: day blocks against days (scripted); visit and washing arithmetic (day 13: 12 x 45 s = 9 + 2 + 6 washing = 17; 8 waves x 45 s at 4 points = 32 places for 30); ladder against handbacks.csv; R17 routes and N17 readiness against items.csv and s02 day 19 routing; assessment record (20 points, Q2 four components); safety (goggles, balloon fitting teacher-only, no tight lid, small amounts, disposal).
+- Not checked: check1-42-teacher.md and d042 (outside this read); generated key pages.
+The read found 0 FIRM. Fixed and re-checked: none
+Checks after fixes: clean.
+
+<!-- read-hashes {"section:science-grade-5:1.4": {"courses/science-grade-5/u01-4/anomaly-sheet.md": "3761f5e56bcb3625", "courses/science-grade-5/u01-4/assessment-a.md": "a075839b60fd8c26", "courses/science-grade-5/u01-4/assessment-b.md": "1d716a569ea7df87", "courses/science-grade-5/u01-4/assessment-key.md": "2d8995e1013bfaea", "courses/science-grade-5/u01-4/check1-42-teacher.md": "d418cda49f370192", "courses/science-grade-5/u01-4/evidence-locator.md": "5501583168933e95", "courses/science-grade-5/u01-4/exit-12.md": "5837ede51079734a", "courses/science-grade-5/u01-4/exit-13.md": "d586d762e8c81185", "courses/science-grade-5/u01-4/exit-14.md": "7f4758689b26e31d", "courses/science-grade-5/u01-4/exit-15.md": "46a90c79e3cdfe54", "courses/science-grade-5/u01-4/n11-apparatus.md": "513fb49e9a1cc515", "courses/science-grade-5/u01-4/n12-trials.md": "9886121ea3bbbdb0", "courses/science-grade-5/u01-4/n13-anomalies.md": "450ee11f4e02ed71", "courses/science-grade-5/u01-4/n14-comparison.md": "22572558e5f23a9c", "courses/science-grade-5/u01-4/next-readiness.md": "7259acb51ba69b2f", "courses/science-grade-5/u01-4/opener.md": "e9f7036f4d03c123", "courses/science-grade-5/u01-4/practical-card.md": "4ef040621ba657b3", "courses/science-grade-5/u01-4/raw-log.md": "e6f1b55feafe4403", "courses/science-grade-5/u01-4/record.md": "499c0bde71f59b22", "courses/science-grade-5/u01-4/response-repairs.md": "520cbfbcc889f4f3", "courses/science-grade-5/u01-4/retries.md": "70268e6eb21548df", "courses/science-grade-5/u01-4/teacher-key.md": "7a6fbb71293b6267", "courses/science-grade-5/u01-4/trial-plan.md": "df0e46d61a0be84a", "docs/courses/science-grade-5/u01-4.md": "a889241d30be7cd3"}} -->
