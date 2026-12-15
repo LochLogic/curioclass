@@ -20,7 +20,7 @@ The Big Stump is 12 feet across. It is 38 feet around. It is a stump of a redwoo
 
 ## Eight statement cards
 
-Each pair sorts the cards into three piles: shows, does not show, cannot tell yet.
+Signal your choice for the first card. Then sort with a partner. Mark your own choices as supported, contradicted or uncertain.
 
 1. The stump is 12 feet across.
 2. The stump is 38 feet around.
@@ -31,6 +31,3 @@ Each pair sorts the cards into three piles: shows, does not show, cannot tell ye
 7. The tree was a small bush.
 8. The tree grew a set number of years ago.
 
-## The sort
-
-Shows: cards 1, 2 and 3. Does not show: cards 4 and 7. Cannot tell yet: cards 5, 6 and 8.

@@ -8,20 +8,30 @@ credit: ours
 
 # Wall model cards (day 93)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Use six spaces on the wall. Each wave has one minute. Place one card each. Record the card and mark what it shows or infers.
 
-One card or arrow for each child to place on the wall model, 20 seconds each.
+## Wave 1, past finds
 
-## Card kinds
+Rooted trunk | Leaf print | Bark print | Trunk width | Leaf length | Bark length
 
-- Find cards: a kind, a size and a place, from the days 82 to 86 records.
-- Guide cards: what a living kind needs today.
-- Arrow cards: shows (solid) or infers (dotted).
-- Order cards: older, younger.
-- Short-record cards: one week of the class log.
+Use the practice measurements from the first table.
+
+## Wave 2, past conditions
+
+Land | Soil | Water | Warmth | Former forest | Treeless plain today
+
+## Wave 3, modern stream
+
+Shade lost | Warmer water | Fewer larvae | Fewer fish | Fish moving | Other animals arriving
+
+## Wave 4, links
+
+Three solid lines for finds. Three dotted lines for inferences. Label each line with its evidence.
+
+## Wave 5, time
+
+Older layer | Younger layer | Long record | Week strip | First dated row | Last dated row
 
 ## Frame
 
 I think ______, because I saw ______ (kind, size, place), so ______.
-
-The one-week log strip is set beside the model. Ancient change and a week of weather are different records.
