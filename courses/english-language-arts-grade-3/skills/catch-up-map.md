@@ -56,4 +56,4 @@ For the early pet stories (G1 cycles 2 to 7), the cake story (G1 cycle 15), Coin
 
 ## Ten minutes with the teacher
 
-Use two minutes to map the missed sounds or mark a familiar base, three to read and spell new examples from that cycle, three to read a matched strip and two to dictate a fresh line and check the target again. For example, after C9 in G2 try ?We are running on the track.? Keep the grade 3 unit reading available with support. Check the next exit for independent transfer. On days 15 and 30 revisit the fall gap with fresh examples. A child two or more years behind needs intervention time outside the block as well.
+Use two minutes to map the missed sounds or mark a familiar base, three to read and spell new examples from that cycle, three to read a matched strip and two to dictate a fresh line and check the target again. For example, after C9 in G2 try “We are running on the track.” Keep the grade 3 unit reading available with support. Check the next exit for independent transfer. On days 15 and 30 revisit the fall gap with fresh examples. A child two or more years behind needs intervention time outside the block as well.
