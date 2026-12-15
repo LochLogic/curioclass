@@ -7,7 +7,10 @@ credit: ours
 ---
 # Section 2.2 teacher answer key
 
-Teacher only. Keep out of student packets.
+Teacher only. Keep out of student packets. Check every guided response and recheck corrections before releasing the class. Collect every child's independent paper.
+
+Use individual copies throughout. Check the year and counted group on 23, office action on 24, city in both sources on 25 and resource link on 26. Keep all six topics in each folder.
+
 One scale: shown; shown with help; not yet seen. Access support is separate.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->

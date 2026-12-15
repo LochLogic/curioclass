@@ -18,17 +18,19 @@ Review reasoning: how a detail supports a claim. Gather relevant details under s
 ## Errors and response
 G: preference replaces a defensible claim. N: titles replace details from both sources. F: an argument erases a losing group. C/D: the proposed verifier lacks the information needed.
 More than a third missing: teach one priority to all. Otherwise meet one group.
-Return all papers with one written move in the named slot. Normal repairs use five opening minutes and five work minutes.
-Day 29 has only five opening repair minutes. Never replace the model with a repair.
+Return all papers with one written move in the named slot. Use up to five Warm-up minutes on one repair and continue with the group during On your own.
+Day 29 has four Warm-up minutes and a one-minute plan check. Never replace the model with a repair.
 Judge content separately from grammar, handwriting and access support.
 Use shown, shown with help, or not yet seen. Leave unattempted components blank.
 
 ## Turns and feedback
-Pairs take two 45-second turns in parallel. Six teacher-heard comments take 4.5 minutes.
-Collect paper from everyone else and return it the next named day.
+Pairs take two 45-second turns in parallel. Check every child's response before the next step. Collect every individual paper and return it on the named day.
 Days 28 and 29 each reserve 25 minutes: thirty findings take 22.5 minutes, transitions 2.5.
 Private desk findings use the same roster. Retain parallel listener replies; E8b judges them once.
-Day 38 holds four sequential five-minute groups, one priority per student.
+Day 38 holds up to four five-minute groups, one priority per student.
+
+## Daily checks
+On day 35, collect E9 during the individual Source audit before sharing. On 36, check every held sheet after each match. Return day 36 work on 38. Day 37 uses the assessment alone. On 38, check each private sort, meet the largest group first and collect each child's one new card after silent review. It serves as the exit. Return it with the cue page on 39.
 
 ## Supplies and access
 claim-notes; selected established sources; importance-record; sealed sources-37 and assessment-37; unit component record; one assigned response-a/b/c/d card; teacher-only key.
@@ -47,10 +49,10 @@ No readiness sheet is needed: days 17, 18 and 30 retrieve earlier skills.
 
 ## Assign one fresh priority
 Main response-a serves A. Use response-a-b, response-a-j or response-a-q for B, J or Q.
-Main response-b serves C or D. Use response-b-i, response-b-k, response-b-l or response-b-m for I, K, L or M.
+Main response-b serves C or D. Use response-b-i, response-b-k or response-b-l for I, K or L.
 Main response-c serves F. Use response-c-e or response-c-o for E or O.
 Main response-d serves G or N. Use response-d-h or response-d-p for H or P.
 Print only that card. Score only its assigned component on the unit scale.
 All variants remain held until the fresh-attempt block. Do not show them in group practice.
-The M variant uses a real current Haida Nation governance record, never an invented Native person.
+Keep response-b-m for teacher review only. The Council source is familiar. Leave M open. Give another documented priority or a maintenance card.
 Keep remaining gaps open; do not infer that one card repaired every component.
