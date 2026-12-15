@@ -5,7 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Show six pieces on the eight-space strip. The dashed outlines are empty. Let partners try an ending, then mark the part their question concerns.
+teacher_note: Show six pieces on the eight-space strip. The dashed outlines are empty. Each child chooses an ending and marks its places alone.
 ---
 # Practice 122
 

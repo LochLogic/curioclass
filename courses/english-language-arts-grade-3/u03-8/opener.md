@@ -13,7 +13,13 @@ Children revise one scene from the class script across six days. Day 108 compare
 
 ## How the days run
 
-Each day is 90 minutes. Every day opens with a long-words warm-up; the other time goes to reading, one drafting or revising block, a short pair talk and a written exit. The scene folder holds the plan, the draft, the partner's question, the teacher's note and the revision, and the original always stays beside the change.
+Skills takes 30 minutes and Unit takes 60. Keep the plan, draft, question, written note and revision together for the N05 audit. On 111 the peer question must come before revision. Keep G110 separate from G112.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
+
+On days 107 to 112 record five different readers a day for three minutes each on one recorder during practice. Each reads Pond Voices twice. Choose readers outside the teacher group. Without recording, listen during the last five individual reading minutes and ten revision minutes on 107 or during 15 solo Unit minutes on 108 to 112. Reserve those minutes for listening. Write one cue per child that evening. Keep the retry note from the next partner turn, all by 116.
 
 ## The ideas, at an adult's level
 

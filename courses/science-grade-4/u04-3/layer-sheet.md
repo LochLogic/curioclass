@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 4.3
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 68. Show: mark the page. Check every response for original top, trace from the construction drawing.
 ---
 
 # Constructing and tracing layers
@@ -29,6 +30,8 @@ Date: ____ Group: ____ My name: ____
 Original sequence and token positions:
 
 {sketch}
+
+One model limit: ____
 
 ## Day 68
 

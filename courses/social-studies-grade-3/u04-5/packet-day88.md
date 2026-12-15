@@ -28,6 +28,8 @@ An outline map of part of our region, drawn by Curio Class in black and white. P
                                     '-----'
 ```
 
+Leave a pencil arrow where you point. Keep both map marks on this sheet.
+
 Map symbols: (1), (2) and (3) are places, shown as dots. [#] is a building in the town of Charlestown. - - - is the state border. ~~~ is water.
 
 The Narragansett people have lived in the land that is now Rhode Island for a very long time. Long ago, visitors to Narragansett Bay found many Native people living there. This land around Narragansett Bay is the Narragansett homeland. Today the tribe's offices are in Charlestown, Rhode Island.
@@ -87,7 +89,7 @@ Ask: Record D. Say why the history page is that kind.
 
 ## Page 5: the revised card
 
-The child's own revised day 72 card, returned on this day. For the teacher: Q9 and Q9b are scored from the card as the child revised it on day 87; the child writes nothing new for them today, and no packet minutes go to them.
+Use the card revised on day 87 after written feedback. Write nothing new here.
 
 Ask: Day 72 record, revised. Who else needs the answer to our big question?
 Ask: Day 72 record, revised. Why does that group need it?

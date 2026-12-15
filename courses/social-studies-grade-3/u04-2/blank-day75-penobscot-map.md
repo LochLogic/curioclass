@@ -23,4 +23,4 @@ A teaching sketch, not to scale. It is not the Nation's own map; the Nation's ow
          - - -  = the state border
 ```
 
-Pairs say: "The shading shows ______; the square shows ______."
+Show each mark. Finish the frame on your legend sheet. "The shading shows ______; the square shows ______."

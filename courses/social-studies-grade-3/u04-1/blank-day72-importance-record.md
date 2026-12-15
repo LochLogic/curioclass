@@ -9,10 +9,10 @@ credit: ours
 
 Name: ______________________
 
-Who besides our class needs our big question answered? ______________________
+Groups I circled on my page ______________________
 
-Why do they need it? ______________________
+My reason in my own words ______________________
 
 You may write, draw and label, or tell the teacher at the side table.
 
-Keep this sheet in your folder. It comes back on day 87.
+Keep this practice in your folder. Revise the library slip on day 87.

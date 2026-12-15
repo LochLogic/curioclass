@@ -7,20 +7,32 @@ credit: All ours.
 ---
 # Day 94 practice
 
-1. [[s05-P94-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P94-R]]
 
-2. [[s05-P94-2]]
+[[s05-F94-1]]
 
-__________________________________________________
+[[s05-F94-2]]
 
-__________________________________________________
+**Teach.** Follow the reading and directions.
 
-3. [[s05-P94-3]]
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-P94-1]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
+
+[[s05-F94-3]]
+
+[[s05-F94-4]]
+
+[[s05-P94-2]]
+
+[[s05-P94-3]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.

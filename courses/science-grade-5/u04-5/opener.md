@@ -18,30 +18,28 @@ Use argument with gravity/cause or stars/scale; use graphs with sky patterns. Se
 
 ## Before class
 
-Print only current-day portions: opener.md, end-day79.md, end-day80.md, score-record.md, repair-components.md, fresh-retry.md, earlier-earth.md. Print teacher-only-answer-keys separately and keep covered. Cut only the current half slip from exits. Future exit, end and retry records stay held. Combine practice into one two-sided student page, within 350 words. No keys on child papers.
+Print only current-day portions: opener.md, end-day79.md, end-day80.md, score-record.md, repair-components.md, fresh-retry.md, earlier-earth.md. Print teacher-only-answer-keys separately and keep covered. Keep both check packets and each retry hidden until use. Combine practice into one two-sided student page, within 350 words. No keys on child papers.
 
 For day 81, retain section 4.3 orbit-locator and Earth-sun-moon pieces, section 4.2 lamp-sequence, and section 4.4 L75. Reveal only the assigned component, separately from the fresh retry.
 
 ## Running the section
 
-79: directions three, Q1a/b/c twelve each, Q1d four, collect two. 80: directions three, Q2/Q3 twenty each, collect two. No check-day exit. 81: feedback five, repair twenty, retry fifteen, earlier Earth five.
+79: directions three, Q1a/b/c twelve each, Q1d four, collect two. 80: directions three, Q2/Q3 twenty each, collect two. No check-day exit. 81: feedback five, repair twenty, retry fifteen, individual earlier Earth exit five.
 
-Explain conventions directly when earlier teaching is missing or only planned. Hear rotating six, forty-five seconds each inside five minutes. Record who; anyone may pass. Everyone returns paper. Read neutrally; a scribe preserves child choices. Student sentences have fifteen words at most.
+Keep all feedback private until 81. Display the four routes without names. Check every child's first evidence mark against the assigned route and redirect any mismatch. After independent retries, collect the rain and map exit from everyone.
 
 ## Safety and fallback
 
-No apparatus in checks. Enlarged graphs, tactile arrows or scribe preserve child decisions. Four five-minute repair rounds maximum per child. Four teacher group visits at four minutes plus four routing minutes; others follow component packets. Whole-class move replaces a round. One assigned largest-gap retry, not every route. Return private retry notes after class that day.
+No apparatus in checks. Enlarged graphs, tactile arrows or scribe preserve child decisions. Four five-minute repair rounds maximum per child. Form up to four groups. Meet the largest each round for four minutes while others use assigned cards. Allow one minute per round for filing and regrouping. Whole-class move replaces a round. One assigned largest-gap retry, not every route. Return private retry notes after class that day.
 
 Announce and print invented for practice on constructed records. Keep actual dates and failed readings separately. Desk models are not astronomical observations. No visitor, unopened photo or local page is required.
 
 ## Errors and response
 
-A to I only for matching claims. E78 enters 81 priorities. Keep unresolved gaps; one retry cannot certify all. Final rain/map retrieval sends notes toward 85/92, no new readiness.
-
-Five minutes per scheduled component: compare two, annotate two, submit one. Over ten of thirty matching misses replaces the group move with whole-class teaching. Other gaps get descriptive notes; never add minutes.
+Use letters A to I only for matching claims. Include E78 in priorities. Keep unresolved gaps with the original points. Pass rain and map notes to 85 and 92. Readiness stays on 84.
 
 ## Records and sources
 
-Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Allow about sixty teacher marking minutes after sittings, ours, untested.
+Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Allow sixty minutes to mark each assessment sitting after class.
 
 Source rows: S04-gravity; S04-spin; S04-daylight; S04-stars; S04-moon; S04-distance; S04-light. Required run-date labels and actual live-read dates are recorded separately. All exact supplied records and diagrams are original; no base text.

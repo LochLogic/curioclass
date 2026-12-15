@@ -24,7 +24,11 @@ Print only current-day portions: readiness.md, record.md, family.md, opener.md, 
 
 Teach center and plumb line on 62. Retrieve force arrow: starts on the thing pushed, points the way the force goes. On 63 teach missing readiness components explicitly in three ten-minute supports. Then use free evidence, argument and correct-diagram consensus.
 
-Explain conventions directly when earlier teaching is missing or only planned. Hear rotating six, forty-five seconds each inside five minutes. Record who; anyone may pass. Everyone returns paper. Read neutrally; a scribe preserves child choices. Student sentences have fifteen words at most.
+During the Warm-up have everyone retrieve on paper before uncovering earlier work. In Together check every response before the next step. Use a raised sheet for boards. Retrace the relevant evidence and have everyone show again on a miss.
+
+62, raise the gravity label. 63, point into the gap. 64, signal the free cord. 65, classify each fragment by fingers. 66, show the observation words on paper.
+
+Use On your own for individual records. In Share allow up to six voluntary reports of forty-five seconds in five minutes. Each child completes a separate unseen exit alone. Collect all thirty before any clean-up.
 
 ## Safety and fallback
 
@@ -34,12 +38,12 @@ Announce and print invented for practice on constructed records. Keep actual dat
 
 ## Errors and response
 
-A: page-bottom everywhere. C: equal seasonal daylight. E62 repair takes five of 63 Model minutes; E63 A/C takes ten on 64; E66 returns on 67.
+Use the Warm-up for A on days 63 to 67. Take C during On your own on day 64. On 63 keep the three ten-minute readiness blocks, with a separate group for each need and three independent minutes at the end of each.
 
-Five minutes per scheduled component: compare two, annotate two, submit one. Over ten of thirty matching misses replaces the group move with whole-class teaching. Other gaps get descriptive notes; never add minutes.
+Allow five minutes per repair. When more than ten of thirty miss, share the example with everyone. During independent work let others trace it on paper while you guide the group needing most help.
 
 ## Records and sources
 
-Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Allow about sixty teacher marking minutes after sittings, ours, untested.
+Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Return practice and exit notes together on the next teaching day.
 
 Source rows: S04-gravity; S04-daylight. Required run-date labels and actual live-read dates are recorded separately. All exact supplied records and diagrams are original; no base text.

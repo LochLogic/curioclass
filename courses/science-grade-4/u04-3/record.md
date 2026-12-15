@@ -8,11 +8,11 @@ credit: ours
 
 # Section 4.3 formative record
 
-Teacher only. One category per component: shown, shown with help, not yet seen. Date each entry. Blank means not observed. Keep error letters beside the category only when expressed. Circle the six heard publicly; all written work receives feedback. Keep readiness diagnostic and assessment points off this sheet. Use one copy per component.
+Teacher only. One category per component: shown, shown with help, not yet seen. Date each entry. Blank means not observed. Keep error letters beside the category only when expressed. Record each child's visible response and the next move. Optional discussion earns no mark. Return all written work with feedback. Keep readiness diagnostic and assessment points off this sheet. Use one copy per component.
 
 Day: ____ Component: ____
 
-| Child | Name | Category | Evidence/error | Public turn | Return day |
+| Child | Name | Category | Evidence/error | Next move | Return day |
 |---|---|---|---|---|---|
 | 1 | | | | | |
 | 2 | | | | | |

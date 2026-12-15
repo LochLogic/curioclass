@@ -49,5 +49,5 @@ Original points stay unchanged after response.
 | ________ | ________ | ________ | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ | ________ | ________ | ________ |
 
-Return score notes during 81 Private feedback. Sixty teacher marking minutes, ours, untested.
+Return score notes during 81 Private feedback. Allow sixty minutes after each sitting. Check the first route mark privately on day 81.
 Retry and unresolved-gap notes use the separate formative record.
