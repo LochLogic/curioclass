@@ -7,14 +7,10 @@ credit: ours
 ---
 # S1 record sheet
 
-Kept in the teacher folder for day 116. Roster numbers 1 to 30 down the left, six tables of five.
+Day 116. Visit six tables of five. Give each child one minute. Allow one more minute across all table moves. Offer a private turn in the same window. Leave an unheard cell open. Use shown, shown with help or not yet seen.
 
-Three asks by number, marked 2 (alone), 1 (shown with help) or 0 (not yet seen), in the minute each child speaks to the table:
+| Name | S1a tree and detail, 30 seconds | S1b matching picture, 15 seconds | S1c audible complete thought, 15 seconds | R116c link |
+|---|---|---|---|---|
+| | | | | |
 
-- 1: speaks so the table can hear
-- 2: points to the part of the drawing that matches what is said
-- 3: gives a complete idea the listener can repeat
-
-A fourth column names a tree need and the living thing that depends on it. The collage page itself is scored for all thirty after class. A child may pass; leave the cells blank and try another day.
-
-A room with nothing: rule the columns by hand on a sheet.
+Record the link within the same turn. Carry contribution and source evidence forward. After class use one minute per page for 30 pages. Record the topic, fact, source and informative picture separately. Keep the two unscored E116 points on the daily record.

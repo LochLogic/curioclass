@@ -7,13 +7,13 @@ credit: ours
 ---
 # Pot log (day 4)
 
-Press zero with the empty pot. Write what was added each time, in grams. Dry soil only.
+Press zero with the empty pot. Write what was added each time, in grams. Use air-dried soil. Keep both readings. Mark uncertain changes.
 
 <table>
-<tr><th>Added</th><th>Scale reads</th><th>Grams added</th></tr>
+<tr><th>Added</th><th>Readings 1 and 2</th><th>Grams added</th></tr>
 <tr><td style="height:.45in">Dry soil</td><td></td><td></td></tr>
 <tr><td style="height:.45in">Beans</td><td></td><td></td></tr>
 <tr><td style="height:.45in">Water</td><td></td><td></td></tr>
 </table>
 
-Group ______________ Date ________
+Name ______________ Date ________

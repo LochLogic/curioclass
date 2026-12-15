@@ -10,17 +10,19 @@ credit: ours
 
 Record source: __________________  Date: _______________
 
-<pre>Slower cup travel
+<pre>Cup travel after slower rolls
 
 
 0---1---2---3---4---5---6---7---8---9---10---11---12
 Travel in centimeters
 
-Faster cup travel
+Cup travel after faster rolls
 
 
 0---1---2---3---4---5---6---7---8---9---10---11---12
 Travel in centimeters</pre>
+
+Show the matching row. Then label one trial on your own.
 
 Trial label for each mark: ____________________________________
 

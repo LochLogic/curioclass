@@ -7,7 +7,7 @@ credit: ours
 ---
 # Both and But sheet (days 23 and 24)
 
-A page folded in two columns for each pair. Each detail has its source tag beside it ("02-a" or "02-b", or the photograph).
+After the independent sentences, use a page folded in two columns for each pair. Each detail has its source tag beside it ("02-a" or "02-b", or the photograph).
 
 | Both ___. | But ___. |
 |---|---|
