@@ -9,15 +9,22 @@ credit: All ours.
 
 ## Before class
 
-Print the day’s teaching cards and practice sheet. Print its half-sheet ticket separately and hold it until the exit. Print teacher-key.md for adults only. Never include an answer in a student packet. Use the unit record in u05-1/record.md. Send the English/Spanish family note on day 80.
+Print each teaching day's student page once. Use the cards and practice masters as references. Use paper for board responses when no board is available. Follow the day's print line for separate source copies. Seal each child's half slip and any stimulus until Exit ticket. Keep teacher-key.md, the day key, exit source notes and the unit record in u05-1/record.md private.
 
 ## Ideas and teaching
 
 Read modern outlines separately from former national borders. Independence, annexation, war and treaty are distinct. A government message argues a position; later scholarship tests evidence. A map can test a location claim without settling every motive. Mexican claims do not erase Native nations.
 
-Each day is 40 minutes. Follow the named parts on its plan. Preserve teaching time: Return and repair holds one five-minute priority move; the first five work minutes finish it and a fresh retry. More than a third missing means a shared move; otherwise use a small group. Other gaps receive written moves within that same work block.
+Each teaching day takes 40 minutes. In Warm-up everyone retrieves on paper before reminders. Return earlier work privately. If more than a third missed one idea, guide that repair within five minutes. Post the recall prompt and read it aloud. Cover cues and reference pages until everyone has tried. After Teach, use the Together task below. Scan all answers before moving on. Revisit the relevant words or marks and have everyone try again if needed.
 
-Practice classifies, annotates or tests single components. Keep held exit and assessment cases out of teaching and repair. Cover completed examples before independent work. No three-mode assessment explanation, four-row assessment grid, reserved river-trade chain or complete historical two-source argument is rehearsed. Public question-board talk is optional, six single 45-second asks; collect everyone’s paper. Never attempt thirty serial turns in five minutes.
+In On your own, each child holds the source and writes independently. From day 81, use the first five minutes for one flexible group chosen from the last tickets and a fresh retry. Others follow private cues. Protect at least ten more minutes alone. During Partners, revisit the question board. Fifteen pairs compare evidence simultaneously for 45 seconds each way. Silent pointing is fine. Collect every child's paper. Cover practice and give everyone the new paper exit to answer alone.
+
+- Day 87, Colorado outline. Show: mark the page. If anyone follows the fill, trace the state outline through the change of color and have everyone retry.
+- Day 88, Texas dates. Show: mark the page. If the events merge, point to the joining and separation verbs and have everyone rematch.
+- Day 89, source kinds. Show: mark the page. If scholarship is treated as testimony, point to the later essay label and have everyone retry.
+- Day 90, earlier evidence. Show: mark the page. If the payment is chosen, point to the time words and have everyone recheck the order. Give no new model.
+
+On day 89 copy the four wartime summaries from cards-089.md and only the War accounts section of practice-089.md for each child. Save the detached Exit box with the slip. Keep Slidell notes for day 90.
 
 ## Words and continuity
 
@@ -39,10 +46,12 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 
 ## Print and fallback
 
-- Day 87: cards-087.md, practice-087.md, exit-087.md and its teacher source record.
-- Day 88: cards-088.md, practice-088.md, exit-088.md and its teacher source record.
-- Day 89: preplace sealed exit-089.md. Keep its source record private. Read the wartime section of cards-089.md aloud in Account work. Use its definition of Californio in place of the broad residence label. Give the War accounts panel of practice-089.md during Account work. Keep its missing-voice response with practice. Use only the two border questions at exit.
-- Day 90: cards-090.md, practice-090.md, exit-090.md and its teacher source record.
+For each teaching day use the matching cards and practice masters. Print these exit pieces separately.
+
+- Day 87. exit-087-stimulus.md, exit-087.md.
+- Day 88. exit-088.md.
+- Day 89. Seal exit-089.md with the detached Exit box. Use both at exit.
+- Day 90. exit-090-stimulus.md, exit-090.md.
 
 Also keep pencils, ruler, plain paper, blank source log, Growth Map notes, equal-year timeline and question board. Detailed geographic outlines come from the checked federal atlas master; never guess borders. For no printer, copy the short summaries and trace the existing masters. For no projector, point to the printed copy. No day depends on a visitor, unopened photo or live page. The sourced printed summaries are the fallback.
 

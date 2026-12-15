@@ -7,20 +7,30 @@ credit: All ours.
 ---
 # Day 88 practice
 
-1. [[s05-P88-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P88-R]]
 
-2. [[s05-P88-2]]
+[[s05-F88-1]]
 
-__________________________________________________
+**Teach.** Follow the example on your page.
 
-__________________________________________________
+[[s05-K88-1]]
 
-3. [[s05-P88-3]]
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-P88-1]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
+
+[[s05-F88-2]]
+
+[[s05-P88-2]]
+
+[[s05-P88-3]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.
