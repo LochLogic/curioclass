@@ -24,6 +24,10 @@ Every card prints "invented for practice" except where a real nation is named. E
 **Picture:** A card map with the Cherokee Nation and the United Keetoowah Band in Oklahoma and the Eastern Band in North Carolina, each with a star, beside the removal arrow from the Southeast to the west. A dated line: "As of November 2026."
 **Say:** "Three Cherokee governments govern themselves today." Pip: "The Cherokee are gone."
 
+## Day 62: On your own, small group for error C
+
+Rafa's family plans a bus trip to a lake town for a job. Officials tell Dina's family to leave their home.
+
 ## Why a family left (error A, day 63)
 
 **Picture:** Card: "Floods reach Yara's village and the water is not safe. Yara's family leaves for a camp in a dry town." The child points to the line that gives the reason.

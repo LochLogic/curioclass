@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 93 to 96
 
-Print "invented for practice" on every invented card. The teacher reads each stem aloud once. Answers may be spoken, drawn or written.
+Print "invented for practice" on every invented card. The teacher reads each stem aloud once. Give every child a slip. Each answers independently in writing or with marks. Record any dictated response on that child’s slip.
 
 ## Day 93: Encounter Card (made up)
 

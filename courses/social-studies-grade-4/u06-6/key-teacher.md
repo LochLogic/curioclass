@@ -10,6 +10,13 @@ credit: ours
 
 Teacher only. Keep apart from student sources, cards and responses. Use shown, shown with help, not yet seen by component. Neutral reading or exact dictation alone is access support. Accept supported equivalent wording.
 
+## Using the key
+
+Check the first mark from everyone in Together. Recheck after pointing back to the source. Judge each child's final paper separately with the exit entries below. Keep the exit source hidden until its turn.
+
+- Day 126. Show: boards. Use K126-1 for the guided check. Collect the X126 work from every child.
+- Day 127. Show: jot. Use K127-1 for the guided check. Collect the X127 work from every child.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 126

@@ -9,26 +9,26 @@ credit: ours
 
 Real parts are summaries in our words with credit lines; retellings are Curio Class's own, labeled. Invented cards print "invented for practice". The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
-## Three questions, again (3 minutes)
+## Warm-up: three questions
 
 Who made it, when, where, and when told, asked of the Catherine card (from day 65, see the newcomer summaries) and kept on the card.
 
-## Rin model (9 minutes, invented for practice)
+## Teach: Rin model (invented for practice)
 
 **Account A, by a child (invented for practice):** "Our class moved rooms. We carried our books and the fish tank. I felt scared."
 **Account B, a retelling (invented for practice, based only on Account A):** "The class carried books and the fish tank to the new room."
 The teacher fills the chart on the board: "Both say the class carried books and the fish tank; only Account A says the child felt scared." Terms: account, retelling, both say, only one says. Pip says F.
 
-## Catherine and a retelling (8 minutes)
+## Together: Catherine and a retelling
 
 **The Catherine card:** the first-impressions card from day 65.
-**Retelling, based only on Catherine's account (Curio Class, 2026):** "Catherine was ten in 1920. In New York she saw schoolchildren and dirty streets."
-The class fills "Both say ___; only ___ says ___." together: both say schoolchildren and dirty streets; only Catherine's card says the children looked untidy and that she thought they might be orphans. "It is shorter; it left out what she thought. Left out is not lied."
+**Retelling, based only on Catherine's account (Curio Class, 2026):** "In New York she saw schoolchildren and dirty streets."
+Each child marks a chart. Scan every column choice before the class fills "Both say ___; only ___ says ___." together: both say schoolchildren and dirty streets; only Catherine's card says the children looked untidy and that she thought they might be orphans. "It is shorter; it left out what she thought. Left out is not lied."
 
-## Anna's reunion and a retelling (pairs, 7 minutes)
+## On your own: Anna's reunion and a retelling
 
 **The Anna Arrival card** (day 58). **Retelling, based only on Anna's account (Curio Class, 2026):** "Anna came to the United States. Her mother and her aunt met her."
-Each pair fills the chart. The six are heard.
+Each child fills a chart and then shows a partner where one detail is missing.
 
 ## Key (teacher sheet only)
 

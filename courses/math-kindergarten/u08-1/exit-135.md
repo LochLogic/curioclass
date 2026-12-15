@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read the stem and supplied counts aloud. Cut the three complete mats at their outer borders only; children place or draw their order in the three lower spaces, starting at the dot and following the arrows. Mat icons never count as extra objects. No separate sorting ask.
+teacher_note: Read the stem and supplied counts aloud. Cut the three complete mats at their outer borders only; children place or draw their order in the three lower spaces, starting at the dot and following the arrows. Mat icons never count as extra objects. No separate sorting ask. Read aloud at Exit ticket only. Every child marks independently or directs a mark. Collect all thirty papers for written feedback.
 exit: half
 ---
 # Day 135

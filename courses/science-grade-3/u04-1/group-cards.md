@@ -14,11 +14,11 @@ Read each card aloud once. Each card is 45 words or fewer.
 
 ## Card 1: musk ox ring
 
-Wolves come near. The musk oxen stand in a ring. Their horns face out. The calves stay inside the ring. The wolves meet horns, not calves.
+A small group of musk oxen stands together. Wolves come near. The musk oxen stand in a ring. Their horns face out. The calves stay inside the ring. The wolves meet horns, not calves.
 
 ## Card 2: wolf pack
 
-A pack of wolves hunts elk. They hunt as one pack. Up to about four wolves, more wolves catch more elk.
+A small pack of wolves hunts elk. They hunt as one pack. Up to about four wolves, more wolves catch more elk.
 
 ## Card 3: school of fish
 
@@ -26,4 +26,4 @@ Small fish swim close together in a school. They turn at the same time. A huntin
 
 ## Card 4: honeybee colony
 
-A honeybee colony has one queen and many workers. The queen lays eggs. Workers look after the young and guard the nest. Some workers bring food. The work is shared.
+A honeybee colony has one queen and many workers. The queen lays eggs. Workers look after the young and guard the nest. Some workers bring food. In winter the bees cluster to keep warm.

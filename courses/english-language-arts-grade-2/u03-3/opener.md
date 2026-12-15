@@ -13,7 +13,15 @@ Children learn that words close in meaning are not the same: they sit at differe
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Day 85 builds the word ladder with real or pictured things in a row. Day 86 brings back the thing card and the action card and asks for one describing word for a thing and a different kind of word for an action. Day 87 is the performance: six groups of five say a stanza together with the chorus. In the foundations block, cycle 14 continues words ending in a consonant plus le, and a written check closes the cycle.
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 85.** Words and real uses. Scan every response before releasing the class for 15 minutes of individual work. Use hands to show the surface and the two speeds. Hold up one or two fingers for the colder word, then show why.
+- **Day 86.** Precise description. Scan every response before releasing the class for 24 minutes of individual work. Indicate thing or action with the matching card while giving each word.
+- **Day 87.** Poem and process. Scan every response before releasing the class for 15 minutes of individual work. Each child points on a personal poem copy. Scan every finger for the words about the landing.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

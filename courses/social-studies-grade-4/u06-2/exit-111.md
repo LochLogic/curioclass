@@ -9,11 +9,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Place cards on the line. Write the span here.
+
 Place both admission cards on the equal-year line.
-
-________________________________________________
-
-________________________________________________
 
 Label the span between these admissions in years.
 

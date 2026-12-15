@@ -5,16 +5,27 @@ unit: 6.2
 version: draft, not yet taught
 credit: ours
 ---
-# Dated strip
+# My dated strip
 
-Print on one page, landscape, one for each table. A long strip with ten year marks at equal spacing and the years left blank for the table to fill. Beside it, a box labeled "I do not know when".
+Name __________
 
-| | | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|
-| ____ | ____ | ____ | ____ | ____ | ____ | ____ | ____ | ____ | ____ |
+**Practice.** Put one card in each place, earliest first.
 
-Box: **I do not know when** (cards with no year go here, never between two years).
+| 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| ______ | ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ | ______ |
 
-Rule printed at the foot: "The smaller year comes first."
+**Class history**
 
-Use: day 76 with six cards; day 79 for the revised dated event.
+My source ___
+
+| Earlier event | Later event | I do not know when |
+|---|---|---|
+| ______ | ______ | ______ |
+| ______ | ______ | ______ |
+| ______ | ______ | ______ |
+
+Day 79. My revision ___
+
+________________________________

@@ -13,7 +13,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 - Packet items: item 1 is E1 to E4; item 2 is E5 and E6; item 3 is E7 and E8; item 4 is E9 to E12; item 5 is E13 to E17; item 6 is E18 to E20; item 7 is E21 to E26.
 - Sources behind the cards: Antin A rests on source 70A, Antin C on 70B, the Present Card on 70D; the Tao card is invented; the nation card rests on source 70G.
-- Where each mark is: on the response page (blank-response-page) E1, E6, E11, E18, E19; on the day 70 student page E12, E20 and E26; on the answer strip E2, E7 and E8 (one row, two circles), E9, E21, E22, E23, E24; on the child's own cards E3 and E10 (Antin A), E4 (Family Card), E5 (world map), E13 to E16 (Example Cards), E25 (clock practice card). E17 is the one spoken ask, heard from the rotating six in the collection part; for every other child the H and F letters are that part's evidence.
+- Where each mark is: on the response page (blank-response-page) E1, E6, E11, E18, E19; on the day 70 student page E12, E20 and E26; on the first strip E2, E7 and E8 (one row, two circles), E9, on the item 7 strip E21, E22, E23, E24; on the child's own cards E3 and E10 (Antin A), E4 (Family Card), E5 (world map), E13 to E16 (Example Cards), E25 (clock practice card). E17 is spoken during item 5. Each child quietly gives the line and shows both Example Cards on signal. Scan all sets, noting the two groups and the reasons their examples show. Score each display separately from the earlier letters.
 - Marking scale: shown, shown with help, not yet seen.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
@@ -73,7 +73,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E16** asks: On the Example Cards, write F on the card about a child taken across the ocean and made to work.
   - Answer: The Mali card.
   - Wrong: F is written on the Tao card. (error J, a chosen arrival taken for a forced one)
-- **E17** asks: Heard from the day 70 six, one at a time, about 30 seconds each, while the others mark: if a nation of immigrants means everyone freely arrived from abroad, say who the phrase leaves out.
+- **E17** asks: If a nation of immigrants means everyone freely arrived from abroad, say who that leaves out. Show both groups with your Example Cards.
   - Answer: Native nations, who were here first, and people who were brought here by force.
   - Wrong: Everyone freely came. (error J, forced arrival and prior nations erased)
 - **E18** asks: Using Antin A, circle what Mary Antin wanted from her move: to be with Father, or to ride on a ship.

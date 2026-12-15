@@ -19,7 +19,7 @@ Our examples do not ask children to describe household water or personal experie
 A protected classroom tray activity has a dry paper alternative.
 Your child may show you a model and explain one arrow.
 No purchase, home experiment or family report is requested.
-The school checks activity materials before class and provides an equally useful paper alternative.
+Each child will record evidence independently and try a new example on paper.
 Students 18 or older receive this note themselves.
 If consent or leave-out choices apply, they decide themselves; school rules also apply.
 
@@ -33,6 +33,6 @@ Los ejemplos no piden información sobre el agua del hogar ni experiencias perso
 Una actividad protegida con bandejas tiene una alternativa seca en papel.
 Su estudiante puede mostrarle un modelo y explicar una flecha.
 No se solicita ninguna compra, experimento casero ni informe familiar.
-La escuela revisa los materiales y ofrece una alternativa en papel igualmente útil.
+Cada estudiante anotará sus observaciones y resolverá un ejemplo nuevo por su cuenta.
 Estudiantes de 18 años o más reciben esta nota directamente.
 Si corresponde decidir sobre consentimiento o exclusión, deciden por sí mismos; también rigen las normas escolares.

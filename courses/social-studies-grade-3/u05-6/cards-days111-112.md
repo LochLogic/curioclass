@@ -11,20 +11,20 @@ Print "made up, for practice" on invented cards. Read every line aloud once. A s
 
 ## Day 111 repair (O and AB from day 110)
 
-A fresh made-up caption beside a record of the classroom. Each child names one change and one thing that stayed.
+Use the invented well and faucet records. Each child names one change and one thing that stayed.
 
 ## Retrieval
 
-What the class read in grade 3 unit 1 (check with the English plan; ask only what it states). Words from grade 2: enslaved people, enslavers, forced. Slavery was legal and was cruel.
+Recall the earlier Booker T. Washington reading if familiar. Words from grade 2: enslaved people, enslavers, forced. Slavery was legal and was cruel.
 
 ## The colony table
 
 | Colony | Began | Region | Slavery |
 |---|---|---|---|
 | Virginia (Jamestown) | 1607 | South | Africans were brought by force in 1619; slavery became law in Virginia in 1662. |
-| Massachusetts (Boston) | 1620 and 1630 | North | Legal. |
+| Massachusetts (Boston) | 1630 | North | Legal. |
 
-Ask: which is in the North, which in the South? Slavery was part of life in both, and the law allowed it in both. By the 1750s slavery was legal in all thirteen British colonies on the mainland, North and South (source to check). In 1619 people were taken from their homes and brought to Virginia by force. Sources: Boston exhibit (U5R); National Park Service, African Americans at Jamestown (U5AE).
+Ask: which is in the North, which in the South? Slavery was part of life in both, and the law allowed it in both. By the 1750s slavery was legal in all thirteen British colonies on the mainland, North and South (U5AL). In 1619 people were taken from their homes and brought to Virginia by force. Sources: Boston exhibit (U5R); National Park Service, African Americans at Jamestown (U5AE).
 
 ## Who was enslaved
 
@@ -35,7 +35,7 @@ In Boston both African and Native American people were enslaved. Enslaved Boston
 Card 1, made up: Mira, a Black woman, lived in a made-up port. She was free. She ran a small shop.
 Card 2, made up: Tomas, an African man, lived in the same port. He was enslaved. He worked on the wharf.
 
-The class says which was free and which was enslaved, and that Africans in a port like this were both (R).
+Read both cases after the colony table. Children use their own records to distinguish work from legal status.
 
 ## Record
 
@@ -43,7 +43,7 @@ The class says which was free and which was enslaved, and that Africans in a por
 
 ## Day 112 repair (H or R)
 
-For H: fresh made-up northern records. Pairs find the place and say what each record says. For R: a fresh free person's record beside a fresh enslavement record.
+Everyone marks Nia or Omar for R. During independent work the H group compares the invented Hartwell case with the Boston account.
 
 ## Who wrote it?
 
@@ -59,7 +59,7 @@ Hard words explained: naturel means natural. Depriv'd means taken away. The clas
 
 ## Lives
 
-The petitioners wrote as people with rights. Enslaved people worked in skilled crafts and at sea, as well as in homes and on farms. (U5R.) Venture Smith's own words from grade 2 come back: after he bought his own freedom, he bought freedom for his wife and children (his 1798 narrative; source to check). The lives are told as lives, families included.
+The petitioners wrote as people with rights. Enslaved people worked in skilled crafts and at sea, as well as in homes and on farms. (U5R.) Venture Smith's own words from grade 2 come back: after he bought his own freedom, he bought freedom for his wife and children (his 1798 narrative). The lives are told as lives, families included.
 
 ## Record
 
