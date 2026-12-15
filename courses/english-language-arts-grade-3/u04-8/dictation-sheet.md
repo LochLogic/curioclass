@@ -7,7 +7,7 @@ credit: ours
 ---
 # Dictation sheet (day 152)
 
-Print one for each child, one side. The teacher reads each line aloud; the child writes only on the numbered line.
+Print one for each child, one side. Write the six words first. Write the sentence on line 7. Keep the other page covered.
 
 1. ________________________________________
 

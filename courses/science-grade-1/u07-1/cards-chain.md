@@ -18,8 +18,8 @@ Large pre-cut cards, one set for each group of five, kept in an envelope. Plain 
 5. Deer, the adult does: the adult standing over the fawn. Word: feeds milk.
 6. Deer, so the young stays alive: the fawn standing. Word: stays alive.
 
-Groups lay the robin chain, then the deer chain beside it: young does, adult does, stays alive. Pip's cheeping claim is tested against the two chains.
+In Together, lay both chains against the class chart. Everyone points and signals the position of the young action in each chain. Scan each time. For Pip's claim that all call, check all row signals and return to the fawn if needed.
 
 ## Sort cards (the repair for error C)
 
-Six cards from the robin and deer packets, sorted into "we can see it" and "the words tell it": open mouths (see), cheeping (words), food in the beak (see), the fawn lying in grass (see), the fawn is quiet (words), the adult comes back later (words). No result is written on any card.
+For the Warm-up, compare six details only with the robin photograph and first fawn still. Signal one or two before each card is sorted into "we can see it" and "the words tell it": open mouths (see), cheeping (words), food in the beak (see), the fawn lying in grass (see), the fawn is quiet (words), the adult comes back later (words). No result is written on any card.

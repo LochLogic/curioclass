@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 6.4
 version: draft, not yet taught
@@ -7,7 +8,7 @@ credit: ours
 ---
 # Teacher key, day 135 sheet
 
-Teacher only. Keep apart from packet-day135.md. Score each item once: 2 when every look-for appears, 1 when some appear without a false claim, 0 when absent or contradicted. Write the missing part and its letter, not just a total. Read each answer for meaning, not spelling.
+Teacher only. Keep apart from packet-day135.md. Use two minutes for everyone to finish silently, then two to collect. Score all sheets after class. Use only the four revised records for R1 through R4b. Score each item once: 2 when every look-for appears, 1 when some appear without a false claim, 0 when absent or contradicted. Write the missing part and its letter, not just a total. Read each answer for meaning, not spelling.
 
 - Read-aloud word notes (teacher says these before each packet; not on the sheet). Packet A: Representative Houses were groups of lawmakers the colonists chose; dissolved means ended; rights are what people are owed; alter means change; abolish means end; "these ends" are the people's rights. Packet B: Article I, Section 8 lets Congress set up post offices and roads for the mail; Article II, Section 3 means the President sees that laws are carried out; Article III, Section 2 means the courts decide cases; the states voted on the plan in their own conventions and nine of thirteen had to agree; the First Amendment means the people may ask the government to fix wrongs. Packet C: a rule about voting does not settle whether a person is a citizen. Packet D: the Council and House were the lawmakers. Pinewood card: it is a made-up state; a House of Delegates is a group of lawmakers.
 - Teacher background for packet C, case 4: the Eastern Band of Cherokee Indians is a sovereign nation today with its own laws, elections and government (ebci.gov, U6I). No claim is made about any member's state vote.

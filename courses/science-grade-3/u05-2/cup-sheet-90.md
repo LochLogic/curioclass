@@ -10,13 +10,11 @@ credit: ours
 
 Name: ______ Day: ____
 
-Two cups of water. One stands in the sun. One stands in the shade. Two helpers read each thermometer, with an adult.
+Two cups of water. One stands in the sun. One stands in the shade. With an adult, each helper reads one cup to the nearest mark.
 
 | Cup | Reading | Words |
 |---|---|---|
-| Sun cup | | warmer or cooler? |
-| Shade cup | | warmer or cooler? |
+| Sun cup | | warmer, cooler or tied? |
+| Shade cup | | warmer, cooler or tied? |
 
-The sun cup is ______ than the shade cup.
-
-One thing this tells me about shade is ______.
+Leave a dash for a missing reading. Show both marks before comparing.

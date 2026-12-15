@@ -43,26 +43,13 @@ No atmospheric quantity is asked.
 Facts: [Water-distribution table](https://www.usgs.gov/water-science-school/science/where-earths-water),
 Shiklomanov, 1993. Original table wording and drawings.
 
-## Day 93 linear strip
+## Graph records
 
-[[s05-P93]]
+Day 93 uses separate model volumes on three axes.
+Each milliliter represents one of 1,000 equal shares of all water.
+About 965 mL is ocean, 10 mL other salt water and 25 mL fresh.
+The hundred-share table and the volume model use different rounding.
 
-________________________________________________________________
-
-________________________________________________________________
-
-## Day 94 loose strips
-
-[[s05-P94]]
-
-________________________________________________________________
-
-________________________________________________________________
-
-## Day 95 one swamp endpoint
-
-[[s05-P95]]
-
-________________________________________________________________
-
-________________________________________________________________
+Day 94 uses three matching axes for 100 fresh shares.
+On day 95 align three copies of the fresh inset axis before comparing bars.
+Keep all three graphs for your evidence folder.

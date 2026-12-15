@@ -12,7 +12,7 @@ credit: All ours, except attributed source fragments where stated.
 Name: __________ Group: __________ Date: __________
 
 Invented classroom target, not a drinking-water treatment plan.
-Draw two classroom alternatives before construction.
+Show the changing feature first. Sketch both alternatives on your own before construction.
 Change cloth-layer count only. Keep other media portions, supports and outlets matching.
 Teacher supplies equal portions from half a cup each of sand and gravel.
 Each prototype receives one quarter-cup of sand and one quarter-cup of gravel.

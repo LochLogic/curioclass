@@ -9,59 +9,22 @@ credit: All ours, except attributed source fragments where stated.
 
 # Section 6.4: separate component notes
 
-Use one day only. Partner talk may be passed.
+Use today's prompts with your own student page. You may pass during public talk.
 
 ## Day 109
 
-Name: __________ Date: __________
+**Together.** Locate a blocked or bypassed route on an earlier classroom slip. Show your response.
 
-Locate a blocked or bypassed route on an earlier classroom slip.
+**On your own.** Name one condition to keep fixed during your proposed classroom change.
 
-________________________________________________________________
-
-________________________________________________________________
-
-___
-Name one condition to keep fixed during your proposed classroom change.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 110
 
-Name: __________ Date: __________
+**Teach.** Read the half-cup threshold before rounding the measuring-cup reading. No-kit record, invented for practice: the surface is below the half-cup mark. Show your decision.
 
-Mark the adjusted feature on your earlier A or B sketch.
+**On your own.** Mark the adjusted feature on your earlier A or B sketch.
 
-________________________________________________________________
-
-________________________________________________________________
-
-___
-Read the half-cup threshold before rounding the measuring-cup reading.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 111
 
-Name: __________ Date: __________
+**Together.** Audit one V trial mark against its retained slip. Show your response.
 
-Audit one actual V trial mark against its retained slip.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
-Inspect one V trial for the no-bypass criterion.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
+**On your own.** Inspect one V trial for the no-bypass criterion.

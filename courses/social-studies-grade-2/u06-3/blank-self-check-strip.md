@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Make one mark in each row. The teacher reads each row aloud, with its picture (a speech bubble, a question mark, a chart, a bag and a person, a pencil).
+Make one mark in each row. 
 
 | | I can show this now | I improved this part | I want another try at this part |
 |---|---|---|---|
@@ -21,4 +21,6 @@ Make one mark in each row. The teacher reads each row aloud, with its picture (a
 
 Point to one piece of my work that shows a mark.
 
-Use: day 80, after the papers are collected; day 81, to mark progress and a next step.
+Day 80. Show your work before handing it in.
+
+Day 81. My next step ___.

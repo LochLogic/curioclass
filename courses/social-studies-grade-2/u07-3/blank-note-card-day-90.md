@@ -11,6 +11,8 @@ Child: ____________
 
 **Your claim:** answers the big question   yes   not yet
 **Two facts:** each with its label   yes   not yet
-**Your entry:** checked on the screen   yes   not yet
+**Your entry:** checked   /   change needed   /   first turn coming
+
+**Speaking practice:** ____________________
 
 Try next: (circle a picture)  claim   label   speaking

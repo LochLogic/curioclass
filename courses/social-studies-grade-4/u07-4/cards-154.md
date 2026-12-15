@@ -10,7 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## JP
 
-Japan's 2013 report describes temporary housing and detailed rebuilding plans. Some communities relocated housing to higher ground. Large projects required resources and time.
+Japan's 2013 report describes temporary housing and detailed rebuilding plans. Some housing relocation to higher land was underway. Large projects required resources and time.
 
 Source: Japan Reconstruction Agency.
 

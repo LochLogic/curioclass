@@ -7,7 +7,7 @@ credit: ours
 ---
 # Country packet layout (the sheet each country's pages use)
 
-Every country packet has a map, a Land and Work page and a People Today page, about sixty words each, and one original illustration marked "illustration". The packets themselves are planned only, not yet written.
+Every country packet has a map, a Land and Work page and a People Today page, about sixty words each, and one original illustration marked "illustration". Keep individual packets together. A photograph needs its own photographer, date, caption and rights line. An illustration cannot fill that slot.
 
 **Credit strip, printed under each page:**
 "Made by Curio Class, 2026, from [office or page name], read [month and year]. Where made: [place]. What it is for: to help us learn about [land and water, work, or people today]."

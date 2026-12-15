@@ -13,9 +13,9 @@ Two components were flagged on the written note. Rewrite each on a clean copy wi
 
 Day 149 sheet: if its note flags the question about my person's action or change, rewrite that question too.
 
-## Retry (observed groups of six)
+## Retry in groups of three
 
-Say back another child's plan in your own words. Offer one way to combine two plans. Write one correcting line on the group's contribution record. The teacher's look-for sheet ticks: restated, offered a combination, voted after everyone spoke.
+Say back another child's plan in your own words. Offer one way to combine two plans. Wait for every turn. Vote privately or pass. Make one small correction to your part of the contribution. Write the change on your copy of the group record.
 
 ## Review
 

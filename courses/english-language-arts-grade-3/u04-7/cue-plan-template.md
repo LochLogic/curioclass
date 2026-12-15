@@ -19,3 +19,5 @@ Print one for each child, one side. Cues are written in brackets and are shown, 
 My listener's question: ________________________________________
 
 One change I made after it: ________________________________________
+
+After recording, check the changed line. Did you leave the cue words silent? ____
