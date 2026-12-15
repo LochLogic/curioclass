@@ -51,6 +51,8 @@ Exits: use each item’s named look-fors; split paired components in the evidenc
 
 End: Q1 road/canal/railway; Q2 each place’s location/year/method, then method contrast; Q3 purposes/trail/settlement; Q4 groups/choice-force/free Black lives; Q5 spread/war connection/start/end; Q6 locations/independence/annexation/war/treaty/later strip; Q7 locations/partial Colorado/transfer/accounts/map limit; Q8 cause/two effects; Q9 claim/reasoning/organization/two distinct source details.
 
-## Public-turn roster
+## Daily feedback
 
-Assign six children per day across each five-day cycle: 80 to 84, 85 to 89, 90 to 94, 95 to 99. On 100 and 101 continue the rotation. A pass is always available. Each single ask allows about 45 seconds, 4.5 minutes for six children. Every child submits paper; return written evidence the next day. Day 103 hears at most four children per five-minute group, with written moves and same-day paper feedback for all others.
+Use the evidence cell for the recall mark, guided response and any change after the second look. Leave retrieval unscored. Use the next move column for one private cue. If more than a third need the same help, use the next Warm-up. Reserve the first five minutes of On your own for one flexible group and retry. Pair talk is optional. Collect every paper.
+
+Day 89 has four wartime notes and a separate missing-voice Exit box in addition to the two ticket items. Day 101 informs access only until day 103. On day 103 return group work during Groups and one assigned fresh record during Self-check and handoff. Keep unmatched components marked not retried.

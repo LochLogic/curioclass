@@ -7,7 +7,9 @@ credit: ours
 ---
 # Teacher key, exit cards days 75 and 76
 
-Teacher only. Keep apart from the exit cards (cards-exits-75-76.md); never hand to children.
+Teacher only. Read every child's individual paper response after class. Return it with a mark on the scheduled day. Keep apart from the exit cards (cards-exits-75-76.md); never hand to children.
+
+Day 75 answers stay on the two panels attached to each slip. Check each name and X separately.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

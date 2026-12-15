@@ -4,12 +4,10 @@ course: science-grade-1
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 32. Each child draws motion, stillness or uncertainty alone. Put repeats on the back and label recordings indirect. Keep null observations.
 ---
-# Sound off, sound on (day 32)
+# Sound off, sound on
 
-<div style="font-size:18pt">Name ______________</div>
-<div style="font-size:18pt">strip</div>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:2.2in;width:50%;vertical-align:top;font-size:20pt">sound off</td><td style="border:2px solid #000;height:2.2in;width:50%;vertical-align:top;font-size:20pt">sound on</td></tr></table>
-<div style="font-size:18pt;margin-top:.1in">rice</div>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:2.2in;width:50%;vertical-align:top;font-size:20pt">sound off</td><td style="border:2px solid #000;height:2.2in;width:50%;vertical-align:top;font-size:20pt">sound on</td></tr></table>
-<div style="margin-top:.15in;font-size:14pt">Teacher: one for each child. Children draw what they saw in each box, or ring a mark for moved, did not move, not clear. A not clear pair is repeated once and both are kept. A recording is marked indirect. Never write a score on it.</div>
+<div style="font-size:18pt">Name __________________</div>
+
+<table style="width:100%;border-collapse:collapse;margin:.12in 0"><tr><td style="border:2px solid #111;height:0.5in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Day 32</td><td style="border:2px solid #111;height:0.5in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Sound off</td><td style="border:2px solid #111;height:0.5in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Sound on</td></tr><tr><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Strip</td><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td></tr><tr><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Rice</td><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td></tr></table>

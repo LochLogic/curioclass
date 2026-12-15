@@ -7,7 +7,7 @@ credit: ours
 ---
 # Tarn school and road-crew cards, day 50
 
-Tarn is invented; each card prints "invented for practice". Plain black line drawing on white. Supported work: each child labels one job and says how it helps.
+Tarn is invented; each card prints "invented for practice". Plain black line drawing on white. On your own, label one job and record how it helps. Then explain it to a partner.
 
 **School card:** A building with a bell, children going in and a teacher at the door. **Label:** "A school."
 **Road-crew card:** Workers filling a hole in a road and a cart rolling by. **Label:** "A road crew."

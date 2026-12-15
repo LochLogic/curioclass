@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 86 and 87
 
-Print "made up, for practice" in small letters on the made-up cards. Plain black line on white. Each answer is written, drawn or spoken. Reed River is a made-up town. Say so aloud, and do not use a real nation's details.
+Print "made up, for practice" in small letters on the made-up cards. Plain black line on white. Keep today's source covered until the exit. Give each child the source with the half slip. Read once. Everyone writes, draws or marks independently at the same time. Use one answer space per prompt. Reed River is a made-up town. Say so aloud, and do not use a real nation's details.
 
 ## Day 86: Reed River cards, made up, for practice
 
@@ -27,9 +27,11 @@ Print "made up, for practice" in small letters on the made-up cards. Plain black
 Ask 1: Reed River cards, invented. Write a claim about how the town uses its river.
 Ask 2: Reed River cards. Give one detail from card A that supports your claim.
 
-Extra, in the Exit box: Reed River cards. Give a different detail from card B.
+Extra, in the Exit box only: Reed River cards. Give a different detail from card B.
 
 ## Day 87: Aquinnah Locator
+
+For the second answer, point with a pencil arrow. Hand in the map.
 
 ```
    NOEPE (the island)

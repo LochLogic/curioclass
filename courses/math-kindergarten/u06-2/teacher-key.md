@@ -10,13 +10,22 @@ credit: All ours.
 
 Keep this key private. Read each question aloud from its original picture master. Use shown, shown with help, not yet seen. Ordinary access and mathematical help are recorded separately.
 
+## Using the key
+
+Scan all Warm-up marks. In Together, check every response before the next step. Use the following cues for the practice picture. Keep the ticket hidden. Every child marks each exit independently. The listening roster adds talk evidence only. Keep unheard words open.
+
+- Day 108. Inspect the two groups. Restore individual ones in the full frame before counting extras.
+- Day 109. Check the second frame. If the full group shrinks to one, have everyone touch its cells again.
+- Day 110. Scan both groups during each echo. Point to the extras and repeat a confused name.
+- Day 111. Scan each completed picture. Restore separate ones if a child collapses the full frame.
+
 ## s06-X108
 
 Show the pennant count with ten ones circled.
 
 Answer: 17; ten ones enclosed, seven further.
 
-Look for: Any ten of the seventeen enclosed, seven outside. Accept a bank link or dictated 17. Separate grouping from total. | Stimulus: courses/math-kindergarten/u06-2/exit-108.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently partition unframed teen picture and identify total.
+Look for: Any ten of the seventeen enclosed, seven outside. Accept a bank link or dictated 17. Separate grouping from total. | Stimulus: courses/math-kindergarten/u06-2/exit-108.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently partition unframed teen picture and identify total.
 
 Shown: Ten enclosed, seven further; 17. | Not yet seen: One pennant said to replace ten.
 
@@ -28,7 +37,7 @@ Show fifteen as ten ones and more on these frames.
 
 Answer: Ten separate marks on one frame, five on other.
 
-Look for: Fifteen altogether; each of ten ones visible. | Stimulus: courses/math-kindergarten/u06-2/exit-109.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently generate complete paired-frame representation from request.
+Look for: Fifteen altogether; each of ten ones visible. | Stimulus: courses/math-kindergarten/u06-2/exit-109.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently generate complete paired-frame representation from request.
 
 Shown: Ten marks and five further. | Not yet seen: One plus five, first said to replace ten.
 
@@ -40,7 +49,7 @@ What is this number called?
 
 Answer: Eleven. Paper numeral 11 records quantity; usual spoken name is established only when heard.
 
-Look for: Read aloud over the reserved eleven-tab picture. Every child marks a quantity label on paper. Hear roster 7 to 9 for this ask, 45 seconds each; marks alone never establish the spoken name. Roster 10 to 12 is heard for the separate parts item. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently name an unfamiliar grouped tab picture.
+Look for: Read aloud over the reserved eleven-tab picture. Every child marks a quantity label on paper. Hear roster 7 to 9 for this ask, 45 seconds each; marks alone never establish the spoken name. Roster 10 to 12 is heard for the separate parts item. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Read aloud. Allow one minute to launch and one to collect. All mark both panels. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently name an unfamiliar grouped tab picture.
 
 Shown: Says eleven while indicating the eleven tabs. | Not yet seen: Correct eleven-tab picture called twenty (G).
 
@@ -52,7 +61,7 @@ Show seventeen with ten ones and some more.
 
 Answer: Ten individual marks and seven further, seventeen altogether.
 
-Look for: Two nonframe regions; ten stays ten visible ones. | Stimulus: courses/math-kindergarten/u06-2/exit-111.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently compose teen on blank nonframe paper.
+Look for: Two nonframe regions; ten stays ten visible ones. | Stimulus: courses/math-kindergarten/u06-2/exit-111.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently compose teen on blank nonframe paper.
 
 Shown: Ten marks, seven further. | Not yet seen: One plus seven, first said to replace ten.
 
@@ -464,7 +473,7 @@ How many tabs are in each part?
 
 Answer: Ten ones and one further one.
 
-Look for: Read separately over the same reserved eleven-tab picture after the naming ask. Every child marks the two parts on paper; hear roster 10 to 12, 45 seconds each. Roster 7 to 9 is heard for naming. Marks may show parts without establishing unheard names. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently identify ten ones and the further one in the unfamiliar tab picture.
+Look for: Read separately over the same reserved eleven-tab picture after the naming ask. Every child marks the two parts on paper; hear roster 10 to 12, 45 seconds each. Roster 7 to 9 is heard for naming. Marks may show parts without establishing unheard names. | Stimulus: courses/math-kindergarten/u06-2/exit-110.md. Read aloud. Allow one minute to launch and one to collect. All mark both panels. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently identify ten ones and the further one in the unfamiliar tab picture.
 
 Shown: Identifies all ten tabs in the patch and the one further tab. | Not yet seen: Calls one tab the ten and leaves the other nine unaccounted for (F).
 
