@@ -9,6 +9,10 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece [cards-exits-20-24](cards-exits-20-24.md).
 
+For each child compare the displayed response with the look-fors below. Scan all six tables at each signal. Keep each named set flat for marking after class, 30 sets at 15 seconds each (7.5 minutes). Credit the evidence a child shows in words, symbols or placement. Leave unclear evidence open. Record a letter only for the belief shown.
+
+On day 20 check the ball placement. On day 21 read both places together. On day 22 inspect every low ramp and both pointers. On day 23 accept either prediction with matching evidence. Check certainty separately. On day 24 check the move and its evidence before showing the marked path.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 20
