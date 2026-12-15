@@ -121,3 +121,25 @@ from_day,to_day,what,where,minutes,error,note
 74,75,s05-Q7find,Feedback,0,,Shared five-minute return.
 74,75,s05-Q7cite,Feedback,0,,Shared five-minute return.
 71,72,s05-P71,Return,0,,Return unscored audience notes with the same private cue as X71.
+76,78,sC-A76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+76,78,sC-B76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+76,78,sC-W76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+76,78,sC-C76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+77,78,sC-T77,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+77,78,sC-O77,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+77,78,sC-M77,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+78,79,sC-X78,Return,0,,Private cue in the shared five-minute return.
+79,80,sC-A79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-B79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-W79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-C79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-T79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-O79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-X79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+78,79,sC-P78,Return,0,,Return with the exit and one private cue.
+143,145,sC-A143,Feedback,0,,Return both sittings together with one private priority during feedback.
+143,145,sC-B143,Feedback,0,,Return both sittings together with one private priority during feedback.
+144,145,sC-A144,Feedback,0,,Return both sittings together with one private priority during feedback.
+144,145,sC-B144,Feedback,0,,Return both sittings together with one private priority during feedback.
+145,146,sC-X145,Return,0,,Private return with a cue before the independent retry.
+146,147,sC-X146,Warm-up,0,,Written cue at distribution. Keep the separate deliberation readiness papers for section 10.1.
