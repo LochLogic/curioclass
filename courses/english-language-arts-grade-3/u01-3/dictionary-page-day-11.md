@@ -14,4 +14,4 @@ Four entries, in alphabetical order, printed on one page.
 - **lamp** (noun): a device that gives light.
 - **supper** (noun): the evening meal.
 
-Say aloud: "Find the word, read every sense, choose the one that fits the sentence."
+Read back: "Find the word, read every sense, choose the one that fits the sentence."

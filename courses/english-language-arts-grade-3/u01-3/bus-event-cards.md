@@ -5,11 +5,11 @@ unit: 1.3
 version: draft, not yet taught
 credit: ours
 ---
-# Bus story event cards (day 10 opening)
+# Bus story event cards (day 10)
 
-Four cards, cut apart, for ordering. Pairs put them in order and say the arrow words: first, then, next, last.
+Number the events on your sheet. Show the order before you compare.
 
-1. Sam checks the bus card and sets off with his first book.
-2. Sam counts the stone walls to make a game of the climb.
-3. Mrs. Patel says book two is out on loan, and then Hannah brings it in.
-4. Sam walks home and begins the new book by the lamp.
+- Mrs. Patel says book two is out on loan, and then Hannah brings it in.
+- Sam checks the bus card and sets off with his first book.
+- Sam walks home and begins the new book by the lamp.
+- Sam counts the stone walls to make a game of the climb.

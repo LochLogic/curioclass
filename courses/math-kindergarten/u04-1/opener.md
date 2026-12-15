@@ -14,19 +14,26 @@ Joining preserves every member of both groups. Count each object once; the final
 
 All totals and initial quantities stay within ten. No comparison problems, unknown-position equations, required counting on or algorithm. Both-addends-unknown work continues in unit 5; fluent within-five recall belongs to unit 8. Read all print aloud; children use pictures, objects, gestures, usual communication methods and paper marks, with no independent reading required.
 
-Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review Partner turns, Counting centers, Paper count-dot record and Return and repair with fresh square cases. Never use an earlier reserved check picture as a model.
+Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review the paper count-dot record with fresh square cases. Never use an earlier reserved check picture as a model.
 
 On day 64 use a mat with two paths leading in. Slide the squares along the paths so a partner can check that none disappeared. Move one square to a new place. Can the partner still find its dot? This link between a thing and its mark is what makes the day 65 count visible.
 
-On day 65 put a start dot by the first square and trace a route across both groups. Tap a square, say one number and leave one tick. Stop at a missing tick so a partner can repair it. Day 66 rehearses that same move. On day 67 pair a quiet clap with a visible square. Keep the empty mat in view when no square joins.
+On day 65 put a start dot by the first square and trace a route across both groups. Tap a square, say one number and leave one tick. Stop at a missing tick so each child can repair it. Day 66 rehearses that same move. On day 67 pair a quiet clap with a visible square. Keep the empty mat in view when no square joins.
 
 ## Teach, hear and hand back
 
 Use the practice picture on the student page or its matching master in the practice print index. Give one copy only. Save the exit pictures for the check. Say “Invented for practice.” Rin moves objects. Never move children out of a group. Anyone may pass in public talk.
 
-In Partner turns, 15 pairs work at once for 45 seconds each way. For the eight-minute exit, take one minute to read the task and two for everyone to mark alone. Hear the six names in the record privately for 45 seconds each while others finish. Take the last half minute to collect. Keep unheard words separate from the evidence on paper.
+Open each teaching day with a count. Check every restart. Return the previous exit in Warm-up. Use one repair of at most five minutes. For more than ten matching errors guide the class, otherwise guide those flagged. Through day 78 take the five-minute retry with the group still needing it during On your own. From day 79 include the retry in Warm-up. Day 64 opens with counting only. Return unit 3 work during On your own. Use ten minutes each on days 64 and 65, then five on day 66 for remaining gaps.
 
-Return the daily packet in Return and repair. Use ten minutes through day 78 and five on days 79 to 82. If more than ten children show the same error, guide the class. Otherwise guide one group while others revisit a familiar correction. On day 83 return the day 82 exit during Independent feedback application. Use earlier feedback only.
+Through day 79 give the exit aloud in one minute. All mark alone for two. Use 4.5 minutes for six private talk turns while others finish or tell a partner. Collect all 30 slips in 30 seconds. Keep unheard language open.
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 64. Check for both paths into the mat.
+- Day 65. Check for five dots across both groups.
+- Day 66. Check for six visits on the supplied path.
+- Day 67. Check for four visible beats and both arrival counts.
 
 ## Error letters, in practice
 

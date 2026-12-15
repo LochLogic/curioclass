@@ -18,7 +18,7 @@ Each card shows the whole squash plant in light gray, with the one part drawn in
 4. **flower:** one open yellow flower. Word: flower.
 5. **fruit:** one squash fruit on the ground, with a small cut-open picture of seeds inside. Word: fruit.
 
-On day 10 each child draws a plant, places the five cards on it and circles the part they think helps it stand. On day 11 the same cards go on the part-and-job chart.
+On day 10 each child draws a plant, places the five cards on it and circles the part they think helps it stand. On day 11 all lift the matching card for each observation before the teacher adds it to the chart. Reuse the leaf on each personal chart on day 12. Keep cards for day 13 retrieval.
 
 ## The root close-up cards (day 11)
 

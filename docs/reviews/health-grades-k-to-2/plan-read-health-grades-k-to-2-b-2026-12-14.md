@@ -54,3 +54,17 @@ Filtered health-pe ledger lookups found the earlier helper, body, washing, bedti
 The plans require prepared folds, response symbols and private marking time. Unit 7 alone budgets 75 minutes after the check for the two records. No day files or finished materials were inspected. I matched factual statements to unit field 10 or an explicit source-to-check note. I did not verify source rows, local procedures, actual artwork, live timing or the pending expert and sensitivity reads.
 
 The pre-write course gate exited 0 and printed zero failing lines and no new lines. It reported nonzero exits for `index-reports` and `plan-links`.
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Partners alternate missing moves and repair omissions on both routes. Item 3 keeps the whole solo sequence.
+2. Applied. Unit 6 and section 6.1 remove the named shirt from 5c and keep the full protection menu.
+3. Applied. The folded route returns E42 and retries D and I in five routine minutes before day 44.
+4. Applied. E35 separates trail and reason with two shapes, 30 marking minutes and both marks returned on 36.
+5. Applied. Immediate departure and telling need no defense. Record a missing repeat separately for day 40.
+6. Applied. Unit 5 and section 5.1 cancel the visit before 2b. The reason concerns permission to tell despite secrecy.
+7. Applied. The E30 return traces from Nia's hand to a napkin. Sam's reverse inference stays unseen.
+8. Applied. Day 44 compares the pull of decorations. The teacher supplies the selling purpose until the market check.
+9. Applied. Items 4, 6 and 9 have separate shapes for all eight responses. Only the reason counts for 9.
+10. Applied. Unit 7 and section 7.1 present 5a and 5b one at a time with reusable options and 30 seconds per choice.
+11. Applied. Units 6 to 8 distinguish independent evidence from prompted success. The generated day 29 note stays with its row owner.

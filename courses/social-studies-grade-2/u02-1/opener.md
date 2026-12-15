@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Four days, 17 to 20, of about 40 minutes. The unit asks one question to the end: where on Earth would you choose to live, and why? These four days answer the first part, where are these places? On day 17 the class names the seven continents on a flat card and on the globe and says where each lies by compass word. On day 18 it places four features of North and South America, on day 19 eight features of the other five continents, and on day 20 the five oceans and why oceans matter. Children mark a card each day; about six are heard at the globe each day, so everyone is heard about once a week. First placements are practice.
+Four days, 17 to 20, of about 40 minutes. The unit asks one question to the end: where on Earth would you choose to live, and why? These four days answer the first part, where are these places? On day 17 the class names the seven continents on a flat card and on the globe and says where each lies by compass word. On day 18 it places four features of North and South America, on day 19 eight features of the other five continents, and on day 20 the five oceans and why oceans matter. Children show every answer on their own cards or by a simultaneous signal. First placements are practice.
 
 ## How the days run
 
-Day 17: a short repair from unit 1, a hook, grade 1 retrieval, the seven continents, pairs with name tags, the exit. Day 18: a repair, four features of the Americas, a practice map, the exit. Day 19: a warm-up repair, eight features, who made the picture, a practice map, the exit. Day 20: a warm-up repair, the five oceans, four Ocean Cards on why oceans matter, a practice map, the exit.
+Warm-up makes the previous learning visible. Teach one source, then work Together. Scan each mark and retrace a missed location before moving on. Children mark letters on day 17, trace the two South American features on day 18, mark three symbols on day 19 and locate four Ocean Card clues on day 20.
+
+On your own lasts ten minutes daily. Give everyone their own map and labels. Use separate groups for extra repairs. Partners compare only after individual work. Save the first marks. Every child completes the exit, including the globe-view dots and signals. Keep the hands-on globe record separately for days 21 to 27.
 
 ## The ideas, at an adult's level
 

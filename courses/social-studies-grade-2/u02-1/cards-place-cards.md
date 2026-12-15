@@ -41,6 +41,21 @@ Each card is ours and invented for practice. Every card prints "invented for pra
 
 **Picture:** A big city square with lamps, stalls, a bus stop and a library. A thermometer reads warm.
 
-## Key (teacher)
+## Maps for the choice on day 27
+
+Give each child the matching map strip below. Each row is one invented map, read from west to east, with north at the top. Print the name and maker on each strip. Use it beside the picture and name the map that supports the reason.
+
+| Map by Curio Class | West | Middle | East |
+|---|---|---|---|
+| Palm Cove | Market | Beach | Boats in bay |
+| Cedar Hill Row | School | Trees on hill | Lookout |
+| Dry Wash | Houses | Well | Sand |
+| Frost Basin | Store | Snowy valley | Shrubs |
+| Cove Harbor | Shops | Cranes | Ferry in harbor |
+| Terrace Row | Farms | Hillside path | Market |
+| Snow Station | Station | Ice | Tractor |
+| Lantern Market | Library | Square | Bus stop |
+
+## Notes for the teacher
 
 The cards are for the hook on day 17 (Palm Cove) and for day 27's choosing. None repeats a place used in an exit card, the day 28 packet or a day 29 fresh task.
