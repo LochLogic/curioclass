@@ -8,7 +8,7 @@ credit: ours
 
 # Cards, day 44
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 ## Nasturtium family
 
@@ -16,4 +16,4 @@ Parent-plant photograph: a nasturtium with round leaves. The parents are named i
 
 Leaf widths in whole centimeters: 7, 7, 7, 7, 8, 9.
 
-Pairs tally, graph and write: alike in ______; different in ______.
+On your own, tally, graph and write: alike in ______; different in ______.

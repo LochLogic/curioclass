@@ -12,7 +12,9 @@ Every model lies beside the others. The class agrees what stays the same and wha
 
 ## What stays the same
 
-Born. Grow. Reproduce. Die. The new individual is not the old one.
+Show one shared event at a time. Write each after comparing the models.
+
+______  ______  ______  ______
 
 ## What differs
 
