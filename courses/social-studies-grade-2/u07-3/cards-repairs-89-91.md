@@ -11,7 +11,7 @@ Fresh invented cards, printed "invented for practice". Not exits. The art is des
 
 ## Day 89: D (a claim, not a list)
 
-A card for Birchwood (invented): "A well. A pond. A school." Link two details to a claim with "because": for example "I think water matters because a well and a pond are here."
+A card for Birchwood (invented): "A well. A pond. A school." Point to two details and say a claim with "because."
 
 ## Day 90: H (add the label)
 
@@ -19,4 +19,4 @@ Three unlabeled facts on small cards: "Roads here are narrow." "A school stands 
 
 ## Day 91: F (direct your own entry)
 
-Each child directs a correction on their own entry. No new card.
+Pip says, "I watched Mo's screen, so I did digital." Everyone points through their own paper boxes. Direct any actual correction at the showing.

@@ -12,3 +12,5 @@ Plain black line drawings on white, thick lines, no shading, one idea a card, wi
 - **Day 126 (s04-X126v2).** card 1, children planting flowers one after another in a row; card 2, one child sitting still beside a bare pot.
 - **Day 127 (s04-X127v2).** card 1, a whole garden growing up from tiny rows of seeds; card 2, a bare, empty field.
 - **Day 128 (s04-X128v2).** card 1, the ant shutting her door; card 2, the grasshopper wrapping her wings while ants carry grain inside.
+
+Give one set to each child. Keep choices covered until the Topic exit. Read the matching card aloud and collect each child’s response separately.

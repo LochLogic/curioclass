@@ -11,3 +11,5 @@ Draw once on card, plain line, two to three colors. Keep them in the teacher fol
 
 - **Day 138, strips A and B.** No picture. The two sentence strips are printed in 18 point, one sentence to a strip, so the verb alone shows the difference.
 - **Day 142.** No picture. The two draft strips are printed in 18 point, one sentence to a line.
+
+Give one set to each child. Keep choices covered until the Topic exit. Read the matching card aloud and collect each child’s response separately.

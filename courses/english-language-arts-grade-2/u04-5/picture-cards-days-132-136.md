@@ -14,3 +14,5 @@ Plain black line drawings on white, thick lines, no shading, one idea a card, wi
 - **Day 134 (s04-X134v2).** card 1, flowers in bloom with a bee visiting; card 2, a pot with holes in the bottom.
 - **Day 135 (s04-X135).** card 1, a strip with spaces for a topic, an opinion, two reasons and an ending; card 2, a strip with a topic label only.
 - **Day 136 (s04-X136).** card 1, green herbs in snow; card 2, bare soil.
+
+Give one set to each child. Keep choices covered until the Topic exit. Read the matching card aloud and collect each child’s response separately.

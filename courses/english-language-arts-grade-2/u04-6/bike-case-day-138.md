@@ -5,9 +5,9 @@ unit: 4.6
 version: draft, not yet taught
 credit: ours
 ---
-# Bike case, day 138 (return and repair)
+# Bike case, day 138 (independent work)
 
-A fresh invented case for the first ten minutes, read aloud twice. Say: "This card is made up for practice."
+A fresh invented case for the ten minutes of small-group work during On your own, read aloud twice. Say: "This card is made up for practice."
 
 "Our school should keep bikes on the rack. Bikes block the hall. A bike on the rack leaves the hall clear."
 

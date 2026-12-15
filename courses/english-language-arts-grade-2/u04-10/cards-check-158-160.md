@@ -7,9 +7,11 @@ credit: ours
 ---
 # Days 158 to 160 check cards (teacher only, unseen until the day)
 
-Say each time: "These cards are made up for practice." Print "invented for practice" in small letters at the foot of every card. Keep every card face down; collect each one after each child. Day 158 uses set A (children 1 to 15 of the hearing order), day 159 uses set B (children 16 to 30). Print each word card as five large words in a row. Nothing here is read, sorted or spelled in any lesson before day 158.
+Say each time: "These cards are made up for practice." Print "invented for practice" in small letters at the foot of every card. Keep every card face down; collect each one after each child. Day 158 uses set A (children 1 to 15 of the hearing order), day 159 uses set B (children 16 to 30). Print each word list in large type, numbered S1 to S7 in order. Copy only the assigned texts for each reader. Keep the other day’s packets, prompts and key covered. Use a watch only to schedule the teacher’s turns. Nothing here is read, sorted or spelled in any lesson before day 158.
 
 **Which cards a child reads.** A literary card: the story for an odd place in the order, the poem for an even one. An informational card: the history article when the place divides by three with 1 left over, the science article with 2 left over, the steps when it divides evenly. So across the class every text is read, and the portfolio holds a story or poem and an article or steps for each child.
+
+**Word lists.** Use set A or B for the day. Every reader attempts S1 through S7. Keep the cards stacked in order. Give the reading prompts from the key and turn over one list at a time. Allow 150 seconds for the text, 105 for words and 45 for marking and change. Keep the watch private. Record missing evidence separately.
 
 ## Texts, read silently by each child first, then an excerpt aloud
 
@@ -50,13 +52,19 @@ The excerpt read aloud and reread, and the sentence for the sense check, for eac
 - Patterns that do not always sound the same: pleasant, treasure, hoof, hood, dough.
 - Words with an unusual part: laughter, guy, choir, gauge, sword.
 
-**Narrative prompt card, a new school situation.** "The lights go out in your classroom for a few minutes. Write what happens, with what you do, what you think and feel, and how it ends."
+**Narrative prompt card, a new school situation.** "The lights go out in your classroom for a few minutes. Write what happens, with what you do, what you think and feel, and how it ends. You may draw first."
 
 ## Day 160 retry cards (new, kept unseen until the retry)
 
+Use the day 160 key. Give every child one private Topic card and one private Foundations reading or word card. Give all three builds to everyone. Copy only the passage, word list, fact strips or comparison texts for the child. Keep directions and tile words private.
+
 - Reading card: "Dru and Fenn packed the paddles in the shed. They checked each strap twice. Then they carried the boat down to the lake."
-- Words with two parts: vacate, bagpipe, concave, compete.
-- Prefixes: unfair, rewrap, imprison, deplane, inbox.
+- R4, prefixes: unfair, rewrap, imprison, deplane, inbox.
+- R5, words with two parts: vacate, bagpipe, concave, compete. Record each of these four words separately.
 - Tile words, said once each: spool, bloat, wispy.
 - Choice card, read aloud twice: "Choice: put a pencil jar at each table. A: A jar at each table saves a long walk. B: The jar has a blue lid." Two fact strips.
 - Two cards for comparing. Card U: "Beans grow in the school bed. They need sun and water." Card V: "Herbs grow in a window box. They need sun and a little water."
+
+**Teacher prompts.** For the choice read twice and show both strips. Say "Say one sentence with an opinion, a link word and the fact that helps." Show U and V together for comparison. Say "Say one thing both cards share and one thing that is different." For the reading card say "Read it to me so it sounds like talking, then tell me what they did last." For R4 or R5 say "Read each word." Lay out letter tiles. Say each word once and have the child build it.
+
+**Private record.** Use one row per child on copies of the unit 4 record. Date the conference. Mark a through m, including all seven lists, under the correct day. Add day 158 spelling and dictionary marks and day 159 narrative marks for everyone. On the second sheet keep the two assigned retry responses and three tile marks separate. Record what changed, help, missing evidence, insecure patterns, independent and supported reading, unfinished digital work or recordings and next steps. Use the item key and leave unassigned columns blank. Close the retries before the eight minutes of discussion.

@@ -21,17 +21,17 @@ Students may choose a ruler measurement of the mineral or metal, a whole-gram sc
 
 ## Four observed minutes per group
 
-Waiting children independently write their proposed comparisons and reference identifications. They are not rehearsed as a complete sample inventory.
+Everyone starts an individual plan during the last minute of directions. Use the first 90 seconds of the rotation to finish plans and bring the first five to the tray. Preserve plans before discussion. Waiting children work independently on reference identifications.
 
 - 30 seconds: five children reconcile independent plans. Agree on salt addition versus water controls, equal water amounts, identical treatment salt doses, matched stirring/interval and three repeated pairs. Teacher intervenes for safety only. An unsafe or confounded proposal is retained, then supplied safe steps allow conducting with help. Do not award an independent planning result from the supplied plan.
 - 100 seconds: five personal measuring/property turns, twenty seconds each. Observe zero/alignment or tare, sample reading and property note. Record the child's act, unit and assistance. Each child signs their own measurement.
-- 75 seconds: three consecutive 25-second paired trials, with prepared equal water portions. Children 1/2 handle treatment/control for pair 1; children 3/4 for pair 2; children 5/1 for pair 3. For each: the named treatment child adds the dose and stirs twenty seconds; the control child stirs its water for the same twenty seconds. All observe five seconds afterward. The named actors record their own role. The clock standardizes the investigation interval, not children's work speed.
-- 20 seconds: each child marks all six resulting cells using their shared observations; complete longer notes afterward.
+- 90 seconds: three consecutive 30-second paired trials, with prepared equal water portions. Children 1/2 handle treatment/control for pair 1, children 3/4 for pair 2 and children 5/1 for pair 3. For each, allow five seconds to observe starting properties and add the salt dose to the treatment cup. Both children stir together for twenty seconds. Watch the two side by side. Everyone observes the results for five seconds and marks the pair. The clock standardizes the investigation interval.
+- 5 seconds: mark the personal role. Finish longer notes independently after the visit.
 - 15 seconds: verify every child's name, measuring act and mixing action, then close salt containers.
 
 Total: 240 seconds. Three sixty-second comparisons would not fit this window; the 60-second powder test printed on side 1 is a separate invented reference record, never the live trial interval. If a child needs longer for access, preserve the actual unfinished status and use the paper route without personal-practical credit.
 
-Six visits use 24 minutes. Four minutes total transitions allow tray changes and wiping. Finished groups wash at two sinks during the next group's visit: five children in three twenty-second waves, one minute per group. Final group washes in the cleanup block; earlier groups have already washed. Two further cleanup minutes close/empty cups, wipe surfaces and clean goggles. Adult empties the small salt-water amounts. Keep sink paths clear of station paths.
+Six visits use 24 minutes. The first 90 seconds and five 30-second tray changes and wipes use the four transition minutes. Across all visits one adult watches 30 measuring turns at 20 seconds each and 18 paired trials at 30 seconds each. That leaves five minutes for the six plan discussions, role marks and final checks. Finished groups wash at two visible sinks during the next visit. Allow three one-minute waves for five children, including wetting, scrubbing, rinsing and drying. The last group washes during the three cleanup minutes while others clean goggles and surfaces. The adult closes samples and empties cups. Keep sink paths clear of station paths.
 
 ## Failure and no-kit fallback
 

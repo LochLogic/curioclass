@@ -15,7 +15,7 @@ Name ______________________
 |---|---|---|
 | &nbsp;<br><br><br><br> | &nbsp;<br><br><br><br> | &nbsp;<br><br><br><br> |
 
-Draw the deed: 
+My change after feedback 
 
 |  |
 |---|
@@ -23,6 +23,6 @@ Draw the deed:
 
 ## The fairest way (day 39)
 
-| The fairest way is | because | That is why |
+| The fairest way is | because the cases and ballot show | That is why |
 |---|---|---|
 | &nbsp;<br><br><br><br> | &nbsp;<br><br><br><br> | &nbsp;<br><br><br><br> |

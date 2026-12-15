@@ -26,9 +26,15 @@ Print animal-parts.md, reproduction-cards.md and evidence-locators.md. Paper and
 
 Source tags separate observed and supplied evidence. If a specimen record is absent, use the clearly marked supplied Plant P. No visitor, local page, photograph or live animal is needed.
 
+## Checking the work
+
+Check every reproduction match on 109. On 110 and 111 scan each source label against the stated interaction before writers work alone. On 112 scan all interacting pairs. Reveal the plant slip first and the animal Exit box second, with only the matching diagram visible.
+
+Return papers privately. Use one five-minute contrast in the Warm-up. During independent work, draw a short group from the last papers for remaining needs. Keep the exit independent.
+
 ## Participation and access
 
-Read labels and directions aloud without supplying the answer. Offer enlarged diagrams, tactile arrows, a scribe or home-language explanation. Public talk is optional. No home, pet, illness or body disclosures. Pairs take simultaneous forty-five-second turns. Teacher hears a rotating six, forty-five seconds each, within five minutes during work. Everyone else submits the paper record; the next named hand-back returns it. Use record.md to note who was heard. Initial ideas are descriptive. Other formative responses use only shown, shown with help, not yet seen. Keep first models and revise in a second color. Do not rank children.
+Read labels and directions aloud without supplying the answer. Offer enlarged diagrams, tactile arrows, a scribe or home-language explanation. Public talk is optional. No home, pet, illness or body disclosures. On teaching days each child shows a response before individual practice. Check every response and repeat the missed step before release. Use simultaneous partner turns when named. Initial ideas are descriptive. Other formative responses use only shown, shown with help, not yet seen. Keep first models and revise in a second color. Do not rank children.
 
 ## Boundaries and held cases
 

@@ -8,11 +8,11 @@ credit: ours
 
 # Section 6.3 formative record
 
-Teacher only. One formative scale: shown, shown with help, not yet seen.
+Teacher only. Use individual papers for every child. Use Follow-up for the next Warm-up or small group. One formative scale: shown, shown with help, not yet seen.
 
 Day 94 and first ideas on 104 receive descriptive notes, without correctness marks. Day 114 is uncollected and unrecorded. Record the date and error letter beside feedback, not as a second scale. Use a separate assessment component record for 115/116.
 
-| Name | 104 | 105 | 106 | 107 | 108 | Heard day | Feedback/return |
+| Name | 104 | 105 | 106 | 107 | 108 | Follow-up | Feedback/return |
 |---|---|---|---|---|---|---|---|
 | __________________ | ____ | ____ | ____ | ____ | ____ | ____ | ____ |
 | __________________ | ____ | ____ | ____ | ____ | ____ | ____ | ____ |

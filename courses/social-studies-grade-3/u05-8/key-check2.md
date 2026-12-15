@@ -9,9 +9,11 @@ credit: ours
 
 Teacher only. Keep apart from packet-check2.md. Score each part once: 2 when every look-for appears, 1 when some appear without a false claim, 0 when absent or contradicted. Write the missing part by name (sources, timeline, treaty, claim), not a total. Spelling and handwriting are not scored.
 
-- Day 122 read-aloud notes. Primary means made at the time by someone who was there; secondary means made later by someone telling about it. A source is primary or secondary for a question by when it was made and by whom, not by how old it is.
+- Day 122 marking notes. For the bridge question, look for the builder's firsthand account and the museum's later account. A date alone cannot settle the source's role.
 - Day 123 read-aloud notes. A treaty is an agreement between nations. Cede means give up. The nation is named by its own name, the Makah Tribe, and it lives at Neah Bay today. Say plainly that Source A is our wording of the 1855 treaty and Source B is our wording of the Makah Tribe's own page.
 - For E3c, a child may say how this changed Makah life, in the card's words.
+
+Collect every child's paper. Record any help separately. On day 124 return a circled idea and a sentence on each sheet. Use the largest gaps to choose the groups. Keep the check scores when children try fresh cases.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

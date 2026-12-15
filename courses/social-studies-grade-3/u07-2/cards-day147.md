@@ -7,20 +7,18 @@ credit: ours
 ---
 # Day 147 cards: photograph sort and change-and-continuity record
 
-## Photograph sort (a frame)
+## Photograph sort
 
-The teacher supplies one old photograph with its label. Beside each statement, write S (the photograph shows it), G (it hints at it) or C (it cannot tell).
+Use the Mill Street Card on your page. Show one letter at a time.
 
-1. People stand in a row.
-2. The people were happy all day.
-3. The photograph tells what the day meant to them.
-
-## Change-and-continuity record (a frame)
-
-One thing that changed: ______ Source: ______
-
-One thing that stayed: ______ Source: ______
+| S | G | C |
+|---|---|---|
+| Shows | Suggests | Cannot tell |
 
 ## Tradition
 
-One question the community's own account could answer: ______
+Compare the dated picture with the community's account. Mark what you see. Use the account for what the people tell you.
+
+## My record
+
+Use your interview and a photograph. Give a source for each line on your page. Save the Exit box for the Procession Card.
