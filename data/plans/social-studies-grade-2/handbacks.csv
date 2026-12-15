@@ -166,19 +166,19 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s06-P81-3,Retrieval,0,C,the day 81 written task is practice and stays on the record sheet; no day 82 minutes
 81,82,s06-P81-7,Retrieval,0,M,the day 81 written task is practice and stays on the record sheet; no day 82 minutes
 89,91,digital turns not reached on days 89 and 90,Showings,4,F,Fourteen first entries at fifteen seconds extra each within the showings. Score the second turn on day 92.
-46,47,sc1-E1,Teaching,3,D,"group 1 for items 1 to 5 (A to E, most often D): a scale walked, a key traced, a rose turned; the row stands for sc1-E2 to sc1-E5"
-46,47,sc1-E6,Teaching,2,F,"group 2 for items 6 to 10 (F, G, H): names sorted into land and water, two features matched to continents; the row stands for sc1-E7 to sc1-E10"
-46,47,sc1-E11,Teaching,2,I,"group 3 for items 11 and 12 (I, J): a maker and a date found in a corner note; the row stands for sc1-E12"
-46,47,sc1-E13,Teaching,3,M,"group 4 for items 13 to 15 (K, L, M): a claim fixed with a picture and a named card; the row stands for sc1-E14 and sc1-E15"
-93,94,s07-X93,Before class,0,B,"the record sheet is read for the nicest picture chosen as the source; no repair on a check day, the child is heard on day 96, Fresh task"
-93,94,s07-P93-3,Before class,0,D,"the written task goes with the record sheet and is marked after class; one fact given as a claim (D) is read off the sheet; no repair on a check day, heard on day 96, Fresh task"
-94,96,sc2-E1,Teaching,3,N,"group 1 for items 1 to 5 (N, O, P): two accounts laid side by side, a number compared, tellers sorted into saw it and was told; the row stands for sc2-E2 to sc2-E5"
-95,96,sc2-E6,Teaching,2,Q,"group 2 for items 6 and 7 (Q, R): a cause and an effect found on a new card; the row stands for sc2-E7"
-95,96,sc2-E8,Teaching,3,S,"group 3 for items 8 to 10 (S, T): a claim with two facts and their named cards; the row stands for sc2-E9 and sc2-E10"
-95,96,sc2-E11,Teaching,2,U,"group 4 for items 11 to 13 (U, V): a label read for what the land cannot grow, a memory read for what was brought; the row stands for sc2-E12 and sc2-E13"
-46,47,sc1-E4 sc1-E10 sc1-E11 sc1-E14,Fresh task,5,D,"a child past the 24 heard on day 46 is heard first in the two turns of six, one ask from their group"
-94,96,sc2-E5,Fresh task,5,P,a child who left the Notice yes or no blank or wrong on day 94 is heard first in the turns of six
-95,96,sc2-E7 sc2-E10 sc2-E11 sc2-E13,Fresh task,5,Q,"a child not heard on day 95 is heard first in the turns of six, on the ask of their group"
+46,47,sc1-E1,Groups,3,D,"Group 1, A to E, includes E2 to E5. Trace the key, follow north or walk the scale on Bench Row."
+46,47,sc1-E6,Groups,2,F,"group 2 for items 6 to 10 (F, G, H): names sorted into land and water, two features matched to continents; the row stands for sc1-E7 to sc1-E10"
+46,47,sc1-E11,Groups,2,I,"group 3 for items 11 and 12 (I, J): a maker and a date found in a corner note; the row stands for sc1-E12"
+46,47,sc1-E13,Groups,3,M,"group 4 for items 13 to 15 (K, L, M): a claim fixed with a picture and a named card; the row stands for sc1-E14 and sc1-E15"
+93,94,s07-X93,Before class,0,B,Read source choice B and hold for day 96. Use the useful source in the claim group. No teaching on day 94.
+93,94,s07-P93-3,Before class,0,D,Mark the bridge selection after class. Carry it and error D from the separate claim to day 96 for feedback.
+94,96,sc2-E1,Groups,3,N,"Group 1, N to P, includes E2 through E5. Compare the shared detail, the rain timing and how each writer knew."
+95,96,sc2-E6,Groups,2,Q,"group 2 for items 6 and 7 (Q, R): a cause and an effect found on a new card; the row stands for sc2-E7"
+95,96,sc2-E8,Groups,3,S,"group 3 for items 8 to 10 (S, T): a claim with two facts and their named cards; the row stands for sc2-E9 and sc2-E10"
+95,96,sc2-E11,Groups,2,U,"group 4 for items 11 to 13 (U, V): a label read for what the land cannot grow, a memory read for what was brought; the row stands for sc2-E12 and sc2-E13"
+46,47,sc1-E4 sc1-E10 sc1-E11 sc1-E14,Groups,0,D,All children answer on paper on day 46. Include these parts within the four scheduled groups.
+94,96,sc2-E5,Groups,0,P,Everyone circles on day 94. Revisit missed teller evidence within the three minutes for group 1.
+95,96,sc2-E7 sc2-E10 sc2-E11 sc2-E13,Groups,0,Q,Each child answered all four on paper. Use the matching scheduled group for the priority need.
 47,48,sc1-X47 sc1-X47c,Warm-up,1,,the two paper exit tickets handed back with their marks
 45,48,s03-X45b s03-X45c s03-X45e s03-X45g,Partners,2,K,"Optional oral follow-up for up to two children without a spoken turn. All showed their own case on day 45, including X45d or X45f where assigned, and X45h."
 9,12,s01-X9,Warm-up,0,G,Join the five-minute Australia comparison from day 10.
