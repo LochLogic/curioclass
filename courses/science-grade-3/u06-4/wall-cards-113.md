@@ -10,7 +10,7 @@ credit: ours
 
 Name: ______
 
-Place one card or arrow on the joined wall. Pick one of three.
+Hold up the matching card each time. Fill one with evidence. Post it in your turn.
 
 ## Card 1: a seasonal graph
 
@@ -26,12 +26,4 @@ Hazard: ______ Design: ______ Less harm: ______
 
 The hazard still happens: yes  no
 
-## A sentence for the question board
-
-I think ______, because I saw ______, so ______.
-
-Which question group is it? What repeats (98 to 102), does one year describe everywhere (103 to 107), or how can harm be less (108 to 112)?
-
-## Notebook line
-
-Today's goal: ______ The evidence: ______ What changed in the model: ______
+Use your page for the question and notebook lines.

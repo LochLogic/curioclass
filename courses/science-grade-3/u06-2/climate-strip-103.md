@@ -26,10 +26,4 @@ The town's many years, from the station packet (one box for each year, 30 years)
 |---|---|---|---|---|---|---|---|---|---|---|
 | Days | | | | | | | | | | |
 
-Lowest: ______ days. Highest: ______ days. The range is from ______ to ______.
-
-This year, from our log: ______ days. Mark where this year sits on the strip.
-
-This year is inside the range: yes  no
-
-One year can tell us ______. It cannot tell us ______.
+Mark each end of the range. Use your own page for the counts and your explanation.
