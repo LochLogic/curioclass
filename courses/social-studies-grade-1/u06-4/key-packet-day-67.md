@@ -13,6 +13,8 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
 
 ## Card notes
 
+Score every paper component. Scan the simultaneous indications and record extra speech only when heard. Use six children per window. During item 3 take endings at 40 seconds, during 1 and 4 symbols at 25 seconds, during 2 limits at 20 seconds and after humming in 5 symbols at 20 seconds. Use fresh cases for gaps on day 68.
+
 - Item 3: accept a supported alternative.
 - Item 4: saying the Pledge is a choice. No one is asked to say it.
 - Item 5: "The flag" or "the landscape" alone is not enough: the child links each phrase to a detail on the card. For a child who cannot hear a tune: title and printed words; record the tune as inaccessible, not incorrect. No one is asked to hum back.
@@ -33,8 +35,8 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
   - Answer: No is circled for both.
   - Wrong: Circles yes. (error A, one picture taken to show everyone)
   - Wrong: Everyone in Japan lives in snow and eats the same food. (error A, one picture taken to show a whole country)
-- **E3b** asks: Use A and B again. Spoken, one ask chosen by the record sheet: How much can this one street picture tell us about people in Sapporo? Or: How much can this one street picture tell us about people in Singapore?
-  - Answer: One picture shows one street at one time; people in the same place can live in many ways, and another picture could show something else. Teacher note: ask 3 to 4 children.
+- **E3b** asks: Use A and B again. Everyone indicates one answer on cue. One prompt for all: How much can this one street picture tell us about people in Sapporo? Or: How much can this one street picture tell us about people in Singapore?
+  - Answer: One picture shows one street at one time; people in the same place can live in many ways, and another picture could show something else. Record only the spoken elaboration actually heard. Use the individual response for everyone.
 - **E4** asks: A fresh globe view with a key and a north indicator, with Sapporo, Singapore and Nairobi marked, and sources A and B again. Mark: place a token on Sapporo and a token on Singapore. Then mark an X on one cultural feature in each picture, something people made or learned. Then, using the north indicator, circle the name of the place that is farther north, Sapporo or Singapore. All scored from paper; no spoken ask.
   - Answer: A token sits on Sapporo and one on Singapore. A cultural feature is something people made or learned: an X is on the Japanese writing on A's sign, and on the roof over the walkway or the English and Tamil sign on B. Sapporo is circled as farther north.
   - Wrong: Marks an X on the rain in B as the cultural feature. (error I, a weather feature taken for something people made)
@@ -47,20 +49,20 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
 - **E6** asks: Fresh view and caption, read aloud: a flag flies over a school yard. It has fifty small stars and thirteen stripes. Mark: circle the part of the picture that shows what the flag stands for.
   - Answer: The stars or the stripes are circled.
   - Wrong: Circles the school yard. (no letter, the setting circled, not the flag: look at the flag again)
-- **E6b** asks: Fresh view and caption, read aloud: a flag flies over a school yard. It has fifty small stars and thirteen stripes. Spoken, one ask chosen by the record sheet: What does the flag stand for? Or: Which detail shows it?
-  - Answer: The flag stands for the country and its states. The detail is the stars, one for each state, or the thirteen stripes, one for each first state. Teacher note: ask 3 to 4 children.
+- **E6b** asks: Fresh view and caption, read aloud: a flag flies over a school yard. It has fifty small stars and thirteen stripes. Everyone indicates one answer on cue. One prompt for all: What does the flag stand for? Or: Which detail shows it?
+  - Answer: The flag stands for the country and its states. The detail is the stars, one for each state, or the thirteen stripes, one for each first state. Record only the spoken elaboration actually heard. Use the individual response for everyone.
   - Wrong: The flag is a decoration. (error D, a symbol taken for decoration)
   - Wrong: The flag is cloth on a pole. (error D, a name taken for the meaning)
-- **E7** asks: Fresh view, read aloud: the Great Seal carved in a round stone set in a floor. An eagle holds an olive branch in one foot and arrows in the other, and a banner says E pluribus unum. Mark: circle the part of the picture that suggests peace. Spoken, one ask chosen by the record sheet: What does the eagle on the seal stand for? Or: What do the arrows suggest?
-  - Answer: The eagle on the seal stands for the country. The olive branch, circled, suggests peace, and the arrows suggest the power to defend.
+- **E7** asks: Fresh view, read aloud: the Great Seal carved in a round stone set in a floor. An eagle holds an olive branch in one foot and arrows in the other, and a banner says E pluribus unum. Mark: circle the part of the picture that suggests peace. Everyone indicates one answer on cue. One prompt for all: What does the eagle on the seal stand for? Or: What do the arrows suggest?
+  - Answer: The eagle on the seal stands for the country. The olive branch, circled, suggests peace, and the arrows suggest the power to defend. Record only the spoken elaboration actually heard. Use the individual response for everyone.
   - Wrong: An eagle is just a bird. (error D, a name taken for the meaning)
   - Wrong: The olive branch is a decoration. (error D, a detail taken for decoration)
-- **E8** asks: Fresh view and caption, read aloud: the White House at dusk with its lights on. The president's home and offices are inside. Mark: circle what the building stands for: the president's work, any house, or a hotel. Spoken, one ask chosen by the record sheet: What does the White House stand for? Or: Who works there?
-  - Answer: The president's work is circled. The White House stands for the presidency, and the president lives and works there.
+- **E8** asks: Fresh view and caption, read aloud: the White House at dusk with its lights on. The president's home and offices are inside. Mark: circle what the building stands for: the president's work, any house, or a hotel. Everyone indicates one answer on cue. One prompt for all: What does the White House stand for? Or: Who works there?
+  - Answer: The president's work is circled. The White House stands for the presidency, and the president lives and works there. Record only the spoken elaboration actually heard. Use the individual response for everyone.
   - Wrong: Circles any house. (error D, a name taken for the meaning)
   - Wrong: It is any white house. (error D, a name taken for the meaning)
-- **E9** asks: Fresh view and caption, read aloud: the Statue of Liberty with a ferry in front, and a plaque with the poem line I lift my lamp beside the golden door. Mark: circle the part of the picture that stands for liberty, which is freedom. Spoken, one ask chosen by the record sheet: What does the poem line say about the statue? Or: Does the statue show everyone was welcomed the same?
-  - Answer: The torch is circled. The torch stands for liberty, which is freedom. The poem line says the statue welcomes newcomers. The statue shows a hope of welcome, and not everyone who came was welcomed the same.
+- **E9** asks: Fresh view and caption, read aloud: the Statue of Liberty with a ferry in front, and a plaque with the poem line I lift my lamp beside the golden door. Mark: circle the part of the picture that stands for liberty, which is freedom. Everyone indicates one answer on cue. One prompt for all: What does the poem line say about the statue? Or: Does the statue show everyone was welcomed the same?
+  - Answer: The torch is circled. The torch stands for liberty, which is freedom. The poem line says the statue welcomes newcomers. The statue shows a hope of welcome, and not everyone who came was welcomed the same. Record only the spoken elaboration actually heard. Use the individual response for everyone.
   - Wrong: The statue proves everyone was welcomed. (error K, an ideal of welcome taken for equal treatment)
   - Wrong: The torch is just a light. (error D, a name taken for the meaning)
 - **E10** asks: A new seal view. Say: The words we are looking for mean Out of many, one. Mark: circle those words on the seal.
@@ -91,8 +93,8 @@ Packet items: items 1 and 2 (sources A and B) are E1 to E5; item 3 (four fresh s
 - **E15** asks: Use the Willow Town record again. Mark, scored from paper: circle the detail that shows these neighbors are different. No spoken ask.
   - Answer: Speaking English, Spanish and Cherokee is circled; being born here or moving here, following different beliefs, or the line Each family marks them in its own way also meets. The Constitution shows they are united, and a different detail shows they are different. A circle around both lines about national events (They all mark national events, and Each family marks them in its own way) earns no credit for this item.
   - Wrong: Circles the Constitution as what shows they are different. (error M, one detail taken to show both sides)
-- **E16** asks: Use the Willow Town record, the Constitution line and a new seal view with its banner. Mark, scored from paper: on four blank cards, draw or write one thing about how the neighbors can belong together and be different; two clues from the record, one thing they share and one way they differ; how Out of many, one fits the clues; and an ending. A child may tell an adult what to write. Spoken, asked only of the children the record sheet names: Tell me your ending in your own words.
-  - Answer: Card 1: a claim that the neighbors share the Constitution but have different languages and beliefs. Card 2: a detail for each from the record. Card 3: the seal's words Out of many, one show many joined as one. Card 4, the ending: a country can share government without everyone living alike. A named child tells the ending in their own words.
+- **E16** asks: Use the Willow Town record, the Constitution line and a new seal view with its banner. Mark, scored from paper: on four blank cards, draw or write one thing about how the neighbors can belong together and be different; two clues from the record, one thing they share and one way they differ; how Out of many, one fits the clues; and an ending. A child may tell an adult what to write. Everyone indicates the ending on card four. For the oral elaboration: Tell me your ending in your own words.
+  - Answer: Card 1: a claim that the neighbors share the Constitution but have different languages and beliefs. Card 2: a detail for each from the record. Card 3: the seal's words Out of many, one show many joined as one. Card 4, the ending: a country can share government without everyone living alike. A named child tells the ending in their own words. Record only the spoken elaboration actually heard. Use the individual response for everyone.
   - Wrong: I like the picture, which proves my claim. (error G, a preference taken for evidence)
   - Wrong: The Constitution alone shows both unity and diversity. (error M, one detail taken to show both sides)
   - Wrong: They all speak English, so they belong. (error C, belonging taken to need sameness)
