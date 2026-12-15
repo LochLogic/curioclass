@@ -295,3 +295,17 @@ from_day,to_day,what,where,minutes,error,note
 104,105,s07-P104w,Return,0,,Return the log with the written task. One shared priority.
 106,107,s07-P106w,Return,0,,Return the log with the written task. One shared priority.
 107,108,s07-P107w,Return,0,,Return the log with the written task. One shared priority.
+108,109,s07-P108,Return,0,,With the exit in the same priority slot. No separate score.
+109,110,s07-P109,Return,0,,With the exit in the same priority slot. No separate score.
+109,110,s07-P109b,Return,0,,With the exit in the same priority slot. No separate score.
+109,110,s07-P109c,Return,0,,With the exit in the same priority slot. No separate score.
+110,112,s07-P110,Feedback,0,,With the exit in the same priority slot. No separate score.
+112,113,s07-R112C,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112K,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112A,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112M,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112E,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112FQ,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112OP,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112HUT,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112Other,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
