@@ -26,16 +26,16 @@ from_day,to_day,what,where,minutes,error,note
 17,19,s02-X17a,Return and revise,0,G,"match the squares and replace the claim, inside the same three minutes"
 18,19,s02-W1b,Return and revise,0,B,"touch each square once and replace the count, inside the same three minutes"
 18,19,s02-W2,Return and revise,0,A,"circle the contrary pair and say the claim again for all three, inside the same three minutes"
-20,21,s03-X20,Return and repair,3,A,"put the want picture before the idea picture; the larger group works with the teacher, the rest use the want and idea cards in pairs"
-20,21,s03-X20,Return and repair,3,B,swap the tool card for the want card; shares the six minutes with A
-21,22,s03-X21,Return and repair,5,A,"one repair only: the class retells keep, change, watch and orders the want picture first"
-22,23,s03-X22a,Return and repair,3,C,"two lanes, two pushes, watch the start, then lay the stopping dots beside it"
-22,23,s03-X22c,Return and repair,2,E,"match each result picture to the want picture, yes or no"
-23,24,s03-X23,Return and repair,5,F,lay the reached and missed pictures side by side and say sometimes
-24,25,s03-X24a,Return and repair,5,D,"roll past a bumper with a gap, then into it; each child puts a finger on the touch"
-24,25,s03-X24b,Return and repair,0,D,"finds the touch on the drawn path, inside the same five minutes"
-25,26,s03-X25b,Return and repair,3,A,"want picture first, then try one; the larger group works with the teacher"
-25,26,s03-X25a,Return and repair,2,B,swap the tool card for the want card
+20,21,s03-X20,warm-up,3,A,each child orders the want and idea cards and shows the first card
+20,21,s03-X20,own,3,B,small group swaps the tool card for the want card
+21,22,s03-X21,warm-up,5,A,"each child orders the book pair, then recalls keep, change, watch"
+22,23,s03-X22a,warm-up,3,C,compare watched starts with stopping dots in two parallel lanes
+22,23,s03-X22c,own,2,E,"small group matches each result to the want, yes or no"
+23,24,s03-X23,warm-up,5,F,lay the reached and missed pictures side by side and say sometimes
+24,25,s03-X24a,warm-up,5,D,"roll past a bumper with a gap, then into it; each child puts a finger on the touch"
+24,25,s03-X24b,warm-up,0,D,"finds the touch on the drawn path, inside the same five minutes"
+25,26,s03-X25b,warm-up,3,A,all raise the want before the idea and retry any reversals
+25,26,s03-X25a,own,2,B,small group swaps the tool card for the want
 26,28,s03-X26b,Return and revise,2,D,find the touch on the child's own path and put a finger on it; day 27 has no repair
 26,28,s03-X26a,Return and revise,2,E,"match the result picture to the want picture, yes or no"
 27,28,s03-P1a,Read the captions,3,A,the day 27 caption strip for A is read once to the group that shares it and written on the mat
