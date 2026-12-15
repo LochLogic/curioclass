@@ -16,4 +16,4 @@ A card for each group of five, with four lines, and a box for the tally child.
 
 **Tally** (one mark each time a child links or asks): ____________________
 
-The tally child counts and does not speak for the group.
+Pass the tally role after each turn. The tally child counts and does not speak for the group.

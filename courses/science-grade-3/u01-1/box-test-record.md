@@ -19,7 +19,9 @@ Name ______ Roles rotate. Draw your own record.
 | 5 | one push stronger | |
 | 6 | one push stronger | |
 
-Draw the box and the arrows for both kinds of pushes.
+Work alone. Draw both pushes on the box for each condition.
+
+I changed ______. My evidence in centimeters is ______.
 
 The pushes are ______ because ______.
 

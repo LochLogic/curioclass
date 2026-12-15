@@ -7,4 +7,4 @@ credit: ours
 ---
 # Day 12 group record
 
-A sheet with the children's names down the left and four columns: **Letter from day 11** (A, B, C or none), **Group round** (1 to 4), **Fresh retry card** (tin card, chairs card or shelf card) and **Shown, shown with help, not yet seen**. Fill in the first column from your day 11 notes before the class arrives. Round one reading (O, P), round two vowels (L, M), round three talk (H to K), round four an open group by recorded letter (A, B, C).
+A sheet with the children's names down the left and four columns: **Letter from day 11** (A, B, C or none), **Group round** (1 to 4), **Fresh retry card** (chapter 4 gym, chapter 7 picture or chapter 8 ending) and **Shown, shown with help, not yet seen**. Fill in the first column from your day 11 notes before the class arrives. Round one reading (O, P), round two vowels (L, M, Q), round three talk (H to K), round four an open group by recorded letter (A, B, C).

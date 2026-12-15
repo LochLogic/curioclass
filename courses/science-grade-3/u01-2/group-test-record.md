@@ -21,7 +21,11 @@ Our question: ______________________
 - Our unbalanced pair: ______
 - We think ______ because ______.
 
+Swap team plans. Check the other plan on your own page before sharing.
+
 ## My own plan (day 7)
+
+Show your plan before testing.
 
 I change one thing: ______ I keep the same: ______ I try each way ______ times.
 
@@ -29,7 +33,7 @@ I change one thing: ______ I keep the same: ______ I try each way ______ times.
 
 Name ______
 
-| Try | Pushes | Pusher (initials) | Where it ended (cm) |
+| Try | Pushes | Pushers (initials) | Where it ended (cm) |
 |---|---|---|---|
 | 1 | balanced | | |
 | 2 | balanced | | |
@@ -38,7 +42,7 @@ Name ______
 | 5 | unbalanced | | |
 | 6 | unbalanced | | |
 
-Draw the arrows for both conditions on the box.
+Work alone. Draw the arrows for both conditions on the box.
 
 What stayed or moved: ______
 

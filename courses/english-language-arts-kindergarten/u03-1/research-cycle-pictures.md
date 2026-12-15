@@ -7,7 +7,7 @@ credit: ours
 ---
 # Research-cycle wall pictures
 
-Four large pictures, one on each of four sheets, hung left to right on the classroom wall on day 80 and kept up through day 118. They are the same four pictures every day; children point to the one the class is on.
+Four large pictures, one on each of four sheets, hung left to right on the classroom wall on day 80 and kept up through day 118. They are the same four pictures every day; each child points to the current step on a small copy. Check every choice before moving the class marker.
 
 1. **Ask.** A child with a hand raised and a question mark above the head. Say: "We ask a question."
 2. **Find.** A child looking closely at a page with a pointing finger on a sentence. Say: "We find the answer in a text."
