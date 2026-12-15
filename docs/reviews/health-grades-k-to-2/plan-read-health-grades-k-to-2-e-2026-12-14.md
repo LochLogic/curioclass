@@ -46,3 +46,13 @@ The cited [growth reference](https://medlineplus.gov/childdevelopment.html) and 
 This read covers the plans. The actual family dates, local procedures, staffing, finished pages and expert and sensitivity reads remain unverified. No day files or source rows were inspected.
 
 The pre-write course gate exited 0 with zero failing course lines and no new lines. Its shared index-reports and plan-links checks exited nonzero. The runner handles the post-write gate.
+
+## Fixes applied (2026-12-14)
+
+1. Applied. The six-minute response budgets the model, simultaneous A/B indications, coaching, both transitions and four 45-second turns.
+2. Applied. First gaps choose only the model. Everyone receives each contrast, with full records for private feedback.
+3. Applied. Maya has a fixed repeat to locate. Ren keeps the independent continuation.
+4. Applied. Private clarification takes 45 seconds per mark before feedback. Unresolved marks stay blank and supported retries stay separate.
+5. Applied. Section register E covers an unrelated reason despite an effective action. Pair it with C and carry it to the next unit read.
+6. Applied. Unit 17 uses the course scale by component with partial notes and blanks for missing evidence.
+7. Applied. Unit 17 field 10 and the section source note identify the undated crisis support reference with its actual access date.
