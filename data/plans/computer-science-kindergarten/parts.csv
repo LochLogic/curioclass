@@ -1,0 +1,8 @@
+code,part,verb,text,stretch,unit
+EK-SYS-HW-11,job,examine,Match a tool to its job,1,1.1
+EK-SYS-HW-11,user,examine,Find the job that fits a person’s need,1,1.1
+EK-SYS-HW-11,parts,examine,"Locate screen, button and touch point",1,1.1
+EK-SYS-IM-13,action,identify,Choose a careful and fair move,1,1.1
+EK-SYS-IM-13,effect,identify,Explain who benefits and how,1,1.1
+EK-SYS-SE-12,sort,differentiate,Separate shareable and private information,1,1.1
+EK-SYS-SE-12,help,differentiate,Report a request while keeping the password private,1,1.1
