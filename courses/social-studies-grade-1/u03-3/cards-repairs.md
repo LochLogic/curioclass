@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, section 3.3 (days 27 to 29)
 
-New made-up cards for the reopen parts. They never appear in an exit or end item and never reuse the Lost Coats. Say first: "These cards are made up." Each is five to ten minutes at most, and only when many children missed the error the day before.
+New made-up cards for Warm-up and On your own. They never appear in an exit or end item and never reuse the Lost Coats. Say first: "These cards are made up." Use three minutes for the trip and two each for the other moves. The shelf and claim matches go in Warm-up, the sand and mural questions in the small group.
 
 ## Day 27 repair for N: different jobs, one quality
 
@@ -27,7 +27,7 @@ Three claim cards ("She organizes." "She cares." "She shares.") and three action
 
 ## Day 29 repair for M: answer the question asked
 
-Three question cards read aloud: "What did the leader do first?" "Who helped?" "What changed?" Children answer each with a word from the question and a picture: "She asked first." "Helpers helped." "The wall was painted."
+Show the mural leader assigning jobs, helpers painting and the finished wall. Read three question cards aloud. "What did the leader do first?" "Who helped?" "What changed?" Children answer each with a word from the question and a picture: "She gave out jobs first." "The painters helped." "The wall was painted."
 
 ## For the teacher
 

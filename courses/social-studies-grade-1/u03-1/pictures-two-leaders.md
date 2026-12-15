@@ -23,7 +23,7 @@ Two made-up pictures. Say first: "These pictures are made up. Nobody here is a r
 
 ## Then
 
-Post the compelling question on the board with its picture: **What makes a good leader?** Children say what they notice, in any language. Write one or two words beside each picture. Leave both pictures up for day 21 and day 26.
+Post the compelling question on the board with its picture: **What makes a good leader?** Children say what they notice, in any language. Write one or two words beside each picture. Keep both pictures for day 26.
 
 ## For the teacher
 

@@ -7,7 +7,7 @@ credit: ours, from the National Archives page on the Emancipation Proclamation
 ---
 # Said and did not say card (day 23)
 
-One large split card the teacher holds up: **said** on the left, **did not say** on the right. Plain black line drawing on white. Pairs and the teacher place small picture cards on each side. Say first: "This card is our own, made from the old paper and a National Archives page."
+One large model and a copy for each child. **said** on the left, **did not say** on the right. Plain black line drawing on white. Read each detail as everyone places a small picture. Check before the next. Keep the groups below off the child copy. The road describes the modern telling. Say first: "This card is our own, made from the old paper and a National Archives page."
 
 ## Said (left side, three cards)
 
