@@ -139,3 +139,39 @@ s02-M3r,A’s energy vanished.,,,B,Use only for this explicit claim.
 s02-M3r,Cold flowed into the metal.,,,A,Use only for this explicit claim.
 s02-X50,Foam makes cold.,,,I,Use only for this explicit claim.
 s02-X50,A lid stops all transfer.,,,C,Use only for this explicit claim.
+s02-P18-1,I drew only the surface.,,,x,Look inside the outline.
+s02-P18-2,Cold flows from water into the spoon.,,,A,Start at the warmer object.
+s02-P18-3,I would change width and lamp position.,,,x,Hold all but one condition fixed.
+s02-P18-4,Cold flows through the cup into the room.,,,A,Distinguish a measured change from a proposed path.
+s02-P19-1,I put minutes on the vertical axis.,,,x,Read minutes across first.
+s02-P19-2,I recorded only the final readings.,,,x,Read both columns on every row.
+s02-P19-3,I used one symbol without identifying the cups.,,,x,Check one complete series at a time.
+s02-P20-1,Six minutes passed because the clock ended at 6.,,,J,Count the spaces after 2.
+s02-P20-2,Only the vessel counts even when we chose the whole assembly.,,,K,Trace the chosen assembly.
+s02-P20-3,The lid rules out every energy transfer.,,,C,Compare the covered readings before choosing a cause.
+s02-P21-1,Both loops always follow the bag wall.,,,K,Name the selected parts first.
+s02-P21-2,I changed both layers and opening.,,,x,Separate the changes.
+s02-P21-3,Only time matters since equal time means equal energy.,,,F,"Check fills, exposure, starting readings and probe depths."
+s02-P22-1,It made the energy transfers equal.,,,F,Read temperature changes separately.
+s02-P22-2,I spaced the marks by trial number.,,,x,Use the rise for each position.
+s02-P22-3,I kept only the first pair.,,,x,Subtract the common start before ordering each set.
+s02-P23-1,The lid stopped all transfer so it could not rise.,,,C,Read the same column twice.
+s02-P23-2,The cover makes cold no matter which batch we use.,,,I,Compare each starting reading to the room.
+s02-P23-3,A lid prevents every energy change.,,,C,Check the covered finish against its start.
+s02-P24-1,The lid made cold inside the cup.,,,I,Check where the open series ended.
+s02-P24-2,Use different amounts in the two cups.,,,x,Improve consistency without introducing another change.
+s02-P24-3,I left the open start at 37.0 °C.,,,x,Follow one symbol through the warm rows.
+s02-P25-1,A lid blocks all energy so the reading stayed fixed.,,,C,Trace from the covered start to its finish.
+s02-P25-2,The water alone stands for each whole system.,,,K,Keep the same pieces at both weighings.
+s02-P25-3,"If water leaves the pool inside, the covered assembly must lose that much.",,,K,Trace the complete loop before judging a loss.
+s02-P26-1,Equal time guarantees equal energy transfer.,,,F,Compare both warm finishes.
+s02-P26-2,I would look only at the water level.,,,x,Look outside the weighing boundary.
+s02-P26-3,Any measured loss proves evaporation.,,,L,Compare each complete mass to its own start and check the tray.
+s02-P27-1,A loss proves evaporation without any inspection.,,,L,Read observations with the change.
+s02-P27-2,A drop under the lid must have left the assembly.,,,K,Trace the outer loop.
+s02-P27-3,Energy crossing the wall requires water particles to cross it.,,,E,Distinguish what each arrow carries.
+s02-P28-1,Only the pool counts in the full assembly.,,,K,Trace around all included parts.
+s02-P28-2,The same blue liquid would always leave a colorless mark.,,,x,Compare the wipe to the liquid inside.
+s02-P28-3,The outside drops prove leakage.,,,G,Compare colors before interpreting small changes.
+s02-P18-0,I listed only the identical water amounts.,,,x,Compare the walls and tops.
+s02-P19-0,The extra cup produced cold.,,,I,Follow each column from its first reading.

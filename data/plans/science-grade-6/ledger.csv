@@ -166,18 +166,18 @@ science-grade-6,u03-7,,investigation,"tray tests: warm against cool, then fresh 
 science-grade-6,u03-7,,model,ocean current carries stored solar energy; rotation turns the flow and is not a heat source,day 86,planned,
 science-grade-6,u03-8,,term,rain shadow (drier land on the far side of mountains from the wind),day 87,planned,yes
 science-grade-6,u03-8,,case,two invented coast-to-inland records with mountain crossings,"days 87 and 88, invented for practice",planned,
-science-grade-6,u02-1,,case,"two cold cups: ordinary open against nested covered, 100 mL chilled water each","anchor run by the class days 18 to 21; reminder only later, never an exit",planned,
-science-grade-6,u02-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-5 u02-2 day 23, chosen edge applied to cup assemblies on day 20",planned,yes
-science-grade-6,u02-1,,model,"class system model: two cups with boundary and arrows, revised in a second color","review of science-grade-5 u02-2 day 23, included-parts system boundary, revised day 20",planned,
-science-grade-6,u02-1,,routine,"question board sorted under features, matter and energy",begins day 18,planned,
-science-grade-6,u02-1,,routine,plan strip: I change ___; I keep the same ___; I measure ___,"review of science-grade-5 u06-2 day 105, day 21 links one variable to the trial criterion",planned,
-science-grade-6,u02-1,,skill,middle of three trial readings on a number line to compare features,"review of science-grade-5 u06-5 day 112, line plot extended to ordered middle on day 22",planned,
-science-grade-6,u02-1,,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key","review of science-grade-5 u01-3 day 9, extend paired records to elapsed time and temperature day 19",planned,
-science-grade-6,u02-2,,term,evaporation: liquid water leaving into the air,"review of science-grade-5 s01, planned only, supply the meaning on day 26 before E26 and revisit day 27",planned,yes
-science-grade-6,u02-2,,term,condensation: water from the air collecting on a cold surface,taught day 28; state-change mechanism waits for unit 3,planned,yes
-science-grade-6,u02-2,,investigation,"lidded against open cup weighed overnight, 1 gram balance, 2 grams or less inconclusive",days 25 and 26,planned,
-science-grade-6,u02-2,,investigation,dyed cold water in clear cups with droplets wiped from outside,day 28,planned,
-science-grade-6,u02-2,,case,warm and cold pairs test full lid versus open in parallel with teacher-dispensed warm water,day 23,planned,
+science-grade-6,u02-1,18,case,"two cold cups: ordinary open against nested covered, 100 mL chilled water each","anchor run by the class days 18 to 21; reminder only later, never an exit",written,
+science-grade-6,u02-1,20,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-5 u02-2 day 23, chosen edge applied to cup assemblies on day 20",written,yes
+science-grade-6,u02-1,18,model,"class system model: two cups with boundary and arrows, revised in a second color","review of science-grade-5 u02-2 day 23, included-parts system boundary, revised day 20",written,
+science-grade-6,u02-1,18,routine,"question board sorted under features, matter and energy",begins day 18,written,
+science-grade-6,u02-1,21,routine,plan strip: I change ___; I keep the same ___; I measure ___,"review of science-grade-5 u06-2 day 105, day 21 links one variable to the trial criterion",written,
+science-grade-6,u02-1,22,skill,middle of three trial readings on a number line to compare features,"review of science-grade-5 u06-5 day 112, line plot extended to ordered middle on day 22",written,
+science-grade-6,u02-1,19,model,"data-graph: temperature against time, two cups on one first-quadrant grid with a key","review of science-grade-5 u01-3 day 9, extend paired records to elapsed time and temperature day 19",written,
+science-grade-6,u02-2,26,term,evaporation: liquid water leaving into the air,New here. Grade 5 evaporate was planned only.,written,yes
+science-grade-6,u02-2,28,term,condensation: water from the air collecting on a cold surface,taught day 28; state-change mechanism waits for unit 3,written,yes
+science-grade-6,u02-2,25,investigation,"lidded against open cup weighed overnight, 1 gram balance, 2 grams or less inconclusive",days 25 and 26,written,
+science-grade-6,u02-2,28,investigation,dyed cold water in clear cups with droplets wiped from outside,day 28,written,
+science-grade-6,u02-2,23,case,warm and cold pairs test full lid versus open in parallel with teacher-dispensed warm water,day 23,written,
 science-grade-6,u02-3,,case,"sealed teacher cup: mass unchanged, temperature rises","day 31 printed invented record, intact seal and no detectable net mass change",planned,
 science-grade-6,u02-3,,term,"energy transfer: energy moving from one place to another, here without matter moving","review of science-grade-5 u02-5 day 34, here no matter needs to cross the wall, though matter moves within each sample",planned,yes
 science-grade-6,u02-3,,investigation,matched covered cups under a battery lamp and in shade; shaded rise subtracted,day 32,planned,
@@ -474,47 +474,47 @@ science-grade-6,u01-3,11,case,"structure cards for thick metal, clear plastic, t
 science-grade-6,u01-3,13,investigation,unequal box inputs with side 1 fully lit and side 2 shaded,day 13 compare the figure at hole 1 with matching records; Read separately from hole 2,written,
 science-grade-6,u01-4,15,model,"final light-ray and cause-effect models linking both inputs, visibility, receptors and material interactions","day 15 consolidate for the panel and display, keep absorption and bending; Keep weak inputs possible",written,
 science-grade-6,u01-4,15,routine,citation sheet linking two readings and the receptor note to a revised explanation,day 15 support the anchor account without rehearsing a full answer; Three links before the new case,written,
-science-grade-6,u02-1,,term,particle: a tiny piece of material,"review of science-grade-4 u02-4 day 33, apply to unseen parts in water",planned,no
-science-grade-6,u02-1,,model,particle storyboard: unseen parts retained across a visible change,"review of science-grade-5 u01-4 day 42, day 18 retrieval",planned,
-science-grade-6,u02-1,,term,heat: energy transfer from a warmer object to a cooler object,"review of science-grade-5 u03-2 day 50, spoon and water retrieval",planned,no
-science-grade-6,u02-1,,term,"temperature, read from the thermometer to the nearest mark","review of science-grade-5 u03-2 day 50, use the probe step",planned,no
-science-grade-6,u02-1,,term,system: parts studied together,"review of science-grade-5 u02-2 day 23, include the chosen assembly",planned,no
-science-grade-6,u02-1,,notation,legend: solid matter and dashed energy arrows,"review of science-grade-5 u02-5 day 36, distinguish crossings",planned,
-science-grade-6,u02-1,,case,sunlight to grass food to a moving cricket,"review of science-grade-5 u02-5 day 34, paired retrieval",planned,
-science-grade-6,u02-1,,case,"warmer spoon and cooler water, two paper shade designs",day 18 transfer and fair comparison retrieval only,planned,
-science-grade-6,u02-1,,term,"fair test: keep the same, change one thing, watch one thing",review of science-grade-5 u06-6 day 117,planned,no
-science-grade-6,u02-1,,term,criterion: a way to check the need is met,review of science-grade-5 u06-2 day 103,planned,no
-science-grade-6,u02-1,,term,variable: a condition that can change,review of science-grade-5 u06-2 day 105,planned,no
-science-grade-6,u02-1,,term,control: a matched comparison that leaves out the tested change,review of science-grade-5 u03-3 day 52,planned,no
-science-grade-6,u02-1,,term,trial: one try of the same test,review of science-grade-5 u06-6 day 117,planned,no
-science-grade-6,u02-1,,term,uncertainty: what the evidence cannot settle yet,"review of science-grade-5 u05-1 day 85, distinguish step and accuracy",planned,no
-science-grade-6,u02-1,,term,middle reading: the value between the others after putting three in order,"review of science-grade-6 u01-2, planned only, day 22 local bridge",planned,yes
-science-grade-6,u02-1,,notation,elapsed minutes first and degrees Celsius second,day 19 record both series with shared start and graph key,planned,
-science-grade-6,u02-1,,routine,return and repair,"review of science-grade-5 u06-6 day 117, feedback in warm-up or solo group",planned,
-science-grade-6,u02-1,,routine,"shown, shown with help, not yet seen","review of science-grade-5 u06-2 day 105, use throughout these sections",planned,
-science-grade-6,u02-1,,routine,retain original trials and separate invented fallback records,review of science-grade-5 u06-4 day 111,planned,
-science-grade-6,u02-1,,routine,question board: notices become questions,review of science-grade-5 u06-1 day 102,planned,
-science-grade-6,u02-1,,routine,"written question board with new feature, matter and energy columns","review of science-grade-6 u01-1, planned only, sort openly on day 18",planned,
-science-grade-6,u02-1,,routine,dated change line beside original model,review of science-grade-5 u02-3 day 31,planned,
-science-grade-6,u02-1,,routine,"keep, change, watch on a plan strip","review of science-grade-6 u01-2, planned only, day 21 supply the steps",planned,
-science-grade-6,u02-1,,routine,parallel wash-capacity check before any student wet handling,"review of science-grade-5 u05-2 day 89, use ten points for the shorter cleanup or demonstration",planned,
-science-grade-6,u02-1,,routine,goggles wiped and bagged,review of science-grade-5 u06-3 day 107,planned,
-science-grade-6,u02-1,,routine,match two probes in the same sample and compare uncertainty before inferring a difference,day 18 and later wet comparisons,planned,
-science-grade-6,u02-1,,material,paired temperature probes and nested covered cup assembly,"days 18 and 19, chilled water, no glass",planned,
-science-grade-6,u02-1,,investigation,"Two cups: matched chilled starts, interval readings and paired graphs","days 18 and 19, preserve unclear outcomes",planned,
-science-grade-6,u02-1,,investigation,"Feature triples: three parallel pairs per change, card layer or exposed opening","day 21 builds against a supplied twelve-minute criterion, day 22 retains all values",planned,
-science-grade-6,u02-1,,case,positive time and temperature point and three trial rises on a number line,"day 19 and day 22 invented retrieval, separate from exits",planned,
-science-grade-6,u02-1,,case,partly filled bag and whole assembly boundaries,day 21 K repair only,planned,
-science-grade-6,u02-2,,term,mass: how much matter is in a system,"day 25, measured in grams, compare complete assemblies to their own starts",planned,yes
-science-grade-6,u02-2,,term,weighing boundary: everything included in the comparison,review of science-grade-5 u01-3 day 8,planned,no
-science-grade-6,u02-2,,term,whole-gram resolution: the scale changes in 1 g steps,review of science-grade-5 u01-3 day 8,planned,no
-science-grade-6,u02-2,,routine,zero and verify scale with unchanged dry check object,"review of science-grade-5 u01-3 day 8, days 25, 26 and 28",planned,
-science-grade-6,u02-2,,model,paired temperature graph revising a lid prediction,"day 24, keep symbols separate even at a common starting point",planned,
-science-grade-6,u02-2,,text,"Warm and cool pairs: matched start, depth, timing and paired probe procedure",day 23 written steps evaluated day 24,planned,
-science-grade-6,u02-2,,investigation,Warm and cool pairs with three groups per direction,"day 23, exchange records rather than sharing probes in sequence",planned,
-science-grade-6,u02-2,,model,included-parts system boundary,"review of science-grade-5 u02-2 day 23, update open and closed matter routes day 27",planned,
-science-grade-6,u02-2,,material,dropper and white wipes for tracing dyed water,"day 28, check risk before handling",planned,
-science-grade-6,u02-2,,routine,weigh before wiping or opening and log tray and exterior moisture,"days 26 and 28, retain spills and unclear readings separately",planned,
+science-grade-6,u02-1,18,term,particle: a tiny piece of material,"review of science-grade-4 u02-4 day 33, apply to unseen parts in water",written,no
+science-grade-6,u02-1,18,model,particle storyboard: unseen parts retained across a visible change,"review of science-grade-5 u01-4 day 42, day 18 retrieval",written,
+science-grade-6,u02-1,18,term,heat: energy transfer from a warmer object to a cooler object,"review of science-grade-5 u03-2 day 50, spoon and water retrieval",written,no
+science-grade-6,u02-1,18,term,"temperature, read from the thermometer to the nearest mark","review of science-grade-5 u03-2 day 50, use the probe step",written,no
+science-grade-6,u02-1,20,term,system: parts studied together,"review of science-grade-5 u02-2 day 23, include the chosen assembly",written,no
+science-grade-6,u02-1,18,notation,legend: solid matter and dashed energy arrows,"review of science-grade-5 u02-5 day 36, distinguish crossings",written,
+science-grade-6,u02-1,18,case,sunlight to grass food to a moving cricket,"review of science-grade-5 u02-5 day 34, paired retrieval",written,
+science-grade-6,u02-1,18,case,"warmer spoon and cooler water, two paper shade designs",day 18 transfer and fair comparison retrieval only,written,
+science-grade-6,u02-1,18,term,"fair test: keep the same, change one thing, watch one thing",review of science-grade-5 u06-6 day 117,written,no
+science-grade-6,u02-1,18,term,criterion: a way to check the need is met,review of science-grade-5 u06-2 day 103,written,no
+science-grade-6,u02-1,21,term,variable: a condition that can change,review of science-grade-5 u06-2 day 105,written,no
+science-grade-6,u02-1,21,term,control: a matched comparison that leaves out the tested change,review of science-grade-5 u03-3 day 52,written,no
+science-grade-6,u02-1,22,term,trial: one try of the same test,review of science-grade-5 u06-6 day 117,written,no
+science-grade-6,u02-1,18,term,uncertainty: what the evidence cannot settle yet,"review of science-grade-5 u05-1 day 85, distinguish step and accuracy",written,no
+science-grade-6,u02-1,22,term,middle reading: the value between the others after putting three in order,review of science-grade-6 u01-2 day 6,written,yes
+science-grade-6,u02-1,19,notation,elapsed minutes first and degrees Celsius second,day 19 record both series with shared start and graph key,written,
+science-grade-6,u02-1,19,routine,return and repair,"review of science-grade-5 u06-6 day 117, feedback in warm-up or solo group",written,
+science-grade-6,u02-1,18,routine,"shown, shown with help, not yet seen","review of science-grade-5 u06-2 day 105, use throughout these sections",written,
+science-grade-6,u02-1,18,routine,retain original trials and separate invented fallback records,review of science-grade-5 u06-4 day 111,written,
+science-grade-6,u02-1,18,routine,question board: notices become questions,review of science-grade-5 u06-1 day 102,written,
+science-grade-6,u02-1,18,routine,"written question board with new feature, matter and energy columns",review of science-grade-6 u01-1 day 1,written,
+science-grade-6,u02-1,20,routine,dated change line beside original model,review of science-grade-5 u02-3 day 31,written,
+science-grade-6,u02-1,21,routine,"keep, change, watch on a plan strip",review of science-grade-6 u01-2 day 5,written,
+science-grade-6,u02-1,18,routine,parallel wash-capacity check before any student wet handling,"review of science-grade-5 u05-2 day 89, use ten points for the shorter cleanup or demonstration",written,
+science-grade-6,u02-1,18,routine,goggles wiped and bagged,review of science-grade-5 u06-3 day 107,written,
+science-grade-6,u02-1,18,routine,match two probes in the same sample and compare uncertainty before inferring a difference,day 18 and later wet comparisons,written,
+science-grade-6,u02-1,18,material,paired temperature probes and nested covered cup assembly,"days 18 and 19, chilled water, no glass",written,
+science-grade-6,u02-1,18,investigation,"Two cups: matched chilled starts, interval readings and paired graphs","days 18 and 19, preserve unclear outcomes",written,
+science-grade-6,u02-1,21,investigation,"Feature triples: three parallel pairs per change, card layer or exposed opening","day 21 builds against a supplied twelve-minute criterion, day 22 retains all values",written,
+science-grade-6,u02-1,19,case,positive time and temperature point and three trial rises on a number line,"day 19 and day 22 invented retrieval, separate from exits",written,
+science-grade-6,u02-1,21,case,partly filled bag and whole assembly boundaries,day 21 K repair only,written,
+science-grade-6,u02-2,25,term,mass: how much matter is in a system,"day 25, measured in grams, compare complete assemblies to their own starts",written,yes
+science-grade-6,u02-2,25,term,weighing boundary: everything included in the comparison,review of science-grade-5 u01-3 day 8,written,no
+science-grade-6,u02-2,25,term,whole-gram resolution: the scale changes in 1 g steps,review of science-grade-5 u01-3 day 8,written,no
+science-grade-6,u02-2,25,routine,zero and verify scale with unchanged dry check object,"review of science-grade-5 u01-3 day 8, days 25, 26 and 28",written,
+science-grade-6,u02-2,24,model,paired temperature graph revising a lid prediction,"day 24, keep symbols separate even at a common starting point",written,
+science-grade-6,u02-2,23,text,"Warm and cool pairs: matched start, depth, timing and paired probe procedure",day 23 written steps evaluated day 24,written,
+science-grade-6,u02-2,23,investigation,Warm and cool pairs with three groups per direction,"day 23, exchange records rather than sharing probes in sequence",written,
+science-grade-6,u02-2,27,model,included-parts system boundary,"review of science-grade-5 u02-2 day 23, update open and closed matter routes day 27",written,
+science-grade-6,u02-2,28,material,dropper and white wipes for tracing dyed water,"day 28, check risk before handling",written,
+science-grade-6,u02-2,26,routine,weigh before wiping or opening and log tray and exterior moisture,"days 26 and 28, retain spills and unclear readings separately",written,
 science-grade-6,u02-3,,case,empty chilled sealed cup collecting exterior droplets,day 29 invented G repair,planned,
 science-grade-6,u02-3,,model,closed cup model with distinct matter and energy paths,"day 31, keep transfer mechanism open",planned,
 science-grade-6,u02-3,,routine,original-preserving revision,"review of science-grade-5 u06-6 day 117, M1 written response",planned,
@@ -532,17 +532,17 @@ science-grade-6,u02-4,,model,equal-tick water paths and duplicated strips of lik
 science-grade-6,u02-4,,routine,compare equal time windows and common speed scales before ranking motion,"days 37 and 38, use like particles",planned,
 science-grade-6,u02-4,,case,water beaker pairs varying amount alone or temperature alone,day 39 invented pair sort with feedback,planned,
 science-grade-6,u02-4,,case,Dye fronts: lateral arrival times with staggered releases,"day 35 separate invented timed fallback, currents remain possible",planned,
-science-grade-6,u02-1,,case,E18 cold juice boxes with and without foam sleeve,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-1,,case,E19 two cartons on a running clock starting at minute 11,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-1,,case,E20 water-only boundary in a capped steel cup with band and handle,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-1,,case,E21 cork mat on a metal tray under chilled water,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-1,,case,"E22 matched lid rises 2, 3, 4 against bare 5, 6, 7","invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-2,,case,E23 cork-lined lunch bags and matched hot and cold packs,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-2,,case,E24 cold storage lid graph and null prediction,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-2,,case,E25 covered and uncovered warm broth bowls,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-2,,case,E26 equal losses in intact and cracked mixing tubs,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-2,,case,E27 closed drying box with wet pad and collector,"invented for practice, withheld for individual paper exit",planned,
-science-grade-6,u02-2,,case,E28 chilled sealed metal can gaining mass beside dry comparison,"invented for practice, withheld for individual paper exit",planned,
+science-grade-6,u02-1,18,case,E18 cold juice boxes with and without foam sleeve,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-1,19,case,E19 two cartons on a running clock starting at minute 11,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-1,20,case,E20 water-only boundary in a capped steel cup with band and handle,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-1,21,case,E21 cork mat on a metal tray under chilled water,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-1,22,case,"E22 matched lid rises 2, 3, 4 against bare 5, 6, 7","invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-2,23,case,E23 cork-lined lunch bags and matched hot and cold packs,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-2,24,case,E24 cold storage lid graph and null prediction,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-2,25,case,E25 covered and uncovered warm broth bowls,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-2,26,case,E26 equal losses in intact and cracked mixing tubs,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-2,27,case,E27 closed drying box with wet pad and collector,"invented for practice, withheld for individual paper exit",written,
+science-grade-6,u02-2,28,case,E28 chilled sealed metal can gaining mass beside dry comparison,"invented for practice, withheld for individual paper exit",written,
 science-grade-6,u02-3,,case,E29 bread box cloth and wet inside lid,"invented for practice, withheld for individual paper exit",planned,
 science-grade-6,u02-3,,case,E31 sealed cold cup suspended in a dark cabinet,"invented for practice, withheld for individual paper exit",planned,
 science-grade-6,u02-3,,case,E32 three dark cups with unequal exposure intervals,"invented for practice, withheld for individual paper exit",planned,
@@ -1007,3 +1007,15 @@ science-grade-6,u01-4,15,term,cite evidence,Name the record and result used,writ
 science-grade-6,u01-4,16,skill,test a light model against paired views,"One fixed observer, near lamp change",written,
 science-grade-6,u01-4,16,case,"New panel, pennant and drum",Invented fallback only,written,
 science-grade-6,u01-4,17,routine,independent revision on separate sheets,Preserve original drafts for delayed self-check,written,
+science-grade-6,u02-1,19,term,elapsed time: time passed since starting,Count intervals from zero.,written,no
+science-grade-6,u02-1,19,skill,read paired probe series at shared signals,Keep the table beside the graph.,written,
+science-grade-6,u02-1,20,routine,count elapsed spaces on a clock strip,Align the first reading with zero elapsed.,written,
+science-grade-6,u02-1,20,skill,distinguish a changed cup feature from evidence of its effect,Multiple changes leave competing explanations open.,written,
+science-grade-6,u02-1,22,case,three practice rises in tenths on a line plot,Invented for practice. Retain extremes and stack ties.,written,
+science-grade-6,u02-2,24,skill,audit a warm graph and evaluate the lid procedure,Use simultaneous readings and shared scales.,written,
+science-grade-6,u02-2,24,case,"Warm graph audit with a misplaced start, a symbol swap and a missing point",Invented for practice.,written,
+science-grade-6,u02-2,25,skill,plan changes from each assembly's own starting mass,Match the pieces across both weighings.,written,
+science-grade-6,u02-2,26,investigation,overnight finish and inspection for competing water routes,Compare each intact assembly with its own start.,written,
+science-grade-6,u02-2,26,skill,"check mass loss against spills, leaks and balance limits",Dry paper weakens leakage evidence without proving evaporation.,written,
+science-grade-6,u02-2,27,model,revised open and covered cup arrows from overnight evidence,Separate internal movement from net loss and from energy transfer.,written,
+science-grade-6,u02-2,28,skill,evaluate simple leakage with dye contrast and limited mass evidence,Keep unclear wipe results and small changes unresolved.,written,
