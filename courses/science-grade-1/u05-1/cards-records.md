@@ -27,4 +27,4 @@ Three cards from the gently dimmed room, each dated: a lit lamp seen from the si
 
 Source and rights: sources.csv row 8F, checked 2026-11-19. The photographs are previewed by the adult before use; if one does not show the beam clearly, it is cut and the drawing carries the day.
 
-**Questions** (spoken): "What does the light shine on? What makes the light?"
+On day 39 give each child separate lamp and wall pictures for the prediction. Scan signals before the demonstration. On day 40 use the class records to model the light marks. **Questions** (spoken): "What does the light shine on? What makes the light?"
