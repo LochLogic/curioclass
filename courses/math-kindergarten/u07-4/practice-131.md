@@ -5,6 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. Give each child a started structure. Have everyone keep a sketch.
 ---
 # Practice 131
 

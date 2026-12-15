@@ -5,7 +5,7 @@ unit: 7.3
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Read both choices without emphasis. Save the first mark before turning the slip over to the picture on the back.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Read both choices without emphasis. Save the first mark before turning the slip over to the picture on the back.
 exit: half
 ---
 # Day 128 picture slip
