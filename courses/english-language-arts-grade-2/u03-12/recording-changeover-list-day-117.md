@@ -7,7 +7,7 @@ credit: ours
 ---
 # Recording changeover list (days 117 and 118)
 
-One line for each child in the order of recording. Changeovers take about a minute.
+One line for each child in the order of recording. Use six copies. Each story takes two minutes plus 30 seconds to move. On day 118 give all 30 a phrase fix, 20 seconds plus ten to move.
 
 | Order | Name | Story recorded | Drawing connected | Saved and played |
 |---|---|---|---|---|
