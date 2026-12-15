@@ -22,9 +22,13 @@ Print only current-day portions: opener.md, L75.md, L76.md, light-log.md, light-
 
 ## Running the section
 
-75 retrieves source-screen-eye paths in three of seven Light instruction minutes. 76 audits controls and footprints, never equal-total arrays or ray revision. 77 teaches light-year as distance. Travel, disks and sealed position card stay separate. 78 locates evidence on separate component charts before teacher consensus.
+75 retrieves source-screen-eye paths in the first three minutes of Teach. 76 audits controls and footprints, never equal-total arrays or ray revision. 77 teaches light-year as distance. Travel, disks and sealed position card stay separate. 78 locates evidence on separate component charts after guided consensus.
 
-Explain conventions directly when earlier teaching is missing or only planned. Hear rotating six, forty-five seconds each inside five minutes. Record who; anyone may pass. Everyone returns paper. Read neutrally; a scribe preserves child choices. Student sentences have fifteen words at most.
+During the Warm-up have everyone retrieve on paper before uncovering earlier work. In Together check every response before the next step. Use a raised sheet for boards. Retrace the relevant evidence and have everyone show again on a miss.
+
+75, raise the copied paths. 76, show a fixed condition. 77, show what the grain marks and a limit. 78, show a matching record location for each separate chart.
+
+Use On your own for individual records. In Share allow up to six voluntary reports of forty-five seconds in five minutes. Each child completes a separate unseen exit alone. Collect all thirty before any clean-up.
 
 ## Safety and fallback
 
@@ -34,12 +38,12 @@ Announce and print invented for practice on constructed records. Keep actual dat
 
 ## Errors and response
 
-Incoming C/D/G takes fifteen on 75; F returns 76/77 five; E/F on 78 ten. E78 waits until 81, no feedback on 79/80.
+Use the Warm-up for C on 75, F on 76 and 77 and E on 78. During On your own take D then G on 75, and F on 78. Hold E78 and locator notes for 81 through both checks.
 
-Five minutes per scheduled component: compare two, annotate two, submit one. Over ten of thirty matching misses replaces the group move with whole-class teaching. Other gaps get descriptive notes; never add minutes.
+Allow five minutes per repair. When more than ten of thirty miss, share the example with everyone. During independent work let others trace it on paper while you guide the group needing most help.
 
 ## Records and sources
 
-Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Allow about sixty teacher marking minutes after sittings, ours, untested.
+Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Return practice and exit notes together on the next teaching day.
 
 Source rows: S04-distance; S04-light. Required run-date labels and actual live-read dates are recorded separately. All exact supplied records and diagrams are original; no base text.

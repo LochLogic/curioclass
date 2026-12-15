@@ -9,8 +9,6 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Write in the source sheet's table.
+
 Complete both actors' specialization and trade rows.
-
-________________________________________________
-
-________________________________________________

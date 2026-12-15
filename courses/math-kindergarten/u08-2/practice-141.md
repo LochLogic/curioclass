@@ -5,7 +5,7 @@ unit: 8.2
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: The first boundary wrongly holds one counter for ten; repair it with ten separate ones. Second panel supplies part labels and asks only for the total label. Show a completed equation afterward on the teacher display; no unknown-position equation is printed.
+teacher_note: The first boundary wrongly holds one counter for ten; repair it with ten separate ones. Second panel supplies part labels and asks only for the total label. Show a completed equation afterward on the teacher display; no unknown-position equation is printed. Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 141
 

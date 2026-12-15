@@ -12,7 +12,7 @@ Name: ____________________ Date: __________
 
 ## Day 88: independent work
 
-Compare one design across your small-flow and larger-flow records.
+Compare one design's dry-house counts when input changes from one cupful to two.
 
 Explain an improvement linked to that design's recorded evidence.
 
@@ -36,6 +36,7 @@ Teacher's improvement question: _________________________
 
 ## Day 90: revise in a second color
 
+Read your day 88 feedback. Revise your comparison and improvement beside the original.
 Keep original observations and the first explanation.
 
 Changed reasoning and evidence: _________________________

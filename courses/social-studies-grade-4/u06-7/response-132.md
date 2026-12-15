@@ -9,7 +9,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
-Use only your assigned fresh task. These cases are made up.
+Work alone on your assigned fresh task. These cases are made up.
 
 ## Dates
 
@@ -17,16 +17,15 @@ Records: 1920, 1940, 1950.
 
 ![New equal-year line](retry-line.svg)
 
-Place the records.
+Place the invented records at 1920, 1940 and 1950.
 
 ________________________________________________
 
 ## Public work
 
-One of the nine national justices decides a case. A governor leads a state.
-A town record dates a bridge repair.
+One of the nine national justices decides a case.
 
-Match the national worker to a building and branch.
+Match the fresh national worker to a building and branch.
 
 ________________________________________________
 
@@ -48,6 +47,6 @@ Orchard worker's note: I sell packing work and buy fruit.
 Packing business's note: We sell packed fruit and buy boxes.
 Independent freight note: Packed fruit left this morning.
 
-Explain both actors' exchanges using the freight note.
+Explain both orchard actors' exchanges using the freight notes.
 
 ________________________________________________

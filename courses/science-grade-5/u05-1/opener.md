@@ -20,9 +20,14 @@ Read each supplied invented record aloud as invented for practice.
 Never call a supplied estimate a classroom measurement.
 Separate teacher-only keys before making student copies.
 Every student may pass in public talk; use no child as the example of an error.
-Six 45-second public turns use 4.5 minutes of the five-minute Share part.
-Collect all thirty notes, but claim teacher listening only for the six heard.
-Cycle the class list over five meetings; partners use simultaneous 45-second turns.
+Day 85 opens with a first look and visible recall. Read every notice and move guesses back to questions.
+Only day 85 has a five-minute Share with up to six 45-second turns. Keep claims about speaking to those heard.
+On 86 scan every arrow before the climate work. Build a table of actions and observations for 87.
+On 87 start from that table and check both paths before individual predictions and partner defenses.
+On 88 check a signal for each affected system before children sort alone and compare in pairs.
+On teaching days every child shows a recall mark and answers the exit alone.
+Keep one repair within five Warm-up minutes. Select the second group from yesterday's papers for five minutes during On your own.
+If more than ten need the second contrast, give all affected children the marked example while meeting the priority group.
 Return all papers on the named day, using handbacks.csv and record.md.
 Initial ideas receive descriptive notes; later formative evidence uses the record's one scale.
 Use score-record.md for the separate 24-point assessment.
@@ -35,7 +40,7 @@ Review runoff (rain that runs over the ground) and key (a box that tells what ea
 Review climate as the range of usual weather over many years, including year-to-year changes.
 Review earlier system-model boundaries, data-graph labels and scale-proportion conventions.
 Directly explain any missing convention; earlier teaching is never presumed mastered.
-Review the question board and rotating-six routine, with the formative record stated above.
+Keep the question board and use the formative record for individual evidence.
 All held exits use their own new case. Never show covered exit/end/retry sheets as practice.
 
 ## Ideas and evidence
@@ -53,10 +58,11 @@ Introduce watershed (land draining to a common outlet) and low salt versus teste
 
 ## Materials and preparation
 
-Print anchor-records.md, anchor-landscape.svg, component-cards.md, action-strips.md,
-climate-support.md, ocean-cards.md and evidence-notes.md. Cut cards on their borders.
-Use one set per pair. Display the checked photograph link if available; no login is needed.
-Print only that day's held-exits.md block; put 88's third item in a student-page Exit box.
+Send family.md home on day 85. Prepare anchor-records.md with anchor-landscape.svg,
+component-cards.md, action-strips.md and individual evidence-notes.md. Cut the strips apart.
+Use one set per child for independent work. The climate sheet is on day 86 side 2.
+Keep ocean-cards.md out of practice. Print only today's block of held-exits.md.
+85 and 87 use the ticket alone. On 86 collect X86-1 with the profile and X86-2 on side 1. On 88 collect X88-1 with X88-2 and X88-3 on side 2.
 Before class name the separate teacher key. No equipment, plants or water are handled here.
 
 ## Errors and returns

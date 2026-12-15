@@ -7,6 +7,8 @@ credit: ours
 ---
 # Mid-unit sheet: three tasks
 
+Work alone. Leave a mark or words for each answer. Look for blank spaces before handing in your work.
+
 Printed per child: this sheet, one paper timeline strip (1500 to 1700, ten-year marks), the map of Europe, the Atlantic Ocean and North America, and the route map with dots for France and Quebec and a blank route line. Each child marks their own strip and maps.
 
 Print on one page. The teacher reads the directions aloud once. Pencil only. No talk. Every colony and voyage on this page is made up unless it says Champlain. The key is in key-day105.md.

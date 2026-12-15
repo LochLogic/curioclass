@@ -8,9 +8,9 @@ credit: ours
 
 # Day 93 parallel repair and revision
 
-Teacher use. Give each child at most two five-minute moves; preserve original scores.
-Four teacher visits take two minutes each, with two routing minutes, inside Targeted repair.
-Other children work on their paper. No public speaking queue.
+Give each child at most two five-minute moves; preserve original scores.
+Check every privately marked route against feedback. Redirect mismatches before Targeted repair.
+Stay with the largest group each round. Others use familiar guides and return individual papers.
 
 | Route | First five-minute move | Second move, if indicated |
 |---|---|---|

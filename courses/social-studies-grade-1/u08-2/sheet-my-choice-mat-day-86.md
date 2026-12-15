@@ -13,8 +13,10 @@ Name: ______________   Date: ______________
 |---|---|---|
 | (draw it) | (draw it) | (draw it) |
 
-I choose: ____________   What it costs (tokens): ______
+On your own. I choose ______. I get ______. It costs ______ tokens.
 
-What I give up (the next best thing): ____________
+Show two prices against 7 with dots. ____________
+
+Attach your drawing of what you give up.
 
 This mat is collected on day 87 and revised on day 88.

@@ -10,13 +10,13 @@ credit: All ours.
 # Existing display rehearsal
 
 Use the retained water-land model and its raw evidence.
-Partner A has one 45-second turn; partner B has one.
+First locate the evidence alone. Then each partner has one 45-second turn.
 Repeat after oral feedback; no new display draft or revision.
 
-[[s05-P91]]
+Keep the drawing as it is.
 
 Source locator: __________________
 
-Observation or feature: __________________
+Mark your source: actual / supplied T89
 
-Limit or open question: __________________
+Underline both positions on your copy. Keep unclear entries visible.

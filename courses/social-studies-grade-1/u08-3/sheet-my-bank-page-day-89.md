@@ -9,10 +9,12 @@ credit: ours
 
 Name: ______________   Date: ______________
 
-Draw what a bank does for a saver. Draw the saver's amount on a record card.
+On your own. Use the bank pictures.
 
-| The saver | The record | A loan, and what comes back |
-|---|---|---|
-| (draw) | (draw) | (draw) |
+| The saver | The loan going out |
+|---|---|
+| (draw) | (draw) |
+
+Attach your page with the record and what comes back.
 
 This page is collected on day 90, returned on day 91 and revised there.

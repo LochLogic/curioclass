@@ -13,13 +13,14 @@ Name: __________________ Date: __________
 
 Evidence: actual observation / supplied invented T89
 
-[[s05-P89]]
+**On your own after cleanup.** Use the task on your page.
 
 | View | Grain location | Flow direction | Clear or unclear? |
 | --- | --- | --- | --- |
 | Before pour | __________ | __________ | __________ |
 | After pour | __________ | __________ | __________ |
 | Retry, if needed | __________ | __________ | __________ |
+| Supplied T89 only | __________ | __________ | __________ |
 
 
 

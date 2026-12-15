@@ -21,4 +21,4 @@ Fish trips out of 10. One trip is one square on the squared paper.
 
 ## Your task
 
-Draw a bar graph. Then write a claim.
+Draw your own bar graph. Write a claim before comparing with a partner.
