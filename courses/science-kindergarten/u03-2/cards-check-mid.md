@@ -23,7 +23,7 @@ For a 20-minute period retain only the weather columns for the new sample. Remov
 ## Weather cards
 
 - **Record A.** Ten dated squares in two rows of five. Cloudy: 2, 3, 5, 6, 9, 10. Windy: 3, 4, 6, 7. Sunny: 1, 4, 7, 8. Three day pairs with morning and afternoon arrows: warmer, warmer, cooler. Two month rows of windy squares: seven and four.
-- **Record B.** Ten dated squares. Windy: 2, 4, 5, 8, 9. Cloudy: 1, 2, 5, 6, 8. Three day pairs: cooler, warmer, cooler. Two month rows of rainy squares: eight and five.
+- **Record B.** Ten dated squares in two rows of five. Windy: 2, 4, 5, 8, 9. Cloudy: 1, 2, 5, 6, 8. Sunny: 3, 7, 10. Three day pairs: cooler, warmer, cooler. Two month rows of rainy squares: eight and five.
 - **Credit line.** "Another class's record, invented for practice." Use only these invented records: the W keys are worked from them.
 
 ## Forecast cards

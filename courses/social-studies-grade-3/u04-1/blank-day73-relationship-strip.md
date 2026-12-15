@@ -11,9 +11,16 @@ Name: ______________________
 
 The question: ______________________
 
-| The source | Who made it | When | Was the maker there? | Primary or secondary |
+| The source | Who made it | When | Maker clue | Kind or gap |
 |---|---|---|---|---|
 | | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+| | | | | |
+
+Use four rows for the plant sources. Use six for the fair.
 
 The source shows ______, so ______.
 
