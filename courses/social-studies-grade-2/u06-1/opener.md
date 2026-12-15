@@ -13,7 +13,11 @@ Four days, 72 to 75, of 35 to 37 minutes. The unit asks: when people move to a n
 
 ## How the days run
 
-Each day opens with a short repair or retrieval, then teaching, a part for pairs where the rotating six are heard at the teacher's table (about 45 seconds each, one spoken ask), an exit ticket and a question-board turn. The teacher reads every card aloud. Children read labels of one to three words. No child is asked about their own home, family, money, religion or how they came here, and any child may pass. A pass is a full answer and is recorded as heard.
+Day 72 starts with Music Here and the grade 1 neighbor recall. Model Hana's examples, check every chart mark, then give each child eight Beck cards. Compare the streets on food and music. Day 73 checks missing topics before each child drafts four questions and an original one. Give written feedback. On day 74 scan every visitor mark as the teller speaks. Compare notes before each child revises. Send the optional home sheet.
+
+On day 75 check follow-ups with fingers. Give every child a fact sheet and private interview record. While children work alone, serve as teller for five groups of six. Allow 30 seconds to open, six 45-second exchanges with replies and ticks, then 24 seconds to move. That is 27 minutes. Each child records the four answers and their questions. A teller's pass is a full reply. A child can show a question privately. Reserve missing turns for day 76.
+
+Read every line aloud. Check the maker, date and place before reading each source. Keep unknowns unknown. Use one Warm-up repair when more than a third miss. Meet a smaller group during individual work. Everyone answers every exit part. Read the loose words aloud, allow private construction or signs and scan all responses before moving on. Keep separate marks on the record sheet. A child may pass in public. No child reports on family, money, beliefs or personal moves.
 
 ## The ideas, at an adult's level
 
