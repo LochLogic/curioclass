@@ -8,7 +8,7 @@ credit: ours
 
 # Surroundings word cards (day 47)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 Six word cards, each with a small line drawing.
 

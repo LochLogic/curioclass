@@ -5,6 +5,7 @@ unit: 6.1
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use once in place of the student picture if needed. Check that every child restores the single missed visit during On your own. Sweep the rows again for any gap.
 ---
 # Practice 104
 

@@ -13,7 +13,13 @@ Four days, 48 to 51, of 35 to 36 minutes. The unit asks: why do countries need e
 
 ## How the days run
 
-Each day opens with a repair or a retrieval, then a short teaching part, a part for the children to work with, the day's rotating six heard at the teacher's table, a question-board turn and a one-picture exit. The teacher reads every card, caption and prompt aloud. Children read labels of one to three words.
+Warm-up makes recall visible with gestures, raised cards or fingers on pictures. Teach models the move, then Together stops for every response. Scan map keys on day 48, flag verdicts and country features on 49, election cards and the Japan diagram on 50, then credits and event dates on 51. Trace missed evidence back to the relevant part of the source and have everyone try again.
+
+Give each child the source and paper for On your own. Use one repair of up to five minutes in Warm-up when more than a third missed. Pull one flexible group for remaining needs during independent work. Partners compare evidence and return to the question board. Keep day 51 drafts with all four feedback rows for revision.
+
+Read all captions, directions and prompts aloud. Give children just the pictures and labels. Keep adult notes and keys separate. A missing picture can be sketched from its description before class. Copy the same features and key on each child's paper. Use enlarged or raised outlines, described pictures and pointing as needed.
+
+At Exit ticket give only today's card, one per child. It replaces the separate slip. Read one ask at a time. Children decide alone, show together and hold until you have scanned each row. Note errors before moving on. Collect every card. Budget 30 seconds per card after class, 15 minutes for 30. Allow a child to pass in public talk and show privately instead.
 
 ## The ideas, at an adult's level
 

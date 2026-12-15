@@ -7,7 +7,7 @@ credit: ours; Contribution Card and Eastern Band Notice in our words from the pa
 ---
 # Exit cards, days 83 to 85
 
-Print "made up, for practice" in small letters on the made-up card. Plain black line on white. Each answer is written, drawn or spoken.
+Print "made up, for practice" in small letters on the made-up card. Plain black line on white. Keep today's source covered until the exit. Give each child the source with the half slip. Read once. Everyone writes, draws or marks independently at the same time. Use one answer space per prompt.
 
 ## Day 83: Contribution Card
 
@@ -22,8 +22,8 @@ Ask 2: Contribution Card. Name the source that shows it.
 
 On 16 April 2025 the Eastern Band of Cherokee Indians posted a notice. Principal Chief Michell Hicks and other tribal leaders went to Raleigh. They met the governor, state officials and lawmakers. They spoke for the tribe's priorities. The notice says they want to stay in touch at state and federal levels.
 
-Ask 1: Eastern Band Notice. What shows the Eastern Band is acting as a government?
-Ask 2: Eastern Band Notice. How do the Eastern Band and North Carolina's state government work with each other?
+Ask 1: What shows the Eastern Band acting as a government?
+Ask 2: How do the tribal and state governments work together?
 
 ## Day 85: Boat Photo and Harbor Note, made up, for practice
 

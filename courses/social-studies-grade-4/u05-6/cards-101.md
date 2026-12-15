@@ -7,7 +7,7 @@ credit: All ours.
 ---
 # Day 101 teaching cards
 
-Keep recall sets separate. Dates: independence 1836; annexation 1845; war 1846 to 1848. Vehicles: wagon, boat, train. Meanings: coercion denies choice; division here means disagreement over slavery. Check each set before changing sets.
+Keep recall sets separate. Dates: independence 1836; annexation 1845; war 1846 to 1848. Vehicles: wagon, boat, train. Meanings: coercion denies choice; division here means disagreement over slavery. Check each date in Together. Keep both other sets covered in turn until children finish them alone. Verify one set at a time in Partners.
 
 Source: [Ramón A. Gutiérrez, Empires Wars Revolutions](https://www.nps.gov/articles/latinothemeempires.htm). Facts summarized in original words; no source images or wording reproduced.
 

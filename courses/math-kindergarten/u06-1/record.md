@@ -11,11 +11,11 @@ rows: 30
 
 Teacher only. One scale: shown, shown with help, not yet seen. Pending belongs in follow-up scheduling, not the scale. A blank heard date means no oral evidence. Preserve initial work, ordinary access, mathematical help, written feedback and later revision separately. Formation is not inferred from dictated quantities.
 
-All thirty submit paper each teaching day. Exit roster rotates six: 1-6 on days 104/109/114, 7-12 on 105/110/115, 13-18 on 106/111/116, 19-24 on 107/112/117, 25-30 on 108/113/118. On days 106, 110 and 117 hear the first three for panel a and last three for panel b. Paper-only explanations may establish mathematical content, never unheard wording. Follow-up for unheard sequence/name: assigned final conference days 115-118 gives fresh evidence for its domain; any component still not observed remains pending for response days 120/121. Do not copy a new finding into an old unheard exit.
+All thirty submit paper each teaching day. Only the talk sample rotates. Hear 1-6 on days 104/109/114, 7-12 on 105/110/115, 13-18 on 106/111/116, 19-24 on 107/112/117, 25-30 on 108/113/118. On days 106, 110 and 117 hear the first three for panel a and last three for panel b. Paper-only explanations may establish mathematical content, never unheard wording. Follow-up for unheard sequence/name: assigned final conference days 115-118 gives fresh evidence for its domain; any component still not observed remains pending for response days 120/121. Do not copy a new finding into an old unheard exit.
 
-The teen naming ask requests only the usual name; its two-part record comes from day 116 paper. Q114 uses five centers minutes and six 45-second observations on day 114, replacing ordinary practice turns.
+At the conference the naming ask takes only the usual name. Day 116 paper supplies the split. At the day 110 exit all mark both a quantity label and the two parts. Q114 uses five centers minutes and six 45-second observations on day 114, replacing ordinary practice turns.
 
-Each combined final conference is four separate 45-second asks, three minutes per child. Eight/eight/eight/six children use 24/24/24/18 minutes inside 28-minute centers. No secure domain is repeated. Paper is 16 minutes on day 115, 16 on day 116, eight on day 117. Reserve after-class written feedback time: 60, 60, 30, 30 teacher minutes on days 115-118. Give five minutes in Connected work on days 116 to 118 and ten in Feedback revision on day 119. Give each child private feedback only after the spoken responses linked to that paper. Keep papers out of view of other children through the last conference. Unfinished evidence is not inferred from a peer.
+Each combined final conference is four separate 45-second asks, three minutes per child. Eight/eight/eight/six children use 24/24/24/18 minutes inside 28-minute centers. No secure domain is repeated. Paper is 16 minutes on day 115, 16 on day 116, eight on day 117. Reserve after-class written feedback time: 60, 60, 30, 30 teacher minutes on days 115-118. Give five minutes at the start of On your own counting centers on days 115 to 118 and ten in Feedback revision on day 119. Give each child private feedback only after the spoken responses linked to that paper. Keep papers out of view of other children through the last conference. Unfinished evidence is not inferred from a peer.
 
 | Roster | Name | Assigned conference | Heard exit date/component | Access | Pending follow-up |
 |---|---|---|---|---|---|
@@ -49,6 +49,14 @@ Each combined final conference is four separate 45-second asks, three minutes pe
 | 28 | __________________ | 118 | __________________ | __________ | __________ |
 | 29 | __________________ | 118 | __________________ | __________ | __________ |
 | 30 | __________________ | 118 | __________________ | __________ | __________ |
+
+## Daily feedback groups
+
+Scan every count record and each Together response. After the paper exit choose the next groups from observed errors. Keep the listening roster separate. Copy a line each day.
+
+| Day | Warm-up repair | On your own group | Retry seen | Still pending |
+|---|---|---|---|---|
+| | | | | |
 
 ## Model observations
 

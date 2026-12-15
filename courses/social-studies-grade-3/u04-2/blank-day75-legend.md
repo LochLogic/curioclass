@@ -15,6 +15,8 @@ Name: ______________________
 | [#] (square) | A place named on the nation's page today, such as its offices. It is one place, not the whole homeland. |
 | - - - - (dashed line) | A state border. It is another map. |
 
+Show each mark as you trace the key.
+
 The shading shows ______; the square shows ______.
 
 I can find it because the legend says ______________________

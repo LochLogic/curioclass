@@ -7,14 +7,34 @@ credit: ours
 ---
 # Exit cards, days 57 to 61
 
-Say aloud each time: "This card is made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading. Every exit is one ask; read each paper card aloud twice before the children write; a spoken card is shown first at the child's own turn at the table. Answers and wrong answers are in items.csv and wrongs.csv, not here.
+Cut by day. Keep each card covered until its turn. Use these as display masters. Read or show the stimulus once for the class, repeating as directed. Use the printed exit slip or student page for written answers and the speaking slip for oral records. Keep device cards private. Collect one named response per child. Use the day key for each part.
 
-- **Day 57 (s02-X57v2), spoken, three children.** No card: the teacher shows page 8 of the frog book (items.csv).
-- **Day 57 (s02-X57b), paper, every child.** This card is invented for practice. Strip, from the Tullo frog book, page 21: "A Tullo frog has webbed back feet. It lives in tall grass at a pond's edge. When a hungry bird comes near, it dives under the water." Ask: Write the fact that belongs under habitat as a brief note, with its source.
-- **Day 58 (s02-X58v2), spoken, three children.** No card: the teacher shows page 11 of the frog book.
-- **Day 58 (s02-X58bv2), paper, every child.** The day 58 strip is the slip itself: it prints four page 11 sentences from the frog book (items.csv), not invented.
-- **Day 59 (s02-X59v2), paper.** The day 59 strip is the slip itself; children reread page 12 of the frog book (items.csv).
-- **Day 60 (s02-X60), spoken, three children.** This card is invented for practice. The strip comes from the river frog book, page 9, heading Home. Strip: "River frogs lay eggs in slow, shallow water at the river's edge. The tadpoles hide among the stones." Ask: Say one question about river frogs that this strip answers.
-- **Day 60 (s02-X60b), paper, every child.** This card is invented for practice. The strip comes from the river frog book, page 9, heading Home. Strip: "River frogs lay eggs in slow, shallow water at the river's edge. The tadpoles hide among the stones." Ask: Fill a note card with a brief note from the strip. Give its box and the label river frog book, p. 9.
-- **Day 61 (s02-X61v2), spoken, three children.** No card: the teacher shows the frog book's contents (items.csv).
-- **Day 61 (s02-X61b), paper, every child.** This card is invented for practice. Request: where a chorus frog lays its eggs. The strip comes from a wildlife page, heading Habitat. Strip: "A chorus frog lays eggs in cool, shallow pools in the woods." Ask: Fill a note card for the request. Give its box and the label wildlife page, Habitat.
+Prepare answers alone. For spoken parts take turns in pairs. Write the speaker’s key words without hints. Have the speaker check the record.
+
+## Day 57
+
+**Say (s02-X57v2).** Show page 8, the Eyes paragraph, and read it aloud twice. Ask: Say which words belong under habitat.
+
+**Write (s02-X57b).** Invented for practice. Strip, from the Tullo frog book, page 21: "A Tullo frog has webbed back feet. It lives in tall grass at a pond's edge. When a hungry bird comes near, it dives under the water." Ask: Write the fact that belongs under habitat as a brief note, with its source.
+
+## Day 58
+
+**Say (s02-X58v2).** Show page 11: "Its green color blends into the leaves around it. This makes it hard to see." Read it twice. Ask: Say what blends into means.
+
+**Write (s02-X58bv2).** Page 11: "Scientists tell glass frogs apart in many ways. One way is to look at the bones. In the grainy Cochran frog, the bones are dark green. In some other glass frogs, the bones are white." Write what tell apart means.
+
+## Day 59
+
+**Write (s02-X59v2).** Reread the first paragraph on page 12. Write how the leaf helps the eggs. Use because.
+
+## Day 60
+
+**Say (s02-X60).** Invented for practice. The strip comes from the river frog book, page 9, heading Home. Strip: "River frogs lay eggs in slow, shallow water at the river's edge. The tadpoles hide among the stones." Ask: Say one question about river frogs that this strip answers.
+
+**Write (s02-X60b).** Fill a note card with a brief note from the strip. Give its box and the label river frog book, p. 9.
+
+## Day 61
+
+**Say (s02-X61v2).** Request: how toad eggs look. Show the frog book's contents. Ask: Say which section you open first.
+
+**Write (s02-X61b).** Invented for practice. Request: where a chorus frog lays its eggs. The strip comes from a wildlife page, heading Habitat. Strip: "A chorus frog lays eggs in cool, shallow pools in the woods." Ask: Fill a note card for the request. Give its box and the label wildlife page, Habitat.

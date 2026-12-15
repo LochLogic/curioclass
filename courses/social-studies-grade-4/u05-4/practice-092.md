@@ -7,20 +7,32 @@ credit: All ours.
 ---
 # Day 92 practice
 
-1. [[s05-P92-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P92-R]]
 
-2. [[s05-P92-2]]
+[[s05-F92-1]]
 
-__________________________________________________
+**Teach.** Follow the example on your page.
 
-__________________________________________________
+[[s05-K92-1]]
 
-3. [[s05-P92-3]]
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-P92-2]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
+
+[[s05-F92-2]]
+
+[[s05-P92-1]]
+
+[[s05-P92-3]]
+
+[[s05-P92-4]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.
