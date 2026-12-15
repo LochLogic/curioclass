@@ -13,7 +13,11 @@ For three days the class finishes book 1 and starts book 2. Children place each 
 
 ## How the days run
 
-Each day is 90 minutes. Day 91 teaches the arc with a worked chapter. Day 92 is a check: skills retrieval only, chapter 12 read alone, items on a printed passage and on the chapter, silent verification. Day 93 returns the packet, repairs one error in the whole class and in small groups, reads the first chapter of book 2 and starts a two-column opening chart.
+Skills takes 30 minutes and Unit takes 60. On 91 hear the next 12 for 45 seconds each while classmates draw arcs. Hear the last six on 92 during log reading. Keep chapter 12 private. On 93 return the packet and compare the openings.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
 
 ## The ideas, at an adult's level
 
@@ -25,12 +29,12 @@ Each day is 90 minutes. Day 91 teaches the arc with a worked chapter. Day 92 is 
 
 ## The errors, in plain words
 
-- **B:** Reverses the order of linked parts. Repair: Number the earlier cause before the later change. 5 minutes, next day's opening repair.
-- **C:** States a trait without an action or consequence. Repair: Draw action to result, then name the supported trait. 5 minutes, next day's opening repair.
-- **E:** Attributes one person's view to another. Repair: Label whose words express each judgment. 5 minutes, next day's opening repair.
-- **AC:** Reads without explaining the text's meaning. Repair: Reread to answer one literal question from the words. 5 minutes, next day's opening repair.
-- **A:** Invents evidence absent from the text. Repair: Underline a supporting sentence before answering. 5 minutes, next day's opening repair.
-- **F:** Gives similarities without differences. Repair: Add a contrasting detail in each comparison dimension. 5 minutes, next day's opening repair.
+- **B:** Reverses the order of linked parts. Repair: Number the earlier cause before the later change. Use the next Unit warm-up or solo group.
+- **C:** States a trait without an action or consequence. Repair: Draw action to result, then name the supported trait. Use the next Unit warm-up or solo group.
+- **E:** Attributes one person's view to another. Repair: Label whose words express each judgment. Use the next Unit warm-up or solo group.
+- **AC:** Reads without explaining the text's meaning. Repair: Reread to answer one literal question from the words. Use the next Unit warm-up or solo group.
+- **A:** Invents evidence absent from the text. Repair: Underline a supporting sentence before answering. Use the next Unit warm-up or solo group.
+- **F:** Gives similarities without differences. Repair: Add a contrasting detail in each comparison dimension. Use the next Unit warm-up or solo group.
 
 ## Marking
 

@@ -13,7 +13,11 @@ For four days the class reads chapters 2 to 5 of book 2 and compares them with b
 
 ## How the days run
 
-Each day is 90 minutes. Days 94 and 97 are partner-rereading days. Day 95 replaces the main writing with one episode, written alone in one sitting. Day 96 starts a second episode, the longer task of the section, and finishes it as the day's exit. Day 97 closes the maps and the recount.
+Skills takes 30 minutes and Unit takes 60. Keep both maps. Return N04 during solo work on 96. Its new episode N08 takes 13 minutes followed by two for the comparison box. Collect the full recount on 97.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
 
 ## The ideas, at an adult's level
 
@@ -25,11 +29,11 @@ Each day is 90 minutes. Days 94 and 97 are partner-rereading days. Day 95 replac
 
 ## The errors, in plain words
 
-- **F:** Gives similarities without differences. Repair: Add a contrasting detail in each comparison dimension. 5 minutes, next day's opening repair.
-- **G:** Treats a single event as a theme. Repair: Explain what the event suggests beyond itself. 5 minutes, next day's opening repair.
-- **S:** Begins a narrative without an identifiable situation. Repair: Name who is where when the problem opens. 5 minutes, next day's opening repair.
-- **U:** Uses a time word that reverses intended order. Repair: Place the two events on an arrow before choosing the link. 5 minutes, next day's opening repair.
-- **V:** Ends by opening an unrelated problem. Repair: Close the consequence of the scene's existing action. 5 minutes, next day's opening repair.
+- **F:** Gives similarities without differences. Repair: Add a contrasting detail in each comparison dimension. Use the next Unit warm-up or solo group.
+- **G:** Treats a single event as a theme. Repair: Explain what the event suggests beyond itself. Use the next Unit warm-up or solo group.
+- **S:** Begins a narrative without an identifiable situation. Repair: Name who is where when the problem opens. Use the next Unit warm-up or solo group.
+- **U:** Uses a time word that reverses intended order. Repair: Place the two events on an arrow before choosing the link. Use the next Unit warm-up or solo group.
+- **V:** Ends by opening an unrelated problem. Repair: Close the consequence of the scene's existing action. Use the next Unit warm-up or solo group.
 
 ## Marking
 
