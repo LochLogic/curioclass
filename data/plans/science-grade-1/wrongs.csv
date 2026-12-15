@@ -395,3 +395,15 @@ s03-P24-4,Says only that they look alike.,,,x,Name or point to the feature behin
 s03-P25-1,Says the different patches rule out a cat.,,,B,A difference does not erase the matching ears.
 s03-P25-2,Chooses MY2 on the left.,,,x,Reset both bases and compare tips.
 s03-P25-3,Shows only the young and leaves out the adults.,,,x,Check both pairs of the chosen kind before adding the other case.
+s05-P38-1,Traces backward from the later look.,,,x,Reverse order. Show the first look again.
+s05-P39-1,Signals the shut bag.,,,x,Trace the opening beside the closed bag.
+s05-P40-1,Says the book light needs another lamp.,,,B,Compare the glow at the edge with the light off and on.
+s05-P41-1,Says waiting with the case shut will show the sticker.,,,A,Contrast the change in the lid with elapsed time.
+s05-P42-1,Says the bike light needs another lamp.,,,B,Trace the glow with the drawer still shut.
+s05-P43-1,Says the toy appears after waiting in the shut chest.,,,A,Trace the change at the lid.
+s05-P43-2,Points to the ball as if it changed.,,,x,Trace the same ball from the same start.
+s05-P43-3,Points only to the starting mark.,,,x,Trace from start to each stop.
+s05-P43-4,Points to the uncovered toy.,,,x,Lay a card above the toy and trace the shade.
+s05-P44-1,Chooses the flashlight that moves for each piece.,,,E,Trace the taped position and switch only the piece.
+s05-P45-1,Points to the side screen as evidence of light passing through.,,,C,Compare the dark rear screen with the bright side screen.
+s05-P45-2,Shows seven for every group.,,,x,Count one group at a time.

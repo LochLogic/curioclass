@@ -13,7 +13,15 @@ Three days, 75 to 77, of 30 minutes. Day 75: what makes a good community member.
 
 ## How the days run
 
-Day 75: action routine (3), warm-up and repair (4), a quality needs a detail (8), a second story (6), our own action (4), exit (5). Day 76: action routine (3), warm-up and repair (3), a library founder (6), neighbors over time (5), a short record of a helper (4), supported work (5), exit (4). Day 77: action routine (3), warm-up and repair (4), near, region, far (6), two packets (8), people there already help (4), exit (5). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+Read each case and prompt aloud. Check every visible response before moving on. When more than a third miss the same point, use the next Warm-up for one repair. For fewer misses, meet that group during On your own. During work, hear optional private explanations from the six listed on the record sheet, up to 20 seconds each within two minutes. Give repairs, dictation and supervision priority. Keep this talk separate from the exit.
+
+- **Day 75.** Warm-up: safe steps (4), Teach: a deed and a quality (8), Together: reading buddies and news (6), On your own: judge our action (6), Partners: point to the evidence (2), Exit ticket (4). Show: cards.
+
+- **Day 76.** Warm-up: deeds (3), Teach: a library founder (8), Together: paths and helpers (7), On your own: time and judgment (8), Exit ticket (4). Show: cards.
+
+- **Day 77.** Warm-up: what stayed (4), Teach: three places (7), Together: two packets (7), On your own: people there (6), Partners: compare efforts (2), Exit ticket (4). Show: fingers.
+
+On exit days use the picture guide and one ticket per child. Read each oral prompt to everyone. Keep loose pictures face down until the signal. Scan one row at a time while everyone holds the answer. Scan every answer, including the evidence shown for a spoken question. Mark after class, 30 tickets at ten seconds each, five minutes. Keep the teacher keys apart.
 
 ## The ideas, at an adult's level
 

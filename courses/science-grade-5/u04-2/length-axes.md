@@ -9,6 +9,8 @@ credit: All ours.
 
 # Hourly length-only graph
 
+After showing the pencil bars, work alone.
+
 [[s04-P68-bars]]
 
 ________________________________________________________________

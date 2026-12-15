@@ -7,7 +7,7 @@ credit: ours; the Cherokee, Penobscot and Navajo cards are the class's earlier c
 ---
 # Day 87: review card sets, fronts only
 
-Four rounds of six minutes. Tables hold at most eight children. Pairs use these self-checking cards, with the answer face down (the backs are in key-day87-review.md, a separate piece). All cases are new; none is in an exit or in the day 88 packet.
+Show each answer on paper for rounds 1 and 2. Work alone for rounds 3 and 4. Then compare your evidence with a partner.
 
 ## Round 1: the nations
 
@@ -21,13 +21,18 @@ Four rounds of six minutes. Tables hold at most eight children. Pairs use these 
 - Ferry Poster. Printed before the first day by the ferry company.
 - Town History. Written in 2015 by a historian who was not there.
 
-For each card say: primary or secondary, and why.
+Show a kind and a maker clue for each. Mark a gap if it cannot tell.
 
 ## Round 3: the map
 
-**Reedham Card, made up, for practice.** In the made-up town of Reedham, people cut reeds at a marsh each spring. The town craft shop makes baskets from the reeds.
+**Reedham Card, made up, for practice.** In Reedham, homes stand by a marsh. People cut reeds there each spring. The town craft shop makes baskets from the reeds.
 
-Write one chain: People ______, so they lived near ______.
+Trace the key. Write one chain on your page. People ______, so ______.
+
+```
+~~ marsh     [ ] craft shop     . homes
+~~   . .      [ ]
+```
 
 ## Round 4: what we gave and how we govern
 

@@ -21,12 +21,16 @@ Output: ______ Patch: ______ Ambient light/method: ______
 
 Retry contrast once. Retain unclear; label supplied records separately.
 
+Day 75. Work alone after the comparison.
+
 [[s04-P75-actual]]
 
 ________________________________________________________________
 [[s04-P75-control]]
 
 ________________________________________________________________
+Day 76. Show a fixed condition before the comparison. Then work alone.
+
 [[s04-P76-audit]]
 
 ________________________________________________________________

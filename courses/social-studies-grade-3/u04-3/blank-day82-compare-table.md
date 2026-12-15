@@ -7,6 +7,8 @@ credit: ours
 ---
 # Compare table
 
+Work alone with your cards.
+
 Name: ______________________
 
 | | The nation I picked from our region | The other nation I picked |
@@ -17,7 +19,7 @@ Name: ______________________
 | One thing the same | | |
 | One thing different | | |
 
-My sentence: ______________________
+Write your sentence once on your own page.
 
 Do not write about all nations. Write about these two.
 
