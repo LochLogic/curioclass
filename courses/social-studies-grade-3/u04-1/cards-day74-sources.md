@@ -17,6 +17,6 @@ The question for all four cards: "How do these sources show Native people's use 
 
 **Card 4. Textbook page.** Written for Curio Class on 15 November 2026. It says: "Makah basket maker Norma Hottowe Pendleton used cedar bark. Menominee people had wild rice in the fall, Grignon says. These are different uses of plants." This page looks back at the other three cards. It was not made by anyone in them.
 
-Children match each card to its maker and year, then say what each card can and cannot tell.
+Show the kind and maker clue on paper for each card. Sort alone on your strip. Then compare what each source can and cannot tell with a partner.
 
 <!-- keyread: choices s04-P74b (each answer is a line children choose among or quote; nothing marks it) -->

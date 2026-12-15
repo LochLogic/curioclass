@@ -13,4 +13,4 @@ Print "made up, for practice" at the bottom of each card.
 
 **Record 2.** A note. It says: "We planted three pots today." Made by: Ms. Lee, a teacher. Date: 12 March.
 
-Cards for pairs. Pairs say who made each, when, and what the two agree on.
+Write the makers, date and shared detail on your own page. Show each answer.
