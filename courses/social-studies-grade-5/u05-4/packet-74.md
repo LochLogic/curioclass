@@ -23,7 +23,7 @@ Chart 74 Invented for practice
 7. Neighbors request federal jury, $50 common-law debt.  
 8. Huge bail for a minor offense.  
 9. Unlisted right declared lost.  
-10. Congress sets town library hours without delegated power.  
+10. Congress sets a town library's hours.  
 
 Amendment summaries
 
