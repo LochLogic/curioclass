@@ -10,6 +10,8 @@ credit: All ours.
 
 Teacher only. Open privately before class; never display or include in student print packets. One marking scale: shown, shown with help, not yet seen. Record access and mathematical help separately.
 
+Use the marks from every child for the guided check. If a response misses the action, model it again and check every retry before releasing the class. Keep these corrections separate from the sealed exit. Read one exit stem aloud, collect a paper from each child and allow fifteen minutes to review thirty papers. Record only words heard.
+
 ## s08-X140
 
 Draw your plan for one number-book page about this shelf.
@@ -336,7 +338,7 @@ Check the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -346,7 +348,7 @@ Check the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -356,7 +358,7 @@ Check the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -366,7 +368,7 @@ Check the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -376,7 +378,7 @@ Check the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -386,7 +388,7 @@ Check the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -766,7 +768,7 @@ Repair this supplied moved-region label.
 
 Key: 3; four disks with one stored leave three.
 
-Look for: Supplied four disks, one crossed out/separate moved region, incorrect remainder five. Restore three remaining; stored one is not another arrival. Use only if C observed, instead of L repair.
+Look for: Supplied four disks, one crossed out/separate moved region, incorrect remainder five. Restore three remaining; stored one is not another arrival. Use for observed C during On your own, separately from L in Warm-up.
 
 Shown: 3; four disks with one stored leave three. | Shown with help: correct after a mathematical prompt. | Not yet seen: Joins stored one to four, writes five.
 

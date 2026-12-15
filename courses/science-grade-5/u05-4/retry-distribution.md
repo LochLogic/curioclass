@@ -15,7 +15,7 @@ Assigned fresh retry only. This record is invented for practice.
 
 [[s05-R99-distribution]]
 
-![Blank fresh-drawer axes](retry-axes.svg)
+Use the covered axes on Side 2. Return this slip with your page.
 
 
 

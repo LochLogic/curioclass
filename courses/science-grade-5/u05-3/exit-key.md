@@ -12,6 +12,7 @@ audience: teacher
 
 Teacher only. Before class, separate this file from student copies.
 Read each record headed invented aloud as invented for practice.
+Check each child's independent paper. Collect the map on 92 and the archive displays on 93 and 94. On 95 collect the X95-1 bars with the X95-2 Exit box.
 
 ## s05-X92
 
