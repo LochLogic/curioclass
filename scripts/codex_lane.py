@@ -96,7 +96,7 @@ _hp = LANES.pop('health-pe')      # health and PE share a ledger subject but run
 LANES['health'] = [c for c in _hp if c.startswith('health-')]
 LANES['physical-education'] = [c for c in _hp if c.startswith('physical-education-')]
 # Courses whose section plans and data are green: the lane writes only their days, key prep and key reads
-DAYS_ONLY = {'social-studies-grade-4', 'social-studies-grade-5'}
+DAYS_ONLY = set()   # was SS 4-5 (sections green); emptied 2026-12-15: SS 5's plans are re-timed to kit 20 before its days
 PLAN_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'TEXT', 'TEXT2'}
 GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -> coursegen and ledger subject
 CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
@@ -108,6 +108,12 @@ PROBE_EVERY = 3600    # while every lane waits, one tiny Codex call an hour refr
                       # reset (not at the logged resets_at) is seen within the hour
 FROZEN_FILE = LANES_DIR / 'FROZEN'     # run with the kit frozen: retool stops log for later and do not wait
 CLEARED = ROOT / 'data' / 'lanes' / 'cleared.txt'   # keys the cloud lead clears by a merged PR (one key a line)
+# Reassessment stops (docs/courses/ENGINES.md, "Reassessment gates"; Lemay 2026-12-14/15). A core lane stops at R2 once it
+# has begun the days of R2_UNITS units under this kit; a non-core lane stops once it has written PROOF_UNITS unit(s), its
+# subject's proof. The lane waits on r2:<lane> or proof:<lane> until that key is in data/lanes/cleared.txt on main.
+CORE_LANES = {'math', 'science', 'social-studies', 'ela'}
+R2_UNITS = int(os.environ.get('CURIO_R2_UNITS', '2'))
+PROOF_UNITS = int(os.environ.get('CURIO_PROOF_UNITS', '1'))
 DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-studies-grade-4',
            'social-studies-grade-5', 'english-language-arts-grade-4'}
 CODEX_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'KEY', 'DAY', 'CHECKS', 'SAMPLE-READ', 'CLEANUP', 'TEXT',
@@ -271,6 +277,59 @@ class Lane:
     def started(self, course):
         """True once this lane has a queue or a done mark for the course (work it began stays its own)."""
         return (self.dir / course / 'queue.txt').exists() or any(k.startswith(course + ':') for k in self.done())
+
+    def retire_old_queue(self, course):
+        """A course queue made under an older KIT-VERSION is set aside with its done marks (to <course>-kit<N>/ and
+        done-kit<N>.txt), so the course starts again under the current kit; fill mode then keeps every written day
+        (Lemay 2026-12-15: no lane rewrites a written day; sections and days follow KIT-VERSION 20)."""
+        q = self.dir / course / 'queue.txt'
+        old, cur = queue_kit(q), kit_now()
+        if old is None or cur is None or old >= cur:
+            return
+        dest = self.dir / ('%s-kit%d' % (course, old))
+        if dest.exists():
+            dest = self.dir / ('%s-kit%d-%s' % (course, old, time.strftime('%Y%m%d-%H%M%S')))
+        (self.dir / course).rename(dest)
+        p = self.dir / 'done.txt'
+        if p.exists():
+            lines = p.read_text(encoding='utf-8').splitlines()
+            mine = [k for k in lines if k.startswith(course + ':')]
+            with open(self.dir / ('done-kit%d.txt' % old), 'a', encoding='utf-8') as f:
+                f.write(''.join(k + '\n' for k in mine))
+            p.write_text(''.join(k + '\n' for k in lines if not k.startswith(course + ':')), encoding='utf-8')
+        f = self.dir / ('%s.fill' % course)
+        if f.exists():
+            f.unlink()
+        self.log('%s: queue was made under KIT-VERSION %d, now %d; set aside in %s, the course starts again'
+                 % (course, old, cur, dest.name))
+
+    def reassess_key(self):
+        return ('r2:%s' if self.subj in CORE_LANES else 'proof:%s') % self.subj
+
+    def reassess_wait(self, course, step):
+        """Before a unit's DATA or DAY job: once this lane has begun R2_UNITS (core) or PROOF_UNITS (non-core) units
+        under this kit, a further unit waits until the lead clears r2:<lane> / proof:<lane> on main. Units already begun
+        go on (their days, key prep and key read). False when stopped."""
+        key = self.reassess_key()
+        units = step_units(step)
+        if not units or key in self.done():
+            return True
+        f = self.dir / 'reassess-units.txt'
+        have = f.read_text(encoding='utf-8').split() if f.exists() else []
+        tag = '%s:u%d' % (course, units[0])
+        if tag in have:
+            return True
+        n = R2_UNITS if self.subj in CORE_LANES else PROOF_UNITS
+        if len(have) >= n:
+            why = ('%s gate: this lane has written its first %d unit(s) under KIT-VERSION %s (%s). Lemay reads the '
+                   'reassessment first (docs/courses/ENGINES.md, "Reassessment gates"); the lead then adds %s to '
+                   'data/lanes/cleared.txt.' % ('R2' if self.subj in CORE_LANES else 'Proof', n, kit_now(),
+                                                 ', '.join(have), key))
+            if not self.wait_for_lead(key, why):
+                return False
+        with open(f, 'a', encoding='utf-8') as h:
+            h.write(tag + '\n')
+        return True
 
     def resume_waiting(self):
         """A restarted lane honours a lead stop the last run left open (Dec 12: science restarted past a pileup
@@ -624,6 +683,13 @@ class Lane:
             if any('-' in w and w not in KIND_WORDS for w in only) and course not in only:   # ONLY may also name the courses to run
                 self.log('ONLY names no %s; skipped' % course)
                 continue
+            skip = self.dir / 'SKIP'
+            if skip.exists() and course in skip.read_text(encoding='utf-8').split():
+                # build/lanes/<lane>/SKIP names courses another worker holds (2026-12-15: math grade 1, held by its
+                # cloud thread); the lane passes over them and climbs on
+                self.log('%s is named in SKIP; passed over' % course)
+                continue
+            self.retire_old_queue(course)
             fill = None
             if not self.started(course) and has_days(course):
                 # Lemay 2026-12-12: lanes never rewrite days that exist (the waterfall run rewrote signed-off science K
@@ -688,6 +754,8 @@ class Lane:
                 if course in DAYS_ONLY and (kind in PLAN_KINDS or (kind == 'LEAD' and step['detail'].startswith(
                         ('after plan fix', 'BUILD section skeletons', 'MERGE texts')))):
                     continue
+                if kind in ('DATA', 'DAY') and not self.reassess_wait(course, step):
+                    return
                 if kind == 'LEAD' and step['detail'].startswith('subject close'):
                     # the queue is made one course at a time, so every course ends with this line; it is the lead's
                     # step only after the lane's last course
@@ -771,6 +839,9 @@ class Lane:
                     text += FILL_NOTE.format(course=course, days=' '.join(str(d) for d in sorted(fill_days(course, step, fill))))
                 elif has_earlier_work(course) and kind in MAKE_KINDS:
                     text += REVISE.format(course=course)
+                retime = retime_sections(course, step, fill if fill is not None else missing_days(course))
+                if retime:
+                    text += RETIME_NOTE.format(course=course, files=', '.join(retime))
                 text += NO_BROWSER + python_note() + (KEY_NOTE if kind == 'KEY' else DAY_NOTE if kind == 'DAY' else '')
                 text += packet(course, kind, step['detail'])
                 if kind == 'DATA':
@@ -939,10 +1010,57 @@ def units_green(course):
 FILL_NOTE = """
 
 Note from the runner (it wins over the job above where they differ): course {course} is being filled in. Days that
-already have files are kept as they are: never rewrite, renumber or restyle an existing day file, section plan or
-shared piece; reads will judge them. Write only what these days need: {days}. Where your job's text asks you to
-write or revise something that already exists, leave it and list it in your last message instead.
+already have files are kept as they are: never rewrite, renumber or restyle an existing day file, the section plan of
+a written day, or a shared piece a written day uses; reads will judge them. Write only what these days need: {days}.
+Where your job's text asks you to write or revise something that already exists, leave it and list it in your last
+message instead (the section plans named in a re-time note below are the one exception).
 """
+RETIME_NOTE = """
+
+Note from the runner (it wins over the job above where they differ): these section plans exist but were written before
+the current kit, and none of their days is written yet: {files}. Re-time each one in place to its engine (the "Day
+engines" rule in this job and docs/courses/ENGINES.md): keep each day's number, kind, goal, items, sources, texts and
+shared pieces, and the plan's own facts; rewrite the part lines so each starts with its role word, the block opens with
+a Warm-up, the part the engine names carries its `Show:` line with what the teacher does with what students show, On
+your own meets its floor, and the block ends with an Exit ticket. Do not start a plan over. Afterwards
+`python -X utf8 scripts/dayshape.py report --course {course} --plans --verbose` must list none of their days.
+"""
+
+
+def section_file(course, sec):
+    """docs/courses/<course>/u02-1.md for section '2.1'."""
+    u, n = sec.split('.')
+    return ROOT / 'docs' / 'courses' / course / ('u%02d-%s.md' % (int(u), n))
+
+
+def retime_sections(course, step, fill):
+    """Fill mode, a SEC step: the unit's existing section plans none of whose days is written (they are re-timed to the
+    current kit before their days are written; Lemay 2026-12-15, no day of a section is written from an old plan)."""
+    if step['kind'] != 'SEC':
+        return []
+    m = re.match(r'u?(\d+)$', step['detail'] or '')
+    if not m:
+        return []
+    secs, out = day_sections(course), []
+    for sec in sorted({s for s in secs.values() if s.split('.')[0] == m.group(1)}, key=lambda x: [int(p) for p in x.split('.') if p.isdigit()]):
+        days = {d for d, s in secs.items() if s == sec}
+        f = section_file(course, sec)
+        if f.exists() and days and days <= fill:
+            out.append(f.relative_to(ROOT).as_posix())
+    return out
+
+
+def queue_kit(q):
+    """The KIT-VERSION number a queue.txt was generated under (its second line), or None."""
+    if not q.exists():
+        return None
+    m = re.search(r'KIT-VERSION:\s*(\d+)', q.read_text(encoding='utf-8')[:600])
+    return int(m.group(1)) if m else None
+
+
+def kit_now():
+    m = re.search(r'^KIT-VERSION:\s*(\d+)', (KIT / 'README.md').read_text(encoding='utf-8'), re.M)
+    return int(m.group(1)) if m else None
 
 
 def day_sections(course):
