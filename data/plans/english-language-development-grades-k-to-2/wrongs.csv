@@ -370,3 +370,57 @@ s04-R113b,Which hoop is bigger?,,,K,Use only on observed evidence. Check meaning
 s04-R113c,Only names court.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
 s04-R113d,Stops at closing.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
 s04-R113e,One purpose only.,,,J,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s05-X114,Paper.,,,K,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X115,Indoor filler.,,,A,Probe each clue separately before inferring a strategy.
+s05-X115,Playground carrier.,,,A,Probe each clue separately before inferring a strategy.
+s05-X115,Indoor carrier.,,,L,Probe each clue separately before inferring a strategy.
+s05-X116,The mail brings Jo.,,,F,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X117,There’s a cook.,,,G,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X118,A guard outside.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X119,Cones.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X120,"Tag, I like tag.",,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X120,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X121,Singing.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X121,At 5 and 6 gives two benefits without answering the puppet.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X121,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X122,Both goods.,,,H,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X122,Both services.,,,H,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X123,There’s a mat.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X124,Door helper and snack helper in the two spaces.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X124,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X125,I like the painter.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X125,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X126,Empty steps labeled steps.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X127,She puts the games there.,,,I,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X128,The bell helper again.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X128,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X129,"I said because, with no judgment of meaning.",,,J,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X130,A table.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X130,Thanks to the coat helper with no reason.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X131,I think because.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X131,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X132,Clock.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X132,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I1,"Top left, park distribution.",,,A,Probe each clue separately before inferring a strategy.
+s05-I1,"Top right, school collection.",,,A,Probe each clue separately before inferring a strategy.
+s05-I1,"Bottom right, park collection.",,,L,Probe each clue separately before inferring a strategy.
+s05-I2,Bowl labeled bowl alone.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I2,"At 3 and 4, potter and clay alone.",,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I2,"At 5 and 6, only the potter makes a bowl.",,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3a,Bike alone.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3a,At 5 and 6 describes just one repair.,,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4a,Bike alone.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4a,At 5 and 6 replies with one reason.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4a,At 5 and 6 gives two reasons but ignores the other vote.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3b,Ball alone.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3b,At 5 and 6 describes just one repair.,,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4b,Ball alone.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4b,At 5 and 6 replies with one reason.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4b,At 5 and 6 gives two reasons but ignores the other vote.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135a,Indoor clipping.,,,A,Probe each clue separately before inferring a strategy.
+s05-R135a,Indoor rolling.,,,L,Probe each clue separately before inferring a strategy.
+s05-R135b,Prints.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135c,Only mentions rolling.,,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135d,Clipping alone.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135d,One reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135d,Two reasons without a reply at 5 and 6.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.

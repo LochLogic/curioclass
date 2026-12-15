@@ -215,3 +215,55 @@ looks,110,110 111,private folder,student,looks.md Show upper row first. Cover ma
 job,110,110 111 112,class packet,room,job.md Show only during the private job turn. Mime seated.,no
 draft,111,111 112,private folder,student,draft.md Use for the first draft. Return for revision before scoring.,no
 bench draft,111,111 112,private folder,student,Work on draft.md. Give written cues before revision.,yes 112
+paper and crayons,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135,private folder,student,"Include scrap boards, counter circles, folded strips and folders.",no
+helper record,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135,teacher envelope,room,record.md Private copy per task.,no
+jobs,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 135,teacher envelope,pair,jobs.md Read every word aloud.,no
+bank,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135,private folder,student,bank.md Mix icons. At checks only levels 1 and 2.,no
+helpers,115,115 116 117,teacher envelope,room,helpers.md Read every word aloud.,no
+helper text map,115,115 116 117 118 119,private folder,student,map.md Read every word aloud.,no
+rail,116,116,teacher envelope,room,rail.md Read every word aloud.,no
+frames,116,116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 135,teacher envelope,room,frames.md Cover by band and day.,no
+job places,115,115 116 117 118 119,teacher envelope,pair,places.md Read every word aloud.,no
+paper listener,119,119 120 121,teacher envelope,pair,listener.md Paper puppet.,no
+dance and drum choices,120,120 121 122,teacher envelope,pair,choices.md Read every word aloud.,no
+reply,121,121 122 124 125,teacher envelope,pair,reply.md Read every word aloud.,no
+thing and action mats,122,122 123 124 125 126 127 128 129 130 131 135,teacher envelope,pair,mats.md Use picture jobs if the host is late.,no
+trade,122,122 123 124 125 126 127 128 129 130 131 135,teacher envelope,pair,trade.md Use picture jobs if the host is late.,no
+benefits,124,124 125 126 127 128 129 130 131 132 135,teacher envelope,pair,benefits.md Read every word aloud.,no
+chart,124,124 125 126 127 128 129 130 131 132 133 134 135,private folder,student,chart.md Enlarge for group practice. Give fresh copies for the exit and visits.,no
+wall workers,126,126 127 128 132,teacher envelope,pair,wall.md Read every word aloud.,no
+panel,126,126 127 128 132,teacher envelope,pair,panel.md Return privately before publication.,no
+thanks,128,128,teacher envelope,room,thanks.md Read every word aloud.,no
+paint,130,130,teacher envelope,pair,paint.md Read every word aloud.,no
+solo helper label,130,130,private folder,student,label.md Read every word aloud.,no
+build,131,131,teacher envelope,pair,build.md Read every word aloud.,no
+art repair cards,135,135,teacher envelope,pair,repair.md Read every word aloud.,no
+scene 114,114,114,teacher envelope,pair,scene114.md Seal until the exit.,no
+scene 115,115,115,private folder,student,scene115.md Seal until the exit.,no
+scene 116,116,116,private folder,student,scene116.md Seal until the exit.,no
+scene 117,117,117,teacher envelope,pair,scene117.md Seal until the exit.,no
+scene 118,118,118,teacher envelope,pair,scene118.md Seal until the exit.,no
+scene 120,120,120,teacher envelope,pair,scene120.md Seal until the exit.,no
+scene 121,121,121,teacher envelope,pair,scene121.md Seal until the exit.,no
+scene 122,122,122,private folder,student,scene122.md Seal until the exit.,no
+scene 123,123,123,teacher envelope,pair,scene123.md Seal until the exit.,no
+scene 124,124,124,private folder,student,scene124.md Seal until the exit.,no
+scene 125,125,125,teacher envelope,pair,scene125.md Seal until the exit.,no
+scene 126,126,126,private folder,student,scene126.md Seal until the exit.,no
+scene 127,127,127,teacher envelope,pair,scene127.md Seal until the exit.,no
+scene 128,128,128,teacher envelope,pair,scene128.md Seal until the exit.,no
+scene 129,129,129,private folder,student,scene129.md Seal until the exit.,no
+scene 130,130,130,teacher envelope,pair,scene130.md Seal until the exit.,no
+scene 131,131,131,teacher envelope,pair,scene131.md Seal until the exit.,no
+scene 132,132,132,teacher envelope,pair,scene132.md Seal until the exit.,no
+scene 135,135,135,teacher envelope,pair,scene135.md Seal until the exit.,no
+delivery,116,116,private folder,student,delivery.md Private. Hold until the named task.,no
+basket grid,122,122,private folder,student,sort.md Private. Hold until the named task.,no
+self-check,129,129 130,private folder,student,self-check.md Private. Hold until the named task.,no
+vote,131,131,private folder,student,vote.md Private. Hold until the named task.,no
+shops,132,132 133,teacher envelope,room,shops.md Private. Hold until the named task.,no
+listen,133,133,private folder,student,listen.md Private. Hold until the named task.,no
+lunch,133,133,teacher envelope,room,lunch.md Private. Hold until the named task.,no
+makers,133,133 134,private folder,student,makers.md Private. Hold until the named task.,no
+games,134,134,teacher envelope,room,games.md Private. Hold until the named task.,no
+helper page,133,133 134 135,private folder,student,One uninterrupted assessment across two days. No feedback until day 135.,no
