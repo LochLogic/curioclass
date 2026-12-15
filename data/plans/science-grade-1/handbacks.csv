@@ -46,14 +46,14 @@ from_day,to_day,what,where,minutes,error,note
 33,34,s04-E33a,Return and repair,3,A,repeat the free-and-held pair on the held-back ruler record; the A group
 33,34,s04-E33b,Return and repair,0,B,the same repair as the day 32 B group above
 33,34,s04-E33b,Return and repair,0,C,the same repair as the day 32 C group above
-38,39,s05-X38,Return and repair,5,A,"a closed paper bag with a sticker inside, before and after it is opened; children point to the picture where the light changed; a third or fewer are heard in a small group at the demonstration table"
-39,40,s05-X39,Return and repair,5,B,a book light off and then on inside a closed suitcase; children point to the picture where nothing else is lit
-40,41,s05-X40,Return and repair,5,A,"a closed pencil case with a sticker inside, before and after the lid is opened; children point to the picture where the light changed"
-41,42,s05-X41,Return and repair,5,B,"a bike light in a closed drawer, seen through a crack; children point to the picture where nothing else is lit"
-42,43,s05-X42,Return and repair,3,A,"a toy in a shut toy chest, before and after the lid lifts; others do the same pair on a printed card"
-42,43,s05-X42,Return and repair,3,B,"a flashlight on under a blanket, its glow seen at the edge; others do the same pair on a printed card"
-43,44,s05-X43b,Return and repair,4,E,"tape the flashlight spot on a picture and change only the piece, with 1 minute to settle in the part"
-44,45,s05-X44,Return and repair,4,C,compare the screens behind and beside the fixed mirror; children point to the one that shows light going through
+38,39,s05-X38,warm-up,5,A,Compare the closed paper bag and the open bag with the sticker visible. Everyone signals which look let light in.
+39,40,s05-X39,warm-up,5,B,a book light off and then on inside a closed suitcase; children point to the picture where nothing else is lit
+40,41,s05-X40,warm-up,5,A,"a closed pencil case with a sticker inside, before and after the lid is opened; children point to the picture where the light changed"
+41,42,s05-X41,warm-up,5,B,"a bike light in a closed drawer, seen through a crack; children point to the picture where nothing else is lit"
+42,43,s05-X42,warm-up,3,A,"a toy in a shut toy chest, before and after the lid lifts; others do the same pair on a printed card"
+42,43,s05-X42,own,3,B,Small group compares the glow under a blanket with the light off and on while others record the three trials.
+43,44,s05-X43b,warm-up,4,E,"tape the flashlight spot on a picture and change only the piece, with 1 minute to settle in the part"
+44,45,s05-X44,warm-up,4,C,Compare the screens behind and beside the fixed mirror. Point to the screen that would show light passing through.
 45,47,s05-X45a,Return and repair,0,D,"taken with group C: the mirror card goes in the blocks hoop and turns light is marked on a separate line; not before day 46, a check"
 45,47,s05-X45a,Return and repair,0,C,"taken with group C with D on day 47: the screens behind and beside the fixed mirror, then the mirror card in the blocks hoop"
 45,47,s05-X45b,Return and repair,0,E,the E group marks a fixed-stand picture on its own while the teacher works with the other groups
