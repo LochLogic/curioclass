@@ -16,7 +16,7 @@ Use boundary-mat.md on day 12. Offer the line again on day 13. Keep crayon-piece
 
 ## The mathematics
 
-Days 12 to 15 move from a partner-guided row to a child-chosen tracking support. Introduce Counted-uncounted boundary with five loose pieces on day 12, then use five or ten. Partner points while the counter moves. Day 13 offers covers or a boundary without directing the route; name done pile while gathering unused covers without counting pieces into it. The optional twenty-piece cover exploration uses only the final five center minutes for already-secure children, without scoring. Day 14 names the last word informally; cardinality is descriptive and unit 2 assesses it. Day 15 corrects a supplied puppet route, while an independent explanation is reserved for the exit.
+Days 12 to 15 move from a partner-guided row to a child-chosen tracking support. Introduce Counted-uncounted boundary with five loose pieces on day 12, then use five or ten. Partner points while the counter moves. Day 13 offers covers or a boundary without directing the route; name done pile while gathering unused covers without counting pieces into it. The optional twenty-piece cover exploration uses only the final five minutes of On your own for already-secure children, without scoring. Day 14 names the last word informally; cardinality is descriptive and unit 2 assesses it. Day 15 corrects a supplied puppet route, while an independent explanation is reserved for the exit.
 
 ## Errors and the first repair
 
@@ -34,7 +34,7 @@ Collect every paper. After class allow fifteen teacher minutes for brief private
 
 An invented mistake is acted by one folded-paper puppet. Show a correct action before its wrong action; never make a child the example of a mistake. All quantities and pictures are invented for practice. Say this aloud. Keep each slip covered until the child's turn. Use fresh practice materials for repairs. Wait for all linked responses before giving feedback. Return work privately.
 
-Use adult-cut large paper squares for counters, strips for cubes, paper shapes for pattern blocks, plain paper for mats and hand-drawn cells for a 5-frame. Clean boxes, tubes or folded paper solids retain solid exploration. Check age labels and condition, use non-toxic drawing tools, keep large pieces on trays and out of mouths, and replace damaged or swallowable tools. No food, sharp pieces or requested home supplies. Supervise tray returns. After shared work, allow 30 staggered 45-second turns to wash hands with soap and dry them. Use the last eight partner minutes and first fifteen center minutes before day 15. Use personal sets on conference days. Use individual paper after washing, or throughout if the sink cannot be supervised.
+Use adult-cut large paper squares for counters, strips for cubes, paper shapes for pattern blocks, plain paper for mats and hand-drawn cells for a 5-frame. Clean boxes, tubes or folded paper solids retain solid exploration. Check age labels and condition, use non-toxic drawing tools, keep large pieces on trays and out of mouths, and replace damaged or swallowable tools. No food, sharp pieces or requested home supplies. Supervise tray returns. The days hold no supervised washing time, so every set stays personal: partners point to each other's pieces and never exchange them, and each child uses individual paper throughout (section plan, Handling). A child who handles another set washes with soap and dries before touching fresh pieces.
 
 ## Unit observation window
 
