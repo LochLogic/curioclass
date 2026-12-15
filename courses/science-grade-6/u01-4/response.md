@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Private response
+# Response slip
 
 One gap or verified feature on the draft __________
 
