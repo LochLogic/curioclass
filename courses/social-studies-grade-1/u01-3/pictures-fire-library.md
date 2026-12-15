@@ -23,4 +23,4 @@ Two invented pictures. Say first: "We made these pictures. The people in them ar
 
 ## Questions
 
-For each picture ask: who guides? who does a part? what is missing without each? Teach community: people who share a place and look after it together. Do not tell the children what anyone feels; say only what is drawn.
+Model who guides, who does a part and what is missing without each. Keep the library picture beside the account. Compare the guide, the helper and the result point by point. Teach community: people who share a place and look after it together. Do not tell the children what anyone feels; say only what is drawn.

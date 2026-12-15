@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fact and word cards (day 2)
 
-For each of the three supporting questions the teacher models one fact to find out and one important word on picture-and-word cards. Tie each to civics. Children echo the word and place the card beside the question on the board. The words are only named here and are taught on days 3, 4 and 6.
+Model the first fact and word. In Together, check every subject card for each question and revisit the group action on a miss. During Partners, trade one needed fact and word per question. Tie each to civics. Children echo the word and place the card beside the question on the board. The words are only named here and are taught on days 3, 4 and 6.
 
 Drawing style: plain black line drawing on white, a large picture and one word.
 

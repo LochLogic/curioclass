@@ -20,11 +20,11 @@ Six strips from the class's real rules and duties, written on the first weeks of
 5. Line leader holds the door. Picture: a hand on a door.
 6. Share the markers. Picture: a box open to two hands.
 
-Make six matching sets, one for each table, and a wall set a little larger.
+Make a matching set per child and one larger wall set. Compare a pool and class example. Scan purpose cards and act out an uncertain match before sorting.
 
 ## The three purpose mats and the fourth
 
-Each table has mats: stay safe (shield), be fair (scales), help us finish together (two hands on one flag), and a "not sure" mat (a question mark). Children place a strip and say: "The rule is ___. It helps because ___."
+Each child has mats: stay safe (shield), be fair (scales), help us finish together (two hands on one flag), and a "not sure" mat (a question mark). Each sorts all six and draws one rule and purpose. In pairs, explain a match. "The rule is ___. It helps because ___."
 
 ## The class chart
 
@@ -32,4 +32,4 @@ Chart paper with the three purposes as headings. Each table puts one strip under
 
 ## For the teacher
 
-Five children at about thirty seconds each is two and a half minutes a table. Stand near one table all the way through; that table's children are the day's fifth six. A strip that fits two mats is welcome with a reason. Never use a strip that records one child's behavior; the strips are about rules and duties, never about people.
+Hear three practice pairs for 15 seconds per child. Allow six tables 30 seconds each to post. A strip that fits two mats is welcome with a reason. Never use a strip that records one child's behavior; the strips are about rules and duties, never about people.
