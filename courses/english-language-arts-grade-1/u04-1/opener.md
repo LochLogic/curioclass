@@ -13,7 +13,7 @@ Days 120 to 124 open the unit's question, how can people care for birds, and sta
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the work and a five-minute exit. The foundations block holds oral sound work, letters and sounds, a rotation of small groups and a short record. Every exit is spoken to you: you read the card aloud, the child points, sorts, draws or speaks, and you hear the day's six children. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Compare events in two stories. Keep the maps and dated letters. Allow 60 minutes each for Topic and Foundations. For recall, fold a plain sheet down the middle. Mark or place the first choice on the left. Lift the sheet or point for a scan. Retry on the right. In sound work count aloud and show the count. Check every raised card or board, model a missed step again and let everyone retry before working alone. Keep six voices for talk only. Read tickets aloud. Scan every choice, hear each open answer in the timed round and collect individual work. Collect the individual spelling response at the end of Foundations. Keep side 2 spelling boxes covered until then. On Check days use only the named assessment and practice parts.
 
 ## The errors, in plain words
 
