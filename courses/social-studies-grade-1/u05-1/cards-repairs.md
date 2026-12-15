@@ -39,7 +39,7 @@ Each card puts a wrong idea beside a right one so the class can see the differen
 
 **Right:** find a land area and a water area on both views.
 
-**Repair:** paired views again; each pair points to one land and one water on each, then compares with the flat map.
+**Repair:** paired views again; each child points to one land and one water on each, then compares with the flat map.
 
 ## R: fields and houses are natural
 
@@ -63,4 +63,4 @@ Each card puts a wrong idea beside a right one so the class can see the differen
 
 **Right:** north is where the indicator points. Turn the map and the indicator turns with it.
 
-**Repair:** rotate the map on a table; trace the indicator to the N wall sign each time. Then try a new map, Pool Yard, with north pointing right: a map of a small pool yard with a key (a square is a towel rack, a triangle is a chair) and the indicator pointing to the right edge; place a token south of the towel rack.
+**Repair:** rotate the map on a table; realign the indicator to the N wall sign after each turn. Then try a new map, Pool Yard, with north pointing right: a map of a small pool yard with a key (a square is a towel rack, a triangle is a chair) and the indicator pointing to the right edge; place a token south of the towel rack.

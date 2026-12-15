@@ -10,16 +10,17 @@ credit: ours
 
 Name: ____  Day: 17
 
-Keep the supports separate. Record what the receiver does.
+Show your prediction before watching. Only the adult taps. Record what the receiver does.
 
 | Trial | Source sounding or silent | Receiver moving, still or unclear |
 |---|---|---|
 | 1 | | |
 | 2 | | |
 | 3 | | |
-| 4 | | |
 
 My prediction: __________________________________
+
+On your own, compare with your prediction.
 
 One observed change: __________________________________
 
