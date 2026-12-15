@@ -7,7 +7,7 @@ credit: ours
 ---
 # School-grounds corners
 
-Three drawings of grounds corners for day 4, stand-ins for teacher photographs. Show one to each group. Print "invented for practice" in small letters at the bottom of each page.
+Three drawings of grounds corners for day 4, stand-ins for teacher photographs. Model page 2. Show pages 2 and 3 for pointing. Leave page 3 at each table for individual maps. Keep page 1 out of this lesson. Print "invented for practice" in small letters at the bottom of each page.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 
