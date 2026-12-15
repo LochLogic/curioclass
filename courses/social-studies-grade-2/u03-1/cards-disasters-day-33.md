@@ -40,7 +40,3 @@ These cards are told once, calmly. The pictures show places and helpers, never a
 ## Calm opening and close
 
 Opening, said aloud: "Today's cards are about how people help each other after a flood, an earthquake or a hurricane. The pictures show places and helpers. These cards are about other places and are told once. You may look at the helper pictures instead of the others, and you may pass." Close: read the help line of Recovery Card 1 again, put the cards away, and offer the quiet task again.
-
-## Key (teacher)
-
-Flood Card: things, water in the street and shops; people, they stayed out of the water. Recovery Card 1: crews took debris away; volunteers and neighbors helped. Earthquake card: shops closed for a day; neighbors helped. Hurricane card: school closed; neighbors shared food. Pip says: "Only buildings get hurt in a flood." The right idea is said beside it.

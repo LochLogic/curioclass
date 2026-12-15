@@ -9,8 +9,8 @@ credit: ours
 
 Cut apart. Leave an envelope and slips with the class that sees the message. They stay with that class's teacher, who returns the box by day 42.
 
-I read it. ______ (circle a face or write your name if you like)
+I read it. ______ (mark the line)
 
-I heard it. ______ (circle a face)
+I heard it. ______ (mark the line)
 
 A few words: ______________________
