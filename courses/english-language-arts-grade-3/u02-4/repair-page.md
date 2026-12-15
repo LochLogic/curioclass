@@ -7,4 +7,16 @@ credit: ours
 ---
 # Repair page, day 53
 
-Print one page for each child, folded into two columns. On the left the child copies the part of the tale the teacher's note names. On the right the child writes the same part with the one change the note asks for. At the foot: The change I made was ______________.
+Mark the change your note asks for. Work alone.
+
+| My first version | My change |
+|---|---|
+| ___________________ | ___________________ |
+| ___________________ | ___________________ |
+| ___________________ | ___________________ |
+| ___________________ | ___________________ |
+| ___________________ | ___________________ |
+
+What is clearer now? __________________________________________
+
+__________________________________________

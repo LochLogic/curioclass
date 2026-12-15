@@ -7,4 +7,12 @@ credit: ours
 ---
 # Three-box plan, days 67 to 69
 
-Print one for each child. Three ruled boxes in a row: **Opening paragraph (the topic)**, **Body paragraph (the frog's body)**, **Home paragraph (where it lives)**; one wide box below: **Closing paragraph (what it ties together)**.
+Place each note once. Keep the source beside it.
+
+| Box | My notes |
+|---|---|
+| Opening and topic | __________________________ |
+| Middle | Body __________ Home __________ |
+| Closing | __________________________ |
+
+The link between body and home _______________________
