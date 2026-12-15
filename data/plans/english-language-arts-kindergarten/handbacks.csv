@@ -126,12 +126,12 @@ from_day,to_day,what,where,minutes,error,note
 122,123,s04-X122v2,Vocabulary,1,AA,find the place words and set the place card
 122,123,s04-X122v2,Vocabulary,1,AB,"order two event pictures, before and after"
 123,124,s04-X123v2,Return,3,A,"the clothing card beside the event cards, then one new Both but sentence together"
-123,124,s04-F123c,Response,2,T,tap one word for each space-bounded group on a new line
-123,124,s04-F123a,Response,2,AG,"follow a finger along a new sentence, left to right and down"
-123,124,s04-F123b,Response,2,AH,"point to the letters that spell a spoken word, picture covered"
-123,124,s04-F123d,Response,2,AI,name one letter while matching its two cases
-123,124,s04-F123e s04-F123f,Response,1,AJ,"compare the endings of two spoken words, then a new rhyme family"
-123,124,s04-F123g,Response,1,AK,tap each whole part of a new two-part word
+123,124,s04-F123c,Rotation: Foundations response and reading,2,T,tap one word for each space-bounded group on a new line
+123,124,s04-F123a,Rotation: Foundations response and reading,2,AG,"follow a finger along a new sentence, left to right and down"
+123,124,s04-F123b,Rotation: Foundations response and reading,2,AH,"point to the letters that spell a spoken word, picture covered"
+123,124,s04-F123d,Rotation: Foundations response and reading,2,AI,name one letter while matching its two cases
+123,124,s04-F123e s04-F123f,Rotation: Foundations response and reading,1,AJ,"compare the endings of two spoken words, then a new rhyme family"
+123,124,s04-F123g,Rotation: Foundations response and reading,1,AK,tap each whole part of a new two-part word
 124,125,s04-X124bv2,Return,2,A,"the clothing card beside the event cards, then one new Both but sentence"
 124,125,s04-X124av2,Return,2,X,point to a detail and turn it into a who question
 124,125,s04-X124av2,Return,1,Y,"find the sentence, then answer"
@@ -143,23 +143,23 @@ from_day,to_day,what,where,minutes,error,note
 127,128,s04-D127b,Return,2,I,"the follow-up question card, a three-turn talk with fresh cards"
 128,129,s04-X128v2,Vocabulary,3,A,only for children who again compared clothing: a small group with the event cards
 129,130,s04-X129v2,Vocabulary,3,B,"one card: the pictures in the notebook are a detail, not the point"
-129,130,s04-F129a,Response,3,S,"match the two forms to one name, then a fresh pair"
-129,130,s04-F129b,Response,3,AN,"sort name responses from sound responses, then a fresh consonant"
-129,130,s04-F129a,Response,2,AI,"name one letter while matching its two cases, in a new order"
+129,130,s04-F129a,Rotation: Foundations response and reading,3,S,"match the two forms to one name, then a fresh pair"
+129,130,s04-F129b,Rotation: Foundations response and reading,3,AN,"sort name responses from sound responses, then a fresh consonant"
+129,130,s04-F129a,Rotation: Foundations response and reading,2,AI,"name one letter while matching its two cases, in a new order"
 130,131,s04-X130v2,Vocabulary,3,C,"point to the writer's sentence first, then draw the arrow"
-131,133,s04-X131v2,Return,2,E,a pair of new cards: one unique step beside one benefit
-132,133,s04-C2av2,Return,2,B,"the box with the whole claim in it, the detail on an arrow"
-132,133,s04-C2bv2,Return,2,C,point to the writer's sentence before drawing the arrow
-132,133,s04-C2cv2 s04-C2dv2,Return,2,E,a pair of new cards: one unique detail beside each text
+131,133,s04-X131v2,On your own: Return and draw,2,E,a pair of new cards: one unique step beside one benefit
+132,133,s04-C2av2,On your own: Return and draw,2,B,"the box with the whole claim in it, the detail on an arrow"
+132,133,s04-C2bv2,On your own: Return and draw,2,C,point to the writer's sentence before drawing the arrow
+132,133,s04-C2cv2 s04-C2dv2,On your own: Return and draw,2,E,a pair of new cards: one unique detail beside each text
 133,134,s04-X133,Vocabulary,2,F,add I prefer to a named planting choice
 133,134,s04-X133,Vocabulary,2,C,say which words are the writer's and which are my own
 134,135,s04-X134,Return,2,W,a new word card and a new who question
 134,135,s04-X134,Return,2,X,a new word card and a new who question
-134,135,s04-F134a,Response,2,AL,stretch the onset into the rime; fresh onset
-134,135,s04-F134b,Response,2,AM,point to the middle of three counters; fresh word
-134,135,s04-F134c,Response,2,R,exchange one counter rather than remove it; fresh pair
-134,135,s04-F134d,Response,2,AO,match the heard sound to its vowel letter in a shuffled row
-134,135,s04-F134e,Response,1,AP,attend to every spelling in the mapped word; new order
+134,135,s04-F134a,Rotation: Foundations response and reading,2,AL,stretch the onset into the rime; fresh onset
+134,135,s04-F134b,Rotation: Foundations response and reading,2,AM,point to the middle of three counters; fresh word
+134,135,s04-F134c,Rotation: Foundations response and reading,2,R,exchange one counter rather than remove it; fresh pair
+134,135,s04-F134d,Rotation: Foundations response and reading,2,AO,match the heard sound to its vowel letter in a shuffled row
+134,135,s04-F134e,Rotation: Foundations response and reading,1,AP,attend to every spelling in the mapped word; new order
 135,136,s04-X135v2,Return,3,C,"point to the writer's sentence first, then say the reason"
 135,136,s04-X135v2,Return,2,Y,"find the author's sentence, then choose the reason"
 136,137,s04-X136v2,Words,1,V,remove the claim and pick a stated detail
@@ -169,46 +169,46 @@ from_day,to_day,what,where,minutes,error,note
 138,139,s04-O138a,Topic response,2,F,add I like to a named place; three turns each
 138,139,s04-O138a,Topic response,2,G,"point to the place first, then say it"
 138,139,s04-O138bv2,Topic response,2,C,"find the sentence that says why, after the word then"
-139,140,s04-X139v2,Reread,2,C,"point to the writer sentence that follows because, then say it"
-139,140,s04-X139v2,Reread,2,Y,"find the sentence of the right text, then say its reason"
-140,141,s04-X140,Compose,2,G,name the subject of the card before saying the liking
-140,141,s04-X140,Compose,2,F,add I like to the named subject
-140,141,s04-F140a,Foundations response,2,AR,model one unreadable form beside one readable form; fresh letters
-140,141,s04-F140b,Foundations response,2,AS,"say the sound, find the letter, write it; fresh sounds"
-140,141,s04-F140c,Foundations response,2,P,"count the sounds on counters, then write each; fresh word"
-140,141,s04-F140d,Foundations response,1,AP,"sound the regular part, mark the part to remember; fresh order"
+139,140,s04-X139v2,Warm-up: Reread for a reason,2,C,"point to the writer sentence that follows because, then say it"
+139,140,s04-X139v2,Warm-up: Reread for a reason,2,Y,"find the sentence of the right text, then say its reason"
+140,141,s04-X140,Warm-up: Compose a thought,2,G,name the subject of the card before saying the liking
+140,141,s04-X140,Warm-up: Compose a thought,2,F,add I like to the named subject
+140,141,s04-F140a,On your own: Foundations response and reading,2,AR,model one unreadable form beside one readable form; fresh letters
+140,141,s04-F140b,On your own: Foundations response and reading,2,AS,"say the sound, find the letter, write it; fresh sounds"
+140,141,s04-F140c,On your own: Foundations response and reading,2,P,"count the sounds on counters, then write each; fresh word"
+140,141,s04-F140d,On your own: Foundations response and reading,1,AP,"sound the regular part, mark the part to remember; fresh order"
 141,142,s04-X141,Revise,2,K,swap one picture detail for one the card names
 141,142,s04-X141,Revise,2,J,"point to one detail in the card, then draw it"
-142,144,s04-W142,Try and practice,2,F,add a liking to the named subject while the partner asks
-142,144,s04-W142,Try and practice,2,G,"name the subject first, then say the liking"
-143,144,s04-D143av2,Try and practice,1,H,"a talking object in pairs; wait, then answer the partner"
-143,144,s04-D143bv2,Try and practice,1,I,"one follow-up stem, What else?, then a reply"
-143,144,s04-T143av2,Check,1,X,one more pair turn with a new card
-143,144,s04-T143bv2,Check,1,Y,"find the sentence, then answer from it; new card"
-143,144,s04-T143fv2,Check,1,W,ask what the unclear word means; new card
-144,145,s04-X144,Draft,2,M,write the answer beside the draft before changing the card
-144,145,s04-X144,Draft,1,K,"name the source detail, then draw only it"
-145,146,s04-X145,Reread,2,K,"name the source detail, then sketch only it"
-145,146,s04-X145,Reread,2,J,"point to one detail in the source, then add it"
-145,146,s04-F145a,Foundations response,2,AO,"hear the long sound, say it, show the card; fresh words"
-145,146,s04-F145b,Foundations response,2,AP,"sound the regular part, mark the part to remember; new sentence"
-146,147,s04-X146,Revise,2,K,name the source word and paint only it
-147,148,s04-X147v2,Reread,2,E,"two cards side by side, one difference each"
-148,149,s04-R148,Add a useful detail,2,M,"write the answer next to the draft first, then add the detail"
-149,150,s04-X149,Finish and tell,2,M,answer the question beside the draft before changing the card
-149,150,s04-X149,Finish and tell,1,K,"name the source detail, then draw only it"
-150,151,s04-F150a,Foundations response,2,AO,"hear the long sound, say it, show the card; fresh words"
-150,151,s04-F150b,Foundations response,1,AP,"tiles: sound the regular part, mark the part to remember"
-150,151,s04-F150c,Foundations response,2,AQ,name the changed letter and then its sound; fresh pair
-150,151,s04-F150d,Foundations response,1,O,"read the line, then answer; no picture guess"
-150,151,s04-F150d,Foundations response,1,Y,"read to the end, then say where it ends up; new line"
+142,144,s04-W142,On your own: Try and practice,2,F,add a liking to the named subject while the partner asks
+142,144,s04-W142,On your own: Try and practice,2,G,"name the subject first, then say the liking"
+143,144,s04-D143av2,On your own: Try and practice,1,H,"a talking object in pairs; wait, then answer the partner"
+143,144,s04-D143bv2,On your own: Try and practice,1,I,"one follow-up stem, What else?, then a reply"
+143,144,s04-T143av2,Warm-up: Check a question,1,X,one more pair turn with a new card
+143,144,s04-T143bv2,Warm-up: Check a question,1,Y,"find the sentence, then answer from it; new card"
+143,144,s04-T143fv2,Warm-up: Check a question,1,W,ask what the unclear word means; new card
+144,145,s04-X144,Warm-up: Draft from a question,2,M,write the answer beside the draft before changing the card
+144,145,s04-X144,Warm-up: Draft from a question,1,K,"name the source detail, then draw only it"
+145,146,s04-X145,Warm-up: Reread the sketch,2,K,"name the source detail, then sketch only it"
+145,146,s04-X145,Warm-up: Reread the sketch,2,J,"point to one detail in the source, then add it"
+145,146,s04-F145a,On your own: Foundations response and reading,2,AO,"hear the long sound, say it, show the card; fresh words"
+145,146,s04-F145b,On your own: Foundations response and reading,2,AP,"sound the regular part, mark the part to remember; new sentence"
+146,147,s04-X146,On your own: Revise on a flap,2,K,Trace the source word and restore the matching detail on the flap.
+147,148,s04-X147v2,Warm-up: Reread for difference,2,E,"two cards side by side, one difference each"
+148,149,s04-R148,Warm-up: Add a useful detail,2,M,"write the answer next to the draft first, then add the detail"
+149,150,s04-X149,Warm-up: Finish and tell,2,M,Use the rain sketch to check that the new detail matches the question and source.
+149,150,s04-X149,Warm-up: Finish and tell,1,K,Use the rain sketch to check that the new detail matches the question and source.
+150,151,s04-F150a,Rotation: Foundations response and reading,2,AO,"hear the long sound, say it, show the card; fresh words"
+150,151,s04-F150b,Rotation: Foundations response and reading,1,AP,"tiles: sound the regular part, mark the part to remember"
+150,151,s04-F150c,Rotation: Foundations response and reading,2,AQ,name the changed letter and then its sound; fresh pair
+150,151,s04-F150d,Rotation: Foundations response and reading,1,O,"read the line, then answer; no picture guess"
+150,151,s04-F150d,Rotation: Foundations response and reading,1,Y,"read to the end, then say where it ends up; new line"
 150,157,s04-C3a,Topic response,1,A,"compare what the people do, not what they wear"
 151,157,s04-C4av2,Topic response,1,E,"two cards side by side, one difference each"
 152,157,s04-C5av2,Topic response,1,B,ask which sentence tells what to do
 152,157,s04-C5bv2,Topic response,1,C,find the sentence that says why
-155,156,s04-X155,Words return,1,N,"choose which of two lines goes first; three children choose, the rest vote"
-155,156,s04-F155a,Foundations response,2,AO,"hear the long sound, say it, show the card; fresh words"
-155,156,s04-F155b,Foundations response,2,AP,"sound the regular part, mark the part to remember; new sentence"
+155,156,s04-X155,Warm-up: Words return,1,N,"choose which of two lines goes first; three children choose, the rest vote"
+155,156,s04-F155a,On your own: Foundations response and reading,2,AO,"hear the long sound, say it, show the card; fresh words"
+155,156,s04-F155b,On your own: Foundations response and reading,2,AP,"sound the regular part, mark the part to remember; new sentence"
 70,77,s02-C70a,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
 70,77,s02-C70b,assessment,0,A,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"
 70,77,s02-C70c,assessment,0,L,"the record kept on day 70 is carried into day 77, not collected again; no child minutes"

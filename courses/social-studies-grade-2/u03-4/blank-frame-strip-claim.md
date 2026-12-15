@@ -15,4 +15,4 @@ The ______________________ shows ______________________, made by _______________
 
 One good thing is ______________________; one hard thing is ______________________.
 
-The teacher may write the child's own words; no sentence is made for the child. Spelling is never judged.
+Say your choice quietly before writing it.
