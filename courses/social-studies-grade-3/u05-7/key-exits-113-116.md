@@ -11,6 +11,8 @@ Teacher only. Keep apart from cards-exits-113-116.md. Marking: shown, shown with
 
 Card notes: on the E114b route, the other way is wrong. At Reed Harbor the map shows a boat yard and timber. For E116, the cloth arrow runs the other way and is not the sugar's route.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 113

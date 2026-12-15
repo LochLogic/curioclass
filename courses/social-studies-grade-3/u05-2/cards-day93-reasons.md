@@ -28,12 +28,12 @@ A ship from far away reaches Salt Cove. Fishers live there. The fishers watch th
 
 What each group saw: a strange ship; a town with drying racks. What each learned: news of the other's land. What each wanted: water and safe passage; to know who the visitors were. Chain: a reason (water), a voyage, a meeting, an effect (each learns about the other).
 
-## Fern Point (pairs, made up)
+## Fern Point (On your own, made up)
 
 A ship reaches Fern Point. A town of people stands on the shore. The visitors want to trade cloth. The townspeople want to see what the cloth is like.
 
-Each pair fills the chain strip: reason, voyage, meeting, one effect.
+They agree to meet again each spring. Each child fills the chain strip: reason, voyage, meeting, one effect.
 
 ## Repair row (from day 92)
 
-Year cards: 1790, 1805, 1990, 2024, 1850. Say the century aloud for each.
+Year cards: 1790, 1805, 1990, 2024, 1850. Show each century on paper.

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 121 cards: fresh cases for the fix
 
-Print "made up, for practice" on every card. None of these is in a dossier or a teaching piece.
+Print "made up, for practice" on every card. Use these only in Groups. Each child points to evidence and says the answer together or to a partner. Give out the different exit passages afterward.
 
 ## Fresh strip (Group A)
 

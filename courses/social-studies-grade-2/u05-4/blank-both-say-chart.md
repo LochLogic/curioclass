@@ -9,14 +9,13 @@ credit: ours
 
 Name ______________________
 
-Two columns, five rows. Cut detail cards are placed in the rows.
+Place one detail in each row.
 
 | Both say | Only one says (write A or B) |
 |---|---|
 | &nbsp; | &nbsp; |
 | &nbsp; | &nbsp; |
 | &nbsp; | &nbsp; |
+| &nbsp; | &nbsp; |
 
-Under the chart: "Both say ___; only ___ says ___."
-
-Use: day 68 (with the Rin model, the Catherine card and the Anna card); kept on the wall through day 69 and day 70's item 7.
+Both say ____________. Only ____________ says ____________.

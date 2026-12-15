@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep apart from cards-exits-117-119.md. Marking: shown, shown with help, not yet seen.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 117
@@ -40,6 +42,13 @@ Teacher only. Keep apart from cards-exits-117-119.md. Marking: shown, shown with
 
 <!-- end keys -->
 
-Day 118 has no exit. Its retained claim sheet is read on day 119 with a one-line cue.
+Day 118 writing exit, P118a. Read every marked revision on the original claim sheet. Look for a claim, a detail from each named source and a limit. Point out where each detail supports the claim. Return one written cue on day 119. No separate score.
+
+Day 121, alternative examples for E121 and E121b. Accept any supported correction and reason.
+
+- A. Both lofts operated from 1660 to 1680 because the longer band covers the whole shorter one.
+- B. A calm bay on a poster cannot establish safe sailing. The town log records three wrecks.
+- C. The bridge was lost to flooding. The later fare increase was the owner’s decision.
+- D. Tom was enslaved. Hal’s seven-year service had a fixed end. The church book distinguishes their terms.
 
 Day 119 fresh timeline records (teaching, the record scored as R3 once revised): the market hall and the rope walk overlapped, from 1710 to 1730.
