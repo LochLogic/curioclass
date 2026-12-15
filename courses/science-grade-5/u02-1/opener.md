@@ -18,9 +18,11 @@ Print the section's shared sheets, current exits-18-22.md when present, teacher-
 
 ## Running the section
 
-More than ten readiness gaps makes the relevant four-minute move whole-class on day 19. E18 returns in Evidence return, five minutes. Subsequent repair days reserve two five-minute moves. Keep component stations separate. Day 20 has five simultaneous 45-second ruler turns per group and one shared five-minute shadow demonstration. Day 21 uses A21 unless source points are available. Never call the constructed values published results.
+Day 18 begins with the returned retry and a sketch from memory. Compare both willow changes on held sheets before drawing possible inputs. Day 19 uses M19 for a class check, then six one-minute views. Protect ten minutes during On your own for day 17 readiness, four minutes per link and two for fresh explanations. Above ten gaps, teach that link to all.
 
-Every student may pass in public talk. Hear rotating six and mark who, with paper evidence from everyone. Planned-only prerequisite records are not proof of completed teaching; supply direct illustrated explanations. Read records aloud before independent reading. Student pages stay within 350 words, with plain printed stems and 15-word sentences.
+On day 20 check ruler endpoints before five 45-second turns per table and a shared five-minute shadow reading. Day 21 uses invented A21 for controls. Day 22 starts from the class table. Each child writes at three paper stations at their own desk before partner talk.
+
+On each teaching day, scan every child's retrieval and check every response together before releasing the class. Repeat a missed distinction with its source. Allow one five-minute repair in Warm-up. During On your own meet the group selected from the last exit. Give the same contrast on paper if more children need it. Public talk is optional. Record speakers separately. Give each child four minutes alone on the covered slip and collect all thirty before cleanup.
 
 ## Safety and alternatives
 

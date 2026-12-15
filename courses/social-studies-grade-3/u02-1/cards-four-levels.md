@@ -28,4 +28,4 @@ A power is what a leader may do. A duty is what a leader must do.
 3. A long road that joins towns.
 4. Keeping the whole country safe from attack.
 
-Pairs place each need on the circle that looks after it and say why one level cannot do all four.
+Place each need on a circle by yourself. Use the town record for your last line. Compare with a partner.

@@ -5,14 +5,24 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
-# Exit card, day 4
+# Topic exit cards
 
-Say aloud: "This card is made up for practice." Print "invented for practice" in small letters at the foot of the card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud.
+Read only the prompt. Keep these directions in your hand. Give each child the named picture or strip without the key. Mark invented cases “invented for practice”. Present the new case only at the exit. Follow the timing on the day page and record each response privately.
 
-Days 1 to 3 exits use passages of Tools at Work (texts/g1-u1-02.md), reread aloud with the article picture; they need no card.
+## Day 1 (s01-X1v2)
 
-## Day 4 card (s01-X4, L.1.5b)
+Reread aloud the level paragraph of Builders at Work and hold up the article picture. Ask: "Which builder in the picture is doing the work in these words?" Every child points and holds the choice.
 
-This card is invented for practice. Read aloud: "A whisk is a kitchen tool. Its wires mix the eggs." Show two pictures: a whisk, and a spoon. Say: "Ask one question the card answers about the whisk, then tell what a whisk is: its kind and its use."
+## Day 2 (s01-X2v2)
 
-**Right answer:** A question the card answers, such as What does a whisk do? Then: a kitchen tool with wires for mixing eggs (the category and the use, in either order).
+Reread aloud the wheelbarrow paragraph of Builders at Work. Say: "Ask me one question that these words can answer." Every child answers individually.
+
+## Day 3 (s01-X3v2)
+
+Reread aloud the watering can paragraph of Tools on the Farm, then show the article picture. Say: "Tell me one thing the picture shows about the watering can that the words do not say." Every child answers individually.
+
+## Day 4 (s01-X4)
+
+This card is invented for practice. Read aloud: "A whisk is a kitchen tool. Its wires mix the eggs." Show two pictures: a whisk, and a spoon. Say: "Ask one question the card answers about the whisk, then tell what a whisk is: its kind and its use." Every child answers individually.
+
+Whisk and spoon.

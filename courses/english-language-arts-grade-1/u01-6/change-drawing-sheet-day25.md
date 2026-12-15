@@ -4,16 +4,18 @@ course: english-language-arts-grade-1
 unit: 1.6
 version: draft, not yet taught
 credit: ours
+teacher_note: Check the plan sketch first. Listen for a link to the article during the share.
 ---
-# Day 25 change drawing sheet
+# My change
 
-A page with two large boxes joined by an arrow.
+Before
 
-| Box | What to draw | Label |
-|---|---|---|
-| Before | My model as it is | ______ |
-| After | My model with one change | ______ |
+{sketch}
 
-Under the boxes: I changed my ______ because ______.
+After
 
-You write the sentences of the heard six on the line. Name: ______
+{sketch}
+
+Word ______
+
+I changed my ______ because ______.

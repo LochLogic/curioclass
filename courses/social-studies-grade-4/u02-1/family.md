@@ -11,6 +11,7 @@ credit: ours
 We will use maps and short sources to research Canada and Mexico.
 Children will explain connections and consider how trade affects different groups.
 Each child will keep notes, revise a report, and share a supported finding.
+Children will show their thinking on paper and check sources together.
 Our classroom stories are made up. They do not describe your household.
 No child needs to share family languages, purchases, beliefs, or personal history.
 Children may pass in public talk and respond privately.
@@ -26,6 +27,7 @@ School rules still apply.
 Usaremos mapas y fuentes breves para investigar Canadá y México.
 El alumnado explicará conexiones y considerará cómo el comercio afecta a distintos grupos.
 Cada estudiante guardará notas, revisará un informe y compartirá un hallazgo con evidencia.
+Cada estudiante mostrará sus ideas en papel y comparará fuentes con la clase.
 Las historias del aula son inventadas. No describen su hogar.
 Nadie necesita compartir idiomas familiares, compras, creencias ni historia personal.
 Se puede pasar durante conversaciones públicas y responder en privado.
