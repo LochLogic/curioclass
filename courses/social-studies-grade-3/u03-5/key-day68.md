@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Never given to children.
 
+Use the letter on each note. Collect one independent response from every child. Return a note on day 69. Keep original assessment scores.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 68
