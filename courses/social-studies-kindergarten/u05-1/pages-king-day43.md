@@ -19,9 +19,9 @@ A line of neighbors of many kinds walking side by side down a street, each holdi
 
 Model one claim: "I think we remember King's work, because this page shows people working together to change unfair laws."
 
-## Practice cards for pairs (not the exit's)
+## Practice cards
 
-Each pair sorts three cards and says "I think King's work was ___ because ___":
+Give each child both pages and three cards. Check each raised picture before moving on. Children draw from both pages alone. Then each pair sorts the three cards and says "I think King's work was ___ because ___":
 
 1. A crosswalk sign everyone follows (a rule everyone shares).
 2. A sign over a slide that says only some children may use it (an unfair rule).
