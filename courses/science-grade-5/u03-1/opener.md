@@ -16,13 +16,15 @@ Use observed properties and measured quantities to ask which tests could disting
 
 ## Before class
 
-Print only current-day portions of powder-cards, jar-drawing, property-table, property-cards, source-lined-notes, actual-fallback-log and exits-45-47. Print teacher-only-answer-keys from section 3.1 and keep them separate from child papers. Cover every future exit, end-of-unit item and retry. Actual logs record creator/date, sample identity, quantity, temperature, stirring and interval. Invented records are announced and printed as invented for practice.
+Print only current-day portions of powder-cards, jar-drawing, property-table, property-cards, source-lined-notes, actual-fallback-log and exits-45-47. Print only today's entries from key-unit-3.md in section 3.1. Keep them separate from child papers. Cover every future exit, end-of-unit item and retry. Actual logs record creator/date, sample identity, quantity, temperature, stirring and interval. Invented records are announced and printed as invented for practice.
 
 ## Running the section
 
-45: six parallel groups of five have five one-minute lens turns. Hear rotating six, 45 seconds each, within five minutes. Everyone submits paper. Day 46 preserves both ten-minute readiness repairs and ten minutes for E45 A/B. Day 47 has six one-minute demonstration scale visits within fourteen minutes, not thirty personal weighings. Children measure water personally. Day 51 provides personal tare/weigh rehearsal before day 59.
+Day 45 starts with a question about visible properties. Scan the shared color on every raised page before six trays begin five one-minute lens turns. Each child plans two tests alone.
 
-Every student may pass in public talk. Hear rotating six and mark who; individual paper reaches everyone. Explain conventions directly wherever earlier teaching was only planned. Allow neutral read-aloud or a scribe. Keep 15-word student sentences and 350 total printed student words per day.
+Day 46 checks each preview label before the next. In On your own meet the weight-unit group for five minutes, then the two day 44 readiness groups for ten minutes each. Day 47 checks the demonstration water reading before the trays work. Six one-minute scale visits fit the measuring block. Children measure water and height themselves, then compare complete rows alone. Day 51 gives personal weighing practice.
+
+Public talk is optional. Use a raised sheet wherever boards are called for. Check all thirty responses. Model the missed distinction and repeat before moving on. Give everyone the same independent four-minute paper exit. Keep optional speakers separate from exit evidence.
 
 ## Safety and fallback
 
@@ -30,7 +32,7 @@ Powders stay in labeled cups. Ask about food/powder allergies privately before u
 
 ## Common errors and response
 
-Letters A/B apply only when the stated claim matches. An unexplained answer gets a follow-up, not an assumed letter. Use the scheduled five-minute component move: compare two minutes, annotate two, submit one. More than ten misses replaces that group move with whole-class repair. Never add time or preview a held full response.
+Letters A/B apply only when the stated claim matches. An unexplained answer gets a follow-up, not an assumed letter. Use the scheduled five-minute component move: compare two minutes, annotate two, submit one. For more than ten misses, give the same cue to all within the slot, then check individual corrections. Never add time or preview a held full response.
 
 ## Evidence and sources
 

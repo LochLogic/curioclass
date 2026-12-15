@@ -25,8 +25,8 @@ The teacher reads aloud, once, without standing: "I pledge allegiance to the Fla
 
 ## Pairs' phrase and meaning cards
 
-Phrase cards: "Out of many, one"; "liberty and justice for all." Meaning cards: many joined as one; freedom and fair treatment. Each pair places each phrase with its meaning and a detail (the seal's banner; the Pledge line) and says "Out of many, one means ___." Turns: about 4 minutes.
+Phrase cards: "Out of many, one"; "liberty and justice for all." Meaning cards: many joined as one; freedom and fair treatment. Each pair places each phrase with its meaning and a detail (the seal's banner; the Pledge line) and says "Out of many, one means ___." Allow three minutes after the individual library drawings. Compare unity and fair treatment across both texts before releasing children to draw.
 
 ## Not used here
 
-The exit case and the end packet's seal view are kept closed and are not shown today.
+Save the exit case for the ticket and the new seal view for day 67.

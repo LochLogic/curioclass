@@ -5,7 +5,7 @@ unit: 6.3
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read the stem aloud in five Counting centers minutes on day 114. Observe six children for 45 seconds each; all children mark paper. Keep the teacher key private.
+teacher_note: On your own, day 114. Use only the student Exit box. Everyone records an equation in five minutes. Allow 30 seconds to open and close and six 45-second talk samples. Keep the teacher key private.
 ---
 # Exit box: equation record
 

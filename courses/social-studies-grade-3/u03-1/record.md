@@ -10,10 +10,10 @@ rows: 32
 ---
 # Unit 3 record sheet: how our community gets what it needs
 
-Write each child's name down the left, one row for each child, and keep one marking scale: shown, shown with help, not yet seen. Never write a count of reminders.
+Use one row per child. Record day 48 readiness support without scoring it. In Together scan every response. Note the clue to revisit and any group to meet during On your own.
 
-Columns: the readiness items R9 to R10c (day 48; no score, only the support used); one tick and a note for each exit E49 to E65; the day 67 prompts Q1 to Q8; and the record rows Q9 to Q11, one cell for each look-for: 2 when the child shows it alone, 1 when it needs a content prompt, 0 when it is missing; leave blank when not seen.
+For E49 through E65 mark every child's slip shown, shown with help or not yet seen. Include the exit boxes on days 51, 56, 59, 60 and 63. Return a written note. Keep the Clinic slip, supporting-question record and interest work with their written cues for day 66.
 
-Record rows: Q9, Q9b and Q9c (day 66, the two offers, the difference, and interest), Q10 (day 49 record, revised on day 66), Q11 (day 50 record, revised on day 66). Score from the day 66 revision after the written cue, and not before. The day 49 exit and the day 50 record are practice until then.
+Day 66: mark the fresh attempt before revision. Note any support needed on the final class tally separately. On day 67 mark Q1 through Q8 from the packet. Use only the revisions for Q9, Q9b and Q9c (fresh savings), Q10 (Clinic) and Q11 (supporting question). Mark each part 2 accurate, 1 partly accurate or 0 missing or contradicted.
 
-Exits E49, E50, E51, E52 and E53 to E65 are heard from the day's six, rotating through the class. Day 68's fresh redo is not scored on this sheet; note only what help was used. A child may pass; try again another day and put the date in the cell.
+On day 68 use one fresh card per child. Keep the original score. Return a note on day 69.

@@ -16,13 +16,15 @@ A filter retains undissolved solid while liquid passes. Filtrate is the liquid t
 
 ## Before class
 
-Print only current-day portions of separation-sequence, magnetic-separation-diagrams, rust-records, controls-cards and exits-56-58. Print teacher-only-answer-keys from section 3.1 and keep them separate from child papers. Cover every future exit, end-of-unit item and retry. Actual logs record creator/date, sample identity, quantity, temperature, stirring and interval. Invented records are announced and printed as invented for practice.
+Print only current-day portions of separation-sequence, magnetic-separation-diagrams, rust-records, controls-cards and exits-56-58. Print only today's entries from key-unit-3.md in section 3.1. Keep them separate from child papers. Cover every future exit, end-of-unit item and retry. Actual logs record creator/date, sample identity, quantity, temperature, stirring and interval. Invented records are announced and printed as invented for practice.
 
 ## Running the section
 
-Day 56 has ten minutes for E55 I/E, thirteen for separation and twelve for cleanup. Five one-minute actions fit each parallel group. Day 57 has ten minutes for E56 F/H, six paper-control minutes, nine inspection minutes and fourteen model minutes. The simulation is unbuilt; paper fully supplies the comparison task. Day 58 rehearses correct separate components orally. Only E58 asks independent written paired-claim revision.
+Day 56 checks planned water amounts before five one-minute tray actions and six minutes of drainage and viewing. Day 57 checks dry controls before revealing results. Use six minutes for paper controls, nine for closed views and fifteen for individual models. On each day meet the second repair group during On your own.
 
-Every student may pass in public talk. Hear rotating six and mark who; individual paper reaches everyone. Explain conventions directly wherever earlier teaching was only planned. Allow neutral read-aloud or a scribe. Keep 15-word student sentences and 350 total printed student words per day.
+Day 58 starts with class tables. Scan raised property rows and control tags before adding each agreement to the chart. Children record evidence individually for fifteen minutes, then compare for six. Only the exit combines two claim revisions. Hold it until day 61.
+
+Public talk is optional. Use a raised sheet wherever boards are called for. Check all thirty responses. Model the missed distinction and repeat before moving on. Give everyone the same independent four-minute paper exit. Keep optional speakers separate from exit evidence.
 
 ## Safety and fallback
 
@@ -30,7 +32,7 @@ Day 56 needs goggles, checked clean sand, labeled portions, trays and twelve-min
 
 ## Common errors and response
 
-Letters A/E/F/G/H/I apply only when the stated claim matches. An unexplained answer gets a follow-up, not an assumed letter. Use the scheduled five-minute component move: compare two minutes, annotate two, submit one. More than ten misses replaces that group move with whole-class repair. Never add time or preview a held full response.
+Letters A/E/F/G/H/I apply only when the stated claim matches. An unexplained answer gets a follow-up, not an assumed letter. Use the scheduled five-minute component move: compare two minutes, annotate two, submit one. For more than ten misses, give the same cue to all within the slot, then check individual corrections. Never add time or preview a held full response.
 
 ## Evidence and sources
 

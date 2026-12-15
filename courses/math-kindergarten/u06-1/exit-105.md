@@ -6,6 +6,7 @@ stretch: 6
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket. Every child marks privately. Start at the flag. Accept either direction. Sample talk during the six marking minutes. Record only words heard.
 ---
 # Day 105
 

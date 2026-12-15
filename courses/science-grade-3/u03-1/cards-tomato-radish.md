@@ -8,7 +8,7 @@ credit: ours
 
 # Tomato and radish cards, day 38
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 ## Tomato photograph cards (photograph only)
 
@@ -17,7 +17,7 @@ Card B: a tomato plant with yellow flowers. Day 60.
 Card C: a tomato plant with green fruit, then red fruit. One fruit is cut open to show seeds. Day 90.
 Card D: a dry brown tomato plant. Day 130.
 
-The class pairs lay the dated class plant record beside these cards. They add the pictured stages in dotted boxes.
+Show each outline beside the dated class record. Add pictured stages to your own drawing.
 
 ## Radish card (for the support group)
 
