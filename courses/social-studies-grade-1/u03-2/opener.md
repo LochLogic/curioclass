@@ -13,7 +13,11 @@ Five days, 22 to 26, of 30 minutes. The class meets four real leaders from short
 
 ## How the days run
 
-Days 22 to 25: reopen and repair (5), words with pictures (3), read-aloud with sourcing (7), action chart (4), questions and hearing the six (7), exit (4). Day 26: reopen (5), revisit the board (4), compare in pairs and hear the six (10), share (7), exit (4). Every child marks the exit; the teacher hears the spoken part from one rotating six.
+Days 22 to 25 use Warm-up 5, Teach 7, Together 4, On your own 7, Partners 3 and Exit ticket 4. Compare Lincoln's old paper and the modern explanation point by point. Trace each part of the Huerta and Mankiller accounts to its maker. Scan every child's picture number or split-card placement, reread the missed line and ask everyone to try again. Give everyone a copy of the pictures before independent work.
+
+Day 26 uses Warm-up 5, Teach 3, Together 5, On your own 9, Partners 4 and Exit ticket 4. Check everyone's quality against both school jobs. Children use two chart rows alone before partners compare sources. Keep the caring card back until after the exit.
+
+Read every prompt aloud. Use one common repair in the Warm-up if more than a third missed it. Meet other needs in short groups during On your own. During Partners sample three pairs for 30 seconds each using the record sheet rotation. Every child answers every exit prompt independently. Hold each display steady while you scan by row. Note uncertainty separately and never infer unheard words. Give everyone their results privately.
 
 ## The ideas, at an adult's level
 
