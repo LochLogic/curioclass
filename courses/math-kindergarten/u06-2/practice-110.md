@@ -5,6 +5,7 @@ unit: 6.2
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Scan both groups during each echo. Point to the extras and repeat a confused name.
 ---
 # Practice 110
 
