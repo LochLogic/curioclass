@@ -5,8 +5,22 @@ unit: C
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 78 to 80
+# Check 1 response cards
 
-Only day 80 has an exit; days 78 and 79 hold the check items themselves. Say aloud each time: "This card is made up for practice." Print "invented for practice" in small letters at the foot of the card. Plain black type on white. Answers and wrong answers are in items.csv and wrongs.csv, not here.
+Days 78 and 79 have no exit ticket. On day 80 keep each display covered until its own ticket. Use the day key privately.
 
-- **Day 80 (c1-X80, with c1-P80-11 in the exit box on the student page).** This card is invented for practice. Card text (print it above the ask, once): "Mr. Diaz made a quiet corner in the hall. A rug keeps the corner soft and quiet. A lamp makes it easy to read. Children who need quiet go there for five minutes. Then they walk back to class." Ask one: Read the card. Why is there a rug? Copy the words that tell you. Ask two, printed in the exit box on the student page and not on the strip (c1-P80-11): Join the two ideas with a linking word: The corner has a rug. The corner has a lamp.
+## Unit display only
+
+A Quiet Corner. Invented for practice.
+
+Mr. Diaz made a quiet corner in the hall. A rug keeps the corner soft and quiet. A lamp makes it easy to read. Children who need quiet go there for five minutes. Then they walk back to class.
+
+Use the printed half slip for c1-X80 and the exit box on sheet 80A for c1-P80-11. Collect both from every child.
+
+## Skills display only
+
+From Frogs: Bodies and Homes, Frogs and Toads, The eggs.
+
+**c1-P80-12.** The clump sits at the edge of the water, partly under the surface. Split partly and tell what it means here.
+
+Each child shows one named paper. On the back of a spare record sheet make 30 rows with columns for name, evidence, link, word split, meaning and next group. Record all four results separately. Return with the course record on day 160.

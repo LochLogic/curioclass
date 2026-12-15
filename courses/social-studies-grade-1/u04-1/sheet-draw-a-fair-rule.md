@@ -9,10 +9,10 @@ credit: ours
 
 Name ______________________
 
-Draw one rule that makes a vote fair.
+Draw one fair rule from the card.
 
 |  |
 |---|
 | &nbsp;<br><br><br><br><br><br><br><br> |
 
-One word for my picture: ______________________
+One word if you like ______________________

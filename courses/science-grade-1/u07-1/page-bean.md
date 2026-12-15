@@ -13,4 +13,4 @@ Printed "invented for practice" under the picture and said aloud. Plain black li
 
 ## For the teacher
 
-Children point to the grown plant, the seed and the young plant. Say aloud that no food arrow is drawn, because the plant did not feed its young the way a robin does. The page carries the idea that grown plants, as well as animals, can have young (error E says grown plants cannot make young). Do not talk about how the seed is made. This is not the maple family of unit 3 and it is not a record of a real bean plant.
+Everyone points to the grown plant, the seed and the young plant and traces both arrows in the air. Check each direction. On day 58 separate and rearrange the stages before children signal which comes in the middle. Say aloud that no food arrow is drawn, because the plant did not feed its young the way a robin does. The page carries the idea that grown plants, as well as animals, can have young (error E says grown plants cannot make young). Do not talk about how the seed is made. This is not the maple family of unit 3 and it is not a record of a real bean plant.

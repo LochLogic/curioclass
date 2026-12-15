@@ -20,4 +20,4 @@ A shaded stretch and a sunny stretch of one small stream, measured on one summer
 
 Pairs trace: shade, then temperature, then organisms. This is one change: shade lost.
 
-Each child tags each organism: stays, moves, dies or arrives. The cold-water larvae die or move. The cold-water fish move. The warm-water animals arrive.
+Show each comparison. Then tag your own model using the story and the counts. Mark any uncertain result.

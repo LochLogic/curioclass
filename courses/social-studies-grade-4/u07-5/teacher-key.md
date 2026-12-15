@@ -10,6 +10,16 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
+## Checks before independent work
+
+Check every child's mark or jot. Point back to the source on a miss and check again. Keep these checks separate from individual paper exits.
+
+155, P155. Check the need against interrupted assembly or unusable courtyard space. Check time or wall space separately.
+
+156, P156. The chosen reader must be able to act on or route the request.
+
+157, P157. The planned change names an action or limit from written feedback. Score only the collected revision on end-record.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 155

@@ -8,14 +8,12 @@ credit: ours
 
 # Day 97 transfer cards (unscored)
 
-Both cards print as the two questions of one half sheet, the day 97 exit ticket.
-
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
-
 ## Card 1
 
-Invented for practice. An undisturbed cliff. Low layer: lily-leaf prints 30 centimeters across (a guide: still water). High layer: prints of a dry-soil shrub (a guide: dry ground). The class log shows one frosty week. Which layer is older? What was the place like each time? Why can one week not tell us?
+Invented for practice. An undisturbed cliff. Low layer: lily-leaf prints 30 cm across (a guide: still water). High layer: prints of a dry-soil shrub (a guide: dry ground). Which layer is older? Say what the place was like each time.
+
+On the cliff, the class log shows one frosty week. Why can one week not tell us about long ago?
 
 ## Card 2
 
-Invented for practice. Rain washes soil from a hillside into a gully. Goal: at least 5 of 8 saplings stay, within 5 tokens. A brush fence costs 3 tokens, and 6 of 8 stay. A concrete channel costs 8 tokens, and 8 of 8 stay. Which has merit? Say why the other design does not.
+Rain washes soil into a gully. Goal: at least 5 of 8 saplings stay, within 5 tokens. A brush fence costs 3 tokens. Six of eight stay. A concrete channel costs 8 tokens. All eight stay. Which has merit? Say why the other design does not.

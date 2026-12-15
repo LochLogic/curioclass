@@ -21,9 +21,9 @@ Copy on a class list. Record each named component separately. Heard is an access
 
 ## Routing
 
-Q/R: waves. S/T/U: codes. V/W/X: land. Y/Z: history. Collision B/C joins the wave visit with the earlier energy model. For error x, name the actual gap. More than ten of thirty prioritizes that route inside twelve minutes. Assign one priority route per child; revise both checks. Keep unresolved needs recorded.
+Display only the routes and letters. Waves Q/R includes collision B/C with the earlier energy model. Codes S/T/U, land V/W/X and history Y/Z run alongside it. For error x, name the actual gap. Check every child's underlined evidence and circled route against feedback. Redirect mismatches privately. Prioritize gaps shared by more than ten. Lead the largest group for the eight-minute review. Each child then works alone on one parallel case and revises both checks. Keep unresolved needs recorded.
 
-Readiness has a separate diagnostic record: state recognition and locating by key, same category words. Record construction separately. Day 78 reserves five minutes for a water gap, five for a model gap. Review written grade 2 days 7 and 8 water-state/key work; reteach missing ideas explicitly. Land-water model remains separate retrieval.
+Use the readiness map and intact paper model from each child as the exit. After class record state recognition and locating by key in a separate diagnostic record using the same categories. Record construction separately. Day 78 reserves five minutes for a water gap and five for a model gap. Teach missing ideas as new. Give both responses for both gaps.
 
 ## Item answers
 

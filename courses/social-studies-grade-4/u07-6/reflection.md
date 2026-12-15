@@ -18,4 +18,4 @@ A component still needing evidence: ________________________________________
 
 My next written move: ________________________________________
 
-This reflection is unscored.
+Turn in your own reflection with your work. This reflection is unscored.

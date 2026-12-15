@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.2
 version: draft, not yet taught
 credit: ours
+teacher_note: check all direction signals before moving the token. Give each child a separate copy. No hidden cue, bell, buzz or evidence flap in practice.
 ---
 
 # Visible meanings and revealed actions
@@ -18,8 +19,4 @@ Invented for practice. Meanings and completed actions stay visible.
 
 [[s06-P103]]
 
-________________________________________________________________
-
-________________________________________________________________
-Teacher: point to a present flag and its already-revealed action.
-No hidden cue, bell, buzz or evidence flap in practice.
+First stripes: ______ Dots: ______ Later stripes: ______

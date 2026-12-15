@@ -212,28 +212,28 @@ from_day,to_day,what,where,minutes,error,note
 135,136,s06-Q1 s06-Q1b s06-Q1c s06-Q2 s06-Q2b s06-Q2c s06-Q2d s06-Q2e s06-Q3 s06-Q3b s06-Q4 s06-Q4b s06-Q5 s06-Q5b s06-Q5c s06-Q5d s06-Q5e s06-R1 s06-R2 s06-R2b s06-R3 s06-R4 s06-R4b,Feedback,5,,"each child reads the teacher note on the day 135 sheet: one missed idea circled, one sentence"
 135,136,s06-Q1 s06-Q1b s06-Q1c s06-Q2 s06-Q2b s06-Q2c s06-Q2d s06-Q2e s06-Q3 s06-Q3b s06-Q4 s06-Q4b s06-Q5 s06-Q5b s06-Q5c s06-Q5d s06-Q5e s06-R1 s06-R2 s06-R2b s06-R3 s06-R4 s06-R4b,Groups,20,,At most four five-minute group rounds. Use prior examples and simultaneous marks. Reserve fresh cards for the individual task.
 134,136,s06-E134 s06-P134a s06-P134b,Feedback,0,M,Return day 134 work with day 135. Include an overlap miss in the dated-card task.
-141,142,s07-E141 s07-P141r1 s07-P141r2 s07-P141a s07-P141b s07-P141c s07-P141d s07-P141e,Return,5,I,the missed idea gets one repair with a fresh invented case; the others work from the written note
-142,143,s07-E142 s07-E142b s07-P142a s07-P142b s07-P142c s07-P142d s07-P142e,Return,5,A,the missed idea gets one repair with a fresh invented case; the others work from the written note
-143,144,s07-E143 s07-E143b s07-P143a s07-P143b s07-P143c s07-P143d s07-P143e,Return,5,C,the missed idea gets one repair with a fresh invented case; the others work from the written note
-144,145,s07-E144 s07-E144b s07-P144a s07-P144b s07-P144c s07-P144d,Return,5,O,the missed idea gets one repair with a fresh invented case; the others work from the written note
-145,146,s07-E145 s07-E145b s07-P145a s07-P145b s07-P145c s07-P145d s07-P145e s07-P145f,Return,5,B,the missed idea gets one repair with a fresh invented case; the others work from the written note
-146,147,s07-E146 s07-E146b s07-P146r s07-P146a s07-P146b s07-P146c s07-P146d s07-P146e s07-P146f,Return,4,N,the missed idea gets one repair with a fresh invented case; the others work from the written note
-147,148,s07-E147 s07-E147b s07-P147a s07-P147b s07-P147c s07-P147d s07-P147e s07-P147f,Return,4,D,the missed idea gets one repair with a fresh invented case; the others work from the written note
-148,149,s07-E148 s07-E148b s07-P148a s07-P148b s07-P148c s07-P148d s07-P148e,Return,5,K,the missed idea gets one repair with a fresh invented case; the others work from the written note
-149,150,s07-E149 s07-P149a s07-P149b s07-P149c s07-P149d s07-P149e,Return,5,P,the missed idea gets one repair with a fresh invented case; the others work from the written note
-150,151,s07-P150a s07-P150b s07-P150c s07-P150d s07-P150e s07-E150 s07-P150f s07-P150g,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-151,152,s07-P151a s07-P151b s07-E151,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-152,153,s07-P152a s07-P152b s07-E152 s07-P152c s07-P152d,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-153,154,s07-E153 s07-E153b s07-P153a s07-P153b s07-P153c s07-P153d s07-P153e,Return,5,G,the missed idea gets one repair with a fresh invented case; the others work from the written note
-154,155,s07-P154a s07-P154b s07-P154c s07-P154d s07-P154e s07-E154 s07-P154f,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-155,156,s07-P155a s07-P155b s07-P155c s07-P155d s07-E155,Return,4,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-156,157,s07-P156a s07-P156b s07-P156c s07-E156 s07-P156d,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-157,158,s07-P157a s07-P157b s07-P157c s07-P157d s07-E157,Feedback,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-158,160,s07-E158 s07-E158b s07-P158a s07-P158d,Feedback,0,E,the missed idea gets one repair with a fresh invented case; the others work from the written note
-141,158,s07-P141a s07-P142d s07-P147a s07-P148e s07-P150e s07-P151a s07-P152a,Feedback,0,,records are read with the written note and revised on day 158 in the same five minutes
-159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Feedback,5,,"each child reads the teacher note on the day 159 sheet: one missed idea circled, one sentence"
-159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Groups,15,,"at most four groups by the largest gaps, one letter each, fresh cards; the others work in pairs from the written move"
-158,160,s07-P158b s07-P158c s07-P158e,Groups,0,,children not reached in the retry or the partner review are heard once at their group
+141,142,s07-E141 s07-P141r1 s07-P141r2 s07-P141a s07-P141b s07-P141c s07-P141d s07-P141e,warm-up,5,I,Review a reason for someone else with the garden. Take map and nation gaps to the small group.
+142,143,s07-E142 s07-E142b s07-P142a s07-P142b s07-P142c s07-P142d s07-P142e,warm-up,5,A,Use Bell Hollow to separate legal founding from earlier life.
+143,144,s07-E143 s07-E143b s07-P143a s07-P143b s07-P143c s07-P143d s07-P143e,warm-up,5,C,Mark the limits of the Lark Valley sheet. Compare dated outlines in the small group for Q.
+144,145,s07-E144 s07-E144b s07-P144a s07-P144b s07-P144c s07-P144d,warm-up,5,O,Link Ash Pond jobs to demand.
+145,146,s07-E145 s07-E145b s07-P145a s07-P145b s07-P145c s07-P145d s07-P145e s07-P145f,warm-up,5,B,Sort the four moves. Use the small group for free and forced labor.
+146,147,s07-E146 s07-E146b s07-P146r s07-P146a s07-P146b s07-P146c s07-P146d s07-P146e s07-P146f,warm-up,4,N,Order Mr. Vale's memory and recording. Revisit unsupported generalizations during independent work.
+147,148,s07-E147 s07-E147b s07-P147a s07-P147b s07-P147c s07-P147d s07-P147e s07-P147f,warm-up,4,D,Sort bakery and fair claims against their records.
+148,149,s07-E148 s07-E148b s07-P148a s07-P148b s07-P148c s07-P148d s07-P148e,warm-up,5,K,Trace the market and library overlap.
+149,150,s07-E149 s07-P149a s07-P149b s07-P149c s07-P149d s07-P149e,warm-up,5,P,Revise an appearance question to ask about an action.
+150,151,s07-P150a s07-P150b s07-P150c s07-P150d s07-P150e s07-E150 s07-P150f s07-P150g,warm-up,5,,Match the detail to its maker. Confer on missing action links during independent writing.
+151,152,s07-P151a s07-P151b s07-E151,warm-up,5,,Order Lila's actions and connect the change to the move.
+152,153,s07-P152a s07-P152b s07-E152 s07-P152c s07-P152d,warm-up,5,,Return written comments before revision and confirm outside listeners. File the listener question after sharing.
+153,154,s07-E153 s07-E153b s07-P153a s07-P153b s07-P153c s07-P153d s07-P153e,warm-up,5,G,"Trace the limits of recycling, then revise the practice strip from written feedback."
+154,155,s07-P154a s07-P154b s07-P154c s07-P154d s07-P154e s07-E154 s07-P154f,warm-up,5,,Compare a reason and wish. Test an unlimited result during independent work.
+155,156,s07-P155a s07-P155b s07-P155c s07-P155d s07-E155,warm-up,4,,Rehearse equal turns and compromise with the garden box.
+156,157,s07-P156a s07-P156b s07-P156c s07-E156 s07-P156d,warm-up,5,,Separate seeing the reminder from evidence it worked.
+157,158,s07-P157a s07-P157b s07-P157c s07-P157d s07-E157,own,5,,Return notes during feedback. Meet flagged writers for five minutes to link details and repair claims.
+158,160,s07-E158 s07-E158b s07-P158a s07-P158d,Feedback,0,E,Return revisions and exit feedback with the assessment. Use missing criteria or links to guide grouping.
+141,158,s07-P141a s07-P142d s07-P147a s07-P148e s07-P150e s07-P151a s07-P152a,warm-up,0,,Read annotated records during written feedback. Revise the two flagged components during On your own.
+159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R4c s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Feedback,5,,"each child reads the teacher note on the day 159 sheet: one missed idea circled, one sentence"
+159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R4c s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Groups,15,,Use up to four groups. Model for the largest while others use written moves. Each child gives one brief corrected line.
+158,160,s07-P158b s07-P158c s07-P158e,Groups,0,,Return day 158 notes. Practice missing moves in the action group without changing the observed retry score.
 61,62,s03-P61a s03-P61b s03-P61c s03-P61d s03-P61e,Warm-up,0,,practice page back from the folder with one written note; no talk time
 62,63,s03-P62a s03-P62b s03-P62c s03-P62d s03-P62e,Warm-up,0,,practice page back from the folder with one written note; no talk time
 63,64,s03-P63a s03-P63b s03-P63c s03-P63d,Warm-up,0,,practice page back from the folder with one written note; no talk time

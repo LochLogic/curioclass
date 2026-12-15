@@ -14,4 +14,4 @@ Use four minutes for R1, three for R2 and three to collect/sort.
 
 **s06-R2.** Ears receive sound; turning is the response. No brain mechanism required.
 
-Return in day 95 Return and repair: five minutes seeing, five receiving/response, five changed-case check. Day 96 rechecks sensory receiving for five minutes, after seeing repair. Do not require reflection or a brain mechanism on readiness.
+These are alternate prompts. Use the actual day 93 records for day 95. Allow five minutes for seeing in the Warm-up, five for receiving roles in Teach and five to check all book and clap matches in Together. Day 96 rechecks sensory receiving for five minutes, during individual work after seeing repair. Do not require reflection or a brain mechanism on readiness.

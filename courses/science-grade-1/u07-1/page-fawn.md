@@ -29,4 +29,4 @@ A three-caption page, read aloud, one copy for each group of five and one large.
 
 ## For the teacher
 
-Name hiding quietly as something the young does. The pattern is the same three links as the robin (the young does, the adult does, so the young stays alive) in a different form. A fawn that looks alone is normal. Do not say the adult left because she does not care, and do not give either deer a feeling. Error A (only the adult helps) is met here: trace the fawn lying still to staying hidden.
+Scan every raised chart after each action. Reread the first line and let everyone retry if the young box is empty. Name hiding quietly as something the young does. The pattern is the same three links as the robin (the young does, the adult does, so the young stays alive) in a different form. A fawn that looks alone is normal. Do not say the adult left because she does not care, and do not give either deer a feeling. Error A (only the adult helps) is met here: trace the fawn lying still to staying hidden.
