@@ -7,7 +7,7 @@ credit: ours
 ---
 # The river story
 
-A made-up story, one page, for day 6. It is pleasant and cannot tell where water is. Say aloud that it is a story somebody made up.
+A made-up story, one page, for day 6. It is pleasant and cannot tell where water is. Say aloud that it is a story somebody made up. Display beside Water places for the finger vote. Wait for all choices before discussing Pip.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 

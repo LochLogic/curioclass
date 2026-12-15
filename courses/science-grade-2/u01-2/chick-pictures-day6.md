@@ -7,7 +7,7 @@ credit: ours
 ---
 # Chick pictures
 
-Retrieval of two-source practice from Grade 1. Two captioned pictures, as before. Print "invented for practice" in small letters at the bottom of each page.
+Retrieval of two-source practice from Grade 1. Read one caption at a time. Scan all points before showing the next page. Match a missed detail to its caption and repeat. Print "invented for practice" in small letters at the bottom of each page.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 
