@@ -19,13 +19,13 @@ Invented maps. Say first: "We made these maps for our class. The places are made
 
 **Picture:** A short road along a cove with a dock sign at one end and a flag at the other. The label reads one box is five steps. The path is exactly four boxes long, so count by fives: 5, 10, 15, 20. Then: a walker went 15 steps from the dock sign; how many lengths (three)?
 
-## Pairs work: two cards
+## On your own, then Partners
 
-Each pair gets six equal paper strips and two cards. Card 1: two paths from a school gate, one to a corner store (five boxes) and one to a pool (four boxes); the label reads one box is two blocks. Pairs lay strips along each path, say which path is longer (the corner store path), then which path is eight blocks (the pool path). Card 2: a path of five boxes from a swing to a slide; the label reads one box is five steps. A walker goes 15 steps from the swing: pairs count by fives, lay strips and stop where she stops (three lengths).
+Each child gets six equal paper strips and two cards. Card 1: two paths from a school gate, one to a corner store (five boxes) and one to a pool (four boxes); the label reads one box is two blocks. Children lay strips along each path, say which path is longer (the corner store path), then which path is eight blocks (the pool path). Card 2: a path of five boxes from a swing to a slide; the label reads one box is five steps. A walker goes 15 steps from the swing: children count by fives, lay strips and stop where she stops (three lengths).
 
 ## Day 5 repair card (error C)
 
-A fresh map with two paths, A and B, and a scale bar whose label reads one box is two paces; path A is three boxes long and path B is four. Pairs lay strips along each path and count the ground units aloud, then say which path is eight paces (B).
+A fresh map with two paths, A and B, and a scale bar whose label reads one box is two paces; path A is three boxes long and path B is four. Children lay strips along each path and count the ground units aloud, then signal which path is eight paces (B). Check each signal.
 
 ## For the teacher
 

@@ -857,3 +857,25 @@ sc2-E12,She brought a bicycle.,,,V,a thing not in the memory
 sc2-E13,She was sad.,,,V,a feeling for what it added
 sc2-X96a,A cart is circled.,,,N,a detail only Note 2 says taken as in both
 sc2-X96b,The harbor is good.,,,S,a claim with no detail or card
+s01-P1-1,I like the prettier one.,,,N,chooses by looks alone
+s01-P2-1,The title tells me the triangle means barn.,,,A,uses the title for the job of the key
+s01-P3-1,Nothing is north because nothing is above the bench.,,,B,uses page top for north
+s01-P4-1,"Store, five blocks. Pool, four blocks.",,,C,counts strips as blocks
+s01-P4-2,Fifteen strips.,,,C,ignores the scale label
+s01-P5-2,There is a creek.,,,D,names water without a human action
+s01-P12-2,North America on the country in the middle.,,,H,uses the continent as a country
+s01-P16-8,Square for both.,,,P,the key cannot distinguish the features
+s01-P1-2,Points to land twice.,,,,confuses land with water
+s01-P2-2,The prettiest plan for every job.,,,N,chooses by looks
+s01-P3-2,The title tells me what the square stands for.,,,A,confuses title and key
+s01-P4-3,Kite shop because it is at the top.,,,B,uses page position
+s01-P5-3,Hatches the stream as land.,,,,confuses land and water
+s01-P6-2,There is a field.,,,D,names only a feature
+s01-P7-2,The Hall Library made it.,,,E,accepts the keeper as maker
+s01-P8-4,The Hill Library made the second.,,,E,takes a keeper for the maker
+s01-P9-2,County Archive made it.,,,E,treats the archive as maker
+s01-P10-2,Earth has gaps.,,,Q,confuses model and Earth
+s01-P11-2,They are the same size on Earth.,,,G,trusts drawn size
+s01-P12-3,All shapes and sizes must stay the same.,,,G,treats the flat view as unchanged
+s01-P13-2,North America goes inside the country.,,,H,reverses country and continent
+s01-P14-2,I put the shelf first to look nice.,,,I,places a feature by preference
