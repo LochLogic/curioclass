@@ -5,7 +5,7 @@ unit: 7.2
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Read the invented removal story aloud. Blank paper is intentional; do not draw the solution. Return on 125 in the five-minute H slot.
+teacher_note: Read the invented removal story aloud. Blank paper is intentional; do not draw the solution. Return on day 125 in Warm-up for H.
 ---
 # Exit box
 
