@@ -19,7 +19,7 @@ Four small picture cards, one for each of pages 3, 5, 6 and 7 of Mira Makes a Ro
 
 ## Page 6
 
-**Picture:** a road of blocks that bends around a corner, a blue scarf lying across it and a small block bridge over the scarf. **Read:** "Mira tried two short blocks side by side. The road bent around the corner."
+**Picture:** a road of blocks that bends around a corner, a blue scarf lying across it and a small block bridge over the scarf. **Read:** "Mira tried two short blocks in an L. The road bent around the corner like a curl."
 
 ## Page 7
 

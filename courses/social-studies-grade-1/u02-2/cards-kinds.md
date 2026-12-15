@@ -11,7 +11,7 @@ Say first: "We made these cards. The people in them are made up." Every invented
 
 ## The six kind boxes
 
-Six open boxes, each headed by one word and one small picture: **photograph** (a camera), **letter** (an envelope), **object** (a hand holding a thing), **map** (a flat drawing seen from above), **building** (a house front), **story people tell** (a mouth and a sound mark). Pairs say "This ___ is a ___."
+Six open boxes, each headed by one word and one small picture: **photograph** (a camera), **letter** (an envelope), **object** (a hand holding a thing), **map** (a flat drawing seen from above), **building** (a house front), **story people tell** (a mouth and a sound mark). After sorting alone, pairs say "This ___ is a ___."
 
 ## The teacher's six models (day 14, about 50 seconds each)
 
@@ -24,9 +24,9 @@ For each, say the four source questions in this order: what kind, who made it (k
 5. **Building:** a photograph of our own school building (the maker is known, the teacher; new).
 6. **Story people tell:** a made-up school helper, Ms. Dale, tells the class how she drove a school bus long ago (read aloud by the teacher, made up; the maker is known; old in the telling).
 
-## The twelve cards for pairs (day 14)
+## The twelve cards per child (day 14)
 
-Pairs sort twelve cards into the six boxes. Each box gets two cards. The six models above are not used again.
+Read the shuffled cards aloud. Each child sorts twelve cards alone into six boxes. Each box gets two cards. The six models above are not used again.
 
 - **Photograph:** a pretend photograph of a stone fountain in a park; a pretend photograph of a row of coat hooks.
 - **Letter:** "Dear Room 4, your seeds came in. From Quinn." and "Dear Room 4, the paint is on the shelf. From Rae."
@@ -38,3 +38,5 @@ Pairs sort twelve cards into the six boxes. Each box gets two cards. The six mod
 ## The helper's mistake (day 14, error L)
 
 The made-up helper looks at the Johnston print and says "The children are sad." The class repairs it: we say what we see; the caption does not tell feelings or who they are.
+
+For Together use loose copies of the six box icons. Check the choices for Mo and the reading corner one at a time. Revisit the greeting or view from above for misses. For the photograph check the visible or unknown signal against the caption.
