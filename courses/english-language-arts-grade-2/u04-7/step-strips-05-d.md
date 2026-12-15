@@ -7,4 +7,9 @@ credit: ours
 ---
 # Step strips for 05-d (day 143 and day 146)
 
-Four strips, one for each step of planning a pot from the text, printed large and cut apart. Pairs order the strips on the table, then say why one step must come before the next, pointing at the change the first step makes. Use the steps the article gives, in the article's words. The strips are never the exit case.
+Give each child a mixed set. After the class models one swap, order the steps alone and draw what goes wrong in a different swap. Compare with 05-d.
+
+- Scatter the seeds thinly and cover them with soil.
+- Choose a pot with drainage holes.
+- Water gently.
+- Add stones and potting soil.

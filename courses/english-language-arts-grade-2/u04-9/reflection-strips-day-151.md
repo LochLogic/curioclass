@@ -7,4 +7,12 @@ credit: ours
 ---
 # Reflection strips (day 151)
 
-Three sentence starters on one strip: "I changed ___." "I changed it because ___." "Now a reader can ___." Children say each starter aloud as a whole sentence before writing any of it. No answers are printed.
+My packet helps ______
+
+I changed ______
+
+I changed it because ______
+
+Now a reader can ______
+
+My question ______

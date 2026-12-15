@@ -7,4 +7,12 @@ credit: ours
 ---
 # Contribution card (days 147 and 148)
 
-One card for each pair, two columns headed with each child's name. Under each name the child writes or draws one choice that child made (a word, a place, a size) and the pair signs. The teacher reads the cards the next day.
+Name ___ | Partner ___
+
+Day 147. My words ___ | My partner’s words ___
+
+Day 148. My change ___ | My partner’s change ___
+
+My reason ___ | My partner’s reason ___
+
+We each took a turn ___ ___

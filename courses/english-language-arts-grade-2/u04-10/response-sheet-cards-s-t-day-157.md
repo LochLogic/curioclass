@@ -7,4 +7,14 @@ credit: ours
 ---
 # Response sheet, cards S and T (day 157)
 
-Cards S (Rocks in the Sun) and T (Lights Out for Moths) are read cold. A sheet with one box for each card: "Draw one thing this card asks for. Label it with a word from the card." A line under each box for the label. Nothing is printed in the boxes.
+Read both cards on your own. Draw and label each change.
+
+S {sketch} ___
+
+T {sketch} ___
+
+Both ___
+
+Difference ___
+
+Reason ___ → Point ___

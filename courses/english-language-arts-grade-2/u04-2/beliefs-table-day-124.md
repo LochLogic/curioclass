@@ -7,6 +7,16 @@ credit: ours
 ---
 # Beliefs table, days 124 and 125
 
-One table per pair. Head the columns “Speaker,” “What this speaker believes or wants” and “Words that show it.” Label the four rows kind old man, kind old woman, greedy neighbor and lord. Children use the Japanese script to complete the last two columns.
+Write your own notes. Use each speaker’s words.
 
-The teacher fills a large copy on day 124 for one animal. On day 125 pairs fill their own and use it to read in parts. The tale is made up and claims no culture; say so aloud.
+Day 124
+
+Old man | Words ______ | Hope ______
+
+Neighbor | Words ______ | Hope ______
+
+Day 125. Invented play
+
+Squirrel | Words ______ | Want ______
+
+Tortoise | Words ______ | Want ______
