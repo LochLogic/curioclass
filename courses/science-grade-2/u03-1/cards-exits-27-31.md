@@ -4,47 +4,51 @@ course: science-grade-2
 unit: 3.1
 version: draft, not yet taught
 credit: ours
+audience: teacher
 ---
 
 # Exit cards, days 27 to 31
 
-Each exit has a picture card every child marks, and a spoken stem read once. Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Day 27 is practice only. The teacher hears a rotating six. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
+Teacher preparation. Prepare one named card per child for the current day only. Keep each part covered until its turn. Use these directions to draw the pictures and add the response rows in large print. Give children only their picture and choices. Read the exact words aloud once. Say each case is invented for practice. Read the response labels neutrally. Everyone points independently on the signal using movable paper arrows with folded tape. Collect the named cards with the arrows attached. With no printer, copy the choices on scrap and show the pictures on the board.
 
-## Day 27 exit card: two blue squares
+## s03-X27
 
-**Picture:** A blue sponge and a blue board side by side, the same shade of blue. Under them, three cards: a color swatch (look at the color), a finger pressing down (press), and a ruler beside a square (look at the size).
-**Say:** "Pip wants to know which one is softer. Which test tells: look at the color, press, or look at the size? Point."
-**Key (teacher):** Press. Listen for the words that color tells only the color; the point alone earns the card. Look at the color is error B. Look at the size tells how big, not how soft.
+**Prepare.** Show the two blue objects above three symbols, a color patch, a pressing finger and a ruler. Point to one.
 
-## Day 28 exit card: two light plans
+**Say.** Look at a blue sponge and a blue board, side by side, and three test cards: look at the color, press, or look at the size. Pip wants to know which one is softer. Which test tells? Point to a card.
 
-**Picture:** Two cards side by side. Plan 1: a flashlight on a stack of books, a thin paper sheet drawn between the flashlight and a screen, and a thick card sheet leaning beside it. Plan 2: the same flashlight drawn closer to the card sheet than to the paper sheet, with an arrow showing it moved.
-**Say:** "We want to know which sheet lets more light through. Touch the fair plan."
-**Key (teacher):** Plan 1. Listen for the words that the flashlight stays put and only the sheet changes; the touch alone earns the card. Plan 2, because closer shows it better, is error D.
+## s03-X28
 
-**Part b picture:** A small chart from a new light test, three rows with a picture of each sample and the test result in words: wax paper, lets some light through; foil, blocks light; tissue paper, lets some light through.
+**Prepare.** Show the two numbered plans side by side. Put each sheet between lamp and screen. In plan 2 show the lamp moving toward the card. Point to one plan.
 
-**Say, part b:** "Touch the two samples that sort together by what the light test showed."
+**Say.** Look at two plans for one light test. Plan 1 keeps the flashlight on a stack of books and swaps a thin paper sheet for a thick card sheet in front of it. Plan 2 moves the flashlight closer for the card sheet. We want to know which sheet lets more light through. Touch the fair plan.
 
-**Key, part b (teacher):** Wax paper and tissue paper. Listen for the words that both let some light through; the touch alone earns the card. Wax paper and foil, because they both look shiny, is error B: the test result sorts, not the look.
+## s03-X28b
 
-## Day 29 exit card: one puddle
+**Prepare.** Reveal a separate chart with the three named rows and read each result. Use two pointers.
 
-**Picture:** Two cards. Card 1: a puddle at dawn with a thin skin of ice, labeled morning. Card 2: the same puddle at the same place, flowing, with ripples, labeled noon. Under them, two circles: yes, no.
-**Say:** "Pip says the ice in the puddle is not water. Is Pip right? Point to yes or no."
-**Key (teacher):** No. Listen for the words that ice is water that is solid and the same water flows at noon; the answer alone earns the card. Yes is error C.
+**Say.** Look at a chart from a new light test. Wax paper: lets some light through. Foil: blocks light. Tissue paper: lets some light through. Touch the two samples that sort together by what the light test showed.
 
-## Day 30 exit card: two new strips
+## s03-X29
 
-**Picture:** Two cups with a strip standing in each, drawn from the side, each with a cup line marked on the strip. Strip K: a clean strip with no wet mark above the cup line. Strip L: a strip with a wet mark climbing to the line marked 6 above the cup line. The facts are in the picture only; the child reads them. A small ruler beside each, zero at the cup line.
-**Say:** "How far did the water climb in the strip that took water in?"
-**Key (teacher):** 6 centimeters, on strip L, read from zero at the cup line. Strip K, because nothing climbed so it took in the most, is error F.
+**Prepare.** Show morning ice and noon ripples over yes and no. Point to the word said.
 
-## Day 31 exit cards: two bars, then two hats
+**Say.** Look at two cards of one puddle. In the morning it has a thin skin of ice. At noon the same puddle is flowing. Pip says the ice in the puddle is not water. Is Pip right? Say yes or no.
 
-**Part a picture:** Blank axes on squared paper, one square for each centimeter, and a bottom line labeled zero. Two labels under the axes: strip M, strip N. Say: "Strip M and strip N both had water climb 4 centimeters. Draw the two bars."
-**Key (teacher):** Two bars of equal height, each 4 squares, one for M and one for N, both starting at the bottom line. A different height has no letter: note it on the drawing and the child redraws at the table.
+## s03-X30
 
-**Part b picture:** Two cards. Hat M: a doll under a hat with a dry paper tab beneath. Hat N: a doll under a hat with a wet tab beneath. Under them, two circles: hat M, hat N.
-**Say, part b:** "The water climbed the same in both strips. What on the cards tells you which hat to use?"
-**Key (teacher):** The doll stayed dry under hat M, so hat M. Hat N, because it takes water in, is error H.
+**Prepare.** Rule K and L from 0 to 9 cm in equal steps. Start both at the cup line. Leave K dry above it and shade L to tick 6. Point at the reading on the ruler while showing the number.
+
+**Say.** Look at two new strips after a dip in a cup. A small ruler beside each strip has zero at the cup line. How far did the water climb in the strip that took water in?
+
+## s03-X31a
+
+**Prepare.** Use only the paper ticket for this part. Before copying, rule six equal steps above zero in the answer space, labeled M and N below the two columns. Cover part b.
+
+**Say.** Look at blank axes and a grid where one square is 1 centimeter. Strip M and strip N both had water climb 4 centimeters. Draw the two bars.
+
+## s03-X31b
+
+**Prepare.** Show the two dolls under M and N. Provide separate hat and evidence rows. Hat choices are M, N or either. Evidence choices are wet doll under N, equal climbs, dry doll under M. Use one pointer per row.
+
+**Say.** Look at two cards. Under hat M the doll stayed dry. Under hat N the doll got wet. The water climbed the same in both strips. What on the cards tells you which hat to use?

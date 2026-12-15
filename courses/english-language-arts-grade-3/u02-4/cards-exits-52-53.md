@@ -7,8 +7,16 @@ credit: ours
 ---
 # Exit cards, days 52 and 53
 
-Say aloud each time: "This card is made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading. Every exit is one ask; read each card twice before the children answer. Answers and wrong answers are in items.csv and wrongs.csv, not here.
+Cut by day. Keep each card covered until its turn. Use these as display masters. Read or show the stimulus once for the class, repeating as directed. Use the printed exit slip or student page for written answers and the speaking slip for oral records. Keep device cards private. Collect one named response per child. Use the day key for each part.
 
-- **Day 52 (s02-X52).** This card is invented for practice. Card: "A frog's feet left round marks in wet clay." Ask: Write one sentence that gives the situation for a tale explaining these marks.
-- **Day 52 (s02-X52b).** This card is invented for practice. Card: "A frog's feet left round marks in wet clay." Ask: Write one sentence that closes a tale explaining these marks.
-- **Day 53 (s02-X53v2).** No card: the exit asks on page 1 of the frog book (items.csv).
+Prepare answers alone. For spoken parts take turns in pairs. Write the speaker’s key words without hints. Have the speaker check the record.
+
+## Day 52
+
+**Write (s02-X52).** Invented for practice. Card: "A frog's feet left round marks in wet clay." Ask: Write one sentence that gives the situation for a tale explaining these marks.
+
+**Write (s02-X52b).** Write one sentence that closes a tale explaining these marks.
+
+## Day 53
+
+**Say (s02-X53v2).** Read aloud twice: page 1 of the frog book, the paragraph that starts "Frogs live almost everywhere." Ask: Say in one sentence what this paragraph is mostly about.

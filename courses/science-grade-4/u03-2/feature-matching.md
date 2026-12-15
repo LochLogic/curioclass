@@ -21,5 +21,4 @@ Match each teaching label to one isolated feature card.
 | Amplitude | |
 | Wavelength | |
 
-Card A: undisturbed level. Card B: highest point. Card C: lowest point.
-Card D: distance from rest. Card E: distance between matching peaks.
+Show one letter at a time. Check each match before moving on.

@@ -7,4 +7,16 @@ credit: ours
 ---
 # Three-time line
 
-Print one for each child. A line with three boxes, left to right: Before (it happened), Now (it is happening), Later (it will happen). Under each box a blank line. The child writes one verb from their own draft in all three boxes, and underlines the part of the verb that changed.
+Write the same action in each box. Show the three forms together.
+
+| Before | Now | Later |
+|---|---|---|
+| __________ | __________ | __________ |
+
+Try a verb from your own tale.
+
+__________________________________________
+
+__________________________________________
+
+__________________________________________

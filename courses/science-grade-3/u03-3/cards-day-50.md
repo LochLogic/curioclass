@@ -8,9 +8,9 @@ credit: ours
 
 # Cards, day 50
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
-Four short cases. Read each aloud. Pairs name the trait and the surroundings.
+Four short cases. Read each aloud. Show the class your evidence for each. Write your own explanation on case 3 or 4.
 
 ## Case 1: kale
 

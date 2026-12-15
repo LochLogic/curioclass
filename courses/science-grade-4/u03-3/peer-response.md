@@ -21,7 +21,9 @@ Make a card code and a gentle tap code for BEND, ROLL, and PRESS. Show how each 
 
 Each proposal's boundary: __________________________
 
-Materials and criterion: ___________________________
+Materials: __________ Criterion: _____________________
+
+Show your criterion before drafting both rules.
 
 Peer suggestion: __________________________________
 
