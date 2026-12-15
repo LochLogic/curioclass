@@ -13,7 +13,11 @@ Days 57 to 61 finish the unit "Work and trade". Day 57 sets up a class store: si
 
 ## How the days run
 
-Day 57 reopens the F and G repair and the day 26 map and key, then the teacher sells a drawing for two tokens and a paper-folding service for three, roles swap, and tables place price tags and shelf symbols. Day 58 reopens E and F, gives each child five tokens in a named envelope, and runs the store while the teacher hears fifteen children in round one (item 7). Day 59 begins with a saved token bought, reopens D and K, hears the other fifteen, and closes the wonder wall. Day 60 is the observation task: two minutes of directions, five blocks of three minutes, no completed example visible, and a quiet close, while the teacher hears eighteen children in round two (the short spoken parts of items 2 to 6). Day 61 returns the record by part, privately, runs three groups for Work, Choice and Exchange, and hears round two's last twelve during the fresh tries.
+On 57 check every key match before children map and price alone. On 58 check each map against the room before children plan a purchase or saving. Partners run the six stations. On 59 spend saved tokens in parallel, then compare the class tally with the book. Check every source choice before children draw and revise claims. Trace any mistaken symbol, price or source and try again.
+
+Hear fifteen children on 58, all during exchanges. Hear the other fifteen on 59. Use the claim card routine, including written feedback read aloud and an immediate revision. Keep every first attempt and exchange question as practice.
+
+On 60 use two minutes for directions, five three-minute blocks and three minutes to close. All respond. Hear the same eighteen in each block. The optional ten minutes extend individual communication. The remaining twelve finish their turns in the first ten minutes on 61 before any teaching. Return the record privately. Check each child's group icon and redirect a mismatch. Teach Work, Choice and Exchange, largest first. Finish with independent fresh cards and an exit for everyone.
 
 ## The ideas, at an adult's level
 
@@ -21,7 +25,7 @@ A buyer pays; a seller is paid. A price is what the buyer gives. A shelf symbol 
 
 ## Care
 
-Tokens are paper and worth one each; there are no coins or bills and no real money is used. A child may say no to any trade or sale and may pass. No result is said aloud. The record is kept by part, not by child, and is never read aloud. No child is asked what they have or what their family buys; the store runs on tokens every child gets. Invented workers only.
+Tokens are paper and worth one each; there are no coins or bills and no real money is used. A child may say no to any trade or sale and may pass. No result is said aloud. The record is kept by part, not by child, and is never read aloud. No child is asked what they have or what their family buys; the store runs on tokens every child gets. Teaching stories use invented workers. The assessment photograph documents real workers.
 
 ## The errors, in plain words
 
@@ -37,4 +41,4 @@ A large store map, shelf symbols, a key box, price tags with dots and numerals, 
 
 ## Exit tickets
 
-Exits for days 57 and 58 are new cases printed "invented for practice" and never used in teaching or in the store. Day 59 has one stem. The marking scale is one: shown, shown with help, not yet seen.
+On days 57 to 59 use these steps. Read the reserved scenes and prompts aloud. Give each child only the pictures for today's exit. Circles are loose paper rings and dots are movable pieces. Each child leaves placements in view and gives their own brief answer by voice, sign or aid. Check every seat, 30 x 7 seconds including ticks. Use 90 seconds for class directions and placements. Keep unaided placements separate from explanations. If time runs out leave the missing part blank. Day 60 uses the observation itself. On 61 check the fresh cards, then use the Bello scene with all.

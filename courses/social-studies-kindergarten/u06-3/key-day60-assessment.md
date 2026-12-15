@@ -9,6 +9,10 @@ credit: ours
 
 Teacher only. Keep apart from the child page (pages-day60-assessment.md); never hand to children.
 
+## Administration
+
+Use the five fresh blocks in order. Check all placements. Tick the eighteen children's short responses separately in each block. Finish the remaining twelve before reteaching on 61. Record only observed evidence. A placement alone cannot establish a reason. Record items E1 to E3 only from day 60 onward. For E19, E20 and E20b score only the later response following written feedback read aloud in the original turn.
+
 ## Key
 
 - s06-E1: One plants seeds; the other keeps the plants of the town garden growing. Look for: describes both actions; uses the read-aloud.
@@ -28,7 +32,7 @@ Teacher only. Keep apart from the child page (pages-day60-assessment.md); never 
 - s06-E15: Points to the person who pays as the buyer, then to the shopkeeper as the seller. Look for: buyer is the one who pays; seller is the one who is paid and hands over the notebook.
 - s06-E16: The wooden spoon. Look for: token on the wooden spoon; not on the repair.
 - s06-E17: The bicycle repair, which is work someone does for the owner. Look for: token on the repair; not on the wooden spoon.
-- s06-E18: From work: the adult earns money by working and uses some to pay. Money saved or given also meets, since it came from someone's work. Look for: says the money comes from work, earned or paid, or saved or given; not that money just appears.
+- s06-E18: From work: the adult earns money by working and uses some to pay. Money saved or given also meets. Do not assume where a gift came from. Look for: says the money comes from work, earned or paid, or saved or given; not that money just appears.
 - s06-E19: A claim about why people work, for example: People work to help others. A claim about caring or earning also meets. Score the claim only; the picture and what it shows are scored by s06-E20 and s06-E20b.
 - s06-E20: Names one of the three pictures (Mr. Tran or Mr. Lund, Davi or Mina, or Our Store Record), or the child's own drawing of one, by name or by pointing. "My card" alone, or a picture not on the card (such as the bakery photograph), is not yet; s06-E20b then opens with the Pick one prompt. Look for: names or points to one picture on the card, or the child's drawing of it; "my card" alone is not yet.
 - s06-E20b: One true detail from that picture or its story that shows a reason people work. Mr. Tran cooks so everyone at home can eat (helping, caring). Mr. Lund builds a wall and the school pays him (earning). Davi drives riders and is paid (helping, earning). Mina sells beans and earns money (earning). Our Store Record: the strokes show the class made sales (earning). Judged apart from s06-E19 and s06-E20; the Pick one prompt names no answer, so it lowers nothing. Look for: names a true detail from the picture or its story that shows a reason people work (helping, caring, earning); judged apart from s06-E19 and s06-E20.
