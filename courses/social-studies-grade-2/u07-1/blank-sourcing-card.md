@@ -7,7 +7,7 @@ credit: ours
 ---
 # Sourcing card
 
-Name: ____________
+My source: ____________
 
 **Who made it?** ____________________
 
