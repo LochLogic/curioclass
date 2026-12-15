@@ -11,12 +11,10 @@ One card each child: a heavy paper square with one empty paper space drawn on it
 
 ## Parts
 
-- Teacher demonstration: a kite and a toy boat on the table, one place for one of them. "I can only pick one. I choose the kite, because ... " A child picks the boat with a different reason; both are right.
-- Choose (2 minutes): each child chooses one sticker for the space and tells a partner why. The teacher hears the six here.
-- Trade round (4 minutes): a child asks "Would you trade my moon for your star?" and the partner says yes or no. Trade only if both say yes; a no is a fine answer. Children may say no and keep their own.
-- Tell (2 minutes): tables say who traded and who did not. Nobody is ranked.
-
-Words: choose, not enough, trade. Puppet Pip says D and K (grabs a star and says "I traded"). Answer: "A trade needs both children to say yes."
+- Teach for four minutes. Set a kite and toy boat beside one place. Give a reason for choosing one and accept a different choice. Use Pip to show why grabbing is no trade.
+- Together for three minutes. Offer a moon for a star. Act out a refusal and then mutual agreement. Everyone moves a dot to stop or swap. Scan after each reply and replay a refusal if needed.
+- On your own for five minutes. Each child fills the space once, draws it and adds a reason.
+- Partners for four minutes. Check the space. Ask and answer in turn. A no ends the offer. Return both stickers to the box.
 
 ## Teacher key
 
