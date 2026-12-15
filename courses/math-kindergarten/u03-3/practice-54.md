@@ -5,6 +5,7 @@ unit: 3.3
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Inspect each start before comparing far ends. Realign shifted strips. Use the student page once. Keep the exit covered.
 ---
 # Day 54 practice
 

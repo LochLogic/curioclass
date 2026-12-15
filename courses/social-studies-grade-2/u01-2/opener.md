@@ -13,7 +13,11 @@ Three days, 6 to 8, of about 35 minutes. Day 6 teaches the three questions on a 
 
 ## How the days run
 
-Day 6: a repair for day 5, the three questions, pairs sorting six credit cards, and the exit. Day 7: a warm-up on a fresh card, fact and opinion, pairs checking statements against a picture, and the exit. Day 8: two repairs, source two cards in pairs, the question board, and the exit. Each exit has a mark and a spoken part from the day's rotating six.
+In Warm-up check every child's action choice, credit correction or sort. On day 6 model the Boulder margin. In Together check the row signal before placing each T1 slip. On days 7 and 8 scan each child's proof on the pond and clock cards. If a preference is marked, go back to the picture and have everyone try again.
+
+Each child holds the sources, sorts or writes alone, then compares evidence with a partner. Use day 6 independent time for the old-map group. On day 8 give one five-minute slot to the day 6 credit sort and one to the day 7 caption. Use Warm-up for the more common miss and take the other group during On your own. Compare the old maps on maker, date, publication place and place shown.
+
+Read each exit prompt separately. Every child answers every part. Use open paper rings for circling without writing, or a point. Scan the whole class before releasing a signal. Record exceptions and collect each child's written work. After class allow 30 times 20 seconds per short slip, about ten minutes. Use the record sheet's longer estimates for maps and assessment. Rotating talk is optional and separate from evidence.
 
 ## The ideas, at an adult's level
 
@@ -37,7 +41,7 @@ Pip voices every wrong idea. No child's work is the example.
 
 ## Supplies for the section
 
-Six credit cards for each pair, a three-question card, photograph cards, token sets, a printed transcript of each old map's margin, and the exit cards. A credit is always read as printed. Every photograph shows no child.
+Six credit cards for each child, individual three-question cards, photograph cards, token sets, a printed transcript of each old map's margin, and the exit cards. A credit is always read as printed. Every photograph shows no child.
 
 ## A room with nothing
 

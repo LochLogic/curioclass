@@ -26,4 +26,4 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## Directions
 
-**Read:** "Here are three records. A record is a page that tells what someone saw. Look at each one. Choose the records that tell where water is in Pine Coast. Fill in the chart. Then say what the records show." The headings on the records carry the evidence; the directions name no record and no place on any record.
+**Read:** "Here are three records. A record is a page that tells what someone saw. Look at each one. Choose the records that tell where water is in Pine Coast. Fill in the chart. Show the pattern on your own page." The headings on the records carry the evidence; the directions name no record and no place on any record.
