@@ -13,8 +13,8 @@ Name: ______________   Date: ______________
 |---|---|---|
 | (draw one card) | (draw one card) | (draw one card) |
 
-Circle the one that cannot wait.
+On your own. Circle the one that cannot wait.
 
-Partner talk: Which can wait? Which cannot? Why?
+Show the difference on your student page.
 
 This page is collected on day 89 and revised on day 90.

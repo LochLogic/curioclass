@@ -13,7 +13,20 @@ Four days, 81 to 84, of 30 minutes. Day 81: a hook (a sign painter with 9 tokens
 
 ## How the days run
 
-Day 81: reopen with the hook and kindergarten's work (5), teaching first (10), supported work (13), exit (2). Day 82: reopen (4), model the chain (9), supported work (15), exit (2). Day 83: reopen (5), teaching first (9), supported work (14), exit (2). Day 84: reopen (4), teaching first (9), supported work (15), exit (2).
+Minutes for one adult with 30 children
+
+| Day | Warm-up | Teach | Together | On your own | Partners | Exit ticket |
+|---|---|---|---|---|---|---|
+| 81 | 5 | 8 | 6 | 9 | 0 | 2 |
+| 82 | 4 | 7 | 6 | 11 | 0 | 2 |
+| 83 | 5 | 7 | 7 | 9 | 0 | 2 |
+| 84 | 4 | 6 | 4 | 12 | 2 | 2 |
+
+Read every label aloud. Everyone retrieves with a visible response. In Together, scan every response before continuing. Model a missed clue and try again. Each child keeps a source in hand for independent work. If more than a third missed the same idea, repair it in the Warm-up. Otherwise use up to two minutes with that group during On your own. Separately, hear six practice reasons in three minutes. Everyone else continues working.
+
+Keep the exit card with the teacher. Copy one ticket per child with the picture cues above the choices. Allow a minute for everyone to mark alone and a minute for the spoken prompt with simultaneous responses. Scan the whole class. Check all 30 tickets after class at ten seconds each, five minutes. Use the record sheet for returns.
+
+Check worker pay signals, jam positions and pay, then things versus actions. On day 84 compare the old and current flyers tag by tag before children use flyer two.
 
 ## The ideas, at an adult's level
 

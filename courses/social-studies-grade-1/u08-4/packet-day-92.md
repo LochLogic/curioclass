@@ -9,7 +9,7 @@ credit: ours
 
 Held by the teacher. Never rehearsed, never shown before day 92. Read aloud in short parts with pictures. Say first: "These people and shops are made up." Print "invented for practice" on every card. Source questions: who made it, when, what for. Tokens are paper, each worth one dollar.
 
-Printed per child: the jar outlines and the three boxes (items 7 and 8); the packet question sheets only for each child heard. Each child marks their own.
+Give everyone jar outlines and the student page with three boxes. Use one copy of the boxes. Each child answers items 7 and 8 alone. Print only the missing packet question for each planned conference.
 
 ## Part 1: the story of three workers
 
@@ -41,4 +41,4 @@ A made-up bank card: "We accept savings and write down how much each saver has. 
 - **Item 8:** three boxes. Claim, reason from the packet, closing, for the question: should Robin buy the kite now or save all the money?
 - **Packet questions** (marks by picture, one ask each, as items.csv lists): pay cards for Dara and Lee; circle who earns by selling; tokens on goods; circle the service; point to and compare prices; enough or not enough for Robin's 11; what Robin gives up; shops joined to buyers; the gift and what cannot wait; what the bank does with a saver's money.
 
-Scoring rides on items.csv, the revised records, and the answer key read by another worker.
+Use the teacher key with the revised records. Leave unconfirmed parts blank.
