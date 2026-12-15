@@ -20,4 +20,4 @@ Cattle are fenced off a stream bank. Grass grows back along the water. Insects t
 
 ## Rows
 
-Each pair fills one row of the comparison table for each card: what was seen, what it supports, what it cannot show.
+Work alone. Use short labels in both columns of your second table.
