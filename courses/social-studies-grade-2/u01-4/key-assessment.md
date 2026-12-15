@@ -11,10 +11,10 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 ## Card notes
 
-- Turned rose (item s01-E22): the table's Willow Garden card is not turned (a turned card still has its rose pointing to its own top edge, and children round a table see "left" differently). Each child answers on the small turned copy printed on their own response page, whose rose points to the left side of the page: the answer is left (or a point along the rose), and the top of the small map is error B.
+- Turned rose (item s01-E22): the child's Willow Garden card is not turned (a turned card still has its rose pointing to its own top edge, and children round a table see "left" differently). Each child answers on the small turned copy printed on their own response page, whose rose points to the left side of the page: the answer is left (or a point along the rose), and the top of the small map is error B.
 - Map X and Map Y (item s01-E7): each child circles the Mercator map on the response page and puts a counter on one clue on their own Card 2; each child writes the clue and its map on line 8 before the next question (a scribe helps a child who needs it), so the clue is kept for scoring.
 - Vermont (items s01-E15 to s01-E17): children copy the printed words from the enlarged imprint, or point; a scribe writes what a child says. The imprint prints J. H. Colton & Co. (the publisher; credit J. H. Colton or Colton too), 1855 and New York (read off the full image, 2026-12-08). Card 4, the signed classroom map, prints its own maker (Curio Class) and making place (a school office); the Card 4 blanks on lines 14 and 16 are scored with s01-E15 and s01-E17.
-- Collect the pages at the end. The teacher scores the revised map and graph after class.
+- Collect pages and marked copies. Score every individual claim using the sheet and the recorded turn (24 on day 14 and six on day 15). For E14 check graph counts, comparison including ties and actual keyed position. Score the revision only.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -82,7 +82,7 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 - **E20** asks: On the Willow Garden caption, which reads The path runs from the gate to the shed. This is the nicest garden anywhere., ask: What can this map not show us?
   - Answer: What someone thinks, such as that the garden is the nicest; a map cannot show that, or anything not drawn on it.
   - Wrong: It shows that everyone thinks the garden is the nicest. (error F, treats an opinion as something the map can establish)
-- **E21** asks: Heard on day 15 from the six not yet heard, and read from every child's day 14 claim sheet, not asked again: look for a map and a purpose that match, a because that points to something the map shows, and what the map leaves out or bends.
+- **E21** asks: Hear each child's prepared claim once across days 14 and 15. Read every individual claim sheet. Look for a map and a purpose that match, a because that points to something the map shows, and what the map leaves out or bends.
   - Answer: A claim whose map fits its purpose, whose because points to a feature of that map, and that says what the map leaves out or bends.
   - Wrong: I think the prettiest map is best for every job. (error N, chooses by looks, not by the job)
 - **E22** asks: On the Willow Garden Map, an invented teaching map, turned so the rose points to the left of the card, ask: Which way is north now?

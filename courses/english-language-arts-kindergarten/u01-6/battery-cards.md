@@ -31,7 +31,7 @@ Two picture cards: a mat; a pal (two friends sitting side by side). The teacher 
 
 ## Syllable pictures
 
-One picture of a puppet, one of a wagon. They help the child hold the word in mind; the counting, saying and blending are spoken.
+One picture of a napkin and one of a helmet, shown only after the child has answered. The word napkin is said, counted and split; the parts hel and met are blended. All of it is spoken.
 
 ## Mapped-word cards
 
@@ -44,7 +44,7 @@ Five cards, one word printed large on each: I, my, me, the, a. Shuffled for the 
 - Pat and tap: no; the order records a different spoken word.
 - Boxes: four, one around each separate word, split at the spaces.
 - Rhyme: mat for pat, then hat, bat or another real rhyme. Not yet: pal (Q, a shared first sound).
-- Syllables: puppet has two parts, pup and pet; wag and on blend to wagon.
+- Syllables: napkin said back, two beats, nap and kin; hel and met blend to helmet. Not yet: counting the separate sounds in napkin (R).
 - Mapped words: the five read in both settings.
 
 Marks: shown, shown with help, not yet seen. A component not reached stays blank.

@@ -5,6 +5,7 @@ unit: 3.4
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check every child’s indicated edge. Restart at the top if an edge is skipped. Use the student page once. Keep the exit covered.
 ---
 # Day 58 practice
 

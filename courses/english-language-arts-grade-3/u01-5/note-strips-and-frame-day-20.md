@@ -7,7 +7,7 @@ credit: ours
 ---
 # Note strips, heading cards and planning frame (day 20)
 
-## Ten note strips for pairs (cut apart)
+## Ten note strips for each writer (cut apart)
 
 One fact each, taken from the two articles. The strips come already in two piles, and two strips are in the wrong pile.
 
@@ -27,7 +27,6 @@ Pile two:
 9. By 1939 there were 30 pack horse libraries.
 10. The state library office helped to run them.
 
-For the teacher (do not print): strips 7 and 5 are in the wrong pile. Strips 1 to 5 are How the carriers worked. Strips 6 to 10 are How the libraries began and grew.
 
 ## Four heading cards (cut apart)
 

@@ -5,19 +5,19 @@ unit: 1.3
 version: draft, not yet taught
 credit: ours
 ---
-# The Mercator card, the cut-outs and the island pairs card (days 10 and 11)
+# The Mercator card, the cut-outs and the island card (days 10 and 11)
 
 Say first: "We drew these for our class from the real shapes of the lands." The Mercator and Peters cards are the World Projection Cards of day 1, now named. Coastlines are from Natural Earth, public domain.
 
 ## The cut-outs (day 10, and day 11)
 
-Cut the land shapes from the Peters card, which keeps sizes, so each paper keeps its true size but its shape is bent: Greenland and Africa. Say aloud: "true size, bent shape." Lay Greenland on the Mercator card, where it looks about as big as Africa; lay it on the Peters card, where it fits. Africa is much bigger than Greenland on the globe (children say much bigger; they see it by laying the cut-outs on the globe, no number).
+Cut the land shapes from the Peters card, which keeps sizes, so each paper keeps its true size but its shape is bent: Greenland and Africa. Say aloud: "true size, bent shape." Lay Greenland on the Mercator card, where it looks about as big as Africa; lay it on the Peters card, where it fits. Africa is much bigger than Greenland on the globe (compare on the globe, then lay the pieces beside each other. A flat piece need not fit the curved surface).
 
-## Pairs card: two invented islands
+## Individual card: two invented islands
 
 **Picture:** A small Mercator-style card with a compass rose and two islands, both made up. Near the bottom edge, Moss Island looks as wide as Tern Island, which is drawn near the middle. The teacher's note says Tern Island is much larger in truth.
 
-**Pairs ask:** "Where could you look to find out which island is really bigger?" Answer: the globe, which keeps true sizes (s01-P10-1). The pairs do not circle yes or no on a card: the exit asks that on a new card.
+**Record alone, then compare:** "Where could you look to find out which island is really bigger?" Answer: the globe, which keeps true sizes (s01-P10-1). Children do not circle yes or no on a card: the exit asks that on a new card.
 
 ## For the teacher
 

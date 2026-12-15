@@ -8,7 +8,7 @@ credit: Pair 1 uses two U.S. Geological Survey photographs, public domain; credi
 
 # Four fast changes (day 12)
 
-Four card pairs. Each pair is two picture cards, printed apart and shuffled, and one separate caption card. Read each caption aloud. Children order the pair, point to the words that say when, and mark the change chart. Print "invented for practice" beneath pairs 2 to 4. No picture shows a hurt person; the places in all four are empty of people.
+Four card pairs. Each pair is two picture cards, printed apart and shuffled, and one separate caption card. Read each caption aloud. Everyone shows the order and timing words before the next pair. Children complete their own chart afterward. Print "invented for practice" beneath pairs 2 to 4. No picture shows a hurt person; the places in all four are empty of people.
 
 Drawing style for pairs 2 to 4: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so.
 
@@ -24,9 +24,9 @@ Drawing style for pairs 2 to 4: plain black line drawing on white, thick lines, 
 
 **Pictures:** A field with a long straight wire fence drawn from above. Card 1: the fence is straight from edge to edge. Card 2: the fence is cut in two by a crack in the ground and the two halves are no longer in line.
 
-**Caption card:** The ground shook once. Afterward the fence was out of line.
+**Caption card:** The ground shook suddenly. The fence shifted as it shook.
 
-**Words that say when:** once.
+**Words that say when:** shook suddenly.
 
 ## Pair 3: the roadside hill
 

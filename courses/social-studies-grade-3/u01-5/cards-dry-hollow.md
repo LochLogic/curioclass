@@ -9,6 +9,6 @@ credit: ours
 
 Invented for practice. Dry Hollow is a made-up valley. The families there hold a work day each spring to clear the creek bed. Because they clear it, the creek runs in the summer. Model: This group holds a spring work day, so the creek runs.
 
-## Pine Bend Card (second made-up card, the day 17 part 3 default)
+## Pine Bend Card (extra group example, day 17)
 
-Invented for practice. Pine Bend is a made-up river town. The families there keep a rule: they leave the river edge uncut. Because they leave it uncut, berries grow along the edge each summer. Frame: This group leaves the river edge uncut, so berries grow there.
+Invented for practice. Pine Bend is a made-up river town. It is not a nation’s account. The families there keep a rule: they leave the river edge uncut. Because they leave it uncut, berries grow along the edge each summer. Frame: This group leaves the river edge uncut, so berries grow there.

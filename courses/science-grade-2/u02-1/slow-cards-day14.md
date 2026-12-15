@@ -8,7 +8,7 @@ credit: ours
 
 # Four slow changes (day 14)
 
-A hook card and four older and later pairs, each with a separate caption card. Read each caption aloud. Children order each pair, point to the words, and add to the slow column of the change chart. Say aloud: "These pictures are made up for practice." Print "invented for practice" beneath each card.
+A hook card and four older and later pairs, each with a separate caption card. Read each caption aloud. Check every order and timing phrase before the next pair. Each child adds to the slow column independently. Say aloud: "These pictures are made up for practice." Print "invented for practice" beneath each card.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names. No people in any picture, and no waves in any picture.
 

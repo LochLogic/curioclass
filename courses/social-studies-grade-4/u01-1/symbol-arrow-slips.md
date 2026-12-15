@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Cut into separate slips. Fresh day 3 key: dots mean hills. Keep downward-arrow practice separate from the day 16 label-correction record.
+teacher_note: Cut separate slips. Keep the hatch prompt on the water sheet only. Scan each direction correction before turning the card and checking again.
 ---
 # Symbol and arrow slips
 

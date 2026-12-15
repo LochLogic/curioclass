@@ -13,7 +13,22 @@ Six days, 14 to 19, of 30 minutes. Day 14 teaches six kinds of source about the 
 
 ## How the days run
 
-Day 14: calendar corner (3), return and repair (4), retrieval (4), teaching (7), supported work (10), exit (2). Day 15: calendar corner (3), return and repair (5), teaching (8), supported work (12), exit (2). Day 16: calendar corner (3), return and repair (4), model (7), supported work (14), exit (2). Day 17: calendar corner (3), return and repair (4), reopen (5), supported work (16), exit (2). Day 18: orient (5), item 1 (5), item 2 (6), item 3 (4), item 4 (5), item 5 (5). Day 19: review the evidence (5), move groups (10), fresh try (10), self-check (5). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+Read prompts aloud. Each child holds the source, shows the guided choice and works alone before comparing with a partner. Scan every response before the next. Return yesterday's tickets during the Warm-up. Meet the smaller group during On your own.
+
+| Day | Warm-up | Teach | Together | On your own | Partners | Exit ticket |
+|---|---|---|---|---|---|---|
+| 14 | 9 | 6 | 3 | 8 | 2 | 2 |
+| 15 | 5 | 6 | 4 | 10 | 3 | 2 |
+| 16 | 5 | 5 | 4 | 10 | 4 | 2 |
+| 17 | 6 | 0 | 5 | 11 | 5 | 3 |
+
+For the Together cards, revisit the greeting or plan on day 14, the rider's account on day 15, the bus summary on day 16 or the place named on day 17. Retry after a mismatch. Hear revised calendar triples at the opening and fresh ones during independent work, each group six times 20 seconds. Day 17 finishes revisions.
+
+Everyone shows both exit parts. Use the record sheet for responses, optional talk and marking time. Hold day 17's tickets for day 19.
+
+Day 18 runs alone. Orient for five minutes. Items 1 to 5 take 5, 6, 4, 5 and 5 minutes. Collect personal packets including the second event row. Use item 2 to hear missing tense evidence.
+
+Day 19 returns evidence and checks every sort card (5), teaches up to four groups (10), then gives each child an unused case alone (8). The exit finishes the fresh try (2) before the individual self-check (5).
 
 ## The ideas, at an adult's level
 
@@ -47,7 +62,7 @@ If the school office, the district's website or the town's own records hold a da
 
 ## Supplies for the section
 
-The Johnston print with credit and caption, the kind cards and boxes, the washboard and washing machine drawings, the question and kind cards, the repair cards, the then-and-now chart with detail cards, the Webster bus summary, the source drawing sheet, the printed exit cards, the day 18 packet, the fresh-try cards and the answer picture, and the unit 2 record sheet. All pictured cards are invented except the Johnston photographs.
+The Johnston print with credit and caption, the kind cards and boxes, the washboard and washing machine drawings, the question and kind cards, the repair cards, the then-and-now chart with detail cards, the Webster bus summary, the source drawing sheet, the printed exit cards, the day 18 packet, the fresh-try cards and the answer picture, and the unit 2 record sheet. Keep real class records and credited photographs distinct from invented cards.
 
 ## A room with nothing
 
