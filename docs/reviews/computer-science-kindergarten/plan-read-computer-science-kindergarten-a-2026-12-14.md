@@ -63,3 +63,21 @@ The common assumption at `scope-and-sequence.md:40-46` is “one spoken answer p
 - Filtered ledger lookups for the tool match, rules, privacy, step-cards, sorting, pair roles, signs, robot grid, routes and graph work returned planned entries. Fields 8 in `u02-1.md:154`, `u03-1.md:216` and `u04-1.md:136` qualify the reviews as planned only. No unsupported claim of earlier written computing instruction surfaced.
 - Tracing the supplied programs and recounting the pictured data gave the stated results, including two owl, five fox and one frog shows. The problem in finding 4 is reuse. The handwashing order and scrub time at `u02-1.md:100` agree with [About Handwashing](https://www.cdc.gov/clean-hands/about/index.html), named in `s02.md:114`. The plans use invented cases, a real unnamed class vote, original materials and paper alternatives. The missing game story has a spoken fallback at `u02-1.md:122`.
 - This read covers designs and named sources. Finished pictures, actual delivery of disclosure instructions, source rows, restricted lesson assets and classroom performance were outside the read. No day files were opened. The course gate reported zero course failing lines before the report. It listed nonzero exits for `index-reports` and `plan-links` in the baseline.
+
+## Fixes applied (2026-12-14)
+
+1. Partly. Referred days 12 and 13 to the lead. Six separate answers need 135 minutes before handling, with 21 available. The scope allows one spoken turn. Keep the order trace and all six records. No change to the sitting pending a decision on time or response modes.
+2. Partly. Referred days 21 and 22 to the lead. One route account and three sign readings need 90 minutes before handling, with 20 minutes 20 seconds available. Keep each strip and all three readings. The scope fixes the spoken parts and days, so the schedule stays open.
+3. Partly. Referred days 27 and 28 to the lead. The cart question and vote reason need 45 minutes before handling, exceeding even 34 with all paper time counted. Keep the circled page and both answers. The frame and scope leave no second sitting. No timing change.
+4. Applied. Upper shelf now starts facing left with the star two squares below. This avoids the preceding Gate path cues. Of 27 strips only left turn, forward, forward works. Updated the wrong turn and planned case.
+5. Applied. E4 contrasts protected reporting with disclosure (G) and silent hiding (J). Only the second spot covers both requirements.
+6. Applied. E17 saves forecasts before children move their toys, pause and match the observed state under each flap. Forecast, run and comparison have separate records.
+7. Applied. Changed the stair walk to two left turns, each followed by a step. Updated both starting directions and the ledger. Reserved the left-facing right turn and advance for E17.
+8. Applied. Day 11 keeps the re-sort. Both repair blocks use finished piles to find an outsider and challenge a spoken claim. The badge choice and extra card stay in the check.
+9. Applied. Day 4 models the location clue in a tagged sketch. E4 uses the favorite song and box password. Day 5 keeps the first plain drawing. Updated the planned cases.
+10. Applied. Day 6 flags open D/E reasons. Day 7 On your own gives 30 seconds to stop, 90 seconds for two private explanations and a drawing option during the remaining six minutes. Unheard reasons stay blank.
+11. Applied. Day 23 returns unclear hall cues for separate message and action marks, two possible private explanations and recording in two minutes. K requires a known reading.
+12. Applied. The separate tie mat shows one brush, two sponges and three rollers. Rollers win. Only comparison is marked on this mat.
+13. Applied. Day 14 models the same upright card with noses facing up and down. Children mirror both moves before the independent right-facing case.
+14. Applied. E10 asks what distinguishes each pair from the other groups. A general answer gets a prompt about the marks before any M judgment.
+15. Applied. Day 11 uses the saved solo plan and chosen tap spot for making. E11 keeps the surprise goal and records following and comparing separately.

@@ -34,3 +34,10 @@
 | Total | 1 | 3 |
 
 Section plan alone has 0 FIRM and 2 SOFT. The layer above has 1 FIRM and 1 SOFT.
+
+## Fixes applied (2026-12-14)
+
+1. Partly. Referred days 31 and 32 to the lead. Sixty answers need 45 minutes before handling, against 31 minutes or 23 on the short path. A separate 2b sitting needs a calendar decision. Both strips and spoken parts remain required. No schedule change.
+2. Applied. Unit 5 field 1 and day 30 now teach portability through a teacher checking a schedule. Reserved the art club and drawing equipment for 2a. Updated both planned cases.
+3. Applied. R2 uses side views with hidden controls. The sample contrasts the handset on a base with a one-piece phone. Any visible difference on either pair counts.
+4. Applied. After the five-minute E29 return, each child identifies the earlier phone on a reversed strip with the model hidden. Reveal it for the partner repair. The loose screen build stays in E30.
