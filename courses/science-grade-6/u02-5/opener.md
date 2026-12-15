@@ -12,7 +12,7 @@ Keep counters low inside trays. Compare their motion with the bath evidence and 
 
 ## What to revisit
 
-Return the same drafts for revision. Collect writing before presentations. In six simultaneous groups allow five one-minute turns and five one-minute challenges. Offer a private listener. Keep each signed log once.
+Return the same drafts for revision. Collect writing before presentations. In six simultaneous groups allow 90 seconds for logs and directions, five one-minute turns and five 40-second challenges. Offer a private listener. Keep each signed log once.
 
 ## Before class
 

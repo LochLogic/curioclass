@@ -30,7 +30,7 @@ _______________________________________________
 
 ## Second card
 
-A calibrated source supplies equal measured energy to each sample. Losses are negligible. All samples stay liquid, even for the doubled input prediction.
+A calibrated source supplies equal measured energy to each sample. All samples stay liquid, even for the doubled input prediction.
 
 | Liquid | Mass (g) | Start °C | End °C |
 | --- | --- | --- | --- |
