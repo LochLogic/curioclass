@@ -7,26 +7,38 @@ credit: ours
 ---
 # Exit cards, days 32 to 34
 
-Each exit has a paper card every child marks and a spoken question heard from the day's rotating six. Say aloud first: "These cards are made up." Print "invented for practice" in small letters at the bottom of each. Plain black line drawing on white, thick lines. Keep these closed until the day. No card reuses a hook case, a sort card, the kite club, the garden election or a repair card.
+Teacher display guide. Keep each card closed until its exit. Say "Invented for practice." Show only the scene and choices. Read the case and each prompt aloud in order, pausing for each response. Everyone uses one half-sheet ticket. Collect every ticket. Accept pointing or dictated marks. No one has to speak publicly. Use the opener key after collection.
 
 ## Day 32 exit card: the drum group
 
-**Picture:** A group of children around a table with a hand drum, two song pictures on the wall, and some children pointing at different pictures. Three choice cards, each with a circle: (1) children talking, then all raising one hand each; (2) one tall child standing with arms wide and the others sitting; (3) all hands up at once, with a crossed-out speech bubble.
+**Invented for practice**
 
-**Mark:** Circle how the group decides. **Spoken:** "Why is that a fair way for them to decide?"
+A drum group must pick one of two closing songs. Members disagree. They can talk, then vote equally if still apart. Or the loudest member can pick. Or they can vote at once because they think talking never helps.
+
+**Picture** A group of children around a table with a hand drum, two song pictures on the wall, and some children pointing at different pictures. Three choice cards, in ticket order: (1) children talking, then all raising one hand each; (2) one tall child standing with arms wide and the others sitting; (3) all hands up at once, with a crossed-out speech bubble.
+
+Ticket  Drum group. Circle one. Talk then vote if needed / Loudest picks / Vote at once. Draw why that is fair.
 
 ## Day 33 exit card: the chess club
 
-**Picture:** Two small scenes. One: a club at a table with a chess board and a ballot box with a name card. Two: a different club at a table with a calendar and a ballot box. Three choice cards, each with a circle: choosing the chair; choosing the meeting day; both.
+**Invented for practice**
 
-**Mark** (s04-X33, every child): Circle the election. **Spoken** (s04-X33b, the day's rotating six): "A club chair lets her friends vote two times each. What is the problem?"
+A chess club votes for its chair, the person who leads. Another club votes for a meeting day.
+
+**Picture** Two small scenes. One: a club at a table with a chess board and a ballot box with a name card. Two: a different club at a table with a calendar and a ballot box. Three choice cards, in ticket order: choosing the chair; choosing the meeting day; both.
+
+Ticket  Circle the election. Chair / Meeting day / Both.
+
+The club chair lets her friends vote twice.
+
+Ticket  Friends vote twice. Draw the problem.
 
 ## Day 34 exit card: the choir
 
-**Picture:** A choir of children on risers, a covered box, and one child at the side with a thoughtful face. Two choice cards, each with a circle: a child with a hand raised politely, saying I disagree, then standing with the group; a child with a hand over their mouth.
+**Invented for practice**
 
-**Mark:** Circle what that child may do. **Spoken:** "Why might private voting help the choir choose?"
+A new choir elects its conductor by private ballot. Everyone follows equal rules. One child dislikes the fair result.
 
-## For the teacher
+**Picture** A choir of children on risers, a covered box, and one child at the side with a thoughtful face. Two choice cards, in ticket order: a child with a hand raised politely, saying I disagree, then standing with the group; a child with a hand over their mouth.
 
-The answers are in the item data, not on this page. Do not use these cases in any teaching.
+Ticket  Choir. Circle one. Disagree kindly and accept / Stay silent because disagreeing is forbidden. Draw how privacy helps.
