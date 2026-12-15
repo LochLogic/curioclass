@@ -12,13 +12,21 @@ Each card is labeled "invented for practice" in small letters at the bottom. Pla
 
 ## Sort cards
 
-Eight small cards for pairs to sort into the four columns of the chart.
+Signal the column you chose. Use the steel column for metal comparisons.
 
-1. A magnet pulls a hung clip across a 2 cm gap. (across a gap)
-2. Two magnets, red end to blue end, pull together. (magnet to magnet)
-3. Two magnets, red end to red end, push apart. (magnet to magnet)
-4. A magnet pulls a steel ring on a thread. (magnet to steel)
-5. Turn the magnet over near the steel ring: still a pull. (magnet to steel)
-6. A rubbed straw lifts a few feather bits. (rubbed to paper)
-7. An unrubbed straw lifts none. (rubbed to paper)
-8. A foil square does not lean toward a magnet. (magnet to steel, not pulled)
+1. A magnet pulls a hung clip across a 2 cm gap.
+2. Two magnets, red end to blue end, pull together.
+3. Two magnets, red end to red end, push apart.
+4. A magnet pulls a steel ring on a thread.
+5. Turn the magnet over near the steel ring: still a pull.
+6. A rubbed straw lifts a few paper bits.
+7. An unrubbed straw lifts none.
+8. A foil square does not lean toward a magnet.
+
+## Evidence for the record, invented for practice
+
+With the same rubbing, the straw lifts paper at 1 cm. At 4 cm we see no motion.
+
+At one fixed gap, unlike ends pull together. Turn one magnet and like ends push apart. A steel tab moves toward either end.
+
+The switched nail held clips when on. They fell when it was off.

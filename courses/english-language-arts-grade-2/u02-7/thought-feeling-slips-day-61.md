@@ -7,7 +7,7 @@ credit: ours
 ---
 # Story slips: did, wondered, felt (day 61)
 
-Six slips for each pair, one line on each from The Mark in the Stone, and a strip with three boxes headed **What she did**, **What she wondered** and **How she felt**. Pairs sort the slips onto the boxes.
+Six slips for each child, one line on each from The Mark in the Stone, and a strip with three boxes headed **What she did**, **What she wondered** and **How she felt**. With the class, children sort the slips onto the boxes.
 
 - Amara walked to a pile of broken gray stones. (did)
 - Amara carried the stone to Dr. Lee. (did)

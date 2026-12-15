@@ -12,6 +12,6 @@ rows: 32
 ---
 # Unit 2 record sheet: fossils tell of Earth's changes
 
-Write each child's name down the left. The rotating six for each day are the children you hear for that day's exit and oral card; a child outside the six is "not yet heard", never "missed". Each exit column is one look-for in the exit: write 2 when the child does it alone, 1 when it was shown with help, and 0 when it is not yet seen. Leave a cell blank if you did not observe it. A child may pass; leave the cell blank and try another day.
+Use one row per child. Check every Topic response and every Foundations build, including the children heard for talk. Record 2 for shown, 1 for shown with help and 0 for not yet seen. Leave missing evidence blank. Date retries separately. On day 44 mark both readings for each child.
 
-The end-of-unit columns use the same marks. Write the date in the cell for any later attempt. Marks never name a child as an example of a mistake, and the sheet stays in your folder.
+Keep a dated heard column on a second copy for the individual oral card and a separate talk column. Six oral turns of two minutes apiece cover thirty children per cycle. Keep one oral record per child per cycle. For all-class board checks note the missed pattern and group response. Use tomorrow's groups for a second look. Store both sheets privately.

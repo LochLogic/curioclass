@@ -7,6 +7,8 @@ credit: ours
 ---
 # Box and arrows mat and cards, day 130
 
+Use the reading corner only after the independent repair, in Partners.
+
 ## The mat
 
 A sheet of heavy paper with one large box at the top and two arrows pointing down from it to two small boxes. The teacher also draws it on chart paper for the model.

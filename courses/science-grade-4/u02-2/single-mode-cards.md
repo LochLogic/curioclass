@@ -8,13 +8,13 @@ credit: ours
 
 # Separate transfer cards
 
-Cut apart. Describe one card at a time.
+Read one row at a time. Show each label before the next row.
 
 | Card | Observation |
 |---|---|
-| Sound | Unobstructed receiving drum moves during taps. |
-| Light | Sunlit cloth warms in the class comparison. |
-| Heat | A palm warms a clean spoon. |
-| Current | A complete cell-lamp path produces light. |
+| A | Unobstructed receiving drum moves during taps. |
+| B | Sunlit cloth warms in the class comparison. |
+| C | A palm warms a clean spoon. |
+| D | A complete cell-lamp path produces light. |
 
 Match each observation to its transfer label. Use your own log as evidence.

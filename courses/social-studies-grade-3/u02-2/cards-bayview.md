@@ -22,4 +22,4 @@ Bayview is a made-up country. It has three picture cards: a LAWMAKING COUNCIL, a
 7. Changes an old law.
 8. Makes sure the law is followed.
 
-Pairs put each card in a basket: MAKES LAWS, CARRIES OUT LAWS, DECIDES CASES.
+Working alone, put each card in a basket: MAKES LAWS, CARRIES OUT LAWS, DECIDES CASES.

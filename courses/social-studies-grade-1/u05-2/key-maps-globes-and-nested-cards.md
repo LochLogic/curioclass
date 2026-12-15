@@ -21,4 +21,4 @@ Teacher only. Keep apart from maps-globes-and-nested-cards.md; never hand to chi
 
 ### Paired globe views (day 50)
 
-**Teacher key.** On the views the class finds land and water again. The views show names; a child need not read them. Do not ask a child to find a continent or ocean that was not pointed to as our own.
+**Teacher key.** Scan for North America and the ocean nearest the class on the prepared views. Match the town dot, state and country on both insets. The views show names; a child need not read them. Do not ask a child to find a continent or ocean that was not pointed to as our own.
