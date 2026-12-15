@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.4
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Four sequential five-minute adult groups. Each child has one priority cue. Compare supplied examples; do not correct records, build strips or add missing evidence. At most two 45-second oral explanations per group.
+teacher_note: Check every private match before starting with the largest group. Visit up to four groups for five minutes each. Hear at most two 45-second explanations per visit. Collect comparisons before the ten-minute independent retry.
 ---
 # Compare the supplied examples
 

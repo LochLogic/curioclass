@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Read each pair separately. Scan all raised sheets and isolate one unit column before a retry.
+
+**Exit ticket.** Replace the practice table with the half slip and its own table. Collect both units from every child.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 6
