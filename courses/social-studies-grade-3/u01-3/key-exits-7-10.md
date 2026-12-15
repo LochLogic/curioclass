@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key, exit cards days 7 to 10
 
-Teacher only. Keep apart from the exit cards (cards-exits-7-10.md); never hand to children.
+Teacher only. Read every child’s own response after collection. Include the marked map and student exit box where used. Record one cue per child. Keep apart from the exit cards (cards-exits-7-10.md); never hand to children.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

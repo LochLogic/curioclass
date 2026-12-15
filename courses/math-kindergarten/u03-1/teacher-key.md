@@ -10,13 +10,15 @@ credit: All ours.
 
 Read every student prompt aloud. Use shown, shown with help, not yet seen. An unheard name or explanation remains not yet seen, even if paper is correct. Record motor or communication access separately from mathematical help. Never print these answers on a child card.
 
+Check every response in Together before moving on. Collect one independent exit per child. Judge the visible response separately from any words or methods actually observed. Use the next teaching Warm-up for one priority repair. Day 62 exits wait for day 64 Centers.
+
 ## s03-X45, day 45
 
 Where is the badge?
 
 Answer: Behind the folder, from the viewing arrow.
 
-Look for: Use the arrow. Accept the badge partly hidden by the second folder or an equivalent placement. Hear six descriptions separately. | Shape: Produce new object location with drawing; practice follows movement commands, never static badge/folder scene.
+Look for: Use the arrow. Accept the badge partly hidden by the second folder or an equivalent placement. Check every drawing from the viewing arrow. Record only words heard. | Shape: Produce new object location with drawing; practice follows movement commands, never static badge/folder scene.
 
 Samples: Shown: Behind the folder, from the viewing arrow. | Not yet seen: In front of folder. (A).
 
@@ -36,7 +38,7 @@ Which shape matches this one?
 
 Answer: The larger upright square with corresponding corners and edges marked on both squares.
 
-Look for: Look for a line to the larger square with corresponding sides and corners tracked on both. Observe six. A line alone shows the selection only. | Shape: Match turned target among three choices; practice slides one piece onto one outline, no choices.
+Look for: Look for a line to the larger square with corresponding sides and corners tracked on both. Check all thirty slips. A line alone shows the selection only. | Shape: Match turned target among three choices; practice slides one piece onto one outline, no choices.
 
 Samples: Shown: Connects the squares and tracks four equal sides and four corners on each. | Not yet seen: None, turned target cannot be square. (B).
 
@@ -46,7 +48,7 @@ Tell one way the side lengths are different.
 
 Answer: A true side-length contrast: the square has four equal sides; the nonsquare rectangle has two longer and two shorter sides. Also accept that the rectangle has sides longer and shorter than the square sides.
 
-Look for: All mark the contrasting sides on the reserved tilted-square/nonsquare-rectangle pair; hear six side-length comparisons. Accept a valid contrast within the shapes or between their sides. A turn, position or overall-size comment alone does not identify the requested side-length difference. Do not require a second comparison or a shape name. | Shape: Produce one side-length difference on the reserved pair; practice corrects features on single cards, never a paired comparison sheet.
+Look for: All mark the contrasting sides on the reserved tilted-square/nonsquare-rectangle pair. Check every marked contrast. Accept a valid contrast within the shapes or between their sides. A turn, position or overall-size comment alone does not identify the requested side-length difference. Do not require a second comparison or a shape name. | Shape: Produce one side-length difference on the reserved pair; practice corrects features on single cards, never a paired comparison sheet.
 
 Samples: Shown: marks the square sides as equal and the rectangle long/short sides, or marks a rectangle side longer than a square side. | Not yet seen: says only that one shape is tilted, without a side-length contrast; retain this descriptively. Rejects square because of its turn: B, only when heard.
 
@@ -576,7 +578,7 @@ Show one way these are alike.
 
 Answer: Any true common feature, such as a closed curved boundary or no corners.
 
-Look for: Exit box on student page. First five Connected feature correction minutes: 0.5 launch/collect, six 45-second descriptions, simultaneous paper marks for all. One shared-feature response, not a difference. | Shape: One common feature on a reserved circle/oval pair; practice corrects a single boundary.
+Look for: Exit box on student page. First five minutes of Together. Each child marks a shared feature privately. Scan all marks and flag unclear evidence for feedback. One shared-feature response, not a difference. | Shape: One common feature on a reserved circle/oval pair; practice corrects a single boundary.
 
 Samples: Shown: Traces both curves all the way around. | Not yet seen: Only points out a size difference.
 

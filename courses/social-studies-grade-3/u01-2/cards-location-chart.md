@@ -7,16 +7,14 @@ credit: ours; coordinates from city pages
 ---
 # Location chart (day 4)
 
-A table for pairs with four columns: place, continent, north or south of the equator, east or west of the prime meridian. Teacher key, from the coordinates on each city's page (sources 4A to 4G, read 2026-11-21). The four modeled cities come first.
+Mark each answer for Oslo and Sydney. Finish Vancouver and our town alone.
+Choose Tokyo, Cape Town or Mexico City for your sentence.
 
 | Place | Continent | North or south | East or west |
 |---|---|---|---|
-| Lima, Peru | South America | south | west |
-| Oslo, Norway | Europe | north | east |
-| Sydney, Australia | Australia | south | east |
-| Vancouver, Canada | North America | north | west |
-| Tokyo, Japan | Asia | north | east |
-| Cape Town, South Africa | Africa | south | east |
-| Mexico City, Mexico | North America | north | west |
-
-Pairs fill the first four with the teacher, then the last three alone. Dakar, Senegal and Maputo, Mozambique are not on this chart.
+| Lima | | | |
+| Oslo | | | |
+| Sydney | | | |
+| Vancouver | | | |
+| Our town | | | |
+| My choice | | | |
