@@ -13,7 +13,7 @@ Teacher only. Keep this sheet apart from the pictures. Read each child's fixed m
 
 - E1. Token on the second scene. A clear walkway helps people carry things or walk safely. Accept another benefit tied to the picture. Authority alone is error A.
 - E2 and E2b. The puddle, then a reason about wet tiles or safety. Dismissing outside rules is error C.
-- E3. Either song with a link to a reason about the song. A repeated choice is error B. No reason is error D. Hear the first three seats at each table today, the other three on day 32.
+- E3. Either song with a link to a reason about the song. A repeated choice is error B. No reason is error D. Hear the first three seats at each table on E3 today; the other three give the E4 shelf sentence on day 32.
 
 ## Day 32
 

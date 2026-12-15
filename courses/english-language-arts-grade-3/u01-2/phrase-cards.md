@@ -10,7 +10,7 @@ credit: ours
 Cut the cards apart. Sort each one yourself. Mark a clue on the page. Compare after writing.
 
 - legs like jelly
-- wraps the first book in a bag
+- slips the first book into a bag
 - clouds like gray wool hats
 - a library that has grown wheels
 - white sheep graze between the walls

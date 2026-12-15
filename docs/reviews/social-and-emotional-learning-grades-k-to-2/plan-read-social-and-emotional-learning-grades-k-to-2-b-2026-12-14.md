@@ -70,3 +70,28 @@ File references below are relative to `docs/courses/social-and-emotional-learnin
 - Filtered SEL ledger checks found planned entries for the waiting and calm cards, earlier character cases, the picture vote, rule acting, the goal card, the private step check and the grade 1 reply routine. The section review notes generally say “planned only.” F8 is the exception about completed assessment. Reusing an object alone does not establish that an entire case was repeated.
 - The plans provide invented roles, adult control of pressure and distress, disclosure routes and private alternatives. Day 47 has a seated or paper option. The Ghanaian game account in u05-3.md:99 follows s05.md:149,152. The section explicitly leaves the manual and pictures for source checking at line 167. I checked source coverage against the unit records, without certifying unseen illustrations, translations or classroom timing.
 - For a teacher with little setup time, the most demanding materials are the screened turns and mixed symbol banks. Keep each day's neutral response pieces separate from worked cards. The plans give sketch fallbacks. Finished pages, actual setup time and hand-backs beyond these plans, including disposal of the calm column on day 82, were outside this read.
+
+## Fixes applied (2026-12-14)
+
+- F1. Applied. Restored Ren, Mo and the watching reader inside the circle, with the painter outside.
+- F2. Applied. Secured every painter reply in a private message, with full and weekly collection and feedback.
+- F3. Applied. Moved solo replays out of the two four-minute group rounds.
+- F4. Applied. Reserved a breath reminder away from the wall chart for item 8.
+- F5. Applied. Kept alternating plate turns paired with separate marks and specified each picnic retry shape.
+- F6. Applied. Separated the anonymous vote from its private peer-use sketch.
+- F7. Applied. Separated the covered lamp sort from the reason.
+- F8. Applied. Restored the crown on a display stand and qualified the earlier case as planned only.
+- F9. Applied. Scheduled the first application before combined 46 and 47 and returned E45 there.
+- S1. Applied. Used the driver question without naming the routine.
+- S2. Applied. Added a single scoop and a late arrival to the open-rule problem.
+- S3. Applied. Used live rehearsal and separate comparison marks for movement and coordination.
+- S4. Applied. Timed block and guide handoffs through the first five minutes.
+- S5. Applied. Counted two dedicated comparison minutes and three more during play when needed.
+- S6. Applied. Kept the tray outcome silent and the explanation on the key.
+- S7. Applied. Separated whole proposals from filling a missing action and opened several storage options.
+- S8. Applied. Routed E54 and the puzzle into shortened day 56 while preserving crayon exchanges.
+- S9. Applied. Replaced solo reply composition with a direct bus gesture.
+- S10. Applied. Deferred bin decisions and used cover details for waiting trios.
+- S11. Applied. Added timed waves for live waiting evidence and limited later checks to relevance.
+- S12. Applied. Returned E73 through the bus exchange and replaced missing E74 evidence with a clue scan.
+- S13. Applied. Applied the kindergarten unit 2 cue bridge on either route.

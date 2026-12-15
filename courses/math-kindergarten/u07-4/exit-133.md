@@ -5,7 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Offer mixed solid models and a blank mat. Keep a sketch. Accept a feature link on the picture.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Offer mixed solid models and a blank mat. Keep a sketch. Accept a feature link on the picture.
 exit: half
 ---
 # Day 133 picture slip

@@ -9,7 +9,7 @@ credit: All ours.
 
 # One-record evidence tags
 
-Use one copy per isolated component. Keep graph sets separate during rehearsal.
+Show each raw entry first. Work alone on the daylight graph. Keep graph sets separate.
 
 Record/date: ______ Observed or supplied: ______
 

@@ -11,11 +11,11 @@ Print "made up, for practice" at the bottom of each card. The teacher models the
 
 **Pond Day photograph.** Children carry buckets near a pond. Made by: a parent who came to help. Date: 4 May.
 
-**Pond Map.** A map of the pond, drawn later by the class. Made by: the class. Date: 20 May.
+**Pond Map.** The class mapped the pond on May 20. A note lists helpers from other people's reports. Made by: the class. Date: 20 May.
 
 The question for the model: "Who took part in Pond Day?"
 
-Added by pairs:
+Together, show the maker and date for each card.
 
 **Jug Card.** A clay jug. Made in 1970 by a potter.
 
