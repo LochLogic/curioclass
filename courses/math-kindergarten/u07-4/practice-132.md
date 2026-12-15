@@ -5,6 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. Children check the count independently with one tick per piece.
 ---
 # Practice 132
 

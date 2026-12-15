@@ -5,6 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. Children repair and mark their own strip before comparing joins.
 ---
 # Practice 120
 

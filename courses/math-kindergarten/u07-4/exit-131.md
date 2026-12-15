@@ -5,7 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Give loose models. Save the build as a sketch. Allow the child to separate the pieces to inspect where they touched.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Give loose models. Save the build as a sketch. Allow the child to separate the pieces to inspect where they touched.
 exit: half
 ---
 # Day 131 picture slip
