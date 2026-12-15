@@ -4,14 +4,12 @@ course: science-grade-1
 unit: 4.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Keep the top for day 29. Use the lower half on day 31 and keep for days 32 and 34. Draw motion and a big, small or crossed-out sound mark for each start. Keep unclear repeats on the back.
 ---
-# I did, I saw, I heard (days 28, 29 and 31)
+# My sound strip
 
-<div style="font-size:18pt">Name ______________</div>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:2.4in;width:33%;vertical-align:top;font-size:20pt">I did</td><td style="border:2px solid #000;height:2.4in;width:33%;vertical-align:top;font-size:20pt">I saw</td><td style="border:2px solid #000;height:2.4in;width:34%;vertical-align:top;font-size:20pt">I heard</td></tr></table>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:1.2in;vertical-align:top;font-size:18pt">I think ___ because I saw ___</td></tr></table>
-<div style="margin-top:.2in;font-size:18pt">Day 31: free and held</div>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:.5in;width:20%"></td><td style="border:2px solid #000;width:40%;text-align:center;font-size:20pt">free</td><td style="border:2px solid #000;width:40%;text-align:center;font-size:20pt">held</td></tr>
-<tr><td style="border:2px solid #000;height:1.3in;font-size:20pt">band</td><td style="border:2px solid #000"></td><td style="border:2px solid #000"></td></tr>
-<tr><td style="border:2px solid #000;height:1.3in;font-size:20pt">drum</td><td style="border:2px solid #000"></td><td style="border:2px solid #000"></td></tr></table>
-<div style="margin-top:.15in;font-size:14pt">Teacher: print the three-box half for days 28 and 29 and the free-and-held half for day 31. Children draw, mark or dictate each box; the teacher writes one dictated sentence. In the free and held boxes children mark what they heard with a big sound mark, a small one or none. Never write a score on it.</div>
+<div style="font-size:18pt">Name __________________</div>
+
+<table style="width:100%;border-collapse:collapse;margin:.12in 0"><tr><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px">I did</td><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px">I saw</td><td style="border:2px solid #111;height:2in;width:33%;font-size:18pt;vertical-align:top;padding:5px">I heard</td></tr><tr><td style="border:2px solid #111;height:1in;width:100%;font-size:18pt;vertical-align:top;padding:5px">My partner said</td></tr></table>
+
+<table style="width:100%;border-collapse:collapse;margin:.12in 0"><tr><td style="border:2px solid #111;height:0.55in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Day 31</td><td style="border:2px solid #111;height:0.55in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Free</td><td style="border:2px solid #111;height:0.55in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Held</td></tr><tr><td style="border:2px solid #111;height:1.4in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Band</td><td style="border:2px solid #111;height:1.4in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td><td style="border:2px solid #111;height:1.4in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td></tr><tr><td style="border:2px solid #111;height:1.4in;width:33%;font-size:18pt;vertical-align:top;padding:5px">Drum</td><td style="border:2px solid #111;height:1.4in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td><td style="border:2px solid #111;height:1.4in;width:33%;font-size:18pt;vertical-align:top;padding:5px"></td></tr></table>
