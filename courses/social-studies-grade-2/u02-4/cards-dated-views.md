@@ -17,4 +17,4 @@ Invented for practice. Plain black line drawing on white. Credit line: Drawing b
 
 **Picture:** The same yard with a metal climbing frame, the hopscotch, a taller fence and the same tree, now taller.
 
-**Say:** "Which is older? Which is nearer to today? Read the date."
+Each child marks the earlier view before comparing dates. **Say:** "Which is older? Which is nearer to today? Read the date."

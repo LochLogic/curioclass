@@ -15,6 +15,8 @@ Rule: ______________________________   Where it is written: ____________________
 
 ## The town law
 
+Underline the problem and circle the maker. Use ? for missing information.
+
 One law from our town's own code page, with maker, date and link, chosen and checked by the teacher.
 
 Law: ______________________________   Maker: ____________   Date: ____________   Link: ____________

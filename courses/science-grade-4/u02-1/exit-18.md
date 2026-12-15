@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 2.1
 version: draft
 credit: ours
+teacher_note: Exit ticket only. One individual response per child. Use the mirror case on paper only. Return on day 19.
 ---
 
 # Day 18 exit ticket

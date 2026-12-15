@@ -8,7 +8,7 @@ credit: Curio Class original text.
 ---
 # Day 59 retry assignment reference
 
-Teacher only. Use student Side 2 of d059.md as the cut master. Keep it covered during Response groups. During Fresh attempt give each child exactly one complete strip.
+Teacher only. Use student Side 2 of d059.md as the cut master. During Feedback check every assigned practice mark. Keep the strips covered during Groups. During On your own give one complete strip only for a matching component. Collect every child's written reflection separately.
 
 | Missed component | Strip | Record the evidence the strip checks |
 |---|---|---|

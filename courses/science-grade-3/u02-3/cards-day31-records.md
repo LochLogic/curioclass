@@ -16,7 +16,7 @@ A hard plastic comb is held over tissue bits. At 2 cm three bits lift and cling.
 
 ## Card 2: a magnet pair
 
-Two flat magnets on a thread. At 4 cm the hung magnet leans 2 cm. Turned to red-to-red, it leans away 2 cm.
+One magnet hangs on a thread. Red facing blue at 4 cm, it leans 2 cm toward the other magnet. At the same gap, red facing red, it leans 2 cm away.
 
 ## Card 3: a steel spoon
 

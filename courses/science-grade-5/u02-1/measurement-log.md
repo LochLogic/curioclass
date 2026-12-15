@@ -10,6 +10,7 @@ credit: All ours.
 
 Name: ____________________
 
+Show your zero and top marks before measuring. Finish your own log.
 Keep real readings and supplied records on separate lines.
 Read the ruler from soil level to the highest plant tip.
 Use whole centimeters. Write unclear when the tip cannot be read.

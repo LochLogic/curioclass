@@ -8,7 +8,9 @@ credit: ours
 
 # My lid record (day 29)
 
-Name ____________ The class seed box lid keeps popping up. We want a magnet latch.
+Name ____________ The class seed box lid keeps popping up. Carry it tipped on its side. One hand must lift the lid.
+
+Allow two magnets, six making minutes and six tokens.
 
 **Need:** ____________ needs ____________ so that ____________.
 
@@ -21,7 +23,7 @@ Name ____________ The class seed box lid keeps popping up. We want a magnet latc
 
 A magnet costs 2 tokens. A tape length costs 1 token.
 
-**Which materials?** ____________
+**Which materials?** ____________ Total cost ____ tokens
 
 **Magnets:** the gap is ____ cm. The red end faces the ____ end.
 
@@ -33,3 +35,9 @@ Draw the lid, the box and the arrow across the gap.
 |---|
 | |
 | |
+
+These materials, gap and ends could work because ____________.
+
+I would reject the latch if ____________.
+
+Revision in a second color: ____________________ Initials ____

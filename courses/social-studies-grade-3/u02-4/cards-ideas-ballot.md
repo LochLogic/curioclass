@@ -15,7 +15,7 @@ My idea: ______________________________________________
 
 ## Screened idea card (day 39)
 
-Four ideas chosen by the teacher from the box. The class drops one counter each in a cup for the idea to decide. The top idea becomes the question with two options. The rest go on a later list.
+Up to four safe ideas from the box. The class drops one counter each in a cup for the idea to decide. The top idea becomes the question with two options. The rest go on a later list.
 
 Idea 1: __________  Idea 2: __________  Idea 3: __________  Idea 4: __________
 
@@ -25,7 +25,14 @@ Idea 1: __________  Idea 2: __________  Idea 3: __________  Idea 4: __________
 2. The same rules for everyone.
 3. The ballot is private.
 4. A tie means we talk more, then a runoff.
+5. If still tied, try both in turn.
 
 ## Leaning slip (day 39)
 
-Mark one: A   B   not sure. Reason card: write one reason, no name.
+After talk, mark one in private. A / B / not sure. Fold the slip.
+
+Separate reason card. Write one reason for an option. No name.
+
+## Ballot, day 40
+
+Circle one in private. A / B. Fold the slip. No name.

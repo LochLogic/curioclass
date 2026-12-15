@@ -7,7 +7,7 @@ credit: ours
 ---
 # Retrieval slips, day 35
 
-Read aloud once. Answer on a half-page slip.
+Read aloud once. Everyone writes on the student page. Scan for action and change.
 
 Think of our unit 1 biography.
 

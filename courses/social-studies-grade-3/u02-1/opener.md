@@ -13,7 +13,11 @@ Three days of 40 minutes. Day 25 opens the unit's big question, Who should make 
 
 ## How the days run
 
-Day 25: hook, the town's record, whose needs count, wonder cards, the exit. Day 26: return and repair, why groups make rules, fair rule-making in two ways, co-writing the six supporting questions, the record, the exit. Day 27: return and repair, four levels, what each level does, the record as a source, the exit. Each day's exit is one card (cards-exits-25-27.md) that every child answers in writing; some are also heard at the side table.
+Each teaching day starts with visible recall. Check every response before moving on. Model a missed step again and have everyone retry. Use the Warm-up for one repair of up to five minutes. Gather the children who need more help during On your own.
+
+On day 25 scan both rule columns before children use the pond cards alone. On day 26 check every reason and picnic comparison before children write their own supporting question records. On day 27 check every leader match and power or duty card before children match needs.
+
+Day 26 uses a half slip and the Park Card in the folded Exit box. Use quarter slips on days 25 and 27. Release only the current case at the exit. Everyone answers independently. Collect every response, including any Exit box. Allow about 15 minutes after class for 30 sets of exit responses.
 
 ## The ideas, at an adult's level
 

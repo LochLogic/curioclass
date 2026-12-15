@@ -10,7 +10,7 @@ credit: All ours.
 
 Name: ____________________
 
-Use one unchanged record or chart at a time.
+Work alone with one record at a time. Compare afterward.
 On day 24, circle an existing locator without revising the model.
 
 ## Day 24

@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 2.2
 version: draft
 credit: ours
+teacher_note: Exit ticket only. One individual response per child. This diagnosis is separate from the observed lamp turn. Return on day 21.
 ---
 
 # Day 20 exit ticket

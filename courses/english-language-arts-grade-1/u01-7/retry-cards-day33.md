@@ -7,27 +7,32 @@ credit: ours
 ---
 # Day 33 retry cards
 
-One fresh card of the same kind for each unit item, for the one-item retry in the response. The child retries the item the written note names. Say aloud: "This card is made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
+Keep this key private. Give only the assigned prompt during the final 20 minutes. Sort for four minutes, allow twelve for an independent retry and four for collecting evidence. Each oral turn including its mark takes up to 22 seconds. The child retries the item the written note names. Say aloud: "This card is made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
 
 **Card G (for the reading and story rows).** Print: "Gus has a mug. It has jam. The mug hits the mat. Gus is mad." Pictures: Gus beside a mug lying on a mat with jam; Gus beside an upright mug. Two panels for the story rows. First panel: "I am Raj. Gran and I are in the hall. Our shoes are wet." Second panel: "Gran gets a mat. 'Step on it,' Gran says. I step. The mat dries my shoes." Pictures: Raj and Gran in a hall; Gran laying a yellow mat while Raj steps on it.
 
 | Error | Say | Right |
 |---|---|---|
+| G | Point to the first word and the end mark of the first line of Card G. | Gus and the period. |
+| H | Say kit and kite. Point to the long vowel word. | kite |
+| I | Blend /s/ /p/ /i/ /n/. | spin |
 | A | Card G reading. "Read this to find out why Gus is mad. Then point to the picture." | The mug hit the mat; the picture of Gus and the mug on the mat. |
+| A, question | Ask about the hall story. | A question the panels answer. |
+| A, people | Name the people in the hall. | Raj and Gran. |
 | C | "Tell how the shoes get dry. Use the words and the picture." | Words: the mat dries the shoes. Picture: the yellow mat. |
 | D | "Where does the story happen?" | The hall. |
 | E | "Tell the big things that happen, in order." | The shoes are wet; Gran gets a mat; the shoes dry. |
 | F | "Who tells this story?" | Raj. |
 | AI | Two fact cards: "The mat dries shoes" and "The mat is yellow." "Put a word symbol on the fact the words tell and a picture symbol on the fact only the picture shows." | Word symbol on dries shoes; picture symbol on yellow. |
-| R | "Read Card G to me, then read it once more." | Words in phrases both times. |
+| R | "Read Card G quietly. Read it again for me, showing how the words go together." | Words in phrases on the rereading. |
 | S | "Find the word that tells what the mug does. Read the sentence again." | hits; rereads The mug hits the mat. |
 | T | "Read one line of the hammer poem with me. Then read one line of Card G on your own." | Joins in both readings. |
 | J | "bus. Tell me the first sound, the middle vowel sound and the last sound." | /b/ /u/ /s/ |
 | K | "plan. Say every sound, one at a time." | /p/ /l/ /a/ /n/ |
 | L | Show the word shin. "Read it." | shin |
-| M | Show the words chat and ship. "Read each word." | chat, ship |
+| M | Show the words chug and sham. "Read each word." | chug, sham |
 | N | Show the words has and a. "Read each word." | has, a |
-| AH | Show the words pan and pans. "Read each word." | pan, pans |
+| AH | Show the words fin and fins. "Read each word." | fin, fins |
 | O | "Print the small letter d. Now print the small letter b." | both formed correctly, d with its bowl on the left |
 | P | "Spell chum." | chum |
 | Q | "Spell the untaught word plum the way it sounds." | plum, or a spelling with a letter for every sound |

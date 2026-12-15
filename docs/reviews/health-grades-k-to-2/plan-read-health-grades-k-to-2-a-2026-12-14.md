@@ -56,3 +56,22 @@ Finding 10 belongs to the unit plan. In s02.md:51 change the order of Val's scen
 | Access | 0 | 1 |
 | Mapping | 0 | 1 |
 | **Total** | **6** | **10** |
+
+## Fixes applied (2026-12-14)
+
+1. Applied. 1A and 1B now take one role prompt, 45 seconds and a component grid. Separate routine time protects extended listening before feedback.
+2. Applied. E6 begins with an empty tray. Paz needs two independently named foods, a color and a benefit.
+3. Applied. E9 uses two neutral time pictures. The worked risk is skipping a wash before food.
+4. Applied. E23 reserves the vape decision for the slide. The cigarette model, partner finds and slide endings leave the prize-counter set unseen.
+5. Applied. Day 13 gives unit 1 seven minutes and eight new panels. Route individual gaps including duration and both sleep effects.
+6. Applied. Unit 2 has thirteen minutes, including three for five food marks. Provide separate spoken time per outstanding part. Ten minutes remain for day 12.
+7. Applied. E14 and E15 elicit whole messages in role with component marks. Pause and listener effects have separate prompts.
+8. Applied. E1 now includes a header placement between drawing and explaining within six minutes.
+9. Applied. Item 4a asks how to end the puzzle quietly. E4 retains the noise problem.
+10. Applied. Unit 2 item 5 and its section now compare quiet sitting before sustained climbing with active climbing.
+11. Applied. E10b keys the everyday versus sometimes mismatch independently of the replacement habit.
+12. Applied. E21 identifies the choice before following the ball and the traffic reason. The model explains road use.
+13. Applied. Unit 4 separates helper, sign, safety moment and extra marks. Unit guides 1 to 4 use the component scale. The generated day 5 note still needs owner action.
+14. Applied. With unit 5 omitted, day 24 returns E23 and adds an unseen mat application. Day 26 closes with booklet collection and logging.
+15. Applied. The one-adult route schedules 16 supervised turns in class and 14 in routine time, before class on day 4.
+16. Applied. Field 3 now maps exits and check groups to progression skills in sections 1.1 to 3.1.

@@ -9,9 +9,9 @@ credit: ours
 
 Name ______________________
 
-Cut out the seven tags. Put one tag on each lettered shape.
+Work alone on Card B. Place one tag on each shape. Record the letters on your student page.
 
 | North America | South America | Europe | Africa | Asia | Australia | Antarctica |
 |---|---|---|---|---|---|---|
 
-Draw nothing on the shapes. Say one direction sentence with your partner: ____ lies north of ____.
+Check your places with a partner. Say: ____ lies north of ____.

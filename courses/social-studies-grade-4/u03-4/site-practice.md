@@ -5,6 +5,7 @@ unit: 3.4
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use the labels on days 52 and 53. Check the earlier or present tag on day 52 and each author box on day 53. Keep accounts separate from image tasks.
 ---
 # Separate site and government records
 

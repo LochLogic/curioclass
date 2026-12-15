@@ -10,7 +10,7 @@ credit: ours
 
 Name: ____
 
-Keep original evidence attached.
+Mark the matching rows first. Work on your own. Keep original evidence attached.
 
 ## Energy-based plan
 
@@ -33,6 +33,10 @@ My implemented step: __________________________________
 Its failure evidence and reason: __________________________________
 
 Matched-test conclusion: __________________________________
+
+Evidence locations: ____________________
+
+Actual / supplied / not observed: ____________________
 
 ## Revision, day 35
 

@@ -10,6 +10,9 @@ credit: All ours.
 
 Name: ____________________
 
+Show your first reading. Keep your own record of every tray.
+Use one line per tray on your student page.
+
 ## Fresh plant, day 35
 
 | Pot/tray ID | Date | Tare, g | Fresh plant, g | Step, g | Actual or supplied |

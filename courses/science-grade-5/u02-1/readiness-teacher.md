@@ -22,4 +22,4 @@ Look for: links disappearing plants to less food | gives possible survival conse
 
 Samples: Less food may make survival harder; it does not prove every grazer dies. | Losing food cannot affect survival.
 
-Day 19: four minutes water/growth, four resources, two fresh explanations. Teach planned-only links explicitly. More than ten misses makes that move whole-class. Otherwise target a group; ready children check controls.
+Day 19 uses ten minutes during On your own. Allow four minutes for water/growth, four resources, two fresh explanations. Teach planned-only links explicitly. More than ten misses makes that move whole-class. Otherwise target a group; ready children check controls.
