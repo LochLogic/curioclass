@@ -3,7 +3,7 @@ subject,course_prefix,band,block,kind,engine
 *,*,*,*,Respond,respond
 math,*,*,*,*,explicit
 ela,*,*,Foundations,*,foundations
-ela,*,*,Skills,*,foundations
+ela,*,*,Skills,*,skills
 ela,*,*,*,Application,writing
 ela,*,*,*,*,text
 science,*,*,*,Fluency,explicit

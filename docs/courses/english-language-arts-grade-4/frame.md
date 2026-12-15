@@ -8,15 +8,10 @@ Course `english-language-arts-grade-4` (catalogue id `ela-k12`), grade 4, draft 
   module's design (a history set, a short play, a piece urging a side, a two-sided discussion) on a new event.
 - **Days.** 160 course days: 153 in units and 7 at course level (4 for two course-level checks, 3 respond days).
   One day is one literacy block of about 90 minutes, five days a week: the unit lesson (60 minutes: the base
-  text's module lesson kept whole) and the skills block (30 minutes). The skills block's week, 150 minutes: the
-  long-word and spelling sequence 10 minutes every day (50); on Monday, Wednesday and Friday, independent reading
-  for 20 minutes with the teacher's conferences inside it (60); on Tuesday and Thursday, a 5-minute grammar warm-up
-  on a sentence from the anchor (10) and 15 minutes of partner rereading for fluency with the teacher's feedback
-  (30). Grammar is taught in the module lessons where the base text teaches it; the warm-ups retrieve it. This split
-  is provisional until a representative day is timed in the probe. The base text plans 153 module lessons plus a
+  text's module lesson kept whole) and the skills block (30 minutes). The skills block runs the `skills` engine (docs/courses/ENGINES.md; Lemay, 2026-12-15) every day: a 3-minute warm-up on earlier word parts (on Tuesday and Thursday, sentence combining on a sentence from the anchor); up to 3 minutes of teaching and 6 of whole-class work on the long-word and spelling sequence, every child on boards, ending in dictation (minutes the teaching does not use go to the whole-class work); 15 minutes of practice by need (the teacher's catch-up group at least 10 minutes, then three cold one-minute reads; partner repeated reading of the week's unit passage; reading alone in the unit's text set, ending in one written line, with free choice on Friday; on Friday the teacher's group is the fluency group); and a 3-minute exit. Grammar is taught in the module lessons where the base text teaches it; the warm-ups retrieve it as sentence combining. The oral reading and long-word screens run in fall, winter and spring; groups move each week on the cold reads and exits. The base text plans 153 module lessons plus a
   second 60-minute block with five parts (independent reading; additional work with complex text; fluency with
   grammar, usage and mechanics; writing practice; word study and vocabulary). Curio Class keeps the module lesson
-  whole, so 153 lessons become 153 unit days (unit 1 adds 1 for the start-of-year screens, the writing sample, since the long-word and oral reading screens run in the skills block as grade 3 set them up, unit 3 swaps 3 lessons
+  whole, so 153 lessons become 153 unit days (unit 1 adds 1 for the start-of-year screens, the writing sample, since the long-word and oral reading screens run in the teacher's part of the skills block's 15 practice minutes, unit 3 swaps 3 lessons
   for 3 myth days inside its 39, unit 4 merges 2 lessons into 1); it folds the second block's word study, fluency,
   grammar practice and independent reading into the 30 minutes and leaves out its additional complex-text work and
   writing practice, which the module lessons' close reading and daily writing carry (For the lead 1). Each unit's days include its end-of-unit assessment and its mid-unit
@@ -50,8 +45,8 @@ Course `english-language-arts-grade-4` (catalogue id `ela-k12`), grade 4, draft 
   the Course text record section of scope-and-sequence.md. Entries with unwritten or unchosen texts remain provisional: the text owner completes exact selections/manuscripts, lengths, measures where meaningful, qualitative demands, reader/task fit, supports, vocabulary/features and rights before the relevant unit plan. Anchor balance counts anchors only, once per work or unified set: two of four are informational (50 percent).
 - **Word lists.** About 8 to 10 words a week from the unit's texts, met before, during and after reading and met again in later units; the scope and sequence sets each list.
 - **Long texts.** Two read whole: an original verse novel (unit 1) and an original chapter book (unit 4).
-- **Words, read and never guessed.** The long-word sequence (e4-long-words) runs every day from day 1 with a check
-  every few weeks; spelling follows it.
+- **Words, read and never guessed.** The long-word sequence (e4-long-words) runs every day from day 1 with an exit
+  every day and screens in fall, winter and spring; spelling follows it.
 - **Writing.** Every reading day ends in a written exit ticket that needs the day's text (W.4.9, W.4.10). Each unit
   takes at least one piece through the whole process. The year keeps the grades 3 to 5 shares: about 30 percent
   opinion, 35 informative, 35 narrative. Research runs in unit 2 and again in unit 4.
@@ -238,6 +233,6 @@ unit 2, lessons 11 and 12 become the 3 myth days (unit 3 stays 39 days). The bas
 the animal-defenses module supplies the year's research, informative writing and branching narrative, and Curio
 Class science grade 4 teaches the science. The base text's second 60-minute block is not mapped lesson by lesson: it
 has five parts (independent reading; additional work with complex text; fluency with grammar, usage and mechanics;
-writing practice; word study and vocabulary). Word study, fluency, grammar warm-ups and independent reading become
+writing practice; word study and vocabulary). Word study, fluency, sentence-combining warm-ups and independent reading become
 the 30-minute skills block; additional work with complex text and writing practice are carried by the module
 lessons (For the lead 1).

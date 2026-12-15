@@ -154,17 +154,17 @@ from_day,to_day,what,where,minutes,error,note
 40,41,C-E40-use,Return feedback,0,,"Written component feedback in five-minute opening; shared twelve-minute repair and eighteen-minute revision, no extra minutes per item."
 40,41,C-E40-effects,Return feedback,0,,"Written component feedback in five-minute opening; shared twelve-minute repair and eighteen-minute revision, no extra minutes per item."
 40,41,C-E40-change,Return feedback,0,,"Written component feedback in five-minute opening; shared twelve-minute repair and eighteen-minute revision, no extra minutes per item."
-41,43,C-R41-source,older-row response,5,,Five minutes for this causal direction within the fifteen-minute response. Review written grade 1 teaching; reteach individual gaps. Day 42 keeps the hook.
-41,43,C-R41-receiver,older-row response,5,,Five minutes for this causal direction within the fifteen-minute response. Review written grade 1 teaching; reteach individual gaps. Day 42 keeps the hook.
-41,43,C-R41-signal,older-row response,5,,Use the existing five-minute signal slot to model a sender using a device and a distant receiver interpreting its signal.
-41,42,C-P41-revise C-E41-record,opening,0,,"Return revised papers with written note, informational only; no extra repair."
-41,42,C-P41-motion,opening,0,,"Return any completed personal repair sheet with written evidence note; informational only, no new repair slot."
-41,42,C-P41-paths,opening,0,,"Return any completed personal repair sheet with written evidence note; informational only, no new repair slot."
-41,42,C-P41-resources,opening,0,,"Return any completed personal repair sheet with written evidence note; informational only, no new repair slot."
-41,42,C-P41-question,opening,0,,"Return completed personal question with written note, informational only."
-42,44,s03-X42,Return,0,A,"Return tentative models with E43; its A repair supplies five shared minutes, no added slot."
-42,43,s03-P42-observe; s03-P42-question,Older-row response,0,,Return written notes with day 41 sound readiness at the beginning of the first five-minute block. Keep the question board open.
-43,44,s03-X43,Return,10,A,"Return everyone, including children not heard publicly. A and B receive separate five-minute moves in Return and repair; tentative E42 joins A without added minutes."
+41,43,C-R41-source,warm-up,5,,Five minutes for this causal direction: the day 43 warm-up repair. Review written grade 1 teaching; reteach individual gaps. Day 42 keeps the hook.
+41,43,C-R41-receiver,own,5,,"Five minutes for this causal direction in the small group during On your own, for readiness 2 not yet seen. Review written grade 1 teaching. Day 42 keeps the hook."
+41,43,C-R41-signal,own,5,,Five minutes in the small group during On your own to model a sender using a device and a distant receiver interpreting its signal.
+41,42,C-P41-revise C-E41-record,warm-up,0,,"Return revised papers with written note, informational only; no extra repair."
+41,42,C-P41-motion,warm-up,0,,"Return any completed personal repair sheet with written evidence note; informational only, no new repair slot."
+41,42,C-P41-paths,warm-up,0,,"Return any completed personal repair sheet with written evidence note; informational only, no new repair slot."
+41,42,C-P41-resources,warm-up,0,,"Return any completed personal repair sheet with written evidence note; informational only, no new repair slot."
+41,42,C-P41-question,warm-up,0,,"Return completed personal question with written note, informational only."
+42,44,s03-X42,warm-up,0,A,"Return tentative models with E43; its A repair in the warm-up supplies five shared minutes, no added slot."
+42,43,s03-P42-observe; s03-P42-question,warm-up,0,,Return written notes with day 41 sound readiness in the warm-up. Keep the question board open.
+43,44,s03-X43,warm-up,5,A,Return everyone. Error A takes the five-minute warm-up move; tentative E42 joins A without added minutes. Error B is the next row.
 44,45,s03-X44,Return,10,B,Return all papers. Five A minutes and five B minutes occupy day 45 Return and repair.
 45,46,s03-X45,Return and repair,5,A,Return all day 45 exits. Spend five minutes on local-motion evidence from the familiar coil.
 46,47,s03-X46,Return,10,B,Return all papers. Five A minutes and five B minutes occupy day 47 Return and repair; portfolio revision has its own ten-minute part.
@@ -193,7 +193,7 @@ from_day,to_day,what,where,minutes,error,note
 55,56,s03-E1 s03-E2-alternatives s03-E2-comparison s03-E2-trials s03-E2-improvement s03-E2-encode s03-E2-decode s03-E2-voice s03-E3,Read,5,,"Return 24-point component feedback plus diagnostic observations. Repairs in fifteen parallel minutes, no rescoring."
 55,56,s03-D55-wave s03-D55-codes s03-D55-picture,Targeted,0,,"Unscored diagnostics route into existing repair time, no added minutes."
 56,59,s03-R56,response,10,,Day 59 response holds five carrying-gap and five design-evidence minutes. Preserve uncorrected readiness until then; do not consume day 57 hook time.
-43,44,s03-P43-table,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
+43,44,s03-P43-table,warm-up,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
 44,45,s03-P44-labels,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
 45,46,s03-P45-motion,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
 46,47,s03-P46-features,Return,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
@@ -202,7 +202,7 @@ from_day,to_day,what,where,minutes,error,note
 54,55,s03-P54-anchor s03-P54-sort,Collection,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
 56,57,s03-P56-revision s03-P56-reflect s03-P56-A s03-P56-B s03-P56-C s03-P56-D s03-P56-E s03-P56-F,opening,0,,"Written formative notes, no added repair. Public rotation optional; paper from everyone is reached. Day 57 hook stays intact."
 48,49,s03-P48-encode; s03-P48-decode; s03-P48-voice,Return,0,,Return written component notes to every child. No added repair; shared-rule E repair already occupies five minutes.
-43,44,s03-P43-source; s03-P43-receiver; s03-P43-signal,Return and repair,0,,Written component notes only; no additional repair minutes.
+43,44,s03-P43-source; s03-P43-receiver; s03-P43-signal,warm-up,0,,Written component notes only; no additional repair minutes.
 44,45,s03-P44-travel,Return and repair,0,,Written component notes only; no additional repair minutes.
 45,46,s03-P45-energy,Return and repair,0,,Written component notes only; no additional repair minutes.
 48,49,s03-P48-return; s03-P48-design,Return,0,,Written component notes returned to everyone; no additional repair slot.
@@ -400,7 +400,7 @@ from_day,to_day,what,where,minutes,error,note
 34,35,s02-X34-graph,Return and repair,0,,"Return graph feedback with the existing E34 ticket; use the same five-minute return slot, without another repair round."
 16,17,s02-P16-report,Return and repair,0,,Return on the question strip with written feedback alongside the ticket; no extra repair round.
 39,41,C-E39-generator,Return feedback,0,,"Included in the two-minute day 39 packet return; independent generator ask, no extra return time."
-41,42,C-P41-origin,Cork hook,0,,Return with revisions and written notes in the same first minute.
+41,42,C-P41-origin,warm-up,0,,Return with revisions and written notes in the same first minute.
 48,49,s03-P48-fallback,Return,0,,"Only if fallback R was used: written component note, separate from actual receiver records; no additional repair minutes."
 92,93,s05-E1-table; s05-E1-account; s05-E1-exception; s05-E1-limit,Read,0,,Private return in five-minute Read feedback; then Targeted repair 10 and Revision 15. Retain first score.
 92,93,s05-E2; s05-E2-compare; s05-E2-recommend; s05-E2-coverage; s05-E2-improve; s05-E2-risk,Read,0,,Private return during Read feedback; share that five-minute part with the other assessment papers. Then Targeted repair 10 and Revision 15. Retain first score.
@@ -420,3 +420,4 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s04-X66-model,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
 66,67,s04-X65-cause,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 113,114,s06-X113,Return,10,,"Two common letters, five each; others use contrasts in Evidence retrieval."
+43,44,s03-X43 B,own,5,B,Error B on E43: the five-minute height/spacing move in the small group during On your own.
