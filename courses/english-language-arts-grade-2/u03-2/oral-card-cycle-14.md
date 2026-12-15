@@ -7,7 +7,7 @@ credit: ours
 ---
 # Oral card, cycle 14 (days 83 to 87)
 
-The card each of the day's six reads to you, two minutes each, on cycle 14's words.
+One private turn per reader over five days. Three readers in each group, two minutes per turn including moves. Cover later words.
 
 Read each word aloud: marble, middle, saddle, noble, wrinkle, drizzle. Day 83's six stop after noble; wrinkle and drizzle are taught on day 84.
 

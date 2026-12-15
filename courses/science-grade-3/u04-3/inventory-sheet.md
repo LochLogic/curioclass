@@ -8,7 +8,7 @@ credit: ours
 
 # Inventory sheet (days 72 and 73)
 
-Group: ______  Spot: ______  Date: ______
+Group: ______  Spot: ______  Date: ______  Observer: ______  Walk or photo: ______
 
 Look only. Touch no living thing and no water. Stay in sight.
 
@@ -19,6 +19,8 @@ Look only. Touch no living thing and no water. Stay in sight.
 | 3 | | | |
 | 4 | | | |
 | 5 | | | |
+
+Rotate jobs. Each recorder keeps one row. Use only visible signs. Write “unclear” if needed.
 
 What to look for: ______
 

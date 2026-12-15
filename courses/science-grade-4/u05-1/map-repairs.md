@@ -8,9 +8,8 @@ credit: ours
 
 # Map repair cards
 
-Teacher: print only a needed card after its named first-use day.
-Use teaching U/U2, never an exit diagram as the worked example.
-Each repair is five minutes; no more than two per child in a day.
+Use teaching U. Show the first mark during Warm-up.
+Use a second card only if assigned during On your own.
 
 ## G, first use day 78
 
@@ -21,11 +20,11 @@ My traced cluster locator: __________
 
 ## H, first use day 79
 
-Teaching keys: land darker means higher; seafloor darker means deeper.
+Read the hatching on each teaching key.
 Wrong idea: darkness has the same meaning on both maps.
 Guide: keep each shade beside its own key.
 
-| Key | Dark patch means |
+| Key | Tighter hatching means |
 |---|---|
 | Land | __________ |
 | Seafloor | __________ |

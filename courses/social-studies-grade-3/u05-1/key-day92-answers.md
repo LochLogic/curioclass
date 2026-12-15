@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key: day 91 and 92 card sets
 
-Teacher only. Never hand to children.
+Teacher only. Show the placement strip after each attempt. Scan all four century signals before releasing the class. For P92e and P92f, match the year to its century. A year ending in 00 closes its century.
 
 What the cards show, beyond the items below:
 

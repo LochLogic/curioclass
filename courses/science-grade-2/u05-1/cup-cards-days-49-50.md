@@ -11,7 +11,7 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-Three cup cards for the return and repair, and the model for the chart.
+Three cup cards for the day 49 Warm-up and day 50 small group during On your own. Everyone signals the count of changes. Check before showing the next pair.
 
 **Cup H:** a cup with soil and a seedling, in a sunny window, a spoon pouring water.
 **Cup D:** the same cup with the seedling under a box with air holes, a spoon pouring water.

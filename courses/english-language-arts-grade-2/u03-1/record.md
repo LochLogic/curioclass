@@ -12,6 +12,8 @@ rows: 32
 ---
 # Unit 3 record sheet: how plants and pollinators help each other
 
-Write each child's name down the left. The rotating six for each day are the children you hear for that day's exit and oral card; a child outside the six is "not yet heard", never "missed". Each exit column is one look-for in the exit: write 2 when the child does it alone, 1 when it was shown with help, and 0 when it is not yet seen. Leave a cell blank if you did not observe it. A child may pass; leave the cell blank and try another day.
+Keep one row per child. For each exit, use 2 for shown, 1 for shown with help and 0 for not yet seen. Every child responds. Scan all signals and collect individual paper. Keep a listener's note separate from a direct observation. Leave unverified cells open and check them privately. On day 118 all answer both prompts. Name four follow-up speakers for day 119.
 
-The end-of-unit columns use the same marks. Write the date in the cell for any later attempt. On check days keep two marks for reading: one for alone and one for with help. Marks never name a child as an example of a mistake, and the sheet stays in your folder.
+Use the heard column for talk or an oral turn only. In cycles 13 to 19 hear three children in each teacher group per day, all 30 once per cycle. Keep the record of meaning, rereading and correction separate from word reading. For days 108 to 112 track vowel pairs, team sounds and irregular words separately. For P6 hear children 1 to 6 on 113, then the next six each day through 117.
+
+Keep independent and supported reading apart. Date feedback and revisions. Score each assessment component separately on the named later day, with the original attempt. Retain the sheets privately.
