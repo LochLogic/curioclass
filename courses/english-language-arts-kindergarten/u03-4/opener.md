@@ -13,7 +13,16 @@ Days 95 to 99 connect a person and a tree, then turn to the first animal piece. 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit or, on check days, the observation groups. The foundations block holds sounds, letters, the day's words and the rotation. A child outside the six heard for the exit is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On 97, 98, 99, use the assessment schedule without an extra exit. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered.
+
+- Day 95. Topic uses boards. Foundations uses try it on the signal.
+- Day 96. Topic uses boards. Foundations uses try it on the signal.
+
+T2 takes six new children per day from 91 through 95. Observe joining at evidence. Use six private 30-second turns each. Ask what the reading is mostly about, then for two details. Invite a question about a tree user. Ask the detail question below. Read the unclear sentence, invite a request for clarification, then ask what the words mean. Accept an accurate restatement or point. Mark each response separately.
+
+Builder record, 04 pages 2 and 3 on 95. People need trees. A child uses shade and builders use wood. “What does the builder need?” Wood. “The builder needs wood for a house. The tree gives it.” What is it? Wood.
+
+On days 97 to 99 take ten new children each day. In two groups of five, hear the contribution and the source reply, inspecting the child’s revision in that time.
 
 ## The ideas, at an adult's level
 

@@ -7,54 +7,90 @@ credit: ours
 ---
 # Exit cards, days 80 to 84
 
-Sheets E80, E81, E82 and E84 go with a page of the unit's own texts, read aloud again with its picture covered; they are not made up, so say nothing about practice for them. Each sheet is a strip of three pictures. Card E83 is made up: say aloud "This card is made up for practice", read it twice with its picture, and print "invented for practice" in small letters at its foot only.
+Teacher copy. Keep the key and all prompts hidden during teaching. Draw equal choices in the order given on a separate strip for each child. Use plain outlines and one actor per panel. Read labels aloud without emphasis. For invented cases say “This card is invented for practice” and put that notice at the foot. Read the source twice in total.
 
-The sheets and the card use plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. Children do not read the cards; you read the lines aloud. None of these strips is shown in teaching.
+In three minutes read and collect private choices for a. Every child points or shows a position with fingers against the chest. Scan each row before asking b. Take one private phrase, question or point per child, 30 at 15 seconds plus 30 seconds for filing. 
 
-## Day 80 sheet E80: page 2 of A Tree and a Toy
+## Day 80 card E80
 
-**Read again:** page 2 of A Tree and a Toy (texts/gk-u3-01-a.md), the playground tree.
+**Topic a.** Read page 2 of A Tree and a Toy aloud again with its picture covered; the class heard it once and has not worked on it. Ask: Which picture shows what this page is all about? Children point to strip E80: the playground tree; its roots under the ground; one green leaf.
 
-**Mark (item a):** Which picture shows what this page is all about? Three pictures in a row, each in a ring: the playground tree; its roots under the ground; one green leaf.
+**Topic b.** On the same reading, ask every child, What would you like to find out about the tree on this page?
 
-**Spoken, to the day's six (item b):** "What would you like to find out about the tree on this page?"
+**Foundations F.** Say shop without showing print. Give the first sound in shop. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
-## Day 81 sheet E81: page 6 of What's Alive and What's Not?
+## Day 81 card E81
 
-**Read again:** page 6 of What's Alive and What's Not? (texts/gk-u3-02.md), the grass and the flowers.
+**Topic a.** Read page 6 of the living things book (02) aloud again with its picture covered; the lesson worked other pages. Ask: Which picture shows how the two facts on this page go together? Children point to strip E81: rain soaking into grass, with an arrow to taller grass; grass with an arrow to a bench; flowers with an arrow to a truck.
 
-**Mark (item a):** Which picture shows how the two facts on this page go together? Three pictures in a row, each in a ring: rain soaking into grass, with an arrow to taller grass; grass with an arrow to a bench; flowers with an arrow to a truck.
+**Topic b.** On the same reading, ask every child, How do the two facts on this page go together?
 
-**Spoken, to the day's six (item b):** "How do the two facts on this page go together?"
+**Foundations F.** Say thick without showing print. Give the first sound in thick. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
-## Day 82 sheet E82: page 5 of What a Tree Needs
+## Day 82 card E82
 
-**Read again:** page 5 of What a Tree Needs (texts/gk-u3-01-b.md), why a tree is alive.
+**Topic a.** Read page 5 of What a Tree Needs aloud again with its picture covered; the lesson worked pages 2 to 4. Ask: Which picture goes with the word because on this page? Children point to strip E82: a tree with arrows in for water, air and light, and a seed beside it; a toy truck rolling; a big rock.
 
-**Mark (item a):** Which picture goes with the word because on this page? Three pictures in a row, each in a ring: a tree with arrows in for water, air and light, and a seed beside it; a toy truck rolling; a big rock.
+**Topic b.** On the same reading, ask every child, Finish my sentence. A tree is alive because ...
 
-**Spoken, to the day's six (item b):** "Finish my sentence. A tree is alive because ..."
+**Foundations F.** Say chop without showing print. Give the first sound in chop. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 83 card E83
 
-**Read:** "A whale breathes air. So it swims up to the top of the water."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E83: "A whale breathes air. So it swims up to the top of the water." Three pictures: a whale at the top of the water, with the word whale; a whale deep under water, with the word whale; a whale at the top, with no word. Ask: "Which drawing and label would teach this page?"
 
-**Mark (item a):** Which drawing and label would teach this page? Three pictures in a row, each in a ring: a whale at the top of the water, with the word whale; a whale deep under water, with the word whale; a whale at the top, with no word.
+**Topic b.** On the same reading, ask every child, "What fact will you tell me to write beside it?"
 
-**Spoken, to the day's six (item b):** "What fact will you tell me to write beside it?"
+**Foundations F.** Say chill without showing print. Give the first sound in chill. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
-## Day 84 sheet E84: page 10 of The Tree Beside the Path
+## Day 84 card E84
 
-**Read again:** page 10 of The Tree Beside the Path (texts/gk-u3-07.md), Sam and the tall tree.
+**Topic a.** Read page 10 of The Tree Beside the Path aloud again with its picture covered; the lesson worked the seasons pages. Ask: Which two pictures show first and later? Children point to strip E84: the small tree at Noor's shoulder, then the tall tree with Sam; the tall tree, then the small tree; two pictures of the small tree.
 
-**Mark (item a):** Which two pictures show first and later? Three pictures in a row, each in a ring: the small tree at Noor's shoulder, then the tall tree with Sam; the tall tree, then the small tree; two pictures of the small tree.
+**Topic b.** On the same reading, ask every child, Which words tell us that time went by?
 
-**Spoken, to the day's six (item b):** "Which words tell us that time went by?"
+**Foundations F.** Show these words on separate cards in mixed order without pictures. to, do. Read the words. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Key (teacher)
 
-- Day 80: item a, The playground tree picture. Not yet: marks the roots or the leaf as the topic (X, a detail named as the topic). Item b, Any question about the playground tree itself, for example: What do its roots do? Not yet: asks something that has nothing to do with trees, for example: Can I go to recess? (E, a wonder unrelated to the class question).
-- Day 81: item a, The rain soaking into the grass, with an arrow to taller grass. Not yet: marks the bench or the truck picture (B, an arrow to something the words do not say). Item b, Plants take in water and air, so they grow. Not yet: says two facts side by side, for example: Grass. Flowers. (A, a list with no link).
-- Day 82: item a, The tree with arrows in for water, air and light, and a seed beside it. Not yet: marks the rolling truck or the rock (B, an arrow to something the words do not give as the reason). Item b, it needs water, air and light, it grows and it makes seeds (one need or one thing it does is enough). Not yet: says because it is big (D, a reason the reading does not give); says because it moves (P, moving taken as proof of life); says It needs water. It grows. with no joining (A, two facts left unjoined).
-- Day 83: item a, The whale at the top of the water, with the word whale. Not yet: marks the deep-water whale (B, a drawing that does not show the stated detail); marks the whale with no word (C, a topic left unnamed). Item b, It comes up to breathe air. Not yet: says It eats fish (D, a fact the reading does not give).
-- Day 84: item a, The first pair: the small tree first, the tall tree later. Not yet: marks the pair in the wrong order (Z, first and later reversed); marks the two pictures of the small tree (B, a pair that shows no change). Item b, It was small once. When I was five. Not yet: names words that do not say time passed, for example: How big this tree is (D, not the time words the page gives).
+Record a, b and F separately for all 30. Use shown, shown with help or not yet seen. Leave an unheard response open. Record unscored practice descriptively.
+
+### Day 80
+
+- **a.** The playground tree picture. Watch for choosing the roots or the leaf as the topic (X).
+
+- **b.** Any question about the playground tree itself, for example: What do its roots do? Watch for asks something that has nothing to do with trees, for example: Can I go to recess? (E).
+
+- **F.** /sh/. Watch for /s/ (first sound).
+
+### Day 81
+
+- **a.** The rain soaking into the grass, with an arrow to taller grass. Watch for choosing the bench or the truck picture (B).
+
+- **b.** Plants take in water and air, so they grow. Watch for saying two facts side by side, for example: Grass. Flowers. (A).
+
+- **F.** /th/. Watch for /t/ (first sound).
+
+### Day 82
+
+- **a.** The tree with arrows in for water, air and light, and a seed beside it. Watch for choosing the rolling truck or the rock (B).
+
+- **b.** it needs water, air and light, it grows and it makes seeds (one need or one thing it does is enough). Watch for saying because it is big (D). says because it moves (P). says It needs water. It grows. with no joining (A).
+
+- **F.** /ch/. Watch for /k/ (first sound).
+
+### Day 83
+
+- **a.** The whale at the top of the water, with the word whale. Watch for choosing the deep-water whale (B). marks the whale with no word (C).
+
+- **b.** It comes up to breathe air. Watch for saying It eats fish (D).
+
+- **F.** /ch/. Watch for /sh/ (first sound).
+
+### Day 84
+
+- **a.** The first pair: the small tree first, the tall tree later. Watch for choosing the pair in the wrong order (Z). marks the two pictures of the small tree (B).
+
+- **b.** It was small once. When I was five. Watch for names words that do not say time passed, for example: How big this tree is (D).
+
+- **F.** Recognizes to, do as whole words in the order presented. Watch for Rebuilds do sound by sound. (S).

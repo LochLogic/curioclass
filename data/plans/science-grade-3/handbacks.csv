@@ -1,35 +1,35 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Return and repair,2,C,arrow cards laid beside a ruler record; strength and distance said as two different things
-1,2,s01-R1,readiness repairs,10,,"the tray ball pushed gently and then harder, read on the ruler, one picture with two arrows; whole class if more than a third missed it, else a small group"
-1,2,s01-R2,readiness repairs,10,,three repeated sky-picture rows arranged and the repeated position cited; paper only; same grouping rule
-2,3,s01-X2,Return and repair,2,G,"highlight the repeated entries in the wind table, then predict again"
-2,3,s01-X2,Return and repair,2,H,run the same push a second time before saying anything
-3,4,s01-X3,Return and repair,2,D,cross out every change but one in a proposed test
-3,4,s01-X3b,Return and repair,2,H,run the same condition a second time before concluding
-4,5,s01-X4b,Return and repair,2,A,hold a box still between two hands and draw both arrows
-4,5,s01-X4,Return and repair,2,B,"predict, then test two pushers on the tray box and read the ruler"
-5,6,s01-X5,Return and repair,2,A,a held box with two arrows
-5,6,s01-X5,Return and repair,2,B,two equal pushes tested again on the tray box
-5,6,s01-X5,Return and repair,2,C,each arrow card laid beside its own ruler record
-6,7,s01-X6,Return and repair,2,D,cross out every change but one
-6,7,s01-X6b,Return and repair,2,H,run the same condition again before concluding
-7,8,written task: day 7 group test record,revise the record,8,,returned with written feedback; revised in a second color with the original observations and initials kept
-7,8,s01-X7,Return and repair,2,B,run the same equal condition again on the tray and read the ruler
-7,8,s01-X7b,Return and repair,2,G,"keep every reading, including the 3 cm one, and say what might explain it"
+1,2,s01-X1,Warm-up,2,C,arrow cards laid beside a ruler record; strength and distance said as two different things
+1,2,s01-R1,On your own,10,,"the tray ball pushed gently and then harder, read on the ruler, one picture with two arrows; whole class if more than a third missed it, else a small group"
+1,2,s01-R2,On your own,10,,three repeated sky-picture rows arranged and the repeated position cited; paper only; same grouping rule
+2,3,s01-X2,Warm-up,2,G,"highlight the repeated entries in the wind table, then predict again"
+2,3,s01-X2,On your own,2,H,run the same push a second time before saying anything
+3,4,s01-X3,Warm-up,2,D,cross out every change but one in a proposed test
+3,4,s01-X3b,On your own,2,H,run the same condition a second time before concluding
+4,5,s01-X4b,Warm-up,2,A,hold a box still between two hands and draw both arrows
+4,5,s01-X4,On your own,2,B,"predict, then test two pushers on the tray box and read the ruler"
+5,6,s01-X5,Warm-up,2,A,a held box with two arrows
+5,6,s01-X5,On your own,2,B,two equal pushes tested again on the tray box
+5,6,s01-X5,On your own,2,C,each arrow card laid beside its own ruler record
+6,7,s01-X6,Warm-up,2,D,cross out every change but one
+6,7,s01-X6b,On your own,2,H,run the same condition again before concluding
+7,8,written task: day 7 group test record,On your own,8,,returned with written feedback; revised in a second color with the original observations and initials kept
+7,8,s01-X7,Warm-up,2,B,run the same equal condition again on the tray and read the ruler
+7,8,s01-X7b,On your own,2,G,"keep every reading, including the 3 cm one, and say what might explain it"
 15,17,s01-E3,Retrieve,0,D,"the fresh day 15 work, scored after class, comes back here; the revised day 7 record's repair mark sits beside the score"
 15,17,s01-E4,Retrieve,0,,"the fresh day 15 work, scored after class, comes back here; the revised day 7 record's repair mark sits beside the score"
 15,17,s01-E5,Retrieve,0,A,"the fresh day 15 work, scored after class, comes back here; the revised day 7 record's repair mark sits beside the score"
-8,9,s01-X8,Return and repair,2,A,hold a washer on a string still and draw its two arrows
-8,9,s01-X8,Return and repair,2,C,redraw with arrows for strength only; the rope is drawn separately
-9,10,s01-X9,Return and repair,2,E,lay turning-position cards in order and slide a finger along them
-9,10,s01-X9b,Return and repair,2,F,compare successive far turns on the class table and say what changed
-10,11,s01-X10,Return and repair,2,E,lay the turning-position cards in order again
-10,11,s01-X10,Return and repair,2,G,highlight two earlier matching turns that support the answer
-11,12,s01-X11,Return and repair,2,E,lay turning-position cards in order and slide a finger along them
-11,12,s01-X11b,Return and repair,2,F,compare successive turning marks on the class table
-12,13,written task: day 12 changed pendulum record,revise the record,7,,returned with written feedback; revised in a second color with the original observations kept
-12,13,s01-X12,Return and repair,2,E,lay turning-position cards in order and slide a finger along them
-12,13,s01-X12b,Return and repair,2,H,run the same condition again before concluding
+8,9,s01-X8,Warm-up,2,A,hold a washer on a string still and draw its two arrows
+8,9,s01-X8,On your own,2,C,redraw with arrows for strength only; the rope is drawn separately
+9,10,s01-X9,Warm-up,2,E,lay turning-position cards in order and slide a finger along them
+9,10,s01-X9b,On your own,2,F,compare successive far turns on the class table and say what changed
+10,11,s01-X10,Warm-up,2,E,lay the turning-position cards in order again
+10,11,s01-X10,On your own,2,G,highlight two earlier matching turns that support the answer
+11,12,s01-X11,Warm-up,2,E,lay turning-position cards in order and slide a finger along them
+11,12,s01-X11b,On your own,2,F,compare successive turning marks on the class table
+12,13,written task: day 12 changed pendulum record,On your own,7,,returned with written feedback; revised in a second color with the original observations kept
+12,13,s01-X12,Warm-up,2,E,lay turning-position cards in order and slide a finger along them
+12,13,s01-X12b,On your own: explain the swing,2,H,replay two runs of the same condition with the position cards and compare before concluding
 14,17,s01-E1,Retrieve,0,E,"the fresh day 14 record, scored after class, comes back here; the revised day 12 record's repair mark sits beside the score"
 14,17,s01-E2,Retrieve,0,E,"the fresh day 14 record, scored after class, comes back here; the revised day 12 record's repair mark sits beside the score"
 13,16,s01-P13-5,Return and repair,2,C,label strength and distance as two different things
@@ -294,7 +294,7 @@ from_day,to_day,what,where,minutes,error,note
 119,120,day 119 records,Return of feedback,1,,each child gets their record with one written next step
 119,120,c3-E119d,Repair groups,5,X,"group 4, 5 minutes with the teacher; the scale and the two labels on a bare graph"
 119,120,c3-E119g,Repair groups,0,Y,"in the same 5 minutes as group 4 letter X; add usually, not always to a sentence"
-13,16,s01-X13e,Return and repair,0,,hold a box still between two hands and draw both arrows
+13,16,s01-X13e,Groups,0,,use the released cart response for the alternating positions group during the four rounds
 17,18,s02-X17,Return and repair,0,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
 18,19,s02-X18,Return and repair,0,D,cross out every change but one in a proposed test
 20,21,s02-X20,Return and repair,0,C,"draw both arrow pairs, a magnet and steel, then two magnets"

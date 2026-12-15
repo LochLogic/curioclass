@@ -8,24 +8,36 @@ credit: ours
 
 # Exit cards, days 6 to 10
 
-Each card is labeled "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names.
+Invented for practice. Show only the current card. Read it aloud. Collect each child's own slip. On each spoken card, everyone whispers why and shows together. Check all 30 before inviting examples.
 
 ## Day 6
 
-Lee pushes a block gently from the left and harder from the right. Lee tries each way once.
+**Slip.** Lee pushes a block gently from the left and then harder from the right. Lee wants to find out what the direction changes. What should Lee do about how hard to push in the two tries?
+
+**Show together.** The plan pushes a block each way, one time each. What else does it need?
+
+Use one hand per direction. Show the total tries for each with fingers.
 
 ## Day 7
 
-A small results table for a group: about equal pushes from the left and the right on a lunch box, tries of 0 cm, 0 cm and 3 cm.
+**Slip.** A group pushes a lunch box on a desk. The pushes come from the left and the right, about equal. Three tries moved it 0 cm, 0 cm and 3 cm. What do the results show? Give one reason the 3 cm try may be different.
+
+**Show together.** The group's three tries on the card are done, and one try was different. Say which results the group keeps and what it does next.
+
+Raise a finger for each result kept. Mime the next step.
 
 ## Day 8
 
-A lantern hangs still from a hook on a rope. The rope is drawn thin and long.
+**Slip.** A lantern hangs still from a hook by a rope. Draw the arrows on the lantern.
 
 ## Day 9
 
-Two cards. A record of a hanging toy: toward the door, middle, toward the window, middle, toward the door, middle. A list of far turns of another swing: 15, 14, 14, 13 cm.
+**Slip.** A toy hangs and swings. Its record: toward the door, middle, toward the window, middle, toward the door, middle. Where is it at the next turn?
+
+**Show together.** Another swing's far turns are 15, 14, 14 and 13 cm. Will the next far turn be exactly 15 cm? Say why.
+
+Give a yes or no thumb. Show the first and last distances with hand spans.
 
 ## Day 10
 
-A rocking toy and its record: left turn, center, right turn, center, left turn, center, right turn, center, left turn, center, right turn.
+**Slip.** A rocking toy has a record. Left turn, center, right turn, center. Left turn, center, right turn, center. Left turn, center, right turn. What comes next? Say what you saw.
