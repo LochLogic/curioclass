@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.3
 version: draft, not yet taught
 credit: ours
+teacher_note: U6-vegetative supplies U. P replaces failed color or spoiled pairs, never overwrites results. Adult prepares/seals with splash goggles; children never open containers. Check pollen/celery allergies and actual dye instructions first; otherwise use drawings. On 104: six ninety-second views. On 107: scan plain-water marks. Use six two-minute views. Measure only from the marked waterline on an actual stem with a visible extent. Five-minute adult cleanup includes wiping and handwashing.
 ---
 
 # Sealed plant comparison
@@ -21,9 +22,13 @@ Day 104: [[s06-P104]]
 
 Day 107: [[s06-P107]]
 
-Inside mark observed: ______ Source fact label: ______
+Date: ______ Plain: ______ Dyed: ______
 
-Optional reach: ___ cm. Ruler steps: 1 cm; nearest whole centimeter.
+Inside mark or unclear: ______ Observed / supplied
+
+Source fact: __________________ Label: ______
+
+Reach: ___ cm. Use the nearest whole centimeter. Mark less than one centimeter or unclear when needed.
 
 ## Plant P
 
@@ -43,9 +48,3 @@ Keep actual unclear readings before using P.
 Roots can absorb water. Inside paths carry water through stems toward leaves.
 
 Celery is a leaf stalk. Use a flower stem for a stem claim.
-
-Teacher: U6-vegetative supplies U. P replaces failed color or spoiled pairs, never overwrites results.
-Adult prepares/seals with splash goggles; children never open containers.
-Check pollen/celery allergies and actual dye instructions first; otherwise use drawings.
-On 104: six ninety-second views. On 107: six two-minute views plus three setup minutes.
-Five-minute adult cleanup includes wiping and handwashing.

@@ -14,7 +14,7 @@ Made-up Southwest: Hurricane runoff closed a garden plot. Staff posted closure n
 
 ## ours
 
-Made-up West: Low stream flow reduced habitat. Staff monitored the stream. Smoke interrupted an outdoor performance; organizers offered an indoor performance.
+Made-up West: Low stream flow reduced habitat. Staff monitored the stream. Wildfire smoke interrupted an outdoor performance; organizers offered an indoor performance.
 
 ## ours
 

@@ -10,4 +10,4 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## ours
 
-Group feature labels: date, named actor, evidence location, claim limit. Locate one feature from your returned feedback. The independent retry uses a different sealed record.
+Group feature labels: date, named actor, evidence location, claim limit. Mark the feature from your feedback and show your group choice. The independent retry uses a different sealed record.

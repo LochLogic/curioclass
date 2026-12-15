@@ -13,7 +13,21 @@ Three days, 35 to 37, of 30 minutes. Day 35 teaches four elected offices, each w
 
 ## How the days run
 
-Day 35: warm-up and repair (4), four places (4), what each does (7), not every helper is voted for (5), match (5), exit (5). Day 36: warm-up and repair (4), teaching (8), paid for together (6), supported work (7), exit (5). Day 37: warm-up and repair (4), citizens (6), terms (6), nations choose today (7), tomorrow (2), exit (5). The teacher hears the spoken part from one rotating six.
+**Day 35.** Warm-up (4), Teach (8), Together (5), On your own (6), Partners (2), Exit ticket (5).
+
+**Day 36.** Warm-up (4), Teach (7), Together (7), On your own (7), Exit ticket (5).
+
+**Day 37.** Warm-up (4), Teach (8), Together (7), On your own (6), Exit ticket (5).
+
+Check elected or hired, public or private, then which account supports a detail. Reread the relevant line and retry a split. Everyone holds the office and job, the town card or the calendar cards for their own drawing. Each opening retrieves earlier work visibly except the unaided assessment. Use one opening repair and pull the next group from exit evidence during independent work. Name each source, maker, date and use. Our invented cards are Curio Class practice cases from 2026. Keep the key out of view.
+
+## Exit key for the teacher
+
+Read each case aloud. All children show every answer. Allow two minutes for the choice, then three for the reason including any signal. Allow one minute for a private dictation within that time. Collect before discussing. Track choice, signal where used and reason separately.
+
+- **Day 35.** The governor leads the state. Log the mayor signal individually. Look for a hiring scene for the librarian. Use one finger for mayor and two for librarian.
+- **Day 36.** Shared payment through taxes and one pool task, such as setting rules or paying cleaners.
+- **Day 37.** Voters choose again. Accept a job voters might consider, finished or unfinished. Liking the mayor alone gives no work to judge.
 
 ## The ideas, at an adult's level
 
