@@ -15,7 +15,7 @@ TEACHER ONLY, pretest before the assessment. Four sequential five-minute observa
 3. Heat: palm-warm source spoon; remove hand, then contact a cooler spoon. Keep a third untouched. Adult records each start/finish at the same contact position. Pretest for a resolved difference; no hot water.
 4. Current: new lamp circuit with two independently folded-foil breaks in series. Adult demonstrates neither, either one, both closed. Load always remains in loop. Disconnect before changing connections and at any warming. No outlets.
 
-Record pretest date, observer, instrument step and actual results: ____________________. Unclear readings remain unclear. Use assessment-fallback.md only if needed; no live observation point for supplied records. Day 38 offers one preselected feasible live-mode retry. Five-minute cleanup disconnects, counts, brushes grains and wipes goggles/hands/tables.
+Record pretest date, observer, instrument step and actual results: ____________________. Unclear readings remain unclear. Use assessment-fallback.md only if needed; no live observation point for supplied records. Day 38 permits one preselected feasible light, heat or current retry. Use the same seated views and three minutes of unaided recording. Keep the original and dated retry separate. Five-minute cleanup disconnects, counts, brushes grains and wipes goggles/hands/tables.
 
 Before class also read teacher-key.md and assessment-record.md. Never project either.
 

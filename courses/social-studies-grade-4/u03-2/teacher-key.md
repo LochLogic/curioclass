@@ -12,6 +12,8 @@ Teacher only. Keep separate from child pages.
 
 One scale: shown; shown with help; not yet seen. Record access separately from content help. Leave unobserved cells blank; never average labels.
 
+Check K45-1, K46-1, the teller in K47-1 and P48-G as a class before independent work. Withhold exit records until all practice is away. Read all thirty independent tickets after class. Partner turns are optional talk.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 45
