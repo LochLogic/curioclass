@@ -8,7 +8,7 @@ credit: ours; background facts from the U.S. Geological Survey Water Science Sch
 
 # Frozen water places
 
-A keyed map with captions for day 7, read aloud by the teacher. Children read only labels and key. Print "invented for practice" beneath the map.
+A keyed map with captions for day 7, read aloud by the teacher. Start from the class chart. Each child finds the snow and key, then uses both pages alone. Children read only labels and key. Print "invented for practice" beneath the map.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names.
 
