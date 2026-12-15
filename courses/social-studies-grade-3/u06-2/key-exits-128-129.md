@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 6.2
 version: draft, not yet taught
@@ -10,6 +11,8 @@ credit: ours
 Teacher only. Keep apart from cards-exits-128-129.md. Marking: shown, shown with help, not yet seen.
 
 For E129, no child is asked what they believe.
+
+Collect both written responses from each child. For K, sort provisions during independent work on day 129. For O or E, use the limit or the reserved details on day 130.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
