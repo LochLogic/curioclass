@@ -26,8 +26,4 @@ Every card prints "invented for practice". Plain black line drawing on white. Ea
 ## Pond Farm Card (error C, day 33)
 
 **Picture:** Pond Farm: a farm with a pond, a barn and a field. Two arrows come in. A short arrow from the next field brings seed. A long arrow from a town across the mountains brings tools. A key says which is near and which is far.
-**Say:** "Seed comes from near. Tools come from far." Pip says a farm gets everything from its own fields; the right idea is said beside it.
-
-## Key (teacher)
-
-Landing: a landing, boats, goods and a field; pretty is not a reason. Road: shorter trips for travel, a slice cut from the hill. Sort: roof adapt, road change the land, raised house both. Pond Farm: seed near, tools far.
+Trace both routes. Show near and far.
