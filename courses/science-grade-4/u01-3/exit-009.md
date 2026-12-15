@@ -8,7 +8,7 @@ credit: ours
 
 # Day 9 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. The same wheel hits the same box under matching conditions. Listeners stay in the same place. Event order: faster loud; slower quiet; faster quiet; slower quiet; faster loud; slower quiet. Record sound tallies for each speed.
 

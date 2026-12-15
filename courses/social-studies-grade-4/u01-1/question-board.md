@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Post the question board. Children sort supplied questions first; preserve their selected wording and the answer days.
+teacher_note: Hide rows until children sort alone. Co-write the five questions during Partners. Record evidence on the answer days and return to both maps on day 14.
 ---
 # Our map questions
 

@@ -13,11 +13,15 @@ One printed page, four boxes, plain black line drawing on white, thick lines, la
 
 **Picture:** A small picture map of a field. A dotted line runs from the left edge to the middle. At the end of the dotted line is a square. A key box in the corner shows a small square and the word gate.
 
+Offer gate and path as the response words.
+
 **Teacher says:** "What does the square stand for on this map?"
 
 ## Picture 2: a pond and a tent
 
 **Picture:** A small picture map with an arrow pointing up the page and the word north beside it. A pond is drawn above a tent.
+
+Offer north, south, east and west as the response words.
 
 **Teacher says:** "Which direction is the pond from the tent?"
 
@@ -25,7 +29,7 @@ One printed page, four boxes, plain black line drawing on white, thick lines, la
 
 **Picture:** On the left, a crop of the 1904 Boulder map (the contour lines and a river). On the right, a drawing of an imagined town with a castle and a rainbow. Under the right picture: "someone made this up".
 
-**Teacher says:** "Which one could help us find out what Boulder looked like then?" The reason is heard on days 2 and 3, not on the page.
+**Teacher says:** "Which one could help us find out what Boulder looked like then?" Circle a picture now. Each child gives the reason in Partners on day 2 or day 3.
 
 ## Picture 4: a river and a hill
 

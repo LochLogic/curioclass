@@ -23,6 +23,8 @@ Complete the car trial table, including the missing slower trial.
 | S3, missing trial | slower |  |  |  |
 | F3 | faster |  |  |  |
 
+Show each entry. Complete your record alone.
+
 Observation to keep: _________________________________________
 
 Class question it could help: ________________________________

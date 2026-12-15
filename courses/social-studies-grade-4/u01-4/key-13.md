@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan every raised route answer before the next. Have children retrace from the fixed label if needed.
+
+**Exit ticket.** Use only the grid and legend here with a separate half slip. Everyone writes Y on the slip and marks Z on the grid. Record separately.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 13

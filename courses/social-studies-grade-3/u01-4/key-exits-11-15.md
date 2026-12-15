@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key, exit cards days 11 to 15
 
-Teacher only. Keep apart from the exit cards (cards-exits-11-15.md); never hand to children.
+Teacher only. Read every child’s own response after collection. Include the marked map and student exit box where used. Record one cue per child. Keep apart from the exit cards (cards-exits-11-15.md); never hand to children.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -30,8 +30,8 @@ Teacher only. Keep apart from the exit cards (cards-exits-11-15.md); never hand 
 
 ## Day 13
 
-- **E13** asks: On the new Southwest outline, label the Southwest's states from the bank. Use the key.
-  - Answer: Oklahoma, Texas, New Mexico and Arizona, each in its place. Colorado and Arkansas belong to other regions, and Southwest and Rocky Mountains are not states. (A class living in the Southwest labels the West outline instead.).
+- **E13** asks: Label the Southwest states from the bank. Southwest classes label the West instead. Use the key.
+  - Answer: Southwest: Oklahoma, Texas, New Mexico and Arizona in place. West version: Washington, Oregon, California, Nevada and Idaho in place. Leave the two outside states, region and mountains off each map.
   - Wrong: Southwest is written on a state. (error F, a region name used as a state)
   - Wrong: Rocky Mountains is written on a state. (error F, a landform used as a state)
   - Wrong: Only Texas and Arizona are labeled. (error S, some of the four states and then stops)

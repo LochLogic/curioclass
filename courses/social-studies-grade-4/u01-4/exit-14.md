@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.4
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Keep hidden until day 14 Exit ticket. Print exit questions on half slips; Exit box is separate student-page evidence. Every stem exactly matches items.csv; teacher-only answers in key-14.md.
+teacher_note: Hold until day 14 Exit ticket. Use the maps on Side 2 only. Each child writes one paragraph on the lined back of a half slip. Collect both pieces. Hold feedback until day 16. Keep key-14.md private.
 ---
 # Held day 14 evidence
 

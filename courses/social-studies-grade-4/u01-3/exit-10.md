@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.3
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Keep hidden until day 10 Exit ticket. Print exit questions on half slips; The maps and index are printed once, on day 10 Side 2. Every stem exactly matches items.csv; teacher-only answers in key-10.md.
+teacher_note: Hold until day 10 Exit ticket. Use one half slip for directions. Each child circles both dots on Side 2. Collect both pieces and record each dot separately. Keep key-10.md private.
 ---
 # Held day 10 evidence
 
