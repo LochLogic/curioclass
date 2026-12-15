@@ -7,7 +7,7 @@ credit: ours
 ---
 # Choice question cards (day 39)
 
-Six cards about *The Mark in the Stone*. Pairs take two, find the page, put a finger on the line, say "I know because the text says ___", then choose A or B.
+Six cards about *The Mark in the Stone*. Children independently take two, find the page, put a finger on the line, say "I know because the text says ___", then choose A or B.
 
 1. Who met the group at the gate? A: Dr. Lee. B: Amara.
 2. What did each child get? A: a soft brush and a paper bag. B: a shovel and a pail.
@@ -17,3 +17,5 @@ Six cards about *The Mark in the Stone*. Pairs take two, find the page, put a fi
 6. How did Amara clean the stone? A: She brushed it gently. B: She washed it in a stream.
 
 Mix the order of A and B when you print.
+
+Compare choices only after both partners have marked their own.

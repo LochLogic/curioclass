@@ -18,7 +18,9 @@ Keep [the private key](key-teacher.md) with the teacher record. Read every word,
 
 Paper squares replace counters; adult-cut paper shapes replace blocks; marked strips replace cubes; folded paper replaces cups; draw frames as two rows of five. Patterns distinguish categories without color. Supervise large pieces. Replace mouthed/damaged pieces with drawn marks. Pictures only, no real food, required fingers, fine cutting or hidden children. Use high contrast, tactile outlines, nonslip mats, broad crayons, signing or directed adult marks. One shared screen may enlarge a master. Every task works on paper. Without a printer, draw the same full-size stimulus.
 
-Set out the part mats, game cards and feedback sheets from section 5.1. In Partner turns each child directs for 45 seconds. Allow two minutes together to handle and check the pieces and 30 seconds to sketch. For the Mixed untimed within-five supplied-record game, read the four prompts for the day in order. Use one minute per round with an immediate partner check and one to file marks. A child without a partner checks with pieces.
+Set out the part mats, game cards and feedback sheets from section 5.1. After independent practice, in Partner turns each child directs for 45 seconds. Allow two minutes together to handle and check the pieces and 30 seconds to sketch. For the Mixed untimed within-five supplied-record game, read the four prompts for the day in order. Use one minute per round with an immediate partner check and one to file marks. A child without a partner checks with pieces.
+
+On day 100 lead the mats and game in Together before independent paper. Two volunteers each direct for 45 seconds. All children choose, build and check a split of ten in two minutes and sketch in 30 seconds. Scan each sketch. During the game everyone moves pieces and marks each result. Check all marks before modeling the move. Use the same four rounds and filing minute.
 
 ## What to watch for
 
@@ -28,7 +30,9 @@ Set out the part mats, game cards and feedback sheets from section 5.1. In Partn
 - **E** A child numbers the first empty place zero. Touch it and say “one,” then continue.
 - **G** A child accepts a record solely for its final total. Show where the arriving pieces started and trace their path. Keep an unexplained choice descriptive.
 
-More than ten of thirty showing one error calls for a five-minute class repair. For fewer children, use a small group in the same time. Return the work for one minute, model and correct for two, then use a fresh example for two.
+In the Warm-up check every count record. During Together have each child hold up paper or mark the page. Scan every response before moving on. Trace a missed piece or action, then scan the retry. Use paper flat on the desk for children who cannot lift it.
+
+Use the last exit to choose a small group for On your own. Return packets privately. Keep the original and retry separate. Others work alone on the supplied task. Above ten misses give everyone the picture cue and guide those still stuck. Only a scheduled Warm-up repair takes the whole class for five minutes. Keep practice comments apart from assessment papers.
 
 ## Exit tickets
 

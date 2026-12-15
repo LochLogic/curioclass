@@ -7,6 +7,8 @@ credit: ours
 ---
 # Exit cards, days 119 to 124
 
+Give every child a private strip with a pocket for each prompt. Supply familiar pictures for people, places, feelings and actions, unrelated alternatives, question signs, arrows and blank tiles. Read each cue separately. Everyone builds a response or marks a choice with a token before speaking. In pairs alternate 30 seconds each per prompt. Close each pocket before the next cue. Collect all 30 strips and apply the key to each response. Record actual speech separately and leave unobserved turns open.
+
 Sheets E119 to E124 go with a page of the unit's two stories, read aloud again; they are not made up, so say nothing about practice for them. Only the second E119 card (Nell) is made up: say aloud "This card is made up for practice", read it twice, and print "invented for practice" in small letters at its foot only. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the sheets; you read the pages aloud. None of these sheets is shown in teaching.
 
 ## Day 119 sheet E119: page 1 of A Tree Beside Our Door
@@ -45,3 +47,17 @@ Sheets E119 to E124 go with a page of the unit's two stories, read aloud again; 
 **Ask:** "Ask me one who question about that sentence." Right: Who looked after the building? Wrong: no question (X); a question about another sentence, such as the bee (Y).
 **Read again (item b):** page 8 of each story.
 **Ask:** "Say a Both ... but ... sentence about how Lina and Ben feel." Right: both feel good, but Lina feels warm all over and Ben feels calm. Wrong: boots or glasses (A).
+
+## Foundations reading exits and key
+
+Show the line without art. After a silent reading voice both alternatives. Everyone fixes a token under one or two privately. Check every mat before feedback. Record support and use a missed line for the next group.
+
+- **Day 119.** Show A Hen Can Nap, page 2, without art. Read the line to yourself. Which account fits? One, Sunlight falls on Peg. Two, Peg is under a roof. **Accept** Sunlight falls on Peg.
+
+- **Day 120.** Show A Hen Can Nap, page 3, without art. Read the line to yourself. Which account fits? One, Peg runs to a tree. Two, Peg runs to the shed. **Accept** Peg runs to the shed.
+
+- **Day 121.** Show A Hen Can Nap, page 5, without art. Read the line to yourself. Which account fits? One, Peg can nap in the shed. Two, Peg plays in the yard. **Accept** Peg can nap in the shed.
+
+- **Day 122.** Show A Hen Can Nap, page 6, without art. Read the line to yourself. Which account fits? One, Peg takes a nap. Two, Peg eats. **Accept** Peg takes a nap.
+
+- **Day 124.** Show Sam and Pam, page 2, without art. Read the line to yourself. Which account fits? One, The pot is wet. Two, The pot is dry. **Accept** The pot is dry.

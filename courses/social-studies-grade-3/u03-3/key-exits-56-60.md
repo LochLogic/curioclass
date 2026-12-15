@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep apart from the exit cards (cards-exits-56-60.md); never hand to children.
 
+Collect a paper response from every child. Allow 15 minutes after class for 30 sets at 30 seconds each. Check the student page exit boxes with the slips on days 56, 59 and 60. Return the interest cue for revision.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 56
@@ -19,6 +21,9 @@ Teacher only. Keep apart from the exit cards (cards-exits-56-60.md); never hand 
 - **E56b** asks: Gardener Card. If she weeds, which other job does she give up?
   - Answer: Repotting the herbs. Accept "earning $6 by repotting." If a child names only the $6, ask which job would pay it.
   - Wrong: Nothing, she can do both. (error Y, limited time or money taken to allow every option)
+- **E56c** asks: Gardener Card. Why can she not do both today?
+  - Answer: She has only one hour, and each job takes one hour, so she must choose.
+  - Wrong: She is lazy. (error C, scarcity taken as laziness)
 
 ## Day 57
 
@@ -46,6 +51,9 @@ Teacher only. Keep apart from the exit cards (cards-exits-56-60.md); never hand 
 - **E59b** asks: Tern Insurance Card. What does Tern do with the money people pay?
   - Answer: It pays for the losses its agreement lists.
   - Wrong: It keeps your savings for you. (error AA, insurance taken as a savings account)
+- **E59c** asks: Harbor Bank, invented. A shop saves $40 there. What does the bank do with it?
+  - Answer: It keeps the $40 safe and lends money to others, who repay it.
+  - Wrong: It gives it away as gifts. (error G, a bank taken to give only gifts)
 
 ## Day 60
 

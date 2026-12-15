@@ -14,11 +14,11 @@ Five days, 37 to 41. The big question is: "How do living things grow and change,
 
 ## How the days run
 
-Each day is 45 minutes. Days 37, 38 and 41 start with the 5-minute weather record. Every day has 2 minutes of living records, and most have a short return and repair. The sealed habitat passes group to group, one minute each. Nobody handles the mealworms, the bran or the habitat. Every child may pass in public talk. The teacher hears the rotating six at each exit.
+Each day takes 45 minutes. Recall a record on paper first. Days 37, 38 and 41 include five weather minutes. Allow two minutes daily for living records. Only the adult moves the sealed habitat, with six one-minute table views. Every child shows an initial idea, an outline or a source mark before independent drawing. Scan every response and retrace any disputed arrow or stage using the dated record. Day 39 starts its explanation from the class table. Save paired talk for comparing drawings that day. Send the family note home on day 37. Read the cards aloud. Keep later cards and exit boxes covered. Children may pass in public talk. Collect the slip and any exit box from every child. Mark both after class. Use one brief repair in the Warm-up and give other help during independent work.
 
 ## The ideas, at an adult's level
 
-- **A life cycle is the pattern of a kind.** An adult makes new individuals. Later the adult dies. The same individual does not come back.
+- **A life cycle is the pattern of a kind.** An adult can make new individuals. Later the adult dies. The same individual does not come back.
 - **The four events stay the same.** Birth, growth, reproduction and death are in every cycle. Stage names, a pupa or none, and timing differ.
 - **A new plant begins in a seed.** Germination is a growth stage, not a birth. Picking a crop is not reproduction.
 - **Mealworm beetles, butterflies and ants have egg, larva, pupa and adult.** Frogs and dragonflies change without a pupa.
@@ -33,6 +33,10 @@ Each day is 45 minutes. Days 37, 38 and 41 start with the 5-minute weather recor
 - **F:** young must be exact copies. Match one feature and circle one difference.
 
 Wrong answers are voiced as "someone might say". No child is the example of a mistake.
+
+## Record routines
+
+For weather, record date, temperature, rain or snow, wind direction and sky. Use words below zero. An adult checks conditions, handles ice and empties the jar. Stay indoors during warnings. For living records, keep the lid closed. The adult controls water and daily care between meetings. Log no visible change when appropriate. Use dated, labeled records if observation stops. For tray work use glasses and wash hands. With limited sinks, only the adult handles wet materials.
 
 ## Supplies for the section
 

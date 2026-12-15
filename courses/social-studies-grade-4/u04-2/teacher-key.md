@@ -129,3 +129,5 @@ Accept equivalent accurate wording; separate language needs from content gaps.
   - Wrong: The visitor's claim proves consent. (error N, Predicted, untested; no agreement is recorded)
 
 <!-- end keys -->
+Use these answers after each child shows a response. Mark the page during Together. Recheck the clue before independent work. Keep exit answers private until every paper is in. Record both covered boxes apart from the slips.
+

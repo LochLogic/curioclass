@@ -13,7 +13,15 @@ Days 38 and 39 finish the work on *The Mark in the Stone*. Children build a stor
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. On days 38 and 39 the topic block holds a repair, the work above and a five-minute exit. On days 40 and 41 the topic block is the check, with no help and no reteaching, and the foundations block continues the cycle 7 work: oi, oy, ou and ow, with the reader *Coins for a Toy*. Day 42 ends with a 15-minute written check and the rotation. You hear the day's rotating six on exit days and every child on the check days.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 38.** Two jobs on a map. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 39.** Prove a choice. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 40.** Lina's Pages. Collect one named ticket per child and mark each answer separately. Record the last word work for grouping.
+- **Day 41.** Read again. Collect one named ticket per child and mark each answer separately. Record the last word work for grouping.
+- **Day 42.** Group follow-up. Collect one named ticket per child and mark each answer separately. Keep the four spellings separate from practice. Check each final letter build.
 
 ## The ideas, at an adult's level
 

@@ -13,7 +13,9 @@ For four days each child revises their tale: the problem and response with speec
 
 ## How the days run
 
-Each day is 90 minutes. Days 48 to 50 teach a comparison with -er, -est, more and most, joining clauses with and, but, so, because and when, and choosing a verb to match an effect, and children apply each to the draft. Day 50 ends the recording windows, so every child has been recorded once. Day 51 is silent except the saved clip: three item sheets, a drawn labeled leaf as the display, and a reading note.
+Allow 30 minutes for Skills and 60 for Unit work. On teaching days scan every warm-up, model, then check all boards together. Rebuild a missed step and check again. Check each Skills box separately from the Unit exit. Test comparisons, links and verbs on boards. Hear all 30 word revisions during day 48 writing. Five readers record on 49 and five on 50. Judge the saved clips after day 51 from the roster.
+
+Collect every exit. For speech, prepare alone, then take turns in 15 pairs. Listeners record words and speakers confirm. Mark each part privately. Use one common repair in the next opening and take other needs in a group.
 
 ## The ideas, at an adult's level
 
@@ -24,14 +26,14 @@ Each day is 90 minutes. Days 48 to 50 teach a comparison with -er, -est, more an
 
 ## The errors, in plain words
 
-- **P:** An event has no developed character response. Repair: Expand it with dialogue and a response. 5 minutes, next day's opening repair.
-- **N:** A comparison has an invalid form. Repair: Match its noun or action to the comparison pattern. 5 minutes, next day's opening repair.
-- **AB:** A conjunction or linking word joins unrelated ideas. Repair: Choose related clauses before joining. 5 minutes, next day's opening repair.
-- **AG:** A dependent clause is used as a complete sentence. Repair: Attach it to a clause with a complete thought. 5 minutes, next day's opening repair.
-- **O:** Narrative events have an incoherent order. Repair: Order event cards before adding time links. 5 minutes, next day's opening repair.
-- **AC:** Recopying is treated as revision. Repair: Make the meaning change requested in feedback. 5 minutes, next day's opening repair.
-- **R:** A word contradicts its claimed effect. Repair: Read two choices and choose the intended effect. 5 minutes, next day's opening repair.
-- **K:** A display does not clarify the recording. Repair: Match one label to a spoken detail. 5 minutes, next day's opening repair.
+- **P:** An event has no developed character response. Repair: Expand it with dialogue and a response. 3 minutes at the next teaching opening.
+- **N:** A comparison has an invalid form. Repair: Match its noun or action to the comparison pattern. 3 minutes at the next teaching opening.
+- **AB:** A conjunction or linking word joins unrelated ideas. Repair: Choose related clauses before joining. 3 minutes at the next teaching opening.
+- **AG:** A dependent clause is used as a complete sentence. Repair: Attach it to a clause with a complete thought. 3 minutes at the next teaching opening.
+- **O:** Narrative events have an incoherent order. Repair: Order event cards before adding time links. 3 minutes at the next teaching opening.
+- **AC:** Recopying is treated as revision. Repair: Make the meaning change requested in feedback. 3 minutes at the next teaching opening.
+- **R:** A word contradicts its claimed effect. Repair: Read two choices and choose the intended effect. 3 minutes at the next teaching opening.
+- **K:** A display does not clarify the recording. Repair: Match one label to a spoken detail. 3 minutes at the next teaching opening.
 
 ## Marking
 

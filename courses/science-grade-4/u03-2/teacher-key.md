@@ -71,3 +71,13 @@ Diagnostic letters: A.
 Place the cork beside its marker with a local-motion arrow. Connect traveling peaks and energy to the onward direction. Link one actual observation, or explicitly labeled fallback W, to the model. A simple drawing does not show every water movement or reflection.
 
 Diagnostic letter: A. This is a supported example, with no individual score.
+
+## Class checks and returns
+
+Collect one independent slip per child on each teaching day. Keep public turns separate.
+
+Day 45, check every across gesture against the floor rope and revisit the marker for tag confusion. Return E45 and practice on day 46.
+
+Day 46, scan every letter before revealing each match. Retrace confused distances separately. Return E46, feature notes and private model prompts on day 47.
+
+Day 47, scan both marked locations on every cork table and retrace crossed columns. Return E47 and evidence sentences on day 48.

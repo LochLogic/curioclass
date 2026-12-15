@@ -10,6 +10,8 @@ credit: All ours.
 
 Teacher only. Before class keep this page private. Use shown, shown with help, not yet seen. Use a letter only for the action you see. Describe any other mismatch in words. Accept pointing, signing and directed marks. Never take silence alone as a math error.
 
+During Together check every paper before giving the next cue. Use the day’s correction and scan the retry. On teaching days collect the single half slip from all thirty children. Record the six private samples only as talk.
+
 ## Day 97
 
 Give the Open places half slip at exit. Read “Invented for practice. Here is a 10-frame.” Read every printed label or card in order. Then use the exact question below.
@@ -40,7 +42,7 @@ Put the loose square back in its place on the frame.
 
 All ten pieces supplied, tenth displaced; restore existing completed arrangement, no independent missing-part generation.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Moves the loose square into the open place.
 
@@ -247,7 +249,7 @@ Repair this equation for the completed four-and-six picture.
 
 Completed four patterned/six plain, supplied wrong 4 + 4 = 10; no matching choices.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Second four corrected to six.
 
@@ -401,7 +403,7 @@ Complete the missing label beside this full tower.
 
 **Key** Six plain pieces; four patterned and six plain make ten.
 
-A complete ten-piece tower has four patterned and six plain cells beside a completed matching 10-frame. The first count four is supplied; all six other cells remain visible while children complete its count label. Each tower cell maps to one frame cell. No concealment, independent partner production or equation choices. Teach this link inside the existing eight Teaching first minutes; day 101 rehearses it.
+A complete ten-piece tower has four patterned and six plain cells beside a completed matching 10-frame. The first count four is supplied; all six other cells remain visible while children complete its count label. Each tower cell maps to one frame cell. No concealment, independent partner production or equation choices. Model the link in Teach and check the label in Together. Rehearse on day 101.
 
 Shown: Six in the supplied label space, linked to six plain cells.
 
@@ -632,7 +634,7 @@ Repair this claim after the frame is uncovered.
 
 Uncover completed three/seven frame before children correct supplied 3 + 3 = 10; no hidden bare-mat prediction.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+Together. Scan every correction before moving on. Have everyone retry after modeling a missed step.
 
 Shown: Second three changed to seven.
 
@@ -1030,7 +1032,7 @@ Repair the partner claim on this completed ten record.
 
 Completed two patterned/eight plain, supplied 2 + 2 = 10; no blank partner record or nine-occupied exit layout.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+Together. Scan every correction before moving on. Have everyone retry after modeling a missed step.
 
 Shown: Second two changed to eight.
 
@@ -1044,7 +1046,7 @@ Rin has two squares inside an oval. Rin brings one more. Show how many there are
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
@@ -1058,7 +1060,7 @@ Rin has four squares inside an oval. Rin moves one away. Show how many are left.
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
@@ -1072,7 +1074,7 @@ Rin has one squares inside an oval. Rin brings three more. Show how many there a
 
 **Key** 4 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 4 dots.
 
@@ -1086,7 +1088,7 @@ Rin has five squares inside an oval. Rin moves two away. Show how many are left.
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
