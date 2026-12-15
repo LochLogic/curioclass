@@ -21,6 +21,12 @@ Three days of 40 minutes. Day 146 reads a supplied interview and asks open quest
 
 D is thinking one memory or picture shows everyone. K is thinking a new thing ended the old one at once. N is thinking the interview date is when the events happened.
 
+## How to check the work
+
+On day 146 scan the speaker and both times on each transcript. Read a missed time clue again. Allow four minutes per interview turn after independent notes. On day 147 scan S, G or C for each Mill Street line and compare the community account with the picture. On day 148 read each child's jotted change and continuity before independent work. Point back to the two cards for unsupported claims. Collect the day 147 Exit box with the slip.
+
+Use the frames as guides. Children enter each response once. Hold fresh cards until the exit. Read aloud, collect one response set per child and mark after class. Allow ten minutes for 30 sets at 20 seconds each, or 15 minutes for the Bus Card. Give written feedback on individual records before revision. File original work with the revision. A public pass is always available.
+
 ## Supplies
 
 Paper, pencils, rulers, the class wall strip, the exit cards in cards-exits-146-148.md and the key in key-exits-146-148.md (teacher only). The supplied interview and the old photographs are teacher-supplied; the interview is the Local Interview transcript, checked against its recording before use. The day 159 card C interview is reserved and is never used here.

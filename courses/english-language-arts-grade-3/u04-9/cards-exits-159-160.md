@@ -5,9 +5,18 @@ unit: C
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 159 and 160
+# Check 2 response tickets
 
-The day 159 strip prints lines from the water book and is not marked invented. The day 160 card is made up: say aloud "This card is made up for practice," and print "invented for practice" in small letters at its foot. Plain black type on white. Answers and wrong answers are in items.csv and wrongs.csv, not here.
+Keep all prompts covered until their own part. Use each named response space once. Use the day key privately. On a spare record sheet rule 30 rows on the back. Label columns name, question, link, rereading date and cue, log detail, closing and next step.
 
-- **Day 159 (c2-X159v2; c2-P159-16 is in the exit box on the student page).** Print the stem of c2-X159v2 exactly as it stands in items.csv, with the card text above the ask.
-- **Day 160 (c2-X160).** Print the stem of c2-X160 exactly as it stands in items.csv, with the card text above the ask.
+## Day 159
+
+Give everyone the printed Unit half slip with the sidebar (c2-X159v2). In Skills uncover the exit box on sheet 159A (c2-P159-16). Collect both from every child. Mark evidence and link separately and return both on day 160.
+
+## Day 160
+
+Display this Skills direction. Everyone answers in the reading log only.
+
+**c2-P160-2.** Finish the last log line with the date, title, purpose and one matching detail. Name your next book below it.
+
+Check each detail against the purpose. Return the log for the book note. Give everyone the printed Unit half slip with the invented kite card (c2-X160). Mark each closing against the choice. Send the slip and record home.

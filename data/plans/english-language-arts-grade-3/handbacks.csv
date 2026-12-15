@@ -459,3 +459,4 @@ from_day,to_day,what,where,minutes,error,note
 150,151,s04-P150-31 s04-P150-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
 151,152,s04-P151-31 s04-P151-32,Long words,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
 155,156,s04-P155-31 s04-P155-32,Long words,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+80,160,c1-P80-12,Opening,0,,return the Skills split and meaning with the course record
