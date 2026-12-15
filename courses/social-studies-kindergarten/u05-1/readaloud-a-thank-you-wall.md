@@ -19,7 +19,7 @@ A four-scene picture read-aloud for day 42, made up by us. Say first: "This is a
 
 ## Teach by picture (after the story)
 
-Say veteran and honor with the pictures. Ask once: "What does the wall do?" Take a spoken or pointed answer. Say the source plainly: this story was made by us, in 2026, to show what honoring can look like. Veterans Day thanks everyone who served in the armed forces. Do not ask who in a child's family served.
+Say veteran and honor with the pictures. Model Leo's thanks. Give each child the four pictures to hold and draw from. Say the source plainly: this story was made by us, in 2026, to show what honoring can look like. Veterans Day thanks everyone who served in the armed forces. Do not ask who in a child's family served.
 
 ## Not here
 
