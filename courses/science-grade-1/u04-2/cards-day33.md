@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 33 records: the unfamiliar drum, the ruler and the ribbon
 
-Keep these sealed until day 33. They appear in no teaching day. Say aloud: "These are recordings of real tests." Each card is headed with the date, plain black line drawings on white, thick lines, no shading, no brand names, no cause or claim written on any card. Each card is a real, unlabelled record made by an adult, never an invented result; with no valid record, leave that evidence incomplete.
+Keep these sealed until day 33. Reopen for repair only after the check. Say aloud: "These are recordings of real tests." Each card is headed with the date, plain black line drawings on white, thick lines, no shading, no brand names, no cause or claim written on any card. Each card is a real, unlabelled record made by an adult, never an invented result; with no valid record, leave that evidence incomplete.
 
 ## Item 1 records (the ruler beside an unfamiliar paper drum)
 
@@ -19,4 +19,4 @@ Apparatus: a thin paper ribbon hung from a stand beside a speaker that plays, sh
 
 ## Check before use
 
-Print one set of each item's records for the teacher table and three sealed sets of each for the waiting groups: groups 1, 3 and 5 take item 2 from records at their table, groups 2, 4 and 6 item 1. The teacher checks every record before use. No hands, breath or fan move the ribbon during sound-only trials. Unknown results are never filled in. The ribbon is never used elsewhere in days 28 to 34, and is not tissue, foil, card or fringe.
+Print one set of each item's records for the teacher table and three sealed sets of each for the turns. Groups 1, 3 and 5 request item 2 records at the station. Groups 2, 4 and 6 request item 1 records there. Keep results covered until requested. Allow 30 seconds for this second case before hearing reasons. Each group taps the unfamiliar drum during live work. Waiting groups use familiar cards only. The teacher checks every record before use. No hands, breath or fan move the ribbon during sound-only trials. Unknown results are never filled in. Keep the ribbon distinct from tissue, foil, card and fringe. Only day 34 repairs reuse these records.

@@ -5,6 +5,7 @@ unit: 6.1
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Check the released pair. For an overshoot, slide the completed selection aside and retry.
 ---
 # Practice 106
 
