@@ -19,4 +19,7 @@ Claim: __________________________________________________
 
 Limit: __________________________________________________
 
-Write your linked paragraphs on blank lined paper.
+On day 75, use only the source and detail columns.
+
+On day 76, write your linked paragraphs alone on lined paper.
+Check the two makers before sharing.
