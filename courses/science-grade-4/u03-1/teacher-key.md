@@ -78,7 +78,7 @@ Diagnostic letters: x.
 
 ## s03-P43-signal
 
-LOOK if the light was seen; otherwise report not received.
+POINT if the light was seen; otherwise report not received.
 
 Diagnostic letters: x.
 
@@ -90,12 +90,22 @@ Diagnostic letters: A.
 
 ## C-R41-source
 
-The vibrating ruler produces sound. Stopping its vibration stops its sound. Return day 43 Older-row response, five minutes per causal direction.
+The vibrating ruler produces sound. Stopping its vibration stops its sound. Use five minutes on day 43.
 
 ## C-R41-receiver
 
-The untouched receiver moves during sound and rests during silence on separate supports. This comparison suggests sound causes vibration; a shared support leaves a direct contact route. Return day 43 Older-row response, five minutes per causal direction.
+The untouched receiver moves during sound and rests during silence on separate supports. This comparison suggests sound causes vibration; a shared support leaves a direct contact route. Use five minutes on day 43.
 
 ## C-R41-signal
 
-The sender operates a light or sound device. The distant receiver detects its signal and interprets the agreed message. Use the final five minutes of day 43 for a missing link.
+The sender operates a light or sound device. The distant receiver detects its signal and interprets the agreed message. Use the second five-minute small group during On your own on day 43.
+
+## Class checks and returns
+
+Collect one independent slip per child on each teaching day. Keep public turns separate.
+
+Day 42, count all cork predictions and revisit uncertain labels before the views. Keep initial ideas on E42 for day 44. Return sketches and questions on day 43.
+
+Day 43, check every ruler response and dip prediction. If children expect both features to change, test that belief against the views. Return E43 with E42 on day 44.
+
+Day 44, scan each feature before the next. Retrace rest height or peak spacing where needed. Return E44 and written work on day 45.

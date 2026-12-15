@@ -131,3 +131,13 @@ Diagnostic letters: E.
 Six of six detected the tap in quiet; three of six detected it with conversation. This invented record suggests testing the actual route and background before designing.
 
 Diagnostic letters: D.
+
+## Class checks and returns
+
+Collect one independent slip per child on each teaching day. Keep public turns separate.
+
+Day 48, check each underlined criterion and paragraph reference. Sort success from materials and reread unsupported claims. Return E48 and practice notes on day 49. Keep source and research feedback for day 51.
+
+Day 49, scan each marked criterion and THREAD ending. Replay both beats for a misplaced ending. Return E49 and practice on day 50.
+
+Day 50, scan each route criterion for both five correct and thirty seconds. Restore missing targets. Return X50a, the exit, and X50b, the independent work diagnostic, with proposal and assembly notes on day 51.
