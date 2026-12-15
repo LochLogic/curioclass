@@ -59,3 +59,22 @@ The progression from personal space to balance, receiving and foot control is wo
 I treated sequential single calls with a pause for the response as separate spoken asks. I counted simultaneous movements and signs as group responses and allowed 45 seconds per individual spoken ask. Field 3 has shape notes for the numbered checks and teaching exits, including the carried tasks. The filtered health-pe ledger identifies the earlier bubble, signals, cue words, partner exchange, picture stations and equipment routines as planned only. The sections qualify these reviews at u02-1.md:239, u03-1.md:251 and u04-1.md:219.
 
 This read checks plans and the unit source lists. I checked the cited toy guidance directly. Actual space, individual access, activity intensity and classroom timing remain untested. No day files, source CSVs or finished artwork were assessed.
+
+
+## Fixes applied (2026-12-14)
+
+1. Partly. Kept the light latex-free ball throughout the section. The unit 3 balloon requirement conflicts with that choice in scope and the day 26 goal. Escalated for owner resolution.
+2. Applied. Unit 3 and the section reserve a tested loan ball and dry lane through day 31, moving sessions in order if necessary. Flagged frame access for the lead.
+3. Applied. Unit 3 fields 5 and 7 and both rotations place supported parallel explanations and prepared speech before feedback and grouping.
+4. Applied. Day 8 separates parallel agreement from four 30-second visits and a reset.
+5. Applied. Day 34 gives both partners protected talk time before the catch sets.
+6. Applied. E15 separates making the statue from identifying supports after release on both surfaces.
+7. Applied. Unit 2 labels the full unit 1 check planned only.
+8. Applied. Day 15 names live supports and saves picture inference.
+9. Applied. Day 21 pairs stretch with shake.
+10. Applied. E9 varies the reachable landing patch and delays go.
+11. Applied. E39 closes the previous aim position.
+12. Applied. Day 39 resets the ball before forward travel.
+13. Applied. Day 32 closes with an observable private movement.
+14. Applied. Day 20 reserves planning and storage around 30 watches of 18 seconds.
+15. Applied. Day 10 assigns travel cues, fills gaps during practice and records stops during walks.

@@ -13,7 +13,7 @@ Name: ____________________ Date: __________
 Record type: actual observations / supplied invented record.
 
 Adult-controlled station. Children observe from dry places with eye protection.
-Same model base and load; braces are the design difference.
+Same model base and load. Show starting marks before motion.
 Ruler step: one centimeter. Use whole-centimeter endpoints only.
 
 Gentler start/end: ____ / ____ cm. Stronger start/end: ____ / ____ cm.
@@ -30,6 +30,8 @@ Standing means the model remains upright with its load supported.
 | 6 | ____ | ____ | ____ | ____ |
 
 Write standing, fallen or unreadable. Keep failures.
+
+Show each row before the next trial. Check both columns on your own.
 
 Observed condition change: __________________________
 

@@ -10,6 +10,8 @@ credit: ours
 
 Teacher only. Name in Before class; keep outside student print.
 
+Days 89 and 91 use a half slip and covered student-page Exit box. Match the two responses in this order, 89 time/gap, 91 map/design. Day 90 uses one half slip only. All thirty answer independently for four minutes. Collect for one minute. Check each paper after class. Keep public talk separate.
+
 ## s05-X90
 
 Use raised structures with an alert and a usable inland route for the river-and-coast setting. Raising needs materials and the route needs testing; neither stops an event or guarantees protection. Other justified combinations count.
