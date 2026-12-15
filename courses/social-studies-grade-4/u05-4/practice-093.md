@@ -7,26 +7,30 @@ credit: All ours.
 ---
 # Day 93 practice
 
-1. [[s05-P93-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P93-1]]
 
-2. [[s05-P93-2]]
+[[s05-P93-2]]
 
-__________________________________________________
+[[s05-F93-1]]
 
-__________________________________________________
+**Teach.** Follow the reading and directions.
 
-3. [[s05-P93-3]]
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-K93-1]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
 
-4. [[s05-P93-4]]
+[[s05-F93-2]]
 
-__________________________________________________
+[[s05-P93-3]]
 
-__________________________________________________
+[[s05-P93-4]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.
