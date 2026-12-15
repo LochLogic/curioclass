@@ -18,3 +18,5 @@ The teacher keeps this record for each child at the table. One row for each chil
 | ____________________ | | | | | | |
 
 Date: ____________ Group: ____
+
+Day 153 uses the new recording. Note the local file and individual digital work. Day 155 is practice. On day 156 carry forward the speaking marks and use a fresh discussion record.

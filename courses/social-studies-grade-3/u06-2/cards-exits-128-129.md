@@ -7,9 +7,9 @@ credit: ours
 ---
 # Exit cards, days 128 and 129
 
-Print "made up, for practice" on the invented card. Each is a half slip. The teacher reads each stem aloud once. The key is in key-exits-128-129.md (teacher only).
+Use half slips. Read each card and prompt once. Every child answers independently. Use one response slip per child. Keep the key separate.
 
-## Day 128: Kestrel Isle Card (made up, for practice)
+## Day 128: Kestrel Isle Card (invented for practice)
 
 On Kestrel Isle, judges decide whether a person broke a law.
 

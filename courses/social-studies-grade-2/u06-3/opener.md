@@ -13,7 +13,11 @@ Three days, 79 to 81. Day 79 answers the unit's question, "When people move to a
 
 ## How the days run
 
-Day 79 follows the usual shape. Day 80 is a sitting: the packet read aloud neutrally inside each item, individual paper work, five minutes to collect and for each child to mark the self-check strip with one piece of work that supports the mark. Items 1 to 7 are read from retained records and take no day 80 minutes. Day 81 opens with feedback, then four groups of about 3.5 minutes, then a fresh task, then reflection. No child is asked about their own home, family, money, religion or how they came here, and any child may pass.
+On day 79 scan both change arrows and each Odel card choice. Return written cues. Each child gets three minutes to revise the interview and strip, five to revise the town explanation and six to compare evidence. Pairs then make the claim. Day 80 has 25 minutes of individual work with neutral reading and five for self-check and collection. Use retained records for items 1 to 7. Allow four minutes per child after class, 120 minutes for 30.
+
+On day 81 check each child's task symbol before meeting up to four groups for 15 minutes in all. Keep the bee case for ten minutes of individual work including reflection. Give everyone the fresh weaving ticket last.
+
+Read every line aloud. Check the maker, date and place before reading each source. Keep unknowns unknown. Use one Warm-up repair when more than a third miss. Meet a smaller group during individual work. Everyone answers every exit part. Read the loose words aloud, allow private construction or signs and scan all responses before moving on. Keep separate marks on the record sheet. A child may pass in public. No child reports on family, money, beliefs or personal moves.
 
 ## The ideas, at an adult's level
 

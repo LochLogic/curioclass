@@ -90,23 +90,23 @@ from_day,to_day,what,where,minutes,error,note
 30,31,s03-E7b,Groups,0,M,"group four: ask and answer about the poster team, counting the exchange once for both parts"
 30,31,s03-E3 s03-E4,Groups,0,Q,pairs work from the written move card: explain how one named action supports the quality
 32,33,s04-X32,Warm-up,2,Q,"two puppets: the loud one, then equal turns"
-32,33,s04-X32,Warm-up,2,R,"replay the scenery and costumes case, where talk found both"
+32,33,s04-X32,own,2,R,"replay the scenery and costumes case, where talk found both"
 33,34,s04-X33,Warm-up,2,A,"sort four cards, person or thing"
-33,34,s04-X33b,Warm-up,1,I,line up one mark each under two names
+33,34,s04-X33b,own,1,I,line up one mark each under two names
 34,35,s04-X34,Warm-up,2,B,re-run one covered box with six ballots
-34,35,s04-X34,Warm-up,2,J,two puppets say the pair of sentences
+34,35,s04-X34,own,2,J,two puppets say the pair of sentences
 35,36,s04-X35,Warm-up,2,M,match three office cards to three place cards
-35,36,s04-X35c,Warm-up,2,M,match three office cards to three place cards
-35,36,s04-X35b,Warm-up,2,M,match three office cards to three place cards
-35,36,s04-X35,Warm-up,2,D,"sort four helper cards, voted or hired"
-35,36,s04-X35c,Warm-up,2,D,"sort four helper cards, voted or hired"
-35,36,s04-X35b,Warm-up,2,D,"sort four helper cards, voted or hired"
+35,36,s04-X35c,Warm-up,0,M,Same group and minutes as the companion item.
+35,36,s04-X35b,Warm-up,0,M,Same group and minutes as the companion item.
+35,36,s04-X35,own,0,D,Same group and minutes as the companion item.
+35,36,s04-X35c,own,2,D,"sort four helper cards, voted or hired"
+35,36,s04-X35b,own,0,D,Same group and minutes as the companion item.
 36,37,s04-X36,Warm-up,2,K,count the helpers on a town card who share the work
-36,37,s04-X36,Warm-up,2,L,trace coins into a shared jar to the park
+36,37,s04-X36,own,2,L,trace coins into a shared jar to the park
 37,38,s04-X37,Warm-up,3,O,mark the end of a term on the class calendar
 38,39,s04-X38,Warm-up,3,F,"sort three reason cards, a deed on the record or a say-so"
-38,39,s04-X38c,Warm-up,3,F,"sort three reason cards, a deed on the record or a say-so"
-38,39,s04-X38b,Warm-up,3,F,"sort three reason cards, a deed on the record or a say-so"
+38,39,s04-X38c,Warm-up,0,F,Same group and minutes as the companion item.
+38,39,s04-X38b,Warm-up,0,F,Same group and minutes as the companion item.
 40,41,s04-E1,Reteach,1,T,line up the marks for a new pair of names; item 1 group
 40,41,s04-E2,Reteach,0,A,"sort person or thing; item 1 group, from the written move card"
 40,41,s04-E2b,Reteach,0,A,"sort person or thing; item 1 group, from the written move card"
@@ -125,7 +125,7 @@ from_day,to_day,what,where,minutes,error,note
 40,41,s04-E15,Reteach,0,E,"belonging and voting rules; item 4 group, from the written move card"
 40,41,s04-E17 s04-E18,Reteach,1,F,a deed on the record or a say-so; item 4 group
 40,41,s04-E16,Reteach,1,O,mark the end of a term; item 4 group
-40,41,s04-E16b,Reteach,1,O,mark the end of a term; item 4 group
+40,41,s04-E16b,Reteach,0,O,Same term strip and minute as s04-E16.
 44,45,s05-X44,warm-up,2,A,a tray of objects beside its drawing; say stands for
 44,45,s05-X44b,warm-up,0,A,a tray of objects beside its drawing; say stands for
 44,45,s05-X44,own,1,N,the same cup from the side and from above
@@ -255,3 +255,8 @@ from_day,to_day,what,where,minutes,error,note
 65,66,s06-X65b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.
 76,78,s07-P76-3,own,0,B,Same five minutes as the returned day 76 judgment sheet. Revise quality or detail before it counts for item 2.
 91,93,s08-X91,Reteach,0,G,Include the claim repair in the same ten minutes as the day 92 groups or parallel pair work. No teaching on day 92.
+39,41,s04-X39,Reteach,0,H,Use the item 1 repair already counted on the response day.
+39,41,s04-X39,Reteach,0,R,Use the item 1 repair already counted on the response day.
+39,41,s04-X39,Reteach,0,Q,Use the item 1 repair already counted on the response day.
+39,41,s04-X39,Reteach,0,I,Use the item 2 repair already counted on the response day.
+38,39,s04-P38-3,return and revise,5,,"Return written feedback on the deed, linked reason and closing. Revise once before scoring."

@@ -7,7 +7,7 @@ credit: ours; voting age and who may vote follow the USAGov page on who can vote
 ---
 # Day 37: belonging, voting and a term on the calendar
 
-Say first: "This town and this pond-watch group are made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "made up" in small letters on each card. The teacher reads every card aloud.
+Say first: "This town and this pond-watch group are made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "invented for practice" in small letters on each card. The teacher reads every card aloud.
 
 ## The town picture: everyone belongs
 
@@ -17,7 +17,7 @@ No child's or family's status is asked, and no child reports on home. A child ma
 
 ## The term strip (a calendar strip with three cards)
 
-The class calendar strip with three cards laid along it for the made-up pond-watch group. Card 1: election day, with a ballot box. Card 2: end of term, with a full-stop mark on the calendar. Card 3: voters choose again, with a ballot box. Read: "The pond-watch captain, Wes, was chosen on election day for a term. A term is a set time a leader serves. When the term ends, voters choose again. They may pick Wes again or someone new. To choose the same leader again is to re-elect."
+Give each child the three cards for an independent drawing showing who chooses next. Use the class calendar strip with three cards laid along it for the made-up pond-watch group. Card 1: election day, with a ballot box. Card 2: end of term, with a full-stop mark on the calendar. Card 3: voters choose again, with a ballot box. Read: "The pond-watch captain, Wes, was chosen on election day for a term. A term is a set time a leader serves. When the term ends, voters choose again. They may pick Wes again or someone new. To choose the same leader again is to re-elect."
 
 ## For the teacher
 

@@ -13,7 +13,15 @@ Days 112 to 114 turn the expert-bird facts into clues: a drawing from one source
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Days 112 to 114 end with a five-minute exit read aloud to you; you hear the day's six children. Day 115 gives no help and no exit. A child outside the six is "not yet heard". A child may pass at any time.
+Allow 60 minutes for Topic and 60 for Foundations unless the schedule below differs. On teaching days start each block with a visible answer from memory. During Together scan every mark on the page or spelling on the board. Model the missed step and check the whole class again before releasing children to work alone. Use the last ticket to choose the first ten-minute reading group.
+
+Read the Topic ticket aloud. Collect a mark or sketch for each part from everyone before partners speak. Children may pass in public talk. Collect an individual dictated word at the end of Foundations. Keep checks free of coaching and extra tickets.
+
+Keep the sample print covered on 113. Use the feedback for revision on 114. On 115 collect the assessment alone and hold repairs until 119.
+
+- **Day 112.** Read the duck feather lines about down and warmth. Compose a source note together. Each child marks the line that supports the label and draws an arrow to the added fact. If a label has no support, follow the line and replace it with the part actually named.
+- **Day 113.** Read the flat duck beak and straining notes. Each child marks shape first and use second. Compose "I have a flat beak" together and hold the name back. If the name appears, cover it and begin again with I have.
+- **Day 114.** Trace the sparrow toe sentence on P2 together. Each child marks the exact supporting words and the route to them. Keep personal clues closed. If marks stop at the heading, read below it and mark only the words that prove the clue.
 
 ## The ideas, at an adult's level
 
