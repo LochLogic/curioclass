@@ -5,19 +5,46 @@ unit: 3.1
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 78 to 81
+# Exit cards for the teacher, days 78 to 81
 
-Days 78 to 80 use paragraphs of The Secret World of Pollination (g2-u3-01), read from the teacher copy or printed below; they are true, so say nothing about practice. Day 81's card is invented: say aloud "This card is made up for practice" and print "invented for practice" in small letters at its foot. Plain black line drawings on white, thick lines, no shading. Answers and wrong answers are in items.csv. Where a day has more than one row, ask them one after another, one ask each.
+Read one prompt at a time. Announce invented cases. Keep each new card covered until its turn. Every child answers. For speech, partners take turns and the listener notes a word or picture on a separate slip. Scan all signals and collect listener slips. Keep direct observations separate. Use the day key for each response.
 
-- **Day 78 (s03-X78v2).** Read aloud twice article 01-c, paragraph 1 (Butterflies visit in the daytime); say first that probes means pokes in to look. Say: "Join what the butterfly does and why, with so or because."
-- **Day 78 (s03-X78bv2).** Read aloud twice article 01-c, paragraph 4 (A big difference). Say: "Say the word for an animal like the butterfly that moves pollen between plants."
-- **Day 79 (s03-X79v2).** Read aloud twice article 01-c, paragraph 3 (How pollen moves). Say: "Say the steps in order with First, Then, Next, Finally."
-- **Day 79 (s03-X79bv2).** Same paragraph, read again. Say: "Why can the last step happen? Say because."
-- **Day 79 (s03-X79cv2).** The same paragraph, printed large for every child so each can point to a line (print below). Say: "Point to the sentence that says where some pollen comes off."
-- **Day 80 (s03-X80v2).** Give the child the printed paragraph, article 01-d, paragraph 1 (print below). Say: "Read it aloud." Record alone, with help, or not yet seen.
-- **Day 80 (s03-X80bv2).** Same paragraph, turned over. Say: "Why do bats visit these flowers at night?"
-- **Day 81 (s03-X81).** This card is invented for practice. Show a flower picture with three numbered arrows. Read aloud twice: "A bumblebee reaches into a bell-shaped flower. Pollen sticks to her. Then she flies to a second bell-shaped flower. Pollen touches its sticky top." Say: "Point to the arrow that matches Then she flies to a second bell-shaped flower."
-- **Day 81 (s03-X81b).** Same card and picture. Say: "Say what moves along that arrow."
+## Day 78
+
+- **s03-X78v2.** Reread aloud twice the first paragraph of A Butterfly Visits (Butterflies visit in the daytime); say first that probes means pokes in to look. Say: "Tell why the butterfly probes the flower, with so or because."
+- **s03-X78bv2.** Reread aloud twice article 01-c, paragraph 4 (A big difference). Say: "Say the word for an animal like the butterfly that moves pollen between plants."
+- **s03-X78F.** Say "rattle." Read "I hear a rattle." Repeat "rattle." Write the word you hear. Child slip: Write the missing word. I hear a ____.
+
+Show the joining direction with a hand sweep and mime the carrier.
+Use a fresh slip per child for the word. Keep it hidden until dictation.
+
+## Day 79
+
+- **s03-X79v2.** Reread aloud twice the third paragraph of A Butterfly Visits (How pollen moves). Say: "Say the steps in order with First, Then, Next, Finally."
+- **s03-X79bv2.** Same paragraph, read again. Say: "Why can the last step happen? Say because."
+- **s03-X79cv2.** Give each child the printed paragraph from A Butterfly Visits (How pollen moves). Say: "Point to the sentence that says where some pollen comes off."
+- **s03-X79F.** Say "cable." Read "The cable is long." Repeat "cable." Write the word you hear. Child slip: Write the missing word. The ____ is long.
+
+Trace four beats, show the cause with a hand sweep and point to the sentence on the printed paragraph.
+Use a fresh slip per child for the word. Keep it hidden until dictation.
+
+## Day 80
+
+- **s03-X80v2.** Give the child the printed first paragraph of A Bat Visits at Night (Some flowers open after dark). Say: "Read it aloud."
+- **s03-X80bv2.** Same paragraph, turned over. Say: "Why do bats visit these flowers at night?"
+- **s03-X80F.** Say "bottle." Read "Fill the bottle." Repeat "bottle." Write the word you hear. Child slip: Write the missing word. Fill the ____.
+
+Follow the print in pairs for one minute each. Show the opening time and explain the visit. Verify flagged words separately.
+Use a fresh slip per child for the word. Keep it hidden until dictation.
+
+## Day 81
+
+- **s03-X81.** This card is invented for practice. Show a flower picture with three numbered arrows. Read aloud twice: "A bumblebee reaches into a bell-shaped flower. Pollen sticks to her. Then she flies to a second bell-shaped flower. Pollen touches its sticky top." Say: "Point to the arrow that matches Then she flies to a second bell-shaped flower."
+- **s03-X81b.** Same card and picture. Say: "Say what moves along that arrow."
+- **s03-X81F.** Say "beetle." Read "A beetle can crawl." Repeat "beetle." Write the word you hear. Child slip: Write the missing word. A ____ can crawl.
+
+Point to the numbered arrow on the exit picture and mime what travels.
+Use a fresh slip per child for the word. Keep it hidden until dictation.
 
 ## Print: day 79, from article 01-c
 

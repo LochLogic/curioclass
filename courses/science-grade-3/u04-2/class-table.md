@@ -8,7 +8,7 @@ credit: ours
 
 # Class table (days 65 and 66)
 
-Each group's recorder writes four totals.
+Post all six tally sheets together. Keep these totals for the next lesson.
 
 | Group | Round 1: yellow picked | Round 1: green picked | Round 2: yellow picked | Round 2: green picked |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ Each group's recorder writes four totals.
 
 ## Supplied row, invented for practice (write it in another color)
 
-Use it if a group loses trials.
+Keep this row separate. Use it for lost trials or to study a matching pattern.
 
 | Group | Round 1: yellow picked | Round 1: green picked | Round 2: yellow picked | Round 2: green picked |
 |---|---|---|---|---|

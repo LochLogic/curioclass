@@ -12,6 +12,13 @@ Teacher only. Print separately from all student pages and source cards.
 Use shown, shown with help, not yet seen by component.
 Component records use the existing dated line or constructed map, without another child task.
 
+## Using the key
+
+Check the first mark from everyone in Together. Recheck after pointing back to the source. Judge each child's final paper separately with the exit entries below. Keep the exit source hidden until its turn.
+
+- Day 119. Show: boards. Use P119-R1 through P119-R5, checking each before the next. Collect the X119 work from every child.
+- On 119 collect the five originals before the exit. Give one checklist cue. Score revisions on 120 and return both days on 121.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 119

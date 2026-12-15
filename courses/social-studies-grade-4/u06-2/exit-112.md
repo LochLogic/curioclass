@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone.
+
 Explain what state institutions would give the territory's residents.
 
 ________________________________________________

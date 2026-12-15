@@ -11,6 +11,8 @@ Teacher only. Keep apart from cards-exits-93-96.md. Marking: shown, shown with h
 
 For E94, Cabot's exact landfall is not asked (disputed, cut). For E95, one detail from each account is enough.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 93

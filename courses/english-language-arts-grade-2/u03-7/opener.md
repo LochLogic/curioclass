@@ -9,11 +9,19 @@ credit: ours
 
 ## What the section does
 
-Children gather facts alone from two new cards, begin a research paragraph with a topic sentence, facts, a word to define and an ending, revise it after feedback, and edit it. The three days are the first scored checks of the unit: the teacher watches how each child gathers, revises and edits, and how each child takes part in a small talk group.
+Children gather facts alone from two new cards, begin a research paragraph with a topic sentence, facts, a word to define and an ending, revise it after feedback, and edit it. The three days are the research checks: the teacher watches how each child gathers, revises and edits, and how each child takes part in a small talk group.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the writing and, in three groups of five at the teacher table, six minutes of observed talk. The foundations block teaches the endings -tch, -ch, -er and -est, and six children a day read the cycle 17 oral card to the teacher. No child is asked to do the same task as the exit on the same day; the exit is a short spoken card at the end of the topic block.
+On Check days run Foundations first, then Topic, 60 minutes each. Follow the check windows in order. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 99.** Collect the check before giving feedback. Keep the topic ticket unscored. Sweep across the whole card for the topic.
+- **Day 100.** Collect the check before giving feedback. Keep the topic ticket unscored. Point to the added detail in the source.
+- **Day 101.** Collect the check before giving feedback. Keep the topic ticket unscored. Build the spelling with letter cards and lift the missing letter.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

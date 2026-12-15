@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Use these in place of the viewer. Predict first, then read the supplied trials.
+Use these in place of the viewer. Cover the trials. Show both guesses before uncovering them.
 
 ## Background 1
 
