@@ -23,6 +23,10 @@ Three days of 40 minutes. Day 72 opens the unit question, "How have the Native n
 
 R is the idea that only the teacher needs our answer. K is the idea that a nation is gone, so no one needs it. D is the idea that an old source is primary for everything. M is the idea that a primary source must be true. Q is a question about looks, not about the past.
 
+## Checking the work
+
+Give each child a copy of the sources for independent work. Scan every retrieval mark. Use the local account beside the map. Check each question record line, then each source question on day 73. On day 74 scan paper boards for a classification and maker clue before the individual sort. Save every Library Display slip for feedback and revision. If a mark misses the evidence, trace it to the source and check again. Meet the group flagged by earlier work during On your own. Every child hands in a separate paper exit on teaching days. Allow one child to dictate as others write, draw or mark at the same time.
+
 ## Supplies
 
 A local town physical map, the nearest nation's card (the teacher prints it from the nation's own page; a Northeast sample is in cards-day72-hook.md), the question board, the supporting-question record, the importance record, the relationship strip, the six sort cards, the four day 74 print cards with their credits, and the exit cards.

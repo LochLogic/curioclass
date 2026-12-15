@@ -27,4 +27,4 @@ Each card is invented for practice. It asks the child to find, judge or mark, ne
 
 ## Regroup sheet
 
-Keep this list private. Record all 30 readers, 15 per turn list. Mark the bookmark change, reading and end pauses, any help, the Eli response and the next group. File the list with the folders.
+Keep this list private. Record all 30 readers, 13 on the first turn list and 17 on the second. Mark the bookmark change, reading and end pauses, any help, the Eli response and the next group. File the list with the folders.

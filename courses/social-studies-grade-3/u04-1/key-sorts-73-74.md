@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key, the matching of days 73 and 74
 
-Teacher only. Never given to children. Practice items ask for the maker (days 73 and 74); the primary or secondary talk below is for the spoken discussion and the exit.
+Teacher only. Never given to children. Check the jug question on each page and read each individual fair strip. On day 74 scan every paper board before the next card. If answers rest on age, trace the maker and repeat. Read each sort before the partner comparison.
 
 ## Day 73, six cards, "Who took part in the Harvest Fair?"
 
@@ -16,7 +16,7 @@ Teacher only. Never given to children. Practice items ask for the maker (days 73
 3. Newspaper Story: secondary. The reporter was not there and repeats others.
 4. School History Book: secondary. Written long after, looking back.
 5. Baker's Telling: primary for her own stall. She tells what she knows herself.
-6. Stall Plan: secondary for who took part. It is primary for a different question, "Where did the committee plan the stalls?" Say so aloud.
+6. Stall Plan: it cannot establish who attended. A plan made beforehand is not a later account of attendance. It is primary for a different question, "Where did the committee plan the stalls?" Say so aloud.
 
 Reasons are about the maker and the question. Never age, never looks. Not "the oldest is primary" (D). Not "primary means true" (M).
 

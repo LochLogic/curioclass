@@ -7,7 +7,7 @@ credit: ours; the Language Card and the Pair Card use the Mashpee Wampanoag Trib
 ---
 # Fresh redo cards, day 89
 
-Made up, for practice, unless a card names a nation's own page. Print "made up, for practice" on the made-up cards. One item for each component. Not scored on the record sheet.
+Made up, for practice, unless a card names a nation's own page. Print "made up, for practice" on the made-up cards. Keep covered until On your own. Answer only your marked part. Point with labeled arrows on the map. Hand in your own work.
 
 ## The two nation cards (the Pair Card, the Language Card and the two nation cards)
 

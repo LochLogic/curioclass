@@ -19,4 +19,10 @@ One sheet each. The model contract, marked by part, is read aloud beside it. Not
 
 ## Taking Small Steps
 
-A strategy is a plan that helps you do something. Taking small steps is a strategy for a hard task. It means doing one small piece at a time. Lia walks the long boards one slow step at a time, and she reaches the boat. Also, Sam counts the stone walls one by one, and he reaches the book bus. Both children got there because they did not try to do everything at once. When a book looks hard, I will read one page, then the next. Could a younger reader follow my explanation?
+Taking small steps is a strategy for a hard task. A strategy is a plan that helps you do something. This one means doing one small piece at a time.
+
+Lia walks the boards one slow step at a time. She reaches the boat. Also, Sam counts the stone walls one by one and reaches the book bus.
+
+Both children finish a hard trip because they break it into small steps. When a book looks hard, I will read one page, then the next.
+
+Could a younger reader follow my explanation?

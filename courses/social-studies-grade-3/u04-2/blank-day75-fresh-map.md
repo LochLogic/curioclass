@@ -20,4 +20,4 @@ No nation is on this map. It is a made-up island with a made-up key.
    Key:  ::::  = marsh      /\  = hill      (*) = a lookout
 ```
 
-Say: "The map shows ______; I can find it because the key says ______."
+Mark the marsh and hill. Show your key match. "The map shows ______; I can find it because the key says ______."

@@ -13,7 +13,7 @@ Four check days hold the unit's records: the story recordings on day 35, the dis
 
 ## How the days run
 
-Keep days 35 to 38 free of teaching. Replay the first 24 saved endings privately in reading time and the last six in their turns. Day 36 returns written notes only. On day 39 every child explains a bookmark change, reads independently and writes about Eli. Hear two sets of 15 for one minute each.
+Keep days 35 to 38 free of teaching. Replay the first 24 saved endings privately in reading time and the last six in their turns. Day 36 returns written notes only. On day 39 every child explains a bookmark change, reads independently and writes about Eli. Hear two sets, 13 then 17, for one minute each.
 
 ## The ideas, at an adult's level
 
