@@ -131,10 +131,10 @@ s02-X20,"Red, because they match.",,,x,like ends read as pulling; try the pair a
 s02-X20b,"Yes, the blue end pushes it, because the magnet was turned.",,,C,turning taken to make steel push; draw both arrow pairs
 s02-X21,"Yes, all metals are pulled.",,,B,steel taken for every metal; hold the magnet near a foil square
 s02-X21b,"Yes, it is fair, two magnets pull more.",,,D,two changes accepted; cross out all but one
-s02-X22,There is no pull at 6 cm.,,,A,none seen read as no force; lay the ruler and the arrow across the gap
+s02-X22,There is no pull at 6 cm.,,,x,"off task for the gap plan, check the no-lean claim separately on s02-X22c"
 s02-X22b,Change the gap and turn one magnet over.,,,D,two changes accepted; cross out all but one
 s02-X22b,Change the end that faces and the gap.,,,D,two changes accepted; cross out all but one
-s02-X22c,There is no pull at 6 cm.,,,x,a wrong answer; ask the child to look at the card again
+s02-X22c,There is no pull at 6 cm.,,,A,"no visible lean taken for no pull, trace the gap"
 s02-X23,"Pat is right, there is no pull at 5 cm.",,,A,none seen read as no force; hold the comb at a far gap and a near gap
 s02-X23b,"Move it closer too, to see more.",,,D,a second change added; cross out all but one
 s02-X24,"Yes, it has to touch.",,,A,contact taken as needed; show the screw leaping 2 cm
@@ -622,3 +622,10 @@ c3-X120d,The bone shows the whole country was lake.,,,S,a few places are taken t
 c3-P120-4,"Yes, every plant and animal in the marsh will be saved.",,,W,a model result is taken to guarantee every living thing benefits
 c3-P120-4,"It does not count, even if it has merit, because 4 of 5 tokens is too many.",,,V,a limit is read wrongly; 4 is inside the limit of 5
 s06-X103b,"Yes, 19 is Town A's climate.",,,C,one year taken as the climate; place it beside the 30-year range
+s02-X22,Move closer and turn the magnet together.,,,D,"two changes at once, keep the facing ends fixed"
+s02-P29-14,There was no pull at 4 cm.,,,A,none visible does not rule out a pull
+s02-P29-15,Both arrows point toward the first magnet.,,,x,compare motion before and after turning
+s02-P29-16,Turn it off and swap the clip for foil.,,,D,change just the object
+s02-P29-17,Any metal at any gap will hold.,,,B,use the steel and foil records
+s02-P33-3,Move closer and turn it to see which made the clip move.,,,D,keep the facing end fixed
+s02-P33-4,One magnet and one strip.,,,E,state the need and measures as well as the limits

@@ -8,15 +8,15 @@ credit: ours
 
 # Checklists, unit 2 (days 29, 31 and 32)
 
-The teacher fills one checklist for each paper after class, about 1 minute a child. Tick each look-for that is shown. Leave the box empty for not yet. Stamp or write one question for the child. Never write the answer.
+Circle one part to work on. Keep your first try. Add initials beside each revision.
 
 ## Checklist 1: my interaction record (day 29)
 
 Name ____________
 
-- [ ] A comb or straw gap question with one change
+- [ ] Straw gap question and a cause supported by two observations
 - [ ] A magnet gap question with one change
-- [ ] A turning question with one change
+- [ ] Turning question with one change, with both arrows on day 29
 - [ ] A steel swap question with one change
 - [ ] The pull arrow starts on the tack and crosses the gap; gravity down, the thread up
 - [ ] Zero at one edge, the other edge read, and the gap written in cm
@@ -32,7 +32,7 @@ Name ____________
 - [ ] A criterion changed for the light-pull user
 - [ ] The materials, time and cost limits
 - [ ] Materials that pull on each other
-- [ ] The gap and which ends face
+- [ ] The gap, facing ends and a reason linked to a check
 
 Question: What in the record shows that? ____________
 

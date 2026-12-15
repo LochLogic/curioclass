@@ -27,3 +27,5 @@ A page for you. Write the six children heard in this rotation across the top (C1
 | RF.1.4c | 25 | | | | | | |
 
 Rotation: ______  Date: ______
+
+Each column covers 275 seconds of evidence and 25 seconds for marks and change. Keep the pace cue private. Use a new roster each day. Keep dated letter samples and revised reading notes separately. On day 33 use a separate five-name list per discussion with columns for waiting, adding, clarifying and exchanging questions.

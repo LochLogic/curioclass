@@ -8,9 +8,9 @@ credit: ours
 
 # My interaction record (day 29)
 
-Name ____________ A steel tack hangs from a thread. A magnet is held beside it.
+Name ____________ Work alone. Use short labels.
 
-Draw the tack, the magnet and the gap. Draw every arrow on the tack.
+Draw the tack with three arrows.
 
 | Draw here |
 |---|
@@ -18,15 +18,28 @@ Draw the tack, the magnet and the gap. Draw every arrow on the tack.
 | |
 | |
 
-Four questions I could test:
+Why start on the tack? ____________________
 
-1. A gap question: ____________
-2. A magnet distance question: ____________
-3. A turning question: ____________
-4. A steel swap question: ____________
+Mark zero and the other reading on your gap card. Gap ____ cm.
 
-For one question: I change ____. I keep ____ the same. I watch ____.
+Use that gap for turning. Finish each question. Add fixed conditions and what to watch.
 
-Why the arrow starts on the tack: ____________
+| Question | Keep | Watch |
+|---|---|---|
+| Straw: Does ____ change ____? | | |
+| Magnet gap: Does ____ change ____? | | |
+| Turning: Does ____ change ____? | | |
+| Steel swap: Does ____ change ____? | | |
 
-My ruler reading of the gap: ____ cm. Zero is at ____.
+Circle one question. I change ____. I keep ____. I watch ____.
+
+Paper at 1 cm ____ At 4 cm ____ Cause ____
+
+Draw the arrow on the second magnet. Label the facing ends.
+
+| Before turning | After turning |
+|---|---|
+| | |
+| | |
+
+Revision in a second color: ____________________ Initials ____

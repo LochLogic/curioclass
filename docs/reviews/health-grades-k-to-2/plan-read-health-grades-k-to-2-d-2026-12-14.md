@@ -59,3 +59,20 @@ Checked the hand-offs against days.csv rows 67, 68, 79, 83 and 84. Day 83 carrie
 Compared the health claims with the unit source lists and spot-checked the linked outcome modules, emergency guidance, tobacco data and [keep-telling standard](https://schools.utah.gov/prevention/_childsexualabuseandhumantraffickingprevention/Minimum%20Standards%20for%20Elementary%20Student%20Instructional%20Materials.pdf#page=4). The source ledger, finished pictures, local coverage, actual notice dates and classroom timing were outside this read. No day files were opened.
 
 The pre-write course gate exited 0 with zero failing course lines. It reported nonzero subprocess exits for `index-reports` and `plan-links`. No new lines were printed.
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Unit 16 and section 16.1 cover every repair, return and delayed hearing in notice and supervision. Use the ordinary sort and rebook if coverage fails.
+2. Applied. Day 68 maps all three records to shared steps. Timed panels include call location, both rule reasons and the offer report, plus feedback and solo retries.
+3. Applied. Day 74 compares observed miss rates across seven picture scans and completed hearings before response on both routes.
+4. Applied. Item 2 requires a workable route around Val's blocked chair and a report about the leaning.
+5. Applied. Jo delivers a fixed line at an assigned desk. Mo must locate the next telling at the fair.
+6. Applied. Item 9 requires navigating clear of the offer to reach trusted help. Item 10 retains the norm correction.
+7. Applied. E64, E65 and both valuing groups have separate actions and reasons with shapes. Only the reasons count for valuing.
+8. Applied. Minutes 6 to 10 explicitly teach unanswered reports and retrying with another trusted listener when 10.1 was missed.
+9. Applied. Section 15.1 gives each response in E75, E76 and groups 1, 2, 3 and 5 a shape, including the actual try.
+10. Applied. Six staggered 45-second cleanup windows and 90 seconds for materials protect the daily observation sample.
+11. Applied. Minh uses a separate role directory and two possible care sites with different staffing.
+12. Applied. Movable speakers, loose symbols and private scribing support E70. The roof model demonstrates speaker changes.
+13. Applied. Unit 13 field 10 adds dated emergency signs and aerosol claims with source and rights notes.
+14. Applied. Units 13 to 16 use component marks, blank missing observations and separate notes on independent work.
