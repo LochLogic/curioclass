@@ -10,7 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Name: ____________________  Day: ______
 
-Follow today's printed task. Use one source at a time.
+Show the class mark first. Finish your own notes before comparing.
 
 | Source label | Maker/date | Evidence words | Scope or missing evidence |
 |---|---|---|---|
