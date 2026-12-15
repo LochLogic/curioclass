@@ -23,4 +23,4 @@ A person card is cut from paper: a simple figure, an adult, no face detail. It s
 
 ## What happens
 
-The teacher traces water with a crayon from the source to the tap and to a cup. Scan every starting point before tracing. Each child adds a person card, draws links alone and compares with a partner. Include the air swirl on both maps. On day 38 check the starting point again. the expected links are in the teacher key.
+The teacher traces water with a crayon from the source to the tap and to a cup. Scan every starting point before tracing. Each child adds a person card, draws links alone and compares with a partner. Include the air swirl on both maps. On day 38 check the starting point again. The expected links are in the teacher key.
