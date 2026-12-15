@@ -347,41 +347,41 @@ science-grade-6,u01-4,,case,"different transparent panel, recorded views under t
 science-grade-6,u01-4,,case,E16 bus window at night and next morning,invented exit day 16,planned,
 science-grade-6,u01-4,,case,"items 1 and 2: viewing-tube display with two mirrors, clear port and black backing",unseen until day 16; scored after day 17 revision,planned,
 science-grade-6,u01-4,,routine,"error-card response: self-check, matching error card repair, written reflection","day 17, unscored",planned,
-science-grade-6,u02-5,,term,conduction: energy passing by collisions through matter that stays in place,"first named day 41; counters day 40, printed collision evidence day 41",planned,yes
+science-grade-6,u02-5,,term,heat conduction: warmth transfer through a material,"review of science-grade-5 u03-1 day 46, day 41 adds the mechanism of interaction between neighbors",planned,yes
 science-grade-6,u02-5,,model,collision account at a wall: faster particles pass kinetic energy to wall particles and on; no matter crosses,"days 40 to 41; counters illustrate, they are not particles",planned,
 science-grade-6,u02-5,,routine,"linked before-and-after account: each system's temperature, particle motion and one energy arrow",first modeled day 41 on the day 34 bath record,planned,
 science-grade-6,u02-5,,case,counter tray: a row of wall counters passing motion between fast and slow counters,day 40 practice,planned,
 science-grade-6,u02-5,,case,ball grid record: a rolling ball strikes a resting ball on a level floor (invented),day 41 worked example; carts kept for M3 and E2,planned,
 science-grade-6,u02-5,,investigation,"bath comparison: 50 g and 100 g water, 50 g oil and 50 g washers ten minutes in a teacher warm bath",day 42; equal time is not equal input (F); washer reading a demonstration,planned,
 science-grade-6,u02-5,,case,"printed comparisons: input 4 then 8 degrees; 60 g water 4, 120 g 2, 60 g oil 8 (invented)",day 42 worked and guided; no third-input prediction in practice,planned,
-science-grade-6,u02-5,,routine,one-minute spoken argument in groups of five with a partner log,day 43; reused once on days 44 and 51,planned,
+science-grade-6,u02-5,,routine,one-minute spoken argument in groups of five with a partner log,day 43 M3 uses both sealed metal and cart evidence. Keep the original log through days 44 and 51 without a new presentation or score.,planned,
 science-grade-6,u02-5,,case,"exit E40: thin metal wall in a tank, warm 35 and cool 15 degrees (invented)",exit only; never a practice case,planned,
-science-grade-6,u02-5,,case,exit E41: sealed bottle of milk 6 to 13 degrees in a 22 degree room (invented),exit only,planned,
-science-grade-6,u02-5,,case,"exit E42: 80 g metal block, one input 3 degrees, two inputs 6 (invented)",exit only,planned,
+science-grade-6,u02-5,,case,exit E41: sealed milk cup at 6 then 13 degrees on a shelf in a 22 degree room (invented),exit only,planned,
+science-grade-6,u02-5,,case,"exit E42: metal X and Y, 85 and 170 g, rises of 3.2, 6.4, 3.2 and 2.6 degrees (invented)",exit only,planned,
 science-grade-6,u02-5,,material,large reusable counters in a shallow tray,"day 40, first handled",planned,
 science-grade-6,u02-5,,material,vegetable oil and smooth metal washers as samples,"day 42, first handled; oil binned, never down a sink",planned,
 science-grade-6,u02-5,,term,heat: energy transfer from a warmer object to a cooler object,review of science-grade-4 u02-1 day 19,planned,no
 science-grade-6,u02-5,,term,contact: objects touch during a collision,review of science-grade-4 u01-3 day 7; day 41 ball grid,planned,no
 science-grade-6,u02-5,,term,kinetic energy: energy of motion,"review of science-grade-6 u02-4, planned only",planned,no
 science-grade-6,u02-5,,term,temperature: goes with the average motion of a sample's particles,"review of science-grade-6 u02-4, planned only",planned,no
-science-grade-6,u02-5,,term,thermal energy: the total motion energy of all a sample's particles,"review of science-grade-6 u02-4, planned only",planned,no
+science-grade-6,u02-5,,term,thermal energy: the total motion energy of all a sample's particles,"review of science-grade-6 u02-4, planned only. The entry names only the motion contribution. Include interactions and distinguish total thermal energy from average kinetic energy.",planned,no
 science-grade-6,u02-5,,term,"energy transfer: energy moving from one place to another, here without matter moving","review of science-grade-6 u02-3, planned only",planned,no
 science-grade-6,u02-5,,investigation,"cup of cool water in a warm water bath, two probes","review of science-grade-6 u02-3, planned only; record reused days 40, 41, 43",planned,
 science-grade-6,u02-5,,routine,plan strip: I change ___; I keep the same ___; I measure ___,"review of science-grade-6 u02-1, planned only; day 42",planned,
 science-grade-6,u02-5,,skill,middle of three trial readings on a number line to compare features,"review of science-grade-6 u02-1, planned only; day 42",planned,
-science-grade-6,u02-6,,term,convection: warm air or water moving and carrying energy with it,day 46,planned,yes
-science-grade-6,u02-6,,term,"radiation: here, light absorbed by a surface, which warms it",day 46; links days 32 and 33,planned,yes
+science-grade-6,u02-6,,term,convection: moving air or water carries energy,day 46,planned,yes
+science-grade-6,u02-6,,term,"radiation: energy carried by waves, here light","day 46, link absorbed light to warming without teaching wave mechanisms",planned,yes
 science-grade-6,u02-6,,term,insulator: a material that slows energy transfer; it never makes cold,day 46,planned,yes
 science-grade-6,u02-6,,term,conductor: a material that passes energy on quickly,day 46,planned,yes
-science-grade-6,u02-6,,term,"prototype: a first working model of a design, built to test",day 46,planned,yes
-science-grade-6,u02-6,,term,"constraint: a limit a design must stay inside (cost, size, materials)",day 46; grades 3 and 5 said limit,planned,yes
+science-grade-6,u02-6,,term,prototype: a model built to test a design idea,"review of science-grade-5 u06-2 day 103, day 46 apply to a cup",planned,yes
+science-grade-6,u02-6,,term,constraint: the familiar limit on a design,"review of science-grade-5 u06-2 day 103, days 46 and 47 apply to cost, size and materials",planned,yes
 science-grade-6,u02-6,,term,criterion: a way to check the need is met,review of science-grade-5 u06-2 day 103,planned,no
 science-grade-6,u02-6,,term,"reflected, transmitted, absorbed light; only absorbed light warms","review of science-grade-6 u02-3, planned only; day 45 sort, day 46",planned,no
-science-grade-6,u02-6,,investigation,"single cup against nested cups with card spacers, both lidded, 100 mL ice water, ten minutes",day 45,planned,
+science-grade-6,u02-6,,investigation,"single cup against nested cups with card spacers, both lidded, 100 mL chilled water each, ten minutes","day 45, three pairs across six groups, remove ice before filling",planned,
 science-grade-6,u02-6,,investigation,"cold-keeping cup prototype: three paired ten-minute trials, revised and retested",days 47 to 49; feeds E3,planned,
-science-grade-6,u02-6,,case,"class challenge: 100 mL chilled water, no more warming than the plain cup in ten minutes, two cups, three materials, 12 cm, $2 allowance","day 47; constraints, not prices",planned,
+science-grade-6,u02-6,,case,"class challenge: 100 mL chilled water, no more warming than the plain cup in ten minutes, two cups, three materials, 12 cm, $2 allowance","day 47 design constraints and invented allowance, 25 cents per supplied unit of material including cups",planned,
 science-grade-6,u02-6,,case,"exit E45: three windows, one pane, two panes with air gap, two panes with gap and shiny film (invented)",exit only,planned,
-science-grade-6,u02-6,,case,"exit E46: ice cream box in a shaded van; foil, foam wall or dark paint (invented)",exit only,planned,
+science-grade-6,u02-6,,case,"exit E46: ice cream box on a warm shelf in a shaded van, metal, foam or solid plastic base pad (invented)",exit only,planned,
 science-grade-6,u02-6,,case,"exit E47: garden club seed box, 25 degrees, 30 cm shelf, $3 (invented)",exit only,planned,
 science-grade-6,u02-6,,case,"exit E49: team spacer, revised rises 2, 3, 2 against 4, 5, 4 (invented)",exit only; unit plan field 5,planned,
 science-grade-6,u02-6,,material,"foil, card, tape and blunt scissors for the cup prototype","days 48 to 49, first handled in grade 6",planned,
@@ -391,7 +391,7 @@ science-grade-6,u02-7,,case,"speeding devices reasoned aloud: a thin metal pan, 
 science-grade-6,u02-7,,case,E1: tile-drying rack and calibrated-source water and oil card (invented),end-of-unit item; never a practice case,planned,
 science-grade-6,u02-7,,case,E2: pouch warming 8 to 17 in water cooling 26 to 22; cart grid (invented),end-of-unit item,planned,
 science-grade-6,u02-7,,case,"E4: picnic carrier with shiny layer, foam wall and snap lid (invented)",end-of-unit item; day 50 exit is its first draft,planned,
-science-grade-6,u02-7,,routine,"response by letter groups with familiar cards, no reteaching",day 51; also day 44,planned,
+science-grade-6,u02-7,,routine,"response by letter groups with familiar cards, no reteaching","review of science-grade-6 u01-4, planned only, supply the full response steps on day 51 after collection",planned,
 science-grade-6,u06-1,,case,"Tomas's recovery: two broken foot bones, cast, walking months later (invented timeline, non-graphic diagrams)","unit 6 anchor, days 136 to 154; never an exit or check case",planned,
 science-grade-6,u06-1,,model,"class system model of the healing foot: bone, muscle, skin, blood vessels and nerves working together","started day 136; revised 139, 140, 143, 145, 146; consensus on 154",planned,
 science-grade-6,u06-1,,routine,question board,review of science-grade-6 u01-1 question board (planned only); unit 6 questions added 136 to 157,planned,
@@ -553,3 +553,46 @@ science-grade-6,u02-4,,case,E36 equal-motion prediction in draft-shielded tanks,
 science-grade-6,u02-4,,case,E37 warming sealed oil and motion energy,"invented for practice, withheld for individual paper exit",planned,
 science-grade-6,u02-4,,case,E38 two four-band speed frequency rows at 19 and 47 degrees,"invented for practice, withheld for individual paper exit",planned,
 science-grade-6,u02-4,,case,E39 one liquid in three samples separating fastest average and greater total,"invented for practice, withheld for individual paper exit",planned,
+science-grade-6,u02-5,,term,input: energy supplied to a sample,"day 42, measured dose record only",planned,yes
+science-grade-6,u02-5,,term,collision: a brief encounter in which objects touch,"review of science-grade-4 u01-3 day 7, day 40 connect to neighbors in a wall",planned,yes
+science-grade-6,u02-5,,term,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-5 u02-1 day 18, model an evidence link locally on day 43",planned,no
+science-grade-6,u02-5,,term,"fair test: keep the same, change one thing, watch one thing","review of science-grade-5 u06-6 day 117, bath assignments",planned,no
+science-grade-6,u02-5,,model,"collision energy model with both motions, sound and slight warming","review of science-grade-4 u01-3 day 10, day 41 ball contact and limits on conclusions",planned,
+science-grade-6,u02-5,,model,duplicate a speed strip and compare pattern with count,"review of science-grade-6 u02-4, planned only, day 40 eight-minute repair with supplied copies",planned,
+science-grade-6,u02-5,,routine,dated change line beside original model,"review of science-grade-5 u01-2 day 5, day 41",planned,
+science-grade-6,u02-5,,routine,zero and verify scale with unchanged dry check object,"review of science-grade-5 u01-3 day 8, before weighing",planned,
+science-grade-6,u02-5,,routine,original-preserving revision,"review of science-grade-5 u06-6 day 117, day 44",planned,
+science-grade-6,u02-5,,routine,private key comparison and a matched response card,"review of science-grade-6 u01-4, planned only, supply all steps on day 44",planned,
+science-grade-6,u02-5,,routine,parallel wash-capacity check before any student wet handling,"review of science-grade-5 u05-2 day 89, ten points for all students or use adult demonstration",planned,
+science-grade-6,u02-5,,routine,"shown, shown with help, not yet seen","review of science-grade-5 u06-2 day 105, formative only",planned,
+science-grade-6,u02-5,,text,Through the wall: transfer through neighboring interactions until temperatures match in an isolated pair,day 41 original reading with saved frames and measured cup records,planned,
+science-grade-6,u02-5,,text,Tray sequence: equal ticks before and after a row of contacts,"invented for practice, day 40 paper path and day 41 comparison",planned,
+science-grade-6,u02-5,,text,"Bath samples: timed water, oil and washer records with instrument limits","day 42 invented for practice, separate fallback, never evidence of equal input",planned,
+science-grade-6,u02-5,,case,M2 workshop parts cooling in a lidded storage tray,"invented for practice, independent plan days 43 and 44",planned,
+science-grade-6,u02-5,,case,"M3 sealed metal cooling and water warming, moving cart stops and resting cart moves","invented for practice, E43 oral and written evidence, revise written work only day 44",planned,
+science-grade-6,u02-6,,term,reflect: light bounces off a surface,"review of science-grade-4 u06-1 day 95, opaque surface explanation",planned,no
+science-grade-6,u02-6,,term,trial: one try of the same test,"review of science-grade-5 u06-6 day 117, compare against the plain cup",planned,no
+science-grade-6,u02-6,,term,retest: repeat the test under comparable conditions after a change,"review of science-grade-4 u02-3 day 27, day 49",planned,no
+science-grade-6,u02-6,,model,routes of light at a surface from section 1.2,"review of science-grade-6 u01-2, planned only, reconstruct all three paths on day 45",planned,
+science-grade-6,u02-6,,model,solid bridge and narrow air gap in matched particle frames,"review of science-grade-6 u02-5, planned only, explain conduction with the paper frames on day 46",planned,
+science-grade-6,u02-6,,investigation,lit and shaded covered cup record,"review of science-grade-6 u02-3, planned only, day 45 illumination contrast only",planned,
+science-grade-6,u02-6,,investigation,warm and cool pairs for the effect of insulation,"review of science-grade-6 u02-2, planned only, provide both records for I",planned,
+science-grade-6,u02-6,,routine,retain original trials and separate invented fallback records,"review of science-grade-5 u06-4 day 111, missing performance remains due",planned,
+science-grade-6,u02-6,,routine,goggles wiped and bagged,"review of science-grade-5 u06-4 day 110, wet cleanup",planned,
+science-grade-6,u02-6,,routine,middle of three readings with all results visible,"review of science-grade-6 u02-1, planned only, guided again for ten minutes on day 49",planned,
+science-grade-6,u02-6,,routine,parallel paired refills from pre-chilled portions and fresh start checks,"days 48 and 49, rehearse two one-minute changes",planned,
+science-grade-6,u02-6,,routine,log each construction action and preserve both design versions,"days 48 and 49, individual E3 evidence for revision",planned,
+science-grade-6,u02-6,,case,equal illumination of two opaque covers with different reflection,"invented for practice, day 45 separate surface comparison",planned,
+science-grade-6,u02-6,,case,E48 shuffled R S T prototype and plain trial rises with one tie,"invented for practice, independent audit alongside original personal notes",planned,
+science-grade-6,u02-6,,text,Layer pairs: lidded single and nested comparison,"day 45 invented fallback, apparatus and uncertainty included",planned,
+science-grade-6,u02-6,,text,Redesign records: original and changed cup pairs,days 48 and 49 invented fallback for reasoning only,planned,
+science-grade-6,u02-7,,term,consensus: a shared explanation supported by evidence,"review of science-grade-5 u01-2 day 7, day 50",planned,no
+science-grade-6,u02-7,,routine,question board: notices become questions,"review of science-grade-5 u06-1 day 102, day 50 close with evidence",planned,
+science-grade-6,u02-7,,routine,original-preserving revision,"review of science-grade-5 u06-6 day 117, day 51 independent response to written feedback",planned,
+science-grade-6,u02-7,,model,class light paths including absorption,"review of science-grade-6 u01-2, planned only, reconstruct the path at an opaque cover",planned,
+science-grade-6,u02-7,,case,ordinary and nested covered cups on the question board,"review of science-grade-6 u02-1, planned only, day 50 return the opening comparison",planned,
+science-grade-6,u02-7,,case,"E3 personal design folder with teacher observations, all paired trials and a revised explanation","review of science-grade-6 u02-6, planned only, require actual construction and retest evidence",planned,
+science-grade-6,u02-7,,routine,retain the M3 presentation log without rescoring,"review of science-grade-6 u02-5, planned only, no new presentation on day 51",planned,
+science-grade-6,u02-7,,notation,"dated weather table row: date, temperature, rain or snow, wind, sky","review of science-grade-3 u06-1 day 98, day 51 uses temperature and rain only",planned,
+science-grade-6,u02-7,,notation,dated weather table,"review of science-grade-4 u04-2 day 62, read across three days",planned,
+science-grade-6,u02-7,,case,"unit 3 readiness: three days of temperatures 12, 16, 14 and rain 0, 4, 1","invented for practice, day 51 unscored, send individual results to day 54",planned,
