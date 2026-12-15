@@ -18,7 +18,7 @@ Two spoken questions, three minutes. Say "this is invented for practice" first. 
 
 ## Question 2: the cloth
 
-**Card 2a.** The puck touching a folded cloth. A small starburst at the touch. The cloth has motion lines.
-**Card 2b.** The puck beside the folded cloth with a clear gap between them. The cloth has motion lines.
+**Card 2a.** The puck touching a folded cloth. A small starburst at the touch. No motion lines on the cloth.
+**Card 2b.** The puck beside the folded cloth with a clear gap between them. No motion lines on the cloth.
 
 **Spoken:** "Touch the picture where something made the cloth move."

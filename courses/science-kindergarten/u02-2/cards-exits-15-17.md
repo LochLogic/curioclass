@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 15 to 17
 
-Each exit has picture cards that every child marks and a spoken question heard from the day's rotating six. Plain black line drawings on white, thick lines, no shading, no printed words except date numerals and the caption, no brand names. Do not reuse a picture from the July page, the read-aloud, the regional July squares or the action cards.
+Each exit has picture cards and a spoken question; every child answers, heard in turn in seating order. Plain black line drawings on white, thick lines, no shading, no printed words except date numerals and the caption, no brand names. Do not reuse a picture from the July page, the read-aloud, the regional July squares or the action cards.
 
 **Credit, printed at the foot of every forecast page below (the teacher reads it):** "Curio Class made this picture from the weather service forecast issued on the date shown, for northeastern Colorado. It is a Curio Class picture, not the official forecast." **Credit for every record row:** "Curio Class made these pictures from another observer's record: Iowa Environmental Mesonet, Iowa State University. Denver International Airport station (KDEN) and Seattle-Tacoma Airport station (KSEA)."
 
@@ -26,7 +26,7 @@ Each exit has picture cards that every child marks and a spoken question heard f
 
 ## Day 17 cards: August records, and June 23, 2024
 
-**Records 17a.** Two long rows. Denver, August 2023: ten squares, each a cloud with a zigzag mark and a date numeral.
+**Records 17a.** Two rows. Denver, August 2023: ten squares, each a cloud with a zigzag mark and a date numeral (1, 2, 3, 5, 7, 18, 19, 24, 27 and 28). Seattle, August 2023: an empty row. Caption: "1 to 31 August 2023. Each square is a day when thunder was reported at the station. It counts days, not damage."
 **Spoken:** "Here are two places in the month of August in one year. Denver has ten squares and Seattle has none. Each square is a day when thunder was reported at a station. Say a question you want to ask these rows, starting with: I want to find out."
 
 **Page 17b.** A plain page with a small cloud and a storm symbol, a clock hand for late in the day, and a second small cloud with a question mark. Date line: 23 June 2024.
