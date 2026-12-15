@@ -20,3 +20,5 @@ Two lines under a small picture, map or graph from the article.
 
 - **The words say:** ___
 - **The image adds:** ___
+
+Mark your own evidence before your group meets. Listen for the main idea and two details.
