@@ -5,7 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Use the student-page Exit box once after the oral turns. Keep all three records together and return privately the day after both answers are heard.
+teacher_note: Use Side 2 once after both simultaneous responses. Record exact words separately. Return all three records privately the day after both individual turns.
 ---
 # Exit box
 
