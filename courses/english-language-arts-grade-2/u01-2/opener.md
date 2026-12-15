@@ -13,7 +13,11 @@ Days 7 to 10 finish the story *Mira's New Classroom*. Children explain what a pi
 
 ## How the days run
 
-Each day is 120 minutes: a 60-minute topic block and a 60-minute foundations block. Cycle 2 (ai and ay) runs on days 7 to 10 and ends with a 15-minute written check on day 10. Cycle 3 (ee, ea and y) opens on day 11, and the cycle 3 reader, *The Green Beanbag*, is first read on day 12. On day 11 the topic block is the check: opening repair 5, read the cold text 6, ask and answer 12, response 8, words and picture 8, written response 15 and a partner reread 6. The foundations block is retrieval 5, cycle 3 opens 15, rotation 37 and close 3. On day 12 the topic block is feedback 5, four 10-minute teacher groups 40 and a 15-minute fresh retry. Every exit is one question you read aloud, and you hear the day's rotating six.
+Allow 60 minutes each for Topic and Foundations. On teaching days, everyone retrieves on paper, shows a response during guided work and tries the student task alone before comparing. Scan each response and return to the line or spelling when needed. The six recorded talk or reading turns are separate from the tickets. On reading days collect a short answer or labeled sketch from each child. For a fluency ticket hear two simultaneous waves of 15 readers with listeners signaling pauses. Record peer evidence separately. After class allow 15 seconds per topic ticket and six per spelling strip. Keep passages and cards covered until their turn.
+
+Use dated tickets to regroup, including the lowest readers daily. During the oral record, hear six for two minutes each. In the separate rotation meet two groups for ten minutes each. On cycle check days use a paced 15-minute dictation, then the regular six, a 12-minute table for both needs and the first day’s six for transfer. End with an individual spelling. Each child needs a labeled strip with reusable tape and two paper alphabets. Collect flat. For a child two or more years behind, arrange intervention time outside the block.
+
+Day 11 uses 12 minutes for access, 28 for independent answers and 20 for quiet reading including the unscored event response. Open ee, ea and y separately. On day 12 sort by letter, run four rounds and collect the new case from every child.
 
 ## The ideas, at an adult's level
 

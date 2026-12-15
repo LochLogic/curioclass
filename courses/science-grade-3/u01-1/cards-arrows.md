@@ -10,7 +10,7 @@ credit: ours
 
 Picture style for every card: plain black line drawing on white, thick lines, no shading, no brand names. Children of different skin tones and hair, no named child. Arrows are solid black with a clear head.
 
-## Day 1, worked arrows (shown by the teacher, copied by each child)
+## Day 1, worked arrows (copy one and hold it up for the teacher)
 
 **Card A.** A girl's hand pushes a tennis-ball-sized ball on a table. One short arrow starts on the ball where the hand touches it. It points to the right. Words below: "A push. The arrow points the way the push goes."
 
@@ -22,12 +22,12 @@ Picture style for every card: plain black line drawing on white, thick lines, no
 
 An empty playground swing seen from the side, with two chains and a seat, hanging still. Beside it, the class pendulum: a support, a string and four washers, hanging still. Words below: "A swing and a pendulum. What makes them start, stop and keep coming back?" This is shown only when no real swing can be seen from the window.
 
-## Day 5, warm-up arrow cards (three, shown large, thumbs for start, stop or turn)
+## Day 5, Together (show one at a time, everyone holds up an answer)
 
 Each card is labeled "invented for practice" in small letters.
 
-**Card 1.** A toy train car at rest on a flat track. One arrow behind it points the way the track runs. Answer: it starts.
+**Card 1.** A toy car at rest. One arrow points right.
 
-**Card 2.** A wooden block sliding to the left on a rug. One arrow points to the right, against its motion. Answer: it slows and stops.
+**Card 2.** A toy car moving right. One arrow points left.
 
-**Card 3.** A marble rolling forward along a groove. One short arrow points to the side. Answer: it turns toward that side.
+**Card 3.** A toy car moving right. One arrow points to the side.

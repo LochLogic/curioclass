@@ -15,7 +15,7 @@ Three problem cards for each group of five and one large set for the teacher, th
 2. **Keep out.** A paper garden bed, drawn from above. Paper rain, drawn as small blue marks, falls toward it. Must do: keep paper rain off the bed, and leave a way for the gardener's hand to reach in.
 3. **Detect.** A paper cart rolls on a card road toward a wall. Must do: tell the cart a wall is near, before it touches. The paper cart cannot be pushed hard.
 
-Number the jobs in order. Scan every child's signal for each story, rereading missed requirements. Note choices on the class list. Each child sketches and makes alone, then explains to a partner. No child is asked to be the example in a picture.
+The teacher notes each child's choice on the class list. No child is asked to be the example in a picture.
 
 ## The part-and-job cards (eight, for each group)
 

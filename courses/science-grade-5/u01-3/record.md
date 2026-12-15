@@ -71,14 +71,9 @@ audience: teacher
 <tr><td>29.</td><td></td><td></td><td></td><td></td><td></td></tr>
 <tr><td>30.</td><td></td><td></td><td></td><td></td><td></td></tr>
 </tbody></table>
-<h2>Rotating six heard</h2>
-<p>Enter six student numbers from the roster. Six 45-second turns fit five minutes. All thirty return paper; give others descriptive feedback next day. Everyone may pass.</p>
-<table class="heard"><thead><tr><th>Day</th><th>Six heard</th><th>Paper returned</th><th>Missing evidence/reason</th></tr></thead><tbody>
-<tr><td>9</td><td></td><td>10</td><td></td></tr>
-<tr><td>10</td><td></td><td>11</td><td></td></tr>
-<tr><td>13</td><td></td><td>14</td><td></td></tr>
-<tr><td>14</td><td></td><td>15</td><td></td></tr>
-<tr><td>15</td><td></td><td>17</td><td></td></tr>
-</tbody></table>
+<h2>Plan the next group</h2>
+<p>Scan all responses before independent work. Recheck after modeling. Use each child's own exit for the next group. Public talk is optional.</p>
+<p>Visible response: ____________________ Repeat cue: ____________________</p>
+<p>Warm-up (one repair): _______________ On your own: __________________</p>
 <p>Record only the assigned day 17 retry, using the same categorical scale.</p>
 </div>

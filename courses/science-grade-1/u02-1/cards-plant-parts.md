@@ -9,7 +9,7 @@ credit: ours
 
 Printed once, one set in an envelope for each child, and one large set for the teacher. Plain black line drawings on white, thick lines, no shading, no brand names. Each card is one big picture and one big word under it, so a child can match a picture to its word without reading more than the one word. Say aloud that the squash plant on these cards is the one in the day 10 picture book.
 
-## The five part cards (days 10 to 12)
+## The five part cards (days 10 and 11)
 
 Each card shows the whole squash plant in light gray, with the one part drawn in thick black so it stands out.
 1. **roots:** thick roots with thin side roots spreading in soil, the soil cut away. Word: root.
@@ -18,7 +18,7 @@ Each card shows the whole squash plant in light gray, with the one part drawn in
 4. **flower:** one open yellow flower. Word: flower.
 5. **fruit:** one squash fruit on the ground, with a small cut-open picture of seeds inside. Word: fruit.
 
-On day 10 show each part with its job gesture before drawing alone. On day 11 everyone raises the matching part at each tray prompt. Scan and trace missed links again. Keep the leaf card for each child's light row on day 12.
+On day 10 each child draws a plant, places the five cards on it and circles the part they think helps it stand. On day 11 the same cards go on the part-and-job chart.
 
 ## The root close-up cards (day 11)
 

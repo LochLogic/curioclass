@@ -376,23 +376,4 @@ s06-X48c,She needs to shout louder.,,,x,"answers with the thing the day rules ou
 s06-X48c,She needs a bigger lamp.,,,x,names a device before the problem is stated
 s06-X50c,Keep the distance the same.,,,x,"keeps the thing the trial must change, so it no longer tests distance; shown with help"
 s06-X50c,"Change both, it does not matter.",,,x,"changes two things, so a difference cannot be traced to the distance; shown with help"
-s01-P1-2,Points above the roof hand.,,,x,chooses the lit side
-s01-P2-2,Points to the base both times.,,,x,follows the stick instead of its shadow
-s01-P4-3,Stops at the last dot.,,,x,does not extend the observed order
-s01-P8-4,Draws all three high.,,,x,ignores the first position
-s01-P8-5,Draws a high moon over the fence.,,,x,reverses the downward path
-s01-P8-6,Draws stars all around the sun.,,,x,uses the night pattern for the bright day
-s02-P18-5,Holds up one finger for one test.,,,x,Counts tests instead of strokes. Replay the three strokes from the mark.
-s03-P22-1,Points only to the clock.,,,x,time of day alone does not show the change to the twigs
-s03-P22-2,Draws a smooth edge.,,,x,misses the lobes
-s03-P22-3,Draws equal blades and says they are exact copies.,,,A,takes shared shape to mean identical length
-s03-P23-1,Draws only a stem.,,,x,does not show the blade edge
-s03-P23-2,Puts both marks on the chest.,,,x,overlooks the location of a marking
-s03-P23-3,Draws two matching ears and two matching leaves with no differences.,,,x,omits differences
-s03-P24-1,Links the ears and says the puppy is an exact copy.,,,A,treats a match as identity
-s03-P24-2,Shows only the kitten's paws.,,,x,omits the shared feature
-s03-P24-3,Shows spots and says it cannot be a deer.,,,B,a difference rules out the kind
-s03-P24-4,Says only that they look the same.,,,x,gives no precise feature
-s03-P25-1,Draws the stripes and says only that one is a cat.,,,B,rejects one cat on its markings
-s03-P25-2,Chooses the shorter young blade.,,,x,does not compare tip positions from the same base
-s03-P25-3,Separates the black adult from the cats because its coat differs.,,,B,treats coat color as deciding the kind
+s01-P1-2,Points to the sunny spot.,,,x,confuses sunlight with shade

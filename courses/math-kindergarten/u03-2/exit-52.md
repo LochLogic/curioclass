@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Trace the frame you make.
+teacher_note: Read the question aloud. Collect each child’s own slip. Give this cue. Trace the frame you make. Keep the build beside the trace before washing.
 ---
 # Day 52 strip packet
 

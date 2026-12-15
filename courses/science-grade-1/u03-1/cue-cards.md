@@ -16,4 +16,4 @@ A small card for each cue, printed and cut, so a child can hear a cue read aloud
 - **Another kind** (one odd one out): which feature tells it is a different kind?
 - **Alike but not exactly** (two arrows pointing at each other): say what is alike and what is not.
 
-Display the cues and read each aloud on day 27. Everyone holds up the matching card beside the mark. Redirect mismatches before revision. "Point to the mark and say what you saw." "Is it still the same kind if one thing is different?" Each child hears the cue, points to the mark and says the observation; visit each seat for 12 seconds, including movement, to confirm one cued observation after revision. The paper marks carry components one to five and the oral turn carries component six.
+The spoken prompts read to the whole group on day 27: "Point to the mark and say what you saw." "Is it still the same kind if one thing is different?" Each child hears the cue, points to the mark and says the observation; a child who can shows it. The paper marks carry components one to five and the oral turn carries component six.

@@ -15,4 +15,4 @@ For the five groups who write while you sit with one group. A half sheet.
 
 **Picture idea:** ______________________________
 
-Children use their day 24 notes. Each group's reporter reads one fact in the 12-minute return.
+Children use their day 24 notes. Reporters have 30 seconds each. Each child then has 15 seconds to link or ask.

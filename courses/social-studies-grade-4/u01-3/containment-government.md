@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.3
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Use source annotation and arrow repair separately. Printed Cherokee Nation card is the fallback for an unavailable local source or visitor; never practice Card N or H.
+teacher_note: Compare L and M. Scan both underlines and the first arrow before independent work. Keep the government source separate from the nesting diagram.
 ---
 # Made-up maps and present government
 

@@ -13,20 +13,20 @@ Four days, 1 to 4. On day 1 the class sees the teacher's morning tracing of a st
 
 ## How the days run
 
-Days 1 to 4 take 35, 30, 33 and 34 minutes. Day 1 opens with shade. Keep weather retrieval after the live comparison. Day 2 starts at arrival before the first dot. The three two-minute looks leave 24 lesson minutes. Keep everyone within sight at six adjacent stations. If the route needs extra travel, use saved records for the comparisons. Day 3 models from the class chart before four independent trials. Day 4 keeps a single look separate from the timed path.
+Allow 35, 30, 33 and 34 minutes respectively. Days 1 to 6 form one investigation. Have everyone retrieve something visible. Check the matching weather positions on day 1, the tip on day 2, the clock order and opposite side on day 3 and the first moon picture on day 4. Have all show together. Retrace any missed step and check again before work alone. Circulate during drawings and gather a small group from the last exit. Day 3 starts from the chart and saves partner talk for after four solo predictions.
 
-Read each card aloud. Prepare the pictured choices from the teacher masters on plain card. Show one set at a time. Count choices from the children's left. Each child touches a matching choice on their copy or points toward the display and shows its position with fingers at chest height on cue. Accept a matching card instead. Scan all six rows of five before the next prompt. During practice model a missed step and repeat the signal. During exits note exceptions silently and give feedback after all answers. Only the flagpole needs a paper ticket. Keep the clock plan and sandbox evidence visible until checked. Use Heard for voluntary practice talk.
+Read the full prompts from the card guides. Prepare large sketches for the display using the descriptions. Keep the choices in the order given. Point across them and count aloud. Everyone chooses privately and shows that many fingers at chest height on your signal. Read across six rows of five, noting exceptions before changing cards. For limited movement offer a personal copy to touch or an eye gaze choice. Allow 30 times ten seconds after class for the record sheet, including day 1 drawings. Return the tickets the next day. The six voices heard in practice are for talk only.
 
- Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the chart and the question board; each child holds an own paper record. Never look straight at the sun; the moon log and the stick are enough. Children may pass in public talk. Accept each child's own pointing, symbols or home language.
+ Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the chart and the question board; each child holds an own paper record. Never look straight at the sun. the moon log and the stick are enough. Children may pass in public talk. Each gives their own response.
 
 ## The ideas, at an adult's level
 
 - **The shadow moves because the sun seems to move.** The shadow lies on the side away from the sun. Children say "the sun is on the other side." They are not taught why the sun seems to move.
-- **A pattern repeats.** Compare the order on two days in the same view. Repeated records let us predict the next place.
+- **A pattern repeats.** Compare marks at matching times from the same fixed view. They may run either way. Repeated records let us predict the next place.
 - **The moon seems to move too.** Timed pictures show it low, then high, then lower across fixed landmarks. The clock times in the pictures differ on purpose and the moon does not rise at the same time each day.
-- **The moon can be in the day sky.** Distinguish a dated observation from a practice picture.
+- **The moon can be in the day sky.** A pale moon in a bright sky is a real observation.
 - **Each card has its own view.** Left and right on one card cannot be compared with another card. Say this aloud. If our stick runs the other way round, say so.
-- **All pictures here are invented for practice.** Say so every time. The fallback look when no moon is up is a saved picture, said aloud to be one.
+- **Identify the record.** Name a saved picture and its date. Say when pictures are invented for practice. If a look is lost, use one complete dated sequence for comparison. Without saved marks, sketch an invented morning, late morning and afternoon sequence with left, middle and right dots.
 
 ## The errors, in plain words
 

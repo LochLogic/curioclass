@@ -19,18 +19,37 @@ Three faster contacts each move it farther.
 | S1, S2, S3 | Tire approaches slower; card moves a little. |
 | F1, F2, F3 | Tire approaches faster; card moves farther. |
 
-Statement cards:
+**Together.** Show one finger for an observation or two for an explanation.
+
+Invented for practice. The same toy tire hits the same index card under matching conditions. Sort the statements as observations or an energy explanation.
 
 - The tire moved faster.
 - The card moved farther.
 - Energy passed into card motion.
-- The faster tire had more motion energy.
-- The tire had equal energy at both speeds.
 
-Match each complete statement to its supporting tire observation.
+**On your own.** Match each statement to supporting tire evidence, or mark it unsupported.
 
-| Statement | Supporting observation, or unsupported |
-|---|---|
-|  |  |
-|  |  |
-|  |  |
+**Complete statements.**
+
+P. Faster tire motion has more energy available to transfer.
+
+Q. The comparison holds other conditions fixed to examine speed.
+
+R. Energy passes at contact, changing card motion.
+
+S. The tire had equal motion energy at both speeds.
+
+**Evidence strips.**
+
+L. The card began moving when the tire touched it.
+
+M. Every faster trial moved the card farther than every slower trial.
+Each speed had three trials.
+
+N. The same tire, card, surface, start and contact arrangement were used.
+
+P matches: ____ Q matches: ____ R matches: ____ S matches: ____
+
+Use unsupported when no observation supports a statement.
+
+After matching alone, explain your choice to a partner.

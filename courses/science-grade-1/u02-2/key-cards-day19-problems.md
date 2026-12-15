@@ -10,4 +10,4 @@ credit: ours
 
 Not printed for children. Goes with cards-day19-problems.md.
 
-- Which part cards fit the problems: Scan for 1 protect, 2 keep out and 3 detect. Check the feature against the requirement. Examples by shape (shell and wing cover protect; feathers and scales keep out; feelers detect), and the others are good for other jobs. Sketches may combine two.
+- Which part cards fit the problems: Four fit the three problems by shape (shell and wing cover protect; feathers and scales keep out; feelers detect), and the others are good for other jobs. Sketches may combine two.

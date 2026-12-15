@@ -19,10 +19,6 @@ Not printed for children. Goes with cards-day26.md. The pig items are keyed to w
 
 The loose blades are OY1, OY2 and OP, at least 20 mm apart.
 
-## Use one record per child
-
-Keep all 30 taped orders intact. For each child allow 12 seconds per pair for the claim and pointing, then six seconds to note or clarify one link. Use short notes as the child points. Six changes at 30 seconds each complete the 18 minutes. Give one picture comment per child after class (30 times 50 seconds). Scoring waits until after day 27 (30 times 30 seconds). Score each family separately for resemblance, difference, variation among young, variation among adults, contrast and linked account. Give one point per component shown independently. A revised mark counts only for the cued component among the first five with the child's own observation. Only the original oral turn can show the sixth. Keep the oral record for day 36.
-
 ## Keys, in the order the asks are spoken
 
 - s03-E26a, lay and tape the blades: OY1, OY2, OP. Bases apart or the parent first: shown with help.

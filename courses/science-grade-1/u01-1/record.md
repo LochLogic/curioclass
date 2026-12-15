@@ -12,8 +12,6 @@ rows: 32
 ---
 # Unit 1 record sheet: our class list
 
-Enter every child. For each look-for use S for shown, H for shown with help and N for not yet seen after a try. Leave unseen work blank. Reading all prompts aloud is routine. Note individual support separately.
+Give each child a row. For each exit look-for, use S for shown, H for shown with help or N for not yet seen. Leave an unobserved response blank and check again. Routine reading aloud is for everyone. Record any extra help. Scan every child's signal on every choice and reason, including the three times on day 2, the two strips on day 3 and the explanation on day 5. Include every day 1 flagpole ticket. Note shade and weather support by the name.
 
-For each exit scan every signal before moving on. Note exceptions by seat, then fill the E cells from those scans and the flagpole tickets. Allow 30 seconds per child after class, 15 minutes for 30, including the drawing check on day 1. Heard records voluntary practice talk only. Everyone gives an individual reason on day 7.
-
-Day 7 End cells hold the first evidence. Preserve them. On day 8 score the revised response sheet after class. Give one point each for pattern, prediction and evidence for each of sun, moon and stars, nine possible. Record the three subtotals on the back after revision. A claim that stars disappear by day gets feedback only. Fresh work gets no score.
+Heard tracks practice talk only. For day 7 record each child's own initial evidence in End and one reason on the response sheet. Keep initial observations separate. Note revisions and final points on the returned work after day 8. Fresh predictions and exits earn no points.

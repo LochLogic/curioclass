@@ -13,13 +13,7 @@ Six days, 10 to 15. On day 10 the class sees a paper tower tip under three gentl
 
 ## How the days run
 
-Each day is 30 to 35 minutes. Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the part-and-job chart and the question board; each child holds an own drawing or arrow. All the exit cards are invented for practice, and the teacher says so each time. No live or wild animal comes into the room, and no plant part is tasted. A child may pass in public talk. Each shows their own answer by pointing, moving or speaking.
-
-Days 10 to 12 follow plant evidence. Days 13 to 15 follow animal parts into design. In each Warm-up everyone shows a remembered pattern, job or response. From day 11 allow three minutes for one repair. Model for everyone if more than a third missed it. Otherwise prompt those children as the others retrieve. During On your own recheck that group briefly, then let them finish alone.
-
-In Together scan all children before advancing. Look for a part card and a job gesture on days 10 and 11, a raised leaf placement on day 12, a job number on day 13, a chain card on day 14 and a match number on day 15. Retrace a missed link and have everyone try again. On days 12 and 14 the explanation starts with the chart. Partners compare after individual work.
-
-Give each child hidden choices for each Exit ticket. Read one item at a time. All touch privately and show on signal. Scan every choice and note exceptions by seat. After the scan up to six may explain for ten seconds each if time permits. Allow ten minutes after class to finish the record, 20 seconds per child.
+Each day is 30 to 35 minutes. Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the part-and-job chart and the question board; each child holds an own drawing or arrow. All the exit cards are invented for practice, and the teacher says so each time. No live or wild animal comes into the room, and no plant part is tasted. A child may always pass; a partner may point instead.
 
 ## The ideas, at an adult's level
 
@@ -36,8 +30,8 @@ Give each child hidden choices for each Exit ticket. Read one item at a time. Al
 - **A:** "Roots eat the soil." Trace the water arrow into the root on the chart: "roots take in water."
 - **B:** "A plant cannot move." Lay the shoot strip in date order and walk a finger along it.
 - **C:** "The eyes carry the animal away." Point along the chain card: "eyes see, legs carry."
-- **D:** "The petals keep it safe because they are pretty." Compare the seed wing with the glued picture: "its shape does the job."
+- **D:** "The petals keep it safe because they are pretty." Hold the wing cover beside the petals: "its shape does the job."
 
 ## Safety and set-up
 
-Check for plant allergies first and offer photographs. Pick only identified, non-toxic plants and leaves, and keep sap, tasting and digging out of every day. On days 11 and 12 use wipes at tables and wash at sinks next transition. Wear glasses near fan tests. The teacher alone handles the leaf press weights and the paper fan, and fans gently, away from faces. The ear cone on day 15 is a model held by the teacher, never put to an ear or mouth.
+Check for plant allergies first and offer photographs. Pick only identified, non-toxic plants and leaves, and keep sap, tasting and digging out of every day. Wash hands after days 11 and 12; use wipes at tables if there is one sink. The teacher alone handles the leaf press weights and the paper fan, and fans gently, away from faces. The ear cone on day 15 is a model held by the teacher, never put to an ear or mouth.

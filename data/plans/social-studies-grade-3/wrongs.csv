@@ -1178,3 +1178,36 @@ sc3-P140c,It costs money.,,,x,a cost named as a benefit
 sc3-P140d,Secondary.,,,x,date of making not used
 sc3-X140,The same answer again.,,,x,a copy is taken to be an answer
 sc3-X140b,I just think so.,,,x,no detail from the card
+s01-W1,It looks nice.,,,x,"Review the evidence. Who made the photograph, or when was it made?"
+s01-W2,I like the park.,,,O,"Review the evidence. A relevant map, photograph or biography and one fact it gives about the place."
+s01-W3,I like bikes.,,,O,"Review the evidence. People carrying supplies need room to enter, or another group with a linked use."
+s01-W4,Europe in the Pacific.,,,A,Review the evidence. Both continents on land and the Pacific west of South America.
+s01-W5,Northern is my continent.,,,A,"Review the evidence. Tokyo is in Asia, northern and eastern. Cape Town is in Africa, southern and eastern. Mexico City is in North America, northern and western."
+s01-W6,2A,,,L,"Review the evidence. A2, with the star in the first column and second row from the bottom."
+s01-W7,"Yes, they are equally wet.",,,E,Review the evidence. No. Death Valley gets much less rain than the Great Smoky Mountains lowlands.
+s01-W8,Green means shelter.,,,B,"Review the evidence. Triangle for shelter, square for grove, circle with a cross for swings."
+s01-W9,Three steps.,,,D,Review the evidence. The approximate whole-bar count between the two marked public places on the teacher overlay.
+s01-W10,Door and shelf reversed.,,,L,Review the evidence. The door and shelf in their observed positions relative to each other.
+s01-W11,Everyone there is the same.,,,x,Review the evidence. They share a climate feature. Their people may differ.
+s01-W12,Northeast is a state.,,,F,"Review the evidence. Iowa is a state, Northeast a region, and the lake and mountains are physical features."
+s01-W13,Only the states touching ours.,,,S,"Review the evidence. Northeast or West 11, Midwest or Southeast 12, Southwest 4. Count every state once."
+s01-W14,West is a state.,,,F,"Review the evidence. Maine is a state, West a region, the river and lake physical features."
+s01-W15,Cape Cod is a bay.,,,F,"Review the evidence. Ohio and Maine are states, Midwest and West regions, Cape Cod and Chesapeake Bay physical features."
+s01-W17,People changed nothing.,,,Q,Review the evidence. People put in swings and a sandbox.
+s01-W18,Pond and fence.,,,P,Review the evidence. A fence could steer walkers away from the water or toward an opening.
+s01-W19,I like boats.,,,K,"Review the evidence. This ferry carries bicycles, supported by the photograph."
+s01-W20,The photo proves why the stand was built.,,,G,Review the evidence. The stop is shown. Travel is suggested. The purpose is unknown.
+s01-W21,I like mountains.,,,O,"Review the evidence. A relevant fact, such as where a pass lets a road cross hills."
+s01-W22,A map and a photograph.,,,K,Review the evidence. The map locates a bus stop and the photograph shows people waiting beside it.
+s01-P22-1,A square.,,,B,Review the evidence. The triangle.
+s01-P22-2,The top.,,,C,Review the evidence. The lower side.
+s01-P22-3,Three steps.,,,D,Review the evidence. About three bars.
+s01-P22-4,Georgia.,,,F,Review the evidence. Southeast.
+s01-P22-5,A river.,,,B,Review the evidence. A lake.
+s01-P22-6,4B,,,L,"Review the evidence. B4, the letter first."
+s01-P24-1,South.,,,C,Use the move card for C and compare the mark with the fresh case.
+s01-P24-2,Asia.,,,A,Use the move card for A and compare the mark with the fresh case.
+s01-P24-3,Maine is a region.,,,F,Use the move card for F and compare the mark with the fresh case.
+s01-P24-4,The town has a lake.,,,P,Use the move card for P and compare the mark with the fresh case.
+s01-P24-5,Everything changed.,,,R,Use the move card for R and compare the mark with the fresh case.
+s01-P24-6,The map and photo prove it.,,,K,Use the move card for K and compare the mark with the fresh case.

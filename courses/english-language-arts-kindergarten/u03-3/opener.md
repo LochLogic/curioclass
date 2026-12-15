@@ -9,11 +9,26 @@ credit: ours
 
 ## What the section does
 
-Days 89 to 94 ask who needs trees. The class hears a chant about a tree as a living thing, then a page about who depends on a tree, and records an animal and its need in three boxes. It then hears an oak and maple profile, makes notes that answer the class question, and turns two notes into information about an animal and a tree. Foundations hold short a, then short i, letters H to T and the words is and it.
+Days 89 to 94 ask who needs trees. The class hears a chant about a tree as a living thing, then a page about who depends on a tree, and records an animal and its need in three boxes. It then hears an oak profile and a first maple passage, makes notes that answer the class question, and turns two notes into information about an animal and a tree. Foundations hold short a, then short i, letters H to T and the words is and it.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit or, on check days, the observation groups. The foundations block holds sounds, letters, the day's words and the rotation. A child outside the six heard for the exit is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered.
+
+- Day 89. Topic uses boards. Foundations uses try it on the signal.
+- Day 90. Topic uses boards. Foundations uses try it on the signal.
+- Day 91. Topic uses boards. Foundations uses try it on the signal.
+- Day 92. Topic uses boards. Foundations uses try it on the signal.
+- Day 93. Topic uses boards. Foundations uses try it on the signal.
+- Day 94. Topic uses boards. Foundations uses try it on the signal.
+
+T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again.
+
+T2 takes six new children per day from 91 through 95. Observe joining at evidence. Use six private 30-second turns each. Ask what the reading is mostly about, then for two details. Invite a question about a tree user. Ask the detail question below. Read the unclear sentence, invite a request for clarification, then ask what the words mean. Accept an accurate restatement or point. Mark each response separately.
+
+Nest record, 06 page 3 on 91 and 94. Animals need trees. A nest rests in a fork. Branches support it. “What holds the nest?” Branches. “A nest has an egg in it. It is held by the branches.” Clarify that the nest is held. Held means supported.
+
+Oak record, 05a page 2 on 92 and 93. The topic is the oak. Acorns have caps and drop in fall. “When do acorns drop?” In fall. “An acorn has a cap. It drops in fall.” What drops? The acorn.
 
 ## The ideas, at an adult's level
 

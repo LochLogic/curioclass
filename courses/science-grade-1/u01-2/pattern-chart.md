@@ -4,7 +4,7 @@ course: science-grade-1
 unit: 1.2
 version: draft, not yet taught
 credit: ours
-teacher_note: On day 5 scribe the class comparison. Keep the dated paths alongside it for the station tests and the day 7 check.
+teacher_note: Use the day 5 signals to fill the chart. Draw the moon under both headings. Record when other stars are visible. Keep the shadow chart alongside it for day 6 and display both on day 7.
 ---
 # Class pattern chart
 

@@ -93,7 +93,7 @@ from_day,to_day,what,where,minutes,error,note
 93,94,s03-X93a,Reopen,5,C,"one repair, the more common of C, B and D: label the topic first"
 94,95,s03-X94bv2,Reopen,5,A,"one repair, the more common of A, B and D: join two notes with because or so"
 95,96,s03-X95bv2,Reopen,5,A,"one repair, the more common of A, B and D: trace the person, the resource and the arrow"
-96,97,s03-X96b,Reopen,5,AI,"one repair, the more common of E, B and AI: match each fact to its source"
+96,97,s03-X96b,Reopen,5,AI,Private return and retrieval only. Keep the original mark. Repair with the response group on day 101.
 97,101,s03-R97c,repair,5,C,"one repair on the animal piece, the more common of C and D: name the animal, then point to the card"
 98,101,s03-R98c,repair,5,D,one repair on the animal piece: point to the source sentence and set aside the unsupported part
 99,101,s03-R99b,repair,5,E,one repair: restate the question and choose the one answering card
@@ -103,15 +103,15 @@ from_day,to_day,what,where,minutes,error,note
 104,105,s03-X104a,Words,5,C,"one repair: name the tree on a label strip first, then the fact"
 105,106,s03-X105a,Words,5,AI,one repair: match the fact to its exact line and relabel the card
 106,108,s03-X106a,Return,5,B,one repair: reread the exact sentence and trace its object and action in each picture
-107,108,s03-R107a s03-R107b s03-R107cv2,Words,3,A,"one repair: lay two loose notes, a squirrel and a seed, and add the arrow with so"
-108,109,s03-X108a,Words,5,E,one repair: lay a new card and a gap picture and place the line that names who uses the tree
-109,110,s03-R109a s03-R109b s03-R109cv2,Return,3,A,"one repair, the more common of A and E: a bee note and a flower note joined by an arrow with so, or the line that names who uses the tree"
-111,112,s03-X111av2,Words,5,J,one repair: draw the named feature and point to it while speaking
-112,113,s03-X112a,Words,5,D,one repair: point to the source line and set aside the unsupported part
+107,108,s03-R107a s03-R107b s03-R107cv2,own,3,A,"one repair: lay two loose notes, a squirrel and a seed, and add the arrow with so"
+108,109,s03-X108a,Words,5,E,Private return and retrieval only. Keep the original mark. Repair with the response group on day 114.
+109,110,s03-R109a s03-R109b s03-R109cv2,Return,3,A,Private return and retrieval only. Keep the original mark. Repair with the response group on day 114.
+111,112,s03-X111av2,Words,5,J,Private return and retrieval only. Keep the original mark. Repair with the response group on day 114.
+112,113,s03-X112a,Words,5,D,Private return and retrieval only. Keep the original mark. Repair with the response group on day 114.
 113,114,s03-X113a,Return,5,J,one repair: draw the named feature and point to it while speaking
-114,115,s03-X114a,Words,5,D,one repair: check each note against its sticker card line
-115,116,s03-X115av2,Words,5,A,one repair: put a so arrow between the tree and the dependent and say the whole sentence
-116,117,s03-X116a,Words,5,E,one repair: restate who depends on the tree and choose the line that says it
+114,115,s03-X114a,Words,5,D,Private return and retrieval only. Keep the original mark. Repair with the response group on day 118.
+115,116,s03-X115av2,Words,5,A,Private return and retrieval only. Keep the original mark. Repair with the response group on day 118.
+116,117,s03-X116a,Words,5,E,Private return and retrieval only. Keep the original mark. Repair with the response group on day 118.
 117,118,s03-X117av2,Return,5,A,one repair: join the need and the dependent with two arrows and say how they go together
 107,111,s03-R107a s03-R107b s03-R107cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"
 109,111,s03-R109a s03-R109b s03-R109cv2,Words,1,F,"talk stickers go back with the notebooks: star, star with a dot, circle; partners say what the circle part adds on the collage page"

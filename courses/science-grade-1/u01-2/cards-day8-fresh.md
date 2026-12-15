@@ -3,27 +3,33 @@ piece: story
 course: science-grade-1
 unit: 1.2
 version: draft, not yet taught
-audience: teacher
 credit: ours
 ---
 # Fresh cards, day 8
 
-## Practice only
+Read the cues to the whole class. On the display draw four picture directions matching the feedback symbols. Everyone points to the matching row and signals its number. Check against the returned work and redirect mismatches.
 
-Say the records are invented for practice. Prepare three separate views. Cover each entire last picture. Read times and labels aloud. Keep the exit cards out of sight.
+- Path. Draw a finger tracing the sun pictures, then yarn following the moon pictures.
+- Daytime moon. Draw two daytime clocks beside the moons from the school and campsite.
+- Hidden stars. Draw an eye between the day and night records.
+- Evidence. Draw a pointing hand beside a row of records.
 
-**Sun, three minutes.** Draw a pond at left, a shed in the middle and a barn at right. Show the sun low over the pond, then high over the shed. Each child draws those looks and predicts the covered look in the sun row.
+## On your own
 
-**Moon, three minutes.** Draw swings at left, a slide in the middle and a fence at right. Show the moon high over the swings at seven in the morning and lower over the slide at nine. Each child draws both looks and predicts the covered eleven o'clock look in the moon row.
+Say these records are invented for practice. Show each card in turn. Keep the exits hidden. Have each child copy the first two positions and predict the third alone on the matching row. Scan all strips.
 
-**Stars, one minute.** Show a desert school on a clear dark night with stars, a bright day with none marked and another clear dark night with stars. Each child draws the covered sunny day in the last box.
+**Practice sun card.** A pond on the left, a shed in the middle, a barn on the right. Look one shows the sun low above the pond. Look two shows it high above the shed. Cover the entire third look.
 
-## Exit cards
+**Practice moon card.** A playground with swings on the left, a slide in the middle and a fence on the right. At 7 a.m. a pale moon is high above the swings. At 9 a.m. it is lower above the slide. Cover 11 a.m.
 
-Teacher master. Keep hidden until each prompt. Draw the pictures in the order given, with thick black lines, clock pictures and separate touch choices. Hide an entire missing view with a flap so its position gives nothing away. Read each prompt and its choices aloud. Each child touches or points, then signals the choice number on cue, counting from the left. Scan all hands before the next prompt. Accept equivalent symbols. Keep keys separate.
+**Practice star card.** A desert school's records show a clear dark night with stars, a sunny day with none visible and a clear dark night with stars. Cover the next sunny day. Everyone quietly says what it will show and signals together as on day 6. Scan the room before the exit.
 
-**Item s01-X8a.** Invented for practice. A sun strip shows a cornfield on the left, a tall pine in the middle and a train station on the right. At look one the sun is low above the cornfield. Look two is covered. Look three: the sun is lower above the train station. Touch where the sun was at look two. Cards: low above the cornfield; high above the tall pine; lower above the train station.
+## Exit ticket
 
-**Item s01-X8b.** Invented for practice. A card shows a pale moon high over a bridge at two in the afternoon. A girl says the moon is only out at night. What would you tell her? Touch one. Cards: the moon can be in the day sky; the moon is out only at night.
+Sketch each record and read the choices in order. Cover the whole missing look. Everyone touches a personal copy or signals the choice number together. Scan all 30 after each prompt. Return to the evidence for a missed choice and check the response again. All three are unscored.
 
-**Item s01-X8c.** Invented for practice. A hill-top station kept sky records: a clear dark night with stars marked, a clear day with nothing marked, and a clear dark night not drawn yet. Touch what the blank night shows. Cards: stars; no stars.
+**s01-X8a.** Invented for practice. A sun strip shows a cornfield on the left, a tall pine in the middle and a train station on the right. At look one the sun is low above the cornfield. Look two is covered. At look three the sun is lower above the train station. Touch where the sun was at look two. Cards: low above the cornfield; high above the tall pine; lower above the train station.
+
+**s01-X8b.** Invented for practice. A card shows a pale moon high over a bridge at two in the afternoon. A girl says the moon is only out at night. What would you tell her? Touch one. Cards: the moon can be in the day sky; the moon is out only at night.
+
+**s01-X8c.** Invented for practice. A hill-top station kept sky records: a clear dark night with stars marked, a clear day with nothing marked, and a clear dark night not drawn yet. Touch what the blank night shows. Cards: stars; no stars.

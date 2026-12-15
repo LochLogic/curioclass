@@ -8,7 +8,7 @@ credit: ours
 
 # Day 6 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. A hoop hits the same cardboard tube under matching conditions. Repeated faster rolls move it farther. Draft: "The faster hoop has more energy because fast means more energy." Strengthen this explanation with trial evidence and a transfer reason.
 

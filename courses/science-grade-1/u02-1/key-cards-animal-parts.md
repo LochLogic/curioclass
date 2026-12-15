@@ -10,4 +10,4 @@ credit: ours
 
 Not printed for children. Goes with cards-animal-parts.md.
 
-- The six part cards (day 13) / Sort by job (day 13): Key: ears and eyes sense; legs move; nostrils and mouth take in; scales cover. Scan all job numbers in heading order, then check individual sorts. The hare chain runs from gate click to ears to legs. Check every card before moving on to the next link.
+- The six part cards (day 13) / Sort by job (day 13): Key: ears and eyes sense; legs move; nostrils and mouth take in; scales cover. Nothing else is asked of the cards on the sort.
