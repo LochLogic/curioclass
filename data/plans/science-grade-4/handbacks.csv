@@ -210,29 +210,29 @@ from_day,to_day,what,where,minutes,error,note
 52,53,s03-P52-return,warm-up,0,,Written component feedback to everyone; no additional repair minutes.
 53,54,s03-P53-return,warm-up,0,,Written component feedback to everyone; no additional repair minutes.
 54,55,s03-P54-return,Collection,0,,Written component feedback to everyone; no additional repair minutes.
-58,59,s04-X58,response,0,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-61,62,s04-X61,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-63,64,s04-X63,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-67,68,s04-X67,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-68,69,s04-X68,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-69,70,s04-X69,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
+58,59,s04-X58,warm-up,0,,Return all papers with notes. Preserve originals.
+61,62,s04-X61,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+63,64,s04-X63,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+67,68,s04-X67,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+68,69,s04-X68,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+69,70,s04-X69,warm-up,5,,Address one gap from the channel explanation. Keep the practice revisions separate.
 70,73,s04-X70,Targeted repair,5,H,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-60,61,s04-P60-measure,Compare controls,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-65,70,s04-P65-retrieve s04-P65-measure,Feedback revision,7,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-66,70,s04-P66-revise s04-P66-records,Feedback revision,8,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-67,68,s04-P67-retrieve s04-P67-build s04-P67-cards,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-68,69,s04-P68-model s04-P68-photo,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-69,70,s04-P69-notes s04-P69-accounts,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
+60,61,s04-P60-measure,own,0,,Return all papers with notes. Preserve originals.
+65,70,s04-P65-retrieve s04-P65-measure,own,7,,Revise one assigned link beside the original in Feedback revision. Preserve all measurements.
+66,70,s04-P66-revise s04-P66-records,own,8,,Revise one assigned link beside the original in Feedback revision. Preserve all measurements.
+67,68,s04-P67-retrieve s04-P67-build s04-P67-cards,warm-up,0,,Return all papers with notes. Preserve originals.
+68,69,s04-P68-model s04-P68-photo,warm-up,0,,Return all papers with notes. Preserve originals.
+69,70,s04-P69-notes s04-P69-accounts,warm-up,0,,Return all papers with notes. Preserve originals.
 71,73,s04-E1-measure s04-E1-cause s04-E1-ice s04-E1-wind s04-E1-animal s04-E1-rain,Revision,10,C,"Return all records with feedback; preserve originals. Assessment revisions never change original scores. Error C is routed here with its causal-comparison feedback, not to the independent day 72 assessment."
 72,73,s04-E2-order s04-E2-match s04-E2-deform s04-E2-cut s04-E2-limit,Revision,10,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
 71,75,s04-E1-measure original individual practical record,Investigation audit,0,,Retain unchanged for course check; no new turn or second unit score.
-57,58,s04-P57-notice s04-P57-initial s04-P57-slow s04-P57-questions,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
-58,59,s04-P58-sort,response,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
-62,63,s04-P62-retrieve s04-P62-graph,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
-64,65,s04-P64-records,Explain,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
+57,58,s04-P57-notice s04-P57-initial s04-P57-slow s04-P57-questions,warm-up,0,,Return all papers with notes. Preserve originals.
+58,59,s04-P58-sort,warm-up,0,,Return all papers with notes. Preserve originals.
+62,63,s04-P62-retrieve s04-P62-graph,warm-up,0,,Return all papers with notes. Preserve originals.
+64,65,s04-P64-records,own,0,,Return all papers with notes. Preserve originals.
 70,73,s04-P70-consensus s04-P70-feedback,Targeted repair,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 73,74,s04-P73-revision s04-P73-change s04-P73-fresh s04-P73-rock s04-P73-land s04-P73-layer s04-P73-history s04-P73-ruler,Launch,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
-62,63,s04-P62-arrows,Return,0,,Return written feedback with other day 62 pages; retain original arrows.
+62,63,s04-P62-arrows,warm-up,0,,Return all papers with notes. Preserve originals.
 74,76,C-E74-band C-E74-float C-E74-create C-E74-compare C-E74-test C-E74-encode C-E74-decode C-E74-voice C-E74-question C-E74-predict,Revision,6,,Written component feedback read in Return feedback; revised evidence uses existing categories. No practical or portfolio rescore.
 75,76,C-E75-plan C-E75-measure C-E75-ice C-E75-move C-E75-life C-E75-history C-E75-match,Revision,7,,Written component feedback read in Return feedback; revised evidence uses existing categories. No practical or portfolio rescore.
 76,77,C-P76-wave C-P76-code C-P76-land C-P76-history C-P76-revise C-P76-fresh C-E76-record,opening,0,,Written formative return only; papers stay in folders. No repair minutes added to hook.
@@ -408,17 +408,17 @@ from_day,to_day,what,where,minutes,error,note
 116,117,s06-E3 s06-E3-limit s06-E4 s06-E4-limit,Return,3,,Both assessment days share five-minute feedback; retain original marks.
 94,95,s06-X94-model s06-P94 s06-P94-parts s06-P94-materials s06-P94-sort,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
 95,96,s06-P95 s06-P95-ready s06-P95-labels s06-P95-change s06-P94-link,Return,0,,"Return every listed written task and individual note, including Exit boxes and records from children not heard. Feedback shares the named repair time."
-57,58,s04-X57-model,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-59,60,s04-X59-plan,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-59,60,s04-P59-response s04-P59-plan s04-P59-baseline s04-X59-start,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-60,61,s04-X60-record,Compare controls,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-61,62,s04-P61-clay s04-P61-abrasion s04-X60-cause,Return,0,,Return all records with feedback; preserve originals. Assessment revisions never change original scores.
-62,63,s04-X62-graph,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-63,64,s04-P63-paper s04-X62-claim s04-XB62-process,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
-64,65,s04-X64,Explain,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-65,66,s04-X65-distance,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-66,67,s04-X66-model,Return,5,,"All papers returned with feedback, including children not heard. More than ten misses triggers named repair replacing rehearsal. Day 59 readiness response stays fixed."
-66,67,s04-X65-cause,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
+57,58,s04-X57-model,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+59,60,s04-X59-plan,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+59,60,s04-P59-response s04-P59-plan s04-P59-baseline s04-X59-start,warm-up,0,,Return all papers with notes. Preserve originals.
+60,61,s04-X60-record,own,5,,Use the returned slip in Compare controls. Gather the group needing support with repeated trials.
+61,62,s04-P61-clay s04-P61-abrasion s04-X60-cause,warm-up,0,,Return all papers with notes. Preserve originals.
+62,63,s04-X62-graph,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+63,64,s04-P63-paper s04-X62-claim s04-XB62-process,warm-up,0,,Return all papers with notes. Preserve originals.
+64,65,s04-X64,own,5,,During Explain use the more common D or E repair with the group. Others write evidence notes.
+65,66,s04-X65-distance,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+66,67,s04-X66-model,warm-up,5,,One common repair at most. Others use written feedback in individual work.
+66,67,s04-X65-cause,warm-up,0,,Return all papers with notes. Preserve originals.
 113,114,s06-X113,Return,10,,"Two common letters, five each; others use contrasts in Evidence retrieval."
 43,44,s03-X43 B,own,5,B,Error B on E43: the five-minute height/spacing move in the small group during On your own.
 13,15,s01-X13 and day 14 assessment gaps,On your own: station labels,12,,"Four independent parallel tasks at three minutes each, including feedback. With the previews, twenty minutes total."

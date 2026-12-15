@@ -5,7 +5,7 @@ unit: 7.2
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Show one strip at a time. An empty loop can stand for an empty group. Keep the partner strip covered.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Show one strip at a time. An empty loop can stand for an empty group. Keep the partner strip covered.
 exit: half
 ---
 # Day 125 picture slip

@@ -1,5 +1,6 @@
 ---
 piece: blank
+teacher_note: Give one next step. Scan each route signal before grouping. Point to the chart and recheck any mismatch.
 course: science-grade-2
 unit: 4.2
 version: draft, not yet taught
@@ -15,4 +16,10 @@ credit: ours
 <div style="margin-top:.1in">My next step (one): ______________________________</div>
 <div style="margin-top:.1in">I will try it with: ______________</div>
 </div>
-<div style="margin-top:.1in;font-size:90%">Teacher: write one next step for each child from the record sheet. Read it aloud. Use the marking scale: shown, shown with help, not yet seen.</div>
+
+Show your route.
+
+1. Pieces
+2. Shape or state
+3. Cooling
+4. Missing evidence

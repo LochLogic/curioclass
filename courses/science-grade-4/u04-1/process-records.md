@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 4.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 58. Show: mark the page. Check every response for sediment endpoint, follow the bend again.
 ---
 
 # Two labeled process records

@@ -35,5 +35,5 @@ ________________________________________________________________
 
 ## Handoff
 
-Send gaps to 63 Noncontact support, Sky support and Daylight support, ten minutes each.
+On day 63 form a new group for each ten-minute On your own block. Use the noncontact, sky and daylight rows in order. Allow three minutes to read, four to model and three for each child to respond alone.
 Missing results mean teach all three as new.

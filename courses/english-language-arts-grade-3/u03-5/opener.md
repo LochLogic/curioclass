@@ -13,7 +13,11 @@ For three days the class turns from comparing to recommending. Children prepare 
 
 ## How the days run
 
-Each day is 90 minutes. Day 98 teaches the parts of an opinion piece and runs a formal discussion: six groups of five meet at the teacher's table for five minutes each while the others write two reasons. Day 99 is a check: skills retrieval only, two printed passages with the books open, six comparison claims and one question, then a revision block for the day 97 recount. Day 100 returns the packet and studies a model review.
+Skills takes 30 minutes and Unit takes 60. On 98 six groups of five each get four minutes. Leave four minutes for changes and two for the final slips. Return the marked recount for independent revision on 99 and the packet on 100.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
 
 ## The ideas, at an adult's level
 
@@ -25,11 +29,11 @@ Each day is 90 minutes. Day 98 teaches the parts of an opinion piece and runs a 
 
 ## The errors, in plain words
 
-- **I:** Repeats the opinion as its reason. Repair: Explain what feature makes the recommendation sensible. 5 minutes, next day's opening repair.
-- **F:** Gives similarities without differences. Repair: Add a contrasting detail in each comparison dimension. 5 minutes, next day's opening repair.
-- **G:** Treats a single event as a theme. Repair: Explain what the event suggests beyond itself. 5 minutes, next day's opening repair.
-- **K:** Ends with an unrelated thought. Repair: Return the ending to the recommendation. 5 minutes, next day's opening repair.
-- **L:** Treats neat recopying as revision. Repair: Change one explanation in response to feedback. 5 minutes, next day's opening repair.
+- **I:** Repeats the opinion as its reason. Repair: Explain what feature makes the recommendation sensible. Use the next Unit warm-up or solo group.
+- **F:** Gives similarities without differences. Repair: Add a contrasting detail in each comparison dimension. Use the next Unit warm-up or solo group.
+- **G:** Treats a single event as a theme. Repair: Explain what the event suggests beyond itself. Use the next Unit warm-up or solo group.
+- **K:** Ends with an unrelated thought. Repair: Return the ending to the recommendation. Use the next Unit warm-up or solo group.
+- **L:** Treats neat recopying as revision. Repair: Change one explanation in response to feedback. Use the next Unit warm-up or solo group.
 
 ## Marking
 

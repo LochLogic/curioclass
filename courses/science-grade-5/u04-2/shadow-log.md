@@ -22,6 +22,8 @@ Clock convention: ______ Daylight-saving adjustment: ______
 Retry unclear once. Retain failed row; label any supplied fallback separately.
 Monthly records require same stick, site and sun time.
 
+Work alone after the shared reading.
+
 [[s04-P67-raw]]
 
 ________________________________________________________________
