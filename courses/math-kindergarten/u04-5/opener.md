@@ -14,7 +14,7 @@ Zero joining adds no member, so the total stays the same. One joining gives the 
 
 All totals and initial quantities stay within ten. No comparison problems, unknown-position equations, required counting on or algorithm. Both-addends-unknown work continues in unit 5; fluent within-five recall belongs to unit 8. Read all print aloud; children use pictures, objects, gestures, usual communication methods and paper marks, with no independent reading required.
 
-Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review Partner turns, Counting centers, Paper count-dot record and Return and repair with fresh square cases. Never use an earlier reserved check picture as a model.
+Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review the paper count-dot record with fresh square cases. Never use an earlier reserved check picture as a model.
 
 On day 81 put an empty mat beside a group of squares. Wait for the move. Then put a single square on the empty mat and let it join. Listen for the next counting word. On day 82 read a true equation in both orders. Moving the result to the other side of the equals sign does not reverse the action in the story.
 
@@ -24,9 +24,14 @@ On day 83 choose the first gap in each child’s record. Give one transfer card.
 
 Use the practice picture on the student page or its matching master in the practice print index. Give one copy only. Save the exit pictures for the check. Say “Invented for practice.” Rin moves objects. Never move children out of a group. Anyone may pass in public talk.
 
-In Partner turns, 15 pairs work at once for 45 seconds each way. For the eight-minute exit, take one minute to read the task and two for everyone to mark alone. Hear the six names in the record privately for 45 seconds each while others finish. Take the last half minute to collect. Keep unheard words separate from the evidence on paper.
+Open each teaching day with a count. Check every restart. Return the previous exit in Warm-up. Use one repair of at most five minutes. For more than ten matching errors guide the class, otherwise guide those flagged. Through day 78 take the five-minute retry with the group still needing it during On your own. From day 79 include the retry in Warm-up.
 
-Return the daily packet in Return and repair. Use ten minutes through day 78 and five on days 79 to 82. If more than ten children show the same error, guide the class. Otherwise guide one group while others revisit a familiar correction. On day 83 return the day 82 exit during Independent feedback application. Use earlier feedback only.
+On days 80 to 82 read for one minute. All mark alone for two. Then 15 pairs share for 45 seconds each way. Listen to one pair for talk. Collect all slips in 30 seconds. On day 83 return the packet in Independent feedback application.
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 81. Check for four after none and five after one.
+- Day 82. Check for minus for the tray and plus for joining.
 
 ## Error letters, in practice
 
@@ -44,8 +49,8 @@ Large adult-cut paper squares replace counters, drawn joined 5-frames replace pr
 
 ## Kept evidence and one child
 
-Collect the day 79 paper once. Allow ten minutes for the two stories, eight for the two tile pictures and two to collect. On day 80 revise only the familiar practice model before conferences. Keep all assessment notes covered.
+Collect the day 79 paper once. Allow ten minutes for the two stories, eight for the two tile pictures and two to collect. Day 80 revision covers practice only. Keep all assessment notes covered.
 
-Hear children 1 to 10 on day 80, 11 to 20 on day 81 and 21 to 30 on day 82. Use the original papers in order. Four turns of 45 seconds each take three minutes per child, leaving five of 35 minutes for pauses, changes and cleanup. Finish all four turns before giving any feedback. Return written cues privately for revision the next day. Keep corrected work private until all children have been heard. Close only eligible earlier work on day 83.
+Hear children 1 to 10 on day 80, 11 to 20 on day 81 and 21 to 30 on day 82. Use the original papers in order. Four turns of 45 seconds each take three minutes per child, leaving five of 35 On your own minutes. Use one for private cues, one for the group flagged by the exit and three for transitions and tidy. Children revise alone for four minutes after cues, pausing for any teacher turn. Finish all four turns before giving any feedback. Return written cues privately for revision the next day. Keep corrected work private until all children have been heard. Close only eligible earlier work on day 83.
 
 For one child, keep the paper record together on day 79. Hold just one conversation on day 80, with a turn for each side. Revise after written feedback. On day 83 use five minutes each for familiar work, revision and record review, ten for independent application and five to close.
