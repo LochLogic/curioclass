@@ -11,10 +11,14 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
+Use the Day 29 reading.
+
 Write a short poem giving another ordinary object a character through images and line breaks.
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________

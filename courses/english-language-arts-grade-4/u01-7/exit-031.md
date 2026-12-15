@@ -11,10 +11,14 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
-Draft an introduction explaining Leila's image to someone unfamiliar with Ben's notebook.
+Use the Day 31 reading.
 
-Response: ________________________________________
+Use the notes to introduce your poem and its inspiration to new listeners.
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________
+
+_________________________________________

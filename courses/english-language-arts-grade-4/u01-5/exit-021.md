@@ -11,10 +11,14 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
-Gather four details into two groups about Frost. Name what each group explains.
+Use the Day 21 reading.
 
-Response: ________________________________________
+Group evidence from both texts about two possible sources of Frost’s inspiration. Include a fact, exact quote and example, each with its source location.
 
-__________________________________________________
+Group 1 __________   _________________________________________
 
-__________________________________________________
+_________________________________________
+
+Group 2 __________   _________________________________________
+
+_________________________________________

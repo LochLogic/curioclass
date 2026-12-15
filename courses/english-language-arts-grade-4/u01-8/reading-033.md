@@ -4,19 +4,21 @@ course: english-language-arts-grade-4
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Release only with day 33 exit. Print in 14-point type, at most two sides. Preserve source punctuation and verse line breaks. Source g4-u1-01, October 5 commentary after opening verse, through left the poem open.
+teacher_note: Release only with day 33 exit. Print in 14-point type, at most two sides. Preserve source punctuation and verse line breaks. Source g4-u1-01, October 5 opening verse and the two readers through the end.
 ---
 # Day 33 reading
 
-I put space after argument  
-because the door seemed to wait.  
-I put space after ground  
-because the wedge did not move.  
-You said a reader might hear it differently.  
-That had not occurred to me.  
-I had imagined the page  
-was a set of instructions  
-that every voice would obey.  
+The door tries  
+its old argument.  
+
+The little yellow wedge  
+holds its ground.  
+
+Through the opening come  
+three wet backpacks,  
+a cart of paper,  
+Mina carrying something  
+with both hands.
 
 Omar read it fast.  
 The door sounded angry.  

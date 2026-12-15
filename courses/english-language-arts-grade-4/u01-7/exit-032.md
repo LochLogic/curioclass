@@ -11,10 +11,14 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
+Use the Day 32 reading.
+
 How did Dickinson's bird give Ben the idea for his hallway-light poem? Use a detail from each passage.
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________

@@ -21,7 +21,11 @@ Essay structure is opening, two aspect sections, and a related ending. Inspect o
 
 ## Word work
 
-Day 20 establishes schwa as an unstressed vowel sound whose spelling must be checked, using pencil. Day 22 establishes stress as a syllable given greater emphasis: photograph/photography shifts stress; nation/national does not. Day 31 teaches scrib/script as writing; day 37 teaches tract as pulling through tractor/traction, after assessment collection. Familiar patterns and affixes are retrieved with a brief explanation when prior teaching is uncertain. Keep day 29 probe words off earlier practice.
+Use skills-key.md privately before class. Cut skills-paper.md into practice, spelling and daily boxes. Keep the two spelling lines separate from both practice and the printed word. Read the whole practice set aloud. Check a doubtful spelling by guide words. For a missed blend, return to the first lost sound, then blend again. A second miss goes to the small group. Use the current log to choose three readers with unopened passages. Keep their first reads private.
+
+Return spelling and word boxes in the next teaching Word work. Return both days 33 and 34 in day 37 Feedback. Keep actual oral evidence separate from written divisions.
+
+Days 18 and 19 reserve Hughes paragraphs 1 and 2 respectively for three first reads each. On days 20 to 22 reserve paragraphs 3, 4 and 5 of the unchosen profile for different trios. Use only Williams for class modeling. Give only the authorized extracts from the other profiles. Day 20 offers Hughes or Rossetti for the folder. Keep Frost and Dickinson apart from that choice. For day 19 use the last three minutes of Skills partner rereading for the separate inference. Use extra-records-key.md privately.
 
 ## Errors and response
 
@@ -38,7 +42,7 @@ Return papers on dates in handbacks.csv. One earliest need receives five Opening
 
 ## Before class and materials
 
-Use exit-cards.md to select the daily reading leaf and matching half-sheet exit. Longer verse stays on its reading leaf, outside the half sheet. Print authorized reading leaves, current inspection cards, source tags, feedback sheet, lined folder pages, and record continuation. Teacher-only pieces: inspection-key.md and exit-key.md; section 1.6 also uses convention-key.md. Keep extra-records-key.md teacher-only too. Use u01-1/assessment-key.md for unit assessment components. Use administration.md and performance-figures.md in section 1.8 for the live scene. Read keys before class; keep them off student copies. Use pencils and dictionaries or a printed reference. A board replaces a projector. Paper figures replace performers. No visitor or recording is required.
+Print the current reading and half slip from exit-cards.md, inspection-cards.md and record.md. Keep inspection-key.md, exit-key.md and u01-1/assessment-key.md private. Set out pencils, folders, source tags and spelling references. Give sign.md for the unclear directions and quote-strips.md for the borrowed words. Keep extra-records-key.md private.
 
 ## Evidence, access and care
 

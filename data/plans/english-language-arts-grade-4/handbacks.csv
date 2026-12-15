@@ -93,7 +93,7 @@ from_day,to_day,what,where,minutes,error,note
 17,19,s01-A17-RF-purpose s01-A17-RF-phrasing s01-A17-RF-confirm,Word,0,,"Written feedback on actual due readers only, shared with existing returned work. Fill unheard evidence only in scheduled rotations."
 18,19,s01-P18-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 18,19,s01-R10,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
-18,19,s01-X18-2,Opening,5,,Return the independent student-page Exit box and half-sheet slip together with dated feedback. One earliest repair only; other needs use the existing workshop group.
+18,19,s01-X18-2,Opening,5,,Return both classifications privately. Repair one need using another case.
 19,20,finalized day 17 paragraph,Opening,0,,Return privately with current papers; retain component/support record.
 19,20,finalized s01-A17 paragraph,Opening,0,,Return the retained paragraph after day 19 judgment; no new sitting.
 19,20,s01-X19,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
@@ -138,16 +138,16 @@ from_day,to_day,what,where,minutes,error,note
 27,36,eligible revised essay/process and convention components,Folder,0,,Retained work scored outside instruction; no new writing sitting.
 28,29,s01-X28,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
 28,29,s01-P28-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
-28,30,s01-P28-folder,Share: Feedback,15,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+28,29,s01-P28-folder,Opening,0,,Return the dated plan privately before drafting. No score.
 29,30,poem draft and written feedback; reserved word probe feedback,Poem,0,S,"Poem revision fits existing 40-minute task. Pattern correction uses existing Word work, no additional screen."
 29,30,s01-A29-word oral decoding and word-part feedback,Word,5,H,"Correction/extension uses existing ten-minute Word work, no extra screen. Remaining oral samples only in existing rotations."
-29,30,s01-P29-folder,Share: Feedback,15,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+29,30,s01-P29-folder,Poem,0,,Return the draft with day 29 written feedback before independent revision.
 29,31,s01-X29,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
 29,31,s01-P29-1 s01-P29-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 29,31,s01-A29-word pending actual decoding,Independent,5,,"Hear children 6 to 10, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
-29,32,s01-A29-word pending actual decoding,Word,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
+29,32,s01-A29-word pending actual decoding,Choice,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
 29,33,s01-A29-word pending actual decoding,Independent,5,,"Hear children 16 to 20, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
-29,34,s01-A29-word pending actual decoding,Word,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
+29,34,s01-A29-word pending actual decoding,Independent,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
 29,37,s01-A29-word pending actual decoding,Independent,5,,"Hear children 26 to 30, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
 30,31,s01-A30 poem and corrected s01-A29-word samples,Opening,0,,Judge eligible retained revision after class; missing probe hearings only in existing reading rotations.
 30,31,s01-A30-process,Opening,0,,Return or retain with the existing revised product route; component adds no new sitting. Judge only after earlier written feedback and independent revision.
@@ -155,18 +155,18 @@ from_day,to_day,what,where,minutes,error,note
 31,32,s01-X31,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
 31,32,s01-P31-1 s01-P31-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 31,32,s01-R12,Opening,0,,"Return with the existing exit feedback; observed oral samples only, others remain pending."
-31,32,new first-hearing s01-A29-word notes,Word,5,H,Only newly heard children independently correct before any judgment. Existing ten-minute block; no new hearing.
-31,32,s01-A29-word later-group written feedback,Word,0,,Shares the existing five-minute new first-hearing s01-A29-word notes correction route in Word work; no additional duty. Retain actual written feedback and independent oral correction.
-31,34,s01-P31-folder,Share: Feedback,6,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+31,32,new first-hearing s01-A29-word notes,Independent,5,H,Hear children 6 to 10 retry privately in minutes 1 to 5 of Independent reading and Word work.
+31,32,s01-A29-word later-group written feedback,Independent,0,,Shares the existing five-minute new first-hearing s01-A29-word notes correction route in Word work; no additional duty. Retain actual written feedback and independent oral correction.
+31,32,s01-P31-folder,Opening,0,,Private return with existing feedback. Keep drafts unjudged. Record only speech actually heard.
 32,33,s01-X32 s01-P32-1 s01-P32-folder,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
 32,33,s01-P32-1,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 32,33,explanation draft and source/visual plan,Finish,0,,"Teacher prepares feedback after 33, ready before 34."
 32,33,s01-P32-listen actual rehearsal notes and all source notes,Opening,0,,Return unjudged notes with X32; paper cannot prove unheard speech. Other children have later scheduled discussion turns.
-32,33,s01-A29-word later-group written feedback,Word,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
+32,33,s01-A29-word later-group written feedback,Independent,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
 33,34,presentation version and written feedback,Presentation,0,S,Revise in existing 25-minute revision part. Retain eligible version for day 36.
 33,34,discussion preparation and actual observed components with feedback,Presentation,0,,Revised preparation retained with day 33 exchanges for D38b; paper never proves speech.
-33,34,s01-A29-word later-group written feedback,Word,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
-33,34,s01-P33-folder s01-P33-talk,Share: Feedback,6,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+33,34,s01-A29-word later-group written feedback,Independent,5,,"Return actual written decoding feedback in existing Word work. Hear any needed independent correction within this part, replacing optional familiar-pattern samples. No presumed speech; no new full-class screen. Score only eligible corrected evidence."
+33,37,s01-P33-talk,Feedback,0,,Return actual discussion observations privately.
 33,37,s01-X33,Feedback,0,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
 33,37,s01-P33-1,Feedback,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 34,36,s01-A34a retained presentation revision,Folder,0,S,Outside-instruction audit of feedback-eligible revision; no added sitting.
@@ -184,7 +184,7 @@ from_day,to_day,what,where,minutes,error,note
 37,38,"revised day 34/35/36 responses, eligible prepared talk/role notes and folder",Feedback,0,,Finalize reading corrections after class day 38; live presentation judged only from scheduled actual observations.
 37,38,s01-P37-1,Feedback,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 37,38,s01-A29-word later-group written feedback,Independent,5,,Hear five actual independent corrections within twenty Independent reading minutes. Word work retains its root retrieval. Score only eligible revised evidence after the actual turn.
-37,38,s01-R37-folder s01-R37-talk s01-F37-direction s01-F37-source s01-F37-form s01-F37-meaning s01-F37-teller s01-F37-role s01-F37-sentence s01-F37-link s01-F37-end s01-R37-priority,Share: Feedback,15,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+37,38,s01-R37-folder s01-R37-talk s01-F37-direction s01-F37-source s01-F37-form s01-F37-meaning s01-F37-teller s01-F37-role s01-F37-sentence s01-F37-link s01-F37-end s01-R37-priority,Feedback,0,,Private return with existing feedback. Keep drafts unjudged. Record only speech actually heard.
 38,39,unit 1 finalized end-component/support record and dated folder,Notebook,0,,Return with the existing written next step during Notebook. No added oral turn or extra repair lesson.
 38,39,s01-P38-1,Notebook,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
 38,40,Unit 1 discussion and presentation record,Formal,0,,Use its actual component evidence to set the first discussion repair.
@@ -425,3 +425,49 @@ from_day,to_day,what,where,minutes,error,note
 155,159,s04-X155 s04-X155-time s04-X155-dialogue,repair,2,,"Return all marks together in the requested later slot. On a different source, repair one source detail, time cue or invented-dialogue label per child."
 155,159,unjudged narrative comment,repair,2,,Read one teacher comment and mark a place to improve in the retained own scene.
 156,159,"s04-J1 release, language and retained evidence s04-J1-release s04-J1-grouping s04-J1-terms s04-J1-evidence-term s04-J1-spelling s04-J1-spelling-second s04-J1-portfolio s04-J1-portfolio-extended",repair,4,,Return privately after the cold checks. Use the requested Return and repair slot for one priority. Do not infer technology or oral evidence that is missing. Return each pair of marks with its original work in this single route.
+18,19,s01-P18-spell1 s01-P18-spell2 s01-P18-parts s01-P18-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+19,20,s01-P19-spell1 s01-P19-spell2 s01-P19-parts s01-P19-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+20,21,s01-P20-spell1 s01-P20-spell2 s01-P20-parts s01-P20-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+21,22,s01-P21-spell1 s01-P21-spell2 s01-P21-parts s01-P21-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+22,23,s01-P22-spell1 s01-P22-spell2 s01-P22-parts s01-P22-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+23,24,s01-P23-spell1 s01-P23-spell2 s01-P23-parts s01-P23-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+24,25,s01-P24-spell1 s01-P24-spell2 s01-P24-parts s01-P24-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+25,26,s01-P25-spell1 s01-P25-spell2 s01-P25-parts s01-P25-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+26,28,s01-P26-spell1 s01-P26-spell2 s01-P26-parts s01-P26-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+28,29,s01-P28-spell1 s01-P28-spell2 s01-P28-parts s01-P28-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+29,31,s01-P29-spell1 s01-P29-spell2 s01-P29-parts s01-P29-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+31,32,s01-P31-spell1 s01-P31-spell2 s01-P31-parts s01-P31-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+32,33,s01-P32-spell1 s01-P32-spell2 s01-P32-parts s01-P32-sense,Word,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+33,37,s01-P33-spell1 s01-P33-spell2 s01-P33-parts s01-P33-sense,Feedback,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+34,37,s01-P34-spell1 s01-P34-spell2 s01-P34-parts s01-P34-sense,Feedback,0,,Give private written notes with the scheduled return. Confirm a suspected substitution in actual reading.
+18,19,s01-K18-3,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+24,25,s01-K24-1 s01-K24-2 s01-K24-3,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+27,28,s01-K27-1 s01-K27-2,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+28,29,s01-F28-1 s01-K28-1 s01-K28-2,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+29,31,s01-K29-1,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+31,32,s01-F31-1 s01-K31-1,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+32,33,s01-F32-1 s01-K32-1,Opening,0,,Return checked choices privately with the scheduled notes. No additional group.
+34,37,s01-K34,Feedback,0,,Return checked choices privately with the scheduled notes. No additional group.
+37,38,s01-F37-degree,Feedback,0,,Return checked choices privately with the scheduled notes. No additional group.
+18,19,s01-W18 s01-K18-1 s01-K18-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+19,20,s01-W19 s01-K19-1 s01-K19-2 s01-K19-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+20,21,s01-W20 s01-K20-1 s01-K20-2 s01-K20-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+21,22,s01-W21 s01-K21-1 s01-W21-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+22,23,s01-W22 s01-K22-1 s01-K22-2 s01-K22-3 s01-W22-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+23,24,s01-W23 s01-K23-R1 s01-K23-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+24,25,s01-W24 s01-K24-R1 s01-K24-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+25,26,s01-W25 s01-K25-R1 s01-K25-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+26,28,s01-W26-1 s01-W26-2 s01-K26-R1 s01-K26-R2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+27,28,s01-W27-1 s01-W27-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+28,29,s01-W28 s01-W28-2 s01-W28-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+29,31,s01-W29-1,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+30,31,s01-W30-1,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+31,32,s01-W31 s01-W31-2 s01-W31-3,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+32,33,s01-W32 s01-W32-2,Opening,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+33,37,s01-W33,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+34,37,s01-W34,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+35,37,s01-W35,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+36,37,s01-W36,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+37,38,s01-W37 s01-W37-affix s01-W37-review,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+38,39,s01-W38,Notebook,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
+33,34,s01-P33-folder,Presentation,0,,Return the dated presentation copy and day 33 written feedback before revision. No score for the draft.

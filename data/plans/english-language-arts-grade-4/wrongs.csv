@@ -353,24 +353,24 @@ s01-P26-listen,I did not listen.,,,M,Actual observed evidence only.
 s01-F28-1,Recopy things neatly.,,,S,Unjudged instruction or folder work; use this fault for feedback only.
 s01-K28-1,Both endings always mean the same thing.,,,E,Unjudged instruction or folder work; use this fault for feedback only.
 s01-K28-2,A paragraph telling events identifies drama.,,,E,Unjudged instruction or folder work; use this fault for feedback only.
-s01-P28-folder,Only a tidy title with no plan.,,,S,Unjudged instruction or folder work; use this fault for feedback only.
+s01-P28-folder,Only a tidy title with no plan.,,,S,Possible feedback only. Do not judge the draft or enter a letter. Check only that work is available.
 s01-W28-2,The main stress stays on the first syllable in both.,,,H,Unjudged instruction or folder work; use this fault for feedback only.
 s01-W28-3,Keep pensul without checking.,,,X,Unjudged instruction or folder work; use this fault for feedback only.
-s01-P29-folder,"Only recopy the title, without developing the subject.",,,S,Unjudged instruction or folder work; use this fault for feedback only.
+s01-P29-folder,"Only recopy the title, without developing the subject.",,,S,Possible feedback only. Do not judge the draft or enter a letter. Check only that work is available.
 s01-W29-1,Read appear for disappear.,,,H,Unjudged instruction or folder work; use this fault for feedback only.
 s01-K29-1,B.,,,U,Unjudged instruction or folder work; use this fault for feedback only.
 s01-W30-1,Read appear for disappear.,,,H,Unjudged instruction or folder work; use this fault for feedback only.
 s01-F31-1,That stuff.,,,Q,Unjudged instruction or folder work; use this fault for feedback only.
 s01-K31-1,Neither speed nor clear words affects understanding.,,,AM,Unjudged instruction or folder work; use this fault for feedback only.
-s01-P31-folder,"Begin It came from that, without naming anything.",,,AE,Unjudged instruction or folder work; use this fault for feedback only.
+s01-P31-folder,"Begin It came from that, without naming anything.",,,AE,Possible feedback only. Do not judge the draft or enter a letter. Check only that work is available.
 s01-W31-2,Read script instead of scribble.,,,H,Unjudged instruction or folder work; use this fault for feedback only.
 s01-W31-3,Keep inscripshun without checking.,,,X,Unjudged instruction or folder work; use this fault for feedback only.
 s01-F32-1,An unrelated lunch.,,,AE,Unjudged instruction or folder work; use this fault for feedback only.
-s01-P32-folder,Invent a source detail and call it a fact.,,,O,Unjudged instruction or folder work; use this fault for feedback only.
+s01-P32-folder,Invent a source detail and call it a fact.,,,O,Possible feedback only. Do not judge the draft or enter a letter. Check only that work is available.
 s01-P32-listen,Describe an unrelated event without explaining a writing choice.,,,AC,Unjudged instruction or folder work; use this fault for feedback only.
 s01-W32-2,Keep inscripshun after checking.,,,AL,Unjudged instruction or folder work; use this fault for feedback only.
 s01-K32-1,A.,,,T,Unjudged instruction or folder work; use this fault for feedback only.
-s01-P33-folder,Invent a source detail.,,,O,Cold-solved contrast; targets error O.
+s01-P33-folder,Invent a source detail.,,,O,Possible feedback only. Do not judge the draft or enter a letter. Check only that work is available.
 s01-W34,Skip the middle syllable.,,,H,Cold-solved contrast; targets error H.
 s01-K34,A.,,,T,Cold-solved contrast; targets error T.
 s01-W35,Repeat.,,,H,Cold-solved contrast; targets error H.
@@ -444,7 +444,7 @@ s01-X33,The teacher orders a new ending.,,,O,This response misses the named comp
 s01-X33,He changes because every poem must rhyme.,,,A,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X18-1,She kept writing because a prize made her famous.,,,A,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X22-2,Although the second stanza uses quick commands.,,,T,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
-s01-X26-2,Garden tools finish the explanation of the woods.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
+s01-X26-2,It works just because both mention the horse.,,,R,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-K20-1,He stopped writing before he practiced medicine.,,,O,Misses the named supplied-fault inspection or familiar-pattern reading. Use a different taught case for a repair.
 s01-K21-1,He earned a music degree.,,,O,Misses the named supplied-fault inspection or familiar-pattern reading. Use a different taught case for a repair.
 s01-K23-R1,"Yes, returning to Rutherford is a poem feature.",,,N,Misses the named supplied-fault inspection or familiar-pattern reading. Use a different taught case for a repair.
@@ -1039,3 +1039,63 @@ s01-P16-spell1,kindergarte,,,AL,Check the entire letter sequence.
 s01-P16-spell2,supermarke,,,AL,Check the entire letter sequence.
 s01-P16-parts,educatio,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
 s01-P16-sense,a vacation,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P18-spell1,abilit,,,AL,Check the entire letter sequence.
+s01-P18-spell2,deliver,,,AL,Check the entire letter sequence.
+s01-P18-parts,equalit,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P18-sense,a race,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P19-spell1,communit,,,AL,Check the entire letter sequence.
+s01-P19-spell2,operatio,,,AL,Check the entire letter sequence.
+s01-P19-parts,communicat,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P19-sense,hide every idea,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P20-spell1,independen,,,AL,Check the entire letter sequence.
+s01-P20-spell2,dictionar,,,AL,Check the entire letter sequence.
+s01-P20-parts,undercove,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P20-sense,in plain view,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P21-spell1,afrai,,,AL,Check the entire letter sequence.
+s01-P21-spell2,agai,,,AL,Check the entire letter sequence.
+s01-P21-parts,aliv,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P21-sense,asleep,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P22-spell1,sala,,,AL,Check the entire letter sequence.
+s01-P22-spell2,tun,,,AL,Check the entire letter sequence.
+s01-P22-parts,aren,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P22-sense,only a letter,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P23-spell1,lesso,,,AL,Check the entire letter sequence.
+s01-P23-spell2,reaso,,,AL,Check the entire letter sequence.
+s01-P23-parts,cotto,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P23-sense,a hard metal,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P24-spell1,thankfu,,,AL,Check the entire letter sequence.
+s01-P24-spell2,joyfu,,,AL,Check the entire letter sequence.
+s01-P24-parts,peacefu,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P24-sense,noisy and busy,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P25-spell1,norma,,,AL,Check the entire letter sequence.
+s01-P25-spell2,peda,,,AL,Check the entire letter sequence.
+s01-P25-parts,peta,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P25-sense,the root,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P26-spell1,musi,,,AL,Check the entire letter sequence.
+s01-P26-spell2,musica,,,AL,Check the entire letter sequence.
+s01-P26-parts,regiona,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P26-sense,about time alone,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P28-spell1,natura,,,AL,Check the entire letter sequence.
+s01-P28-spell2,photograph,,,AL,Check the entire letter sequence.
+s01-P28-parts,photographer,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P28-sense,repair shoes,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P29-spell1,electri,,,AL,Check the entire letter sequence.
+s01-P29-spell2,electrica,,,AL,Check the entire letter sequence.
+s01-P29-parts,electricit,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P29-sense,erase time,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P31-spell1,inscribe,,,AL,Check the entire letter sequence.
+s01-P31-spell2,scribble,,,AL,Check the entire letter sequence.
+s01-P31-parts,manuscrip,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P31-sense,a printed price,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P32-spell1,scribble,,,AL,Check the entire letter sequence.
+s01-P32-spell2,script,,,AL,Check the entire letter sequence.
+s01-P32-parts,description,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P32-sense,page numbers alone,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P33-spell1,scribblin,,,AL,Check the entire letter sequence.
+s01-P33-spell2,describin,,,AL,Check the entire letter sequence.
+s01-P33-parts,unscripte,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P33-sense,reading every prepared word,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
+s01-P34-spell1,prescribe,,,AL,Check the entire letter sequence.
+s01-P34-spell2,scripte,,,AL,Check the entire letter sequence.
+s01-P34-parts,subscriptio,,,H,Accept other defensible divisions. Confirm apparent omissions orally. Paper alone cannot establish decoding.
+s01-P34-sense,one loose page,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.

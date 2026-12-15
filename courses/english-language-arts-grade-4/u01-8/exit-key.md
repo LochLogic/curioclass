@@ -13,11 +13,12 @@ For X33, give the separate reading-033.md leaf with the half slip for the first 
 
 ## s01-X33
 
-Source: g4-u1-01, October 5 commentary after opening verse, through left the poem open.
-
-Shape: Explain an actual reading-to-reconsideration connection with located evidence.
+October 5 opening through with both hands, then Omar read it fast through would have done with the door
 
 Omar points to argument as the source of anger. Ben questions that word and leaves the poem open. Leila's patient wedge is another supported influence. The passage supplies reconsideration, not a completed rewrite.
 
-- O: The teacher orders a new ending.
-- A: He changes because every poem must rhyme.
+Omar points to argument as the source of anger. Ben questions that word and leaves the poem open. | The teacher orders a new ending.
+
+O • The teacher orders a new ending.
+
+A • He changes because every poem must rhyme.
