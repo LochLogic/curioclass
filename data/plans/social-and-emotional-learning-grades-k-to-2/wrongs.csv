@@ -32,3 +32,10 @@ s01-X8b,No tape.,,,K,The child describes the need and leaves the request implici
 s01-X8c,Mimes dancing alone.,,,H,The child mixes up an interest and a group.
 s01-X8d,I'm playing now.,,,A,The other player has no chance to answer a request.
 s01-X8e,You're nice.,,,N,A judgment replaces the deed.
+s01-P1-1,They could both talk and still hear every word.,,,C,The overlap cuts off part of the song.
+s01-P2-1,She says the zipper won’t move.,,,K,The words describe the zipper without asking for action.
+s01-P3-1,Ding over the puppet’s words.,,,C,The response overlaps the holder’s voice.
+s01-P4-1,No chalk.,,,K,Only names the problem.
+s01-P4-2,It tells us which class she is in.,,,x,A shared interest alone cannot identify a class.
+s01-P5-1,Mimes drumming alone.,,,H,The interest alone does not show classmates.
+s01-P5-2,You’re nice.,,,N,General praise leaves out the action.
