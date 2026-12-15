@@ -11,6 +11,7 @@ credit: ours
 We are asking what maps tell us and what they leave out.
 Children will read keys, compare views, measure map distances and use a globe grid.
 We will learn from named Native nations' present-day government pages.
+Everyone shows a first answer, works alone and then compares map details.
 Some people, local places and journeys in our examples are made up.
 
 An optional activity: draw a made-up park with a key and north arrow.
@@ -25,6 +26,7 @@ School rules still apply.
 Preguntamos qué muestran los mapas y qué información omiten.
 Leeremos claves, compararemos vistas, mediremos distancias y usaremos una cuadrícula del globo.
 Aprenderemos con páginas actuales de los gobiernos de naciones indígenas nombradas.
+Cada estudiante muestra una respuesta, trabaja a solas y luego compara detalles del mapa.
 Algunas personas, lugares y viajes de los ejemplos son inventados.
 
 Actividad opcional: dibujen un parque inventado con una clave y una flecha del norte.

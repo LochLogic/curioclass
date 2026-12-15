@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Mark your idea on the wagon.
+teacher_note: Read the question aloud. Collect each child’s own slip. Give this cue. Mark your idea on the wagon.
 ---
 # Day 53 wagon
 

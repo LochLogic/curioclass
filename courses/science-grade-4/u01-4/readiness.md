@@ -8,6 +8,8 @@ credit: ours
 
 # Next-unit readiness: day 15
 
+Keep covered until the final part. Work alone.
+
 Invented for practice. Identical cloth squares start equally cool. One stays in sunlight; one stays shaded. Compare them after the same time. Predict which warms more, using a sunlight reason.
 
 <pre>A. Identical cloth square in direct sunlight.

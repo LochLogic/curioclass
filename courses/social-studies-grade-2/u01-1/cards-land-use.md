@@ -15,20 +15,20 @@ Three invented maps. Say first: "We made these maps for our class. The places ar
 
 **Teacher says:** "People ___ the ___ so ___": people dug a ditch from the stream so water reaches the field.
 
-## Map 2: Riverbend Park (pairs work, with a written label)
+## Map 2: Riverbend Park (On your own, with a written label)
 
-**Picture:** A park beside a river that bends. A walking path runs along the bank. A mowed field is drawn beside the path, and a small pond is drawn inside a low ring of earth. The key: a dotted line is a path; a circle with a wave is a pond; a grid is a field. A rose and a scale bar.
+**Picture:** A park beside a river that bends. A walking path runs along the bank. A mowed field is drawn beside the path, and a small pond is drawn inside a low ring of earth. The key: a dotted line is a path; a circle with a wave is a pond; a grid is a field. A rose with north up and a scale bar labeled one box for five steps.
 
 **Written label (day 5, item s01-P5-1):** write one word beside one place that people made or changed, such as path or pond, or draw what they did there. The card stays in the folder.
 
-## Map 3: Lowfield (pairs work)
+## Map 3: Lowfield (On your own)
 
-**Picture:** A flat field beside a creek. A raised bank is drawn beside the creek as a thick line with small marks, and a row of small houses sits farther from the water. The key: a thick line with marks is a raised bank; a wave is a creek; a small square is a house. No one is hurt; the made-up town is dry.
+**Picture:** A flat field beside a creek. A raised bank is drawn beside the creek as a thick line with small marks, and a row of small houses sits farther from the water. The key: a thick line with marks is a raised bank; a wave is a creek; a small square is a house. North points right. One scale box is ten paces. No one is hurt, the made-up town is dry.
 
 ## Warm-up repair cards (item 4, land and water)
 
-A fresh paper map of a hillside with a stream running down it. Pairs trace the stream with one color and the land beside it with another, then find a second example on Riverbend Park.
+A fresh paper map of a hillside with a stream running down it. Children trace the stream and hatch the dry land, then find a second example on Riverbend Park.
 
 ## For the teacher
 
-Ask each pair for one way people use or change the land or water and which map part told them. Pip says "There is a creek"; beside it, "People built a raised bank beside the creek."
+After both individual records, partners compare one way people use or change the land or water and which map part told them. Pip says "There is a creek"; beside it, "People built a raised bank beside the creek."

@@ -13,7 +13,11 @@ Days 107 to 110 are the research talks. Each child says a question, points to a 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. On days 107, 109 and 110 the topic block is an observation block: two groups of five at the teacher table, about two minutes a child, while the others draw a collage plan sheet. Day 108 has a five-minute exit with six children heard. A child outside the heard group is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On 107, 109, 110, use the assessment schedule without an extra exit. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered. On 110, 111, 112, 113, 115 and 116 use five new private F1 turns of three minutes. Allow two minutes to read Ben in the Hut alone and locate the mud sentence. Allow half a minute each for spelling bed and sun as a pair and comparing pen with pin. Cover all materials between turns.
+
+- Day 108. Topic uses boards. Foundations uses try it on the signal.
+
+On 107, 109 and 110 consult the kept evidence first. Hear at most five gaps per date for two minutes each. Day 108 uses the small group for the missing link while each child draws a new note.
 
 ## The ideas, at an adult's level
 

@@ -10,8 +10,8 @@ credit: ours
 A notebook page used from day 83 and again on days 85 and 87.
 
 - A large drawing box at the top.
-- Under it, one label line. The teacher writes the label the child says (the topic name).
-- Under that, one dictation line. The teacher writes one fact the child says from the reading.
+- Under it, one label line. Each child tries a name in letters or uses a picture label.
+- Under that, one dictation line. The child draws one fact and points to its line. Record any dictation without supplying a fact. Keep both versions.
 - At the foot, a small box marked with a book picture for a sticker or a drawn mark showing which reading the fact came from.
 
 Child: Name ______________________

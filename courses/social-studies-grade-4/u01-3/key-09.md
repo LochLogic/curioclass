@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Check all Ontario endpoints and Yukon edits in turn. Revisit the index or reference and recheck.
+
+**Exit ticket.** Give each child the indexed inset and a separate half slip. Collect both.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 9

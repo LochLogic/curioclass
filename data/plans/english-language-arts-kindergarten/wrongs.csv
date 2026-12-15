@@ -866,3 +866,34 @@ s02-X70F,/d/,,,N,A different initial sound was given.
 s02-X71F,/z/,,,N,A different initial sound was given.
 s02-X72F,/s/,,,N,A different initial sound was given.
 s02-X73F,/v/,,,N,A different initial sound was given.
+s03-X80F,/s/,,,x,Listen again for the two letters representing one sound.
+s03-X81F,/t/,,,x,Listen again for the two letters representing one sound.
+s03-X82F,/k/,,,x,Listen again for the two letters representing one sound.
+s03-X83F,/sh/,,,x,Listen again for the two letters representing one sound.
+s03-X84F,Rebuilds do sound by sound.,,,S,Remap the remembered part and reread in a sentence.
+s03-X85F,rim,,,U,Reread the middle letter with its short sound.
+s03-X88F,yim,,,U,Reread the middle letter with its short sound.
+s03-X89F,pid,,,U,Reread the middle letter with its short sound.
+s03-X90F,Rebuilds has sound by sound.,,,S,Remap the remembered part and reread in a sentence.
+s03-X91F,ram,,,U,Reread the middle letter with its short sound.
+s03-X92F,tan,,,U,Reread the middle letter with its short sound.
+s03-X93F,dap,,,U,Reread the middle letter with its short sound.
+s03-X94F,rab,,,U,Reread the middle letter with its short sound.
+s03-X95F,Rebuilds it sound by sound.,,,S,Remap the remembered part and reread in a sentence.
+s03-X96F,gam,,,U,Reread the middle letter with its short sound.
+s03-X100F,Rebuilds his sound by sound.,,,S,Remap the remembered part and reread in a sentence.
+s03-X101F,pap,,,U,Reread the middle letter with its short sound.
+s03-X102F,cat,,,U,Reread the middle letter with its short sound.
+s03-X103F,rad,,,U,Reread the middle letter with its short sound.
+s03-X104F,lat,,,U,Reread the middle letter with its short sound.
+s03-X105F,sab,,,U,Reread the middle letter with its short sound.
+s03-X106F,Rebuilds for sound by sound.,,,S,Remap the remembered part and reread in a sentence.
+s03-X108F,rad,,,U,Reread the middle letter with its short sound.
+s03-X111F,Rebuilds by sound by sound.,,,S,Remap the remembered part and reread in a sentence.
+s03-X112F,vin,,,U,Reread the middle letter with its short sound.
+s03-X113F,hag,,,U,Reread the middle letter with its short sound.
+s03-X114F,wab,,,U,Reread the middle letter with its short sound.
+s03-X115F,sid,,,U,Reread the middle letter with its short sound.
+s03-X116F,Rebuilds will sound by sound.,,,S,Remap the remembered part and reread in a sentence.
+s03-X117F,vee,,,T,Gives the letter name.
+s03-X118F,The mop on a van.,,,B,The picture shows the wrong action or place.

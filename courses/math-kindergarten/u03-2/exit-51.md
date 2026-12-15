@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. As you name it, mark sides that go together.
+teacher_note: Read the question aloud. Collect each child’s own slip. Prepare silently, then give the name or sign privately as you point to your marks. Mark sides that go together first.
 ---
 # Day 51 picture
 

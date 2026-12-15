@@ -10,13 +10,15 @@ credit: All ours.
 
 Read every student prompt aloud. Use shown, shown with help, not yet seen. An unheard name or explanation remains not yet seen, even if paper is correct. Record motor or communication access separately from mathematical help. Never print these answers on a child card.
 
+Check every response in Together before moving on. Collect one independent exit per child. Judge the visible response separately from any words or methods actually observed. Use the next teaching Warm-up for one priority repair. Day 62 exits wait for day 64 Centers.
+
 ## s03-X57, day 57
 
 Draw the shape I built.
 
 Answer: Recognizable closed six-sided outline with two long/four shorter edges matching built irregular frame.
 
-Look for: Observe six freehand drawings. Look for a closed six-sided boundary with two opposite longer edges. Allow approximate lengths and changes of orientation. | Shape: Copy complete unfamiliar built boundary onto blank paper; practice finishes partial dotted drawings, never whole-shape copying.
+Look for: Check every freehand drawing. Look for a closed six-sided boundary with two opposite longer edges. Allow approximate lengths and changes of orientation. | Shape: Copy complete unfamiliar built boundary onto blank paper; practice finishes partial dotted drawings, never whole-shape copying.
 
 Samples: Shown: Recognizable closed six-sided outline with two long/four shorter edges matching built irregular frame. | Not yet seen: Calls open drawing complete. (D).
 
@@ -26,7 +28,7 @@ What shape is the hanging flag?
 
 Answer: Triangle. Its boundary has three joined straight sides and three corners; beside the doorway is an optional accurate location description.
 
-Look for: Use the reserved hallway drawing by default. Indicate the hanging flag without naming its shape; each child marks that boundary, and six name it. Do not require another spoken feature or location answer. Paper alone cannot establish an unheard name. An optional school visit uses the same reserved fresh flag. | Shape: Independently name the reserved environmental shape; practice corrects room sketches from seats, never this hallway flag.
+Look for: Use the reserved hallway drawing by default. Indicate the hanging flag without naming its shape. Each child marks that boundary and gives the prepared name privately, 30 brief responses at four seconds each. Do not require another spoken feature or location answer. Paper alone cannot establish an unheard name. An optional school visit uses the same reserved fresh flag. | Shape: Independently name the reserved environmental shape; practice corrects room sketches from seats, never this hallway flag.
 
 Samples: Shown: names the indicated hanging flag triangle; feature marks support the name. | Not yet seen: says the flag is too narrow to be a triangle (C). Naming the doorway instead is an unclassified target mismatch, not C.
 
@@ -36,7 +38,7 @@ Make one larger shape with full sides touching.
 
 Answer: Longer rectangle, unequal rectangles meet at entire matching short edges, no gap/overlap.
 
-Look for: Watch six joins. Trace both pieces in place. Full contact between the short sides gives a longer rectangle in any turn. No name required. | Shape: Compose two fresh rectangles without outline; practice partial multi-piece puzzle correction, never independent two-rectangle join.
+Look for: Check every traced join. Trace both pieces in place. Full contact between the short sides gives a longer rectangle in any turn. No name required. | Shape: Compose two fresh rectangles without outline; practice partial multi-piece puzzle correction, never independent two-rectangle join.
 
 Samples: Shown: Longer rectangle, unequal rectangles meet at entire matching short edges, no gap/overlap. | Not yet seen: Gap at claimed join. (E).
 
