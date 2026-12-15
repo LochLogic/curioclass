@@ -5,7 +5,7 @@ unit: 8.2
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read both practice stems aloud one at a time. Correct label 18 is supplied practice, not an assessment key. Never display a reversed numeral beyond twenty.
+teacher_note: Read both practice stems aloud one at a time. Correct label 18 is supplied practice, not an assessment key. Never display a reversed numeral beyond twenty. Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 140
 

@@ -7,16 +7,15 @@ version: draft, not yet taught
 credit: All ours.
 ---
 
-# Separate consensus stations
+# Evidence for the unit question
 
 Use existing mountain, tray and water-share displays separately.
-At each station, partners each take a 45-second turn.
-The teacher records the joined consensus; students keep only source locators.
+Work alone first. Keep a source for each component.
 
 [[s05-P97]]
 
-Source locator: __________________
+Mechanism: __________  Stores: __________  Whole: __________
 
-Observation or feature: __________________
+[[s05-P97-anchor]]
 
-Limit or open question: __________________
+Use your lined sheet. Then compare sources with a partner.

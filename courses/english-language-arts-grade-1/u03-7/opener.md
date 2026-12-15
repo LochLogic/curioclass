@@ -13,7 +13,13 @@ Day 106 children share one fact from their paragraph and show the source line. D
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Each ends its topic block with a five-minute exit read aloud to you; you hear the day's six children. A child outside the six is "not yet heard". A child may pass at any time.
+Allow 60 minutes for Topic and 60 for Foundations unless the schedule below differs. On teaching days start each block with a visible answer from memory. During Together scan every mark on the page or spelling on the board. Model the missed step and check the whole class again before releasing children to work alone. Use the last ticket to choose the first ten-minute reading group.
+
+Read the Topic ticket aloud. Collect a mark or sketch for each part from everyone before partners speak. Children may pass in public talk. Collect an individual dictated word at the end of Foundations. Keep checks free of coaching and extra tickets.
+
+On 106 hear six groups of five in turn. Give each group four minutes, then file notes in the last minute. On 107 group by the missing step and retry it with the swallow before the heron exit.
+
+- **Day 106.** Read a hawk fact from the model paragraph. Each child marks its source line under Hooked Beaks for Meat. Trace paragraph to heading to proof. If a mark lands on the cover, open the heading and match the feeding words again.
 
 ## The ideas, at an adult's level
 

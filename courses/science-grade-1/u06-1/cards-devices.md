@@ -7,9 +7,9 @@ credit: ours
 ---
 # Three kinds of device (days 48 and 49)
 
-Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Four large cards the teacher holds up, one at a time.
+Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Number both cups 1, the light 2 and the drum 3. Four large cards the teacher holds up, one at a time.
 
-**Cup pair, string straight.** Two paper cups on their sides, a string joining their bottoms, the string drawn as a straight gentle line. One child speaks quietly toward one cup from the side, not into it; another holds the other cup slightly away from the ear. Words under it: cup pair. An arrow from the cup mouth to the word catch, and an arrow along the string to the word carry.
+**Cup pair, string straight.** Two paper cups on their sides, a string joining their bottoms, the string drawn as a straight gentle line. One child speaks normally into one cup. Another rests the other cup lightly against the outside of the ear. Words under it: cup pair. An arrow from the cup mouth to the word catch, and an arrow along the string to the word carry.
 
 **Cup pair, string slack.** The same two cups, the string drawn as a drooping curve that touches the floor. Words under it: slack. No arrow.
 
