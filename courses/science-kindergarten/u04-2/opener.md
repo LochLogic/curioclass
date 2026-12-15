@@ -13,7 +13,11 @@ Four days, 36 to 39. Day 36 builds a picture model with lines: the deer, the gra
 
 ## How the days run
 
-Each day is 30 minutes. A short warm-up and repair opens each day (the exit error of the day before), then a hook, a build at six tables, a share, the exit and a pack. A rotating six children are heard each day. Nothing is read by the children. The class picture chart and the pattern sheet stay on the wall through day 43.
+Start with a visible match or trace. On day 36 check fish placements and on day 37 check the starting point for water. Day 38 sorts observations and guesses with cards. Day 39 starts from the chart and checks every shelter link on paper. Each day includes an individual drawing and a comparison. Keep one repair in the Warm-up. Take any remaining misses during independent work, especially H on day 39. Hear six practice voices for 20 seconds each. Keep all three models up.
+
+Read every prompt aloud. Before printing, put the practice pictures named in the daily print list in the student boxes. Keep independent work separate from the class example. Make large response cards for each child. Without a printer, copy the pictures onto folded sheets, or draw a numbered scene for all and use fingers or gestures for each part of the answer. Do not display a later case.
+
+For each three-minute exit, uncover one case at a time. Give 30 seconds per prompt for reading and choosing. Every child answers independently on the signal and holds the picture message while you scan all six tables at ten seconds each. Note exceptions by seat and enter both results after class, 30 times ten seconds. Accept communication symbols and home languages. Never assign a belief from silence.
 
 ## The ideas, at an adult's level
 

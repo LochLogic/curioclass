@@ -15,7 +15,7 @@ One row for each date: the date written large, a photograph of the window plant,
 
 ## How to say it
 
-Say aloud on days 32, 33 and 41: "These are these two plants over these weeks. They are not every plant." If the photographs show a clear difference, say what it is and no more. If nothing clear shows, say: "We do not see a clear difference. That is a result too," and do not keep any plant in the dark longer to get one.
+Say aloud on days 32, 33 and 41: "These are these two plants over these weeks. They are not every plant." Have everyone signal alike or different on day 32. Scan every response. On day 33 check each circled choice against the dated pair before giving the invented fallback. If the photographs show a clear difference, say what it is and no more. If nothing clear shows, say: "We do not see a clear difference. That is a result too," and do not keep any plant in the dark longer to get one.
 
 ## If nothing clear shows: the invented practice record
 
