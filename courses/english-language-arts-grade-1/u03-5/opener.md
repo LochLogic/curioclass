@@ -13,7 +13,17 @@ Days 95 to 99 give each child a task: explain how one bird's beak helps it get f
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the work and a five-minute exit. The foundations block holds oral sound work, letters and sounds, a rotation of small groups and a short record. Every exit is spoken to you: you read the card aloud, the child points, sorts, draws or speaks, and you hear the day's six children. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Allow 60 minutes for Topic and 60 for Foundations unless the schedule below differs. On teaching days start each block with a visible answer from memory. During Together scan every mark on the page or spelling on the board. Model the missed step and check the whole class again before releasing children to work alone. Use the last ticket to choose the first ten-minute reading group.
+
+Read the Topic ticket aloud. Collect a mark or sketch for each part from everyone before partners speak. Children may pass in public talk. Collect an individual dictated word at the end of Foundations. Keep checks free of coaching and extra tickets.
+
+Keep individual notes with the joint answer. Give written feedback on 98 for the revision on 99.
+
+- **Day 95.** Reread Strong Beaks for Seeds. Model the topic above two details. Each child marks the topic and places a detail beneath it. Sort the duck details about feeding and set aside the foot detail. If seeds lead, trace what cracks them and move the seeds under that part.
+- **Day 96.** Each child marks the beak label and the glossary entry for crack. Connect each mark to the sentence about hard seeds. Trace a second fact together. If a mark stops at the diagram, reread the sentence and trace the action to the glossary.
+- **Day 97.** Model turning the long beak into a labeled note. Each child marks where a feeding detail appears on each page. Compose a shared line from the agreement. Contrast a decorated blank with a located fact. If a border is offered, cover it and trace the sentence to its page label.
+- **Day 98.** Trace part, arrow and food in the hawk example. Build the explanation with because. Each child marks the words that do the joining and traces the arrow in the direction of the action. If only the part is marked, reread the verb and extend the arrow to the food.
+- **Day 99.** Compare the note about striking fast with the wording on W. Each child marks the words both accounts support. Write a joint note using only the overlap. If fast remains without support, read the two verbs side by side and narrow the note.
 
 ## The ideas, at an adult's level
 

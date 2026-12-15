@@ -13,7 +13,9 @@ Three days, 76 to 78, of 35 to 37 minutes. Day 76 reads the visitor's account of
 
 ## How the days run
 
-Each day opens with a short repair, then teaching, a part for pairs or tables where the rotating six are heard (about 45 seconds each), an exit ticket and a question-board turn. The teacher reads every card aloud. Children read labels. Real tellings are summaries in our words with one credit line. Everything else is invented, printed "invented for practice", and said aloud to be made up. No child reports on home, family, money, religion or how they came here, and any child may pass.
+Start with visible recall. Model one source, check every child before going on and give each child their own sources. On day 76 count firsthand witnesses with fingers before each child makes a dated strip. Keep five minutes for missing day 75 turns. On day 77 show Tavan, Pell or both before sorting eight cards alone. On day 78 match each nation's action to its own source before completing the town frame alone. Partners compare after the individual attempt. Write feedback on each strip, interview record and explanation for day 79.
+
+Read every line aloud. Check the maker, date and place before reading each source. Keep unknowns unknown. Use one Warm-up repair when more than a third miss. Meet a smaller group during individual work. Everyone answers every exit part. Read the loose words aloud, allow private construction or signs and scan all responses before moving on. Keep separate marks on the record sheet. A child may pass in public. No child reports on family, money, beliefs or personal moves.
 
 ## The ideas, at an adult's level
 
