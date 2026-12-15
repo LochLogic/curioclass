@@ -1,0 +1,11 @@
+item_id,shown,compute,value,error,note
+s01-X1,It's bumpy.,,,A,Describes the pod.
+s01-X2,Seeds are falling out.,,,A,Reports the spill.
+s01-X3,It has lines.,,,A,Names a feature only.
+s01-X4,Only the ramp.,,,C,Shows where it rolled.
+s01-E1,"Ask, share, find, reflect with matching points.",,,B,Shares before finding.
+s01-E1,"Ask, find, reflect, share.",,,E,Reflects before sharing.
+s01-E2,"I wonder, the mitten is red.",,,A,Only reports a color.
+s01-E3,Tray picture with “The bean is on a tray.”,,,C,Tray alone says nothing about the inside.
+s01-E3,Ball alone labeled “red.”,,,C,Color alone does not explain the stop.
+s01-P6-1,That's nice.,,,D,Reaction alone conveys no detail.

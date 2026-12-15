@@ -1,0 +1,9 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,Warm-up,5,A,All pairs change a notice on the scoop. Hear missed questions privately on retry.
+2,3,s01-X2,Warm-up,5,A,All pairs change a notice on the ribbon. Hear missed questions privately on retry.
+3,4,s01-X3,Warm-up,5,A,All pairs change a notice on the boat and shaving. Hear missed questions privately on retry.
+4,5,s01-E3,revise,4,C,Only after both private rounds. Read cues and revise without changing first marks.
+4,6,s01-X4,repair,1,C,Locate the stopper and revisit the drawing in parallel with the other groups.
+5,6,s01-E1,repair,2,B,Include E. Find before sharing. Reorder and check the whole cycle.
+5,6,s01-E2,repair,2,A,Change the flag notice and retry in pairs.
+6,12,s01-P6-1,Groups: settle and return,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
