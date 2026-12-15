@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, section 3.2 (days 23 to 26)
 
-New made-up cards for the reopen parts. They never appear in an exit or end item. Say first: "These cards are made up." Each is used for five minutes at most, and only when many children missed the error the day before.
+New made-up cards for Warm-up and On your own. They never appear in an exit or end item. Say first: "These cards are made up." Each is used for five minutes at most, with a common error in Warm-up and smaller groups during On your own.
 
 ## Day 23 repair for B: action, not fame
 
@@ -25,15 +25,15 @@ A made-up lost-mitten box. A leader sets out a box; three children bring mittens
 
 Six question cards read aloud, sorted into two boxes.
 - Asks what someone did: "What did the helpers carry?" "Who held the ladder?" "How did the group plan the work?"
-- Asks what we like: "Was the paint nice?" "Is the fence tall?" "Do you like the flag?"
+- Asks what we like: "Was the paint nice?" "Do you like the fence?" "Do you like the flag?"
 
 ## Day 25 repair for D: not the leader alone
 
-Two pictures of a made-up courtyard day. Left: a leader chooses a place for a wall mural alone. Right: a leader asks four helpers where they would like the mural. Children point to the picture that shows listening and say what the helpers did.
+Two pictures of a made-up courtyard day. Left: a leader chooses a place for a wall mural alone. Right: a leader asks four helpers where they would like the mural. Show only the second scene. Add a helper pointing to a wall. Name what each person contributed, then return to the workers on the chart.
 
 ## Day 25 repair for E
 
-The same six-card sort as day 24, with new cards: "What did the helpers choose?" "Who drew the plan?" "Was the courtyard big?" "Do you like ducks?"
+Read in mixed order. Actions are "What did the helpers choose?", "Who drew the plan?" and "How did they carry paint?" Preferences are "Do you like the wall?", "Was the mural pretty?" and "Which color do you like best?"
 
 ## Day 26 repair for D
 

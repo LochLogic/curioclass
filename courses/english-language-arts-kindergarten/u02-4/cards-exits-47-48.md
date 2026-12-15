@@ -15,13 +15,13 @@ Say aloud each time: "This card is made up for practice." Read each card twice w
 
 **Picture:** a girl braced against a door in strong wind, hair blown. **Spoken, to the day's six:** "A friend asks, who held the door? Tell your friend one thing from the card." The partner then asks one more thing.
 
-## Day 48 card C48: the harbour (not scored)
+## Day 48 card C48: the harbor (not scored)
 
-**Read:** "Fog sat on the harbour. Boats waited at the dock."
+**Read:** "Fog sat on the harbor. Boats waited at the dock."
 
-**Picture:** a harbour in fog, boats tied at a dock, gray hills faint behind. **Spoken, to the day's six:** "Tell me one detail that shows what the weather was like."
+**Picture:** a harbor in fog, boats tied at a dock, gray hills faint behind. **Spoken, to the day's six:** "Tell me one detail that shows what the weather was like."
 
 ## Key (teacher)
 
 - Day 47: "Mai held the door", or another detail from the card, said to the partner; the child answers the partner's second question or says "I do not know yet". Not yet: "A door" or "wind" with no answer to who (F); no reply to the second question (AS).
-- Day 48: "Fog sat on the harbour" or "boats waited". Not yet: "boats" alone (F); a drawing of something other than the detail told (D). Not scored.
+- Day 48: "Fog sat on the harbor" or "boats waited". Not yet: "boats" alone (F); a drawing of something other than the detail told (D). Not scored.
