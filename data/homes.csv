@@ -63,6 +63,7 @@ data/plans/*/errors.csv,source,course runs,plan.py check,
 data/plans/*/sources.csv,source,course runs,plan.py check,
 data/plans/*/source-map.csv,source,course runs,plan.py check,
 data/plans/*/reserved.csv,source,course runs,plan.py check,
+data/plans/*/skills-sequence.csv,source,skills content job (docs/pipeline/kit/skills-content.txt),,ELA 3-5 skills block sequence: one row per Understanding/Fluency/Application day; section plans and days cite it
 data/plans/*/words.csv,source,course runs,lesson.py check,banned word patterns for the course
 data/plans/*/wordlist.csv,source,course runs,,their fate is decided in 4.I
 data/ids-retired.csv,source,lead,ids.py check,append-only: retired and merged ids
