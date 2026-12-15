@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 146 cards: interview record and recall
 
-The teacher supplies the interview transcript. These frames are blank.
+Mark the speaker and both times on your copy. Record them once on the student page.
 
 ## Interview record
 
@@ -23,4 +23,4 @@ One thing that stayed important to people: ______
 
 ## Open questions
 
-An open question starts with what, how or why. Write one you would ask the speaker.
+Try what, how or why. Listen to the answer before asking more. Switch roles. Write your question on the student page. Families can skip any question or use the supplied interview.
