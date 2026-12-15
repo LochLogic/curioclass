@@ -18,14 +18,6 @@ Range (lowest to highest): from ______ to ______
 
 Source: ______
 
-Place this card on the wall world map. Say it in one sentence.
+What the range measures: ______________________
 
-# Three-row chart
-
-Place: ______
-
-| Row | What it says |
-|---|---|
-| Today's weather | |
-| A seasonal expectation | |
-| The climate range | |
+Use the three rows on your student page for our town. After writing, post your card at the matching place. Compare your sources with a partner.
