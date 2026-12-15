@@ -7,7 +7,7 @@ credit: ours
 ---
 # Claim, detail and source cards (day 27 repair, error I)
 
-Three sets of three cards. Pairs match each claim to a detail and a source. Every card prints "invented for practice".
+Three sets of three cards. Children individually match each claim to a detail and a source. Every card prints "invented for practice".
 
 ## Set 1
 
@@ -29,8 +29,8 @@ Three sets of three cards. Pairs match each claim to a detail and a source. Ever
 
 ## Pip's claim card (day 27)
 
-**Card:** Pip says: I choose Cove Harbor because it is nice. Below it, three lines: a detail the Cove Harbor Place Card shows, the card's name, and who made it. Invented for practice.
+**Card:** Pip says: I choose Cove Harbor because it is nice. Put the three responses on the student page. Invented for practice.
 
-## Key (teacher)
+## Matching notes for the teacher
 
-Each set holds one claim, one detail from the card and one named source with a maker. Ask for a set that is only a preference: "Because I like it" has no detail and no source. Pip's claim card: no, it names no detail; the card shows cranes, ships, a ferry and shops; the Cove Harbor card; Curio Class.
+Each set holds one claim, one detail from the card and one named source with a maker. Use Pip's separate claim for a preference without support. All three matching sets have evidence. Pip's claim card: no, it names no detail; the card shows cranes, ships, a ferry and shops; the Cove Harbor card; Curio Class.
