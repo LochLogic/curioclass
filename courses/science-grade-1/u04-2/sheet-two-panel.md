@@ -4,13 +4,10 @@ course: science-grade-1
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 33. Read both stems before plans. Draw or point. Mark record for indirect trials. Preserve original actions, observations and reasons through days 34 and 36.
 ---
-# Our plan and what we saw (day 33)
+# Our plan and what we saw
 
-<div style="font-size:18pt">Name ______________</div>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:.5in;width:50%;font-size:18pt;text-align:center">drum and ruler</td><td style="border:2px solid #000;width:50%;font-size:18pt;text-align:center">ribbon and speaker</td></tr>
-<tr><td style="border:2px solid #000;height:1.3in;vertical-align:top;font-size:16pt">my plan: what I ask to see</td><td style="border:2px solid #000;vertical-align:top;font-size:16pt">my plan: what I ask to see</td></tr>
-<tr><td style="border:2px solid #000;height:1.3in;vertical-align:top;font-size:16pt">what I saw: first</td><td style="border:2px solid #000;vertical-align:top;font-size:16pt">what I saw: first</td></tr>
-<tr><td style="border:2px solid #000;height:1.3in;vertical-align:top;font-size:16pt">what I saw: next</td><td style="border:2px solid #000;vertical-align:top;font-size:16pt">what I saw: next</td></tr>
-<tr><td style="border:2px solid #000;height:1.3in;vertical-align:top;font-size:16pt">my arrow</td><td style="border:2px solid #000;vertical-align:top;font-size:16pt">my arrow</td></tr></table>
-<div style="margin-top:.15in;font-size:14pt">Teacher: one for each child, two panels, one for each case. Children draw, mark or dictate. Keep it for day 34 and day 36. Never write a score on it.</div>
+<div style="font-size:18pt">Name __________________</div>
+
+<table style="width:100%;border-collapse:collapse;margin:.12in 0"><tr><td style="border:2px solid #111;height:0.5in;width:50%;font-size:18pt;vertical-align:top;padding:5px">Drum and ruler</td><td style="border:2px solid #111;height:0.5in;width:50%;font-size:18pt;vertical-align:top;padding:5px">Ribbon and speaker</td></tr><tr><td style="border:2px solid #111;height:0.65in;width:50%;font-size:18pt;vertical-align:top;padding:5px">My question</td><td style="border:2px solid #111;height:0.65in;width:50%;font-size:18pt;vertical-align:top;padding:5px">My question</td></tr><tr><td style="border:2px solid #111;height:1in;width:50%;font-size:18pt;vertical-align:top;padding:5px">My plan</td><td style="border:2px solid #111;height:1in;width:50%;font-size:18pt;vertical-align:top;padding:5px">My plan</td></tr><tr><td style="border:2px solid #111;height:0.7in;width:50%;font-size:18pt;vertical-align:top;padding:5px">I will watch</td><td style="border:2px solid #111;height:0.7in;width:50%;font-size:18pt;vertical-align:top;padding:5px">I will watch</td></tr><tr><td style="border:2px solid #111;height:0.9in;width:50%;font-size:18pt;vertical-align:top;padding:5px">First</td><td style="border:2px solid #111;height:0.9in;width:50%;font-size:18pt;vertical-align:top;padding:5px">First</td></tr><tr><td style="border:2px solid #111;height:0.9in;width:50%;font-size:18pt;vertical-align:top;padding:5px">Next</td><td style="border:2px solid #111;height:0.9in;width:50%;font-size:18pt;vertical-align:top;padding:5px">Next</td></tr><tr><td style="border:2px solid #111;height:1in;width:50%;font-size:18pt;vertical-align:top;padding:5px">My arrow</td><td style="border:2px solid #111;height:1in;width:50%;font-size:18pt;vertical-align:top;padding:5px">My arrow</td></tr><tr><td style="border:2px solid #111;height:0.45in;width:50%;font-size:18pt;vertical-align:top;padding:5px">Live / record</td><td style="border:2px solid #111;height:0.45in;width:50%;font-size:18pt;vertical-align:top;padding:5px">Live / record</td></tr></table>

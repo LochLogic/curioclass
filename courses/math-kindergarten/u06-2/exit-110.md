@@ -6,6 +6,7 @@ stretch: 6
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket. Every child marks privately. Each child quietly names or signs the number and marks its label before you reveal the parts prompt. A label alone shows quantity. Allow three minutes per panel with three 45-second listening turns each. Record only words heard.
 ---
 # Day 110
 

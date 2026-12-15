@@ -10,13 +10,22 @@ credit: All ours.
 
 Keep this key private. Read each question aloud from its original picture master. Use shown, shown with help, not yet seen. Ordinary access and mathematical help are recorded separately.
 
+## Using the key
+
+Scan all Warm-up marks. In Together, check every response before the next step. Use the following cues for the practice picture. Keep the ticket hidden. Every child marks each exit independently. The listening roster adds talk evidence only. Keep unheard words open.
+
+- Day 112. Check the whole label. Trace the digits from left to right and retry a reversal.
+- Day 113. Check both links. Retrace each group to its number if a link misses.
+- Day 114. Scan the corrected part. Move each extra once and retry a skipped touch.
+- Day 115. Check that the link covers both groups. Sweep the whole and retry an incomplete link.
+
 ## s06-X112
 
 Label the whole in your drawing of ten ones and the rest.
 
 Answer: 19 as ten ones and nine further; whole 19.
 
-Look for: Accept a labeled split of the printed leaves or a separate drawing. Ten individual ones and nine more, whole 19. Accept dictated or assembled labels. Score the split separately from the label. | Stimulus: courses/math-kindergarten/u06-3/exit-112.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently split unframed collection and label whole.
+Look for: Accept a labeled split of the printed leaves or a separate drawing. Ten individual ones and nine more, whole 19. Accept dictated or assembled labels. Score the split separately from the label. | Stimulus: courses/math-kindergarten/u06-3/exit-112.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently split unframed collection and label whole.
 
 Shown: Ten enclosed, nine further, 19. | Not yet seen: 91 with reversal confirmed (error E).
 
@@ -28,7 +37,7 @@ Link each group to its number on one card.
 
 Answer: Links all ten framed squares to 10 and the seven others to 7 on the 10 + 7 card.
 
-Look for: Both links must reach the same card, 10 for the full group and 7 for the row. A choice alone does not show the match. Code J only for a witnessed duplicate visit. | Stimulus: courses/math-kindergarten/u06-3/exit-113.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Recognize picture-to-expression match with positive correspondence.
+Look for: Both links must reach the same card, 10 for the full group and 7 for the row. A choice alone does not show the match. Code J only for a witnessed duplicate visit. | Stimulus: courses/math-kindergarten/u06-3/exit-113.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Recognize picture-to-expression match with positive correspondence.
 
 Shown: 10 + 7 with both groups linked. | Not yet seen: 1 + 7 because full frame called one object (error F).
 
@@ -41,7 +50,7 @@ Draw nineteen as ten ones and further ones.
 
 Answer: Nineteen separate marks: ten grouped ones and nine further ones. No equation is required.
 
-Look for: One independent drawing on blank paper. All nineteen ones stay visible; a directed adult may mark the child's choices. Do not add an equation request. | Stimulus: courses/math-kindergarten/u06-3/exit-114.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently draw ten ones and nine further ones from a spoken whole.
+Look for: One independent drawing on blank paper. All nineteen ones stay visible; a directed adult may mark the child's choices. Do not add an equation request. | Stimulus: courses/math-kindergarten/u06-3/exit-114.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently draw ten ones and nine further ones from a spoken whole.
 
 Shown: Ten separate marks grouped and nine further marks. | Not yet seen: One mark plus nine said to represent nineteen (F).
 
@@ -53,7 +62,7 @@ Write how many shells there are.
 
 Answer: 16 independently written.
 
-Look for: Count the whole mat after moving one shell into the holding space. The new tag reads 16. Record dictated quantity separately from independent numeral writing. | Stimulus: courses/math-kindergarten/u06-3/exit-115.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Replace the whole label after a shell moves within the mat.
+Look for: Count the whole mat after moving one shell into the holding space. The new tag reads 16. Record dictated quantity separately from independent numeral writing. | Stimulus: courses/math-kindergarten/u06-3/exit-115.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Replace the whole label after a shell moves within the mat.
 
 Shown: 16 independently written. | Not yet seen: 61 with reversal confirmed (error E).
 
