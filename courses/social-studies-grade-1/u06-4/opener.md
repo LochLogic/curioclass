@@ -9,11 +9,25 @@ credit: ours
 
 ## What the section does
 
-Three days, 66 to 68, of 30 minutes. Unit 6 asks: what holds a country of so many different people together? Day 66: each child answers with a claim, one piece of evidence, a reason and a closing, with no model on the wall. Day 67: the unit check, an observation on a fresh packet; nothing new is taught. Day 68: respond. Each child gets their own sheet back, groups reteach the component most missed, and every child tries again on a new card.
+Three days, 66 to 68, of 30 minutes. Unit 6 asks: what holds a country of so many different people together? Day 66: each child answers with a claim, two clues, a symbol link, a reason and a closing, with no model on the wall. Day 67: the unit check, an observation on a fresh packet; nothing new is taught. Day 68: respond. Each child gets their own sheet back, groups reteach the component most missed, and every child tries again on a new card.
 
 ## How the days run
 
-Day 66: return and repair (5), reopen (3), step back (4), independent work (12), exit (3), look back (3). Day 67: orientation (5), then item 6 (5), item 3 (5), item 1 (4), item 2 (3), item 4 (4) and item 5 (4); each child gives at most one spoken ask, six in item 3's working minutes and twenty-four in those of items 1, 2, 4 and 5, about fourteen minutes of hearing in all. Day 68: return evidence (5), reteach by component (10), fresh attempt with the exit (10), compare work (5). Every child marks the exit; the teacher hears the spoken part from one rotating six on days 66 and 68.
+Give each child a source set and read everything aloud. For two choices, one finger means the first and two the second. Scan all signals. Repeat a missed cue before moving on. Use one Warm-up repair, then take any smaller group during On your own. In Partners, listen to six practice turns of 20 seconds. Let children pass or point. Save the fresh exit for the end. All show both responses on cue. Keep five minutes after class for 30 tickets at ten seconds each.
+
+Day 66 runs Warm-up (5), Together (5), On your own (12), Partners (4), Exit ticket (4).
+
+Show: cards
+
+Read the compelling question and all three cards. Compare the Constitution and Cherokee Nation account on who governs and whose laws are described. All lift the matching source for each clue. Scan and reread the makers' names on a mismatch. Review the blank frame. Keep models covered.
+
+Day 67 keeps the check order. Orientation (5), items 6 (5), 3 (5), 1 (4), 2 (3), 4 (4) and 5 (4). All complete each paper task independently. In the last five items hear one group of six per item, in order at 40, 25, 20, 25 and 20 seconds per child. That uses 13 of 14 working minutes available. Allow 40 minutes to mark 30 packets after class.
+
+Day 68 runs Return evidence: sort (5), Groups: reteach by component (10), On your own: fresh attempt (10), Exit ticket: compare and apply (5).
+
+Show: fingers
+
+Return day 67's assessment and day 66's exit privately with one next step. Display the item 6 repair cards. All show one finger for a source detail, two for a liking. Scan both examples. Reread the source if confused and sort by missed component.
 
 ## The ideas, at an adult's level
 

@@ -11,6 +11,8 @@ Teacher only. Keep apart from cards-repairs-and-fresh-tries-day-68.md; never han
 
 ## Key
 
+For the displayed sort, the banner is evidence and the liking is a preference. Use the responses below only for the independent case each child received. Accept drawings or indicated details. Keep day 67 scores separate. The Aspen Town exit has its own key in key-exits-66-68.md.
+
 - Item 1 (A): Answer: the first shows a busy stall and leaves out the quiet street; the second shows the street and leaves out the stall. Wrong: "the picture shows everyone in Larch Cove."
 - Item 2 (B, I): Answer: chalk drawing and "good morning" are made or learned; snowflake and puddle are weather.
 - Item 3 (D, K): Answer: the tree stands for shade and welcome; the detail is the bench under the branches; the hope is that everyone can rest, and the limit is that a sign alone does not make sure everyone is welcome.
