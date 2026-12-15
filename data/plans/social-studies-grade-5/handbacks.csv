@@ -65,3 +65,59 @@ from_day,to_day,what,where,minutes,error,note
 56,57,s04-F56-G s04-F56-Z,On your own: Return,0,,One assigned inference with a written cue inside the shared ten-minute return for day 56 papers.
 56,57,s04-P56-recall,On your own: Return,0,,Return the recall on the same student sheet with one private cue in the existing slot.
 57,59,s04-P57-recall,Groups: Feedback,0,,Return the recall on the same student sheet with one private cue in the existing slot.
+60,61,s05-X60,Return,0,,One shared priority. Return privately with written cue. Share the day 59 allocation.
+61,62,s05-X61,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+61,62,s05-X61b,Return,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+62,63,s05-X62,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+62,63,s05-X62b,Return,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+63,64,s05-X63,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+63,64,s05-X63b,Return,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+64,65,s05-X64,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+65,66,s05-X65,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+66,67,s05-X66,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+66,67,s05-X66b,Return,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+67,68,s05-X67,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+68,69,s05-X68,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+69,70,s05-X69,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+70,71,s05-X70,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+71,72,s05-X71,Return,10,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+72,75,s05-X72,Feedback,5,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+72,75,s05-X72T,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q1,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q1b,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q2,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q2b,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q3a,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q3b,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q3c,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q4,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+73,75,s05-Q4b,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+74,75,s05-Q5,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+74,75,s05-Q6a,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+74,75,s05-Q6b,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+74,75,s05-Q7a,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+74,75,s05-Q7b,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+74,75,s05-Q7c,Feedback,0,,One shared priority. Return privately with written cue. No extra minutes for companion items.
+75,76,s05-R75-1,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-2,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-3,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-3a,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-4,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-4b,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-4c,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-5,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-6,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-7,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-7d,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-7r,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-7m,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-8,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-8c,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-9,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-11,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+75,76,s05-R75-11a,Directions,0,,One shared priority. Return privately with written cue. Return sealed before the course check without discussion.
+73,75,s05-Q3bd,Feedback,0,,Shared five-minute return.
+74,75,s05-Q7claim,Feedback,0,,Shared five-minute return.
+74,75,s05-Q7find,Feedback,0,,Shared five-minute return.
+74,75,s05-Q7cite,Feedback,0,,Shared five-minute return.
+71,72,s05-P71,Return,0,,Return unscored audience notes with the same private cue as X71.
