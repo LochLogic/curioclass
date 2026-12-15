@@ -7,9 +7,11 @@ credit: ours
 ---
 # Oral card, cycle 13 (days 78 to 82)
 
-The card each of the day's six reads to you, two minutes each. Grade 1 and unit 1 and 2 words only on day 78; the cycle's words are added as they are taught.
+One private turn per reader over five days. Three readers in each group, two minutes per turn including moves. Cover later words.
 
-Read each word aloud: handle, giggle, waddle, table, little, puddle.
+Day 78 review only: sunshine, picnic, rabbit, napkin. Read: a picnic in the sun.
+
+From day 79, read each word aloud: handle, giggle, waddle, table, little, puddle.
 
 Read the phrase: a little table.
 
