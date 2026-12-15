@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________
 
-Draw the door, the frame and the magnets. Show which ends face. Draw an arrow across the gap.
+Draw the door, the frame and the magnets. Show which ends face. Draw an arrow across the gap. Show your sketch.
 
 | Sketch here |
 |---|
@@ -23,8 +23,10 @@ Need: ____________
 
 Criteria: ____________ and ____________
 
-Limits: ____ magnets, ____ minutes, ____ tokens
+Limits: ____ magnets, ____ tape lengths, ____ minutes, ____ tokens
 
 Our trial: washers held ____ . Opened with one hand: yes / no.
 
-One change to the statement:
+My own change to the statement: ____________
+
+Our trial showed ____________.

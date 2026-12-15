@@ -7,7 +7,7 @@ credit: ours
 ---
 # Town packet frame (day 32)
 
-For our town and for the comparison town. Three pages, printed from the official site. Each page shows its maker and date.
+For our town and for the comparison town. Give each child both sets of three short entries from official pages. Mark the speaking and voting words together. Each page shows its maker and date.
 
 Page 1: the government page. Maker: ________ Date: ________ Link: ________
 

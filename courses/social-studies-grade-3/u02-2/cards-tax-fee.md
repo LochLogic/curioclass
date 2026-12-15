@@ -7,7 +7,7 @@ credit: ours; sources 2L, 2M
 ---
 # Tax or fee? (day 31)
 
-Invented for practice. Print "invented for practice" on every card. Sort each card into TAX or FEE.
+Invented for practice. Print "invented for practice" on every card. Sort each card into TAX or FEE by yourself.
 
 1. A ticket to swim at the town pool.
 2. Money many owners pay each year for schools and roads.

@@ -20,6 +20,6 @@ Teacher reads aloud. Present tense. Nothing ceremonial or sacred.
 
 ## The Menominee Indian Tribe of Wisconsin (credited original summary)
 
-The Menominee Indian Tribe of Wisconsin is a nation that governs itself today. It has a written constitution. The constitution has an article on a Tribal Legislature. It has another on a Tribal Judiciary. It also has a part on keeping powers separate. The constitution has been amended. This is a different plan from a state's. Credit: the Tribe's own pages and the National Indian Law Library's index of its constitution. Summaries only; the Tribe keeps its copyright.
+The Menominee Indian Tribe of Wisconsin is a nation that governs itself today. It has a written constitution. Article III names separate powers. Article IV names a Tribal Legislature. Article V names a Tribal Judiciary. The constitution has been amended. This is a different plan from a state's. Credit: the Tribe's own pages and the National Indian Law Library's index of its constitution. Summaries only; the Tribe keeps its copyright.
 
-Pairs say how the plan sets up its parts, in its own way.
+Mark both bodies and underline evidence of government today. Use this summary for your own column. Leave unreported jobs marked as unknown.

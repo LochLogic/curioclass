@@ -7,7 +7,7 @@ credit: ours
 ---
 # Retrieval slips, day 38
 
-Read aloud once. Answer on a half-page slip.
+Read aloud once. Everyone answers on the student page. Check for a shared problem and a fair step.
 
 Two groups need the same display board.
 
