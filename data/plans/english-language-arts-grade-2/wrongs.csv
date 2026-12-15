@@ -135,7 +135,7 @@ s02-X44,Reads every word at once without pausing at the full stops or the questi
 s02-X45,Then we had a picnic.,,,P,an ending unrelated to the event gives no closure
 s02-X46v2,A riverbed.,,,C,one detail is used as the whole topic
 s02-X46v2,How an animal moved.,,,C,one paragraph detail is used as the whole topic
-s02-X46bv2,Fossil tracks.,,,x,the topic is given for one paragraph
+s02-X46bv2,Fossil tracks.,,,C,the topic is given for one paragraph
 s02-X46bv2,A footprint in soft mud turns to rock.,,,C,the focus of paragraph one is given for paragraph two
 s02-X47v2,Read from the first line to the end.,,,E,a useful feature is ignored in the search
 s02-X47v2,The caption under the pictures.,,,E,the wrong feature is used for a part
@@ -153,8 +153,8 @@ s02-X51,A book made of grass.,,,J,the parts are joined with a meaning that does 
 s02-X51b,"One, a tool for writing with ink.",,,G,the first meaning is chosen without checking the sentence
 s02-X52v2,Fossil teeth.,,,C,one detail is used as the whole topic
 s02-X52v2,Taking photographs.,,,C,one paragraph detail is used as the whole topic
-s02-X52bv2,How scientists study fossils.,,,x,the whole topic is given for one paragraph
-s02-X52bv2,They brush the rock and take photographs.,,,x,the first paragraph is named
+s02-X52bv2,How scientists study fossils.,,,C,the whole topic is given for one paragraph
+s02-X52bv2,They brush the rock and take photographs.,,,C,the first paragraph is named
 s02-X53v2,It is meant to describe what a bone looks like.,,,D,a purpose the text does not support
 s02-X53v2,It tells a story about an animal.,,,D,a purpose the text does not support
 s02-X53bv2,Read every page.,,,E,the child searches every page instead of using the subheading
@@ -229,16 +229,16 @@ s02-X55a,Tam.,,,S,a reflexive pronoun is matched to the other person
 s02-X55a,Her friend.,,,S,a reflexive pronoun is matched to the other person
 s02-X55b,Bea hided a shell. Then she telled Tam.,,,T,an irregular past verb is regularized
 s02-X56,Calm.,,,U,an adjective is chosen for an action
-s02-X56b,Cheerfully.,,,x,an adverb is chosen for a thing
+s02-X56b,Cheerfully.,,,U,an adverb is chosen for a thing
 s02-X57v2,The skull Joseph found.,,,C,the focus of the other paragraph is given for this one
 s02-X58,Buckled again.,,,H,a prefix meaning is mistaken
 s02-X59v2,Rob is skipping.,,,P,the ending is not named; the opening is repeated
 s02-X59v2,Rob trips on a rock.,,,P,"a middle event is given as the ending, so the start is not finished"
 s02-X60,While Pru holds the lamp.,,,AD,a sentence is incomplete
-s02-X60b,Leo painted a door.,,,x,the sentence is repeated with no detail added
+s02-X60b,Leo painted a door.,,,AD,the sentence is repeated with no detail added
 s02-X60b,a red door,,,AD,"a group of words is given, not a whole sentence"
-s02-X60c,Omar found a claw.,,,x,the detail in the mud is dropped
-s02-X60c,"In the mud, Omar found a claw.",,,x,the sentence is repeated with the detail still first
+s02-X60c,Omar found a claw.,,,AD,the detail in the mud is dropped
+s02-X60c,"In the mud, Omar found a claw.",,,AD,the sentence is repeated with the detail still first
 s02-X61a,She lifted the lid.,,,M,an action is given where a thought was asked
 s02-X61b,She lifted the lid.,,,N,an action is given where a feeling was asked
 s02-X61c,She felt scared.,,,L,a feeling is given where an action was asked
@@ -848,3 +848,133 @@ s03-X95,Butterflies look for pollen. 01-c,,,C,contradicts the source: it moves p
 s03-X95,Pollen sticks to a butterfly. 01-b,,,AE,the note is tagged to the wrong article
 s04-X125b,"Let us move before the rain, said fast.",,,C,Beetle's line and voice given to Snail
 s04-X144,The mat is blue.,,,I,a fact copied; no opinion is stated
+s01-XF1,dene,,,Q,The spelling misses the vowel pattern in den. Compare with the spelling family and rebuild.
+s01-XF2,ros,,,Q,The spelling misses the vowel pattern in rose. Compare with the spelling family and rebuild.
+s01-XF3,cav,,,Q,The spelling misses the vowel pattern in cave. Compare with the spelling family and rebuild.
+s01-XF4,boxe,,,Q,The spelling misses the vowel pattern in box. Compare with the spelling family and rebuild.
+s01-XF5,ston,,,Q,The spelling misses the vowel pattern in stone. Compare with the spelling family and rebuild.
+s01-XF6,tran,,,Q,The spelling misses the vowel pattern in train. Compare with the spelling family and rebuild.
+s01-XF7,gran,,,Q,The spelling misses the vowel pattern in grain. Compare with the spelling family and rebuild.
+s01-XF8,wa,,,Q,The spelling misses the vowel pattern in way. Compare with the spelling family and rebuild.
+s01-XF9,ba,,,Q,The spelling misses the vowel pattern in bay. Compare with the spelling family and rebuild.
+s01-XF10,ha,,,Q,The spelling misses the vowel pattern in hay. Compare with the spelling family and rebuild.
+s01-XF11,stret,,,Q,The spelling misses the vowel pattern in street. Compare with the spelling family and rebuild.
+s01-XF12,pech,,,Q,The spelling misses the vowel pattern in peach. Compare with the spelling family and rebuild.
+s01-XF13,sleepee,,,Q,The spelling misses the vowel pattern in sleepy. Compare with the spelling family and rebuild.
+s01-XF14,dep,,,Q,The spelling misses the vowel pattern in deep. Compare with the spelling family and rebuild.
+s01-XF15,stickee,,,Q,The spelling misses the vowel pattern in sticky. Compare with the spelling family and rebuild.
+s01-XF16,tite,,,Q,The spelling misses the vowel pattern in tight. Compare with the spelling family and rebuild.
+s01-XF17,cri,,,Q,The spelling misses the vowel pattern in cry. Compare with the spelling family and rebuild.
+s01-XF18,fli,,,Q,The spelling misses the vowel pattern in fly. Compare with the spelling family and rebuild.
+s01-XF19,brite,,,Q,The spelling misses the vowel pattern in bright. Compare with the spelling family and rebuild.
+s01-XF20,rite,,,Q,The spelling misses the vowel pattern in right. Compare with the spelling family and rebuild.
+s01-XF21,glo,,,Q,The spelling misses the vowel pattern in glow. Compare with the spelling family and rebuild.
+s01-XF22,flo,,,Q,The spelling misses the vowel pattern in flow. Compare with the spelling family and rebuild.
+s01-XF23,soke,,,Q,The spelling misses the vowel pattern in soak. Compare with the spelling family and rebuild.
+s01-XF24,blo,,,Q,The spelling misses the vowel pattern in blow. Compare with the spelling family and rebuild.
+s01-XF25,cote,,,Q,The spelling misses the vowel pattern in coat. Compare with the spelling family and rebuild.
+s01-XF27,tale,,,Q,The spelling misses the vowel pattern in tail. Compare with the spelling family and rebuild.
+s01-XF28,fome,,,Q,The spelling misses the vowel pattern in foam. Compare with the spelling family and rebuild.
+s01-XF29,ro,,,Q,The spelling misses the vowel pattern in row. Compare with the spelling family and rebuild.
+s01-XF32,shin,,,Q,The spelling misses the vowel pattern in shine. Compare with the spelling family and rebuild.
+s02-XF33,yern,,,Y,uses the wrong spelling for the target sound
+s02-XF34,parch,,,Y,uses the wrong spelling for the target sound
+s02-XF35,skert,,,Y,uses the wrong spelling for the target sound
+s02-XF36,sirf,,,Y,uses the wrong spelling for the target sound
+s02-XF37,sperk,,,Y,uses the wrong spelling for the target sound
+s02-XF38,coyl,,,Y,uses the wrong spelling for the target sound
+s02-XF39,soi,,,Y,uses the wrong spelling for the target sound
+s02-XF42,spoyl,,,Y,uses the wrong spelling for the target sound
+s02-XF43,scoled,,,Y,uses the wrong spelling for the target sound
+s02-XF44,blined,,,Y,uses the wrong spelling for the target sound
+s02-XF45,unfoled,,,Y,uses the wrong spelling for the target sound
+s02-XF46,reminde,,,Y,uses the wrong spelling for the target sound
+s02-XF47,hined,,,Y,uses the wrong spelling for the target sound
+s02-XF48,taping,,,AB,omits the double consonant
+s02-XF49,sliped,,,AB,omits the double consonant
+s02-XF50,driping,,,AB,omits the double consonant
+s02-XF51,wetest,,,AB,omits the double consonant
+s02-XF52,joging,,,AB,omits the double consonant
+s02-XF53,jumpt,,,Y,uses the wrong spelling for the target sound
+s02-XF54,meltid,,,Y,uses the wrong spelling for the target sound
+s02-XF55,lookt,,,Y,uses the wrong spelling for the target sound
+s02-XF56,turnd,,,Y,uses the wrong spelling for the target sound
+s02-XF58,spun,,,Y,uses the wrong spelling for the target sound
+s02-XF59,troo,,,Y,uses the wrong spelling for the target sound
+s02-XF60,droo,,,Y,uses the wrong spelling for the target sound
+s02-XF61,choo,,,Y,uses the wrong spelling for the target sound
+s02-XF62,stoo,,,Y,uses the wrong spelling for the target sound
+s02-XF63,noshun,,,Y,uses the wrong spelling for the target sound
+s02-XF64,losion,,,Y,uses the wrong spelling for the target sound
+s02-XF65,opshun,,,Y,uses the wrong spelling for the target sound
+s02-XF66,divition,,,Y,uses the wrong spelling for the target sound
+s02-XF67,vacasion,,,Y,uses the wrong spelling for the target sound
+s02-XF73,addishun,,,Y,uses the wrong spelling for the target sound
+s02-XF74,solushun,,,Y,uses the wrong spelling for the target sound
+s03-X78F,rattl,,,Y,drops letters from the final syllable
+s03-X79F,cabel,,,AN,reverses le in the last syllable
+s03-X80F,botl,,,Y,drops letters from the final syllable
+s03-X81F,beetel,,,AN,reverses le in the last syllable
+s03-X84F,buckel,,,AN,reverses le in the last syllable
+s03-X85F,paddl,,,Y,drops letters from the final syllable
+s03-X86F,muzzel,,,AN,reverses le in the last syllable
+s03-X88F,sak,,,Y,uses k alone after a short vowel
+s03-X89F,dok,,,Y,uses k alone after a short vowel
+s03-X90F,relok,,,Y,uses k alone after a short vowel
+s03-X91F,trik,,,Y,uses k alone after a short vowel
+s03-X93F,fuge,,,Y,omits d from the dge ending
+s03-X94F,hege,,,Y,omits d from the dge ending
+s03-X95F,juge,,,Y,omits d from the dge ending
+s03-X96F,rige,,,Y,omits d from the dge ending
+s03-X98F,wich,,,Y,omits t from the tch ending
+s03-X103F,mixible,,,Y,substitutes ible for able on the familiar base
+s03-X104F,printible,,,Y,substitutes ible for able on the familiar base
+s03-X105F,lockible,,,Y,substitutes ible for able on the familiar base
+s03-X106F,packible,,,Y,substitutes ible for able on the familiar base
+s03-X108F,praun,,,AO,uses the other spelling of the vowel team
+s03-X109F,thau,,,AO,uses the other spelling of the vowel team
+s03-X110F,dawnt,,,AO,uses the other spelling of the vowel team
+s03-X111F,draun,,,AO,uses the other spelling of the vowel team
+s03-X87,"It dipped in a flower, deep and sweet,",,,C,points to feeding instead of the landing
+s03-X92,Bees are fuzzy.,,,E,names a trait that does not explain a visit
+s03-X116F,I marked a picture instead of any words.,,,S,relies on a picture instead of checking the print
+s04-XF119,flys,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF120,boies,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF121,skys,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF122,joies,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF123,raies,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF124,ecross,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF125,desagree,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF126,epart,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF127,desobey,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF128,emaze,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF131,imcomplete,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF132,cotten,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF133,roben,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF134,inflat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF135,translat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF136,migrat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF138,celebrat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF142,lunchrum,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF143,footprinte,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF144,verticle,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF145,partical,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF146,tentacal,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF147,vehical,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF148,comicle,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF149,fabulus,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF150,minous,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF151,marvelus,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF152,crocous,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF155,dangerus,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF157,glorius,,,R,Rebuild the target spelling and check the changed letters.
+c1-P77-1,When does Dan play? After lunch.,,,J,The page gives no time for playing.
+c1-P77-1,How many hands go up? The map game.,,,L,A name in place of a number.
+c2-P160-1,Our kite was in the tree. The tree was tall.,,,O,Setting without action or thought.
+c2-P160-1,I pulled. I felt happy. It came free.,,,P,No time words mark the order.
+c2-P160-1,First I ran for help. Then I worried about the string.,,,Q,The story stops before the event ends.
+c1-P77-2,Where,,,L,Asks for a place.
+c1-P77-3,tem with e marked,,,D,The vowel team is split or incomplete.
+c2-P158-1,but,,,U,Contrasts ideas instead of introducing the reason.
+c2-P160-2,First,,,P,Signals the beginning instead of the ending.
+c2-P160-3,check,,,E,Drops the ending.

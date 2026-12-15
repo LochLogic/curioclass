@@ -24,18 +24,18 @@ Each card: a picture, the idea in a few words, and a reason from the class's two
 - **A vote on a plan:** every child in the class, one slip, a plan is chosen.
 - **An election:** voters choose a leader for a job (unit 4).
 
-## Ballot slip (cut apart; one for each child)
+## Ballot slip (cut apart; one per child per round)
 
-Our plan. Circle one picture. Fold it. Drop it in the box. No names.
+Match the three symbols to the proposals on the wall. Circle one. Fold it. Drop it in the box. No names.
 
-| Picture 1 | Picture 2 | Picture 3 |
+| ○ | △ | □ |
 |---|---|---|
 | &nbsp;<br><br><br> | &nbsp;<br><br><br> | &nbsp;<br><br><br> |
 
-## Tally (the teacher marks it while four counters call the marks)
+## Public count for each round
 
-| Picture 1 | Picture 2 | Picture 3 |
+| ○ | △ | □ |
 |---|---|---|
 | &nbsp;<br><br><br> | &nbsp;<br><br><br> | &nbsp;<br><br><br> |
 
-A tie: a runoff between the top two; if still tied, try both in turn.
+Run off the tied leaders. If still tied, try those plans in turn. Record public totals only.

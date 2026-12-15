@@ -5,7 +5,7 @@ unit: 7.3
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Keep the model at the pictured angle. Save the part mark privately until the name has been heard.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Each child whispers or signs the name and shapes the object with both hands. Scan every response before the feature mark. Record actual names privately on the full roster. Keep the model at the pictured angle. Record 7 to 9 today, then nine daily on days 128 to 130. Save each part mark privately until the name is recorded.
 exit: half
 ---
 # Day 127 picture slip

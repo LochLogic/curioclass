@@ -10,10 +10,10 @@ rows: 32
 ---
 # Unit 4 record sheet: the Native nations of our region
 
-Write each child's name down the left, one row for each child, and keep one marking scale: shown, shown with help, not yet seen. Never write a count of reminders.
+Use one row per child. Record the Rain Map and Seed Pot retrievals. During Together note any mark that still needs help after a second try. Use the previous exit and these notes to choose the next small group.
 
-Columns: one tick and a note for each exit E72 to E87, heard from the day's six children, rotating through the class; the written tasks on days 76, 82, 83, 85 and 86; and the day 88 prompts Q1 to Q9b, one cell for each look-for: 2 when the child shows it alone, 1 when it needs a content prompt, 0 when it is missing; leave blank when not seen.
+Read every child's paper exit E72 to E87, including the day 75 panels, the day 86 Exit box and the day 87 arrow. Record shown, shown with help or not yet seen for each response. Keep notes on the written tasks on days 76, 82, 83, 85 and 86. Partner talk is practice.
 
-Record rows: Q9 and Q9b come from the day 72 card revised in a new color on day 87, scored after the written note and not before. The first card is practice until then. Write the six children heard in each rotating round in a note column, so no child is passed over.
+Save the day 72 slip. If missing, replace it on day 86. Return written feedback on group and reason before the private day 87 revision. Q9 and Q9b use only that revision. Leave a first attempt without prior feedback unscored.
 
-Day 89's fresh redo is not scored on this sheet. Write only what help was used. A child may pass; try again another day and put the date in the cell.
+On day 88 mark each component separately. Use 2 for accurate with the link asked for, 1 for partial and 0 for missing or contradicted. Record the priority for day 89. Check E89 by a simultaneous finger signal. Give feedback now. Note help on the independent redo without a score. Return it on day 90.

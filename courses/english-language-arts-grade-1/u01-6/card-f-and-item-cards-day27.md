@@ -25,3 +25,5 @@ Print each on its own card, large, black on white.
 | s01-A22 | chip, shut |
 | s01-A23 | look, like |
 | s01-A24 | cap, caps |
+
+Reveal only at the individual turn. Keep each child’s order on the observation sheet and withhold decoding help. The independent spelling slip at the end uses a different word.

@@ -6,40 +6,62 @@ version: draft, not yet taught
 credit: ours
 ---
 
-
 # Exit cards, days 48 to 51
 
-Each exit has picture cards every child touches and a spoken stem read once. Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one. The teacher hears a rotating six.
+Teacher guide. Keep keys private. Draw or display only the current pictures, with bold outlines and short labels. Use the details in each stem. Label pictures "invented for practice" and say this aloud. Read each stem once. Give thinking time, then signal. Everyone answers at once. Scan the seating list and note exceptions before moving on. Mark each response separately. Public talk is optional.
 
-## Day 48 exit: three pots of parsley and a bucket on the lawn
+## X48 Parsley
 
-**Picture:** three pots of parsley, same cups, soil and start, labeled P1, P2 and P3. P1 in the sun, watered, new leaves. P2 in the shade, watered, leaves falling. P3 in the sun, no water, drooping.
-**Say:** "Join two pairs of pots that make a fair test: one pair for light and one pair for water."
-**Key (teacher):** P1 with P2 for light, P1 with P3 for water. Error A is joining P2 with P3.
+Show three labeled pots with sun or shade, water or crossed drop and leaf signs. All show pot numbers on separate hands for light, then water.
 
-**Picture (b):** a lawn after a bucket that lay upside down on it for a week was lifted: a round patch of pale yellow grass where the bucket was, green grass all around. On a black-and-white copy, draw the patch light (thin, sparse lines) and the grass around it dark (thick, close lines).
-**Say (b):** "A bucket lay on the grass for a week. Say what you see."
-**Key (teacher):** a pale, yellow or lighter patch where the bucket was, and green or darker grass around it. A cause ("it was cold") answers a different question.
+**Read aloud.** Look at three pots of parsley with the same cups, the same soil and the same start. Pot P1 sits in the sun and is watered, and has new leaves. Pot P2 sits in the shade and is watered, and its leaves are falling. Pot P3 sits in the sun with no water, and it is drooping. Join two pairs of pots that make a fair test: one pair for light and one pair for water.
 
-## Day 49 exit: three bean cups, dated February 6
+**Teacher key.** P1 with P2 tests light, because only the light is different. P1 with P3 tests water, because only the water is different. P2 with P3 is A.
 
-**Picture:** three matching cups, A, B and C, equal soil, each seedling 5 centimeters with two green upright leaves. A in the sun with two spoonfuls of water daily. B under a dark cover with no water. C in the sun with no water. A and B have full starting records. C's record has the date, the sun with no water, and 5 centimeters; its leaf box and stem box are empty.
-**Say (a):** "Touch the one change that makes both tests with A fair." Three cards: give B the same water as A; darken C; change nothing.
-**Key (teacher):** give B the same water as A. Error A is touching either of the other cards.
-**Say (b):** "Draw what belongs in the leaf box and the stem box."
-**Key (teacher):** two green leaves and an upright stem. Error E is saying the height is enough.
+## X48b Bucket lawn
 
-## Day 50 exit: a tomato ruler photograph, dated March 3
+Show a pale round patch with green grass around it. Use sparse and dense strokes for contrast. Give each child two lawn cards with the same bucket outline, one with a lighter patch and one with even grass. Each describes the observation quietly and shows the matching card with a marker where the bucket lay.
 
-**Picture:** a ruler standing in soil with zero at the soil, the plant's top at 8, three green upright leaves, a date label "March 3", a label "sunlight with water", and a dated table with one empty line.
-**Say:** "Fill in this line of the dated table."
-**Key (teacher):** March 3, sunlight with water, 8 centimeters, three green upright leaves drawn and labeled. Error E is a height with nothing else.
+**Read aloud.** Look at a lawn picture. A bucket lay upside down on the grass for a week. The picture shows the grass after the bucket was lifted. Say what you see.
 
-## Day 51 exit: sunflower pairs
+**Teacher key.** A round pale or yellow patch where the bucket was, lighter than the green grass all around it. Naming the surrounding green is optional. Return a cause alone for another look.
 
-**Picture:** pair M, two young sunflowers in matching cups with the same soil and water, one in a bright window and one in a dim corner. Pair N, two young sunflowers in different cups with different spoonfuls of water, one in a bright window and one in a dim corner.
-**Say (a):** "Pip says the taller plant is the healthier one. Touch the pair that checks Pip's idea fairly."
-**Key (teacher):** pair M. Error A is touching pair N.
-**Picture (b):** one card of a sunflower that grew under a cover, tall and pale with thin leaves, and three small cards: its height (a ruler), its color and leaves, the color of its cup.
-**Say (b):** "Pip will look at it again next week. Touch the one thing that could show Pip's idea is wrong."
-**Key (teacher):** the color and leaves card. Error B is its height, "taller means healthier". The cup color has nothing to do with it.
+## X49a Bean cups
+
+Show February 6 cups A, B and C with two green leaves and upright stems. Number three choices in spoken order. Everyone signals the number.
+
+**Read aloud.** Look at three bean cups on a card dated February 6. All three have the same soil and start at 5 centimeters. Cup A is in the sun and gets two spoonfuls of water a day. Cup B is under a dark cover and gets no water. Cup C is in the sun and gets no water. Touch the one change that makes both tests with A fair: give B the same water as A, darken C, or change nothing.
+
+**Teacher key.** Give B the same water as A. Then B and A differ only in light, and C and A differ only in water. Either other choice leaves two changes, error A.
+
+## X49b Starting record
+
+Show complete A and B records and the incomplete C record. Read labels. Everyone draws both parts on the paper ticket.
+
+**Read aloud.** Look at the record card for bean cup C. It has the date, the sun with no water, and 5 centimeters. The leaf box and the stem box are empty. Draw what belongs in the leaf box and the stem box.
+
+**Teacher key.** Two leaves in the leaf box and an upright stem in the stem box, the same as the starting records of A and B. Leaf color is optional on a black-and-white copy. Claiming height is enough is E. Describe other omissions.
+
+## X50 Tomato
+
+Show a March 3 tomato with three green upright leaves. Label sunlight with water. Draw the ruler with soil at zero and plant top at 8. Everyone fills one ticket line.
+
+**Read aloud.** Look at the dated tomato ruler photograph. Read it, and fill in this line of the dated table: the date, the light and water, the height and the leaves.
+
+**Teacher key.** March 3, sunlight with water, 8 centimeters, and three upright leaves, drawn or labeled. Leaf color is optional on a black-and-white copy. Height alone is E. Describe other omissions.
+
+## X51a Sunflower pairs
+
+Show M and N. All signal one for M or two for N.
+
+**Read aloud.** Look at two pairs of young sunflowers. In pair M, the cups, the soil and the water are the same, and one plant is in a bright window and one is in a dim corner. In pair N, the cups are different and the spoonfuls of water are different, and one plant is in a bright window and one is in a dim corner. Pip says the taller plant is the healthier one. Touch the pair that checks Pip's idea fairly.
+
+**Teacher key.** Pair M. Its cups, soil and water are the same, so only the light is different. N also changes cups and water, error A.
+
+## X51b Covered sunflower
+
+Show a tall pale sunflower. Number the ruler, leaf and cup pictures in order. Everyone signals the number.
+
+**Read aloud.** Look at a card of one sunflower that grew under a cover: it is tall and pale. Pip will look at it again next week. Touch the one thing that could show Pip's idea, that the taller plant is the healthier, is wrong. Its height, its color and leaves, or the color of its cup.
+
+**Teacher key.** Its color and leaves. If the tall plant is still pale with thin leaves, taller is not healthier. Its height cannot show it, and the cup color has nothing to do with it. Height alone is B. Redirect cup color to plant evidence.

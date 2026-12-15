@@ -7,26 +7,34 @@ credit: All ours.
 ---
 # Day 85 practice
 
-1. [[s05-P85-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P85-R]]
 
-2. [[s05-P85-2]]
+**Teach.** Follow the example on your page.
 
-__________________________________________________
+[[s05-P85-1]]
 
-__________________________________________________
+**Together.** Show each mark before moving on.
 
-3. [[s05-P85-3]]
+[[s05-P85-2]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
 
-__________________________________________________
+[[s05-F85-1]]
 
-4. [[s05-P85-4]]
+[[s05-F85-2]]
 
-__________________________________________________
+[[s05-P85-6]]
 
-__________________________________________________
+[[s05-P85-3]]
+
+[[s05-P85-4]]
+
+[[s05-P85-5]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.

@@ -10,14 +10,14 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-Printed for each table of five. Labels only.
+One set per table. Keep the Day 12 card back until On your own. Reuse in the day 52 small group, day 53 Warm-up and day 56 repair.
 
 ## Three pair cards
 
 **Pair 1:** two corn seedlings in matching cups with the same soil, both in a sunny window. One gets a level spoonful of water and one gets none.
 **Pair 2:** a corn seedling and a marigold seedling in matching cups with the same soil and the same water. The corn sits in the window and the marigold sits under a box with air holes.
 **Pair 3:** two corn seedlings in matching cups and soil. One sits in the window with a spoon of water; one sits under a box with no water.
-**Say:** "Mark fair or not fair. Then touch what is different."
+**Say:** "Touch each difference. Show how many on your fingers. Then show thumbs up for fair or down for unfair."
 
 ## The series
 

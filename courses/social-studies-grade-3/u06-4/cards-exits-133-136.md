@@ -7,9 +7,9 @@ credit: ours
 ---
 # Exit cards, days 133, 134 and 136
 
-Print "made up, for practice" on the invented cards. Day 135 has no exit; it is the check. Each exit is a half slip. The teacher reads each stem aloud once. The key is in key-exits-133-136.md (teacher only).
+Use half slips. Day 135 has the assessment only. Read each card and prompt once. Every child answers independently. Use one response slip per child. Keep the key separate.
 
-## Day 133: Detail Card (made up, for practice)
+## Day 133: Detail Card (invented for practice)
 
 Question: Do the people of Willow Park have a say about the park?
 
@@ -21,7 +21,7 @@ Ask 1: Detail Card. Which detail answers the question, X or Y?
 
 Ask 2: Detail Card. Write a claim that answers the question, using a detail from the card.
 
-## Day 134: Overlap Card (made up, for practice)
+## Day 134: Overlap Card (invented for practice)
 
 A mill ran from 1785 to 1840. A canal opened in 1815 and still runs.
 

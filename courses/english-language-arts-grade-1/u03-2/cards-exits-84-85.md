@@ -5,39 +5,30 @@ unit: 3.2
 version: draft, not yet taught
 credit: ours
 ---
-# Exit pictures, days 84 to 85
+# Exit cards and key, days 84 to 85
 
-Every exit here rereads a named part of the unit's own texts (texts/g1-u3-01); this sheet holds only its pictures. Plain black line drawings on white, thick lines, no shading, no printed words except a label a picture names. Children do not read them; you read the passage aloud.
+Teacher copy only. Prepare a clean copy of the named text or practice card and numbered choices for each child. Draw the named pictures in order with simple outlines. Hide the key and any print for dictation. Read aloud. Allow five minutes for Topic. Everyone answers on paper alone before pairs speak at the same time. For spoken reasons keep a word, sketch or mark on the evidence. Leave anything you cannot verify open. Collect every ticket. After class allow 30 times 20 seconds for Topic and 30 times six seconds for the word slips. Record help separately.
 
-## Day 84 pictures (s03-X84av2, RI.1.3)
+## Day 84
 
-Passage: Feathers Protect, page 2, Fluffing Up (day 84 works Feet That Help, the sparrow and hawk parts).
+**s03-X84av2** Reread aloud the part of Feathers Protect headed Fluffing Up, page 2. Show three pictures: a bird's fluffed-up feathers, the bird's feet, snow alone. Say: "Point to the body part these words tell about." Every child marks the choice independently.
 
-Reread aloud the part of Feathers Protect headed Fluffing Up, page 2. Show three pictures: a bird's fluffed-up feathers, the bird's feet, snow alone. Say: "Point to the body part these words tell about." Hear the day's rotating six.
+**s03-X84bv2** The same part stays in view. Say: "How do fluffed feathers help the bird?" Every child answers independently. Have each child draw the effect of fluffing up.
 
-**Right answer:** The bird's feathers, fluffed up.
+## Day 85
 
-## Day 84 pictures (s03-X84bv2, RI.1.3)
+**s03-X85av2** Show today's printed screen. Show three pictures: the menu choice Feet with its bird icon, the menu choice Beaks with its bird icon, the cover of Feet That Help. Say: "Point to the menu choice and icon that lead you to the fact about webbed feet." Every child marks the choice independently.
 
-Passage: Feathers Protect, page 2, Fluffing Up (day 84 works Feet That Help, the sparrow and hawk parts).
+**s03-X85bv2** Reread aloud the part that choice opens, Feet for Swimming. Say: "What does this page tell you about the duck's feet?" Every child answers independently. Have each child show the foot detail and action.
 
-The same part stays in view. Say: "How do fluffed feathers help the bird?" Hear the day's rotating six.
+## Teacher key
 
-**Right answer:** They help it stay warm on a cold day.
+Accept equivalent evidence from the named part. Keep each mark separate. For a spelling, check the sounds in order and then the conventional spelling.
 
-## Day 85 pictures (s03-X85av2, RI.1.5)
+- s03-X84av2 The bird's feathers, fluffed up.
+- s03-X84bv2 They help it stay warm on a cold day.
+- s03-X84-F Read "Pat has a backpack." Then dictate **backpack** alone.
 
-Passage: the day 85 printed menu choice Feet, leading to Feet That Help, page 2, Feet for Swimming (day 85 routes the hawk, gliding and down facts).
-
-Show today's printed screen. Show three pictures: the menu choice Feet with its bird icon, the menu choice Beaks with its bird icon, the cover of Feet That Help. Say: "Point to the menu choice and icon that lead you to the fact about webbed feet." Hear the day's rotating six.
-
-**Right answer:** The menu choice Feet and its bird icon.
-
-## Day 85 pictures (s03-X85bv2, RI.1.5)
-
-Passage: Feet That Help, page 2, Feet for Swimming (day 85 routes the hawk, gliding and down facts).
-
-Reread aloud the part that choice opens, Feet for Swimming. Say: "What does this page tell you about the duck's feet?" Hear the day's rotating six.
-
-**Right answer:** Skin joins the duck's toes; the feet push the water, so the duck swims.
-
+- s03-X85av2 The menu choice Feet and its bird icon.
+- s03-X85bv2 Skin joins the duck's toes; the feet push the water, so the duck swims.
+- s03-X85-F Read "A catfish can swim." Then dictate **catfish** alone.

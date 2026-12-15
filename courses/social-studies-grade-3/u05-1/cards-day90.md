@@ -17,7 +17,7 @@ Ask: Why might a family move, and how is being made to move different? Answer, f
 
 ## The shore card
 
-A drawn shoreline with a small town, a few houses and a boat. Under it, read aloud once: In 1565 Spanish colonists settled at Seloy, a Timucua town in what is now Florida. (Florida Museum account, sources.csv U5A.) Pairs talk for two minutes: how could settlement change life for people already there?
+A drawn shoreline with a small town, a few houses and a boat. Under it, read aloud once: In 1565 Spanish colonists settled at Seloy, a Timucua town in what is now Florida. (Florida Museum account, sources.csv U5A.) Consider how settlement could change life for the people there. Each child shows a question word on paper when the class builds the board.
 
 Teach the word: a colony is a settlement far from the home country, which the home country claims.
 

@@ -10,7 +10,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 ## Before class
 
-Print each day's cards, practice sheet and held exit stimulus. Print the half-slip ticket separately. Print teacher-key.md for adults only. Use ../u06-1/record.md and ../u06-1/source-index.md. Source and response maps must print at the same size. A no-printer room copies or traces the supplied master, never guesses geography.
+Use the day's print list. Give each child the practice source. Keep key-teacher.md private. Hold exit materials separately until the final part. Print only one response copy per child. Use ../u06-1/record.md and ../u06-1/source-index.md. Source and response maps must print at the same size. A no-printer room copies or traces the supplied master, never guesses geography.
 
 ## Ideas
 
@@ -24,7 +24,9 @@ These terms and routines were looked up in the subject ledger. Give independent 
 
 ## Timing, turns and feedback
 
-Each day has 40 minutes. Follow the named plan parts. Repair one priority in Return and repair; finish other needs within the first five work minutes. Never stack opening repairs. Six single 45-second teacher asks need 4.5 minutes in the work block. Partners talk simultaneously. Passing publicly is allowed. Everyone submits paper; name who was heard on the record. All others receive their written feedback on the next named day.
+On day 119 allow two minutes for the map retry and four for the five capital lookups. In Together check every raised paper before each lookup. Trace the dot and recheck misses. Protect 32 minutes of independent construction. Collect five originals, then reveal the two-minute exit. Keep further repairs for 121. On 120 allow 35 minutes alone, including ten for revisions with one checklist, then five to collect. Give no teaching cues during revision.
+
+- Day 119. Show each capital in turn. Work alone on the four maps and timeline before the exit.
 
 Use one component scale: shown, shown with help, not yet seen. Leave unobserved components blank. Access support is not automatically content help. Every judged item has a named feedback route. Do not average away a missing map theme. Day 120 marking takes about two minutes per child after class; day 131 about three, untested.
 

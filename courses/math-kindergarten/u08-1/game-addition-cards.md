@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read each supplied fact aloud; immediate partner checks use the visible quantity picture. Mix at least two nonzero-addend addition cards and one removal from these two short sets each session. Three parallel partner rounds of two 45-second turns plus thirty seconds tidy fit five minutes. Omit the game on day 137.
+teacher_note: Read two nonzero additions and one removal aloud. Keep the withheld card in the private key. Through day 145 use three partner rounds of 45 seconds each way and 30 seconds to file. Day 137 has quiet checks only. On days 146 to 151 play alone for five minutes outside private turns. Cover each result picture until the child checks the mark.
 ---
 # More mixed game cards
 

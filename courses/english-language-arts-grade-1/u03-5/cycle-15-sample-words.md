@@ -5,6 +5,10 @@ unit: 3.5
 version: draft, not yet taught
 credit: ours
 ---
-# Cycle 15 progress sample, teacher-held
+# Cycle 15 sample for day 98, teacher copy
 
-Teacher-held for day 98, taken one child at a time in the rotation. One word card is shown to be read; the card is removed and one other word is dictated. These are held words: they stay in your folder and are not used as chain words before day 98. The two words are the held items named in the unit assessment rows; they are not printed here.
+Keep these words out of practice. Show only the reading card. Hide it before dictation. Bring the spelling into a sentence and then repeat it alone. Keep both marks apart from the word ticket.
+
+Reading card, **state**. Dictate **cave**.
+
+Allow 24 seconds each for a private reading and a short line, including a tick. Use the remaining six minutes for everyone to spell alone and for sorting the next groups.

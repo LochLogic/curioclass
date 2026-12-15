@@ -19,4 +19,4 @@ Long ago, a businessman named Enoch Pratt lived in the city of Baltimore. He wan
 2. **What he did:** Enoch Pratt and a new library with its door open; shelves of books.
 3. **Now:** people borrowing books at a library in the same city.
 
-Children say what the founder did for the town and which quality it shows (helpful, fair, caring).
+Read twice. Model matching what the founder did for the town to a quality such as helpful, fair or caring.

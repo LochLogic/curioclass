@@ -13,6 +13,8 @@ For Record C, require evidence for the correction. Choctaw voters elect a Tribal
 
 For G, K or M, record only the related component attempted. Carry coordinate order, missing-label limits or the reader's need forward as unresolved.
 
+In Feedback, check every private match against its cue before grouping. Allow ten minutes alone for one fresh repair. Collect the self-review separately. It carries no score.
+
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->

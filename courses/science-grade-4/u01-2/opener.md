@@ -12,7 +12,9 @@ credit: ours
 
 Children connect repeated controlled effects to more energy available for transfer. The practice is constructing explanations; the core idea links speed and motion energy; energy and matter connects the rolling object and receiver. Greater travel supports the inference only when objects and contact conditions match. No numeric energy or different-mass ranking.
 
-Use the operational Day blocks in the section plan. Every meeting is 45 minutes.
+Day 5 teaches transfer from the class table. After the oral listening argument, match records and write three notes alone. Day 6 separates two observations from an explanation before children match the four tire statements. Partners compare only after individual work.
+
+Each meeting lasts 45 minutes. Check every listening label and tire signal before individual matches. Day 6 reviews A in Warm-up. Day 7 takes B in Warm-up and A during On your own.
 
 ## Before class
 
@@ -22,15 +24,15 @@ Print evidence-notes.md; listening-comparison.md; tire-statements.md. Print the 
 
 Retained marble records or ../u01-1/ramp-record-r.md, statement strips, pencils and folders. No live apparatus or digital tool is needed. Match evidence and complete claims; do not rehearse the reserved explanation forms.
 
-A ruler reads nearest whole centimeters; less than one centimeter is not zero. Retain unreadable entries; repeat once within the trial time, then use a separate invented record if unresolved. Print and say invented for practice. Six two-minute trials need twelve minutes; the class observes one station. Two handlers and four observers rotate; all thirty keep records. Protection stays on through packing. Cleanup: two minutes counting and clearing, three for six captains to clean five student pairs each while the adult cleans their own, following product directions.
+Use the retained table or separate invented R. Preserve unclear entries.
 
-Every child may pass during public talk. Hear a rotating six at 45 seconds each inside an existing five-minute work portion. Name those heard on the record; use the next meeting for the next six. Papers from everyone receive written next steps on the next named hand-back day. Read stems aloud, describe pictures, enlarge print, or scribe only the child's own response. No thirty-child oral round.
+During Share or Partners, hear up to six volunteers at 45 seconds each within five minutes. Log names and allow public passing. Check the whole class together on the signal. Every child works alone on the student page and answers the five-minute paper exit on teaching days. Return written next steps with the ticket. Read aloud, enlarge or scribe the child's own response.
 
 ## Common errors and feedback
 
 A: the same object can have more motion energy when moving faster. B: travel is an effect, not measured energy. G: changing listener distance prevents a fair sound comparison.
 
-More than ten misses among thirty is many. Use the receiving Day block and handbacks.csv minutes; never add a second serial repair. Blank work gets a conference during independent work. One scale throughout: shown, shown with help, not yet seen. Item choices and error letters are in key-unit.md.
+More than ten misses is many. Give a shared model for the Warm-up repair. Meet a flexible group during On your own for each further repair, five minutes each. Give others with that gap the same marked example at their desks. Confer on blanks. Use shown, shown with help or not yet seen.
 
 ## Protect independent evidence
 

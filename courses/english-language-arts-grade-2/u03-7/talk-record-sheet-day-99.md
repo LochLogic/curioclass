@@ -17,4 +17,4 @@ One sheet for each group of five. Five names down the side. Four cells across.
 | 4 |  |  |  |  |
 | 5 |  |  |  |  |
 
-Mark each cell with a tick when seen. Write the support used: shown, shown with help, not yet seen. Round 1 is three minutes and round 2 is three minutes. No recording is made.
+Mark each cell with a tick when seen. Write the support used: shown, shown with help, not yet seen. Allow two 30-second turns per speaker and one minute to move. Keep a second copy for the retry, five turns of 30 seconds plus half a minute to move. No recording is made.

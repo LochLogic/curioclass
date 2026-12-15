@@ -20,7 +20,7 @@ Door magnet and frame magnet: red end to blue end. Add washers one at a time on 
 
 Write 0 or "3 or more" as it is.
 
-A criterion is a way to check the need is met.
+Show each target before testing. Afterward judge the two proposals on your own page.
 
 Criterion 1: stays shut with ____ washers hanging.
 

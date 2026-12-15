@@ -7,9 +7,7 @@ credit: ours
 ---
 # Day 15 packet (kept back until day 15)
 
-Printed per child: Card 2, Map X and Map Y, handed out with the response pages so each child's counter sits on their own card.
-
-Read each item once, neutrally. One copy of Cards 1, 3 and 4 for each table of about six, laid flat where every child can see it; one copy of Card 2 and one counter for each child. Do not teach, hint or confirm. Every card prints "invented for practice" in small letters, except the Vermont map, which is old and real.
+Give each child all four cards, a counter and a response page. Read each prompt once, neutrally. Keep individual responses, including any markers on the child's own cards. Do not teach, hint or confirm. Every card prints "invented for practice" except the historical Vermont map. Hear the six remaining claims from their own day 14 sheets after the 22 minutes of packet work.
 
 ## Card 1: Willow Garden Map
 
@@ -23,7 +21,7 @@ Read each item once, neutrally. One copy of Cards 1, 3 and 4 for each table of a
 
 ## Card 3: the Vermont map
 
-**Picture:** A crop of a printed map of Vermont, 1855, enlarged, with its imprint beneath. **Read aloud once from the transcript:** Colton's Map of the State of Vermont. Published by J. H. Colton and Company, 172 William Street, New York. Entered in the year 1855 by J. H. Colton and Company.
+**Picture:** A crop of a printed map of Vermont, 1855, enlarged, with its imprint beneath. **Read aloud once from the transcript, the imprint words as printed (sources.csv 15A; "& Co." read as "and Company"):** Published by J. H. Colton and Company, Number 172 William Street, New York. Entered according to Act of Congress, in the year 1855, by J. H. Colton and Company.
 
 ## Card 4: the signed classroom map
 

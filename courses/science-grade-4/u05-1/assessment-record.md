@@ -69,6 +69,6 @@ Child: ____________________ Date: __________
 | R93b | Reception/response note only | |
 | D93 | Delivery/action note | |
 
-Hear six voluntary turns daily, at most 45 seconds each, 4.5 minutes total.
-Other children return paper that day. No serial oral assessment queue; record who was heard.
+Keep public turns separate from evidence. All thirty submit individual papers.
+Collect day 92 by table envelope. On day 93 check every marked route against feedback.
 All tickets and papers return on named hand-back days, including those of children who pass publicly.

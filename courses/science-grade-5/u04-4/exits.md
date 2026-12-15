@@ -9,7 +9,9 @@ credit: All ours.
 
 # Held current-day exit tickets
 
-Teacher cutting master: print current day only. Each block is one half slip.
+Cut the current half slip only. Give one to each child at exit time.
+
+Work alone. Return your slip.
 
 ## Day 75
 

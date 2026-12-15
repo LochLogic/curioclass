@@ -12,7 +12,7 @@ Name: ______ Day: ____
 
 Draw the place when the living things lived there.
 
-(a large blank box for the drawing)
+{sketch}
 
 Label each part: I drew this because of find ____.
 
@@ -22,4 +22,4 @@ In a second color, write what you changed and the find that made you change it.
 
 I changed ______ because ______.
 
-Which layer is older? ______
+For a layered site, mark the order and give a reason.

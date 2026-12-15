@@ -9,11 +9,18 @@ credit: ours
 
 ## What the section does
 
-Day 102 returns the written feedback, lets each child correct one thing and finish a final copy, and then children share the paragraph in fives and say which card answered which part. A shared keyboard station lets fifteen pairs type one sentence of a class paragraph. Day 103 sorts the children by their commonest error letter into four repair tables and ends with a fresh source line answered on paper.
+Day 102 returns the written feedback, lets each child correct one thing and finish a final copy, and then children share the paragraph in fives and say which card answered which part. A shared keyboard station lets fifteen pairs type one sentence of a class paragraph. Day 103 sorts the children by their commonest error letter into four repair tables and uses a fresh source on paper before the spoken ticket.
 
 ## How the days run
 
-Day 102 closes the cycle 17 foundations check with a written fifteen minutes. Day 103 begins cycle 18 (-ible and -able) and starts the day with a short spoken repair. The repair tables work from named tasks while the teacher takes four turns of about nine minutes each.
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 102.** Publish and share. Scan every response before releasing the class for 32 minutes of individual work. Signal the source letter and mime the final location.
+- **Day 103.** Check the displayed sort, group by the marked need and keep the independent retry. Trace the transport from one flower to the other.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

@@ -10,4 +10,19 @@ rows: 32
 ---
 # Unit 2 record sheet: clues from the past
 
-Write each child's name down the left. Two rotations run side by side. The spoken why of each daily exit is heard from a rotating six: the first six on days 11 and 16, the second six on days 12 and 17, the third six on day 13, the fourth six on day 14, the fifth six on day 15, and on day 19 the children not heard on day 18 first. The calendar sentences for item 2 are heard from four groups of six: group A on day 13, B on day 14, C on day 15, D on day 16, each revising one sentence from the teacher's picture feedback in the next day's calendar corner, and each group's revised sentence is final by day 17. Keep a column naming which group each child is in and a cell for the date the sentence was heard and the date it was revised. Each E column is one exit: one tick when the child marks the card, by pointing, circling, placing or drawing, and a note when the spoken why was heard. The End columns are the day 18 observation, one cell a look-for: 2 when the child shows it alone, 1 when it needs a content prompt (shown with help), 0 when the part was heard and not yet seen. Leave a cell blank when a part was not heard. For item 2, a revised sentence from days 14 to 17 counts for the tense looks; a child with none is heard on the invented record of day 18. Record paper evidence and spoken evidence apart. A child may pass; try again another day and put the date in the cell. Never write a count of reminders, and never post this sheet where it ranks children.
+Keep a private row per child. Copy day 10's missing facts and reasons. Record the day 11 order and day 14 washing retrieval without scores. Save day 17 past-word squares separately.
+
+Log each exit placement or circle and visible explanation separately. Mark shown, shown with help or not yet seen. Record only words actually heard. Do not infer verb production from fingers. Note the date, name and words for optional partner talk separately. Return tickets at the next teaching opening, day 17's on day 19. On day 19 scan the two placements and the loose ring before the same-day self-check. Allow ten minutes after each lesson for 30 tickets at 20 seconds each.
+
+| Calendar group | Fresh | Revise | Record per child |
+|---|---|---|---|
+| A | 13 | 14 | past, present, future |
+| B | 14 | 15 | past, present, future |
+| C | 15 | 16 | past, present, future |
+| D | 16 | 17 | past, present, future |
+
+Enter group, dates and heard forms by each name. Six children per group, 20 seconds each per telling. Give written picture feedback after the first telling. Use only revised forms for item 2 or hear the missing triple on day 18. Prioritize gaps, including absences. Leave unobserved cells blank.
+
+Day 18 has one cell per look-for. Use 2 for shown alone, 1 with help and 0 for not yet shown after an attempt. Separate time understanding from English grammar. Score after class at two minutes per packet, 60 minutes for 30. Include both event rows, bell evidence and both source reasons. Optional talk never fills a missing paper response.
+
+Day 19 records the private group, fresh attempt, both exit responses and self-check separately. Flag remaining needs for day 20 seating. A child may pass in public. Keep the sheet private.

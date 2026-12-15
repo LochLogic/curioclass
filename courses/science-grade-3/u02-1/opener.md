@@ -14,13 +14,19 @@ Six days, 17 to 22. Day 17 is the hook: a steel clip on a thread leans toward a 
 
 ## How the days run
 
-Each day is 45 minutes. Most days hold a short return and repair of 2 minutes a letter, the main work, a 3-minute exit and 5 minutes of clean-up. Days 17, 18, 21 and 22 start with the weather record. Every child may pass in public talk. The teacher hears a rotating six each day and marks who on the record sheet. Nothing in this section is scored. The scored records come in section 2.3.
+Days 17 to 22 take 45 minutes each. Retrieve before the demonstration, show the first drawing, then work from a test plan that everyone holds up. On day 18 check the change, controls and observation. On days 19 to 21 check predictions and what stays fixed before releasing six teams. A pair handles materials while a trio watches and records. Trade jobs. Everyone keeps all readings. On day 22 use fingers on every sort, then revise alone before exchanging questions.
+
+If no table can be read, say these examples are invented for practice. Day 19, gaps 3, 6 and 9 cm, lean readings in cm of 2/2/2, 1/1/1 and none seen three times. Day 20, three tries each at 4 cm, unlike ends 1 cm toward, like ends 1 cm away. Steel moved toward either end. Day 21, three tries each at 4 cm, one magnet 1 cm, stack 2 cm, clip 1 cm, opposite magnet 2 cm toward, foil none seen. Never mix these with real readings.
+
+Use a sheet for boards. Give everyone time to commit before the signal. Reshow after a correction. Choose the small group from the last tickets and release children back to their own records. Talk is optional.
+
+At the exit, give each child only today's picture strip. Keep the read-aloud prompts with you. Read one at a time, waiting for everyone to finish the paper part first. Children whisper each oral answer and show the reasoning with hands or by pointing on their own strip. Thumbs up means yes, down means no. Hold or repeat the full signal until scanned. Read six tables of five, ten seconds per table for each prompt. Log exceptions on a seating chart and tick each table when complete. Check the papers after class. Count missing evidence separately from a wrong claim.
 
 ## The ideas, at an adult's level
 
 - **A pull or a push can cross a gap.** The clip leans toward a magnet it does not touch. The arrow starts on the thing pulled and points across the gap.
 - **Each magnet has two ends.** Children say "red end" and "blue end", never "pole". Unlike ends attract and like ends repel, so turning one magnet can flip a pull into a push.
-- **Steel is pulled by either end.** A clip near either end becomes a temporary magnet, so it is pulled and never pushed. Aluminium is not pulled. Not every metal is.
+- **Steel is pulled by either end.** A clip near either end becomes a temporary magnet, so it is pulled and never pushed. Our magnet does not visibly move aluminum. Not every metal is.
 - **A closer gap gave a bigger lean in our trials.** The pull weakens quickly as the gap grows, so a far gap can show nothing. None seen is not no force.
 - **Two magnets are not promised to be twice as strong.** Say only what the trials showed.
 - **A rubbed comb lifts light paper by a different cause.** Day 17 only shows it. Section 2.2 asks the questions.

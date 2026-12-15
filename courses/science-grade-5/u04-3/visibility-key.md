@@ -15,6 +15,8 @@ One dot means one clear observed evening.
 example: ● ●
 ```
 
+Show the count with your fingers.
+
 [[s04-P71-key]]
 
 ________________________________________________________________

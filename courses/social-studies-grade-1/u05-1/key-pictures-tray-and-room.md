@@ -13,7 +13,7 @@ Teacher only. Keep apart from pictures-tray-and-room.md; never hand to children.
 
 ### Picture 1: the tray from the side and from above
 
-**Teacher key.** The picture from above shows where each thing sits, so it is the map. The side picture shows what the things look like but hides where they sit. Each mark stands for one object. Say "stands for" while touching the object and then its mark. On day 45 make a new arrangement of the same three objects and let children point to its drawing.
+**Teacher key.** The picture from above shows where each thing sits, so it is the map. The side picture shows what the things look like but hides where they sit. Each mark stands for one object. Say "stands for" while touching the object and then its mark. On day 45 make a new arrangement of the same three objects and have each child mark the matching drawing.
 
 ### Picture 2: our classroom from above
 
@@ -21,4 +21,4 @@ Teacher only. Keep apart from pictures-tray-and-room.md; never hand to children.
 
 ### Picture 3: the playground (retrieval, unmarked)
 
-**Teacher key.** These are review of position words and picture maps. A miss is repaired in the teaching part, not marked.
+**Teacher key.** These are review of position words and picture maps. Scan each individual mark. Bench between trees, gate beside slide, sitting shows the real bench. Match object and picture in the small group during On your own.

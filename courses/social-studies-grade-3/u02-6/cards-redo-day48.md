@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fresh redo cards, day 48
 
-Invented for practice. Print "invented for practice" on every card. One item for each group. Not scored on the record sheet.
+Invented for practice. Print "invented for practice" on every card. Reading copy only. Keep covered through reteaching. Read each case once. Everyone answers their group's two parts on side 1 alone. Return written cues on day 49. No score.
 
 **Wexley Card.** The council decided to charge a small fee to use the roller rink. The mayor's staff open it each morning. Ask: Who decided to charge the fee? Who pays it?
 

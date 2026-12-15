@@ -5,7 +5,7 @@ unit: 3.3
 version: draft, not yet taught
 credit: ours
 ---
-# The Lost Coats (day 27 model, used again on day 28)
+# The Lost Coats (day 27 model)
 
 An invented picture story in four pictures, read aloud twice. Say first: "This story is made up." Plain black line drawing on white, thick lines. One person acts in each picture.
 
@@ -44,4 +44,19 @@ A child holds up a coat with a smile. The long table is nearly empty.
 
 ## For the teacher
 
-This is the day 27 model and the day 28 reference for how an action becomes a reason. Wrong answers are voiced by "someone might say," never by a named child. The story is made up and said to be made up. Do not use it in an exit or end item.
+This is the day 27 model. Wrong answers are voiced by "someone might say," never by a named child. The story is made up and said to be made up. Do not use it in an exit or end item.
+
+## A helper remembers the coats
+
+Invented for practice. Read this second account as a note from one of the helpers.
+
+"The box was full when I came in. I put coats in rows with the other helpers. I saw the owners pick them up."
+
+Everyone signals the picture for each part. Compare the full box, the sorting and the result. The pictures also show who gave the job. Cover faces and trace actions if the order is reversed.
+
+## Personal records for day 27
+
+Invented for practice. Make each line into four separate, shuffled pictures. Read the events aloud. Each child takes one set and draws an explanation before comparing.
+
+- A clock on a wall. A visitor finds the library. A visitor asks directions. A helper points down the hall.
+- A child waters seeds. A bird sits on a fence. Sprouts come up. A child plants seeds.

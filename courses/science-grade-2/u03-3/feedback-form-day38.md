@@ -8,7 +8,11 @@ credit: ours
 
 # Feedback form (day 38)
 
-<div>Name: ______________ &nbsp; Teacher fills in. One component, one next step.</div>
-<div style="margin-top:.1in">The part we will work on: ______________</div>
+<div>Name: ______________ &nbsp; One component, one next step.</div>
+<div style="margin-top:.1in">Test or job: ______________</div>
 <div style="margin-top:.1in">Your next step: ______________________________</div>
-<div style="margin-top:.1in">What you showed: ______________________________</div>
+<div style="margin-top:.1in">Fresh card (a to h) ______ or new record ______<br>What you showed: ______________________________</div>
+
+Hat evidence ____________________
+
+Still open ____________________

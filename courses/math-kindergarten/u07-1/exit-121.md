@@ -5,7 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. The two lower rows show the loose pieces of the builds above. Leave both rows visible.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. The two lower rows show the loose pieces of the builds above. Leave both rows visible.
 exit: half
 ---
 # Day 121 picture slip

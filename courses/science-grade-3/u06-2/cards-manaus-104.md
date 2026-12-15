@@ -8,7 +8,7 @@ credit: ours
 
 # Manaus and town cards (day 104)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Teacher reads each card aloud once. Numbers come from public weather records, rounded, with counts made by us.
+Use the supplied weather records. Teacher reads each card aloud once. Numbers come from public weather records, rounded, with counts made by us.
 
 ## Atlas card: Manaus
 

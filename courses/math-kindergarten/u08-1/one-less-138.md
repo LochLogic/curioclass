@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 1, not yet taught
 credit: All ours.
-teacher_note: Hold this new case until the final three Connected work minutes. Read the single ask aloud; the arrow marks one sail leaving. Child creates the changed collection in the blank space. Feedback after collection, independent day 139 revision before later judgment.
+teacher_note: Hold this new case until the last three minutes of On your own: separate changes. Read the single ask aloud; the arrow marks one sail leaving. Child creates the changed collection in the blank space. Feedback after collection, independent day 139 revision before later judgment.
 ---
 # One less
 

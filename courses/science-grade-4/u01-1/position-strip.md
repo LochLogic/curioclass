@@ -16,4 +16,6 @@ A toy passes these places at steady beats.
 
 Invented for practice. A toy passes equally spaced marks A, B and C at steady beats. Mark its next place.
 
+Hold up your completed strip.
+
 Next place: __________________

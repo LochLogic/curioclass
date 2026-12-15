@@ -8,9 +8,9 @@ credit: ours
 
 # Butterfly and frog cards (days 40 and 41)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
-Photograph cards. Pairs sort the cards that belong to one animal.
+Photograph cards. Show your first grouping alone. Compare with a partner after the example.
 
 ## Butterfly
 
@@ -26,4 +26,4 @@ Card F: a tadpole with a tail and no legs.
 Card G: a froglet with small legs and a short tail.
 Card H: an adult frog on a rock. A second picture shows eggs in the water beside her.
 
-The chrysalis card has a pupa-like stage. The frog cards have none. Times on the cards describe these animals.
+The chrysalis is the butterfly's pupa. The frog cards have none. Times on the cards describe these animals.

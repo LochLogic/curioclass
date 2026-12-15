@@ -8,6 +8,18 @@ credit: ours
 
 # Bend record sheet (day 33)
 
-<div>One sheet for each group. After the adult sets one block on the middle of the strip, read how far the middle dropped, in whole centimeters, from ruler zero at the top of the strip.</div>
-<table style="width:100%;border-collapse:collapse;margin-top:.1in"><tr><th style="border:1px solid #000;padding:.05in">Strip</th><th style="border:1px solid #000;padding:.05in">Drop at the middle (cm)</th></tr><tr><td style="border:1px solid #000;padding:.05in;height:.3in">card strip</td><td style="border:1px solid #000;padding:.05in;height:.3in"></td></tr><tr><td style="border:1px solid #000;padding:.05in;height:.3in">plastic strip</td><td style="border:1px solid #000;padding:.05in;height:.3in"></td></tr><tr><td style="border:1px solid #000;padding:.05in;height:.3in">fabric strip</td><td style="border:1px solid #000;padding:.05in;height:.3in"></td></tr></table>
-<div style="margin-top:.1in">The strip that stays most level is ______.</div>
+<div>Use one sheet per group. Record your material and both drops from the unloaded middle in whole centimeters. Only an adult places the block.</div>
+
+Material ____________  Table ______
+
+Trial 1 ______ cm     Trial 2 ______ cm
+
+Held the block without tearing?   yes   no
+
+Copy the second drops from the class chart.
+
+| Material | First table | Second table |
+| --- | --- | --- |
+| Card | 1 ____ | 4 ____ |
+| Plastic | 2 ____ | 5 ____ |
+| Fabric | 3 ____ | 6 ____ |

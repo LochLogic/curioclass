@@ -10,9 +10,11 @@ credit: ours
 
 Name: ____  Day: 28
 
+On your own, compare both logs.
+
 I implemented this step: __________________________________
 
-Adult observation initials: ____
+Adult observation initials: ____  Assistance: ____  My trial: ____
 
 My original log showed: __________________________________
 

@@ -17,14 +17,4 @@ Cut into separate strips. Water's route is traced separately.
 | Clouds and rain occur along the rising path. |
 | Air continues beyond the ridge with less moisture. |
 
-[[s05-P86]]
-
-________________________________________________________________
-
-________________________________________________________________
-
-[[s05-P87]]
-
-________________________________________________________________
-
-________________________________________________________________
+Use your own strips. Predict before uncovering a hidden strip.

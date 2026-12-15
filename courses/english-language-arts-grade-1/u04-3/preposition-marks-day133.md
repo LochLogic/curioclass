@@ -7,4 +7,4 @@ credit: ours
 ---
 # Preposition marks
 
-Six word cards, on, near, away from, by, under and behind, one small paper nest and one paper bird. You move the bird and say the sentence; pairs move the bird to match a where word you say.
+Six word cards, on, near, away from, by, under and behind, one small paper nest and one paper bird. You move the bird and say the sentence; children individually move the bird to match a where word you say.

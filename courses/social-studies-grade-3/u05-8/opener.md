@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Five days of 40 minutes. Day 117: gather evidence from two sources by two makers and link a supporting question to the big question. Day 118: write a short claim with two named sources and a limit; no exit. Day 119: written feedback, revisions and a fresh timeline. Day 120: the end-of-unit check from two dossiers. Day 121: the response.
+Five days of 40 minutes. Day 117: gather evidence from two sources by two makers and link a supporting question to the big question. Day 118: write a short claim with two named sources and a limit, then mark a revision. Day 119: written feedback, revisions and a fresh timeline. Day 120: the end-of-unit check from two dossiers. Day 121: the response.
 
 ## The ideas, at an adult's level
 
@@ -24,6 +24,12 @@ Five days of 40 minutes. Day 117: gather evidence from two sources by two makers
 
 AG is counting two details from one maker as two sources. AH is saying a question helps when it does not connect. J is letting wishes prove what happened. K is thinking a new thing ended the old at once. Copying an answer is not fixing it.
 
+## Checking the work
+
+Scan all maker counts before independent claims. Day 118 ends with a marked revision after partner feedback. Day 119 starts with the claim cue, then the class marks where a revision belongs. Circle a prepared timeline cue on each first attempt before the independent correction. Day 120 uses individual sheets. On day 121 check every sort and group signal, then collect both parts of each independent fix.
+
+Read the cards aloud. Give each child the source for independent work. Scan every response in Together, revisit the evidence on a miss and check again. Collect one exit per child. Record any help privately. A pass on public talk never removes the paper option.
+
 ## Supplies
 
 The question board, the blank claim frame (blank-day118-claim-sheet.md), the paper timeline strips, colored pencils, the dossiers (packet-day120.md), the key (key-day120.md), the written moves (written-moves-day121.md), and the fresh cases (cards-day121-fresh.md). Cards: cards-day117-sources.md. Exit cards: cards-exits-117-119.md. Keys: key-exits-117-121.md. No tool.
@@ -36,5 +42,5 @@ Read each dossier card aloud. Use paper strips and a pencil. Fold a page in half
 
 - The law card (Massachusetts, 1641) and the Atkins record (free Black resident, 1645 to 1705, bought a house in 1670) are from the Boston exhibit (U5R). Atkins was read in a page summary only: reread the page before the day 120 packet is printed.
 - Nothing from the Smithsonian page is used (refused). Day 99 reads only Waterhouse's sword line (U5AI); his open-houses line is held for dossier A (U5R8). The report's slur is never printed or read.
-- Day 118 has no exit by design. It carries a retained claim sheet.
+- The marked line on the day 118 claim sheet is the writing exit. Return it with a cue on day 119.
 - Q4's drawing shows water drawn from a well and butter churned by hand. Day 110 used light and washing, so the end item is a different case.

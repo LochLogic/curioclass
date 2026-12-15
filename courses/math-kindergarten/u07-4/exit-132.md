@@ -5,7 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. After recording the count, indicate only the two arrowed pieces. Offer matching loose pieces to turn.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. After recording the count, indicate only the two arrowed pieces. Offer matching loose pieces to turn.
 exit: half
 ---
 # Day 132 picture slip

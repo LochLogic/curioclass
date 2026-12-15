@@ -5,7 +5,7 @@ unit: 5.3
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Teacher reads aloud. Invented for practice.
+teacher_note: Teacher reads aloud. Invented for practice. Use the supplied correction in Together. Save Two mats for Partners.
 ---
 # Day 99
 

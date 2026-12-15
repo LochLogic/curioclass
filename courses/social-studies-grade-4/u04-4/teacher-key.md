@@ -35,6 +35,12 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P71-6** asks: Name the historical communities whose homeland this route entered.
   - Answer: St. Lawrence Iroquoian communities.
   - Wrong: Only French newcomers lived there. (error C, Predicted, untested; judge the requested component only)
+- **P71-4** asks: Which time word shows the activity continues?
+  - Answer: Still.
+  - Wrong: Exhibit is the time word. (error J, Predicted, untested; judge the requested component only)
+- **P71-5** asks: Which word shows present activity in the fresh label?
+  - Answer: Currently.
+  - Wrong: The title alone shows present activity. (error J, Predicted, untested; judge the requested component only)
 
 ## Day 72
 
@@ -56,6 +62,12 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P72-6** asks: Name the people whose town was Hawikuh.
   - Answer: A:shiwi people, also called Zuni.
   - Wrong: Nobody lived there. (error C, Predicted, untested; judge the requested component only)
+- **P72-4** asks: Does this departure record describe empty land?
+  - Answer: No. People were already living there.
+  - Wrong: Yes, arrival makes it empty. (error C, Predicted, untested; judge the requested component only)
+- **P72-5** asks: Does the flag prove agreement in this made-up notice?
+  - Answer: No. The notice gives no agreement evidence.
+  - Wrong: Yes, the flag proves agreement. (error N, Predicted, untested; judge the requested component only)
 
 ## Day 73
 
@@ -72,6 +84,24 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P73-3** asks: Place the supplied event on your separate century-tick strip.
   - Answer: Cartier 1534 is 1.02 centimeters after 1500, or 16.02 centimeters after 1000.
   - Wrong: Put 1534 at the 1600 tick. (error T, Predicted, untested. This response addresses the actual ask)
+- **P73-4** asks: What effect does the made-up fence record document?
+  - Answer: People lost access to the garden.
+  - Wrong: Everyone gained equal access. (error E, Predicted, untested; judge the requested component only)
+- **P73-5** asks: How many years separate adjacent marks?
+  - Answer: One hundred years.
+  - Wrong: Each gap is one year. (error F, Predicted, untested; judge the requested component only)
+- **P73-6** asks: Find the distance for 1175 after 1100 on the practice scale.
+  - Answer: 2.25 centimeters.
+  - Wrong: Three centimeters because every marker fills a century. (error T, Predicted, untested; judge the requested component only)
+- **P73-7** asks: Does the shared year prove that the recital caused the race?
+  - Answer: No. Shared time alone gives no causal evidence.
+  - Wrong: Yes, the shared year proves cause. (error P, Predicted, untested; judge the requested component only)
+- **P73-8** asks: Extend the single activity bar by twenty-five years on the practice scale.
+  - Answer: Extend it 0.75 centimeters from its supplied start.
+  - Wrong: Extend it three centimeters. (error T, Predicted, untested; judge the requested component only)
+- **P73-9** asks: What aim does this made-up search record support?
+  - Answer: Finding fresh water.
+  - Wrong: Only harmless curiosity. (error D, Predicted, untested; the supplied target establishes a practical aim)
 
 ## Day 74
 
@@ -88,5 +118,16 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P74-2** asks: Name Cartier's region from its bar label.
   - Answer: St. Lawrence.
   - Wrong: Southwest. (error G, Predicted, untested. This response addresses the actual ask)
+- **P74-3** asks: How long is a twenty-year interval on this repair scale?
+  - Answer: One centimeter.
+  - Wrong: Five centimeters. (error T, Predicted, untested; judge the requested component only)
+- **P74-4** asks: Read the length for a forty-year interval on the fresh scale.
+  - Answer: Two centimeters.
+  - Wrong: Four centimeters. (error x, Predicted, untested; judge the requested component only)
+- **P74-5** asks: Do the supplied bars alone show a causal connection?
+  - Answer: No. They show time and place, without a connecting action.
+  - Wrong: Yes, sharing years proves cause. (error P, Predicted, untested; judge the requested component only)
 
 <!-- end keys -->
+Use these answers after each child shows a response. Mark the page during Together, or scan raised sheets on day 73. Recheck the clue before independent work. Keep exit answers private until every paper is in.
+

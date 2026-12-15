@@ -1178,3 +1178,77 @@ sc3-P140c,It costs money.,,,x,a cost named as a benefit
 sc3-P140d,Secondary.,,,x,date of making not used
 sc3-X140,The same answer again.,,,x,a copy is taken to be an answer
 sc3-X140b,I just think so.,,,x,no detail from the card
+s01-W1,It looks nice.,,,x,"Review the evidence. Who made the photograph, or when was it made?"
+s01-W2,I like the park.,,,O,"Review the evidence. A relevant map, photograph or biography and one fact it gives about the place."
+s01-W3,I like bikes.,,,O,"Review the evidence. People carrying supplies need room to enter, or another group with a linked use."
+s01-W4,Europe in the Pacific.,,,A,Review the evidence. Both continents on land and the Pacific west of South America.
+s01-W5,Northern is my continent.,,,A,"Review the evidence. Tokyo is in Asia, northern and eastern. Cape Town is in Africa, southern and eastern. Mexico City is in North America, northern and western."
+s01-W6,2A,,,L,"Review the evidence. A2, with the star in the first column and second row from the bottom."
+s01-W7,"Yes, they are equally wet.",,,E,Review the evidence. No. Death Valley gets much less rain than the Great Smoky Mountains lowlands.
+s01-W8,Green means shelter.,,,B,"Review the evidence. Triangle for shelter, square for grove, circle with a cross for swings."
+s01-W9,Three steps.,,,D,Review the evidence. The approximate whole-bar count between the two marked public places on the teacher overlay.
+s01-W10,Door and shelf reversed.,,,L,Review the evidence. The door and shelf in their observed positions relative to each other.
+s01-W11,Everyone there is the same.,,,x,Review the evidence. They share a climate feature. Their people may differ.
+s01-W12,Northeast is a state.,,,F,"Review the evidence. Iowa is a state, Northeast a region, and the lake and mountains are physical features."
+s01-W13,Only the states touching ours.,,,S,"Review the evidence. Northeast or West 11, Midwest or Southeast 12, Southwest 4. Count every state once."
+s01-W14,West is a state.,,,F,"Review the evidence. Maine is a state, West a region, the river and lake physical features."
+s01-W15,Cape Cod is a bay.,,,F,"Review the evidence. Ohio and Maine are states, Midwest and West regions, Cape Cod and Chesapeake Bay physical features."
+s01-W17,People changed nothing.,,,Q,Review the evidence. People put in swings and a sandbox.
+s01-W18,Pond and fence.,,,P,Review the evidence. A fence could steer walkers away from the water or toward an opening.
+s01-W19,I like boats.,,,K,"Review the evidence. This ferry carries bicycles, supported by the photograph."
+s01-W20,The photo proves why the stand was built.,,,G,Review the evidence. The stop is shown. Travel is suggested. The purpose is unknown.
+s01-W21,I like mountains.,,,O,"Review the evidence. A relevant fact, such as where a pass lets a road cross hills."
+s01-W22,A map and a photograph.,,,K,Review the evidence. The map locates a bus stop and the photograph shows people waiting beside it.
+s01-P22-1,A square.,,,B,Review the evidence. The triangle.
+s01-P22-2,The top.,,,C,Review the evidence. The lower side.
+s01-P22-3,Three steps.,,,D,Review the evidence. About three bars.
+s01-P22-4,Georgia.,,,F,Review the evidence. Southeast.
+s01-P22-5,A river.,,,B,Review the evidence. A lake.
+s01-P22-6,4B,,,L,"Review the evidence. B4, the letter first."
+s01-P24-1,South.,,,C,Use the move card for C and compare the mark with the fresh case.
+s01-P24-2,Asia.,,,A,Use the move card for A and compare the mark with the fresh case.
+s01-P24-3,Maine is a region.,,,F,Use the move card for F and compare the mark with the fresh case.
+s01-P24-4,The town has a lake.,,,P,Use the move card for P and compare the mark with the fresh case.
+s01-P24-5,Everything changed.,,,R,Use the move card for R and compare the mark with the fresh case.
+s01-P24-6,The map and photo prove it.,,,K,Use the move card for K and compare the mark with the fresh case.
+s02-T25,Talk over everyone.,,,AC,ignores the speaker
+s02-T28,All three run the country.,,,A,confuses levels
+s02-T29,It decides court cases.,,,A,confuses making laws and judging cases
+s02-T30,Mayor.,,,B,assumes the mayor runs daily work in every city
+s02-T31,My building principal.,,,A,substitutes a building leader for the district body
+s02-T33,All visitors.,,,K,confuses attendance with voting
+s02-T34,The music.,,,x,confuses the problem with what needs protection
+s02-T36,Only voters can help.,,,D,excludes children
+s02-T37,It is always easy.,,,E,ignores a difficulty
+s02-T39,I must agree.,,,G,confuses restating with agreement
+s02-T40,Vote right away.,,,AA,skips hearing reasons
+s02-T44,Town council.,,,I,substitutes a town government
+s02-T45,I like.,,,V,gives a preference in place of a link
+s02-T46,The Class record.,,,J,title alone
+s03-P56e,Rice.,,,x,names the chosen good instead of the next-best alternative
+s03-T49,A rule.,,,x,names no group
+s03-T51,All goods.,,,V,calls work a good
+s03-T52,Natural.,,,U,confuses a tool with its raw material
+s03-T53,Two sails.,,,S,confuses a task with a specialist output
+s03-T54,Cook to kite maker.,,,x,reverses the payment
+s03-T55,$6.,,,F,counts all sales as profit
+s03-T57,$6.,,,D,gives money alone instead of the job
+s03-T58,All the cards left.,,,Z,names every alternative
+s03-T59,Two rewards.,,,Q,takes a charge for a reward
+s03-T60,"Eastside, Riverbend.",,,W,misses member ownership
+s03-T62,Cafe to Ecuador.,,,x,reverses the route
+s03-T64,All traders' views.,,,J,generalizes one speaker to everyone
+s03-T65,It is nice.,,,K,substitutes preference for evidence
+s03-T66,Everywhere.,,,J,extends the evidence to all places
+s04-E89,"One, the garden photo.",,,H,A shared topic alone is taken as evidence that someone teaches.
+s06-T125,The leader decides alone.,,,T,no way for people to have a say
+s06-T126,When every event happened.,,,x,the date of the telling is confused with the event
+s06-T127,The teacher choosing alone.,,,T,command taken for consent
+s06-T128,The state contains the country.,,,x,the two levels are reversed
+s06-T129,Both give reasons for independence.,,,E,the two document jobs are merged
+s06-T130,Just the title.,,,x,source details missing
+s06-T131,Citizenship and voting are one heading.,,,D,membership confused with voting
+s06-T132,A picture with only its name.,,,B,the symbol is named without its meaning
+s06-P132b,The Statue proves everyone had liberty.,,,F,the ideal is taken for evidence of equal liberty
+s06-T133,Just the titles.,,,G,titles substituted for evidence
+s06-T134,The gaps are equal.,,,H,equal gaps despite unequal spans

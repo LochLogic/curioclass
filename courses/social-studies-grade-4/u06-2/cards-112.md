@@ -11,8 +11,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Constitution: a basic plan that sets up government and limits its powers.
 Congress: the national legislature. States have senators and voting House members.
-Territory: has local government but lacks state representation in Congress.
-Delegate: may serve on committees but lacks the final House vote.
+Interior Department summary. An inhabited territory can have its own local government.
+House summary. Delegates may serve on committees but lack a final House vote.
 
 ## Historical limit
 

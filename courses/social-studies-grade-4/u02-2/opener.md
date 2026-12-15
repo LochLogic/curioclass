@@ -15,20 +15,24 @@ Use the unit record in u02-1, one copy per student. Section records continue the
 ## The ideas
 First Nations, Inuit and Métis are distinct living Indigenous peoples. Name the Haida Nation specifically; use its own council account. Name Zapotec language grouping and the binational organization by their own names. A language count retains its census year and counted group. It is not total national population. Keep Michif and the institute project unseen until X23. Government records describe functions, without current leader names. Separate office-function notes from the independent comparison. City locators show selected places, not complete country outlines. Relate wood to lumber or water to agriculture; never infer every resident has one job.
 
+Keep the Article 2 dates with the teacher copy for day 23. Section C recognizes Afro-Mexican peoples. The relevant changes were August 9, 2019 and September 30, 2024.
+
 ## Errors and response
 I: one source sample is generalized to everyone. M: current Indigenous peoples are described only in the past. D: an office label or map is used to infer an unsupported function or climate.
 More than a third missing: teach one priority to all. Otherwise meet one group.
-Return all papers with one written move in the named slot. Normal repairs use five opening minutes and five work minutes.
-Day 29 has only five opening repair minutes. Never replace the model with a repair.
+Return all papers with one written move in the named slot. Use up to five Warm-up minutes on one repair and continue with the group during On your own.
+Day 29 has four Warm-up minutes and a one-minute plan check. Never replace the model with a repair.
 Judge content separately from grammar, handwriting and access support.
 Use shown, shown with help, or not yet seen. Leave unattempted components blank.
 
 ## Turns and feedback
-Pairs take two 45-second turns in parallel. Six teacher-heard comments take 4.5 minutes.
-Collect paper from everyone else and return it the next named day.
+Pairs take two 45-second turns in parallel. Check every child's response before the next step. Collect every individual paper and return it on the named day.
 Days 28 and 29 each reserve 25 minutes: thirty findings take 22.5 minutes, transitions 2.5.
 Private desk findings use the same roster. Retain parallel listener replies; E8b judges them once.
-Day 38 holds four sequential five-minute groups, one priority per student.
+Day 38 holds up to four five-minute groups, one priority per student.
+
+## Daily checks
+Use individual copies throughout. Check the year and counted group on 23, office action on 24, city in both sources on 25 and resource link on 26. Keep all six topics in each folder.
 
 ## Supplies and access
 people-sources; government-sources and government-table; land-sources; industry-sources; topic-notes; blank source-log; country locators; separate exit half slips.

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key, the day 89 redo cards
 
-Teacher only. Never given to children.
+Teacher only. Keep E89 here. Read the prompt aloud at the exit. Scan everyone's fingers, give feedback on the evidence and return the independent work with notes.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -71,7 +71,10 @@ Teacher only. Never given to children.
 - **F89r** asks: Park Display. Why do they need it?
   - Answer: A reason, such as to know whose land the park is on.
   - Wrong: Only the teacher needs to know. (error R, only the teacher is named again)
+- **E89** asks: Invented for practice. A town teaches gardening. Which record supports that claim? One, a photo of a garden. Two, a notice for planting lessons.
+  - Answer: Two, the notice for planting lessons. It shows teaching. A photo of a garden alone does not.
+  - Wrong: One, the garden photo. (error H, A shared topic alone is taken as evidence that someone teaches)
 
 <!-- end keys -->
 
-Not scored on the record sheet. Note only the help used.
+Read each independent redo as the exit. Check labeled arrows for the map. Note the help used without scoring. Return a written note on day 90.

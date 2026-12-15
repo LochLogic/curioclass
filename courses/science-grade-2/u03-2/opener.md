@@ -14,11 +14,15 @@ Five days, 32 to 36. The class uses the day 30 records for a second job, tests h
 
 ## How the days run
 
-Days 32 to 35 open with five minutes of return and repair of the last exit, one error letter. Read every stem aloud, one ask at a time. Mark with one scale: shown, shown with help, not yet seen. Children read only short labels. On day 36, six groups of five come to you at four minutes each; the others sort pictures of familiar samples on their own. Mark each child live on the checklist, two points for each look-for, and give no feedback until day 38.
+Use five minutes of the Warm-up for one repair. Scan every child's job match or drop or press signal. Before release check every copied climb and tab on day 32, predicted drop on day 33, press column and slope signal on day 34 and test choice on day 35. Model missed links again. During On your own meet the children flagged by yesterday's evidence, including graph redraws on day 32 and grip notes on day 35.
+
+Read each caption and stem aloud. Use the separate teacher key. Each child shows choices and reasons independently with movable pointers on a named card. Collect all 30. Six voices may share during practice. Hold day 35 cards for day 38.
+
+On day 36 move among six prepared tables of five. Each four-minute window holds five proposals and actions at 45 seconds each and 15 seconds to share. Record one point each for the proposal and action live. Score the four remaining components after class. Only shown earns a point. Keep shown with help and not yet seen separate. Give no feedback until day 38.
 
 ## The ideas, at an adult's level
 
-- **The job decides which result to look at.** A material that takes in water is right for a mat and wrong for a hat.
+- **The job decides which result to look at.** A strip can draw water in and still have a dry tab. Use the tab to choose a hat.
 - **Greater drop under the same load means more bend.** Less drop stays more level.
 - **Rough does not tell us hard.** Pressing shows hard or soft; touching shows rough or smooth.
 - **Different tests show different properties.** Color, feel, press, bend and light each need their own test.

@@ -5,6 +5,7 @@ unit: 3.3
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check each raised sketch. Trace the waterline for reversed marks. Use the student page once. Keep the exit covered.
 ---
 # Day 56 practice
 

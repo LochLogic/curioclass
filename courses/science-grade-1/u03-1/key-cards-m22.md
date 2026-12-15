@@ -20,4 +20,6 @@ Teacher-only dimensions in millimeters, length then width, to check before cutti
 
 The gap between neighboring blades in the ordered set is at least 15 mm, so the tips differ by eye. Order: MY1, MY2, MP.
 
+For the finger check, one finger shows the shared lobes. Two chooses a difference. Retrace the edges before another signal. Day 25 places MY2 left and MP right. Two fingers then show the higher tip on the right.
+
 Pine card: "What feature tells it is a different kind?" Key: needles, no lobes.

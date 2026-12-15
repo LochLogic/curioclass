@@ -66,6 +66,18 @@ Look for: relevant measurement and controlled comparison
 
 ## s02-P22-1
 
-An accurate statement from that station alone, with record/source locator and limited claim.
+Check each of the three statements separately for its source, position and a claim within the evidence.
 
 Look for: one accurate source-linked statement
+
+## s02-P21-3
+
+A and C: supplied observations. B: prediction about an untested plant type.
+
+## s02-P22-2
+
+Sunlight supplies energy used to make plant food; it is not incoming plant material.
+
+## s02-P22-3
+
+Minerals can be present in supplied water; soil-free is not mineral-free.

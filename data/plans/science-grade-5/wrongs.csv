@@ -791,3 +791,11 @@ c5-P120-scale,Equal lengths mean equal quantities.,,,AM,Ignores different axis s
 c5-P120-faults,Delete it to show success.,,,AS,Hides failure evidence.
 c5-P120-step,The ruler resolves0.3 centimeters.,,,AT,Claims finer resolution than its stated step.
 c5-P120-action,Catch stream litter to remove exhaust.,,,AU,Does not address exhaust route.
+s01-P1-4,I change the air and the ball.,,,D,Trace the two changes.
+s01-P8-3,Squeezing makes some air disappear.,,,I,Trace the closed boundary.
+s03-P51-1,L because both feel smooth.,,,A,Error A. K matches both light blocking and quick drying. Smoothness is shared.
+s03-P52-1,I left the water empty because the powder vanished.,,,F,Error F. Show material remaining as unseen parts. Choose the same wait so only powder addition varies.
+s03-P58-1,"Every bubble proves new material, so I skipped the controls.",,,G,"Error G. Use two labeled matched pairs from the same investigation. Report the actual pattern, including disagreement. Keep supplied observations labeled."
+s05-P94-bars,My bars show 100 shares of all water.,,,E,Trace the lifted fresh piece back to the parent.
+s05-P95-inset,I stretched the river scale to make its bar easier to see.,,,H,Line up equal intervals and enlarge all three together.
+s05-P97-anchor,I counted the ice shares as parts of all water.,,,E,Trace the second whole to the fresh subset before using its evidence.

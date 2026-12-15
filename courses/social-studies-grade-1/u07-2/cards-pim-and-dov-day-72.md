@@ -11,7 +11,7 @@ Say aloud: "Pim and Dov are made up." Print "invented for practice" in small let
 
 ## Retrieval card (the first minutes; never scored)
 
-Two made-up friends, **Ivy** and **Joe**. Read aloud: "Ivy wants the quiet corner. Joe wants to talk about a book." Partners say each friend's reason, 20 seconds each. A child who names only one side joins the two-sides sort in "Return and repair".
+Two made-up friends, **Ivy** and **Joe**. Read aloud: "Ivy wants the quiet corner. Joe wants to talk about a book." Each child signals which friend needs quiet and which wants book talk. Scan both signals. Use the two-sides sort during On your own for anyone missing one view.
 
 ## Teaching cards: the class rug
 

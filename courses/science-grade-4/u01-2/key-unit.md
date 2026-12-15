@@ -8,9 +8,21 @@ credit: ours
 
 # Teacher-only answers, section 1.2
 
+Check every listening label and tire signal before individual matches. Day 6 reviews A in Warm-up. Day 7 takes B in Warm-up and A during On your own. Collect one independent paper exit per child.
+
 Teacher-only answer key. Keep separate from every child copy.
 
 Use shown, shown with help, not yet seen; no points.
+
+## s01-Pr5
+
+Prompt: Use our marble records. Mark same or different motion energy for the marble at both speeds.
+
+Expected response: Different: the faster marble has more motion energy.
+
+Look for: Mark different. Use the controlled repeated effects to discuss why the same marble can have different motion energy.
+
+Expected wrong responses: The same marble must have equal motion energy (error A).
 
 ## s01-P5
 
@@ -28,9 +40,19 @@ Prompt: Invented for practice. Two listeners stood at different distances during
 
 Expected response: Listening distance also changed, so the sound difference cannot isolate the effect of approach speed.
 
-Look for: Name the changed listening distance.; Connect that extra change to a possible alternative cause of the sound reports.
+Look for: Name the changed listening distance. Connect that extra change to a possible alternative cause of the sound reports.
 
 Expected wrong responses: Changing listener distance still isolates speed. (G).
+
+## s01-Pm5
+
+Prompt: Match each observation label to a row in our marble records.
+
+Expected response: Each match identifies a record row that actually supports the chosen observation.
+
+Look for: Check the named source row. Match contact, distance or fixed-condition labels only where the row supports them. Keep measured records separate from invented records.
+
+Expected wrong responses: An invented row is our measured result (error x).
 
 ## s01-Pn5
 
@@ -38,7 +60,7 @@ Prompt: Write three short evidence notes from our repeated marble trials.
 
 Expected response: Three relevant notes, not a complete written explanation.
 
-Look for: Name repeated outcomes.; Name a fixed condition.; Describe cup motion without energy units.
+Look for: Name repeated outcomes. Name a fixed condition. Describe cup motion without energy units.
 
 Expected wrong responses: The cup traveled centimeters of energy. (B).
 
@@ -48,7 +70,7 @@ Prompt: Invented for practice. One cylinder strikes matching fresh spring receiv
 
 Expected response: The faster cylinder has more motion energy. All faster compressions exceed all slower compressions. Greater compression under matching conditions supports more energy available to transfer.
 
-Look for: Connect faster motion to more motion energy.; Cite the repeated greater compression.; Explain that the controlled greater effect supports more energy available to transfer.
+Look for: Connect faster motion to more motion energy. Cite the repeated greater compression. Explain that the controlled greater effect supports more energy available to transfer.
 
 Expected wrong responses: Same cylinder means equal energy. (A).
 
@@ -58,29 +80,29 @@ Prompt: Point to repeated marble effects supporting more motion energy at faster
 
 Expected response: Use separating outcomes at both speeds, conditions fixed.
 
-Look for: Cite repeated effects at both speeds.; Same object does not imply equal energy when speed differs.
+Look for: Cite repeated effects at both speeds. Same object does not imply equal energy when speed differs.
 
 Expected wrong responses: One marble always has equal motion energy. (A).
 
 ## s01-K6
 
-Prompt: Invented for practice: the same toy tire hits the same index card. Each speed has three trials. Every faster trial moves the card farther. Choose the explanation using transfer.
+Prompt: Invented for practice. The same toy tire hits the same index card under matching conditions. Sort the statements as observations or an energy explanation.
 
-Expected response: Statement A connects energy passing to the card with its changed motion.
+Expected response: The tire moved faster and the card moved farther are observations. Energy passed into card motion is an explanation.
 
-Look for: A: Faster tire motion has more energy available to transfer at contact; that changes card motion.; B: Faster tire motion has more energy because that is what faster means.; A supplies a mechanism; B restates the claim.
+Look for: The tire moved faster: observation. The card moved farther: observation. Energy passed into card motion: explanation using the scientific account.
 
-Expected wrong responses: B supplies evidence by repeating faster. (x).
+Expected wrong responses: All three statements are direct observations (error x).
 
 ## s01-Pm6
 
-Prompt: Match each complete statement to its supporting tire observation.
+Prompt: Match each statement to supporting tire evidence, or mark it unsupported.
 
-Expected response: Greater repeated faster effects support the speed claim; fixed conditions support comparability; motion after contact supports transfer.
+Expected response: P matches M; Q matches N; R matches L; S is unsupported.
 
-Look for: Match independently first.; Repeated outcomes support the speed claim.; Fixed conditions support fairness, not energy quantity.; Keep the note brief; do not rewrite an explanation.
+Look for: P matches the repeated farther faster outcomes, M. Q matches fixed conditions, N. R matches motion beginning at contact, L. S is unsupported: the same tire can have different motion energy at different speeds.
 
-Expected wrong responses: Same tire proves equal energy. (A).
+Expected wrong responses: Same tire proves equal energy (error A).
 
 ## s01-X6
 
@@ -88,6 +110,6 @@ Prompt: Invented for practice. A hoop hits the same cardboard tube under matchin
 
 Expected response: Repeated faster hoop rolls move the tube farther. Energy passing from hoop motion changes tube motion. Greater controlled effects support more motion energy available to transfer.
 
-Look for: Add repeated greater tube movement.; Explain transfer at contact into tube motion.; Connect the controlled greater effect to more available motion energy.
+Look for: Add repeated greater tube movement. Explain transfer at contact into tube motion. Connect the controlled greater effect to more available motion energy.
 
 Expected wrong responses: The same hoop always has equal energy. (A); Tube travel measures energy in centimeters. (B).

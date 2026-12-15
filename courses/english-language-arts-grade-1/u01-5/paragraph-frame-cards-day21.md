@@ -7,7 +7,7 @@ credit: ours
 ---
 # Paragraph-frame cards, funnel (days 21 to 24)
 
-Four cards for each pair, one sentence on each, printed in a column. A child reads each sentence with you, then puts the cards in order. Leave the last line of each card empty for one word label.
+Four cards for each child, one sentence on each, printed in a column. A child reads each sentence with you, then puts the cards in order. Leave the last line of each card empty for one word label.
 
 | Card | Sentence | Label |
 |---|---|---|

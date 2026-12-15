@@ -1,0 +1,21 @@
+STATUS: PASS
+Line: section science-grade-2 4.2
+
+Read in full: docs/courses/science-grade-2/u04-2.md and every piece in courses/science-grade-2/u04-2/ that is not a day (opener, leaf and paper photographs and keys, exit pictures and key days 43 and 44, repair cards days 43 and 44, evidence cards and key day 44, rocket and bus sets, familiar cards, argument records and key day 46, feedback form, repair set and key, retry pictures and key day 47), with the u04-1 hook pictures and strips the days reuse, against s04.md fields 5 to 8, days.csv rows 43 to 47 (check_min for 45 and 46), items.csv s04-X43, s04-X44, s04-E1 to s04-E22 and s04-X47a to s04-X47d, and handbacks.csv. Day blocks match the days (script). Days 45 and 46 follow field 5 to the minute (38 and 40; windows of 90 s rebuild + 5 x 30 s reasons = 4 min). Day 47 follows field 7 (5, 15, 10, 5). Keys right: butter and juice returned, cookie and cucumber remained, second butter not enough yet; evidence-card sort 1 to 3 back, 4 to 6 stayed, 7 and 8 not enough yet. Verdict as found: no FIRM.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/science-grade-2/u04-2.md:77 | SOFT | one-adult | Day 43 and 44 exits are heard one by one (30 x 10 s = 5 min plus 1 to commit = 6). Fits as written; 10 s a child is untested and the X44 look-for ticks three things. | Make the reason a mark on the card every child makes at once (circle the last picture that shows it), collect, tick after class. |
+
+Counts: 0 FIRM, 1 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: s04 field 5 day 46: the bus children get 5 minutes plus sketching time to finish the build record, the rocket children 14 on day 45; consider moving 5 of day 46's argument minutes or noting the difference. SOFT.
+For the layers below: d043, d044 exits heard one by one (SOFT); d044 extension "a change at home" (SOFT).
+Checked / not checked:
+- Checked: plan fields against s04; Day blocks against days; check-day arithmetic; keys and pieces against items and field 5; repair set against field 6; safety (sealed displays, photographs for heated paper, no flame, Z87 for builds).
+- Not checked: SVG rendering; printed sides; the scorched-paper source (s04 says existing credited pictures, source to check; the piece is a drawn stand-in).
+The read found 0 FIRM. Fixed and re-checked: none
+Checks after fixes: clean (lesson.py: no FAIL on u04-2; dayshape report --plans: no line names days 43 to 47)
+
+<!-- read-hashes {"section:science-grade-2:4.2": {"courses/science-grade-2/u04-2/argument-records-day46.md": "19f5f35b55762c06", "courses/science-grade-2/u04-2/bus-set-and-record-day46.md": "d79399d12d9dbdba", "courses/science-grade-2/u04-2/cards-exits-43-44.md": "67adf14303d8e9a5", "courses/science-grade-2/u04-2/evidence-cards-day44.md": "e197731a7619ae0f", "courses/science-grade-2/u04-2/familiar-cards-days-45-46.md": "f7661f9dd3c86d59", "courses/science-grade-2/u04-2/feedback-form-day47.md": "7ac059a2c312ef98", "courses/science-grade-2/u04-2/key-argument-records-day46.md": "c88f0a5f7a43dce3", "courses/science-grade-2/u04-2/key-cards-exits-43-44.md": "1a0ffd6464393226", "courses/science-grade-2/u04-2/key-evidence-cards-day44.md": "8a3b2aa14f2675e4", "courses/science-grade-2/u04-2/key-leaf-photographs-day43.md": "b28ae1568b4f978a", "courses/science-grade-2/u04-2/key-paper-photographs-day43.md": "cc96eb6085a4f175", "courses/science-grade-2/u04-2/key-repair-set-day47.md": "001056a732775ec7", "courses/science-grade-2/u04-2/key-retry-cards-day47.md": "7614cd2c87f0c723", "courses/science-grade-2/u04-2/leaf-photographs-day43.md": "8e74f707867b844c", "courses/science-grade-2/u04-2/opener.md": "165d76e3e0f80457", "courses/science-grade-2/u04-2/paper-photographs-day43.md": "6d916d91fd66992c", "courses/science-grade-2/u04-2/repair-cards-days-43-44.md": "bcbf0d94e8eb16f8", "courses/science-grade-2/u04-2/repair-set-day47.md": "c4e2d2abc9e299eb", "courses/science-grade-2/u04-2/retry-cards-day47.md": "127518e9f14711fa", "courses/science-grade-2/u04-2/rocket-set-and-record-day45.md": "f5b498f49f52abba", "docs/courses/science-grade-2/u04-2.md": "8f151f1f5bc07097"}} -->

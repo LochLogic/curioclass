@@ -23,10 +23,4 @@ This names sources, not current shortage, treatment or safety.
 [Public terrain-map program](https://www.usgs.gov/programs/national-geospatial-program/national-map).
 A checked local extract can replace Pine Basin later; no live map is needed today.
 
-[[s05-P90]]
-
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
+Trace on your own copy. Keep the two source notes separate.

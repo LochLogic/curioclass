@@ -7,7 +7,10 @@ credit: ours
 ---
 # Section 2.3 teacher answer key
 
-Teacher only. Keep out of student packets.
+Teacher only. Keep out of student packets. Check every guided response and recheck corrections before releasing the class. Collect every child's independent paper.
+
+Check a short plan line during Teach each day. Keep the first report and finding for feedback. On day 29, collect order and detail separately, keep the revised reply and hear every revised finding before distributing Side 2 for X29. Use the last three minutes for the independent accuracy critique.
+
 One scale: shown; shown with help; not yet seen. Access support is separate.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->

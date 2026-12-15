@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Three days of 40 minutes. Day 158 returns the written feedback, revises two flagged components and retries one skill in observed groups of six. Day 159 is the end-of-unit check from a historical map and sources not seen before. Day 160 responds to the check and closes the year.
+Three days of 40 minutes. Day 158 returns the written feedback, revises two flagged components and retries one skill in observed groups of three. Day 159 is the end-of-unit check from a historical map and sources not seen before. Day 160 responds to the check and closes the year.
 
 ## The ideas, at an adult's level
 
@@ -20,6 +20,12 @@ Three days of 40 minutes. Day 158 returns the written feedback, revises two flag
 ## The errors in plain words
 
 D is thinking one record shows everyone's experience. K is thinking a new thing ended the old one. M is thinking finishing something proves it worked.
+
+## How to check the work
+
+Day 158 finishes the project begun on day 154. Check everyone's ferry choice and planned edit. Reopen the cue if the link is missing. File two revisions, individual retry ticks and the corrected contribution record. Allow the last six two-minute turns with the outside school listener in ordinary routines, separate from the 40-minute lesson. Keep the day 159 check unaided. On day 160 scan private marks against the four displayed strands and redirect mismatches. Follow the group repair with independent reflection and the Bus Card, including the student Exit box. Keep all evidence for grade 4.
+
+Use the frames as guides. Children enter each response once. Hold fresh cards until the exit. Read aloud, collect one response set per child and mark after class. Allow ten minutes for 30 sets at 20 seconds each, or 15 minutes for the Bus Card. Give written feedback on individual records before revision. File original work with the revision. A public pass is always available.
 
 ## Supplies
 

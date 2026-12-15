@@ -5,6 +5,7 @@ unit: 3.5
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Return privately in Feedback. Scan every assigned practice mark on Side 1. Use the assigned strip only for a match. Otherwise use the private move on the back of this slip. Collect all written reflections.
 ---
 # My next move
 
@@ -19,11 +20,3 @@ One next move: __________________________________
 Fresh response assigned, if any: __________
 
 Component this strip checks: __________________________________
-
-My fresh response: _______________________________________________________
-
-_________________________________________________________________________
-
-What changed in my thinking? __________________________________
-
-I may answer privately or direct a scribe.

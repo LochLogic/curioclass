@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________
 
-**First draw.** What do you think makes the clip lean? Draw it.
+**First draw.** What do you think makes the clip lean? Draw it. Hold up this first idea. Keep it for day 22.
 
 | Draw here |
 |---|
@@ -19,7 +19,7 @@ Name ____________
 | |
 | |
 
-**My turn at the clip.** Draw the clip, the magnet and the gap. Draw the arrow.
+**On your own after your turn.** Draw the clip, the magnet and the gap. Draw the arrow.
 
 | Draw here |
 |---|

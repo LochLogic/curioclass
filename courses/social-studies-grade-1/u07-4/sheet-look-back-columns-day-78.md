@@ -20,4 +20,4 @@ Date today: ______________   Date of our baseline: ______________
 
 Also on the wall: the staff account, the action log, both views and the unchosen proposal.
 
-Claim, reason, closing (use the blank claim frame from unit 6): I think ______ because ______ so ______.
+Compare place, action and change. Leave missing evidence open. Use the blank frame after the shared sentence is covered.

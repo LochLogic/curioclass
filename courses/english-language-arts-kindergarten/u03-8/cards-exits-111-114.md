@@ -7,45 +7,74 @@ credit: ours
 ---
 # Exit cards, days 111 to 114
 
-Sheet E111 goes with a page of the unit's own texts, read aloud again with its picture covered; it is not made up, so say nothing about practice for it. The sheet is a strip of three pictures. Cards E112 to E114 are made up: say aloud "This card is made up for practice", read each twice with its picture, and print "invented for practice" in small letters at the foot of those three only.
+Teacher copy. Keep the key and all prompts hidden during teaching. Draw equal choices in the order given on a separate strip for each child. Use plain outlines and one actor per panel. Read labels aloud without emphasis. For invented cases say “This card is invented for practice” and put that notice at the foot. Read the source twice in total.
 
-The sheet and the cards use plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. None of these cards is shown in teaching.
+In three minutes read and collect private choices for a. Every child points or shows a position with fingers against the chest. Scan each row before asking b. Take one private phrase, question or point per child, 30 at 15 seconds plus 30 seconds for filing. 
 
-## Day 111 sheet E111: page 5 of The Oak
+## Day 111 card E111
 
-**Read again:** page 5 of The Oak (texts/gk-u3-05-a.md), the oak as a habitat. Show a collage page that names the oak and shows its need, water.
+**Topic a.** Read page 5 of The Oak aloud again with its picture covered; today the class works The Sugar Maple. Show a collage page that names the oak and shows its need, water. Ask: Which picture goes next, to show who depends on the tree? Children point to strip E111: a songbird on its nest in the oak's branches; the oak alone in summer; a bird at a birdhouse far from any tree.
 
-**Mark (item a):** Which picture goes next, to show who depends on the tree? Three pictures in a row, each in a ring: a songbird on its nest in the oak's branches; the oak alone in summer; a bird at a birdhouse far from any tree.
+**Topic b.** On the same reading, ask every child, Which words on the page tell us?
 
-**Spoken, to the day's six (item b):** "Which words on the page tell us?"
+**Foundations F.** Show these words on separate cards in mixed order without pictures. be, by. Read the words. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 112 card E112
 
-**Read:** "A beech tree grows tall. Wild turkeys eat its nuts."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E112: "A beech tree grows tall. Wild turkeys eat its nuts." Three strips read aloud, each with a picture: (a) "Wild turkeys eat the nuts." with a turkey under a beech; (b) "Beeches are the best trees." with a beech; (c) "Wild turkeys gobble loudly." with a turkey. Ask: "Which strip is a fact from the card for the collage?"
 
-**Mark (item a):** Which strip is a fact from the card for the collage? Three strips read aloud, each with a picture: (a) "Wild turkeys eat the nuts." with a turkey under a beech; (b) "Beeches are the best trees." with a beech; (c) "Wild turkeys gobble loudly." with a turkey.
+**Topic b.** Say to each child, Tell me a fact from the card that you would draft for our collage.
 
-**Spoken, to the day's six (item b):** "Tell me a fact from the card that you would draft for our collage."
+**Foundations F.** Show only the printed word van. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 113 card E113
 
-**Read:** "An aspen has smooth pale bark. Its leaves flutter in the wind. Beavers eat aspen bark." A partner's question card, read aloud: "Where does the beaver get its food?"
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E113: "An aspen has smooth pale bark. Its leaves flutter in the wind. Beavers eat aspen bark." A partner's question card, read aloud: "Where does the beaver get its food?" Three drawing changes: a beaver at the trunk with an arrow from the bark to the beaver; a bigger aspen; a beaver asleep in a lodge with no link to the tree. Ask: "How should the drawing change to answer the question?"
 
-**Mark (item a):** How should the drawing change to answer the question? Three drawing changes: a beaver at the trunk with an arrow from the bark to the beaver; a bigger aspen; a beaver asleep in a lodge with no link to the tree.
+**Topic b.** On the same reading, ask every child, "Which words tell us?"
 
-**Spoken, to the day's six (item b):** "Which words tell us?"
+**Foundations F.** Show only the printed word hug. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 114 card E114
 
-**Read:** The source card, with sticker "ash card": "An ash tree has seeds with wings. Evening grosbeaks eat the seeds."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E114: The source card, with sticker "ash card": "An ash tree has seeds with wings. Evening grosbeaks eat the seeds." Three notes read aloud, each with a sticker "ash card": (1) "Ash seeds have no wings." (2) "Rabbits eat ash leaves." (3) "Evening grosbeaks eat ash seeds." Ask: "Which note does the card support?"
 
-**Mark (item a):** Which note does the card support? Three notes read aloud, each with a sticker "ash card": (1) "Ash seeds have no wings." (2) "Rabbits eat ash leaves." (3) "Evening grosbeaks eat ash seeds."
+**Topic b.** On the same reading, ask every child, "Show me the line."
 
-**Spoken, to the day's six (item b):** "Show me the line."
+**Foundations F.** Show only the printed word web. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Key (teacher)
 
-- Day 111: item a, The songbird on its nest in the oak's branches. Not yet: The oak alone in summer (J, a picture of the tree again); The bird at a birdhouse far from the tree (D, the page does not say it). Item b, "Some birds build nests in the oak." Not yet: says words about the oak alone, not the birds (J, the tree again, not who depends on it).
-- Day 112: item a, Strip (a), "Wild turkeys eat the nuts." Not yet: Strip (b), "Beeches are the best trees." (D, an opinion, not in the source); Strip (c), "Wild turkeys gobble loudly." (D, the card does not say it). Item b, Points to the nuts sentence. Not yet: points to the tall sentence for the turkey strip (B, the picture does not show the stated detail).
-- Day 113: item a, Add the beaver at the trunk, with an arrow from the bark to the beaver. Not yet: Draw a bigger aspen (J, the drawing does not carry the detail); A beaver asleep in a lodge with no link (A, facts named but not joined). Item b, "Beavers eat aspen bark." Not yet: points to the leaves sentence (J, the drawing does not carry the detail).
-- Day 114: item a, Note (3), "Evening grosbeaks eat ash seeds." Not yet: Note (1), "Ash seeds have no wings." (D, the card says the opposite); Note (2), "Rabbits eat ash leaves." (D, the card does not say it). Item b, Points to the grosbeaks sentence. Not yet: points to the winged-seeds sentence for note (3) (AI, a fact credited to the wrong source).
+Record a, b and F separately for all 30. Use shown, shown with help or not yet seen. Leave an unheard response open. Record unscored practice descriptively.
+
+### Day 111
+
+- **a.** The songbird on its nest in the oak's branches. Watch for The oak alone in summer (J). The bird at a birdhouse far from the tree (D).
+
+- **b.** "Some birds build nests in the oak.". Watch for saying words about the oak alone, not the birds (J).
+
+- **F.** Recognizes be, by as whole words in the order presented. Watch for Rebuilds by sound by sound. (S).
+
+### Day 112
+
+- **a.** Strip (a), "Wild turkeys eat the nuts.". Watch for Strip (b), "Beeches are the best trees." (D). Strip (c), "Wild turkeys gobble loudly." (D).
+
+- **b.** A fact the card gives, in the child's own words: Wild turkeys eat beech nuts, or A beech tree grows tall. Watch for Beeches are the best trees (D).
+
+- **F.** van. Watch for vin (U).
+
+### Day 113
+
+- **a.** Add the beaver at the trunk, with an arrow from the bark to the beaver. Watch for Draw a bigger aspen (J). A beaver asleep in a lodge with no link (A).
+
+- **b.** "Beavers eat aspen bark.". Watch for points to the leaves sentence (J).
+
+- **F.** hug. Watch for hag (U).
+
+### Day 114
+
+- **a.** Note (3), "Evening grosbeaks eat ash seeds.". Watch for Note (1), "Ash seeds have no wings." (D). Note (2), "Rabbits eat ash leaves." (D).
+
+- **b.** Points to the grosbeaks sentence. Watch for points to the winged-seeds sentence for note (3) (AI).
+
+- **F.** web. Watch for wab (U).

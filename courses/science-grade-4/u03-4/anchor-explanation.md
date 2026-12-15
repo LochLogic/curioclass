@@ -23,9 +23,11 @@ Evidence tag: _____________________________________
 
 Still unanswered: _________________________________
 
+Keep this page through the pond work. Return here for Partners.
+
 Sort familiar statements as physical repetition or agreed message meaning.
 
 | Familiar class statement | Physical repetition or agreed meaning |
 |---|---|
 | Cork bobs repeatedly. | |
-| Our symbol means LOOK. | |
+| Our symbol means BEND. | |

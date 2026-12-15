@@ -23,6 +23,12 @@ Six days of 40 minutes. Day 100: Plymouth, 1620; who crossed, why, and how. Day 
 
 AF is giving one reason for everyone on the ship. M is calling everyone on the ship a Pilgrim. E is thinking the Compact governed everyone. V is thinking one task fell to one group. K is thinking a new colony replaced an older one at once. D is thinking one gathering made peace permanent. L is thinking all Native nations share one history.
 
+## Checking the work
+
+Scan the passenger sort, the reach of rules, household jobs and the harvest writer before sending children to their own records. Split the day 101 repairs between motives in the Warm-up and membership during independent work. Day 104 opens with three minutes reading feedback and two marking cues together, then 25 minutes of independent revisions, eight on the timeline and two on the slip. Day 105 uses paper from everyone, with brief dictation inside each task.
+
+Read the cards aloud. Give each child the source for independent work. Scan every response in Together, revisit the evidence on a miss and check again. Collect one exit per child. Record any help privately. A pass on public talk never removes the paper option.
+
 ## Supplies
 
 The wall strip with bands, the passenger sort cards, a swim-club table, the Hardship Table, the record folder, colored pencils, the day 105 sheets. Cards: cards-days100-103.md. Exit cards: cards-exits-100-104.md. Keys: key-exits-100-104.md. Packet: packet-day105.md. Key: key-day105.md. No tool.

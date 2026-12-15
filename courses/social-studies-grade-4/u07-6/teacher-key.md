@@ -10,6 +10,16 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
+## Checks before independent work
+
+Check every child's mark. Point back to the source on a miss and check again. Keep these checks separate from individual paper exits.
+
+158, P158. The education program assists members pursuing further education. The source title alone cannot support Claim A.
+
+159. Collect every response without displaying answers. Keep the revised proposal score separate.
+
+160, P160. Match each marked feature to its private cue before groups. Collect a change and fresh supporting detail from everyone. Leave an unmatched component open.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 157

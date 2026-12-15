@@ -5,46 +5,36 @@ unit: 1.7
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 28 to 33
+# Topic exit cards
 
-Say aloud each time: "This card is made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud. Every child says, points to or marks a picture; you hear the day's rotating six.
+Read only the prompt. Keep these directions in your hand. Give each child the named picture or strip without the key. Mark invented cases “invented for practice”. Present the new case only at the exit. Follow the timing on the day page and record each response privately.
 
-## Day 28 card (s01-X28, W.1.2)
+## Day 28 (s01-X28)
 
-Read aloud: "Our paper rack is a tool for our drawings. Folded feet help it stand. Slots hold each drawing. The rack keeps our work together." Ask: "Say a sentence that names the tool and what it is for."
+This card is invented for practice. Read aloud: "Our paper rack is a tool for our drawings. Folded feet help it stand. Slots hold each drawing. The rack keeps our work together." Ask: "Say a sentence that names the tool and what it is for." Every child answers individually.
 
-**Picture:** a paper rack with folded feet and three slots, a drawing in each.
+Paper rack on folded feet with three slots holding drawings.
 
-**Right answer:** A sentence that names the rack and its job with the drawings, such as: The rack is a tool for our drawings.
+## Day 29 (s01-X29)
 
-## Day 29 card (s01-X29, W.1.2)
+This card is invented for practice. Read aloud: "A ruler is a tool for our paper. Its marks show how long. Its straight edge guides our pencil." Ask: "Tell me two facts that explain how the ruler helps." Every child answers individually.
 
-Read aloud: "A ruler is a tool for our paper. Its marks show how long. Its straight edge guides our pencil." Ask: "Tell me two facts that explain how the ruler helps."
+Marked ruler along paper with a pencil at its edge.
 
-**Picture:** a ruler with marks, laid along a sheet of paper, a pencil beside its edge.
+## Day 30 (s01-X30)
 
-**Right answer:** The marks show how long, and the straight edge guides the pencil.
+This card is invented for practice. Read aloud: "Our paper tube carries rolled posters. Its closed ends keep them from sliding out." A partner (the teacher) then asks: "How does that help when we walk to the rug?" Ask: "Say a closing sentence that answers your partner." Every child answers individually.
 
-## Day 30 card (s01-X30, W.1.2)
+Tube with closed ends beside a rolled poster.
 
-Read aloud: "Our paper tube carries rolled posters. Its closed ends keep them from sliding out." Say as a partner: "How does that help when we walk to the rug?" Ask: "Say a closing sentence that answers your partner."
+## Day 31 (s01-X31)
 
-**Picture:** a paper tube with closed ends and the tip of a rolled poster showing at one end.
+This card is invented for practice. Show one strip under a picture of joined papers in a folder: "the folder holds paper". Say: "Edit the strip so it is ready to share: point to each place you would fix and say what you change." Every child answers individually.
 
-**Right answer:** A closing that says the tube lets us carry the posters without losing them, such as: The tube helps us carry the posters to the rug.
+Papers in a folder with a single strip below them. Print “the folder holds paper” exactly.
 
-## Day 31 card (s01-X31, W.1.2)
+## Day 33 (s01-X33)
 
-Show one strip under a picture. Print the strip: "the folder holds paper" (no capital, no ending mark). Say: "Edit the strip so it is ready to share: point to each place you would fix and say what you change."
+This card is invented for practice. A speaker (the teacher) says: "A tub in the yard has a hole near the top. Extra rain goes out of the hole." A partner (the teacher) says: "I heard where the extra rain goes." Show two pictures: rain running out of the hole onto the grass; rain sitting on the lid. Ask: "Which picture supports both speakers?" Every child points and holds the choice.
 
-**Picture:** joined papers inside a folder, beside a few loose papers.
-
-**Right answer:** A capital T and an ending mark: "The folder holds paper." Record which mark was missed, with no error letter.
-
-## Day 33 card (s01-X33, SL.1.1b)
-
-A speaker (you) says: "A tub in the yard has a hole near the top. Extra rain goes out of the hole." A partner (you) says: "I heard where the extra rain goes." Show two pictures. Ask: "Which picture supports both speakers?" The rotating six then add a fact or ask a question.
-
-**Pictures:** (1) a tub with rain running out of a hole onto the grass; (2) a tub with rain sitting on its lid.
-
-**Right answer:** The picture of rain running out of the hole.
+Rain leaving a hole in a tub onto grass beside rain resting on a lid.

@@ -9,6 +9,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone on the assigned case only. Keep the other cases covered.
+At the end, mark one secure detail and one change or remaining need.
+
 Place the invented records at 1920, 1940 and 1950.
 
 ________________________________________________

@@ -7,11 +7,13 @@ credit: ours
 ---
 # Exit cards, days 61 to 64
 
-Print "invented for practice" in small letters at the bottom of each card. Each answer is written, drawn or spoken.
+Give each child only the day’s new case at the exit. Read it once. Each child writes, draws or dictates on an individual slip. Collect every slip. Print "invented for practice" in small letters at the bottom of each card.
 
 ## Day 61: Origin Label Card
 
 A label on a box says "Tea. Grown in Sri Lanka." A shop in our town sells the tea. The map legend: an arrow shows a good moving to a place.
+
+Include the unmarked route map with dots labeled Sri Lanka and our town.
 
 Ask 1: Origin Label Card, invented. Trace the tea from its country to our town.
 Ask 2: Origin Label Card. How does the shop depend on the grower?
@@ -30,8 +32,8 @@ Three shaded shapes on a plain outline map of West Africa, marked only A, B and 
 Ask 1: Ghana Exit Locator. Which shape is the country Ghana today?
 Ask 2: Ghana Exit Locator. How do you know?
 
-Exit box, extra. Trader Card, invented: a trader sells peppers to cooks and buys peppers from a farmer. Print "made up, not from Ghana" on the card.
-Trader Card, invented. Name one way she earns or spends.
+Trader Card, invented: a trader sells peppers to cooks and buys peppers from a farmer. Print "made up, not from Ghana" on the card.
+Use the exit box on the student page for this card. Collect it too.
 
 ## Day 64: Marsh End and Dunmore cards
 

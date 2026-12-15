@@ -13,11 +13,17 @@ Five days, 43 to 47. Section 5.1 showed that we see an ordinary object when ligh
 
 ## How the days run
 
-Each day is 30 to 35 minutes. Children read very little: every question is spoken, and every answer is a point, a mark in a box or a few words. One group handles lights at a time. Every exit card is invented for practice, and the teacher says so aloud. The recording beside each card is a real, dated recording made by an adult, and the card supplies no result. If a trial fails, the named fallback is the adult-made dated photographs, said aloud to be recordings and marked indirect. A child may always pass.
+Days 43 to 45 take 35 minutes each. Day 43 opens with the toy chest and kindergarten retrieval. Use the blanket pair with the day 42 group during independent recording. Check every raised plan before trials. Allow five minutes alone after the three-minute blanket repair. On day 44 check separate predictions for behind and beside. At tables of five rotate placement, watching, recording and checking jobs. The teacher alone works switches and sets the angles. Children slide pieces into guides. Use a demonstration if a guide slips. Keep failed trials and repeat once, then use dated recordings as indirect evidence.
+
+On day 45 start from the class table. Scan every child's signals for each hoop, side result and count. Recheck disputed records. Children draw plans alone before swapping.
+
+Days 46 and 47 take 30 minutes each. At the check, six groups of five each take three minutes. Allow one minute for trials, five linked accounts of 20 seconds each covering both codes and 20 seconds for changeover. Give every child a picture cue. During response scan all cue matches before revision. Use two comparison groups and a fixed-stand task, then private preparation and two simultaneous choices on fresh cases.
+
+Read labels aloud. Keep invented exit cases hidden until needed and call them invented for practice. On each signal all children lift one choice or show a thumb. Scan in seating order and tick 30 responses in 30 seconds per item. Use the heard column only for optional talk after all answers, six reasons at eight seconds each on teaching days. A child may pass in public talk. Use the record sheet for marking and support.
 
 ## The ideas, at an adult's level
 
-- **Three groups, one separate question.** Clear plastic lets most light through, so the patch is nearly as bright. Wax paper lets some through and spreads it, so the patch is dim and has no clear edge. Cardboard blocks the light, so there is a shadow. A smooth mirror sends the beam a new way, and a patch on a side screen is turned light, not light through. The mirror stays in the blocks group; "does it turn the light?" is a yes-or-no question apart, never a fourth group. Crumpled foil turns light in many directions, which is why it is smoothed.
+- **Three groups, one separate question.** Clear plastic lets most light through, so the patch is nearly as bright. Wax paper lets some through and spreads it, so the patch is dim and has no clear edge. Cardboard blocks the light, so there is a shadow. A smooth mirror sends the beam a new way, and a patch on a side screen is turned light, not light through. The mirror stays in the blocks group; "does it turn the light?" is a yes-or-no question apart, count it once by the screen behind. Crumpled foil turns light in many directions, which is why it is smoothed.
 - **A fair test.** The light and the screen stay still and only the piece changes. If the flashlight moves, the patch changes for that reason. A bright room washes out the patch, so dim it gently, never dark.
 - **Descriptions, not percentages.** The labels describe what we see. Clear plastic passes most light, not all.
 - **Limits.** No speed of light, no wave idea, no account of how a mirror turns light, no shadow lengthening, no glass, no lasers.
