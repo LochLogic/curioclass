@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fresh task cards, day 29
 
-One card for each group, and one exit card for every child, never one from the assessment. Every card prints "invented for practice". Plain black line drawing on white. Credit line: Drawing by Curio Class.
+One copy of the assigned fresh card for each child, and one exit card for every child, never one from the assessment. Every card prints "invented for practice". Plain black line drawing on white. Credit line: Drawing by Curio Class.
 
 ## Location: a new crop of Europe and Africa
 
@@ -30,9 +30,17 @@ One card for each group, and one exit card for every child, never one from the a
 
 ## Exit card, every child: Sunny Reach
 
+Print the title Sunny Reach.
+
 **Picture:** A sunny hillside with an orchard, a stream and a footpath. Credit line: Drawing by Curio Class.
-**Mark:** Circle one picture that supports a choice to live there. **Spoken:** "Say a because sentence about one picture on the Sunny Reach card." "Say which card shows your reason." "Who made the Sunny Reach card?" "Which part of your day 28 answer did you fix or check today on your strip?"
+**Card.** Circle a picture supporting a choice to live at Sunny Reach.
 
-## Key (teacher)
+**Show.** Show which part of day 28 you fixed or checked on your strip.
 
-Nile: northeast of Africa. Mist Valley: the first strip is one day, the second many years. Harbor: the crane is in the 2005 picture. Heron Lake: any reason from the card (the quiet water, the reeds, the boardwalk, the heron), and Heron Lake. Sunny Reach: any pictured feature, such as the orchard, the stream, the footpath or the sunny hillside, tied to a reason; Curio Class. Marking scale: shown, shown with help, not yet seen.
+**Slip.** Say a because sentence about one Sunny Reach picture. Record your reason.
+
+**Show.** Name the card that shows your Sunny Reach reason.
+
+**Show.** Who made the Sunny Reach card?
+
+Show the strip line. Say each name privately. Mark title and credit with separate dots. Scan each response before moving on. Collect all cards, slips and strips.

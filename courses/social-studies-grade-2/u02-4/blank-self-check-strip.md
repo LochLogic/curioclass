@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-Make one mark in each row.
+Check the last line first. After feedback, mark each row.
 
 | | I can show this now | I improved this part | I want another try at this part |
 |---|---|---|---|

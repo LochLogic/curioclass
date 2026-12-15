@@ -4,16 +4,20 @@ course: english-language-arts-grade-1
 unit: 1.5
 version: draft, not yet taught
 credit: ours
+teacher_note: Use for guided work and the station product. Dictate the exit separately on a fresh slip.
 ---
-# Sound-box sheet (days 22, 24 and 28)
+# Listen and spell
 
-One page for dictation. A row of empty boxes, one box for each sound. You say the word; the child says each sound and prints a letter or letters in each box. A word may have more or fewer boxes than letters.
+One box for each sound.
 
-| Row | Boxes |
-|---|---|
-| 1 | [ ] [ ] [ ] [ ] [ ] |
-| 2 | [ ] [ ] [ ] [ ] [ ] |
-| 3 | [ ] [ ] [ ] [ ] [ ] |
-| 4 | [ ] [ ] [ ] [ ] [ ] |
+[   ] [   ] [   ] [   ] [   ]
 
-Under the rows, a lined space for one printed sentence. Name: ______  Date: ______
+[   ] [   ] [   ] [   ] [   ]
+
+[   ] [   ] [   ] [   ] [   ]
+
+[   ] [   ] [   ] [   ] [   ]
+
+Sentence
+
+__________________________________

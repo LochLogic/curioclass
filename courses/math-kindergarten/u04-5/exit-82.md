@@ -6,6 +6,7 @@ stretch: 4
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket, 5 minutes. Collect story marks for the move and the group in question from each child before giving feedback. Pair talk follows individual marks.
 ---
 # Day 82
 
