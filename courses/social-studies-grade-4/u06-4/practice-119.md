@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Show each capital in turn. Work alone on the four maps and timeline before the exit.
+
 Construct the Florida map using B and all map parts.
 
 ________________________________________________

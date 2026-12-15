@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark the location question. Sort and edit alone before checking with a partner.
+
 Which supplied question needs a map?
 
 ________________________________________________

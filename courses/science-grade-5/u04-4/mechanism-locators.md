@@ -9,7 +9,7 @@ credit: All ours.
 
 # Separate mechanism locator
 
-Use one page for one mechanism. Collect before revealing another record.
+Use one chart alone. Then explain the link to a partner.
 
 Mechanism: ______ Prior record/date: ______
 

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key, exit cards days 83 to 85
 
-Teacher only. Keep apart from the exit cards (cards-exits-83-85.md); never hand to children.
+Teacher only. Read every child's individual paper response after class. Return it with a mark on the scheduled day. Keep apart from the exit cards (cards-exits-83-85.md); never hand to children.
 
 On day 85, neither record proves why more boats came.
 
@@ -26,10 +26,10 @@ On day 85, neither record proves why more boats came.
 
 ## Day 84
 
-- **E84** asks: Eastern Band Notice. What shows the Eastern Band is acting as a government?
+- **E84** asks: What shows the Eastern Band acting as a government?
   - Answer: Its leaders speak for its people to state officials.
   - Wrong: It is a department of the town or state. (error F, a tribal government taken for a town department)
-- **E84b** asks: Eastern Band Notice. How do the Eastern Band and North Carolina's state government work with each other?
+- **E84b** asks: How do the tribal and state governments work together?
   - Answer: They are separate governments that meet and speak with each other; the tribe's leaders speak for their own people, government to government.
   - Wrong: The tribe is part of the state government. (error F, a tribal government taken as part of the state government)
 
@@ -45,4 +45,4 @@ On day 85, neither record proves why more boats came.
 
 <!-- end keys -->
 
-Marking: shown, shown with help, or not yet seen. The day 83 written task (two cards and one sentence) is read with the key. The day 85 written feedback is returned before day 86 where possible.
+Marking: shown, shown with help, or not yet seen. The day 83 written task (a corrected card, a choice with a reason and a sentence) is read with the key. The day 85 written feedback is returned in the day 86 Warm-up.

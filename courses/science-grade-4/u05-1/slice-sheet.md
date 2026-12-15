@@ -10,7 +10,7 @@ credit: ours
 
 ![Original fallback outline sequence](slice-sequence.svg)
 
-Name: __________________ Date: __________
+Show the dry hill and lake key first. Trace each dry outline on your own.
 
 Evidence: actual trace / invented outline fallback.
 

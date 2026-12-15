@@ -16,4 +16,4 @@ Name: ______________   Date: ______________
 
 Words to copy onto the right box: wages   salary   income
 
-Day 81 is practice: draw the first box. Day 82: finish the other two boxes. This page is collected on day 83.
+On your own. Use your day 81 drawing for box one. Finish the other boxes on day 82. Turn in on day 83. Revise on day 84.

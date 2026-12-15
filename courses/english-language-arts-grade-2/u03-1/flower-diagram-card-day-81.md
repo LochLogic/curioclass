@@ -7,8 +7,13 @@ credit: ours
 ---
 # Flower diagram card with movable labels (day 81)
 
-A large picture of one flower cut open so the inside shows, drawn in thick plain lines. The labels are on slips so they can be moved: petal, anther, pollen, stigma, nectar, stem. Four numbered arrows on slips too. The arrows come from the article *Pollen on the Move*: from the anther to the bee, from the bee away to a second flower, from the bee onto that flower's stigma, and from the stigma down toward the seed.
+Draw a flower cut open. Put petal, anther, pollen, stigma, nectar and stem on movable slips. Make four numbered arrows from *Pollen on the Move*.
 
-Pairs place each label on the part it names, then lay each arrow and say what moves along it. The question to ask at every arrow: "What moves here?" The answer is pollen.
+1. Anther to bee
+2. Bee to second flower
+3. Bee to stigma
+4. Stigma toward seed
 
-Also print a blank copy (the flower with no labels) for each pair, with the four numbered arrow slips, for the match on day 81. Print the three-arrow flower picture for the exit for every child.
+Give each child a blank copy and four arrow slips. Match steps alone first. Compare with a partner. Trace the endpoints and check against the words.
+
+Exit copy per child, invented for practice. Draw two flowers and a bee with three numbered arrows from anther to bee, across to the second flower and onto its sticky top.

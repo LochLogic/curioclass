@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone.
+
 Write a claim using one detail from each record.
 
 ________________________________________________

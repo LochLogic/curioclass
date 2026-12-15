@@ -10,6 +10,8 @@ credit: All ours.
 
 Before class only; keep private. Read child print aloud. Scale: shown, shown with help, not yet seen. Record heard words separately from paper; never infer a missing spoken component. Every quantity and scene here is invented for practice.
 
+In Together check each classification, corrected solid name, feature rule and gap in the frame before moving on. Repeat a missed step with the model. Keep one marked slip per child, including the reverse for day 128.
+
 ## s07-G126-1
 
 Rin has 2 paper disks. Rin adds 1. Show the total.
@@ -364,7 +366,7 @@ Name this shape.
 
 Answer: Cone.
 
-Show the unfamiliar diagonal model. Hear 7 to 9 today, then nine more per day on 128 to 130. Each first response has 45 seconds. Record usual communication separately from the paper feature. Hold linked feedback until after that turn.
+Show the unfamiliar diagonal model. Each child whispers or signs the name and shapes the object with both hands. Scan every response before the feature mark. Record actual names privately on the full roster. Hear 7 to 9 today at 45 seconds each, then nine daily on 128 to 130 at 20 seconds per single name including changes during ones practice. Record usual communication separately from the paper feature. Hold linked feedback until after that turn.
 
 Shown: Cone. | Not yet seen: Triangle from its outline.
 

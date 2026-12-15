@@ -9,11 +9,18 @@ credit: ours
 
 Name: ______________   Date: ______________
 
-| Shop C | Shop D |
-|---|---|
-| (draw one buyer) | (draw one buyer) |
-| This buyer might choose it because: ____________ | This buyer might choose it because: ____________ |
+On your own. Keep both cards.
 
-What a shop's card tells: ____________   What it cannot tell: ____________
+Shop C. Draw one buyer and a reason.
+
+| Buyer | Reason |
+|---|---|
+| | |
+
+What the card tells me ____________
+
+Attach your drawing for Shop D.
+
+Partners. Find each reason on a card.
 
 This page is collected on day 88 and revised on day 90.

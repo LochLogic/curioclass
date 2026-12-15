@@ -5,6 +5,7 @@ unit: 7.2
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. Cover one equation at a time during On your own.
 ---
 # Practice 123
 

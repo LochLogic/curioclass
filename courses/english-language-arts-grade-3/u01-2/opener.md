@@ -42,4 +42,4 @@ Same scale as 1.1: shown, shown with help, not yet seen. Reading logs guide conf
 
 Use the daily key and note help separately. Keep cards hidden until their part. Allow 30 times 30 seconds after class per short written ticket and 30 times 20 seconds per Skills box. For a longer assessment allow four minutes per child outside class.
 
-For the phrase cards, the literal actions are wrapping the book and sheep grazing. The library on wheels is the bus. The stones fit tightly. Check the book and wall details against the page.
+For the phrase cards, the literal actions are slipping the book into a bag and sheep grazing. The library on wheels is the bus. The stones fit tightly. Check the book and wall details against the page.

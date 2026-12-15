@@ -94,32 +94,32 @@ from_day,to_day,what,where,minutes,error,note
 36,38,day 36 record,Return and read feedback,0,,each child gets their record with one written next step for one component
 37,38,day 37 packet,Return and read feedback,0,,each child gets their packet with one written next step for one component
 34,35,s03-X34b,own,2,,a slip about grip gets a note and no letter; the child touches the lining where the block stayed on the pictured slope
-39,40,s04-X39,Return and repair,5,A,the castle and boat pictures; string from each block to its place in the boat; the one letter most children made takes the five minutes
-40,41,s04-X40b,Return and repair,5,F,the flat and the round piece held up; the class says which one makes a floor
-40,41,s04-X40a,Return and repair,0,A,in the same five minutes: string from each block of the castle to its place in the boat
-41,42,s04-X41,Return and repair,5,E,a stiff and a floppy strip held up as a sign; the class says which stays standing
-42,43,s04-X42,Return and repair,5,D,"two cards of a cup of water and a third card face down; the class says what it needs to see, then the teacher turns the card"
-43,44,s04-X43,Return and repair,5,C,the egg before cooking and after cooking and cooling; the class says whether cooling undid the cooking
-44,47,s04-X44,Repair by letter groups,3,B,"group B, three minutes with the teacher; the day 44 slips come in here; a solid lump and a solid sheet from one melted chocolate sample"
-45,47,s04-E5,Repair by letter groups,3,A,"group A with E, three minutes with the teacher; string from each block of the castle to the boat"
-45,47,s04-E6,Repair by letter groups,0,E,in the same three minutes as group A; stiff and floppy card records for an upright sign
-46,47,s04-E11,Repair by letter groups,0,A,in the same three minutes as group A
-46,47,s04-E12,Repair by letter groups,0,E,in the same three minutes as group A
-46,47,s04-E13,Repair by letter groups,0,B,in the same three minutes as group B
-46,47,s04-E19,Repair by letter groups,3,C,"group C, three minutes with the teacher; the egg before cooking and after cooking and cooling"
-46,47,s04-E22,Repair by letter groups,3,D,"group D, three minutes with the teacher; a third card turned face up after the temperature is changed back"
-45,47,day 45 record,Return and read feedback,0,,each child gets their record with one written next step for one component
-46,47,day 46 records,Return and read feedback,0,,each child gets their records with one written next step for one component
-48,49,s05-X48,Return and repair,3,A,"two cup cards, covered against dry and covered against healthy; touch what is different on each"
-49,50,s05-X49a,Return and repair,3,A,"the covered cup against the dry cup, then against the healthy cup"
-49,50,s05-X49b,Return and repair,3,E,the teacher draws a height-only line and the class fills the leaf and stem boxes
-50,51,s05-X50,Return and repair,3,E,the height-only line beside the filled one
-51,52,s05-X51a,Return and repair,3,A,the pair M card beside the pair N card
-51,52,s05-X51b,Return and repair,3,B,the day 51 cards side by side; touch every difference besides height
-50,52,day 50 table line,Read the feedback,0,,each child gets their day 50 table line with one written next step
-52,53,s05-X52a,Return and repair,3,C,the day 51 Day 1 card beside the Day 12 card; touch the pale plant
-52,53,s05-X52b,Return and repair,3,D,"a dry plant beside a watered plant, side by side"
-52,53,day 52 record,Revise the day 52 records,0,,each child revises their day 52 line on paper from the written feedback
+39,40,s04-X39,Warm-up,5,A,the castle and boat pictures; string from each block to its place in the boat; the one letter most children made takes the five minutes
+40,41,s04-X40b,Warm-up,5,F,the flat and the round piece held up; the class says which one makes a floor
+40,41,s04-X40a,On your own,2,A,"During matching, trace a castle block to the boat with short string, then check the new lines."
+41,42,s04-X41,Warm-up,5,E,a stiff and a floppy strip held up as a sign; the class says which stays standing
+42,43,s04-X42,Warm-up,5,D,"two cards of a cup of water and a third card face down; the class says what it needs to see, then the teacher turns the card"
+43,44,s04-X43,Warm-up,5,C,the egg before cooking and after cooking and cooling; the class says whether cooling undid the cooking
+44,47,s04-X44,Groups: repair by letter groups,3,B,Group B uses the day 44 exit result to compare a lump and sheet from the same melt for three minutes.
+45,47,s04-E5,Groups: repair by letter groups,3,A,"group A with E, three minutes with the teacher; string from each block of the castle to the boat"
+45,47,s04-E6,Groups: repair by letter groups,0,E,in the same three minutes as group A; stiff and floppy card records for an upright sign
+46,47,s04-E11,Groups: repair by letter groups,0,A,in the same three minutes as group A
+46,47,s04-E12,Groups: repair by letter groups,0,E,in the same three minutes as group A
+46,47,s04-E13,Groups: repair by letter groups,0,B,in the same three minutes as group B
+46,47,s04-E19,Groups: repair by letter groups,3,C,"group C, three minutes with the teacher; the egg before cooking and after cooking and cooling"
+46,47,s04-E22,Groups: repair by letter groups,3,D,"group D, three minutes with the teacher; a third card turned face up after the temperature is changed back"
+45,47,day 45 record,Groups: return and read feedback,0,,each child gets their record with one written next step for one component
+46,47,day 46 records,Groups: return and read feedback,0,,each child gets their records with one written next step for one component
+48,49,s05-X48,Warm-up,3,A,"two cup cards, covered against dry and covered against healthy; touch what is different on each"
+49,50,s05-X49a,On your own,3,A,"the covered cup against the dry cup, then against the healthy cup"
+49,50,s05-X49b,Warm-up,3,E,the teacher draws a height-only line and the class fills the leaf and stem boxes
+50,51,s05-X50,Warm-up,3,E,the height-only line beside the filled one
+51,52,s05-X51a,Warm-up,3,A,the pair M card beside the pair N card
+51,52,s05-X51b,On your own,3,B,the day 51 cards side by side; touch every difference besides height
+50,52,day 50 table line,Warm-up,3,,each child gets their day 50 table line with one written next step
+52,53,s05-X52a,Warm-up,3,C,the day 51 Day 1 card beside the Day 12 card; touch the pale plant
+52,53,s05-X52b,On your own,3,D,"a dry plant beside a watered plant, side by side"
+52,53,day 52 record,On your own,4,,each child revises their day 52 line on paper from the written feedback
 53,56,s05-X53b,Repair by letter groups,3,B,"group B, the day 53 oat case beside the day 51 corn case"
 53,56,s05-X53a,Repair by letter groups,0,B,"in the same three minutes as group B: the June 2 cards, touch what shows how healthy each plant looks"
 54,56,s05-E3,Repair by letter groups,3,A,"group A with E, three minutes with the teacher; the proposed watered sunlight plant and what differs for each pair"
@@ -133,12 +133,12 @@ from_day,to_day,what,where,minutes,error,note
 55,56,s05-E16,Repair by letter groups,3,D,"group D, three minutes with the teacher; a plant in sunlight with no water, dated"
 54,56,day 54 plan,Return and read the feedback,0,,each child gets their plan with one written next step for one component
 55,56,day 55 records,Return and read the feedback,0,,each child gets their records with one written next step for one component
-60,61,s06-X60a,Return and repair,3,A,"two route cards, a brown seed path and a yellow powder path; touch each and say which is which"
-61,62,s06-X61a,Return and repair,3,B,a drawn-on animal that cannot hold a seed beside a plain sock that does; touch the one that moved the seed
+60,61,s06-X60a,warm-up,3,A,"two route cards, a brown seed path and a yellow powder path; touch each and say which is which"
+61,62,s06-X61a,warm-up,3,B,a drawn-on animal that cannot hold a seed beside a plain sock that does; touch the one that moved the seed
 62,65,s06-X62a,Repair by letter groups,0,D,"in the same slot as group D; smooth and hooked on the same cloth, limit the every-seed claim"
 63,64,day 63 records,"Feedback, revise, try, record",3,,"each child reads one written note and a picture; a partner reads it, an adult reads it aloud when the record says so"
 63,65,"day 63 records, group A",Repair by letter groups,0,A,in the same slot as the day 64 records for group A
-64,65,day 64 scored records,Scored work returned,5,,each child gets their model and record with one written next step; six rotating children say theirs back
+64,65,day 64 scored records,Scored work returned,5,,"each child receives a next step, points to trial evidence and shows a repair picture; check all against the slips"
 64,65,"day 64 records, group A",Repair by letter groups,3,A,"two route cards, label seed and powder apart, revise the labels"
 64,65,"day 64 records, group B",Repair by letter groups,3,B,"test whether the model moves a card between places, then repair it"
 64,65,"day 64 records, group C",Repair by letter groups,3,C,trace a nectar visit and the powder left on the way

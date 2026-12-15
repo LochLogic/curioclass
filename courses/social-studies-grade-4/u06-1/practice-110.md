@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Show the hemispheres. Trace one island at a time before the individual strips.
+
 Check each missing Southwest and West entry.
 
 ________________________________________________

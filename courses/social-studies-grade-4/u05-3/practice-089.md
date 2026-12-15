@@ -7,36 +7,48 @@ credit: All ours.
 ---
 # Day 89 practice
 
-1. [[s05-P89-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P89-R]]
 
-2. [[s05-P89-2]]
+[[s05-F89-1]]
 
-__________________________________________________
+**Teach.** Follow the example on your page.
 
-__________________________________________________
+[[s05-P89-1]]
 
-3. [[s05-P89-3]]
+[[s05-K89-1]]
 
-__________________________________________________
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-P89-2]]
+
+**On your own.** Use only your assigned retry. Finish the remaining work alone. Use the four notes below before comparing voices.
+
+[[s05-F89-2]]
+
+[[s05-P89-3]]
+
+[[s05-P89-4]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.
 
 ## War accounts
 
-Use each source letter with one wartime detail. Short notes are enough.
+Give a letter and detail.
 
-Mexico's view of the campaign _______________________________
+[[s05-P89-M]]  
+________________________________________
 
-One Tejano company's action _________________________________
+[[s05-P89-T]]  
+________________________________________
 
-Some Californios' response __________________________________
+[[s05-P89-C]]  
+________________________________________
 
-What the border changed for the Kumeyaay ____________________
-
-Use the two Slidell summaries. Name one missing firsthand voice.
-
-____________________________________________________________
+[[s05-P89-K]]  
+________________________________________

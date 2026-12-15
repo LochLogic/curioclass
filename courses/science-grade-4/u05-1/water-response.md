@@ -24,6 +24,8 @@ Key: //// solid ice; ≈≈ liquid water; empty box dry land.
 | Dry land [Basin] | __________________________ |
 | River bend [Bend] | __________________________ |
 
+Then fold raised land beside lower water. Connect the stream to the lake.
+
 State match notes: ___________________________________
 
 Location/key notes: __________________________________

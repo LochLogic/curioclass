@@ -10,11 +10,11 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-For the repair by letter groups. Each group has the cards for its letter.
+Start at the picture on your form. Try the step together and show your own evidence.
 
-**Group A:** the castle and boat pictures with string, one piece per place.
-**Group B:** a solid lump and a solid sheet, both made from one melted chocolate sample.
-**Group C:** the egg cards, before and after cooking and cooling.
-**Group D:** two cards and a turned third card, as on day 43.
-**Group E:** a stiff and a floppy strip and a card record each.
-**Say:** "Show your group's answer. Tell why."
+1. Pieces. Match each castle block to the boat with string. Compare the stiff and floppy signs.
+2. Shape or state. Compare the chocolate lump and sheet from one melt. Trace each outline. Show how each feels.
+3. Cooling. Compare the raw white with the cooked white after cooling.
+4. Missing evidence. Show the missing step for the frozen cup before turning the last picture.
+
+Use picture records only.

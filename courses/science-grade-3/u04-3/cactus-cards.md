@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Read aloud. Pairs argue on the frame.
+Read aloud. Show your first link. Rehearse in pairs and draw your own arrows.
 
 ## Saguaro in a desert
 
