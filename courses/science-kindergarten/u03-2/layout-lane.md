@@ -11,19 +11,19 @@ Held back. No child sees it, no card of it is shown and no part of it is taught 
 
 ## The floor layout
 
-One short straight lane on a cleared part of the floor, about the length of the rug, with a start line at one end.
+One short straight lane on a cleared part of the floor, short enough to reset between turns, with a start line at one end. Tape a matching level lane alongside it for simultaneous speed starts. Keep the fixed low ramp out of the paired starts.
 - **The bay.** A broad U of low blocks beside the lane, near the far end, open toward the lane. It is a place to roll into, not a tower to knock down.
 - **The walking strip.** Two parallel tape lines beyond the bay, on the side away from the lane, marked with a tape drawing of two footprints. It is a pretend walking strip kept clear of real classroom paths. People want balls delivered into the bay without chasing them into this strip.
 - **The ramp.** On day 28 a fixed low card ramp at the start line, on two low books, and a pre-cut card bumper for each group.
 - **The station.** One supervised station with the lane and a bay. Only the group at the station handles balls; the teacher alone makes the baseline rolls.
 
-## What the teacher says on day 27 (once, before group 1)
+## What the teacher says on day 27 (at each group)
 
 "This is a pretend delivery lane, invented for practice. Here is a low bay of blocks, and here is a taped strip where people walk." Do not say what people want; the goal card says that.
 
 ## Baseline rolls on day 27 (the teacher alone)
 
-A gentle push that stops short of the bay, then a second roll that misses the bay and passes it. The children watch from outside the lane.
+A gentle push that stops short of the bay, then a second roll that misses the bay and passes it. The children watch from outside the lane. On day 28 the teacher and each child start matched balls together on the level lanes. Use the ramp separately for direction.
 
 ## Picture of the layout
 
