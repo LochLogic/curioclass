@@ -8,7 +8,7 @@ credit: ours
 
 # Protection repair cards
 
-Teacher: one needed card, five minutes, at most two moves per child.
+Show your first mark in Warm-up. Use a second card during On your own if assigned.
 Only taught cases are used. No held exit or end-item record is shown.
 
 ## F, first use day 84

@@ -13,7 +13,7 @@ Five days, 63 to 67, of 35 minutes. The unit asks: why do people leave home for 
 
 ## How the days run
 
-Each day opens with a repair, then teaching, a part for pairs, the rotating six heard at the teacher's table, an exit ticket and a question-board turn. The teacher reads every card aloud. Children read labels of one to three words. No child is asked about their own family, home, money, religion or how they came here. Quiet drawing is open to any child.
+Open with a Warm-up that everyone shows. Read the source labels and model one example. In Together use Show: mark the page. Inspect every answer, revisit its source line on a miss and check again before continuing. Give each child a personal source and at least ten minutes On your own. Meet the small group from the last tickets during that time. Partners compare evidence. Finish the board discussion before the Exit ticket. Read every fresh prompt to everyone, scan simultaneous responses and collect individual work. Record each part separately. Distribute only the source text, labels and response spaces to children. Keep teaching notes and keys apart. For each source, read the credit and identify who, when, where and why. Leave missing information open. The teacher reads every card aloud. Children read labels of one to three words. No child is asked about their own family, home, money, religion or how they came here. Quiet drawing is open to any child.
 
 ## The ideas, at an adult's level
 

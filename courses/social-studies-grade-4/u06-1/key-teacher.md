@@ -12,6 +12,15 @@ Teacher only. Print separately from student pages, source cards and response sli
 Use the current item keys below. Accept supported alternatives where the look-fors allow them.
 Access support alone is not content help. Use shown, shown with help or not yet seen per component.
 
+## Using the key
+
+Check the first mark from everyone in Together. Recheck after pointing back to the source. Judge each child's final paper separately with the exit entries below. Keep the exit source hidden until its turn.
+
+- Day 107. Show: mark the page. Use P107-1 for the guided check. Collect the X107 work from every child.
+- Day 108. Show: boards. Use K108-1 for the guided check. Collect the X108 work from every child.
+- Day 109. Show: mark the page. Use K109-dc for the guided check. Collect the X109 work from every child.
+- Day 110. Show: boards. Use K110-ocean for the guided check. Collect the X110 work from every child.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 107

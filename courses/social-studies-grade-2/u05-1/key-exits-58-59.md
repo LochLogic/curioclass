@@ -11,18 +11,21 @@ Teacher only. Keep apart from the child pieces (cards-exits-58-59.md); never han
 
 ## Card notes
 
-- Day 58: the six mark the Weaver Card first. The card gives work and family, so the spoken reason is one the card does not give.
+- Read each prompt to everyone. Record each answer separately, including every signal. Use the same choices privately for children who pass on public talk.
+- Day 58. Use the circle first. Then accept a reason label or a drawing.
+- Day 59. Mark the market choice first. For the reason show one finger for soil or two for visits. For the chain display three loose labels in order. Scan both rounds.
+
 - Marking scale: shown, shown with help, not yet seen.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 58
 
-- **X58** asks: Invented for practice. On the Weaver Card, Sela hears that a far town needs weavers. Her sister lives in that town too. Sela moves there. Circle a reason the card gives for Sela's move: work, safe, free.
+- **X58** asks: Weaver Card. Circle a reason for Sela's move: work, safe, free.
   - Answer: Work.
   - Wrong: Safe is circled. (error K, a reason the card does not give)
   - Wrong: Free is circled. (error K, a reason the card does not give)
-- **X58b** asks: Invented for practice. Say one reason a person might move that the Weaver Card does not give.
+- **X58b** asks: Invented for practice. One reason to move missing from the Weaver Card: ___.
   - Answer: Any sensible reason, such as a storm, war, land, a school or freedom.
   - Wrong: Everyone moves for work. (error A, one reason treated as the only reason)
   - Wrong: Work, because the card says work. (error K, repeats the card, gives none that it does not give)
@@ -35,7 +38,7 @@ Teacher only. Keep apart from the child pieces (cards-exits-58-59.md); never han
 - **X59b** asks: Invented for practice. On the Land Card, Tavi's cousin visits each summer. Tavi says, My soil is thin; I want deep soil to grow food. Tavi moves to a river plain and plants a field. Say which reason the card supports better: deep soil to grow food, or the cousin's visits.
   - Answer: Deep soil to grow food.
   - Wrong: The cousin's visits. (error K, a reason the card gives no line for)
-- **X59c** asks: Invented for practice. On the Land Card, tell what happened in order: first the reason, then the move, then what happened next.
+- **X59c** asks: Invented for practice. Tell Tavi's chain by ordering the Land Card labels, reason first.
   - Answer: Tavi wanted deep soil to grow food; Tavi moved to a river plain; Tavi planted a field.
   - Wrong: Tavi planted a field, so Tavi moved. (error B, the chain runs backward)
   - Wrong: Tavi wanted to be near the sea. (error K, a reason the card does not say)

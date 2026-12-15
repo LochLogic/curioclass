@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 117 to 121
 
-Print "made up, for practice" on every card. The teacher reads each stem aloud once. Day 118 has no exit.
+Print "made up, for practice" on every card. The teacher reads each stem aloud once. Day 118 uses the revised claim sheet as its exit. No extra slip.
 
 ## Day 117: Inquiry Link Card (made up)
 
@@ -28,7 +28,7 @@ Market hall ran from 1690 to 1730. Rope walk ran from 1710 to 1750. Dock opened 
 
 ## Day 121: Fresh Passages (exit, made up)
 
-Print "made up" on every passage. Each child gets the passage for their group. Under each: E121 and E121b.
+Print "made up" on every passage. Each child gets the passage for their group. Give every child both prompts. Write E121 alone, then E121b before reflection.
 
 Passage A. Made up. The rope loft ran from 1640 to 1700. The sail loft ran from 1660 to 1680.
 Passage B. Made up. A poster for Gull Harbor says: Visit our calm bay! A town log for Gull Harbor lists three wrecks on the rocks last year.

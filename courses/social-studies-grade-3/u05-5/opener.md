@@ -24,6 +24,12 @@ Five days of 40 minutes. Day 106: why Puritans came, how the colonies spread, an
 
 K is thinking a new colony replaced an older one at once. N is giving one cause for every effect. F is calling a seizure a choice. AC is thinking one leader rules all. G is treating one picture as every home. Q is treating servant and enslaved as the same. AB is thinking home and work were the same then as now. O is thinking colonial schooling was the same as school today. (No child describes their own home.)
 
+## Checking the work
+
+Day 106 starts with five minutes on the assessment note. K gets five minutes during On your own. Scan cause matches, leader dates, home and school evidence, work terms and continuity before independent records. Use ten minutes of independent work on day 107 for N and F together and on day 110 for Q.
+
+Read the cards aloud. Give each child the source for independent work. Scan every response in Together, revisit the evidence on a miss and check again. Collect one exit per child. Record any help privately. A pass on public talk never removes the paper option.
+
 ## Supplies
 
 The wall strip and bands, cause chart, leader record cards, hardship records, Work Terms Table, continuity chart, stop cards, colored pencils. Cards: cards-days106-110.md. Exit cards: cards-exits-106-110.md. Keys: key-exits-106-110.md. No tool.

@@ -14,13 +14,13 @@ because I saw ______,
 
 so ______.
 
-Check with a partner. Mark a tick for each:
+Show the evidence first. Check the reason with a partner.
 
 - The claim says what the group does.
 - The evidence says what was seen.
 - The "so" says how it helps.
 
-Revised sentence, in a second color:
+After the challenge, revise alone in a second color.
 
 I think ______,
 

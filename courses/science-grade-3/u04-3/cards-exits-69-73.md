@@ -8,7 +8,7 @@ credit: ours
 
 # Exit cards, days 69 to 73
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Read only today’s card at the exit. Answer on your own ticket. Use the Exit box for the second part.
 
 ## Day 69
 
@@ -16,7 +16,9 @@ Invented for practice. The ground is frozen most of the year. In summer it thaws
 
 ## Day 70
 
-Invented for practice. A shady forest floor. A violet grows many new leaves. A sun-loving prairie flower has few small leaves. A desert tortoise needs hot, dry ground and has none. Which does well? Which plant does poorly? What do you see on that plant that tells you?
+Invented for practice. A shady forest floor. A violet grows many new leaves. A sun-loving prairie flower has few small leaves. A desert tortoise needs hot, dry ground and has none. Which does well?
+
+Which plant is doing poorly? Give the sign you see on it.
 
 ## Day 71
 
