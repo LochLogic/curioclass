@@ -7,7 +7,7 @@ credit: ours
 ---
 # Course check 1: the cards for days 69 and 70
 
-Print each card on its own page. Every card is made up, for practice: print "made up, for practice" at the bottom of each. The teacher reads each card aloud once, just before its questions. The key is in key-check1.md (teacher only).
+Use the map descriptions as drawing instructions. Show only the drawings, labels, arrow, legend, scale and grid where called for. Space the school and library three scale bars apart. Do not print or read the layout notes to children. Print each card on its own page. Every card is made up, for practice: print "made up, for practice" at the bottom of each. Read map labels and legends or the text of a case once before its questions. The key is in key-check1.md (teacher only).
 
 ## Day 69, card 1: Wren Hollow Map
 
