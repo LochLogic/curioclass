@@ -10,6 +10,8 @@ credit: All ours.
 
 Name: ____________________
 
+Record your own view. Keep the explanation in a separate column.
+
 ## Direct view
 
 | Date/display | Visible detail | Actual or supplied | Unclear reason |
