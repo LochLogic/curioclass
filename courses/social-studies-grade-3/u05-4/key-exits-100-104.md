@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep apart from cards-exits-100-104.md. Marking: shown, shown with help, not yet seen.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 100
