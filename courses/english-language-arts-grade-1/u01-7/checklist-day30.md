@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 30 checklist
 
-The four parts of the frame as four boxes to tick. A child ticks a box when the part is in the booklet. A partner may check one box.
+The four parts of the frame as four boxes to tick. A child ticks a box when the part is in the booklet. Ask a partner about one part before revising. Tick your own boxes.
 
 | Part | Done |
 |---|---|
