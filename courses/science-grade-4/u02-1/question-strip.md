@@ -14,6 +14,8 @@ I noticed: __________________________________
 
 I wonder: __________________________________
 
+My question to test the report: __________________________________
+
 Board group: paths / control / origins
 
 Evidence added later: __________________________________

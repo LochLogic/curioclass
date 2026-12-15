@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________
 
-We watched a nail with a coil. The teacher ran it. Nobody built it.
+Circle one. We watched the teacher or used a record. Show each count before you copy it.
 
 | Switch | Clips held |
 |---|---|
@@ -18,8 +18,10 @@ We watched a nail with a coil. The teacher ran it. Nobody built it.
 | off | |
 | on | |
 | off | |
+| on | |
+| off | |
 
-One question the switch could help answer:
+On your own, write one question the switch could help answer.
 
 ____________________________________
 

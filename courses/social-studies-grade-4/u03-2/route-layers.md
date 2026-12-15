@@ -5,6 +5,7 @@ unit: 3.2
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Give one per child. Fold the table under. Cover the southern line until every crossing choice has been checked. Sort on day 45 side 2.
 ---
 # Separate route questions
 

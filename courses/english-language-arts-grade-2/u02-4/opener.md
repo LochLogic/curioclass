@@ -13,7 +13,14 @@ Four days turn to the articles in *Fossil Clues*. On day 46 children name the to
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a repair, the model, pair work and a five-minute exit. The foundations block continues cycle 8 on day 47 with a 15-minute written check, then moves to cycle 9 on day 48: doubling the last consonant before an ending that starts with a vowel, with the reader *Rob Is Skipping*. Every exit is one card you read aloud twice and one ask; you hear the day's rotating six.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 46.** A topic over four boxes. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 47.** A short route. Check each child's three feature choices on article A. Keep the four spellings separate from practice. Check each final letter build.
+- **Day 48.** Read for purpose. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 49.** Follow a reference. Check each child's three reference routes. Check each final letter build.
 
 ## The ideas, at an adult's level
 

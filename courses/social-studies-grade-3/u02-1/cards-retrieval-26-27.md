@@ -7,7 +7,7 @@ credit: ours
 ---
 # Retrieval slips, days 26 and 27
 
-Read aloud once. Answered on half-page slips.
+Read aloud once. Everyone uses the retrieval lines on the student page. Check all answers.
 
 ## Day 26
 

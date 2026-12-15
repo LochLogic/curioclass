@@ -17,7 +17,7 @@ Invented for practice. Print "invented for practice" on every case card.
 
 ## Tumbleford Room 7 (teacher model)
 
-Room 7 is made up. Mo wants more story time. Eli wants more art. The teacher models listening, saying it back without agreeing, and giving a reason.
+Room 7 is made up. Mo wants more story time. Eli wants more art. Eli says, "We ran out of art time. Making things matters to me." The teacher models listening, saying it back without agreeing, and giving a reason.
 
 ## The three-column card
 
@@ -29,4 +29,4 @@ Room 7 is made up. Mo wants more story time. Eli wants more art. The teacher mod
 
 ## The practice choice card (threes)
 
-Three roles: speaker, listener who says it back, checker with the norms card. Choice: which song to start our Friday with, a slow song or a fast song. Three rounds of 2 minutes with a minute to switch.
+Three roles: speaker, listener who says it back, checker with the norms card. Choice: which song to start our Friday with, a slow song or a fast song. Use three two-minute rounds and two one-minute switches. Tick your own steps. Use two minutes to try again.

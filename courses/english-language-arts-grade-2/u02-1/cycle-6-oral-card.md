@@ -13,4 +13,6 @@ The day's rotating six read the card to you, two minutes each. On day 33 only th
 - **Cycle 6 patterns (ar, or, er, ir, ur).** car, park, jar, corn, horn, born, her, bird, turn, fern
 - **A sentence.** A bird sat on the corn.
 
-Partner word card for day 37 (read to each other, then spell two words you say): car, jar, horn, her, bird, turn. Dictated words: park, fern.
+Partner word card for day 37: car, jar, horn, her, bird, turn.
+
+Use the dated oral log. One teacher hears six children for two minutes each. On day 37 hear five during the reading record and one at the start of fresh response. Keep the five-day log. Everyone makes the fresh response. Meet the second group for eleven minutes to review the missed pattern. Keep these turns separate from the tickets.

@@ -9,11 +9,15 @@ credit: ours; sources 2A, 2B, 2G to 2J, 2L, 2M and 2N to 2P
 
 ## What the section does
 
-Five days of 40 minutes. Day 28 names the leaders at each level and the three jobs of a state and national government: make laws, carry them out, decide cases about laws. The national government is the worked example. A made-up country, Bayview, is sorted by pairs. The nation nearest the school is read from its own page, by its own name, in the present tense. Day 29 compares three real town and city forms (Boston, Boulder, Lexington). Day 30 shows who governs the public schools: a school committee and the superintendent it hires. Day 31 shows how taxes and fees pay for services and that a government collects the money, then spends it. Day 32 finds our own town's government on its official pages and compares it with a town in another state.
+Five days of 40 minutes. Day 28 names the leaders at each level and the three jobs of a state and national government: make laws, carry them out, decide cases about laws. The national government is the worked example. Each child sorts Bayview's invented jobs. The nation nearest the school is read from its own page, by its own name, in the present tense. Day 29 compares three real town and city forms (Boston, Boulder, Lexington). Day 30 shows who governs the public schools: a school committee and the superintendent it hires. Day 31 shows how taxes and fees pay for services and that a government collects the money, then spends it. Day 32 finds our own town's government on its official pages and compares it with a town in another state.
 
 ## How the days run
 
-Each day opens with a five-minute return and repair for the most-missed letter of the day before, then teaches, then ends with one exit card (cards-exits-28-32.md) that every child answers in writing. Day 32 is a short, compressible block.
+Each teaching day starts with visible recall. Check every response before moving on. Model a missed step again and have everyone retry. Use the Warm-up for one repair of up to five minutes. Gather the children who need more help during On your own.
+
+Check every child's national job marks, town titles, three-column finger choices, payment marks and meeting notice marks on their respective days. Each child then works alone from a copy of the day's sources. Partners check evidence last. Use the two packets side by side on day 32.
+
+Use half slips. Collect the third Job Card answer in day 28's Exit box. Release only the current case at the exit. Everyone answers independently. Collect every response, including any Exit box. Allow about 15 minutes after class for 30 sets of exit responses.
 
 ## The ideas, at an adult's level
 
@@ -25,7 +29,7 @@ Each day opens with a five-minute return and repair for the most-missed letter o
 
 ## The errors in plain words
 
-A is the idea that one leader holds every job. B is the idea that every town copies one model. C is the idea that services cost nothing. L is the idea that taxes are gifts. K is the idea that everyone at a public meeting casts the deciding vote. I (a tribal nation is a town) and T (nations exist only in the past) are heard in talk on day 28. Wrong ideas come from "someone might say" cards.
+A is the idea that one leader holds every job. B is the idea that every town copies one model. C is the idea that services cost nothing. L is the idea that taxes are gifts. K is the idea that everyone at a public meeting casts the deciding vote. I (a tribal nation is a town) and T (nations exist only in the past) are visible on day 28 practice pages. Wrong ideas come from "someone might say" cards.
 
 ## Supplies for the section
 

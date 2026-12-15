@@ -8,7 +8,9 @@ credit: ours
 
 # Section 2.1 private keys
 
-TEACHER ONLY. Read privately in Before class. Keep these keys off child desks and displays.
+TEACHER ONLY. Keep answers private.
+
+Day 16, scan observed changes before independent models. Day 17, read each receiver prediction. Day 18, check every path prediction before the beam. Day 19, check both spoon readings before individual revisions. Revisit the matching evidence and check again before releasing the class. Collect all 30 individual paper responses at each exit.
 
 Use shown, shown with help, not yet seen on the formative record. Blank work gets a conference, not an error letter. Return notes with the next named ticket repair.
 
