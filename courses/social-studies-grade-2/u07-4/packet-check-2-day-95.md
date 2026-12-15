@@ -11,7 +11,7 @@ Nothing here is taught before day 95. Read each card aloud once, then again if a
 
 ## Card 1: Brannock Page
 
-**Picture:** A rough map of Brannock with a coast, cold hills and a port town, Dellmouth. Read aloud: Brannock is a country made up for practice. Its hills are cold and dry, and coffee does not grow there. Its port town is Dellmouth.
+**Picture:** A rough map of Brannock with cold hills and a port town, Dellmouth, at Lee Cove. Read aloud: Brannock is a country made up for practice. Its hills are cold and dry, and coffee does not grow there. Its port town, Dellmouth, sits on Lee Cove, the dry bay with brown hills. Made by Curio Class.
 
 ## Card 2: Move Card
 
@@ -19,7 +19,7 @@ Nothing here is taught before day 95. Read each card aloud once, then again if a
 
 ## Card 3: Ledger Card
 
-**Picture:** A page of marks and two boat pictures. Read aloud: Dellmouth Dock Ledger. Boats that tied up at the Dellmouth dock in one year: in the first year, twelve. In a later year, thirty-one.
+**Picture:** A page of marks and two boat pictures. Read aloud: Dellmouth Dock Ledger. Boats that tied up at the Dellmouth dock in the first year, twelve. In a later year, thirty-one.
 
 ## Card 4: Sennor Coffee Label
 

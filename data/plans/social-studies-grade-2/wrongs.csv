@@ -903,3 +903,9 @@ s06-P78-3,Only in a bag.,,,A,Review the source or model and try again.
 s06-P78-4,Neither nation does anything today.,,,L,Review the source or model and try again.
 s06-P79-2,Only the family changed.,,,F,Review the source or model and try again.
 s06-P79-3,Neither card matters because I like the claim.,,,H,Review the source or model and try again.
+sc1-R47-1,I show the maker group for a scale mark.,,,x,signal misses the marked part
+sc1-P47-7,Two paces.,,,D,counts lengths only
+sc1-P47-8,I like it.,,,M,no evidence or card
+sc2-R96-1,I signal trade for a teller problem.,,,x,signal misses the returned part
+sc2-P96-9,A singer waved.,,,N,only one note says it
+sc2-P96-10,It was fun.,,,S,unsupported opinion
