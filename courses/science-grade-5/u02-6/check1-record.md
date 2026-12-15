@@ -22,7 +22,8 @@ No firsthand weighing is observed on days 42 to 44.
 | 43 | E43a: soil; soil-free; air; chief sources; routes; minerals; light | | | |
 | 43 | E43b: environmental return and reuse | | | |
 | 43 | E43c: energy origin/uses; building matter; outward warmth | | | |
-| 44 | Assigned P44 locator: feature located; dated evidence correction | | | |
+| 44 | First P44 locator, feature and dated correction | | | |
+| 44 | Second P44 locator if assigned, feature and dated correction | | | |
 | 44 | X44: retained unseen material; complete-system evidence | | | |
 | 44 | R44a: flexibility groups; another property | | | |
 | 44 | R44b: material choice; fair-test evidence | | | |
@@ -31,10 +32,11 @@ No firsthand weighing is observed on days 42 to 44.
 Write a separate status beside each semicolon-separated component.
 Record dates and assistance with the status; never replace the first status.
 
-Heard on day 44: ______. Up to six children, 45 seconds each, within repair visits.
+Day 44 private sort checked: ______. Route corrected if needed: ______.
 Priority letters: ______. Assigned card routes: ______. Unresolved gaps: ______.
 
 Day 42 and day 43 papers return in day 44's Private feedback.
-Day 44 exit notes return through individual folders that day after class.
+Check every child's X44 separately. Send notes in folders after class on day 44.
+Return the original ticket privately after class on day 45.
 R44a and R44b go to day 46's separate properties and purpose repair slots.
 R44c goes to day 52's change repair slot. Give written next steps per row.

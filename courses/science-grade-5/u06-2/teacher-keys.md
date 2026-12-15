@@ -19,6 +19,14 @@ Accept equivalent supported wording. A missing response is missing evidence, not
 Wrong answers and error letters remain in wrongs.csv and the generated day key.
 Factual provenance remains in sources.csv and the day Credit sections.
 
+## Checks and collection
+
+- 103. Together, scan every second-mark reading and unit. Count steps from zero and recheck.
+- 104. Teach, check the one changing feature on every page. Realign portions before drawing. Compare on the ticket, explain repeats in the Exit box.
+- 105. Teach, scan every cylinder reading. Trace the marked intervals and check units again.
+
+Check every individual ticket and Exit box. Optional reports supply talk notes only.
+
 ## Day 103
 
 - **s06-P103-repair-A.** Water interacts with plants or soil while moving through the wetland.

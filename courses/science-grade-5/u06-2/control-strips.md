@@ -18,7 +18,8 @@ Input: one measured cup from the same freshly stirred classroom mixture.
 
 ---
 
-Prewet both filters once. Drain both using the same rule before testing.
+Prewet each filter once with one cup. Drain each for 60 seconds before testing.
+Drain for 60 seconds between trials.
 
 ---
 
@@ -34,3 +35,18 @@ Retain every serial slip, including failures and unresolved readings.
 
 Keep cloudiness separate. Compare equal depth, lighting and twenty-second settling.
 The timer measures water movement, not student speed.
+
+---
+
+## On your own
+
+Label the four columns and the trial rows. Keep reading spaces blank.
+
+| ______ | ______ | ______ | ______ |
+| --- | --- | --- | --- |
+| &nbsp; | | | |
+| &nbsp; | | | |
+| &nbsp; | | | |
+| &nbsp; | | | |
+| &nbsp; | | | |
+| &nbsp; | | | |
