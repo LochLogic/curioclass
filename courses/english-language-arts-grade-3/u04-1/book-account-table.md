@@ -15,3 +15,5 @@ Print one for each child, one side. Pairs compare tables after writing; keep the
 | One key detail | ____________________ | ____________________ |
 
 A point both share: ________________________________________
+
+Write your own entries before you compare them with a partner.

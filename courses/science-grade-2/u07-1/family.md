@@ -11,8 +11,12 @@ credit: ours
 
 ## English
 
-In this unit our class asks what kinds of plants and animals live in different places, and how the places are alike and different. We look carefully at two spots on the schoolyard, draw what lives there, and count kinds, not individuals: ten daisies are one kind. A week later we look again the same way. Then we compare ponds, forests, deserts and shores from picture cards. We watch living things and touch or collect nothing. If your child says "both places have four kinds, but they are not the same four," that is the thinking we are practicing. Nothing needs to be bought, sent in or reported back. If you would like to play along, you might look together at a patch of ground or a window box and talk about how many different kinds you can find.
+What kinds of plants and animals live in different places? We will draw what we see in two schoolyard spots or in pictures of them. We will watch without touching or collecting anything. Each child will make a graph with one picture for each kind. Ten daisies count as one kind.
+
+We will compare pond, forest, desert and shore pictures. A week after our first look, we will look again the same way. Each child will compare new places and have a chance to improve their work. Together you might ask which kinds appeared in both places and which appeared in only one. You need no supplies and have nothing to send back.
 
 ## Spanish
 
-En esta unidad nuestra clase se pregunta qué tipos de plantas y animales viven en lugares distintos, y en qué se parecen y se diferencian los lugares. Observamos con cuidado dos sitios del patio de la escuela, dibujamos lo que vive allí y contamos tipos, no individuos: diez margaritas son un solo tipo. Una semana después volvemos a mirar de la misma manera. Luego comparamos estanques, bosques, desiertos y costas con tarjetas de dibujos. Observamos a los seres vivos y no tocamos ni recogemos nada. Si su hijo o hija dice "los dos lugares tienen cuatro tipos, pero no son los mismos cuatro", eso es el pensamiento que estamos practicando. No hace falta comprar nada ni enviar nada a la escuela. Si quieren jugar juntos, pueden mirar un trozo de suelo o una jardinera y hablar de cuántos tipos distintos encuentran.
+¿Qué tipos de plantas y animales viven en distintos lugares? Dibujaremos lo que veamos en dos sitios del patio de la escuela o en fotos de esos sitios. Observaremos sin tocar ni recoger nada. Cada estudiante hará una gráfica con un dibujo por cada tipo. Diez margaritas cuentan como un solo tipo.
+
+Compararemos imágenes de estanques, bosques, desiertos y costas. Una semana después de la primera observación, volveremos a mirar de la misma manera. Cada estudiante comparará lugares nuevos y tendrá la oportunidad de mejorar su trabajo. En casa pueden conversar sobre qué tipos aparecieron en ambos lugares y cuáles aparecieron en uno solo. No necesitan materiales ni tienen que enviar nada.

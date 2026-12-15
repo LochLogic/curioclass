@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 60 duck case (held back, invented for practice)
 
-Printed "invented for practice" on the text and on every frame, and said aloud. Used only on day 60. Plain black line drawings on white, thick lines, no shading, no brand names. The adult duck is labeled parent and the small ducks young. The text is read once; the pages are handed out; no meaning is given for either sequence.
+Printed "invented for practice" on the text and on every frame, and said aloud. Used only on day 60. Plain black line drawings on white, thick lines, no shading, no brand names. The adult duck is labeled parent and the small ducks young. Give each table the words and both strips. Keep the teacher notes and key separate. Number the four sentences in order and number the frames 1 to 3 on each strip. Track the words once aloud. Give no interpretation.
 
 ## Words, read aloud once
 
@@ -29,6 +29,10 @@ These ducklings hatched from eggs laid by this adult duck. The adult calls to ke
 
 Say aloud, before the sequences are handed out: "A mark by a beak is a picture of a call. A picture of a call is not the sound." Do not say what either sequence means. These are two pictures of behavior the words report, not two separate watchings that prove it.
 
+## Teacher directions
+
+Keep both strips visible while children use the response sheet. The first row goes with strip 1, the second with strip 2. Let children sketch actions or record sentence and frame numbers with action marks. At each turn take one reason and watch the child point from their marks to the matching sentence and frame. Score the comparison and pattern on paper after class. Accept any clear picture, mark or link. The child can point instead of naming numbers.
+
 ## Keys (teacher only)
 
-The words report that both adult and young call, that the young stop moving at the danger call, and that staying still can keep them safe. The pictures show the calling marks, the reuniting, and the young still beside the plants while the hunter passes. Only the words say why. The adult calls and the young answer or stay still, so each acts and each can help the young stay alive.
+The words report that both adult and young call, that the young stop moving at the danger call, and that staying still can keep them safe. The pictures show the calling marks, the reuniting, and the young still beside the plants while the hunter passes. Only the words say why or mention the eggs. Only the last picture shows a hunter passing. Either direction counts for the comparison. The adult calls and the young answer or stay still, so each acts and each can help the young stay alive.
