@@ -16,6 +16,10 @@ The cup moves after contact.
 Another roll approaches faster.
 The cup moves farther and the contact sounds louder.
 
+Mark the faster approach beside your observation.
+
 Observation: __________________________________________________
+
+On your own, turn your notice into a question.
 
 Question: ____________________________________________________

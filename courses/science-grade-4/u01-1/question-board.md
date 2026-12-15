@@ -15,4 +15,6 @@ credit: ours
 |  |  |  |  |
 |  |  |  |  |
 
+Write your own question first. Then share your evidence.
+
 Notices become questions. Keep unanswered questions visible.
