@@ -5,6 +5,7 @@ unit: 3.3
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 49 sides 1 and 2. Scan each first trace against the key. Children finish alone and then compare.
 ---
 # Reading broad groupings
 
