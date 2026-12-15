@@ -7,7 +7,7 @@ credit: ours
 ---
 # Picture map of places near school (day 24)
 
-One copy for each pair, with a boxed key and a set of movable symbol cards. It is drawn from Our Place Record photographs of your own school and grounds, so draw what is really there. Pictures only, with at most one word under a picture. No child is in it, and no home.
+One copy for each child, with a boxed key and a set of movable symbol cards. It is drawn from Our Place Record photographs of your own school and grounds, so draw what is really there. Pictures only, with at most one word under a picture. No child is in it, and no home.
 
 **The photograph.** One Our Place Record photograph of the playground, taken by the teacher on a dated day, with no identifiable children. The teacher asks: "Who took this photograph? When? Why?" (The teacher took it, on the date written on its back, to remember what the playground looks like.)
 
@@ -17,7 +17,7 @@ One copy for each pair, with a boxed key and a set of movable symbol cards. It i
 
 **Symbol cards.** The same three symbols as loose cards, each with a sticky back or a magnet strip, plus a plain blank card for the child's own. Raised stickers or string outlines for children who feel the page.
 
-**Use:** pairs place a card, trace from the symbol to the key box and back, and say what is next to it: "The ___ is next to the ___." The teacher says "the heart stands for the playground, as the globe stands for Earth." Model one claim: "The library is next to the playground because the hexagon touches the heart." The rotating group also says where a symbol card is, each using a position word not yet used that day.
+**Use:** everyone marks the key picture, then the place. Check each step. Trace back after guesses. Each child draws two neighbors alone. Then pairs place a card, trace from the symbol to the key box and back, and say what is next to it: "The ___ is next to the ___." The teacher says "the heart stands for the playground, as the globe stands for Earth." Model one claim: "The library is next to the playground because the hexagon touches the heart." The rotating group also says where a symbol card is, each using a position word not yet used that day.
 
 **What the map leaves out:** the teacher names two things in the photograph that the map does not show. Every map is a choice by its maker.
 

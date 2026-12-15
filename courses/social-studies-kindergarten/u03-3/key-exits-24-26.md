@@ -7,7 +7,7 @@ credit: ours
 ---
 # Key: exit cards 24 to 26
 
-Teacher only. Keep out of the room until the cards are collected. Never print on a child's card.
+Teacher only. Keep out of the room until the cards are collected. Never print on a child's card. Read each question to everyone and check each response before resetting. On 24 collect the paired map and key selections. On 25 collect the block match with its position link, plus the graph and zero explanation. On 26 check the drawn symbol and the route back through the key. A correct mark alone leaves an unshown explanation open.
 
 ## Key (teacher)
 
