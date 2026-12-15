@@ -47,3 +47,14 @@ Each day totals 30 minutes. Fifteen pairs can run E30's two exchanges in 3 minut
 ## For the lower layers
 
 Carry forward the source checks at u05-1.md:150-152, including the provisional base rights and device functions. This review checked source assignments against unit field 10. Source rows, finished pictures, actual classroom timing and the exact day 28 cards were outside this read.
+
+## Fixes applied (2026-12-15)
+
+1. Applied. R2 starts after R1 is locked. Each child chooses among three working pairs. Record the picture code and judge only the missed component.
+2. Applied. Unit 5 and item 3 ask what changed about checking the picture. All flap options concern checking. Immediate review on the camera earns credit independently of order.
+3. Applied. Unit 5 cites written kindergarten u05-1 days 29 and 30 and retains both openers and the bridge from appearance to jobs.
+4. Applied. Secure drawings and private speech before reading options. Undecided children can choose the flap. Record later responses as choice-supported.
+5. Applied. Item 2 and R2 use one sentence frame for a person and job. Accept pointing with speech and keep marks separate.
+6. Applied. Field 4 puts five minutes of D, F and H feedback after the E30 answers are fixed.
+7. Applied. The G example includes a drawn helper. Count a drawn user and distinguish missing user, impossible job and feature only.
+8. Applied. Fields 8 and 9 identify change as a planned only review from u02-1 on day 30 and trace the message.

@@ -83,7 +83,7 @@ computer-science-grade-1,u01-1,,case,heavy folders,R1 carry retry. Clear the loa
 computer-science-grade-1,u01-1,,case,puzzle token,R1 turn retry. The next token does not end a player's turn.,planned,
 computer-science-grade-1,u01-1,,case,clip microphone workstation,R2 only. Locate parts on a new setup with a mouse and touchpad.,planned,
 computer-science-grade-1,u01-1,,case,buckling table,R3 only. Supply the consequence for use by the child and class.,planned,
-computer-science-grade-1,u01-1,,case,ticket desk,"R4 only. Picture code, password and ordinary ticket sketch with a request.",planned,
+computer-science-grade-1,u01-1,,case,ticket desk,"R4 only. Picture code, password, ticket sketch and request. Secure the next view before reconstructing the missing sign-out action.",planned,
 computer-science-grade-1,u02-1,,term,goal,review of computer-science-kindergarten u02-1 [goal]. Point to the finished tower we want.,planned,yes
 computer-science-grade-1,u02-1,,term,part,"review of computer-science-kindergarten u02-1 [part]. One smaller job, like gathering the pieces, can take several steps. Contrast the physical part in Grade 1 u01-1.",planned,yes
 computer-science-grade-1,u02-1,,term,step,review of computer-science-kindergarten u02-1 [step]. Picking up the cube is a single move in our plan.,planned,yes
@@ -160,7 +160,7 @@ computer-science-grade-1,u02-1,,case,gate tower,"Day 10 supports, roof and top c
 computer-science-grade-1,u02-1,,case,paper puppet stage,E10 only. Make a plan for the stage and figures.,planned,
 computer-science-grade-1,u02-1,,case,button sizes,Day 11 retrieve a single feature with illustrated buttons.,planned,
 computer-science-grade-1,u02-1,,case,striped circles and plain squares,A plain circle rules out the first shape guess.,planned,
-computer-science-grade-1,u02-1,,case,mixed triangle sizes,Day 11 test the stripe guess on a smaller striped triangle.,planned,
+computer-science-grade-1,u02-1,,case,mixed triangle sizes,Day 12 E11 repair only. Mask outlines to compare stripes across sizes.,planned,
 computer-science-grade-1,u02-1,,case,class library suggestion,Invented class shelf and many loans. Unit field 10 book reference.,planned,
 computer-science-grade-1,u02-1,,case,new cat drawing,Invented drawing screen and examples. Unit field 10 picture reference.,planned,
 computer-science-grade-1,u02-1,,case,fixed adder,Compare the very first sum with a choice based on previous examples.,planned,
@@ -168,14 +168,14 @@ computer-science-grade-1,u02-1,,case,long dashed stroke,E11 only. Transfer the g
 computer-science-grade-1,u02-1,,case,stamp and slide,Observation 1 only. Stamp the counter square before or after moving right. Compare left and right stamps from the same start.,planned,
 computer-science-grade-1,u02-1,,case,board arrows,Day 12 identify who chose the direction and try a new one.,planned,
 computer-science-grade-1,u02-1,,case,shape twins,Model matching by rule as a shared capability.,planned,
-computer-science-grade-1,u02-1,,case,comfort and a fixed sound,Compare a person's kind response and a machine repeating a sound.,planned,
+computer-science-grade-1,u02-1,,case,comfort and a border stamp,Compare a person's kind response and a computer placing a border stamp at equal spaces.,planned,
 computer-science-grade-1,u02-1,,case,playground invention and new puzzle,Challenge proposed placements for tasks needing fresh ideas.,planned,
 computer-science-grade-1,u02-1,,case,"long list, repeated move and large file","Judge strengths involving speed, consistency and storage.",planned,
 computer-science-grade-1,u02-1,,case,short tune,Consider copying a short tune as a shared job.,planned,
 computer-science-grade-1,u02-1,,case,six scattered dots,"E12 only. Mark a private choice and clue, then give a spoken or signed reason for the counting choice.",planned,
 computer-science-grade-1,u02-1,,case,pond destination and hop,Observation 2 only. Contrast returning to a fixed place with moving one square.,planned,
 computer-science-grade-1,u02-1,,case,packed and labeled crayon box,Day 13 items 3a and 3b. Keep the packet closed for the initial choice.,planned,
-computer-science-grade-1,u02-1,,case,four machine histories,Day 13 item 4. Hold each request fixed across two trials. Lamp and price total stay fixed. Boat or train loans change the suggestion. Stripes or spots change the new fish drawing.,planned,
+computer-science-grade-1,u02-1,,case,four machine histories,"Day 13 item 4. Hold requests fixed. Circle the book and fish icons on strips matching both histories, rejecting reversed results. Lamp and sum stay fixed.",planned,
 computer-science-grade-1,u02-1,,case,forked flag,Day 13 item 5. Guess the new outline's group by its markings.,planned,
 computer-science-grade-1,u02-1,,case,"welcome, overnight bell and numbered cards",Day 13 items 6 and 7. Sort then defend one placement privately.,planned,
 computer-science-grade-1,u02-1,,case,mural account and puppet request,Day 13 sample 8a and 8b only. Keep the supplied key covered.,planned,
@@ -273,7 +273,7 @@ computer-science-grade-1,u03-1,,case,snail goal,E18 only. Substitute left for ri
 computer-science-grade-1,u03-1,,case,chalk circle,Day 19 reverse drawing and erasing on an empty board.,planned,
 computer-science-grade-1,u03-1,,case,moving bell,Day 19 change the first bend to cross to the opposite side. Day 22 extend with a new facing.,planned,
 computer-science-grade-1,u03-1,,case,crab goes farther,E19 only. Replace the final turn with a step and trace.,planned,
-computer-science-grade-1,u03-1,,case,flag exchange,Day 20 pass a five-action plan in blocks for another pair to test.,planned,
+computer-science-grade-1,u03-1,,case,flag exchange,"Day 20 pass a five-action plan in blocks for another pair to test. When day 19 folds in, move the flag after the first run and exchange the revised goal, plan and stack.",planned,
 computer-science-grade-1,u03-1,,case,squirrel at the top,"E20 only. Build two advances and a final pivot, test and explain.",planned,
 computer-science-grade-1,u03-1,,case,beetle and leaf,Item 1 only. Code four supplied panels with a tap.,planned,
 computer-science-grade-1,u03-1,,case,heron reading,Item 2 only. Account for both pivots after travel.,planned,
@@ -283,7 +283,7 @@ computer-science-grade-1,u03-1,,case,checked kites,Day 22 retrieval. Ignore tail
 computer-science-grade-1,u03-1,,case,boat route,R1 only. Build toward the waterfront goal with two advances at the end.,planned,
 computer-science-grade-1,u03-1,,case,sideways owl,R2 only. Read from facing left with travel before and after a pivot.,planned,
 computer-science-grade-1,u03-1,,case,moth turns early,R3 only. Move the second pivot behind both advances.,planned,
-computer-science-grade-1,u03-1,,case,bowling and station clock,R4 only. Compare score and time with a tile side count and an invented birth record.,planned,
+computer-science-grade-1,u03-1,,case,"stack, counters and printed dots","R4 only. Mark stack height and loose count as changeable, printed dots fixed. For H compare age with a fixed invented birth date. Circle a changing term.",planned,
 computer-science-grade-1,u04-1,,term,question,review of computer-science-kindergarten u04-1 [question]. Point to the plant and ask whether it grew.,planned,yes
 computer-science-grade-1,u04-1,,term,answer,review of computer-science-kindergarten u04-1 [answer]. Use the book pictures to reply about the basket.,planned,no
 computer-science-grade-1,u04-1,,term,count,review of computer-science-kindergarten u04-1 [count]. Say a number for each chair as you pass it.,planned,yes
@@ -362,7 +362,7 @@ computer-science-grade-1,u04-1,,case,stick tray,E23 only. Draw enough to reconst
 computer-science-grade-1,u04-1,,case,duck and pond,Day 24 find the premature step on a one-square trip to the left.,planned,
 computer-science-grade-1,u04-1,,case,overhanging leaves,Day 24 the invented pot rule needs height and overhang.,planned,
 computer-science-grade-1,u04-1,,case,dotted border,E24 only. Support a repair with length and pattern.,planned,
-computer-science-grade-1,u04-1,,case,window vote,Day 25 compare one fictional preference with the class result.,planned,
+computer-science-grade-1,u04-1,,case,window vote,Day 25 compare one fictional preference with the class result. Day 26 separate that vote from the counts on a wall with two round and four square windows.,planned,
 computer-science-grade-1,u04-1,,case,dragon at the window,Consider invention alongside observation and counting.,planned,
 computer-science-grade-1,u04-1,,case,school name,Use a person who knows the name of the invented school.,planned,
 computer-science-grade-1,u04-1,,case,tile questions,E25 only. Compare shape frequency and invention.,planned,
@@ -408,7 +408,7 @@ computer-science-grade-1,u05-1,,model,part and job,review of computer-science-gr
 computer-science-grade-1,u05-1,,term,computer,review of computer-science-grade-1 u02-1 [computer]. planned only. Day 32 show the quick sum as a strength.,planned,no
 computer-science-grade-1,u05-1,,term,order,review of computer-science-grade-1 u02-1 [order]. planned only. Time order on this strip tells which way came earlier.,planned,no
 computer-science-grade-1,u05-1,,term,change,review of computer-science-grade-1 u02-1 [change]. planned only. Something done differently. Point to how a message reaches a friend.,planned,yes
-computer-science-grade-1,u05-1,,case,comfort and a fixed sound,review of computer-science-grade-1 u02-1 [comfort and a fixed sound]. planned only. Retrieve the person who can comfort a worried friend.,planned,
+computer-science-grade-1,u05-1,,case,comfort and a border stamp,review of computer-science-grade-1 u02-1 [comfort and a border stamp]. planned only. Retrieve the person who can comfort a worried friend.,planned,
 computer-science-grade-1,u05-1,,case,"long list, repeated move and large file","review of computer-science-grade-1 u02-1 [long list, repeated move and large file]. planned only. Retrieve fast addition of a list only.",planned,
 computer-science-grade-1,u05-1,,term,information,review of computer-science-grade-1 u03-1 [information]. planned only. A code tells the computer which book this is.,planned,no
 computer-science-grade-1,u05-1,,term,temperature,review of computer-science-grade-1 u03-1 [temperature]. planned only. Use a thermometer for how hot or cold something is.,planned,no
@@ -455,10 +455,10 @@ computer-science-grade-1,u05-1,,case,park fork,E30 only. Locate a walker and con
 computer-science-grade-1,u05-1,,case,four-minute rest,"Item 1. Home cook wants a signal after a rest. Item 2 silent picture shows a cook, a timer and a tray in the oven.",planned,
 computer-science-grade-1,u05-1,,case,print page,Item 1. Teacher needs to show where she points. Item 2 silent picture shows a teacher with a leaf under a document camera.,planned,
 computer-science-grade-1,u05-1,,case,apple stand,Item 1. Seller needs the weight of apples. Item 2 silent picture shows a seller with beans on a scale.,planned,
-computer-science-grade-1,u05-1,,case,flower photo,Item 3. Use the invented shop story to order the two methods. Offer drawing or speech before choices for immediate review on the camera.,planned,
-computer-science-grade-1,u05-1,,case,home door,R1 and R2. See outside before opening.,planned,
-computer-science-grade-1,u05-1,,case,listening table,R1 and R2. Play a recorded story.,planned,
-computer-science-grade-1,u05-1,,case,striped coupon,R1 and R2. Market seller reads a coupon code for an invented discount.,planned,
+computer-science-grade-1,u05-1,,case,flower photo,Item 3. Order the invented shop methods. Secure speech and drawings about checking the photo before choices. Key immediate review on the camera.,planned,
+computer-science-grade-1,u05-1,,case,home door,"R1 match, then R2 silent picture already paired. A resident checks outside with the doorbell camera.",planned,
+computer-science-grade-1,u05-1,,case,listening table,"R1 match, then R2 silent picture already paired. A pupil plays a recorded story on the player.",planned,
+computer-science-grade-1,u05-1,,case,striped coupon,"R1 match, then R2 silent picture already paired. A market seller scans the coupon code for an invented discount.",planned,
 computer-science-grade-1,u05-1,,case,library to ball field,R3. Show progress to the bridge in two views.,planned,
 computer-science-grade-1,u01-1,,routine,tool motions,"review of computer-science-kindergarten u01-1 [tool motions]. Day 2. Mime the job, then explain what the part does.",planned,
 computer-science-grade-1,u01-1,,routine,test and change,"review of computer-science-kindergarten u02-1 [test and change]. Day 4. Show the first result, change the final move and test the handoff again.",planned,

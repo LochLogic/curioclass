@@ -69,3 +69,25 @@ Section plans account for 6 FIRM and 7 SOFT. Unit plans account for 2 FIRM and 4
 ## For the lower layers
 
 Preserve the staggered oral rosters and individual evidence when the materials are written. The day 14 and 28 writers still need the fresh forms for the remaining error groups and their keys. Keep the day 23 vote anonymous, give the vote graph a backup and check the printed drawing and border against the actual cubes. These are production checks, with no day-level verdict here.
+
+## Fixes applied (2026-12-15)
+
+1. Applied. Day 13 item 4 keeps the four machines. Each circle selects a pair of results. Both history matches are required and both fixed machines must stay blank.
+2. Applied. Day 11 keeps the worked surprise, then partners repair outlines with mixed fills. E11 alone transfers a marking across a new length.
+3. Applied. Day 6 collects the next-view prediction before the missing ticket action. Only Sign out completes the handoff.
+4. Applied. Day 22 R4 uses a stack, loose counters and printed dots, with age and a fixed birth record for H. Updated the key, Shape and ledger.
+5. Applied. E20 moves the simultaneous scan into the last 30 solo seconds. Both reports precede 30 seconds of private feedback.
+6. Applied. Unit 3 allocates 11 minutes for all 30 short-period visits and five for parallel repair on day 22.
+7. Applied. When day 9 folds in, day 10 returns E8 for five minutes, includes the tower edit and test and skips E9. Design, exchange, retest and E10 remain.
+8. Applied. When day 19 folds in, day 20 returns E18, retests the snail and passes the revised flag target and plan after the first run.
+9. Applied. Unheard names stay pending. Day 3 checks names privately before showing labels, then contrasts parts and keeps the unaided match.
+10. Applied. K distinguishes frequency from preference. Day 26 counts windows and returns the first tile question. D stays with votes.
+11. Applied. Day 12 models equally spaced stamps. Timed sound stays with the overnight bell. Updated the ledger and day 32 review label.
+12. Applied. Day 13 secures 9a at minute 8 before anyone hears 9b. Visits start after the reveal.
+13. Applied. Children lay and count touching cubes with the teacher on day 23. Day 24 repeats the start if needed after method choices.
+14. Applied. The lost-vote fallback allows 45 seconds to vote and mix, 75 to align, 40 to check and 20 to play.
+15. Applied. Restored the 4½-minute listening budget, 2½-minute switches and spoken quotation marks.
+16. Applied. Unit 1 identifies written kindergarten days 2, 1 and 4 while preserving the weak handoff warning and unmarked retrievals.
+17. Applied. Day 5 uses one request with distinct refusal and reporting evidence.
+18. Applied. Unit 1 gives the short sitting 3, 8, 10 and 4 minutes, including 30 prepared replies with recording and moves.
+19. Applied. Unit 4 hears the deferred table before repair and gives day 28 a separate 12-minute retry round on the short path.
