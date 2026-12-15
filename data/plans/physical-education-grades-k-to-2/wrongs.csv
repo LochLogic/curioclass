@@ -57,3 +57,7 @@ s01-X13a,Knees stay straight.,,,A,Only if this is the assigned cue.
 s01-X13b,Only shows the front.,,,C,Only if this is the assigned cue.
 s01-X13c,Keeps moving past stop.,,,H,Only if this is the assigned cue.
 s01-X13d,Takes it before the reply.,,,F,Only if this is the assigned cue.
+s01-P1-1,Chooses a spot already in use.,,,D,Accept a safe way to leave room for movement.
+s01-P1-2,Draws only in front.,,,C,Indicate space behind the person.
+s01-P2-1,Says they stay straight.,,,A,Say or show that the knees bend.
+s01-P8-1,I go when I want.,,,E,Indicate a partner's agreement in words or signs.
