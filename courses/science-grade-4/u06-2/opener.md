@@ -16,19 +16,25 @@ Modeling connects sensory information, brain processing and guided action as int
 
 ## Expected ideas and response
 
-D omits processing; E omits remembered meaning. Day 99 receives ten minutes of A/B repair before its brain link. D returns on 100/101; D/E receive ten minutes on 102 to 104. Return written records for every child.
+D omits processing; E omits remembered meaning. Day 99 receives ten minutes of A/B repair across the opening and individual work. D returns on 100/101; D/E receive ten minutes on 102 to 104. Return written records for every child.
 
 ## Before class and equipment
 
-Print role-cards.md, catch-record.md, signal-record.md, animal-inputs.md and flag-actions.md. Catch: adult plus one consenting handler per group, two impact goggles, soft ruler, mat and clear enclosure. Faces outside, hands below rim. Six three-minute visits include cleaning and drying. Others record without ranking children. Gentle claps, seated pointing and observation are equal choices.
+Print role-cards.md, catch-record.md, signal-record.md, animal-inputs.md and flag-actions.md. Catch: adult plus one consenting handler per group, two impact goggles, soft ruler, mat and clear enclosure. Faces outside, hands below rim. Six three-minute visits include cleaning and drying. Others record without ranking children. On 101 use ten trios. Give gentle cues to all at once. Seated pointing and observation are equal choices.
 
 ## Fallback and record
 
 Pretest containment and hygiene; failure or absent consent uses Catch C. Unreadable signal records use Signal S; valid non-improvement stays. Both are printed and announced invented for practice.
 
+## Checking the work
+
+Scan each processing card on 99 and both role cards on 100. On 101 check who uses the signal meaning before trials. On 102 check each input label. On 103 everyone signals the completed movement before matching visible rows alone.
+
+Return papers privately. Use one five-minute contrast in the Warm-up. During independent work, draw a short group from the last papers for remaining needs. Keep the exit independent.
+
 ## Participation and access
 
-Read labels and directions aloud without supplying the answer. Offer enlarged diagrams, tactile arrows, a scribe or home-language explanation. Public talk is optional. No home, pet, illness or body disclosures. Pairs take simultaneous forty-five-second turns. Teacher hears a rotating six, forty-five seconds each, within five minutes during work. Everyone else submits the paper record; the next named hand-back returns it. Use record.md to note who was heard. Initial ideas are descriptive. Other formative responses use only shown, shown with help, not yet seen. Keep first models and revise in a second color. Do not rank children.
+Read labels and directions aloud without supplying the answer. Offer enlarged diagrams, tactile arrows, a scribe or home-language explanation. Public talk is optional. No home, pet, illness or body disclosures. On teaching days each child shows a response before individual practice. Check every response and repeat the missed step before release. Use simultaneous partner turns when named. Initial ideas are descriptive. Other formative responses use only shown, shown with help, not yet seen. Keep first models and revise in a second color. Do not rank children.
 
 ## Boundaries and held cases
 

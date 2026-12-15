@@ -1,5 +1,6 @@
 ---
 piece: blank
+teacher_note: Use one row per spot on each date. On day 70 tick repeated sightings and ring those seen on just one date. Read labels aloud.
 course: science-grade-2
 unit: 7.1
 version: draft, not yet taught
@@ -18,4 +19,3 @@ credit: ours
 <div style="border:1px solid #000;height:.9in">Plants</div>
 <div style="border:1px solid #000;height:.9in">Animals</div>
 </div>
-<div style="margin-top:.1in;font-size:90%">Teacher: one picture is one kind, so a scale of one. Day 67 is the first graph; day 70 uses a second copy for the new date. Everything is read aloud.</div>

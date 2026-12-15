@@ -12,6 +12,20 @@ Before class: keep keys separate from child pages.
 
 For Meadow Library, use the two named actors when checking the annotations. Town officials open the temporary space. Residents sort dry books. A reading space is a place and cannot count as an actor.
 
+## Checks before independent work
+
+Check every child's mark. Point back to the source on a miss and check again. Keep these checks separate from individual paper exits.
+
+146, K146. Town crews are the official actor.
+
+147, K147. Several months is the longest duration here.
+
+148, K148. The watering limit concerns use.
+
+149, K149. South Fork Dam is the named built system.
+
+150, P150. Inventory and testimony agree on Bay Room. Only the resident reports sleeping there.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 146
