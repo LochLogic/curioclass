@@ -28,16 +28,30 @@ The morning halves of cards 1 to 4 are a no-sun reserve for the slide or bench a
 
 ## W1a to W3c
 
-**W1a.** "The exhibit is invented for practice; the records are real. Our exhibit keeper asks whether sunlight changes warmth. Touch the fair pair." Offer card 1's afternoon look beside card U.
-**W1b.** "Mark which concrete measured warmer at the afternoon look." Read card 1's afternoon caption aloud once first.
-**W2a to W2d.** Read the four cards' captions aloud once. Each child answers one card, set by the record sheet count (concrete, dirt, grass, bench, then concrete again), about 12 seconds: "Tell me one reason the sunny concrete (or dirt, grass, bench seat) measured warmer than the shaded one."
-**W3a.** Read each caption on card T aloud once first. "For each sunny sample, touch the look where it measured warmer than its shaded match. Touch both looks if both say so."
-**W3b and W3c.** "Touch a pair where the sunny one measured warmer, to show the sun did it." then "Say why that pair shows the sun did it."
+Keep each table's set covered until its turn. Use the following short captions with the dated record and credit above. Tell each group the exhibit is invented for practice and these are real heat-reader measurements at bus stops in summer 2018. Allow 40 seconds for both W1 prompts and simultaneous responses. Put the afternoon concrete pair beside U.
 
-## The keys follow the captions
+**W1a.** "Our exhibit keeper asks whether sunlight changes warmth. Here are sunny concrete and shaded concrete at the bus stops, measured at the same time. Beside them are a sunny bench and shaded grass. Touch the fair pair."
 
-Every published pair has the sunny surface warmer at both looks, so the key is the same each time: the sunny one. W3a's key is both looks for all four materials, and "all of them" is right. W3b takes any sunny and shaded pair at one look. "About the same" and "look again" are answers only for the class's own live touches, never for these cards. Never change a caption to fit an answer.
+Read "At the afternoon look, the sunny concrete measured warmer than the shaded concrete." Read the unlike caption on U.
 
-## A room with nothing
+**W1b.** "Mark which concrete measured warmer at the afternoon look: the sunny one, the shaded one, or about the same."
 
-Draw the six cards on paper, copy the captions and the credit line, and read each caption aloud, labeled as records measured by someone else.
+**W2.** Use the roster to assign one material per child, repeating the order below. Allow 15 seconds each, including the prompt and tick. Before the first turn on each remaining card read its afternoon caption. Each child touches the assigned row and explains.
+
+- Concrete. "Tell me one reason the sunny concrete measured warmer than the shaded concrete."
+- Dirt. "The sunny dirt measured warmer than the shaded dirt." "Tell me one reason the sunny dirt measured warmer than the shaded dirt."
+- Grass. "The sunny grass measured warmer than the shaded grass." "Tell me one reason the sunny grass measured warmer than the shaded grass."
+- Bench. "The sunny seat measured warmer than the shaded seat." "Tell me one reason the sunny bench seat measured warmer than the shaded bench seat."
+
+**W3a.** "For each sunny sample, concrete, dirt, grass and the bench, touch the look where it measured warmer than its shaded match. Touch both looks if both say so." Use 30 seconds for the prompt and concurrent responses as you read T one row at a time. Each row compares the sunny sample with its shaded match.
+
+- Concrete. Morning, sunny measured warmer. Afternoon, sunny measured warmer.
+- Dirt. Morning, sunny measured warmer. Afternoon, sunny measured warmer.
+- Grass. Morning, sunny measured warmer. Afternoon, sunny measured warmer.
+- Bench. Morning, sunny measured warmer. Afternoon, sunny measured warmer.
+
+**W3b.** "Touch a pair where the sunny one measured warmer, to show the sun did it."
+
+**W3c.** "Say why that pair shows the sun did it."
+
+Allow five 12-second turns for the point and reason, using the prompts once for all. Finish with five four-second descriptive stickers read aloud, ten seconds for private revisions and five to collect and switch tables. No coaching.
