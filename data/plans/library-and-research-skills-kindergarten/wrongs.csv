@@ -1,0 +1,23 @@
+item_id,shown,compute,value,error,note
+s01-X1,It's bumpy.,,,A,Describes the pod.
+s01-X2,Seeds are falling out.,,,A,Reports the spill.
+s01-X3,It has lines.,,,A,Names a feature only.
+s01-X4,Only the ramp.,,,C,Shows where it rolled.
+s01-E1,"Ask, share, find, reflect with matching points.",,,B,Shares before finding.
+s01-E1,"Ask, find, reflect, share.",,,E,Reflects before sharing.
+s01-E2,"I wonder, the mitten is red.",,,A,Only reports a color.
+s01-E3,Tray picture with “The bean is on a tray.”,,,C,Tray alone says nothing about the inside.
+s01-E3,Ball alone labeled “red.”,,,C,Color alone does not explain the stop.
+s01-P6-1,That's nice.,,,D,Reaction alone conveys no detail.
+s01-P1-1,It curves.,,,A,Repeats the notice without asking.
+s01-P2-1,A seed is in the scoop.,,,A,States what is visible.
+s01-P2-2,It's stuck.,,,A,Repeats the problem.
+s01-P2-3,There's one seed.,,,A,Reports the count.
+s01-P2-4,How to tie a bow.,,,x,No connection to this cover.
+s01-P2-5,It's a line.,,,A,Describes the slot.
+s01-P2-6,It sits there.,,,A,Restates the position.
+s01-P3-1,The ribbon curls.,,,A,Tells about the curl.
+s01-P3-2,There's a star.,,,A,Names only the decoration.
+s01-P4-1,It is wet.,,,A,Names what is visible.
+s01-P4-2,It's curly.,,,A,Describes it.
+s01-P6-2,At the very top of the hat.,,,C,Shows the tip instead of the tucked end.
