@@ -6,3 +6,4 @@ r3:retro-social-studies   # same
 skills:english-language-arts-grade-3   # Claude read PASS 2026-12-15 (13 FIRM fixed)
 r3:retro-math   # Claude final reads 2026-12-15 math K u1-2 PASS (24 reports); Lemay "yes, go ahead"
 r3:retro-ela   # Claude final reads 2026-12-15 ELA K u1-2 PASS (34 reports)
+skills:english-language-arts-grade-4   # Claude read PASS 2026-12-15 (31 FIRM fixed, splits and exit words)
