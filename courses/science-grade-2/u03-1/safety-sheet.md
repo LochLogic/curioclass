@@ -8,7 +8,7 @@ credit: ours
 
 # Safety sheet (days 27, 28, 29, 30, 33, 34, 36)
 
-Read each line aloud with the picture. Children point to the picture for each line.
+Wear splash goggles near water and impact glasses for dry tests. Stop if anything spills or breaks. Clean hands after testing.
 
 1. Samples stay on the tray. We never taste them.
 2. We press gently with the blunt stick, down low, away from faces. (Picture: a stick pressing a flat sample on a table.)

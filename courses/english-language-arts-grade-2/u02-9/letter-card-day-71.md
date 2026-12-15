@@ -5,13 +5,61 @@ unit: 2.9
 version: draft, not yet taught
 credit: ours
 ---
-# Letter card (days 71 and 72)
+# Editing and the letter
 
-An invented letter printed as lines for the child to correct. Print "invented for practice" at the foot, and say aloud that Quillwick is a name invented for practice.
+Name ___________________     Day 71
 
-dear sam
-On arbor day, our class in cardiff saw a fossil under a quillwick lamp. The case is noras project. She didnt cover the label.
-best wishes
+Invented for practice
+
+dear sam  
+On arbor day, our class in cardiff saw a fossil under a quillwick lamp. The case is noras project. She didnt cover the label.  
+best wishes  
 Kai
 
-Prompts, read aloud one at a time on day 71: the holiday, the place, the lamp name, the greeting, the closing, the owner of the project, and the short word for did not. Keep the card out of teaching. Day 72 returns it with one marked mistake to retry.
+Do the first task on your own story.
+
+## 1
+
+Correct every convention the feedback marks.
+
+## 2
+
+Write the holiday correctly.
+
+______________________________
+
+## 3
+
+Write the place correctly.
+
+______________________________
+
+## 4
+
+Write the lamp name correctly. It is the name of a product.
+
+______________________________
+
+## 5
+
+Kai's letter. Write the greeting correctly.
+
+______________________________
+
+## 6
+
+Kai's letter. Write the closing correctly.
+
+______________________________
+
+## 7
+
+Write the words that tell who owns the project, correctly.
+
+______________________________
+
+## 8
+
+Write the short word for did not, correctly.
+
+______________________________

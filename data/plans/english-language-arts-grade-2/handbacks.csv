@@ -41,62 +41,62 @@ from_day,to_day,what,where,minutes,error,note
 31,32,s01-A46,retry,2,C,ask what the arrows show that the words do not; fresh retry card
 31,32,s01-A47,retry,2,B,"say what she did, not what she is like; fresh retry card"
 31,32,s01-A45,retry,2,N,tell three ideas in order; fresh retry card
-33,34,s02-X33v2,repair,5,B,repair the commonest wrong answer of the exit; fresh card
-34,35,s02-X34v2,repair,5,A,repair the commonest wrong answer of the exit; fresh card
-35,36,s02-X35,repair,5,B,repair the commonest wrong answer of the exit; fresh card
-36,37,s02-X36v2,repair,5,A,repair the commonest wrong answer of the exit; fresh card
-37,38,s02-X37,repair,5,I,repair the commonest wrong answer of the exit; fresh card
-38,39,s02-X38v2,repair,5,A,repair the commonest wrong answer of the exit; fresh card
-39,40,s02-X39v2,repair,5,B,repair the commonest wrong answer of the exit; fresh card
-42,43,s02-X42v2,repair,5,B,repair the commonest wrong answer of the exit; fresh card
-43,44,s02-X43,repair,5,AJ,repair the commonest wrong answer of the exit; fresh card
-44,45,s02-X44,repair,5,W,repair the commonest wrong answer of the exit; fresh card
-45,46,s02-X45,repair,5,P,repair the commonest wrong answer of the exit; fresh card
-46,47,s02-X46v2,repair,5,C,repair the commonest wrong answer of the exit; fresh card
-47,48,s02-X47v2,repair,5,E,repair the commonest wrong answer of the exit; fresh card
-48,49,s02-X48v2,repair,5,D,repair the commonest wrong answer of the exit; fresh card
-49,50,s02-X49v2,repair,5,E,repair the commonest wrong answer of the exit; fresh card
-50,51,s02-X50,repair,5,H,repair the commonest wrong answer of the exit; fresh card
-51,52,s02-X51,repair,5,J,repair the commonest wrong answer of the exit; fresh card
-52,53,s02-X52v2,repair,5,C,repair the commonest wrong answer of the exit; fresh card
-53,54,s02-X53v2,repair,5,D,repair the commonest wrong answer of the exit; fresh card
-40,42,s02-A1,letter A,10,A,lay the beginning and ending cards on the map and say each job
-40,42,s02-A3,letter B,10,B,"reread the line, cover the choice, find the words that answer"
+33,34,s02-X33v2,Warm-up,5,B,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+34,35,s02-X34v2,Warm-up,5,A,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+35,36,s02-X35,Warm-up,5,B,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+36,37,s02-X36v2,Warm-up,5,A,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+37,38,s02-X37,Warm-up,5,I,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+38,39,s02-X38v2,Warm-up,5,A,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+39,40,s02-X39v2,reading and repair,5,B,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+42,43,s02-X42v2,Warm-up,5,B,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+43,44,s02-X43,Warm-up,5,AJ,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+44,45,s02-X44,Warm-up,5,W,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+45,46,s02-X45,Warm-up,5,P,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+46,47,s02-X46v2,Warm-up,5,C,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+47,48,s02-X47v2,Warm-up,5,E,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+48,49,s02-X48v2,Warm-up,5,D,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+49,50,s02-X49v2,Warm-up,5,E,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+50,51,s02-X50,Warm-up,5,H,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+51,52,s02-X51,Warm-up,5,J,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+52,53,s02-X52v2,Warm-up,5,C,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+53,54,s02-X53v2,Warm-up,5,D,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+40,42,s02-A1,letter A,9,A,Guided time including comparison. Finish independently during group follow-up.
+41,42,s02-A3,letter B,9,B,Guided time including comparison. Finish independently during group follow-up.
 40,42,s02-A2,retry,10,A,fresh retry card with a different case from the check
 37,38,cycle 6 written check,foundations,5,Y,compare the wrong spelling with the word wall
 42,43,cycle 7 written check,foundations,5,Y,compare the wrong spelling with the word wall
 47,48,cycle 8 written check,foundations,5,Y,compare the wrong spelling with the word wall
 52,53,cycle 9 written check,foundations,5,Y,compare the wrong spelling with the word wall
-54,55,s02-X54a,repair,3,Q,repair the commonest wrong answer of the exit; fresh card
-54,55,s02-X54b,repair,2,R,repair the commonest wrong answer of the exit; fresh card
-55,56,s02-X55a,repair,3,S,repair the commonest wrong answer of the exit; fresh card
-55,56,s02-X55b,repair,2,T,repair the commonest wrong answer of the exit; fresh card
-56,58,s02-X56,repair,5,U,repair the commonest wrong answer of the exit; fresh card
+54,55,s02-X54a,Warm-up,3,Q,Use one repair for the commonest miss across both marks. Check the change in the same example.
+54,55,s02-X54b,Warm-up,2,R,Use one repair for the commonest miss across both marks. Check the change in the same example.
+55,56,s02-X55a,Warm-up,3,S,Use one repair for the commonest miss across both marks. Check the change in the same example.
+55,56,s02-X55b,Warm-up,2,T,Use one repair for the commonest miss across both marks. Check the change in the same example.
+56,58,s02-X56,return and repair,3,U,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
 57,58,s02-X57v2 s02-A9 s02-A10 s02-A11 s02-A12,topic,5,C,repair the commonest wrong answer of the exit; fresh card
-57,58,s02-A13 s02-A14,topic,5,D,repair the commonest wrong answer of the exit; fresh card
-57,58,s02-A15 s02-A17 s02-A18 s02-A19 s02-A20,features,5,E,repair the commonest wrong answer of the exit; fresh card
-57,58,s02-A26 s02-A27 s02-A28,features,5,G,repair the commonest wrong answer of the exit; fresh card
+57,58,s02-A13 s02-A14,topic,4,D,Guided time including comparison. Finish independently during group follow-up.
+57,58,s02-A15 s02-A17 s02-A18 s02-A19 s02-A20,features,4,E,repair the commonest wrong answer of the exit; fresh card
+57,58,s02-A26 s02-A27 s02-A28,features,4,G,Guided time including comparison. Finish independently during group follow-up.
 57,58,s02-A16 s02-A21,sentence,5,F,repair the commonest wrong answer of the exit; fresh card
-57,58,s02-A22,sentence,5,G,repair the commonest wrong answer of the exit; fresh card
+57,58,s02-A22,sentence,4,G,Guided time including comparison. Finish independently during group follow-up.
 57,58,s02-A23,word parts,3,H,repair the commonest wrong answer of the exit; fresh card
 57,58,s02-A24,word parts,3,I,repair the commonest wrong answer of the exit; fresh card
 57,58,s02-A25,word parts,3,J,repair the commonest wrong answer of the exit; fresh card
-58,59,s02-X58,repair,5,H,repair the commonest wrong answer of the exit; fresh card
-59,60,s02-X59v2,repair,5,P,repair the commonest wrong answer of the exit; fresh card
-60,61,s02-X60,repair,5,AD,repair the commonest wrong answer of the exit; fresh card
-61,62,s02-X61a,repair,3,M,repair the commonest wrong answer of the exit; fresh card
-61,62,s02-X61b,repair,2,N,repair the commonest wrong answer of the exit; fresh card
-62,63,s02-X62,repair,5,O,repair the commonest wrong answer of the exit; fresh card
-63,64,s02-X63,repair,3,P,repair the commonest wrong answer of the exit; fresh card
-63,64,s02-X63,repair,2,O,repair the commonest wrong answer of the exit; fresh card
-64,65,s02-X64,repair,5,V,repair the commonest wrong answer of the exit; fresh card
-65,66,s02-X65,repair,5,AE,repair the commonest wrong answer of the exit; fresh card
-66,67,s02-X66a,repair,3,AF,repair the commonest wrong answer of the exit; fresh card
-66,67,s02-X66b,repair,2,AF,repair the commonest wrong answer of the exit; fresh card
+58,59,s02-X58,Warm-up,5,H,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+59,60,s02-X59v2,Warm-up,5,P,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+60,61,s02-X60,Warm-up,5,AD,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+61,62,s02-X61a,Warm-up,3,M,Use one repair for the commonest miss across both marks. Check the change in the same example.
+61,62,s02-X61b,Warm-up,2,N,Use one repair for the commonest miss across both marks. Check the change in the same example.
+62,63,s02-X62,Warm-up,5,O,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+63,64,s02-X63,Warm-up,3,P,Use one repair for the commonest miss across both marks. Check the change in the same example.
+63,64,s02-X63,Warm-up,2,O,Use one repair for the commonest miss across both marks. Check the change in the same example.
+64,65,s02-X64,Warm-up,5,V,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+65,66,s02-X65,Warm-up,5,AE,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
+66,67,s02-X66a,Warm-up,3,AF,Use one repair for the commonest miss across both marks. Check the change in the same example.
+66,67,s02-X66b,Warm-up,2,AF,Use one repair for the commonest miss across both marks. Check the change in the same example.
 67,72,s02-X67a,editing,1,AG,repair the commonest wrong answer of the exit; fresh card
 67,72,s02-X67b,editing,1,AH,repair the commonest wrong answer of the exit; fresh card
-68,74,s02-X68v2 s02-A33 s02-A34,reading,4,A,repair the commonest wrong answer of the exit; fresh card
-68,74,s02-A29 s02-A30 s02-A31 s02-A32,reading,4,C,repair the commonest wrong answer of the exit; fresh card
+68,74,s02-X68v2 s02-A33 s02-A34,reading,3,A,Guided reading. Use the next independent reading minute to apply this move.
+68,74,s02-A29 s02-A30 s02-A31 s02-A32,reading,3,C,Guided reading. Use the next independent reading minute to apply this move.
 69,70,s02-A36,grammar,1,Q,repair the commonest wrong answer of the exit; fresh card
 69,70,s02-A37,grammar,1,R,repair the commonest wrong answer of the exit; fresh card
 69,70,s02-A38,grammar,1,S,repair the commonest wrong answer of the exit; fresh card
@@ -119,9 +119,9 @@ from_day,to_day,what,where,minutes,error,note
 71,72,s02-A52,letter,1,AH,repair the commonest wrong answer of the exit; fresh card
 71,72,s02-A45,editing,3,AE,repair the commonest wrong answer of the exit; fresh card
 71,74,s02-X71,conventions,2,AG,repair the commonest wrong answer of the exit; fresh card
-72,73,s02-X72,repair,5,AI,repair the commonest wrong answer of the exit; fresh card
+72,73,s02-X72,Warm-up,5,AI,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
 72,74,s02-A53,sharing,5,AI,repair the commonest wrong answer of the exit; fresh card
-73,74,s02-X73v2,repair,5,B,repair the commonest wrong answer of the exit; fresh card
+73,74,s02-X73v2,return and repair,5,B,"Use the commonest miss on a fresh example. If secure, retrieve the same move."
 78,79,s03-X78v2,repair,5,B,lay the joined butterfly sentence beside the two facts and point to the joining word
 79,80,s03-X79v2,repair,5,B,"say the four steps with First, Then, Next, Finally, pointing along the arrow cards"
 80,81,s03-X80v2,repair,5,S,reread the bat paragraph with a finger under each word; blend any guessed word
@@ -297,3 +297,37 @@ from_day,to_day,what,where,minutes,error,note
 27,28,s01-XF27,foundations retrieval,1,Q,compare the missed vowel spelling with its family and rebuild the word
 28,32,s01-XF28,groups,1,Q,compare the missed vowel spelling with its family and rebuild the word
 29,32,s01-XF29,groups,1,Q,compare the missed vowel spelling with its family and rebuild the word
+33,34,s02-XF33,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+34,35,s02-XF34,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+35,36,s02-XF35,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+36,37,s02-XF36,written check,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+37,38,s02-XF37,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+38,39,s02-XF38,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+39,40,s02-XF39,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+42,43,s02-XF42,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+43,44,s02-XF43,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+44,45,s02-XF44,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+45,46,s02-XF45,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+46,47,s02-XF46,written check,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+47,48,s02-XF47,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+48,49,s02-XF48,Rotation,1,AB,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+49,50,s02-XF49,Rotation,1,AB,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+50,51,s02-XF50,Rotation,1,AB,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+51,52,s02-XF51,written check,1,AB,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+52,53,s02-XF52,Rotation,1,AB,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+53,54,s02-XF53,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+54,55,s02-XF54,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+55,56,s02-XF55,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+56,57,s02-XF56,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+58,59,s02-XF58,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+59,60,s02-XF59,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+60,61,s02-XF60,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+61,62,s02-XF61,written check,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+62,63,s02-XF62,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+63,64,s02-XF63,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+64,65,s02-XF64,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+65,66,s02-XF65,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+66,67,s02-XF66,written check,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+67,68,s02-XF67,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+73,74,s02-XF73,Rotation,1,Y,Use the first minute of group review after independent answers. Rebuild the missed spelling.
+56,58,s02-X56b,return and repair,2,U,"Use the commonest miss on a fresh example. If secure, retrieve the same move."

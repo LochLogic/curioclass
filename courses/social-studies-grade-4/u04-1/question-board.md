@@ -8,7 +8,7 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 ---
 # Question board
 
-What did the voyages mean for people already here?
+What did the voyages of the 1400s and 1500s mean for the people already here?
 
 | Supporting question | Day | Source detail | Still uncertain |
 |---|---|---|---|

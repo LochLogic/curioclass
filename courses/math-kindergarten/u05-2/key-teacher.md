@@ -10,6 +10,8 @@ credit: All ours.
 
 Teacher only. Before class keep this page private. Use shown, shown with help, not yet seen. Use a letter only for the action you see. Describe any other mismatch in words. Accept pointing, signing and directed marks. Never take silence alone as a math error.
 
+During Together check every paper before giving the next cue. Use the day’s correction and scan the retry. On teaching days collect the single half slip from all thirty children. Record the six private samples only as talk.
+
 ## Day 91
 
 Give the Picture equations half slip at exit. Read “Invented for practice. Each record has a picture and its matching equation.” Read every printed label or card in order. Then use the exact question below.
@@ -40,7 +42,7 @@ Complete this link in the six-square equation.
 
 Supplied two/four picture, 6 = 2 + blank; not a whole independent record.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: 6 = 2 + 4.
 
@@ -218,7 +220,7 @@ Complete the missing whole in this supplied story record.
 
 Invented for practice: Rin has two patterned and four plain squares. Drawing and 2 + 4 = blank supplied.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Six altogether.
 
@@ -344,7 +346,7 @@ Mark the squares arriving in the lower scene.
 
 **Key** The two incoming squares in the lower scene.
 
-Invented for practice: Rin is the sole actor. Upper scene has two patterned and four plain squares already present, six altogether, with no movement. Lower scene starts with four squares; Rin brings the two patterned squares along the arrow. Explain the static/arrival contrast before this single correction ask. Children mark the two arrivals on the supplied lower picture; never solve a fresh independent bookmark story. This review connects taught part/whole and joining models inside Story rehearsal.
+Invented for practice: Rin is the sole actor. Upper scene has two patterned and four plain squares already present, six altogether, with no movement. Lower scene starts with four squares; Rin brings the two patterned squares along the arrow. Explain the static/arrival contrast before this single correction ask. Children mark the two arrivals on the supplied lower picture; never solve a fresh independent bookmark story. This review connects taught part/whole and joining models during Together.
 
 Shown: The two lower incoming squares marked.
 
@@ -382,7 +384,7 @@ Complete this started six-apple record.
 
 Invented for practice: Rin labels six play-apple pictures striped/plain. Two striped already supplied. One allocation at a time.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Two striped/four plain.
 
@@ -533,7 +535,7 @@ Show where the loose block belongs.
 
 Invented for practice: Rin sorts six blocks; two long/three short assigned, one short loose. No whole blank-paper story.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Loose short joins short group.
 
@@ -847,7 +849,7 @@ Repair the missing removal mark in this square story.
 
 Invented for practice: Rin starts with six squares and moves two; supplied drawing crosses out only one. No choice array.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Two crossed out, four stay.
 

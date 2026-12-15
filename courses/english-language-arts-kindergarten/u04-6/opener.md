@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Days 140 to 145 begin with the true account of Wangari Maathai reread for what people did together. Each child then makes an appreciation card: a subject, a preference and a drawing, a first draft with written feedback, a revision after a partner's question, and a pencil sketch that adds one detail from reading. Day 142 reads the day-141 card, day 143 listens for turns in talk and for questions and answers about two cards, and day 144 shows the teacher-held recorder. Foundations finish cycle 22, print and write the letters of the alphabet, and teach long a and i by ear (cycle 23).
+Days 140 to 145 begin with the true account of Wangari Maathai reread for what people did together. Each child then makes an appreciation card: a subject, a preference and a drawing, a first draft with written feedback, a revision after a partner's question, and a pencil sketch that adds one detail from reading. Day 142 reads the day-141 card, day 143 listens for turns in talk and for questions and answers about two pages, and day 144 shows the teacher-held recorder. Foundations finish cycle 22, print and write the letters of the alphabet, and teach long a and i by ear (cycle 23).
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit (days 140, 141, 144 and 145) or observation windows (days 142 and 143). The foundations block holds sounds, letters, the reader and the rotation. A child outside the six heard is "not yet heard", never "missed". A child may pass at any time. Children do not read the cards; the teacher reads every card aloud.
+Fold blank paper in half for retrieval. Use the top for a picture, symbol or mark in Topic and the bottom for the remembered spelling in Foundations. Give separate pockets for exit answers. Allow 60 minutes each for Topic and Foundations. On teaching days, have everyone retrieve a detail in the Warm-up. Inspect every response at the guided check, model the missed link and check again before independent work. Keep picture sentences private and collect all 30 exit strips. For spoken turns record only what you hear. Use the scheduled individual evidence on assessment days. Keep each check closed until its cue. Allow a public pass and a private response.
+
+For reading, cover the art and set aside the exit line. At the table hear the lowest readers and a second group selected from the last results. Collect a sketch and a copied line from the other readers. During cycle checks follow the day's private roster instead. Read titles, prompts and verse aloud.
 
 ## The ideas, at an adult's level
 
@@ -37,7 +39,7 @@ Wrong examples are said by a puppet or as "someone might say", never by a child.
 
 ## Supplies
 
-The true account and the reasons text in print, the card sheet, the partner-question strip, the exit cards, the two unseen cards for day 143, six step pictures, the teacher-held recorder (shown on day 144 only), cards a and i, letter tiles, counters, whiteboards and the unit record sheet.
+The true account and the reasons text in print, the card sheet, the partner-question strip, the exit cards, the two first pages for day 143, six step pictures, the teacher-held recorder (shown on day 144 only), cards a and i, letter tiles, counters, whiteboards and the unit record sheet.
 
 ## A room with nothing
 

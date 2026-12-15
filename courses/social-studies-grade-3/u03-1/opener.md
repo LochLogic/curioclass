@@ -9,11 +9,18 @@ credit: ours
 
 ## What the section does
 
-Four days of 40 minutes. Day 49 opens the unit's big question, How does our community get what it needs? The class looks at its own School Needs Record (paper, water and cleaning) and traces who supplies each need and who uses it. Pairs name another group who needs to know, and each child writes a wonder card. Day 50 gives a short repair for the unit 3 readiness gaps (choices and saving from grade 1), sorts goods and services, co-writes the six supporting questions and starts the supporting-question record. Day 51 sorts resources into three baskets: natural, human and capital. Day 52 shows how work is shared inside one workshop and between specialist businesses.
+Four days of 40 minutes. Day 49 opens the unit's big question, How does our community get what it needs? The class looks at its own School Needs Record (paper, water and cleaning) and traces who supplies each need and who uses it. Each child identifies another group, gives a reason and writes a wonder card before comparing. Day 50 gives a short repair for the unit 3 readiness gaps (choices and saving from grade 1), sorts goods and services, co-writes the six supporting questions and starts the supporting-question record. Day 51 sorts resources into three baskets: natural, human and capital. Day 52 shows how work is shared inside one workshop and between specialist businesses.
 
 ## How the days run
 
-Day 49: hand back, the School Needs Record, trace who supplies it, who else needs the answer, wonder card, the big question, the exit. Day 50: return and repair, goods and services, a pairs sort, the board, the record, the exit. Day 51: return and repair, trace a bakery, sort resource cards, a tool is not money, a service needs resources, the exit. Day 52: return and repair, one workshop, two businesses, a job-card sort, our town street, the exit. The exits are in cards-exits-49-52.md and the teacher key is key-exits-49-52.md.
+Read every source and prompt aloud. Give each child a copy to mark, a sheet to hold up and room to work alone. In the Warm-up, look at every recall response. In Together, scan the whole class before moving on. If a signal is mixed, return to the named clue and have everyone retry. During On your own meet a flexible group from the last exit. Use paper cues for others. Partners check the evidence only after both have tried.
+
+- Day 49. Together, read the record. Show: mark the page. Allow 16 minutes for independent work.
+- Day 50. Together, sort and build the board. Show: fingers. Allow 20 minutes for independent work.
+- Day 51. Together, three baskets. Show: fingers. Allow 15 minutes for independent work.
+- Day 52. Together, two businesses. Show: boards. Allow 15 minutes for independent work.
+
+Use cards-exits-49-52.md at the end only. Collect every slip and any exit box. Mark with key-exits-49-52.md after class, allowing 30 times 30 seconds, 15 minutes. Return notes tomorrow. Save the Clinic response and the supporting-question record for day 66. Compare the classroom observation and School Needs Record on day 49.
 
 ## The ideas, at an adult's level
 
@@ -29,7 +36,7 @@ T is the idea that only the people served need to know. V is the idea that a goo
 
 ## Supplies for the section
 
-The School Needs Record (made with the school office), need strips, wonder cards, chart paper for the board, picture cards for the sort, resource cards, three boxes for the baskets, job cards, the town street picture, ten counters a pair, exit cards, the record sheet.
+The School Needs Record (made with the school office), need strips, wonder cards, chart paper for the board, picture cards for the sort, resource cards, three boxes for the baskets, job cards, the town street picture, ten counters per child or paper marks, exit cards, the record sheet.
 
 ## A room with nothing
 

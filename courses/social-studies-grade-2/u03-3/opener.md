@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Five days, 37 to 41, of 30 to 40 minutes. The questions: how do resources and learning support work? Day 37 links a natural resource to an industry and a job on four made-up places and then to the class's own county or state. Day 38 sorts resources into renewable and non-renewable, and shows that melting an old metal object makes no new ore and that filling a tank moves fuel and does not make it. Day 39 follows one food, bread, from farm to table with a map and arrows, near and far. Day 40 sorts goods from services and names what a maker pays for. Day 41 teaches that people are a resource too: what they learn leads to tools and to more being made.
+Five days, 37 to 41, of 36 minutes each. The questions: how do resources and learning support work? Day 37 links a natural resource to an industry and a job on four made-up places and then to the class's own county or state. Day 38 sorts resources into renewable and non-renewable, and shows that melting an old metal object makes no new ore and that filling a tank moves fuel and does not make it. Day 39 follows one food, bread, from farm to table with a map and arrows, near and far. Day 40 sorts goods from services and names what a maker pays for. Day 41 teaches that people are a resource too: what they learn leads to tools and to more being made.
 
 ## How the days run
 
-Each day opens with a repair or a retrieval, then a short teaching part, then the children sort, line, arrow or fill, the day's six are heard at the teacher's table, and one picture is marked at the end. Cards are read aloud; children read labels of one to three words.
+After visible recall, model a source. During Together scan each child's strip mark, renewal signal, map mark, hoop choice or tool and learning signal. Trace the clue and retry any miss before going on. Give each child a personal source and at least ten minutes to record work alone. Pull one flexible group before partners compare. Everyone responds to every exit part, one at a time on a common signal or on paper.
+
+Read captions, labels and prompts aloud. Keep keys separate. Print one source set and one exit set per child for the day. Read each exit prompt once. Keep later cases covered. Collect the cards with the slips. Record each part separately. Pointing and quiet responses count. If more than a third miss a part, use the next teaching Warm-up for one repair. Take smaller gaps during On your own.
 
 ## The ideas, at an adult's level
 
@@ -31,3 +33,7 @@ Pip says each wrong idea once: everyone on the coast fishes (F) and where a plac
 ## Supplies for the section
 
 Strip cards and the Local Resource Card (the class's own county profile, found before day 37), two bins, six resource cards, the bread and milk chains and the apple-juice chain, two hoops, goods and services cards, the cost chart, the gardener strip, the repair cards, the exit cards, the record sheet and the question board. No real company, price or brand appears. Every invented card prints "invented for practice".
+
+## Practice checks
+
+Match berries with farming and picking, salt with salt works and worker, sand with glass making and glassblower. Wind, water and young trees renew. Milk goes from farm to far cheese maker to shop to family. Goods are 1, 3, 6 and 8. Check thread, stitching machine and workers for shoes. For Ana look for room, planting board and more seedlings.
