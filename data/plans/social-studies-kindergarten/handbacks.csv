@@ -73,29 +73,29 @@ from_day,to_day,what,where,minutes,error,note
 39,40,"s04-E2, s04-E2b, s04-E2c and s04-E2d",Groups,2,B,time words table: anchor on the class calendar and move the event to either side
 39,40,s04-E3 and s04-E3c,Groups,2,C,source and its limits table: point to the clue and name what another source would need to show; F also here
 39,40,s04-E3 and s04-E4 unfinished explanations,own,10,E,"15 x 40 seconds on original choices, including notes. Record help separately. Unheard parts stay blank."
-41,42,day 41 saved card,Reopen,1,,"retrieval: who did it help us remember, and what helped you know"
-41,42,s05-X41a and s05-X41b,Reopen,2,A,only if many missed; a day-off picture beside the card; a card is not praise for the best
-41,42,s05-X41b,Reopen,2,G,praise sentence and a detail sentence side by side
-42,43,the two saved cards,Reopen,1,,retrieval: whom did each help us remember
-42,43,s05-X42c,Reopen,4,,"the record card shown again, both groups named; no register letter fits a wrong answer to this ask"
-43,44,the three saved holiday cards,Reopen,3,,"unit 4 review: first, next and last on the strip; the compelling question is posted"
-43,44,s05-X43b,Return,2,A,only if many missed
-43,44,s05-X43b,Return,2,G,praise and a source detail side by side
-44,45,s05-X44b,Return,4,H,only if many missed; a thank-you wall beside a quiet flag; no raised hands about family
-45,46,day 45 star and stripe,Reopen,1,,retrieval
-45,46,s05-X45a,Reopen,2,C,only if many missed; today's flag with tokens
-45,46,s05-X45b,Reopen,2,J,two new statements into the bins
-46,47,day 46 eagle page,Reopen,1,,retrieval
-46,47,s05-X46b and s05-X46c,Reopen,4,,"one repair, the one most missed of B, D and I"
-47,48,s05-X47a and s05-X47b,Return,4,,"one repair, the one most missed of K, E, L and N, if many missed; otherwise a small group"
-48,49,s05-X48a and s05-X48b,Return,3,,"one repair, the one most missed of F, O and M"
-49,50,s05-E11 and s05-E12,Fresh-source,3,,item 7 heard on 49; fresh on 50 only for a child not yet heard
-50,51,day 50 record by part,Reconnect,2,,"what the observation showed, by part, never by child"
-50,51,holiday items 1 and 13,Four,2,A,"component move: holiday (A, H, G)"
-50,51,book evidence items 3 and 4,Four,2,B,"component move: book evidence (B, I)"
-50,51,symbol items 5 to 10,Four,2,C,"component move: symbol (C, D, E, J, K, L, N); a group of many splits into two moves"
-50,51,tradition items 11 and 12,Four,2,F,"component move: tradition (F, M, O)"
-50,51,unheard parts from day 50,Fresh,10,,recorded not yet observed until heard
+41,42,day 41 saved card,warm-up,1,,"retrieval: who did it help us remember, and what helped you know"
+41,42,s05-X41a and s05-X41b,warm-up,2,A,One four-minute source contrast shared across both signs. Use own for a smaller group.
+41,42,s05-X41b,warm-up,2,G,One four-minute source contrast shared across both signs. Use own for a smaller group.
+42,43,the two saved cards,warm-up,1,,retrieval: whom did each help us remember
+42,43,s05-X42c,warm-up,4,,"One four-minute repair for the most common gap, the meal record or thanks for service. Use own for a smaller group."
+43,44,the three saved holiday cards,warm-up,3,,"unit 4 review: first, next and last on the strip; the compelling question is posted"
+43,44,s05-X43b,warm-up,1,A,One two-minute contrast between the card detail and a day off or praise. Use own for a smaller group.
+43,44,s05-X43b,warm-up,1,G,One two-minute contrast between the card detail and a day off or praise. Use own for a smaller group.
+44,45,s05-X44b,warm-up,4,H,only if many missed; a thank-you wall beside a quiet flag; no raised hands about family
+45,46,day 45 star and stripe,warm-up,1,,retrieval
+45,46,s05-X45a,warm-up,2,C,One four-minute source contrast shared across both signs. Use own for a smaller group.
+45,46,s05-X45b,warm-up,2,J,One four-minute source contrast shared across both signs. Use own for a smaller group.
+46,47,day 46 eagle page,warm-up,1,,retrieval
+46,47,s05-X46b and s05-X46c,warm-up,4,,"one repair, the one most missed of B, D and I"
+47,48,s05-X47a and s05-X47b,warm-up,4,,"one repair, the one most missed of K, E, L and N, if many missed; otherwise a small group"
+48,49,s05-X48a and s05-X48b,warm-up,3,,"one repair, the one most missed of F, O and M"
+49,50,s05-E11 and s05-E12,Long route only,3,,"Day 49 revised encounters count. Use the reserved pair for missing parts only, up to 12 x 15 seconds."
+50,51,day 50 record by part,Return and sort,2,,"what the observation showed, by part, never by child"
+50,51,holiday items 1 and 13,Groups,2,A,"component move: holiday (A, H, G)"
+50,51,book evidence items 3 and 4,Groups,2,B,"component move: book evidence (B, I)"
+50,51,symbol items 5 to 10,Groups,2,C,"component move: symbol (C, D, E, J, K, L, N); a group of many splits into two moves"
+50,51,tradition items 11 and 12,Groups,2,F,"component move: tradition (F, M, O)"
+50,51,unheard parts from day 50,Fresh turns,10,,"Finish twelve full observation turns before reteaching, 12 x 50 seconds. Keep missing parts blank."
 12,52,Our Jobs Chart (R52),Hook,1,,retrieval: one row of the unit 2 chart inside the hook; never edited
 52,53,s06-X52a and s06-X52b,Reopen,2,A,the pretend cafe cook beside the home cook; the same 4 minutes repair I as a paid and not paid grid if many missed
 37,53,washing chart (R53),Reopen,2,,"retrieval: what changed, what stayed, which clue helps; if many missed A the 4 minutes are the repair and the chart moves into Then and now"
@@ -148,3 +148,11 @@ from_day,to_day,what,where,minutes,error,note
 38,40,s04-X38a,Groups,0,F,Use the same source group as day 39 C and F for claims about everyone.
 33,35,fresh tries sc1-X33a to sc1-X33g still open from day 33,own,10,,"One assigned card per remaining child, once over days 34 to 36. Up to five pairs x two minutes today with independent placements and private reasons. Note help on the check 1 sheet."
 33,36,fresh tries sc1-X33a to sc1-X33g still open from day 33,own,10,,"One assigned card per remaining child, once over days 34 to 36. Up to five pairs x two minutes today with independent placements and private reasons. Note help on the check 1 sheet."
+42,43,s05-X42a and s05-X42b,warm-up,0,,Same day 42 repair slot if the service clue needs work.
+44,45,s05-X44a,warm-up,0,,Check order with the same two cards during retrieval.
+45,48,s05-P45-3,Partners,0,,Read the combined written feedback privately before revised symbol sentences.
+46,48,s05-P46-3,Partners,0,,Include the eagle note with the flag note. Keep the photo for the full turn.
+47,48,s05-P47-3,Partners,12,,Read all three notes in one short line before the three revised sentences. Thirty turns of 24 seconds.
+48,49,s05-P48-3,Partners,11,,Read comparison feedback before the new oral try. Thirty turns of 21 seconds within eleven minutes.
+48,50,s05-P48-4 s05-P48-5 s05-P48-6,Long route only,7,,Missing symbol components and extra communication slots only.
+49,51,s05-X49a s05-X49b s05-X49c,Groups,0,,Use comparison notes within the tradition move after the observation.

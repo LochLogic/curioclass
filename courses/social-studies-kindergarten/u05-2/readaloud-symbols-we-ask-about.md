@@ -7,11 +7,13 @@ credit: ours
 ---
 # Symbols We Ask About: teaching pages
 
-A bound picture book we made, read aloud. These are the teaching pages for days 45, 46 and 47 only. Exit pages are in the day 45 to 47 exit cards and assessment pages are in their own file, kept apart. Large pictures, one or two sentences a page, no date and no full statement printed for a child. Say on every page who made it (us, in 2026), and why (to help us ask a page a question). The marking scale on the class sheet is one: shown, shown with help, not yet seen. One actor in each scene. A puppet speaks one line at a time.
+A bound picture book we made, read aloud. These are the teaching pages for days 45, 46 and 47 only. Exit pages are in the day 45 to 47 exit cards and assessment pages are in their own file, kept apart. Large pictures, one or two sentences a page, no date and no full statement printed for a child. Say on every page who made it (us, in 2026), and why (to help us ask a page a question). The marking scale on the class sheet is one: shown, shown with help, not yet seen. One actor in each scene. A puppet speaks one line at a time. Each child holds the picture portions of the pages. Read all words aloud.
 
 ## Page 1 (day 45): the flag
 
 A large print of the whole flag on a wall: thirteen stripes, red and white, and a block of stars on blue. Two stickers: *first states* by the stripes, *states now* by the stars. Read: "This is a symbol. A symbol is a picture or thing that stands for something. The flag stands for our country. Long, long ago, in 1777, a law said the flag has thirteen stripes. Thirteen is the number of the first states. In 1818 another law said to add a star for each new state. Today there are fifty stars, one for each state." Name the sources: the 1777 resolution (as quoted in a reference article), the 1818 act (the Statutes at Large) and a reference article on the flag, all read 2026-11-19.
+
+**Two records, read aloud.** Congress set the flag design in 1777. Thirteen stripes and thirteen stars. Congress kept thirteen stripes in 1818 and provided for another star with each new state. Trace stripes in both pictures, then trace the two star fields. Use the records to explain what stays and what can grow. Keep the annual holiday strip apart from these events long ago.
 
 **The sort (two statements).** Put "long, long ago, in 1777, a law said thirteen stripes, red and white" in the old paper bin. Put "people say red means being brave" in the speech bubble bin. Say: the old law gave no reason for the colors; people say what colors mean. Say only red aloud: people say red means being brave. The other colors are not taught here, and nothing about the colors is printed. Never say the law said red means bravery.
 
@@ -21,13 +23,13 @@ A large print of the whole flag on a wall: thirteen stripes, red and white, and 
 
 ## Page 2 (day 46): the bald eagle
 
-Our drawing of a bald eagle with a round seal behind it, and a card of an old paper dated 1782. Read: "Long, long ago, in 1782, leaders picked the bald eagle for the Great Seal. The bald eagle lives only in North America." Source: the report of 1782 in the State Department's Great Seal booklet and the Fish and Wildlife Service bald eagle page.
+Our drawing of a bald eagle with a round seal behind it, and a picture of an old paper, its date said aloud. Read: "Long, long ago, in 1782, leaders picked the bald eagle for the Great Seal. The bald eagle lives only in North America." Source: the report of 1782 in the State Department's Great Seal booklet and the Fish and Wildlife Service bald eagle page.
 
 **The sort.** "Leaders picked it for the seal" in the old paper bin. "People say the eagle shows strength" in the speech bubble bin.
 
-**Ask the page.** Model: "Who picked this bird?" Find the answer on the page and point to it. Each child then asks the page one question about the eagle and points to its page.
+**Ask the page.** Model: "Who picked this bird?" Find the answer on the page and point to it. Save children's questions for Partners after the independent drawing.
 
-**Pledge continued.** A picture of many children standing together inside one big outline of a country. Read: "One nation, together. The words mean one country, together, not split apart."
+**Pledge continued.** Explain that the Republic has representatives people choose. The words "under God" name a belief in the text. No one has to hold that belief. Indivisible means the country holds together. A picture of many children standing together inside one big outline of a country. Read: "One nation, together. The words mean one country, together, not split apart."
 
 ## Page 3 (day 47): the anthem
 
