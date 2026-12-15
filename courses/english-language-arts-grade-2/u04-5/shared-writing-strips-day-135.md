@@ -7,4 +7,19 @@ credit: ours
 ---
 # Shared-writing strips, days 135 and 136
 
-One strip a child, four kinds: Topic, Opinion, Reason and Ending, each with a colored edge and its own heading. The class places the strips on the board in order. On day 136 the class adds a Link strip (because, and, also) between an opinion and a reason. The strips are blank.
+Day 135. Order and label these parts of a practice opinion.
+
+- Some sprays can harm bees.
+- Let us protect our visitors.
+- Our garden gets many visitors.
+- We should use fewer sprays.
+
+My reason strip __________________________
+
+Day 136. Draft first. Compare with a partner.
+
+Topic ______  Opinion ______
+
+Link ______  Reason ______
+
+Ending ______________________________

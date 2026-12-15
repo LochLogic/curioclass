@@ -11,7 +11,20 @@ credit: ours
 The class assembles its packet, makes a label by steps, reflects aloud on a change made after feedback, and learns how a poem uses sound. Poem P is read cold for the first sitting and again for the second.
 
 ## How the days run
-- Day 150: assemble the packet; the first sitting on poem P (children 1 to 15); a four-finger count of sound devices.
+
+Both blocks last 60 minutes. On teaching days ask everyone to show the recalled word or idea. Model the move. Stop at Together to scan every response. If the clue is missing, trace it and ask everyone to try again. Use personal copies for work alone and compare afterward. Keep poem P private until each half of the class has had its first reading. Keep oral reading turns separate from discussion. Give a private way to respond when a child passes in public.
+
+For each exit keep separate marks for the paper task, each spoken response and the dictated word. Read the question from the card. Move down the rows so everyone answers privately. Use the key for that row and record support. Fold the word part out of sight until Foundations. Return marks the next day. A check sitting stays independent and has no extra ticket. A response day starts with notes and a displayed sort.
+
+Choose two reading groups from current errors and include the least fluent readers daily. At the other stations, collect a marked phrase and a written word sort. Keep the five-day oral roster separate from grouping by need. Hear each scheduled reader once and give written feedback. Use later independent spelling time for individual corrections. Use two minutes per reread only while others work independently. Use the cycle revision day for remaining short corrections. Record help separately. Readers two or more years behind need additional intervention time outside this block.
+
+**Topic and spelling tickets**
+
+- Day 150. Listing steps with no connection. Dictate *minus* after word work.
+- Day 151. A fragment or an answer to a different question. Dictate *marvelous* after word work.
+- Day 152. A rhyme named with no effect. Dictate *crocus* after word work.
+
+- Day 150: assemble the packet; the first sitting on poem P (children 1 to 15); keep the sound card hidden through both sittings.
 - Day 151: model a reflection; groups answer a listener's question; retry.
 - Day 152: second sitting on poem P (children 16 to 30); sing and read.
 
