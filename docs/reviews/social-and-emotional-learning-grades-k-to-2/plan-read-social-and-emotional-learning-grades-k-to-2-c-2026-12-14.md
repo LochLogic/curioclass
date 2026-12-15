@@ -105,3 +105,42 @@ All named exits and assessment items have Shape notes, including shared W/E102, 
 Source review used unit field 10 and the [Lesson 7 photo captions](https://www.erin.jpf.go.jp/en/lesson/07/let-us-try) for the game sequence in u11-3.md:101. The secondary [games reference](https://web-japan.org/nipponia/nipponia26/en/topic/) at s11.md:129 remains a browser check, reference only. No game step depends on that page alone. Local walk and grounds policies remain sources to check at s10.md:130 and s12.md:134. I could not verify local staffing, route, finished artwork, actual child timing or the day 82 hand-off against a day file. No day files were opened. Only questioned goal rows were consulted in days.csv.
 
 The filtered pre-read gate ran 16 checks, exited 0 and stored the baseline. It printed zero failing course lines and no new lines. It also reported nonzero exits for index-reports and plan-links. The runner owns the post-read gate.
+
+## Fixes applied (2026-12-14)
+
+- 1. Applied. Restored the rope role preference and aligned feedback and ledger wording.
+- 2. Applied. Restored the bead-end request, partial help and matching contrast.
+- 3. Applied. Split E110 into repair and truthful news with separate evidence and shapes.
+- 4. Applied. Specified simultaneous boards and separate private oral appointments on both days.
+- 5. Applied. Preserved each addressed E84 request before pair dictation.
+- 6. Applied. Added individual symbol records and marking for E87 and E88.
+- 7. Applied. Captured all E98 spoken messages on private strips and separated act and benefit.
+- 8. Applied. Secured both E91 roles before speech and routed the records to 93.
+- 9. Applied. Included reading and fixed membership and greeting evidence without taking personal pages.
+- 10. Applied. Budgeted E110 marking and folded feedback for 111.
+- 11. Applied. Collected each E111 invitation before the flag return.
+- 12. Applied. Restored the ten-minute tower bridge on both schedules.
+- 13. Applied. Established private starter pages and supplied a fallback for absences.
+- 14. Applied. Gave both badge groups the reason for refusal and reporting.
+- 15. Applied. Required revising the thought after the storyteller's answer.
+- 16. Applied. Separated the leader and follower reveals and responses on both exits.
+- 17. Applied. Preseated groups and budgeted 60, 45 and 75 seconds for the opening.
+- 18. Applied. Changed stamp practice to a missed turn with a tool still available.
+- 19. Applied. Preserved real book work and placed mat and clay practice on both receiving days.
+- 20. Applied. Linked costs to the admission across May, Ned, Sam and the retries.
+- 21. Applied. Clarified simultaneous construction, brief reveals, reset and oral access for O3.
+- 22. Applied. Staggered plan checks and capped private follow-ups during the next cup work.
+- 23. Applied. Reserved the last 90 seconds of modeling for a coached pair.
+- 24. Applied. Specified a rehearsed invitation and a pointed match in the trio rounds.
+- 25. Applied. Included the pause and feedback within the first two minutes.
+- 26. Applied. Used a shared meter and reserved the individual mark.
+- 27. Applied. Kept the reading tally and used organizing and borrowing for the two benefits.
+- 28. Applied. Added a tie before the win and kept the next direction open.
+- 29. Applied. Preserved each actual question, linked suggestion and separate trial evidence.
+- 30. Applied. Added a matching independent replay for other missed steps in the same group.
+- 31. Applied. Moved weekly E89 role feedback before the swap.
+- 32. Applied. Deferred J and L until the recount distinguishes preference and repeated counting.
+- 33. Applied. Removed the packing hint while keeping the envelope constraint.
+- 34. Applied. Contrasted solo sketching with two supported memberships.
+- 35. Applied. Named face and event as planned only and distinguished the voice clue.
+- 36. Applied. Restored quotation marks around speech in all three sections.
