@@ -7,32 +7,36 @@ credit: All ours.
 ---
 # Day 96 practice
 
-1. [[s05-P96-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P96-R]]
 
-2. [[s05-P96-2]]
+[[s05-F96-1]]
 
-__________________________________________________
+[[s05-F96-2]]
 
-__________________________________________________
+**Teach.** Follow the reading and directions.
 
-3. [[s05-P96-3]]
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-P96-1]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
 
-4. [[s05-P96-4]]
+[[s05-F96-3]]
 
-__________________________________________________
+[[s05-F96-4]]
 
-__________________________________________________
+[[s05-P96-2]]
 
-5. [[s05-P96-5]]
+[[s05-P96-3]]
 
-__________________________________________________
+[[s05-P96-4]]
 
-__________________________________________________
+[[s05-P96-5]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.
