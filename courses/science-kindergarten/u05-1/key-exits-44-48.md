@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-kindergarten
 unit: 5.1
 version: draft, not yet taught
@@ -8,6 +9,18 @@ credit: ours
 # Teacher key: Exit cards, days 44 to 48
 
 Teacher only. Never print this page; it answers the printed piece [cards-exits-44-48](cards-exits-44-48.md).
+
+Read the invented prompts from the cards. All thirty show each response on signal. Scan for 30 seconds per prompt, one second per child. Tick exceptions by seat and complete the scale in planning. Keep an unseen answer blank. Use the error letters only for evidence of the named thinking.
+
+**Day 44.** Point to a cause on the display and hold up its number from left to right. Say the prediction and lower, raise or level a hand to show the change in warmth. One finger identifies sunlight. Lowering a hand predicts cooler after time in shade. Do not infer a belief from a level hand alone.
+
+**Day 45.** Say the plan and act it out. Point to what goes in each bowl and mime setting each down. Hold the finish. Then point to a pair and signal left or right. Look for the same chips in both bowls and both hands setting them down together. The left pair starts together. Track material and timing separately.
+
+**Day 46.** Say the sentence while indicating a tub with one hand. Use the other to show what sunlight does to the water. Then point to two rocks. Mirror the grid with both hands, one finger for each rock chosen. The sunny tub and a warming motion refer to water. Accept both hands on the same row, one on each side, early or late. Do not turn a mistaken tub into a denial about water.
+
+**Day 47.** Say and mime the change using one hand for the bench and one for the awning. Hold. Only then uncover the second scene. Point to the working part and copy its shape with your hands. Look for the hand moving over the bench and the overhead roof shape. Accept a gesture showing the sunlight blocked. Check the part indicated before assigning a decoration error.
+
+**Day 48.** Point and signal left or right for the step. Next point and show the number of the chosen water card. Finally speak the missing word and show with a hand what happens to warmth. Look for the sunny step on the left, three fingers for matching marks, then warming. A missed tie alone gives no evidence of error B.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
