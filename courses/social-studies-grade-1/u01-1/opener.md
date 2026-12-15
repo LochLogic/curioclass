@@ -13,7 +13,11 @@ Two days, 1 and 2, of 30 minutes. On day 1 the class sees two invented picture p
 
 ## How the days run
 
-Day 1: a six-minute hook with the panels, a five-minute wonder wall, a seven-minute worked case (the class block corner), a six-minute look at the three supporting questions, and a six-minute exit. Day 2: a five-minute reopen, eight minutes on the four ways to ask, seven minutes sorting four new mural questions, six minutes on facts and words, and a four-minute exit. Every child marks the exit card; the teacher hears the spoken part from one rotating six (day 1 the first six on the record sheet, day 2 the second six).
+Use Warm-up, Teach, Together, On your own, Partners and Exit ticket. Read all text aloud. On day 1 (5, 5, 6, 6, 3, 5 minutes), post the big question before collecting a wonder from everyone. Check big or supporting by fingers, revisit whole versus detail and check again. Each child compares both panels and draws a clue for a question before talking. On day 2 (5, 6, 6, 7, 2, 4), scan each subject card and replay a missed contrast. Each child sorts the four pictures and draws evidence before comparing facts and words.
+
+Give each child copies of both panels on day 1 and unlabeled question pictures on day 2. Return each exit next day. Take one widespread repair in the Warm-up or meet the smaller group during On your own. Hear the first six on day 1 and the second on day 2 during partner practice only.
+
+Both exit prompts go to everyone. Give the mark first. Then each child prepares a private spoken answer and shows the idea with hands or a picture. Partners take turns in two waves. Scan everyone in each wave. Accept an aid or private response. Record visible evidence apart from words heard. After class allow five minutes for 30 cards at ten seconds each.
 
 ## The ideas, at an adult's level
 
