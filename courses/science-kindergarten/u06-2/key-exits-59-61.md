@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece [cards-exits-59-61](cards-exits-59-61.md).
 
+Check every held choice. On day 59 read the two thumbs in corner order and the certainty signal together. Both partners must use both corners. On day 61 check the action, destination and change in amount for each child before partner explanations. Keep the response unscored. Use an error letter only for the stated belief. Leave unseen responses open.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 59
