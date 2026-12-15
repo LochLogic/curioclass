@@ -316,3 +316,57 @@ sC-455c,No.,,,B,Check the response against the given information.
 sC-455d,M because I like it.,,,I,Match evidence to the decision.
 sC-455e,Chooses the smaller claim because of the ones.,,,L,Compare the largest unmatched place first.
 sC-455f,Says 624 wins on ones.,,,L,Compare the largest unmatched place first.
+s04-X89a,Only points at the towel.,,,L,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X89b,A towel.,,,L,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X90a,"Shelf first, close it after.",,,D,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X90b,That is all.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X91,Rinse it and put it in the cup.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X92,Spin before push.,,,D,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X92,Correct order without time word.,,,M,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X93,Left or right column.,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X94a,Only the hand pushing.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X94b,Names only the puck on a drawing of passage.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X95,"When we pushed, the tower fell because we watched.",,,N,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X96,Fast.,,,O,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X97,The soft push sent it across.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X98,Two because I like it.,,,G,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X99,The gentle push hit it.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X100,Material or shorter exposure.,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X101,A mat with no location.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X102,Pan and awning alone.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X103a,Just the sponge at the divider.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X103b,Only sponge for an unlabeled bend.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104a,Paper only.,,,L,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104b,Sorts correctly but stops without why.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104c,Repeats only details already heard.,,,P,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104d,Omits an added location from the strip.,,,P,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X105,Wipe it and close it.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X106a,Exchanges the two shadow placements.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X106b,Sheet because I like it.,,,G,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X107a,It flattened because we looked.,,,N,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X107b,Marks only the object with no link identified.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X107c,It joins looking to flattening.,,,N,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X108a,Hard push linked to pocket.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X108b,Names only the object in place of its outcome.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X108c,Hard push despite a gentle success chain.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X109,Because it was later.,,,F,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X110,We pulled a string.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-I1,Stopper or which cart.,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-I2a,Only first look.,,,E,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-I2b,Shade.,,,A,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-T,Stops reversed.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-T,Better because I like it.,,,G,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-T,A different cart made it work.,,,H,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-J,Push in before getting up.,,,D,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-J,Ends with steps.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-J,Only one purpose at levels 5 and 6.,,,J,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wa,Shade makes it warmer.,,,A,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wb,Names the bench twice without naming the result.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wc,The sun was out. I saw a bench.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wd,Later time caused the warmth.,,,F,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wd,Only describes the first look.,,,E,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113a,First view only.,,,E,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113b,Which hoop is bigger?,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113c,Only names court.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113d,Stops at closing.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113e,One purpose only.,,,J,Use only on observed evidence. Check meaning privately. Count a linked error once.

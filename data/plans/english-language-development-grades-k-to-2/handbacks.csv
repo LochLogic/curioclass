@@ -93,6 +93,32 @@ from_day,to_day,what,where,minutes,error,note
 86,88,sC-86a sC-86b sC-86c sC-86d sC-86e sC-86f sC-86i sC-86n,Return,1,,Private picture feedback after final visits. Include map and listening evidence.
 87,88,sC-87i sC-87n,Return,1,,"Return the route heard, privately, after any remaining visits."
 88,89,sC-88a sC-88b sC-88i sC-88o sC-88t sC-88n,Warm-up,1,,Return private picture reminders during the wagon recall. Only observed turns have feedback. Others silently recall their own retry.
+89,90,s04-X89a s04-X89b,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+90,91,s04-X90a s04-X90b,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+91,92,s04-X91,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+92,93,s04-X92,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+93,94,s04-X93,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+94,95,s04-X94a s04-X94b,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+95,96,s04-X95,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+96,97,s04-X96,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+97,98,s04-X97,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+98,99,s04-X98,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+99,100,s04-X99,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+100,101,s04-X100,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+101,102,s04-X101,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+102,103,s04-X102,Warm-up,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+103,104,s04-X103a s04-X103b,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+104,105,s04-X104a s04-X104b s04-X104c s04-X104d,Warm-up,5,,Written cue and oral revision. All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+105,106,s04-X105,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+106,107,s04-X106a s04-X106b,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+107,108,s04-X107a s04-X107b s04-X107c,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+108,109,s04-X108a s04-X108b s04-X108c,Warm-up,5,,Written cue and oral revision. All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+109,110,s04-X109,own,5,,All retry privately including unheard speakers. Rotate observations and leave unheard turns blank. Give feedback only after linked turns.
+110,113,s04-X110,repair,5,,Immediate second telling on 110. Revisit missing results with the results group. Include outstanding day 109 reasons in parallel.
+111,112,bench draft,self-check,5,,Private written clarity cue before revision. Withhold answers and conference comments.
+111,113,s04-I1 s04-I2a s04-I2b s04-T s04-J,repair,1,,Return private cues at group change after all visits. Include early and late rosters.
+112,113,s04-Wa s04-Wb s04-Wc s04-Wd,repair,1,,Return revised drafts with private feedback.
+113,115,s04-R113a s04-R113b s04-R113c s04-R113d s04-R113e,Warm-up: Retrieve and return,10,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 136,138,sC-136a sC-136b sC-136t sC-136x,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 137,138,sC-137t sC-137x,Return,1,,Return second visit feedback privately. Mark only observed features.
 138,139,sC-138a sC-138b sC-138c sC-138d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
