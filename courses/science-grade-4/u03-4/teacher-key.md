@@ -8,9 +8,9 @@ credit: ours
 
 # Section 3.4 teacher answer key
 
-Teacher only. Accept equivalent evidence. Use error letters only for evident thinking. Note blank or unrelated work by component. Keep originals and revisions.
+Teacher only. Accept equivalent evidence. Mark blanks by component. Keep both versions.
 
-X54a is supported. X54b is the exit. Score earlier work with assessment-answer-key.md and ../u03-1/assessment-record.md. For s03-T53 points and samples, use the matching s03-E2 items there. Fresh diagnostics are unscored.
+X54a is supported. X54b is the exit. Score earlier work with assessment-answer-key.md and ../u03-1/assessment-record.md. Use E2 samples for T53. Fresh diagnostics are unscored.
 
 ## s03-X51
 
@@ -225,3 +225,5 @@ Diagnostic letters: D.
 Each tested condition needs all five correct within thirty seconds. Meeting only duration or only one condition is insufficient.
 
 Diagnostic letters: C, D.
+
+See opener for returns.

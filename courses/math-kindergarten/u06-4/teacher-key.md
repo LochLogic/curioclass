@@ -10,13 +10,21 @@ credit: All ours.
 
 Keep this key private. Read each question aloud from its original picture master. Use shown, shown with help, not yet seen. Ordinary access and mathematical help are recorded separately.
 
+## Using the key
+
+Scan all Warm-up marks. In Together, check every response before the next step. Use the following cues for the practice picture. Keep the ticket hidden. Every child marks each exit independently. The listening roster adds talk evidence only. Keep unheard words open.
+
+- Day 116. Check the total mark and sweep. Touch both rows again for a missing ten.
+- Day 117. Scan each route. Move one square per visit and retry a skipped place.
+- Day 118. Check the completed first page and planned fourth extra on the second. Recount a missing group.
+
 ## s06-X116
 
 Show the count from ten for this picture.
 
 Answer: Ten, eleven, twelve, thirteen; three further dots ticked, total 13.
 
-Look for: Bracket holds ten separate dots. Supplied ten starts oral sequence, not addition algorithm. Count-all remains valid for quantity; start judged separately. | Stimulus: courses/math-kindergarten/u06-4/exit-116.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently combine supplied start with fresh ten-and-more picture.
+Look for: Bracket holds ten separate dots. Supplied ten starts oral sequence, not addition algorithm. Count-all remains valid for quantity; start judged separately. | Stimulus: courses/math-kindergarten/u06-4/exit-116.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently combine supplied start with fresh ten-and-more picture.
 
 Shown: Starts at ten, marks the three further dots and gives 13. | Not yet seen: Restarts at one instead of the supplied start (H).
 
@@ -29,7 +37,7 @@ How many hooks?
 
 Answer: 9; nine unique marks and total.
 
-Look for: Nine scattered hooks, each counted once, with paper visit marks and total. Shares one half slip with the window-array panel. Hear three children per ask, six total. Return both panels day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Track a scatter across a fold and give the whole count.
+Look for: Nine scattered hooks, each counted once, with paper visit marks and total. Shares one half slip with the window-array panel. Hear three children per ask, six total. Return both panels day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Read aloud. Allow one minute to launch and one to collect. All mark both panels. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Track a scatter across a fold and give the whole count.
 
 Shown: Nine marked, total 9. | Not yet seen: Eight after observed omission.
 
@@ -41,7 +49,7 @@ How many windows?
 
 Answer: 20; twenty unique marks and total.
 
-Look for: Four rows of five windows, each counted once, with paper visit marks and total. Shares one half slip with the scattered hooks panel. Hear three children per ask, six total; return the slip day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Track one array across two shutters and give the whole count.
+Look for: Four rows of five windows, each counted once, with paper visit marks and total. Shares one half slip with the scattered hooks panel. Hear three children per ask, six total; return the slip day 118. | Stimulus: courses/math-kindergarten/u06-4/exit-117.md. Read aloud. Allow one minute to launch and one to collect. All mark both panels. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Track one array across two shutters and give the whole count.
 
 Shown: Twenty marked, total 20. | Not yet seen: Nineteen after observed omission.
 
@@ -53,7 +61,7 @@ Make a labeled page showing eighteen as ten ones and more.
 
 Answer: Ten separate marks and eight further; 18 or dictated label.
 
-Look for: One labeled book page. Accept a dictated 18. Give descriptive feedback on both groups, with no score for the book or its artwork. | Stimulus: courses/math-kindergarten/u06-4/exit-118.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently generate whole blank teen-number book page.
+Look for: One labeled book page. Accept a dictated 18. Give descriptive feedback on both groups, with no score for the book or its artwork. | Stimulus: courses/math-kindergarten/u06-4/exit-118.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently generate whole blank teen-number book page.
 
 Shown: Ten marks together and eight more, labeled 18. | Not yet seen: One mark stands for ten beside eight further marks (F).
 

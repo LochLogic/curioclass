@@ -8,9 +8,9 @@ credit: ours
 
 # Butterfly and frog cards (days 40 and 41)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
-Photograph cards. Pairs sort the cards that belong to one animal.
+Photograph cards. Show your first grouping alone. Compare with a partner after the example.
 
 ## Butterfly
 

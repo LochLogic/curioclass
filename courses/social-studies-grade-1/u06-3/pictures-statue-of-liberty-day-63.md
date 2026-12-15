@@ -29,9 +29,9 @@ A made-up girl, Lena, stands on a ship deck and sees the statue far ahead. Capti
 
 "1782, the Great Seal." "1886, the Statue of Liberty." "2024, the bald eagle becomes the national bird by law." Dates supplied, read aloud. Pairs place them left to right and say first, next, last.
 
-## Pairs' drawing
+## On your own, then Partners
 
-Each pair draws the statue's torch with a one-word label, then says "The statue shows ___. This supports ___ because ___." The teacher holds the limit cards and each pair says one limit ("a hope" / "not equal for all"). No card is matched to a meaning picture: the exit circles what the welcome words are, so the pairs' work is drawing and saying. Turns: about 3 minutes.
+Compare the poem and law with hope and limit cards first. Each child holds the view and poem, draws the torch and adds the meaning and hope. Each pair then says "The statue shows ___. This supports ___ because ___." The teacher holds the limit cards and each pair says one limit ("a hope" / "not equal for all"). No card is matched to a meaning picture: the exit circles what the welcome words are, so the pairs' work is drawing and saying. Allow four minutes including the timeline.
 
 ## Not used here
 

@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-2
 unit: 3.1
 version: draft, not yet taught

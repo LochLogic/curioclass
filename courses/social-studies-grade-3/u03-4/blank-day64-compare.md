@@ -16,4 +16,4 @@ Name: ______________________
 | One different | | |
 | What the source does not tell | | |
 
-You may write, draw, or tell the teacher at the side table.
+Try it on your own. You may write, draw or dictate.

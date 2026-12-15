@@ -14,7 +14,7 @@ credit: ours
 ## Student
 
 Scored from the work you handed in. Write nothing here.
-Point to each earlier original and revision.
+Find each original and revision in your own folder.
 
 ## Items
 
