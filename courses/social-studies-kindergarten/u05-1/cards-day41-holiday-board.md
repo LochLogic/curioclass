@@ -24,13 +24,13 @@ Say who made the page (the tribe wrote it; we drew the card from it), what it is
 
 Model one claim aloud: "I think this day helps us remember Native peoples, because this card shows the Aquinnah Wampanoag, who live on Martha's Vineyard today." The card goes on the wall as the first of Our Holiday Cards.
 
-## Practice cards for pairs (not the exit's)
+## Practice pictures
 
-Each pair gets three cards. Hear "I think ___ because ___" from the pair; a partner may speak for the pair.
+Give each child a calendar picture, the nation picture, a prize, a loose ring and the three local practice pictures. Match the map to the nation actually shown. Use the prize and ring for recall. Read the three pictures aloud and scan every raised clue before drawing. For the voyage, model "I think the day recalls a voyage because the line on our globe crosses water." Each child draws a clue and then checks it with a partner.
 
 **For Indigenous Peoples' Day:** (1) a wall map of Massachusetts with the island ringed; (2) a speech bubble over a pencil and a notebook, "a nation writes its own story"; (3) a loaf of bread.
 **For Columbus Day:** (1) a globe with a curved line across the water; (2) a compass; (3) a plate of pasta (some Italian American communities keep the day as a tribute to their heritage, said aloud as a fact about some communities).
 
-Sort rule for pairs: put the card that helps explain the day next to the day's card; leave the others in the bin.
+Sort rule for pairs: put each card that helps explain the day next to the day's card; leave the others in the bin.
 
 The key for these cards is in key-cards-41.md (teacher only).
