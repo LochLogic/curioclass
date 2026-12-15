@@ -30,4 +30,4 @@ Three cards of things that can be named instead of a want: a big ramp, a long pi
 
 ## Strip
 
-A strip of three boxes labeled want, idea, test, large enough for a card in each. One strip for each pair of children.
+A strip of three boxes labeled want, idea, test, large enough for a card in each. One strip and card set per child. Check each raised choice before anyone works with a partner. Model any reversal and try again. Use the tool swap in the small group on days 21 and 26.
