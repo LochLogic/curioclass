@@ -10,16 +10,12 @@ audience: teacher
 
 # Unit 6 formative record
 
-Every public talk turn may be passed. Hear six children at about 45 seconds each.
-Six turns take 4.5 minutes; all others submit paper evidence.
-Continue the named class list over five hearings; record who was actually heard.
-Simultaneous partner turns do not count as teacher listening.
-Return every judged paper on its handbacks.csv day.
-Use the formative record's one scale: shown, shown with help, not yet seen.
+Day/item ______   Return day/part ______   Students 1 to 15  
+Show cue __________   Class response and recheck __________________  
+Check every response. Repair and recheck before independent work.  
+One record per exit or Exit box. Use shown, shown with help, or not yet seen.
 
-Day/item: ______ Return day: ______
-
-| Student | Mark | Letter or descriptive gap | Heard/date | Return/next step |
+| Student | Mark | Letter or gap | Heard/date | Next step |
 | --- | --- | --- | --- | --- |
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
@@ -36,6 +32,14 @@ Day/item: ______ Return day: ______
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
+
+<p style="break-before: page">Unit 6 &nbsp; Day/item ______ &nbsp; Return day/part ______ &nbsp; Students 16 to 30</p>
+
+Log only speakers heard. Everyone submits work, even when passing.  
+Describe initial models. Flag missing work. Keep scores separate.
+
+| Student | Mark | Letter or gap | Heard/date | Next step |
+| --- | --- | --- | --- | --- |
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
@@ -52,7 +56,4 @@ Day/item: ______ Return day: ______
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
 
-Initial models get descriptive notes. Missing responses are missing evidence, not an inferred misconception.
-Return 100 to 101 through 113 to 114. Return 114 with assessment feedback on 117.
-Return R117 privately after class on day 117.
-Keep score-record.md entirely separate.
+Return privately next meeting. Hold 114 for 117. Return R117 after class.

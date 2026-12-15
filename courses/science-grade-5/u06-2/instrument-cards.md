@@ -21,7 +21,8 @@ A spoon positions materials; it does not convert units.
 
 Milliliter, mL: a unit for water volume.
 The pictured practice cylinder has 20-milliliter marks, starting at zero.
-Its fourth mark above zero is the practice reading.
+On day 103, use the second mark above zero.
+On day 105, use the pictured surface. Show your reading with its unit.
 Do not assume the classroom cup has this cylinder's steps.
 
 ![Cylinder with 20-milliliter steps and a practice surface](instrument-20ml.svg)
