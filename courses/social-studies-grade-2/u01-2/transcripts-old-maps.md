@@ -35,4 +35,6 @@ Each map is shown large with its margin enlarged, and the teacher reads the tran
 
 ## For the teacher
 
+On day 8 provide each child the maps with the printed margins only. Hold the explanations back. Compare both historical maps line by line after the individual credit work.
+
 Day 8 has no printed key on this map, so children read it for its title and for the symbols it labels itself. Children copy the maker's name as printed, or write "not printed". Never read aloud what a library or seller says about the map as if it were printed on it.

@@ -23,4 +23,4 @@ Say first: "We drew these outlines for our class from the real shapes of the lan
 
 ## For the teacher
 
-Pairs lay card 3 on card 2 and card 2 on card 1, tracing with a finger: a country is inside a continent, and a continent is inside the world. Pip says North America is a country; beside it, North America is a continent with several countries. Five minutes, the one repair the warm-up holds. Retrieval inside it: "Which land or water features belong on our map?"
+Children individually lay card 3 on card 2 and card 2 on card 1, tracing with a finger: a country is inside a continent, and a continent is inside the world. Pip says North America is a country; beside it, North America is a continent with several countries. Check each stack and retrace any reversed boundaries. Five minutes, the one repair the warm-up holds. Retrieval inside it: "Which land or water features belong on our map?"
