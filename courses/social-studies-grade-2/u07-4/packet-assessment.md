@@ -47,4 +47,6 @@ For our work question, "What resources support people's work?":
 
 Mark the picture of the part you want to look at again: the land and water map; a resource and work fact; a people today fact; my claim.
 
+[  ] Map     [  ] Work     [  ] People     [  ] Claim
+
 <!-- The day 92 key is on its own teacher page, key-assessment.md, kept apart from this sheet. -->
