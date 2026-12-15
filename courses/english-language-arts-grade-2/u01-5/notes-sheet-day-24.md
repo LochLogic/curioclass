@@ -7,7 +7,7 @@ credit: ours
 ---
 # Notes sheet (days 24 to 28)
 
-A page for each child with a row for each of two facts, one word and one picture idea. The frame card is put away today.
+Use the student page once for the solo notes. Keep it in the folder. A page for each child with a row for each of two facts, one word and one picture idea. The frame card is put away today.
 
 | Row | Write |
 |---|---|

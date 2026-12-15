@@ -13,7 +13,11 @@ Days 16 to 20 turn the articles into writing. On day 16 children ask a new quest
 
 ## How the days run
 
-Each day is 120 minutes: a 60-minute topic block and a 60-minute foundations block. The topic block holds a short opening repair, one or two words, the reading, a model, partner work, a talk and a five-minute exit (days 16 and 17). Cycle 4 (igh, ie and y as long i) runs in the foundations block with the reader *A Light Up High*; day 20 ends with a 15-minute written check and a fresh response for the day 16 six. On the check days the topic block is the check (day 18: directions 15, questions on the passage 15, begin the paragraph 30; day 19: revise and finish 25, hand in 10, quiet reading 25). Every exit is one question you read aloud, and you hear the day's rotating six.
+Allow 60 minutes each for Topic and Foundations. On teaching days, everyone retrieves on paper, shows a response during guided work and tries the student task alone before comparing. Scan each response and return to the line or spelling when needed. The six recorded talk or reading turns are separate from the tickets. On reading days collect a short answer or labeled sketch from each child. For a fluency ticket hear two simultaneous waves of 15 readers with listeners signaling pauses. Record peer evidence separately. After class allow 15 seconds per topic ticket and six per spelling strip. Keep passages and cards covered until their turn.
+
+Use dated tickets to regroup, including the lowest readers daily. During the oral record, hear six for two minutes each. In the separate rotation meet two groups for ten minutes each. On cycle check days use a paced 15-minute dictation, then the regular six, a 12-minute table for both needs and the first day’s six for transfer. End with an individual spelling. Each child needs a labeled strip with reusable tape and two paper alphabets. Collect flat. For a child two or more years behind, arrange intervention time outside the block.
+
+Keep the five-line frame through day 23. Day 18 has 15 minutes of directions and 45 for the independent performance. On day 19 allow 25 minutes for revision, ten for collection and 25 for reading. Day 20 uses a fresh case by letter.
 
 ## The ideas, at an adult's level
 
@@ -34,4 +38,4 @@ Each day is 120 minutes: a 60-minute topic block and a 60-minute foundations blo
 
 ## Marking
 
-One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet. Days 18 and 19 are scored once, after class, on the four rows; feedback comes first and revision comes before scoring. A child who cannot write may tell the paragraph to you or an approved scribe; a scribe never supplies the words.
+One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet. Score only the revised day 19 paragraph, once on the four rows; feedback comes first and revision comes before scoring. A child who cannot write may tell the paragraph to you or an approved scribe; a scribe never supplies the words.
