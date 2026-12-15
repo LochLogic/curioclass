@@ -8,7 +8,7 @@ credit: ours
 
 # Item W fresh card (day 115)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 ## Ridge records
 
