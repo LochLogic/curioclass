@@ -7,11 +7,11 @@ credit: ours
 ---
 # Water and light cards (day 33)
 
-Pre-cut picture cards, one set for each table. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. Say aloud first that some pictures are drawings and some are photographs.
+Prepare table cards and individual practice copies. Keep L1 and L2 covered until after the guesses. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. Say aloud first that some pictures are drawings and some are photographs.
 
 ## The water records
 
-- **Card W1. The squirrel drinking.** A photograph. A squirrel drinks water from a bowl on a balcony. Credit printed on the back and said aloud: photograph by Bärbel Miemietz, 11 June 2023, license CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0). The license link is on the back of the master and the card is not changed from the original.
+- **Card W1. The squirrel drinking.** Our drawing of a squirrel drinking from a bowl.
 - **Card W2. The robin at a birdbath.** Our own drawing. A round bird with a pointed beak stands at the rim of a shallow stone dish of water, one drop falling from its beak.
 - **Card W3. Pip's mint pot.** Picture three of the sequence, a cup of water tipped over the soil.
 - **Card W4. A plant in the rain.** Our drawing. A small flowering plant under a cloud, drops falling on the leaves.
@@ -24,9 +24,9 @@ Pre-cut picture cards, one set for each table. Plain black line drawings on whit
 
 ## The marks
 
-- **Water-drop mark.** A blue drop, cut from paper, four for each pair.
+- **Water-drop mark.** A blue drop, cut from paper, four for the class display.
 - **Sun mark.** A yellow circle with short rays.
 
 ## What happens
 
-Pairs lay a drop on every card where a living thing takes in water. The drops are counted by touching each once, and the last number says how many. The sun mark goes beside L1, the window plant.
+Each child draws drops independently on personal copies of W1 to W4. Compare the class water row afterward. The drops are counted by touching each once, and the last number says how many. The sun mark goes beside L1, the window plant.

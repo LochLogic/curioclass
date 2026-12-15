@@ -7,11 +7,11 @@ credit: ours
 ---
 # Evidence sets, day 38
 
-Three sets, two tables each. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. 
+Show all four sets to everyone. Check raised eye and thought cards before moving on. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. 
 
 ## Set 1. The squirrel hole
 
-Two cards. The class's saved fall photograph of the squirrel's hole, and our drawing of a pile of soil beside a round hole at the foot of a fence.
+Keep the saved fall photograph separate. Say this practice sequence is invented. Draw bare soil beside a fence, a squirrel digging there, then the hole and pile. Copy that sequence onto each practice page. The photograph alone cannot establish who dug or why.
 
 ## Set 2. A bird building a nest
 
@@ -23,6 +23,10 @@ A National Park Service video of two cactus wrens building a nest (Joshua Tree N
 
 Our before and after in two pictures. First: a flat paving slab with a young tree beside it. Second: the same slab tilted up on one side, the tree's root showing under the raised edge, its tip grown into a patch of dark, damp soil.
 
+## Set 4. A dam
+
+Use an invented side view of a stream, then a beaver placing branches across it, then a pond behind the dam with a lodge in the pond. Save the different day 39 view for tomorrow.
+
 ## What happens
 
-Children point to what changed and to the need it meets. The weed photograph is shown as a "not yet" case, not as evidence of a change.
+Everyone shows each change and a possible need. Check the sequence before accepting the link. Each child then draws a change alone and shares a claim afterward. The weed photograph is shown as a "not yet" case, not as evidence of a change.
