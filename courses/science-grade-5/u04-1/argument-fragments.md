@@ -9,7 +9,7 @@ credit: All ours.
 
 # One-site argument fragments
 
-Invented for practice. Cut the fragments apart.
+Invented for practice. Signal each role first. Then finish your own sort and link.
 
 | Fragments |
 | --- |

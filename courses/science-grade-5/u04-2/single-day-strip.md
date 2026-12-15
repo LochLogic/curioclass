@@ -15,6 +15,8 @@ Invented for practice. Each box is one hour. L marks daylight.
 L L L L L L L L L L L L L L L L _ _ _ _ _ _ _ _
 ```
 
+Show the strip, then put it away before graphing.
+
 [[s04-P70-strip]]
 
 ________________________________________________________________
