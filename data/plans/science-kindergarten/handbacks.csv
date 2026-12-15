@@ -123,3 +123,6 @@ from_day,to_day,what,where,minutes,error,note
 63,64,c2-C3,Return and repair,1,V,"count the trees left by each plan; one rotation of 4 minutes for the largest groups, repair cards for the rest"
 63,64,c2-D1,Return and repair,1,F,"touch and slide each square once; one rotation of 4 minutes for the largest groups, repair cards for the rest"
 63,64,c2-D3,Return and repair,1,G,"lay the day marks side by side; one rotation of 4 minutes for the largest groups, repair cards for the rest"
+4,5,s01-X4,own,2,D,"order approach, touch and change with children who chose the nearby box"
+6,7,s01-X6,own,2,A,check the same load and same box in both drawings with children who proposed two changes
+7,9,s01-X7,Return and repair,0,A,"use the same or different cards in the shared repair slot if largest, otherwise the A repair card"
