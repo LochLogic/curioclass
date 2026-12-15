@@ -5,6 +5,7 @@ unit: 3.4
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Scan every outer path. Redirect fingers following inside joins. Use the student page once. Keep the exit covered.
 ---
 # Day 60 practice
 

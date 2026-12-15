@@ -11,11 +11,13 @@ credit: ours
 Invented for practice. Review of the earlier crate case.
 
 <pre>Equal opposite pushes on a resting crate
-         ----> [ CRATE ] <----
+          <----[ CRATE ]---->
 
 Larger rightward push
-      -------> [ CRATE ] <----</pre>
+          <----[ CRATE ]-------></pre>
 
 Invented for practice. A resting crate has equal opposite pushes. Describe how a stronger rightward push changes this situation.
+
+Show both motion descriptions.
 
 Motion description: __________________________________________

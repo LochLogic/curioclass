@@ -20,4 +20,6 @@ Approach speeds looked different. The cup moved after contact.
 | Third | 3 | 8 |
 
 Faster contacts sounded louder.
+
+Keep each row with its speed when you show your evidence.
 These are invented observations, separate from classroom measurements.

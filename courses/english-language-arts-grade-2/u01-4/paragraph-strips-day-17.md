@@ -7,7 +7,7 @@ credit: ours
 ---
 # Six strips for day 17 (from the article A Place to Read)
 
-Cut six strips, one sentence on each. Pairs slide them into a paragraph, read it aloud and cross out the one strip that does not belong.
+Cut six strips, one sentence on each. Each child first records an order independently. Then pairs slide them into a paragraph, read it aloud and cross out the one strip that does not belong.
 
 1. **Pupils in one Finnish town read every school day.**
 2. **In 2025, a town called Riihimäki started a reading time in its schools.**

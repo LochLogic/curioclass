@@ -14,4 +14,6 @@ The child's sheet has four numbered lines with a printed gap, and nothing else. 
 3. "It is ____ late." (so)
 4. "Let us go ____ and sit." (inside)
 
-Tag a wrong spelling with the letter that fits what the child did. "Plume", "slid" and "sloide" show a long or short vowel misplaced (L) or a pattern not carried over (Q). Record other spellings separately. After the check is marked, dictate "stripe" and "napkin" as unscored practice.
+Tag a wrong spelling with the letter that fits what the child did. "Plume", "slid" and "sloide" show a long or short vowel misplaced (L) or a pattern not carried over (Q). Record other spellings separately.
+
+Use this as the teacher copy for the paced dictation. Give each child only the four gaps without answers, once. Use the student page when it already has them. Repeat each sentence twice. Scan privately for a response at each gap and collect before comparing. Keep the practice words and the final letter strip separate.

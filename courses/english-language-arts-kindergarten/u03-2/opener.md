@@ -13,7 +13,14 @@ Days 85 to 88 move from joining two facts to a first science talk. Day 85 revise
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit or, on check days, the observation groups. The foundations block holds sounds, letters, the day's words and the rotation. A child outside the six heard for the exit is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On 86, 87, use the assessment schedule without an extra exit. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered.
+
+- Day 85. Topic uses boards. Foundations uses try it on the signal.
+- Day 88. Topic uses cards. Foundations uses try it on the signal.
+
+T1 uses 07 pages 5, 6 and 8 on days 85, 88, 89, 90 and 92. Take the next six each day. Observe joining at a change without signaling it. Allow 90 seconds per child for three short turns. “Ask a question about how the tree changes.” Accept a relevant question. “What changes after years?” Look for growth such as a wider trunk. “Is the tree dead when its leaves fall?” No. The buds open again.
+
+C1 uses the same paper on both days. Collect all 30 marks on day 86. Hear children 1 to 15 that day and 16 to 30 on day 87. Keep marks private until the response on day 88.
 
 ## The ideas, at an adult's level
 

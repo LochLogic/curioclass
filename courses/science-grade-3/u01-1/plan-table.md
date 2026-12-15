@@ -23,8 +23,10 @@ Question: "Do equal pushes from opposite sides change how a box moves?" Copy thi
 
 ## Day 3 warm-up, an invented plan
 
-Said aloud to be invented. Rin rolls a marble down a board. Then Rin rolls a heavy ball down a longer board. Pairs say what Rin changed. They say how to make it fair.
+Said aloud to be invented. Rin rolls a marble down a board. Then Rin rolls a heavy ball down a longer board. Mark both changes on your page. Hold it up. Keep only one change.
 
-## My prediction
+## My prediction to show before practice
 
 "I think ______, because ______."
+
+After practice, finish your own plan and add both readings.

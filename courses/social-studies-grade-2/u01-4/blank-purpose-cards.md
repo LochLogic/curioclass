@@ -19,6 +19,14 @@ Circle one job.
 | Find the shelf in our room | Keep a ship on one compass direction | Compare how big two lands are |
 |---|---|---|
 
+Finish your claim alone. Use words or pictures.
+
 I would choose ______ for ______ because ______________________.
 
+&nbsp;<br><br>
+
 One thing it leaves out or changes is ______________________.
+
+&nbsp;<br><br>
+
+Say your claim when it is your turn.

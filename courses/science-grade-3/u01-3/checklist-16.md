@@ -8,7 +8,7 @@ credit: ours
 
 # Look-for checklist (days 14 and 15, back on day 16)
 
-The teacher fills one strip a child after each check day, about 1 minute a child: a tick for each look-for shown, a blank for not yet, and one question stamped at the bottom. No score is written here. The scored papers come back on day 17.
+The teacher fills one strip a child after each check day, about 1 minute a child: a tick for each look-for shown, a blank for not yet, and one question stamped at the bottom. No score is written here. Match the main gap to a group symbol during the return. Use no names on the display. The scored papers come back on day 17.
 
 Name ______
 
@@ -29,7 +29,7 @@ Name ______
 - [ ] Equal opposite pushes cancel, so it stays.
 - [ ] A push not cancelled can change the motion.
 - [ ] Arrows match the pushes each way.
-- [ ] A reading used as evidence.
+- [ ] Both readings used as evidence.
 
 ## Question stamp
 

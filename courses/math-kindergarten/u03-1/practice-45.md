@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check each route from the fixed arrow. Reset the viewer for reversals. Use the student page once. Keep the exit covered.
 ---
 # Day 45 practice
 
