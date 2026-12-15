@@ -62,7 +62,7 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s01-A48v2,response,0,F,"contrast Nana raking with Min telling; track the I in a fresh panel; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 32,33,s01-A50v2,response,0,C,"add a word detail to a picture detail on a fresh card; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 32,33,s01-A51v2,response,0,AI,"find the source of one fresh pictured fact: the words or the picture; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
-34,35,s02-X34v2,Compare,4,A,reread the rain log in order and place the three pictures
+34,35,s02-X34v2,Compare,4,ED,"reread page 5, point to the words that tell, and join them with so"
 35,36,s02-X35v2,repair,4,D,point to the story words or the fact words before naming the picture
 36,37,s02-X36bv2,repair,4,A,"place the three picture cards again with first, next, last"
 37,38,s02-X37v2,Retell,4,B,"connect one action to its result in the retell, then say a lesson"

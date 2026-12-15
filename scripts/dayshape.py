@@ -322,6 +322,10 @@ def check_block(parts, block_min, kind, engine, grade='', in_run=False):
         tail = [r for r in roles if r != 'Clean-up']
         if not tail or tail[-1] != 'Exit ticket':
             f.append('the block does not end with an Exit ticket (I4)')
+        else:
+            et = ' '.join(n + ' ' + t for (m, n, t), r in zip(parts, roles) if r == 'Exit ticket')
+            if HEARD_SOME.search(et) and not EVERY_ONE.search(et):
+                f.append('the exit is heard from only some children; every child answers it (I4)')
     # floors
     if engine == 'explicit':
         rng = share(block_min, band_of(grade))
@@ -343,6 +347,12 @@ def check_block(parts, block_min, kind, engine, grade='', in_run=False):
         if r == 'Teach' and m > cap and not shows(t)[0]:
             f.append('Teach runs %d min with no Show: check inside (at most %d without one)' % (m, cap))
     return f
+
+
+HEARD_SOME = re.compile(r"\b(rotating six|six (children )?(are )?heard|hear (the )?(day's )?six|the day's six|"
+                        r"a few (children )?(answer|share|are heard))\b", re.I)
+EVERY_ONE = re.compile(r'\b(each child|every child|every student|each student|all children)\b[^.]*\b(writes|marks|'
+                       r'points|circles|draws|holds up|shows|answers|says)\b', re.I)
 
 
 def split_blocks(parts, spec):
@@ -423,26 +433,34 @@ def substance(parts, day_min, band=''):
 
 
 def triage(meta, parts, kind, version='', engine='', blocks=''):
-    """The retrofit class ENGINES.md names for a day written before the kit: leave, A rename, B re-time, C rewrite
-    parts, D re-plan. A proposal; the day's read confirms it."""
+    """The retrofit class ENGINES.md names for a day written before the kit: A rename, B re-time, C rewrite parts,
+    D re-plan. A proposal; the day's read confirms it. Signed-off days take a class like any other and are re-signed
+    after (Lemay, 2026-12-15). Tuned on the R3 sample read (docs/reviews/day-engines/): pair minutes come from part
+    names, not any mention of pairs; a day mostly given to revising or presenting is the wrong engine."""
     res, day = check_day(meta, parts, kind, engine, blocks)
     if day:
         return 'D'
     allf = [x for _, _, fs in res for x in fs]
     if not allf:
         return 'ok'
-    signed = 'signed off' in (version or '')
     worst = 'A'
     spec = parse_blocks(blocks) or blocks_of(meta)
     for (name, bmin, ps) in split_blocks(parts, spec)[0]:
         guided, solo, floor = substance(ps, bmin, band_of(meta.get('grade', '')))
-        if not ps or (sum(m for m, n, t in ps if PAIR.search(n + ' ' + t)) >= 0.6 * bmin and not solo and not guided):
-            return 'D' if not signed else 'leave'
+        if not ps:
+            return 'D'
+        paired = sum(m for m, n, t in ps if PAIR.search(n) and not SOLO.search(n))
+        other = sum(m for m, n, t in ps if OTHER_ENGINE.search(n))
+        if (paired >= 0.6 * bmin and not solo and not guided) or other >= 0.5 * bmin:
+            return 'D'
         if not guided or not solo:
             worst = 'C'
         elif solo < floor and worst == 'A':
             worst = 'B'
-    return 'leave' if signed else worst
+    return worst
+
+
+OTHER_ENGINE = re.compile(r'\b(revis\w*|present\w*|perform\w*|publish\w*|rehears\w*|fact hearing)\b', re.I)
 
 
 def interleave(course, unit, parts):
@@ -530,6 +548,12 @@ def report(courses, which, verbose, triage_on=False):
             reasons, by_engine, cls = collections.Counter(), collections.Counter(), collections.Counter()
             pf = collections.defaultdict(lambda: [0, 0])   # unit -> [understanding days, problem-first days]
             inter = [0, 0]
+            run_eng = {}   # run start -> engine named on its Run: tag
+            for d_, t_ in [(d, t) for d, p, ps, t in rows]:
+                m_ = re.match(r'd?(\d+)\s*(?:to|-)\s*d?\d+\s*,\s*([\w-]+)', t_.get('run', ''))
+                if m_:
+                    run_eng[int(m_.group(1))] = m_.group(2)
+            run_min = collections.defaultdict(lambda: [0, 0])   # run start -> [solo minutes, all minutes]
             for day, p, parts, tags in rows:
                 row = dc.get(str(int(day))) if day and str(day).isdigit() else None
                 if not row or not parts:
@@ -538,6 +562,11 @@ def report(courses, which, verbose, triage_on=False):
                 if kind not in TEACHING_KINDS:
                     continue
                 n += 1
+                for (a, b), ds in runs.items():
+                    if int(day) in ds:
+                        own_r = eg.get(run_eng.get(a, ''), {}).get('own_set', {'On your own'})
+                        run_min[a][0] += sum(m for m, nm_, t in parts if role(nm_) in own_r)
+                        run_min[a][1] += sum(m for m, nm_, t in parts)
                 res, dayf = check_day(meta, parts, kind, tags.get('engine', ''), tags.get('blocks', ''),
                                       int(day) in in_run)
                 fs = list(dayf) + ['%s%s' % (('%s: ' % nm) if nm else '', x) for nm, e, xs in res for x in xs]
@@ -570,6 +599,12 @@ def report(courses, which, verbose, triage_on=False):
                     if pfd and (band4(meta.get('grade', '')) in ('k2', '35') or pfd * 4 > und):
                         extra.append('unit %s: %d of %d Understanding days problem-first (6 to 12 only, at most 1 in 4)'
                                      % (u, pfd, und))
+                for (a, b), ds in sorted(runs.items()):
+                    e_ = eg.get(run_eng.get(a, ''))
+                    solo, allm = run_min[a]
+                    if e_ and allm and e_['own'] and solo * 100 < int(e_['own']) * allm:
+                        extra.append('run d%03d to d%03d: on your own %d of %d min, under the %s run floor of %s%% (I3)'
+                                     % (a, b, solo, allm, run_eng[a], e_['own']))
                 if inter[0]:
                     extra.append('%d of %d days with no earlier-unit item in On your own (interleaving, report only)'
                                  % (inter[1], inter[0]))
@@ -606,9 +641,14 @@ def shape(course):
             r = eg[e]
             own = int(r['own_k1'] if k1 else r['own'] or 0)
             steps = ', '.join('|'.join(sorted(s)) + ('?' if o else '') for s, o in r['steps'])
-            line = '  %s%s: %s (%s): %s; I3 %s at least %d min (%d%%)' % (
-                (name + ', ') if name else '', kind, e, r['status'], steps, ' and '.join(sorted(r['own_set'])),
-                int(own * bmin / 100 + 0.5), own)
+            day = int(r['own_day'] or 0)
+            if day:  # a run engine: the day floor binds each day, the run floor the whole run
+                floor = 'I3 %s at least %d min a day (%d%%), %d%% across the run' % (
+                    ' and '.join(sorted(r['own_set'])), int(day * bmin / 100 + 0.5), day, own)
+            else:
+                floor = 'I3 %s at least %d min (%d%%)' % (' and '.join(sorted(r['own_set'])),
+                                                         int(own * bmin / 100 + 0.5), own)
+            line = '  %s%s: %s (%s): %s; %s' % ((name + ', ') if name else '', kind, e, r['status'], steps, floor)
             if e == 'explicit':
                 s = share(bmin, band_of(meta.get('grade', '')))
                 line += '; Warm-up %d to %d, Teach and Together %d to %d, Partners at most %d' % (
@@ -656,6 +696,15 @@ def self_test():
     t('labels after a colon are allowed', role('Together: class data table') == 'Together' and role('Togetherness') is None)
     inv = [(5, 'Warm-up', ''), (5, 'Launch', 'Each child predicts. Show: jot.'), (25, 'Groups', ''),
            (5, 'On your own', 'their record'), (5, 'Exit ticket', ''), (5, 'Clean-up', '')]
+    six = [(5, 'Warm-up', ''), (8, 'Teach', ''), (10, 'Together', 'Show: boards. Check every board.'),
+           (20, 'On your own', ''), (7, 'Partners', ''), (10, 'Exit ticket', 'Hear the rotating six tell one fact.')]
+    t('an exit heard from six is named (I4)', any('only some' in x for x in check_block(six, 60, 'Understanding',
+                                                                                       'explicit', '4')))
+    six[-1] = (10, 'Exit ticket', 'Each child writes one fact on the slip; hear the rotating six.')
+    t('an exit every child writes passes', check_block(six, 60, 'Understanding', 'explicit', '4') == [])
+    sk = [(3, 'Warm-up', ''), (3, 'Teach', ''), (6, 'Together', 'Show: boards. Reteach if fewer than most are right.'),
+          (8, 'Partners', ''), (7, 'On your own', ''), (3, 'Exit ticket', 'Each child spells two words.')]
+    t('a 30-minute grade 4 skills block passes', check_block(sk, 30, 'Understanding', 'skills', '4') == [])
     t('an investigation day in a run passes at the day floor', check_block(inv, 50, 'Understanding', 'investigation',
                                                                             '3', in_run=True) == [])
     t('the same day outside a run misses the run floor', any('I3' in x for x in check_block(
