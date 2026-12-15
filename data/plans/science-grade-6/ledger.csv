@@ -317,7 +317,7 @@ science-grade-6,u01-2,,routine,dated change line beside original model,review of
 science-grade-6,u01-2,,investigation,"two-screen test: film, clear sample, plastic mirror and opaque card, bounce back and pass through",day 8,planned,
 science-grade-6,u01-2,,investigation,"paired readings by written procedure: baseline, reflected, transmitted, one off-line reading","day 9; front station, operators in turn",planned,
 science-grade-6,u01-2,,term,reflect: light bounces off a surface,review of science-grade-4 u06-1 day 95,planned,yes
-science-grade-6,u01-2,,term,transmit: light passes through a material,taught day 10,planned,yes
+science-grade-6,u01-2,,term,transmit: light passes through a material,"first taught day 9, reviewed day 10",planned,yes
 science-grade-6,u01-2,,term,absorb: the light's energy goes into the material and does not pass through,taught day 10; never found by subtracting readings,planned,yes
 science-grade-6,u01-2,,model,light-ray model gains two inputs at a viewing hole and material interactions,days 7 and 10,planned,
 science-grade-6,u01-2,,case,"E5 lunchroom window with film, kitchen lights dimmed",invented exit day 5,planned,
@@ -341,7 +341,7 @@ science-grade-6,u01-3,,case,"E12 wildlife hide, dark inside, bright meadow, film
 science-grade-6,u01-3,,case,"E13 Lena at a shaded shop window, faint shelves",invented exit day 13; unit plan field 4 shaded-window evidence,planned,
 science-grade-6,u01-3,,case,"E14 slanted beam into a tub of water from above, dotted perpendicular",invented exit day 14,planned,
 science-grade-6,u01-3,,case,item 3: clear plastic block with an oblique and a perpendicular ray,reserved for day 16 products; owned by section 1.3,planned,
-science-grade-6,u01-4,,case,E15 anchor explanation citing day 6 or 9 readings and receptors,exit day 15,planned,
+science-grade-6,u01-4,,case,E15 anchor explanation citing day 6 and 9 readings and receptors,exit day 15,planned,
 science-grade-6,u01-4,,case,printed critique sample explanation with no reading cited,day 15 practice; labeled a sample written for practice,planned,
 science-grade-6,u01-4,,case,"different transparent panel, recorded views under two lightings",day 16; withheld until then,planned,
 science-grade-6,u01-4,,case,E16 bus window at night and next morning,invented exit day 16,planned,
@@ -381,13 +381,13 @@ science-grade-6,u02-6,,investigation,"single cup against nested cups with card s
 science-grade-6,u02-6,,investigation,"cold-keeping cup prototype: three paired ten-minute trials, revised and retested",days 47 to 49; feeds E3,planned,
 science-grade-6,u02-6,,case,"class challenge: 100 mL chilled water, no more warming than the plain cup in ten minutes, two cups, three materials, 12 cm, $2 allowance","day 47 design constraints and invented allowance, 25 cents per supplied unit of material including cups",planned,
 science-grade-6,u02-6,,case,"exit E45: three windows, one pane, two panes with air gap, two panes with gap and shiny film (invented)",exit only,planned,
-science-grade-6,u02-6,,case,"exit E46: ice cream box on a warm shelf in a shaded van, metal, foam or solid plastic base pad (invented)",exit only,planned,
+science-grade-6,u02-6,,case,"exit E46: ice cream box on a warm shelf in a shaded van, three coded base pads with matched warming tests (invented)",exit only,planned,
 science-grade-6,u02-6,,case,"exit E47: garden club seed box, 25 degrees, 30 cm shelf, $3 (invented)",exit only,planned,
 science-grade-6,u02-6,,case,"exit E49: team spacer, revised rises 2, 3, 2 against 4, 5, 4 (invented)",exit only; unit plan field 5,planned,
 science-grade-6,u02-6,,material,"foil, card, tape and blunt scissors for the cup prototype","days 48 to 49, first handled in grade 6",planned,
 science-grade-6,u02-6,,model,"class system model: two cups with boundary and arrows, revised in a second color","review of science-grade-6 u02-1, planned only; three routes added day 46",planned,
 science-grade-6,u02-7,,model,"consensus transfer model: conduction, convection and absorbed light; containers slow transfer, never make cold",day 50; kept for unit 3,planned,
-science-grade-6,u02-7,,case,"speeding devices reasoned aloud: a thin metal pan, a fan",day 50; never built,planned,
+science-grade-6,u02-7,,case,speeding devices: a metal pan and a solar warmer,"day 50 pan launch and independent solar warmer absorption decision, invented for practice. No build.",planned,
 science-grade-6,u02-7,,case,E1: tile-drying rack and calibrated-source water and oil card (invented),end-of-unit item; never a practice case,planned,
 science-grade-6,u02-7,,case,E2: pouch warming 8 to 17 in water cooling 26 to 22; cart grid (invented),end-of-unit item,planned,
 science-grade-6,u02-7,,case,"E4: picnic carrier with shiny layer, foam wall and snap lid (invented)",end-of-unit item; day 50 exit is its first draft,planned,
@@ -401,12 +401,12 @@ science-grade-6,u06-1,,material,"card joint: two card bones, a paper fastener, t
 science-grade-6,u06-2,,term,cell: the smallest unit counted as alive; living things are made of one cell or many,first taught section 6.2; progression row s6-cells-body-systems,planned,yes
 science-grade-6,u06-2,,term,tissue: a group of similar cells,"section 6.2, days 143 and 146",planned,yes
 science-grade-6,u06-2,,term,magnification: how many times longer the image is than the specimen,day 141; ratio language from math days 19 to 39,planned,yes
-science-grade-6,u06-2,,term,"nerve: carries signals between receptors, the brain and muscles",days 144 and 145; no signal mechanism,planned,yes
+science-grade-6,u06-2,,term,"nerve: carries signals between receptors, the brain and muscles","carrier introduced day 140, extended on days 144 and 145. Day 13 two-arrow pathway planned only. No signal mechanism.",planned,yes
 science-grade-6,u06-2,,term,receptor,review of science-grade-6 u01-3 receptor (planned only); extended here to touch receptors in skin,planned,no
 science-grade-6,u06-2,,material,"light microscope and sealed prepared slides (plant stem, pond organism, varied tissue, nonliving)","first handled day 141; six borrowed, one per group of five; safety glasses",planned,
 science-grade-6,u06-2,,routine,"focusing order: lowest power, coarse then fine focus, center, higher power with fine focus only, record the power","modeled day 141; used 142, 147, 151, 153",planned,
 science-grade-6,u06-2,,routine,"cell comparison table: sample, power, what you see, sketch",day 142; becomes record P on 147,planned,
-science-grade-6,u06-3,,investigation,"comparative cell investigation (record P): one-celled, many-celled and never-living slides, two fields each with power and scale","day 147, finished 151; scored once after 152, reused on 155",planned,
+science-grade-6,u06-3,,investigation,"comparative cell investigation (record P): one-celled, many-celled and never-living slides, two fields each with power and scale","day 147 timed full, mixed or supplied fields labeled by source. Day 151 clarifies conflicts only. Score once after 152, reuse on 155.",planned,
 science-grade-6,u06-3,,term,"one-celled, many-celled, formerly living, never living",day 147,planned,yes
 science-grade-6,u06-3,,model,cell needs model: what cells need and how one-celled and many-celled organisms get it,days 151 and 152; boundary added 153,planned,
 science-grade-6,u06-3,,case,"item M packet: yeast, celery, dead leaf, glass bead, flawed hand-lens plan (invented)",day 148 check case; never reuse as practice,planned,
@@ -444,7 +444,7 @@ science-grade-6,u05-2,,case,invented volcano eruption-gap histogram and ground-s
 science-grade-6,u05-2,,routine,dated change line beside original model,"review of science-grade-6 u04-2, planned only; day 122",planned,
 science-grade-6,u05-3,,term,"criterion: what a design must do, said so it can be checked","review of science-grade-5 u06-2 day 103, a way to check the need is met, day 124",planned,yes
 science-grade-6,u05-3,,term,"constraint: a limit a design must stay inside (money, space, nature, people)","review of science-grade-5 u06-2 day 103, the familiar limit on a design, day 124",planned,yes
-science-grade-6,u05-3,,case,"Port Alder, invented harbor town for criteria, barrier trials, warning formats and needs cards",days 124 to 134,planned,
+science-grade-6,u05-3,,case,"Port Alder, invented harbor town for criteria, barrier trials, warning formats and needs cards","days 124 to 134, carry package A at 12 and B at 13 with road, route and coverage evidence",planned,
 science-grade-6,u05-3,,investigation,"foam barrier trials in the tray: straight vs curved, then overtopping trial and revision",days 125 to 126,planned,
 science-grade-6,u05-3,,model,"warning chain: detect, relay, warning center, community (detection is not warning)",day 127,planned,
 science-grade-6,u05-3,,case,"exits E124 Lark Village mud, E125 slanted vs two-row barrier, E126 Port Wren wall, E127 volcano system, E128 Hill Court, E129 river gauge and siren (invented for practice; exits only)",days 124 to 129,planned,
@@ -455,7 +455,7 @@ science-grade-6,u05-4,,term,noise: unwanted change added to a signal,day 130,pla
 science-grade-6,u05-4,,model,"consensus hazard system: forecast, detection, warning, protection, with cause arrows and a failure point",day 132,planned,
 science-grade-6,u05-4,,case,"exits E130 stronger noise sheet, E131 hilltop weather station, E132 Bay Street locked gate (invented for practice; exits only)",days 130 to 132,planned,
 science-grade-6,u05-5,,investigation,"local hazard placed on the consensus system from a printed map and records (fallback Cold Lake ice storms, invented for practice)",day 133,planned,
-science-grade-6,u05-5,,case,exits E133 Dry Ridge wildfire (alternate Low Meadow tornado) and E134 Marsh End alerts (invented for practice; exits only),days 133 to 134,planned,
+science-grade-6,u05-5,,case,exits E133 Dry Ridge wildfire (alternate Low Meadow tornado) and E134 Marsh End staffed daytime notices (invented for practice; exits only),days 133 to 134,planned,
 science-grade-6,u05-5,,case,Item 1 Reed Bay packet and Item 2 valley warning-message packet (invented for practice; assessment only; unit plan field 5),days 133 to 135,planned,
 science-grade-6,u01-1,,term,apparent brightness: how bright a source looks at the observer,"review of science-grade-5 u04-4 day 75, day 2 lamp comparison",planned,yes
 science-grade-6,u01-1,,model,spreading light paths deliver less to an equal receiving patch farther away,"review of science-grade-5 u04-4 day 75, same lamp on day 2",planned,
@@ -768,7 +768,7 @@ science-grade-6,u03-7,,case,matched ocean evaporation records and bare sea ice r
 science-grade-6,u03-7,,case,printed cool and salty underflow paths in separate trials,day 85 invented backup,planned,
 science-grade-6,u03-7,,case,E85 warm patch X and cooling patch Y,"withheld, invented for practice",planned,
 science-grade-6,u03-7,,term,ocean current: persistent flow of ocean water,day 86,planned,yes
-science-grade-6,u03-7,,term,rotation: Earth turning about its axis,day 86 effect on moving air and water,planned,yes
+science-grade-6,u03-7,,term,rotation: Earth turning about its axis,"review of science-grade-5 u04-2 day 67, spin recalled day 84. New use for deflection on days 84 and 86.",planned,yes
 science-grade-6,u03-7,,model,leaf vapor input through uptake and transpiration,"review of science-grade-6 u03-3, planned only, day 86 supply baseline again",planned,
 science-grade-6,u03-7,,case,basin current curving around land and releasing energy,day 86 invented map,planned,
 science-grade-6,u03-7,,case,E86 same-latitude coasts with currents of different warmth,"withheld, invented for practice",planned,
@@ -788,7 +788,7 @@ science-grade-6,u03-8,,model,paired rainforest systems with water paths and ener
 science-grade-6,u03-8,,routine,revise the original in another color after individual written feedback,"review of science-grade-6 u03-5, planned only, day 89",planned,
 science-grade-6,u03-8,,case,EP pond pressure and cooling record returned for revision,"review of science-grade-6 u03-5, planned only, same assessment draft, no new case",planned,
 science-grade-6,u03-8,,case,EF coastal passage forecast returned with the personal weather log,"review of science-grade-6 u03-7, planned only, same assessment draft, no new case",planned,
-science-grade-6,u03-8,,case,E89 forest with simultaneous ice and plant loss,"unscored, invented for practice",planned,
+science-grade-6,u03-8,,case,E89 forest with partial ice recovery and continued plant loss,"unscored, invented for practice",planned,
 science-grade-6,u04-1,,term,interaction: one system affects another,"review of science-grade-5 u05-1 day 85, land and water on day 94",planned,no
 science-grade-6,u04-1,,term,reservoir or store: a place where water is held,"review of science-grade-5 u05-3 day 92, ocean retrieval on day 94",planned,no
 science-grade-6,u04-1,,model,stability and change across different observation spans,"review of science-grade-2 u02-1 day 14, day 93 readiness response",planned,
@@ -880,7 +880,7 @@ science-grade-6,u05-4,,term,"message, signal, sender, receiver","review of scien
 science-grade-6,u05-4,,material,matched translucent noise overlays and saved message strips,130 one set per pair,planned,
 science-grade-6,u05-4,,routine,restore only distinguishable pulses and preserve every received copy,"130 mild overlays, 131 severe interference",planned,
 science-grade-6,u05-4,,text,original transmission and storage account with visual and trial evidence,"131, s05 field 10 signal sources, source to check",planned,
-science-grade-6,u05-4,,case,Port Alder relay argument and anchor subsystem failures,"131 to 132, invented variants, separate from Valley",planned,
+science-grade-6,u05-4,,case,Port Alder source checks and anchor link evidence,"131 to 132, invented variants, separate from Valley",planned,
 science-grade-6,u05-5,,routine,retain original and revise a supported choice in a second color,"review of science-grade-6 u03-8, planned only, 134 portfolio",planned,
 science-grade-6,u05-5,,routine,return written evidence cues without answers before independent revision,"review of science-grade-6 u04-5, planned only, 133 to 134 Valley",planned,
 science-grade-6,u05-5,,term,wetland: land covered or saturated by water for part of the year,"review of science-grade-5 u06-1 day 101, Reed Bay constraint",planned,no
@@ -932,7 +932,7 @@ science-grade-6,u06-3,,term,"sunlight supplies energy for plants to make food, n
 science-grade-6,u06-3,,routine,"fair test: keep the same, change one thing, watch one thing","review of science-grade-5 u02-1 day 21, compare growth conditions",planned,
 science-grade-6,u06-3,,text,Recovery and cell replacement diagrams,149 and 150 invented time series,planned,
 science-grade-6,u06-3,,text,Secondary Data for E. coli Grown on Agar with Different Nutrient Levels,"151 and 152, lesson 10 pages 93 to 94 transcribed observations only",planned,
-science-grade-6,u06-3,,case,pond algae light and temperature panels,"151 invented practice, qualitative fallback",planned,
+science-grade-6,u06-3,,case,pond algae light and temperature panels,"151 invented practice, qualitative fallback with a separate mineral nutrient comparison",planned,
 science-grade-6,u06-3,,case,"E147 whole soil organism, potato tissue and synthetic mineral chalk","invented for practice, exit only",planned,
 science-grade-6,u06-3,,case,E149 scraped plant stem at two times,"invented for practice, exit only",planned,
 science-grade-6,u06-3,,case,E150 tracked root tip cells,"invented for practice, exit only",planned,
