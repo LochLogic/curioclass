@@ -7,7 +7,7 @@ credit: ours
 ---
 # Pip's town plans (day 40)
 
-Said aloud to be invented. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. One copy for each pair; the same number of houses on each plan.
+Said aloud to be invented. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. One copy for each child; the same number of houses on each plan.
 
 ## Plan 1. The bare field edge
 
@@ -19,8 +19,8 @@ The same six houses are drawn inside the patch of trees, and the trees where the
 
 ## What happens
 
-Pairs mark what each plan changes (a crayon circle) and what it leaves standing (a tick). They count the trees left on each plan by touching each once, and say the last number. A rotating six says which plan they would pick, and why, from the picture.
+Scan predictions and trace what each footprint replaces. Children working alone mark what each plan changes (a crayon circle) and what it leaves standing (a tick). They count the trees left on each plan by touching each once, and say the last number. Each chooses and gives a picture reason. Compare in pairs and hear six during Share. Keep both plans for the day 41 comparison. Give two minutes for counts and one for observation versus liking.
 
 ## The small cup
 
-After the plans the teacher waters one class plant with a small cup, only when the soil is dry, because a pot holds only so much and the rest runs out. The children say what would waste water. No family or home is mentioned.
+In Together before independent counting, the teacher waters one class plant with a small cup, only when the soil is dry, because a pot holds only so much and the rest runs out. The children say what would waste water. No family or home is mentioned.

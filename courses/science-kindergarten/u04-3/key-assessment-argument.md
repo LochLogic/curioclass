@@ -7,6 +7,8 @@ credit: ours
 ---
 # Teacher key: Change sequences and the kite card (day 43)
 
+Six groups of five. Check each separate mat at each prompt. Use 45 seconds each for roots and animal, then 45 for the channel and route, including reading. Allow five six-second reasons including notes and 15 seconds to swap. Record C3c for every child. Return captions on day 44. No coaching. Preserve the first try separately from the revision. Score only after revision.
+
 Teacher only. Never print this page; it answers the printed piece [cards-assessment-argument](cards-assessment-argument.md).
 
 ## Card notes

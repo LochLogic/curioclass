@@ -7,6 +7,8 @@ credit: ours
 ---
 # Teacher key: Needs assessment panels (day 41)
 
+Six groups of five. Check each separate mat at each prompt. Each group has 135 seconds for the read-aloud and parallel responses, then five six-second meal comparisons including notes and 15 seconds to exchange mats. Record each N4b reason. Retain all responses for revision on day 43. No coaching. Preserve the first try separately from the revision. Score only after revision.
+
 Teacher only. Never print this page; it answers the printed piece [cards-assessment-needs](cards-assessment-needs.md).
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
