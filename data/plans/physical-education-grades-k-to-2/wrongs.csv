@@ -326,3 +326,20 @@ s05-P53-2,Steps while it is behind.,,,E,Pause in front and repeat.
 s05-P54-1,Waits for an assignment.,,,K,Give time to indicate either action.
 s05-P55-1,Leaves the spot instead of restarting.,,,x,Model stopping and resuming in place.
 s05-P56-1,Shows a tap that stops at contact as the finish.,,,A,Retry the motion beyond the tap.
+s06-X60,Hard wins.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X61,Chooses sitting still as the exercise.,,,A,Distinguish chosen stillness from active movement. Honor rest and access needs.
+s06-X62a,Picks hard to win the dance row.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X62b,Picks hard to win the walk row.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X63,I rolled it.,,,B,Contrast naming an action with noticing a body signal.
+s06-X64,I waved my arms.,,,B,Contrast naming an action with noticing a body signal.
+s06-E3a,Keeps moving until called again.,,,D,Stop unsafe travel immediately. Verify signal access before coding.
+s06-X65,Continues out after the stop.,,,D,Stop unsafe travel immediately. Verify signal access before coding.
+s06-E1,"Run, dance and sit still.",,,A,Distinguish chosen stillness from active movement. Honor rest and access needs.
+s06-E3b,Travels until a repeat.,,,D,Stop unsafe travel immediately. Verify signal access before coding.
+s06-E2a,Chooses hard for the best grade on the walk.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-E2b,Chooses hard for the best grade on the dance.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-E2c,I danced.,,,B,Contrast naming an action with noticing a body signal.
+s06-X67a,Shows rest as the active choice.,,,A,Distinguish chosen stillness from active movement. Honor rest and access needs.
+s06-X67b,Shows only the steps.,,,B,Contrast naming an action with noticing a body signal.
+s06-X67c,Chooses hard to win.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X67d,Continues after the call.,,,D,Stop unsafe travel immediately. Verify signal access before coding.

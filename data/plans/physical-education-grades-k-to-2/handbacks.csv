@@ -148,3 +148,20 @@ from_day,to_day,what,where,minutes,error,note
 59,60,s05-X59d,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
 59,60,s05-X59e,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
 59,60,s05-X59f,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+60,61,s06-X60,Warm-up,1,,Six ten-second private cues during movement. Everyone retries.
+61,62,s06-X61,Warm-up,1,,Six ten-second private cues during movement. Everyone retries.
+62,63,s06-X62a,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Share the minute across both rows. If 63 drops return on 64.
+62,63,s06-X62b,Warm-up,0,,Six ten-second private cues during movement. Everyone retries. Share the minute across both rows. If 63 drops return on 64.
+63,64,s06-X63,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Offer another comparison for no change.
+64,65,s06-X64,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Revisit after fresh movement.
+65,67,s06-E3a,Groups,3,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+65,66,s06-X65,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Use the first minute of the five-minute stop review.
+66,67,s06-E1,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E3b,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E2a,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E2b,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E2c,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+67,68,s06-X67a,Warm-up,1,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
+67,68,s06-X67b,Warm-up,0,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
+67,68,s06-X67c,Warm-up,0,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
+67,68,s06-X67d,Warm-up,0,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
