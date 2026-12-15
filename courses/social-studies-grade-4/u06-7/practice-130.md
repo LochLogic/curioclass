@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Show each recalled capital. Check each row and its region. Work alone before comparing.
+
 Check the five retrieval state/capital pairs against the atlas.
 
 ________________________________________________

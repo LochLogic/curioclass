@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Read aloud. Each card is 50 words or fewer. Pairs sort the word cards into two columns: needs and conditions.
+Read aloud. Each card is 50 words or fewer. Show your hare links. Sort words with a partner. Revise your own drawing.
 
 ## Hare card
 
@@ -22,7 +22,7 @@ A polar bear lives on the coast of the tundra. Its main food is seals. It hunts 
 
 ## Rainforest tree frog card
 
-A rainforest tree frog needs warm, wet air all year. It never meets freezing weather. The winter tundra freezes.
+A red-eyed tree frog from the rainforest needs warm, wet air all year. It never meets freezing weather. The winter tundra freezes.
 
 ## Wood frog card
 

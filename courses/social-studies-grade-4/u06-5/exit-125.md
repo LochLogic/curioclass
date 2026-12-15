@@ -9,11 +9,13 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone.
+
 Complete the mechanic and farm specialization, sales and purchases table.
 
 Write in the source sheet's table.
 
-The mechanic ranks saving first, a notebook second and a snack third, and chooses saving. Name the opportunity cost.
+Using the ranking, name the mechanic's opportunity cost of saving.
 
 ________________________________________________
 
