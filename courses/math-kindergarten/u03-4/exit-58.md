@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Trace the flag as you name it.
+teacher_note: Read the question aloud. Collect each child’s own slip. Prepare silently, then give the name or sign privately as you point to your marks. Trace the flag first.
 ---
 # Day 58 picture
 

@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Draw in the empty box.
+teacher_note: Read the question aloud. Collect each child’s own slip. Give this cue. Draw in the empty box.
 ---
 # Day 57 frame
 
