@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-1
 unit: 6.2
 version: draft, not yet taught
@@ -7,22 +8,34 @@ credit: ours
 ---
 # Exit cards, days 52, 53 and 55
 
-Keep these out of sight until each day's exit. Say "this is invented for practice" first, except for the child's own record on day 55. Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Every card is a schematic and supplies no result. Every child touches a card or says yes or no; the teacher hears a rotating six, 20 seconds each, and writes who on the record sheet. None shows a repair card, the trial cards or the day 54 pieces. Keys and wrong answers are in key-cards-exits-52-55.md (teacher only, never printed for children).
+Keep these teacher directions separate from children's choices. Before class draw the scenes below on scrap cards in the order given. Make one numbered set per child. Reveal one prompt at a time only at the exit. Read the words in quotes aloud. Everyone chooses privately, then shows together. Scan the whole class before the next prompt. Use the separate teacher key.
 
-## Day 52 (items s06-X52a and s06-X52b)
+## Day 52
 
-**X52a.** Pip the puppet holding a clapper made of two wooden blocks, and one finished trial: the sender's card and the friend's matching mark. Pip's speech line, read once: it will work every time. Spoken: "Is Pip sure yet? Say yes or no."
+**X52a.** Everyone answers quietly with a thumb up for yes or down for no, then says and acts out the next step.
 
-**X52b.** Two records. The first: a clapper, two boxes, the friend's mark matching the sender's card in both. The second: a rattle can, two boxes, a match in the first and a miss in the second. Spoken: "Touch the record that gives a reason to depend on the device."
+"Invented for practice. Pip tries a new clapper, made of two wooden blocks, once. The friend marks the right card. Pip says, it will work every time. Is Pip sure yet? Say yes or no."
 
-## Day 53 (items s06-X53a and s06-X53b)
+**X52b.** Draw both records. All signal a record, then say and show the number of matches.
 
-**X53a.** Shown after the X53b trial record card has been read aloud. A card: a friend sitting behind a cardboard wall, a helper on the other side. Spoken: "A helper must tell the friend the paint is dry. The record shows what got through the wall. Draw a device that could get the message to the friend." Each child draws in the exit box on side 1 of the student page.
+"Invented for practice. Two pictured records. The first record is a clapper: the friend's mark matched the sender's card twice. The second record is a rattle can: the friend's mark matched once and missed once. Touch the record that gives a reason to depend on the device."
 
-**X53b.** A trial record card, shown first and read aloud: two rows. Lamp blink behind the wall: the friend marked nothing. Drum tap behind the wall: the friend marked the right picture. Spoken: "Touch the row of the record that tells you your device should work."
+## Day 53
 
-## Day 55 (items s06-X55a and s06-X55b)
+**X53a.** First show the two rows. Read aloud, "Behind the wall, the lamp blink got no mark. The drum tap got the right picture." Read the slip aloud. Each child draws on their own half sheet.
 
-**X55a.** A pictured failed trial: a flap light aimed up at the ceiling, not at the low card by the friend, and the friend's mark not matching the sender's card. Three cards: a hand aiming the light down at the low card; a child with an open mouth shouting; a different message card. Spoken: "Touch the step to fix."
+"Invented for practice. A friend sits behind a cardboard wall. Draw the friend and a device to tell them the paint is dry."
 
-**X55b.** The child's own trial record. Spoken: "Point to the step you repaired, and then to what the friend marked after." No card is shown. The practice message is new, one long then one quick, drawn as a long dash and a short dash, and was not used on days 48 to 54. The child sends it once after their own repair. Apply only the letter that matches the claim the child makes (A, C, D or F); other answers are recorded in plain words.
+**X53b.** Return to the same rows. Everyone touches one, shows its number and acts out what got through.
+
+"Invented for practice. A trial record card, read aloud before the drawing, shows the cardboard wall in two rows. The lamp blink: the friend marked nothing. The drum tap: the friend marked the right picture. Touch the row of the record that tells you your device should work."
+
+## Day 55
+
+**X55a.** Draw the failed send and three fixes. Everyone signals one.
+
+"Invented for practice. A pictured trial failed. The flap light was aimed up at the ceiling, not at the low card by the friend, and the friend marked a different card. The first picture: aim the light down at the low card. The second picture: shout louder. The third picture: change the message. Touch the step to fix."
+
+**X55b.** Use each child's actual record. Everyone holds it up with a finger on each place and indicates whose report it is.
+
+"Look at your own trial record from today. Point to the step you repaired, and then to what the friend marked after."
