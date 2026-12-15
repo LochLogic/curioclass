@@ -46,3 +46,5 @@ Two sides, for printing letters on lines. Print the date beside each group when 
 | Z | z | ______ |
 
 Each cell has a lined space to print in. Name: ______
+
+A to F on day 26. G to M on day 27. N to T on day 28. U to Z on day 29. Try the circled letter again on day 30. Keep day 31 for missing forms.

@@ -7,4 +7,4 @@ credit: ours
 ---
 # Day 4 kitchen sort cards
 
-Six picture cards: ladle, rolling pin, funnel, dough, soup, oil. Two hoops are drawn on paper: "tools" and "not tools". Pairs sort the cards and say one use for each tool. Print "from the article, Tools in the Kitchen" in small letters on the back of each card.
+Six picture cards: ladle, rolling pin, funnel, dough, soup, oil. Two hoops are drawn on paper: "tools" and "not tools". Sort along with the class. Mark which does the work, the ladle or the soup. Print "from the article, Tools in the Kitchen" in small letters on the back of each card.

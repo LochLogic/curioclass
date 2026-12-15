@@ -5,22 +5,22 @@ unit: 1.6
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 25 and 26
+# Topic exit cards
 
-Say aloud each time: "This card is made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud. Every child points to or marks a picture; you hear the day's rotating six. The day 27 exit uses the hoe paragraph of Tools on the Farm, not a card.
+Read only the prompt. Keep these directions in your hand. Give each child the named picture or strip without the key. Mark invented cases “invented for practice”. Present the new case only at the exit. Follow the timing on the day page and record each response privately.
 
-## Day 25 card (s01-X25, W.1.2)
+## Day 25 (s01-X25)
 
-Read aloud: "A deep box holds our counters. A flat sheet lets them slide off." Show three pictures. Ask: "Which change would stop the counters sliding off?"
+This card is invented for practice. Read aloud: "A deep box holds our counters. A flat sheet lets them slide off." Show three pictures: a sheet with a raised edge; a longer sheet; a bluer sheet. Ask: "Which change would stop the counters sliding off?" Every child points and holds the choice.
 
-**Pictures:** (1) a sheet with a raised edge, counters on it; (2) a longer flat sheet; (3) a bluer flat sheet.
+Three sheets with counters. One has a raised edge, one is longer and one is bluer.
 
-**Right answer:** The sheet with the raised edge. A child who gives a reason: the edge stops them.
+## Day 26 (s01-X26)
 
-## Day 26 card (s01-X26, W.1.2)
+This card is invented for practice. Read aloud: "Our paper bin holds our books. Its sides are tall, so a hand cannot reach in." A partner points at the bin and asks, "Which part stops my hand?" Ask: "Answer your partner: change that part so a hand can take a book out. What do you change?" Every child answers individually.
 
-Read aloud: "Our paper bin holds our books. Its sides are tall, so a hand cannot reach in." A partner points at the bin and asks, "Which part stops my hand?" Ask: "Answer your partner: change that part so a hand can take a book out. What do you change?" Children draw or point to the change.
+Tall paper bin with books and a hand above it.
 
-**Picture:** a paper bin with tall sides, books inside, and a hand above it.
+## Day 27 (s01-X27v2)
 
-**Right answer:** A change to the sides that lets a hand reach in: lower the sides, or open the front or top.
+Reread the hoe paragraph of Tools on the Farm and show the article picture. Ask: "What fact explains how the long handle helps?" Every child answers individually.
