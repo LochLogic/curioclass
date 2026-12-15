@@ -13,7 +13,19 @@ Days 60 to 62 rehearse a short science talk in threes, check the sky-pattern con
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and the work; the foundations block holds oral sound work, letters and sounds, a rotation of small groups and a short record. Every exit is spoken to you: you read the card aloud, the child points, sorts, draws or speaks, and you hear the day's six children. A child outside the six is "not yet heard", never "missed". A child may pass at any time. Day 61 is run on a score grid: the detail, the idea and feeling, and the sentence are marked separately.
+Plan for 30 children and one adult. Give each child a copy of the choices and scrap paper for a board. Read the prompts aloud. For public talk a child can pass. Keep the keys and individual records private.
+
+Each day has 60 minutes of Topic and 60 of Foundations.
+
+In each Warm-up take a visible response from everyone. Use one repair of at most five minutes. Check all signals during guided work. If a choice is missed, return to the clue, model once and check again before independent work. During a check collect each child's evidence without modeling. Save feedback for the response.
+
+| Day | Topic response before independent work | Topic finish | Foundations finish |
+|---|---|---|---|
+| 60 | try it on the signal | 9 min, 30 private turns of 12 seconds, marks included | 5 min, dictation |
+| 61 | independent check | oral rotation, 24 min | 5 min, dictation |
+| 62 | cards | 20 min, 30 private turns of 20 seconds, marks included | 5 min, dictation |
+
+In Foundations, scan every spelling board and remap a missed sound before the next blend. Collect a line from every station. In dictation, collect each child's independent writing. Treat check-day closing practice separately from the scored sample. Use the spelling evidence to choose the next groups.
 
 ## The ideas, at an adult's level
 

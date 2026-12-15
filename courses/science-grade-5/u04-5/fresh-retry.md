@@ -9,8 +9,7 @@ credit: All ours.
 
 # Day 81 held fresh retry
 
-Teacher cutting master. Give one assigned route after repair, fifteen independent minutes.
-Collect thirty papers. Return private notes after class on 81. Scores stay unchanged.
+On your own. Work on one assigned case for fifteen minutes. Return your paper before the exit ticket.
 
 ## Gravity
 

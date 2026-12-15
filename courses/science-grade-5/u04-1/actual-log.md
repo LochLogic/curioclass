@@ -9,7 +9,7 @@ credit: All ours.
 
 # Actual observation log
 
-Keep supplied records separately. Missing readings stay marked missing.
+Complete your own log after the demonstration. Keep supplied records separately. Missing readings stay marked missing.
 
 Date: ______ Creator: ______ Instrument/step: ______
 

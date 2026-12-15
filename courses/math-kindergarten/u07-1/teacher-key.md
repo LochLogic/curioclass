@@ -10,6 +10,8 @@ credit: All ours.
 
 Before class only; keep private. Read child print aloud. Scale: shown, shown with help, not yet seen. Record heard words separately from paper; never infer a missing spoken component. Every quantity and scene here is invented for practice.
 
+Check every repaired join and whole count, the two unmatched pieces, then the reach of each story question. Rebuild a missed link before independent work.
+
 ## s07-F120-count
 
 Correct this supplied count.
@@ -280,7 +282,7 @@ Ask a joining story question about this sign.
 
 Answer: An answerable joining story question using both pictured groups, five triangles and two squares, with the whole unknown. Either group may be first. A question counting only one group does not show the addition-story goal.
 
-Say that one person joins both groups and the question is about the whole. Hear the child’s own question through speech, signing or usual communication. Take children 1 to 3 on 122, then six daily on 123 to 126 and 28 to 30 on 127. Allow 45 seconds each. Record exact words before looking at the saved answer. Do not infer a question from marks. Give private feedback on both responses together the next day.
+Say that one person joins both groups and the question is about the whole. Each child whispers or signs a joining question and gestures its action and unknown on the sign. Scan every gesture before the solution. Record exact questions privately on the full roster. Never infer a question from the answer. Hear the child’s own question through speech, signing or usual communication. Take children 1 to 3 on 122, then six daily on 123 to 126 and 28 to 30 on 127. Allow 45 seconds each. Record exact words before looking at the saved answer. Give private feedback on both responses together the next day.
 
 Shown: Rin has two square pieces. Rin adds five triangle pieces. How many pieces does Rin have now? | Not yet seen: Asks only how many squares there are, without a joining story; describe the response without inferring error I.
 

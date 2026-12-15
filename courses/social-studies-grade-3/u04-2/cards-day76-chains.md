@@ -13,4 +13,4 @@ Each says only what its page says. Where a page is silent, the child writes "the
 
 **Penobscot River.** The Penobscot Nation's own lessons call the river the heart of Penobscot culture. For thousands of years the Penobscots have relied on Maine's rivers for food, drinking water and travel. Credit: the Penobscot Nation's own pages.
 
-The frame, said aloud: "People ______ (practice), so they lived near ______ (feature)."
+Show the river evidence one box at a time. Use the shore card alone. "People ______ (practice), so they lived near ______ (feature)."

@@ -5,6 +5,7 @@ unit: 6.3
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Read each prompt separately before centers. During On your own give every child eight private minutes on this sheet. Pause around conference calls. Return written feedback for revision tomorrow.
 ---
 # Teen record 115
 

@@ -11,7 +11,7 @@ Name ______________________
 
 Put a finger on the card for each row. Write a word or draw a picture or a short label.
 
-| | Japan | Saudi Arabia | Which card? Write its name. |
+| | Japan | Saudi Arabia | Source cards (initials) |
 |---|---|---|---|
 | History | &nbsp; | &nbsp; | &nbsp; |
 | Culture | &nbsp; | &nbsp; | &nbsp; |
@@ -20,4 +20,12 @@ Put a finger on the card for each row. Write a word or draw a picture or a short
 
 Made by ______________________ , when ______________________ .
 
-This chart is a draft. The teacher writes a cue on each chart; it comes back on day 52, and you revise it on day 54.
+Keep the first answers. Read the note on day 52.
+
+Feedback on history ___ culture ___ language ___ government ___
+
+Day 54. My row ______________________
+
+My change ______________________________
+
+My evidence ______________________

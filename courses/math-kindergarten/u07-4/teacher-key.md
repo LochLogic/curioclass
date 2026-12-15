@@ -10,6 +10,8 @@ credit: All ours.
 
 Before class only; keep private. Read child print aloud. Scale: shown, shown with help, not yet seen. Record heard words separately from paper; never infer a missing spoken component. Every quantity and scene here is invented for practice.
 
+Check every direction arrow, face trace, marker and feature correction in Together. Repeat with the model before independent work. Days 131 to 133 use one slip per child. Its second response area is the Exit box. Preserve the full conference roster separately from the class exit.
+
 ## s07-K130-name
 
 Correct this label on the classroom block.
@@ -136,7 +138,7 @@ Tell the shape of the arrowed object.
 
 Answer: Cone.
 
-Hear 25 to 27 on day 130. Finish first oral turns privately on 131 to 133. Return the linked paper and both spoken records together the next day after both responses. Keep the fixed front view.
+Everyone names the shape quietly or signs and shows its form with hands. Hear 25 to 27 on day 130 at 30 seconds each. Finish individual records privately on 131 to 133. Return the linked paper and both spoken records together the next day after both responses. Keep the fixed front view.
 
 Shown: Cone. | Not yet seen: Triangle.
 
@@ -148,7 +150,7 @@ Tell where it is compared with the container.
 
 Answer: Behind the container, from fixed front view.
 
-Hear 28 to 30 on day 130. Finish first oral turns privately on 131 to 133. Return the linked paper and both spoken records together the next day after both responses. Keep the fixed front view.
+Everyone says the position quietly or signs and shows it with hands. Hear 28 to 30 on day 130 at 30 seconds each. Finish individual records privately on 131 to 133. Return the linked paper and both spoken records together the next day after both responses. Keep the fixed front view.
 
 Shown: Behind the container. | Not yet seen: In front of the container.
 
@@ -604,7 +606,7 @@ Join pictures with the same shape.
 
 Answer: A-G cubes; C-F spheres; D-H cylinders; B-E cones.
 
-First six children: four preparation minutes on 130. Remaining twenty-four: four Connected work minutes on 131. Pairing shows matching only. Naming cards are a separate held case. Return feedback next day, revise later, close 134.
+First six children: four preparation minutes on 130. Remaining twenty-four: four minutes of On your own on 131. Pairing shows matching only. Naming cards are a separate held case. Return feedback the day after the final conference, revise, then close eligible records on 134.
 
 Shown: Joins four correct pairs. | Not yet seen: Joins cone to cylinder by pose.
 
@@ -616,7 +618,7 @@ Pair one. Name this shape.
 
 Answer: Cube.
 
-Indicate only pair 1 on naming-cards-127.md and both matching models. One 45-second ask, never a collective list. Children 1 to 10 on day 127, 11 to 20 on 128, 21 to 30 on 129; cube and sphere take seventeen minutes including reset in Connected work twelve and Counting centers five. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
+Indicate only pair 1 on naming-cards-127.md and both matching models. One 45-second ask, never a collective list. Children 1 to 10 on day 127, 11 to 20 on 128, 21 to 30 on 129; cube and sphere take seventeen minutes including reset during On your own, twelve for the first seven children and five for the last three. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
 
 Shown: Cube. | Not yet seen: Uses a flat shape name for the whole solid.
 
@@ -628,7 +630,7 @@ Pair two. Name this shape.
 
 Answer: Sphere.
 
-Indicate only pair 2 on naming-cards-127.md and both matching models. One 45-second ask, never a collective list. Children 1 to 10 on day 127, 11 to 20 on 128, 21 to 30 on 129; cube and sphere take seventeen minutes including reset in Connected work twelve and Counting centers five. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
+Indicate only pair 2 on naming-cards-127.md and both matching models. One 45-second ask, never a collective list. Children 1 to 10 on day 127, 11 to 20 on 128, 21 to 30 on 129; cube and sphere take seventeen minutes including reset during On your own, twelve for the first seven children and five for the last three. Record exact words. Return written picture feedback next day; revise before closing the record on 134.
 
 Shown: Sphere. | Not yet seen: Uses a flat shape name for the whole solid.
 

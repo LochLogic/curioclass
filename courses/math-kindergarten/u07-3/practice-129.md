@@ -5,6 +5,7 @@ unit: 7.3
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. After the class checks the square, complete the separate oblong frame alone.
 ---
 # Practice 129
 

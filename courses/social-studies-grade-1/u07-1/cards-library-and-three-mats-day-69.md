@@ -15,7 +15,7 @@ Say aloud: "Every person on these cards is made up." Print "invented for practic
 2. **Bea** reads a story to little children at the library.
 3. **Cy** rolls the returns cart at the library.
 
-Children point and say who helps and what they do. No route is named yet.
+In the Warm-up each child signals who helps and shows how to listen. During Together number the mats in printed order. Check every signal before reading the next case.
 
 ## Three mats (large paper, a picture and three words each)
 
@@ -32,13 +32,13 @@ Teaching sentences, read aloud: Ari was born here and is a citizen from birth. B
 
 All three people have them, and all three belong. Say which "right" you mean every time: "the right a person has", never the right side.
 
-## Six sort cards for the pairs (new people, each card one actor)
+## Six sort cards for each child (new people, each card one actor)
 
-Each card is read aloud and placed on a mat. Two for each mat, shuffled:
+Read aloud. Each child sorts alone before comparing with a partner. Two for each mat, shuffled:
 
 - **Dee** was born here. Dee helps at the school fair.
 - **Teo** followed the steps the law sets, as an adult, and became a citizen. Teo sweeps the hall after the play.
-- **Uma** lives here, goes to our public school and is not a citizen. Uma helps carry the paint.
+- **Jo** lives here, goes to our public school and is not a citizen. Jo helps carry the paint.
 - **Lia** was born here. Lia reads to a younger child.
 - **Joss** followed the steps the law sets, as an adult, and became a citizen. Joss waters the window plants.
 - **Rafa** lives here, goes to our public school and is not a citizen. Rafa holds the door.
