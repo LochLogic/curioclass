@@ -194,3 +194,29 @@ s03-P19-1,Step across on the turn.,,,D,Unscored practice. Check the cue before i
 s03-P19-2,Two up and only one across.,,,x,Unscored practice. Check the cue before interpreting the response.
 s03-P20-1,Give the address.,,,x,Unscored practice. Check the cue before interpreting the response.
 s03-P22-1,Name only the hand shape.,,,F,Unscored practice. Check the cue before interpreting the response.
+s04-X23,"More drums, fewer bells.",,,D,Do not charge a carried error twice.
+s04-X24,Is rain the best weather?,,,A,Do not charge a carried error twice.
+s04-X25,Use the pretty paper because I like it.,,,E,Do not charge a carried error twice.
+s04-X25,Count chairs.,,,G,Do not charge a carried error twice.
+s04-P26-1,An owl mark under frog.,,,B,Do not charge a carried error twice.
+s04-P26-1,No mark for the frog.,,,C,Do not charge a carried error twice.
+s04-P26-1,Count the final fox twice.,,,F,Do not charge a carried error twice.
+s04-X26,Fox on the complete graph.,,,D,Do not charge a carried error twice.
+s04-X26,"Owl because I like it, with frog alone lowest.",,,E,Do not charge a carried error twice.
+s04-E2a,A sponge under brushes.,,,B,Do not charge a carried error twice.
+s04-E2a,Leave out the roller.,,,C,Do not charge a carried error twice.
+s04-E2b,Circle roller on a correct mat.,,,D,Do not charge a carried error twice.
+s04-E2c,Circle brushes on the separate mat.,,,D,Do not charge a carried error twice.
+s04-E3a,Circle garden because two is more than four.,,,D,Do not charge a carried error twice.
+s04-E4a,Top.,,,x,Check the step with a fresh strip. Use u03-1 C only for a finish given without intermediate positions.
+s04-E4b,Middle from a middle start.,,,x,Check the step with a fresh strip. Use u03-1 C only for a finish given without intermediate positions.
+s04-E4c,Slide off the square on the turn.,,,x,Use u03-1 D only if confirmed. Do not charge a carried error twice.
+s04-E4d,Leave a final dot at bottom but circle middle after sliding on the turn.,,,x,Use u03-1 D only if confirmed. Do not charge a carried error twice.
+s04-E5,Circle the second card.,,,x,Use u03-1 E only if confirmed. Do not charge a carried error twice.
+s04-E6,"Right turn, forward, forward.",,,x,Use u03-1 A only if confirmed. Do not charge a carried error twice.
+s04-E7,Recognize return but circle filling.,,,x,Use u03-1 K only if confirmed. Do not charge a carried error twice.
+s04-E8,Public mat.,,,x,Use u01-1 F only if confirmed. Do not charge a carried error twice.
+s04-E1,Which book is best?,,,A,Do not charge a carried error twice.
+s04-E3b,I like trains.,,,E,Do not charge a carried error twice.
+s04-E3b,Two garden votes beat four train votes.,,,D,Do not charge a carried error twice.
+s04-E2g,Leave the roller behind.,,,C,Record once across the tray tasks.

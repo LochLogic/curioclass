@@ -24,3 +24,15 @@ EK-PRO-PD-04,route,create,Order commands for a goal and demonstrate their effect
 EK-PRO-RD-06,steps,describe,Show each successive action or position,3,3.1
 EK-PRO-RD-06,finish,describe,Show the final position,3,3.1
 EK-PRO-TR-07,first,identify,Find the first departure from the plan,3,3.1
+EK-DAT-DI-09,ask,pose,Ask a concrete question that counting can answer,4,4.1
+EK-DAT-DI-09,collect,collect,Gather one answer at a time,4,4.1
+EK-DAT-DC-08,group,record,Record each answer once with its matching picture,4,4.1
+EK-DAT-DC-08,compare,compare,Read the groups by count,4,4.1
+EK-DAT-IM-10,choice,decide,Choose by the agreed count rule,4,4.1
+EK-DAT-IM-10,reason,compare,Support a decision with counts,4,4.1
+EK-PRO-RD-06,steps,describe,Track successive positions,4,4.1
+EK-PRO-RD-06,finish,describe,Show the final position,4,4.1
+EK-PRO-TR-07,first,identify,Find the first wrong command,4,4.1
+EK-PRO-PD-04,route,create,Build a three-command route,4,4.1
+EK-PRO-VD-05,action,identify,Connect a sign with an action,4,4.1
+EK-SYS-SE-12,sort,differentiate,Sort a pretend detail by privacy,4,4.1
