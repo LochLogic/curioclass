@@ -7,7 +7,7 @@ credit: ours
 ---
 # Feature pack: eight cards (day 19 exit, spoken part)
 
-One card for each feature, face down. The child draws one card at the class globe. Each card shows a small drawing, the feature's name and its sign from the key. Credit line on every card: Drawing by Curio Class.
+One card for each feature, face down. Draw one card for the class. Everyone points on a new personal globe view and signals the kind. Each card shows a small drawing, the feature's name and its sign from the key. Credit line on every card: Drawing by Curio Class.
 
 | Card | Drawing | Name | Sign |
 |---|---|---|---|
@@ -20,6 +20,6 @@ One card for each feature, face down. The child draws one card at the class glob
 | 7 | a ring of coral under blue water | the Great Barrier Reef | ring |
 | 8 | a white plain of ice | the Antarctic ice sheet | white hatching |
 
-## Key (teacher)
+## Locations for the teacher only
 
 Place on the globe: the Alps in central Europe; the Danube across central and southeastern Europe; the Sahara across northern Africa; the Nile in northeastern Africa; the Himalayas in southern Asia; the Outback in the interior of Australia; the Great Barrier Reef off northeastern Australia; the ice sheet covering Antarctica. Kind: land for the Alps, the Sahara, the Himalayas and the Outback; water for the Danube, the Nile and the Reef; ice for the ice sheet.

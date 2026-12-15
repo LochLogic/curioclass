@@ -5,6 +5,7 @@ unit: 3.4
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check every added edge. Overlay the frame for loose ends. Use the student page once. Keep the exit covered.
 ---
 # Day 57 practice
 

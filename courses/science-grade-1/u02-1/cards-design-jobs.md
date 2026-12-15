@@ -17,9 +17,9 @@ Each example is a pair: a part's shape card and a job card, with the word **shap
 3. **Overlapping feathers and keeping rain out.** A bird's feathers laid in rows like roof tiles. The job card shows rain sliding off a covered doorway.
 4. **A hare's wide ear and detecting.** A tall, wide ear turned toward a sound. The job card shows a person listening from behind a wall, and the teacher's paper ear cone, held up and never put to an ear or mouth. Its sound test is for a later unit.
 
-## The match sets (six sets, one for each group of five)
+## The match sets (one set per child)
 
-Each set holds **four job cards and eight part cards.** Groups match each job to the part whose shape could do it, and draw one arrow from the shape to the job.
+Each set holds **four job cards and eight part cards.** In ten trios, rotate caller, matcher and checker. Each child lays all four pairs, then mixes and matches again alone and draws one arrow on the page.
 
 **Job cards.** hold on to a thin pole; push through water; dig into soil; stick to rough cloth.
 
@@ -33,4 +33,4 @@ Each set holds **four job cards and eight part cards.** Groups match each job to
 
 **Spoken:** "Which part's shape could do this job? Draw one arrow from its shape to the job." The key is in key-cards-design-jobs.md.
 
-The held-back day 15 exit uses a different job (keep a small paper tool safe in a bag) and a different part (a beetle's hard wing cover), so neither the job nor the wing cover is on these sets.
+Keep the new seed and paper ball hidden until the exit.

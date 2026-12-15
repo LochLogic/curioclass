@@ -4,6 +4,7 @@ course: social-studies-grade-4
 unit: 2.5
 version: draft 2, not ready, not yet taught
 credit: ours
+teacher_note: Use this slip only. Keep any accompanying source visible. Collect one independent response from every child at the end.
 ---
 # Day 34 exit ticket
 

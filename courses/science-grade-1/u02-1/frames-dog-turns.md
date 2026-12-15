@@ -7,7 +7,7 @@ credit: ours
 ---
 # A dog turns toward a voice (day 14)
 
-Four dated frames, printed one set for each group of five and one large for the teacher. Say aloud before you show them: "These pictures are invented for practice. A real dog is not in our room." If an adult has recorded a real pet dog turning toward its owner's usual voice, with the owner's permission, and the dated frames, timing and context are on file, use those frames in the same four places and keep the captions below. Never startle or handle an animal for a picture.
+Four dated frames, printed one set for each child and one large for the teacher. Say aloud before you show them: "These pictures are invented for practice. A real dog is not in our room." If an adult has recorded a real pet dog turning toward its owner's usual voice, with the owner's permission, and the dated frames, timing and context are on file, describe only the events actually recorded and identify them as real. Use the invented sequence for the card task. Never startle or handle an animal for a picture.
 
 Plain black line drawings on white, thick lines, no shading, no brand names. One actor: the dog, a medium dog with floppy ears, lying on a kitchen doorway rug. The owner is never drawn: a speech mark with no words comes from the kitchen at the edge of the page. Each frame has a clock picture.
 

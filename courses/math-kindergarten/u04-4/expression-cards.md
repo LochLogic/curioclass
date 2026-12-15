@@ -5,6 +5,7 @@ unit: 4.4
 stretch: 4
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Show only today’s practice cards. Lay them flat for independent checks. Clear every example before assessment work or an exit.
 ---
 # Practice cards
 

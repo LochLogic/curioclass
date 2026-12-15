@@ -14,9 +14,11 @@ Use the original crank drawing and class question board. Add evidence labels fro
 
 Evidence for an arrow: __________________________________
 
+With a partner, check the separate resource branch.
+
 Resource label: __________________________________
 
-Environmental-effect label: __________________________________
+Environmental effect and source: __________________________________
 
 Question still unanswered: __________________________________
 

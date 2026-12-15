@@ -22,4 +22,4 @@ Four entries, in alphabetical order.
 - **return** (verb): to bring something back.
 - **route** (noun): the path a person or vehicle follows.
 
-Say aloud: "Find the word, read every sense, choose the one that fits the sentence."
+Read back: "Find the word, read every sense, choose the one that fits the sentence."

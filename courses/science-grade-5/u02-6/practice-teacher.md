@@ -8,7 +8,7 @@ credit: All ours.
 
 # Component practice answer keys
 
-Teacher only. Print separately from student sheets.
+Teacher only. Check one assigned letter per round. Use the separate retry key before returning written feedback today.
 
 ## s02-P41-1
 

@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Draw the badge at the second folder from the arrow.
+teacher_note: Read the question aloud. Collect each child’s own slip. Give this cue. Draw the badge at the second folder from the arrow.
 ---
 # Day 45 picture
 

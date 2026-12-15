@@ -1,80 +1,80 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-R1,Return,10,H,"the library volunteer card, ten minutes, for H heard on the Jo page and on E1; whole class if more than a third missed, otherwise a small group; O from E1 goes to day 3"
-2,3,s01-E2 s01-E2b,Return,5,O,the more-missed of O and J is read from a card; the other goes to a small group
-2,3,s01-E2c,continents,5,J,sort one mapped fact and two supported priorities on cards
-3,4,s01-E3 s01-E3b,Warm,5,A,"sort continent, ocean and hemisphere labels on a fresh globe view"
-4,5,s01-E4 s01-E4c,Warm,5,A,sort the labels again
-5,6,s01-E5,Warm,5,L,"rebuild labeled columns and rows, then place a new cell"
-6,7,s01-E6b,Return,5,E,compare two rain cards at the same latitude; a small group takes it if the whole class does not
-7,8,s01-E7,Return,5,B,match three new symbols to a legend
-7,8,s01-E7b,Distances,5,C,turn paper and compass rose together
-7,8,s01-E7c,Distances,5,D,lay a paper strip along a fresh route
-8,9,s01-E8,Return,5,D,lay the strip along a fresh route and count again
-9,10,s01-E9,Return,8,G,"sort three claim cards into shows, suggests and cannot tell"
-10,11,s01-E10,Return,5,L,"rebuild labeled columns and rows, then place a new cell"
-11,12,s01-E11,Return,5,F,"lay the maps together and sort four new labels into state, region and landform"
-11,12,s01-E11b,Every,5,B,match three new symbols to a key
-12,13,s01-E12,Return,5,S,check each state on the key and place the missing labels
-13,14,s01-E13,Return,5,F,"sort labels into state, region and landform"
-14,15,s01-E14,Return,5,F,"sort six labels into state, region and landform; or match symbols to a key for B"
-15,16,s01-E15,Return,7,G,"sort three claim cards into shows, suggests and cannot tell; P gets five minutes if it is the more missed"
-16,17,s01-E16,Return,5,Q,compare a dated before-and-after pair and name the action people took
-17,18,s01-E17,Return,7,P,link one fresh feature to what people did; M or N heard in talk takes the seven minutes if more common
-18,19,s01-E18,Return,8,I,a dated map beside a short account from a nation of the place; R gets five minutes with a fresh dated pair
-19,20,s01-E19b,Return,8,K,link a detail from each of two sources to a new claim; G gets a sort of three claim cards
-20,21,s01-E20,Return,5,O,link an affected group or a needed fact to a supporting answer; J gets a sort of one mapped fact and two priorities
-21,22,s01-E21b,Retrieval,5,K,"link a detail from each of two sources, or sort claim cards for G"
+1,2,s01-R1,own,10,H,Ten minutes with the library volunteer and bench cases for H on Jo or Rae. O joins day 3.
+2,3,s01-E2 s01-E2b,Warm-up,5,O,Connect a group with a use. J goes to the small group.
+2,3,s01-E2c,own,5,J,sort one mapped fact and two supported priorities on cards
+3,4,s01-E3 s01-E3b,Warm-up,5,A,"sort continent, ocean and hemisphere labels on a fresh globe view"
+4,5,s01-E4 s01-E4c,Warm-up,5,A,sort the labels again
+5,6,s01-E5,Warm-up,5,L,"rebuild labeled columns and rows, then place a new cell"
+6,7,s01-E6b,Warm-up,5,E,compare two rain cards at the same latitude; a small group takes it if the whole class does not
+7,8,s01-E7,Warm-up,5,B,match three new symbols to a legend
+7,8,s01-E7b,own,5,C,turn paper and compass rose together
+7,8,s01-E7c,own,5,D,lay a paper strip along a fresh route
+8,9,s01-E8,Warm-up,5,D,lay the strip along a fresh route and count again
+9,10,s01-E9,own,8,G,"sort three claim cards into shows, suggests and cannot tell"
+10,11,s01-E10,Warm-up,5,L,"rebuild labeled columns and rows, then place a new cell"
+11,12,s01-E11,Warm-up,5,F,"lay the maps together and sort four new labels into state, region and landform"
+11,12,s01-E11b,own,5,B,match three new symbols to a key
+12,13,s01-E12,Warm-up,5,S,check each state on the key and place the missing labels
+13,14,s01-E13,Warm-up,5,F,"sort labels into state, region and landform"
+14,15,s01-E14,Warm-up,5,F,Sort six labels. Match symbols for B during independent work.
+15,16,s01-E15,own,7,G,Sort three pier claims. A missing feature link goes in Warm-up.
+16,17,s01-E16,Warm-up,5,Q,compare a dated before-and-after pair and name the action people took
+17,18,s01-E17,Warm-up,5,P,Link a pond fence to its use or identify the change. M or N takes seven minutes during independent work.
+18,19,s01-E18,own,8,I,Compare the dated map with a nation-authored account. R uses the opening sheet.
+19,20,s01-E19b,own,8,K,Use Library Corner to connect both details. Sort overclaims in Warm-up.
+20,21,s01-E20,Warm-up,5,O,Link a needed fact to a supporting answer. J goes to the small group.
+21,22,s01-E21b,Warm-up,5,K,"link a detail from each of two sources, or sort claim cards for G"
 22,24,s01-E22,Grouped,5,D,the map conventions group lays a strip along a fresh route
 2,22,s01-Q10,Revise,3,,the day 2 record is revised after written feedback; scored on day 23
 10,22,s01-Q2f,Revise,10,,"the school-grounds map is revised first, positions then the four parts; scored on day 23"
 20,22,s01-Q12,Revise,2,,the day 20 question record is revised if marked partial or missing; scored on day 23
-15,16,s01-P15,Return,0,G,teacher reads the sentence from the folder and writes one cue on it; handed back at the door
-14,15,s01-E14c,Return,0,F,teacher reads the answer from the student page and writes one cue; handed back with day 14 exit tickets
-14,15,s01-E14d,Return,0,F,teacher reads the answer from the student page and writes one cue; handed back with day 14 exit tickets
-18,19,s01-P18,Return,0,I,teacher reads the sentence from the folder and writes one cue on it; handed back at the door on day 19
-19,20,s01-P19,Return,2,,the written claim is handed back with one written cue
+15,16,s01-P15,Warm-up,0,G,teacher reads the sentence from the folder and writes one cue on it; handed back at the door
+14,15,s01-E14c,Warm-up,0,F,teacher reads the answer from the student page and writes one cue; handed back with day 14 exit tickets
+14,15,s01-E14d,Warm-up,0,F,teacher reads the answer from the student page and writes one cue; handed back with day 14 exit tickets
+18,19,s01-P18,Warm-up,0,I,teacher reads the sentence from the folder and writes one cue on it; handed back at the door on day 19
+19,20,s01-P19,Warm-up,2,,the written claim is handed back with one written cue
 22,23,s01-P22,Packet,1,,the revised piece is handed back for the day 23 record; never graded
-25,27,s02-E25,Return,0,W,the teacher reads the slips and writes one cue; a W miss joins the most-missed repair on day 27
-26,27,s02-E26 s02-E26b,Return,5,W,"the most-missed letter from day 26, wrong example then right; V is heard in talk and sorted on day 27"
-27,28,s02-E27,Return,5,A,"the most-missed letter from E27, wrong example then right, whole class; ss2 retrieval misses from day 27 stay in the small group"
-28,29,s02-E28 s02-E28b s02-E28c,Return,5,A,"the most-missed of A, I and T heard on day 28, wrong example then right, whole class"
-29,30,s02-E29 s02-E29b,Return,5,B,"the most-missed letter from E29, wrong example then right, whole class"
-30,31,s02-E30 s02-E30b,Return,5,A,"the most-missed letter from E30, wrong example then right, whole class"
-31,32,s02-E31 s02-E31b,Return,5,C,"the most-missed letter from E31, wrong example then right, whole class; L gets a sort of tax, fee and gift cards"
-32,33,s02-E32 s02-E32b,Return,5,K,"the most-missed letter from E32 (B or K), wrong example then right; K gets a sort of speaking and voting on a fresh notice"
-33,34,s02-E33 s02-E33b,Return,5,S,"the most-missed letter from E33, wrong example then right, whole class"
-34,35,s02-E34 s02-E34b s02-E34c,Return,5,M,"the most-missed letter from E34, M first if many, wrong example then right, whole class"
-35,36,s02-E35,Return,5,Y,"the most-missed letter from E35, wrong example then right, whole class"
-36,37,s02-E36 s02-E36b,Return,5,E,"the most-missed letter from E36, wrong example then right, whole class"
-26,34,s02-T26c s02-T26d,Rights,5,D,"the day 26 library miss: a small group of up to 5 revises an unfair library rule at the side table, 1 minute each"
-37,38,s02-E37 s02-E37b,Return,5,P,"the more-missed of P and K from E37, wrong example then right; the other gets a fresh sort at the side table after the retrieval group"
-38,39,s02-E38 s02-E38b,Return,5,G,"the most-missed of G, Q and AC from E38, wrong example then right, whole class; G has a ten-minute half in the discussion"
-39,40,s02-E39c,Repair,3,Q,"the most-missed of Q, AC and AA after the written cue is read, wrong example then right; Q first"
-40,41,s02-E40 s02-E40b,Return,5,O,"the more-missed of F and O from E40, five-minute form, whole class"
-40,42,s02-E40 s02-E40b,Our,5,F,the second half of an F repair for up to 6 children at the side table during the pairs part; equal speaking turns on a fresh case
-41,42,s02-E41,Return,5,H,"the more-missed of H and AB, wrong example then right, whole class; a sort of four fresh cards (rules or a plan with limits)"
-42,43,s02-E42b s02-E42c,Return,5,R,"the more-missed of R and M, wrong example then right, whole class; M gets a ten-minute revision of a rule that takes a right away, five of them at the side table"
-43,44,s02-E43 s02-E43b,Return,5,U,"the most-missed of U, T and I, wrong example then right, whole class"
-43,44,s02-E43b,Gather,5,I,"the other half of a ten-minute I or U repair at the side table, then AD; a nation record beside a town record"
-44,45,s02-E44,Return,5,W,"the more-missed of W and V, wrong example then right, whole class; connect an affected group and a supporting answer to the big question"
-45,46,s02-E45,Retrieval,5,J,"the more-missed of J, link a different detail from each source to a claim, whole class"
-45,48,s02-E45,Grouped,5,V,the other half of the J and V ten minutes in the fourth group (constitutions and claims): replace a liking with a claim linked to a fresh detail
-46,48,s02-E46,Grouped,5,K,sort speaking and voting on a fresh notice in the first group (authority and funding)
-26,46,s02-Q17 s02-Q18,Revise,3,W,the day 26 record revised after the written cue; scored on day 47
-34,46,s02-Q9,Revise,3,M,the day 34 record revised after the written cue; scored on day 47
-36,46,s02-Q10,Revise,3,Z,the day 36 record revised after the written cue; scored on day 47
-37,46,s02-Q11,Revise,3,P,the day 37 record revised after the written cue; scored on day 47
-39,46,s02-Q14,Revise,3,Q,the day 39 record revised after the written cue; scored on day 47
-41,46,s02-Q15,Revise,3,AD,the day 41 card revised after the written cue; scored on day 47
-43,46,s02-Q16,Revise,3,I,the day 43 table revised after the written cue; scored on day 47
-44,46,s02-Q19,Revise,3,W,the day 44 record revised after the written cue; scored on day 47
-26,27,s02-T26 s02-T26b,Four levels,0,A,the office match is taught in Four levels; the teacher reads the slips and writes one cue
-26,27,s02-E26c,Return,0,S,the Exit box on side 2; the teacher reads it and writes one cue; an S or x miss joins the most-missed repair
-39,40,s02-P39a s02-P39b s02-P39c s02-P39d,Read,2,Q,"the values record back with its written cue, read by the child; kept for day 46 revision"
+25,27,s02-E25,Warm-up,0,W,the teacher reads the slips and writes one cue; a W miss joins the most-missed repair on day 27
+26,27,s02-E26 s02-E26b,Warm-up,5,W,"the most-missed letter from day 26, wrong example then right; V is heard in talk and sorted on day 27"
+27,28,s02-E27,Warm-up,5,A,"the most-missed letter from E27, wrong example then right, whole class; ss2 retrieval misses from day 27 stay in the small group"
+28,29,s02-E28 s02-E28b s02-E28c,Warm-up,5,A,"the most-missed of A, I and T heard on day 28, wrong example then right, whole class"
+29,30,s02-E29 s02-E29b,Warm-up,5,B,"the most-missed letter from E29, wrong example then right, whole class"
+30,31,s02-E30 s02-E30b,Warm-up,5,A,"the most-missed letter from E30, wrong example then right, whole class"
+31,32,s02-E31 s02-E31b,Warm-up,5,C,"the most-missed letter from E31, wrong example then right, whole class; L gets a sort of tax, fee and gift cards"
+32,33,s02-E32 s02-E32b,Warm-up,5,K,"the most-missed letter from E32 (B or K), wrong example then right; K gets a sort of speaking and voting on a fresh notice"
+33,34,s02-E33 s02-E33b,Warm-up,5,S,"the most-missed letter from E33, wrong example then right, whole class"
+34,35,s02-E34 s02-E34b s02-E34c,Warm-up,5,M,"the most-missed letter from E34, M first if many, wrong example then right, whole class"
+35,36,s02-E35,Warm-up,5,Y,"the most-missed letter from E35, wrong example then right, whole class"
+36,37,s02-E36 s02-E36b,Warm-up,5,E,"the most-missed letter from E36, wrong example then right, whole class"
+26,34,s02-T26c s02-T26d,On your own,5,D,use simultaneous library rule revisions and check each mark
+37,38,s02-E37 s02-E37b,Warm-up,5,P,"repair the leading P or K miss, then take the other during independent work after the retrieval group"
+38,39,s02-E38 s02-E38b,Warm-up,5,G,"G, Q or AC from day 38. Continue G for five minutes with the group during independent record work."
+39,40,s02-E39c,Warm-up,3,Q,"the most-missed of Q, AC and AA after the written cue is read, wrong example then right; Q first"
+40,41,s02-E40 s02-E40b,Warm-up,5,O,"the more-missed of F and O from E40, five-minute form, whole class"
+40,42,s02-E40 s02-E40b,On your own,5,F,finish F with equal turns or revisit O in the small group during independent state notes
+41,42,s02-E41,Warm-up,5,H,"the more-missed of H and AB, wrong example then right, whole class; a sort of four fresh cards (rules or a plan with limits)"
+42,43,s02-E42b s02-E42c,Warm-up,5,R,"the more-missed of R and M, wrong example then right, whole class; M gets a ten-minute revision of a rule that takes a right away, five of them at the side table"
+43,44,s02-E43 s02-E43b,Warm-up,5,U,"the most-missed of U, T and I, wrong example then right, whole class"
+43,44,s02-E43b,On your own,5,I,"compare nation and town records or finish U during independent work, followed by AD"
+44,45,s02-E44,Warm-up,5,W,"the more-missed of W and V, wrong example then right, whole class; connect an affected group and a supporting answer to the big question"
+45,46,s02-E45,Warm-up,5,J,use the written feedback to repair J or V by linking details rather than titles or preferences
+45,48,s02-E45,Groups,5,V,the final five minutes on J or V in the fourth group (constitutions and claims): replace a liking with a claim linked to a fresh detail
+46,48,s02-E46,Groups,5,K,sort speaking and voting on a fresh notice in the first group (authority and funding)
+26,46,s02-Q17 s02-Q18,On your own,3,W,the day 26 record revised after the written cue; scored on day 47
+34,46,s02-Q9,On your own,3,M,the day 34 record revised after the written cue; scored on day 47
+36,46,s02-Q10,On your own,3,Z,the day 36 record revised after the written cue; scored on day 47
+37,46,s02-Q11,On your own,3,P,the day 37 record revised after the written cue; scored on day 47
+39,46,s02-Q14,On your own,3,Q,the day 39 record revised after the written cue; scored on day 47
+41,46,s02-Q15,On your own,3,AD,the day 41 card revised after the written cue; scored on day 47
+43,46,s02-Q16,On your own,3,I,the day 43 table revised after the written cue; scored on day 47
+44,46,s02-Q19,On your own,3,W,the day 44 record revised after the written cue; scored on day 47
+26,27,s02-T26 s02-T26b,On your own,5,A,match office cards to nested places and retry the level match
+26,27,s02-E26c,Warm-up,0,S,the Exit box on side 2; the teacher reads it and writes one cue; an S or x miss joins the most-missed repair
+39,40,s02-P39a s02-P39b s02-P39c s02-P39d,Warm-up,2,Q,"the values record back with its written cue, read by the child; kept for day 46 revision"
 40,48,s02-P40a s02-P40b s02-P40c,Feedback,,G,"the day 40 slip is the scored retry for D2.Civ.7 and D2.Civ.9, judged on day 47 after class; not revised; its cue is read on day 48"
 48,50,s02-R9 s02-R9b s02-R9c s02-R10 s02-R10b s02-R10c,Return,5,x,"the readiness gaps recorded on day 48: one five-minute sequence for the whole class, or a named group of up to 6 (unit 3 plan field 4)"
-44,46,s02-P44a s02-P44b s02-P44c,Revise,3,W,the day 44 record is handed back with its written cue and revised (same record as s02-Q19)
-45,46,s02-P45a s02-P45b s02-P45c,Read,,J,the day 45 claim strip is handed back with its written cue and read; not revised
+44,46,s02-P44a s02-P44b s02-P44c,On your own,0,W,"same revision as Q19, already timed in its three minutes"
+45,46,s02-P45a s02-P45b s02-P45c,Warm-up,,J,the day 45 claim strip is handed back with its written cue and read; not revised
 47,48,s02-Q1 s02-Q1b s02-Q1c s02-Q1d s02-Q2 s02-Q2b s02-Q2c s02-Q2d s02-Q3 s02-Q3b s02-Q3c s02-Q4 s02-Q4b s02-Q4c s02-Q5 s02-Q5b s02-Q6 s02-Q6b s02-Q7 s02-Q7b s02-Q8 s02-Q8b,Feedback,5,,"the day 47 answer sheets and cues, and the revised records scored from Q9 to Q19, read by each child; the biggest gap marked"
 48,49,s02-F48a s02-F48b s02-F48c s02-F48d s02-F48e s02-F48f s02-F48g s02-F48h,Hand back,3,,"the day 48 redo cards are returned with the written note; read, not redone; never scored"
 48,49,s02-R9 s02-R9b s02-R9c s02-R10 s02-R10b s02-R10c,Hand back,0,x,the readiness gaps recorded on day 48 seat children for oral support nearest the teacher; the repair is day 50 (row 48 to 50)
@@ -269,4 +269,7 @@ from_day,to_day,what,where,minutes,error,note
 140,141,sc3-X140 sc3-X140b,Return,0,,the confirm slips stay on the record; unit 7 begins without a repair
 121,124,s05-E121 s05-E121b,Hand back,0,,"the day 121 slips come back with the check 2 sheets, with the note on each"
 136,139,s06-E136 s06-E136b,Hand back,0,,"the day 136 slips come back with the check 3 sheets, with the note on each"
-43,44,s02-E43c,Feedback,0,x,"written cue on the slip with a new made-up town: Lakeview Board votes rules, its Manager puts them to work; the part that makes rules is not the part that carries them out"
+43,44,s02-E43c,Warm-up,0,x,"written cue on the slip with a new made-up town: Lakeview Board votes rules, its Manager puts them to work; the part that makes rules is not the part that carries them out"
+1,3,s01-E1b,Warm-up,0,O,Use the same doorway repair as E2.
+8,9,s01-E8c,own,5,B,Match the symbol to the legend after returning the exit box.
+20,21,s01-E20b,own,5,J,Sort one fact and two priorities.

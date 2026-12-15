@@ -7,7 +7,7 @@ credit: ours; sources 23A to 23D
 ---
 # Day 23 teacher key (not for children)
 
-Teacher only. Keep apart from the packet (packet-day23.md); show on day 24 after the packets are handed in. Sources checked 2026-11-21.
+Teacher only. Collect all written, movable or saved responses together. Score each component separately. Use only the day 22 revisions for Q2f, Q2g and Q10 through Q13. Keep apart from the packet (packet-day23.md); show on day 24 after the packets are handed in. Sources checked 2026-11-21.
 
 - L overlay (teacher builds from the town map pair): for Q1, the landmark symbol; Q1b the direction; Q1c the nearest whole bar count; Q6 the one crossing or road by water in all three views; Q8 and Q8b a change and a stayed feature with the dates of their maps.
 - W: Maputo's place is from its coordinates (source 23A).

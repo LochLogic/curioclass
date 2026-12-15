@@ -9,11 +9,18 @@ credit: ours
 
 ## What the section does
 
-Six days, 19 to 24. Day 19 writes a claim from two sources, a map and a photograph, with the claim frame. Day 20 writes supporting questions and a question record. Day 21 writes a claim with a detail from each of two sources, the Local Current Map and the early map, with no frame, and the compelling question closes. Day 22 returns written feedback and the children revise the day 10 map, the day 2 record and the day 20 question record, then a fresh map exit. Day 23 is the check: a withheld packet, not seen before, answered alone. Day 24 hands back what the check showed and gives parallel redo items for each missed component.
+Six days, 19 to 24. Day 19 writes a claim from two sources, a map and a photograph, with the claim frame. Day 20 compares five supporting questions and records one in depth. Day 21 writes a claim with a detail from each of two sources, the Local Current Map and the early map, with no frame, and the compelling question closes. Day 22 returns written feedback and the children revise the day 10 map, the day 2 record and the day 20 question record, then a fresh map exit. Day 23 is the check: a withheld packet, not seen before, answered alone. Day 24 hands back what the check showed and gives parallel redo items for a selected component.
 
 ## How the days run
 
-Short repair, worked example, pairs work, then a printed exit card (cards-exits-19-22.md; the day 24 exit is in the same file). The day's six are also heard. Day 23 has no exit: it is the check.
+Give each child their own sources, response sheet and work pages. In Warm-up scan every child's recall. In Together inspect each response before moving on. Return to the source and repeat a missed step. Use the last exit to choose a flexible group during On your own. Everyone answers the fresh exit alone. Collect the marked maps, boxes and slips together.
+
+- Day 19. Say a claim. Show: mark the page. Allow 14 minutes for On your own.
+- Day 20. A question board. Show: boards. Allow 20 minutes for On your own.
+- Day 21. Choose evidence. Show: mark the page. Allow 14 minutes for On your own.
+- Day 22. Review and read feedback. Show: boards. Allow 19 minutes for On your own.
+- Day 23. Distribute the withheld packet for five minutes, work alone for thirty and collect for five. No separate exit.
+- Day 24. Scan every child's marked group, then reteach. Each child tries a fresh parallel case and answers Pine Fold. Reserve the final ten minutes for unit 2 readiness.
 
 ## The ideas, at an adult's level
 
@@ -38,3 +45,9 @@ The Fountain Square pair, the claim frame, the Source Table, the question record
 ## A room with nothing
 
 Read the sources aloud and write the claim frame on the board.
+
+## Preparing the fresh copies
+
+Give each child the matching source pair on days 19 and 21. Day 20 uses a different question from the record. Day 22 needs two marks exactly five scale bars apart, with one printed bar and no count. For day 24 draw the north arrow pointing left and the well directly below the barn on the page. Keep directions off the well.
+
+For day 24, prepare a Pebble Lane card with a tree directly above a square and a north arrow pointing down. On a north-up world card mark a city above the equator and west of the prime meridian. Set out the region key and a fresh physical map with a labeled river in the Northeast. Cut apart the six parallel cases. Assign just one by the missed skill. For an extension use the gate case and ask for the limit of the evidence.
