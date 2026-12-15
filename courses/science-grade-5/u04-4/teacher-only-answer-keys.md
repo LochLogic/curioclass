@@ -1,5 +1,5 @@
 ---
-piece: blank
+piece: opener
 course: science-grade-5
 unit: 4.4
 stretch: 4
@@ -11,6 +11,10 @@ audience: teacher
 # Teacher-only solved evidence and samples
 
 Teacher only. Keep apart from every child packet.
+
+Check all raised sheets or signals. On a mismatch trace the evidence and take a second response before release. Collect one independent exit per child.
+
+75, raise the copied paths. 76, show a fixed condition. 77, show what the grain marks and a limit. 78, show a matching record location for each separate chart.
 
 ## s04-X75
 
@@ -91,3 +95,27 @@ Answer: One observation for gravity, spin, orbit or controlled light; not combin
 Look-fors: relevant component identified
 
 Meets: One observation for gravity, spin, orbit or controlled light; not combined board synthesis. | Not yet: Marked evidence does not match the record. (error x)
+
+## s04-K75-1
+
+Answer: Draw outward paths spreading from the source. An equal patch intercepts less of the spread farther away.
+
+Look-fors: Mark source. | Draw diverging outward paths. | Mark equal near and far receiving patches. | Explain the smaller share farther away.
+
+Meets: My paths spread outward. The equal far patch receives a smaller share. | Not yet: The paths converge farther from the source. (error x)
+
+## s04-P76-footprint
+
+Answer: Outline the actual observed footprint at both positions; normally broader farther away. Retain unclear. Label supplied evidence separately.
+
+Look-fors: Keep the screen fixed. | Outline observed lit areas without revising ray diagrams.
+
+Meets: My far outline is wider; my fixed receiving patch stays the same size. | Not yet: My observation was unclear, but I replaced it with a made-up measurement. (error x)
+
+## s04-P77-scale
+
+Answer: The grain marks Earth position, not scaled Earth size. Separation scale alone is represented; body sizes are not to scale.
+
+Look-fors: Locate the position dot. | Read the separation rule. | State a limit.
+
+Meets: The grain marks Earth position. The body sizes are not to scale. | Not yet: The grain shows the true scaled size of Earth. (error x)

@@ -11,6 +11,8 @@ Teacher only. Keep apart from cards-exits-111-112.md. Marking: shown, shown with
 
 For E112, the petition was for freedom, as taught on day 112, but the fragment alone does not say so, so a child who names the petition and the law is right.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 111

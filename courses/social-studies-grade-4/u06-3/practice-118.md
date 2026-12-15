@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark the rock category first. Finish the other labels and water layer alone.
+
 Classify the features on the separate Oregon layers.
 
 ________________________________________________

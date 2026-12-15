@@ -16,6 +16,8 @@ Sun: post → roof → chimney → ______
 
 Moon: fence → tree → tower → ______
 
+Work alone after tracing the sun example.
+
 [[s04-P63-path]]
 
 ________________________________________________________________

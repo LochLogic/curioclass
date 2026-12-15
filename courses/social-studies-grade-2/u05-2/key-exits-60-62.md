@@ -11,6 +11,11 @@ Teacher only. Keep apart from the child pieces (cards-exits-60-62.md); never han
 
 ## Card notes
 
+- Read each prompt to everyone. Record each answer separately, including every signal. Use the same choices privately for children who pass on public talk.
+- Day 60. After the circle show one finger for Smith or two for enslavers.
+- Day 61. After the circle show one finger for gone or two for here today.
+- Day 62. Collect the map and the reason word or drawing. A skipped stop alone gets no error letter.
+
 - Day 61: the Seminole Nation of Oklahoma has its own pages. Teacher note: do not say every Seminole person left; Seminole people also live in Florida today as the Seminole Tribe of Florida, a separate nation (its own history page, semtribe.com/history/the-long-war, says several bands remained in Florida; not taught here).
 - Marking scale: shown, shown with help, not yet seen.
 
@@ -37,11 +42,11 @@ Teacher only. Keep apart from the child pieces (cards-exits-60-62.md); never han
 
 ## Day 62
 
-- **X62** asks: Invented for practice. On the Route Card, a family fled Syria to Jordan, then flew to Luxembourg. On the world map, draw arrows for the route, from where the family started to where it ended.
+- **X62** asks: Draw the Route Card family's arrows on the world map.
   - Answer: An arrow from Syria to Jordan, then an arrow from Jordan to Luxembourg.
   - Wrong: The arrows run from Luxembourg back to Syria. (error I, the route reversed)
-  - Wrong: An arrow runs from Syria to Luxembourg only. (error I, the middle stop in Jordan missed; record not yet seen)
-- **X62b** asks: Invented for practice. On the Route Card, say why the family left Syria.
+  - Wrong: An arrow runs from Syria to Luxembourg only. (error x, middle stop missed, record not yet seen without a repair letter)
+- **X62b** asks: Invented for practice. The Route Card family left Syria because ___.
   - Answer: War made staying unsafe.
   - Wrong: They went to see Luxembourg. (error A, a reason the card does not give)
   - Wrong: They chose to go. (error C, unsafe staying called a choice)

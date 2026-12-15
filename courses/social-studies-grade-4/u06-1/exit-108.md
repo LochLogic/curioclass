@@ -9,11 +9,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Mark the outline. Write your explanation here.
+
 Locate Connecticut and Hartford on the outline.
-
-________________________________________________
-
-________________________________________________
 
 Use the river strip to explain Hartford's position.
 

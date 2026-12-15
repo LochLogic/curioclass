@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Show work and pay separately. Finish the other arrows alone.
+
 Classify boots and a haircut.
 
 ________________________________________________

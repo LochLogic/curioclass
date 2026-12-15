@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 61. Show: mark the page. Check every response for control columns, recheck treatment labels.
 ---
 
 # Observing weathering
@@ -30,3 +31,5 @@ Date: ____ Observer: ____
 Draw one observed edge or crack. Do not draw an expected change as an observation.
 
 {sketch}
+
+Day 60 slip. [[s04-X60-cause]] ______________________________

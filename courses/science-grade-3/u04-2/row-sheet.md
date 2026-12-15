@@ -13,10 +13,10 @@ credit: ours
 | | | |
 | | | |
 
-Use "because" and "so":
+Fill both rows on your own. Use "because" and "so":
 
 The ______ can help because ______, so ______.
 
 This does not show ______.
 
-Names: ______ Day: ____
+Name: ______ Day: ____

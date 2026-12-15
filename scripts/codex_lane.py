@@ -884,6 +884,11 @@ class Lane:
                 continue
             if course in SKILLS_FIRST and not self.run_skills(course):
                 return
+            if any(course in cs for lane, cs in RETRO.items() if lane != self.subj):
+                # a retrofit lane owns this course (every day written): its section plans and days are re-planned there,
+                # one unit per job; a new-work job here would re-plan them under the retrofitted days (Dec 15, ELA 3)
+                self.log('%s belongs to a retrofit lane; passed over' % course)
+                continue
             self.retire_old_queue(course)
             fill = None
             if not self.started(course) and has_days(course):

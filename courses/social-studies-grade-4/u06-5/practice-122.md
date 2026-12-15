@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark a detail first. Then work alone from one account at a time.
+
 Ask a question of one teaching record.
 
 ________________________________________________

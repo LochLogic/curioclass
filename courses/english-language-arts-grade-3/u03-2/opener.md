@@ -13,7 +13,11 @@ For four days the class reads chapters 7 to 10. Children say how a later action 
 
 ## How the days run
 
-Each day is 90 minutes. Day 87 is a partner-rereading day with the episode task. Day 88 is the agreement lesson: a worked pair of sentences, then four printed sentences to repair. Day 89 is a discussion day: six groups of five meet at the teacher's table for five minutes each, one minute a child, while the others write. Day 90 replaces the long-word block with a short word check, heard one child at a time.
+Skills takes 30 minutes and Unit takes 60. On 88 model both agreements. On 89 hear six groups of five for four minutes each while classmates write. On 90 hear 12 readers for 45 seconds each during Unit writing.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
 
 ## The ideas, at an adult's level
 
@@ -25,12 +29,12 @@ Each day is 90 minutes. Day 87 is a partner-rereading day with the episode task.
 
 ## The errors, in plain words
 
-- **C:** States a trait without an action or consequence. Repair: Draw action to result, then name the supported trait. 5 minutes, next day's opening repair.
-- **Y:** Uses a verb form that disagrees with its subject. Repair: Match the subject number to the verb form. 5 minutes, next day's opening repair.
-- **Z:** Uses a pronoun that does not agree with its intended antecedent. Repair: Mark the intended referent before selecting its pronoun. 5 minutes, next day's opening repair.
-- **E:** Attributes one person's view to another. Repair: Label whose words express each judgment. 5 minutes, next day's opening repair.
-- **D:** Reads a nonliteral phrase as a physical event. Repair: Compare the physical reading with the surrounding event. 5 minutes, next day's opening repair.
-- **P:** Repeats an initial idea without explaining learning from discussion. Repair: Name one peer detail that changed or strengthened understanding. 5 minutes, next day's opening repair.
+- **C:** States a trait without an action or consequence. Repair: Draw action to result, then name the supported trait. Use the next Unit warm-up or solo group.
+- **Y:** Uses a verb form that disagrees with its subject. Repair: Match the subject number to the verb form. Use the next Unit warm-up or solo group.
+- **Z:** Uses a pronoun that does not agree with its intended antecedent. Repair: Mark the intended referent before selecting its pronoun. Use the next Unit warm-up or solo group.
+- **E:** Attributes one person's view to another. Repair: Label whose words express each judgment. Use the next Unit warm-up or solo group.
+- **D:** Reads a nonliteral phrase as a physical event. Repair: Compare the physical reading with the surrounding event. Use the next Unit warm-up or solo group.
+- **P:** Repeats an initial idea without explaining learning from discussion. Repair: Name one peer detail that changed or strengthened understanding. Use the next Unit warm-up or solo group.
 
 ## Marking
 

@@ -10,6 +10,8 @@ credit: ours
 
 Teacher only. Name in Before class; keep outside student print.
 
+Days 83 to 85 use a half slip and covered student-page Exit box. Match the two responses in this order, 83 harm/criterion, 84 ideas/limits, 85 recommend/challenge. All thirty answer independently for four minutes. Collect for one minute. Check each paper after class. Keep public talk separate.
+
 ## s05-X83-harm
 
 Braces reduce shaking damage; monitoring/notices support eruption-related protective action. Alerts/usably routed action reduce tsunami exposure; diversion reduces lane flooding.

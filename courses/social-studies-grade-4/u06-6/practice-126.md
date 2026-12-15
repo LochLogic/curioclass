@@ -9,13 +9,15 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Show the executive job. Sort all three action phrases alone before comparing.
+
 Place mayor, governor and president at their government levels.
 
 ________________________________________________
 
 ________________________________________________
 
-Match one role card to a branch job.
+Match each national action to its branch job.
 
 ________________________________________________
 
