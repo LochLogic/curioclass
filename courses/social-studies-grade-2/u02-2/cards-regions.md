@@ -26,13 +26,13 @@ Every card prints "invented for practice". Plain black line drawing on white. Cr
 
 ## How life fits (read aloud)
 
-A dry region's farmers bring water. A wet region's builders add roofs and covered paths. The class says: "These places share ___, so ___."
+Farmers might bring water. Builders might add covered paths. Each child writes before comparing: "These places share ___, so ___."
 
 ## Three people in one coastal town (error F)
 
 **Picture:** Sandpiper Town, a harbor town. Three people: a baker with bread, a teacher with a book, a ferry pilot at the wheel. They live in the same town.
 **Label:** One place. Three kinds of work.
 
-## Key (teacher)
+## Notes for the teacher
 
 The cards are ours. A region is an area that shares something (grade 1: a big area made of many towns, with "that shares something" added). Do not name a real region's jobs.
