@@ -188,7 +188,7 @@ day takes one class (`dayshape.py report --triage` proposes it; the day's read c
 | C. Rewrite parts | I2 or I3 missing | Rewritten from the re-timed section plan; full read |
 | D. Re-plan | Wrong engine or blocks (every ELA K to 5 day until blocks exist; a day that is all partner work) | Section plan first, then class B or C |
 
-Chain order holds: this page and the kit first, then section plans, then days. A day is never re-timed ahead of its
+The retrofit job is docs/pipeline/kit/retrofit.txt (one per unit). The job classes each day itself; `--triage` is a hint, not the sort (it agreed with the R3 hand read on 37 of 50 days). Chain order holds: this page and the kit first, then section plans, then days. A day is never re-timed ahead of its
 section plan.
 
 ## Combining subjects and the K to 5 week
