@@ -23,14 +23,14 @@ On day 14 finish the listening recount before showing the photo. Leave the artic
 
 - **A recount keeps the key ideas in order.** Cover the text and say first, then, last. A small detail may be left out.
 - **A photograph clarifies the words.** The words say what a library is; the photograph shows more of how a place looks. Ask what the photograph shows that the words do not.
-- **A diagram is read in parts.** Read the title, the labels and the arrows, then say the order.
+- **A diagram is read in parts.** Read the title, the row labels and the brackets, then say the order.
 - **Facts about schools are facts about a time and a place.** Say "in 2025" when the article does, and "in many schools" when it says many.
 
 ## The errors, in plain words
 
 - **N:** a few words that name the topic but lose the key ideas ("it is about bags"). Cover the text and tell three ideas in order.
 - **C:** a photograph named without saying what it shows. Ask what the photograph shows that the words do not.
-- **A:** an order that contradicts the diagram. Follow the arrows with a finger and say the labels.
+- **A:** an order that contradicts the diagram. Trace each row and its bracket with a finger and say the labels.
 - **L, M, P, Q:** vowel sounds and spellings, as in sections 1.1 and 1.2.
 
 ## Marking

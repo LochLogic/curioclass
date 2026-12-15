@@ -8,7 +8,9 @@ credit: ours
 
 # Section 2.2 private keys
 
-TEACHER ONLY. Read privately in Before class. Keep these keys off child desks and displays.
+TEACHER ONLY. Keep answers private.
+
+Day 20, check every energy input. Day 21, check the terminal count on every hand. Day 22, check each contact signal and crank input. Day 23, check all four mode labels separately. Revisit the matching evidence and check again before releasing the class. Collect all 30 individual paper responses at each exit.
 
 Use shown, shown with help, not yet seen on the formative record. Blank work gets a conference, not an error letter. Return notes with the next named ticket repair.
 
@@ -41,3 +43,5 @@ Wrong A: The generator creates energy without an input.
 Independent wiring on an unfamiliar safe terminal layout, both cell terminals through the lamp; actual output and safe disconnection. Record failed equipment, assistance and missing turns explicitly.
 
 Wrong B: One terminal is enough.
+
+On days 20 to 22 initial only observed wiring. Keep s02-X20-wire separate from the paper diagnosis and return the dated note the next day.

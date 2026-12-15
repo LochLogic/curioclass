@@ -8,7 +8,9 @@ credit: ours
 
 # Section 2.3 private keys
 
-TEACHER ONLY. Read privately in Before class. Keep these keys off child desks and displays.
+TEACHER ONLY. Keep answers private.
+
+Day 24, scan criterion and limit. Day 25, check each trigger drawing. Day 26, check each point and method. Day 27, check the secured path. Day 28, check the fixed point. Day 29, check the two flagged trials. Revisit the matching evidence and check again before releasing the class. Collect all 30 individual paper responses at each exit.
 
 Use shown, shown with help, not yet seen on the formative record. Blank work gets a conference, not an error letter. Return notes with the next named ticket repair.
 
@@ -61,3 +63,5 @@ Wrong B: One terminal is enough.
 The child implements a failure-based change on an unfamiliar safe loose-contact placement and operates a matched trial. Keep all outcomes, including failure; copying a team record is not performance.
 
 Wrong D: A preferred change needs no retest.
+
+Observe s02-X25-build and s02-X28-retest once in each individual turn. Record assistance and actual outcomes separately from the paper responses. Compare only matched logs from the same device or supplied case.

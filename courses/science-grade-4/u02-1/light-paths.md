@@ -20,6 +20,4 @@ Predict each material's effect before the safe flashlight comparison.
 
 Labels: blocks light; lets some through; turns the light.
 
-Use a separate sketch for each material.
-
-Sketch space: __________________________________
+Show each prediction before the test. Record each observation separately.
