@@ -11,7 +11,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 Teacher only. One scale: accurate and source-linked, or retry.
 Leave unobserved work blank. Record every group separately; never average away a missing group.
 Use only unseen day 159 descriptions. Do not score Regional Voices practice.
-A priority retry on day 160 does not settle every untried description.
+On day 160 record the priority retry separately. Carry each untried description forward.
 
 | Child | Group/item | Evidence/date | Scale | Remaining move |
 |---|---|---|---|---|

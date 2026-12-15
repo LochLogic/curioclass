@@ -14,7 +14,9 @@ Keep this sheet separate from every student packet.
 Use one scale per component: shown; shown with help; not yet seen.
 Access support is separate from content help. No points or totals.
 
-Record columns: assigned route; repair components; exit judgment; exit map evidence; access/help; speaker names; next step. Only the assigned route is marked.
+Record the Feedback sort from every child's circled evidence and heading. Recheck mismatches before Groups. Match symbols/direction to A, distance to B, places/grid to CP or C respectively, and sources to D.
+
+Record columns: assigned route, repair components, exit judgment, exit map evidence, access/help, speakers, next step. Mark one independent route and the map ticket for everyone. Return both with one cue on day 42.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

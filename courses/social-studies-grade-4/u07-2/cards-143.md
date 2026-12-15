@@ -28,6 +28,6 @@ Source: Japanese American National Museum.
 
 ## FI-T
 
-Seattle Filipino community organizations trace their beginnings to 1935. Today they provide youth and senior services.
+A Seattle Filipino organization traces its beginnings to 1935. It now provides youth and senior services.
 
 Source: Filipino Cultural Heritage Society of Washington.
