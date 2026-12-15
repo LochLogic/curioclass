@@ -8,7 +8,7 @@ credit: ours
 
 # Key: cards-exits-5-7
 
-Teacher only. Do not print for children.
+Teacher only. Check all 30 individually after class. Return day 5 on day 6 and day 6 on day 7. Hold day 7 for day 10.
 
 ## Day 5 exit pages: Maple Hill
 

@@ -7,19 +7,19 @@ credit: ours
 ---
 # Repair set
 
-Fresh cards for the three-minute letter groups on day 10. None is from the day 8 or day 9 packets. Print "invented for practice" in small letters at the bottom of each page.
+Use a source, model, ice and route picture for the four group signals. Start with the largest group. Use three minutes per group. None is from the day 8 or day 9 packets. Print "invented for practice" in small letters at the bottom of each page.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 
 ## Page 1
 
-**Picture:** Group A: two pages. One says Rivers are fun. The other is a keyed map with a filled-dot lake. A child picks the page that can answer where water is.
+**Picture:** Group A with F: two pages. One says Rivers are fun. The other is a keyed map with a filled-dot lake. A child picks the page that can answer where water is.
 
-**Read:** Which page can tell us where the lake is?
+**Read:** Which page can tell us where the lake is? Add the new log showing a pond by the shed.
 
 ## Page 2
 
-**Picture:** Group B and D: a blank tray picture with a hill and a dip, no key, and an arrow. A child adds the key and the land around the water.
+**Picture:** Group B with D and G: a blank tray picture with a hill and a dip, no key, and an arrow. A child adds the key and the land around the water.
 
 **Read:** Add what the arrow means, and draw the hill and the dip.
 

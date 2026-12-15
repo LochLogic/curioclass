@@ -29,4 +29,4 @@ Each pair gets two cards a day, one for the leader and one for the helpers or th
 
 ## For the teacher
 
-An ask about what a person or group did counts. An ask only about what we like goes in the other box (E). Write the pair's ask in words beside its drawing. No child is asked about their own family or work.
+An ask about what a person or group did counts. An ask only about what we like goes in the other box (E). Record a sample on the board. Give each child a who, what and how card for building questions. No child is asked about their own family or work.

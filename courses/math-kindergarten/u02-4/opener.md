@@ -22,7 +22,7 @@ Fifteen pairs work at once. Give each partner 45 seconds per turn. A child may p
 
 For an eight-minute exit, allow one minute to launch the half slip and two for everyone to begin. Observe six children for 45 seconds each while everyone works. Collect in the last half minute. No additional defense of a paper answer is needed.
 
-Give the separate paper check in the first three minutes of centers on days 31 to 33. On day 31 cover both heart labels. Hear children 7 to 12 in Connected work. After the three-minute check and two-minute setup, hear 13 to 30 in three five-minute groups. Together with day 20 this covers the class. Keep the actual words.
+Give the separate paper check in the first three minutes of On your own on days 31 to 33. On day 31 cover both heart labels. After the three-minute check and two minutes on Side 2, hear children 7 to 12 in the last five minutes of the first On your own part, then 13 to 30 in three five-minute groups in the second. Together with day 20 this covers the class. Keep the actual words.
 
 ## What to watch for
 

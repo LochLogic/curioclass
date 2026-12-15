@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.2
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Critique the supplied weather and inventory choices. No walking or statewide delivery question is practiced.
+teacher_note: Keep choices covered through Together. Each child tests both choices and revises the road claim alone before comparing evidence.
 ---
 # Test the supplied map choices
 

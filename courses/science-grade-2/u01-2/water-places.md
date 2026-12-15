@@ -8,7 +8,7 @@ credit: ours; background facts from the U.S. Geological Survey Water Science Sch
 
 # Water places
 
-A keyed map with captions for day 6, read aloud by the teacher. Children read only the labels and key. Print "invented for practice" beneath the map.
+A keyed map with captions for days 6 and 7, read aloud by the teacher. Each child marks a copy alone on day 6. Return it on day 7. Children read only the labels and key. Print "invented for practice" beneath the map.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names. Only the key and labels carry words.
 
