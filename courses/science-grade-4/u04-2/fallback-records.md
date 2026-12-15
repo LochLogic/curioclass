@@ -4,13 +4,13 @@ course: science-grade-4
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Announce invented practice. Use for unavailable equipment or an unresolved view after one retry in the slot. Keep original readings separate.
 ---
 
 # Separate practice observations
 
 Invented for practice. These are supplied records, not your measurements.
 
-Teacher: announce the label. Use only after one unsuccessful reading inside the observation slot. Record missing firsthand evidence separately. Do not replace the original reading with these numbers.
 
 ## Water amount, days 60 and 62 (R60)
 

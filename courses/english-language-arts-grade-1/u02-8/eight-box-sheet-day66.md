@@ -7,8 +7,16 @@ credit: ours
 ---
 # Day 66 eight-box sentence sheet
 
-A sheet of two rows of four boxes, picture side up. Row one: a simple statement, a simple question, a simple command, a simple exclamation. Row two: the same four, each joined with "and".
+Show a cart and two goats. Fold a sheet into eight boxes. Read the box prompts aloud in pairs, simple first and then joined with and. Each child makes and says a complete sentence alone and adds a detail in another color. Practice only. Say, sketch and expand each form in two minutes. Save this picture for practice only.
 
-**Picture for day 66.** A pail by a gate and two goats in a field. Each child says or points to one box at a time; the teacher scribes; the answer is not corrected on the sheet.
+| Statement | Question | Command | Exclamation |
+|---|---|---|---|
+| | | | |
+| Joined statement | Joined question | Joined command | Joined exclamation |
+| | | | |
 
-Day 72 uses the same sheet with a fresh picture. Keep the day 66 picture off the day 72 sheet. In a room with nothing, fold a page into eight boxes.
+Make loose word cards from this bank, mixing before use. Read them aloud and add picture cues. Make copies of common words and eight sets of marks. Let children point, draw or supply their own words on blank cards.
+
+run / cart / the / see / look / goats / so / can / at / big / is / little / are / they / jump / draw / two / you / red / fast / and / . / ? / ! / , / ____ / ____
+
+Use a capital tab on the first word. Keep each arrangement on its own strip.
