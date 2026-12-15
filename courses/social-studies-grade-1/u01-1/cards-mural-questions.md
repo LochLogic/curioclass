@@ -7,7 +7,7 @@ credit: ours
 ---
 # Mural question cards (day 2)
 
-Four new questions about the mural group, read aloud one at a time. Each child shows the subject card that fits, then says why to a partner for ten seconds. The teacher names two reasons heard. Say aloud that the mural group is made up.
+Four new questions about the mural group, read aloud one at a time. Scan every raised subject card. Contrast place and job, then retry if needed. Give each child just the four pictures for the independent sort. Save reasons for Partners. Keep the fits below on the teacher copy. Say aloud that the mural group is made up.
 
 Drawing style: one small plain line picture on each card, one question under it.
 

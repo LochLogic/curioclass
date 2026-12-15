@@ -19,4 +19,4 @@ The Trashbusters say that being outdoors, seeing wildlife and seeing clean beach
 
 ## Teach and ask
 
-A volunteer is a person who chooses to help a group's work and is not paid. Ask: why do they do it? Any answer tied to what the summary says meets: being outdoors, seeing wildlife, clean beaches, visitors enjoying the beach. Then ask who guides (the park staff member) and who does a part (the volunteers). Say plainly that we know only what the page says.
+A volunteer is a person who chooses to help a group's work and is not paid. Compare who guides and who helps here and in the library. Check each raised picture. Ask why the volunteers do it and scan all mimes. Reread the motive sentence if needed. Any answer tied to what the summary says meets: being outdoors, seeing wildlife, clean beaches, visitors enjoying the beach. The park staff member guides and the volunteers do a part. Say plainly that we know only what the page says.

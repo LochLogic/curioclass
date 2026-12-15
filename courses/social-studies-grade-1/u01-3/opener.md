@@ -13,7 +13,11 @@ Five days, 6 to 10, of 30 minutes. Day 6 teaches role and goal with Bean Row, an
 
 ## How the days run
 
-Day 6: reopen and retrieval, Bean Row, act the roles, what would be missing, exit. Day 7: return and repair, two pictures, the Trashbusters, who does what, exit. Day 8: return and plan, tidy-up practice (not scored), picture feedback, retry, explain and draw, exit. Day 9: source orientation (5), paper items (12), claim and hearing (13). Day 10: revisit, targeted teaching in at most four groups, a fresh try, self-check and exit.
+Read all text aloud. Days 6 and 7 use Warm-up, Teach, Together, On your own, Partners and Exit ticket. Day 6 (5, 6, 5, 7, 3, 4 minutes) checks simultaneous Bean Row mimes against each scene. Day 7 (4, 5, 6, 9, 2, 4) compares the library with the real account. Scan each role card, reread for a missed link and try again. Everyone holds pictures and draws evidence before comparing. Use individual work time for smaller repairs, including day 7's paper collector. Sample the first and second sets of six during partner practice.
+
+Day 8 is a project. Check every plan sketch for an action. Practice alone for six minutes and at tables for nine. Return feedback for two, retry for three, then explain and draw for three before the two-minute exit. Keep practice separate from the record. Day 9 uses five minutes for orientation, twelve for paper and thirteen for the drawn and spoken claim. Hold day 8 exits until day 10. Day 10 uses five minutes to check everyone's part against returned work, ten for groups, ten for an independent fresh card and five for self-check and exit.
+
+Both exit prompts go to everyone. Give the mark first. Then each child prepares a private spoken answer and shows the idea with hands or a picture. Partners take turns in two waves. Scan everyone in each wave. Accept an aid or private response. Record visible evidence apart from words heard. After class allow five minutes for 30 cards at ten seconds each.
 
 ## The ideas, at an adult's level
 

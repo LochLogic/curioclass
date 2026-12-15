@@ -7,7 +7,7 @@ credit: ours
 ---
 # Question board cards (days 1 to 9)
 
-The question board is a large sheet of chart paper that stays on the wall beside the wonder wall until day 9. The teacher holds the cards; children hold only the card they place.
+The question board is a large sheet of chart paper that stays on the wall beside the wonder wall until day 9. The teacher holds the cards; children hold their own picture sources during independent work.
 
 ## The board
 
@@ -29,4 +29,4 @@ Each card has a picture clue and is read aloud once, then echoed once by the cla
 
 ## Using the board
 
-On day 1 the three cards go under the big question. On day 2 each card gets a fact card and a word card beside it. On days 3, 5 and 8 the card being answered is read aloud at the start. On day 9 the board stays up as a picture support; the examples worked in teaching are taken down.
+On day 1 co-write the three questions using their clues. Post them under the big question after checking big and small by fingers. On day 2 each card gets a fact card and a word card beside it. On days 3, 5 and 8 the card being answered is read aloud at the start. On day 9 the board stays up as a picture support; the examples worked in teaching are taken down.
