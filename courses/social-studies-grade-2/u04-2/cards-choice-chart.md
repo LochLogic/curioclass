@@ -7,7 +7,7 @@ credit: ours
 ---
 # Choice chart cards, days 54 and 55
 
-Invented for practice. Plain black line drawing on white. The chart has two boxes: "we chose" and "we gave up".
+Invented for practice. Plain black line drawing on white. Give each child a chart. Check both placements together. The chart has two boxes: "we chose" and "we gave up".
 
 ## The class's tokens
 
