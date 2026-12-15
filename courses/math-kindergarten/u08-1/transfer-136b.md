@@ -5,6 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use only the assigned route in On your own. Keep the original and give written feedback for day 142 revision.
 ---
 # Geometry transfer
 

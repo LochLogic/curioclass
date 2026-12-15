@@ -5,6 +5,7 @@ unit: 8.2
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 143
 

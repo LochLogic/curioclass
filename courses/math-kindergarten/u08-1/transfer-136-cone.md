@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Use only the assigned first-unmet route; never show these reserved masters in repair. Real matching model beside picture. For a spoken E/F route, scribe actual words beside the child's paper mark, without providing the word. Six 45-second language turns per funded day; pending names continue days 137 to 140.
+teacher_note: Use only the assigned first-unmet route; never show these reserved masters in repair. Real matching model beside picture. For a spoken E/F route, scribe actual words beside the child's paper mark, without providing the word. Six 45-second language turns per funded day; pending names continue days 137 to 140. Use only the assigned route in On your own. Keep the original and give written feedback for day 142 revision.
 ---
 # Geometry transfer
 

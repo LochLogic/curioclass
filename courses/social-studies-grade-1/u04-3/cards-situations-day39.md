@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 39 situation cards
 
-Say first: "These groups are made up." Plain black line drawing on white, thick lines. One person acts in each picture. Print "invented for practice" in small letters on each card. One card for each of three tables. The teacher reads each card aloud.
+Say first: "These groups are made up." Plain black line drawing on white, thick lines. One person acts in each picture. Print "invented for practice" in small letters on each card. One copy per child of the table's case. Each also holds the day 32 cases and day 34 election record. The teacher reads each card aloud.
 
 ## Card 1: the blocks
 
@@ -23,4 +23,4 @@ Picture 1: a club shelf with paper, glue and scissors. Picture 2: a child with a
 
 ## For the teacher
 
-Each child picks talk, a vote or an election, and completes "The fairest way is ___ because ___. That is why ___." by drawing, pointing or dictating. Likely: card 1 talk, card 2 a vote, card 3 an election. Another method may be fair when its reason fits (for example, the group could talk to choose the leader if all agree).
+Each child picks talk, a vote or an election, and completes "The fairest way is ___ because ___. That is why ___." by drawing, pointing or dictating. Look for a link to the earlier cases and the garden ballot. Partners check that the reason and closing fit. Likely: card 1 talk, card 2 a vote, card 3 an election. Another method may be fair when its reason fits (for example, the group could talk to choose the leader if all agree).

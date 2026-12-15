@@ -21,7 +21,7 @@ The same outline and north direction apply to both layers.
 Dates and size limits for these invented records: pretend years P to Q; selected events only.
 They are not an extract of a real catalog.
 
-## Relief layer, day 78 onward
+## Relief layer, mountain and ocean on day 77, full key from day 78
 
 ![Relief U](map-u-relief.svg)
 
@@ -44,9 +44,6 @@ Keep each key beside its own layer.
 | __________________________ | ______________ |
 | __________________________ | ______________ |
 
-## Unfamiliar pair, day 81 only
+## Day 81
 
-![Teaching pair U2](map-u2.svg)
-
-Use the event dots and relief marks as separate layers of one diagram.
-Keep original class strips beside later evidence tags.
+Use teaching pair W on your student page. Match north rows before tagging your strip.

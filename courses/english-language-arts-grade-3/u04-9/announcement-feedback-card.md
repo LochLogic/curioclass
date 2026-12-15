@@ -7,7 +7,7 @@ credit: ours
 ---
 # Announcement feedback card (days 153 and 155)
 
-Print one for each child, one side, with a ruled space. The listener ticks three boxes and writes one phrase. The card goes back to the speaker.
+On day 153 print one per child. On day 155 print three per child, one per rehearsal and one for the exit. Leave the backs blank. The card goes back to the speaker.
 
 Speaker: ____________________ Listener: ____________________
 
@@ -20,3 +20,9 @@ Speaker: ____________________ Listener: ____________________
 One phrase I heard that was clear: ________________________________________
 
 One change I would try: ________________________________________
+
+Day 155 exit only. Copy both sentences on the back if there is no recording.
+
+Two complete sentences ____   Result explained ____   Cue words silent ____
+
+File or speaker number ________

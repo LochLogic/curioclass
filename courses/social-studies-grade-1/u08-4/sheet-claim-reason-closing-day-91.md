@@ -13,4 +13,4 @@ Name: ______________   Date: ______________
 |---|---|---|
 | (draw, write a word or say it) | (draw, write a word or say it) | (draw, write a word or say it) |
 
-Day 91 is practice and is never scored.
+Use these boxes for dictation in place of the three student boxes. Day 91 is practice.

@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.5
 version: draft, not yet taught
 credit: ours
+teacher_note: neutral launch three minutes, independent review and collection six minutes. No earlier work is scored. Yesterday's feedback stays held until 117. No live plants, animals, tools or shared viewing turns today.
 ---
 
 # Day 116: two structure arguments
@@ -52,6 +53,3 @@ ________________________________________________________________
 ________________________________________________________________
 
 ________________________________________________________________
-Teacher: neutral launch three minutes, independent review and collection six minutes.
-No earlier work is scored. Yesterday's feedback stays held until 117.
-No live plants, animals, tools or shared viewing turns today.

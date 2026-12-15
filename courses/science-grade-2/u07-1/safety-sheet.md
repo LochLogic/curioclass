@@ -1,5 +1,6 @@
 ---
 piece: blank
+teacher_note: On both survey days read the rules before moving. Count out and back. Two adults outdoors. Verify washing capacity ahead of time. Use the indoor pictures if unsafe or short of adults or washing places.
 course: science-grade-2
 unit: 7.1
 version: draft, not yet taught
@@ -9,7 +10,7 @@ credit: ours
 
 # Safety sheet (unit 7)
 
-Read each line aloud with the picture. Children point to the picture for each line.
+Point to each rule as you hear it.
 
 1. Closed shoes on. (Picture: a pair of shoes.)
 2. We stay on the path and in sight. (Picture: children in a line on a path.)

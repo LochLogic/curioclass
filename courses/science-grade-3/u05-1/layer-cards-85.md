@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Five thick cards, one set for each pair. Each shows a band of rock with a few finds. The teacher says: These were laid down one on another, and no one has moved them. This is the order, oldest at the bottom.
+Five thick cards, one set for each pair. Each shows a band of rock with a few finds. Start with undisturbed layers. Use the displayed order.
 
 ## The five cards, oldest first
 
@@ -22,7 +22,7 @@ Five thick cards, one set for each pair. Each shows a band of rock with a few fi
 
 ## What pairs do
 
-Lay the five cards in order. Say which is older and which is younger. Then flip the whole stack over. Say what you can no longer tell.
+Lay the five cards in order. Say which is older and which is younger. Then flip the whole stack over. Explain what depth alone can tell you after the flip.
 
 ## Words
 

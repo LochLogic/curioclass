@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 6.4
 version: draft, not yet taught
@@ -10,6 +11,8 @@ credit: ours
 Teacher only. Keep apart from cards-exits-133-136.md. Marking: shown, shown with help, not yet seen.
 
 Card note: on the E133 card, X only lists the rules.
+
+Check both Detail Card responses, the single overlap answer and both Gloss Card responses for every child. Route G or Q to day 134 and M to day 136. Return gloss slips with notes on day 139.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

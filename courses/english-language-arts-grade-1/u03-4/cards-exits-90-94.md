@@ -5,74 +5,60 @@ unit: 3.4
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 90 to 94
+# Exit cards and key, days 90 to 94
 
-The "pictures" entries reread a named part of the unit's own texts (texts/g1-u3-01) and need only their three pictures: plain black line drawings on white, thick lines, no shading, no printed words except a label a picture names. The "card" entries are made up for practice: print "invented for practice" in small letters at the foot of each. Children do not read the cards; you read the lines aloud.
+Teacher copy only. Prepare a clean copy of the named text or practice card and numbered choices for each child. Draw the named pictures in order with simple outlines. Hide the key and any print for dictation. Read aloud. Allow five minutes for Topic. Everyone answers on paper alone before pairs speak at the same time. For spoken reasons keep a word, sketch or mark on the evidence. Leave anything you cannot verify open. Collect every ticket. After class allow 30 times 20 seconds for Topic and 30 times six seconds for the word slips. Record help separately.
 
-## Day 90 card (s03-X90a, W.1.8)
+## Day 90
 
-This card is invented for practice. Show the card and read it aloud: "A pigeon's wings help it fly. A pigeon's beak picks up seeds." Show three pictures: the pigeon's beak, the pigeon's wing, a seed. Say: "Point to the part you would research to learn how the pigeon gets food." Hear the day's rotating six.
+**s03-X90a** This card is invented for practice. Show the card and read it aloud: "A pigeon's wings help it fly. A pigeon's beak picks up seeds." Show three pictures: the pigeon's beak, the pigeon's wing, a seed. Say: "Point to the part you would research to learn how the pigeon gets food." Every child marks the choice independently.
 
-**Right answer:** The pigeon's beak.
+**s03-X90b** This card is invented for practice. The same card stays in view. Say: "Say one question about that part that a source could answer." Every child answers independently. Have each child use a question mark and sketch the part and job.
 
-## Day 90 card (s03-X90b, W.1.7)
+## Day 91
 
-This card is invented for practice. The same card stays in view. Say: "Say one question about that part that a source could answer." Hear the day's rotating six.
+**s03-X91av2** Read aloud the part of Wings in Motion headed Fast Hummingbird Wings, page 2, and its glossary line: "hover: to stay in one place in the air." Show three pictures: a hummingbird staying still in the air by a flower, the cover with its flock of birds, a bird asleep. Say: "Point to the picture that matches the fact you found." Every child marks the choice independently.
 
-**Right answer:** A question such as: How does the beak pick up seeds?
+**s03-X91bv2** The same page stays in view. Say: "How do the heading and the glossary help you explain the fact?" Every child answers independently. Have each child connect the two features to what they tell.
 
-## Day 91 pictures (s03-X91av2, RI.1.5)
+## Day 92
 
-Passage: Wings in Motion, page 2, Fast Hummingbird Wings, and the page 3 glossary line hover (day 91 works Feathers Protect).
+**s03-X92av2** Reread aloud the part of Duck at the Pond headed Feet, page 2. Show three pictures: a duck's webbed feet, a splash of water, a duck's beak. Say: "Point to the picture this part is mostly about." Every child marks the choice independently.
 
-Read aloud the part of Wings in Motion headed Fast Hummingbird Wings, page 2, and its glossary line: "hover: to stay in one place in the air." Show three pictures: a hummingbird staying still in the air by a flower, the cover with its flock of birds, a bird asleep. Say: "Point to the picture that matches the fact you found." Hear the day's rotating six.
+**s03-X92b** This card is invented for practice. Read the new card aloud: "Source X: A swift has long, narrow wings. Source Y: A swift's long, narrow wings help it fly fast." Say: "Tell me one note from X and one from Y, and say which is which." Every child answers independently. Have each child put a sketch by each source letter.
 
-**Right answer:** The hummingbird staying in one place in the air.
+## Day 93
 
-## Day 91 pictures (s03-X91bv2, RI.1.5)
+**s03-X93av2** Reread aloud the part of Feathers Protect headed Feathers for Flight, page 2. Show three pictures: a bird's wing feathers, a cloud alone, a bird eating. Say: "Point to the picture that is the topic of a paragraph about this part." Every child marks the choice independently.
 
-Passage: Wings in Motion, page 2, Fast Hummingbird Wings, and the page 3 glossary line hover (day 91 works Feathers Protect).
+**s03-X93b** This card is invented for practice. Read the new card aloud: "A peacock has long, bright tail feathers. A peacock spreads them like a fan." Say: "Say a topic sentence for it, with one fact." Every child answers independently. Have each child show the topic and fact as a picture sentence.
 
-The same page stays in view. Say: "How do the heading and the glossary help you explain the fact?" Hear the day's rotating six.
+## Day 94
 
-**Right answer:** The heading shows where to look; the glossary says hover means to stay in one place in the air.
+**s03-X94a** This card is invented for practice. Show the card and read it aloud: "A stork has a heavy beak. It hunts frogs in shallow water. The draft, read aloud: A stork uses its feathers to catch frogs. And then..." Show three pictures: the stork's beak, the stork's feathers, the stork's legs. Say: "Point to the part picture that the draft should use." Every child marks the choice independently.
 
-## Day 92 pictures (s03-X92av2, RI.1.2)
+**s03-X94b** This card is invented for practice. The same card stays in view. Say: "Say a closing sentence that finishes the paragraph." Every child answers independently. Have each child link the ending back to the topic.
 
-Passage: Duck at the Pond, page 2, Feet (day 92 works the Feathers part against Feathers Protect).
+## Teacher key
 
-Reread aloud the part of Duck at the Pond headed Feet, page 2. Show three pictures: a duck's webbed feet, a splash of water, a duck's beak. Say: "Point to the picture this part is mostly about." Hear the day's rotating six.
+Accept equivalent evidence from the named part. Keep each mark separate. For a spelling, check the sounds in order and then the conventional spelling.
 
-**Right answer:** The duck's webbed feet.
+- s03-X90a The pigeon's beak.
+- s03-X90b A question such as: How does the beak pick up seeds?
+- s03-X90-F Read "Ben has a donut." Then dictate **donut** alone.
 
-## Day 92 card (s03-X92b, W.1.8)
+- s03-X91av2 The hummingbird staying in one place in the air.
+- s03-X91bv2 The heading shows where to look; the glossary says hover means to stay in one place in the air.
+- s03-X91-F Read "We can open it." Then dictate **open** alone.
 
-This card is invented for practice. The same card stays in view. Say: "Tell me one note from X and one from Y, and say which is which." Hear the day's rotating six.
+- s03-X92av2 The duck's webbed feet.
+- s03-X92b X: long and narrow wings. Y: the wings help it fly fast.
+- s03-X92-F Read "Read the label." Then dictate **label** alone.
 
-**Right answer:** X: long and narrow wings. Y: the wings help it fly fast.
+- s03-X93av2 The bird's wing feathers.
+- s03-X93b A peacock has long, bright tail feathers; it spreads them like a fan.
+- s03-X93-F Read "The hotel has a bed." Then dictate **hotel** alone.
 
-## Day 93 pictures (s03-X93av2, RI.1.2)
-
-Passage: Feathers Protect, page 2, Feathers for Flight (day 93 drafts from the duck feather notes).
-
-Reread aloud the part of Feathers Protect headed Feathers for Flight, page 2. Show three pictures: a bird's wing feathers, a cloud alone, a bird eating. Say: "Point to the picture that is the topic of a paragraph about this part." Hear the day's rotating six.
-
-**Right answer:** The bird's wing feathers.
-
-## Day 93 card (s03-X93b, W.1.2)
-
-This card is invented for practice. The same card stays in view. Say: "Say a topic sentence for it, with one fact." Hear the day's rotating six.
-
-**Right answer:** A peacock has long, bright tail feathers; it spreads them like a fan.
-
-## Day 94 card (s03-X94a, W.1.2)
-
-This card is invented for practice. Show the card and read it aloud: "A stork has a heavy beak. It hunts frogs in shallow water. The draft, read aloud: A stork uses its feathers to catch frogs. And then..." Show three pictures: the stork's beak, the stork's feathers, the stork's legs. Say: "Point to the part picture that the draft should use." Hear the day's rotating six.
-
-**Right answer:** The stork's beak.
-
-## Day 94 card (s03-X94b, W.1.2)
-
-This card is invented for practice. The same card stays in view. Say: "Say a closing sentence that finishes the paragraph." Hear the day's rotating six.
-
-**Right answer:** A sentence such as: The beak helps the stork get food.
+- s03-X94a The stork's beak.
+- s03-X94b A sentence such as: The beak helps the stork get food.
+- s03-X94-F Read "Get the tape." Then dictate **tape** alone.

@@ -11,7 +11,7 @@ Print "made up, for practice" on invented cards. Read every line aloud once.
 
 ## Day 106 repair
 
-K (5 minutes): two made-up colony bands on the wall strip, Colony T 1590 to 1640 and Colony U 1620 to 1650. Pairs say which was there when the second began. Response: each child fixes the one cell the teacher's note names, in colored pencil.
+During On your own, K (5 minutes) uses two made-up colony bands on the wall strip, Colony T 1590 to 1640 and Colony U 1620 to 1650. Each child marks the overlap. The Warm-up comes first. Each child fixes the cell named in the assessment note in color.
 
 ## Why Puritans came
 
@@ -40,18 +40,18 @@ Fresh made-up cause cards: a town's well dried up; a barn caught fire; a town fe
 
 ## Retrieval
 
-Leader cards from day 103 and the idea of perspective from day 98. Ask: what did each want to keep?
+Leader cards from day 103 and the idea of perspective from day 98. Each child shows who saw the visit from the Wampanoag side.
 
 ## Ousamequin's life
 
 Ousamequin was the Great Sachem of the Wampanoag in 1620. English records call him Massasoit. Sachems cared for their people, settled disputes and oversaw talks with other groups. In summer 1621 two colonists visited his town of Pokanoket to cement an alliance. (Pilgrim Hall, U5I.) Boxes: before, action, after. The Wampanoag live today.
 
-## Pairs: Winthrop and Metacom
+## On your own: Winthrop and Metacom
 
 Card 1. John Winthrop. Colony of Massachusetts Bay. Role: led the first wave of 1630, governor 12 of the first 20 years. (U5Z.) Answered to: the colony; the king's charter.
-Card 2. Metacom, also called King Philip. Wampanoag. Role: sachem of the Wampanoag from 1662 to 1676, son of Massasoit. Decision: led his people through the war of 1675 to 1678, which is named for him. Why: our page does not say, so that box stays blank. (Mashpee Wampanoag Tribe, U5AC.) Answered to: his people, as a sachem.
+Card 2. Metacom, also called King Philip. Wampanoag. Role: sachem of the Wampanoag from 1662 to 1676, son of Massasoit. Decision: led during the war beginning in 1675, which is named for him. Why: our page does not say, so that box stays blank. (Mashpee Wampanoag Tribe, U5AC.) Answered to: his people, as a sachem.
 
-Each pair fills a card for each leader: role, a decision, interest, whom he answers to. They find the two led in different years and did not talk with each other: Winthrop in the 1630s, Metacom in the 1670s.
+Mark leadership dates together. Fill each card alone. Keep unstated motives blank. Compare roles and decisions afterward.
 
 Record: "Winthrop ___ because ___. Metacom ___."
 
@@ -90,7 +90,7 @@ Work Terms Table: how long, who decides, free after.
 
 Slavery was legal in Massachusetts. Enslaved people were held against their will and denied freedom. In Boston they worked in homes, shops, farming, shipbuilding and at sea. Before 1700 most enslaved people in Boston were Native American. (City of Boston Archaeology, U5R.) Fill the same table. Compare it with Ned's line.
 
-## Pairs: six made-up work cards
+## On your own: six made-up work cards
 
 Sort into service term, then free, and enslaved, denied freedom.
 1. Dara works four years to pay a debt, then leaves.
@@ -108,10 +108,10 @@ Work Terms Table again from two fresh made-up cards. Never acted out.
 
 Columns: then, now, what stayed. Worked case: light to read by, a candle or lamp then and electric light now. Changed: the source of light. Stayed: people need light to see and read.
 
-## Pairs
+## Together, then On your own
 
 Pair 1. Washing clothes by hand at a river, and a washing machine. Made up.
-Pair 2. The day 108 house picture, and a present-day house card, made up, not a child's home (AB).
+Pair 2. A timber house lit by candles and a house with electric light, both made up (AB).
 
 ## Record
 
