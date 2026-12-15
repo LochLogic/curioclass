@@ -265,12 +265,16 @@ def check_block(parts, block_min, kind, engine, grade='', in_run=False):
         roles.append(r)
         if engine != 'respond' and not strict:
             f.append('part "%s" does not start with a role word%s' % (n, ' (reads as %s)' % r if r else ''))
-    # alone then partners is the default; a swap of the two is allowed
+    # Partners and On your own may run in either order: put a swapped pair in the engine's own order (alone then
+    # partners in most engines; language and people-skill list Partners first, 2026-12-15 proof reads)
+    steps, ptr, hit = eg['steps'], 0, set()
+    at = {r: next((k for k, (st, _) in enumerate(steps) if r in st), None) for r in ('Partners', 'On your own')}
+    first, second = ('Partners', 'On your own') if None not in at.values() and at['Partners'] < at['On your own'] \
+        else ('On your own', 'Partners')
     seq = list(roles)
     for i in range(len(seq) - 1):
-        if seq[i] == 'Partners' and seq[i + 1] == 'On your own':
+        if seq[i] == second and seq[i + 1] == first:
             seq[i], seq[i + 1] = seq[i + 1], seq[i]
-    steps, ptr, hit = eg['steps'], 0, set()
     if steps:
         for r in seq:
             if r is None:
