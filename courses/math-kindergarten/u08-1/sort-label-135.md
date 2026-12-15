@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Three sort minutes, then three separate one-minute numeral asks and one minute launch/collection: five Model plus two Connected work minutes. Nothing is cut: children draw a line from each loose top picture to the space below its mat's label line. The picture above each label line names the mat and is never counted; say so aloud. Read each stem separately, waiting for its paper response. Collect before showing feedback.
+teacher_note: Three sort minutes, then three separate one-minute numeral asks and one minute launch/collection: seven minutes at the start of On your own. Nothing is cut: children draw a line from each loose top picture to the space below its mat's label line. The picture above each label line names the mat and is never counted; say so aloud. Read each stem separately, waiting for its paper response. Collect before showing feedback.
 ---
 # Sort and label
 

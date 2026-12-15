@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Target is a green ball; choices are an orange sphere and green cone. Keep an actual sphere beside its picture. If using pencil only, stripe target/cone and leave sphere plain; explain the texture cue, not the shape answer.
+teacher_note: Target is a green ball; choices are an orange sphere and green cone. Keep an actual sphere beside its picture. If using pencil only, stripe target/cone and leave sphere plain; explain the texture cue, not the shape answer. Use only the assigned route in On your own. Keep the original and give written feedback for day 142 revision.
 ---
 # Geometry transfer
 
