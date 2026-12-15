@@ -8,7 +8,7 @@ credit: ours
 
 # Product W card (day 101, revised on day 102)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Read aloud once. Each child works alone on paper, with squared paper and a copy of the seasonal expectation model.
+Invented for practice. Read aloud once. Each child works alone on paper, with squared paper and a copy of the seasonal expectation model.
 
 ## Lake station records
 

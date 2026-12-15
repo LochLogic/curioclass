@@ -8,22 +8,28 @@ credit: ours
 
 # Repair sheets, day 117
 
-Four seven-minute groups. The rest work in pairs from the written repair.
+Work in your assigned group. Write your own revision, then compare the evidence. Other groups work at the same time. All cases are invented for practice.
 
-## Group 1: displays (A)
+## Group 1. Displays
 
-Wrong beside right. Someone might say: 14 days, so 14 marks. Each mark is 2 days, so 7 marks. Rebuild one bar with counters grouped by the key.
+A child used 14 marks for 14 days. The key says each mark represents two days. Group paper counters by the key. Rebuild the bar.
 
-## Group 2: evidence spans (B, C)
+## Group 2. Evidence spans
 
-Wrong beside right. Someone might say: one stormy day, so the season is stormy. The usual comes from many days. Someone might say: this year is the climate. Climate is the range over many years. Lay the odd day beside the season's records.
+A child calls a season stormy after one storm. The other nine entries were calm. Put that day beside the rest.
 
-## Group 3: source links (D)
+Another child calls one year the climate. The last May had six rainy days. Thirty Mays had three to ten rainy days each. Place the six in that range.
 
-Wrong beside right. Someone might say: Region Y is dry. Join both cards: warm all year and rain in only 3 months. Link one detail from each card.
+## Group 3. Source links
 
-## Group 4: design reasoning (E, F, G)
+A child wrote only that Region Y is dry.
 
-Wrong beside right. Someone might say: the shelter stops the storm. It lessens what the wind does to the markers. Someone might say: cost does not matter if it works. Check the limit box. Someone might say: it worked in the model, so real places are safe. Name one condition not tested.
+Atlas card. Region Y is warm year-round.
 
-Each child states one revision, 45 seconds each. A larger group has seven speak while the rest write.
+Station card. Rain falls in only three months.
+
+## Group 4. Design reasoning
+
+A child says a shelter stops storms and protects every real site at any cost. A model shelter kept more markers in place during wind trials. It cost six tokens. The budget was six. No trial used stronger wind.
+
+Use the evidence for your correction. Keep your own written work.
