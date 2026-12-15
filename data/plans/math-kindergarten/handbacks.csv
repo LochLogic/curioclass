@@ -69,9 +69,9 @@ from_day,to_day,what,where,minutes,error,note
 82,83,s04-F2a-talk-82 s04-F2b-talk-82 s04-F1a-talk-82 s04-F1b-talk-82,Finish,4,,"Children 21 to 30 revise the story and picture records privately on a copy after the one-minute return. Keep original, written feedback, spoken responses and revision together. Never share corrected work while anyone is waiting."
 79,83,s04-F2a s04-F2b s04-F1a-expression s04-F1a-equations s04-F1b-expression s04-F1b-equations,Interpret,10,,"Unit 4: Score retained earlier-made evidence after feedback/revision, F1 four teacher minutes and F2 six. Children work independently; no new secure interview."
 84,85,sC-E84-1 sC-E84-2 sC-E84-3 sC-E84-4 sC-E84-5 sC-E84-6 sC-E84-7 sC-E84-8 sC-E84-9 sC-E84-10 sC-E84-R sC-E84-9b sC-E84-9c sC-E84-9d sC-E84-9e,Return and carry,5,,"Return the day 84 packet. Look at the picture cue for one minute, revise a copy for three and file for one. Keep carried judgments."
-84,86,sC-E84-1 sC-E84-2 sC-E84-3 sC-E84-4 sC-E84-5 sC-E84-6 sC-E84-7 sC-E84-8 sC-E84-9 sC-E84-10 sC-E84-9b sC-E84-9c sC-E84-9d sC-E84-9e,Focused groups,36,,Combined day 84 and 85 referrals. Book the three 12-minute blocks once here. Each child works on one need. Shape gaps stay in Next need.
-85,86,sC-E85-L1 through sC-E85-L11 and sC-E85-C1 through sC-E85-C5,Return and repair,5,,"One minute for the picture cue, three to revise a copy and one to file both."
-85,86,missing-label and counting record,Focused groups,0,,Use the same 36 minutes booked on the day 84 to 86 Focused groups row. Merge both lists before grouping. No additional time.
+84,86,sC-E84-1 sC-E84-2 sC-E84-3 sC-E84-4 sC-E84-5 sC-E84-6 sC-E84-7 sC-E84-8 sC-E84-9 sC-E84-10 sC-E84-9b sC-E84-9c sC-E84-9d sC-E84-9e,Groups,19,,One shared 19-minute block for days 84 and 85. Three groups work at once. Teacher joins the largest. Keep shape needs pending.
+85,86,sC-E85-L1 through sC-E85-L11 and sC-E85-C1 through sC-E85-C5,warm-up,5,,"One minute of visible tray recall, three to revise and one to file."
+85,86,missing-label and counting record,Groups,0,,One shared 19-minute block for days 84 and 85. Three groups work at once. Teacher joins the largest. Keep shape needs pending.
 86,87,sC-P86-count sC-P86-compare sC-P86-symbol; assigned sC-X86 form,own,5,,First five minutes of On your own for written feedback and revision of practice and the assigned exit. Keep first marks. Judge eligible work afterward.
 87,88,s05-X87,warm-up,5,B,"Return all thirty annotated papers. First needs B, one five-minute action per letter with fresh supplied-record retry included. More than ten triggers class repair, otherwise small group. Six oral samples on collection day only; every other child reached through marked paper and feedback, unheard reasons stay pending. Further needs wait, no added oral round."
 87,88,s05-P87,warm-up,0,,"Return annotated practice in the existing combined exit/feedback allocation, not an additional repair. All paper reached; no unbudgeted individual explanation."
@@ -307,8 +307,8 @@ from_day,to_day,what,where,minutes,error,note
 150,151,s08-G150-1 s08-G150-2 s08-G150-3 s08-G150-4 s08-G150-5 s08-G150-6 s08-P150-1 s08-P150-2,fluency observations,0,,"Practice feedback is immediate on day made; papers returned next day within existing distribution, no second interview or added repair block. Return only actual marks. Card four stays sealed. The first result claim also stays sealed."
 151,152,s08-F1a s08-F1b s08-F1c s08-F1d and day 151 practice/exit s08-G151-1 s08-G151-2 s08-G151-3 s08-G151-4 s08-G151-5 s08-G151-6 s08-P151-1 s08-P151-2,Revision,3,,"Written feedback after 151, independent revision 152 before first judgment for final ten. Receiving day writer funds Revision; no second battery."
 151,153,unit 8 finalized earlier component records,Record,0,,"Carry once, no rescore/recollection. Missing components remain pending."
-150,154,s08-X150 needs,Groups,5,C,Selected five-minute removal group within the existing forty-minute Groups part; fresh partial three-remove-two correction. Other children use independent known tasks; no reserved-case replay.
-151,154,s08-X151 and remaining gaps,Groups,5,M,Selected five-minute hidden/visible group within existing Groups minutes. Fresh three-total/two-visible/one-hidden partial correction; other children continue independent known work. Remaining needs stay named and pending.
+150,154,s08-X150 needs,Groups,5,C,"Five minutes within Groups to correct removal with four take two. Use the taught action on a new case, never the exit."
+151,154,s08-X151 and remaining gaps,Groups,5,M,Five minutes within Groups to separate hidden and seen parts of four. Keep the day 155 hidden transfer unseen.
 147,148,s08-P147-2 observed cover error,warm-up,4,M,Observed practice cover error only. Check a fresh cover within four after the short count. Give the L group a separate turn during individual work.
 135,136,s08-Q135-flat s08-Q135-count,response centers,0,,Return unscored diagnostic notes during independent work. Keep the priority transfer separate.
 146,147,s08-P146-3,counting observations,0,,"Unscored pattern note returned with other picture feedback during independent unassigned time, not a new interview."
@@ -336,15 +336,15 @@ from_day,to_day,what,where,minutes,error,note
 148,149,s08-P148-3,warm-up,0,,"Supplied-claim practice feedback immediate; return paper next day with packet, no extra interview."
 151,152,s08-P151-3,Revision,0,,"Supplied-claim practice feedback immediate; return paper next day with packet, no extra interview."
 152,153,day 152 number display and teen products,Revision,3,,"Written feedback after 152, independent revision 153 before first judgment."
-153,154,day 153 partner and feature products,Revision,3,,"Written feedback after 153; independent revision 154, eligible judgment afterward."
-152,154,day 152 count and teen needs,Groups,0,,"Shared funded 40-minute Groups block, selected priorities only."
-153,155,day 153 partner comparison and shape needs,Groups,0,,"Shared funded 40-minute Groups block, selected priorities only."
-154,155,day 154 fresh transfer papers,Revision,3,,"Written feedback, independent revision, then component judgment."
-155,156,day 155 fresh transfer papers,Revision,3,,"Written feedback, independent revision, then component judgment."
-154,156,day 154 unresolved components,centers,0,,Use funded Targeted centers; not an extra rotation.
-155,156,day 155 unresolved components,centers,0,,Use funded Targeted centers; not an extra rotation.
-156,157,day 156 practice and sC-X156,Revision,3,,Written feedback after 156; independent revision 157 before judgment.
-157,158,day 157 practice and sC-X157,Revision,3,,"Receiving day needs three independent Revision minutes before judgment, inside a five-minute return slot; not another check."
+153,154,day 153 partner and feature products,warm-up,3,,Return written picture feedback for three minutes of independent revision before judgment. Preserve originals and help.
+152,154,day 152 count and teen needs,Groups,0,,Concurrent Groups for 25 minutes. Use one priority per child. Teacher starts with the largest.
+153,155,day 153 partner comparison and shape needs,Groups,0,,Concurrent Groups for 25 minutes. Use one priority per child. Teacher starts with the largest.
+154,155,day 154 fresh transfer papers,warm-up,3,,Return written picture feedback for three minutes of independent revision before judgment. Preserve originals and help.
+155,156,day 155 fresh transfer papers,warm-up,3,,Return written picture feedback for three minutes of independent revision before judgment. Preserve originals and help.
+154,156,day 154 unresolved components,own,0,,One selected priority in the five small-group minutes during On your own. Carry remaining needs forward.
+155,156,day 155 unresolved components,own,0,,One selected priority in the five small-group minutes during On your own. Carry remaining needs forward.
+156,157,day 156 practice and sC-X156,warm-up,3,,Return written picture feedback for three minutes of independent revision before judgment. Preserve originals and help.
+157,158,day 157 practice and sC-X157,warm-up,3,,Return written picture feedback for three minutes of independent revision before judgment. Preserve originals and help.
 152,154,day 152 error J repair,Groups,0,J,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
 152,154,day 152 error L repair,Groups,0,L,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
 152,154,day 152 error P repair,Groups,0,P,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
@@ -355,13 +355,13 @@ from_day,to_day,what,where,minutes,error,note
 153,155,day 153 error U repair,Groups,0,U,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
 153,155,day 153 error V repair,Groups,0,V,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
 153,155,day 153 error W repair,Groups,0,W,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
-154,156,day 154 error A repair,centers,0,A,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
-154,156,day 154 error M repair,centers,0,M,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
-154,156,day 154 error P repair,centers,0,P,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
-154,156,day 154 error R repair,centers,0,R,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
-154,156,day 154 error Y repair,centers,0,Y,"Selected priority within the already funded receiving block, not added time. Feedback and independent revision return earlier; instruction follows this route."
-158,159,day 158 practice and sC-X158,Revision,3,,"Written picture feedback after class, independent revision before later judgment; original attempt and help preserved."
-159,160,day 159 practice and sC-X159,Revision,3,,"Written picture feedback after class, independent revision before later judgment; original attempt and help preserved."
+154,156,day 154 error A repair,own,0,A,One selected priority in the five small-group minutes during On your own. Carry remaining needs forward.
+154,156,day 154 error M repair,own,0,M,One selected priority in the five small-group minutes during On your own. Carry remaining needs forward.
+154,156,day 154 error P repair,own,0,P,One selected priority in the five small-group minutes during On your own. Carry remaining needs forward.
+154,156,day 154 error R repair,own,0,R,One selected priority in the five small-group minutes during On your own. Carry remaining needs forward.
+154,156,day 154 error Y repair,own,0,Y,One selected priority in the five small-group minutes during On your own. Carry remaining needs forward.
+158,159,day 158 practice and sC-X158,warm-up,3,,Return written picture feedback for three minutes of independent revision before judgment. Preserve originals and help.
+159,160,day 159 practice and sC-X159,warm-up,3,,Return written picture feedback for three minutes of independent revision before judgment. Preserve originals and help.
 1,2,unit 1 initially unheard sequence: roster 7 to 12,own,5,,"Hear these six, one 45-second counting ask each, 4.5 minutes plus 0.5 minute recording during On your own. Use that day's fresh loose practice, never an earlier reserved exit. Record new date and words; do not backfill day 1 sequence. Absentees use day 6 reserve."
 1,3,unit 1 initially unheard sequence: roster 13 to 18,own,5,,"Hear these six, one 45-second counting ask each, 4.5 minutes plus 0.5 minute recording during On your own. Use that day's fresh loose practice, never an earlier reserved exit. Record new date and words; do not backfill day 1 sequence. Absentees use day 6 reserve."
 1,4,unit 1 initially unheard sequence: roster 19 to 24,own,5,,"Hear these six, one 45-second counting ask each, 4.5 minutes plus 0.5 minute recording during On your own. Use that day's fresh loose practice, never an earlier reserved exit. Record new date and words; do not backfill day 1 sequence. Absentees use day 6 reserve."
@@ -656,3 +656,6 @@ from_day,to_day,what,where,minutes,error,note
 128,129,s07-X128b sort repair,own,5,D,Correct grouping by color. Address O separately in Counting centers.
 127,128,s07-X127a first names during ones,warm-up,2,,Use the next two minutes of ones practice for 4 to 6 and 10 to 12. Six single names at twenty seconds each including changes. Keep the game free.
 127,129,s07-X127a first names during ones,warm-up,2,,Use the next two minutes of ones practice for 16 to 21. Six single names at twenty seconds each including changes. Keep the game free.
+86,87,sC-P86-path sC-P86-pairs sC-P86-labels,own,0,,Return the independent practice with the same exit packet. Revise the flagged part in the shared time before judgment.
+154,155,sC-P154-row sC-P154-teen sC-P154-take sC-P154-tens sC-P154-join,warm-up,0,,Return the independent practice with the same exit packet. Revise the flagged part in the shared time before judgment.
+155,156,sC-P155-split sC-P155-ten sC-P155-length sC-P155-weight sC-P155-cup sC-P155-face sC-P155-hidden,warm-up,0,,Return the independent practice with the same exit packet. Revise the flagged part in the shared time before judgment.
