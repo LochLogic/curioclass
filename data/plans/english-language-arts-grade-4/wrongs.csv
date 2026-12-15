@@ -1302,3 +1302,47 @@ s02-K62-sort,Groups by first letter.,,,H,Compare with the stated job or source. 
 s02-K62-join,Calls stamps the subject.,,,V,Compare with the stated job or source. Retry the missed step privately.
 s02-K57-recall,The category name alone.,,,L,Compare with the stated job or source. Retry the missed step privately.
 s02-K55-purpose,Anything about any armadillo.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-K63-start,A conclusion starts another topic.,,,W,Check the marked part against the task and retry privately.
+s02-K63-arrow,The starting word is missing.,,,Z,Check the marked part against the task and retry privately.
+s02-K63-feature,Packed is the time link.,,,V,Check the marked part against the task and retry privately.
+s02-K63-word,dis,,,H,Check the marked part against the task and retry privately.
+s02-K64-arc,Switches from staying beside the ledge to reaching the crevice.,,,AA,Check the marked part against the task and retry privately.
+s02-K64-response,Boxes ledge as a time word.,,,V,Check the marked part against the task and retry privately.
+s02-K64-borrow,Meyer explains that it can also spray ink.,,,AP,Check the marked part against the task and retry privately.
+s02-K64-power,The body is protected by plates.,,,AK,Check the marked part against the task and retry privately.
+s02-K64-join,Camouflage is its only protection.,,,V,Check the marked part against the task and retry privately.
+s02-K64-word,jecte and d,,,AM,Check the marked part against the task and retry privately.
+s02-K65-start,The path tells the story.,,,Z,Check the marked part against the task and retry privately.
+s02-K65-phrase,The arm uncurled.,,,AB,Check the marked part against the task and retry privately.
+s02-K65-word,ted,,,AM,Check the marked part against the task and retry privately.
+s02-K66-start,She waved at her.,,,Z,Check the marked part against the task and retry privately.
+s02-K66-link,The word eye reverses them.,,,V,Check the marked part against the task and retry privately.
+s02-K66-word,scope,,,H,Check the marked part against the task and retry privately.
+s02-K67-start,Relief is the only event.,,,W,Check the marked part against the task and retry privately.
+s02-K67-limit,Works is the promise of certainty.,,,Q,Check the marked part against the task and retry privately.
+s02-K67-join,The counts are research findings.,,,V,Check the marked part against the task and retry privately.
+s02-K67-word,ion,,,H,Check the marked part against the task and retry privately.
+s02-K68-start,The whole plan needs work.,,,AJ,Check the marked part against the task and retry privately.
+s02-K68-source,I dislike the idea.,,,A,Check the marked part against the task and retry privately.
+s02-K68-reflect,I still like my plan.,,,AT,Check the marked part against the task and retry privately.
+s02-K68-word,re,,,H,Check the marked part against the task and retry privately.
+s02-K69-start,The narrator speaks the words.,,,Z,Check the marked part against the task and retry privately.
+s02-K69-place,The rocks tell who leaned closer.,,,Z,Check the marked part against the task and retry privately.
+s02-K69-join,Students count living animals.,,,V,Check the marked part against the task and retry privately.
+s02-K69-word,tn,,,AM,Check the marked part against the task and retry privately.
+s02-K70-sort,Writes sesion without checking the second s.,,,N,Check the marked part against the task and retry privately.
+s02-K71-start,After said.,,,AO,Check the marked part against the task and retry privately.
+s02-K71-mark,A period before the tag.,,,AO,Check the marked part against the task and retry privately.
+s02-K71-hear,"You could finish it now, he suggested.",,,AO,Check the marked part against the task and retry privately.
+s02-K71-word,trans,,,H,Check the marked part against the task and retry privately.
+s02-K72-start,He said he was leaving.,,,AG,Check the marked part against the task and retry privately.
+s02-K72-gap,Eli is a speaker.,,,AG,Check the marked part against the task and retry privately.
+s02-K72-ignore,That gap tells what happened ignores the event.,,,AG,Check the marked part against the task and retry privately.
+s02-K72-join,All hover flies have yellow and black bands.,,,V,Check the marked part against the task and retry privately.
+s02-K72-word,ably,,,H,Check the marked part against the task and retry privately.
+s02-K73-start,Drawing describes fish.,,,AF,Check the marked part against the task and retry privately.
+s02-K73-size,Spiny tells size.,,,AF,Check the marked part against the task and retry privately.
+s02-K73-fog,Twig is vague.,,,AB,Check the marked part against the task and retry privately.
+s02-K73-word,a,,,AM,Check the marked part against the task and retry privately.
+s02-K63-speech,Marks around Jo said.,,,AO,Point to the exact part on the practice line and try again.
+s02-K63-sound,Faint names the sound.,,,F,Point to the exact part on the practice line and try again.
