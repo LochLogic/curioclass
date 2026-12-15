@@ -38,52 +38,52 @@ from_day,to_day,what,where,minutes,error,note
 36,37,s01-X36,revision,3,M,"change the meaning, not only the copy"
 37,39,s01-X37 s01-A45 s01-A46 s01-A47 s01-A48 s01-A49 s01-A50 s01-A51 s01-A52 s01-A53 s01-A54 s01-A55,Apply repairs,8,K,give a step and its reason a reader can try
 38,39,s01-A56 s01-A57 s01-A58 s01-A59 s01-A60 s01-A61 s01-A62 s01-A63 s01-A64 s01-A65 s01-A66 s01-A67 s01-A68 s01-A69 s01-A70,Return and share,5,A,answer from the text and say where it is
-40,41,s02-X40,Opening,3,C,"read the nonliteral line twice, then say what the poet means and what the words say"
-41,42,s02-X41v2,Opening,3,Y,"number the events and read the arrows, cause first, then write the because sentence"
-42,43,s02-X42,Opening,3,O,"order three event cards, then add the time words"
-43,44,s02-X43,Opening,3,L,"rehearse the irregular pair in a sentence, then redo the exit sentence"
-44,45,s02-X44,Opening,3,U,"mark the spoken words first, then add speech marks and the comma"
-45,47,s02-X45 s02-A1 s02-A2 s02-A3,Feedback,3,F,"return the word check; compare the base and the ending, then read the words again"
-46,47,s02-X46,Opening,3,E,"place wondered, suspected and knew on a certainty line"
-46,47,s02-A4 s02-A5 s02-A6 s02-A7 s02-A8 s02-A9 s02-A10 s02-A11 s02-A12 s02-A13 s02-A14,Feedback,4,C,"return the day 46 sheets; one letter repaired on the board, then one item each in groups"
-47,48,s02-X47,Opening,3,S,"add the missing reason to a bare line, then reread it to a partner"
-48,49,s02-X48,Opening,3,N,"match the comparison pattern to what is compared, then say it aloud"
-49,50,s02-X49,Opening,3,AG,attach the dependent clause to a clause with a whole thought
-50,51,s02-X50 s02-X50b,Opening,3,R,read two verbs and choose the one that fits the effect
-51,52,s02-X51 s02-X51b,Opening,3,K,match one label to a spoken detail
+40,41,s02-X40,Warm-up: Unit,3,C,"read the nonliteral line twice, then say what the poet means and what the words say"
+41,42,s02-X41v2,Warm-up: Unit,3,Y,"number the events and read the arrows, cause first, then write the because sentence"
+42,43,s02-X42,Warm-up: Unit,3,O,"order three event cards, then add the time words"
+43,44,s02-X43,Warm-up: Unit,3,L,"rehearse the irregular pair in a sentence, then redo the exit sentence"
+44,45,s02-X44,Warm-up: Unit,3,U,"mark the spoken words first, then add speech marks and the comma"
+45,47,s02-X45 s02-A1 s02-A2 s02-A3,Return evidence,3,F,"return the word check; compare the base and the ending, then read the words again"
+46,47,s02-X46,Return and sort,3,E,"place wondered, suspected and knew on a certainty line"
+46,47,s02-A4 s02-A5 s02-A6 s02-A7 s02-A8 s02-A9 s02-A10 s02-A11 s02-A12 s02-A13 s02-A14,Groups: feedback,4,C,"return the day 46 sheets; one letter repaired on the board, then one item each in groups"
+47,48,s02-X47,Warm-up: Unit,3,S,"add the missing reason to a bare line, then reread it to a partner"
+48,49,s02-X48,Warm-up: Unit,3,N,"match the comparison pattern to what is compared, then say it aloud"
+49,50,s02-X49,Warm-up: Unit,3,AG,attach the dependent clause to a clause with a whole thought
+50,51,s02-X50 s02-X50b,Skills,3,R,read two verbs and choose the one that fits the effect
+51,52,s02-X51 s02-X51b,Skills,3,K,match one label to a spoken detail
 51,52,s02-A17 s02-A18 s02-A19 s02-A20 s02-A21 s02-A22 s02-A23 s02-A24 s02-A25 s02-A26 s02-A27 s02-A24b s02-A26b s02-A27b s02-P51-1 s02-P51-2,Skills,3,,hand back day 51's assessment and the two practice sheets with one written note each
-52,53,s02-X52 s02-X52b,Opening,3,Q,"close the problem the tale opened, not a new one"
-52,53,s02-A28 s02-A29 s02-A30 s02-A31 s02-A32 s02-A33 s02-A34 s02-A35,Feedback,3,O,return the tale with one written note; mark the one change it asks for
-53,54,s02-X53v2,Opening,3,B,join two ideas into one whole sentence
-53,56,s02-X53v2,Skills,8,AC,"make the change the note asks for in a margin version, not a copy"
-54,55,s02-X54v2 s02-X54bv2,Opening,3,V,choose a heading or an index entry from the question
-55,56,s02-X55v2 s02-X55bv2,Opening,3,Y,draw a cause to result arrow from the sentences
-55,56,s02-X55v2 s02-X55bv2,Talk,9,,"hear six children not yet heard, both asks, 90 seconds each, while the rest rehearse in pairs"
-55,57,s02-X55v2 s02-X55bv2,Talk,9,,"hear six more children not yet heard, both asks, 90 seconds each; the rest are seen on s02-P55-6 and s02-P55-9"
-56,57,s02-X56v2,Opening,3,AJ,join one detail of the diagram to one word of the strip
-57,58,s02-X57v2 s02-X57b,Opening,3,X,choose the category by what the fact tells
-58,59,s02-X58v2 s02-X58bv2,Opening,3,D,find the clue words in the same sentence
-59,60,s02-X59v2,Opening,3,Y,draw the cause to result arrow
-60,61,s02-X60 s02-X60b,Opening,3,W,turn the topic into one question the page answers
-61,62,s02-X61v2 s02-X61b,Opening,3,V,pick the heading from the request
-62,63,s02-X62v2 s02-X62b s02-X62cv2,Opening,3,A,keep each note to what its source says
-63,64,s02-X63,Opening,3,AB,test the joining word: does the second note belong with the first
-64,65,s02-X64 s02-X64b s02-X64c s02-X64d s02-X64e,Opening,3,L,say the right form of the verb aloud before writing it
-65,66,s02-X65 s02-X65b,Opening,3,Y,draw the cause to result arrow
-66,67,s02-X66 s02-X66bv2 s02-X66c,Opening,3,W,narrow the question to one frog and one detail
-67,68,s02-X67 s02-X67b s02-X67c,Opening,3,X,sort the note by what the fact tells
-68,69,s02-X68 s02-X68b s02-X68c s02-X68d,Opening,3,AA,sort the notes into body and home piles
-69,70,s02-X69,Opening,3,AD,"say the keys you pressed, line by line"
-70,71,s02-X70 s02-X70b s02-X70c,Opening,3,A,point to the line in the source before saying it
-71,72,s02-X71 s02-X71bv2,Opening,3,D,find the clue words in the same sentence
-71,72,s02-A67 s02-A68 s02-A69 s02-A70 s02-A71 s02-A72 s02-A73 s02-A74 s02-A75 s02-A76 s02-A119,Feedback and return and repair,3,,hand back day 71's assessment with one written note
-72,73,s02-X72 s02-X72b,Opening,3,Q,keep the closing on the topic
-73,74,s02-X73 s02-X73b s02-X73c,Opening,3,AB,test the link: do the two ideas belong together
-74,75,s02-X74v2 s02-X74b s02-X74c,Opening,3,V,pick the heading or page before opening
+52,53,s02-X52 s02-X52b,Return and sort,3,Q,"close the problem the tale opened, not a new one"
+52,53,s02-A28 s02-A29 s02-A30 s02-A31 s02-A32 s02-A33 s02-A34 s02-A35,Return evidence,3,O,return the tale with one written note; mark the one change it asks for
+53,54,s02-X53v2,Warm-up: Unit,3,B,join two ideas into one whole sentence
+53,56,s02-X53v2,On your own: tale revision,8,AC,Use the day 53 margin repair to revise the day 52 tale.
+54,55,s02-X54v2 s02-X54bv2,Warm-up: Unit,3,V,choose a heading or an index entry from the question
+55,56,s02-X55v2 s02-X55bv2,Warm-up: Unit,3,Y,draw a cause to result arrow from the sentences
+55,56,s02-X55v2 s02-X55bv2,Partners: talk,9,,Listen for the day 55 group using a cause link in talk. All 30 answered both questions on day 55.
+55,57,s02-X55v2 s02-X55bv2,Partners: talk,9,,Listen for the day 55 group using the reference or cause link in talk. Every child already answered both items on day 55.
+56,57,s02-X56v2,Warm-up: Unit,3,AJ,join one detail of the diagram to one word of the strip
+57,58,s02-X57v2 s02-X57b,Warm-up: Unit,3,X,choose the category by what the fact tells
+58,59,s02-X58v2 s02-X58bv2,Warm-up: Unit,3,D,find the clue words in the same sentence
+59,60,s02-X59v2,Skills,3,Y,draw the cause to result arrow
+60,61,s02-X60 s02-X60b,Return and sort,3,W,turn the topic into one question the page answers
+61,62,s02-X61v2 s02-X61b,Warm-up: Unit,3,V,pick the heading from the request
+62,63,s02-X62v2 s02-X62b s02-X62cv2,Warm-up: Unit,3,A,keep each note to what its source says
+63,64,s02-X63,Warm-up: Unit,3,AB,test the joining word: does the second note belong with the first
+64,65,s02-X64 s02-X64b s02-X64c s02-X64d s02-X64e,Skills,3,L,say the right form of the verb aloud before writing it
+65,66,s02-X65 s02-X65b,Return and sort,3,Y,draw the cause to result arrow
+66,67,s02-X66 s02-X66bv2 s02-X66c,Warm-up: Unit,3,W,narrow the question to one frog and one detail
+67,68,s02-X67 s02-X67b s02-X67c,Warm-up: Unit,3,X,sort the note by what the fact tells
+68,69,s02-X68 s02-X68b s02-X68c s02-X68d,Warm-up: Unit,3,AA,sort the notes into body and home piles
+69,70,s02-X69,Warm-up: Unit,3,AD,"say the keys you pressed, line by line"
+70,71,s02-X70 s02-X70b s02-X70c,Skills,3,A,point to the line in the source before saying it
+71,72,s02-X71 s02-X71bv2,Return and sort,3,D,find the clue words in the same sentence
+71,72,s02-A67 s02-A68 s02-A69 s02-A70 s02-A71 s02-A72 s02-A73 s02-A74 s02-A75 s02-A76 s02-A119,Return evidence,3,,hand back day 71's assessment with one written note
+72,73,s02-X72 s02-X72b,Warm-up: Unit,3,Q,keep the closing on the topic
+73,74,s02-X73 s02-X73b s02-X73c,Long words,3,AB,test the link: do the two ideas belong together
+74,75,s02-X74v2 s02-X74b s02-X74c,Long words,3,V,pick the heading or page before opening
 74,75,s02-A77 s02-A78 s02-A79 s02-A80 s02-A81 s02-A82 s02-A83 s02-A84v2 s02-A85v2 s02-A86v2 s02-A87 s02-A88v2 s02-A89v2 s02-A90v2,Long words,1,,"the essay, notes and Panel E scored with one written note"
-75,76,s02-X75 s02-X75b,Opening,3,AE,check the dictionary entry for the whole word
+75,76,s02-X75 s02-X75b,Long words,3,AE,check the dictionary entry for the whole word
 75,76,s02-A91 s02-A92 s02-A93 s02-A94 s02-A95 s02-A96 s02-A97 s02-A98 s02-A99 s02-A100 s02-A101 s02-A102 s02-A103 s02-A104 s02-A120,Long words,1,,the language card scored with one written note
-76,77,s02-X76 s02-X76b,Opening,3,K,match each picture detail to a line
+76,77,s02-X76 s02-X76b,Return and sort,3,K,match each picture detail to a line
 76,77,s02-A105 s02-A106 s02-A107 s02-A108 s02-A109 s02-A110 s02-A111 s02-A112 s02-A113 s02-A114 s02-A115 s02-A116 s02-A117 s02-A118,Return evidence and feedback,1,,"the fable, tale and recording scored with one written note"
 77,78,s02-X77 s02-X77b s02-X77c,Opening,3,A,point to the sentence that gives the detail
 81,82,s03-X81v2,Opening,3,B,"number the cause before the result, then say the exit sentence again"
@@ -361,3 +361,26 @@ from_day,to_day,what,where,minutes,error,note
 34,39,s01-SK34,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
 16,20,s01-P16-2,On your own: Unit,2,,Return the first paragraph and read the notes before planning.
 33,36,s01-P33-4,Opening,1,,Return word-work sentences with written feedback only.
+40,41,s02-P40-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+41,42,s02-P41-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+42,43,s02-P42-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+43,44,s02-P43-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+44,45,s02-P44-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+45,46,s02-P45-83,Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+48,49,s02-P48-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+49,50,s02-P49-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+50,51,s02-P50-83,Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+54,55,s02-P54-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+55,56,s02-P55-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+56,57,s02-P56-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+57,58,s02-P57-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+58,59,s02-P58-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+59,60,s02-P59-83,Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+62,63,s02-P62-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+63,64,s02-P63-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+64,65,s02-P64-83,Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+67,68,s02-P67-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+68,69,s02-P68-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+69,70,s02-P69-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+70,71,s02-P70-83,Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+73,74,s02-P73-83,Long words,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.

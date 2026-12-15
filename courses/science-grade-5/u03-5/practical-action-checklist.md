@@ -20,9 +20,9 @@ audience: teacher
 
 <div class="practical-log">
 <p>Teacher only. Initial personally observed actions; keep actual failed readings. Supplied numbers earn no practical credit. Record missing coverage separately.</p>
-<p>Each day: one minute directions, six four-minute visits, two final-wash minutes, one collection minute. Earlier groups wash during later visits, one group per two-minute slot at two sinks. Then seventeen independent paper minutes.</p>
+<p>Six four-minute visits. Earlier groups wash during later visits. Allow two final wash minutes and seventeen independent paper minutes. Day 59 adds one minute each for directions and collection. Day 60 adds two for directions and planning. Collect during final washing.</p>
 <p>59: five 45-second personal turns, fifteen reset seconds per visit. Observe tare/weigh, length and magnet actions.</p>
-<p>60: three paired trials, 15 mL water per cup, 1 g salt per treatment. Fix temperature. Stir twenty seconds; observe thirty seconds afterward. Stagger starts. Three children mix; two perform named control-measuring or recording actions. All independently plan and record starting/resulting properties.</p>
+<p>60: three paired trials, 15 mL water per cup, 1 g salt per treatment. Fix temperature. Stir twenty seconds; observe thirty seconds afterward. Start at 30, 90 and 150 seconds. Observe five actions for ten seconds each. Three children mix; two perform named control-measuring or recording actions. All independently plan and record starting/resulting properties.</p>
 <h2>Students 1 to 15</h2>
 <table><colgroup><col style="width:24%"/><col style="width:15%"/><col style="width:12%"/><col style="width:12%"/><col style="width:17%"/><col style="width:20%"/></colgroup>
 <thead><tr><th>Student</th><th>59 tare/<br/>weigh</th><th>Length</th><th>Magnet</th><th>60 named<br/>action</th><th>Failed/<br/>missing</th></tr></thead>

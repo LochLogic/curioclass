@@ -13,7 +13,11 @@ The class asks linked questions, revises with a peer and a teacher note, checks 
 
 ## How the days run
 
-Each day is 90 minutes: reading and research, writing, a skills block and a five-minute exit. The exits are one ask each and unscored; mark shown, shown with help or not yet seen.
+Allow 30 minutes for Skills and 60 for Unit work. On teaching days scan every warm-up, model, then check all boards together. Rebuild a missed step and check again. Check each Skills box separately from the Unit exit. On 73 check a revision on every board. Record five final clips during Skills and five short practices before 30 typing turns. Deliver the last practice notes on 75. Keep checks independent on 74 to 76. On 77 hear six groups for five minutes each during revision.
+
+Use six groups of five. Practice on days 68 through 73 respectively. Give notes on 69, 70, 71, 72, 73 and 75. Save finals on 70, 71, 72, 73, 74 and 76 in order. Keep clips local.
+
+Collect every exit. Mark each part privately. Use one common repair in the next opening and take other needs in a group.
 
 ## The ideas, at an adult's level
 
@@ -23,10 +27,10 @@ Each day is 90 minutes: reading and research, writing, a skills block and a five
 
 ## The errors, in plain words
 
-- **AB:** A conjunction or linking word joins unrelated ideas. Repair: test the link: do the two ideas belong together. 3 minutes, next day's opening.
-- **V:** A search ignores useful text features. Repair: pick the heading or page before opening. 3 minutes, next day's opening.
-- **AE:** An irregular plural retains its singular form. Repair: check the dictionary entry for the whole word. 3 minutes, next day's opening.
-- **K:** A display does not clarify the recording. Repair: match each picture detail to a line. 3 minutes, next day's opening.
+- **AB:** A conjunction or linking word joins unrelated ideas. Repair: test the link: do the two ideas belong together. 3 minutes at the next teaching opening.
+- **V:** A search ignores useful text features. Repair: pick the heading or page before opening. 3 minutes at the next teaching opening.
+- **AE:** An irregular plural retains its singular form. Repair: check the dictionary entry for the whole word. 3 minutes at the next teaching opening.
+- **K:** A display does not clarify the recording. Repair: match each picture detail to a line. 3 minutes at the next teaching opening.
 
 ## Marking
 

@@ -10,6 +10,8 @@ credit: All ours.
 
 Teacher only. Before class keep this page private. Use shown, shown with help, not yet seen. Use a letter only for the action you see. Describe any other mismatch in words. Accept pointing, signing and directed marks. Never take silence alone as a math error.
 
+During Together check every paper before giving the next cue. Use the day’s correction and scan the retry. On teaching days collect the single half slip from all thirty children. Record the six private samples only as talk.
+
 ## Day 101
 
 Give the Covered tower half slip at exit. Read “Invented for practice. The tower has ten pieces altogether. Some are covered.” Read every printed label or card in order. Then use the exact question below.
@@ -234,7 +236,7 @@ Repair the claim beside this complete tower split.
 
 All ten units visible, four/six split; claim 4 + 4 = 10. No covered-tower prediction.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Read before conferences. Children check with visible strips. Collect all papers.
 
 Shown: Second four changed to six.
 
@@ -248,7 +250,7 @@ Rin has two squares beside a curve. Rin brings one more. Show how many there are
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
@@ -262,7 +264,7 @@ Rin has four squares beside a curve. Rin moves one away. Show how many are left.
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
@@ -276,7 +278,7 @@ Rin has one square beside a curve. Rin brings three more. Show how many there ar
 
 **Key** 4 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 4 dots.
 
@@ -290,7 +292,7 @@ Rin has five squares beside a curve. Rin moves two away. Show how many are left.
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
@@ -434,7 +436,7 @@ Repair the total in this fruit-story fragment.
 
 Invented for practice: Rin sets out four apple pictures and six banana pictures; supplied total eight. One fragment correction, no complete story generation.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+Together. Scan every correction before moving on. Have everyone retry after modeling a missed step.
 
 Shown: Changes eight to ten.
 
@@ -448,7 +450,7 @@ Rin has two squares near a zigzag. Rin brings one more. Show how many there are 
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
@@ -462,7 +464,7 @@ Rin has four squares near a zigzag. Rin moves one away. Show how many are left.
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 
@@ -476,7 +478,7 @@ Rin has one square near a zigzag. Rin brings three more. Show how many there are
 
 **Key** 4 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 4 dots.
 
@@ -490,7 +492,7 @@ Rin has five squares near a zigzag. Rin moves two away. Show how many are left.
 
 **Key** 3 squares.
 
-Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. One minute per round in pairs and one to file all four marks.
+Invented for practice. Sketch the named place on scrap paper. Use loose squares for the action. Check the resulting quantity, however found. Together. Scan every paper before modeling each check. One minute per round and one to file all four marks.
 
 Shown: 3 dots.
 

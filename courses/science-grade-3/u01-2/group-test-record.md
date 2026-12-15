@@ -49,3 +49,16 @@ What stayed or moved: ______
 Why: ______ Use the words balanced or unbalanced and a number from your table.
 
 Keep the original numbers when you revise. Write changes in a second color.
+
+## Look-for checklist (the teacher fills it before day 8)
+
+A tick for each look-for shown, a blank for not yet, one question stamped, about 1 minute a child. No score.
+
+- [ ] One change, which way the pushes go; the rest kept the same.
+- [ ] Each way tried more than once.
+- [ ] My initials on my own trials.
+- [ ] My own readings, in whole centimeters, as they happened.
+- [ ] Equal opposite pushes cancel, so it stays.
+- [ ] A push not cancelled can change the motion.
+- [ ] Arrows match the pushes each way.
+- [ ] The readings used as evidence.

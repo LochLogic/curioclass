@@ -13,4 +13,4 @@ Draw an arrow for what goes from the grower to the snack maker. Label it.
 
 Draw an arrow for what goes back. Label it.
 
-You may write, draw, or tell the teacher at the side table.
+Try it on your own. You may write, draw or dictate.

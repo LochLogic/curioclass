@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 49 to 52
 
-Print "invented for practice" in small letters at the bottom of each card. Plain black line on white. Each answer is written, drawn or spoken; some are also heard. Day 49's exit is a practice record, read with a cue and revised on day 66.
+Give each child only the day’s new case at the exit. Read it once. Each child writes, draws or dictates on an individual slip. Collect every slip. Print "invented for practice" in small letters at the bottom of each card. Plain black line on white. Day 49's exit is a practice record, read with a cue and revised on day 66.
 
 ## Day 49: Clinic Needs Card
 
@@ -30,7 +30,7 @@ A repairer fixes garden carts. She uses water to wash off dust, her skill at fin
 Ask 1: Repairer Card, invented. Which one is the capital resource?
 Ask 2: Repairer Card. Which one is the natural resource?
 
-Exit box, extra: Repairer Card. Which one is the human resource?
+Use the exit box on the student page for the last part. Collect it too.
 
 ## Day 52: Book Team Card
 

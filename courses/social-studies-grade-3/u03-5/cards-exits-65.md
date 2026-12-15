@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit card, day 65
 
-Print "invented for practice" in small letters at the bottom of each card.
+Give each child only the day’s new case at the exit. Read it once. Each child writes, draws or dictates on an individual slip. Collect every slip. Print "invented for practice" in small letters at the bottom of each card.
 
 ## Day 65: Greengrocer and Depot cards
 
