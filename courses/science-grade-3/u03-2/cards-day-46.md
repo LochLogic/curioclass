@@ -8,7 +8,7 @@ credit: ours
 
 # Cards, day 46
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 ## Lettuce
 
@@ -18,4 +18,4 @@ Lettuce parents have frilly leaves. Six offspring are all frilly. Height bands: 
 
 Hamster parents have short tails. Six young are all short-tailed. Coat colors: cream 4, brown 2.
 
-Each child graphs both cards. Then write a likeness and a variation for each. No new content is taught.
+Show each lettuce bar with the class. Graph the hamster counts alone. Write a likeness and a variation for each. Compare sentences afterward.

@@ -240,8 +240,8 @@ planning-sheet,53,53 54,student science folder,student,courses/science-grade-5/u
 trial-log,54,54 55 60,student science folder,student,courses/science-grade-5/u03-3/trial-log.md; print only the current day; hold later checks unseen.
 shadow-record,53,53,student science folder,student,courses/science-grade-5/u03-3/shadow-record.md; print only the current day; hold later checks unseen.
 fallback-records,54,54 55,student science folder,student,courses/science-grade-5/u03-3/fallback-records.md; print only the current day; hold later checks unseen.
-separation-sequence,56,56,student science folder,student,courses/science-grade-5/u03-4/separation-sequence.md; print only the current day; hold later checks unseen.
-magnetic-separation-diagrams,56,56,student science folder,student,courses/science-grade-5/u03-4/magnetic-separation-diagrams.md; print only the current day; hold later checks unseen.
+separation-sequence,55,55 56,student science folder,student,courses/science-grade-5/u03-4/separation-sequence.md. Use on day 56 or on day 55 in the shorter path only.
+magnetic-separation-diagrams,55,55 56,student science folder,student,courses/science-grade-5/u03-4/magnetic-separation-diagrams.md. Use on day 56 or on day 55 in the shorter path only.
 rust-records,57,57,student science folder,student,courses/science-grade-5/u03-4/rust-records.md; print only the current day; hold later checks unseen.
 controls-cards,57,57,student science folder,student,courses/science-grade-5/u03-4/controls-cards.md; print only the current day; hold later checks unseen.
 assessment-59,59,59,student science folder,student,courses/science-grade-5/u03-5/assessment-59.md; print only the current day; hold later checks unseen.
@@ -272,7 +272,7 @@ exit-56,56,56,student science folder,student,"courses/science-grade-5/u03-4/exit
 exit-57,57,57,student science folder,student,"courses/science-grade-5/u03-4/exit-57.md; half slip, current day only."
 exit-58,58,58,student science folder,student,"courses/science-grade-5/u03-4/exit-58.md; half slip, current day only."
 jar-picture,45,45,student science folder,student,"courses/science-grade-5/u03-1/jar-picture.svg; original invented diagram, included on its shared sheet."
-separation-picture,56,56,student science folder,student,"courses/science-grade-5/u03-4/separation-picture.svg; original invented diagram, included on its shared sheet."
+separation-picture,55,55 56,student science folder,student,courses/science-grade-5/u03-4/separation-picture.svg. Use on day 56 or on day 55 in the shorter path only.
 sky-path-picture,61,61,student science folder,student,"courses/science-grade-5/u03-5/sky-path-picture.svg; original invented diagram, included on its shared sheet."
 dry buttons,46,46,teacher supply tray,room,Teacher dry weighing demonstration.
 thermometer,46,46,teacher supply tray,room,"Teacher room-temperature reading, no warm water."

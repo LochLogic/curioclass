@@ -9,7 +9,7 @@ credit: All ours.
 
 # Changes and attempted returns
 
-Invented for practice. Read each stage, then trace the attempted return.
+Invented for practice. Work alone. Read each stage, then trace the attempted return.
 
 | Familiar record | Before | Change | Attempted return | Result |
 | --- | --- | --- | --- | --- |

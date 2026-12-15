@@ -11,6 +11,8 @@ Teacher only. Keep apart from the child pieces (packet-assessment.md); never han
 
 ## Card notes
 
+Score every component for every child from the collected papers and saved revision. Allow two minutes per child after class (60 minutes for 30). The collection stacks do not change which items count.
+
 - Packet items: item 1 is E1 to E3; item 2 is E4 to E8; item 2b is E9, read after class from the day 54 revised chart; item 3 is E10 to E12; item 4 is E13 to E16; item 5 is E17 and E18; item 6 is E19 to E21.
 - E13 and E14 are scored from the arrows on the child's own Trade Stories B card, named and collected with the response page.
 - Fact behind Africa Map Pair B: Botswana is a landlocked country in Southern Africa and about 70 percent of its land is Kalahari Desert (source 56A).

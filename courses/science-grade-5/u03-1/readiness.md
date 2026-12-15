@@ -33,5 +33,5 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-Teacher: send the first two row gaps to separate ten-minute repairs on day 46.
-Send the change gap to day 52. Keep row-specific notes, never a total.
+Teacher: send the first two row gaps to separate ten-minute groups during On your own on day 46.
+Send the change gap to ten minutes during On your own on day 52. Keep row-specific notes, never a total.

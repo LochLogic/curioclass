@@ -12,6 +12,8 @@ audience: teacher
 
 Teacher only. Never print these with student papers.
 
+Check every raised page or mark before moving on. Revisit the evidence behind a missed feature and scan the second attempt. Keep original observations. Each teaching exit is independent paper from all thirty children. Use the dated formative record and return the next teaching day, holding day 58 until day 61. On day 61 check one private feature mark and one assigned retry per child. Use the points record only for the two Checks.
+
 ## c1-R44a
 
 Answer: Block and tile go together as rigid; the strip is flexible. Roughness or smoothness is another observable property. Accept another property actually printed, not an invented color.
@@ -586,3 +588,370 @@ Look-fors: T | fixed cup or portion
 
 Samples: Meets: T keeps cup and portion matched. | Not yet: W isolates dampness while changing cup and portion.
 
+## s03-P45t
+
+Answer: Accept two safe tests with quantities and units: lens observation with starting weight in g; dissolving with equal portions and water in mL. No grain dimensions required. No tasting or sniffing.
+
+Look-fors: two safe tests | relevant measured quantities and units | fair comparison where needed
+
+Samples: Meets: Inspect grains through lenses and weigh portions in g. Compare dissolving with equal portions and water in mL. | Not yet: Taste both, error x.
+
+## s03-P46rA
+
+Answer: Texture: rough versus smooth.
+
+Look-fors: texture, not shared color
+
+Samples: Meets: Rough versus smooth. | Not yet: Blue proves the same material, error A.
+
+## s03-P46rB
+
+Answer: g, grams.
+
+Look-fors: g located
+
+Samples: Meets: g. | Not yet: 18 alone needs no unit, error B.
+
+## s03-P47r
+
+Answer: Bending behavior, not the shared green color.
+
+Look-fors: bends versus stays stiff
+
+Samples: Meets: Bending behavior. | Not yet: Green proves the same substance, error A.
+
+## s03-P47o
+
+Answer: Retain actual observations, sample labels, g, mL, 30-second stirring and observation at 60 seconds from stirring start; height in cm describes the cup. Supplied P47: V47, 2 g, 20 mL, 30-second stir, grains visible at 60 seconds. No personal credit from this supplied record.
+
+Look-fors: accurate sample and quantities | actual or supplied source | recorded timing | cup height and cm when measured
+
+Samples: Meets: Invented P47: V47, 2 g, 20 mL, stir 30 seconds; grains at 60 seconds. No personal cup reading from this record. | Not yet: My supplied values are firsthand measurements, error x.
+
+## s03-P47c
+
+Answer: Use actual rows honestly, including no observed difference. For invented rows, V has visible grains while W looks cloudy. This observation alone does not identify either material.
+
+Look-fors: accurate comparison of complete rows | no unsupported identity
+
+Samples: Meets: Invented V has visible grains; W looks cloudy. | Not yet: Grains alone prove salt, error A.
+
+## s03-P48a
+
+Answer: Light-through results differ; roughness alone does not distinguish the cloths.
+
+Look-fors: different light-through results
+
+Samples: Meets: One passes light; the other blocks light. | Not yet: Both are rough, so both must be the same material. (error A)
+
+## s03-P48b
+
+Answer: 12 mL.
+
+Look-fors: number and mL
+
+Samples: Meets: 12 mL. | Not yet: 12, with no unit. (error B)
+
+## s03-P48c
+
+Answer: Record lights, does not light, or unclear after a working known-conductor check. Supplied M48 shows steel and copper both light.
+
+Look-fors: sample and bulb result | teacher observation or M48 distinguished
+
+Samples: Meets: The labeled sample lit the bulb after the checking strip worked. | Not yet: The sample cannot conduct, even though the checking strip failed. (error x)
+
+## s03-P48s
+
+Answer: Accept actual shine and liquid appearance descriptions under the same light, with sample labels. If supplied, M48 liquids are clear water and pale oil; no identity claim requested.
+
+Look-fors: labeled appearance observations | actual or supplied
+
+Samples: Meets: My observation: the labeled metal reflects light; the sealed water vial looks clear. | Not yet: A clear liquid must be water. (error A)
+
+## s03-P49a
+
+Answer: The texture results differ; color alone does not distinguish the mats.
+
+Look-fors: rough versus smooth
+
+Samples: Meets: One is rough; one is smooth. | Not yet: Both are black, so both must be the same material. (error A)
+
+## s03-P49c
+
+Answer: Copper is a metal in this known-sample record and is not pulled.
+
+Look-fors: copper not pulled
+
+Samples: Meets: The copper record says not pulled. | Not yet: Every metal must be pulled. (error C)
+
+## s03-P49l
+
+Answer: Actual length read to nearest 1 cm, from ruler zero. If supplied H49, length is 3 cm, labeled supplied. No hardness measurement inferred.
+
+Look-fors: labeled length and cm | actual or supplied
+
+Samples: Meets: H49 supplied: teaching specimen length 3 cm. | Not yet: Length 3 without a unit. (error B)
+
+## s03-P50a
+
+Answer: Texture differs; shared gray color cannot distinguish the cords.
+
+Look-fors: rough versus smooth
+
+Samples: Meets: One is smooth; one is rough. | Not yet: Both are gray, so both must be the same material. (error A)
+
+## s03-P50d
+
+Answer: Scratch response: resisted the gentle scratch. Length: 6 cm. No numerical hardness inferred.
+
+Look-fors: scratch response separated from measured length
+
+Samples: Meets: Scratch response: resisted. Length: 6 cm. | Not yet: Hardness: 6 cm. (error D)
+
+## s03-P50f
+
+Answer: Starting water temperature is held fixed. No endpoints or material identification requested.
+
+Look-fors: starting water temperature held fixed
+
+Samples: Meets: Starting water temperature. | Not yet: The starting water temperature can differ to isolate spoon material. (error I)
+
+## s03-P51f
+
+Answer: Immersion depth is fixed. No endpoint interpretation or combined response requested.
+
+Look-fors: same depth
+
+Samples: Meets: Both enter to the same depth. | Not yet: Different depths still isolate spoon material. (error I)
+
+## s03-P51q
+
+Answer: Accept a reason grounded in the existing observations: different materials may share visible properties while another observed property differs. No new case, table or revision requested.
+
+Look-fors: reason from existing observed components
+
+Samples: Meets: The known metals can both shine but have different magnet responses. | Not yet: Matching appearance always proves matching identity. (error A)
+
+## s03-P51t
+
+Answer: Tare empty cup to zero, then point to a stable whole-gram powder reading. Teacher watches the actions. Supplied fallback display is 7 g, explicitly invented for practice; pointing to that is not live scale evidence.
+
+Look-fors: personal empty-cup tare | own stable whole-gram reading, or unresolved | supplied evidence separate
+
+Samples: Meets: I tared the empty cup; my powder display then showed a stable whole-gram value. | Not yet: The empty cup weight is the powder weight. (error x)
+
+## s03-P52a
+
+Answer: A recorded test response, such as magnet attraction, distinguishes familiar samples.
+
+Look-fors: A recorded test response, such as magnet attraction, distinguishes familiar samples.
+
+Samples: Meets: A recorded test response, such as magnet attraction, distinguishes familiar samples. | Not yet: Appearance alone identifies every sample. (error A)
+
+## s03-P52b
+
+Answer: Point to labeled unseen material; dots stand for retained material, not visible grains.
+
+Look-fors: Point to labeled unseen material; dots stand for retained material, not visible grains.
+
+Samples: Meets: Point to labeled unseen material; dots stand for retained material, not visible grains. | Not yet: Nothing remains when material cannot be seen. (error F)
+
+## s03-P52c
+
+Answer: Paragraph 3 supplies a source statement, not a measurement made by this class.
+
+Look-fors: Paragraph 3 supplies a source statement, not a measurement made by this class.
+
+Samples: Meets: Paragraph 3 supplies a source statement, not a measurement made by this class. | Not yet: The reading proves every mixture makes new material. (error E)
+
+## s03-P52d
+
+Answer: Starting: intact paper. Resulting: damp paper tears; dry control holds. Label invented observations.
+
+Look-fors: Starting: intact paper. Resulting: damp paper tears; dry control holds. Label invented observations.
+
+Samples: Meets: Starting: intact paper. Resulting: damp paper tears; dry control holds. Label invented observations. | Not yet: Every changed appearance proves a new substance. (error E)
+
+## s03-P53h
+
+Answer: Accept actual whole-centimeter length with setup details. Retain missing actual readings separately from invented H53, 31 cm.
+
+Look-fors: Accept actual whole-centimeter length with setup details. Retain missing actual readings separately from invented H53, 31 cm.
+
+Samples: Meets: Accept actual whole-centimeter length with setup details. Retain missing actual readings separately from invented H53, 31 cm. | Not yet: Changing stick length still gives a matched comparison. (error I)
+
+## s03-P53f
+
+Answer: Unseen parts remain; dots do not show actual size.
+
+Look-fors: Unseen parts remain; dots do not show actual size.
+
+Samples: Meets: Unseen parts remain; dots do not show actual size. | Not yet: Clear appearance means no material remains. (error F)
+
+## s03-P53i
+
+Answer: Paper size, pulling method and observation interval stay fixed; dampness differs.
+
+Look-fors: Paper size, pulling method and observation interval stay fixed; dampness differs.
+
+Samples: Meets: Paper size, pulling method and observation interval stay fixed; dampness differs. | Not yet: Change dampness and pulling strength together to isolate dampness. (error I)
+
+## s03-P53n
+
+Answer: Paragraph 2 links matched comparisons and repetitions to consistency; repetition cannot guarantee truth.
+
+Look-fors: Paragraph 2 links matched comparisons and repetitions to consistency; repetition cannot guarantee truth.
+
+Samples: Meets: Paragraph 2 links matched comparisons and repetitions to consistency; repetition cannot guarantee truth. | Not yet: Three repeated trials guarantee the claim is true. (error x)
+
+## s03-P54i
+
+Answer: Both cups receive 5 mL liquid; liquid type changes.
+
+Look-fors: Both cups receive 5 mL liquid; liquid type changes.
+
+Samples: Meets: Both cups receive 5 mL liquid; liquid type changes. | Not yet: Change liquid type and amount together to identify one cause. (error I)
+
+## s03-P54m
+
+Answer: Accept honest starting/resulting records linked to cup and trial; invented fallback stays labeled.
+
+Look-fors: Accept honest starting/resulting records linked to cup and trial; invented fallback stays labeled.
+
+Samples: Meets: Accept honest starting/resulting records linked to cup and trial; invented fallback stays labeled. | Not yet: All bubbles prove a new substance. (error G)
+
+## s03-P55g
+
+Answer: Pouring introduces air; this alone does not establish new material.
+
+Look-fors: Pouring introduces air; this alone does not establish new material.
+
+Samples: Meets: Pouring introduces air; this alone does not establish new material. | Not yet: Any pouring bubble proves a new substance. (error G)
+
+## s03-P55t
+
+Answer: Record actual cup-labeled results, including absent clumps; keep F55 separately labeled.
+
+Look-fors: Record actual cup-labeled results, including absent clumps; keep F55 separately labeled.
+
+Samples: Meets: Record actual cup-labeled results, including absent clumps; keep F55 separately labeled. | Not yet: Every mixture must create a new substance. (error E)
+
+## s03-P55s
+
+Answer: Match wire portions, cups, air space, location and interval; only added water differs.
+
+Look-fors: Match wire portions, cups, air space, location and interval; only added water differs.
+
+Samples: Meets: Match wire portions, cups, air space, location and interval; only added water differs. | Not yet: Change dampness and cup size together to isolate dampness. (error I)
+
+## s03-P55q
+
+Answer: Accept separate cup-labeled actual observations, or explicitly invented F55 observations without conducting credit.
+
+Look-fors: Accept separate cup-labeled actual observations, or explicitly invented F55 observations without conducting credit.
+
+Samples: Meets: Accept separate cup-labeled actual observations, or explicitly invented F55 observations without conducting credit. | Not yet: Clumps prove every mixture creates new material. (error E)
+
+## s03-P56i
+
+Answer: Water amount or stirring is fixed.
+
+Look-fors: relevant component located
+
+Samples: Meets: Water amount or stirring is fixed. | Not yet: Two changing conditions isolate one cause. (error I)
+
+## s03-P56e
+
+Answer: Visible bead or button shape, color or texture can be compared before and after.
+
+Look-fors: relevant component located
+
+Samples: Meets: Visible bead or button shape, color or texture can be compared before and after. | Not yet: Mixing alone establishes a new substance. (error E)
+
+## s03-P56log
+
+Answer: Actual labeled observations, with amounts in mL and failed readings retained; supplied outcomes labeled invented.
+
+Look-fors: relevant component located
+
+Samples: Meets: Actual labeled observations, with amounts in mL and failed readings retained; supplied outcomes labeled invented. | Not yet: Clear passed liquid contains nothing. (error F)
+
+## s03-P57f
+
+Answer: The unseen dissolved material label shows material remains.
+
+Look-fors: relevant component located
+
+Samples: Meets: The unseen dissolved material label shows material remains. | Not yet: Clear liquid has no material. (error F)
+
+## s03-P57h
+
+Answer: Openings are too large to retain the beads.
+
+Look-fors: relevant component located
+
+Samples: Meets: Openings are too large to retain the beads. | Not yet: Failure to collect proves a new substance. (error H)
+
+## s03-P57model
+
+Answer: Retains known starting steel wool, records actual damp/dry comparisons or labeled R57, and limits claims to evidence.
+
+Look-fors: relevant component located
+
+Samples: Meets: Retains known starting steel wool, records actual damp/dry comparisons or labeled R57, and limits claims to evidence. | Not yet: Any brown surface must be rust. (error A)
+
+## s03-P58g
+
+Answer: The air enters during pouring.
+
+Look-fors: relevant component located
+
+Samples: Meets: The air enters during pouring. | Not yet: Bubbles always prove new substance formation. (error G)
+
+## s03-P58p
+
+Answer: An actual distinguishing test result from prior teaching, not a shared color alone.
+
+Look-fors: relevant component located
+
+Samples: Meets: An actual distinguishing test result from prior teaching, not a shared color alone. | Not yet: Shared color identifies every material. (error A)
+
+## s03-P51-1
+
+Answer: K matches both light blocking and quick drying. Smoothness is shared.
+
+Look-fors: K | light result | drying result
+
+Samples: Meets: K blocks light and dries quickly like the swatch. | Not yet: L because both feel smooth. (error A)
+
+## s03-P52-1
+
+Answer: Show material remaining as unseen parts. Choose the same wait so only powder addition varies.
+
+Look-fors: material retained | equal observation intervals
+
+Samples: Meets: My dots show material still present. I circled same wait. | Not yet: I left the water empty because the powder vanished. (error F)
+
+## s03-P58-1
+
+Answer: Use two labeled matched pairs from the same investigation. Report the actual pattern, including disagreement. Keep supplied observations labeled.
+
+Look-fors: two trial tags | matched observations | pattern consistent with records
+
+Samples: Meets: In invented F54 pairs one and two, both treatments kept bubbling while both controls stopped. | Not yet: Every bubble proves new material, so I skipped the controls. (error G)
+
+## s03-K45-1
+
+Observe both counters. Record their actual shared color. Keep size as a separate property.
+
+## s03-K46-1
+
+Zero the empty cup before adding buttons. Read stable whole g; use the measure at eye level and thermometer marks. Write sample, reading and unit. Add trial/date or invented recording-model row as source location.
+
+## s03-K46-2
+
+R: hardness, resistance to scratching. N: reflectivity, reflected light or shine. Q: magnetic response, pull toward the magnet. Trace battery, wire, bulb, sample and return wire; disconnect after reading. This tests electrical conduction. Review warmth transfer from warmer to cooler; transfer through the bar is heat conduction.
+
+## s03-K52-1
+
+Record intact starting sheets. Change dampness only; retain dry controls. Compare tearing across three pairs. Appearance alone does not establish new material.

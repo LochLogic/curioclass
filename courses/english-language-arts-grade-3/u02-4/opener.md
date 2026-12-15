@@ -13,7 +13,9 @@ Day 52 is a silent check: each child writes a fresh frog tale alone, then sets i
 
 ## How the days run
 
-Each day is 90 minutes. On day 52 children reread the two model tales, plan, and write for 28 minutes; the teacher answers nothing about content. On day 53 the teacher hands back the tale with a note, repairs the commonest letter on the board, and the class reads Frogs Live in Many Places and says its gist.
+Allow 30 minutes for Skills and 60 for Unit work. Keep day 52 silent. Collect the tale beside the dated folder. On 53 every child matches a note to a repair, shows a choice, then revises alone. Redirect mismatches. Hold the opening paragraph back for the gist exit.
+
+Collect every exit. For speech, prepare alone, then take turns in 15 pairs. Listeners record words and speakers confirm. Mark each part privately. Use one common repair in the next opening and take other needs in a group.
 
 ## The ideas, at an adult's level
 
@@ -23,10 +25,10 @@ Each day is 90 minutes. On day 52 children reread the two model tales, plan, and
 
 ## The errors, in plain words
 
-- **S:** Writing leaves the intended explanation unclear. Repair: Add the missing explanation for its purpose. 5 minutes, next day's opening repair.
-- **Q:** An ending introduces an unrelated topic. Repair: Close the established problem or explanation. 5 minutes, next day's opening repair.
-- **B:** A topic replaces a complete central idea. Repair: Join two key events into a complete lesson statement. 5 minutes, next day's opening repair.
-- **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 5 minutes, next day's opening repair.
+- **S:** Writing leaves the intended explanation unclear. Repair: Add the missing explanation for its purpose. 3 minutes at the next teaching opening.
+- **Q:** An ending introduces an unrelated topic. Repair: Close the established problem or explanation. 3 minutes at the next teaching opening.
+- **B:** A topic replaces a complete central idea. Repair: Join two key events into a complete lesson statement. 3 minutes at the next teaching opening.
+- **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 3 minutes at the next teaching opening.
 
 ## Marking
 

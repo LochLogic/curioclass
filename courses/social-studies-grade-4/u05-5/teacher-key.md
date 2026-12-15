@@ -18,6 +18,8 @@ Practice and repair responses receive descriptive feedback. Return them with the
 - Day 96. Sources: s05-HAWAII and s05-SILVA. Repair cases are made up. Return all paper on day 97.
 - Day 97. Sources: s05-PRHIST, s05-PRTREATY, s05-SPWAR, s05-AK, s05-AFN, s05-OHA and s05-ICP. Repair cases are made up. Return all paper on day 98.
 
+In Warm-up, scan recall before giving reminders. Keep retrieval unscored. In Together, check every response against the named record before proceeding. Use one private cue for the next repair. Mark each independent exit after collection.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 95
@@ -47,6 +49,9 @@ Practice and repair responses receive descriptive feedback. Return them with the
 - **F95-4** asks: Made up: ordering seeds precedes sowing. Circle the earlier event.
   - Answer: Ordering seeds.
   - Wrong: Sowing. (error O, One priority repair, fresh case; equivalent correct wording accepted)
+- **P95-R** asks: What did settlers disagree about in Kansas?
+  - Answer: Whether slavery would be allowed there.
+  - Wrong: They disputed the territory's name. (error J, Use a reminder only. Keep retrieval unscored)
 
 ## Day 96
 
@@ -80,6 +85,9 @@ Practice and repair responses receive descriptive feedback. Return them with the
 - **F96-4** asks: Made up: a neighbor donates shelves. Label the method: gift or purchase.
   - Answer: Gift.
   - Wrong: Purchase. (error T, One priority repair, fresh case; equivalent correct wording accepted)
+- **P96-R** asks: What did Alaska Native organizations meet to defend?
+  - Answer: Their land rights.
+  - Wrong: The sale of Russia's claim. (error x, Use a reminder only. Keep retrieval unscored)
 
 ## Day 97
 
@@ -116,5 +124,8 @@ Practice and repair responses receive descriptive feedback. Return them with the
 - **F97-6** asks: Made up: doors open before visitors enter. Circle the later event.
   - Answer: Visitors enter.
   - Wrong: Doors open. (error x, Order slip in a made-up sequence; F is the Texas sequence, so no register letter fits)
+- **P97-R** asks: How does annexation differ from admission as a state?
+  - Answer: Annexation adds land to claimed control. Admission gives state membership.
+  - Wrong: Both instantly create states. (error A, Use a reminder only. Keep retrieval unscored)
 
 <!-- end keys -->

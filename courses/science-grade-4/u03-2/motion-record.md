@@ -11,6 +11,8 @@ item_ids: s03-P45-motion
 
 Name: __________ Date: __________ Collector: __________
 
+Conditions: ____________________
+
 Evidence: actual / unclear / invented fallback C
 
 Record marked material movement during each adult demonstration.
@@ -20,4 +22,4 @@ Record marked material movement during each adult demonstration.
 | Rope | | | |
 | Coil | | | |
 
-My additional notice: ______________________________
+Unclear detail: ______________________________
