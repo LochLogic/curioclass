@@ -17,10 +17,12 @@ Disconnect before changing connections. The adult checks the load and safe parts
 | 1 | | | | |
 | 2 | | | | |
 
-Draw your actual tested circuit here.
+On your own, draw your tested circuit. Label any supplied example.
 
 ________________________________________________
 
 Energy input: ____  Output: ____
+
+Evidence for the output: __________________________________
 
 Missing live turn: ____  Assistance: ____
