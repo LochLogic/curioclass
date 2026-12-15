@@ -4,16 +4,16 @@ course: english-language-arts-grade-1
 unit: 1.5
 version: draft, not yet taught
 credit: ours
+teacher_note: Check each join sketch before building. After independent work, listen to the explanations and note six examples during talk.
 ---
-# Day 24 model record sheet
+# How my model helps
 
-A page with one large box to draw the finished model, two label lines beside it, and a sentence line beneath.
+My model
 
-| Part | |
-|---|---|
-| Draw the model | (a large empty box) |
-| Label 1 | ______ |
-| Label 2 | ______ |
-| Say it | The ______ helps because ______. |
+{sketch}
 
-You write the heard six children's sentences on the line. Name: ______
+Part one ______
+
+Part two ______
+
+The ______ helps because ______.

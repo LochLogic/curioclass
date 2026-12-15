@@ -7,7 +7,7 @@ credit: ours
 ---
 # The four-box strip (days 33 and 34)
 
-Write or draw in each box.
+Compare the two sources across these boxes. Write or draw on your page.
 
 | The problem | Who made it | The rule | What it protects |
 |---|---|---|---|

@@ -7,7 +7,7 @@ credit: ours; the Local record and State card are teacher-supplied from official
 ---
 # Day 47 packet
 
-Teacher reads the Local record, the State card and the Class record aloud once, then each prompt aloud once at its start. Pages are each under 350 words. Printed "made up, for practice" on the Town model, Funding model and Rule record. No keys on any page.
+Give one packet to each child. Everyone marks the answer sheet independently. Allow five minutes for sources, thirty for prompts and five to finish. Teacher reads the Local record, the State card and the Class record aloud once, then each prompt aloud once at its start. Pages are each under 350 words. Printed "made up, for practice" on the Town model, Funding model and Rule record. No keys on any page.
 
 ## Page 1: Local record (assessment edition)
 
