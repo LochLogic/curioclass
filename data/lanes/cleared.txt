@@ -3,3 +3,4 @@
 pilot:chain-sections
 r3:retro-science   # Lemay card 2026-12-15 "Go, after the brief fix" (PR 1350); reads PR 1349
 r3:retro-social-studies   # same
+skills:english-language-arts-grade-3   # Claude read PASS 2026-12-15 (13 FIRM fixed)

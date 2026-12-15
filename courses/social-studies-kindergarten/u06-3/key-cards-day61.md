@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep out of the room until the fresh tries are over. Never print on a child's card.
 
+Check each independent try separately from the old observation. Allow 30 x 5 seconds for prepared answers and ticks. A token can show a choice. An explanation needs a reason in words, signs or connected symbols. For a swap check the request and the response to refusal separately. Leave an unheard request blank. Use 30 seconds for the shared Bello signal and evidence point. Carry missing evidence forward.
+
 ## Key (teacher)
 
 - s06-X61a: Yes. It cleans the dishes for people to use, whether or not it is paid. Look for: says yes; a reason about helping or cleaning, not pay.
