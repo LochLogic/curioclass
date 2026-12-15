@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 5 to 7
 
-Each exit has picture cards that every child marks and a spoken question heard from the day's rotating six. Say "this is invented for practice" first. Plain black line drawings on white, thick lines, no shading, no printed words, no brand names. Do not reuse a picture from the trials or the order cards.
+Each exit has picture cards that every child looks at and a spoken question every child answers, whispered to the teacher, who walks the rug. Say "this is invented for practice" first. Plain black line drawings on white, thick lines, no shading, no printed words, no brand names. Do not reuse a picture from the trials or the order cards.
 
 ## Day 5 cards: two toy buses
 
@@ -21,11 +21,11 @@ Each exit has picture cards that every child marks and a spoken question heard f
 
 **Scene.** A toy sled on a flat floor mat at a start tape. No arrows, no second sled.
 
-**Spoken:** "Pip guessed that only a strong pull starts a sled. We tried it, and a gentle pull started the sled too, so Pip will test again. Say Pip's next test: I change one thing, I keep the same."
+**Spoken:** "Pip guessed that only a strong pull starts a sled. We tried it, and a gentle pull started the sled too, so Pip will test again. Say Pip's next test: I change one thing, ___. I keep ___ the same."
 
 ## Day 7 cards: two ropes
 
 **Strip 7a, the empty cart.** A start tape at the left. Two stopping dots on two lines, a short pull arrow and a long pull arrow beside them; both dots are away from the tape, the long-arrow dot farther.
 **Strip 7b, the loaded cart.** The same cart with a small bag of beans drawn in it, on the same start tape. The short-arrow dot sits on the tape; the long-arrow dot is a short way along.
 
-**Spoken:** "Pip pulled an empty cart, gently and then harder, and it moved both times. Pip then pulled the same cart with a bag of beans in it. Tell me what happened to the loaded cart on the gentle pull."
+**Spoken:** "Pip pulled an empty cart, gently and then harder, and it moved both times, farther with the harder pull. Pip then pulled the same cart with a bag of beans in it. Tell me what happened to the loaded cart on the gentle pull."

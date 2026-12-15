@@ -13,7 +13,7 @@ Five days, 15 to 19. Day 15 opens with a repair for day 14, then a short invente
 
 ## How the days run
 
-Each day is 30 minutes. Days 15 to 17 open with a repair or a warm-up, then teaching with a calm picture page, then children's work in groups at table copies, a one-minute pack and a three-minute spoken exit. Days 18 and 19 are observed: two minutes of set-up, six groups in turn, and the others sort familiar weather pictures. Every child has an own mat; the teacher hears one reason from each child and marks the one scale: shown, shown with help, not yet seen. A child may point, use communication symbols, draw or say a question in any language.
+Each day is 30 minutes. Days 15 to 17 open with a warm-up (day 15's holds a repair), then teaching with a calm picture page, then the class shows each answer together on cards or fingers, then each child works alone on a drawing while the teacher meets the small group from the last exit, a three-minute spoken exit heard from every child, and a one-minute pack. Days 18 and 19 are observed: two minutes of set-up, six groups in turn, and the others sort familiar weather pictures. Every child has an own mat; the teacher hears one reason from each child and marks the one scale: shown, shown with help, not yet seen. A child may point, use communication symbols, draw or say a question in any language.
 
 ## The ideas, at an adult's level
 
