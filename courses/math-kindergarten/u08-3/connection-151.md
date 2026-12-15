@@ -5,7 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read context first: Rin has four paper bells and moves the striped bell away. Read the supplied addition and all three true subtraction choices neutrally, then the exact stem. Arrow shows the striped bell leaving. Six 45-second turns for children 25 to 30 plus 30 seconds setup/collect fit the last five Hidden-part model minutes; everyone marks paper. A choice alone does not establish part correspondence.
+teacher_note: Read context first: Rin has four paper bells and moves the striped bell away. Read the supplied addition and all three true subtraction choices neutrally, then the exact stem. Arrow shows the striped bell leaving. Six 45-second turns for children 25 to 30 plus 30 seconds setup/collect fit the last five Together minutes; everyone marks paper. A choice alone does not establish part correspondence.
 ---
 # Connect the story parts
 

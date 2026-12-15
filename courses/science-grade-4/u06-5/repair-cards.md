@@ -4,11 +4,12 @@ course: science-grade-4
 unit: 6.5
 version: draft, not yet taught
 credit: ours
+teacher_note: scan all route marks before simultaneous teams begin. Lead one team on the most common need for ten minutes. During individual revision, check three batches of up to ten papers for four minutes each. Use three minutes for unresolved links. Keep original answers and marks. Assign one fresh routed item after revision. Check one marked link on each fresh paper during Handoff. Allow fifteen seconds each and two and a half minutes for return. Additional letters use the exact contrast above during revision. No thirty-child speaking round.
 ---
 
 # Day 117: familiar repair moves
 
-Use your assigned group. These are familiar teaching records, not fresh-response cases.
+Work in a team of up to four on your assigned route. These are familiar teaching records, not fresh-response cases.
 
 ## Light group
 
@@ -33,9 +34,3 @@ Use the contrast named in your feedback.
 
 First five minutes: join intake with a separate internal digestion card.
 Next five: join one familiar reproductive structure with its supplied job.
-
-Teacher: groups run simultaneously for ten minutes. Lead the largest-need group throughout.
-During fifteen-minute revision, verify other three groups for four minutes each, then unresolved papers for three.
-Keep original answers and marks. Assign one fresh routed item after revision.
-Review all thirty fresh papers during Handoff; return them with private feedback that day.
-Additional letters use the exact contrast above during revision. No thirty-child speaking round.

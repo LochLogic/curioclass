@@ -5,10 +5,10 @@ unit: 8.1
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: In Together give two minutes for shapes and three for categories. Scan all marks. Use one minute to trace a face or match each icon and recheck. Keep unscored.
 ---
 # Diagnostic retrieval
 
-Read both tasks aloud, do not score. Two minutes flat/solid, three minutes given categories; all paper, no individual reason conference.
 
 <div style="font-size:18pt">
 

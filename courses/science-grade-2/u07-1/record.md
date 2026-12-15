@@ -13,4 +13,6 @@ rows: 32
 
 # Unit 7 record sheet: our class list
 
-Write each child's name down the left. Each X column is one exit, with one tick: shown (S), shown with help (H) or not yet seen (N), and the error letter if a gap shows. Days 66 to 71 are practice and are never scored. Day 72 is the unit's one unaided record, each child's own paper. The ten components are scored once on the retained revised version after day 73, with the original attached: 2 when shown on their own, 1 when shown with help, 0 when not yet seen. Keep a watched column and a heard column so that a rotating six are heard each day and the sheet names who. Never write 0 for a part not yet taught. A child may pass and show an answer privately; leave the cell blank.
+Use one row per child. For each exit look-for mark shown, shown with help or not yet seen. Check all 30 tickets or named choice sets, even when a child passes in public talk. Note the error letter only where supported. Use the margins for Watched and Heard, recording optional talk separately.
+
+Days 66 to 71 and the day 73 exit are practice. Keep every child's unaided day 72 record. Give descriptive feedback. Score the attached revision once after day 73 on ten components, one point each when shown independently. Record help and growth separately. Carry this record unchanged to days 75 and 76.

@@ -26,22 +26,6 @@ ________________________________________________
 
 ________________________________________________
 
-## Day 149: s07-X149
-
-Made up: A storm hit a town. A bridge support had a construction defect. The bridge collapsed, closing the hospital road. Why does "only weather" leave out a cause?
-
-________________________________________________
-
-________________________________________________
-
-## Day 150: s07-X150
-
-Made-up Spill Diagram. Before: occupied district; two towns have available halls. After: spill closes district; arrows lead to both halls, now temporary housing. Explain settlement changes, including receiving places.
-
-________________________________________________
-
-________________________________________________
-
 ## Day 148: s07-X148a
 
 Southwest record: Explain how both responses addressed the effect.
@@ -53,6 +37,22 @@ ________________________________________________
 ## Day 148: s07-X148b
 
 West record: Explain how sharing and using supplies addressed the water shortage.
+
+________________________________________________
+
+________________________________________________
+
+## Day 149: s07-X149
+
+Made up: A storm hit a town. A bridge support had a construction defect. The bridge collapsed, closing the hospital road. Why does "only weather" leave out a cause?
+
+________________________________________________
+
+________________________________________________
+
+## Day 150: s07-X150
+
+Made-up Spill Diagram. Before: occupied district; two towns have available halls. After: spill closes district; arrows lead to both halls, now temporary housing. Explain settlement changes, including receiving places.
 
 ________________________________________________
 

@@ -7,12 +7,12 @@ credit: ours
 ---
 # Ms. Bell and Mr. Okoye (invented tellers, models of days 73 and 74)
 
-Every card prints "invented for practice". The teacher says aloud that Ms. Bell and Mr. Okoye are made up. Neither card is an exit case. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Every card prints "invented for practice". The teacher says aloud that Ms. Bell and Mr. Okoye are made up. Neither card is an exit case.
 
 ## Ms. Bell, the crossing guard (day 73)
 
 **First, one question and a thin answer.** The teacher asks "Why did you move?" and Ms. Bell says "It was time." The class says that is not enough to learn from.
-**Then the four boxes, each ending "this town":**
+**Four answers. Cut off the topic labels and give each child only the answer lines after the first exchange.**
 - Where: "I lived in a town by a lake before I came to this town."
 - How: "I came by train."
 - Why: "I wanted to work near the school crossing."

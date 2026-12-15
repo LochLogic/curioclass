@@ -78,21 +78,21 @@ from_day,to_day,what,where,minutes,error,note
 54,55,s06-E54b,Return and repair,0,D,the same repair as the C group above
 54,55,s06-E54a,Return and repair,0,B,"group B with E works from a written move: the sketch beside the made device, then the child fixes the missing part; 2 minutes of the part are for moving between groups"
 54,55,s06-E54b,Return and repair,0,E,the same written move for group B with E: six strips laid touching along a taped line and recounted
-56,57,s07-X56a,Open and repair,3,A,"the robin frames, tracing the open mouth and the cheep to the food; if few missed, those children work at the rug with the teacher"
-56,57,s07-X56c,Open and repair,0,A,the same repair as above
-57,58,s07-X57c,Return and repair,5,D,"the seed sequence drawn large with arrows labeled made and grew, beside a food arrow marked not for plants; children point and say it"
-57,58,s07-X57c,Return and repair,0,E,the same 5 minutes as D
-57,59,s07-X57b,Open,4,A,Pip says only the grown-up helps; children point on the robin and deer rows to a young action
-58,59,s07-X58a,Return and repair,5,C,six large cards from the robin and deer packets sorted into we can see it and the words tell it
-59,61,s07-X59a,Return and repair,4,A,the A table: both actions traced to staying alive; the teacher visits for 4 minutes
+56,57,s07-X56a,warm-up,3,A,Trace the open mouth and cheep to the food. Check the matching response again.
+56,57,s07-X56c,warm-up,0,A,Share the robin repair for X56a.
+57,58,s07-X57c,warm-up,5,D,Trace made and grew on the bean page and reject a feeding arrow.
+57,58,s07-X57c,warm-up,0,E,Use the same bean sequence to connect the grown plant and its young.
+57,59,s07-X57b,own,4,A,Trace the two young actions to survival with the teacher before independent revision.
+58,59,s07-X58a,warm-up,5,C,Sort six details against one still per animal. Distinguish a reported sound or event from a visible detail.
+59,61,s07-X59a,Return and repair,4,A,Both actions traced to survival at the A table. Teacher starts at the largest table.
 60,61,s07-E60a,Return and repair,4,C,the C table: cards sorted into we can see it and the words tell it
 60,61,s07-E60a,Return and repair,0,A,the A table above takes the day 60 gaps for A
 60,61,s07-E60c,Return and repair,0,B,the B table above takes the day 60 gaps for B
-60,61,s07-E60b,Return and repair,0,D,the D and E table works the plant diagram with separate prompts; a fourth table works a picture move card alone
+60,61,s07-E60b,Return and repair,0,D,Plant group works alongside the other tables. Contrast food with growth. Follow picture instructions while the teacher is elsewhere.
 60,61,s07-E60b,Return and repair,0,E,"the same table as D, with its own prompt"
 60,61,s07-E60d,Return and repair,0,C,the C table above takes the day 60 gaps for C from this item too
 60,61,s07-E60e,Return and repair,0,A,the A table above takes the day 60 gaps for A from this item too
-60,61,day 60 response sheet with picture comment,Read feedback and revise,5,,the teacher says the three most common picture comments aloud (1 minute); each child fixes one picture or label on the sheet from their own comment (4 minutes); new work is unscored and the original is kept
+60,61,day 60 response sheet with picture comment,Read feedback and revise,5,,Read three common comments. Match cues and revise one picture or label on a separate account. Keep originals.
 9,62,s08-X9a,Return and repair,4,D,"only if many missed it: trace two strips with a finger from the sunrise picture to the sunset picture; one letter, one slot"
 9,62,s08-X9b,Return and repair,0,C,only if many missed it and D did not take the slot; otherwise C is heard at the monthly look
 62,63,s08-X62b,Return and repair,4,A,Pip's equal bars lie under the real strips; children point to the shorter light part
@@ -142,3 +142,4 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s04-X29,Warm-up,2,,"Compare sweep and pluck if many chose still. If few, use two minutes during On your own instead."
 30,31,s04-X30,Warm-up,2,,"Show a repeat with the same tray and tap if many missed. If few, use two minutes during On your own instead."
 31,32,s04-X31a,Warm-up,0,,Use the same band comparison as X31b to check equal starts.
+59,61,s07-P59-4,Return and repair,4,B,Compare the young actions on the two chains at the B table. Keep the shared survival link.

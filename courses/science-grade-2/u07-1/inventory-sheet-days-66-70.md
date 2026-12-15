@@ -1,5 +1,6 @@
 ---
 piece: blank
+teacher_note: Keep a dated sheet per child. Draw independently for five minutes per spot, including repeats. Sort the first date on day 67 and the second on day 70.
 course: science-grade-2
 unit: 7.1
 version: draft, not yet taught
@@ -14,4 +15,3 @@ credit: ours
 <div style="margin-top:.1in;border:1px solid #000;height:2.3in">Spot 1: draw what lives here</div>
 <div style="margin-top:.1in;border:1px solid #000;height:2.3in">Spot 2: draw what lives here</div>
 </div>
-<div style="margin-top:.1in;font-size:90%">Teacher: one sheet a child for each date, kept in the folder. Repeats may be drawn; they are sorted on day 67. A child may point, draw or dictate to a scribe.</div>

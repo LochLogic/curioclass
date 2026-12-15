@@ -17,3 +17,5 @@ Print one for each child, one side, a card made once. The four look-fors are the
 | Conclusion: it returns to my opinion | | |
 
 One thing I will change: ________________________________________
+
+Check the closing line against the choice in the opening.
