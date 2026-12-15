@@ -1,43 +1,43 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1v2 s01-P1-1 s01-P1-2 s01-P1-3 s01-P1-4,Opening,3,A,"reread the card with a finger on the sentence, then redo the answer aloud on a new card"
-2,3,s01-X2,Opening,3,N,"ask who owns it, say it, then put the apostrophe after that owner"
-3,4,s01-X3 s01-P3-1,Opening,3,K,"one model paragraph, then partners add the missing explanation for a younger child"
-4,5,s01-X4v2,Opening,3,AD,"three new cards: the class states the question first, then points to the matching words"
-5,6,s01-X5v2,Opening,3,B,connect two details to one complete claim on a new strip
-6,7,s01-X6v2,Opening,3,C,"order the two events with arrows, then say so"
-7,8,s01-X7v2,Opening,3,D,"two columns, the words say and the picture shows, with one new picture"
-8,10,s01-X8v2,Opening,5,B,connect two details to one complete claim on a new strip
-9,10,s01-X9 s01-A1 s01-A2 s01-A3 s01-A4 s01-A5 s01-A73,Opening,5,Q,mark one detail before speaking and say it aloud once
-10,11,s01-X10v2,Opening,3,C,"order the two events with arrows, then say so"
-11,12,s01-X11v2,Opening,3,E,put the literal and the intended reading side by side
-12,14,s01-X12v2 s01-P12-1 s01-P12-2,Opening,5,B,connect two details to one complete claim on a new strip
-13,14,s01-X13v2 s01-A6 s01-A7 s01-A8 s01-A9 s01-A10 s01-A11,Opening,5,B,connect two details to one complete claim on a new strip
-14,15,s01-X14v2,Opening,3,A,"reread the card with a finger on the sentence, then redo the answer aloud on a new card"
-15,16,s01-X15v2,Opening,3,B,connect two details to one complete claim on a new strip
-16,17,s01-X16,Opening,3,H,"sort the notes under the topic, then name what does not belong"
-17,18,s01-X17,Opening,3,Q,mark one detail before speaking and say it aloud once
-18,20,s01-X18v2,Opening,3,V,say what the words and the image support together
-19,20,s01-X19 s01-A12 s01-A13 s01-A14 s01-A15 s01-A16 s01-A17 s01-A18,Opening,3,B,connect two details to one complete claim on a new strip
-20,21,s01-X20,Opening,3,H,"group the strips by what each group is for, then name it"
-21,22,s01-X21 s01-X21b s01-P21-1 s01-P21-2,Opening,3,A,answer from the strip only and leave out facts it does not give; for X21b join only facts about one thing (I)
-22,23,s01-X22 s01-P22-1 s01-P22-2 s01-P22-3,Opening,3,M,"use both notes to change the model, not copy it"
+1,2,s01-X1v2 s01-P1-1 s01-P1-2 s01-P1-3 s01-P1-4,Warm-up: Unit,3,A,"reread the card with a finger on the sentence, then redo the answer aloud on a new card"
+2,3,s01-X2,Warm-up: Unit,3,N,"ask who owns it, say it, then put the apostrophe after that owner"
+3,4,s01-X3 s01-P3-1,Warm-up: Unit,3,K,"one model paragraph, then partners add the missing explanation for a younger child"
+4,5,s01-X4v2,Warm-up: Unit,3,AD,"three new cards: the class states the question first, then points to the matching words"
+5,6,s01-X5v2,Warm-up: Unit,3,B,connect two details to one complete claim on a new strip
+6,7,s01-X6v2,Warm-up: Unit,3,C,"order the two events with arrows, then say so"
+7,8,s01-X7v2,Warm-up: Unit,3,D,"two columns, the words say and the picture shows, with one new picture"
+8,10,s01-X8v2,On your own: Unit,5,B,connect two details to one complete claim on a new strip
+9,10,s01-X9 s01-A1 s01-A2 s01-A3 s01-A4 s01-A5 s01-A73,Warm-up: Unit,5,Q,mark one detail before speaking and say it aloud once
+10,11,s01-X10v2,Warm-up: Unit,3,C,"order the two events with arrows, then say so"
+11,12,s01-X11v2,Warm-up: Unit,3,D,Name what the picture adds to the words.
+12,14,s01-X12v2 s01-P12-1 s01-P12-2,On your own: Unit,5,B,connect two details to one complete claim on a new strip
+13,14,s01-X13v2 s01-A6 s01-A7 s01-A8 s01-A9 s01-A10 s01-A11,Warm-up: Unit,5,B,connect two details to one complete claim on a new strip
+14,15,s01-X14v2,Warm-up: Unit,3,A,"reread the card with a finger on the sentence, then redo the answer aloud on a new card"
+15,16,s01-X15v2,Warm-up: Unit,3,B,connect two details to one complete claim on a new strip
+16,17,s01-X16,Warm-up: Unit,3,H,"sort the notes under the topic, then name what does not belong"
+17,18,s01-X17,Warm-up: Unit,3,Q,mark one detail before speaking and say it aloud once
+18,20,s01-X18v2 s01-P18-1 s01-P18-2 s01-P18-3 s01-P18-4,On your own: Unit,3,V,say what the words and the image support together
+19,20,s01-X19 s01-A12 s01-A13 s01-A14 s01-A15 s01-A16 s01-A17 s01-A18,Warm-up: Unit,3,B,connect two details to one complete claim on a new strip
+20,21,s01-X20,Warm-up: Unit,3,H,"group the strips by what each group is for, then name it"
+21,22,s01-X21 s01-X21b s01-P21-1 s01-P21-2,Warm-up: Unit,3,A,answer from the strip only and leave out facts it does not give; for X21b join only facts about one thing (I)
+22,23,s01-X22 s01-P22-1 s01-P22-2 s01-P22-3,Warm-up: Unit,3,M,"use both notes to change the model, not copy it"
 23,25,s01-X23 s01-X23b s01-P23-1 s01-P23-2 s01-P23-3 s01-P23-4,repair,3,K,say what a reminder means so a younger reader can use it; for X23b end on the same topic (J)
-24,25,s01-X24v2,Opening,3,A,"answer from the strip, not from a guess about the topic"
+24,25,s01-X24v2,Warm-up: feedback,3,A,"answer from the strip, not from a guess about the topic"
 24,25,s01-A19 s01-A20 s01-A21 s01-A22 s01-A23 s01-A24 s01-A25 s01-A26,repair,8,H,"group related facts, then link and close them"
-25,26,s01-X25,Opening,3,Z,read the label on each bar before comparing
-26,27,s01-X26v2 s01-X26b s01-P26-1 s01-P26-2 s01-P26-3 s01-P26-4,Opening,3,W,use the context line with the sentence to explain the event
+25,26,s01-X25 s01-X25b,Warm-up: Unit,3,Z,read the label on each bar before comparing
+26,27,s01-X26v2 s01-X26b s01-P26-1 s01-P26-2 s01-P26-3 s01-P26-4,Warm-up: Unit,3,W,use the context line with the sentence to explain the event
 27,29,s01-X27v2 s01-P27-1 s01-P27-2 s01-P27-3 s01-P27-4,repair,3,A,say how the I voice shows his own words
-28,29,s01-X28v2 s01-A27 s01-A28 s01-A29 s01-A30 s01-A31 s01-A32,repair,8,B,turn a topic word into a question and an answer from the words
-29,30,s01-X29,Opening,3,X,a goal needs a move: let the voice rise at a question mark
-30,31,s01-X30 s01-X30b s01-P30-1 s01-P30-2 s01-P30-3 s01-P30-4 s01-P30-5 s01-P30-6 s01-P30-7,Opening,3,K,name the strategy and explain it for the reader
-31,32,s01-X31 s01-X31b s01-P31-1 s01-P31-2 s01-P31-3,Opening,3,H,give a reason that both details support
-32,33,s01-X32 s01-P32-1 s01-P32-2 s01-P32-3 s01-P32-4 s01-P32-5,Opening,3,K,"say how the step helps, so a younger reader can follow"
-33,34,s01-X33,Opening,3,I,link only facts the strip gives
-34,36,s01-X34 s01-X34b,Opening,3,J,end on the contract topic
-35,36,s01-X35 s01-A35 s01-A36 s01-A37 s01-A38,Opening,3,W,say where the pause is and what the picture shows
+28,29,s01-X28v2 s01-A27 s01-A28 s01-A29 s01-A30 s01-A31 s01-A32,Groups: repair,8,B,turn a topic word into a question and an answer from the words
+29,30,s01-X29 s01-X29b,Warm-up: Unit,3,X,a goal needs a move: let the voice rise at a question mark
+30,31,s01-X30 s01-X30b s01-P30-1 s01-P30-2 s01-P30-3 s01-P30-4 s01-P30-5 s01-P30-6 s01-P30-7,Warm-up: Unit,3,K,name the strategy and explain it for the reader
+31,32,s01-X31 s01-X31b s01-P31-1 s01-P31-2 s01-P31-3,Warm-up: Unit,3,H,give a reason that both details support
+32,33,s01-X32 s01-P32-1 s01-P32-2 s01-P32-3 s01-P32-4 s01-P32-5,Warm-up: Unit,3,K,"say how the step helps, so a younger reader can follow"
+33,34,s01-X33,Warm-up: Unit,3,I,link only facts the strip gives
+34,36,s01-X34 s01-X34b,Opening,1,J,Return with written notes only. No teaching during the check.
+35,36,s01-X35 s01-A35 s01-A36 s01-A37 s01-A38,Opening,2,W,Return with written notes only. No teaching during the check.
 36,37,s01-X36,revision,3,M,"change the meaning, not only the copy"
-37,39,s01-X37 s01-A45 s01-A46 s01-A47 s01-A48 s01-A49 s01-A50 s01-A51 s01-A52 s01-A53 s01-A54 s01-A55,repairs,8,K,give a step and its reason a reader can try
-38,39,s01-A56 s01-A57 s01-A58 s01-A59 s01-A60 s01-A61 s01-A62 s01-A63 s01-A64 s01-A65 s01-A66 s01-A67 s01-A68 s01-A69 s01-A70,share,5,A,answer from the text and say where it is
+37,39,s01-X37 s01-A45 s01-A46 s01-A47 s01-A48 s01-A49 s01-A50 s01-A51 s01-A52 s01-A53 s01-A54 s01-A55,Apply repairs,8,K,give a step and its reason a reader can try
+38,39,s01-A56 s01-A57 s01-A58 s01-A59 s01-A60 s01-A61 s01-A62 s01-A63 s01-A64 s01-A65 s01-A66 s01-A67 s01-A68 s01-A69 s01-A70,Return and share,5,A,answer from the text and say where it is
 40,41,s02-X40,Opening,3,C,"read the nonliteral line twice, then say what the poet means and what the words say"
 41,42,s02-X41v2,Opening,3,Y,"number the events and read the arrows, cause first, then write the because sentence"
 42,43,s02-X42,Opening,3,O,"order three event cards, then add the time words"
@@ -332,3 +332,32 @@ from_day,to_day,what,where,minutes,error,note
 158,159,c2-A158a c2-A158b c2-A158c c2-A158d c2-A158e c2-A158f c2-A158g c2-A158h c2-A158i c2-A158r1 c2-A158r2 c2-A158r3 c2-A158r4 c2-A158r5 c2-A158r6 c2-A158r7,Opening,2,,sheets and records returned with one written note
 158,160,c2-A158W1 c2-A158W2 c2-A158W3 c2-A158W4,Opening,3,,the paragraph returned with one written note
 159,160,c2-X159v2 c2-P159-16,Opening,2,,the exit slip and exit box returned with one note
+1,2,s01-SK1,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+2,3,s01-SK2,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+3,4,s01-SK3,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+4,5,s01-SK4,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+5,6,s01-SK5,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+6,7,s01-SK6,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+7,8,s01-SK7,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+8,10,s01-SK8,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+10,11,s01-SK10,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+11,12,s01-SK11,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+12,14,s01-SK12,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+14,15,s01-SK14,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+15,16,s01-SK15,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+16,17,s01-SK16,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+17,18,s01-SK17,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+18,20,s01-SK18,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+20,21,s01-SK20,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+21,22,s01-SK21,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+22,23,s01-SK22,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+23,26,s01-SK23,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+26,27,s01-SK26,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+27,30,s01-SK27,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+30,31,s01-SK30,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+31,32,s01-SK31,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+32,33,s01-SK32,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+33,34,s01-SK33,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+34,39,s01-SK34,On your own: Skills,2,P,Return the Skills box. Rebuild the missed part in the teacher group and check a fresh blend.
+16,20,s01-P16-2,On your own: Unit,2,,Return the first paragraph and read the notes before planning.
+33,36,s01-P33-4,Opening,1,,Return word-work sentences with written feedback only.

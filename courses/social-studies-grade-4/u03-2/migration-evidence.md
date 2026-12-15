@@ -5,6 +5,7 @@ unit: 3.2
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use the summary on day 46 side 1. Scan the marked object before classification. For day 48 keep previous answers hidden and check the supported choice first.
 ---
 # Migration Evidence
 

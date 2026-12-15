@@ -11,4 +11,10 @@ rows: 32
 ---
 # Unit 2 record sheet: our class list
 
-Write each child's name down the left. Use one scale in every cell: S for shown, H for shown with help, N for not yet seen. Each E column is one spoken exit and has a cell for each look-for listed under the table; a child may point, say, draw or act it out. The Heard column on each day is for the rotating six you heard give a reason. The End columns are the observation on days 20 and 21, one cell for each look-for, and only a child's own first try at the sitting counts. Never write N for a part you did not see; leave the cell blank and try another day. Write H when you steadied the cards or read a card aloud, and say so. The day 21 exit is not scored, and the day 21 response never changes an End cell.
+List all children by seat. Use S for shown, H for shown with help and N for not yet seen. Reading prompts aloud is routine access. Leave unseen responses blank for another look. Use each exit column for that child's own display. Record talk separately. After class transfer the seating notes and check any collected work (30 at 20 seconds, ten minutes). Return day 16 tickets on day 17. Day 21's exit is unscored.
+
+Record day 20 evidence and trials without scoring. Keep each original with both comments, the revision and day 21 reason. After the linked account use the revised work to judge ten components once. Count one point per S. Use the margins for the six design and four model ticks. Leave unfinished revisions unscored. Response practice never changes these scores.
+
+Design: plant jobs, animal jobs, plant response, sensing and response, protective copy, judgment from the trial. Require evidence of a need or response for the first four. Model: object and problem, cover shape, protection and viewing, explanation through the sketch.
+
+On days 13 and 15, after all responses are recorded, invite six short reasons as optional talk. Allow ten seconds per speaker. Note speakers separately. The thumb response belongs to every child.

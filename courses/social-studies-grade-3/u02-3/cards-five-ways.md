@@ -25,4 +25,4 @@ Public comment is a time at a public meeting when people may speak.
 
 **After.** Residents spoke at a board meeting. The board heard that workers could not come. The board voted to keep the center open until 6 on Thursdays.
 
-Say what changed and why the board needed to hear.
+Write the change on your page. Show it before discussing why the board needed to hear.

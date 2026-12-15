@@ -10,6 +10,15 @@ credit: All ours.
 
 Teacher only. Keep covered. Say "Invented for practice." Read the setup and the single prompt. Allow a child to point, move pieces, speak or direct a scribe. Everyone leaves paper evidence on a paper task. Use shown, shown with help or not yet seen. Note access support separately. Assign a letter only for the observed error. A wrong number or an unexplained choice alone does not show its cause.
 
+## Guided practice
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 64. Check for both paths into the mat.
+- Day 65. Check for five dots across both groups.
+- Day 66. Check for six visits on the supplied path.
+- Day 67. Check for four visible beats and both arrival counts.
+
 ## s04-X64
 
 Give a blank mat and loose large paper corks matching the two groups. Say "Leave a dot or trace for each piece you move."
@@ -90,7 +99,7 @@ Trace the five as an already-combined picture; adult supplies enclosing loop.
 
 Supplied four-dot record skips the fifth square, error A. Beside it show five linked dots, each visited once.
 
-Child restores omitted dot, not an independent blank-panel total. Unscored; return with feedback day 66 Return and repair.
+Child restores omitted dot, not an independent blank-panel total. Unscored; return with feedback day 66 Warm-up.
 
 Shown: fifth dot restored, both groups included.
 
@@ -106,7 +115,7 @@ Show eight on this frame.
 **Look for**  
 Eight, one counter per space; numeral 8.
 
-Unscored retrieval, three of five Retrieval minutes. Numeral connection offered, no second judged ask. Demonstrate earlier frame afresh if needed.
+Unscored retrieval, three of five retrieval minutes in Together. Numeral connection offered, no second judged ask. Demonstrate earlier frame afresh if needed.
 
 Shown: Eight occupied spaces.
 
@@ -120,7 +129,7 @@ Show whether moving these squares changes how many.
 **Look for**  
 Seven before and after spreading.
 
-Unscored retrieval, two Retrieval minutes. Seven scattered squares, spread with none added/lost; corresponding paper marks.
+Unscored retrieval, two retrieval minutes in Together. Seven scattered squares, spread with none added/lost; corresponding paper marks.
 
 Shown: Seven before and after.
 
@@ -134,7 +143,7 @@ Show how many squares are on this mat.
 **Look for**  
 Six matching marks.
 
-Fresh unscored retry in day 65 Oral count for day 64 frame/tracking gaps; do not score as readiness evidence.
+Fresh unscored retry in day 65 Warm-up for day 64 frame/tracking gaps; do not score as readiness evidence.
 
 Shown: Six marks, one per square.
 
@@ -186,7 +195,7 @@ Move nothing, recount four. Zero joining changes nothing.
 
 Only after correct action, contrast supplied fifth dot, error F, with four matched dots.
 
-Correct by crossing the extra dot. Unscored paper stays in folder; any recorded judgment gets feedback day 68 Return and repair.
+Correct by crossing the extra dot. Unscored paper stays in folder; any recorded judgment gets feedback day 68 Warm-up.
 
 Shown: Four marks, no new one.
 
@@ -206,7 +215,7 @@ Count all five; one more gives the next count word.
 
 Only after correct action, contrast supplied unchanged four-dot record, error G, with five matched dots.
 
-Restore fifth mark. Unscored paper stays in folder; any recorded judgment gets feedback day 68 Return and repair.
+Restore fifth mark. Unscored paper stays in folder; any recorded judgment gets feedback day 68 Warm-up.
 
 Shown: Fifth mark restored.
 

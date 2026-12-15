@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Three days, 21 to 23, of about 40 minutes. Day 21 separates weather, what the air is doing today, from climate, what usually happens over many years. Day 22 shows four ways the place of land and water shapes the weather and what grows: height, the sea beside a ridge, nearness to the equator, and a desert. Day 23 names a region, an area that shares something, and shows how life there fits it. Each day the class also tidies the errors the last exit showed, and about six children are heard at the globe in a twelve-minute supported-work block while the rest revise their maps from the written cues returned on day 21.
+Three days, 21 to 23, of about 40 minutes. Day 21 separates weather, what the air is doing today, from climate, what usually happens over many years. Day 22 shows four ways the place of land and water shapes the weather and what grows: height, the sea beside a ridge, nearness to the equator, and a desert. Day 23 names a region, an area that shares something, and shows how life there fits it. Book five globe turns of two minutes each daily during map revision.
 
 ## How the days run
 
-Day 21: two repairs from the oceans, weather and climate, pairs sorting, supported work, the exit. Day 22: a warm-up repair, four places, pairs matching, supported work, the exit. Day 23: two repairs, regions, supported work, the exit.
+After a Warm-up and a short model, work Together. Scan each child's correction of Pip's weather labels, rain and temperature clues or marks comparing gauges and plants. Resolve disagreements by revisiting the words or picture before the next prompt.
+
+On your own gives 17, 12 and 19 minutes. Each child holds the cards, records a conclusion and revises a map. Schedule the rain repair on day 21 and separate desert and coast groups on day 23 outside the ten minutes of globe turns. Partners compare with the source. All children answer every exit prompt.
 
 ## The ideas, at an adult's level
 

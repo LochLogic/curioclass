@@ -4,7 +4,16 @@ course: english-language-arts-grade-1
 unit: 1.3
 version: draft, not yet taught
 credit: ours
+teacher_note: Read one line at a time. Every child marks telling or speech. Check the marks before moving on. Only lines two and three contain speech.
 ---
-# Day 13 teller strip and speech cards
+# Voices
 
-**Teller strip:** a long strip with the word I and a small mouth. **Speech card:** a card with quotation marks. You read four lines from the bicycle story and children hold up the strip for the telling and the speech card for the quoted words. Lines: "I am Kofi." (telling) "Let's see what your bicycle needs," says Gran. (speech) "Hands are not enough," I say. (speech) I look in the toolbox. (telling).
+I tell     “Speech”
+
+I am Kofi.
+
+“Let’s see what your bicycle needs,” says Gran.
+
+“Hands are not enough,” I say.
+
+I look in the toolbox.

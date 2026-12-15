@@ -10,6 +10,15 @@ credit: All ours.
 
 Teacher only. Keep covered. Say "Invented for practice." Read the setup and the single prompt. Allow a child to point, move pieces, speak or direct a scribe. Everyone leaves paper evidence on a paper task. Use shown, shown with help or not yet seen. Note access support separately. Assign a letter only for the observed error. A wrong number or an unexplained choice alone does not show its cause.
 
+## Guided practice
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 68. Check for the moved pair, three left and then an empty mat.
+- Day 69. Check for the inward path and all four.
+- Day 70. Check for Rin, the starting pair and the incoming gesture.
+- Day 71. Check for one circle per square and four still on the mat.
+
 ## s04-X68
 
 Set out large paper beans matching the picture. Say "Use marks to show where the beans end up."
@@ -120,7 +129,7 @@ Finish this missing joining action.
 **Look for**  
 One square joined by three makes four.
 
-Adult starts invented Rin square story, supplies initial one and incoming three, stops before move. Partners finish directed action together.
+Adult starts invented Rin square story, supplies initial one and incoming three, stops before move. Each child shows the path, finishes the marks alone and then acts with a partner.
 
 Supplied practice record, unscored; mathematical help recorded separately from access.
 
@@ -140,7 +149,7 @@ Adult narrates Rin having seven square pieces and moving three to a tray, one ev
 
 Supplied seven-square drawing has only two removal marks. Restore the third, then ring four remaining on the mat.
 
-Supplied practice record, unscored; help recorded separately from access. Any recorded judgment returns day 72 Return and repair.
+Supplied practice record, unscored; help recorded separately from access. Any recorded judgment returns day 72 Warm-up.
 
 Shown: Third removal mark restored; four remaining squares ringed.
 

@@ -5,6 +5,7 @@ unit: 4.1
 stretch: 4
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Scan every repaired page before releasing the class to the supplied route.
 ---
 # Day 65 practice
 

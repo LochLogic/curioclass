@@ -17,10 +17,10 @@ Invented for practice, in an invented town in North America. The two cards print
 
 **Picture:** The same harbor. A brick bakery and a brick ferry ticket office, with bright signs in English and in Spanish. A bus at a bus stop and people on bikes. The tall clock still stands at the corner. Electric lamps.
 
-## Six label cards and Pip's chart (pairs work)
+## Six label cards and Pip's chart (work alone, then compare)
 
 Labels: the buildings, the lamps, the bus, the signs, the clock, the harbor. Pip's chart, with its two columns changed and stayed the same: changed holds the buildings, the lamps, the bus and the clock; stayed the same holds the harbor and the signs.
 
-## Key (teacher)
+## Chart notes for the teacher
 
 Changed: the buildings (wood to brick), the lamps (gas to electric), the bus (it was a cart), the signs (English, then English and Spanish). Stayed: the harbor and the clock. Pip's two mistakes: the clock sits under changed and the signs sit under stayed the same. All the changes on Harbor Street are cultural; nothing here is a physical change. The dates are the card's own; Harbor Street is not a real street.

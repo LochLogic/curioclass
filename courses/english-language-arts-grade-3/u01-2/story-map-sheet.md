@@ -9,4 +9,4 @@ credit: ours
 
 Fold a sheet in thirds. Draw three boxes across the top: **Who**, **Want**, **Where and when**. Under them draw a row of boxes for **Events**, joined by arrows. At the foot draw one wide box labeled **Message** and a smaller line beneath it: "The events show ___."
 
-The teacher holds the map on day 5; partners hold it on day 6; each child holds their own on day 8. It returns in 1.3 for the grandmother story.
+Follow the class model. Fill your own map first. Compare your arrows with a partner. Keep your map for day 8. It returns in 1.3 for the grandmother story.

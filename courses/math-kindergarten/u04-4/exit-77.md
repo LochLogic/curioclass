@@ -6,6 +6,7 @@ stretch: 4
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket, 8 minutes. Collect story marks showing what the question is about from each child before giving feedback. Record sampled talk separately.
 ---
 # Day 77
 

@@ -5,6 +5,7 @@ unit: 3.2
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 47 labels. Check every first teller before separate underlining and question sorting. Keep held accounts covered.
 ---
 # Living Nations: separate tellers
 
