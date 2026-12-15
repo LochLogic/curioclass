@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:calculus,"docs/courses/calculus/scope-and-sequence.md; data/plans/calculus/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on",a9bcdeecdb191047; de7b9f8af4b0d9f3,2026-12-15,docs/reviews/calculus/stamp-read-calculus-scope-final.md,mechanical re-green (chain.py),pass,mechanical,,frame:calculus=docs/courses/calculus/frame.md@a0f89b0a21ce43a5,,

@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:chemistry,"docs/courses/chemistry/scope-and-sequence.md; data/plans/chemistry/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on",6825422e1344251b; 2fb5ef7eaacd543e,2026-12-15,docs/reviews/chemistry/stamp-read-chemistry-above-delta.md,mechanical re-green (chain.py),pass,mechanical,,frame:chemistry=docs/courses/chemistry/frame.md@fe21b3e40fcb7227,,
