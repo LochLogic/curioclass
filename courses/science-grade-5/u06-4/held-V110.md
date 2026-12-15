@@ -9,7 +9,7 @@ credit: All ours, except attributed source fragments where stated.
 
 # Day 110: fresh practical record
 
-Keep covered until the fresh practical exit. Print this record only on day 110.
+Keep covered until the Exit ticket. Use the student Exit box for all three retests.
 The supplied baseline is invented for practice, not measured by your group.
 
 ## Independent Exit box: s06-P110-retests
@@ -24,9 +24,9 @@ Name: __________ Group: __________ Actual / records-only: __________
 | 2 | ____ | ____ | ____ | ____ |
 | 3 | ____ | ____ | ____ | ____ |
 
-My observed action: _____________________________________________
+My action or records-only status: _____________________________________________
 
-## Independent route drawing after cleanup
+## Independent route drawing on the half slip after cleanup
 
 Using your retained baseline and retests, revise the water-route drawing from your results.
 
