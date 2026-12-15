@@ -19,7 +19,7 @@ Use it to model: "I think we need this rule, because ..." (the coats stay dry an
 
 ## Candidate-rule cards (three, printed)
 
-Each card is a plain line drawing of one thing in a classroom that could have a rule, in two panels. Left: the thing in use, looked after. Right: the reason, a picture of what is protected or who benefits. No people's faces, no printed words. The class picks two of the three, each child by putting a counter on one card; the two with the most counters stay. The class gives a because for each, and you write their words beside the picture symbols. A class whose room lacks one of these things swaps in a similar thing that day 8 does not use.
+Each card is a plain line drawing of one thing in a classroom that could have a rule, in two panels. Left: the thing in use, looked after. Right: the reason, a picture of what is protected or who benefits. No people's faces, no printed words. Each child drops a counter into the closed cup under one card, or passes; the counts set the order, and all three go on the charter. The class gives a because for each, and you write their words beside the picture symbols. A class whose room lacks one of these things swaps in a similar thing that day 8 does not use.
 
 **Card 1: the scissors tub.** Left: a low open tub on a shelf, rounded scissors standing handle up. Right: the same scissors scattered across a table, one on the floor.
 

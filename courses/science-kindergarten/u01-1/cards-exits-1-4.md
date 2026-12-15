@@ -17,19 +17,19 @@ Each exit has picture cards that every child marks (points to, or places a count
 
 **Spoken:** "A cushion sat still on the floor. Then it slid. Touch the picture that shows what made it slide."
 
-## Day 2 cards: two prams
+## Day 2 card: the pram
 
 **Card 2a.** One panel. A toy pram (a plain box on four wheels with a handle) sits on a start tape in a floor lane. No arrows, no second pram, nothing else drawn.
 
 **Spoken:** "Pip wants to check whether a harder push sends a pram farther. Say Pip's plan: I change, I keep the same."
 
-## Day 3 cards: pulling and pushing
+## Day 3 card: two pulls
 
 **Card 3a.** One strip. A start tape at the left. Two stopping dots on two lines, one line labeled by a short pulling arrow and one by a long pulling arrow. The long-arrow dot is clearly farther (at least three tape pieces) from the start. A plain toy wagon with a string is drawn at the start.
 
 **Spoken:** "Pip pulled a toy wagon from the same start, once gently and once harder. Say which pull moved the wagon farther."
 
-## Day 4 cards: the tray and the gap
+## Day 4 card: the broom and the gap
 
 **Card 4a.** A top-down view. A ball's path goes straight up the page, then bends left at one place toward an X mark. At the bend a plain broom end touches the right side of the ball. A small box sits beside the straight part of the path with a visible gap between it and the path.
 
