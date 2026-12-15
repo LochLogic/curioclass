@@ -150,3 +150,68 @@ Filtered science ledger checks included grade 4 days 95 and 99 for light and sen
 ## For the lower layers
 
 No day files were read. Page fit, actual instrument performance, source-row status and the receiving plans outside units 1 to 4 remain unverified. In particular, this read covers the promises for days 116 and 117 only. No downstream discrepancy was used to fail a plan.
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Collected independent M2 and M3 before the five-person presentation and challenge. The signed log stays with the original argument.
+2. Applied. Completed the M2 sample with controls, geometry, instruments, trial fields and the unequal-rate explanation.
+3. Applied. Separated grade 4 sensory processing from the unscored receptor and signal probe. Supplied terms on day 3 and retained day 13 support. The copied calendar wording needs upstream clarification.
+4. Applied. Added an equal-temperature mass contrast to EP. Both contrasts earn one shared point. Corrected the freezing plateau explanation.
+5. Applied. Added a three-minute independent solar warmer decision and mechanism criterion on day 50. Corrected the unit claim and retained all scored work.
+6. Applied. E7 repairs a single-path model with both routes and relative readings.
+7. Applied. E15 requires the day 6 comparison and day 9 material evidence linked to receptors on one record.
+8. Applied. E3 requires a model requirement comparing the two daytime observers.
+9. Applied. E56 requires two measured levels, relative motion and a descent test on one profile.
+10. Applied. Day 59 models spacing at fixed count and retrieves average motion before the independent piston case.
+11. Applied. Moved E114 before the Juniper release to complete twenty minutes. Sable uses missing cover and downstream evidence. Draft and revision times stand.
+12. Applied. E89 compares partial ice recovery and continuing vegetation loss with the previous season.
+13. Applied. E4 distinguishes four lighting tests by controls. The gallery keeps predictions open and letter repairs use explicit model claims.
+14. Applied. E5 elicits a fair plan. E6 filters a moved sensor from the fixed-position repeats.
+15. Applied. E13 combines signal paths and relative inputs after an arrow audit. E14 infers a target from a new path after spot comparisons.
+16. Applied. E67 repairs the direct liquid route over a covered stream using cooling and cup evidence. Practice distinguishes drops and crystals.
+17. Applied. E108 requires a question tied to missing position evidence. Post the class question after collection.
+18. Applied. E113 predicts widening from two matched dissolved-load surveys. Cedar G remains intact.
+19. Applied. Shortened the E15 stem and placed evidence requirements in the grid.
+20. Applied. Used a trigger-labeled bell chain, separate tube decisions and annotated backing and bending models. E15 reverses illumination.
+21. Applied. Separated thermal and readiness decisions and integrated evidence into individual records across the five unit exits. Point totals stand.
+22. Applied. Reserved the third-input prediction for E42 within the investigation.
+23. Applied. Separated readiness, pressure and climate input decisions and aligned the weather tickets with single products.
+24. Applied. Changed the E76 map, prompt and key to require a testable two-town question using time-matched evidence.
+25. Applied. Integrated each readiness inference, E96 critique and E112 defense. Added a fit and separation rationale to T.
+26. Applied. Supplied six safety rules with reasons, three incident shapes and a trigger-labeled diagnostic.
+27. Applied. E1 uses D only for explicit denial of a lighting effect.
+28. Applied. Added the matching unobstructed on-axis reading and baseline under fixed geometry, with paired fallback.
+29. Applied. Corrected the transmit ledger note to first teaching on 9 and review on 10.
+30. Applied. E16 uses one comparative ray account. Added the private day 17 verification shape.
+31. Applied. E20 selects a boundary and cause pairing. E22 recommends a next test before the class choice.
+32. Applied. Day 24 audits a partial warm graph. The independent storage-lid series stays sealed for the annotated graph.
+33. Applied. E28 asks for a predicted observation tied to the proposed water source.
+34. Applied. Separated M1 model and test plan. Integrated E32 to E34 and added the day 30 reflection shape.
+35. Applied. E35 compares controlled spread, E38 supports a shift with overlap, and E39 selects one paired ranking.
+36. Applied. Supplied a starting sketch for an observation audit and reserved the equal-motion correction for E36.
+37. Applied. M2 uses an annotated investigation grid. E42 completes a projected row with three short contrast labels.
+38. Applied. Marked the earlier light model and days 32 and 33 planned only. Kept the independent rebuild.
+39. Applied. E45 uses one upgrade comparison, E47 one labeled prototype and E49 a supported verdict.
+40. Applied. E46 pairs a coded insert with the dominant route using matched warming measurements.
+41. Applied. Numbered separate assessment and readiness decisions, with individual shapes and a mechanism-labeled E4 plan.
+42. Applied. E53 justifies a measurement from matched towns. E54 separates maximum and trend entries on one scale.
+43. Applied. E57 integrates controls, E59 explains both volumes and E62 tests the proposed roof source.
+44. Applied. E63 uses a comparative water budget. The supplied cup record is marked planned only.
+45. Applied. E69 repairs a disputed sequence using pressure and timing. Practice compares moisture and cloud levels.
+46. Applied. E72 asks for a repeated measurement design justified by the limits of the dry trials.
+47. Applied. P and EP separate model and pressure responses on their original scales. Both earlier unit diagrams are supplied as planned only.
+48. Applied. Day 79 names the tray analogy before E79 asks for a comparison with a limit.
+49. Applied. E81 uses an annotated pressure arrow with a reason for rain uncertainty.
+50. Applied. Identified spin as review, deflection as new and section 2.3 as planned only. EF and E86 now use integrated predictions.
+51. Applied. Replaced the stated release direction with paired water and air series, daylight input and an unlabeled exchange.
+52. Applied. Separated the two RC changes and opened the shared window with E89 before eight minutes of revision.
+53. Applied. Teacher returns E92 on day 94. Students file it in model folders for day 97.
+54. Applied. E94 offers four repeated-survey designs paired with claims and requires one selection.
+55. Applied. E95 tests complete overlap, E96 critiques the rate and cause claim, and day 93 has a private revision shape.
+56. Applied. Aligned A and I to universal claims. Replaced the narrated jump with neutral time, length and position columns.
+57. Applied. Aligned field 8 with the unsigned instrument listing. Both ten-minute map sequences require only print.
+58. Applied. Require confirmed material tolerance and switch the group to printed profiles when no material clears.
+59. Applied. T separates justification from arithmetic and requires fit and separation of the dates.
+60. Applied. E109 uses unjoined outlines, orientation alternatives and separate fossil and rock symbols.
+61. Applied. E112 uses a dated fold inset and one defense using rocks, extent and duration.
+62. Applied. R and P each use one annotated model. Split wave and code decisions with separate shapes inside existing minutes.
