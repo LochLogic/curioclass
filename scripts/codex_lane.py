@@ -99,6 +99,18 @@ LANES['physical-education'] = [c for c in _hp if c.startswith('physical-educatio
 DAYS_ONLY = set()   # was SS 4-5 (sections green); emptied 2026-12-15: SS 5's plans are re-timed to kit 20 before its days
 PLAN_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'TEXT', 'TEXT2'}
 GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -> coursegen and ledger subject
+# Retrofit lanes (Lemay 2026-12-15: this run does the rewrites too; ENGINES.md "Days written before this kit"). One per
+# core subject, on courses whose every day is written (a partly written course stays with its new-work lane, which
+# keeps its written days). Each unit: its section plans first, then its days by triage class, one job (kit/retrofit.txt).
+RETRO = {
+    'retro-math': ['math-kindergarten'],
+    'retro-science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 6)],
+    'retro-social-studies': ['social-studies-kindergarten'] + ['social-studies-grade-%d' % g for g in range(1, 5)],
+    'retro-ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%d' % g for g in range(1, 4)],
+}
+LANES.update(RETRO)
+GEN_SUBJ.update({k: k[len('retro-'):] for k in RETRO})
+RETRO_BRIEF = KIT / 'retrofit.txt'
 CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
 SESSIONS = Path.home() / '.codex' / 'sessions'
 SOFT_FLOOR = float(os.environ.get('CURIO_SOFT_FLOOR', '1.0'))   # Lemay: no budget guard; no job starts at or below this % left (2 until Dec 11 23:00 MST, then 1)
@@ -319,28 +331,10 @@ class Lane:
             text = text.replace('{COURSE}', course).replace('{GRADE}', str(g)).replace('{PREV}', str(g - 1))
             text += NO_BROWSER + python_note()
             step = dict(num='000s', kind='TEXT', course=course, detail='skills content', file='', gate=None)
-            while True:
-                while self.pause_until > time.time():
-                    if self.stopped():
-                        return False
-                    time.sleep(60)
-                if self.stopped():
-                    return False
-                left, reset = codex_left()
-                if left is not None and left <= SOFT_FLOOR:
-                    self.log('%s: Codex has %.1f%% left (soft stop); waiting 30 minutes' % (jkey, left))
-                    self.pause_until = time.time() + LIMIT_PAUSE
-                    continue
-                before, t0 = dict(porcelain()), time.time()
-                job = self.codex(step, text, model_opts('TEXT'))
-                if job['limit']:
-                    self.pause_until = time.time() + LIMIT_PAUSE
-                    self.usage_row(step, 'limit', t0, job, '')
-                    continue
-                break
-            result = 'ok' if job['last'].strip() else 'failed'
-            sha = self.commit(course, 'skills content %s (%s)' % (course, result), before)
-            self.usage_row(step, result if sha or result != 'ok' else 'ok-nowrite', t0, job, '', sha)
+            res = self.one_job(course, step, text, 'skills content %s' % course)
+            if res is None:
+                return False
+            result, sha = res
             if result != 'ok' or not sha:
                 return self.wait_for_lead(jkey, 'the skills content job for %s ended %s%s; see jobs/%s-000s-text*'
                                           % (course, result, '' if sha else ' with no files changed', course)) \
@@ -350,7 +344,101 @@ class Lane:
                                        'read; the lead adds %s to data/lanes/cleared.txt when it passes'
                                   % (course, self.subj, key))
 
+    def one_job(self, course, step, text, msg, gated=False):
+        """Run one Codex job outside a queue (skills content, retrofit): waits out the soft floor and usage limits,
+        hands new gate lines back once when gated, commits, logs usage. (result, sha), or None when stopped."""
+        while True:
+            while self.pause_until > time.time():
+                if self.stopped():
+                    return None
+                time.sleep(60)
+            if self.stopped():
+                return None
+            left, reset = codex_left()
+            if left is not None and left <= SOFT_FLOOR:
+                self.log('%s %s: Codex has %.1f%% left (soft stop at %.0f%%, resets_at %s); waiting 30 minutes'
+                         % (course, step['num'], left, SOFT_FLOOR, reset))
+                if probe_due():
+                    probe = dict(step, num=step['num'] + 'p', kind='PROBE', detail='rate-limit probe')
+                    self.codex(probe, 'Reply with the single word OK. Do nothing else.', model_opts('KEY'))
+                self.pause_until = time.time() + LIMIT_PAUSE
+                continue
+            if gated and not dirty(course):
+                self.gate(course)
+            before, t0 = dict(porcelain()), time.time()
+            job = self.codex(step, text, model_opts(step['kind']))
+            if job['limit']:
+                self.pause_until = time.time() + LIMIT_PAUSE
+                self.usage_row(step, 'limit', t0, job, '')
+                continue
+            break
+        result, newn = ('ok' if job['last'].strip() else 'failed'), 0
+        if gated and result == 'ok':
+            code, out, new = self.gate(course)
+            if code == 1 and job['thread']:
+                job['resume']('The lead re-ran the gate for %s after your job (`python -X utf8 scripts/gate.py --course '
+                              '%s`). Fix every new failing line below that your job made (never bend content to pass a '
+                              'gate). Then send your last message again, updated.\n\n%s' % (course, course, out[-7000:]),
+                              '-fix')
+                code, out, new = self.gate(course)
+            newn = len(new) if code == 1 else 0
+        sha = self.commit(course, '%s (%s%s)' % (msg, result, ', %d new gate lines left' % newn if newn else ''), before)
+        self.usage_row(step, result, t0, job, str(newn or ''), sha)
+        return result, sha
+
+    def run_retro(self):
+        """Retrofit lane: for each course and unit, one job re-times or re-plans the unit's section plans to the
+        current kit and then fixes each written day by its triage class (docs/courses/ENGINES.md). Stops at r3:<lane>
+        after R2_UNITS units for the lead's reassessment. Written days are fixed in place, never renumbered."""
+        if not RETRO_BRIEF.exists():
+            self.log('no %s yet; retrofit lane ends' % RETRO_BRIEF.as_posix())
+            return
+        for course in LANES[self.subj]:
+            skip = self.dir / 'SKIP'
+            if skip.exists() and course in skip.read_text(encoding='utf-8').split():
+                self.log('%s is named in SKIP; passed over' % course)
+                continue
+            if course in SKILLS_FIRST and not self.wait_for_lead(
+                    'skills:%s' % course, 'retrofit of %s waits for its skills content read (the ELA lane runs it)' % course):
+                return
+            units = sorted({int(sec.split('.')[0]) for sec in day_sections(course).values() if sec.split('.')[0].isdigit()})
+            for u in units:
+                key = '%s:retro-u%d' % (course, u)
+                if key in self.done():
+                    continue
+                if self.stopped():
+                    self.log('STOP seen; lane ends')
+                    return
+                days = sorted(d for d, sec in day_sections(course).items() if sec.split('.')[0] == str(u))
+                step = dict(num='r%02d' % u, kind='SEC', course=course, detail='u%d' % u, file='retro-u%d.txt' % u,
+                            gate=None)
+                if not self.reassess_wait(course, dict(step, kind='DAY', detail='%d.1' % u)):
+                    return
+                while claimed(course, [u]) and not self.stopped():
+                    time.sleep(POLL)
+                code, tri = self.py('scripts/dayshape.py', 'report', '--course', course, '--days', '--triage', '--verbose')
+                mine = [ln for ln in tri.splitlines() if re.search(r'\bd0*(%s)\b' % '|'.join(str(d) for d in days), ln)]
+                text = RETRO_BRIEF.read_text(encoding='utf-8')
+                text = (text.replace('{COURSE}', course).replace('{UNIT}', str(u))
+                        .replace('{DAYS}', '%d to %d' % (days[0], days[-1]) if days else '')
+                        .replace('{DATE}', dt.date.today().isoformat())
+                        .replace('{TRIAGE}', '\n'.join(mine) or '(the triage script listed none of these days)'))
+                text += NO_BROWSER + python_note() + packet(course, 'DAY', ','.join('%d.%s' % (u, x) for x in '123456789'))
+                res = self.one_job(course, step, text, 'retrofit %s u%d' % (course, u), gated=True)
+                if res is None:
+                    return
+                result, sha = res
+                if result != 'ok' or not sha:
+                    if not self.wait_for_lead(key, 'retrofit job for %s unit %d ended %s%s' % (
+                            course, u, result, '' if sha else ' with no files changed')):
+                        return
+                    continue
+                self.mark(key)
+        self.log('retrofit lane done: %s' % ' > '.join(LANES[self.subj]))
+
     def reassess_key(self):
+        if self.subj in RETRO:
+            return 'r3:%s' % self.subj
         return ('r2:%s' if self.subj in CORE_LANES else 'proof:%s') % self.subj
 
     def reassess_wait(self, course, step):
@@ -366,7 +454,7 @@ class Lane:
         tag = '%s:u%d' % (course, units[0])
         if tag in have:
             return True
-        n = R2_UNITS if self.subj in CORE_LANES else PROOF_UNITS
+        n = R2_UNITS if self.subj in CORE_LANES or self.subj in RETRO else PROOF_UNITS
         if len(have) >= n:
             why = ('%s gate: this lane has written its first %d unit(s) under KIT-VERSION %s (%s). Lemay reads the '
                    'reassessment first (docs/courses/ENGINES.md, "Reassessment gates"); the lead then adds %s to '
@@ -721,6 +809,11 @@ class Lane:
     # ------------------------------------------------------------ the lane
     def run(self):
         keep_awake(True)
+        if self.subj in RETRO:
+            self.log('retrofit lane starts: %s' % ' > '.join(LANES[self.subj]))
+            if self.resume_waiting():
+                self.run_retro()
+            return
         self.log('lane starts: %s' % ' > '.join(LANES[self.subj]))
         if not self.resume_waiting():
             return
