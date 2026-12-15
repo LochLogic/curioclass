@@ -49,7 +49,7 @@ Every block of every engine meets these, kindergarten to grade 12, except where 
 
 | | Invariant | Passes when |
 |---|---|---|
-| I1 | Retrieval | The block opens with a `Warm-up` (after `Set-up` where the engine has one). Not on a Check day |
+| I1 | Retrieval | The block opens with a `Warm-up` (after `Set-up` where the engine has one) in which every student retrieves something the teacher can see (a `Show:` move, a line on paper, a mark); naming a sheet or hearing a few is not retrieval. Not on a Check day |
 | I2 | Every student shows | Before students are released to work alone or in pairs, a part the engine names carries a `Show:` line from the list below, and the part's text says what the teacher does with what students show |
 | I3 | Individual work | `On your own` minutes meet the engine's floor: per block, or per run where the engine is a run |
 | I4 | Exit drives tomorrow | The block ends with an `Exit ticket` (before any `Clean-up`), and Tomorrow carries the two-sided hand-off the gate already checks |
@@ -75,6 +75,7 @@ against.
   earlier-unit item"). Strong for grade 7 (Rohrer et al. 2020: 54 classes, 787 students, d = 0.83 on a delayed test);
   grade 3 to 6 and every other subject are ours (optional there).
 - **A heard six is not every child.** A "rotating six" talk round is fine as Share or Partners content, but it never meets I2, and an exit only some children answer does not meet I4 (R3 sample read; `dayshape.py` names such exits).
+- **One adult.** An exit, check or assessment part where the teacher hears or watches children one at a time costs children times minutes per child for one adult, at the frame's class size. If that does not fit, split it across days, move it into the small group, or make it a move every child shows at once (retrofit first units, 2026-12-15: the most common FIRM).
 - **Repairs fit the warm-up.** One repair of at most 5 minutes sits in the Warm-up; anything longer goes to the small group during `On your own`.
 - **Screening three times a year** (K to 5 reading): the oral reading and decoding screens run in fall, winter and spring, not at every unit; groups move each week on the exits and cold reads (Lemay, 2026-12-15). Cold reads always use a new passage of equal difficulty, never the practised one. A child two or more years behind needs intervention time outside the block; the teacher page says so.
 - **Shares are floors and caps, not targets.** A read treats a share within 5 points as SOFT.
