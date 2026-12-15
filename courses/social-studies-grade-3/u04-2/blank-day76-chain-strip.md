@@ -13,10 +13,10 @@ Name: ______________________
 |---|---|---|
 | | | |
 
-People ______, so they lived near ______.
+People ______, so ______.
 
 Where the page is silent, write: "the page does not say."
 
 You may write, draw arrows, or tell the teacher at the side table.
 
-Day 76 uses it for the shore and the river. Days 77 to 82 use it again.
+Show one box at a time in class. Use your own copy for work alone.
