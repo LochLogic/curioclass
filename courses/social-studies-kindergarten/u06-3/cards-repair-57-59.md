@@ -9,13 +9,13 @@ credit: ours
 
 Used only in the hand-back minutes, never as an exit.
 
-## E (day 58 opening, 2 minutes)
+## E and F (day 58 opening, 3 minutes)
 
-A new exchange by pairs, said aloud with no picture of a store item: a pretend girl hands tokens to a boy who gives her a paper cat; ask "Who pays? Who is paid?" Children say buyer and seller. Retry with another new exchange.
+Act out a new exchange with Pip. A pretend girl hands tokens to a boy who gives her a paper cat; ask "Who pays? Who is paid?" Everyone points to the payer and seller and signals for the cat and for paid folding. Scan each choice and replay as needed. Retry with a child paying for a drawing.
 
-## D and K (day 59 opening, 2 minutes, D first)
+## D and K (day 59 opening, 3 minutes, D first)
 
-Two sentences side by side, read aloud: "I like the star." "There are only five tokens and two items cost three each, so I choose the star because ..." Children say which sentence names the limit. Then K: two children hold up a paper cat and a paper owl; one says yes and one says no; the swap stops. Retry with another new swap.
+Two sentences side by side, read aloud: "I like the star." "There are only five tokens and two items cost three each, so I choose the star because ..." Each shows the sentence number with fingers. Scan all hands. Then K: two children hold up a paper cat and a paper owl; one says yes and one says no; the swap stops. Everyone shows stop with an open palm. Retry with two different stickers. Have each point to one sale on the record.
 
 ## Teacher key
 

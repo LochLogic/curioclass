@@ -6,8 +6,16 @@ version: draft, not yet taught
 credit: ours
 stretch: 6
 endlooks: 012
-rows: 28
+rows: 30
 ---
 # Unit 6 record sheet: our class list
 
-Write each child's name down the left, and beside it the child's rotating day. Six children are heard each day for the spoken part of the exit (days 52 to 57); a child outside the day's six is recorded not yet heard for the spoken part. Each E column is one mark on one scale: shown, shown with help, not yet seen. The picture mark every child makes is kept apart and never scored as an explanation. Columns for section 6.1: E52 mark, E52 heard, E53 know, E53 do, E53 use, E53 changed, E53 heard. Section 6.2 adds E54, E55 and E56, and section 6.3 adds E57, E58 and E59. Round one on days 58 and 59 hears fifteen children a day for items 1 and 7, each with a first try, one spoken next step and a revised try; only the revised try is scored on day 60. Round two hears the short spoken parts of items 2 to 6, eighteen children on day 60 and twelve on day 61. Fix both rounds on the sheet before day 58. Day 60 has no exit; its items are the evidence. The End columns are the observation task on day 60, one cell for each look-for: 2 when the child does it independently, 1 when it needs a content prompt, 0 when the part was heard and not shown even with prompts, and blank when not yet observed. Never write 0 for a part that was not heard. Record by part (Work, Choice, Exchange), never by child, when speaking aloud. Add a heard column naming who was heard on each day. Put the date in any cell tried again on day 61. A child may pass; leave the cell blank and try again another day.
+Use one row per child. Record each exit response separately in item order. Mark 2 for independent, 1 for correct with content help, 0 for a demonstrated miss and blank for not observed. A language delay, a pass or an unheard part stays blank. Pointing, signs and communication aids count. Keep the list private.
+
+On days 52 to 59 check every child at their seat. Keep the picture response apart from the explanation. Day 53 has three placements, a knowledge detail and a change. Record only the limit and reason on days 55 and 58, never the preference. Day 59 asks about knowledge. Return the matching repair at the next Warm-up or during On your own. Route day 59 concerns to Work on 61.
+
+Plan both rounds by name before day 58. For each of fifteen children on 58 and the other fifteen on 59, write the first claim beside the source, write and read one next step, then scribe the revision and note any content help. Score only the revision on 60, separating E19 claim, E20 source and E20b detail. Keep first attempts and store talk as practice.
+
+Day 60 has no exit. Collect everyone's responses. Hear the same eighteen children across all five blocks and the remaining twelve before coaching on 61. Use the End cells for each look-for. Record gardening answers only when actually observed from 60 onward. Keep first evidence apart from later support.
+
+On 61 date the fresh answer and level of help. Check each child's assigned response, both parts of a swap when assigned, then the shared Bello case. Carry blanks forward by part.
