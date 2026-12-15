@@ -22,10 +22,4 @@ Read one card at a time. These are original schematic descriptions.
 
 Dry gaps do not hold groundwater. Sea ice is separate from land ice.
 
-[[s05-P92]]
-
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
+Use one card for your own sketch on the student page.

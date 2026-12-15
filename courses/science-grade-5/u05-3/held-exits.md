@@ -9,7 +9,7 @@ credit: All ours.
 
 # Section 5.3: covered independent paper
 
-Keep covered until independent work. Print one day only.
+Keep covered until the exit ticket. Work alone.
 Each record headed invented is invented for practice.
 
 ## Day 92
@@ -35,9 +35,5 @@ Each record headed invented is invented for practice.
 ![Supplied record or blank work area](held-inset-95.svg)
 
 [[s05-X95-1]]
-
-_______________________________
-
-[[s05-X95-2]]
 
 _______________________________

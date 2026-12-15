@@ -13,13 +13,15 @@ Teacher only. Open privately before class; never display or include in student p
 
 Before class, day 148: prepare a fully covered domino, with neither half visible. At the exit read the original total and removal from the new stem; keep both halves hidden until collection. The printed sealed master and this setup replace the earlier right-half-only flap directions.
 
+Use the marks from every child for the guided check. If a response misses the action, model it again and check every retry before releasing the class. Keep these corrections separate from the sealed exit. Read one exit stem aloud, collect a paper from each child and allow fifteen minutes to review thirty papers. Record only words heard.
+
 ## s08-X146
 
 Trace the groups as you count by tens to one hundred.
 
 Key: Heard tens sequence: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred. One trace per group records the route; traces alone do not establish counting.
 
-Look for: Each cluster has ten dots. Read the stem aloud. Hear at most two assigned 45-second counts inside the five-minute exit; other children trace and whisper independently. Judge K.CC.A.1 only from the actual heard sequence. An unheard count stays not yet seen with a pending note; ten traces alone are not shown. Record names heard and mathematical help separately. | Shape: Independent whispered count along a fresh paper route; practice moves physical groups, no paper route. F2 has no group cues.
+Look for: Each cluster has ten dots. Allow 30 seconds to launch. All thirty whisper and trace one group per word. Pause silently to scan every route after each step. Ten steps of up to 24 seconds leave 30 seconds to collect. Record only words actually heard. Leave unheard words pending. Use the separate F2 turns for individual sequence judgments. | Shape: Independent whispered count along a fresh paper route; practice moves physical groups, no paper route. F2 has no group cues.
 
 Shown: Heard independently saying ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred while tracing each group. | Shown with help: correct after a mathematical prompt. | Not yet seen: Heard switching to twenty-one after twenty, or count not heard (pending, no inferred error letter).
 
@@ -249,7 +251,7 @@ Test the pictured result for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -259,7 +261,7 @@ Verify the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -269,7 +271,7 @@ Inspect the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -279,7 +281,7 @@ Compare the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -289,7 +291,7 @@ Confirm the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -299,7 +301,7 @@ Review the picture for three plus zero.
 
 Key: 3
 
-Look for: Read 3 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 3 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -309,7 +311,7 @@ Test the pictured result for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 4 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -319,7 +321,7 @@ Verify the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 4 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -329,7 +331,7 @@ Inspect the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 4 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -339,7 +341,7 @@ Compare the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 4 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -349,7 +351,7 @@ Confirm the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 4 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -359,7 +361,7 @@ Review the picture for four plus zero.
 
 Key: 4
 
-Look for: Read 4 + 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 4 + 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 4 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -369,7 +371,7 @@ Test the pictured result for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 - 2; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -379,7 +381,7 @@ Verify the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 - 2; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -389,7 +391,7 @@ Inspect the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 - 2; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -399,7 +401,7 @@ Compare the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 - 2; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -409,7 +411,7 @@ Confirm the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 - 2; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -419,7 +421,7 @@ Review the picture for three minus two.
 
 Key: 1
 
-Look for: Read 3 - 2; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 3 - 2; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -429,7 +431,7 @@ Test the pictured result for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -439,7 +441,7 @@ Verify the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -449,7 +451,7 @@ Inspect the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -459,7 +461,7 @@ Compare the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -469,7 +471,7 @@ Confirm the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -479,7 +481,7 @@ Review the picture for four minus three.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -489,7 +491,7 @@ Test the pictured result for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -499,7 +501,7 @@ Verify the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -509,7 +511,7 @@ Inspect the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -519,7 +521,7 @@ Compare the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -529,7 +531,7 @@ Confirm the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -539,7 +541,7 @@ Review the picture for five minus zero.
 
 Key: 5
 
-Look for: Read 5 - 0; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 0; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 5 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -549,7 +551,7 @@ Test the pictured result for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 5; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -559,7 +561,7 @@ Verify the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 5; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -569,7 +571,7 @@ Inspect the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 5; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -579,7 +581,7 @@ Compare the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 5; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -589,7 +591,7 @@ Confirm the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 5; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -599,7 +601,7 @@ Review the picture for five minus five.
 
 Key: 0
 
-Look for: Read 5 - 5; compare supplied quantity picture, record value, then partner points to picture for immediate feedback. Not independent no-feedback evidence.
+Look for: Read 5 - 5; compare supplied quantity picture, record value, then lift the flap for immediate individual feedback. Not independent no-feedback evidence.
 
 Shown: 0 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -689,7 +691,7 @@ Verify this four-minus-three result claim.
 
 Key: Four minus three is one; replace supplied four.
 
-Look for: Read supplied claim 4 - 3 = 4. Touch four squares, move three away, check one left. Circle incorrect result, draw correction in same work area. Counting all is valid; strategy separate from accuracy.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: Four minus three is one; replace supplied four. | Shown with help: correct after a mathematical prompt. | Not yet seen: Keeps starting four, ignoring removal.
 
@@ -889,6 +891,6 @@ Link this taking-away picture to its subtraction. Then show which number is the 
 
 Key: 4 - 1 = 3: removed striped bell linked to 1, retained three plain bells linked to 3.
 
-Look for: Read context: Rin has four paper bells and moves the striped bell away. Show the reserved four-bell whole, one striped and three plain; read 1 + 3 = 4. Arrow moves striped bell out. Read true choices 4 - 1 = 3, 4 - 0 = 4, 4 - 3 = 1 neutrally. Look for correspondence of removed/retained parts; a choice alone is insufficient. Last five Hidden-part model minutes: 30 seconds launch/collect, six 45-second turns for roster 25 to 30, all mark concurrently. Replaces those practice-comment turns, never F1. Feedback afterward; revise day 152 before judgment. | Shape: Connect a new positive part-whole action picture to its subtraction, separate from the hidden-five exit and bare fact station.
+Look for: Read context: Rin has four paper bells and moves the striped bell away. Show the reserved four-bell whole, one striped and three plain; read 1 + 3 = 4. Arrow moves striped bell out. Read true choices 4 - 1 = 3, 4 - 0 = 4, 4 - 3 = 1 neutrally. Look for correspondence of removed/retained parts; a choice alone is insufficient. Last five Together minutes: 30 seconds launch/collect, six 45-second turns for roster 25 to 30, all mark concurrently. Replaces those practice-comment turns, never F1. Feedback afterward; revise day 152 before judgment. | Shape: Connect a new positive part-whole action picture to its subtraction, separate from the hidden-five exit and bare fact station.
 
 Shown: Links removal to 4 - 1 = 3 with 1 for the removed bell and 3 retained. | Shown with help: correct after a mathematical prompt. | Not yet seen: Links removed one to the remaining value.
