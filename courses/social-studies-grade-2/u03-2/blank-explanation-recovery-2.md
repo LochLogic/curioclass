@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-First version, day 34. Revised version, day 35 or 36. Keep both.
+Day ____   First try [ ]   Revision [ ]
 
 The ______________________ shows ______________________ (an effect on people).
 
@@ -17,4 +17,4 @@ It shows ______________________ (a help).
 
 The card I used: ______________________
 
-A child who cannot write may say it, and the teacher writes the child's own words. The teacher writes one line of feedback on the first version before day 35.
+Feedback ______________________
