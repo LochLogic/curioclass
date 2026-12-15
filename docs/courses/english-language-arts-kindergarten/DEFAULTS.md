@@ -7,7 +7,7 @@ Generated 2026-11-18 by scripts/defaults.py (later.csv L76) from its band and su
 - **Student page:** at most 60 words a student reads, everything printed included (ours, untested).
 - **Children read little or not at all.** The student page is pictures, boxes to draw in and short labels; a line on the teacher page says what to read aloud (in English, the text the day teaches children to read is printed for them). 18 point type.
 - **Stems are spoken.** An exit or end item asks one thing, aloud, in a child's words; three asks in one stem are three items. Exit and end items have `path` spoken in items.csv unless the plan names a drawing or a written word the child can make.
-- **Turns are counted.** A part where each child takes a turn is children times turn length. The teacher hears a rotating six a day and the record sheet has a column naming who was heard.
+- **Turns are counted.** A part where each child takes a turn is children times turn length, and one adult hears one child at a time: an exit or check heard one by one costs children times minutes for one adult (25 children at 1 minute is 25 minutes), so it is split across days or replaced by a move every child shows at once. A rotating six heard is fine for talk, with a record column naming who was heard, but it never stands in for an exit or a `Show:` (docs/courses/ENGINES.md).
 - **One marking scale:** shown, shown with help, not yet seen.
 - **Stories:** one actor per scene, so a child can say who did what; practice cases are invented and the teacher says so aloud.
 - **At home.** 15 to 30 minutes, one grown-up or older child, any day skippable; the exit is asked aloud.
