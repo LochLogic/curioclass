@@ -113,7 +113,7 @@ CLEARED = ROOT / 'data' / 'lanes' / 'cleared.txt'   # keys the cloud lead clears
 # subject's proof. The lane waits on r2:<lane> or proof:<lane> until that key is in data/lanes/cleared.txt on main.
 CORE_LANES = {'math', 'science', 'social-studies', 'ela'}
 # ELA 3-5 section plans cite the skills content (kit/skills-content.txt: skills-sequence.csv, fluency and cold-read
-# passages); a course's SEC jobs wait until its content job has passed its read and the lead clears skills:<course>.
+# passages): the lane runs each course's content job first and waits until its read passes (skills:<course> cleared).
 SKILLS_FIRST = {'english-language-arts-grade-%d' % g for g in (3, 4, 5)}
 R2_UNITS = int(os.environ.get('CURIO_R2_UNITS', '2'))
 PROOF_UNITS = int(os.environ.get('CURIO_PROOF_UNITS', '1'))
@@ -305,6 +305,50 @@ class Lane:
             f.unlink()
         self.log('%s: queue was made under KIT-VERSION %d, now %d; set aside in %s, the course starts again'
                  % (course, old, cur, dest.name))
+
+    def run_skills(self, course):
+        """ELA 3-5: the skills content job (kit/skills-content.txt) runs once per course, before anything else of it,
+        then the lane waits until the lead clears skills:<course> after the job's Claude read passes (grade 4 starts
+        only after grade 3's read). False when stopped."""
+        key, jkey = 'skills:%s' % course, '%s:skills' % course
+        if key in self.done():
+            return True
+        if jkey not in self.done():
+            g = int(course.rsplit('-', 1)[1])
+            text = (KIT / 'skills-content.txt').read_text(encoding='utf-8')
+            text = text.replace('{COURSE}', course).replace('{GRADE}', str(g)).replace('{PREV}', str(g - 1))
+            text += NO_BROWSER + python_note()
+            step = dict(num='000s', kind='TEXT', course=course, detail='skills content', file='', gate=None)
+            while True:
+                while self.pause_until > time.time():
+                    if self.stopped():
+                        return False
+                    time.sleep(60)
+                if self.stopped():
+                    return False
+                left, reset = codex_left()
+                if left is not None and left <= SOFT_FLOOR:
+                    self.log('%s: Codex has %.1f%% left (soft stop); waiting 30 minutes' % (jkey, left))
+                    self.pause_until = time.time() + LIMIT_PAUSE
+                    continue
+                before, t0 = dict(porcelain()), time.time()
+                job = self.codex(step, text, model_opts('TEXT'))
+                if job['limit']:
+                    self.pause_until = time.time() + LIMIT_PAUSE
+                    self.usage_row(step, 'limit', t0, job, '')
+                    continue
+                break
+            result = 'ok' if job['last'].strip() else 'failed'
+            sha = self.commit(course, 'skills content %s (%s)' % (course, result), before)
+            self.usage_row(step, result if sha or result != 'ok' else 'ok-nowrite', t0, job, '', sha)
+            if result != 'ok' or not sha:
+                return self.wait_for_lead(jkey, 'the skills content job for %s ended %s%s; see jobs/%s-000s-text*'
+                                          % (course, result, '' if sha else ' with no files changed', course)) \
+                    and self.wait_for_lead(key, 'skills content for %s waits for its Claude read' % course)
+            self.mark(jkey)
+        return self.wait_for_lead(key, 'the skills content for %s (job done, pushed on lane/%s) waits for its Claude '
+                                       'read; the lead adds %s to data/lanes/cleared.txt when it passes'
+                                  % (course, self.subj, key))
 
     def reassess_key(self):
         return ('r2:%s' if self.subj in CORE_LANES else 'proof:%s') % self.subj
@@ -692,6 +736,8 @@ class Lane:
                 # cloud thread); the lane passes over them and climbs on
                 self.log('%s is named in SKIP; passed over' % course)
                 continue
+            if course in SKILLS_FIRST and not self.run_skills(course):
+                return
             self.retire_old_queue(course)
             fill = None
             if not self.started(course) and has_days(course):
@@ -757,10 +803,6 @@ class Lane:
                 if course in DAYS_ONLY and (kind in PLAN_KINDS or (kind == 'LEAD' and step['detail'].startswith(
                         ('after plan fix', 'BUILD section skeletons', 'MERGE texts')))):
                     continue
-                if kind == 'SEC' and course in SKILLS_FIRST and not self.wait_for_lead(
-                        'skills:%s' % course, 'the skills block content for %s (docs/pipeline/kit/skills-content.txt) has '
-                        'not passed its read; its section plans wait for it' % course):
-                    return
                 if kind in ('DATA', 'DAY') and not self.reassess_wait(course, step):
                     return
                 if kind == 'LEAD' and step['detail'].startswith('subject close'):
