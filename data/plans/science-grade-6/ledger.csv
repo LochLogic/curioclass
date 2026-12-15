@@ -326,27 +326,27 @@ science-grade-6,u01-2,7,case,"E7 darker film: far side lit 30, 28, 33 lux; near 
 science-grade-6,u01-2,8,case,"E8 frosted plastic folder, dim patch in front and behind",invented exit day 8; Two patches,written,
 science-grade-6,u01-2,9,case,E9 waxed paper readings in three pictured meter places,invented exit day 9; Pictured procedure order,written,
 science-grade-6,u01-2,10,case,"E10 dark plastic tile, faint front patch, none behind",invented exit day 10; Energy label in material,written,
-science-grade-6,u01-3,,text,"A thin reflective coating (Curio Class original, about 220 words)","day 11; still to make; adapts the cited reading's film account, no holes or dust claims",planned,
-science-grade-6,u01-3,,text,"From light input to brain signal (Curio Class original, about 200 words)",day 13; still to make,planned,
-science-grade-6,u01-3,,term,brain processes information; a sense organ is a receiving part (review),review of science-grade-4 u06-2 day 99,planned,no
-science-grade-6,u01-3,,term,receptor: a part that responds to light and sends a signal,day 13,planned,yes
-science-grade-6,u01-3,,term,"signal: the message a receptor sends to the brain, not light",day 13,planned,yes
-science-grade-6,u01-3,,model,two-direction consensus ray model with absorption kept,"day 12, from day 6 and day 9 readings",planned,
-science-grade-6,u01-3,,model,"two arrow types: light to the receptor, signal to the brain",day 13,planned,
-science-grade-6,u01-3,,routine,supported rebuild groups from the readiness record,"day 13; receptor, signal, brain and ready groups",planned,
-science-grade-6,u01-3,,term,boundary and perpendicular: a slanted beam turns toward the perpendicular at the boundary; a straight-on beam does not turn,day 14; no angles,planned,yes
-science-grade-6,u01-3,,investigation,"teacher demonstration: slit beam through a clear box side with and without water, spot on a white card",day 14; recorded paths fallback,planned,
-science-grade-6,u01-3,,case,E11 sunglasses lens with a thin metal layer,invented exit day 11,planned,
-science-grade-6,u01-3,,case,"E12 wildlife hide, dark inside, bright meadow, film window",invented exit day 12,planned,
-science-grade-6,u01-3,,case,"E13 Lena at a shaded shop window, faint shelves",invented exit day 13; unit plan field 4 shaded-window evidence,planned,
-science-grade-6,u01-3,,case,"E14 slanted beam into a tub of water from above, dotted perpendicular",invented exit day 14,planned,
-science-grade-6,u01-3,,case,item 3: clear plastic block with an oblique and a perpendicular ray,reserved for day 16 products; owned by section 1.3,planned,
-science-grade-6,u01-4,,case,E15 anchor explanation citing day 6 and 9 readings and receptors,exit day 15,planned,
-science-grade-6,u01-4,,case,printed critique sample explanation with no reading cited,day 15 practice; labeled a sample written for practice,planned,
-science-grade-6,u01-4,,case,"different transparent panel, recorded views under two lightings",day 16; withheld until then,planned,
-science-grade-6,u01-4,,case,E16 bus window at night and next morning,invented exit day 16,planned,
-science-grade-6,u01-4,,case,"items 1 and 2: viewing-tube display with two mirrors, clear port and black backing",unseen until day 16; scored after day 17 revision,planned,
-science-grade-6,u01-4,,routine,"error-card response: self-check, matching error card repair, written reflection","day 17, unscored",planned,
+science-grade-6,u01-3,11,text,"A thin reflective coating (Curio Class original, about 220 words)","day 11; still to make; adapts the cited reading's film account, no holes or dust claims; Read with the layer diagram",written,
+science-grade-6,u01-3,13,text,"From light input to brain signal (Curio Class original, about 200 words)",day 13; still to make; Read beside hole 1 evidence,written,
+science-grade-6,u01-3,13,term,brain processes information; a sense organ is a receiving part (review),review of science-grade-4 u06-2 day 99,written,no
+science-grade-6,u01-3,13,term,receptor: a part that responds to light and sends a signal,day 13; review of science-grade-6 u01-1 day 3,written,yes
+science-grade-6,u01-3,13,term,"signal: the message a receptor sends to the brain, not light",day 13; review of science-grade-6 u01-1 day 3,written,yes
+science-grade-6,u01-3,12,model,two-direction consensus ray model with absorption kept,"day 12, from day 6 and day 9 readings; Poster keeps the detector positions distinct",written,
+science-grade-6,u01-3,13,model,"two arrow types: light to the receptor, signal to the brain",day 13; Smooth and ridged at the receptor,written,
+science-grade-6,u01-3,13,routine,supported rebuild groups from the readiness record,"day 13; receptor, signal, brain and ready groups; One marked prompt per student",written,
+science-grade-6,u01-3,14,term,boundary and perpendicular: a slanted beam turns toward the perpendicular at the boundary; a straight-on beam does not turn,day 14; no angles; Use the side wall before the surface,written,yes
+science-grade-6,u01-3,14,investigation,"teacher demonstration: slit beam through a clear box side with and without water, spot on a white card",day 14; recorded paths fallback; Teacher only with splash goggles,written,
+science-grade-6,u01-3,11,case,E11 sunglasses lens with a thin metal layer,invented exit day 11; Independent transfer,written,
+science-grade-6,u01-3,12,case,"E12 wildlife hide, dark inside, bright meadow, film window",invented exit day 12; Compare local and far inputs,written,
+science-grade-6,u01-3,13,case,"E13 Lena at a shaded shop window, faint shelves",invented exit day 13; unit plan field 4 shaded-window evidence; Transfer from the box,written,
+science-grade-6,u01-3,14,case,"E14 slanted beam into a tub of water from above, dotted perpendicular",invented exit day 14; Bottom target by region,written,
+science-grade-6,u01-3,16,case,item 3: clear plastic block with an oblique and a perpendicular ray,reserved for day 16 products; owned by section 1.3; First seen in section 1.4 on day 16,written,
+science-grade-6,u01-4,15,case,E15 anchor explanation citing day 6 and 9 readings and receptors,exit day 15; Private revision after the new lighting is revealed,written,
+science-grade-6,u01-4,15,case,printed critique sample explanation with no reading cited,day 15 practice; labeled a sample written for practice; Mark unsupported comparison and signal error,written,
+science-grade-6,u01-4,16,case,"different transparent panel, recorded views under two lightings",day 16; withheld until then; Fixed viewer and far lamp,written,
+science-grade-6,u01-4,16,case,E16 bus window at night and next morning,invented exit day 16; Both views on the slip,written,
+science-grade-6,u01-4,16,case,"items 1 and 2: viewing-tube display with two mirrors, clear port and black backing",unseen until day 16; scored after day 17 revision; Unaided drawings and explanations,written,
+science-grade-6,u01-4,17,routine,"error-card response: self-check, matching error card repair, written reflection","day 17, unscored; One private claim after submission",written,
 science-grade-6,u02-5,,term,heat conduction: warmth transfer through a material,"review of science-grade-5 u03-1 day 46, day 41 adds the mechanism of interaction between neighbors",planned,yes
 science-grade-6,u02-5,,model,collision account at a wall: faster particles pass kinetic energy to wall particles and on; no matter crosses,"days 40 to 41; counters illustrate, they are not particles",planned,
 science-grade-6,u02-5,,routine,"linked before-and-after account: each system's temperature, particle motion and one energy arrow",first modeled day 41 on the day 34 bath record,planned,
@@ -469,11 +469,11 @@ science-grade-6,u01-2,5,term,baseline: a starting record for comparison,"review 
 science-grade-6,u01-2,5,term,lux: the unit on the light meter for light reaching a surface,day 5 display before day 6 recording; Use a steady display,written,yes
 science-grade-6,u01-2,6,routine,retain unclear light result then separately label supplied contrast,"review of science-grade-5 u04-4 day 75, retry once before using a separate record; review of science-grade-5 u04-4 day 75",written,
 science-grade-6,u01-2,7,case,2 and 20 in the same sensor units,"day 7 invented retrieval, ten times as large; Place value retrieval",written,
-science-grade-6,u01-3,,term,consensus: a shared explanation supported by evidence,"review of science-grade-5 u01-2 day 7, day 12 poster",planned,yes
-science-grade-6,u01-3,,case,"structure cards for thick metal, clear plastic, thin metal on clear plastic and dark paint",day 11 paper matches using the screen records,planned,
-science-grade-6,u01-3,,investigation,unequal box inputs with side 1 fully lit and side 2 shaded,day 13 compare the figure at hole 1 with matching records,planned,
-science-grade-6,u01-4,,model,"final light-ray and cause-effect models linking both inputs, visibility, receptors and material interactions","day 15 consolidate for the panel and display, keep absorption and bending",planned,
-science-grade-6,u01-4,,routine,citation sheet linking two readings and the receptor note to a revised explanation,day 15 support the anchor account without rehearsing a full answer,planned,
+science-grade-6,u01-3,12,term,consensus: a shared explanation supported by evidence,"review of science-grade-5 u01-2 day 7, day 12 poster; review of science-grade-5 u01-2 day 7",written,yes
+science-grade-6,u01-3,11,case,"structure cards for thick metal, clear plastic, thin metal on clear plastic and dark paint",day 11 paper matches using the screen records; Match by both patches,written,
+science-grade-6,u01-3,13,investigation,unequal box inputs with side 1 fully lit and side 2 shaded,day 13 compare the figure at hole 1 with matching records; Read separately from hole 2,written,
+science-grade-6,u01-4,15,model,"final light-ray and cause-effect models linking both inputs, visibility, receptors and material interactions","day 15 consolidate for the panel and display, keep absorption and bending; Keep weak inputs possible",written,
+science-grade-6,u01-4,15,routine,citation sheet linking two readings and the receptor note to a revised explanation,day 15 support the anchor account without rehearsing a full answer; Three links before the new case,written,
 science-grade-6,u02-1,,term,particle: a tiny piece of material,"review of science-grade-4 u02-4 day 33, apply to unseen parts in water",planned,no
 science-grade-6,u02-1,,model,particle storyboard: unseen parts retained across a visible change,"review of science-grade-5 u01-4 day 42, day 18 retrieval",planned,
 science-grade-6,u02-1,,term,heat: energy transfer from a warmer object to a cooler object,"review of science-grade-5 u03-2 day 50, spoon and water retrieval",planned,no
@@ -991,3 +991,19 @@ science-grade-6,u01-1,3,material,Input cards for sensory messages,Keep the match
 science-grade-6,u01-2,5,material,variable cards for the box comparison,Sort conditions separately from observed results,written,
 science-grade-6,u01-2,8,material,two-screen grid and screen kits,Separate incoming beam from the front patch,written,
 science-grade-6,u01-2,10,routine,dated change line beside original model,review of science-grade-5 u01-2 day 5,written,
+science-grade-6,u01-3,11,term,coating,A layer on a surface,written,yes
+science-grade-6,u01-3,11,model,thin shiny coating on clear support,Two routes at one surface with absorption retained,written,
+science-grade-6,u01-3,11,skill,match layer structure to paired light paths,Use front and rear evidence together,written,
+science-grade-6,u01-3,12,skill,audit measured and inferred box paths,Flag why a weak image can be hard to see,written,
+science-grade-6,u01-3,13,case,"Hole 1 records, Team L",Invented fallback for the two inputs,written,
+science-grade-6,u01-3,13,notation,smooth light arrow and ridged signal arrow,Change at receptor,written,
+science-grade-6,u01-3,13,skill,compare competing inputs with single lamp evidence,Weak can still arrive,written,
+science-grade-6,u01-3,14,case,"Isolated side boundary, session F","Invented for practice, side entry without the walls",written,
+science-grade-6,u01-3,14,model,straight segments joined at a flat air-water boundary,"Slanted entry toward perpendicular, straight-on unchanged",written,
+science-grade-6,u01-3,14,skill,compare dry and filled spot offsets,Keep wall effects separate,written,
+science-grade-6,u01-3,14,notation,dotted perpendicular at entry,Reference at a square corner,written,
+science-grade-6,u01-4,15,skill,revise a box explanation using separate readings and receptor evidence,Distinguish fixed positions and inferred inputs,written,
+science-grade-6,u01-4,15,term,cite evidence,Name the record and result used,written,yes
+science-grade-6,u01-4,16,skill,test a light model against paired views,"One fixed observer, near lamp change",written,
+science-grade-6,u01-4,16,case,"New panel, pennant and drum",Invented fallback only,written,
+science-grade-6,u01-4,17,routine,independent revision on separate sheets,Preserve original drafts for delayed self-check,written,

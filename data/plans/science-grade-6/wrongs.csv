@@ -53,3 +53,24 @@ s01-P9-2,I compared every reading to the same off value.,,,x,Compare repeated re
 s01-P9-3,The off-line value alone proves the path.,,,x,Connect both matched comparisons to a qualified inference.
 s01-P10-1,The baseline belongs behind the sample in this table.,,,x,Follow the printed front baseline and the two lit positions.
 s01-P10-2,I drew only transmission because a clear sample cannot also reflect.,,,C,Use travel arrows and cite a supporting observation per sample. Label uncertainty.
+s01-P11-1,Absorbed light passes through to the screen.,,,E,Follow the arrow across the material.
+s01-P11-2,It must reflect everything if the front patch is bright.,,,C,Check the rear patch before ruling out transmission.
+s01-P11-3,C3 because a reflecting layer cannot pass any light.,,,C,Use the two screen results together for each match.
+s01-P12-1,Only the return is possible because the film reflects.,,,C,Both patches belong to the same film.
+s01-P12-2,The eye lights the car from hole 2.,,,A,Start at the lit object and cross the divider.
+s01-P12-3,Only light from side 1 can cross the panel.,,,B,"Check both directions, evidence for arrows and retained absorption."
+s01-P12-4,The hole 2 meter also measured the other view.,,,x,Identify the detector position and distinguish the visibility puzzle from a measurement.
+s01-P13-1,The film only lets light cross from the car side.,,,B,Hold the panel fixed and reverse the lighting.
+s01-P13-2,The figure must look the same however bright the car gets.,,,D,Compare the inputs at the marked hole.
+s01-P13-3,The detector at hole 2 gives the hole 1 readings.,,,x,Use only matching readings and views.
+s01-P13-4,The light itself runs to the brain.,,,H,Distinguish light and signal and use the relative input evidence.
+s01-P14-1,Light continues through a nerve.,,,H,Use different marks for light and signal.
+s01-P14-2,Neither can change with the same film.,,,D,Trace from the changed lamp to the receiving eye.
+s01-P14-3,Both spots must shift because every crossing bends light.,,,G,Compare at a fixed card distance. Use the isolated boundary to separate wall effects.
+s01-P14-4,The beam curves all the way through water.,,,F,Locate the turn at the boundary.
+s01-P15-1,The second strip needs a curve all the way.,,,F,Check both straight lengths and their meeting point.
+s01-P15-2,Light goes straight from the receptor into the brain.,,,H,Look for absent evidence and the change from light to signal.
+s01-P15-3,The rear reading measures absorbed light passing through.,,,E,Cite positions and units and distinguish a signal from a light path.
+s01-P16-1,I marked light going onward along a nerve.,,,H,Connect the comment to a specific route.
+s01-P16-2,The view must stay fixed because the panel did.,,,D,Predict at the same viewing position.
+s01-P16-3,A stronger reflection proves transmission stopped because both cannot happen.,,,C,Compare the two observations at one fixed viewpoint.
