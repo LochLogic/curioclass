@@ -13,7 +13,14 @@ Four days, 44 to 47, of 30 minutes. Unit 5 asks: why did people build towns and 
 
 ## How the days run
 
-Day 44: hook and retrieval (6), teaching (9), supported work (10), share (3), exit (2). Day 45: reopen (5), teaching (10), supported work (10), share (3), exit (2). Day 46: retrieval (5), step back (5), supported work (10), pairs sort (8), exit (2). Day 47: retrieval (5), teaching (11), supported work (8), written task and share (4), exit (2). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+- **Day 44.** Warm-up (5), Teach (6), Together (5), On your own (8), Partners (4), Exit ticket (2).
+- **Day 45.** Warm-up (5), Teach (6), Together (5), On your own (8), Partners (4), Exit ticket (2).
+- **Day 46.** Warm-up (5), Teach (4), Together (4), On your own (8), Partners (7), Exit ticket (2).
+- **Day 47.** Warm-up (5), Teach (6), Together (5), On your own (8), Partners (4), Exit ticket (2).
+
+Give everyone a source print, response space and a closed exit card on teaching days. Read each label and prompt aloud. Introduce each source by kind, maker, date, purpose and use. Children mark retrieval individually. In Together, scan all 30 answers before each next step. Model the missed contrast and scan the retry. During On your own, pull a temporary group from the last exit. Everyone else records a finding independently.
+
+For the two-minute exit, spend one minute on the fresh picture and first response, then one minute on the explanation. Have everyone show at once with a gesture, picture, token or drawn link. Scan across rows. Allow supported communication and private responses. Mark the cards after class, 30 times 20 seconds. Use only the separate key for these cards. Never score words you did not hear or infer a reason from a correct location.
 
 ## The ideas, at an adult's level
 

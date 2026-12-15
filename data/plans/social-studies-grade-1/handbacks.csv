@@ -126,34 +126,34 @@ from_day,to_day,what,where,minutes,error,note
 40,41,s04-E17 s04-E18,Reteach,1,F,a deed on the record or a say-so; item 4 group
 40,41,s04-E16,Reteach,1,O,mark the end of a term; item 4 group
 40,41,s04-E16b,Reteach,1,O,mark the end of a term; item 4 group
-44,45,s05-X44,Reopen,2,A,a tray of objects beside its drawing; say stands for
-44,45,s05-X44b,Reopen,0,A,a tray of objects beside its drawing; say stands for
-44,45,s05-X44,Reopen,1,N,the same cup from the side and from above
-44,45,s05-X44b,Reopen,0,N,the same cup from the side and from above
-45,46,s05-X45,Retrieval,1,B,"one shape, two keys; trace symbol to key"
-46,47,s05-X46,Retrieval,0,S,"small group; paired views again, from the written repair card"
-46,47,s05-X46,Retrieval,0,R,small group; sort made by people and already there
-47,48,s05-X47,Return,3,C,rotate a map; trace the indicator to the north wall sign
-47,48,"mini map, day 47",Return,1,,"the mini map with its direction word comes back; judged on three look-fors, not scored"
-48,49,s05-X48,Return,2,G,two city dots and a caption; place the star by the caption
-48,49,s05-X48b,Return,2,G,two city dots and a caption; place the star by the caption
-48,49,s05-X48,Return,0,L,small group in supported work; a city and a building in it
-48,49,s05-X48b,Return,0,L,small group in supported work; a city and a building in it
-49,50,s05-X49,Return,3,F,a map clue card joined to a record card
-49,50,s05-X49b,Return,0,H,small group in supported work; the oral summary beside the schematic
-49,50,s05-X49,Return,0,K,"small group in supported work; a clue first, then the reason"
-49,50,"talk, day 49",Return,0,M,small group in supported work; the nations' names and their own pages
-50,51,s05-X50,Reopen,3,Q,nested outline cards; the state card on the country card
-50,51,s05-X50,Reopen,1,D,a continent is a very large land area; our country is on one
-50,51,s05-X50,Reopen,1,E,"picture cards for river, lake and ocean"
-51,52,s05-X51,Return,2,J,where water is and whether to drink it
-51,52,s05-X51b,Return,0,J,where water is and whether to drink it
-51,52,s05-X51,Return,1,E,"river, lake, ocean and mountain cards"
-51,52,s05-X51b,Return,0,E,"river, lake, ocean and mountain cards"
-51,52,"label drawing, day 51",Return,1,,"the labeled drawing comes back; judged on three look-fors, not scored"
-52,53,s05-X52,Return,2,O,Pip's two-star map; one meaning for each symbol
-52,53,s05-X52,Return,1,P,the photograph beside the map
-52,53,day 52 practice map,Revise,5,O,each child revises the map from the written feedback; scored on day 54 as item 5
+44,45,s05-X44,warm-up,2,A,a tray of objects beside its drawing; say stands for
+44,45,s05-X44b,warm-up,0,A,a tray of objects beside its drawing; say stands for
+44,45,s05-X44,own,1,N,the same cup from the side and from above
+44,45,s05-X44b,own,0,N,the same cup from the side and from above
+45,46,s05-X45,warm-up,1,B,"one shape, two keys; trace symbol to key"
+46,47,s05-X46,own,1,S,"small group; paired views again, from the written repair card"
+46,47,s05-X46,own,1,R,small group; sort made by people and already there
+47,48,s05-X47,warm-up,3,C,rotate a map; trace the indicator to the north wall sign
+47,48,"mini map, day 47",warm-up,1,,"the mini map with its direction word comes back; judged on three look-fors, not scored"
+48,49,s05-X48,warm-up,2,G,two city dots and a caption; place the star by the caption
+48,49,s05-X48b,warm-up,0,G,two city dots and a caption; place the star by the caption
+48,49,s05-X48,own,2,L,small group during On your own; a city and a building in it
+48,49,s05-X48b,own,0,L,small group during On your own; a city and a building in it
+49,50,s05-X49,warm-up,3,F,a map clue card joined to a record card
+49,50,s05-X49b,own,3,H,small group during On your own; the oral summary beside the schematic (one combined three-minute group)
+49,50,s05-X49,own,0,K,"small group during On your own; a clue first, then the reason (one combined three-minute group)"
+49,50,"talk, day 49",own,0,M,small group during On your own; the nations' names and their own pages (one combined three-minute group)
+50,51,s05-X50,warm-up,3,Q,nested outline cards; the state card on the country card
+50,51,s05-X50,own,1,D,a continent is a very large land area; our country is on one
+50,51,s05-X50,own,1,E,"picture cards for river, lake and ocean"
+51,52,s05-X51,warm-up,2,J,where water is and whether to drink it
+51,52,s05-X51b,warm-up,0,J,where water is and whether to drink it
+51,52,s05-X51,own,1,E,"river, lake, ocean and mountain cards"
+51,52,s05-X51b,own,0,E,"river, lake, ocean and mountain cards"
+51,52,"label drawing, day 51",warm-up,1,,"the labeled drawing comes back; judged on three look-fors, not scored"
+52,53,s05-X52,warm-up,2,O,Pip's two-star map; one meaning for each symbol
+52,53,s05-X52,own,0,P,compare photo and map during the five-minute revision
+52,53,day 52 practice map,own,5,O,each child revises the map from the written feedback; scored on day 54 as item 5
 53,54,"day 52 map, revised",Item 5,3,O,handed in as the unit assessment's made-map items; scored after the feedback and revision
 53,55,s05-X53,Reteach,0,T,a claim paired with a source detail card
 53,55,s05-X53,Reteach,0,U,"two cards, harbor and capital"
@@ -244,3 +244,5 @@ from_day,to_day,what,where,minutes,error,note
 18,19,s02-E5b,Groups,0,D,Return the lesson-source choice with item 5 and use the same match and reason repair.
 29,31,s03-X29,Groups,0,B,Use the same covered-name action as group two for item 2.
 29,31,s03-P29-3,Return,0,,Return the written task with its feedback in the minute already counted for the day 29 piece.
+51,52,s05-W51 s05-P51-2,warm-up,0,,Return with the labeled drawing.
+52,53,s05-P52-2,warm-up,0,,Return with the map and feedback for revision.
