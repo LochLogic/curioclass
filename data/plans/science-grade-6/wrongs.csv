@@ -25,3 +25,31 @@ s01-E4,The port cannot transmit and reflect together.,,,C,Use only for this stat
 s01-E5,Absorbed light goes through to the viewer.,,,E,Use only for this stated claim. Record omissions separately.
 s01-E6,Both rays curve throughout plastic.,,,F,Use only for this stated claim. Record omissions separately.
 s01-E6,Every beam must turn even at perpendicular entry.,,,G,Use only for this stated claim. Record omissions separately.
+s01-P1-1,Keep using it until the end.,,,x,Stops use and reports damage.
+s01-P1-2,Two holes with no paths.,,,x,Connect a possible cause to a view with directed light paths. Accept provisional ideas.
+s01-P1-3,I saw the car.,,,x,A question grows from an observed detail.
+s01-P2-1,Side 1 in both records.,,,x,Match the lamp to each lit object.
+s01-P2-2,Eye sends light to the book.,,,A,Both arrows follow the light to the reader.
+s01-P2-3,The lamp changes its output.,,,x,Keep output fixed and connect distance with spread.
+s01-P3-1,The eye sends the light toward the object.,,,A,The source starts the path and the eye receives light.
+s01-P3-2,It might change.,,,x,Name a predicted effect at each hole.
+s01-P3-3,My model is fine.,,,x,Identify a specific log detail needing an explanation or confirmation.
+s01-P4-1,Only the car can ever send light across the panel because passage is one way.,,,B,Use evidence for a crossing from the figure side.
+s01-P4-2,I sorted by who asked.,,,x,Classify by what might cause a difference.
+s01-P4-3,The divider has a straight edge.,,,x,Identify a disputed outcome tied to lighting.
+s01-P5-1,The eye sends light to the object.,,,A,Arrow points toward the eye.
+s01-P5-2,Moving the sensor changes which lamp is on.,,,x,Distinguish sampled light from the lamp setting.
+s01-P5-3,Only the shade changes.,,,x,Notice both shade removal and switching sides.
+s01-P6-1,Lighting cannot affect a view with the same film.,,,D,Refer to observed views without assuming the result.
+s01-P6-2,I took the second reading without sorting.,,,x,Order each triple and subtract its lowest from its highest. Include lux.
+s01-P7-1,I kept one result with no units.,,,x,Audit the number of trials and both units.
+s01-P7-2,Eighteen times.,,,x,Compare by place value or multiplication.
+s01-P7-3,"Film can only reflect, so I dropped the far path.",,,C,"Use both candidate routes and pooled evidence, keeping unresolved comparisons open."
+s01-P8-1,The same film makes changes in visibility impossible.,,,D,Link each condition to its active input where supported.
+s01-P8-2,I ruled out the rear patch on film because a bounce excludes passage.,,,C,Use both screens for each sample and distinguish unseen from impossible.
+s01-P8-3,Test everything.,,,x,Name a specific uncertain or checkable result.
+s01-P9-1,The film must choose one path.,,,C,Follow each observed patch from the sample.
+s01-P9-2,I compared every reading to the same off value.,,,x,Compare repeated readings with the matching baseline.
+s01-P9-3,The off-line value alone proves the path.,,,x,Connect both matched comparisons to a qualified inference.
+s01-P10-1,The baseline belongs behind the sample in this table.,,,x,Follow the printed front baseline and the two lit positions.
+s01-P10-2,I drew only transmission because a clear sample cannot also reflect.,,,C,Use travel arrows and cite a supporting observation per sample. Label uncertainty.
