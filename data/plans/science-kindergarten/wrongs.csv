@@ -307,3 +307,18 @@ s02-P10-0,Points only to the ball at the end.,,,x,Shows the result alone. Model 
 s03-P20-0a,Touches the last box only.,,,,shows the result instead of the contact
 s03-P20-0b,Matches the rain square to the cloudy row.,,,,matches the cloud but misses the rain strokes
 s03-P23-3,Points to the farther stop without watching the start.,,,C,uses stopping distance for speed
+s04-P32-5,Shows two for the guess about the digger.,,,x,takes a possible cause as a direct observation
+s04-P33-4,Signals only the cloud.,,,x,misses the repeated symbol
+s04-P34-3,Points to the dry pot and says plants never need water.,,,A,excludes plants from the water pattern
+s04-P34-4,Says both eat a meal because the plant eats soil.,,,C,treats soil as a meal
+s04-P35-4,Shows the plant and calls the water a meal.,,,C,treats watering as eating
+s04-P36-3,Shows hay twice and says all animals eat the same.,,,D,ignores different meals
+s04-P36-4,Chooses the dry meadow and says fish can live anywhere.,,,E,ignores the missing water
+s04-P37-3,Says it can grow anywhere without light.,,,E,overlooks a missing resource
+s04-P37-4,Signals the tap and says the building makes water.,,,F,excludes a natural source
+s04-P38-3,Points to the house and says it makes water.,,,F,overlooks the source
+s04-P38-4,Shows eye twice for the still picture.,,,x,treats a guess as a seeing
+s04-P39-3,Shows eye for the wish.,,,x,treats a possible intention as visible
+s04-P39-4,Shows the dam alone as the home.,,,x,confuses dam and lodge
+s04-P41-4,Shows eight for both and says the plans leave the same trees.,,,J,ignores the difference in trees remaining
+s04-P41-5,Signals a liking as proof.,,,I,treats preference as evidence
