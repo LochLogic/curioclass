@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Inside the private folder
+# Folder directions
 
 Cases and classroom figures invented for practice, Curio Class, 2026. Real data credited separately.
 
-Keep originals and written comments. Use fresh copies for revisions.
+Keep your folder private. Save originals and written comments. Use fresh copies for revisions.
 
 P1. Choose the planting plan or power year. Revise the decision on its sheet. What did you improve that makes it worth keeping? __________________
 

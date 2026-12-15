@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private writing strip
+# Writing strip
 
 Cases and classroom figures invented for practice, Curio Class, 2026. Real data credited separately.
 
