@@ -54,3 +54,21 @@ No day files or data CSVs were opened. The day writer should keep separate promp
 - Filtered health-pe ledger lookups support the earlier links as planned only. Examples include PE u01-1 go and freeze, u02-1 picture stations, u03-1 equipment routine, u04-1 count each touch, u05-1 goal-cycle, u06-1 effort-scale and health u02-1 Ari moves in place. I found no claim of a written prerequisite in the review lists.
 - I checked the controls against the unit plans and PE guidance, including clearance, stops, surfaces, allergy alternatives, private effort, medical holds and the option to invent a feeling. Source coverage was checked against field 10. The unit 5 external safety review and unit 7 feelings reference remain pending as stated in `s05.md:154` and `s07.md:104`. The section source notes dated December 12 are prior notes. This read did not independently verify external pages or source-row dates.
 - Before the report, the course gate exited 0 with zero failing course lines. It listed index-reports and plan-links as nonzero subchecks. No new course failure lines were printed.
+
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Day 49 relocates a single lane or uses 15 timed two-lane waves.
+2. Applied. Day 66 now protects recall before exposure and reserves later answers for body reports only.
+3. Applied. Conduct watches across scarf practice use 90 seconds per spoken pair with separate folded counts.
+4. Applied. O moves to 86 or 85, leaving 88 free of cue answers.
+5. Applied. Day 56 includes a preparatory catch and a parked sweep before the watches.
+6. Applied. Day 90 uses simultaneous signed contrasts, a cloth each and oral turns outside the watch.
+7. Applied. Day 76 warms up with balance and a close tap.
+8. Applied. Day 63 separates naming from the model of a body change.
+9. Applied. E62 asks about one sketch at a time.
+10. Applied. Unit 7 asks for one puppet action conveying a chosen feeling.
+11. Applied. Day 71 accounts for 15 active minutes across four intervals.
+12. Applied. Units 5 to 7 tally observed misses on the retry, with 11 of 30 needed for class repair.
+13. Applied. Unit 8 records level and speed as planned reviews and models both.
+14. Applied. Restored quotation marks and single question marks on days 60 and 61.
