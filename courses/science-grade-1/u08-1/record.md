@@ -7,8 +7,13 @@ credit: ours
 stretch: 8
 lookfors: 1=5
 exitlooks: 9;62;63;65
+factcols: Heard=64
 rows: 32
 ---
 # Unit 8 record sheet: our class list
 
-Write each child's name down the left. Use one scale in every cell: S for shown, H for shown with help, N for not yet seen. Each E column is one spoken exit and has a cell for each look-for listed under the table; a child may point, say, color or slide the answer. Note the day 9 and day 62 weather-watch retrieval in the margin beside the name, with the same scale and no score. Mark who you heard in the rotating six on each day, in the heard column. The End columns are the observation on day 64: one cell for each of the four look-fors and one for the support the child used. Credit a look-for only from the paper marks and the child's own turn, and credit the evidence look-for only when the child points to the full-day strips and not to the evening-only report. Only S counts; H means after the one neutral re-reading. Day 65 gives a child the chance to revise the day 64 sheet from the picture comment; the original is kept, and the new day 65 work is never scored. Keep the day 64 record for day 67. Never write N for a part you did not see; leave the cell blank and try another day. Write H when you steadied the cards or read a card aloud once more, and say so.
+Use one row per child. Mark S for shown, H for shown with help and N for not yet seen. Leave an unseen response blank and check again. Note support in the margin. Record the weather retrieval on days 9 and 62 there too.
+
+For days 9, 62, 63 and 65 use the separate X columns for every child. On each signal scan all six rows of five. Transfer the seating list after class. A gesture showing the same meaning counts as speech. A finger on a segment shows the choice. Tracing between its ends shows its extent. On day 9 one raised finger means the report covers one moment. On days 62 and 63 thumb down means shorter, level means equal and up means longer. On day 65 thumbs show agreement or disagreement with Pip. Record only expressed errors. These exits carry no score.
+
+Day 64 uses Heard for each child's own turn and End for four observations and support. Only S earns a point. Use H for success after the neutral re-reading. Credit evidence only for pointing to full-day strips without using the evening report as proof. If shading is reversed, record D instead of B. Keep the original and revision for day 67. Finalize only day 64 after revision. Fresh work stays unscored.
