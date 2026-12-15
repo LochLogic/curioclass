@@ -617,6 +617,9 @@ def regreen(node, dry=False):
         return False, 'no passing read to carry: it needs a full read'
     fs, hs = r['files'].split('; '), r['hashes'].split('; ')
     now = stamp.files_of(node)
+    if sorted(f.split('#')[0] for f in fs) == sorted(f.split('#')[0] for f in now):   # an old stamp's file order
+        order = {f.split('#')[0]: i for i, f in enumerate(now)}
+        fs, hs = map(list, zip(*sorted(zip(fs, hs), key=lambda x: order[x[0].split('#')[0]]))) if fs else (fs, hs)
     if stamp.state(node) == 'held' and fs != now and [f.split('#')[0] for f in fs] == [f.split('#')[0] for f in now]:
         # held under an older spelling (a days.csv stamped with fewer lower columns left out): the text read is the
         # text now, so the new spelling covers a part of what was read. Re-spell it, so a lower layer's later columns
