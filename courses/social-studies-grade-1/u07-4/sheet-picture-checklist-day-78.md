@@ -7,12 +7,15 @@ credit: ours
 ---
 # Pair check (day 78)
 
-Partners tick a picture for each part and add one thing.
+Check your partner’s evidence, reason and ending. Tick each part you find. Point to one place to strengthen.
 
 | | Partner 1 | Partner 2 |
 |---|---|---|
 | A claim (a speech bubble) | | |
-| A reason from a dated record (a small calendar) | | |
+| Dated evidence (calendar) | | |
+| A reason linked to that evidence | | |
 | A closing (the word "so") | | |
 
-One thing we add: (draw or tell)
+Teacher note __________________
+
+Use the ticks to revise on your own page.
