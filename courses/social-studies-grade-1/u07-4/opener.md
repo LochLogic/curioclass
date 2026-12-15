@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Three days, 78 to 80, of 30 minutes. Day 78: the look back. The class draws and counts the baseline place again, the same way, and compares it with day 70, the staff account and the action log. The class says what changed and what remains, and does not say its action caused every change. Each child writes, draws or dictates a claim, a reason and a closing that answer the compelling question. Day 79: the observation. A fresh packet is read aloud and every child answers six paper parts; five groups of six are heard, one ask each. Day 80: the response. Small groups re-teach what the observation showed, then a brief fresh try on changed cases.
+Three days, 78 to 80, of 30 minutes. Day 78: the look back. Before class the teacher draws and counts the baseline place again, the same way and at the same time of day, and the class compares it with day 70, the staff account and the action log. The class says what changed and what remains, and does not say its action caused every change. Each child writes, draws or dictates a claim, a reason and a closing that answer the compelling question. Day 79: the observation. A fresh packet is read aloud and every child answers six paper parts; five groups of six are heard, one ask each. Day 80: the response. Small groups re-teach what the observation showed, then a brief fresh try on changed cases.
 
 ## How the days run
 

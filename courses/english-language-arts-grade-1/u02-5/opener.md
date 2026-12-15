@@ -24,7 +24,7 @@ In each Warm-up take a visible response from everyone. Use one repair of at most
 | 50 | cards | 10 min, 30 private turns of 14 seconds, marks included | 5 min, dictation |
 | 51 | cards | 10 min, 30 private turns of 14 seconds, marks included | 5 min, dictation |
 | 52 | cards | 11 min, 30 private turns of 16 seconds, marks included | 5 min, dictation |
-| 53 | cards | 12 min, 30 private turns of 18 seconds, marks included | 5 min, dictation |
+| 53 | cards | 15 min, 30 private turns of 28 seconds, marks included | 5 min, dictation |
 | 54 | cards | 5 min, all show on cue | 5 min, dictation |
 | 55 | try it on the signal | 9 min, 30 private turns of 12 seconds, marks included | 5 min, dictation |
 

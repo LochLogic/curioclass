@@ -1,0 +1,24 @@
+STATUS: PASS
+Line: section social-studies-grade-4 5.3
+
+Read u05-3.md in full against s05.md, days.csv rows 87 to 90 and the engine pages, and every piece in u05-3 (opener, claim-test, cards 087 to 090, exits, stimuli and sources 087 to 090 with exit87-overlay.png, practice 087 to 090, teacher-key). Days keep sources with checked Show: lines and protected solo time; day 89's exit splits 1 + 3 + 1 minutes for reading, the slip and the Exit box. Facts checked: 1836, 1845, 1846 to 1848, the 1848 transfer reaching southwest Wyoming and part of Colorado, the later southern strip, Sloat's conditional orders, the 1894 Hawaiian republic. One FIRM found in a piece: the day 87 exit source card printed half of X87-2's look-for. Fixed. Verdict after fix: PASS.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/social-studies-grade-4/u05-3/exit-087-stimulus.md:10 | FIRM | key | Giveaway on the child's page: 'Modern state outlines cross historical national-claim boundaries ... Trace the old claim lines before interpreting whole states' states the X87-2 look-for 'an older national boundary crossing a modern outline' before the child explains why whole-state coloring misleads. | Fixed: the card now gives the map's conventions only: 'Thin gray lines are today's state outlines. The edge of each color is an older national-claim line. Different fills mark different acquisitions.' Stem and key unchanged. |
+| courses/social-studies-grade-4/u05-3/exit-088.md:11 | SOFT | key | 'United States annexation had not happened.' is the key's evidence line; the s05 card wording requires 'before United States annexation', so the child still has to separate a government change from annexation. | Keep (layer above's card); consider 'Annexation came later, in 1898.' |
+
+Counts: 1 FIRM, 1 SOFT.
+Items whose printed task or key changed: s05-X87-2 (source card legend reworded; stem, picture and key unchanged)
+Data fixes for the lead: none
+For the layer above: none
+For the layers below: none (the day 87 exit card fix is in a piece).
+Checked / not checked:
+- Checked: the plan in full; plan Day blocks against each day (parts, minutes, Show: lines, engine lines: all agree, scripted compare); every piece's text; keys of exit items where they looked wrong; facts named above.
+- Not checked: source pages online (no live fetch); SVG and PNG art beyond their text labels (exit87-overlay.png viewed); print side counts (no Chrome).
+- dayshape report --verbose and --plans --verbose: no line names days 60 to 103 (before and after fixes).
+- lesson.py check (run on this course only, all days and pieces): no FAIL for u04-1 to u05-6; NOTEs only (d063 and d077 'sheets' not in materials; d078 page order and respond-group letters; u04-5 plan names 1021 only to omit it).
+The read found 1 FIRM. Fixed and re-checked: 1. courses/social-studies-grade-4/u05-3/exit-087-stimulus.md: replaced the two interpretive sentences with a neutral map legend (days.csv goal 87: 'Show the partial overlap in Colorado and distinguish the 1848 transfer from the later southern strip'; plan Day 87: 'Reserve the exit overlay'). The item now tests more, not less. lesson.py check re-run: no FAIL.
+Checks after fixes: clean
+
+<!-- read-hashes {"section:social-studies-grade-4:5.3": {"courses/social-studies-grade-4/u05-3/cards-087.md": "a2299b4ec94978ee", "courses/social-studies-grade-4/u05-3/cards-088.md": "6ef54ed4e42a301e", "courses/social-studies-grade-4/u05-3/cards-089.md": "f156cbcc3a6278b8", "courses/social-studies-grade-4/u05-3/cards-090.md": "77c901fefad859ef", "courses/social-studies-grade-4/u05-3/claim-test.md": "a0314fac07dd5b17", "courses/social-studies-grade-4/u05-3/exit-087-sources.md": "5112711f2f1015a6", "courses/social-studies-grade-4/u05-3/exit-087-stimulus.md": "ed59f2544176ef5f", "courses/social-studies-grade-4/u05-3/exit-087.md": "610471b8c91d080e", "courses/social-studies-grade-4/u05-3/exit-088-sources.md": "67d2758801dca527", "courses/social-studies-grade-4/u05-3/exit-088.md": "3a1a62db0d42f744", "courses/social-studies-grade-4/u05-3/exit-089-sources.md": "dba40bded299b2e7", "courses/social-studies-grade-4/u05-3/exit-089.md": "6032206bcbef80c4", "courses/social-studies-grade-4/u05-3/exit-090-sources.md": "298725ddd300f4a8", "courses/social-studies-grade-4/u05-3/exit-090-stimulus.md": "f49f313f132bbfb6", "courses/social-studies-grade-4/u05-3/exit-090.md": "572e75ae9bfd119b", "courses/social-studies-grade-4/u05-3/opener.md": "472ac1b5b5209039", "courses/social-studies-grade-4/u05-3/practice-087.md": "f6baa89dc3bf7419", "courses/social-studies-grade-4/u05-3/practice-088.md": "14311545911a05ab", "courses/social-studies-grade-4/u05-3/practice-089.md": "8f5b5d8bd618f3e4", "courses/social-studies-grade-4/u05-3/practice-090.md": "4fe74076a2b3540b", "courses/social-studies-grade-4/u05-3/teacher-key.md": "c4665fe2300dd22b", "docs/courses/social-studies-grade-4/u05-3.md": "6b1966bedbb37b90"}} -->
