@@ -6,6 +6,7 @@ stretch: 6
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket. Every child marks privately. Read all cards evenly. Require both links to one card. Sample talk during the six marking minutes. Record only words heard.
 ---
 # Day 113
 

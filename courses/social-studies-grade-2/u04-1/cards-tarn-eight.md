@@ -7,7 +7,7 @@ credit: ours
 ---
 # Tarn eight picture cards, day 49
 
-Tarn is an invented country. One envelope for each pair, eight cards. Each prints "invented for practice". Plain black line drawing on white.
+Tarn is an invented country. One envelope for each child, eight cards. Each prints "invented for practice". Plain black line drawing on white.
 
 **Six Tarn cards**
 1. People: a group of different people at a market.
@@ -19,7 +19,7 @@ Tarn is an invented country. One envelope for each pair, eight cards. Each print
 
 **Two decoys:** a team shirt with a number; a birthday cake with candles.
 
-**Say:** "Tarn has ___." The pair puts each card onto the six-box chart, or sets the decoys aside and says why.
+**Say:** "Tarn has ___." Sort alone on your six-box chart. Copy one symbol per match. Then compare with a partner.
 
 ## Key (teacher)
 

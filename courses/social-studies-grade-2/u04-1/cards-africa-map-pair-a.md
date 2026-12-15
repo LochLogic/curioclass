@@ -5,9 +5,9 @@ unit: 4.1
 version: draft, not yet taught
 credit: ours
 ---
-# Africa Map Pair A, days 48 and 49
+# Africa Map Pair A, days 48, 49 and 54
 
-One printed pair for each pair of children and one for the wall. Plain line drawing on white. Credit line printed small on each map: "Made by Curio Class, 2026, redrawn from Natural Earth map data (public domain)". Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public domain). Production draws no border that anyone disputes as settled: a disputed edge is left as a plain edge of the shading with no line and no label. The art is described here and has not been drawn or looked at yet (planned only, not yet written).
+One printed pair for each child of children and one for the wall. Plain line drawing on white. Credit line printed small on each map: "Made by Curio Class, 2026, redrawn from Natural Earth map data (public domain)". Maps are redrawn by Curio Class in 2026 from Natural Earth map data (public domain). Production draws no border that anyone disputes as settled: a disputed edge is left as a plain edge of the shading with no line and no label. The art is described here and has not been drawn or looked at yet (planned only, not yet written).
 
 ## Map A: physical
 

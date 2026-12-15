@@ -7,7 +7,7 @@ credit: ours
 ---
 # Kelda island pair, day 49
 
-Used as the repair for B and as pairs work. The island and both countries are invented; each map prints "invented for practice". Plain black line drawing on white.
+Use for error B in the Warm-up or during On your own. The island and both countries are invented; each map prints "invented for practice". Plain black line drawing on white.
 
 ## Map 1
 
