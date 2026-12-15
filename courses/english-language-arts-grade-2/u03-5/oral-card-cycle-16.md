@@ -7,9 +7,9 @@ credit: ours
 ---
 # Oral card, cycle 16 (days 93 to 97)
 
-The card each of the day's six reads to you, two minutes each.
+One private turn per reader over five days. Three readers in each group, two minutes per turn including moves. Cover later words.
 
-Read each word aloud: badge, edge, judge, bridge, rage, huge, range, large.
+Read each word aloud: badge, edge, dodge, bridge, rage, huge, range, large.
 
 Read the phrase: a huge badge.
 

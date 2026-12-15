@@ -13,4 +13,4 @@ Read the cycle 19 reader to yourself. Then answer, in a few words.
 2. What does she see on the flower?
 3. What is on the bee's legs?
 
-Then reread one page and tell the teacher one word you fixed.
+Reread a page. Mark words that helped you fix a word or group words together. Show your mark.
