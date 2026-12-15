@@ -11,4 +11,6 @@ rows: 32
 ---
 # Unit 1 record sheet: our class list
 
-Write each child's name down the left. The R column is the day 1 readiness look: write M or P (or both) for a gap, no score. Each E column is one exit ticket: one tick when the child meets the look-fors listed under the table, or the error letter if a gap shows. The End columns are the unit assessment: one cell for each look-for, 2 when met independently, 1 when partly met, 0 when not met, blank when not yet observed. Never write 0 for a part not yet taught. Put the date in any cell attempted again later.
+Use the class list for days 1 to 4. Record M for missing pieces and P for a missing property link, or both, in R. Mark every child's ticket, including the separate Exit box on days 2 to 4. Tick each part shown or write the error letter. Use those letters for the next Warm-up or small group during On your own.
+
+Leave End columns here blank. Use section 1.4's separate assessment record for day 16. Keep its original points and missing practical evidence unchanged.
