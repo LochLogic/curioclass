@@ -18,15 +18,11 @@ Four taught cards and four sorting cards. Every card prints "invented for practi
 
 ## Region review
 
-Snowy Pass and Hill Village share deep snow, so people there share a need. One has steep roofs and one keeps snowshoes by the door. Ask: "Must every home look alike?" The class says no. The frame from unit 2: "These places share ___, so ___."
+Snowy Pass and Hill Village share deep snow, so people there share a need. One has steep roofs and one keeps snowshoes by the door. Ask: "Must every home look alike?" The frame from unit 2: "These places share ___, so ___."
 
-## Four sorting cards
+## Pip puts 1 and 2 under change and 3 and 4 under adapt
 
-**Picture 1:** A covered porch on a house in a rainy village. Adapt.
-**Picture 2:** A patch of ground cleared of stones and levelled for a school garden. Change the land.
-**Picture 3:** A tunnel cut through a hill with a road going in. Change the land.
-**Picture 4:** Boots lined up by a door in a muddy place. Adapt.
-
-## Key (teacher)
-
-Taught cards: adapt for Stilt Bay, Snowy Pass and Hot Flats. Region review: similar conditions, varied adaptations. Sorting: 1 and 4 adapt; 2 and 3 change the land. Any sort with a because is a good one.
+**Picture 1:** A covered porch on a house in a rainy village.
+**Picture 2:** A patch of ground cleared of stones and leveled for a school garden.
+**Picture 3:** A tunnel cut through a hill with a road going in.
+**Picture 4:** Boots lined up by a door in a muddy place.

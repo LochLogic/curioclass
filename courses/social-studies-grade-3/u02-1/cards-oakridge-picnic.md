@@ -13,7 +13,7 @@ Invented for practice. Two cards.
 
 **Card 2: three helpers.** The class picks 3 helpers. The helpers ask everyone and decide the games. The helpers are representatives.
 
-Pairs write one good thing and one hard thing about each card.
+Write one good thing and one hard thing for each choice on your page. Show each line before moving on. Use these cards alone for your record.
 
 | | One good thing | One hard thing |
 |---|---|---|

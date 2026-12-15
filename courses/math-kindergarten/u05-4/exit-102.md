@@ -6,7 +6,7 @@ stretch: 5
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read aloud. Invented for practice. Rin has ten fruit pictures, two peaches and eight plums. This is Rin. An open circle means peach. A filled circle means plum. Read every label and card before asking the printed question. Give this half slip once.
+teacher_note: Read aloud. Invented for practice. Rin has ten fruit pictures, two peaches and eight plums. This is Rin. An open circle means peach. A filled circle means plum. Read every label and card before asking the printed question. Give this half slip once to all thirty. Each marks alone or directs marks. Record the six private samples separately.
 ---
 # Fruit pictures · 102 · Invented for practice.
 

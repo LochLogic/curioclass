@@ -32,6 +32,18 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P68-3** asks: Complete one effect link for this action.
   - Answer: Boats cannot enter that inlet while the gate is closed.
   - Wrong: Every resident benefits equally. (error E, Predicted, untested. Judge the stated evidence, not spelling)
+- **K68-1** asks: Which line records the crew's intended gain?
+  - Answer: To clear a walkway.
+  - Wrong: It blocked a doorway. (error x, Predicted, untested. Other response; diagnose from the actual work)
+- **P68-4** asks: Circle where the newsletter's information began.
+  - Answer: Trail report.
+  - Wrong: Newsletter. (error K, Predicted, untested. Judge the stated evidence, not spelling)
+- **P68-5** asks: Circle where the flyer's information began.
+  - Answer: Shed inventory.
+  - Wrong: Flyer. (error K, Predicted, untested. Judge the stated evidence, not spelling)
+- **P68-6** asks: Who is asked to mend the step?
+  - Answer: Grounds crew.
+  - Wrong: Our class. (error H, Predicted, untested. Judge the stated evidence, not spelling)
 
 ## Day 69
 
@@ -50,6 +62,15 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P69-3** asks: Name the actor and the action in this note.
   - Answer: Mexica defenders; resisted.
   - Wrong: Every Native community resisted. (error Q, Predicted, untested. Judge the stated evidence, not spelling)
+- **P69-4** asks: Does this record show equal access to the cart?
+  - Answer: No. Only the pier owner may use it.
+  - Wrong: Yes. Everyone has equal access. (error E, Predicted, untested. Judge the stated evidence, not spelling)
+- **P69-5** asks: Name another taught harm besides disease.
+  - Answer: Forced labor or violence.
+  - Wrong: Disease was the only harm. (error L, Predicted, untested. Judge the stated evidence, not spelling)
+- **P69-6** asks: Does this rule give every visitor access?
+  - Answer: No. Only the pier owner may use it.
+  - Wrong: Yes. Visitors may use it. (error E, Predicted, untested. Judge the stated evidence, not spelling)
 
 ## Day 70
 
@@ -68,5 +89,13 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P70-3** asks: Choose the evidence detail rather than the title alone.
   - Answer: The sentence about people teaching now.
   - Wrong: The title alone is evidence. (error J, Predicted, untested. Judge the stated evidence, not spelling)
+- **P70-4** asks: Which role resists an attack?
+  - Answer: Defender.
+  - Wrong: Ally. (error Q, Predicted, untested. Judge the stated evidence, not spelling)
+- **P70-5** asks: Which role helps another force?
+  - Answer: Ally.
+  - Wrong: Defender. (error Q, Predicted, untested. Judge the stated evidence, not spelling)
 
 <!-- end keys -->
+Use these answers after each child shows a response. Mark the page during Together. Recheck the clue before independent work. Keep exit answers private until every paper is in.
+

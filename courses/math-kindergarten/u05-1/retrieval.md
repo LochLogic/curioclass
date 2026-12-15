@@ -5,7 +5,7 @@ unit: 5.1
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Teacher reads aloud. Invented for practice.
+teacher_note: In Together read one cue at a time. Scan all choices and links, then all expression marks and sign arrows. Group by quantity or sign for On your own. Invented for practice.
 ---
 # Day 87 retrieval
 

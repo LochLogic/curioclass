@@ -7,7 +7,7 @@ credit: ours
 ---
 # Question board, day 50
 
-Invented for practice. Chart paper. The teacher writes the big question and leaves room beside each supporting question for the day it is answered.
+Invented for practice. Chart paper. Complete one question strip at a time. Check every child’s key word, then add the answer day.
 
 Big question: How does our community get what it needs?
 

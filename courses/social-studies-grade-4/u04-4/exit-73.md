@@ -10,7 +10,7 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 
 Name: ____________________
 
-Supplied scale markers are made up. They are not historical events. Use a ruler and blank paper.
+Supplied scale markers are made up. They are not historical events. Use a ruler and the blank back of this slip.
 
 Draw 1300 to 1500 at four centimeters per century, placing 1350 and 1475.
 

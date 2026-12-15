@@ -12,6 +12,8 @@ Teacher only. Keep separate from child pages.
 
 One scale: shown; shown with help; not yet seen. Record access separately from content help. Leave unobserved cells blank; never average labels.
 
+Check the first trace in P49a, the location of each P50a mark and the first two stages in P51a. Keep scale work in practice. Read all thirty independent tickets after class. Partner turns are optional talk.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 49

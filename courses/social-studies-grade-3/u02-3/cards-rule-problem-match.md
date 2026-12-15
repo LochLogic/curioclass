@@ -7,7 +7,7 @@ credit: ours
 ---
 # Match the rule (day 33)
 
-Invented for practice. Print "invented for practice" on every card. Six rule cards and six problem cards. Pairs match each rule to its problem and name one thing it protects.
+Invented for practice. Print "invented for practice" on every card. Six rule cards and six problem cards. Leave out 5 and E. Match the other five alone. Use your page. Compare with a partner afterward.
 
 ## Rule cards
 

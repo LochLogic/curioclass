@@ -5,7 +5,7 @@ unit: 5.4
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Teacher reads aloud. Invented for practice.
+teacher_note: Teacher reads aloud. Invented for practice. Use the supplied correction in On your own. Check every Two mats sketch in Together. Read the tower task before conferences.
 ---
 # Day 101
 

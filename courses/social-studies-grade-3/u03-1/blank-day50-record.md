@@ -23,4 +23,4 @@ ______________________________________________________________
 
 **This helps answer our big question because** ______________________________.
 
-You may write, draw, or tell the teacher at the side table.
+Try it on your own. You may write, draw or dictate.

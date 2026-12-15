@@ -7,7 +7,7 @@ credit: ours
 ---
 # Six role cards: which form? (day 29)
 
-Invented for practice. Print "invented for practice" on every card. Sort each card onto one of three forms: MAYOR AND COUNCIL, COUNCIL AND MANAGER, SELECT BOARD AND TOWN MEETING.
+Invented for practice. Print "invented for practice" on every card. Sort the cards alone. Use all forms that fit. MAYOR AND COUNCIL, COUNCIL AND MANAGER, SELECT BOARD AND TOWN MEETING.
 
 1. Hired to run the daily work for the council.
 2. Elected members meet at a Town Meeting and vote on money.
@@ -16,6 +16,6 @@ Invented for practice. Print "invented for practice" on every card. Sort each ca
 5. Elected to make policy and oversee the town.
 6. Appointed by the council to carry out its policies.
 
-Then answer: Does every town do it the same way? Use the chart.
+Use the chart to explain your answer. Then check with a partner.
 
 <!-- keyread: choices s02-P29e (each answer is a line children choose among or quote; nothing marks it) -->

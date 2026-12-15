@@ -7,7 +7,7 @@ credit: ours
 ---
 # Local Government Record, teaching edition
 
-Read aloud once. About 60 words from our town's own official page. Fill each line before the day. Print "made by the town" and the link.
+Give each child a copy for days 25 and 27. Read aloud once. About 60 words from our town's own official page. Fill each line before the day. Print "made by the town" and the link.
 
 Who made it (the town page or charter): ______________________
 
