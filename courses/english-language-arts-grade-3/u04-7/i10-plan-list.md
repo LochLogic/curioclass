@@ -26,3 +26,5 @@ My closing sentence: ________________________________________
 One thing my listener knows already: ____________________
 
 One thing my listener needs first: ____________________
+
+My listener needs to know ____________________ first.
