@@ -233,3 +233,92 @@ s02-P49-1,A tie fails because the rise must be smaller.,,,Q,Apply only to this s
 s02-P49-2,I can keep just one reading because equal trial times guarantee equal energy transfer.,,,F,Apply only to this stated idea.
 s02-P50-1,The same time proves the same amount of energy entered.,,,F,Apply only to this stated idea.
 s02-P50-2,Cold travels down the handle to the base.,,,A,Apply only to this stated idea.
+s03-X52,The log proves warm ground melted the ice into rain.,,,O,Only for the stated claim. Record one error once.
+s03-X53,Ground temperature alone decides whether hail falls.,,,P,Only for the stated claim. Record one error once.
+s03-X54a,D because millimeters show warmth.,,,Q,Only for the stated claim. Record one error once.
+s03-X54b,C because millimeters show warmth.,,,Q,Only for the stated claim. Record one error once.
+s03-P54-X1,"Up, up, down because degrees measure rain.",,,Q,Only for the stated claim. Record one error once.
+s03-P54-X2,Down each day because degrees measure rain.,,,Q,Only for the stated claim. Record one error once.
+s03-X55,Pressure is the percent reading.,,,Q,Only for the stated claim. Record one error once.
+s03-X56,Ice particles stop moving so melting is impossible.,,,C,Only for the stated claim. Record one error once.
+s03-X57,I can raise the air sensor because height never matters.,,,R,Only for the stated claim. Record one error once.
+s03-X58,Sand holds the most thermal energy just because it is hottest.,,,D,Only for the stated claim. Record one error once.
+s03-X59,Each particle grew in the warm bath.,,,N,Only for the stated claim. Record one error once.
+s03-X60,Warm particles get bigger.,,,N,Only for the stated claim. Record one error once.
+s03-X61,Air rises because its particles grow.,,,N,Only for the stated claim. Record one error once.
+s03-X62,The cloud is visible roof vapor alone.,,,H,Only for the stated claim. Record one error once.
+s03-X63,Evaporated particles are gone forever.,,,A,Only for the stated claim. Record one error once.
+s03-X64,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-X65,Vapor particles disappeared when drops formed.,,,A,Only for the stated claim. Record one error once.
+s03-X66,Solid particles start out motionless.,,,C,Only for the stated claim. Record one error once.
+s03-X66,All energy input raises temperature even while melting.,,,E,Only for the stated claim. Record one error once.
+s03-X67,Mist is only visible vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X67,The cup drops leaked through the wall.,,,B,Only for the stated claim. Record one error once.
+s03-X68,Only contact with colder air could cool either rising parcel.,,,I,Only for the stated claim. Record one error once.
+s03-X69,It could only cool by touching colder air.,,,I,Only for the stated claim. Record one error once.
+s03-X70,It stays up because a cloud is nothing but invisible gas.,,,H,Only for the stated claim. Record one error once.
+s03-X71,Double mass and input to test input alone.,,,S,Only for the stated claim. Record one error once.
+s03-X72,Lift alone makes hail grow.,,,T,Only for the stated claim. Record one error once.
+s03-X73,The whole visible cloud was vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X73,Only cold contact cooled the rising air.,,,I,Only for the stated claim. Record one error once.
+s03-X76,The sequence proves the same collision.,,,O,Only for the stated claim. Record one error once.
+s03-X77,Hectopascals go with humidity.,,,Q,Only for the stated claim. Record one error once.
+s03-X78,Pressure takes the Celsius scale.,,,Q,Only for the stated claim. Record one error once.
+s03-X79,Denser violet floats over orange because it is denser.,,,U,Only for the stated claim. Record one error once.
+s03-X80,Visible clouds are only vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X80,Cooling requires cold contact.,,,I,Only for the stated claim. Record one error once.
+s03-X81,Pressure pushes from L to H.,,,G,Only for the stated claim. Record one error once.
+s03-X82,Nine snowfalls make tonight certain.,,,J,Only for the stated claim. Record one error once.
+s03-X84,Only the west wind that afternoon defines climate.,,,K,Only for the stated claim. Record one error once.
+s03-X85,Warm particles vanish during evaporation.,,,A,Only for the stated claim. Record one error once.
+s03-X85,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-X86,Rotation supplies the heat.,,,L,Only for the stated claim. Record one error once.
+s03-X87,Only contact with snow cools rising air.,,,I,Only for the stated claim. Record one error once.
+s03-X89,Gravity supplies energy for evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-P56,The surface tells us every layer’s temperature.,,,P,Only for the stated claim. Record one error once.
+s03-P61,The order alone proves the cause.,,,O,Only for the stated claim. Record one error once.
+s03-P67,Only vapor makes up a visible cloud.,,,H,Only for the stated claim. Record one error once.
+s03-P69,Only cold contact allowed cooling.,,,I,Only for the stated claim. Record one error once.
+s03-P82,The high band guarantees rain.,,,J,Only for the stated claim. Record one error once.
+s03-P74-P1,The water particles vanish.,,,A,Only for the stated claim. Record one error once.
+s03-P74-P1,Solid particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-P74-P1,Temperature alone gives total energy.,,,D,Only for the stated claim. Record one error once.
+s03-P74-P1,All heating raises temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P1,The water particles vanish.,,,A,Only for the stated claim. Record one error once.
+s03-P1,Solid particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-P1,Temperature alone gives total energy.,,,D,Only for the stated claim. Record one error once.
+s03-P1,All heating raises temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P74-P2,Boiling requires heating because all added energy must raise temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P2,Boiling requires heating because all added energy must raise temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P74-W,Evaporation destroys water.,,,A,Only for the stated claim. Record one error once.
+s03-P74-W,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-P74-W,Clouds are all vapor.,,,H,Only for the stated claim. Record one error once.
+s03-W,Evaporation destroys water.,,,A,Only for the stated claim. Record one error once.
+s03-W,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-W,Clouds are all vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X74-EP1,Warming enlarges molecules.,,,N,Only for the stated claim. Record one error once.
+s03-X74-EP1,Ice particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-X74-EP1,Temperature alone measures totals.,,,D,Only for the stated claim. Record one error once.
+s03-X74-EP1,Vapor particles disappear.,,,A,Only for the stated claim. Record one error once.
+s03-EP1,Warming enlarges molecules.,,,N,Only for the stated claim. Record one error once.
+s03-EP1,Ice particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-EP1,Temperature alone measures totals.,,,D,Only for the stated claim. Record one error once.
+s03-EP1,Vapor particles disappear.,,,A,Only for the stated claim. Record one error once.
+s03-X74-EP2,Gas has no particles because they disappeared.,,,A,Only for the stated claim. Record one error once.
+s03-EP2,Gas has no particles because they disappeared.,,,A,Only for the stated claim. Record one error once.
+s03-X83-EF,Pressure drives air toward higher pressure.,,,G,Only for the stated claim. Record one error once.
+s03-X83-EF,Six rainy cases guarantee rain.,,,J,Only for the stated claim. Record one error once.
+s03-EF,Pressure drives air toward higher pressure.,,,G,Only for the stated claim. Record one error once.
+s03-EF,Six rainy cases guarantee rain.,,,J,Only for the stated claim. Record one error once.
+s03-X88-RW,Gravity evaporates the ocean.,,,F,Only for the stated claim. Record one error once.
+s03-X88-RW,The visible cloud is vapor alone.,,,H,Only for the stated claim. Record one error once.
+s03-RW,Gravity evaporates the ocean.,,,F,Only for the stated claim. Record one error once.
+s03-RW,The visible cloud is vapor alone.,,,H,Only for the stated claim. Record one error once.
+s03-P88-XRC1,Spin heats T.,,,L,Only for the stated claim. Record one error once.
+s03-P88-XRC1,Salt cannot affect density.,,,M,Only for the stated claim. Record one error once.
+s03-RC1,Spin heats T.,,,L,Only for the stated claim. Record one error once.
+s03-RC1,Salt cannot affect density.,,,M,Only for the stated claim. Record one error once.
+s03-P88-XRC2,Rotation supplies extra energy as ice shrinks.,,,L,Only for the stated claim. Record one error once.
+s03-RC2,Rotation supplies extra energy as ice shrinks.,,,L,Only for the stated claim. Record one error once.
+s03-P88-XRC3,Gravity alone powers evaporation so plant loss makes no difference.,,,F,Only for the stated claim. Record one error once.
+s03-RC3,Gravity alone powers evaporation so plant loss makes no difference.,,,F,Only for the stated claim. Record one error once.

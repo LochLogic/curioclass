@@ -97,3 +97,68 @@ from_day,to_day,what,where,minutes,error,note
 44,45,s02-M3r,Warm-up,0,,Return with the original in the shared private slot.
 50,51,s02-X50,Check,0,,Return with the written case comments. Last four revision minutes.
 34,35,s02-P34-3,Warm-up,0,,Return bath paragraph comments with the exit in the same five minutes.
+52,53,s03-X52,Warm-up,5,,Return privately with one evidence cue.
+53,54,s03-X53,Groups,5,,Return privately with one evidence cue.
+54,55,s03-X54a,Warm-up,5,,Return both grids and all four judgments together. Separate heading and trend routes.
+54,55,s03-X54b,Warm-up,0,,Return both grids and all four judgments together. Separate heading and trend routes.
+54,55,s03-P54-X1,Warm-up,0,,Return both grids and all four judgments together. Separate heading and trend routes.
+54,55,s03-P54-X2,Warm-up,0,,Return both grids and all four judgments together. Separate heading and trend routes.
+55,56,s03-X55,Warm-up,5,,Return privately with one evidence cue.
+56,57,s03-X56,Warm-up,5,,Return privately with one evidence cue.
+57,58,s03-X57,Warm-up,5,,Return privately with one evidence cue.
+58,59,s03-X58,Warm-up,5,,Return privately with one evidence cue.
+59,60,s03-X59,Warm-up,5,,Return privately with one evidence cue.
+60,61,s03-X60,Warm-up,5,,Return privately with one evidence cue.
+61,62,s03-X61,Warm-up,5,,Return privately with one evidence cue.
+62,63,s03-X62,Warm-up,5,,Return privately with one evidence cue.
+63,64,s03-X63,Warm-up,5,,Return privately with one evidence cue.
+64,65,s03-X64,Warm-up,5,,Return privately with one evidence cue.
+65,66,s03-X65,Warm-up,5,,Return privately with one evidence cue.
+66,67,s03-X66,Warm-up,5,,Return privately with one evidence cue.
+67,68,s03-X67,Warm-up,5,,Return privately with one evidence cue.
+68,69,s03-X68,Warm-up,5,,Return privately with one evidence cue.
+69,70,s03-X69,Warm-up,5,,Return privately with one evidence cue.
+70,71,s03-X70,Warm-up,5,,Return privately with one evidence cue.
+71,72,s03-X71,Warm-up,5,,Return privately with one evidence cue.
+72,73,s03-X72,Gallery,5,,Return privately with one evidence cue.
+73,74,s03-X73,Launch,2,,Return privately with one evidence cue. Continue for three minutes Together.
+76,77,s03-X76,Warm-up,5,,Return privately with one evidence cue.
+77,78,s03-X77,On your own,5,,Distribute with the logs at opening. Use five minutes on instruments and headings in the small group.
+78,79,s03-X78,Warm-up,5,,Return privately with one evidence cue.
+79,80,s03-X79,Warm-up,5,,Return privately with one evidence cue.
+80,81,s03-X80,Warm-up,5,,Return privately with one evidence cue.
+81,82,s03-X81,Warm-up,5,,Return privately with one evidence cue.
+82,83,s03-X82,Warm-up,5,,Return privately with one evidence cue.
+84,85,s03-X84,Warm-up,5,,Return privately with one evidence cue.
+85,86,s03-X85,Warm-up,5,,Return privately with one evidence cue.
+86,87,s03-X86,Warm-up,5,,Return privately with one evidence cue.
+87,88,s03-X87,Warm-up,5,,Return privately with one evidence cue.
+89,90,s03-X89,Check,0,,Send the original with private scores at distribution. Compare the unscored example in day 89 response.
+56,57,s03-P56,Warm-up,0,,Return with ticket feedback.
+61,62,s03-P61,Warm-up,0,,Return with ticket feedback.
+67,68,s03-P67,Warm-up,0,,Return with ticket feedback.
+69,70,s03-P69,Warm-up,0,,Return with ticket feedback.
+82,83,s03-P82,Warm-up,0,,Return with ticket feedback.
+74,75,s03-P74-P1,Particles,18,,Written cue first. Revise originals only. Share the model interval. No second collection.
+75,76,s03-P1,Warm-up,5,,Return both scores together. One priority card each in parallel.
+74,75,s03-P74-P2,Particles,0,,Written cue first. Revise originals only. Share the model interval. No second collection.
+75,76,s03-P2,Warm-up,0,,Return both scores together. One priority card each in parallel.
+74,75,s03-P74-W,Watershed,12,,Written cue first. Revise originals only. Share the model interval. No second collection.
+75,76,s03-W,Warm-up,0,,Return both scores together. One priority card each in parallel.
+74,89,s03-X74-EP1,EP,12,,Written cue first. Revise originals only. Share the model interval. No second collection.
+89,90,s03-EP1,Check,0,,Enclose private scores with the course check at distribution. No lesson time or repair required.
+74,89,s03-X74-EP2,EP,0,,Written cue first. Revise originals only. Share the model interval. No second collection.
+89,90,s03-EP2,Check,0,,Enclose private scores with the course check at distribution. No lesson time or repair required.
+83,89,s03-X83-EF,EF,13,,Written cue first. Revise originals only. Share the model interval. No second collection.
+89,90,s03-EF,Check,0,,Enclose private scores with the course check at distribution. No lesson time or repair required.
+88,89,s03-X88-RW,RW,8,,Written cue first. Revise originals only. Share the model interval. No second collection.
+89,90,s03-RW,Check,0,,Enclose private scores with the course check at distribution. No lesson time or repair required.
+88,89,s03-P88-XRC1,RC,0,,Written cue first. Revise originals only. Share the model interval. No second collection.
+89,90,s03-RC1,Check,0,,Enclose private scores with the course check at distribution. No lesson time or repair required.
+88,89,s03-P88-XRC2,RC,0,,Written cue first. Revise originals only. Share the model interval. No second collection.
+89,90,s03-RC2,Check,0,,Enclose private scores with the course check at distribution. No lesson time or repair required.
+88,89,s03-P88-XRC3,RC,0,,Written cue first. Revise originals only. Share the model interval. No second collection.
+89,90,s03-RC3,Check,0,,Enclose private scores with the course check at distribution. No lesson time or repair required.
+73,74,Anchor strips,Together,3,,Complete H and I review begun at launch.
+77,78,Personal weather log,Warm-up,0,,Return the margin note with E77. Revise verified entries during day 83 log.
+83,89,Personal weather log,EF,0,,Return the same dated evidence alongside the front draft.
