@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 64. Show: mark the page. Check every response for cutaway labels, retrace motion.
 ---
 
 # Separate land-change cutaways
@@ -28,3 +29,5 @@ Labels: ice, crack side, wind, loose grains, root, gap side, opening, soil above
 ________________________________________________________________
 
 ________________________________________________________________
+
+One limit: ______________________________________________

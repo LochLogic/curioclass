@@ -9,9 +9,9 @@ credit: ours
 
 ## Day 36 (text g3-u1-d36s)
 
-- **Picture.** An original plain line drawing of a child taking a used sheet from a tray. A short title, "Using both sides".
-- **Graph.** An original bar graph with the title "Paper sheets used". The horizontal axis is labeled "Day" with Monday, Tuesday and Wednesday. The vertical axis is labeled "Number of sheets", equal steps of one from 0 to 12. The bars show 12, 9 and 6.
-- **Image description.** "A child takes a used sheet from a tray." And: "Bars fall from twelve on Monday to nine on Tuesday and six on Wednesday."
+- **Picture.** An original plain line drawing of a child taking a book from a shelf where the covers face the reader. A short title, "Covers facing out".
+- **Graph.** An original bar graph with the title "Books borrowed". The horizontal axis is labeled "Week" with 1, 2 and 3. The vertical axis is labeled "Number of books", equal steps of one from 0 to 8. The bars show 4, 6 and 8.
+- **Image description.** "A child takes a book from a shelf where the covers face out." And: "Bars rise from four books in week 1 to six in week 2 and eight in week 3."
 
 ## Day 38 (text g3-u1-09)
 

@@ -5,7 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Cut loose pieces from a second copy at identical scale. Save a trace of all joins and the numeral below.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Cut loose pieces from a second copy at identical scale. Save a trace of all joins and the numeral below.
 exit: half
 ---
 # Day 120 picture slip
