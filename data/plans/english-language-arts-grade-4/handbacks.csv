@@ -211,12 +211,12 @@ from_day,to_day,what,where,minutes,error,note
 48,49,D48 paper and listening components,Return,5,,Use five minutes for independent first-attempt correction. Retain all versions.
 48,50,D48 eligible revised samples,Return,0,,Judge the original and correction with written feedback after class.
 49,50,s02-X49,Return,5,A,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-49,50,Discussion preparation notes,Prepare,0,,Bring located notes and written next steps.
+49,50,Discussion preparation notes,Prepare,0,,Return the preparation note in Teach before the exchange.
 49,50,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
 49,64,D44l individual correction window,Partner,0,,"Route by original roster collection order, including the one child from 44. Share five two-minute turns with actual fluency record work."
 50,51,s02-X50,Return,5,Q,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
-50,51,s02-X50-oral remaining 24 turns,Independent,18,,Hear 24 at 45 seconds each while classmates read. The six actually recorded on 50 are not repeated.
-50,51,s02-X50-oral first six feedback,Return,0,,Return the six observed children's written move with the paper exit.
+50,51,s02-X50-oral remaining 24 turns,Independent,18,,Hear 24 at 45 seconds each. Return their written moves privately on 52.
+50,51,s02-X50-oral first six feedback,Independent,0,,Return sealed comments to the first six only after collecting the final turn.
 50,51,"Notebook, practice or discussion written move",Return,0,,Return dated feedback with the existing papers. Record only individuals actually observed. Use the part's existing inspection time.
 51,52,s02-X51,Return,5,J,Return dated feedback in the named slot. Independent retry uses a different case. Share one priority repair per child.
 51,52,s02-X50-oral remaining written feedback,Return,0,,Return written moves for the 24 additional recorded turns. Share one priority with X51.
@@ -252,7 +252,7 @@ from_day,to_day,what,where,minutes,error,note
 61,62,"Typing, spelling and revision evidence",Feedback,0,,Preserve the actual device and revised reference record alongside the paper version.
 61,62,s02-X61-spelling,Launch,0,N,Return with X61's written move in the same slot. A substantial repair joins the day 63 Return and repair.
 61,63,s02-X61 follow-up repair,Return,0,,"After the written move on 62, select one priority alongside D62. Use a different quotation."
-62,63,D62 explanation feedback,Return,10,,"Use the shared D62/X61 return: five minutes inspect one gap, then five minutes independently correct. File for day 64."
+62,63,D62 explanation feedback,Return,5,,Return written cues and revise independently for five minutes. Keep X61 in the same slot.
 62,64,D62 eligible revised explanation and digital record,Return,0,,Judge after independent revision with actual device evidence dated separately.
 63,64,s02-X63,Return,10,,"Trace the printed fork, then correct the route that went to the wrong ending. Use five minutes for inspection and five for the independent correction."
 63,64,Day 63 listening and written annotations,Return,0,,Hear six on 63. Return written next steps to the other 24 children alongside X63.
@@ -471,3 +471,46 @@ from_day,to_day,what,where,minutes,error,note
 37,38,s01-W37 s01-W37-affix s01-W37-review,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
 38,39,s01-W38,Notebook,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
 33,34,s01-P33-folder,Presentation,0,,Return the dated presentation copy and day 33 written feedback before revision. No score for the draft.
+44,45,s02-A44a-fact s02-A44a-infer s02-A44b-idea s02-A44b-summary s02-A44c s02-A44d-refuge s02-A44d-quills s02-A44e s02-A44f s02-A44g s02-A44h-sense s02-A44h-print s02-A44h-digital s02-A44i s02-A44j s02-A44k s02-A44m,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+48,49,s02-A48a-arrow s02-A48a-scale s02-A48a-comparison s02-A48a-diagram-contribution s02-A48a-graph-contribution s02-A48b-idea s02-A48b-summary s02-A48c-1 s02-A48c-2 s02-A48c-3 s02-A48c-4 s02-A48d-listen s02-A48d-count,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+56,57,s02-A56a-questions s02-A56a-body s02-A56a-setting s02-A56a-protection s02-A56b s02-A56c-integration s02-A56c-reason s02-A56d s02-A56e s02-A56f-print s02-A56f-digital s02-A56f-sense,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+62,63,s02-A62a s02-A62b s02-A62c s02-A62d s02-A62e s02-A62f s02-A62g s02-A62h s02-A62i s02-A62j-can s02-A62j-may s02-A62j-must s02-A62k,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
+50,51,s02-X50-oral,Independent,0,,Use the scheduled 18 minutes for the remaining 24 turns. Release no feedback until all have spoken.
+54,55,s02-S54-sense s02-S54-clue s02-S54-root s02-S54-print s02-S54-digital,Return,0,,Use the second five minutes of Return and notebook for independent correction.
+48,50,D48c revised structures,Prepare,5,,Use the first five minutes of Prepare and reflection. Retain the revision for 74.
+59,61,Expert essay after day 60 written feedback,Exchange,0,,Revise independently in the existing rotation before the day 62 judgment.
+51,55,Revised research notes,Return,0,,Use written feedback on earlier entries before completing the notebook.
+57,61,Essay plan and revisions,Exchange,0,,Use the day 60 written note to revise the planned grouping independently.
+60,61,Device work record and response,Exchange,0,,"Retain the dated comment, changes and typed versions."
+40,50,Discussion turns and reflection,Formal,0,,Apply the individual written note in the next observed exchange.
+60,68,Discussion preparation and reflections,Discussion,0,,Use day 60 written feedback before the independent turns.
+44,45,s02-A44l s02-A44n-a s02-A44n-b s02-A44n-c,Return,0,,Return dated private cues only for heard components. Use the next assigned turn for correction.
+62,63,s02-A62l-a s02-A62l-b s02-A62l-c,Return,0,,Return dated private cues only for heard components. Use the next assigned turn for correction.
+39,40,s02-P39-spell1 s02-P39-spell2 s02-P39-parts s02-P39-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+40,41,s02-P40-spell1 s02-P40-spell2 s02-P40-parts s02-P40-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+41,42,s02-P41-spell1 s02-P41-spell2 s02-P41-parts s02-P41-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+42,43,s02-P42-spell1 s02-P42-spell2 s02-P42-parts s02-P42-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+43,45,s02-P43-spell1 s02-P43-spell2 s02-P43-parts s02-P43-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+45,46,s02-P45-spell1 s02-P45-spell2 s02-P45-parts s02-P45-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+46,47,s02-P46-spell1 s02-P46-spell2 s02-P46-parts s02-P46-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+47,49,s02-P47-spell1 s02-P47-spell2 s02-P47-parts s02-P47-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+49,50,s02-P49-spell1 s02-P49-spell2 s02-P49-parts s02-P49-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+50,51,s02-P50-spell1 s02-P50-spell2 s02-P50-parts s02-P50-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+51,52,s02-P51-spell1 s02-P51-spell2 s02-P51-parts s02-P51-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+52,53,s02-P52-spell1 s02-P52-spell2 s02-P52-parts s02-P52-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+53,54,s02-P53-spell1 s02-P53-spell2 s02-P53-parts s02-P53-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+54,55,s02-P54-spell1 s02-P54-spell2 s02-P54-parts s02-P54-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+55,57,s02-P55-spell1 s02-P55-spell2 s02-P55-parts s02-P55-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+57,58,s02-P57-spell1 s02-P57-spell2 s02-P57-parts s02-P57-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+58,59,s02-P58-spell1 s02-P58-spell2 s02-P58-parts s02-P58-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+59,60,s02-P59-spell1 s02-P59-spell2 s02-P59-parts s02-P59-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+60,61,s02-P60-spell1 s02-P60-spell2 s02-P60-parts s02-P60-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+61,63,s02-P61-spell1 s02-P61-spell2 s02-P61-parts s02-P61-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
+44,45,s02-A44l-parts,Return,0,,Return privately for the first reader. Later first turns receive their own private written move on collection day.
+59,60,s02-P59-probe1,Return,0,,Return privately with the scheduled papers. Share the existing priority repair.
+59,60,s02-P59-probe2,Return,0,,Return privately with the scheduled papers. Share the existing priority repair.
+56,57,s02-A56b-list,Return,0,,Return privately with the scheduled papers. Share the existing priority repair.
+70,71,s02-A70a s02-A70b s02-A70c s02-A70d,Return,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
+74,75,s02-A74a s02-A74b s02-A74c-idea s02-A74c-summary s02-A74d s02-A74e-pores s02-A74e-preserve s02-A74f s02-A74g s02-A74h s02-A74i s02-A74j s02-A74k s02-A74l s02-A74m-a s02-A74m-b s02-A74m-c s02-A74g-oral,Return,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
+75,76,s02-A75a s02-A75b s02-A75c s02-A75d s02-A75e s02-A75f s02-A75g s02-A75h s02-A75i s02-A75j s02-A75k s02-A75l s02-A75m s02-A75n s02-A75o s02-A75p s02-A75q,Launch,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
+76,77,s02-A76a s02-A76b s02-A76c s02-A76d s02-A76e s02-A76f s02-A76g,Groups,0,,Return all seven dated notes during Response. Use the scheduled independent revision before judgment.

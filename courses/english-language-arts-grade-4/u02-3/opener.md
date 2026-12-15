@@ -11,7 +11,7 @@ credit: ours
 
 Each group reads one expert article. Give them stable paragraph or heading locations, one short passage per leaf when needed. Relevant means a fact that helps answer the research question. A category is a group of things that go together. Children choose categories after consulting the sources. Use the note card with source tag to keep title, author and location with an idea. Show one misplaced note or one missing tag for inspection.
 
-Use the saved selection beside its matching article. The pufferfish and armadillo groups use the printed book and saved digital article. Each expert group finishes the article by day 55, opening the reserved spans only when their exits release them. Keep packet B covered for day 57. Use the print copies when the devices fail and record unfinished digital evidence.
+Use the saved selection beside its matching article. The pufferfish and armadillo groups use the printed book and saved digital article. Each expert group finishes the article by day 55, opening the reserved spans only when their exits release them. Keep packet B covered for day 57. For skunks use C paragraph 2 only. For octopuses use D paragraph 2 only. Use the print copies when the devices fail and record unfinished digital evidence.
 
 ## Prepare and collect
 

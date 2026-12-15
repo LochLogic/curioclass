@@ -20,4 +20,4 @@ Everyone takes a turn. Listen to the person speaking.
 | Detail and location ____________ | One shared idea ____________ |
 | Question ______________________ | What I understand now _________ |
 
-Use a detail. Ask or answer a linked question.
+Use a detail. Ask a linked question. Answer a partner’s question.
