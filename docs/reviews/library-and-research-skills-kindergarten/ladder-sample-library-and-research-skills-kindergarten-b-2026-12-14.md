@@ -86,3 +86,33 @@ The unit goals remain feasible. The first-sketch proposal would need a section d
 | **All** | **1** | **8** | **0** |
 
 The course gate before writing exited 0 with zero failing lines. It stored the unchanged baseline and printed no new failures.
+
+## Fixes applied (2026-12-14)
+
+- Day 28 FIRM timing, applied. The old guide turn took 37 words, or 18.5 seconds at two words per second before action and marks. Preplace five screened sets. Each group has eight seconds for signs, five 20-second private turns, 32 seconds for comparison including the return prompt and five six-second returns. Six groups take 1,020 seconds. Five changes take 100 seconds and 20 remain for longer turns. Set-up and cleanup keep three minutes each. Both rooms read just the six-word line at fetch and both titles and lines at comparison. The four independent marks and day 29 repairs stand.
+- Day 22 SOFT exit-goal, applied. Five groups of six hear the hidden credits. Allow nine seconds per reading and silent choice, then four seconds per private name or sign and tick. Reveal for the last 15 seconds. Revisit passes privately.
+- Day 6 SOFT exit-goal, applied. Each wave uses 15 seconds for simultaneous tellings and 75 for 15 individual replies. Record location separately from detail, confirm after the reply and keep first marks through Listen again.
+- Day 28 SOFT exit-goal, applied. A front view conceals the sides. Only A Closer Look locates the stripe above the wheels. Updated the readings, guide key, wrong responses and 28A. Either title from crown still works. Score the kind and return against the book actually fetched.
+- Day 17 SOFT rule4, left. Replacing the first sketch would require a new response format across the untouched section, page and practice key.
+- Day 6 SOFT rule4, applied. Pair across tables with a listener who did not see the drawing on day 4. Keep it covered until the telling.
+- Day 10 SOFT timing, left. The day and section are outside the files otherwise changed. Clarify that all six tables run each of five rounds together and reserve movement time in both circuits.
+- Day 17 SOFT timing, left. The day and section are outside the files otherwise changed. Give all children 30 seconds to begin, then 30 visits of 13 seconds and a final minute for changes.
+- Day 10 SOFT ladder, left. The untouched opening needs individual retrieval of Ask before the teacher lifts the strip.
+
+### For the lead: sweep
+
+- Day writing. Time the longest full spoken route including movement and marks. Check separate reference art and titles for unintended answers.
+- Section plan. Check unused oral exits for sampled replies, partners hearing the answer first and repeat listeners. Day 20 also pairs listeners and samples a claim. Review that routine separately.
+
+### For the lead: read again
+
+- Version 2 on s01-P6-1, s04-X22, sC-E5, sC-E6, sC-E7 and sC-E8. Solve all four wagon moves together, including a wrong fetch followed by the correct return.
+- Ledger for the lead. In u04-1, day 28, text entry The Striped Wagon, record A Closer Look as the guide title. Its description is checked against the side view in the guide. The separate front view hides the stripe. No ledger edits made.
+
+### Key lines
+
+Scanned all 95 non-day, non-key Markdown pieces for Key, Answer and Right answer lines. No matches in 83 blanks, four family notes, four openers or four records. Zero moved and zero teacher-only matches retained.
+
+### Course gate
+
+Before 0 failing lines. After 0 failing lines, 0 new failures. No baselined debt by rule. Intermediate flags for six word limits, three bare letters and four hand-back references were corrected. The final gate exited 0 with 11 new informational lines covering eight days, two records and one cover. Shared index-reports and plan-links exited nonzero on both runs. The gate did not verify printed page counts for day 28 or the shell cover. Timing is a paper calculation.

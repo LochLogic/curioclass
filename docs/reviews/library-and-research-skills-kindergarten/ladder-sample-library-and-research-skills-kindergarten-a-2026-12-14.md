@@ -81,3 +81,32 @@ Kindergarten starts the library sequence. All seven K progression rows have empt
 | 21 | 0 | 1 | 0 |
 | 26 | 0 | 3 | 0 |
 | **All** | **1** | **7** | **0** |
+
+## Fixes applied (2026-12-14)
+
+- Day 1 FIRM exit-goal, applied. Section 1.1 field 6 scheduled only two exit hearings. A point cannot distinguish a question from a report. Days 1 to 3 now use one minute to settle, six for the exit and two to file. After a 30-second reveal and think, allow 30 private turns of ten seconds including marks and movement, then 30 seconds for passes. The record separates reports, questions and passes. Keep the next-day return for all.
+- Day 26 SOFT exit-goal, applied. Each speaker marks and shows a duck detail, then conceals it. Listeners commit on clean copies before comparison. The teacher samples three speakers per pair wave or two per trio wave and compares all 30 matches. Trios use the preceding speaker. Original counts stand.
+- Day 14 SOFT rule4, left. New four-scene art and a different reconstruction task require a separate redesign of the untouched mid-year retry. Retain B and E in that review.
+- Day 26 SOFT rule4, applied. The shell writer is at left, the title centered and the illustrator at right. Read left to right in both rooms. Either part of Kim Kay works.
+- Day 1 SOFT timing, applied. Allow one minute to start and 30 visits of eight seconds to scribe brief wonders as children sketch. Hang one backing, read four and cover in the final 30 seconds of Partners.
+- Day 26 SOFT handoff, applied. The days.csv goal names “the pointing self-check on the group share” and unit field 7 asks for “one step they did well”. The practice prompt and key now ask for personal success. The next change keeps its own turn.
+- Day 7 SOFT rule4, left. A marked reverse turn would change an untouched care check, its setup and both readings. The current grip and gentle turn still measure care.
+- Day 21 SOFT other, applied. A remembered bend prompts a reread with the art covered. Use C only for Bo on the maker question and D for the title. The writer exit is unchanged.
+
+### For the lead: sweep
+
+- Section plan, field 6. Check unused oral exits for focus-pair sampling and points that cannot show a question. The same protocol affected days 2 and 3. Check that board timings allow a record for every child.
+- Section plan, field 3 and routines. Check listener retries for a recoverable speaker choice and cover sets for answer positions repeated across days.
+- Data. Check self-assessments against unit field 7 and attribution codes against what the child actually named.
+
+### For the lead: read again
+
+- Version 2 on s01-X1, s01-X2, s01-X3, s04-P21-2, s04-P26-1, s04-X26a, s04-X26b and s04-X26c. Read all three retries together. The fox answer and day 25 scores stand. No ledger change for these findings.
+
+### Key lines
+
+Scanned all 95 non-day, non-key Markdown pieces for Key, Answer and Right answer lines. No matches in 83 blanks, four family notes, four openers or four records. Zero moved and zero teacher-only matches retained.
+
+### Course gate
+
+Before 0 failing lines. After 0 failing lines, 0 new failures. No baselined debt by rule. Intermediate flags for six word limits, three bare letters and four hand-back references were corrected. The final gate exited 0 with 11 new informational lines covering eight days, two records and one cover. Shared index-reports and plan-links exited nonzero on both runs. The gate did not verify printed page counts for day 28 or the shell cover. Timing is a paper calculation.
