@@ -7,7 +7,9 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private revision folder
+# Revision folder
+
+Keep this folder private.
 
 Keep the lesson with both learner marks, tray record, menu and shift grid. Save each private step separately. Keep maps, job cards and notebook for reference.
 

@@ -7,7 +7,9 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private job study
+# Job study
+
+Keep this study private.
 
 Keep a running list across the map. Jobs open to anyone ___
 

@@ -7,7 +7,9 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private plan slip
+# Plan slip
+
+Keep this slip private.
 
 Cluster ___ Job ___
 
