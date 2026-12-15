@@ -15,7 +15,7 @@ Say first: "These outlines are drawn for our class from the real shapes of the l
 
 **Say:** Name each shape with a hand on it, then find the same land on the globe.
 
-## Card B: the blank card with lettered shapes (pairs work, day 17)
+## Card B: the blank card with lettered shapes (individual work, day 17)
 
 **Picture:** The same outline with the letters H, J, K, L, M, N, P in the seven shapes and no names. A north arrow in the top left. Seven name tags to cut out are on the blank sheet.
 
@@ -26,6 +26,10 @@ Say first: "These outlines are drawn for our class from the real shapes of the l
 ## Card D: two flat copies for the Pacific join (day 20)
 
 **Picture:** Two copies of Card A on separate sheets, each with the Pacific Ocean cut at its edge, so that taped edge to edge, the two copies show the Pacific as one water.
+
+## Clean copies for practice
+
+Use Card C for each day 18 practice map. For day 19 use Card A without letters or key. For day 20 keep the land blank and label the Pacific on both edges, Atlantic, Indian and Arctic only. For revisions on days 21 to 27 use clean unlabeled outlines with the arrow.
 
 ## Key (teacher)
 

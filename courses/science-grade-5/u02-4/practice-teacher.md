@@ -27,3 +27,19 @@ Look for: resource evidence located
 Less grass may mean less food for the named grass eater, with locator.
 
 Look for: one conditional supported link
+
+## s02-P32-2
+
+Dead material still contains matter. Decomposers use it; matter can return to the environment.
+
+## s02-P32-3
+
+The released gas moves from the organism into surrounding air.
+
+## s02-P33-3
+
+Decomposers return minerals to soil or water; dead matter does not vanish.
+
+## s02-P33-4
+
+Surrounding air.

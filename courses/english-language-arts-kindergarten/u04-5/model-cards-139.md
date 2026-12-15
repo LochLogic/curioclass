@@ -7,6 +7,8 @@ credit: ours
 ---
 # Model cards, day 139
 
+Use in response groups. Keep the retry source closed.
+
 The teacher shows a wrong answer beside a right one, on new cases. A puppet says the wrong one. Nothing here is an exit or end card.
 
 - Place and liking: puppet says "A bench." Teacher says "A bench. I like it by the fence."

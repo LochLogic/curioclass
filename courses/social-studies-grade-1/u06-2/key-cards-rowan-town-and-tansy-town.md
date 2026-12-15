@@ -11,4 +11,4 @@ Teacher only. Keep apart from cards-rowan-town-and-tansy-town.md; never hand to 
 
 ## Key
 
-Tansy Town: united by the same lane rule; different in foods. A child who says "united because I like markets" has made error G; a child who says the lane rule shows they are different has made error M. Frame: sheet-claim-frame-unit6.md.
+Check the independent claim first, then both partner explanations. Tansy Town: united by the same lane rule; different in foods. A child who says "united because I like markets" has made error G; a child who says the lane rule shows they are different has made error M. Frame: sheet-claim-frame-unit6.md.

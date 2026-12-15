@@ -7,7 +7,7 @@ credit: ours; sources 2G, 2H, 2I (read 2026-11-21)
 ---
 # Three real town and city forms (day 29)
 
-Maker, date and link are read aloud before each card.
+Read maker, date and link before each card. Everyone marks each decision body and daily leader. Use a personal copy for the role sort.
 
 ## Card 1: Boston, Massachusetts (mayor and council)
 

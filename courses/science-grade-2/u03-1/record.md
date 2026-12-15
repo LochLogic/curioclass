@@ -5,11 +5,25 @@ unit: 3.1
 version: draft, not yet taught
 credit: ours
 stretch: 3
-lookfors: 1=2;2=3;3=3;4=3;5=3;6=2;7=2;8=2;9=2;10=2;11=2;12=2;13=2;14=2;15=2
+lookfors: 1=1;2=1;3=1;4=1;5=1;6=1;7=1;8=1;9=2;10=2;11=2;12=2;13=2;14=1;15=1
 exitlooks: 27;28;29;30;31;32;33;34;35;38
 rows: 32
 ---
 
 # Unit 3 record sheet: our class list
 
-Write each child's name down the left. Each E column is one exit, with one tick for each look-for listed under the table: shown (S), shown with help (H) or not yet seen (N), and the error letter if a gap shows. Days 36 and 37 are the end of the unit: one cell for each look-for, scored 2 when shown on their own, 1 when shown with help, 0 when not yet seen. On day 36 mark live as each child works. Never write 0 for a part not yet taught. Put the date in any cell tried again on day 38. A child may pass and show an answer privately; leave the cell blank.
+Record every child. Use S for shown, H for shown with help and N for not yet seen. Write error letters separately. Collect each named card, keeping the arrows in place. Record both items on days 28, 31 and 34 separately. Keep day 35 cards until day 38. A child may respond privately.
+
+End 1 to 6 each count once. Record the proposal and action live, the rest from each child's work. End 7 and 8 count once each. End 9 to 13 each have a choice and an evidence cell. End 14 and 15 each count once. Only S earns one point. Keep the two totals out of six and fourteen unchanged. On day 38 record just the assigned retry, unscored. Note the hat explanation and any remaining need on the feedback form.
+
+| Day | Heard in discussion only, up to six names |
+| --- | --- |
+| 27 | ____________________________________________ |
+| 28 | ____________________________________________ |
+| 29 | ____________________________________________ |
+| 30 | ____________________________________________ |
+| 31 | ____________________________________________ |
+| 32 | ____________________________________________ |
+| 33 | ____________________________________________ |
+| 34 | ____________________________________________ |
+| 35 | ____________________________________________ |

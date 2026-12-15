@@ -126,34 +126,34 @@ from_day,to_day,what,where,minutes,error,note
 40,41,s04-E17 s04-E18,Reteach,1,F,a deed on the record or a say-so; item 4 group
 40,41,s04-E16,Reteach,1,O,mark the end of a term; item 4 group
 40,41,s04-E16b,Reteach,1,O,mark the end of a term; item 4 group
-44,45,s05-X44,Reopen,2,A,a tray of objects beside its drawing; say stands for
-44,45,s05-X44b,Reopen,0,A,a tray of objects beside its drawing; say stands for
-44,45,s05-X44,Reopen,1,N,the same cup from the side and from above
-44,45,s05-X44b,Reopen,0,N,the same cup from the side and from above
-45,46,s05-X45,Retrieval,1,B,"one shape, two keys; trace symbol to key"
-46,47,s05-X46,Retrieval,0,S,"small group; paired views again, from the written repair card"
-46,47,s05-X46,Retrieval,0,R,small group; sort made by people and already there
-47,48,s05-X47,Return,3,C,rotate a map; trace the indicator to the north wall sign
-47,48,"mini map, day 47",Return,1,,"the mini map with its direction word comes back; judged on three look-fors, not scored"
-48,49,s05-X48,Return,2,G,two city dots and a caption; place the star by the caption
-48,49,s05-X48b,Return,2,G,two city dots and a caption; place the star by the caption
-48,49,s05-X48,Return,0,L,small group in supported work; a city and a building in it
-48,49,s05-X48b,Return,0,L,small group in supported work; a city and a building in it
-49,50,s05-X49,Return,3,F,a map clue card joined to a record card
-49,50,s05-X49b,Return,0,H,small group in supported work; the oral summary beside the schematic
-49,50,s05-X49,Return,0,K,"small group in supported work; a clue first, then the reason"
-49,50,"talk, day 49",Return,0,M,small group in supported work; the nations' names and their own pages
-50,51,s05-X50,Reopen,3,Q,nested outline cards; the state card on the country card
-50,51,s05-X50,Reopen,1,D,a continent is a very large land area; our country is on one
-50,51,s05-X50,Reopen,1,E,"picture cards for river, lake and ocean"
-51,52,s05-X51,Return,2,J,where water is and whether to drink it
-51,52,s05-X51b,Return,0,J,where water is and whether to drink it
-51,52,s05-X51,Return,1,E,"river, lake, ocean and mountain cards"
-51,52,s05-X51b,Return,0,E,"river, lake, ocean and mountain cards"
-51,52,"label drawing, day 51",Return,1,,"the labeled drawing comes back; judged on three look-fors, not scored"
-52,53,s05-X52,Return,2,O,Pip's two-star map; one meaning for each symbol
-52,53,s05-X52,Return,1,P,the photograph beside the map
-52,53,day 52 practice map,Revise,5,O,each child revises the map from the written feedback; scored on day 54 as item 5
+44,45,s05-X44,warm-up,2,A,a tray of objects beside its drawing; say stands for
+44,45,s05-X44b,warm-up,0,A,a tray of objects beside its drawing; say stands for
+44,45,s05-X44,own,1,N,the same cup from the side and from above
+44,45,s05-X44b,own,0,N,the same cup from the side and from above
+45,46,s05-X45,warm-up,1,B,"one shape, two keys; trace symbol to key"
+46,47,s05-X46,own,1,S,"small group; paired views again, from the written repair card"
+46,47,s05-X46,own,1,R,small group; sort made by people and already there
+47,48,s05-X47,warm-up,3,C,rotate a map; trace the indicator to the north wall sign
+47,48,"mini map, day 47",warm-up,1,,"the mini map with its direction word comes back; judged on three look-fors, not scored"
+48,49,s05-X48,warm-up,2,G,two city dots and a caption; place the star by the caption
+48,49,s05-X48b,warm-up,0,G,two city dots and a caption; place the star by the caption
+48,49,s05-X48,own,2,L,small group during On your own; a city and a building in it
+48,49,s05-X48b,own,0,L,small group during On your own; a city and a building in it
+49,50,s05-X49,warm-up,3,F,a map clue card joined to a record card
+49,50,s05-X49b,own,3,H,small group during On your own; the oral summary beside the schematic (one combined three-minute group)
+49,50,s05-X49,own,0,K,"small group during On your own; a clue first, then the reason (one combined three-minute group)"
+49,50,"talk, day 49",own,0,M,small group during On your own; the nations' names and their own pages (one combined three-minute group)
+50,51,s05-X50,warm-up,3,Q,nested outline cards; the state card on the country card
+50,51,s05-X50,own,1,D,a continent is a very large land area; our country is on one
+50,51,s05-X50,own,1,E,"picture cards for river, lake and ocean"
+51,52,s05-X51,warm-up,2,J,where water is and whether to drink it
+51,52,s05-X51b,warm-up,0,J,where water is and whether to drink it
+51,52,s05-X51,own,1,E,"river, lake, ocean and mountain cards"
+51,52,s05-X51b,own,0,E,"river, lake, ocean and mountain cards"
+51,52,"label drawing, day 51",warm-up,1,,"the labeled drawing comes back; judged on three look-fors, not scored"
+52,53,s05-X52,warm-up,2,O,Pip's two-star map; one meaning for each symbol
+52,53,s05-X52,own,0,P,compare photo and map during the five-minute revision
+52,53,day 52 practice map,own,5,O,each child revises the map from the written feedback; scored on day 54 as item 5
 53,54,"day 52 map, revised",Item 5,3,O,handed in as the unit assessment's made-map items; scored after the feedback and revision
 53,55,s05-X53,Reteach,0,T,a claim paired with a source detail card
 53,55,s05-X53,Reteach,0,U,"two cards, harbor and capital"
@@ -163,32 +163,32 @@ from_day,to_day,what,where,minutes,error,note
 54,55,s05-E13 s05-E14 s05-E15 s05-E16,Reteach,1,G,item 4 group; a caption says where the government meets
 54,55,s05-E17 s05-E18 s05-E19,Reteach,1,O,item 5 group; one meaning for each symbol; P goes to the same group
 54,55,s05-E20 s05-E21,Reteach,1,T,item 6 group; a claim joined to a source detail
-56,57,s06-X56,Return,4,A,"section 6.1 plan: repair A at the whole class, one new street picture"
-56,57,s06-X56b,Return,0,A,"section 6.1 plan: repair A at the whole class, one new street picture"
-57,58,s06-X57,Return,3,H,read the speaker's words first; retry with a fresh greeting card
-57,58,s06-X57,Return,2,I,two bins; sort four new cards
-58,59,s06-X58,Return,5,B,"weather changes a coat, not a word; sort three new cards"
-59,60,s06-X59,Return,5,C,the Hazel Town cards again; a fresh town
-59,60,s06-X59b,Return,0,C,the Hazel Town cards again; a fresh town
-60,61,s06-X60,Return,2,F,a new calm line from the nation's page in our words
-60,61,s06-X60,Return,2,J,forced removal said plainly once; no picture
-60,61,s06-X60,Return,1,L,a new strip: what a count can show
-61,62,s06-X61,Return,3,G,"two new cards, a liking and a detail"
-61,62,s06-X61,Return,2,M,"a fresh card, a separate detail for each side"
-62,63,s06-X62,Return,5,D,find the detail behind a meaning; retry with a fresh symbol
-63,64,s06-X63,Return,5,K,a hope and not equal for all; sort three statements
-63,64,s06-X63b,Return,0,K,a hope and not equal for all; sort three statements
-64,65,s06-X64,Return,3,C,"belonging is shared country, not sameness"
-64,65,s06-X64,Return,2,E,the choice line; a fresh case with no words said
-65,66,s06-X65,Return,5,D,"say the words, find the detail, say what it expresses; retry with a taught phrase"
-66,68,s06-X66,Reteach,0,M,"item 6 group, from the written move card"
-66,68,s06-X66b,Reteach,0,M,"item 6 group, from the written move card"
-67,68,s06-E1 s06-E2 s06-E3,Reteach,2,A,item 1 group
-67,68,s06-E4 s06-E5,Reteach,2,B,item 2 group; I goes to the same group
-67,68,s06-E6 s06-E7 s06-E8 s06-E9,Reteach,2,D,item 3 group; K goes to the same group
-67,68,s06-E10 s06-E11,Reteach,2,C,item 4 group; E goes to the same group
-67,68,s06-E12 s06-E13,Reteach,1,E,item 5 group; D goes to the same group
-67,68,s06-E14 s06-E15 s06-E16,Reteach,1,G,item 6 group; C and M go to the same group
+56,57,s06-X56,warm-up,4,A,Contrast Ridge Town views. Use the same repair in a small group for a few.
+56,57,s06-X56b,warm-up,0,A,Contrast Ridge Town views. Use the same repair in a small group for a few.
+57,58,s06-X57,warm-up,3,H,Read the speaker before judging the Thistle Market bell.
+57,58,s06-X57,own,2,I,two bins; sort four new cards
+58,59,s06-X58,warm-up,3,B,"weather changes a coat, not a word; sort three new cards"
+59,60,s06-X59,warm-up,5,C,the Hazel Town cards again; a fresh town
+59,60,s06-X59b,warm-up,0,C,the Hazel Town cards again; a fresh town
+60,61,s06-X60,warm-up,2,F,a new calm line from the nation's page in our words
+60,61,s06-X60,own,2,J,forced removal said plainly once; no picture
+60,61,s06-X60,own,1,L,a new strip: what a count can show
+61,62,s06-X61,warm-up,3,G,"two new cards, a liking and a detail"
+61,62,s06-X61,own,2,M,"a fresh card, a separate detail for each side"
+62,63,s06-X62,warm-up,5,D,find the detail behind a meaning; retry with a fresh symbol
+63,64,s06-X63,warm-up,5,K,a hope and not equal for all; sort three statements
+63,64,s06-X63b,warm-up,0,K,a hope and not equal for all; sort three statements
+64,65,s06-X64,warm-up,3,C,"belonging is shared country, not sameness"
+64,65,s06-X64,own,2,E,the choice line; a fresh case with no words said
+65,66,s06-X65,warm-up,5,D,"say the words, find the detail, say what it expresses; retry with a taught phrase"
+66,68,s06-X66,Groups,0,M,Item 6 also takes error C and error G from the exit.
+66,68,s06-X66b,Groups,0,M,Item 6 also takes error C and error G from the exit.
+67,68,s06-E1 s06-E2 s06-E3 s06-E3b,Groups,2,A,item 1 group
+67,68,s06-E4 s06-E5,Groups,2,B,item 2 group; I goes to the same group
+67,68,s06-E6 s06-E7 s06-E8 s06-E9 s06-E6b,Groups,2,D,item 3 group; K goes to the same group
+67,68,s06-E10 s06-E11 s06-E10b,Groups,2,C,item 4 group; E goes to the same group
+67,68,s06-E12 s06-E13 s06-E13b,Groups,1,E,item 5 group; D goes to the same group
+67,68,s06-E14 s06-E15 s06-E16,Groups,1,G,item 6 group; C and M go to the same group
 69,70,s07-X69,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
 69,70,s07-X69b,Warm-up,5,A,"errors A, N, F: re-sort the three mats with a fresh trio, then a two-card sort of steps the law sets and ways to help"
 70,71,s07-X70,Warm-up,4,M,sort four question cards onto a fact we can look for and what someone likes
@@ -244,3 +244,12 @@ from_day,to_day,what,where,minutes,error,note
 18,19,s02-E5b,Groups,0,D,Return the lesson-source choice with item 5 and use the same match and reason repair.
 29,31,s03-X29,Groups,0,B,Use the same covered-name action as group two for item 2.
 29,31,s03-P29-3,Return,0,,Return the written task with its feedback in the minute already counted for the day 29 piece.
+51,52,s05-W51 s05-P51-2,warm-up,0,,Return with the labeled drawing.
+52,53,s05-P52-2,warm-up,0,,Return with the map and feedback for revision.
+57,58,s06-X57b,warm-up,0,H,Return the explanation with the mark. Use the same repair and record only evidence shown.
+58,59,s06-X58b,warm-up,0,B,Return the explanation with the mark. Use the same repair and record only evidence shown.
+60,61,s06-X60b,own,0,J,Return the explanation with the mark. Use the same repair and record only evidence shown.
+61,62,s06-X61b,own,0,M,Return the explanation with the mark. Use the same repair and record only evidence shown.
+62,63,s06-X62b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.
+64,65,s06-X64b,own,0,E,Return the explanation with the mark. Use the same repair and record only evidence shown.
+65,66,s06-X65b,warm-up,0,D,Return the explanation with the mark. Use the same repair and record only evidence shown.

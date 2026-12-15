@@ -6,6 +6,7 @@ stretch: 4
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket, 8 minutes. Collect a solution in the tray box from each child before giving feedback. Record sampled talk separately.
 ---
 # Day 72
 

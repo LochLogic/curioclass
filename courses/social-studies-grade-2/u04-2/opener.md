@@ -13,7 +13,13 @@ Six days, 52 to 57, of 34 to 36 minutes. The unit asks: why do countries need ea
 
 ## How the days run
 
-Each day opens with a repair, then a short teaching part, a part for the children to work with, the rotating six heard at the teacher's table, a question-board turn and a one-picture exit. Day 56 is a check: the packet is read aloud once, nothing is taught and there is no repair. The teacher reads every card, caption, story and prompt aloud. Children read labels of one to three words.
+Days 52 to 55 open with visible recall and at most one five-minute repair. Teach models a move. In Together scan every reason picture on day 52, map endpoint on 53, purchase and government count on 54 and guide credit on 55. Return to the picture, key, chart or credit for a miss and have everyone retry. Give each child their own sources. Pull one group during On your own. Partners compare evidence after individual work except on day 55, when spoken rehearsal leads into the written claim.
+
+Protect the last four minutes of day 54's independent work for the chart revision. On day 56 read the packet neutrally. All answer at once on individual papers. Use thirds only for collection. No repair or exit. On day 57 check each child's group signal against the marked need, start with the largest group and save the parallel cases for the individual task before reflection.
+
+Read all captions, directions and prompts aloud. Give children just the pictures and labels. Keep adult notes and keys separate. A missing picture can be sketched from its description before class. Copy the same features and key on each child's paper. Use enlarged or raised outlines, described pictures and pointing as needed.
+
+At Exit ticket give only today's card, one per child. It replaces the separate slip. Read one ask at a time. Children decide alone, show together and hold until you have scanned each row. Note errors before moving on. Collect every card. Budget 30 seconds per card after class, 15 minutes for 30. Allow a child to pass in public talk and show privately instead.
 
 ## The ideas, at an adult's level
 

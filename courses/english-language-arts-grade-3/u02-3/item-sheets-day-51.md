@@ -7,39 +7,29 @@ credit: ours
 ---
 # Item sheets, day 51
 
-Print three sheets, each on its own page. Silent, except the saved clip in 51A, which each child plays alone in turn. Print "invented for practice" in small letters at the foot of sheets 51B and 51C.
+Print three sheets, each on its own page. Work silently. The teacher checks the saved clips after class. Print "invented for practice" in small letters at the foot of sheets 51B and 51C.
 
 # Sheet 51A
 
-Use your saved clip and your drawn leaf.
-
-> Write one sentence that tells why you read Under the Leaf aloud.
+Write from memory. Keep your labeled display with this note.
 
 1. Write one sentence that tells why you read Under the Leaf aloud.
 
    ____________________________________________
 
-> Write one sentence that tells what happens in the scene you read.
-
 2. Write one sentence that tells what happens in the scene you read.
 
    ____________________________________________
 
-> Read the last two lines of Under the Leaf aloud in whole phrases.
-
-3. Read the last two lines of Under the Leaf aloud in whole phrases.
+3. The teacher listens for whole phrases on your saved clip.
 
    ____________________________________________
-
-> In your note, write one word you decoded, how the sentence checked it, and that you reread.
 
 4. In your note, write one word you decoded, how the sentence checked it, and that you reread.
 
    ____________________________________________
 
-> Point to the label on your drawn leaf that shows where the frog waits.
-
-5. Point to the label on your drawn leaf that shows where the frog waits.
+5. Draw and label the waiting place during folder time.
 
    ____________________________________________
 

@@ -9,11 +9,15 @@ credit: ours
 
 ## What the section does
 
-Five days of 40 minutes. Day 44 gathers evidence: pairs choose two records from the unit's folder that answer a supporting question, and each child fills the inquiry record (a supporting question, a record and its answer, and the link). Day 45 writes and shares one claim on the frame, naming the Local Government Record and the Class Decision Record with a detail from each. Day 46 revises eight records after written cues. Day 47 is the end-of-unit assessment. Day 48 responds with four grouped reteaches and a fresh redo, then gives unit 3's readiness check.
+Five days of 40 minutes. Day 44 gathers evidence: each child chooses two records from the unit's folder that answer a supporting question, and each child fills the inquiry record (a supporting question, a record and its answer, and the link). Day 45 writes and shares one claim on the frame, naming the Local Government Record and the Class Decision Record with a detail from each. Day 46 revises eight records after written cues. Day 47 is the end-of-unit assessment. Day 48 responds with four grouped reteaches and a fresh redo, then gives unit 3's readiness check.
 
 ## How the days run
 
-Day 44 and 45 open with a five-minute return and repair; the exits are in cards-exits-44-46.md. Day 46 reads the cues, revises records for twenty-five minutes (a record with all looks present is checked, not rewritten), then a retrieval and repair, then an exit. Day 47: the packet (5 minutes), eight unaided prompts (30 minutes), reread and hand in (5 minutes). Day 48: feedback (5), grouped reteach (20), fresh redo (5), unit 3's readiness check (10).
+Each teaching day starts with visible recall. Check every response before moving on. Model a missed step again and have everyone retry. Use the Warm-up for one repair of up to five minutes. Gather the children who need more help during On your own.
+
+Check every child's two Brindle source marks on day 44 and evidence words on day 45. Each child drafts alone before partner feedback. On day 46 use the five minutes of feedback to address titles or likings. Scan every revision mark during three minutes of retrieval. Protect 25 minutes for revisions, then use five more minutes for retrieval and two for the exit. Day 47 uses five minutes for the packet, thirty for unaided work and five to finish. Day 48 gives five for feedback and sorting, twenty for reteaching including five alone, five for the fresh redo and ten for readiness.
+
+Use a quarter slip each day. Keep the assessment and redo cases separate. Release only the current case at the exit. Everyone answers independently. Collect every response, including any Exit box. Allow about 15 minutes after class for 30 sets of exit responses.
 
 ## The ideas, at an adult's level
 

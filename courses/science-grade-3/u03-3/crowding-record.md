@@ -8,7 +8,7 @@ credit: ours
 
 # Supplied crowding record (day 49)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 A supplied record. It is not our class pots. Say so aloud. Same plant kind, same water, same light, same soil. Only the number of plants in the pot was changed.
 
@@ -18,7 +18,7 @@ A supplied record. It is not our class pots. Say so aloud. Same plant kind, same
 | 17 | 6 centimeters | 5 centimeters |
 | 24 | 12 centimeters | 8 centimeters |
 
-Which statement does the record support?
+Show your verdict and a pair of readings. Compare with your own graphs afterward.
 
 - Crowding made a difference.
 - Crowding made no difference.

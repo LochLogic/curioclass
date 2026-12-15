@@ -18,9 +18,11 @@ Print the section's shared sheets, current exits-27-31.md when present, teacher-
 
 ## Running the section
 
-Teach roles and exchange meanings on day 28 before application on 29. Six 90-second display turns plus setup fit twelve minutes. Pairs take concurrent turns. Individual paper records distinguish visible observations from source mechanisms. On day 31 teach milliliters and the scale interval using the separate 15 mL illustration. Six-minute prediction panels replace the absent simulation. Route E31 to day 32 in ten minutes.
+Day 27 checks a visible twig notice before the location sort. On day 28 distinguish the jar view from a supplied feeding record. Teach organism roles before day 29 uses the class table to explain destinations. Give each table a 90-second display turn on days 28 and 30. Keep inferred returns off the observation line.
 
-Every student may pass in public talk. Hear rotating six and mark who, with paper evidence from everyone. Planned-only prerequisite records are not proof of completed teaching; supply direct illustrated explanations. Read records aloud before independent reading. Student pages stay within 350 words, with plain printed stems and 15-word sentences.
+Day 30 checks the origin of each image. On day 31 scan the 15 mL readings and intervals before showing both closed displays. Children tag one component independently before six minutes of paper predictions. Send E31 to day 32 for two five-minute moves.
+
+On each teaching day, scan every child's retrieval and check every response together before releasing the class. Repeat a missed distinction with its source. Allow one five-minute repair in Warm-up. During On your own meet the group selected from the last exit. Give the same contrast on paper if more children need it. Public talk is optional. Record speakers separately. Give each child four minutes alone on the covered slip and collect all thirty before cleanup.
 
 ## Safety and alternatives
 

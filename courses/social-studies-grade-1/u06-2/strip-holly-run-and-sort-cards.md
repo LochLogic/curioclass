@@ -15,8 +15,8 @@ A row of ten squares. Three are shaded gray, seven are not. Label above: "Holly 
 
 ## Five sort cards
 
-A language (two speech bubbles); a birthplace (a pin on a small map); a belief ("what a person thinks is true about important things", a thought bubble); a tradition (a table with a shared dish, said to be made up); the nation's language department (a desk with a book). Pairs sort into two bins: "can a number show it?" and "needs an account". Key: a language and a birthplace can be counted (a number can show it); a belief, a tradition and the nation's language department need an account, told by the people themselves. Pip says error L ("The strip tells what each neighbor believes") and is corrected.
+A language (two speech bubbles); a birthplace (a pin on a small map); a belief ("what a person thinks is true about important things", a thought bubble); a tradition (a table with a shared dish, said to be made up); the nation's language department (a desk with a book). After the independent count, pairs sort what these strips tell into two bins: "can a number show it?" and "needs an account". Key: a language and a birthplace can be counted (a number can show it); a belief, a tradition and the nation's language department need an account, told by the people themselves. Pip says error L ("The strip tells what each neighbor believes") and is corrected.
 
-## Pairs' strip
+## Individual strip
 
-A second new strip for "Dell Run", invented: five squares shaded, five not, labeled "neighbors born in another town". Pairs count aloud and say "some" or "many". Five is more than three, so "many".
+A second new strip for "Dell Run", invented: five squares shaded, five not, labeled "neighbors born in another town". Each child marks the count before partners compare. Read aloud "some" or "many". Five is more than three, so "many".

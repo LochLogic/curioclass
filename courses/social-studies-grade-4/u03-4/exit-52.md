@@ -5,7 +5,7 @@ unit: 3.4
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
-teacher_note: Half-sheet master. Print two copies per US Letter sheet at actual size. Keep covered until the independent exit. Keep the teacher key separate.
+teacher_note: Use this complete half-sheet master only. Keep it covered through practice. Give each child one copy for five minutes of independent work. Collect all thirty and mark afterward with the separate key.
 ---
 # Day 52 exit ticket
 

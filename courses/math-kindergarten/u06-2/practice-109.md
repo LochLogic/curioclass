@@ -5,6 +5,7 @@ unit: 6.2
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Check the second frame. If the full group shrinks to one, have everyone touch its cells again.
 ---
 # Practice 109
 

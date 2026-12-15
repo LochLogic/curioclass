@@ -12,6 +12,8 @@ Teacher only. Keep separate from child pages.
 
 One scale: shown; shown with help; not yet seen. Record access separately from content help. Leave unobserved cells blank; never average labels.
 
+Check K42-1, K43-1 and both preplaced readings P44-1 and P44-2 before release. Keep X42 unscored. Use X42b for the writer's need. Read all thirty independent tickets after class. Partner turns are optional talk.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 42

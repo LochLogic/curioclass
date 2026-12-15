@@ -44,44 +44,44 @@ from_day,to_day,what,where,minutes,error,note
 2,3,s01-X2a s01-X2b,Warm-up,0,,Return teacher feedback for all 30 children; repair time is counted in the separate error routes.
 3,4,s01-X3a s01-X3b,Warm-up,0,,Return teacher feedback for all 30 children; repair time is counted in the separate error routes.
 4,5,s01-P4-1 s01-P4-2 s01-P4-3,Warm-up,0,,Return the student page with its Exit box; practice is not scored.
-18,19,s02-X18,Evidence,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-19,20,s02-X19,Return,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-19,20,s02-X19,Return,5,C,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-20,21,s02-X20,Return,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-20,21,s02-X20,Return,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-21,22,s02-X21,Return,5,B,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-21,22,s02-X21,Return,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-22,23,s02-X22,Return,5,,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case. Shared A/C move, not ten minutes."
-22,23,s02-X22,Return,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-23,24,s02-X23,Return,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-23,24,s02-X23,Return,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-24,25,s02-X24,Return,5,B,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-24,25,s02-X24,Return,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-25,26,s02-X25,Return,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-26,27,s02-X26,Return,5,,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case. Shared A/B move."
-27,28,s02-X27,Return,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-28,29,s02-X28,Return,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-29,30,s02-X29,Return,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-29,30,s02-X29,Return,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-30,31,s02-X30,Return,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-30,31,s02-X30,Return,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-31,32,s02-X31,Return,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-31,32,s02-X31,Return,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-32,33,s02-X32,Return,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-32,33,s02-X32,Return,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-33,34,s02-X33,Return,5,K,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-34,35,s02-X34,Return,5,H,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-35,36,s02-X35,Return,5,G,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-36,37,s02-X36,Return,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-36,37,s02-X36,Return,5,F,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-36,37,s02-X36,Return,5,G,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-37,38,s02-X37,Return,5,A,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
-37,38,s02-X37,Return,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+18,19,s02-X18,Warm-up,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+19,20,s02-X19,Warm-up,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+19,20,s02-X19,On your own,5,C,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+20,21,s02-X20,Warm-up,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+20,21,s02-X20,On your own,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+21,22,s02-X21,Warm-up,5,B,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+21,22,s02-X21,On your own,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+22,23,s02-X22,Warm-up,5,,One shared A/C contrast for three minutes followed by two minutes for individual corrections.
+22,23,s02-X22,On your own,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+23,24,s02-X23,Warm-up,5,J,"Return the paper. Contrast for two minutes, point individually for two and check all at once for one. Keep the model unchanged."
+23,24,s02-X23,On your own,5,I,"Return the paper. Contrast for two minutes, point individually for two and check all at once for one. Keep the model unchanged."
+24,25,s02-X24,Warm-up,5,B,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+24,25,s02-X24,On your own,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+25,26,s02-X25,Warm-up,5,I,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+26,27,s02-X26,Warm-up,5,,One shared A/B contrast for three minutes followed by two minutes for individual corrections.
+27,28,s02-X27,Warm-up,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+28,29,s02-X28,Warm-up,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+29,30,s02-X29,Warm-up,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+29,30,s02-X29,On your own,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+30,31,s02-X30,Warm-up,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+30,31,s02-X30,On your own,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+31,32,s02-X31,Warm-up,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+31,32,s02-X31,On your own,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+32,33,s02-X32,Warm-up,5,E,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+32,33,s02-X32,On your own,5,J,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+33,34,s02-X33,Warm-up,5,K,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+34,35,s02-X34,Warm-up,5,H,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+35,36,s02-X35,Warm-up,5,G,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+36,37,s02-X36,Warm-up,5,D,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+36,37,s02-X36,On your own,5,F,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+36,37,s02-X36,On your own,5,G,"All papers returned. Two-minute familiar component contrast, two-minute individual correction, one-minute collection. No held case."
+37,38,s02-X37,Warm-up,5,A,"Return the paper. Contrast for two minutes, point individually for two and check all at once for one. Keep the model unchanged."
+37,38,s02-X37,On your own,5,E,"Return the paper. Contrast for two minutes, point individually for two and check all at once for one. Keep the model unchanged."
 38,41,s02-X38,Private,2,,Return E38 with private route feedback. No return on days 39/40.
 39,41,s02-E1,Private,1,,Original component points; same five-minute Private feedback allocation.
 40,41,s02-E2 s02-E3,Private,2,,Return original component points; all four papers share five minutes.
-38,41,E38 and assessment targeted component corrections,Return,20,,Four five-minute rounds; at most one letter move per child per round. Whole-class move replaces a round. Retain extra unresolved gaps.
-18,19,s02-P18-1 s02-P18-2,Observe,1,,Return descriptive paper feedback on every individual component response inside this part. Optional rotating-six hearing samples public talk only.
+38,41,E38 and assessment targeted component corrections,Return,20,,Four five-minute rounds. Teacher takes the largest group. A class contrast replaces the group contrast for a widespread error. Keep unresolved gaps on file.
+18,19,s02-P18-1 s02-P18-2,On your own,1,,Return descriptive paper feedback on every individual component response inside this part. Optional rotating-six hearing samples public talk only.
 19,20,s02-P19-1 s02-P19-2 s02-P19-3,Height,2,,Return descriptive paper feedback on every individual component response inside this part. Optional rotating-six hearing samples public talk only.
 20,21,s02-P20-1 s02-P20-2,Single-study,2,,Return descriptive paper feedback on every individual component response inside this part. Optional rotating-six hearing samples public talk only.
 21,22,s02-P21-1 s02-P21-2 s02-P21-3,Evidence,2,,Return descriptive paper feedback on every individual component response inside this part. Optional rotating-six hearing samples public talk only.
@@ -102,37 +102,37 @@ from_day,to_day,what,where,minutes,error,note
 36,37,s02-P36-1 s02-P36-2,Separate,1,,Return descriptive paper feedback on every individual component response inside this part. Optional rotating-six hearing samples public talk only.
 37,38,s02-P37-1 s02-P37-2 s02-P37-6,Accuracy,1,,Return descriptive paper feedback on every individual component response inside this part. Optional rotating-six hearing samples public talk only.
 38,41,s02-P38-1 s02-P38-2 s02-P38-3,Reflection,1,,Return checklist feedback and any recorded oral/pointing evidence in the same minute; absence stays blank.
-32,33,s02-P32-2 s02-P32-3,Return,0,,Return descriptive correction-strip feedback with the exit in the existing repair slot; no separate repair task or additional minutes.
-33,34,s02-P33-3 s02-P33-4,Return,0,,Return descriptive correction-strip feedback with the exit in the existing repair slot; no separate repair task or additional minutes.
-34,35,s02-P34-2,Return,0,,Return correction feedback with exit in existing repair time; no added repair task.
-35,36,s02-P35-3,Return,0,,Return correction feedback with exit in existing repair time; no added repair task.
-36,37,s02-P36-3,Return,0,,Return correction feedback with exit in existing repair time; no added repair task.
-37,38,s02-P37-3 s02-P37-4 s02-P37-5,Return,0,,Return correction feedback with exit in existing repair time; no added repair task.
+32,33,s02-P32-2 s02-P32-3,Warm-up,0,,Return descriptive correction-strip feedback with the exit in the existing repair slot; no separate repair task or additional minutes.
+33,34,s02-P33-3 s02-P33-4,Warm-up,0,,Return descriptive correction-strip feedback with the exit in the existing repair slot; no separate repair task or additional minutes.
+34,35,s02-P34-2,Warm-up,0,,Return correction feedback with exit in existing repair time; no added repair task.
+35,36,s02-P35-3,Warm-up,0,,Return correction feedback with exit in existing repair time; no added repair task.
+36,37,s02-P36-3,Warm-up,0,,Return correction feedback with exit in existing repair time; no added repair task.
+37,38,s02-P37-3 s02-P37-4 s02-P37-5,Warm-up,0,,Return correction feedback with exit in existing repair time; no added repair task.
 42,44,c1-E42a c1-E42b c1-E42c c1-E42d,Private feedback,2,,Return original marked paper with one private next step. Preserve original evidence. Two returns fit the five-minute feedback part.
 43,44,c1-E43a c1-E43b c1-E43c,Private feedback,2,,Return original marked paper with one private next step. Preserve original evidence. Two returns fit the five-minute feedback part.
-44,46,c1-R44a,Properties repair,10,,Diagnostic readiness row and written next step. Slot already allocated in s03; properties and purpose separate on day 46; change on day 52. Unwritten receiving days remain runner handoffs.
-44,46,c1-R44b,Purpose repair,10,,Diagnostic readiness row and written next step. Slot already allocated in s03; properties and purpose separate on day 46; change on day 52. Unwritten receiving days remain runner handoffs.
-44,52,c1-R44c,Change repair,10,,Diagnostic readiness row and written next step. Slot already allocated in s03; properties and purpose separate on day 46; change on day 52. Unwritten receiving days remain runner handoffs.
-45,46,s03-X45,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-45,46,s03-X45,Return and repair,5,B,B: Locate the standard unit beside one complete reading. Whole-class version replaces the group move; no added minutes.
-46,47,s03-X46,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-47,48,s03-X47,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-47,48,s03-X47,Return and repair,5,B,B: Locate the standard unit beside one complete reading. Whole-class version replaces the group move; no added minutes.
-48,49,s03-X48,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-48,49,s03-X48,Return and repair,5,C,C: Locate contrasting known steel and copper magnet observations. Whole-class version replaces the group move; no added minutes.
-49,50,s03-X49,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-49,50,s03-X49,Return and repair,5,D,D: Locate scratch results separately from a labeled length. Whole-class version replaces the group move; no added minutes.
-50,51,s03-X50,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-51,52,s03-X51,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-52,53,s03-X52,Return and repair,5,F,F: Locate retained unseen material in a familiar diagram. Whole-class version replaces the group move; no added minutes.
-52,53,s03-X52,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-53,54,s03-X53,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-54,55,s03-X54,Return and repair,5,G,G: Locate a recorded source of introduced air. Whole-class version replaces the group move; no added minutes.
-55,56,s03-X55,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-55,56,s03-X55,Return and repair,5,E,E: Locate one starting/resulting property comparison. Whole-class version replaces the group move; no added minutes.
-56,57,s03-X56,Return and repair,5,F,F: Locate retained unseen material in a familiar diagram. Whole-class version replaces the group move; no added minutes.
-56,57,s03-X56,Return and repair,5,H,H: Locate what one separation method cannot establish. Whole-class version replaces the group move; no added minutes.
-57,58,s03-X57,Return and repair,5,G,G: Locate a recorded source of introduced air. Whole-class version replaces the group move; no added minutes.
+44,46,c1-R44a,own,10,,"First readiness group, two properties and a fresh sort."
+44,46,c1-R44b,own,10,,"Second readiness group, equal drops and fresh choice."
+44,52,c1-R44c,own,10,,"Change readiness group, return arrows and fresh wax."
+45,46,s03-X45,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+45,46,s03-X45,own,5,B,B: Locate the standard unit beside one complete reading. Meet the flagged group while others record independently.
+46,47,s03-X46,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+47,48,s03-X47,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+47,48,s03-X47,own,5,B,B: Locate the standard unit beside one complete reading. Meet the flagged group while others record independently.
+48,49,s03-X48,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+48,49,s03-X48,own,5,C,C: Locate contrasting known steel and copper magnet observations. Meet the flagged group while others record independently.
+49,50,s03-X49,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+49,50,s03-X49,own,5,D,D: Locate scratch results separately from a labeled length. Meet the flagged group while others record independently.
+50,51,s03-X50,warm-up,5,I,I: Locate the fixed condition in a familiar valid comparison. Scan every response during retrieval.
+51,52,s03-X51,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+52,53,s03-X52,warm-up,5,F,F: Locate retained unseen material in a familiar diagram. Scan every response during retrieval.
+52,53,s03-X52,own,5,I,I: Locate the fixed condition in a familiar valid comparison. Meet the flagged group while others record independently.
+53,54,s03-X53,warm-up,5,I,I: Locate the fixed condition in a familiar valid comparison. Scan every response during retrieval.
+54,55,s03-X54,warm-up,5,G,G: Locate a recorded source of introduced air. Scan every response during retrieval.
+55,56,s03-X55,warm-up,5,I,I: Locate the fixed condition in a familiar valid comparison. Scan every response during retrieval.
+55,56,s03-X55,own,5,E,E: Locate one starting/resulting property comparison. Meet the flagged group while others record independently.
+56,57,s03-X56,warm-up,5,F,F: Locate retained unseen material in a familiar diagram. Scan every response during retrieval.
+56,57,s03-X56,own,5,H,H: Locate what one separation method cannot establish. Meet the flagged group while others record independently.
+57,58,s03-X57,warm-up,5,G,G: Locate a recorded source of introduced air. Scan every response during retrieval.
 58,61,s03-X58,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
 58,61,s03-X58,Return and repair,5,H,H: Locate what one separation method cannot establish. Whole-class version replaces the group move; no added minutes.
 59,61,s03-E1 s03-E2P s03-E2M s03-E2R s03-E2L,Private feedback,2,,Return original points and component notes together. Prioritize repairs in four rounds total including E58; never promise a round for every item.

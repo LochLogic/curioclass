@@ -9,7 +9,7 @@ credit: ours
 
 Name ______________________
 
-A country card goes in each box.
+Sort alone. Draw a sign for each match. Compare after you finish.
 
 | People | Land and borders | History |
 |---|---|---|

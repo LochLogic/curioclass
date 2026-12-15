@@ -13,7 +13,7 @@ Say aloud first: "These cards are practice. Saying or singing is a choice." Plai
 
 Bin one, "the record says": what the thing is. Bin two, "people say": a meaning people give it. Say both for each symbol, in one breath.
 
-## Nine cards for pairs
+## Nine cards per child
 
 Three symbol cards and six statement cards, read aloud. Pairs do not match symbols to meaning pictures: they sort statements into the two bins and point to the part of the symbol that the record tells about.
 
@@ -27,7 +27,7 @@ Three symbol cards and six statement cards, read aloud. Pairs do not match symbo
 8. **Statement, people say:** "Some people say it looks grand."
 9. **Statement, record:** "An olive branch, for peace."
 
-Each pair sorts the statements into the two bins and points to the part of each symbol that the record tells about: the stars; the olive branch; the building's front door and flag. Turns: about 3 minutes for three symbols.
+Keep the bin labels off the student cards. Guide the class with signals for stars, strength and the branch, scanning each. After each child draws a meaning and detail alone, each pair sorts the statements into the two bins and points to the part of each symbol that the record tells about: the stars; the olive branch; the building's front door and flag. Turns: about 3 minutes for three symbols.
 
 ## A short line
 
