@@ -13,7 +13,15 @@ For five days the class reads and rereads *The Mark in the Stone*, an invented s
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a short opening repair, the day's words, a reading, a model, pair work and a five-minute exit. The foundations block holds a repair, new work on r-controlled vowels (ar, or, er, ir, ur), the cycle 6 reader *The Park Cart*, a 37-minute rotation of three stations (tiles, sort, reread) and a close. Day 37 ends with a 15-minute written check. Every exit is one card you read aloud twice and one ask. The child answers aloud; you hear the day's rotating six and the rest tell a partner. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 33.** The chart and the story. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 34.** What starts. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 35.** Mary's discoveries. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 36.** An answer and a limit. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 37.** Sentence or smaller word. Collect one named ticket per child and mark each answer separately. Keep the four spellings separate from practice. Check each final letter build.
 
 ## The ideas, at an adult's level
 

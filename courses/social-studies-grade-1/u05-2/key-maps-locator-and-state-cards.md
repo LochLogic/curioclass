@@ -17,7 +17,7 @@ Teacher only. Keep apart from maps-locator-and-state-cards.md; never hand to chi
 
 ### Our state outline card
 
-**Teacher key.** The star is the capital. Pairs put a token on the capital and say "___ is the capital because the state's government meets there." One direction word from the indicator: "The capital is ___ of the other city," with the pair chosen on the real card at production.
+**Teacher key.** The star is the capital. Each child marks the capital, labels a city independently and then pairs put a token on the capital and say "___ is the capital because the state's government meets there." One direction word from the indicator: "The capital is ___ of the other city," with the pair chosen on the real card at production.
 
 ### Two example state cards
 

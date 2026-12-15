@@ -16,10 +16,10 @@ so ______.
 
 What is not shown: ______.
 
-Check with a partner. Mark a tick for each:
+Write alone. On day 52 exchange sheets afterward. Tick each part you find.
 
 - Claim: names a trait and its surroundings.
-- Evidence: a record that changes one thing.
+- Evidence: an observation from the record. For pots, check what changed and what stayed fixed.
 - Reason: says why the evidence supports the claim.
 - Not shown: says what the record does not show.
 

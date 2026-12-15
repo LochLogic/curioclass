@@ -7,9 +7,9 @@ credit: Reported in a Ghanaian newspaper, 24 June 2023, in our own words, not qu
 ---
 # Techiman Traders Record, reported in a Ghanaian newspaper, 24 June 2023
 
-Our own words, not quoted. Teacher reads each chunk aloud once. These are two chunks of one report; the facts on how the market began and who runs it are held back for day 67.
+Our own words, not quoted. Follow each part on your own copy. Mark the speaker and a detail each time.
 
-Techiman is a market in Ghana where many traders sell.
+Techiman is a town in Ghana with a busy market.
 
 ## Chunk 1
 
@@ -21,6 +21,6 @@ A man named Kusi Appiah thinks it is one of the best markets in the region. He s
 
 The report names two people. Not every trader is said to agree.
 
-## Day 63 prompts
+## On your own
 
-Name one thing a country report tells you about a place. Who is named, and what do they do? The Record shows ____, so ____. It does not say ____.
+Use both parts for your page. Check your evidence with a partner after writing.

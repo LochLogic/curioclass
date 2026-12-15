@@ -10,6 +10,8 @@ credit: All ours.
 
 Teacher only. Before class keep this page private. Use shown, shown with help, not yet seen. Use a letter only for the action you see. Describe any other mismatch in words. Accept pointing, signing and directed marks. Never take silence alone as a math error.
 
+During Together check every paper before giving the next cue. Use the day’s correction and scan the retry. On teaching days collect the single half slip from all thirty children. Record the six private samples only as talk.
+
 ## Day 87
 
 Give the Two groups half slip at exit. Read “Invented for practice. Here are two copies of the same group.” Read every printed label or card in order. Then use the exact question below.
@@ -68,7 +70,7 @@ Complete the missing part of this six-square record.
 
 Two squares assigned left, four visibly unassigned; finish adult-started record.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Two/four.
 
@@ -268,7 +270,7 @@ Complete this supplied six-piece train record.
 
 **Key** Four in the second part, two in the first.
 
-Teacher separates the six-piece train at its supplied two/four joint and supplies the first count. Children complete the missing second count on an already separated record. No independent snap choice or prediction; paper strips replace cubes. Use within the existing seven Teaching first minutes, then rehearse day 89.
+Teacher separates the six-piece train at its supplied two/four joint and supplies the first count. Children complete the missing second count on an already separated record. No independent snap choice or prediction; paper strips replace cubes. Use in Together after the sign check. Rehearse again on day 89.
 
 Shown: Four marks in the missing-count box.
 
@@ -335,7 +337,7 @@ Complete the missing square count in this six-piece design.
 
 Six-piece design: two triangles, four squares; triangle count supplied. Count pieces, not area.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Four squares counted.
 
@@ -541,7 +543,7 @@ Complete this already separated six-piece record.
 
 Already separated two/four groups; missing right count, no fresh train boundary.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Two/four.
 
@@ -667,7 +669,7 @@ Show two parts of these ten loose pieces.
 
 **Key** Any two disjoint parts using all 10 pieces; for example 4 and 6. An empty part is valid.
 
-Child-led construction on two plain mats: the child chooses a split of 10 large paper key shapes or square stand-ins, then keeps one small sketch in the blank mat boxes. No second split is requested. Four minutes replace correction time: two 45-second partner turns, two minutes handling/checking, thirty seconds sketch. The teacher checks the paper after class and returns it with the next exit packet. Reuse this same practice row when the later section block calls for the same total; a new optional example split is not another assessment. Never use the independent dot-strip, story or train evidence layouts.
+Child-led construction on two plain mats: the child chooses a split of 10 large paper key shapes or square stand-ins, then keeps one small sketch in the blank mat boxes. No second split is requested. Allow two 45-second partner turns, two minutes to build and check and 30 seconds to sketch. On days 100 to 102 use two volunteer demonstrations instead of partner turns. All children show their own split. The teacher checks the paper after class and returns it with the next exit packet. Reuse this same practice row when the later section block calls for the same total; a new optional example split is not another assessment. Never use the independent dot-strip, story or train evidence layouts.
 
 Shown: 4/6, every piece in one part and whole 10.
 
@@ -705,7 +707,7 @@ Finish the next split after one square moves to the first part.
 
 Adult-started one/five, next left part two supplied; one piece moves from five-part. No unordered selection array.
 
-Concurrent paper in connected work; teacher circulates, no thirty-child oral round.
+On your own. Every child marks the supplied record independently. Check paper separately from talk.
 
 Shown: Two/four after one moves.
 

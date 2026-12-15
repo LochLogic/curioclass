@@ -13,12 +13,14 @@ Four days, 30 to 33, of 36 to 38 minutes. The unit asks: should people change th
 
 ## How the days run
 
-Each day opens with a repair or a retrieval, then a short teaching part, a part for the children to work with, the day's rotating six heard at the teacher's table, and a one-picture exit. Day 33 adds a calm opening and a calm close, and no child tells a story of their own.
+Everyone retrieves by tracing or signaling. Model one source. In Together scan each child's mark, sort or pointing response before the next. Check the road and land changes on day 30, the two uses of posts on day 31, near and far on day 32 and effects on people and help on day 33. Reread a missed clue and check again. Give each child a source and ten minutes to work alone before partners compare. Offer a quiet helper task on day 33. Finish with every child's own card and follow-up.
+
+Read captions, labels and prompts aloud. Keep keys separate. Print one source set and one exit set per child for the day. Read each exit prompt once. Keep later cases covered. Collect the cards with the slips. Record each part separately. Pointing and quiet responses count. If more than a third miss a part, use the next teaching Warm-up for one repair. Take smaller gaps during On your own.
 
 ## The ideas, at an adult's level
 
 - **Adapt** means change what we do, wear or build to fit a place. **Change the land** means reshape land or water. A house raised on posts is both: people fit the water and put something new on the land.
-- **A reason to settle** is something a place gives: water, food, a way for boats, a road through the mountains. A pretty view is not a reason.
+- **A reason to settle** is something a place gives: water, food, a way for boats, a road through the mountains. A view alone does not show how the place supports daily needs.
 - **A place offers possibilities.** It does not decide what every person there does.
 - **Naming a thing does not explain it.** "The dam" names it; "the dam holds back river water and makes a lake" says what changed.
 - **Every community gets some things from near and some from far.** No kind of community is ranked above another.
@@ -31,3 +33,7 @@ Pip says each wrong idea once and the right idea is said beside it: people live 
 ## Supplies for the section
 
 The Terraced Field drawing and the raised-house drawing, the Marlow and Gap Town maps, five Changing Land Cards, four Place Cards, four community cards, the Flood Card, Recovery Card 1, the earthquake and hurricane cards, the repair cards, the exit cards, the practice explanation sheet, the record sheet and the question board. The teacher says aloud that every place and child on a card marked "invented for practice" is made up. Every real line on a card names its page, its date and its link, and the page itself is not copied.
+
+## Practice checks
+
+Picture matches in order are Marlow, Marlow, Gap Town, Terrace, Dam and none. Pip must move the porch to adapt and the tunnel to change. Water is near and rice far. The farm has fields and the city has close homes. On the flood sources look for a change to a person's day and help such as volunteers clearing debris.

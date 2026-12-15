@@ -11,11 +11,11 @@ Invented for practice where marked.
 
 ## Eastside Bank (made up)
 
-A bank keeps savings safe and lends. It normally pays interest on savings.
+A bank keeps savings safe and lends. It may pay interest on savings.
 
 ## Riverbend Credit Union (made up)
 
-A credit union is owned by its members. Members elect its board. One member's savings becomes another member's loan.
+A credit union is owned by its members. Members elect its board. Members can save and borrow there.
 
 ## Shore Insurance (made up)
 
@@ -25,6 +25,6 @@ Many people pay a little into a shared fund. The fund pays for the losses an agr
 
 The agreement lists a storm-damaged window only. An ordinary repair is not listed. Insurance is not a savings jar.
 
-## Need cards for the pairs
+## Six needs
 
-Six need cards (made up), two for each place: Pat wants to keep wages safe until they are needed. A workers' club owns a shared fund and its members borrow from it. A shop owner wants help if a flood spoils stock. Sam wants to borrow money from a bank to fix a van. The members of a teachers' group save together in a place they own and elect its board. A farmer pays a little each month so a listed loss, a tree falling on the barn, will be paid. Match each need to a bank, a credit union or insurance, and say what it does. Teacher only: bank, Pat and Sam; credit union, the workers' club and the teachers' group; insurance, the shop owner and the farmer.
+Use the six needs on your page. Match them alone, then check the clues with a partner.

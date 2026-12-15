@@ -17,6 +17,8 @@ No heating occurs in class. The teacher supplies the matching dried dish.
 
 [[s03-P56]]
 
+Trace your route alone.
+
 My one-material route: ____________________________________________
 
 Filter: __________ Filtrate: __________ Residue: __________

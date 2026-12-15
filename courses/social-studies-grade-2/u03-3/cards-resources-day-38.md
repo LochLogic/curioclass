@@ -13,14 +13,14 @@ Every card prints "invented for practice" except where it names a real fuel. Pla
 
 **Renewable:** can be made again in a time people can wait, if used with care. **Non-renewable:** made so slowly it cannot be made again in our lives.
 
-## Six sorting cards
+## Sort these six cards alone
 
-**Picture 1:** A windmill turning on a hill. Renewable.
-**Picture 2:** A river running down a valley. Renewable.
-**Picture 3:** A young tree planted in a row of stumps and young trees. Renewable.
-**Picture 4:** An oil well pumping. Non-renewable.
-**Picture 5:** A pile of coal beside a rail car. Non-renewable.
-**Picture 6:** A mine with a cart of iron ore. Non-renewable.
+**Picture 1:** A windmill turning on a hill.
+**Picture 2:** A river running down a valley.
+**Picture 3:** A young tree planted in a row of stumps and young trees.
+**Picture 4:** An oil well pumping.
+**Picture 5:** A pile of coal beside a rail car.
+**Picture 6:** A mine with a cart of iron ore.
 
 ## Reuse and refilling
 
@@ -30,7 +30,3 @@ Every card prints "invented for practice" except where it names a real fuel. Pla
 ## Say
 
 Renewable does not mean never runs out. Trees renew when planted as fast as they are cut. Pip's wrong ideas G, L and N.
-
-## Key (teacher)
-
-Sort: 1, 2, 3 renewable; 4, 5, 6 non-renewable. The pan: the same metal. The tank: oil moved, not made.
