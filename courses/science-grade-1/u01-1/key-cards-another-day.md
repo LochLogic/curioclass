@@ -5,9 +5,6 @@ unit: 1.1
 version: draft, not yet taught
 credit: ours
 ---
+# Another day's shadow marks, teacher key
 
-# Another day's shadow marks (day 3): teacher key (day 3)
-
-Not printed for children. Goes with cards-another-day.md.
-
-- Another day's shadow marks (day 3) / How the pair uses them: Key: yes, left, middle, right, both days. The teacher names it: the same thing happens again and again, a pattern. If your stick runs the other way, the set can be turned, and the teacher says "ours is the other way round."
+Read the clocks aloud. Check all position signals before moving a card. Reread swapped times. The invented example goes left, middle, right. A mirrored example goes right, middle, left. Accept the comparison justified by the two actual rows. Only claim a repeat for matching directions from a common view.
