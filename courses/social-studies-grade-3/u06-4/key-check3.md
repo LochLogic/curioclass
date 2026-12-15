@@ -12,6 +12,8 @@ Teacher only. Keep apart from packet-check3.md. Score each part once: 2 when eve
 - Card note: on the E1b map, Bexley is where the star is drawn. For E2 to E2c, a power from another level is not credited.
 - Day 138 read-aloud notes. Source A is a letter from 1924; Source B is a book from 2005.
 
+Collect every child's paper. Record any help separately. On day 139 return a circled idea and a sentence on each sheet. Use the largest gaps to choose the groups. Keep the check scores when children try fresh cases.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 137
