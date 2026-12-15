@@ -21,6 +21,8 @@ Plain black line drawings on white, thick lines, no shading, no brand names, no 
 
 A small corner label (DP, DY1, DY2, DA) is for the adult. No conclusion is drawn on the sheet.
 
+Keep DY2 and DA covered until day 25. For the day 24 Warm-up put two clean copies of the DP and DY1 panel side by side, one per partner.
+
 ## Spoken
 
-The teacher models one link and one difference: "Alike in floppy ears; different in the white marking." Pairs draw a link line for each shared feature and a ring round each difference. The dog and each puppy share floppy ears, fur, four legs and a long tail; the markings differ. Day 24 keeps this packet for the repair.
+The teacher models one link and one difference: "Alike in floppy ears; different in the white marking." Check every raised sketch for white on the chest versus paws. Trace both places for a retry if needed. Pairs draw a link line for each shared feature and a ring round each difference. The dog and each puppy share floppy ears, fur, four legs and a long tail; the markings differ. Check both locations together. Each child draws evidence alone before sharing. Save this packet for the day 24 Warm-up.

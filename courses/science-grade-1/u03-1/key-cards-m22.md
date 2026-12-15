@@ -20,4 +20,6 @@ Teacher-only dimensions in millimeters, length then width, to check before cutti
 
 The gap between neighboring blades in the ordered set is at least 15 mm, so the tips differ by eye. Order: MY1, MY2, MP.
 
+Check each raised sketch for five pointed lobes. On the individual drawing look for a link between lobes and a shorter young blade measured from the same base.
+
 Pine card: "What feature tells it is a different kind?" Key: needles, no lobes.

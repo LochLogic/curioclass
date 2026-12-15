@@ -4,11 +4,15 @@ course: science-grade-1
 unit: 3.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Use the front for retrieval, raised sketches and group observations on days 22 to 25. Attach small nest frames in the lower box on day 22. Use the back for overflow. For day 27 use only the reverse with the two held-back pictures attached. Keep both covered until the independent account.
 ---
-# Comparison record (days 22 to 25 and 27)
+# Comparison record
 
-<div>Name ______________</div>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:1.6in;vertical-align:bottom;text-align:center;font-size:18pt">bases here: lay the blades on the line</td></tr></table>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:2.6in;width:50%;vertical-align:top;font-size:18pt">alike in</td><td style="border:2px solid #000;height:2.6in;width:50%;vertical-align:top;font-size:18pt">different in</td></tr></table>
-<table style="width:100%;border-collapse:collapse"><tr><td style="border:2px solid #000;height:1.3in;vertical-align:top;font-size:18pt">the picture I marked</td></tr></table>
-<div style="margin-top:.15in;font-size:14pt">Teacher: print one for each child, and a second print headed for day 27 as the paper response sheet. The thick line is a tape line: children lay blade bases on it. Children circle a shared feature, mark a difference, draw, point or dictate the labels. Never write a score on it.</div>
+<div style="font-size:18pt">Name ___________________</div>
+<div style="font-size:18pt;border:2px solid;padding:.08in;height:2in">Remember</div>
+<table style="width:100%;border-collapse:collapse;font-size:18pt"><tr><td style="border:2px solid;height:2.2in;width:50%;vertical-align:top">Alike in</td><td style="border:2px solid;height:2.2in;width:50%;vertical-align:top">Different in</td></tr></table>
+<div style="font-size:18pt;border:2px solid;border-bottom:5px solid;height:2.5in">What I saw</div>
+
+<div style="break-before:page;page-break-before:always;font-size:18pt">Name ___________________</div>
+<div style="font-size:18pt;height:3.6in;border:2px solid">Plants</div>
+<div style="font-size:18pt;height:3.6in;border:2px solid">Animals</div>

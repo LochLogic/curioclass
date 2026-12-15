@@ -14,7 +14,7 @@ Plain black line drawings on white, thick lines, no shading, no brand names. Dra
 ## The cards
 
 - **Family card.** The maple parent MP at the top and its two young plants MY1 and MY2 below it. A dotted arrow with a small seed picture runs from MP to each young plant. Caption: "A seed from the maple parent grew into each young plant."
-- **Other adult card.** MA alone. Caption: "Same kind, another adult."
+- **Other adult card.** Keep covered until day 25. MA alone. Caption: "Same kind, another adult."
 - **Pine card.** A pine plant with clusters of needles and no broad blade. Caption: "A different kind."
 
 All four maples share five pointed lobes on the blade. The pine shares none.
@@ -25,4 +25,4 @@ Three loose life-size blades with flat bases, so they sit on a tape line, cut by
 
 ## Day 22 spoken
 
-The teacher lays two blades with their bases on the tape and says: "I think they are alike, because I saw five pointed lobes on both." Then the group lays the three blades and says what is the same and what is not. Read the caption that shows the seed path. For the pine: "What feature tells it is a different kind?" On day 25 the same cards come back in the V25 packet.
+The teacher lays two blades with their bases on the tape and says: "I think they are alike, because I saw five pointed lobes on both." Everyone sketches the common edge and holds it up. Trace missed points and check again. At each table three placers, a base checker and a tip reader rotate. Each records the order, then draws an independent comparison. Read the caption that shows the seed path. For the pine: "What feature tells it is a different kind?" On day 25 the same cards come back in the V25 packet.
