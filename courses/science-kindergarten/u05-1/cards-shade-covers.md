@@ -17,7 +17,7 @@ Nine cards, three each of umbrella, canopy and tent, for each group to sort into
 
 ## How they are used
 
-Each group sorts the nine cards into "over the top" and "beside" and says which kind keeps the sun off the thing it is for. The talk: "The roof is the part that does the job. It sits between the sun and the spot." Spoken only. No roof shape is taught and none is required later.
+After everyone has shown a cover position in Launch, check each hand against the toy. Trace the light and repeat any missed placements. At the square allow each table 90 seconds for five 15-second tries and a switch. Each waiting group sorts the nine cards into "over the top" and "beside" and says which kind keeps the sun off the thing it is for. The talk: "The roof is the part that does the job. It sits between the sun and the spot." Spoken only. Each child then draws a choice alone on the student page. No roof template is required.
 
 ## A room with nothing
 
