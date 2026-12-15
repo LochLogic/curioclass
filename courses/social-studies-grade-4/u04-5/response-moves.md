@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: social-studies-grade-4
 unit: 4.5
 stretch: 4
@@ -8,9 +9,7 @@ credit: Curio Class original text and diagrams; factual sources credited below.
 ---
 # Response group cards
 
-Name: ____________________
-
-All cases are made up. Use only your assigned group card.
+Use one practice block from Side 1 per child. These cases are made up. During Feedback display the four headings. Show: mark the page. Scan each child’s underlined clue and redirect mismatches before groups. Start with the largest group. Use the practice block for Reflection after each child submits a separate unseen retry. Return six retries in Reflection and the rest after class that day.
 
 ## Sourcing
 
