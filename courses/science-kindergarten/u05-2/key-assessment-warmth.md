@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-kindergarten
 unit: 5.2
 version: draft, not yet taught
@@ -8,6 +9,8 @@ credit: ours
 # Teacher key: Unfamiliar dated warmth cards (day 52)
 
 Teacher only. Never print this page; it answers the printed piece [cards-assessment-warmth](cards-assessment-warmth.md). Every caption on the cards says the sunny surface measured warmer than its shaded match, morning and afternoon; the key follows the captions.
+
+Each group of five gets 40 seconds for W1, five 15-second W2 turns, 30 seconds of simultaneous W3 marks and five 12-second W3 turns. Read five descriptive stickers in 20 seconds, leave ten seconds for private changes and five for collection and switching. Keep only one rotated W2 reason per child and all four comparisons in W3.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
