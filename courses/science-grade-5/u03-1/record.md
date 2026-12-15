@@ -13,12 +13,11 @@ audience: teacher
 Teacher only. This record uses one formative scale: shown, shown with help, not yet seen.
 
 Use separate pages for each day or readiness row. No points belong here.
-Retain original marks; date later evidence. Record who was heard among rotating six.
-Every student supplies paper even when not heard publicly.
+Retain original marks; date later evidence. Use a fresh copy for each response check and exit. Record the missed feature and recheck after modeling. Every child submits paper. Initial personal actions separately.
 
 Day/item: ____________________
 
-| Student | Formative mark | Letter or descriptive gap | Heard/date | Next step and return day |
+| Student | Formative mark | Letter or descriptive gap | Recheck or action/date | Next step and return day |
 | --- | --- | --- | --- | --- |
 | ________________ | ________________ | ________________ | ________________ | ________________ |
 | ________________ | ________________ | ________________ | ________________ | ________________ |
@@ -51,5 +50,5 @@ Day/item: ____________________
 | ________________ | ________________ | ________________ | ________________ | ________________ |
 | ________________ | ________________ | ________________ | ________________ | ________________ |
 
-Day 61: assigned retry feedback returns privately after class. Record unresolved gaps.
+Day 58 feedback waits for day 61. Assigned retry feedback returns privately after class. Record unresolved gaps.
 Readiness c1-R44a/b/c sends gaps to 46/46/52. Next readiness sends gaps to 63.
