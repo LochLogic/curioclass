@@ -18,3 +18,11 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E4,repair,1,D,Match each spine before returning. Groups work in parallel for five minutes.
 11,12,s02-E5,repair,1,E,"Include F, G and K. Pause at each ordered picture and replay. Groups work in parallel for five minutes."
 12,16,s02-X12,Warm-up: return a book,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+13,14,sC-E1,cycle repair,4,B,Include E. Replay the missed action before the new sequence.
+13,14,sC-E2,wonder repair,4,A,"Turn a report into a question. For an unrelated question, point back to the scene."
+27,29,sC-E3,listening repair,3,F,Include G. Match the question to a heard fact before the new passage.
+27,29,sC-E4,wonder repair,3,A,Change a notice into a question before revealing the umbrella.
+28,29,sC-E5,book repair,1,H,Match a spoken sign to a bin.
+28,29,sC-E6,book repair,2,I,Include J. Contrast an invention with a description.
+28,29,sC-E7,book repair,2,C,Locate evidence for the purpose.
+28,29,sC-E8,book repair,1,D,Compare spine to sign.

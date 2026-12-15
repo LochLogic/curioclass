@@ -49,3 +49,36 @@ s02-P10-5,Points to the boots.,,,C,A name for boots does not explain the rain.
 s02-P12-1,Points to the bow instead.,,,C,The story shows a handle but its words describe dancing and bowing.
 s02-P12-2,Chooses the singing pocket alone.,,,C,Singing does not explain button placement.
 s02-P7-1,I keep it forever.,,,x,The next reader cannot get the book.
+sC-E1,"Ask, share, find, reflect.",,,B,Tells before looking for a finding.
+sC-E1,"Ask, find, reflect, share.",,,E,Thinks back before sharing.
+sC-E2,There is a door.,,,A,Names a detail without seeking information.
+sC-E2,Where is my pencil?,,,x,A question unrelated to this scene. Redirect attention to the picture.
+sC-P14-1,Share.,,,B,Tries to tell before finding.
+sC-P14-2,I see the tent too.,,,A,Adds agreement without a question.
+sC-X14-1,"Share, ask, find, reflect.",,,B,Leads with sharing.
+sC-X14-1,"Ask, find, share.",,,E,Leaves out looking back.
+sC-X14-2,The star moved.,,,A,Reports the difference.
+sC-X14-2,What is a table?,,,x,Unrelated to the change. Bring the pictures together again.
+sC-E3,It lifts water.,,,F,Heard the water detail instead of the food.
+sC-E3,It eats bananas.,,,G,Names food absent from this reading.
+sC-E4,Its skin is gray.,,,A,Reports a detail.
+sC-E4,Where is my hat?,,,x,Off topic.
+sC-E5,Takes a book from pear.,,,H,Misses the named sign.
+sC-E6,Wagon Wishes is a fact book.,,,I,Takes a talking wagon literally.
+sC-E6,The Striped Wagon is a story.,,,J,Misses a description that can be checked.
+sC-E7,Points to Wagon Wishes.,,,C,The wish gives no location.
+sC-E8,Puts a pear spine at crown.,,,D,Follows the earlier spoken name instead of the spine.
+sC-E8,Puts a crown spine at pear.,,,D,Marks differ.
+sC-X29-1,To keep bugs away.,,,F,Gives the reason for the mud.
+sC-X29-1,To say hello.,,,G,Adds an idea outside the passage.
+sC-X29-2,There are flowers in it.,,,A,Describes the scene.
+sC-X29-2,Who took the bus?,,,x,Unrelated question.
+sC-X29-3,Fetches from ladder.,,,H,Misses clock.
+sC-X29-4,Calls Fan in Flight a fact book.,,,I,Treats the wish as a report.
+sC-X29-4,Calls Folding a Fan a story.,,,J,Misses the demonstrated folds.
+sC-X29-5,Selects Fan in Flight.,,,C,The tale gives no directions.
+sC-X29-6,Returns clock to ladder.,,,D,Spine and sign differ.
+sC-X29-6,Returns ladder to clock.,,,D,Returns by spoken name after a fetch miss.
+sC-X30-1,We talked about rain.,,,A,Recalls a topic without a question.
+sC-X30-1,I liked that picture.,,,x,Gives a preference only.
+sC-X30-2,I liked the tree.,,,x,Names a topic instead of a step.
