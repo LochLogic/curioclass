@@ -7,7 +7,10 @@ credit: ours
 ---
 # Section 2.4 teacher answer key
 
-Teacher only. Keep out of student packets.
+Teacher only. Keep out of student packets. Check every guided response and recheck corrections before releasing the class. Collect every child's independent paper.
+
+On day 30, check each trade choice and then the needed delivery. On day 31, check each label from Canada before moving on. On day 32, check the shop, then give each child all six cards. Compare the two national records before independent case work on 33.
+
 One scale: shown; shown with help; not yet seen. Access support is separate.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->

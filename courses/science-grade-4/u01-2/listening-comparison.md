@@ -17,6 +17,8 @@ They describe different sound levels.
 
 Invented for practice. Two listeners stood at different distances during otherwise matching rolls. Explain aloud why their sound reports cannot isolate speed.
 
+Show the changed condition. Then explain aloud together.
+
 Evidence label: ______________________________________________
 
 Condition label: _____________________________________________
