@@ -89,3 +89,22 @@ from_day,to_day,what,where,minutes,error,note
 83,85,s03-I1 and s03-I2 and s03-I3 and s03-T and s03-N and s03-AltI1 and s03-AltI2 and s03-AltI3 and s03-AltT,sort,1,,Return all rosters privately. Use only assigned route.
 84,85,s03-Wa and s03-Wb and s03-Wc and s03-Wd and s03-AltWa and s03-AltWb and s03-AltWc and s03-AltWd,sort,1,,Return all rosters privately. Use only assigned route.
 85,113,s03-R85 s03-R85b,Groups: Return and sort,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+86,87,sealed map folders,Set-up,1,,Return closed folders. No clues before outstanding visits.
+86,88,sC-86a sC-86b sC-86c sC-86d sC-86e sC-86f sC-86i sC-86n,Return,1,,Private picture feedback after final visits. Include map and listening evidence.
+87,88,sC-87i sC-87n,Return,1,,"Return the route heard, privately, after any remaining visits."
+88,89,sC-88a sC-88b sC-88i sC-88o sC-88t sC-88n,Warm-up,1,,Return private picture reminders during the wagon recall. Only observed turns have feedback. Others silently recall their own retry.
+136,138,sC-136a sC-136b sC-136t sC-136x,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+137,138,sC-137t sC-137x,Return,1,,Return second visit feedback privately. Mark only observed features.
+138,139,sC-138a sC-138b sC-138c sC-138d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+246,248,sC-246a sC-246b sC-246c sC-246d sC-246e sC-246w sC-246t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+247,248,sC-247t,Return,1,,Return second visit feedback privately. Mark only observed features.
+248,249,sC-248a sC-248b sC-248c sC-248d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+296,298,sC-296a sC-296b sC-296c sC-296d sC-296w sC-296t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+297,298,sC-297t,Return,1,,Return second visit feedback privately. Mark only observed features.
+298,299,sC-298a sC-298b sC-298c sC-298d sC-298e sC-298f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+401,403,sC-401a sC-401b sC-401c sC-401w sC-401t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+402,403,sC-402t,Return,1,,Return second visit feedback privately. Mark only observed features.
+403,404,sC-403a sC-403b sC-403c sC-403d sC-403e sC-403f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+453,455,sC-453a sC-453b sC-453c sC-453d sC-453w sC-453t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
+454,455,sC-454t,Return,1,,Return second visit feedback privately. Mark only observed features.
+455,456,sC-455a sC-455b sC-455c sC-455d sC-455e sC-455f,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.

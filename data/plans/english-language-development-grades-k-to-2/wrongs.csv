@@ -230,3 +230,89 @@ s03-AltWa,Rain alone.,,,J,Use only for the indicated source or actual response. 
 s03-AltWb,Missing weather name.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
 s03-AltWc,Flag alone.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
 s03-AltWd,Detached words.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+sC-86a,Pocket,,,A,Use row one. A feature alone does not name the whole.
+sC-86a,Dot,,,A,Use row one. A feature alone does not name the whole.
+sC-86b,Stripes,,,B,Use the second row and match the heard pattern.
+sC-86c,One pocket,,,B,Use the third row. Read both choices aloud.
+sC-86d,Swing before running,,,C,Use the loose pictures. Follow the child’s indicated direction.
+sC-86d,Running before slide,,,C,Use the loose pictures. Follow the child’s indicated direction.
+sC-86e,Only slide and swing,,,E,Check the map apart from the time label.
+sC-86f,First on the swing,,,D,Follow the link to the intended scene. Keep sequence evidence separate.
+sC-86f,Last on the slide,,,D,Follow the link to the intended scene. Keep sequence evidence separate.
+sC-86i,Stool alone,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-86i,It is there,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-86n,Ends with the run,,,E,Hear this route once. Use the day 86 story.
+sC-86n,Omits slide,,,E,Hear this route once. Use the day 86 story.
+sC-87i,Stool alone,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-87i,It is there,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-87n,Ends with the run,,,E,Hear this route once. Use the day 86 story.
+sC-87n,Omits slide,,,E,Hear this route once. Use the day 86 story.
+sC-88a,Zipper,,,A,Use the first pair after reading the vest note.
+sC-88b,Heart,,,B,Show only the patch pair after the note.
+sC-88i,Just the loop,,,F,Use the bag alone. Listen for distinct details.
+sC-88i,It is a bag,,,F,Use the bag alone. Listen for distinct details.
+sC-88o,Tipping out,,,C,Use the mixed beach strip after the story.
+sC-88o,Finding the shell,,,C,Use the mixed beach strip after the story.
+sC-88t,Last,,,D,Point out the finding scene after reading. Ask for its time label only.
+sC-88t,Next,,,D,Point out the finding scene after reading. Ask for its time label only.
+sC-88n,Stops at the pail,,,E,Use the mixed beach pictures and heard story.
+sC-136a,Only a rain sign.,,,B,Check the response against the given information.
+sC-136b,Points only to the resting seal.,,,G,Find what made the change.
+sC-136t,"We put it around the cushion, then lifted it.",,,C,Retrace the order with the pictures.
+sC-136x,It slid because it moved.,,,G,Find what made the change.
+sC-137t,"We put it around the cushion, then lifted it.",,,C,Retrace the order with the pictures.
+sC-137x,It slid because it moved.,,,G,Find what made the change.
+sC-138a,Sun.,,,B,Check the response against the given information.
+sC-138b,Rain alone.,,,F,Supply a distinct fact the listener can use.
+sC-138c,Points at the stripe.,,,G,Find what made the change.
+sC-138d,It rolled because it rolled.,,,G,Find what made the change.
+sC-246a,Selects the part label.,,,J,Contrast the functions of the lines.
+sC-246b,Selects crank alone.,,,J,Contrast the functions of the lines.
+sC-246c,Standing arch before the fold.,,,C,Retrace the order with the pictures.
+sC-246d,Add more paper to every weak spot.,,,B,Check the response against the given information.
+sC-246e,Picks the table statement.,,,B,Check the response against the given information.
+sC-246w,Only the name beside a drawing.,,,F,Supply a distinct fact the listener can use.
+sC-246t,Use the rack because I like it.,,,I,Match evidence to the decision.
+sC-247t,Use the rack because I like it.,,,I,Match evidence to the decision.
+sC-248a,Points only to tag.,,,J,Contrast the functions of the lines.
+sC-248b,Tag punch.,,,F,Supply a distinct fact the listener can use.
+sC-248c,The short box.,,,B,Check the response against the given information.
+sC-248d,Long because long is nice.,,,I,Match evidence to the decision.
+sC-296a,Only the arrival.,,,B,Check the response against the given information.
+sC-296b,The moon made the curtain bright.,,,G,Find what made the change.
+sC-296c,Draws only a moon.,,,E,Recover the missing part.
+sC-296d,Places Spur around the pool.,,,B,Check the response against the given information.
+sC-296w,"Fin Cove has paths, with no other details.",,,F,Supply a distinct fact the listener can use.
+sC-296t,Tells all events but stops at the gate with no lesson.,,,H,Try the idea in another story.
+sC-297t,Tells all events but stops at the gate with no lesson.,,,H,Try the idea in another story.
+sC-298a,She played at the show.,,,H,Try the idea in another story.
+sC-298b,Stops at the performance.,,,H,Try the idea in another story.
+sC-298c,Selects the ear.,,,G,Find what made the change.
+sC-298d,Only names the hum.,,,E,Recover the missing part.
+sC-298e,Takes the bench path.,,,B,Check the response against the given information.
+sC-298f,Says only path.,,,F,Supply a distinct fact the listener can use.
+sC-401a,Picks the basket detail.,,,A,Distinguish the whole from a detail.
+sC-401b,Seventy-five alone.,,,K,Make the step visible before naming the total.
+sC-401c,Puts gathering after the finished path.,,,C,Retrace the order with the pictures.
+sC-401w,Lists two objects without their locations or a topic.,,,F,Supply a distinct fact the listener can use.
+sC-401t,Only eighty-four.,,,K,Make the step visible before naming the total.
+sC-402t,Only eighty-four.,,,K,Make the step visible before naming the total.
+sC-403a,Poems on hooks.,,,A,Distinguish the whole from a detail.
+sC-403b,Only paintings hang from clips.,,,F,Supply a distinct fact the listener can use.
+sC-403c,Seventy-seven.,,,K,Make the step visible before naming the total.
+sC-403d,Just eighty-three.,,,K,Make the step visible before naming the total.
+sC-403e,Printing before gathering.,,,C,Retrace the order with the pictures.
+sC-403f,Names only the basket.,,,F,Supply a distinct fact the listener can use.
+sC-453a,Moves one out of forty-nine into twenty-four.,,,B,Check the response against the given information.
+sC-453b,Yes.,,,B,Check the response against the given information.
+sC-453c,Indicates only the size of Q.,,,B,Check the response against the given information.
+sC-453d,Selects the first speaker.,,,B,Check the response against the given information.
+sC-453w,Only the numerals with no drawing or evidence.,,,I,Match evidence to the decision.
+sC-453t,Only gives seventy-three.,,,K,Make the step visible before naming the total.
+sC-454t,Only gives seventy-three.,,,K,Make the step visible before naming the total.
+sC-455a,Ten again.,,,B,Check the response against the given information.
+sC-455b,Sixty-one alone.,,,K,Make the step visible before naming the total.
+sC-455c,No.,,,B,Check the response against the given information.
+sC-455d,M because I like it.,,,I,Match evidence to the decision.
+sC-455e,Chooses the smaller claim because of the ones.,,,L,Compare the largest unmatched place first.
+sC-455f,Says 624 wins on ones.,,,L,Compare the largest unmatched place first.
