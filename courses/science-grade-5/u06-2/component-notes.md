@@ -9,59 +9,26 @@ credit: All ours, except attributed source fragments where stated.
 
 # Section 6.2: separate component notes
 
-Use one day only. Partner talk may be passed.
+Use today's prompts with your own student page. You may pass during public talk.
 
 ## Day 103
 
-Name: __________ Date: __________
+**Together.** The pictured cylinder has 20-milliliter steps. Read the second mark above zero. Show your response.
 
-Classroom card: collect half a cup in 60 seconds. Classify it as criterion or constraint.
+**On your own.** Classroom card: collect half a cup in 60 seconds. Classify it as criterion or constraint.
 
-________________________________________________________________
+**On your own.** Classroom card: use no more than one cup of media. Classify it as criterion or constraint.
 
-________________________________________________________________
-
-___
-Classroom card: use no more than one cup of media. Classify it as criterion or constraint.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 104
 
-Name: __________ Date: __________
+**Teach.** Label the one feature that differs on your two classroom sketches. Show your label.
 
-Label the one feature that differs on your two classroom sketches.
+**On your own.** Record your contribution to one classroom design sketch.
 
-________________________________________________________________
-
-________________________________________________________________
-
-___
-Record your contribution to one classroom design sketch.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
 ## Day 105
 
-Name: __________ Date: __________
+**Teach.** Invented for practice. Plot one mark per measurement: 1, 1.5 and 1 cup.
 
-Invented for practice. Plot one mark per measurement: 1, 1.5 and 1 cup.
+**Teach.** Use the separate cylinder picture. Read its marked water volume. Show your reading.
 
-________________________________________________________________
-
-________________________________________________________________
-
-___
-During dry rehearsal, annotate one condition that must match.
-
-________________________________________________________________
-
-________________________________________________________________
-
-___
+**On your own.** During dry rehearsal, annotate one matching condition and explain its purpose.

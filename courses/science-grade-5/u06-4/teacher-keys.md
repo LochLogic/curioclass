@@ -16,6 +16,14 @@ Record language assistance separately from science understanding.
 Actual practical evidence and supplied-record reasoning remain separate.
 Equivalent supported answers count. Missing observed actions remain unobserved.
 
+## Checks and collection
+
+- 109. Together, check each fault locator against its record. Remove guesses and retrace the route. Reveal the graph with the ticket.
+- 110. Teach, scan all threshold decisions. Point to the physical mark and check again before rounding. Keep V covered through dry work. Use the Exit box, then the ticket after cleanup.
+- 111. Together, check every V mark against its slip. Restore missing repeats and recheck. Use the hopper Exit box before the recommendation ticket.
+
+Check every individual ticket and Exit box. Optional reports supply talk notes only.
+
 ## Day 109
 
 ### s06-X109
