@@ -17,6 +17,10 @@ A flat board with ridges across it, sitting in a tub, with a cloth shirt laid ov
 
 A box with a round door and a dial, a shirt visible through the door. No brand, no name, no control labels.
 
+## Warm-up
+
+First let every child point to the left edge. Check orientation before the wonder wall.
+
 ## What the teacher says
 
 "Both help wash clothes. What might change about the work?" Ask once, write whatever children offer on the wonder wall, and let any child pass. Nothing is answered today, and nobody is asked about washing at home. The same two drawings return on day 37 as the first row of the then-and-now chart, with the shared purpose written beside them: both help wash clothes.

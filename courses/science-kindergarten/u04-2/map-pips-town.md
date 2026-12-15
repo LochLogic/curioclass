@@ -5,7 +5,7 @@ unit: 4.2
 version: draft, not yet taught
 credit: ours
 ---
-# The town map and Pip's town (days 37 and 40)
+# The town map and Pip's town (days 37, 38 and 40)
 
 Two kinds of map. Plain black line drawings on white, thick lines, no shading, no printed words except a caption, no brand names. Children in the pictures are of many skin tones, hair and abilities. No home, address or child is pictured or asked about.
 
@@ -23,4 +23,4 @@ A person card is cut from paper: a simple figure, an adult, no face detail. It s
 
 ## What happens
 
-The teacher traces water with a crayon from the source to the tap and to a cup. Pairs add a person card and draw their own links; the expected links are in the teacher key.
+The teacher traces water with a crayon from the source to the tap and to a cup. Scan every starting point before tracing. Each child adds a person card, draws links alone and compares with a partner. Include the air swirl on both maps. On day 38 check the starting point again. the expected links are in the teacher key.
