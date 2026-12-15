@@ -7,7 +7,14 @@ credit: ours
 ---
 # Teacher key, day 124 (practice and exit)
 
-Teacher only. Mark each shown, shown with help or not yet seen. Ask the marked idea from the child's sheet on the Exit Card.
+Teacher only. Match the marked idea to one target below. Write that target in the note before returning it. Scan each child's letter against the note and correct mismatches before Groups. Use the spoken practice to guide a retry.
+
+- A. Source type for the lamp question or a question for the diary.
+- B. Earliest event, decade of the church or century of the park.
+- C. What the League lost or kept, or what the company gained.
+- D. Reason for the seawall or support from either source.
+
+Read both parts of every slip after class. For On your own, look for an answer to the marked idea on the new card. For the Exit ticket, look for a specific detail that supports it. Mark each shown, shown with help or not yet seen. Keep the original score. Return on day 125. Flag missing reasons for the shop group. Record the separate readiness marks for day 126.
 
 What the cards show (for marking P124d and X124):
 
@@ -15,7 +22,7 @@ What the cards show (for marking P124d and X124):
 - Exit Card A: Source 1 is primary, a diary kept that week; Source 2 is secondary, written in 2019; a good question for Source 1 is who lit the lamp.
 - Exit Card B: the founding is the earliest; the church is in the 1860s; the fire hall in the 1910s; 1801 is the 1800s, the nineteenth century; the park (1990) is the 1990s, the twentieth century.
 - Exit Card C: the League gave up its old dock and kept its beach landing right; the pier is the Harbor Company's gain; for the League the agreement meant losing a dock and keeping the way to fish.
-- Exit Card D: a claim such as the seawall kept the street dry; a detail from Source 1, three floods in 1996 and 1997; a detail from Source 2, the street has stayed dry since 1999.
+- Exit Card D: a claim such as the town wanted to prevent more flooding; a detail from Source 1, three floods in 1996 and 1997; a detail from Source 2, the street has stayed dry since 1999.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
