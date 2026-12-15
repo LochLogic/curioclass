@@ -35,4 +35,4 @@ Source details: _______________________________________________________
 Map: ____________________ Atlas: ____________________
 Article: ________________ Printed digital page: ____________________
 
-Keep the source logs and topic notes. Revise one flagged component below the first attempt.
+Keep the source logs and topic notes. On day 29, mark your topic and revise below the first attempt.

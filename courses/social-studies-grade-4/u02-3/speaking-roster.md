@@ -10,6 +10,7 @@ credit: ours
 
 Teacher only. Thirty students times 45 seconds is 22.5 minutes.
 Use 25 minutes on both days; 2.5 minutes remains for transitions.
+Check every source plan on day 28 and every revision plan on day 29 before pairs start.
 Listen at desks. A public pass uses a private response in the same roster.
 The paired reply is retained on the listener slip, not added to each teacher slot.
 
