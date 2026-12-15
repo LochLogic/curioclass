@@ -13,7 +13,17 @@ Three days, 11 to 13, of 30 minutes. Day 11 opens unit 2, Clues from the past, w
 
 ## How the days run
 
-Day 11: hook and question board (4), retrieval and repair (6), teaching (9), supported work (9), exit (2). Day 12: calendar corner (2), reopen and hand-back (6), teaching (8), supported work (12), exit (2). Day 13: calendar corner (3), return and repair (5), the year strip (6), supported work (14), exit (2). Every child marks the exit card; the teacher hears the spoken part from one rotating six (days 11, 12 and 13, the first, second and third six on the record sheet). From day 13 the calendar corner also hears one fresh sentence about the class's own days from a group of six, and writes it under a small drawing for the picture feedback of days 14 to 17.
+Use Warm-up, Teach, Together, On your own, Partners and Exit ticket, in that order.
+
+| Day | Minutes in order | Together | Independent record |
+|---|---|---|---|
+| 11 | 7, 6, 4, 8, 3, 2 | Mark sprout dates. Retrace the column for daily guesses. | June cards, dated event and season drawing |
+| 12 | 5, 6, 4, 9, 3, 3 | Raise time cards. Act the finished action again for a mix-up. | Six sorted actions and three drawings |
+| 13 | 6, 5, 4, 10, 3, 2 | Raise the first event. Trace from January for a mismatch. | Six dated cards, a record and a plan |
+
+Check every response before the next. Return the last tickets at the opening. Take the smaller group during independent work. Give every child the source and page before comparing in pairs. On day 13 compare one school calendar event with our own record, checking event, month and day.
+
+Read exit prompts aloud. Everyone marks or places and shows the reason at the same time as classmates. Record talk separately. On day 13 hear group A's three fresh sentences, six turns of 20 seconds. Give picture feedback for the next calendar routine.
 
 ## The ideas, at an adult's level
 
@@ -37,7 +47,7 @@ A wrong answer is always voiced by the made-up helper or "someone might say", ne
 
 ## Supplies for the section
 
-The real class calendar, a printed month page for each pair, the year strip with dotted and solid pens, the Room 4 cards, the six action cards and the strip, the dated drawing of our room made on day 11, the Johnston print with credit and caption, the printed exit cards and the unit 2 record sheet. Everything pictured is invented except the Johnston photograph.
+The real class calendar, a printed month page for each child, the year strip with dotted and solid pens, the Room 4 cards, the six action cards and the strip, the dated drawing of our room made on day 11, the Johnston print with credit and caption, the printed exit cards and the unit 2 record sheet. Separate invented Room 4 examples from the real photograph and our own records.
 
 ## A room with nothing
 

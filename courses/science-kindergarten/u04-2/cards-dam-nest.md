@@ -19,7 +19,7 @@ Our own drawing: a small bird at a half-round nest of mud stuck to the underside
 
 ## What happens
 
-Check individual sketches of the change and shelter link. Children keep sketches in their folders. After independent nest work, pairs say "I think ___, because I saw ___" for one of the two; the partner points to the picture that shows it. Use the arrow revised in Together. the links are in the teacher key.
+Check individual sketches of the change and shelter link. Children keep sketches in their folders. After independent nest work, pairs say "I think ___, because I saw ___" for one of the two; the partner points to the picture that shows it. Use the arrow revised in Together. The links are in the teacher key.
 
 ## Teacher background
 

@@ -38,3 +38,7 @@ What kind of source is this? (Our telling of the nation's own pages and a state 
 ## For the teacher
 
 The nation is named by its own name, Cherokee Nation, and spoken in the present tense: it governs itself today, and its youth council continues today. Mankiller has died, so she is spoken of in the past tense. Do not say the Cherokee were "a people of long ago" (L). Credit the nation's own pages by name. No images are copied. The 1985 to 1995 card goes on the leader strip. The quality the class draws from the action is working together with her nation.
+
+## Compare the accounts aloud
+
+The Cherokee Nation's youth council account names young citizens working with the Principal Chief in 1989. The state history places her in office that year and describes the health centers. The nation's account of government today answers a different question. Keep the three details separate. Each child works from the four pictures.

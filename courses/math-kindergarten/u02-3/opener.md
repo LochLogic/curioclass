@@ -32,7 +32,7 @@ Return private written cues in the named correction time. Keep the first work, h
 - **Error K.** Skips an object while counting. Move each object into a separate counted space.
 - **Error L.** Counts an object twice. Mark the start and each completed touch.
 - **Error B.** Judges quantity by its spread. Match each object before and after spreading.
-- **Error P.** Calls groups equal because the frames hold the same number of spaces. Day 28 Return and repair, five minutes. Cover empty cells, pair the pieces, uncover the cells and compare a fresh pair by occupants.
+- **Error P.** Calls groups equal because the frames hold the same number of spaces. Day 28 Warm-up feedback, five minutes. Cover empty cells, pair the pieces, uncover the cells and compare a fresh pair by occupants.
 - **Error I.** Reverses more and fewer when the groups differ by an unmatched extra. Point to the extra while rehearsing "this group has more".
 
 ## One child

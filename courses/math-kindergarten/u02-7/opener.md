@@ -20,7 +20,7 @@ Read the words aloud. Say “Invented for practice” before a scene. Use one co
 
 Fifteen pairs work at once. Give each partner 45 seconds per turn. A child may pass in public and answer privately by speech, sign, pointing or directing a mark. Record motor support separately. Use the roster in section 2.1. Each five-minute listening group has 30 seconds for setup and six private turns of 45 seconds including notes.
 
-On days 41 to 43, for an eight-minute exit, allow one minute to launch the half slip and two for everyone to begin. Observe six children for 45 seconds each while everyone works. Collect in the last half minute. No additional defense of a paper answer is needed.
+On days 41 to 43, for each exit, allow half a minute to launch the prelaid half slip, the working minutes the day names with everyone alone, and half a minute to collect. Scan every paper without an oral round. No additional defense of a paper answer is needed.
 
 On days 41 and 42 hear the next ten children each day for two minutes each. Return the whole day 40 page privately the day after each child speaks. Allow two minutes of day 42 for the day 41 frame revision and three for the middle group’s comparisons. On day 42 launch the fresh sort for five minutes. Children 21 to 25 work in the second ten minutes, everyone else in the first ten. Record order from the dot, then trace the cards after class. Revise on day 43. Use its twenty center minutes for missing methods and absences. Day 44 has ten minutes of familiar work, forty for gaps and ten to close earlier records. Return first attempts from day 44 on day 45 before judging them.
 

@@ -22,7 +22,7 @@ Fifteen pairs work at once. Give each partner 45 seconds per turn. A child may p
 
 For an eight-minute exit, allow one minute to launch the half slip and two for everyone to begin. Observe six children for 45 seconds each while everyone works. Collect in the last half minute. No additional defense of a paper answer is needed.
 
-Take five minutes in Connected work for each private question. Keep the exact day 20 words for closure. Day 19 uses ten minutes in centers for earlier returns and correction, plus five for retrieval repair if needed. On day 20 give the eight-leaf follow-up once, with a written picture cue and revision in the same ten minutes.
+Take five minutes of On your own for each private question. Keep the exact day 20 words for closure. Day 19 uses ten minutes in centers for earlier returns and correction, plus five for retrieval repair if needed. On day 20 give the eight-leaf follow-up once, with a written picture cue and revision in the same ten minutes.
 
 ## What to watch for
 

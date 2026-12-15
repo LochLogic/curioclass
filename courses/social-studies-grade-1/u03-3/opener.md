@@ -13,7 +13,13 @@ Five days, 27 to 31, of 30 minutes. Day 27 teaches telling what happened in orde
 
 ## How the days run
 
-Day 27: reopen (5), words (2), model (7), timeline (5), pairs and the six (7), exit (4). Day 28: reopen (5), words (2), model (7), shared writing (7), pairs ask and answer (5), exit (4). Day 29: reopen (5), frame (2), write or dictate (11), pairs (8), exit (4). Day 30: read-aloud (5), paper parts (14), item 4 and exchange (11). Day 31: return evidence (5), reteach by component (10), fresh try (10), self-check and exit (5).
+Days 27 and 28 use Warm-up 5, Teach 6, Together 5, On your own 7, Partners 3 and Exit ticket 4. Compare the coat pictures with the helper's note. Scan all picture signals, retrace a missed event and retry. For shared writing check every child's evidence card before writing the reason. Give each child a source set and page for independent work.
+
+Day 29 uses Warm-up 5, Together 3, On your own 13, Partners 5 and Exit ticket 4. Scan the blank-frame signals and retrace the arrow for a mismatch. Check each ending before revealing the club ticket.
+
+Day 30 uses 5 minutes for reading, 14 for paper and 11 for the question and exchange. All fifteen pairs exchange and submit individual records. Hear six pairs directly. Day 31 uses Return and sort 5, Groups 10, On your own 10 and Exit ticket 5. Check every move card against feedback. Each pair spends 90 seconds of the ten minutes exchanging, leaving eight minutes alone after a 30-second reading. Hear four more pairs for practice. Use the record sheet to separate practice from assessment.
+
+Read every prompt aloud. Use one common repair in the Warm-up if more than a third missed it. Meet other needs in short groups during On your own. During Partners sample three pairs for 30 seconds each using the record sheet rotation. Every child answers every exit prompt independently. Hold each display steady while you scan by row. Note uncertainty separately and never infer unheard words. Give everyone their results privately.
 
 ## The ideas, at an adult's level
 
