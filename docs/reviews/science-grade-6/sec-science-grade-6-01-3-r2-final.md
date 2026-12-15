@@ -1,0 +1,25 @@
+STATUS: PASS
+Line: section science-grade-6 1.3
+
+Read cold in full: the section plan docs/courses/science-grade-6/u01-3.md and its ten pieces (opener, coating, structure, inputs, weak, signal, prompts, spots, paths, water), against s01.md, the days.csv rows for days 11 to 14, the items, wrongs, handbacks and materials rows they use, DEFAULTS.md, ENGINES.md and the dayshape engine shape. The plan is sound. Science is right throughout: the coating account (thin metal layer, both paths, no holes), light ending at the receptor with a separate signal to the brain, and bending toward the perpendicular at a flat boundary with straight paths in uniform water. Both diagrams were checked by geometry: Water targets puts the bent ray at about x = 343, inside B (226 to 445), and the unturned line lands at 445. In the isolated side boundary the filled spot sits nearer the perpendicular than the dry one. Every part total is 50. The run d011 to d016 gives On your own 101 of 300 minutes (34 percent, floor 20). As found there was one FIRM: the day 13 block had a `Show:` with no teacher move behind it. It is fixed in the plan and the day.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/science-grade-6/u01-3.md:96,99 | FIRM (fixed) | engine | Day 13 has only one `Show:`, in the Launch: "Show: cards ... Tally every card", and nothing is done with the tally. The Together part, which teaches the day's new idea (light stops, signal starts), had only "Check everyone's arrow key", with no `Show:` and no move. So I2 had no real teacher move before On your own. | Launch: "Show: boards ... Tally every board and keep the tally to compare after the test." Together: added "Show: mark the page. Each marks where light stops and the signal starts; check every mark. If fewer than most stop light at the receptor, retrace one route together; a child who runs light along a nerve joins the group guided during On your own." |
+| docs/courses/science-grade-6/u01-3.md:98 | SOFT | other | "Groups: put away" is a mid-block clean-up given a Groups role word to keep the engine order. | Leave it, or name it plainly as a clean-up step inside the Groups part. |
+| docs/courses/science-grade-6/u01-3.md:115 | SOFT | engine | Day 14 Clean-up (the teacher dries the tray) runs inside On your own before the Exit ticket. The engine puts Clean-up after the exit. Only the teacher does it, so it is workable. | None needed. |
+| courses/science-grade-6/u01-3/water.md:11 | SOFT | key | The line "Target B spans the space between straight down and the unturned continuation" names the two lines that frame B. It is not a giveaway (the child must still know the beam turns toward the perpendicular) but it cues the zone. | Could shorten to "The dotted line is perpendicular to the flat surface." |
+
+Counts: 1 FIRM (fixed), 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: s01.md field 8 and u01-3 field 5 give "30 milliliters of water" for a side-wall beam demonstration. In a box of about 5 by 5 cm that is about 1.2 cm deep, which is hard to aim a slit flashlight beam into below the waterline. Consider "enough water to cover the beam, about 200 mL" (SOFT; the recorded-path fallback covers a failed demonstration).
+For the layers below: Day 13 had the I2 fault above, fixed in d013.md too. Day 14 has no check on the bending idea before the solo bending work (SOFT, in the days report).
+Checked / not checked:
+- Checked: every plan Day block against its day (parts, minutes, `Show:`, run and phase lines), the field 3 exits against items.csv and wrongs.csv word for word, field 4 repairs against handbacks.csv, field 5 safety against the s01 field 8 kit, piece science and SVG geometry, and the keys for P11-3, X14 and P14-3.
+- Not checked: the other sections' pieces beyond the lines these days use, the source PDF, and the tool spec.
+The read found 1 FIRM. Fixed and re-checked:
+1. u01-3.md Day 13 Launch and Together lines: `Show: boards` with a kept tally, and a new `Show: mark the page` in Together with a check every mark, a reteach if fewer than most, and the small-group move.
+Checks after fixes: clean (dayshape report and --plans name no day 11 to 14; lesson.py shows 0 failures for every u01-3 file)
+
+<!-- read-hashes {"section:science-grade-6:1.3": {"courses/science-grade-6/u01-3/coating.md": "1c4ce45e06f3d550", "courses/science-grade-6/u01-3/inputs.md": "516dfc6985bc62a5", "courses/science-grade-6/u01-3/opener.md": "041496a9d8e1729b", "courses/science-grade-6/u01-3/paths.md": "cd33e3b6c0fa4fd7", "courses/science-grade-6/u01-3/prompts.md": "42fff6f0b5125720", "courses/science-grade-6/u01-3/signal.md": "b9be94d2c25c98f5", "courses/science-grade-6/u01-3/spots.md": "e63fd470db5786ed", "courses/science-grade-6/u01-3/structure.md": "ab7a7e3dd56afa64", "courses/science-grade-6/u01-3/water.md": "3ebc9aef6fac15f8", "courses/science-grade-6/u01-3/weak.md": "7c9611ce7304d13b", "docs/courses/science-grade-6/u01-3.md": "4ae15cfb22fcc129"}} -->
