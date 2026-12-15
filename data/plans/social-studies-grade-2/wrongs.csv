@@ -734,7 +734,7 @@ s07-X87,"There, everyone tells stories.",,,E,one example taken for everyone
 s07-X87b,Everyone there tells stories.,,,E,one example taken for everyone
 s07-X88,The river matters because boats carry vegetables to town and the river is long.,,,D,a fact that says nothing about living there
 s07-X88b,Boats carry vegetables.,,,D,"the fact repeated, with no answer to the question"
-s07-X89,The token is on the border.,,,H,a decoration taken for a source label
+s07-X89,The label slot is blank or has only a border.,,,H,the page name is missing
 s07-X89b,My country has a flag.,,,D,a fact with no answer to the big question
 s07-X89c,One fact only.,,,D,one fact given for two
 s07-X89d,I watched Mo's screen.,,,F,watching taken for making a digital entry

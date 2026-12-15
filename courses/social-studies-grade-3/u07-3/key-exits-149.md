@@ -3,11 +3,14 @@ piece: story
 course: social-studies-grade-3
 unit: 7.3
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Teacher key, exit card day 149
 
 Teacher only. Keep apart from cards-exits-149.md.
+
+Read the fresh card once. Collect every child's individual response. Use the same three marks for each response, shown, shown with help or not yet seen. Keep practice and rehearsal separate.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

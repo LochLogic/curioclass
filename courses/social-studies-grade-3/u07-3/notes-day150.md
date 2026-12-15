@@ -7,6 +7,8 @@ credit: ours
 ---
 # Day 150 sheet: gathered-notes frame
 
+Keep your day 149 person question with these notes. Check each detail against its maker.
+
 ## Source 1
 
 Name and maker: ______
@@ -23,6 +25,6 @@ One detail with its date: ______
 
 An action and the change it led to, joined by so: ______ so ______
 
-One question about change: ______
+One question about how my person helped change the community: ______
 
-One question about continuity: ______
+One question about how a group kept a practice going: ______
