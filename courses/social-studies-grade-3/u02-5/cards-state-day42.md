@@ -7,7 +7,7 @@ credit: ours; the state page is the teacher own
 ---
 # State cards (day 42)
 
-Teacher reads every clause aloud once. Fill the overlay for our state before the day, from the state's own official pages. Each card carries the maker, the page and the date read.
+Read every clause aloud once. Give each child both examples and the local teaching card. Underline the dates and circle the parts together. Fill the overlay for our state before the day, from the state's own official pages. Each card carries the maker, the page and the date read.
 
 ## Our state card, teaching edition (default: Massachusetts)
 
@@ -18,7 +18,7 @@ Teacher reads every clause aloud once. Fill the overlay for our state before the
 
 If our state is not Massachusetts, the teacher fills the same three lines from our state's own official page, with an original summary and a short clause.
 
-## Worked example, the other state (default: Colorado 1876)
+## Colorado example, 1876
 
 - Adopted: Colorado's plan was drafted in 1876, approved by voters on 1 July 1876 and took effect with statehood on 1 August 1876.
 - Parts it sets up: a General Assembly with two chambers (lawmakers), a governor who leads the executive part, courts.
