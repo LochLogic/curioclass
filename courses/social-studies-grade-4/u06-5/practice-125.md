@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Show one arrow at a time. Check the allocation alone before comparing.
+
 Fill Inez's and the mill's exchange arrows.
 
 ________________________________________________

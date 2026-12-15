@@ -15,7 +15,14 @@ Five days, 52 to 56. Day 52 returns written feedback and records the second week
 
 ## How the days run
 
-Days 52, 53 and 56 open with return and repair, feedback or both. Days 54 and 55 have no opener. Read every stem aloud, one ask at a time, and say that every picture is invented for practice. Mark with one scale: shown, shown with help, not yet seen. Children read only short labels. On days 54 and 55 do not coach: give no hint and do not point to the chart; the look-for lists decide what is marked.
+Read captions and stems aloud. Label invented cases "invented for practice". For every signal wait for all children, scan, model the missed step and check again before independent work. Keep signals separate from optional talk.
+
+- Day 52 returns day 50 feedback and repairs A with the sunflower pairs. Check healthy comparison cards. Observe one measurement per table. Everyone records all three conditions and stars the personal reading. Pull B during individual work.
+- Day 53 explains the investigation. Repair C with corn, teach from the day 52 class table and check every board with Day 7 oats. Pull D during independent revision and Day 14 evidence work. Partners then compare reasons. Return the basil results on day 56.
+- Days 54 and 55 have no Warm-up, coaching or exit. Cover the class chart. One adult observes 15 children a day for 30 seconds each, inside three four-minute windows. Append procedural revisions to the day 52 record. Collect revised plans before opening the later case. Score once after day 55.
+- Day 56 checks every repair choice against the displayed sets, then gives four groups three minutes each. Each child tries only the relevant fresh cards or plans another comparison. Collect both spinach pairs and their evidence on each child's mat. Keep retry marks separate.
+
+Use shown, shown with help or not yet seen. Only independent evidence counts toward the eight planning and two conducting points.
 
 ## The ideas, at an adult's level
 
@@ -27,4 +34,4 @@ Days 52, 53 and 56 open with return and repair, feedback or both. Days 54 and 55
 
 ## Safety and set-up
 
-Everyone wears fitted goggles for plant readings. The cover is lifted only for the measuring turn, and its lifting time is the same on every date. The adult stages the cups and checks for mold the day before and restores the treatment plants after day 56: dark plants to the window, dry plants watered. Seeds and plants are never eaten. No fertilizer, pesticide or laboratory reagent is used. Keep soil in trays and rulers below faces, wipe spills at once, and wash hands at the next scheduled washing. With no live plants, use dated measured photographs said aloud to be kept records; the eight planning components can still be shown but the two conducting ones cannot.
+Everyone wears fitted goggles for plant readings. The cover is lifted only for the measuring turn, and the adult records the actual time uncovered. The adult stages the cups and checks for mold the day before and restores the treatment plants after day 56: dark plants to the window, dry plants watered. Seeds and plants are never eaten. No fertilizer, pesticide or laboratory reagent is used. Keep soil in trays and rulers below faces, wipe spills at once, and wash hands following the safety sheet. With no live plants, use dated measured photographs said aloud to be kept records; record the two conducting components as unavailable if there was no live work.

@@ -12,6 +12,16 @@ Teacher only. Print separately from all student sources and response pages.
 Use shown, shown with help, not yet seen for each component.
 These entries match the current item rows.
 
+## Using the key
+
+Check the first mark from everyone in Together. Recheck after pointing back to the source. Judge each child's final paper separately with the exit entries below. Keep the exit source hidden until its turn.
+
+- Day 114. Show: mark the page. Use P114-1 for the guided check. Collect the X114 work from every child.
+- Day 115. Show: boards. Use P115-2 for the guided check. Collect the X115 work from every child.
+- Day 116. Show: mark the page. Use P116-1 for the guided check. Collect the X116 work from every child.
+- Day 117. Show: mark the page. Use P117-1 for the guided check. Collect the X117 work from every child.
+- Day 118. Show: mark the page. Use P118-1 for the guided check. Collect the X118 work from every child.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 114

@@ -11,7 +11,7 @@ Print "made up, for practice" on every invented card. Read each line aloud once.
 
 ## Day 97 repair (Z from day 96)
 
-A visitor's old map and a town's own map of one coast, made up. Pairs find a farm or a town in each.
+A visitor's old map and a town's own map of one coast, made up. Each child marks the farm on the town map. Compare the blank on the visitor map during the ten-minute group.
 
 ## Day 97 hook
 
@@ -21,16 +21,16 @@ Read again: the Spanish settled at Seloy, a Timucua town. They made its council 
 
 ## Worked leader cards
 
-Card 1. Name: Pedro Menendez de Aviles. Nation: Spain. Role: led the settlers. Decision: founded St. Augustine. Answered to: the Spanish crown (the page does not say; leave the box blank and say why).
+Card 1. Name: Pedro Menendez de Aviles. Nation: Spain. Role: led the settlers. Decision: founded St. Augustine. Answered to: leave blank. The passage does not say.
 Card 2. Name: Seloy, principal chief of the region in 1565 (Florida Museum, U5AG). Nation: Timucua. Role: principal chief; his town had a council house. Decision: blank. The page names Seloy as principal chief but no decision he made.
 
 Discuss: a blank box is honest. The cards differ in how full they are.
 
-## Pairs: Brook School and Hill School, made up
+## On your own: Brook School and Hill School, made up
 
 Brook School: the principal answers to the district office far away. Hill School: the school council answers to the families who send their children.
 
-Each pair sorts who each leader answers to and writes two lines.
+Each child sorts who each leader answers to and writes two lines.
 
 ## Day 98 hook
 
@@ -51,15 +51,13 @@ Card B. Name: John Smith. Nation: England. Role: a member of the colony's counci
 
 Say: Perspective. Two sides of one event.
 
-## Pairs: Captain Ruiz and Elder Pita, made up
+## On your own: the pool and the Wheel Club, invented for practice
 
-A fishing town, made up. Captain Ruiz runs the boats and decides when they go out. Elder Pita keeps the town's records and decides who may fish near the rocks. Captain Ruiz wants to fish more days. Elder Pita wants the fish to last.
-
-Fill a card for each: role, one decision, the interest that explains it.
+Use Mrs. Aziz and Mr. Kato on the student page. Match decisions to stated interests. Compare after both choices.
 
 ## Day 99 repair (C from day 98)
 
-A pair of papers about one beach rule, made up: a lifeguard's notice and a swimmers' letter. Pairs say who made each, why, and what each leaves out.
+A pair of papers about one beach rule, made up: a lifeguard's notice and a swimmers' letter. Each child marks the two maker labels. Compare what each leaves out in the ten-minute group.
 
 ## Day 99 hook
 
@@ -81,9 +79,9 @@ Label card: Made by the Virginia Company in 1622; Edward Waterhouse wrote it as 
 
 Summary of one line (page 12, U5AI), read aloud: the company's report says that before the attack, the colonists thought the peace was firm. So they hardly ever wore swords. The old words are never printed; the report's harsh word for Native people is never read.
 
-## Pairs: the quiet-room pair, made up
+## On your own: the quiet-room pair, made up
 
-Paper 1, by the library staff, says the reading room should stay silent. Paper 2, by the reading club, says the room should allow low talk. Pairs say who made each and why each might say it that way.
+Paper 1, by the library staff, says the reading room should stay silent. Paper 2, by the reading club, says the room should allow low talk. Write the two judgments before comparing maker labels.
 
 ## Board
 
