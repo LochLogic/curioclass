@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:physics,"docs/courses/physics/scope-and-sequence.md; data/plans/physics/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on",2902205a7994e2e3; 0bf8ffc05d8191b2,2026-12-15,docs/reviews/physics/stamp-read-physics-above-delta.md,mechanical re-green (chain.py),pass,mechanical,,frame:physics=docs/courses/physics/frame.md@91ff2ba529febf6b,,
