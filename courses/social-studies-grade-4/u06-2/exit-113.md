@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone.
+
 Enter Massachusetts's region and ratification date in Record B.
 
 ________________________________________________

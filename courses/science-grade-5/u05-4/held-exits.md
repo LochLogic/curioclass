@@ -9,7 +9,7 @@ credit: All ours.
 
 # Section 5.4: covered independent paper
 
-Keep covered until independent work. Print one day only.
+Keep covered until the exit ticket. Work alone.
 Each record headed invented is invented for practice.
 
 ## Day 96
@@ -28,13 +28,11 @@ ________________________________________________________________
 
 [[s05-X97-1]]
 
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
-
-[[s05-X97-2]]
+| Model |
+| --- |
+| &nbsp; |
+| &nbsp; |
+| &nbsp; |
 
 ________________________________________________________________
 

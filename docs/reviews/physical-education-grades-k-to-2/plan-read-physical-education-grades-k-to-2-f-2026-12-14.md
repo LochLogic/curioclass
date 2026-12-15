@@ -41,3 +41,16 @@ Locations below are in `docs/courses/physical-education-grades-k-to-2/`. Times u
 | Cold case | 0 | 2 |
 | Source | 0 | 1 |
 | **Total** | **6** | **3** |
+
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Day 237 clears and inspects every lane between throwing and reaching on both layouts.
+2. Applied. Unit 21 schedules two concurrent assessors for 30, with 45 seconds per moving sentence. A single assessor requires a second block from the lead.
+3. Applied. E232 names the float without giving away its purpose.
+4. Applied. E220 and E223 now span five minutes, with separate narrow-room starts and protected sketch time.
+5. Applied. Day 225 separates parallel practice, six heard messages, paired visible checks and named follow-up.
+6. Applied. E235 asks for one linked account and reserves clarification time.
+7. Applied. Day 223 and the unit example keep the scarf second or last through the revision.
+8. Applied. Day 234 warms up with a forward stop.
+9. Applied. Replaced the unusable handout with the printed page 16 figure reference. Regional context and permissions remain open.

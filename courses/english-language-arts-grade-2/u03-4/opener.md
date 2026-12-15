@@ -13,7 +13,16 @@ The class learns the four moves of a small research cycle: ask, find, note and s
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Day 88 sets up the research-cycle chart and the first note slip. Days 89, 90 and 91 have no exit; the evidence is the note slips, the notes sheet and the heard column. In the foundations block the cycle 15 reader *The Attic Trunk* is read, sorted and spelled.
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 88.** Ask and find. Scan every response before releasing the class for 18 minutes of individual work. Collect the independent note in the first box. Each child says its tag and signals the matching card number.
+- **Day 89.** Feature routes. Scan every response before releasing the class for 30 minutes of individual work. Signal the heading number after hearing all three.
+- **Day 90.** Gist and notes. Scan every response before releasing the class for 30 minutes of individual work. Gesture whether the focus concerns landing or carrying while naming the focus.
+- **Day 91.** Notes into steps. Scan every response before releasing the class for 24 minutes of individual work. Trace the link with a hand from the bill to the face.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

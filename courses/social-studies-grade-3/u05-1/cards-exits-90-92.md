@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 90 to 92
 
-Print "made up, for practice" in small letters at the bottom of each card. Each answer is written, drawn or spoken. The day 90 card is kept in the folder and comes back on day 119 (revised) for the day 120 record.
+Print "made up, for practice" in small letters at the bottom of each card. Give every child a slip. Each answers independently in writing or with marks. Record any dictated response on that child’s slip. The day 90 card is kept in the folder and comes back on day 119 (revised) for the day 120 record.
 
 ## Day 90: Mill Creek Dock Card
 

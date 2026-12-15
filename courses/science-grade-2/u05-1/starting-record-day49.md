@@ -4,6 +4,7 @@ course: science-grade-2
 unit: 5.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Read each heading during On your own. Check both appearance boxes alongside height. Record error E only for a height-only claim. Allow pointing and scribing.
 ---
 
 
@@ -16,4 +17,3 @@ credit: ours
 <div style="margin-top:.1in;border:1px solid #000;height:1in">Leaves: draw them here</div>
 <div style="margin-top:.1in;border:1px solid #000;height:1in">Stem: draw it here</div>
 </div>
-<div style="margin-top:.1in;font-size:90%">Teacher: read each box aloud. A height alone is error E; ask for the leaves and the stem. Mark with the one scale: shown, shown with help, not yet seen. A child may point and have the teacher write.</div>

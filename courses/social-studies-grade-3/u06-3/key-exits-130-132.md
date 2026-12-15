@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 6.3
 version: draft, not yet taught
@@ -8,6 +9,8 @@ credit: ours
 # Teacher key, exit cards days 130 to 132
 
 Teacher only. Keep apart from cards-exits-130-132.md. Marking: shown, shown with help, not yet seen.
+
+Read both answers on every slip. Use U or J on day 131 and D or the practice error S on day 132. For day 133, group a missing purpose with F or address L. Use the second comparison at the table.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

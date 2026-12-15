@@ -12,6 +12,7 @@ audience: teacher
 
 Teacher only. Before class, separate this file from student copies.
 Read each record headed invented aloud as invented for practice.
+Check each child's independent paper. On 96 supply the held graphs. On 97 collect X97-1 with the X97-2 Exit box after five unaided minutes. Hold both until 99.
 
 ## s05-X96
 

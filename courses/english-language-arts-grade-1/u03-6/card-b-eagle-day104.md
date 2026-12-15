@@ -7,7 +7,7 @@ credit: ours
 ---
 # Card B (held), An Oystercatcher's Beak, days 104 and 105
 
-Used for the notes and the transfer paragraph only; the reading items of days 104 and 105 use Heron by the Water and Beaks Find Food (g1-u3-01).
+Used for the notes and the transfer paragraph only; the reading items of days 104 and 105 use Penguin Wings and Woodpeckers, respectively.
 
 Held assessment pages. Keep them in your folder until the check; no day teaches them. Print "invented for practice" at the foot of each page.
 
