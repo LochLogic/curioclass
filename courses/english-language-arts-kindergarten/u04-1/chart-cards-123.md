@@ -7,6 +7,8 @@ credit: ours
 ---
 # Two-column chart cards, day 123
 
+Together, check both columns on every mat before releasing children to draw the new event pair.
+
 Plain picture cards for the chart of the two stories, one picture each, no printed word. Two columns, one for A Tree Beside Our Door and one for Reading Under the Tree, with a shared row between them.
 
 - Shared row: a tree with a child beside it (both enjoy a tree); a plan with an arrow turned aside (both have a plan that changes).

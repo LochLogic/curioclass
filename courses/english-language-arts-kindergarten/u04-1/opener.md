@@ -13,7 +13,9 @@ Days 119 to 124 give the class two stories, one about a girl who looks after a y
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit. The foundations block holds sounds, letters, the day's words, the reader and the rotation. The teacher hears a rotating six children for each exit; a child outside the six is "not yet heard", never "missed". A child may pass at any time. Children do not read the stories; the teacher reads every page, card and direction aloud.
+Fold blank paper in half for retrieval. Use the top for a picture, symbol or mark in Topic and the bottom for the remembered spelling in Foundations. Give separate pockets for exit answers. Allow 60 minutes each for Topic and Foundations. On teaching days, have everyone retrieve a detail in the Warm-up. Inspect every response at the guided check, model the missed link and check again before independent work. Keep picture sentences private and collect all 30 exit strips. For spoken turns record only what you hear. Use the scheduled individual evidence on assessment days. Keep each check closed until its cue. Allow a public pass and a private response.
+
+For reading, cover the art and set aside the exit line. At the table hear the lowest readers and a second group selected from the last results. Collect a sketch and a copied line from the other readers. During cycle checks follow the day's private roster instead. Read titles, prompts and verse aloud.
 
 ## The ideas, at an adult's level
 

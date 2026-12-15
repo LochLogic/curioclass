@@ -7,7 +7,7 @@ credit: ours
 ---
 # Kind packets V25 (day 25)
 
-Six packets, two each for maple, dog and cat, printed from M22, D23 and C24. They add no new animals or plants: the same individuals are laid out again in rows so a group can compare young with young and adults with adults. Say aloud: "These are invented for practice." Each card and strip carries the printed words "invented for practice" where a child sees it.
+Six packets, two each for maple, dog and cat, printed from M22, D23 and C24. Uncover the second young and other adult for the first time. Arrange the two comparison rows. Say aloud: "These are invented for practice." Each card and strip carries the printed words "invented for practice" where a child sees it.
 
 Plain black line drawings on white, thick lines, no shading, no brand names. Captions are as on the first cards.
 
@@ -22,4 +22,4 @@ Maple packets also hold the loose blades MY1, MY2 and MP and the blade of MA, fr
 
 ## Spoken
 
-"Compare young with young. Compare adults with adults. Which kind is different, and what feature tells you?" Each group tells one same and one different. The class asks: "Which evidence changed our model?" Then the class dictates one shared account that joins plants and animals and returns to the schoolyard question without saying where the seedlings came from.
+"Compare young with young. Compare adults with adults. Which kind is different, and what feature tells you?" The two finders choose pairs. The matcher and difference finder compare them. The reporter checks the contrast. Each child records both pairs and one cross-chart observation alone. Then each group has 20 seconds to tell one same and one different. The class asks: "Which evidence changed our model?" Then the class dictates one shared account that joins plants and animals and returns to the schoolyard question without saying where the seedlings came from.
