@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Private response cards
+# Flask response cards
 
 | Card | Use one familiar record |
 | --- | --- |

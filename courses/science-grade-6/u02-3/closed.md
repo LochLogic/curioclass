@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Closed teacher cup
+# Closed cup readings
 
 Invented for practice.
 
