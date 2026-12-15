@@ -9,21 +9,24 @@ credit: ours
 
 Name ______________________
 
-A long paper strip taped on the wall, with a line left to right and an arrow at the right end. The cards are cut and placed by hand. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Cut the cards apart. Put the earliest year on the left.
 
-## Review (3 minutes): three dated cards, invented for practice
+## Warm-up: three dated cards, invented for practice
 
-1900: a child and a horse and cart. 1950: a child and an old car. 2000: a child and a computer. The class places them left to right.
+| 1950 | 2000 | 1900 |
+|---|---|---|
 
-## Four dated cards (7 minutes)
+## Together: four dated cards
 
-- **1798:** Smith's account printed. Marked "when it was written down", not when he was taken.
+Mark move or telling for each year.
+
+- **1798:** Smith's account printed.
 - **1838 and 1839:** Cherokee removal.
-- **1920:** Anna and Catherine arrive.
+- **1920:** Anna arrives.
 - **1991:** Anna and Catherine tell their memories (September and November).
 
-The class places them left to right. "The move and the telling are two dates."
+Place them left to right. "The move and the telling are two dates."
 
-## Ellis Island (8 minutes)
+## Teach: Ellis Island
 
 Two plain sentences, credit National Park Service, Ellis Island fact sheet, read December 2026: "Ellis Island was an immigration station in New York Harbor. It opened in 1892 and closed in 1954."

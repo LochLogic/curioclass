@@ -911,3 +911,30 @@ s02-XF66,divition,,,Y,uses the wrong spelling for the target sound
 s02-XF67,vacasion,,,Y,uses the wrong spelling for the target sound
 s02-XF73,addishun,,,Y,uses the wrong spelling for the target sound
 s02-XF74,solushun,,,Y,uses the wrong spelling for the target sound
+s03-X78F,rattl,,,Y,drops letters from the final syllable
+s03-X79F,cabel,,,AN,reverses le in the last syllable
+s03-X80F,botl,,,Y,drops letters from the final syllable
+s03-X81F,beetel,,,AN,reverses le in the last syllable
+s03-X84F,buckel,,,AN,reverses le in the last syllable
+s03-X85F,paddl,,,Y,drops letters from the final syllable
+s03-X86F,muzzel,,,AN,reverses le in the last syllable
+s03-X88F,sak,,,Y,uses k alone after a short vowel
+s03-X89F,dok,,,Y,uses k alone after a short vowel
+s03-X90F,relok,,,Y,uses k alone after a short vowel
+s03-X91F,trik,,,Y,uses k alone after a short vowel
+s03-X93F,fuge,,,Y,omits d from the dge ending
+s03-X94F,hege,,,Y,omits d from the dge ending
+s03-X95F,juge,,,Y,omits d from the dge ending
+s03-X96F,rige,,,Y,omits d from the dge ending
+s03-X98F,wich,,,Y,omits t from the tch ending
+s03-X103F,mixible,,,Y,substitutes ible for able on the familiar base
+s03-X104F,printible,,,Y,substitutes ible for able on the familiar base
+s03-X105F,lockible,,,Y,substitutes ible for able on the familiar base
+s03-X106F,packible,,,Y,substitutes ible for able on the familiar base
+s03-X108F,praun,,,AO,uses the other spelling of the vowel team
+s03-X109F,thau,,,AO,uses the other spelling of the vowel team
+s03-X110F,dawnt,,,AO,uses the other spelling of the vowel team
+s03-X111F,draun,,,AO,uses the other spelling of the vowel team
+s03-X87,"It dipped in a flower, deep and sweet,",,,C,points to feeding instead of the landing
+s03-X92,Bees are fuzzy.,,,E,names a trait that does not explain a visit
+s03-X116F,I marked a picture instead of any words.,,,S,relies on a picture instead of checking the print

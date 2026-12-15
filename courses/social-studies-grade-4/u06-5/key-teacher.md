@@ -10,6 +10,16 @@ credit: ours
 
 Teacher only. Keep this key apart from student pages and held records. Use one scale per component: shown, shown with help, not yet seen. Leave unobserved components blank. Neutral reading and exact dictation are access supports, not content help.
 
+## Using the key
+
+Check the first mark from everyone in Together. Recheck after pointing back to the source. Judge each child's final paper separately with the exit entries below. Keep the exit source hidden until its turn.
+
+- Day 121. Show: mark the page. Use P121-1 for the guided check. Collect the X121 work from every child.
+- Day 122. Show: mark the page. Use P122-2 for the guided check. Collect the X122 work from every child.
+- Day 123. Show: mark the page. Use P123-1 for the guided check. Collect the X123 work from every child.
+- Day 124. Show: mark the page. Use P124-2 for the guided check. Collect the X124 work from every child.
+- Day 125. Show: mark the page. Use P125-1 for the guided check. Collect the X125 work from every child.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 121

@@ -17,9 +17,12 @@ Day 77 initial models and readiness receive notes only, no category or points.
 Day 93 revisions get dated notes, no hidden rescore.
 Use assessment-record.md separately for day 92 component points.
 
-Use a dated copy for each day. Name both paper items when the half slip has two.
+Use a dated copy each day. Record the half slip and covered Exit box separately.
+Days 81 and 90 have only a slip. Return both parts together when present.
 Record one category for each item's look-for. Keep additional component notes beside the category.
-Everyone returns paper; hear a rotating six, at most 45 seconds each, 4.5 minutes total.
+Everyone returns paper. Where time is set aside for sharing, hear only the planned volunteers.
+During guided work scan every response, correct a missed link and check again.
+Warm-up holds one repair of up to five minutes. Use On your own for the next group.
 Public talk is voluntary. A public pass does not remove the child's paper evidence.
 
 Day: ______ Item/look-for 1: __________________ Item/look-for 2: __________________
@@ -56,6 +59,8 @@ Day: ______ Item/look-for 1: __________________ Item/look-for 2: _______________
 | 28 | __________ | | | | |
 | 29 | __________ | | | | |
 | 30 | __________ | | | | |
+
+Warm-up retrieval and response to the class check: __________
 
 Next named repair day and part: ___________________________
 

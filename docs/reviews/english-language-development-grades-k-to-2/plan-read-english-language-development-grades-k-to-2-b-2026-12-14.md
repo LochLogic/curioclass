@@ -88,3 +88,28 @@ Filtered ELD ledger lookups support the planned-only status in u05-1.md:365, u06
 Each lettered prompt with a separate wait and response was treated as an item. A single telling or page may have several look-fors. The one-actor insets, separate private turns, imaginary prompts and home-language options are workable as specified. No new tool is needed.
 
 This read covers plan evidence. No day files, assessment art or source CSVs were inspected. Actual printed word loads, completed hand-back records, external rights and sensitivity or Spanish reads remain unverified. Timings are estimates calculated from the plans.
+
+## Fixes applied (2026-12-14)
+
+1. **Applied.** Gave E170 speakers different private targets and separated commands from compliance.
+2. **Applied.** Reserved original companion stories for E194 to E197. The complete sky tale stays in instruction.
+3. **Applied.** Limited the opening to pages 1 to 7, held the bell exchange and repair boundaries for their tickets and delayed the recap.
+4. **Applied.** Added visible lesson-to-event links, a timed dictation slot, concurrent access coverage and a separate reread reserve before visits.
+5. **Applied.** Added an independently assembled full comparison caption and budgeted five dictations with extra access coverage.
+6. **Applied.** Replaced the cloth demonstration with a shared pretend display tour and mixed pictures.
+7. **Applied.** Gave mural outlines for adding an implement. Reserved the independent action sketch and label for E126.
+8. **Applied.** Changed E120 to a game recommendation for the puppet’s movement goal.
+9. **Applied.** Kept private voting and asked for a newcomer-specific reason on E128.
+10. **Applied.** Required a directed comparison tied to both feature groups and routed unsupported labels to 160.
+11. **Applied.** Placed and ringed only the small square in the big group.
+12. **Applied.** Required can plus an action on both exits. E167 now asks for an offer for an unfinished path.
+13. **Applied.** Reallocated the nine minutes to one for demonstration, four for layout, three for dictations and echoes and one for collection.
+14. **Applied.** Changed E176 to restoring an overturned cup without naming the target placement.
+15. **Applied.** Required a stance toward the plain placement with visible evidence or equivalent dictation.
+16. **Applied.** Added four named practice observations on 162, 163 and 178 and prioritized unheard replies on return.
+17. **Applied.** Separated the response shapes and exclusions for the eight multipart tickets and E188.
+18. **Applied.** Added A, B and C feedback on 181 and explicit E180 routes on 184 even after a successful check.
+19. **Applied.** Grouped movable words by role with stable cues, repeat access and blank tokens at 5 and 6.
+20. **Applied.** Inserted the conditional host exchange in waiting pairs’ first five available minutes on 135.
+21. **Applied.** Corrected the event rationale and accepted accurate longer retells including the descent and conversation.
+22. **Partly.** Unit and section marking guidance already uses three levels. The generated notes for 133, 158, 182 and 204 still inherit two labels. The day-list owner must correct the source and regenerate.

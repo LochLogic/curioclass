@@ -4,6 +4,7 @@ course: science-grade-2
 unit: 5.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Write one next step with a picture cue. Return day 50 work on day 52, day 52 work on day 53, drafts on day 55 and final feedback on day 56. Use the matching set picture for the repair sort.
 ---
 
 
@@ -15,4 +16,3 @@ credit: ours
 <div style="margin-top:.1in">My next step (one): ______________________________</div>
 <div style="margin-top:.1in">I will try it with: ______________</div>
 </div>
-<div style="margin-top:.1in;font-size:90%">Teacher: write one next step for one component for each child from the record sheet. Read it aloud. Use the marking scale: shown, shown with help, not yet seen.</div>

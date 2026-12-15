@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark a bar first. Locate the capital alone on its own layer.
+
 Compare the two resized bars.
 
 ________________________________________________

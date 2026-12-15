@@ -8,7 +8,7 @@ credit: ours
 
 # Day 87 flood record
 
-Name: ____________________ Date: __________
+Show each row before reset. Check your record on your own.
 
 Day 87: small flow. Record: actual / invented fallback.
 

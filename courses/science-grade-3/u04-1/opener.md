@@ -14,7 +14,7 @@ Five days, 59 to 63. The big question is: "Why do some living things survive in 
 
 ## How the days run
 
-Each day is 45 minutes. Days 59 to 62 end with the 5-minute weather record. Two helpers from the rotating six read the thermometer and the rain jar. Only the helpers touch the equipment. The adult empties the jar. Every child may pass in public talk. The teacher hears the rotating six at each exit.
+Each day is 45 minutes. On teaching days start with a mark from memory. Check every response sheet and repeat a missed link before release. Meet the last exit group during independent work. Hold the ticket until the end. Everyone answers on paper. Unclip the Exit box only at the exit and collect it with the ticket. Allow passes in public talk. Days 59 to 62 include five weather minutes before independent work. On day 59 collect one drawing per child. On day 60 check the action on each first card before trios compare records. On day 61 teach from the class chart, then check the leveling point before children graph. On day 62 check the moose claim before partner work. On day 63 check the evidence phrase for each example before partners question the draft. Protect eight minutes for item G revision.
 
 ## The ideas, at an adult's level
 
@@ -24,7 +24,7 @@ Each day is 45 minutes. Days 59 to 62 end with the 5-minute weather record. Two 
 - **Claim, evidence and reason.** The claim says what. The evidence says what was seen. The "so" says how it helps.
 - **A ring helps without a promise.** Horns face out and calves stay inside. Some hunts still end in food for wolves.
 - **Jobs.** A lookout watches while others dig or eat. A colony shares work among its members.
-- **Scoring item G.** Four points: a food link, a protection link, a cold wind link, and a comparison of the small and large groups and their jobs. Each point needs its supporting record.
+- **Item G.** Four look-fors on the draft and revision. Score the fresh day 76 case only. Check for a food link, a protection link, a cold wind link, and a comparison of the small and large groups and their jobs. Each link needs its supporting record.
 
 ## The errors, in plain words
 
@@ -41,4 +41,4 @@ A non-glass outdoor thermometer, a straight-sided plastic rain jar, a direction 
 
 ## A room with nothing
 
-Use printed cards, a drawn ladder and the dated adult weather record read aloud. Say every number is invented for practice.
+Use printed cards, a drawn ladder and the dated adult weather record read aloud. Label invented animal records separately from dated weather observations.

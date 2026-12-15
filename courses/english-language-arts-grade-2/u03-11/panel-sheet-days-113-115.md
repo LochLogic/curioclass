@@ -23,3 +23,5 @@ Ten rows for the day's presenters. The panel marks the criteria chart; the teach
 | 10 |  |  |  |  |  |  |  |
 
 Mark: shown, shown with help, not yet seen.
+
+Keep one feedback note per speaker. On day 116 attach the partner checklist and the corrected line or contrast to the original observation.

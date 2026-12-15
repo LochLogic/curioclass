@@ -9,11 +9,9 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. After all five records, mark the line. Write the span here.
+
 Redraw the records on the equal-year line.
-
-________________________________________________
-
-________________________________________________
 
 Label the admission span in years.
 

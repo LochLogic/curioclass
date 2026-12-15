@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Hold up the two map codes. Fill the nine entries alone before comparing one.
+
 Use the atlas to fill one missing entry on each strip.
 
 ________________________________________________

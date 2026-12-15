@@ -10,6 +10,8 @@ credit: ours
 
 Teacher only. Name in Before class; keep outside student print.
 
+Days 86 to 88 use a half slip and covered student-page Exit box. Match the two responses in this order, 86 ideas/control, 87 compare/failure, 88 revise/improve. All thirty answer independently for four minutes. Collect for one minute. Check each paper after class. Keep public talk separate.
+
 ## s05-X86-ideas
 
 Two causal site-specific sketches, such as intercepting above, diverting beside or raising the entrance.

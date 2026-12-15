@@ -52,3 +52,20 @@ Job 027, kit 20. **FAIL.** Paths below are relative to `docs/courses/physical-ed
 | **Total** | **4** | **9** |
 
 Section plans account for 3 FIRM and 8 SOFT. Unit plans account for 1 FIRM and 1 SOFT.
+
+
+## Fixes applied (2026-12-14)
+
+1. Applied. The teacher watches the lanes while turning a caller figure and giving audible signals.
+2. Applied. Folded 175 has a dry run and six watched first-send waves.
+3. Applied. Unit 14 and day 159 use retained game and place responses, private confirmation and protected oral access.
+4. Applied. Day 164 locates two brisk minutes outside the circuits and keeps the stretch slow.
+5. Applied. Unit 15 specifies parallel short-period visits and fallback access before feedback.
+6. Applied. Day 179 gives 45 seconds for individual tally comparison after the last throw.
+7. Applied. Day 159 gives both paper prompts aloud between interviews.
+8. Applied. Conduct watches the departing offer so E167 can test the arriving request.
+9. Applied. Day 168 asks for an activity and slow stretch, leaving the benefit for Sam.
+10. Applied. E141 staggers starts across a gap without a side cue.
+11. Applied. E142 uses one phrase per round with an uncalled handoff.
+12. Applied. Day 153 contrasts actions after the place introduction and saves game-first recall.
+13. Applied. The folded route reserves a larger gym before 175 and 178.
