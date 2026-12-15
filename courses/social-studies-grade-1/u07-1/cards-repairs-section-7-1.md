@@ -17,6 +17,6 @@ Each repair card puts a wrong idea beside a right one. The wrong idea is spoken 
 
 **Pip:** "A question about our problem is: which snack do you like?" **Right:** "We ask for a fact we can look for." **Retry:** sort four new question cards onto "a fact we can look for" and "what someone likes".
 
-## J and C: what a note shows, and who is already working (day 72, 5 minutes)
+## J and C: what a note shows, and who is already working (day 72, 3 minutes)
 
 **Pip:** "The note says adults are sweeping the path, so the path is clean." "Nobody helped until we noticed." **Right:** "The note shows adults sweeping. It does not show the path is clean. The adults were already helping." **Retry:** read "May 9, invented for practice. From the grounds crew. Two adults are sweeping the path." Sort sweeping versus finished on the two-sided card, then add one more adult to the helper web.
