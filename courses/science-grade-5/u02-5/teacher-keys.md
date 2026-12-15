@@ -8,7 +8,7 @@ credit: All ours.
 
 # Teacher answer keys
 
-Teacher only. Keep covered until all responses are collected.
+Teacher only. Collect a separate paper from every child before using these keys. Use stated errors to plan the next Warm-up and small group. Hold day 38 feedback for day 41.
 
 ## s02-X34
 
@@ -89,4 +89,3 @@ Formative record: shown, shown with help, not yet seen. A blank stays blank. Ini
 - Sunlight is plant material (D): The stated claim conflicts with the record or the taught matter/energy distinction.
 - Dead snails vanish (E): The stated claim conflicts with the record or the taught matter/energy distinction.
 - Waste returns energy to reeds (F): The stated claim conflicts with the record or the taught matter/energy distinction.
-

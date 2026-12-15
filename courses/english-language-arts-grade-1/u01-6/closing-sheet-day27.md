@@ -4,14 +4,12 @@ course: english-language-arts-grade-1
 unit: 1.6
 version: draft, not yet taught
 credit: ours
+teacher_note: Finish the drawing independently, then rehearse the ending with the trio.
 ---
-# Day 27 closing sheet
+# My closing
 
-A page with one large box and one line.
+Draw the job done.
 
-| Part | |
-|---|---|
-| Draw the job done | (a large empty box) |
-| My closing sentence | ______ |
+{sketch}
 
-Name: ______
+My tool helps us ______.

@@ -4,6 +4,7 @@ course: social-studies-grade-4
 unit: 2.3
 version: draft 2, not ready, not yet taught
 credit: ours
+teacher_note: Give the separate map with the generated half slip. Collect one independent response from every child at the end.
 ---
 # Day 28 exit ticket
 

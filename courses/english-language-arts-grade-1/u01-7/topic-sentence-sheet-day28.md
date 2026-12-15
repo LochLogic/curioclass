@@ -15,4 +15,6 @@ A page with one drawing box and a line of sound boxes below it.
 | Say it | My ______ is a tool for ______. |
 | Print it | [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] [ ] |
 
-A child says the sentence, then prints it with one sound box for each sound. Name: ______
+Use the boxes for one word. Print the sentence below.
+
+__________________________________ Name: ______

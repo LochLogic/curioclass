@@ -12,4 +12,12 @@ rows: 32
 
 # Unit 2 record sheet: our class list
 
-Write each child's name down the left. Each E column is one exit, with one tick for each look-for listed under the table: shown (S), shown with help (H) or not yet seen (N), and the error letter if a gap shows. Days 23 to 25 are the end of the unit: one cell for each look-for, scored 2 when shown on their own, 1 when shown with help, 0 when not yet seen. Never write 0 for a part not yet taught. Put the date in any cell tried again on day 26. A child may pass and show an answer privately; leave the cell blank.
+Enter all 30 names. For each exit look-for, use S for shown, H for shown with help and N for not yet seen. Collect a response from each child, including those who pass on public talk. Record an error letter only for a clear misconception. Use the next Warm-up for one repair and On your own for the other needs.
+
+Days 23 to 25 each have six look-fors. Only S earns one point. H and N earn zero. Keep supported evidence separate. Leave unassigned cells blank. Date each unscored day 26 retry and keep the path sketch.
+
+| Day | Talk only, names heard | Warm-up repair | Small group |
+|---|---|---|---|
+| 11 | | | |
+| 12 | | | |
+| 14 | | | |

@@ -4,8 +4,11 @@ course: social-studies-grade-4
 unit: 2.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Use the incorporated student page for day 17. Do not distribute a duplicate practice page.
 ---
 # Day 17 component work
+
+Use the two maps for the Warm-up. Mark the route detail beside your smaller question. Work alone on the bus diagram before choosing a country with your partner.
 
 ![Made-up route](town-bus.svg)
 

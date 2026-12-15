@@ -11,7 +11,7 @@ credit: All ours.
 Name: ____________________
 
 Never open a jar. Do not touch or sniff its contents.
-Record what is visible, including an unclear view.
+Wash and dry hands after setup. Record a visible detail or an unclear view.
 
 | Day/date | Jar ID | Visible detail | Actual or supplied | Predicted or inferred route |
 |---|---|---|---|---|

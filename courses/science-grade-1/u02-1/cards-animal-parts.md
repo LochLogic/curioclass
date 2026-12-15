@@ -7,7 +7,7 @@ credit: ours
 ---
 # Animal part cards and chain cards (days 13 and 14)
 
-Six sets in envelopes, one for each group of five, and one large set for the teacher. Plain black line drawings on white, thick lines, no shading, no brand names, one big word under each picture. Say aloud that no animal is in the room and that the animals on the cards are from the day 13 picture book.
+Individual sets in envelopes, one for each child, and one large set for the teacher. Plain black line drawings on white, thick lines, no shading, no brand names, one big word under each picture. Say aloud that no animal is in the room and that the animals on the cards are from the day 13 picture book.
 
 ## The six part cards (day 13)
 
@@ -23,6 +23,6 @@ Each card shows its animal in light gray with the one part drawn in thick black.
 
 ## The chain cards (days 13 and 14)
 
-Three cards in a row with arrows between them, one set for each group and one large for the teacher: **what happened** (a blank box and a small ear shape), **the part that senses** (a blank box with an eye and an ear), **the part that moves** (a blank box with a pair of legs). The teacher models the chain on the hare: a gate clicks (what happened), ears (the part that senses), legs (the part that moves). Children lay the chain on the animal side of the chart. On day 14 they lay it on the dog frames.
+Three cards in a row with arrows between them, one set for each child and one large for the teacher: **what happened** (a blank box and a small ear shape), **the part that senses** (a blank box with an eye and an ear), **the part that moves** (a blank box with a pair of legs). The teacher models the chain on the hare: a gate clicks (what happened), ears (the part that senses), legs (the part that moves). Children raise each set of job cards for a scan. Each then sorts again alone, lays the chain on a copy of the hare picture and draws it. Add one chain to the class chart. On day 14 everyone lays links on the dog frames and raises the matching parts in order.
 
 **Spoken:** "What happened? Which part senses it? Which part moves?" Key for the hare: a gate clicks, ears, legs. Say it as a chain, a picture, with no talk of how. The picture of the hare running and the gate are teaching cases; none is used in an exit.

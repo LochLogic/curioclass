@@ -11,7 +11,7 @@ exitlooks: 18;19;20;21;22;23;24;25;26;27;28;29;30;31;32;33;34;35;36;37;38
 
 # Unit 2 formative record
 
-Use only shown, shown with help, not yet seen. Missing evidence/absence stays blank. Initial drawings and jar predictions receive descriptive notes. A letter requires a stated claim, never a missing arrow alone. Readiness flags stay separate from points. Mark the rotating six heard each day; six 45-second turns fit five minutes. Every child submits paper evidence.
+Use only shown, shown with help, not yet seen. Missing evidence/absence stays blank. Initial drawings and jar predictions receive descriptive notes. A letter requires a stated claim, never a missing arrow alone. Readiness flags stay separate from points. On days with public reports, note volunteers separately. Every child submits paper evidence. Record the next Warm-up or small group from the exit, never from participation.
 
 | Student | Date/day | Evidence or stated gap | Next support | Heard today |
 |---|---|---|---|---|
@@ -46,4 +46,4 @@ Use only shown, shown with help, not yet seen. Missing evidence/absence stays bl
 | __________________ | __________ | __________________ | __________________ | ______ |
 | __________________ | __________ | __________________ | __________________ | ______ |
 
-Day 41: retain original marks. Give the assigned retry descriptive route feedback on this record. Return that feedback and the process reflection in individual folders on day 41 after class. Allow 30 teacher minutes after class for these short responses, ours, untested. This is feedback, not another repair lesson. Record unresolved gaps honestly.
+Day 41: retain original marks. Give the assigned retry descriptive route feedback on this record. Return that feedback and the process reflection in individual folders on day 41 after class. Allow 30 teacher minutes after class for these responses and 15 for packet feedback. This is feedback, not another repair lesson. Record unresolved gaps honestly.
