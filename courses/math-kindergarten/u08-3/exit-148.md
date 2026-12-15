@@ -5,7 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft 3, not yet taught
 credit: All ours.
-teacher_note: Read all three sentences aloud. Keep the entire domino hidden, both halves, until every response is collected. The spoken original total and removed amount supply the needed information. The child cannot see the remainder. This fully covered setup replaces the earlier right-half-only cover. Accept a drawing, spoken answer or directed adult mark.
+teacher_note: Read all three sentences aloud. Keep the entire domino hidden, both halves, until every response is collected. The spoken original total and removed amount supply the needed information. The child cannot see the remainder. This fully covered setup replaces the earlier right-half-only cover. Accept a drawing, spoken answer or directed adult mark. Read aloud at Exit ticket only. Every child marks independently or directs a mark. Collect all thirty papers for written feedback.
 exit: half
 ---
 # Day 148
