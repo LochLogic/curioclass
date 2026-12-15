@@ -7,7 +7,7 @@ credit: ours
 ---
 # Where We Are card
 
-One page for a pair. Boxes to fill in:
+One card per child. Use the grid and weather summary on your own. Boxes to fill in:
 
 - Our continent: ______
 - Our hemispheres: north or south ______; east or west ______
