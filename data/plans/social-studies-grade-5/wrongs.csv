@@ -581,3 +581,25 @@ s05-Q3bd,Changing an office's selection method must change its duties.,,,Z,Use o
 s05-Q7claim,All freedoms are unlimited.,,,G,Use only for the stated error. Do not deduct again on the shared response.
 s05-Q7find,Matching words prove matching purposes.,,,H,Use only for the stated error. Do not deduct again on the shared response.
 s05-Q7cite,Naming evidence without explaining its link is enough.,,,I,Use only for the stated error. Do not deduct again on the shared response.
+s05-P60,I like this letter.,,,x,No smaller question or source to investigate.
+s05-P60-recall,The Capitol is a level.,,,x,A building is confused with a jurisdiction.
+s05-P61,Madison made every proposal.,,,x,Recording a proposal does not establish authorship.
+s05-P61-recall,A new state gained only a name.,,,x,Misses a constitution and congressional voice.
+s05-P62,The demand gave each enslaved person a ballot.,,,x,"It concerned representation, not voting by those counted."
+s05-P63,Justice lets officials do anything.,,,x,A goal alone gives no such authority.
+s05-P64,The President writes every law.,,,x,Carrying out a law is confused with making it.
+s05-P65,The arrow means the branches meet.,,,x,It names no constraint or evidence.
+s05-P66,The state court belongs to the executive level.,,,x,Confuses job and level.
+s05-P67,All women had the same property restrictions.,,,x,Drops the qualifications in the property note.
+s05-P68,The proposal finished approval in 1789.,,,x,Proposal and final ratification are distinct.
+s05-P69,Every protection applies without limits.,,,x,Ignores qualifying language.
+s05-P70,"Madison spoke in 1789, so his changes passed.",,,x,The date of a speech does not establish a result.
+s05-P62-recall,Both chambers use population.,,,x,Misses equal Senate representation.
+s05-P63-recall,The bargain freed everyone.,,,x,The count affected political power.
+s05-P64-recall,The White House is legislative.,,,x,Confuses the President with Congress.
+s05-P65-recall,Congress decides court cases.,,,x,Confuses courts and lawmakers.
+s05-P66-recall,"Legislative, executive and judicial.",,,x,These are branches.
+s05-P67-recall,An aim proves everyone enjoyed it.,,,x,Confuses intention and protection.
+s05-P68-recall,A proposal is ratification.,,,x,Confuses a proposed change with approval.
+s05-P69-recall,Only town governments.,,,x,Misses the original federal scope.
+s05-P70-recall,A petition announces an official decision.,,,x,Asking for action is different from deciding.
