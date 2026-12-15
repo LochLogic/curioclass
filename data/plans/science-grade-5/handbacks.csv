@@ -209,47 +209,47 @@ from_day,to_day,what,where,minutes,error,note
 77,78,s04-P77-scale,warm-up,0,,Private component note returned inside the existing repair allocation; no additional reteaching minutes.
 82,84,c2-E82-measure c2-E82-powder c2-E82-metal c2-E82-mineral c2-E82-liquid c2-E82-plan c2-E82-log c2-E82-claim,Private feedback,2,,One private next step; missing practical evidence separate.
 83,84,c2-E83-distance c2-E83-light c2-E83-size c2-E83-shadow c2-E83-daylight c2-E83-stars,Private feedback,3,,One priority gap; no public comparison.
-85,86,s05-X85,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-85,86,s05-X85,Return,5,C,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-86,87,s05-X86-1 s05-X86-2,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-86,87,s05-X86-1 s05-X86-2,Return,5,C,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-87,88,s05-X87,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-88,89,s05-X88-1 s05-X88-2 s05-X88-3,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-88,89,s05-X88-1 s05-X88-2 s05-X88-3,Return,5,C,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-89,90,s05-X89-1 s05-X89-2,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-89,90,s05-X89-1 s05-X89-2,Return,5,B,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-90,91,s05-X90-1 s05-X90-2,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-90,91,s05-X90-1 s05-X90-2,Return,5,G,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-91,92,s05-X91,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-91,92,s05-X91,Return,5,C,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-92,93,s05-X92,Return,5,D,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-93,94,s05-X93,Return,5,D,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-94,95,s05-X94,Return,5,E,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-94,95,s05-X94,Return,5,F,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-95,96,s05-X95-1 s05-X95-2,Return,5,E,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-95,96,s05-X95-1 s05-X95-2,Return,5,H,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-96,97,s05-X96,Return,5,D,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-96,97,s05-X96,Return,5,G,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."
-85,86,s05-P85 s05-P85-retrieve s05-P85-sort,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-86,87,s05-P86,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-87,88,s05-P87,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-88,89,s05-P88 s05-P88-compare,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-89,90,s05-P89,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-90,91,s05-P90,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-91,92,s05-P91,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-92,93,s05-P92 s05-P92-2,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-93,94,s05-P93 s05-P93-2 s05-P93-3,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-94,95,s05-P94,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-95,96,s05-P95 s05-P95-2,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-96,97,s05-P96,Return,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-97,98,s05-P97,Independent,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
-84,86,c2-R84-climate,Climate,10,,"Existing readiness, not repeated on 85: three minutes timescales, four key matching, three fresh oral comparison. Missing results: teach as new."
+85,86,s05-X85,warm-up,5,A,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+85,86,s05-X85,own,5,C,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+86,87,s05-X86-1 s05-X86-2,warm-up,5,A,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+86,87,s05-X86-1 s05-X86-2,own,5,C,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+87,88,s05-X87,warm-up,5,A,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+88,89,s05-X88-1 s05-X88-2 s05-X88-3,warm-up,5,A,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+88,89,s05-X88-1 s05-X88-2 s05-X88-3,own,5,C,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+89,90,s05-X89-1 s05-X89-2,warm-up,5,A,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+89,90,s05-X89-1 s05-X89-2,own,5,B,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+90,91,s05-X90-1 s05-X90-2,warm-up,5,A,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+90,91,s05-X90-1 s05-X90-2,own,5,G,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+91,92,s05-X91,warm-up,5,A,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+91,92,s05-X91,own,5,C,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+92,93,s05-X92,warm-up,5,D,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+93,94,s05-X93,warm-up,5,D,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+94,95,s05-X94,warm-up,5,E,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+94,95,s05-X94,own,5,F,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+95,96,s05-X95-1 s05-X95-2,warm-up,5,E,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+95,96,s05-X95-1 s05-X95-2,own,5,H,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+96,97,s05-X96,warm-up,5,D,"One five-minute repair within visible recall. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+96,97,s05-X96,own,5,G,"Five minutes with the group chosen from the last exit during On your own. Give the printed contrast to all who need it. Preserve originals. Give descriptive feedback for copying, location or climate gaps."
+85,86,s05-P85 s05-P85-retrieve s05-P85-sort,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+86,87,s05-P86,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+87,88,s05-P87,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+88,89,s05-P88 s05-P88-compare,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+89,90,s05-P89,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+90,91,s05-P90,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+91,92,s05-P91,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+92,93,s05-P92 s05-P92-2,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+93,94,s05-P93 s05-P93-2 s05-P93-3,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+94,95,s05-P94 s05-P94-bars,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+95,96,s05-P95 s05-P95-2 s05-P95-inset,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+96,97,s05-P96,warm-up,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+97,98,s05-P97 s05-P97-anchor,Independent,0,,Return retained notes with folder; no added conference or score. Day 98 folder stays closed without interpretation.
+84,86,c2-R84-climate,Together,10,,"Use the existing results. Three minutes for timescales, four for the map key and three for a fresh comparison. Teach all if results are missing or over ten missed."
 97,99,s05-X97-1 s05-X97-2,feedback,0,,"Return with assessment feedback, never on 98."
 98,99,s05-Q1a s05-Q1b s05-Q1c s05-Q1d s05-Q1e s05-Q2a1 s05-Q2a2 s05-Q2b1 s05-Q2b2 s05-Q2c1 s05-Q2c2 s05-Q2c3,feedback,5,,"Return original 24 points privately; priorities go to existing separate repair rounds, no rescore."
-98,99,Q1/Q2 and E97 priority component gaps,Return,15,,Three five-minute parallel rounds maximum per child. Teacher three four-minute visits plus three routing minutes. Whole-class move replaces a round; log remaining gaps.
+98,99,Q1/Q2 and E97 priority component gaps,Return and repair,15,,"Three five-minute rounds, up to four groups per round. Teacher with the largest for four minutes plus one minute routing. A class contrast can replace a visit."
 99,100,s05-R99-systems s05-R99-air s05-R99-distribution s05-R99-salt s05-R99-access,Retrieve,0,,Return private written feedback after class; no promised extra repair lesson. Forward unresolved gaps with existing unit-6 retrieval.
 99,103,unit-6 design/resource handoff notes,Return,0,,"Notes only, not another readiness check or added lesson allocation."
-86,87,s05-P86-climate s05-P86-key s05-P86-recheck s05-P86-extension,Return,0,,Return support notes with existing packet; no additional conference.
+86,87,s05-P86-climate s05-P86-key s05-P86-recheck s05-P86-extension,warm-up,0,,Return support notes with existing packet; no additional conference.
 99,100,s05-P99-A s05-P99-B s05-P99-C s05-P99-D s05-P99-E s05-P99-F s05-P99-G s05-P99-H s05-P99-design s05-P99-resource,Retrieve,0,,"Private written feedback after class, same folder as assigned retry; notes only, no new promised teaching time."
 100,101,s06-X100-1 s06-X100-2,Return,5,B,Private originals plus fresh component move. More than a third uses reserved round; otherwise assigned parallel work. Log unresolved needs.
 100,101,s06-X100-1 s06-X100-2,Return,5,I,Private originals plus fresh component move. More than a third uses reserved round; otherwise assigned parallel work. Log unresolved needs.
