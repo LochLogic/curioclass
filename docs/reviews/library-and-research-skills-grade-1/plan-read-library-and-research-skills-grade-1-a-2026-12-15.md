@@ -79,3 +79,25 @@ Filtered ledger checks support K 1.1 wonder, cycle and self-check, K 2.1 bin cho
 ## For the lower layers
 
 No days or source rows were opened. I checked the planned facts against unit field 10 and explicit source-to-check flags. Confirm the final art, actual credits, checked dates and cold wording when those materials exist. Keep leaf colors, drum sound and clock parts on the source list (`u01-1.md:174`). The [PK to 2 band file](https://slsa-nys.libguides.com/ld.php?content_id=48182680) remains a browser check for the revised grade 1 cells in `s01.md:110`, `s02.md:112`, `s03.md:108` and `s04.md:125`. This is the units' existing flag. I did not re-fetch it.
+
+## Fixes applied (2026-12-15)
+
+1. Applied (FIRM). Restored the nursing model and fresh robin read-aloud. E21 keeps every feeding sketch separately from heard findings and returns the comparison on day 22. Updated D and the ledger.
+2. Applied (FIRM). E3b keeps the feature and what it could reveal together. Use E only for an observed unrelated reason. Return the link to everyone on day 4.
+3. Applied (FIRM). E16c and E17b keep the credit delivered to a listener on a strip separately from heard words. The inverted Tag cover separates writer and artist. Return missing parts on days 17 and 18.
+4. Applied (FIRM). E4 mixes matching and conflicting originals for each reading. Keep each child's original with the keep circle or move arrow and hear the edit in pairs.
+5. Applied (FIRM). Both day 2 rounds now allocate 10, 60, 30, 10, 120 and 10 seconds, including 15 private visits per round.
+6. Applied (FIRM). Day 10 gives the opening four minutes and the repeat comparison one. E10 secures both marks before talk. The stone comparison opens the day 12 share.
+7. Applied (FIRM). E18a exposes one window. Both details stay on the drawing. Finders give the conclusion to neighbors during the last drawing minute on both routes.
+8. Applied (FIRM). Day 9 models a name request after a page error. Reserve the reward for E9 and the pass for day 11. Updated the ledger.
+9. Applied (FIRM). Unit 3 field 5 and day 19 move collection into closing and budget a neutral reread and one scribed selection outside stations. Keep both individual oral turns. Refer extra coverage or a split check to the frame owner.
+10. Applied (SOFT). Carry day 25 flags through the check. Include every flag holder in day 27 reader repair with a point or mime. Keep one retry by first check miss.
+11. Applied (SOFT). Unit 4 field 5 and day 26 retain two private reminders, both direct replies and 15 seconds for a delayed answer. Refer longer turns for coverage or a split check before class.
+12. Applied (SOFT). Days 4 and 22 use a topic word and detail-free icon before the first mark, including the sunflower fallback.
+13. Applied (SOFT). The day 3 fold-in puts the model and bin choice on day 4, preserves closed-book recall, returns E2 with C repair and limits public sharing to three.
+14. Applied (SOFT). E8 asks whether boots went into the box. Keep the three headings and judge number tracking separately.
+15. Applied (SOFT). Unit 2 field 5 and day 11 show seeds in all three garden views. Only the path shows their location on the plant. Kept the question, order and key.
+16. Applied (SOFT). E24 separates the change from heard wording. Log replays, recast for everyone, rotate day 25 listening and check each wish directly on day 26.
+17. Applied (SOFT). Replaced stray question-mark delimiters on days 21 to 24 with quotation marks and kept question marks on questions.
+18. Applied (SOFT). Units 1 and 4 field 3 now identify written kindergarten work. Earlier Grade 1 library handoffs remain planned only.
+19. Applied (SOFT). Days 7, 15 and 21 fold earlier moves into teacher modeling and materials setup. Retained skipped-unit support.
