@@ -11,6 +11,8 @@ Teacher only. Keep apart from the exit cards (cards-exits-49-52.md); never hand 
 
 Day 49 practice record: write one cue, read on day 66 and scored as the revised Q10.
 
+Collect a paper response from every child. Allow 15 minutes after class for 30 sets at 30 seconds each. Include the day 51 exit box. Keep the day 49 slip for written feedback and revision.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 49
