@@ -11,7 +11,7 @@ rows: 30
 
 Teacher only. Scale: shown, shown with help, not yet seen. Pending is a scheduling flag, not a grade. Unheard date stays blank. Record item, initial work/words, help, written feedback, revision and judgment separately. Do not infer reasons from marks.
 
-| Roster | Name | Exit group | Conference day | Heard date / item / help |
+| Roster | Name | Talk group | Conference day | Heard date / item / help |
 |---|---|---|---|---|
 | 1 | __________________ | 1 | 101 | __________________ |
 | 2 | __________________ | 1 | 101 | __________________ |
@@ -44,11 +44,15 @@ Teacher only. Scale: shown, shown with help, not yet seen. Pending is a scheduli
 | 29 | __________________ | 5 | 103 | __________________ |
 | 30 | __________________ | 5 | 103 | __________________ |
 
-Exit schedule: day 101: group 5; day 102: group 1. All thirty return paper. Unheard optional reasons stay pending; never repeat a complete secure battery.
+Private talk during exits: day 101: group 5; day 102: group 1. All thirty return paper. Keep unheard reasons pending. Never repeat a completed conference.
 
 ## Copy per child and component
 
 Name: __________________  Item: __________________
+
+Warm-up mark ______  Together response ______  After retry ______
+
+Exit paper ______  Next group and day ______  Return part ______
 
 | Component | Initial response/date | Help | Written feedback/date | Revision/date | Scale/judgment date | Pending action/day |
 |---|---|---|---|---|---|---|

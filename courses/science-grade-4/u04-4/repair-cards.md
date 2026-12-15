@@ -4,13 +4,10 @@ course: science-grade-4
 unit: 4.4
 version: draft, not yet taught
 credit: ours
+teacher_note: Show: mark the page. Check every response for private task marks, redirect from feedback. Second half of Targeted repair, five minutes. Four groups work on paper at once, and each child does one assigned move. Stay with the group for the commonest need. A need shared by more than ten children becomes the whole-class move. The first half returns day 70 papers, with the H sketches if needed: intact layers, then the same layers cut by a notch. Use item P73-rock, P73-land, P73-layer, P73-history or P73-ruler with its card. Use F only when a child states that rule. Never sketch a cap over breaks. There is no new practical turn. Ruler work stays within the controls group.
 ---
 
 # Choose one evidence repair
-
-Teacher notes. Second half of Targeted repair, five minutes. Four groups work on paper at once, and each child does one assigned move. Stay with the group for the commonest need. A need shared by more than ten children becomes the whole-class move. The first half returns day 70 papers, with the H sketches if needed: intact layers, then the same layers cut by a notch. Use item P73-rock, P73-land, P73-layer, P73-history or P73-ruler with its card. Use F only when a child states that rule. Never sketch a cap over breaks. There is no new practical turn.
-
-Give out only the cards below.
 
 | Group | Wrong | Right |
 |---|---|---|

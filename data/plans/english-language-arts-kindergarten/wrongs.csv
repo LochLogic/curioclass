@@ -589,13 +589,13 @@ c2-Y15b,Tells about a game at home.,,,J,the text is replaced by what the child k
 c2-Y16b,Draws a house.,,,O,the drawing leaves the topic
 c1-X79a,Says wi and g.,,,G,a sound is dropped
 c1-X79b,Writes ru.,,,L,a sound is left out
-c1-X79c,Gives the sound for the name.,,,A,the name is given for the sound
+c1-X79c,Gives the sound for the name.,,,A,a sound is given for a name
 c1-X79d,Tells about a pup at home.,,,J,the text is replaced by what the child knows
 c2-X160a,Gives the long sound for the short.,,,K,short and long are mixed
 c2-X160b,Says the whole word is new.,,,P,the changed sound is missed
 c2-X160c,Writes pd.,,,L,a sound is left out
 c2-X160d,Says the web.,,,N,a detail is named as the topic
-c2-X160e,Guesses from the picture.,,,M,guesses from the first letter
+c2-X160e,Reads run for rug.,,,M,guesses from the start of the word
 s01-X20v2,Mira is nice,,,E,a statement is offered when a question is needed
 s01-X26,draws a toy that is not Pip's pick,,,L,the toy recorded is not the preference Pip named
 s02-X44a,points to the sky with no clouds,,,AC,only the familiar sky meaning
@@ -897,3 +897,42 @@ s03-X115F,sid,,,U,Reread the middle letter with its short sound.
 s03-X116F,Rebuilds will sound by sound.,,,S,Remap the remembered part and reread in a sentence.
 s03-X117F,vee,,,T,Gives the letter name.
 s03-X118F,The mop on a van.,,,B,The picture shows the wrong action or place.
+s04-X119F,Peg is under a roof,,,Y,The account conflicts with the printed line.
+s04-X120F,Peg runs to a tree,,,Y,The account conflicts with the printed line.
+s04-X121F,Peg plays in the yard,,,Y,The account conflicts with the printed line.
+s04-X122F,Peg eats,,,Y,The account conflicts with the printed line.
+s04-X124F,The pot is wet,,,Y,The account conflicts with the printed line.
+s04-X125F,Pam is at the tap,,,Y,The account conflicts with the printed line.
+s04-X128F,They run to the tap,,,Y,The account conflicts with the printed line.
+s04-X130F,The tub is green,,,Y,The account conflicts with the printed line.
+s04-X131F,One child runs to Peg,,,Y,The account conflicts with the printed line.
+s04-X133F,Peg is beside the tub,,,Y,The account conflicts with the printed line.
+s04-X135F,Gus is at a log,,,Y,The account conflicts with the printed line.
+s04-X136F,The moss is dry,,,Y,The account conflicts with the printed line.
+s04-X137F,Gus pats,,,Y,The account conflicts with the printed line.
+s04-X139F,Meg tugs,,,Y,The account conflicts with the printed line.
+s04-X141F,A nut falls in a cup,,,Y,The account conflicts with the printed line.
+s04-X144F,Tim runs away,,,Y,The account conflicts with the printed line.
+s04-X146F,Tess is in the shed,,,Y,The account conflicts with the printed line.
+s04-X147F,Ben napped in the hut,,,Y,The account conflicts with the printed line.
+s04-X148F,Ben runs to the hut,,,Y,The account conflicts with the printed line.
+s04-X149F,Tess was in the shed,,,Y,The account conflicts with the printed line.
+s04-X151F,Peg runs away,,,Y,The account conflicts with the printed line.
+s04-X152F,Tim can sit on it,,,Y,The account conflicts with the printed line.
+s04-X153F,Peg runs up to Tim,,,Y,The account conflicts with the printed line.
+s04-X154F,Tim has it,,,Y,The account conflicts with the printed line.
+s04-X156F,Tim likes it,,,Y,The account conflicts with the printed line.
+s04-X157F,Peg says yes,,,Y,The account conflicts with the printed line.
+c2-X160f,Writes cd.,,,L,the middle vowel is missing
+c1-M23,Talks about another game.,,,J,leaves the text or misses the requested detail
+c1-M24,It stays still.,,,J,leaves the text or misses the requested detail
+c1-M25,Repeats the page without asking.,,,J,leaves the text or misses the requested detail
+c1-M23b,Talks about another game.,,,J,leaves the text or misses the requested detail
+c1-M24b,It stays still.,,,J,leaves the text or misses the requested detail
+c1-M25b,Repeats the page without asking.,,,J,leaves the text or misses the requested detail
+c2-Y17,Noor.,,,J,leaves the text or misses the requested detail
+c2-Y17b,Teo.,,,J,leaves the text or misses the requested detail
+c1-P79a,Shows i.,,,K,vowel association is missing
+c1-P79b,The cart.,,,J,leaves the text or misses the requested detail
+c2-P160a,Changes letters for the long sound.,,,K,vowel association is missing
+c2-P160b,The snail.,,,J,leaves the text or misses the requested detail

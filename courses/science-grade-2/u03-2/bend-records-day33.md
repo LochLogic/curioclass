@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-2
 unit: 3.2
 version: draft, not yet taught
@@ -8,7 +9,7 @@ credit: ours
 
 # Invented bend records (day 33, fallback)
 
-Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one. Used if the strips fail. Read it as if the class had measured it.
+Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one. Used if the strips fail. Show only the table, separate from actual readings. Use the same row for both trials on the paper path.
 
 | Strip | Drop at the middle (cm) |
 | --- | --- |

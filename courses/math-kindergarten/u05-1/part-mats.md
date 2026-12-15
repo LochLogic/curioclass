@@ -5,7 +5,7 @@ unit: 5.1
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Teacher supplies the started record for a repair, or the section block's loose-piece whole for child-led work. Read labels aloud; never copy an assessment stimulus.
+teacher_note: Teacher supplies the started record for a repair, or the loose pieces for Two mats. Use Partners through day 99 and Together on days 100 to 102. Read labels aloud; never copy an assessment stimulus.
 ---
 # Part mats
 

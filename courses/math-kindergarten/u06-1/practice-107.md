@@ -5,6 +5,7 @@ unit: 6.1
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Check the label after the move. If width drives the choice, match each square back.
 ---
 # Practice 107
 

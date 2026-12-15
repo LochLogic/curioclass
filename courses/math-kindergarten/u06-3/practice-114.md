@@ -5,6 +5,7 @@ unit: 6.3
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Scan the corrected part. Move each extra once and retry a skipped touch.
 ---
 # Practice 114
 

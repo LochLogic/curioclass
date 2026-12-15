@@ -11,8 +11,14 @@ Every card prints "invented for practice". No brand names. Plain black line draw
 
 ## Eight sorting cards (two hoops: a thing you can hold; work done for you)
 
-**Good:** a loaf of bread; a pair of shoes; a toy kite; a jar of jam.
-**Service:** a haircut; a guitar lesson; a bus ride; a help line answered from another state.
+1. Bread
+2. Haircut
+3. Shoes
+4. Guitar lesson
+5. Bus ride
+6. Kite
+7. Help line
+8. Jam
 Shoes and the help line come from far away.
 
 ## What it costs to make
@@ -20,15 +26,11 @@ Shoes and the help line come from far away.
 **Picture:** A baker's kitchen. A sack of flour. An oven. Two helpers kneading.
 **Say:** "A baker pays for flour (materials), an oven (equipment) and helpers' time (workers). A cost is what a maker pays for to make it." Pip's wrong idea I.
 
-## Shoe factory card and cost chart (pairs)
+## Shoe factory card and cost chart (work alone)
 
 **Picture:** A factory with a stack of leather hides, a bag of thread, a cutting table, a stitching machine and workers at benches.
-**Chart (blank):** Materials: ______ Equipment: ______ Workers: ______. Pairs fill one word or drawing in each.
+Use your own cost chart. Compare it with the bakery afterward.
 
-## Repair cards (day 40 Return and repair, error M; small group, error C)
+## Repair cards (day 40 Warm-up, error M; small group, error C)
 
 **Picture:** A wool hat card: sheep on a far farm, a hat maker far away, a shop near, arrows from the sheep to the maker to the shop. Follow the arrow. **Picture:** A farm card with two incoming arrows, tools and feed, from near and from far.
-
-## Key (teacher)
-
-Goods: bread, shoes, kite, jam. Services: haircut, lesson, bus ride, help line. Costs: flour, an oven, helpers. Chart: leather hides and thread; cutting table and stitching machine; workers at benches.

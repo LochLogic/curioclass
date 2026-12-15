@@ -24,4 +24,6 @@ Limit of our tests: ____________________
 
 Next test and why: ____________________
 
+After the transfer packet is collected, discuss your own logs only.
+
 Peer's question: ____________________ My response: ____________________

@@ -23,4 +23,4 @@ One sentence for each column:
 3. Magnet to steel: ____________
 4. Rubbed to paper: ____________
 
-Trace gravity and the thread?s pull on the clip. Point to the column that helps with the latch.
+Trace gravity and the thread's pull on the clip. Point to the column that helps with the latch.

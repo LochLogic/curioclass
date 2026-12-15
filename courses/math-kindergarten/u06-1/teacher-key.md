@@ -10,13 +10,22 @@ credit: All ours.
 
 Keep this key private. Read each question aloud from its original picture master. Use shown, shown with help, not yet seen. Ordinary access and mathematical help are recorded separately.
 
+## Using the key
+
+Scan all Warm-up marks. In Together, check every response before the next step. Use the following cues for the practice picture. Keep the ticket hidden. Every child marks each exit independently. The listening roster adds talk evidence only. Keep unheard words open.
+
+- Day 104. Check that every child restores the single missed visit during On your own. Sweep the rows again for any gap.
+- Day 105. Check for just one tick at the flag. Lift the pointer and repeat the stop if a visit repeats.
+- Day 106. Check the released pair. For an overshoot, slide the completed selection aside and retry.
+- Day 107. Check the label after the move. If width drives the choice, match each square back.
+
 ## s06-X104
 
 Mark your count of the bells.
 
 Answer: 13; thirteen unique visit marks.
 
-Look for: One visit per bell and a total of 13. Accept a link to the mixed bank or a dictated total. Track visits and total separately. | Stimulus: courses/math-kindergarten/u06-1/exit-104.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independent fixed-picture tracking and total.
+Look for: One visit per bell and a total of 13. Accept a link to the mixed bank or a dictated total. Track visits and total separately. | Stimulus: courses/math-kindergarten/u06-1/exit-104.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independent fixed-picture tracking and total.
 
 Shown: Thirteen ticks and 13. | Not yet seen: Twelve after visible omission.
 
@@ -28,7 +37,7 @@ Show a count that goes once around these stickers.
 
 Answer: 15; fifteen unique visits, stop before returning to flag.
 
-Look for: Start at the flag and mark each sticker once in either direction. No written numeral required. | Stimulus: courses/math-kindergarten/u06-1/exit-105.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Independently generate circular visit record.
+Look for: Start at the flag and mark each sticker once in either direction. No written numeral required. | Stimulus: courses/math-kindergarten/u06-1/exit-105.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Independently generate circular visit record.
 
 Shown: Fifteen visits, stopping before first. | Not yet seen: Sixteen after revisiting flagged sticker.
 
@@ -40,7 +49,7 @@ Count leaves both ways.
 
 Answer: 18 each way, with two complete visit traces and both totals.
 
-Look for: Trace the leaves once in each direction. Look for 18 above and 18 below with a bank link or dictated total per pass. Record visits separately from totals. | Stimulus: courses/math-kindergarten/u06-1/exit-106.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Record a count in both directions with a total for each route.
+Look for: Trace the leaves once in each direction. Look for 18 above and 18 below with a bank link or dictated total per pass. Record visits separately from totals. | Stimulus: courses/math-kindergarten/u06-1/exit-106.md. Read aloud. Allow one minute to launch and one to collect. All mark both panels. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Record a count in both directions with a total for each route.
 
 Shown: 18 both ends with complete traces. | Not yet seen: 17 after observed omission on one pass.
 
@@ -52,7 +61,7 @@ Count from seven through eleven.
 
 Answer: Seven, eight, nine, ten, eleven; five paper marks.
 
-Look for: Hear the supplied start and ordered continuation. Every child makes five paper marks; marks alone do not establish unheard words. The second panel shares one half slip with s06-X106a. Hear three children per ask, six total; return the slip day 107. | Stimulus: courses/math-kindergarten/u06-1/exit-106.md. Read aloud. Allow one minute to launch and one to collect. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently continue a supplied oral start with a paper trace.
+Look for: Hear the supplied start and ordered continuation. Every child makes five paper marks; marks alone do not establish unheard words. The second panel shares one half slip with s06-X106a. Hear three children per ask, six total; return the slip day 107. | Stimulus: courses/math-kindergarten/u06-1/exit-106.md. Read aloud. Allow one minute to launch and one to collect. All mark both panels. Hear three per panel in two three-minute blocks. Each turn takes 45 seconds. | Shape: Independently continue a supplied oral start with a paper trace.
 
 Shown: Seven through eleven, five marks. | Not yet seen: Starts at one.
 
@@ -64,7 +73,7 @@ Explain what happens to the number when these buttons move.
 
 Answer: Same fifteen buttons moved; none entered or left.
 
-Look for: Accept complete one-to-one links or another explanation showing the same fifteen with nothing added or lost. No numeral required. | Stimulus: courses/math-kindergarten/u06-1/exit-107.md. Read aloud. Allow one minute to launch and one to collect. Hear six during six minutes of paper work. Each turn takes 45 seconds. | Shape: Explain the move by making links between two views.
+Look for: Accept complete one-to-one links or another explanation showing the same fifteen with nothing added or lost. No numeral required. | Stimulus: courses/math-kindergarten/u06-1/exit-107.md. Read aloud. Allow one minute to launch and one to collect. All mark for six minutes. Hear six during marking. Each turn takes 45 seconds. | Shape: Explain the move by making links between two views.
 
 Shown: Only spaces changed; all fifteen match. | Not yet seen: More because wider.
 

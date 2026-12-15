@@ -30,8 +30,8 @@ from_day,to_day,what,where,minutes,error,note
 20,21,s02-E20a,Return and repair,0,B,written picture-cue feedback; day 21 response group lays the sequence in date order
 20,21,s02-E20a,Return and repair,0,C,written picture-cue feedback; day 21 response group points along the chain card
 20,21,s02-E20b,Return and repair,0,D,written picture-cue feedback; day 21 response group points to the working shape
-23,24,s03-X23a s03-X23b,Return and repair,5,A,lay the wrong and right sentences beside the day 23 dog packet; each child marks one same and one not-the-same on the packet
-24,25,s03-X24a s03-X24b,Return and repair,5,B,two cats with different patches side by side; children point to the features that stay the same
+23,24,s03-X23a s03-X23b,warm-up,5,A,lay the wrong and right sentences beside the day 23 dog packet; each child marks one same and one not-the-same on the packet
+24,25,s03-X24a s03-X24b,warm-up,5,B,two cats with different patches side by side; children point to the features that stay the same
 25,27,s03-X25a s03-X25b,Return and repair,3,B,"the B group finds shared features in two different-looking ones, with the teacher"
 25,27,s03-X25b,Return and repair,3,C,the C group traces the labeled seed path on the day 22 maple card with a finger
 26,27,s03-E26a s03-E26b s03-E26c s03-E26d s03-E26e s03-E26f s03-E26g s03-E26h s03-E26i s03-E26j s03-E26k s03-E26l,feedback,10,,each child hears the picture comment written on the day 26 record and revises it; a child who can point to the mark and say the observation shows it
@@ -39,21 +39,21 @@ from_day,to_day,what,where,minutes,error,note
 26,27,s03-E26d s03-E26e s03-E26j s03-E26k s03-E26l,Return and repair,0,B,the same repair as the B group above
 26,27,s03-E26f,Return and repair,0,C,the same repair as the C group above
 28,29,s04-X28,Warm-up,2,,lay the doorstop card and point to the spring that moves back and forth; say it moves back and forth while we hear it
-31,32,s04-X31b,Return and repair,5,A,"children open their day 31 sheets at box 3, band free and band held, and say I held it, I heard ___; a third or fewer are heard in a two-minute small group at the demonstration table"
+31,32,s04-X31b,Warm-up,5,A,"Compare the free and held band marks and repeat the prediction for equal starts. If few missed, use the two-minute group during On your own instead."
 32,34,s04-X32,Return and repair,3,B,lay the fixed-paper sound-off and sound-on records side by side; children point to which box shows motion; folded into day 34 because day 33 reteaches nothing
 32,34,s04-X32,Return and repair,3,C,repeat the no-touch comparison from the held-back record and name what stayed the same; folded into day 34
 33,34,day 33 sheets with picture-cue feedback,Read feedback and revise,10,,each child hears the picture comment written on the day 33 sheet and revises the account; a child who can point to the mark and say the observation shows it
 33,34,s04-E33a,Return and repair,3,A,repeat the free-and-held pair on the held-back ruler record; the A group
 33,34,s04-E33b,Return and repair,0,B,the same repair as the day 32 B group above
 33,34,s04-E33b,Return and repair,0,C,the same repair as the day 32 C group above
-38,39,s05-X38,Return and repair,5,A,"a closed paper bag with a sticker inside, before and after it is opened; children point to the picture where the light changed; a third or fewer are heard in a small group at the demonstration table"
-39,40,s05-X39,Return and repair,5,B,a book light off and then on inside a closed suitcase; children point to the picture where nothing else is lit
-40,41,s05-X40,Return and repair,5,A,"a closed pencil case with a sticker inside, before and after the lid is opened; children point to the picture where the light changed"
-41,42,s05-X41,Return and repair,5,B,"a bike light in a closed drawer, seen through a crack; children point to the picture where nothing else is lit"
-42,43,s05-X42,Return and repair,3,A,"a toy in a shut toy chest, before and after the lid lifts; others do the same pair on a printed card"
-42,43,s05-X42,Return and repair,3,B,"a flashlight on under a blanket, its glow seen at the edge; others do the same pair on a printed card"
-43,44,s05-X43b,Return and repair,4,E,"tape the flashlight spot on a picture and change only the piece, with 1 minute to settle in the part"
-44,45,s05-X44,Return and repair,4,C,compare the screens behind and beside the fixed mirror; children point to the one that shows light going through
+38,39,s05-X38,warm-up,5,A,Compare the closed paper bag and the open bag with the sticker visible. Everyone signals which look let light in.
+39,40,s05-X39,warm-up,5,B,a book light off and then on inside a closed suitcase; children point to the picture where nothing else is lit
+40,41,s05-X40,warm-up,5,A,"a closed pencil case with a sticker inside, before and after the lid is opened; children point to the picture where the light changed"
+41,42,s05-X41,warm-up,5,B,"a bike light in a closed drawer, seen through a crack; children point to the picture where nothing else is lit"
+42,43,s05-X42,warm-up,3,A,"a toy in a shut toy chest, before and after the lid lifts; others do the same pair on a printed card"
+42,43,s05-X42,own,3,B,Small group compares the glow under a blanket with the light off and on while others record the three trials.
+43,44,s05-X43b,warm-up,4,E,"tape the flashlight spot on a picture and change only the piece, with 1 minute to settle in the part"
+44,45,s05-X44,warm-up,4,C,Compare the screens behind and beside the fixed mirror. Point to the screen that would show light passing through.
 45,47,s05-X45a,Return and repair,0,D,"taken with group C: the mirror card goes in the blocks hoop and turns light is marked on a separate line; not before day 46, a check"
 45,47,s05-X45a,Return and repair,0,C,"taken with group C with D on day 47: the screens behind and beside the fixed mirror, then the mirror card in the blocks hoop"
 45,47,s05-X45b,Return and repair,0,E,the E group marks a fixed-stand picture on its own while the teacher works with the other groups
@@ -136,3 +136,9 @@ from_day,to_day,what,where,minutes,error,note
 67,68,c2-S67b,Return and repair,1,W,report card and full-day strip; point to which one shows sunrise and sunset
 4,5,s01-P4-2,Warm-up,0,,Return the moon logs with the timed path for the opening trace.
 1,2,s01-X1b,Warm-up,0,,Return all flagpole drawings with the first accounts.
+22,23,s03-X22a s03-X22b,own,2,,Revisit shared features and aligned bases with those needing a retry after the maple Warm-up.
+23,24,s03-X23a s03-X23b,own,2,B,Point to a matching feature despite different markings. Retry independently.
+28,29,s04-X28b,Warm-up,0,,Use the same doorstop review as X28. Trace the moving part and give the reason.
+29,30,s04-X29,Warm-up,2,,"Compare sweep and pluck if many chose still. If few, use two minutes during On your own instead."
+30,31,s04-X30,Warm-up,2,,"Show a repeat with the same tray and tap if many missed. If few, use two minutes during On your own instead."
+31,32,s04-X31a,Warm-up,0,,Use the same band comparison as X31b to check equal starts.

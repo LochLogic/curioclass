@@ -6,6 +6,7 @@ stretch: 6
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket. Every child marks privately. Read the bank neutrally. Each child links both totals or dictates them, then quietly counts and marks one box per word. Allow three minutes per panel with three 45-second listening turns each. Record only words heard.
 ---
 # Day 106
 

@@ -5,6 +5,7 @@ unit: 6.4
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: On your own, Counting centers. Hear 9 to 16 privately. Four 45-second asks each take 24 minutes plus four for transitions. Pause and resume individual work around the call.
 ---
 # Conference record 116
 

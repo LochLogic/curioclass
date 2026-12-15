@@ -80,38 +80,38 @@ from_day,to_day,what,where,minutes,error,note
 35,36,c1-E35a,Repair groups,3,G,"group 4, 3 minutes with the teacher; board 1 records beside claim A"
 35,36,c1-E35b,Repair groups,0,H,in the same 3 minutes as group 4 letter G; turn which is best into one thing to change
 35,36,c1-E35c,Repair groups,0,I,in the same 3 minutes as group 4 letter G; sort the steel and brass washers
-36,38,s03-R1,Support: like parents,10,F,match one shared feature and circle one difference on a fresh pair: alike in ___; different in ___
-36,42,s03-R2,Readiness,4,F,"say why a height difference does not rule out the same kind, citing the matching leaf shape"
-37,38,s03-X37,Return and repair,2,A,"redraw one cycle in two colors: the adult in one, the new individual in the other"
-38,39,s03-X38,Return and repair,2,B,sort picked ears and a seed beginning to grow into harvest and new plant
-38,39,s03-X38,Return and repair,2,A,redraw one cycle in two colors with the arrow from the adult's seeds to a new plant
-39,40,s03-X39,Return and repair,2,A,"redraw one cycle in two colors: the adult in one, the new animal in the other"
-39,41,s03-X39,Return and repair,2,A,"redraw one cycle in two colors: the adult in one, the new individual in the other"
-40,41,s03-X40,Return and repair,2,,lay the dragonfly cards and count the stages drawn; a pupa only where a card shows one
-41,42,s03-X41,Return and repair,2,A,redraw the moth model in two colors with the arrow from the adult's eggs to a new moth
-41,42,s03-X41b,Return and repair,2,,count the days between the recorded stages and correct the interval labels
-42,43,s03-X42,Return and repair,2,B,sort picked leaves and a seed beginning to grow into harvest and new plant
-43,44,s03-X43,Return and repair,2,F,circle the differing feature in one documented family: alike in ___; different in ___
-44,45,s03-X44b,Return and repair,2,F,circle the differing feature in one documented family: alike in ___; different in ___
-45,46,s03-X45,Return and repair,2,G,"two pictures, one with a family record and one without; which can be used as data"
-46,47,s03-X46b,Return and repair,2,F,circle the differing size in one documented family: alike in ___; different in ___
-46,47,s03-X46,Return and repair,2,,label the count axis and the size categories on one graph and match each bar to its tally
-47,48,written task,Return and repair,0,,"the day 47 written tasks go back with one short note each, during the ticket handback"
-47,48,s03-X47,Return and repair,2,E,name one condition the two photographs do not keep the same
-48,49,written task,Return and repair,0,,"the day 48 written tasks go back with one short note each, during the ticket handback"
-48,49,s03-X48,Return and repair,2,C,"cross out every difference but the one changed in a pot card, then say what explains the heights"
-49,50,s03-X49,Return and repair,2,E,name the second difference between the two pots
-49,50,s03-X49,Return and repair,2,C,cross out every difference but the one changed in a pot card
-49,50,written task,Return and repair,0,,"the day 49 written tasks go back with one short note each, during the ticket handback"
-50,51,written task,Return and repair,0,,"the day 50 written tasks go back with one short note each, during the ticket handback"
-50,51,s03-X50,Return and repair,2,D,set one animal before and after the cue beside its young who were never trained
-50,51,s03-X50b,Return and repair,2,C,compare the two light rows of one plant kind and name the surroundings
-51,52,s03-X51,Return and repair,2,C,"cross out every difference but the one changed, then say what explains the heights"
-51,52,s03-X51,Return and repair,2,D,set one animal before and after the cue beside its young who were never trained
-52,53,s03-X52b,repair,2,C,compare the two spacing rows of one family and cross out every difference but spacing
-53,54,written task: day 53 record 1,Revise,7,,returned with written feedback; revised in a second color with the original kept and initialled
-53,54,written task: day 53 record 2,Revise,7,,returned with written feedback; revised in a second color with the original kept and initialled
-53,54,written task: day 53 record 3,Revise,8,,returned with written feedback; revised in a second color with the original kept and initialled
+36,38,s03-R1,On your own: Support,10,F,match one shared feature and circle one difference on a fresh pair: alike in ___; different in ___
+36,42,s03-R2,Warm-up: Readiness,4,F,"say why a height difference does not rule out the same kind, citing the matching leaf shape"
+37,38,s03-X37,Warm-up,2,A,"redraw one cycle in two colors: the adult in one, the new individual in the other"
+38,39,s03-X38,Warm-up,2,B,sort picked ears and a seed beginning to grow into harvest and new plant
+38,39,s03-X38,On your own,2,A,redraw one cycle in two colors with the arrow from the adult's seeds to a new plant
+39,40,s03-X39,Warm-up,2,A,"redraw one cycle in two colors: the adult in one, the new animal in the other"
+39,41,s03-X39,On your own,2,A,"redraw one cycle in two colors: the adult in one, the new individual in the other"
+40,41,s03-X40,Warm-up,2,,lay the dragonfly cards and count the stages drawn; a pupa only where a card shows one
+41,42,s03-X41,Warm-up,2,A,redraw the moth model in two colors with the arrow from the adult's eggs to a new moth
+41,42,s03-X41b,On your own,2,,count the days between the recorded stages and correct the interval labels
+42,43,s03-X42,Warm-up,2,B,sort picked leaves and a seed beginning to grow into harvest and new plant
+43,44,s03-X43,Warm-up,2,F,circle the differing feature in one documented family: alike in ___; different in ___
+44,45,s03-X44b,Warm-up,2,F,circle the differing feature in one documented family: alike in ___; different in ___
+45,46,s03-X45,Warm-up,2,G,"two pictures, one with a family record and one without; which can be used as data"
+46,47,s03-X46b,Warm-up,2,F,circle the differing size in one documented family: alike in ___; different in ___
+46,47,s03-X46,On your own,2,,label the count axis and the size categories on one graph and match each bar to its tally
+47,48,written task,Warm-up,0,,"the day 47 written tasks go back with one short note each, during the ticket handback"
+47,48,s03-X47,Warm-up,2,E,name one condition the two photographs do not keep the same
+48,49,written task,Warm-up,0,,"the day 48 written tasks go back with one short note each, during the ticket handback"
+48,49,s03-X48,Warm-up,2,C,"cross out every difference but the one changed in a pot card, then say what explains the heights"
+49,50,s03-X49,Warm-up,2,E,name the second difference between the two pots
+49,50,s03-X49,On your own,2,C,cross out every difference but the one changed in a pot card
+49,50,written task,Warm-up,0,,"the day 49 written tasks go back with one short note each, during the ticket handback"
+50,51,written task,Warm-up,0,,"the day 50 written tasks go back with one short note each, during the ticket handback"
+50,51,s03-X50,Warm-up,2,D,set one animal before and after the cue beside its young who were never trained
+50,51,s03-X50b,On your own,2,C,compare the two light rows of one plant kind and name the surroundings
+51,52,s03-X51,Warm-up,2,C,"cross out every difference but the one changed, then say what explains the heights"
+51,52,s03-X51,On your own,2,D,set one animal before and after the cue beside its young who were never trained
+52,53,s03-X52b,Warm-up,2,C,compare the matched spacing rows and mark which differences spacing cannot explain
+53,54,written task: day 53 record 1,On your own,7,,returned with written feedback; revised in a second color with the original kept and initialled
+53,54,written task: day 53 record 2,On your own,7,,returned with written feedback; revised in a second color with the original kept and initialled
+53,54,written task: day 53 record 3,On your own,8,,returned with written feedback; revised in a second color with the original kept and initialled
 55,59,s03-E1,Hook,0,C,the scored day 55 fresh work goes back as children sit; the revised day 53 record is its repair mark
 55,59,s03-E2,Hook,0,D,the scored day 55 fresh work goes back as children sit; the revised day 53 record is its repair mark
 55,59,s03-E3,Hook,0,C,the scored day 55 fresh work goes back as children sit; the revised day 53 record is its repair mark
@@ -120,16 +120,16 @@ from_day,to_day,what,where,minutes,error,note
 56,59,s03-E6,Hook,0,B,the scored day 56 fresh work goes back as children sit; the revised day 53 record is its repair mark
 57,59,s03-E7,Hook,0,G,the scored day 57 fresh work goes back as children sit; the revised day 53 record is its repair mark
 57,59,s03-E8,Hook,0,F,the scored day 57 fresh work goes back as children sit; the revised day 53 record is its repair mark
-54,58,s03-X54,groups,6,E,name one condition the two photographs do not keep the same
-55,58,day 55 record,Return,2,,the look-for checklist and question stamp on the day 55 fresh work go back; the scored paper waits for day 59
-55,58,s03-E2,groups,3,D,set the before and after card of one animal beside the never-trained young
-55,58,s03-E3,groups,3,C,compare the two watering rows of one family and cross out every difference but water
-56,58,day 56 record,Return,2,,the look-for checklist and question stamp on the day 56 fresh work go back; the scored paper waits for day 59
-56,58,s03-E4,groups,3,A,"redraw one cycle in two colors: the adult in one, the new individual in the other"
-56,58,s03-E6,groups,3,B,place the pod card and the seedling card beside the dated record; point to the one that shows a new plant
-57,58,day 57 record,Return,1,,the look-for checklist and question stamp on the day 57 fresh work go back; the scored paper waits for day 59
-57,58,s03-E7,groups,3,G,"two pictures, one with a family record and one without; the class says which can be used as data"
-57,58,s03-E8,groups,3,F,circle the differing feature in one documented family: alike in ___; different in ___
+54,58,s03-X54,Fourth group,5,E,name one condition the two photographs do not keep the same
+55,58,day 55 record,Return records,1,,the look-for checklist and question stamp on the day 55 fresh work go back; the scored paper waits for day 59
+55,58,s03-E2,First three groups,3,D,set the before and after card of one animal beside the never-trained young
+55,58,s03-E3,First three groups,2,C,compare the two watering rows of one family and cross out every difference but water
+56,58,day 56 record,Return records,1,,the look-for checklist and question stamp on the day 56 fresh work go back; the scored paper waits for day 59
+56,58,s03-E4,First three groups,3,A,"redraw one cycle in two colors: the adult in one, the new individual in the other"
+56,58,s03-E6,First three groups,2,B,place the pod card and the seedling card beside the dated record; point to the one that shows a new plant
+57,58,day 57 record,Return records,1,,the look-for checklist and question stamp on the day 57 fresh work go back; the scored paper waits for day 59
+57,58,s03-E7,First three groups,2,G,"two pictures, one with a family record and one without; the class says which can be used as data"
+57,58,s03-E8,First three groups,3,F,circle the differing feature in one documented family: alike in ___; different in ___
 59,60,day 59 inventory retrieval,Return and repair,2,,side-by-side picture matching of the shared and different kinds
 59,60,s04-X59,Return and repair,0,F,draw the missing link on the mouse picture
 59,60,s04-X59b,Return and repair,2,F,draw the missing link on the turtle card
@@ -301,16 +301,16 @@ from_day,to_day,what,where,minutes,error,note
 22,23,s02-X22c,Warm-up,2,A,lay a ruler across the gap and trace the arrow along it; say what none seen means
 25,26,s02-X25b,Warm-up,0,E,rewrite a materials list as who needs what so that
 28,29,s02-X28b,On your own: lid record,0,F,check a proposal card line by line against the printed allowance
-38,39,s03-X38b,Return and repair,0,,sort picked ears and a seed beginning to grow into harvest and new plant
-39,40,s03-X39b,Return and repair,0,,"redraw one cycle in two colors: the adult in one, the new animal in the other"
-40,41,s03-X40b,Return and repair,0,,lay the dragonfly cards and count the stages drawn; a pupa only where a card shows one
-40,41,s03-X40c,Return and repair,0,,lay the dragonfly cards and count the stages drawn; a pupa only where a card shows one
-42,43,s03-X42b,Return and repair,0,B,sort picked leaves and a seed beginning to grow into harvest and new plant
-43,44,s03-X43b,Return and repair,2,G,"two pictures, one with a family record and one without; which can be used as data"
-44,45,s03-X44,Return and repair,0,F,circle the differing feature in one documented family: alike in ___; different in ___
-45,46,s03-X45b,Return and repair,0,G,"two pictures, one with a family record and one without; which can be used as data"
-48,49,s03-X48b,Return and repair,0,,"cross out every difference but the one changed in a pot card, then say what explains the heights"
-52,53,s03-X52,repair,0,C,compare the two spacing rows of one family and cross out every difference but spacing
+38,39,s03-X38b,Warm-up,0,,sort picked ears and a seed beginning to grow into harvest and new plant
+39,40,s03-X39b,Warm-up,0,,"redraw one cycle in two colors: the adult in one, the new animal in the other"
+40,41,s03-X40b,Warm-up,0,,lay the dragonfly cards and count the stages drawn; a pupa only where a card shows one
+40,41,s03-X40c,On your own,0,,trace the egg arrow beside the ant revision
+42,43,s03-X42b,Warm-up,0,B,sort picked leaves and a seed beginning to grow into harvest and new plant
+43,44,s03-X43b,On your own,2,G,"two pictures, one with a family record and one without; which can be used as data"
+44,45,s03-X44,Warm-up,0,F,circle the differing feature in one documented family: alike in ___; different in ___
+45,46,s03-X45b,Warm-up,0,G,"two pictures, one with a family record and one without; which can be used as data"
+48,49,s03-X48b,Warm-up,0,,"cross out every difference but the one changed in a pot card, then say what explains the heights"
+52,53,s03-X52,Warm-up,0,C,compare the matched spacing rows and mark which differences spacing cannot explain
 63,64,s04-X63,Return and repair,0,B,commonest letter of B and C; mark where the owl and the mice each got food
 64,65,s04-X64b,Return and repair,0,,"commonest letter of A and C; sort the cards by kind first, then compare"
 65,66,s04-X65b,Return and repair,0,,turn the cloth over and search again for one color
@@ -340,3 +340,9 @@ from_day,to_day,what,where,minutes,error,note
 30,33,s02-X30,feedback,0,E,"return with checklists, use common misses to assign the existing E group"
 30,33,s02-X30b,feedback,0,F,"return with checklists, use common misses to assign the existing F group"
 30,33,s02-X30c,feedback,0,F,"return with checklists, use common misses to assign the existing F group"
+41,42,s03-X41c,Warm-up,0,,return the shared pattern marks with the moth model
+58,59,s03-X58d,Hook,0,,attached to the day 58 transfer ticket returned as children sit
+58,59,s03-X58e,Hook,0,,attached to the day 58 transfer ticket returned as children sit
+58,59,s03-X58f,Hook,0,,attached to the day 58 transfer ticket returned as children sit
+58,59,s03-X58g,Hook,0,,attached to the day 58 transfer ticket returned as children sit
+58,59,s03-P58-9,Hook,0,,part of the returned day 58 page

@@ -40,87 +40,87 @@ from_day,to_day,what,where,minutes,error,note
 28,29,s02-E7,Groups,3,D,"climate and livelihood group; the row stands for C, E, F, K and O (s02-E8 to s02-E16)"
 28,29,s02-E21,Groups,2,G,"Change at two dates, including errors H and N and E29."
 28,29,s02-E26,Groups,2,I,"A reason, named source and maker, including day 27 claims and exits."
-30,31,s03-X30,Return,5,B,"a fresh Landing Card, a river landing beside a flat field, linked to boats and goods; if the retrieval gap was larger it takes this slot"
-30,31,s03-X30b,Supported,5,P,"a Road Card, a new road cut through a hill; what changed for travel and for the hill; the small group"
-31,32,s03-X31,Return,5,A,"a roof card and a road card sorted, then the raised-house card between"
-31,32,s03-X31b,Supported,5,A,"the small group sorts the roof, the road and the raised house again"
-32,33,s03-X32,Return,5,C,"two incoming arrows traced on a fresh Pond Farm card, near and far named; the row stands for s03-X32b"
-33,34,s03-X33,Return,5,D,"a Creek Road card, an affected route linked to a daily need"
-33,34,s03-X33b,Supported,5,D,the small group links a closed route to who uses it
-34,35,s03-X34,Return,5,K,"three message cards, a say-so, a liking and a card-checked line; the checked one is found"
-34,35,s03-X34b,Supported,5,K,the small group finds the line a message uses on Advice Card B
-35,36,s03-X35b,Return,5,E,"three Action Record pictures sorted into we chose, we did and people answered"
-36,37,s03-X36b,Return,5,E,only if many; otherwise the region frame is said again
-37,38,s03-X37,Return,5,O,"a Mill Card linking trees, a river that floats logs and a job; the row stands for s03-X37b and s03-X37c"
-37,38,s03-X37d,Supported,5,F,the small group compares a fisher and a baker in one region
-38,39,s03-X38,Return,5,G,two woodlot cards compared for use and regrowth
-38,39,s03-X38b,Supported,3,L,"one small group takes L and N together, 5 minutes in all: an old can traced back to the metal already there"
-38,39,s03-X38c,Supported,2,N,the same small group: fuel traced from a supply made long ago
-39,40,s03-X39,Return,5,M,"a wool hat card with a far maker and a near shop, the arrow followed"
-39,40,s03-X39b,Supported,5,C,the small group traces two incoming arrows on a farm card
-40,41,s03-X40,Return,5,H,object cards and work cards sorted; the row stands for s03-X40b
-40,41,s03-X40c,Supported,5,I,the small group sorts maker cards and buyer cards
-41,42,s03-X41,Supported,3,J,"the small group traces learning, invention and production on a fresh three-box strip; with s03-X41b it is one group"
-41,42,s03-X41b,Supported,2,J,the same small group; if more than a third made J the whole class takes it on day 43 Return
-42,43,s03-X42,Return,5,E,"three Action Record pictures sorted into we chose, we did and people answered; a missing response is a record too"
-44,45,s03-E1,Teaching,3,B,"group for items 1 and 2 (A, B, P): a hillside settlement traced, a roof and a road sorted; the row stands for s03-E2 to s03-E5 and s03-X43 to s03-X43c"
-44,45,s03-E6,Teaching,3,C,"group for items 3 and 4 and exits 35, 36 and 42 (C, D, E): two arrows traced, a flood picture matched to who is affected, a circle round what shows an action worked; the row stands for s03-E7 to s03-E11"
-44,45,s03-E12,Teaching,2,F,"group for items 5, 6 and 7 (F to J, L to O): two workers compared, renewal and costs sorted, reused metal traced, a distant arrow followed; the row stands for s03-E13 to s03-E28"
-44,45,s03-E30,Teaching,2,K,group for item 8: a claim rebuilt from a card; the row stands for s03-E29 and s03-E31 and s03-X43d
-48,49,s04-X48,Return,5,A,"three paper country outlines laid inside a continent outline, each ring named; the repair for the letter most missed (A or B), else the small group; a retrieval gap on grade 1 rules and elected leaders, when more than a third missed, takes this part first; the row stands for s04-X48c"
-48,49,s04-X48b,Pairs,3,B,"one small group of at most six, with the next row, 5 minutes in all: a fresh pair of the invented island Kelda with two differently keyed maps; the child points to the key line, then to a border; the row stands for s04-X48d"
-48,49,s04-X48c,Pairs,2,A,the same small group: three country outlines laid inside a continent outline
-49,50,s04-X49,Return,5,C,"the Country Lune card with the four things touched one at a time, then the flag said to be usual and not enough; no club card, so the repair does not share the exit shape; the row stands for s04-X49b"
-50,51,s04-X50,Return,5,D,"two strips, voting and family, with four fresh cards sorted; the repair for the letter most missed of D, M and N"
-50,51,s04-X50b,Compare,3,M,"small group, with the next row, 5 minutes in all: two authority diagrams traced with a finger, who chooses and who runs"
-50,51,s04-X50c,Compare,2,N,the same small group: a road card linked to travel and safety by a so people can sentence
-51,52,s04-X51,Return,4,Q,"a caption checked against its picture; the repair for the letter most missed of E, P and Q; 4 minutes, because one more minute of this part hands back the written cues"
-51,52,written cues on the four-row charts,Return,1,,the cues are handed back inside the Return part; revising waits for day 54
-51,52,s04-X51b,Work,3,P,"small group, with the next row, 5 minutes in all: four fresh invented cards, each missing credit marked unknown"
-51,52,s04-X51c,Work,2,E,the same small group: two practices within one invented country compared before two countries
-51,54,four-row chart,Revise,4,,each child revises the day 51 chart from the written cue; the revised chart is kept for s04-E9 on day 56
-52,53,s04-X52b,Return,5,F,two capable suppliers matched to one buyer's need; the repair for the letter most missed of F and G; the row stands for s04-X52d
-52,53,s04-X52c,Pairs,5,G,small group: payment and work followed in a fresh translation example; the row stands for s04-X52 and s04-X55
-53,54,s04-X53,Return,5,H,"a fresh two-way route labeled from each country's viewpoint; the repair for the letter most missed of H, I, O and R; the row stands for s04-X53b (O)"
-53,54,s04-X53d,claim,3,I,"small group, with the next row, 5 minutes in all: a maker-to-user chain of four pictured people, built"
-53,54,s04-X53d,claim,2,R,the same small group: the same maker-to-user chain
-54,55,s04-X54,Return,5,J,a fresh two-option purchase; the repair for the letter most missed of J and L
-54,55,s04-X54b,Record,3,L,small group: borders before and after a shipping agreement compared
-54,56,s04-E9,Item 2,1,,item 2b is read from the retained revised chart; missing evidence stays not yet shown
-56,57,s04-E1,Teaching,3,A,"group 1 for items 1 and 5 (A, B, I, R): the Madagascar Crop and a fresh maker-to-user chain for a bag of rice; the row stands for s04-E2, s04-E3, s04-E17 and s04-E18"
-56,57,s04-E4,Teaching,3,C,"group 2 for item 2 (C, D, E, M, N): two fresh country cards with a library and a lighthouse for purposes; the row stands for s04-E5 to s04-E8"
-56,57,s04-E10,Teaching,2,F,"group 3 for items 3 and 4 (F, G, H, O): three fresh model labels and the reasons for each, one a service; the row stands for s04-E11 to s04-E16"
-56,57,s04-E19,Teaching,2,K,"group 4 for item 6 and 2b (K): a fresh Source Card E and a claim rebuilt; the row stands for s04-E20, s04-E21 and s04-E9"
+30,31,s03-X30,Warm-up,5,B,"Fern Landing for B. If school retrieval takes priority, move B to On your own."
+30,31,s03-X30b,own,5,P,"a Road Card, a new road cut through a hill; what changed for travel and for the hill; the small group"
+31,32,s03-X31,Warm-up,5,A,"a roof card and a road card sorted, then the raised-house card between"
+31,32,s03-X31b,own,5,A,"the small group sorts the roof, the road and the raised house again"
+32,33,s03-X32,Warm-up,5,C,"two incoming arrows traced on a fresh Pond Farm card, near and far named; the row stands for s03-X32b"
+33,34,s03-X33,Warm-up,5,D,"a Creek Road card, an affected route linked to a daily need"
+33,34,s03-X33b,own,5,D,the small group links a closed route to who uses it
+34,35,s03-X34,Warm-up,5,K,"three message cards, a say-so, a liking and a card-checked line; the checked one is found"
+34,35,s03-X34b,own,5,K,the small group finds the line a message uses on Advice Card B
+35,36,s03-X35b,Warm-up,5,E,"three Action Record pictures sorted into we chose, we did and people answered"
+36,37,s03-X36b,Warm-up,5,E,Sort action pictures for E. Use the small group if few.
+37,38,s03-X37,Warm-up,5,O,"a Mill Card linking trees, a river that floats logs and a job; the row stands for s03-X37b and s03-X37c"
+37,38,s03-X37d,own,5,F,the small group compares a fisher and a baker in one region
+38,39,s03-X38,Warm-up,5,G,two woodlot cards compared for use and regrowth
+38,39,s03-X38b,own,3,L,"one small group takes L and N together, 5 minutes in all: an old can traced back to the metal already there"
+38,39,s03-X38c,own,2,N,the same small group: fuel traced from a supply made long ago
+39,40,s03-X39,Warm-up,5,M,"a wool hat card with a far maker and a near shop, the arrow followed"
+39,40,s03-X39b,own,5,C,the small group traces two incoming arrows on a farm card
+40,41,s03-X40,Warm-up,5,H,object cards and work cards sorted; the row stands for s03-X40b
+40,41,s03-X40c,own,5,I,Sort maker and buyer cards for I. Swap with H if I is larger.
+41,42,s03-X41,own,3,J,"the small group traces learning, invention and production on a fresh three-box strip; with s03-X41b it is one group"
+41,42,s03-X41b,own,2,J,Same group as X41. Widespread J returns in the day 43 Warm-up.
+42,43,s03-X42,Warm-up,5,E,"Sort action pictures for E, including X42b. Move E to On your own if J takes priority."
+44,45,s03-E1,Groups,3,B,"Settlement and changes for A, B and P, including E2 to E5 and day 43 overlap errors X43b to X43d."
+44,45,s03-E6,Groups,3,C,"group for items 3 and 4 and exits 35, 36 and 42 (C, D, E): two arrows traced, a flood picture matched to who is affected, a circle round what shows an action worked; the row stands for s03-E7 to s03-E11"
+44,45,s03-E12,Groups,2,F,"group for items 5, 6 and 7 (F to J, L to O): two workers compared, renewal and costs sorted, reused metal traced, a distant arrow followed; the row stands for s03-E13 to s03-E28"
+44,45,s03-E30,Groups,2,K,"Rebuild a sourced claim for K, including E29, E31 and X43."
+48,49,s04-X48,Warm-up,5,A,"One widespread gap, grade 1 rules and voting first, else nested outlines or contrasting map keys. Swap examples with the group by need."
+48,49,s04-X48b,On your own,3,B,"one small group of at most six, with the next row, 5 minutes in all: a fresh pair of the invented island Kelda with two differently keyed maps; the child points to the key line, then to a border; the row stands for s04-X48d"
+48,49,s04-X48c,On your own,2,A,the same small group: three country outlines laid inside a continent outline
+49,50,s04-X49,Warm-up,5,C,"the Country Lune card with the four things touched one at a time, then the flag said to be usual and not enough; no club card, so the repair does not share the exit shape; the row stands for s04-X49b"
+50,51,s04-X50,Warm-up,5,D,"two strips, voting and family, with four fresh cards sorted; the repair for the letter most missed of D, M and N"
+50,51,s04-X50b,On your own,3,M,"small group, with the next row, 5 minutes in all: two authority diagrams traced with a finger, who chooses and who runs"
+50,51,s04-X50c,On your own,2,N,Use the ferry to link a government job to crossing the river.
+51,52,s04-X51,Warm-up,4,Q,"a caption checked against its picture; the repair for the letter most missed of E, P and Q; 4 minutes, because one more minute of this part hands back the written cues"
+51,52,written cues on the four-row charts,Warm-up,1,,the cues are handed back inside the Warm-up; revising waits for day 54
+51,52,s04-X51b,On your own,3,P,"small group, with the next row, 5 minutes in all: four fresh invented cards, each missing credit marked unknown"
+51,52,s04-X51c,On your own,2,E,Contrast two practices in Kelda. Include s04-X51d.
+51,54,four-row chart,On your own,4,,each child revises the day 51 chart from the written cue; the revised chart is kept for s04-E9 on day 56
+52,53,s04-X52b,Warm-up,5,F,"Return all tickets. Repair a widespread goods and services gap first, else compare the two paper offers or trace paid work. Include s04-X52d."
+52,53,s04-X52c,On your own,5,G,"Follow payment and work on the guide card, or take the remaining gap from the warm-up. Include s04-X52."
+53,54,s04-X53,Warm-up,5,H,"Use wool and salt from both viewpoints for H and O (s04-X53b), or swap with the chain if more common. Revisit buyer reasons from s04-X53c on the Weather Card."
+53,54,s04-X53d,On your own,3,I,"small group, with the next row, 5 minutes in all: a maker-to-user chain of four pictured people, built"
+53,54,s04-X53d,On your own,2,R,the same small group: the same maker-to-user chain
+54,55,s04-X54,Warm-up,5,J,a fresh two-option purchase; the repair for the letter most missed of J and L
+54,55,s04-X54b,On your own,3,L,small group: borders before and after a shipping agreement compared
+54,56,s04-E9,Item 2,1,,Identify the saved chart with item 2. Read after class. Missing evidence stays not yet shown.
+56,57,s04-E1,Groups: teaching,3,A,"group 1 for items 1 and 5 (A, B, I, R): the Madagascar Crop and a fresh maker-to-user chain for a bag of rice; the row stands for s04-E2, s04-E3, s04-E17 and s04-E18"
+56,57,s04-E4,Groups: teaching,3,C,"group 2 for item 2 (C, D, E, M, N): two fresh country cards with a library and a lighthouse for purposes; the row stands for s04-E5 to s04-E8"
+56,57,s04-E10,Groups: teaching,2,F,"group 3 for items 3 and 4 (F, G, H, O): three fresh model labels and the reasons for each, one a service; the row stands for s04-E11 to s04-E16"
+56,57,s04-E19,Groups: teaching,2,K,"group 4 for item 6 and 2b (K): a fresh Source Card E and a claim rebuilt; the row stands for s04-E20, s04-E21 and s04-E9"
 57,58,s04-P57-1 s04-P57-2 s04-P57-3 s04-P57-4 s04-P57-5 s04-P57-6 s04-P57-7 s04-P57-10 s04-P57-11 s04-P57-12 s04-P57-14,Hook,0,O,the marked written tasks go back with the exit ticket; nothing is retaught
-58,59,s05-X58b,Return,5,A,"two fresh invented motives, each with the line that supports it; the repair for the letter most missed of A and K"
-58,59,s05-X58,Pairs,4,K,"small group: a fresh card, finger on the supporting line"
-59,60,s05-X59c,Return,5,B,"a fresh reason, move and afterward chain put in order; the repair for the letter most missed of B and C; the row stands for s05-X59"
-59,60,s05-X59,Pairs,4,C,small group: a trip planned freely beside a family told they cannot stay
-60,61,s05-X60b,Return,5,C,a trip a family plans freely beside a family told they cannot stay; the repair for the letter most missed of C and K
-60,61,s05-X60,Pairs,4,K,small group: a fresh card with the supporting line pointed to
-61,62,s05-X61b,Return,5,M,the three Cherokee governments on a map card beside the removal arrow; the repair for the letter most missed of M and C
-61,62,s05-X61,supported,4,C,small group: freely arranged travel beside imposed departure
-62,63,s05-X62,Return,5,I,"a fresh origin-to-destination arrow followed with a finger; the repair for the letter most missed of I, A and C"
-62,63,s05-X62b,Pairs,4,A,small group: a fresh reason card with the supporting line pointed to
-63,64,retrieval task of day 63,Return,5,,"the retrieval gap taught to the whole class if more than a third missed, otherwise the letter most missed of D and J; the row stands for the unit retrieval task"
-63,64,s05-X63b,Pairs,4,P,"small group: visitor, immigrant and born here sorted on fresh cards"
-64,65,s05-X64,Return,5,D,"homeland map and removal arrow beside a dated card; the repair for the letter most missed of D, J and M"
-64,65,s05-X64b,Pairs,4,J,small group: six arrivals sorted into chose and brought by force; the same group takes s05-X64c (M)
-65,66,s05-X65b,Return,5,E,underline what each person hoped or felt in two colors on a fresh pair of cards; the row stands for s05-X65
-65,66,s05-X65,Pairs,4,K,small group: a choice with the line of the card pointed to
-65,66,s05-X65c,Return,5,x,"handed back with s05-X65; the move and the telling are two dates"
-66,67,s05-X66,Return,4,N,a chosen voyage beside an imposed hold
-66,67,s05-X66b,Return,4,L,two tellers' stated hopes compared on fresh cards
-67,68,s05-X67c,Return,5,E,a fresh pair of cards with what each hoped or felt underlined in two colors; the repair for the letter most missed of E and L
-67,68,s05-X67b,Pairs,4,L,small group: two tellers' stated hopes compared
-68,69,s05-X68c,Return,5,F,"a complete invented notice beside its accurate short version, both say and only one says filled"
-68,69,s05-X68,closing,4,K,small group: a fresh claim with a named card and the line pointed to
-70,71,s05-E1,Grouped,4,C,"group 1 for items 1 and 4 (C, K, B, O): a hard chosen trip beside a family told they cannot stay, and a fresh claim with a named card; the row stands for s05-E2 to s05-E4 and s05-E9 to s05-E12"
-70,71,s05-E5,Grouped,4,I,"group 2 for items 2 and 3 (I, A): a fresh origin-to-destination arrow and two reasons with their lines; the row stands for s05-E6 to s05-E8"
-70,71,s05-E13,Grouped,4,J,"group 3 for items 5 and 6 (J, E, L, D, M, P): six arrivals sorted and two wants compared; the row stands for s05-E14 to s05-E20"
-70,71,s05-E21,Grouped,3,F,"group 4 for item 7 (F, G, H): a retelling traced back to its writer and a caption checked against its picture; the row stands for s05-E22 to s05-E26"
+58,59,s05-X58b,warm-up,5,A,Contrast Ola and Pim for a shared error A. Use Wes in the separate evidence group.
+58,59,s05-X58,own,4,K,"small group: a fresh card, finger on the supporting line"
+59,60,s05-X59c,warm-up,5,B,"Order smoke, drive and gym again for error B."
+59,60,s05-X59,own,4,C,Trip and notice for error C. For error K point to the words supporting the reason.
+60,61,s05-X60b,warm-up,5,C,Compare free travel with a notice to leave.
+60,61,s05-X60,own,4,K,small group: a fresh card with the supporting line pointed to
+61,62,s05-X61b,warm-up,5,M,Compare the dated government stars with the removal arrow.
+61,62,s05-X61,own,4,C,small group: freely arranged travel beside imposed departure
+62,63,s05-X62,warm-up,5,I,Check Pavo from the sea to the farm.
+62,63,s05-X62b,own,4,A,Within four minutes use Yara for error A and Tove and Rey for error C.
+63,64,retrieval task of day 63,warm-up,5,,"the retrieval gap taught to the whole class if more than a third missed, otherwise the letter most missed of D and J; the row stands for the unit retrieval task"
+63,64,s05-X63b,own,4,P,Small group on the sort for error P or missed community examples. Check the Wei example against a universal claim.
+64,65,s05-X64,warm-up,5,D,"Use the dated map for D or M or the arrivals for J, just one whole-class repair."
+64,65,s05-X64b,own,4,J,Small group on six arrivals for error J or the dated map for remaining D or M.
+65,66,s05-X65b,warm-up,5,E,underline what each person hoped or felt in two colors on a fresh pair of cards; the row stands for s05-X65
+65,66,s05-X65,own,4,K,small group: a choice with the line of the card pointed to
+65,66,s05-X65c,own,0,x,A token placement recorded at exit. Revisit came and told within the four-minute error K group.
+66,67,s05-X66,warm-up,4,N,a chosen voyage beside an imposed hold
+66,67,s05-X66b,own,4,L,"Contrast Sia and Oto for errors L and E, including day 65 responses carried to day 67."
+67,68,s05-X67c,warm-up,5,E,Contrast Wen and Ola using two colors for hopes and travel.
+67,68,s05-X67b,own,4,L,Bram and Cora for error L. Point to the supporting words for error K.
+68,69,s05-X68c,warm-up,5,F,"a complete invented notice beside its accurate short version, both say and only one says filled"
+68,69,s05-X68,own,4,K,small group: a fresh claim with a named card and the line pointed to
+70,71,s05-E1,Groups,4,C,"group 1 for items 1 and 4 (C, K, B, O): a hard chosen trip beside a family told they cannot stay, and a fresh claim with a named card; the row stands for s05-E2 to s05-E4 and s05-E9 to s05-E12"
+70,71,s05-E5,Groups,4,I,"group 2 for items 2 and 3 (I, A): a fresh origin-to-destination arrow and two reasons with their lines; the row stands for s05-E6 to s05-E8"
+70,71,s05-E13,Groups,4,J,"group 3 for items 5 and 6 (J, E, L, D, M, P): six arrivals sorted and two wants compared; the row stands for s05-E14 to s05-E20"
+70,71,s05-E21,Groups,3,F,"Group 4 for item 7 and day 69 signals. Contrast the kite note and copy and test the caption for K, F, G and H."
 71,72,s05-X71 s05-P71-3 s05-P71-4 s05-P71-6,Hook,1,,"day 71 group tasks and exit ticket back with a written cue; the errors G and H on the exit go on the record sheet, not to a repair"
-69,71,s05-P69-5,Feedback,5,K,"the day 69 claim returned with a written cue and a picture of the part to try next; practice, not scored; stays in the folder until day 71"
+69,71,s05-P69-5,feedback,5,K,"the day 69 claim returned with a written cue and a picture of the part to try next; practice, not scored; stays in the folder until day 71"
 72,73,s06-X72,Return,5,A,"the letter most missed on day 72 (A, G or K) with a fresh card; the row stands for s06-X72b"
 73,74,interview sheets,Return,2,B,"the day 73 sheets come back with a mark by each question and one picture cue; practice, not scored"
 73,74,s06-X73,Return,3,B,the letter most missed on day 73 (B or D) with a fresh case; the row stands for s06-X73b
@@ -179,8 +179,8 @@ from_day,to_day,what,where,minutes,error,note
 46,47,sc1-E4 sc1-E10 sc1-E11 sc1-E14,Fresh task,5,D,"a child past the 24 heard on day 46 is heard first in the two turns of six, one ask from their group"
 94,96,sc2-E5,Fresh task,5,P,a child who left the Notice yes or no blank or wrong on day 94 is heard first in the turns of six
 95,96,sc2-E7 sc2-E10 sc2-E11 sc2-E13,Fresh task,5,Q,"a child not heard on day 95 is heard first in the turns of six, on the ask of their group"
-47,48,sc1-X47 sc1-X47c,Hook,1,,the two paper exit tickets handed back with their marks
-45,48,s03-X45b s03-X45c s03-X45e s03-X45g,Pairs work,2,K,"a child past the two heard from each group on day 45 is heard first, one ask from their group; the row stands for s03-X45d, s03-X45f and s03-X45h"
+47,48,sc1-X47 sc1-X47c,Warm-up,1,,the two paper exit tickets handed back with their marks
+45,48,s03-X45b s03-X45c s03-X45e s03-X45g,Partners,2,K,"Optional oral follow-up for up to two children without a spoken turn. All showed their own case on day 45, including X45d or X45f where assigned, and X45h."
 9,12,s01-X9,Warm-up,0,G,Join the five-minute Australia comparison from day 10.
 10,12,s01-X10c,Warm-up,0,G,Same comparison as X10b.
 14,16,s01-X14b,Groups,0,,Use the omission with the same P repair.
@@ -194,3 +194,8 @@ from_day,to_day,what,where,minutes,error,note
 27,29,s02-X27 s02-X27c s02-P27-1 s02-P27-3 s02-P27-4 s02-P27-5 s02-P27-6,Groups,0,I,Return the written tasks and ticket together with X27b in the same claim group.
 25,26,s02-X25d s02-X25g s02-X25e,own,4,G,Include H. Match the river card and the stated cause. Distinguish a built feature from a physical change.
 24,26,s02-X24e,Warm-up,0,N,Use the same date-order repair as X25f.
+35,36,s03-X35,own,5,K,Recheck Room 4 against D for a near-topic match.
+43,45,s03-X43 s03-X43b s03-X43c s03-X43d s03-P43-9,Groups,0,K,Return the day 43 claim. Address K and A during the scheduled claim and land groups without extra meetings.
+55,56,s04-P55-6 s04-X55 s04-X55b s04-X55c,Read the packet,0,,Return practice with feedback before the packet. No repair during the check.
+55,57,day 55 source and service errors,Groups: teaching,0,K,Use day 55 K and G alongside the assessment to choose groups 4 and 3.
+69,71,s05-X69 s05-X69b,feedback,0,G,Return the bell ticket and signal note with the claim. Group 4 covers errors G and H within its three minutes.

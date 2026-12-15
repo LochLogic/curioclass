@@ -8,7 +8,7 @@ credit: ours
 
 # Cards, day 45
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 ## A puppy litter
 
@@ -20,7 +20,7 @@ Both parents have upright ears. Five kits all have upright ears. Ear lengths in 
 
 ## Statement cards
 
-Sort each into "the record shows" or "goes beyond it".
+Sort alone. Write S for "the record shows" or B for "goes beyond it". Compare your reasons afterward.
 
 - All seven puppies have short smooth coats.
 - The brown color came from the mother.

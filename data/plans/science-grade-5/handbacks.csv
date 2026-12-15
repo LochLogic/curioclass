@@ -110,29 +110,29 @@ from_day,to_day,what,where,minutes,error,note
 37,38,s02-P37-3 s02-P37-4 s02-P37-5,Warm-up,0,,Return correction feedback with exit in existing repair time; no added repair task.
 42,44,c1-E42a c1-E42b c1-E42c c1-E42d,Private feedback,2,,Return original marked paper with one private next step. Preserve original evidence. Two returns fit the five-minute feedback part.
 43,44,c1-E43a c1-E43b c1-E43c,Private feedback,2,,Return original marked paper with one private next step. Preserve original evidence. Two returns fit the five-minute feedback part.
-44,46,c1-R44a,Properties repair,10,,Diagnostic readiness row and written next step. Slot already allocated in s03; properties and purpose separate on day 46; change on day 52. Unwritten receiving days remain runner handoffs.
-44,46,c1-R44b,Purpose repair,10,,Diagnostic readiness row and written next step. Slot already allocated in s03; properties and purpose separate on day 46; change on day 52. Unwritten receiving days remain runner handoffs.
-44,52,c1-R44c,Change repair,10,,Diagnostic readiness row and written next step. Slot already allocated in s03; properties and purpose separate on day 46; change on day 52. Unwritten receiving days remain runner handoffs.
-45,46,s03-X45,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-45,46,s03-X45,Return and repair,5,B,B: Locate the standard unit beside one complete reading. Whole-class version replaces the group move; no added minutes.
-46,47,s03-X46,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-47,48,s03-X47,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-47,48,s03-X47,Return and repair,5,B,B: Locate the standard unit beside one complete reading. Whole-class version replaces the group move; no added minutes.
-48,49,s03-X48,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-48,49,s03-X48,Return and repair,5,C,C: Locate contrasting known steel and copper magnet observations. Whole-class version replaces the group move; no added minutes.
-49,50,s03-X49,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-49,50,s03-X49,Return and repair,5,D,D: Locate scratch results separately from a labeled length. Whole-class version replaces the group move; no added minutes.
-50,51,s03-X50,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-51,52,s03-X51,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
-52,53,s03-X52,Return and repair,5,F,F: Locate retained unseen material in a familiar diagram. Whole-class version replaces the group move; no added minutes.
-52,53,s03-X52,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-53,54,s03-X53,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-54,55,s03-X54,Return and repair,5,G,G: Locate a recorded source of introduced air. Whole-class version replaces the group move; no added minutes.
-55,56,s03-X55,Return and repair,5,I,I: Locate the fixed condition in a familiar valid comparison. Whole-class version replaces the group move; no added minutes.
-55,56,s03-X55,Return and repair,5,E,E: Locate one starting/resulting property comparison. Whole-class version replaces the group move; no added minutes.
-56,57,s03-X56,Return and repair,5,F,F: Locate retained unseen material in a familiar diagram. Whole-class version replaces the group move; no added minutes.
-56,57,s03-X56,Return and repair,5,H,H: Locate what one separation method cannot establish. Whole-class version replaces the group move; no added minutes.
-57,58,s03-X57,Return and repair,5,G,G: Locate a recorded source of introduced air. Whole-class version replaces the group move; no added minutes.
+44,46,c1-R44a,own,10,,"First readiness group, two properties and a fresh sort."
+44,46,c1-R44b,own,10,,"Second readiness group, equal drops and fresh choice."
+44,52,c1-R44c,own,10,,"Change readiness group, return arrows and fresh wax."
+45,46,s03-X45,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+45,46,s03-X45,own,5,B,B: Locate the standard unit beside one complete reading. Meet the flagged group while others record independently.
+46,47,s03-X46,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+47,48,s03-X47,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+47,48,s03-X47,own,5,B,B: Locate the standard unit beside one complete reading. Meet the flagged group while others record independently.
+48,49,s03-X48,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+48,49,s03-X48,own,5,C,C: Locate contrasting known steel and copper magnet observations. Meet the flagged group while others record independently.
+49,50,s03-X49,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+49,50,s03-X49,own,5,D,D: Locate scratch results separately from a labeled length. Meet the flagged group while others record independently.
+50,51,s03-X50,warm-up,5,I,I: Locate the fixed condition in a familiar valid comparison. Scan every response during retrieval.
+51,52,s03-X51,warm-up,5,A,A: Locate a distinguishing property of familiar lookalikes. Scan every response during retrieval.
+52,53,s03-X52,warm-up,5,F,F: Locate retained unseen material in a familiar diagram. Scan every response during retrieval.
+52,53,s03-X52,own,5,I,I: Locate the fixed condition in a familiar valid comparison. Meet the flagged group while others record independently.
+53,54,s03-X53,warm-up,5,I,I: Locate the fixed condition in a familiar valid comparison. Scan every response during retrieval.
+54,55,s03-X54,warm-up,5,G,G: Locate a recorded source of introduced air. Scan every response during retrieval.
+55,56,s03-X55,warm-up,5,I,I: Locate the fixed condition in a familiar valid comparison. Scan every response during retrieval.
+55,56,s03-X55,own,5,E,E: Locate one starting/resulting property comparison. Meet the flagged group while others record independently.
+56,57,s03-X56,warm-up,5,F,F: Locate retained unseen material in a familiar diagram. Scan every response during retrieval.
+56,57,s03-X56,own,5,H,H: Locate what one separation method cannot establish. Meet the flagged group while others record independently.
+57,58,s03-X57,warm-up,5,G,G: Locate a recorded source of introduced air. Scan every response during retrieval.
 58,61,s03-X58,Return and repair,5,A,A: Locate a distinguishing property of familiar lookalikes. Whole-class version replaces the group move; no added minutes.
 58,61,s03-X58,Return and repair,5,H,H: Locate what one separation method cannot establish. Whole-class version replaces the group move; no added minutes.
 59,61,s03-E1 s03-E2P s03-E2M s03-E2R s03-E2L,Private feedback,2,,Return original points and component notes together. Prioritize repairs in four rounds total including E58; never promise a round for every item.
@@ -140,73 +140,73 @@ from_day,to_day,what,where,minutes,error,note
 61,63,s03-N61a,Noncontact support,10,,Row-specific readiness from day 61; the receiving day 63 block reserves this exact ten-minute slot.
 61,63,s03-N61b,Sky support,10,,Row-specific readiness from day 61; the receiving day 63 block reserves this exact ten-minute slot.
 61,63,s03-N61c,Daylight support,10,,Row-specific readiness from day 61; the receiving day 63 block reserves this exact ten-minute slot.
-62,63,s04-X62,Model,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-63,64,s04-X63,Return,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-63,64,s04-X63,Return,5,C,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-64,65,s04-X64,Return,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-65,66,s04-X65,Return,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-66,67,s04-X66,Return,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-67,68,s04-X67,Return,5,B,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-68,69,s04-X68,Return,5,B,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-69,70,s04-X69,Return,5,B,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-69,70,s04-X69,Return,5,G,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-70,71,s04-X70,Return,5,C,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-70,71,s04-X70,Return,5,G,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-71,72,s04-X71,Return,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-72,73,s04-X72,Return,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-73,74,s04-X73,Return,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-73,74,s04-X73,Return,5,H,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-73,74,s04-X73,Return,5,I,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-74,75,s04-X74,Return,5,C,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-74,75,s04-X74,Return,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-74,75,s04-X74,Return,5,G,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-75,76,s04-X75,Return,5,F,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-76,77,s04-X76,Return,5,F,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-77,78,s04-X77,Return,5,E,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
-77,78,s04-X77,Return,5,F,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+62,63,s04-X62,warm-up,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+63,64,s04-X63,warm-up,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+63,64,s04-X63,own,5,C,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+64,65,s04-X64,warm-up,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+65,66,s04-X65,warm-up,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+66,67,s04-X66,warm-up,5,A,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+67,68,s04-X67,warm-up,5,B,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+68,69,s04-X68,warm-up,5,B,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+69,70,s04-X69,warm-up,5,B,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+69,70,s04-X69,own,5,G,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+70,71,s04-X70,warm-up,5,C,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+70,71,s04-X70,own,5,G,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+71,72,s04-X71,warm-up,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+72,73,s04-X72,warm-up,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+73,74,s04-X73,warm-up,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+73,74,s04-X73,own,5,H,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+73,74,s04-X73,own,5,I,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+74,75,s04-X74,warm-up,5,C,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+74,75,s04-X74,own,5,D,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+74,75,s04-X74,own,5,G,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+75,76,s04-X75,warm-up,5,F,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+76,77,s04-X76,warm-up,5,F,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+77,78,s04-X77,warm-up,5,E,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
+77,78,s04-X77,own,5,F,Private notes for every paper; matching stated claim only gets a letter. Extension stays inside slot.
 78,81,s04-X78,Private,1,,Inside five-minute feedback. No hints or feedback during 79/80.
 79,81,s04-Q1a s04-Q1b s04-Q1c s04-Q1d,Private,2,,Distribute four private component notes in two minutes total; original points preserved.
 80,81,s04-Q2,Private,1,,Private score/component notes; two rows total two minutes.
 80,81,s04-Q3,Private,1,,Private score/component notes; two rows total two minutes.
 80,81,unit 4 priority component repairs including E78,Return,20,,All gaps share four five-minute rounds maximum per child. Four four-minute teacher visits plus four routing minutes; retain unresolved gaps.
-62,63,s04-P62-label,Opening,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-62,63,s04-P62-actual,Opening,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-63,64,s04-P63-gap,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-63,64,s04-P63-path,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-63,64,s04-P63-day,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-64,65,s04-P64-free,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-65,66,s04-P65-fragments,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-66,67,s04-P66-locate,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-67,68,s04-P67-raw,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-68,69,s04-P68-bars,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-68,69,s04-P68-conditions,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-69,70,s04-P69-lit,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-69,70,s04-P69-mark,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-70,71,s04-P70-bars,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-70,71,s04-P70-strip,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-71,72,s04-P71-tally,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-71,72,s04-P71-key,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-72,73,s04-P72-view,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-73,74,s04-P73-spin,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-73,74,s04-P73-earth,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-73,74,s04-P73-moon,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-74,75,s04-P74-locate,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-75,76,s04-P75-actual,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-75,76,s04-P75-control,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-76,77,s04-P76-audit,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-77,78,s04-P77-travel,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
-77,78,s04-P77-disk,Return,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+62,63,s04-P62-label,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+62,63,s04-P62-actual,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+63,64,s04-P63-gap,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+63,64,s04-P63-path,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+63,64,s04-P63-day,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+64,65,s04-P64-free,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+65,66,s04-P65-fragments,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+66,67,s04-P66-locate,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+67,68,s04-P67-raw,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+68,69,s04-P68-bars,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+68,69,s04-P68-conditions,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+69,70,s04-P69-lit,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+69,70,s04-P69-mark,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+70,71,s04-P70-bars,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+70,71,s04-P70-strip,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+71,72,s04-P71-tally,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+71,72,s04-P71-key,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+72,73,s04-P72-view,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+73,74,s04-P73-spin,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+73,74,s04-P73-earth,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+73,74,s04-P73-moon,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+74,75,s04-P74-locate,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+75,76,s04-P75-actual,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+75,76,s04-P75-control,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+76,77,s04-P76-audit,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+77,78,s04-P77-travel,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
+77,78,s04-P77-disk,warm-up,0,,"Distribute private component notes together with the exit notes in this named block. Reteaching minutes already allocated to the exit letter moves, never added twice."
 78,81,s04-P78-locate,Private,0,,Hold these component notes with E78 until day 81 Private feedback. Distribution only; no feedback on assessment days 79 or 80.
-62,63,s04-P62-hook,Opening,0,,"Return private component notes with exit notes, without added repair minutes."
-64,65,s04-P64-observe,Return and repair,0,,"Return private component notes with exit notes, without added repair minutes."
-64,65,s04-P64-label,Return and repair,0,,"Return private component notes with exit notes, without added repair minutes."
-65,66,s04-P65-link,Return and repair,0,,"Return private component notes with exit notes, without added repair minutes."
-67,68,s04-P67-next,Return,0,,Private notes with exit return; no extra repair minutes.
-71,72,s04-P71-pattern,Return,0,,Return private notes with exit feedback in the scheduled repair slot; no added minutes.
-72,73,s04-P72-tag,Return,0,,Return private notes with exit feedback in the scheduled repair slot; no added minutes.
-75,76,s04-K75-1,Return,0,,Private component note returned inside the existing repair allocation; no additional reteaching minutes.
-76,77,s04-P76-footprint,Return,0,,Private component note returned inside the existing repair allocation; no additional reteaching minutes.
-77,78,s04-P77-scale,Return,0,,Private component note returned inside the existing repair allocation; no additional reteaching minutes.
+62,63,s04-P62-hook,warm-up,0,,"Return private component notes with exit notes, without added repair minutes."
+64,65,s04-P64-observe,warm-up,0,,"Return private component notes with exit notes, without added repair minutes."
+64,65,s04-P64-label,warm-up,0,,"Return private component notes with exit notes, without added repair minutes."
+65,66,s04-P65-link,warm-up,0,,"Return private component notes with exit notes, without added repair minutes."
+67,68,s04-P67-next,warm-up,0,,Private notes with exit return; no extra repair minutes.
+71,72,s04-P71-pattern,warm-up,0,,Return private notes with exit feedback in the scheduled repair slot; no added minutes.
+72,73,s04-P72-tag,warm-up,0,,Return private notes with exit feedback in the scheduled repair slot; no added minutes.
+75,76,s04-K75-1,warm-up,0,,Private component note returned inside the existing repair allocation; no additional reteaching minutes.
+76,77,s04-P76-footprint,warm-up,0,,Private component note returned inside the existing repair allocation; no additional reteaching minutes.
+77,78,s04-P77-scale,warm-up,0,,Private component note returned inside the existing repair allocation; no additional reteaching minutes.
 82,84,c2-E82-measure c2-E82-powder c2-E82-metal c2-E82-mineral c2-E82-liquid c2-E82-plan c2-E82-log c2-E82-claim,Private feedback,2,,One private next step; missing practical evidence separate.
 83,84,c2-E83-distance c2-E83-light c2-E83-size c2-E83-shadow c2-E83-daylight c2-E83-stars,Private feedback,3,,One priority gap; no public comparison.
 85,86,s05-X85,Return,5,A,"Return all papers inside these parallel routes, not extra time per item. Unlettered location, copying or climate gaps get descriptive feedback in their matched route. Preserve originals."

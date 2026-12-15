@@ -7,7 +7,7 @@ credit: ours
 ---
 # The nest pictures (day 22 retrieval)
 
-Two frames for the teacher, printed large. Say aloud first: "These pictures are invented for practice." They bring back kindergarten's habit of a claim and the evidence for it, before the leaves. Plain black line drawings on white, thick lines, no shading, no brand names, no printed words except the day label. One actor in each frame: a small round-bodied bird. No real nest is shown.
+Print two large frames and one small pair per child. Say aloud first: "These pictures are invented for practice." They bring back kindergarten's habit of a claim and the evidence for it, after the schoolyard question. Plain black line drawings on white, thick lines, no shading, no brand names, no printed words except the day label. One actor in each frame: a small round-bodied bird. No real nest is shown.
 
 ## Frame 1, morning
 
@@ -19,4 +19,4 @@ Two frames for the teacher, printed large. Say aloud first: "These pictures are 
 
 ## Spoken
 
-"What changed, and what did you see that shows it?" The key is in key-picture-nest (teacher only). Then point to leaf and stem on the retained parts chart. A miss: the teacher says one "I saw ___, so ___" and the child tries again in the investigation. Retrieval, not scored: note S, H or N in the margin of the record sheet. Keep the nest out of every exit: day 22's exit is a plant family.
+"What changed, and what did you see that shows it?" The key is in key-picture-nest (teacher only). Every child circles a clue and names the change. Scan all sheets. Everyone points again to leaf and stem on the retained parts chart. A miss: the teacher says one "I saw ___, so ___" and the child tries again in the investigation. Retrieval, not scored: note S, H or N in the margin of the record sheet. Keep the nest out of every exit: day 22's exit is a plant family.

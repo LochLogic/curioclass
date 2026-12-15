@@ -230,8 +230,8 @@ s03-X41b,It knows how to calm bees.,,,J,a tool taken to hold the knowing
 s03-X42,The vote cup is circled.,,,E,doing taken for working
 s03-X42b,"Nothing, it worked because we voted.",,,E,the vote taken for the outcome
 s03-X43,I think they should adapt because I like walking.,,,K,"a liking, not the card"
-s03-X43b,Change is circled.,,,A,adapting taken for changing the land
-s03-X43c,Change is circled.,,,A,the overlap left out
+s03-X43b,Change is signaled.,,,A,adapting taken for changing the land
+s03-X43c,Change is signaled.,,,A,the overlap left out
 s03-X43d,They dig the ditch.,,,A,changing the land taken for adapting
 s03-X45,The rainbow is circled.,,,B,a view taken for a reason
 s03-X45b,It is a wall.,,,P,names the thing and not what it did
@@ -453,7 +453,7 @@ s05-X60b,Smith chose it.,,,C,imposed work called chosen
 s05-X61,Chosen is circled.,,,C,a forced move called chosen
 s05-X61b,The Seminole Nation is gone.,,,M,a living nation treated as past
 s05-X62,The arrows run from Luxembourg back to Syria.,,,I,the route reversed
-s05-X62,An arrow runs from Syria to Luxembourg only.,,,I,the middle stop in Jordan missed; record not yet seen
+s05-X62,An arrow runs from Syria to Luxembourg only.,,,x,"middle stop missed, record not yet seen without a repair letter"
 s05-X62b,They went to see Luxembourg.,,,A,a reason the card does not give
 s05-X62b,They chose to go.,,,C,unsafe staying called a choice
 s05-X63,Native is circled.,,,D,an arrival from abroad called Native
@@ -881,3 +881,8 @@ s01-P13-2,North America goes inside the country.,,,H,reverses country and contin
 s01-P14-2,I put the shelf first to look nice.,,,I,places a feature by preference
 s02-P26-3,Because I like the sea.,,,I,a preference without evidence
 s02-P27-6,Because it is nice.,,,I,a preference without a sourced reason
+s03-P45-7,I show work for the road change.,,,x,the move does not match the selected part
+s04-X51d,Everyone in both places makes rope.,,,E,one example applied to both populations
+s05-P58-5,Everyone at a school speaks the same language.,,,x,misses a possible difference
+s05-P71-10,Bea and Pat both saw it.,,,G,a copy counted as another witness
+s05-P71-11,It is the best.,,,H,preference treated as checkable

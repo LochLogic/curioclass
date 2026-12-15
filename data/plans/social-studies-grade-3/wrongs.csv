@@ -1225,3 +1225,19 @@ s02-T40,Vote right away.,,,AA,skips hearing reasons
 s02-T44,Town council.,,,I,substitutes a town government
 s02-T45,I like.,,,V,gives a preference in place of a link
 s02-T46,The Class record.,,,J,title alone
+s03-P56e,Rice.,,,x,names the chosen good instead of the next-best alternative
+s03-T49,A rule.,,,x,names no group
+s03-T51,All goods.,,,V,calls work a good
+s03-T52,Natural.,,,U,confuses a tool with its raw material
+s03-T53,Two sails.,,,S,confuses a task with a specialist output
+s03-T54,Cook to kite maker.,,,x,reverses the payment
+s03-T55,$6.,,,F,counts all sales as profit
+s03-T57,$6.,,,D,gives money alone instead of the job
+s03-T58,All the cards left.,,,Z,names every alternative
+s03-T59,Two rewards.,,,Q,takes a charge for a reward
+s03-T60,"Eastside, Riverbend.",,,W,misses member ownership
+s03-T62,Cafe to Ecuador.,,,x,reverses the route
+s03-T64,All traders' views.,,,J,generalizes one speaker to everyone
+s03-T65,It is nice.,,,K,substitutes preference for evidence
+s03-T66,Everywhere.,,,J,extends the evidence to all places
+s04-E89,"One, the garden photo.",,,H,A shared topic alone is taken as evidence that someone teaches.

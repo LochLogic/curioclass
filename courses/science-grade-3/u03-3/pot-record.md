@@ -8,7 +8,7 @@ credit: ours
 
 # Pot record (days 48 and 49)
 
-Each group measures every plant in its two radish pots to the whole centimeter. Do not pull a plant up.
+Record both pots on your own sheet. Label C and S. Use whole centimeters. Do not pull a plant up.
 
 | Plant | Pot 1: height in cm | Pot 2: height in cm |
 |---|---|---|
@@ -18,6 +18,12 @@ Each group measures every plant in its two radish pots to the whole centimeter. 
 | 4 | | |
 | 5 | | |
 | 6 | | |
+| 7 | | |
+| 8 | | |
+| 9 | | |
+| 10 | | |
+| 11 | | |
+| 12 | | |
 
 How many plants are in each pot? Pot 1: ____ Pot 2: ____
 
