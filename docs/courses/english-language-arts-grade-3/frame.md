@@ -8,12 +8,7 @@ Course `english-language-arts-grade-3` (catalogue id `ela-k12`), grade 3, draft 
 - **Days.** 160 course days: 153 in units and 7 at course level (4 for two course-level checks, 3 respond days).
   One day is one literacy block of about 90 minutes, five days a week: the unit lesson (60 minutes: the base
   text's module lesson kept whole, reading, talk and writing on the unit's texts) and the skills block (30
-  minutes). The skills block's week, 150 minutes: the long-word and spelling sequence 10 minutes every day (50); on
-  Monday, Wednesday and Friday, independent reading for 20 minutes with the teacher's conferences and small-group
-  help inside it (60); on Tuesday and Thursday, a 5-minute grammar warm-up on a sentence from the anchor (10) and 15
-  minutes of partner rereading for fluency, the teacher listening to one group and giving feedback (30). Grammar is
-  taught in the module lessons where the base text teaches it; the warm-ups retrieve it inside the 30, so the
-  60-minute lesson is not stretched. This split is provisional until a representative day is timed in the probe.
+  minutes). The skills block runs the `skills` engine (docs/courses/ENGINES.md; Lemay, 2026-12-15) every day: a 3-minute warm-up on earlier word parts (on Tuesday and Thursday, sentence combining on a sentence from the anchor); up to 3 minutes of teaching and 6 of whole-class work on the long-word and spelling sequence, every child on boards, ending in dictation; 15 minutes of practice by need (the teacher's catch-up group at least 10 minutes, then three cold one-minute reads; partner repeated reading of the week's unit passage; reading alone in the unit's text set, ending in one written line; on Friday the teacher's group is the fluency group); and a 3-minute exit. Grammar is taught in the module lessons where the base text teaches it; the warm-ups retrieve it as sentence combining, inside the 30, so the 60-minute lesson is not stretched. The oral reading and long-word screens run in fall, winter and spring; groups move each week on the cold reads and exits.
   The base text plans 153 module lessons plus a second 60-minute block with five parts (independent reading;
   additional work with complex text; fluency with grammar, usage and mechanics; writing practice; word study and
   vocabulary). Curio Class keeps the module lesson whole, so 153 lessons become 153 unit days (unit 1 adds 2 for

@@ -147,7 +147,7 @@ ELA_EXIT = ("**Exits ask a transfer on the day's text:** a reserved passage or a
 
 
 SHOW_HINT = {   # the Show: word a writer reaches for first in each engine (docs/courses/ENGINES.md)
-    'explicit': 'boards', 'problem-first': 'jot, then boards', 'foundations': 'say together', 'text': 'jot',
+    'explicit': 'boards', 'problem-first': 'jot, then boards', 'foundations': 'say together', 'skills': 'boards', 'text': 'jot',
     'writing': 'jot', 'seminar': 'jot', 'investigation': 'jot', 'sources': 'mark the page', 'project': 'jot',
     'code': 'jot', 'language': 'say together', 'people-skill': 'fingers', 'studio': 'try it on the signal',
     'rehearsal': 'try it on the signal', 'movement': 'try it on the signal'}

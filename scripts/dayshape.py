@@ -702,6 +702,9 @@ def self_test():
                                                                                        'explicit', '4')))
     six[-1] = (10, 'Exit ticket', 'Each child writes one fact on the slip; hear the rotating six.')
     t('an exit every child writes passes', check_block(six, 60, 'Understanding', 'explicit', '4') == [])
+    sk = [(3, 'Warm-up', ''), (3, 'Teach', ''), (6, 'Together', 'Show: boards. Reteach if fewer than most are right.'),
+          (8, 'Partners', ''), (7, 'On your own', ''), (3, 'Exit ticket', 'Each child spells two words.')]
+    t('a 30-minute grade 4 skills block passes', check_block(sk, 30, 'Understanding', 'skills', '4') == [])
     t('an investigation day in a run passes at the day floor', check_block(inv, 50, 'Understanding', 'investigation',
                                                                             '3', in_run=True) == [])
     t('the same day outside a run misses the run floor', any('I3' in x for x in check_block(

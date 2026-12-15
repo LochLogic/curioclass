@@ -2890,6 +2890,11 @@ Reassessment: docs/reviews/day-engines/R1-R3-reassessment.md (proofs, cold read,
   re-signs them after.
 - **Owner calls (thread):** a rotating six heard never meets I2 or I4; a repair longer than the warm-up's 5 minutes
   goes to the small group.
-- **ELA 3 to 5 Skills block:** open. Lemay asked for the full solution rather than a variant or a rewrite; a
-  data-driven `skills` engine (placement, daily word study, practice by need, every-child exit) is proposed.
+- **ELA 3 to 5 Skills block: "Yes, as revised"** (after "Yes, expert check first"). Lemay called both a variant and a
+  rewrite toward `foundations` partial and asked for the full solution. New `skills` engine (ENGINES.md; expert check
+  docs/reviews/day-engines/skills-engine-3-5.md): warm-up (sentence combining twice a week, replacing the frames'
+  grammar warm-ups), word study with boards and dictation, practice by need (catch-up group daily, partner
+  repeated reading, the unit text set), a three-item exit; screens three times a year, not every unit. The grade 3
+  to 5 frames' skills week is rewritten to it. Content to build: word-part sequence, daily words and dictation,
+  exit items, weekly fluency passages, cold-read passages, a decoding survey, routine cards.
 
