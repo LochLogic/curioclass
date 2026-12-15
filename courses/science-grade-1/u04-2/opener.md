@@ -7,27 +7,32 @@ credit: ours
 ---
 # Section 4.2 opener: can sound make something move too?
 
-## What the section does
+## Day 32, explaining the two directions
 
-Three days, 32 to 34. Section 4.1 showed that shaking things make sound. Day 29's parked question comes off the board: can sound make something else shake? On day 32 the class plans one test with Pip: change the sound from off to on, keep the strip in the same place, touch nothing, and watch the strip. The strip hangs from a stand apart from the speaker, and a child who asks "could the table be moving it?" is asking the right question and is shown the separate stands. The teacher alone runs the speaker on children's requests of "off" and "on". The rice test uses the same plan, with a few grains on taut film over a bowl, sealed under a raised clear cover. Day 33 is the observed assessment: groups of five plan, test and record on unfamiliar cases, both directions, and revise a two-arrow account. Day 34 returns the written feedback, repairs by letter and checks a fresh case. Nothing is scored on days 32 and 34 except the revision of the day 33 work. The record sheet uses one scale: shown, shown with help, not yet seen.
+Start with children's free and held marks from day 31. Scan every held-sound signal. For error A, expecting the held source to keep sounding loudly, compare like starts and trace the change. Repair in the Warm-up if many missed or during On your own for a few.
 
-## How the days run
+Teach from the class chart. The blur is rapid back-and-forth motion. If a matching pluck gets quieter sooner when the band is held, that supports the idea that the vibrating band produces sound. Compare the drum evidence. Then return to day 30. This time sound changed first. A speaker can set a nearby material vibrating. A table, a touch or a draft could also move it. Show the separate supports. A material can move too little for us to see.
 
-Each day is 30 to 35 minutes. Children read very little: every question is spoken, and every answer is a point, a drawing in two boxes or a few words. Day 32 is a class demonstration: each child's turn is the one request of "off" or "on". Every exit card is invented for practice, and the teacher says so aloud. The recording beside each card is a real, dated recording made by an adult, and the card supplies no result. If a classroom-volume sound does not move the strip, the named fallback is the adult-made dated motion sequence cards, said aloud to be recordings and marked indirect. A child may always pass.
+Check every child's signal for a single change before running the speaker. Reteach keeping hands away if needed. Everyone requests off then on for the strip and again for sealed rice. Scan responses after each view. Repeat an unclear pair once. Keep both. If motion is absent or unclear, add real dated frames as indirect evidence. Keep a null observation. Leave missing evidence incomplete.
 
-## The ideas, at an adult's level
+Children draw alone, then explain both directions to partners. Add the reverse arrow only if both materials moved with sound on alone. Read the foil item and scan everyone's held choices. Bring error B, denying that sound can move anything, and error C, accepting a touch, to day 34.
 
-- **The speaker shakes, and the shaking can pass to what is near it.** Children are not told this; they test it. A null result is a result and is kept.
-- **Competing causes.** A light strip can flutter from moving air or from the table, not from sound. The test is the same strip with the sound off and then on, hung from a separate stand, with no touching and no breath. A hand pressing the strip is not a sound-only test.
-- **Two arrows.** The class model now holds "it shakes, so it sounds" and, only if both cases support it, "it sounds, so it makes things shake". Each arrow stands on a record the child can point to.
-- **Limits.** No waves, wavelength, speed, pitch or ear anatomy. A motionless-looking material may move too little or too fast to see. Sounds stay at classroom level, never near ears, never raised to force motion. Children never touch the strip or the speaker.
+## Day 33, the end-of-unit assessment
 
-## The errors, in plain words
+Read both questions before picture plans. Keep the unfamiliar ruler, drum and ribbon trials covered until children request comparisons. Seat six groups of five in order near the station. One teacher observes every turn. A helper watches waiting groups without giving answers. The waiting work is matching familiar cards and drawing a reason.
 
-- **A:** "It keeps making sound when it is held still." Repeat the free and gently held pair. Repaired on day 32 and again on day 34.
-- **B:** "Sound can't move anything." Lay the fixed-paper sound-off and sound-on records side by side and point to which box shows motion.
-- **C:** "I held the strip while it played and it moved, so sound did it." Repeat the no-touch comparison and name what stayed the same.
+In each three-minute turn let children agree on both plans, run one case live and choose dated records for the other. Even groups run the ribbon live. All children tap the drum gently for comparison. For ribbon groups, finish taps before testing the ribbon. Mark recorded evidence indirect. After both sets, five children each have 12 seconds to point to observations and give one short linked reason. Accept a gesture or home-language words. Keep both panels, even when results are unclear. Do not reteach or score today.
 
-## Safety and set-up
+For each case, note the question, materials and actions, comparison and observation sought, contribution and procedure, own paired data and supported account. The ribbon account uses both results. A word like "vibrate" alone earns no credit. Give a picture comment after class, one minute per child.
 
-The teacher alone handles the speaker, its cord and controls, keeps the speaker on a dry surface and secures cords. Sound is classroom level and never near ears. The teacher alone handles the rice and loose film, seals a few grains under a raised clear cover without touching them, and nothing is eaten; loose film is bagged and disposed of. With the grains contained, no eye protection is needed on day 32; on day 33 everyone wears eye protection because of the held-flat flick. Edges on cards and foil are smooth. Day 34 uses paper only. Clean-up: glasses wiped and bagged by the child, speaker off and film bagged by the teacher. With no speaker, use the motion sequence cards on days 32 to 34 and say they are recordings.
+## Day 34, response
+
+Read the cues. Check every child's panel signal before independent revision. Keep original actions and spoken evidence. Start with the largest need. Spend three minutes each on A, B and C, bringing records to the groups. Others use picture directions or strengthen evidence links. Combine errors from both days. Use one minute to complete repairs independently. Children connect observations to the board, return revisions and try fresh drum and strip records alone.
+
+Reserve the fan, fringe and cup records for the exit. Say "Invented for practice" about the story. Each child shows each response at once. Give feedback after all three. No new work is scored. After class use 30 seconds per child for revised day 33 work. At least ten of twelve components shown, with at least four per case, meet the code. Keep the model and day 33 records for day 36 without a second score.
+
+## Safety and access
+
+You alone operate the speaker, dry with its cord secured, at classroom volume away from ears. Never increase volume to force motion. Keep breath, hands and drafts away. Hang the strip and set the bowl apart from the speaker table. Seal a few grains on taut film under a raised clear cover. Nothing is eaten. Handle loose film yourself. Allow two minutes to disconnect and dispose of film and rice.
+
+Day 33, everyone wears impact-rated glasses from setup through cleanup. Hold the ruler flat with under 10 cm free. Only you flick it gently. Allow one minute to collect equipment and two to wash glasses at tables with soap and water. Air dry before bagging. Use dated records if safe trials are unavailable. Day 34 is paper only. Read all labels and prompts, enlarge pictures or describe actual motion without a cause. No hearing test.

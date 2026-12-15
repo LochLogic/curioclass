@@ -9,11 +9,35 @@ credit: ours
 
 ## What the section does
 
-Four days, 62 to 65, of 30 minutes. Unit 6 asks: what holds a country of so many different people together? Day 62: four national symbols and the record of what each one is, kept apart from the meanings people give it later: the flag, the eagle on the Great Seal, the White House. Day 63: the Statue of Liberty, a gift from France dedicated in 1886, and its limit as a sign of welcome. Day 64: the motto "E pluribus unum" (Out of many, one) and the words of the Pledge, and that saying the Pledge is a choice. Day 65: two songs, "America the Beautiful" and "The Star-Spangled Banner", their tunes, words and what a short excerpt means.
+Four days, 62 to 65, of 30 minutes. Unit 6 asks: what holds a country of so many different people together? Day 62: three national symbols and the record of what each one is, kept apart from the meanings people give it later: the flag, the eagle on the Great Seal, the White House. Day 63: the Statue of Liberty, a gift from France dedicated in 1886, and its limit as a sign of welcome. Day 64: the motto "E pluribus unum" (Out of many, one) and the words of the Pledge, and that saying the Pledge is a choice. Day 65: two songs, "America the Beautiful" and "The Star-Spangled Banner", their tunes, words and what a short excerpt means.
 
 ## How the days run
 
-Day 62: return and repair (5), retrieval (3), teaching (7), supported work (9), exit (3), look back (3). Day 63: return and repair (5), teaching (8), timeline (4), supported work (8), exit (3), look back (2). Day 64: return and repair (5), teaching (8), supported work (10), exit (3), look back (4). Day 65: return and repair (5), teaching (8), supported work (10), exit (3), hum and listen (4). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+Give each child a source set and read everything aloud. For two choices, one finger means the first and two the second. Scan all signals. Repeat a missed cue before moving on. Use one Warm-up repair, then take any smaller group during On your own. In Partners, listen to six practice turns of 20 seconds. Let children pass or point. Save the fresh exit for the end. All show both responses on cue. Keep five minutes after class for 30 tickets at ten seconds each.
+
+Day 62 runs Warm-up (5), Teach (7), Together (3), On your own (8), Partners (3), Exit ticket (4).
+
+Show: fingers
+
+Read the stars, strength and olive branch statements. Each child shows one finger for the record, two for what people say. Scan each. For confusion about peace, point to the branch in the seal account and repeat the sort.
+
+Day 63 runs Warm-up (5), Teach (7), Together (4), On your own (6), Partners (4), Exit ticket (4).
+
+Show: cards
+
+Compare the poem and law for whom each addresses and whether it offers welcome or restricts entry. Everyone raises the hope or limit card after each. Scan. Reread the law if both land under hope and try again.
+
+Day 64 runs Warm-up (5), Teach (8), Together (3), On your own (7), Partners (3), Exit ticket (4).
+
+Show: fingers
+
+Compare both texts on unity and fair treatment. Everyone signals motto, Pledge or both for many joined, fair treatment and one country together. Scan each. Reread the phrase about justice if children assign it to the seal and retry.
+
+Day 65 runs Warm-up (5), Teach (6), Together (4), On your own (7), Partners (3), Exit ticket (5).
+
+Show: cards
+
+Compare the songs for subject and feeling. Read each taught line. All lift its title, then signal admiration for land or praise for people. Scan after each. If reversed, stress mountains and brave before trying again.
 
 ## The ideas, at an adult's level
 
