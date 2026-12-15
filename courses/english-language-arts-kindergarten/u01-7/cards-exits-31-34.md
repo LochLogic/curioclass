@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 31, 32, 33 and 34
 
-On days 31 and 32 every child marks the strip and six are heard. Day 33 is oral for six. Day 34 uses the child’s assigned retry. The cards for days 32 to 34 are made up: say aloud each time "This card is made up for practice" and print "invented for practice" at the foot of each. The day 31 strip goes with a page of a class book, read aloud again. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
+On days 31 to 33 every child marks or points on the strip and six are heard. Day 34 uses the child’s assigned retry. The cards for days 32 to 34 are made up: say aloud each time "This card is made up for practice" and print "invented for practice" at the foot of each. The day 31 strip goes with a page of a class book, read aloud again. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line.
 
 ## Day 31 strip: A Toy Can Turn, page 3
 
@@ -29,9 +29,9 @@ On days 31 and 32 every child marks the strip and six are heard. Day 33 is oral 
 
 **Read:** "Mo drew a toy globe. Mo said, The globe is blue. Mo said, I like the globe best."
 
-**Picture:** none.
+**Picture:** a folded strip with three blank spaces in a row, one for each sentence in the order read. No words or pictures.
 
-**Spoken, to the day's six:** "Which sentence tells what Mo prefers?"
+**Mark:** every child points privately to the space for the sentence that tells what Mo prefers; scan every strip. **Spoken, to the day's six:** "Which sentence tells what Mo prefers?"
 
 ## Day 34 retry cards by target (unscored)
 
@@ -45,7 +45,7 @@ On days 31 and 32 every child marks the strip and six are heard. Day 33 is oral 
 
 - Day 31: the top that spins, leans and falls. Spoken: "o-ver" with two claps. Not yet: the drum or the top in a toy box (B); one clap for each letter or sound (R).
 - Day 32: strip 1. Spoken: "night". Not yet: strip 2, two steaming bowls with one called cold (V); strip 3, both movements the same (W).
-- Day 33: "I like the globe best." Not yet: "The globe is blue" or "Mo drew a toy globe" (L).
+- Day 33: the third space, "I like the globe best." Not yet: "The globe is blue" or "Mo drew a toy globe" (L).
 - Day 34: a follow-up connected to the partner’s reply, an expressed toy preference, or the named puppet and a true fact about its hat. Mark only the assigned retry.
 
 Marks: shown, shown with help, not yet seen. A child may point, act or use a home language; say the English back.

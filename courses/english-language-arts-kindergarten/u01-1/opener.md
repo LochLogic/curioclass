@@ -13,7 +13,7 @@ Days 1 to 5 open the year's first question: what makes a toy fun, and how do we 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit. The foundations block holds a chant, letters, sounds, printing and five 8-minute rotations of six children. The exit on days 1 to 4 has two parts: every child marks a picture card (circle the dots or the picture), and you hear the day's six children answer one spoken question. Leave a blank for anyone you did not hear. A child may pass at any time.
+Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a seven-minute exit. The foundations block holds a warm-up, shared print and sound work, a 30-minute rotation in which you meet two groups of up to six for fifteen minutes each while everyone else works alone at stations, and a five-minute exit every child answers. The day 5 check keeps its own schedule. The exit on days 1 to 4 has two parts: every child marks a picture card (circle the dots or the picture), and you hear the day's six children answer one spoken question. Leave a blank for anyone you did not hear. A child may pass at any time.
 
 ## The ideas, at an adult's level
 
