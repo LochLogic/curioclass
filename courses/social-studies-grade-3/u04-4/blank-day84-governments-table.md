@@ -17,6 +17,6 @@ Name: ______________________
 
 Who governs today? ______________________
 
-How does that help our big question? ______________________
+Show each row. Write the link on your page.
 
 You may write, draw, or tell the teacher at the side table.

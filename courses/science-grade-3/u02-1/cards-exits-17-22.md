@@ -18,7 +18,7 @@ Keep the script with the reader. Cut apart the strips below. Give each child onl
 
 ## Day 17 strip, invented for practice
 
-Steel bolt     '     space     '     magnet
+Steel bolt | space | magnet
 
 Move one hand like the bolt. Hold the other like the magnet.
 
@@ -44,7 +44,7 @@ Show your verdict. Show the number of changes.
 
 Near gap | far gap
 
-Give two thumb signals. Did you see movement far away' Is pull ruled out'
+Give two thumb signals. Did you see movement far away? Is pull ruled out?
 
 ## Day 20 reader script
 
@@ -54,7 +54,7 @@ Give two thumb signals. Did you see movement far away' Is pull ruled out'
 
 ## Day 20 strip, invented for practice
 
-Red end     '     steel nail     '     blue end
+Red end | steel nail | blue end
 
 Show your verdict. Move your finger like the nail for each end in turn.
 
@@ -86,4 +86,4 @@ Pair | gap | facing ends | movement
 
 Point to what changes. Hold a finger on each fixed feature. Show what to watch.
 
-At 6 cm show two thumb signals. Did you see movement' Is pull ruled out'
+At 6 cm show two thumb signals. Did you see movement? Is pull ruled out?

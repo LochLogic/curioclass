@@ -7,12 +7,12 @@ credit: ours; card in our words from the Penobscot Nation's own pages (see sourc
 ---
 # Day 77: Penobscot case card
 
-One nation, one example. Present tense. Read aloud twice, with the credit.
+One nation, one example. Present tense. Read aloud with the credit.
 
 **The Penobscot Nation.** The Penobscot Nation is in Maine. The Nation calls the Penobscot River the heart of Penobscot culture. The Penobscots have relied on the rivers of Maine for food, drinking water and travel for thousands of years. Today the Nation has a Chief and a Council. Its offices are at Indian Island, Maine.
 
 Credit: the Penobscot Nation's own pages.
 
-Pairs set the card beside the river map from day 75, fill the chain strip, and write "the page does not say" where it is silent.
+Put your card beside the day 75 map. Show each use and gap. Write your own chain.
 
 Written: "The Penobscot Nation ______ today."

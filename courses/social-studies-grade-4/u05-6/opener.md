@@ -9,21 +9,26 @@ credit: All ours.
 
 ## Before class
 
-Print the day’s teaching cards and practice sheet. Print its half-sheet ticket separately and hold it until the exit. Print teacher-key.md for adults only. Never include an answer in a student packet. Use the unit record in u05-1/record.md. Send the English/Spanish family note on day 80.
+Print each teaching day's student page once. Use the cards and practice masters as references. Use paper for board responses when no board is available. Follow the day's print line for separate source copies. Seal each child's half slip and any stimulus until Exit ticket. Keep teacher-key.md, the day key, exit source notes and the unit record in u05-1/record.md private.
 
 ## Ideas and teaching
 
 Keep separate chronology and causal mechanism, source title and supporting evidence, national gain and resident loss. The end-of-unit assessment uses held source selections. A defensible argument can emphasize different supported effects. Score reasoning separately from English, spelling and handwriting.
 
-Each day is 40 minutes. Follow the named parts on its plan. Preserve teaching time: Return and repair holds one five-minute priority move; the first five work minutes finish it and a fresh retry. More than a third missing means a shared move; otherwise use a small group. Other gaps receive written moves within that same work block.
+Each teaching day takes 40 minutes. In Warm-up everyone retrieves on paper before reminders. Return earlier work privately. If more than a third missed one idea, guide that repair within five minutes. Post the recall prompt and read it aloud. Cover cues and reference pages until everyone has tried. After Teach, use the Together task below. Scan all answers before moving on. Revisit the relevant words or marks and have everyone try again if needed.
 
-Practice classifies, annotates or tests single components. Keep held exit and assessment cases out of teaching and repair. Cover completed examples before independent work. No three-mode assessment explanation, four-row assessment grid, reserved river-trade chain or complete historical two-source argument is rehearsed. Public question-board talk is optional, six single 45-second asks; collect everyone’s paper. Never attempt thirty serial turns in five minutes.
+In On your own, each child holds the source and writes independently. From day 81, use the first five minutes for one flexible group chosen from the last tickets and a fresh retry. Others follow private cues. Protect at least ten more minutes alone. During Partners, revisit the question board. Fifteen pairs compare evidence simultaneously for 45 seconds each way. Silent pointing is fine. Collect every child's paper. Cover practice and give everyone the new paper exit to answer alone.
+
+- Day 98, first timeline flag. Show: boards. If the wrong flag is used, trace the date to its printed label and repeat the signal.
+- Day 99, source log. Show: mark the page. If an event year substitutes for publication, point to “undated” and have all correct the line.
+- Day 100, makers and reading dates. Show: mark the page. If readers name a place, return to the source line and have everyone mark the maker again.
+- Day 101, event dates. Show: boards. If dates merge, point to the blank decade line, recall the separate events and have all retry.
+
+Day 102 is independent assessment. Day 103 opens with a private sort. Show: mark the page. Scan every focus mark and redirect mismatches. Guide the largest group while all four work. Return group papers in Groups. Collect one assigned fresh response per child and return it with a cue during Self-check and handoff. Keep unmatched gaps open.
 
 ## Words and continuity
 
-Review supporting question: a smaller question that helps answer the big one. Review homeland: the land a nation’s people have known as home for a very long time. Review consent: people agreeing to how decisions are made. Review perspective: two sides of one event. Review corroboration: two tellers who each saw it agree; a copy adds nothing. Review reasoning: how a detail supports a claim. A second source needs a different maker; two details from one book are one source. Supply independent source-log and map-scale reminders. Do not presume a planned routine has been learned.
-
-New distinctions receive plain explanations before use: territory is land governed within a larger country; admission is joining as a state; annexation brings land under a country; treaty is an agreement between governments; citizen is a legal member of a country. Review immigrant: a person who comes from another country to live. Never call Native nations immigrants. Review petition: a written request to officials.
+Review consent, perspective and reasoning with the records in hand. A national claim alone cannot establish local agreement. A second source needs a different maker. A copy adds no independent evidence. Ask children to point to the detail supporting each claim. Review the scale bar and equal-year spacing on day 98. Use a checklist without sentence frames on day 100.
 
 ## Expected errors
 
@@ -55,12 +60,14 @@ Shown: the child demonstrates the component independently. Shown with help: cont
 
 ## Print and fallback
 
-- Day 98: cards-098.md, practice-098.md, exit-098.md and its teacher source record.
-- Day 99: cards-099.md, practice-099.md, exit-099.md and its teacher source record.
-- Day 100: cards-100.md, practice-100.md, exit-100.md and its teacher source record.
-- Day 101: cards-101.md, practice-101.md, exit-101.md and its teacher source record.
+For each teaching day use the matching cards and practice masters. Print these exit pieces separately.
 
-Also keep pencils, ruler, plain paper, blank source log, Growth Map notes, equal-year timeline and question board. Detailed geographic outlines come from the checked federal atlas master; never guess borders. For no printer, copy the short summaries and trace the existing masters. For no projector, point to the printed copy. No day depends on a visitor, unopened photo or live page. The sourced printed summaries are the fallback.
+- Day 98. exit-098.md.
+- Day 99. exit-099-stimulus.md, exit-099.md.
+- Day 100. exit-100-stimulus.md, exit-100.md.
+- Day 101. exit-101.md.
+
+Also keep pencils, ruler, plain paper, blank source log, Growth Map notes, equal-year timeline and question board. Detailed geographic outlines come from the checked federal atlas master; never guess borders. Without a printer, copy the summaries and trace the supplied masters. Use paper in place of projection.
 
 Use only public secular details from named nations’ own pages. Historical people and nations are real; ordinary explanatory cases say made up. No invented Native person, leader or nation. No sacred content, graphic account or historical role play. Never ask for personal home, money, body, religion, immigration or family reports. A child may pass publicly and use an equivalent source task privately. Students age 18 or older receive the family note and make their own leave-out or consent choice; school rules still apply.
 
@@ -68,4 +75,4 @@ Use only public secular details from named nations’ own pages. Historical peop
 
 Teaching cards carry their source links. Original factual summaries do not reproduce source wording, cultural designs or photographs. Reserved exit source records stay with the teacher until their day. Day 102 context is teacher-read inside each question’s minutes. Its maps and source B are separate source sheets. No source key is printed for students.
 
-Before day 102, print end-check.md, assessment-maps.md and assessment-b.md; keep assessment-context.md and teacher-key.md private. Q3 uses Whitman and the Hauns. Q9 is one response scored in four component rows. Before day 103, print group-records.md and only each child’s assigned part of fresh-attempt.md.
+For day 102 print both student sides, assessment-maps.md and assessment-b.md once per child. Use end-check.md only as a printing guide. Keep assessment-context.md and teacher-key.md private. Show assessment-a-river.md only at Q8. Q3 uses Whitman and the Hauns. Q9 is one response scored in four component rows. Before day 103, print group-records.md and only each child’s assigned part of fresh-attempt.md.

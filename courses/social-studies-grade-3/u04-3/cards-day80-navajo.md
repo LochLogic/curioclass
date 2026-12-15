@@ -7,7 +7,7 @@ credit: ours; cards in our words from the Navajo Nation's History page and the N
 ---
 # Day 80: Navajo case card, the river account and a schematic
 
-One nation, one example. Present tense. No sacred mountains, stories, designs or ceremony. Read aloud twice.
+One nation, one example. Present tense. No sacred mountains, stories, designs or ceremony. Read aloud.
 
 **The Navajo Nation.** The Navajo Nation is in the Southwest. It governs itself today. Council delegates meet in the Council Chambers to talk about problems and pass laws. In 1991 the government was reorganized into three branches. Credit: the Navajo Nation's own History page.
 
@@ -22,6 +22,6 @@ One nation, one example. Present tense. No sacred mountains, stories, designs or
    (.) = the Navajo Nation, presence only, no territorial boundaries
 ```
 
-Read the label aloud once.
+Leave this teaching sketch out on day 80.
 
-Pairs fill the chain: river, irrigation, fields. Each child writes the chain and one sentence.
+Show the feature and action in turn. Finish your chain and sentence alone.
