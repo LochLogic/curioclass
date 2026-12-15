@@ -7,7 +7,7 @@ sunflower icon,1,1 4,section folder,room,Show alone before the foldout or inquir
 sunflower foldout,1,1,section folder,room,Open after modeling recall.,no
 model sheet,1,1,section folder,student,Enlarge one empty row. Separate upper rows for matching.,no
 rain picture,2,2,section folder,room,After ordering the cycle.,no
-paired sheets,2,2 3,section folder,pair,Two rounds. Return with comments on day 3 or folded day 4.,no
+paired sheets,2,2 3 4,section folder,pair,Two rounds. Return with comments on day 3 or folded day 4.,no
 envelope and zipper cards,2,2,section folder,room,Separate plain and detailed views.,no
 bag pictures,2,2 6,section folder,student,Three sorting cards and a folded scene.,no
 umbrella picture,3,3 4,section folder,room,Use day 4 only if folded.,no
