@@ -20,7 +20,7 @@ Read the words aloud. Say “Invented for practice” before a scene. Use one co
 
 Fifteen pairs work at once. Give each partner 45 seconds per turn. A child may pass in public and answer privately by speech, sign, pointing or directing a mark. Record motor support separately. Use the roster in section 2.1. Each five-minute listening group has 30 seconds for setup and six private turns of 45 seconds including notes.
 
-For an eight-minute exit, allow one minute to launch the half slip and two for everyone to begin. Observe six children for 45 seconds each while everyone works. Collect in the last half minute. No additional defense of a paper answer is needed.
+For each exit, allow half a minute to launch the prelaid half slip, the working minutes the day names with everyone alone, and half a minute to collect. Scan every paper without an oral round. No additional defense of a paper answer is needed.
 
 Use counting-conference.md in order with five new children per day, days 34 to 39. Each has five 45-second turns and 15 seconds for notes. On day 35 read the four marking prompts, then the eleven writing prompts. Remove numeral models. Give twelve independent minutes including four for routes. A child called away parks a strip at the current panel and resumes afterward. Return the paper on day 36 for five minutes of revision. Close revised work only. The day 36 tower checks are formative.
 

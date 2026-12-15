@@ -5,33 +5,35 @@ author: Curio Class
 year: 2026
 kind: informational
 form: model paragraph with ten note strips sorted into two groups, teacher read aloud
-word count: 95
+word count: 94 (passage only)
 use: model for day 20: grouped informative paragraph (teacher reads; projected)
 days: 20
 ---
 
-Teacher note. Read aloud on day 20 after the teacher reads the Bangladesh section of g3-u1-05. It is ours and not about the carriers. The ten note strips (below) are cut apart, sorted into two groups, and each group gets a heading (Built to travel; Built for reading). The paragraph shows a topic sentence, a definition of one word (library boat), link words (First, Second), and a closing sentence that says what the facts show. Possessives are taught on a separate line, not in this text.
+Teacher note. Reread By Boat in Bangladesh on day 20. Read the paragraph aloud and sort the ten strips under two headings. Look for the definition, the two groups of facts and the closing idea. Keep the sorting key covered until the class has tried it.
 
 ## Text
 
-A library boat is a boat that brings books to readers. In the Chalan Beel region of Bangladesh, few roads reach the villages, so boats are the best way to travel all year. First, the boats are built to travel. Their bottoms are flat, so they can cross shallow rivers and flooded land. Second, the boats are built for reading. Readers borrow books, read for pleasure and look up facts in reference books. Solar panels on the roofs make electricity for lights and computers. Library boats bring a library to places a road cannot reach.
+A library boat is a boat that brings books to readers. In the Chalan Beel region of Bangladesh, rain can leave village roads flooded. First, look at how the boats travel. Flat floors help them glide through shallow water. Waterproof roofs keep rain out, and windows open to let in air. Next, look at what readers can do on board. They can borrow school books or read stories for pleasure. They can also use a computer for reference, looking up facts about farming. Even when roads are flooded, a library can reach these villages.
 
-Note strips (one fact each, under 40 words):
-1. Few roads reach the villages.
-2. Boats can travel all year.
-3. The bottoms are flat.
-4. Flat bottoms cross shallow rivers.
-5. Flat bottoms cross flooded land.
-6. Readers borrow books.
-7. Readers read for pleasure.
-8. Readers look up facts in reference books.
-9. Solar panels are on the roofs.
-10. The solar panels make electricity for lights and computers.
+Note strips
 
-Groups: 1 to 5, Built to travel; 6 to 10, Built for reading. Strips 9 and 10 can be joined with also.
+1. Rain can flood village roads.
+2. Boats travel through shallow water.
+3. Flat floors help boats glide.
+4. Waterproof roofs keep rain out.
+5. Windows open to let air in.
+6. Readers borrow school books.
+7. Readers enjoy stories.
+8. Readers use computers.
+9. Computers help readers look up facts.
+10. Readers can find information about farming.
+
+Sorting key. Group 1 to 5 under How the boat reaches readers and keeps them dry. Group 6 to 10 under What readers do on board.
 
 ## Sources
 
-- Few roads in the Chalanbeel region of Bangladesh; boats the main year-round transport; flat-bottomed boats that cross shallow rivers and flooded land; solar panels on the roofs for lights and computers: Ashden, https://ashden.org/awards/winners/shidhulai-swanirvar-sangstha/ (checked: 2026-11-19).
-- Library boats where people borrow books, read for pleasure and look up facts in reference books: same source as g3-u1-05 (checked: 2026-11-19 by that text pass; the page read today confirms the library boats and the rest).
-- No boat counts, dates or group names are used, because the page's figures differ by year.
+- Council on Library and Information Resources, Bringing Information Technology to Rural Bangladesh by Boat. https://www.clir.org/wp-content/uploads/sites/9/pub136.pdf (checked: 2026-12-14). Chalan Beel, roads cut off by rain, flat floors, shallow water, roofs, windows, reading and computer use.
+- United Nations Development Programme, Shidhulai Swanirvar Sangstha, Bangladesh. https://demo.openeclass.org/modules/document/file.php/DEMO-A1749/Shidulai%20.pdf (checked: 2026-12-14). The case study describes students borrowing school books on the boats in Chalan Beel.
+- Shidhulai Swanirvar Sangstha, Our Work. https://shidhulai.org/our-work.html (checked: 2026-12-14). Boat libraries, books, computers, information on farming and flooded roads.
+- Abul Hasanat Mohammed Rezwan, Replicating a Bangladeshi education and technology project to reach isolated communities. https://origin-archive.ifla.org/IV/ifla73/papers/109-Rezwan-en.pdf (checked: 2026-12-14). Flat plank floors, shallow canals, side windows, waterproof roofs and computers powered by solar energy.

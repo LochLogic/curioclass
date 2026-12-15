@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Days 9 to 14 introduce two books about movement. The children hear what a whole page is about and one detail under it, reread a page of describing words (size, touch and opposites), hear toy riddles and act out walking, marching and tiptoeing, and meet a second page about toys that turn. The topic block ends with a five-minute exit.
+Days 9 to 14 introduce two books about movement. The children hear what a whole page is about and one detail under it, reread a page of describing words (size, touch and opposites), hear toy riddles and act out walking, marching and tiptoeing, and meet a second page about toys that turn. The topic block ends with a seven-minute exit.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a short reread, the new reading or word work, a draw or act, and the exit. The foundations block holds a chant, a letter or sound, printing, and five 8-minute rotations of six children. Day 12 is a fluency day that models a new idea briefly. Day 14 adds the letters h and p to the sound-spelling map.
+Each day is 120 minutes in two blocks of 60. The topic block holds a short reread, the new reading or word work, a draw or act, and the exit. The foundations block holds a warm-up, a letter or sound, printing, a 30-minute rotation in which you meet two groups of up to six for fifteen minutes each while everyone else works alone at stations, and a five-minute exit every child answers. Day 12 is a fluency day that models a new idea briefly. Day 14 adds the letters h and p to the sound-spelling map.
 
 ## The ideas, at an adult's level
 
@@ -47,4 +47,4 @@ Keep the topic above the two details. Use the movement cards under a heading you
 
 Use large intact toys. Clear paths before moving and keep every child in view. Stop at the first sign of crowding. Finger movements work just as well. Keep small pieces in drawings only.
 
-On day 12 use five eight-minute visits. Allow two minutes to write from sounds on numbered lines, then one minute total for the four forms from names. Collect both sheets before showing cards. Give each of six children 45 seconds for a missing sound or name. Leave 30 seconds to move. Keep earlier dated evidence for the rest. Return the samples in the first ten minutes of foundations on day 13.
+On day 12 use three ten-minute visits of ten children, least secure first. Allow two minutes to write from sounds on numbered lines, then one minute total for the four forms from names. Collect both sheets before showing cards. Give each of the ten children 36 seconds for a missing sound or name (six minutes). Leave one minute to move. Keep earlier dated evidence for the rest. Return the samples in the day 13 foundations rotation, at the teacher table.

@@ -11,7 +11,7 @@ Teacher only. Keep apart from the child page (pages-day60-assessment.md); never 
 
 ## Administration
 
-Use the five fresh blocks in order. Check all placements. Tick the eighteen children's short responses separately in each block. Finish the remaining twelve before reteaching on 61. Record only observed evidence. A placement alone cannot establish a reason. Record items E1 to E3 only from day 60 onward. For E19, E20 and E20b score only the later response following written feedback read aloud in the original turn.
+Use the five fresh blocks in order. Check all placements. In one visit to each of the eighteen, tick each block's short response separately. Finish the remaining twelve before reteaching on 61. Record only observed evidence. A placement alone cannot establish a reason. Record items E1 to E3 only from day 60 onward. For E19, E20 and E20b score only the later response following written feedback read aloud in the original turn.
 
 ## Key
 
