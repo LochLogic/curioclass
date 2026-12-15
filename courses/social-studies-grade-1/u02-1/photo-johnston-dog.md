@@ -7,7 +7,7 @@ credit: Frances Benjamin Johnston, Library of Congress (no known restrictions on
 ---
 # The Johnston classroom photograph (days 11 and 14 to 17)
 
-A real photograph. Print it large on one sheet. Print the credit and the caption under it in large type; the teacher reads both aloud, and children do not read them.
+A real photograph. Print it large on one sheet. Give each child a copy for day 16 and those choosing it on day 17. Keep the credit with every copy. Print the credit and the caption under it in large type; the teacher reads both aloud, and children do not read them.
 
 ## Credit and caption
 
@@ -21,6 +21,6 @@ A person in a long skirt and a light blouse stands at the left with a hand on a 
 
 ## For the teacher
 
-- Look first, name only what we see, then read the caption aloud. Ask the four source questions in this order: what kind (a photograph), who made it (known: the caption names the photographer), old or new (old), what could it help us find out (what one old classroom looked like, not ours).
+- Look first, name only what we see, then read the caption aloud. Ask the four source questions in this order: what kind (a photograph), who made it (known: the credit names the photographer), old or new (old), what could it help us find out (what one old classroom looked like, not ours).
 - Never say who the children are, what they feel, or how well off they were: the caption gives none of that, and a photograph does not either. If a child asks why old schools were different from one another, say only: "In the past, some public schools kept children apart by race. That was unfair, and families went to court to change it." Say nothing more about the people in this photograph.
 - The date is printed as about 1899 and the picture is not enlarged in a way that hides the caption.

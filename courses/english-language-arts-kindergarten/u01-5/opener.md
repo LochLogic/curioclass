@@ -13,11 +13,11 @@ Days 20 to 25 return to one picture story, Mira Makes a Road, and to the informa
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block opens with a five-minute repair of the day before (days 21 to 25), then a few words first, a hearing or a return, a partner turn, a drawing and the exit. The foundations block holds oral rhyme and syllables, the letters h and p (day 20) and then n and c (days 21 to 25), printing, mapped words and five 5-minute rotations of six children.
+Each day is 120 minutes in two blocks of 60. The topic block opens with a five-minute warm-up (a repair of the day before on days 21 to 25), then a short teach, a return together that every child shows, a drawing alone, a partner turn and the exit. The foundations block holds oral rhyme and syllables, the letters h and p (day 20) and then n and c (days 21 to 25), printing, mapped words and a 30-minute rotation: on day 20 three groups of ten come to the teacher table for the cycle check; on days 21 to 25 two groups of up to six come for fifteen minutes each while everyone else works alone.
 
 - Days 20 to 23 teach. Day 23 hears a second story; see the note on that text below.
 - Days 24 and 25 practice. Nothing new is taught; children reread, ask for help and sort book kinds.
-- Day 20 and day 26 hold the cycle checks inside the rotation. The response comes in the first ten minutes of the next foundations block.
+- Day 20 and day 26 hold the cycle checks inside the rotation. The response comes in the next foundations block, in the first ten minutes of each group's time at the teacher table.
 
 ## The ideas, at an adult's level
 
@@ -41,7 +41,7 @@ A puppet voices every wrong example. Never ask a child about toys at home.
 
 ## One text to watch
 
-Day 23 plans to read a second story. That text is not in the course folder yet, so no item here depends on it. Until it is written and checked, hear Mira Makes a Road again, or Push, Pull, Roll, and keep the same questions about what changed.
+Day 23 reads a second story, The Magic Bow (texts/gk-u1-07.md), whole, and its exit uses page 8. Keep the bow in words and pictures only: no props, no pretend aiming, and retell the taking as someone took it without asking.
 
 ## Supplies
 

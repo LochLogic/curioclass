@@ -12,7 +12,7 @@ Read aloud by the teacher once after the old paper is shown, then again with the
 ## The four sentences
 
 1. Abraham Lincoln was President of the United States.
-2. On January 1, 1863, during a war inside the country, he issued a paper called the Emancipation Proclamation, which said that people who were enslaved, owned and forced to work, in the states fighting against the country were free.
+2. On January 1, 1863, during a war inside the country, he issued a paper called the Emancipation Proclamation, which said that people who were enslaved, owned and forced to work, in the places the paper named were free.
 3. The paper did not free everyone, and it did not end slavery everywhere; it was a step on the road to ending slavery.
 4. Many other people worked for freedom too.
 

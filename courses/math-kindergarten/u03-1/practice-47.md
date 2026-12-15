@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check each overlay. Pivot at the matching corner if edges cross. Use the student page once. Keep the exit covered.
 ---
 # Day 47 practice
 

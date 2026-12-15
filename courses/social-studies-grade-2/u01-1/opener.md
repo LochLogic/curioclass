@@ -13,7 +13,11 @@ Five days, 1 to 5, of about 35 minutes. Day 1 opens the unit's big question, Whi
 
 ## How the days run
 
-Each day has a short repair at the start for the last day's most common miss, a worked example with an invented map, pairs work, and a two-part exit: every child marks a printed card by circling, pointing or placing a token, then the day's rotating six say why, one at a time. The record sheet names who was heard.
+Show the two cards and globe in the opening Warm-up. The class retrieves land and water before voting. After the hook, check every smaller question, then give each child five minutes for a map choice and ten for the ungraded start-of-year page.
+
+On days 2 to 5, use Warm-up for one repair. In Together, scan every response before going on. Check the hidden map part, direction of travel, strip count and ditch route respectively. Reopen the flap, turn the rose, recount from zero or trace the key before polling again. Each child tries a map alone before Partners. Use those independent minutes for the second repair. For the old-map reason hear both children in eight pairs on day 2 and seven on day 3, 40 seconds per pair including switches.
+
+Read each exit prompt separately. Every child answers every part. Use open paper rings for circling without writing, or a point. Scan the whole class before releasing a signal. Record exceptions and collect each child's written work. After class allow 30 times 20 seconds per short slip, about ten minutes. Use the record sheet's longer estimates for maps and assessment. Rotating talk is optional and separate from evidence.
 
 ## The ideas, at an adult's level
 
@@ -36,7 +40,7 @@ A wrong idea is always voiced by Pip, never by a named child. No child reports o
 
 ## Supplies for the section
 
-A globe or a printed globe net, two World Projection Cards, counters and two cups, the question board and chart paper, the start-of-year page, the invented map cards for each day, paper roses on fasteners and four wall signs, six equal paper strips for each pair, the four-part card, and the exit cards. The record sheet has a row for each child and names the rotating six.
+A globe or a printed globe net, two World Projection Cards, counters and two cups, the question board and chart paper, the start-of-year page, the invented map cards for each day, paper roses on fasteners and four wall signs, six equal paper strips for each child, the four-part card, and the exit cards. The record sheet has a row for each child and names the rotating six.
 
 ## A room with nothing
 
