@@ -13,9 +13,17 @@ Days 34 to 36 open the unit "Long ago and today", whose question is *Which chang
 
 ## How the days run
 
-Day 34 begins with two drawings we made, a washboard and a washing machine. Both help wash clothes. Ask once, "What might change about the work?" and write what children offer on the wonder wall; any child may pass, and nobody is asked about washing at home. Then you order the school day cards (morning, afternoon, night; the night card is the school under a moon) and three seed cards, saying "first, next, last" as you place each one. Pairs order a coat set and put a real class card on a small strip of yesterday, today and tomorrow.
+Use the full 30 minutes. Read all labels aloud. A child can show a response privately with a card, sign, eye gaze or an aid. Scan every child's answer before moving on. When more than a third miss the same idea, do one repair at the next opening. Otherwise meet those children during independent work.
 
-Day 35 hands back one repair from day 34, then you move a today marker along the class calendar and a strip. Now is the marker, then is any card behind it, and before and after place any two events. Pairs set four cards of a pretend class, Room 9, on a blank strip and say one sentence each. Day 36 hands back one repair, then you read two short pieces aloud with picture cards: a story of Ria and a ball, and how a house is built. Each card goes on a strip, left to right, and the strip is named a timeline. Children then circle label cards on a dated picture log. It is practice only, and you write one relation to revisit on each log.
+On day 34 everyone finds the left side, then you post wonders about the two washing drawings. Compare the day's calendar entry and picture schedule for activity, day and within-day order. Watch the seed cards rise one at a time. If size drives the choice, trace growth and retry. Each child makes a coat strip and places a real event before comparing with a partner.
+
+On day 35 watch for the bud before the flower. Model the calendar rows, then check every child's arrows for last and next week. Return to today's marker for reversals. Each places the four Room 9 cards before partners compare.
+
+On day 36 retrieve the direction of next week. Model Ria's timeline, read the house text and scan each raised card. Reread the link if the order breaks. Children rebuild their own strips and complete private logs. Partners check only the house strips. Write one time relation to revisit per log for day 38.
+
+## Day 33 follow-up
+
+Split unfinished names across these three days, at most ten per day. During the twelve minutes alone, reserve two minutes for the day's support and directions, then visit up to five pairs for two minutes apiece. Use the assigned fresh card for each child. Have both commit privately before either speaks. Take up to a minute per child for the prompt, point or reason and quick record. Use the check 1 sheet and its own key. Others finish their own picture record and verify it against the source. Mark any missing evidence separately.
 
 ## The ideas, at an adult's level
 
@@ -37,4 +45,4 @@ Hand-drawn cards on scrap paper, a paper strip folded in thirds, and a calendar 
 
 ## Exit tickets
 
-Every exit is a new case printed "invented for practice" and never used in teaching. Every child marks a picture; the spoken part is heard from a rotating group of six each day, and the rest are recorded not yet heard.
+Keep fresh sets hidden. Everyone answers all three prompts individually in the final three minutes. Give one direction at a time. Save every placement with a small loop of tape or a tucked paper tab on a named mat. Collect before discussion. Use key-exits-34-36.md and allow ten minutes after class for 30 sets at 20 seconds each.

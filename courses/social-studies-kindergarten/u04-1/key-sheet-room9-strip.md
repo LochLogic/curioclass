@@ -11,4 +11,4 @@ Teacher only. Keep apart from the child page (sheet-room9-strip.md); never hand 
 
 ## Key
 
-Stage: long ago, before today. Rehearsal: last week, before today. Show: next week, after today. Curtain: next month, after today. A plan is after the marker, never before it; a finished event is behind it.
+Stage: long ago, before today. Rehearsal: last week, before today. Show: next week, after today. Curtain: next month, after today. For Wren's two events, last week points left and next week points right. Each sketch belongs on the same side as its card.
