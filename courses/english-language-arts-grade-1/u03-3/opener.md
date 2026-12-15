@@ -13,7 +13,14 @@ Days 87 to 89 turn what the class found into a labeled drawing, a talk and a res
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the work and a five-minute exit. The foundations block holds oral sound work, letters and sounds, a rotation of small groups and a short record. Every exit is spoken to you: you read the card aloud, the child points, sorts, draws or speaks, and you hear the day's six children. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Allow 60 minutes for Topic and 60 for Foundations unless the schedule below differs. On teaching days start each block with a visible answer from memory. During Together scan every mark on the page or spelling on the board. Model the missed step and check the whole class again before releasing children to work alone. Use the last ticket to choose the first ten-minute reading group.
+
+Read the Topic ticket aloud. Collect a mark or sketch for each part from everyone before partners speak. Children may pass in public talk. Collect an individual dictated word at the end of Foundations. Keep checks free of coaching and extra tickets.
+
+On 88 hear six groups of five, five minutes each. On 89 return one mark and use the flamingo page for the fresh try before the separate wings exit.
+
+- **Day 87.** On a practice duck foot with separate toes, trace the words about skin joining toes. Each child marks the change and its source. Build the sentence about what the joined toes do together. If the picture alone is used, reread the joining sentence and redraw one gap.
+- **Day 88.** Use Pip's sparrow cracking a seed. Contrast a liking with a reply that takes up the seed detail. Each child marks the linked turn. Separate what Mina saw from what an article explains. If the liking wins, echo the first speaker's words and match the reply again.
 
 ## The ideas, at an adult's level
 

@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 6.1
 version: draft, not yet taught
@@ -10,6 +11,8 @@ credit: ours
 Teacher only. Keep apart from cards-exits-125-127.md. Marking: shown, shown with help, not yet seen.
 
 Card note: on the E126b strip, 1774 sits four centimeters after the 1770 mark.
+
+Read every response. Return day 125 for N or Q, day 126 for H and C and day 127 for T or O. Read E126b on the strip. Keep the printed Harbor Card with the slip for the next comparison.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
