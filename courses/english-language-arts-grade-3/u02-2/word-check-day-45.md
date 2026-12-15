@@ -7,7 +7,9 @@ credit: ours
 ---
 # Word check, day 45
 
-The teacher hears each child read these aloud, one at a time, about 2 minutes 15 seconds each with the changeover, while the others read from their logs. Twelve children are heard on day 45, eight on day 46 and the rest on day 48. Score the ending, the whole word and the sentence separately on the record sheet.
+Keep the card private. Allow 30 turns of 30 seconds each including changes during independent reading. Reserve up to 15 more minutes during drafting for extra time. Mark endings, words and sentence reading separately. Return notes on 47. Hear the revision on 48 in 30 turns of 45 seconds including changes. Score on 49.
+
+## Reader card
 
 1. For kindness, slowly and readable, say what each ending adds to its word.
 2. Read this sentence aloud: Frog's action needed revision.
