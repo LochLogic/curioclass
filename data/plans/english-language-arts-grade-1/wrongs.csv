@@ -665,7 +665,7 @@ c2-F158c,reads each word on its own at one pitch,,,B,word by word with no phrasi
 c2-F158d,leaves games and reads on,,,C,the misread word is left
 c2-F158e,reads sheep as shep,,,R,the vowel team is read as a short vowel
 c2-F158f,reads raced as racked,,,S,the ending is added without the base keeping its sound
-c2-F158g,sounds said as sayd,,,F,a mapped word sounded out as if regular
+c2-F158g,reads would to rhyme with mood,,,F,a mapped word sounded out as if regular
 c2-F158h,holds short for thigh because it has a th,,,G,vowel length judged by the length of the word
 c2-F158i,says sint,,,H,a cluster sound is dropped
 c2-F158j,says /sh/ for the middle of sheep,,,I,the first sound given where the middle or last is asked
@@ -680,7 +680,7 @@ c2-F159c,reads each word on its own at one pitch,,,B,word by word with no phrasi
 c2-F159d,leaves globes and reads on,,,C,the misread word is left
 c2-F159e,reads peach as pech,,,R,the vowel team is read as a short vowel
 c2-F159f,reads racing as racking,,,S,the base does not keep its sound
-c2-F159g,sounds said as sayd,,,F,a mapped word sounded out as if regular
+c2-F159g,reads would to rhyme with mood,,,F,a mapped word sounded out as if regular
 c2-F159h,holds long for cob because it has a b,,,G,vowel length judged by the length of the word
 c2-F159i,says gint,,,H,a cluster sound is dropped
 c2-F159j,says /p/ for the middle of peach,,,I,the first sound given where the middle or last is asked
@@ -690,7 +690,7 @@ c2-F159m,writes wud,,,K,a mapped word spelled as it sounds
 c2-F159n,writes y,,,J,a sound is left out
 c1-T77a,Do you have pliers at home?,,,M,"a question about the child, not the text"
 c1-T77b,a nail,,,L,another detail given for the one asked
-c1-T77c,points to the jaws,,,N,a fact the words gave is taken for a picture fact
+c1-T77c,circles the jaws,,,N,a fact the words gave is taken for a picture fact
 c1-T77d,they are red,,,N,a picture detail is given for the key idea
 c1-T77e,happy,,,M,a feeling the text does not give
 c1-T77f,at the shop,,,M,a setting the text does not give
@@ -703,11 +703,11 @@ c1-T77l,Tongs are fun.,,,P,an opinion where facts are asked
 c1-T77m,no last line,,,P,the piece has no closing
 c2-T159a,the blades,,,L,a detail named as the topic
 c2-T159b,my grandpa has shears,,,M,an answer from the child own life
-c2-T159c,points to the contents,,,Q,the contents is taken for the heading
+c2-T159c,circles the contents,,,Q,the contents is taken for the heading
 c2-T159d,page 2,,,Q,the wrong line of the contents is read
-c2-T159e,points to the label on the trowel,,,Q,a label is taken for the glossary
+c2-T159e,boxes the label on the trowel,,,Q,a label is taken for the glossary
 c2-T159f,the handle,,,Q,the label line is not followed
-c2-T159g,points to the house,,,Q,the icon is chosen without its word
+c2-T159g,marks the house,,,Q,the icon is chosen without its word
 c2-T159h,Mei looks at the kickstand.,,,O,only one event
 c2-T159i,a bicycle and a wrench,,,O,a list with no time word or order
 c2-T159j,no ending,,,P,the piece has no closing
@@ -964,3 +964,8 @@ s04-X152f,cupcak,,,x,Compare cupcak with cupcake. Rebuild silent e on the sound 
 s04-X153f,raincot,,,x,Compare raincot with raincoat. Rebuild ai and oa on the sound map.
 s04-X154f,farmr,,,x,Compare farmr with farmer. Rebuild ar and er on the sound map.
 s04-X157f,rabit,,,x,Compare rabit with rabbit. Rebuild two closed syllables on the sound map.
+c1-T77n,Do you have a bicycle?,,,M,The question is about the listener instead of the story.
+c1-W78,writes only f at the start,,,H,Drops the second sound of the blend.
+c1-P78,rings jump,,,E,Chooses the base instead of the ending.
+c2-W160,ran,,,R,Uses the short vowel spelling.
+c2-P160,rowb / oat,,,T,Cuts the second part after its first sound.
