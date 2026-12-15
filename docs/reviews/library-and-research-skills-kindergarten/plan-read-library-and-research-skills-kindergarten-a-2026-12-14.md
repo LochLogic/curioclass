@@ -64,3 +64,21 @@ I checked factual coverage against unit field 10 and the source-to-check notes. 
 ## For the lower layers
 
 No day-level verdict. Preserve the actual words or indicated detail of each contribution when preparing the listener keys. Do not print a fixed answer for a choice that depends on what a child said.
+
+## Fixes applied (2026-12-14)
+
+1. Applied (FIRM, E1 to E3). Replaced the serial walk with private thinking, two paired questions and a feature scan. Rotate the six heard, return A to everyone and keep day 5 individual.
+2. Applied (FIRM, unit 3 timing). Changed s03 field 5 and days 15 and 16 to 5 minutes retrieval, 6 guided, 5 independent and 3 exit between two 3-minute transitions. The rabbit reading stays on day 17.
+3. Applied (FIRM, E8 and E22). Everyone chooses privately and responds in paired turns before feedback. Leave unheard words blank and keep both five-minute returns.
+4. Applied (FIRM, day 9). Put bins at pairs' seats and combined delivery with browsing in Together. Kept the full sort and B repair, loan storage, E9 and both transitions.
+5. Applied (FIRM, E24 fallback). Pair a single finding with another on a separate sheet, using the source if necessary. A peer can select privately for adult voicing. Keep backup groups and fresh explanations for private turns.
+6. Applied (FIRM, unit 4 timing). Changed s04 fields 2 and 5 and day 24. Rehearse during the five-minute return, give ten trios 54 seconds each in the class circle and keep three minutes for listener feedback.
+7. Applied (FIRM, E15 and E16). Collect a private reminder from everyone before retells or replay. Separate selection from speech, check unclear marks privately and group only on observed misses.
+8. Applied (SOFT, transitions). Preplace folders, protect settling and collection, stack by wave or table and file each day 23 drawing with its cover before the private match.
+9. Applied (SOFT, day 6 and E20). Scan held listener points and distinguish visible evidence from heard claims. Return feedback to all and check uncertain matches privately.
+10. Applied (SOFT, E3 return). The register and day 4 identify three minutes on the boat during settling and two minutes on the shaving without the card as one A repair.
+11. Applied (SOFT, E7). Children locate and release the grip in practice. The adult models the turn and the child's first full turn is for the puppet.
+12. Applied (SOFT, days 10 and 11). Mix loans for stack returns and use the story for the boot names before comparing sources for rain. Reserve the independent choice and single return for the station.
+13. Applied (SOFT, day 25). Voice item 1 points for both listeners. All three choose privately before giving separate whispered or screened item 2 replies.
+14. Applied (SOFT, day 26). Added separate field 3 prompts, keys and Shape lines for the fox, duck and shell retries. Closing turns confirm them without rescoring.
+15. Applied (SOFT, unit 2 copy). Restored paired quotation marks around the spoken lines on days 7 to 10 and 12, retaining question marks only for questions.
