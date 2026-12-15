@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Two days, 24 and 25, of about 40 minutes. The class looks at a place at two dates and says what changed, what stayed the same and, if the source says, why. On day 24 the place is a glacier in the Alps of Europe, seen in two satellite images, and an invented cove, Pine Cove. On day 25 it is an invented street, Harbor Street in Stone Landing, in North America. Children sort changes into physical (land, water, plants) and cultural (what people built or made), and each child learns to read the date and say which picture is nearer to today. A twelve-minute supported-work block each day hears about six children at the globe while the rest revise their maps.
+Two days, 24 and 25, of about 40 minutes. The class looks at a place at two dates and says what changed, what stayed the same and, if the source says, why. On day 24 the place is a glacier in the Alps of Europe, seen in two satellite images, and an invented cove, Pine Cove. On day 25 it is an invented street, Harbor Street in Stone Landing, in North America. Children sort changes into physical (land, water, plants) and cultural (what people built or made), and each child learns to read the date and say which picture is nearer to today. Keep the first charts as practice.
 
 ## How the days run
 
-Day 24: a repair, grade 1 retrieval on dates, Aletsch at two dates, a then-and-now chart with Pine Cove, supported work, the exit. Day 25: two repairs, Harbor Street, a chart for the street pair, supported work, the exit.
+Return yesterday's work in the Warm-up. Teach with a dated pair. Together, scan every child's reason words on day 24 and landmarks and lettering on day 25. Return to the source for any mismatch. Give each child both views and a chart. On your own includes chart work, map revision and five globe turns of two minutes each. Keep extra date or cause groups separate from those turns. Partners compare the charts. Each child responds to the whole fresh pair at the exit.
 
 ## The ideas, at an adult's level
 

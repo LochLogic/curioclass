@@ -12,7 +12,7 @@ Every card prints "invented for practice" in small letters. Plain black line dra
 ## Day 18: country inside continent (error A)
 
 **Picture:** A large outline of an invented continent with three smaller outlines inside it, each with a made-up name: Tarn, Brindle and Oso. A label under the card: A country lies inside a continent.
-**Say:** "Country inside, continent around." Children point to a country, then trace the continent.
+**Say:** "Country inside, continent around." Each child dots a country, then traces the continent.
 
 ## Day 18: land and water outline sort (retrieval)
 
@@ -21,7 +21,7 @@ Every card prints "invented for practice" in small letters. Plain black line dra
 
 ## Day 19 and 20: trace the feature (error J)
 
-**Picture:** A new outline of two continents with an empty line beside each, a north arrow top left. The teacher names a feature; the child draws a finger along it and says "The ___ is in the ___ of ___."
+**Picture:** A new outline of two continents with an empty line beside each, a north arrow top left. Each child traces the named feature on a personal sheet and says "The ___ is in the ___ of ___."
 
 ## Day 20: the Pacific join (error B)
 
