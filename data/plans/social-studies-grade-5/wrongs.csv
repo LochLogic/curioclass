@@ -845,3 +845,56 @@ s07-R112FQ,Leaving out names means his whole account is false.,,,F,Check this co
 s07-R112OP,The earlier action had nothing to do with equal treatment.,,,O,Check this component separately. Accept equivalent supported answers.
 s07-R112HUT,They asked. A lamp appeared.,,,H,Check this component separately. Accept equivalent supported answers.
 s07-R112Other,I am done.,,,x,Check this component separately. Accept equivalent supported answers.
+s08-X113a,Which color do I like?,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X113b,I enjoy battle stories.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X114,Lincoln founded the whole party alone.,,,J,Mark only this gap. Accept equivalent supported reasoning.
+s08-X114,The party dispute had nothing to do with slavery.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X115,They wanted only lower taxes.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X116a,They were unrelated.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X116b,The document lists two separate problems with no link.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X117,Grant defeated Lee at Gettysburg and ended the war.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-X118,Hearing the order ended all control instantly.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-X118,Legal change erased all later injustice.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X119,Lincoln alone amended the Constitution.,,,C,Mark only this gap. Accept equivalent supported reasoning.
+s08-X119,The order already covered loyal states.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120a,The 14th gave everyone the vote.,,,I,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120a,Only white citizens had protection.,,,K,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120a,All citizens could safely vote immediately.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120b,The amendment stopped every exclusion.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X121a,Officials acted without Black participation.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-X121b,Only officials kept the school open.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-X122,The amendments disappeared when troops withdrew.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X123,It mentions parties and states.,,,E,Mark only this gap. Accept equivalent supported reasoning.
+s08-X124a,War was interesting.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X124b,Texas mentioned slavery. Kentucky mentioned homes.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1a,Territories and parties were unrelated.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1b,Elections just came earlier.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1c,Immediate equality and permanent safety.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1d,The outcomes just happened next.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q2a,P is Vicksburg and V is Gettysburg.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q2b,Grant led the Confederacy against Lee at Gettysburg.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q3a,Lincoln created the party alone.,,,J,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q3b,The order freed everyone nationwide.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q3c,Lincoln changed the Constitution by signing orders.,,,C,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4a,All slave states were covered.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4b,All three ended slavery.,,,I,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4b,Only white citizens gained protection.,,,K,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4c,Freedom guaranteed everyone land.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q5,It lists laws and violence.,,,E,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q6a,They waited for a president to act.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q6b,The vote never affected who could represent people.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q7a,It was a good war.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q7b,Both sources are old.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q7c,G says territories. E says land.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X126,A correction needs no evidence.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126A,Their concern had nothing to do with slavery.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126J,Being nominated proves he alone founded it.,,,J,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126B,Grant's Confederate army surrendered to Union commander Lee.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126C,Only presidents can enforce it.,,,C,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126D,Every part of every seceded state was included.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126I,It only ends slavery.,,,I,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126K,Only white citizens receive this protection.,,,K,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126E,It mentions conventions.,,,E,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126G,It has words about demands.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126F,People took no action for their rights.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126H,A written right proves everyone was safe.,,,H,Mark only this gap. Accept equivalent supported reasoning.
