@@ -7,7 +7,7 @@ credit: ours
 ---
 # Belonging sort cards (day 3)
 
-Eight picture cards, three mats. Pairs sort the cards onto the mats: help, friendship, shared work. Fifteen pairs work at once; the teacher visits five pairs. Say aloud: "These are made up." Plain black line drawing on white, thick lines, one picture on each card, no words.
+Eight picture cards, three mats. Give each child a set without the fits below. Each sorts alone onto help, friendship and shared work and draws a benefit. Compare a placement in pairs afterward. Say aloud: "These are made up." Plain black line drawing on white, thick lines, one picture on each card, no words.
 
 ## The three mats
 
