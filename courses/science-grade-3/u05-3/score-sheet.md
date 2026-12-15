@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-grade-3
 unit: 5.3
 version: draft
@@ -28,4 +29,4 @@ Scored outside class, after day 95 and after day 96. Score the fresh check-day w
 11. Compares both costs and the height limit.
 12. Qualifies the claim with any limit the trials support: model trials, one trial of each, or not every organism benefits.
 
-Each point is 1 when complete and 0 when not. The R mark never changes the score.
+Each point is 1 when complete and 0 when not. The R mark never changes the score. Keep the two checklists separate. Return them on day 97 and return the scored work on day 98.

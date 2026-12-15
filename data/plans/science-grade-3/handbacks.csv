@@ -180,42 +180,42 @@ from_day,to_day,what,where,minutes,error,note
 80,81,c2-E80b,Repair groups,0,O,in the same 5 minutes as group 3 letter N; before and after records side by side
 80,81,c2-E80h,Repair groups,5,P,"group 4, 5 minutes with the teacher; add helps, but does not promise to a claim"
 80,81,c2-E80g,Repair groups,0,Q,in the same 5 minutes as group 4 letter P; count watchers and feeders in each flock
-81,82,s05-R1,Hook,0,,the day 81 papers seat the day 82 pairs; nothing delays the hook
-81,83,s05-R1,Support groups,7,,the readiness group works from the day 81 papers; the whole class does the 7 minutes if many missed it
-82,83,"retrieval misses, day 82",Support groups,3,,two-picture comparison for the retrieval group in the last 3 minutes
-82,83,s05-X82,Return and repair,2,A,"the fish and shell prints beside the dry hill, read aloud"
-83,84,s05-X83,Return and repair,2,F,commonest letter of A and F; the stump beside the guide card
-84,85,s05-X84,Return and repair,2,A,commonest letter of A and F; the desert valley beside the whale bones
-85,86,s05-X85c,Return and repair,1,C,the two stacks in hand
-85,86,s05-X85d,Return and repair,1,B,"extinct means none alive anywhere, with the guide statement"
-85,97,s05-X85c,Four six-minute groups,6,C,the B and C group; the two stacks in hand
-86,87,s05-X86,Retrieval and repair,2,A,"fossils of water plants show water was here, beside ""it is dry now, so it always was"""
-86,93,written task: product F feedback,Product F revision,0,,"six-tick look-for checklist and one question stamp written after day 86, about 1 minute a child, handed back within the 8 minutes"
-86,93,written task: product F revision,Product F revision,8,,"the revision in a second color, one change for each look-for marked not yet"
+81,82,s05-R1,Warm-up,0,,Day 81 readiness papers seat pairs before retrieval and the hook.
+81,83,s05-R1,own,7,,Five minutes for the protected patch and two for a fresh litter case during independent work.
+82,83,"retrieval misses, day 82",own,3,,Three minutes comparing changes and recovering a fossil source after the readiness group.
+82,83,s05-X82,Warm-up,2,A,"the fish and shell prints beside the dry hill, read aloud"
+83,84,s05-X83,Warm-up,2,F,commonest letter of A and F; the stump beside the guide card
+84,85,s05-X84,Warm-up,2,A,commonest letter of A and F; the desert valley beside the whale bones
+85,86,s05-X85c,Warm-up,1,C,the two stacks in hand
+85,86,s05-X85d,own,1,B,"extinct means none alive anywhere, with the guide statement"
+85,97,s05-X85c,Groups,5,C,the B and C group; the two stacks in hand
+86,87,s05-X86,Warm-up,2,A,"fossils of water plants show water was here, beside ""it is dry now, so it always was"""
+86,93,written task: product F feedback,own,0,,"six-tick look-for checklist and one question stamp written after day 86, about 1 minute a child, handed back within the 8 minutes"
+86,93,written task: product F revision,own,8,,"the revision in a second color, one change for each look-for marked not yet"
 95,98,s05-E1,Return and repair,0,A,"the scored day 95 fresh work, handed back with its score; the revised product F is marked beside it as repair evidence"
 95,98,s05-E2,Return and repair,0,,"the scored day 95 fresh work, handed back with its score; the revised product F is marked beside it as repair evidence"
 95,98,s05-E3,Return and repair,0,F,"the scored day 95 fresh work, handed back with its score; the revised product F is marked beside it as repair evidence"
 95,98,s05-E4,Return and repair,0,C,"the scored day 95 fresh work, handed back with its score; the revised product F is marked beside it as repair evidence"
 95,98,s05-E5,Return and repair,0,B,"the scored day 95 fresh work, handed back with its score; the revised product F is marked beside it as repair evidence"
 95,98,s05-E6,Return and repair,0,A,"the scored day 95 fresh work, handed back with its score; the revised product F is marked beside it as repair evidence"
-87,88,s05-X87,Return and repair,2,D,the highway pair read aloud; each pair traces one need
-88,89,s05-X88,Return and repair,2,E,commonest letter of E and D; the goal and limit boxes on the cards
-89,90,s05-X89,Return and repair,2,E,commonest letter of E and D; the goal and limit boxes on the cards
-90,91,s05-X90b,Return and repair,2,D,the new-trees pair read aloud; each pair traces one need
-91,92,s05-X91,Return and repair,2,E,commonest letter of D and E; the goal and limit boxes on the cards
-91,94,written task: product S feedback,Product S revision,0,,"six-tick look-for checklist and one question stamp written after day 91, about 1 minute a child, handed back within the 8 minutes"
-91,94,written task: product S revision,Product S revision,8,,"the revision in a second color, one change for each look-for marked not yet"
+87,88,s05-X87,Warm-up,2,D,Compare the moss and field beetle needs.
+88,89,s05-X88,Warm-up,2,E,commonest letter of E and D; the goal and limit boxes on the cards
+89,90,s05-X89,Warm-up,2,E,commonest letter of E and D; the goal and limit boxes on the cards
+90,91,s05-X90b,Warm-up,2,D,New trees and opposite fish and snail counts. Trace each need.
+91,92,s05-X91,Warm-up,2,E,commonest letter of D and E; the goal and limit boxes on the cards
+91,94,written task: product S feedback,own,0,,"six-tick look-for checklist and one question stamp written after day 91, about 1 minute a child, handed back within the 8 minutes"
+91,94,written task: product S revision,own,8,,"the revision in a second color, one change for each look-for marked not yet"
 96,98,s05-E7,Return and repair,0,,"the scored day 96 fresh work, handed back with its score; the revised product S is marked beside it as repair evidence"
 96,98,s05-E8,Return and repair,0,D,"the scored day 96 fresh work, handed back with its score; the revised product S is marked beside it as repair evidence"
 96,98,s05-E9,Return and repair,0,,"the scored day 96 fresh work, handed back with its score; the revised product S is marked beside it as repair evidence"
 96,98,s05-E10,Return and repair,0,,"the scored day 96 fresh work, handed back with its score; the revised product S is marked beside it as repair evidence"
 96,98,s05-E11,Return and repair,0,E,"the scored day 96 fresh work, handed back with its score; the revised product S is marked beside it as repair evidence"
 96,98,s05-E12,Return and repair,0,D,"the scored day 96 fresh work, handed back with its score; the revised product S is marked beside it as repair evidence"
-92,93,s05-X92,Return and repair,2,E,the biggest count beside the limit box
-92,97,s05-X92,Four six-minute groups,6,E,the E group; the limit box first
-93,94,s05-X93,Return and repair,2,A,a short week of log beside the rooted layers
-94,97,s05-X94,Four six-minute groups,6,A,the A and F group; wrong beside right on the repair sheet
-94,97,s05-X94b,Four six-minute groups,6,D,the D group; each child traces one need
+92,93,s05-X92,Warm-up,2,E,"Use the commoner miss, plot cost or the limit of clover evidence."
+92,97,s05-X92,Groups,5,E,the E group; the limit box first
+93,94,s05-X93,Warm-up,2,A,a short week of log beside the rooted layers
+94,97,s05-X94,Groups,5,A,the A and F group; wrong beside right on the repair sheet
+94,97,s05-X94b,Groups,5,D,the D group; each child traces one need
 95,97,day 95 records,Return components,2,,"the six-tick checklist on the fresh day 95 work, handed back with the component to work on; the scored paper comes back on day 98"
 96,97,day 96 records,Return components,2,,"the six-tick checklist on the fresh day 96 work, handed back with the component to work on; the scored paper comes back on day 98"
 97,98,"retrieval misses, day 97",Return and repair,2,,a highlighted wind row or matched goal and limit cards for the children who missed the day 97 retrieval
@@ -318,11 +318,11 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s04-X67b,Warm-up,0,E,lay the pair card and the chick card side by side and point to the one that shows young
 68,69,s04-X68,Warm-up,0,E,"commonest of A, C and E: sort by kind, find an exception or distinguish pair and chick records"
 70,71,s04-X70,Warm-up,0,F,"commonest letter of F, G and C; match each need to what the forest floor gives"
-84,85,s05-X84b,Return and repair,0,,commonest letter of A and F; the desert valley beside the whale bones
-86,87,s05-X86b,Retrieval and repair,0,,"fossils of water plants show water was here, beside ""it is dry now, so it always was"""
-89,90,s05-X89b,Return and repair,0,,commonest letter of E and D; the goal and limit boxes on the cards
-90,91,s05-X90,Return and repair,0,D,the new-trees pair read aloud; each pair traces one need
-92,93,s05-X92b,Return and repair,0,,the biggest count beside the limit box
+84,85,s05-X84b,Warm-up,0,,commonest letter of A and F; the desert valley beside the whale bones
+86,87,s05-X86b,own,1,,Limit the claim to mapped places.
+89,90,s05-X89b,Warm-up,0,,commonest letter of E and D; the goal and limit boxes on the cards
+90,91,s05-X90,Warm-up,0,D,New trees and opposite fish and snail counts. Trace each need.
+92,93,s05-X92b,Warm-up,0,,"Use the commoner miss, plot cost or the limit of clover evidence."
 97,98,s05-X97d,Return and repair,0,,the day 97 exit tickets go back with one short note each
 97,98,s05-X97e,Return and repair,0,,the day 97 exit tickets go back with one short note each
 98,99,s06-X98b,Return and repair,0,B,lay the odd day beside ten season rows
@@ -348,3 +348,18 @@ from_day,to_day,what,where,minutes,error,note
 58,59,s03-P58-9,Warm-up,0,,part of the returned day 58 page
 74,78,s04-X74,Return records,0,D,return with the checklists and include the gap in the displayed sort
 74,78,s04-X74b,Return records,0,G,return with the checklists and include the gap in the displayed sort
+85,97,s05-X85d,Groups,0,,Return both parts of the ticket together in the same repair round.
+92,97,s05-X92b,Groups,0,,Return both parts of the ticket together in the same repair round.
+86,93,s05-P86-3,own,0,,Return the original with its checklist for the eight-minute revision.
+91,94,s05-P91-3,own,0,,Return the original with its checklist for the eight-minute revision.
+83,84,s05-P83-7,Warm-up,0,,Return the recall mark in the practice packet.
+84,85,s05-P84-5,Warm-up,0,,Return the recall mark in the practice packet.
+85,86,s05-P85-8,Warm-up,0,,Return the recall mark in the practice packet.
+86,87,s05-P86-5,Warm-up,0,,Return the recall mark in the practice packet.
+88,89,s05-P88-6,Warm-up,0,,Return the recall mark in the practice packet.
+89,90,s05-P89-5,Warm-up,0,,Return the recall mark in the practice packet.
+90,91,s05-P90-5,Warm-up,0,,Return the recall mark in the practice packet.
+91,92,s05-P91-4,Warm-up,0,,Return the recall mark in the practice packet.
+92,93,s05-P92-4,Warm-up,0,,Return the recall mark in the practice packet.
+93,94,s05-P93-6,Warm-up,0,,Return the recall mark in the practice packet.
+82,83,s05-P82-6,Warm-up,0,,Return the fossil note with the sort.

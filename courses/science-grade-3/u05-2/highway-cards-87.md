@@ -10,23 +10,23 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-A highway cuts a forest in two. Four organism cards. Pairs fill each card: need, condition now, result.
+A highway cuts a forest in two. Predict the moss result first. Then compare needs with a partner. Each person fills a table.
 
 ## Card 1: moss
 
-Needs damp shade on the ground. Now the road edge is open and sunny. The ground is dry. Result: the moss dries out and dies near the road.
+Needs damp shade on the ground. Now the road edge is open and sunny. The ground is dry.
 
 ## Card 2: forest beetle
 
-Needs leaf litter and dead wood under trees. Now the wood on each side still has both. Result: it stays and reproduces.
+Needs leaf litter and dead wood under trees. Now the wood on each side still has both.
 
 ## Card 3: deer
 
-Needs open paths to find food and water. Now the road is hard to cross. Result: it moves to the quieter side of the forest.
+Needs open paths to find food and water. Now the road is hard to cross.
 
 ## Card 4: field beetle
 
-Needs open, sunny ground. Now the road edge is open and sunny. Result: it arrives and reproduces along the edge.
+Needs open, sunny ground. Now the road edge is open and sunny.
 
 ## The sort
 
