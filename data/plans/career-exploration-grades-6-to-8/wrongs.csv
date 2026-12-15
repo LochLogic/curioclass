@@ -123,3 +123,39 @@ s02-P25-1,$20.,,,L,Combine paid hours and hourly pay for a full week.
 s02-P26-1,It was made in 2032.,,,x,Distinguish the date of the estimate from the period it describes.
 s02-P27-1,Ten sales.,,,x,Scale both counts by the same factor.
 s02-P28-1,This week.,,,x,Compare the three time phrases in the supplied plan.
+s03-X31,Engineering because there is a drawing.,,,P,Supply a branch for a finished product check.
+s03-X32,Done at 7.,,,N,Draw two consecutive intervals from durations.
+s03-X33,Fold faster.,,,E,Generate an improvement from two fixed times.
+s03-X34,Add somebody.,,,L,Compare two staffing choices at a packing queue.
+s03-X35,A four-year degree is always required.,,,C,Infer a route from an agreement.
+s03-X36,Take the evening course just because it ends sooner.,,,B,Evaluate duration against a requirement for immediate earnings.
+s03-X37,33 boards,3*11,33,F,Derive the base from rows and round up a fractional order.
+s03-X37,36 boards,33+3,36,Q,Rounded down.
+s03-X38,Ground & Rail Transportation because trucks are involved.,,,P,Place a dock scheduler by action.
+s03-X39,Both use math.,,,I,Generate a manufacturing use for a dispatcher's count check.
+s03-X40,Keep the usual time because only the driver matters.,,,O,Propose a change with an access benefit.
+s03-X41,Everyone needs a four-year degree.,,,C,Supply two ways to learn one field.
+s03-X42,"Work, course, college, training.",,,J,Generate four transport options with consequences.
+s03-X43,Short always saves fuel.,,,G,Replace a supplied verdict using measured totals.
+s03-Q1,"Help assemble. Times 12, 14, 18. Assembly sets the pace at 14 seconds.",28/2,14,E,Recommend the fastest assignment with all changed times and resulting bottleneck.
+s03-Q2,56 tiles,2*7*2*2,56,F,Give the whole-tile order from a scaled rectangle.
+s03-Q3,"Same miles, same fuel.",,,G,Justify dispatch with both time and fuel totals for each order.
+s03-Q4,$330 in 2026.,2*165,330,H,Total the later charges with year.
+s03-Q5,Problem solving is good everywhere.,,,I,Explain a named skill's consequences at work and in class.
+s03-Q6,They both use scheduling.,,,I,Explain a concrete construction use for the same skill.
+s03-Q7,Nights win because they pay more.,,,B,Explain what each shift loses.
+s03-Q8,Both require a bachelor's first.,,,C,Match each route by name to its school requirement.
+s03-Q9,"Job, school, program, other.",,,J,"Give four different next steps near production, each with a likely result."
+s03-Q10,Any job. I want the best one.,,,M,Review the revised private plan. Three changed cluster lines with dated reasons. Mark two acceptable gain and cost pairs separately from the reason the added option changed or confirmed a choice.
+s03-Q11,Order just the floor area. I like building.,,,F,"Review the chosen revised decision. For the chosen cluster only, require a defensible decision, a correctly interpreted dated figure with source and a portfolio reason. Accept any supported route, lot or trial judgment."
+s03-Q11a,Someone else fixed it.,,,K,"Review the role and slip note. Deadline kept, specification checked and own slip repaired. Accept documented repair of a planted omission."
+s03-Q11b,We tried harder.,,,L,"Review the failure record. Remaining problem, two fixes weighed and new trial result."
+s03-Q11c,We'll finish sometime.,,,N,"Review the timeline and layout. Timed sequence, tray placement suited to handoffs and late step replanned."
+s03-Q11d,Only the driver matters.,,,O,"Review the effects list. People and place, effect weighed and justified change."
+s03-Q11e,I fixed my mark. Others said it went better.,,,I,Review the role and retest entries together. Read across existing records for commitment or repair and personal second-test action with result. Count a shared miss just once.
+s03-X45,I marked the title.,,,M,Flag a plan change and its evidence on the filed line.
+s03-Q1a,The helper makes the other stations faster too.,,,E,Read the linked evidence once. Compare the times after reassignment. Read this within the same decision.
+s03-Q2a,Each square covers one tile.,,,x,"Read the linked evidence once. The order accounts for the scale. A correct total suffices. If the base is unclear after an error, flag for follow-up without assuming a second miss."
+s03-Q3a,Both routes must use the same rates.,,,G,Read the linked evidence once. Use the matching rates for each order. Judge the dispatch choice against the student's own totals. Accept either in a fuel tie if timely.
+s03-Q8a,Both need a college degree first.,,,C,Read the linked evidence once. Credit school results linked by notice independently of route names.
+s03-Q10a,I added a path.,,,M,Read the linked evidence once. The added option changes or confirms a choice for a stated reason.

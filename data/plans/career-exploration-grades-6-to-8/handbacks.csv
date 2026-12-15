@@ -91,3 +91,50 @@ from_day,to_day,what,where,minutes,error,note
 24,28,Wage against costs,Warm-up,,,Return written comments privately. Correct before filing and scoring on day 29.
 27,28,Shop letter and order,Warm-up,,,Return written comments privately. Correct before filing and scoring on day 29.
 30,31,s02-X30,On your own,1,Return privately with the job study. Read the cue and file.,
+31,32,s03-X31,Warm-up,5,,Written cue and fresh retry.
+32,33,s03-X32,Warm-up,5,,Written cue and fresh retry.
+33,34,s03-X33,On your own,5,,Written cue and fresh retry.
+34,35,s03-X34,Warm-up,5,,Written cue and fresh retry.
+35,36,s03-X35,Warm-up,5,,Written cue and fresh retry.
+36,37,s03-X36,On your own,5,,Written cue and fresh retry.
+37,38,s03-X37,Warm-up,5,,Written cue and fresh retry.
+38,39,s03-X38,Warm-up,5,,Written cue and fresh retry.
+39,40,s03-X39,On your own,5,,Written cue and fresh retry.
+40,41,s03-X40,Warm-up,5,,Written cue and fresh retry.
+41,42,s03-X41,Warm-up,5,,Written cue and fresh retry.
+42,43,s03-X42,On your own,5,,Written cue and fresh retry.
+43,45,s03-X43,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q1,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q2,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q3,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q4,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q5,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q6,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q7,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q8,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q9,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q10,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q11,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q11a,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q11b,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q11c,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q11d,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q11e,repair,,,One priority in parallel groups. Give written cues for other cells.
+32,43,Station timeline and layout,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+34,43,Role and slip note,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+34,43,Failure record,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+34,43,Production decision,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+37,43,Alcove stock decision,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+40,43,Market deliveries decision,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+40,43,Effects list,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+34,43,Making plan line,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+37,43,Building plan line,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+40,43,Moving goods plan line,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+42,43,Private plan options,Warm-up,,,Return written feedback privately. Revise before scoring on day 44.
+32,43,Portfolio cover,Warm-up,,,Return decision cues with folder. Revise and explain selection before scoring.
+45,46,s03-X45,Set-up,1,,Private written cue before the check. Unscored.
+44,45,s03-Q1a,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q2a,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q3a,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q8a,repair,,,One priority in parallel groups. Give written cues for other cells.
+44,45,s03-Q10a,repair,,,One priority in parallel groups. Give written cues for other cells.
