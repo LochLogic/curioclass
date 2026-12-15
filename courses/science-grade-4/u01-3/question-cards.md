@@ -21,4 +21,6 @@ Sort the supplied car-and-block questions by testability.
 | A |  |
 | B |  |
 
+Show both choices. Ask the testable question aloud.
+
 Possible observation: ________________________________________

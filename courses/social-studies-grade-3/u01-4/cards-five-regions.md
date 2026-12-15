@@ -15,4 +15,4 @@ Our classroom grouping of the 50 states. Other maps may group states differently
 - **Southwest:** Oklahoma, Texas, New Mexico, Arizona.
 - **West:** Montana, Wyoming, Colorado, Idaho, Utah, Nevada, Washington, Oregon, California, Alaska, Hawaii.
 
-Print on the wall with the federal political map.
+Print for each child and post with the federal political map. Cover all lists for the day 12 exit.

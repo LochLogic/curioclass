@@ -1,37 +1,37 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Return and repair,5,I,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-1,2,s01-Pq1,Return and repair,0,,Feedback handed back with ticket; pages then stay in folders.
-2,3,s01-X2,Return and repair,5,G,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-2,3,s01-Pr2,Return and repair,0,,Feedback handed back with ticket; pages then stay in folders.
-3,4,s01-X3,Return and repair,5,H,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-3,4,s01-X3,Return and repair,5,B,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-3,4,s01-Pr3,Return and repair,0,,Feedback handed back with ticket; pages then stay in folders.
-4,5,s01-X4,Return and repair,5,A,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-4,5,s01-X4,Return and repair,5,B,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-4,5,s01-Pr4,Return and repair,0,,Feedback handed back with ticket; pages then stay in folders.
-5,6,s01-X5,Return and repair,5,A,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-5,6,s01-Pn5,Return and repair,0,,Feedback handed back with ticket; pages then stay in folders.
-6,7,s01-X6,Return and repair,5,A,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-6,7,s01-X6,Return and repair,5,B,Return all tickets with one specific next step; more than ten misses triggers whole-class repair.
-6,7,s01-Pm6,Return and repair,0,,Feedback handed back with ticket; pages then stay in folders.
-7,8,s01-Pq7,Return and repair,5,F,Return question-choice feedback with both page sides; more than ten misses triggers five-minute repair of the observable outcome.
-7,8,s01-X7,Return and repair,5,C,Return all with next step; more than ten misses triggers shared repair.
-7,8,s01-X7,Return and repair,5,J,Return all with next step; more than ten misses triggers shared repair.
-7,8,s01-Po7,Return and repair,0,,Return record feedback with ticket; retain in folder. Continue heard roster with previously unheard children.
-8,9,s01-X8,Return and repair,5,C,Return all with next step; more than ten misses triggers shared repair.
-8,9,s01-X8,Return and repair,5,I,Return all with next step; more than ten misses triggers shared repair.
-8,9,s01-P8 s01-Pu8,Return and repair,0,,Return record feedback with ticket; retain in folder. Continue heard roster with previously unheard children.
-9,10,s01-P9,Return and repair,0,,Return record feedback with ticket; retain in folder. Continue heard roster with previously unheard children.
-10,11,s01-X10,Return and repair,5,C,Return all with next step; more than ten misses triggers shared repair.
-10,11,s01-X10,Return and repair,5,D,Return all with next step; more than ten misses triggers shared repair.
-10,11,s01-X10,Return and repair,5,E,Return all with next step; more than ten misses triggers shared repair.
-10,11,s01-Ps10,Return and repair,0,,Return record feedback with ticket; retain in folder. Continue heard roster with previously unheard children.
-11,12,s01-X11,Return and repair,5,A,Return feedback; retain the original in the folder.
-11,12,s01-X11,Return and repair,5,C,Return feedback; retain the original in the folder.
-11,12,s01-Po11 s01-Pn11,Return and repair,0,,Return feedback; retain the original in the folder.
-12,13,s01-X12,Return and repair,5,C,Return feedback; retain the original in the folder.
-12,13,s01-X12,Return and repair,5,J,Return feedback; retain the original in the folder.
-12,13,s01-Ps12,Return and repair,0,,Return feedback; retain the original in the folder.
+1,2,s01-X1,Warm-up,5,I,"Check every response. For more than ten misses, use the shared example and recheck."
+1,2,s01-Pq1,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+2,3,s01-X2,Warm-up,5,G,"Check every response. For more than ten misses, use the shared example and recheck."
+2,3,s01-Pr2,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+3,4,s01-X3,Warm-up,5,H,"Check every response. For more than ten misses, use the shared example and recheck."
+3,4,s01-X3,On your own,5,B,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+3,4,s01-Pr3,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+4,5,s01-X4,Warm-up,5,A,"Check every response. For more than ten misses, use the shared example and recheck."
+4,5,s01-X4,On your own,5,B,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+4,5,s01-Pr4,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+5,6,s01-X5,Warm-up,5,A,"Check every response. For more than ten misses, use the shared example and recheck."
+5,6,s01-Pn5,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+6,7,s01-X6,On your own,5,A,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+6,7,s01-X6,Warm-up,5,B,"Check every response. For more than ten misses, use the shared example and recheck."
+6,7,s01-Pm6,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+7,8,s01-Pq7,Warm-up,5,F,Return the question choices with both sides. Check each visible outcome.
+7,8,s01-X7,On your own,5,C,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+7,8,s01-X7,On your own,5,J,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+7,8,s01-Po7,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+8,9,s01-X8,On your own,5,C,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+8,9,s01-X8,Warm-up,5,I,"Check every response. For more than ten misses, use the shared example and recheck."
+8,9,s01-P8 s01-Pu8,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+9,10,s01-P9,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+10,11,s01-X10,On your own,5,C,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+10,11,s01-X10,On your own,5,D,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+10,11,s01-X10,Warm-up,5,E,"Check every response. For more than ten misses, use the shared example and recheck."
+10,11,s01-Ps10,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+11,12,s01-X11,On your own,5,A,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+11,12,s01-X11,On your own,5,C,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+11,12,s01-Po11 s01-Pn11,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+12,13,s01-X12,On your own,5,C,Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
+12,13,s01-X12,Warm-up,5,J,"Check every response. For more than ten misses, use the shared example and recheck."
+12,13,s01-Ps12,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
 13,15,s01-X13,Read feedback,0,,"Written component feedback; targeted support is in Response stations, counted there once."
 13,15,s01-K13,Read feedback,0,,Return evidence-tag feedback; retain tags.
 14,15,s01-A1 s01-A2,Read feedback,5,,"Return gap feedback on item 1 and both item 2 asks, including s01-A2b. No category before revision; station repair counted separately."
@@ -369,26 +369,26 @@ from_day,to_day,what,where,minutes,error,note
 108,109,s06-P108-inside s06-P108-roots s06-P108-fruit  individual diagram labels and sequence papers,Return,0,,"Return all individual work, including children not heard. Feedback shares the scheduled repair slot."
 118,120,C-E118-table C-E118-audit C-E118-limit C-E118-add C-E118-compare C-E118-harm C-E118-model C-E118-predict C-E118-test,Return feedback,2,,Return once with feedback. Keep initial evidence separate from revisions.
 119,120,C-E119-select C-E119-predict C-E119-test C-E119-plant C-E119-animal,Return feedback,3,,Return once with feedback. Keep initial evidence separate from revisions.
-1,2,s01-P1 s01-K1 s01-Pq1,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-2,3,s01-P2 s01-K2 s01-Pr2,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-3,4,s01-P3 s01-K3 s01-Pp3 s01-Pr3,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-4,5,s01-P4 s01-Pr4 s01-K4,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-5,6,s01-P5 s01-K5 s01-Pn5,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-6,7,s01-P6 s01-K6 s01-Pm6,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-7,8,s01-Pr7 s01-K7 s01-Ke7 s01-Pq7 s01-Po7,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-8,9,s01-Pr8 s01-P8 s01-Pu8,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-9,10,s01-Pr9 s01-K9 s01-P9 s01-Pc9,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-10,11,s01-Pr10 s01-K10 s01-Pa10 s01-Ps10,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-11,12,s01-Pr11 s01-Po11 s01-Pn11,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-12,13,s01-Pr12 s01-Pa12 s01-Ps12,Return and repair,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
+1,2,s01-P1 s01-K1 s01-Pq1,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+2,3,s01-P2 s01-K2 s01-Pr2,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+3,4,s01-P3 s01-K3 s01-Pp3 s01-Pr3,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+4,5,s01-P4 s01-Pr4 s01-K4,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+5,6,s01-P5 s01-K5 s01-Pn5,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+6,7,s01-P6 s01-K6 s01-Pm6,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+7,8,s01-Pr7 s01-K7 s01-Ke7 s01-Pq7 s01-Po7,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+8,9,s01-Pr8 s01-P8 s01-Pu8,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+9,10,s01-Pr9 s01-K9 s01-P9 s01-Pc9,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+10,11,s01-Pr10 s01-K10 s01-Pa10 s01-Ps10,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+11,12,s01-Pr11 s01-Po11 s01-Pn11,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+12,13,s01-Pr12 s01-Pa12 s01-Ps12,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
 13,15,s01-Pr13 s01-K13 s01-Pp13,Read feedback,0,,Return one written next step for every collected paper alongside ticket feedback. Examples receive the class annotation. Continue the rotating heard roster with previously unheard children; remaining children receive paper feedback here.
-9,10,s01-P9 s01-Pc9,Return and repair,5,D,"Repair energy evidence from listening work, not the tally-only exit. Return E9 descriptive tally feedback during the same distribution."
-9,10,s01-P9 s01-Pc9,Return and repair,5,A,"Repair energy evidence from listening work, not the tally-only exit. Return E9 descriptive tally feedback during the same distribution."
+9,10,s01-P9 s01-Pc9,Warm-up,5,D,"Use listening work for energy feedback. Give separate descriptive tally feedback. Check every response. For more than ten misses, use the shared example and recheck."
+9,10,s01-P9 s01-Pc9,On your own,5,A,Use listening work for energy feedback. Give separate descriptive tally feedback. Meet the group selected from the returned work. Other children with the same gap use the marked example at their desks.
 14,15,s01-A2b,Read feedback,0,,Part of the same five-minute assessment-feedback distribution; revise the original model once.
-13,15,s01-X13 and day 14 assessment gaps,Response stations,20,,Four five-minute paper tasks at desks: A/B evidence; C/D destinations; E detection; F/J questions and arrows. Task changes included. Teacher stays at greatest need; do not add parallel serial reteach minutes.
-5,6,s01-Pr5,Return and repair,0,,Return feedback with the collected page and exit; use the same repair slot and record scale.
-5,6,s01-Pm5,Return and repair,0,,Return feedback with the collected page and exit; use the same repair slot and record scale.
-9,10,s01-X9,Return and repair,0,,"Return every tally ticket with descriptive recording feedback during the existing distribution. Energy repairs A and D use work evidence, not this tally-only item."
+13,15,s01-X13 and day 14 assessment gaps,Response stations,8,,"Four group previews at desks, two minutes each including changes. Work with the largest group."
+5,6,s01-Pr5,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+5,6,s01-Pm5,Warm-up,0,,Return all pages with the ticket and a written next step. Keep originals in folders.
+9,10,s01-X9,Warm-up,0,,Return every tally with descriptive feedback. Route A and D from listening work only.
 20,21,s02-X20-wire,Return and repair,0,B,Return the individual performance note with the existing five-minute paper repair. Day 20 one-set route: ten named children each day through day 22; return each later turn note on day 22 or 23. No kit leaves performance not yet seen.
 25,26,s02-X25-build,Return and repair,0,B,Return each individual build observation with the paper ticket in the existing five-minute Return and repair. Record assistance and hardware gaps explicitly; no additional repair minutes.
 28,29,s02-X28-retest,Return and repair,0,D,Return each individual refinement and retest observation with the paper ticket in the existing five-minute Return and repair. Preserve missing performance and assistance; no additional repair minutes.
@@ -421,3 +421,4 @@ from_day,to_day,what,where,minutes,error,note
 66,67,s04-X65-cause,Return,0,,All papers returned with written formative notes in this named part. Pages then stay in student folders; no added repair time or score.
 113,114,s06-X113,Return,10,,"Two common letters, five each; others use contrasts in Evidence retrieval."
 43,44,s03-X43 B,own,5,B,Error B on E43: the five-minute height/spacing move in the small group during On your own.
+13,15,s01-X13 and day 14 assessment gaps,On your own: station labels,12,,"Four independent parallel tasks at three minutes each, including feedback. With the previews, twenty minutes total."

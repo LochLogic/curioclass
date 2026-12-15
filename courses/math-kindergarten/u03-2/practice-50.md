@@ -5,6 +5,7 @@ unit: 3.2
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check every corrected label and join. Retrace the stretched curve for a missed label. Use the student page once. Keep the exit covered.
 ---
 # Day 50 practice
 

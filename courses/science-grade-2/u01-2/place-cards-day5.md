@@ -7,7 +7,7 @@ credit: ours
 ---
 # Stone Bay and Dry Ridge
 
-Two place cards for day 5. Show both at once. Print "invented for practice" in small letters at the bottom of each page.
+Two place cards for day 5. Show both for the class comparison. Each child uses the contrasting one for a revision. Keep Dry Ridge for the day 6 Warm-up. Print "invented for practice" in small letters at the bottom of each page.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 

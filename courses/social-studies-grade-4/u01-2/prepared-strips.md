@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.2
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Print at actual size; strips measure 12, 14 and 16 centimeters. Children verify supplied labels, never construct a ground-distance strip.
+teacher_note: Print only the diagrams at actual size. Check the 12-centimeter strip together, then the 14- and 16-centimeter strips individually. Keep construction for day 16.
 ---
 # Prepared strip checks
 
