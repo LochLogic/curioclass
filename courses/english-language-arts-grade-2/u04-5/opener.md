@@ -13,7 +13,19 @@ For six days the class reads short true articles about helping pollinators. Chil
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a short opening repair, the day's reading, a model, talk, pair work and a five-minute exit. The foundations block holds a repair, work on the cycle's spelling pattern, a reader, a rotation of stations with the oral card, and a close. Every exit is one card or passage you read aloud twice and one ask on paper or aloud. A child outside the group heard is "not yet heard", never "missed". A child may pass at any time. Say aloud that every practice card is made up. The articles are true; the exits for days 132 to 134 reread them, and the later exit cards are made up.
+Both blocks last 60 minutes. On teaching days ask everyone to show the recalled word or idea. Model the move. Stop at Together to scan every response. If the clue is missing, trace it and ask everyone to try again. Use personal copies for work alone and compare afterward. Keep oral reading turns separate from discussion. Give a private way to respond when a child passes in public.
+
+For each exit keep separate marks for the paper task, each spoken response and the dictated word. Read the question from the card. Move down the rows so everyone answers privately. Use the key for that row and record support. Fold the word part out of sight until Foundations. Return marks the next day. A check sitting stays independent and has no extra ticket. A response day starts with notes and a displayed sort.
+
+Choose two reading groups from current errors and include the least fluent readers daily. At the other stations, collect a marked phrase and a written word sort. Keep the five-day oral roster separate from grouping by need. Hear each scheduled reader once and give written feedback. Use later independent spelling time for individual corrections. Use two minutes per reread only while others work independently. Use the cycle revision day for remaining short corrections. Record help separately. Readers two or more years behind need additional intervention time outside this block.
+
+**Topic and spelling tickets**
+
+- Day 132. Removing stems or missing the nesting reason. Dictate *cotton* after word work.
+- Day 133. Using the stones to explain changing the water. Dictate *robin* after word work.
+- Day 134. A pot detail in place of the shared point. Dictate *inflate* after word work.
+- Day 135. A label without a position. Dictate *translate* after word work.
+- Day 136. Personal liking instead of a supporting fact. Dictate *migrate* after word work.
 
 ## The ideas at an adult's level
 
@@ -31,7 +43,7 @@ Each day is 120 minutes in two blocks of 60. The topic block holds a short openi
 - The topic is never named (H).
 - Reasons are not joined with linking words (K).
 
-Show the right answer beside the wrong one, say the link together, and let the child try again. Repairs are five minutes at the start of the next day.
+Show the right answer beside the wrong one, say the link together, and let the child try again. Use one opening repair of up to five minutes. Take further repairs in the small group.
 
 ## Marking
 
