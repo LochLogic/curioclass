@@ -4,8 +4,11 @@ course: social-studies-grade-4
 unit: 2.3
 version: draft, not yet taught
 credit: ours
+teacher_note: Use the incorporated student page for day 29. Do not distribute a duplicate practice page.
 ---
 # Day 29 component work
+
+Jot the topic for revision. Exchange comments, then revise alone. Keep the accuracy paper covered until after the findings.
 
 Use returned report feedback. Use separate peer order and missing-detail slips.
 Only the flagged component is revised before the repeated finding.

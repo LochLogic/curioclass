@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 2.5
 version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Print this card only for the assigned priority. Do not also assign the main response card.
+teacher_note: Give just this card during On your own. Collect it at the exit after silent review.
 ---
 # Fresh attempt
 

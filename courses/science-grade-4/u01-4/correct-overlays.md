@@ -10,19 +10,22 @@ credit: ours
 
 Invented for practice. A truck moves right toward a still block.
 
-Contact overlay:
+A. At contact
 
-<pre>TRUCK touches BLOCK
-                BLOCK ----> rightward push on block</pre>
+<pre>    <----[ TRUCK ][ BLOCK ]----></pre>
 
-Energy overlay:
+B. Before and after
 
-<pre>Truck motion energy before contact
-  --> remaining truck motion, if still moving
+<pre>Starting truck motion energy
   --> block motion
+  --> remaining truck motion
   --> sound
-  --> slight warming of objects and air, from scientific account</pre>
+  --> slight warming of objects and air</pre>
+
+Use the scientific account for warming. No temperature was measured.
 
 Classify each correct overlay as a push on an object or an energy destination.
 
-Classification: ______________________________________________
+Show one finger for a push or two for a destination.
+
+A: __________________  B: __________________

@@ -5,7 +5,7 @@ unit: 3.2
 stretch: 3
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read aloud and indicate only the arrowed circle. C50 follows three teaching minutes in Model names and features; five minutes for all marks and six descriptions.
+teacher_note: Use the last five minutes of Together. Read aloud. Point to the arrow. Each child quietly describes the shape and marks the boundary. Scan all papers. Save unclear responses for feedback. Use only the student-page Exit box.
 ---
 # Exit box
 

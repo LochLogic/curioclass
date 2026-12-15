@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Trace both pieces in place, including the join.
+teacher_note: Read the question aloud. Collect each child’s own slip. Give this cue. Trace both pieces in place, including the join.
 ---
 # Day 59 rectangles
 

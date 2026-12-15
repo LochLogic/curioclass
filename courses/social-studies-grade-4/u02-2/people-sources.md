@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 2.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Print the shared introduction and one chosen census card only. Legal-history metadata and source links are in the opener. Withhold the Michif project until the exit.
+teacher_note: Use both introductions and census summaries on Side 1. Read both counts. Record only the chosen one. Keep legal dates in the opener. Withhold the Michif project until the exit.
 ---
 # People and languages: short source cards
 

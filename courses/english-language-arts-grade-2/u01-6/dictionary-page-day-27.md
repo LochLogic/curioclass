@@ -7,7 +7,7 @@ credit: ours
 ---
 # Dictionary page for teaching (days 27 to 30)
 
-One page for each pair, with six entries in alphabetical order. Day 27 models three; day 28 guides three draft spellings; day 29 is independent. The page used for the check on day 30 is a different page.
+One page for each pair, with six entries in alphabetical order. All show each change before moving on. Day 27 models three; day 28 guides three draft spellings; day 29 is independent. The page used for the check on day 30 is a different page.
 
 **bag**, noun. A soft holder for carrying things.
 

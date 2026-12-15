@@ -7,7 +7,7 @@ credit: ours
 ---
 # Reading log (from day 4)
 
-A half sheet folded in three, one line for each reading.
+Write your own line before you share. On choice days use a book you pick.
 
 | Date | Title | My purpose (the question I want answered) | One detail that told me |
 |---|---|---|---|

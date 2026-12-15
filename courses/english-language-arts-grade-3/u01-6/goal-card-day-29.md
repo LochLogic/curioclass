@@ -15,3 +15,5 @@ A card each child fills in from two records of their own work: a day 28 reading 
 - **My goal for the next two weeks:** ______________________
 
 The card goes to day 30's opening. A child may speak the card and the teacher writes it.
+
+Fill in your own card. Then explain your evidence to a partner.
