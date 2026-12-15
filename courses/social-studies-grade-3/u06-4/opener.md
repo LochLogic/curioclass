@@ -11,6 +11,12 @@ credit: ours
 
 Four days of 40 minutes. Day 133: write a short claim that answers the unit question, with two details and their sources, and hear a partner. Day 134: revise the day 125, 128 and 131 records and the strip after the written notes, and meet one fresh overlap. Day 135: the end-of-unit check from four packets and the Pinewood card (made up, for practice), unaided. Day 136: the response.
 
+## What everyone shows
+
+On day 133 scan everyone's marks on the petition and Declaration before each child writes with both founding documents. On day 134 teach revision through a written cue. Check all sketches before independent revisions. Day 135 uses a silent two-minute completeness check, then two minutes to collect all sheets. Allow about 115 minutes outside class for 30 sets of 23 entries at ten seconds each. On day 136 check every match to the displayed list, then check group marks together. Reserve new cases for individual fixes. Close with the individual gloss ticket.
+
+Give everyone paper for recall and a copy of the source. Scan all responses before releasing the class. Read each exit aloud and collect an individual slip from every child. Allow pointing to words, drawing or dictation for access. Use a private response when a child passes in public. After class allow 30 children times 20 seconds per short answer, ten minutes per prompt. Give a written cue and use the pattern of misses for the next repair.
+
 ## The ideas, at an adult's level
 
 - **A claim needs details that bear on it** (G). A town's name is not evidence; neighbors choosing their council is. A claim is not "consent matters because the Declaration is famous".

@@ -76,3 +76,26 @@ I checked the [indicator list](https://shapeamerica.org/standards/pe/new-pe-stan
 - [Move to the Beat](https://www.nhlbi.nih.gov/sites/default/files/publications/13-7818.pdf#page=60) and [alternate university lesson](https://www.canr.msu.edu/child-family-development/early-childhood-professionals/Early%20Childhood%20Physical%20Activity%20Get%20Moving%20Facilitator%20Guide.pdf#page=24), s12.md:108 and u12-1.md:275. Verify the chest placement demonstration. The ten seconds are a course convention.
 
 These pages were inaccessible in this read. No source rows were opened or changed. Timing is a desk check. Actual room clearance, individual plans, live turn lengths and the final artwork remain unverified.
+
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Unit 12 prebriefs all three motor directions and requires timed, preloaded paths with relocation for insufficient space.
+2. Applied. Teacher serves first on 109, followed only by finished children. Shield both portraits and replies.
+3. Applied. Day 119 protects watched straight passes and separates the one-lane reverse circuit.
+4. Applied. Day 109 requires parallel access and actual tosses before the watch on the combined route.
+5. Applied. Unit 11 gives the combined 20-minute path nine station minutes and a parallel six-minute closure. The 25-minute path keeps twelve and eight.
+6. Applied. E92 starts from a supported seat and asks for one change.
+7. Applied. Units 10 and 11 identify planned links and require local demonstration and retry.
+8. Applied. Day 112 staggers personal retries around the lane visit and specifies the live cue.
+9. Applied. Day 98 gives the single swing lane 75 seconds for turns and 75 for stepping and change.
+10. Applied. Day 95 adds a jump onto a broad spot with a partner count and reserves the offset island.
+11. Applied. Day 104 rolls to a receiver on unmarked floor, saving the strip contrast.
+12. Applied. Days 109 and 110 observe six opening retries and preserve the private watch order.
+13. Applied. Unit 11 and E115 use a stray ball in a one-actor scene.
+14. Applied. Unit 11 and E117 name a settled restart and observe both parts.
+15. Applied. Reserved a different release height and interrupted start for the two watches.
+16. Applied. Unit 12 checks the muscle idea individually at the squeeze and retries before the exit.
+17. Applied. E130 makes the outdoor activity explicit.
+18. Applied. Day 130 gives two sorts and individual feedback on a two-part slip.
+19. Applied. Unit 10 to 12 source handoffs distinguish historical checks from December 14 evidence. Browser checks remain listed above for the lead.

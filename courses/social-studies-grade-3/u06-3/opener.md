@@ -11,6 +11,12 @@ credit: ours
 
 Three days of 40 minutes. Day 130 shows voting was set by each state, teaches the New Jersey rule and its end in 1807, reads a short account of Elizabeth Freeman, and names the three questions: citizenship, voting and equal rights. Day 131 sorts fresh cases into the three questions. Day 132 reads five symbol captions and asks whether a symbol proves everyone was free.
 
+## What everyone shows
+
+On day 130 check both case dates and the action Freeman took before releasing children to the band and records. On day 131 scan a pocket and reason on every sheet before the four cases. On day 132 check date and purpose marks before individual writing, then have partners compare accounts before the independent Pine Ford sequence. Record both products. Use the stop card throughout.
+
+Give everyone paper for recall and a copy of the source. Scan all responses before releasing the class. Read each exit aloud and collect an individual slip from every child. Allow pointing to words, drawing or dictation for access. Use a private response when a child passes in public. After class allow 30 children times 20 seconds per short answer, ten minutes per prompt. Give a written cue and use the pattern of misses for the next repair.
+
 ## The ideas, at an adult's level
 
 - **Voting was set by each state.** In most states the voters were white men over 21 who owned property (Massachusetts framework, sources.csv U6G). Enslaved people were not voters and were enslaved. Say plainly that many people were left out.

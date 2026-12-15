@@ -5,6 +5,10 @@ unit: 3.9
 version: draft, not yet taught
 credit: ours
 ---
-# Cycle 18 progress sample, teacher-held
+# Cycle 18 sample for day 113, teacher copy
 
-Teacher-held for day 113, taken one child at a time in the rotation. Word cards are shown to be read; the cards are removed and the words are dictated, with one untaught word to spell. These are held words: they stay in your folder and are not used as chain words before day 113. They are the held items named in the unit assessment rows; they are not printed here.
+Keep these words out of practice. Show only the reading card. Hide it before dictation. Bring the spelling into a sentence and then repeat it alone. Keep both marks apart from the word ticket.
+
+Reading card, **wave and said**. Dictate **wave, the and drape**.
+
+Use ten minutes within independent work. Allow 14 seconds for each child to read both cards privately, including the tick. Use three minutes for everyone to write. Accept plausible complete sound spellings for drape. Return feedback for day 114.

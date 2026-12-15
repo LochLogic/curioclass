@@ -7,7 +7,7 @@ credit: ours
 ---
 # Oral card, cycle 15 (days 88 to 92)
 
-The card each of the day's six reads to you, two minutes each.
+One private turn per reader over five days. Three readers in each group, two minutes per turn including moves. Cover later words.
 
 Read each word aloud: pack, duck, desk, mask, attic, comic, unpack, replay.
 

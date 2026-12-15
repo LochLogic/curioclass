@@ -13,7 +13,16 @@ For four days the class reads *Pollen on the Move*, the first of five short true
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a short opening repair, the day's words, a reading, a model, pair work and a five-minute exit. The foundations block holds a repair, new work on words that end in a consonant plus le (cycle 13), the reader *A Little Table*, a 37-minute rotation of three stations (tiles, sort, reread) and a close. Every exit is one card you read aloud twice and one ask. The child answers aloud; you hear the day's rotating six and the rest tell a partner. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 78.** Flower and visitor. Scan every response before releasing the class for 17 minutes of individual work. Show the joining direction with a hand sweep and mime the carrier.
+- **Day 79.** Connected rereading. Scan every response before releasing the class for 16 minutes of individual work. Trace four beats, show the cause with a hand sweep and point to the sentence on the printed paragraph.
+- **Day 80.** Two reading records. Scan every response before releasing the class for 20 minutes of individual work. Partners track the bat reading and flag words for verification. Everyone signals the time and gives a reason.
+- **Day 81.** Arrows and words. Scan every response before releasing the class for 20 minutes of individual work. Point to the numbered arrow on the exit picture and mime what travels.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

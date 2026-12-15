@@ -8,7 +8,16 @@ stretch: 6
 lookfors: 1=5;2=7
 exitlooks: 48;49;50;51;52;53;55
 rows: 32
+factcols: Heard=54
 ---
 # Unit 6 record sheet: our class list
 
-Write each child's name down the left. Use one scale in every cell: S for shown, H for shown with help, N for not yet seen. Each E column is one spoken exit and has a cell for each look-for listed under the table; a child may point, say, draw or place the answer. Note the day 48 retrieval in the margin beside the name, with the same scale and no score. Mark who you heard in the rotating six on each day, in the heard column. The End columns are the observation on day 54: for item 1, the made work from day 53, one cell for each of the four components and one for the support the child used; for item 2, the two trials, one cell for each of the six components and one for the support. Credit a component only from the paper marks and the child's own turn, and credit a trial mark only if it is what the receiver marked, not what the sender's card said. An honest failed trial is evidence. Day 55 gives a child the chance to revise the day 53 sketch from the picture comment and to try once more at a failed mark; the new mark replaces the day 54 value for send and receipt, marked revised, and earns nothing else. Never score the other new day 55 work. Never write N for a part you did not see; leave the cell blank and try another day. Write H when you steadied the cards or read a card aloud, and say so.
+List the class in seat order. Use S for shown, H for shown with help and N for not yet seen. Leave unobserved work blank. Read aloud for everyone. Note individual support separately. Keep day 48 retrieval in the margin and use Heard for the day numbers of optional speakers.
+
+For each exit, scan all responses on cue and note exceptions before advancing. Complete the separate look-fors for each child after class. Check the day 53 drawing from the collected ticket. Keep all exits unscored.
+
+For day 52, rule a class table with one row per device and distance. Copy the intended card, first report, repeat report and string conditions from the charts. Use anonymous rows to begin day 53 teaching.
+
+Day 54 has four components for the revised sketch and product and six for the trials, explanation and judgment. Each set has one more cell for support. Record actual receiver choices during turns and compare them with each child's record afterward. Use individual evidence even when children explain in pairs. Credit an honest miss as evidence. Track successful communication separately. A successful farther send is required for full demonstration.
+
+On day 55 record each sender's repaired step, mark tested and actual receiver report in the margin. Check every child's two pointers against these notes. Mark only a retried failed mark's send and receipt entries revised. Preserve original observations. Finalize scores after feedback and revision. Keep products and records for day 67.

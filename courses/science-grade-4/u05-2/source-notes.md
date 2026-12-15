@@ -8,13 +8,10 @@ credit: ours
 
 # Research and single-solution record
 
-Name: ____________________ Date: __________
+Show the action on each card pair. Work alone on one chosen pair.
 
 | Card locator | Action | Possible effect | Limit or question |
 |---|---|---|---|
-| __________ | __________ | __________ | __________ |
-| __________ | __________ | __________ | __________ |
-| __________ | __________ | __________ | __________ |
 | __________ | __________ | __________ | __________ |
 
 ## One causal strip

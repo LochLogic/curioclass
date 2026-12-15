@@ -9,8 +9,6 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Use the grid on the back.
+
 Map the four features on the grid with map parts.
-
-________________________________________________
-
-________________________________________________

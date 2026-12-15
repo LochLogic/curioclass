@@ -19,31 +19,16 @@ Beside it: the Declaration (1776) gave reasons. The Constitution sets up a gover
 
 ## Three crops with job labels
 
-- Article I, first sentence: "All legislative Powers herein granted shall be vested in a Congress of the United States." Job: Congress makes laws.
+- Article I, opening words: "All legislative Powers herein granted shall be vested in a Congress of the United States" Job: Congress makes laws.
 - Article II, first sentence: "The executive Power shall be vested in a President of the United States of America." Job: a President carries out laws.
 - Article III, first sentence: "The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish." Job: courts decide cases.
 
-The class sorts each into the job baskets from unit 2. The plan splits the work so one person does not do it all.
+Together: pause before each job label. All signal the numbered basket. Scan and repeat the job word for a mismatch. The plan splits the work so one person does not do it all.
 
 ## Beside our state
 
-The class's state plan from unit 2's chart: Massachusetts has two branches of lawmakers, a Governor and courts. Same three baskets, one for the state and one for the country. A teacher in another state swaps in the class's own chart. Pairs name one way they are alike and one way they differ.
+The class's state plan from unit 2's chart: Massachusetts has two branches of lawmakers, a Governor and courts. Same three baskets, one for the state and one for the country. A teacher in another state swaps in the class's own chart. Compare each job and who holds it. Each child fills the state table alone.
 
-## Origins record (student page)
+## On your own: origins record
 
-Name: ______
-
-State caption (Massachusetts, official history note): a convention agreed the form of government on 2 March 1780. The people accepted it. The first General Court met on 25 October 1780.
-
-National caption: delegates met in Philadelphia and drafted the plan in 1787. The states voted on it.
-
-| | Drafted by | Approved by |
-|---|---|---|
-| Our state's plan | ______ | ______ |
-| The national plan | ______ | ______ |
-
-Item: [[s06-P128a]]
-
-## Match details (two minutes)
-
-Three new details are sorted to independence, a government plan or a list of rights; the detail cards are in cards-day129.md.
+Read both captions on side 2 aloud. Use the official state history and chart from unit 2 in place of the Massachusetts example when needed. Each child records the makers and approval of each plan on side 2 only. Save that record for written feedback and revision.

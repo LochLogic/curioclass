@@ -7,29 +7,51 @@ credit: ours
 ---
 # Interview sheet
 
-Name ______________________
+My name ___________________
 
-Print on one page. The teacher reads the frames aloud. The child writes or draws a word in each blank. Questions are about a move; the teller may pass.
+**Day 73. Write your questions.**
 
-| Topic | Question frame |
+| Topic | My question |
 |---|---|
-| where | Where did ______ live before? |
-| how | How did ______ get here? |
-| why | Why did ______ move? |
-| when | When did ______ come to this town? |
+| Where | Where did ___ live before? |
+| How | How did ___ get here? |
+| Why | Why did ___ move? |
+| When | When did ___ come to this town? |
 
-My own question about the move: ______________________
+My own question ______________________
 
-My follow-up question: ______________________
+A follow-up I could try ______________________
 
-Teller's answer boxes (day 74 and day 75): one small box under each question, with the words "unknown" and "passed" printed at the bottom as choices.
+**Day 74. Visitor**
 
-Day 75, the round:
+| Where | How | Why | When |
+|---|---|---|---|
+| ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ |
 
-My topic (circle one): where   how   why   when
+P for passed. Use a dash for no answer.
 
-The question I asked on day 75: ______________________
+My revised question ______________________
 
-My day 75 follow-up question: ______________________
+**Day 75. My interview**
 
-Use: day 73 questions; day 74 answers and a revised question; day 75 the round, with the three day 75 lines filled in after it.
+My teller ___   Date ___   Place ___
+
+| Where | How | Why | When |
+|---|---|---|---|
+| ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ |
+
+Use passed or unknown when needed.
+
+My topic   where   how   why   when
+
+I asked ______________________
+
+My follow-up ______________________
+
+May we share? Yes / No   Which words? ___
+
+**Day 79. My revision**
+
+_____________________________________
