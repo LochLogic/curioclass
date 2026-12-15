@@ -98,3 +98,22 @@ from_day,to_day,what,where,minutes,error,note
 34,35,s03-X34b,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
 34,35,s03-X34c,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
 34,35,s03-X34d,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+35,36,s04-X35,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+36,37,s04-X36,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+37,38,s04-X37,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+38,39,s04-X38a,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+38,39,s04-X38b,Warm-up,0,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+39,40,s04-X39,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+40,42,s04-E6,Groups,3,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40a,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40b,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40d,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40c,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E1,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E2,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E3,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E4,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E5,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+42,43,s04-X42a,Warm-up,1,,One minute shared by six private reminders during movement. Carry unscored.
+42,43,s04-X42b,Warm-up,0,,One minute shared by six private reminders during movement. Carry unscored.
+42,43,s04-X42c,Warm-up,0,,One minute shared by six private reminders during movement. Carry unscored.
