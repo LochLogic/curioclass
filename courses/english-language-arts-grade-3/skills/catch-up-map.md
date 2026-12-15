@@ -1,0 +1,59 @@
+# Grade 3 catch-up map
+
+Start at the earliest missed group on the [survey](decoding-survey.md). If a later error points to an earlier gap, start with that gap. Use the individual error, even on a row with a high total. Keep untried rows open. A missed grade 3 part that has yet to be taught goes on the teaching list. It is not a reason to send a child back a grade.
+
+## Find the lesson and reader
+
+G1 means `english-language-arts-grade-1` and G2 means `english-language-arts-grade-2`. Each C number is a foundations cycle, followed by its exact matched reader ID from the text ledger. Find the cycle in that course's section plans in `docs/courses/`, then the reader in its course's `texts/` folder. For G1, cycles 2 to 4, 5 to 11, 12 to 18 and 19 to 25 fall in units 1, 2, 3 and 4 respectively. For G2 the corresponding ranges are 1 to 5, 6 to 12, 13 to 19 and 20 to 26.
+
+The last column names grade 3 practice. For a new grade 3 affix the earlier cycle teaches the needed base or the routine for finding a boundary. Teach pre-, mis-, -ness, -ly and -ment in grade 3. Recall the spoken meanings of -ful and -less before writing them. For older spelling patterns such as -dge and -cal, use the grade 3 row for transfer into longer words after direct work in the named cycle.
+
+| Survey group | Course, cycle and reader | What to try | Grade 3 return |
+|---|---|---|---|
+| 1. Short vowels and blends | G1 C2 [g1-u1-cr2](../../english-language-arts-grade-1/texts/g1-u1-cr2.md), G1 C3 [g1-u1-cr3](../../english-language-arts-grade-1/texts/g1-u1-cr3.md), G1 C4 [g1-u1-cr4](../../english-language-arts-grade-1/texts/g1-u1-cr4.md), G1 C5 [g1-u2-cr5](../../english-language-arts-grade-1/texts/g1-u2-cr5.md), G1 C6 [g1-u2-cr6](../../english-language-arts-grade-1/texts/g1-u2-cr6.md), G1 C7 [g1-u2-cr7](../../english-language-arts-grade-1/texts/g1-u2-cr7.md), G1 C8 [g1-u2-cr8](../../english-language-arts-grade-1/texts/g1-u2-cr8.md), G1 C9 [g1-u2-cr9](../../english-language-arts-grade-1/texts/g1-u2-cr9.md), G1 C10 [g1-u2-cr10](../../english-language-arts-grade-1/texts/g1-u2-cr10.md), G1 C11 [g1-u2-cr11](../../english-language-arts-grade-1/texts/g1-u2-cr11.md), G2 C1 [g2-u1-cr1](../../english-language-arts-grade-2/texts/g2-u1-cr1.md) | Tap each sound in a short word, keeping a digraph together and sounding each consonant of a blend. | g3-p01 |
+| 2. Silent e | G1 C15 [g1-u3-cr15](../../english-language-arts-grade-1/texts/g1-u3-cr15.md), G1 C16 [g1-u3-cr16](../../english-language-arts-grade-1/texts/g1-u3-cr16.md), G1 C17 [g1-u3-cr17](../../english-language-arts-grade-1/texts/g1-u3-cr17.md), G2 C1 [g2-u1-cr1](../../english-language-arts-grade-2/texts/g2-u1-cr1.md) | Compare kit and kite, then read two new pairs. | g3-p01 |
+| 3. Long vowel teams | G1 C21 [g1-u4-cr21](../../english-language-arts-grade-1/texts/g1-u4-cr21.md), G1 C22 [g1-u4-cr22](../../english-language-arts-grade-1/texts/g1-u4-cr22.md), G1 C23 [g1-u4-cr23](../../english-language-arts-grade-1/texts/g1-u4-cr23.md), G1 C24 [g1-u4-cr24](../../english-language-arts-grade-1/texts/g1-u4-cr24.md), G2 C2 [g2-u1-cr2](../../english-language-arts-grade-2/texts/g2-u1-cr2.md), G2 C3 [g2-u1-cr3](../../english-language-arts-grade-2/texts/g2-u1-cr3.md), G2 C4 [g2-u1-cr4](../../english-language-arts-grade-2/texts/g2-u1-cr4.md), G2 C5 [g2-u1-cr5](../../english-language-arts-grade-2/texts/g2-u1-cr5.md) | Box the team and sort by sound, checking final y in sunny and fly. | g3-p01 |
+| 4. Other vowel teams | G2 C7 [g2-u2-cr7](../../english-language-arts-grade-2/texts/g2-u2-cr7.md), G2 C11 [g2-u2-cr11](../../english-language-arts-grade-2/texts/g2-u2-cr11.md), G2 C19 [g2-u3-cr19](../../english-language-arts-grade-2/texts/g2-u3-cr19.md) | Contrast coin and town, then group blue with spoon and saw with haul. | g3-p01 |
+| 5. Vowels with r | G1 C19 [g1-u4-cr19](../../english-language-arts-grade-1/texts/g1-u4-cr19.md), G1 C20 [g1-u4-cr20](../../english-language-arts-grade-1/texts/g1-u4-cr20.md), G2 C6 [g2-u2-cr6](../../english-language-arts-grade-2/texts/g2-u2-cr6.md) | Read the vowel and r together, then locate them in a longer word. | g3-p02 |
+| 6. Final consonant spellings | G2 C15 [g2-u3-cr15](../../english-language-arts-grade-2/texts/g2-u3-cr15.md), G2 C16 [g2-u3-cr16](../../english-language-arts-grade-2/texts/g2-u3-cr16.md), G2 C17 [g2-u3-cr17](../../english-language-arts-grade-2/texts/g2-u3-cr17.md) | Sort k and ck, ge and dge, ch and tch after short and long vowels. | g3-p01, g3-p02 |
+| 7. Unexpected long vowels | G2 C8 [g2-u2-cr8](../../english-language-arts-grade-2/texts/g2-u2-cr8.md) | Read old, ost, ind and ild in families, then test the vowel against a known word such as lost. | g3-p28 |
+| 8. Closed and open division | G1 C12 [g1-u3-cr12](../../english-language-arts-grade-1/texts/g1-u3-cr12.md), G1 C14 [g1-u3-cr14](../../english-language-arts-grade-1/texts/g1-u3-cr14.md), G2 C1 [g2-u1-cr1](../../english-language-arts-grade-2/texts/g2-u1-cr1.md), G2 C2 [g2-u1-cr2](../../english-language-arts-grade-2/texts/g2-u1-cr2.md) | Try a closed first syllable between two consonants and an open one before a single consonant. | g3-p01, g3-p02, g3-p17 |
+| 9. Compounds | G1 C13 [g1-u3-cr13](../../english-language-arts-grade-1/texts/g1-u3-cr13.md), G2 C24 [g2-u4-cr24](../../english-language-arts-grade-2/texts/g2-u4-cr24.md) | Underline the two smaller words, read both and blend without a pause. | g3-p17, g3-p21, g3-p25 |
+| 10. Final consonant plus le | G2 C13 [g2-u3-cr13](../../english-language-arts-grade-2/texts/g2-u3-cr13.md), G2 C14 [g2-u3-cr14](../../english-language-arts-grade-2/texts/g2-u3-cr14.md) | Take the last three letters as one final syllable. | g3-p02, g3-p18 |
+| 11. Regular endings | G1 C7 [g1-u2-cr7](../../english-language-arts-grade-1/texts/g1-u2-cr7.md), G1 C8 [g1-u2-cr8](../../english-language-arts-grade-1/texts/g1-u2-cr8.md), G1 C9 [g1-u2-cr9](../../english-language-arts-grade-1/texts/g1-u2-cr9.md), G1 C10 [g1-u2-cr10](../../english-language-arts-grade-1/texts/g1-u2-cr10.md), G1 C11 [g1-u2-cr11](../../english-language-arts-grade-1/texts/g1-u2-cr11.md), G2 C10 [g2-u2-cr10](../../english-language-arts-grade-2/texts/g2-u2-cr10.md) | Sort the last sounds of -ed and check whether -es adds a beat. | g3-p13, g3-p23, g3-p29 |
+| 12. Double or drop e | G1 C18 [g1-u3-cr18](../../english-language-arts-grade-1/texts/g1-u3-cr18.md), G2 C9 [g2-u2-cr9](../../english-language-arts-grade-2/texts/g2-u2-cr9.md) | Contrast robbing with roping, then rebuild each base. | g3-p13, g3-p23, g3-p24, g3-p29 |
+| 13. Final y | G2 C20 [g2-u4-cr20](../../english-language-arts-grade-2/texts/g2-u4-cr20.md) | Compare consonant plus y with vowel plus y, then try a past tense. | g3-p14, g3-p24, g3-p29 |
+| 14. Earlier prefixes | G2 C15 [g2-u3-cr15](../../english-language-arts-grade-2/texts/g2-u3-cr15.md), G2 C21 [g2-u4-cr21](../../english-language-arts-grade-2/texts/g2-u4-cr21.md) | Cover the prefix, read the base, then uncover the prefix and explain the change. | g3-p03, g3-p04, g3-p19 |
+| 15. Weak vowels and negatives | G2 C21 [g2-u4-cr21](../../english-language-arts-grade-2/texts/g2-u4-cr21.md), G2 C22 [g2-u4-cr22](../../english-language-arts-grade-2/texts/g2-u4-cr22.md) | Use the grade 2 words to hear the light vowel, then read in- and im- as part of a longer word. | g3-p02, g3-p17, g3-p18 |
+| 16. Later grade 2 endings | G2 C23 [g2-u4-cr23](../../english-language-arts-grade-2/texts/g2-u4-cr23.md), G2 C25 [g2-u4-cr25](../../english-language-arts-grade-2/texts/g2-u4-cr25.md) | Compare the last vowel of private and celebrate and the spellings -cle and -cal. | g3-p17, g3-p18 |
+| 17. Ability endings | G2 C18 [g2-u3-cr18](../../english-language-arts-grade-2/texts/g2-u3-cr18.md) | Recognize both endings in print. Explain able to on a clear base like wash. | g3-p07, g3-p08, g3-p20 |
+| 18. Time and error prefixes | G2 C15 [g2-u3-cr15](../../english-language-arts-grade-2/texts/g2-u3-cr15.md), G2 C21 [g2-u4-cr21](../../english-language-arts-grade-2/texts/g2-u4-cr21.md) | Use the earlier prefix routine, then teach before and wrongly on the grade 3 bases. | g3-p05, g3-p19, g3-p30 |
+| 19. Describing endings | G2 C18 [g2-u3-cr18](../../english-language-arts-grade-2/texts/g2-u3-cr18.md) | Start with a known suffix boundary, then contrast having a quality with lacking it. | g3-p06, g3-p15, g3-p20, g3-p27, g3-p30 |
+| 20. Quality and manner | G2 C18 [g2-u3-cr18](../../english-language-arts-grade-2/texts/g2-u3-cr18.md), G2 C20 [g2-u4-cr20](../../english-language-arts-grade-2/texts/g2-u4-cr20.md) | Read the base before -ness or -ly, restoring y as needed. | g3-p07, g3-p08, g3-p20, g3-p22, g3-p30 |
+| 21. Action endings | G2 C12 [g2-u2-cr12](../../english-language-arts-grade-2/texts/g2-u2-cr12.md) | Compare the endings of action, mission and vision, then move to longer nouns. | g3-p09, g3-p10, g3-p15, g3-p22, g3-p25 |
+| 22. Nouns with -ment | G2 C12 [g2-u2-cr12](../../english-language-arts-grade-2/texts/g2-u2-cr12.md), G2 C18 [g2-u3-cr18](../../english-language-arts-grade-2/texts/g2-u3-cr18.md) | Use the familiar noun ending first, then show how -ment attaches to a base. | g3-p11, g3-p22, g3-p26 |
+| 23. Words with -ous or -us | G2 C26 [g2-u4-cr26](../../english-language-arts-grade-2/texts/g2-u4-cr26.md) | Hear the ending in both spellings and mark -ous when it adds a quality. | g3-p12, g3-p15 |
+| 24. Longer words | G1 C25 [g1-u4-cr25](../../english-language-arts-grade-1/texts/g1-u4-cr25.md), G2 C24 [g2-u4-cr24](../../english-language-arts-grade-2/texts/g2-u4-cr24.md), G2 C25 [g2-u4-cr25](../../english-language-arts-grade-2/texts/g2-u4-cr25.md) | Return to the first missed syllable or ending before adding the next one. | g3-p17, g3-p18, g3-p19, g3-p20, g3-p21, g3-p22, g3-p25, g3-p26 |
+| 25. Irregular word families | G2 C8 [g2-u2-cr8](../../english-language-arts-grade-2/texts/g2-u2-cr8.md), G2 C10 [g2-u2-cr10](../../english-language-arts-grade-2/texts/g2-u2-cr10.md) | Map the sounds one at a time. Mark just the unexpected letters, then reread from memory. | g3-p28 |
+
+## Readers for ages 9 to 11
+
+Flag the picture layouts of all G1 cycle readers 2 to 25 and G2 cycle readers 1 to 26 above. A few words beside a picture on every page can look too young. Keep the decoding demand by printing the running words together as an unillustrated strip, without the grade label or picture directions. Keep the originals and their credits intact. The grade 1 kindergarten review, Sam Sat, also needs a plain strip if used. The cycle 1 shared rhyme is for oral work.
+
+For the early pet stories (G1 cycles 2 to 7), the cake story (G1 cycle 15), Coins for a Toy (G2 cycle 7) and Pennies and Bunnies (G2 cycle 20), change the topic as well. Use the cycle's word cards and a plain line below. For longer practice use the matching unillustrated pattern passages in the ledger, such as g2-u2-tr7 or g2-u4-fp20. Preview the words the child has already mapped and supply any untaught words yourself.
+
+| Cycle | Plain practice line |
+|---|---|
+| G1 C2 | Sam sat at the mat. |
+| G1 C3 | This is the map. |
+| G1 C4 | Sam can run up the path. |
+| G1 C5 | The top is hot. |
+| G1 C6 | Set the net on the deck. |
+| G1 C7 | Sam is fixing the net. |
+| G1 C15 | Make a map of the lake. |
+| G2 C7 | A loud sound came from the crowd. |
+| G2 C20 | Two cities have teams in the games. |
+
+## Ten minutes with the teacher
+
+Use two minutes to map the missed sounds or mark a familiar base, three to read and spell new examples from that cycle, three to read a matched strip and two to dictate a fresh line and check the target again. For example, after C9 in G2 try ?We are running on the track.? Keep the grade 3 unit reading available with support. Check the next exit for independent transfer. On days 15 and 30 revisit the fall gap with fresh examples. A child two or more years behind needs intervention time outside the block as well.
