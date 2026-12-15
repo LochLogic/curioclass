@@ -74,13 +74,13 @@ Earlier record references, carry actual judgments only: unit 3 F3/F4 constructio
 
 ## Names heard and next observations
 
-Exit samples: six rotating children, one 45-second ask each; three per component for two-component exits. E125 has two per ask. Write the six names and exact component heard, not just attendance. E122a remaining questions: six on 123, six 124, six 125, six 126, three 127. Never fill an unheard exit from an assessment response.
+Keep an entry for every child on every component. Use the date column for the initial response and the exact words at the individual turn. On days 122, 127 and 130 scan all gestures as children whisper or sign. Leave any unheard words open. The feature, solution or position mark cannot establish words. On days 131 to 133 the Exit box is on the same slip as the first response.
 
 Position roster: use position-roster.md, 180 child/relation cells over 120 to 126; no collective language ask. Cube/sphere names: children 1 to 10 on 127, 11 to 20 on 128, 21 to 30 on 129, two independent turns each.
 
 Final roster by class-list position: 1 to 6 on 130; 7 to 14 on 131; 15 to 22 on 132; 23 to 30 on 133. F4a matching and retained F3 mark revision: first six on 130, others 131. Final conference: whole/face description, cylinder name and cone name, each forty-five seconds; fifteen seconds reset. Conference 2.5 minutes each; reserve 15 then 20/20/20 minutes. Record exact words by component. Missing or unfinished evidence remains not yet seen and routes to the named first-gap response on 135/136. Never repeat a secure domain for convenience.
 
-Twenty after-class teacher minutes on 130 to 133 give written feedback and notes. Later child revision: five connected-work minutes 131 to 133; ten Feedback revision minutes 134. Final closeout on 134 reviews F1 2, F2 4, F3 2, F4 2 minutes, no new interview. First-made 134 work: feedback afterward, revision 135, judgment 136. New transfer 136: feedback, revision 142, then judgment. Retain first responses and support notes.
+Twenty after-class teacher minutes on 130 to 133 give written feedback and notes. Later child revision: five minutes during On your own on days 131 to 133; ten Feedback revision minutes 134. Final closeout on 134 reviews F1 2, F2 4, F3 2, F4 2 minutes, no new interview. First-made 134 work: feedback afterward, revision 135, judgment 136. New transfer 136: feedback, revision 142, then judgment. Retain first responses and support notes.
 
 Next day/component/slot: __________________________________________________
 
@@ -137,8 +137,8 @@ Use names privately. Cube and sphere each take forty-five seconds, then reset wi
 
 ## Private exit turns
 
-On days 128, 129 and 130 hear nine more first names per day for the day 127 picture. In the last three counting minutes hear 1 to 3, 13 to 15 and 22 to 24 respectively. During the five independent game minutes hear 4 to 6 and 10 to 12, then 16 to 21, then 25 to 30. Each turn takes 45 seconds. Return the name and part mark together the day after that child speaks. Keep the papers private.
+For the day 127 exit, hear children 7 to 9 on day 127. In the three minutes of ones practice on each later day, visit nine seated children with the same covered slip and model. Take 1 to 6 and 10 to 12 on day 128, 13 to 21 on day 129, 22 to 30 on day 130. Allow 20 seconds per single name including the switch. Return each name with its feature mark privately the following day.
 
-Finish the day 130 picture turns privately. On 131 take 1 to 9, on 132 take 10 to 18, on 133 take 19 to 24, then only position for 25 to 27 and only name for 28 to 30. In child order hear name then position, one ask at a time. Each day take four turns in the last three counting minutes, eight in six independent Connected work minutes and six in five game minutes with 30 seconds to reset. Give written feedback after both answers and return the linked marks the next day. Keep packets private through the last turn.
+For the day 130 exit, record the name from 25 to 27 and the position from 28 to 30 on day 130. Hear both from 1 to 9 on day 131, 10 to 18 on day 132, then 19 to 24 on day 133 followed by position only for 25 to 27 and name only for 28 to 30. Take name before position. Each follow-up day take four answers during counting (4 × 45 seconds), then fourteen in seven minutes of On your own (14 × 25 seconds plus 70 seconds for cues and changes). Keep all three responses private and return together next day.
 
 For each child record the date, exact words and help on the individual row. Keep the first response through revision. Do not infer an error from a child’s silence.

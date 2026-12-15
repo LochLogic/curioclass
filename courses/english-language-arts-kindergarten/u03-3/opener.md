@@ -33,7 +33,7 @@ Oak record, 05a page 2 on 92 and 93. The topic is the oak. Acorns have caps and 
 ## The ideas, at an adult's level
 
 - **A topic with a detail.** A named tree and one fact about it is one example of a topic with one detail.
-- **An animal needs something from a tree.** The three boxes hold the animal, what it needs and the tree part that gives it.
+- **An animal needs something from a tree.** The three boxes hold the animal, what it needs and where we heard it.
 - **A note answers the question and names its source.** The picture, the sentence it came from and the text are kept together.
 - **Two notes can become one sentence.** Join them with because or so.
 

@@ -13,8 +13,8 @@ Invented for practice. Each character represents one hour; rows total twenty-fou
 L means daylight; d means darkness.
 
 ```
-short light: LLLLLLLddddddddddddddddd
-long light:  LLLLLLLLLLLLLLLLLddddddd
+Strip A:     LLLLLLLddddddddddddddddd
+Strip B:     LLLLLLLLLLLLLLLLLddddddd
 ```
 
 [[s04-P63-day]]

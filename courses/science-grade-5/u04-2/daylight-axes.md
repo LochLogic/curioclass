@@ -9,6 +9,8 @@ credit: All ours.
 
 # Daylight-only practice graph
 
+Work alone before comparing endpoints.
+
 [[s04-P70-bars]]
 
 ________________________________________________________________

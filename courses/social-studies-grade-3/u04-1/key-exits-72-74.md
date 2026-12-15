@@ -7,9 +7,9 @@ credit: ours
 ---
 # Teacher key, exit cards days 72 to 74
 
-Teacher only. Keep apart from the exit cards (cards-exits-72-74.md); never hand to children.
+Teacher only. Read every child's individual paper response after class. Return it with a mark on the scheduled day. Keep apart from the exit cards (cards-exits-72-74.md); never hand to children.
 
-The day 72 card is saved and revised on day 87. On day 73 the answer is marked on the because, not on the pair.
+The day 72 card is saved and revised on day 87. On day 73 check the reason on each slip.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

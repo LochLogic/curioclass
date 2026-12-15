@@ -18,11 +18,13 @@ Give each child paper, a pencil and large counters or adult-cut paper squares. S
 
 Use the mats, cards, game record and feedback sheet from section 6.1. Prepare the day's practice picture once. Where the student page already carries the same picture, use one copy. Use the separate master if a picture is missing or obscured. Keep the section's teacher-key.md and the unit record to yourself.
 
-During Counting centers, fifteen pairs can each take two 45-second turns in a minute and a half. Play four untimed moves with Rin in five minutes. With each move, have children mark one box, then check by moving the squares. During private conferences children work alone. Point out the starting squares, the action sign and the squares that move. Read the prompts before the first conference. Children can cover the picture after hearing each move, mark their box, then uncover the picture and replay the move with loose squares to check.
+On teaching days scan every child's Warm-up marks. During Together, pause after each response. Have everyone show their marks, model a missed step and check again before releasing the class. Keep checks private. Use the student picture first and the practice master only as a replacement.
 
-Use one half slip per child. Use the complete illustrated exit master once, with no duplicate response box. Allow one minute to launch, six for everyone to mark privately and one to collect. During the six minutes hear six children for 45 seconds each. For two prompts allow three minutes per panel, hearing three different children on each. Keep the second prompt covered until its turn. Record only words actually heard.
+Through day 114 children use individual mats during On your own. In Partners, fifteen pairs play Rin's four untimed moves. Both children mark first, then compare with squares. Switch mover and checker each round. Give each move a minute and use one to file.
 
-Mark each component shown, shown with help or not yet seen. Record the first response. Use an error letter only for a visible method or a child's own explanation. Give individual written or picture feedback after the linked spoken turn. Return work privately in the next Return and repair, or on day 119 in Feedback revision. Use five minutes per repair, at most two. If more than ten children need the same repair, teach it to everyone. Keep other needs on the follow-up list.
+On teaching days use one half slip per child. Use the complete illustrated exit master once, with no duplicate response box. Allow one minute to launch, six for everyone to mark privately and one to collect. Only to sample talk, hear six children during marking for 45 seconds each. For two prompts allow three minutes per panel, hearing three different children on each. Keep the second prompt covered until its turn. Record only words actually heard.
+
+Mark each component shown, shown with help or not yet seen. Record the first response. Use an error letter only for a visible method or a child's own explanation. Give individual written or picture feedback after the linked spoken turn. Return all work privately in the next Warm-up. Use one repair there. Guide those flagged, or everyone if more than ten need it. Take the next group during On your own. Through day 114 each repair has five minutes. Save other needs for follow-up.
 
 ## What to watch for
 
@@ -35,7 +37,7 @@ On day 108 line up a tower of ten cubes or a strip of ten outlined squares besid
 
 In the eight minutes of model work on days 109 and 110 allow 30 seconds to launch, six 45-second turns and three minutes to circulate. On day 109 hear children 1 to 6 on why the full frame shows ten ones. On day 110 hear 7 to 12 naming a model of twelve or twenty. Alternate the model you point to. Write down their words. Leave unheard explanations open.
 
-On day 110 keep the same tab picture visible. Use the first panel for the name and paper quantity label, then uncover the second prompt for the parts. Hear 7 to 9 for the first prompt and 10 to 12 for the second. Paper alone cannot establish a spoken name.
+On day 110 keep the same tab picture visible. Everyone quietly says or signs the name and marks the quantity label. Then uncover the second prompt for the parts. Hear 7 to 9 for the first prompt and 10 to 12 for the second. Paper alone cannot establish a spoken name.
 
 ## At one table
 

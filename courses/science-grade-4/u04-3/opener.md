@@ -12,9 +12,9 @@ Day 67 reviews fossil and undisturbed layer meanings. Groups build clay layers a
 
 Day 69 uses original canyon-cards.md and two-column source-notes.md. Assume natural processes operated consistently in the past. Children compare former-sea and always-dry accounts with a fossil guide. history-practice.md then holds three freshwater-fossil exposures for a source-location evidence table, not a full history. Keep evidence and proposed histories separate; reject unsupported claims without numerical dating. Day 70 joins the canyon explanations in consensus-sheet.md, then revises days 65 and 66 notes without changing readings. Consensus means agreement supported by evidence; voting does not replace evidence.
 
-Return day 66 exits in day 67 Return, day 67 in day 68 Return, day 68 in day 69 Return, and day 69 in day 70 Return. Day 70 exits return during day 73 Targeted repair. Written work reaches everyone. Error F traces layers through changed positions; G requires order and fossil evidence rather than color alone; H places a cut after its host layers. Do not assign G or H unless the child actually states that misconception. Ready students identify what evidence could change their favored account.
+Return each exit from days 66 to 69 in the next Warm-up. Day 70 exits return during day 73 Targeted repair. Written work reaches everyone. Error F traces layers through changed positions; G requires order and fossil evidence rather than color alone; H places a cut after its host layers. Do not assign G or H unless the child actually states that misconception. Ready students identify what evidence could change their favored account.
 
-Every day lasts 45 minutes. Follow the minute table below. Read printed directions neutrally; students may use a scribe for their own reasoning. Partner turns take 45 seconds each, then partners swap. Public talk is optional. Hear six children at 45 seconds each inside five minutes, not thirty serial turns. Every child supplies paper evidence; return all papers on the recorded day, including those not heard. Use record.md with one scale: shown, shown with help, not yet seen. Record an error letter only when expressed, never for missing work. Preserve originals and later revisions.
+Every day lasts 45 minutes. Follow the minute table below. Read printed directions neutrally; students may use a scribe for their own reasoning. Partner turns take 45 seconds each, then partners swap. Public talk is optional. Where scheduled, hear up to six at 45 seconds each for discussion only. Every child supplies paper evidence; return all papers on the recorded day, including those not heard. Use record.md with one scale: shown, shown with help, not yet seen. Record an error letter only when expressed, never for missing work. Preserve originals and later revisions.
 
 Before class, print only today's pieces and reserved exit, plus the teacher-key.md or teacher-key-2.md you need for yourself. The answer key stays out of student view. Exits use half sheets. Each exit collects only the question or questions its section plan lists; there are no extra Exit boxes. No key is printed on a student card. Print at 14 point, at most 350 student words per day including items; an assessment record can be read aloud neutrally. Keep future exit and assessment envelopes closed.
 
@@ -24,18 +24,25 @@ No child reports a home experience, illness or disaster. Use supplied generic ev
 
 Safety and set-up: the adult checks actual sand, clay and plant ingredients and allergies before use. Nothing is tasted. Keep sand damp; never blow it. Use clean untreated materials, covered tables, a catch bucket and spill cloths. On wet or fragment days, all present, adults included, wear cleaned splash goggles from setup through cleanup. Without enough goggles for everyone, use the printed records. Wet handling ends before goggles come off. The adult pours, resets trays, operates the freezer and shakes closed jars. Inspect lids and non-glass containers; stop for leakage or damage. Freezing uses plastic, loose covers and headspace. Settle runoff; keep solids out of sinks.
 
-Only two active handlers touch wet apparatus; others observe and record from dry positions. Five cleanup minutes: adult and any second handler wash with soap and water, clean eye protection and contain solids while dry observers file papers. No thirty-child sink queue is assumed. Clay days use six groups of five and large counted tokens, kept from mouths. Only the adult cuts clay, always before class, and stores the slicer before children handle stacks. No child handles it. Handwashing takes eight minutes at two sinks, in called pairs. Start five minutes before Cleanup during quiet work; finish in Cleanup's first three minutes and keep two for tools and tables. If washing or protection cannot fit safely, use the printed model route and record missing practical evidence.
+Only the adult handles wet apparatus; others observe and record from dry positions. Five cleanup minutes: the adult contains solids, washes with soap and directs simultaneous goggle cleaning. Clay days use six groups of five and large counted tokens, kept from mouths. Only the adult cuts clay, always before class, and stores the slicer before children handle stacks. No child handles it. Handwashing takes eight minutes at two sinks, in called pairs. Call fifteen pairs for 30 seconds each during the final eight minutes of individual work before the exit. If washing or protection cannot fit safely, use the printed model route and record missing practical evidence.
 
+
+## Checks before independent work
+
+- Day 67. Show: jot. Scan all responses. Look for shell inference. Return to habitat needs.
+- Day 68. Show: mark the page. Scan all responses. Look for original top. Trace from the construction drawing.
+- Day 69. Show: mark the page. Scan all responses. Look for source location. Reread Card B.
+- Day 70. Show: boards. Scan all responses. Look for consensus links. Retrace fossil order.
 
 | Day | Minutes and parts |
 |---|---|
-| 67 | 5 Return; 15 Build layers; 15 Environment cards; 5 Cleanup; 5 Exit |
-| 68 | 5 Return; 15 Deform models; 15 Trace photograph; 5 Cleanup; 5 Exit |
-| 69 | 5 Return; 20 Research accounts; 15 Independent evidence notes; 5 Exit |
-| 70 | 5 Return; 20 Consensus; 15 Feedback revision; 5 Exit |
+| 67 | 5 Warm-up: Return; 5 Teach: fossil guides; 5 Groups: build layers; 20 On your own: environment cards; 5 Exit ticket; 5 Clean-up |
+| 68 | 5 Warm-up: Return; 5 Teach: deformation; 10 Groups: deform models; 15 On your own: trace photograph; 5 Exit ticket; 5 Clean-up |
+| 69 | 5 Warm-up: Return; 5 Teach: research accounts; 15 Together: canyon cards; 12 On your own: evidence notes; 3 Share: patterns; 5 Exit ticket |
+| 70 | 5 Warm-up: Return; 5 Teach: consensus; 10 Together: join models; 15 On your own: Feedback revision; 5 Partners: consensus; 5 Exit ticket |
 
 
-## Reserved item shapes for the day writer
+## Reserved items
 
 Shape: s04-X67: Draw one three-layer environmental-history model with an uncertain middle.
 
