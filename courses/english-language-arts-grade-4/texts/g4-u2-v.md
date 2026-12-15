@@ -12,7 +12,7 @@ first_day: 39
 days: 39, 42, 44, 47, 49, 52, 54, 57, 59, 62, 64, 67, 69, 72, 74, 77
 edition: Curio Class original, 2026, print and digital
 rights_basis: ours
-rights_checked: 2026-11-25
+rights_checked: 2026-12-15
 reading_basis: grade 4 connected-text reading; not a cycle-controlled decodable
 ---
 
@@ -24,11 +24,11 @@ Present student leaves at 14 point, at most 350 printed words per leaf. Keep not
 
 ## Text
 
-Under the branch, the shadows stay.
-A pointed coat has turned away.
-Above the ground, a shelter waits.
+Under the branch, the shadows stay.  
+A pointed coat has turned away.  
+Above the ground, a shelter waits.  
 The reader pauses, then relates.
 
 ## Sources
 
-- Curio Class original verse. Animal imagery grounded in National Park Service, [Porcupine](https://www.nps.gov/thro/learn/nature/porcupine.htm), quill and tree-refuge paragraphs. No source wording or images reproduced. checked: 2026-11-25.
+- Curio Class original verse. Animal imagery grounded in National Park Service, [Porcupine](https://www.nps.gov/thro/learn/nature/porcupine.htm), quill and tree-refuge paragraphs. No source wording or images reproduced. checked: 2026-12-15.
