@@ -10,12 +10,12 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## What this section does
 
-Days 155 to 157, forty minutes each. The section plan supplies each part and its minutes.
+Days 155 to 157, forty minutes each. Use the timed parts on each teacher page.
 A proposal needs evidence, a reader and a feasible request. Students choose their own response. Current local advice is used only when actually checked. The printed invented school choices are a complete fallback; actual advice then stays unknown and any recommendation conditional.
 
 ## Before class
 
-Print the relevant cards-N file, evidence-sheet, held exit master and teacher-key.
+Give each child the day's sources. Use the integrated page wherever it includes the cards. Keep teacher-key private. Hold the individual exit and its accompanying record until the last part.
 Keep keys and future exits sealed. The final packet and source appendix stay sealed until 159.
 Cards are original summaries; sources.csv holds URLs and passage locations.
 Use only the specified public facts, never sacred practices or protected images.
@@ -25,9 +25,10 @@ Use only the specified public facts, never sacred practices or protected images.
 Use sourcing: who made it, when and why.
 Culture means what people make, do and share. People sharing a culture still differ.
 A supporting question is a smaller question that helps answer the big one.
-Return-and-repair blocks hold one five-minute comparison and one fresh five-minute label task.
-Related errors share that block. More than a third missing a component triggers a whole-class comparison.
-Otherwise meet up to six while others follow written cues. Never name a child as a mistake.
+Every child shows recall in the Warm-up. Read each short jot during Together. Point back to the source or cue and check corrections before release. Meet up to six selected from the previous exit during On your own. Collect all papers. On 156 use a five-minute Warm-up comparison and five-minute independent retry. For a gap affecting more than a third, give everyone the comparison.
+
+On 155 retrieve informed action first. In Together check the chosen need and limit. During On your own give five minutes each to comparison and retry, then twelve to finish choosing. On 156 check each reader against authority. On 157 check each intended change against its cue. The first five revision minutes include the two-minute time mark and three minutes applying it. Pairs share concurrently, four minutes each, with five minutes for reflection and collection.
+
 F: Find an authorized decision. H: Explain a relevant detail's support. O: Read each named responsibility. Q: Locate a feasible limited improvement.
 
 ## Supplies and held work
@@ -36,7 +37,7 @@ Pencils, paper, folders, locator, question board, source cards and annotation sh
 Keep regional records as unscored practice. Unit records are in u07-1.
 Read cards neutrally; allow home-language rehearsal, enlarged print, dictation or a scribe.
 Every short exit is paper. No tool or queue is needed.
-A child may pass public talk. Concurrent pair turns take one minute per partner.
+A child may pass public talk. Pairs work at the same time. Follow the turn lengths on the day page.
 Never budget a thirty-child oral round in four minutes.
 
 ## Safety and other rooms
