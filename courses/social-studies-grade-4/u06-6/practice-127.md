@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Write the missing fact first. Match the public questions and write a board note alone.
+
 Match each public question to a display or town record.
 
 ________________________________________________

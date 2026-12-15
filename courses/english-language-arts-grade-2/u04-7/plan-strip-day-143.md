@@ -7,4 +7,12 @@ credit: ours
 ---
 # Plan strip, day 143
 
-One strip for each child with five boxes: topic, opinion, reason, link word, ending. Children fill the boxes in pencil in note form (a few words each) for the packet they will draft on day 144. A note for feedback goes on the back.
+My topic ___
+
+My opinion ___
+
+Two facts to find. Article ___ and article ___
+
+My links ___
+
+Ending ___

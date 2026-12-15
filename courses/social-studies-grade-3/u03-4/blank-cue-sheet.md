@@ -9,7 +9,7 @@ credit: ours
 
 Name: ______________________
 
-The teacher's written cue on each child's day 49, day 50 and day 60 record. One cue for each record, never a grade. Stems: Add a detail from the source. Say who pays and who gets it. Say what the source does not tell. Check that the deposit and the interest are kept apart.
+The teacher's written cue on each child's day 49, day 50 and day 60 record. One cue for each record, never a grade. Day 49: check the group and reason. Day 50: check both meanings and reasons. Day 60: check payment, equal amounts and time.
 
 Record from day 49: cue ______________________
 
@@ -17,4 +17,4 @@ Record from day 50: cue ______________________
 
 Record from day 60: cue ______________________
 
-A cue never names another child. You may read it, say it back, or tell the teacher at the side table.
+A cue never names another child. Star one change. Hold up your plan on paper. Revise in a second color.

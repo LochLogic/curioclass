@@ -5,7 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Both dominoes stay unhidden. Read the incorrect supplied totals and stems separately. Child corrects each supplied claim. For removal, move every one of the three counters away, then correct the result; never rehearse the four-minus-four station.
+teacher_note: Both dominoes stay unhidden. Read the incorrect supplied totals and stems separately. Child corrects each supplied claim. For removal, move every one of the three counters away, then correct the result; never rehearse the four-minus-four station. Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 148
 

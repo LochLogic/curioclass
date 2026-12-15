@@ -13,7 +13,11 @@ Children read a short context text and a retelling of how Booker T. Washington l
 
 ## How the days run
 
-Each day is 90 minutes. Day 26 opens with an eight-minute context bridge: enslaved people, freedom, and why a school was possible for him after 1865. Day 27 marks first-person lines. Day 28 holds no teaching. Day 29 repairs the explanation and sets a goal grounded in two records of the child's own work.
+Use the eight-minute context bridge before the retelling. Hear six different word records daily on days 26 through 30, one minute per reader. Keep the cap panel for day 28. Group from the record on day 29.
+
+Teaching days have a 60-minute Unit and 30-minute Skills block. Start each with a visible recall. In Together check all 30 marks before the next step. Model again on a mismatch and scan the retry. Each child works alone and submits both exits. The Skills box is on the student page. Hide it until dictation. The key gives both spellings, the split and the meaning. Use the last exits and fresh reads to reset groups weekly. Count heard partners as talk only.
+
+Use the plain weekly passage for pairs and the marked copy for the model. Each partner reads three times with one comment per turn. Teach the ten-minute group across paired and individual work. Return Skills boxes during the last two group minutes. Keep three fresh one-minute reads plus two minutes for changes. Separate supported and independent evidence.
 
 ## The ideas, at an adult's level
 
@@ -33,3 +37,9 @@ Each day is 90 minutes. Day 26 opens with an eight-minute context bridge: enslav
 ## Marking
 
 Same scale: shown, shown with help, not yet seen. Day 28 is a check day, scored from the panel only. The cap panel is kept out of all teaching.
+
+## Exit records
+
+On days 26 and 29, print each Unit ticket on one side. Read the second prompt from the teacher card after students turn the ticket over. Check both sides against the two key entries.
+
+Use the daily key and note help separately. Keep cards hidden until their part. Allow 30 times 30 seconds after class per short written ticket and 30 times 20 seconds per Skills box. For a longer assessment allow four minutes per child outside class.

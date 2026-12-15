@@ -30,4 +30,6 @@ Class ______________________
 
 What we would change: ______________________
 
-Jobs: make a panel, say a line, hold the card, keep the record. Each child circles the picture of the job they did on their own job strip (the day 36 exit card).
+Day 36 jobs are on individual exit strips.
+
+Day 42. Count the replies, including zero. Check the totals against the slips.

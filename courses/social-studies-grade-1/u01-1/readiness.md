@@ -11,7 +11,7 @@ check: readiness
 
 ## Student
 
-For the teacher. These are three looks, not a test. Children do not read: say each prompt aloud. Note what each child does on the record sheet; give no score. R1 is heard on day 1, R2 on day 3 and R3 on day 6, each during the day's retrieval.
+For the teacher. These are three looks, not a test. Children do not read: say each prompt aloud. Note what each child does on the record sheet; give no score. In the Warm-up scan every response. On day 1 look for a wonder with a picture clue after the mural hook. On day 3 watch for a reason in the tray mime. On day 6 watch for the messenger's result. Record any words heard separately.
 
 ## Items
 

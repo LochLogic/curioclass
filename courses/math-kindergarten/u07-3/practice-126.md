@@ -5,6 +5,7 @@ unit: 7.3
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. After the card check, handle one model at a time and correct the picture label alone.
 ---
 # Practice 126
 

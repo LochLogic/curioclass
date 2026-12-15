@@ -5,15 +5,48 @@ unit: 2.9
 version: draft, not yet taught
 credit: ours
 ---
-# Sentence card (days 70 and 71)
+# Revision and sentence work
 
-The child's card about the day 69 text, with six prompts and ruled lines, read aloud one at a time.
+Name ___________________     Day 70
 
-1. Write one simple sentence about Jo.
-2. Make your simple sentence longer with a detail.
-3. Say your longer sentence again with the parts in a different order.
-4. Write one compound sentence about Jo.
-5. Make your compound sentence longer with a detail.
-6. Say your longer compound sentence again with its two parts swapped.
+Do the first task on your own story.
 
-Phrase strips are available. Keep the card out of teaching.
+## 1
+
+Use the feedback and the suggestion to revise your story.
+
+## 2
+
+Write one simple sentence about Jo.
+
+______________________________
+
+## 3
+
+Make your simple sentence longer with a detail.
+
+______________________________
+
+## 4
+
+Write your longer sentence again with the parts in a different order.
+
+______________________________
+
+## 5
+
+Write one compound sentence about Jo.
+
+______________________________
+
+## 6
+
+Make your compound sentence longer with a detail.
+
+______________________________
+
+## 7
+
+Write your longer compound sentence again with its two parts swapped.
+
+______________________________

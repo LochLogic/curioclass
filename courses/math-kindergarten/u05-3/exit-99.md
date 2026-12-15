@@ -6,7 +6,7 @@ stretch: 5
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read aloud. Invented for practice. There are ten counters in all. Some are under the cover. Read every label and card before asking the printed question. Give this half slip once.
+teacher_note: Read aloud. Invented for practice. There are ten counters in all. Some are under the cover. Read every label and card before asking the printed question. Give this half slip once to all thirty. Each marks alone or directs marks. Record the six private samples separately.
 ---
 # Counter cover · 99 · Invented for practice.
 

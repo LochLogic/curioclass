@@ -7,7 +7,7 @@ credit: ours
 ---
 # Three ways of deciding (day 37)
 
-Invented for practice. Print "invented for practice" on every card.
+Invented for practice. Print "invented for practice" on every card. Underline who talks. Circle who decides. Fill the chart by yourself.
 
 **Card 1.** The children in Room 3 talk about names for their class plant. Then every child votes for one name.
 

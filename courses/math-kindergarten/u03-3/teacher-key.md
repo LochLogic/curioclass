@@ -10,13 +10,15 @@ credit: All ours.
 
 Read every student prompt aloud. Use shown, shown with help, not yet seen. An unheard name or explanation remains not yet seen, even if paper is correct. Record motor or communication access separately from mathematical help. Never print these answers on a child card.
 
+Check every response in Together before moving on. Collect one independent exit per child. Judge the visible response separately from any words or methods actually observed. Use the next teaching Warm-up for one priority repair. Day 62 exits wait for day 64 Centers.
+
 ## s03-X53, day 53
 
 Show one thing about this toy we could measure.
 
 Answer: One of length, height, weight or how much the open wagon body holds, indicated on the toy picture.
 
-Look for: Every child marks one attribute on the reserved paper toy wagon. Hear six descriptions. Accept an end-to-end length mark, upward height mark, lifting gesture or marked inside capacity. No second attribute or choice is required. | Shape: Propose one measurable attribute of the new wagon; practice corrects one supplied attribute at a time on a different carton.
+Look for: Every child marks one attribute on the reserved paper toy wagon. Scan every mark. Accept an end-to-end length mark, upward height mark, lifting gesture or marked inside capacity. No second attribute or choice is required. | Shape: Propose one measurable attribute of the new wagon; practice corrects one supplied attribute at a time on a different carton.
 
 Samples: Shown: end-to-end mark with How long. | Not yet seen: only big with no identified attribute (F); color alone is L.
 
@@ -36,7 +38,7 @@ How do these objects compare in weight?
 
 Answer: Small star envelope heavier, large ring envelope lighter, after hefting and swapping hands.
 
-Look for: Twelve pairs take separate turns concurrently. Observe the other three pairs in six private turns. Mark the heavier envelope after hefting and swapping. Score the decision separately from the observed method. | Shape: Independent fresh heft comparison on paper; practice guided handling/correction of supplied claims on different cartons.
+Look for: All fifteen pairs work concurrently, one private lift and swap per child. Mark the heavier envelope after hefting and swapping. Score the decision separately from the observed method. | Shape: Independent fresh heft comparison on paper; practice guided handling/correction of supplied claims on different cartons.
 
 Samples: Shown: Small star envelope heavier, large ring envelope lighter, after hefting and swapping hands. | Not yet seen: Large ring envelope must be heavier because bigger. (H).
 
@@ -46,7 +48,7 @@ Which container holds more?
 
 Answer: Low wide bowl holds more; water left in bowl when tall narrow pot reaches rim.
 
-Look for: One volunteer directs the adult pour from full bowl to empty pot over a tray. Stop at the rim. All mark remaining water in the source. Hear six. Defer without real vessels. | Shape: Judge actual transfer with liquid left in source; practice different supplied spare-destination-space diagram, never this direction or winner selection.
+Look for: One volunteer directs the adult pour from full bowl to empty pot over a tray. Stop at the rim. All mark remaining water in the source. Collect every mark. Defer without real vessels. | Shape: Judge actual transfer with liquid left in source; practice different supplied spare-destination-space diagram, never this direction or winner selection.
 
 Samples: Shown: Low wide bowl holds more; water left in bowl when tall narrow pot reaches rim. | Not yet seen: Tall pot holds more because taller. (I).
 

@@ -7,4 +7,8 @@ credit: ours
 ---
 # Partner suggestion strip (days 64 and 70)
 
-A paper strip each child keeps with their draft, printed: "My partner suggests: Explain why ______." The partner writes one thing to explain, in a few words. The child decides whether to use it.
+My partner suggests I explain ______
+
+This would help because ______
+
+I decided to ______

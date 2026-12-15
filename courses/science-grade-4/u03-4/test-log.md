@@ -11,7 +11,7 @@ item_ids: s03-P51-log
 
 Name: __________ Date: __________ Team: __________
 
-Condition: quiet / conversation   System: __________
+Condition: quiet   System: __________
 
 Receiver position: __________ Code-key version: __________
 
@@ -45,6 +45,6 @@ Repeat duration: ____ Original retained: ____
 | Checker | |
 | Recorder | |
 
-Change from quiet, day 52 only: _____________________
+Check both entries in each pair before filing.
 
 Missing evidence or limits: ________________________

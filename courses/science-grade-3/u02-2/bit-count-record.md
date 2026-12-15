@@ -18,11 +18,11 @@ Name ____________ Same comb, same cloth, 20 strokes, ten bits, 5 seconds.
 
 Count whole bits lifted or clinging. Write "none seen" if none.
 
-Draw the comb, the bits and the arrow at 1 cm.
+On your own, draw the comb, a bit and the arrow at each gap below. Label both rubbed.
 
-| 1 cm |
-|---|
-| |
-| |
+| 1 cm | 6 cm |
+|---|---|
+| | |
+| | |
 
 When the comb was closer, ____________ because I saw ____________.

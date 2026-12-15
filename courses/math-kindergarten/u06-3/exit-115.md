@@ -6,6 +6,7 @@ stretch: 6
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Exit ticket. Every child marks privately. Keep the cut strip. Demonstrate the move and have everyone draw the moved shell before reading. Sample talk during the six marking minutes. Record only words heard.
 ---
 # Day 115
 

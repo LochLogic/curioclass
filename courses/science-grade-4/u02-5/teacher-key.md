@@ -8,7 +8,9 @@ credit: ours
 
 # Section 2.5 private keys
 
-TEACHER ONLY. Read privately in Before class. Keep these keys off child desks and displays.
+TEACHER ONLY. Keep answers private.
+
+Days 36 and 37 are independent checks without teaching or separate tickets. On day 38 check each private evidence location before grouping. Collect one written change with evidence from everyone. Revisit the matching evidence and check again before releasing the class.
 
 One assessment scale totals 28 points: observations 8, generator 6, portfolio 4, resource model 10. Score once after day 38. Supplied records support accounts only; absent live observations or personal implementation stay missing.
 
@@ -82,3 +84,22 @@ Two points: cite the matching failure evidence; propose a feasible change within
 
 Wrong D: My preferred change needs no retest.
 
+
+## Day 38 parallel cases
+
+Keep claims on the strips and these look-fors here. Read the evidence behind each revised claim.
+
+- s02-P38-C. Success needs a stated criterion and limits.
+- s02-P38-D. Comparable original and retest evidence supports improvement.
+- s02-P38-G. Separate supports reduce the competing contact path.
+- s02-P38-H. Compare readings and exposure, rather than appearance alone.
+- s02-P38-A. A source supplies energy that reaches an output.
+- s02-P38-B. A complete path joins both terminals through the load.
+- s02-P38-L. A switch controls a path when it opens a gap.
+- s02-P38-E. Renewal and environmental effects answer different questions.
+- s02-P38-F. One improvement may leave other effects unchanged.
+- s02-P38-I. Natural origins differ from manufactured energy stores.
+- s02-P38-J. Extracting gas depletes a deposit that forms very slowly.
+- s02-P38-K. Burning coal releases air pollutants.
+
+For s02-P38-1 check both revisions and the evidence behind one change. Return feedback with the repair table on day 39. Keep these formative notes off the point record.

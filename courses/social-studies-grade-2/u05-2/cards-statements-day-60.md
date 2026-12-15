@@ -7,7 +7,7 @@ credit: ours
 ---
 # Statement cards, day 60
 
-Six cards for the pairs work. A pair sorts them into two sheets, "Smith decided" and "others decided", then points to the line of the Smith Life card for one: "The Smith Life card says ___." The six are heard. No acting out. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+On your own. Each child sorts them into two sheets, "Smith decided" and "others decided", then points to the line of the Smith Life card for one: "The Smith Life card says ___." Partners compare one supporting line afterward. No acting out. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
 1. Men took Smith far from his family.
 2. Smith saved his coins.

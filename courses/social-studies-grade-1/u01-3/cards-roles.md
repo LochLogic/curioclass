@@ -7,7 +7,7 @@ credit: ours
 ---
 # Bean Row role cards (days 6 and 8)
 
-Pairs hold these on day 6 and the teacher keeps a wall set for day 8. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
+Each child holds a set on day 6 and the teacher keeps a wall set for day 8. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
 
 ## The four role cards
 
@@ -22,4 +22,4 @@ Pairs hold these on day 6 and the teacher keeps a wall set for day 8. Plain blac
 
 ## What would be missing?
 
-On day 6 pairs choose one role card to take away and show the finished row card with that part missing: no order, hard soil, no seeds in the holes or dry seeds. Fifteen pairs work at once; the teacher visits five pairs. Any role that is tied to the row meets. The day 8 question board answer is: Each role helps the goal because ___.
+On day 6 everyone mimes each job on cue. Check against the scene and repeat a missed action. Each child then removes one role alone and draws what is missing: no order, hard soil, no seeds in the holes or dry seeds. Afterward compare the drawing with a partner and cover a different role. Any role that is tied to the row meets. The day 8 question board answer is: Each role helps the goal because ___.

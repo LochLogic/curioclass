@@ -13,7 +13,9 @@ For three days the class reads frog poems and two short tales that explain why a
 
 ## How the days run
 
-Each day is 90 minutes. Day 40 reads the poems and hears one group of five in talk. Day 41 reads the long-tongue tale and maps its events with arrows. Day 42 reads the colorful-frog tale, rehearses reading a stanza with a partner, and ends with each child making a plan card for a tale of their own. Each day ends with a one-ask exit on a made-up card.
+Allow 30 minutes for Skills and 60 for Unit work. On teaching days scan every warm-up, model, then check all boards together. Rebuild a missed step and check again. Check each Skills box separately from the Unit exit. Listen to five volunteers in discussion only. On days 40 and 42 five different children record during reading, three minutes each including changes. Check image, cause and event order before independent writing.
+
+Collect every exit. For speech, prepare alone, then take turns in 15 pairs. Listeners record words and speakers confirm. Mark each part privately. Use one common repair in the next opening and take other needs in a group.
 
 ## The ideas, at an adult's level
 
@@ -23,12 +25,12 @@ Each day is 90 minutes. Day 40 reads the poems and hears one group of five in ta
 
 ## The errors, in plain words
 
-- **C:** Nonliteral language is read as a physical event. Repair: Contrast the literal object with contextual meaning. 5 minutes, next day's opening repair.
-- **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 5 minutes, next day's opening repair.
-- **Y:** A causal relationship is reversed. Repair: Draw a cause-to-result arrow from the source. 5 minutes, next day's opening repair.
-- **B:** A topic replaces a complete central idea. Repair: Join two key events into a complete lesson statement. 5 minutes, next day's opening repair.
-- **O:** Narrative events have an incoherent order. Repair: Order event cards before adding time links. 5 minutes, next day's opening repair.
-- **S:** Writing leaves the intended explanation unclear. Repair: Add the missing explanation for its purpose. 5 minutes, next day's opening repair.
+- **C:** Nonliteral language is read as a physical event. Repair: Contrast the literal object with contextual meaning. 3 minutes at the next teaching opening.
+- **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 3 minutes at the next teaching opening.
+- **Y:** A causal relationship is reversed. Repair: Draw a cause-to-result arrow from the source. 3 minutes at the next teaching opening.
+- **B:** A topic replaces a complete central idea. Repair: Join two key events into a complete lesson statement. 3 minutes at the next teaching opening.
+- **O:** Narrative events have an incoherent order. Repair: Order event cards before adding time links. 3 minutes at the next teaching opening.
+- **S:** Writing leaves the intended explanation unclear. Repair: Add the missing explanation for its purpose. 3 minutes at the next teaching opening.
 
 ## Marking
 

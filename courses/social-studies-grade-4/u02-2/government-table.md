@@ -17,4 +17,4 @@ Name: ____________________
 
 Source for each row: ____________________________________________________
 
-Record each office's function. Keep this table for your report.
+Complete your table alone. Show a partner one cell and its source. Keep the table.

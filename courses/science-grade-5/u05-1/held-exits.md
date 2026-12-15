@@ -9,7 +9,7 @@ credit: All ours.
 
 # Section 5.1: covered independent paper
 
-Keep covered until independent work. Print one day only.
+Keep covered until the exit ticket. Work alone.
 Each record headed invented is invented for practice.
 
 ## Day 85
@@ -27,13 +27,9 @@ Each record headed invented is invented for practice.
 
 ## Day 86
 
-![Supplied record or blank work area](held-profile-86.svg)
-
 [[s05-X86-1]]
 
-[[s05-X86-2]]
-
-_______________________________
+Use the covered profile on your page. Return both pieces.
 
 ## Day 87
 
@@ -48,24 +44,6 @@ ________________________________________________________________
 ## Day 88
 
 [[s05-X88-1]]
-
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
-
-[[s05-X88-2]]
-
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
-
-### Student-page Exit box, not a third ticket item
-
-[[s05-X88-3]]
 
 ________________________________________________________________
 

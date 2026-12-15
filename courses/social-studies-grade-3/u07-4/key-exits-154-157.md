@@ -3,11 +3,14 @@ piece: story
 course: social-studies-grade-3
 unit: 7.4
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Teacher key, exit cards days 154 to 157
 
 Teacher only. Keep apart from cards-exits-154-157.md. The records are folder records; the teacher reads them for the plan's look-fors, not as a key.
+
+Read the fresh card once. Collect every child's individual response. Use the same three marks for each response, shown, shown with help or not yet seen. Keep practice and rehearsal separate.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

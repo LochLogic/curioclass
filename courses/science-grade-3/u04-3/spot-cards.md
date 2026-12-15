@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Each group chooses one public spot from four.
+Show a possible condition first. Then choose one public spot together.
 
 - Spot A: the edge of the grass by the fence.
 - Spot B: the base of a tree.

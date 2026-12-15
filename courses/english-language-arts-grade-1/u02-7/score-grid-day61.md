@@ -7,9 +7,14 @@ credit: ours
 ---
 # Day 61 oral rotation score grid
 
-One row per child, kept by the teacher, hand-drawn if need be.
+Keep one row per child. Use shown, shown with help or not yet seen for each component. Leave unobserved components blank. Transfer only kept notebook and revised discussion evidence. Give pictured feedback for day 62.
 
-| Child | RI.1.3 point | W.1.8 answer | Detail | Idea and a feeling | Whole sentence | Waits, links, asks, answers |
-| --- | --- | --- | --- | --- | --- | --- |
+| Name | Sun connection | Moon connection | Notebook | Two sources | Drawing | Detail | Idea and feeling | Sentence |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |
 
-Mark each cell shown, shown with help or not yet seen, separately for the detail, the idea and feeling, and the sentence. Six groups of five children, four minutes each. A scribe may write one label on request. The marks are used on day 62 to choose the repair and to give each child pictured, spoken feedback on the one component not yet seen.
+| Name | Wait W | Link X | Ask Y | Answer Z | Feedback | Retry and date |
+|---|---|---|---|---|---|---|
+| | | | | | | |
+
+Use six groups of five for the oral portion. Each child has 36 seconds for the description and 12 for the whole sentence, marks included. That uses 24 minutes. Collect both connection marks from everyone on paper.

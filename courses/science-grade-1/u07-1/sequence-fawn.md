@@ -13,4 +13,4 @@ Three frames, no words, one packet for each group of five. Plain black line draw
 2. **Frame 2.** A wide meadow. The fawn is a small shape in the grass, still. The adult is far off, head down.
 3. **Frame 3.** The adult is back beside the fawn, which is standing, its head under the adult.
 
-Children point to one link and say which shows it, the words or the picture. The frames show the fawn lying down, the adult far away, and the adult back. They cannot show that the fawn is quiet, or why lying still helps. Those are things only the words tell.
+In Together everyone signals words, picture or both. Check each response against all three frames. On day 59 use only frame 1 in the sort. The frames show the fawn lying down, the adult far away, and the adult back. They cannot show that the fawn is quiet, or why lying still helps. Those are things only the words tell.

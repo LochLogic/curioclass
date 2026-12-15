@@ -7,7 +7,7 @@ credit: ours
 ---
 # Note strips, heading cards and planning frame (day 20)
 
-## Ten note strips for pairs (cut apart)
+## Ten note strips for each writer (cut apart)
 
 One fact each, taken from the two articles. The strips come already in two piles, and two strips are in the wrong pile.
 
@@ -23,11 +23,10 @@ Pile two:
 
 5. They rode out again each week.
 6. The program began in hard times.
-8. Roads were one of those projects.
+8. One project brought books to readers in the mountains of Kentucky.
 9. By 1939 there were 30 pack horse libraries.
 10. The state library office helped to run them.
 
-For the teacher (do not print): strips 7 and 5 are in the wrong pile. Strips 1 to 5 are How the carriers worked. Strips 6 to 10 are How the libraries began and grew.
 
 ## Four heading cards (cut apart)
 
@@ -40,14 +39,14 @@ For the teacher (do not print): strips 7 and 5 are in the wrong pile. Strips 1 t
 
 Plan A, the eight notes in the order they came:
 
-1. Few roads reach the villages.
-2. People can borrow books.
-3. The boats have flat bottoms.
-4. People read for pleasure.
-5. Boats are the best way to travel all year.
-6. People look up facts in reference books.
-7. The boats cross shallow rivers and flooded land.
-8. Solar panels on the roofs make electricity for lights and computers.
+1. Rain can leave roads under water.
+2. Readers can borrow school books.
+3. The boats have flat floors.
+4. Readers can read stories on board.
+5. A library can still reach a village by boat.
+6. Readers can consult a computer to look up facts about farming.
+7. The boats glide through shallow water.
+8. Solar panels turn sunlight into electricity to run the computers.
 
 Plan B, the same eight notes in two groups:
 

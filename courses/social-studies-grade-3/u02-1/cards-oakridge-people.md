@@ -16,4 +16,4 @@ Invented for practice. Print "invented for practice" on every card. Six picture 
 5. A bird watcher sitting by the water.
 6. A child learning to ride a bike.
 
-Each pair picks one card and finishes: "A pond rule matters to this person because ___."
+Choose one card by yourself. Write the need on your page. Compare with a partner afterward.

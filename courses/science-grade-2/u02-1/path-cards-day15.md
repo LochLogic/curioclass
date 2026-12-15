@@ -8,13 +8,13 @@ credit: ours
 
 # The path again, and a fan tray (day 15)
 
-Three path picture cards with three caption cards, then one fan-tray card. Read each caption aloud. Print "invented for practice" beneath each card.
+Three path picture cards with two caption cards, then one fan-tray card. Read each caption aloud. Print "invented for practice" beneath each card.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no people.
 
 ## Path cards
 
-The class sorts the evidence into fast and slow, two sources each, and does not yet say how to stop the loss.
+Start with the class chart. Everyone shows an arrow for each speed before revising a personal model.
 
 **Picture older:** The lower part of the path, with grass on both sides and a flat narrow strip of path.
 

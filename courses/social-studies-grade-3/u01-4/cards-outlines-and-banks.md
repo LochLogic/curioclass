@@ -5,8 +5,12 @@ unit: 1.4
 version: draft, not yet taught
 credit: ours
 ---
-# Outlines and name banks (days 12 and 13, teaching)
+# Outlines and name banks
 
-Invented for practice. Day 12 teaching: an outline of New England with Massachusetts marked, and a worked example: Massachusetts touches New Hampshire, Vermont, New York, Connecticut and Rhode Island. Pairs find the states that touch our own state on an outline of our region.
+Day 12. Use a New England outline. Mark each state as the class walks the borders.
+Then label a separate outline of our region alone. Use a bank of its states only.
+Count against the key before trading maps.
 
-Day 13 teaching: an outline of our region and an outline of another region (the Southeast, or the Midwest if ours is the Southeast; never the Southwest, which is the exit's), each with a plain bank of that region's states only. Pairs label each outline from the bank with the key's list beside them.
+Day 13. Label our region and a second region on your own.
+Use the Midwest, or the Northeast if ours is the Midwest.
+Each practice bank holds only that region's states. Use the key to check your count.

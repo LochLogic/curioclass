@@ -5,6 +5,7 @@ unit: 3.5
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use the table for reference on day 55. Use day 56 for the draft. Check the first marked sentence together. Allow sixteen minutes alone before the partner audit.
 ---
 # My evidence and writing pages
 
@@ -37,4 +38,5 @@ Paragraph 2: ______________________________________________________________
 
 __________________________________________________________________________
 
-Each partner takes one 45-second turn in parallel pairs.
+Mark the first trouble spot together. Repair both paragraphs on your own.
+Then share the claim with a partner. Check one link against its source.

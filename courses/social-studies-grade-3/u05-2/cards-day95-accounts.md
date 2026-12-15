@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 95 cards: an account beside a nation
 
-Read each card aloud once. Children underline two details on each. The exit lines are not here; they are held back in cards-exits-93-96.md.
+Read each card aloud once. Give each child both passages. Scan a marked detail from each before the independent comparison. The exit lines are not here; they are held back in cards-exits-93-96.md.
 
 ## Repair (B from day 94): a fresh route, made up
 

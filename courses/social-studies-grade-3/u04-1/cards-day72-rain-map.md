@@ -7,7 +7,7 @@ credit: ours
 ---
 # Rain Map, made up, for practice
 
-Four places on a made-up map. Look at the pictures next to each name.
+Use your own copy. Mark your pair and clue on your page. Look at the pictures next to each name.
 
 ```
    Bay Town        Cape Point        Dune Flat        Dry Hill

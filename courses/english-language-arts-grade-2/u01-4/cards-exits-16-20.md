@@ -5,20 +5,19 @@ unit: 1.4
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards and retry cards, days 16 to 20
+# Exit prompts, section 1.4
 
-Say aloud each time: "This card is made up for practice." Print "invented for practice" at the foot of every card. You read each card twice, then ask the one question. Answers and wrong answers are in items.csv. Day 18 and 19 have no exit; the cold passage "School Reading Partners" and the paragraph are the check.
+Teacher copy. Keep covered until the ticket. Use one prompt per child. For a paper ticket, read the source and prompt, then collect an independent answer from everyone before comparison. For reading aloud, use 15 pairs in two waves. All readers signal the pauses while reading. Listeners flag missed words. Record peer evidence apart from teacher observations. For retries, use only the assigned branch and collect every individual response. The teacher key gives the look-fors. Never print the answer on a child’s copy.
 
-- **Day 16 (s01-X16).** "Pupils keep their drawing books in a cubby. A cubby is a small open space with a shelf for one person's things. Each cubby has a name card." Ask: "Tell me what a cubby is, using the card."
-- **Day 17 (s01-X17).** "The job board lists names. It names who wipes the tables each day. Pupils check it every morning." Ask: "These facts have no first sentence. Say a first sentence that tells what the paragraph explains."
-- **Day 20, a child with no recorded letter (s01-X20).** Draft: "Pupils save used envelopes in a box. They draw on the blank backs." Printed feedback: "End by explaining what saving the envelopes helps pupils do." Ask: "Say an ending for the draft so that a listener understands."
-
-## Day 20 retry card, by recorded letter (D, F or G)
-
-Letter A has no card: reread aloud twice the 02-b paragraph that begins "One school in the town" and ask (s01-X20av2): "What do children earn when they come?"
-
-Card: "Pupils hang aprons on pegs. A peg is a small hook. Each apron has its own peg." Read it twice.
-
-- **D (s01-X20d).** Ask: "Say a first sentence that tells what a paragraph about this card explains."
-- **F (s01-X20f).** Ask: "Tell me what a peg is, using the card."
-- **G (s01-X20g).** Ask: "Say an ending that follows from these facts."
+- **Day 16 (s01-X16).** This card is invented for practice. Read aloud twice: "Pupils keep their drawing books in a cubby. A cubby is a small open space with a shelf for one person's things. Each cubby has a name card." Say: "Tell me what a cubby is, using the card."
+- **Foundations 16 (s01-XF16).** Dictate twice: “The lid is tight.” Repeat “tight.” Each child spells it alone with letter cards. Collect every strip. Key: tight. Mark Q for a missed spelling pattern.
+- **Day 17 (s01-X17).** This card is invented for practice. Read aloud twice: "The job board lists names. It names who wipes the tables each day. Pupils check it every morning." Say: "These facts have no first sentence. Say a first sentence that tells what the paragraph explains."
+- **Foundations 17 (s01-XF17).** Dictate twice: “The baby can cry.” Repeat “cry.” Each child spells it alone with letter cards. Collect every strip. Key: cry. Mark Q for a missed spelling pattern.
+- **Foundations 18 (s01-XF18).** Dictate twice: “Watch the bird fly.” Repeat “fly.” Each child spells it alone with letter cards. Collect every strip. Key: fly. Mark Q for a missed spelling pattern.
+- **Foundations 19 (s01-XF19).** Dictate twice: “The moon is bright.” Repeat “bright.” Each child spells it alone with letter cards. Collect every strip. Key: bright. Mark Q for a missed spelling pattern.
+- **Day 20 (s01-X20).** This card is invented for practice. For a child with no recorded letter. Read aloud twice: "Pupils save used envelopes in a box. They draw on the blank backs." Printed feedback: "End by explaining what saving the envelopes helps pupils do." Say: "Say an ending for the draft so that a listener understands."
+- **Day 20 (s01-X20av2).** For a child whose recorded letter is A. Reread aloud twice the 02-b paragraph that begins "One school in the town." Say: "What do children earn when they come?"
+- **Day 20 (s01-X20d).** This card is invented for practice. For a child whose recorded letter is D. Read aloud twice: "Pupils hang aprons on pegs. A peg is a small hook. Each apron has its own peg." Say: "Say a first sentence that tells what a paragraph about this card explains."
+- **Day 20 (s01-X20f).** This card is invented for practice. For a child whose recorded letter is F. Read aloud twice: "Pupils hang aprons on pegs. A peg is a small hook. Each apron has its own peg." Say: "Tell me what a peg is, using the card."
+- **Day 20 (s01-X20g).** This card is invented for practice. For a child whose recorded letter is G. Read aloud twice: "Pupils hang aprons on pegs. A peg is a small hook. Each apron has its own peg." Say: "Say an ending that follows from these facts."
+- **Foundations 20 (s01-XF20).** Dictate twice: “The box is on my right.” Repeat “right.” Each child spells it alone with letter cards. Collect every strip. Key: right. Mark Q for a missed spelling pattern.

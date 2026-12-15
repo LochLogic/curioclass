@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 2.5
 version: draft, not yet taught
@@ -7,7 +8,7 @@ credit: ours
 ---
 # Teacher key, exit cards days 41 to 43
 
-Teacher only. Keep apart from the exit cards (cards-exits-41-43.md); never hand to children.
+Teacher only. Use a quarter slip on day 41. Days 42 and 43 use half slips plus the third response in the Exit box. Check every child's response to every part after class. Use the main error for the scheduled repair and the other misses for small groups. Keep apart from the exit cards (cards-exits-41-43.md); never hand to children.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

@@ -7,14 +7,16 @@ credit: ours
 ---
 # Display sheet (the paper twin of the offline display)
 
-One prepared offline page with a name box and four boxes, for a child to direct an adult to fill. No account, no network, no upload.
+My display plan
 
-**My name:** [box]
+**My plan:** ____________________
 
-**My claim:** [box]
+**My claim:** ____________________
 
-**Fact 1:** [box]    **Fact 2:** [box]
+**Fact 1:** ____________________  Source: ____________
+
+**Fact 2:** ____________________  Source: ____________
 
 **Where they came from (label):** [box]
 
-A child says each box; the adult enters the words; the child checks the screen and says "right" or points to one thing to change.
+I say each part. I point to my words on the screen. I say "right" or show a change.

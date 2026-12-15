@@ -23,4 +23,4 @@ Six picture cards on one ladder, left to right. No numbers are printed anywhere.
 
 ## What the bar means
 
-A taller bar means more hunts end in food. The bars rise up to four wolves, then stay level. Read it as a pattern, not as a count.
+A taller bar means a better chance of getting food. Look for the pattern. These steps are not counts.

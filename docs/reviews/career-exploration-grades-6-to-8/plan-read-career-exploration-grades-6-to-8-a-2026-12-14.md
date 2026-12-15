@@ -82,3 +82,38 @@ The supplied plans support a private invented-learner path, individual paper evi
 
 - [April 2024 guidelines](https://ncda.org/aws/NCDA/asset_manager/get_file/896607), s01.md:189 and u01-1.md:305. The unit carries a browser check for the learner indicators and uses the repository wording.
 - [Virginia census table 7](https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1%2C_Chapter_2_County_Level/Virginia/st51_2_007_007.pdf), s04.md:175 and u04-1.md:144. Verify the 2022 hired-worker counts of 251 for Chesapeake City and 451 for Accomack County. Use the invented openings until verified.
+
+## Fixes applied (2026-12-14)
+
+1. Applied. Day 10 now uses printed directions, independent sampling retries and staggered checks during partner verification. The teacher observes each operator.
+2. Applied. On both shorter paths each grid has a contrast before the written cue and time for correction. The nine-meeting E19 retry supplies the day 20 contrast.
+3. Applied. Day 11 keeps the required silent school recall on seat choice, retrieves steps on a picnic and leaves the project account for E11. Solo work stays on job order.
+4. Applied. Q7 now prints one trace question in s01 that requires the flaw, underlying survey and area table. The section points to that prompt.
+5. Applied. Unit plan s04 and the section name geography and uncertainty in 3b. The marks stay separate.
+6. Applied. E18 now requires a named classification justified by the specialized controls in both settings.
+7. Applied. E6 now asks how a particular current source prevents a planning mistake.
+8. Applied. Day 42 matches supplied design proposals to a mixed bank after diagnosing a mismatch. Only E42 generates four independent options and results.
+9. Applied. Day 35 contrasts employer training without classes with the electrician model. Profiles close before a different carpenter’s agreement in E35.
+10. Applied. The E17 return contrasts software and network tasks. Day 20 uses order summaries. Filing returns after E20.
+11. Applied. E5 now requires one school maze trial linking two unfamiliar briefs to distinct named clusters.
+12. Applied. Unit plan s03 and item 8 leave route names blank. Weekly supervised work with coursework and four college semesters support the matches to algebra and lab science.
+13. Applied. E12 offers two feedback times and requires a change supported by timing and the learner’s priority.
+14. Applied. Day 9 contrasts dates before the four-source ranking. E9 alone tests poll coverage.
+15. Applied. E54 now calls for one named job in action on the blocked path.
+16. Applied. The E register includes day 9. The E8 return checks study and date before a single corrected citation, including on the fold.
+17. Applied. The E11 slip specifies a class project. Unit plan s01 and the section reserve joining an activity for Q8 and Q9 with the same learner.
+18. Applied. E4, E9 and E14 each request one connected response with the existing evidence.
+19. Applied. The E7 return distinguishes observation from printing on single slips. Partners check original data before E8 combines reports.
+20. Applied. Both E13 jobs involve sound and fit the calendar. Either earns credit with the task difference and training trade-off.
+21. Applied. Unit plan s02 and the section use one owner trade-off in Q5. Both control and risk remain required.
+22. Applied. E22 labels the role signature and uses the role record for participation. E23 calls for a single break-even judgment.
+23. Applied. E26 uses unordered records and shift strips. The timed trace must show the full shared hour.
+24. Applied. E28 distinguishes repeat visits from avoidable trips and allows necessary returns.
+25. Applied. Unit plan s02 supplies a two-period count strip for subtraction. Day 18 keeps the earlier study for geography and date.
+26. Applied. Unit plan s03 and E40 supply receiving hours, duration and busy interval. The learner proposes a feasible change and benefit.
+27. Applied. The short path keeps E31 and E32 at desks for immediate retries. Written cues arrive at setup on 34 without taking readiness time.
+28. Applied. E48 files one dated, sourced roster entry. E50 uses one calendar with the cutoff beside the last circle.
+29. Applied. E49 and its day 50 return now use a seed depot loading shift, booking deadline and arrival time. Renamed the ledger case.
+30. Applied. Day 51 distributes parallel cards privately on all paths. Shared reading uses common inspections and both versions retain task, training and conditions.
+31. Applied. Unit plan s04 and the section supply a fresh March and April kWh table for the repair and keep the job card separate.
+32. Applied. Folded 51 includes an individual interest-driven proposal. Day 53 names the Energy and outlook drafts for written return on 56.

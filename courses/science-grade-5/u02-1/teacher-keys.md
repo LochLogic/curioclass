@@ -8,7 +8,7 @@ credit: All ours.
 
 # Teacher answer keys
 
-Teacher only. Keep covered until all responses are collected.
+Teacher only. Collect a separate paper from every child before using these keys. Use stated errors to plan the next Warm-up and small group.
 
 ## s02-X18
 
@@ -22,9 +22,9 @@ Does not yet: Equal weights prove soil supplied the growth
 
 ## s02-X19
 
-No. New leaves could use stored cutting matter. Compare initial/final dry whole-cutting weights using matched samples because drying is destructive. Even gain does not separate air from water.
+No. New leaves can use material already in the cutting. Compare whole-cutting weights before and after under comparable water content. Matched samples dried initially and finally provide stronger evidence because drying destroys a sample. A fresh-weight comparison needs a water-content caveat. Neither comparison alone separates air and water inputs.
 
-Look for: does not infer chief source from new leaves | proposes matched initial/final dry whole-cutting weights
+Look for: does not infer the chief source from new leaves | proposes before/after whole-cutting weighing with comparable water content; accept matched dry samples or a qualified fresh-weight comparison
 
 Meets: No. Old cutting material could become leaves. Matched samples dried before and after growth could test whole-cutting gain.
 
@@ -89,4 +89,3 @@ Formative record: shown, shown with help, not yet seen. A blank stays blank. Ini
 - Mostly soil (A): The stated claim conflicts with the record or the taught matter/energy distinction.
 - Light becomes material (D): The stated claim conflicts with the record or the taught matter/energy distinction.
 - Minerals are unnecessary (C): The stated claim conflicts with the record or the taught matter/energy distinction.
-

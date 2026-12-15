@@ -38,7 +38,7 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## Path-edge cards (steady, yet changed)
 
-Three cards, printed apart and shuffled. Each shows one spot at the top of the path edge, drawn from above, and a short caption. Children order them by the caption words, not by any date.
+Three cards, printed apart and shuffled. Each shows one spot at the top of the path edge, drawn from above, and a short caption. Read the captions. Check each child’s order before they draw the difference alone.
 
 **Card 1:** Grass grows right up to a narrow flat strip. Caption: At the start of term. The grass touches the strip.
 

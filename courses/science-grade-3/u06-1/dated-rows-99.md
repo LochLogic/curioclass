@@ -30,4 +30,4 @@ Fill one row for each day. Leave a box blank when no one wrote it. A blank box m
 | | | | | |
 | | | | | |
 
-Turn over for the next 15 days.
+Use a second copy for days 16 to 30.

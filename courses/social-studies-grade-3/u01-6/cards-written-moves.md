@@ -7,7 +7,7 @@ credit: ours
 ---
 # Written move cards (day 24)
 
-For the groups not with the teacher. One card for each of the error letters. Each says what a wrong idea is and what to do.
+Work at your table. Mark your correction and reason. Try another detail alone, then put this card away before the fresh redo. One card for each of the error letters. Each says what a wrong idea is and what to do.
 
 - A: continent, ocean and hemisphere are three kinds of words. Check which kind the question asks for.
 - B: a color gives a symbol no meaning. Read the legend.
@@ -17,7 +17,7 @@ For the groups not with the teacher. One card for each of the error letters. Eac
 - F: a region holds states; a state is one place; a river is a landform. Say which you are naming.
 - G: what you can see does not prove more than the source says. Say what the source shows.
 - H: a name or title is not the reason. Say what the person did.
-- I: blank land on a map was not empty. Say the map does not show it.
+- I: a blank on the map does not prove the land was empty. Say the map does not show it.
 - J: some disagreements can be checked. Ask what each reading could be checked against.
 - K: a claim needs a detail from a source. Add one.
 - L: a grid cell is letter first, then number.

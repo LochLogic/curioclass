@@ -9,11 +9,15 @@ credit: ours
 
 ## What the section does
 
-For four days the class reads *The Boat Book Day*, an invented picture-book story about a girl whose library comes by boat. Children ask and answer questions with the words and the pictures, learn the five moves of prepared partner talk, take the start-of-year screens, and begin a reading log. The question for the unit, how do people get the books they want, stays on the wall.
+For four days the class reads *The Boat Book Day*, an invented picture-book story about a girl whose library comes by boat. Children ask and answer questions with the words and the pictures, learn the five moves of prepared partner talk, take the start-of-year screens, and begin a reading log. The question for the unit, how do people get past what keeps them from books and school, stays on the wall.
 
 ## How the days run
 
-Each day is 90 minutes. Day 1 teaches prepared talk and the words-and-picture table. Days 2 and 3 hold the screens: the long-word card, the spelling screen, one oral reading and one short writing sample. They place children in groups; they are never graded. Day 4 teaches choosing a book by its purpose and starts the log. Every day ends with one exit, one ask on a new case.
+On days 2 and 3 hear 17 and 13 long-word cards. On days 3, 4 and 5 hear 8, 6 and 16 oral samples. Keep placement private. Start the reading log on day 4.
+
+Teaching days have a 60-minute Unit and 30-minute Skills block. Start each with a visible recall. In Together check all 30 marks before the next step. Model again on a mismatch and scan the retry. Each child works alone and submits both exits. The Skills box is on the student page. Hide it until dictation. The key gives both spellings, the split and the meaning. Use the last exits and fresh reads to reset groups weekly. Count heard partners as talk only.
+
+Use the plain weekly passage for pairs and the marked copy for the model. Each partner reads three times with one comment per turn. Teach the ten-minute group across paired and individual work. Return Skills boxes during the last two group minutes. Keep three fresh one-minute reads plus two minutes for changes. Separate supported and independent evidence.
 
 ## The ideas, at an adult's level
 
@@ -33,3 +37,7 @@ Each day is 90 minutes. Day 1 teaches prepared talk and the words-and-picture ta
 ## Marking
 
 One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet, dated. Exits and screens are unscored.
+
+## Exit records
+
+Use the daily key and note help separately. Keep cards hidden until their part. Allow 30 times 30 seconds after class per short written ticket and 30 times 20 seconds per Skills box. For a longer assessment allow four minutes per child outside class.

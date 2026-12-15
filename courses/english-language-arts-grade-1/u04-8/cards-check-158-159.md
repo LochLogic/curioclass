@@ -7,7 +7,20 @@ credit: ours
 ---
 # Days 158 and 159 check cards (teacher only, unseen until the day)
 
-Say each time: "These cards are made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings, no shading. Keep the cards covered; collect every card after each child. Day 158 uses the first set (children 1 to 15 of the hearing order), day 159 the second set (children 16 to 30). Each child reads one of three passages by rotation: children 1, 4, 7, 10, 13 read prose; 2, 5, 8, 11, 14 read the poem; 3, 6, 9, 12, 15 read the information. The words use only patterns taught by cycle 25 (short and long vowel teams, igh and ie, ar, or, er, ir, ur, silent-e, two-syllable words by part) and the mapped words the, a, is, has, this, look, like, and, said, see, says, she, would, about, good, very, only, after, little, every, have, come.
+These checks are invented for practice. Keep this master and the key private. Copy only the titles, passages and word lists onto separate large cards. Sketch each picture from its description. Use a new line at each slash. Cover all but the current card. Seat the reader out of earshot. Put the cards away before the next turn. Supply no picture cues for the word lists.
+
+Use places 1 to 15 on day 158 and 16 to 30 on day 159. Within each half, repeat prose, poem, information five times. Three successive sets of five take the oral turns. Cycle first, middle and last in each group, starting again at first for seat four. Every child has one turn for sounds, one for dictation and one reading appointment across the two days. Give the second day's topic tasks to all thirty.
+
+### Hearing order list and course record
+
+Make thirty copies of this strip or rule thirty rows on paper. Write the date, place and name privately. Use 2 for shown, 1 for shown with help and 0 for not yet seen after an attempt. Leave missing evidence blank. Add the error letter from the key. Keep the strip with the unit record.
+
+- Name ____ Place ____ Day ____ Passage ____ Support ____
+- Reading in order: a ____ b ____ d ____ c ____ e ____ f ____ g ____
+- Sounds: h ____ i ____ j ____ k ____ Dictation: l ____ m ____ n ____
+- Topic day 159: a ___ b ___ c ___ d ___ e ___ f ___ g ___ h ___ i ___ j ___
+- Prior evidence and dates ____ Missing ____ Error ____ Move ____
+- Day 160 card ____ Retry ____ Help ____ Next step ____
 
 ## Day 158 reading passages
 
@@ -27,10 +40,10 @@ Say each time: "These cards are made up for practice." Print "invented for pract
 
 - Long or short vowel, children hold up the long card or the short card: beet, stub, thigh, trot, groan.
 - Blend and say, one word to each child: steep, skim, growl, stint, dunk.
-- Say the sound asked: the first sound of tooth; the middle sound of sheep; the last sound of spark (the three words go round the group).
+- Say the sound asked: the first sound of tooth; the middle sound of sheep; the last sound of spark (repeat the first two for seats four and five).
 - Say each sound in the word with a finger tap: trench (five sounds).
 
-## Day 158 dictation (whole class, twice each)
+## Day 158 dictation (today's fifteen, twice each)
 
 creep; every; crew. For crew, say "Spell it the way it sounds."
 
@@ -46,7 +59,7 @@ creep; every; crew. For crew, say "Spell it the way it sounds."
 
 - Digraph and vowel-team words: brain, peach, thorn, speed, scorn.
 - Words with endings: racing, hotter, tamest, coasted, swirled.
-- Mapped words: would, about, good, very, only, after, little, every, have, come.
+- Mapped words: come, have, every, little, after, only, very, good, about, would.
 
 ## Day 159 oral sounds (three groups of five)
 
@@ -55,18 +68,18 @@ creep; every; crew. For crew, say "Spell it the way it sounds."
 - Say the sound asked: the first sound of thorn; the middle sound of peach; the last sound of brain.
 - Say each sound in the word with a finger tap: plunk (five sounds).
 
-## Day 159 dictation (whole class, twice each)
+## Day 159 dictation (today's fifteen, twice each)
 
 dream; would; yawn. For yawn, say "Spell it the way it sounds."
 
 ## Day 159 topic cards (whole class)
 
-**Information read aloud once, "Shears".** "Shears are a tool for the garden. Shears have two sharp blades and two handles. You squeeze the handles, and the blades snip. Shears trim a hedge and cut tall grass. Shears help a gardener keep a yard neat." Picture: shears at a hedge. The picture carries three one-word labels: handles, blades, hedge.
+**Information read independently, "Shears".** "Shears are a tool for the garden. Shears have two sharp blades and two handles. You squeeze the handles, and the blades snip. Shears trim a hedge and cut tall grass. Shears help a gardener keep a yard neat." Picture: shears at a hedge. The picture carries three one-word labels: handles, blades, hedge.
 
-**Tool book card, "Garden Tools".** A one-page picture of a small book. Its heading: "Garden Tools". Its table of contents: "Trowel, page 2; Shears, page 3; Pitchfork, page 4." A bold word, "pitchfork", on the page with a glossary box: "pitchfork: a tool with long points for lifting hay." A picture of a trowel with a label "blade". A printed screen with an icon of a speaker, an icon of a magnifying glass and an icon of a house, each with one word beneath it: "listen", "find", "home". Read the words aloud when asked; children point.
+**Tool book card, "Garden Tools".** A one-page picture of a small book. Its heading: "Garden Tools". Its table of contents: "Trowel, page 2; Shears, page 3; Pitchfork, page 4." A bold word, "pitchfork", on the page with a glossary box: "pitchfork: a tool with long points for lifting hay." A picture of a trowel with a label "blade". A printed screen with an icon of a speaker, an icon of a magnifying glass and an icon of a house, each with one word beneath it: "listen", "find", "home". Use book sheet 159. Children mark their own copies. Note any help reading the labels.
 
-**Narrative card.** A picture of a bicycle whose kickstand will not stay up; beside it a small wrench and a pump. The teacher says, "This is made up. Think of the bicycle story from the start of the year: a child looked at the part first, then picked the tool. Now a different child, Mei, has this bicycle." Children draw three boxes and label or dictate.
+**Narrative card.** A picture of a bicycle whose kickstand will not stay up; beside it a small wrench and a pump. The teacher says, "This is made up. Remember the bicycle story from the start of the year. Now Mei has a bicycle with a kickstand that will not stay up." Have each child use yesterday's plan for story order only. Write the new events in sentences or dictate them.
 
 ## Notes for the teacher
 
-The child gets the card face down, turns it, and the clock starts at the first ask. Idris is the only person in the prose; the bug does not speak.
+Keep the book portion folded under until the topic and details are recorded. Collect each child's marked sheet with the short answers and new narrative. Use the first day's plan only as a reminder of sequence.

@@ -14,4 +14,6 @@ The day's rotating six read the card to you, two minutes each. On day 63 only th
 - **Cycle 12 patterns (-tion, -sion).** nation, section, collection, direction, mission, session, mansion, decision, explosion
 - **A sentence.** The nation made a decision at the session.
 
-Partner word card for day 67: nation, section, collection, direction, mission, session, decision, explosion. Dictated words: fiction, vision.
+Partner word card for day 67: nation, section, collection, direction, mission, session, decision, explosion.
+
+Use the dated oral log. One teacher hears six children for two minutes each. On day 67 hear five during the reading record and one at the start of fresh response. Keep the five-day log. Everyone makes the fresh response. Meet the second group for eleven minutes to review the missed pattern. Keep these turns separate from the tickets.

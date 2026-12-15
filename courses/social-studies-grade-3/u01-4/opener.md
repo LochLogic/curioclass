@@ -9,11 +9,17 @@ credit: ours
 
 ## What the section does
 
-Five days, 11 to 15. Day 11 sorts states into the classroom's five regions with the key (Northeast, Southeast, Midwest, Southwest, West), starting with our state and one beside it. Day 12 models New England's six states, then places every state of our region on an outline, starting from the states that touch ours. Day 13 labels all of a region's states and rejects names that do not belong. Day 14 reads a physical map with its own key for rivers, lakes, mountains, shoreline, capes and bays, then reads our town on it. Day 15 asks how land and water explain where a town is, using the town map, a satellite view and a made-up pass.
+Five days, 11 to 15. Day 11 sorts states into the classroom's five regions with the key (Northeast, Southeast, Midwest, Southwest, West), starting with our state and another in our region. Day 12 models New England's six states, then places every state of our region on an outline, starting at an edge. Day 13 labels all of a region's states and rejects names that do not belong. Day 14 reads a physical map with its own key for rivers, lakes, mountains, shoreline, capes and bays, then reads our town on it. Day 15 asks how land and water explain where a town is, using the town map, a satellite view and a made-up pass.
 
 ## How the days run
 
-Short repair, worked example, pairs work, then a printed exit card (cards-exits-11-15.md). The day's six are also heard.
+Give each child their own sources, response sheet and work pages. In Warm-up scan every child's recall. In Together inspect each response before moving on. Return to the source and repeat a missed step. Use the last exit to choose a flexible group during On your own. Everyone answers the fresh exit alone. Collect the marked maps, boxes and slips together.
+
+- Day 11. Two maps. Show: mark the page. Allow 15 minutes for On your own.
+- Day 12. Trace New England. Show: mark the page. Allow 15 minutes for On your own.
+- Day 13. Cover and name. Show: boards. Allow 14 minutes for On your own.
+- Day 14. Match pictures to symbols. Show: cards. Allow 12 minutes for On your own.
+- Day 15. The same place in two views. Show: mark the page. Allow 14 minutes for On your own.
 
 ## The ideas, at an adult's level
 
@@ -37,3 +43,7 @@ The federal political map and five-region key, the Region Card, outlines and nam
 ## A room with nothing
 
 Draw a rough region outline on the board, write the key on paper, use the town map and describe the land aloud.
+
+## Preparing the fresh copies
+
+Use the five-region key for day 11, remove it and the bank on day 12, then supply the assigned version and key on day 13. Use the Fenmark drawing notes above for day 14. The photograph and map for Hillford show the same crossing.

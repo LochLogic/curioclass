@@ -11,6 +11,17 @@ credit: ours
 
 Four days of 40 minutes. Day 61 reads origin labels and a map legend, and the class ledger gets its third line. Day 62 follows one made-up order history in two directions (goods one way, money the other) and shows that dependence grows with more orders. Day 63 places Ghana, a country in West Africa today, and reads a summary of a news report about the Techiman market. Day 64 compares two records, takes one likeness and one difference, and names what a source does not tell.
 
+## How the days run
+
+Read every source and prompt aloud. Give each child a copy to mark, a sheet to hold up and room to work alone. In the Warm-up, look at every recall response. In Together, scan the whole class before moving on. If a signal is mixed, return to the named clue and have everyone retry. During On your own meet a flexible group from the last exit. Use paper cues for others. Partners check the evidence only after both have tried.
+
+- Day 61. Together, read the route. Show: mark the page. Allow 16 minutes for independent work.
+- Day 62. Together, follow both sides. Show: boards. Allow 15 minutes for independent work.
+- Day 63. Together, map and report. Show: mark the page. Allow 12 minutes for independent work.
+- Day 64. Together, check the sources. Show: mark the page. Allow 16 minutes for independent work.
+
+Use cards-exits-61-64.md at the end only. Collect every slip and any exit box. Mark with key-exits-61-64.md after class, allowing 30 times 30 seconds, 15 minutes. Return notes tomorrow. On day 64 compare both records row by row. Keep the individual table for day 65.
+
 ## The ideas, at an adult's level
 
 - **People trade because places make and grow different things.** An origin label says where something was made or grown; the map legend says what the arrow stands for.

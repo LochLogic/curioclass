@@ -13,7 +13,11 @@ Children read a model reading contract, then write their own: a topic sentence, 
 
 ## How the days run
 
-Each day is 90 minutes. Day 30 reads the model contract, plans, and hears six children read the word list. Day 31 drafts the topic and groups the reasons. Day 32 drafts the first explanation. Day 33 drafts the second explanation with linking words. Day 34 drafts the closing sentence and rehearses the passage for listeners.
+Day 30 starts with Skills. Model the recorder before collection. Days 31 to 34 each have 18 minutes for six new readers and six minutes for practice or retakes. Day 34 adds six one-minute rehearsals. Give written notes after class.
+
+Teaching days have a 60-minute Unit and 30-minute Skills block. Start each with a visible recall. In Together check all 30 marks before the next step. Model again on a mismatch and scan the retry. Each child works alone and submits both exits. The Skills box is on the student page. Hide it until dictation. The key gives both spellings, the split and the meaning. Use the last exits and fresh reads to reset groups weekly. Count heard partners as talk only.
+
+Use the plain weekly passage for pairs and the marked copy for the model. Each partner reads three times with one comment per turn. Teach the ten-minute group across paired and individual work. Return Skills boxes during the last two group minutes. Keep three fresh one-minute reads plus two minutes for changes. Separate supported and independent evidence.
 
 ## The ideas, at an adult's level
 
@@ -33,3 +37,9 @@ Each day is 90 minutes. Day 30 reads the model contract, plans, and hears six ch
 ## Marking
 
 Same scale: shown, shown with help, not yet seen. Reading records are filed on the check sheet for days 35 and 36. Scores come only from the records, never from an exit.
+
+## Exit records
+
+On days 30, 31 and 34, print each Unit ticket on one side. Read the second prompt from the teacher card after students turn the ticket over. Check both sides against the two key entries.
+
+Use the daily key and note help separately. Keep cards hidden until their part. Allow 30 times 30 seconds after class per short written ticket and 30 times 20 seconds per Skills box. For a longer assessment allow four minutes per child outside class.

@@ -11,7 +11,7 @@ credit: All ours.
 
 Name: ____________________ Date: ____________
 
-Use the current day's item. Keep actual and supplied records separate.
+Use a fresh table each day. Complete your own rows. Keep actual and supplied records separate.
 
 | Sample | Test | Conditions and quantities | Observation with unit | Source location |
 | --- | --- | --- | --- | --- |

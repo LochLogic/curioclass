@@ -3,13 +3,14 @@ piece: blank
 course: science-grade-2
 unit: 6.1
 version: draft, not yet taught
+teacher_note: Read each rule aloud before the matching activity. Have everyone point to the matching picture.
 credit: ours
 ---
 
 
 # Safety sheet (unit 6)
 
-Read each line aloud with the picture. Children point to the picture for each line.
+ 
 
 1. Eye protection on before we touch model pieces. (Picture: a child with eye protection, a bag with a name on it.)
 2. Pieces stay large and below our faces, never in our mouths. (Picture: a child holding a card seed low over a tray.)

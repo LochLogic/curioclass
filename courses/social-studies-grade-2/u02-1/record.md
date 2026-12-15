@@ -8,6 +8,20 @@ stretch: 2
 endlooks: 012
 rows: 32
 ---
-# Unit 2 record sheet: our groups
+# Unit 2 record sheet
 
-Write each child's name down the left. Group the class into rotating sixes. The first six are heard at the class globe on days 17, 22 and 26, the second six on days 18, 23 and 27, the third six on days 19, 24 and 29, the fourth six on days 20 and 25, the fifth six on days 21 and 26, and any child not yet heard is heard in the next supported-work block. Each E column is one exit day: one tick when the child marks the card by circling, boxing, writing or placing, and a note when the spoken part was heard. Marking scale: shown, shown with help, not yet seen. The End columns are the day 28 sitting, one cell for each look-for: 2 when the child shows it alone, 1 when it needs a content prompt, 0 when the part was heard and not yet seen. Leave a cell blank when a part was not heard. Globe placements are booked here across days 21 to 27: each child has one globe turn of about two minutes in a supported-work block, showing the twelve places on the globe prompt cards (all seven continents, each with one feature, and the five oceans), in list order, five children a day on days 21 to 25 and the last five on days 26 and 27; a later block retries only the places missed. The four component groups for day 29 are location, climate and livelihood, change at two dates and sourced claim. A child may pass; try again another day and put the date in the cell. Never write a count of reminders.
+Use one row per child. Record every exit part from the card, slip and simultaneous signals. Note the suffix of any missed part and its error letter. Use shown, shown with help or not yet seen. Keep a pass unseen. Record any talk separately. Return marked work next lesson, holding day 27 for day 29. Allow 30 times 30 seconds per exit after class, 15 minutes.
+
+## Location record
+
+Keep the first maps as practice. Return a written cue on day 21. Keep the cue, revised outline and later globe evidence together. Book children 1 to 5 on day 21, 6 to 10 on day 22, 11 to 15 on day 23, 16 to 20 on day 24, 21 to 25 on day 25 and 26 to 30 on day 26. Allow five times two minutes daily including recording, 60 minutes for 30. Use missed prompts only after written feedback. Day 27 holds 12 minutes for up to 72 ten-second retries. Leave any unobserved location open. A ball or flat view leaves a globe gap.
+
+Copy the following line for each child. Number locations as on the prompt cards. Enter a separate result for each continent and its feature, then each ocean. Date both representations and any retry.
+
+| Name and date | Map 1 to 7 | Map 8 to 12 | Globe 1 to 7 | Globe 8 to 12 | Cue and retry date |
+|---|---|---|---|---|---|
+| | | | | | |
+
+## Days 28 and 29
+
+Mark each check component separately, including E29 with item 5. Use 2 for shown, 1 for shown with help and 0 for not yet seen. Keep each missing part visible. Allow 30 times three minutes after class, 90 minutes. Sort by largest gap into location, climate and livelihood, change or claim. Record the day 29 fresh response, original letter, strip and Sunny Reach evidence separately. Carry open gaps into unit 3.

@@ -20,6 +20,6 @@ Mark the Menominee homeland with the shading pattern. It crosses more than one s
 
 Why does it lie there? The card says: ______________________
 
-My chain: People ______, so they lived near ______.
+My chain: Place ______. Practice ______. Feature ______. Leave guesses out.
 
 You may point, tell the teacher at the side table, or use a scribe.

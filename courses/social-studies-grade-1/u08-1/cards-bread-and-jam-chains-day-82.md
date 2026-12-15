@@ -9,7 +9,7 @@ credit: ours
 
 Say aloud: "These people, shops and things are made up. These cards are practice." Print "invented for practice" in small letters at the bottom of each card. Plain black line drawing on white, thick lines, large print. Tokens are paper pieces, each worth one dollar; no real money.
 
-## The bread chain (model, 9 minutes)
+## The bread chain (Teach, 7 minutes)
 
 Three movable cards on a strip, left to right.
 
@@ -19,9 +19,9 @@ Three movable cards on a strip, left to right.
 
 **Say:** each learns one part well, so the work goes faster and better. That is called specializing. It does not say one job is better than another. A fourth card: **an unpaid cook at home** feeding people. **Read aloud:** "This cook also feeds people. That work counts, with no pay."
 
-## The jam chain (practice, 7 minutes, each table)
+## The jam chain (Together, 6 minutes)
 
-Three movable cards, read aloud: someone who grows fruit and sells it to the jam maker; a jam maker who cooks jam in a pot and is paid wages by the hour; a shop seller who is paid a salary each month. Each table sets the cards in order and says each worker's skill, tool and how they earn.
+Three movable cards, read aloud: someone who grows fruit and sells it to the jam maker; a jam maker who cooks jam in a pot and is paid wages by the hour; a shop seller who is paid a salary each month. Picture a basket for picking, a pot for cooking and a scale for weighing. Give each child a strip in mixed order. Everyone signals each position and pay route. Scan each time and retrace the chain on a miss. Keep the strip for the independent drawing.
 
 ## Pip
 

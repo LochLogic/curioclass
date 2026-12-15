@@ -5,32 +5,66 @@ unit: 2.3
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 43 to 46
+# Exit cards and teacher key, section 2.3
 
-Print "invented for practice" in small letters at the foot of each card still marked "invented for practice" below; the exit pictures read a named passage and carry no foot line. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud.
+Teacher copy. Keep the key covered. Prepare plain line drawings or loose strips for each child in the order given. Read aloud. Scan all responses before moving on. A private answer may be given at the child's seat. Never infer an answer from a partner's turn.
 
-On day 45 the child reads the card; all the others are read aloud by you.
+## Day 43
 
-## Day 43 exit pictures (s02-X43v2, RL.1.4)
+Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-Passage: The Weaver Girl and the Cowherd, page 6, last two sentences; day 43 works the poem Quiet Sky. Reread the end of page 6 of the Chinese tale aloud, from "But they looked across". Show three pictures: a sad face, a loom, and a house. Say: "Point to the picture that shows how the people on the earth felt inside." Hear the day's rotating six.
+**s02-X43v2** Reread the end of page 6 of the Chinese tale aloud, from "But they looked across". Show three pictures: a sad face, a loom, and a house. Say: "Point to the picture that shows how the people on the earth felt inside."
 
-**Right answer:** The sad face (felt sad). The loom names a thing.
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
-## Day 44 exit pictures (s02-X44v2, RL.1.5)
+**s02-X43-F** Write the word you hear. Jen can get a ____________ net.
 
-Passage: Quiet Sky, page 1, lines 3 and 4, beside Stars in Daylight and Darkness, page 3 (first read on day 58); day 44 works the Quiet Sky line on page 2, the Chinese tale and Sky Patterns, page 5. Hold up two pages and read a part of each. Quiet Sky, page 1: "The first small star blinks on, as bright as morning dew." The star article, page 3: "The stars are still up there." Say: "Tell one way the poem page is different from the star article page." Hear the day's rotating six.
+## Day 44
 
-**Right answer:** The poem uses words to help you picture the star; the article tells a fact you could check.
+Topic exit, 10 minutes. 30 private turns of 14 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-## Day 45 card (s02-X45, RF.1.3b)
+**s02-X44v2** Hold up two pages and read a part of each. Quiet Sky, page 1: "The first small star blinks on, as bright as morning dew." The star article, page 3: "The stars are still up there." Say: "Tell one way the poem page is different from the star article page."
 
-This card is invented for practice. The child reads this card: "Ben hums. Ben naps. Ben digs." Show four pictures out of order: Ben humming, Ben napping, Ben digging in sand, Ben planting seeds. Say: "Read the card. Point to the picture of what Ben does last." Hear the day's rotating six. 
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
-**Right answer:** The picture of Ben digging in sand.
+**s02-X44-F** Write the word you hear. Tom is ____________ the red net.
 
-## Day 46 exit pictures (s02-X46v2, RL.1.2)
+## Day 45
 
-Passage: The Weaver Girl and the Cowherd, page 8 (the yearly meeting); day 46 works pages 5, 7 and 9 of that tale and pages 2, 3 and 5 of the Efik and Ibibio tale. Reread page 8 of the Chinese tale aloud. Read three lesson cards aloud: "Magpies." "People who care about each other can wait to meet again." "The stars sleep all day." Say: "Point to the lesson." The day's rotating six retell page 8 with the map.
+Topic exit, 12 minutes. 30 private turns of 18 seconds, marks included. Before copying, draw Ben humming, napping, digging in sand and planting seeds in the four boxes. Cover the pictures until the child reads. Give the directions aloud without reading the lines about Ben.
 
-**Right answer:** The card "People who care about each other can wait to meet again."
+**s02-X45** This card is invented for practice. The child reads this card: "Ben hums. Ben naps. Ben digs." Show four pictures out of order: Ben humming, Ben napping, Ben digging in sand, Ben planting seeds. Say: "Read the card. Point to the picture of what Ben does last."
+
+Foundations exit, 5 minutes. Give out the separate half-sheet ticket. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
+
+**s02-X45-F** Write the word you hear. Jen ____________ the wet mat.
+
+## Day 46
+
+Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
+
+**s02-X46v2** Reread page 8 of the Chinese tale aloud. Read three lesson cards aloud: "Magpies." "People who care about each other can wait to meet again." "The stars sleep all day." Say: "Point to the lesson."
+
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
+
+**s02-X46-F** Write the word you hear. Ted ____________ the red lid.
+
+## Teacher key
+
+Use shown, shown with help or not yet seen for each child on each item. Leave unobserved evidence blank. Keep the spelling record separate from Topic.
+
+**s02-X43v2** The sad face (felt sad). The loom names a thing. Watch for the loom / the house.
+
+**s02-X43-F** pink. Watch for pnk.
+
+**s02-X44v2** The poem uses words that help you picture the star, such as as bright as morning dew; the article tells a fact you could check. Watch for They are both about stars.
+
+**s02-X44-F** fixing. Watch for fixng.
+
+**s02-X45** The picture of Ben digging in sand. Watch for Ben planting seeds / Ben humming.
+
+**s02-X45-F** sets. Watch for sts.
+
+**s02-X46v2** The card "People who care about each other can wait to meet again.". Watch for Magpies. / The stars sleep all day.
+
+**s02-X46-F** fits. Watch for fts.

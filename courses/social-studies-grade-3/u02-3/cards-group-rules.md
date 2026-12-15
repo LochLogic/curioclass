@@ -13,7 +13,7 @@ Invented for practice. Print "invented for practice" on every card.
 
 The Brindle sandbox is for everyone. The group rule is: put the toys away when you leave. Each person's duty keeps the freedom for the next child to play.
 
-## Two cards for pairs
+## Two cards for everyone to mark
 
 **Garden club card.** The garden club agreed: water only your own row, then close the gate. Fill: the rule, each person's duty, whose freedom it protects.
 
@@ -21,4 +21,4 @@ The Brindle sandbox is for everyone. The group rule is: put the toys away when y
 
 ## A right is not a prize
 
-A child forgets a duty once. Does the right stop? What does the group do?
+Show one finger for yes or two for no. A child forgets a duty once. Does the right stop? What does the group do?

@@ -7,7 +7,7 @@ unit: 3.2
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Use the warm-up side as a board model. Read the question aloud. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice.
+teacher_note: Use the warm-up side as a board model. Read the question aloud. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice. Together. Scan aligned starts and closed frames. Lift overlaps and refit the edges. Use the student page once. Keep the exit covered.
 ---
 # Day 52 practice
 

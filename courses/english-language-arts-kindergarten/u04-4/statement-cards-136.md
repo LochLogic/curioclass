@@ -7,6 +7,8 @@ credit: ours
 ---
 # Statement cards, day 136
 
+Use in Partners after each child draws a connection independently.
+
 Three statement cards for pairs, read aloud by the teacher, about the true account of Wangari Maathai. Children point to the page that holds the stated one and say what the others change.
 
 - Stated: "The women grew seedlings in nurseries, then planted them together." (pages five and six)

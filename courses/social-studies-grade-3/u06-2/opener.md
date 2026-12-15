@@ -11,6 +11,12 @@ credit: ours
 
 Two days of 40 minutes. Day 128 shows where the Constitution came from (a convention in Philadelphia in 1787, approved by the states), sorts its first sentences into three jobs and sets the national plan beside the state's, with an origins record. Day 129 teaches that the Bill of Rights is the first ten amendments, added in 1791, reads the speech and press clause closely, and sorts details to the three documents.
 
+## What everyone shows
+
+Day 128 checks each job with fingers before children use the state chart and both captions alone. Day 129 opens with the two dates. Use the order strip for P. Check a limit and three document matches on raised sheets. Take K for ten minutes while others begin the speech case and timeline. Save details 4 to 6 for day 130.
+
+Give everyone paper for recall and a copy of the source. Scan all responses before releasing the class. Read each exit aloud and collect an individual slip from every child. Allow pointing to words, drawing or dictation for access. Use a private response when a child passes in public. After class allow 30 children times 20 seconds per short answer, ten minutes per prompt. Give a written cue and use the pattern of misses for the next repair.
+
 ## The ideas, at an adult's level
 
 - **Three documents, three jobs.** The Declaration (1776) gives reasons; the Constitution (1787) sets up a government; the Bill of Rights (1791) lists rights that limit it (E). Teaching crops are the opening sentence of each article and the speech and press clause (sources.csv U6C, U6D).

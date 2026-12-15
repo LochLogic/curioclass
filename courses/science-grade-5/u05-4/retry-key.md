@@ -10,7 +10,7 @@ audience: teacher
 
 # Assigned retry: teacher key
 
-Teacher only. Assign one route per child; do not practice these cases first.
+Teacher only. After the handoff assign one route to every child. Collect a half slip from each and the distribution graph from those assigned it. Return private notes after class on 100.
 
 ## s05-R99-systems
 
