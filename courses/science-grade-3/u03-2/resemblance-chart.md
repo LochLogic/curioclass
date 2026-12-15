@@ -8,7 +8,7 @@ credit: ours
 
 # Resemblance chart (days 43 to 46)
 
-The class chart from grade 1 stays on the wall. Revise it in a second color. Keep the first.
+Make your own copy of the grade 1 chart before adding to the wall chart. Revise it in a second color. Keep the first.
 
 ## The frame
 

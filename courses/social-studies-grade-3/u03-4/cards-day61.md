@@ -29,4 +29,4 @@ Made here or from far away? One card: olive oil.
 
 ## Ledger
 
-The class ledger gets its third line, and the week 3 line reads In $20, Out $0.
+Enter the third $20 on your ledger. Nothing was spent.

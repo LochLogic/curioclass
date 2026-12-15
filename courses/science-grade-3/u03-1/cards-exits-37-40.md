@@ -8,20 +8,34 @@ credit: ours
 
 # Exit cards, days 37 to 40
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice. Work alone. Answer on the ticket and in any exit box.
 
 ## Day 37
 
-Card A: a chick, day 21. Card B: a hen, day 150. Card C: an egg, day 0. Read the card text aloud.
+This card set is invented for practice. It shows a chicken's life. Card A: chick, day 21. Card B: hen, day 150. Card C: egg, day 0. Put the cards in the order a chicken's life goes. What does your arrow mean?
 
 ## Day 38
 
-Corn photographs. Card A: a seed, day 0. Card B: a seedling, day 8. Card C: a tall plant, day 70. Card D: ears holding kernels, day 100. Card E: a dry stalk, day 130.
+These corn photographs are invented for practice. Card A: seed, day 0. Card B: seedling, day 8. Card C: tall plant, day 70. Card D: ears holding kernels, day 100. Card E: dry stalk, day 130. Which stage shows the plant making seeds? Say how you know.
+
+**Exit box**
+
+The corn ears card is a photograph. Is its box solid or dotted? Say why.
 
 ## Day 39
 
-Ant photographs. Card A: an egg. Card B: a larva. Card C: a pupa. Card D: an adult ant with eggs beside her.
+These ant photographs are invented for practice. Card A: egg. Card B: larva. Card C: pupa. Card D: an adult ant with eggs beside her. What does the adult do that starts the next ant?
+
+**Exit box**
+
+Mark where a new ant begins on the ant cards. Name the stage you marked.
 
 ## Day 40
 
-Dragonfly photographs. Card A: an egg. Card B: young in water. Card C: an adult dragonfly.
+These dragonfly photographs are invented for practice. Card A: egg. Card B: young in water. Card C: adult. How many stages are drawn?
+
+**Exit box**
+
+Does the dragonfly need a pupa stage? Use the cards to explain.
+
+Where does the next young dragonfly come from?

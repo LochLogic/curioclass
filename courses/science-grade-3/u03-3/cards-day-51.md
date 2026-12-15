@@ -8,9 +8,9 @@ credit: ours
 
 # Sorting cards, day 51
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
-Eight cards. Pairs sort each: from the parents, from the surroundings, or from both. Each sort names a record or a pattern.
+Show A to D together. Sort E to H on your own: from the parents, from the surroundings, or from both. Each sort names a record or a pattern.
 
 - A: a trout has spots like its parents' spots. Trout from three different streams all have spots like their parents'.
 - B: a fern has big leaves in shade and small leaves in sun.
@@ -18,5 +18,5 @@ Eight cards. Pairs sort each: from the parents, from the surroundings, or from b
 - D: two grass kinds, tall and short. Both grow taller with more water.
 - E: sparrow chicks have the brown streaks of both parents.
 - F: a tomato plant given too little water has small leaves.
-- G: a cat comes to the kitchen when it hears the can opener.
+- G: a cat once ignored the can opener. After days of hearing it before food, the cat comes.
 - H: two daisy kinds, one with white petals and one with pink. Both have fewer flowers in shade.

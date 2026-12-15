@@ -5,6 +5,22 @@ unit: 2.9
 version: draft, not yet taught
 credit: ours
 ---
-# Frog card sheet, day 76
+# Frog card, day 76
 
-Print one for each child. A card outline with a box for a drawn picture, a ruled box for two sentences, and a line **Source:** ______________________. Under the picture: a box headed **From the tale** and a box headed **From the book**.
+Name __________
+
+From the tale, its message ______________________
+
+One word __________  Meaning __________
+
+From the book, a fact __________________________
+
+Source __________ Page ______
+
+Draw and label one matching detail below.
+
+__________________________________________
+
+__________________________________________
+
+__________________________________________

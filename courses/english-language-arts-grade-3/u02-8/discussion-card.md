@@ -5,6 +5,16 @@ unit: 2.8
 version: draft, not yet taught
 credit: ours
 ---
-# Discussion card, days 70 to 72
+# Discussion, days 70 to 72
 
-Print one for each pair. Three sentence frames: **I want to add that ...** **I have a question about what you said: ...** **After listening to you, I understand ...**. A line at the foot: **I will not interrupt.**
+Mark one detail and wait for a finished turn. Try these words, then put the card down.
+
+- I want to add __________
+- You said __________. Can you tell me more about __________?
+- The source says __________
+
+Write alone after listening.
+
+Now I understand __________
+
+My change after feedback __________
