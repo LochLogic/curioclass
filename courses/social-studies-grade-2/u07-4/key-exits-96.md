@@ -9,17 +9,59 @@ credit: ours
 
 Teacher only. Keep apart from the child cards (cards-day-96-repairs-and-fresh-tasks.md); never hand to children. Marking scale: shown, shown with help, not yet seen.
 
-**Repair cards (moved from the card page).** Hill Fair: eight children ran for the barn; note 2 was told. Ice Road: the pond froze, then the ferry stopped, then the farmer carried cheese. Rice: it does not grow in dry Tolliver. Drum: a drum.
+Compare both marked responses for each child. Accept a supported harbor claim in words or a labeled drawing with the source named. Record the two exit marks separately from the check.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 96
 
-- **X96a** asks: Invented for practice. Two notes about a market-day wind at Orchard Gap. The first note, by a stallholder who stood at the gap: The wind took three awnings. The second note, by a visitor told it by a friend: The wind took three awnings and a cart. Circle a detail both say: three awnings or a cart.
+- **X96a** asks: Orchard Gap. Circle what both notes say: three awnings or a cart.
   - Answer: Three awnings.
   - Wrong: A cart is circled. (error N, a detail only Note 2 says taken as in both)
-- **X96b** asks: Heard at the table. On the Larch Harbor Card, say a claim with a detail the card shows and the card's name.
+- **X96b** asks: Make a harbor claim with a pictured detail. My source is the ___ Card.
   - Answer: A claim, a detail the card shows and the card named.
   - Wrong: The harbor is good. (error S, a claim with no detail or card)
 
 <!-- end keys -->
+
+<div style="break-before:page"></div>
+
+## Grade 3 transfer strips
+
+Copy one strip per child. Cut apart before filing. Each line takes S for shown, H for shown with help or N for not yet seen.
+
+Name __________________________
+
+Accounts 1 ___ 2 ___ 3 ___ 4 ___ 5 ___ &nbsp; Move 6 ___ 7 ___
+
+Claim 8 ___ 9 ___ 10 ___ &nbsp; Trade 11 ___ &nbsp; Memory 12 ___ 13 ___
+
+New evidence from day 96 &nbsp; Both accounts ___ &nbsp; Claim with source ___
+
+Next step ______________________________________________________
+
+---
+
+Name __________________________
+
+Accounts 1 ___ 2 ___ 3 ___ 4 ___ 5 ___ &nbsp; Move 6 ___ 7 ___
+
+Claim 8 ___ 9 ___ 10 ___ &nbsp; Trade 11 ___ &nbsp; Memory 12 ___ 13 ___
+
+New evidence from day 96 &nbsp; Both accounts ___ &nbsp; Claim with source ___
+
+Next step ______________________________________________________
+
+---
+
+Name __________________________
+
+Accounts 1 ___ 2 ___ 3 ___ 4 ___ 5 ___ &nbsp; Move 6 ___ 7 ___
+
+Claim 8 ___ 9 ___ 10 ___ &nbsp; Trade 11 ___ &nbsp; Memory 12 ___ 13 ___
+
+New evidence from day 96 &nbsp; Both accounts ___ &nbsp; Claim with source ___
+
+Next step ______________________________________________________
+
+---
