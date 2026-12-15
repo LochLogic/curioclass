@@ -12,8 +12,8 @@ rows: 30
 ---
 # Unit 2 record sheet: frogs and their homes
 
-Write each child's name down the left. The rotating six for each day are the children you hear for that day's exit or conference; a child outside the six is "not yet heard", never "missed". Each exit column is one look-for in the exit: write 2 when the child does it alone, 1 when it was shown with help, and 0 when it is not yet seen. Leave a cell blank if you did not observe it. A child may pass; mark "passed", never a zero.
+Use a row for each of 30 children. Date separate copies for Skills, Unit and any additional components. Mark the warm-up and Together response before releasing writers. Circle the group for a second try. In Skills boxes record spelling and meaning separately. Use the weekly passage for practice and an unseen passage for a cold read.
 
-The end-of-unit columns use the same marks. Write the date in the cell for any later attempt. Day 40 also holds the group of five heard in talk, and the recording list for the six recording windows (days 40, 42, 44, 47, 49 and 50) shows each child once.
+Collect all 30 Unit responses. For a spoken part use each speaker's confirmed record. For a device part verify the saved work by name. After class allow 30 seconds per slip, 15 minutes per set. Use the item key and note the error letter. Mark 2 for shown, 1 for shown with help and 0 for not yet seen. Exits carry no score. Mark a pass separately and offer a private response. Rotate listeners for practice talk only.
 
-Marks never name a child as an example of a mistake, and the sheet stays in your folder.
+Keep the record private. On day 40 note the demonstration group separately. For the first poem mark five different readers on each of days 40, 42, 44, 47, 49 and 50. For the second set use the practice, feedback and final dates in section 2.8. Record each saved clip after class, up to 15 minutes for five three-minute turns. Keep first attempts and dated revisions apart.
