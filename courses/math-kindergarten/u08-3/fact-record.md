@@ -5,6 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft, not yet taught
 credit: All ours.
+teacher_note: On your own, days 149 to 151. Ten private turns of four separate 45-second asks and 15 seconds to switch. Use 2.5 minutes for setup and filing. Record help and strategy separately. Give written feedback before next-day independent revision.
 ---
 # Fact record
 

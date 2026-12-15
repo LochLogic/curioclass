@@ -10,7 +10,7 @@ audience: teacher
 
 # Component packets: teacher key
 
-Teacher only. These are components, never complete held-item answers.
+Teacher only. Scan every route mark before repairs. Reveal only the matching component after an attempt.
 
 A: Names establish proximity only; ask for an observed action before adding an arrow.
 
@@ -24,6 +24,6 @@ E: Parent is 70 portions, fresh subset is 7; different wholes.
 
 F: Surface and other includes soil moisture; not lakes/rivers alone.
 
-G: Fresh alone does not prove tested safety.
+G: Select the dissolved salt test. A contamination test asks a different question.
 
 H: The same printed length across different scales does not establish equal amounts.

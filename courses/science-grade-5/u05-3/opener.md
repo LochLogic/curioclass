@@ -20,9 +20,12 @@ Read each supplied invented record aloud as invented for practice.
 Never call a supplied estimate a classroom measurement.
 Separate teacher-only keys before making student copies.
 Every student may pass in public talk; use no child as the example of an error.
-Six 45-second public turns use 4.5 minutes of the five-minute Share part.
-Collect all thirty notes, but claim teacher listening only for the six heard.
-Cycle the class list over five meetings; partners use simultaneous 45-second turns.
+Start with each child's recall mark. Check the badge bar on 92, the larger category on 93,
+the lifted whole on 94 and the swamp endpoint on 95. Scan all thirty responses before moving on.
+Remodel a missed step, then check the mark again. Keep one class record of each graph for 96 and 97.
+On teaching days every child shows a recall mark and answers the exit alone.
+Keep one repair within five Warm-up minutes. Select the second group from yesterday's papers for five minutes during On your own.
+If more than ten need the second contrast, give all affected children the marked example while meeting the priority group.
 Return all papers on the named day, using handbacks.csv and record.md.
 Initial ideas receive descriptive notes; later formative evidence uses the record's one scale.
 Use score-record.md for the separate 24-point assessment.
@@ -35,7 +38,7 @@ Review runoff (rain that runs over the ground) and key (a box that tells what ea
 Review climate as the range of usual weather over many years, including year-to-year changes.
 Review earlier system-model boundaries, data-graph labels and scale-proportion conventions.
 Directly explain any missing convention; earlier teaching is never presumed mastered.
-Review the question board and rotating-six routine, with the formative record stated above.
+Keep the question board and use the formative record for individual evidence.
 All held exits use their own new case. Never show covered exit/end/retry sheets as practice.
 
 ## Ideas and evidence
@@ -54,8 +57,10 @@ For the small-store axis, supplied fresh-lake 0.26, river 0.006 and swamp 0.03 e
 are parts per 100 fresh-water shares. No child calculates conversions.
 Large matching axes preserve small endpoint distinctions; do not round river to zero.
 Archive A/B/C exits are invented portions, not competing Earth estimates.
-Practice uses loose strips, individual descriptions and one swamp endpoint;
-complete grid/bar construction and inset/whole explanations stay independent.
+On 93 supply a separate 1,000 mL model of all water, about 965 ocean, 10 other salt and 25 fresh.
+Print three matching marked axes for each child on 93 and again on 94 with the fresh-only units.
+On 95 supply three identical copies of the reading axis beside the swamp model.
+Reserve the combined grid and bar displays and the two-store archive for the exits.
 
 ## Materials and returns
 

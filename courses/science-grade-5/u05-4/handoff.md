@@ -5,10 +5,12 @@ unit: 5.4
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
+audience: teacher
 ---
 
 # Design and resource reminder
 
+Teacher reference. Use the pictures on day 99 Side 2 before the exit ticket.
 Invented for practice. Review earlier grade-4 design and resource work.
 Natural resource: material or energy supply found in nature.
 
