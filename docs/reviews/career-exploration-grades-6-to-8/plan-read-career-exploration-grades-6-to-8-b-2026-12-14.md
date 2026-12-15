@@ -71,3 +71,21 @@ Inherited from `s07.md:156,173` for day 90. No new site check or source row was 
 
 - https://www.dol.gov/agencies/whd/fact-sheets/43-child-labor-non-agriculture | Federal nonfarm hours and task limits by age.
 - https://www.dol.gov/agencies/whd/youthrules | Student-facing account of those limits and where to ask for help.
+
+## Fixes applied (2026-12-14)
+
+1. Applied. E79, Q, printed retries and the folded day 81 return use municipal duties and a private shop contrast without requiring an omitted card.
+2. Applied. The swap uses an invented municipal meeting planner assignment with the s06 event planner series and route to check. Every path compares three occupations.
+3. Applied. Folded 87 gives four minutes to the first goal and sketch, four to E85 and sixteen to selection and study. E87 and both returns remain separate.
+4. Applied. Unit plan s06 and the section move the portfolio model and action check to 69. Folded 71 keeps three teaching turns, three minutes for E71 and five for collection.
+5. Applied. Unit plan s07 and the section check coverage before selection, reserve the real pair and separate invented rehearsal. With no verified pair S3 stays pending for a match or owner ruling.
+6. Applied. Both ends and the home note send two separate five-minute repairs to the second meeting, 86 or folded 88.
+7. Applied. Unit plans s05 and s06 place readiness first in independent work on 60 and 70 and specify the shorter openings on 62 and 71.
+8. Applied. E77 uses preparation for a fair and assignment by draw, independently labeled with repeats allowed. Renamed the ledger case.
+9. Applied. Item 2 removes the team filing rule. Use the three training and reporting lines to justify the paperwork assignment only.
+10. Applied. Day 59 teaches deposit vocabulary. E59 introduces the supplier bill with a gloss and keeps the blank map.
+11. Applied. Day 73 has only two teaching rows. Day 75 adds the band. The dental row, exact share and account passage stay sealed for 83 on every path.
+12. Applied. E88 requires a supported action and effect from an unsorted stage log with an irrelevant detail.
+13. Applied. E94 now has a prompt, shape and key for a private annotated revision pair collected for 95.
+14. Applied. Unit plan s07 and the section limit the map to its packet. Each branch keeps its own decision, inputs, constraint, criteria, spare and alternate through scoring.
+15. Applied. Item 8 in unit 5 and item 3, E78 and E81 in unit 6 now ask for one evidenced response each. The reason and cost or balance requirements remain.

@@ -13,7 +13,9 @@ Days 52 and 53 open the unit "Work and trade", whose question is *Why do people 
 
 ## How the days run
 
-On day 52 the teacher sets out paper while a picture shows a grown-up cooking in a pretend home, and one row of Our Jobs Chart from unit 2 is read. You read three pictures from Work Around Us, then each table sorts seven work cards into two hoops, home and not home, and draws one work done at school. On day 53 you reopen the pretend cafe cook beside the home cook, read the unit 4 washing chart once, read the Jobs Book page about Davi who drives a bus, and set the head, hand and tool icons beside his picture. Pairs do the same for Mina, who grows beans, and look at two school helpers. Two drawings of one pretend farm end the day. Every day ends with a picture mark every child makes and a spoken ask heard from a rotating six.
+Warm-up brings back a chart row on 52 and the cooks and washing chart on 53. Teach from Work Around Us and Jobs Book. During Together, everyone moves a dot on their own page. Check every home or away choice on 52 and every icon on 53 before moving on. Return to the paid painter or contrast knowing the beat with using the drum if needed. Compare Our Jobs Chart and the cook by action, location and who benefits.
+
+Give each child a copy of the door row on 52 and Mina's picture and icons on 53. On your own lasts five minutes. Children draw first, then check with partners. If the pay grid fills the second Warm-up, use washing instead of the farm strip in Partners.
 
 ## The ideas, at an adult's level
 
@@ -41,4 +43,4 @@ Scrap-paper cards, a chalk circle for the home, a hand-drawn icon strip, and the
 
 ## Exit tickets
 
-Every exit is a new case printed "invented for practice" and never used in teaching. Every child marks a picture; the spoken part is heard from a rotating six each day, and the rest are recorded not yet heard. The marking scale is one: shown, shown with help, not yet seen.
+Read the reserved scenes and prompts aloud. Give each child only the pictures for today's exit. Circles are loose paper rings and dots are movable pieces. Each child leaves placements in view and gives their own brief answer by voice, sign or aid. Check every seat, 30 x 7 seconds including ticks. Use 90 seconds for class directions and placements, 150 on day 53. Keep unaided placements separate from explanations. If time runs out leave the missing part blank.
