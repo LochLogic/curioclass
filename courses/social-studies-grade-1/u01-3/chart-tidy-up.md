@@ -11,7 +11,7 @@ This chart is real: it is the class's own record of day 8. It is not a story and
 
 ## Layout
 
-A large chart on the wall with one row for each child. Columns: **Child**, **Duty**, **Duty done after the retry**, **Rule kept after the retry**, **How my duty helps** (a small drawing the child pastes in or points to). The teacher fills in the columns during the three-minute retry and the five-minute draw.
+A large chart on the wall with one row for each child. Columns: **Child**, **Rule**, **Duty**, **Duty done after the retry**, **Rule kept after the retry**, **How my duty helps** (a small drawing the child pastes in or points to). Date the chart and name the class as its maker. Prepare rows by table in this order: sorter, closer, pointer, carrier, checker. Record the agreed rule and assignments, including swaps. Reset with one crayon left to sort. Watch one table for 30 seconds, six seconds per child including both ticks. Six tables take three minutes. Use a portable chart and stand where all five duties are visible. Keep names and marks covered. During Share, link the card backs to their rows. Display only anonymous work.
 
 ## Marks
 
