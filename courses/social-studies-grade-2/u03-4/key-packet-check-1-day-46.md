@@ -18,51 +18,51 @@ Teacher only. Keep apart from the child pieces (packet-check-1-day-46.md); never
 
 ## Day 46
 
-- **E1** asks: On the Fennick Plot Map, write what the title tells.
+- **E1** asks: What does the Fennick title tell? ____________.
   - Answer: What the map shows: the Fennick Plot, a village garden and pond.
   - Wrong: The title says who drew it. (error A, title taken for the maker)
-- **E2** asks: On the Fennick Plot Map, write the key mark for the pond.
+- **E2** asks: Copy the pond mark from the key. _______.
   - Answer: The wavy line.
   - Wrong: The round blue mark looks like a pond. (error B, mark read by its look)
-- **E3** asks: On the Fennick Plot Map, N is at the top. Circle east or west: the shed lies ___ of the well.
+- **E3** asks: From the well, the shed is (circle) east / west.
   - Answer: East; with north at the top, east is to the right, and the shed is to the right of the well.
   - Wrong: The shed is west. (error C, east and west swapped)
-- **E4** asks: On the Fennick Plot Map, the scale says one bar length is six paces. The pond and the well are three bar lengths apart. Say how many paces apart they are.
+- **E4** asks: Three bar lengths from pond to well. Show the paces. ___________.
   - Answer: Eighteen paces: three lengths of six paces.
   - Wrong: Three paces. (error D, lengths counted, not turned into paces)
   - Wrong: Nine paces. (error D, lengths and paces added)
-- **E5** asks: On the Fennick Plot Map, write one way people use the land.
+- **E5** asks: How do people use this land? ______________.
   - Answer: A use the map shows: bean rows beside the pond, a shed for tools or a well for water.
   - Wrong: The land is pretty. (error E, a liking for a use)
-- **E6** asks: On World Map C, write each continent's name beside its shape letter.
-  - Answer: Each of the seven continent names beside its own shape letter; no ocean name or country name used.
+- **E6** asks: Put each land letter by its continent on World Map C.
+  - Answer: Every continent paired with its own letter in the bank. See the map key.
   - Wrong: Africa is beside the Arctic water. (error F, land and water swapped)
-- **E7** asks: On World Map C, write each ocean's name beside its water number.
-  - Answer: Each of the five ocean names beside its own water number; the Pacific takes the two edge numbers.
+- **E7** asks: Put each water number by its ocean on World Map C.
+  - Answer: Every ocean paired with its water number. The Pacific takes both edge numbers.
   - Wrong: The Atlantic is beside the Pacific number. (error F, two oceans swapped)
-- **E8** asks: On World Map C, write a feature on North America.
+- **E8** asks: North America feature ___________.
   - Answer: The Great Lakes, or another major feature the World Feature Atlas shows for North America.
   - Wrong: The Alps lie on North America. (error G, feature on the wrong continent)
-- **E9** asks: On World Map C, write a feature on Europe.
+- **E9** asks: Europe feature ___________.
   - Answer: The Alps, or another major feature the World Feature Atlas shows for Europe.
   - Wrong: The Andes lie on Europe. (error G, feature on the wrong continent)
-- **E10** asks: Say one way the ocean helps make Earth a place where people can live.
+- **E10** asks: How do oceans help life on Earth?
   - Answer: It holds most of Earth's water, water from it rises and falls again as rain, or it is a home for living things.
   - Wrong: You can swim in it. (error H, a liking for a reason)
-- **E11** asks: On the Fennick Plot Map and its corner note, say who made the map.
+- **E11** asks: Map maker ___________.
   - Answer: Curio Class, from the corner note.
   - Wrong: Fennick made it. (error I, the place taken for the maker)
-- **E12** asks: On the corner note, write when it was made.
+- **E12** asks: Date ___________.
   - Answer: Spring 2026, from the corner note.
   - Wrong: A long time ago. (error J, no date from the note)
-- **E13** asks: On the Dune Gate card, write where you would live, in the frame.
-  - Answer: A place named; either choice meets.
+- **E13** asks: At Dune Gate I would live near ___________.
+  - Answer: A place at Dune Gate, such as near the well or the market.
   - Wrong: Nothing is written. (error K, no choice made)
-- **E14** asks: On the Dune Gate card, say how you would live with the land at Dune Gate, and point to a picture on the card that shows it.
+- **E14** asks: How would you live with the land? Circle your picture clue.
   - Answer: A way of living with the land that a picture shows, such as shade cloth against the sun or jugs filled at the well.
   - Wrong: Because it is hot, which the card does not say. (error L, a detail the card does not show)
   - Wrong: Because it is nice. (error K, a liking for a picture)
-- **E15** asks: On the Dune Gate card, write the card that shows your reason and its maker.
+- **E15** asks: My reason comes from the _________ card by __________.
   - Answer: The Dune Gate card, made by Curio Class.
   - Wrong: I just know. (error M, no card named)
 

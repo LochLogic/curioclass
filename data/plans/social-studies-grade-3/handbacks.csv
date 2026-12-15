@@ -250,21 +250,21 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s04-P81a s04-P81b s04-P81c s04-P81d,warm-up,0,,Return marked practice with a written note at the opening.
 72,73,s04-P72a s04-P72b s04-P72c s04-P72d s04-P72e s04-P72f s04-P72g s04-P72h,warm-up,0,,Return marked practice with a written note at the opening.
 86,87,s04-P86f,warm-up,0,,Spoken partner restatement on day 86. Return any listening note with the written work. No paper response required.
-69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E3 sc1-E3b sc1-E3c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
-69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E3 sc1-E3b sc1-E3c,Groups,20,,"groups by the largest gap, one letter each; fresh cards"
+69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E2e sc1-E3 sc1-E3b sc1-E3c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
+69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E2e sc1-E3 sc1-E3b sc1-E3c,Groups,20,,Sort by the largest gaps. Teach the largest group while others use the practice moves in pairs.
 70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Feedback,0,,same note as day 69: one circled idea and one sentence on the sheet
-70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Groups,0,,heard in the same groups; the economics and claim groups use these results
+70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Groups,0,,Use these results in the same groups and check the clue with a partner.
 71,72,sc1-X71 sc1-X71b,warm-up,0,,Return the day 71 slips during Rain Map retrieval. Keep map-key needs for day 75.
-122,124,sc2-E1 sc2-E1b sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
-122,124,sc2-E1 sc2-E1b sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Groups,15,,"groups by the largest gap, one letter each; fresh cards"
+122,124,sc2-E1 sc2-E1d sc2-E1b sc2-E1e sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
+122,124,sc2-E1 sc2-E1d sc2-E1b sc2-E1e sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Groups,10,,Sort by the largest gaps. Teach the largest group while others use the practice moves in pairs.
 123,124,sc2-E3 sc2-E3b sc2-E3c sc2-E4 sc2-E4b sc2-E4c,Feedback,0,,same note as day 122: one circled idea and one sentence
-123,124,sc2-E3 sc2-E3b sc2-E3c sc2-E4 sc2-E4b sc2-E4c,Groups,0,,heard in the same groups
+123,124,sc2-E3 sc2-E3b sc2-E3c sc2-E4 sc2-E4b sc2-E4c,Groups,0,,Use these results in the same groups and check the clue with a partner.
 124,125,sc2-X124 sc2-X124b,Warm-up,0,,Return both day 124 slips at the hook. Keep readiness marks for day 126.
 136,137,s06-P136a,Hand back,3,,the fix cards come back with one circled idea and one sentence; kept for the record only
 137,139,sc3-E1 sc3-E1b sc3-E1c sc3-E1d sc3-E1e sc3-E2 sc3-E2b sc3-E2c sc3-E2d sc3-E2e sc3-E3 sc3-E3b sc3-E3c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
-137,139,sc3-E1 sc3-E1b sc3-E1c sc3-E1d sc3-E1e sc3-E2 sc3-E2b sc3-E2c sc3-E2d sc3-E2e sc3-E3 sc3-E3b sc3-E3c,Groups,20,,"groups by the largest gap, one letter each; fresh cards"
-138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5d,Feedback,0,,same note as day 137: one circled idea and one sentence
-138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5d,Groups,0,,heard in the same groups
+137,139,sc3-E1 sc3-E1b sc3-E1c sc3-E1d sc3-E1e sc3-E2 sc3-E2b sc3-E2c sc3-E2d sc3-E2e sc3-E3 sc3-E3b sc3-E3c,Groups,20,,Sort by the largest gaps. Teach the largest group while others use the practice moves in pairs.
+138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5e sc3-E5d sc3-E5f,Feedback,0,,same note as day 137: one circled idea and one sentence
+138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5e sc3-E5d sc3-E5f,Groups,0,,Use these results in the same groups and check the clue with a partner.
 139,140,sc3-X139 sc3-X139b,Feedback,5,,the slips come back with one line: one thing now shown and one still to do
 140,141,sc3-X140 sc3-X140b,Return,0,,the confirm slips stay on the record; unit 7 begins without a repair
 121,124,s05-E121 s05-E121b,Hand back,0,,"the day 121 slips come back with the check 2 sheets, with the note on each"
