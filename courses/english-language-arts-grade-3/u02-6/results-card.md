@@ -5,6 +5,16 @@ unit: 2.6
 version: draft, not yet taught
 credit: ours
 ---
-# Printed results card, day 60
+# Search results, day 60
 
-Print one for each group of three: a printed copy of the search page with its list of five links, and a line to write the keyword and the link a child picks. Plain black on white.
+Keep a separate copy for each child. Use only at the individual turn.
+
+Search ___________________
+
+1. Frog songs
+2. Glass frog colors
+3. Habitat
+4. Pond plants
+5. Life cycle
+
+My keyword __________   My link __________
