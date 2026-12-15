@@ -13,6 +13,8 @@ Invented for practice. Use these layouts to make the large pieces and copy the a
 
 ## Day 84
 
+Give each child the assigned pictures. All six show each answer behind covers. Use finger totals, pointing, movable pairs and finger traces. Sample words separately.
+
 ### A
 
 <!-- item: sC-E84-1 -->
@@ -100,6 +102,8 @@ The puppet looks at the third card again and says, "Tilted means not square."
 
 Teacher only. Keep these cards separate from the labeled trays on the student page. Cover all but the current card. Use no labels or numeral models.
 
+Give each of five children a copy. All count privately, show finger totals together and make individual deliveries. Repeat with six groups.
+
 ### H1
 
 <!-- item: sC-E85-C1 -->
@@ -134,10 +138,14 @@ Teacher only. Place ten loose paper tiles beside an empty outlined delivery box.
 
 ## Teacher directions for day 86 practice
 
-Before class hand-copy the assigned supplied record into each child's student-page space. No improvising or transfer art. Model only the chosen practice case.
+Before class hand-copy the assigned supplied record into each child's student-page space. No improvising or transfer art. Display the three starters for finger responses before grouping. Keep the lower picture covered until On your own.
 
 Counting: five squares scattered; record with two filled dots, three empty places, supplied 5. Pick one observed need: boundary/cover for omissions or repeats (A/B), pause after each touch for two words (N), model ordered words for sequence (M), enclose/name whole (C), move same members/change start (D/E), model one arrival then next word (F), or spoken request five from a larger supply and stop (J). Keep models in this practice case; its first five-square arrangement is not an assessment.
 
 Comparison: three squares, six disks, two supplied correct links. Complete third pair, count both groups, connect extras to more. Supplied caption "fewer" is on disk group for correction. For numeral print error H, place equal-print 3 and 6 under these practice quantities, then connect value to amount. No inequality symbols.
 
 Numerals: three trays empty/two/five with wrong labels 2/5/0 respectively. Count actual pieces, show quantity picture, match/trace/cover/write needed numeral. Explicitly connect none with 0. Remove the model for independent correction. Keep the transfer pictures covered during practice.
+
+## On your own, day 86
+
+Copy only the assigned picture into the lower box, leaving space for marks. For counting draw seven triangles in a bent line. For comparison draw five circles above two squares, without links. For numeral work draw two window outlines, one with six panes and one completely empty. Do not add labels.
