@@ -25,10 +25,10 @@ A long paper strip with a picture of a school bus at the left (the start of the 
 
 Source for every day and month: 5 U.S.C. 6103, read 2026-11-19. No date is printed on a child's page; say the months aloud.
 
-## Supported work
+## Together, On your own and Partners
 
-Pairs set the seven cards on a strip mat with today marked: cards before or on today on the left, cards still to come on the right. Each pair says whom two cards remember ("I think this day remembers ___"). Hear the rotating six.
+Give each child the seven cards and mat. Scan the raised pictures for the presidents and both service clues. Children draw one purpose alone. Then pairs set the seven cards on a strip mat with today marked: cards before or on today on the left, cards still to come on the right. Each pair says whom two cards remember ("I think this day remembers ___"). Check the reasons against the pictures.
 
 ## Key (teacher)
 
-The order above, adjusted to the day you teach. A pair may place the first three cards on the left of a day in the winter and the rest on the right. The point is whom each card remembers, not the order alone.
+The order above, adjusted to the day you teach. On Presidents' Day, place the first four on or before today and the last three after today. The point is whom each card remembers, not the order alone.
