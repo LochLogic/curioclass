@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 45 maps: the school, Maple Park and Linden
 
-Say aloud first: "Maple Park and Linden are made up." Print "invented for practice" at the bottom of those two. The school map is made from our own school. Large print, thick black lines on white, a boxed key on each map. Leave the key visible while the map is used.
+Say aloud first: "Maple Park and Linden are made up." Print "invented for practice" at the bottom of those two. The school map is made from our own school. Large print, thick black lines on white, a boxed key on each map. Give each child all three maps. Keep the keys visible. Mark the meaning of the square in each of the two invented keys before using the six cards in pairs.
 
 ## Map 1: the school map (ours)
 

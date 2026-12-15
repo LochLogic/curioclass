@@ -5,6 +5,7 @@ unit: 3.3
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 51 sides 1 and 2. Check growing and harvest first. Keep shuffled stage strips for Partners.
 ---
 # Food evidence, then structure observations
 

@@ -5,7 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
-teacher_note: After the one-minute private return, allow four minutes for retrieval. Partners rehearse the claim detail in parallel, 45 seconds each; each child then marks their own paper. Collect all papers for unmarked feedback on day 43.
+teacher_note: Day 42 uses side 1 only. After the private one-minute return, scan all four minutes of individual retrieval. Save partner rehearsal for Partners and give unmarked feedback on day 43.
 ---
 # A short look back
 

@@ -14,4 +14,6 @@ The day's rotating six read the card to you, two minutes each. On days 53 and 54
 - **Cycle 10 patterns (three sounds of -ed; would-contractions).** asked, played, lifted, planted, called, tossed, he'd, I'd, you'd
 - **A sentence.** He'd lifted the box and asked for the lid.
 
-Partner word card for day 57: asked, played, lifted, planted, called, tossed, she'd, we'd. Dictated words: they'd, called.
+Partner word card for day 57: asked, played, lifted, planted, called, tossed, she'd, we'd.
+
+Use the dated oral log. One teacher hears six children for two minutes each. On day 57 take all six in Rotation. Keep the five-day log. Check the second group together during the first twelve minutes of fresh response. Keep these turns separate from the tickets.
