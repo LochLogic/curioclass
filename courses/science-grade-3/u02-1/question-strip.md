@@ -6,19 +6,19 @@ version: draft
 credit: ours
 ---
 
-# Our question strip (days 18 and 19)
+# My question strip (days 18 and 19)
 
-Our group: ____________
+Name: ____________ Group: ____________
 
-Our question: Does the gap change how far the clip leans?
+My question: ____________________________________________
 
 | | |
 |---|---|
-| Change | the gap |
+| Change |  |
 | Keep the same | |
 | Watch | |
 
-Three gaps (whole cm): ____ ____ ____
+Hold up your plan. Three gaps (whole cm): ____ ____ ____
 
 Tries at each gap: ____
 

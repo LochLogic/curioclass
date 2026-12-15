@@ -8,7 +8,7 @@ credit: ours
 
 # Lean strip and distance strip
 
-Cut out. Tape the lean strip under the hanging clip. Tape the distance strip beside it. Zero is at the end.
+Use a ruler to check the spacing. If needed, copy the marks a centimeter apart on card. Cut out. Tape the lean strip under the hanging clip. Tape the distance strip beside it. Zero is at the end.
 
 **Distance strip, whole centimeters**
 
