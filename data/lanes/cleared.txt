@@ -7,3 +7,12 @@ skills:english-language-arts-grade-3   # Claude read PASS 2026-12-15 (13 FIRM fi
 r3:retro-math   # Claude final reads 2026-12-15 math K u1-2 PASS (24 reports); Lemay "yes, go ahead"
 r3:retro-ela   # Claude final reads 2026-12-15 ELA K u1-2 PASS (34 reports)
 skills:english-language-arts-grade-4   # Claude read PASS 2026-12-15 (31 FIRM fixed, splits and exit words)
+r2:science   # Lemay 2026-12-15 "Yes, go." after Claude R2 reads (science 6 u1-2 PASS, PR 1612)
+r2:social-studies   # same (SS5 u5 PASS, PR 1613)
+proof:library   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
+proof:computer-science   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
+proof:cte   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
+proof:health   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
+proof:sel   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
+proof:physical-education   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
+proof:eld   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
