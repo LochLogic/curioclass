@@ -28,8 +28,8 @@ Goal: at least 5 of 10 marked fish get above the dam, within 8 tokens.
 - Ladder B: 5 tokens, 3 of 10 pass.
 - Ladder C: 12 tokens, 9 of 10 pass.
 
-Pairs mark each box. Ladder A meets both. Ladder B misses the count. Ladder C breaks the budget.
+Compare the trials with a partner. Mark your own boxes. Show both marks for each ladder.
 
 ## Merit argument
 
-Each child writes a claim, evidence and reason, with arrows. The record covers only the marked fish. The claim cannot cover all river life.
+Each child writes a claim, evidence and reason, with arrows. Add one limit on what the record shows.
