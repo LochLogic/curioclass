@@ -13,7 +13,7 @@ Five days, 10 to 14. The unit question is: why do we need our coats at morning r
 
 ## How the days run
 
-Each day is 30 minutes. Day 10 has no warm-up: the hook, a short retrieval of the unit 1 three-box strip and the first chart row come first. Days 11 to 14 open with a short warm-up or a repair for the last exit, then teaching, then the children's work in groups of five at table copies, a two-minute clean-up and a three-minute spoken exit. Pip the puppet speaks one line at a time. Every ask is spoken; children point, touch, sort, draw or say. Any child may pass.
+Each day is 30 minutes. Day 10 opens with a three-minute warm-up: the coat pictures beside their chart row and a short retrieval of the unit 1 three-box strip; then the first chart row is read. Days 11 to 14 open with a warm-up or a repair for the last exit, then teaching, a part where every child signals and the teacher checks, the children's own work (outdoors on days 11 and 12, at table copies in groups of five on days 13 and 14), a three-minute spoken exit every child answers, then clean-up. Pip the puppet speaks one line at a time. Every ask is spoken; children point, touch, sort, draw or say. Any child may pass.
 
 ## The ideas, at an adult's level
 
