@@ -15,4 +15,4 @@ What does it cost in money? ______________________
 
 What do I give up? ______________________
 
-You may write, draw, or tell the teacher at the side table.
+Try it on your own. You may write, draw or dictate.
