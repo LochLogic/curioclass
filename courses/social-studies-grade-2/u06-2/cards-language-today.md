@@ -7,7 +7,7 @@ credit: ours
 ---
 # Language Today card (the Cherokee Nation, worked example of day 78)
 
-Real nation, named by its own name, in the present tense. Summary in our words from the Nation's own pages. Credit line printed under the card: "Cherokee Nation, Tahlequah, Oklahoma, pages on learning the Cherokee language and on the Nation's government. Summary by Curio Class, not an exact quotation." Nothing sacred and no language exercise is copied. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Real nation, named by its own name, in the present tense. Summary in our words from the Nation's own pages. Credit line printed under the card: "Cherokee Nation, Tahlequah, Oklahoma, pages on learning the Cherokee language and on the Nation's government. Summary by Curio Class, not an exact quotation." Nothing sacred and no language exercise is copied.
 
 ## The card (read aloud)
 
@@ -18,4 +18,4 @@ Real nation, named by its own name, in the present tense. Summary in our words f
 
 ## The local nation (teacher-supplied)
 
-The teacher finds the nation whose homeland this town is, through that nation's own government site, and prints its education or language page with the title and link before day 78. The class reads two or three sentences, named by the nation's own name, in the present tense. If no free page is found, read one sentence that the nation is a living government with its own language and schools, linked to its site. Never substitute another nation's work for the local one.
+The teacher finds the nation whose homeland this town is, through that nation's own government site, and prints its education or language page with the title and link before day 78. The class reads two or three sentences, named by the nation's own name, in the present tense. If the page is unavailable, use the nation's own education publication and record its title. Leave any unsupported action unknown. Never substitute another nation's work for the local one.

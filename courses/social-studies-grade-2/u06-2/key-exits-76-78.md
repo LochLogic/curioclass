@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-2
 unit: 6.2
 version: draft, not yet taught
@@ -11,7 +12,13 @@ Teacher only. Keep apart from the child pieces (cards-exits-76-78.md); never han
 
 ## Card notes
 
-- Day 76 teaching cards (not exit cards): Ines and Tavo each saw it; the poster is a copy. Strip event cards: order 2010, 2012, 2014, 2015, 2022 on the table strips; the gate, in the teacher's model, in the box.
+Read each ask once. Have every child turn over a prepared response on the same signal. Allow 30 seconds per simple reveal and one minute for a built response. Record exceptions on the grid. Everyone shows together except during the individual day 75 interviews. Check every response, including private signals. Accept a clear equivalent in any language. Never infer a reason from a blank. Keep marks by part. Budget 30 tickets at 20 seconds each after class, ten minutes.
+
+- Day 76. Look for the dot under the unknown box, the clock card, a limit outside the memory and one finger, separately. Other valid limits count.
+- Day 77. Look for the circle, a route in memory or telling, and sharing or passing on. Accept different card orders that express the same reasoning.
+- Day 78. The first response uses the numbered choices. A wrong group alone does not establish erasure. For the next two, children say the answer and raise the matching line, orchard then market.
+
+- Day 76 teaching cards (not exit cards): Ines and Tavo each saw it; the poster is a copy. Strip event cards: order 2010, 2012, 2014, 2015, 2022 on individual strips; the gate, in the teacher's model, in the box.
 - Marking scale: shown, shown with help, not yet seen.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
@@ -52,8 +59,8 @@ Teacher only. Keep apart from the child pieces (cards-exits-76-78.md); never han
 
 - **X78** asks: Four cards. Cards 1, 2 and 4 are about Eddyford, an invented town. Card 1: a family that came this year started a night market for foods. Card 2: families who have always lived in Eddyford keep the old orchard open to all. Card 3 is real, from the Seneca Nation of Indians' own pages: the Seneca Nation is a government whose constitution was established in 1848, and its language departments offer Seneca language classes. Card 4: the town hall bell rings at noon. Put a token on the card that shows what the Seneca Nation adds today.
   - Answer: Card 3.
-  - Wrong: The token is on card 1. (error L, a card that shows another group, not the Seneca Nation; the living nation's addition today not seen)
-  - Wrong: The token is on card 2. (error L, a card that shows another group, not the Seneca Nation; the living nation's addition today not seen)
+  - Wrong: The token is on card 1. (error x, another group chosen, no letter. Check separately for evidence of erasure)
+  - Wrong: The token is on card 2. (error x, another group chosen, no letter. Check separately for evidence of erasure)
   - Wrong: The token is on card 4. (error H, a card that shows no group adding anything chosen)
 - **X78b** asks: Look again at the four cards. Say what the families who have always lived in Eddyford added to the town.
   - Answer: They keep the old orchard open to all.
