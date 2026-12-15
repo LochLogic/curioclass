@@ -7,7 +7,7 @@ credit: ours
 ---
 # Course check 3: the cards for days 137 and 138
 
-Print each card on its own page. Every card is made up, for practice: print that at the bottom. The teacher reads each card aloud once, just before its questions. The key is in key-check3.md (teacher only). Draw the maps from the layouts below.
+Print each card on its own page. Every card is made up, for practice: print that at the bottom. Read the labels, legends and cases aloud once. Keep layout instructions private. The key is in key-check3.md (teacher only). Draw the maps from the layouts below. Space the school and town hall four scale bars apart.
 
 ## Day 137, card 1: the Oak Region Map
 
