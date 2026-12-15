@@ -488,3 +488,127 @@ s04-F56-G,Only a tax rate mattered.,,,G,Connect limited relief to continuing col
 s04-F56-Z,The Constitution already governed.,,,Z,Identify the Articles as the plan under review.
 s04-P56-recall,The event date always tells when someone wrote.,,,x,Distinguish making a record from the event recorded.
 s04-P57-recall,Any two copied lines will do.,,,R,Explain how a relevant detail helps test or support a claim.
+s05-X60,Personal interest alone explains importance to others.,,,S,Use only for this stated misconception. Omits another audience's stakes. On 61 connect the question to someone seeking protection.
+s05-X61,The Preamble gives unlimited government power.,,,J,Use only for this stated misconception. Confuses goals with grants of authority. On 63 contrast a stated purpose with a limited power.
+s05-X61b,House seats are equal by state and Senate seats follow population.,,,V,"Use only for this stated misconception. Reverses the chambers' arrangements. On 61 match each chamber to its representation rule, then label a fresh two-state diagram."
+s05-X61b,Equal Senate seats and the Three-Fifths count were the same settlement.,,,U,Use only for this stated misconception. Conflates two bargains. On 62 sort House apportionment and Senate equality.
+s05-X62,Every political compromise was fair.,,,M,Use only for this stated misconception. Equates agreement with justice. On 62 identify whose power grew and whose rights remained denied.
+s05-X62b,The Three-Fifths Compromise gave enslaved people partial voting rights.,,,D,"Use only for this stated misconception. Confuses population apportionment with individual rights. On 62 trace seats and electors gained by enslavers, not votes for enslaved people."
+s05-X62b,The Three-Fifths count measured human worth.,,,R,"Use only for this stated misconception. Confuses apportionment with humanity. On 62 trace the count to enslavers' political gains, never a judgment of worth."
+s05-X62b,Equal Senate seats and the Three-Fifths count were the same settlement.,,,U,Use only for this stated misconception. Conflates two bargains. On 62 sort House apportionment and Senate equality.
+s05-X63,The Constitution gave everyone equal rights.,,,E,Use only for this stated misconception. Confuses ideals with legal participation. On 67 compare the text with documented exclusions.
+s05-X63,Naming evidence without explaining its link is enough.,,,I,Use only for this stated misconception. Omits reasoning. On 72 explain how a fresh detail supports a principle or claim.
+s05-X63,The Preamble gives unlimited government power.,,,J,Use only for this stated misconception. Confuses goals with grants of authority. On 63 contrast a stated purpose with a limited power.
+s05-X63b,Naming evidence without explaining its link is enough.,,,I,Use only for this stated misconception. Omits reasoning. On 72 explain how a fresh detail supports a principle or claim.
+s05-X64,The President makes all laws.,,,B,"Use only for this stated misconception. Confuses branch duties. On 64 sort making, administering and interpreting laws."
+s05-X65,The branches never share power.,,,K,"Use only for this stated misconception. Misses checks. On 65 rebuild nomination and confirmation arrows, then try a new check."
+s05-X66,"Federal, state and local are the three branches.",,,C,Use only for this stated misconception. Confuses levels with jobs. On 66 cross-sort level and branch.
+s05-X66b,Changing an office's selection method must change its duties.,,,Z,"Use only for this stated misconception. Conflates choosing an official with the official's job. On 66 separate selection and duties on two cards, then compare a new office across time."
+s05-X67,The Constitution gave everyone equal rights.,,,E,Use only for this stated misconception. Confuses ideals with legal participation. On 67 compare the text with documented exclusions.
+s05-X67,No woman could own property.,,,N,Use only for this stated misconception. Erases property-law variation. On 67 contrast an unmarried woman's ownership with married women's restricted control under coverture.
+s05-X67,No woman could vote.,,,X,Use only for this stated misconception. Erases voting-law variation. On 67 contrast qualifying women voting under New Jersey rules with women's exclusion elsewhere.
+s05-X68,The President approves constitutional amendments.,,,F,Use only for this stated misconception. Ordinary lawmaking is confused with constitutional change. On 68 label proposal and ratification separately; check a fresh incomplete process.
+s05-X68,A simple majority of states can ratify an amendment.,,,T,Use only for this stated misconception. Misses the constitutional threshold. On 68 contrast half with three-fourths on a state-count diagram.
+s05-X68,A simple congressional majority can propose an amendment.,,,AA,"Use only for this stated misconception. Confuses an ordinary majority with Article V's proposal threshold. On 68 label two-thirds in each house on a proposal diagram, then test a fresh vote."
+s05-X69,The Ninth gives Congress undelegated powers.,,,W,"Use only for this stated misconception. Misreads retained rights as a grant of power. On 69 connect the Ninth's words to rights people keep, then correct a fresh claim about congressional power."
+s05-X69,The Tenth lists all individual freedoms.,,,Y,"Use only for this stated misconception. Misreads reserved powers as a complete list of freedoms. On 69 identify who retains undelegated powers, then explain a fresh reserved-power case."
+s05-X69,Every amendment creates a new individual freedom.,,,O,Use only for this stated misconception. Misses retained rights and reserved powers. On 69 sort the Ninth and Tenth beside rights safeguards.
+s05-X70,A rule exists only because a leader says so.,,,A,Use only for this stated misconception. Omits public purposes and origins. On 70 connect a rule to its problem and authority.
+s05-X70,Naming evidence without explaining its link is enough.,,,I,Use only for this stated misconception. Omits reasoning. On 72 explain how a fresh detail supports a principle or claim.
+s05-X71,Matching words prove matching purposes.,,,H,"Use only for this stated misconception. Ignores source situations. On 71 compare maker, date, audience and purpose."
+s05-X71,Different sources must say identical things.,,,Q,Use only for this stated misconception. Misses complementary evidence. On 71 compare a shared topic with distinct contributions.
+s05-X72,Naming evidence without explaining its link is enough.,,,I,Use only for this stated misconception. Omits reasoning. On 72 explain how a fresh detail supports a principle or claim.
+s05-X72T,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception. Misses overlapping chronology. On 72 plot the Convention and Ordinance in parallel, retaining the Articles."
+s05-Q1,Naming evidence without explaining its link is enough.,,,I,Use only for this stated misconception. Omits reasoning. On 72 explain how a fresh detail supports a principle or claim.
+s05-Q1,The Preamble gives unlimited government power.,,,J,Use only for this stated misconception. Confuses goals with grants of authority. On 63 contrast a stated purpose with a limited power.
+s05-Q1b,The Constitution gave everyone equal rights.,,,E,Use only for this stated misconception. Confuses ideals with legal participation. On 67 compare the text with documented exclusions.
+s05-Q2,The President makes all laws.,,,B,"Use only for this stated misconception. Confuses branch duties. On 64 sort making, administering and interpreting laws."
+s05-Q2b,The branches never share power.,,,K,"Use only for this stated misconception. Misses checks. On 65 rebuild nomination and confirmation arrows, then try a new check."
+s05-Q3a,"Federal, state and local are the three branches.",,,C,Use only for this stated misconception. Confuses levels with jobs. On 66 cross-sort level and branch.
+s05-Q3a,School responsibilities belong only to local government.,,,L,Use only for this stated misconception. Misses state duties. On 66 compare state requirements with local services.
+s05-Q3a,The Preamble gives unlimited government power.,,,J,Use only for this stated misconception. Confuses goals with grants of authority. On 63 contrast a stated purpose with a limited power.
+s05-Q3b,Changing an office's selection method must change its duties.,,,Z,"Use only for this stated misconception. Conflates choosing an official with the official's job. On 66 separate selection and duties on two cards, then compare a new office across time."
+s05-Q3b,"Federal, state and local are the three branches.",,,C,Use only for this stated misconception. Confuses levels with jobs. On 66 cross-sort level and branch.
+s05-Q3c,A rule exists only because a leader says so.,,,A,Use only for this stated misconception. Omits public purposes and origins. On 70 connect a rule to its problem and authority.
+s05-Q4,The Preamble gives unlimited government power.,,,J,Use only for this stated misconception. Confuses goals with grants of authority. On 63 contrast a stated purpose with a limited power.
+s05-Q4,House seats are equal by state and Senate seats follow population.,,,V,"Use only for this stated misconception. Reverses the chambers' arrangements. On 61 match each chamber to its representation rule, then label a fresh two-state diagram."
+s05-Q4,Equal Senate seats and the Three-Fifths count were the same settlement.,,,U,Use only for this stated misconception. Conflates two bargains. On 62 sort House apportionment and Senate equality.
+s05-Q4b,The Three-Fifths Compromise gave enslaved people partial voting rights.,,,D,"Use only for this stated misconception. Confuses population apportionment with individual rights. On 62 trace seats and electors gained by enslavers, not votes for enslaved people."
+s05-Q4b,The Three-Fifths count measured human worth.,,,R,"Use only for this stated misconception. Confuses apportionment with humanity. On 62 trace the count to enslavers' political gains, never a judgment of worth."
+s05-Q4b,Every political compromise was fair.,,,M,Use only for this stated misconception. Equates agreement with justice. On 62 identify whose power grew and whose rights remained denied.
+s05-Q5,No woman could vote.,,,X,Use only for this stated misconception. Erases voting-law variation. On 67 contrast qualifying women voting under New Jersey rules with women's exclusion elsewhere.
+s05-Q5,No woman could own property.,,,N,Use only for this stated misconception. Erases property-law variation. On 67 contrast an unmarried woman's ownership with married women's restricted control under coverture.
+s05-Q5,The Constitution gave everyone equal rights.,,,E,Use only for this stated misconception. Confuses ideals with legal participation. On 67 compare the text with documented exclusions.
+s05-Q6a,A simple majority of states can ratify an amendment.,,,T,Use only for this stated misconception. Misses the constitutional threshold. On 68 contrast half with three-fourths on a state-count diagram.
+s05-Q6a,The President approves constitutional amendments.,,,F,Use only for this stated misconception. Ordinary lawmaking is confused with constitutional change. On 68 label proposal and ratification separately; check a fresh incomplete process.
+s05-Q6a,A simple congressional majority can propose an amendment.,,,AA,"Use only for this stated misconception. Confuses an ordinary majority with Article V's proposal threshold. On 68 label two-thirds in each house on a proposal diagram, then test a fresh vote."
+s05-Q6b,All freedoms are unlimited.,,,G,Use only for this stated misconception. Misses legal limits. On 69 distinguish a protected activity from an unsupported absolute claim.
+s05-Q6b,Every amendment creates a new individual freedom.,,,O,Use only for this stated misconception. Misses retained rights and reserved powers. On 69 sort the Ninth and Tenth beside rights safeguards.
+s05-Q6b,The Ninth gives Congress undelegated powers.,,,W,"Use only for this stated misconception. Misreads retained rights as a grant of power. On 69 connect the Ninth's words to rights people keep, then correct a fresh claim about congressional power."
+s05-Q6b,The Tenth lists all individual freedoms.,,,Y,"Use only for this stated misconception. Misreads reserved powers as a complete list of freedoms. On 69 identify who retains undelegated powers, then explain a fresh reserved-power case."
+s05-Q7a,All freedoms are unlimited.,,,G,Use only for this stated misconception. Misses legal limits. On 69 distinguish a protected activity from an unsupported absolute claim.
+s05-Q7a,A rule exists only because a leader says so.,,,A,Use only for this stated misconception. Omits public purposes and origins. On 70 connect a rule to its problem and authority.
+s05-Q7b,Matching words prove matching purposes.,,,H,"Use only for this stated misconception. Ignores source situations. On 71 compare maker, date, audience and purpose."
+s05-Q7b,Different sources must say identical things.,,,Q,Use only for this stated misconception. Misses complementary evidence. On 71 compare a shared topic with distinct contributions.
+s05-Q7c,Naming evidence without explaining its link is enough.,,,I,Use only for this stated misconception. Omits reasoning. On 72 explain how a fresh detail supports a principle or claim.
+s05-R75-1,The branches never share power.,,,K,"Use only for this stated misconception. Misses checks. On 65 rebuild nomination and confirmation arrows, then try a new check."
+s05-R75-1,The President makes all laws.,,,B,"Use only for this stated misconception. Confuses branch duties. On 64 sort making, administering and interpreting laws."
+s05-R75-2,The Constitution gave everyone equal rights.,,,E,Use only for this stated misconception. Confuses ideals with legal participation. On 67 compare the text with documented exclusions.
+s05-R75-2,No woman could own property.,,,N,Use only for this stated misconception. Erases property-law variation. On 67 contrast an unmarried woman's ownership with married women's restricted control under coverture.
+s05-R75-2,No woman could vote.,,,X,Use only for this stated misconception. Erases voting-law variation. On 67 contrast qualifying women voting under New Jersey rules with women's exclusion elsewhere.
+s05-R75-3,A simple majority of states can ratify an amendment.,,,T,Use only for this stated misconception. Misses the constitutional threshold. On 68 contrast half with three-fourths on a state-count diagram.
+s05-R75-3,The President approves constitutional amendments.,,,F,Use only for this stated misconception. Ordinary lawmaking is confused with constitutional change. On 68 label proposal and ratification separately; check a fresh incomplete process.
+s05-R75-3a,A simple congressional majority can propose an amendment.,,,AA,"Use only for this stated misconception. Confuses an ordinary majority with Article V's proposal threshold. On 68 label two-thirds in each house on a proposal diagram, then test a fresh vote."
+s05-R75-4,The Ninth gives Congress undelegated powers.,,,W,"Use only for this stated misconception. Misreads retained rights as a grant of power. On 69 connect the Ninth's words to rights people keep, then correct a fresh claim about congressional power."
+s05-R75-4,Every amendment creates a new individual freedom.,,,O,Use only for this stated misconception. Misses retained rights and reserved powers. On 69 sort the Ninth and Tenth beside rights safeguards.
+s05-R75-4b,All freedoms are unlimited.,,,G,Use only for this stated misconception. Misses legal limits. On 69 distinguish a protected activity from an unsupported absolute claim.
+s05-R75-4c,The Tenth lists all individual freedoms.,,,Y,"Use only for this stated misconception. Misreads reserved powers as a complete list of freedoms. On 69 identify who retains undelegated powers, then explain a fresh reserved-power case."
+s05-R75-5,Matching words prove matching purposes.,,,H,"Use only for this stated misconception. Ignores source situations. On 71 compare maker, date, audience and purpose."
+s05-R75-5,Different sources must say identical things.,,,Q,Use only for this stated misconception. Misses complementary evidence. On 71 compare a shared topic with distinct contributions.
+s05-R75-5,Naming evidence without explaining its link is enough.,,,I,Use only for this stated misconception. Omits reasoning. On 72 explain how a fresh detail supports a principle or claim.
+s05-R75-6,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception. Misses overlapping chronology. On 72 plot the Convention and Ordinance in parallel, retaining the Articles."
+s05-R75-7,Equal Senate seats and the Three-Fifths count were the same settlement.,,,U,Use only for this stated misconception. Conflates two bargains. On 62 sort House apportionment and Senate equality.
+s05-R75-7,House seats are equal by state and Senate seats follow population.,,,V,"Use only for this stated misconception. Reverses the chambers' arrangements. On 61 match each chamber to its representation rule, then label a fresh two-state diagram."
+s05-R75-7d,The Three-Fifths Compromise gave enslaved people partial voting rights.,,,D,"Use only for this stated misconception. Confuses population apportionment with individual rights. On 62 trace seats and electors gained by enslavers, not votes for enslaved people."
+s05-R75-7r,The Three-Fifths count measured human worth.,,,R,"Use only for this stated misconception. Confuses apportionment with humanity. On 62 trace the count to enslavers' political gains, never a judgment of worth."
+s05-R75-7m,Every political compromise was fair.,,,M,Use only for this stated misconception. Equates agreement with justice. On 62 identify whose power grew and whose rights remained denied.
+s05-R75-8,Changing an office's selection method must change its duties.,,,Z,"Use only for this stated misconception. Conflates choosing an official with the official's job. On 66 separate selection and duties on two cards, then compare a new office across time."
+s05-R75-8c,"Federal, state and local are the three branches.",,,C,Use only for this stated misconception. Confuses levels with jobs. On 66 cross-sort level and branch.
+s05-R75-9,School responsibilities belong only to local government.,,,L,Use only for this stated misconception. Misses state duties. On 66 compare state requirements with local services.
+s05-R75-11,The Preamble gives unlimited government power.,,,J,Use only for this stated misconception. Confuses goals with grants of authority. On 63 contrast a stated purpose with a limited power.
+s05-R75-11a,A rule exists only because a leader says so.,,,A,Use only for this stated misconception. Omits public purposes and origins. On 70 connect a rule to its problem and authority.
+s05-Q3bd,Changing an office's selection method must change its duties.,,,Z,Use only for the stated error. Do not deduct again on the shared response.
+s05-Q7claim,All freedoms are unlimited.,,,G,Use only for the stated error. Do not deduct again on the shared response.
+s05-Q7find,Matching words prove matching purposes.,,,H,Use only for the stated error. Do not deduct again on the shared response.
+s05-Q7cite,Naming evidence without explaining its link is enough.,,,I,Use only for the stated error. Do not deduct again on the shared response.
+s05-P60,I like this letter.,,,x,No smaller question or source to investigate.
+s05-P60-recall,The Capitol is a level.,,,x,A building is confused with a jurisdiction.
+s05-P61,Madison made every proposal.,,,x,Recording a proposal does not establish authorship.
+s05-P61-recall,A new state gained only a name.,,,x,Misses a constitution and congressional voice.
+s05-P62,The demand gave each enslaved person a ballot.,,,x,"It concerned representation, not voting by those counted."
+s05-P63,Justice lets officials do anything.,,,x,A goal alone gives no such authority.
+s05-P64,The President writes every law.,,,x,Carrying out a law is confused with making it.
+s05-P65,The arrow means the branches meet.,,,x,It names no constraint or evidence.
+s05-P66,The state court belongs to the executive level.,,,x,Confuses job and level.
+s05-P67,All women had the same property restrictions.,,,x,Drops the qualifications in the property note.
+s05-P68,The proposal finished approval in 1789.,,,x,Proposal and final ratification are distinct.
+s05-P69,Every protection applies without limits.,,,x,Ignores qualifying language.
+s05-P70,"Madison spoke in 1789, so his changes passed.",,,x,The date of a speech does not establish a result.
+s05-P62-recall,Both chambers use population.,,,x,Misses equal Senate representation.
+s05-P63-recall,The bargain freed everyone.,,,x,The count affected political power.
+s05-P64-recall,The White House is legislative.,,,x,Confuses the President with Congress.
+s05-P65-recall,Congress decides court cases.,,,x,Confuses courts and lawmakers.
+s05-P66-recall,"Legislative, executive and judicial.",,,x,These are branches.
+s05-P67-recall,An aim proves everyone enjoyed it.,,,x,Confuses intention and protection.
+s05-P68-recall,A proposal is ratification.,,,x,Confuses a proposed change with approval.
+s05-P69-recall,Only town governments.,,,x,Misses the original federal scope.
+s05-P70-recall,A petition announces an official decision.,,,x,Asking for action is different from deciding.
+s05-P71-recall,A request proves people got what they wanted.,,,x,A response or result needs separate evidence.
+s05-P71,Madison listened to both messages because his name appears twice.,,,x,Read the direction of each label. Madison gives the speech.
+s05-P71-repair,The benches now have shade.,,,x,The request establishes the desired action only.
+s05-P72-repair,"The heading gives a date, so my claim is true.",,,x,A date needs a relevant connection.
+s05-P72,"The Preamble promises liberty, so everyone was free.",,,x,Check the freedom promise against the petitioners' claim.
+s05-P72-scale,1748 belongs halfway between 1740 and 1750.,,,x,Compare elapsed years to the whole ten-year gap.
+s05-P75-limit,An old source cannot tell us anything.,,,x,A source can support some claims while leaving others open.
+s05-Q8,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception, such as crossing out the mill once the bridge is placed. Misses that earlier developments last. Replot each event on its own year with equal spaces."
+s05-Q9,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception, such as saying the market ended when the ferry began. Misses overlapping chronology. Draw the three bands in parallel and mark the shared years."
