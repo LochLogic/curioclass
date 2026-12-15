@@ -17,9 +17,9 @@ Print "invented for practice" under each card. No people in any picture.
 3. A tall tree with wide roots holding a slope.
 4. A fabric mat staked down across a bare path.
 
-**Say (teacher):** "These are four ways to hold soil. Point to the ones that hold soil with roots. Point to the one that holds it with cloth."
+**Say (teacher):** "These are four ways to hold soil. Point to the ones that hold soil with roots. Point to the one that holds it with cloth. Show your own prediction for the two test trays."
 
-**Key (teacher):** Roots: 1, 2 and 3. Cloth: 4.
+**Key (teacher):** Roots: 1, 2 and 3. Cloth: 4. Check both guesses before testing. The seedlings have no established root mat.
 
 ## Result bar card
 
