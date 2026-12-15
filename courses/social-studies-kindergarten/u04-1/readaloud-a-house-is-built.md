@@ -24,6 +24,5 @@ Workers clear the ground. Workers build the walls. Workers put on the roof. Work
 
 The cards go on a second strip, left to right, each tied to the one before it: "What happened just before the roof?" (the walls). A roof needs walls to sit on, and a painted wall must be there to be painted, so this order is a fact of the pretend house itself. Say first, next, last, before and after for two pairs: "The walls come before the roof." Moss shows error H by putting the painting before the walls.
 
-## Key (teacher)
 
-Clear the ground, build the walls, put on the roof, paint inside. The first is clearing; the last is painting.
+Give each child four loose cards. Scan each raised choice in turn, reread the linked events for a reversal and try again. Children rebuild their own strip before partners compare. Keep cards for the day 37 opening.

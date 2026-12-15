@@ -7,6 +7,8 @@ credit: ours
 ---
 # Teacher key: Model place map and resource cards (day 42)
 
+Six groups of five. Check each separate mat at each prompt. Allow one minute each for plant and animal, half reading and half drawing. For people use 15 seconds reading, 45 drawing, five eight-second spoken links including notes and 20 to swap. Keep model responses for day 43. No coaching. Preserve the first try separately from the revision. Score only after revision.
+
 Teacher only. Never print this page; it answers the printed piece [cards-assessment-model](cards-assessment-model.md).
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
