@@ -23,8 +23,7 @@ Tomas rolls the ball back. *(Card: Tomas with a ball rolling away from him. One 
 
 ## How it is used
 
-The four cards go on a strip left to right. Name the strip a **timeline**: a picture strip read left to right. Say first, next, last, before and after for two pairs of cards ("Ria kicks the ball before it rolls under the bush"). Ask "What happened just before this?" for each card to tie it to the one before it (error A).
+The four cards go on a strip left to right. Name the strip a **timeline**: a picture strip read left to right. Say first, next, last, before and after for two pairs of cards ("Ria kicks the ball before it rolls under the bush"). Ask "What happened just before this?" for each card after the first to tie it to the one before it (error A).
 
-## Key (teacher)
 
-Order: Ria kicks the ball, the ball rolls under the bush, Tomas finds it, Tomas rolls it back.
+Move the word labels to the wall after modeling.
