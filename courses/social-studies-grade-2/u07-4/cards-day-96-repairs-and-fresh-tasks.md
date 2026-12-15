@@ -5,31 +5,70 @@ unit: 7.4
 version: draft, not yet taught
 credit: ours
 ---
-# Repair and fresh task cards, day 96
+# Day 96 group cards and written moves
 
-Every card prints "invented for practice" and "Made by Curio Class" in small letters. Plain black line drawing on white. Never from the check packets. Read every card aloud once.
+Invented for practice by Curio Class.
 
-## Group 1: two accounts (errors N, O, P)
+1. Accounts. Find what matches and what differs. Trace how each writer knew.
+2. Move. Put the events in order. Say what caused the change.
+3. Claim. Pick two useful cards. Give a fact from each and name its source.
+4. Trade and memory. Explain a trade. Trace what someone brought to its use.
 
-**Hill Fair notes (repair):** Two short notes. Note 1: It rained after lunch. Eight children ran for the barn. Note 2, told to its writer by a friend: It rained before lunch. Eight children ran for the barn. Pairs find the detail both say, then say how each writer knew.
-**Orchard Gap notes (fresh task):** Two notes about a market-day wind. The first note, by a stallholder who stood at the gap: The wind took three awnings. The second note, by a visitor told it by a friend: The wind took three awnings and a cart.
+## Hill Fair notes
 
-## Group 2: a move (errors Q, R)
+1. I saw rain after lunch. Eight children ran for the barn.
+2. My friend told me it rained before lunch. Eight children ran for the barn.
 
-**Ice Road card (repair):** Three pictures: a frozen pond, a stopped ferry, a farmer carrying cheese over the ice. Pairs lay them first and next.
+## Ice Road cards
 
-## Group 3: a claim with two facts (errors S, T)
+Farmers carried cheese over the ice. | The pond froze early. | The ferry stopped.
 
-**Larch Harbor Card (fresh task):** A harbor with many boats at a long dock, a crane, and a sign for a fish market. **Caption, read aloud:** Larch Harbor is a place made up for practice. Made by Curio Class.
-**Pip's claim (repair):** The harbor is busy because it is good. Pairs say what is missing.
+## Harbor cards
 
-## Group 4: a label and a memory (errors U, V)
+Pip says, "The harbor is busy because it is good."
 
-**Rice Label (repair):** Rice from the wet river fields of Marlowe, sold in Tolliver, a dry land where rice does not grow.
-**Drum Memory (repair):** I brought my aunt's drum. Pairs say what the newcomer brought.
+- Dock Card by Curio Class. Six boats left the dock this morning.
+- Flower Card by Curio Class. A bright yellow flower grows by the dock.
+- Market Card by Curio Class. Ten carts brought fish to the market today.
 
-## Written move strips (one for each group)
+## Rice Label
 
-Group 1: underline what both notes say; say how each writer knew. Group 2: lay the pictures first and next; say the cause. Group 3: say the frame with two fact cards: I think ___ because ___ and ___. The ___ shows ___, made by ___. Group 4: say why Tolliver trades for rice; say what the drum added.
+Grown in the wet river fields of Marlowe. Sold in Tolliver, a dry land where rice does not grow.
 
-<!-- The day 96 key is on its own teacher page, key-exits-96.md, kept apart from these cards. -->
+## Drum Memory
+
+I brought my aunt's drum. I played it at the town dance.
+
+<div style="break-before:page"></div>
+
+## Mill Park
+
+Invented for practice by Curio Class.
+
+<div style="font-size:18pt;line-height:2">
+<p><b>Park Note</b></p>
+<p>A singer waved. The band played twice.</p>
+<p><b>Stage Note</b></p>
+<p>The band played twice. A singer joined in.</p>
+</div>
+
+<div style="break-before:page"></div>
+
+## Orchard Gap
+
+Invented for practice by Curio Class.
+
+<div style="font-size:18pt">
+<p><b>Note from a stallholder</b></p>
+<p>I stood at the gap on market day. The wind took three awnings.</p>
+<p><b>Note from a visitor</b></p>
+<p>A friend told me the wind took three awnings and a cart.</p>
+</div>
+
+## Larch Harbor Card
+
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Larch Harbor with boats, a long dock, a crane and a market sign" viewBox="0 0 660 235" width="100%" style="font:22px sans-serif"><g fill="none" stroke="black" stroke-width="3" stroke-linejoin="round">
+<path d="M8 120 H650 M8 101 H650 M17 121 V160 M152 121 V160 M295 121 V160 M435 121 V160 M618 121 V160 M360 101 V12 L240 48 H361 M240 48 v32 q-9 12 -14 0 M367 12 l33 89 M474 101 V28 H636 V101"/>
+<path transform="translate(19 160)" d="M0 0 H104 L85 22 H19 Z M47 0 v-47 l34 39 H47" fill="white"/><path transform="translate(140 192)" d="M0 0 H104 L85 22 H19 Z M47 0 v-47 l34 39 H47" fill="white"/><path transform="translate(268 160)" d="M0 0 H104 L85 22 H19 Z M47 0 v-47 l34 39 H47" fill="white"/><path transform="translate(407 192)" d="M0 0 H104 L85 22 H19 Z M47 0 v-47 l34 39 H47" fill="white"/><path transform="translate(528 160)" d="M0 0 H104 L85 22 H19 Z M47 0 v-47 l34 39 H47" fill="white"/>
+</g><text x="488" y="72">Fish market</text></svg></div>
+Invented for practice by Curio Class.
