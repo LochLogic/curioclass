@@ -610,3 +610,5 @@ s05-P72-repair,"The heading gives a date, so my claim is true.",,,x,A date needs
 s05-P72,"The Preamble promises liberty, so everyone was free.",,,x,Check the freedom promise against the petitioners' claim.
 s05-P72-scale,1748 belongs halfway between 1740 and 1750.,,,x,Compare elapsed years to the whole ten-year gap.
 s05-P75-limit,An old source cannot tell us anything.,,,x,A source can support some claims while leaving others open.
+s05-Q8,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception, such as crossing out the mill once the bridge is placed. Misses that earlier developments last. Replot each event on its own year with equal spaces."
+s05-Q9,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception, such as saying the market ended when the ferry began. Misses overlapping chronology. Draw the three bands in parallel and mark the shared years."

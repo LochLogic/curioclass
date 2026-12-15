@@ -167,6 +167,14 @@ Score the paragraph as one response. Count one point for each selected and attri
 
 Attribute the search concern to Virginia or Mason and requests for limits to Congress reporting state demands. Count each relevant attributed detail once across selection and use.
 
+## s05-Q8
+
+Mark 1800, 1810, 1820, 1830 and 1840 with equal spaces. Mill 4 years past 1800, a little under halfway to 1810. Bridge halfway between 1810 and 1820. School 2 years past 1820. Library 2 years before 1840. Credit equal spacing and each placement separately.
+
+## s05-Q9
+
+The road and the market shared 1809 to 1812, or the ferry and the market shared 1814 to 1820. The market kept going while the other began or ended; neither replaced it. The road and the ferry never overlap. Credit the pair and the shared years separately.
+
 ## s05-R75-1
 
 Two-thirds of each house can override the veto.

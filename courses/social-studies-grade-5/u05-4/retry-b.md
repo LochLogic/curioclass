@@ -49,7 +49,7 @@ _______________________________________
 
 ## R75-7d
 
-Invented for practice. Three-Fifths exhibit. Label under review. The count granted partial votes. Correct the label and explain its mistake.
+Invented for practice. Three-Fifths exhibit. Label under review. The count granted partial votes. Correct the label by explaining its mistake.
 
 _______________________________________
 
@@ -59,7 +59,7 @@ _______________________________________
 
 ## R75-7r
 
-Invented for practice. Three-Fifths exhibit. Label under review. The count measured human worth. Correct the label and explain its mistake.
+Invented for practice. Three-Fifths exhibit. Label under review. The count measured human worth. Correct the label by explaining its mistake.
 
 _______________________________________
 
