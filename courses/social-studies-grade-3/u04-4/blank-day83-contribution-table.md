@@ -16,12 +16,10 @@ Name: ______________________
 | Basket card | | | |
 | Wild rice card | | | |
 
-What contributions continue? ______________________
+Show each row. Write your link on your page.
 
-How does that help our big question? ______________________
+Fix the weak card on your own page. "The ______ Nation ______. The source is ______."
 
-Two cards to write: "The ______ Nation ______. The source is ______."
-
-One sentence about a contribution that continues today: ______________________
+Write your own sentence about continuing work on your page.
 
 You may write, draw, or tell the teacher at the side table.
