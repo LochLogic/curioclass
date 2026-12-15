@@ -10,6 +10,18 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
+## Checks before independent work
+
+Check every child's mark. Point back to the source on a miss and check again. Keep these checks separate from individual paper exits.
+
+142, P142. Both GR and CH-T support gold seeking. CH-T adds other work.
+
+143, P143. The organization traces its start to 1935. Current services have no start date here.
+
+144, P144. MT identifies community life today. An arrival date remains unknown.
+
+145, P145. Masons are people moving in the invented Northeast record dated 1820.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 142

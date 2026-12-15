@@ -12,6 +12,7 @@ audience: teacher
 
 Teacher only. Before class, separate this file from student copies.
 Read each record headed invented aloud as invented for practice.
+Check each child's independent paper. On 89 collect X89-2 with X89-1 in the Exit box. On 90 collect the X90-1 map with X90-2 in the Exit box. On 91 collect the new drawing.
 
 ## s05-X89-1
 

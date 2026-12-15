@@ -13,7 +13,11 @@ Four days finish the water opinion essay. Children draft a closing sentence, edi
 
 ## How the days run
 
-Each day is 90 minutes. Days 142 and 143 are working days: a long-words block, a skills block, then drafting, peer talk and revision. Days 144 and 145 are check days with silent routines, no teaching, and short audits of what was learned. Each day ends with a five-minute exit on paper. Exits are unscored; the check-day items are scored from the work itself.
+Teaching days begin with 30 minutes of Skills. Give each child paper for a board and a separate slip. Retrieve the day’s earlier parts or combine the two sentences. In Together, check every board before the group reads each word. Rebuild a missed part and try again. Use the weekly passage for three short reads with a partner, then work alone. Give the catch-up group ten minutes across these parts. Hear three fresh one-minute readings in the remaining five minutes, with two minutes total for changes. Use unseen passages and keep screening forms private. On Fridays include fluency practice and a free-choice book. Readers two or more years behind need intervention time outside Skills.
+
+The Unit block lasts 60 minutes. Look at every response in Together and use the named correction before release. Pull a temporary group during independent work. Public speaking may be passed. Each child returns both tickets. Check days keep the printed assessment schedule. Respond days use the displayed sort, a group repair and an individual attempt.
+
+Finish G142 before peer review. On day 143 exchange one strip each before revising, since the reader’s comment must guide the edit. Score the published O04 and earlier research on day 144. Give feedback on O05 for independent revision and scoring on day 145.
 
 ## The ideas, at an adult's level
 
@@ -39,4 +43,4 @@ Each day is 90 minutes. Days 142 and 143 are working days: a long-words block, a
 
 ## Marking
 
-One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet, dated. Exits are unscored on every day of this section; the independent essay and the revision are scored from the work, with the support used recorded.
+Record independent work, support and the next step separately for every child. Check all slips after class. Use a missed word part to regroup and a missed Unit idea for the next repair. Return comments silently on checks.

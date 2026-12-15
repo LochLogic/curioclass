@@ -5,7 +5,7 @@ unit: 8.1
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read context separately: Eleven counters are here and one joins. The isolated counter arrives along the arrow. Read the exact stem aloud. Let the child produce the complete changed collection; do not supply the result.
+teacher_note: Read context separately: Eleven counters are here and one joins. The isolated counter arrives along the arrow. Read the exact stem aloud. Let the child produce the complete changed collection; do not supply the result. Read aloud at Exit ticket only. Every child marks independently or directs a mark. Collect all thirty papers for written feedback.
 exit: half
 ---
 # Day 138

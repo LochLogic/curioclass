@@ -5,11 +5,12 @@ unit: 5.1
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
+audience: teacher
 ---
 
 # Single coastal observation cards
 
-Invented for practice. Read one card at a time.
+Teacher reference only. Keep these invented cases out of practice. Use the action words on the student page.
 
 | Harbor-current card |
 | --- |
@@ -23,11 +24,7 @@ Invented for practice. Read one card at a time.
 | --- |
 | A coastal record has milder seasonal changes than an inland record. |
 
-[[s05-P88]]
-
-________________________________________________________________
-
-________________________________________________________________
+Compare each action with the affected system.
 
 Watershed: land draining to a common outlet.
 Fresh water: water with little dissolved salt.

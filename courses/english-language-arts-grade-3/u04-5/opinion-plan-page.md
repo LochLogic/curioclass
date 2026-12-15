@@ -5,7 +5,7 @@ unit: 4.5
 version: draft, not yet taught
 credit: ours
 ---
-# Opinion plan page (day 138, used again on 139 and 140)
+# Opinion plan page (day 138, used again on days 139 to 143)
 
 Print one for each child, one side. The plan is written first, then the draft follows it.
 
@@ -22,3 +22,5 @@ Source fact for reason 2: ____________________ (source: ____________)
 Link words I will use: ____________________
 
 My closing sentence: ________________________________________
+
+Check both source tags before reading the list to your partner.

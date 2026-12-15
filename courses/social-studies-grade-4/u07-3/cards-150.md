@@ -10,8 +10,8 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## ours
 
-Made-up coastal-wind inventory: district roofs damaged; temporary rooms available in Bay Room. Testimony: I now sleep in Bay Room.
+Made-up coastal-wind housing office inventory: district roofs damaged; temporary rooms available in Bay Room. Resident testimony: I now sleep in Bay Room.
 
 ## ours
 
-Made-up industrial-fire inventory: workers' lodging closed; guesthouse open in Pine Borough. Testimony: I moved to that guesthouse this week.
+Made-up industrial-fire housing office inventory: workers' lodging closed; guesthouse open in Pine Borough. Resident testimony: I moved to that guesthouse this week.

@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.3
 version: draft, not yet taught
 credit: ours
+teacher_note: U6-reproductive supplies facts. Adult dissects white snapdragon before class with goggles and blunt tweezers. Check all stamen marks. Six sealed sets take six two-minute views after setup. Use diagrams for allergy concerns or unavailable identity/safety information. Five-minute adult cleanup includes containers, tray, tweezers, surfaces and handwashing. Label/order practice does not write the held cooperation-and-insufficiency explanation.
 ---
 
 # Flower parts and separate event cards
@@ -19,7 +20,7 @@ Original source-backed model. Not every flower has all these parts.
 | Pistil | Contains ovules inside its ovary | ______ |
 | Ovule | Can develop into a seed after fertilization | ______ |
 
-An ovule label comes from the diagram, unless actually visible.
+Use the diagram for the hidden ovule. Mark it supplied.
 
 ## Separate event cards
 
@@ -30,12 +31,6 @@ D: An original paper section shows seeds inside fruit.
 
 [[s06-P108]]
 
-My order: ___ ___ ___ ___
+Order A, B and C on your student page. D shows inside the fruit at C.
 
 Pollen is not a seed.
-
-Teacher: U6-reproductive supplies facts. Adult dissects white snapdragon before class with goggles and blunt tweezers.
-Six sealed sets fit six two-minute views plus three setup minutes.
-Use diagrams for allergy concerns or unavailable identity/safety information.
-Five-minute adult cleanup includes containers, tray, tweezers, surfaces and handwashing.
-Label/order practice does not write the held cooperation-and-insufficiency explanation.
