@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-grade-2
 unit: 3.3
 version: draft, not yet taught

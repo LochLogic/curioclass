@@ -8,7 +8,12 @@ credit: ours
 
 # Framed page (day 34)
 
-<div>One page for each pair. The teacher writes what the pair says.</div>
-<div style="margin-top:.1in">We pressed ______________ and it ______________.</div>
-<div style="margin-top:.1in">We chose ______________ for a cover because ______________.</div>
-<div style="margin-top:.1in">We chose ______________ for a grip because ______________.</div>
+<div>One page per pair. Copy the two class examples.</div>
+
+Our cover ____________
+
+The press showed ____________________
+
+Our grip ____________
+
+The block ____________________
