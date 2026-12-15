@@ -9,11 +9,15 @@ credit: ours
 
 ## What the section does
 
-Five days start the water research project and the opinion essay. Children use headings and a keyword to find information, take brief notes with a source tag, plan an opinion, draft its opening and reasons, and meet in a formal discussion. Short reading and writing tasks made on 137 and 138 are kept and scored later.
+Five days start the water research project and the opinion essay. Children use headings and a keyword to find information, take brief notes with a source tag, plan an opinion, draft its opening and reasons, and meet in a formal discussion. Short reading and writing tasks made on 137 and 138 are kept for feedback and revision.
 
 ## How the days run
 
-Each day is 90 minutes. Day 137 uses devices in two short turns, or printed pages where there are none, and makes the research notes. Day 138 plans the essay. Days 139 to 141 draft an opening, a first reason and a second reason, with a plural check, a revision and a discussion. Each day ends with a five-minute exit on paper. Nothing in this section is scored on the day.
+Teaching days begin with 30 minutes of Skills. Give each child paper for a board and a separate slip. Retrieve the day’s earlier parts or combine the two sentences. In Together, check every board before the group reads each word. Rebuild a missed part and try again. Use the weekly passage for three short reads with a partner, then work alone. Give the catch-up group ten minutes across these parts. Hear three fresh one-minute readings in the remaining five minutes, with two minutes total for changes. Use unseen passages and keep screening forms private. On Fridays include fluency practice and a free-choice book. Readers two or more years behind need intervention time outside Skills.
+
+The Unit block lasts 60 minutes. Look at every response in Together and use the named correction before release. Pull a temporary group during independent work. Public speaking may be passed. Each child returns both tickets. Check days keep the printed assessment schedule. Respond days use the displayed sort, a group repair and an individual attempt.
+
+Day 137 gives every child a ten-minute search and ten minutes on print. Keep the comparison and Channel Checks independent. Return written feedback for day 140. The O04 writing run opens on day 138. Use six circles with individual evidence on day 141.
 
 ## The ideas, at an adult's level
 
@@ -40,4 +44,4 @@ Each day is 90 minutes. Day 137 uses devices in two short turns, or printed page
 
 ## Marking
 
-One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet, dated. Exits are unscored and a check day stays unscored on the day.
+Record independent work, support and the next step separately for every child. Check all slips after class. Use a missed word part to regroup and a missed Unit idea for the next repair. Return comments silently on checks.

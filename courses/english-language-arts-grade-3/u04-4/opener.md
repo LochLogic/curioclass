@@ -13,7 +13,11 @@ Four days teach children to tell whose words state a view: a character, the narr
 
 ## How the days run
 
-Each day is 90 minutes. Day 133 reads a short story and an article and labels each judgment with its speaker. Day 134 follows steps and cause across two paragraphs and answers the writer with an opinion paragraph. Day 135 is silent: reading, items, review and an exit. Day 136 returns the passage and repairs it, then teaches plurals and a short opinion model.
+Teaching days begin with 30 minutes of Skills. Give each child paper for a board and a separate slip. Retrieve the day’s earlier parts or combine the two sentences. In Together, check every board before the group reads each word. Rebuild a missed part and try again. Use the weekly passage for three short reads with a partner, then work alone. Give the catch-up group ten minutes across these parts. Hear three fresh one-minute readings in the remaining five minutes, with two minutes total for changes. Use unseen passages and keep screening forms private. On Fridays include fluency practice and a free-choice book. Readers two or more years behind need intervention time outside Skills.
+
+The Unit block lasts 60 minutes. Look at every response in Together and use the named correction before release. Pull a temporary group during independent work. Public speaking may be passed. Each child returns both tickets. Check days keep the printed assessment schedule. Respond days use the displayed sort, a group repair and an individual attempt.
+
+Show the speaker label before independent sorting. Check the cause mark before writing paragraph links. On day 135 hear all 30 word cards in six minutes and collect P135. Day 136 responds to the word record, revises P135 for day 144 and applies the noun work to the model.
 
 ## The ideas, at an adult's level
 
@@ -33,4 +37,4 @@ Each day is 90 minutes. Day 133 reads a short story and an article and labels ea
 
 ## Marking
 
-One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet, dated. Exits are unscored and a check day stays unscored on the day.
+Record independent work, support and the next step separately for every child. Check all slips after class. Use a missed word part to regroup and a missed Unit idea for the next repair. Return comments silently on checks.

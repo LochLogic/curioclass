@@ -7,7 +7,7 @@ credit: ours
 ---
 # The Garden Taps: chart and drawing (day 156 only)
 
-Print one display for each group on one sheet, printed only on 156. The teacher reads the report aloud once; the text is in the texts folder and is not printed here. Plain black lines on white, thick, no shading.
+Prepare one display per group and a separate response sheet for each listener on 156. The teacher reads the report aloud once; the text is in the texts folder and is not printed here. Plain black lines on white, thick, no shading.
 
 ## Leaking garden taps
 
@@ -26,4 +26,8 @@ Invented for practice. These are not collected school data.
 
 My main idea: ________________________________________
 
-One detail I can say aloud: ________________________________________
+I heard ____________________
+
+The bars show ____________________
+
+The drawing shows ____________________
