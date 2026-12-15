@@ -24,4 +24,8 @@ My revised explanation and model: __________________________________
 
 Evidence from Sources A and B: __________________________________
 
+## Exit ticket. Evidence note
+
+My change and its evidence: __________________________________
+
 Remaining uncertainty: __________________________________
