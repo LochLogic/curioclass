@@ -14,3 +14,5 @@ The page is a sheet in portrait with four spaces: a top strip for the tree's nam
 Precut shapes: a trunk, a round crown, a few leaves, a drop of water, a sun, a small bird, a small animal and three arrows. A pre-glued tree is offered if fine motor work is hard. The child draws or glues the shape the card names, never a decoration.
 
 A room with nothing: fold a sheet of paper in four, tear shapes from scrap paper and draw the arrows.
+
+Leave two spaces for source tabs, one by the need and one by the user. Show loose pieces first. Check each placement before gluing. Retain the plan beside the finished work.
