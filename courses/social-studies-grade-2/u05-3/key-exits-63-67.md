@@ -11,16 +11,23 @@ Teacher only. Keep apart from the child pieces (cards-exits-63-67.md); never han
 
 ## Card notes
 
+- Read each prompt to everyone. Record each answer separately, including every signal. Use the same choices privately for children who pass on public talk.
+- Day 63. Use the circle first. Accept a labeled route to a new home or a short explanation.
+- Day 64. After the circle, signal one for yes or two for no. Reset. Then signal one for past or two for here today.
+- Day 65. Circle, then place the A token. Scan all timelines before clearing. Record the hope on the ticket with a label or drawing.
+- Day 66. Collect a circle and a shared hope in words or a drawing.
+- Day 67. Circle, then place a token on the detail in the second paragraph. Scan the exact words selected. Collect the comparison in words or a sketch.
+
 - Marking scale: shown, shown with help, not yet seen.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 63
 
-- **X63** asks: Invented for practice. Wei left China in 1990 and made a new home with an uncle in the United States. Circle the word for Wei: immigrant or Native.
+- **X63** asks: Wei Card. Circle the word for Wei: immigrant or Native.
   - Answer: Immigrant.
   - Wrong: Native is circled. (error D, an arrival from abroad called Native)
-- **X63b** asks: Invented for practice. Wei left China in 1990 and made a new home with an uncle in the United States. Say how Wei's card helps show why this country is called a nation of immigrants.
+- **X63b** asks: Invented for practice. Show how Wei is one example of a nation of immigrants: ___.
   - Answer: It is one example of a person coming from another country to live here.
   - Wrong: It shows everyone came like Wei. (error J, one example taken for every arrival)
 
@@ -38,37 +45,37 @@ Teacher only. Keep apart from the child pieces (cards-exits-63-67.md); never han
 
 ## Day 65
 
-- **X65** asks: On the Cookie Card, Anna remembers being so hungry for cookies that she took four big cookies the next morning. Her mother told her not to be embarrassed and to eat all she wanted. Circle what Anna wanted in her memory: cookies, a hat, a boat.
+- **X65** asks: Cookie Card. Circle what Anna wanted: cookies, a hat, a boat.
   - Answer: Cookies.
   - Wrong: A boat is circled. (error E, travel in place of what she wanted)
   - Wrong: A hat is circled. (error K, a choice with no line of the card)
-- **X65b** asks: Invented for practice. On the Newcomer Card, Zeb is new in town. Zeb asks a cousin, Could we play together after school? I would like that. Say what you think Zeb hopes will happen with the cousin.
+- **X65b** asks: Invented for practice. On the Newcomer Card, Zeb hopes to ___ with a cousin.
   - Answer: Playing together, spending time together or becoming friends.
   - Wrong: He came by plane. (error E, travel in place of what he hopes)
   - Wrong: The same as Anna. (error L, two different hopes taken for one feeling)
-- **X65c** asks: On the Cookie Card, Anna came to America in 1920. Put an A on the timeline at the year she came.
+- **X65c** asks: Place the A token on the timeline at the year Anna came on the Cookie Card.
   - Answer: The A is at 1920 on the timeline.
   - Wrong: The A is at 1991. (error K, the telling year in place of the card's line)
 
 ## Day 66
 
-- **X66** asks: Invented for practice. On the Lin Card, Lin wanted a job. The government had said most workers from China could no longer enter the country. When Lin arrived, officers kept Lin on the island for months. Circle what kept Lin on the island: a law the officers followed, a storm, Lin's wish.
+- **X66** asks: Lin Card. Circle what kept Lin there: a law the officers followed, a storm, Lin's wish.
   - Answer: A law the officers followed.
   - Wrong: Lin's wish is circled. (error N, being held taken for part of choosing)
-- **X66b** asks: Invented for practice. Lin hoped to find work. A new girl hopes to join her mother. Say how their hopes are alike.
+- **X66b** asks: Invented for practice. Lin hoped for work. A girl hopes to join her mother. Both hoped ___.
   - Answer: Both hoped coming would bring something good: work for Lin, her mother for the girl. Any likeness that rests on the two hopes.
   - Wrong: Lin came by ship and she came by plane. (error E, travel in place of hopes)
 
 ## Day 67
 
-- **X67** asks: On the two Arrival Voices paragraphs, circle what Catherine pictured before she reached New York: clean streets, crowded ships, or a farm.
+- **X67** asks: Circle what Catherine pictured: clean streets, crowded ships, a farm.
   - Answer: Clean streets.
   - Wrong: Crowded ships is circled. (error K, a choice with no line of the card)
 - **X67b** asks: Say what Rahaf said in her 2018 interview about going back to Syria.
   - Answer: If Syria were safer, she would probably go back to visit, but not to live there again.
   - Wrong: She expected the city to be beautiful and clean. (error L, the other teller statement)
   - Wrong: She came by plane. (error E, travel in place of what she said)
-- **X67c** asks: Say one way that what Catherine expected and what Rahaf said are alike or different.
+- **X67c** asks: Compare Catherine's expectation and Rahaf's view. Show one likeness or difference: ___.
   - Answer: A supported likeness or difference, such as Catherine looked ahead to a new place and Rahaf looked back at her home; not a claim about every newcomer.
   - Wrong: Ships then, planes now. (error E, travel in place of hopes)
   - Wrong: They felt the same. (error L, different tellers taken for one feeling)

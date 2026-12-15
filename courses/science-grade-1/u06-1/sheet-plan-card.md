@@ -1,5 +1,6 @@
 ---
 piece: blank
+teacher_note: Work alone after measuring. Check keep and change before the lane opens. Use one corner on the back for the Warm-up and the rest for receiver choices and string notes.
 course: science-grade-1
 unit: 6.1
 version: draft, not yet taught

@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark the two makers separately. Finish all five notes and the evidence check alone.
+
 Select a detail and its maker for each teaching-region note.
 
 ________________________________________________

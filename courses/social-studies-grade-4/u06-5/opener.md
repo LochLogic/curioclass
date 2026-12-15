@@ -10,7 +10,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 ## Before class
 
-Print each day's cards, practice sheet and held exit stimulus. Print the half-slip ticket separately. Print teacher-key.md for adults only. Use ../u06-1/record.md and ../u06-1/source-index.md. Source and response maps must print at the same size. A no-printer room copies or traces the supplied master, never guesses geography.
+Use the day's print list. Give each child the practice source. Keep key-teacher.md private. Hold exit materials separately until the final part. Print only one response copy per child. Use ../u06-1/record.md and ../u06-1/source-index.md. Source and response maps must print at the same size. A no-printer room copies or traces the supplied master, never guesses geography.
 
 ## Ideas
 
@@ -24,7 +24,15 @@ These terms and routines were looked up in the subject ledger. Give independent 
 
 ## Timing, turns and feedback
 
-Each day has 40 minutes. Follow the named plan parts. Repair one priority in Return and repair; finish other needs within the first five work minutes. Never stack opening repairs. Six single 45-second teacher asks need 4.5 minutes in the work block. Partners talk simultaneously. Passing publicly is allowed. Everyone submits paper; name who was heard on the record. All others receive their written feedback on the next named day.
+Each lesson takes 40 minutes. On teaching days, collect a visible recall from everyone in the Warm-up. If more than a third show the same gap, repair one priority in five minutes at most. Meet smaller groups during On your own. In Together scan every response before continuing. For boards, each child holds up paper. After a miss, revisit the source and check again. Partners work simultaneously. Public talk is optional. Every child submits an individual exit ticket. Return papers with one cue on the next teaching day unless noted below.
+
+On 121 return 119 and 120 together. Use five minutes for one repair and five for independent recall. On 123 hold two five-minute groups inside individual work. Keep the sales comparison covered until the final five independent minutes.
+
+- Day 121. Show the canal choice first. Mark the orchard diagram alone before comparing.
+- Day 122. Mark a detail first. Then work alone from one account at a time.
+- Day 123. Mark the Minneapolis resource. Finish the chart alone. Keep Side 2 covered until called.
+- Day 124. Show work and pay separately. Finish the other arrows alone.
+- Day 125. Show one arrow at a time. Check the allocation alone before comparing.
 
 Use one component scale: shown, shown with help, not yet seen. Leave unobserved components blank. Access support is not automatically content help. Every judged item has a named feedback route. Do not average away a missing map theme. Day 120 marking takes about two minutes per child after class; day 131 about three, untested.
 

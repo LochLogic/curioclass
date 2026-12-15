@@ -65,3 +65,22 @@ Filtered ELD ledger lookups returned planned entries for the earlier forms and c
 The arrival pair remains conditional on the source, rights and sensitive-ground checks. Use the whole-class race alternative pending those checks or on request (u19-1.md:13,123,446). The host crops, source-row contents, final print layout and classroom timing were not independently verified. This read used the named unit records, filtered ledger and questioned day rows. No day files were read.
 
 The course gate stored its baseline and reported no new lines. It listed one existing lint line, “style not followed by,” and nonzero exits for index-reports and plan-links.
+
+## Fixes applied (2026-12-14)
+
+1. **Applied.** Changed the shared drawer line to pulled and reserved took for the child.
+2. **Applied.** Covered the intact sentence and reversed the parts for the independent join. Mark the break separately.
+3. **Applied.** Added park and pier sites. Both the comparison request and proof request must identify their referents.
+4. **Applied.** Required a spoken recommendation and an equivalent display label with job and result, followed by a separate edit explanation.
+5. **Applied.** Branched 444 by source. Gate reports the pass and Tree reports the finish.
+6. **Applied.** Changed the two unit samples to the stated map and the mention of drums.
+7. **Applied.** Assigned one missed link per pair in the four-minute return and timed both retries.
+8. **Applied.** Followed one verified chain per round and heard three additional children during practice.
+9. **Applied.** Required a linked consequence on E384 and recorded so separately.
+10. **Applied.** Separated explanation and recommendation into two protected four-minute lines.
+11. **Applied.** Used the stone and dented rubber in practice. Reserved the cushion job for E396.
+12. **Applied.** Synchronized both comparisons and private challenge decisions before the replies.
+13. **Applied.** Replaced the location option with an unmarked bridge scene while retaining phrase tracking.
+14. **Applied.** Kept the first roster’s feedback private and distinguished any early modeling for the second roster.
+15. **Applied.** Added D on 441 and C on 444 alongside the existing warm-up routes.
+16. **Applied.** Moved confirmation to private independent marks and paper review. Unresolved relays stay blank.

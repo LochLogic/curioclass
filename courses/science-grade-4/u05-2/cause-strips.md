@@ -9,7 +9,7 @@ credit: ours
 # Separate causal strips
 
 Invented for practice. Cut along the table rows.
-Use one hazard at a time. Keep later assessment cases hidden.
+Trace the teaching chain together. Finish one strip on your own before sharing.
 
 ## One teaching chain
 

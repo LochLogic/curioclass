@@ -11,6 +11,14 @@ credit: ours
 Teacher only. Keep this file separate from student cards, source records and responses.
 Use shown, shown with help, not yet seen per component. Access support alone is not content help.
 
+## Using the key
+
+Check the first mark from everyone in Together. Recheck after pointing back to the source. Judge each child's final paper separately with the exit entries below. Keep the exit source hidden until its turn.
+
+- Day 111. Show: boards. Use K111-spacing for the guided check. Collect the X111 work from every child.
+- Day 112. Show: boards. Use K112-congress for the guided check. Collect the X112 work from every child.
+- Day 113. Show: mark the page. Use P113-2 for the guided check. Collect the X113 work from every child.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 111

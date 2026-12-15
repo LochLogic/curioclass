@@ -13,7 +13,15 @@ Day 82 teaches three ways to work out a new word: the sentence around it, the pa
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Day 83 is a check day: nothing new is taught, and the child's independent reading and supported reading are kept as two records, pencil for alone and a second color for with help. Days 82 and 84 follow the usual shape of opening repair, words, reading, model, pair work and a five-minute exit. In the foundations block the cycle 13 written check is on day 82 and the reader for cycle 14 begins on day 83.
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 82.** Strategy and chain. Scan every response before releasing the class for 19 minutes of individual work. Choose a fan card independently. Show how the tongue moves. Act the three bee steps and the action that frees pollen.
+- **Day 83.** Collect the check before giving feedback. Keep the topic ticket unscored. Everyone shows a fan card.
+- **Day 84.** Check the displayed sort, group by the marked need and keep the independent retry. Carry the first answer over from the retry. Speak the link, then point to the landing place on a blank flower.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

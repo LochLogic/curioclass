@@ -10,6 +10,8 @@ credit: ours
 
 Teacher only. Name in Before class; keep outside student print.
 
+Days 77 to 80 and 82 use a half slip and covered student-page Exit box. Match the two responses in this order, 77 observe/model, 78 land/depth, 79 table/pattern, 80 table/exception, 82 fit/limit. Day 81 uses one half slip only. All thirty answer independently for four minutes. Collect for one minute. Check each paper after class. Keep public talk separate.
+
 ## s05-X81
 
 Add the ocean earthquake belt and interior mountain belt with distinct symbols. Retain supported coastal associations. Interior mountains alone do not establish interior earthquakes.

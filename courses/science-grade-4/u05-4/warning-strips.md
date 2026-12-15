@@ -16,8 +16,7 @@ Event | Delay: three minutes | Message received | Travel: five minutes | Destina
 
 [___][___][___]  [___][___][___][___][___]
 
-Place the strips end to end, starting with the event.
-Do not pair this timing strip with a monitoring-gap verdict.
+Show the joined strips. Tag each place on your own before comparing with a partner.
 
 ## Separate delivery cards
 
