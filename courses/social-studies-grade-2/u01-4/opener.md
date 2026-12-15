@@ -9,11 +9,17 @@ credit: ours
 
 ## What the section does
 
-Four days, 13 to 16, of 35, 35, 33 and 30 minutes. On day 13 the class plans a map of a familiar place, our classroom or a school part the class names, never anyone's home. The teacher paces the long wall once while the class counts aloud, the class picks a scale length in whole paces, and each child counts two kinds of features and draws a picture graph with one mark for each feature, then drafts the map. Drafts are practice. On day 14 each child gets a written cue, revises the map, counts fresh features, draws a new graph, writes a credit line, and makes a closing claim. Day 15 is the end-of-unit assessment: the packet is read neutrally once, children answer alone, and the teacher scores the revised map and graph after class. Day 16 responds: small groups re-teach what day 15 showed, then try a fresh task.
+Four days, 13 to 16, of 35, 40, 33 and 30 minutes. On day 13 the class plans a map of a familiar place, our classroom or a school part the class names, never anyone's home. The teacher paces the long wall once while the class counts aloud, the class picks a scale length in whole paces, and each child counts two kinds of features and draws a picture graph with one mark for each feature, then drafts the map. Drafts are practice. On day 14 each child gets a written cue, revises the map, counts fresh features, draws a new graph, writes a credit line, and makes a closing claim. Day 15 is the end-of-unit assessment: the packet is read neutrally once, children answer alone, and the teacher scores the revised map and graph after class. Day 16 responds: small groups re-teach what day 15 showed, then try a fresh task.
 
 ## How the days run
 
-Day 13: a repair, the question What should our map show, the wall pace, count and graph, the draft, the exit. Day 14: return the drafts with cues, working time, the closing claim, what our map leaves out, the exit. Day 15: set-up, twenty-two minutes of independent items, five minutes to hear children not yet heard, collect. Day 16: return findings, targeted teaching, a fresh task, review with a self-check strip.
+Days 13 and 14 form one project. Check every child's stack of outlines or traced route in Warm-up. In Teach, scan a feature and symbol on day 13 and a specific revision on day 14. Have children clarify a vague plan before starting. Each child works alone for 18 minutes on day 13 and 20 on day 14. Use Share to test one key entry or a claim against the map.
+
+Return a written cue with each practice draft. Day 14 keeps four minutes for fresh counts and graph and eight for revision. Check both counted kinds in the key and the child's keyed location for the more frequent kind, either on a tie. Keep both versions and cues. Allow eight more minutes for the claim. Hear 24 rehearsed claims at seats in under seven minutes, then critique one.
+
+Day 15 takes three minutes to set up, 22 for independent items, five to hear the remaining six claims and three to collect. Score every claim from its sheet and spoken evidence. Day 16 begins with a private component signal checked against the record. Teach the largest group first, then give every child a fresh case alone. End with the response card and self-check strip.
+
+Read each exit prompt separately. Every child answers every part. Use open paper rings for circling without writing, or a point. Scan the whole class before releasing a signal. Record exceptions and collect each child's written work. After class allow 30 times 20 seconds per short slip, about ten minutes. Use the record sheet's longer estimates for maps and assessment. Rotating talk is optional and separate from evidence.
 
 ## The ideas, at an adult's level
 
