@@ -55,24 +55,24 @@ from_day,to_day,what,where,minutes,error,note
 10,11,s02-X10e,Warm-up,0,D,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
 10,11,s02-X10f,Warm-up,0,E,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
 10,11,s02-X10g,Warm-up,0,D,Re-sort for three minutes and test piles for two. Repeat with flagged group for one minute during On your own. Shared slot. All retry. Leave unheard speech blank.
-11,13,s02-X11a,Groups,0,A,Give cue in day 11 Exit ticket. File private reminder with day 13 returns after interviews. Shared slot. All retry. Leave unheard speech blank.
-11,13,s02-X11b,Groups,0,A,Give cue in day 11 Exit ticket. File private reminder with day 13 returns after interviews. Shared slot. All retry. Leave unheard speech blank.
-11,13,s02-X11c,Groups,0,O,Give cue in day 11 Exit ticket. File private reminder with day 13 returns after interviews. Shared slot. All retry. Leave unheard speech blank.
-12,13,s02-E1a,Groups,17,A,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E1b,Groups,0,A,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E1c,Groups,0,A,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E1d,Groups,0,B,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E2a,Groups,0,D,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E2b,Groups,0,M,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E2c,Groups,0,M,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E2d,Groups,0,E,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E5,Groups,0,K,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E6,Groups,0,L,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E1e,Groups,0,C,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E3a,Groups,0,G,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E3b,Groups,0,F,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E3c,Groups,0,H,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E3d,Groups,0,H,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E4a,Groups,0,I,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
-12,13,s02-E4b,Groups,0,J,"After last interviews, four groups share 17 minutes including fresh tries. Shared slot. All retry. Leave unheard speech blank."
+11,13,s02-X11a,repair and retry,0,A,Private day 11 reminder after interviews. Already retried in class on day 11.
+11,13,s02-X11b,repair and retry,0,A,Private day 11 reminder after interviews. Already retried in class on day 11.
+11,13,s02-X11c,repair and retry,0,O,Private day 11 reminder after interviews. Already retried in class on day 11.
+12,13,s02-E1a,repair and retry,17,A,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E1b,repair and retry,0,A,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E1c,repair and retry,0,A,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E1d,repair and retry,0,B,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E2a,repair and retry,0,D,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E2b,repair and retry,0,M,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E2c,repair and retry,0,M,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E2d,repair and retry,0,E,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E5,repair and retry,0,K,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E6,repair and retry,0,L,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E1e,repair and retry,0,C,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E3a,repair and retry,0,G,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E3b,repair and retry,0,F,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E3c,repair and retry,0,H,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E3d,repair and retry,0,H,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E4a,repair and retry,0,I,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
+12,13,s02-E4b,repair and retry,0,J,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
 10,11,pattern retry,own,1,M,Flagged group checks outsider and size claim again.

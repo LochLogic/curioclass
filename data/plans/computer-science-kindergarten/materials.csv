@@ -2,9 +2,9 @@ material,made_day,used_days,kept_in,per,note,scored
 mystery bag,1,1 2 5 6,table tray,room,"Clean blunt spoon, gripped pencil, magnifier. Draw substitutes.",no
 school tablet,1,1 3,table tray,pair,"Share three, demonstrate on one or substitute paper.",no
 paper tablet,1,1 2 3 6,table tray,student,Fold a strip for the button.,no
-crayons,1,1 2 3 4 5 6,table tray,student,"Scrap for marks, gestures or patterns.",no
-tape,1,1 2 3 4 6 7,table tray,room,Adults prepare props.,no
-folders,1,1 2 3 4 5 6,table tray,student,Shield answers. Seal sitting work separately.,no
+crayons,1,1 2 3 4 5 6 12 13,table tray,student,"Scrap for marks, gestures or patterns.",no
+tape,1,1 2 3 4 6 7 12,table tray,room,Adults prepare props. Add short tabs for day 12 placements.,no
+folders,1,1 2 3 4 5 6 12 13,table tray,student,Shield answers. Seal sitting work separately.,no
 envelopes,4,4 6,table tray,student,Collect precut sets.,no
 record sheet,1,1 2 3 4 5 6,table tray,room,Keep private. Use a fresh copy for retries.,no
 tool and job cards,1,1 3 6,closed folder,student,courses\computer-science-kindergarten\u01-1\tools.md,no
@@ -42,7 +42,7 @@ sorting mats,10,10 11,unit folder,student,courses/computer-science-kindergarten/
 patterned vases,10,10,unit folder,student,courses/computer-science-kindergarten/u02-1/vases.md Three tall panels stay together. Set each loose bottom card below the chosen pair. Stack if needed.,no
 hidden harbor,11,11,unit folder,student,courses/computer-science-kindergarten/u02-1/harbor.md Keep first two strips fixed. Separate actions and boat. Hide both destination cards and secretly select one before play.,no
 drawing trail,12,12,unit folder,student,courses/computer-science-kindergarten/u02-1/draw.md Separate loose icons in bottom row. Hide strip until icons are named. Use one box per cue.,no
-art cards,12,12,unit folder,student,courses/computer-science-kindergarten/u02-1/paint.md Precut lower cards and shuffle. Keep upper row for placements.,no
+art cards,12,12 13,unit folder,student,courses/computer-science-kindergarten/u02-1/paint.md Precut lower cards and shuffle. Keep upper row for placements.,no
 group badges,12,12,unit folder,student,courses/computer-science-kindergarten/u02-1/badges.md First two rows are loose objects. Third row is the badge bank. Hold the final card separately.,no
 two blank mats,12,12,unit folder,student,courses/computer-science-kindergarten/u02-1/blankmats.md Place loose pieces on either side. Overlap edges as needed.,no
 pretend contact,12,12,unit folder,student,courses/computer-science-kindergarten/u02-1/phone.md Cut off bottom card. Read both headings aloud. Use no real details.,no
@@ -53,3 +53,5 @@ step kit,7,7 8 9 10 11,unit folder,student,"Large precut cards, scrap, crayons, 
 step record,7,7 8 9 10 11 12 13,unit folder,room,Private record.md with fresh copy for retries.,no
 texture tray,10,10,unit folder,student,Clean large blunt flat and corrugated cardboard. Fold scrap into ridges.,no
 check folder,12,12 13,unit folder,student,"Fresh packet, covers and crayons. Keep private through last interview.",no
+midyear key,12,12 13,unit folder,room,courses/computer-science-kindergarten/u02-1/key-midyear.md Adult use only.,no
+retry pictures,13,13,unit folder,student,"Day 13 sides on separate sheets. Mask later rows. Add scrap covers, practice sketches and a crayon.",no

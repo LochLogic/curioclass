@@ -103,10 +103,10 @@ computer-science-kindergarten,u02-1,10,case,smooth and ridged,Day 10. Use touch 
 computer-science-kindergarten,u02-1,10,case,big and small shapes,"Days 10 and 11. Sort squares and circles by size, regroup by shape, then find an outsider and challenge a size claim in finished piles.",written,
 computer-science-kindergarten,u02-1,10,case,patterned vases,E10 only. Compare marks across sizes. Extend spotted and zigzag clusters.,written,
 computer-science-kindergarten,u02-1,11,case,hidden harbor,"E11 only. Complete the strip, sail from the pier and compare the stop with a secret destination. Judge planning on the saved star or dot strip.",written,
-computer-science-kindergarten,u02-1,,case,drawing and smock,"Reserved for mid-year item 1. Cumulative drawing, painting order and the name algorithm.",planned,
-computer-science-kindergarten,u02-1,,case,triangle and rectangle badges,"Reserved for mid-year item 2. Build and label shape groups, then place a medium triangle.",planned,
-computer-science-kindergarten,u02-1,,case,return bin,Reserved for mid-year item 3. Describe returning the book using supplied actions.,planned,
-computer-science-kindergarten,u02-1,,case,turtle finding a star,Reserved for mid-year item 4. Explain who made the game and one action before play.,planned,
+computer-science-kindergarten,u02-1,12,case,drawing and smock,"Reserved for mid-year item 1. Cumulative drawing, painting order and the name algorithm.",written,
+computer-science-kindergarten,u02-1,12,case,triangle and rectangle badges,"Reserved for mid-year item 2. Build and label shape groups, then place a medium triangle.",written,
+computer-science-kindergarten,u02-1,12,case,return bin,Reserved for mid-year item 3. Describe returning the book using supplied actions.,written,
+computer-science-kindergarten,u02-1,12,case,turtle finding a star,Reserved for mid-year item 4. Explain who made the game and one action before play.,written,
 computer-science-kindergarten,u03-1,,term,turn,review of computer-science-kindergarten u01-1 (turn). planned only. Show the handoff. A turn card also changes which way the robot looks.,planned,no
 computer-science-kindergarten,u03-1,,term,device,review of computer-science-kindergarten u01-1 (device). planned only. Show the handoff. A turn card also changes which way the robot looks.,planned,no
 computer-science-kindergarten,u03-1,,term,driver,review of computer-science-kindergarten u01-1 (driver). planned only. Show the handoff. A turn card also changes which way the robot looks.,planned,no
@@ -311,10 +311,10 @@ computer-science-kindergarten,u05-1,,term,phone,Compare the office callers using
 computer-science-kindergarten,u05-1,,term,computer,Use front views of the two office screens with their job lists. Keep comparisons to these examples.,planned,no
 computer-science-kindergarten,u02-1,8,term,move,Game action on days 8 and 11. Advance one space from the current spot.,written,no
 computer-science-kindergarten,u02-1,8,term,tap,Game action on days 8 and 11. Touch the current spot without moving ahead.,written,no
-computer-science-kindergarten,u02-1,,term,public,review of computer-science-kindergarten u01-1 (public). planned only. Read both headings for the mid-year sample.,planned,no
-computer-science-kindergarten,u02-1,,term,private,review of computer-science-kindergarten u01-1 (private). planned only. Read both headings for the mid-year sample.,planned,no
-computer-science-kindergarten,u02-1,,case,fictional phone number,Mid-year unit 1 sample only. Use an icon without numbers and keep the contact detail private.,planned,
-computer-science-kindergarten,u02-1,,case,waiting with hands clear,Mid-year unit 1 sample only. Separate simultaneous panels. Judge the waiting child on paper.,planned,
+computer-science-kindergarten,u02-1,12,term,public,review of computer-science-kindergarten u01-1 (public). planned only. Read both headings for the mid-year sample.,written,yes
+computer-science-kindergarten,u02-1,12,term,private,review of computer-science-kindergarten u01-1 (private). planned only. Read both headings for the mid-year sample.,written,yes
+computer-science-kindergarten,u02-1,12,case,fictional phone number,Mid-year unit 1 sample only. Use an icon without numbers and keep the contact detail private.,written,
+computer-science-kindergarten,u02-1,12,case,waiting with hands clear,Mid-year unit 1 sample only. Separate simultaneous panels. Judge the waiting child on paper.,written,
 computer-science-kindergarten,u04-1,,term,algorithm,review of computer-science-kindergarten u02-1 (algorithm). planned only. Day 24. Point along the two arrows in order as the toy steps and turns.,planned,no
 computer-science-kindergarten,u01-1,1,skill,k-tools-jobs,"Match a tool to a task and user, then locate the screen, tap and button.",written,
 computer-science-kindergarten,u01-1,1,routine,tool motions,Mime a job before saying what the tool does.,written,
@@ -340,3 +340,13 @@ computer-science-kindergarten,u02-1,9,skill,explain a game choice,Distinguish ma
 computer-science-kindergarten,u02-1,10,skill,k-sort-attributes,"Use one feature across a group, extend the sort and justify each placement.",written,
 computer-science-kindergarten,u02-1,11,skill,plan a tap,Choose a visible goal and arrange a whole playable strip independently.,written,
 computer-science-kindergarten,u02-1,11,skill,test a game against its goal,"Compare the actual tap with the goal, revise one card and retest.",written,
+computer-science-kindergarten,u02-1,13,routine,picture returns by missed part,Review the original idea by letter. Present a different prompt only for the missed component.,written,
+computer-science-kindergarten,u02-1,13,case,round classroom outlines,"Retrieve shape by comparing the clock face, tile and plate.",written,
+computer-science-kindergarten,u02-1,13,case,pack the crayons,Repair a blocked order. Name the steps and identify one part of the job.,written,
+computer-science-kindergarten,u02-1,13,case,leaf trail and marker,"Trace the icon order, order uncapping through recapping and name a sequence.",written,
+computer-science-kindergarten,u02-1,13,case,heart and star groups,"Pair across size, check both labels and extend a shape sort.",written,
+computer-science-kindergarten,u02-1,13,case,block tower,"Identify a job, isolate a part and show a building order from the pictured result.",written,
+computer-science-kindergarten,u02-1,13,case,bouncing ball game,Distinguish an inventor and a design action from playing.,written,
+computer-science-kindergarten,u02-1,13,case,invitation and waiting hands,Protect a pretend contact number and choose how to wait during another turn.,written,
+computer-science-kindergarten,u02-1,13,skill,review unit 2 steps and groups,"Review k-follow-steps, k-sort-attributes and k-people-steps on fresh pictures.",written,
+computer-science-kindergarten,u02-1,13,skill,review unit 1 sharing,Review k-public-private and k-device-manners on paper.,written,
