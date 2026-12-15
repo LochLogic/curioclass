@@ -14,8 +14,10 @@ No community case is supplied on this practice sheet.
 
 [[s05-P96]]
 
-Source locator: __________________
+**On your own.** Keep separate notes.
 
-Observation or feature: __________________
-
-Limit or open question: __________________
+| Feature | Source | Claim | Limit |
+| --- | --- | --- | --- |
+| All water | | | |
+| Fresh only | | | |
+| Inset | | | |

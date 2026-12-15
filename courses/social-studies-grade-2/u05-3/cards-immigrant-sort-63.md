@@ -9,18 +9,18 @@ credit: ours
 
 Every invented card prints "invented for practice". The teacher says aloud that Kit, Lark, Moss, Wren, Finn and the family on the last card are made up. One actor in each. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
-## Two real examples (taught, 8 minutes)
+## Two real examples (Teach)
 
 - **Anna** (the Anna Arrival card from day 58, with its credit line): she came from Europe to North America in 1920.
-- **Catherine** (credit line: "Catherine Hannon English, interview EI-116a, 17 November 1991, Ellis Island Oral History Collection, National Park Service. Summary by Curio Class."): "Catherine came from Poland to New York in 1920 when she was ten." Poland is in Europe, so the arrow runs Europe to North America like Anna's.
+- **Catherine** (credit line: "Catherine Hannon English, interview EI-116a, 17 November 1991, Ellis Island Oral History Collection, National Park Service. Summary by Curio Class."): "Catherine came to New York City. In 1991 she told an interviewer about her first day in America."
 
-Each gets the three questions and an arrow on the continent map. The teacher says: "Both cards are from Europe. Families have come to the United States from many places. Our invented cards show other continents."
+Read the source labels. Trace Anna's arrow and place a star at New York for Catherine. This short account leaves her origin open.
 
-## The words (6 minutes)
+## Together: the words
 
 Immigrant: a person who comes from another country to live. Visitor: a person who comes and goes home. Born here: a person who was born in this country. The phrase "a nation of immigrants": many families here have a story of coming from another country, at many times, and families arrive today. One family is an example; the phrase is about many.
 
-## Six sorting cards (pairs, 9 minutes)
+## Six sorting cards (On your own)
 
 Sort under immigrant, visitor and born here.
 1. **Kit**, from Africa, comes to study and stays to live.
@@ -28,9 +28,9 @@ Sort under immigrant, visitor and born here.
 3. **Moss**, from Europe, came long ago to live.
 4. **Wren**, from Asia, visits for a week and goes home.
 5. **Finn** was born here.
-6. **A family** who arrived last month to live. (This card shows "still".)
+6. **A family** arrived last month from another country to live here.
 
-The six are heard (about 4.5 minutes), one ask each.
+Each child records the sort before discussing evidence with a partner.
 
 ## Key (teacher sheet only)
 

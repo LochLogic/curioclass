@@ -10,7 +10,7 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-Printed for each table. Two matched oat seedlings, equally watered, one in a shaded corner and one in the sun, on three dated cards.
+One set per table. Use Day 1 after the class table, Day 7 for held boards and Day 14 for individual work before partners compare. Two matched oat seedlings, equally watered, one in a shaded corner and one in the sun, on three dated cards.
 
 **Day 1:** both seedlings the same size, 5 centimeters, two green leaves.
 **Day 7:** the shaded one is 18 centimeters, pale, bent, with two thin leaves. The lit one is 15 centimeters, green, upright, with four leaves.

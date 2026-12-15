@@ -11,7 +11,7 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-The framed sheet of eight boxes, one for each plan component, and one picture of the puppet stage.
+Show only the puppet stage and eight labeled boxes to children. Read the problem once, then the eight prompts in order. Save each draft for revision before revealing the later records.
 
 **Picture:** a small puppet stage with two matching pea plants in matching cups, labeled P and Q. P stands behind a dark box that blocks the light, with two drawn spoonfuls of water beside it. Q stands in sunlight with a crossed-out drop. Both are drawn at 4 centimeters with three green leaves, headed "Start". Beside it, a second picture headed "After two weeks": P tall, pale and leaning; Q small and limp. Under both, a strip of three small pictures: the same cups, the same soil, the same room. Print "invented for practice" under each picture.
 

@@ -9,11 +9,20 @@ credit: ours
 
 ## What the section does
 
-Children read short true articles about how a bee, a butterfly, a bat and a hummingbird each move pollen. They write notes from them, check a note against its line, compare two visitors with a Both and But sheet, and then work in groups of five with two articles, one question and one note slip each. Day 93's exit asks whether a note matches its source. Days 92, 94 and 95 have no exit.
+Children read short true articles about how a bee, a butterfly, a bat and a hummingbird each move pollen. They write notes from them, check a note against its line, compare two visitors with a Both and But sheet, and then work in groups of five with two articles, one question and one note slip each. Day 93's exit asks whether a note matches its source. Day 92 traces a selected note. Collect each child's note on days 94 and 95.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the note work and a short talk; the foundations block holds cycle 15 and then cycle 16 (-dge and -ge). Day 92 closes cycle 15 with a written check. Day 95 uses the group record sheet.
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 92.** Bee research. Scan every response before releasing the class for 30 minutes of individual work. Each child shows the selected slip and points to its line on the article. Check both together.
+- **Day 93.** Check butterfly notes. Scan every response before releasing the class for 30 minutes of individual work. Signal agreement or disagreement, point to the trouble spot and indicate the source for the new note.
+- **Day 94.** Two visitors. Scan every response before releasing the class for 30 minutes of individual work. Collect one tagged slip per child.
+- **Day 95.** Two sources. Scan every response before releasing the class for 30 minutes of individual work. Collect one tagged slip per child.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

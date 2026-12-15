@@ -7,10 +7,12 @@ credit: ours
 ---
 # Written check sheet, cycle 18 (day 107)
 
-Fifteen minutes, three parts of five minutes each. The words and cards are read out or handed out from the day's check items; nothing is printed here that gives them away.
+Work alone. Take five minutes for each part.
 
-- **Spelling.** Write the two words you hear. 1. ___ 2. ___
-- **Reading.** Read the card. Answer the question in a few words: ___
-- **Reference.** Look at the entry. Correct the word. Write it again: ___
+1. Spell the words you hear. ___   ___
 
-Then mark what you changed.
+2. Read the new card. My answer: ____________________
+
+3. Check the draft against the entry. Write the word again. Mark what changed.
+
+________________________

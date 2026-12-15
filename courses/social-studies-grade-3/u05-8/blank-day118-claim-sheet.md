@@ -7,7 +7,7 @@ credit: ours
 ---
 # Blank: claim sheet (day 118)
 
-Print on one page. Used on days 117 and 118. The frame is blank on day 119 and withdrawn.
+Print on one page. Used on days 117 and 118. On day 117, complete the links yourself. On day 118, hear another claim before revising.
 
 My name: ____________
 
@@ -26,3 +26,9 @@ How it supports my claim: ______________________________
 This does not prove: ______________________________
 
 A question from our board that helped me: ______________________________
+
+Day 118 exit. Revise one line below and mark your change. Keep the original.
+
+_________________________________________________________
+
+_________________________________________________________
