@@ -31,15 +31,15 @@ Its stipulated record describes interacting structures, not guaranteed natural o
 Copy this grid for thirty children; keep it teacher-only.
 For each item enter shown, shown with help or not yet seen. Keep that scale throughout.
 Describe missing evidence when no error letter fits. Revision and fresh work get separate columns.
-Only six children are heard during day 120 work; write their names. Everyone submits paper.
+Check each child's underlined evidence and marked route privately before grouping. Redirect mismatches. Check one independent written repair per child during folder work. All thirty children return a paper ticket.
 
-| Child | Day 118 items | Day 119 items | Route and letters | Revision | Fresh C-X120 | Heard | Next need |
-|---|---|---|---|---|---|---|---|
-| | | | | | | | |
+| Child | Day 118 items | Day 119 items | Route and letters | Revision | Fresh C-X120 | Next need |
+|---|---|---|---|---|---|---|
+| | | | | | | |
 
 ## Day 120 repair directions
 
-Each child works at most two five-minute moves in Targeted repair, on parallel cases.
+Display only route names and letters. Give a short cue privately for each assigned move. Use earlier records for two five-minute group rounds. Reserve the following parallel cases for independent work.
 AA/AB map: trace R's inland event and ridge; contrast a blank with a safety claim.
 AC/AD design: separate gentle/strong conditions; cross out guarantees, preserving failed results.
 AE/AF light: mark illumination and viewing separately; trace which segment the flap blocks.
@@ -47,8 +47,7 @@ AG/AH sensing: separate receiving, processing and action; add the remembered tap
 AI/AJ structures: join outside entry to inside work. For AJ, first use day 117's familiar
 flower-event cards: stamen supplies pollen, pistil receives it, internal ovules later form seeds.
 For several missed routes choose the two most important moves; list others as remaining needs.
-For complete work, identify a limit in either parallel record.
-If more than ten children share a letter, lead its five-minute move during Targeted repair;
-other routes use these directions and printed records. No extra return cycle is created.
-AK gets immediate evidence-label feedback in Handoff, alongside any AE cue from C-X120.
+For complete work, identify a limit in an earlier record.
+Prioritize letters shared by more than ten. Lead the largest of four groups each round. Other groups use private cues with earlier work. Everyone then answers one parallel case alone.
+In Handoff check the model, lamp-off support and evidence label at each desk. Thirty tickets at twelve seconds each leave two minutes for feedback and filing. Mark reversed arrows for AE and circle firsthand claims for AK. After checking all tickets, trace reflected light into the eye and identify the supplied record. Carry remaining needs forward.
 Background: Sources U5-map, U6-seeing, U6-sensing, U6-structures, U6-vegetative and U6-reproductive.
