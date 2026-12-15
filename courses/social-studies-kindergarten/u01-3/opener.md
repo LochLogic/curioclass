@@ -13,7 +13,7 @@ Five days, 6 to 10. Day 6: three talk rules for the class circle (listen to the 
 
 ## How the days run
 
-Twenty to thirty minutes a day; the 30-minute route first, the 20-minute route in brackets. Days 6 and 7: three-minute reopen, eight-minute model, fourteen minutes of supported work, five-minute exit (2, 5, 9, 4). Day 8: four to reopen, seven to model, fourteen of partner practice, five for the exit (2, 4, 10, 4); the day 9 pictures stay in their envelope. Day 9: two minutes to start, twenty-five for five groups of six, three for a wonder wall look back (1, 17, 2). Day 10: two to reconnect, twenty for the picture step of all five groups, eight for at most four groups, where children not yet heard are finished (2, 13, 5). Notes before day 9 are practice; score only the later attempts.
+Twenty to thirty minutes a day; the 30-minute route first, the 20-minute route in brackets. Days 6 to 8 run Warm-up, Teach, Together (every child shows; the teacher checks and reteaches), On your own (the teacher's small group from the last exit), Partners and the Exit ticket. Day 6: 3, 4, 4, 10, 4, 5 (2, 2, 3, 6, 3, 4). Day 7: 3, 4, 4, 8, 6, 5 (2, 3, 2, 5, 4, 4). Day 8: 4, 4, 3, 6, 8, 5 (2, 2, 2, 5, 5, 4); the day 9 pictures stay in their envelope. Day 9: two minutes to start, twenty-five for five groups of six, three for a wonder wall look back (1, 17, 2). Day 10: two to reconnect, twenty for the picture step of all five groups, six for fresh tries at up to four tables, where children not yet heard are finished, and two for the exit (2, 13, 3, 2). Notes before day 9 are practice; score only the later attempts.
 
 ## The ideas, at an adult's level
 
