@@ -240,3 +240,18 @@ s04-P26-3,Mix a pennant choice with a border choice.,,,x,Practice only. Check th
 s04-P26-4,Show stripes for spots.,,,B,Practice only. Check the child's meaning before recording.
 s04-P26-5,Choose a favorite that lost.,,,E,Practice only. Check the child's meaning before recording.
 s04-P26-6,We made it better.,,,x,Practice only. Check the child's meaning before recording.
+s04-P28-1,Two answers.,,,F,Check correspondence again before assigning F for doubling.
+s04-P28-X1,Which flag looks nicest?,,,A,Use only for this response. Record a shared cause once.
+s04-P28-X2,Leaves a clock behind.,,,C,Use only for this response. Record a shared cause once.
+s04-P28-X3,A clock in the bell row.,,,B,Use only for this response. Record a shared cause once.
+s04-P28-X4,Square.,,,D,Use only for this response. Record a shared cause once.
+s04-P28-X5,Bottom left on the turn.,,,x,Unit 3 D if a turn was treated as a step.
+s04-P28-X6,Top left after starting this step there.,,,x,Check nose and step again. Do not count a carried miss twice.
+s04-P28-X7,Bottom right from bottom left.,,,x,Unit 3 D for moving during the turn.
+s04-P28-X8,Third dot at bottom left but top right circled.,,,x,Check which grid was read. Leave cause open.
+s04-P28-X9,Second arrow.,,,x,Compare after every card. Use unit 3 E only for missing a wrong turn and blaming a later step.
+s04-P28-X10,"Forward, left turn, forward.",,,x,Unit 3 A for the opposite turn. Check for a turn too soon separately.
+s04-P28-X11,Says open but marks close.,,,x,Unit 3 K only if a conflicting action is confirmed. Check language first.
+s04-P28-X12,Public display.,,,x,Unit 1 F for making a home location public.
+s04-P28-X13,I like spots.,,,E,For a bare mark leave cause open. Use E only for an expressed preference.
+s04-X28,Stripes because two is more.,,,D,Use only for this response. Record a shared cause once.

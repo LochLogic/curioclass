@@ -3,8 +3,8 @@ mystery bag,1,1 2 5 6,table tray,room,"Clean blunt spoon, gripped pencil, magnif
 school tablet,1,1 3,table tray,pair,"Share three, demonstrate on one or substitute paper.",no
 paper tablet,1,1 2 3 6,table tray,student,Fold a strip for the button.,no
 crayons,1,1 2 3 4 5 6 12 13 25 26,table tray,student,"Scrap for marks, gestures or patterns. On days 25 and 26 use the paper cutouts from u4 trays.",no
-tape,1,1 2 3 4 6 7 12 14 15 16 17 18 19 20 23,table tray,room,Adults prepare props. Add short tabs for day 12 placements. Day 23 adult tapes the floor chart flat.,no
-folders,1,1 2 3 4 5 6 12 13 24 25,table tray,student,Shield answers. Seal sitting work separately. Days 24 and 25 cover new views until each exit.,no
+tape,1,1 2 3 4 6 7 12 14 15 16 17 18 19 20 23 27 28,table tray,room,Adults prepare props. Add short tabs for day 12 placements. Day 23 adult tapes the floor chart flat.,no
+folders,1,1 2 3 4 5 6 12 13 24 25 27 28,table tray,student,Shield answers. Seal sitting work separately. Days 24 and 25 cover new views until each exit.,no
 envelopes,4,4 6,table tray,student,Collect precut sets.,no
 record sheet,1,1 2 3 4 5 6,table tray,room,Keep private. Use a fresh copy for retries.,no
 tool and job cards,1,1 3 6,closed folder,student,courses\computer-science-kindergarten\u01-1\tools.md,no
@@ -93,16 +93,21 @@ u4 decor,26,26,private unit folder,student,decor.md. Copy one set per child plus
 u4 pivot,24,24,private unit folder,student,pivot.md. Begin at the bottom center. Cut out the loose toy. Read arrows from left to right.,no
 u4 prints,26,26,private unit folder,student,prints.md. Start below the prints. Read left to right. Keep the spare forward card covered until testing.,no
 u4 shows,26,26,private unit folder,student,shows.md. Cut off the strip. Read from left to right. Cover after drawing. Leave the graph visible.,no
-u4 puppets,26,26,private unit folder,student,puppets.md. Name the three headings in order. Use loose paper dots for corrections.,no
-u4 cart,27,27,private unit folder,student,cart.md. Hold for the private turn.,no
+u4 puppets,26,26 28,private unit folder,student,puppets.md. Name the three headings in order. Use loose paper dots for corrections.,no
+u4 cart,27,27 28,private unit folder,student,cart.md. Hold for the private turn.,no
 u4 stock,27,27,private unit folder,student,stock.md. Adult cuts six cards.,no
 u4 art,27,27,private unit folder,student,art.md. Point out the headings. Secure pictures before collecting.,no
 u4 extra,27,27,private unit folder,student,extra.md. Hold separately until every first mat is secured. Use for ties only.,no
-u4 vote,27,27,private unit folder,student,vote.md. Keep the marked page available for the private question.,no
+u4 vote,27,27 28,private unit folder,student,vote.md. Keep the marked page available for the private question.,no
 u4 shadow,27,27,private unit folder,student,shadow.md. Start on the separate left strip. Point to each command and its copy. Circle on the final copy.,no
 u4 gate,27,27,private unit folder,student,gate.md. Point to the start at left and each planned nose above its card.,no
 u4 shelf,27,27,private unit folder,student,shelf.md. Cover earlier work. Use the loose arrow bank.,no
 u4 bank,27,27,private unit folder,student,bank.md. Cut apart. Offer all nine cards.,no
 u4 cups,27,27,private unit folder,student,cups.md. Name actions in order.,no
 u4 parcel,27,27,private unit folder,student,parcel.md. Cut off the parcel. Name public on the left and private on the right.,no
-u4 record,23,23 24 25 26,private unit folder,room,"Teacher only. Use record.md for turns, hearings, exceptions and retries. Keep votes anonymous.",no
+u4 record,23,23 24 25 26 27 28,private unit folder,room,"Teacher only. Use record.md for turns, hearings, exceptions and retries. Keep votes anonymous.",no
+year key,27,27 28,private unit folder,room,Year-end teacher key. Keep separate from picture folders.,no
+check trays,27,27 28,private unit folder,student,"One shallow tray per child, for loose pictures at seats.",no
+retry sheets,28,28,private unit folder,student,Two single sides. Cut five tiles from side one. Keep a separate half slip for the rack.,no
+check pencils,27,27 28,private unit folder,student,Make marks on individual sheets. Offer directed marking.,no
+glue sticks,27,27,private unit folder,student,Attach the chosen arrow cards. Collect after use.,no

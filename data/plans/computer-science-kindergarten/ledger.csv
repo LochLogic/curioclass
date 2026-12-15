@@ -236,21 +236,21 @@ computer-science-kindergarten,u04-1,25,case,school show,E25 only. Suggest a deci
 computer-science-kindergarten,u04-1,26,case,straight prints,Day 26. Replace the right turn with a second forward move.,written,
 computer-science-kindergarten,u04-1,26,case,class decorations,Day 26. Pick a pennant pattern or a border by voting in groups of six.,written,
 computer-science-kindergarten,u04-1,26,case,puppet log,E26 only. Graph past puppet shows and choose the puppet used fewest times.,written,
-computer-science-kindergarten,u04-1,,case,Library Cart,Day 27 item 1 only. Pose a question from a cart picture.,planned,
-computer-science-kindergarten,u04-1,,case,Art Tray,"Day 27 item 2 only. Three brushes, two sponges and one roller. For tied maxima use a separate comparison with one brush, two sponges and three rollers. Rollers have the most.",planned,
-computer-science-kindergarten,u04-1,,case,Read-Aloud Vote,Day 27 item 3 only. Four train votes and two garden votes.,planned,
+computer-science-kindergarten,u04-1,27,case,Library Cart,Day 27 item 1 only. Pose a question from a cart picture.,written,
+computer-science-kindergarten,u04-1,27,case,Art Tray,"Day 27 item 2 only. Three brushes, two sponges and one roller. For tied maxima use a separate comparison with one brush, two sponges and three rollers. Rollers have the most.",written,
+computer-science-kindergarten,u04-1,27,case,Read-Aloud Vote,Day 27 item 3 only. Four train votes and two garden votes.,written,
 computer-science-kindergarten,u04-1,25,case,matching votes,Day 25. Rebuild an invented draw with one vote for each game.,written,
 computer-science-kindergarten,u04-1,24,case,windy window,Day 24. Model a single hanging streamer in a separate frame.,written,
-computer-science-kindergarten,u04-1,,case,shadow path,"Year-end trace sample only. Start at the top facing down. Advance twice and turn right on a vertical three-square strip. Mark middle, bottom, bottom and circle bottom.",planned,
-computer-science-kindergarten,u04-1,,case,gate path,"Year-end fault sample only. Face right with target noses up, up, up. Right turn, forward, forward goes wrong on card one, facing down.",planned,
-computer-science-kindergarten,u04-1,,case,upper shelf,Year-end build sample only. Face left at center. Reach the star two squares below with a left turn and two forward steps.,planned,
-computer-science-kindergarten,u04-1,,case,return cups,Year-end sign sample only. A cup goes into a tub.,planned,
-computer-science-kindergarten,u04-1,,case,parcel label,Year-end privacy sample only. Keep a pretend address covered.,planned,
-computer-science-kindergarten,u04-1,,term,private,review of computer-science-kindergarten u01-1 (private). planned only. Reserve an invented address for the year-end sample.,planned,no
-computer-science-kindergarten,u04-1,,term,home address,review of computer-science-kindergarten u01-1 (home address). planned only. Show a blank label only.,planned,no
-computer-science-kindergarten,u04-1,,term,public,review of computer-science-kindergarten u01-1 (public). planned only. Name both piles aloud.,planned,no
+computer-science-kindergarten,u04-1,27,case,shadow path,"Year-end trace sample only. Start at the top facing down. Advance twice and turn right on a vertical three-square strip. Mark middle, bottom, bottom and circle bottom.",written,
+computer-science-kindergarten,u04-1,27,case,gate path,"Year-end fault sample only. Face right with target noses up, up, up. Right turn, forward, forward goes wrong on card one, facing down.",written,
+computer-science-kindergarten,u04-1,27,case,upper shelf,Year-end build sample only. Face left at center. Reach the star two squares below with a left turn and two forward steps.,written,
+computer-science-kindergarten,u04-1,27,case,return cups,Year-end sign sample only. A cup goes into a tub.,written,
+computer-science-kindergarten,u04-1,27,case,parcel label,Year-end privacy sample only. Keep a pretend address covered.,written,
+computer-science-kindergarten,u04-1,27,term,private,review of computer-science-kindergarten u01-1 (private). planned only. Reserve an invented address for the year-end sample.; review of computer-science-kindergarten u01-1 (private). Reserve an invented address for the year-end sample.,written,yes
+computer-science-kindergarten,u04-1,27,term,home address,review of computer-science-kindergarten u01-1 (home address). planned only. Show a blank label only.; review of computer-science-kindergarten u01-1 (home address). Show a blank label only.,written,no
+computer-science-kindergarten,u04-1,27,term,public,review of computer-science-kindergarten u01-1 (public). planned only. Name both piles aloud.; review of computer-science-kindergarten u01-1 (public). Name both piles aloud.,written,yes
 computer-science-kindergarten,u04-1,23,term,sign,review of computer-science-kindergarten u03-1 (sign). planned only. Supply a new school cue for the sample.; review of computer-science-kindergarten u03-1,written,no
-computer-science-kindergarten,u04-1,,term,program,review of computer-science-kindergarten u03-1 (program). planned only. Supply all commands as arrows.,planned,no
+computer-science-kindergarten,u04-1,27,term,program,review of computer-science-kindergarten u03-1 (program). planned only. Supply all commands as arrows.; review of computer-science-kindergarten u03-1 (program). Supply all commands as arrows.,written,yes
 computer-science-kindergarten,u04-1,24,term,predict,review of computer-science-kindergarten u03-1 (predict). planned only. Show the toy before moving it.; review of computer-science-kindergarten u03-1,written,no
 computer-science-kindergarten,u05-1,,term,tool,review of computer-science-kindergarten u01-1 (tool). planned only. Day 29. Show the pointer moving as the mouse slides. Supply the person and task pictures.,planned,no
 computer-science-kindergarten,u05-1,,term,job,review of computer-science-kindergarten u01-1 (job). planned only. Day 29. Show the pointer moving as the mouse slides. Supply the person and task pictures.,planned,no
@@ -368,3 +368,23 @@ computer-science-kindergarten,u04-1,25,investigation,Recess Choice,Check replies
 computer-science-kindergarten,u04-1,26,skill,k-wrong-step,review of computer-science-kindergarten u03-1,written,
 computer-science-kindergarten,u04-1,26,skill,k-ask-and-count,Gather and test one cube per reply. Graph a separate show history independently.,written,
 computer-science-kindergarten,u04-1,26,skill,k-data-decide,Apply the agreed rule to the group vote and a fewest rule to a separate graph.,written,
+computer-science-kindergarten,u04-1,27,skill,k-ask-and-count,"Pose a cart question. Gather, group and compare supply cards.",written,
+computer-science-kindergarten,u04-1,27,skill,k-data-decide,Choose a book from votes and justify the choice.,written,
+computer-science-kindergarten,u04-1,27,skill,k-describe-sequence,Trace Shadow path to its finish.,written,
+computer-science-kindergarten,u04-1,27,skill,k-wrong-step,Find the first nose mismatch.,written,
+computer-science-kindergarten,u04-1,27,skill,k-sequence-commands,Build a route to the shelf star.,written,
+computer-science-kindergarten,u04-1,27,skill,k-symbols,Interpret the cup sign.,written,
+computer-science-kindergarten,u04-1,27,skill,k-public-private,Sort a covered pretend label.,written,
+computer-science-kindergarten,u04-1,28,case,pattern flags,Ask about spotted and striped flags.,written,
+computer-science-kindergarten,u04-1,28,case,clock tiles,"Gather five tiles and group bell, clock and pencil pictures.",written,
+computer-science-kindergarten,u04-1,28,case,shape counts,"Compare two, four and three dots.",written,
+computer-science-kindergarten,u04-1,28,case,open racks,"Compare open spaces for a decision, with a separate reason.",written,
+computer-science-kindergarten,u04-1,28,case,corner copies,"Trace right turn, forward and left turn from facing right.",written,
+computer-science-kindergarten,u04-1,28,case,nose check,Compare facing after two steps and a left turn.,written,
+computer-science-kindergarten,u04-1,28,case,diagonal star,"Build one command per column. Forward, right turn, forward from facing up.",written,
+computer-science-kindergarten,u04-1,28,case,opening sign,Interpret the change from closed book to open.,written,
+computer-science-kindergarten,u04-1,28,case,covered badge,Keep a pretend home map private.,written,
+computer-science-kindergarten,u04-1,28,routine,one answer per mark,Review the day 23 correspondence on a paper shape graph.,written,
+computer-science-kindergarten,u04-1,28,skill,review graphs and decisions,"Ask a counting question. Gather and sort tiles, compare groups and support a choice.",written,
+computer-science-kindergarten,u04-1,28,skill,review routes and signs,"Trace stops, compare noses, build a program and interpret a sign.",written,
+computer-science-kindergarten,u04-1,28,skill,k-public-private,Recheck a pretend location with a covered map.,written,
