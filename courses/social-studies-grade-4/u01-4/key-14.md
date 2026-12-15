@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan each underlined detail and circled link. Uncover the reasoning sentence and recheck any missing link.
+
+**Exit ticket.** Use the maps on Side 2 only. Each child writes one paragraph on the lined back of a half slip. Collect both pieces. Hold feedback until day 16.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 14

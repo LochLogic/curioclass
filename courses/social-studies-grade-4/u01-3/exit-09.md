@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.3
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Keep hidden until day 9 Exit ticket. Print exit questions on half slips; Exit box is separate student-page evidence. Every stem exactly matches items.csv; teacher-only answers in key-09.md.
+teacher_note: Hold until day 9 Exit ticket. Give each child the indexed inset and a separate half slip. Collect both. Keep key-09.md private.
 ---
 # Held day 9 evidence
 
