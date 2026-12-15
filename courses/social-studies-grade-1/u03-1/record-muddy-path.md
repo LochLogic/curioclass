@@ -47,6 +47,10 @@ A wrong question beside a right one, said aloud: "Was the path pretty?" asks wha
 
 Ms. Okoye is a member of the group (a neighbor) who takes on the extra job of organizing. Do not use this record again in an exit or end item. Question words go on the board: who, what, how.
 
-## A second account for Together
+## A neighbor remembers the path
 
-Read this separate invented account by a neighbor after modeling from the picture record. "Ms. Okoye gave me the bucket job. We put flat stones in the mud. I walked home with dry shoes." Everyone signals the matching picture for each line. Scan for 2, 3 and 4. Reread and check a mismatch again. Both records show jobs, stones and dry walking. Only the neighbor identifies the speaker's own job.
+Invented for practice. Read this second account aloud as a note by a neighbor who carried stones.
+
+"I got a job carrying stones. We put them down over the mud. Now my shoes stay dry on the way across."
+
+For each detail, everyone signals a picture number. Check the job, the laying of stones and the dry crossing in turn. Point out that the note never names the person who assigned jobs. The picture account does.

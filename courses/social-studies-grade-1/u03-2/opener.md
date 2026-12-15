@@ -13,9 +13,11 @@ Five days, 22 to 26, of 30 minutes. The class meets four real leaders from short
 
 ## How the days run
 
-Use Warm-up, Teach, Together, On your own, Partners and Exit ticket. Days 22, 24 and 25 take 5, 7, 5, 6, 3 and 4 minutes. Day 23 takes 5, 8, 5, 6, 3 and 3. Day 26 takes 5, 4, 5, 7, 5 and 4. Scan every retrieval. During Together check everyone's picture numbers, split cards or action matches one at a time by prompt. Reread the relevant line and retry a miss. Each child needs the day's four drawings, or two chart rows on day 26. Read the captions aloud. Keep chart answers off those copies.
+Days 22 to 25 use Warm-up 5, Teach 7, Together 4, On your own 7, Partners 3 and Exit ticket 4. Compare Lincoln's old paper and the modern explanation point by point. Trace each part of the Huerta and Mankiller accounts to its maker. Scan every child's picture number or split-card placement, reread the missed line and ask everyone to try again. Give everyone a copy of the pictures before independent work.
 
-Use one warm-up repair for a common miss and meet smaller needs during individual work. During partner practice listen to six children for ten seconds each. This is a talk sample only. Read the exit aloud. Each child commits alone. Scan all 30 displays before explanations in 15 pairs. Keep spoken observations separate. Allow ten minutes after class to mark exits at twenty seconds each.
+Day 26 uses Warm-up 5, Teach 3, Together 5, On your own 9, Partners 4 and Exit ticket 4. Check everyone's quality against both school jobs. Children use two chart rows alone before partners compare sources. Keep the caring card back until after the exit.
+
+Read every prompt aloud. Use one common repair in the Warm-up if more than a third missed it. Meet other needs in short groups during On your own. During Partners sample three pairs for 30 seconds each using the record sheet rotation. Every child answers every exit prompt independently. Hold each display steady while you scan by row. Note uncertainty separately and never infer unheard words. Give everyone their results privately.
 
 ## The ideas, at an adult's level
 

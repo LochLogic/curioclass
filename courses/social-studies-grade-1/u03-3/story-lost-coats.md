@@ -44,8 +44,19 @@ A child holds up a coat with a smile. The long table is nearly empty.
 
 ## For the teacher
 
-Write the explanation with the class. Compare with the separate account below. Wrong answers are voiced by "someone might say," never by a named child. The story is made up and said to be made up. Do not use it in an exit or end item.
+This is the day 27 model. Wrong answers are voiced by "someone might say," never by a named child. The story is made up and said to be made up. Do not use it in an exit or end item.
 
-## A second account
+## A helper remembers the coats
 
-A helper remembers the same day, invented for practice. "When I came in, the box was full. We put the coats in rows. I saw a child find a coat." Both records show a full box, rows and a coat found. Only the picture story shows Ms. Dunn asking for help. Have everyone signal which detail explains the sorting. Revisit the first line if children choose color.
+Invented for practice. Read this second account as a note from one of the helpers.
+
+"The box was full when I came in. I put coats in rows with the other helpers. I saw the owners pick them up."
+
+Everyone signals the picture for each part. Compare the full box, the sorting and the result. The pictures also show who gave the job. Cover faces and trace actions if the order is reversed.
+
+## Personal records for day 27
+
+Invented for practice. Make each line into four separate, shuffled pictures. Read the events aloud. Each child takes one set and draws an explanation before comparing.
+
+- A clock on a wall. A visitor finds the library. A visitor asks directions. A helper points down the hall.
+- A child waters seeds. A bird sits on a fence. Sprouts come up. A child plants seeds.

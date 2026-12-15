@@ -20,75 +20,75 @@ from_day,to_day,what,where,minutes,error,note
 9,10,s01-E4,Targeted,1,D,group repair: compare differently composed groups; or choose a rule by its purpose
 9,10,s01-E5,Targeted,1,C,group repair: trace each member's part to the goal
 9,10,s01-E8,Targeted,1,E,group repair: point to one detail and say what it shows
-11,12,s02-X11,Reopen,2,A,"place a card on its stated date: the teacher says a date, children point to the square, then place two new picture cards on their dates; a small group takes the rest"
-11,12,s02-X11,Reopen,1,G,"point to each drawn square, then an empty one, and say the record does not say; then a new card pair"
-12,13,s02-X12,Return,3,B,"act a finished action and a coming action and place each on its square, saying the verb form aloud together"
-12,13,s02-X12b,Return,3,B,"act a finished action and a coming action and place each on its square, saying the verb form aloud together"
-12,13,s02-X12,Return,2,H,"the three-column strip with a new action: say did, do and will do and point at past, present, future"
-12,13,s02-X12b,Return,2,H,"the three-column strip with a new action: say did, do and will do and point at past, present, future"
-13,14,s02-X13,Return,4,F,"order four new dated cards by month, then by day for two in one month; a small group takes the rest"
-14,15,s02-X14,Return,2,C,"sort six new cards into kind boxes, saying each one's kind"
-14,15,s02-X14,Return,2,I,sort six cards into real and invented by the label and say what each can show
-14,15,s02-X14,Return,1,L,"look at a new picture, name three things we can see and one thing we cannot tell"
-15,16,s02-X15,Return,2,D,"match four new questions to the kind that fits, with the frame"
-15,16,s02-X15b,Return,2,D,"match four new questions to the kind that fits, with the frame"
-15,16,s02-X15,Return,2,J,read a caption aloud and ask whose school is this for two new cards
-15,16,s02-X15b,Return,2,J,read a caption aloud and ask whose school is this for two new cards
-16,17,s02-X16,Return,2,E,find a stayed row for a new then-and-now pair
-16,17,s02-X16,Return,2,K,add the unknown column to the chart for the new pair
-17,19,s02-X17b,Move,1,M,"add a detail from a picture to the claim frame, with a new teaching case"
-17,19,s02-X17,Move,1,D,"match a new question to the source that shows it, with a new card pair"
-18,19,s02-E1,Move,1,G,point to the recorded dates and to an empty square; the record does not say; a new teaching case
-18,19,s02-E3,Move,1,F,"order four new dated cards by month, then day; the same group as item 1 (at most four groups run)"
-18,19,s02-E3b,Move,1,F,"order four new dated cards by month, then day; the same group as item 1 (at most four groups run)"
-18,19,s02-E2,Move,1,B,act a finished and a coming action and place each on its square
-18,19,s02-E2,Move,1,H,"the three-column strip with a new action, saying did, do and will do"
-18,19,s02-E4,Move,2,C,"sort a map, a photograph and a letter by kind with new cards; label first for I, look and name for L"
-18,19,s02-E5,Move,2,D,match a question to the source kind that fits its content; a new teaching case
-13,14,s02-E2,Calendar,2,,the six heard on day 13 revise one sentence from the teacher's picture feedback (group A); no class time beyond the calendar corner
-14,15,s02-E2,Calendar,2,,group B revises one sentence from picture feedback
-15,16,s02-E2,Calendar,2,,group C revises one sentence from picture feedback
-16,17,s02-E2,Calendar,2,,group D revises one sentence from picture feedback
+11,12,s02-X11,warm-up,2,A,"place a card on its stated date: the teacher says a date, children point to the square, then place two new picture cards on their dates; a small group takes the rest"
+11,12,s02-X11,own,1,G,"point to each drawn square, then an empty one, and say the record does not say; then a new card pair"
+12,13,s02-X12,warm-up,3,B,"act a finished action and a coming action and place each on its square, saying the verb form aloud together"
+12,13,s02-X12b,warm-up,0,B,"act a finished action and a coming action and place each on its square, saying the verb form aloud together"
+12,13,s02-X12,own,2,H,"the three-column strip with a new action: say did, do and will do and point at past, present, future"
+12,13,s02-X12b,own,0,H,"the three-column strip with a new action: say did, do and will do and point at past, present, future"
+13,14,s02-X13,warm-up,4,F,"order four new dated cards by month, then by day for two in one month; a small group takes the rest"
+14,15,s02-X14,warm-up,2,C,"sort six new cards into kind boxes, saying each one's kind"
+14,15,s02-X14,own,2,I,sort six cards into real and invented by the label and say what each can show
+14,15,s02-X14,own,1,L,"look at a new picture, name three things we can see and one thing we cannot tell"
+15,16,s02-X15,warm-up,2,D,"match four new questions to the kind that fits, with the frame"
+15,16,s02-X15b,warm-up,0,D,"match four new questions to the kind that fits, with the frame"
+15,16,s02-X15,own,2,J,read a caption aloud and ask whose school is this for two new cards
+15,16,s02-X15b,own,0,J,read a caption aloud and ask whose school is this for two new cards
+16,17,s02-X16,warm-up,2,E,find a stayed row for a new then-and-now pair
+16,17,s02-X16,own,2,K,add the unknown column to the chart for the new pair
+17,19,s02-X17b,Groups,1,M,"add a detail from a picture to the claim frame, with a new teaching case"
+17,19,s02-X17,Groups,1,D,"match a new question to the source that shows it, with a new card pair"
+18,19,s02-E1,Groups,1,G,point to the recorded dates and to an empty square; the record does not say; a new teaching case
+18,19,s02-E3,Groups,1,F,"order four new dated cards by month, then day; the same group as item 1 (at most four groups run)"
+18,19,s02-E3b,Groups,0,F,"order four new dated cards by month, then day; the same group as item 1 (at most four groups run)"
+18,19,s02-E2,Groups,1,B,act a finished and a coming action and place each on its square
+18,19,s02-E2,Groups,1,H,"the three-column strip with a new action, saying did, do and will do"
+18,19,s02-E4,Groups,2,C,"sort a map, a photograph and a letter by kind with new cards; label first for I, look and name for L"
+18,19,s02-E5,Groups,2,D,match a question to the source kind that fits its content; a new teaching case
+13,14,s02-E2,warm-up,2,,"Group A revises the past, present and future sentences from picture feedback during the calendar routine, six turns of 20 seconds."
+14,15,s02-E2,warm-up,2,,"Group B revises the past, present and future sentences from picture feedback during the calendar routine, six turns of 20 seconds."
+15,16,s02-E2,warm-up,2,,"Group C revises the past, present and future sentences from picture feedback during the calendar routine, six turns of 20 seconds."
+16,17,s02-E2,warm-up,2,,"Group D revises the past, present and future sentences from picture feedback during the calendar routine, six turns of 20 seconds."
 17,18,s02-E2,Item 2,0,,the revised sentences of days 14 to 17 are scored on day 18 as the tense evidence of item 2; no class time
 20,21,s03-X20,warm-up,2,A,lay the leader card inside the group ring with a new pair of cards and name a shared task; a small group takes the rest
 20,21,s03-X20,own,2,F,"match three role cards to the action each does and why, with new cards"
-20,21,"retrieval record, day 20",warm-up,1,,recheck the I wonder questions from the retrieval record; a child who missed the question move is met at the board
+20,21,"retrieval record, day 20",warm-up,1,,everyone shows a wonder about the bridge painter
 20,22,"retrieval record, day 20",warm-up,2,,recheck the I think because reasons from the retrieval record with a new picture
 21,22,s03-X21,warm-up,2,E,sort six questions into asks what someone did and asks what we like
-21,22,s03-X21b,warm-up,0,E,"Same repair, counted once with s03-X21: sort six questions into asks what someone did and asks what we like"
+21,22,s03-X21b,warm-up,0,E,"Same repair as the companion item, counted once. sort six questions into asks what someone did and asks what we like"
 22,23,s03-X22,own,2,B,"cover the name, read one action card and say the quality it shows"
 22,23,s03-X22,warm-up,2,D,lay the leader card and the helper card on the chart and say what each did
 23,24,"chart, day 23",own,2,D,"the leader card and the helper card again, with the Lincoln chart row"
 23,24,"pair questions, day 23",own,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
 23,24,s03-X23,warm-up,1,K,say the right sentence once beside the split card
 24,25,s03-X24,warm-up,2,D,"the leader card and the helper card again, with the Huerta chart row"
-24,25,s03-X24b,warm-up,0,D,"Same repair, counted once with s03-X24: the leader card and the helper card again, with the Huerta chart row"
-24,25,s03-X24,own,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
-24,25,s03-X24b,own,0,E,"Same repair, counted once with s03-X24: sort six questions into asks what someone did and asks what we like, with new cards"
-25,26,s03-X25,own,2,D,"the leader card and the helper card again, with a fresh pair of cards"
-25,26,s03-X25,warm-up,2,O,read one line and sort the record says from we guess
-25,26,"talk, day 25",warm-up,1,L,"say the right sentence once beside the nation card; watched in talk, not scored"
+24,25,s03-X24b,warm-up,0,D,"Same repair as the companion item, counted once. the leader card and the helper card again, with the Huerta chart row"
+24,25,s03-X24,own,0,E,"Same repair as the companion item, counted once. sort six questions into asks what someone did and asks what we like, with new cards"
+24,25,s03-X24b,own,2,E,"sort six questions into asks what someone did and asks what we like, with new cards"
+25,26,s03-X25,warm-up,2,D,"the leader card and the helper card again, with a fresh pair of cards"
+25,26,s03-X25,own,2,O,read one line and sort the record says from we guess
+25,26,"talk, day 25",own,1,L,"say the right sentence once beside the nation card; watched in talk, not scored"
 26,27,s03-X26,warm-up,3,N,place a new pair of different jobs under one quality card
 27,28,s03-X27,warm-up,2,C,"lay three new action cards in the wrong order, reorder them and say them with first, then, so"
 27,28,s03-X27,own,2,J,strike one unrelated card from four and say why
 28,29,s03-X28,warm-up,2,H,"match a claim to an action card that supports it, from a new case"
-28,29,s03-X28b,warm-up,0,H,"Same repair, counted once with s03-X28: match a claim to an action card that supports it, from a new case"
-28,29,day 28 pairs,own,2,M,guide children through three mural questions with a picture and words from each question
+28,29,s03-X28b,warm-up,0,H,"Same repair as the companion item, counted once. match a claim to an action card that supports it, from a new case"
+28,29,day 28 pairs,own,2,M,"answer three questions about the mural in the teacher group, pointing to the action asked about"
 29,31,s03-X29b,Return,2,I,"add a closing to a covered, unfinished piece"
-29,31,s03-X29b,Return,2,P,cover the model and try a new action record
+29,31,s03-X29b,Return,2,P,cover the model and use a fresh market action to finish a claim
 29,31,"written piece, day 29",Return,1,,"one line of written feedback returned on each day 29 piece, with one improvement named"
-30,31,s03-E1,Reteach,1,A,group one: lay the leader card inside the ring and name a shared task
-30,31,s03-E1 s03-E2,Reteach,1,F,group one: match a role card to the action it does
-30,31,s03-E1 s03-E2,Reteach,1,G,"group one: a duty card beside a shout card, sort one new pair"
-30,31,s03-E3,Reteach,1,B,"group two: cover the name, read one action, say the quality"
-30,31,s03-E4,Reteach,1,H,group two: match a claim to an action card that supports it
-30,31,s03-E4,Reteach,1,I,group two: add a closing to an unfinished piece
-30,31,s03-E5,Reteach,1,C,"group three: reorder three new action cards and say them with first, then, so"
-30,31,s03-E5,Reteach,1,D,group three: lay the leader card and the helper card and say what each did
-30,31,s03-E6,Reteach,1,E,group four: sort questions into asks what someone did and asks what we like
-30,31,s03-E7,Reteach,1,M,group four: answer three questions with a word from the question
-30,31,s03-E7b,Reteach,0,M,"Same repair, counted once with s03-E7: group four: answer three questions with a word from the question"
-30,31,s03-E3 s03-E4,Reteach,0,Q,pairs work from the written move card: explain how one named action supports the quality
+30,31,s03-E1,Groups,1,A,group one: lay the leader card inside the ring and name a shared task
+30,31,s03-E1 s03-E2,Groups,1,F,group one: match a role card to the action it does
+30,31,s03-E1 s03-E2,Groups,1,G,"group one: a duty card beside a shout card, sort one new pair"
+30,31,s03-E3,Groups,1,B,"group two: cover the name, read one action, say the quality"
+30,31,s03-E4,Groups,1,H,group two: match a claim to an action card that supports it
+30,31,s03-E4,Groups,1,I,group two: add a closing to an unfinished piece
+30,31,s03-E5,Groups,1,C,"group three: reorder three new action cards and say them with first, then, so"
+30,31,s03-E5,Groups,1,D,group three: lay the leader card and the helper card and say what each did
+30,31,s03-E6,Groups,1,E,group four: contrast the action question with a preference
+30,31,s03-E7,Groups,1,M,"group four: ask and answer about the poster team, counting the exchange once for both parts"
+30,31,s03-E7b,Groups,0,M,"group four: ask and answer about the poster team, counting the exchange once for both parts"
+30,31,s03-E3 s03-E4,Groups,0,Q,pairs work from the written move card: explain how one named action supports the quality
 32,33,s04-X32,Warm-up,2,Q,"two puppets: the loud one, then equal turns"
 32,33,s04-X32,Warm-up,2,R,"replay the scenery and costumes case, where talk found both"
 33,34,s04-X33,Warm-up,2,A,"sort four cards, person or thing"
@@ -241,5 +241,6 @@ from_day,to_day,what,where,minutes,error,note
 4,5,s01-X4b,warm-up,0,B,"Use the same repair as X4, in the small group during On your own if only a few missed."
 6,7,s01-X6b,warm-up,0,C,"Use the same repair as X6, in the small group during On your own if only a few missed."
 7,8,s01-X7b,warm-up,0,C,"Use the same repair as X7, in the small group during On your own if only a few missed."
-29,31,s03-X29,Reteach,0,B,Fame instead of evidence joins the market action repair already counted with item 2.
-29,31,s03-P29-3,Return,0,,This is the written piece already counted in the return minute.
+18,19,s02-E5b,Groups,0,D,Return the lesson-source choice with item 5 and use the same match and reason repair.
+29,31,s03-X29,Groups,0,B,Use the same covered-name action as group two for item 2.
+29,31,s03-P29-3,Return,0,,Return the written task with its feedback in the minute already counted for the day 29 piece.

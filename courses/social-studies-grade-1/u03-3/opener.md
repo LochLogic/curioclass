@@ -13,11 +13,13 @@ Five days, 27 to 31, of 30 minutes. Day 27 teaches telling what happened in orde
 
 ## How the days run
 
-For Warm-up, Teach, Together, On your own, Partners and Exit ticket use 5, 7, 5, 6, 3 and 4 minutes on day 27. The writing run takes 4, 4, 4, 12, 2 and 4 on day 28 and 4, 2, 3, 12, 5 and 4 on day 29. Scan everyone's retrieval and then the event and detail choices, Huerta action cards or frame signals. Trace the evidence and retry before giving each child a case or chart copy.
+Days 27 and 28 use Warm-up 5, Teach 6, Together 5, On your own 7, Partners 3 and Exit ticket 4. Compare the coat pictures with the helper's note. Scan all picture signals, retrace a missed event and retry. For shared writing check every child's evidence card before writing the reason. Give each child a source set and page for independent work.
 
-Day 30 reserves 5 minutes to read, 14 for individual work and 11 for drawing a question and exchanging explanations. Keep the strips covered until you collect the questions. All 15 pairs exchange. Hear six pairs for 90 seconds each and four more during day 31. Day 31 returns and sorts evidence (5), reteaches four groups (10), gives a fresh individual park case (10) and closes with partner reflection and a pond exit (5). Check each child's return arrow before grouping. Keep missing observations open.
+Day 29 uses Warm-up 5, Together 3, On your own 13, Partners 5 and Exit ticket 4. Scan the blank-frame signals and retrace the arrow for a mismatch. Check each ending before revealing the club ticket.
 
-Use one warm-up repair for a common miss and meet smaller needs during individual work. During partner practice listen to six children for ten seconds each. This is a talk sample only. Read the exit aloud. Each child commits alone. Scan all 30 displays before explanations in 15 pairs. Keep spoken observations separate. Allow ten minutes after class to mark exits at twenty seconds each.
+Day 30 uses 5 minutes for reading, 14 for paper and 11 for the question and exchange. All fifteen pairs exchange and submit individual records. Hear six pairs directly. Day 31 uses Return and sort 5, Groups 10, On your own 10 and Exit ticket 5. Check every move card against feedback. Each pair spends 90 seconds of the ten minutes exchanging, leaving eight minutes alone after a 30-second reading. Hear four more pairs for practice. Use the record sheet to separate practice from assessment.
+
+Read every prompt aloud. Use one common repair in the Warm-up if more than a third missed it. Meet other needs in short groups during On your own. During Partners sample three pairs for 30 seconds each using the record sheet rotation. Every child answers every exit prompt independently. Hold each display steady while you scan by row. Note uncertainty separately and never infer unheard words. Give everyone their results privately.
 
 ## The ideas, at an adult's level
 
@@ -36,7 +38,7 @@ Use one warm-up repair for a common miss and meet smaller needs during individua
 
 ## Care
 
-Children write at most a word label. Everything else is spoken or dictated, and the teacher writes only what the child says. No child is asked to share about family or home. The day 30 texts stay closed until day 30. Heard evidence is counted in turns, and unheard cells stay blank until observed.
+Children write at most a word label. Everything else is spoken or dictated, and the teacher writes only what the child says. No child is asked to share about family or home. The day 30 texts stay closed until day 30. Heard evidence is counted in turns, and a child not yet heard is recorded as not yet seen, with no penalty.
 
 ## Supplies for the section
 

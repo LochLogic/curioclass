@@ -7,7 +7,7 @@ credit: ours
 ---
 # Leader and action cards (days 20, 21 and 26)
 
-Say first: "These cards are made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "made up" in small letters on each card. The teacher reads every card aloud. Cards for pairs go in an envelope, one set for each pair; the teacher keeps one large set.
+Say first: "These cards are made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "made up" in small letters on each card. The teacher reads every card aloud. Give each child a set of action cards, a daily-life card, word pictures and a ring. Cover all labels that give classifications.
 
 ## The words, with pictures (day 20)
 
@@ -28,20 +28,20 @@ The three action words (encourage, organize, guide) go on a wall strip with thei
 
 ## Six action cards
 
-One acting person on each. Pairs sort them under the three words.
+One acting person on each. Each partner sorts all six under the three words. Leave off the classifications in parentheses. Keep the key on the back.
 
 1. A team captain cheers a tired player who is bent over, hands on knees. (encourage)
 2. A helper at a picnic table hands out job cards: napkins, cups, plates. (organize)
 3. A hiker holds up a map and points along a trail to a group behind. (guide)
 4. A swimming coach crouches at the pool edge and says "You can do it" to a nervous swimmer. (encourage)
-5. A helper lists who wipes each lunch table. (organize)
+5. A helper writes who wipes which lunch table. (organize)
 6. A museum helper walks ahead of a small group and points through a door to the next room. (guide)
 
-Keep the words in parentheses on the teacher copy only. Give each child a ring, daily-life pictures without labels and the three action symbols to show. Check the principal's placement and action before children draw.
+The teacher's key is on the back of each card in words, not shown to children until after the sort.
 
 ## The team ring
 
-A large circle drawn on paper or on the floor with chalk or tape, labeled "the team." Pairs lay the leader card inside the ring. Day 26 uses the ring again for the chart.
+A large circle drawn on paper or on the floor with chalk or tape, labeled "the team." Each child places the leader card during Together. Check placement before asking for the action word.
 
 ## For the teacher
 

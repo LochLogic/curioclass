@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, section 3.2 (days 23 to 26)
 
-New made-up cards for the warm-ups or small groups. They never appear in an exit or end item. Say first: "These cards are made up." Each is used for five minutes at most, with the group chosen from the last exit or practice.
+New made-up cards for Warm-up and On your own. They never appear in an exit or end item. Say first: "These cards are made up." Each is used for five minutes at most, with a common error in Warm-up and smaller groups during On your own.
 
 ## Day 23 repair for B: action, not fame
 
@@ -29,11 +29,11 @@ Six question cards read aloud, sorted into two boxes.
 
 ## Day 25 repair for D: not the leader alone
 
-Two pictures of a made-up courtyard day. A leader lays out brushes. Helpers paint a courtyard wall. Place both contributions beside the Huerta row and name what each person did.
+Two pictures of a made-up courtyard day. Left: a leader chooses a place for a wall mural alone. Right: a leader asks four helpers where they would like the mural. Show only the second scene. Add a helper pointing to a wall. Name what each person contributed, then return to the workers on the chart.
 
 ## Day 25 repair for E
 
-Read six cards. "What did the helpers paint?" "Do you like the wall?" "Who laid out brushes?" "Was the paint pretty?" "How did the helpers work?" "Do you like murals?" Alternate action and preference.
+Read in mixed order. Actions are "What did the helpers choose?", "Who drew the plan?" and "How did they carry paint?" Preferences are "Do you like the wall?", "Was the mural pretty?" and "Which color do you like best?"
 
 ## Day 26 repair for D
 
@@ -45,7 +45,7 @@ Read a made-up line aloud: "Many people came to the sing-along. The record does 
 
 ## Talk: K (also on the day 23 exit) and L
 
-K: if a child says Lincoln's paper freed everyone, say once, beside the split card: "It said people who were enslaved in some places were free; slavery did not end everywhere that day." L: if a child says the Cherokee Nation was only long ago, say once: "The Cherokee Nation governs itself today." Record talk separately. Score the day 23 notice for the extent of the claim.
+K: if a child says Lincoln's paper freed everyone, say once, beside the split card: "It said people who were enslaved in some places were free; slavery did not end everywhere that day." L: if a child says the Cherokee Nation was only long ago, say once: "The Cherokee Nation governs itself today." No score.
 
 ## For the teacher
 

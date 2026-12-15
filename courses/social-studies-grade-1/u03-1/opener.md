@@ -13,9 +13,9 @@ Two days, 20 and 21, of 30 minutes. Unit 3 asks: what makes a good leader? Day 2
 
 ## How the days run
 
-Warm-up, Teach, Together, On your own, Partners and Exit ticket take 5, 7, 4, 6, 4 and 4 minutes on day 20. On day 21 use 5, 6, 5, 6, 4 and 4. Put the invented hook at the start of the first warm-up. Scan everyone's retrieval marks. During Together check each ring placement and action card on day 20, then each picture number against the second path account on day 21. Model the missed link and check again. Give each child a source before the drawing. One set of sort cards serves each of 15 pairs.
+Both days use Warm-up 5, Teach 7, Together 5, On your own 6, Partners 3 and Exit ticket 4. Open day 20 with the pictures, then retrieve Kit's story. In Together scan every team placement and action card before retrying a mismatch. On day 21 compare the neighbor's note with the four pictures. Scan all matching fingers before recording the board questions. Each child draws from a personal record before partners compare. Give everyone the clock question before showing the ticket choices.
 
-Use one warm-up repair for a common miss and meet smaller needs during individual work. During partner practice listen to six children for ten seconds each. This is a talk sample only. Read the exit aloud. Each child commits alone. Scan all 30 displays before explanations in 15 pairs. Keep spoken observations separate. Allow ten minutes after class to mark exits at twenty seconds each.
+Read every prompt aloud. Use one common repair in the Warm-up if more than a third missed it. Meet other needs in short groups during On your own. During Partners sample three pairs for 30 seconds each using the record sheet rotation. Every child answers every exit prompt independently. Hold each display steady while you scan by row. Note uncertainty separately and never infer unheard words. Give everyone their results privately.
 
 ## The ideas, at an adult's level
 

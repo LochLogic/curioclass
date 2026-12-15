@@ -7,7 +7,7 @@ credit: ours
 ---
 # Pair record cards (day 21)
 
-Three made-up records, three pictures each, one acting person in each picture. Say first: "These records are made up." Print "made up" on each. Give ten children each record, one copy per child. Each draws a detail for a question alone and circles its opener. Partners then ask about both the leader and the group. Plain black line drawing on white, thick lines.
+Three made-up records, three pictures each, one acting person in each picture. Say first: "These records are made up." Print "made up" on each. Give ten copies of each record to five pairs. Each child draws one action question and the change alone. Partners then ask about the leader and group. Plain black line drawing on white, thick lines.
 
 ## Record A: the creek clean-up
 
@@ -29,4 +29,4 @@ Three made-up records, three pictures each, one acting person in each picture. S
 
 ## For the teacher
 
-The model questions are the Muddy Path questions: What did the leader do? What did the group do? What changed? A question that asks what someone did meets; a question about what is liked is repaired with the sort on day 22 (E). Save one question for the board. Do not use these records again in an exit or end item.
+The model questions are the Muddy Path questions: What did the leader do? What did the group do? What changed? A question that asks what someone did meets; a question about what is liked is repaired with the sort on day 22 (E). Write one example on the board. Do not use these records again in an exit or end item.

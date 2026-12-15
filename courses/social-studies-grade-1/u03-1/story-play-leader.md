@@ -29,7 +29,7 @@ Pip stands at the side of the stage with a drum. Kit stands beside Pip with a th
 
 ## Questions, and the three marks
 
-Give each child a copy on scrap. Ask one prompt at a time. Each child uses loose tokens for the leader, caring action and wonder, then links an idea to evidence with string. Scan after each prompt. Listen for the child's words without requiring public speech.
+Ask, one at a time, and wait for a pointed, drawn or spoken answer:
 
 - "Who is in charge?" (judging the character)
 - "What does Kit do that shows care?"
@@ -40,4 +40,4 @@ Record three marks apart on the record sheet: character judgment, question, reas
 
 ## For the teacher
 
-Kit notices, listens and includes. A miss is met in at most five minutes inside the hook and retrieval with a different made-up story from the repair cards: for more than a third of the class, as a whole class; otherwise a group at the board while the others sketch the hook. The kindergarten work behind this retrieval is the "who is in charge" and "I think ... because ..." routine; it is not a verified lesson, only a prior routine to recall.
+Kit notices, listens and includes. A miss is met in at most five minutes inside the hook and retrieval with a different made-up story from the repair cards: for more than a third of the class, as a whole class; otherwise a group at the board while the others point out details of the hook. The kindergarten work behind this retrieval is the "who is in charge" and "I think ... because ..." routine; it is not a verified lesson, only a prior routine to recall.

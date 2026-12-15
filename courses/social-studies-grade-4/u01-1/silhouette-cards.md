@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Patterns stand for categories; they are not pictures or outlines of the held exit landforms.
+teacher_note: Use individually during On your own. These patterns stand for categories and omit both held landforms.
 ---
 # Landform patterns
 

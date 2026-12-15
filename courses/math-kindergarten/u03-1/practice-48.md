@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Scan every side mark. Restart at a dot if a side is counted twice. Use the student page once. Keep the exit covered.
 ---
 # Day 48 practice
 

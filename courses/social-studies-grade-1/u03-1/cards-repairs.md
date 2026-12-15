@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, section 3.1 (days 20, 21 and 22)
 
-New made-up cards for the warm-ups and small groups. They never appear in an exit or end item. Say first: "These cards are made up." One acting person on each card.
+New made-up cards for Warm-up and On your own. They never appear in an exit or end item. Say first: "These cards are made up." One acting person on each card.
 
 ## Day 20 retrieval repair: The Sandbox Leader
 
@@ -38,4 +38,4 @@ Six question cards read aloud. Children sort them into two boxes.
 
 ## For the teacher
 
-Scan the bridge wonder and the door reason from every child. Use two minutes of day 21's warm-up for membership and two in On your own for the badge group. On day 22 use two minutes for the question sort and recheck each reason. Use the same cards with a smaller group during individual work for scattered misses.
+Each repair fits the part it lands in: day 21 Warm-up (A two minutes and a one-minute question recheck), On your own (F two minutes), day 22 Warm-up (two minutes for reasons and two for E). Use the picture openers who, what and how for the bridge. For Quill each child points to the door action and shows a judgment.

@@ -26,8 +26,8 @@ A long strip with a line down the middle. Each column has a picture slot at the 
 
 ## How the cards are used
 
-Give each child the two assigned rows to draw and label alone. During Together check individual matches for the principal and guard. Keep the caring card out until the exit. During Partners compare the two drawings. They place a quality card under both and say "I think both show ___ because ___." The action must be the evidence. Day 20's principal and crossing guard may stand in as a fifth and sixth example.
+Withhold caring on day 26. Each child draws from two rows and labels a quality independently. Partners then check their actions against the rows. They place a quality card under both and say "I think both show ___ because ___." The action must be the evidence. Day 20's principal and crossing guard may stand in as a fifth and sixth example.
 
 ## For the teacher
 
-N: two leaders with different jobs can show one quality. If a pair says the jobs must match, ask "What does each one do for the group?" One quality can be shown by more than one action, and one action can show more than one quality. Check for a label and two supporting actions on each child's page. Partners say their reasons.
+N: two leaders with different jobs can show one quality. If a pair says the jobs must match, ask "What does each one do for the group?" One quality can be shown by more than one action, and one action can show more than one quality. Children keep their own page. The teacher records one supported example.

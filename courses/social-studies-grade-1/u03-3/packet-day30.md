@@ -27,21 +27,19 @@ Picture: a monitor at the bus step beside two other team members and a line of c
 
 Picture: a leader holding a task list stands inside a ring of seated club members, who each hold a needle, thread or patch, with a torn puppet at the center.
 
-## The four item sheets
+## One student page and a separate exchange strip
 
-Use the two-sided student page as the four item spaces. Prepare 30 copies. Read the prompts from the day key. Each child may draw, point, use one-word labels or dictate. Record only the child's own content.
+Use the student page once. Tear off the question slip before collecting the rest. Give each child loose copies of the club picture, the bus scene and the three house scenes. Do not print keys on these pieces. Read the item prompts aloud. The teacher can scribe for up to four children at three minutes each across the paper work. Take only their words and leave unsupported parts open.
 
-1. Attach a copy of the puppet-club picture at the first heading. Leave the group visible. Each child circles the leader and shows a club job and a bus job in the two spaces. If all a child says is "keeps kids safe," ask once what the monitor does.
-2. Use the three action boxes as the reason in the child's own frame. Check the shared quality against all three actions separately from the argument. One relevant reason meets the reason part of the argument. Collect each child's own closing.
-3. Give each child the three pictures in mixed order with neutral symbols, street (dot), house (square), neighbors (triangle). Children copy symbols into the three spaces or place the cards. The house comes first. Accept either order after that. Use the fact space for evidence and how the work helped. No unsupported result.
-4. Detach the last drawing space before class. Collect the drawn question before releasing individual strips from the pair question cards. Each partner explains, asks and answers. Mark the question asked and sketch the answer given on the back of each child's own strip. Collect strips. Do not model any reply.
-
-One teacher takes at most four three-minute dictations during the fourteen minutes. The remaining two minutes cover directions and collection. Use drawings or accessible symbols for other children. Do not infer missing content. During the nine-minute exchange hear six pairs at ninety seconds each including notes. Keep four more pairs' original materials for day 31 and five pairs for later observations. Give no answer feedback on an unheard exchange before observing it.
+1. Place the club picture beside the first box. Circle the leader on the picture and show one extra job. Give one bus duty and show it on the page. Accept pointing or dictation.
+2. Use the quality as the claim. Put an action under each case. Read the labels aloud. The same drawings can support the argument. Check all three links for the comparison and at least one for the argument, plus a closing.
+3. Shuffle the house pictures. Have children place them on the page, tracing a line through the pictures in order or drawing the order in the box. Point to or mark a fact and show how it helped neighbors. Attach the loose pictures if used. Allow either order after the opening.
+4. Give two minutes for the child's own drawn question. Collect every slip before handing out the day 30 strip from the pair question cards. Read both questions. Each child explains in order, asks about the partner's explanation and answers the partner's question. Submit a personal strip recording both turns.
 
 ## Record sheet
 
-Names down the side; a column for each item part; a "heard" column for item 4. Use the one scale: shown, shown with help, not yet seen. Write the child's actual words for item 4.
+Allow six observed pairs at 90 seconds per pair, including notes. Other pairs work at the same time. For each child keep the drawn question, question asked and answer given separate. Record actual words when heard. Never infer exact speech from a drawing. Unseen evidence stays open. If the record cannot answer a question, use one strip prompt for the reply.
 
 ## For the teacher
 
-Do not use Addams or this episode in any earlier teaching. Do not say the neighbors could not help themselves. The summary says Addams worked to make streets cleaner and places to play safer; it does not say they became clean or safe. An answer that claims a result is shown with help. The Hull House neighbors are people who moved from other countries; say so once, in the summary's words, and ask no child about their own family or home. The two made-up cases are not the principal hook or the play leader story. Any quality the actions support may meet, such as working with others, listening or caring.
+Keep all three cases closed until the sitting. Neighbors included people who had moved from other countries. Say nothing about families in the room. The account describes work for cleaner streets and safer play places. It does not establish the result. Accept any quality supported by the actions.

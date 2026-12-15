@@ -7,7 +7,7 @@ credit: our own read-aloud, from a National Park Service page
 ---
 # Harriet Tubman read-aloud (day 22; used again on day 28)
 
-Give each child the four numbered drawings. Read the first sentence once, then the other three twice. Check every child's signals for the return trips and Jackson before drawing. Say first: "This is our own short telling of a page from the National Park Service. It is about real people." Print the credit once in large type under the first drawing: "Our telling of a National Park Service page."
+Read aloud with the four drawings, then reread the actions. Say first: "This is our own short telling of a page from the National Park Service. It is about real people." Print the credit once in large type under the first drawing: "Our telling of a National Park Service page."
 
 ## The four sentences
 
@@ -32,3 +32,7 @@ What kind of source is this? (Our telling of a government page.) Who made it? (U
 ## For the teacher
 
 Say the hard fact once, in plain words, and move to what people did. Do not act out slavery, escape or travel. Do not ask a child about their own family or history. Tubman had helpers; she did not act alone (D). The page gives no years for her later trips, so the class says "about thirteen trips" and does not claim a year. The class thinks of courage as doing something hard to help others; the evidence is the action, going back to help others reach freedom. Other qualities that the actions support also meet. The 1849 card goes on the leader strip.
+
+## Picture copies
+
+Give each child four pictures in order. Read the full account once and revisit sentences two through four with the pictures. Scan picture signals one at a time. Keep the pictures for the next day's recall.

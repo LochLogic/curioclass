@@ -8,7 +8,7 @@ credit: ours
 
 # Day 10 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. A sphere slows but keeps moving after striking a paper cone. The cone moves; a click sounds. The supplied after-drawing shows only remaining sphere motion. Background account: collisions can slightly warm objects and nearby air. This setup cannot detect that tiny warming. Revise the sphere's before-and-after energy drawing using the observations and background card.
 

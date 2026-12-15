@@ -17,15 +17,15 @@ One page with three large boxes, each with a picture cue and a printed starter r
 
 ## Day 28 model, written by the teacher
 
-"A good leader is brave. She went back to help others reach freedom. This matters because brave leaders help others reach safety." The model is about Harriet Tubman, from the day 22 read-aloud and its chart row. Think aloud: the claim, an action as the reason, a closing that goes back.
+"A good leader is brave. Tubman went back to help others escape to freedom. Brave leaders help others reach safety." The model is about Harriet Tubman, from the day 22 read-aloud and its chart row. Think aloud: the claim, an action as the reason, a closing that goes back.
 
 ## Day 28 shared piece
 
-The class writes a second piece about Dolores Huerta together (organizing), with the teacher holding the pencil and each child lifting an action picture. Check for organizing workers. Reread and retry weak matches. Cover the sentences for individual practice.
+The class writes a second piece about Dolores Huerta together (organizing), with the teacher holding the pencil and children choosing the action card from the chart.
 
 ## Days 29 to 31
 
-Cover both models on day 29. Use blank frames and the chart with qualities covered. Check each child's signal for the reason and the closing's link. Day 29 has two action spaces. Day 30 has three, one per case. Cover the chart for the check. Keep blank frames and rereading. Day 31 uses only a fresh park case for the retry.
+Cover both models after shared writing. Use the blank frame on each student page. Allow two action spaces on day 29 and three on day 30. Do not print duplicate frames. Hide the chart before day 30. Never show the models during the check.
 
 ## For the teacher
 

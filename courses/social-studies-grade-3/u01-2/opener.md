@@ -13,7 +13,12 @@ Four days of 40 minutes, days 3 to 6. Day 3 compares a globe with a flat world m
 
 ## How the days run
 
-A short repair, a worked example, pairs work with a card, then a printed exit card (cards-exits-3-6.md) that every child answers in writing. The day's six are also heard.
+Give each child their own sources, response sheet and work pages. In Warm-up scan every child's recall. In Together inspect each response before moving on. Return to the source and repeat a missed step. Use the last exit to choose a flexible group during On your own. Everyone answers the fresh exit alone. Collect the marked maps, boxes and slips together.
+
+- Day 3. Two views of Earth. Show: mark the page. Allow 15 minutes for On your own.
+- Day 4. Locate Oslo and Sydney. Show: mark the page. Allow 14 minutes for On your own.
+- Day 5. Read the classroom grid. Show: boards. Allow 12 minutes for On your own.
+- Day 6. Two parks. Show: mark the page. Allow 13 minutes for On your own.
 
 ## The ideas, at an adult's level
 
@@ -34,8 +39,14 @@ Wrong ideas are read from "someone might say" cards.
 
 ## Supplies for the section
 
-A globe, the Globe View Card and flat world card, blank outline with word bank, two string loops, the World Outline Card, the location chart, the classroom grid map, the World Grid Card, a ball and a torch, the two park cards, the Where We Are card, the record sheet.
+A globe, the Globe View Card and flat world card, blank outline with word bank, two string loops, the World Outline Card, the location chart, the classroom grid map, the World Grid Card, a ball and a flashlight, the two park cards, the Where We Are card, the record sheet.
 
 ## A room with nothing
 
 Use a ball and a wall map. Draw the grid on the floor with tape or chalk. Describe the park cards aloud.
+
+## Preparing the fresh copies
+
+Day 3 needs a new globe view and flat view with Asia, Africa and the Indian Ocean visible and labeled on both. Day 4 needs a new outline with both lines and a dot for Dakar on the west coast of Africa. Day 5 uses columns A to D west to east and rows 1 to 4 south to north. Mark the star in C3. Day 6 uses only the new Lowlands Card.
+
+Location chart overlay, sources 4A to 4G. Lima, South America, south and west. Oslo, Europe, north and east. Sydney, Australia, south and east. Vancouver, North America, north and west. Tokyo, Asia, north and east. Cape Town, Africa, south and east. Mexico City, North America, north and west. Fill our town from its dot.

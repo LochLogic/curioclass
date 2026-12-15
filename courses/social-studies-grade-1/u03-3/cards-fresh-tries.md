@@ -7,28 +7,28 @@ credit: ours
 ---
 # Day 31 component move cards and fresh tries
 
-Visit the largest need first. Allow three minutes for membership, three for reasons, two for order and two for questions. The other children work in pairs from the written move for their component. Other letters go to pairs from the written repair cards. Say first: "These cards are made up." Wrong answers are voiced by "someone might say."
+Invented for practice. Read each group's card aloud. Use a ring, an arrow back, three boxes and a question mark as the four move pictures. Check each child's choice against the returned feedback. Begin with the largest group. The others practice from the pictures. Children ready for more compare two qualities supported by the same case.
 
-## Group A, F, G: the member, the job and the duty
+## Membership, job and duty, three minutes
 
-**Move card:** "Put the leader inside the ring. Name the job. Ask: is it a duty or a shout?" **New case:** A made-up swim-lesson helper holds a rope for beginners, hands out floats and asks each child, "Which float do you want?" Put the helper inside the ring. Match the helper to handing out floats. Sort asking about floats as a duty and shouting 'Give me your turn!' as an unfair order.
+A swim helper hands out floats and asks which float each child wants. Put the helper inside the team ring. Match the job to helping beginners. Contrast offering a float with shouting "Do everything I say!" No acting.
 
-## Group B, H, I: reason and closing
+## Evidence and closing, three minutes
 
-**Move card:** "Cover the name. Read one action. Say the quality. Then say why it matters." **New case:** A made-up market leader sets out boxes so a neighbor with a cane can reach the stall. Claim: "She cares." Connect the action to care. Finish the piece with a closing about why care matters. For a name alone explain how moving boxes helps the neighbor.
+Cover the market leader's name. She moves boxes so a neighbor with a cane can reach the stall. Link care to moving the boxes. Add an ending that explains why care matters. Partners who named a person alone explain the action.
 
-## Group C, D: order and helpers
+For the earlier return, leave the ending covered on an unfinished piece about the boxes. For a fresh attempt after copying, use a different picture. The leader gives each stall a number so shoppers can find it. Keep models hidden.
 
-**Move card:** "First, then, so. Who else did a job?" **New case:** A made-up trail group sees a fallen branch on the path, has a leader guide two helpers in moving it, so walkers can pass. Children say it in order and name the helpers.
+## Order and helpers, two minutes
 
-## Group E, M: asking and answering
+A trail leader notices a fallen branch. One helper lifts one end and another lifts the other. They move it aside. Walkers can pass. Order the pictures and point to each contribution.
 
-**Move card:** "Ask what someone did. Answer with a word from the question." **New case:** A made-up poster group paints signs for a fair. Sort "Do you like the signs?" from the action question "What did the group paint?" (signs). Use the pair cards too. "Who helped?" (the poster group). "So what changed?" (the fair had signs).
+## Questions and replies, two minutes
 
-## Fresh try for everyone
+A group paints signs for a fair. Contrast "What did the group paint?" with "Do you like the signs?" Ask about the action and answer from the picture. Switch roles.
 
-Read aloud. "The park group saw litter. Its leader gave each helper a job. The helpers picked up the litter, so the park was tidy." Give each child the park pictures. Work alone before partners exchange questions. Look for the group problem, assigned jobs and result in order, a quality supported by an action and a closing linked to that quality. Accept any supported quality. Keep this practice separate from pending day 30 observations.
+## Individual fresh try
 
-## For the teacher
+Invented for practice. Give each child the park pictures. Read aloud. "A park leader gave each helper a job. The helpers cleaned up. The park was tidy." Each child shows the order, then a claim, reason and closing. Stagger one 90-second exchange per pair. Use the general question cards. Hear four pairs directly. Keep the park work separate from the observation on the previous day.
 
-Do not use any of these cases in the exit card or the day 30 packet. The move cards never supply the child's content (P). A miss on day 31 stays on the record sheet for unit 4.
+For the pond exit use a fresh set of quality symbols. Keep the park pictures covered.

@@ -13,7 +13,12 @@ Days 100 and 101 share the animal piece and gather one more note. Day 100 compar
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit or, on check days, the observation groups. The foundations block holds sounds, letters, the day's words and the rotation. A child outside the six heard for the exit is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered.
+
+- Day 100. Topic uses boards. Foundations uses try it on the signal.
+- Day 101. Topic uses cards. Foundations uses try it on the signal.
+
+Use the comparison card alone first. Observe both roles in T3 on days 100 and 101. Keep the original animal score separate from the new detail.
 
 ## The ideas, at an adult's level
 

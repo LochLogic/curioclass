@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan each traced range and desert match. Return border traces to the pointer tip and check again.
+
+**Exit ticket.** Use Side 2 for the landform labels. Then release the inset for the nation name on the half slip. Collect all three pieces.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 3

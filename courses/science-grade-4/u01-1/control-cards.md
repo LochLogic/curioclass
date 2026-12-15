@@ -21,10 +21,17 @@ Same marble and surface in both setups.
 
 Two setups use the same marble and surface. Setup A changes speed and cup size. Setup B changes only speed. Cross out the extra change.
 
+Show your mark before the rolls.
+
 Extra change: ___________________________________________
 
-| Trial | Extra change, or none |
-|---|---|
-|  |  |
-|  |  |
-|  |  |
+Finish the record alone.
+
+| Trial | Extra change, or none | Cup effect |
+|---|---|---|
+| S1 |  |  |
+| F1 |  |  |
+| S2 |  |  |
+| F2 |  |  |
+| S3 |  |  |
+| F3 |  |  |

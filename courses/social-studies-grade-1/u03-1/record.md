@@ -10,12 +10,14 @@ rows: 32
 ---
 # Unit 3 record sheet: leaders
 
-Keep this sheet private. Enter names down the left. On the reverse rule columns for day, retrieval, guided response, exit mark, spoken evidence heard, repair and date checked. Log each child's own display. Leave unheard words blank. Scan after each prompt and reteach before release. All 30 answer each exit. For talk alone, listen during Partners to six children for ten seconds each. Use successive groups of six on days 20 to 24 and repeat on days 25 to 29.
+Keep the sheet private. Use one row per child. Add a margin column for partner talk only. Sample three pairs at 30 seconds per pair on teaching days, rotating through five sets of six children twice across days 20 to 29. Mark who was heard and when. This column never supplies a check or exit.
 
-Day 20 needs three retrieval columns for character judgment, question and reason. Note the token positions before children clear the pictures. Check wonders again on day 21 and reasons on day 22. Use shown, shown with help or not yet seen. Keep any talk you did not hear separate from a missing mark. Allow ten minutes after class for each day's exit evidence, 30 times 20 seconds.
+For each exit prompt record each child's own mark, placement, gesture or supported response. Scan all 30 displays by row before clearing any. Note words actually heard separately. Use shown, shown with help or not yet seen. A missing observation stays blank. Budget ten seconds per child after class to finish daily notes. Day 29 combines the ticket and writing feedback in one minute per child. Keep the ending with its own claim. Return both on day 31.
 
-The writing on days 28 and 29 is practice. Give feedback on the reason during day 28. Allow a minute per day 29 piece for written feedback, 30 minutes after class. Return it on day 31. Record one improvement from the park retry beside each child's earlier work.
+For day 20 keep three separate marks for character judgment, a question and a reason. Recheck questions on day 21 and reasons on day 22.
 
-Day 30 uses the End columns. Mark each look-for from the child's own work, 2 for shown, 1 for shown with help, 0 for not yet seen on an observed attempt. Every look-for is needed for shown. Leave missing or unclear observations blank. Allow 15 minutes after class, 30 times 30 seconds, using notes taken during the check.
+The End columns hold day 30 evidence, one cell per look-for. Use 2 for shown alone, 1 for shown with help and 0 for a response observed but not yet showing the part. Leave missing observations blank. Record a dictated phrase or point to the drawing. A neutral scribe supplies no content. Marking and grouping take 30 × 30 seconds after class.
 
-For item 4 keep separate columns for the drawn question, strip choice, reply sketch, date heard, actual question and actual answer. All 15 pairs exchange both ways. A sketch documents participation. Score the exchange only when heard on the original case. Hear pairs 1 to 6 on day 30 (9 minutes), 7 to 10 on day 31 (6 minutes). Reserve pairs 11 to 15 for later rotations (5 times 90 seconds, 7.5 minutes total). Keep the original summary and strips sealed between observations. Never score the park exchange in their place. Leave a pass pending and date the next observation.
+For item 4 keep separate columns for the personal question, question asked, reply, date heard and actual words. Collect every child's exchange strip. Record six pairs directly in nine minutes. Never turn an unheard exchange into a failure or assume speech from marks. Keep incomplete observations open for a later unaided turn. The day 31 park exchange (four more pairs in six minutes) is fresh practice. Do not substitute it for the historical exchange.
+
+Day 28 and 29 writing is practice. On day 31 record one improvement from the child's work. Track pond order, quality and supporting action separately. Carry outstanding needs to the next work on reasons.

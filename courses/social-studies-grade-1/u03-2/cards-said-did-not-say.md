@@ -7,7 +7,7 @@ credit: ours, from the National Archives page on the Emancipation Proclamation
 ---
 # Said and did not say card (day 23)
 
-One large split card the teacher holds up: **said** on the left, **did not say** on the right. Plain black line drawing on white. Each child has a copy and loose pictures. Mix the pictures. Read in this order. "It named every place." "It has a date." "It declared freedom in named places." "It ended slavery everywhere." "It named states fighting against the country." Check right, left, left, right, left. Check everyone's placement before placing the class copy. For the road, test the claim that the paper ended slavery everywhere. For the blank map, test whether it named every place. Say first: "This card is our own, made from the old paper and a National Archives page."
+One large model and a copy for each child. **said** on the left, **did not say** on the right. Plain black line drawing on white. Read each detail as everyone places a small picture. Check before the next. Keep the groups below off the child copy. The road describes the modern telling. Say first: "This card is our own, made from the old paper and a National Archives page."
 
 ## Said (left side, three cards)
 
@@ -22,4 +22,4 @@ One large split card the teacher holds up: **said** on the left, **did not say**
 
 ## For the teacher
 
-Error K is also on the day 23 exit; if a child says "Lincoln's paper freed everyone," the teacher says the matching card once: "It said people who were enslaved in some places were free; slavery did not end everywhere that day." Record the card sort as practice. The new town notice is the scored exit. The words the cards use are the same as the unit's: Lincoln, the proclamation, President.
+Error K is also on the day 23 exit; if a child says "Lincoln's paper freed everyone," the teacher says the matching card once: "It said people who were enslaved in some places were free; slavery did not end everywhere that day." No score. The words the cards use are the same as the unit's: Lincoln, the proclamation, President.

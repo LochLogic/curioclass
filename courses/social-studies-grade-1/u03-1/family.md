@@ -9,16 +9,12 @@ credit: ours
 
 ## English
 
-What makes a good leader? We will study Harriet Tubman, Abraham Lincoln, Dolores Huerta and Wilma Mankiller of the Cherokee Nation. We name slavery plainly and focus on what people did and who helped them. We also use made-up stories about leaders who belong to a group and take on an extra job.
+For the next few weeks our class is asking: what makes a good leader? We learn that a leader is also a member of a group who takes on extra responsibility, such as encouraging, organizing or guiding others. We meet leaders from history: Harriet Tubman, Abraham Lincoln, Dolores Huerta and Wilma Mankiller of the Cherokee Nation. These lessons name hard history, including slavery, in plain, calm words, and we focus on what people did and who helped them. Children draw from pictures on their own, compare ideas and explain events in order. Everyone shows an answer before leaving. We identify invented stories.
 
-Every child shows an idea with a card or a mark. We check the evidence together. Children then draw or dictate their own ideas before sharing with a partner. Each child answers the closing questions. We use the answers to decide what to practice next.
-
-After a story, try asking "What did the leader do? Who helped?" Any language is welcome. You may skip any day. There is nothing to send back.
+One easy thing to try: after any story you share, ask, "What did the leader do? Who helped?" Any language is welcome and any day may be skipped. There is nothing to send back to school.
 
 ## Spanish
 
-¿Qué hace a un buen líder? Estudiaremos a Harriet Tubman, Abraham Lincoln, Dolores Huerta y Wilma Mankiller de la Nación Cherokee. Hablaremos con claridad de la esclavitud y de lo que hicieron las personas y quienes las ayudaron. También usaremos cuentos inventados sobre líderes que forman parte de un grupo y asumen una responsabilidad más.
+Durante las próximas semanas nuestra clase se pregunta: ¿qué hace a un buen líder? Aprendemos que un líder también es miembro de un grupo y asume una responsabilidad extra, como animar, organizar o guiar a los demás. Conocemos a líderes de la historia: Harriet Tubman, Abraham Lincoln, Dolores Huerta y Wilma Mankiller, de la Nación Cherokee. Estas lecciones nombran historia difícil, incluida la esclavitud, con palabras sencillas y tranquilas, y nos fijamos en lo que hicieron las personas y quiénes las ayudaron. Cada estudiante dibuja a partir de imágenes, compara ideas y explica sucesos en orden. Todos muestran una respuesta al final. Identificamos los cuentos inventados.
 
-Cada estudiante muestra una idea con una tarjeta o una marca. Revisamos las pistas juntos. Luego cada quien dibuja o dicta sus ideas antes de compartirlas en pareja. Todos responden las preguntas finales. Las respuestas nos ayudan a decidir qué practicar después.
-
-Al terminar un cuento, pregunten "¿Qué hizo el líder? ¿Quién ayudó?" Pueden usar cualquier idioma y saltarse cualquier día. No hay que entregar nada.
+Algo fácil para probar: después de cualquier cuento que compartan, pregunten: "¿Qué hizo el líder? ¿Quién ayudó?" Cualquier idioma es bienvenido y cualquier día se puede omitir. No hay nada que devolver a la escuela.
