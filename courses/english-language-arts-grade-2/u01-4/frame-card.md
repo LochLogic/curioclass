@@ -7,7 +7,7 @@ credit: ours
 ---
 # Frame card (day 17 on)
 
-A card for each child's desk, put away on day 24. Five lines, each with a word to start it.
+A card for each child's desk, put away on day 24. Try the lines alone before comparing endings. Five lines, each with a word to start it.
 
 **Topic.** This paragraph explains ______.
 

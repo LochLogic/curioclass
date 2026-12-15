@@ -7,7 +7,7 @@ credit: ours
 ---
 # Poem stanza cards (day 21, and day 25)
 
-Six cards for six groups of five, in large print. Five cards hold a stanza of *Our School Day* each, in the poem's order; the sixth holds the refrain. Each child reads one line to a partner first.
+Six cards for six groups of five, in large print. Five cards hold a stanza of *Our School Day* each, in the poem's order; the sixth holds the refrain. Each child marks pauses and reads alone before rehearsing. The fifth voice echoes a key phrase.
 
 **Card 1.** Bell, bell, bell, the morning bell, / Feet on the floor and a tale to tell. / Hello to the teacher, hello to the door, / Hello to the friends who are here once more.
 
