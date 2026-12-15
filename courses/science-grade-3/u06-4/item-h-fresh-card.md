@@ -8,7 +8,7 @@ credit: ours
 
 # Item H fresh card (day 116)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
+Invented for practice.
 
 ## A wind screen
 
