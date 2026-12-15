@@ -44,3 +44,26 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s01-X13b,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
 13,14,s01-X13c,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
 13,14,s01-X13d,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
+14,15,s02-X14,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+15,16,s02-X15a,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+15,16,s02-X15b,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+16,17,s02-X16,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+17,18,s02-X17,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+18,19,s02-X18,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+19,20,s02-X19,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+20,21,s02-X20,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+21,23,s02-E4,Groups,3,,One private cue during marching for all four records. Retry by cue without changing marks.
+21,23,s02-E2,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+21,22,s02-X21,Warm-up,3,,Return the finish only. Save assessment feedback for after all checks.
+22,23,s02-E3,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+22,23,s02-E1a,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+22,23,s02-E1b,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+22,23,s02-E1c,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+23,24,s02-X23a,Warm-up,1,,Remind set 3 privately during opening movement. No new score.
+23,24,s02-X23b,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
+23,24,s02-X23c,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
+23,24,s02-X23d,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
+14,15,s02-P14-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+14,15,s02-P14-2,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+15,16,s02-P15-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+17,18,s02-P17-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
