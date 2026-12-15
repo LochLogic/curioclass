@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.3
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Sonora and Barbados appear only in the withheld exit set. United States location and category are review, not a third exit task.
+teacher_note: Display practice maps only. Check every trail endpoint and Cuba edit before independent corrections. Keep the exit places hidden.
 ---
 # Supplied Mexico and Caribbean trails
 

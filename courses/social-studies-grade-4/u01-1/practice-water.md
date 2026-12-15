@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Map A, source geometry 1A/1B/1C. Give the answer key only after each attempt. No held water-map feature appears.
+teacher_note: Map A, Sources 1A, 1B and 1C. Scan every tag in Together. Children trace alone before comparing with the overlay in Partners.
 ---
 # Practice water map
 
