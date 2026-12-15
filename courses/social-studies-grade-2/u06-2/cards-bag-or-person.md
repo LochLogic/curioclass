@@ -5,19 +5,17 @@ unit: 6.2
 version: draft, not yet taught
 credit: ours
 ---
-# Bag or person cards, day 77 (invented)
+# What travels?
 
-Eight small cards for each pair, to choose from when saying "A ___ can be packed in a bag. A ___ moves in a person, because ___." Every card prints "invented for practice". The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Invented for practice. Mark bag or person for each example.
 
-| Card | Place (teacher sheet only) |
-|---|---|
-| game rhyme | in a person |
-| dance step | in a person |
-| a word | in a person |
-| a recipe told aloud | in a person |
-| a spoon | in a bag |
-| a blanket | in a bag |
-| a photograph | in a bag (what it shows can be told, too) |
-| a coat | in a bag |
-
-**Teacher note:** a recipe written down can go in a bag; told aloud it moves in a person. Accept "both" with a reason.
+| Card | Bag | Person |
+|---|---|---|
+| Game rhyme | ___ | ___ |
+| Dance step | ___ | ___ |
+| A word | ___ | ___ |
+| A recipe told aloud | ___ | ___ |
+| A spoon | ___ | ___ |
+| A blanket | ___ | ___ |
+| A photograph | ___ | ___ |
+| A coat | ___ | ___ |

@@ -5,7 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read supplied swapped value placements, then the stem. Children repair the partial sort rather than start blank piles. Read the incorrect empty-result claim separately before its correction. Reserved four-minus-two placement stays sealed.
+teacher_note: Read supplied swapped value placements, then the stem. Children repair the partial sort rather than start blank piles. Read the incorrect empty-result claim separately before its correction. Reserved four-minus-two placement stays sealed. Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 149
 

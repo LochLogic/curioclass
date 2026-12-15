@@ -7,7 +7,7 @@ credit: ours
 ---
 # Model paragraph strips (day 98)
 
-Six strips, one sentence on each, cut from the model paragraph *Bats Help Flowers at Night* and shuffled. Pairs lay them in order and name each sentence's job: **topic sentence**, **fact**, **fact**, **fact**, **fact**, **ending**. One of the facts is a definition (nectar, a sweet juice inside a flower).
+Six strips, one sentence on each, cut from the model paragraph *Bats Help Flowers at Night* and shuffled. Order them together and name each sentence's job: topic, supporting fact, explanation of a word or ending.
 
 - Bats help flowers at night.
 - Some bats drink nectar, a sweet juice inside a flower.
