@@ -14,21 +14,25 @@ Days 52 to 54, forty minutes each. Preserved structures and living communities a
 
 ## Before class
 
-Print the named masters below and teacher-key.md. Keep keys separate. Every teaching day uses `exit: half`, thirty paper slips. Use the source records and local photos, never a live visit as a hinge. Dates without a supplied source date stay undated. Read original captions neutrally. Do not show completed check answers or held photographs early.
+Print teacher-key.md separately. Use the list below for preparation. Where the day incorporates a master, print only the student page. Keep keys separate. Every teaching day uses `exit: half`, thirty paper slips. Use the source records and local photos, never a live visit as a hinge. Dates without a supplied source date stay undated. Read original captions neutrally. Do not show completed check answers or held photographs early.
 
 - site-practice.md
 - map-scale.md
 - preservation-practice.md
 
+## Together and On your own
+
+Check the site time tag on day 52, the author box on day 53 and the tile comparison on day 54. Compare the park and cultural center accounts by publisher, subject and time. Keep the paper locator at actual size. If an answer misses the target, point back to the relevant words or feature and check the new mark before moving on. Each child works from an individual copy before partner talk.
+
 ## Errors and repair
 
 Priority letters: P/G/M/F. Use the unit record and teacher key. One scale: shown, shown with help, not yet seen. Keep each component separate; never total labels. Access supports are not content help. Blank means unobserved, not failure. Record content prompting.
 
-Return each exit next day, except 57 returns for content repair on 59. Five Return and repair minutes plus the first five work minutes hold one priority per child. Alternatives share these slots. If more than ten of thirty miss, use the contrast with the class; otherwise meet the priority group while others follow written moves. Retry a fresh partial component. Papers and written moves reach everyone.
+Return all papers privately in the next Warm-up. Everyone retrieves on paper. Give each child one task, choosing a review task even after a secure exit. Above ten misses teach one shared contrast within five minutes. Meet the group needing another check during the first five minutes of On your own. Others start independently. Day 42 gives written cues only. Day 57 papers wait for day 59, with access arrangements only on day 58.
 
 ## Talk and safety
 
-Six single 45-second adult asks take 4.5 minutes. Rotate names on the record; a public pass is allowed. Fifteen parallel pairs need 1.5 minutes for one turn per child. Never queue thirty explanations in five minutes. All judged responses here are paper or child-directed scribing; there is no deferred oral scoring queue.
+In Partners, fifteen pairs can exchange 45-second turns in 1.5 minutes. For optional observations stagger three pairs, six turns in 4.5 minutes. Record passes privately. Everyone answers the exit ticket independently on paper. All judged responses here are paper or child-directed scribing; there is no deferred oral scoring queue.
 
 Do not request ancestry, family history, money, religion, bodies or immigration status. Do not ask a child to represent a nation. No sacred stories, designs, interiors, burials, human remains, real digging, artifact handling or identity role play. Invented situations are made up, never invented Native people or nations.
 

@@ -8,7 +8,7 @@ credit: All ours.
 
 # Teacher answer keys
 
-Teacher only. Keep covered until all responses are collected.
+Teacher only. Collect a separate paper from every child before using these keys. Use stated errors to plan the next Warm-up and small group.
 
 ## s02-X23
 
@@ -73,4 +73,3 @@ Formative record: shown, shown with help, not yet seen. A blank stays blank. Ini
 
 - Soil supplies most of the 30 g (A): The stated claim conflicts with the record or the taught matter/energy distinction.
 - Air cannot matter because water supplies everything (B): The stated claim conflicts with the record or the taught matter/energy distinction.
-

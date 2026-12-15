@@ -8,20 +8,34 @@ credit: ours
 
 # Repair cards, day 33
 
-Each card is labeled "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names.
+Invented for practice. Use your checklist to choose a repair. Keep your first try.
 
-## Station A and B
+## A and B
 
-Two cards. A: a hung clip leans toward a magnet across a gap, with a hand-drawn ruler. B: a foil square and a steel clip beside a magnet; only the clip is pulled.
+A. A hung clip leans toward a magnet across a gap. At a wider gap no lean shows. Trace the pull and say what the record shows.
 
-## Station C and D
+B. Steel clip, moved. Steel ring, moved. Foil square, still. Copper strip, still. Sort the four by what happened.
 
-C: two magnets, red to blue, then one turned; and a steel clip with the same turn. D: a plan that changes the gap and the turn together, crossed out to leave one.
+For a missing measurement, try the ruler and gap card again.
 
-## Stations E and F
+## C and D
 
-E: a list that reads "two magnets and tape" beside a need written as who needs what so that. F: a printed limit of 4 tokens and a proposal that costs 6.
+C. Red faces blue. Turn one magnet. Now red faces red. Repeat with steel in place of the second magnet. Draw the arrows both ways for each pair.
 
-## New cases for day 33
+D. A plan says to turn one magnet and move it closer. Strike one change. Revise your question.
 
-A fresh question card: a small magnet through a plastic cup wall pulls a steel clip inside. A fresh statement case: the class needs a wall chart to stay on a steel board all day.
+## E
+
+The list says two magnets and tape. The reading group keeps losing its page. Add who needs what and a check.
+
+## F
+
+Four tokens are allowed. The plan spends six tokens. Match the plan to the limit. Fix the decision.
+
+## Fresh cases for everyone
+
+**Cup.** A magnet outside a plastic cup pulls a steel clip inside.
+
+**Wall chart.** Our class needs a readable chart on a steel board all day. Take it down without tearing it. Use at most one magnet and one strip of tape. Allow four minutes and two tokens. Each supply costs one token.
+
+Use the two questions on your own page.

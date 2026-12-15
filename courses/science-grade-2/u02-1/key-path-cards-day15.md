@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-grade-2
 unit: 2.1
 version: draft, not yet taught
@@ -17,3 +18,5 @@ Teacher only. Do not print for children.
 ## Fan-tray card
 
 **Key (teacher):** They show how soil moves. They do not show how long a real change took.
+
+Scan both arrow types and model limits before independent revision. Accept these as possible explanations. A caption alone cannot prove what caused the change.
