@@ -208,3 +208,28 @@ s02-P39-1,All particles have the group's average energy.,,,H,Identify separate p
 s02-T39-1,The same temperature forces the combined total to stay the same.,,,D,Match stacks on the two copies and count both sets.
 s02-P39-2,Both pairs change only the amount.,,,x,Check the units beside each value.
 s02-P39-3,Equal temperatures force equal total thermal energies.,,,D,"Use the unchanged pattern, the extra particles and the example."
+s02-P40-1,Every particle has the average speed.,,,H,Apply only to this stated idea.
+s02-P40-2,Only the near end moves. Energy cannot cross a solid wall unless the water particles themselves pass through.,,,E,Apply only to this stated idea.
+s02-P40-3,Cold moved out of the cup into the bath.,,,A,Apply only to this stated idea.
+s02-P41-1,Cold left the receiver.,,,A,Apply only to this stated idea.
+s02-P41-2,It shows that particles must cross the wall.,,,E,Apply only to this stated idea.
+s02-P41-3,All particles on each side have exactly that average speed.,,,H,Apply only to this stated idea.
+s02-P42-1,Equal times would prove equal inputs.,,,F,Apply only to this stated idea.
+s02-P42-2,The starting temperature fixes the total energy regardless of amount.,,,D,Apply only to this stated idea.
+s02-P42-3,The same time guarantees the same energy input.,,,F,Apply only to this stated idea.
+s02-P43-1,The clock guarantees equal energy.,,,F,Apply only to this stated idea.
+s02-P43-2,Cold from the cup flowed into the bath.,,,A,Apply only to this stated idea.
+s02-P45-1,Water particles must cross the wall.,,,E,Apply only to this stated idea.
+s02-P45-2,The air gap supplies cold.,,,I,Apply only to this stated idea.
+s02-P45-3,Equal times prove both designs took in equal energy.,,,F,Apply only to this stated idea.
+s02-P46-1,The transmitted ray heats the surface as it passes straight through.,,,M,Apply only to this stated idea.
+s02-P46-2,A lid stops every route.,,,C,Apply only to this stated idea.
+s02-P46-3,Foam makes cold inside the cup.,,,I,Apply only to this stated idea.
+s02-P47-1,Cold flows out of the water.,,,A,Apply only to this stated idea.
+s02-P47-2,A tie would fail because the design must warm less.,,,Q,Apply only to this stated idea.
+s02-P48-1,Matching the time alone guarantees equal energy transfer.,,,F,Apply only to this stated idea.
+s02-P48-2,My cover stops all transfer.,,,C,Apply only to this stated idea.
+s02-P49-1,A tie fails because the rise must be smaller.,,,Q,Apply only to this stated idea.
+s02-P49-2,I can keep just one reading because equal trial times guarantee equal energy transfer.,,,F,Apply only to this stated idea.
+s02-P50-1,The same time proves the same amount of energy entered.,,,F,Apply only to this stated idea.
+s02-P50-2,Cold travels down the handle to the base.,,,A,Apply only to this stated idea.
