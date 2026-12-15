@@ -12,4 +12,8 @@ rows: 32
 ---
 # Unit 3 record sheet: our class list
 
-Write each child's name down the left. Use one scale in every cell: S for shown, H for shown with help, N for not yet seen. Each E column is one spoken exit and has a cell for each look-for listed under the table; a child may point, say or act it out. The Heard column is for days 20 to 28, on which you heard that child's reason (about six children a day, rotating). The End columns are the observations on day 27 (P1a to P2c, in order) and day 28 (M1a to M3b, in order), one cell for each look-for, and only a child's first unaided try at the sitting counts. Never write N for a part you did not see; leave the cell blank and try another day. Reading a card aloud is how every item is given, not help. Write H only when a prompt, a steadied choice or help placing the bumper led to the answer, and say so. A design that missed is a true result, not an N. Day 28 caption revisions never change an End cell, and the day 28 exits are response, not scored.
+Write each child's name at left. Every child answers every exit independently. Read aloud and scan all personal sets after each prompt. Keep the pieces in place. Allow 15 seconds per set after class, 7.5 minutes for 30. Use each E cell for its look-for. Heard is only for optional talk. Enter the day when heard. Never infer a spoken reason from a bare choice.
+
+Use S for shown, H for shown with help and N for not yet seen after an observed attempt. Leave absent or inaccessible evidence blank. Record support. Reading aloud and steadying materials without making the choice are access supports. A miss can show accurate observation.
+
+Use End cells for each child's first unaided evidence, P1a to P2c on day 27 and M1a to M3b on day 28. Tick each child's caption letters separately. Preserve the originals during revision. Score only those original components on the next school day. The boat exit stays unscored.
