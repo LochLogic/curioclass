@@ -23,6 +23,8 @@ Three small pictures in a row: Mina hoes beans, Mina hands over a bag and takes 
 
 ## Teacher model
 
+After reading, act out the ride with Pip paying a driver. Compare Pip with Mina, the two drivers, the payment and what each rider receives. In the book and the demonstration the payment buys a ride.
+
 "I think the ride is a service, because the Jobs Book picture shows Davi driving for his rider." Goods in the pictures: the beans. Services: the ride.
 
 Puppet Pip says: "The shirt is a service, because someone touched it." (F) Answer: "The shirt is a good. The mending is the service." Pip says: "Money just shows up." (G) Answer: "Mina sells beans and earns money; she pays Davi for a bus ride."
