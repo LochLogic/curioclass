@@ -13,10 +13,10 @@ Invented for practice. Print "invented for practice" on every card. Sales are th
 
 A candle costs $3 to make and sells for $8. Sales $8, costs $3, profit $5.
 
-## Pairs
+## Together, then on your own
 
-- Key ring: costs $2, sells for $6. Profit?
-- Cookies: costs $7, sell for $13. Profit?
+- Together. Key ring: costs $2, sells for $6. Profit?
+- On your own. Cookies: costs $7, sell for $13. Profit?
 
 ## Sentence frame
 
