@@ -17,6 +17,15 @@ ________________________________________________
 
 ________________________________________________
 
+## Day 155: s07-X155b
+
+<!-- item: s07-X155b -->
+Use the class choice. Explain what evidence would help the class choose.
+
+________________________________________________
+
+________________________________________________
+
 ## Day 156: s07-X156
 
 <!-- item: s07-X156 -->
@@ -30,15 +39,6 @@ ________________________________________________
 
 <!-- item: s07-X157 -->
 Made-up proposal line: Make the park better because I like it. Record: The park notice has faded. Visitors cannot read its opening times. Cue: Replace liking with evidence of a specific need. Revise the proposal line using the criterion cue and record.
-
-________________________________________________
-
-________________________________________________
-
-## Day 155: s07-X155b
-
-<!-- item: s07-X155b -->
-Use the class choice. Explain what evidence would help the class choose.
 
 ________________________________________________
 

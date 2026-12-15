@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.3
 version: draft, not yet taught
 credit: ours
+teacher_note: use one job or claim at a time. Check each raised match before mixing the reason strips. U6-cactus, U6-thorn, U6-dandelion and U6-bending supply facts. No four-function synthesis, coiling tendril or seed-bearing burr case in practice.
 ---
 
 # Separate plant jobs
@@ -33,7 +34,11 @@ Plants do not need an animal brain for this response.
 
 Day 105: [[s06-P105]]
 
-Part: ______ Job: ______ Who it helps: ______
+For each card, match a part to its job.
+
+C: ______ / ______   T: ______ / ______
+
+D: ______ / ______   B: ______ / ______
 
 ## Day 106 relevance cards
 
@@ -46,8 +51,6 @@ Claims: spines help deter eating; seed structures aid dispersal.
 
 [[s06-P106]]
 
-Claim: ______ Supporting card: ______
+Protection: C1 / D1   Reason: grazer / seed
 
-Teacher: use one job or claim at a time.
-U6-cactus, U6-thorn, U6-dandelion and U6-bending supply facts.
-No four-function synthesis, coiling tendril or seed-bearing burr case in practice.
+Seed travel: C1 / D1   Reason: grazer / seed
