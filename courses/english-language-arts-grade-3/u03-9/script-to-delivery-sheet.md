@@ -7,7 +7,7 @@ credit: ours
 ---
 # Script-to-delivery sheet (days 117 and 118)
 
-Print one for each child, half a page. Kept by the half class working alone while the other half reads at the teacher's table.
+Print one for each child, half a page. Everyone completes lines 1 and 4 during desk time. Use a new line on day 118.
 
 - A line of the script I chose: ____________________
 - What the bracket asks: ____________________

@@ -12,6 +12,8 @@ audience: teacher
 
 Teacher only. Keep apart from every child packet.
 
+Keep all feedback private until 81. Display the four routes without names. Check every child's first evidence mark against the assigned route and redirect any mismatch. After independent retries, collect the rain and map exit from everyone.
+
 ## s04-Q1a
 
 Answer: Five points: bars 54,18,54 cm (2); NW,N,NE arrows keyed by time (1); middle shortest and changing direction (1); spin changes apparent sun position (1). Zero baseline, time and centimeter labels. At 6 cm per interval, bar heights are 9,3,9 intervals.
@@ -77,6 +79,10 @@ Meets: Moon circles Earth, changing background position and returning near Kite.
 Answer: Sun belongs to stars, is much nearer; same-source fixed-patch trial supports distance effect. Spreading delivers less per patch farther away, explaining nearer brightness.
 
 Meets: Sun is the nearer star. Spreading gives less per patch farther away, as the unchanged lamp shows. | Not yet: The sun is not a star. (error E)
+
+## Day 81 exit ticket
+
+Read both marks independently of the retry. Route transport gaps to 85 and map gaps to 92.
 
 ## s04-P81-rain
 

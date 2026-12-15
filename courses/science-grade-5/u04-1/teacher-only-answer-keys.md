@@ -1,5 +1,5 @@
 ---
-piece: blank
+piece: opener
 course: science-grade-5
 unit: 4.1
 stretch: 4
@@ -11,6 +11,10 @@ audience: teacher
 # Teacher-only solved evidence and samples
 
 Teacher only. Keep apart from every child packet.
+
+Check all raised sheets or signals. On a mismatch trace the evidence and take a second response before release. Collect one independent exit per child.
+
+62, raise the gravity label. 63, point into the gap. 64, signal the free cord. 65, classify each fragment by fingers. 66, show the observation words on paper.
 Print the current day's section only. This teacher reference is not a student page.
 The separate readiness summary records day 61, never a second administration.
 
@@ -200,4 +204,3 @@ Look-fors or worked steps: relevant component identified
 Meets: Identify separate fall or cord label; no correction of a wrong arrow.
 
 Not yet: Marked evidence does not match the record. (error x)
-
