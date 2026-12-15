@@ -218,3 +218,8 @@ s05-R2,Our town today.,,,A,Give supported coverage.
 s04-P2a,Only the outlook matters. Skip Agriculture.,,,O,Check how a farming finding supports this field choice. Leave the change itself to P2.
 s04-P2b,Only the outlook matters. Skip Energy.,,,O,Check how an energy or resource finding supports this field choice. Leave the change itself to P2.
 s04-X58,I marked only the title.,,,R,Accept any relevant figure tied to the student’s own action. Follow earlier errors once.
+s04-P48-1,Only agronomists in one town.,,,A,Trace the actual group in the pay heading.
+s04-P52-1,The operator can follow the delivery route.,,,x,Identify a checking action that carries across jobs.
+s04-P48-2,One month.,,,x,Distinguish annual earnings from the month the pay was measured.
+s04-P51-1,The wage amount.,,,B,Use a condition of the work rather than pay.
+s04-P56-1,The sheet says so.,,,R,A learner comparing power work could flag the US line occupation estimate for 2025 to 2035.

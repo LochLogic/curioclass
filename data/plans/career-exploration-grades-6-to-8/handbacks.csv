@@ -153,12 +153,12 @@ from_day,to_day,what,where,minutes,error,note
 48,49,s04-X48,Warm-up,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
 49,50,s04-X49,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
 50,51,s04-X50,Warm-up,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
-51,52,s04-X51,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+51,52,s04-X51,changed duties,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
 52,53,s04-X52,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
 53,54,s04-X53,Warm-up,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
-54,55,s04-X54,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
-55,56,s04-X55,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
-56,58,s04-X56,repair,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+54,55,s04-X54,action and need,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+55,56,s04-X55,outlook revision,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+56,58,s04-X56,repair,5,R,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
 57,58,s04-Q1,repair,0,,Shared priority repair in four parallel groups.
 57,58,s04-Q2a,repair,0,,Shared priority repair in four parallel groups.
 57,58,s04-Q2b,repair,0,,Shared priority repair in four parallel groups.
@@ -180,3 +180,11 @@ from_day,to_day,what,where,minutes,error,note
 57,58,s04-P2a,repair,0,,Shared group repair.
 57,58,s04-P2b,repair,0,,Shared group repair.
 58,59,s04-X58,On your own,1,,Private filing cue.
+50,56,Split bed and Agriculture draft,Warm-up,1,,Shared five-minute private return. Read written cue before revising on a fresh copy.
+52,56,Dana attachment,Warm-up,1,,Shared five-minute private return. Read written cue before revising on a fresh copy.
+53,56,Power year and Energy draft,Warm-up,1,,Shared five-minute private return. Read written cue before revising on a fresh copy.
+54,56,Hires and possible direction,Warm-up,1,,Shared five-minute private return. Read written cue before revising on a fresh copy.
+55,56,Outlook draft,Warm-up,1,,Shared five-minute private return. Read written cue before revising on a fresh copy.
+56,57,Portfolio choice and three lines,submit,2,,Shared private written filing cue before submission. Check version and attachments only. Content feedback returned on 56 before revision.
+56,57,Revised field decision,submit,1,,Shared private written filing cue before submission. Check version and attachments only. Content feedback returned on 56 before revision.
+56,57,Revised practice attachment,submit,1,,Shared private written filing cue before submission. Check version and attachments only. Content feedback returned on 56 before revision.
