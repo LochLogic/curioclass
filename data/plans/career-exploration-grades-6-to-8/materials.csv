@@ -5,16 +5,16 @@ Work values cards,2,2 5,folder,student,values.md,no
 Percent bar and pay cards,2,2,folder,student,reteach.md,no
 First plan,2,2 4 5 8 12 13 14 15 16 17 19 23 27 28 30,folder,student,plan.md,yes 15
 Cluster key,3,3 5,folder,student,cluster-key.md,no
-Cluster map,3,3 4 5 7 8 13 15 16 17 20 25 48,folder,student,map.md,no
+Cluster map,3,3 4 5 7 8 13 15 16 17 20 25 48 59,folder,student,map.md,no
 Loose job postings,3,3,folder,student,postings.md,no
 Plan fragment and goal steps card,4,4,folder,student,fragment.md,no
-Goal steps,4,4 5 12 13 14 15 16 19 28 30 43 56,folder,student,goals.md,yes 15
+Goal steps,4,4 5 12 13 14 15 16 19 28 30 43 56 66,folder,student,goals.md,yes 15
 School action cards,5,5,folder,student,matches.md,no
 Source slips,6,6 7 9,folder,student,sources.md,no
 Dated data sheet,6,6 7 8 9 10 11 12 13 14,folder,student,data.md,no
 Web developer profile,7,7 9 11 12 13 14,folder,student,web.md,no
 Graphic designer profile,8,8 9 11 12 13 14,folder,student,design.md,no
-Job card,7,7 8 9 10 11 12 13 14 16 17 18 20 21 25 26 48 49,folder,student,study.md,no
+Job card,7,7 8 9 10 11 12 13 14 16 17 18 20 21 25 26 48 49 59,folder,student,study.md,no
 Pay chain slips,7,7,folder,student,rate.md,no
 Job study slips,7,7,folder,student,model.md,no
 Observation slips,8,8,folder,student,observation.md,no
@@ -49,7 +49,7 @@ Source repair,16,16,folder,student,repair-source.md,no
 Units repair,16,16,folder,student,repair-units.md,no
 Choice repair,16,16,folder,student,repair-choice.md,no
 Evidence repair,16,16,folder,student,repair-evidence.md,no
-private folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 48,folder,student,,no
+private folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 48 59,folder,student,,no
 scrap paper,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,folder,student,,no
 shared display,3,3 7 15,front,room,Paper copies available.,no
 offline spreadsheet,10,10,station,room,Use paper rows if unavailable.,no
@@ -158,7 +158,7 @@ Paper boards and pencils,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45,class f
 Unseen assessment packet,44,44 45,class file,student,Student page with fresh prompts and separate marking strip.,no
 Earlier goal and stand budget,31,31 32 43,class file,student,Unit 2 folder or replacement goal card and readiness sheet.,no
 Land and energy kit,48,48 49 50 51 52 53 54 55 56 57 58,private folder,student,"Paper boards, pencils, private folder, return strips, teacher keys and fresh writing paper.",no
-Greenhouse and power job studies,48,48 49 50 51 52 53 54 55 56 57,private folder,student,"Map, cards, profiles and table. Keep as references. Send family note on 48.",no
+Greenhouse and power job studies,48,48 49 50 51 52 53 54 55 56 57 60,private folder,student,"Map, cards, profiles and table. Keep as references. Send family note on 48.",no
 Place comparison and repair,49,49,private folder,student,"Place rows, guide rehearsal and readiness repair.",no
 Split bed and Agriculture draft,50,50 56 57,private folder,student,First attempt and reference only. Return written comments on day 56. Score the separate fresh revision only on day 57.,no
 Inspection and branch cards,51,51,private folder,student,Private alternative and time strip.,no
@@ -189,7 +189,7 @@ Music night,65,65 66 67 68,private folder,student,courses/career-exploration-gra
 Portfolio filing guide,66,66 67 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/folder.md,yes 67
 Four repair cards,68,68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/groups.md,no
 Blank map,59,59,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/branch.md,no
-Parcel tags,60,60,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/parcel.md,no
+Parcel tags,60,60 61,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/parcel.md,no
 Entry cards,61,61,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/entry.md,no
 Festival booklet,63,63,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/festival.md,no
 Ticket request,64,64,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/ticket.md,no
