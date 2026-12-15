@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Two cards are face down. Pairs write what each find would change in the model, then turn the card over.
+Keep both cards face down. Listen for the layer clues. Write both predictions alone. Then turn the cards over.
 
 ## Card X
 

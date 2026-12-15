@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.1
 version: draft, not yet taught
 credit: ours
+teacher_note: check stray light once within the group's turn, then use L if unclear. Do not infer light levels. Use three minutes for the demonstration, six two-minute visits with transitions and five minutes alone. Use the student page as the only writing copy. On 97 scan every condition label. On 98 check each tag against its observation.
 ---
 
 # Box condition record
@@ -50,6 +51,3 @@ ________________________________________________________________
 [[s06-P98]]
 
 One model label: ______ Observation locator: ______
-
-Teacher: check stray light once within the group's turn, then use L if unclear.
-Do not infer light levels. Six three-minute visits plus two transitions fit twenty minutes.

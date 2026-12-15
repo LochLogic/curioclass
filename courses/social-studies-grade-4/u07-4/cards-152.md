@@ -26,6 +26,10 @@ Florida's commission uses public comments and technical recommendations when con
 
 Source: Florida Building Commission.
 
+## Request
+
+Made up: A town clerk receives a letter asking for a new warning sign.
+
 ## ours
 
 Made-up separate notices: town posts warnings; state publishes building requirements; school coordinates adult volunteers. Each notice names its responsible body.

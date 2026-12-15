@@ -7,7 +7,7 @@ credit: ours; the lines on what governments provide and how they are paid for fo
 ---
 # Day 36: the town card and the shared jar
 
-Say first: "This town is made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "made up" in small letters on each card. The teacher reads every card aloud.
+Say first: "This town is made up." Plain black line drawing on white, thick lines. One person acts on each card. Print "invented for practice" in small letters on each card. The teacher reads every card aloud.
 
 ## The town card (read aloud)
 
@@ -20,6 +20,8 @@ Government is many leaders and workers sharing the tasks, not one person. A park
 A big jar. Many grown-ups drop coins in. An arrow points from the jar to the school, the road workers, the park and the fire station. Read: "Many people put money in together. This is called taxes. The government uses it for what everyone uses." No sums, no amounts, and no child says what any family pays.
 
 ## Six sort cards
+
+Read the cards in mixed order. Scan every signal and revisit the town picture before retrying a miss. Give each child the town picture for drawing.
 
 Provided by the government: a park bench; road mending; a fire station.
 Not provided by the government: a toy shop; a bakery; a neighbor's swing.

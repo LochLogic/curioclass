@@ -434,11 +434,11 @@ sc1-E3b,Tubman was a good leader.,,,G,a claim with no reason
 sc1-E4,Picture two.,,,I,calling out loud while watched taken as the fairer way
 sc1-E4,So nobody counts the slips.,,,H,secret taken to mean uncounted
 sc1-E4,So the teacher decides who wins.,,,x,a decider outside the vote; ask what the counters do
-sc1-X43a,Token on the recording card.,,,J,the kind of source mixed up
-sc1-X43a,The photograph tells everything about the tram.,,,K,one photograph stretched to everything
+sc1-X43a,Selects the driver at the microphone as the photograph.,,,J,Confuses source kinds.
+sc1-X43a,Chooses the visible bench as something only the recording can tell.,,,K,Misses the limit of the view.
 sc1-X43b,"I think the corner is shady, because I like it.",,,F,a liking given as the reason
 sc1-X43b,I think the corner is shady.,,,G,a claim with no reason
-sc1-X43b,Circles the puzzle shelf.,,,x,a detail that does not back the claim; trace from the claim to the card
+sc1-X43b,Chooses the puzzle shelf.,,,x,Trace from shade to its cause.
 sc2-E1,"Circles the circle, because it looks like a station.",,,M,"a symbol read by its look, key skipped"
 sc2-E1,"It is the real town, just tiny.",,,M,"the map taken as the town itself, not marks standing for places"
 sc2-E2,Token on the pond; the visitor walks east.,,,N,"east and west mixed up, arrow not used"
@@ -467,9 +467,9 @@ sc2-E12,Only one person fixes it alone.,,,Z,working together not seen
 sc2-E13,We could fix the fountain ourselves.,,,Z,an unsafe step taken alone
 sc2-E13,Only grown-ups can help.,,,Z,a class taken to have no safe way to help
 sc2-X96a,It is a tiny flag at the cove.,,,M,"the mark taken as the thing itself, key skipped"
-sc2-X96a,Circles another mark because it looks like a ramp.,,,M,"a symbol guessed, key skipped"
+sc2-X96a,Selects the tent as the ramp mark.,,,M,"a symbol guessed, key skipped"
 sc2-X96b,I think the lamp helps boats.,,,V,a claim with no evidence from the card
-sc2-X96b,Circles the lamp is yellow.,,,x,a detail that does not back the claim; trace from the claim to the card
+sc2-X96b,Circles On the pier.,,,x,Location alone does not show that boats see the light.
 s01-P1-1,Big for every card.,,,G,misses the smaller fact to find
 s01-P1-2,There is glue.,,,A,states a detail without asking
 s01-P2-1,Stands for all three.,,,A,treats the statement as a question
@@ -702,3 +702,49 @@ s08-P90-1,Odo can keep the loan as a gift.,,,F,Banks give borrowers free money.
 s08-P90-2,All eight stay saved after moving three.,,,P,Money saved remains available to spend now.
 s08-P91-1,Eight in each jar.,,,P,Money saved remains available to spend now.
 s08-P91-2,Save because she should save.,,,G,Repeating a claim supplies a reason.
+s04-P32-1,Let the louder group pick.,,,Q,Listen to each side and do both because time and space allow it.
+s04-P32-2,They have to vote on crayons.,,,R,"Paint and clay, singing and clapping and crayons fit both. Outing, tank and door fit one."
+s04-P32-3,Let whoever shouts decide.,,,Q,Show agreement when both plans fit or equal voting after talk if only one fits.
+s04-P33-1,Loud shouts so Loud decides.,,,Q,Turns lets everyone speak and count equally.
+s04-P33-2,Both the leader and the color are elections.,,,A,Mara has more. Recycling and feeder leaders are elections. Bin color and snack are matters.
+s04-P33-3,The oldest gets two.,,,I,"Accept one vote per member, privacy, equal rules or two counters."
+s04-P34-1,Choosing the ribbon color is an election.,,,A,Recess leader and first-aid team leader are people. Game and ribbon color are matters.
+s04-P34-2,A captain never needs to ask.,,,C,The third picture shows watering and the fourth shows missing ideas.
+s04-P34-3,The winner can ban everyone else.,,,C,"A relevant deed from either candidate with a connection to the work, without revealing a vote."
+s04-P35-1,It is secret so nobody counts it.,,,B,Yes. Private marking still allows counting.
+s04-P35-2,Everyone is elected.,,,D,The mayor and team captain are elected here. The driver and park worker are hired.
+s04-P35-3,The governor leads the whole country.,,,M,"Show team play, city leadership, state laws or national laws with the matching office and place."
+s04-P36-1,The mayor leads the state.,,,M,"Governor goes with state, captain with club and mayor with city."
+s04-P36-2,The bakery is a town service.,,,S,Bench and fire station are public things. Road mending is work. The shops and private swing are separate.
+s04-P36-3,A neighbor's swing.,,,S,A public thing on the card with a matching label or dictated word.
+s04-P37-1,Just the mayor.,,,K,"Four entries share the work, mayor, council, clerk and road crew."
+s04-P37-2,The government existed only long ago.,,,G,Both describe elections today and delegates. The first names the President and Vice President. The second describes districts.
+s04-P37-3,Wes keeps the job forever.,,,O,"Show election, end of the term, then another choice by voters."
+s04-P38-1,A liked leader keeps the job.,,,O,Mark the middle card and show the next election.
+s04-P38-2,Rosa skipped it to play.,,,F,"Match weekly shelving, one request for ideas and the unfinished sign. Its cause is unknown."
+s04-P38-3,I like Rosa.,,,F,"Either judgment with a true deed, its link to the choice and a closing about why it matters."
+s04-P39-1,Everybody praises Juno.,,,F,Only weekly feeding is a deed on this record.
+s04-P39-2,Voting always works best.,,,H,"Evidence goes in the middle and the closing last. Corner agreement, story vote and garden election."
+s04-P39-3,The loudest member decides.,,,Q,"A fitting method, a reason from the case records and ballot and a closing linking the method to fairness."
+s04-P41-1,A favorite name settles the result.,,,T,"Use the tally for totals. Match the feedback to marks, box, town or calendar."
+s04-P41-2,The banner vote is an election.,,,A,Sol wins four to three. Captain is the election. Listen before an equal vote when needed.
+s04-P41-3,The votes stay hidden from counters.,,,B,"Privacy permits free choice, one ballot gives equal say and counters check the result."
+s04-P41-4,Paths cost nothing.,,,L,"The path is a good, snow clearing is a service and taxes help pay."
+s04-P41-5,The leader stays forever.,,,O,"Choose again. Link fair sharing or missed labels to the judgment. For membership, distinguish belonging from eligibility."
+sc1-P43-1,A map lets us hear a voice.,,,J,Choose the recording. Match the picture to the private feedback.
+sc1-P43-2,Rabbits are soft.,,,A,Choose the cleaning supply and timing questions. Show what works and how often.
+sc1-P43-3,The picture tells every sound.,,,K,"Distinguish photograph from recording. Show the wheel or pears and something beyond the view, such as a sound."
+sc1-P43-4,Doro leads well because I like Doro.,,,F,"Asks first, records next. Link the judgment to either deed."
+sc1-P43-5,A secret vote is never counted.,,,H,Private marks avoid pressure. Count every folded slip once.
+sc2-P96-1,A square must be a box.,,,M,Use the key to choose the gate and match the picture to the feedback.
+sc2-P96-2,The cross means a crossing.,,,M,Use the cross for the clinic and show north to the diamond museum. Match each mark to one meaning.
+sc2-P96-3,Port Orrin is the capital because it is big.,,,O,Vale is the capital by the star. The railway meeting the river brought workers.
+sc2-P96-4,The river is a mountain.,,,R,"Use the key to show land and water, then trace from the high land to the enclosed water."
+sc2-P96-5,They differ so they share nothing.,,,U,Link different jobs or festivals to a shared library in a claim.
+sc2-P96-6,Nothing was given up.,,,W,The bulletin board was given up. There was time only for the book box.
+sc2-P96-7,Children scrape the paint themselves.,,,Z,Show a joint town action and a small safe class step with an adult.
+sc2-X96c,I think the lamp helps boats.,,,V,The claim needs evidence.
+sc1-E1b,Ask a grown-up.,,,C,A person is given instead of a fact.
+sc2-E1b,It is the real town.,,,M,Confuses the representation and the place.
+sc2-E4b,Because it is the capital.,,,P,The harbor record gives the reason.
+sc2-E8b,They have the same jobs.,,,T,The letter names different jobs.

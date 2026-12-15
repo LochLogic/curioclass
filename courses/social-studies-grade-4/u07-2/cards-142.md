@@ -32,6 +32,12 @@ After Mexican independence, California officials changed their allegiance from S
 
 Source: National Park Service.
 
+## GR
+
+After 1848, gold seekers came from China, Australia and many other places.
+
+Source: California State Archives.
+
 ## CH-T
 
 Chinese immigrants sought gold and later helped build railroads, farms and towns.
