@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use a separate log for each child. On day 55 scan every first maker entry and revisit the credit before children select details.
 ---
 # My source log
 

@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Give each child the photograph, captions, questions and evidence through the supplied choices. Check all question numbers on day 42 side 2 before individual matching.
 ---
 # Wall and Pueblo Today
 
@@ -22,9 +23,5 @@ Supplied questions:
 2. What did every person think about everything?
 
 Supplied evidence: a dated building record; an unrelated color preference.
-
-Match the supplied building-date question to its needed evidence. __________________
-
-Mark the supplied question that is too broad to answer from these records. __________
 
 <!-- keyread: choices s03-P42e (each answer is a line children choose among or quote; nothing marks it) -->
