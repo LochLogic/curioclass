@@ -10,6 +10,18 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Before class: keep keys separate from child pages.
 
+## Checks before independent work
+
+Check every child's mark. Point back to the source on a miss and check again. Keep these checks separate from individual paper exits.
+
+151, K151-1. The lost ingredient order connects bakery and store.
+
+152, K152-1 and K152-2. Asking shows a proposal. Adoption and a later amendment show decision and change.
+
+153, P153. The Senate dates implementation in 2002. The Commission dates legislative authorization in 2000.
+
+154, K154-1. Accept planning, temporary housing, ongoing relocation or resources as effort clues.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 151

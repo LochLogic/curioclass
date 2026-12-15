@@ -9,6 +9,8 @@ credit: ours
 
 Read each single stem aloud after showing only its assigned card. Keep this key away from child copies. Cases are invented for practice. Mark observed components shown, shown with help, not yet seen; missing evidence stays pending in Next need. Record actions before assigning letters. A wrong final number alone cannot identify its cause.
 
+All children in each day 84 group show each assigned answer. On day 85 all thirty show the four totals and make the delivery. Record displayed amounts separately from words, explanations and counting routes.
+
 ## sC-E84-1
 
 **Show.** Card A: seven staggered tiles. Puppet indicates first six once, saying one through six, stops with last untouched.
@@ -375,7 +377,7 @@ Shown: Writes 6 for shown quantity. | Not yet seen: Counts 6 correctly but write
 
 ## sC-E85-C1
 
-**Show.** Card H1: 7 disks in line; assigned six only. New layout, not labeled tray. No numeral model.
+**Show.** Card H1: 7 disks in line; all count privately and show totals. Sample words separately. New layout, not labeled tray. No numeral model.
 
 **Say.** Count the disks on this line card aloud.
 
@@ -389,7 +391,7 @@ Shown: Indicates each once, ordered words ending at 7. | Not yet seen: Leaves on
 
 ## sC-E85-C2
 
-**Show.** Card H2: 6 disks in rectangular array; assigned six only. New layout, not labeled tray. No numeral model.
+**Show.** Card H2: 6 disks in rectangular array; all count privately and show totals. Sample words separately. New layout, not labeled tray. No numeral model.
 
 **Say.** Count the disks in these rows aloud.
 
@@ -403,7 +405,7 @@ Shown: Indicates each once, ordered words ending at 6. | Not yet seen: Leaves on
 
 ## sC-E85-C3
 
-**Show.** Card H3: 9 disks in marked circle; assigned six only. New layout, not labeled tray. Circle has start arrow, no number.
+**Show.** Card H3: 9 disks in marked circle; all count privately and show totals. Sample words separately. New layout, not labeled tray. Circle has start arrow, no number.
 
 **Say.** Count the disks on this marked circle card aloud.
 
@@ -417,7 +419,7 @@ Shown: Indicates each once, ordered words ending at 9. | Not yet seen: Leaves on
 
 ## sC-E85-C4
 
-**Show.** Card H4: 10 disks in scatter; assigned six only. New layout, not labeled tray. No numeral model.
+**Show.** Card H4: 10 disks in scatter; all count privately and show totals. Sample words separately. New layout, not labeled tray. No numeral model.
 
 **Say.** Count the disks on this scatter card aloud.
 
@@ -484,6 +486,34 @@ Shown: Three pairs, extra disks marked. | Not yet seen: Calls disk group fewer d
 Shown: Repairs labels with quantity evidence. | Not yet seen: Labels empty as 1.
 
 **Error K.** None confused with one, unit 2 error E.
+
+## sC-P86-path
+
+**Say.** Show the count along this bend.
+
+**Answer.** Seven dots, each linked to one triangle, and 7.
+
+Shown: Seven dots, each linked to one triangle, and 7. | Not yet seen: Leaves the corner out.
+
+## sC-P86-pairs
+
+**Say.** Show where the extra pieces are.
+
+**Answer.** Two pairs with three circles left over.
+
+Shown: Two pairs with three circles left over. | Not yet seen: Counts the spread of the squares as more.
+
+## sC-P86-labels
+
+**Say.** Label each window with its count.
+
+**Answer.** 6 for six panes and 0 for none.
+
+Shown: 6 for six panes and 0 for none. | Not yet seen: Writes 1 for the empty window.
+
+## Assigned transfer
+
+Read only the prompt for each assigned slip. Collect one independent response from each child. Return with practice on day 87.
 
 ## sC-X86-count
 

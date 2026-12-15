@@ -16,7 +16,7 @@ Evidence-based argument connects inside and outside plant structures as systems.
 
 ## Expected ideas and response
 
-F excludes internal parts; G assigns seed production to petals alone; H claims uptake from a rootless cutting. D/E receive ten minutes on 104 before the plant hook. F returns on 105; F/H each receive five minutes on 106 to 108. F/G return on 109.
+F excludes internal parts; G assigns seed production to petals alone; H claims uptake from a rootless cutting. D/E receive ten minutes on 104 across retrieval and individual work. F returns on 105; F/H each receive five minutes on 106 to 108. F/G return on 109.
 
 ## Before class and equipment
 
@@ -24,11 +24,17 @@ Check pollen/celery allergies before bringing plants. Adult verifies untreated t
 
 ## Fallback and record
 
-Print plant-record.md, plant-cards.md and flower-parts.md. Six two-minute views plus three setup minutes fit fifteen on 107/108; 104 uses six ninety-second views. Preserve unclear color, then announce invented Plant P. Optional reach uses an outside ruler with one-centimeter steps, nearest whole centimeter.
+Print plant-record.md, plant-cards.md and flower-parts.md. Allow three setup minutes, six two-minute views and three minutes of guided work on 107/108; 104 uses six ninety-second views. Preserve unclear color, then announce invented Plant P. On 107 measure visible reach using an outside ruler with one-centimeter steps, nearest whole centimeter.
+
+## Checking the work
+
+Check all stage orders on 104, grazer matches on 105 and evidence cards on 106. Scan the marked plain condition on 107 and the pollen source on 108. Keep original observations beside supplied facts.
+
+Return papers privately. Use one five-minute contrast in the Warm-up. During independent work, draw a short group from the last papers for remaining needs. Keep the exit independent.
 
 ## Participation and access
 
-Read labels and directions aloud without supplying the answer. Offer enlarged diagrams, tactile arrows, a scribe or home-language explanation. Public talk is optional. No home, pet, illness or body disclosures. Pairs take simultaneous forty-five-second turns. Teacher hears a rotating six, forty-five seconds each, within five minutes during work. Everyone else submits the paper record; the next named hand-back returns it. Use record.md to note who was heard. Initial ideas are descriptive. Other formative responses use only shown, shown with help, not yet seen. Keep first models and revise in a second color. Do not rank children.
+Read labels and directions aloud without supplying the answer. Offer enlarged diagrams, tactile arrows, a scribe or home-language explanation. Public talk is optional. No home, pet, illness or body disclosures. On teaching days each child shows a response before individual practice. Check every response and repeat the missed step before release. Use simultaneous partner turns when named. Initial ideas are descriptive. Other formative responses use only shown, shown with help, not yet seen. Keep first models and revise in a second color. Do not rank children.
 
 ## Boundaries and held cases
 

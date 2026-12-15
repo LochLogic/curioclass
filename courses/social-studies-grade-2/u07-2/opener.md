@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Three days, 85 to 87, of 35 minutes. Each child gathers two facts a day from their own country's printed packet (map, Land and Work page, People Today page): land and water on day 85, resources and how people earn a living on day 86, people today on day 87. Each fact goes on the note page in the child's own words or a drawing, with a source sticker (the page name, Curio Class, and the office whose records the page used). Written feedback on source choices is returned on day 89 for revision.
+Days 85 to 87 take 37, 36 and 37 minutes. Each child keeps a map, both packet pages, a note page and source stickers. Use one box a day for land and water, resources and work, then people today. Return written feedback about maker, useful part and relevance on day 89.
 
 ## How the days run
 
-Each day opens with a short repair, then a review of a model already taught (the map key and region on 85, resource and opportunity cost on 86, corroboration and "Both ___, but ___" on 87) with invented Reedmark and Oakfield, then gathering in country groups of one to four reading in pairs, an exit ticket and a question-board turn. The teacher reads aloud for at most six children a day (about a minute each) and hears the rotating six. Nothing is taught as new.
+Open with one visible repair. Model from Reedmark, Tarn Row or Oakfield. In Together, scan each response about symbols, resources or witnesses. Trace the key, process or credit again before a retry. Each child makes two labeled notes alone and compares with a partner before the board answer. Allow six minutes for up to six individual readings. Use remaining independent time for groups chosen from the last exit. Everyone completes both the first choice or line and the visible follow-up at exit.
 
 ## The ideas, at an adult's level
 
@@ -25,8 +25,8 @@ Each day opens with a short repair, then a review of a model already taught (the
 
 ## The errors, in plain words
 
-Pip says: the star means a hill because stars are bright (G, day 85); my report is only the animals (C, day 85); a basket is a resource (I, day 86); everyone in Oakfield goes to the market (E, day 87); I just wrote it, where it came from does not matter (H, day 85).
+Pip says: the star means a hill because stars are bright (G, day 85); my report is only the animals (C, day 85); a wall is a resource (I, day 86); everyone in Oakfield goes to the market (E, day 87); I just wrote it, where it came from does not matter (H, day 85).
 
 ## What stays held back
 
-The exit cards of days 85 to 87 print only on their days. The packets are planned only, not yet written: each of the sixteen needs its own checked government sources before it is printed. A class cannot gather real facts until its packet exists.
+The exit cards of days 85 to 87 print only on their days. Check every packet for readable labels and a water key before use.

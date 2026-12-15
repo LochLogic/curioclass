@@ -5,18 +5,29 @@ unit: 6.1
 version: draft, not yet taught
 credit: ours
 ---
-# Home interview sheet
+# Optional interview
 
-Name ______________________
+My name ______________________
 
-Print on one page with the four-box card shrunk at the top. Teacher reads it aloud on day 74.
+Choose a trusted adult at school or at home. Ask about a move they choose. They can pass. Skip private questions. Never ask for papers. No recordings.
 
-Ask a trusted adult for a short interview about a move that adult is happy to tell. Any trusted adult will do. The adult may pass on any question. Write or draw only what the adult says. If the adult does not say, write "unknown". If the adult passes, write "passed".
+My teller ___   Date ___   Place ___
 
-| where | how | why | when |
+| Where from? | How here? | Why move? | When here? |
 |---|---|---|---|
-| &nbsp; | &nbsp; | &nbsp; | &nbsp; |
+| ______ | ______ | ______ | ______ |
+| ______ | ______ | ______ | ______ |
 
-Teller's first name or "my teller" ______ Date of the interview ______ May we share it in class? yes / no
+My own question ___
 
-Back by day 76. A child with no home interview uses the school round and no one asks why. Never ask about papers, money or why a family is sad.
+My follow-up ___
+
+The teller said ___
+
+Write or draw only what you heard. You can write passed or unknown.
+
+May we share any part in class? Yes / No
+
+Which part? ___
+
+Bring this back by day 76 if you choose. Everyone can interview at school.

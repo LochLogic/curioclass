@@ -26,8 +26,8 @@ Goal: at least 6 of 10 spots with seed plants, within 6 tokens.
 - Replanted: 9 of 10 spots, 4 tokens.
 - Replanted and fenced: 10 of 10 spots, 8 tokens.
 
-Pairs mark each plot against the goal. Left alone meets both. Replanted meets both. Replanted and fenced breaks the token limit.
+Compare the plots in pairs. Show both marks for each plot.
 
 ## Argument
 
-Each child writes a claim, evidence and reason. The record cannot say replanting always helps.
+Write your own claim with evidence, a reason and a limit.
