@@ -5,7 +5,7 @@ unit: 7.3
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Place the upright model beside loose pre-cut parts. Keep a sketch or directed trace.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Place the upright model beside loose pre-cut parts. Keep a sketch or directed trace.
 exit: half
 ---
 # Day 129 picture slip
