@@ -261,7 +261,7 @@ c1-S57b,Says only the river is water and leaves out the snow and the ice.,,,F,so
 c1-S57c,Says only what the map shows and that the caption adds nothing.,,,G,the second source is not used
 c1-H57a,"Says stayed changed, because the ice has a different shape from the snowball.",,,H,a different outline is taken for a change that stayed
 c1-H57b,"Says returned, because it cooled.",,,I,cooling is taken always to restore
-c1-H57c,"Says the friend is right, because the snowball came back.",,,I,cooling is taken always to restore
+c1-H57c,Answers yes because the snowball came back.,,,I,cooling is taken always to restore
 c1-H57c,Uses only the snowball record.,,,x,one record is used; shown with help
 c1-F58a,Touches only the card whose change looks biggest.,,,K,size is taken for speed
 c1-F58b,"Says none changed slowly, because the ridge looked the same every day.",,,J,looking the same is taken for not changing
@@ -305,7 +305,7 @@ c2-X76a,Touches new tubes.,,,N,a different whole is taken to need new pieces
 c2-X76b,"Says yes, heat always changes a thing for good.",,,P,heating is taken always to last
 c2-X76c,Touches dark and no water.,,,R,two things differ from the control
 c2-X76d,"Says yes, the pea is still alive so it needs no water.",,,U,sun is taken to take the place of water
-c2-X76e,Says nothing is different.,,,x,no gain is named; the teacher adds a gain from the records; shown with help
+c2-X76e,Chooses a record without citing anything on either page.,,,x,a date or a choice alone is not evidence of a gain
 c2-X76f,Touches the ribbon.,,,O,stiffness is taken not to matter for a use
 c2-X76g,"Says yes, it is a banana slice again.",,,Q,a look like the start is taken for a return
 c2-X76h,Touches the taller one in the dark.,,,S,height alone is taken to show health
