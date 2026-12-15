@@ -7,7 +7,7 @@ unit: 3.5
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Use the warm-up side as a board model. Read the question aloud. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice.
+teacher_note: Use the warm-up side as a board model. Read the question aloud. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice. Together. Scan the full fit and finger count. Retap the pieces after a repeated count. Use the student page once. Keep the exit covered.
 ---
 # Day 61 practice
 

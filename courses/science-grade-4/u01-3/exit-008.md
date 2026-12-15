@@ -8,7 +8,7 @@ credit: ours
 
 # Day 8 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice.
 

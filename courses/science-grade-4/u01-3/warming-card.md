@@ -10,6 +10,8 @@ credit: ours
 
 Scientific account.
 
+Keep the account beside the listening record. Point to each source.
+
 Collisions can pass energy into another object's motion.
 Some energy can also reach sound and warm objects and nearby air slightly.
 We cannot measure that tiny warming with our classroom setup.

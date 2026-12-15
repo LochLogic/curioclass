@@ -15,3 +15,5 @@ The child's sheet has four numbered lines with a printed gap. You read each sent
 4. "The lid is too ____ to open." (tight)
 
 Tag wrong spellings: "frite", "frid", "dri", "tite" (Q, spelled by sound, pattern not carried over). Record other spellings separately.
+
+Use this as the teacher copy for the paced dictation. Give each child only the four gaps without answers, once. Use the student page when it already has them. Repeat each sentence twice. Scan privately for a response at each gap and collect before comparing. Keep the practice words and the final letter strip separate.
