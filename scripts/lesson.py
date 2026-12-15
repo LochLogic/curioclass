@@ -3192,6 +3192,8 @@ def check_piece(p, items):
         # section's pieces are finished (social studies probe, 2026-11-15); build prints English only until then
         for lang in ('English', 'Spanish'):
             sec = section(p['body'], lang)
+            if sec is None and lang == 'Spanish':
+                sec = section(p['body'], 'Español')   # the note's own name for its Spanish half (14 notes use it)
             if sec is None and lang == 'Spanish' and h.get('spanish') == 'later':
                 continue
             if sec is None:
