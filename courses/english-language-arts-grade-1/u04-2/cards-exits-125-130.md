@@ -5,36 +5,124 @@ unit: 4.2
 version: draft, not yet taught
 credit: ours
 ---
-# Exit pictures, days 125 to 130
+# Exit cards and key, section 4.2
 
-Plain black line drawings on white, thick lines, no shading, no printed words. Children do not read anything here; you reread the named story pages aloud and show their pictures. Nothing on this sheet is made up: every exit asks about a page of Ben and the Bird or Nia Calls for Help.
+Teacher copy. Keep keys covered. Draw the choices on the board in a mixed order and number them. Read each case and prompt aloud. Every child signals a choice at chest height on cue. Check each row before moving on. Collect drawings and writing. Visit all 30 desks once for spoken answers, using the lesson times. Record each part. Only the talk sample rotates. On the spelling ticket cover all models, read the complete sentence and repeat the target word.
 
-## Day 125 pictures (s04-X125av2, RL.1.9)
+## Day 125
 
-Reread page 3 of Ben and the Bird and page 2 of Nia Calls for Help, to "if we pick it up," aloud. Three pictures: each grown-up standing back from the bird, a robin beside a dove, a grown-up holding the bird. The same pages answer s04-X125bv2 and s04-X125cv2.
+Hand out the Topic ticket at exit. Use the three choices in the printed ticket box. Keep the spelling box on side 2 covered until the end of Foundations. Mark all 30 tickets and spelling boxes separately and return them on day 126.
 
-**Right answer:** Each grown-up standing back from the bird.
+**s04-X125av2.** Reread the third page of Ben and the Bird and the start of the second page of Nia Calls for Help, to "if we pick it up," aloud. Show three pictures: each grown-up standing back from the bird, a robin beside a dove, a grown-up holding the bird. Say: "Which comparison picture fits?" Take every child's response.
 
-## Day 126 pictures (s04-X126av2, RL.1.9)
+Key. Each grown-up comes and stays back from the bird. Watch for a robin beside a dove (A) / a grown-up holding the bird (AB).
 
-Reread the first lines of page 5 of Ben and the Bird, to "while we wait," aloud. Three pictures: a woman talking on a phone, Ben giving advice, the girl with the dog. The same lines answer s04-X126bv2 (why she is the one to ask).
+**s04-X125bv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing the same about how the grown-ups act?" Take every child's response.
 
-**Right answer:** The woman on the phone, the bird helper.
+Key. Both grown-ups stay back from the bird and do not touch it. Watch for both birds are small (A).
 
-## Day 127 picture pairs (s04-X127av2, RL.1.9)
+**s04-X125cv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing different about what the grown-ups say?" Take every child's response.
 
-Reread the first lines of page 1 of each story aloud: Ben and the Bird to "It sits very still," Nia Calls for Help to "under the window." Three pairs: each child going to a place, then finding a bird; each child finding a bird, then going to the place; both children shouting. The same lines answer s04-X127bv2 and s04-X127cv2.
+Key. Dad tells Ben he did the right thing; Coach Lee tells Nia not to touch the dove. Watch for Coach Lee picks the dove up (AB).
 
-**Right answer:** Each child goes to a place, then finds a bird.
+**s04-X125d.** Use the three pictures in the ticket box. Ask aloud. "Mark the picture where Coach Lee phones the helper."
 
-## Day 128 picture strips (s04-X128av2, RL.1.9)
+Key. The picture of Coach Lee holding the phone beside Nia. Watch for Nia pointing at the dove (x) / the woman with the dove (AC).
 
-Reread pages 4 and 5 of Nia Calls for Help aloud. Three strips: Coach Lee phones, Nia waits, the helper lifts the dove; the helper lifts the dove, then Coach Lee phones; Nia carries the dove away. The same pages answer s04-X128bv2 (how the ending fixes the dove's problem).
+**Foundations.** Read "It is my turn to play."
 
-**Right answer:** Coach Lee phones, Nia waits, the helper lifts the dove.
+**s04-X125f.** Write the word you hear. It is my ____________ to play.
 
-## Day 130 pictures (s04-X130av2, RL.1.9)
+Key. turn Watch for tun (x).
 
-Reread page 6 of Ben and the Bird and the last lines of page 3 of Nia Calls for Help, from "Nia stands very still," aloud. Three pictures: Ben speaking quietly to a girl with a dog beside Nia standing still; a big dog beside a gray dove; both children shouting. The same pages answer s04-X130bv2 and s04-X130cv2.
+## Day 126
 
-**Right answer:** Ben speaking quietly and Nia standing still.
+**s04-X126av2.** Reread the first lines of page 5 of Ben and the Bird aloud, to "while we wait." Show three pictures: a woman talking on a phone, Ben giving advice, the girl with the dog. Say: "Which picture shows who tells Dad what to do?" Take every child's response.
+
+Key. The woman on the phone, the bird helper. Watch for Ben giving advice (AB) / the girl with the dog (AB).
+
+**s04-X126bv2.** Page 5 stays open; reread the two lines if the child asks. Say: "Why is she the one to ask?" Take every child's response.
+
+Key. She is a bird helper: she knows how to help hurt birds. Watch for she lives nearby (AB) / Dad is tall (AA).
+
+**s04-X126c.** Show page 11 of Ben and the Bird. Say: "Ms. Torres tells Ben and Dad what to do. What does she tell them to do?" Take every child's response.
+
+Key. Stay back and keep the robin quiet. Watch for pick the robin up (AB) / give it water (AB).
+
+**Foundations.** Read "My shirt has long sleeves."
+
+**s04-X126f.** Write the word you hear. My ____________ has long sleeves.
+
+Key. shirt Watch for shrt (x).
+
+## Day 127
+
+**s04-X127av2.** Reread the first lines of page 1 of Ben and the Bird and of Nia Calls for Help aloud. Show three picture pairs: each child going to a place, then finding a bird; each child finding a bird, then going to the place; both children shouting. Say: "Which picture pair matches the words?" Take every child's response.
+
+Key. Each child goes to a place, then finds a bird on the ground. Watch for each child finding a bird, then going to the place (AC) / both children shouting (AB).
+
+**s04-X127bv2.** The two pages stay open; reread the lines if the child asks. Say: "What is the same?" Take every child's response.
+
+Key. Each child goes to a place, then finds a bird on the ground. Watch for both birds are robins (A).
+
+**s04-X127cv2.** The two pages stay open; reread the lines if the child asks. Say: "What is different?" Take every child's response.
+
+Key. Ben runs to the gate; Nia walks to the bench. Watch for Ben walks to the bench (AB).
+
+**s04-X127d.** Show page 11 of Ben and the Bird with the last line covered. Say: "Say Ms. Torres' last words, the way she says them." Take every child's response.
+
+Key. Stay back and keep it quiet, said in order with a pause between the two parts and a kind voice. Watch for all the words in one rush with no pause (x).
+
+**s04-X127e.** Show page 1, page 3 and page 5 of Nia Calls for Help, each with its picture. Say: "Which page shows the trained helper coming to the dove?" Take every child's response.
+
+Key. Page 5. Watch for page 3 (AB) / page 1 (x).
+
+**Foundations.** Read "I see a curl of hair."
+
+**s04-X127f.** Write the word you hear. I see a ____________ of hair.
+
+Key. curl Watch for cul (x).
+
+## Day 128
+
+**s04-X128av2.** Reread the last two pages of Nia Calls for Help aloud. Show three picture strips: Coach Lee phones, Nia waits, the helper lifts the dove; the helper lifts the dove, then Coach Lee phones; Nia carries the dove away. Say: "Which strip fits from beginning to ending?" Take every child's response.
+
+Key. Coach Lee phones, Nia waits, then the helper lifts the dove. Watch for the helper lifts the dove first (AC) / Nia carrying the dove away (AB).
+
+**s04-X128bv2.** The same two pages stay open; reread them if the child asks. Say: "How does the ending fix the dove's problem?" Take every child's response.
+
+Key. The helper takes the dove to the center to rest and be checked, so it is safe. Watch for Nia is tired (AA).
+
+**s04-X128c.** Show page 13 of Ben and the Bird. Say: "Ms. Torres kneels by the robin. What does she do to keep it safe?" Take every child's response.
+
+Key. She lays a towel over it, lifts it with both hands and puts it in the box (any one). Watch for she gives it water (AB) / Ben picks it up (AB).
+
+**Foundations.** Read "The cows walk in a herd."
+
+**s04-X128f.** Write the word you hear. The cows walk in a ____________.
+
+Key. herd Watch for hed (x).
+
+## Day 130
+
+**s04-X130av2.** Reread the sixth page of Ben and the Bird and the last lines of the third page of the Nia story aloud. Show three pictures: Ben speaking quietly to a girl with a dog beside Nia standing still; a big dog beside a gray dove; both children shouting. Say: "Which comparison picture fits?" Take every child's response.
+
+Key. Each child keeps things calm and quiet for the bird. Watch for a big dog beside a gray dove (A) / both children shouting (AB).
+
+**s04-X130bv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing the same about how Ben and Nia keep the bird calm?" Take every child's response.
+
+Key. Each child stays quiet to keep the bird calm and safe. Watch for the dog and the dove are both gray (A).
+
+**s04-X130cv2.** The two pages stay open; reread them if the child asks. Say: "What is one thing different about what Ben and Nia do?" Take every child's response.
+
+Key. Ben asks a girl to keep her dog back; Nia stands still and says nothing. Watch for Nia shouts at the dove (AB).
+
+**s04-X130d.** Show page 11 of Ben and the Bird and page 5 of Nia Calls for Help. Say: "On one of these pages the helper talks on the phone. Point to that page." Take every child's response.
+
+Key. Page 11 of Ben and the Bird. Watch for page 5 of Nia Calls for Help (x).
+
+**Foundations.** Read "A goat can climb rocks."
+
+**s04-X130f.** Write the word you hear. A ____________ can climb rocks.
+
+Key. goat Watch for got (x).

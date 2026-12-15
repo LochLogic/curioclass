@@ -10,14 +10,14 @@ credit: ours
 
 Name: ______ Day: ____
 
-Goal: ______ Limit: ______
+Goals: ______ Limits: ______
 
-| Response | Tokens | Count | Goal met? | Limit met? |
+| Response | Tokens | Counts | Goals met? | Limits met? |
 |---|---|---|---|---|
 | | | | | |
 | | | | | |
 | | | | | |
 
-The response with merit is ______ because ______.
+Mark every response that fits. Give your own reason. ______
 
 The record does not show ______.

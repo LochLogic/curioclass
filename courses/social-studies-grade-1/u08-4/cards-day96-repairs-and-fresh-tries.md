@@ -2,33 +2,51 @@
 piece: story
 course: social-studies-grade-1
 unit: 8.4
-version: draft, not yet taught
+version: draft 2, not yet taught
 credit: ours; every case is made up
 ---
 # Day 96 repair cards, fresh tries and exit cards
 
-At most four teacher groups, most-missed letter first, about two minutes each at the teacher's table. The other children pair on a printed repair card. Say first: "These cards are made up." Wrong answers are voiced by "someone might say". Name each group by a picture, never by who missed. Never repeat a day 94 or day 95 case.
+## Prepare
 
-## Map group (errors M, N, S)
+Write "Invented for practice" on each case. Draw the pictures described below. Keep the repair cards, fresh cases and exits in separate envelopes. Keep the teacher key separate. Read all words and describe the pictures aloud without pointing out answers.
 
-**Repair card:** "Trace the mark to the key. One mark, one meaning. North is the arrow's way." **New case:** a made-up map of Fenmoor with a key (a diamond is the museum, a cross is the clinic) and an arrow marked N pointing up. Children find the clinic by the key, say what the cross stands for and say which way to the museum.
+## Return and sort
 
-## Places group (errors O, P)
+On the display draw a park map. Key, square for gate and dot for pond. Give each child gate, pond and box pictures. Display four group pictures with the letters below. Children show the park answer and then their own assigned group picture. Give everyone four loose group pictures for the second choice.
 
-**Repair card:** "A capital is where the government is centered. A city grows for a reason in the record." **New case:** a made-up state of Orrin, a star labeled Vale, a big dot labeled Port Orrin; the record: a railway meets the river at Port Orrin and many workers came. Children circle the capital and say why the big city grew.
+## Groups
 
-## Land and water group (errors Q, R)
+Give each child a set of pictures for their repair. Read the move aloud. Partners alternate showing the move with picture cards and checking against the clue. Each child keeps their own arrangement. Use the branch for the flagged letter.
 
-**Repair card:** "Gray is land, blue is water. A river flows. A lake has land all around." **New case:** a made-up landform map of Lantern Vale with a mountain, a river and a lake. Children trace the river and name each.
+- **Key, M, N, S.** On the park map put the gate to the west of the pond, with north up. Match the square and dot, one meaning each. Face north on the map and trace east from the gate.
+- **Globe, O, P, Q, R.** Put a government star beside a larger city dot. Show ships bringing visitors to the city. Contrast the reason for the star with the reason people came. On a second card, trace a river from high land into a lake surrounded by land. Compare it with a huge salt ocean. Use a land and water key.
+- **Letter, T, U, V.** Read "We play different games at the same park." Sort games and park into different and shared. Make a claim and point to the supporting picture.
+- **Hands, W, Y, Z.** Show ten time tokens and two six-token jobs, sweeping or sorting books. Choose one and point to the one left. Sort telling a teacher about a broken shelf from fixing it, an adult job.
 
-## Claim group (errors T, U, V)
+## On your own
 
-**Repair card:** "Different and shared can both be true. Say the claim, then point to the detail." **New case:** a made-up letter from Heron Cove, read aloud: potters, drivers and gardeners, many festivals, and one town library everyone uses. Children sort different and shared and say a claim with one detail.
+One case per child. Give the picture only. Read the text and the matching prompt below. Children show their answers on their own pages.
 
-## Choice and problem group (errors W, Y, Z)
+- **Key.** On the Fenmoor map draw a diamond directly above a cross. The key pairs a diamond with the museum and a cross with the clinic. North points up.
+- **Globe, places.** On the Orrin map put a star at Vale and a large dot at Port Orrin. A star means capital, a dot means another city. A railway meets the river at Port Orrin and many workers came.
+- **Globe, land and water.** Lantern Vale has gray ground, a peak on the left, a winding blue river flowing right and a blue lake at its end. Key, gray land and blue water. Use stripes and dots respectively on plain copies.
+- **Letter.** "In Heron Cove we are potters, drivers and gardeners. We celebrate many festivals. Everyone uses one town library."
+- **Hands, choice.** A class has time for just one job, a bulletin board or a book box. They make the box.
+- **Hands, problem.** In another town the paint on the park bench is worn. People want to help. Children leave the paint alone.
 
-**Repair card:** "A group with limited time picks one. The one left is given up. A class helps safely, with a grown-up." **New case:** a made-up class has time for one of two jobs, a bulletin board or a book box; a made-up town's bench paint is worn. Children say what is given up and one safe step.
+## Prompts to read at the sort and fresh try
 
-## Exit cards, day 96 (kept closed until the day)
+- Return. "Show what the square means on the park map. Then show your next-step picture."
+- Fenmoor. "Find the clinic. Show what its mark means and which way to the museum."
+- Orrin. "Show the capital and why Port Orrin grew."
+- Lantern Vale. "Show the land and water. Trace the river from mountain to lake."
+- Heron Cove. "Show how Heron Cove neighbors differ and share. Use the letter."
+- Book box. "Show what the class gave up and why."
+- Bench. "Show how the town and a class could help with the bench."
 
-Card a: the Pebble Cove map with a flag and a tent in its key ([[sc2-X96a]]). Card b: a Pebble Cove card, a lamp on the pier ([[sc2-X96b]]). Each child marks the card the record names; the spoken part is heard from the first six.
+## Exit cards, closed until the exit
+
+**Pebble Cove map.** Draw a tent on the hill and a flag at the shore. Key, flag for boat ramp and tent for picnic spot. North points up. Give each child the map, loose flag and tent marks and pictures of a flagpole, a ramp with a boat and a picnic table. Read the key, then "Show the boat ramp mark and what it stands for." Everyone pairs a mark with a real place or object behind a folder and shows both together.
+
+**Pebble Cove lamp.** Read "A lamp on the pier stays lit all night. Boats see it from far away. I think the lamp helps boats." Give out the half-sheet ticket. Read "Circle the clue for helping boats. Seen far away / On the pier" and "I think ___ because ___." Read the frame as "I think ... because ..." and accept pictures for both blanks. Collect the paper before showing any answer.

@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-Three days, 82 to 84, of 35 to 36 minutes. The unit asks: what matters most about how people live in the country I chose? Day 82 puts the big question on the board with one real example, Japan, and each child chooses a country from a menu of sixteen. Day 83 teaches that a smaller question helps only if its answer tells us something about how people live, and the class writes three supporting questions: what land and water are here, what resources support people's work, how people live today and what varies. Day 84 teaches choosing a source by who made it and which part of it helps. Day 84 choices are practice and are never scored.
+Days 82 to 84 take 35, 36 and 36 minutes. Read the Japan hook beside the locator. Use the menu with the unit question, "What matters most about how people live in the country I chose?" No child needs to explain a choice. Each has a copy of the menu, mixed sort cards on day 83 and a packet on day 84.
 
 ## How the days run
 
-Each day opens with a short repair or retrieval, then teaching, a pairs part where the rotating six are heard at the teacher's table (about 45 seconds for each spoken ask), an exit ticket and a question-board turn. The teacher reads every card aloud. Children read labels of one to three words. Japan is the only real country taught here, and only three facts: it is a country of islands, seas are around them, and mountains cover much of the land (one credit line on the card). Every other place and person is invented and printed "invented for practice"; the teacher says so aloud.
+Each Warm-up makes earlier thinking visible. Model one move, then scan every answer in Together. Check menu marks on day 82, useful-question votes on day 83 and the page choice, maker and heading on day 84. Reread the source and repeat unclear steps before releasing children. Everyone works alone before comparing. Read exit prompts one at a time. Scan all tokens before asking for a visible explanation or point. Leave the day 84 sourcing card unscored.
 
 ## The ideas, at an adult's level
 
@@ -28,4 +28,4 @@ Pip the puppet says each wrong idea once and the right idea is said beside it: e
 
 ## What stays held back
 
-The exit cards of days 82 to 84 print only on their own days. The three small pictures of day 82 first appear on the exit card.
+The exit cards of days 82 to 84 print only on their own days. Keep each oral follow-up covered until all first choices are recorded.

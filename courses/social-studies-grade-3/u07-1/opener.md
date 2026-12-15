@@ -22,6 +22,12 @@ Five days of 40 minutes. Day 141 opens "Who has made our community what it is?" 
 
 A is thinking the town's founding date is when life began there. B is thinking everyone who came chose to. C is thinking a map sheet shows the whole state. D is thinking one view is everyone's. I is a reason with no one else in it. J is thinking all past workers were free. O is thinking water explains growth by itself. Q is thinking the state always had today's outline.
 
+## How to check the work
+
+Days 141 to 145 use a circled audience reason, page-number cards for source matches, a traced map edge, marked place and work clues, then dated figures on held-up sheets. Scan the class after each response. Return to the source and repeat any disputed match. Give every child the two accounts, map copies, notes and movement cards on the day used. For Boston the second movement record leaves the decision open. Elsewhere supply a documented forced move and a second record that either identifies choice or leaves it unknown.
+
+Use the frames as guides. Children enter each response once. Hold fresh cards until the exit. Read aloud, collect one response set per child and mark after class. Allow ten minutes for 30 sets at 20 seconds each, or 15 minutes for the Bus Card. Give written feedback on individual records before revision. File original work with the revision. A public pass is always available.
+
 ## Supplies
 
 Paper, pencils, the question board, the class wall strip (equal marks for equal years), the exit cards in cards-exits-141-145.md and the key in key-exits-141-145.md (teacher only). The Local Nation Account, the town's own record and the Local Interview are teacher-supplied; none is written here.

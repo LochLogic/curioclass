@@ -278,29 +278,29 @@ from_day,to_day,what,where,minutes,error,note
 133,135,C3-E133-M C3-E133-G,Feedback,2,,Return all maps and explanations with a private cue; shared five-minute feedback block with 134.
 134,135,C3-E134-A1 C3-E134-A2 C3-E134-A3 C3-E134-B1 C3-E134-B2 C3-E134-B3 C3-E134-C C3-E134-R,Feedback,3,,"Return all history papers; one priority across both checks, not one meeting per error."
 135,136,C3-X135-M C3-X135-G C3-X135-S C3-X135-C C3-X135-S2 C3-X135-S3 C3-X135-R1,Feedback,5,,Return the assigned written task retry and common exit. One priority remains; unassigned components stay blank.
-137,138,s07-X137a s07-X137b s07-RET137 s07-P137 s07-P137-questions s07-P137-evidence,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-138,139,s07-X138 s07-P138 s07-F138,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-139,140,s07-X139 s07-P139 s07-F139,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-140,141,s07-X140 s07-P140 s07-F140,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-141,142,s07-X141 s07-P141 s07-F141,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-142,143,s07-X142 s07-P142 s07-F142,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-143,144,s07-X143 s07-P143 s07-F143 s07-K143-1 s07-K143-2,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-144,145,s07-X144 s07-P144 s07-F144,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-145,146,s07-X145 s07-P145 s07-F145,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-146,147,s07-X146 s07-P146 s07-F146,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-147,148,s07-X147 s07-P147 s07-F147,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-148,149,s07-X148a s07-X148b s07-P148 s07-F148,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-149,150,s07-X149 s07-P149 s07-F149,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-150,151,s07-X150 s07-P150 s07-F150,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-151,152,s07-X151 s07-P151 s07-F151 s07-P151-E,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-152,153,s07-X152 s07-RET152 s07-P152 s07-X152b s07-F152,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-153,154,s07-X153 s07-P153 s07-F153,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-154,155,s07-X154 s07-P154 s07-F154,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-155,156,s07-X155 s07-RET155 s07-P155 s07-X155b s07-F155,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-156,157,s07-X156 s07-P156 s07-F156,Read feedback,5,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
-157,158,s07-X157 s07-P157 s07-F157,Return and repair,10,,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers.
+137,138,s07-X137a s07-X137b s07-RET137 s07-P137 s07-P137-questions s07-P137-evidence,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+138,139,s07-X138 s07-P138 s07-F138,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+139,140,s07-X139 s07-P139 s07-F139,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+140,141,s07-X140 s07-P140 s07-F140,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+141,142,s07-X141 s07-P141 s07-F141,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+142,143,s07-X142 s07-P142 s07-F142,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+143,144,s07-X143 s07-P143 s07-F143 s07-K143-1 s07-K143-2,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+144,145,s07-X144 s07-P144 s07-F144,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+145,146,s07-X145 s07-P145 s07-F145,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+146,147,s07-X146 s07-P146 s07-F146,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+147,148,s07-X147 s07-P147 s07-F147,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+148,149,s07-X148a s07-X148b s07-P148 s07-F148,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+149,150,s07-X149 s07-P149 s07-F149,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+150,151,s07-X150 s07-P150 s07-F150,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+151,152,s07-X151 s07-P151 s07-F151 s07-P151-E,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+152,153,s07-X152 s07-RET152 s07-P152 s07-X152b s07-F152,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+153,154,s07-X153 s07-P153 s07-F153,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+154,155,s07-X154 s07-P154 s07-F154,On your own,10,,Compare the hallway limit for five minutes and mark a fresh improvement and unknown for five. Meet the group from day 154. Twelve minutes remain for the choice.
+155,156,s07-X155 s07-RET155 s07-P155 s07-X155b s07-F155,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
+156,157,s07-X156 s07-P156 s07-F156,Warm-up,2,,Return feedback and mark the board constraint. Read the action cue in Together for the remaining three feedback minutes.
+157,158,s07-X157 s07-P157 s07-F157,Warm-up,5,,Return with a private cue. Compare one priority with visible recall from all thirty. Continue with the fresh retry during On your own.
 158,160,s07-X158b s07-P158 s07-F158,Feedback,5,R,One shared block for related errors. Comparison then fresh evidence-label attempt; written cues reach all thirty. Oral samples never replace papers. Error R is routed past the assessment to Feedback on day 160; no repair on day 159.
-156,157,proposal draft and written feedback s07-P156,Revise,15,,"Return before 157; first five Revise minutes complete Q repair, fifteen remain for revision."
+156,157,proposal draft and written feedback s07-P156,On your own: revise,18,,"Apply the limit check to the draft for three minutes, then revise independently for fifteen. Keep the written feedback with the revision."
 157,159,s07-P2-product s07-P157,End-of-unit assessment,0,,Score collected revised product; no sitting writing or first-encounter score.
 159,160,s07-C1-1 s07-C1-2 s07-C1-3 s07-C1-4 s07-C1-5 s07-C2-1 s07-C2-2 s07-C2-3 s07-C2-4 s07-C3-1 s07-C3-2 s07-C3-3 s07-C3-4 s07-C4-1 s07-C4-2 s07-C4-3 s07-C4-4 s07-C4-5 s07-C5-1 s07-C5-2 s07-C5-3 s07-C5-4 s07-C5-5 s07-C5-6 s07-C5-7 s07-C5-compare s07-H1 s07-H2 s07-H3 s07-H4 s07-M1 s07-M2a s07-M2b s07-P1 s07-P2 s07-A1 s07-A2a s07-A2b s07-A1-argument s07-P2-product,Feedback,0,,Share five-minute Feedback block with E158 notes; Response groups holds four five-minute meetings.
 158,160,s07-X158a,Feedback,0,H,Error H shares the existing five-minute Feedback block with error R; no extra minutes and no repair on day 159.
@@ -309,9 +309,30 @@ from_day,to_day,what,where,minutes,error,note
 18,19,s02-P18-BIO1 s02-P18-BIO2,warm-up,0,,Return the biography retrieval with exit and practice papers in the Warm-up. Give one private cue.
 17,18,s02-P17-H,warm-up,0,,Return the formative warm-up with the existing timed feedback papers; no second score or extra repair minutes.
 38,39,s02-P38-R,Opening,0,,Return the formative warm-up with the existing timed feedback papers; no second score or extra repair minutes.
-136,137,C3-X136-R1,Hook,1,,"Return only tickets whose marking finishes after day 136, with one written cue in the first Hook minute. Tickets already returned on day 136 stay in student folders. Four Hook minutes remain; no content repair."
+136,137,C3-X136-R1,Warm-up,1,,Return remaining day 136 tickets privately in the first minute of the hook. Keep completed returns in folders.
 59,60,"s03-R1 s03-R2 s03-R2K s03-R2D s03-R3 s03-R4 s03-R4N and day 59 practice, response and reflection papers",Warm-up,1,,"All receive one private written move. Inspect six during day 59 Reflection, 45 seconds each. Mark remaining papers after class; return during the first minute of day 60's existing five-minute Warm-up. Remaining four minutes hold its retrieval. No oral queue."
 1,2,s01-P1-1 s01-P1-2 s01-P1-3 s01-P1-4 s01-P1-5 s01-K1-1 s01-P1-6 s01-P1-7 s01-X1 s01-X1b,Warm-up,5,,Return all papers with one priority cue per child. Trail Map retrieval is ungraded. Repair one dominant gap while others apply their cues. Save both exit responses for day 14.
 1,14,s01-X1 s01-X1b,On your own,2,,Read the saved day 1 reason and question before revising the inquiry claim; return feedback first on day 2.
 3,4,s01-P3-R s01-K3-1 s01-P3-1 s01-F3-1 s01-P3-2 s01-P3-3 s01-P3-E s01-X3 s01-X3b,Warm-up,5,,Return every collected paper with one priority cue. One dominant gap uses this slot; alternatives share it. Other children apply their written cue independently.
 16,17,s01-P16-R s01-P16-1 s01-P16-1-direction s01-P16-2 s01-P16-3 s01-P16-4 s01-P16-5 s01-P16-6 s01-P16-7 s01-P16-S,Open the inquiry,1,,Return every collected paper with one priority cue. One dominant gap uses this slot; alternatives share it. Other children apply their written cue independently.
+137,138,Day 137 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+138,139,Day 138 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+139,140,Day 139 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+140,141,Day 140 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+141,142,Day 141 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+142,143,Day 142 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+143,144,Day 143 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+144,145,Day 144 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+145,146,Day 145 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+146,147,Day 146 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+147,148,Day 147 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+148,149,Day 148 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+149,150,Day 149 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+150,151,Day 150 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+151,152,Day 151 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+152,153,Day 152 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+153,154,Day 153 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+155,156,Day 155 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.
+156,157,Day 156 revision cue,Together,3,,Check every writer’s planned change against the feedback before release.
+156,157,Day 156 constraint retry,On your own: revision limits,2,,Check the time mark in the small group. Continue with three minutes applying it inside revision.
+157,158,Day 157 fresh retry,On your own,5,,Everyone attempts the fresh feature task independently. Meet up to six selected from the previous exit and collect all retries.

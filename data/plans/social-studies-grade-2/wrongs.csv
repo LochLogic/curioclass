@@ -734,7 +734,7 @@ s07-X87,"There, everyone tells stories.",,,E,one example taken for everyone
 s07-X87b,Everyone there tells stories.,,,E,one example taken for everyone
 s07-X88,The river matters because boats carry vegetables to town and the river is long.,,,D,a fact that says nothing about living there
 s07-X88b,Boats carry vegetables.,,,D,"the fact repeated, with no answer to the question"
-s07-X89,The token is on the border.,,,H,a decoration taken for a source label
+s07-X89,The label slot is blank or has only a border.,,,H,the page name is missing
 s07-X89b,My country has a flag.,,,D,a fact with no answer to the big question
 s07-X89c,One fact only.,,,D,one fact given for two
 s07-X89d,I watched Mo's screen.,,,F,watching taken for making a digital entry
@@ -903,3 +903,9 @@ s06-P78-3,Only in a bag.,,,A,Review the source or model and try again.
 s06-P78-4,Neither nation does anything today.,,,L,Review the source or model and try again.
 s06-P79-2,Only the family changed.,,,F,Review the source or model and try again.
 s06-P79-3,Neither card matters because I like the claim.,,,H,Review the source or model and try again.
+sc1-R47-1,I show the maker group for a scale mark.,,,x,signal misses the marked part
+sc1-P47-7,Two paces.,,,D,counts lengths only
+sc1-P47-8,I like it.,,,M,no evidence or card
+sc2-R96-1,I signal trade for a teller problem.,,,x,signal misses the returned part
+sc2-P96-9,A singer waved.,,,N,only one note says it
+sc2-P96-10,It was fun.,,,S,unsupported opinion

@@ -12,6 +12,12 @@ credit: ours
 
 Six days, 92 to 97. The big question is: "What do old records and new records each tell us, and what can neither tell us?" Day 92 argues from post-fire replanting records, a practice day different from the assessment. Day 93 revises the product F model, joins the day 82 drawings and the wall model, and sets a one-week log strip beside ancient change. Day 94 revises product S, compares a fossil record with a modern record, and holds the section exit. Day 95 is the end check for fossil evidence. Day 96 is the end check for judging a response. Day 97 responds to both checks.
 
+Day 92 starts with a remembered limit. Check each observation before pairs compare plots. Day 93 starts from the class finds table after retrieval and weather. Scan everyone's evidence and inference signals. Six children at a time place cards in five waves. Each revises product F alone. Day 94 checks the observation column before partners compare. Everyone then completes the fresh table and revises product S independently. Keep the wall covered during the checks.
+
+Day 97 returns checklists and tickets in five minutes. Scan each marked component and start with the largest group. Four five-minute rounds leave seven minutes for independent transfer and three for the log, goal marks and filing. Keep both exit box responses with the cliff slip. The final ten minutes give the warning and action readiness check. Record both clues separately for day 99 support.
+
+Use paper held up for boards. Scan all responses, model a missed link and check again before moving on. Pull a short group from the previous exit during independent work. Leave individual products unaided. Every child answers every exit prompt in writing. Use the half sheet and any covered exit box. Return both parts together. If printing is unavailable, use just the current fallback card with plain paper. Keep later cards hidden. Allow 15 minutes after class per set of 30 teaching tickets.
+
 ## The ideas, at an adult's level
 
 - **A week of weather is a short record.** It cannot show ages. Fossil rock and a week of log are different records.
@@ -23,7 +29,7 @@ Six days, 92 to 97. The big question is: "What do old records and new records ea
 
 ## Scoring, outside class
 
-Day 95 and day 96 hold fresh checks, 32 minutes each, and this fresh work is the score: six points each, 12 in all. Score each point 1 when the component is complete, 0 when it is not. An unseen component is blank, not zero. Beside each score, record the revised product F or S as a repair mark, not the score. After each check, tick a six-tick checklist with one question stamp, about 1 minute a child; checklists go back on day 97 and scored papers on day 98. Repairs happen in teaching slots only: days 93 and 94, then day 97. Never on days 95 and 96.
+Day 95 and day 96 hold fresh checks, 32 minutes each, and this fresh work is the score: six points each, 12 in all. Score each point 1 when the component is complete, 0 when it is not. An unseen component is blank, not zero. Beside each score, record the revised product F or S as a repair mark, not the score. After each check, tick a six-tick checklist with one question stamp, about 1 minute a child; checklists go back on day 97 and scored papers on day 98. Use the warm-ups on days 92 to 94 and the groups on day 97 for repairs. Never on days 95 and 96.
 
 ## The errors, in plain words
 

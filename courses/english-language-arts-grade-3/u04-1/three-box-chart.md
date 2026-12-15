@@ -16,3 +16,5 @@ Print one for each child, half a page. The teacher models the first row with the
 | ____________________ | ____________________ | ____________________ |
 
 My sentence from the chart: ________________________________________
+
+Trace one path from land. Use a new row for the other path.

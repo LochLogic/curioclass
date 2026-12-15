@@ -8,7 +8,7 @@ credit: ours
 
 # Product H card (day 112, revised on day 113)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Read aloud once. Each child works alone on paper and a copy of the arrows sheet.
+Invented for practice. Read aloud once. Each child works alone on paper and a copy of the arrows sheet.
 
 ## A raised doorway
 

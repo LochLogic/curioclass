@@ -235,19 +235,19 @@ volcano record T,80,80,"student page, then unit 5 folder",student,"Invented larg
 three source-label slips,82,82,unit 5 folder,student,Use the three source labels from the student table; paper labels replace cut slips.,no
 improvement labels,88,88,unit 5 folder,student,"Separate observed failure and proposed effect, before independent portfolio.",no
 cat picture sequence,94,94 97 98 113,unit 6 folder,room,"courses/science-grade-4/u06-1/cat-sequence.md; original invented scenes, with the adjacent cat-sequence.svg picture.",no
-light condition sheet and Light L,95,95 96 97 98 113 114 117,unit 6 folder,student,"courses/science-grade-4/u06-1/light-record.md; actual first, then labeled invented L after failure or no kit.",no
-light-box apparatus,95,95,adult storage,room,"Box, flashlight, toy, opaque card; six three-minute visits plus transitions; adult controls source, aisles lit.",no
+light condition sheet and Light L,95,95 96 97 98 99 113 114 117,unit 6 folder,student,"courses/science-grade-4/u06-1/light-record.md; actual first, then labeled invented L after failure or no kit.",no
+light-box apparatus,95,95,adult storage,room,"Preset box, flashlight, toy and opaque card. Adult controls the source with aisles lit. Three-minute demonstration, six two-minute visits with changeovers, five minutes comparing records alone.",no
 mirror segment cards and apparatus,96,96,adult storage,room,"courses/science-grade-4/u06-1/mirror-segments.md; acrylic mirrors, flashlight and screens. Six two-minute visits plus three setup minutes; paper fallback.",no
-role and input cards,95,95 96 99 100 101 102 103 104 113 114 117,unit 6 folder,group,"courses/science-grade-4/u06-2/role-cards.md; only eye and ear inputs on 95 and 96, brain withheld until 99.",no
+role and input cards,95,95 96 99 100 101 102 103 104 113 114 117,unit 6 folder,student,"courses/science-grade-4/u06-2/role-cards.md; only eye and ear inputs on 95 and 96, brain withheld until 99.",no
 protected catch station,100,100,adult storage,room,"Soft ruler/mat, clear enclosure, two impact goggles, cleaning/drying supplies; six three-minute groups. Failed protection uses Catch C.",no
 catch sheet and Catch C,100,100,unit 6 folder,student,"courses/science-grade-4/u06-2/catch-record.md; ones, no time/distance.",no
 signal cards and tally sheet,101,101 102 103 104 114 117,unit 6 folder,group,"courses/science-grade-4/u06-2/signal-record.md; square/diamond action cards; only tally grid and Signal S printed from shared piece, exact five-cue rounds, invented S fallback. Retained counts/S support scheduled repair on 102 and 103.",no
 owl and snake input cards,102,102,unit 6 folder,student,courses/science-grade-4/u06-2/animal-inputs.md and courses/science-grade-4/u06-2/animal-inputs.svg; source-backed original diagrams.,no
-visible flag action cards,103,103 104,unit 6 folder,group,"courses/science-grade-4/u06-2/flag-actions.md; revealed meanings/actions, no prediction.",no
+visible flag action cards,103,103 104,unit 6 folder,student,"courses/science-grade-4/u06-2/flag-actions.md; revealed meanings/actions, no prediction.",no
 sealed flower pair and plant record,104,104 107,adult sealed storage,room,"courses/science-grade-4/u06-3/plant-record.md and plant-views.svg; white snapdragon pair, optional celery leaf stalk; Plant P fallback.",no
 plant preparation kit,104,104 107 108,adult locked storage,room,"Adult cutting tool, cover, water/cups, sealed containers, dye/safety sheet, splash goggles, required gloves, cleanup/handwashing supplies.",no
 single-job plant cards,105,105 106 110,unit 6 folder,student,"courses/science-grade-4/u06-3/plant-cards.md and plant-cards.svg; separate cactus/thorn/dandelion/bending, no held composite.",no
-flower parts and event cards,108,108 109 110 112 114 117,unit 6 folder,group,"courses/science-grade-4/u06-3/flower-parts.md and flower-parts.svg; adult preclass dissection, blunt tweezers/tray, six sealed sets; diagram route.",no
+flower parts and event cards,108,108 109 110 111 112 114 117,unit 6 folder,student,"courses/science-grade-4/u06-3/flower-parts.md and flower-parts.svg; adult preclass dissection, blunt tweezers/tray, six sealed sets; diagram route.",no
 animal part and reproduction cards,109,109 110 111 112 113 114 117,unit 6 folder,student,"courses/science-grade-4/u06-4/animal-parts.md and courses/science-grade-4/u06-4/reproduction-cards.md, with their SVG diagrams. Separate generic organs; no held animal argument before its exit.",no
 claim evidence locator sheet,110,110 111 112 113,unit 6 folder,student,"courses/science-grade-4/u06-4/evidence-locators.md; student claim fields only, one valid claim at a time.",no
 unit 6 formative record,94,94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 117,unit 6 folder,room,Each section record.md uses shown / shown with help / not yet seen; initial ideas descriptive; no 114 record.,no
@@ -258,7 +258,7 @@ held exit diagram sheets,112,112 113,teacher-held unit 6 folder,student,courses/
 wooden block and flashlight,98,98,adult storage,room,"Lit patch only, ambient light remains. Adult handles flashlight below eyes; invented L if unclear.",no
 family.md,94,94,family folder,student,"courses/science-grade-4/u06-1/family.md; unit 6 family note, sent on day 94.",no
 inside/outside view cards,104,104 105 106 107 108,unit 6 folder,room,Original enlarged plant-views.svg; outside and inside views kept separate.,no
-rootless setup drawing,105,105 106 107 108,unit 6 folder,room,Retained cut-flower panel from plant-views.svg; no roots shown.,no
+rootless setup drawing,105,105 106 107 108 111 112 113,unit 6 folder,student,Retained cut-flower panel from plant-views.svg; no roots shown.,no
 complete reason strips,106,106,unit 6 folder,student,"Two complete reasons printed on the student page and copied for matching, no new draft.",no
 blank exit-box cover,104,104,unit 6 folder,student,Reusable blank paper covers only the held Exit box while Side 2 practice remains visible.,no
 six cleaning places,1,1 2 3 7 8 9 11 17 36,room cleaning stations,room,Six captains clean five student pairs each in three minutes; adult cleans own pair. Follow wipe contact-time directions and store until ready for reuse.,no
@@ -309,3 +309,4 @@ modeling clay and large tokens,67,67 68,labeled unit 4 storage; originals in cla
 blunt slicer,68,68,"adult-only storage, away from children",room,Adult only. Every cut is made before day 68 class; stored before children handle stacks.,no
 exit-58.svg,58,58,named-day teacher envelope; then student folder,student,Original vector in courses/science-grade-4/u04-1/; held diagrams opened only on named day.,no
 family.md,42,42,family folder,student,courses/science-grade-4/u03-1/family.md; English and Spanish unit 3 note. Give it directly to any student 18 or older.,no
+outside centimeter ruler,107,107,adult storage,room,Read whole centimeters alongside a sealed container only. Keep unreadable marks unclear.,no

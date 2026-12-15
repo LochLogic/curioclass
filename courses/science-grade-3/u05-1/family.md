@@ -10,8 +10,12 @@ credit: ours
 
 ## English
 
-For the next weeks our class is asking: how do we know places have changed, and what happens to living things when they do? We read fossils, the traces of living things kept in rock, to work out what a place was like long ago. We also look at changes today, such as a new road or a dam, and judge which responses work well. We use records and say what a record shows and what it does not show. Your child may show you a drawing with notes in two colors. Ask, "What did you see? What do you infer? What changed your mind?" Any answer is a good answer, in any language. You do not need to buy or try anything at home. There is nothing to send back to school. No one is asked to share beliefs or personal stories.
+How do we know a place has changed? Our class will use fossils to draw a place long ago. We will also trace what happens to living things when a road or a dam changes their habitat.
+
+Your child will show an idea on paper or with a hand signal, compare evidence and work alone. Each child answers the whole exit ticket. We use those answers to decide what to revisit. Two colors on a drawing let you see what changed. Ask, "Which clue helped you change your drawing?" Talk in any language. No purchases, personal stories or reports about family beliefs are needed. There is nothing to send back.
 
 ## Spanish
 
-Durante las próximas semanas nuestra clase se pregunta: ¿cómo sabemos que los lugares han cambiado y qué les pasa a los seres vivos cuando cambian? Leemos fósiles, las huellas de seres vivos guardadas en la roca, para saber cómo era un lugar hace mucho tiempo. También miramos cambios de hoy, como una carretera nueva o una presa, y juzgamos qué respuestas funcionan bien. Usamos registros y decimos qué muestra un registro y qué no muestra. Su hijo o hija puede mostrarles un dibujo con notas en dos colores. Pregúntenle: "¿Qué viste? ¿Qué infieres? ¿Qué te hizo cambiar de idea?" Cualquier respuesta sirve, en cualquier idioma. No hace falta comprar ni probar nada en casa. No hay nada que devolver a la escuela. A nadie se le pide compartir creencias ni historias personales.
+?C?mo sabemos que un lugar ha cambiado? Usaremos f?siles para dibujar c?mo era un lugar hace mucho tiempo. Tambi?n veremos qu? les pasa a los seres vivos cuando una carretera o una presa cambia su h?bitat.
+
+Su hijo o hija mostrar? una idea en papel o con una se?al de la mano, comparar? pistas y trabajar? por su cuenta. Cada estudiante responde todas las preguntas de salida. Las respuestas nos ayudan a decidir qu? repasar. Dos colores en el dibujo permiten ver qu? cambi?. Preg?ntele, ??Qu? pista te ayud? a cambiar tu dibujo??. Pueden hablar en cualquier idioma. No hace falta comprar nada, contar experiencias personales ni hablar de las creencias familiares. No hay nada que devolver.
