@@ -18,9 +18,11 @@ Print the section's shared sheets, current exits-34-38.md when present, teacher-
 
 ## Running the section
 
-Day 34 begins K repair then explicit transfer teaching. Six teacher weighings at one minute each fit day 35 harvest and day 37 soil stations. Adult handles plants/soil; children use dry records. Day 36 keeps a five-minute shadow demonstration. E36 returns in fifteen minutes on day 37, D/F/G five each. Day 38 rehearses separate correct components orally; no written model revision before its fresh exit. E38 waits until day 41.
+Day 34 checks arrow endpoints before individual diagrams. Days 35 and 37 have six one-minute adult weighings. Check everyone's first row and distinguish fresh plant from dry soil. Day 36 checks outward warmth before the shared five-minute shadow demonstration.
 
-Every student may pass in public talk. Hear rotating six and mark who, with paper evidence from everyone. Planned-only prerequisite records are not proof of completed teaching; supply direct illustrated explanations. Read records aloud before independent reading. Student pages stay within 350 words, with plain printed stems and 15-word sentences.
+Day 37 reserves five minutes for light in Warm-up and two five-minute groups for warmth and food material during On your own. Day 38 starts its explanation from the soil table. Check locators together before independent circles and partner explanations. Keep the flawed diagram hidden. Hold all feedback on day 38 work until day 41.
+
+On each teaching day, scan every child's retrieval and check every response together before releasing the class. Repeat a missed distinction with its source. Allow one five-minute repair in Warm-up. During On your own meet the group selected from the last exit. Give the same contrast on paper if more children need it. Public talk is optional. Record speakers separately. Give each child four minutes alone on the covered slip and collect all thirty before cleanup.
 
 ## Safety and alternatives
 
