@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone.
+
 Correct the false claim using the records.
 
 ________________________________________________

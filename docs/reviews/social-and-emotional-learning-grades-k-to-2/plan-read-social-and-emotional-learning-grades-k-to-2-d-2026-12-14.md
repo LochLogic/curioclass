@@ -97,3 +97,33 @@ The following issues originate in the unit plans. Keep the sections aligned unti
 - The unit source fields identify original scenes and internal skill guidance. No new outside factual claim requiring a browser check surfaced. The plans keep personal disclosures out of scoring, put pressure and unkind lines with adults, give reporting routes and allow private responses. They supply sketch or gesture fallbacks. The signal trial allows actual replacement observations if the weekly record is missing.
 - The biggest preparation burden is getting the covered pictures, loose marks and private records ready for simultaneous use. This is a paper review for 30 children. Actual marking speed, visibility of gestures behind screens, finished picture cues, print fit and access to extra adult time remain untested. No day files, unfiltered ledger or data tables were opened.
 - The course gate stored its baseline and reported zero failing lines. It listed nonzero exits for index-reports and plan-links, with no new lines printed. The runner handles the post-job gate.
+
+## Fixes applied (2026-12-14)
+
+- 1. Applied. Restored Bo's distant desk obligation and delayed record as the cost.
+- 2. Applied. Reserved 20 seconds for covered switches in every five-minute wave.
+- 3. Applied. Split verification around the second push and secured first replies.
+- 4. Applied. Showed waiting squares passed over repeatedly and allowed evidence-based forecasts.
+- 5. Applied. Covered the helper choice before neutral offer and wait prompts.
+- 6. Applied. Assigned symbols to all retry prompts and delayed the R deadline.
+- 7. Applied. Retained the three-minute solo spill and E142 after the weekly bridge.
+- 8. Applied. Required a quiet opportunity to join. A hello alone shows fit only.
+- 9. Applied. Required revising the rain thought after hearing about the kite.
+- 10. Applied. Added L for the missing cost and a cart consequence retry.
+- 11. Applied. Removed the supplied need and required a genuine question about the other puppet.
+- 12. Applied. Modeled missing refusal moves before attempts and kept Kit's early opening.
+- 13. Partly. Added a 22-position marking grid and a six-page timing procedure. No completed class set was available to time the 25-minute allocation.
+- 14. Applied. Kept bare settings visible and place prompts covered.
+- 15. Applied. Split day 129 sampling into two visible moves and four heard turns.
+- 16. Applied. Replaced the stool with a request to mix the missing mural color.
+- 17. Applied. Added a quiet recording and differently oriented worktables to the clay problem.
+- 18. Applied. Separated both supported feeling links for Cam and Dee.
+- 19. Applied. Scheduled weekly E137 and E143 cues before later independent decisions.
+- 20. Applied. Made return of the page part of the borrowed stamp problem.
+- 21. Applied. Separated each question and perspective and made the puppet wishes inferable.
+- 22. Applied. Fixed a provisional order before revealing deadlines and checked agreement against the reply.
+- 23. Applied. Restored the unseen teacher and required a locatable request.
+- 24. Applied. Scheduled separate 90-second spoken exchanges by choice before feedback.
+- 25. Applied. Used an early picture clue on 133 and reserved the sealed answer for 167.
+- 26. Applied. Identified the five planned word reviews by section and retained three new labels.
+- 27. Applied. Changed Lee's cost to losing the helper's display clip and kept E166's play opportunity.

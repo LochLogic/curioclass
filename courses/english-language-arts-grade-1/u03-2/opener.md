@@ -13,7 +13,14 @@ Days 84 to 86 connect a body part to what it helps the bird do, then use a print
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the work and a five-minute exit. The foundations block holds oral sound work, letters and sounds, a rotation of small groups and a short record. Every exit is spoken to you: you read the card aloud, the child points, sorts, draws or speaks, and you hear the day's six children. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Allow 60 minutes for Topic and 60 for Foundations unless the schedule below differs. On teaching days start each block with a visible answer from memory. During Together scan every mark on the page or spelling on the board. Model the missed step and check the whole class again before releasing children to work alone. Use the last ticket to choose the first ten-minute reading group.
+
+Read the Topic ticket aloud. Collect a mark or sketch for each part from everyone before partners speak. Children may pass in public talk. Collect an individual dictated word at the end of Foundations. Keep checks free of coaching and extra tickets.
+
+On 86 use the assessment alone. Collect all six routes from each child. Save the response for 89.
+
+- **Day 84.** Each child marks the two connected sentences. Reverse the link using because. Test the invented claim that a duck swims with its beak against the foot sentence. Trace the hawk's claws to the words about holding food. If the arrow links unrelated parts, touch the repeated part in both sentences and redraw it.
+- **Day 85.** Read the printed choices aloud. Each child marks the Wings route and its icon, then finds Wide Wings Glide. Trace the fact and explain what the icon opens. Leave the Feet route covered in practice. If a cover gets marked, close it and repeat the choice and icon steps.
 
 ## The ideas, at an adult's level
 

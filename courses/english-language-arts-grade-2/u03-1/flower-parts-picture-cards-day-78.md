@@ -7,11 +7,11 @@ credit: ours
 ---
 # Flower-parts picture cards (day 78)
 
-Nine cards, one picture on each, drawn in thick plain lines, a short label under each. Pairs sort them into three piles: **makes or holds pollen**, **gets pollen**, **carries pollen**. Every fact comes from the article *Pollen on the Move*.
+Nine cards, one picture on each, drawn in thick plain lines, a short label under each. Number the cards. Sort their numbers alone, then compare them into three piles: **makes or holds pollen**, **gets pollen**, **carries pollen**. Every fact comes from the article *Pollen on the Move*.
 
 - The anther (a flower part on a thin stalk)
-- A grain of yellow pollen
-- The stalk of the anther
+- The pollen on an anther
+- The top of an anther covered in pollen
 - The stigma (the sticky part at the center of the flower)
 - The sticky top of the stigma
 - A second flower of the same kind

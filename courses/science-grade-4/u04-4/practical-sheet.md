@@ -19,11 +19,14 @@ Record your own observations. Do not copy a predicted result.
 
 Whole centimeters only. On the uphill scale, bank retreat is end minus start. If retreat is less than one ruler step, write: less than 1 cm, unresolved.
 
-| Other group repeat | Gentle bank retreat, cm | Steep bank retreat, cm |
+| Class trial | Gentle bank retreat, cm | Steep bank retreat, cm |
 |---|---|---|
-| | | |
-| | | |
-| | | |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
 
 My controls: ____ Reading limit or failed reading: ____
 

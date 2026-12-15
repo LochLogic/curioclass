@@ -20,3 +20,5 @@ Print one for each child, one side. Each note is a few words with its source tag
 | ____________________ | ____________________ |
 
 Source tag after each note, for example (book) or (account).
+
+Mark the source of each fact. Keep invented stories separate.

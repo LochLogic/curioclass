@@ -13,7 +13,11 @@ Three days plan, draft and check a short letter to a water office. Children use 
 
 ## How the days run
 
-Each day is 90 minutes. Day 150 plans from the model, day 151 drafts and edits, and day 152 checks. Day 151 also revises last week's script in short typed turns. Day 152 is silent and unhurried: no teaching, with short audits of the letter, the plurals, the abstract noun and the address. Each day ends with a five-minute exit on paper, and nothing is scored on day 150 or 151.
+Teaching days begin with 30 minutes of Skills. Give each child paper for a board and a separate slip. Retrieve the day’s earlier parts or combine the two sentences. In Together, check every board before the group reads each word. Rebuild a missed part and try again. Use the weekly passage for three short reads with a partner, then work alone. Give the catch-up group ten minutes across these parts. Hear three fresh one-minute readings in the remaining five minutes, with two minutes total for changes. Use unseen passages and keep screening forms private. On Fridays include fluency practice and a free-choice book. Readers two or more years behind need intervention time outside Skills.
+
+The Unit block lasts 60 minutes. Look at every response in Together and use the named correction before release. Pull a temporary group during independent work. Public speaking may be passed. Each child returns both tickets. Check days keep the printed assessment schedule. Respond days use the displayed sort, a group repair and an individual attempt.
+
+The I11 writing run starts with the letter model on day 150. Check each address before independent planning. Return the script comments, then revise the recording and draft the letter on day 151. Day 152 checks the revised letter, dictation and all 30 readers, with no reteaching.
 
 ## The ideas, at an adult's level
 
@@ -37,4 +41,4 @@ Each day is 90 minutes. Day 150 plans from the model, day 151 drafts and edits, 
 
 ## Marking
 
-One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet, dated. Exits are unscored on every day of this section. On the check day the letter, the address and the word items are scored from the work and the support used is recorded.
+Record independent work, support and the next step separately for every child. Check all slips after class. Use a missed word part to regroup and a missed Unit idea for the next repair. Return comments silently on checks.

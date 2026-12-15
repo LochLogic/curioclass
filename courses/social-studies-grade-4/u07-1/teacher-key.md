@@ -19,6 +19,20 @@ Day 139 requires all four annotations. Keep them unscored and give a private cue
 | GU-T | National Park Service | Unstated | The Gullah Geechee Cultural Heritage Corridor Commission helps preserve arts and historic places |
 | SP-T | National Park Service | 1565 | Spanish colonists established St. Augustine |
 
+## Checks before independent work
+
+Check every child's mark. Point back to the source on a miss and check again. Keep these checks separate from individual paper exits.
+
+137, P137-questions. Row A is too broad. Point back to “everyone” and “ever.”
+
+138, P138. The deed dates to 1665 and confirmation to 1685.
+
+139, P139. The society formed in 1902. Its replacement clubhouse dates to 1917.
+
+140, P140. Recruitment to operate a sawmill supplies the work reason.
+
+141, P141. The Tribe names present communities. The park account describes work with students.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 137

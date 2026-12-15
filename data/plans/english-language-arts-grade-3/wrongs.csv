@@ -1116,7 +1116,7 @@ s04-X123v2,Many communities build sand dams.,,,C,a detail from one text as the s
 s04-X123v2,Both say every village has a well.,,,A,a claim the texts do not state
 s04-X123bv2,Both say communities build wells.,,,C,the shared point where a detail was asked
 s04-X123bv2,Text B says the dam is made of wood.,,,A,a claim the text does not state
-s04-X124,Current means what is happening now.,,,D,a familiar meaning that does not fit the card
+s04-X124,Access means the water is safe.,,,D,Confuses ability to reach water with safety.
 s04-X125,Both cards are about schools and taps.,,,F,"a shared point only, no choice"
 s04-X125,My class likes card A best.,,,M,liking alone
 s04-X125,Card B because the water is tested and the tap is near.,,,O,no closing sentence
@@ -1132,7 +1132,7 @@ s04-X129v2,Boreholes are deep wells with pumps.,,,C,restates the first sentence 
 s04-X129v2,"More people used the sources, so the boreholes broke down.",,,E,reverses cause and result
 s04-X130,Yes.,,,AJ,yes alone or a yes-or-no question where detail was asked
 s04-X130,I like swimming in the stream.,,,AH,changes the subject
-s04-X131,Sunlight,,,I,pronoun matched to the wrong noun
+s04-X131,They stands for particles.,,,I,Names what is caught instead of what catches it.
 s04-X132,A is about a tap and B is about a pond.,,,F,"a shared point only, no choice"
 s04-X132,I like B best.,,,M,liking alone
 s04-X132,"A first, because the tap stays dry in the afternoons.",,,O,no closing sentence
@@ -1996,3 +1996,157 @@ s02-P73-83,Writes the words but gives no meaning for restless.,,,F,spells both w
 s02-P45-84,"rest, rested, will rest",,,M,"uses the past, present and future in order"
 s02-P67-84,"leafs, childs",,,AE,changes both plural forms
 s02-P69-10,Both give a home.,,,AA,Treats two body details as a body and a home.
+s03-P81-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P81-32,cabine,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P81-33,vist or,,,AG,The spelling changes a letter or an ending. Compare the missed part with visitor.
+s03-P82-31,Ada likes to draw and wants things to be right.,,,X,Only the first idea is kept.
+s03-P82-32,tomorro,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P82-33,Novembr,,,AG,The spelling changes a letter or an ending. Compare the missed part with November.
+s03-P83-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P83-32,afternoo,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P83-33,newspapr,,,AG,The spelling changes a letter or an ending. Compare the missed part with newspaper.
+s03-P84-31,Ada drew the classroom first.,,,X,Only the first idea is kept.
+s03-P84-32,tornad,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P84-33,domno,,,AG,The spelling changes a letter or an ending. Compare the missed part with domino.
+s03-P87-31,She knew that table.,,,X,Only the first idea is kept.
+s03-P87-32,elephan,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P87-33,dinosor,,,AG,The spelling changes a letter or an ending. Compare the missed part with dinosaur.
+s03-P88-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P88-32,pineappl,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P88-33,iccle,,,AG,The spelling changes a letter or an ending. Compare the missed part with icicle.
+s03-P89-31,Ada took four cards and a thick marker.,,,X,Only the first idea is kept.
+s03-P89-32,afternoo,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P89-33,saxaphone,,,AG,The spelling changes a letter or an ending. Compare the missed part with saxophone.
+s03-P90-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P90-32,telephon,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P90-33,festval,,,AG,The spelling changes a letter or an ending. Compare the missed part with festival.
+s03-P91-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P91-32,untangl,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P91-33,unbuton,,,AG,The spelling changes a letter or an ending. Compare the missed part with unbutton.
+s03-P94-31,Ada sat up straight.,,,X,Only the first idea is kept.
+s03-P94-32,misplac,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P94-33,preorderd,,,AG,The spelling changes a letter or an ending. Compare the missed part with preorder.
+s03-P95-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P95-32,untangl,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P95-33,preslect,,,AG,The spelling changes a letter or an ending. Compare the missed part with preselect.
+s03-P96-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P96-32,peacefu,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P96-33,masterfull,,,AG,The spelling changes a letter or an ending. Compare the missed part with masterful.
+s03-P97-31,Ben stood by the gate.,,,X,Only the first idea is kept.
+s03-P97-32,slowl,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P97-33,silentley,,,AG,The spelling changes a letter or an ending. Compare the missed part with silently.
+s03-P98-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P98-32,readabl,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P98-33,remarkible,,,AG,The spelling changes a letter or an ending. Compare the missed part with remarkable.
+s03-P101-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P101-32,beanba,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P101-33,membr,,,AG,The spelling changes a letter or an ending. Compare the missed part with member.
+s03-P102-31,The desks stood in their rows.,,,X,Only the first idea is kept.
+s03-P102-32,lunchbo,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P102-33,tabel,,,AG,The spelling changes a letter or an ending. Compare the missed part with table.
+s03-P103-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P103-32,runnin,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P103-33,helpin,,,AG,The spelling changes a letter or an ending. Compare the missed part with helping.
+s03-P104-31,"Fourth, I wrote more than one draft.",,,X,Only the first idea is kept.
+s03-P104-32,carefu,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P104-33,helpfull,,,AG,The spelling changes a letter or an ending. Compare the missed part with helpful.
+s03-P105-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P105-32,pape,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P105-33,tabel,,,AG,The spelling changes a letter or an ending. Compare the missed part with table.
+s03-P108-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P108-32,paymen,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P108-33,stasion,,,AG,The spelling changes a letter or an ending. Compare the missed part with station.
+s03-P109-31,"By ten o'clock, every reader had a spot.",,,X,Only the first idea is kept.
+s03-P109-32,softl,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P109-33,neatley,,,AG,The spelling changes a letter or an ending. Compare the missed part with neatly.
+s03-P110-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P110-32,repla,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P110-33,retel,,,AG,The spelling changes a letter or an ending. Compare the missed part with retell.
+s03-P111-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P111-32,skippin,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P111-33,runing,,,AH,The spelling changes a letter or an ending. Compare the missed part with running.
+s03-P112-31,Making a series takes patience.,,,X,Only the first idea is kept.
+s03-P112-32,ridin,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P112-33,waveing,,,AH,The spelling changes a letter or an ending. Compare the missed part with waving.
+s03-P116-31,I know the word.,,,AI,No recognizable word part or spelling change is shown.
+s03-P116-32,hurrie,,,AG,The last letter is missing. Reread the whole word and mark its ending.
+s03-P116-33,dryed,,,AH,The spelling changes a letter or an ending. Compare the missed part with dried.
+s04-P120-31,No part marked.,,,x,Locate the missed part in sun|light.
+s04-P120-32,ma...,,,AK,Stopped at the first letters. Blend all of making.
+s04-P120-33,hopeing,,,x,"Compare the spelling to hoping, cried. Mark the changed part."
+s04-P121-31,No part marked.,,,x,Locate the missed part in tried.
+s04-P121-32,fr...,,,AK,Stopped at the first letters. Blend all of freshwater.
+s04-P121-33,rain drop,,,x,"Compare the spelling to raindrop, waterfall. Mark the changed part."
+s04-P122-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P122-32,oc...,,,AK,Stopped at the first letters. Blend all of ocean.
+s04-P122-33,galon,,,x,"Compare the spelling to gallon, shower. Mark the changed part."
+s04-P123-31,No part marked.,,,x,Locate the missed part in rain|coat.
+s04-P123-32,ev...,,,AK,Stopped at the first letters. Blend all of evaporation.
+s04-P123-33,acshun,,,x,"Compare the spelling to action, motion. Mark the changed part."
+s04-P126-31,No part marked.,,,x,"Locate the missed part in smil|ing, sun|shine."
+s04-P126-32,tr...,,,AK,Stopped at the first letters. Blend all of treatment.
+s04-P126-33,basment,,,x,"Compare the spelling to basement, equipment. Mark the changed part."
+s04-P127-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P127-32,ha...,,,AK,Stopped at the first letters. Blend all of harmful.
+s04-P127-33,colorfull,,,x,"Compare the spelling to colorful, hopeful. Mark the changed part."
+s04-P128-31,No part marked.,,,x,Locate the missed part in harm|ful.
+s04-P128-32,co...,,,AK,Stopped at the first letters. Blend all of community.
+s04-P128-33,visitr,,,x,"Compare the spelling to visitor, hospital. Mark the changed part."
+s04-P129-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P129-32,pr...,,,AK,Stopped at the first letters. Blend all of protect.
+s04-P129-33,secshun,,,x,"Compare the spelling to station, section. Mark the changed part."
+s04-P130-31,No part marked.,,,x,Locate the missed part in run|n|ing.
+s04-P130-32,ri...,,,AK,Stopped at the first letters. Blend all of riverbank.
+s04-P130-33,movment,,,x,"Compare the spelling to movement, careful. Mark the changed part."
+s04-P133-31,No part marked.,,,x,Locate the missed part in pay|ment.
+s04-P133-32,ca...,,,AK,Stopped at the first letters. Blend all of care.
+s04-P133-33,joyfull,,,x,"Compare the spelling to joyful, fearless. Mark the changed part."
+s04-P134-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P134-32,pl...,,,AK,Stopped at the first letters. Blend all of play.
+s04-P134-33,re rite,,,x,"Compare the spelling to rewrite, refill. Mark the changed part."
+s04-P137-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P137-32,co...,,,AK,Stopped at the first letters. Blend all of could.
+s04-P137-33,wouldnt,,,x,"Compare the spelling to wouldn't, could've. Mark the changed part."
+s04-P138-31,No part marked.,,,x,"Locate the missed part in tried, careless."
+s04-P138-32,to...,,,AK,Stopped at the first letters. Blend all of touch.
+s04-P138-33,cuzin,,,x,"Compare the spelling to cousin, young. Mark the changed part."
+s04-P139-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P139-32,sa...,,,AK,Stopped at the first letters. Blend all of said.
+s04-P139-33,bred,,,x,"Compare the spelling to bread, ready. Mark the changed part."
+s04-P140-31,No part marked.,,,x,Locate the missed part in rain|water.
+s04-P140-32,gr...,,,AK,Stopped at the first letters. Blend all of great.
+s04-P140-33,way,,,x,"Compare the spelling to weigh, sleigh. Mark the changed part."
+s04-P141-31,No part marked.,,,x,Locate the missed part in ou in rough.
+s04-P141-32,ca...,,,AK,Stopped at the first letters. Blend all of careful.
+s04-P141-33,shareed,,,x,"Compare the spelling to shared, saved. Mark the changed part."
+s04-P142-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P142-32,pl...,,,AK,Stopped at the first letters. Blend all of plan.
+s04-P142-33,droped,,,AR,"Compare the spelling to dropped, sitting. Mark the changed part."
+s04-P143-31,No part marked.,,,x,"Locate the missed part in oo, the second n."
+s04-P143-32,st...,,,AK,Stopped at the first letters. Blend all of story.
+s04-P143-33,flys,,,x,"Compare the spelling to flies, babies. Mark the changed part."
+s04-P146-31,No part marked.,,,x,"Locate the missed part in -ful, the second p."
+s04-P146-32,pr...,,,AK,Stopped at the first letters. Blend all of protect.
+s04-P146-33,direcshun,,,x,"Compare the spelling to direction, fraction. Mark the changed part."
+s04-P147-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P147-32,qu...,,,AK,Stopped at the first letters. Blend all of quickly.
+s04-P147-33,gladley,,,x,"Compare the spelling to gladly, calmly. Mark the changed part."
+s04-P148-31,No part marked.,,,x,Locate the missed part in slow|ly.
+s04-P148-32,ca...,,,AK,Stopped at the first letters. Blend all of careless.
+s04-P148-33,fearles,,,x,"Compare the spelling to peaceful, fearless. Mark the changed part."
+s04-P149-31,Only the first idea.,,,x,Restore the second idea and check who did what.
+s04-P149-32,mi...,,,AK,Stopped at the first letters. Blend all of misjudge.
+s04-P149-33,unlok,,,x,"Compare the spelling to refill, unlock. Mark the changed part."
+s04-P150-31,No part marked.,,,x,"Locate the missed part in un|tie, safe|ly."
+s04-P150-32,ra...,,,AK,Stopped at the first letters. Blend all of rainwater.
+s04-P150-33,siting,,,AR,"Compare the spelling to smiled, sitting. Mark the changed part."
+s04-P151-31,No part marked.,,,x,"Locate the missed part in re-, -ly."
+s04-P151-32,wa...,,,AK,Stopped at the first letters. Blend all of waterfront.
+s04-P151-33,enjoymant,,,x,"Compare the spelling to lighthouse, enjoyment. Mark the changed part."
+s04-P155-31,No part marked.,,,x,"Locate the missed part in ai, n, un-."
+s04-P155-32,po...,,,AK,Stopped at the first letters. Blend all of pollution.
+s04-P155-33,windmil,,,x,"Compare the spelling to windmill, disagreement. Mark the changed part."
+c1-P80-12,"part + ly, completely under water.",,,T,sees the ending but gives the wrong meaning
+c1-P80-12,par + tly,,,S,does not separate the ending
+c2-P160-2,"May 20, Pond Life. I like frogs. Next book: Insects.",,,X,gives a liking in place of a reading purpose
+c2-P160-3,I read a book about ponds.,,,AD,names the topic without recommending the book

@@ -9,6 +9,8 @@ credit: ours
 
 Name: ______________________
 
+Show each line before the next one.
+
 My question from the board: ______________________
 
 A fact my question needs: ______________________

@@ -15,4 +15,4 @@ The ______________________ shows ______________________, made by _______________
 
 Another reason is ______________________.
 
-Say it to a partner first. A partner or the teacher may write the child's own words; no sentence is made for the child. Spelling is never judged.
+Rehearse with a partner on day 55. Write your own claim on your page. Use this strip for help.

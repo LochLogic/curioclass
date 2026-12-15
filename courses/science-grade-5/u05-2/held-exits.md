@@ -9,39 +9,24 @@ credit: All ours.
 
 # Section 5.2: covered independent paper
 
-Keep covered until independent work. Print one day only.
+Keep covered until the exit ticket. Work alone.
 Each record headed invented is invented for practice.
 
 ## Day 89
 
-[[s05-X89-1]]
-
-| Model |
-| --- |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
-| &nbsp; |
-
 [[s05-X89-2]]
 
-________________________________________________________________
+Land → water: _________________________________________
 
-________________________________________________________________
+Water → land: _________________________________________
 
-________________________________________________________________
+_________________________________________________________
 
 ## Day 90
 
 ![Supplied record or blank work area](held-map-90.svg)
 
 [[s05-X90-1]]
-
-_______________________________
-
-[[s05-X90-2]]
 
 _______________________________
 

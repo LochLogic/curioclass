@@ -11,12 +11,12 @@ A wall chart and a sheet for each reader. Mark each quotation separately from th
 
 | Part | Marked W or R | A clue from the words |
 |---|---|---|
-| 1. The two paragraphs before "Booker wanted more than anything" | | |
-| 2. The paragraph that begins "Booker wanted more than anything", up to the first quoted line | | |
+| 1. The two paragraphs before "Booker wanted to learn to read" | | |
+| 2. From "Booker wanted to learn to read" up to the first quoted line | | |
 | 3. The first quoted line | | |
 | 4. The sentence about the word devour, and what follows to the second quoted line | | |
 | 5. The second quoted line | | |
-| 6. The school paragraph before the third quotation | | |
+| 6. From "He tried every way" through the school paragraph, before the third quotation | | |
 | 7. The third quoted line | | |
 | 8. The last paragraph | | |
 

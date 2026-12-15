@@ -6,6 +6,7 @@ stretch: 8
 version: draft, not yet taught
 credit: All ours.
 exit: half
+teacher_note: Read aloud at Exit ticket only. Every child marks independently or directs a mark. Collect all thirty papers for written feedback.
 ---
 # Day 143
 

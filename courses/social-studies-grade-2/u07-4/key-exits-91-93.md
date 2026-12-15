@@ -9,6 +9,11 @@ credit: ours
 
 Teacher only. Keep apart from the child cards (cards-exits-91-93.md); never hand to children. Marking scale: shown, shown with help, not yet seen.
 
+Record every visible answer before the next prompt. Credit only evidence the child shows.
+
+- **Day 91.** Scan every token before identifying the source question for everyone. Each child explains and traces from fact through label to page. Score separately. No hearing carries into day 92.
+- **Day 93.** Scan every token during independent work. At exit each child says their own claim and shows both facts on the frame. Collect every frame.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 91

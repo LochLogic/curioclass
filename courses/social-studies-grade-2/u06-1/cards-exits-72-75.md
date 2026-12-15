@@ -7,30 +7,64 @@ credit: ours
 ---
 # Exit cards, days 72 to 75
 
-Every card prints "invented for practice" in small letters. Reserved: print each only on the exit of its day. The key is on the teacher's sheet only and is never printed on a child's card. One judged paper row on each quarter page; the other asks are spoken and heard from the rotating six. The teacher reads every ask aloud, one at a time. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+**Preparation for the teacher.** Use only today's portion. Read the exact prompts below, one at a time. Give each child one ticket and the indicated choices. Use these cards as the ticket or supply the choices beside the generated ticket. Never issue two places to answer. Keep later parts covered. Draw the labeled pictures on the board as you read. Cut loose words and choices apart in advance. Read them aloud in printed order.
 
-## Day 72 exit card: Aspen Street Fair
+Every child works privately. For a spoken answer, say it softly and show it with loose pieces, fingers or signs. Other words are welcome. Everyone reveals together. Hold until all responses have been checked. For a token, dot its place before collection. Day 75 uses actual questions in the interview and one written note at the end.
 
-**Picture:** Three small pictures side by side: a pot of stew on a table, a painted tile on a wall, a person singing.
-**Card line:** "At the Aspen Street Fair a family serves a stew, a neighbor hangs a painted tile and a neighbor sings a song."
-**Mark:** Put a token on the one part of culture you cannot hold.
-**Spoken, the six one at a time:** "Two families at the Aspen Street Fair keep the same holiday. Say one way they could keep it differently."
+## Day 72
 
-## Day 73 exit card: School cook Ms. Dale
+**1.** Invented for practice. At the Aspen Street Fair a family serves a stew, a neighbor hangs a painted tile and a neighbor sings a song. Three pictures: the stew, the painted tile, the song. Put a token on the one part of culture you cannot hold.
 
-**Label:** "School cook Ms. Dale remembers her move to this town in 2018; interviewed today."
-**Three question cards:** "Why did you come here?" "How did you get here?" "What year did you come to this town?"
-**Mark:** Circle the question that asks when.
-**Spoken, the six one at a time:** "Ask Ms. Dale a question about where she lived before."
+Stew   |   Painted tile   |   Song
 
-## Day 74 exit card: Mr. Quill
+**2.** Invented for practice. Two families at the Aspen Street Fair keep the same holiday. Say one way they could keep it differently.
 
-**Teller line:** Mr. Quill says: "I came to this town by bus. I came for a job."
-**Three notes:** "He came by bus for a job." "He came by bus for a job at a big factory." "He came by train for a job."
-**Mark:** Circle the note that holds only what Mr. Quill said.
-**Spoken, the six one at a time:** "Mr. Quill said he came for a job. Ask him one follow-up question about that."
+Loose cards, two copies of each. Build a pair and say how the celebrations differ.
 
-## Day 75 exit (observed in the round)
+rice   |   soup   |   singing   |   dancing   |   game   |   same   |   better
 
-**Spoken, in the round:** "Ask the teller the question for your topic: where, how, why or when." Then: "Ask the teller one follow-up question about something the teller just said."
-**Paper, on the child's note box:** "In your box write or draw only what the teller said. If the teller passed or did not say, write passed or unknown."
+
+
+## Day 73
+
+**1.** Invented for practice. School cook Ms. Dale remembers her move to this town in 2018; interviewed today. Three question cards ask why she came here, how she got here and what year she came to this town. Circle the question that asks when.
+
+Why did you come here?
+
+How did you get here?
+
+What year did you come to this town?
+
+**2.** Invented for practice. School cook Ms. Dale remembers her move to this town. Ask Ms. Dale a question about where she lived before.
+
+Loose words
+
+how   |   when   |   where   |   did you   |   live   |   travel   |   before   |   now   |   what   |   do you like   |   ?
+
+
+
+## Day 74
+
+**1.** Invented for practice. Mr. Quill says: I came to this town by bus. I came for a job. Three notes: He came by bus for a job. He came by bus for a job at a big factory. He came by train for a job. Circle the note that holds only what Mr. Quill said.
+
+**2.** Invented for practice. Mr. Quill said he came for a job. Ask him one follow-up question about that.
+
+Loose words
+
+what   |   how   |   where   |   did you   |   do   |   find   |   that job   |   work   |   play   |   after school   |   what kind of   |   was it   |   job   |   ?
+
+
+
+## Day 75
+
+**1.** Ask the teller the question for your topic: where, how, why or when.
+
+**2.** Ask the teller one follow-up question about something the teller just said.
+
+**3.** In your box write or draw only what the teller said. If the teller passed or did not say, write passed or unknown.
+
+My note
+
+_________________________________________
+
+_________________________________________

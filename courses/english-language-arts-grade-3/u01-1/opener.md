@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-For four days the class reads *The Boat Book Day*, an invented picture-book story about a girl whose library comes by boat. Children ask and answer questions with the words and the pictures, learn the five moves of prepared partner talk, take the start-of-year screens, and begin a reading log. The question for the unit, how do people get the books they want, stays on the wall.
+For four days the class reads *The Boat Book Day*, an invented picture-book story about a girl whose library comes by boat. Children ask and answer questions with the words and the pictures, learn the five moves of prepared partner talk, take the start-of-year screens, and begin a reading log. The question for the unit, how do people get past what keeps them from books and school, stays on the wall.
 
 ## How the days run
 

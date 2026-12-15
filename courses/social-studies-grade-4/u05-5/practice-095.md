@@ -7,14 +7,30 @@ credit: All ours.
 ---
 # Day 95 practice
 
-1. [[s05-P95-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P95-R]]
 
-2. [[s05-P95-2]]
+[[s05-F95-1]]
 
-__________________________________________________
+[[s05-F95-2]]
 
-__________________________________________________
+**Teach.** Follow the reading and directions.
+
+**Together.** Show each mark before moving on.
+
+[[s05-P95-1]]
+
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
+
+[[s05-F95-3]]
+
+[[s05-F95-4]]
+
+[[s05-P95-2]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.

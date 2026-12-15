@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-2
 unit: 6.1
 version: draft, not yet taught
@@ -10,6 +11,13 @@ credit: ours
 Teacher only. Keep apart from the child pieces (cards-exits-72-75.md); never hand to children.
 
 ## Card notes
+
+Read each ask once. For the day 75 table, check off each live exchange within the 45 seconds. A direct question on a child’s own card counts. Everyone shows together except during the individual day 75 interviews. Check every response, including private signals. Accept a clear equivalent in any language. Never infer a reason from a blank. Keep marks by part. Budget 30 tickets at 20 seconds each after class, ten minutes.
+
+- Day 72. Read choices aloud. Children show two ways with loose cards. A difference may involve the same activity done in two ways.
+- Day 73. Read each question choice aloud. For the second ask, look for a question about the earlier place. Accept any phrasing.
+- Day 74. Read each note. For the second ask, accept any question linked to the job.
+- Day 75. During each live exchange record the topic and follow-up separately. A child passing leaves evidence pending. Check the final note against what the teller said, including a pass.
 
 - Marking scale: shown, shown with help, not yet seen.
 

@@ -9,11 +9,32 @@ credit: ours
 
 ## What the section does
 
-Six days, 56 to 61. The compelling question is why a baby bird cheeps with its mouth open when its parent lands on the nest. Day 56 starts with a public domain photograph of a robin feeding young (Courtney Celley, U.S. Fish and Wildlife Service) with its caption covered, then a Curio Class picture account, "Cheep at the nest". Children say what they see, post questions and start a three-link picture model: what the young does, what the adult does, so the young stays alive. Day 57 reads the robin page, the fawn page and a bean plant page and fills a chart. Day 58 sets the words beside the pictures and asks what each shows. Day 59 lays the robin and deer chains side by side and reaches the class view: both generations act, their actions can help the young stay alive, and the actions differ. Day 60 is the observed check on invented duck pages and a sunflower page. Day 61 returns picture comments, repairs by letter and tries a fresh robin page.
+Why does a baby bird cheep with its mouth open when its parent lands on the nest? After retrieval, show the robin feeding photograph (Courtney Celley, U.S. Fish and Wildlife Service, public domain). Cover its caption. Pair it with the Curio Class account "Cheep at the nest". Post questions about the young, the adult and staying alive. Keep this board and the class model through day 61.
 
 ## How the days run
 
-Each day is 30 to 35 minutes. Children read very little: every page is read aloud, and every answer is a point, a mark in a box, a drawing or a few words the teacher writes. A child may always pass. Every exit case is invented for practice and said aloud to be so. A rotating six is heard on each exit and the record sheet has a heard column. One scale on every record: shown, shown with help, not yet seen.
+Each day is 30 to 35 minutes. Children read very little: every page is read aloud, and every answer is a point, a mark in a box, a drawing or a few words the teacher writes. Allow a pass in public and take a private signal instead. Every exit case is invented for practice and said aloud to be so. Every child answers every exit. Use the heard column for the day 60 turns and the closing talk on days 59 and 61. Keep the closing separate from the exits. Make a position strip for each child from the exit master on days 56 and 57. Read the strips and cards aloud. Print one half-sheet ticket per child on days 56 to 59 or use scrap paper with the same boxes. One scale on every record: shown, shown with help, not yet seen.
+
+## Before independent work
+
+Use the six packets for shared viewing. Read every caption and prompt. Tell children which pictures and accounts are invented for practice. Everyone responds on the signal. Wait for every hand or page, scan by table and repeat after a missed contrast.
+
+- Day 56. Check photograph against words for cheeping. Cover the words to show the limit of the still. Leave a question mark on each child's first model.
+- Day 57. Check both raised deer boxes in turn. Return to the line about hiding when a young box is empty. Add the deer story to the second row of the three-box page from each child's independent account.
+- Day 58. Test Pip's claim about hearing a photograph. Model the food marks, then scan each deer comparison. Keep separate chart rows for robin and deer.
+- Day 59. Start from the class chart. Test both claims with the chains and reread the fawn line for misses. Pull the day 57 group for four minutes, then leave seven minutes for everyone's revision. Take closing dictation during partner talk.
+- Day 60. Give no feedback during the check. See the record sheet for timing and scoring.
+- Day 61. Scan each child's cue match, model a missed match and direct children to the appropriate table. Hear revised oral evidence while tables follow the picture moves.
+
+## Exit key for the teacher only
+
+Read the day's card before giving out tickets. Have children draw or use scrap paper folded to match the ticket boxes. Whispered answers help children plan. Judge the marks and simultaneous signals. Accept arrows, action marks or gestures that convey the same idea. Leave a gap unclassified if the answer is unclear. Use the next meeting to clarify it privately.
+
+- **56.** X56a is the first strip, calling. X56b is the second frame, uncovering. For X56c accept a question linking either action to getting out or staying alive, such as call marks and an arrow out with a question mark. A claim that only the adult acts goes to the robin repair.
+- **57.** X57a shows the adult carrying young to water. X57b shows the young swimming out. For X57c the seed is third. An empty box or misplaced finger alone cannot establish an error. Listen for only the adult helping, plant feeding or denying plant young.
+- **58.** X58a may show wrapping, the mother seeking food or kelp stopping drift. Floating alone is visible already. Claiming the still shows the absent mother wrapping is error C here.
+- **59.** X59a shows the chick staying under the fold, the parent covering it and warmth helping it survive. Hiding from the parent misses the reason. Distinguish an explicit only-adult claim from an incomplete drawing.
+- **61.** X61a needs thumbs down and words for the call. A still shows an open mouth. Repeat the distinction after scanning both signals.
 
 ## The ideas, at an adult's level
 
@@ -35,4 +56,4 @@ Each day is 30 to 35 minutes. Children read very little: every page is read alou
 
 ## Safety and set-up
 
-Seated paper work. Per group of five: five response sheets, crayons, one packet in an envelope and a large chart. Adults print and cut the cards the day before; day 59 uses large pre-cut cards. Keep the aisles clear and replace damaged cards. No chemicals, live animals or special gear. Reserve two clean-up minutes each day. Keep the exit cards (alligator, sea otter, penguin) and the day 60 duck and sunflower pages in a sealed envelope until their day. Pip the puppet speaks one line at a time and is wrong on purpose: "The grown-up does all the helping", "All baby animals call for food", "I can hear the baby birds in the photograph!"
+Seated paper work. Per group of five: five response sheets, crayons, one packet in an envelope and a large chart. Adults print and cut the cards the day before; day 59 uses large pre-cut cards. Keep the aisles clear and replace damaged cards. No chemicals, live animals or special gear. Reserve two clean-up minutes each day. Keep the exit cards (alligator, sea otter, penguin and bat) and the day 60 duck and sunflower pages in a sealed envelope until their day. Pip the puppet speaks one line at a time and is wrong on purpose: "The grown-up does all the helping", "All baby animals call for food", "I can hear the baby birds in the photograph!"

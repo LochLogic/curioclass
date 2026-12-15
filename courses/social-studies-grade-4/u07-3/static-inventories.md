@@ -16,9 +16,9 @@ Only the failure and warning links are used here.
 
 Made-up windstorm inventory: clinic, fallen sign, repair notice.
 
-Made-up industrial-fire inventory: closed workshop, cancelled repair shift, noticeboard.
+Made-up industrial-fire inventory: closed workshop, canceled repair shift, noticeboard.
 
-Made-up residence maps, one event at a time:
+Made-up residence maps. Read each resident's words before checking that map.
 
 Coastal-wind record: damaged district -> Bay Room temporary rooms.
 

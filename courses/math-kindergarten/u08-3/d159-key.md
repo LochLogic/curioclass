@@ -10,13 +10,15 @@ credit: ours
 
 Read all child directions aloud. Keep this key private. Mark only shown, shown with help, not yet seen. Access support and strategy notes are recorded separately. Retain original work and feedback for independent revision before judgment. Guessing accuracy is never scored.
 
+In Warm-up check the cards for nine and twenty. In Together scan each display before the next cue. Return every original and written picture cue for independent revision.
+
 ## sC-P159-count
 
 Follow the counting voice through the next stretch.
 
 **Answer.** Ones: every successive whole-number name from one through one hundred. Tens: ten, twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, one hundred.
 
-**Look-fors and setup.** Unscored choral rehearsal. Use ten groups of ten separate paper ones for a missed transition. | Look for: Maintains the named counting unit; a participation mark does not prove an unheard sequence.
+**Look-fors and setup.** Unscored choral rehearsal. Use ten groups of ten separate paper ones for a missed transition. | Look for: Maintains the named counting unit; check the two numeral cards during rehearsal. Choral counting cannot establish an individual sequence.
 
 **Samples.** Shown: Continues in the named counting unit. | Not yet seen: Switches from tens to ones. (error M)
 
@@ -28,9 +30,9 @@ Match the joining picture to its supplied answer.
 
 **Answer.** 4
 
-**Look-fors and setup.** Supplied rehearsal card 2 + 2 = 4. Two squares beside two more. Verify with objects; mark quantity. | Look for: Action and result agree. Strategy notes separate; supplied answers do not show independent fluency.
+**Look-fors and setup.** Supplied rehearsal card 2 + 2 = 4. Two squares beside two more. Verify by action and show the quantity with fingers. | Look for: Action and result agree. Strategy notes separate; supplied answers do not show independent fluency.
 
-**Samples.** Shown: Marks 4 after checking the action. | Not yet seen: Counts one square twice. (error B)
+**Samples.** Shown: Shows 4 after checking the action. | Not yet seen: Counts one square twice. (error B)
 
 - Counts one square twice. (error B): Anticipated action; classify from observed working, not from the final numeral alone.
 
@@ -40,9 +42,9 @@ Test the removal picture's supplied total.
 
 **Answer.** 3
 
-**Look-fors and setup.** Supplied rehearsal card 4 - 1 = 3. Four squares with one crossed out. Verify with objects; mark quantity. | Look for: Action and result agree. Strategy notes separate; supplied answers do not show independent fluency.
+**Look-fors and setup.** Supplied rehearsal card 4 - 1 = 3. Four squares with one crossed out. Verify by action and show the quantity with fingers. | Look for: Action and result agree. Strategy notes separate; supplied answers do not show independent fluency.
 
-**Samples.** Shown: Marks 3 after checking the action. | Not yet seen: Joins during removal. (error Y)
+**Samples.** Shown: Shows 3 after checking the action. | Not yet seen: Joins during removal. (error Y)
 
 - Joins during removal. (error Y): Anticipated action; classify from observed working, not from the final numeral alone.
 

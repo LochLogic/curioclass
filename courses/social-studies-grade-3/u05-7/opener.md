@@ -23,6 +23,12 @@ Four days of 40 minutes. Day 113: fishing, shipbuilding and barter, with a link 
 
 I is thinking barter needs coins. AD is not linking the builder, the fisher and the seller. T is mixing up goods and people. U is thinking ships all ran one triangle. W is not seeing why people and goods gathered at a harbor.
 
+## Checking the work
+
+Check the links between jobs, the direction of each voyage and each port detail. Keep people separate from goods. Give I five minutes during independent work on day 114, T ten on day 115 and W ten on day 116. Save each link card and route record for day 119.
+
+Read the cards aloud. Give each child the source for independent work. Scan every response in Together, revisit the evidence on a miss and check again. Collect one exit per child. Record any help privately. A pass on public talk never removes the paper option.
+
 ## Supplies
 
 A harbor map, the link card, a simplified diagram labeled so, a printed map and tracing paper, a legend with two marks (goods, a trip). Cards: cards-days113-116.md. Exit cards: cards-exits-113-116.md. Keys: key-exits-113-116.md. No tool.

@@ -11,7 +11,7 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-Sealed in an envelope. Opened only after children have revised their plans on day 55, and read aloud.
+Sealed in an envelope. Read aloud on day 55 only after collecting every revised plan. Hand out Side 2 then. Each child draws or writes both explanations independently.
 
 **Three cards, dated after fourteen days:**
 **Card S, the added plant:** in sunlight with two spoonfuls daily, 10 centimeters, green, five leaves, firm stem.
