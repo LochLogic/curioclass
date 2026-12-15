@@ -1,0 +1,46 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-R1,Warm-up,5,,Percent bar and new try.
+1,2,s01-R2,Teach,5,,"Mark observation and print dates, then retry."
+1,2,s01-X1,On your own,5,,Private cue and retry in the shared repair block.
+2,3,s01-X2,Warm-up,5,,Private cue and retry in the shared repair block.
+3,4,s01-X3,Warm-up,5,,Private cue and retry in the shared repair block.
+4,5,s01-X4,Warm-up,5,,Private cue and retry in the shared repair block.
+5,6,s01-X5,Warm-up,5,,Private cue and retry in the shared repair block.
+6,7,s01-X6,On your own,5,,Private cue and retry in the shared repair block.
+7,8,s01-X7,Warm-up,5,,Private cue and retry in the shared repair block.
+8,9,s01-X8,On your own,5,,Private cue and retry in the shared repair block.
+9,10,s01-X9,On your own,5,,Private cue and retry in the shared repair block.
+10,11,s01-X10,On your own,5,,Private cue and retry in the shared repair block.
+11,12,s01-X11,On your own,5,,Private cue and retry in the shared repair block.
+12,13,s01-X12,On your own,5,,Private cue and retry in the shared repair block.
+13,14,s01-X13,On your own,5,,Cue at return. Repair during revision.
+14,16,s01-X14,Groups,5,,Private cue and retry in the shared repair block.
+15,16,s01-Q1,repair,5,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q2,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q3,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q4,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q5,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q6,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q7,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q8,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q9,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q10,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-Q11,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-D1,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-D2,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-D3,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P1a,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P1b,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P1c,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P2a,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P2b,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P2c,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P2d,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P2e,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P2f,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+15,16,s01-P3,repair,,,Concurrent priority groups. One shared five-minute contrast per learner.
+13,14,recommendation and first plan,Warm-up,4,,Private written feedback on recommendation and both changes. Revise for 14 minutes. Portfolio cue and revision follow in class.
+10,13,data table,On your own,,,Use station feedback to check the table before citing it.
+16,17,s01-X16,On your own,1,,Return face down with the job study materials. Read the private cue and file the revised line with the first plan.
+16,18,s02-R1 s02-R2,Warm-up,5,,First five minutes of ten. Continue for five minutes during instruction. On the short path use day 19 instead.
+16,18,unit 2 readiness retry,Teach,5,,Second five minutes of the ten-minute return. Short path day 19 during chart retrieval.
