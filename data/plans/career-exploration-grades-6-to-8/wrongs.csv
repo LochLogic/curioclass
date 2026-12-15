@@ -296,3 +296,18 @@ s06-P6,I made a clean copy without changing anything.,,,P,Look for changed reaso
 s07-R1,16 packs.,,,E,Read outstanding paper packs from two columns.
 s07-R2,Our town will grow 3.1%.,,,A,Bound a town claim from a national estimate.
 s06-X84,The job title alone.,,,N,Check for a work detail or representation finding.
+s06-P69-1,Watch the learner copy the old pattern again.,,,x,Change the pattern so copying cannot hide a gap.
+s06-P70-1,Typical entry.,,,E,Trace up from the amount to the common pay label.
+s06-P71-1,Tell me you understand.,,,G,A learner must do something that reveals how the skill was used.
+s06-P72-1,An arrow from lead to runner.,,,H,Start at the person reporting the count and end with the checker.
+s06-P73-1,All employed women.,,,E,Start at the occupation heading before following the group column.
+s06-P74-1,The rank of the worker with the most schooling.,,,H,Find the assigned work before matching the person who reports it.
+s06-P75-1,Chefs and head cooks only.,,,O,Keep the table population attached to the weekly measure.
+s06-P76-1,Chefs and head cooks.,,,E,Trace across the cook’s row before using the hourly figure.
+s06-P77-1,Opening the second inn.,,,K,Move the opportunity without moving what the worker learned.
+s06-P78-1,$64 per plate.,,,x,Divide the whole bill by twenty equal servings.
+s06-P78-2,$3.50 for the whole tray.,,,x,Keep the per-plate unit after dividing by twenty.
+s06-P79-1,All conservation scientists.,,,E,Keep entry information attached to the occupation that reported it.
+s06-P80-1,Earns a promotion.,,,L,Trace an actual attempt rather than assuming success.
+s06-P81-1,Printer paper.,,,x,Follow the added time to the people who would work it.
+s06-P82-1,Copy the same work more neatly.,,,P,Follow the comment to the decision or the support it needs.
