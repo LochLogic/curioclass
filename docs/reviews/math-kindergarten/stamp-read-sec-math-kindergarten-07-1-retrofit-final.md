@@ -1,0 +1,23 @@
+STATUS: PASS
+Line: section math-kindergarten 7.1
+
+Read in full: docs/courses/math-kindergarten/u07-1.md and all pieces in courses/math-kindergarten/u07-1/ (exit-120 to exit-122, practice-120 to practice-122, opener, teaching-pieces, construction-record, game-record, family, feedback, position-scenes, position-roster, record, teacher-key), against s07.md in full, days.csv rows 120 to 122, items.csv rows for every id used, handbacks.csv rows 119 to 123, DEFAULTS.md, ENGINES.md and the dayshape shape. The three `## Day` blocks run `explicit` in substance: a counted-tens Warm-up with fingers scanned and one 5-minute repair (K day 121, G day 122), Teach 6 to 8 plus Together 7 to 9 (15 each) with `Show: boards` and a real check-and-retry move, On your own 27 to 28 min, Exit ticket every child marks. Every part, minute and Show: line agrees with d120 to d122 (checked by script). Arithmetic holds: day 120 F3 cells 1 to 20 = 20 x 45 s + 1 = 16 min (8 + 8) plus 5 min unit 6 group; day 121 L group 2 + F3 15 + 1 = 18, then 7 min of G/H turns = 30 x 12 s + 1 = 7; day 122 F3 28 x 45 s + 1 = 22 (16 + 6). Pictures and keys checked: exit-120 rectangle 160 x 80 = square 80 + two 80-leg half-squares; exit-121 L of three 40 x 80 rectangles vs six 40 squares (three extras); exit-122 sign two squares + five triangles = 7; position panels match the six F3 relations. No FIRM.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/math-kindergarten/u07-1.md:109-110 | SOFT | engine | Day 122 names no small group from the day 121 exit during On your own; the teacher is free for 5 of the 11 centers minutes (F3 finishes in 6), so a group could run. | Day 122 centers: "In the last five minutes pull children whose day 121 exit still shows G after the Warm-up retry; match a fresh four-and-six pair with them." (same in d122:59) |
+| docs/courses/math-kindergarten/u07-1.md:67 | SOFT | one-adult | E122a's exact question is heard for 3 children on day 122 and for the rest on days 123 to 127, up to five school days after the exit, so most heard questions are a delayed re-ask with the sign re-shown. Every child still whispers, gestures and marks E122b on day 122, so I4 holds. | Note on the roster that a late question is recorded with its date and judged as a re-ask. |
+| docs/courses/math-kindergarten/u07-1.md:63 | SOFT | one-adult | While the teacher hears 28 position cells (22 min, day 122), named child work is one practice item, the 5-minute game and 5 minutes of picture revision, about 13 min for 22. | Name one further familiar paper task (for example a second strip to finish) for the F3 stretch. |
+
+Counts: 0 FIRM, 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: none
+For the layers below: none (day faults are SOFT; see days report)
+Checked / not checked:
+- Checked: plan fields 1 to 11 against UNIT-PLAN order; field 3 exits against items.csv stems and keys word for word; field 4 repair slots against days and handbacks.csv; every part's minutes and the F3 roster splits; facts (square is a rectangle; cutting a piece raises the count, not the area); safety (adult-cut large paper, no small loose joins).
+- Not checked: rendered pages in a browser; the u06 pieces named in leans_on beyond their use on day 120.
+The read found 0 FIRM. Fixed and re-checked: none
+Checks after fixes: clean (dayshape report --verbose and --plans --verbose name no day 120 to 122; lesson.py check: 0 failures for u07-1)
+
+<!-- read-hashes {"section:math-kindergarten:7.1": {"courses/math-kindergarten/u07-1/construction-record.md": "55e052109a6a1e1f", "courses/math-kindergarten/u07-1/exit-120.md": "c7fff7c60c71a8f3", "courses/math-kindergarten/u07-1/exit-121.md": "dfc549fb5c0d0dac", "courses/math-kindergarten/u07-1/exit-122.md": "13f706330b67fc41", "courses/math-kindergarten/u07-1/family.md": "ef139106104883a0", "courses/math-kindergarten/u07-1/feedback.md": "fb80bb259d55ceee", "courses/math-kindergarten/u07-1/game-record.md": "0db24c3bdca9657f", "courses/math-kindergarten/u07-1/opener.md": "035174c665e9c8fd", "courses/math-kindergarten/u07-1/position-roster.md": "ea5fe623d71c768c", "courses/math-kindergarten/u07-1/position-scenes.md": "5fd05d1c2dbc2d14", "courses/math-kindergarten/u07-1/practice-120.md": "30dbce03f9c1b3d5", "courses/math-kindergarten/u07-1/practice-121.md": "f93b1b7d837f39a1", "courses/math-kindergarten/u07-1/practice-122.md": "c8daf392d6e7149b", "courses/math-kindergarten/u07-1/record.md": "4cb764b017166c6d", "courses/math-kindergarten/u07-1/teacher-key.md": "c41821441b36c55b", "courses/math-kindergarten/u07-1/teaching-pieces.md": "5d0c053db130169f", "docs/courses/math-kindergarten/u07-1.md": "1df8475303d11dd3"}} -->

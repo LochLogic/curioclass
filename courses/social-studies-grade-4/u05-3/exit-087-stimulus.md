@@ -7,7 +7,7 @@ credit: All ours.
 ---
 # Day 87 source card
 
-Modern state outlines cross historical national-claim boundaries. Different fills mark different acquisitions. Trace the old claim lines before interpreting whole states.
+Thin gray lines are today's state outlines. The edge of each color is an older national-claim line. Different fills mark different acquisitions.
 
 ![New border overlay](exit87-overlay.png)
 

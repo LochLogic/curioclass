@@ -36,7 +36,7 @@ Only the adult handles wet apparatus; others observe and record from dry positio
 
 | Day | Minutes and parts |
 |---|---|
-| 57 | 3 Warm-up: slow change; 10 Launch: opening; 5 Together: wall and river; 15 On your own: notice and draw; 7 Share: group questions; 5 Exit ticket |
+| 57 | 3 Warm-up: seen or guessed; 10 Launch: opening; 5 Together: wall and river; 15 On your own: notice and draw; 7 Share: group questions; 5 Exit ticket |
 | 58 | 5 Warm-up: Return; 5 Teach: process records; 12 Together: follow the grain; 11 On your own: trace evidence; 7 Share: routes; 5 Exit ticket |
 | 59 | 5 Warm-up: Return; 10 Teach: erosion response; 5 Together: fresh explanation; 10 On your own: comparison planning; 5 Exit ticket; 5 Clean-up: freezer setup; 5 Clean-up: wet station |
 | 60 | 5 Warm-up: Return; 1 Teach: ruler; 4 Together: first tray turn; 20 Together: remaining tray turns; 5 On your own: compare records; 5 Exit ticket; 5 Clean-up |
