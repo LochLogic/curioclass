@@ -10,35 +10,35 @@ s01-X1,The wagon went farther.,,,C,reads arrow length as distance
 s01-X2,"North, because Thursday was north.",,,H,uses one entry as proof
 s01-X2,"South, because I like south.",,,G,a liking in place of the table
 s01-X3,Change the car and the flick. Watch if it moves.,,,D,two changes in one plan; cross out all but one
-s01-X3b,"No, once is enough.",,,H,one try taken as proof
+s01-X3b,"No, once is enough.",,,H,one try taken as proof. Check all 30 shows for yes and a second roll to compare stops. The 3 to 4 speakers are for discussion only.
 s01-X4,Two arrows the same length.,,,B,equal arrows kept for a boat that moved; equal pulls would cancel
-s01-X4b,"No, it is not moving.",,,A,still is read as no force
+s01-X4b,"No, it is not moving.",,,A,still is read as no force. Check all 30 shows for equal opposite pushes from hand and wall. The 3 to 4 speakers are for discussion only.
 s01-X5,Card 4 moves left.,,,B,two equal pushes read as a start
 s01-X5,"Nothing pushes card 4, it is still.",,,A,rest read as no force
 s01-X5,The ball with the longest arrow goes farthest.,,,C,arrow length read as distance
 s01-X6,"It is fine, the direction is different.",,,D,two changes accepted
-s01-X6b,"Nothing, it has both ways.",,,H,one try of each taken as enough
+s01-X6b,"Nothing, it has both ways.",,,H,one try of each taken as enough. Check all 30 shows for more than one try on each hand. The 3 to 4 speakers are for discussion only.
 s01-X7,Equal pushes make it move.,,,B,one result read as the rule
-s01-X7b,"Erase the 3, it must be wrong.",,,G,removes data that does not fit
+s01-X7b,"Erase the 3, it must be wrong.",,,G,removes data that does not fit. Check all 30 shows for three results kept and another trial. The 3 to 4 speakers are for discussion only.
 s01-X8,"Nothing pulls it, it is still.",,,A,rest read as no force
 s01-X8,An arrow for the rope drawn as long as the rope.,,,C,length of the rope read as strength of the pull
 s01-X9,"Toward the door, it started there.",,,E,stays with the starting side instead of the alternating order
-s01-X9b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence
+s01-X9b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence. Check all 30 shows for no and a decrease from 15 to 13. The 3 to 4 speakers are for discussion only.
 s01-X10,"Right turn, it stays where it is now.",,,E,stays with the last position
 s01-X10,"Left, I like left.",,,G,a liking in place of the record
 s01-X11,"The right side again, it stays there.",,,E,stays on a side instead of the order
-s01-X11b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence
+s01-X11b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence. Check all 30 shows for no and falling heights after 9 and 7. The 3 to 4 speakers are for discussion only.
 s01-X12,"Yes, it started on the left.",,,E,the start is taken as the pattern
-s01-X12b,"Nothing, it worked.",,,H,one trial taken as proof
+s01-X12b,"Nothing, it worked.",,,H,one trial taken as proof. Check all 30 shows for a second run compared with the first. The 3 to 4 speakers are for discussion only.
 s01-X13d,"Yes, two pushes start it.",,,B,two equal pushes read as a start
 s01-X13d,"No force is on it, it is still.",,,A,rest read as no force
-s01-X13e,"The far end, it stays there.",,,E,stays at one place instead of the order
-s01-P13-5,"Yes, the old pattern still tells us.",,,G,prediction without new observation
-s01-P13-5,The long arrow means it goes far.,,,C,arrow length read as distance
+s01-X13e,"The far end, it stays there.",,,E,stays at one place instead of the order. Check all 30 shows for two cycles leading back toward the wrist. The 3 to 4 speakers are for discussion only.
+s01-P13-5,"Yes, the old pattern still tells us.",,,G,prediction without new observation. Check all 30 shows for a possible speed or direction change and a need for fresh evidence. Discuss only after all show.
+s01-P13-5,The long arrow means it goes far.,,,C,arrow length read as distance. Check all 30 shows for a possible speed or direction change and a need for fresh evidence. Discuss only after all show.
 s01-X16c,One arrow only.,,,A,a resting book drawn with one push or none
 s01-X16c,The book moves.,,,B,two equal pushes read as a start
-s01-X16d,"Far left, because I like left.",,,G,a liking in place of the record
-s01-X16d,"Far left, it stays there.",,,E,stays at one place instead of the order
+s01-X16d,"Far left, because I like left.",,,G,a liking in place of the record. Check all 30 shows for the earlier left to middle move and a stop at middle. The 3 to 4 speakers are for discussion only.
+s01-X16d,"Far left, it stays there.",,,E,stays at one place instead of the order. Check all 30 shows for the earlier left to middle move and a stop at middle. The 3 to 4 speakers are for discussion only.
 s01-E1,Every turn written on the side it began.,,,E,no alternating order recorded
 s01-E1,A turn the child did not see is filled in to match the pattern.,,,x,"guessed data; a reading never made is left blank, not filled; no credit for that turn"
 s01-E2,It stays on the right because that is where it began.,,,E,stays with the starting side

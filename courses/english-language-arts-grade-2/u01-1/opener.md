@@ -13,7 +13,11 @@ For six days the class reads the first six chapters of *Mira's New Classroom*, a
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a short opening repair, a word or two before reading, a read-aloud of one chapter, a model, partner work and a five-minute exit. The foundations block holds a repair, work on the day's vowel patterns, a reader or a fresh passage, a 37-minute rotation of three stations (tiles, sort, reread) and a close. Cycle 1 covers closed, open and silent-e syllables, and on day 5 it ends with a 15-minute written check. Every exit is one question you read aloud; the child answers aloud, points or draws. You hear the day's rotating six, and the rest tell a partner. A child outside the six is "not yet heard", never "missed". A child may pass at any time.
+Allow 60 minutes each for Topic and Foundations. On teaching days, everyone retrieves on paper, shows a response during guided work and tries the student task alone before comparing. Scan each response and return to the line or spelling when needed. The six recorded talk or reading turns are separate from the tickets. On reading days collect a short answer or labeled sketch from each child. For a fluency ticket hear two simultaneous waves of 15 readers with listeners signaling pauses. Record peer evidence separately. After class allow 15 seconds per topic ticket and six per spelling strip. Keep passages and cards covered until their turn.
+
+Use dated tickets to regroup, including the lowest readers daily. During the oral record, hear six for two minutes each. In the separate rotation meet two groups for ten minutes each. On cycle check days use a paced 15-minute dictation, then the regular six, a 12-minute table for both needs and the first day’s six for transfer. End with an individual spelling. Each child needs a labeled strip with reusable tape and two paper alphabets. Collect flat. For a child two or more years behind, arrange intervention time outside the block.
+
+Compare the first five oral groups with the grade 1 needs record. Use these for placement only. Send the family note on day 1.
 
 ## The ideas, at an adult's level
 
