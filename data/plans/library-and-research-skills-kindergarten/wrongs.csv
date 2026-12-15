@@ -154,3 +154,6 @@ s04-P26-1,Indicates only the animal in the drawing.,,,x,Accept a point to any st
 s04-P26-2,Names a favorite animal without a change.,,,x,Accept any intended change to a step.
 s04-P24-2,Matches the drawing to a different book with no supporting detail.,,,x,Accept the source panel for the child’s own drawing. Check the saved cover and caption if unclear.
 s04-P21-3,At Our Tree.,,,D,The book title does not name the artist. Trace the bend to Lia Day.
+sC-P29-1,It has a handle.,,,F,Gives a feature instead of an action.
+sC-P30-1,Bo Lee.,,,x,Points to the writer instead of the illustrator.
+sC-P29-1,It sang.,,,G,Adds an action absent from the reading.

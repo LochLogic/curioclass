@@ -39,3 +39,9 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s04-E1,Groups: return and repair A,2,,Test the wish against the page. Give private feedback after all turns. Retry during On your own.
 25,26,s04-E2,Groups: return and repair B,1,,Second minute of B. Listen to a new contribution. Give private feedback after all turns. Retry during On your own.
 25,26,s04-E3,Groups: return and repair C and D,2,,Separate title and makers. Retrace both roles. Give private feedback after all turns. Retry during On your own.
+29,30,sC-X29-1,last tries,1,,Return to all in parallel. Revisit this move with anyone still needing it. Use only observed responses. Keep the original marks.
+29,30,sC-X29-2,last tries,1,,Return to all in parallel. Revisit this move with anyone still needing it. Use only observed responses. Keep the original marks.
+29,30,sC-X29-3,last tries,1,,Return to all in parallel. Revisit this move with anyone still needing it. Use only observed responses. Keep the original marks.
+29,30,sC-X29-4,last tries,1,,Return to all in parallel. Revisit this move with anyone still needing it. Use only observed responses. Keep the original marks.
+29,30,sC-X29-5,last tries,1,,Return to all in parallel. Revisit this move with anyone still needing it. Use only observed responses. Keep the original marks.
+29,30,sC-X29-6,last tries,1,,Return to all in parallel. Revisit this move with anyone still needing it. Use only observed responses. Keep the original marks.
