@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private plan options
+# Plan options and trade-offs
 
 Cases and classroom figures invented for practice, 2026. Date real trials separately.
 

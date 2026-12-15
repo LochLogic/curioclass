@@ -147,7 +147,7 @@ Portfolio cover,32,32 34 37 40 42 43 44 45,private folder,student,folder.md,yes 
 Making plan line,34,34 43 44 45,private folder,student,plan34.md,yes 44
 Building plan line,37,37 43 44 45,private folder,student,plan37.md,yes 44
 Moving goods plan line,40,40 43 44 45,private folder,student,plan40.md,yes 44
-Private plan options,42,42 43 44 45,private folder,student,options.md,yes 44
+Plan options and trade-offs,42,42 43 44 45,private folder,student,options.md,yes 44
 Private feedback strips,34,34 37 40 42 43 44 45,class file,student,feedback.md,no
 Look for the difference,32,32 33 36 37 39 40,class file,group,terms.md,no
 Fresh retry strips,32,32 33 34 35 36 37 38 39 40 41 42 43,class file,student,returns.md,no
