@@ -7,4 +7,12 @@ credit: ours
 ---
 # Critique strip, day 145
 
-One strip for each group with three lines: "One thing that works:", "One question:", "One idea to try:". The speaker reads their draft aloud, the group fills the strip, and the speaker answers the note before revising.
+My card and drawing
+
+One thing that works ______
+
+My reader’s question ______
+
+One idea I will try ______
+
+What I changed ______

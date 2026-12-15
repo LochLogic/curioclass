@@ -13,7 +13,7 @@ The teacher rereads the pages. Each group holds its card, finds the sentence tha
 
 - Bench: "This is why a bench under a tree is a good place to rest." (page four)
 - Bird: "A bird rests on a branch." (page five)
-- Resting child: "A cool, shady place helps them rest." (page three)
+- Resting child: "Trees give us shaded places to rest." (page three)
 
 The teacher says one unfamiliar word on purpose (shelter) so a child can ask what it means. A child may point instead of saying. A group that finds no sentence hears the page read again, once, and tries once more.
 

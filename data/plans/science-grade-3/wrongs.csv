@@ -588,7 +588,7 @@ c2-E80f,"The lagoon shrinks, so the flock is no help.",,,x,the group action on t
 c2-E80g,"Both flocks have watchers, so they are the same.",,,Q,group size and jobs are taken not to matter
 c2-X81e,The adult turns back into a baby beetle.,,,J,the adult is taken to return as its own young
 c2-X81e,"The beetle cycle looks just like the frog cycle, stage for stage.",,,K,two cycles are taken to match stage for stage
-c2-X81e,"The flock size does not matter, any geese will do.",,,Q,group size and jobs are taken not to matter
+c2-X81g,"The flock size does not matter, any geese will do.",,,Q,group size and jobs are taken not to matter
 c2-X81f,Day 14.,,,x,the hatching time was not added to the laying day; 120 plus 14
 c2-X81g,Flocks help because geese like company.,,,x,a liking in place of the counts; read how often each goose looks up
 c2-X81h,A flock keeps every goose safe.,,,P,a group is taken to guarantee every member's survival
@@ -648,3 +648,5 @@ s05-P91-4,Both went up.,,,x,retrieves the earlier evidence: Fish went up and sna
 s05-P92-4,Use as many tokens as needed.,,,x,retrieves the earlier evidence: Spend at most five tokens or leave some vine.
 s05-P93-6,The watered plot met both.,,,x,retrieves the earlier evidence: The meadow left alone met both.
 s05-P94-5,The weather strip reaches farther back.,,,x,retrieves the earlier evidence: The fossil layers reach farther back than the week of weather.
+s06-P99-5,The warning stops the gusts.,,,x,Trace the gusts still blowing outside after the pages are moved.
+s06-P99-6,The cover stops the rainstorm.,,,x,Point to the rain falling outside the cover.

@@ -22,7 +22,9 @@ No desired result is supplied during actual testing.
 
 Four-minute station: 45 seconds simultaneous paper planning; six 25-second cycles; thirty seconds fault notes;
 fifteen seconds finish. Each child pours once in the first five cycles; sixth repeats the first.
-Teacher records actual named actions on the separate action roster. No feedback or points during sitting.
+One adult observes 30 individual pours plus six repeats at 25 seconds each, 900 seconds total.
+The six groups also use 90 seconds each for planning and notes, another 540 seconds.
+Record actual named actions on the separate action roster. No feedback or points during sitting.
 Two minutes initial safety and four distributed transition minutes are outside observed turns.
 Only the active group handles. Waiting students work independently and wash at supervised nearby places afterward.
 Each child has individual goggles and nonlatex gloves. Never share goggles between station turns.

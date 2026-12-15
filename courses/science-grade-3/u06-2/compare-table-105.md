@@ -8,7 +8,7 @@ credit: ours
 
 # Wet, dry, warm and cold table (day 105)
 
-Pair: ______
+Name: ______
 
 | | Cairo | Utqiagvik |
 |---|---|---|
@@ -17,8 +17,4 @@ Pair: ______
 | Warm or cold? | | |
 | Wet or dry? (wet is 6 or more wet months of 12) | | |
 
-Comparison 1: ______ has more ______ than ______. The numbers are ______ and ______.
-
-Comparison 2: ______ has more ______ than ______. The numbers are ______ and ______.
-
-Cairo's two Januaries were ______ and ______ degrees. They are not the same. That is year to year change.
+Write both comparisons and your January finding on the student page. Then compare with a partner.

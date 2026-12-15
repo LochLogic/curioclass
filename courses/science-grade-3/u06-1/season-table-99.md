@@ -23,6 +23,6 @@ Group: ______ Season: ______
 
 Blank boxes stay blank. Do not count them as dry days.
 
-We checked with the other group for this season. We agree: yes  no
+Each of us kept tallies on our own page. We checked with the other group for this season. We agree: yes  no
 
 If we did not agree, we looked again at row ______.
