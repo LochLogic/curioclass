@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, unit 2 (days 15, 16 and 17)
 
-New cards for the return and repair parts. Say first: "These cards are made up." Print "invented for practice" in small letters on each invented card. Plain black line drawing on white, thick lines, no shading. None of these cards is used in an exit or in the day 18 packet.
+Use C, D and E in the Warm-up on their respective days. Use I and L, J or K with the small group during On your own. Read all cards aloud. Say first: "These cards are made up." Print "invented for practice" in small letters on each invented card. Plain black line drawing on white, thick lines, no shading. None of these cards is used in an exit or in the day 18 packet.
 
 ## Day 15: after day 14 (errors C, I and L)
 
