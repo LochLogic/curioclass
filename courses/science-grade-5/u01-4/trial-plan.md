@@ -28,6 +28,8 @@ Safe stop and fallback: _______________________________________
 
 How six groups provide three trials per condition: ______________
 
-My prediction: ________________________________________________
+On your own, finish the controls and stop steps.
+
+My prediction and reason: ________________________________________________
 
 Teacher safety check: _________________________________________

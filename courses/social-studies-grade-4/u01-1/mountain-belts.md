@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Each child traces two separate paper strips. Do not join the belts across the gap. Neither held physical region is shown.
+teacher_note: Check every locator mark before children trace and align both strips alone. Compare the gap and annotated difference in Partners.
 ---
 # Western mountain belts
 

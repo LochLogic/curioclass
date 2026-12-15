@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.3
 version: draft 2, not yet taught
 credit: ours
-teacher_note: No Prince Edward Island inset or category before the exit. Every trail/map point must be visible on individual copies.
+teacher_note: Display practice maps only. Check all Ontario endpoints and Yukon edits before children work alone on their slips. Keep the exit inset hidden.
 ---
 # Canada: supplied trails and records
 

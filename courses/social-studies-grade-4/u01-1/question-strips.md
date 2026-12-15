@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Cut each right-hand question apart. Supply category strips separately. Model matching, never a two-reader question.
+teacher_note: Cut one set per child. Have everyone raise a matching strip in Together. Recheck against the question before the individual sort.
 ---
 # Question strips
 
