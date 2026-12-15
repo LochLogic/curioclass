@@ -279,7 +279,7 @@ from_day,to_day,what,where,minutes,error,note
 71,72,s02-R71-purpose,Return,0,,Return with X71; each child uses the shared ten-minute repair for one priority.
 72,73,s02-X72,Return,10,,"Check how the speech responds to the scene, then independently revise the line. Use five minutes for inspection and five for the independent correction."
 72,73,Day 72 written folder responses,Return,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
-72,73,"First-branch links, ending, precision and dialogue feedback",Eligible,20,,"Use the named independent revision slot. Retain dated original, feedback and revision for D74a/b/l and D75k."
+72,73,"First-branch links, ending, precision and dialogue feedback",Eligible,20,,"Use the twenty minutes for eligible revision and folder work. Keep original, note and revision together."
 73,74,s02-X73,regrouping,10,,Inspect a different example for five minutes and independently correct for five. Use one priority per child.
 73,74,s02-X73-detail,regrouping,0,AB,Return with X73 in the same slot. Use one priority per child.
 73,74,Day 73 written folder responses,regrouping,0,,Hear six at 45 seconds each in the folder part. Read the other 24 paper responses and return written notes with the named feedback.
@@ -483,7 +483,7 @@ from_day,to_day,what,where,minutes,error,note
 57,61,Essay plan and revisions,Exchange,0,,Use the day 60 written note to revise the planned grouping independently.
 60,61,Device work record and response,Exchange,0,,"Retain the dated comment, changes and typed versions."
 40,50,Discussion turns and reflection,Formal,0,,Apply the individual written note in the next observed exchange.
-60,68,Discussion preparation and reflections,Discussion,0,,Use day 60 written feedback before the independent turns.
+60,68,Discussion preparation and reflections,Warm-up,0,,Use day 60 written feedback before the independent turns.
 44,45,s02-A44l s02-A44n-a s02-A44n-b s02-A44n-c,Return,0,,Return dated private cues only for heard components. Use the next assigned turn for correction.
 62,63,s02-A62l-a s02-A62l-b s02-A62l-c,Return,0,,Return dated private cues only for heard components. Use the next assigned turn for correction.
 39,40,s02-P39-spell1 s02-P39-spell2 s02-P39-parts s02-P39-sense,Word,0,,Return privately at the start of Word work. Give one cue and retry in the next group.
@@ -514,3 +514,15 @@ from_day,to_day,what,where,minutes,error,note
 74,75,s02-A74a s02-A74b s02-A74c-idea s02-A74c-summary s02-A74d s02-A74e-pores s02-A74e-preserve s02-A74f s02-A74g s02-A74h s02-A74i s02-A74j s02-A74k s02-A74l s02-A74m-a s02-A74m-b s02-A74m-c s02-A74g-oral,Return,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
 75,76,s02-A75a s02-A75b s02-A75c s02-A75d s02-A75e s02-A75f s02-A75g s02-A75h s02-A75i s02-A75j s02-A75k s02-A75l s02-A75m s02-A75n s02-A75o s02-A75p s02-A75q,Launch,0,,Return private component notes with the scheduled papers. Keep each revision with its first attempt.
 76,77,s02-A76a s02-A76b s02-A76c s02-A76d s02-A76e s02-A76f s02-A76g,Groups,0,,Return all seven dated notes during Response. Use the scheduled independent revision before judgment.
+63,64,s02-P63-spell1 s02-P63-spell2 s02-P63-parts s02-P63-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+64,65,s02-P64-spell1 s02-P64-spell2 s02-P64-parts s02-P64-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+65,66,s02-P65-spell1 s02-P65-spell2 s02-P65-parts s02-P65-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+66,67,s02-P66-spell1 s02-P66-spell2 s02-P66-parts s02-P66-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+67,68,s02-P67-spell1 s02-P67-spell2 s02-P67-parts s02-P67-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+68,69,s02-P68-spell1 s02-P68-spell2 s02-P68-parts s02-P68-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+69,71,s02-P69-spell1 s02-P69-spell2 s02-P69-parts s02-P69-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+71,72,s02-P71-spell1 s02-P71-spell2 s02-P71-parts s02-P71-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+72,73,s02-P72-spell1 s02-P72-spell2 s02-P72-parts s02-P72-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+73,74,s02-P73-spell1 s02-P73-spell2 s02-P73-parts s02-P73-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+74,75,s02-P74-spell1 s02-P74-spell2 s02-P74-parts s02-P74-sense,Word,0,,Return all four marks privately. Retry one priority in the scheduled group.
+75,77,s02-P75-spell1 s02-P75-spell2 s02-P75-parts s02-P75-sense,Word,5,,Return all four marks privately. Retry one priority in the scheduled group.

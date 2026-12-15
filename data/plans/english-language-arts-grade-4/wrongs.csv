@@ -648,7 +648,7 @@ s02-X66,I shared my corrected sketch. Only afterward did I check the diagram and
 s02-X66,I fixed the drawing by showing a cloud of ink pushing the octopus forward.,,,AK,Compare the invented action with the researched mechanism and replace it with a plausible action.
 s02-X67,It shoots its quills across the clearing.,,,AK,Compare the invented action with the researched mechanism and replace it with a plausible action.
 s02-X72,"Eli said, ""Did you bring lunch?""",,,AG,Make a line of speech reveal a response to an event.
-s02-X72,"Eli said, It might still be against the rock.",,,AO,Enclose the speech and place the separating comma in a model before editing.
+s02-X72,"Eli said, It might still be against the rock.",,,AO,Instructional note only on speech boundaries. Judge only feeling and relevance. This reply omits a feeling.
 s02-X74,"Before the cloud thinned, Eli looked at the open patch.",,,V,Say the intended relationship before choosing the phrase.
 s02-X74-end,"Finally, Zara left to buy a kite.",,,W,Connect the ending to the preceding explanation or encounter.
 s02-X75,All pufferfish have long spines.,,,A,Locate a detail and explain its connection to the claim.
@@ -1184,3 +1184,51 @@ s02-A74g-oral,The hagfish inflates and pushes the predator away.,,,AC,Explain th
 s02-P59-probe1,Marks er and dis.,,,H,Locate a shared root on the separate probe.
 s02-P59-probe2,It means to carry.,,,H,Give the shared root meaning independently.
 s02-A56b-list,Only the print source is listed.,,,L,List both sources in the separate two minutes. Keep the list out of practice.
+s02-P63-spell1,injectio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P63-spell2,injecte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P63-parts,rejection,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P63-sense,a set of invitations,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P64-spell1,objec,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P64-spell2,injection,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P64-parts,ejection,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P64-sense,times when someone is welcomed inside,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P65-spell1,projectil,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P65-spell2,subjecte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P65-parts,objection,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P65-sense,reasons to agree,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P66-spell1,statio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P66-spell2,vacatio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P66-parts,collectio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P66-sense,one object left behind,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P67-spell1,expressio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P67-spell2,professio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P67-parts,admissio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P67-sense,being refused entry,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P68-spell1,decisio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P68-spell2,revisio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P68-parts,explosio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P68-sense,a quiet pause,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P69-spell1,donatio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P69-spell2,impressio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P69-parts,confessio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P69-sense,a question about the future,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P71-spell1,audibl,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P71-spell2,auditio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P71-parts,inaudibl,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P71-sense,easy to hear,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P72-spell1,audi,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P72-spell2,audienc,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P72-parts,auditione,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P72-sense,watched a performance,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P73-spell1,visualizin,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P73-spell2,visit,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P73-parts,visibilit,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P73-sense,how far sound travels,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P74-spell1,revisite,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P74-spell2,viso,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P74-parts,visualize,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P74-sense,measured with a ruler,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P75-spell1,vision,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
+s02-P75-spell2,audiovisua,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
+s02-P75-parts,revisi,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
+s02-P75-sense,to leave forever,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
