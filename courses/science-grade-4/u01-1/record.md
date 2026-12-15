@@ -16,12 +16,16 @@ Keep a blank answer blank until a conference establishes what is known.
 An error letter describes a specific response, never a child.
 
 Record each exit once. Return written next steps on the hand-back day.
-Keep a dated heard roster: hear six at about 45 seconds each during work.
-Use five consecutive teaching meetings to hear thirty children; passing is allowed.
+Scan every response during guided work. Note the cue to revisit and check again.
+Choose the next small group from the tickets. Keep one repair in Warm-up.
+Use five minutes per additional repair during On your own.
+Date volunteer turns in Share or Partners. Allow up to six at 45 seconds each.
+Passing is allowed. Talk never replaces a ticket.
 Collect paper from everyone, including those not heard.
 
 Day 14: note component gaps on the original packet without recording final categories.
-Day 15: return feedback, run four five-minute desk tasks, and revise the original responses.
+Day 15: return feedback, check each station signal and guide four two-minute previews.
+Check four three-minute individual tasks, then collect the revised originals.
 After revision, record categories only in End 6 and End 7, noting content help.
 End 6 holds item 1; End 7 holds items 2 and 3.
 Leave End 1, End 2 and End 3 blank; they are the same original work.
@@ -36,7 +40,7 @@ Item 2b components: both objects' changes; evidence-supported prediction; sound;
 Use the next-unit readiness record separately: sunlit square plus sunlight cause.
 Route gaps to day 18, not the day 16 anchor.
 
-| Name | Dates heard | Passed or access used | Feedback date | Next step |
+| Name | Talk dates | Check and retry | Feedback date | Next step |
 |---|---|---|---|---|
 |  |  |  |  |  |
 |  |  |  |  |  |
