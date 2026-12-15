@@ -25,14 +25,20 @@ Paper analysis does not establish observed construction or conducting.
 Use a neutral reader, scribe, described diagram or adapted grip without supplying decisions.
 No personal water, household, illness or disaster information is requested.
 
-Every public talk turn may be passed. Hear six children at about 45 seconds each.
-Six turns take 4.5 minutes; all others submit paper evidence.
-Continue the named class list over five hearings; record who was actually heard.
-Simultaneous partner turns do not count as teacher listening.
+Keep a roster for optional talk only. Allow 45 seconds per speaker within the day's limit.
+Record only speakers heard. Everyone submits individual work, including those who pass.
+For boards use paper held up. Scan all responses, address the error and check again before release.
+Return original work privately. Use one five-minute Warm-up repair and pull later groups during On your own.
 Return every judged paper on its handbacks.csv day.
 Use the formative record's one scale: shown, shown with help, not yet seen.
 The separate assessment record uses only the unit's 32-point numerical scale.
 Finalize those scores after day 117 revisions. Missing conducting remains unfilled and total pending.
+
+## Evidence each day
+
+- 103. Together, scan every second-mark reading and unit. Count steps from zero and recheck.
+- 104. Teach, check the one changing feature on every page. Realign portions before drawing. Compare on the ticket, explain repeats in the Exit box.
+- 105. Teach, scan every cylinder reading. Trace the marked intervals and check units again.
 
 ## Science and continuity
 
