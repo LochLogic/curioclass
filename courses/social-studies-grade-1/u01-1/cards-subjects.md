@@ -29,4 +29,4 @@ Drawing style: plain black line drawing on white, thick lines, one word at the b
 
 ## How the cards are used
 
-The class does each motion twice. For the sort on day 2 the teacher reads a question, every child shows the card they think fits, and pairs say why for ten seconds. For the day 9 check each child has the same four cards.
+The class does each motion twice. For the sort on day 2 the teacher reads a question, every child shows the card they think fits, and the teacher scans all cards before continuing. Contrast place and shared work if needed. Children sort individually before explaining in pairs. For the day 9 check each child has the same four cards.

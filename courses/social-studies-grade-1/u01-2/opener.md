@@ -13,7 +13,11 @@ Three days, 3 to 5, of 30 minutes. Day 3 teaches group, member and belong with t
 
 ## How the days run
 
-Day 3: seven-minute return and repair with retrieval, seven on the words, five on families, six on the sort, five for the exit. Day 4: six, seven, six, six, five. Day 5: four, six, ten, five, five. Each exit is marked by every child; the spoken why is heard from one rotating six (the third six on day 3, the fourth on day 4, the fifth on day 5).
+Use Warm-up, Teach, Together, On your own, Partners and Exit ticket. Read all text aloud. Day 3 (5, 5, 6, 7, 3, 4 minutes) starts with everyone showing a tray rule's reason. On the family cards scan fingers for a possible benefit. Return to actions if looks dominate. Day 4 (4, 6, 5, 9, 2, 4) checks the reason for waiting and the result of returning equipment. Revisit the swimmer or bin. Day 5 (4, 5, 5, 7, 5, 4) compares pool and class rules. Scan purpose cards and act out a mismatch before retrying.
+
+Each child sorts their own cards and draws evidence before comparing in pairs. Return exits next day. Use the Warm-up for one widespread miss. Use individual work time for smaller groups, including the day 4 doorway repair. Sample the third, fourth and fifth sets of six during partner practice on successive days.
+
+Both exit prompts go to everyone. Give the mark first. Then each child prepares a private spoken answer and shows the idea with hands or a picture. Partners take turns in two waves. Scan everyone in each wave. Accept an aid or private response. Record visible evidence apart from words heard. After class allow five minutes for 30 cards at ten seconds each.
 
 ## The ideas, at an adult's level
 
@@ -35,7 +39,7 @@ All five family cards are invented. Say aloud: "Families come in many kinds. The
 
 ## Supplies
 
-The group cards, five family cards, eight belonging cards and three mats, the pool deck picture and rule and purpose cards, class rule strips, six matching strip sets for the table groups, the printed exit cards.
+The group cards, five family cards, eight belonging cards and three mats, the pool deck picture and rule and purpose cards, class rule strips, a strip set per child and a wall set, the printed exit cards.
 
 ## A room with nothing
 

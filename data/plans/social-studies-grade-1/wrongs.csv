@@ -470,3 +470,27 @@ sc2-X96a,It is a tiny flag at the cove.,,,M,"the mark taken as the thing itself,
 sc2-X96a,Circles another mark because it looks like a ramp.,,,M,"a symbol guessed, key skipped"
 sc2-X96b,I think the lamp helps boats.,,,V,a claim with no evidence from the card
 sc2-X96b,Circles the lamp is yellow.,,,x,a detail that does not back the claim; trace from the claim to the card
+s01-P1-1,Big for every card.,,,G,misses the smaller fact to find
+s01-P1-2,There is glue.,,,A,states a detail without asking
+s01-P2-1,Stands for all three.,,,A,treats the statement as a question
+s01-P2-2,Chooses geography for last year just because it says corner.,,,F,uses a place word instead of the idea
+s01-P3-1,Their hats match.,,,D,uses appearance instead of shared activity
+s01-P4-1,Shows only their hats.,,,D,relies on matching clothes
+s01-P4-2,The coach said so.,,,B,gives an order without its purpose
+s01-P5-1,Points to the teacher giving the order.,,,B,takes the order for its reason
+s01-P5-2,Shares markers because the teacher says.,,,B,gives only a command
+s01-P6-1,Nothing changes as long as Mara gives orders.,,,C,overlooks a contribution
+s01-P7-1,Mara can just tell the order.,,,C,overlooks the seed planter
+s01-P7-2,Only the librarian matters.,,,C,ignores the other members
+s01-P8-1,Only the person in charge helps.,,,C,leaves out the tape holder
+s01-P8-2,Shows only the helper badge.,,,H,offers a title without a duty
+s01-P8-3,I am the lid closer.,,,H,names the role without its effect
+s01-P10-1,Ducks swim.,,,A,selects the statement
+s01-P10-2,Because someone said.,,,B,repeats the command
+s01-P10-3,The flag is all they need.,,,C,omits the other roles
+s01-P10-4,Marks matching hats.,,,D,relies on looks
+s01-P10-5,I like the park.,,,E,offers a preference
+s01-P10-6,Points to the school alone.,,,F,gives only a place
+s01-P10-7,Is the box nice?,,,G,gives no needed fact
+s01-P10-8,The lights helper has a badge.,,,H,gives only a title
+s01-P10-9,Leaves drawings loose in the breeze.,,,I,chooses a rule at odds with the aim
