@@ -21,7 +21,7 @@ One set a table of five. Plain line drawings of invented workers, one card each.
 
 ## How they are used
 
-Each child places a card in a hoop, says what the worker does and who it helps (the sixth and seventh cards are done together). Say: "Home or not home is only where it happens. Paid or not paid is a different question." Cards 1 and 2 are work that is usually not paid; card 3 is work at home that is paid; both are in the same hoop.
+Read the seven pictures in order. Children move dots between a house and a place away on their own pages. Scan each choice before putting the card in a hoop. If pay decides the hoop, contrast cooking with painting and try again. Say: "Home or not home is only where it happens. Paid or not paid is a different question." In these stories nobody pays the workers on cards 1 and 2; card 3 is work at home that is paid; both are in the same hoop.
 
 ## Teacher key
 

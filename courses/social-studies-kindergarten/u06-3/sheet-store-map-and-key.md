@@ -20,7 +20,9 @@ A large floor-plan map of the class store on chart paper, seen from above: six t
 
 ## How it is used
 
-Day 57: each table puts its shelf symbol on the map and in the key. On day 59 the key is blank again; children draw one symbol and say what it stands for. The day 26 map and key from earlier in the year is shown once ("Find a symbol. What does this picture stand for?"); if that map is missing, redraw a key.
+On day 57 review a saved day 26 symbol and what it stands for. Redraw a missing key. Model square and drawing. Give each child an outline map of the same room and the six symbol and picture pairs. Point to a shelf. Everyone dots its picture. Scan and trace any mismatch. Each child then adds a symbol to the map and draws the matching key picture. The trade table can practice pricing a drawing. It never posts a price. Partners check and post the map and tags.
+
+On day 58 have each child dot the shelf location before the store opens. Check against the actual shelf and update the map. Folded paper is a service when the buyer pays for folding. From day 59 on keep only a blank key and outline map.
 
 ## Teacher key
 

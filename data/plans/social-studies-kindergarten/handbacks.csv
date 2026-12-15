@@ -96,23 +96,23 @@ from_day,to_day,what,where,minutes,error,note
 50,51,symbol items 5 to 10,Groups,2,C,"component move: symbol (C, D, E, J, K, L, N); a group of many splits into two moves"
 50,51,tradition items 11 and 12,Groups,2,F,"component move: tradition (F, M, O)"
 50,51,unheard parts from day 50,Fresh turns,10,,"Finish twelve full observation turns before reteaching, 12 x 50 seconds. Keep missing parts blank."
-12,52,Our Jobs Chart (R52),Hook,1,,retrieval: one row of the unit 2 chart inside the hook; never edited
-52,53,s06-X52a and s06-X52b,Reopen,2,A,the pretend cafe cook beside the home cook; the same 4 minutes repair I as a paid and not paid grid if many missed
-37,53,washing chart (R53),Reopen,2,,"retrieval: what changed, what stayed, which clue helps; if many missed A the 4 minutes are the repair and the chart moves into Then and now"
-53,54,s06-X53a to s06-X53d,Reopen,3,B,"a tool-only label beside know, do and use on a new worker; 4 minutes if many missed"
-54,55,s06-X54a and s06-X54b,Reopen,3,C,one snow card and one sun card sorted into need and want; repairs C and J together
-55,56,s06-X55a and s06-X55b,Reopen,2,D,"I like it beside only enough for one, so I choose this because ...; 4 minutes if many missed"
-56,57,s06-X56a to s06-X56c,Reopen,3,F,"an object card beside the action done for someone, then a chain on a new worker; repairs F and G in one slot; 4 minutes if many missed"
-26,57,day 26 map and key (R57),Reopen,2,,"retrieval: find a symbol, what does this picture stand for; redraw a key if the map is missing; 1 minute if many missed F and G"
-57,58,s06-X57a to s06-X57c,Reopen,3,E,who pays and who is paid in a new exchange by pairs; repairs E and F in one slot
-58,59,s06-X58a and s06-X58b,Reopen,3,D,"I like it beside the limit on a new pair, with K a swap that stops when one child says no; Our Store Record is pointed to inside the same 3 minutes (R59)"
-58,60,revised roster tries from day 58,Fresh tasks,0,,"heard on the child's roster turn on 58; items s06-E1 to s06-E3, s06-E11, s06-E12, s06-E19 and s06-E20 are scored only from the revised try; no extra minutes"
-59,60,revised roster tries from day 59,Fresh tasks,0,,heard on the child's roster turn on 59; only the revised try is scored; no extra minutes
-60,61,day 60 record by part,Reconnect,2,,"one cell per child, privately; the record by part, never by child, said aloud"
-60,61,"Work: items s06-E1 to s06-E7, s06-E19 and s06-E20",Three groups,2,A,"component move: Work (A, I, B, H)"
-60,61,Choice: items s06-E8 to s06-E12,Three groups,2,C,"component move: Choice (C, J, D)"
-60,61,Exchange: items s06-E13 to s06-E18,Three groups,2,E,"component move: Exchange (E, K, F, G)"
-60,61,fresh try for the part missed (s06-X61a to s06-X61l),Fresh tries,10,,one fresh card per part with a not yet seen cell; unheard parts stay not yet seen in the year-end record
+12,52,Our Jobs Chart (R52),warm-up,1,,Recall the day 12 door row during the Warm-up. Leave the chart intact.
+52,53,s06-X52a and s06-X52b,warm-up,2,A,Compare cooks. Include the paid and unpaid grid for A and I within four minutes if many missed.
+37,53,washing chart (R53),warm-up,2,,Review change and continuity. Move washing to Partners in place of the farm strip when the grid takes the Warm-up.
+53,54,s06-X53a to s06-X53d,warm-up,3,B,"Tool label against knowledge, action and tool. Use four minutes if many missed. Return the change strip too."
+54,55,s06-X54a and s06-X54b,warm-up,3,C,Compare snow and sun for C and J. Use four minutes with scarf and mat if many missed.
+55,56,s06-X55a and s06-X55b,warm-up,2,D,Contrast liking with room for one. Use three minutes including a new pair if many missed.
+56,57,s06-X56a to s06-X56c,warm-up,3,F,"Sweater, sewing and the earnings chain for F and G. Use four minutes if many missed."
+26,57,day 26 map and key (R57),warm-up,2,,Match a symbol to its place. Redraw a missing key. Allow one minute if many missed F and G.
+57,58,s06-X57a to s06-X57c,warm-up,3,E,All show payer and seller in the paper cat sale and distinguish folding from the object.
+58,59,s06-X58a and s06-X58b,warm-up,3,D,D and K together. Signal the limit and stop a refused swap. Point to a sale.
+58,60,revised roster tries from day 58,Fresh tasks,0,,"Score only the revised claim, source and supporting detail after written feedback read aloud in the turn. Items s06-E19, s06-E20 and s06-E20b."
+59,60,revised roster tries from day 59,Fresh tasks,0,,"Score only the revised claim, source and supporting detail after written feedback read aloud in the turn. Items s06-E19, s06-E20 and s06-E20b."
+60,61,day 60 record by part,Return and sort,2,,Private cell and matching picture action after the remaining observation turns.
+60,61,"Work: items s06-E1 to s06-E7, s06-E19 and s06-E20",Groups,2,A,"component move: Work (A, I, B, H)"
+60,61,Choice: items s06-E8 to s06-E12,Groups,2,C,"component move: Choice (C, J, D)"
+60,61,Exchange: items s06-E13 to s06-E18,Groups,2,E,"component move: Exchange (E, K, F, G)"
+60,61,fresh try for the part missed (s06-X61a to s06-X61l),On your own,8,,One parallel response per child. Pair s06-X61k with s06-X61m. Check responses in the three-minute exit.
 31,33,day 31 record by part,Reconnect,1,,"one cell per child, privately; the record by part, never by child, said aloud"
 32,33,day 32 record by part,Reconnect,1,,"one cell per child, privately"
 32,33,"Words: items sc1-E4, sc1-E4b, sc1-E5 and sc1-E5b",Three groups,2,E,"component move: Words (E, F)"
@@ -156,3 +156,6 @@ from_day,to_day,what,where,minutes,error,note
 48,49,s05-P48-3,Partners,11,,Read comparison feedback before the new oral try. Thirty turns of 21 seconds within eleven minutes.
 48,50,s05-P48-4 s05-P48-5 s05-P48-6,Long route only,7,,Missing symbol components and extra communication slots only.
 49,51,s05-X49a s05-X49b s05-X49c,Groups,0,,Use comparison notes within the tradition move after the observation.
+59,61,s06-X59a,Groups,0,B,Route tool-only answers and circular reasons to the existing Work move after the check.
+60,61,Remaining twelve observation turns,Fresh turns,10,,"Twelve turns of fifty seconds on items 2 to 6, before coaching."
+60,61,Private fresh response and Bello scene,Exit ticket,3,,Brief individual check of all thirty followed by the simultaneous response to s06-X61l.

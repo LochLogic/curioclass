@@ -9,11 +9,11 @@ credit: ours
 
 ## Price tags
 
-Five tags, one for each price. Dots and a numeral: one dot and 1, two dots and 2, up to five dots and 5. A group of dots is counted aloud by touching. Children lay a tag by counting tokens beside the item.
+Five tags, one for each price. Dots and a numeral: one dot and 1, two dots and 2, up to five dots and 5. A group of dots is counted aloud by touching. On day 57 give each child a set of tags. For the guided check hold up three tokens. Scan each tag and recount by touching. Each child then counts the station price with the tokens provided.
 
 ## Tokens and envelopes
 
-150 paper tokens, each worth one, the same plain circle on both sides with no printed coins or bills and no number. Each child has five in an envelope with their name. The teacher holds a bank envelope. At the end of day 58 every token goes back to the bank except one saved in the envelope.
+150 paper tokens, each worth one, the same plain circle on both sides with no printed coins or bills and no number. Each child has five in an envelope with their name. The teacher holds a bank envelope. At the end of day 58 return tokens to the bank except one per saver. Put a one-token sticker and a collection cup at each saver's place for day 59. Exchange simultaneously and return the stickers after the turn.
 
 ## Rules read aloud before the store
 
@@ -21,4 +21,4 @@ A child may say no. Return everything. Saving is fine. A trade needs both childr
 
 ## Teacher key
 
-Counting by touching: five dots, five touches, five tokens. Any token count above five is not possible; a price of five uses the whole envelope.
+Counting by touching: five dots, five touches, five tokens. A five-token price uses the whole starting supply. Keep sale receipts apart from spending tokens.
