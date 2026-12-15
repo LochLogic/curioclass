@@ -184,3 +184,37 @@ sC-P47-5,It covers every shop in town.,,,A,Use the narrower survey area.
 sC-P47-6,20%,26/(39+91)*100,20,B,Subtract the refund from the sign cost and keep the original budget.
 sC-P47-7,"Ribbons 59, badges 53.",,,C,Update only the named row before sorting.
 sC-P47-8,Think again.,,,D,Tie the review to an event and new information.
+s04-X48,Automation because the building has equipment.,,,Q,"File a sourced shift under the branch identified by the growing task. Avoid cuttings, isolated task-plus-schedule prompts and a labeled greenhouse map."
+s04-X48,"Evenings, no record needed.",,,R,"File a sourced shift under the branch identified by the growing task. Avoid cuttings, isolated task-plus-schedule prompts and a labeled greenhouse map."
+s04-X49,Load the bags by phone.,,,K,Supply a workable arrival route with its condition. Avoid advance reservations and a single worker's trip in practice.
+s04-X50,All through 49 because the guide allows it.,,,E,Intersect an allowed interval with a deadline on a numbered calendar. Avoid circling dates or finding a last possible day in practice.
+s04-X51,Initial training covers everything forever.,,,L,Infer a comparison skill for an unfamiliar recording problem. Avoid sound examples or asking for a missing skill from a single inspection.
+s04-X52,Just keep trying.,,,N,Explain the use of a resource for a given diagnostic step. Avoid sorting faults and filling a blank helper slot.
+s04-X53,44 kWh and $44.,186-142,44,G,Report two labeled differences from planned and actual use within one month. No budget versus actual energy or paired subtraction notice in practice.
+s04-X54,A ticket seller sells seats.,,,I,Generate one job and action for a supplied access problem. Avoid blocked paths and completing a single need with a missing job.
+s04-X55,Our town may lose 8% from 2027 to 2037.,,,A,"Edit a definite local prediction into a dated national estimate. Avoid headline editing, meter work and sentence correction on outlook cards."
+s04-X55,US meter repair jobs will certainly fall 8% from 2027 to 2037.,,,H,"Edit a definite local prediction into a dated national estimate. Avoid headline editing, meter work and sentence correction on outlook cards."
+s04-X56,The records say so.,,,R,"Replace only the cause of a given action by distinguishing unmet demand from seats offered. Avoid editing vague sample reasons, capacity data or a model that fills a missing cause."
+s04-Q1,Beets will mature in 30 days.,,,E,Defend a full order on marked spots.
+s04-Q2a,April costs more because it uses more.,,,F,Fill a two-rate savings record.
+s04-Q2a,Save $30.,120/4,30,G,Fill a two-rate savings record.
+s04-Q2b,Find a lower price per kWh.,,,P,Suggest a school action.
+s04-Q3a,Both jobs will certainly grow by 5.4%.,,,H,Compare two signed forecasts.
+s04-Q3b,This is our town’s estimate.,,,A,Limit a town prediction from the forecast sheet.
+s04-Q3b,The national result is certain.,,,H,Limit a town prediction from the forecast sheet.
+s04-Q3c,Outlooks have no place in planning.,,,M,Advise from one trend.
+s04-Q4,Payroll clerks test water for drinking.,,,I,Build two complete chains.
+s04-Q5,The hires caused demand to fall.,,,J,Explain a possible influence on monthly hires.
+s04-Q6,Eli can do all 75 jobs from home.,,,K,Complete three access rows for Eli.
+s04-Q7,Gauge training finishes the learning.,,,L,Justify learning from two scenes.
+s04-Q8a,Ren should sell tickets to collect samples.,,,I,Change a step for an interest.
+s04-Q8b,The outlook cannot affect plans.,,,M,Change a different step for a forecast.
+s04-P1a,Sow May 7 for May 28. Three weeks suffice.,,,E,Review the planting decision if chosen.
+s04-P1b,60 kWh saves $60.,,,G,Review the utilities decision if chosen.
+s04-P2,Only an outlook line with no cluster changes.,,,O,Review the three revised private plan lines.
+s04-P3,The system logs readings. Just try harder.,,,N,Review the revised Dana attachment.
+s05-R1,7 bookings.,7,7,E,Read one service and month.
+s05-R2,Our town today.,,,A,Give supported coverage.
+s04-P2a,Only the outlook matters. Skip Agriculture.,,,O,Check how a farming finding supports this field choice. Leave the change itself to P2.
+s04-P2b,Only the outlook matters. Skip Energy.,,,O,Check how an energy or resource finding supports this field choice. Leave the change itself to P2.
+s04-X58,I marked only the title.,,,R,Accept any relevant figure tied to the student’s own action. Follow earlier errors once.

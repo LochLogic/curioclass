@@ -150,3 +150,33 @@ from_day,to_day,what,where,minutes,error,note
 47,48,sC-X47,On your own,1,,Private return during the job study. File the revision with its earlier line. Keep readiness for the second meeting.
 47,49,s04-R1,On your own,5,,Shared ten minutes for both models and fresh rows. Day 50 on either shorter path.
 47,49,s04-R2,On your own,5,,Shared ten minutes for both models and fresh rows. Day 50 on either shorter path.
+48,49,s04-X48,Warm-up,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+49,50,s04-X49,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+50,51,s04-X50,Warm-up,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+51,52,s04-X51,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+52,53,s04-X52,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+53,54,s04-X53,Warm-up,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+54,55,s04-X54,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+55,56,s04-X55,On your own,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+56,58,s04-X56,repair,5,,"Private cue, contrast, retry and check. See section 4.1 field 8 for folded returns."
+57,58,s04-Q1,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q2a,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q2b,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q3a,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q3b,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q3c,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q4,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q5,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q6,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q7,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q8a,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-Q8b,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-P1a,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-P1b,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-P2,repair,0,,Shared priority repair in four parallel groups.
+57,58,s04-P3,repair,0,,Shared priority repair in four parallel groups.
+58,60,s05-R1,On your own,5,,Day 62 on the 66-session path. Share ten minutes.
+58,60,s05-R2,On your own,5,,Day 62 on the 66-session path. Share ten minutes.
+57,58,s04-P2a,repair,0,,Shared group repair.
+57,58,s04-P2b,repair,0,,Shared group repair.
+58,59,s04-X58,On your own,1,,Private filing cue.
