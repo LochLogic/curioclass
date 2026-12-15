@@ -43,4 +43,4 @@ Plain black line drawing on white, thick lines, no shading, no printed words. Ea
 
 ## For the teacher
 
-Read each card and ask what belonging gives: help, friendship or shared work. Any answer tied to what the picture shows meets. If a child tells about their own family, thank the child and say, "That is a family too," and move on. Do not ask follow-up questions about home.
+Model the first two. On cards 3 to 5 withhold suggested answers. Scan all fingers for help (one), friendship (two) or shared work (three). Point back to actions and retry if needed. Any answer tied to what the picture shows meets. If a child tells about their own family, thank the child and say, "That is a family too," and move on. Do not ask follow-up questions about home.
