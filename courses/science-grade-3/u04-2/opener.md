@@ -14,7 +14,7 @@ Five days, 64 to 68. The big question is: "Which differences matter, and do they
 
 ## How the days run
 
-Each day is 45 minutes. Days 65 and 66 end with the 5-minute weather record. Day 65 is a hands-on search at tables, seated, with no racing. Nobody plays prey. The adult checks cloth allergies and clears tables the day before. Every child may pass in public talk. The teacher hears the rotating six at each exit.
+Each day is 45 minutes. On teaching days start with a mark from memory. Check every response sheet and repeat a missed link before release. Meet the last exit group during independent work. Hold the ticket until the end. Everyone answers on paper. Unclip the Exit box only at the exit and collect it with the ticket. Allow passes in public talk. On day 64 scan the hare counts before pairs sort. On day 65 check each prediction before the seated search. Check cloth allergies and clear tables the day before. Stop if symptoms appear. Nobody races or plays prey. On day 66 teach from actual counts, check predictions before revealing trials and label supplied totals as invented. Days 65 and 66 include five weather minutes before independent work. On days 67 and 68 check the leaf counts and the separate arrows for choice and young.
 
 ## The ideas, at an adult's level
 
@@ -24,7 +24,7 @@ Each day is 45 minutes. Days 65 and 66 end with the 5-minute weather record. Day
 - **The paper search models being seen, not living.** Paper is not alive. One class trial does not show how real animals do.
 - **A mate record and a young record are two observations.** A pair forming is not a chick hatching.
 - **Thorn evidence shows protection.** It does not show that thorn size is inherited.
-- **Scoring item V.** Four points: root and survival with the counts, plume and mates with the counts, young with the counts from the separate record, and model arrows that do not promise success.
+- **Item V.** Score only the fresh day 75 case. On the draft and revision look for root and survival with the counts, plume and mates with the counts, young with the counts from the separate record, and model arrows that do not promise success.
 
 ## The errors, in plain words
 

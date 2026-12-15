@@ -14,7 +14,7 @@ Five days, 74 to 78. The big question is the unit's: "Why do some living things 
 
 ## How the days run
 
-Each day is 45 minutes. Days 74, 77 and 78 hold the 5-minute weather record. There is no feedback and no reteaching on days 75 to 77. The scored work is the fresh check-day work: the item V, G and H fresh cards, 12 points across three items. The revised earlier items V, G and H are marked beside the score as repair evidence, not the score. Feedback is a look-for checklist, four ticks and one question stamp, about 1 minute a child. Day 78 hands back the checklists; the scored papers come back on day 81, in its Return of feedback. Every child may pass in public talk.
+Each day is 45 minutes. Unclip the Exit box with the ticket on day 74. Every child answers both parts on day 74 and the fresh ticket on day 78. There is no feedback or repair on check days. Return checklists on day 78 and scored papers on day 81. On day 74 scan each model label before children write evidence cards and revise item V. Keep the model for copying. On day 76 allow five individual reasons at 45 seconds plus 15 seconds to switch, six times. Record any written accommodation separately. Day 78 starts with a visible sort by feedback. Begin with the largest group. Visit all four groups once, six minutes apiece, while each writer makes an individual repair. The fresh sand lizard explanation goes back at the door on day 79.
 
 ## The ideas, at an adult's level
 
@@ -26,7 +26,7 @@ Each day is 45 minutes. Days 74, 77 and 78 hold the 5-minute weather record. The
 
 ## The errors, in plain words
 
-All seven letters can show on day 78. Each repair is one six-minute group on day 78. No repair is run on days 75 to 77.
+All seven letters can show on day 78. Use one group for A, one for B, one for C through E and one for F and G. No repair is run on days 75 to 77.
 
 ## Supplies for the section
 

@@ -14,7 +14,7 @@ and the place has ______,
 
 so ______.
 
-Write three claims, one for each outcome:
+Write three claims alone, one for each outcome:
 
 - Does well: ______
 - Does poorly: ______

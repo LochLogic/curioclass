@@ -14,7 +14,7 @@ Five days, 69 to 73. The big question is: "What does a kind need, and what does 
 
 ## How the days run
 
-Each day is 45 minutes. Days 69, 70 and 73 end with the 5-minute weather record. On day 73 the adult prechecks the route, the weather, allergies and boundaries the day before. The class stays in sight and touches no living thing or water. Hands are cleaned at the door with fragrance-free wipes, one tub for each table. Every child may pass in public talk. The teacher hears the rotating six at each exit.
+Each day is 45 minutes. On teaching days start with a mark from memory. Check every response sheet and repeat a missed link before release. Meet the last exit group during independent work. Hold the ticket until the end. Everyone answers on paper. Unclip the Exit box only at the exit and collect it with the ticket. Allow passes in public talk. Check the hare columns, outcome evidence, cactus claim, sample condition and field plan in order across days 69 to 73. Days 69, 70 and 73 include five weather minutes before independent work. Precheck access, route, weather, allergies, nests, staffing and boundaries on day 72. Recheck before leaving. Require closed shoes, adults front and rear and everyone in sight. Touch no organisms or water. Wipe hands at the door. Use local photographs if needed.
 
 ## The ideas, at an adult's level
 
@@ -25,7 +25,7 @@ Each day is 45 minutes. Days 69, 70 and 73 end with the 5-minute weather record.
 - **A bull musk ox with little fat left has a greater risk.** It is not certain to die. Do not call all musk oxen poor survivors.
 - **Dormancy is not poor survival.** The wood frog is a separate forest and wetland comparison. Part of its body water freezes and it thaws in spring.
 - **The inventory is evidence of needs and conditions.** It is not a species list.
-- **Scoring item H.** Four points: a thriving judgment from evidence, a poor-survival judgment, an inability-to-remain judgment, and arrows that explain each need and condition link.
+- **Item H.** Score only the fresh day 77 case. On the draft and revision look for a thriving judgment from evidence, a poor-survival judgment, an inability-to-remain judgment, and arrows that explain each need and condition link.
 
 ## The errors, in plain words
 

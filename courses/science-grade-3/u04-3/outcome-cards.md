@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Read aloud. Pairs sort the first three cards by outcome. The outcomes are: does well, does poorly, cannot stay. The fourth card is read and discussed.
+Show your hare evidence. Sort the first three cards with a partner. The outcomes are: does well, does poorly, cannot stay. The fourth card is read and discussed.
 
 ## Hare card
 
