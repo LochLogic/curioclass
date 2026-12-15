@@ -4,36 +4,36 @@ course: english-language-arts-grade-4
 unit: 1.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Print only today’s box on the student page. Keep it covered until spelling is collected.
+teacher_note: Give each child only today’s word box after collecting spelling. Save both slips separately from the reading task.
 ---
 # Word parts and meaning
 
-## Day 14. Exit box
+## Day 14. Word box
 
-Mark the syllables in carpenter.
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P14-parts -->
+Mark the syllables in carpenter.<br>
+carpenter<br>
+<!-- item: s01-P14-sense -->
+What does a carpenter do?<br>
+____________________________________________</p>
 
-carpenter
+## Day 15. Word box
 
-What does a carpenter do?
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P15-parts -->
+Divide barnacle into syllables.<br>
+barnacle<br>
+<!-- item: s01-P15-sense -->
+What is a barnacle?<br>
+____________________________________________</p>
 
-____________________________________________
+## Day 16. Word box
 
-## Day 15. Exit box
-
-Divide barnacle into syllables.
-
-barnacle
-
-What is a barnacle?
-
-____________________________________________
-
-## Day 16. Exit box
-
-Show the parts of education.
-
-education
-
-Explain what education means.
-
-____________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P16-parts -->
+Show the parts of education.<br>
+education<br>
+<!-- item: s01-P16-sense -->
+Explain what education means.<br>
+____________________________________________</p>

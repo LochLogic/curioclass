@@ -4,46 +4,46 @@ course: english-language-arts-grade-4
 unit: 1.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Print only today’s box on the student page. Keep it covered until spelling is collected.
+teacher_note: Give each child only today’s word box after collecting spelling. Save both slips separately from the reading task.
 ---
 # Word parts and meaning
 
-## Day 5. Exit box
+## Day 5. Word box
 
-Mark each syllable in elephant.
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P5-parts -->
+Mark each syllable in elephant.<br>
+elephant<br>
+<!-- item: s01-P5-sense -->
+What is an elephant?<br>
+____________________________________________</p>
 
-elephant
+## Day 6. Word box
 
-What is an elephant?
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P6-parts -->
+Split moonlight.<br>
+moonlight<br>
+<!-- item: s01-P6-sense -->
+What does moonlight mean?<br>
+____________________________________________</p>
 
-____________________________________________
+## Day 7. Word box
 
-## Day 6. Exit box
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P7-parts -->
+Show the parts of playground.<br>
+playground<br>
+<!-- item: s01-P7-sense -->
+What place does the word name?<br>
+____________________________________________</p>
 
-Split moonlight.
+## Day 8. Word box
 
-moonlight
-
-What does moonlight mean?
-
-____________________________________________
-
-## Day 7. Exit box
-
-Show the parts of playground.
-
-playground
-
-What place does the word name?
-
-____________________________________________
-
-## Day 8. Exit box
-
-Divide beehive.
-
-beehive
-
-Explain the word in your own words.
-
-____________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P8-parts -->
+Divide beehive.<br>
+beehive<br>
+<!-- item: s01-P8-sense -->
+Explain the word in your own words.<br>
+____________________________________________</p>

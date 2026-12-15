@@ -4,36 +4,36 @@ course: english-language-arts-grade-4
 unit: 1.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Print only today’s box on the student page. Keep it covered until spelling is collected.
+teacher_note: Give each child only today’s word box after collecting spelling. Save both slips separately from the reading task.
 ---
 # Word parts and meaning
 
-## Day 10. Exit box
+## Day 10. Word box
 
-Mark the syllables in dreamer.
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P10-parts -->
+Mark the syllables in dreamer.<br>
+dreamer<br>
+<!-- item: s01-P10-sense -->
+Who is a dreamer?<br>
+____________________________________________</p>
 
-dreamer
+## Day 11. Word box
 
-Who is a dreamer?
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P11-parts -->
+Split turtle into syllables.<br>
+turtle<br>
+<!-- item: s01-P11-sense -->
+What does turtle name?<br>
+____________________________________________</p>
 
-____________________________________________
+## Day 12. Word box
 
-## Day 11. Exit box
-
-Split turtle into syllables.
-
-turtle
-
-What does turtle name?
-
-____________________________________________
-
-## Day 12. Exit box
-
-Show where garlic divides.
-
-garlic
-
-Give its meaning.
-
-____________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P12-parts -->
+Show where garlic divides.<br>
+garlic<br>
+<!-- item: s01-P12-sense -->
+Give its meaning.<br>
+____________________________________________</p>

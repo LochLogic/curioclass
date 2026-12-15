@@ -4,7 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Cut apart before use. Give numbered practice lines alone, then spelling lines alone. After collection issue only today’s two questions in place of the student Exit box.
+teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dictate the two Ticket words from the private skills key. Collect spelling before giving today’s word box. Save both slips. Keep other days covered.
 ---
 # Word work
 
@@ -16,58 +16,92 @@ teacher_note: Cut apart before use. Give numbered practice lines alone, then spe
 
 3. _________________________________________
 
-## Spelling
+## Day 18. Spelling
 
-1. ____________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P18-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P18-spell2 -->
+2. ____________________</p>
 
-2. ____________________
+## Day 18. Word box
 
-## Day 18
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P18-parts -->
+Split equality where its syllables meet.<br>
+equality<br>
+<!-- item: s01-P18-sense -->
+What does equality mean?<br>
+____________________________________________</p>
 
-Split equality where its syllables meet.
+## Day 19. Spelling
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P19-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P19-spell2 -->
+2. ____________________</p>
 
-What does equality mean?
+## Day 19. Word box
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P19-parts -->
+Show where each syllable of communicate ends.<br>
+communicate<br>
+<!-- item: s01-P19-sense -->
+How can people communicate?<br>
+____________________________________________</p>
 
-## Day 19
+## Day 20. Spelling
 
-Show where each syllable of communicate ends.
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P20-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P20-spell2 -->
+2. ____________________</p>
 
-_________________________________________
+## Day 20. Word box
 
-How can people communicate?
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P20-parts -->
+Divide undercover into syllables.<br>
+undercover<br>
+<!-- item: s01-P20-sense -->
+What does undercover mean here?<br>
+____________________________________________</p>
 
-_________________________________________
+## Day 21. Spelling
 
-## Day 20
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P21-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P21-spell2 -->
+2. ____________________</p>
 
-Divide undercover into syllables.
+## Day 21. Word box
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P21-parts -->
+Show the spoken parts of alive.<br>
+alive<br>
+<!-- item: s01-P21-sense -->
+What does alive mean?<br>
+____________________________________________</p>
 
-What does undercover mean here?
+## Day 22. Spelling
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P22-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P22-spell2 -->
+2. ____________________</p>
 
-## Day 21
+## Day 22. Word box
 
-Show the spoken parts of alive.
-
-_________________________________________
-
-What does alive mean?
-
-_________________________________________
-
-## Day 22
-
-Mark the syllables in arena.
-
-_________________________________________
-
-What happens in an arena?
-
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P22-parts -->
+Mark the syllables in arena.<br>
+arena<br>
+<!-- item: s01-P22-sense -->
+What happens in an arena?<br>
+____________________________________________</p>

@@ -4,7 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Cut apart before use. Give numbered practice lines alone, then spelling lines alone. After collection issue only today’s two questions in place of the student Exit box.
+teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dictate the two Ticket words from the private skills key. Collect spelling before giving today’s word box. Save both slips. Keep other days covered.
 ---
 # Word work
 
@@ -16,28 +16,38 @@ teacher_note: Cut apart before use. Give numbered practice lines alone, then spe
 
 3. _________________________________________
 
-## Spelling
+## Day 33. Spelling
 
-1. ____________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P33-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P33-spell2 -->
+2. ____________________</p>
 
-2. ____________________
+## Day 33. Word box
 
-## Day 33
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P33-parts -->
+Mark the meaningful parts in unscripted.<br>
+unscripted<br>
+<!-- item: s01-P33-sense -->
+What makes a talk unscripted?<br>
+____________________________________________</p>
 
-Mark the meaningful parts in unscripted.
+## Day 34. Spelling
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P34-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P34-spell2 -->
+2. ____________________</p>
 
-What makes a talk unscripted?
+## Day 34. Word box
 
-_________________________________________
-
-## Day 34
-
-Mark the meaningful parts in subscription.
-
-_________________________________________
-
-What does a magazine subscription arrange?
-
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P34-parts -->
+Mark the meaningful parts in subscription.<br>
+subscription<br>
+<!-- item: s01-P34-sense -->
+What does a magazine subscription arrange?<br>
+____________________________________________</p>

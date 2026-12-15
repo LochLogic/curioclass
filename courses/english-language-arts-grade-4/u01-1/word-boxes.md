@@ -4,46 +4,46 @@ course: english-language-arts-grade-4
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Print only today’s box on the student page. Keep it covered until spelling is collected.
+teacher_note: Give each child only today’s word box after collecting spelling. Save both slips separately from the reading task.
 ---
 # Word parts and meaning
 
-## Day 1. Exit box
+## Day 1. Word box
 
-Mark the parts of sunset.
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P1-parts -->
+Mark the parts of sunset.<br>
+sunset<br>
+<!-- item: s01-P1-sense -->
+What does the whole word mean?<br>
+____________________________________________</p>
 
-sunset
+## Day 2. Word box
 
-What does the whole word mean?
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P2-parts -->
+Show the syllables in robin.<br>
+robin<br>
+<!-- item: s01-P2-sense -->
+Tell what a robin is.<br>
+____________________________________________</p>
 
-____________________________________________
+## Day 3. Word box
 
-## Day 2. Exit box
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P3-parts -->
+Split octopus into syllables.<br>
+octopus<br>
+<!-- item: s01-P3-sense -->
+What does the word name?<br>
+____________________________________________</p>
 
-Show the syllables in robin.
+## Day 4. Word box
 
-robin
-
-Tell what a robin is.
-
-____________________________________________
-
-## Day 3. Exit box
-
-Split octopus into syllables.
-
-octopus
-
-What does the word name?
-
-____________________________________________
-
-## Day 4. Exit box
-
-Divide pelican into syllables.
-
-pelican
-
-Describe a pelican briefly.
-
-____________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P4-parts -->
+Divide pelican into syllables.<br>
+pelican<br>
+<!-- item: s01-P4-sense -->
+Describe a pelican briefly.<br>
+____________________________________________</p>

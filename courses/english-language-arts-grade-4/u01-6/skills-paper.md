@@ -4,7 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.6
 version: draft, not yet taught
 credit: ours
-teacher_note: Cut apart before use. Give numbered practice lines alone, then spelling lines alone. After collection issue only today’s two questions in place of the student Exit box.
+teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dictate the two Ticket words from the private skills key. Collect spelling before giving today’s word box. Save both slips. Keep other days covered.
 ---
 # Word work
 
@@ -16,48 +16,74 @@ teacher_note: Cut apart before use. Give numbered practice lines alone, then spe
 
 3. _________________________________________
 
-## Spelling
+## Day 23. Spelling
 
-1. ____________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P23-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P23-spell2 -->
+2. ____________________</p>
 
-2. ____________________
+## Day 23. Word box
 
-## Day 23
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P23-parts -->
+Split cotton where its syllables meet.<br>
+cotton<br>
+<!-- item: s01-P23-sense -->
+What kind of material is cotton?<br>
+____________________________________________</p>
 
-Split cotton where its syllables meet.
+## Day 24. Spelling
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P24-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P24-spell2 -->
+2. ____________________</p>
 
-What kind of material is cotton?
+## Day 24. Word box
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P24-parts -->
+Show where each syllable of peaceful ends.<br>
+peaceful<br>
+<!-- item: s01-P24-sense -->
+How would a peaceful place feel?<br>
+____________________________________________</p>
 
-## Day 24
+## Day 25. Spelling
 
-Show where each syllable of peaceful ends.
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P25-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P25-spell2 -->
+2. ____________________</p>
 
-_________________________________________
+## Day 25. Word box
 
-How would a peaceful place feel?
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P25-parts -->
+Divide petal into syllables.<br>
+petal<br>
+<!-- item: s01-P25-sense -->
+Which part of a flower is a petal?<br>
+____________________________________________</p>
 
-_________________________________________
+## Day 26. Spelling
 
-## Day 25
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P26-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P26-spell2 -->
+2. ____________________</p>
 
-Divide petal into syllables.
+## Day 26. Word box
 
-_________________________________________
-
-Which part of a flower is a petal?
-
-_________________________________________
-
-## Day 26
-
-Show the spoken parts of regional.
-
-_________________________________________
-
-What does regional describe?
-
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P26-parts -->
+Show the spoken parts of regional.<br>
+regional<br>
+<!-- item: s01-P26-sense -->
+What does regional describe?<br>
+____________________________________________</p>

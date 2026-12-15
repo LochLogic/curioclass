@@ -4,7 +4,7 @@ course: english-language-arts-grade-4
 unit: 1.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Cut apart before use. Give numbered practice lines alone, then spelling lines alone. After collection issue only today’s two questions in place of the student Exit box.
+teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dictate the two Ticket words from the private skills key. Collect spelling before giving today’s word box. Save both slips. Keep other days covered.
 ---
 # Word work
 
@@ -16,48 +16,74 @@ teacher_note: Cut apart before use. Give numbered practice lines alone, then spe
 
 3. _________________________________________
 
-## Spelling
+## Day 28. Spelling
 
-1. ____________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P28-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P28-spell2 -->
+2. ____________________</p>
 
-2. ____________________
+## Day 28. Word box
 
-## Day 28
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P28-parts -->
+Split photographers where its syllables meet.<br>
+photographers<br>
+<!-- item: s01-P28-sense -->
+What do photographers do?<br>
+____________________________________________</p>
 
-Split photographers where its syllables meet.
+## Day 29. Spelling
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P29-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P29-spell2 -->
+2. ____________________</p>
 
-What do photographers do?
+## Day 29. Word box
 
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P29-parts -->
+Show where each syllable of electricity ends.<br>
+electricity<br>
+<!-- item: s01-P29-sense -->
+What can electricity do?<br>
+____________________________________________</p>
 
-## Day 29
+## Day 31. Spelling
 
-Show where each syllable of electricity ends.
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P31-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P31-spell2 -->
+2. ____________________</p>
 
-_________________________________________
+## Day 31. Word box
 
-What can electricity do?
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P31-parts -->
+Mark the meaningful parts in manuscript.<br>
+manuscript<br>
+<!-- item: s01-P31-sense -->
+What is a manuscript?<br>
+____________________________________________</p>
 
-_________________________________________
+## Day 32. Spelling
 
-## Day 31
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P32-spell1 -->
+1. ____________________<br>
+<!-- item: s01-P32-spell2 -->
+2. ____________________</p>
 
-Mark the meaningful parts in manuscript.
+## Day 32. Word box
 
-_________________________________________
-
-What is a manuscript?
-
-_________________________________________
-
-## Day 32
-
-Mark the meaningful parts in descriptions.
-
-_________________________________________
-
-What do descriptions give a reader?
-
-_________________________________________
+<p style="break-inside: avoid">Name ____________________<br>
+<!-- item: s01-P32-parts -->
+Mark the meaningful parts in descriptions.<br>
+descriptions<br>
+<!-- item: s01-P32-sense -->
+What do descriptions give a reader?<br>
+____________________________________________</p>
