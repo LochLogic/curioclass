@@ -37,4 +37,6 @@ Each exit has picture cards that every child marks (points to, or places a count
 
 **Cards 12a and 12b.** The same picnic table drawn twice, same tree beside it. 12a has a morning clock above it and a small dot beside it with a thin radiating line (warm). 12b has an afternoon clock above it and a small plain dot (cool). Nothing else changes.
 
+**Yes and no cards.** Two small cards for each child: a thumb up (yes) and a thumb down (no).
+
 **Spoken (invented for practice, a pretend picnic table):** "Pip says every table is warmer in the afternoon. Here is Pip's table in the morning and in the afternoon. Rays mean warm and a plain dot means cool. Does this table say so? Touch yes or no."
