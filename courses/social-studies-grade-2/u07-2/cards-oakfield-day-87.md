@@ -15,7 +15,7 @@ Invented for practice. The art is described here and has not been drawn or looke
 - **A market worker's page.** "Our market opens on Saturday. Many families come." Made by a worker who was there, invented.
 - **A third page.** "There is a market in Oakfield on Saturday. Many families go." A line says: copied from the visitor's page.
 
-The teacher shows that the visitor and the worker each saw the market and agree; the third page copies the visitor, so it is not another teller.
+Scan every response before confirming that the visitor and the worker each saw the market and agree; the third page copies the visitor, so it is not another teller.
 
 ## A school practice (teacher supplies one line)
 
