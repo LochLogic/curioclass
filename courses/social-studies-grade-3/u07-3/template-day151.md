@@ -9,10 +9,10 @@ credit: ours
 
 Five to seven sentences, in time order, from your notes.
 
-- First, ______ (source 1).
-- Then, ______ (source 2).
+- First, ______ (name the source).
+- Then, ______ (name the source).
 - So ______.
 - Later, ______.
 - Add one more detail from either source.
 
-Add one so line that joins an action to its change.
+Read to a partner. Put your revised line with so in the box on your page.
