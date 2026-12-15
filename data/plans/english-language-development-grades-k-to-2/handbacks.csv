@@ -13,9 +13,11 @@ from_day,to_day,what,where,minutes,error,note
 12,13,s01-X12a and s01-X12b,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 13,14,s01-X13a and s01-X13b and s01-X13c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 14,15,s01-X14a and s01-X14b and s01-X14c,Partners,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+15,16,s01-M,warm-up,5,,First 15 privately. Continue use coaching for five minutes in Together.
 16,17,s01-X16a and s01-X16b and s01-X16c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 17,18,s01-X17,Return,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 18,19,s01-X18,Together,2,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+18,19,s01-M,warm-up,5,,Remaining 15. Finish probes before feedback. Continue in Together with part feedback.
 19,20,s01-X19a and s01-X19b and s01-X19c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 20,21,s01-X20,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 21,22,s01-X21a and s01-X21b and s01-X21c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
@@ -25,9 +27,40 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s01-X25a and s01-X25b and s01-X25c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 26,27,s01-X26a and s01-X26b,own,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
 27,30,s01-X27,Guided,1,,Return E27 in the final round on 27. Revisit the recorded clue privately in the first minute of guided practice with a familiar toy.
-30,31,s01-R30a and s01-R30b and s01-R30c and s01-R30d and s01-R30e and s01-R30f and s01-R30g and s01-R30h,warm-up,1,,Return the retry in cleanup on 30. Give a private reminder of the observed form during the opening say-back gesture on 31. No inferred marks.
-15,16,s01-M,warm-up,5,,First 15 privately. Continue use coaching for five minutes in Together.
-18,19,s01-M,warm-up,5,,Remaining 15. Finish probes before feedback. Continue in Together with part feedback.
 28,29,bookend draft,Set-up,2,,Private written feedback on bookend draft before independent revision. Withhold facts and all linked scores until all T turns finish.
 28,30,s01-I1a and s01-I1b and s01-I1c and s01-I3 and s01-I2a and s01-I2b and s01-T and s01-Tb,Groups,2,,All three talk rosters and listening forms. Return privately.
 29,30,s01-W,Groups,1,,Return final page privately with one focus.
+30,31,s01-R30a and s01-R30b and s01-R30c and s01-R30d and s01-R30e and s01-R30f and s01-R30g and s01-R30h,warm-up,1,,Return the retry in cleanup on 30. Give a private reminder of the observed form during the opening say-back gesture on 31. No inferred marks.
+31,32,s02-X31,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+32,33,s02-X32a and s02-X32b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+33,34,s02-X33a and s02-X33b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+34,35,s02-X34,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+35,36,s02-X35,warm-up,5,,Private return after both turns. One common retry. All respond on paper.
+36,37,s02-X36a and s02-X36b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+37,38,s02-X37,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+38,39,s02-X38a and s02-X38b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+39,40,s02-X39,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+40,41,s02-X40,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+41,42,s02-X41a and s02-X41b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+42,43,s02-X42,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+43,44,s02-X43,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+44,45,s02-X44,warm-up,5,,Private return after both turns. One common retry. All respond on paper.
+45,46,s02-X45,Further,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+46,47,s02-M,warm-up,5,,First 15. Continue for five minutes in Together using different practice pictures.
+47,48,s02-X47,own,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+47,48,s02-M,warm-up,5,,Second 15. Return privately.
+48,49,s02-X48,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+49,50,s02-X49a and s02-X49b,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+50,51,s02-X50,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+51,52,s02-X51,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+52,53,s02-X52,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+53,54,s02-X53,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+54,55,s02-X54,warm-up,5,,Private return after both turns. One common retry. All respond on paper.
+55,56,s02-X55,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+56,57,s02-X56,warm-up,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+57,58,s02-X57,own,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+58,61,s02-X58,Guided,5,,Private return after both turns. One common retry. Include unheard partners in the simultaneous retry. Leave unobserved features blank.
+59,60,weather draft,Feedback,4,,Read written cues privately before independent revision. No feedback on T or S.
+59,61,s02-I1a and s02-I1b and s02-I1c and s02-I2 and s02-I3 and s02-I4 and s02-T and s02-S and s02-Sb,Return,2,,All three rosters after visits.
+60,61,s02-W,Return,1,,Revised pages privately.
+61,80,s02-R61,Partners: Partner page repair,8,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part

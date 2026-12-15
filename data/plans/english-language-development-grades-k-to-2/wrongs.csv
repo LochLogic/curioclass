@@ -90,3 +90,59 @@ s01-P23-1,The rolling path.,,,J,Model the contrast and offer another turn.
 s01-P24-1,It has a sail.,,,B,Model the contrast and offer another turn.
 s01-P25-1,That thing.,,,L,Model the contrast and offer another turn.
 s01-P26-1,It has a sail after hearing about wheels.,,,B,Model the contrast and offer another turn.
+s02-X31,Gate first.,,,A,Only for this observed contrast. Count once.
+s02-X32a,Today we picked marks. We wore badges.,,,B,Only for this observed contrast. Count once.
+s02-X32b,Drew a cat after hearing only about wearing a badge.,,,H,Only for this observed contrast. Count once.
+s02-X33a,Traced before listening.,,,A,Only for this observed contrast. Count once.
+s02-X33b,You clapped after hearing about a loop and call.,,,H,Only for this observed contrast. Count once.
+s02-X34,Rae painted the leaf as her last action.,,,G,Only for this observed contrast. Count once.
+s02-X34,Kit hung the print.,,,K,Only for this observed contrast. Count once.
+s02-X35,Only another hanging scene.,,,L,Only for this observed contrast. Count once.
+s02-X36a,Middle.,,,L,Only for this observed contrast. Count once.
+s02-X36b,Locked the shop.,,,M,Only for this observed contrast. Count once.
+s02-X37,Stops at looking under the bench.,,,G,Only for this observed contrast. Count once.
+s02-X38a,The pup runs home.,,,J,Only for this observed contrast. Count once.
+s02-X38b,Says the cat for a strip naming the pup.,,,K,Only for this observed contrast. Count once.
+s02-X39,We see a kite.,,,J,Only for this observed contrast. Count once.
+s02-X40,Covered and then tapped.,,,A,Only for this observed contrast. Count once.
+s02-X40,You tapped it. You covered it.,,,B,Only for this observed contrast. Count once.
+s02-X41a,Points at greeting during showing.,,,C,Only for this observed contrast. Count once.
+s02-X41b,You sang after hearing only about a nod and book.,,,H,Only for this observed contrast. Count once.
+s02-X42,Fit before turn.,,,A,Only for this observed contrast. Count once.
+s02-X43,I added the corner because I like it.,,,N,Only for this observed contrast. Count once.
+s02-X44,Happy without supporting context.,,,O,Only for this observed contrast. Count once.
+s02-X45,Sad without supporting context.,,,O,Only for this observed contrast. Count once.
+s02-X47,Stops at rebuilding.,,,G,Only for this observed contrast. Count once.
+s02-X48,Tucked before flying.,,,A,Only for this observed contrast. Count once.
+s02-X49a,The teacher.,,,K,Only for this observed contrast. Count once.
+s02-X49b,Gym.,,,D,Only for this observed contrast. Count once.
+s02-X50,Where Dee was.,,,M,Only for this observed contrast. Count once.
+s02-X51,Stops when it fills.,,,G,Only for this observed contrast. Count once.
+s02-X52,Repeats picking up the brush with no new event.,,,L,Only for this observed contrast. Count once.
+s02-X53,Opens before folding.,,,A,Only for this observed contrast. Count once.
+s02-X53,No time cue at opening.,,,B,Only for this observed contrast. Count once.
+s02-X54,"For that opening only, repeats the key discovery without advancing.",,,L,Only for this observed contrast. Count once.
+s02-X55,First.,,,L,Only for this observed contrast. Count once.
+s02-X56,It says how Val feels.,,,M,Only for this observed contrast. Count once.
+s02-X57,Stops after entering.,,,G,Only for this observed contrast. Count once.
+s02-X58,Omits following the tracks.,,,L,Only for this observed contrast. Count once.
+s02-R61,We bend it and then we slide it.,,,J,Only for this observed contrast. Count once.
+s02-M,Filed before drawing or laid down before lifting.,,,A,Only for this observed contrast. Count once.
+s02-M,Both actions with no time cue.,,,B,Only for this observed contrast. Count once.
+s02-M,Same picture for both actions.,,,C,Only for this observed contrast. Count once.
+s02-I1a,Jay.,,,K,Only for this observed contrast. Count once.
+s02-I1b,Gym.,,,D,Only for this observed contrast. Count once.
+s02-I1c,Red.,,,K,Only for this observed contrast. Count once.
+s02-I2,Catch last.,,,A,Only for this observed contrast. Count once.
+s02-I3,It was windy.,,,E,Only for this observed contrast. Count once.
+s02-I4,Stays sideways.,,,F,Only for this observed contrast. Count once.
+s02-I4,Stays down in rain.,,,F,Only for this observed contrast. Count once.
+s02-T,Stops with the chase.,,,G,Only for this observed contrast. Count once.
+s02-T,Puts the catch after the secure hold.,,,A,Only for this observed contrast. Count once.
+s02-T,At 5 and 6 gives a feeling alone.,,,I,Only for this observed contrast. Count once.
+s02-S,Points to star both times.,,,C,Only for this observed contrast. Count once.
+s02-S,No link.,,,B,Only for this observed contrast. Count once.
+s02-Sb,Went outside after hearing only about looking and waving.,,,H,Only for this observed contrast. Count once.
+s02-W,No time labels.,,,B,Only for this observed contrast. Count once.
+s02-W,No starting place in telling or picture.,,,D,Only for this observed contrast. Count once.
+s02-W,At 5 and 6 a feeling without a reason.,,,I,Only for this observed contrast. Count once.
