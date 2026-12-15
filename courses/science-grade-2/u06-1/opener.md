@@ -11,11 +11,15 @@ credit: ours
 
 ## What the section does
 
-Six days, 60 to 65. Day 60 starts from a fuzzy sock with burrs on it, or a hook-and-loop stand-in said aloud to be a model, beside two pictures of bees at flowers. Children sketch two routes, one for a seed and one for yellow powder. Day 61 builds a sock model that carries a card seed along a mat and reads where it stops, to the whole centimeter. Day 62 tests a smooth seed beside a hooked one, then carries paper dots from one card flower to another. Days 63 and 64 are observed: each child builds and improves, alone, a model of a new animal's job. Day 65 returns the work, repairs by letter and closes both anchor questions.
+On day 60 ask about the sock and flower visits without explaining. Every child retrieves coverings and the design sequence. Scan each first guess and magnify where the burr caught if children miss the contact. Everyone sketches both routes alone before comparing. On day 61 check all route cards and ruler strips. Scan each contact sketch before the groups build. Keep each table's five distances. Every child records a trial, a change and a limit.
+
+Start day 62 with the model that moved a seed. Use the class distances to teach how to connect a claim to a result. Check all predictions, test the two seeds, then let every child try moving dots and tell what happened before naming pollen. Scan tallies and counts, repeat a pair for an all-seeds claim and revisit the food pictures for a helping claim. Children revise and draw alone before comparing. None of these three days earns points.
 
 ## How the days run
 
-Days 61 and 62 open with a 3 minute return and repair of the day before's exit. Read every stem aloud, one ask at a time, and say every picture is invented for practice. Six rotating children are heard each day, 15 to 20 seconds each, and the sheet names who. Mark with one scale: shown, shown with help, not yet seen. Children read only short labels. Days 60 to 62 are never scored. Day 63 is feedback, day 64 is revision, and the retained day 64 work is scored on day 65 before class on ten components, all on the new case.
+Read the labels, prompts and notes aloud. Announce invented practice. Story files give adults the picture descriptions, prompts and keys. Show children only the pictures, labels and choices. Use the student page in place of its matching blank on days 60 to 62. For each exit, copy the choice page alone and separate the day's sets before class. Every child returns one named envelope. Include the independent drawing on the day 60 ticket. For the spoken limit prompts on days 61 and 62, everyone draws on a named reusable board. Keep all boards face up until marked. Record all answers. Return feedback on days 61, 62, 65 and 66 respectively. The day 61 and 62 Warm-ups each hold one three-minute repair.
+
+Days 63 and 64 have no exit. Keep the jay card hidden until after day 63 retrieval. Use the model record across both days for the design and trials. Observe tables 1 to 3, then 4 to 6, once per child. Score only the independent pollen arrow after day 63 and give picture feedback on each record. Before day 65 test each revised build and score the nine jay components. On day 65 check everyone's repair picture against their note. Visit the largest group first. Save nine minutes for individual bat work before recording the two answers and giving the moth exit.
 
 ## The ideas, at an adult's level
 

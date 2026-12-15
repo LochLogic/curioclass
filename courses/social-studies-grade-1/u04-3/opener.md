@@ -13,7 +13,23 @@ Four days, 38 to 41, of 30 minutes. Day 38 asks: should we re-elect? Children ju
 
 ## How the days run
 
-Day 38: warm-up and repair (5), model (6), judge (10), partners (4), exit (5). Day 39: warm-up and repair (3), return and revise (5), two records (4), answer the unit question (10), share (3), exit (5). Day 40: directions and readings (5), item 1 (5), item 2 (6), item 3 (7), item 4 (7); spoken parts run alongside. Day 41: return evidence (5), reteach by group (10), fresh try (10), exit (5).
+**Day 38.** Warm-up (5), Teach (5), Together (4), On your own (8), Partners (3), Exit ticket (5).
+
+**Day 39.** Warm-up (3), Together (5), Together (4), On your own (10), Partners (3), Exit ticket (5).
+
+**Day 40.** Directions and readings (5), Item 1 (5), Item 2 (6), Item 3 (7), Item 4 (7).
+
+**Day 41.** Return evidence (5), Groups (10), On your own (10), Exit ticket (5).
+
+Scan each deed card, frame position and decision signal. Revisit a missing link before independent claims. On day 40 use four individual sheets, securing the election choice before its reason. On day 41 scan source cards before grouping and collect an individual answer to a new case. Each opening retrieves earlier work visibly except the unaided assessment. Use one opening repair and pull the next group from exit evidence during independent work. Name each source, maker, date and use. Our invented cards are Curio Class practice cases from 2026. Keep the key out of view.
+
+## Exit key for the teacher
+
+Read each case aloud. All children show every answer. Allow two minutes for the choice, then three for the reason including any signal. Allow one minute for a private dictation within that time. Collect before discussing. Track choice, signal where used and reason separately.
+
+- **Day 38.** Circle the repair. Record either judgment, one finger for yes or two for no. Accept either recorded deed as evidence, including a missed meeting.
+- **Day 39.** One private ballot per member, each counted equally. Look for continued disagreement about one job after talking.
+- **Day 41.** Tell the counters to check. Either judgment works with a fitting reason such as shared turns or giving someone else a turn to lead. Popularity alone is insufficient.
 
 ## The ideas, at an adult's level
 
@@ -21,7 +37,7 @@ Day 38: warm-up and repair (5), model (6), judge (10), partners (4), exit (5). D
 - **Two judgments can both be sound.** Re-elect or choose again, so long as the child names a deed from the record and invents no fact.
 - **Claim, reason, closing.** "I choose ___ because the record shows ___. That matters because ___." A say-so ("everybody says so", "my friend") is not evidence.
 - **Different methods can be fair.** Talk to agreement, a vote or an election each fits some situations; the reason must fit.
-- **Day 40 is unaided.** Models stay covered; blank frames stay. Four paper items, with spoken parts heard group by group. A part not marked and not heard is not yet seen, not failed.
+- **Day 40 is unaided.** Models stay covered; blank frames stay. Four paper items reach everyone. Oral details supplement the sheets. A part not marked and not heard is not yet seen, not failed.
 - **Day 41 repairs by letter**, with the cards for that letter, then a fresh try.
 
 ## The errors, in plain words
@@ -30,6 +46,10 @@ Day 38: warm-up and repair (5), model (6), judge (10), partners (4), exit (5). D
 - **H:** voting is always best. Show a case where talk finds a way and one where only a vote can.
 - **J:** keep quiet about the count. Tell the counters so they check.
 - **O:** a leader stays forever. Mark the end of a term.
+
+## Day 40 scoring notes
+
+Use the item key for every child. Read all alternatives aloud. Circle the private fold, one vote each and two counters. Require the benefit of privacy and a reason for equal say. A correct mark alone leaves its explanation open. Accept either service on the town card. In the eligibility example all three belong, and only the adult citizen meets the stated voting conditions. Look separately for membership under the rules. A repeated choice does not explain why a deed matters.
 
 ## Care
 

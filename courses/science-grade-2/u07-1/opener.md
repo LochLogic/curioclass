@@ -15,7 +15,14 @@ Four days, 66 to 69. On day 66 the class looks at two schoolyard spots from the 
 
 ## How the days run
 
-Days 67 to 69 open with a short return and repair of the day before's exit. Read every stem aloud, one ask at a time, and say that every card is invented for practice. Six rotating children are heard each day, 15 to 20 seconds each, and the record sheet names who. Mark with one scale: shown, shown with help, not yet seen. Children read only short labels. Days 66 to 69 are practice and are never scored. The five minutes at each spot are kept by the wall clock, so every group looks for the same time.
+Run days 66 to 71 as one investigation. Open by recalling a chart link or returning yesterday's evidence. Read all labels and prompts aloud. Call invented cards practice. Check every child before independent work.
+
+- Day 66. Scan the resource links and plant marks. Model a missed connection, then let children retry. Each draws independently at both spots. Give out the family note.
+- Day 67. Check every vote on each describing label. Compare two pictures when a label fits both. Everyone graphs both spots independently.
+- Day 68. Scan fingers for repeated and different shapes. Trace the beetles' features and retry if needed. Keep each child's three picture rows.
+- Day 69. Check the count for the repeated cacti. Regroup them if needed. Pull the second-pond group during the individual inventories. Share the four-row comparison after each child makes a claim.
+
+Give each child only the current picture and choices. Everyone shows at once and keeps chosen cards in a named folded pocket. Use the printed tickets for drawings. Check each set privately against key-cards-exits-66-69. Allow five minutes after class. Record optional talk separately. Nothing here is scored.
 
 ## The ideas, at an adult's level
 
@@ -29,4 +36,6 @@ Days 67 to 69 open with a short return and repair of the day before's exit. Read
 
 ## Safety and set-up
 
-The day before the survey an adult checks the paths, the weather, stinging insects, harmful plants, allergies and access. Stop for unsafe conditions and use the matched photographs instead; the record says the photographs are weaker because framing limits what can be seen. Closed shoes, stay on the path, stay in sight, touch and collect nothing. Only adults inspect sites. Twelve rope loops about one meter across, six for each spot, serve one pair a group; thirty boards mean no waiting. Clean-up outdoors takes about four minutes: loops and boards collected, clothing checked for insects in pairs in the line, hands washed at two sinks. If the line runs over, the last children wash at the next scheduled washing, said aloud. A room with nothing needs only the photographs, pencils and paper.
+Check paths, weather, stinging insects, harmful plants, allergies and access the day before. Check weather again that morning. Use two adults outdoors, one per spot. Choose adjacent equal patches visible from the same path near the door. Place six matching pairs of meter-wide loops. Each group of five shares a view and has five boards. Use a watch to give each spot five full minutes. Count out and back. Closed shoes, stay in sight, watch only.
+
+Allow five minutes to return, check clothing in pairs and wash. Verify that everyone can finish before choosing the outdoor route. For example, six washing places can each serve five children at one minute per turn including transitions. Use the adjacent doorway only when the return and clothing checks fit that schedule. Adults gather equipment in parallel. With only two slow sinks, one adult, unsafe conditions or an allergy, use matched photographs indoors for the same time. Record the limits of the frame. Never delay washing.

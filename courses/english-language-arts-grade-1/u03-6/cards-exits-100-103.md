@@ -5,44 +5,50 @@ unit: 3.6
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 100 to 103
+# Exit cards and key, days 100 to 103
 
-The reading exits of days 100 (s03-X100av2, the Beak part of Duck at the Pond) and 103 (s03-X103bv2, Feathers for Water in Feathers Protect) are read from g1-u3-01 and have no card here. For day 100, draw two pictures: the duck's flat beak, and the mud alone.
+Teacher copy only. Prepare a clean copy of the named text or practice card and numbered choices for each child. Draw the named pictures in order with simple outlines. Hide the key and any print for dictation. Read aloud. Allow five minutes for Topic. Everyone answers on paper alone before pairs speak at the same time. For spoken reasons keep a word, sketch or mark on the evidence. Leave anything you cannot verify open. Collect every ticket. After class allow 30 times 20 seconds for Topic and 30 times six seconds for the word slips. Record help separately.
 
-Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any word a card says is printed. Children do not read the cards; you read the lines aloud.
+## Day 100
 
-## Day 100 card (s03-X100b, W.1.2)
+**s03-X100av2** Reread aloud the Beak part of Duck at the Pond, page 2, from "A duck has a flat beak" to "The duck eats them." Show two pictures: the duck's flat beak, the mud alone. Say: "Which picture is the whole part about?" Every child marks the choice independently.
 
-This card is invented for practice. Show the card and read it aloud: "A crossbill's beak helps it get food. Its beak tips cross over each other. The crossed tips open pine cones. So the beak helps the crossbill eat the seeds inside." Say: "Which sentence closes the paragraph? Hold up one to four fingers." Hear the day's rotating six.
+**s03-X100b** This card is invented for practice. Read the new card aloud: "A crossbill's beak helps it get food. Its beak tips cross over each other. The crossed tips open pine cones. So the beak helps the crossbill eat the seeds inside." Say: "Which sentence closes the paragraph? Hold up one to four fingers." Every child answers independently. Have each child show the closing number on fingers and record it.
 
-**Right answer:** Four fingers: the last sentence closes it.
+## Day 101
 
-## Day 101 card (s03-X101a, W.1.2)
+**s03-X101a** This card is invented for practice. Show the card and read it aloud: "A toucan has a very long beak. It reaches fruit from one spot on a branch." Show two pictures: the toucan's beak, the toucan's feathers. Say: "Which picture is the topic of a paragraph about this card?" Every child marks the choice independently.
 
-This card is invented for practice. Show the card and read it aloud: "A toucan has a very long beak. It reaches fruit from one spot on a branch." Show two pictures: the toucan's beak, the toucan's feathers. Say: "Which picture is the topic of a paragraph about this card?" Hear the day's rotating six.
+**s03-X101b** This card is invented for practice. The same card stays in view. Say: "Say a topic sentence." Every child answers independently. Have each child show the topic sentence in words or pictures.
 
-**Right answer:** The toucan's beak.
+## Day 102
 
-## Day 101 card (s03-X101b, W.1.2)
+**s03-X102a** This card is invented for practice. Show the card and read it aloud: "A puffin has a bright, colorful beak. It can hold several small fish at once. Topic given: A puffin's beak helps it get food." Show two pictures: the beak holding small fish, the puffin swimming. Say: "Which picture shows a fact you could add?" Every child marks the choice independently.
 
-This card is invented for practice. The same card stays in view. Say: "Say a topic sentence." Hear the day's rotating six.
+**s03-X102b** This card is invented for practice. The same card stays in view. Say: "Say a closing sentence that returns to the topic." Every child answers independently. Have each child show the ending in words or pictures.
 
-**Right answer:** A toucan's beak helps it get food.
+## Day 103
 
-## Day 102 card (s03-X102a, W.1.2)
+**s03-X103a** This card is invented for practice. Show the card and read it aloud: "Contents: Toes, 2. Heading: Swimming Toes. Label: toes. Glossary: lobe, a wide, flat part. A coot's toes have wide lobes. The lobes push water when it swims." Show two pictures: the coot's toes, the coot's beak. Say: "Which picture matches a fact you can check on this page?" Every child marks the choice independently.
 
-This card is invented for practice. Show the card and read it aloud: "A puffin has a bright, colorful beak. It can hold several small fish at once. Topic given: A puffin's beak helps it get food." Show two pictures: the beak holding small fish, the puffin swimming. Say: "Which picture shows a fact you could add?" Hear the day's rotating six.
+**s03-X103bv2** Show the first two pages of Feathers Protect. Read aloud: "A duck has feathers that keep water out. The duck stays dry in the pond." Say: "Show me where on these pages you found that fact." Every child answers independently. Have each child mark the location on your own copy.
 
-**Right answer:** The beak holding small fish.
+## Teacher key
 
-## Day 102 card (s03-X102b, W.1.2)
+Accept equivalent evidence from the named part. Keep each mark separate. For a spelling, check the sounds in order and then the conventional spelling.
 
-This card is invented for practice. The same card stays in view. Say: "Say a closing sentence that returns to the topic." Hear the day's rotating six.
+- s03-X100av2 The duck's flat beak.
+- s03-X100b Four fingers: the last sentence closes it.
+- s03-X100-F Read "Mike rides a bike." Then dictate **bike** alone.
 
-**Right answer:** So its beak helps it get food.
+- s03-X101a The toucan's beak.
+- s03-X101b A toucan's beak helps it get food.
+- s03-X101-F Read "Dave hid a dime." Then dictate **dime** alone.
 
-## Day 103 card (s03-X103a, W.1.8)
+- s03-X102a The beak holding small fish.
+- s03-X102b So its beak helps it get food.
+- s03-X102-F Read "Dave rode a bike." Then dictate **rode** alone.
 
-This card is invented for practice. Show the card and read it aloud: "Contents: Toes, 2. Heading: Swimming Toes. Label: toes. Glossary: lobe, a wide, flat part. A coot's toes have wide lobes. The lobes push water when it swims." Show two pictures: the coot's toes, the coot's beak. Say: "Which picture matches a fact you can check on this page?" Hear the day's rotating six.
-
-**Right answer:** The coot's toes.
+- s03-X103a The coot's toes.
+- s03-X103bv2 Points to the heading Feathers for Water, its two sentences on page 2, or the contents entry Feathers for Water, page 2.
+- s03-X103-F Read "We can hide." Then dictate **hide** alone.

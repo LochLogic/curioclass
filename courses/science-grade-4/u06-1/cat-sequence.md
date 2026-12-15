@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.1
 version: draft, not yet taught
 credit: ours
+teacher_note: display only panels and questions on 94. Read every notice on the student page. Keep the first drawing closed until collection. Give the fox question at the end. On 97, U6-cat supplies reflection background. On 113, revisit separate seeing and sensing questions.
 ---
 
 # Cat at night
@@ -22,6 +23,3 @@ ________________________________________________________________
 
 ________________________________________________________________
 Notice strip: __________________
-
-Teacher: show on 94 without causal answers. On 97, U6-cat supplies reflection background.
-On 113, revisit separate seeing and sensing questions.

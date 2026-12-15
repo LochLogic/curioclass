@@ -12,6 +12,8 @@ Name: ____________________
 
 Policy: an adopted public course of action.
 
+Mark one document at a time. Leave missing stages open.
+
 | Problem | Proposer | Authorized adoption | Later revision |
 |---|---|---|---|
 | Source: ______ | Source: ______ | Source: ______ | Source: ______ |
