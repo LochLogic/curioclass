@@ -148,17 +148,17 @@ science-grade-6,s06,,term,organ,progression row s6-cells-body-systems (MS-LS1-1)
 science-grade-6,s06,,term,cell membrane,progression row s6-cells-body-systems (MS-LS1-1),planned,
 science-grade-6,s06,,term,cell wall,progression row s6-cells-body-systems (MS-LS1-1),planned,
 science-grade-6,s06,,term,nerve,progression row s6-cells-body-systems (MS-LS1-1),planned,
-science-grade-6,u03-5,,model,"hail synthesis diagram: particles, water paths and lifting air joined, each arrow with its evidence day","group diagram of the class anchor, day 73; stays posted to day 89",planned,
-science-grade-6,u03-5,,case,"invented regional storm record: eight towns along a line on one winter day, precipitation type, surface temperature and wind","second storm case, invented for practice, day 76",planned,
-science-grade-6,u03-5,,routine,written feedback names a missing mechanism without supplying it; students revise in a second color,"P and W, days 74 to 75; reused for EP, EF, RW and RC on day 89",planned,
+science-grade-6,u03-5,73,model,"hail synthesis diagram: particles, water paths and lifting air joined, each arrow with its evidence day","group diagram of the class anchor, day 73; stays posted to day 89",written,
+science-grade-6,u03-5,76,case,"invented regional storm record: eight towns along a line on one winter day, precipitation type, surface temperature and wind","second storm case, invented for practice, day 76",written,
+science-grade-6,u03-5,74,routine,written feedback names a missing mechanism without supplying it; students revise in a second color,"P and W, days 74 to 75; reused for EP, EF, RW and RC on day 89",written,
 science-grade-6,u03-5,,routine,"observation opening: teacher reading posted when the day has no observation minutes, copied into logs next day",Day 74 includes the usual observation. Day 75 optional teacher reading goes in the class log only on day 76.,planned,
-science-grade-6,u03-5,,term,"heat (energy moving because of a temperature difference), kept apart from the energy a sample holds","review of science-grade-4 u02-1, day 19, transfer from a warmer object to a cooler object",planned,yes
-science-grade-6,u03-6,,term,air mass (a large body of air with similar temperature and moisture),"review of science-grade-6 u03-5, planned only, day 76 comparison supplied again on day 77",planned,yes
-science-grade-6,u03-6,,term,front (where two air masses meet),teaches the s03 planned term,planned,yes
+science-grade-6,u03-5,73,term,"heat (energy moving because of a temperature difference), kept apart from the energy a sample holds","review of science-grade-4 u02-1, day 19, transfer from a warmer object to a cooler object; review of science-grade-4 u02-1",written,yes
+science-grade-6,u03-6,77,term,air mass (a large body of air with similar temperature and moisture),"review of science-grade-6 u03-5, planned only, day 76 comparison supplied again on day 77; review of science-grade-6 u03-5",written,yes
+science-grade-6,u03-6,77,term,front (where two air masses meet),teaches the s03 planned term,written,yes
 science-grade-6,u03-6,,routine,"class station table: pooled readings with a unit on each column, gaps filled from the station extract and marked",Day 77. Separate flagged archive comparison rows only. Keep missing observations missing.,planned,
-science-grade-6,u03-6,,investigation,"tray test: divider lifted between warm clear water and cold dyed water, three sketches","day 79; water no warmer than 40 degrees Celsius, goggles",planned,
-science-grade-6,u03-6,,model,"frontal model: colder denser air moves under and lifts warm moist air, which expands, cools and condenses",days 80 to 81; a posted list of linked causes,planned,
-science-grade-6,u03-6,,skill,graph a variable against time on labeled axes and mark where readings change,"review of science-grade-5 u04-2, day 68, graph one hourly shadow-length series and audit monthly comparability",planned,
+science-grade-6,u03-6,79,investigation,"tray test: divider lifted between warm clear water and cold dyed water, three sketches","day 79; water no warmer than 40 degrees Celsius, goggles",written,
+science-grade-6,u03-6,80,model,"frontal model: colder denser air moves under and lifts warm moist air, which expands, cools and condenses",days 80 to 81; a posted list of linked causes,written,
+science-grade-6,u03-6,78,skill,graph a variable against time on labeled axes and mark where readings change,"review of science-grade-5 u04-2, day 68, graph one hourly shadow-length series and audit monthly comparability; review of science-grade-5 u04-2",written,
 science-grade-6,u03-7,,term,forecast chance (rain on about so many of ten similar days),"review of science-kindergarten u02-2, day 15 forecast, day 82 adds a range of chances",planned,yes
 science-grade-6,u03-7,,term,climate (the pattern of weather in a place over many years),"review of science-grade-3 u06-2, day 103, usual range over many years and variation from year to year",planned,yes
 science-grade-6,u03-7,,investigation,globe and lamp at three angle cards: where light is most spread,day 84; lamp below eye level,planned,
@@ -189,43 +189,43 @@ science-grade-6,u02-4,39,term,thermal energy: the total motion energy of all a s
 science-grade-6,u02-4,39,term,temperature: goes with the average motion of a sample's particles,"Read temperature to the nearest mark, review of science-grade-5 u03-2 day 50. Day 39 extends to average particle kinetic energy. Compare typical speeds for like particles only.",written,yes
 science-grade-6,u02-4,36,model,"particle-model: motion arrows, many speeds, average with temperature",review of science-grade-5 u01-4 day 42 for the unseen parts only. Supply motion arrows afresh. Many speeds and average follow on days 38 and 39.,written,
 science-grade-6,u02-4,37,material,"printed matched particle sequences, speed strips and beaker cards (paper path)",days 37 to 39,written,
-science-grade-6,u03-1,,case,"anchor hail record: warm afternoon, surface air above freezing, hail reported (invented for practice; no damage images)",day 52; second-anchor rows later in unit 3,planned,
-science-grade-6,u03-1,,model,"initial storm model: each student's sketch of where the ice came from, kept and revised through unit 3","day 52; revised days 56, 61, 69",planned,
-science-grade-6,u03-1,,routine,question board: pairs post questions on strips; answered ones marked with evidence,"days 52, 53; runs through unit 3",planned,
-science-grade-6,u03-1,,routine,"three-minute observation opening: the day's observer group (one of six, rotating) posts temperature, humidity, pressure and wind with units to the class log","starts day 55 (first log), daily days 56 to 83",planned,
-science-grade-6,u03-1,,material,"shared outdoor thermometer, humidity meter, barometer and a wind ribbon per group",first handled day 55,planned,
-science-grade-6,u03-1,,term,humidity,day 55; read from the meter in percent,planned,yes
-science-grade-6,u03-1,,term,"air pressure, read in hectopascals",day 55,planned,yes
-science-grade-6,u03-1,,term,temperature profile: air temperature by height from a balloon reading,day 56,planned,yes
-science-grade-6,u03-1,,term,average particle motion (slower where colder),"day 56; review of science-grade-6 s02 particle-model and temperature, planned only",planned,no
-science-grade-6,u03-1,,notation,dated weather table row (review),review of science-grade-3 u01-1 day 2; repaired day 54,planned,
-science-grade-6,u03-1,,model,particle storyboard: the same unseen parts across a visible change (review),review of science-grade-5 u01-4 day 42; day 52 retrieval,planned,
-science-grade-6,u03-1,,skill,locate Earth's largest water store (review),review of science-grade-5 u05-3 day 92; day 52 retrieval,planned,
-science-grade-6,u03-2,,investigation,paired surface and nearby-air temperatures in sun and shade; the teacher measures surfaces,day 57; fallback the base unit's real readings sheet,planned,
-science-grade-6,u03-2,,investigation,flexible bottle with a soap film dipped in teacher-dispensed warm and cool water,day 59,planned,
-science-grade-6,u03-2,,term,"expand: the same air takes up more space when warmed (particles farther apart, not bigger)",day 59 to 60,planned,yes
-science-grade-6,u03-2,,term,"dense, less dense: more or less matter in the same space; less dense warm air is pushed up",day 60,planned,yes
-science-grade-6,u03-2,,term,air parcel: an imagined bubble of air followed as it moves,day 60,planned,yes
-science-grade-6,u03-2,,model,class hail-cloud consensus model with energy arrows (sun to surface to air) and vertical air arrows,"day 61; revised days 69, 73",planned,
-science-grade-6,u03-2,,term,conduction and convection (review),"review of science-grade-6 s02 insulator design terms, planned only; day 58",planned,no
-science-grade-6,u03-2,,term,variable and control (review),"review of science-grade-6 s02 particle-temperature terms, planned only; day 57",planned,no
-science-grade-6,u03-3,,investigation,covered and uncovered 100-milliliter water cups weighed on a 1 gram balance after a day,day 63; set the day before; invented record if the change is under 2 grams,planned,
-science-grade-6,u03-3,,investigation,cold cup of ice and dyed water weighed before and after droplets form,day 65; demonstration on a 0.1 gram balance or invented record,planned,
-science-grade-6,u03-3,,model,"water-cycle diagram: stores with labeled path arrows, sunlight on up paths and gravity on down paths","begun day 64; revised days 69, 72",planned,
-science-grade-6,u03-3,,term,transpiration: water taken up by plants returns to the air as vapor,day 64,planned,yes
-science-grade-6,u03-3,,term,infiltration and runoff,day 64,planned,yes
-science-grade-6,u03-3,,term,water vapor: water as an invisible gas,day 63,planned,yes
-science-grade-6,u03-3,,term,melting plateau: the temperature stays level while a solid melts and energy enters,day 66,planned,yes
-science-grade-6,u03-3,,term,evaporation and condensation (particle meanings),"days 63, 65; extends science-grade-5 s01 evaporate, planned only",planned,no
-science-grade-6,u03-3,,case,"teacher dry ice demonstration or printed observations, with a supplied helium boiling record","day 66; sublimation and boiling values from unit field 10, source to check",planned,
-science-grade-6,u03-3,,text,"Why clouds are visible (ours, to make): droplets and crystals linked to cold-cup evidence","day 67, about 300 words with a diagram",planned,
-science-grade-6,u03-4,,investigation,parcel trials: vary temperature and moisture and record cloud or not and cloud height in an input table,"day 68; rising air parcel tool spec only, printed table fallback",planned,
-science-grade-6,u03-4,,term,updraft,day 70,planned,yes
-science-grade-6,u03-4,,term,"precipitation: water falling as rain, snow or hail when gravity's pull beats the updraft",day 70,planned,yes
-science-grade-6,u03-4,,investigation,teacher-run guarded fan with tissue shapes and a ball over a catch tray,"day 70; dry stand-ins, not drops",planned,
-science-grade-6,u03-4,,investigation,"warm and cool dyed water in a clear tray, three trials, circulation drawn",day 71,planned,
-science-grade-6,u03-4,,term,expansion cooling: rising air expands under lower pressure and cools,day 69,planned,no
-science-grade-6,u03-4,,routine,"plan table with one change, controls and repeated trials (review)","review of science-grade-6 s02 variable and control, planned only; day 71",planned,
+science-grade-6,u03-1,52,case,"anchor hail record: warm afternoon, surface air above freezing, hail reported (invented for practice; no damage images)",day 52; second-anchor rows later in unit 3,written,
+science-grade-6,u03-1,52,model,"initial storm model: each student's sketch of where the ice came from, kept and revised through unit 3","day 52; revised days 56, 61, 69",written,
+science-grade-6,u03-1,52,routine,question board: pairs post questions on strips; answered ones marked with evidence,"days 52, 53; runs through unit 3; review of science-grade-5 u06-1 day 100",written,
+science-grade-6,u03-1,55,routine,"three-minute observation opening: the day's observer group (one of six, rotating) posts temperature, humidity, pressure and wind with units to the class log","starts day 55 (first log), daily days 56 to 83",written,
+science-grade-6,u03-1,55,material,"shared outdoor thermometer, humidity meter, barometer and a wind ribbon per group",first handled day 55,written,
+science-grade-6,u03-1,55,term,humidity,day 55; read from the meter in percent,written,yes
+science-grade-6,u03-1,55,term,"air pressure, read in hectopascals",day 55,written,yes
+science-grade-6,u03-1,56,term,temperature profile: air temperature by height from a balloon reading,day 56,written,yes
+science-grade-6,u03-1,56,term,average particle motion (slower where colder),"day 56; review of science-grade-6 s02 particle-model and temperature, planned only; review of science-grade-6 u02-4 day 36",written,no
+science-grade-6,u03-1,53,notation,dated weather table row (review),review of science-grade-3 u01-1 day 2; repaired day 54,written,
+science-grade-6,u03-1,52,model,particle storyboard: the same unseen parts across a visible change (review),review of science-grade-5 u01-4 day 42; day 52 retrieval,written,
+science-grade-6,u03-1,52,skill,locate Earth's largest water store (review),review of science-grade-5 u05-3 day 92; day 52 retrieval,written,
+science-grade-6,u03-2,57,investigation,paired surface and nearby-air temperatures in sun and shade; the teacher measures surfaces,day 57; fallback the base unit's real readings sheet,written,
+science-grade-6,u03-2,59,investigation,flexible bottle with a soap film dipped in teacher-dispensed warm and cool water,day 59,written,
+science-grade-6,u03-2,59,term,"expand: the same air takes up more space when warmed (particles farther apart, not bigger)",day 59 to 60,written,yes
+science-grade-6,u03-2,60,term,"dense, less dense: more or less matter in the same space; less dense warm air is pushed up",day 60,written,yes
+science-grade-6,u03-2,60,term,air parcel: an imagined bubble of air followed as it moves,day 60,written,yes
+science-grade-6,u03-2,61,model,class hail-cloud consensus model with energy arrows (sun to surface to air) and vertical air arrows,"day 61; revised days 69, 73",written,
+science-grade-6,u03-2,58,term,conduction and convection (review),"review of science-grade-6 s02 insulator design terms, planned only; day 58; review of science-grade-6 u02-7 day 50",written,no
+science-grade-6,u03-2,57,term,variable and control (review),"review of science-grade-6 s02 particle-temperature terms, planned only; day 57; review of science-grade-6 u02-1 day 21",written,no
+science-grade-6,u03-3,63,investigation,covered and uncovered 100-milliliter water cups weighed on a 1 gram balance after a day,day 63; set the day before; invented record if the change is under 2 grams,written,
+science-grade-6,u03-3,65,investigation,cold cup of ice and dyed water weighed before and after droplets form,day 65; demonstration on a 0.1 gram balance or invented record,written,
+science-grade-6,u03-3,64,model,"water-cycle diagram: stores with labeled path arrows, sunlight on up paths and gravity on down paths","begun day 64; revised days 69, 72",written,
+science-grade-6,u03-3,64,term,transpiration: water taken up by plants returns to the air as vapor,day 64,written,yes
+science-grade-6,u03-3,64,term,infiltration and runoff,day 64; Review runoff from science-grade-5 u05-2 day 89. Introduce infiltration.,written,yes
+science-grade-6,u03-3,63,term,water vapor: water as an invisible gas,day 63,written,yes
+science-grade-6,u03-3,66,term,melting plateau: the temperature stays level while a solid melts and energy enters,day 66,written,yes
+science-grade-6,u03-3,65,term,evaporation and condensation (particle meanings),"days 63, 65; extends science-grade-5 s01 evaporate, planned only",written,no
+science-grade-6,u03-3,66,case,"teacher dry ice demonstration or printed observations, with a supplied helium boiling record","day 66; sublimation and boiling values from unit field 10, source to check; Printed observations only.",written,
+science-grade-6,u03-3,67,text,"Why clouds are visible (ours, to make): droplets and crystals linked to cold-cup evidence","day 67, about 300 words with a diagram; Use the shared short version.",written,
+science-grade-6,u03-4,68,investigation,parcel trials: vary temperature and moisture and record cloud or not and cloud height in an input table,"day 68; rising air parcel tool spec only, printed table fallback",written,
+science-grade-6,u03-4,70,term,updraft,day 70,written,yes
+science-grade-6,u03-4,70,term,"precipitation: water falling as rain, snow or hail when gravity's pull beats the updraft",day 70; Falling relative to the ground when settling speed exceeds updraft speed.,written,yes
+science-grade-6,u03-4,70,investigation,teacher-run guarded fan with tissue shapes and a ball over a catch tray,"day 70; dry stand-ins, not drops",written,
+science-grade-6,u03-4,71,investigation,"warm and cool dyed water in a clear tray, three trials, circulation drawn",day 71,written,
+science-grade-6,u03-4,69,term,expansion cooling: rising air expands under lower pressure and cools,day 69; review of science-grade-6 u03-2 day 60,written,no
+science-grade-6,u03-4,71,routine,"plan table with one change, controls and repeated trials (review)","review of science-grade-6 s02 variable and control, planned only; day 71; review of science-grade-6 u02-5 day 42",written,
 science-grade-6,u04-1,,routine,question board: notices become questions,review of science-grade-4 u04-1 day 57; grouped into linked puzzles on day 94,planned,
 science-grade-6,u04-1,,term,observation and inference,"review of science-grade-4 u04-1 day 57; measured versus explanation on a record card, day 92",planned,no
 science-grade-6,u04-1,,term,tentative: open to change,"review of science-grade-4 u04-1 day 57; the class Everest list, day 92",planned,no
@@ -596,149 +596,149 @@ science-grade-6,u02-7,51,routine,retain the M3 presentation log without rescorin
 science-grade-6,u02-7,51,notation,"dated weather table row: date, temperature, rain or snow, wind, sky","review of science-grade-3 u06-1 day 98, day 51 uses temperature and rain only",written,
 science-grade-6,u02-7,51,notation,dated weather table,"review of science-grade-4 u04-2 day 62, read across three days",written,
 science-grade-6,u02-7,51,case,"unit 3 readiness: three days of temperatures 12, 16, 14 and rain 0, 4, 1","invented for practice, day 51 unscored, send individual results to day 54",written,
-science-grade-6,u03-1,,term,hail: pieces of ice falling from a cloud,day 52 anchor,planned,yes
-science-grade-6,u03-1,,term,relative humidity: percent of saturation at the current temperature,day 55 instrument key,planned,yes
-science-grade-6,u03-1,,term,"temperature, read from the thermometer to the nearest mark",review of science-grade-3 u01-1 day 2,planned,no
-science-grade-6,u03-1,,term,interaction: one system affects another,review of science-grade-5 u05-1 day 85,planned,no
-science-grade-6,u03-1,,model,Earth interaction panels: parts linked by observed actions,review of science-grade-5 u05-1 day 85,planned,
-science-grade-6,u03-1,,routine,question board: notices become questions,review of science-grade-5 u06-1 day 100,planned,
-science-grade-6,u03-1,,notation,"dated weather table row: date, temperature, rain or snow, wind, sky",review of science-grade-3 u06-1 day 98,planned,
-science-grade-6,u03-1,,term,"bar graph: one square is one centimeter, bars start at the bottom line",review of science-grade-4 u04-2 day 62,planned,no
-science-grade-6,u03-1,,routine,"shown, shown with help, not yet seen",review of science-grade-5 u05-3 day 92,planned,
-science-grade-6,u03-1,,case,ordinary and nested covered cups on the question board,review of science-grade-6 u02-7. planned only,planned,
-science-grade-6,u03-1,,model,consensus transfer model with matter and energy boundaries,review of science-grade-6 u02-7. planned only,planned,
-science-grade-6,u03-1,,model,particle motion arrows vary with temperature,review of science-grade-6 u02-4. planned only,planned,
-science-grade-6,u03-1,,routine,dated change line beside original model,review of science-grade-6 u02-1. planned only,planned,
-science-grade-6,u03-1,,case,three-day temperature and rain readiness table on separate skill routes,review of science-grade-6 u02-7. planned only,planned,
-science-grade-6,u03-1,,case,"puddle water reaches air, linked Earth systems and largest store",day 52 retrieval,planned,
-science-grade-6,u03-1,,case,paired sky and wind strips for independent readiness work,day 54 invented for practice,planned,
-science-grade-6,u03-1,,case,two hail observations and an independent local station series,day 55 class comparison,planned,
-science-grade-6,u03-1,,investigation,"choice of weather time and variable, individual readings and shared station log","day 55 onward, archive route is weaker evidence",planned,
-science-grade-6,u03-1,,case,"ordered ground, hill, cloud base and cloud top readings",day 56 invented profile backup,planned,
-science-grade-6,u03-1,,model,balloon temperature profile linked to particle motion at successive heights,day 56,planned,
-science-grade-6,u03-1,,routine,record unresolved or missing readings before using a separate practice row,review of science-grade-6 u02-1. planned only,planned,
-science-grade-6,u03-1,,case,E52 Town R ice interval followed by rain,"withheld, invented for practice",planned,
-science-grade-6,u03-1,,case,"E53 Town P and Town Q, same surface temperature with hail or rain","withheld, invented for practice",planned,
-science-grade-6,u03-1,,case,E54 Harbor and Bluff four-day series with a rainfall tie,"independent response, invented for practice",planned,
-science-grade-6,u03-1,,case,E55 Town S hail report beside a fresh second observation,"withheld comparison, invented town",planned,
-science-grade-6,u03-1,,case,E56 six-level balloon profile and ice survival through warm air,"withheld, invented for practice",planned,
-science-grade-6,u03-2,,investigation,"read two cups of water, one in the sun and one in shade",review of science-grade-3 u05-2 day 90,planned,
-science-grade-6,u03-2,,term,air is matter: it has weight and occupies space,review of science-grade-5 u01-1 day 1,planned,no
-science-grade-6,u03-2,,term,heat conduction: warmth transfer through a material,review of science-grade-5 u03-1 day 46,planned,no
-science-grade-6,u03-2,,term,heat: energy transfer from a warmer object to a cooler object,review of science-grade-5 u03-2 day 50,planned,no
-science-grade-6,u03-2,,term,lux as the light meter unit,review of science-grade-6 u01-2. planned only,planned,no
-science-grade-6,u03-2,,term,variable and comparison condition,review of science-grade-6 u02-1. planned only,planned,no
-science-grade-6,u03-2,,model,absorbed light path beside warming evidence,review of science-grade-6 u02-3. planned only,planned,
-science-grade-6,u03-2,,term,conduction across a boundary,review of science-grade-6 u02-5. planned only,planned,no
-science-grade-6,u03-2,,term,convection as energy carried in moving fluid,review of science-grade-6 u02-6. planned only,planned,no
-science-grade-6,u03-2,,routine,parallel wash-capacity check before wet work,review of science-grade-6 u02-1. planned only,planned,
-science-grade-6,u03-2,,case,paired sidewalk readings with distinct cloudy comparison and breeze limits,day 57 lesson 4 extract or invented fallback,planned,
-science-grade-6,u03-2,,material,"flexible plastic bottle, tubs and soap film",day 59 first group handling,planned,
-science-grade-6,u03-2,,case,four alternating film movements without a rigid closure,day 59 invented backup,planned,
-science-grade-6,u03-2,,model,rising parcel strip separates warming at comparable pressure from expansion cooling during ascent,"day 60, paper path",planned,
-science-grade-6,u03-2,,routine,"mark measured, inferred and missing links in two class models",days 61 and 62,planned,
-science-grade-6,u03-2,,case,E57 moving shadow crosses one marked parking patch,"withheld, invented for practice",planned,
-science-grade-6,u03-2,,case,E58 two-height air gradients over sand and grass,"withheld, invented for practice",planned,
-science-grade-6,u03-2,,case,E59 trapped air and sliding piston in warm and cool baths,"withheld diagram, invented for practice",planned,
-science-grade-6,u03-2,,case,E60 equal portions of air above road and pond relative to surroundings,"withheld, invented for practice",planned,
-science-grade-6,u03-2,,case,E61 shortcut sunlight arrow above a field,"withheld, invented for practice",planned,
-science-grade-6,u03-2,,case,E62 roof warming and competing sources of cloud water,"withheld, invented for practice",planned,
-science-grade-6,u03-3,,term,reservoir or store: a place where water is held,review of science-grade-5 u05-3 day 92,planned,no
-science-grade-6,u03-3,,term,groundwater: water in spaces below the land surface,review of science-grade-5 u05-3 day 92,planned,no
-science-grade-6,u03-3,,term,ice and snow are solid water,review of science-grade-5 u05-3 day 92,planned,no
-science-grade-6,u03-3,,term,roots take in water,review of science-grade-5 u02-1 day 18,planned,no
-science-grade-6,u03-3,,term,gravity: a pull down,review of science-grade-4 u04-2 day 66,planned,no
-science-grade-6,u03-3,,notation,legend: solid matter and dashed energy arrows,review of science-grade-5 u02-5 day 36,planned,
-science-grade-6,u03-3,,term,whole-gram resolution: the scale changes in 1 g steps,review of science-grade-5 u01-3 day 8,planned,no
-science-grade-6,u03-3,,term,evaporation and condensation at a system boundary,review of science-grade-6 u02-2. planned only,planned,no
-science-grade-6,u03-3,,routine,zero and verify scale before weighing the same assembly,review of science-grade-6 u02-2. planned only,planned,
-science-grade-6,u03-3,,case,empty chilled closed cup with exterior drops,review of science-grade-6 u02-3. planned only,planned,
-science-grade-6,u03-3,,term,temperature tracks average motion,review of science-grade-6 u02-4. planned only,planned,no
-science-grade-6,u03-3,,term,water cycle: connected paths through water stores,day 64 multiple branches,planned,yes
-science-grade-6,u03-3,,term,pure substance: one kind of particle in this model,day 66,planned,yes
-science-grade-6,u03-3,,term,sublimation: solid changes directly to gas,day 66 dry ice record only,planned,yes
-science-grade-6,u03-3,,term,boiling point: temperature at which a liquid boils at a given pressure,day 66,planned,yes
-science-grade-6,u03-3,,term,"molecule: here, one tiny particle of water",day 67,planned,yes
-science-grade-6,u03-3,,term,"state: solid, liquid or gas in the particle model",day 66,planned,yes
-science-grade-6,u03-3,,model,"same particles vibrating in place, sliding close together or moving far apart","day 66, warming and cooling",planned,
-science-grade-6,u03-3,,model,pure-water pressure and temperature diagram with three regions and a boiling boundary,day 66 qualitative only,planned,
-science-grade-6,u03-3,,model,heating trace with fixed-pressure melting plateau,day 66 first introduction,planned,
-science-grade-6,u03-3,,case,"three water states, equal temperature across amounts or states",day 66 comparison,planned,
-science-grade-6,u03-3,,case,complete trays with covered and open cup mass changes,day 63 invented backup,planned,
-science-grade-6,u03-3,,case,clear exterior drops on an intact cold dyed assembly with a mass gain,day 65 invented backup,planned,
-science-grade-6,u03-3,,model,"cloud diagram with separated molecules, droplets on specks and optional ice",day 67 with short reading,planned,
-science-grade-6,u03-3,,text,"Why clouds are visible, short classroom version","day 67 in-plan reading with a diagram, usable without a longer piece",planned,
-science-grade-6,u03-3,,case,E63 unequal initial water masses in wide dish and narrow jar,"withheld, invented for practice",planned,
-science-grade-6,u03-3,,case,E64 valley lake return route through a tree,"withheld, invented for practice",planned,
-science-grade-6,u03-3,,case,E65 cold and room-temperature solid mirrors in moist air,"withheld, invented for practice",planned,
-science-grade-6,u03-3,,case,E66 substance K level melting interval followed by warming,"withheld, invented for practice",planned,
-science-grade-6,u03-3,,case,E67 autumn stream mist and cooling record,"withheld, invented for practice",planned,
-science-grade-6,u03-4,,term,gravity: a pull down,review of science-grade-4 u04-2 day 66,planned,no
-science-grade-6,u03-4,,term,moist air: air containing water,review of science-grade-5 u05-1 day 86,planned,no
-science-grade-6,u03-4,,term,"fair test: keep the same, change one thing, watch one thing",review of science-grade-5 u02-1 day 21,planned,no
-science-grade-6,u03-4,,term,trial: one try of the same test,review of science-grade-5 u06-5 day 113,planned,no
-science-grade-6,u03-4,,routine,plan strip for one tested variable,review of science-grade-6 u02-1. planned only,planned,
-science-grade-6,u03-4,,case,comparison of equal inputs across changed mass and kind,review of science-grade-6 u02-5. planned only,planned,
-science-grade-6,u03-4,,term,saturation: cooling further can turn vapor into liquid,day 68 model,planned,yes
-science-grade-6,u03-4,,term,settling speed: how fast a drop falls through still air,day 70,planned,yes
-science-grade-6,u03-4,,term,circulation: movement around a returning path,day 71,planned,yes
-science-grade-6,u03-4,,model,first cloudy level under crossed starting temperature and vapor inputs,day 68 four-level strips,planned,
-science-grade-6,u03-4,,routine,"predict, reveal a folded parcel output, check the matched input pair",day 68,planned,
-science-grade-6,u03-4,,text,Rising air meets lower pressure,day 69 short original passage beside parcel trials,planned,
-science-grade-6,u03-4,,model,expansion work and cooling followed by condensation in a rising parcel,day 69,planned,
-science-grade-6,u03-4,,case,broad and folded tissue and ball paths at two low settings,day 70 invented backup,planned,
-science-grade-6,u03-4,,case,"small drops rise, join and descend across a marker",day 70 invented water record separate from fan,planned,
-science-grade-6,u03-4,,model,ground-relative drop motion from upward flow and settling through air,day 70,planned,
-science-grade-6,u03-4,,material,clear circulation tray with opposite-end releases,day 71,planned,
-science-grade-6,u03-4,,case,six parallel trays with two warm-end temperatures and three repeats each,day 71 invented backup,planned,
-science-grade-6,u03-4,,model,separate evidence for lift and ice growth in the revised hail sketch,day 72,planned,
-science-grade-6,u03-4,,case,E68 three flight logs with a truncated drier ascent,"withheld, invented for practice",planned,
-science-grade-6,u03-4,,case,E69 flexible parcel with no heat crossing its boundary,"withheld, invented for practice",planned,
-science-grade-6,u03-4,,case,E70 settling speed against upward air speed in spaces per beat,"withheld, invented for practice",planned,
-science-grade-6,u03-4,,case,E71 metered model tanks with a circulation marker,"withheld, invented for practice",planned,
-science-grade-6,u03-4,,case,E72 paired dry bead suspension times and a universal hail growth claim,"withheld, invented for practice",planned,
-science-grade-6,u03-5,,model,particle storyboard: unseen parts retained across a visible change,"review of science-grade-5 u01-4, day 42, day 73 water changes",planned,
-science-grade-6,u03-5,,term,gravity: a pull down,"review of science-grade-4 u04-2, day 66, water return",planned,no
-science-grade-6,u03-5,,case,ordinary and nested covered cups on the question board,"review of science-grade-6 u02-7, planned only, day 73 supplies the arrow",planned,
-science-grade-6,u03-5,,model,motion arrows for different speeds within a sample,"review of science-grade-6 u02-4, planned only, day 73 rebuild from dots",planned,
-science-grade-6,u03-5,,term,thermal energy within a sample depends on amount and state as well as temperature,"review of science-grade-6 u02-4, planned only, day 73 supply both comparisons",planned,no
-science-grade-6,u03-5,,routine,turn an unexplained observation into a board question,"review of science-grade-6 u02-7, planned only, storm extent on day 76",planned,
-science-grade-6,u03-5,,investigation,record a chosen weather variable with the class station team,"review of science-grade-6 u03-1, planned only, personal dated log through day 83",planned,
-science-grade-6,u03-5,,routine,"three-minute station post, personal entry and verification","review of science-grade-6 u03-1, planned only, keep failures separate",planned,
-science-grade-6,u03-5,,model,heating trace and melting interval with energy input,"review of science-grade-6 u03-3, planned only, day 73 fixed-pressure review",planned,
-science-grade-6,u03-5,,model,compare boiling temperatures on a pressure diagram,"review of science-grade-6 u03-3, planned only, day 73 supply the boundary",planned,
-science-grade-6,u03-5,,model,branch water paths and show where energy enters,"review of science-grade-6 u03-3, planned only, day 73 lift and water changes",planned,
-science-grade-6,u03-5,,case,warm-ground ice puzzle with the class lift and cloud results,"review of science-grade-6 u03-4, planned only, day 73 synthesis",planned,
-science-grade-6,u03-5,,case,E73 farm camera and wet hail with solid centers,"withheld, invented for practice",planned,
-science-grade-6,u03-5,,case,P and W tropical storm pure sample and forest watershed,"day 74 independent drafts, invented for practice",planned,
-science-grade-6,u03-5,,case,E74 EP fresh pond at the estuary with a lower-pressure point,"withhold to day 74 final 12 minutes, invented for practice",planned,
-science-grade-6,u03-5,,term,air mass: a large stretch of air with similar temperature and moisture,day 76 winter strip,planned,yes
-science-grade-6,u03-5,,case,E76 Brook and Reed rain a day apart,"withheld, invented for practice",planned,
-science-grade-6,u03-5,,routine,gallery check of support and growth evidence,day 73 return day 72 feedback,planned,
-science-grade-6,u03-5,,routine,private response card matched to a missing or mistaken link,"review of science-grade-6 u02-3, planned only, day 76 after scoring",planned,
-science-grade-6,u03-5,,routine,"shown, shown with help, not yet seen","review of science-grade-4 u01-1, use for unscored paper evidence only",planned,
-science-grade-6,u03-6,,routine,"read, post and check a personal station entry","review of science-grade-6 u03-1, planned only, days 77 to 81",planned,
-science-grade-6,u03-6,,term,relative humidity compared to saturation at the observed temperature,"review of science-grade-6 u03-1, planned only, station key",planned,no
-science-grade-6,u03-6,,term,air pressure measured in hectopascals,"review of science-grade-6 u03-1, planned only, station key",planned,no
-science-grade-6,u03-6,,case,winter boundary between rain and snow on an eight-town strip,"review of science-grade-6 u03-5, planned only, regional question reopened on day 77",planned,
-science-grade-6,u03-6,,investigation,align dated entries beside an independent frontal passage series,day 77 local and archive kept separate,planned,
-science-grade-6,u03-6,,case,inland passage at equal intervals with rain in the third interval,days 77 and 78 invented backup,planned,
-science-grade-6,u03-6,,case,E77 shuffled dawn midday and dusk reports at Q,"withheld, invented for practice",planned,
-science-grade-6,u03-6,,model,time-aligned grids for station pressure and temperature with wind annotations,day 78,planned,
-science-grade-6,u03-6,,case,E78 staggered station V tapes,"withheld, invented for practice",planned,
-science-grade-6,u03-6,,material,removable divider for a clear tray,day 79,planned,
-science-grade-6,u03-6,,term,density: mass in a given volume,"review of science-grade-6 u03-2, planned only, day 79 compare equal volumes",planned,yes
-science-grade-6,u03-6,,investigation,warm and cool water moving at different depths,"review of science-grade-6 u03-4, planned only, replace opposing pours with a divider",planned,
-science-grade-6,u03-6,,case,cool tongue below warm water in three release frames,invented for practice if tray unclear,planned,
-science-grade-6,u03-6,,case,E79 orange and violet submerged inlets,"withheld, invented for practice",planned,
-science-grade-6,u03-6,,term,moist air: air containing water,"review of science-grade-5 u05-1, day 86, retrieve on day 80",planned,no
-science-grade-6,u03-6,,model,parcel rising as pressure decreases with expansion and cooling,"review of science-grade-6 u03-4, planned only, rebuild from class observations and short reading",planned,
-science-grade-6,u03-6,,text,lift and cooling at an advancing cold front,"day 80 original comparison reading, unit field 10",planned,
-science-grade-6,u03-6,,case,E80 station Z shower and north wind,"withheld, invented for practice",planned,
-science-grade-6,u03-6,,model,pressure contribution toward lower pressure with other influences on wind,"day 81, no symbol memorization",planned,
-science-grade-6,u03-6,,routine,align map keys and orientation before comparing layers,day 81,planned,
-science-grade-6,u03-6,,case,northern low with rain confined to center of rising area,day 81 invented for practice,planned,
-science-grade-6,u03-6,,case,E81 eastern high beside advancing cold air,"withheld, invented for practice",planned,
+science-grade-6,u03-1,52,term,hail: pieces of ice falling from a cloud,day 52 anchor,written,yes
+science-grade-6,u03-1,55,term,relative humidity: percent of saturation at the current temperature,day 55 instrument key,written,yes
+science-grade-6,u03-1,55,term,"temperature, read from the thermometer to the nearest mark",review of science-grade-3 u01-1 day 2,written,no
+science-grade-6,u03-1,52,term,interaction: one system affects another,review of science-grade-5 u05-1 day 85,written,no
+science-grade-6,u03-1,52,model,Earth interaction panels: parts linked by observed actions,review of science-grade-5 u05-1 day 85,written,
+science-grade-6,u03-1,52,routine,question board: notices become questions,review of science-grade-5 u06-1 day 100,written,
+science-grade-6,u03-1,55,notation,"dated weather table row: date, temperature, rain or snow, wind, sky",review of science-grade-3 u06-1 day 98,written,
+science-grade-6,u03-1,54,term,"bar graph: one square is one centimeter, bars start at the bottom line",review of science-grade-4 u04-2 day 62,written,no
+science-grade-6,u03-1,52,routine,"shown, shown with help, not yet seen",review of science-grade-5 u05-3 day 92,written,
+science-grade-6,u03-1,52,case,ordinary and nested covered cups on the question board,review of science-grade-6 u02-7. planned only; review of science-grade-6 u02-7 day 50,written,
+science-grade-6,u03-1,52,model,consensus transfer model with matter and energy boundaries,review of science-grade-6 u02-7. planned only; review of science-grade-6 u02-7 day 50,written,
+science-grade-6,u03-1,56,model,particle motion arrows vary with temperature,review of science-grade-6 u02-4. planned only; review of science-grade-6 u02-4 day 36,written,
+science-grade-6,u03-1,56,routine,dated change line beside original model,review of science-grade-6 u02-1. planned only; review of science-grade-6 u02-1 day 20,written,
+science-grade-6,u03-1,54,case,three-day temperature and rain readiness table on separate skill routes,review of science-grade-6 u02-7. planned only; review of science-grade-6 u02-7 day 51,written,
+science-grade-6,u03-1,52,case,"puddle water reaches air, linked Earth systems and largest store",day 52 retrieval,written,
+science-grade-6,u03-1,54,case,paired sky and wind strips for independent readiness work,day 54 invented for practice,written,
+science-grade-6,u03-1,55,case,two hail observations and an independent local station series,day 55 class comparison,written,
+science-grade-6,u03-1,55,investigation,"choice of weather time and variable, individual readings and shared station log","day 55 onward, archive route is weaker evidence",written,
+science-grade-6,u03-1,56,case,"ordered ground, hill, cloud base and cloud top readings",day 56 invented profile backup,written,
+science-grade-6,u03-1,56,model,balloon temperature profile linked to particle motion at successive heights,day 56,written,
+science-grade-6,u03-1,55,routine,record unresolved or missing readings before using a separate practice row,review of science-grade-6 u02-1. planned only; review of science-grade-6 u02-1 day 18,written,
+science-grade-6,u03-1,52,case,E52 Town R ice interval followed by rain,"withheld, invented for practice",written,
+science-grade-6,u03-1,53,case,"E53 Town P and Town Q, same surface temperature with hail or rain","withheld, invented for practice",written,
+science-grade-6,u03-1,54,case,E54 Harbor and Bluff four-day series with a rainfall tie,"independent response, invented for practice",written,
+science-grade-6,u03-1,55,case,E55 Town S hail report beside a fresh second observation,"withheld comparison, invented town",written,
+science-grade-6,u03-1,56,case,E56 six-level balloon profile and ice survival through warm air,"withheld, invented for practice",written,
+science-grade-6,u03-2,57,investigation,"read two cups of water, one in the sun and one in shade",review of science-grade-3 u05-2 day 90,written,
+science-grade-6,u03-2,59,term,air is matter: it has weight and occupies space,review of science-grade-5 u01-1 day 1,written,no
+science-grade-6,u03-2,58,term,heat conduction: warmth transfer through a material,review of science-grade-5 u03-1 day 46,written,no
+science-grade-6,u03-2,59,term,heat: energy transfer from a warmer object to a cooler object,review of science-grade-5 u03-2 day 50,written,no
+science-grade-6,u03-2,57,term,lux as the light meter unit,review of science-grade-6 u01-2. planned only; review of science-grade-6 u01-2 day 5,written,no
+science-grade-6,u03-2,57,term,variable and comparison condition,review of science-grade-6 u02-1. planned only; review of science-grade-6 u02-1 day 21,written,no
+science-grade-6,u03-2,58,model,absorbed light path beside warming evidence,review of science-grade-6 u02-3. planned only; review of science-grade-6 u02-3 day 33,written,
+science-grade-6,u03-2,58,term,conduction across a boundary,review of science-grade-6 u02-5. planned only; review of science-grade-6 u02-5 day 41,written,no
+science-grade-6,u03-2,58,term,convection as energy carried in moving fluid,review of science-grade-6 u02-6. planned only; review of science-grade-6 u02-6 day 46,written,no
+science-grade-6,u03-2,59,routine,parallel wash-capacity check before wet work,review of science-grade-6 u02-1. planned only; review of science-grade-6 u02-1 day 18,written,
+science-grade-6,u03-2,57,case,paired sidewalk readings with distinct cloudy comparison and breeze limits,day 57 lesson 4 extract or invented fallback,written,
+science-grade-6,u03-2,59,material,"flexible plastic bottle, tubs and soap film",day 59 first group handling,written,
+science-grade-6,u03-2,59,case,four alternating film movements without a rigid closure,day 59 invented backup,written,
+science-grade-6,u03-2,60,model,rising parcel strip separates warming at comparable pressure from expansion cooling during ascent,"day 60, paper path",written,
+science-grade-6,u03-2,61,routine,"mark measured, inferred and missing links in two class models",days 61 and 62,written,
+science-grade-6,u03-2,57,case,E57 moving shadow crosses one marked parking patch,"withheld, invented for practice",written,
+science-grade-6,u03-2,58,case,E58 two-height air gradients over sand and grass,"withheld, invented for practice",written,
+science-grade-6,u03-2,59,case,E59 trapped air and sliding piston in warm and cool baths,"withheld diagram, invented for practice",written,
+science-grade-6,u03-2,60,case,E60 equal portions of air above road and pond relative to surroundings,"withheld, invented for practice",written,
+science-grade-6,u03-2,61,case,E61 shortcut sunlight arrow above a field,"withheld, invented for practice",written,
+science-grade-6,u03-2,62,case,E62 roof warming and competing sources of cloud water,"withheld, invented for practice",written,
+science-grade-6,u03-3,63,term,reservoir or store: a place where water is held,review of science-grade-5 u05-3 day 92,written,no
+science-grade-6,u03-3,63,term,groundwater: water in spaces below the land surface,review of science-grade-5 u05-3 day 92,written,no
+science-grade-6,u03-3,64,term,ice and snow are solid water,review of science-grade-5 u05-3 day 92,written,no
+science-grade-6,u03-3,64,term,roots take in water,review of science-grade-5 u02-1 day 18,written,no
+science-grade-6,u03-3,64,term,gravity: a pull down,review of science-grade-4 u04-2 day 66,written,no
+science-grade-6,u03-3,64,notation,legend: solid matter and dashed energy arrows,review of science-grade-5 u02-5 day 36,written,
+science-grade-6,u03-3,63,term,whole-gram resolution: the scale changes in 1 g steps,review of science-grade-5 u01-3 day 8,written,no
+science-grade-6,u03-3,65,term,evaporation and condensation at a system boundary,review of science-grade-6 u02-2. planned only; review of science-grade-6 u02-2 day 26 and day 28,written,no
+science-grade-6,u03-3,63,routine,zero and verify scale before weighing the same assembly,review of science-grade-6 u02-2. planned only; review of science-grade-6 u02-5 day 42,written,
+science-grade-6,u03-3,65,case,empty chilled closed cup with exterior drops,review of science-grade-6 u02-3. planned only; review of science-grade-6 u02-3 day 29,written,
+science-grade-6,u03-3,66,term,temperature tracks average motion,review of science-grade-6 u02-4. planned only; review of science-grade-6 u02-4 day 39,written,no
+science-grade-6,u03-3,64,term,water cycle: connected paths through water stores,day 64 multiple branches,written,yes
+science-grade-6,u03-3,66,term,pure substance: one kind of particle in this model,day 66,written,yes
+science-grade-6,u03-3,66,term,sublimation: solid changes directly to gas,day 66 dry ice record only,written,yes
+science-grade-6,u03-3,66,term,boiling point: temperature at which a liquid boils at a given pressure,day 66,written,yes
+science-grade-6,u03-3,67,term,"molecule: here, one tiny particle of water",day 67,written,yes
+science-grade-6,u03-3,66,term,"state: solid, liquid or gas in the particle model",day 66,written,yes
+science-grade-6,u03-3,66,model,"same particles vibrating in place, sliding close together or moving far apart","day 66, warming and cooling",written,
+science-grade-6,u03-3,66,model,pure-water pressure and temperature diagram with three regions and a boiling boundary,day 66 qualitative only,written,
+science-grade-6,u03-3,66,model,heating trace with fixed-pressure melting plateau,day 66 first introduction,written,
+science-grade-6,u03-3,66,case,"three water states, equal temperature across amounts or states",day 66 comparison,written,
+science-grade-6,u03-3,63,case,complete trays with covered and open cup mass changes,day 63 invented backup,written,
+science-grade-6,u03-3,65,case,clear exterior drops on an intact cold dyed assembly with a mass gain,day 65 invented backup,written,
+science-grade-6,u03-3,67,model,"cloud diagram with separated molecules, droplets on specks and optional ice",day 67 with short reading,written,
+science-grade-6,u03-3,67,text,"Why clouds are visible, short classroom version","day 67 in-plan reading with a diagram, usable without a longer piece",written,
+science-grade-6,u03-3,63,case,E63 unequal initial water masses in wide dish and narrow jar,"withheld, invented for practice",written,
+science-grade-6,u03-3,64,case,E64 valley lake return route through a tree,"withheld, invented for practice",written,
+science-grade-6,u03-3,65,case,E65 cold and room-temperature solid mirrors in moist air,"withheld, invented for practice",written,
+science-grade-6,u03-3,66,case,E66 substance K level melting interval followed by warming,"withheld, invented for practice",written,
+science-grade-6,u03-3,67,case,E67 autumn stream mist and cooling record,"withheld, invented for practice",written,
+science-grade-6,u03-4,70,term,gravity: a pull down,review of science-grade-4 u04-2 day 66,written,no
+science-grade-6,u03-4,68,term,moist air: air containing water,review of science-grade-5 u05-1 day 86,written,no
+science-grade-6,u03-4,71,term,"fair test: keep the same, change one thing, watch one thing",review of science-grade-5 u02-1 day 21,written,no
+science-grade-6,u03-4,71,term,trial: one try of the same test,review of science-grade-5 u06-5 day 113,written,no
+science-grade-6,u03-4,71,routine,plan strip for one tested variable,review of science-grade-6 u02-1. planned only; review of science-grade-6 u02-1 day 21,written,
+science-grade-6,u03-4,71,case,comparison of equal inputs across changed mass and kind,review of science-grade-6 u02-5. planned only; review of science-grade-6 u02-5 day 42,written,
+science-grade-6,u03-4,68,term,saturation: cooling further can turn vapor into liquid,day 68 model,written,yes
+science-grade-6,u03-4,70,term,settling speed: how fast a drop falls through still air,day 70,written,yes
+science-grade-6,u03-4,71,term,circulation: movement around a returning path,day 71,written,yes
+science-grade-6,u03-4,68,model,first cloudy level under crossed starting temperature and vapor inputs,day 68 four-level strips,written,
+science-grade-6,u03-4,68,routine,"predict, reveal a folded parcel output, check the matched input pair",day 68,written,
+science-grade-6,u03-4,69,text,Rising air meets lower pressure,day 69 short original passage beside parcel trials,written,
+science-grade-6,u03-4,69,model,expansion work and cooling followed by condensation in a rising parcel,day 69,written,
+science-grade-6,u03-4,70,case,broad and folded tissue and ball paths at two low settings,day 70 invented backup,written,
+science-grade-6,u03-4,70,case,"small drops rise, join and descend across a marker",day 70 invented water record separate from fan,written,
+science-grade-6,u03-4,70,model,ground-relative drop motion from upward flow and settling through air,day 70,written,
+science-grade-6,u03-4,71,material,clear circulation tray with opposite-end releases,day 71,written,
+science-grade-6,u03-4,71,case,six parallel trays with two warm-end temperatures and three repeats each,day 71 invented backup,written,
+science-grade-6,u03-4,72,model,separate evidence for lift and ice growth in the revised hail sketch,day 72,written,
+science-grade-6,u03-4,68,case,E68 three flight logs with a truncated drier ascent,"withheld, invented for practice",written,
+science-grade-6,u03-4,69,case,E69 flexible parcel with no heat crossing its boundary,"withheld, invented for practice",written,
+science-grade-6,u03-4,70,case,E70 settling speed against upward air speed in spaces per beat,"withheld, invented for practice",written,
+science-grade-6,u03-4,71,case,E71 metered model tanks with a circulation marker,"withheld, invented for practice",written,
+science-grade-6,u03-4,72,case,E72 paired dry bead suspension times and a universal hail growth claim,"withheld, invented for practice",written,
+science-grade-6,u03-5,73,model,particle storyboard: unseen parts retained across a visible change,"review of science-grade-5 u01-4, day 42, day 73 water changes; review of science-grade-5 u01-4",written,
+science-grade-6,u03-5,73,term,gravity: a pull down,"review of science-grade-4 u04-2, day 66, water return; review of science-grade-4 u04-2",written,no
+science-grade-6,u03-5,73,case,ordinary and nested covered cups on the question board,"review of science-grade-6 u02-7, planned only, day 73 supplies the arrow; review of science-grade-6 u02-7",written,
+science-grade-6,u03-5,73,model,motion arrows for different speeds within a sample,"review of science-grade-6 u02-4, planned only, day 73 rebuild from dots; review of science-grade-6 u02-4",written,
+science-grade-6,u03-5,73,term,thermal energy within a sample depends on amount and state as well as temperature,"review of science-grade-6 u02-4, planned only, day 73 supply both comparisons; review of science-grade-6 u02-4",written,no
+science-grade-6,u03-5,73,routine,turn an unexplained observation into a board question,"review of science-grade-6 u02-7, planned only, storm extent on day 76; review of science-grade-6 u02-7",written,
+science-grade-6,u03-5,73,investigation,record a chosen weather variable with the class station team,"review of science-grade-6 u03-1, planned only, personal dated log through day 83; review of science-grade-6 u03-1",written,
+science-grade-6,u03-5,73,routine,"three-minute station post, personal entry and verification","review of science-grade-6 u03-1, planned only, keep failures separate; review of science-grade-6 u03-1",written,
+science-grade-6,u03-5,73,model,heating trace and melting interval with energy input,"review of science-grade-6 u03-3, planned only, day 73 fixed-pressure review; review of science-grade-6 u03-3",written,
+science-grade-6,u03-5,73,model,compare boiling temperatures on a pressure diagram,"review of science-grade-6 u03-3, planned only, day 73 supply the boundary; review of science-grade-6 u03-3",written,
+science-grade-6,u03-5,73,model,branch water paths and show where energy enters,"review of science-grade-6 u03-3, planned only, day 73 lift and water changes; review of science-grade-6 u03-3",written,
+science-grade-6,u03-5,73,case,warm-ground ice puzzle with the class lift and cloud results,"review of science-grade-6 u03-4, planned only, day 73 synthesis; review of science-grade-6 u03-4",written,
+science-grade-6,u03-5,73,case,E73 farm camera and wet hail with solid centers,"withheld, invented for practice",written,
+science-grade-6,u03-5,74,case,P and W tropical storm pure sample and forest watershed,"day 74 independent drafts, invented for practice",written,
+science-grade-6,u03-5,74,case,E74 EP fresh pond at the estuary with a lower-pressure point,"withhold to day 74 final 12 minutes, invented for practice",written,
+science-grade-6,u03-5,76,term,air mass: a large stretch of air with similar temperature and moisture,day 76 winter strip,written,yes
+science-grade-6,u03-5,76,case,E76 Brook and Reed rain a day apart,"withheld, invented for practice",written,
+science-grade-6,u03-5,73,routine,gallery check of support and growth evidence,day 73 return day 72 feedback,written,
+science-grade-6,u03-5,76,routine,private response card matched to a missing or mistaken link,"review of science-grade-6 u02-3, planned only, day 76 after scoring; review of science-grade-6 u02-3",written,
+science-grade-6,u03-5,73,routine,"shown, shown with help, not yet seen","review of science-grade-4 u01-1, use for unscored paper evidence only; review of science-grade-4 u01-1",written,
+science-grade-6,u03-6,77,routine,"read, post and check a personal station entry","review of science-grade-6 u03-1, planned only, days 77 to 81; review of science-grade-6 u03-1",written,
+science-grade-6,u03-6,77,term,relative humidity compared to saturation at the observed temperature,"review of science-grade-6 u03-1, planned only, station key; review of science-grade-6 u03-1",written,no
+science-grade-6,u03-6,77,term,air pressure measured in hectopascals,"review of science-grade-6 u03-1, planned only, station key; review of science-grade-6 u03-1",written,no
+science-grade-6,u03-6,77,case,winter boundary between rain and snow on an eight-town strip,"review of science-grade-6 u03-5, planned only, regional question reopened on day 77; review of science-grade-6 u03-5",written,
+science-grade-6,u03-6,77,investigation,align dated entries beside an independent frontal passage series,day 77 local and archive kept separate,written,
+science-grade-6,u03-6,77,case,inland passage at equal intervals with rain in the third interval,days 77 and 78 invented backup,written,
+science-grade-6,u03-6,77,case,E77 shuffled dawn midday and dusk reports at Q,"withheld, invented for practice",written,
+science-grade-6,u03-6,78,model,time-aligned grids for station pressure and temperature with wind annotations,day 78,written,
+science-grade-6,u03-6,78,case,E78 staggered station V tapes,"withheld, invented for practice",written,
+science-grade-6,u03-6,79,material,removable divider for a clear tray,day 79,written,
+science-grade-6,u03-6,79,term,density: mass in a given volume,"review of science-grade-6 u03-2, planned only, day 79 compare equal volumes; review of science-grade-6 u03-2",written,yes
+science-grade-6,u03-6,79,investigation,warm and cool water moving at different depths,"review of science-grade-6 u03-4, planned only, replace opposing pours with a divider; review of science-grade-6 u03-4",written,
+science-grade-6,u03-6,79,case,cool tongue below warm water in three release frames,invented for practice if tray unclear,written,
+science-grade-6,u03-6,79,case,E79 orange and violet submerged inlets,"withheld, invented for practice",written,
+science-grade-6,u03-6,80,term,moist air: air containing water,"review of science-grade-5 u05-1, day 86, retrieve on day 80; review of science-grade-5 u05-1",written,no
+science-grade-6,u03-6,80,model,parcel rising as pressure decreases with expansion and cooling,"review of science-grade-6 u03-4, planned only, rebuild from class observations and short reading; review of science-grade-6 u03-4",written,
+science-grade-6,u03-6,80,text,lift and cooling at an advancing cold front,"day 80 original comparison reading, unit field 10",written,
+science-grade-6,u03-6,80,case,E80 station Z shower and north wind,"withheld, invented for practice",written,
+science-grade-6,u03-6,81,model,pressure contribution toward lower pressure with other influences on wind,"day 81, no symbol memorization",written,
+science-grade-6,u03-6,81,routine,align map keys and orientation before comparing layers,day 81,written,
+science-grade-6,u03-6,81,case,northern low with rain confined to center of rising area,day 81 invented for practice,written,
+science-grade-6,u03-6,81,case,E81 eastern high beside advancing cold air,"withheld, invented for practice",written,
 science-grade-6,u03-7,,routine,close personal log with date and units checked against the shared log,"review of science-grade-6 u03-1, planned only, day 83 use day 77 feedback",planned,
 science-grade-6,u03-7,,model,linked front and lifting explanation with uncertainty,"review of science-grade-6 u03-6, planned only, day 82 supply map and band",planned,
 science-grade-6,u03-7,,case,winter storm questions used to choose a forecast,"review of science-grade-6 u03-5, planned only, lesson 18 revisit",planned,
@@ -1053,3 +1053,56 @@ science-grade-6,u02-4,39,skill,distinguish average particle kinetic energy from 
 science-grade-6,u02-4,39,model,duplicate a dot strip to vary particle count alone,Keep the same relative distribution of speeds.,written,
 science-grade-6,u02-4,39,term,thermal energy includes random particle motion and interactions between particles,Full definition. The duplicated strip represents only the motion contribution.,written,yes
 science-grade-6,u02-5,41,term,thermal equilibrium: equal temperatures with no net heat transfer between the objects,Through the wall. Motion continues.,written,yes
+science-grade-6,u03-1,52,notation,solid matter arrows and dashed energy arrows,review of science-grade-6 u02-1 day 18,written,
+science-grade-6,u03-1,52,term,evaporation: liquid water leaving into the air,review of science-grade-6 u02-2 day 26,written,no
+science-grade-6,u03-1,52,skill,separate a storm observation from a possible cause,Report first and keep causes tentative.,written,
+science-grade-6,u03-1,53,skill,mark unsampled heights and select measuring positions,Single ground site and balloon prediction.,written,
+science-grade-6,u03-1,54,skill,compare successive rainfall bars including equal values,Use the scale printed for the series.,written,
+science-grade-6,u03-1,55,text,Archive choices: two dated station series with uneven times,Keep gaps in wind and pressure.,written,
+science-grade-6,u03-1,55,case,Driggs airport display at 12:56 MDT or emergency display,Reserved day 55 observation.,written,
+science-grade-6,u03-1,55,notation,wind from the direction opposite ribbon drift,Still air and ambiguous movement are different.,written,
+science-grade-6,u03-1,55,skill,compare hail days with a personal observation without claiming a rule,Read the same field across records.,written,
+science-grade-6,u03-1,56,text,Midnight balloon: ordered Salem sounding and matching table,Separate from the class site and hail report.,written,
+science-grade-6,u03-1,56,skill,distinguish ice formation conditions from evidence of survival,Test descent through a warmer layer.,written,
+science-grade-6,u03-1,56,model,ice particles vibrate about fixed positions,Compare with air particle motion.,written,
+science-grade-6,u03-2,57,skill,match probe heights and record exposure limitations,"Monitor breeze, timing and instrument steps.",written,
+science-grade-6,u03-2,58,model,surface contact and moving air on a single-height energy diagram,Read direction from measured temperatures without inferring order.,written,
+science-grade-6,u03-2,59,skill,check film integrity before inferring volume changes,Preserve failed trials.,written,
+science-grade-6,u03-2,60,skill,compare parcel density with nearby air of like composition and pressure,Separate vertical motion from random particle motion.,written,
+science-grade-6,u03-2,61,skill,evaluate the evidence for one link in a larger storm system,Preserve disagreement and mark missing links.,written,
+science-grade-6,u03-2,62,skill,compare evidence across two sketches to locate the gap in the water route,Separate energy movement from water supply.,written,
+science-grade-6,u03-3,63,term,evaporation: liquid water leaving into the air,review of science-grade-6 u02-2 day 26,written,no
+science-grade-6,u03-3,63,skill,track escaping water particles across the rim of a weighed assembly,Compare each assembly with its own starting mass.,written,
+science-grade-6,u03-3,64,term,"precipitation: water falling from clouds as rain, snow or hail",Place the downward pull on the falling water.,written,yes
+science-grade-6,u03-3,65,skill,"combine mass change, dye location and seal integrity to infer an outside water source",Color alone cannot settle the source.,written,
+science-grade-6,u03-3,66,term,heat: energy transfer from a warmer object to a cooler object,review of science-grade-6 u02-1 day 18,written,no
+science-grade-6,u03-3,66,skill,compare boiling boundaries at two pressures without calculating,Hold pressure steady along each horizontal trace.,written,
+science-grade-6,u03-3,67,term,droplet: a tiny liquid drop,Distinguish a liquid group from its individual molecules.,written,yes
+science-grade-6,u03-3,67,term,ice crystal: solid water with particles in an ordered arrangement,Use vibration marks.,written,yes
+science-grade-6,u03-3,67,skill,link evidence in a cloud text and molecular diagram to an observation at a cold surface,Keep the surface observation distinct from airborne condensation.,written,
+science-grade-6,u03-4,68,term,air parcel: an imagined bubble of air followed as it moves,review of science-grade-6 u03-2 day 60,written,no
+science-grade-6,u03-4,68,skill,match parcel trials by actual vapor amount when changing starting temperature,Keep the rise and specks fixed.,written,
+science-grade-6,u03-4,69,skill,distinguish the height shown in a parcel table from a mechanism supplied by text,Compare matched temperatures and identify what remains unknown.,written,
+science-grade-6,u03-4,71,skill,record dye position at one depth and equal intervals across repeated temperature contrasts,Actual energy input is unmeasured.,written,
+science-grade-6,u03-4,72,skill,distinguish repeated evidence of support from evidence of water freezing onto ice,Compare overlapping tray outcomes and repeat fan paths.,written,
+science-grade-6,u03-4,72,model,water paths from precipitation to runoff and groundwater on the hail diagram,review of science-grade-6 u03-3 day 64,written,
+science-grade-6,u03-5,73,skill,revise a hail mechanism caption using dated observations and a particle change,day 73 evidence audit,written,
+science-grade-6,u03-5,74,routine,three-minute weather entry and verification,review of science-grade-6 u03-1,written,
+science-grade-6,u03-5,74,model,rising-air expansion and visible cloud material,review of science-grade-6 u03-4,written,
+science-grade-6,u03-5,75,routine,preserve original marks and revise in a second color,review of science-grade-6 u02-7,written,
+science-grade-6,u03-5,75,routine,index locations on closed work without adding evidence,day 75 unscored response,written,
+science-grade-6,u03-5,76,routine,label an optional teacher observation separately in the class log only,day 76 preserves the gap on student logs,written,
+science-grade-6,u03-5,76,skill,ask a testable question about air differences on a regional strip,name a measurement and location,written,
+science-grade-6,u03-5,76,routine,weather log and question board,review of science-grade-6 u03-1,written,
+science-grade-6,u03-6,77,routine,pool weather readings by station and time with units and separate flagged comparison rows,retain all gaps in the measured series,written,
+science-grade-6,u03-6,78,routine,"read, post and check a personal station entry",review of science-grade-6 u03-1,written,
+science-grade-6,u03-6,78,case,synchronized inland passage and wind change,review of science-grade-6 u03-6,written,
+science-grade-6,u03-6,78,skill,compare the largest change over equal time steps with the timing of a minimum,day 78 graph analysis,written,
+science-grade-6,u03-6,79,routine,"read, post and check a personal station entry",review of science-grade-6 u03-1,written,
+science-grade-6,u03-6,79,skill,compare flow evidence at two times in a divider release,day 79 preserve unclear edges,written,
+science-grade-6,u03-6,80,routine,"read, post and check a personal station entry",review of science-grade-6 u03-1,written,
+science-grade-6,u03-6,80,skill,distinguish tray and station observations from a mechanism supplied by a reading,day 80 compare sources before revising causes,written,
+science-grade-6,u03-6,80,term,density in equal volumes,review of science-grade-6 u03-2,written,no
+science-grade-6,u03-6,81,routine,"read, post and check a personal station entry",review of science-grade-6 u03-1,written,
+science-grade-6,u03-6,81,model,expanding parcel and cloud material,review of science-grade-6 u03-4,written,
+science-grade-6,u03-6,81,skill,distinguish observed map overlap from possible limits on rainfall,day 81 north and center comparison,written,
