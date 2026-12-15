@@ -133,12 +133,12 @@ from_day,to_day,what,where,minutes,error,note
 55,56,s05-E16,Repair by letter groups,3,D,"group D, three minutes with the teacher; a plant in sunlight with no water, dated"
 54,56,day 54 plan,Return and read the feedback,0,,each child gets their plan with one written next step for one component
 55,56,day 55 records,Return and read the feedback,0,,each child gets their records with one written next step for one component
-60,61,s06-X60a,Return and repair,3,A,"two route cards, a brown seed path and a yellow powder path; touch each and say which is which"
-61,62,s06-X61a,Return and repair,3,B,a drawn-on animal that cannot hold a seed beside a plain sock that does; touch the one that moved the seed
+60,61,s06-X60a,warm-up,3,A,"two route cards, a brown seed path and a yellow powder path; touch each and say which is which"
+61,62,s06-X61a,warm-up,3,B,a drawn-on animal that cannot hold a seed beside a plain sock that does; touch the one that moved the seed
 62,65,s06-X62a,Repair by letter groups,0,D,"in the same slot as group D; smooth and hooked on the same cloth, limit the every-seed claim"
 63,64,day 63 records,"Feedback, revise, try, record",3,,"each child reads one written note and a picture; a partner reads it, an adult reads it aloud when the record says so"
 63,65,"day 63 records, group A",Repair by letter groups,0,A,in the same slot as the day 64 records for group A
-64,65,day 64 scored records,Scored work returned,5,,each child gets their model and record with one written next step; six rotating children say theirs back
+64,65,day 64 scored records,Scored work returned,5,,"each child receives a next step, points to trial evidence and shows a repair picture; check all against the slips"
 64,65,"day 64 records, group A",Repair by letter groups,3,A,"two route cards, label seed and powder apart, revise the labels"
 64,65,"day 64 records, group B",Repair by letter groups,3,B,"test whether the model moves a card between places, then repair it"
 64,65,"day 64 records, group C",Repair by letter groups,3,C,trace a nectar visit and the powder left on the way
