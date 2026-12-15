@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece [cards-exits-55-58](cards-exits-55-58.md).
 
+Check both responses from every child. On day 55 scan movable tally marks before collecting the arrow slip. On day 56 scan held touches by section and collect action drawings. On day 57 check the target, affected part and direction of harm. On day 58 check the bottle comparison and collect benefit arrows. Both partners speak where asked. Use an error letter only for the stated belief. Leave unseen responses open.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 55
