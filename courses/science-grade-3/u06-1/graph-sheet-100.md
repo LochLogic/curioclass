@@ -8,7 +8,7 @@ credit: ours
 
 # Graph sheet (day 100)
 
-Name or group: ______ Season: ______
+Name or group: ______ Four seasons
 
 Title: ______
 
@@ -18,10 +18,6 @@ Scale (bar graph): the side counts by ______.
 
 Side label: ______ Bottom label: ______
 
-(a large grid of squares, 12 rows tall and 6 columns wide, for the bar graph)
+Use squared paper for the team display. Allow 15 spaces of two days for each season. Label the seasons. Compare the graph with the four counts. Read the key aloud.
 
-(a row of six boxes for the picture graph)
-
-I read my key aloud: yes  no
-
-My graph shows ______ days.
+Make your own graph on fresh squared paper.

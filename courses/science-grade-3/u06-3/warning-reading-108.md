@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-3
 unit: 6.3
 version: draft
@@ -8,7 +9,9 @@ credit: ours
 
 # Warning reading (day 108)
 
-Read aloud once, in our own words, from a public weather-service briefing for Omaha, Nebraska, dated December 17, 2025. It is a place far away. It is a warning, not an account of damage. No one is asked for a story from home.
+Read aloud once, in our own words, from a public weather-service briefing for Omaha, Nebraska, dated December 17, 2025. Use this historical report only. It is a warning, not an account of damage. No one is asked for a story from home.
+
+Pause after the place, after the description of Thursday’s gusts and after the advice. Check each child’s entry before going on.
 
 ## The reading
 

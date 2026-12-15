@@ -8,7 +8,7 @@ credit: ours
 
 # Lightning protection evidence (day 111)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Paper only. No story and no storm watching. No explanation of how lightning forms.
+Invented for practice. Paper only. No story and no storm watching. No explanation of how lightning forms.
 
 ## A labeled drawing
 
@@ -28,4 +28,4 @@ Ten model houses. Goal: at most 3 houses damaged. Limit: at most 9 tokens. Three
 
 ## Your task
 
-Mark the goal box and the limit box for each design. Write a claim with the merit frame. Revise your arrows: the hazard, the design, less harm.
+Mark the goal box and the limit box for each design. Show both marks for each row. Write your claim alone. Revise your arrows: the hazard, the design, less harm.
