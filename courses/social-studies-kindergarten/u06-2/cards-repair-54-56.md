@@ -9,13 +9,13 @@ credit: ours
 
 Used only in the hand-back minutes, never as an exit.
 
-## C and J (day 55 opening, 3 minutes)
+## C and J (day 55 opening, 3 minutes or 4 for many)
 
 A snow card (a child in a coat on a snowy day) and a sun card (a child in shade on a hot day), sorted into need and want hoops with "I think ..., because ...". New cards for the retry: a woolly scarf in winter, a straw mat on warm sand. Say: "What a person needs depends on the day."
 
-## D (day 56 opening, 2 minutes)
+## D (day 56 opening, 2 minutes or 3 for many)
 
-Two sentences side by side, read aloud: "I like the kite." "There is only room for one, so I choose the kite because ..." Children say which sentence gives the limit. New pair for the retry: two pieces of fruit and one plate.
+Two sentences side by side, read aloud: "I like the kite." "There is only room for one, so I choose the kite because ..." Children say which sentence gives the limit. New pair for the retry: two play fruits and a stand that holds just one.
 
 ## F and G (day 57 opening)
 
