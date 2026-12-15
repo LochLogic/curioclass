@@ -18,9 +18,11 @@ Print the section's shared sheets, current exits-32-33.md when present, teacher-
 
 ## Running the section
 
-Day 32 receives ten repair minutes for E31, then supplies role/exchange explanations directly. Each learner locates one resource link on a partial web. Day 33 starts with ten-minute E/J repair, compares separate R33 strips and returns a single conditional statement. Six 45-second public turns fit five minutes; everyone submits paper. K returns on day 34 in five minutes.
+On days 32 and 33 put retained matter in Warm-up and the separate gas correction in On your own. Day 32 begins its explanation with the class observation table. Model N4, then have everyone show the resource and receiver before choosing another link alone.
 
-Every student may pass in public talk. Hear rotating six and mark who, with paper evidence from everyone. Planned-only prerequisite records are not proof of completed teaching; supply direct illustrated explanations. Read records aloud before independent reading. Student pages stay within 350 words, with plain printed stems and 15-word sentences.
+Day 33 separates the Australian report from the invented patch. Check every strip choice before children write a conditional claim. Carry the shared food link to day 34.
+
+On each teaching day, scan every child's retrieval and check every response together before releasing the class. Repeat a missed distinction with its source. Allow one five-minute repair in Warm-up. During On your own meet the group selected from the last exit. Give the same contrast on paper if more children need it. Public talk is optional. Record speakers separately. Give each child four minutes alone on the covered slip and collect all thirty before cleanup.
 
 ## Safety and alternatives
 
