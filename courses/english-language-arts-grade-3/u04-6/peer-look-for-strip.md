@@ -7,7 +7,7 @@ credit: ours
 ---
 # Peer look-for strip (day 143)
 
-Print one for each pair, one side. The partner reads the essay aloud, then answers the one look-for in the box. The partner then asks one question and writes it below.
+Print one for each child, one side. The partner reads the essay aloud, then answers the one look-for in the box. The partner then asks one question and writes it below.
 
 Look-for: Does the link word say how the reason and the opinion are related?
 
@@ -20,3 +20,5 @@ How the reason and the opinion are related: ____________________________________
 Yes ____ Not yet ____
 
 My question for the writer: ________________________________________
+
+My change after I heard the answer ________________________________________

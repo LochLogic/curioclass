@@ -26,11 +26,11 @@ Eight folded ballots in a bag. Two child counters take turns: one calls the name
 
 ## Four cards: election, or vote on a matter
 
-1. A walking group picks the leader who carries the map. (election)
-2. The same walking group picks which path to walk today. (vote on a matter)
-3. A bird-feeder club picks its leader for the spring. (election)
-4. The bird-feeder club picks apples or pears for its snack. (vote on a matter)
+1. A recycling group picks a leader to carry the bin.
+2. The group picks a blue or green bin.
+3. A bird-feeder club picks its leader.
+4. The club picks apples or pears for a snack.
 
 ## For the teacher
 
-The brackets give the answers; the cards are for teaching. Counters rotate and are never the candidates, who are made up. None of these cases is used in an exit card.
+Scan each signal, first for the longer row, then for election or matter. Cards 1 and 3 choose leaders. Cards 2 and 4 choose things. Give each child just the rule card to draw from. Counters rotate and are never the candidates, who are made up. None of these cases is used in an exit card.
