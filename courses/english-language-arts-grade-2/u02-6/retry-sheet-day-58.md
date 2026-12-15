@@ -19,8 +19,8 @@ F. What does measure mean? ______
 
 G. Does brush mean a tool or a quick touch? ______
 
-H. Use check to explain recheck. ______
+H. "Others can recheck the numbers." Use check to explain recheck. ______
 
 I. What word is inside cleaning? ______
 
-J. Use both parts to explain notebook. ______
+J. "The brush goes back in the toolbox." Use both parts to explain toolbox. ______

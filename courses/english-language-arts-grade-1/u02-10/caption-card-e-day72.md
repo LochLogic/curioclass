@@ -9,6 +9,8 @@ credit: ours
 
 Print "invented for practice" at the foot. A picture of Mina drawing three labeled sky objects, with the working text on separate lines and no end marks. The teacher reads it aloud. It is a practice date, not an observation record. Answers are not printed here.
 
-- Line one: the name and the date as written on the card.
-- Line two to four: three sentences, one of which is a question.
-- Line five: a three-word list.
+- mina, november 14 2026
+- I drew the moon
+- Did you see it
+- Look at my drawing
+- My list: bell rope pail

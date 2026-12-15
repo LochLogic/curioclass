@@ -20,14 +20,14 @@ For reading, cover the art and set aside the exit line. At the table hear the lo
 ## The ideas, at an adult's level
 
 - **A point and its reasons are different sentences.** What the writer wants is the point; why is the reason.
-- **Clearing something changes what can happen.** Without branches on the path, carts have room to roll.
+- **A connection joins what people do to what follows.** On page 10 of the account, people work together, and big things can grow from small seeds.
 - **A description adds a detail, a drawing adds information, and the voice carries both to the listener.**
 - **The class chooses wording and order together.** Each child decides their own part.
 - **Two texts on one topic compare by what they share and what each adds.**
 
 ## The errors, in plain words
 
-- **B, C, AC, AD, AE, Y, AF:** a reason taken for the point, a liking taken for a reason, the wrong topic, no details retold, a result reversed, the blocked path chosen, or watching the reread.
+- **B, C, AC, AD, AE, Y, AF:** a reason taken for the point, a liking taken for a reason, the wrong topic, no details retold, a result reversed, the picture of one woman planting alone chosen, or watching the reread.
 - **J, K, L:** a name with no detail, an unrelated drawing, or speech too soft to repeat.
 - **N:** watching the recorder and choosing nothing.
 - **A, E:** characters compared by their clothes, or two texts taken to say the same thing.

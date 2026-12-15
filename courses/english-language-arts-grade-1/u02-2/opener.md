@@ -22,7 +22,7 @@ In each Warm-up take a visible response from everyone. Use one repair of at most
 | Day | Topic response before independent work | Topic finish | Foundations finish |
 |---|---|---|---|
 | 39 | cards | 10 min, 30 private turns of 14 seconds, marks included | 5 min, dictation |
-| 40 | cards | 16 min, 30 private turns of 26 seconds, marks included | 5 min, dictation |
+| 40 | cards | 21 min, 30 private turns of 38 seconds, marks included | 5 min, dictation |
 | 41 | cards | 5 min, all show on cue | 5 min, dictation |
 | 42 | cards | 12 min, 30 private turns of 18 seconds, marks included | 5 min, dictation |
 

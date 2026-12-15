@@ -14,6 +14,8 @@ Material ____________  Table ______
 
 Trial 1 ______ cm     Trial 2 ______ cm
 
+Held the block without tearing?   yes   no
+
 Copy the second drops from the class chart.
 
 | Material | First table | Second table |
