@@ -1,54 +1,54 @@
 course,where,day,kind,entry,note,stage,student_word
-computer-science-kindergarten,u01-1,1,term,tool,Something that helps someone do a job.,written,yes
-computer-science-kindergarten,u01-1,1,term,job,What needs doing.,written,yes
-computer-science-kindergarten,u01-1,1,term,screen,Where the pictures show.,written,yes
-computer-science-kindergarten,u01-1,1,term,button,A part you press.,written,yes
-computer-science-kindergarten,u01-1,2,term,turn,Time for one person to use something.,written,yes
-computer-science-kindergarten,u01-1,4,term,public,OK to share here. Sharing is a choice.,written,yes
-computer-science-kindergarten,u01-1,4,term,private,Keep to yourself here.,written,yes
-computer-science-kindergarten,u01-1,4,term,password,Secret word or marks. Keep covered even when asking for help.,written,yes
-computer-science-kindergarten,u01-1,1,term,touch,An action. Tap inside the screen.,written,no
-computer-science-kindergarten,u01-1,1,term,device,Use a school tablet or an outline. No inner parts.,written,no
-computer-science-kindergarten,u01-1,3,term,driver,Takes the turn and points.,written,no
-computer-science-kindergarten,u01-1,3,term,navigator,Names the part and checks the rule.,written,no
-computer-science-kindergarten,u01-1,4,term,trusted adult,Tell about a request without giving the password.,written,no
-computer-science-kindergarten,u01-1,4,term,home address,Where someone lives. Use only a blank pretend label.,written,no
-computer-science-kindergarten,u01-1,1,model,"tool, job and person match",Show the whole match with the bag. Withdraw before the solo match.,written,
-computer-science-kindergarten,u01-1,2,model,class rule strip,"Ask first, take turns, carry with two hands and stop when told. Hide for solo work.",written,
-computer-science-kindergarten,u01-1,4,model,two-pile sort,OK to share here or keep private. Inspect the contents of pictures.,written,
-computer-science-kindergarten,u01-1,3,routine,driver and navigator,"Ask, wait for permission, point and stop. Switch halfway through the two-minute station turn.",written,
-computer-science-kindergarten,u01-1,2,routine,rule replay,"Predict, act with paper, find the first wrong move, change it and try again.",written,
-computer-science-kindergarten,u01-1,4,routine,covered password report,Keep the marks covered. Tell a trusted adult someone asked for the password.,written,
-computer-science-kindergarten,u01-1,1,investigation,mystery bag of tools,"Test a scoop, a grip and a magnifier. Compare the screen and button at a tablet demonstration.",written,
-computer-science-kindergarten,u01-1,1,material,spoon and pencil with a grip,"Clean, blunt objects used while seated.",written,
-computer-science-kindergarten,u01-1,1,material,school tablet,Adult shows the offline home screen. Partners point without activating anything.,written,
-computer-science-kindergarten,u01-1,1,material,paper tablet,Folded outline with a raised button for hands-on rehearsal.,written,
-computer-science-kindergarten,u01-1,1,material,tool and job cards,Picture pairs for matching by hand.,written,
-computer-science-kindergarten,u01-1,2,material,story cards,Show one actor at a time.,written,
-computer-science-kindergarten,u01-1,2,material,paper figure,Movable arms for showing the next action.,written,
-computer-science-kindergarten,u01-1,4,material,password card,Covered marks only.,written,
-computer-science-kindergarten,u01-1,4,material,sort mat,Two spaces with slots for large precut picture cards.,written,
-computer-science-kindergarten,u01-1,1,material,picture slips and crayons,Point or mark as directed aloud.,written,
-computer-science-kindergarten,u01-1,1,case,cook and spoon,Day 1. Lift pretend soup. Retrieve scooping water on day 2.,written,
-computer-science-kindergarten,u01-1,1,case,wide grip,Day 1. Try a wider handle for someone wanting more to hold.,written,
-computer-science-kindergarten,u01-1,1,case,larger print and listening,Day 1. Magnify tiny print for a reader. Voice a read-aloud tablet for a listener.,written,
-computer-science-kindergarten,u01-1,1,case,kite maker and kite inspector,E1 only. Draw loops with a wide grip or enlarge a tiny tear. Tilted tablet view.,written,
-computer-science-kindergarten,u01-1,2,case,turn handoff,"Day 2. Seated paper rehearsal of permission, fair turns, careful carry and stopping.",written,
-computer-science-kindergarten,u01-1,2,case,art stand,E2 only. First arrival at a tablet before permission.,written,
-computer-science-kindergarten,u01-1,3,case,stirring paint,Day 3. Solo spoon match at the paper station.,written,
-computer-science-kindergarten,u01-1,3,case,bell ends the turn,E3 only. Player wants one more try.,written,
-computer-science-kindergarten,u01-1,3,case,interrupted drawing,E3 only. Teacher calls stop for directions partway through a line.,written,
-computer-science-kindergarten,u01-1,4,case,stamp game,Day 4. Repair continuing after stop by pausing mid-turn.,written,
-computer-science-kindergarten,u01-1,4,case,favorite game and covered password,Day 4. Model a preference and a protected report. Keep a house sketch with a pretend address tag private. Reserve the plain sketch for day 5.,written,
-computer-science-kindergarten,u01-1,4,case,favorite color and pretend address,Day 4. Class sort with a covered password. Favorite color returns on day 6.,written,
-computer-science-kindergarten,u01-1,4,case,pretend class book,E4 only. Share the favorite song. Protect the password for the box. Report the note to a trusted adult with the password covered.,written,
-computer-science-kindergarten,u01-1,5,case,map stars and sign words,"Item 1 only. Magnifier, read-aloud tablet and ruler choices. Separate device outline.",written,
-computer-science-kindergarten,u01-1,5,case,tablet handout,"Item 2 only. Two simultaneous reaches before permission, shown in separate panels.",written,
-computer-science-kindergarten,u01-1,5,case,puppet message page,"Item 3 only. Favorite animal, tree drawing, home address, password and request.",written,
-computer-science-kindergarten,u01-1,6,case,flower sketch,Day 6. Inspect a plain drawing and compare a location with a favorite.,written,
-computer-science-kindergarten,u01-1,6,case,costume maker and singer,"R1 only. Tiny stitch, song words and fresh top-button outline.",written,
-computer-science-kindergarten,u01-1,6,case,tablet on a cart,R2 only. First finder after a return from another room.,written,
-computer-science-kindergarten,u01-1,6,case,display board,"R3 only. Bear preference, moon drawing, moving label, folded password and posting request.",written,
+computer-science-kindergarten,u01-1,,term,tool,Something that helps someone do a job.,planned,yes
+computer-science-kindergarten,u01-1,,term,job,What needs doing.,planned,yes
+computer-science-kindergarten,u01-1,,term,screen,Where the pictures show.,planned,yes
+computer-science-kindergarten,u01-1,,term,button,A part you press.,planned,yes
+computer-science-kindergarten,u01-1,,term,turn,Time for one person to use something.,planned,yes
+computer-science-kindergarten,u01-1,,term,public,OK to share here. Sharing is a choice.,planned,yes
+computer-science-kindergarten,u01-1,,term,private,Keep to yourself here.,planned,yes
+computer-science-kindergarten,u01-1,,term,password,Secret word or marks. Keep covered even when asking for help.,planned,yes
+computer-science-kindergarten,u01-1,,term,touch,An action. Tap inside the screen.,planned,no
+computer-science-kindergarten,u01-1,,term,device,Use a school tablet or an outline. No inner parts.,planned,no
+computer-science-kindergarten,u01-1,,term,driver,Takes the turn and points.,planned,no
+computer-science-kindergarten,u01-1,,term,navigator,Names the part and checks the rule.,planned,no
+computer-science-kindergarten,u01-1,,term,trusted adult,Tell about a request without giving the password.,planned,no
+computer-science-kindergarten,u01-1,,term,home address,Where someone lives. Use only a blank pretend label.,planned,no
+computer-science-kindergarten,u01-1,,model,"tool, job and person match",Show the whole match with the bag. Withdraw before the solo match.,planned,
+computer-science-kindergarten,u01-1,,model,class rule strip,"Ask first, take turns, carry with two hands and stop when told. Hide for solo work.",planned,
+computer-science-kindergarten,u01-1,,model,two-pile sort,OK to share here or keep private. Inspect the contents of pictures.,planned,
+computer-science-kindergarten,u01-1,,routine,driver and navigator,"Ask, wait for permission, point and stop. Switch halfway through the two-minute station turn.",planned,
+computer-science-kindergarten,u01-1,,routine,rule replay,"Predict, act with paper, find the first wrong move, change it and try again.",planned,
+computer-science-kindergarten,u01-1,,routine,covered password report,Keep the marks covered. Tell a trusted adult someone asked for the password.,planned,
+computer-science-kindergarten,u01-1,,investigation,mystery bag of tools,"Test a scoop, a grip and a magnifier. Compare the screen and button at a tablet demonstration.",planned,
+computer-science-kindergarten,u01-1,,material,spoon and pencil with a grip,"Clean, blunt objects used while seated.",planned,
+computer-science-kindergarten,u01-1,,material,school tablet,Adult shows the offline home screen. Partners point without activating anything.,planned,
+computer-science-kindergarten,u01-1,,material,paper tablet,Folded outline with a raised button for hands-on rehearsal.,planned,
+computer-science-kindergarten,u01-1,,material,tool and job cards,Picture pairs for matching by hand.,planned,
+computer-science-kindergarten,u01-1,,material,story cards,Show one actor at a time.,planned,
+computer-science-kindergarten,u01-1,,material,paper figure,Movable arms for showing the next action.,planned,
+computer-science-kindergarten,u01-1,,material,password card,Covered marks only.,planned,
+computer-science-kindergarten,u01-1,,material,sort mat,Two spaces with slots for large precut picture cards.,planned,
+computer-science-kindergarten,u01-1,,material,picture slips and crayons,Point or mark as directed aloud.,planned,
+computer-science-kindergarten,u01-1,,case,cook and spoon,Day 1. Lift pretend soup. Retrieve scooping water on day 2.,planned,
+computer-science-kindergarten,u01-1,,case,wide grip,Day 1. Try a wider handle for someone wanting more to hold.,planned,
+computer-science-kindergarten,u01-1,,case,larger print and listening,Day 1. Magnify tiny print for a reader. Voice a read-aloud tablet for a listener.,planned,
+computer-science-kindergarten,u01-1,,case,kite maker and kite inspector,E1 only. Draw loops with a wide grip or enlarge a tiny tear. Tilted tablet view.,planned,
+computer-science-kindergarten,u01-1,,case,turn handoff,"Day 2. Seated paper rehearsal of permission, fair turns, careful carry and stopping.",planned,
+computer-science-kindergarten,u01-1,,case,art stand,E2 only. First arrival at a tablet before permission.,planned,
+computer-science-kindergarten,u01-1,,case,stirring paint,Day 3. Solo spoon match at the paper station.,planned,
+computer-science-kindergarten,u01-1,,case,bell ends the turn,E3 only. Player wants one more try.,planned,
+computer-science-kindergarten,u01-1,,case,interrupted drawing,E3 only. Teacher calls stop for directions partway through a line.,planned,
+computer-science-kindergarten,u01-1,,case,stamp game,Day 4. Repair continuing after stop by pausing mid-turn.,planned,
+computer-science-kindergarten,u01-1,,case,favorite game and covered password,Day 4. Model a preference and a protected report. Keep a house sketch with a pretend address tag private. Reserve the plain sketch for day 5.,planned,
+computer-science-kindergarten,u01-1,,case,favorite color and pretend address,Day 4. Class sort with a covered password. Favorite color returns on day 6.,planned,
+computer-science-kindergarten,u01-1,,case,pretend class book,E4 only. Share the favorite song. Protect the password for the box. Report the note to a trusted adult with the password covered.,planned,
+computer-science-kindergarten,u01-1,,case,map stars and sign words,"Item 1 only. Magnifier, read-aloud tablet and ruler choices. Separate device outline.",planned,
+computer-science-kindergarten,u01-1,,case,tablet handout,"Item 2 only. Two simultaneous reaches before permission, shown in separate panels.",planned,
+computer-science-kindergarten,u01-1,,case,puppet message page,"Item 3 only. Favorite animal, tree drawing, home address, password and request.",planned,
+computer-science-kindergarten,u01-1,,case,flower sketch,Day 6. Inspect a plain drawing and compare a location with a favorite.,planned,
+computer-science-kindergarten,u01-1,,case,costume maker and singer,"R1 only. Tiny stitch, song words and fresh top-button outline.",planned,
+computer-science-kindergarten,u01-1,,case,tablet on a cart,R2 only. First finder after a return from another room.,planned,
+computer-science-kindergarten,u01-1,,case,display board,"R3 only. Bear preference, moon drawing, moving label, folded password and posting request.",planned,
 computer-science-kindergarten,u02-1,,term,tool,review of computer-science-kindergarten u01-1 (tool). planned only. Day 8. Supply both tool pictures for the tiny picture prompt.,planned,no
 computer-science-kindergarten,u02-1,,term,job,review of computer-science-kindergarten u01-1 (job). planned only. Day 8. Supply both tool pictures for the tiny picture prompt.,planned,no
 computer-science-kindergarten,u02-1,,term,turn,review of computer-science-kindergarten u01-1 (turn). planned only. Day 7. Demonstrate hands clear at the signal.,planned,no
@@ -316,15 +316,3 @@ computer-science-kindergarten,u02-1,,term,private,review of computer-science-kin
 computer-science-kindergarten,u02-1,,case,fictional phone number,Mid-year unit 1 sample only. Use an icon without numbers and keep the contact detail private.,planned,
 computer-science-kindergarten,u02-1,,case,waiting with hands clear,Mid-year unit 1 sample only. Separate simultaneous panels. Judge the waiting child on paper.,planned,
 computer-science-kindergarten,u04-1,,term,algorithm,review of computer-science-kindergarten u02-1 (algorithm). planned only. Day 24. Point along the two arrows in order as the toy steps and turns.,planned,no
-computer-science-kindergarten,u01-1,1,skill,k-tools-jobs,"Match a tool to a task and user, then locate the screen, tap and button.",written,
-computer-science-kindergarten,u01-1,1,routine,tool motions,Mime a job before saying what the tool does.,written,
-computer-science-kindergarten,u01-1,2,skill,k-device-manners,Choose a fair move and say who it helps and how.,written,
-computer-science-kindergarten,u01-1,2,case,scooping water,Retrieve the spoon by testing the bowl against the pencil.,written,
-computer-science-kindergarten,u01-1,2,routine,drawing a changed move,Show the corrected action and tell what changed.,written,
-computer-science-kindergarten,u01-1,3,case,waiting for a turn,Wait with hands clear while a partner uses the device.,written,
-computer-science-kindergarten,u01-1,3,skill,station turn,"Point at the screen, tap spot and button under shared rules. Give a reason independently.",written,
-computer-science-kindergarten,u01-1,4,case,ask before setup,Ask permission before using the shared device.,written,
-computer-science-kindergarten,u01-1,4,skill,k-public-private,Sort information and get help about a request without revealing the password.,written,
-computer-science-kindergarten,u01-1,5,case,pencil from the bag,Unscored settling question about what a pencil does.,written,
-computer-science-kindergarten,u01-1,6,case,favorite shape,Contrast a shareable preference with a location clue.,written,
-computer-science-kindergarten,u01-1,6,routine,picture routes,"Follow the tools, rules or privacy picture for a missed part.",written,
