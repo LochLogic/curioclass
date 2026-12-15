@@ -10,13 +10,15 @@ credit: All ours.
 
 Read every student prompt aloud. Use shown, shown with help, not yet seen. An unheard name or explanation remains not yet seen, even if paper is correct. Record motor or communication access separately from mathematical help. Never print these answers on a child card.
 
+Check every response in Together before moving on. Collect one independent exit per child. Judge the visible response separately from any words or methods actually observed. Use the next teaching Warm-up for one priority repair. Day 62 exits wait for day 64 Centers.
+
 ## s03-X61, day 61
 
 Show two different ways to fill this shape.
 
 Answer: Four small squares in two rows on one outline and two right triangles sharing a full diagonal on the other. Either order and either diagonal work.
 
-Look for: Six independent minutes fit and trace the two different piece sets, one minute launch and one collection. No extra oral question in this exit. Six separate practice descriptions use 1.5 Warm-up minutes and three connected-work minutes on a fresh partial-hexagon case; these are not exit evidence. | Shape: Independently fill two equal reserved square outlines using four small squares and two diagonal-cut triangles; practice only repairs supplied partial hexagons or compares completed fills.
+Look for: Six independent minutes fit and trace the two different piece sets, one minute launch and one collection. No extra oral question in this exit. Six separate practice descriptions use 1.5 Warm-up minutes and three minutes in Together on a fresh partial-hexagon case; these are not exit evidence. | Shape: Independently fill two equal reserved square outlines using four small squares and two diagonal-cut triangles; practice only repairs supplied partial hexagons or compares completed fills.
 
 Samples: Shown: Fits both squares exactly with different inside joins. | Not yet seen: Gaps in fill. (E).
 
@@ -26,7 +28,7 @@ Tell which shapes made your partner's picture.
 
 Answer: Rectangle, turned square, triangle, each actual component identified.
 
-Look for: Sealed original Rin picture, invented for practice. Mark component boundaries, hear six names. Adult partner at home. | Shape: Analyze unfamiliar finished partner composition; practice own art, never another finished picture.
+Look for: Sealed original Rin picture, invented for practice. Each child marks component boundaries and gives the prepared names privately, 30 responses at six seconds each. Adult partner at home. | Shape: Analyze unfamiliar finished partner composition; practice own art, never another finished picture.
 
 Samples: Shown: Rectangle, turned square, triangle, each actual component identified. | Not yet seen: Rejects turned square as square. (B).
 
@@ -346,7 +348,7 @@ Tell about the outside of this partly filled design.
 
 Answer: The regular hexagon outside stays the same when the missing triangle is put back.
 
-Look for: Use the familiar partial regular-hexagon practice design, never an exit square. Hear two 45-second turns in Warm-up and, after a 20-second launch, four 40-second turns in Connected work, about 4.2 minutes total. No writing in this spoken turn; teacher scribes the response. Return the observation note with day 61 practice on day 62.
+Look for: Use the familiar partial regular-hexagon practice design, never an exit square. Hear two 45-second turns in Warm-up and, after a 20-second launch, four 40-second turns in Together, about 4.2 minutes total. No writing in this spoken turn; teacher scribes the response. Return the observation note with day 61 practice on day 62.
 
 Samples: Shown: The outside is still this hexagon, pointing around its boundary. | Not yet seen: says replacing the inside piece changes the outside boundary.
 

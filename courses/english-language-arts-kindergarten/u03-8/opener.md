@@ -9,11 +9,18 @@ credit: ours
 
 ## What the section does
 
-Days 111 to 114 build the collage: a page with the tree named, what it needs, one living thing that depends on it, a source sticker and an arrow. Day 111 starts the page, day 112 drafts a fact, day 113 adds a second detail and changes the drawing after a partner asks a question, and day 114 checks every detail against its card. Foundations finish the short vowels, with five children heard each day at the teacher table.
+Days 111 to 114 build the collage: a page with the tree named, what it needs, one living thing that depends on it, two source tabs and an arrow. Day 111 starts the page, day 112 drafts a fact, day 113 adds a second detail and changes the drawing after a partner asks a question, and day 114 checks every detail against its card. Foundations finish the short vowels, with five F1 readers on each of days 111 to 113 and a repair rotation on day 114.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the collage work and a five-minute exit, after which six children, a rotating group named on the record sheet, are heard saying why. The foundations block holds sounds, words and a rotation. A child outside the heard group is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered. On 110, 111, 112, 113, 115 and 116 use five new private F1 turns of three minutes. Allow two minutes to read Ben in the Hut alone and locate the mud sentence. Allow half a minute each for spelling bed and sun as a pair and comparing pen with pin. Cover all materials between turns.
+
+- Day 111. Topic uses boards. Foundations uses try it on the signal.
+- Day 112. Topic uses boards. Foundations uses try it on the signal.
+- Day 113. Topic uses boards. Foundations uses try it on the signal.
+- Day 114. Topic uses boards. Foundations uses try it on the signal.
+
+Keep two source tabs with the collage. Return a single feedback symbol on each of days 113 and 114. Preserve the earlier drawing and the change separately.
 
 ## The ideas, at an adult's level
 

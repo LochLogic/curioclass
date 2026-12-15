@@ -12,6 +12,8 @@ Teacher only. Keep separate from child packets.
 
 Use shown, shown with help, or not yet seen for each record.md component. Record access separately from content help; leave unobserved cells blank. Never total labels. Full look-fors and two samples per item remain in the item data and daily generated answer keys.
 
+Check the first maker in P55, the misplaced sentence in P56 and each of P57-1 through P57-3 before release. On day 59 check every assigned practice mark and collect P59-F from everyone, including children without a matching strip. Read all thirty independent tickets after class. Partner turns are optional talk.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 55

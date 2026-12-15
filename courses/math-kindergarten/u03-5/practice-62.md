@@ -5,6 +5,7 @@ unit: 3.5
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check each child’s own join. Trace around the outside again for a path crossing a seam. Use the student page once. Keep the exit covered.
 ---
 # Day 62 practice
 

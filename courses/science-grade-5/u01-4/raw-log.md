@@ -32,6 +32,8 @@ Keep all readings. Initial only actions you performed.
 | Retaining B | | |
 | Retaining C | | |
 
+Graph one assigned trial alone. Keep the whole-gram endpoints.
+
 My uncertainty note: __________________________________________
 
 Keep fallback values separate from actual attempts.

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Sort cards: made by people or made by nature (day 16)
 
-Invented for practice. Six new cards to sort under made by people and made by nature.
+Invented for practice. Sort all six on your own. Place each card under made by people and made by nature.
 
 1. A path worn through the grass by many walkers.
 2. A gully cut by a spring flood.

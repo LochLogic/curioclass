@@ -13,7 +13,11 @@ Children read a story of a girl who learns to read beside her grandmother, recou
 
 ## How the days run
 
-Each day is 90 minutes. Day 10 recounts with a map; day 11 teaches phrases and a dictionary page; day 12 applies the work to a credited tale with one written explanation. Day 13 holds no teaching: silent skills, reading, six items, silent review and one exit.
+Give day 9 the opening on day 10. Return day 8 in the map group. Keep the Mouse's final speech for the exit and the Crow for the silent check.
+
+Teaching days have a 60-minute Unit and 30-minute Skills block. Start each with a visible recall. In Together check all 30 marks before the next step. Model again on a mismatch and scan the retry. Each child works alone and submits both exits. The Skills box is on the student page. Hide it until dictation. The key gives both spellings, the split and the meaning. Use the last exits and fresh reads to reset groups weekly. Count heard partners as talk only.
+
+Use the plain weekly passage for pairs and the marked copy for the model. Each partner reads three times with one comment per turn. Teach the ten-minute group across paired and individual work. Return Skills boxes during the last two group minutes. Keep three fresh one-minute reads plus two minutes for changes. Separate supported and independent evidence.
 
 ## The ideas, at an adult's level
 
@@ -30,3 +34,7 @@ Each day is 90 minutes. Day 10 recounts with a map; day 11 teaches phrases and a
 ## Marking
 
 Same scale: shown, shown with help, not yet seen. Repairs go to the next teaching lesson, never during the check.
+
+## Exit records
+
+Use the daily key and note help separately. Keep cards hidden until their part. Allow 30 times 30 seconds after class per short written ticket and 30 times 20 seconds per Skills box. For a longer assessment allow four minutes per child outside class.

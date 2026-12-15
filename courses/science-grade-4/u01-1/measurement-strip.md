@@ -8,15 +8,17 @@ credit: ours
 
 # Whole-centimeter measurement
 
-Invented for practice.
+**Day 4. Warm-up.**
 
-Invented for practice. A pencil starts at ruler mark 2 and ends at 7 centimeters. Count its travel intervals.
+Invented for practice. A pencil lies from ruler mark 2 to 7 centimeters. Count its length intervals. Label what the ruler measures.
 
 <pre>Ruler marks, centimeters
 0---1---2---3---4---5---6---7---8
         START               STOP</pre>
 
-Travel: __________________ centimeters
+Intervals: ______  Ruler measures: __________________
+
+**Day 3. Show your mark.**
 
 Invented for practice. A ribbon is 5 centimeters long. Place one mark for its length on a labeled line plot.
 

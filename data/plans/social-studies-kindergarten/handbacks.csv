@@ -113,22 +113,22 @@ from_day,to_day,what,where,minutes,error,note
 60,61,Choice: items s06-E8 to s06-E12,Groups,2,C,"component move: Choice (C, J, D)"
 60,61,Exchange: items s06-E13 to s06-E18,Groups,2,E,"component move: Exchange (E, K, F, G)"
 60,61,fresh try for the part missed (s06-X61a to s06-X61l),On your own,8,,One parallel response per child. Pair s06-X61k with s06-X61m. Check responses in the three-minute exit.
-31,33,day 31 record by part,Reconnect,1,,"one cell per child, privately; the record by part, never by child, said aloud"
-32,33,day 32 record by part,Reconnect,1,,"one cell per child, privately"
-32,33,"Words: items sc1-E4, sc1-E4b, sc1-E5 and sc1-E5b",Three groups,2,E,"component move: Words (E, F)"
-32,33,Maps: items sc1-E6 to sc1-E8b,Three groups,2,G,"component move: Maps (G, H)"
-31,33,Because: items sc1-E1 to sc1-E3,Three groups,2,A,"component move: Because (A, B, C, D)"
-31,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 31",Fresh tries,5,,one fresh card per part with a not yet seen cell; unheard parts stay not yet seen
-32,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 32",Fresh tries,5,,same cards; the hearing of the six not yet heard on day 31 or 32
-62,64,day 62 record by part,Reconnect,1,,"one cell per child, privately"
-63,64,day 63 record by part,Reconnect,1,,"one cell per child, privately"
-62,64,Time: items sc2-E1 to sc2-E7,Four groups,2,I,"component move: Time (I, J, K)"
-62,64,Maps: items sc2-E8 and sc2-E9,Four groups,1,L,"component move: Maps (E, F, L)"
-63,64,Money: items sc2-E11 to sc2-E16b,Four groups,2,M,"component move: Money (M, N, O, P)"
-63,64,Reasons: items sc2-E10 and sc2-E17,Four groups,1,Q,"component move: Reasons (B, D, Q)"
-62,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 62",Fresh tries,5,,one fresh card per part with a not yet seen cell
-63,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 63",Fresh tries,5,,same cards; unheard parts stay not yet seen in the year-end record
-63,64,year-end record for the grade 1 teacher,Record,4,,"the record by part and what day 64 changed, written for the grade 1 teacher"
+31,33,day 31 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+32,33,day 32 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+32,33,"Words: items sc1-E4, sc1-E4b, sc1-E5 and sc1-E5b",three groups,2,E,"component move: Words (E, F)"
+32,33,Maps: items sc1-E6 to sc1-E8b,three groups,2,G,"component move: Maps (G, H)"
+31,33,Because: items sc1-E1 to sc1-E3,three groups,2,A,"component move: Because (A, B, C, D)"
+31,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 31",On your own,5,,One assigned parallel case per child. Share the independent minutes across both check days. All show both ledge answers at exit. Date unfinished turns on days 34 to 36.
+32,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 32",On your own,6,,One assigned parallel case per child. Share the independent minutes across both check days. All show both ledge answers at exit. Date unfinished turns on days 34 to 36.
+62,64,day 62 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+63,64,day 63 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+62,64,Time: items sc2-E1 to sc2-E7,four groups,2,I,"component move: Time (I, J, K)"
+62,64,Maps: items sc2-E8 and sc2-E9,four groups,2,L,"component move: Maps (E, F, L)"
+63,64,Money: items sc2-E11 to sc2-E16b,four groups,2,M,"component move: Money (M, N, O, P)"
+63,64,Reasons: items sc2-E10 and sc2-E17,four groups,2,Q,"component move: Reasons (B, D, Q)"
+62,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 62",On your own,4,,One assigned parallel case per child. Share the independent minutes across both check days. All show the prepared response at exit. Keep missing parts open.
+63,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 63",On your own,5,,One assigned parallel case per child. Share the independent minutes across both check days. All show the prepared response at exit. Keep missing parts open.
+63,64,year-end record for the grade 1 teacher,Exit ticket,0,,"Tick the fresh case within the exit. Compare and finish the record after class, 30 x 20 seconds = 10 minutes."
 11,12,s02-X11b,warm-up,1,A,Every child indicates the waiting children or class. Hear outstanding explanations in job routines.
 33,34,fresh tries sc1-X33a to sc1-X33g still open from day 33,own,10,,"One assigned card per remaining child, once over days 34 to 36. Up to five pairs x two minutes today with independent placements and private reasons. Note help on the check 1 sheet."
 8,10,s01-X8b,own,0,E,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.

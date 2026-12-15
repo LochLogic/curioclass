@@ -7,14 +7,10 @@ credit: ours
 ---
 # Research talk record sheet (R2)
 
-Kept in the teacher folder. Roster numbers 1 to 30 down the left. Five columns for each child, marked 2 (alone), 1 (shown with help) or 0 (not yet seen):
+For each child carry the R1 and C1 records. Check the contribution and source choice, a supported fact and the connection separately. Use shown, shown with help or not yet seen. Leave unobserved evidence open. Keep dates for each entry.
 
-- my question
-- my line, pointed to on the card
-- so, joining a need and a living thing
-- took a turn with the token
-- a friend's line named
+| Name | Question and contribution | Source and fact | Link | Evidence still needed | Date and response |
+|---|---|---|---|---|---|
+| | | | | | |
 
-A sixth column holds the date and the group. Fill a cell only where the days 97 to 99 records have no part; never repeat a full talk. A child may pass; leave the cell blank and try another day. The sheet never names a child as an example of a mistake.
-
-A room with nothing: rule the columns by hand on a sheet.
+On days 107, 109 and 110 check only gaps. Hear up to five children per date at two minutes each while others make their own notes. Use a prior note and its tab. Do not reopen a complete observation. Send missing links to the day 108 small group or the next response.

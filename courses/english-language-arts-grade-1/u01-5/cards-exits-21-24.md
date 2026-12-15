@@ -5,38 +5,30 @@ unit: 1.5
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 21 to 24
+# Topic exit cards
 
-Say aloud each time: "This card is made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read the lines aloud. Every child points to or marks a picture; you hear the day's rotating six.
+Read only the prompt. Keep these directions in your hand. Give each child the named picture or strip without the key. Mark invented cases “invented for practice”. Present the new case only at the exit. Follow the timing on the day page and record each response privately.
 
-## Day 21 card (s01-X21, W.1.2)
+## Day 21 (s01-X21)
 
-Read aloud: "Our paper scraps scatter. A tray with low sides holds things in." Show three pictures. Ask: "Which job could a tray with low sides help with?"
+This card is invented for practice. Read aloud: "Our paper scraps scatter. A tray with low sides holds things in." Show three pictures: scraps staying together; a cat asleep on a chair; books standing in a row. Ask: "Which job could a tray with low sides help with?" Every child points and holds the choice.
 
-**Pictures:** (1) paper scraps in a neat pile inside a low tray; (2) a cat asleep on a chair; (3) three books standing in a row.
+Scraps gathered inside a low tray, a sleeping cat and upright books.
 
-**Right answer:** The scraps staying together. A child who gives a reason: the low sides hold things in.
+## Day 22 (s01-X22)
 
-## Day 22 card (s01-X22, W.1.2)
+This card is invented for practice. Read aloud, four sentences: "Our box holds chalk. Its sides keep pieces together. Its lid keeps dust inside. The box helps us tidy." Ask: "Point to the closing sentence and say it." Every child answers individually.
 
-Read aloud, four sentences: "Our box holds chalk. Its sides keep pieces together. Its lid keeps dust inside. The box helps us tidy." Ask: "Point to the closing sentence and say it."
+Box of chalk with its lid beside it. Print the four sentences in a column.
 
-**Picture:** a box of chalk with its lid beside it; the four sentences printed in a column, one to a line, so a child can point.
+## Day 23 (s01-X23)
 
-**Right answer:** The box helps us tidy.
+This card is invented for practice. Read aloud: "A tray's sides stop balls rolling away. A paper handle helps lift the tray." Ask: "What does the handle do?" Every child answers individually.
 
-## Day 23 card (s01-X23, W.1.2)
+A handled tray with two balls inside.
 
-Read aloud: "A tray's sides stop balls rolling away. A paper handle helps lift the tray." Ask: "What does the handle do?"
+## Day 24 (s01-X24)
 
-**Picture:** a tray with a paper handle on top and two balls in it.
+This card is invented for practice. Read aloud: "A paper pocket holds cards. Tape joins its sides. Its open top lets cards slide in." Ask: "How does the open top help the pocket?" Every child answers individually.
 
-**Right answer:** It helps lift the tray.
-
-## Day 24 card (s01-X24, W.1.2)
-
-Read aloud: "A paper pocket holds cards. Tape joins its sides. Its open top lets cards slide in." Ask: "How does the open top help the pocket?"
-
-**Picture:** a paper pocket with an open top and a card halfway in.
-
-**Right answer:** Cards slide in.
+A paper pocket with an open top and a card halfway in.

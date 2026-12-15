@@ -8,7 +8,7 @@ credit: ours
 
 # Day 24 packet: matched tests and a hillside pair
 
-A reserved packet printed only on day 24. Read the directions once. Children read only labels and the key. Print "invented for practice" on each record. No people in any picture.
+A reserved packet printed only on day 24. Read the day's exact prompts aloud. Each child uses a separate copy. Keep the key out of sight. Print "invented for practice" on each record. No people in any picture.
 
 ## Water tests (soil lost in centimeters, first run and second run)
 
@@ -29,8 +29,4 @@ A reserved packet printed only on day 24. Read the directions once. Children rea
 
 **Picture 2:** The same hillside with a rooted mat across the slope and a row of stones at the foot. A small gully is left at one side and a wall stands at the lane edge; water arrows go round the end of the wall.
 
-## Tasks
-
-1. Compare the water solutions.
-2. Compare the wind solutions.
-3. Use arrows on your model to show how protection changes the land and the land around it, including the water that runs round the end of the wall.
+Use these drawings for the scored model. After collection show the separate Larry Damm Crossing photographs for the unscored transfer only.

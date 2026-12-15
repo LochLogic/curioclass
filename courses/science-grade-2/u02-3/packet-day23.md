@@ -8,7 +8,7 @@ credit: ours
 
 # Day 23 packet: four records
 
-A reserved packet printed only on day 23. Read the directions once. Children read only labels and the key. Print "invented for practice" on each record. No people in any picture.
+A reserved packet printed only on day 23. Read the day's exact prompts aloud. Each child uses a separate copy. Keep the key out of sight. Print "invented for practice" on each record. No people in any picture.
 
 ## Record A (a picture pair)
 
@@ -26,8 +26,4 @@ A reserved packet printed only on day 23. Read the directions once. Children rea
 
 **Words:** Repeated waves carried small pieces away, little by little.
 
-## Tasks
-
-1. Which records show a fast change, and what tells you?
-2. Which records show a slow change, and what tells you?
-3. Revise your change model so that it shows the fast route and the slow route, each with the records that support it and the change in the land each one shows.
+Collect all records and models before giving out the unscored anchor sheet.

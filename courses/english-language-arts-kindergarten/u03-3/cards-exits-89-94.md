@@ -7,63 +7,106 @@ credit: ours
 ---
 # Exit cards, days 89 to 94
 
-Sheets E89, E90 and E94 go with a page of the unit's own texts, read aloud again with its picture covered; they are not made up, so say nothing about practice for them. Each sheet is a strip of three pictures. Cards E91 to E93 are made up: say aloud "This card is made up for practice", read each twice with its picture, and print "invented for practice" in small letters at the foot of those three only.
+Teacher copy. Keep the key and all prompts hidden during teaching. Draw equal choices in the order given on a separate strip for each child. Use plain outlines and one actor per panel. Read labels aloud without emphasis. For invented cases say “This card is invented for practice” and put that notice at the foot. Read the source twice in total.
 
-The sheets and the cards use plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. Children do not read the cards; you read the lines aloud. None of these cards is shown in teaching.
+In three minutes read and collect private choices for a. Every child points or shows a position with fingers against the chest. Scan each row before asking b. Take one private phrase, question or point per child, 30 at 15 seconds plus 30 seconds for filing. 
 
-## Day 89 sheet E89: page 4 of We Depend on Trees
+## Day 89 card E89
 
-**Read again:** page 4 of We Depend on Trees (texts/gk-u3-04.md), the family and the apples; the class reads this chant on day 95.
+**Topic a.** Read page 4 of We Depend on Trees aloud twice with its picture covered; the class reads this chant on day 95. Ask: Which picture group shows the topic with one detail? Children point to strip E89: a tree with an arrow to a family picking its apples; a family with a basket and a small tree far off; a sun with no tree.
 
-**Mark (item a):** Which picture group shows the topic with one detail? Three pictures in a row, each in a ring: a tree with an arrow to a family picking its apples; a family with a basket and a small tree far off; a sun with no tree.
+**Topic b.** Say to each child, Ask me one question about who needs the tree on this page.
 
-**Spoken, to the day's six (item b):** "Ask me one question about who needs the tree on this page."
+**Foundations F.** Show only the printed word pad. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
-## Day 90 sheet E90: page 3 of The Oak
+## Day 90 card E90
 
-**Read again:** page 3 of The Oak (texts/gk-u3-05-a.md), the squirrel and the jay; the class first reads The Oak on day 92.
+**Topic a.** Read page 3 of The Oak aloud twice with its picture covered; the class first reads The Oak on day 92. Ask: Which drawing shows the animal and what it gets from the tree? Children point to strip E90: a squirrel holding an acorn on an oak branch; a squirrel running alone; an oak with no animal.
 
-**Mark (item a):** Which drawing shows the animal and what it gets from the tree? Three pictures in a row, each in a ring: a squirrel holding an acorn on an oak branch; a squirrel running alone; an oak with no animal.
+**Topic b.** On the same reading, ask every child, What does the squirrel get, and which words say so?
 
-**Spoken, to the day's six (item b):** "What does the squirrel get, and which words say so?"
+**Foundations F.** Show these words on separate cards in mixed order without pictures. at, has. Read the words. Move along seated rows, 30 × 14 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 91 card E91
 
-**Read:** "A small owl sleeps in a hollow tree during the day. The hollow tree is the owl's resting place."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E91: "A small owl sleeps in a hollow tree during the day. The hollow tree is the owl's resting place." Three pictures: an owl inside a hollow in a tree trunk; an owl on a bare branch at night; an owl flying at night. Ask: "Which drawing would add an accurate detail to the notebook?"
 
-**Mark (item a):** Which drawing would add an accurate detail to the notebook? Three pictures in a row, each in a ring: an owl inside a hollow in a tree trunk; an owl on a bare branch at night; an owl flying at night.
+**Topic b.** On the same reading, ask every child, "Which words in the reading support your drawing?"
 
-**Spoken, to the day's six (item b):** "Which words in the reading support your drawing?"
+**Foundations F.** Show only the printed word rim. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 92 card E92
 
-**Read:** "Our question is what a rabbit gets from a tree. Text A: A rabbit can eat tree leaves. Text B: A rabbit has soft fur and long ears."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E92: "Our question is what a rabbit gets from a tree. Text A: A rabbit can eat tree leaves. Text B: A rabbit has soft fur and long ears." Three pictures: a rabbit eating a leaf, labeled A; a rabbit with long ears, labeled B; a rabbit hopping, with no label. Ask: "Which picture note answers our question?"
 
-**Mark (item a):** Which picture note answers our question? Three pictures in a row, each in a ring: a rabbit eating a leaf, labeled A; a rabbit with long ears, labeled B; a rabbit hopping, with no label.
+**Topic b.** On the same reading, ask every child, "Which text did your note come from?"
 
-**Spoken, to the day's six (item b):** "Which text did your note come from?"
+**Foundations F.** Show only the printed word tin. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 93 card E93
 
-**Read:** "This text is about a birch tree. Its bark peels in thin, papery pieces."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E93: "This text is about a birch tree. Its bark peels in thin, papery pieces." Three pictures: a birch tree with peeling bark, labeled birch; the same drawing with no label; a stack of paper, labeled paper. Ask: "Which labeled drawing would teach this to a friend?"
 
-**Mark (item a):** Which labeled drawing would teach this to a friend? Three pictures in a row, each in a ring: a birch tree with peeling bark, labeled birch; the same drawing with no label; a stack of paper, labeled paper.
+**Topic b.** On the same reading, ask every child, "What fact will you dictate?"
 
-**Spoken, to the day's six (item b):** "What fact will you dictate?"
+**Foundations F.** Show only the printed word dip. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
-## Day 94 sheet E94: page 3 of The Sugar Maple
+## Day 94 card E94
 
-**Read again:** page 3 of The Sugar Maple (texts/gk-u3-05-b.md), the winged seeds; the class first reads The Sugar Maple on day 103. Then say its two notes: a maple seed twirls down; a squirrel eats the seed.
+**Topic a.** Read page 3 of The Sugar Maple aloud twice with its picture covered; the class first reads The Sugar Maple on day 103. Say two notes from it: a maple seed twirls down; a squirrel eats the seed. Ask: Which one picture shows both notes together? Children point to strip E94: a squirrel holding a winged seed under a maple; a winged seed alone; a squirrel on bare ground.
 
-**Mark (item a):** Which one picture shows both notes together? Three pictures in a row, each in a ring: a squirrel holding a winged seed under a maple; a winged seed alone; a squirrel on bare ground.
+**Topic b.** On the same reading, ask every child, What sentence joins the two notes?
 
-**Spoken, to the day's six (item b):** "What sentence joins the two notes?"
+**Foundations F.** Show only the printed word rib. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Key (teacher)
 
-- Day 89: item a, The tree with an arrow to the family picking its apples. Not yet: marks the family with the basket as the topic (X, a minor detail chosen as the topic); marks the sun with no tree (B, a picture that does not show the page). Item b, The family needs fruit; the tree gives apples. Not yet: says The tree gives a nest (D, a fact the page does not give).
-- Day 90: item a, The squirrel holding an acorn on the oak branch. Not yet: marks the squirrel running alone or the oak with no animal (B, a picture that leaves out the animal or what it gets). Item b, Acorns, its food (the words: A squirrel eats acorns; acorns are food for animals). Not yet: says A squirrel. A tree. with no link (A, two things named, none linked); says The squirrel gets a nest (D, a need the page does not give).
-- Day 91: item a, The owl inside a hollow in a tree trunk. Not yet: marks the owl on the bare branch or the flying owl (B, a drawing the reading does not support). Item b, sleeps in a hollow tree (or: the hollow tree is the owl's resting place). Not yet: says It hunts mice (D, a fact the reading does not give).
-- Day 92: item a, The rabbit eating a leaf, labeled A. Not yet: marks the long-ears rabbit (E, true, but it does not answer the question); marks the hopping rabbit (D, supported by neither text). Item b, Text A. Not yet: names Text B for the leaf note (AI, a right fact given the wrong source).
-- Day 93: item a, The birch tree with peeling bark, labeled birch. Not yet: marks the drawing with no label (C, a topic left unnamed); marks the stack of paper (B, a drawing of the wrong thing). Item b, Birch bark peels in thin pieces like paper. Not yet: says Birch bark is warm (D, a fact the text does not give).
-- Day 94: item a, The squirrel holding a winged seed under the maple. Not yet: marks the seed alone or the squirrel on bare ground (B, a picture that shows only one note). Item b, The squirrel eats the seed that falls from the maple, so it depends on the maple for food. Not yet: says A seed. A squirrel. with no link (A, two notes left unjoined); says It eats the leaves (D, a fact the page does not give).
+Record a, b and F separately for all 30. Use shown, shown with help or not yet seen. Leave an unheard response open. Record unscored practice descriptively.
+
+### Day 89
+
+- **a.** The tree with an arrow to the family picking its apples. Watch for choosing the family with the basket as the topic (X). marks the sun with no tree (B).
+
+- **b.** A question about who needs the tree or what it gives, such as Who needs the apples? or What does the family get from the tree? Watch for saying The tree is big (E).
+
+- **F.** pad. Watch for pid (U).
+
+### Day 90
+
+- **a.** The squirrel holding an acorn on the oak branch. Watch for choosing the squirrel running alone or the oak with no animal (B).
+
+- **b.** Acorns, its food (the words: A squirrel eats acorns; acorns are food for animals). Watch for saying A squirrel. A tree. with no link (A). says The squirrel gets a nest (D).
+
+- **F.** Recognizes at, has as whole words in the order presented. Watch for Rebuilds has sound by sound. (S).
+
+### Day 91
+
+- **a.** The owl inside a hollow in a tree trunk. Watch for choosing the owl on the bare branch or the flying owl (B).
+
+- **b.** sleeps in a hollow tree (or: the hollow tree is the owl's resting place). Watch for saying It hunts mice (D).
+
+- **F.** rim. Watch for ram (U).
+
+### Day 92
+
+- **a.** The rabbit eating a leaf, labeled A. Watch for choosing the long-ears rabbit (E). marks the hopping rabbit (D).
+
+- **b.** Text A. Watch for names Text B for the leaf note (AI).
+
+- **F.** tin. Watch for tan (U).
+
+### Day 93
+
+- **a.** The birch tree with peeling bark, labeled birch. Watch for choosing the drawing with no label (C). marks the stack of paper (B).
+
+- **b.** Birch bark peels in thin pieces like paper. Watch for saying Birch bark is warm (D).
+
+- **F.** dip. Watch for dap (U).
+
+### Day 94
+
+- **a.** The squirrel holding a winged seed under the maple. Watch for choosing the seed alone or the squirrel on bare ground (B).
+
+- **b.** The squirrel eats the seed that falls from the maple, so it depends on the maple for food. Watch for saying A seed. A squirrel. with no link (A). says It eats the leaves (D).
+
+- **F.** rib. Watch for rab (U).

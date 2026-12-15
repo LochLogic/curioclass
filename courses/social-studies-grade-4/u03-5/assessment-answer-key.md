@@ -8,7 +8,7 @@ credit: Curio Class original text; image credits accompany images.
 ---
 # Day 58 assessment answer key, Q1 to Q3
 
-Teacher only. Keep separate from child packets.
+Teacher only. Keep separate from child packets. Mark each child's independent work after class. Use one priority across both assessment keys and day 57 for the day 59 groups.
 
 Use shown, shown with help, or not yet seen for each record.md component. Record access separately from content help; leave unobserved cells blank. Never total labels. Full look-fors and two samples per item remain in the item data and daily generated answer keys.
 

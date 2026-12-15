@@ -10,10 +10,14 @@ exitlooks: 1;2;3;4;5;6;7;9;10;11;12;13;14;15;16;17;18;20;21;22;23;24;25;26;27;28
 endlooks: 012
 rows: 32
 ---
-# Unit 1 record sheet: tools that help us work
+# Unit 1 record sheet
 
-Write each child's name down the left. The rotating six for each day are the children you hear for that day's spoken exit; a child outside the six is "not yet heard", never "missed". Each exit column is one look-for in the exit: write 2 when the child does it alone, 1 when it was shown with help, and 0 when it is not yet seen. Leave a cell blank if you did not observe it. A child may pass; leave the cell blank and try another day.
+Use one line per child. Check all 30 responses for each ticket. Keep the sheet private. Write 2 for shown, 1 for shown with help and 0 for not yet seen after an attempt. Leave missing evidence blank. Keep separate marks for each look-for. The day 1 placement notes are unscored.
 
-The end-of-unit columns (the check days and the last week) use the same marks. Write the date in the cell for any later attempt.
+Use one dated copy of the following row per child alongside the unit columns. Circle the sound or ending that needs work on the slip. Select the next group from those slips. Sampled conversation belongs only in the talk column.
 
-Marks never name a child as an example of a mistake, and the sheet stays in your folder.
+| Child | Day | Recall and Show | Topic and error | Spelling and gap | Talk heard | Next group or retry |
+|---|---|---|---|---|---|---|
+| ______ | ___ | ___ | ___ | ___ | ___ | ___ |
+
+On days 8, 19 and 32 record the check instead. Transfer the three individual booklet scores once. Preserve each original mark beside its dated retry.

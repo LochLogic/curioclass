@@ -1,34 +1,34 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1v2,reread,4,A,one repair: reread the two sentences and point to the matching picture; each child points
-2,3,s01-X2v2,reread,4,A,"one repair: ask a question the two sentences answer, then point to the sentence"
-3,4,s01-X3v2,reread,4,B,one repair: sort one fact to the words and one to the picture
-4,5,s01-X4,join,4,V,"one repair: say a tool is a thing, then add its kind and its use"
-5,6,s01-X5,reread,4,R,"one repair: clap each phrase of the line, then say it"
-6,7,s01-X6,models,4,AE,"one repair: add to what the puppet said, on the mop"
-8,9,s01-A2v2,repair,4,A,"contrast lumps with chops; point to the words, then answer a fresh card"
-8,9,s01-A5v2,repair,4,B,contrast lumps in the words with the pictured spoon; sort one new fact
-8,9,s01-A6v2,repair,4,C,contrast the bowl alone with the bowl and the lumps; add a word fact to a fresh description
-9,10,s01-X9v2,repair,4,AI,contrast the pictured spoon with the words about lumps; find the source of one fresh pictured fact
-10,11,s01-X10v2,reread,4,D,one repair: reread page 12 and point to the place in its picture
-11,12,s01-X11v2,reread,4,C,one repair: add a word detail to a picture detail
-12,13,s01-X12v2,reread,4,E,one repair: tell the three events with three counters
-13,14,s01-X13v2,evidence,4,F,one repair: track the I in a fresh panel
-14,15,s01-X14v2,reread,4,C,one repair: add a word detail to a picture detail
-15,16,s01-X15,reread,4,R,"one repair: clap each phrase of the line, then say it"
-16,17,s01-X16v2,reread,4,E,one repair: put the solving event between the two tries
-17,18,s01-X17v2,prepare,4,A,one repair: point to the sentence that says it
-18,20,s01-X18v2,repair,4,D,contrast the kitchen with the garage; mark the place in the fresh card
-19,20,s01-A11v2,repair,4,D,contrast the kitchen with the rug; mark the new passage's place
-19,20,s01-A12v2,repair,4,E,contrast a two-event sequence with a three-event one; insert the missing event
-19,20,s01-A13v2,repair,4,F,contrast Tess retrieving with Jo telling; track the I in a fresh panel
-20,21,s01-X20v2,repair,4,F,contrast Lee telling with Mr. Ray wiping; track the I in a fresh two-panel card
-21,22,s01-X21,repair,4,A,"reread the card line by line and point to the line that says it; cover the picture first if the slip was a picture fact; new card, same ask"
-22,23,s01-X22,repair,4,AC,lay the four strips in a row; point to the one that says what the tool is for; close a fresh tool
-23,24,s01-X23,repair,4,AA,"contrast ""nice"" with an observable fact; one fact per finger on a new tool"
-24,25,s01-X24,repair,4,A,reread the card and point to the sentence that gives the fact; retry on a new card
-25,26,s01-X25,repair,4,AA,"contrast ""nice"" with a fact and a change that follows it; one fact on a finger"
-26,27,s01-X26,repair,4,AA,"contrast ""nicer"" with a fact and a change that follows it; retry on a new bin"
-27,28,s01-X27v2,repair,4,A,reread the passage; the child points to the sentence that gives the fact; cover the picture if the slip was a picture fact
+1,2,s01-X1v2,warm-up,4,A,"Point to yesterday’s builder with the level. If the hammer drew attention, reread the bubble sentence and match the long tool again."
+2,3,s01-X2v2,warm-up,4,A,"Show an ear for words or an eye for a picture as you recall the wheelbarrow’s color and load. For a color question, cover the picture and point to what the words answer."
+3,4,s01-X3v2,warm-up,4,B,"Show eye or ear for the long spout and for the tiny drops. If mixed, cover the farm picture and read the rose sentence again."
+4,5,s01-X4,warm-up,4,V,Show one finger for the kind and two for the use as you recall the ladle definition. Expand “a thing” by adding kitchen tool and lifting soup.
+5,6,s01-X5,warm-up,4,R,Sweep one hand per phrase while recalling the hammer refrain. For choppy speech clap “A ladle / is a kitchen tool / for soup” and repeat smoothly.
+6,7,s01-X6,warm-up,4,AE,"Signal whether Pip adds to the mop comment with soft strings or changes to a dog. For a topic change, return to spills and add a fact."
+8,9,s01-A2v2,repair,4,A,point to the words showing the dough changes and retry on the stapler
+8,9,s01-A5v2,repair,4,B,contrast wood and flatness and sort the glue stick facts
+8,9,s01-A6v2,repair,4,C,"combine what the wooden pin looks like with what it does, then describe the stool"
+9,10,s01-X9v2,warm-up,4,AI,"Recall the ear and eye signs. Show the source of the cook’s protection from heat. For a picture answer, cover the pot and point to the handle sentence. Test again with the pictured spoon on Card A."
+10,11,s01-X10v2,warm-up,4,D,"Point to yesterday’s ending picture. If the shed was chosen, reread page 12 and contrast the wet garden with the inside view."
+11,12,s01-X11v2,warm-up,4,C,"Point to Kofi’s action on page 10. For a picture alone or the wrong actor, cover the smile and reread what he turns."
+12,13,s01-X12v2,warm-up,4,E,"Lay out counters for the loose screw, wide tip and fitting tip. If one event disappeared, restore the missing picture and show all three in order."
+13,14,s01-X13v2,warm-up,4,F,"Raise the teller card at I in a fresh practice panel, “I am Nia. ‘Come in,’ says Jay.” For a speaker choice, trace I back to Nia and show again."
+14,15,s01-X14v2,warm-up,4,C,"Show a page 6 word clue to go with the wrench picture. For a picture alone, point to the bolt sentence before giving the reason."
+15,16,s01-X15,warm-up,4,R,"Sweep the rhythm of the hammer refrain from memory. For word-by-word reading, clap a phrase and echo the whole line."
+16,17,s01-X16v2,warm-up,4,E,"Show the event between hands and wrench with a quick sketch. If missing, put the slipping tip between those two pictures."
+17,18,s01-X17v2,warm-up,4,A,"Point to the line on page 7 that tells what changed. If a claim goes beyond the story, trace “It does not wobble” and match the seat."
+18,20,s01-X18v2,repair,4,D,"match Saturday to Gran’s house, then locate Pia’s hall"
+19,20,s01-A11v2,repair,4,D,contrast the wet garden with the new hall
+19,20,s01-A12v2,repair,4,E,supply the missing action between crooked and straight
+19,20,s01-A13v2,repair,4,F,separate Pia telling from Mr. Dane speaking
+20,21,s01-X20v2,warm-up,4,F,"Show who tells on page 2. If Gran was named, contrast her speech with Kofi’s I. Read both panels of the new paint card and have everyone point to the teller, Pia."
+21,22,s01-X21,warm-up,4,A,"Point to the tray line that explains keeping scraps together. For a name, color or invented use, hide the picture and trace the job. Try the funnel line again."
+22,23,s01-X22,warm-up,4,AC,"Show the closing strip of the chalk box card. For a lid detail or invented ending, lay out the four lines again and point to the job. Repeat with the sign."
+23,24,s01-X23,warm-up,4,AA,"Point to the handle on the tray card and mime its job. For praise, color or swapped parts, reread the lifting fact and show what tape does on the sign."
+24,25,s01-X24,warm-up,4,A,"Point to the pocket line that says how cards get in. For a color or guess, cover the picture and mime the opening. Transfer to the funnel’s opening."
+25,26,s01-X25,warm-up,4,AA,Point to the change that stopped the counters. Replace “nice” or a color with the edge that holds them. Repeat with a folded paper edge.
+26,27,s01-X26,warm-up,4,AA,"Show with your hands how to reach inside yesterday’s bin. For “nicer”, lower a paper side and show how the hand reaches in."
+27,28,s01-X27v2,warm-up,4,A,"Point to the hoe handle sentence. For a hat detail or a guess, cover the picture and trace the reason the farmer stands tall."
 27,33,s01-A19,response,0,J,"contrast cup's first and middle sounds; identify a fresh word's vowel; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 27,33,s01-A20,response,0,K,"contrast one st counter with separate s and t counters; segment a fresh word; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 27,33,s01-A21,response,0,L,"contrast sh with separate s and h; read another taught digraph; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
@@ -43,15 +43,15 @@ from_day,to_day,what,where,minutes,error,note
 27,33,s01-A30,response,0,S,"contrast falls with the printed tips; cover the picture and decode a new word; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 27,33,s01-A31,response,0,T,"contrast listening with reading one supported line; invite a fresh line; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 27,33,s01-A31b,response,0,T,"contrast listening with reading one supported line; invite a fresh line; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
-28,29,s01-X28,draft,4,AB,"contrast ""It helps"" with ""My rack helps""; name the subject in a fresh opening"
-29,30,s01-X29,revise,4,A,reread the card; point to the sentence that says it; revise one fact in the draft
+28,29,s01-X28,warm-up,4,AB,"Show the tool name in yesterday’s opening. For “It is good” or only a detail, replace “it” with the rack name and add its job. Point to the name in your own opening."
+29,30,s01-X29,warm-up,4,A,"Show the ruler sentence behind one fact. For cutting, color or praise, point to the marks or edge and replace the claim with a fact."
 29,33,s01-A33,response,0,U,"contrast flour with sieve; sort a fresh material word; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 29,33,s01-A34,response,0,V,"contrast thing with tool with a deep bowl; define another tool; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 29,33,s01-A35,response,0,W,"contrast scoop alone with scooping school sand; name a new school use; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 29,33,s01-A36,response,0,X,"contrast looking, peeking through a gap and glancing briefly; choose a manner verb for a fresh scene; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 29,33,s01-A37,response,0,Y,"contrast their pictures; order a fresh pair; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 29,33,s01-A38,response,0,Z,"contrast scoop sand with a because sentence; explain a new tool relation; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
-30,31,s01-X30,edit,4,AC,lay the strips; point to the one that closes the job; close a fresh piece
+30,31,s01-X30,warm-up,4,AC,"Show the closing strip from the sign. If the tube closing repeated a fact, a color or praise, link the ends to carrying posters and close again."
 31,33,s01-A39,response,0,AA,"contrast nice with an observable bowl fact; add a supported fact to a fresh explanation; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 31,33,s01-A39,response,0,AB,"contrast It helps with My scoop helps; name the subject in a fresh opening; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 31,33,s01-A39,response,0,AC,"contrast an unfinished fact list with a final sentence about the job; close a fresh piece; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
@@ -280,3 +280,4 @@ from_day,to_day,what,where,minutes,error,note
 159,160,c2-T159c,Reteach groups,1,Q,"one move, taught in the group by the gap recorded"
 159,160,c2-T159h,Reteach groups,1,O,"one move, taught in the group by the gap recorded"
 159,160,c2-T159j,Reteach groups,1,P,"one move, taught in the group by the gap recorded"
+7,9,s01-X7,own,4,AA,"replace an opinion with a clip fact, then try the stool"
