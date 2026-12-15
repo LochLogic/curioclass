@@ -7,10 +7,8 @@ credit: ours
 ---
 # Check sheet, day 132 (C2)
 
-The check uses two pages of Wangari and the Tree Planters (texts/gk-u4-03.md) that the class has not heard: keep the book closed at pages 4 and 7 until day 132, and never read, show or teach them before the check. Read page 4 aloud once and then again; read page 7 once. Each group of five has three minutes of page 4 and two minutes of page 7.
+During the familiar reread show Trees Help Our Community page 7 and Planting Together page 6 twice without cues. At each of six tables give five children five minutes. Keep the first two responses covered before returning to the familiar pair.
 
-**Page 4.** Ask: "What is the writer's point on this page?" (trees can help with these concerns) then "Say one reason the writer gives." (trees hold the soil in place; or they catch rainwater; or they give food and firewood).
+Read Wangari and the Tree Planters page 4 twice in 35 seconds. Ask for the writer's point (55 seconds) and one stated reason (75 seconds). Collect in 15. Accept trees can help with the concerns, then soil held by roots, rain caught by leaves, food or firewood. A detail alone loses the point (B). A liking replaces evidence (C).
 
-**Page 7, beside page 4.** Ask: "How are the two pages the same?" (both say trees keep soil in place and hold rainwater) then "How are the two pages different?" (page 4 adds food and firewood; page 7 adds that more people joined in the planting).
-
-A liking ("I like big trees") is error C; a supporting detail given as the point, such as "Trees catch rainwater", is error B; "they say the same" is error E. Give one prompt a child and never the answer. Marks: shown, shown with help, not yet seen.
+Show the familiar pair. Allow 50 seconds each for a shared action and a detail unique to a page. Accept watering on both, shelter or shade in the first, slow pouring or settling soil in the second. Claiming everything matches misses the difference (E). Each child builds private answers with action and book symbols. Allow 20 seconds to change tables. Record the support for each response.

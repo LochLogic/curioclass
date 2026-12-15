@@ -13,7 +13,9 @@ Days 125 to 128 use the two familiar stories again. Day 125 builds a two-column 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. On check days the topic block is a short familiar reread, thirty minutes of group observation, and a drawing page for everyone; the other children do familiar work at the tables. A child outside the group heard is "not yet heard", never "missed". A child may pass at any time. Children do not read the stories; the teacher reads every page aloud.
+Fold blank paper in half for retrieval. Use the top for a picture, symbol or mark in Topic and the bottom for the remembered spelling in Foundations. Give separate pockets for exit answers. Allow 60 minutes each for Topic and Foundations. On teaching days, have everyone retrieve a detail in the Warm-up. Inspect every response at the guided check, model the missed link and check again before independent work. Keep picture sentences private and collect all 30 exit strips. For spoken turns record only what you hear. Use the scheduled individual evidence on assessment days. Keep each check closed until its cue. Allow a public pass and a private response.
+
+For reading, cover the art and set aside the exit line. At the table hear the lowest readers and a second group selected from the last results. Collect a sketch and a copied line from the other readers. During cycle checks follow the day's private roster instead. Read titles, prompts and verse aloud.
 
 ## The ideas, at an adult's level
 

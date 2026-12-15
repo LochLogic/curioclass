@@ -16,3 +16,5 @@ The teacher shows a wrong answer beside a right one, on new cases. A puppet says
 Children say which answer says what both do, which gives the writer's reason, and which sentence tells what to do.
 
 These cards are for teaching and may be shown.
+
+For a fresh guided turn read two practice lines. “A cat naps on a mat.” “A pup naps on a rug.” Each child shows the shared action, then a place unique to one line. Check both links before the private retry.
