@@ -40,19 +40,19 @@ from_day,to_day,what,where,minutes,error,note
 26,28,s03-X26a,Return and revise,2,E,"match the result picture to the want picture, yes or no"
 27,28,s03-P1a,Read the captions,3,A,the day 27 caption strip for A is read once to the group that shares it and written on the mat
 27,28,s03-P2a,Read the captions,0,B,"the caption strip for B, inside the same three minutes"
-33,34,s04-X33a,Return and repair,3,A,"touch the pot that had water, drooping then watered; the larger group works with the teacher"
-33,34,s04-X33b,Return and repair,2,B,touch the greener plant and say what it had; shares the five minutes with A
-34,35,s04-X34a,Return and repair,3,C,"the two pictures side by side: animals eat, a plant is not fed a meal"
-34,35,s04-X34b,Return and repair,2,D,match each animal to its food card; shares the five minutes with C
-35,36,s04-X35b,Warm-up and repair,2,D,"match each animal to its food card, inside the four minutes with the pattern sheet touch"
-36,37,s04-X36a,Warm-up and repair,2,E,trace the missing line on the grass in the dark forest
-37,38,s04-X37a,Warm-up and repair,2,F,a finger follows the line from the source to a cup on the map
-37,38,s04-X37b,Warm-up and repair,0,F,"the same finger line, inside the same two minutes"
-38,39,s04-X38a,Return and repair,2,G,the slab pictures side by side; a finger on what changed
-38,39,s04-X38b,Return and repair,2,H,the squirrel and the goose side by side; who changed each?
-39,40,s04-X39b,Return and repair,3,I,a liking and a seeing; touch the one that is evidence
-40,41,s04-X40a,Return and repair,2,J,count the plants left on each plan by touching each once
-40,41,s04-X40b,Return and repair,2,I,a liking beside a seeing; touch the one that is evidence
+33,34,s04-X33a,Warm-up,3,A,show the watered pot beside the drooping pot
+33,34,s04-X33b,On your own,2,B,small group compares light in the two watered plant records
+34,35,s04-X34a,Warm-up,3,C,contrast the eating goat with the watered plant
+34,35,s04-X34b,On your own,2,D,match cow and cat to different foods
+35,36,s04-X35b,Warm-up,2,D,match cow and cat to different foods
+36,37,s04-X36a,Warm-up,2,E,trace the missing line on the grass in the dark forest
+37,38,s04-X37a,Warm-up,2,F,a finger follows the line from the source to a cup on the map
+37,38,s04-X37b,Warm-up,0,F,"the same finger line, inside the same two minutes"
+38,39,s04-X38a,Warm-up,2,G,compare the slab before and after root growth
+38,39,s04-X38b,On your own,2,H,small group compares a pictured squirrel digging and a goose grazing
+39,40,s04-X39b,Warm-up,3,I,show the observation rather than the liking
+40,41,s04-X40a,Warm-up,2,J,first two minutes of the same comparison: count trees remaining
+40,41,s04-X40b,Warm-up,1,I,last minute of the same comparison: distinguish observation from liking
 41,43,s04-N4b,Return and revise,2,D,day 41 caption D is read once and written on the mat; each child revises at most two captions
 42,43,s04-M1a,Return and revise,2,E,"day 42 caption E is read once and written on the mat, inside the same four minutes"
 43,44,s04-X43b,Return and repair,5,,"the unit 4 caption strips are read aloud once and each child revises their own argument mat from the caption that fits, at most two, alone"
