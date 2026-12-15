@@ -20,7 +20,7 @@ Look-fors: Look for the stated observation and its evidence link: Marine conditi
 
 Meets: Marine conditions, considered with the surrounding layer; no exact age from a shell alone. | Does not meet: Any loose shell proves a recent sea. (error x).
 
-Hand back: day 68, Return.
+Hand back: day 68, Warm-up: Return.
 
 ## s04-P67-build (day 67)
 
@@ -30,7 +30,7 @@ Look-fors: Look for the stated observation and its evidence link: Drawing matche
 
 Meets: Drawing matches construction, older placed layers below younger in this undisturbed model; no exact ages. | Does not meet: Clay gives exact rock ages. (error x).
 
-Hand back: day 68, Return.
+Hand back: day 68, Warm-up: Return.
 
 ## s04-P67-cards (day 67)
 
@@ -40,7 +40,7 @@ Look-fors: Gives the three habitats: sea, fresh water and land. | Links each lab
 
 Meets: The shell guide is sea because the animal lived only in salty water. The snail guide is fresh water. The roots guide is land because the roots stayed in their soil. | Does not meet: The shell guide must be the oldest layer. (error x).
 
-Hand back: day 68, Return.
+Hand back: day 68, Warm-up: Return.
 
 ## s04-P68-model (day 68)
 
@@ -50,7 +50,7 @@ Look-fors: Follows the same bands from the marked top through the fold and the s
 
 Meets: I folded the end over, so my first band ended up on top. It is still the first band I built. After the shift, every top mark still faced up. | Does not meet: The lowest band is always the oldest, even in the folded end. (error F).
 
-Hand back: day 69, Return.
+Hand back: day 69, Warm-up: Return.
 
 ## s04-P68-photo (day 68)
 
@@ -60,7 +60,7 @@ Look-fors: Look for the stated observation and its evidence link: Follow a visib
 
 Meets: Follow a visible band; this photograph lacks original-top markers, so screen position alone cannot fix oldest. | Does not meet: Lowest on the screen always means oldest. (error F).
 
-Hand back: day 69, Return.
+Hand back: day 69, Warm-up: Return.
 
 ## s04-P69-notes (day 69)
 
@@ -70,7 +70,7 @@ Look-fors: Copies a fair short statement beside the right card. | Keeps the infe
 
 Meets: Card B says some layers contain marine fossils. I infer that a sea was there when those layers formed. | Does not meet: A source proves any story I prefer. (error x).
 
-Hand back: day 70, Return.
+Hand back: day 70, Warm-up: Return.
 
 ## s04-P69-accounts (day 69)
 
@@ -80,7 +80,7 @@ Look-fors: Gives an exposure and layer for each piece of evidence. | Uses fossil
 
 Meets: Pond snails over clams over fish scales are in exposures 1 and 2. Exposure 3 only has the same colors. I am not sure the first two are the same age. | Does not meet: Colors alone prove every match. (error G).
 
-Hand back: day 70, Return.
+Hand back: day 70, Warm-up: Return.
 
 ## s04-P70-consensus (day 70)
 
@@ -90,7 +90,7 @@ Look-fors: Look for the stated observation and its evidence link: Layer history 
 
 Meets: Layer history and carrying linked to records; Earth is very old, but no numerical date follows from a tray. | Does not meet: A vote replaces evidence. (error x).
 
-Hand back: day 73, Targeted repair.
+Hand back: day 73, Groups: Targeted repair.
 
 ## s04-P70-feedback (day 70)
 
@@ -100,4 +100,4 @@ Look-fors: Look for the stated observation and its evidence link: Correct the na
 
 Meets: Correct the named evidence link, preserving actual measurements and original work. | Does not meet: Change readings to match expectations. (error x).
 
-Hand back: day 73, Targeted repair.
+Hand back: day 73, Groups: Targeted repair.

@@ -5,48 +5,88 @@ unit: 2.1
 version: draft, not yet taught
 credit: ours
 ---
-# Exit pictures, days 34 to 38
+# Exit cards and teacher key, section 2.1
 
-Each exit reads a named passage of the unit's texts aloud; this page holds only the pictures and cards to show. Plain black line drawings on white, thick lines, no shading, no printed words. Children do not read the cards; you read the lines aloud.
+Teacher copy. Keep the key covered. Prepare plain line drawings or loose strips for each child in the order given. Read aloud. Scan all responses before moving on. A private answer may be given at the child's seat. Never infer an answer from a partner's turn.
 
-## Day 34 exit pictures (s02-X34v2, RI.1.3)
+## Day 34
 
-Passage: Sky Patterns, page 5 (the moon's pattern), read aloud again; day 34 works pages 3 and 4. Reread page 5 of Sky Patterns aloud: "The moon has a pattern too. Some nights it is round and bright. Some nights it is a thin curve. Then it grows round again." Show the class record card: a thin moon, and a week later a round moon, read aloud: "We saw a thin moon. Later we saw a round moon." Say: "Connect what we saw to the fact on the page. Use because or so." Hear the day's rotating six.
+Topic exit, 10 minutes. 30 private turns of 15 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-**Right answer:** The moon looked thin and then round because the moon has a pattern: it is a thin curve, then it grows round again.
+**s02-X34v2** Reread page 5 of Sky Patterns aloud: "The moon has a pattern too. Some nights it is round and bright. Some nights it is a thin curve. Then it grows round again." Show a class record card, a drawing of a thin moon and, a week later, a round moon, and read it aloud: "We saw a thin moon. Later we saw a round moon." Say: "Connect what we saw to the fact on the page. Use because or so." Show: fingers. Read three answers (1, we saw a moon; 2, it was cloudy; 3, the moon has a pattern); every child holds up 1, 2 or 3.
 
-## Day 35 exit pictures (s02-X35v2, RL.1.5)
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
-Passage: the tale, page 5 (the Sun and the Moon climb to the roof), beside Sky Patterns, page 1; day 35 works the tale's page pauses and Sky Patterns, page 4. Reread two parts aloud. From the tale, page 5: "The Sun and the Moon climbed up to sit on the roof." From Sky Patterns, page 1: "The sky has the sun, the moon and the stars." Show two pictures: the Sun and the Moon on a roof, and children looking at the sky. Say: "Point to the picture that goes with the story words." Hear the day's rotating six.
+**s02-X34-F** Write the word you hear. Tom has a ____________.
 
-**Right answer:** The Sun and the Moon on the roof. A child who says why: in the tale the Sun and the Moon do things, as characters.
+## Day 35
 
-## Day 36 exit pictures (s02-X36av2, RL.1.2)
+Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-Passage: the tale, page 4 (the Water at the gate, to knee-deep), read aloud ahead of day 37; day 36 works pages 1 to 3. Read page 4 of the tale aloud, from "The Water came to the gate" to "knee-deep." Show two pictures: the Sun's big compound with its gate, and a hill with a tree. Say: "Point to where this part happens." Hear the day's rotating six.
+**s02-X35v2** Reread two parts aloud. From the tale, page 5: "The Sun and the Moon climbed up to sit on the roof." From Sky Patterns, page 1: "The sky has the sun, the moon and the stars." Show two pictures: the Sun and the Moon on a roof, and children looking at the sky. Say: "Point to the picture that goes with the story words."
 
-**Right answer:** The compound with its gate.
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
-## Day 36 exit pictures (s02-X36bv2, RL.1.2)
+**s02-X35-F** Write the word you hear. Sam has a ____________.
 
-Passage: the tale, page 4 (the Water at the gate, to knee-deep); day 36 works pages 1 to 3. Read page 4 again. Show three picture cards: the water knee-deep, the Water at the gate, the Water flowing in with the fish. Say: "Put the three picture cards in order." Hear the day's rotating six.
+## Day 36
 
-**Right answer:** The Water at the gate, the Water flowing in with the fish, the water knee-deep.
+Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-## Day 37 exit pictures (s02-X37v2, RL.1.2)
+**s02-X36av2** Read page 4 of the tale aloud, from "The Water came to the gate" to "knee-deep." Show two pictures: the Sun's big compound with its gate, and a hill with a tree. Say: "Point to where this part happens."
 
-Passage: the tale, page 2 (the Water's warning, "it must be huge"); day 37 works the rising water on pages 4 and 5. Reread the end of page 2 aloud, from "Build a very big compound" to "it must be huge." Show three pictures: the Sun listening to the Water, the fish, and the Sun asleep. Say: "Point to the picture that shows what the Sun could learn here." Hear the day's rotating six.
+**s02-X36bv2** Read page 4 again. Show three picture cards: the water knee-deep, the Water at the gate, the Water flowing in with the fish. Say: "Put the three picture cards in order."
 
-**Right answer:** The Sun listening to the Water. A child who says why: listen when a friend warns you.
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
-## Day 38 exit pictures (s02-X38av2, RL.1.2)
+**s02-X36-F** Write the word you hear. Sam says the ____________ is mad.
 
-Passage: the tale, page 3 (the Moon at the door, the building, the invitation); day 38 orders the whole tale with the seven strip cards. Reread page 3 of the tale aloud. Show three scene cards: the Sun and the Moon building the wall, the Moon smiling at the door, the Sun inviting the Water. Say: "Put the three scenes in order." Hear the day's rotating six.
+## Day 37
 
-**Right answer:** The Moon smiling at the door, the Sun and the Moon building, the Sun inviting the Water.
+Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
-## Day 38 exit pictures (s02-X38bv2, RL.1.2)
+**s02-X37v2** Reread the end of page 2 aloud, from "Build a very big compound" to "it must be huge." Show three pictures: the Sun listening to the Water, the fish, and the Sun asleep. Say: "Point to the picture that shows what the Sun could learn here."
 
-Passage: the tale, page 3 (the Sun keeps his promise); day 38 works the lesson of the whole tale. Read page 3 again. Show two pictures: the Sun building the big compound he promised, and the Sun's small house. Say: "Point to the picture that shows a lesson this page could teach." Hear the day's rotating six.
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
 
-**Right answer:** The Sun building the compound he promised. A lesson: do what you promise.
+**s02-X37-F** Write the word you hear. Sam has a ____________ and a pot.
+
+## Day 38
+
+Topic exit, 5 minutes. All show on cue. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
+
+**s02-X38av2** Reread page 3 of the tale aloud. Show three scene cards: the Sun and the Moon building the wall, the Moon smiling at the door, the Sun inviting the Water. Say: "Put the three scenes in order."
+
+**s02-X38bv2** Read page 3 again. Show two pictures: the Sun building the big compound he promised, and the Sun's small house. Say: "Point to the picture that shows a lesson this page could teach."
+
+Foundations exit, 5 minutes. After sentence dictation, say the missing word aloud. Each child fills the blank alone.
+
+**s02-X38-F** Write the word you hear. Sam got a ____________.
+
+## Teacher key
+
+Use shown, shown with help or not yet seen for each child on each item. Leave unobserved evidence blank. Keep the spelling record separate from Topic.
+
+**s02-X34v2** The moon looked thin and then round because the moon has a pattern: it is a thin curve, then it grows round again. Watch for The moon got thin because it was cloudy. / We saw a moon.
+
+**s02-X34-F** box. Watch for bx.
+
+**s02-X35v2** The Sun and the Moon on the roof. A child who says why: in the tale the Sun and the Moon do things, as characters. Watch for the children looking at the sky.
+
+**s02-X35-F** pot. Watch for pt.
+
+**s02-X36av2** The compound with its gate. Watch for the hill picture.
+
+**s02-X36bv2** The Water at the gate, the Water flowing in with the fish, the water knee-deep. Watch for knee-deep, gate, flowing in.
+
+**s02-X36-F** dog. Watch for dg.
+
+**s02-X37v2** The Sun listening to the Water. A child who says why: listen when a friend warns you. Watch for the fish / the Sun asleep.
+
+**s02-X37-F** wig. Watch for wg.
+
+**s02-X38av2** The Moon smiling at the door, the Sun and the Moon building, the Sun inviting the Water. Watch for building, door, inviting.
+
+**s02-X38bv2** The Sun building the compound he promised. A lesson: do what you promise. Watch for the Sun's small house.
+
+**s02-X38-F** mop. Watch for mp.

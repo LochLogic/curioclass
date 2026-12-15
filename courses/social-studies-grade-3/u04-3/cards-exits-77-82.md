@@ -7,7 +7,7 @@ credit: ours; Stream Card, Shawano Lake Card and the Navajo passage in our words
 ---
 # Exit cards, days 77 to 82
 
-Print "made up, for practice" in small letters on the made-up cards. Plain black line on white. Each answer is written, drawn or spoken.
+Print "made up, for practice" in small letters on the made-up cards. Plain black line on white. Keep today's source covered until the exit. Give each child the source with the half slip. Read once. Everyone writes, draws or marks independently at the same time. Use one answer space per prompt.
 
 ## Day 77: Mattamiscontis Stream Card
 
@@ -18,7 +18,7 @@ Ask 2: Mattamiscontis Stream Card. Is this work in the past or now?
 
 ## Day 78: Choctaw Card
 
-The Choctaw people have called the Southeast home for centuries. In the 1830s the United States sought to remove the Choctaw from Mississippi, and many Choctaw people were forced away. Many went west to what is now Oklahoma. About 4,000 Choctaw people stayed in Mississippi. Today the Choctaw Nation of Oklahoma has its offices in Durant, Oklahoma. The Mississippi Band of Choctaw Indians governs itself in Mississippi. Credit: the Choctaw Nation of Oklahoma's and the Mississippi Band of Choctaw Indians' own pages, in our words (the number who stayed: source to check).
+The Choctaw people have called the Southeast home for centuries. In the 1830s the United States sought to remove the Choctaw from Mississippi, and many Choctaw people were forced away. Many went west to what is now Oklahoma. About 4,000 Choctaw people stayed in Mississippi. Today the Choctaw Nation of Oklahoma has its offices in Durant, Oklahoma. The Mississippi Band of Choctaw Indians governs itself in Mississippi. Credit: the Choctaw Nation of Oklahoma's and the Mississippi Band of Choctaw Indians' own pages, in our words (number who stayed from the Mississippi Band's account).
 
 Ask 1: Choctaw Card. Why are the Choctaw Nation of Oklahoma lands in Oklahoma?
 Ask 2: Choctaw Card. Did every Choctaw family leave Mississippi?

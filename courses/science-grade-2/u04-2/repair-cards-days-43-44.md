@@ -11,11 +11,11 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-Used for the five-minute repairs of errors D and C. The egg pictures come from the day 39 hook pictures.
+Use only the pictures with children. Scan every missing-step sketch on day 43 before turning the card. Check every cooled-egg sketch against the raw white on day 44. The egg pictures come from the day 39 hook pictures.
 
 ## Error D repair (day 43): two cards and a third face down
 
-**Card 1, labeled cup first:** a cup of liquid water. **Card 2, labeled cup second:** the same cup with the water frozen. **Card 3, face down, labeled third:** the cup on a table with a wavy line for warm and liquid water again; the teacher turns it over only after the class says what a third card must show.
+**Card 1, labeled cup first:** a cup of liquid water. **Card 2, labeled cup second:** the same cup with the water frozen. **Card 3, face down, labeled third:** the cup on a table with a wavy line for warm and liquid water again; the teacher turns it over only after everyone shows what a third card must show.
 **Say:** "The first two cards: did the water go back? Why or why not? Now the third."
 **Key (teacher):** Two cards alone do not show it. The third card, after warming and a look, shows it went back.
 

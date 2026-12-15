@@ -5,7 +5,7 @@ unit: 7.2
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Keep the removal Exit box covered until this response is saved.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Keep the removal Exit box covered until this response is saved.
 exit: half
 ---
 # Day 124 picture slip

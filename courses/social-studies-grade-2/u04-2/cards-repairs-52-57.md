@@ -36,7 +36,7 @@ Every card prints "invented for practice" and "model". Plain black line drawing 
 
 ## Two-option purchase (error J, day 55)
 
-**Picture:** A class can buy paint or clay but has room for one. It chooses paint. The child circles what it gave up.
+**Picture:** A class can buy paint or clay but has room for one. It chooses paint. Each child puts the paint and clay cards in the choice boxes.
 **Say:** "The best other thing we gave up is the clay." Pip: "Opportunity cost is everything I want."
 
 ## Before and after an agreement (error L, day 55 small group)

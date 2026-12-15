@@ -7,7 +7,9 @@ credit: ours
 ---
 # Teacher key, exit cards days 86 and 87
 
-Teacher only. Keep apart from the exit cards (cards-exits-86-87.md); never hand to children.
+Teacher only. Read every child's individual paper response after class. Return it with a mark on the scheduled day. Keep apart from the exit cards (cards-exits-86-87.md); never hand to children.
+
+Read the Exit box with the day 86 slip. For day 87 read the corrected label and the pencil arrow on each attached map. Send T to the day 89 map group.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

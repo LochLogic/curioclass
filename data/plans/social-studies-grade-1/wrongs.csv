@@ -589,3 +589,94 @@ s05-W53,One star for both park and dog.,,,O,Revisit the matching source or model
 s05-P53-1,The map alone tells of deliveries.,,,F,Revisit the matching source or model.
 s05-P53-2,Every city grew for one reason.,,,U,Revisit the matching source or model.
 s05-P55-1,Reuses the last map's page direction.,,,C,Revisit the matching source or model.
+s06-P56-1,Every neighbor has to come.,,,x,Neighbors repeat and pass on the stories. Joining is optional.
+s06-P56-2,Everyone eats this fruit at home.,,,A,Fruit and light clothes are visible. Meals at home are unknown.
+s06-P56-3,Everyone in the city wears boots.,,,A,"Shows a visible home, street activity or clothing choice with a label or gesture limited to this view."
+s06-P57-1,The whole city lives like that.,,,A,Limits the view to a street at one time.
+s06-P57-2,The writing goes with the pond.,,,I,The song and writing are learned or made. The pond belongs with water.
+s06-P57-3,Their song is wrong because ours is different.,,,H,"Sorts the greeting, song and lettering as learned, apart from snow, river and beach. Links a clue to the learned bin."
+s06-P58-1,Both are land.,,,I,Writing is learned and the hill is land.
+s06-P58-2,Singapore farthest north.,,,x,Finds the labeled dot in east Africa and follows north to Sapporo.
+s06-P58-3,Snow decides the language.,,,B,"Locates both cities and compares weather, choices and limits. Connects snow to boots in Sapporo or warmth to light clothes in Singapore without deciding customs."
+s06-P59-1,Everyone has the same party.,,,C,"Independence is remembered, with room for different celebrations."
+s06-P59-2,One town needs one song.,,,C,The drum and singing differ. The holiday and law are shared.
+s06-P59-3,Both must play drums.,,,C,Identifies the holiday or law as shared and contrasts the two ways of celebrating.
+s06-P60-1,They both play the fiddle.,,,C,Both follow a market law even though their activities differ.
+s06-P60-2,The count tells a person's beliefs.,,,L,The Holly Run strip gives a count. The Cherokee Nation account describes its own laws. Neither gives an individual's beliefs.
+s06-P60-3,Five neighbors believe the same thing.,,,L,Five of ten shaded means many on this strip. It counts neighbors born in another town.
+s06-P61-1,Only in the past.,,,F,The Cherokee Nation governs itself today.
+s06-P61-2,The crossing rule proves both claims.,,,M,"Uses the rule for unity, songs for difference and neither for a preference."
+s06-P61-3,I like markets so they are united.,,,G,Links the lane rule to shared expectations or different foods to differences with a reason.
+s06-P62-1,It is only a bird.,,,D,Each can represent the country. The bird itself is not the country.
+s06-P62-2,Strength was the adoption date record.,,,x,The stars and recorded meaning of the branch belong with the record. Strength is an interpretation.
+s06-P62-3,The eagle means bird.,,,D,"Links flag and stars to the country, seal and branch to the country and peace, or White House offices to the president's work."
+s06-P63-1,A bird alone.,,,D,Identifies the country beyond the bird's name.
+s06-P63-2,Both prove everyone was welcome.,,,K,The poem voices hope for newcomers. The law restricted entry for Chinese workers.
+s06-P63-3,The torch proves everyone was welcomed equally.,,,K,Connects the torch to liberty and the poem to welcome without claiming equal treatment.
+s06-P64-1,The poem proves equal treatment.,,,K,Liberty and welcome are ideals. The law is an example of unequal treatment.
+s06-P64-2,Only people who recite belong.,,,E,"Many joined is the motto, fair treatment is in the Pledge, and both express unity."
+s06-P64-3,Readers must believe the same thing.,,,C,Connects many readers to one library and fair borrowing to everyone having access.
+s06-P65-1,Only neighbors with one belief belong.,,,C,Both neighbors belong despite different beliefs.
+s06-P65-2,I know the tune so I know the meaning.,,,D,"Links the mountain phrase to America the Beautiful and admiration for the land, the free and brave line to the anthem and its people."
+s06-P65-3,Song titles alone.,,,D,"Shows mountains and admiration for the land, people and the idea of freedom or bravery."
+s06-P66-1,"I know both tunes, so that is enough.",,,D,Free and brave describes people. Purple mountain majesties describes the land.
+s06-P66-2,One card tells us everything about both.,,,M,Identifies the United States Constitution for its opening words and the Cherokee Nation account for its own laws.
+s06-P66-3,I like the seal so everyone is the same.,,,G,"Makes a claim with a shared detail, a distinct detail about difference, a reason using the seal's words and a closing. Accept supported history, government or ideals."
+s06-P68-1,Liking the seal proves my claim.,,,G,The words on the seal are evidence. Liking it is a preference.
+s06-P68-2,All the streets are busy.,,,A,Contrasts the busy stall and quiet street without generalizing.
+s06-P68-3,Snow teaches the greeting.,,,B,Chalk drawing and greeting go with learned or made. Snowflake and puddle go with nature.
+s06-P68-4,A sign proves everyone was welcomed.,,,K,Uses bench and branches to support welcome or rest without assuming everyone's experience.
+s06-P68-5,Tam must recite to belong.,,,E,Both belong although only one speaks.
+s06-P68-6,Naming the song explains it.,,,D,Connects a waiting lamp to hope for the boats or welcome home.
+s06-P68-7,One lantern alone proves both.,,,M,"Links one lantern to unity and many voices to differences, with a reason and a closing."
+s06-X56b,This is how everyone goes to school there.,,,A,"Indicates contrasting seating or another visible difference, or identifies a limit such as meals or other days."
+s06-X57b,It is a silly way to greet.,,,H,"Identifies waving or saying Morning, neighbor, or connects the greeting to the speaker's explanation about welcome."
+s06-X58b,The snow makes them speak Japanese.,,,B,"Identifies coats, hats or boots in snow and raincoats or umbrellas in rain, or links weather to clothing instead of language or customs."
+s06-X60b,They chose to go.,,,J,"Six of ten speak Spanish at home, four are unshaded. The account describes a living nation teaching its language today. If asked about removal, United States soldiers forced people from their homelands."
+s06-X61b,The library shows they are different.,,,M,Points to the shared library for unity or different languages for diversity. Each claim has its own detail.
+s06-X62b,I just know.,,,D,"For the selected symbol, signals country for flag or seal, presidency for White House, or indicates a detail such as stars, seal ring or the building where the president works."
+s06-X63b,The torch is just a light.,,,D,"Signals liberty or freedom for the torch, or rejects equal treatment as a conclusion from the statue."
+s06-X64b,Ari must say it to be treated fairly.,,,E,Different neighbors belong to one country. The ideal is freedom and fair treatment for Ari whether or not Ari speaks.
+s06-X65b,"I know the tune, so I know what it means.",,,D,"Indicates admiration for the land or description of the flag, or selects the supporting words for the indicated song."
+s06-X66b,The festivals show they are united too.,,,M,Points to the laws for unity or the different festivals for diversity.
+s06-X57b,That is how it is when it rains.,,,B,weather taken for the cause of a custom
+s06-X58b,The rain is why they eat what they eat.,,,B,weather taken as the cause of a custom
+s06-X60b,Native people lived long ago and are gone.,,,F,a Native nation taken to exist only in the past
+s06-X60b,They are all the same.,,,C,a count of languages taken to show sameness
+s06-X61b,Because I like Elm Town.,,,G,a preference taken for evidence
+s06-X63b,"Yes, everyone was welcome the same.",,,K,an ideal of welcome taken for equal treatment
+s06-X64b,They must all be the same.,,,C,belonging taken to need identical beliefs
+s06-X65b,Everyone must sing it to belong.,,,E,singing taken for belonging
+s06-X66b,I like the picture.,,,G,a preference taken for evidence
+s07-P69-1,Talk over the speaker.,,,x,"Signals listen and wait, then answer the idea."
+s07-P69-2,Bea earned citizenship by reading.,,,x,"Uses stated facts for Ari from birth, Bea later and Cy a resident who is not a citizen."
+s07-P69-3,Jo has no rights.,,,x,"Matches Dee and Lia to birth, Teo and Joss to later, Jo and Rafa to residents who are not citizens. Shows a right and duty shared by residents."
+s07-P70-1,Helping makes the volunteer a citizen.,,,x,"Matches the volunteer by the birth fact, the adult by the legal steps and the pupil by the stated status. All belong."
+s07-P70-2,I can see someone forgot.,,,x,"Signals the leaves, soil and dish as observations. The other three are guesses."
+s07-P70-3,Which rope color is best?,,,x,"Uses a date, a visible detail, matching count and a question that seeks a relevant fact. Accept picture writing or dictation."
+s07-P71-1,My favorite game tells how many are missing.,,,x,Distinguishes counts and frequency from favorite choices.
+s07-P71-2,It must all be finished.,,,x,Signals the two statements backed by the actual note and rejects the two unsupported ones.
+s07-P71-3,Nobody helps.,,,x,Shows an adult role with an action supported by the note and a detail left open by the records.
+s07-P72-1,Only Ivy has a reason.,,,x,Matches Ivy to needing quiet and Joe to talking about a book. Listens to both.
+s07-P72-2,Different means wrong.,,,x,"Links each stated reason to its speaker, allowing both where supported."
+s07-P72-3,Ignore the second view.,,,x,Uses both role cards and connects a feasible arrangement to each need.
+s07-P73-1,The other idea is bad.,,,x,Matches foot practice to kicking and hand practice to throwing. Keeps both.
+s07-P73-2,Go out alone.,,,x,"Shows a small indoor action with adult support that respects access, safety and rights."
+s07-P73-3,Only my side can help.,,,x,Offers two feasible proposals and connects one to a stated need. Accept sketches. Never ask for a ballot choice.
+s07-P74-1,Only one side gets slips.,,,x,Signals one for every voter regardless of preference.
+s07-P74-2,Go outside alone.,,,x,Shows a supervised contribution consistent with the approved plan.
+s07-P74-3,I fixed every problem myself.,,,x,"Names or pictures a place, an adult and one real contribution to the chosen step."
+s07-P75-1,Pick up anything.,,,x,"Accepts supervised carrying, reporting and drawing. Stops for unknown objects, ladders or roads."
+s07-P75-2,A favorite story proves honesty.,,,x,Accepts any quality grounded in the dated news or invented buddy scenes.
+s07-P75-3,We are good because I like our class.,,,x,Judges the class action by linking a recorded deed to a quality. Accept a supported reservation.
+s07-P76-1,A big house shows a deed.,,,x,"Identifies sharing, cleaning up and holding the gate as deeds."
+s07-P76-2,Nothing changed.,,,x,The surface and workers changed. The purpose stayed the same.
+s07-P76-3,I like the story.,,,x,"Links a defensible quality to the actual story, verified news or class record assigned. Revise from feedback before counting."
+s07-P77-1,Everything stopped.,,,x,Delivery continued when a truck replaced a horse.
+s07-P77-2,An invitation proves success.,,,x,Uses each source's wording to distinguish proposed work from recorded action.
+s07-P77-3,People there cannot help.,,,x,"Matches a local actor, effort and location to one of the two packets, distinguishing planned from completed work."
+s07-P78-1,A flyer proves the work is done.,,,x,"Identifies the flyer and future sign as plans, the photo and dated report as records."
+s07-P78-2,One picture proves lasting change.,,,x,Compares like observations across dates. Allows no change or insufficient evidence.
+s07-P78-3,Our action fixed it forever.,,,x,"Gives a claim, a relevant dated comparison and a closing. Accepts little or no improvement. Revision uses feedback. Practice only."
+s07-P80-1,Copy my old answer.,,,x,Matches the missed component or an independently chosen extension to its move.
+s07-P80-2,They always used the cart.,,,x,Check only the assigned component against the fresh case key. Accept pictures or words with evidence.

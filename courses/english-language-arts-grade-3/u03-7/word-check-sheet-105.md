@@ -7,13 +7,13 @@ credit: ours
 ---
 # Word check response sheet (day 105)
 
-Print one for each child, one side. The class writes silently while each child is called to the teacher's table for twenty seconds. The sheet is kept for the day 106 word record; written feedback is given the same evening.
+Print one for each child, one side. Write first. During claim work, 24 children read privately for 20 seconds each. Six finish on day 106. The sheet is kept for the day 106 word record; written feedback is given the same evening.
 
 Part 1: write the six words the teacher reads.
 
 1. ____________  2. ____________  3. ____________  4. ____________  5. ____________  6. ____________
 
-Part 2: the teacher reads three base words and says the longer word each one makes. Write each longer word and say what changed in the base.
+Part 2: the teacher reads three base words and says the longer word each one makes. Write each longer word and write what changed in the base.
 
 ____________________________________________
 
