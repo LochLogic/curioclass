@@ -13,7 +13,14 @@ Four days, 48 to 51, of 30 minutes. Unit 5 asks: why did people build towns and 
 
 ## How the days run
 
-Day 48: return and repair (5), teaching (11), supported work (10), share (2), exit (2). Day 49: return and repair (5), teaching (14), supported work (9), exit (2). Day 50: return and repair (5), teaching (11), supported work (9), share (3), exit (2). Day 51: reopen (5), teaching (11), supported work (9), share (3), exit (2). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+- **Day 48.** Warm-up (5), Teach (6), Together (5), On your own (8), Partners (4), Exit ticket (2).
+- **Day 49.** Warm-up (5), Teach (6), Together (7), On your own (7), Partners (3), Exit ticket (2).
+- **Day 50.** Warm-up (5), Teach (6), Together (5), On your own (8), Partners (4), Exit ticket (2).
+- **Day 51.** Warm-up (5), Teach (6), Together (5), On your own (8), Partners (4), Exit ticket (2).
+
+Give everyone a source print, response space and a closed exit card on teaching days. Read each label and prompt aloud. Introduce each source by kind, maker, date, purpose and use. Children mark retrieval individually. In Together, scan all 30 answers before each next step. Model the missed contrast and scan the retry. During On your own, pull a temporary group from the last exit. Everyone else records a finding independently.
+
+For the two-minute exit, spend one minute on the fresh picture and first response, then one minute on the explanation. Have everyone show at once with a gesture, picture, token or drawn link. Scan across rows. Allow supported communication and private responses. Mark the cards after class, 30 times 20 seconds. Use only the separate key for these cards. Never score words you did not hear or infer a reason from a correct location.
 
 ## The ideas, at an adult's level
 
