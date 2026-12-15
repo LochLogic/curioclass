@@ -7,4 +7,6 @@ credit: ours
 ---
 # Cycle 23 progress sample, teacher-held
 
-Teacher-held card for day 144, taken one child at a time in the rotation. One word card is shown to be read; the card is then removed and one other word is dictated to be written. The two words are held out of days 141 to 143: they stay in your folder, are never used as practice or chain words, and are not shown before day 144. They are not printed here.
+Teacher-held card for day 144, taken one child at a time during independent reading. One word card is shown to be read; the card is then removed and one other word is dictated to be written. The two words are held out of days 141 to 143: they stay in your folder, are never used as practice or chain words, and are not shown before day 144. They are not printed here.
+
+Visit 30 desks at 20 seconds each, including the mark and move. Allow ten minutes. Keep the reading and spelling marks separate.
