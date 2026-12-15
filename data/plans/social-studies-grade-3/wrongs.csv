@@ -1211,3 +1211,17 @@ s01-P24-3,Maine is a region.,,,F,Use the move card for F and compare the mark wi
 s01-P24-4,The town has a lake.,,,P,Use the move card for P and compare the mark with the fresh case.
 s01-P24-5,Everything changed.,,,R,Use the move card for R and compare the mark with the fresh case.
 s01-P24-6,The map and photo prove it.,,,K,Use the move card for K and compare the mark with the fresh case.
+s02-T25,Talk over everyone.,,,AC,ignores the speaker
+s02-T28,All three run the country.,,,A,confuses levels
+s02-T29,It decides court cases.,,,A,confuses making laws and judging cases
+s02-T30,Mayor.,,,B,assumes the mayor runs daily work in every city
+s02-T31,My building principal.,,,A,substitutes a building leader for the district body
+s02-T33,All visitors.,,,K,confuses attendance with voting
+s02-T34,The music.,,,x,confuses the problem with what needs protection
+s02-T36,Only voters can help.,,,D,excludes children
+s02-T37,It is always easy.,,,E,ignores a difficulty
+s02-T39,I must agree.,,,G,confuses restating with agreement
+s02-T40,Vote right away.,,,AA,skips hearing reasons
+s02-T44,Town council.,,,I,substitutes a town government
+s02-T45,I like.,,,V,gives a preference in place of a link
+s02-T46,The Class record.,,,J,title alone

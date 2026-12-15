@@ -7,7 +7,7 @@ credit: ours
 ---
 # Why groups make rules (day 26)
 
-Invented for practice. Print "invented for practice" on every card. Three picture cards, one person each.
+Invented for practice. Print "invented for practice" on every card. Model the first. Everyone shows the other two on the student page.
 
 1. Nia crosses a street. A rule tells cars to stop. The rule keeps ___ safe.
 2. Two children want one swing. A rule says take turns. The rule settles a ___.

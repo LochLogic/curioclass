@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 33 to 37
 
-Print "invented for practice" in small letters at the bottom of each card. Plain black line on white. Each answer is written; some are also heard.
+Print "invented for practice" in small letters at the bottom of each card. Plain black line on white. Read only today's case at the exit. Each child answers on paper. Use half slips. Collect day 34's third answer in the Exit box. The asks below are the reading copy. Print each ask once in its answer space.
 
 ## Day 33: Rule Record Card
 
@@ -28,7 +28,7 @@ Ask 3: Reading Group Card. Jun talked over someone. Should the group take away h
 
 Residents wrote letters asking for a coat bin at the town hall. The board read the letters before it voted to add one. Dara says, "Leaders already know what everyone needs."
 
-Ask: Service Card, invented. Why did the board need the residents' letters?
+Ask 1: Service Card, invented. Why did the board need the residents' letters?
 
 ## Day 36: Pool Card
 
