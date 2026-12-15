@@ -12,12 +12,13 @@ audience: teacher
 
 Teacher only. Scale: shown, shown with help, not yet seen.
 Initial models receive descriptive notes; readiness uses separate rows, no total.
-Every child returns paper. Record rotating six heard, preserve originals and date revisions.
+Check every guided response. Record the next small group from individual evidence.
+Every child returns paper. Speaking is optional. Preserve originals and date revisions.
 Points belong on the separate score record.
 
 Day/item: ______ Return day: ______
 
-| Student | Formative mark | Letter or gap | Heard/date | Next step/return |
+| Student | Formative mark | Letter or gap | Show or retry/date | Next step/return |
 | --- | --- | --- | --- | --- |
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
@@ -50,5 +51,5 @@ Day/item: ______ Return day: ______
 | ________ | ________ | ________ | ________ | ________ |
 | ________ | ________ | ________ | ________ | ________ |
 
-81: return assigned retry notes privately after class. Retain unresolved gaps for 83.
+78: hold notes until 81. On 81 check the route mark, collect the independent retry and both exit marks. Return notes privately after class. Retain unresolved gaps for 83.
 Earlier Earth notes pass to 85/92.
