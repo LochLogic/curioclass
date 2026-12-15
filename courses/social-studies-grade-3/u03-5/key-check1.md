@@ -9,9 +9,11 @@ credit: ours
 
 Teacher only. Keep apart from packet-check1.md. Score each part once: 2 when every look-for appears, 1 when some appear without a false claim, 0 when absent or contradicted. Write the missing part by name (map, grid, leaders, choice, claim), not a total. Spelling and handwriting are not scored. Read each answer for meaning.
 
-- Day 69 read-aloud notes. Card 1: a landmark is a place people know and visit, here the old mill; a physical feature is made by nature. Card 2: the equator is the line around the middle of Earth; the prime meridian is the line that splits east from west; places near the equator get more direct sunlight than places near a pole.
+- Day 69 marking notes. Keep these explanations for feedback. Card 1: a landmark is a place people know and visit, here the old mill; a physical feature is made by nature. Card 2: the equator is the line around the middle of Earth; the prime meridian is the line that splits east from west; places near the equator get more direct sunlight than places near a pole.
 - Day 70 read-aloud notes. Card 4: tax money is the money the town collects; a cost is what is paid or given up; a benefit is a good thing a choice gives.
 - Sources for E3 to E3c: U2H and U2R (town), U2A and U2D (state), U2A (country).
+
+Collect every child's paper. Record any help separately. On day 71 return a circled idea and a sentence on each sheet. Use the largest gaps to choose the groups. Keep the check scores when children try fresh cases.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
