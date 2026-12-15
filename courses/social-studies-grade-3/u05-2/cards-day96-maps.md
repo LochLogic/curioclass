@@ -11,7 +11,7 @@ The worked pair is a real early map. Print "invented for practice" on every othe
 
 ## Repair (C from day 95), made up
 
-A flyer for Lantern Beach and the town's own page for the same beach. Pairs say what each says and what each leaves out.
+A flyer for Lantern Beach and the town's own page for the same beach. Compare the two purposes and omissions with the small group during independent work.
 
 ## Worked map pair: Smith's map beside a current map
 
@@ -26,12 +26,12 @@ Each child writes one shared feature and one changed label on the relationship s
 
 Say "north" if the early map is turned. Check the scan's rights line in a browser before printing.
 
-## Pairs: Ferry Bay, made up
+## On your own: Ferry Bay, made up
 
 Early map labels: Wide Mouth; Stone Point; Reed Creek; Long Shed (a drawn building).
 Current map labels: Ferry Bay; Stone Point; Reed Creek; Dock Road.
 
-Pairs name one shared feature and one label that changed, and write both on the relationship strip.
+Children independently name one shared feature and one label that changed, and write both on the relationship strip.
 
 ## Shows, suggests, cannot tell: three labels on a made-up map
 

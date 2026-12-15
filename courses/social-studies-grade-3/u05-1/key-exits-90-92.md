@@ -11,6 +11,8 @@ Teacher only. Keep apart from the exit cards (cards-exits-90-92.md); never hand 
 
 E90 gets full credit for the group alone; the reason is scored as E90b.
 
+Check each child’s own work after collection. Record each part separately and use the missed idea to choose the next group. Keep any dictated answer with the slip.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 90

@@ -9,28 +9,22 @@ credit: ours
 
 Name ______________________
 
-The teacher reads each question once. Circle, draw or write a few words. You may pass.
+## 1
 
-**Item 1**
+A reader says the Antins were free to stay. On your response page, circle what Antin A says: Antin A does not say whether they were free to stay, or They were free to stay.
 
-<!-- item: s05-E1 -->
-Antin A: does not say   free to stay
+## 6
 
-**Item 2**
+Using Antin A, circle how Mary Antin's family crossed the Atlantic Ocean: by ship, by plane or on foot.
 
-<!-- item: s05-E6 -->
-The crossing: ship   plane   foot
+## 11
 
-**Item 4**
+Circle who first told the story in Antin A: Mary Antin, Curio Class, or the card does not say.
 
-<!-- item: s05-E11 -->
-Who first told Antin A: Mary Antin   Curio Class   does not say
+## 18
 
-**Item 6**
+Using Antin A, circle what Mary Antin wanted from her move: to be with Father, or to ride on a ship.
 
-<!-- item: s05-E18 -->
-Mary Antin wanted: Father   ship
-<!-- item: s05-E19 -->
-Rahaf wanted: safety and school   plane ride
+## 19
 
-Mark the answer strip and your own cards too. The chain, alike or different, and how many tellers go on the student page.
+Using the Present Card, circle what Rahaf wanted from her move: safety and school, or a plane ride.

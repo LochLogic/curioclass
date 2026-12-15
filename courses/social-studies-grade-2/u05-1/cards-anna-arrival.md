@@ -19,4 +19,4 @@ Real person, told as a summary in our words. Credit line printed under the card:
 
 ## Route map (day 58, day 63, day 64, day 68)
 
-A printed world map naming only the seven continents (no countries). A pencil arrow is drawn on the map from Europe to North America. The three-question card sits beside it. The child's finger follows from where she left to where she arrived.
+Use the seven-continent world map from blank-world-map-62, without country names. Compare the geography on this base map with the oral history before drawing the route. The map shows where the ocean lies and Anna describes crossing it and meeting family. A pencil arrow is drawn on the map from Europe to North America. The three-question card sits beside it. The child's finger follows from where she left to where she arrived.

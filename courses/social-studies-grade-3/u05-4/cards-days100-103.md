@@ -11,7 +11,7 @@ Print "made up, for practice" on every invented card. Read each line aloud once.
 
 ## Day 100 repair (C from day 99)
 
-A pair of papers about one library rule, made up: the librarian's notice and a reader's letter. Pairs say who made each and why.
+Use the two Bike Rack papers on the page. Everyone marks an omission and a maker with a purpose.
 
 ## Day 100 timeline and bands
 
@@ -30,7 +30,7 @@ Sort the six cards into church members, hired workers and families. Name each gr
 
 ## The crossing
 
-The Mayflower left Plymouth, England in September 1620 and anchored near the tip of Cape Cod on 11 November 1620, in the calendar of that time. (Plimoth Patuxet Museums, Mayflower, U5L; the Compact text, U5P.) Pairs trace the route on a fresh map: tail at England, arrow across the Atlantic, head at Cape Cod. Plymouth was built on Wampanoag land. (Mashpee timeline, U5E.)
+The Mayflower left Plymouth, England in September 1620 and anchored near the tip of Cape Cod on 11 November 1620, in the calendar of that time. (Plimoth Patuxet Museums, Mayflower, U5L; the Compact text, U5P.) Children trace the route on a fresh map: tail at England, arrow across the Atlantic, head at Cape Cod. Plymouth was built on Wampanoag land. (Mashpee timeline, U5E.)
 
 ## Record card (kept in the folder)
 
@@ -38,7 +38,7 @@ Who came: ______  One reason: ______  How: ______
 
 ## Day 101 repair (AF and M from day 100)
 
-Two made-up passengers: Pia, who came to work, and Joss, who came with his church. Each pair states each reason. Then five made-up cards: a cook, a church member, a child, a hired carpenter, a church elder. Sort: Pilgrim or not.
+Two made-up passengers: Pia, who came to work, and Joss, who came with his church. Everyone marks the reasons. Use the five student cards during independent work. Sort by church membership and hiring.
 
 ## Day 101 timeline
 
@@ -59,7 +59,7 @@ Made by Curio Class from the Avalon text (U5P). Signed at Cape Cod on 11 Novembe
 
 Fill the table. Who made it: the signers. Who it reaches: the people of the colony who signed. The class says what it did not say.
 
-## Pairs: six authority claims, made up
+## On your own: six authority claims, made up
 
 Sort into reaches the club or colony, and does not reach.
 1. The Reef Swim Club rule reaches a new member.
@@ -79,17 +79,17 @@ Source: about half of the passengers died in the first winter. (Pilgrim Hall, U5
 
 Three made-up family records: the Hale family's garden failed; the Pruitt family's house stayed cold; the Moss family walked far for water.
 
-Columns: role, hardship, who helped. Pairs fill a table from the three records. No row belongs to men alone.
+In the Hale example Mr. Hale dug, Mrs. Hale saved seeds and Ned carried water. In the Pruitt example a child fetched sticks, a woman patched gaps and a man tended the fire. Show jobs together. Read Moss, Wick and Dunn independently on the student page. No row belongs to men alone.
 
 Record sentence, kept in the folder: one hardship and who faced it.
 
 ## Day 103 repair (V from day 102)
 
-Fresh made-up care and shelter records. Pairs name the work of each role.
+Use the invented Lund record. Each child marks the roof and care workers.
 
 ## Day 103 timeline
 
-Place 1621 on the wall strip. One mark from 1620.
+Place 1621 on the wall strip. One year after 1620, one tenth of an interval.
 
 ## Samoset and Ousamequin
 
@@ -112,4 +112,4 @@ The Wabanaki Confederacy allied with the French. A treaty, Dummer's Treaty, was 
 
 ## Ordering record
 
-Three dated cards: Samoset's visit; the alliance; the harvest gathering. Put in order. One line: why later relations need other evidence.
+Three dated cards: Samoset's visit; the summer alliance visit and the autumn harvest gathering. Each child orders them independently. One line: why later relations need other evidence.

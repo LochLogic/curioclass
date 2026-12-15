@@ -28,3 +28,11 @@ Score the fresh work from days 75 to 77, outside lesson minutes. Award a point o
 Total: ____ of 12. Repair marks shown: ____ of 12.
 
 Child: ______ Date: ______
+
+Day 76 heard list entry for day 80. Keep unchanged.
+
+Reason: __________  Record fact: ____  Cause: ____  Oral or written: ____
+
+Checklist target for day 78: ______  Question: ______
+
+Return scored papers on day 81.

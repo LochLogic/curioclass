@@ -9,7 +9,7 @@ credit: ours
 
 Every card prints "invented for practice". The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
 
-## Two tellers, or one (6 minutes)
+## Teach: two tellers, or one
 
 **Sol (pier):** "Sol stands on the pier and writes: the boat came in at noon and a band played."
 **Ada (boat):** "Ada is on the boat and writes: the boat came in at noon and a band played."
@@ -17,13 +17,25 @@ Every card prints "invented for practice". The art is described here and has not
 **Picture:** A pier with Sol, a boat with Ada, a poster on a post. A line from each writer to the boat; no line from the poster to the boat, a line from the poster to Sol.
 Each has their own way of knowing: Sol saw it from the pier, Ada from the boat, the poster did not see it. Agreement of two tellers who each saw it makes that part more trustworthy; the poster adds nothing. Different names alone do not make two tellers. Pip says G. Terms: teller, own way of knowing, copy.
 
-## A sourced claim, modeled (4 minutes)
+## Teach: the model claim
 
-**Invented move:** "A nurse takes a job at a hospital in a new town." The teacher says and records: "I think the nurse moved for work because the card says the hospital needs nurses. The Hospital Card shows a job, made by Curio Class." Not a historical claim.
+**Invented move:** "A hospital in Fenn Town needs nurses. A nurse takes a job there and could have stayed where she was." The teacher says and records: "I think the nurse moved for work because the card says the hospital needs nurses. The Hospital Card shows a job, made by Curio Class." Not a historical claim.
 
-## The closing claim (12 minutes)
+## Together: trace each paper
 
-Frame strip, one per child: "I think ___ because ___. The ___ shows ___, made by ___." Three source cards for each child: the Smith Life card (day 60), the Cherokee Today card (day 61), and an Arrival Voices page (the newcomer summaries of days 65 to 67). A child says the claim to a partner and then records it with transcription support only. A claim may stress safety, family or several reasons, must say chosen or forced, and must name a source. A card that is invented is marked practice. The six are heard. Practice with written feedback returned on day 71; not scored.
+- Lee stood at the school gate. Lee wrote that a red balloon floated over the school at lunch.
+- Kit was home sick and copied Lee's note onto a flyer.
+- Mo saw the balloon from the library window and wrote about it at lunch.
+
+Draw from each paper to its source. Check everyone's lines before adding Mo.
+
+## Small group: Fenn School Card
+
+Invented for practice. Made by Curio Class. Nat's family moved to Fenn Town. The school there has a music room, and Nat loves to sing.
+
+## Partners, then On your own
+
+Frame strip, one per child: "I think ___ because ___. The ___ shows ___, made by ___." Three source cards for each child: the Smith Life card (day 60), the Cherokee Today card (day 61), and an Arrival Voices page (the newcomer summaries of days 65 to 67). A child says the claim to a partner and then records it with transcription support only. A claim may stress safety, family or several reasons, must say chosen or forced, and must name two sources and link evidence. A card that is invented is marked practice. Each child writes alone. Practice with written feedback returned on day 71; not scored.
 
 ## Key (teacher sheet only)
 

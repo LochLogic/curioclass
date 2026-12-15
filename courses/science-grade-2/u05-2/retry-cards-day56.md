@@ -6,18 +6,56 @@ version: draft, not yet taught
 credit: ours
 ---
 
+# Fresh retries, day 56
 
-# Retry cards (day 56)
+Teacher guide. Keep keys private. Draw or display only the current pictures, with bold outlines and short labels. Use the details in each stem. Label pictures "invented for practice" and say this aloud. Read each stem once. Give thinking time, then signal. Everyone answers at once. Scan the seating list and note exceptions before moving on. Mark each response separately. Public talk is optional.
 
-Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
+During On your own read the assigned set to each group in turn. Give each child personal copies of the pictured choices. Each decides alone, touches the chosen picture or pictures and raises them on signal. Mark only assigned retries. Keep them separate from X56a and X56b. No retry changes a score.
 
-Fresh cards for the missed component only, two asks each, answered by touch or yes or no, unscored. Items s05-X56c to s05-X56h hold the asks and keys.
+## X56c A, lettuce
 
-**Retry A (a fair pair):** two matched lettuce seedlings: L in a sunny window, watered every day; M in a closet, no water. Pip says L and M show that light matters. Ask: "Touch the two things that are different." Then three more cards: a watered plant in the closet, a plant in the window with no water, a second plant like M. Ask: "Touch the plant we could add to compare with L for light alone."
-**Key (teacher):** the light and the water; the watered plant in the closet. Error A is saying only the light is different.
-**Retry B (two nasturtium plants):** two nasturtium plants. Left: 17 centimeters, pale, leaning, two thin leaves. Right: 12 centimeters, green, firm, four leaves. Ask: "Touch the healthier plant." Then: "Touch what tells you."
-**Key (teacher):** the shorter one on the right; leaf color, number of leaves or stem. Error B is the taller.
-**Retry C (water alone):** a mustard plant watered every day and kept in a closet: Day 1 green, Day 12 pale and limp. Pip says water is all a plant needs. Ask: "Touch the picture that tells."
-**Key (teacher):** the Day 12 picture. Error C is agreeing with Pip.
-**Retry D (sun alone):** two pepper plants in a sunny window, one limp with no water, one green and watered. Pip says sun is all a plant needs. Ask: "Touch the picture that tells."
-**Key (teacher):** the limp plant. Error D is agreeing with Pip.
+Display L and M with matching cups and soil. Offer light, water, cup and soil symbols.
+
+**Read aloud.** Look at two lettuce seedlings that started the same size. Plant L sits in a sunny window and is watered every day. Plant M sits in a closet and gets no water. Pip says L and M show that light matters. Touch the two things that are different between L and M.
+
+**Teacher key.** The light and the water. One change alone is A.
+
+## X56d A, add a plant
+
+Keep L and M visible. Offer the three plants in spoken order.
+
+**Read aloud.** Look at the same lettuce seedlings L and M, and three more plants: a watered plant in the closet, a plant in the window with no water, and a second plant just like M. Touch the plant we could add to compare with L for light alone.
+
+**Teacher key.** The watered plant in the closet. It differs from L only in light. A copy of M is A. Dry window tests water.
+
+## X56e B, nasturtiums
+
+Show the left and right plants with their measurements and signs.
+
+**Read aloud.** Look at two nasturtium plants. The left plant is 17 centimeters tall, pale and leaning, with two thin leaves. The right plant is 12 centimeters tall, green and firm, with four leaves. Touch the healthier plant.
+
+**Teacher key.** The shorter plant on the right. Choosing the taller plant for height is B.
+
+## X56f B and E, signs
+
+Show both nasturtiums to B and E. Children repairing E first practice filling the leaf and stem boxes on Side 2 for the plant on the right. Look for four green leaves and a firm stem. Keep this practice separate from the spoken retry. Offer pictures of height, leaves and stem.
+
+**Read aloud.** Look at the same two nasturtium plants. Touch what tells you which plant is healthier.
+
+**Teacher key.** The leaf color, the number of leaves, the thin leaves on the left plant, or the stem, and not the height. Height alone is B.
+
+## X56g C, mustard
+
+Show both dated pictures.
+
+**Read aloud.** Look at two cards of a mustard plant that was watered every day and kept in a closet. On Day 1 it is green. On Day 12 it is pale and limp. Pip says water is all a plant needs. Touch the picture that tells whether Pip is right.
+
+**Teacher key.** The Day 12 picture. The watered plant in the dark is pale and limp, so water is not all it needs. Agreeing with Pip is C.
+
+## X56h D, peppers
+
+Show both plants with water symbols.
+
+**Read aloud.** Look at two pepper plants in a sunny window. One has had no water and is limp. The other is watered and green. Pip says sun is all a plant needs. Touch the picture that tells whether Pip is right.
+
+**Teacher key.** The limp plant. It had sun but no water, so sun is not all it needs. Agreeing with Pip is D.

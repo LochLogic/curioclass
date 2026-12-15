@@ -92,35 +92,35 @@ from_day,to_day,what,where,minutes,error,note
 56,57,s04-E10,Groups: teaching,2,F,"group 3 for items 3 and 4 (F, G, H, O): three fresh model labels and the reasons for each, one a service; the row stands for s04-E11 to s04-E16"
 56,57,s04-E19,Groups: teaching,2,K,"group 4 for item 6 and 2b (K): a fresh Source Card E and a claim rebuilt; the row stands for s04-E20, s04-E21 and s04-E9"
 57,58,s04-P57-1 s04-P57-2 s04-P57-3 s04-P57-4 s04-P57-5 s04-P57-6 s04-P57-7 s04-P57-10 s04-P57-11 s04-P57-12 s04-P57-14,Hook,0,O,the marked written tasks go back with the exit ticket; nothing is retaught
-58,59,s05-X58b,Return,5,A,"two fresh invented motives, each with the line that supports it; the repair for the letter most missed of A and K"
-58,59,s05-X58,Pairs,4,K,"small group: a fresh card, finger on the supporting line"
-59,60,s05-X59c,Return,5,B,"a fresh reason, move and afterward chain put in order; the repair for the letter most missed of B and C; the row stands for s05-X59"
-59,60,s05-X59,Pairs,4,C,small group: a trip planned freely beside a family told they cannot stay
-60,61,s05-X60b,Return,5,C,a trip a family plans freely beside a family told they cannot stay; the repair for the letter most missed of C and K
-60,61,s05-X60,Pairs,4,K,small group: a fresh card with the supporting line pointed to
-61,62,s05-X61b,Return,5,M,the three Cherokee governments on a map card beside the removal arrow; the repair for the letter most missed of M and C
-61,62,s05-X61,supported,4,C,small group: freely arranged travel beside imposed departure
-62,63,s05-X62,Return,5,I,"a fresh origin-to-destination arrow followed with a finger; the repair for the letter most missed of I, A and C"
-62,63,s05-X62b,Pairs,4,A,small group: a fresh reason card with the supporting line pointed to
-63,64,retrieval task of day 63,Return,5,,"the retrieval gap taught to the whole class if more than a third missed, otherwise the letter most missed of D and J; the row stands for the unit retrieval task"
-63,64,s05-X63b,Pairs,4,P,"small group: visitor, immigrant and born here sorted on fresh cards"
-64,65,s05-X64,Return,5,D,"homeland map and removal arrow beside a dated card; the repair for the letter most missed of D, J and M"
-64,65,s05-X64b,Pairs,4,J,small group: six arrivals sorted into chose and brought by force; the same group takes s05-X64c (M)
-65,66,s05-X65b,Return,5,E,underline what each person hoped or felt in two colors on a fresh pair of cards; the row stands for s05-X65
-65,66,s05-X65,Pairs,4,K,small group: a choice with the line of the card pointed to
-65,66,s05-X65c,Return,5,x,"handed back with s05-X65; the move and the telling are two dates"
-66,67,s05-X66,Return,4,N,a chosen voyage beside an imposed hold
-66,67,s05-X66b,Return,4,L,two tellers' stated hopes compared on fresh cards
-67,68,s05-X67c,Return,5,E,a fresh pair of cards with what each hoped or felt underlined in two colors; the repair for the letter most missed of E and L
-67,68,s05-X67b,Pairs,4,L,small group: two tellers' stated hopes compared
-68,69,s05-X68c,Return,5,F,"a complete invented notice beside its accurate short version, both say and only one says filled"
-68,69,s05-X68,closing,4,K,small group: a fresh claim with a named card and the line pointed to
-70,71,s05-E1,Grouped,4,C,"group 1 for items 1 and 4 (C, K, B, O): a hard chosen trip beside a family told they cannot stay, and a fresh claim with a named card; the row stands for s05-E2 to s05-E4 and s05-E9 to s05-E12"
-70,71,s05-E5,Grouped,4,I,"group 2 for items 2 and 3 (I, A): a fresh origin-to-destination arrow and two reasons with their lines; the row stands for s05-E6 to s05-E8"
-70,71,s05-E13,Grouped,4,J,"group 3 for items 5 and 6 (J, E, L, D, M, P): six arrivals sorted and two wants compared; the row stands for s05-E14 to s05-E20"
-70,71,s05-E21,Grouped,3,F,"group 4 for item 7 (F, G, H): a retelling traced back to its writer and a caption checked against its picture; the row stands for s05-E22 to s05-E26"
+58,59,s05-X58b,warm-up,5,A,Contrast Ola and Pim for a shared error A. Use Wes in the separate evidence group.
+58,59,s05-X58,own,4,K,"small group: a fresh card, finger on the supporting line"
+59,60,s05-X59c,warm-up,5,B,"Order smoke, drive and gym again for error B."
+59,60,s05-X59,own,4,C,Trip and notice for error C. For error K point to the words supporting the reason.
+60,61,s05-X60b,warm-up,5,C,Compare free travel with a notice to leave.
+60,61,s05-X60,own,4,K,small group: a fresh card with the supporting line pointed to
+61,62,s05-X61b,warm-up,5,M,Compare the dated government stars with the removal arrow.
+61,62,s05-X61,own,4,C,small group: freely arranged travel beside imposed departure
+62,63,s05-X62,warm-up,5,I,Check Pavo from the sea to the farm.
+62,63,s05-X62b,own,4,A,Within four minutes use Yara for error A and Tove and Rey for error C.
+63,64,retrieval task of day 63,warm-up,5,,"the retrieval gap taught to the whole class if more than a third missed, otherwise the letter most missed of D and J; the row stands for the unit retrieval task"
+63,64,s05-X63b,own,4,P,Small group on the sort for error P or missed community examples. Check the Wei example against a universal claim.
+64,65,s05-X64,warm-up,5,D,"Use the dated map for D or M or the arrivals for J, just one whole-class repair."
+64,65,s05-X64b,own,4,J,Small group on six arrivals for error J or the dated map for remaining D or M.
+65,66,s05-X65b,warm-up,5,E,underline what each person hoped or felt in two colors on a fresh pair of cards; the row stands for s05-X65
+65,66,s05-X65,own,4,K,small group: a choice with the line of the card pointed to
+65,66,s05-X65c,own,0,x,A token placement recorded at exit. Revisit came and told within the four-minute error K group.
+66,67,s05-X66,warm-up,4,N,a chosen voyage beside an imposed hold
+66,67,s05-X66b,own,4,L,"Contrast Sia and Oto for errors L and E, including day 65 responses carried to day 67."
+67,68,s05-X67c,warm-up,5,E,Contrast Wen and Ola using two colors for hopes and travel.
+67,68,s05-X67b,own,4,L,Bram and Cora for error L. Point to the supporting words for error K.
+68,69,s05-X68c,warm-up,5,F,"a complete invented notice beside its accurate short version, both say and only one says filled"
+68,69,s05-X68,own,4,K,small group: a fresh claim with a named card and the line pointed to
+70,71,s05-E1,Groups,4,C,"group 1 for items 1 and 4 (C, K, B, O): a hard chosen trip beside a family told they cannot stay, and a fresh claim with a named card; the row stands for s05-E2 to s05-E4 and s05-E9 to s05-E12"
+70,71,s05-E5,Groups,4,I,"group 2 for items 2 and 3 (I, A): a fresh origin-to-destination arrow and two reasons with their lines; the row stands for s05-E6 to s05-E8"
+70,71,s05-E13,Groups,4,J,"group 3 for items 5 and 6 (J, E, L, D, M, P): six arrivals sorted and two wants compared; the row stands for s05-E14 to s05-E20"
+70,71,s05-E21,Groups,3,F,"Group 4 for item 7 and day 69 signals. Contrast the kite note and copy and test the caption for K, F, G and H."
 71,72,s05-X71 s05-P71-3 s05-P71-4 s05-P71-6,Hook,1,,"day 71 group tasks and exit ticket back with a written cue; the errors G and H on the exit go on the record sheet, not to a repair"
-69,71,s05-P69-5,Feedback,5,K,"the day 69 claim returned with a written cue and a picture of the part to try next; practice, not scored; stays in the folder until day 71"
+69,71,s05-P69-5,feedback,5,K,"the day 69 claim returned with a written cue and a picture of the part to try next; practice, not scored; stays in the folder until day 71"
 72,73,s06-X72,Return,5,A,"the letter most missed on day 72 (A, G or K) with a fresh card; the row stands for s06-X72b"
 73,74,interview sheets,Return,2,B,"the day 73 sheets come back with a mark by each question and one picture cue; practice, not scored"
 73,74,s06-X73,Return,3,B,the letter most missed on day 73 (B or D) with a fresh case; the row stands for s06-X73b
@@ -198,3 +198,4 @@ from_day,to_day,what,where,minutes,error,note
 43,45,s03-X43 s03-X43b s03-X43c s03-X43d s03-P43-9,Groups,0,K,Return the day 43 claim. Address K and A during the scheduled claim and land groups without extra meetings.
 55,56,s04-P55-6 s04-X55 s04-X55b s04-X55c,Read the packet,0,,Return practice with feedback before the packet. No repair during the check.
 55,57,day 55 source and service errors,Groups: teaching,0,K,Use day 55 K and G alongside the assessment to choose groups 4 and 3.
+69,71,s05-X69 s05-X69b,feedback,0,G,Return the bell ticket and signal note with the claim. Group 4 covers errors G and H within its three minutes.
