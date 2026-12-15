@@ -94,22 +94,22 @@ from_day,to_day,what,where,minutes,error,note
 36,38,day 36 record,Return and read feedback,0,,each child gets their record with one written next step for one component
 37,38,day 37 packet,Return and read feedback,0,,each child gets their packet with one written next step for one component
 34,35,s03-X34b,own,2,,a slip about grip gets a note and no letter; the child touches the lining where the block stayed on the pictured slope
-39,40,s04-X39,Return and repair,5,A,the castle and boat pictures; string from each block to its place in the boat; the one letter most children made takes the five minutes
-40,41,s04-X40b,Return and repair,5,F,the flat and the round piece held up; the class says which one makes a floor
-40,41,s04-X40a,Return and repair,0,A,in the same five minutes: string from each block of the castle to its place in the boat
-41,42,s04-X41,Return and repair,5,E,a stiff and a floppy strip held up as a sign; the class says which stays standing
-42,43,s04-X42,Return and repair,5,D,"two cards of a cup of water and a third card face down; the class says what it needs to see, then the teacher turns the card"
-43,44,s04-X43,Return and repair,5,C,the egg before cooking and after cooking and cooling; the class says whether cooling undid the cooking
-44,47,s04-X44,Repair by letter groups,3,B,"group B, three minutes with the teacher; the day 44 slips come in here; a solid lump and a solid sheet from one melted chocolate sample"
-45,47,s04-E5,Repair by letter groups,3,A,"group A with E, three minutes with the teacher; string from each block of the castle to the boat"
-45,47,s04-E6,Repair by letter groups,0,E,in the same three minutes as group A; stiff and floppy card records for an upright sign
-46,47,s04-E11,Repair by letter groups,0,A,in the same three minutes as group A
-46,47,s04-E12,Repair by letter groups,0,E,in the same three minutes as group A
-46,47,s04-E13,Repair by letter groups,0,B,in the same three minutes as group B
-46,47,s04-E19,Repair by letter groups,3,C,"group C, three minutes with the teacher; the egg before cooking and after cooking and cooling"
-46,47,s04-E22,Repair by letter groups,3,D,"group D, three minutes with the teacher; a third card turned face up after the temperature is changed back"
-45,47,day 45 record,Return and read feedback,0,,each child gets their record with one written next step for one component
-46,47,day 46 records,Return and read feedback,0,,each child gets their records with one written next step for one component
+39,40,s04-X39,Warm-up,5,A,the castle and boat pictures; string from each block to its place in the boat; the one letter most children made takes the five minutes
+40,41,s04-X40b,Warm-up,5,F,the flat and the round piece held up; the class says which one makes a floor
+40,41,s04-X40a,On your own,2,A,"During matching, trace a castle block to the boat with short string, then check the new lines."
+41,42,s04-X41,Warm-up,5,E,a stiff and a floppy strip held up as a sign; the class says which stays standing
+42,43,s04-X42,Warm-up,5,D,"two cards of a cup of water and a third card face down; the class says what it needs to see, then the teacher turns the card"
+43,44,s04-X43,Warm-up,5,C,the egg before cooking and after cooking and cooling; the class says whether cooling undid the cooking
+44,47,s04-X44,Groups: repair by letter groups,3,B,Group B uses the day 44 exit result to compare a lump and sheet from the same melt for three minutes.
+45,47,s04-E5,Groups: repair by letter groups,3,A,"group A with E, three minutes with the teacher; string from each block of the castle to the boat"
+45,47,s04-E6,Groups: repair by letter groups,0,E,in the same three minutes as group A; stiff and floppy card records for an upright sign
+46,47,s04-E11,Groups: repair by letter groups,0,A,in the same three minutes as group A
+46,47,s04-E12,Groups: repair by letter groups,0,E,in the same three minutes as group A
+46,47,s04-E13,Groups: repair by letter groups,0,B,in the same three minutes as group B
+46,47,s04-E19,Groups: repair by letter groups,3,C,"group C, three minutes with the teacher; the egg before cooking and after cooking and cooling"
+46,47,s04-E22,Groups: repair by letter groups,3,D,"group D, three minutes with the teacher; a third card turned face up after the temperature is changed back"
+45,47,day 45 record,Groups: return and read feedback,0,,each child gets their record with one written next step for one component
+46,47,day 46 records,Groups: return and read feedback,0,,each child gets their records with one written next step for one component
 48,49,s05-X48,Return and repair,3,A,"two cup cards, covered against dry and covered against healthy; touch what is different on each"
 49,50,s05-X49a,Return and repair,3,A,"the covered cup against the dry cup, then against the healthy cup"
 49,50,s05-X49b,Return and repair,3,E,the teacher draws a height-only line and the class fills the leaf and stem boxes
