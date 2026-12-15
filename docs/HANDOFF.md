@@ -65,7 +65,9 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   in BINDING on a proven engine; math binds from grade 1 once grade 1's first unit passes. Section and day lanes
   start on 2026-12-18 only with KIT-VERSION 19 merged. Four reassessment gates (R1 to R4 in ENGINES.md) stop the
   work they name until Lemay says go. Math K is re-timed later; no written day is retrofitted before the 60-day
-  sample read (R3).
+  sample read (R3). R1 passed 2026-12-15 (KIT-VERSION 20, rule changes in ENGINES.md): ELA, science and social
+  studies lanes may write in their engines. R3 read done (docs/reviews/day-engines/): about 85% of written days need
+  parts rewritten; the retrofit waits on a plan with a cost estimate. Open: the ELA 3 to 5 Skills block engine.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
 - **Soft reference year** (Lemay, 2026-12-07): docs/courses/CALENDAR.md is the shared 160-day grid,

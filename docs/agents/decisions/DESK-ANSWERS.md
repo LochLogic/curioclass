@@ -2877,3 +2877,19 @@ Then (same thread, 12:56 MST): "lock in a few hard gates where we do a full reas
 ENGINES.md, "Reassessment gates": R1 proofs, R2 each subject's first two lane units, R3 the sample read before any
 retrofit, R4 the teacher's review and one full grade; the work each names stops until Lemay says go.
 
+## 2026-12-15: Gates R1 and R3 (Lemay, decision cards in thread "Refine day structure from research")
+
+Reassessment: docs/reviews/day-engines/R1-R3-reassessment.md (proofs, cold read, 70-day sample read).
+
+- **R1: "Go, with the rule changes."** The cold read's rule changes are in ENGINES.md (KIT-VERSION 20): `foundations`
+  Rotation meets 2 or 3 groups by need for at least 10 minutes each; K1 `text` exits are shown by every child and
+  partners say the frame before solo work; `investigation` groups have jobs and the explain day teaches from the
+  class data; `sources` children hold the source they work alone on, with a true second source once a section.
+  Engines stay provisional until R4.
+- **Signed-off science K to 3: "Retrofit parts, then re-sign."** They take a triage class like any day; Lemay
+  re-signs them after.
+- **Owner calls (thread):** a rotating six heard never meets I2 or I4; a repair longer than the warm-up's 5 minutes
+  goes to the small group.
+- **ELA 3 to 5 Skills block:** open. Lemay asked for the full solution rather than a variant or a rewrite; a
+  data-driven `skills` engine (placement, daily word study, practice by need, every-child exit) is proposed.
+

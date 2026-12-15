@@ -1,7 +1,7 @@
 engine,status,order,show_in,own_roles,own,own_k1,own_day,floors,i1,i4,evidence
 explicit,proven,Warm-up Teach? Together On your own Partners? Exit ticket Clean-up?,Together,On your own,25,20,,Warm-up>=8;Warm-up<=17;Teach+Together>=25;Teach+Together<=35;Partners<=15,yes,yes,Strong parts (Rosenshine 2012); shares ours
 problem-first,provisional,Warm-up Launch On your own Partners Teach Together On your own Exit ticket,Launch|Together,On your own,30,30,,Launch<=10,yes,yes,Moderate in secondary (Sinha and Kapur 2021); cap ours
-foundations,provisional,Warm-up Teach? Together Rotation|On your own Exit ticket,Together,On your own|Rotation,30,30,,Together>=30;Rotation<=50,yes,yes,Strong for explicit phonics (WWC 2016); rotation share ours
+foundations,provisional,Warm-up Teach? Together Rotation|On your own Exit ticket,Together,On your own|Rotation,30,30,,Teach+Together>=30;Teach<=9;Rotation<=50,yes,yes,Strong for explicit phonics (WWC 2016); rotation share ours
 text,provisional,Warm-up Teach? Together On your own Share|Partners? Exit ticket,Together,On your own,20,15,,,yes,yes,Moderate (WWC 2008 and 2010); shares ours
 writing,provisional,Warm-up Teach? Together On your own Partners|Share? Exit ticket,Together,On your own,40,30,,,yes,yes,Strong for explicit strategy and process (Graham and Perin 2007); shares ours
 seminar,provisional,Warm-up On your own Share On your own Exit ticket,On your own,On your own,25,25,,,yes,yes,Weak to moderate (Murphy et al. 2009); pre-write and post-write ours

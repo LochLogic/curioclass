@@ -247,3 +247,17 @@ day lanes start then only if it is merged.
 | section.txt and every DEFAULTS.md gave every subject the math slots, so PE K to 2 asked "every child answering on a whiteboard" in a gym lesson (end-state plan / PR 1323) | Engines per subject, band, kind and block (data/kits/engines.csv, engine-defaults.csv, day-blocks.csv); section.txt, day.txt, section-write.md, DAY-WRITER.md name them; defaults.py writes each course's engines and minutes into DEFAULTS.md |
 | ELA K to 5 runs two blocks a day (topic or unit lesson, foundations or skills) but the shape stretched one five-slot day over 120 minutes (report review / PR 1323) | day-blocks.csv; each block checked alone in its own engine |
 | The shape check read prose with regular expressions and flagged almost every day, real or not (end-state plan / dayshape.py v1) | Twelve role words and `Show:` lines; dayshape.py v2 checks the four invariants per block, `report --triage` proposes a retrofit class, `shape --course` prints what a writer plans to |
+
+## Retool 19: KIT-VERSION 20 (2026-12-15)
+
+Source: gate R1 (Lemay, 2026-12-15, "Go, with the rule changes"; docs/reviews/day-engines/R1-R3-reassessment.md and
+r1-cold-read.md). No lane was running.
+
+| Finding (stage that found / made it) | Where it went |
+|---|---|
+| The ELA grade 1 foundations Rotation ran as a five-group carousel no class of 6-year-olds can run (R1 cold read) | ENGINES.md `foundations`: the teacher meets 2 or 3 groups by need, at least 10 minutes each; Teach up to 5 minutes counts with Together (engines.csv `Teach+Together>=30;Teach<=9`); section.txt points writers at the engine row |
+| K1 exits and talk heard from a rotating six; talk only after drawing (R1 cold read, R3 sample read) | ENGINES.md `text` and "A heard six is not every child"; dayshape.py names an exit heard from only some children (I4) |
+| Science groups queued at one tub; explain day taught past the class data; SS children worked alone on a source they did not hold (R1 cold read) | ENGINES.md `investigation` and `sources` rows |
+| Triage said "leave" for every signed-off day and called D on any mention of pairs (R3 sample read: 29 of 50 agreed) | dayshape.triage: signed-off days take a class (Lemay, 2026-12-15: retrofit, then re-sign); pair minutes from part names; revising or presenting days are D (37 of 50 agree) |
+| The run's solo floor was not computed (R1 proof, science grade 4) | `dayshape.py report` lists a run under its engine's run floor |
+
