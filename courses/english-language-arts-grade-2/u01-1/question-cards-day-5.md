@@ -7,7 +7,7 @@ credit: ours
 ---
 # Why and how question cards (day 5)
 
-Six printed cards about chapter 5. Pairs choose three, answer aloud, point to the line or the picture, and say "I know because ___ ."
+Six printed cards about chapter 5. After writing alone, pairs choose three other than card 5, answer aloud, point to the line or the picture, and say "I know because ___ ."
 
 1. Why does Mira say "I am fine"?
 2. How can you tell Mira wants to go?

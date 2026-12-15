@@ -11,11 +11,11 @@ Not seen by children before day 23. Kept in the teacher folder until then, colle
 
 ## L: local town map pair
 
-The teacher builds L from the current town map, the early town map and a photograph. It has a legend with a historic landmark symbol, a physical feature (a river bend or lake), a north arrow and a bar.
+Use a different date or area from the teaching maps. Match a fresh current town map, an early map and a photograph to the same area. Mark answers on your own copy. It has a legend with a historic landmark symbol, a physical feature (a river bend or lake), a north arrow and a bar.
 
 ## G: park map (invented for practice)
 
-A made-up park, Aspen Park, on a grid of three columns A to C west to east and three rows 1 to 3 south to north. Words: "This is Aspen Park. The park entrance is in the southwest corner. The pond is in the northwest corner. The pavilion is in the northeast corner. North is up. One square is 15 meters." Children place the three places and add a key, a north arrow, a scale bar and a title.
+A made-up park, Aspen Park, on a grid of three columns A to C west to east and three rows 1 to 3 south to north. Words: "This is Aspen Park. The park entrance is in the southwest corner. The pond is in the northwest corner. The pavilion is in the northeast corner. North is up. One square is 15 meters." Use the blank grid in this packet. Children place the three places and add a key, a north arrow, a scale bar and a title.
 
 ## W: world grid
 
@@ -27,7 +27,7 @@ P is near the equator, warm and wet. Q is near the equator, warm and dry. R is n
 
 ## R: reference maps
 
-R contains a physical map of North America, a US political map with the five-region key, and a satellite image of the feature shown on L’s map and photograph. The overlay for each class is its own region.
+R contains a physical map of North America, a US political map with a name bank and five-region key, and a satellite image of the feature shown on L’s map and photograph. The overlay for each class is its own region.
 
 ## P1: Elwha River restoration (National Park Service, source 23B)
 

@@ -10,13 +10,15 @@ credit: All ours.
 
 Read every student prompt aloud. Use shown, shown with help, not yet seen. An unheard name or explanation remains not yet seen, even if paper is correct. Record motor or communication access separately from mathematical help. Never print these answers on a child card.
 
+Check every response in Together before moving on. Collect one independent exit per child. Judge the visible response separately from any words or methods actually observed. Use the next teaching Warm-up for one priority repair. Day 62 exits wait for day 64 Centers.
+
 ## s03-X50, day 50
 
 What is this shape called?
 
 Answer: Triangle. The three joined straight sides and three corners support the name; thinness and turn do not change it.
 
-Look for: Hear six names. The narrow triangle points up and right. A boundary trace supports the answer but cannot prove an unheard name. | Shape: Independently name one reserved thin triangle; practice corrects supplied labels on different single cards.
+Look for: Take each prepared name privately, 30 brief responses at four seconds each. The narrow triangle points up and right. A boundary trace supports the answer but cannot prove an unheard name. | Shape: Independently name one reserved thin triangle; practice corrects supplied labels on different single cards.
 
 Samples: Shown: says triangle for the indicated thin closed three-sided figure. | Not yet seen: says the thin shape is not a triangle (C). A feature description without a name leaves the naming component not yet seen, with the description retained.
 
@@ -26,7 +28,7 @@ What shape is this?
 
 Answer: Rectangle, not square; unequal adjacent sides and four square corners.
 
-Look for: Use the length marks as evidence of the side comparison. Hear six names. Record an incorrect square classification as O without assuming a cause. | Shape: Classify one fresh long rectangle without choices; practice compares supplied side strips or corrects labels, never single-card classification.
+Look for: Use the length marks as evidence of the side comparison. Take each prepared name privately, 30 brief responses at four seconds each. Record an incorrect square classification as O without assuming a cause. | Shape: Classify one fresh long rectangle without choices; practice compares supplied side strips or corrects labels, never single-card classification.
 
 Samples: Shown: Rectangle, with two lengths distinguished. | Not yet seen: Square despite the unequal adjacent sides (O).
 
@@ -296,7 +298,7 @@ Tell about this shape.
 
 Answer: Circle or a true feature of its closed round boundary.
 
-Look for: Exit box on student page. After three explicit model minutes, use five Model names and features minutes: 0.5 launch/collect plus six 45-second descriptions, paper boundary marks concurrently. | Shape: Describe the arrowed circle in an oval/square display, separate from E50 triangle.
+Look for: Exit box on student page. Last five minutes of Together. All describe quietly and trace the indicated feature. Scan all marks and flag unclear responses for feedback. | Shape: Describe the arrowed circle in an oval/square display, separate from E50 triangle.
 
 Samples: Shown: A round trace with “It curves all the way around.” | Not yet seen: Calls the indicated circle a square.
 

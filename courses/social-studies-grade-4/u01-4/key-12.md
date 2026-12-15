@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan each circled label in turn. Trace from A to the margin before a retry.
+
+**Exit ticket.** Use only the grid and legend here with a separate half slip. Each child marks the grid. Collect both.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 12

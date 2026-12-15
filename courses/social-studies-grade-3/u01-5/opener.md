@@ -9,11 +9,15 @@ credit: ours
 
 ## What the section does
 
-Three days, 16 to 18. Day 16 asks what people changed on the land and what they wanted the change to do, and sorts changes made by people from changes made by nature. Day 17 looks at how a group's culture and the land are tied, with the frame "this group, so it", using made-up cases and then a nation's own page once the nation passages have passed the sensitivity read. Day 18 sets an early map of our town beside the current map and fills a Changed and Stayed chart with map dates.
+Three days, 16 to 18. Day 16 asks what people changed on the land and what they wanted the change to do, and sorts changes made by people from changes made by nature. Day 17 looks at how a group's culture and the land are tied, with the frame "this group, so it", using a nation's own account after the sensitivity read. Day 18 sets an early map of our town beside the current map and fills a Changed and Stayed chart with map dates.
 
 ## How the days run
 
-Short repair, worked example, pairs work with cards, then a printed exit card (cards-exits-16-18.md). The day's six are also heard.
+Give each child their own sources, response sheet and work pages. In Warm-up scan every child's recall. In Together inspect each response before moving on. Return to the source and repeat a missed step. Use the last exit to choose a flexible group during On your own. Everyone answers the fresh exit alone. Collect the marked maps, boxes and slips together.
+
+- Day 16. Land care. Show: cards. Allow 15 minutes for On your own.
+- Day 17. What the account says. Show: mark the page. Allow 15 minutes for On your own.
+- Day 18. Align the maps. Show: mark the page. Allow 16 minutes for On your own.
 
 ## The ideas, at an adult's level
 
@@ -29,7 +33,7 @@ Short repair, worked example, pairs work with cards, then a printed exit card (c
 - **R:** a new development ends everything before it.
 - **M:** Native nations exist only in the past.
 - **N:** all Native nations have the same practices.
-- **I:** unmarked land was not empty.
+- **I:** a blank on a map cannot tell us who lived there.
 
 ## Supplies for the section
 
@@ -38,3 +42,7 @@ The Land Change Cards, sort cards, the Nation Card, the frame card, Dry Hollow a
 ## A room with nothing
 
 Describe each card aloud, draw before and after on the board.
+
+## Preparing the fresh copies
+
+Use the two new reading cards on days 16 and 17. Draw Millpond on two separate maps marked 1900 and 2000. Show the same pond on both with a path added only in 2000. Leave change labels off the maps.
