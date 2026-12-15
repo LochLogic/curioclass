@@ -7,7 +7,7 @@ credit: ours
 ---
 # Sort cards, cycle 6 (days 33 to 37)
 
-Twelve cards, one word on each. Pairs sort them under three headings: **ar**, **or**, **er, ir, ur**. Then they sort six more words by the first syllable, **open** or **closed**, and each child spells two words and a sentence you say.
+Twelve cards, one word on each. At the sort station, children sort them under three headings: **ar**, **or**, **er, ir, ur**. Then they sort six more words by the first syllable, **open** or **closed**, and each child spells two words and a sentence you say.
 
 car, park, jar, corn, horn, born, her, bird, turn, fern, dirt, curl
 

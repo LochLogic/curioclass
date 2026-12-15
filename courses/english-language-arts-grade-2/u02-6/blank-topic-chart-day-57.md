@@ -5,6 +5,42 @@ unit: 2.6
 version: draft, not yet taught
 credit: ours
 ---
-# Blank topic chart, three focuses (days 57 and 68)
+# Fossil Notes
 
-A sheet with one wide box at the top labeled **Topic** and three narrow boxes beneath labeled **Focus 1**, **Focus 2** and **Focus 3**, each joined to the topic by an arrow, and a line at the foot for an answer slip. Nothing is written on it. Each child fills the topic and the focus of each numbered paragraph in a few words. No worked example is shown, and you give no answers.
+Name ___________________     Day 57
+
+## 1
+
+Fossil Notes. Show the whole topic of this article.
+
+______________________________
+
+## 2
+
+Fossil Notes. Show what paragraph 1 is about.
+
+______________________________
+
+## 3
+
+Fossil Notes. Show what paragraph 2 is about.
+
+______________________________
+
+## 4
+
+Fossil Notes. Show what paragraph 3 is about.
+
+______________________________
+
+## 5
+
+What does the author mainly explain?
+
+______________________________
+
+## 6
+
+Mark one detail that shows what the author explains.
+
+______________________________

@@ -7,6 +7,8 @@ credit: ours
 ---
 # Exit cards, days 133 to 136
 
+Give every child a private strip with a pocket for each prompt. Supply familiar pictures for people, places, feelings and actions, unrelated alternatives, question signs, arrows and blank tiles. Read each cue separately. Everyone builds a response or marks a choice with a token before speaking. In pairs alternate 30 seconds each per prompt. Close each pocket before the next cue. Collect all 30 strips and apply the key to each response. Record actual speech separately and leave unobserved turns open.
+
 Cards E133 and E134 are made up: say aloud "This card is made up for practice", read each twice with its picture, and print "invented for practice" in small letters at the foot of each. Sheets E135 and E136 go with a page of the unit's own texts, read aloud again; they are not made up, so say nothing about practice for them. Plain black line drawings on white, thick lines, no shading, no printed words except the foot line. Children do not read the cards; you read aloud. None of these is shown in teaching.
 
 ## Day 133 card E133
@@ -28,4 +30,14 @@ Cards E133 and E134 are made up: say aloud "This card is made up for practice", 
 ## Day 136 sheet E136: page 2 of Wangari and the Tree Planters
 
 **Read again:** page 2 of Wangari and the Tree Planters (texts/gk-u4-03.md).
-**Ask:** "How are studying science and becoming a scientist connected?" Right: she studied science, so she became a scientist. Wrong: being a scientist made her go to school (AE); an event the page does not tell, such as planting trees at school (V).
+**Ask:** "How are studying science and becoming a scientist connected?" Right: she studied science before becoming a scientist. Wrong: being a scientist made her go to school (AE); an event the page does not tell, such as planting trees at school (V).
+
+## Foundations reading exits and key
+
+Show the line without art. After a silent reading voice both alternatives. Everyone fixes a token under one or two privately. Check every mat before feedback. Record support and use a missed line for the next group.
+
+- **Day 133.** Show A Hen in a Tub, page 3, without art. Read the line to yourself. Which account fits? One, Peg is beside the tub. Two, Peg is in the tub. **Accept** Peg is in the tub.
+
+- **Day 135.** Show Moss on a Log, page 1, without art. Read the line to yourself. Which account fits? One, Meg is at a log. Two, Gus is at a log. **Accept** Meg is at a log.
+
+- **Day 136.** Show Moss on a Log, page 3, without art. Read the line to yourself. Which account fits? One, The moss is dry. Two, The moss is wet. **Accept** The moss is wet.

@@ -7,6 +7,8 @@ credit: ours
 ---
 # Sentence cards, day 139
 
+Use in groups before the independent drawing. Keep the bark explanation closed.
+
 Five picture-and-sentence cards from the two information texts, read aloud by the teacher, for a pair to sort into a reason pile and a step pile.
 
 - Reason pile: "Trees give us shaded places to rest." (Trees Help Our Community, page three)

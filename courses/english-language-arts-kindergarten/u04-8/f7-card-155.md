@@ -5,12 +5,6 @@ unit: 4.8
 version: draft, not yet taught
 credit: ours
 ---
-# F7 card, day 155: twelve spoken words
+# F7 vowel match
 
-Said aloud by the teacher, one at a time, mixed. Children hold up the card e for the long e heard, or hold nothing for another vowel. None of these words was used on days 151 to 154.
-
-peach, cake, sheep, rope, creek, pig, speed, pond, teeth, cup, wheel, kite
-
-Six words carry long e and six do not. The teacher scans the room and records misses (a child who holds e for a short or another long vowel is error AO); no word is shown in print.
-
-A room with nothing: write e on a piece of paper.
+Give the mapped list privately first. Then say long e. Each child marks e among the five vowels with a token under a fold. Use the first two minutes for directions and matching. Inspect 30 mats at six seconds each. Record each match separately and a different vowel as AO. Keep example words out of print.
