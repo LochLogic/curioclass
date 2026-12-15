@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark each classification. Keep the river and the three area maps separate.
+
 Sort each source feature as natural or built.
 
 ________________________________________________

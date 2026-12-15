@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Use the outline for places. Write each region here.
+
 Complete Delaware's state, capital and region record on the outline.
 
 ________________________________________________

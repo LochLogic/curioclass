@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Mark the district choice. Use both sets of strips alone.
+
 Check each missing Southeast entry against the atlas.
 
 ________________________________________________
