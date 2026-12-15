@@ -5,6 +5,7 @@ unit: 4.4
 stretch: 4
 version: draft, not yet taught
 credit: All ours.
+teacher_note: On your own. Work independently between conference turns. Resume any interrupted task.
 ---
 # Day 80 practice
 

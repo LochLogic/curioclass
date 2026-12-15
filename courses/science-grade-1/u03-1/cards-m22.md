@@ -23,6 +23,6 @@ All four maples share five pointed lobes on the blade. The pine shares none.
 
 Three loose life-size blades with flat bases, so they sit on a tape line, cut by an adult to the sizes in key-cards-m22.md (teacher only, never printed for children). The fourth blade, MA, is drawn on its card and used only to compare with MP. Print at actual size and do not scale. No stalks, no units read.
 
-## Day 22 spoken
+## Day 22 model and check
 
-The teacher lays two blades with their bases on the tape and says: "I think they are alike, because I saw five pointed lobes on both." Then the group lays the three blades and says what is the same and what is not. Read the caption that shows the seed path. For the pine: "What feature tells it is a different kind?" On day 25 the same cards come back in the V25 packet.
+The teacher lays two blades with their bases on the tape and says: "I think they are alike, because I saw five pointed lobes on both." Read the seed caption for MP and MY1. Cover MY2 and MA until day 25. Keep the loose MY2 blade unmarked on the front. Check all fingers for matching lobes versus unequal tips. Retrace the edges and repeat before groups order the three loose blades. Each child then draws the order and marks a comparison alone. For the pine: "What feature tells it is a different kind?" On day 25 the same cards come back in the V25 packet.

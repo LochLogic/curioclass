@@ -9,10 +9,12 @@ credit: ours
 
 Name ______________________
 
+My map date: __________
+
 The cue I got back: ______________________________
 
 What I changed on my map: ______________________________
 
 Where I moved a label: ______________________________
 
-The teacher's line about one miss: ______________________________
+My next globe retry: ______________________________

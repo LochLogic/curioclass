@@ -7,4 +7,36 @@ credit: ours
 ---
 # Draft page (days 62 to 64)
 
-A page with a box for a picture at the top and ruled lines beneath, with a small word at the left of each group of lines: **Opening**, **First**, **Next**, **Then**, **At last**. Each child drafts from their plan sheet; the teacher gives no wording. The page is kept for feedback after class.
+{sketch}
+
+Opening
+
+______________________________
+
+______________________________
+
+First
+
+______________________________
+
+______________________________
+
+Next
+
+______________________________
+
+______________________________
+
+Then
+
+______________________________
+
+______________________________
+
+At last
+
+______________________________
+
+______________________________
+
+One change I made ______

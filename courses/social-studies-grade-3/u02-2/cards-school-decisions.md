@@ -9,7 +9,7 @@ credit: ours; source 2J
 
 Invented for practice. Print "invented for practice" on every card.
 
-## Six decision cards. Sort onto three columns: OUR TEACHER, OUR PRINCIPAL, THE COMMITTEE OR SUPERINTENDENT
+## Six decision cards. Show one, two or three fingers. Sort onto three columns: OUR TEACHER, OUR PRINCIPAL, THE COMMITTEE OR SUPERINTENDENT
 
 1. Where to sit today.
 2. A rule for the whole school building.
@@ -18,7 +18,7 @@ Invented for practice. Print "invented for practice" on every card.
 5. Who goes first to the water fountain this week.
 6. Who is hired to lead all the schools.
 
-## Role chips
+## Role chips to sort alone
 
 COMMITTEE MEMBER. SUPERINTENDENT. PRINCIPAL. Say how each gets the job, as the district page says.
 

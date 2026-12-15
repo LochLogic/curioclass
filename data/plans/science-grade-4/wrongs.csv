@@ -773,3 +773,10 @@ s03-E2-decode,White-black above white-black.,,,E,Reads down columns and reverses
 s03-E3,All passes mean the code will work on any route.,,,D,Claims success in an untested condition instead of giving a limit and justified next test.
 s03-T53-voice,The receiver can play any words from those digits.,,,E,Treats playback as arbitrary. The sender’s scarf check and intact digits locate the error at the receiver’s playback step. Those digits should play the scarf request.
 s03-E2-voice,The receiver can play any words from those digits.,,,E,Treats playback as arbitrary. The sender’s scarf check and intact digits locate the error at the receiver’s playback step. Those digits should play the scarf request.
+s02-P34-claim,Tied rows are one resource.,,,x,Contrast the two natural origins even when the shares match.
+s02-P30-repair,I only need the drawing of the change.,,,D,Use the returned evidence to check this reasoning. Confer separately on blanks.
+s02-P31-repair,A battery is a natural supply.,,,I,Use the returned evidence to check this reasoning. Confer separately on blanks.
+s02-P32-repair,A gas deposit fills again in a lifetime.,,,J,Use the returned evidence to check this reasoning. Confer separately on blanks.
+s02-P33-repair,Burning fuel releases no pollutants.,,,K,Use the returned evidence to check this reasoning. Confer separately on blanks.
+s02-P34-repair,Quieter blades ended every environmental effect.,,,F,Use the returned evidence to check this reasoning. Confer separately on blanks.
+s02-P35-repair,"Wind is renewable, so there is no effect.",,,E,Use the returned evidence to check this reasoning. Confer separately on blanks.

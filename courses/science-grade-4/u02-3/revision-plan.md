@@ -10,15 +10,15 @@ credit: ours
 
 Name: ____  Day: 27
 
-My failure row: __________________________________
+My failure, uncertainty or successful row: __________________________________
 
-Our assigned change: __________________________________
+My chosen change: __________________________________
 
-Draw the resulting closed path.
+On your own, draw the old and new contact positions at full size.
 
 ________________________________________________
 
-My predicted output: __________________________________
+Tell your partner your predicted output.
 
 My planned contribution: __________________________________
 

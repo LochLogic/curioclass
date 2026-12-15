@@ -5,6 +5,7 @@ unit: 3.4
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 54 sides 1 and 2. Check every tile decision before children check the nail independently.
 ---
 # Checking protected records
 

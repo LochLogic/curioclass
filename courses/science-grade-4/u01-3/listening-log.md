@@ -25,5 +25,9 @@ Complete the chronological listening log, keeping unclear reports visible.
 | 5 |  |  |  |  |
 | 6 |  |  |  |  |
 
+Show each entry. Finish the log alone. Mark the evidence for your explanation.
+
+Key words: ___________________________
+
 Keep the listener's place fixed. Sound words are reports, not measured energy.
 An unclear sound does not mean quiet.

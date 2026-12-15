@@ -5,10 +5,12 @@ unit: 3.5
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 57 for student copies. Scan each held-up answer on the first three rows before proceeding. Give the last three rows for independent recall.
 ---
 # Recall and classify
 
-Use taught notes. Answer one short question at a time.
+Cover your notes. Show each of the first three answers on paper.
+Finish the last three alone. Check each choice against your notes.
 
 | Recall card | Your classification or term |
 |---|---|
@@ -19,6 +21,6 @@ Use taught notes. Answer one short question at a time.
 | Recorded location: evidence or a preference? | __________ |
 | A theory: revisable or never changeable? | __________ |
 
-No speed score. Check each answer before the next card.
+Take your time. Cover your answers for partner practice.
 
 Partner talk happens in parallel pairs. You may pass and answer privately.

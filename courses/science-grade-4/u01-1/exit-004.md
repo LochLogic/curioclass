@@ -8,7 +8,7 @@ credit: ours
 
 # Day 4 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. One disk dents matching fresh clay pads. Other conditions stay fixed. Dent depths, in millimeters: slower 1, 1, 2; faster 4, 5, 4. What does this dent record suggest about the disk's motion energy at each speed?
 

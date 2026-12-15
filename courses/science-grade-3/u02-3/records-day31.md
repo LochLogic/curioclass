@@ -10,12 +10,12 @@ credit: ours
 
 Name ____________
 
-Four questions I could test:
+Write four questions. For each, name what stays fixed and what to observe.
 
-1. A comb gap question: ____________
-2. A magnet gap question: ____________
-3. A turning question: ____________
-4. A steel swap question: ____________
+1. A comb gap question: ____________ Keep ____ Watch ____
+2. A magnet gap question: ____________ Keep ____ Watch ____
+3. A turning question: ____________ Keep ____ Watch ____
+4. A steel swap question: ____________ Keep ____ Watch ____
 
 For one question: I change ____________. I keep ____________ the same. I watch ____________.
 
@@ -27,5 +27,7 @@ Draw the hung spoon on card 3 and the magnet. Draw three arrows on the spoon: th
 |---|
 | |
 | |
+
+Mark zero and the other reading on your card.
 
 My ruler reading of the gap card: ____ cm. Zero is at ____.

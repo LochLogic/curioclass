@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 2.2
 version: draft, not yet taught
@@ -7,9 +8,9 @@ credit: ours
 ---
 # Teacher key, exit cards days 28 to 32
 
-Teacher only. Keep apart from the exit cards (cards-exits-28-32.md); never hand to children.
+Teacher only. Use half slips. Collect the third Job Card answer in day 28's Exit box. Check every child's response to every part after class. Use the main error for the scheduled repair and the other misses for small groups. Keep apart from the exit cards (cards-exits-28-32.md); never hand to children.
 
-Card notes (what the cards show, not answers): on the Job Card, Tali decides cases. On the Town Form Card, Ezra is the councilor, chosen by voters to vote on town laws. On the day 30 half sheet, the attached official excerpts govern (or, for Our district, the made-up Alder Public Schools default: the school committee, the superintendent, chosen by voters; for Board A and Board B, the made-up Birch Valley and Stone River defaults); mark the two titles and each selector on the teacher copy.
+Day 28 Exit box, E28c. Tali, the state judge, decides cases. A lawmaker or governor here signals error A. On the Town Form Card, Ezra is the councilor, chosen by voters to vote on town laws. On the day 30 half sheet, the attached official excerpts govern (or, for Our district, the made-up Alder Public Schools default: the school committee, the superintendent, chosen by voters; for Board A and Board B, the made-up Birch Valley and Stone River defaults); mark the two titles and each selector on the teacher copy.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

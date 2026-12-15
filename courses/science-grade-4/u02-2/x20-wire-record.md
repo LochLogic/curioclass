@@ -10,7 +10,7 @@ credit: ours
 
 TEACHER ONLY. Use shown, shown with help, not yet seen.
 
-Keep failed equipment, assistance and missed turns explicit. One observed action per named child; no team inference.
+Keep failed equipment, assistance and missed turns explicit. Use one line per personal lamp check. Six kits allow thirty 30-second checks in fifteen minutes. With one kit check ten children daily across days 20 to 22. Never infer a performance from a team result.
 
 | Child | Date and turn | Category | Actual action and output | Assistance or gap | Feedback day |
 |---|---|---|---|---|---|

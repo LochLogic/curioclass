@@ -8,7 +8,7 @@ credit: ours
 
 # Day 5 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. One cylinder strikes matching fresh spring receivers. Other contact conditions stay fixed. Compression, in centimeters: slower 2, 3, 2; faster 6, 7, 6. Explain what the spring record suggests about the cylinder's motion energy.
 

@@ -63,3 +63,23 @@ Look for: 15 mL and 1 mL interval
 Remains may accumulate; mineral return may decrease over time. Prediction, not observation.
 
 Look for: removal linked to conditional change
+
+## s02-P27-3
+
+Accept an open question about later movement, breakdown or reuse, not a completed model.
+
+## s02-K28-1
+
+J23 supplies a drawn visible detail, such as upright leaves or drops. M1 supplies grass feeding a cricket. Neither identifies jar consumers.
+
+## s02-P29-2
+
+Accept one output-to-environment edge with the corresponding M6, M7 or M8 locator; do not require a complete cycle.
+
+## s02-P31-3
+
+Accept supported separate jar and leaf details or unclear reasons with actual/supplied labels. Do not merge the records into a complete cycle or claim weight/gas results.
+
+## s02-P31-4
+
+A directly visible detail may be observed in its stated actual/supplied view. An unseen mechanism is inferred using a source/card locator. Accept one supported component only.

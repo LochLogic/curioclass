@@ -14,4 +14,6 @@ The day's rotating six read the card to you, two minutes each. On day 38 only th
 - **Cycle 7 patterns (oi, oy, ou, ow).** oil, point, boy, toy, out, loud, house, cow, how
 - **A sentence.** The boy put the toy in the house.
 
-Partner word card for day 42: oil, boy, loud, house, cow, how, point, toy. Dictated words: round, enjoy.
+Partner word card for day 42: oil, boy, loud, house, cow, how, point, toy.
+
+Use the dated oral log. One teacher hears six children for two minutes each. On day 42 hear five during the reading record and one at the start of fresh response. Keep the five-day log. Everyone makes the fresh response. Meet the second group for eleven minutes to review the missed pattern. Keep these turns separate from the tickets.
