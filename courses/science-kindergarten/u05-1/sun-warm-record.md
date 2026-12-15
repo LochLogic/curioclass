@@ -15,7 +15,7 @@ One card for each matched pair, one pair for each of sand, soil, a smooth rock a
 
 ## The afternoon look (day 45)
 
-The teacher sets out the afternoon pairs after the lesson, photographs them and writes the caption. Day 46 shows these photographs with the caption read aloud, and the children point to the warmer one. "About the same" is a fine answer. Morning and afternoon notes belong to this course day, not extra course days.
+The teacher sets out the afternoon pairs after the lesson, photographs them and writes the caption. On day 46 read each caption aloud. Children point and signal sunny warmer, shaded warmer or tied with one, two or three fingers. Scan every answer, reread a missed caption and repeat. Make the same dated record for rock and water. Day 48 starts from the four rows, then pools all four comparisons at the second site. Save morning and afternoon looks for each site. "About the same" is a fine answer. Morning and afternoon notes belong to this course day, not extra course days.
 
 ## When there is no sun, or a surface is too hot
 

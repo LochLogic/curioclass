@@ -16,16 +16,12 @@ Each set has shuffled cards, a strip with dot spaces for first, next and last (M
 - **School Library**, three cards: a class arrives at the library; they choose books; they carry the books back to the classroom.
 - **Bird Nest**, three cards: eggs in a nest; young just hatched; a young bird leaving the nest.
 - **Lost Mitten**, read aloud: "Ari dropped a mitten. Jo found it. Jo returned it to Ari." Three cards.
-- **Making a Path**, read aloud: "Neighbors mark where a path will go. They dig a shallow trench. They lay stones. People use the finished path." Four cards; the lay-stones card is starred. Spoken or marked: "What happened just before the starred card?"
+- **Making a Path**, read aloud: "Neighbors mark where a path will go. They dig a shallow trench. They lay stones. People use the finished path." Four cards; the lay-stones card is starred. Each places a pointer for "What happened just before the starred card?"
 
 [[s04-E1]] [[s04-E1b]]
 
 ## Row 2: the art display log
 
-A calendar strip in three parts, last month, this month and next month, with a box for each day, a thick line between weeks, and today's marker in this month on a Wednesday, at least ten days into the month. Four picture cards sit on it: drawing pictures in the box just before the marker, hanging the pictures on the marker, getting paper and paints seven boxes before the marker, taking the pictures down in the next month part. Read aloud only the event names, never a time word. Marks: circle what happens today, put a token on last week's event, draw a star on next month's event. Spoken, asked first in each of today's fifteen short talks: "When did the class draw the pictures? Use a time word."
+A calendar strip in three parts, last month, this month and next month, with a box for each day, a thick line between weeks, and today's marker in this month on a Wednesday, at least ten days into the month. Four picture cards sit on it: drawing pictures in the box just before the marker, hanging the pictures on the marker, getting paper and paints seven boxes before the marker, taking the pictures down in the next month part. Read aloud only the event names, never a time word. Marks: circle what happens today, put a token on last week's event, draw a star on next month's event. All use the familiar picture labels from the class calendar. Ask "When did the class draw the pictures? Use a time word. Place its familiar picture label beside the drawing event." Keep all choices available. Give no time label cues. Secure marks and collect all rows.
 
 [[s04-E2]] [[s04-E2c]] [[s04-E2d]] [[s04-E2b]]
-
-## Key (teacher)
-
-School Library: arrives, chooses books, carries them back. Bird Nest: eggs, hatched young, young bird leaving. Lost Mitten: dropped, found, returned. Making a Path: mark, dig, lay stones, people use it; just before the starred card is digging the trench (credit the card just before the star in the child's own arrangement). Art display: circle hanging; token on getting paper and paints; star on taking down (drawing pictures is yesterday, in this week, not last week); the class drew the pictures yesterday (also credit this week, this month or before today; not last week, tomorrow or now).

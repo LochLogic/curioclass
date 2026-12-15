@@ -11,7 +11,7 @@ Plain black line drawings on white, thick lines, no printed words except the lab
 
 ## Idea cards (day 22)
 
-Three large cards. Each group picks one.
+Give each child all three choices. Check for one raised card each and retry multiple choices. Each lane then agrees on one.
 - **A book more.** The ramp on one book with a second book added under it, the new book drawn dark. Label: one more book.
 - **A harder start.** A hand pushing the ball with a long arrow. Label: a harder start.
 - **A bumper.** A short card wall beside the ball's path. Label: a bumper.
@@ -20,7 +20,7 @@ Three large cards. Each group picks one.
 
 ## Guess cards (days 22 and 23)
 
-Two cards for each child: **reach** (the ball touching the foot of the tower) and **not reach** (the ball stopped short). On day 23 the same pair is used for a larger ball, with a picture of a bigger ball above them.
+Two cards for each child: **reach** (the ball touching the foot of the tower) and **not reach** (the ball stopped short). On day 23 the same pair is used for a larger ball, with a picture of a bigger ball above them. Everyone shows a private guess together. Scan before rolling. Accept either guess. Show the actual result after each release.
 
 ## Change cards for the new target (day 26)
 

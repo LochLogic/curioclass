@@ -429,7 +429,7 @@ career-exploration-grades-6-to-8,u04-1,,routine,trace the change,Distinguish wha
 career-exploration-grades-6-to-8,u04-1,,routine,test the forecast,Check coverage and uncertainty before acting on a trend.,planned,
 career-exploration-grades-6-to-8,u04-1,,text,farm profiles,"Day 48. Three occupations with dated preparations, pay and conditions.",planned,
 career-exploration-grades-6-to-8,u04-1,,text,energy profiles,"Day 51. Line work, plant operations and environmental work.",planned,
-career-exploration-grades-6-to-8,u04-1,,text,land and workforce accounts,"Din? land, workforce and extension sources. Use original summaries.",planned,
+career-exploration-grades-6-to-8,u04-1,,text,land and workforce accounts,"Diné land, workforce and extension sources. Use original summaries.",planned,
 career-exploration-grades-6-to-8,u04-1,,text,extraction and alternatives,Community accounts and a same-cluster option. No verdict.,planned,
 career-exploration-grades-6-to-8,u04-1,,text,Florida root crop guide,Day 50. Credit August 2026 guide facts on original paper.,planned,
 career-exploration-grades-6-to-8,u04-1,,text,Virginia farm labor table,"Day 49. 2022 hired workers, separate from fictional postings.",planned,
@@ -448,7 +448,7 @@ career-exploration-grades-6-to-8,u04-1,,case,empty stalls,Day 54. Link changes i
 career-exploration-grades-6-to-8,u04-1,,case,new interest in maps,Day 55. A possible project following a change of interest.,planned,
 career-exploration-grades-6-to-8,u04-1,,case,crop and line outlook,Day 55. Compare two federal estimates with a shared period.,planned,
 career-exploration-grades-6-to-8,u04-1,,case,greenhouse cuttings,E48. Branch placement with a sourced shift fact.,planned,
-career-exploration-grades-6-to-8,u04-1,,case,orchard shuttle,E49. Explain a feasible way to reach a shift.,planned,
+career-exploration-grades-6-to-8,u04-1,,case,seed depot shuttle,E49. Explain a feasible way to reach a shift.,planned,
 career-exploration-grades-6-to-8,u04-1,,case,striped roots,E50. Find the full usable interval on a fictional calendar.,planned,
 career-exploration-grades-6-to-8,u04-1,,case,inspection recordings,E51. Name a skill for comparing sound records.,planned,
 career-exploration-grades-6-to-8,u04-1,,case,automatic sorting,E52. Select support for a specific first action.,planned,
@@ -723,7 +723,7 @@ career-exploration-grades-6-to-8,u06-1,,case,park interpretation,E73. Open a job
 career-exploration-grades-6-to-8,u06-1,,case,supply tally,E74. Defend one office tally route using separate training and oversight records.,planned,
 career-exploration-grades-6-to-8,u06-1,,case,festival sound crew,E75. Weigh a warning against a work record.,planned,
 career-exploration-grades-6-to-8,u06-1,,case,late arrival,E76. Find the branch handling a room reservation.,planned,
-career-exploration-grades-6-to-8,u06-1,,case,rain delay,E77. Separate an outside event from a planned action.,planned,
+career-exploration-grades-6-to-8,u06-1,,case,fair booth draw,E77. Separate an outside event from a planned action.,planned,
 career-exploration-grades-6-to-8,u06-1,,case,outing sides,E78. Allow for a shared charge in the side choice.,planned,
 career-exploration-grades-6-to-8,u06-1,,case,town meeting list,E79. Place the work of preparing an agenda.,planned,
 career-exploration-grades-6-to-8,u06-1,,case,guide cards,E80. Read a change in method across three lines.,planned,
@@ -867,3 +867,7 @@ career-exploration-grades-6-to-8,u07-1,,text,interviewer cards,Original job-task
 career-exploration-grades-6-to-8,u07-1,,text,pre-offer disability guidance,"Federal guidance for the teacher page, source to check.",planned,
 career-exploration-grades-6-to-8,u07-1,,term,mapping technician,"Here, a worker who helps measure places and make maps.",planned,yes
 career-exploration-grades-6-to-8,u07-1,,term,curb cut,A sloping connection from a sidewalk to the street.,planned,yes
+career-exploration-grades-6-to-8,u02-1,,term,data year,"review of career-exploration-grades-6-to-8 u01-1 [data year], planned only",planned,no
+career-exploration-grades-6-to-8,u07-1,,term,shift,"review of career-exploration-grades-6-to-8 u02-1 [shift], planned only",planned,no
+career-exploration-grades-6-to-8,u07-1,,term,hourly,"review of career-exploration-grades-6-to-8 u02-1 [hourly], planned only",planned,no
+career-exploration-grades-6-to-8,u07-1,,case,training lengths,Day 89. Check an invented training gap by adding weeks to the shorter length.,planned,

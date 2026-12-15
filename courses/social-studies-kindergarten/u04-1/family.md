@@ -4,22 +4,22 @@ course: social-studies-kindergarten
 unit: 4.1
 version: draft, not yet taught
 credit: ours
-spanish: later
+spanish: included
 ---
 # Long ago and today
 
 ## English
 
-For the next few weeks our class is learning to put events in order and how pictures and objects help us compare everyday work long ago and today. We use words like first, next, last, yesterday, today, tomorrow, before, after and long ago. We order picture cards of our school day and of a story, and we look at old photographs that anyone can see in a public archive.
+We put school, nature and story pictures in order. Everyone tries first, then checks with a partner. We also look at old photographs. Each child can point to a clue and use pictures to show what changed and what stayed the same.
 
-You do not need to send photographs or tell us about things at home. Your child may tell something from class, and that is plenty.
+Try three pictures from a book. Let your child show first, next and last. Ask what helped them decide. A point or a drawing works, too.
 
-One easy thing to try: look at three pictures from a book and ask, "What happened first? What happened next? What happened last?" You can also ask, "What changed in this picture, and what stayed the same?" A spare copy of any card is at school.
+Please keep family photographs and home details private. Spare cards are at school.
 
 ## Spanish
 
-Durante las próximas semanas, nuestra clase aprende a poner los sucesos en orden y cómo las imágenes y los objetos nos ayudan a comparar el trabajo de todos los días de hace mucho tiempo con el de hoy. Usamos palabras como primero, luego, al final, ayer, hoy, mañana, antes, después y hace mucho tiempo. Ordenamos tarjetas con dibujos de nuestro día en la escuela y de un cuento, y miramos fotografías antiguas que cualquiera puede ver en un archivo público.
+Ordenamos imágenes de la escuela, la naturaleza y los cuentos. Cada estudiante lo intenta primero y luego compara su trabajo con un compañero. También miramos fotos antiguas. Cada estudiante puede señalar una pista y usar imágenes para mostrar qué cambió y qué siguió igual.
 
-No es necesario que envíe fotografías ni que nos cuente cosas de casa. Su hijo o hija puede contar algo de la clase, y eso es suficiente.
+Prueben con tres imágenes de un libro. Pida a su hijo o hija que muestre qué pasó primero, después y al final. Pregúntele qué le ayudó a decidir. También puede señalar o dibujar.
 
-Algo fácil para probar: mire tres imágenes de un libro y pregunte: "¿Qué pasó primero? ¿Qué pasó después? ¿Qué pasó al final?" También puede preguntar: "¿Qué cambió en esta imagen y qué siguió igual?" En la escuela hay una copia de cada tarjeta.
+No hace falta compartir fotos familiares ni detalles del hogar. Hay tarjetas de repuesto en la escuela.
