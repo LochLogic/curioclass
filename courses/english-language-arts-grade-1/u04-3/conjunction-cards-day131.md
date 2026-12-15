@@ -7,4 +7,4 @@ credit: ours
 ---
 # Conjunction cards
 
-Four word cards: and, but, so, because. Each pair holds up the card that joins the two parts of a sentence you say with a gap. Day 134 reuses them on a spoken card.
+Four word cards: and, but, so, because. Each child holds up the card that joins the two parts of a sentence you say with a gap. Day 134 reuses them on a spoken card.
