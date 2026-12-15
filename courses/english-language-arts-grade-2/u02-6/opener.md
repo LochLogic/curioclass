@@ -13,7 +13,15 @@ Three days of grammar, one check day and one day to mend. On day 54 children use
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a repair, a short reread, one model, pair work and a five-minute exit. The foundations block follows cycle 10: the three sounds of -ed (/t/, /d/ and /id/) and the contractions he'd, I'd and you'd, with the reader *Packed and Ready*, a fresh passage on day 56, a 15-minute written check on day 57, and a rotation in which you hear the day's six read the oral card. Day 58 begins cycle 11 (oo and ou). Every exit is one card you read aloud twice and one ask.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 54.** One group or several things. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 55.** An arrow back and a change of time. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 56.** What gets described. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 57.** Topic. Collect one named ticket per child and mark each answer separately. Keep the four spellings separate from practice. Record the last word work for grouping.
+- **Day 58.** Group follow-up. Collect one named ticket per child and mark each answer separately. Check each final letter build.
 
 ## The ideas, at an adult's level
 

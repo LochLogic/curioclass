@@ -558,3 +558,34 @@ s03-X21b,Was the clock pretty?,,,E,Preference instead of an action.
 s03-X24b,What color was the stair?,,,E,The question misses the action.
 s03-X28b,She listens because she listens.,,,H,Repeats the claim.
 s03-X31c,She is a good leader.,,,H,No supporting action.
+s05-W44,Reverses gate and bench.,,,x,Revisit the matching source or model.
+s05-P44-1,Marks the block.,,,x,Revisit the matching source or model.
+s05-P44-2,Draws the objects from the side.,,,N,Revisit the matching source or model.
+s05-W45,Picks the side view.,,,N,Revisit the matching source or model.
+s05-P45-1,Both mean picnic table.,,,B,Revisit the matching source or model.
+s05-P45-2,A Linden triangle means slide.,,,B,Revisit the matching source or model.
+s05-W46,The globe shows only water.,,,S,Revisit the matching source or model.
+s05-P46-1,There cannot be a city on the globe.,,,I,Revisit the matching source or model.
+s05-P46-2,Sorts fields with the hill as natural.,,,R,Revisit the matching source or model.
+s05-W47,Gives Colorado as country.,,,Q,Revisit the matching source or model.
+s05-P47-1,Token at the bench because east is page right.,,,C,Revisit the matching source or model.
+s05-P47-2,North because the slide is at the top.,,,C,Revisit the matching source or model.
+s05-W48,Arrow up the page.,,,C,Revisit the matching source or model.
+s05-P48-1,Marks the building instead of the city.,,,L,Revisit the matching source or model.
+s05-P48-2,Stars only a building.,,,L,Revisit the matching source or model.
+s05-W49,Stars the larger dot because it is larger.,,,G,Revisit the matching source or model.
+s05-P49-1,The harbor drawing alone proves goods arrived.,,,F,Revisit the matching source or model.
+s05-P49-2,Everyone likes the water.,,,K,Revisit the matching source or model.
+s05-W50,State after country.,,,Q,Revisit the matching source or model.
+s05-P50-1,Marks only the country as a continent.,,,D,Revisit the matching source or model.
+s05-P50-2,State and country drawn as the same outline.,,,Q,Revisit the matching source or model.
+s05-W51,Shows only a favorite toy.,,,x,Revisit the matching source or model.
+s05-P51-1,Identifies the oval as the river.,,,E,Revisit the matching source or model.
+s05-P51-2,The map proves safe drinking water.,,,J,Revisit the matching source or model.
+s05-W52,Marks the path as water.,,,E,Revisit the matching source or model.
+s05-P52-1,Flags the key although it is present.,,,x,Revisit the matching source or model.
+s05-P52-2,Adds water outside the observed area.,,,P,Revisit the matching source or model.
+s05-W53,One star for both park and dog.,,,O,Revisit the matching source or model.
+s05-P53-1,The map alone tells of deliveries.,,,F,Revisit the matching source or model.
+s05-P53-2,Every city grew for one reason.,,,U,Revisit the matching source or model.
+s05-P55-1,Reuses the last map's page direction.,,,C,Revisit the matching source or model.

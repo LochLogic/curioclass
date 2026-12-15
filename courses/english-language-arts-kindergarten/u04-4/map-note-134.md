@@ -7,6 +7,8 @@ credit: ours
 ---
 # Kenya map and work scene note, day 134
 
+Use during Teach. Keep the reserved scenes free of questions.
+
 Draw two original pictures, plain and respectful, in thick black line on white paper, large enough to see from the back of the room.
 
 - **The map.** A simple outline of Africa with Kenya colored in on the east side beside the Indian Ocean (label it), and a dot for Nairobi. No people shown. Print only the three labels: Africa, Kenya, Indian Ocean, and Nairobi by the dot.

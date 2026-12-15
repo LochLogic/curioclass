@@ -15,13 +15,13 @@ Invented for practice. Print "invented for practice" on every card.
 - The cobbler holds shoes and wants a table.
 - The carpenter holds a table and wants a hat.
 
-Nobody wants bread, so no pair can swap. Barter is a trade with no money. Then each of the three is given a few counters as money: each sells for money and buys what they want. Paying gives up money, so someone gives up something.
+A separate buyer pays the baker for bread. The baker can now pay the cobbler for shoes.
 
 ## Fresh trade card
 
 A shopper pays $4 to the kite maker for a kite. The kite maker pays $4 to the soup cook for lunch.
 
-Pairs mark who pays money to whom.
+Trace both payments alone. Then compare arrows.
 
 ## Sentence frame
 

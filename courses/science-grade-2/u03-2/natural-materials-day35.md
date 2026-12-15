@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-2
 unit: 3.2
 version: draft, not yet taught
@@ -12,5 +13,5 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 **Picture:** Three cards in a row. Card 1: a sheep with a thick coat. Card 2: a ball of wool yarn. Card 3: a knitted mitten.
 
-**Say:** "The mitten starts with the sheep. People test the yarn before they choose it. What would you test the yarn for if you wanted a mitten to keep hands warm and dry? Say it."
-**Key (teacher):** Any test of a property the job needs, such as the press, the bend, or how water moves in it. This is a talking point, not marked. The idea is that people choose a material using tests.
+**Say:** "The mitten starts with the sheep. People test the yarn before they choose it. Trace the material from the sheep to the mitten."
+**Key (teacher):** Wool from the sheep becomes yarn, then a mitten. Warmth remains untested. The idea is that people choose a material using tests.

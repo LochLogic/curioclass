@@ -7,11 +7,11 @@ credit: ours
 ---
 # Cycle 10 written check (day 57, 15 minutes, unscored)
 
-The child's sheet has four numbered lines with a printed gap. You read each sentence twice and say the missing word; the child writes the word in the gap. None is a word from days 53 to 56, and none is packed, filled or rested.
+Teacher only. Keep sentences and answers covered. Give out just the four numbered lines. Read each sentence twice, supply the missing word and have every child write it independently. Keep the first four answers separate from practice.
 
 1. "We ____ the wall blue." (painted)
 2. "She ____ me find it." (helped)
 3. "He ____ the table." (cleaned)
 4. "He said ____ come." (he'd, a whole word)
 
-Tag wrong spellings: "paintid", "paintd", "helpt" and "cleand" put the wrong letters on the sound of -ed (Y); "paint", "help" or "clean" for the whole word omits the ending (Z); "hed" omits the apostrophe (AH). Tag the letter that fits. After the check is marked, dictate "stopped" as unscored practice (double, then -ed).
+Tag wrong spellings: "paintid", "paintd", "helpt" and "cleand" put the wrong letters on the sound of -ed (Y); "paint", "help" or "clean" for the whole word omits the ending (Z); "hed" omits the apostrophe (AH). Tag the letter that fits. After all answers are covered, dictate "stopped" as unscored practice (double, then -ed).
