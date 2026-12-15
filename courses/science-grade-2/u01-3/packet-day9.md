@@ -22,4 +22,4 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## Directions
 
-**Read:** "Here are two views of one bay. Make a picture model of this area, with a key. Then use your model to show the way the water goes. Then say how a map could show a different area."
+**Read:** "Here are two views of one bay. Make one picture model of this area on the template, with a key. Then use your model to show the way the water goes. Finish both explanations on your own page."
