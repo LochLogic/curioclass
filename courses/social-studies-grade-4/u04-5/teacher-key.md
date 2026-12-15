@@ -33,7 +33,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Answer: The whetstone record.
   - Wrong: An object gives everyone's thoughts. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P75-2** asks: Choose the evidence relevant to a question about voyage aims.
-  - Answer: The riches commission.
+  - Answer: The made-up commission asks for pearls to sell for a profit.
   - Wrong: A favorite ship color explains the aim. (error I, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P75-3** asks: Mark which entry depends on the repair register.
   - Answer: The copied index.
@@ -69,7 +69,7 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Wrong: I like the ruler. (error I, Predicted, untested. Judge evidence separately from spelling; permit dictation)
   - Wrong: The residents certainly opposed the ruler. (error N, Absence of recorded consent does not establish actual opposition; accept only bounded inference)
 - **P76-1** asks: Repair the two supplied paragraphs under the claim "Different source kinds answer different questions." Replace one misplaced detail and one unsupported reason.
-  - Answer: Paragraph 1, an archaeological record: the park's recorded whetstone shows tool maintenance at the Norse site, so a material record answers what people did there. Paragraph 2, a written record: the museum's Cartier commission records a search for riches, so a ruler's order answers what a voyage was meant to gain. The misplaced detail moves to the paragraph for its own source kind, and the unsupported reason is replaced by one tying the detail to the question that kind answers. Neither record gives every resident's view. Accept a repair using taught map or journal notes that keeps each detail with its own source kind and maker.
+  - Answer: The mapmaker's harbor map labels a sandbank. It helps a sailor see where the sandbank lies. The cook's daily journal helps, too. The cook served bean soup. That entry tells us what meal the cook reported serving. Accept equivalent links that keep each detail with its maker.
   - Wrong: Source titles alone prove my claim. (error J, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P76-2** asks: Record each source's origin on the audit sheet.
   - Answer: Actual maker/institution and source label for each.
@@ -218,3 +218,5 @@ Historical source URLs and rights are in practice-75.md and assessment-sources.m
   - Wrong: The title alone proves voyage speed. (error J, Predicted response; reteach on this made-up case before a different unseen R79 task)
 
 <!-- end keys -->
+Use these answers after each child shows a response. Mark the page during Together, or scan raised sheets on day 77. Recheck the clue before independent work. Keep exit answers private until every paper is in. On day 79 use one assigned retry per child. Six receive feedback during Reflection and the rest after class on day 79.
+

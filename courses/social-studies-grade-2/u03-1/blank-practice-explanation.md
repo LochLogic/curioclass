@@ -16,5 +16,3 @@ The Flood Card shows ______________________ (an effect on people).
 Recovery Card 1 shows ______________________ (a help).
 
 The card I used: ______________________
-
-A child who cannot write may say it, and the teacher writes the child's own words.

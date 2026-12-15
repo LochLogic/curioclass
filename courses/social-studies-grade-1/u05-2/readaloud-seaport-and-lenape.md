@@ -7,7 +7,7 @@ credit: our own oral read-alouds, from the South Street Seaport Museum's history
 ---
 # Day 49 read-alouds: the harbor and the Lenape nations
 
-Read these aloud; no child reads them. Before each, say what the source is, who made it, when, why, and how it can help. The words below are ours. No source is quoted. A sensitivity read of this piece is owed before day 49. No role play, no costume, no invented speech.
+Read these aloud; no child reads them. Before each, say what the source is, who made it, when, why, and how it can help. Introduce these 2026 summaries and the source pages they describe. Give each child a ship map card, a delivery picture and the Manahatta name card for comparing the sources. The words below are ours. No source is quoted. A sensitivity read of this piece is owed before day 49. No role play, no costume, no invented speech.
 
 ## Read-aloud 1: the seaport (about 70 words)
 
@@ -30,6 +30,10 @@ Read these aloud; no child reads them. Before each, say what the source is, who 
 ## If a child asks, "Are the Lenape gone?"
 
 Read the question aloud once, as a question for the whole class, and answer at once: "No. The Lenape nations live today, and they tell their own histories." Point to the three name cards. Do not guess about any child's family. Do not act out anyone.
+
+## Capital account for comparison
+
+Read the class state caption from day 48. Recall where state government meets. Compare the work that brings people to a capital with deliveries to a harbor.
 
 ## Teacher key
 

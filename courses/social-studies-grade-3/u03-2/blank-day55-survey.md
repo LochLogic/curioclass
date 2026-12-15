@@ -21,4 +21,4 @@ A capital resource: ______________________
 
 What might this seller choose because she hopes to earn? ______________________
 
-You may write, draw, or tell the teacher at the side table.
+Try it on your own. You may write, draw or dictate.

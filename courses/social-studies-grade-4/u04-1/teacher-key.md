@@ -35,6 +35,15 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P60-4** asks: Name whose account challenges the idea that the islands were empty.
   - Answer: The Taíno community account; Columbus also described inhabitants.
   - Wrong: Nobody lived there. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P60-5** asks: Match each board question to its strand: sources, aims, effects, or shared years.
+  - Answer: Sources; aims; effects; shared years, in board order.
+  - Wrong: All four ask which flag is nicest. (error R, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P60-6** asks: Record one detail from an opening account in your source log.
+  - Answer: Columbus reported claiming inhabited islands.
+  - Wrong: The islands were empty. (error C, Unscored folder practice; accept any supported single-source detail or clue)
+- **P60-7** asks: Nia recorded unloading she saw. A historian later compared records. Which record is firsthand?
+  - Answer: Nia's unloading record.
+  - Wrong: The historian's later comparison. (error A, Unmarked fresh retrieval; witnessing distinguishes these records)
 
 ## Day 61
 
@@ -51,6 +60,24 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P61-3** asks: Explain why its date alone cannot show the artist witnessed the wreck.
   - Answer: The artist heard the story later and imagined the scene.
   - Wrong: Any old drawing is eyewitness evidence. (error A, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P61-4** asks: Which question could this journal entry help answer?
+  - Answer: What meal did the cook report serving?
+  - Wrong: What did every sailor think? (error B, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P61-5** asks: Choose who needs the accurate date: the librarian or the costume designer.
+  - Answer: The librarian checking the history shelf label.
+  - Wrong: The costume designer choosing green fabric. (error R, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P61-6** asks: Choose who needs the route record: the guide or the painter.
+  - Answer: The guide correcting the route handout.
+  - Wrong: The painter choosing yellow paint. (error R, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P61-7** asks: Record one source detail, its usefulness, and a limit in your log.
+  - Answer: The whetstone sharpened tools, supporting tool maintenance, not knowledge of private thoughts.
+  - Wrong: The object reveals every thought. (error B, Unscored folder practice; accept any supported single-source detail or clue)
+- **P61-8** asks: Which detail shows people lived there before the ship arrived?
+  - Answer: The visitor saw residents tying their boats.
+  - Wrong: The ship arrived at an empty shore. (error C, Predicted. Accept dictation and give one private cue)
+- **P61-9** asks: Which account is firsthand for the arrival?
+  - Answer: The visitor’s note.
+  - Wrong: The researcher’s later comparison. (error A, Predicted. Accept dictation and give one private cue)
 
 ## Day 62
 
@@ -72,6 +99,21 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P62-4** asks: Name a purpose suggested by this record.
   - Answer: Track supplies or arrange replacement lids.
   - Wrong: Its title proves every purpose. (error M, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P62-5** asks: Which claim does the record support: tool care or every sailor's happiness?
+  - Answer: Tool care.
+  - Wrong: Every sailor was happy. (error B, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P62-6** asks: Which claim is supported: a later imagined scene or a witnessed event?
+  - Answer: A later imagined scene.
+  - Wrong: A witnessed event. (error A, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P62-7** asks: Name the maker on the label.
+  - Answer: Ivo, ship cook.
+  - Wrong: Our class. (error H, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P62-8** asks: Name the document date on the label.
+  - Answer: 1472.
+  - Wrong: 2026. (error H, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P62-9** asks: Record one inside clue for one teaching source in your log.
+  - Answer: Dock crews identifies the notice readers.
+  - Wrong: Our class is always the audience. (error H, Unscored folder practice; accept any supported single-source detail or clue)
 
 ## Day 63
 
@@ -88,5 +130,13 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
 - **P63-3** asks: Choose its contribution: reported conditions or every resident's opinion.
   - Answer: Reported conditions.
   - Wrong: Everyone's opinion. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
+- **P63-4** asks: Choose the audience: cargo counters or our class.
+  - Answer: Cargo counters.
+  - Wrong: Our class. (error H, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
+- **P63-5** asks: Choose the purpose: assign watches or describe a feast.
+  - Answer: Assign watches.
+  - Wrong: Describe a feast. (error M, Predicted, untested. Separate content from spelling; allow neutral reading and dictation)
 
 <!-- end keys -->
+Use these answers after each child shows a response. Mark the page during Together, or scan raised sheets on day 63. Recheck the clue before independent work. Keep exit answers private until every paper is in.
+

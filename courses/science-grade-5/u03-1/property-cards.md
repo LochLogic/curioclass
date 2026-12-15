@@ -9,7 +9,7 @@ credit: All ours.
 
 # Properties repair cards
 
-Invented for practice. Each row is one card.
+Invented for practice. Each row is one card. Complete both sorts on your own.
 
 | Card | Texture | Gentle bend |
 | --- | --- | --- |

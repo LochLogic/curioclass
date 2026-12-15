@@ -9,7 +9,7 @@ credit: All ours.
 
 # Metal and liquid property records
 
-Invented for practice. Record individual properties in separate columns.
+Invented for practice. Show the checked bulb results first. Record individual properties in separate columns.
 
 | Known sample | Magnet | Checked complete circuit |
 | --- | --- | --- |

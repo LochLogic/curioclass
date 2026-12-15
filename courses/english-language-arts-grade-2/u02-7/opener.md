@@ -13,7 +13,15 @@ Five days build one short narrative event. Day 59 rereads the fossil-dig story a
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a repair, a reread of the story, one model, a pair task and a five-minute exit. The foundations block follows cycle 11 (oo, ou, ui, ue and ew) with the reader *Blue Fruit Soup*, a fresh passage on day 61, a 15-minute written check on day 62 and a rotation in which you hear the day's six. Day 63 begins cycle 12 with -tion. Every exit is one card you read aloud twice and one ask; the writing exits (day 63) are on paper.
+Allow 60 minutes each for Topic and Foundations. Set out folded sheets for responses and a set of letters per child. Read prompts aloud. Keep exit sources covered until the ticket. Collect or scan every answer before sharing any. The six heard for talk or oral practice have their own column.
+
+At each board check have everyone commit before lifting. Scan from front to back. Use the line or spelling named in the lesson to address a common miss and check the new attempts. Take a smaller group during independent work for any remaining gap. On check days record misses without coaching. For a child well behind in reading, work daily from a known sound to a new chunk and back to one short line. Keep the same text available aloud.
+
+- **Day 59.** Plan Cal's event. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 60.** Move a detail without losing a job. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 61.** Act and name the detail. Collect one named ticket per child and mark each answer separately. Check each final letter build.
+- **Day 62.** An opening before the steps. Collect one named ticket per child and mark each answer separately. Keep the four spellings separate from practice. Check each final letter build.
+- **Day 63.** A last line that fits. Collect one named ticket per child and mark each answer separately. Check each final letter build.
 
 ## The ideas, at an adult's level
 
