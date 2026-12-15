@@ -13,7 +13,7 @@ Days 41 to 44 open the unit "Days we remember", whose question is *Why do we rem
 
 ## How the days run
 
-Each day shows one holiday card from the wall calendar and asks who or what the day helps us remember. On day 41 you read the day's name as your school's calendar names it and say that some places use another name. You show a card about the Aquinnah Wampanoag, who live today on Martha's Vineyard in Massachusetts, with their name said as they say it and their page credited. On day 42 you read "A Thank-You Wall" (an invented class), say what a veteran is, and tell what the record says about the harvest meal of 1621. On day 43 two pages show a pretend town where a posted rule keeps some people apart, and neighbors working together to change a rule. On day 44 you read "Two Presidents" and the seven cards go on the strip, earlier on the left. Every day ends with a picture mark that every child makes and a spoken ask heard from a rotating six.
+Each day shows one holiday card from the wall calendar and asks who or what the day helps us remember. On day 41 you read the day's name as your school's calendar names it and say that some places use another name. You show a card about the Aquinnah Wampanoag, who live today on Martha's Vineyard in Massachusetts, with their name said as they say it and their page credited. On day 42 you read "A Thank-You Wall" (an invented class), say what a veteran is, and tell what the record says about the harvest meal of 1621. On day 43 two pages show a pretend town where a posted rule keeps some people apart, and neighbors working together to change a rule. On day 44 you read "Two Presidents" and the seven cards go on the strip, earlier on the left. Every child shows a retrieved clue, raises a picture for each guided prompt, draws alone with a source in hand and checks the drawing with a partner. Scan every response before going on. On day 42 compare the record with the Aquinnah account, first for the meal and help and then for life today.
 
 ## The ideas, at an adult's level
 
@@ -41,4 +41,4 @@ Hand-drawn cards on scrap paper, a calendar page, a folded sheet for the strip, 
 
 ## Exit tickets
 
-Every exit is a new case printed "invented for practice" and never used in teaching. Every child marks a picture; the spoken part is heard from a rotating group of six each day, and the rest are recorded not yet heard. The marking scale is one: shown, shown with help, not yet seen.
+Every exit is a new case printed "invented for practice" and never used in teaching. Give each child a fresh set. Ask the whole class once. Children place a loose ring or order cards and prepare their own words. Scan the choices. Hear every child quietly at seats, including signs or communication aids. The exit cards give turn times including recording. Use one common contrast next time or pull the smaller group during On your own. The marking scale is one: shown, shown with help, not yet seen.

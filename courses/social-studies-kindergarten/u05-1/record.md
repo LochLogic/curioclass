@@ -6,8 +6,18 @@ version: draft
 credit: All ours.
 stretch: 5
 endlooks: 012
-rows: 28
+rows: 30
+exitlooks: 41;42;43;44;45;46;47;48;49;51
 ---
 # Unit 5 record sheet: our class list
 
-Write each child's name down the left, and beside it the child's group day, 41 to 49: six children to each day, so "today's six" are that day's group, heard for the spoken part of the exit. A child outside the day's group is recorded not yet heard for the spoken part. Each E column is one spoken exit, marked on one scale: shown, shown with help, not yet seen. The picture mark every child makes is kept apart and is never scored as an explanation. Days 41 to 44 are holidays and feed E1, E2 and E13. Days 45 to 47 are the symbols and feed E3 to E10, which are scored later from the revised hearings on days 48 and 49 and the fresh try on day 50, never from the first hearing, which is practice. Days 48 and 49 feed E11 and E12. Day 50 has no exit; its items are the evidence: eighteen children are heard on day 50 and the other twelve in day 51's fresh-try minutes, so every child is heard. The End columns are the closing check on day 50, one cell for each look-for: 2 when the child does it independently, 1 when it needs a content prompt, 0 when the part was heard and not shown even with prompts, and blank when not yet observed. Never write 0 for a part that was not heard. Add a heard column naming who was heard on each day. Put the date in any cell tried again on day 51. A child may pass; leave the cell blank and try again another day.
+Use the same seat order for all 30 children. Date the entries. For days 41 to 49, record each child's picture choice and each explanation separately, shown, shown with help or not yet seen. A ring alone cannot earn a reason. Check each raised picture during Together and retry the missed contrast before independent drawing. More than ten misses call for one repair in the next Warm-up. For fewer, meet during On your own. Save early holiday notes for day 44.
+
+Keep first drawings in folders. After practice allow 30 x 20 seconds to check and add any notes. Write a clue and next step after days 45 to 47. Combine these into a short private reminder for day 48. Add comparison feedback after day 48. Keep practice apart from the dated evidence below.
+
+- Day 48, all 30. After the note, hear revised flag, anthem and Pledge sentences. Mark E6 to E10 separately. Allow 30 x 24 seconds plus a minute to read the Pledge. Secure both rings and the shared token for the town exit. Allow 30 x 10 seconds afterward.
+- Day 49, all 30. After feedback hear Bay and Mill comparisons, 30 x 21 seconds. Use the E11 and E12 columns for the two parts. Holiday rehearsals stay practice.
+- Day 50, first 18 names. Day 51, last 12 before feedback. Date the full turns, 50 seconds each. Record E1 and E2, E5 and E5b, then E3 and E4 in the same exchange, then E13. Use day 50's extra minutes for missing parts first. Allow 15 minutes after day 50 to check the class record.
+- Day 51, all 30. Date one fresh try per child in its own X51 column. Keep the original result. A clue drawing supports the retry and cannot replace spoken evidence.
+
+Use 2 for independent evidence, 1 for a content prompt, 0 for a heard attempt without the part and blank for unobserved. Passing, silence or declining to recite leaves a blank. Record communication support separately.
