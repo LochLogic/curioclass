@@ -12,6 +12,13 @@ Teacher only. Keep covered. Say "Invented for practice." Read the setup and the 
 
 Keep each original private. Ask all four questions before showing any feedback. Save the child’s words and each paper revision separately. Use the same mathematical evidence once, even when the error appears again in an explanation.
 
+## Guided practice
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 81. Check for four after none and five after one.
+- Day 82. Check for minus for the tray and plus for joining.
+
 ## s04-X81
 
 Show the cups and empty box. Say "Use marks in the bottom box for the group at the end."
@@ -22,7 +29,7 @@ Tell what happens when no cups join this group.
 **Look for**  
 Six because nothing joins.
 
-Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
+Each child marks alone for two minutes after the one-minute reading. Share in 15 pairs for 45 seconds each way. Listen to one pair for talk only. Collect all papers in 30 seconds. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
 The unchanged group shows the result. Credit an explanation when speech or gesture connects that result to no arrival.
 
@@ -40,7 +47,7 @@ Tell a story for this card.
 **Look for**  
 One actor, nine first, five removed, a question about how many remain; four if solved, not required.
 
-Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
+Each child marks alone for two minutes after the one-minute reading. Share in 15 pairs for 45 seconds each way. Listen to one pair for talk only. Collect all papers in 30 seconds. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
 Say before the prompt, "Your story is a math question about what is left or how many there are now." Accept any setting. A final count is optional.
 

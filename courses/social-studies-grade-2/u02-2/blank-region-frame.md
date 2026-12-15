@@ -11,4 +11,4 @@ Name ______________________
 
 These places share ______________________, so ______________________.
 
-Our region has a pencil boundary. I moved the boundary because ______________________.
+Draw a pencil boundary around your cards. Add a card. I moved the boundary because ______________________.

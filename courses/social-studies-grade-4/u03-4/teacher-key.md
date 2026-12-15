@@ -12,6 +12,8 @@ Teacher only. Keep separate from child pages.
 
 One scale: shown; shown with help; not yet seen. Record access separately from content help. Leave unobserved cells blank; never average labels.
 
+Check P52b, the author in P53 and the tile decision in P54a before independent work. Accept the child's own loss as the starting point for X54b. Read all thirty independent tickets after class. Partner turns are optional talk.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 52

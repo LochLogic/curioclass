@@ -5,6 +5,7 @@ unit: 3.3
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 50 sides 1 and 2. Check all first marks before the jar task. Cover images for the independent sort.
 ---
 # Looking closely
 

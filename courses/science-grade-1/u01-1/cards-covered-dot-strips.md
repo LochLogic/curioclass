@@ -16,4 +16,4 @@ Prepare four invented strips per pair. Each look has a whole row of three ground
 | 3 | swing set | left | middle |
 | 4 | signpost | right | middle |
 
-Display one at a time. Each child draws two dots and a prediction on the student page, then rehearses a reason privately. Scan all pages before lifting the flap. Partners compare only after all four tries.
+The pair keeps its four strips covered between them; one child starts at strip 1, the other at strip 3. Each child, alone, draws the two dots and a prediction on the student page, rehearses a reason privately, then lifts that strip's flap and moves on. The teacher, free for the small group, then checks every page. Partners compare only after all four tries.

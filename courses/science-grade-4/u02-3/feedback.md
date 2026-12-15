@@ -19,6 +19,6 @@ One component needing evidence: __________________________________
 
 Question for day 35 revision: __________________________________
 
-Identify a revision target on day 30. Revise during day 35's fifteen-minute Portfolio revision. Keep originals and adult initials.
+Mark a target during On your own on day 30. Revise independently on day 35. Keep originals and adult initials.
 
 

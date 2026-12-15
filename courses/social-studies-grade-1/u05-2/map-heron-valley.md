@@ -17,8 +17,8 @@ On the map: brown rings at the top for a mountain. A river drawn as a blue band 
 
 ## The paper relief (a different one from Meadow Valley)
 
-A low folded-paper relief: a raised mountain at one end in folded brown paper, a blue paper ribbon sloping down from it for the river, a blue paper oval set low for the lake, a thin strip across the river for the bridge. Pairs touch the river, the lake and the mountain and say the word for each.
+A low folded-paper relief: a raised mountain at one end in folded brown paper, a blue paper ribbon sloping down from it for the river, a blue paper oval set low for the lake, a thin strip across the river for the bridge. Show the relief beside the map. Each child marks the three features on a personal map before comparing with a partner.
 
 ## Pairs' sentence
 
-"The river is ___. The lake is ___. The mountain is ___. Water meets the need for ___." (The last blank: drinking, food or travel.)
+"The river is ___. The lake is ___. The mountain is ___. Water meets the need for ___."

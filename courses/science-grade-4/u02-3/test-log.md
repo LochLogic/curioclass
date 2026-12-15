@@ -14,7 +14,9 @@ Point: ____  Opening method: ____  Same parts: ____
 
 Circle one: original test / retest
 
-| Opening | Operator initials | Signal detected? | Contact or lead condition |
+Fixed observer: ____  Relief: ____
+
+| Opening | Operator initials | Detected, missed or unclear | Contact or lead condition |
 |---|---|---|---|
 | 1 | | | |
 | 2 | | | |
@@ -22,10 +24,12 @@ Circle one: original test / retest
 | 4 | | | |
 | 5 | | | |
 
-Detected: ____ of five. Failures: ____.
+On your own, use all five rows.
+
+Detected: ____ of five. Failures: ____  Unclear: ____
 
 My operated trial: ____  Adult initials: ____
 
 Criterion met? ____  Evidence: ____
 
-Measured / supplied, invented for practice
+Measured / shared device / supplied, invented for practice / not observed

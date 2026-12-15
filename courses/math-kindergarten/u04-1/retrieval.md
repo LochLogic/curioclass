@@ -5,6 +5,7 @@ unit: 4.1
 stretch: 4
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use after the hook in Together on day 64. Check every frame and each pair of counts. Retry in day 65 Warm-up.
 ---
 # Day 64 retrieval
 

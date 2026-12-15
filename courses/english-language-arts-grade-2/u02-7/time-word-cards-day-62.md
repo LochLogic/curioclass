@@ -7,4 +7,4 @@ credit: ours
 ---
 # Time-word cards (days 62 and 63)
 
-Five large cards for each pair, one phrase on each: **One morning**, **First**, **Next**, **Then**, **At last**. Pairs slide a card in front of an action to show its order, and say what the time word tells the reader.
+Five large cards for each child, one phrase on each: **One morning**, **First**, **Next**, **Then**, **At last**. With the class, children slide a card in front of an action to show its order, and say what the time word tells the reader.

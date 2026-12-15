@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 2.4
 version: draft
 credit: ours
+teacher_note: Exit ticket only. One individual response per child. Reveal the held sources now. Return on day 33.
 ---
 
 # Day 32 exit ticket

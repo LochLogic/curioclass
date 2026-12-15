@@ -16,3 +16,5 @@ Three fresh cards, read aloud, each with a picture that holds one fact the words
 **Stool card.** Words: "A stool has three legs. It lets a child reach a high shelf." Picture: a small round stool on a rug beside a shelf.
 
 Use: cover the picture, reread the sentence, ask which fact is still there; then uncover and name one fact only the picture shows.
+
+Match one fresh task to the returned work. A uses what pressing the stapler does. B sorts glue cap color and purpose. C joins the round seat with reaching the shelf. AI finds the source of gray. Check an independent response from each child.

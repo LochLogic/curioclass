@@ -11,9 +11,9 @@ Teacher only. Keep apart from pictures-globes-and-meadow-valley.md; never hand t
 
 ## Key
 
-### Paired globe views (retrieval and supported work)
+### Paired globe views (Warm-up and Together)
 
-**Teacher key.** Children color one land area and circle one water area on each view and find the labeled city. A globe view can have a city named on it, and it shows land and water. The two views are two sides of one round Earth; View 2 has more water than land, and it still has some land. Compare with a flat map: it also shows land and water, but flat.
+**Teacher key.** Each child points out land and water on both representations and marks Denver on View 1. Scan the dot before children work alone. A globe view can have a city named on it, and it shows land and water. The two views are two sides of one round Earth; View 2 has more water than land, and it still has some land. Compare with a flat map: it also shows land and water, but flat.
 
 ### The paper relief
 
