@@ -40,3 +40,12 @@ s02-X12,Tell and reassure only.,,,E,"Close, tell a trusted adult, then adult rea
 s02-X12,Close and reassure only.,,,F,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order. Accept actions, speech or an aid. Give feedback after all waves."
 s02-X12,Close and tell only.,,,G,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order. Accept actions, speech or an aid. Give feedback after all waves."
 s02-X12,"Tell, close, reassure.",,,K,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order. Accept actions, speech or an aid. Give feedback after all waves."
+s02-P8-1,Touches share.,,,x,Chooses a different step.
+s02-P8-2,Names an unrelated book.,,,x,The source must match the class experience.
+s02-P9-1,The can tipped.,,,x,States a notice instead of asking.
+s02-P10-3,Points to umbrella.,,,A,Chooses a different sign.
+s02-P10-4,Shows the puddle page.,,,x,That page does not give the names.
+s02-P10-5,Points to the boots.,,,C,A name for boots does not explain the rain.
+s02-P12-1,Points to the bow instead.,,,C,The story shows a handle but its words describe dancing and bowing.
+s02-P12-2,Chooses the singing pocket alone.,,,C,Singing does not explain button placement.
+s02-P7-1,I keep it forever.,,,x,The next reader cannot get the book.
