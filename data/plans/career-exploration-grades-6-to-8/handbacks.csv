@@ -213,11 +213,55 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s05-Q6,repair,0,,Shared parallel priority repair and retry after the coverage contrast.
 67,68,s05-Q7,repair,0,,Shared parallel priority repair and retry after the coverage contrast.
 67,68,s05-Q8,repair,0,,Shared parallel priority repair and retry after the coverage contrast.
-68,70,s06-R1,On your own,5,,Use day 71 on the seven-meeting path. Share ten minutes.
-68,70,s06-R2,On your own,5,,Use day 71 on the seven-meeting path. Share ten minutes.
+68,70,s06-R1,On your own,5,,Use day 71 on the eleven-meeting path. Share ten minutes.
+68,70,s06-R2,On your own,5,,Use day 71 on the eleven-meeting path. Share ten minutes.
 60,66,Habit record,Warm-up,1,,Written feedback on work collected on 65. Revise before filing.
 62,66,April bike shop,Warm-up,1,,Written feedback on work collected on 62. Revise before filing.
 62,66,Career plan strips,Warm-up,1,,Written feedback on work collected on 62. Revise before filing.
 65,66,Music night,Warm-up,2,,Written feedback on work collected on 65. Revise before filing.
 66,67,Portfolio filing guide,submission,1,,Check written filing cue and complete attachments before sealing for scoring.
 68,69,s05-X68,On your own,1,,Private filing cue before the next job study.
+69,70,s06-X69,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+70,71,s06-X70,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+71,72,s06-X71,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+72,73,s06-X72,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+73,74,s06-X73,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+74,75,s06-X74,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+75,76,s06-X75,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+76,77,s06-X76,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+77,78,s06-X77,On your own,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+78,79,s06-X78,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+79,80,s06-X79,Warm-up,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+80,81,s06-X80,On your own,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+81,82,s06-X81,On your own,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+82,84,s06-X82,repair,5,,"Return privately with one cue. Compare, retry and check. Use field 8 for folds."
+75,76,Data notebook,On your own,5,,Return earnings comments and repair the limit.
+71,82,Lesson strip,Warm-up,1,,Read written feedback privately before revision.
+73,82,Private job study,Warm-up,1,,Read written feedback privately before revision.
+74,82,Assignment tray,Warm-up,1,,Read written feedback privately before revision.
+78,82,Paper picnic,Warm-up,1,,Read written feedback privately before revision.
+81,82,Shift grid,Warm-up,1,,Read written feedback privately before revision.
+83,84,s06-Q1,repair,10,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q2,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q3,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q4,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q5a,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q5b,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q5c,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q6,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q7,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-Q8,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-P1,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-P2,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-P3,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-P4,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-P5,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+83,84,s06-P6,repair,0,,Shared ten minutes. Use one priority contrast and independent retry in parallel groups.
+84,86,s07-R1,On your own,5,,Separate reading repair. Day 88 in eight meetings.
+84,86,s07-R2,On your own,5,,Separate reading repair. Day 88 in eight meetings.
+71,82,Private plan slip,Warm-up,0,,Read together with the written field cue in its one minute.
+74,82,Private plan slip,Warm-up,0,,Read together with the written field cue in its one minute.
+78,82,Private plan slip,Warm-up,0,,Read together with the written field cue in its one minute.
+81,82,Private plan slip,Warm-up,0,,Read together with the written field cue in its one minute.
+71,82,Two learner slips,Warm-up,0,,Read with lesson feedback.
+84,85,s06-X84,On your own,1,,Return one private cue at the start of independent work.
