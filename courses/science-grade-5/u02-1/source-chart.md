@@ -10,7 +10,7 @@ credit: All ours.
 
 Name: ____________________
 
-Keep one statement per source.
+Work alone. Keep one statement per source.
 Do not turn an unchecked input into an observed result.
 
 | Record | Exact position | Observed or supplied detail | Question still open |
@@ -21,7 +21,7 @@ Do not turn an unchecked input into an observed result.
 
 **s02-P22-1**
 
-Write one supported statement with its source label at one station.
+Write one supported statement with its source label for each station.
 
 ________________________________________________________________
 

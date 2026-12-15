@@ -9,8 +9,12 @@ credit: ours
 
 Name ______________________
 
+Use your own cards. Compare with a partner after you finish.
+
 Place: ______________________ Date one: ________ Date two: ________
 
 | What changed | What stayed the same | The card says |
 |---|---|---|
-| &nbsp; | &nbsp; | &nbsp; |
+| __________ | __________ | __________ |
+| __________ | __________ | __________ |
+| __________ | __________ | __________ |

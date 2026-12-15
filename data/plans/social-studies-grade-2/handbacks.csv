@@ -17,29 +17,29 @@ from_day,to_day,what,where,minutes,error,note
 12,13,s01-X12,Warm-up,5,H,Trace nested borders for H.
 13,14,s01-X13b,Warm-up,5,I,"Trace the room route for I, using both courtyard responses."
 14,16,s01-X14,Groups,5,P,Add the missing part to a new map for P.
-16,17,s01-X16b,Return,5,,"unit 1 letters E and J (the keeper and the park); the row stands for J, whose card is s01-X16c: a map credit sorted into who made it, who keeps it, what place it shows"
-16,17,s01-X16,Pairs,4,,unit 1 letter C (scale lengths): pairs lay strips on a fresh map and count the ground units; a small group takes it
-17,18,s02-X17e,Return,4,A,"country outlines nested inside a continent outline; children point country inside, continent around"
-17,18,retrieval misses from day 17,Return,4,,"a land and water outline sort, and how a river differs from an ocean, with a river retraced"
-17,18,s02-X17d,Pairs,2,,north and south reversed: repaired with the north arrow in a small group
+16,17,s01-X16b,Warm-up,5,,"unit 1 letters E and J (the keeper and the park); the row stands for J, whose card is s01-X16c: a map credit sorted into who made it, who keeps it, what place it shows"
+16,17,s01-X16,own,4,,Error C. The small group counts five paces for each strip.
+17,18,s02-X17e,Warm-up,4,A,"country outlines nested inside a continent outline; children point country inside, continent around"
+17,18,retrieval misses from day 17,own,4,,"a land and water outline sort, and how a river differs from an ocean, with a river retraced"
+17,18,s02-X17d,own,2,,north and south reversed: repaired with the north arrow in a small group
 18,19,s02-X18,Warm-up,5,J,"trace the Andes or the Amazon on a new outline, then on the globe, with the north arrow; the row stands for s02-X18b and s02-X18c"
 19,20,s02-X19,Warm-up,5,J,trace the feature on a new outline and the globe; the row stands for s02-X19b
-20,21,s02-X20,Return,5,B,"part 1: a finger follows one water round the globe from a map edge, through the Southern Ocean; the row stands for L and M (s02-X20, s02-X20d)"
-20,21,s02-X20c,Return,5,C,"part 2: the sea, vapor, cloud and rain strip traced by a finger"
-20,21,written location cues from days 17 to 20,Supported,8,,the cue each child gets back on the continent and feature marks; the child revises a map and the teacher writes one line for a miss
+20,21,s02-X20,Warm-up,5,B,"part 1: a finger follows one water round the globe from a map edge, through the Southern Ocean; the row stands for L and M (s02-X20, s02-X20d)"
+20,21,s02-X20c,own,5,C,"part 2: the sea, vapor, cloud and rain strip traced by a finger"
+20,21,written location cues from days 17 to 20,own,8,,the cue each child gets back on the continent and feature marks; the child revises a map and the teacher writes one line for a miss
 21,22,s02-X21,Warm-up,5,D,six daily-weather and many-year cards sorted into two bins; the row stands for s02-X21b
-22,23,s02-X22,Return,5,O,"part 1: a new card with two thermometers at two heights, read aloud, higher is ___; the row stands for s02-X22b"
-22,23,s02-X22c,Return,5,K,"part 2: a hot desert card and a cold desert card, two words each"
-22,23,s02-X22d,Regions,4,E,a wet coast and a dry coast side by side; a small group takes it again in Pairs work if more than a third made it
-23,24,s02-X23b,Return,5,F,three invented people with different work in one coastal town
-24,25,s02-X24d,Return,4,G,part 1: physical and cultural cards sorted onto two bins and dated
-24,25,s02-X24c,Return,4,H,"part 2: a picture card beside a reason card, and one card that says the card does not say"
-25,26,s02-X25f,Return,5,N,two dated views of a familiar place put in date order and the dates said; the row stands for s02-X24e
-26,27,s02-X26b,Return,5,I,"three sets of claim card, detail card and source card matched; the row stands for s02-X27b"
-28,29,s02-E1,Teaching,3,A,"location group: the continent map and the oceans; the row stands for B, J, L and M (s02-E2 to s02-E6)"
-28,29,s02-E7,Teaching,3,D,"climate and livelihood group; the row stands for C, E, F, K and O (s02-E8 to s02-E16)"
-28,29,s02-E21,Teaching,2,G,change at two dates group; the row stands for H and N (s02-E17 to s02-E24)
-28,29,s02-E26,Teaching,2,I,sourced claim group (s02-E25 to s02-E28)
+22,23,s02-X22,Warm-up,5,O,"part 1: a new card with two thermometers at two heights, read aloud, higher is ___; the row stands for s02-X22b"
+22,23,s02-X22c,own,5,K,"part 2: a hot desert card and a cold desert card, two words each"
+22,23,s02-X22d,own,4,E,Compare a wet coast with a dry coast in a second group.
+23,24,s02-X23b,Warm-up,5,F,three invented people with different work in one coastal town
+24,25,s02-X24d,Warm-up,4,G,part 1: physical and cultural cards sorted onto two bins and dated
+24,25,s02-X24c,own,4,H,"part 2: a picture card beside a reason card, and one card that says the card does not say"
+25,26,s02-X25f,Warm-up,5,N,two dated views of a familiar place put in date order and the dates said; the row stands for s02-X24e
+26,27,s02-X26b,Warm-up,5,I,"Match three sets of claims, details and sources. Include X26d."
+28,29,s02-E1,Groups,3,A,"location group: the continent map and the oceans; the row stands for B, J, L and M (s02-E2 to s02-E6)"
+28,29,s02-E7,Groups,3,D,"climate and livelihood group; the row stands for C, E, F, K and O (s02-E8 to s02-E16)"
+28,29,s02-E21,Groups,2,G,"Change at two dates, including errors H and N and E29."
+28,29,s02-E26,Groups,2,I,"A reason, named source and maker, including day 27 claims and exits."
 30,31,s03-X30,Return,5,B,"a fresh Landing Card, a river landing beside a flat field, linked to boats and goods; if the retrieval gap was larger it takes this slot"
 30,31,s03-X30b,Supported,5,P,"a Road Card, a new road cut through a hill; what changed for travel and for the hill; the small group"
 31,32,s03-X31,Return,5,A,"a roof card and a road card sorted, then the raised-house card between"
@@ -190,3 +190,7 @@ from_day,to_day,what,where,minutes,error,note
 7,8,s01-X7,own,0,F,Same caption as X7b.
 12,13,s01-X12b,own,4,A,Trace key symbols during the draft.
 8,9,s01-X8b,own,5,F,Take the secondary caption or credit group while the class works alone.
+27,29,s02-X27b,Groups,0,I,"Return X27, X27c and P27-6 with this reason in the E26 group. No extra meeting."
+27,29,s02-X27 s02-X27c s02-P27-1 s02-P27-3 s02-P27-4 s02-P27-5 s02-P27-6,Groups,0,I,Return the written tasks and ticket together with X27b in the same claim group.
+25,26,s02-X25d s02-X25g s02-X25e,own,4,G,Include H. Match the river card and the stated cause. Distinguish a built feature from a physical change.
+24,26,s02-X24e,Warm-up,0,N,Use the same date-order repair as X25f.

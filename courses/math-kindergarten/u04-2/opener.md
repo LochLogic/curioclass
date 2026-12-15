@@ -14,19 +14,26 @@ Taking apart partitions a whole; taking from asks about a particular remaining g
 
 All totals and initial quantities stay within ten. No comparison problems, unknown-position equations, required counting on or algorithm. Both-addends-unknown work continues in unit 5; fluent within-five recall belongs to unit 8. Read all print aloud; children use pictures, objects, gestures, usual communication methods and paper marks, with no independent reading required.
 
-Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review Partner turns, Counting centers, Paper count-dot record and Return and repair with fresh square cases. Never use an earlier reserved check picture as a model.
+Review total and altogether from day 19, zero and none from day 30, and one more from day 36. Review the day 26 model: Five occupied cells and five-and-some on joined 5-frames. Demonstrate the familiar move again when needed. Review the paper count-dot record with fresh square cases. Never use an earlier reserved check picture as a model.
 
 On day 68, slide a strip under part of a collection. First look at the two parts together. Then move the strip off the mat. Ask which pieces are still on the mat. A child who points to the strip is answering a different question. Move the strip back to see that all the starting pieces are still accounted for.
 
-On day 69 act out just the missing event in a story you start. On day 70 let a partner finish your partial retelling before anyone moves the pieces. On day 71 point from one counter to the object it stands for. Say each event separately and pause while partners repair the marks.
+On day 69 act out just the missing event in a story you start. On day 70 have everyone complete the missing event before anyone moves the pieces. On day 71 point from one counter to the object it stands for. Say each event separately and pause while each child repairs the marks.
 
 ## Teach, hear and hand back
 
 Use the practice picture on the student page or its matching master in the practice print index. Give one copy only. Save the exit pictures for the check. Say “Invented for practice.” Rin moves objects. Never move children out of a group. Anyone may pass in public talk.
 
-In Partner turns, 15 pairs work at once for 45 seconds each way. For the eight-minute exit, take one minute to read the task and two for everyone to mark alone. Hear the six names in the record privately for 45 seconds each while others finish. Take the last half minute to collect. Keep unheard words separate from the evidence on paper.
+Open each teaching day with a count. Check every restart. Return the previous exit in Warm-up. Use one repair of at most five minutes. For more than ten matching errors guide the class, otherwise guide those flagged. Through day 78 take the five-minute retry with the group still needing it during On your own. From day 79 include the retry in Warm-up.
 
-Return the daily packet in Return and repair. Use ten minutes through day 78 and five on days 79 to 82. If more than ten children show the same error, guide the class. Otherwise guide one group while others revisit a familiar correction. On day 83 return the day 82 exit during Independent feedback application. Use earlier feedback only.
+Through day 79 give the exit aloud in one minute. All mark alone for two. Use 4.5 minutes for six private talk turns while others finish or tell a partner. Collect all 30 slips in 30 seconds. Keep unheard language open.
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 68. Check for the moved pair, three left and then an empty mat.
+- Day 69. Check for the inward path and all four.
+- Day 70. Check for Rin, the starting pair and the incoming gesture.
+- Day 71. Check for one circle per square and four still on the mat.
 
 ## Error letters, in practice
 
@@ -38,7 +45,7 @@ Use shown, shown with help or not yet seen. A number alone cannot tell you which
 
 ## Before class and access
 
-Have two marked paper regions, large paper shapes and folded covers ready. Use paper beans only. From day 71 on, partners check familiar joining and removal records against pieces for five minutes. They can uncover a supplied model when a partner is busy. Read the exact prompts from the private teacher key. Each child uses one illustrated half slip. Keep the key out of sight. Use the record, frames and mats from section 4.1.
+Have two marked paper regions, large paper shapes and folded covers ready. Use paper beans only. From day 71 through day 79, partners check familiar joining and removal records against pieces for five minutes. On days 80 to 82 children check the game alone with pieces. Read the exact prompts from the private teacher key. Each child uses one illustrated half slip. Keep the key out of sight. Use the record, frames and mats from section 4.1.
 
 Large adult-cut paper squares replace counters, drawn joined 5-frames replace printing, and folded scrap paper replaces mats/cards. Use broad pencils, high contrast or raised boundaries, nonslip mats and child-directed adult movement/scribing. Record access separately from mathematical help. Count pieces in and out, keep them in sight, prohibit mouthing, and stop to replace unsafe pieces with drawn marks. No real beans or small pieces. No devices are required; at most one shared screen enlarges pictures. With no printer, copy the same original master by hand, without its key.
 
