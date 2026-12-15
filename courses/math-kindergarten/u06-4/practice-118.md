@@ -5,6 +5,7 @@ unit: 6.4
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Check the completed first page and planned fourth extra on the second. Recount a missing group.
 ---
 # Practice 118
 

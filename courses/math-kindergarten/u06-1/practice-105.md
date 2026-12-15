@@ -5,6 +5,7 @@ unit: 6.1
 stretch: 6
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Use once if the student picture needs replacing. Scan every response. Check for just one tick at the flag. Lift the pointer and repeat the stop if a visit repeats.
 ---
 # Practice 105
 
