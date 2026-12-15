@@ -11,7 +11,7 @@ Cards for the picture graph and the block model. Pictures only, with at most one
 
 ## The teacher's graph, from a tray (taught)
 
-A tray holds three shells and no feathers. A two-row card is made on the board: row 1 has a shell picture at its left and one square for each shell; row 2 has a feather picture at its left and no marks. The teacher says: one picture for each, and a labeled place for none. The teacher counts aloud against the marks, adding or removing marks until each counted thing has one. This tray is never used on an exit.
+A tray holds three shells and no feathers. A two-row card is made on the board: row 1 has a shell picture at its left and one square for each shell; row 2 has a feather picture at its left and no marks. The teacher says: one picture for each, and a labeled place for none. The teacher counts aloud against the marks, adding or removing marks until each counted thing has one. Copy a tray sheet for each child with four marks for the three shells. Everyone crosses out one extra mark. Scan all sheets and count again for mismatches. Keep this tray out of exits.
 
 ## The children's graph card
 
@@ -27,4 +27,4 @@ One small card for each block type a child uses (hill, tree, rock, path, a class
 
 ## Feedback card (written that evening)
 
-A small card with one picture and one line, written by the teacher on one feature, position or count for each child: for example, a picture of a tree with the line "Your count shows three trees. Put the third tree beside the rock." The card is read aloud to the pair on day 26 before the revise block.
+A small card with one picture and one line, written by the teacher on one feature, position or count for each child: for example, a picture of a tree with the line "Your count shows three trees. Put the third tree beside the rock." Use one of three pictured steps, check the feature, move it to match or recount. Read the steps by picture to everyone before the four individual revision minutes on day 26.
