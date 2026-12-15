@@ -8,7 +8,7 @@ credit: ours
 
 # Map cards (day 103)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Each pair gets a printed map and a key. An enlarged or tactile copy is ready for children who need one.
+Invented for practice. Each pair gets a printed map and a key. An enlarged or tactile copy is ready for children who need one.
 
 ## The map
 
