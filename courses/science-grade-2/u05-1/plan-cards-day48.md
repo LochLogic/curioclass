@@ -15,4 +15,4 @@ One set per table of five. Each card shows one potted seedling with a label. The
 **Card H, the healthy plant:** a seedling in a cup in a sunny window, three drops falling into the cup.
 **Card L, the no-light plant:** a seedling in a cup under a box with air holes, three drops falling into the cup.
 **Card W, the no-water plant:** a seedling in a cup in a sunny window, no drops, a small crossed-out drop.
-**Say:** "Place one card in the chart and say what it keeps and what it changes." Each child places and says one card, 30 seconds each.
+**Say:** "Place one card in the chart and say what it keeps and what it changes." First everyone signals the number of differences for H with L, then L with W. Check each signal. At each table three children place cards and two name the comparisons, 30 seconds each. Leave the cards out for individual charts.

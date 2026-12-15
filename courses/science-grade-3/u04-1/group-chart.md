@@ -10,7 +10,7 @@ credit: ours
 
 Group: ______  Names: ______
 
-Fill two rows. Say your card aloud first.
+Reader, evidence finder and recorder switch jobs after the first card. Keep your own clue for each row.
 
 | Card | How it helps | Small or large | Jobs |
 |---|---|---|---|
@@ -19,4 +19,4 @@ Fill two rows. Say your card aloud first.
 
 How it helps: food, staying safe, or a change such as cold.
 
-Small or large: circle one.
+Write your own two links after the weather record.
