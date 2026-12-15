@@ -7,4 +7,4 @@ credit: ours
 ---
 # Two-column reason sort
 
-Two point cards, Leave the nest up and Take the nest down, and the six reason strips. Pairs place each strip under the point it supports. You also keep Pip's finished sort, with two strips swapped, for the class to fix.
+Two point cards, Leave the nest up and Take the nest down, and the six reason strips. Children independently place each strip under the point it supports. You also keep Pip's finished sort, with two strips swapped, for the class to fix.

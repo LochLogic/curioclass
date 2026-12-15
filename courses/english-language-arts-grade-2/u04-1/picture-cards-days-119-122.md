@@ -15,3 +15,5 @@ Plain black line drawings on white, thick lines, no shading, one idea a card, wi
 - **Day 122 (s04-X122v2).** card 1, a cold wind blowing over a bare field; card 2, the ants handing out grain at their nest.
 
 On day 119 print three winter cards in a mixed row; the order of the story is not marked on the front. Keep each set in its own envelope for the day.
+
+Give one set to each child. Keep choices covered until the Topic exit. Read the matching card aloud and collect each child’s response separately.

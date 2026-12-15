@@ -13,7 +13,7 @@ This unit our class reads two tellings of an old fable, tales told in many place
 
 At home, if you like, ask your child to tell you a story or a song in any language you use. Any language is fine for talking. There is nothing to send back, and any night can be skipped.
 
-If you would like to read together, any short book about animals or plants is plenty. Ask what the words tell and what the pictures show. Thank you for sharing this with us.
+If you would like to read together, any short book about animals or plants is plenty. Ask what the words tell and what the pictures show. Each child shows an idea and writes a word independently.
 
 ## Spanish
 
@@ -21,4 +21,4 @@ En esta unidad nuestra clase lee dos versiones de una fábula antigua, cuentos q
 
 En casa, si lo desean, pidan a su hijo o hija que les cuente un cuento o cante una canción en cualquier idioma que usen. Pueden hablar en cualquier idioma. No hay nada que devolver, y cualquier noche se puede omitir.
 
-Si quieren leer juntos, basta un libro corto sobre animales o plantas. Pregunten qué dicen las palabras y qué muestran los dibujos. Gracias por compartir esto con nosotros.
+Si quieren leer juntos, basta un libro corto sobre animales o plantas. Pregunten qué dicen las palabras y qué muestran los dibujos. Cada estudiante muestra una idea y escribe una palabra sin ayuda.

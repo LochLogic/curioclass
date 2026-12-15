@@ -13,7 +13,21 @@ Three days, 32 to 34, of 30 minutes. Unit 4 asks: what is the fairest way for a 
 
 ## How the days run
 
-Day 32: hook (5), retrieval and repair (5), teaching (9), sort six cases (6), exit (5). Day 33: warm-up and repair (4), teaching (8), count the ballots (6), supported work (7), exit (5). Day 34: warm-up and repair (3), two candidates (5), rules and ballots (4), count and read (6), look back and record (7), exit (5). Every child marks the exit card; the teacher hears the spoken part from one rotating six.
+**Day 32.** Warm-up (5), Teach (7), Together (6), On your own (7), Exit ticket (5).
+
+**Day 33.** Warm-up (4), Teach (7), Together (8), On your own (6), Exit ticket (5).
+
+**Day 34.** Warm-up (3), Teach (4), Together (13), On your own (5), Exit ticket (5).
+
+Check fingers before placing each case in a hoop, comparing each tally or matching each deed. Revisit the constraint, rule or job and try again. Give each child a case, rule or deed card for the drawing. Keep the garden vote separate and private. Each opening retrieves earlier work visibly except the unaided assessment. Use one opening repair and pull the next group from exit evidence during independent work. Name each source, maker, date and use. Our invented cards are Curio Class practice cases from 2026. Keep the key out of view.
+
+## Exit key for the teacher
+
+Read each case aloud. All children show every answer. Allow two minutes for the choice, then three for the reason including any signal. Allow one minute for a private dictation within that time. Collect before discussing. Track choice, signal where used and reason separately.
+
+- **Day 32.** Listen to both views or show equal votes if disagreement remains. A loud voice or skipping talk misses the point.
+- **Day 33.** After the first mark read that the chair lets friends vote twice. Look for the chair as leader and for unequal say or a correction to one vote each.
+- **Day 34.** Accepting the result allows kind disagreement. Look for choosing freely, without pressure. Privacy still permits counting.
 
 ## The ideas, at an adult's level
 

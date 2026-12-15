@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 ---
 
-# Unit 6 readiness: day 93
+# Unit 6 readiness: alternate copy
 
 Name: __________________
 

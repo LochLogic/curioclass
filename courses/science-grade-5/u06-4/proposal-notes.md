@@ -11,11 +11,11 @@ credit: All ours, except attributed source fragments where stated.
 
 Name: __________ Day: __________
 
-Actual earlier trial identifier: __________
+Actual or supplied trial identifier: __________
 
 Recorded problem location: _____________________________________
 
-One fixed condition: ___________________________________________
+On your own, one fixed condition: ___________________________________________
 
 One proposed classroom feature, not tested yet: ____________________
 

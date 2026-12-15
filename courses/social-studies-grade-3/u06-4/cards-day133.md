@@ -7,35 +7,33 @@ credit: ours
 ---
 # Cards for day 133
 
-Print "made up, for practice" on every invented card. The teacher reads each card aloud once.
+The teacher reads each card aloud once.
 
-## Club claim (teacher example, made up, for practice)
+## Club claim (teacher example, invented for practice)
 
 The Reading Club. Claim: The club shares its books. Detail 1: Members take turns taking each book home. Detail 2: The club meets on Tuesdays. The teacher links the detail that fits to the claim, then the frame is taken down.
 
-## Evidence list (student page)
+## Source sheet for each child
 
-Name: ______
+Declaration, 1776. The writers say government gets its power from "the consent of the governed".
 
-Detail 1 from the unit: ______ Its source: ______
+US Constitution, Article I, 1787. Congress has power to make laws.
+Congress consists of "a Senate and House of Representatives".
 
-Detail 2 from the unit: ______ Its source: ______
+National Archives, public domain. Short extracts with explanations from days 127 and 128.
 
-Sources to pick from: the Declaration's consent line, an article of the Constitution, the speech clause, a New Jersey rule, a symbol caption.
+Petition, January 1777. Our description of a handwritten copy, Massachusetts Historical Society.
+Prince Hall and seven other Black men asked Massachusetts lawmakers for freedom.
+They argued that all people have a natural right to freedom.
+People were still held in slavery.
 
-Item: [[s06-P133a]]
+## Together: compare speakers, promise and practice
 
-## The petition, in words (teacher says; never read aloud as a quote)
+Describe the petition in your own words. Each child marks the speakers, promise and gap. Check for a request mistaken for a result. Reread and try again if needed.
 
-In January 1777 a group of Black men in Massachusetts sent a petition to the Council and House. Prince Hall and seven other Black men signed it. They said all people have a natural right to freedom. We have a handwritten copy, so the words we have come through that copy. Ask: what was the promise, and what was the practice?
+## On your own: evidence list and closing claim
 
-## Closing claim (student page)
-
-Frame: I think consent means ___ because the ___ shows ___ and the ___ shows ___.
-
-Last line: name a gap between a promise and what happened.
-
-Item: [[s06-P133b]]
+Use the student page for [[s06-P133a]] and [[s06-P133b]]. Choose one detail from each founding document. Underline both and explain each. Check the claim against the petition.
 
 ## Hear another
 

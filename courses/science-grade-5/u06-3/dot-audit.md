@@ -17,7 +17,7 @@ Recorded value and unit: ______ Axis step: ______
 
 One matching mark or discrepancy: ______________________________
 
-Separate fault locator: ________________________________________
+On your own, separate fault locator: ________________________________________
 
 Inspect one mark at a time. Keep original values and missing evidence.
 The teacher retains the full plot; this is not a replacement-graph task.

@@ -7,7 +7,20 @@ credit: ours
 ---
 # Days 76 and 77 check cards (teacher only, unseen until the day)
 
-Say each time: "These cards are made up for practice." Print "invented for practice" in small letters at the foot of every card. Plain black line drawings, no shading. Keep the cards covered; collect every card after each child. Day 76 uses the first set (children 1 to 15 of the hearing order), day 77 the second set (children 16 to 30). Each child reads one of three passages by rotation: children 1, 4, 7, 10, 13 read prose; 2, 5, 8, 11, 14 read the poem; 3, 6, 9, 12, 15 read the information. Every word below a child decodes uses only taught patterns (short vowels, sh, th, ch, wh, ck, qu, plural -s and -es, -ed, -ing, -er, -est, doubled finals, ou, final and starting clusters) and the mapped words the, a, is, has, this, look, like, and, said, see, says. No silent-e word.
+These checks are invented for practice. Keep this master and the key private. Copy only the titles, passages and word lists onto separate large cards. Sketch each picture from its description. Use a new line at each slash. Cover all but the current card. Seat the reader out of earshot. Put the cards away before the next turn. Supply no picture cues for the word lists.
+
+Use places 1 to 15 on day 76 and 16 to 30 on day 77. Within each half, repeat prose, poem, information five times. Three successive sets of five take the oral turns. Cycle first, middle and last in each group, starting again at first for seat four. Every child has one turn for sounds, one for dictation and one reading appointment across the two days. Give the second day's topic tasks to all thirty.
+
+### Hearing order list and course record
+
+Make thirty copies of this strip or rule thirty rows on paper. Write the date, place and name privately. Use 2 for shown, 1 for shown with help and 0 for not yet seen after an attempt. Leave missing evidence blank. Add the error letter from the key. Keep the strip with the unit record.
+
+- Name ____ Place ____ Day ____ Passage ____ Support ____
+- Reading in order: a ____ b ____ d ____ c ____ e ____ f ____ g ____
+- Sounds: h ____ i ____ j ____ k ____ Dictation: l ____ m ____ n ____
+- Topic day 77: a ___ b ___ c ___ d ___ n ___ e ___ f ___ g ___ h ___ i ___ j ___ k ___ l ___ m ___
+- Prior evidence and dates ____ Missing ____ Error ____ Move ____
+- Day 78 card ____ Retry ____ Help ____ Next step ____
 
 ## Day 76 reading passages
 
@@ -27,12 +40,12 @@ Say each time: "These cards are made up for practice." Print "invented for pract
 
 - Long or short vowel, children hold up the long card or the short card: tab, cake, fig, soap, wasp.
 - Blend and say, one word to each child: blimp, brisk, snack, flock, grub.
-- Say the sound asked: the first sound of chip; the middle sound of drum; the last sound of plug (the three words go round the group).
+- Say the sound asked: the first sound of chip; the middle sound of drum; the last sound of plug (repeat the first two for seats four and five).
 - Say each sound in the word with a finger tap: frisk (five sounds).
 
-## Day 76 dictation (whole class, twice each)
+## Day 76 dictation (today's fifteen, twice each)
 
-plug; this; skunk. For skunk, say "Spell it the way it sounds." Print, never copy, from the board.
+plug; this; skunk. For skunk, say "Spell it the way it sounds." Keep spellings hidden.
 
 ## Day 77 reading passages
 
@@ -46,7 +59,7 @@ plug; this; skunk. For skunk, say "Spell it the way it sounds." Print, never cop
 
 - Digraph and short-vowel words: shrub, flash, crush, smash, snub.
 - Words with endings: tucked, chomping, jabs, quicker, thickest.
-- Mapped words: the, a, is, has, this, look, like, and, said, see.
+- Mapped words: see, said, and, like, look, this, has, is, a, the.
 
 ## Day 77 oral sounds (three groups of five)
 
@@ -55,18 +68,18 @@ plug; this; skunk. For skunk, say "Spell it the way it sounds." Print, never cop
 - Say the sound asked: the first sound of shop; the middle sound of crab; the last sound of fish.
 - Say each sound in the word with a finger tap: scalp (five sounds).
 
-## Day 77 dictation (whole class, twice each)
+## Day 77 dictation (today's fifteen, twice each)
 
 flush; look; stunt. For stunt, say "Spell it the way it sounds."
 
 ## Day 77 topic cards (whole class)
 
-**Information read aloud once, "Pliers".** "Pliers are a tool. Pliers have two long handles and two short jaws. You squeeze the handles, and the jaws grip. Pliers can hold a nail still. Pliers can pull a bent wire straight. A person uses pliers to hold small things that fingers cannot hold well." Picture: pliers pulling a bent wire straight, handles and jaws labeled with one-word labels. The picture also shows a small red dot on one handle that the words never mention.
+**Information read aloud once, "Pliers".** "Pliers are a tool. Pliers have two long handles and two short jaws. You squeeze the handles, and the jaws grip. Pliers can hold a nail still. Pliers can pull a bent wire straight. A person uses pliers to hold small things that fingers cannot hold well." Picture: pliers pulling a bent wire straight, handles and jaws labeled. The picture also shows a small solid dot on one handle that the words never mention.
 
-**Story read aloud once, "Tavi's Pedal", told by Tavi.** Page 1: "I am Tavi. My bicycle has a squeaky pedal. Squeak, squeak, squeak! I feel cross. It is a sunny morning in my yard." Page 2: "My uncle Anan walks over. He has a small tin of grease. "A squeaky part needs grease," says Uncle Anan. I dab grease on the pedal. I spin it. The squeak is gone." Page 3: "I smile. "Now I know," I say. "A squeaky part needs grease."" Pictures: page 1 Tavi frowning, hands over ears, bicycle on its side; page 2 Uncle Anan holding a small tin; page 3 Tavi smiling on the bicycle.
+**Story read aloud once, "Tavi's Pedal", told by Tavi.** Page 1: "I am Tavi. My bicycle has a squeaky pedal. Squeak, squeak, squeak! I feel cross. It is a sunny morning in my yard." Page 2: "My uncle Anan walks over. He has a small tin of grease. "A squeaky part needs grease," says Uncle Anan. I dab grease on the pedal. I spin it. The squeak is gone." Page 3: "I smile. "Now I know," I say. "A squeaky part needs grease."" Pictures: page 1 Tavi frowning, hands over ears, bicycle on its side; page 2 Uncle Anan holding a small tin, then the pedal spinning quietly; page 3 Tavi smiling on the bicycle.
 
 **Writing card, "Tongs".** A picture of kitchen tongs lifting a corn cob out of a pot, with the word "tongs" printed once. The child writes or draws and labels, or tells a scribe, a short piece about tongs: the tool, two facts, a closing.
 
 ## Notes for the teacher
 
-The child gets the card face down, turns it, and the clock starts at the first ask. The pliers picture carries the small red dot on purpose: a picture fact the words never say. Tavi tells the whole story; Uncle Anan speaks only inside quotation marks.
+Use picture sheet 77. Show only the pliers first. Cover the event row during the story. Sketch and show the scenes in reading order, then uncover the mixed row for numbering. Show the smile only with the last page. Read the opening for the teller and the uncle's line with its speech tag for the speaker. Let the child point out speech marks on that line. Reveal the tongs only for writing. Keep each child's question, picture marks, short answers and piece together. Give no model question.

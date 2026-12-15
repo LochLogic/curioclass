@@ -7,35 +7,50 @@ credit: ours
 ---
 # Exit cards, days 85 to 87
 
-Every card prints "invented for practice" in small letters. Reserved: print each only on the exit of its day. One judged paper row on each quarter page; the other asks are spoken and heard from the rotating six. The teacher reads every ask aloud, one at a time. Exit and check cards are first seen at the child's own turn. Each of the six makes their own mark on the card at the start of their turn, before the spoken ask, so the spoken ask never gives away the mark. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Print only the current card for each child. For day 86, draw a log and a chair above the matching labels before copying. Read the stem aloud. Hold follow-ups until every first response has been recorded.
 
-## Day 85 exit card: Fennel Valley
+## Day 85
 
-**Picture:** a small map of Fennel Valley with a key box: a row of dashes is a river; a wavy line is a road; a triangle is a town. The map shows a row of dashes, a wavy line and two triangles.
-**Mark:** Put a token on the river.
-**Spoken, the six one at a time, two asks:** "How did the key tell you?" Then: "Read the sticker on one fact in your land box. Say where the fact came from."
+Invented for practice. A map of Fennel Valley has a key: a row of dashes is a river; a wavy line is a road; a triangle is a town. Put a token on the river.
 
-## Day 86 exit card: chairs
+**Fennel Valley**
 
-**Caption:** "Workers use wood to make chairs."
-**Two pictures:** a log; a finished chair.
-**Mark:** Put a token on the resource.
-**Spoken, the six one at a time:** "Say what work the wood helps with."
+    /\      ~~~~~~~~~~~~~~
+         - - - - - - - -
+                    /\
 
-## Day 87 exit card: stories
+Key:  - - - river     ~~~ road     /\ town
 
-**Caption:** "Some neighbors meet to tell stories."
-**School card:** "Our class hears a story at the rug each Friday."
-**Mark:** Finish the line: There, ___; here, our class ___.
-**Spoken, the six one at a time:** "Say what we can say about the people there."
+## Day 86
+
+Invented for practice. A caption says: Workers use wood to make chairs. Two pictures: a log; a finished chair. Put a token on the resource.
+
+Log                  |                  Chair
+
+## Day 87
+
+Invented for practice. A caption says: Some neighbors meet to tell stories. A card from our school says: Our class hears a story at the rug each Friday. Finish the line: There, ___; here, our class ___.
+
+There, ____________________________
+
+Here, our class ____________________________
 
 <!-- TEACHER-ONLY BLOCK: begins -->
 
-## TEACHER ONLY: key
+## Read aloud separately
 
-Day 85: the row of dashes; the wavy line is G. Spoken one: the child says the key tells a row of dashes is a river, pointing to the key box and then the dashes; "a river is always wavy" is G. Spoken two: a source sticker with the page name and Curio Class; "I just wrote it" is H. A report of animals only is C (not marked on this card).
-Day 86: the log; the chair is I. Spoken: making chairs; "the chair is the resource" is I.
-Day 87: there, some neighbors meet to tell stories (some, not everyone); here, our class hears a story at the rug each Friday; everyone is E. Spoken: some neighbors meet to tell stories, and we cannot say everyone does; "everyone there tells stories" is E.
-Marking scale: shown, shown with help, not yet seen.
+**Day 85 after the first response.**
+
+Say how the key told you where the river is.
+
+Read the sticker on one fact in your land box. Say where the fact came from.
+
+**Day 86 after the first response.**
+
+Say what work the wood helps with.
+
+**Day 87 after the first response.**
+
+Say what we can say about the people there.
 
 <!-- TEACHER-ONLY BLOCK: ends -->

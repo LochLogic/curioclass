@@ -83,6 +83,9 @@ Child: ____________________    Actual papers located: ____________________
 
 Fact strategy by component: ____________________
 Access support: ____________________  Mathematical help: ____________________
+Warm-up mark and retry: ______   Together mark and response: ______
+Next group, sign and part: ______   Individual correction: ______
+Day 146 exit route: ______   Words heard: ______   Pending: ______
 Optional exit observation: day ______ item ______ child heard ______ exact response ______
 MP.8 unscored explanation, actual words: ____________________
 Unit 7 priority route: ______ observed component ______ feedback ______ revision 142 ______ judgment ______
@@ -92,7 +95,7 @@ Books: collect 140, revise 141; new teen work 141 revises 142. Stories: collect 
 
 ## Pending geometry language roster
 
-Assign only actual first-unmet E/F language components. Six 45-second turns plus thirty seconds reset fit five minutes. On day 136 those turns sit inside the ten-minute transfer; days 137 to 140 use Counting centers. All other children continue independent known work. No second component is implied.
+Assign only actual first-unmet E/F language components. Six 45-second turns plus thirty seconds reset fit five minutes. On day 136 those turns sit inside the ten-minute transfer; days 137 to 140 use five minutes during On your own. All other children continue independent known work. No second component is implied.
 
 | Day | Six actual names, route and exact words | Written feedback date | Revision 142 and help | Later judgment |
 |---|---|---|---|---|

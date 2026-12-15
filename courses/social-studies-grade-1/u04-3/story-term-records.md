@@ -22,7 +22,7 @@ Record card (read aloud twice), three pictures:
 2. Rosa asks the group, with a hand raised to the room. Read: "Rosa asked the group for ideas once."
 3. A reading-corner sign, still blank, with a paintbrush lying dry. Read: "The reading-corner sign was not painted. The record does not say why."
 
-Deed cards (three, one for each picture) for the children to point to, draw and use in the frame. Each child chooses re-elect or choose again, points to a deed card, draws it and fills the frame by pointing. The teacher takes dictation from the rotating six.
+Deed cards (three, one for each picture) for the children to point to, draw and use in the frame. Each child chooses re-elect or choose again, points to a deed card and uses the page to show the judgment. First scan each deed card held up and recheck missed details. Then each child records a choice, deed and closing alone, with private dictation as needed. Partners check the link. Write individual feedback for revision on day 39.
 
 ## Words with pictures
 

@@ -9,6 +9,12 @@ credit: ours
 
 Teacher only. Keep apart from the child cards (cards-exits-85-87.md); never hand to children. Marking scale: shown, shown with help, not yet seen.
 
+Record every visible answer before the next prompt. Credit only evidence the child shows.
+
+- **Day 85.** Scan river choices on the map. Each child traces from key to symbol while explaining, then reads a sticker and holds it beside the source. Scan each round.
+- **Day 86.** Scan tokens before naming wood. Everyone names and mimes the work while pointing to the finished object.
+- **Day 87.** Collect both parts from every child. Scan the word each indicates while saying what the record supports. Do not rank either practice.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 85

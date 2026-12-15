@@ -16,7 +16,7 @@ Native nations are living communities with their own names and governments.
 Children compare evidence, then revise a school or town proposal.
 No spending, public contact or personal family story is required.
 A proposal may remain in class.
-Public speaking is optional; written or dictated work is welcome.
+Children show their own work on paper. They can dictate it. Public speaking is optional.
 We use no frightening disaster images or reenactments.
 Ask your child which source supports a classroom claim, if you wish.
 Contact the teacher privately about an equivalent paper task or leaving out sensitive material.
@@ -31,8 +31,8 @@ Las naciones indígenas siguen vivas y tienen nombres y gobiernos propios.
 El alumnado comparará pruebas y revisará una propuesta escolar o municipal.
 No se requieren gastos, contacto público ni historias personales de la familia.
 La propuesta puede quedarse en clase.
-Hablar en público es opcional; se acepta trabajo escrito o dictado.
-No usaremos imagenes alarmantes ni representaciones de desastres.
+Cada estudiante muestra su trabajo por escrito o lo dicta. Hablar en público es opcional.
+No usaremos imágenes alarmantes ni representaciones de desastres.
 Si desea, pregunte qué fuente apoya una idea de clase.
 Contacte al docente en privado sobre una tarea equivalente o la omisión de material sensible.
 Estudiantes de 18 años o más reciben esta nota y deciden por sí mismos.

@@ -9,6 +9,12 @@ credit: ours
 
 Teacher only. Keep apart from the child cards (cards-exits-82-84.md); never hand to children. Marking scale: shown, shown with help, not yet seen.
 
+Record every visible answer before the next prompt. Credit only evidence the child shows.
+
+- **Day 82.** Each child says a hope and shows the detail in their drawing. Never ask why they chose the country.
+- **Day 83.** Scan every token before naming water. Every child says why and mimes a use that meets a need.
+- **Day 84.** After all choose, scan two separate points from each child, first to the credit and then to a useful feature.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 82

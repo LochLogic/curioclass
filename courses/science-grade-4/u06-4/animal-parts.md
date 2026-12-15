@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.4
 version: draft, not yet taught
 credit: ours
+teacher_note: present one part or resource route at a time. General function facts: U6-structures, U6-heart, U6-lungs and U6-goat-digestion. Use separate organ symbols, not a generic body outline pretending to verify species anatomy. No complete goat, bird F, fox or sea-otter argument in practice.
 ---
 
 # Separate animal parts and jobs
@@ -23,9 +24,10 @@ Source-backed generic model, not a particular animal's anatomical layout.
 
 Day 109: [[s06-P109]]
 
-Part: ______ Job: ______ One interacting part: ______
+Add a job and an interacting part for each letter.
 
-Teacher: present one part or resource route at a time.
-General function facts: U6-structures, U6-heart, U6-lungs and U6-goat-digestion.
-Use separate organ symbols, not a generic body outline pretending to verify species anatomy.
-No complete goat, bird F, fox or sea-otter argument in practice.
+A: ______ / ______   B: ______ / ______
+
+C: ______ / ______   D: ______ / ______
+
+E: ______ / ______   F: ______ / ______

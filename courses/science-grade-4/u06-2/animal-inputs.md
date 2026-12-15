@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 6.2
 version: draft, not yet taught
 credit: ours
+teacher_note: read one card at a time. Scan every raised label. Reread the receiving part before a retry. U6-owl and U6-snake supply facts. No live animals, graphic scenes or two-record revision in practice.
 ---
 
 # Two incoming-information cards
@@ -31,5 +32,3 @@ Receiving part: ______ Incoming information: ______
 ________________________________________________________________
 
 ________________________________________________________________
-Teacher: read one card at a time. U6-owl and U6-snake supply facts.
-No live animals, graphic scenes or two-record revision in practice.

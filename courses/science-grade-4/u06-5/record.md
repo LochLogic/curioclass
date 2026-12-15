@@ -8,11 +8,11 @@ credit: ours
 
 # Section 6.5 formative record
 
-Teacher only. One formative scale: shown, shown with help, not yet seen.
+Teacher only. Use the day 113 seeing ticket and the assigned day 117 link. Follow-up holds the next contrast or course handoff. One formative scale: shown, shown with help, not yet seen.
 
 Day 94 and first ideas on 104 receive descriptive notes, without correctness marks. Day 114 is uncollected and unrecorded. Record the date and error letter beside feedback, not as a second scale. Use a separate assessment component record for 115/116.
 
-| Name | 113 | 117 | Heard day | Feedback/return |
+| Name | 113 | 117 | Follow-up | Feedback/return |
 |---|---|---|---|---|
 | __________________ | ____ | ____ | ____ | ____ |
 | __________________ | ____ | ____ | ____ | ____ |

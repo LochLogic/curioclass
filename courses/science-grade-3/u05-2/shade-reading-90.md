@@ -8,7 +8,7 @@ credit: ours
 
 # Shade on a small stream (day 90)
 
-Read aloud by the teacher, then reread by pairs. No sentence is over 15 words.
+Invented for practice. Listen once, then reread with a partner.
 
 A small stream runs through a wood. In summer, tall trees shade the water. The water stays cool.
 

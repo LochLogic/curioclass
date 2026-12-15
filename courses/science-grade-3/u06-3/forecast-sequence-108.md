@@ -8,7 +8,7 @@ credit: ours
 
 # Forecast and change pictures (day 108)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Used with children who missed the retrieval, in a small group.
+Invented for practice. Review the order together before hearing the warning.
 
 ## A forecast-to-action picture sequence
 

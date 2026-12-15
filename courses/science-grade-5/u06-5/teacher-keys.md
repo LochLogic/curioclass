@@ -12,6 +12,14 @@ audience: teacher
 
 Teacher only. This appendix belongs with the section opener. Keep it separate from student copies. Read the matching question on the day page or held card before using its key. Original question wording and answers are ours; sources.csv and attributed cards retain factual provenance and excerpt rights. Equivalent supported answers count. Record language assistance separately from science understanding.
 
+## Checks and collection
+
+- 112. Together, check every wetland locator. Revisit the heading and check the storage route.
+- 113. Together, scan each source locator before consensus. Retrace disputed arrows and check again. Reveal the footbridge graph with the ticket.
+- 114. Together, scan each timing label. Point back to the time strips and recheck the differing condition. Source explanation in the Exit box first, then the comparison ticket.
+
+Check every individual ticket and Exit box. Optional reports supply talk notes only.
+
 ## s06-X112
 
 Key: Removing leaves before runoff reaches drain can reduce large material entering pipe. Every swept-model trial carries fewer pieces. Model counts are not community measurements; tiny material and drinking safety are untested.
