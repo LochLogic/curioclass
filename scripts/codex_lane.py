@@ -112,6 +112,9 @@ CLEARED = ROOT / 'data' / 'lanes' / 'cleared.txt'   # keys the cloud lead clears
 # has begun the days of R2_UNITS units under this kit; a non-core lane stops once it has written PROOF_UNITS unit(s), its
 # subject's proof. The lane waits on r2:<lane> or proof:<lane> until that key is in data/lanes/cleared.txt on main.
 CORE_LANES = {'math', 'science', 'social-studies', 'ela'}
+# ELA 3-5 section plans cite the skills content (kit/skills-content.txt: skills-sequence.csv, fluency and cold-read
+# passages); a course's SEC jobs wait until its content job has passed its read and the lead clears skills:<course>.
+SKILLS_FIRST = {'english-language-arts-grade-%d' % g for g in (3, 4, 5)}
 R2_UNITS = int(os.environ.get('CURIO_R2_UNITS', '2'))
 PROOF_UNITS = int(os.environ.get('CURIO_PROOF_UNITS', '1'))
 DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-studies-grade-4',
@@ -754,6 +757,10 @@ class Lane:
                 if course in DAYS_ONLY and (kind in PLAN_KINDS or (kind == 'LEAD' and step['detail'].startswith(
                         ('after plan fix', 'BUILD section skeletons', 'MERGE texts')))):
                     continue
+                if kind == 'SEC' and course in SKILLS_FIRST and not self.wait_for_lead(
+                        'skills:%s' % course, 'the skills block content for %s (docs/pipeline/kit/skills-content.txt) has '
+                        'not passed its read; its section plans wait for it' % course):
+                    return
                 if kind in ('DATA', 'DAY') and not self.reassess_wait(course, step):
                     return
                 if kind == 'LEAD' and step['detail'].startswith('subject close'):
