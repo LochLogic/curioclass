@@ -8,7 +8,7 @@ credit: ours
 
 # Day 10 retry packet
 
-A fresh unscored retry, printed only on day 10. Read one step at a time. Print "invented for practice" on each page.
+A fresh unscored retry, printed only on day 10. Every child uses the first box of the half slip for states and the second for the model. Read the last step at the exit. All show their evidence together. Print "invented for practice" on each page.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names.
 
@@ -26,4 +26,4 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## Steps
 
-**Read:** Step 1: "Mark the water places and say whether each is liquid or solid." Step 2: "Draw a model of the same ridge, hollow and lower stream, with a key." Step 3: "Say why the stream is where it is, with the words: I know the stream is low because."
+**Read:** Step 1. "Look at the new packet. Mark each water place liquid or solid." Step 2. "Draw a model of the ridge, hollow and lower stream, with a key." Step 3. "How do you know the stream is low? Finish: I know the stream is low because ___."
