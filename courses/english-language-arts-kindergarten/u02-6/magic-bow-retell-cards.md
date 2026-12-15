@@ -11,10 +11,10 @@ Four picture cards for a pair, hand-drawn on index cards from the pictures of Th
 
 ## The cards, in order
 
-1. The little old woman sits in her doorway; the bow rests on her knees.
-2. People walk up the path to borrow the bow; she is happy to share.
-3. The empty stool: the bow is gone, and the people stand with their heads down.
-4. The woman speaks to the group: it was never the bow; they learned because they tried. People go home and keep trying.
+1. The wish: people walk up the path to borrow the bow, each with a wish to learn something new (a tree to climb, a drum, a book); the bow rests on the stool.
+2. The missing bow: the empty stool, and the people stand with their heads down.
+3. The explanation: the woman speaks to the group: it was never the bow; they learned because they tried.
+4. Trying again: the people go home and keep trying, and help each other.
 
 ## How to use them
 
@@ -22,4 +22,4 @@ Day 57. The teacher rereads the story whole, then pairs shuffle the four cards, 
 
 ## Key (teacher)
 
-A good retell has the beginning (a woman with a bow that helps people learn), the change (someone took it and the people were sad), and the ending (she says it was never the bow; they keep trying), in that order. Telling only the sad part leaves out events (AV); swapping the cards is out of order (J).
+A good retell has the beginning (people borrow the bow to learn something new), the change (someone took it and the people were sad), and the ending (she says it was never the bow; they keep trying), in that order. Telling only the sad part leaves out events (AV); swapping the cards is out of order (J).
