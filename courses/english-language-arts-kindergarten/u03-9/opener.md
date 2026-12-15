@@ -13,7 +13,14 @@ Days 115 to 118 close the tree inquiry. Day 115 rehearses what the collage teach
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading or rehearsal, the talk and a five-minute exit, after which six children, a rotating group named on the record sheet, are heard saying why. Day 116 runs the share: six tables of five, one child speaking at a time, while the teacher hears the speaking child at each table once. A child outside the heard group is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered. On 110, 111, 112, 113, 115 and 116 use five new private F1 turns of three minutes. Allow two minutes to read Ben in the Hut alone and locate the mud sentence. Allow half a minute each for spelling bed and sun as a pair and comparing pen with pin. Cover all materials between turns.
+
+- Day 115. Topic uses try it on the signal. Foundations uses try it on the signal.
+- Day 116. Topic uses try it on the signal. Foundations uses try it on the signal.
+- Day 117. Topic uses boards. Foundations uses try it on the signal.
+- Day 118. Topic uses cards. Foundations uses try it on the signal.
+
+Rehearse on 115. On 116 move to each of six tables for five one-minute presentations. Allow a minute for moves. Use the same private pointing check for every child after sharing. Keep caption ideas for the closing chart.
 
 ## The ideas, at an adult's level
 

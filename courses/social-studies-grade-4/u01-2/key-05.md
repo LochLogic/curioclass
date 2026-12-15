@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Check every ruler start and bar count before judging agreement. Realign at zero and check again.
+
+**Exit ticket.** Give everyone the full-size diagram and half slip. Collect both after independent measurement.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 5

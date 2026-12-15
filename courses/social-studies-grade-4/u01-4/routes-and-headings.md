@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.4
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Route C follows 15N. Do not repair swapped headings in practice; that response shape stays held for day 16.
+teacher_note: Display the diagram only. Scan raised pages after A and again after B. Leave tracing to children. Keep C for individual practice.
 ---
 # Routes and heading matches
 

@@ -10,4 +10,4 @@ credit: ours
 
 Not for children. Keep it with the day's teacher page.
 
-The table supports "the far turns have been a little smaller." It does not support "exactly the same mark forever."
+The table supports "the far turns have been a little smaller." It does not support "exactly the same mark forever." Check both partners' pages for the limit of four observations.

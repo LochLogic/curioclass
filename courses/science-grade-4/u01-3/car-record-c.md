@@ -22,4 +22,6 @@ Approach speeds looked different. Listeners stayed in the same place.
 | S3 | slower | slows, keeps moving | moves a little | quiet |
 | F3 | faster | slows, keeps moving | moves farther | louder |
 
+Read one event at a time. Keep your own log in order.
+
 These are invented observations, separate from classroom measurements.
