@@ -356,3 +356,9 @@ from_day,to_day,what,where,minutes,error,note
 126,127,s08-R126G,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
 126,127,s08-R126F,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
 126,127,s08-R126H,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+113,114,s08-P113,Return,0,,Return with the private cue. Share the existing priority block.
+113,114,s08-P113w,Return,0,,Return with the private cue. Share the existing priority block.
+114,115,s08-P114,Return,0,,Return with the private cue. Share the existing priority block.
+118,119,s08-P118,Return,0,,Return with the private cue. Share the existing priority block.
+119,120,s08-P119,Return,0,,Return with the private cue. Share the existing priority block.
+120,121,s08-P120,Return,0,,Return with the private cue. Share the existing priority block.
