@@ -18,3 +18,9 @@ EK-ALG-ML-02,feature,recognize,Identify what each group shares,2,2.1
 EK-ALG-ML-02,place,recognize,Apply the feature to another card,2,2.1
 EK-SYS-SE-12,sort,differentiate,Sample unit 1 contact privacy,2,2.1
 EK-SYS-IM-13,action,identify,Sample unit 1 turn taking,2,2.1
+EK-PRO-VD-05,meaning,identify,Read a sign or gesture in context,3,3.1
+EK-PRO-VD-05,action,identify,Connect the message to an action,3,3.1
+EK-PRO-PD-04,route,create,Order commands for a goal and demonstrate their effect,3,3.1
+EK-PRO-RD-06,steps,describe,Show each successive action or position,3,3.1
+EK-PRO-RD-06,finish,describe,Show the final position,3,3.1
+EK-PRO-TR-07,first,identify,Find the first departure from the plan,3,3.1

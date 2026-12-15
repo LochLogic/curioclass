@@ -76,3 +76,45 @@ from_day,to_day,what,where,minutes,error,note
 12,13,s02-E4a,repair and retry,0,I,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
 12,13,s02-E4b,repair and retry,0,J,"After interviews, four groups share six minutes of repair, eight for missed picture rows and three for missed names. Leave unheard speech blank."
 10,11,pattern retry,own,1,M,Flagged group checks outsider and size claim again.
+14,15,s03-X14a,own,5,F,"Signal replay 3, nose 2."
+14,15,s03-X14b,own,0,I,"Signal replay 3, nose 2."
+15,16,s03-X15a,own,5,A,"Band 2, pivot 3."
+15,16,s03-X15b,own,0,D,"Band 2, pivot 3."
+16,17,s03-X16a,own,5,A,"Band 2, pivot 3."
+16,17,s03-X16b,own,0,D,"Band 2, pivot 3."
+17,18,s03-X17a,own,5,C,"Retell 2, pivot 3."
+17,18,s03-X17b,own,0,D,"Retell 2, pivot 3."
+17,18,s03-X17c,own,0,D,"Retell 2, pivot 3."
+17,18,s03-X17d,own,0,D,"Retell 2, pivot 3."
+17,18,s03-X17e,own,0,D,"Retell 2, pivot 3."
+18,19,s03-X18a,own,5,E,Compare facing at the fork.
+18,19,s03-X18b,own,0,E,Compare facing at the fork.
+19,20,s03-X19a,own,5,I,"Last card 2, nearer goal 3."
+19,20,s03-X19b,own,0,J,"Last card 2, nearer goal 3."
+19,20,s03-X19c,own,0,J,"Last card 2, nearer goal 3."
+19,20,s03-X19d,own,0,H,"Last card 2, nearer goal 3."
+20,22,s03-X20a,repair,6,A,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20b,repair,0,C,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20c,repair,0,D,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20d,repair,0,E,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20e,repair,0,E,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+20,22,s03-X20f,repair,0,H,"After all interviews, parallel panels shared with assessment. Wide lane across three rotations."
+21,22,s03-E1a,repair,0,A,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E1b,repair,0,C,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E2c,repair,0,D,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E2d,repair,0,C,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E2e,repair,0,C,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E2f,repair,0,D,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E3g,repair,0,E,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E4h,repair,0,F,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E4i,repair,0,G,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+21,22,s03-E4j,repair,0,F,Hear table four seats 3 to 6 and table five in finish private turns before feedback. Parallel repair shared with day 20.
+22,23,s03-P22-Xa,own,2,B,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xb,own,0,C,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xc,own,0,D,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xd,own,0,C,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xe,own,0,D,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xf,own,0,E,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xg,own,0,K,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xh,own,0,K,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."
+22,23,s03-P22-Xi,own,0,K,"Return privately together. Flagged cues use day 23 picture choices in parallel. Hear up to two explanations, leave unresolved readings open."

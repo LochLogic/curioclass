@@ -55,3 +55,24 @@ texture tray,10,10,unit folder,student,Clean large blunt flat and corrugated car
 check folder,12,12 13,unit folder,student,"Fresh packet, covers and crayons. Keep private through last interview.",no
 midyear key,12,12 13,unit folder,room,courses/computer-science-kindergarten/u02-1/key-midyear.md Adult use only.,no
 retry pictures,13,13,unit folder,student,"Day 13 sides on separate sheets. Mask later rows. Add scrap covers, practice sketches and a crayon.",no
+robot kit,14,14 15 16 17 18 19 20 21 22,private unit folder,student,"Large precut faces, star, arrows, direction band, privacy folder, blank covers, scrap and crayons. Adult handles tape. See commands.md and grid.md. Restrict day 21 bank.",no
+path record,14,14 15 16 17 18 19 20 21 22,private unit folder,room,Adult only. Use record.md and the matching key-paths sheet each day. Day 21 uses key-paths.md. Other keys end in the day number.,no
+dance review,14,14 18,private unit folder,student,Fresh knee pat and clap from u02-1/dance.md plus maker.md.,no
+shape review,16,16,private unit folder,student,Fresh u02-1/shapes.md with size pairs and outline labels.,no
+rule review,16,16 20,private unit folder,student,Fresh u01-1/strip.md. On day 20 add puppet.md with blank label.,no
+signal pairs,14,14 15 22,private unit folder,student,signals.md and actions.md. Cut apart. Keep assessment scenes separate.,no
+bend trails,15,15 16 19 20 22,private unit folder,student,bend.md. Hide after use.,no
+block set,16,16 17 18 20,private unit folder,student,"blocks.md. Print extra sets for covering, comparisons and exchanges.",no
+fork trail,18,18 19 22,private unit folder,student,fork.md and loose blocks. Blank mat for the independent run.,no
+change picture,19,19 20,private unit folder,student,change.md. Save separate drawings each day for feedback.,no
+lane strip,20,20 22,private unit folder,student,lane.md with a second strip for changes.,no
+repair tabs,22,22,private unit folder,student,repair.md. Fold to expose first flagged panel.,no
+quiet tent,14,14,private unit folder,student,check14.md Hold for check only. Teacher only key-paths14.md.,no
+single print,15,15,private unit folder,student,check15.md Hold for check only. Teacher only key-paths15.md.,no
+look back,16,16,private unit folder,student,check16.md Hold for check only. Teacher only key-paths16.md.,no
+folded windows,17,17,private unit folder,student,check17.md and windows.md with two covers. Hold for check only. Teacher only key-paths17.md.,no
+side tracks,18,18,private unit folder,student,check18.md Hold for check only. Teacher only key-paths18.md.,no
+long bridge,19,19,private unit folder,student,check19.md Hold for check only. Teacher only key-paths19.md.,no
+tower star,20,20,private unit folder,student,check20.md and copy.md folded shut. Hold for check only. Teacher only key-paths20.md.,no
+assessment packet,21,21 22,private unit folder,student,"check21.md plus squares.md, wrong.md and cues.md. Keep intact for turns. Hold for check only. Teacher only key-paths.md.",no
+retry panels,22,22,private unit folder,student,"check22.md plus snapshots.md, pivots.md and hall.md. Hold for check only. Teacher only key-paths22.md.",no

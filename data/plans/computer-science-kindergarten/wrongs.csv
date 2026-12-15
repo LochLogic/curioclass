@@ -138,3 +138,48 @@ s02-P13-X12,Playing a round.,,,J,Check the pictured meaning before assigning a l
 s02-P13-X13,Globe.,,,K,Check the pictured meaning before assigning a letter. Record only this specific miss.
 s02-P13-X14,Taps during another turn.,,,L,Check the pictured meaning before assigning a letter. Record only this specific miss.
 s02-X13c,A picture.,,,C,Check the pictured meaning before assigning a letter. Record only this specific miss.
+s03-X14a,It is a long line.,,,F,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X14a,"Quiet time, so I keep talking.",,,G,Conflicts with the named message.
+s03-X14b,Go to the top of the page.,,,I,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X15a,Turn right.,,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X15b,Slides on the opening turn.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X16a,Right turn block.,,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X16b,Moves down while turning left.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17a,It ends up there.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17b,Steps up on the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17c,For a stationary pivot indicates the square above as the turn ends.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17d,"Adds a pivot with the step, moving on a turn.",,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X17e,Counts an extra square from stepping during the previous turn. Confirm in the run.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X18a,"Second, the first step.",,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X18b,Change the second card because the first move is wrong.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19a,Goes up the page.,,,I,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19b,Points to the unchanged finish as enough.,,,J,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19c,Leaves the old line unchanged.,,,J,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X19d,Walks to the new goal with the box empty.,,,H,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20a,"Forward, left turn, forward.",,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20b,At the star.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20c,Steps down during the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20d,Marks slot three after a wrong second turn.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20e,Changes the following step instead of the faulty turn.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-X20f,Adds an uncued step onto the goal.,,,H,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E1a,"Forward, right turn, forward.",,,A,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E1a,Left turn before the first step.,,,B,Turns too early.
+s03-E1b,It gets there.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2c,Middle on the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2d,Leaves the step blank and only circles the end.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2e,Leaves the step blank and only circles the end.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E2f,Circles the middle because the turn moved it there and ignores both steps.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E3g,Third card.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4h,An eight-sided shape.,,,F,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4i,"Time to listen, so I keep talking.",,,G,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4j,It is a curved line.,,,F,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xa,Turns before moving.,,,B,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xb,Only shows the finish.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xc,Steps left on the pivot.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xd,Only rings the finish.,,,C,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xe,Moves again for the prior pivot when ringing the stop.,,,D,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xf,Crosses out the last card.,,,E,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xg,Says walk but chooses to jump.,,,K,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xh,Says sit but chooses to clap.,,,K,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-P22-Xi,Says hang my coat but chooses to wave.,,,K,Use only for the stated contrast. Check the actual strip and count a linked error once.
+s03-E4h,"It means stop, so I walk straight through.",,,K,"Meaning clear, action conflicts."
