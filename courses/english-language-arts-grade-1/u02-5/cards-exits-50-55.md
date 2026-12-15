@@ -41,7 +41,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 ## Day 53
 
-Topic exit, 12 minutes. 30 private turns of 18 seconds, marks included. Read the two source strips aloud. Record the child’s exact sentences on the lines below them. Keep this record with the notebook.
+Topic exit, 15 minutes. 30 private turns of 28 seconds, marks included. Read the two source strips aloud. Record the child’s exact sentences on the lines below them. Keep this record with the notebook.
 
 **s02-X53** Made up for practice. Read two cards aloud: "In the morning, the sun comes up." "In the evening, the sun goes down." Say: "Answer our question, what does the sun do each day, in two complete sentences, one from each card."
 

@@ -21,7 +21,7 @@ Foundations exit, 5 minutes. After sentence dictation, say the missing word alou
 
 ## Day 40
 
-Topic exit, 16 minutes. 30 private turns of 26 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
+Topic exit, 21 minutes. 30 private turns of 38 seconds, marks included. Keep personal choices and ordered sets in place for collection. Read all stems before private turns.
 
 **s02-X40av2** Read the poem Sun's Day aloud once. Say: "Retell the whole poem: tell what the sun does first, next, then and at last."
 
