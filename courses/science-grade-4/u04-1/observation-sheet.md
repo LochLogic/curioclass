@@ -4,9 +4,12 @@ course: science-grade-4
 unit: 4.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 57. Show: mark the page. Check every response for visible feature, retrace the river for guesses.
 ---
 
 # Canyon observations
+
+[[s04-P57-slow]] _______________________________
 
 [[s04-P57-notice]]
 
@@ -25,8 +28,4 @@ _______________ might lead to _______________
 
 I am least sure about _______________________.
 
-[[s04-P57-slow]]
-
-________________________________________________________________
-
-________________________________________________________________
+[[s04-P57-questions]] __________________________

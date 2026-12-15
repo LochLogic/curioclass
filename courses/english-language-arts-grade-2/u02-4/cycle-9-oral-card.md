@@ -14,4 +14,6 @@ The day's rotating six read the card to you, two minutes each. On day 48 only th
 - **Cycle 9 patterns (doubling before a vowel suffix).** rubbing, stopped, bigger, running, sitting, dropping, hoping, riding
 - **A sentence.** The child was riding and stopped at the gate.
 
-Partner word card for day 52: rubbing, stopped, bigger, running, sitting, hoping, riding, hiding. Dictated words: making, stepped.
+Partner word card for day 52: rubbing, stopped, bigger, running, sitting, hoping, riding, hiding.
+
+Use the dated oral log. One teacher hears six children for two minutes each. On day 52 hear five during the reading record and one at the start of fresh response. Keep the five-day log. Everyone makes the fresh response. Meet the second group for eleven minutes to review the missed pattern. Keep these turns separate from the tickets.

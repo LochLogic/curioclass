@@ -12,9 +12,18 @@ Teacher only. Keep covered. Say "Invented for practice." Read the setup and the 
 
 Keep each original private. Ask all four questions before showing any feedback. Save the child’s words and each paper revision separately. Use the same mathematical evidence once, even when the error appears again in an explanation.
 
+## Guided practice
+
+During Together, scan every response before the next step. Replay a missed move with pieces, then check again.
+
+- Day 77. Check for a loop including both pairs.
+- Day 78. Check for plus for joining and minus for moving away.
+- Day 79. Check for six together and three left.
+- Day 80. Check for four moved and four still on the mat.
+
 ## s04-X77
 
-Show the two panels. Say "Use marks to help you tell your partner."
+Show the two panels. Say "Use marks to help you tell your partner. Show what your question is about."
 
 Read  
 Tell a story that asks how many boxes altogether.
@@ -74,7 +83,7 @@ Show how to work out this card.
 **Look for**  
 Ten first, two removed, eight remain.
 
-Every child retains paper marks; hear only roster six, one 45-second turn each. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
+Each child marks alone for two minutes after the one-minute reading. Share in 15 pairs for 45 seconds each way. Listen to one pair for talk only. Collect all papers in 30 seconds. Use paper/action evidence only for the components it shows. Unheard language is not yet seen; keep its follow-up pending.
 
 Shown: ten marks, two crossed, eight ringed.
 
@@ -256,7 +265,7 @@ Complete the supplied equation model.
 **Look for**  
 3 + 3 = 6; 6 = 3 + 3; 6 - 3 = 3; 3 = 6 - 3.
 
-Jointly repair already-supplied square group labels beside equations, using optional frame; never picture-to-many-equations matching.
+Repair supplied square group labels together beside equations, then check the work alone using an optional frame. Never picture-to-many-equations matching.
 
 Supplied practice record, unscored; mathematical help recorded separately from access.
 

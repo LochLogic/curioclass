@@ -376,3 +376,52 @@ s06-X48c,She needs to shout louder.,,,x,"answers with the thing the day rules ou
 s06-X48c,She needs a bigger lamp.,,,x,names a device before the problem is stated
 s06-X50c,Keep the distance the same.,,,x,"keeps the thing the trial must change, so it no longer tests distance; shown with help"
 s06-X50c,"Change both, it does not matter.",,,x,"changes two things, so a difference cannot be traced to the distance; shown with help"
+s01-P1-2,Points to the sunny spot.,,,x,confuses sunlight with shade
+s02-P10-3,Chooses the dry dark shelf.,,,x,Misses water or light.
+s02-P10-4,It needs the pot.,,,x,Names an object without a need.
+s02-P10-5,Make the tower pretty.,,,x,Misses the problem.
+s02-P18-5,Shows one finger.,,,x,Changes the agreed test.
+s03-P22-1,Draws only a stem.,,,x,Trace the blade and stem separately on the parts chart.
+s03-P22-2,Circles the clock alone.,,,x,"The clock tells when, without showing the changed twigs."
+s03-P22-3,Two fingers for unequal tips.,,,x,The heights of the tips show a difference.
+s03-P22-4,Draws equal tips from different bases.,,,x,Align the bases first. The pine has needles instead of broad lobed blades.
+s03-P23-1,Draws only different lengths.,,,x,Recover the shared shape on the chart.
+s03-P23-2,One finger for the same place.,,,x,The color matches but the position differs.
+s03-P23-3,Shows only matching ears and calls the dogs copies.,,,A,Look for the different positions of the white marks.
+s03-P24-1,Chooses the exact copies sentence.,,,A,A shared feature alone cannot establish exact copying.
+s03-P24-2,Sketches stripes on both and calls them copies.,,,A,Check each coat separately.
+s03-P24-3,Says the spots rule out a deer.,,,B,Compare ears or noses despite the spots.
+s03-P24-4,Says only that they look alike.,,,x,Name or point to the feature behind the claim.
+s03-P25-1,Says the different patches rule out a cat.,,,B,A difference does not erase the matching ears.
+s03-P25-2,Chooses MY2 on the left.,,,x,Reset both bases and compare tips.
+s03-P25-3,Shows only the young and leaves out the adults.,,,x,Check both pairs of the chosen kind before adding the other case.
+s05-P38-1,Traces backward from the later look.,,,x,Reverse order. Show the first look again.
+s05-P39-1,Signals the shut bag.,,,x,Trace the opening beside the closed bag.
+s05-P40-1,Says the book light needs another lamp.,,,B,Compare the glow at the edge with the light off and on.
+s05-P41-1,Says waiting with the case shut will show the sticker.,,,A,Contrast the change in the lid with elapsed time.
+s05-P42-1,Says the bike light needs another lamp.,,,B,Trace the glow with the drawer still shut.
+s05-P43-1,Says the toy appears after waiting in the shut chest.,,,A,Trace the change at the lid.
+s05-P43-2,Points to the ball as if it changed.,,,x,Trace the same ball from the same start.
+s05-P43-3,Points only to the starting mark.,,,x,Trace from start to each stop.
+s05-P43-4,Points to the uncovered toy.,,,x,Lay a card above the toy and trace the shade.
+s05-P44-1,Chooses the flashlight that moves for each piece.,,,E,Trace the taped position and switch only the piece.
+s05-P45-1,Points to the side screen as evidence of light passing through.,,,C,Compare the dark rear screen with the bright side screen.
+s05-P45-2,Shows seven for every group.,,,x,Count one group at a time.
+s07-P56-1,Signals the picture of a tree.,,,x,Revisit the pictured evidence and repeat the signal.
+s07-P56-2,Signals the tree in the wind.,,,x,Revisit the pictured evidence and repeat the signal.
+s07-P56-3,Says only animals can have young.,,,E,Use the matching repair in the section opener.
+s07-P56-4,Says the photograph lets us hear cheeping.,,,C,Use the matching repair in the section opener.
+s07-P57-1,Says only the adult did anything.,,,A,Use the matching repair in the section opener.
+s07-P58-1,Says the adult brings food to the young plant.,,,D,Use the matching repair in the section opener.
+s07-P58-2,Signals the photograph as proof of sound.,,,C,Use the matching repair in the section opener.
+s07-P59-2,Claims the picture proves a cheep.,,,C,Use the matching repair in the section opener.
+s07-P59-3,Says only the adult helps.,,,A,Use the matching repair in the section opener.
+s07-P59-4,Insists every young animal calls for food.,,,B,Use the matching repair in the section opener.
+c1-P37a,Leaves the moon over the shed.,,,B,Trace from the shed past the tree to the wall.
+c1-P37b,Shows roots eating soil.,,,D,Show water entering through the roots.
+c1-P37c,Marks only equal teeth and claims exact copies.,,,H,Both have teeth. Their widths differ.
+c1-P37d,Shows continuing sound from the still bell.,,,J,The bell is still and quiet.
+c2-P68a,Says waiting makes the mitten visible without light.,,,M,Light from the bike lamp reaches the mitten.
+c2-P68b,Draws clicks with no meaning and says the clicks are the message.,,,Q,Two soft clicks mean the book is ready.
+c2-P68c,Shows a grown plant feeding the young plant.,,,x,The grown plant makes seeds. A seed sprouts into a young plant.
+c2-P68d,Traces the dark ends instead.,,,x,Trace the white segment between sunrise and sunset on each. The winter one is shorter.

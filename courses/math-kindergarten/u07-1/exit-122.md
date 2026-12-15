@@ -5,7 +5,7 @@ unit: 7.1
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Say “One person puts both groups together. Your question is about the whole.” Save the child’s own solution privately until their question turn.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Each child whispers or signs a joining question and gestures its action and unknown on the sign. Scan every gesture before the solution. Record exact questions privately on the full roster. Never infer a question from the answer. Say “One person puts both groups together. Your question is about the whole.” Save solutions privately. Record 1 to 3 today, six daily on 123 to 126 and the last three on 127.
 exit: half
 ---
 # Day 122 picture slip

@@ -261,7 +261,7 @@ c1-S57b,Says only the river is water and leaves out the snow and the ice.,,,F,so
 c1-S57c,Says only what the map shows and that the caption adds nothing.,,,G,the second source is not used
 c1-H57a,"Says stayed changed, because the ice has a different shape from the snowball.",,,H,a different outline is taken for a change that stayed
 c1-H57b,"Says returned, because it cooled.",,,I,cooling is taken always to restore
-c1-H57c,"Says the friend is right, because the snowball came back.",,,I,cooling is taken always to restore
+c1-H57c,Answers yes because the snowball came back.,,,I,cooling is taken always to restore
 c1-H57c,Uses only the snowball record.,,,x,one record is used; shown with help
 c1-F58a,Touches only the card whose change looks biggest.,,,K,size is taken for speed
 c1-F58b,"Says none changed slowly, because the ridge looked the same every day.",,,J,looking the same is taken for not changing
@@ -305,7 +305,7 @@ c2-X76a,Touches new tubes.,,,N,a different whole is taken to need new pieces
 c2-X76b,"Says yes, heat always changes a thing for good.",,,P,heating is taken always to last
 c2-X76c,Touches dark and no water.,,,R,two things differ from the control
 c2-X76d,"Says yes, the pea is still alive so it needs no water.",,,U,sun is taken to take the place of water
-c2-X76e,Says nothing is different.,,,x,no gain is named; the teacher adds a gain from the records; shown with help
+c2-X76e,Chooses a record without citing anything on either page.,,,x,a date or a choice alone is not evidence of a gain
 c2-X76f,Touches the ribbon.,,,O,stiffness is taken not to matter for a use
 c2-X76g,"Says yes, it is a banana slice again.",,,Q,a look like the start is taken for a return
 c2-X76h,Touches the taller one in the dark.,,,S,height alone is taken to show health
@@ -341,3 +341,28 @@ s02-X17,"The fence, because it looks strongest, with no numbers read.",,,C,"pick
 s02-X17,"8 centimeters, or 7 centimeters less.",,,x,lay the fence bar beside the bare bar and count the squares between the tops
 s03-X35,"Keep sheet A, because both sheets are green, so both keep the box dry.",,,B,lay the two tested sheets side by side and read what each kept dry
 s05-E10,Adds a sunny watered plant but gives it a different amount of water from P.,,,,"a slip in this look-for; no register letter fits, note it on the sheet"
+s02-P11-1,Uses a solid arrow for both.,,,x,Recall the key on the class model.
+s02-P11-2,Both boxes show following.,,,x,Point back to the second caption.
+s02-P14-1,Draws only the door.,,,x,Trace the edge of the step.
+s02-P16-1,Draws a lamp with no test or change.,,,x,"Trace sketch, build and test on the cycle card."
+s02-P17-1,Draws two different starting slopes.,,,E,Reset to matching slopes.
+s02-P18-1,Marks only the fabric tray.,,,x,Point to the other tray and its start.
+s02-P21-1,Moves the fan closer for the stick tray.,,,E,Restore the fixed fan place.
+s03-P27-1,Marks winter because it is cold.,,,x,Trace both bars from the same start.
+s03-P27-2,Draws a deep bowl to catch water.,,,x,Compare a spoon bowl and a slope.
+s03-P27-3,Chooses the picture moving the lamp and changing the sheet.,,,D,Trace the lamp position before and after.
+s03-P27-4,Copies the first wall without a change.,,,x,Point to the water path around the end.
+s03-P28-1,They bend alike because both are yellow.,,,B,Compare the pictured bends side by side.
+s03-P29-1,"Chooses B, moving the lamp and the sheet.",,,D,Tape the lamp in place on the picture.
+s03-P29-2,Labels both pictures liquid because both show water.,,,x,Compare the shape and flow in another pair.
+s03-P29-3,Draws only the upright cups.,,,x,Demonstrate tilting an empty cup.
+s03-P30-1,"No, ice cannot be water.",,,C,Trace the melting sequence.
+s03-P30-2,Starts at the tray bottom.,,,x,Slide zero up to the water line.
+s03-P31-1,The second strip took in the most because there is no climb.,,,F,Trace the pool outside the dry strip.
+s03-P31-2,Counts the entire apple bar.,,,x,Start counting at the top of the pear bar.
+s03-P32-1,Cover A because water climbed into it.,,,H,Follow each cover to its tab.
+s03-P33-1,Uses favorite plastic for both jobs.,,,E,Trace from each job to the needed property.
+s03-P33-2,Shows only where the wall helped.,,,x,Trace the paths around or through each barrier.
+s03-P33-3,Marks the span instead of middle movement.,,,x,Trace down from the unloaded position.
+s03-P34-1,Picks the greater drop as stiffer.,,,G,Line up the tops before comparing.
+s03-P35-1,The rough knit must be harder.,,,A,Compare the dents separately from feel.

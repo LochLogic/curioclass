@@ -13,7 +13,9 @@ credit: ours
 - **Region:** a big area made of many towns; a small map with several dots.
 - **Far:** another country; a globe sticker. Invented cards name no real country.
 
-Under each section, a space for **who is already working on it**.
+| Near | Region | Far |
+|---|---|---|
+| &nbsp;<br><br> | | |
 
 ## A packet card (one for each place)
 
@@ -27,13 +29,13 @@ Label: **plan** / **record** (circle one)
 
 Source and the date it was read: ______________
 
-Say aloud for every card: a plan says what people hope to do; a record, with a date, says what was done.
+Show plan or record before the label is uncovered. Compare place, problem, helper and effort on both cards.
 
 ## Making the packets
 
 Curio Class makes day 77's two packets after the class chooses its problem on day 70, from named, dated pages that support each fact, credited. If no checked page supports a fact, the fact is cut and not replaced. Nothing is quoted from a reference-only page. The held-out day 79 packet is never used here.
 
-## Fallback packets (use only when the two packets made for the class's problem are not in the folder)
+## Fallback packets (rehearsal only, while waiting for verified packets)
 
 Say aloud: "These places and people are made up." Print "invented for practice" on both cards. The class's problem is one of the day 70 choices (the ball bin, the art tubs or the jump ropes), so the fallback is about a shared box of play things that gets mixed up. No real country is named; the grown-ups there are the actors.
 

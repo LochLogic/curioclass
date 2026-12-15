@@ -8,7 +8,7 @@ credit: All ours.
 
 # Day 8: action strips
 
-Cut the strips. Order them for the dry cup, card pieces and bag.
+Use the shuffled strips for the cup, pieces and bag. Record your own order below.
 
 | Strip |
 |---|

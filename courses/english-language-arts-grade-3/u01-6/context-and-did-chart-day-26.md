@@ -7,7 +7,7 @@ credit: ours
 ---
 # Context and what Booker did chart (day 26)
 
-A wall chart for the teacher to model on, and a copy for each pair to complete. Two columns, then a main idea and three details beneath.
+A wall chart for the teacher to model on, and a copy for each reader to complete. Two columns, then a main idea and three details beneath.
 
 | Context (the time he lived in) | What Booker did |
 |---|---|
@@ -23,6 +23,6 @@ A wall chart for the teacher to model on, and a copy for each pair to complete. 
 
 **Detail 3, with its sentence marked:** ______________________
 
-Say aloud: "The context column tells about the world he lived in. The other column tells what he did. A main idea covers both."
+Read back: "The context column tells about the world he lived in. The other column tells what he did. A main idea covers both."
 
 The chart stays on the wall for day 27's opening.

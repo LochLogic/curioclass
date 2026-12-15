@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 72 to 74
 
-Print "made up, for practice" in small letters at the bottom of each card. Plain black line on white. Each answer is written, drawn or spoken. The day 72 card is kept in the folder and comes back on day 87.
+Label only invented cases "made up, for practice". Use black on white. Keep today's source covered until the exit. Give each child the source with the half slip. Read once. Everyone writes, draws or marks independently at the same time. Use one answer space per prompt. The day 72 card is kept in the folder and comes back on day 87.
 
 ## Day 72: Library Display Card
 

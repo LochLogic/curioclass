@@ -13,7 +13,9 @@ Four days, 26 to 29, of 40, 40, 35 and 32 minutes. Day 26 teaches a claim that n
 
 ## How the days run
 
-Day 26: a repair on dates, a retrieval, the claim with a named source, shared writing, supported work, the exit. Day 27: a repair, the compelling question, saying it, recording it, supported work, another choice, the exit. Day 28: set-up, six items read aloud, collect. Day 29: the question board read, teaching by group, a fresh task, feedback and a self-check strip.
+On day 26 order views, model the claim, then write together. Scan each marked bar, title and credit before filling the frame. Each child copies the shared claim and tries a new reason independently. On day 27 match claims, check every response to Pip and revisit his words for a miss. Each child fixes his claim and then says and writes a personal one. Compare with a partner after recording it. Finish five globe turns on day 26 and retry missed places on day 27. Each child completes both exits.
+
+Day 28 gives everyone all six items, including the separate change types. Read each prompt while all mark their own copies. Day 29 starts with a private sort signal. Confirm every match. Reteach by component, give each child a fresh task alone, then give feedback, use the strip and collect Sunny Reach from everyone.
 
 ## The ideas, at an adult's level
 
@@ -28,4 +30,4 @@ Pip says each wrong idea once with the right idea beside it. An old picture show
 
 ## Supplies for the section
 
-The Ocean Cards from day 20, the Ocean Life Card and Rainy Bay (exit cards), the eight Place Cards, claim, detail and source cards, frame strips, the day 28 packet (locked until the day), fresh task cards for day 29, a written move for each group, a self-check strip for each child, the globe, the record sheet and the question board.
+The Ocean Cards from day 20, the Ocean Life Card and Rainy Bay (exit cards), the eight Place Cards with maps, claim, detail and source cards, frame strips, the day 28 packet (locked until the day), three answer sheets for day 28, fresh task cards for day 29, a written move for each group, a self-check strip for each child, the globe, the record sheet and the question board.

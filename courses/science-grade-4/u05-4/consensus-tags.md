@@ -8,8 +8,8 @@ credit: ours
 
 # Map evidence tags
 
-Use teaching U/U2 maps and the class's original movable strips.
-Keep protection notes on the separate warning sheet.
+Show your key labels. Then use U and W to tag your own strips.
+Keep protection notes separate on Side 2.
 
 | Original strip | Evidence locator | Supported change or uncertainty |
 |---|---|---|

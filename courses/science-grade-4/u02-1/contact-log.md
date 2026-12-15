@@ -17,6 +17,8 @@ Use warm palms only. The adult reads the thermometer. Record whole degrees Celsi
 | Held spoon | | | Yes |
 | Untouched spoon | | | No |
 
+Show each pair of readings. Then work on your own.
+
 What changed? __________________________________
 
 Source label: ____  Recipient label: ____

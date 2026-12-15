@@ -1,5 +1,6 @@
 ---
 piece: blank
+teacher_note: Each child draws, writes or dictates an individual claim with evidence and a limit. On day 71 test it against the graphs with a partner. Practice only.
 course: science-grade-2
 unit: 7.1
 version: draft, not yet taught
@@ -16,4 +17,3 @@ credit: ours
 <div style="margin-top:.1in">so ______________________________</div>
 <div style="margin-top:.1in;border:1px solid #000;height:1in">My picture</div>
 </div>
-<div style="margin-top:.1in;font-size:90%">Teacher: written, drawn or dictated; no spelling counts. Practice only, never scored.</div>

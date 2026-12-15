@@ -7,7 +7,9 @@ version: draft, not yet taught
 credit: All ours.
 ---
 
-# Daily record and climate record
+# Together: daily record and climate record
+
+Show each mark before moving on.
 
 [[s05-P86-climate]]
 
@@ -28,3 +30,9 @@ credit: All ours.
 ________________________________________________________________
 
 ________________________________________________________________
+
+**Extension**
+
+[[s05-P86-extension]]
+
+_________________________________________

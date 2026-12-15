@@ -104,12 +104,20 @@ GEN_SUBJ = {'health': 'health-pe', 'physical-education': 'health-pe'}   # lane -
 # keeps its written days). Each unit: its section plans first, then its days by triage class, one job (kit/retrofit.txt).
 RETRO = {
     'retro-math': ['math-kindergarten'],
-    'retro-science': ['science-kindergarten'] + ['science-grade-%d' % g for g in range(1, 6)],
-    'retro-social-studies': ['social-studies-kindergarten'] + ['social-studies-grade-%d' % g for g in range(1, 5)],
-    'retro-ela': ['english-language-arts-kindergarten'] + ['english-language-arts-grade-%d' % g for g in range(1, 4)],
+    'retro-science': ['science-kindergarten'],
+    'retro-social-studies': ['social-studies-kindergarten'],
+    'retro-ela': ['english-language-arts-kindergarten'],
 }
+# One retrofit lane per course (Lemay 2026-12-15, after the first-unit reads of all four subjects passed): the subject
+# lanes above keep their kindergarten course; each later grade gets its own lane retro-<subject>-<grade>.
+for _subj, _course, _grades in (('science', 'science-grade-%d', range(1, 6)),
+                                ('social-studies', 'social-studies-grade-%d', range(1, 5)),
+                                ('ela', 'english-language-arts-grade-%d', range(1, 4))):
+    for _g in _grades:
+        RETRO['retro-%s-%d' % (_subj, _g)] = [_course % _g]
+RETRO_SUBJ = {k: re.sub(r'-\d+$', '', k[len('retro-'):]) for k in RETRO}   # lane -> subject
 LANES.update(RETRO)
-GEN_SUBJ.update({k: k[len('retro-'):] for k in RETRO})
+GEN_SUBJ.update(RETRO_SUBJ)
 RETRO_BRIEF = KIT / 'retrofit.txt'
 CHAIN_PILOT, PILOT_KEY = 'library-and-research-skills-kindergarten', 'pilot:chain-sections'
 SESSIONS = Path.home() / '.codex' / 'sessions'
@@ -391,7 +399,7 @@ class Lane:
 
     def run_retro(self):
         """Retrofit lane: for each course and unit, one job re-times or re-plans the unit's section plans to the
-        current kit and then fixes each written day by its triage class (docs/courses/ENGINES.md). Stops at r3:<lane>
+        current kit and then fixes each written day by its triage class (docs/courses/ENGINES.md). Stops at r3:retro-<subject>
         after R2_UNITS units for the lead's reassessment. Written days are fixed in place, never renumbered."""
         if not RETRO_BRIEF.exists():
             self.log('no %s yet; retrofit lane ends' % RETRO_BRIEF.as_posix())
@@ -408,6 +416,9 @@ class Lane:
             for u in units:
                 key = '%s:retro-u%d' % (course, u)
                 if key in self.done():
+                    continue
+                if retro_done_on_main(course, u):      # another retrofit lane did it (the per-course split, Dec 15)
+                    self.mark(key)
                     continue
                 if self.stopped():
                     self.log('STOP seen; lane ends')
@@ -437,11 +448,50 @@ class Lane:
                         return
                     continue
                 self.mark(key)
+            if not self.retro_course_check(course):
+                return
         self.log('retrofit lane done: %s' % ' > '.join(LANES[self.subj]))
+
+    def retro_course_check(self, course):
+        """After a course's units: one job retrofits its course-level days (days.csv stretch C: the course check and its
+        Respond day), which no section plan covers (wave 2 reads, Dec 15: science K and SS K 62-64 were skipped).
+        False when the lane must end."""
+        days = course_level_days(course)
+        key = '%s:retro-uC' % course
+        if not days or key in self.done():
+            return True
+        if retro_done_on_main(course, 'C'):
+            self.mark(key)
+            return True
+        if self.stopped():
+            self.log('STOP seen; lane ends')
+            return False
+        code, tri = self.py('scripts/dayshape.py', 'report', '--course', course, '--days', '--triage', '--verbose')
+        mine = [ln for ln in tri.splitlines() if re.search(r'\bd0*(%s)\b' % '|'.join(str(d) for d in days), ln)]
+        text = RETRO_BRIEF.read_text(encoding='utf-8')
+        text = (text.replace('{COURSE}', course).replace('{UNIT}', 'C (the course-level days)')
+                .replace('{DAYS}', '%d to %d' % (days[0], days[-1]))
+                .replace('{DATE}', dt.date.today().isoformat())
+                .replace('{TRIAGE}', '\n'.join(mine) or '(the triage script listed none of these days)'))
+        text += ('\n\nThis job is the course-level days (days.csv stretch C): the course check and its Respond day after '
+                 'the last unit. No section plan covers them, so skip the section-plan steps: fix each day in place '
+                 'by its triage class against its days.csv row, the unit plans it checks, and docs/courses/ENGINES.md '
+                 '(check and respond engines, the four invariants, one adult with the whole class).\n')
+        text += NO_BROWSER + python_note()
+        step = dict(num='rC', kind='SEC', course=course, detail='uC', file='retro-uC.txt', gate=None)
+        res = self.one_job(course, step, text, 'retrofit %s uC' % course, gated=True)
+        if res is None:
+            return False
+        result, sha = res
+        if result != 'ok' or not sha:
+            return self.wait_for_lead(key, 'retrofit job for %s course-level days ended %s%s' % (
+                course, result, '' if sha else ' with no files changed'))
+        self.mark(key)
+        return True
 
     def reassess_key(self):
         if self.subj in RETRO:
-            return 'r3:%s' % self.subj
+            return 'r3:retro-%s' % RETRO_SUBJ[self.subj]   # one review stop per subject, shared by its course lanes
         return ('r2:%s' if self.subj in CORE_LANES else 'proof:%s') % self.subj
 
     def reassess_wait(self, course, step):
@@ -834,6 +884,11 @@ class Lane:
                 continue
             if course in SKILLS_FIRST and not self.run_skills(course):
                 return
+            if any(course in cs for lane, cs in RETRO.items() if lane != self.subj):
+                # a retrofit lane owns this course (every day written): its section plans and days are re-planned there,
+                # one unit per job; a new-work job here would re-plan them under the retrofitted days (Dec 15, ELA 3)
+                self.log('%s belongs to a retrofit lane; passed over' % course)
+                continue
             self.retire_old_queue(course)
             fill = None
             if not self.started(course) and has_days(course):
@@ -1230,6 +1285,16 @@ def day_sections(course):
         return {int(r['day']): r.get('unit', '') for r in csv.DictReader(h) if (r.get('day') or '').isdigit()}
 
 
+def course_level_days(course):
+    """Day numbers whose days.csv `stretch` is C (the course check and its Respond day; their `unit` cell is empty)."""
+    f = ROOT / 'data' / 'plans' / course / 'days.csv'
+    if not f.exists():
+        return []
+    with open(f, encoding='utf-8', newline='') as h:
+        return sorted(int(r['day']) for r in csv.DictReader(h)
+                      if (r.get('day') or '').isdigit() and (r.get('stretch') or '').strip().upper() == 'C')
+
+
 def missing_days(course):
     """Day numbers in days.csv with no day file on disk."""
     have = {int(p.stem[1:]) for p in (ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md')}
@@ -1412,6 +1477,13 @@ def first_days(steps, step, course, done):
 
 
 PENDING_DAYS = re.compile(r'a piece no day leans on|when it exists:')
+
+
+def retro_done_on_main(course, u):
+    """True when main already holds an ok retrofit commit of this unit from any lane (lanes push through merged PRs)."""
+    code, out = git('log', 'origin/main', '--format=%s', '-F', '--grep', 'retrofit %s u%s (ok' % (course, u))
+    return code == 0 and any(ln.endswith('retrofit %s u%s (ok)' % (course, u)) or
+                             'retrofit %s u%s (ok,' % (course, u) in ln for ln in out.splitlines())
 
 
 def git(*args):

@@ -4,7 +4,7 @@ course: social-studies-grade-4
 unit: 1.1
 version: draft 2, not yet taught
 credit: ours
-teacher_note: Read the cards aloud. Use these printed, credited cards if a local page, visitor or photo is unavailable. Current lands and ancestral homelands differ; no guessed nation boundary.
+teacher_note: Read these public accounts aloud. Distinguish present lands from ancestral homelands. Check traces and matches before each child uses the cards alone.
 ---
 # Landforms and living peoples
 
@@ -99,7 +99,7 @@ Source 3N: https://www.navajo-nsn.gov/History
 Original paraphrase; no source wording or images copied.
 
 ## Source 3C: Cherokee Nation
-Cherokee Nation is the government of the Cherokee people today.
+Cherokee Nation is a government of Cherokee people today.
 It is based in Tahlequah, Oklahoma.
 
 

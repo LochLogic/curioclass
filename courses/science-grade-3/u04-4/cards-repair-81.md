@@ -8,17 +8,49 @@ credit: ours
 
 # Repair cards and exit cards, day 81
 
-Four repair sets for day 81 and the exit cards. Plain line drawings, no brand names. Print "invented for practice" beneath each card.
+Invented for practice. Display the four headings only. Match your note to one group. Keep your original answer. Use a second color for the change.
 
-## Repair sets
+## 1. J and K, two lives
 
-- **Set 1, letters J and K.** The grasshopper and cosmos cycles from day 79 on two cards, with two colors. Children draw the adult in one color and the new young in the other, move the arrow to the eggs, and mark one stage that differs between the two cards.
-- **Set 2, letters L and M.** A fresh pair: two duck parents and three ducklings on a card, with one trait that matches and one that differs. Children circle one of each and say what keeps them one kind.
-- **Set 3, letters N and O.** Two pots from one seed packet, one in light and one in shade, with stem heights; a before and after record of a trained response. Children say what the family gave, what the place gave, and which record the young did not have.
-- **Set 4, letters P and Q.** A claim line with a blank and a card of two flocks, with their watchers and feeders. Children add the words "helps, but does not promise", and count who feeds more.
+Use the two records from day 79.
 
-## Exit cards (answered alone, read aloud twice)
+| Cosmos | Grasshopper |
+|---|---|
+| Seed on day 0 | Egg on day 0 |
+| Seedling on day 7 | Young hopper on day 12 |
+| Flowers on day 50 | Winged adult on day 55 |
+| Seed heads on day 75 | Eggs laid on day 70 |
+| Dead plant on day 95 | Dead adult on day 105 |
 
-- **X81e.** First question: a pond beetle cycle in four pictures with a line of days, and Sam's arrow from the dead adult back to the young. Second question: a goose alone looking up, and a flock of geese with one looking up.
-- **P81-2, said aloud.** Two parent tulips with red cup flowers and four seedlings with leaf rulers at 6, 9, 7 and 10 cm.
-- **P81-3, said aloud.** Cress stems in light and in shade, with rulers; an otter pushing a button, and its pup beside it.
+J. Use one color for the adult and another for its young. Trace the link through the eggs or seeds.
+
+K. Mark a stage that differs. Compare the two dates.
+
+## 2. L and M, ducks
+
+Two parent ducks have broad bills. Their three ducklings all have broad bills. One has a dark stripe. Two have plain heads.
+
+L. Circle the matching feature in both lines about bills.
+
+M. Underline a difference among the ducklings. Use the family record to check your claim.
+
+## 3. N and O, place and practice
+
+N. Parent plants have round leaves. Seeds from their packet grew in two pots. Both groups had round leaves. Stems reached 5 cm in light and 8 cm in shade. Water and time were the same. Mark a family likeness and a difference linked to place.
+
+O. Before training, the chicks stayed still at the bell. After a week of feeding at the bell, they approached it. Underline what changed with practice.
+
+## 4. P and Q, watching and feeding
+
+| Birds | Watching | Feeding | Bites per bird in a minute |
+|---|---|---|---|
+| 8 | 1 | 7 | 9 |
+| 200 | 20 | 180 | 14 |
+
+P. Revise “Every bird is safe” using “helps” and “cannot promise.”
+
+Q. Circle the two jobs in each row. Compare the bites per bird.
+
+## Exit cards for the teacher
+
+Withhold the pond beetle ticket and the clipped Exit box until the exit. Use the generated ticket and side 2 as the only answer spaces. Read each printed prompt once. Collect both pieces from every child. Check the model, hatch date and both flock answers against the day key. Return them together on day 82.

@@ -230,8 +230,8 @@ s03-X41b,It knows how to calm bees.,,,J,a tool taken to hold the knowing
 s03-X42,The vote cup is circled.,,,E,doing taken for working
 s03-X42b,"Nothing, it worked because we voted.",,,E,the vote taken for the outcome
 s03-X43,I think they should adapt because I like walking.,,,K,"a liking, not the card"
-s03-X43b,Change is circled.,,,A,adapting taken for changing the land
-s03-X43c,Change is circled.,,,A,the overlap left out
+s03-X43b,Change is signaled.,,,A,adapting taken for changing the land
+s03-X43c,Change is signaled.,,,A,the overlap left out
 s03-X43d,They dig the ditch.,,,A,changing the land taken for adapting
 s03-X45,The rainbow is circled.,,,B,a view taken for a reason
 s03-X45b,It is a wall.,,,P,names the thing and not what it did
@@ -453,7 +453,7 @@ s05-X60b,Smith chose it.,,,C,imposed work called chosen
 s05-X61,Chosen is circled.,,,C,a forced move called chosen
 s05-X61b,The Seminole Nation is gone.,,,M,a living nation treated as past
 s05-X62,The arrows run from Luxembourg back to Syria.,,,I,the route reversed
-s05-X62,An arrow runs from Syria to Luxembourg only.,,,I,the middle stop in Jordan missed; record not yet seen
+s05-X62,An arrow runs from Syria to Luxembourg only.,,,x,"middle stop missed, record not yet seen without a repair letter"
 s05-X62b,They went to see Luxembourg.,,,A,a reason the card does not give
 s05-X62b,They chose to go.,,,C,unsafe staying called a choice
 s05-X63,Native is circled.,,,D,an arrival from abroad called Native
@@ -639,8 +639,8 @@ s06-X77b,The folktale came in her bag.,,,A,only things in a bag taken to travel
 s06-X77b,The neighbors already knew it before she came.,,,H,a claim the card does not support
 s06-X77c,The folktale is better than the cooking.,,,K,one practice ranked above another
 s06-X77c,Only the cook has culture; the neighbor just lives there.,,,M,culture seen only in the newcomer
-s06-X78,The token is on card 1.,,,L,"a card that shows another group, not the Seneca Nation; the living nation's addition today not seen"
-s06-X78,The token is on card 2.,,,L,"a card that shows another group, not the Seneca Nation; the living nation's addition today not seen"
+s06-X78,The token is on card 1.,,,x,"another group chosen, no letter. Check separately for evidence of erasure"
+s06-X78,The token is on card 2.,,,x,"another group chosen, no letter. Check separately for evidence of erasure"
 s06-X78,The token is on card 4.,,,H,a card that shows no group adding anything chosen
 s06-X78b,"Nothing, they just live there.",,,M,the long-time families seen as having no culture to add
 s06-X78c,"The place did not change, only the family did.",,,F,only the newcomers taken to change
@@ -734,7 +734,7 @@ s07-X87,"There, everyone tells stories.",,,E,one example taken for everyone
 s07-X87b,Everyone there tells stories.,,,E,one example taken for everyone
 s07-X88,The river matters because boats carry vegetables to town and the river is long.,,,D,a fact that says nothing about living there
 s07-X88b,Boats carry vegetables.,,,D,"the fact repeated, with no answer to the question"
-s07-X89,The token is on the border.,,,H,a decoration taken for a source label
+s07-X89,The label slot is blank or has only a border.,,,H,the page name is missing
 s07-X89b,My country has a flag.,,,D,a fact with no answer to the big question
 s07-X89c,One fact only.,,,D,one fact given for two
 s07-X89d,I watched Mo's screen.,,,F,watching taken for making a digital entry
@@ -857,3 +857,55 @@ sc2-E12,She brought a bicycle.,,,V,a thing not in the memory
 sc2-E13,She was sad.,,,V,a feeling for what it added
 sc2-X96a,A cart is circled.,,,N,a detail only Note 2 says taken as in both
 sc2-X96b,The harbor is good.,,,S,a claim with no detail or card
+s01-P1-1,I like the prettier one.,,,N,chooses by looks alone
+s01-P2-1,The title tells me the triangle means barn.,,,A,uses the title for the job of the key
+s01-P3-1,Nothing is north because nothing is above the bench.,,,B,uses page top for north
+s01-P4-1,"Store, five blocks. Pool, four blocks.",,,C,counts strips as blocks
+s01-P4-2,Fifteen strips.,,,C,ignores the scale label
+s01-P5-2,There is a creek.,,,D,names water without a human action
+s01-P12-2,North America on the country in the middle.,,,H,uses the continent as a country
+s01-P16-8,Square for both.,,,P,the key cannot distinguish the features
+s01-P1-2,Points to land twice.,,,,confuses land with water
+s01-P2-2,The prettiest plan for every job.,,,N,chooses by looks
+s01-P3-2,The title tells me what the square stands for.,,,A,confuses title and key
+s01-P4-3,Kite shop because it is at the top.,,,B,uses page position
+s01-P5-3,Hatches the stream as land.,,,,confuses land and water
+s01-P6-2,There is a field.,,,D,names only a feature
+s01-P7-2,The Hall Library made it.,,,E,accepts the keeper as maker
+s01-P8-4,The Hill Library made the second.,,,E,takes a keeper for the maker
+s01-P9-2,County Archive made it.,,,E,treats the archive as maker
+s01-P10-2,Earth has gaps.,,,Q,confuses model and Earth
+s01-P11-2,They are the same size on Earth.,,,G,trusts drawn size
+s01-P12-3,All shapes and sizes must stay the same.,,,G,treats the flat view as unchanged
+s01-P13-2,North America goes inside the country.,,,H,reverses country and continent
+s01-P14-2,I put the shelf first to look nice.,,,I,places a feature by preference
+s02-P26-3,Because I like the sea.,,,I,a preference without evidence
+s02-P27-6,Because it is nice.,,,I,a preference without a sourced reason
+s03-P45-7,I show work for the road change.,,,x,the move does not match the selected part
+s04-X51d,Everyone in both places makes rope.,,,E,one example applied to both populations
+s05-P58-5,Everyone at a school speaks the same language.,,,x,misses a possible difference
+s05-P71-10,Bea and Pat both saw it.,,,G,a copy counted as another witness
+s05-P71-11,It is the best.,,,H,preference treated as checkable
+s06-P72-2,Only one belongs.,,,G,Review the source or model and try again.
+s06-P72-3,They must do everything the same way.,,,G,Review the source or model and try again.
+s06-P72-4,Only the hats count.,,,A,Review the source or model and try again.
+s06-P73-3,2016 comes first.,,,J,Review the source or model and try again.
+s06-P73-4,A photo alone gives the reason.,,,I,Review the source or model and try again.
+s06-P74-3,When.,,,B,Review the source or model and try again.
+s06-P74-4,Everything in the note was said.,,,C,Review the source or model and try again.
+s06-P75-3,Write a guessed detail.,,,C,Review the source or model and try again.
+s06-P75-4,The shoe question follows the reply.,,,D,Review the source or model and try again.
+s06-P76-2,Where.,,,B,Review the source or model and try again.
+s06-P76-3,"Three for blue, counting the poster.",,,E,Review the source or model and try again.
+s06-P76-4,The account tells how everyone felt.,,,I,Review the source or model and try again.
+s06-P77-3,Only the drummer shares culture.,,,M,Review the source or model and try again.
+s06-P78-3,Only in a bag.,,,A,Review the source or model and try again.
+s06-P78-4,Neither nation does anything today.,,,L,Review the source or model and try again.
+s06-P79-2,Only the family changed.,,,F,Review the source or model and try again.
+s06-P79-3,Neither card matters because I like the claim.,,,H,Review the source or model and try again.
+sc1-R47-1,I show the maker group for a scale mark.,,,x,signal misses the marked part
+sc1-P47-7,Two paces.,,,D,counts lengths only
+sc1-P47-8,I like it.,,,M,no evidence or card
+sc2-R96-1,I signal trade for a teller problem.,,,x,signal misses the returned part
+sc2-P96-9,A singer waved.,,,N,only one note says it
+sc2-P96-10,It was fun.,,,S,unsupported opinion

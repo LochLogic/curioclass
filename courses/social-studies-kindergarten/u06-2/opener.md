@@ -13,7 +13,9 @@ Days 54 to 56 teach three linked ideas. Day 54: a need is something a person mus
 
 ## How the days run
 
-Day 54 reopens the tool-only label and the hook of an apple and a kite on the rug. You show eight cards and two hoops, and Puppet Pip says the wrong ideas. Day 55 reopens one snow card and one sun card, then you pick one place on the table for a kite or a toy boat, and children each choose a paper sticker for one space and trade by asking and answering. Day 56 reopens "I like it" beside "only enough for one", reads the Jobs Book pages about Mina's stall and Davi's ride, then tables sort eight goods and services cards and follow a three-picture money chain. Each day ends with a picture mark and a spoken ask from a rotating six.
+Warm-up returns worker icons, weather clues and limits in turn. After the model, everyone places a dot during Together. Use a shield for need and a plaything for want, a raised palm for stop and crossed arrows for trade, a box for a good and moving hands for service. Check every page before the next clue. If an answer misses, contrast water and kite, replay a refusal or act out a ride again.
+
+Give each child coat and boat pictures, a space and two stickers, or the sale and ride pictures with a money chain. Five minutes On your own precede a partner check or voluntary trade. Compare the book's payment with an acted purchase on day 56. Track both roles, what changes hands and what the buyer gets.
 
 ## The ideas, at an adult's level
 
@@ -40,4 +42,4 @@ Eight needs and wants cards, two hoops, a card with one paper space, paper stick
 
 ## Exit tickets
 
-Every exit is a new case printed "invented for practice" and never used in teaching. Every child marks a picture; the spoken part is heard from a rotating six. The marking scale is one: shown, shown with help, not yet seen.
+Read the reserved scenes and prompts aloud. Give each child only the pictures for today's exit. Circles are loose paper rings and dots are movable pieces. Each child leaves placements in view and gives their own brief answer by voice, sign or aid. Check every seat, 30 x 7 seconds including ticks. Use 90 seconds for class directions and placements. Keep unaided placements separate from explanations. If time runs out leave the missing part blank.

@@ -10,7 +10,7 @@ credit: ours
 
 Name ____________ Our question number: ____
 
-1. One magnet or two stacked: which pulls a clip from farther?
+1. One magnet or two stacked: which gives a bigger lean at the same gap?
 2. A hung clip or a hung magnet: which leans more toward the red end?
 3. A steel clip or a foil square: which leans more?
 
@@ -23,6 +23,8 @@ Name ____________ Our question number: ____
 | A: ____________ | | | |
 | B: ____________ | | | |
 
-Write the lean in whole centimeters. Write "none seen" if you see none.
+Show your plan before testing. Write the lean in whole centimeters. Write "none seen" if you see none.
 
-We saw ____________________.
+On your own, use the three tables. We saw ____________________.
+
+We cannot say ____________________ yet.

@@ -5,6 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft, not yet taught
 credit: Curio Class original text; image credits accompany images.
+teacher_note: Use day 43 sides 1 and 2 for students. Check numbered steps together. Keep the completed pairings here for reference after independent matching.
 ---
 # Archaeology Methods
 

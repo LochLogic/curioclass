@@ -19,4 +19,6 @@ Day 82 components: measurement/property, four identifications, controls/repeats,
 
 Thirty children, about two minutes each after each assessment: 120 teacher minutes total, an estimate. One assigned retry each after day 84: about thirty minutes; return private notes after class that day. Readiness inspection occurs within day 84's last four minutes, eight seconds each. AD/AE route to day 86 support; unresolved other gaps remain recorded without an extra meeting.
 
-Routes: T/U properties, V/W mixing, X/Y/Z light, AA/AB/AC patterns. An omitted unit alone is an omission, not U. Assign letters only to stated errors. At most two priority repairs per child, then comparison; one fresh retry. For X or Z use the child's returned category/distance or equal-disk evidence, then cover it before retry.
+Check the circled repair before release. A properties T/U, B controls V/W, C light X/Y/Z, D patterns AA/AB/AC. An omitted unit alone is an omission. Assign error letters only to stated errors. Use three minutes in groups and twelve alone for up to two repairs and comparison. For X or Z use the child's returned category/distance or equal-disk evidence, then cover it before retry.
+
+First route checked ______. Second repair if assigned ______. X84 form ______. Correction ______. Evidence ______. Limit ______. Return the slip privately after class on day 85.

@@ -15,7 +15,7 @@ Picture: a table with leaf and shell displays, and two name cards, Nell and Lio.
 
 ## Case 2: the rule card (read aloud)
 
-"Everyone in this group may vote once, privately. Each vote counts equally. The higher total wins. Two counters check the count. The captain plans the displays."
+"Everyone in this group may vote once, privately. Each vote counts equally. The higher total wins. Two counters check the count. The captain plans displays for one term. Then the group chooses again."
 
 ## Case 3: Nell's term record
 
@@ -27,15 +27,17 @@ A made-up town with a council table, a narrow bridge and workers emptying trash 
 
 ## The four item sheets
 
-1. **Item 1 sheet.** The tally picture. Circle the winner. Circle the group that held an election. Pointing, drawing and dictation count for the spoken parts. Collect every item 1 sheet before group 1 is heard.
-2. **Item 2 sheet.** The rule card as pictures: a covered box, a ballot, two counters. Circle the fair rule cards. Circle what to do about an extra vote: a child telling the two counters, a child with a finger on their lips, or a thumbs-up beside the extra vote.
-3. **Item 3 sheet.** Two office pictures, the President and the governor, and three job pictures: leads the country, leads the work of the state, drives the school bus. Draw a line from each office to its job.
-4. **Item 4 sheet.** Circle one, printed on the student page's line 6, each with a picture: vote for Nell again (Nell's name card) or vote for someone else (a blank name card). Draw one thing in Nell's record that helped you decide. Then draw or dictate a last thought: why does that deed matter?
+Read and point to each choice, in order. Add the pictures described here beside the choices before copying. Every child answers every part independently. Keep all keys separate.
+
+1. Cut sheet 1 at the dots. Show the two groups, then only the top strip. Allow 90 seconds for the tally and election. Collect the top strips before releasing the reasons. Use the remaining time for simple sketches or symbols. Show why it is an election, two groups with different wants, and how voting helps. A group symbol and a pair of choices can show a disagreement.
+2. On sheet 2 use a fold, a friend and an open mouth for the privacy choices. Use single and double marks and two counters for rules. For a second vote, tell the counters, keep quiet or cheer. Accept drawn explanations of privacy, equal say and conduct after losing fairly.
+3. On sheet 3 show country, state and bus beside the jobs. Use the town picture for the council, bridge and trash crew. Read the two office titles and every alternative. Let children add their own service from the card.
+4. On sheet 4 use a school bag for the first grader and distinct shapes for the two adults. Read "All three live in this town. One adult is a neighbor who is not a citizen. The other adult is a citizen. Both adults meet the age and address rules. In this town voters must be citizens. Think about the voting rules we learned." Let the child show membership separately from voting. For the mayor's term, read each option. Return to Nell's record for the choice, deed and closing.
+
+## One adult
+
+Collect each part before moving on. At seats, invite a short explanation from each group member while others work. Group 1 during item 2 explains the election. Groups 2 and 5 during item 3 explain privacy and losing fairly. Groups 3 and 4 during item 4 explain a service and who decides. Each group takes six times 20 seconds plus one minute for movement and notes. This leaves three minutes in item 2 and one minute each in items 3 and 4 for prompts. Read in short bursts between turns. Use hearing time for dictation first. Never require an oral turn for credit.
 
 ## Record sheet
 
-Names down the side; a column for each look-for; a heard column for the spoken parts. Use the one scale: shown, shown with help, not yet seen. Write the child's actual words.
-
-## For the teacher
-
-The spoken parts run alongside, five groups of six, about three minutes each: group 1 item 1, group 2 item 2, group 3 item 3, group 4 item 4, group 5 item 2. A part neither marked on paper nor heard is not yet seen and goes to day 41. A tally error alone does not erase a sound explanation of fairness. A different judgment about Nell meets when it names a deed from the record and invents no fact. Do not teach or rehearse any of these cases.
+Use every child's sheets. Note spoken details separately. Mark shown, shown with help or not yet seen. A tally error does not erase a sound explanation of fairness. Either judgment about Nell needs a real deed and a closing that tells why it matters. Use revised practice only to fill an unseen part. Route gaps to day 41.

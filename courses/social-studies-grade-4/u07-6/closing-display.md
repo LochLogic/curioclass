@@ -10,7 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 Name: ____________________
 
-Check one source at a time. Write no new claim.
+Show the mark for A. Complete your own checks before sharing one link.
 
 | Claim | Source and maker | Reason given or missing? | Fits its record? |
 |---|---|---|---|
@@ -18,4 +18,4 @@ Check one source at a time. Write no new claim.
 | B | ____________________ | ____________________ | ____________ |
 | C | ____________________ | ____________________ | ____________ |
 
-Something one source cannot show: ________________________________________
+Peer question: ________________________________________

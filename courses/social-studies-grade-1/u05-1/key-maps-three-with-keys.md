@@ -17,7 +17,7 @@ Teacher only. Keep apart from maps-three-with-keys.md; never hand to children.
 
 ### Map 2: Maple Park (invented)
 
-**Teacher key.** The pairs place each card on its symbol, trace to the key and say "I found ___ because the key says ___." The square is a picnic table on this map only.
+**Teacher key.** After checking each child’s park and town square marks, pairs place each card on its symbol, trace to the key and say "I found ___ because the key says ___." The square is a picnic table on this map only.
 
 ### Map 3: Linden (invented)
 

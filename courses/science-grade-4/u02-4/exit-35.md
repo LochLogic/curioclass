@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 2.4
 version: draft
 credit: ours
+teacher_note: Exit ticket only. One individual response per child. Collect mining evidence in Partners. Return this slip on day 38.
 ---
 
 # Day 35 exit ticket

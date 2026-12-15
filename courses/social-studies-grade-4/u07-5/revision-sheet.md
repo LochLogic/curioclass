@@ -20,6 +20,8 @@ Challenge/opportunity cue: ________________________________________
 
 Feasibility cue: ________________________________________
 
+Action or limit to change: ____________________
+
 My chosen revision: ________________________________________
 
 Why the evidence supports it: ________________________________________
@@ -30,4 +32,4 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-Delivery may stay in class. Sending is optional under school rules.
+Share with a chosen reader after revising. Delivery may stay in class. Sending is optional under school rules.

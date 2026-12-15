@@ -5,10 +5,20 @@ unit: C
 version: draft, not yet taught
 credit: ours
 ---
-# Key: day 33 fresh-try cards
+# Key for day 33 fresh tries
 
-Teacher only. Keep out of the room until the fresh tries are over. Never print on a child's card.
+Teacher only. Keep separate. Use the last grid of the check 1 record sheet. At return, check for the door beside the hooks. Match arrows to Words, globe to Maps and loops to Because. Use the priority from the record. A group picture is never an exit answer.
 
-## Key (teacher)
+## On your own
 
-See each row in items.csv. sc1-X33a: the shell is between the plant and the stone; the stone is right of the plant. sc1-X33b: the coat hooks or cubby shelf are next to the door; the art table is far. sc1-X33c: the map. sc1-X33d: lids on, so the paint does not spill or dry out. sc1-X33e: the dog stays close and does not chase. sc1-X33f: a pick with a reason from the card.
+- X33b and X33g. Either hooks or cubby shelf beside the door. Art table far from the door. Check both tokens.
+- X33c and X33c2. Map, with a contrast between room and Earth. Flat alone gives no reason about area.
+- X33d and X33d2. Token on closed jars, then a reason such as preventing spills or keeping paint usable. A teacher's order alone gives no benefit.
+- X33e. A leash keeps the dog close, preventing a chase or protecting others.
+- X33f. Either picture with a linked reason about the picture, such as a bright flower that people can see. A repeated choice gives no support.
+
+## Exit ticket for everyone
+
+X33a needs between and both plant and stone. Pointing at the shell alone leaves the relationship open. X33a2 needs right of the plant from the fixed viewpoint. Check each message separately. Missing a reference goes to error E and reversing direction to error F.
+
+Mark content help separately from access. Date evidence on the check 1 sheet. Keep a pass open. Carry at most one outstanding card per child into the private turns on days 34 to 36. Check a direction reversal while orienting the strip on day 34.

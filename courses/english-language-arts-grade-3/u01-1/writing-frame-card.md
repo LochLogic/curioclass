@@ -10,6 +10,6 @@ credit: ours
 Four boxes down a half sheet.
 
 - **Topic:** One sentence that says what you will explain.
-- **Fact:** A fact from the text, copied exactly.
+- **Fact:** Give two facts from the text.
 - **Link:** A word that joins the next fact: then, so, also, another.
 - **Ending:** One sentence that says what the facts show.

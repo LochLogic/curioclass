@@ -11,7 +11,7 @@ credit: All ours.
 
 Name: ____________________ Date: ____________ Action: ____________________
 
-Use today's item. Record actual results, including absent changes.
+Make your own entries for both cups in each pair. Record actual results, including absent changes.
 
 | Trial/cup | Starting properties | Amounts and conditions | Result at fixed interval | Actual or invented |
 | --- | --- | --- | --- | --- |

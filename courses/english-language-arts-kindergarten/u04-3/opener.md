@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Days 129 to 132 turn to two short informational pages. Trees Help Our Community states a point and two reasons; Planting Together tells the steps of planting a young tree in order. Day 129 finds the topic, details and the point. Day 130 builds a box with arrows for the point and its reasons. Day 131 compares the two pages. Day 132 is a check day: groups of five hear two new cards and name the point, the reasons, and how the cards are alike and different. Foundations finish cycle 20 on day 129 (check) and start cycle 21 on day 130.
+Days 129 to 132 turn to two short informational pages. Trees Help Our Community states a point and two reasons; Planting Together tells the steps of planting a young tree in order. Day 129 finds the topic, details and the point. Day 130 builds a box with arrows for the point and its reasons. Day 131 compares the two pages. Day 132 is a check day: groups of five hear page 4 of Wangari and the Tree Planters, new to them, and name its point and one reason, then say how two familiar pages (Trees Help Our Community page 7, Planting Together page 6) are alike and different. Foundations finish cycle 20 on day 129 (check) and start cycle 21 on day 130.
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk and a five-minute exit, or on day 132 the group observation. The foundations block holds sounds, letters, the reader and the rotation. A child outside the six heard is "not yet heard", never "missed". A child may pass at any time. Children do not read the pages; the teacher reads every page and card aloud.
+Fold blank paper in half for retrieval. Use the top for a picture, symbol or mark in Topic and the bottom for the remembered spelling in Foundations. Give separate pockets for exit answers. Allow 60 minutes each for Topic and Foundations. On teaching days, have everyone retrieve a detail in the Warm-up. Inspect every response at the guided check, model the missed link and check again before independent work. Keep picture sentences private and collect all 30 exit strips. For spoken turns record only what you hear. Use the scheduled individual evidence on assessment days. Keep each check closed until its cue. Allow a public pass and a private response.
+
+For reading, cover the art and set aside the exit line. At the table hear the lowest readers and a second group selected from the last results. Collect a sketch and a copied line from the other readers. During cycle checks follow the day's private roster instead. Read titles, prompts and verse aloud.
 
 ## The ideas, at an adult's level
 

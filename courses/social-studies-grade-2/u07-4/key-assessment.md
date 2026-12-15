@@ -9,6 +9,8 @@ credit: ours
 
 Teacher only. Keep apart from the child sheet (packet-assessment.md); never hand to children. Items 1 and 4 (E1 to E5, E14 to E19) are scored after class from the retained portfolio, the latest versions after written feedback and revision. Items 2 and 3 (E6 to E13) are on the printed sheet: item 2 on side 1, item 3 on side 2 with its own copy of Page I and Postcard P. Marking scale: shown, shown with help, not yet seen.
 
+**Record every child.** Check the showing record for a named source, a reason, a response and the final spoken version. Use the sixteen checked entries from day 91 and the fourteen second turns from day 92. Without a screen check, leave digital as not yet seen. Score written matches from each individual sheet.
+
 **Notes moved from the sheet.** Item 2: a fact may answer more than one card if the child explains. The line: both answers help us see that fish work and city life matter there; "Both answers are Iceland" is A. Item 3: score the stated maker-and-feature reason; the facts count toward relevance only. Choosing the postcard for its picture, or underlining the mountain line, is B. Sources: rows 92A, 92B. The population page gives about 63 percent in Greater Reykjavik on 1 January 2024; the sheet says "most", never a number.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->

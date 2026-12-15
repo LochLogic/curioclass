@@ -12,3 +12,13 @@ credit: ours
 **Notes sheet.** A page for one child that holds the slips, one under the other, with the question written across the top.
 
 A slip is torn paper in a room with nothing.
+
+My question: __________________
+
+My fact: __________________  Source: ______
+
+What it means: __________________
+
+Picture idea: __________________
+
+Make one slip for each fact before comparing.

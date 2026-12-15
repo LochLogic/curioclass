@@ -20,6 +20,6 @@ Print "invented for practice" under each card. No people in any picture.
 
 **Picture:** Three bars from equal water tests, one square for each centimeter: bare tray 6 squares, card wall 3 squares, stone row 4 squares. Each bar is labeled with its barrier.
 
-**Say (teacher):** "The bars are retreat in centimeters. Point to the barrier that lost the least. Say one thing it did well. Say one thing it did poorly."
+**Say (teacher):** "Hold up your own match for each barrier. The bars are retreat in centimeters. Point to the barrier that lost the least. Say one thing it did well. Say one thing it did poorly."
 
-**Key (teacher):** The card wall lost the least, 3. Both barriers did better than the bare tray. A card wall can turn soft and fall in water; a stone row lets water through the gaps. Accept any weakness the record or the picture supports.
+**Key (teacher):** The card wall lost the least, 3. Count three spaces from the wall bar to the bare bar. Both barriers did better than the bare tray. A card wall can turn soft and fall in water; a stone row lets water through the gaps. Accept any weakness the record or the picture supports.

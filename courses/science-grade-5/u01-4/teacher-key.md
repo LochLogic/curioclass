@@ -8,11 +8,11 @@ credit: All ours.
 
 # Teacher only: exits, retries and readiness
 
-Keep private. Name in Before class; never include in student printing.
+Keep private. Collect one independent response from everyone. Hold day 15 feedback until day 17. Mark one assigned retry per child separately from the two readiness records.
 
 ## s01-X8
 
-Same scale, cup, water, tablet and holder before and after. Include the initially separate tablet and retain all apparatus.
+Same whole-gram scale, water container, water, tablet and holder before and after. Accept any equivalent container and an annotated drawing covering both stages. Include the initially separate tablet and retain all apparatus.
 
 Look-fors: draws complete before/after boundaries with initially separate tablet and holder | justifies retained apparatus and same whole-gram scale
 
@@ -76,7 +76,7 @@ Samples: Each boundary keeps unseen parts through change. Sweetener parts remain
 
 ## s01-R17a
 
-Unseen air occupies the float. Dots represent parts smaller than visible grains.
+The record states that air was trapped. Unseen air occupies the float. Dots represent parts smaller than visible grains.
 
 Look-fors: shows air occupying float | explains unseen scale
 

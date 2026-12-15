@@ -18,6 +18,8 @@ Invented for practice. Keep the component strips separate.
 | N4 | Roots receive water and minerals. |
 | N5 | Leaves exchange matter with air. |
 
+Work alone before sharing your link.
+
 Resource: __________ Organism: __________ Strip: __________
 
 **s02-P32-1**

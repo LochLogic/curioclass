@@ -15,3 +15,5 @@ The child's sheet has four numbered lines with a printed gap. You read each sent
 4. "She made a ____ in her hair." (braid)
 
 Tag wrong spellings: "mal" or "mayl" for mail (Q, the team ai is not carried over or ay is used in the middle); "spra" (Q); "trale" (L); "braed" (Q); "brade" (L, a long sound spelled with the silent-e pattern). A short vowel read in place of the team is M. Record other spellings separately.
+
+Use this as the teacher copy for the paced dictation. Give each child only the four gaps without answers, once. Use the student page when it already has them. Repeat each sentence twice. Scan privately for a response at each gap and collect before comparing. Keep the practice words and the final letter strip separate.

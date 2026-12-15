@@ -11,6 +11,8 @@ credit: All ours.
 Teacher only. Open privately before class; never display or include in student print packets. One marking scale: shown, shown with help, not yet seen. Record access and mathematical help separately.
 
 
+Use the marks from every child for the guided check. If a response misses the action, model it again and check every retry before releasing the class. Keep these corrections separate from the sealed exit. Read one exit stem aloud, collect a paper from each child and allow fifteen minutes to review thirty papers. Record only words heard.
+
 ## s08-X135
 
 Put these mats from fewest to most.
@@ -67,7 +69,7 @@ Mark the whole solid.
 
 Key: The new long box, not the isolated rectangular face.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route B. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route B. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: The new long box, not the isolated rectangular face. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the whole box flat because its face is flat.
 
@@ -77,7 +79,7 @@ Join this turned shape to the same shape.
 
 Key: Upright square, not triangle or circle.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route C. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route C. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Upright square, not triangle or circle. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects the square because it is turned.
 
@@ -87,7 +89,7 @@ Mark the model that fits this ball.
 
 Key: Orange sphere, not green cone; target ball green.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route D. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route D. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Orange sphere, not green cone; target ball green. | Shown with help: correct after a mathematical prompt. | Not yet seen: Chooses the cone only because it is green.
 
@@ -247,7 +249,7 @@ Check this picture.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -257,7 +259,7 @@ Check this picture.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -267,7 +269,7 @@ Check this picture.
 
 Key: 1
 
-Look for: Quiet correction, three minutes, no maker/checker game: read 4 - 3; compare the supplied result picture, correct it if needed and record the value; immediate checking uses the supplied picture. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -277,7 +279,7 @@ Check this picture.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -287,7 +289,7 @@ Check this picture.
 
 Key: 1
 
-Look for: Read 4 - 3; compare supplied result picture, record value, partner feedback immediate. Not independent no-feedback evidence.
+Look for: Teacher file only. Withhold this case from all practice, game and home copies because a later connection check uses the expression. No student response or score.
 
 Shown: 1 with picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects matching result without checking.
 
@@ -707,7 +709,7 @@ Repair this new arrival record.
 
 Key: Three become four.
 
-Look for: Show three pieces gaining one, supplied result still three. Restore missing arrival mark and change label to four. Use instead of removal repair for unchanged-total need.
+Look for: Show three pieces gaining one, supplied result still three. Restore missing arrival mark and change label to four. Use for unchanged totals in Warm-up. The removal group meets separately during On your own.
 
 Shown: Three become four. | Shown with help: correct after a mathematical prompt. | Not yet seen: Keeps three after one arrives.
 
@@ -777,7 +779,7 @@ Sort these pictures onto their mats.
 
 Key: Four rings on the ring mat, two tabs on the tab mat, empty key mat.
 
-Look for: Four ring pictures and two tab pictures, each linked to its mat by a drawn line; nothing is cut; mat icons sit above a label line and are not counted; given ring/tab/key icon mats. Independent sort, no spoken explanation required. Three of the seven funded Model/Connected work minutes. | Shape: Sort a complete new reserved icon set, separate from the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
+Look for: Four ring pictures and two tab pictures, each linked to its mat by a drawn line; nothing is cut; mat icons sit above a label line and are not counted; given ring/tab/key icon mats. Independent sort, no spoken explanation required. Three of the seven funded minutes of On your own. | Shape: Sort a complete new reserved icon set, separate from the supplied-count ordering exit. Written feedback and formative revision return on day 136. Use these observations for teaching decisions; the unit assessment keeps its actual earlier-unit component records.
 
 Shown: Every card on its matching mat. | Shown with help: correct after a mathematical prompt. | Not yet seen: Tab placed on ring mat.
 
@@ -817,7 +819,7 @@ Mark whether the object is flat or solid.
 
 Key: Solid: the new horizontal cylinder.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route A. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route A. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Solid: the new horizontal cylinder. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the cylinder flat because it is sideways.
 
@@ -827,7 +829,7 @@ Tell where this object is compared with the container.
 
 Key: Behind: the cube partly hidden by the tall container from the fixed view.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route E. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route E. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Behind: the cube partly hidden by the tall container from the fixed view. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls behind in front.
 
@@ -837,7 +839,7 @@ Name this shape.
 
 Key: Cone: wide circular base, model lying sideways.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route F. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route F. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Cone: wide circular base, model lying sideways. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the cone a triangle.
 
@@ -847,7 +849,7 @@ Mark the picture that shows this object.
 
 Key: Sphere picture, not disk; actual sphere model alongside.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route M. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route M. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Sphere picture, not disk; actual sphere model alongside. | Shown with help: correct after a mathematical prompt. | Not yet seen: Rejects the sphere picture because paper is flat.
 
@@ -857,7 +859,7 @@ Link each part to its number in the matching equation.
 
 Key: Three squares linked to 3 and four triangles linked to 4 in 7 = 3 + 4.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route N. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route N. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Three squares linked to 3 and four triangles linked to 4 in 7 = 3 + 4. | Shown with help: correct after a mathematical prompt. | Not yet seen: Links both different parts to 3.
 
@@ -867,7 +869,7 @@ Mark the whole cylinder.
 
 Key: Whole short cylinder, not its circular end tracing.
 
-Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded Counting centers minutes. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route O. | Shape: Fresh assigned component transfer, never a full repeated battery.
+Look for: One first-unmet unit 7 component per child. Read up to nine route stems in 1.5 minutes; three minutes concurrent paper, six 45-second language turns and one minute collection/reset total ten. Unit 7 E/F language priority: six names on 136, then six each on 137 to 140 in five funded minutes during On your own. Paper marks never prove unheard names/relations. Written feedback after collection, independent revision on 142 before judgment. Unit 7 route O. | Shape: Fresh assigned component transfer, never a full repeated battery.
 
 Shown: Whole short cylinder, not its circular end tracing. | Shown with help: correct after a mathematical prompt. | Not yet seen: Calls the whole cylinder flat because its end is flat.
 
@@ -887,7 +889,7 @@ Check the supplied 1 plus 1 picture.
 
 Key: 2
 
-Look for: Read 1+1 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
+Look for: Read 1+1 beside its supplied object picture. Child checks the known result and marks paper; use a partner check or an individual flap check during private observation windows. Rotate at least two nonzero-addend additions and one removal per game. With partners switch after 45 seconds. No independent bare-fact station or reserved expression.
 
 Shown: 2, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
 
@@ -897,7 +899,7 @@ Check the supplied 2 plus 2 picture.
 
 Key: 4
 
-Look for: Read 2+2 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
+Look for: Read 2+2 beside its supplied object picture. Child checks the known result and marks paper; use a partner check or an individual flap check during private observation windows. Rotate at least two nonzero-addend additions and one removal per game. With partners switch after 45 seconds. No independent bare-fact station or reserved expression.
 
 Shown: 4, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
 
@@ -907,7 +909,7 @@ Check the supplied 1 plus 4 picture.
 
 Key: 5
 
-Look for: Read 1+4 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
+Look for: Read 1+4 beside its supplied object picture. Child checks the known result and marks paper; use a partner check or an individual flap check during private observation windows. Rotate at least two nonzero-addend additions and one removal per game. With partners switch after 45 seconds. No independent bare-fact station or reserved expression.
 
 Shown: 5, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
 
@@ -917,7 +919,7 @@ Check the supplied 5 take away 1 picture.
 
 Key: 4
 
-Look for: Read 5-1 beside its supplied object picture. Child checks the known result and marks paper; immediate partner feedback. Rotate at least two nonzero-addend additions and one removal per game, 45-second maker/checker turns then switch. No independent bare-fact station or reserved expression.
+Look for: Read 5-1 beside its supplied object picture. Child checks the known result and marks paper; use a partner check or an individual flap check during private observation windows. Rotate at least two nonzero-addend additions and one removal per game. With partners switch after 45 seconds. No independent bare-fact station or reserved expression.
 
 Shown: 4, supported by the picture. | Shown with help: correct after a mathematical prompt. | Not yet seen: Does not check both pictured parts.
 
@@ -927,6 +929,6 @@ Rin has nine paper sails. Rin moves one sail away. Show why the count is one les
 
 Key: Eight sails remain, with the removed one separated from the original nine.
 
-Look for: Read the invented context and one ask aloud. Look for eight remaining marks and the separated single moved sail, preserving the original whole. Three independent paper minutes at the end of Connected work; no extra heard turn. Written feedback afterward, independent day 139 center revision, retain the revised formative record. | Shape: Produce a complete new one-less story/change explanation; practice repairs a supplied partial square record, never this nine-sail case or a complete blank response.
+Look for: Read the invented context and one ask aloud. Look for eight remaining marks and the separated single moved sail, preserving the original whole. Three independent paper minutes at the end of On your own: separate changes; no extra heard turn. Written feedback afterward, independent day 139 revision during On your own, retain the revised formative record. | Shape: Produce a complete new one-less story/change explanation; practice repairs a supplied partial square record, never this nine-sail case or a complete blank response.
 
 Shown: Eight retained marks and one distinct moved mark account for all nine. | Shown with help: correct after a mathematical prompt. | Not yet seen: Still shows nine on the original mat after the move.

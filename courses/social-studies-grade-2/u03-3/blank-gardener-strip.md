@@ -7,10 +7,10 @@ credit: ours
 ---
 # Ana and the seedlings
 
-Pair ______________________
+Name ______________________
 
 | What Ana learned | What Ana invented | What more was made |
 |---|---|---|
 | ______ | ______ | ______ |
 
-Draw or write one word in each box.
+Work alone. Draw or write one word in each box.

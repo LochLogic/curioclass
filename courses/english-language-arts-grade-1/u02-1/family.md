@@ -13,7 +13,7 @@ This unit our class looks at the sky. We read about the sun, the moon and the st
 
 If you like, look at the sky together some day and ask your child what they notice. Please never look straight at the sun. There is nothing to send back, and any day can be skipped.
 
-A short book with pictures is plenty for reading together. Ask your child what the words tell and what the pictures show. Thank you for sharing this with us.
+A short book with pictures is plenty for reading together. Ask your child what the words tell and what the pictures show. Let your child show an answer alone and write a word you say.
 
 ## Spanish
 
@@ -21,4 +21,4 @@ Esta unidad nuestra clase mira el cielo. Leemos sobre el sol, la luna y las estr
 
 Si lo desean, miren el cielo juntos algún día y pregunten a su hijo o hija qué observa. Por favor, nunca miren directamente al sol. No hay nada que devolver, y cualquier día se puede omitir.
 
-Un libro corto con dibujos es suficiente para leer juntos. Pregunten qué dicen las palabras y qué muestran los dibujos. Gracias por compartir esto con nosotros.
+Un libro corto con dibujos es suficiente para leer juntos. Pregunten qué dicen las palabras y qué muestran los dibujos. Dejen que su hijo o hija muestre una respuesta sin ayuda y escriba una palabra que ustedes dicten.

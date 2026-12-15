@@ -18,5 +18,10 @@ Teacher note. Copying practice only on 100; the title rule is taught on 102. The
 The Courtyard Club
 
 Book 1: The Courtyard Club: The Missing Plan
+
 Book 2: The Courtyard Club: A Place for Everyone
 <!-- reading-text:end -->
+
+## Sources
+
+Curio Class original. Titles from g3-u3-01 and g3-u3-02.

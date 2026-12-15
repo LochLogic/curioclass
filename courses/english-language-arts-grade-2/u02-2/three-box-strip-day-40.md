@@ -5,6 +5,22 @@ unit: 2.2
 version: draft, not yet taught
 credit: ours
 ---
-# Three-box strip (day 40)
+# Lina's Pages
 
-A strip of paper folded into three boxes labeled **Beginning**, **Middle** and **Ending**. After the story is read aloud twice, the child draws or writes one key idea in each box, with the text covered. Below the strip, two lines: **The beginning introduces ___** and **The ending concludes ___**. The teacher collects the strip as evidence and does not help.
+Name ___________________     Day 40
+
+Beginning     |     Middle     |     Ending
+
+{sketch}
+
+## 1
+
+Lina's Pages. Show what the beginning introduces.
+
+______________________________
+
+## 2
+
+Lina's Pages. Show what the ending concludes.
+
+______________________________

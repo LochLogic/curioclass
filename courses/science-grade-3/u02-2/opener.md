@@ -14,7 +14,13 @@ Six days, 23 to 28. Day 23 asks whether a rubbed comb lifts light paper bits mor
 
 ## How the days run
 
-Each day is 45 minutes. Days 25 and 26 start with the weather record. Each day takes a short return and repair of 2 minutes a letter, the main work, a 3-minute exit and a few minutes of clean-up. Two observers a day write the living record in 2 minutes. Day 27 reserves 10 minutes for six children to hand-pollinate flowering plants while the rest sketch.
+Days 23 to 28 take 45 minutes each. Show the comb plan, the switch counts, the user, the two latch targets, the facing ends and finally the revised checks. Days 24 and 28 begin their explanations with the class tables. Six teams share apparatus. A handling pair and an observing trio exchange jobs. Everyone keeps a record. During the ten-minute pollination slot three pairs stagger their visits so each child still sketches. Day 25 has a separate oral turn for every child in place of the table scan.
+
+If damp, say these counts are invented for practice. At 1 cm, 6, 5, 6 bits lifted. At 3 cm, 2, 3, 2. At 6 cm, none seen on all tries. If the switch record is missing, use this weaker record, invented for practice. A teacher's switched nail lifted 4, 3 and 4 clips on successive tries. On switching off, none stayed up each time.
+
+Use a sheet for boards. Give everyone time to commit before the signal. Reshow after a correction. Choose the small group from the last tickets and release children back to their own records. Talk is optional.
+
+At the exit, give each child only today's picture strip. Keep the read-aloud prompts with you. Read one at a time, waiting for everyone to finish the paper part first. Children whisper each oral answer and show the reasoning with hands or by pointing on their own strip. Thumbs up means yes, down means no. Hold or repeat the full signal until scanned. Read six tables of five, ten seconds per table for each prompt. Log exceptions on a seating chart and tick each table when complete. Check the papers after class. Count missing evidence separately from a wrong claim.
 
 ## The ideas, at an adult's level
 
@@ -36,7 +42,7 @@ Wrong answers are voiced as "someone might say". No child is the example of a mi
 
 ## Supplies
 
-Day 23: comb, wool cloth, paper bits, distance strips. A balloon on hair is by choice only, after allergy checks, inflated by an adult, who removes fragments. Day 24: the teacher demonstrator and eye protection for every child. Days 26 and 27: six cardboard cupboard models, 12 magnets, 18 washers, tape, eye protection. Count magnets and washers out and back. Keep magnets from phones and tablets.
+Day 23: comb, wool cloth, paper bits, distance strips. A latex-free balloon on hair is by choice only, after latex and allergy checks, inflated by an adult, who removes fragments. Day 24: the teacher demonstrator and eye protection for every child. Days 26 and 27: six cardboard cupboard models, 12 magnets, 18 washers, tape, eye protection. Count magnets and washers out and back. Keep magnets from phones and tablets.
 
 ## A room with nothing
 

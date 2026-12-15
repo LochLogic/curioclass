@@ -13,16 +13,20 @@ Four days, 1 to 4. On day 1 the class sees the teacher's morning tracing of a st
 
 ## How the days run
 
-Each day is 35 minutes. Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the chart and the question board; each child holds an own paper record. Never look straight at the sun; the moon log and the stick are enough. A child may always pass; a partner may point instead.
+Allow 35, 30, 33 and 34 minutes respectively. Days 1 to 6 form one investigation. Have everyone retrieve something visible. Check the matching weather positions on day 1, the tip on day 2, the clock order and opposite side on day 3 and the first moon picture on day 4. Have all show together. Retrace any missed step and check again before work alone. Circulate during drawings and gather a small group from the last exit. Day 3 starts from the chart and saves partner talk for after four solo predictions.
+
+Read the full prompts from the card guides. Prepare large sketches for the display using the descriptions. Keep the choices in the order given. Point across them and count aloud. Everyone chooses privately and shows that many fingers at chest height on your signal. Read across six rows of five, noting exceptions before changing cards. For limited movement offer a personal copy to touch or an eye gaze choice. Allow 30 times ten seconds after class for the record sheet, including day 1 drawings. Return the tickets the next day. The six voices heard in practice are for talk only.
+
+ Children read very little: every question is spoken and every answer is a touch, a drawing or a few words. The teacher keeps the chart and the question board; each child holds an own paper record. Never look straight at the sun; the moon log and the stick are enough. Children may pass in public talk. Each gives their own response.
 
 ## The ideas, at an adult's level
 
 - **The shadow moves because the sun seems to move.** The shadow lies on the side away from the sun. Children say "the sun is on the other side." They are not taught why the sun seems to move.
-- **A pattern repeats.** Dots went left, middle, right on day 2, and again on another day. Repeated records let us predict the next place.
+- **A pattern repeats.** Compare marks at matching times from the same fixed view. They may run either way. Repeated records let us predict the next place.
 - **The moon seems to move too.** Timed pictures show it low, then high, then lower across fixed landmarks. The clock times in the pictures differ on purpose and the moon does not rise at the same time each day.
 - **The moon can be in the day sky.** A pale moon in a bright sky is a real observation.
 - **Each card has its own view.** Left and right on one card cannot be compared with another card. Say this aloud. If our stick runs the other way round, say so.
-- **All pictures here are invented for practice.** Say so every time. The fallback look when no moon is up is a saved picture, said aloud to be one.
+- **Identify the record.** Name a saved picture and its date. Say when pictures are invented for practice. If a look is lost, use one complete dated sequence for comparison. Without saved marks, sketch an invented morning, late morning and afternoon sequence with left, middle and right dots.
 
 ## The errors, in plain words
 

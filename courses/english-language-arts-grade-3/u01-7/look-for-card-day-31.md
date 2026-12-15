@@ -5,9 +5,9 @@ unit: 1.7
 version: draft, not yet taught
 credit: ours
 ---
-# Look-for card (days 31 to 34)
+# Look-for card (days 31 to 34 and 36)
 
-A small card for each pair, to use as partners read each other's draft. Each look-for is a yes or a not yet. Say aloud: "Look for one thing at a time."
+A small card for each pair, to use as partners read each other's draft. Each look-for is a yes or a not yet. Mark one thing at a time.
 
 - My partner's topic sentence names a strategy.
 - Related facts are together.

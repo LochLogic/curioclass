@@ -8,7 +8,7 @@ credit: ours
 
 # Day 3 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. The washer starts at 17 centimeters and stops at 28 centimeters. A repeat starts at 3 centimeters and stops at 16 centimeters. Record both travel distances with units.
 

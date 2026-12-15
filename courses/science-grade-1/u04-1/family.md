@@ -9,16 +9,16 @@ credit: ours
 
 ## English
 
-In this unit we ask why things make sound. We pluck a rubber band on a box guitar and tap a paper-covered box drum, and we watch and feel what moves. Then we ask a second question: can sound make something else move? We test it with our eyes and hands, and we explain it with what we saw. School provides everything and keeps every test at a quiet classroom level.
+What moves when we hear a sound? We pluck a band on a box guitar. We watch it blur and listen as we gently stop it. We also watch a paper strip with sound off and on. Then we compare a drum and a guitar and see what happens to rice under a cover.
 
-Your child does not need to read or write. They can point, draw, act it out or tell you in any language.
+Your child will draw what happened and show a choice on a card. They can explain by pointing, acting it out or speaking any language. Humming is optional. School provides everything and keeps sounds at classroom level.
 
-One easy thing to try: gently tap a metal spoon or a pot lid and listen, then lay a hand on it and listen again. What changed? Any answer is a good answer. There is nothing to send back to school.
+At home, ask your child to show with their hands how the band moved. There is nothing to send back.
 
 ## Spanish
 
-En esta unidad nos preguntamos por qué las cosas hacen sonido. Pulsamos una liga en una guitarra de caja y tocamos con suavidad un tambor de caja cubierto de papel, y miramos y sentimos qué se mueve. Después nos preguntamos si el sonido puede hacer que otra cosa se mueva. Lo probamos con los ojos y las manos, y lo explicamos con lo que vimos. La escuela da todo y mantiene cada prueba a un nivel de sonido tranquilo.
+¿Qué se mueve cuando oímos un sonido? Pulsamos una liga en una guitarra de caja. Vemos que se ve borrosa y escuchamos qué pasa al detenerla con suavidad. También observamos una tira de papel con y sin sonido. Luego comparamos un tambor y una guitarra y observamos unos granos de arroz bajo una cubierta.
 
-Su hijo o hija no necesita leer ni escribir. Puede señalar, dibujar, actuar o contarles en cualquier idioma.
+Su hijo o hija dibujará lo que pasó y señalará su respuesta en una tarjeta. Puede explicarlo con gestos o en cualquier idioma. Tararear es opcional. La escuela proporciona todo y mantiene el volumen a un nivel adecuado para el salón.
 
-Algo fácil para probar: den un golpecito suave a una cuchara de metal o a la tapa de una olla y escuchen; luego pongan una mano encima y escuchen otra vez. ¿Qué cambió? Cualquier respuesta sirve. No hay nada que devolver a la escuela.
+En casa, pídale que muestre con las manos cómo se movía la liga. No hay que entregar nada.

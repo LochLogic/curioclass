@@ -5,7 +5,7 @@ unit: 7.4
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Use the same front view for both asks. Show only the picture for oral turns. Keep the separate paper record private.
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Each child whispers or signs each answer, shaping the object with hands, then showing its position with one hand against the other. Scan all responses separately before the paper mark. Record the actual words privately on the full roster. Use the same front view for both asks. Show only the picture for oral turns. Use Side 2 only after both class responses. Record 25 to 27 on name and 28 to 30 on position today, then complete the roster on days 131 to 133.
 exit: half
 ---
 # Day 130 picture slip

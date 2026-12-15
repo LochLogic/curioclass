@@ -18,17 +18,19 @@ Source-sourcing returns maker, date, audience and purpose. Add format: how infor
 ## Errors and response
 P: answer use is only class preference. J: decoration replaces usefulness. A/B/Q: agreement, official origin or promotion substitutes for relevance. C/K/L: opinion or checkability is treated as proof. D/N: source titles replace the actual matched detail.
 More than a third missing: teach one priority to all. Otherwise meet one group.
-Return all papers with one written move in the named slot. Normal repairs use five opening minutes and five work minutes.
-Day 29 has only five opening repair minutes. Never replace the model with a repair.
+Return all papers with one written move in the named slot. Use up to five Warm-up minutes on one repair and continue with the group during On your own.
+Day 29 has four Warm-up minutes and a one-minute plan check. Never replace the model with a repair.
 Judge content separately from grammar, handwriting and access support.
 Use shown, shown with help, or not yet seen. Leave unattempted components blank.
 
 ## Turns and feedback
-Pairs take two 45-second turns in parallel. Six teacher-heard comments take 4.5 minutes.
-Collect paper from everyone else and return it the next named day.
+Pairs take two 45-second turns in parallel. Check every child's response before the next step. Collect every individual paper and return it on the named day.
 Days 28 and 29 each reserve 25 minutes: thirty findings take 22.5 minutes, transitions 2.5.
 Private desk findings use the same roster. Retain parallel listener replies; E8b judges them once.
-Day 38 holds four sequential five-minute groups, one priority per student.
+Day 38 holds up to four five-minute groups, one priority per student.
+
+## Daily checks
+On day 18, use ten minutes of On your own for the day 17 diagram group, then five for the caretaker group. Save the loose blank headings on day 22. File both worked sides.
 
 ## Supplies and access
 Country Atlas; Goods Connections Map; question-board; source-log; practice-17 to practice-22; separate exit half slips; unit record; family note.

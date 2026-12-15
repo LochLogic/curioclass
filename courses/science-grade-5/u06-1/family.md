@@ -18,6 +18,7 @@ No classroom water will be tasted or taken home.
 The school checks materials, allergies, protection and washing before handling.
 If safe handling cannot fit, children use clearly labeled practice records.
 Those records support reasoning; they do not show hands-on testing.
+Everyone shows an idea on paper before working alone.
 Your child may explain one model arrow or an evidence limit.
 No purchase, household information, home-water test or campaign participation is requested.
 Students 18 or older receive this note themselves.
@@ -32,6 +33,7 @@ Nadie probará el agua del aula ni la llevará a casa.
 La escuela revisa materiales, alergias, protección y lavado antes de manipularlos.
 Si no es posible trabajar con seguridad, usaremos registros de práctica claramente identificados.
 Esos registros apoyan el razonamiento, pero no demuestran pruebas realizadas personalmente.
+Cada estudiante muestra una idea en papel antes de trabajar por su cuenta.
 Su estudiante puede explicar una flecha o un límite de la evidencia.
 No pedimos compras, información del hogar, pruebas domésticas ni participación en campañas.
 Estudiantes de 18 años o más reciben esta nota directamente.

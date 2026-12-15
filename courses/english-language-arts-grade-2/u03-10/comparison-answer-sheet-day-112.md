@@ -7,10 +7,12 @@ credit: ours
 ---
 # Comparison answer sheet (day 112)
 
-Two lines are said to you. Write or say which is for a visitor and which is for a friend.
+Two lines are said to you. Write which is for a visitor and which is for a friend.
 
 Line one is for: ______________
 
 Line two is for: ______________
 
 A word that told me: ______________
+
+Why each line fits: __________________________

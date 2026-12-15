@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: science-grade-1
 unit: 8.1
 version: draft, not yet taught
@@ -7,11 +8,11 @@ credit: ours
 ---
 # Day strip key for the adult who prints them
 
-Teacher only. Keep this page off every child sheet: children never see a clock value. Times are standard time, copied on 2026-11-19 from the federal sunrise and sunset table (Astronomical Applications, U.S. Naval Observatory; Denver 39.74 north, 104.99 west, seven hours west; Boston 42.36 north, 71.06 west, five hours west). They are calculated records, not our own sightings, and they do not show cloud. If the school is in Denver or Boston, use the other city for the day 64 set and the held-back sets, and draw the class archive from your own town.
+Teacher only. Keep this page off every child sheet: sunrise and sunset times stay here. Times are standard time, copied on 2026-11-19 from the federal sunrise and sunset table (Astronomical Applications, U.S. Naval Observatory; Denver 39.74 north, 104.99 west, seven hours west; Boston 42.36 north, 71.06 west, five hours west). They are calculated records, not our own sightings, and they do not show cloud. If the school is in Denver or Boston, use the other city for the day 64 set and the held-back sets. Draw the class archive from your own town. Keep the check and fresh sets distinct. Match the child sheets to any change of city.
 
 ## How a strip is drawn
 
-One bar for a whole day, midnight at the left end to midnight at the right end, the same length on every strip: 24 cm on a child's paper (1 cm to the hour) and 48 cm for the large strip (2 cm to the hour). The dark part is solid black. The light part is white, from the sunrise picture (a half sun with rays and an arrow pointing up) to the sunset picture (a half sun with rays and an arrow pointing down). A strip carries its date only; season words are read aloud or sit on the paper labels. No child is asked to read a time. The reports on the cards are the clock time on the wall.
+One bar for a whole day, midnight at the left end to midnight at the right end, the same length on every strip: 24 cm on a hand-drawn master (1 cm to the hour) and 48 cm for the large strip (2 cm to the hour). The printed sets scale all 24 units to 18 cm to fit the page. Use the same print size within a set. Multiply both endpoints below by 0.75 to match the printed copies. The dark part is solid black. The light part is white, from the sunrise picture (a half sun with rays and an arrow pointing up) to the sunset picture (a half sun with rays and an arrow pointing down). A strip carries its date only; season words are read aloud or sit on the paper labels. No child is asked to read a time. The reports on the cards are the clock time on the wall.
 
 ## The records
 
@@ -49,6 +50,15 @@ The day 64 report's 5:30 is wall-clock daylight time; on the standard-time strip
 
 Seattle times are standard time (UTC minus 8, no daylight saving), read on 2026-11-22 from the same federal one-day service at 47.61 north, 122.33 west.
 
+## Exit sets and responses
+
+Print one set per child. Separate the two days in each file and seal each day's set on its own. Cut the dated strips loose and keep each label with its original row until the child responds. Keep day 65 in printed order. Use the existing oral prompts, one at a time. Everyone holds each response for a sweep. Allow 30 seconds per sweep, six rows of five at five seconds a row. Repeat an unclear view before moving on. Mark the same look-fors for actions as for speech.
+
+- **X9a and X9b.** Read the invented report and give the September 18 square. Check the finger on the white part between the two sun pictures. Dark means D. Next, look for the child to bring the strip to the square and indicate its light part. One raised finger shows that the report covers one moment. An open hand claiming that the report covers the whole day means C. Do not infer C from a missing response.
+- **X62a and X62b.** Lay October under fall, January under spring and April under winter. Check for January and April lifted together. Moving October alone is a sorting slip. After the sweep put January under winter and April under spring. All indicate the winter light part against both others, then show a thumb down for shorter than both. Level means equal (A), up means longer.
+- **X63a, X63b and X63c.** Check for all three dated strips. The equal suns are a drawing. Treat reliance on the noon report as C. Then check two slides with sunrises together. Winter ends sooner than fall and sooner than spring. Expect a thumb down twice, one signal after each slide. Level means equal (A), up means longer (B).
+- **X65a and X65b.** Use the setup directions silently. Read only the claim and prompts aloud. Pip calls the third strip winter. Thumbs down rejects the claim. The middle strip has the shortest light part. Hold it up only after the first sweep. Each child touches the white part of that strip on their own copy. A dark choice shows D. Record B only for a winter-longest claim without reversed shading.
+
 ## Checks before printing
 
-Every bar has the same total length. Each strip is drawn from the exact times (the Oct. 1 light part is 11.75 cm, read as 11.8; the Feb. 2 light part is 10.23 cm, read as 10.2). Day 63 class strips (Oct. 1, Jan. 5, Mar. 2) have light parts of 11.8, 9.5 and 11.4 cm at 1 cm to the hour, so winter is about 2.3 cm shorter than fall and 1.9 cm shorter than spring: the gap shows. The day 63 exit pair (Oct. 25 and Jan. 25: 10.8 and 10.0 cm) is closer, so print the exit strips large. Nov. 3 (10.4 cm) is shorter than Oct. 1 and still fall; Feb. 2 (10.2 cm) is winter and nearly as long as Nov. 3, so on day 62 children compare each group's strips, not one pair.
+Every bar has the same total length. Each strip is drawn from the exact times (the Oct. 1 light part is 11.75 cm, read as 11.8; the Feb. 2 light part is 10.23 cm, read as 10.2). Day 63 class strips (Oct. 1, Jan. 5, Mar. 2) have light parts of 11.8, 9.5 and 11.4 cm at 1 cm to the hour, so winter is about 2.3 cm shorter than fall and 1.9 cm shorter than spring: the gap shows. The day 63 exit pair (Oct. 25 and Jan. 25: 10.8 and 10.0 cm) is closer, so align sunrise pictures carefully. Enlarge all three equally if needed. Nov. 3 (10.4 cm) is shorter than Oct. 1 and still fall; Feb. 2 (10.2 cm) is winter and nearly as long as Nov. 3, so on day 62 children compare each group's strips, not one pair.

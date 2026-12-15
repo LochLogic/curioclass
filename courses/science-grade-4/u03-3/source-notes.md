@@ -9,14 +9,15 @@ item_ids: s03-P48-source;s03-P48-research
 
 # Research notes
 
-Name: __________ Date: __________
+Collector: __________ Date: __________
 
 Record one claim from the account and its paragraph number.
 
 | Claim in my words | Paragraph number | What it helps us decide |
 |---|---|---|
 | | | |
-| | | |
+
+Show the paragraph number beside your claim.
 
 Record what the six receivers detect in quiet and conversation at fixed positions.
 

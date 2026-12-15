@@ -138,7 +138,9 @@ def grade(course):
     """The course's grade as a number (K is 0), read from data/plans/frames.csv; None for a course with no frame row."""
     cm = plan.course_meta(course)
     if cm:
-        return 0 if cm[1] == 'K' else int(cm[1])
+        # a banded course (k-2, 3-5, 9-12) counts as its youngest grade, so the young-reader caps still hold
+        low = cm[1].split('-')[0]
+        return 0 if low.upper() == 'K' else int(low)
     m = re.search(r'(\d+)$', course)
     return int(m[1]) if m else None
 
@@ -151,6 +153,8 @@ def course_name(course):
         subj, _, g = course.rpartition('-')
     subj = {'ela': 'English language arts',
             'social-studies': 'social studies'}.get(subj, subj)
+    if '-' in g:
+        return 'grades %s %s' % (g.upper(), subj)
     return ('kindergarten %s' % subj) if g == 'K' else 'grade %s %s' % (g, subj)
 
 

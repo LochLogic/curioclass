@@ -5,6 +5,7 @@ unit: 7.2
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Use the copy on the student page once. Act out removal before completing the crossings alone.
 ---
 # Practice 124
 

@@ -13,7 +13,15 @@ Children check a note against a photograph and its caption, ask one question of 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. Day 96 uses photograph pages held by pairs. Day 97 uses the talk card and the tally child, and no recording is made. Day 98 lays the model's sentences in order and names each job. In the foundations block, cycle 16 closes with a written check on day 97 and cycle 17 begins on day 98 (-tch, -ch, -er, -est).
+Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
+
+- **Day 96.** Photo evidence. Scan every response before releasing the class for 30 minutes of individual work. Reveal the reserved photo only now. Show agreement or disagreement, point to the corrected location and indicate what the caption names.
+- **Day 97.** Discussion from notes. Scan every response before releasing the class for 15 minutes of individual work. Swap speaker roles. Signal a question with a raised finger, point to the evidence and show the card used.
+- **Day 98.** Paragraph jobs. Scan every response before releasing the class for 24 minutes of individual work. Point to the definition, its word and the ending as each job is explained.
+
+In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
+
+For each spoken ticket, ask the printed prompts in order. Both partners answer each one. Have listeners note a word or draw what they heard on separate named slips. Scan all signals before revealing the answer. Collect the slips. Use direct evidence for marks and follow up unclear responses privately. Keep the heard column for oral observations only.
 
 ## The ideas, at an adult's level
 

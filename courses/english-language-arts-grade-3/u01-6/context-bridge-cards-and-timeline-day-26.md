@@ -7,7 +7,7 @@ credit: ours
 ---
 # Context bridge cards and picture timeline (day 26)
 
-Eight minutes at the start of day 26, before the retelling. Read the context text aloud once. Then children place four cards on the timeline in order. The teacher names slavery and freedom plainly, says "enslaved people" and does not ask what it was like or for family stories.
+Eight minutes after the Warm-up on day 26, before the retelling. Read the context text aloud once. Then children place four cards on the timeline in order. The teacher names slavery and freedom plainly, says "enslaved people" and does not ask what it was like or for family stories.
 
 ## Four cards (one fact each)
 
