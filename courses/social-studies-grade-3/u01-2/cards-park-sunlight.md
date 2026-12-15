@@ -7,7 +7,7 @@ credit: National Park Service pages, reworded
 ---
 # Park cards: Death Valley and Great Smoky Mountains (day 6)
 
-Two cards with credit. Print each fact on the card; read aloud once. Sources: National Park Service pages 6A, 6B, 6C, read 2026-11-21; locations from source 6D.
+Two cards per child. Mark the rain fact on each. Print each fact on the card; read aloud once. Sources: National Park Service pages 6A, 6B, 6C, read 2026-11-21; locations from source 6D.
 
 **Card 1. Death Valley National Park (California and Nevada).** The park gets under 2 inches of rain in a year. Summer temperatures can reach 120 degrees Fahrenheit. Four mountain ranges stand between the valley and the sea and block much of the rain.
 

@@ -13,7 +13,10 @@ Two days of 40 minutes. Day 1 opens the unit's big question, Why is our town whe
 
 ## How the days run
 
-Day 1: hook, biography with three boxes (who, where, who cares today), wonder cards, the Jo Card, the exit. Day 2: a short repair, a worked example with the library volunteer strips, pairs sorting draft question cards, the garden question cards, the day 2 record, the exit. Each day's exit is one printed card (cards-exits-1-2.md) that every child answers in writing; the day's six are also heard.
+Give each child their own sources, response sheet and work pages. In Warm-up scan every child's recall. In Together inspect each response before moving on. Return to the source and repeat a missed step. Use the last exit to choose a flexible group during On your own. Everyone answers the fresh exit alone. Collect the marked maps, boxes and slips together.
+
+- Day 1. Who and where. Show: mark the page. Allow 17 minutes for On your own.
+- Day 2. Fact or priority. Show: cards. Allow 20 minutes for On your own.
 
 ## The ideas, at an adult's level
 
@@ -36,3 +39,7 @@ A free, credited photograph and page for the town landmark, the town map, the bi
 Say the biography aloud. Draw three boxes on the board for before, action and after. Write the questions on paper strips and sort them on the floor. Children answer the exit on a half sheet the teacher copies from the board.
 
 No child reports on home, family, money, religion or how they came to live here. A child may pass in talk.
+
+## Preparing the fresh copies
+
+Day 1 uses the Bridge Card after Jo. Day 2 uses the first two responses in the student exit box and the third on the slip.

@@ -7,22 +7,46 @@ credit: ours
 ---
 # Exit cards, days 7 to 10
 
-Print "invented for practice" at the bottom of each card. Plain black line on white. Every child answers in writing; the day's six are also heard.
+Print "invented for practice" at the bottom of each card. Plain black line on white. Give each child the fresh card at the exit. Read once. Everyone answers alone on paper. Collect maps, slips and exit boxes.
 
 ## Day 7: Clover Court Map
 
-Title Clover Court. Legend: a ring with a dot is the fountain; a short bar is the bench; a gap in a line is the gate; a blue square is the flower bed. A north arrow points to the right edge. The fountain in the middle and the bench straight above it on the page, two bars apart. Ask: use the legend to circle the fountain; which way is the bench from the fountain; about how many bars apart.
+Use the Clover Court Map. Mark the map and use the slip and exit box.
+
+Clover Court Map, invented for practice. Use the legend to circle the fountain.
+
+On the Clover Court Map, which way is the bench from the fountain?
+
+On the same map, about how many bars apart are the bench and fountain?
 
 ## Day 8: Reed Pond Card
 
-A map with a pond, a creek, a hill and a gate, and a legend with a symbol for each, with the pond and gate four bars apart. Ask: about how many bars apart are pond and gate; name one physical feature on the card; which part told you what the pond's symbol stands for.
+Use the Reed Pond map with its legend and scale bar.
+
+Reed Pond Card, invented for practice. About how many bars apart are pond and gate?
+
+Reed Pond Card. Name one physical feature on the card.
+
+Reed Pond Card. Which part of the map told you what the pond's symbol stands for?
 
 ## Day 9: Landmark Exit Caption
 
-A photograph card of a depot with the caption "Mill Road Depot, 1912: freight trains stopped here." Beside it, a small new town map with a legend shows the depot and four other places by symbol, none named. Ask: what past use does the caption say? Then: use the legend to find the depot, and circle it.
+A photograph card of a depot with the caption "Mill Road Depot, 1912: freight trains stopped here." Beside it, a small new town map with a legend shows the depot and four other places by symbol, none named.
+
+Landmark Exit Caption, invented for practice. What past use does the caption say?
+
+Exit map, invented for practice. Use the legend to find the depot, and circle it.
 
 ## Day 10: Stone Yard Plan
 
-Words only: "Stone Yard has a gate on the west side and a well on the east side, with a path between. One grid step is 5 meters." Children draw the map and add a legend, a north arrow and a scale bar for one grid step.
+Stone Yard has a gate on the west and a well on the east. A path runs between them. One grid step is 5 meters.
+
+Stone Yard Plan, invented for practice. Draw gate west, well east, path between.
+
+On the Stone Yard map, add a legend that tells what each symbol stands for.
+
+On the Stone Yard map, add a north arrow.
+
+On the Stone Yard map, add a scale bar for one grid step.
 
 The teacher key is in key-exits-7-10.md, a separate piece. Do not give it to children.
