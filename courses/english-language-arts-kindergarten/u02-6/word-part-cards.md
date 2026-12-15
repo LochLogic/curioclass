@@ -11,7 +11,7 @@ Eight cards for pairs on day 58, large letters, with a small picture on each. Ch
 
 ## The cards
 
-- refilled: a cup filled again (re-).
+- rewrapped: a box wrapped again (re-).
 - retell: a story told again (re-).
 - reopen: a door opened again (re-).
 - precut: a loaf cut before the meal (pre-).

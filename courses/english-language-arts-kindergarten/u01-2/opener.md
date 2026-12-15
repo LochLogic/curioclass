@@ -13,7 +13,7 @@ Days 6 to 8 turn the sharing story into the class's first writing. On day 6 the 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds a short reread of the sharing story, the writing and a five-minute exit (days 6 and 7). The foundations block holds a chant, the letter work for the day, and five 8-minute rotations of six children. Day 8 swaps the exit for the reteach and retry.
+Each day is 120 minutes in two blocks of 60. The topic block holds a short reread of the sharing story, the writing and a seven-minute exit (days 6 and 7). The foundations block holds a warm-up, the letter work for the day, a 30-minute rotation in which you meet two groups of up to six for fifteen minutes each while everyone else works alone at stations, and a five-minute exit every child answers. Day 8 runs its own response groups. Day 8 swaps the exit for the reteach and retry.
 
 ## The ideas, at an adult's level
 
