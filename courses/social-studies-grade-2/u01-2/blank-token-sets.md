@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fact and opinion tokens
 
-Cut out. Each pair gets six of each.
+Cut out. Each child gets six of each.
 
 | I can check this on the picture | this is what someone thinks |
 |---|---|

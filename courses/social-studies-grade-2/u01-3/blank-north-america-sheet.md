@@ -4,12 +4,13 @@ course: social-studies-grade-2
 unit: 1.3
 version: draft, not yet taught
 credit: ours
+teacher_note: Hold for the day 12 exit. Read the bank aloud. Use this sheet alone for the five answers. Then check each child pointing from the key to the river.
 ---
 # Label North America
 
 Name ______________________
 
-Write a word from the bank at each arrow. The key says what the lines mean.
+Use the word bank and the map key. By each number, write one North American name for the kind of place the arrow points to.
 
 | Word bank |
 |---|
