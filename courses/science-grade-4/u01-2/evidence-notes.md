@@ -10,6 +10,10 @@ credit: ours
 
 Record source: __________________  Date: _______________
 
+Work alone. Match each observation to a trial before writing.
+
+Contact: ______  Farther travel: ______  Same start: ______
+
 Write three short evidence notes from our repeated marble trials.
 
 Repeated outcome: ____________________________________________

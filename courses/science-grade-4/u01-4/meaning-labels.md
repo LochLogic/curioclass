@@ -10,17 +10,25 @@ credit: ours
 
 Invented for practice.
 
-Cards:
+On your own, sort all six labels. Compare with a partner afterward.
 
-- Rightward contact push on the block.
-- Energy transferred into block motion.
-- Energy transferred into sound.
-- Energy transferred into slight warming of objects and nearby air.
+A. Truck pushes block right.
+
+B. Block pushes truck left.
+
+C. Block motion.
+
+D. Remaining truck motion.
+
+E. Sound.
+
+F. Slight warming.
 
 Sort the labels under push on object or energy destination.
 
 | Push on object | Energy destination |
 |---|---|
+|  |  |
 |  |  |
 |  |  |
 |  |  |

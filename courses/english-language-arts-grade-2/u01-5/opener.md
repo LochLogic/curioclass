@@ -13,7 +13,11 @@ Day 21 returns to the poem *Our School Day*: children read it for a listener, wi
 
 ## How the days run
 
-Each day is 120 minutes: a 60-minute topic block and a 60-minute foundations block. Cycle 5 (oa and ow as long o) runs in the foundations block with the reader *The Slow Boat*; day 25 ends the cycle with a 15-minute written check and a fresh response for the day 21 six. Day 26 has no new teaching: the topic block is the discussion (48 minutes in six groups of five, then a 12-minute return) and the foundations block is retrieval, reading conferences and two flexible groups. Every exit on days 21 to 25 is one question you read aloud, and you hear the day's rotating six. Reading conferences run days 26 to 30, six children a day, so each child is heard once.
+Allow 60 minutes each for Topic and Foundations. On teaching days, everyone retrieves on paper, shows a response during guided work and tries the student task alone before comparing. Scan each response and return to the line or spelling when needed. The six recorded talk or reading turns are separate from the tickets. On reading days collect a short answer or labeled sketch from each child. For a fluency ticket hear two simultaneous waves of 15 readers with listeners signaling pauses. Record peer evidence separately. After class allow 15 seconds per topic ticket and six per spelling strip. Keep passages and cards covered until their turn.
+
+Use dated tickets to regroup, including the lowest readers daily. During the oral record, hear six for two minutes each. In the separate rotation meet two groups for ten minutes each. On cycle check days use a paced 15-minute dictation, then the regular six, a 12-minute table for both needs and the first day’s six for transfer. End with an individual spelling. Each child needs a labeled strip with reusable tape and two paper alphabets. Collect flat. For a child two or more years behind, arrange intervention time outside the block.
+
+On day 26 hear six circles of five for eight minutes each. Give the class 12 minutes for reports and individual links. Start the five-day reading record separately. Six children at four minutes each take 24 minutes. Keep the remaining children reading and spelling.
 
 ## The ideas, at an adult's level
 
