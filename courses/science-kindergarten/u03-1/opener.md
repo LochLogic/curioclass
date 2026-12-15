@@ -9,11 +9,15 @@ credit: ours
 
 ## What the section does
 
-Five days, 20 to 24. Day 20 opens with a ball that rolls down a low card ramp and stops short of a block tower. The class asks what needs to change before anyone builds, learns the three steps (what is the problem, try an idea, test it) with a hand motion for each, and draws the stop and the wanted place. Day 21 asks the question cards, including a new goal card and a materials card, watches each child's roll, and says the problem in one sentence: "The ball stops ___ the tower. We want it to ___." Day 22 builds one change, tests it and marks reached or not reached in a row of squares, and watches two pushes leave side by side. Day 23 tries the same build with a larger ball. Day 24 places a bumper, draws the path before and after the touch, and ties each change on the design chart to a result picture. Section 3.2 begins on day 25.
+Five days, 20 to 24. After chart recall, day 20 shows a ball that rolls down a low card ramp and stops short of a block tower. The class asks what needs to change before anyone builds, learns the three steps (what is the problem, try an idea, test it) with a hand motion for each, and draws the stop and the wanted place. Day 21 asks the question cards, including a new goal card and a materials card, watches each child's roll, and says the problem in one sentence: "The ball stops ___ the tower. We want it to ___." Day 22 builds one change, tests it and marks reached or not reached in a row of squares, and watches two pushes leave side by side. Day 23 explains the class results and tries the same build with a larger ball. Day 24 places a bumper, draws the path before and after the touch, and ties each change on the design chart to a result picture. Section 3.2 begins on day 25.
 
 ## How the days run
 
-Each day is 30 minutes. Days 21 to 25 open with a short return and repair for the day before. Teaching is on the rug, children's work is in six groups of five at table sets, and three groups test while three draw, then swap. The teacher checks each build before it rolls and hears a rotating six. An exit of three minutes is spoken and pointed to; every child has picture cards. Clean-up (wipes, bags, eye protection) is inside the day.
+Every 30-minute day starts with visible recall. Scan the contact strip and rain match on day 20. Before independent work, check every child's wanted picture, goal card, single change, larger-ball guess or contact box, in that order across the five days. If the class splits, model the distinction and take another look. Accept either prediction on day 23.
+
+Set out six sets for five children each. During group trials, run three lanes while three tables sketch, then swap. Rotate three active jobs and two sketchers so everyone rolls. On day 23 direct the turns yourself. Check all builds before release. Every child makes a separate record. Use Warm-up for one repair and meet the other group during On your own.
+
+Give every child their own hidden exit set. Each child speaks quietly or uses symbols while arranging a response. Scan every held answer before the next prompt. Keep the pieces flat for marking. Allow 30 sets at 15 seconds each after class. Optional talk goes in Heard. Keep eye protection on through clean-up. With none, use dated pictures only.
 
 ## The ideas, at an adult's level
 
@@ -35,7 +39,7 @@ Each day is 30 minutes. Days 21 to 25 open with a short return and repair for th
 
 ## Safety
 
-Balls are large soft balls, too big to mouth; no marbles. Ramps are folded card on two low books on the floor. The teacher alone cuts card, removes staples and tapes the lanes the day before. Children roll without throwing, keep faces back, stay outside the lanes when the teacher rolls, and retrieve a ball only when it has stopped. Stop and lower the ramp after any bounce or unstable support. Blocks fall away from hands and nobody aims toward people. Eye protection goes back in its bag at clean-up as in unit 1.
+Balls are large soft balls, too big to mouth; no marbles. Ramps are folded card on one or two low books on the floor. The teacher alone cuts card, removes staples and tapes the lanes the day before. Children roll without throwing, keep faces back, stay outside the lanes when the teacher rolls, and retrieve a ball only when it has stopped. Stop and lower the ramp after any bounce or unstable support. Blocks fall away from hands and nobody aims toward people. Eye protection goes back in its bag at clean-up as in unit 1.
 
 ## Supplies for the section
 

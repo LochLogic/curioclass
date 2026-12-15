@@ -13,11 +13,15 @@ Four days, 25 to 28. Day 25 chooses a classroom problem from three room problem 
 
 ## How the days run
 
-Each day is 30 minutes. Days 25 and 26 open with a short return and repair. On days 27 and 28 one supervised station sees six groups of five in turn, while the other groups draw the familiar ramp and target on their own. The teacher records each child on a mat of their own, not a spokesperson.
+Each day lasts 30 minutes. On day 25 check every touch on the repair path, then every goal card before partners gather information for independent drawings. On day 26 check each want card, then the watched start before testing. Swap the tool card with the small group during independent recording. Use three lanes at a time with three active jobs and two sketchers rotating per lane.
+
+Keep exit sets hidden until needed. Each child speaks or uses symbols and shows each answer on their own set. Scan all responses before the next prompt. Keep pieces in place for marking, 30 sets at 15 seconds each after class. Heard records talk separately.
+
+On days 27 and 28 one adult observes six groups of five while others draw the familiar ramp alone. Allow four minutes per group on day 27 and three on day 28. Keep the station private. Pair each child's push with a simultaneous gentle start. Record every first try. Check each child's caption match before independent revisions. Scan both boat touches separately. Keep eye protection on through clean-up. Without protection use dated pictures only and leave unobserved actions open.
 
 ## The ideas, at an adult's level
 
-- **Define the problem before building.** Say what people want to be different, then ask, then try.
+- **Define the problem before building.** Ask and observe, name what people want, then try an idea.
 - **Farther is not faster.** Speed is judged by watching two starts side by side.
 - **A guide changes the path where it touches.**
 - **A miss is a result.** Did the design do what was wanted? Match the result to the want.
