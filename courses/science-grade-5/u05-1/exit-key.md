@@ -12,6 +12,7 @@ audience: teacher
 
 Teacher only. Before class, separate this file from student copies.
 Read each record headed invented aloud as invented for practice.
+Check each child's independent paper. 85 and 87 use the ticket alone. On 86 collect X86-1 with the profile and X86-2 on side 1. On 88 collect X88-1 with X88-2 and X88-3 on side 2.
 
 ## s05-X85
 
