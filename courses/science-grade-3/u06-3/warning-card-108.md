@@ -8,20 +8,20 @@ credit: ours
 
 # Three-box warning card (day 108)
 
-Pair: ______
+Name: ______
 
 Write in your own words.
 
 Date and place:
 
-(a box to write in)
+__________________________________________
 
 The hazard (the weather that can hurt):
 
-(a box to write in)
+__________________________________________
 
 What people are told to do:
 
-(a box to write in)
+__________________________________________
 
-Draw your chain: warning, get ready, less harm.
+Show each mark at the pause. Use your own arrows sheet for the chain.
