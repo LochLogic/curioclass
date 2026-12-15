@@ -21,7 +21,7 @@ Give each child all four cards, a counter and a response page. Read each prompt 
 
 ## Card 3: the Vermont map
 
-**Picture:** A crop of a printed map of Vermont, 1855, enlarged, with its imprint beneath. **Read aloud once from the transcript:** Colton's Map of the State of Vermont. Published by J. H. Colton and Company, 172 William Street, New York. Entered in the year 1855 by J. H. Colton and Company.
+**Picture:** A crop of a printed map of Vermont, 1855, enlarged, with its imprint beneath. **Read aloud once from the transcript, the imprint words as printed (sources.csv 15A; "& Co." read as "and Company"):** Published by J. H. Colton and Company, Number 172 William Street, New York. Entered according to Act of Congress, in the year 1855, by J. H. Colton and Company.
 
 ## Card 4: the signed classroom map
 
