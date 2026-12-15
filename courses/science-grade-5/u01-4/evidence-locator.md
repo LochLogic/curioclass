@@ -10,9 +10,9 @@ credit: All ours.
 
 Name: __________________ Assigned link: ______________________
 
-Circle the existing record that supports your oral explanation.
+On your own, circle the existing record that supports your oral explanation.
 
 Ball record / syringe record / recovered salt / melting / cooling / salt mixing
 
 Point to the relevant reading, drawing or observation in your folder.
-This is a locator, not a new written model.
+Then explain your evidence to a partner. Leave your drawings unchanged.

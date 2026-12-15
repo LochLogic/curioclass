@@ -14,7 +14,9 @@ Record source: classroom observations / invented Car record C
 
 Complete the chronological collision record for both objects.
 
-| Event | Approach speed | Car after contact | Block after contact | Reading note |
+First prediction: _______________________________________
+
+| Event | Approach speed | Car before/after | Block before/after | Reading note |
 |---|---|---|---|---|
 | 1 |  |  |  |  |
 | 2 |  |  |  |  |
@@ -23,6 +25,10 @@ Complete the chronological collision record for both objects.
 | 5 |  |  |  |  |
 | 6 |  |  |  |  |
 | repeat |  |  |  |  |
+
+Show both motions after each roll. Finish the record alone.
+
+Evidence note and initials: _____________________________
 
 Unclear stays unclear. Keep original entries when adding a second color.
 Keep invented and classroom records separate.

@@ -8,7 +8,7 @@ credit: ours
 
 # Destination and source labels
 
-Cut along the table lines.
+Point to each label. Signal one for a report or observation, two for the account.
 
 | Label | Information source to match |
 |---|---|
@@ -19,6 +19,8 @@ Cut along the table lines.
 Source cards: observation / scientific account
 
 Destination cards: remaining car motion / block motion / sound / slight warming
+
+On your own, use the table below.
 
 Sort labels A, B and C under observation or scientific account.
 
