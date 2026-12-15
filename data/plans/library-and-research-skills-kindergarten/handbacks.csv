@@ -20,6 +20,12 @@ from_day,to_day,what,where,minutes,error,note
 12,16,s02-X12,Warm-up: return a book,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 13,14,sC-E1,cycle repair,4,B,Include E. Replay the missed action before the new sequence.
 13,14,sC-E2,wonder repair,4,A,"Turn a report into a question. For an unrelated question, point back to the scene."
+15,16,s03-X15,On your own,5,,Return reminders privately. Replay for all. Coach food versus place and earlier food. Leave unheard retells blank. Hear everyone individually on day 18.
+16,17,s03-X16,On your own,2,,"After first sketches fold under, return reminders and replay. Show shape silently for 90 seconds. Return to food for 30 seconds. Hear everyone individually on day 18."
+17,19,s03-P17-1,Groups: settle and return,3,,Return revised pictures privately for sharing. Feedback and revision on day 17. No score.
+17,19,s03-X17,Groups: return and repair A,3,,Replay and correct the place slip privately. Contrast fur and the resting place before group A coaching.
+18,19,s03-E1,Groups: return and repair B,3,,Return folded feedback at settling. Coach A in the preceding group and B here. Both retry on the new page.
+19,21,s03-X19,On your own: return to the evidence,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 27,29,sC-E3,listening repair,3,F,Include G. Match the question to a heard fact before the new passage.
 27,29,sC-E4,wonder repair,3,A,Change a notice into a question before revealing the umbrella.
 28,29,sC-E5,book repair,1,H,Match a spoken sign to a bin.

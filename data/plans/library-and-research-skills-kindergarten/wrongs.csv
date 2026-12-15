@@ -82,3 +82,15 @@ sC-X29-6,Returns ladder to clock.,,,D,Returns by spoken name after a fetch miss.
 sC-X30-1,We talked about rain.,,,A,Recalls a topic without a question.
 sC-X30-1,I liked that picture.,,,x,Gives a preference only.
 sC-X30-2,I liked the tree.,,,x,Names a topic instead of a step.
+s03-X15,It lives in a valley.,,,A,Gives another detail from this reading.
+s03-X15,Wildflowers.,,,B,Not in this reading.
+s03-X16,It swims.,,,A,Gives another detail from this reading.
+s03-X16,It’s round.,,,B,Not in this reading.
+s03-P17-1,Tail labeled fluffy tail.,,,A,Gives another detail from this reading.
+s03-P17-1,Carrot labeled carrot.,,,B,Not in this reading.
+s03-X17,Brown fur alone.,,,A,Gives another detail from this reading.
+s03-X17,A bed.,,,B,Not in this reading.
+s03-E1,It naps in a tree.,,,A,Gives another detail from this reading.
+s03-E1,It eats carrots.,,,B,Not in this reading.
+s03-X19,Surfacing for air alone.,,,A,Gives another detail from this reading.
+s03-X19,A fish as food.,,,B,Not in this reading.
