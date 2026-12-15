@@ -18,4 +18,4 @@ Our problem: ______________________
 | Their reason | | |
 | What we saw (a picture or a count from our baseline) | | |
 
-A view that differs from mine is not a bad view. Both views stay on the wall after the vote.
+Match each reason to its speaker. Check your own idea against both columns. A view that differs from mine is not a bad view. Both views stay on the wall after the vote.
