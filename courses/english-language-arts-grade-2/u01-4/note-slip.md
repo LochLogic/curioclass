@@ -7,7 +7,7 @@ credit: ours
 ---
 # Note slip (day 16 on)
 
-A half sheet with four lines for the child to fill in. Pairs keep it on their desk.
+A half sheet with four lines for the child to fill in. Write alone first. Use a shared slip to compare.
 
 **Fact:** ______________________________
 

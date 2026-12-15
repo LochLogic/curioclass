@@ -8,6 +8,8 @@ credit: ours
 
 # Anchor evidence tags
 
+Show one detail with its source. Finish your own tag before comparing predictions.
+
 | Record source and date | Detail | Question it helps answer |
 |---|---|---|
 |  |  |  |

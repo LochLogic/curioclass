@@ -1,29 +1,29 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1a,Return and repair,2,A,lay the day one tracing and today's first dot in order and walk a finger from the first to the second; a third or fewer are heard in a two-minute small group
-2,3,s01-X2b,Return and repair,2,A,"show the three dots of day two on the chart; children trace the order with a finger and say left, middle, right"
-3,4,s01-X3a s01-X3b,Return and repair,2,A,show the chart's three dated dots; a child runs a finger along them and the class says what the next dot would do
-4,5,s01-X4a,Return and repair,2,B,lay yarn from picture to picture on the moon strip in time order
-4,5,s01-X4c,Return and repair,2,C,look at the dated daytime moon picture with its clock picture and say what it shows
-5,6,s01-X5c,Return and repair,2,C,look again at the daytime moon picture and say what it shows
-5,6,s01-X5a,Return and repair,2,D,"say not seen, but still there, with the bright-sky card"
+1,2,s01-X1a,Warm-up,2,A,Trace both day 1 positions in time order. Compare the new first dot with the tracing during the plan.
+2,3,s01-X2b,Warm-up,2,A,"Trace all three dated marks in their observed direction and say first, next, last."
+3,4,s01-X3a s01-X3b,Warm-up,2,A,Each child traces the three dots in order and shows the next direction.
+4,5,s01-X4a,Warm-up,2,B,Lay yarn along the timed moons. All trace the path.
+4,5,s01-X4c,On your own,2,C,Revisit the dated daytime moon and clock with the flexible group.
+5,6,s01-X5c,Warm-up,2,C,Use the daytime moon and clock. All show when it appeared.
+5,6,s01-X5a,On your own,2,D,Compare the bright day and returning night stars with the flexible group.
 6,8,s01-X6a,Compare records,2,A,lay the dated marks in order and walk a finger along them; folded into the written feedback because day seven reteaches nothing
 6,8,s01-X6b,Compare records,2,B,lay yarn from picture to picture on the moon strip; folded into the written feedback
-7,8,day seven response sheets with written feedback,Return and repair,5,,each child hears or reads their feedback; at most four groups after the sheet shows who needs what; an adult reads it for one child
+7,8,day seven response sheets with written feedback,Return and repair,5,,Read every picture cue aloud. Each child matches the feedback to a row. Sort into at most four groups.
 7,8,s01-E1,Compare records,0,A,the same repair as the day six A group; the revised reason is noted on the sheet
 7,8,s01-E2,Compare records,0,B,the same repair as the day six B group
 7,8,s01-E2,Compare records,2,C,compare the daytime moon pictures
 7,8,s01-E3,Compare records,2,D,"say not seen, but still there, with the day and night cards"
-10,11,s02-X10b,Return and repair,3,A,trace the water arrow into the root on the chart and say roots take in water
-11,12,s02-X11c,Return and repair,3,B,lay the shoot strip in date order and walk a finger along it
-12,13,s02-X12b,Return and repair,3,B,the same strip walk
-13,14,s02-X13a s02-X13b,Return and repair,3,C,"point along the chain card: eyes see, legs carry"
-14,15,s02-X14b,Return and repair,3,C,the chain card again
-15,16,s02-X15a,Return and repair,3,D,the seed card beside the paper ball with its glued picture: its shape does the job
-15,16,s02-X15b,Return and repair,0,D,the same repair as above
-16,17,s02-X16b,Return and repair,3,D,the root picture on the wall beside the foot that touches the table
-17,18,s02-X17a,Return and repair,3,D,the colored pattern beside the outward supports
-17,18,s02-X17b,Return and repair,0,D,the same repair as above
-18,19,s02-X18b,Return and repair,3,D,the stuck-on picture beside wider supports
+10,11,s02-X10b,Warm-up,3,A,trace the water arrow into the root on the chart and say roots take in water
+11,12,s02-X11c,Warm-up,3,B,lay the shoot strip in date order and walk a finger along it
+12,13,s02-X12b,Warm-up,3,B,the same strip walk
+13,14,s02-X13a s02-X13b,Warm-up,3,C,"Trace the click, ears and legs. Eyes can sense too."
+14,15,s02-X14b,Warm-up,3,C,Trace eyes sensing the shadow and the tail moving the fish.
+15,16,s02-X15a,Warm-up,3,D,the seed card beside the paper ball with its glued picture: its shape does the job
+15,16,s02-X15b,Warm-up,0,D,the same repair as above
+16,17,s02-X16b s02-X16c,Warm-up,3,D,the root picture on the wall beside the foot that touches the table
+17,18,s02-X17a,Warm-up,3,D,the colored pattern beside the outward supports
+17,18,s02-X17b,Warm-up,0,D,the same repair as above
+18,19,s02-X18a s02-X18b,Warm-up,3,D,the stuck-on picture beside wider supports
 19,21,s02-X19a,Return and repair,4,D,"point to the working shape and say its job; shared with the A, B and C groups"
 19,21,s02-X19b,Return and repair,0,D,the same repair as above
 20,21,s02-E20a,Return and repair,0,A,written picture-cue feedback; day 21 response group traces the water arrow
@@ -134,3 +134,5 @@ from_day,to_day,what,where,minutes,error,note
 67,68,c2-A67c,Return and repair,1,U,"a plant card and a seed card; lay the arrows plant, seed, young plant"
 67,68,c2-S67a,Return and repair,1,V,two strips lined up at the sunrise pictures; color the light parts and compare
 67,68,c2-S67b,Return and repair,1,W,report card and full-day strip; point to which one shows sunrise and sunset
+4,5,s01-P4-2,Warm-up,0,,Return the moon logs with the timed path for the opening trace.
+1,2,s01-X1b,Warm-up,0,,Return all flagpole drawings with the first accounts.

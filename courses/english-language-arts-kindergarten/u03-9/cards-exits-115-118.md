@@ -7,45 +7,74 @@ credit: ours
 ---
 # Exit cards, days 115 to 118
 
-Sheets E115 and E117 go with a page of the unit's own texts, read aloud again with its picture covered; they are not made up, so say nothing about practice for them. Each sheet is a strip of three pictures. Cards E116 and E118 are made up: say aloud "This card is made up for practice", read each twice with its picture, and print "invented for practice" in small letters at the foot of those two only.
+Teacher copy. Keep the key and all prompts hidden during teaching. Draw equal choices in the order given on a separate strip for each child. Use plain outlines and one actor per panel. Read labels aloud without emphasis. For invented cases say “This card is invented for practice” and put that notice at the foot. Read the source twice in total.
 
-The sheets and the cards use plain black line drawings on white, thick lines, no shading, no printed words except the foot line and any label the key names. None of these cards is shown in teaching.
+In three minutes read and collect private choices for a. Every child points or shows a position with fingers against the chest. Scan each row before asking b. Take one private phrase, question or point per child, 30 at 15 seconds plus 30 seconds for filing. On 116 use five minutes for reading and a, then five minutes for 30 points at ten seconds.
 
-## Day 115 sheet E115: page 6 of The Sugar Maple, first part
+## Day 115 card E115
 
-**Read again:** the first part of page 6 of The Sugar Maple (texts/gk-u3-05-b.md), the sap and the syrup.
+**Topic a.** Read the first part of page 6 of The Sugar Maple aloud again, the sap and the syrup, with its picture covered; the lesson works other pages. Say three explanations, each with a picture: (a) "This is a sugar maple. People boil its sap, so it gives them syrup." (b) "This is a sugar maple. It has sap. It has people." (c) "People boil the sap." Ask: Which one explains what this page teaches about the tree?
 
-**Mark (item a):** Which one explains what this page teaches about the tree? Three spoken explanations, each with a picture: (a) "This is a sugar maple. People boil its sap, so it gives them syrup." (b) "This is a sugar maple. It has sap. It has people." (c) "People boil the sap."
+**Topic b.** On the same reading, ask every child, Which words in explanation (a) say how the tree and the people go together?
 
-**Spoken, to the day's six (item b):** "Which words in explanation (a) say how the tree and the people go together?"
+**Foundations F.** Show only the printed word sad. Read this word aloud. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 116 card E116
 
-**Read:** "A persimmon tree has orange fruit. Opossums eat the fruit." A child shows a picture of a persimmon and an opossum.
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E116: "A persimmon tree has orange fruit. Opossums eat the fruit." A child shows a picture of a persimmon and an opossum. Three strips read aloud: (a) "Opossums eat the fruit." (b) "Persimmons are orange." (c) "Opossums like to climb." Ask: "Which sentence uses the card to say who depends on the tree?"
 
-**Mark (item a):** Which sentence uses the card to say who depends on the tree? Three strips read aloud: (a) "Opossums eat the fruit." (b) "Persimmons are orange." (c) "Opossums like to climb."
+**Topic b.** On the same reading, ask every child, "Show me the line."
 
-**Spoken, to the day's six (item b):** "Show me the line."
+**Foundations F.** Show these words on separate cards in mixed order without pictures. are, with, will. Read the words. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
-## Day 117 sheet E117: page 6 of The Sugar Maple, last part
+## Day 117 card E117
 
-**Read again:** page 6 of The Sugar Maple, last part (texts/gk-u3-05-b.md), what the maple needs and who needs it.
+**Topic a.** Read the last part of page 6 of The Sugar Maple aloud again with its picture covered; today the class rereads the chant. Ask: Which drawing joins what the tree needs and who uses it? Children point to strip E117: the maple with water, light and soil coming in, and a squirrel at its seeds with an arrow out; the maple with water and light and no squirrel; a squirrel with seeds and no maple.
 
-**Mark (item a):** Which drawing joins what the tree needs and who uses it? Three pictures in a row, each in a ring: the maple with water, light and soil coming in, and a squirrel at its seeds with an arrow out; the maple with water and light and no squirrel; a squirrel with seeds and no maple.
+**Topic b.** On the same reading, ask every child, Who depends on the maple on this page?
 
-**Spoken, to the day's six (item b):** "Who depends on the maple on this page?"
+**Foundations F.** Show v without a picture. Give the sound of this letter. Move along seated rows, 30 × 10 seconds including a tick. Others silently track the verse. Record help separately. If a child needs longer, keep the response open and return privately. Speed does not count.
 
 ## Day 118 card E118
 
-**Read:** A cold card, new today: "A mangrove tree grows in salty water. Young fish hide among its roots."
+**Topic a.** Say aloud that the card is invented for practice; read it twice with its picture. Card E118: A cold card, new today: "A mangrove tree grows in salty water. Young fish hide among its roots." Three pictures: young fish among the mangrove roots with an arrow from the roots to the fish; the mangrove with no fish; a fish far out in open water. Ask: "Which picture shows who depends on the tree?"
 
-**Mark (item a):** Which picture shows who depends on the tree? Three pictures: young fish among the mangrove roots with an arrow from the roots to the fish; the mangrove with no fish; a fish far out in open water.
+**Topic b.** On the same reading, ask every child, "Which words tell us?"
 
-**Spoken, to the day's six (item b):** "Which words tell us?"
+**Foundations F.** Give the child set 18 strip 5, face down. Turn it over and read it silently. Show which picture fits. Offer a mop wiping a mat, a mop wiping a van or a mop beside an untouched mat. Scan all 30, compare the action after the marks and flag unresolved needs for day 119.
 
 ## Key (teacher)
 
-- Day 115: item a, Explanation (a). Not yet: Explanation (b), facts listed with no link (A, facts named but not joined); Explanation (c), no tree named (C, the topic is not named). Item b, "so it gives them syrup." Not yet: says "maple" and "people" only (A, facts named but not joined).
-- Day 116: item a, Strip (a), "Opossums eat the fruit." Not yet: Strip (b), "Persimmons are orange." (E, a fact about the tree, no dependent); Strip (c), "Opossums like to climb." (D, the card does not say it). Item b, Points to the fruit sentence about opossums. Not yet: points to the orange sentence (E, a fact about the tree, no dependent).
-- Day 117: item a, The maple with water, light and soil coming in, and the squirrel at its seeds with an arrow out. Not yet: The maple with water and light and no squirrel (A, one half only, not joined); A squirrel with seeds and no maple (A, one half only, not joined). Item b, Squirrels need its seeds; birds need its shelter; people get syrup (one is enough). Not yet: names only what the maple needs, not who depends on it (E, a fact about the tree alone).
-- Day 118: item a, Young fish among the roots, with an arrow from the roots to the fish. Not yet: The mangrove with no fish (A, one half only, not joined); A fish far out in open water (D, the card does not say it). Item b, "Young fish hide among its roots." Not yet: points to the salty water sentence (E, a fact that does not fill the question).
+Record a, b and F separately for all 30. Use shown, shown with help or not yet seen. Leave an unheard response open. Record unscored practice descriptively.
+
+### Day 115
+
+- **a.** Explanation (a). Watch for Explanation (b), facts listed with no link (A). Explanation (c), no tree named (C).
+
+- **b.** "so it gives them syrup.". Watch for saying "maple" and "people" only (A).
+
+- **F.** sad. Watch for sid (U).
+
+### Day 116
+
+- **a.** Strip (a), "Opossums eat the fruit.". Watch for Strip (b), "Persimmons are orange." (E). Strip (c), "Opossums like to climb." (D).
+
+- **b.** Points to the fruit sentence about opossums. Watch for points to the orange sentence (E).
+
+- **F.** Recognizes are, with, will as whole words in the order presented. Watch for Rebuilds will sound by sound. (S).
+
+### Day 117
+
+- **a.** The maple with water, light and soil coming in, and the squirrel at its seeds with an arrow out. Watch for The maple with water and light and no squirrel (A). A squirrel with seeds and no maple (A).
+
+- **b.** Squirrels need its seeds; birds need its shelter; people get syrup (one is enough). Watch for names only what the maple needs, not who depends on it (E).
+
+- **F.** /v/. Watch for vee (T).
+
+### Day 118
+
+- **a.** Young fish among the roots, with an arrow from the roots to the fish. Watch for The mangrove with no fish (A). A fish far out in open water (D).
+
+- **b.** "Young fish hide among its roots.". Watch for points to the salty water sentence (E).
+
+- **F.** The mop wiping the mat. Watch for The mop on a van. (B).

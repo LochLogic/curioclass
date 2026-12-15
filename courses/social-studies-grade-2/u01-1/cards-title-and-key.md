@@ -15,11 +15,11 @@ Two invented maps. Say first: "We made these maps for our class. The places are 
 
 **Teacher says:** "The title tells me this map shows a market. The key tells me a star is a stall."
 
-## Map 2: Harvest Hill (pairs work, one copy for each pair)
+## Map 2: Harvest Hill (On your own, one copy per child)
 
-**Picture:** A hill farm stand. A barn is drawn as a triangle, a haystack as a circle, a gate as a square and a water trough as a short wavy line. Three loose title cards sit beside the map: Harvest Hill, Pond Day, My Cat. Three symbols are cut out for matching: triangle, circle, wavy line. A key box lists the three words: barn, haystack, trough.
+**Picture:** A hill farm stand. A barn is drawn as a triangle, a haystack as a circle, a gate as a square and a water trough as a short wavy line. Three loose title cards sit beside the map: Harvest Hill, Pond Day, My Cat. Three symbols are cut out for matching: triangle, circle, wavy line. A key box lists the three matches with pictures and words for barn, haystack and trough. Give the square its own gate entry. Partners verify each match after recording.
 
-**Pairs choose** the title that fits the map and match three symbols to their key words.
+**Children choose independently** the title that fits the map and match three symbols to their key words.
 
 ## For the teacher
 

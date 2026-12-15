@@ -16,7 +16,7 @@ Four small cards, one for each repair. Each child takes the card for the commone
 
 Write the repaired sentence below its first form. Keep both in the folder.
 
-## Fresh cards (one for each repair, used in the last five minutes)
+## Fresh cards (one for each repair, use alone after the group)
 
 Each card is invented for practice. The child writes one sentence that meets the repair card.
 
