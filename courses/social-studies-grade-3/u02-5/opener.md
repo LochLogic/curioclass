@@ -13,7 +13,11 @@ Three days of 40 minutes. Day 41 teaches what a constitution is: a basic plan th
 
 ## How the days run
 
-Each day opens with a five-minute return and repair, a short retrieval, then teaching or application, a record (practice, kept for day 46), and an exit card (cards-exits-41-43.md).
+Each teaching day starts with visible recall. Check every response before moving on. Model a missed step again and have everyone retry. Use the Warm-up for one repair of up to five minutes. Gather the children who need more help during On your own.
+
+Check each child's speech sequence cards on day 41, dates and parts on day 42, and marks on the nation's own plan on day 43. Each child uses a personal copy to complete the record alone before comparing. Keep days 41 and 43 for feedback and revision.
+
+Use a quarter slip on day 41. Days 42 and 43 use half slips plus the third response in the Exit box. Release only the current case at the exit. Everyone answers independently. Collect every response, including any Exit box. Allow about 15 minutes after class for 30 sets of exit responses.
 
 ## The ideas, at an adult's level
 

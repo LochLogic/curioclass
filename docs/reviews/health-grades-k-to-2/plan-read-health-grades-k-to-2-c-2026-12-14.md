@@ -65,3 +65,19 @@ I did not open day pages. The only schedule rows consulted directly were days 45
 - I compared decision facts to the unit source lists and spot-checked the [2024 indicators](https://shapeamerica.org/standards/health/new-he-standards/), the 2021 behavior outcomes in the linked modules, [continuing to seek adult help](https://www.coe.int/en/web/children/kiko-and-the-hand) and [school prevention guidance](https://www.cdc.gov/children-and-school-preparedness/php/interventions/everyday-actions-for-schools.html). I did not verify source-table dates, local reporting procedures, notice delivery, final pictures or live timing.
 - **Browser check.** u11-1.md:111 already flags [Oregon disclosure guidance, page 18](https://www.oregon.gov/oya/ResourcesProviders/What%20You%20Can%20Do%20About%20Child%20Abuse.pdf#page=18) for calm listening and next steps. Keep that page pending. The [Council of Europe caregiver guidance](https://www.coe.int/en/web/children/kiko-and-the-hand) also covers a calm response and seeking help.
 - **Baseline gate.** Exit 0, zero course failing lines, no new lines. The shared index-reports and plan-links checks exited nonzero in that baseline.
+
+## Fixes applied (2026-12-14)
+
+1. Applied. E47 accepts a clear appeal and separate urgency reason. Bo models directions or an offer to guide, with a day 48 retry.
+2. Applied. E60 and the yarn retry secure the food choice before the benefit, with separate shapes and time.
+3. Applied. E58 takes the drummer's action and effect separately, with two minutes each.
+4. Applied. Without separate coverage, everyone uses the ordinary garden sort until renewed arrangements and participation checks.
+5. Applied. Unit 10 separates the participating day 51 slip from advance notice and supplies Kit's fixed line and options in both languages.
+6. Applied. E46 and E49 use spoken availability and open helper production instead of a short roster.
+7. Applied. Mara compares possible effects and models a hunger link. The dance advice follows an irrelevant reason.
+8. Applied. Day 49 splits four feedback minutes between private E48 cues and revision after drafting.
+9. Applied. Day 53 uses today's caregiver points and host turns for the brush group.
+10. Applied. Children interpret Eli's finished sign and trace its effect. Alba's incomplete sign remains unseen.
+11. Applied. The two replacement tickets reserve an occupied lane and a check time, with separate keys, shapes and returns.
+12. Applied. Units 9 and 12 qualify earlier links as planned only.
+13. Applied. Units 9 to 12 record components on the course scale, with independent evidence and successful prompted retries distinguished.

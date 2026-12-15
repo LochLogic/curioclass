@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-3
 unit: 2.1
 version: draft, not yet taught
@@ -7,7 +8,7 @@ credit: ours
 ---
 # Teacher key, exit cards days 25 to 27
 
-Teacher only. Keep apart from the exit cards (cards-exits-25-27.md); never hand to children.
+Teacher only. Day 26 uses a half slip and the Park Card in the folded Exit box. Use quarter slips on days 25 and 27. Check every child's response to every part after class. Use the main error for the scheduled repair and the other misses for small groups. Keep apart from the exit cards (cards-exits-25-27.md); never hand to children.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

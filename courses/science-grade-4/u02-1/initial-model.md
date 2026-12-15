@@ -10,13 +10,13 @@ credit: ours
 
 Name: ____  Day: 16
 
-Draw what you observed. Leave uncertain inside parts as questions.
+Show one change you saw. Then draw what you observed on your own. Leave uncertain inside parts as questions.
 
 | My drawing | What I observed |
 |---|---|
 | &nbsp; | &nbsp; |
 | &nbsp; | &nbsp; |
 
-My question: __________________________________
+Uncertain part: __________________________________
 
 Keep this original for later changes.

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Parts That Sense and Act
 
-A picture read-aloud for day 13. Six pages, one animal in each scene, one part and one job on each. Before you show it, say who made it and what it is: "We made this picture book for our class. The animals in it are pretend, and no animal is in our room today." Show one page at a time and read the words under it. After each page, name the topic and ask for the detail ("What does the hare do with its ears?"). A child may point instead of speaking. Children do not read; the only printed word is the title on page 1.
+A picture read-aloud for day 13. Six pages, one animal in each scene, one part and one job on each. Before you show it, say who made it and what it is: "We made this picture book for our class. The animals in it are pretend, and no animal is in our room today." Show one page at a time and read the words under it. After each page, name the topic and ask for the detail ("What does the hare do with its ears?"). A child may point instead of speaking. After reading, have everyone show the sorted sets before building the chain. Children do not read; the only printed word is the title on page 1.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except the title. The hare is tall-eared with a white tail, the same animal on pages 1 to 5. Page 6 has the fish alone. Each picture shows only the one animal.
 

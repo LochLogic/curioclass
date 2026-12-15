@@ -16,6 +16,14 @@ Draw your trigger-state plan. Label both terminals, buzzer and complete path.
 
 ________________________________________________
 
+Show your trigger sketch before assembly.
+
 My assembly step and decision: ____
 
 Adult initials: ____  Assistance: ____
+
+On your own, record the brief check.
+
+Output or failure: ____________________
+
+What it established: ____________________

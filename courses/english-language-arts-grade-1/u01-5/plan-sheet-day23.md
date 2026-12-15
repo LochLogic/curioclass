@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 23 plan sheet
 
-A page with five large boxes. A child draws in each box and prints one word label beneath it.
+A page with five large boxes. Work alone. Draw and label each part.
 
 | Box | What to draw | Label |
 |---|---|---|
