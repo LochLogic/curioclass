@@ -434,11 +434,11 @@ sc1-E3b,Tubman was a good leader.,,,G,a claim with no reason
 sc1-E4,Picture two.,,,I,calling out loud while watched taken as the fairer way
 sc1-E4,So nobody counts the slips.,,,H,secret taken to mean uncounted
 sc1-E4,So the teacher decides who wins.,,,x,a decider outside the vote; ask what the counters do
-sc1-X43a,Token on the recording card.,,,J,the kind of source mixed up
-sc1-X43a,The photograph tells everything about the tram.,,,K,one photograph stretched to everything
+sc1-X43a,Selects the driver at the microphone as the photograph.,,,J,Confuses source kinds.
+sc1-X43a,Chooses the visible bench as something only the recording can tell.,,,K,Misses the limit of the view.
 sc1-X43b,"I think the corner is shady, because I like it.",,,F,a liking given as the reason
 sc1-X43b,I think the corner is shady.,,,G,a claim with no reason
-sc1-X43b,Circles the puzzle shelf.,,,x,a detail that does not back the claim; trace from the claim to the card
+sc1-X43b,Chooses the puzzle shelf.,,,x,Trace from shade to its cause.
 sc2-E1,"Circles the circle, because it looks like a station.",,,M,"a symbol read by its look, key skipped"
 sc2-E1,"It is the real town, just tiny.",,,M,"the map taken as the town itself, not marks standing for places"
 sc2-E2,Token on the pond; the visitor walks east.,,,N,"east and west mixed up, arrow not used"
@@ -467,9 +467,9 @@ sc2-E12,Only one person fixes it alone.,,,Z,working together not seen
 sc2-E13,We could fix the fountain ourselves.,,,Z,an unsafe step taken alone
 sc2-E13,Only grown-ups can help.,,,Z,a class taken to have no safe way to help
 sc2-X96a,It is a tiny flag at the cove.,,,M,"the mark taken as the thing itself, key skipped"
-sc2-X96a,Circles another mark because it looks like a ramp.,,,M,"a symbol guessed, key skipped"
+sc2-X96a,Selects the tent as the ramp mark.,,,M,"a symbol guessed, key skipped"
 sc2-X96b,I think the lamp helps boats.,,,V,a claim with no evidence from the card
-sc2-X96b,Circles the lamp is yellow.,,,x,a detail that does not back the claim; trace from the claim to the card
+sc2-X96b,Circles On the pier.,,,x,Location alone does not show that boats see the light.
 s01-P1-1,Big for every card.,,,G,misses the smaller fact to find
 s01-P1-2,There is glue.,,,A,states a detail without asking
 s01-P2-1,Stands for all three.,,,A,treats the statement as a question
@@ -731,3 +731,20 @@ s04-P41-2,The banner vote is an election.,,,A,Sol wins four to three. Captain is
 s04-P41-3,The votes stay hidden from counters.,,,B,"Privacy permits free choice, one ballot gives equal say and counters check the result."
 s04-P41-4,Paths cost nothing.,,,L,"The path is a good, snow clearing is a service and taxes help pay."
 s04-P41-5,The leader stays forever.,,,O,"Choose again. Link fair sharing or missed labels to the judgment. For membership, distinguish belonging from eligibility."
+sc1-P43-1,A map lets us hear a voice.,,,J,Choose the recording. Match the picture to the private feedback.
+sc1-P43-2,Rabbits are soft.,,,A,Choose the cleaning supply and timing questions. Show what works and how often.
+sc1-P43-3,The picture tells every sound.,,,K,"Distinguish photograph from recording. Show the wheel or pears and something beyond the view, such as a sound."
+sc1-P43-4,Doro leads well because I like Doro.,,,F,"Asks first, records next. Link the judgment to either deed."
+sc1-P43-5,A secret vote is never counted.,,,H,Private marks avoid pressure. Count every folded slip once.
+sc2-P96-1,A square must be a box.,,,M,Use the key to choose the gate and match the picture to the feedback.
+sc2-P96-2,The cross means a crossing.,,,M,Use the cross for the clinic and show north to the diamond museum. Match each mark to one meaning.
+sc2-P96-3,Port Orrin is the capital because it is big.,,,O,Vale is the capital by the star. The railway meeting the river brought workers.
+sc2-P96-4,The river is a mountain.,,,R,"Use the key to show land and water, then trace from the high land to the enclosed water."
+sc2-P96-5,They differ so they share nothing.,,,U,Link different jobs or festivals to a shared library in a claim.
+sc2-P96-6,Nothing was given up.,,,W,The bulletin board was given up. There was time only for the book box.
+sc2-P96-7,Children scrape the paint themselves.,,,Z,Show a joint town action and a small safe class step with an adult.
+sc2-X96c,I think the lamp helps boats.,,,V,The claim needs evidence.
+sc1-E1b,Ask a grown-up.,,,C,A person is given instead of a fact.
+sc2-E1b,It is the real town.,,,M,Confuses the representation and the place.
+sc2-E4b,Because it is the capital.,,,P,The harbor record gives the reason.
+sc2-E8b,They have the same jobs.,,,T,The letter names different jobs.
