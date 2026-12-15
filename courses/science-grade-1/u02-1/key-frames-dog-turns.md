@@ -10,4 +10,4 @@ credit: ours
 
 Not printed for children. Goes with frames-dog-turns.md.
 
-- Captions apart from what we think / Spoken: Key: a voice calls from the kitchen; ears; legs. The frames are a teaching case, so the held-back day 14 exit is a different animal.
+- Captions apart from what we think / Spoken: Key: a voice calls from the kitchen; ears; legs. Scan for the shared ears and legs. Turning is visible, hearing is inferred. The frames are a teaching case, so the held-back day 14 exit is a different animal.

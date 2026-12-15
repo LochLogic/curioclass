@@ -19,7 +19,7 @@ Each example is a pair: a part's shape card and a job card, with the word **shap
 
 ## The match sets (six sets, one for each group of five)
 
-Each set holds **four job cards and eight part cards.** Groups match each job to the part whose shape could do it, and draw one arrow from the shape to the job.
+Each set holds **four job cards and eight part cards.** Number the eight parts from one to eight in the same mixed order at all tables. Everyone signals a part number before placing a card. Scan and recheck the feature for missed matches. Reset cards. Each child repeats the matches alone and draws one arrow from a shape to its job.
 
 **Job cards.** hold on to a thin pole; push through water; dig into soil; stick to rough cloth.
 
@@ -33,4 +33,4 @@ Each set holds **four job cards and eight part cards.** Groups match each job to
 
 **Spoken:** "Which part's shape could do this job? Draw one arrow from its shape to the job." The key is in key-cards-design-jobs.md.
 
-The held-back day 15 exit uses a different job (keep a small paper tool safe in a bag) and a different part (a beetle's hard wing cover), so neither the job nor the wing cover is on these sets.
+Keep the winged seed and the paper ball hidden until the Exit ticket.

@@ -17,7 +17,7 @@ Three criteria, one picture each, kept beside the problem card: **stands over it
 
 ## The marker and the test
 
-A broad cardboard marker, a strip about as wide as a hand, slid slowly along the table to the cover from one taped line, stopped on contact, with an adult near. One slide for each cover; the record notes touched the vase or did not touch it. The same starting line and direction every time. No striking or dropping. On day 21 only a changed cover is retested, once.
+A broad cardboard marker, a strip about as wide as a hand, slid slowly along the table to the cover from one taped line, stopped on contact, with an adult near. One slide for each cover; the record notes touched the vase or did not touch it. The same starting line and direction every time. No striking or dropping. Day 20 uses one table with 30 turns of 15 seconds including swaps. On day 21 retest only changed covers, once each. Prepare five matching places at each of six tables. One adult watches children slide markers together at one table, only for changed covers, allowing 15 seconds per table including changeover.
 
 ## The teacher's reading of a cover (not shown to children)
 

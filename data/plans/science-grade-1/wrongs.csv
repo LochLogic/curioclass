@@ -382,3 +382,4 @@ s01-P4-3,Stops at the last dot.,,,x,does not extend the observed order
 s01-P8-4,Draws all three high.,,,x,ignores the first position
 s01-P8-5,Draws a high moon over the fence.,,,x,reverses the downward path
 s01-P8-6,Draws stars all around the sun.,,,x,uses the night pattern for the bright day
+s02-P18-5,Holds up one finger for one test.,,,x,Counts tests instead of strokes. Replay the three strokes from the mark.

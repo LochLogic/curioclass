@@ -53,4 +53,6 @@ Drawing style for all pages: plain black line drawing on white, thick lines, no 
 
 ## For the teacher
 
+After each page have everyone raise a part card and act its job. Scan all and reread for a mismatch.
+
 Roots hold and take in water: never say roots eat. Not every plant has a flower, and the class chart says so when it gets a flower row. The squash is used because it shows all five parts; the plant parts on day 11 are real. After page 5, ask once: "Which part do you think helps it stand?" Accept any answer: this is a guess to test, not a score. Children draw their own plant on the day, with the five part cards.

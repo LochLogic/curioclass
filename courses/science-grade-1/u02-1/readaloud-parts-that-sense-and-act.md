@@ -61,4 +61,6 @@ Drawing style: plain black line drawing on white, thick lines, no shading, no br
 
 ## For the teacher
 
+Keep the pages ready for Together. Scan all job numbers and replay any scene children misclassify.
+
 The hare's chain is the picture: a gate clicks (what happened), its ears hear (the part that senses), its legs carry it (the part that moves). Say it as a chain and do not explain how. Add the question "Which jobs could help people?" to the question board after page 6. Keep the animal out of the exit: day 13's held-back card is a different animal.

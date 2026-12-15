@@ -20,6 +20,6 @@ Plain black line drawings on white, thick lines, no shading, no brand names. One
 
 ## Captions apart from what we think
 
-Each caption says only what happened. A separate card, drawn as a thought bubble over the dog and headed **We think**, reads: "We think the dog heard the voice, because we saw its ears turn." The owner's usual evening call can be said aloud here as one more thing we think, never in a caption. The teacher says aloud that this is what we think, since we cannot ask the dog. Children lay the chain cards (what happened, the part that senses, the part that moves) on the frames: a voice calls, ears, legs.
+Each caption says only what happened. A separate card, drawn as a thought bubble over the dog and headed **We think**, reads: "We think the dog heard the voice, because we saw its ears turn." The owner's usual evening call can be said aloud here as one more thing we think, never in a caption. The teacher says aloud that this is what we think, since we cannot ask the dog. Children show each chain card before laying it beside the frames. Scan all choices and replay the turn and walk if reversed. Each child then revises a model alone.
 
 **Spoken:** "What happened? Which part senses it? Which part moves the dog?" The key is in key-frames-dog-turns.md.
