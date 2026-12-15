@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key, exit cards days 19 to 22
 
-Teacher only. Keep apart from the exit cards (cards-exits-19-22.md); never hand to children.
+Teacher only. Read every child’s own response after collection. Include the marked map and student exit box where used. Record one cue per child. Keep apart from the exit cards (cards-exits-19-22.md); never hand to children.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
@@ -55,3 +55,12 @@ Teacher only. Keep apart from the exit cards (cards-exits-19-22.md); never hand 
 ## Practice card keys (teacher only)
 
 - Day 22, retrieval cards: the triangle; the lower side; about 3 bars; Southeast; a lake; B4 (the letter first, then the number).
+
+## Parallel redo, scored separately
+
+- Pebble Lane. North. The square lies below the tree and the arrow points down.
+- World card. Northern and western, above the equator and west of the prime meridian.
+- Region. Northeast and a river labeled there on the supplied physical map.
+- Lake town. The lake could give people a way to travel by boat.
+- Grove maps. The 1960 path became a road by 1990. The grove appears on both maps.
+- Gate pair. People enter at the west gate. The map locates it and the photo shows walkers passing through.

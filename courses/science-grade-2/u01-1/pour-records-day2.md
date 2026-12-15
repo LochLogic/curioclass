@@ -7,7 +7,7 @@ credit: ours
 ---
 # Pour records (supplied)
 
-Three supplied pour record cards for day 2, used when a group's own pour fails or is unclear. Each card is a tray drawn from the side with a key box under it. Print "invented for practice" beneath each card.
+Three supplied pour record cards for day 2, used when a group's own pour fails or is unclear. Use A for the demonstration and B for the two-hill drawing if needed. Keep the supplied evidence separate from observed pours. Each card is a tray drawn from the side with a key box under it. Print "invented for practice" beneath each card.
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a page says so. Children in any picture are drawn with a range of skin tones and hair, never from a real photograph.
 

@@ -7,4 +7,4 @@ credit: ours
 ---
 # School-grounds frame (day 10)
 
-One page. Four boxes down the left: Title, Legend, North arrow, Bar. A large empty map space on the right. Children draw four places on the school grounds, then fill the four boxes. The class says which wall is north. No child draws or writes about their home.
+One page. Four boxes down the left: Title, Legend, North arrow, Bar. A large empty map space on the right. Children draw four places on the school grounds, then fill the four boxes. Use the north direction given at the door. Draw your own map. Save it for written feedback and revision. No child draws or writes about their home.

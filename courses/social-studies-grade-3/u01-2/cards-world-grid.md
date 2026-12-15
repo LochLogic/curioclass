@@ -9,6 +9,6 @@ credit: ours; coordinates from city pages
 
 Invented for practice. A flat world outline with six columns lettered A to F from west to east, three rows numbered 1 to 3 from south to north. Each column is 60 degrees across from 180 degrees west; row 1 is south of 30 south, row 2 is between 30 south and 30 north, row 3 is north of 30 north. No latitude or longitude numbers are printed on the card.
 
-Teaching use: the teacher places a dot for Lima, Peru and the pair names its cell and its continent. Then a dot for Oslo, Norway.
+Teaching use: the teacher places a dot for Lima, Peru and for Oslo, Norway. Each child marks both cells. Provide labeled dots for Sydney, Vancouver, Tokyo and Cape Town on individual copies.
 
 Credit: ours; coordinates from city pages 4A and 4B.

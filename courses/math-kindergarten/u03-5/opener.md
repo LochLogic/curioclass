@@ -18,9 +18,11 @@ Read every printed prompt aloud. Child pages use pictures and 18 point text; ind
 
 Fifteen pairs work simultaneously. A partner round has two 45-second turns plus handling. At most two public volunteers, with passing allowed. Rin is the sole actor in invented scenes; say invented for practice. Keep reserved exit and assessment cases covered during teaching and repairs.
 
-Every teaching day ends with a paper half slip for each child. Ordinary exits use one minute launch, two simultaneous paper minutes, six 45-second turns and half a minute collection. Hear only the roster six, with names and date recorded. Day 61 instead gives one minute launch, six independent fitting/tracing minutes and one collection minute. Its earlier practice talk never counts as an exit explanation. Unheard speech remains not yet seen.
+Open with a visible count from everyone. Check each answer in Together before releasing children. A sheet held up works as a board. At each signal scan every response and repeat the step if needed. Keep the group flagged by the last exit nearby for the first independent check. Private interviews use the On your own minutes. Never run a repair while hearing a child.
 
-Give written feedback in fifteen teacher minutes after class. The next named Return and repair holds one five-minute priority action, with all other papers returned in the same packet. Return one minute, model one, revise concurrently two, collect one. More than ten of thirty showing one error calls for a class repair; otherwise a group while others correct familiar paper. Queue other letters, with no second teacher-led repair in the same slot.
+End with one private half slip per child. Read the stem once, allow everyone to commit independently and collect all thirty. On naming exits take the prepared words or signs in seat order. Date only what you heard or saw. A trace alone cannot prove a name. Retain any response needing more time for follow-up.
+
+Give written feedback in fifteen teacher minutes after class. The next teaching Warm-up holds one five-minute priority action, with all other papers returned in the same packet. Return one minute, model one, revise concurrently two, collect one. More than ten of thirty showing one error calls for a class repair; otherwise a group while others correct familiar paper. Queue other letters, with no second teacher-led repair in the same slot.
 
 ## Common errors
 
@@ -46,11 +48,13 @@ Use raised/high-contrast boundaries and child-directed adult movement. Record ac
 
 The unit record is in u03-1/record.md. All judgments use shown, shown with help, not yet seen. Record mathematical help separately from communication or motor access. Preserve original, feedback, revision and judgment dates. Paper does not establish words the teacher did not hear.
 
-Days 58 to 62 hear children 1 to 6, 7 to 12, 13 to 18, 19 to 24 and 25 to 30. Each child's measurement conference uses three separate attribute asks, 45 seconds each; one heft ask, 45 seconds; a chosen capacity procedure, 75 seconds; and 15 seconds reset/record. Six children take 27 minutes of a 28-minute block, or 31 on day 61. F1/F2 have already been collected; do not interview them again. Children not in conference revise feedback for five independent center minutes, then do familiar supplied-picture corrections. No teacher-led repair runs during conferences.
+Days 58 to 62 hear children 1 to 6, 7 to 12, 13 to 18, 19 to 24 and 25 to 30. Each child's measurement conference uses three separate attribute asks, 45 seconds each; one heft ask, 45 seconds; a chosen capacity procedure, 75 seconds; and 15 seconds reset/record. Six children take 27 minutes. Allow one minute for cues in the 28-minute block. Day 61 uses four minutes at the end of Together to prepare for the 27 private minutes. F1/F2 have already been collected; do not interview them again. Children not in conference revise feedback for five minutes during On your own, then do familiar supplied-picture corrections. No teacher-led repair runs during conferences.
 
-Paper records: F1/F5 on day 58, F3 and F6 length/height/equal on day 59, F2 pairs on day 60, F4 fill/seam on day 61. Give next-day feedback revision before judging retained products on day 63. Day 62 has a separate five-minute Feedback and revision block. Day 63 uses five Revision minutes for day 62 feedback, then ten bounded minutes for missing observations. First-made evidence there awaits feedback and day 64 revision before judgment. Close eligible records in 2/1/2/1/1/3 minutes for F1 to F6, ten total. No reteaching or fresh exit on day 63.
+Paper records: F1/F5 on day 58, F3 and F6 length/height/equal on day 59, F2 pairs on day 60, F4 fill/seam on day 61. Give next-day feedback revision before judging retained products on day 63. Day 62 reserves the first five available independent minutes for revisions. Day 63 uses five Revision minutes for day 62 feedback, then ten bounded minutes for missing observations. First-made evidence there awaits feedback and day 64 revision before judgment. Close eligible records in 2/1/2/1/1/3 minutes for F1 to F6, ten total. No reteaching or fresh exit on day 63.
 
 Day 61 warm-up. Show only the warm-up side of practice-61.md or draw it on the board. Set the eight counted squares beside six loose rectangular pieces. Ask “Which group has more pieces?” Allow 45 seconds within the count. Everyone may point or move pieces together.
+
+Return day 62 conference work for revision on day 63. Hold the daily practice and exit for day 64 Centers. Day 63 is a Check day without a new exit.
 
 ## One child
 

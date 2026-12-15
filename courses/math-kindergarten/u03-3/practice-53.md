@@ -7,7 +7,7 @@ unit: 3.3
 stretch: 3
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Use the warm-up side as a board model. Read the question aloud. Use matching loose paper strips. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice.
+teacher_note: Use the warm-up side as a board model. Read the question aloud. Use matching loose paper strips. Everyone responds together by pointing, showing or moving pieces. Keep the other side covered until practice. Together. Check each gesture. Contrast across and up when children mix attributes. Use the student page once. Keep the exit covered.
 ---
 # Day 53 practice
 

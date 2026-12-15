@@ -6,7 +6,7 @@ stretch: 3
 version: draft, not yet taught
 credit: All ours.
 exit: half
-teacher_note: Read the question aloud. Give this marking cue for the same answer. Trace each piece as you name it.
+teacher_note: Read the question aloud. Collect each child’s own slip. Prepare silently, then give the names or signs privately as you point to your marks. Trace each piece first.
 ---
 # Day 62 Rin’s picture
 

@@ -16,4 +16,4 @@ credit: ours
 <tr><td style="border:1px solid #000;height:.4in">pond</td><td style="border:1px solid #000"></td><td style="border:1px solid #000"></td></tr>
 <tr><td style="border:1px solid #000;height:.4in">ice</td><td style="border:1px solid #000"></td><td style="border:1px solid #000"></td></tr>
 <tr><td style="border:1px solid #000;height:.4in">snow</td><td style="border:1px solid #000"></td><td style="border:1px solid #000"></td></tr></table>
-<div style="margin-top:.15in">The pages I chose: ____________</div>
+<div style="margin-top:.15in">The pages I chose: ____________<br>Why: ______________________________</div>

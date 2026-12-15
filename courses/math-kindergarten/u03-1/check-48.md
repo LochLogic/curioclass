@@ -5,7 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Read aloud. C48 uses the first five Connected feature correction minutes; six named descriptions, all children mark both curves. Keep covered until the check.
+teacher_note: Use the first five minutes of Together. Read aloud. Each child marks a shared feature on both outlines. Scan all papers. Save unclear responses for feedback. Use only the student-page Exit box.
 ---
 # Exit box
 
