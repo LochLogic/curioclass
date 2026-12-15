@@ -1,4 +1,21 @@
 stretch,letter,error,shows,source,example,day,if_many
+C,A,Shows only the front edge.,Leaves out space behind or beside.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Shows only the front edge.,45,Reach toward points all around a fresh spot.
+C,B,Keeps marching past the signal.,Misses the stop.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Keeps marching past the signal.,45,Interrupt heel taps with voice and palm.
+C,C,Lands with stiff knees.,Misses the bend.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Lands with stiff knees.,45,"Bend and rise, then use a tiny jump."
+C,D,Lifts one foot first.,Splits the push.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Lifts one foot first.,45,Plant both feet and lift together.
+C,E,Touches down on one foot first.,Splits the landing.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Touches down on one foot first.,45,Lower both heels together and shorten the jump.
+C,F,Steps out or reaches into nearby space.,Loses the bubble.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Steps out or reaches into nearby space.,45,Shrink the movement and recheck the edge.
+C,G,Swings high.,Loses the low level.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Swings high.,45,Move the arc near the knees.
+C,H,Rushes the slow beat.,Loses the slow pulse.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Rushes the slow beat.,45,Space the claps farther apart.
+C,I,Shakes low.,Loses the high level.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Shakes low.,45,Move the shake nearer the shoulders.
+C,J,Keeps the slow beat.,Misses the faster pulse.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Keeps the slow beat.,45,Shorten the gaps between claps.
+C,K,Free foot returns before three.,Breaks the hold early.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Free foot returns before three.,45,Focus on one point and try a smaller lift with support.
+C,L,Claps without arranging a turn.,Skips agreement.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Claps without arranging a turn.,45,Propose an order and await the reply before trading.
+C,M,Drops the ball from the waist.,Releases too high.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Drops the ball from the waist.,45,Trace a low swing before rolling.
+C,N,Rolls low past the side.,Loses the target direction.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Rolls low past the side.,45,Face the target and finish toward it.
+C,O,Roll stops short on line.,Needs more push.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Roll stops short on line.,45,Increase the push slightly from a closer start.
+C,P,Hands come up after arrival.,Prepares late.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Hands come up after arrival.,45,Offer hands before a slower feed.
+C,Q,Bats the ball away with ready hands.,Pushes away on contact.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Bats the ball away with ready hands.,45,Draw the feed toward the chest.
 1,A,Lands with stiff knees.,Has yet to use the knees to soften the landing.,From memory,Stiff knees.,2,"Bend and rise to a beat, then soften on tiny landings."
 1,B,Steps off one foot for the two-foot jump.,Uses the takeoff for a hop.,From memory,One foot lifts first.,2,"Plant both, swing, then lift both on the same beat."
 1,C,Shows space only in front.,Thinks the bubble covers only the view ahead.,From memory,Arms reach only ahead.,1,"Trace wide circles around separate places, then step in place inside them."
@@ -47,20 +64,16 @@ stretch,letter,error,shows,source,example,day,if_many
 4,J,Full swing falls short of a patch versus reaching it.,Needs enough force to cover the gap.,"From memory, docs\courses\physical-education-grades-k-to-2\u04-1.md",Full swing stops short of the patch.,35,Kick round. Start near a patch and adjust the low send until it reaches.
 4,K,On hearing “Yes” moves before go versus waits for go.,Confuses permission with the start signal.,"From memory, docs\courses\physical-education-grades-k-to-2\u04-1.md",Moves on yes before go.,38,Sharing round. Delay go after the reply and switch only on signal.
 4,L,Chooses the kicking side for the foot that stays down.,Confuses the feet's jobs.,"From memory, docs\courses\physical-education-grades-k-to-2\u04-1.md",Points to the side of the swinging foot.,35,Kick round. Name the swinging foot and feel which foot stays down before sending.
-C,A,Shows only the front edge.,Leaves out space behind or beside.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Shows only the front edge.,45,Reach toward points all around a fresh spot.
-C,B,Keeps marching past the signal.,Misses the stop.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Keeps marching past the signal.,45,Interrupt heel taps with voice and palm.
-C,C,Lands with stiff knees.,Misses the bend.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Lands with stiff knees.,45,"Bend and rise, then use a tiny jump."
-C,D,Lifts one foot first.,Splits the push.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Lifts one foot first.,45,Plant both feet and lift together.
-C,E,Touches down on one foot first.,Splits the landing.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Touches down on one foot first.,45,Lower both heels together and shorten the jump.
-C,F,Steps out or reaches into nearby space.,Loses the bubble.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Steps out or reaches into nearby space.,45,Shrink the movement and recheck the edge.
-C,G,Swings high.,Loses the low level.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Swings high.,45,Move the arc near the knees.
-C,H,Rushes the slow beat.,Loses the slow pulse.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Rushes the slow beat.,45,Space the claps farther apart.
-C,I,Shakes low.,Loses the high level.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Shakes low.,45,Move the shake nearer the shoulders.
-C,J,Keeps the slow beat.,Misses the faster pulse.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Keeps the slow beat.,45,Shorten the gaps between claps.
-C,K,Free foot returns before three.,Breaks the hold early.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Free foot returns before three.,45,Focus on one point and try a smaller lift with support.
-C,L,Claps without arranging a turn.,Skips agreement.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Claps without arranging a turn.,45,Propose an order and await the reply before trading.
-C,M,Drops the ball from the waist.,Releases too high.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Drops the ball from the waist.,45,Trace a low swing before rolling.
-C,N,Rolls low past the side.,Loses the target direction.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Rolls low past the side.,45,Face the target and finish toward it.
-C,O,Roll stops short on line.,Needs more push.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Roll stops short on line.,45,Increase the push slightly from a closer start.
-C,P,Hands come up after arrival.,Prepares late.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Hands come up after arrival.,45,Offer hands before a slower feed.
-C,Q,Bats the ball away with ready hands.,Pushes away on contact.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Bats the ball away with ready hands.,45,Draw the feed toward the chest.
+5,A,Stops the paddle at the ball.,Contact has become the finish line.,k-short-strike,Stops the paddle at the ball.,46,"Follow a slow empty swing past a hand-height spot, then retry."
+5,B,Checks only in front.,Overlooks the backswing.,k-short-strike,Checks only in front.,46,Park paddles. Compare an arm's reach with the tip's reach around a practice spot.
+5,C,Turns away at the bounce.,Loses the returning ball.,"k-bounce-throw-tries, teaching example from memory",Turns away at the bounce.,50,Follow a slow rebound into waiting hands.
+5,D,Toss starts above the shoulder.,Needs the low underhand path.,k-bounce-throw-tries,Toss starts above the shoulder.,51,Trace the low arc and send to a fresh broad target.
+5,E,Jumps before the rope comes around.,Takeoff and rope position are out of time.,"k-bounce-throw-tries, teaching example from memory",Jumps before the rope comes around.,52,"Pause it in front, then help with a slow turn and hop."
+5,F,Leaves the chosen task after a miss.,Needs a way to restart the chosen step.,k-class-chances,Leaves the chosen task after a miss.,53,Reopen the chosen job and repeat a small step there.
+5,G,Enters an occupied swing space.,Treats a partner's turn as over too soon.,"Frame, unit 5",Enters an occupied swing space.,46,Practice clearing an empty bay before the next entry.
+5,H,Paddle passes beside the ball with a full finish.,Needs help finding contact.,"k-short-strike, teaching example from memory",Paddle passes beside the ball with a full finish.,46,Bring a larger soft object within reach. On a tee adjust its height.
+5,I,Faces the lane squarely throughout.,Uses the looking stance to hit.,"u05-1.md field 4, day 48",Faces the lane squarely throughout.,48,Turn one shoulder toward a fixed mark and retry the release.
+5,J,Counts a miss as contact.,Confuses tries with hits.,"u05-1.md field 4, day 49",Counts a miss as contact.,49,Model hits mixed with misses and count touches quietly.
+5,K,Waits for an assignment.,Assumes the teacher chooses.,"u05-1.md field 4, day 53",Waits for an assignment.,53,Offer two reachable jobs and open the one indicated.
+5,L,Aims only at a peer’s count.,Loses the personal starting point.,"u05-1.md field 4, day 55",Aims only at a peer’s count.,55,Recall the private first count before another run.
+5,M,Finishes up on a forward send.,Confuses the two finishes.,"u05-1.md field 4, day 47",Finishes up on a forward send.,47,Alternate empty arcs up and out before a forward send.

@@ -272,3 +272,40 @@ sC-E44-8,Roll stops short on line.,,,O,Increase the push slightly from a closer 
 sC-E44-9,Hands come up after arrival.,,,P,Offer hands before a slower feed.
 sC-E44-9,Bats the ball away with ready hands.,,,Q,Draw the feed toward the chest.
 sC-X45,The mime reaches beyond the new space.,,,F,Try a smaller motion privately. No mark.
+s05-X46,Stops at the balloon.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-X46,Swings past without touching.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-X47,Stops underneath at contact.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-X47,Hits straight up.,,,M,Alternate empty arcs up and out before a forward send.
+s05-X47,Finishes without contact.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E8,Starts into the bay during the other turn.,,,G,Practice clearing an empty bay before the next entry.
+s05-X48,Faces the lane squarely the whole time.,,,I,Turn one shoulder toward a fixed mark and retry the release.
+s05-X49,Shows three after two contacts.,,,J,Model hits mixed with misses and count touches quietly.
+s05-X49,Misses beside the ball three times and correctly shows zero. Contact only.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-X50,Turns away at the floor.,,,C,Follow a slow rebound into waiting hands.
+s05-X51,Throws from above the shoulder.,,,D,Trace the low arc and send to a fresh broad target.
+s05-X52,Jumps with the rope behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-X53,Asks the adult to decide despite two accessible options.,,,K,Offer two reachable jobs and open the one indicated.
+s05-X54,Leaves after missing with another turn available.,,,F,Reopen the chosen job and repeat a small step there.
+s05-E7,Waits for assignment despite accessible choices.,,,K,Offer two reachable jobs and open the one indicated.
+s05-E7,Abandons the toss at a miss despite time and supplies.,,,F,Reopen the chosen job and repeat a small step there.
+s05-X55,Uses only a peer’s total as the aim.,,,L,Recall the private first count before another run.
+s05-E2,Stops at the hit.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-E2,Swings past without touching.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E3,Checks only ahead.,,,B,Park paddles. Compare an arm's reach with the tip's reach around a practice spot.
+s05-E1,Five taps stopping on contact.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-E1,Five full swings beside the ball.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E4,Looks away before the return.,,,C,Follow a slow rebound into waiting hands.
+s05-E5,Starts over the shoulder.,,,D,Trace the low arc and send to a fresh broad target.
+s05-E6,Leaves the floor with the rope behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-E3r,Checks only ahead.,,,B,Park paddles. Compare an arm's reach with the tip's reach around a practice spot.
+s05-E1r,Five taps stopping on contact.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-E1r,Five full swings beside the ball.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E4r,Looks away before the return.,,,C,Follow a slow rebound into waiting hands.
+s05-E5r,Starts over the shoulder.,,,D,Trace the low arc and send to a fresh broad target.
+s05-E6r,Leaves the floor with the rope behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-X59a,Stops at imagined contact on a finish retry.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-X59b,Turns away at the bottom.,,,C,Follow a slow rebound into waiting hands.
+s05-X59c,Starts high by the ear.,,,D,Trace the low arc and send to a fresh broad target.
+s05-X59d,Steps with the imagined cord behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-X59e,Leaves after the imagined miss on a restart retry.,,,F,Reopen the chosen job and repeat a small step there.
+s05-X59f,Enters during the imagined turn.,,,G,Practice clearing an empty bay before the next entry.

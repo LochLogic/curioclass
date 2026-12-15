@@ -119,3 +119,32 @@ from_day,to_day,what,where,minutes,error,note
 42,43,s04-X42c,Warm-up,0,,One minute shared by six private reminders during movement. Carry unscored.
 43,45,sC-E43-1 sC-E43-2 sC-E43-3 sC-E43-4 sC-E43-5 sC-E43-6 sC-E43-7 sC-E43-8 sC-E43-9,Groups,2,,One private cue per child across these observations. Three groups of five at eight seconds each while stepping.
 44,45,sC-E44-1 sC-E44-2 sC-E44-3 sC-E44-4 sC-E44-5 sC-E44-6 sC-E44-7 sC-E44-8 sC-E44-9,Groups,2,,One private cue per child across these observations. Three groups of five at eight seconds each while stepping.
+46,47,s05-X46,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 47 drops, return on 48."
+47,48,s05-X47,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+48,59,s05-E8,Groups,3,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+48,49,s05-X48,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 49 drops, return on 50."
+49,50,s05-X49,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+50,51,s05-X50,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+51,52,s05-X51,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+52,53,s05-X52,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+53,54,s05-X53,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 54 drops, return on 55."
+54,55,s05-X54,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+55,59,s05-E7,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+55,56,s05-X55,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+56,59,s05-E2,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E3,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E1,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E4,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E5,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E6,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E3r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E1r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E4r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E5r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E6r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+59,60,s05-X59a,Warm-up,1,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59b,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59c,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59d,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59e,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59f,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
