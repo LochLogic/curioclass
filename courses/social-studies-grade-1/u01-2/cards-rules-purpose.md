@@ -15,7 +15,7 @@ The swim team is the invented group from day 3. Say aloud: "This is made up." Pl
 
 ## The case: the whistle rule
 
-**Rule card:** Wait for the whistle before you jump in. **Reason card:** So no one jumps onto a swimmer. **Command-only card:** Because the coach said. Teach the frame "The rule is ___. It helps because ___." The class repeats it, then points to the card that says what the rule is for (error B).
+**Rule card:** Wait for the whistle before you jump in. **Reason card:** So no one jumps onto a swimmer. **Command-only card:** Because the coach said. Teach the frame "The rule is ___. It helps because ___." Scan all shields or points to the coach. Revisit the swimmer and repeat on a miss (error B).
 
 ## The duty
 
@@ -38,4 +38,4 @@ Each shows one rule and a small picture.
 
 ## Using the cards
 
-Pairs set the four rule cards onto the three purpose cards; many fit more than one. Accept either when the pair gives a reason. Fifteen pairs work at once; visit five. A "because a grown-up says" answer joins error B; show two cards for one rule and ask which tells what the rule is for.
+Give each child four rules and three purposes. Sort individually and draw a rule and effect. Compare a match in pairs and accept alternatives with evidence. On day 5 compare action, beneficiary and purpose with real class strips. A "because a grown-up says" answer joins error B; show two cards for one rule and ask which tells what the rule is for.
