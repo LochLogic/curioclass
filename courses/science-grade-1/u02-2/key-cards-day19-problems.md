@@ -10,4 +10,4 @@ credit: ours
 
 Not printed for children. Goes with cards-day19-problems.md.
 
-- Which part cards fit the problems: Four fit the three problems by shape (shell and wing cover protect; feathers and scales keep out; feelers detect), and the others are good for other jobs. Sketches may combine two.
+- Which part cards fit the problems: Examples include a shell or wing cover for protection, overlapping feathers or scales for keeping out rain with access, and feelers for detecting. Accept any safe shape that meets the chosen conditions. Sketches may combine two.
