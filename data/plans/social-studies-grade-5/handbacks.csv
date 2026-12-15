@@ -62,3 +62,6 @@ from_day,to_day,what,where,minutes,error,note
 58,59,all s04-Q items,Feedback,0,,"Returned within the same five-minute E57 feedback slot, not additional time."
 59,61,s04-R59-next and assigned s04-R59 retry; unresolved component record,Return,10,,"Day 61 Return and repair holds ten shared minutes for E60 and day 59. Return retry/readiness with written cues, choose one priority; no extra time or day 60 repair."
 59,61,s04-R59-1 s04-R59-2 s04-R59-3 s04-R59-4 s04-R59-5 s04-R59-6 s04-R59-7 s04-R59-8,On your own: Return and repair,0,,"Each child receives one assigned retry with private feedback in the ten minutes already allocated to s04-R59-next and E60. One priority, five minutes guided and five independent."
+56,57,s04-F56-G s04-F56-Z,On your own: Return,0,,One assigned inference with a written cue inside the shared ten-minute return for day 56 papers.
+56,57,s04-P56-recall,On your own: Return,0,,Return the recall on the same student sheet with one private cue in the existing slot.
+57,59,s04-P57-recall,Groups: Feedback,0,,Return the recall on the same student sheet with one private cue in the existing slot.
