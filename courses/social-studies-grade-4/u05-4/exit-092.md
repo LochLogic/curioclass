@@ -10,8 +10,6 @@ exit: half
 
 Hunger pushed many Irish people to leave. Some Germans fled punishment after political activity.
 
-Both cards describe people deciding to leave under pressure.
-
 1. Explain how these departures differed from people being seized and transported.
 
 ________________________________________________
