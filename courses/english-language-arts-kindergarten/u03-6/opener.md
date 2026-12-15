@@ -13,7 +13,15 @@ Days 102 to 106 open a second shared inquiry, this time about one tree: what it 
 
 ## How the days run
 
-Each day is 120 minutes in two blocks of 60. The topic block holds the reading, the talk, the drawing and a five-minute exit, after which six children, a rotating group named on the record sheet, are heard saying why. The foundations block holds sounds, letters, the day's words and the rotation. A child outside the heard group is "not yet heard", never "missed". A child may pass at any time. Children do not read alone; the teacher reads every card, direction and text aloud.
+Allow 60 minutes each for Topic and Foundations. On teaching days, check each child’s recall first. In Together use the signal below, scan every response and repeat the model and signal if needed before individual work. On response days check every route before groups start. Give one priority per child. Use private choices for a, a separate response from everyone for b and an individual Foundations response. Keep the keys covered.
+
+- Day 102. Topic uses boards. Foundations uses try it on the signal.
+- Day 103. Topic uses boards. Foundations uses try it on the signal.
+- Day 104. Topic uses boards. Foundations uses try it on the signal.
+- Day 105. Topic uses boards. Foundations uses try it on the signal.
+- Day 106. Topic uses boards. Foundations uses try it on the signal.
+
+Take the last two P1 groups on days 102 and 103. Use a separate number for each dictated letter on 105. Return that strip on 106. Carry each source tab into the small research talks.
 
 ## The ideas, at an adult's level
 
