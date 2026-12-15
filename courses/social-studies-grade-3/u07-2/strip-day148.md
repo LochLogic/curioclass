@@ -13,11 +13,11 @@ Ten-year marks, 1870 to 1920, equal gaps for equal years. Draw each band from it
 - School (made up): from 1890 on.
 - Bridge (made up): from 1900 on.
 
-Write which records overlapped and when.
+Shade where the ferry and bridge overlap. Label the shared years. Use one strip only.
 
 ## Class timeline frame
 
-Choose two cards on the wall strip. One thing that changed between them: ______ One thing that stayed: ______
+Choose two other cards from the wall strip. One thing that changed between them: ______ One thing that stayed: ______
 
 ## Interim answer
 
