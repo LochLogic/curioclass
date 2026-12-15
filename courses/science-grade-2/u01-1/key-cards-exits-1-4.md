@@ -8,7 +8,7 @@ credit: ours
 
 # Key: cards-exits-1-4
 
-Teacher only. Do not print for children.
+Teacher only. Check each child's card. Record help separately. Revisit one error in the next Warm-up and the rest during On your own.
 
 ## Day 1 exit card: the rock slope
 
