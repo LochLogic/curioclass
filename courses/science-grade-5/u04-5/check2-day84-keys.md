@@ -11,6 +11,8 @@ audience: teacher
 
 Teacher only. Keep apart from every student packet. Use check2-record.md scale, never points.
 
+Check the first circled heading against the private priority. Redirect mismatches before groups. A covers T/U, B covers V/W, C covers X/Y/Z and D covers AA/AB/AC. Keep a copied reading separate from personal evidence. After three minutes on returned work, allow twelve minutes alone on new records. Keep solutions covered.
+
 ## c2-P84-properties
 Choose stiff because it keeps its shape; shine does not distinguish them.
 
@@ -54,6 +56,8 @@ Look-fors: P wet/Q dry | long-term source selected | one day insufficient
 Meets: Long-term map gives P wet and Q dry. Yesterday is weather, insufficient to overturn climate. | Not yet: Yesterday makes P dry climate and Q wet climate. (error AE)
 
 ## c2-X84
+Read one circled form per child. Record correction, evidence and limit separately. Send a private note today and return the slip after class on day 85. Use the climate item alone to plan day 86 support.
+
 Form A: B fits scratch resistance; color cannot distinguish the references, and one test cannot prove universal identity. Form B: repeated controlled clouding supports possible changed material, not proof of formation or identity; further property tests needed. Form C: spreading light delivers less per equal patch farther away; nearer sun is a star appearing brighter, without ranking unlike stars from distance alone. Form D: seasonal visibility changes, not destruction; Earth orbit changes the night view, and one place/time does not show all stars.
 
 Look-fors: assigned form only | warranted correction | evidence link | one defensible limit

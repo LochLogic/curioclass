@@ -10,7 +10,7 @@ credit: All ours, except attributed source fragments where stated.
 # Separate plan-audit strips
 
 Invented for practice. Cut on the rules. Inspect one condition at a time.
-No assessment catchers or community-source case appear here.
+Show the time difference first. Check reset and instrument steps on your own.
 
 ---
 
