@@ -10,14 +10,15 @@ credit: ours
 
 Name: ____________________ Date: __________
 
-Use your actual record, or label the record invented for practice.
+Work alone before the portfolio. Use the earlier shaking record.
+If needed, use this example invented for practice. A brace came loose during shaking.
 
 Failure locator: ________________________
 
-Observed water route: ___________________
+Observed change: ___________________
 
 Possible change: <div class="sketch" style="height:1in;border:1px solid #555;"></div>
 
-Proposed effect on that route: _______________________
+Proposed effect: _______________________
 
 This proposal still needs a matched test.

@@ -8,11 +8,11 @@ credit: ours
 
 # Repair sheets, day 97
 
-Four six-minute groups. The rest work in pairs from the written repair.
+Four five-minute rounds. Join your marked group. Otherwise compare with a partner. Write your own revision in the last two minutes of each round.
 
 ## Group 1: past-environment evidence (A, F)
 
-Wrong beside right. Someone might say: the place is dry now, so it always was. A fossil that needs water shows water was there. Someone might say: the leaf is big, so it was hot. Size plus a guide card says more.
+Wrong beside right. Someone might say: the place is dry now, so it always was. A fossil that needs water shows water was there. Someone might say: the leaf is big, so it was hot. Use the habitat guide to interpret the find.
 
 ## Group 2: extinction and time (B, C)
 
@@ -20,10 +20,10 @@ Wrong beside right. Someone might say: none live here, so extinct. Extinct means
 
 ## Group 3: organism responses (D)
 
-Wrong beside right. Someone might say: the change hurt every living thing the same. Each follows its own need.
+Wrong beside right. Someone might say: the change hurt every living thing the same. Moss needs damp shade. A field beetle needs open, sunny ground. Trace what happens at the dry road edge.
 
 ## Group 4: merit against limits (E)
 
 Wrong beside right. Someone might say: the biggest number wins. Check the limit box first.
 
-Each child states one revision, 45 seconds each. A larger group has seven speak while the rest write.
+Show your own revision. Keep the transfer covered until all four rounds end.

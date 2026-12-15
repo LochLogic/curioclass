@@ -7,7 +7,7 @@ credit: ours
 ---
 # Clue cards and claim strips, day 82
 
-Say aloud each time: "These cards are made up for practice." Print "invented for practice" in small letters at the foot of each sheet. One set of six clue cards a pair, cut apart. The three fan cards (strategy-fan) are the three piles.
+Say aloud each time: "These cards are made up for practice." Print "invented for practice" in small letters at the foot of each sheet. One set of six clue cards per child, cut apart. The three fan cards (strategy-fan) are the three piles.
 
 **Six clue cards (words only, no pictures).**
 

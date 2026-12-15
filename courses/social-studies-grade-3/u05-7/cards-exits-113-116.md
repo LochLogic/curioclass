@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 113 to 116
 
-Print "made up, for practice" on every card. The teacher reads each stem aloud once. Answers are spoken, drawn or written.
+Print "made up, for practice" on every card. The teacher reads each stem aloud once. Give every child a slip. Each answers independently in writing or with marks. Record any dictated response on that child’s slip.
 
 ## Day 113: Port Work Card (made up)
 

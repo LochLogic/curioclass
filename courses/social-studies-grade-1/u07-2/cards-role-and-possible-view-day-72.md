@@ -7,7 +7,7 @@ credit: ours
 ---
 # Role cards for two real views (day 72)
 
-Make one card for each adult. No face is needed, only a role.
+Give each child both illustrated cards. No face is needed, only a role.
 
 Role: ______________ (for example a teacher, the caretaker, a lunch helper)
 
@@ -19,4 +19,4 @@ I think ______________ because ______________.
 
 ## If only one adult view exists
 
-Say aloud: "We have one adult view. Here is a second one, and it is made up." Print "possible view, invented for practice" at the top of the second card, and write a short reason the class can check against what it saw.
+Label the second card "possible view, invented for practice." Compare its reason with what we saw.

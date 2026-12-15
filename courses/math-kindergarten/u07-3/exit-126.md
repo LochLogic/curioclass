@@ -5,7 +5,7 @@ unit: 7.3
 stretch: 7
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Offer matching models or raised outlines for all four. Say “Think about the shape each picture shows.”
+teacher_note: Before class read teacher-key.md privately. Use only this illustrated half slip. Read one ask at a time. Every child responds independently. Collect all thirty records. Offer matching models or raised outlines for all four. Say “Think about the shape each picture shows.”
 exit: half
 ---
 # Day 126 picture slip

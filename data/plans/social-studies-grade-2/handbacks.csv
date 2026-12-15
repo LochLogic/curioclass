@@ -92,71 +92,71 @@ from_day,to_day,what,where,minutes,error,note
 56,57,s04-E10,Groups: teaching,2,F,"group 3 for items 3 and 4 (F, G, H, O): three fresh model labels and the reasons for each, one a service; the row stands for s04-E11 to s04-E16"
 56,57,s04-E19,Groups: teaching,2,K,"group 4 for item 6 and 2b (K): a fresh Source Card E and a claim rebuilt; the row stands for s04-E20, s04-E21 and s04-E9"
 57,58,s04-P57-1 s04-P57-2 s04-P57-3 s04-P57-4 s04-P57-5 s04-P57-6 s04-P57-7 s04-P57-10 s04-P57-11 s04-P57-12 s04-P57-14,Hook,0,O,the marked written tasks go back with the exit ticket; nothing is retaught
-58,59,s05-X58b,Return,5,A,"two fresh invented motives, each with the line that supports it; the repair for the letter most missed of A and K"
-58,59,s05-X58,Pairs,4,K,"small group: a fresh card, finger on the supporting line"
-59,60,s05-X59c,Return,5,B,"a fresh reason, move and afterward chain put in order; the repair for the letter most missed of B and C; the row stands for s05-X59"
-59,60,s05-X59,Pairs,4,C,small group: a trip planned freely beside a family told they cannot stay
-60,61,s05-X60b,Return,5,C,a trip a family plans freely beside a family told they cannot stay; the repair for the letter most missed of C and K
-60,61,s05-X60,Pairs,4,K,small group: a fresh card with the supporting line pointed to
-61,62,s05-X61b,Return,5,M,the three Cherokee governments on a map card beside the removal arrow; the repair for the letter most missed of M and C
-61,62,s05-X61,supported,4,C,small group: freely arranged travel beside imposed departure
-62,63,s05-X62,Return,5,I,"a fresh origin-to-destination arrow followed with a finger; the repair for the letter most missed of I, A and C"
-62,63,s05-X62b,Pairs,4,A,small group: a fresh reason card with the supporting line pointed to
-63,64,retrieval task of day 63,Return,5,,"the retrieval gap taught to the whole class if more than a third missed, otherwise the letter most missed of D and J; the row stands for the unit retrieval task"
-63,64,s05-X63b,Pairs,4,P,"small group: visitor, immigrant and born here sorted on fresh cards"
-64,65,s05-X64,Return,5,D,"homeland map and removal arrow beside a dated card; the repair for the letter most missed of D, J and M"
-64,65,s05-X64b,Pairs,4,J,small group: six arrivals sorted into chose and brought by force; the same group takes s05-X64c (M)
-65,66,s05-X65b,Return,5,E,underline what each person hoped or felt in two colors on a fresh pair of cards; the row stands for s05-X65
-65,66,s05-X65,Pairs,4,K,small group: a choice with the line of the card pointed to
-65,66,s05-X65c,Return,5,x,"handed back with s05-X65; the move and the telling are two dates"
-66,67,s05-X66,Return,4,N,a chosen voyage beside an imposed hold
-66,67,s05-X66b,Return,4,L,two tellers' stated hopes compared on fresh cards
-67,68,s05-X67c,Return,5,E,a fresh pair of cards with what each hoped or felt underlined in two colors; the repair for the letter most missed of E and L
-67,68,s05-X67b,Pairs,4,L,small group: two tellers' stated hopes compared
-68,69,s05-X68c,Return,5,F,"a complete invented notice beside its accurate short version, both say and only one says filled"
-68,69,s05-X68,closing,4,K,small group: a fresh claim with a named card and the line pointed to
-70,71,s05-E1,Grouped,4,C,"group 1 for items 1 and 4 (C, K, B, O): a hard chosen trip beside a family told they cannot stay, and a fresh claim with a named card; the row stands for s05-E2 to s05-E4 and s05-E9 to s05-E12"
-70,71,s05-E5,Grouped,4,I,"group 2 for items 2 and 3 (I, A): a fresh origin-to-destination arrow and two reasons with their lines; the row stands for s05-E6 to s05-E8"
-70,71,s05-E13,Grouped,4,J,"group 3 for items 5 and 6 (J, E, L, D, M, P): six arrivals sorted and two wants compared; the row stands for s05-E14 to s05-E20"
-70,71,s05-E21,Grouped,3,F,"group 4 for item 7 (F, G, H): a retelling traced back to its writer and a caption checked against its picture; the row stands for s05-E22 to s05-E26"
-71,72,s05-X71 s05-P71-3 s05-P71-4 s05-P71-6,Hook,1,,"day 71 group tasks and exit ticket back with a written cue; the errors G and H on the exit go on the record sheet, not to a repair"
-69,71,s05-P69-5,Feedback,5,K,"the day 69 claim returned with a written cue and a picture of the part to try next; practice, not scored; stays in the folder until day 71"
-72,73,s06-X72,Return,5,A,"the letter most missed on day 72 (A, G or K) with a fresh card; the row stands for s06-X72b"
-73,74,interview sheets,Return,2,B,"the day 73 sheets come back with a mark by each question and one picture cue; practice, not scored"
-73,74,s06-X73,Return,3,B,the letter most missed on day 73 (B or D) with a fresh case; the row stands for s06-X73b
-74,75,s06-X74,Opening,2,D,"a fresh note and its teller line; children underline what was said, or sort six fresh questions; the row stands for s06-X74b (C, D)"
-74,75,s06-P74-1,Opening,0,D,the day 74 note boxes go back with a mark and one cue as children sit; no minutes
-74,76,visitor account and class copy,telling,6,I,the visitor account written and approved on day 74 is read as a source on day 76; the class copy is a copy
-74,76,home interview sheets,Return,1,,"home sheets go in the folder; a child with none uses the school record, no question asked"
-75,76,s06-X75,Return,4,B,"the letter most missed from 6.1 (B, C or D) with a fresh card; children not yet heard on day 75 ask a topic question aloud at their table; the row stands for s06-X75b and s06-X75c"
-76,77,s06-X76,Return,4,C,"the letter most missed on day 76 (C, E, I or J) with a fresh card; the row stands for s06-X76b and s06-X76c"
-77,78,s06-X77,Return,3,A,"A or K, whichever more children missed on day 77, with a fresh card; the row stands for s06-X77b and s06-X77c"
-78,79,s06-X78,Return,3,F,"the letter most missed on day 78 (F, G, K, L or M) with a fresh card; the row stands for s06-X78b and s06-X78c"
-78,79,"community explanation, day 78",Supported,5,M,the day 78 explanation returned with a written cue and revised; both versions kept; only the revision is scored
-76,79,day 75 record and day 76 strip,Supported,3,C,the interview record and the dated strip returned with a mark and a picture cue and revised; both versions kept; only the revision is scored
+58,59,s05-X58b,warm-up,5,A,Contrast Ola and Pim for a shared error A. Use Wes in the separate evidence group.
+58,59,s05-X58,own,4,K,"small group: a fresh card, finger on the supporting line"
+59,60,s05-X59c,warm-up,5,B,"Order smoke, drive and gym again for error B."
+59,60,s05-X59,own,4,C,Trip and notice for error C. For error K point to the words supporting the reason.
+60,61,s05-X60b,warm-up,5,C,Compare free travel with a notice to leave.
+60,61,s05-X60,own,4,K,small group: a fresh card with the supporting line pointed to
+61,62,s05-X61b,warm-up,5,M,Compare the dated government stars with the removal arrow.
+61,62,s05-X61,own,4,C,small group: freely arranged travel beside imposed departure
+62,63,s05-X62,warm-up,5,I,Check Pavo from the sea to the farm.
+62,63,s05-X62b,own,4,A,Within four minutes use Yara for error A and Tove and Rey for error C.
+63,64,retrieval task of day 63,warm-up,5,,"the retrieval gap taught to the whole class if more than a third missed, otherwise the letter most missed of D and J; the row stands for the unit retrieval task"
+63,64,s05-X63b,own,4,P,Small group on the sort for error P or missed community examples. Check the Wei example against a universal claim.
+64,65,s05-X64,warm-up,5,D,"Use the dated map for D or M or the arrivals for J, just one whole-class repair."
+64,65,s05-X64b,own,4,J,Small group on six arrivals for error J or the dated map for remaining D or M.
+65,66,s05-X65b,warm-up,5,E,underline what each person hoped or felt in two colors on a fresh pair of cards; the row stands for s05-X65
+65,66,s05-X65,own,4,K,small group: a choice with the line of the card pointed to
+65,66,s05-X65c,own,0,x,A token placement recorded at exit. Revisit came and told within the four-minute error K group.
+66,67,s05-X66,warm-up,4,N,a chosen voyage beside an imposed hold
+66,67,s05-X66b,own,4,L,"Contrast Sia and Oto for errors L and E, including day 65 responses carried to day 67."
+67,68,s05-X67c,warm-up,5,E,Contrast Wen and Ola using two colors for hopes and travel.
+67,68,s05-X67b,own,4,L,Bram and Cora for error L. Point to the supporting words for error K.
+68,69,s05-X68c,warm-up,5,F,"a complete invented notice beside its accurate short version, both say and only one says filled"
+68,69,s05-X68,own,4,K,small group: a fresh claim with a named card and the line pointed to
+70,71,s05-E1,Groups,4,C,"group 1 for items 1 and 4 (C, K, B, O): a hard chosen trip beside a family told they cannot stay, and a fresh claim with a named card; the row stands for s05-E2 to s05-E4 and s05-E9 to s05-E12"
+70,71,s05-E5,Groups,4,I,"group 2 for items 2 and 3 (I, A): a fresh origin-to-destination arrow and two reasons with their lines; the row stands for s05-E6 to s05-E8"
+70,71,s05-E13,Groups,4,J,"group 3 for items 5 and 6 (J, E, L, D, M, P): six arrivals sorted and two wants compared; the row stands for s05-E14 to s05-E20"
+70,71,s05-E21,Groups,3,F,"Group 4 for item 7 and day 69 signals. Contrast the kite note and copy and test the caption for K, F, G and H."
+71,72,s05-X71 s05-P71-3 s05-P71-4 s05-P71-6,Warm-up,1,,"day 71 group tasks and exit ticket back with a written cue; the errors G and H on the exit go on the record sheet, not to a repair"
+69,71,s05-P69-5,feedback,5,K,"the day 69 claim returned with a written cue and a picture of the part to try next; practice, not scored; stays in the folder until day 71"
+72,73,s06-X72,Warm-up,5,A,"the letter most missed on day 72 (A, G or K) with a fresh card; the row stands for s06-X72b"
+73,74,interview sheets,Warm-up,2,B,"the day 73 sheets come back with a mark by each question and one picture cue; practice, not scored"
+73,74,s06-X73,Warm-up,3,B,the letter most missed on day 73 (B or D) with a fresh case; the row stands for s06-X73b
+74,75,s06-X74,Warm-up,2,D,"a fresh note and its teller line; children underline what was said, or sort six fresh questions; the row stands for s06-X74b (C, D)"
+74,75,s06-P74-1,Warm-up,0,D,the day 74 note boxes go back with a mark and one cue as children sit; no minutes
+74,76,visitor account and class copy,Teach,6,I,the visitor account written and approved on day 74 is read as a source on day 76; the class copy is a copy
+74,76,home interview sheets,Warm-up,1,,"home sheets go in the folder; a child with none uses the school record, no question asked"
+75,76,s06-X75,Warm-up,4,B,"One of B, C or D from X75, X75b and X75c. Finish missing interview exchanges during individual work."
+76,77,s06-X76,Warm-up,4,C,"One of C, D, E, I or J from X76 through X76d. Use a fresh source."
+77,78,s06-X77,Warm-up,3,A,Most common A or K from X77 through X77c. Use a fresh sort or comparison.
+78,79,s06-X78,Warm-up,3,F,"One of F, G, H, K, L or M from day 78 work and X78 through X78c."
+78,79,"community explanation, day 78",own,5,M,the day 78 explanation returned with a written cue and revised; both versions kept; only the revision is scored
+76,79,day 75 record and day 76 strip,own,3,C,the interview record and the dated strip returned with a mark and a picture cue and revised; both versions kept; only the revision is scored
 75,80,s06-E1,Collect,0,B,the day 75 round observation and the day 79 revised record score items 1 to 7; no day 80 paper minutes; the row stands for s06-E2 to s06-E7
 79,80,"community explanation, revised",Collect,0,M,the revised day 79 community explanation is read for the community part of items 16 to 19; no day 80 paper minutes
-80,81,day 80 work and day 79 claim,Feedback,5,H,each child gets the work back with a written cue and a picture of the part to try next
-80,81,s06-E1,Grouped,4,B,"group 1 for items 1 to 7 (B, C, J): a fresh interview record with a missing topic, a guessed answer and two dates out of order; the row stands for s06-E2 to s06-E7"
-80,81,s06-E8,Grouped,4,D,"group 2 for items 8 to 10 (D, I): a fresh photograph and caption; a question that helps, what it can and cannot tell; the row stands for s06-E9 and s06-E10"
-80,81,s06-E11,Grouped,4,A,"group 3 for items 11 to 15 and 20 (A, F, H): a fresh memory; what was brought, two change arrows, a claim with a named line; the row stands for s06-E12 to s06-E15 and s06-E20"
-80,81,s06-E16,Grouped,3,M,"group 4 for items 16 to 19 (G, K, L, M): a fresh town card; differences inside a group, no ranking, a living nation, every group has culture; the row stands for s06-E17 to s06-E19"
-79,80,s06-X79,Collect,0,F,the day 79 exit tokens are read after class with the record; the row stands for s06-X79b; no day 80 minutes
+80,81,day 80 work and day 79 claim,feedback,5,H,each child gets the work back with a written cue and a picture of the part to try next
+80,81,s06-E1,Groups,4,B,"group 1 for items 1 to 7 (B, C, J): a fresh interview record with a missing topic, a guessed answer and two dates out of order; the row stands for s06-E2 to s06-E7"
+80,81,s06-E8,Groups,4,D,"group 2 for items 8 to 10 (D, I): a fresh photograph and caption; a question that helps, what it can and cannot tell; the row stands for s06-E9 and s06-E10"
+80,81,s06-E11,Groups,4,A,"group 3 for items 11 to 15 and 20 (A, F, H): a fresh memory; what was brought, two change arrows, a claim with a named line; the row stands for s06-E12 to s06-E15 and s06-E20"
+80,81,s06-E16,Groups,3,M,"group 4 for items 16 to 19 (G, K, L, M): a fresh town card; differences inside a group, no ranking, a living nation, every group has culture; the row stands for s06-E17 to s06-E19"
+79,80,s06-X79,Collect,0,F,Read the day 79 claim and evidence signal (X79 and X79b) after class. Carry F and H to group 3 on day 81.
 79,80,s06-P79-1,Collect,0,H,the day 79 closing claim is practice and kept; it comes back on day 81 with a written cue; no day 80 minutes
-82,83,s07-X82,Return,5,A,the day 82 retrieval miss and the exit; the row stands for s07-X82b
-82,83,"retrieval, day 82",Question,5,A,"only when more than a third missed: the first five teaching minutes continue the repair, ten together; otherwise a small group of at most 6"
-83,84,s07-X83,Return,5,A,a fresh Japan question card; any other letter to a small group of at most 6; the row stands for s07-X83b
-84,85,s07-X84,Return,5,B,"two sources for one need, find the maker, then the helping part; the row stands for s07-X84b and s07-X84c"
-85,86,s07-X85,Return,5,G,"the most missed of G, H or C with a fresh card; the row stands for s07-X85b and s07-X85c"
-86,87,s07-X86,Return,5,I,sort six things into from nature and made from it; the row stands for s07-X86b
-87,88,s07-X87,Return,5,E,replace everyone in two fresh captions; the row stands for s07-X87b
-87,89,"written feedback on source choices, days 85 to 87",Revise,4,B,the note returned and one source choice revised on the note page; both versions kept; only the revision is scored
-88,89,s07-X88,Return,3,D,link two details to a claim with a fresh card; the row stands for s07-X88b
-89,90,s07-X89,Return,3,H,add labels to three unlabeled facts; the digital turns of day 89 are collected with the rotation sheet
-89,90,"draft report and written feedback, day 89",Finish,8,D,"the feedback note on coverage, labels and claim support returned; the paper report revised; both versions kept"
-90,91,s07-X90,Return,4,F,each child directs a correction on their own entry
-90,91,note card from the day 90 rotation,Note,3,F,each child reads or hears the one-line card
-91,92,s07-X91b,Opening,5,H,"the six not yet heard on day 91, if any, heard first; the day then runs 35 minutes; no repair on a check day"
+82,83,s07-X82,Warm-up,5,A,the day 82 retrieval miss and the exit; the row stands for s07-X82b
+82,83,"retrieval, day 82",own,5,A,"After the five-minute opening, follow up the retrieval miss with a flexible group during the independent sort."
+83,84,s07-X83,Warm-up,5,A,a fresh Japan question card; any other letter to a small group of at most 6; the row stands for s07-X83b
+84,85,s07-X84,Warm-up,5,B,"two sources for one need, find the maker, then the helping part; the row stands for s07-X84b and s07-X84c"
+85,86,s07-X85,Warm-up,5,G,"the most missed of G, H or C with a fresh card; the row stands for s07-X85b and s07-X85c"
+86,87,s07-X86,Warm-up,5,I,sort six things into from nature and made from it; the row stands for s07-X86b
+87,88,s07-X87,Warm-up,5,E,replace everyone in two fresh captions; the row stands for s07-X87b
+87,89,"written feedback on source choices, days 85 to 87",own,4,B,the note returned and one source choice revised on the note page; both versions kept; only the revision is scored
+88,89,s07-X88,Warm-up,3,D,link two details to a claim with a fresh card; the row stands for s07-X88b
+89,90,s07-X89,Warm-up,3,H,add labels to three unlabeled facts; the digital turns of day 89 are collected with the rotation sheet
+89,90,"draft report and written feedback, day 89",own,8,D,"the feedback note on coverage, labels and claim support returned; the paper report revised; both versions kept"
+90,91,s07-X90,own,5,D,Use title-panel choices to group children during final revision. Trace the two facts to the claim.
+90,91,note card from the day 90 rotation,Teach,3,F,each child reads or hears the one-line card
+91,93,s07-X91b,groups,0,H,Everyone shows X91 and X91b on day 91. Fold source questions into the four minutes for group 1 after the check.
 92,93,"items 1 to 19, marked after class",Feedback,5,D,each child gets one written note: the part to fix
 92,93,s07-E1,groups,4,C,"group 1 for items 1 to 5 (C, H, G): a fresh report card, a fact without a sticker and a small map with a key; the row stands for s07-E2 to s07-E5"
 92,93,s07-E6,groups,4,A,"group 2 for items 6 to 13 (A, B): a fresh question and two sources; the row stands for s07-E7 to s07-E13"
@@ -165,20 +165,20 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s06-X81,Retrieval,0,F,"the day 81 exit result (F, D or I) goes on the record sheet only; day 82 opens with retrieval only and repairs no unit 6 work; the row stands for s06-X81b"
 81,82,s06-P81-3,Retrieval,0,C,the day 81 written task is practice and stays on the record sheet; no day 82 minutes
 81,82,s06-P81-7,Retrieval,0,M,the day 81 written task is practice and stays on the record sheet; no day 82 minutes
-89,91,digital turns not reached on days 89 and 90,Showings,1,F,"the fourteen children with no turn direct their entry at their showing, half a minute more with the showing"
-46,47,sc1-E1,Teaching,3,D,"group 1 for items 1 to 5 (A to E, most often D): a scale walked, a key traced, a rose turned; the row stands for sc1-E2 to sc1-E5"
-46,47,sc1-E6,Teaching,2,F,"group 2 for items 6 to 10 (F, G, H): names sorted into land and water, two features matched to continents; the row stands for sc1-E7 to sc1-E10"
-46,47,sc1-E11,Teaching,2,I,"group 3 for items 11 and 12 (I, J): a maker and a date found in a corner note; the row stands for sc1-E12"
-46,47,sc1-E13,Teaching,3,M,"group 4 for items 13 to 15 (K, L, M): a claim fixed with a picture and a named card; the row stands for sc1-E14 and sc1-E15"
-93,94,s07-X93,Before class,0,B,"the record sheet is read for the nicest picture chosen as the source; no repair on a check day, the child is heard on day 96, Fresh task"
-93,94,s07-P93-3,Before class,0,D,"the written task goes with the record sheet and is marked after class; one fact given as a claim (D) is read off the sheet; no repair on a check day, heard on day 96, Fresh task"
-94,96,sc2-E1,Teaching,3,N,"group 1 for items 1 to 5 (N, O, P): two accounts laid side by side, a number compared, tellers sorted into saw it and was told; the row stands for sc2-E2 to sc2-E5"
-95,96,sc2-E6,Teaching,2,Q,"group 2 for items 6 and 7 (Q, R): a cause and an effect found on a new card; the row stands for sc2-E7"
-95,96,sc2-E8,Teaching,3,S,"group 3 for items 8 to 10 (S, T): a claim with two facts and their named cards; the row stands for sc2-E9 and sc2-E10"
-95,96,sc2-E11,Teaching,2,U,"group 4 for items 11 to 13 (U, V): a label read for what the land cannot grow, a memory read for what was brought; the row stands for sc2-E12 and sc2-E13"
-46,47,sc1-E4 sc1-E10 sc1-E11 sc1-E14,Fresh task,5,D,"a child past the 24 heard on day 46 is heard first in the two turns of six, one ask from their group"
-94,96,sc2-E5,Fresh task,5,P,a child who left the Notice yes or no blank or wrong on day 94 is heard first in the turns of six
-95,96,sc2-E7 sc2-E10 sc2-E11 sc2-E13,Fresh task,5,Q,"a child not heard on day 95 is heard first in the turns of six, on the ask of their group"
+89,91,digital turns not reached on days 89 and 90,Showings,4,F,Fourteen first entries at fifteen seconds extra each within the showings. Score the second turn on day 92.
+46,47,sc1-E1,Groups,3,D,"Group 1, A to E, includes E2 to E5. Trace the key, follow north or walk the scale on Bench Row."
+46,47,sc1-E6,Groups,2,F,"group 2 for items 6 to 10 (F, G, H): names sorted into land and water, two features matched to continents; the row stands for sc1-E7 to sc1-E10"
+46,47,sc1-E11,Groups,2,I,"group 3 for items 11 and 12 (I, J): a maker and a date found in a corner note; the row stands for sc1-E12"
+46,47,sc1-E13,Groups,3,M,"group 4 for items 13 to 15 (K, L, M): a claim fixed with a picture and a named card; the row stands for sc1-E14 and sc1-E15"
+93,94,s07-X93,Before class,0,B,Read source choice B and hold for day 96. Use the useful source in the claim group. No teaching on day 94.
+93,94,s07-P93-3,Before class,0,D,Mark the bridge selection after class. Carry it and error D from the separate claim to day 96 for feedback.
+94,96,sc2-E1,Groups,3,N,"Group 1, N to P, includes E2 through E5. Compare the shared detail, the rain timing and how each writer knew."
+95,96,sc2-E6,Groups,2,Q,"group 2 for items 6 and 7 (Q, R): a cause and an effect found on a new card; the row stands for sc2-E7"
+95,96,sc2-E8,Groups,3,S,"group 3 for items 8 to 10 (S, T): a claim with two facts and their named cards; the row stands for sc2-E9 and sc2-E10"
+95,96,sc2-E11,Groups,2,U,"group 4 for items 11 to 13 (U, V): a label read for what the land cannot grow, a memory read for what was brought; the row stands for sc2-E12 and sc2-E13"
+46,47,sc1-E4 sc1-E10 sc1-E11 sc1-E14,Groups,0,D,All children answer on paper on day 46. Include these parts within the four scheduled groups.
+94,96,sc2-E5,Groups,0,P,Everyone circles on day 94. Revisit missed teller evidence within the three minutes for group 1.
+95,96,sc2-E7 sc2-E10 sc2-E11 sc2-E13,Groups,0,Q,Each child answered all four on paper. Use the matching scheduled group for the priority need.
 47,48,sc1-X47 sc1-X47c,Warm-up,1,,the two paper exit tickets handed back with their marks
 45,48,s03-X45b s03-X45c s03-X45e s03-X45g,Partners,2,K,"Optional oral follow-up for up to two children without a spoken turn. All showed their own case on day 45, including X45d or X45f where assigned, and X45h."
 9,12,s01-X9,Warm-up,0,G,Join the five-minute Australia comparison from day 10.
@@ -198,3 +198,11 @@ from_day,to_day,what,where,minutes,error,note
 43,45,s03-X43 s03-X43b s03-X43c s03-X43d s03-P43-9,Groups,0,K,Return the day 43 claim. Address K and A during the scheduled claim and land groups without extra meetings.
 55,56,s04-P55-6 s04-X55 s04-X55b s04-X55c,Read the packet,0,,Return practice with feedback before the packet. No repair during the check.
 55,57,day 55 source and service errors,Groups: teaching,0,K,Use day 55 K and G alongside the assessment to choose groups 4 and 3.
+69,71,s05-X69 s05-X69b,feedback,0,G,Return the bell ticket and signal note with the claim. Group 4 covers errors G and H within its three minutes.
+72,73,s06-P72-2 s06-P72-3,own,3,,"Two neighbor cards or another day 72 error, one small group."
+73,74,s06-P73-3 s06-P73-4,own,3,,Order dates and compare photograph and memory or revisit a missing topic.
+75,76,s06-X75b s06-X75c,own,5,,Private retry including topic and follow-up or small group repair.
+76,77,s06-X76d,own,3,,Trace the poster or revisit another missed source detail.
+77,78,s06-X77b s06-X77c,own,3,,"Use a line for H or compare both groups for M, or revisit a sorting error."
+78,79,s06-X78b s06-X78c,own,3,,Repair one other letter during evidence drafting after the revisions.
+90,91,s07-X90b,Warm-up,4,F,"Check the claim, facts and personal verification from X90b through X90d. Rehearse directing and checking before the showing."

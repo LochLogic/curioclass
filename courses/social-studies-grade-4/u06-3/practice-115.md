@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Use this for extra space only. Show the symbol meaning first. Transfer the river on the other outline.
+
 Annotate one water feature on the practice layer.
 
 ________________________________________________

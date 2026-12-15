@@ -911,3 +911,70 @@ s02-XF66,divition,,,Y,uses the wrong spelling for the target sound
 s02-XF67,vacasion,,,Y,uses the wrong spelling for the target sound
 s02-XF73,addishun,,,Y,uses the wrong spelling for the target sound
 s02-XF74,solushun,,,Y,uses the wrong spelling for the target sound
+s03-X78F,rattl,,,Y,drops letters from the final syllable
+s03-X79F,cabel,,,AN,reverses le in the last syllable
+s03-X80F,botl,,,Y,drops letters from the final syllable
+s03-X81F,beetel,,,AN,reverses le in the last syllable
+s03-X84F,buckel,,,AN,reverses le in the last syllable
+s03-X85F,paddl,,,Y,drops letters from the final syllable
+s03-X86F,muzzel,,,AN,reverses le in the last syllable
+s03-X88F,sak,,,Y,uses k alone after a short vowel
+s03-X89F,dok,,,Y,uses k alone after a short vowel
+s03-X90F,relok,,,Y,uses k alone after a short vowel
+s03-X91F,trik,,,Y,uses k alone after a short vowel
+s03-X93F,fuge,,,Y,omits d from the dge ending
+s03-X94F,hege,,,Y,omits d from the dge ending
+s03-X95F,juge,,,Y,omits d from the dge ending
+s03-X96F,rige,,,Y,omits d from the dge ending
+s03-X98F,wich,,,Y,omits t from the tch ending
+s03-X103F,mixible,,,Y,substitutes ible for able on the familiar base
+s03-X104F,printible,,,Y,substitutes ible for able on the familiar base
+s03-X105F,lockible,,,Y,substitutes ible for able on the familiar base
+s03-X106F,packible,,,Y,substitutes ible for able on the familiar base
+s03-X108F,praun,,,AO,uses the other spelling of the vowel team
+s03-X109F,thau,,,AO,uses the other spelling of the vowel team
+s03-X110F,dawnt,,,AO,uses the other spelling of the vowel team
+s03-X111F,draun,,,AO,uses the other spelling of the vowel team
+s03-X87,"It dipped in a flower, deep and sweet,",,,C,points to feeding instead of the landing
+s03-X92,Bees are fuzzy.,,,E,names a trait that does not explain a visit
+s03-X116F,I marked a picture instead of any words.,,,S,relies on a picture instead of checking the print
+s04-XF119,flys,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF120,boies,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF121,skys,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF122,joies,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF123,raies,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF124,ecross,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF125,desagree,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF126,epart,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF127,desobey,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF128,emaze,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF131,imcomplete,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF132,cotten,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF133,roben,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF134,inflat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF135,translat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF136,migrat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF138,celebrat,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF142,lunchrum,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF143,footprinte,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF144,verticle,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF145,partical,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF146,tentacal,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF147,vehical,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF148,comicle,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF149,fabulus,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF150,minous,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF151,marvelus,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF152,crocous,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF155,dangerus,,,R,Rebuild the target spelling and check the changed letters.
+s04-XF157,glorius,,,R,Rebuild the target spelling and check the changed letters.
+c1-P77-1,When does Dan play? After lunch.,,,J,The page gives no time for playing.
+c1-P77-1,How many hands go up? The map game.,,,L,A name in place of a number.
+c2-P160-1,Our kite was in the tree. The tree was tall.,,,O,Setting without action or thought.
+c2-P160-1,I pulled. I felt happy. It came free.,,,P,No time words mark the order.
+c2-P160-1,First I ran for help. Then I worried about the string.,,,Q,The story stops before the event ends.
+c1-P77-2,Where,,,L,Asks for a place.
+c1-P77-3,tem with e marked,,,D,The vowel team is split or incomplete.
+c2-P158-1,but,,,U,Contrasts ideas instead of introducing the reason.
+c2-P160-2,First,,,P,Signals the beginning instead of the ending.
+c2-P160-3,check,,,E,Drops the ending.

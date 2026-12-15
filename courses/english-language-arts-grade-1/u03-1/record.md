@@ -12,7 +12,9 @@ rows: 32
 ---
 # Unit 3 record sheet: how a bird's body helps it
 
-Write each child's name down the left. The rotating six for each day are the children you hear for that day's spoken exit; a child outside the six is "not yet heard", never "missed". Each exit column is one look-for in the exit: write 2 when the child does it alone, 1 when it was shown with help, and 0 when it is not yet seen. Leave a cell blank if you did not observe it. A child may pass; leave the cell blank and try another day.
+Enter each name once. Use separate copies for Topic and Foundations. Mark every paper, including each part of the spoken prompt shown in marks or sketches. Enter 2 for shown alone, 1 for shown with help and 0 for not yet seen after an attempt. Leave absent or unobserved cells blank. Use the last word slip to select a reading group. Use one missed Topic step for the next repair.
+
+Keep a separate dated column for talk and note whom you heard. A public pass leaves that cell open. For a cycle sample record reading and spelling separately. For each cohort record counting, decoding and endings separately with the date and any earlier evidence used.
 
 The end-of-unit columns (the check days and the last week) use the same marks. Write the date in the cell for any later attempt.
 

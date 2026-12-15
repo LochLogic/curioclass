@@ -86,60 +86,60 @@ from_day,to_day,what,where,minutes,error,note
 76,77,s02-X76 s02-X76b,Return and sort,3,K,match each picture detail to a line
 76,77,s02-A105 s02-A106 s02-A107 s02-A108 s02-A109 s02-A110 s02-A111 s02-A112 s02-A113 s02-A114 s02-A115 s02-A116 s02-A117 s02-A118,Return evidence and feedback,1,,"the fable, tale and recording scored with one written note"
 77,78,s02-X77 s02-X77b s02-X77c,Opening,3,A,point to the sentence that gives the detail
-81,82,s03-X81v2,Opening,3,B,"number the cause before the result, then say the exit sentence again"
-82,83,s03-X82v2 s03-P82-1v2,Opening,3,E,"label whose view each sentence gives, then write your own view"
-83,84,s03-X83v2,Opening,3,B,"number the earlier choice before the later change, then rewrite the link"
+81,82,s03-X81v2,Unit recall,3,B,"number the cause before the result, then say the exit sentence again"
+82,83,s03-X82v2 s03-P82-1v2,Unit recall,3,E,"label whose view each sentence gives, then write your own view"
+83,84,s03-X83v2,Unit recall,3,B,"number the earlier choice before the later change, then rewrite the link"
 84,86,s03-X84v2 s03-P84-1v2,repair,3,E,"label whose words give each view, then write your own with a reason"
 85,86,s03-X85v2,repair,2,D,"compare the picture reading with the scene, then say what the phrase means here"
 85,86,s03-A1 s03-A2 s03-A3 s03-A4 s03-A5,Returned,5,A,read the written note on the packet and mark the one change
-86,87,s03-X86,Opening,3,X,"say what the word does in its sentence, not only its class"
-87,88,s03-X87v2,Opening,2,C,"draw the action to its result, then name the trait the action supports"
-87,88,s03-P87-15,Opening,3,L,read the note on the made-up scene and make one change in the margin beside the first words
-88,89,s03-X88,Opening,2,Y,"mark the subject, then match the verb and the pronoun to it"
-89,90,s03-X89v2 s03-P89-1v2,Opening,3,E,"label whose words give each judgment, then give your own with a reason"
-90,91,s03-X90v2,Opening repair,3,D,"read the phrase against the next event, then say what it means here"
-90,91,s03-P90-4,Independent reading,9,AA,"hear 12 children read the chapter 12 opening, not yet read to the class, 45 seconds each"
+86,87,s03-X86,Unit recall,3,X,"say what the word does in its sentence, not only its class"
+87,88,s03-X87v2,Unit recall,2,C,"draw the action to its result, then name the trait the action supports"
+87,88,s03-P87-15,sentence repairs,3,L,read the note on the made-up scene and make one change in the margin beside the first words
+88,89,s03-X88,Unit recall,2,Y,"mark the subject, then match the verb and the pronoun to it"
+89,90,s03-X89v2 s03-P89-1v2,Unit recall,3,E,"label whose words give each judgment, then give your own with a reason"
+90,91,s03-X90v2,Unit recall,3,D,"read the phrase against the next event, then say what it means here"
+90,91,s03-P90-4,On your own: a turn,9,AA,"hear 12 children read the chapter 12 opening, not yet read to the class, 45 seconds each"
 90,92,s03-P90-4,Skills,5,AA,"hear the last 6 children read the chapter 12 opening, not yet read to the class, 45 seconds each"
 91,93,s03-X91v2,repair,3,B,"number the test result before the move, then say the link again"
 92,93,s03-X92v2,repair,2,C,draw the action to its result before naming the trait
 92,93,s03-A6 s03-A7 s03-A8 s03-A9,Returned,5,AC,read the written note on the packet and mark the one change
-93,94,s03-X93v2,Opening,2,F,"add a difference to a likeness, in the same sentence with but"
-94,95,s03-X94v2,Opening,2,F,"add a difference to a likeness, in the same sentence with but"
-95,96,s03-X95v2,Opening,1,G,"ask what the detail shows beyond itself, then say the message"
-95,96,s03-P95-9,Opening,2,L,"read the written note on the episode, make one change in the margin and keep the first words"
-96,97,s03-X96,Opening,3,S,"name who is where when the problem opens, then reread the first lines"
-97,98,s03-X97v2 s03-P97-1v2,Opening,3,G,"ask what both stories teach, not what one event was"
+93,94,s03-X93v2,Unit recall,2,F,"add a difference to a likeness, in the same sentence with but"
+94,95,s03-X94v2,Unit recall,2,F,"add a difference to a likeness, in the same sentence with but"
+95,96,s03-X95v2,Unit recall,1,G,"ask what the detail shows beyond itself, then say the message"
+95,96,s03-P95-9,event chains,2,L,"read the written note on the episode, make one change in the margin and keep the first words"
+96,97,s03-X96,Unit recall,3,S,"name who is where when the problem opens, then reread the first lines"
+97,98,s03-X97v2 s03-P97-1v2,Unit recall,3,G,"ask what both stories teach, not what one event was"
 97,99,the day 97 recount and message,Independent,10,L,"read the written note, make one change in meaning, keep the first version beside it"
 98,100,s03-X98,repair,3,I,replace the repeated opinion with a reason that names an event
 98,100,the table turn (s03-P98-13 s03-P98-14) of any child not reached,Independent,4,M,"hear the reason and the linked question in a conference, then record the five boxes"
 99,100,s03-X99v2,repair,2,F,"add a difference to a likeness, in the same sentence with but"
 99,100,s03-A10 s03-A11 s03-A12,Returned,5,F,read the written note on the packet and mark the one change
-100,101,s03-X100,Opening,3,K,"return the closing line to the reasons, then name who might like the books"
-100,101,sheet O01 with its written note,Opening,1,,return the sheet with its note; it is a guide for the plan and is not repaired
-101,102,s03-X101,repair,2,H,"write the opinion first, then add the story as proof"
-102,103,s03-X102,repair,2,I,ask what happened in the book that proves the opinion
-103,104,s03-X103,repair,2,J,"say both ideas, then choose cause, result or example"
-104,105,s03-X104,note,2,K,reread the reasons and name who might like the books
-104,105,the day 104 draft with its written note,note,3,L,"mark the one change the note asks for, original kept beside"
+100,101,s03-X100,Unit recall,3,K,"return the closing line to the reasons, then name who might like the books"
+100,101,sheet O01 with its written note,Unit recall,1,,return the sheet with its note; it is a guide for the plan and is not repaired
+101,102,s03-X101,Unit recall,2,H,"write the opinion first, then add the story as proof"
+102,103,s03-X102,Unit recall,2,I,ask what happened in the book that proves the opinion
+103,104,s03-X103,Unit recall,2,J,"say both ideas, then choose cause, result or example"
+104,105,s03-X104,Unit recall,2,K,reread the reasons and name who might like the books
+104,105,the day 104 draft with its written note,note and claim,3,L,"mark the one change the note asks for, original kept beside"
 105,106,the day 105 word record and its written note,Skills,6,AJ,reread the four irregular words from the corrected card
 105,106,s03-X105,Skills,2,P,name one detail a partner gave that changed or kept the idea
 105,106,the table reading (s03-P105-5 s03-P105-6) of any child not heard,Skills,2,AJ,hear them at the teacher's table in the independent reading
 106,107,the day 106 audit card and written note,Returned,5,L,read the note and mark one explanation to revise
 106,107,s03-X106,repair,2,I,ask what happened in the book that proves the reason
-107,108,s03-X107v2 s03-X107bv2,Retrieve,2,B,number the earlier scene or stanza before the later one
-108,109,s03-X108 s03-X108b,Recall,2,AE,bracket the direction before the line is read
-109,110,s03-X109 s03-X109b,Recall,2,S,"name who is where, then the one word that shows the feeling"
-109,110,the day 109 opening draft,Draft,2,S,reread the opening before writing the dialogue and ending
-110,111,s03-X110 s03-X110b,Revise,2,T,"add an action, a thought or a spoken line to a named feeling"
-110,112,the day 110 draft and G110 sheet with written notes,note,5,Y,"mark the subject and the referent, then choose the form"
-110,112,"the day 110 G110 table, any part left unfinished (s03-P110-13)",Revise,6,X,write what each word does here and in general
-111,112,s03-X111,Revise,2,L,"make one change from the question, original kept beside"
+107,108,s03-X107v2 s03-X107bv2,Unit recall,2,B,number the earlier scene or stanza before the later one
+108,109,s03-X108 s03-X108b,Unit recall,2,AE,bracket the direction before the line is read
+109,110,s03-X109 s03-X109b,Unit recall,2,S,"name who is where, then the one word that shows the feeling"
+109,110,the day 109 opening draft,draft and G110,2,S,reread the opening before writing the dialogue and ending
+110,111,s03-X110 s03-X110b,Unit recall,2,T,"add an action, a thought or a spoken line to a named feeling"
+110,112,the day 110 draft and G110 sheet with written notes,notes and revision,5,Y,"mark the subject and the referent, then choose the form"
+110,112,"the day 110 G110 table, any part left unfinished (s03-P110-13)",notes and revision,6,X,write what each word does here and in general
+111,112,s03-X111,Unit recall,2,L,"make one change from the question, original kept beside"
 112,115,the day 112 G112 sheet with the teacher's written feedback,note,5,AM,mark one change on the title and one on a sentence
 112,115,"the day 112 G112 table, any part left unfinished (s03-P112-8)",G112 audit,5,X,write what each word does here and in general
-112,116,s03-X112,Return,1,U,"place two events on an arrow, then choose the time word"
-113,116,s03-X113,Return,1,Z,"find the people the pronoun stands for, then match it"
-114,116,s03-X114v2,Return,1,B,number the earlier chapter before the later one
-115,116,s03-X115,Return,1,AM,lowercase the small words after the first word
+112,116,s03-X112,report rehearsal,1,U,"place two events on an arrow, then choose the time word"
+113,116,s03-X113,report rehearsal,1,Z,"find the people the pronoun stands for, then match it"
+114,116,s03-X114v2,report rehearsal,1,B,number the earlier chapter before the later one
+115,116,s03-X115,Unit recall,1,AM,lowercase the small words after the first word
 116,117,the day 116 retelling and written note,Oral,5,AF,add a subject and a verb to each spoken sentence
 116,117,s03-X116,Oral,2,V,reread the last action and close it
 117,118,s03-X117 s03-X117b,Oral,2,AE,keep the bracket unsaid and let the voice show it
@@ -147,98 +147,98 @@ from_day,to_day,what,where,minutes,error,note
 117,119,the written decoding feedback from day 117,Independent,5,AA,reread one marked sentence and redivide one word
 118,119,the written decoding feedback from day 118,Independent,5,AA,reread one marked sentence and redivide one word
 118,119,s03-X118 s03-X118b,Independent,2,AE,keep the bracket unsaid and let the voice show it
-120,121,s04-X120,Opening,3,AL,"read the sign sentence again, then say what fresh means and what it does not tell you"
-121,122,s04-X121v2,Opening,3,B,test the sentence against every line of the passage
-122,123,s04-X122v2,Opening,3,E,"finger-trace the arrows and say first, next, last"
+120,121,s04-X120,Unit recall,3,AL,"read the sign sentence again, then say what fresh means and what it does not tell you"
+121,122,s04-X121v2,Unit recall,3,B,test the sentence against every line of the passage
+122,123,s04-X122v2,Unit recall,3,E,"finger-trace the arrows and say first, next, last"
 123,125,s04-X123v2,Feedback,0,,return it with the P124 comment
 123,125,s04-X123bv2,Feedback,0,,return it with the P124 comment
 124,125,s04-P124-1 s04-P124-2 s04-P124-3 s04-P124-4,Feedback,0,,handed back with the day 124 comments
 124,125,P124 with one comment each,Feedback,5,,"read the comment silently, mark one thing to fix"
 124,125,"P124 items, any part left to redo",Return,10,,"groups by the commonest letter, redo one item and compare"
-125,126,s04-X125,Opening,3,A,point to the line on the card before writing a claim
-126,127,s04-X126v2 s04-X126bv2,Opening,3,C,join each detail to the shared point with so
-127,128,s04-X127v2,Opening,3,B,test the sentence against every line of the passage
-128,129,s04-X128,Opening,3,AQ,match the note to the category question before filing it
-129,130,s04-X129v2,Opening,3,C,say which sentence is the cause and which the result
+125,126,s04-X125,Unit recall,3,A,point to the line on the card before writing a claim
+126,127,s04-X126v2 s04-X126bv2,Unit recall,3,C,join each detail to the shared point with so
+127,128,s04-X127v2,Unit recall,3,B,test the sentence against every line of the passage
+128,129,s04-X128,Unit recall,3,AQ,match the note to the category question before filing it
+129,130,s04-X129v2,Unit recall,3,C,say which sentence is the cause and which the result
 131,132,P131 with one comment each,Feedback,5,,"read the comment silently, mark one thing to fix"
 131,132,"P131 items, any part left to redo",Return,10,,"groups by the commonest letter, redo one item and compare"
-132,133,s04-X132,Opening,3,F,"write the shared point first, then the difference"
-133,134,s04-X133v2,Opening,3,AM,write the speaker beside each judgment
+132,133,s04-X132,Unit recall,3,F,"write the shared point first, then the difference"
+133,134,s04-X133v2,Unit recall,3,AM,write the speaker beside each judgment
 135,136,P135 with one comment each,Feedback,5,,"read the comment silently, mark one thing to fix"
 135,136,"P135 items, any part left to redo",Return,10,,"groups by the commonest letter, redo one item and compare"
-136,137,s04-X136,Opening,3,R,say the singular and its irregular plural together
-137,138,the C137 responses with written feedback,Feedback,3,,read the feedback silently and mark one thing to change in the revision on 140
-137,138,the research notes made 137,Feedback,2,Q,shorten one note to a few words with its source label
-137,139,"the C137 responses with written feedback, second look",Opening,2,,check that the feedback is understood before revising on 140
-138,139,s04-X138,Opening,3,L,add the choice the essay will defend
-139,140,s04-X139,Opening,3,AO,compare dish and dishes before editing another plural
-139,140,the C137 responses with written feedback,Revise,10,,revise one response in answer to the written feedback
-141,142,"the 141 draft comment with written moves for L, M, N",Return,5,L,"add the choice the essay will defend; then a source reason, then name the relationship before the link word"
-142,143,s04-X142,Return,3,O,a close returns to the position; compare it with the draft
-142,143,s04-X142b,Return,2,R,say wolf and wolves together before editing another plural
+136,137,s04-X136,Unit recall,3,R,say the singular and its irregular plural together
+137,138,the C137 responses with written feedback,feedback and list form,3,,read the feedback silently and mark one thing to change in the revision on 140
+137,138,the research notes made 137,feedback and list form,2,Q,shorten one note to a few words with its source label
+137,139,"the C137 responses with written feedback, second look",Unit recall,2,,check that the feedback is understood before revising on 140
+138,139,s04-X138,Unit recall,3,L,add the choice the essay will defend
+139,140,s04-X139,Unit recall,3,AO,compare dish and dishes before editing another plural
+139,140,the C137 responses with written feedback,revise and develop,10,,revise one response in answer to the written feedback
+141,142,"the 141 draft comment with written moves for L, M, N",Unit recall,5,L,"add the choice the essay will defend; then a source reason, then name the relationship before the link word"
+142,143,s04-X142,Unit recall,3,O,a close returns to the position; compare it with the draft
+142,143,s04-X142b,Unit recall,2,R,say wolf and wolves together before editing another plural
 144,145,the 144 essay with written feedback,Revise,10,N,replace one link word that misstates its reason; explain the change in a sentence
-145,146,"the 145 written feedback with the moves, day 145's assessment s04-A20 to s04-A23, s04-P145-3 to s04-P145-5 and s04-X145",Opening,5,L,use the written move on one sentence each; the commonest group works with the teacher
-146,147,"s04-X146, s04-X146b and s04-X146c",Opening,3,AA,"restate a fragment as a sentence with a subject and verb; the cue is shown, not said"
-147,148,s04-X147,Opening,3,W,write what this listener knows above the plan
-148,149,s04-X148 and the peer digital question,Reading,5,V,add a definition and a source detail to the vague sentence
-149,150,"the 149 script feedback, one comment each",Opening,4,T,show one change made from the comment
-149,150,s04-X149,Opening,1,AB,"the cue is shown, not said"
-150,151,s04-X150,Opening,3,Y,mark the boundary between city and state before the comma
+145,146,"the 145 written feedback with the moves, day 145's assessment s04-A20 to s04-A23, s04-P145-3 to s04-P145-5 and s04-X145",Unit recall,5,L,use the written move on one sentence each; the commonest group works with the teacher
+146,147,"s04-X146, s04-X146b and s04-X146c",Unit recall,3,AA,"restate a fragment as a sentence with a subject and verb; the cue is shown, not said"
+147,148,s04-X147,Unit recall,3,W,write what this listener knows above the plan
+148,149,s04-X148 and the peer digital question,Unit recall,5,V,add a definition and a source detail to the vague sentence
+149,150,"the 149 script feedback, one comment each",Unit recall,4,T,show one change made from the comment
+149,150,s04-X149,Unit recall,1,AB,"the cue is shown, not said"
+150,151,s04-X150,Unit recall,3,Y,mark the boundary between city and state before the comma
 151,152,the written feedback on the 151 letter,Revise,6,U,"sort the sentences by topic, then reorder the groups"
 151,152,s04-X151,Revise,3,V,add the source detail to a vague sentence
-153,155,the 153 written feedback,Return,3,Z,phrase the source sentence at its meaning boundary
-154,155,the 154 written feedback,Return,2,B,"name the main idea first, then match each detail to it"
+153,155,the 153 written feedback,Unit recall,3,Z,phrase the source sentence at its meaning boundary
+154,155,the 154 written feedback,Unit recall,2,B,"name the main idea first, then match each detail to it"
 155,156,s04-X155 and the rehearsal comment,Final,5,AA,"restate a fragment as a sentence; the cue is shown, not said"
-125,126,s04-P125-14,Opening,2,,reread the table; the account column is copied from it
-126,127,s04-P126-8,Opening,2,,kept for day 127: say one shared point from the chart
-125,126,s04-P125-1 s04-P125-2 s04-P125-3 s04-P125-4 s04-P125-6 s04-P125-7 s04-P125-8 s04-P125-9 s04-P125-10 s04-P125-11 s04-P125-12 s04-P125-13,Opening,0,,"handed back with a tick on each task when the day 126 page is given out; the table, P125-14, is reread in the opening"
-128,129,s04-X128b,Opening,0,AQ,returned with X128; the repair is the same
-128,129,s04-P128-1 s04-P128-2 s04-P128-3 s04-P128-4 s04-P128-8 s04-P128-9 s04-P128-10 s04-P128-12v2,Opening,0,,handed back with a tick on each task when the day 129 page is given out
-128,130,s04-P128-5 s04-P128-6,Skills block,0,,children not heard on 128 are heard first on 130
-127,128,s04-P127-1 s04-P127-2 s04-P127-3 s04-P127-4 s04-P127-6 s04-P127-7 s04-P127-10 s04-P127-11 s04-P127-12 s04-P127-13 s04-P127-15,Opening,0,,handed back with a tick on each task when the day 128 page is given out
-129,130,s04-P129-1 s04-P129-2 s04-P129-3 s04-P129-4 s04-P129-6 s04-P129-8 s04-P129-9 s04-P129-10 s04-P129-11 s04-P129-13v2,Opening,0,,handed back with a tick on each task when the day 130 page is given out
+125,126,s04-P125-14,Unit recall,2,,reread the table; the account column is copied from it
+126,127,s04-P126-8,Unit recall,2,,kept for day 127: say one shared point from the chart
+125,126,s04-P125-1 s04-P125-2 s04-P125-3 s04-P125-4 s04-P125-6 s04-P125-7 s04-P125-8 s04-P125-9 s04-P125-10 s04-P125-11 s04-P125-12 s04-P125-13,Unit recall,0,,"handed back with a tick on each task when the day 126 page is given out; the table, P125-14, is reread in the opening"
+128,129,s04-X128b,Unit recall,0,AQ,returned with X128; the repair is the same
+128,129,s04-P128-1 s04-P128-2 s04-P128-3 s04-P128-4 s04-P128-8 s04-P128-9 s04-P128-10 s04-P128-12v2,Unit recall,0,,handed back with a tick on each task when the day 129 page is given out
+128,130,s04-P128-5 s04-P128-6,Skills recall,0,,children not heard on 128 are heard first on 130
+127,128,s04-P127-1 s04-P127-2 s04-P127-3 s04-P127-4 s04-P127-6 s04-P127-7 s04-P127-10 s04-P127-11 s04-P127-12 s04-P127-13 s04-P127-15,Unit recall,0,,handed back with a tick on each task when the day 128 page is given out
+129,130,s04-P129-1 s04-P129-2 s04-P129-3 s04-P129-4 s04-P129-6 s04-P129-8 s04-P129-9 s04-P129-10 s04-P129-11 s04-P129-13v2,Unit recall,0,,handed back with a tick on each task when the day 130 page is given out
 130,132,s04-P130-1 s04-P130-2 s04-P130-3 s04-P130-4 s04-P130-8 s04-P130-13 s04-P130-14,Feedback,0,,handed back with a tick on each task when the day 132 page is given out
 131,132,s04-P131-1 s04-P131-2 s04-P131-3 s04-P131-4 s04-A5 s04-A6 s04-A7 s04-A8 s04-A9,Feedback,0,,handed back with the day 131 comments
 131,132,s04-X131,Feedback,0,I,returned with the page; the repair groups work on the same letters
 130,131,s04-X130,Word retrieval,0,AJ,"returned with one comment as children sit; no repair on a check day, the page is repaired on 132"
 130,132,s04-P130-9 s04-P130-10 s04-P130-11 s04-P130-12,Discussion,0,,children not heard on 130 are heard first on 132
-132,141,s04-P132-14 s04-P132-15 s04-P132-16,Discussion,0,,children not heard on 132 are heard first on 141
-132,133,s04-P132-1 s04-P132-2 s04-P132-3 s04-P132-4 s04-P132-6 s04-P132-7 s04-P132-8v2 s04-P132-9 s04-P132-10 s04-P132-11 s04-P132-12 s04-P132-13 s04-P132-17 s04-P132-20,Opening,0,,handed back with a tick on each task when the day 133 page is given out
-133,134,s04-P133-1 s04-P133-2 s04-P133-3 s04-P133-11 s04-P133-12 s04-P133-13 s04-P133-15 s04-P133-17,Opening,0,,handed back with a tick on each task when the day 134 page is given out
+132,141,s04-P132-14 s04-P132-15 s04-P132-16,discussion and response,0,,children not heard on 132 are heard first on 141
+132,133,s04-P132-1 s04-P132-2 s04-P132-3 s04-P132-4 s04-P132-6 s04-P132-7 s04-P132-8v2 s04-P132-9 s04-P132-10 s04-P132-11 s04-P132-12 s04-P132-13 s04-P132-17 s04-P132-20,Unit recall,0,,handed back with a tick on each task when the day 133 page is given out
+133,134,s04-P133-1 s04-P133-2 s04-P133-3 s04-P133-11 s04-P133-12 s04-P133-13 s04-P133-15 s04-P133-17,Unit recall,0,,handed back with a tick on each task when the day 134 page is given out
 134,136,s04-X134 with one comment each,Feedback,0,,handed back with the P135 comments; the O03 response stays in the folder after
 134,136,s04-P134-4 s04-P134-6 s04-P134-9 s04-P134-10 s04-P134-11 s04-P134-12 s04-P134-13 s04-P134-15 s04-P134-1 s04-P134-2 s04-P134-3,Feedback,0,,handed back with a tick on each task when the day 136 page is given out
 135,136,s04-X135 with one comment each,Feedback,0,,handed back with the P135 comments
 135,136,s04-P135-1 s04-P135-3 s04-P135-4 s04-P135-5,Long words and word repair,0,,the word check with a tick on each task; the missed pattern is taught again in this part
-136,137,s04-P136-1 s04-P136-3 s04-P136-4 s04-P136-7 s04-P136-8v2 s04-P136-9 s04-P136-10v2 s04-P136-12 s04-P136-13 s04-P136-14 s04-P136-15 s04-P136-16 s04-P136-17 s04-P136-19 s04-P136-2,Opening,0,,handed back with a tick on each task when the day 137 page is given out
-137,138,s04-X137 with one comment each,Opening,3,Q,shorten the note to a few words with its source
-137,138,s04-P137-1 s04-P137-2 s04-P137-3 s04-P137-4 s04-P137-6 s04-P137-7 s04-P137-8 s04-P137-9 s04-P137-10 s04-P137-11 s04-P137-12 s04-P137-13,Opening,0,,handed back with a tick on each task when the day 138 page is given out
-138,139,s04-P138-1 s04-P138-2 s04-P138-3 s04-P138-4 s04-P138-7 s04-P138-8 s04-P138-9 s04-P138-10 s04-P138-11 s04-P138-12 s04-P138-13 s04-P138-14 s04-P138-16,Opening,0,,handed back with a tick on each task when the day 139 page is given out
-139,140,s04-P139-1 s04-P139-2 s04-P139-3 s04-P139-4 s04-P139-7 s04-P139-8 s04-P139-9 s04-P139-12 s04-P139-13,Opening,0,,handed back with a tick on each task when the day 140 page is given out
-140,141,s04-X140 with one comment each,Draft,0,W,handed back with the draft begun; add the idea the reader does not know before the fact
-140,141,s04-P140-1 s04-P140-2 s04-P140-3 s04-P140-6 s04-P140-7 s04-P140-8 s04-P140-9 s04-P140-12,Long words,0,,handed back with a tick on each task when the day 141 page is given out
-141,142,s04-X141 with one comment each,Return,0,N,handed back with the 141 draft comment; name the relationship before the link word
-141,142,s04-P141-1 s04-P141-2 s04-P141-3 s04-P141-6 s04-P141-8 s04-P141-9 s04-P141-10 s04-P141-11 s04-P141-12,Return,0,,handed back with a tick on each task when the day 142 page is given out
-142,143,the 142 draft with the closing and written feedback; s04-P142-1 s04-P142-2 s04-P142-3 s04-P142-4 s04-P142-5 s04-P142-9 s04-P142-10 s04-P142-12 s04-P142-13 s04-P142-15,Return,0,O,handed back with a tick on each task when the day 143 page is given out; a close returns to the position and one reason
+136,137,s04-P136-1 s04-P136-3 s04-P136-4 s04-P136-7 s04-P136-8v2 s04-P136-9 s04-P136-10v2 s04-P136-12 s04-P136-13 s04-P136-14 s04-P136-15 s04-P136-16 s04-P136-17 s04-P136-19 s04-P136-2,Unit recall,0,,handed back with a tick on each task when the day 137 page is given out
+137,138,s04-X137 with one comment each,Unit recall,3,Q,shorten the note to a few words with its source
+137,138,s04-P137-1 s04-P137-2 s04-P137-3 s04-P137-4 s04-P137-6 s04-P137-7 s04-P137-8 s04-P137-9 s04-P137-10 s04-P137-11 s04-P137-12 s04-P137-13,Unit recall,0,,handed back with a tick on each task when the day 138 page is given out
+138,139,s04-P138-1 s04-P138-2 s04-P138-3 s04-P138-4 s04-P138-7 s04-P138-8 s04-P138-9 s04-P138-10 s04-P138-11 s04-P138-12 s04-P138-13 s04-P138-14 s04-P138-16,Unit recall,0,,handed back with a tick on each task when the day 139 page is given out
+139,140,s04-P139-1 s04-P139-2 s04-P139-3 s04-P139-4 s04-P139-7 s04-P139-8 s04-P139-9 s04-P139-12 s04-P139-13,Unit recall,0,,handed back with a tick on each task when the day 140 page is given out
+140,141,s04-X140 with one comment each,second reason,0,W,handed back with the draft begun; add the idea the reader does not know before the fact
+140,141,s04-P140-1 s04-P140-2 s04-P140-3 s04-P140-6 s04-P140-7 s04-P140-8 s04-P140-9 s04-P140-12,Skills recall,0,,handed back with a tick on each task when the day 141 page is given out
+141,142,s04-X141 with one comment each,Unit recall,0,N,handed back with the 141 draft comment; name the relationship before the link word
+141,142,s04-P141-1 s04-P141-2 s04-P141-3 s04-P141-6 s04-P141-8 s04-P141-9 s04-P141-10 s04-P141-11 s04-P141-12,Unit recall,0,,handed back with a tick on each task when the day 142 page is given out
+142,143,the 142 draft with the closing and written feedback; s04-P142-1 s04-P142-2 s04-P142-3 s04-P142-4 s04-P142-5 s04-P142-9 s04-P142-10 s04-P142-12 s04-P142-13 s04-P142-15,Unit recall,0,O,handed back with a tick on each task when the day 143 page is given out; a close returns to the position and one reason
 143,145,s04-X143 with one comment each,Revise,0,N,handed back with the 144 essay feedback; name the relationship before the link word
 143,144,s04-P143-1 s04-P143-2 s04-P143-3 s04-P143-6 s04-P143-7 s04-P143-9 s04-P143-12,Source selection,0,,handed back with a tick on each task when the day 144 sheet is given out
 144,145,s04-P144-1 s04-P144-2 s04-P144-3 s04-P144-4 and s04-X144,Revise,0,,handed back with the 144 essay feedback; a tick on each task
-147,148,"the 147 plan, one comment each",Reading,5,W,write what this listener knows above the plan
-150,151,"the Exit box, s04-X150b and s04-X150c",Opening,1,S,touch it or name the idea; say calf and calves together
-149,151,the two day 149 listening cards with a written move,Reading,2,B,"name the main idea first, then match each detail to it"
+147,148,"the 147 plan, one comment each",draft and type,5,W,write what this listener knows above the plan
+150,151,"the Exit box, s04-X150b and s04-X150c",Unit recall,1,S,touch it or name the idea; say calf and calves together
+149,151,the two day 149 listening cards with a written move,listening feedback,2,B,"name the main idea first, then match each detail to it"
 151,152,the Exit box s04-X151b,Revise,1,Y,mark the boundary between city and state before the comma
 151,152,"the day 151 tasks s04-P151-2, s04-P151-3, s04-P151-6, s04-P151-7, s04-P151-8, s04-P151-9, s04-P151-10 and s04-P151-13, ticked",Revise,1,AO,a plain s where -es is needed: say bush and bushes together
 152,153,s04-X152b,Long words,1,S,"name care, the idea, not cover"
 152,153,s04-P152-1,Long words,1,Y,the comma goes between the city and the state
 153,154,s04-P153-1 s04-P153-2,Long words,0,,handed back with a tick on each task when the day 154 sheet is given out
-153,155,s04-X153,Return,0,AA,handed back with the 153 written feedback; restate a fragment as a sentence
-153,155,s04-X153b,Return,0,AB,"handed back with the 153 written feedback; the pause is shown by the voice, not said"
-154,155,s04-P154-1 s04-P154-2,Return,0,,handed back with a tick on each task; the marked passage is carried to day 156
-152,155,s04-A39 s04-A40,Long words,2,AR,"say sit and sitting together, then double before -ing"
-152,155,s04-A34 s04-A38,Long words,2,AK,"read every syllable, then check the sentence"
-152,155,s04-A35,Long words,1,AS,"say said with its spoken sounds, then reread it"
-152,155,s04-A24 s04-A25 s04-A26 s04-A27,Opening,1,N,a connector joins related ideas; the letter ends with a closing line
-152,155,s04-A28 s04-A29 s04-A30 s04-A31 s04-A32 s04-A33,Opening,0,,handed back with a tick on each task and one written move
-152,155,s04-A36 s04-A37,Opening,1,A,find the sentence that says it before you write it
+153,155,s04-X153,Unit recall,0,AA,handed back with the 153 written feedback; restate a fragment as a sentence
+153,155,s04-X153b,Unit recall,0,AB,"handed back with the 153 written feedback; the pause is shown by the voice, not said"
+154,155,s04-P154-1 s04-P154-2,Unit recall,0,,handed back with a tick on each task; the marked passage is carried to day 156
+152,155,s04-A39 s04-A40,Skills recall,2,AR,"say sit and sitting together, then double before -ing"
+152,155,s04-A34 s04-A38,word work and reading,2,AK,"read every syllable, then check the sentence"
+152,155,s04-A35,Skills recall,1,AS,"say said with its spoken sounds, then reread it"
+152,155,s04-A24 s04-A25 s04-A26 s04-A27,close one gap,1,N,a connector joins related ideas; the letter ends with a closing line
+152,155,s04-A28 s04-A29 s04-A30 s04-A31 s04-A32 s04-A33,close one gap,0,,handed back with a tick on each task and one written move
+152,155,s04-A36 s04-A37,close one gap,1,A,find the sentence that says it before you write it
 155,156,s04-P155-1 s04-P155-8 s04-P155-9 s04-P155-10,Final,0,,handed back with a tick on each task when the day 156 page is given out
 156,160,s04-P156-1 s04-P156-2 s04-P156-3 s04-X156,Close,0,,"with the course record, after the records are scored"
 78,80,c1-A78a c1-A78g c1-A78k,Reading groups,1,A,"one move, taught in the group by the gap recorded"
@@ -384,3 +384,79 @@ from_day,to_day,what,where,minutes,error,note
 69,70,s02-P69-83,Warm-up: Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
 70,71,s02-P70-83,Skills,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
 73,74,s02-P73-83,Long words,0,,Return the named Skills box with a missed part marked. Use it for the next teaching group.
+81,82,s03-P81-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+82,83,s03-P82-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+83,84,s03-P83-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+84,85,s03-P84-33,"Skills, retrieval",1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+87,88,s03-P87-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+88,89,s03-P88-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+89,90,s03-P89-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+90,91,s03-P90-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+91,92,s03-P91-33,"Skills, retrieval",1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+94,95,s03-P94-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+95,96,s03-P95-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+96,97,s03-P96-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+97,98,s03-P97-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+98,99,s03-P98-33,"Skills, retrieval",1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+101,102,s03-P101-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+102,103,s03-P102-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+103,104,s03-P103-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+104,105,s03-P104-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+105,106,s03-P105-33,"Skills, retrieval",1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+108,109,s03-P108-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+109,110,s03-P109-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+110,111,s03-P110-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+111,112,s03-P111-33,Skills recall,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+112,113,s03-P112-33,Long words,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+116,117,s03-P116-33,Word retrieval,1,AG,Return marked Skills slip. On a check file silently. Use missed parts at the next teaching group.
+120,121,s04-P120-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+121,122,s04-P121-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+122,123,s04-P122-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+123,124,s04-P123-33,Word retrieval,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+126,127,s04-P126-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+127,128,s04-P127-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+128,129,s04-P128-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+129,130,s04-P129-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+130,131,s04-P130-33,Word retrieval,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+133,134,s04-P133-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+134,135,s04-P134-33,Word check,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+137,138,s04-P137-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+138,139,s04-P138-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+139,140,s04-P139-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+140,141,s04-P140-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+141,142,s04-P141-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+142,143,s04-P142-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+143,144,s04-P143-33,Long words,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+146,147,s04-P146-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+147,148,s04-P147-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+148,149,s04-P148-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+149,150,s04-P149-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+150,151,s04-P150-33,Skills recall,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+151,152,s04-P151-33,Long words,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+155,156,s04-P155-33,Long words,0,,Return marked Skills slip with the page. File silently on a Check. Use the missed part in the next teaching group.
+120,121,s04-P120-31 s04-P120-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+121,122,s04-P121-31 s04-P121-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+122,123,s04-P122-31 s04-P122-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+123,124,s04-P123-31 s04-P123-32,Word retrieval,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+126,127,s04-P126-31 s04-P126-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+127,128,s04-P127-31 s04-P127-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+128,129,s04-P128-31 s04-P128-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+129,130,s04-P129-31 s04-P129-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+130,131,s04-P130-31 s04-P130-32,Word retrieval,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+133,134,s04-P133-31 s04-P133-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+134,135,s04-P134-31 s04-P134-32,Word check,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+137,138,s04-P137-31 s04-P137-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+138,139,s04-P138-31 s04-P138-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+139,140,s04-P139-31 s04-P139-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+140,141,s04-P140-31 s04-P140-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+141,142,s04-P141-31 s04-P141-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+142,143,s04-P142-31 s04-P142-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+143,144,s04-P143-31 s04-P143-32,Long words,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+146,147,s04-P146-31 s04-P146-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+147,148,s04-P147-31 s04-P147-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+148,149,s04-P148-31 s04-P148-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+149,150,s04-P149-31 s04-P149-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+150,151,s04-P150-31 s04-P150-32,Skills recall,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+151,152,s04-P151-31 s04-P151-32,Long words,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+155,156,s04-P155-31 s04-P155-32,Long words,0,,Return both paper boards ticked with the Skills slip. File silently on a Check.
+80,160,c1-P80-12,Opening,0,,return the Skills split and meaning with the course record

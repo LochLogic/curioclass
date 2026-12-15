@@ -4,6 +4,7 @@ course: science-grade-4
 unit: 4.1
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 60. Show: mark the page. Check every response for starting bank, redirect water-edge marks.
 ---
 
 # Water-amount comparison record
@@ -30,3 +31,7 @@ Date: ____ Observer: ____ Trial: ____
 Reading unresolved: ____ Reason: ____
 
 Use whole centimeters. On the fixed uphill scale, bank retreat is the end mark minus the start mark.
+
+Matched condition: ____ Carrying observation: ____
+
+Class reading or supplied practice: ____

@@ -3,13 +3,16 @@ piece: story
 course: social-studies-grade-3
 unit: 7.5
 version: draft, not yet taught
+audience: teacher
 credit: ours
 ---
 # Teacher key, day 159
 
 Teacher only. Keep apart from packet-day159.md. Marking: the teacher scores each row 2, 1 or 0 after class, with the missing part and its error letter (unit plan field 5); nothing is self-marked. R items score earlier records from the folder.
 
-Card notes: map A, Buell's 1784 map, edges Massachusetts and the land labeled Province of Main (present Maine to the Kennebec) in the same yellow; that is the Q2 answer, so never say it aloud. The map shows no western land claim for Massachusetts. For packet E, choose a record with a dated line about who did what work here, such as a mill hiring weavers in a named year. For Q1b, the fact is about a group the child named in Q1. For Q2b, the two steps are a place reason (the river or the water power) and a work reason (the armory and its skilled workers). For Q5b, any detail from the teacher's local record E that fits the claim counts. R1 to R8c: score the revised records from the folder, 2, 1 or 0 like every row. R8b is scored from the day 158 look-for sheet.
+Print the New England crop of Buell's map with the current Massachusetts outline. Attach the dated local record fixed before day 141 with maker, date and rights. Keep the key and crop interpretation off the student copy. Check the recording behind card C before use.
+
+Card notes: map A, Buell's 1784 map, edges Massachusetts and the land labeled Province of Main (present Maine to the Kennebec) in the same yellow; that is the Q2 answer, so never say it aloud. The map shows no western land claim for Massachusetts. For packet E, choose a record with a dated line about who did what work here, such as a mill hiring weavers in a named year. For Q1b, the fact is about a group the child named in Q1. For Q2b, the two steps are a place reason (the river or the water power) and a work reason (the armory and its skilled workers). For Q5b, any detail from the teacher's local record E that fits the claim counts. R1 to R8c: score the revised records from the folder, 2, 1 or 0 like every row. Score R8b only from individual day 158 observations of restating, combining and voting after all turns. Day 160 is practice. For R6 check the revised summary and the actual outside listener record.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

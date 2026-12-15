@@ -4,9 +4,16 @@ course: science-grade-4
 unit: 4.2
 version: draft, not yet taught
 credit: ours
+teacher_note: Day 63. Show: boards. Check every response for matched labels, compare both cup counts.
 ---
 
 # Matched repeated evidence
+
+Day 62 graph slip.
+
+[[s04-X62-claim]] ____
+
+[[s04-XB62-process]] ____
 
 [[s04-P63-paper]]
 
@@ -29,4 +36,4 @@ Settings: one cup, two cups, a gravel slope, a real river
 
 Tested: _________________ Untested: ______________________
 
-Model limit: loose grains are not solid canyon walls.
+My correction beside the original: ______________________

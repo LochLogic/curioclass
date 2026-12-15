@@ -19,4 +19,6 @@ Make one mark in each row.
 | What a person hoped, then and now | &nbsp; | &nbsp; | &nbsp; |
 | Two accounts and who saw it | &nbsp; | &nbsp; | &nbsp; |
 
-Point to one piece of my work that shows a mark.
+Point to one piece of work that shows a mark.
+
+My next step: ______________________

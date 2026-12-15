@@ -9,7 +9,7 @@ credit: All ours, except attributed source fragments where stated.
 
 # Section 6.5: held independent paper
 
-Print one day only. Cover until independent work. Read invented labels aloud.
+Exit ticket only. Answer alone.
 
 ## Day 112
 
@@ -17,13 +17,11 @@ Print one day only. Cover until independent work. Read invented labels aloud.
 
 Invented for practice. Community record L: Crews remove pavement leaves before rain reaches the drain. Equal-input model trials count large paper leaves entering a pipe. Loose-leaf model: 6, 7, 6. Swept model: 2, 2, 3. Neither record measures tiny material. Combine the community record and trial data into one protection claim with a limit.
 
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
+________________________________________
 
 ## Day 113
+
+Reveal the footbridge graph with the ticket.
 
 ![Held supplied graph, invented for practice](held-graph-113.svg)
 
@@ -31,11 +29,7 @@ ________________________________________________________________
 
 Invented for practice. A new footbridge drains toward our anchor stream. F1: A community basket catches large litter below the bridge drain. F2: Smaller pieces can pass toward the stream. Mini-graph: eight-piece equal model inputs retain 6, 6 and 4 pieces. Trial 3 notes a torn corner. Explain this new stream route with source-linked arrows, the graph and one limit.
 
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
+________________________________________
 
 | Drawing or plot |
 | --- |
@@ -45,23 +39,17 @@ ________________________________________________________________
 
 ## Day 114
 
+Source explanation in the Exit box first, then the comparison ticket.
+
 ### s06-X114-1
 
 Invented for practice. Park record: Our planted hollow holds roof runoff after rain. Science card: Soil and roots slow water and trap some carried material. Explain the cards' land-and-water connection with one limit.
 
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
+________________________________________
 
 ### s06-X114-2
 
 Invented for practice. Proposed catcher P receives one cup; Q receives two cups. Mixture, pour height and timing match. Identify and repair the comparison flaw.
 
-________________________________________________________________
-
-________________________________________________________________
-
-________________________________________________________________
+________________________________________
 

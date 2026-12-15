@@ -20,3 +20,7 @@ Print one for each child, one side. Each box holds one brief note, a few words, 
 | ____________________ | ____________________ | ____________________ |
 | Source: ____________ | Source: ____________ | Source: ____________ |
 | Category: ___________ | Category: ___________ | Category: ___________ |
+
+My question ______________________________
+
+Mark each note as print or digital. Star the note you revised.

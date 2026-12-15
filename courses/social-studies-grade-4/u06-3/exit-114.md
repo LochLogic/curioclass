@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone.
+
 Make the Vermont inset from the strip, including all map parts.
 
 Use the outline on the back.

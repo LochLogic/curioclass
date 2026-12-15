@@ -5,32 +5,69 @@ unit: 3.4
 version: draft, not yet taught
 credit: ours
 ---
-# Repair and fresh task cards, day 47
+# Day 47 group cards and written moves
 
-Every card prints "invented for practice" and "Made by Curio Class" in small letters. Plain black line drawing on white. Never from the check packet. Read every card aloud once.
+Invented for practice by Curio Class. Display the four moves without names.
 
-## Group 1: maps (errors A to E)
+1. Map. Trace a mark to its key. Walk the bar and count paces.
+2. World. Sort land and water. Match a feature or follow water to rain.
+3. Source. Point to the maker and the date.
+4. Choice. Fix Pip's reason. Name the card that shows it.
 
-**Bench Row Map (repair):** A small map with the title Bench Row. A key: a square is a bench, a circle is a tree. A scale: one bar length is four paces. A bench and a tree two bar lengths apart. A corner note: Drawn by Curio Class for practice, winter 2026. Pairs trace a mark to the key and back.
-**Rook Lane Map (fresh task):** A map of a market lane. A key: a square is a stall, a ring is a bench. A scale: one bar length is three paces. The gate and the bench are five bar lengths apart.
+## Bench Row Map
 
-## Group 2: names (errors F to H)
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bench Row with two map symbols" viewBox="0 0 650 150" width="100%" style="font:22px sans-serif"><path d="M65 40 h84 M65 34 v12 M149 34 v12 M510 80 v-60 l-6 14 6 -14 6 14" fill="none" stroke="black" stroke-width="3"/><rect x="53" y="80" width="24" height="24" fill="none" stroke="black" stroke-width="3"/><circle cx="233" cy="92" r="12" fill="none" stroke="black" stroke-width="3"/><text x="167" y="46">4 paces</text><text x="531" y="33">N</text><text x="327" y="100">Key: □ bench   ○ tree</text></svg></div>
+Drawn by Curio Class for practice, winter 2026.
 
-**Sorting cards (repair):** Six name cards: Asia, Pacific, Africa, Indian, Antarctica, Arctic. Pairs sort into land and water. Then Pip says: The Atlantic is a continent.
+## World cards
 
-## Group 3: maker and date (errors I, J)
+Asia | Pacific | Africa | Indian | Antarctica | Arctic
 
-**Corner note (repair):** The Bench Row Map corner note, read for who and when. Pairs point to each.
+Himalayas | Sahara
 
-## Group 4: a claim with a source (errors K to M)
+Sea water → water in air → rain
 
-**Mossy Row Card (fresh task):** A made-up street of small cottages. A shady porch with a bench. A rain barrel by a gate. A tall hedge. **Caption, read aloud:** Mossy Row is a street made up for practice. Made by Curio Class.
-**Pip's claim (repair):** I choose Mossy Row because it is nice. Pairs fix it with a picture and the card named.
+Pip says the Atlantic is a continent.
 
-## Written move strips (one for each group)
+## Fern Lane Card
 
-Group 1: trace one mark from the map to its key; walk the bar length; say how far. Group 2: sort the six names; say an ocean is water. Group 3: point to the maker and the date. Group 4: fix Pip's claim with the frame: I choose ___ because ___. The ___ shows ___, made by ___.
+A fruit stand sits under a roof. A wide path goes to the stand.
 
-## Key (teacher)
+Pip says, "I choose Fern Lane because it is nice."
 
-Bench Row: eight paces. Rook Lane: fifteen paces. Sorting: Asia, Africa and Antarctica are land; Pacific, Indian and Arctic are water. Corner note: Curio Class, winter 2026. Mossy Row: the second claim names its source. Marking scale: shown, shown with help, not yet seen.
+I choose ___ because ___. The ___ shows ___.
+
+<div style="break-before:page"></div>
+
+## Pine Path Card
+
+Invented for practice by Curio Class.
+
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pine Path with a gate, a bend and a tree" viewBox="0 0 650 285" width="100%" style="font:22px sans-serif"><g fill="none" stroke="black" stroke-width="4"><path d="M90 62 v150 h150" stroke-dasharray="7 4"/><path d="M60 62 v-36 M120 62 v-36 M60 48 h60 M60 30 h60 M240 212 v-63 M410 240 h150 M410 232 v16 M560 232 v16"/><circle cx="240" cy="109" r="40"/><ellipse cx="287" cy="213" rx="46" ry="9" fill="#ccc"/></g><text x="134" y="47">gate</text><text x="303" y="113">tree</text><text x="335" y="214">shade</text><text x="434" y="270">6 paces</text></svg></div>
+
+<div style="break-before:page"></div>
+
+## Rook Lane Map
+
+Invented for practice by Curio Class.
+
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A lane from the gate to the bench" viewBox="0 0 650 133" width="100%" style="font:22px sans-serif"><path d="M60 52 h500 M60 38 v28 M560 38 v28 M60 100 h100 M60 92 v16 M160 92 v16" fill="none" stroke="black" stroke-width="3"/><text x="36" y="28">gate</text><text x="520" y="28">bench</text><text x="177" y="108">3 paces</text></svg></div>
+
+**Scale cards**
+
+| One bar | One ring | One arrow |
+|---|---|---|
+| 5 | 3 | 15 |
+| benches | lanes | paces |
+
+## Mossy Row Card
+
+Invented for practice by Curio Class.
+
+<div style="break-inside:avoid"><svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mossy Row street with a covered porch, bench, gate and rain barrel" viewBox="0 0 650 174" width="100%" style="font:22px sans-serif"><g fill="none" stroke="black" stroke-width="3"><path d="M20 140 H635 M42 139 V60 H201 V139 M24 60 L116 10 219 60 Z M201 60 H336 V140 M237 128 V112 H306 V128 M418 140 V84 H499 V140 M418 92 L499 132 M418 132 H499 M560 139 L553 72 H618 L611 139 Z M555 90 H616 M559 120 H612"/><ellipse cx="585" cy="72" rx="33" ry="6"/></g><text x="226" y="48">porch</text><text x="431" y="72">gate</text><text x="519" y="44">rain barrel</text></svg></div>
+
+| My spot | My reason | My source |
+|---|---|---|
+| By the gate | Shade to sit in | Pine Path Card |
+| On the porch | Water to use | Mossy Row Card |
+| By the barrel | Fruit to buy | Fern Lane Card |

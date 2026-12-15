@@ -5,30 +5,38 @@ unit: 4.8
 version: draft, not yet taught
 credit: ours
 ---
-# Exit cards, days 153 and 154
+# Exit cards and key, section 4.8
 
-These exits use named pages of the unit's texts: reread those pages aloud and show the pictures listed. Plain black line drawings on white, thick lines, no shading, no printed words. Children do not read the cards; you read the lines aloud.
+Teacher copy. Keep keys covered. Draw the choices on the board in a mixed order and number them. Read each case and prompt aloud. Every child signals a choice at chest height on cue. Check each row before moving on. Collect drawings and writing. Visit all 30 desks once for spoken answers, using the lesson times. Record each part. Only the talk sample rotates. On the spelling ticket cover all models, read the complete sentence and repeat the target word.
 
-## Day 153 pages (s04-X153av2, RL.1.9)
+## Day 153
 
-Reread aloud page 15 of Ben and the Bird and the end of page 5 of Nia Calls for Help. Show three pictures: each child beside a picture of calling a grown-up, two children in green shirts, an empty gate. Say: "Which picture shows how Ben and Nia are alike?" Hear the day's rotating six.
+**s04-X153av2.** Reread aloud page 15 of Ben and the Bird and the end of page 5 of Nia Calls for Help. Show three pictures: each child beside a picture of calling a grown-up, two children in green shirts, an empty gate. Say: "Which picture shows how Ben and Nia are alike?" Take every child's response.
 
-**Right answer:** Each child beside the picture of calling a grown-up: both know to call a grown-up next time.
+Key. Each child beside the picture of calling a grown-up: both know to call a grown-up next time. Watch for two children in green shirts (A) / an empty gate (AA).
 
-## Day 153 pages (s04-X153bv2, RL.1.9)
+**s04-X153bv2.** The same two pages stay open; reread them if the child asks. Say: "Tell how the two children are the same, and tell what each page says about it." Take every child's response.
 
-The same two pages stay open; reread them if the child asks. Say: "Tell how the two children are the same, and tell what each page says about it." Hear the day's rotating six.
+Key. Both know to call a grown-up: on page 15 Ben says he will call a grown-up if he finds a hurt bird again; on page 5 Nia knows what to do next time, call a grown-up and keep her distance. Watch for Nia has curly hair (A) / They are alike. (S).
 
-**Right answer:** Both know to call a grown-up: Ben says on page 15 he will call a grown-up; on page 5 Nia knows to call a grown-up and keep her distance.
+**Foundations.** Read "I wear a raincoat when it rains."
 
-## Day 154 pages (s04-X154av2, RI.1.9)
+**s04-X153f.** Write the word you hear. I wear a ____________ when it rains.
 
-Reread aloud page 5 of Volunteers Build Bluebird Boxes and page 3 of Feeders Need Adult Care. Show three pictures: a bird at a nest box beside a bird at a clean feeder, a nest box alone, a coat hook. Say: "Which picture shows what both pages are about?" Hear the day's rotating six.
+Key. raincoat Watch for raincot (x).
 
-**Right answer:** The bird at the nest box beside the bird at the clean feeder: people helping birds.
+## Day 154
 
-## Day 154 pages (s04-X154bv2, RI.1.9)
+**s04-X154av2.** Reread aloud the fifth page of the bluebird box account and the third page of the feeder article. Show three pictures: a bird at a nest box beside a bird at a clean feeder, a nest box alone, a coat hook. Say: "Which picture shows what both pages are about?" Take every child's response.
 
-The same two pages stay open; reread them if the child asks. Point to the picture of a bird at a nest box beside a bird at a clean feeder. Say: "Use this picture to explain what both pages are about, with one thing each page tells." Hear the day's rotating six.
+Key. The bird at the nest box beside the bird at the clean feeder: people helping birds. Watch for the nest box alone (Y) / the coat hook (AA).
 
-**Right answer:** People helping birds: a nest box gives birds a place to raise their young; a clean feeder needs a grown-up's care.
+**s04-X154bv2.** The same two pages stay open; reread them if the child asks. Point to the picture of a bird at a nest box beside a bird at a clean feeder. Say: "Use this picture to explain what both pages are about, with one thing each page tells." Take every child's response.
+
+Key. Both pages are about people helping birds: a nest box gives birds a place to raise their young, and a clean feeder helps only with a grown-up's care. Watch for Birds need boxes. (Y) / I have a coat hook. (AA).
+
+**Foundations.** Read "The farmer grows corn."
+
+**s04-X154f.** Write the word you hear. The ____________ grows corn.
+
+Key. farmer Watch for farmr (x).

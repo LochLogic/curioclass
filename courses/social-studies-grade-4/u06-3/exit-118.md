@@ -9,8 +9,6 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Work alone. Use the outline on the back.
+
 Make the Washington inset with four features and matching map parts.
-
-________________________________________________
-
-________________________________________________

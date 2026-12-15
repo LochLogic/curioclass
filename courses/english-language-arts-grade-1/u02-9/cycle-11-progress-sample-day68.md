@@ -7,10 +7,8 @@ credit: ours
 ---
 # Day 68 cycle progress sample
 
-Taken in groups of five on the rotation. Words come from the cycle word cards and are held back from teaching on 63 to 68: kicked, filled, rested, looks, boxes, looking, faster, fastest.
+Teacher copy. Reserve these words during instruction. Use the 18 minutes of On your own before Rotation. Show only the assigned pair, then remove it.
 
-- **Read (RF.1.3f).** Each group reads a different assigned pair, chosen to sample patterns missing from earlier cycle records.
-- **Spell (L.1.2d).** Whole-class dictation of four words, each said once in a sentence and once alone. The word the is a mapped high-frequency word.
-- **Spell (L.1.2e).** One unshown word, written from sound.
-
-Record shown, shown with help or not yet seen for each child on the cycle record sheet.
+- In six groups of five, assign pairs by gaps in earlier evidence. Use kicked / filled, rested / looks, boxes / looking, faster / fastest, filled / boxes and kicked / fastest. Hear 30 private readings at 12 seconds including a tick, six minutes. Others trace known words silently.
+- Cover all cards. Dictate out, sand, rested and the to all in five minutes, each in a sentence and alone. Dictate dusk without showing it, three minutes. Everyone writes independently.
+- Allow four minutes for a familiar reread and label. Regroup by results. Record reading, conventional spelling and spelling by sound separately. Use only the kept revised readings for meaning and fluency.

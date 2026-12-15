@@ -8,7 +8,7 @@ credit: ours
 
 # Warning repair cards
 
-Teacher: five minutes per selected move, use only teaching settlement T and its strips.
+Use teaching settlement T and its strips. Show your repair on paper.
 
 ## F, first use day 90
 

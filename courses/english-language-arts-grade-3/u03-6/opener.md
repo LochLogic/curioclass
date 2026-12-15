@@ -13,7 +13,11 @@ For four days children write one book review of the series, a paragraph at a tim
 
 ## How the days run
 
-Each day is 90 minutes. A long-words warm-up opens every day. Days 101 and 103 hold independent reading and short conferences. Days 102 and 104 hold partner rereading with a feedback card. Every day ends with a short written exit. Children keep a dated folder: the plan page, the draft, the partner's question, the teacher's written note.
+Skills takes 30 minutes and Unit takes 60. The review grows from introduction to reasons to conclusion. Show title capitals on 102, test links on 103 and save the original beside the peer revision on 104.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
 
 ## The ideas, at an adult's level
 
@@ -26,7 +30,7 @@ Each day is 90 minutes. A long-words warm-up opens every day. Days 101 and 103 h
 
 ## The errors, in plain words
 
-- **H:** Retells the story and gives no opinion. Repair: write the opinion first, then add the story as proof. 5 minutes, next day's opening repair.
+- **H:** Retells the story and gives no opinion. Repair: write the opinion first, then add the story as proof. Use the next Unit warm-up or solo group.
 - **I:** Gives the opinion again as its own reason. Repair: ask what happened in the book that proves it. 7 minutes.
 - **J:** Joins ideas that do not relate. Repair: say both ideas, then choose cause, result or example. 7 minutes.
 - **K:** Ends with something unrelated to the books. Repair: reread the reasons and name who might like the series. 5 minutes.

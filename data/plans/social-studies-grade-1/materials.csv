@@ -78,29 +78,29 @@ exit cards 27 to 29,27,27 28 29,teacher folder,student,Order loose pictures on d
 "assessment packet, unit 3",30,30,envelope,student,Teacher reads three accounts. Each child gets picture cutouts and a strip after the personal question is collected.
 exit cards 31,31,31,teacher folder,student,"Personal loose sequence pictures, quality symbols and action pointer."
 "fresh-try and move cards, unit 3",31,31,envelope,student,"Group moves, a park card and quality pictures for each child."
-day 32 cases and sort cards,32,32,envelope,room,"reading corner, two storybooks, scenery and costumes, puppet lines and six sort cards"
-Our Decision Record,32,32 33 34 39 95,wall,room,blank sheet the class fills on days 32 to 34
-"exit cards, days 32 to 34",32,32 33 34,teacher folder,student,printed picture cards each child marks; kept closed until the day
-kite club story and rule card,33,33,envelope,room,"eight ballots, six to two, and four election-or-vote cards"
+day 32 cases and sort cards,32,32,envelope,room,"Picture cases, puppet lines and six cases with one extra case copy per child."
+Our Decision Record,32,32 33 34 39,wall,room,blank sheet the class fills on days 32 to 34
+"exit cards, days 32 to 34",32,32 33 34,teacher folder,room,Read the closed case at the exit. Each child uses one printed ticket.
+kite club story and rule card,33,33,envelope,room,"Eight practice ballots, four sort cards and a rule copy for each child."
 sheet: draw a fair rule,33,33,folder,student,blank drawing sheet
-garden election cards,34,34,envelope,room,"job card, deed cards, rule card and the tie rule"
-ballot and tally sheet,34,34,folder,room,blank ballots and tally; two covered boxes
-"repair cards, section 4.1",33,33 34 35,envelope,room,used only if many missed a letter the day before
+garden election cards,34,34,envelope,room,"Job, rules and both deeds per child."
+ballot and tally sheet,34,34,folder,room,"Two ballots per child, tally for each round and two covered boxes."
+"repair cards, section 4.1",33,33 34 35 41,envelope,room,"Opening retrieval and small group repairs, then response by item."
 "place, office and job cards",35,35,envelope,pair,"four places, four offices, job pictures and helper cards"
-town card and shared jar,36,36,envelope,room,"town card, jar drawing and six sort cards"
+town card and shared jar,36,36,envelope,room,"Town picture for each child, shared jar and six cards."
 sheet: draw what everyone uses,36,36,folder,student,blank drawing sheet
-term strip and belonging picture,37,37,envelope,room,"pond-watch captain, term strip and belonging picture"
+term strip and belonging picture,37,37,envelope,room,Pond-watch term cards for each child and a shared town picture.
 Navajo Nation read-aloud,37,37,teacher folder,room,"oral read-aloud for the teacher, present tense"
-"exit cards, days 35 to 37",35,35 36 37,teacher folder,student,printed picture cards each child marks; kept closed until the day
-"repair cards, section 4.2",36,36 37 38,envelope,room,used only if many missed a letter the day before
-"term records, unit 4",38,38 39,envelope,room,library captain term record and deed cards
+"exit cards, days 35 to 37",35,35 36 37,teacher folder,room,Read the closed case at the exit. Each child uses one printed ticket.
+"repair cards, section 4.2",36,36 37 38 41,envelope,room,"Opening retrieval and small group repairs, then response by item."
+"term records, unit 4",38,38 39,envelope,room,Class model and Rosa record and deed cards for each child.
 "claim frames, unit 4",38,38 39 40 42 43,folder,student,blank frames; models stay covered on day 40
-day 39 situation cards,39,39,envelope,pair,three new situations for choosing a fair way
-"exit cards, days 38 to 41",38,38 39 41,teacher folder,student,printed picture cards each child marks; kept closed until the day
-"assessment packet, unit 4",40,40,envelope,class,"the read-alouds, the cards and four item sheets; kept closed until day 40"
+day 39 situation cards,39,39,envelope,student,One copy of the table case per child.
+"exit cards, days 38 to 41",38,38 39 41,teacher folder,room,Read the closed case at the exit. Each child uses one printed ticket.
+"assessment packet, unit 4",40,40,envelope,class,Read-alouds and four sheets per child. Cut sheet 1 before handing out the vote strip.
 "repair cards, section 4.3",39,39 41,envelope,group,"F on day 39; H, J and O on day 41"
-"fresh-try and move cards, unit 4",41,41,envelope,group,move cards and a new invented case for each group; kept closed until day 41
-"record sheet, unit 4",32,32 33 34 35 36 37 38 39 40 41,teacher folder,room,"one row per child; paper and spoken evidence apart; names the rotating six, the day 40 looks and the day 41 fresh try; never posted where it ranks children"
+"fresh-try and move cards, unit 4",41,41,envelope,group,One group move and an unused case copy per child.
+"record sheet, unit 4",32,32 33 34 35 36 37 38 39 40 41,teacher folder,room,"Individual choices, reasons and any talk recorded separately. Include all four assessment sheets and the fresh try."
 "tray, objects and drawings from above",44,44 45 47,teacher folder,student,"a cup, a block and a book on a paper tray outline, with matching drawings from above and from the side; made each day fresh for 45"
 classroom drawing from above and playground picture,44,44,envelope,student,"the class drawn from above, and an invented playground picture for the retrieval prompts"
 Harbor Map,44,44 49 50 53,envelope,student,"a schematic of New York Harbor, ours and approximate; the compelling question hangs beside it; stays up through day 53"
@@ -127,8 +127,8 @@ word label strips,51,51 53,envelope,student,"river, lake, mountain, one word eac
 "exit cards, days 48 to 51",48,48 49 50 51,teacher folder,student,printed cards each child marks; kept closed until the day
 "repair cards, section 5.1",44,45 46 47 48 55,envelope,group,"A, N, B, S, R, I and C"
 "repair cards, section 5.2",48,49 50 51 52 55,envelope,group,"G, L, F, H, K, M, Q, D, E and J"
-park photograph set,52,52 53 54 55,envelope,student,six photographs of a documented park with water; labeled as another place if not the local one
-map page with border and key box,52,52 53 54,folder,student,"a page with a border, a key box and a blank indicator; the day 52 map is kept for day 94"
+park photograph set,52,52 53 54 55 94,envelope,student,six photographs of a documented park with water; labeled as another place if not the local one
+map page with border and key box,52,52 53 54 94,folder,student,"a page with a border, a key box and a blank indicator; the day 52 map is kept for day 94"
 teacher-made map of another place,52,52,envelope,student,"a map with a key and no indicator, for the what is missing talk"
 feedback cards,52,52 53,teacher folder,student,"written feedback on positions, land and water, symbols, key and directions"
 "claim frame and word bank, unit 5",53,53 54,folder,student,blank map and account frame; models are covered on day 54
@@ -179,7 +179,7 @@ helper web,71,71 72 74 77,wall,room,"roles, not children"
 two-column views sheet and role cards,72,72 73,wall,room,both views stay up after the vote
 "idea filter and proposal cards, day 73",73,73 74,wall,room,
 ballot slips and a box with a slot,73,73 74,teacher folder,student,one slip for each child; a box with a slot; tally sheet
-Our Decision Record,73,73 74 75,wall,room,kindergarten chart reused; the unchosen proposal is kept for day 95
+Our Decision Record,73,73 74 75 95,wall,room,kindergarten chart reused; the unchosen proposal is kept for day 95
 step cards and safe-step check,74,74 75,wall,room,
 action log,74,74 75 76 77 78,wall,room,one dated line each school day; filed with the record after day 78
 "exit cards, days 72 to 74",72,72 73 74,teacher folder,student,printed cards each child marks; kept closed until the day
@@ -198,43 +198,43 @@ blank claim frame,78,78,wall,room,"day 78 frame, three boxes: I think, because, 
 "written moves and fresh-try cards, day 80",80,80,envelope,group,one move for each item; never a day 79 case
 "record sheet, unit 7",69,69 70 71 72 73 74 75 76 77 78 79 80,teacher folder,room,one row per child; paper and spoken evidence apart; names the rotating six and the day 79 looks
 paper tokens,81,81 82 85 86 87 88 89 90 91 92 93 94,envelope,student,"paper pieces, each stands for one dollar; no real money"
-"worker cards, day 81",81,81 82,teacher folder,table,"Pilar, Noor and Hal, and six worker cards for each table; invented, said aloud as made up"
+"worker cards, day 81",81,81 82,teacher folder,student,"Six-worker strip for each child. One wall set with Pilar, Noor and Hal. Include the three pay labels."
 My Earning Page,81,81 82 83 84 92,folder,student,"item 1 record; practice on 81, finished on 82, collected on 83, returned and revised on 84"
-"exit cards, days 81 to 84",81,81 82 83 84,teacher folder,student,printed cards each child marks; kept closed until the day
-"repair cards, section 8.1",82,82 83 84 85,envelope,group,used only if the exit showed the error
-bread and jam chain cards,82,82,envelope,table,three movable picture cards on a strip for each chain
-"goods and services cards, day 83",83,83,envelope,table,twelve cards and two hoops
-class store flyers,84,84,wall,room,the class committee flyer and the second flyer; invented
+"exit cards, days 81 to 84",81,81 82 83 84,teacher folder,student,One generated ticket per child. Teacher holds the picture guide and reads aloud. Everyone marks and shows a reason.
+"repair cards, section 8.1",82,82 83 84 85,envelope,group,Retrieve with pictures. Repair in the Warm-up for many or the small group during On your own.
+bread and jam chain cards,82,82,envelope,student,"One mixed jam strip per child, one bread model for the class."
+"goods and services cards, day 83",83,83,envelope,student,"Mixed strip of twelve pictures per child, two hoops per table."
+class store flyers,84,84,wall,student,Display both committee dates. Each child holds flyer two on My Flyer Page.
 My Flyer Page,84,84 85 86 92,folder,student,"item 2 record; made on 84, collected on 85, returned and revised on 86"
-"exit cards, days 85 to 87",85,85 86 87,teacher folder,student,printed cards each child marks; kept closed until the day
-price cards and two-box cards,85,85,envelope,table,Ama and Lena cards; each child fills a two-box card (what I get; what it cost)
+"exit cards, days 85 to 87",85,85 86 87,teacher folder,student,One generated ticket per child. Teacher holds the picture guide and reads aloud. Everyone marks and shows a reason.
+price cards and two-box cards,85,85,envelope,student,Lena and four individual offers. The student page is the two-box record.
 ranked card sets and the mat,86,86 87 88 90,wall,student,three movable ranked cards on a mat; kept blank on the wall for 88 and 90
 My Choice Mat,86,86 87 88 92,folder,student,"item 3 record; made on 86, collected on 87, returned and revised on 88"
-"repair cards, section 8.2",86,86 87 88,envelope,group,used only if the exit showed the error
-bookshop and shop cards,87,87 88,envelope,pair,"two bookshop cards and the Shop C and Shop D cards; each made by its shop, invented"
+"repair cards, section 8.2",86,86 87 88,envelope,group,Retrieve with pictures. Repair in the Warm-up for many or the small group during On your own.
+bookshop and shop cards,87,87 88,envelope,student,Display bookshops A and B. Each child holds both C and D.
 My Two Shops Page,87,87 88 90 92,folder,student,"item 4 record; practice on 87, collected on 88, revised on 90"
-"reason cards, day 88",88,88 89,envelope,table,"boots, playground gift and cracked pipe, six cards for three hoops"
+"reason cards, day 88",88,88 89,envelope,student,"Six-picture reason strip per child, three hoops per table."
 My Saving Page,88,88 89 90 92,folder,student,"item 5 record; practice on 88, collected on 89, revised on 90"
-"exit cards, days 88 to 90",88,88 89 90,teacher folder,student,printed cards each child marks; kept closed until the day
-Corner Bank cards,89,89 90,envelope,table,"Ila's record card, interest, loan and repayment cards; invented"
+"exit cards, days 88 to 90",88,88 89 90,teacher folder,student,One generated ticket per child. Teacher holds the picture guide and reads aloud. Everyone marks and shows a reason.
+Corner Bank cards,89,89 90,envelope,student,"One movable record, interest, loan and repayment set per child."
 credited savings extract,89,89,teacher folder,room,"a short credited extract of the federal savings page, read aloud"
 My Bank Page,89,89 90 91 92,folder,student,"item 6 record; practice on 89, collected on 90, returned on 91 and revised there"
-"repair cards, section 8.3",89,89 90 91,envelope,group,used only if the exit showed the error
+"repair cards, section 8.3",89,89 90 91,envelope,group,Retrieve with pictures. Repair in the Warm-up for many or the small group during On your own.
 jar outlines,90,90 91 92 93,wall,student,"three paper jar outlines: spend, save, share; kept blank on the wall for 91 and 92"
-Mira and Teo cards,91,91,teacher folder,table,teaching flyer and story cards; invented
-"claim, reason and closing boxes",91,91 93,folder,student,three labeled boxes on paper; the worked example is covered after the model
-"exit card, day 91",91,91,teacher folder,student,printed card each child marks; kept closed until the day
+Mira and Teo cards,91,91,teacher folder,student,Display Mira. Each child holds the Teo story and price list.
+"claim, reason and closing boxes",91,91 92 93,folder,student,Student page boxes or a single alternative dictation sheet. Keep models covered.
+"exit card, day 91",91,91,teacher folder,student,One generated ticket per child. Teacher holds the picture guide and reads aloud. Everyone marks and shows a reason.
 "assessment packet, unit 8",92,92,envelope,class,"flyer, story, bank card and the item sheets; kept closed until day 92"
-"fresh-try cards, day 93",93,93,envelope,group,one card for each letter a group was taught; never a case taught earlier
+"fresh-try cards, day 93",93,93,envelope,student,"One picture strip per child for a repaired letter. Provide rings, string and tokens."
 "repair cards, day 93",93,93,envelope,group,"one repair for each letter, with an unused case"
-"record sheet, unit 8",81,81 82 83 84 85 86 87 88 89 90 91 92 93,teacher folder,room,one row per child; paper and spoken evidence apart; names the rotating six and the day 92 looks
+"record sheet, unit 8",81,81 82 83 84 85 86 87 88 89 90 91 92 93,teacher folder,room,All ticket marks and shown reasons. Log practice talk separately. Day 92 uses revised records and the new tasks.
 check 1 packet,42,42,teacher folder,class,"tortoise question cards, porch photograph card, two pictures each for Harriet Tubman (from 22A) and the garden team; the tortoise, porch and garden cases are made up"
-check 1 record sheet,42,42 43,teacher folder,room,"one row a child, heard column; groups of six, about three minutes a group"
-"exit cards, day 43",43,43,teacher folder,student,"a and b, kept closed until the exit"
-"repair cards and fresh-try cards, day 43",43,43,envelope,group,one repair card and one new case per group
+check 1 record sheet,42,42 43,teacher folder,room,"Copy the packet grid for all 30. Record each part, picture feedback, fresh try and both exit responses separately."
+"exit cards, day 43",43,43,teacher folder,student,"One cut set per child. All reveal on cue, one case at a time. Keep closed until the exit."
+"repair cards and fresh-try cards, day 43",43,43,envelope,group,One repair per group. Give each child a separate copy of the assigned fresh case.
 day 94 packet,94,94,teacher folder,class,"Hollin Bay, Dunmore, fresh world view, Brindle Vale; made up except the world view"
 day 95 packet,95,95,teacher folder,class,"Cottonwood letter pictures, Tamsin Bay picture; made up"
 picture copy of Our Decision Record,95,95,envelope,pair,"copy of the unit 7 record, with the unchosen proposal"
-check 2 record sheet,94,94 95 96,teacher folder,room,"one row a child, columns for items 1 to 13, heard column; filed for the grade 2 teacher on day 96"
-"repair cards and fresh-try cards, day 96",96,96,envelope,group,one repair card and one new case per group
-"exit cards, day 96",96,96,teacher folder,student,"a and b, kept closed until the exit"
+check 2 record sheet,94,94 95 96,teacher folder,room,"Copy the packet grids for 30 children. Keep each look-for, feedback, fresh try and exit evidence separate. File for grade 2 on day 96."
+"repair cards and fresh-try cards, day 96",96,96,envelope,group,One repair set per group and a copy of one fresh case for each child.
+"exit cards, day 96",96,96,teacher folder,student,Map and matching tiles for each child. Read the lamp card only at the exit. Both lamp answers go on one half-sheet ticket.

@@ -12,6 +12,8 @@ Teacher only. Print in Before class. Never project this piece or put it on stude
 
 Practice items are in teacher-key-2.md.
 
+Every child answers the reserved half slip independently. Check all papers. Keep practice separate.
+
 ## s04-X67 (day 67)
 
 Shape: Draw one three-layer environmental-history model with an uncertain middle.
@@ -22,7 +24,7 @@ Look-fors: Draws three layers with the shell layer oldest and the plant layer yo
 
 Meets: Sea, then uncertain middle conditions, then land. The shells are oldest and the rooted plants are youngest. Nothing shows the middle environment. | Does not meet: All layers were land because upper roots prove every environment. (error x).
 
-Hand back: day 68, Return.
+Hand back: day 68, Warm-up: Return.
 
 ## s04-X68 (day 68)
 
@@ -34,7 +36,7 @@ Look-fors: Traces J, K and L in both diagrams, with J oldest. | Shows that the c
 
 Meets: J is oldest in both; the overturned limb puts J above L. Upright shifted pieces retain J below K below L. Position alone fails after overturning. | Does not meet: Lowest always means oldest, even after overturning. (error F).
 
-Hand back: day 69, Return.
+Hand back: day 69, Warm-up: Return.
 
 ## s04-X69 (day 69)
 
@@ -46,7 +48,7 @@ Look-fors: Places cutting after shifting. | Links the order to the unshifted cha
 
 Meets: The channel was cut after the break because it crosses both shifted sides without shifting. | Does not meet: The channel must always have occupied its present position. (error H).
 
-Hand back: day 70, Return.
+Hand back: day 70, Warm-up: Return.
 
 ## s04-X70 (day 70)
 
@@ -58,4 +60,4 @@ Look-fors: Uses the upper channel and the lower stream against an unchanged posi
 
 Meets: The abandoned upper channel and present lower carrying favor continued cutting over unchanged position. Matching layers support missing material. Exact duration and all causes remain uncertain. | Does not meet: The river always occupied exactly its present position. (error H).
 
-Hand back: day 73, Targeted repair.
+Hand back: day 73, Groups: Targeted repair.

@@ -14,12 +14,12 @@ Northeast 1820: rock cut -> masons.
 
 Southeast 2020: coast -> performers traveling by ferry.
 
-Midwest 1820: prairie trail -> cloth carts.
+Midwest 1820: open prairie -> carts carry cloth.
 
-Southwest 2020: desert road -> exchanged repair advice.
+Southwest 2020: desert road -> neighbors exchange repair advice.
 
-West 1820: coastal landing -> pottery visitors.
+West 1820: coastal landing -> visitors bring pottery.
 
-West 2020: coastal landing -> weaving instructors.
+West 2020: coastal landing -> visitors bring weaving instructions.
 
 Key: -> marks recorded movement. It does not prove everyone's reason.

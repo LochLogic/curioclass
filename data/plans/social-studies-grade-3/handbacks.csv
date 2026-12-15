@@ -128,112 +128,112 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s04-E81 s04-E81b,warm-up,5,C,C or J from day 81. Link the shore to work or limit the claim.
 60,66,s03-P60a s03-P60b,Independent,10,H,"Use the day 60 cue to revise. Only the revised fresh day 66 record supplies Q9, Q9b and Q9c."
 65,68,s03-E65 s03-P65a,Grouped,6,K,the K group: link two fresh details to a claim and retry (row restored from a transcript 2026-11-21)
-90,91,s05-E90 s05-E90b s05-P90a s05-P90b s05-P90c s05-P90d,Return,5,Y,the Y group: a fresh question card; pairs name a group it touches and why
-91,92,s05-E91 s05-P91a s05-P91b s05-P91c,Return,10,A,build a fresh scaled line from three new cards and check it against an answer strip
-92,93,s05-E92 s05-P92a s05-P92b s05-P92c s05-P92d s05-P92e s05-P92f,Return,5,AA,a fresh row of year cards from the 1700s to 1900s; say the century aloud
-93,94,s05-E93 s05-P93a s05-P93b s05-P93c s05-P93d,Return,10,Z,two accounts of one coast; find a farm or town in each
-94,95,s05-E94 s05-P94a s05-P94b s05-P94c s05-P94d s05-P94e s05-P94f,Return,5,B,a fresh made-up voyage; draw it and say the start and the end
-95,96,s05-E95 s05-P95a s05-P95b s05-P95c s05-P95d s05-P95e s05-P95f,Return,10,C,a fresh pair labeled by maker and purpose; say what each leaves out
-96,97,s05-E96 s05-E96b s05-P96a s05-P96b s05-P96c s05-P96d s05-P96e,Return,10,Z,two accounts of one coast; find a farm or town in each
-97,98,s05-E97 s05-P97a s05-P97b s05-P97c s05-P97d s05-P97e s05-P97f s05-P97g,Return,5,AC,fresh invented leader cards; sort whom each leader answered to
-98,99,s05-E98 s05-P98a s05-P98b s05-P98c s05-P98d s05-P98e s05-P98f s05-P98g s05-P98h,Return,10,C,a fresh pair of papers on one beach rule labeled by maker and purpose
-99,100,s05-E99 s05-E99b s05-P99a s05-P99b s05-P99c s05-P99d s05-P99e s05-P99f s05-P99g,Return,5,C,the C group: one more pair of maker and purpose labels
-100,101,s05-E100 s05-E100b s05-P100a,Return,5,AF,a fresh pair of invented passengers; sort Pilgrim and not Pilgrim (M)
-101,102,s05-E101,Return,5,E,sort a fresh set of authority claims
-102,103,s05-E102,Return,5,V,fresh care and shelter records; name the work of each role
-103,104,s05-E103 s05-P103a,Revision,10,D,rebuild the ordering record from a new sequence of dated cards
-104,106,s05-E104 s05-E104b,Return,5,K,a fresh overlap of two invented colony bands
-105,106,s05-M1 s05-M1b s05-M1c s05-M2 s05-M2b s05-M3 s05-M4 s05-M4b s05-M5 s05-M5b s05-M6 s05-M7 s05-M8,Response,5,,"the day 105 answer sheets and scored records; the written note is read, one letter each; not redone for score"
-106,107,s05-E106 s05-P106a,Return,10,F,"fresh invented cause cards; sort choice, pressure or seizure (N: one cause to one effect)"
-107,108,s05-E107 s05-P107a,Return,5,AC,fresh invented leader cards; sort whom each answers to
-108,109,s05-E108 s05-P108a,Return,5,G,fresh invented claim cards tested against a reconstruction picture
-109,110,s05-E109,Return,10,Q,the Work Terms Table filled again from two fresh invented cards; no role play
-110,111,s05-E110 s05-P110a,Return,5,O,a fresh dated caption beside a current classroom record (AB: a fresh home or work pair)
-111,112,s05-E111 s05-E111b,Return,10,H,find and source a fresh northern record; R: a free person beside an enslavement record
-112,113,s05-E112,Return,5,S,name the action and the purpose in a fresh petition detail
-113,114,s05-E113 s05-E113b,Return,5,AD,"link a builder, a fisher and a seller on a fresh card (I: an exchange of goods)"
-114,115,s05-E114 s05-E114b,Return,10,T,sort goods from people carried by force on a fresh route
-115,116,s05-E115 s05-E115b,Return,10,W,"connect harbor, labor and trade on a fresh port record"
-116,117,s05-E116 s05-P116a,Return,5,W,the W group: one more port record; the route record is kept for day 119
-117,118,s05-E117 s05-P117a s05-P117b,Return,5,AH,say how a fresh answer bears on the unit question; J and AG are taught inside the day 118 claim part
-118,119,s05-P118a,Feedback,0,,"the closing claim is returned with a written note; read, not redone"
+90,91,s05-E90 s05-E90b s05-P90a s05-P90b s05-P90c s05-P90d,On your own,5,Y,Connect Pine Street Bench to a group and its reason.
+91,92,s05-E91 s05-P91a s05-P91b s05-P91c,On your own,10,A,build a fresh scaled line from three new cards and check it against an answer strip
+92,93,s05-E92 s05-P92a s05-P92b s05-P92c s05-P92d s05-P92e s05-P92f,Warm-up,5,AA,Show each century number on paper and retry after counting hundreds.
+93,94,s05-E93 s05-E93b s05-P93a s05-P93b s05-P93c s05-P93d,On your own,10,Z,Compare smoke in the visitor account with the town and fields in the resident account.
+94,95,s05-E94 s05-P94a s05-P94b s05-P94c s05-P94d s05-P94e s05-P94f,Warm-up,5,B,a fresh made-up voyage; draw it and say the start and the end
+95,96,s05-E95 s05-P95a s05-P95b s05-P95c s05-P95d s05-P95e s05-P95f,On your own,10,C,"Compare the flyer and beach page by maker, purpose and omissions."
+96,97,s05-E96 s05-E96b s05-P96a s05-P96b s05-P96c s05-P96d s05-P96e,On your own,10,Z,Use both Gull Cove maps to test the blank against Reed Farm.
+97,98,s05-E97 s05-P97a s05-P97b s05-P97c s05-P97d s05-P97e s05-P97f s05-P97g,Warm-up,5,AC,Match Lake Pool and Chess Club leaders with the groups that chose them.
+98,99,s05-E98 s05-P98a s05-P98b s05-P98c s05-P98d s05-P98e s05-P98f s05-P98g s05-P98h,On your own,10,C,a fresh pair of papers on one beach rule labeled by maker and purpose
+99,100,s05-E99 s05-E99b s05-P99a s05-P99b s05-P99c s05-P99d s05-P99e s05-P99f s05-P99g,Warm-up,5,C,Compare the two Bike Rack labels for maker and purpose.
+100,101,s05-E100 s05-E100b s05-P100a,Warm-up,5,AF,Compare why Pia and Joss crossed. Keep the record card for day 104.
+101,102,s05-E101,Warm-up,5,E,sort a fresh set of authority claims
+102,103,s05-E102,Warm-up,5,V,fresh care and shelter records; name the work of each role
+103,104,s05-E103 s05-P103a,On your own,10,D,rebuild the ordering record from a new sequence of dated cards
+104,106,s05-E104 s05-E104b,On your own,5,K,a fresh overlap of two invented colony bands
+105,106,s05-M1 s05-M1b s05-M1c s05-M2 s05-M2b s05-M3 s05-M4 s05-M4b s05-M5 s05-M5b s05-M6 s05-M7 s05-M8,Warm-up,5,,"the day 105 answer sheets and scored records; the written note is read, one letter each; not redone for score"
+106,107,s05-E106 s05-P106a,On your own,10,F,Match causes to losses and distinguish choice from pressure. Split the ten minutes if both N and F occur.
+107,108,s05-E107 s05-P107a,Warm-up,5,AC,fresh invented leader cards; sort whom each answers to
+108,109,s05-E108 s05-P108a,Warm-up,5,G,fresh invented claim cards tested against a reconstruction picture
+109,110,s05-E109,On your own,10,Q,the Work Terms Table filled again from two fresh invented cards; no role play
+110,111,s05-E110 s05-P110a,Warm-up,5,O,Compare the well and faucet for one change and one continuity.
+111,112,s05-E111 s05-E111b,On your own,10,H,Use Hartwell beside Boston to test the South-only claim.
+112,113,s05-E112,Warm-up,5,S,name the action and the purpose in a fresh petition detail
+113,114,s05-E113 s05-E113b,Warm-up,5,AD,"Connect net maker, fisher and seller."
+114,115,s05-E114 s05-E114b,On your own,10,T,Separate goods on one ship from people carried by force on another.
+115,116,s05-E115 s05-E115b,On your own,10,W,"connect harbor, labor and trade on a fresh port record"
+116,117,s05-E116 s05-P116a,Warm-up,5,W,the W group: one more port record; the route record is kept for day 119
+117,118,s05-E117 s05-P117a s05-P117b,Warm-up,5,AH,Use the Pond Card to connect a supporting answer to the big question.
+118,119,s05-P118a,Warm-up,0,,"the closing claim is returned with a written note; read, not redone"
 119,121,s05-E119 s05-E119b s05-P119a,Groups,0,K,the K group: build a fresh overlap of two invented bands
 120,121,s05-Q1 s05-Q1b s05-Q2 s05-Q2b s05-Q3 s05-Q4 s05-Q5 s05-Q5b s05-Q6 s05-Q6b s05-Q7 s05-Q8 s05-Q8b s05-Q8c s05-Q8d s05-R1 s05-R1b s05-R2 s05-R3 s05-R4 s05-R5 s05-R6 s05-R7 s05-R8 s05-R9,Feedback,5,,the day 120 answer sheets and scored records; each child reads the note and the letter if there is one
 120,121,s05-Q1 s05-Q1b s05-Q2 s05-Q2b s05-Q3 s05-Q4 s05-Q5 s05-Q5b s05-Q6 s05-Q6b s05-Q7 s05-Q8 s05-Q8b s05-Q8c s05-Q8d s05-R1 s05-R1b s05-R2 s05-R3 s05-R4 s05-R5 s05-R6 s05-R7 s05-R8 s05-R9,Groups,20,,at most four groups by the largest gaps; one letter each; others work in pairs from the written move
-93,104,s05-E93 s05-P93a s05-P93b s05-P93c s05-P93d,Feedback,0,,the day 93 record is returned with the written criterion note; revised in a new color in the revision part
-95,104,s05-E95 s05-P95a s05-P95b s05-P95c s05-P95d s05-P95e s05-P95f,Feedback,0,,the day 95 record is returned with the written criterion note; revised in a new color in the revision part
-96,104,s05-E96 s05-E96b s05-P96a s05-P96b s05-P96c s05-P96d s05-P96e,Feedback,0,,the day 96 record is returned with the written criterion note; revised in a new color in the revision part
-100,104,s05-E100 s05-E100b s05-P100a,Feedback,0,,the day 100 record is returned with the written criterion note; revised in a new color in the revision part
-101,104,s05-E101,Feedback,0,,the day 101 record is returned with the written criterion note; revised in a new color in the revision part
-102,104,s05-E102,Feedback,0,,the day 102 record is returned with the written criterion note; revised in a new color in the revision part
-103,104,s05-P103a,Revision,0,D,the day 103 ordering record is returned with its note and revised
-90,119,s05-E90 s05-E90b s05-P90a s05-P90b s05-P90c s05-P90d,Feedback,0,,the day 90 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-106,119,s05-E106 s05-P106a,Feedback,0,,the day 106 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-107,119,s05-E107 s05-P107a,Feedback,0,,the day 107 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-108,119,s05-E108 s05-P108a,Feedback,0,,the day 108 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-110,119,s05-E110 s05-P110a,Feedback,0,,the day 110 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-113,119,s05-E113 s05-E113b,Feedback,0,,the day 113 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-116,119,s05-E116 s05-P116a,Feedback,0,,the day 116 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-117,119,s05-E117 s05-P117a s05-P117b,Feedback,0,,the day 117 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-104,119,s05-E104 s05-E104b,Feedback,5,,the written feedback on the records is read in the first five minutes of day 119
-102,104,s05-P102e,Feedback,0,,the day 102 record sentence is returned with the written criterion note; revised in a new color in the revision part
-106,107,s05-W106a s05-W106b s05-P106b s05-P106c s05-P106d,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-107,108,s05-W107a s05-P107b s05-P107c,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-108,109,s05-W108a s05-P108b s05-P108c s05-P108d,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-109,110,s05-W109a s05-P109a s05-P109b s05-P109c,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-110,111,s05-W110a s05-P110c s05-P110d,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-111,112,s05-W111a s05-P111a s05-P111b s05-P111c,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-112,113,s05-W112a s05-W112b s05-P112a s05-P112b s05-P112c,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-113,114,s05-W113a s05-W113b s05-W113c s05-P113a s05-P113b s05-P113c,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-113,119,s05-P113d,Feedback,0,,the day 113 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
-114,115,s05-W114a s05-W114b s05-P114a s05-P114b s05-P114c s05-P114d s05-P114e,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-115,116,s05-W115a s05-W115b s05-P115a s05-P115b s05-P115c s05-P115d,Feedback,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
-117,118,s05-P117c s05-P117d,Return,0,AG,"pairs not heard on day 117: one spoken ask, cards 1 and 2, while the others write"
-118,119,s05-W118b s05-W118c,Feedback,0,J,anyone in the Fern Row group not heard on day 118 answers one spoken ask on day 119 while the others read their cues
-119,121,s05-P119b s05-P119c s05-P119d,Groups,0,AJ,pairs or children not called on day 119 are asked once at their group on day 121
-116,117,s05-W116a s05-P116b s05-P116c s05-P116d,Return,0,W,the day 116 practice is returned with a cue; the route record is revised on day 119
-117,118,s05-W117a s05-P117e,Return,0,W,"the Quill Cove repair and the source table are returned with a cue; the table is read, not redone"
-124,126,s06-RD1 s06-RD1b,Return,10,A,"the readiness block: a flag, a memorial tower and a lunch box, then a fresh pair and an eagle banner; whole class if more than a third missed, otherwise a small group"
-125,126,s06-E125 s06-P125a,Return,0,N,"the N and Q children take a fresh law card at the side table; whole class five minutes only if many, and then it moves to day 127"
-126,127,s06-E126 s06-E126b s06-P126c,Return,5,H,a fresh dated card placed by its year on the strip; few children use the side table
-127,128,s06-E127 s06-E127b s06-P127a s06-P127b s06-P127c,Return,5,T,"a fresh invented ruler who asks and one who only commands, or a fresh clause beside its limit; few children use the side table"
-128,129,s06-E128 s06-E128b s06-P128a,Return,10,K,fresh provisions sorted to the three job baskets; few children use the side table and the P group takes the order strip for five minutes
-129,130,s06-E129 s06-E129b s06-P129a s06-P129b,Return,5,O,"a fresh clause beside the limit it places on government, or three fresh details sorted to the three documents"
-130,131,s06-E130 s06-E130b s06-P130a s06-P130b s06-P130c,Return,5,U,"the U or J repair, whichever more missed; the other letter goes to a small group during the sort"
-131,132,s06-E131 s06-E131b s06-P131a,Return,5,D,two fresh cases sorted into citizenship or voting; the other letter goes to the six heard during the record
-132,133,s06-E132 s06-E132b s06-P132a,Return,5,F,"a fresh symbol caption beside a fresh dated rights record, or two ways to study a symbol with the choice to decline kept; unfinished rows are finished at the side table, not for a mark"
-125,134,s06-P125a,Feedback,5,,the day 125 record comes back with the written criterion note; each child reads it
-128,134,s06-P128a,Feedback,0,,"the day 128 record comes back with the written note, read in the same five minutes"
-131,134,s06-P131a,Feedback,0,,"the day 131 sort comes back with the written note, read in the same five minutes"
-125,134,s06-P125a,Revise,5,N,"revised in a new color; a new line, not a copy of the note; scored on day 135 from the revision"
-128,134,s06-P128a,Revise,5,P,"revised in a new color; a new line, not a copy of the note; scored on day 135 from the revision"
-131,134,s06-P131a,Revise,5,D,"revised in a new color; a new line, not a copy of the note; scored on day 135 from the revision"
-133,134,s06-E133 s06-E133b s06-P133a s06-P133b,Revise,0,G,"the G and Q children take a fresh pair of details at the small-group table during the revision part, five minutes, frame withdrawn"
+93,104,s05-E93 s05-E93b s05-P93a s05-P93b s05-P93c s05-P93d,Warm-up,0,,the day 93 record is returned with the written criterion note; revised in a new color in the revision part
+95,104,s05-E95 s05-P95a s05-P95b s05-P95c s05-P95d s05-P95e s05-P95f,Warm-up,0,,the day 95 record is returned with the written criterion note; revised in a new color in the revision part
+96,104,s05-E96 s05-E96b s05-P96a s05-P96b s05-P96c s05-P96d s05-P96e,Warm-up,0,,the day 96 record is returned with the written criterion note; revised in a new color in the revision part
+100,104,s05-E100 s05-E100b s05-P100a,Warm-up,0,,the day 100 record is returned with the written criterion note; revised in a new color in the revision part
+101,104,s05-E101,Warm-up,0,,the day 101 record is returned with the written criterion note; revised in a new color in the revision part
+102,104,s05-E102,Warm-up,0,,the day 102 record is returned with the written criterion note; revised in a new color in the revision part
+103,104,s05-P103a,On your own,0,D,the day 103 ordering record is returned with its note and revised
+90,119,s05-E90 s05-E90b s05-P90a s05-P90b s05-P90c s05-P90d,Warm-up,0,,the day 90 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+106,119,s05-E106 s05-P106a,Warm-up,0,,the day 106 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+107,119,s05-E107 s05-P107a,Warm-up,0,,the day 107 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+108,119,s05-E108 s05-P108a,Warm-up,0,,the day 108 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+110,119,s05-E110 s05-P110a,Warm-up,0,,the day 110 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+113,119,s05-E113 s05-E113b,Warm-up,0,,the day 113 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+116,119,s05-E116 s05-P116a,Warm-up,0,,the day 116 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+117,119,s05-E117 s05-P117a s05-P117b,Warm-up,0,,the day 117 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+104,119,s05-E104 s05-E104b,Warm-up,5,,the written feedback on the records is read in the first five minutes of day 119
+102,104,s05-P102e,Warm-up,0,,the day 102 record sentence is returned with the written criterion note; revised in a new color in the revision part
+106,107,s05-W106a s05-W106b s05-P106b s05-P106c s05-P106d,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+107,108,s05-W107a s05-P107b s05-P107c,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+108,109,s05-W108a s05-P108b s05-P108c s05-P108d,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+109,110,s05-W109a s05-P109a s05-P109b s05-P109c,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+110,111,s05-W110a s05-P110c s05-P110d,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+111,112,s05-W111a s05-P111a s05-P111b s05-P111c,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+112,113,s05-W112a s05-W112b s05-P112a s05-P112b s05-P112c,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+113,114,s05-W113a s05-W113b s05-W113c s05-P113a s05-P113b s05-P113c,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+113,119,s05-P113d,Warm-up,0,,the day 113 record is returned with the written criterion note and revised in a new color on day 119; score only the revision
+114,115,s05-W114a s05-W114b s05-P114a s05-P114b s05-P114c s05-P114d s05-P114e,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+115,116,s05-W115a s05-W115b s05-P115a s05-P115b s05-P115c s05-P115d,Warm-up,0,,returned with a written cue; the warm-up and practice answers stay in the record folder
+117,118,s05-P117c s05-P117d,Together,0,AG,Everyone showed both counts on day 117. Check maker counts again with the Fern Row cards.
+118,119,s05-W118b s05-W118c,Warm-up,0,J,Everyone responded on day 118. Use the claim cue to flag missing links for the day 117 revision.
+119,121,s05-P119b s05-P119c s05-P119d,Groups,0,AJ,Use group signals to revisit any timeline or route gaps after the whole-class review.
+116,117,s05-W116a s05-P116b s05-P116c s05-P116d,Warm-up,0,W,the day 116 practice is returned with a cue; the route record is revised on day 119
+117,118,s05-W117a s05-P117e,Warm-up,0,W,Return the inquiry record and source table with a cue. The table stays in the folder.
+124,126,s06-RD1 s06-RD1b,own,10,A,"First ten minutes of independent work. Guide A and B together with the symbol pictures. Above a third, everyone follows the worked sequence and shows both responses."
+125,126,s06-E125 s06-P125a,Warm-up,5,N,Use one fresh law for N or Q. Take any remaining need in the last ten minutes of independent work.
+126,127,s06-E126 s06-E126b s06-P126c,Warm-up,5,H,Retrieve consent and place the 1783 bridge for H. Take remaining H or C during independent work.
+127,128,s06-E127 s06-E127b s06-P127a s06-P127b s06-P127c,Warm-up,5,T,"Show the country sketch and constitution job. Use T or O, then take any other need during independent work."
+128,129,s06-E128 s06-E128b s06-P128a,own,10,K,Use the full ten minutes for K. Return the origins notes and slips. P uses the order strip in the warm-up.
+129,130,s06-E129 s06-E129b s06-P129a s06-P129b,Warm-up,5,O,Use the flyer clause for O or three unused details for E. Take the other need during independent work.
+130,131,s06-E130 s06-E130b s06-P130a s06-P130b s06-P130c,Warm-up,5,U,Use one five-minute repair for U or J. Take the other during the four-case sort.
+131,132,s06-E131 s06-E131b s06-P131a,Warm-up,5,D,Sort the two D cases or four S phrases. Use the first independent five minutes for the second need.
+132,133,s06-E132 s06-E132b s06-P132a s06-P132b,Warm-up,5,F,"Return the two records and slips. Use Harbor Light for F or B, or a choice of study methods for L. Finish Pine Ford rows during independent work."
+125,134,s06-P125a,feedback,5,,Read the day 125 cue with the day 128 and 131 notes in this shared five-minute guided part.
+128,134,s06-P128a,feedback,0,,Read the day 128 cue in the same five minutes as the day 125 note.
+131,134,s06-P131a,feedback,0,,Read the day 131 cue in the same five minutes as the day 125 note.
+125,134,s06-P125a,revise the records,5,N,Use five minutes of independent work for the day 125 revision in a new color. Score only the revision.
+128,134,s06-P128a,revise the records,5,P,Use five minutes of independent work for the day 128 revision in a new color. Score only the revision.
+131,134,s06-P131a,revise the records,5,D,Use five minutes of independent work for the day 131 revision in a new color. Score only the revision.
+133,134,s06-E133 s06-E133b s06-P133a s06-P133b,revise the records,0,G,During the first revision use an affected person and fresh details for G or Q at the table. No extra time.
 135,136,s06-Q1 s06-Q1b s06-Q1c s06-Q2 s06-Q2b s06-Q2c s06-Q2d s06-Q2e s06-Q3 s06-Q3b s06-Q4 s06-Q4b s06-Q5 s06-Q5b s06-Q5c s06-Q5d s06-Q5e s06-R1 s06-R2 s06-R2b s06-R3 s06-R4 s06-R4b,Feedback,5,,"each child reads the teacher note on the day 135 sheet: one missed idea circled, one sentence"
-135,136,s06-Q1 s06-Q1b s06-Q1c s06-Q2 s06-Q2b s06-Q2c s06-Q2d s06-Q2e s06-Q3 s06-Q3b s06-Q4 s06-Q4b s06-Q5 s06-Q5b s06-Q5c s06-Q5d s06-Q5e s06-R1 s06-R2 s06-R2b s06-R3 s06-R4 s06-R4b,Groups,20,,"at most four groups by the largest gaps, one letter each, fresh cards; the others work in pairs from the written move"
-134,136,s06-E134 s06-P134a s06-P134b,Feedback,0,,"revised records and strip are scored with day 135 from the folder; they come back with the day 135 sheet and its note, read in the same five minutes"
-141,142,s07-E141 s07-P141r1 s07-P141r2 s07-P141a s07-P141b s07-P141c s07-P141d s07-P141e,Return,5,I,the missed idea gets one repair with a fresh invented case; the others work from the written note
-142,143,s07-E142 s07-E142b s07-P142a s07-P142b s07-P142c s07-P142d s07-P142e,Return,5,A,the missed idea gets one repair with a fresh invented case; the others work from the written note
-143,144,s07-E143 s07-E143b s07-P143a s07-P143b s07-P143c s07-P143d s07-P143e,Return,5,C,the missed idea gets one repair with a fresh invented case; the others work from the written note
-144,145,s07-E144 s07-E144b s07-P144a s07-P144b s07-P144c s07-P144d,Return,5,O,the missed idea gets one repair with a fresh invented case; the others work from the written note
-145,146,s07-E145 s07-E145b s07-P145a s07-P145b s07-P145c s07-P145d s07-P145e s07-P145f,Return,5,B,the missed idea gets one repair with a fresh invented case; the others work from the written note
-146,147,s07-E146 s07-E146b s07-P146r s07-P146a s07-P146b s07-P146c s07-P146d s07-P146e s07-P146f,Return,4,N,the missed idea gets one repair with a fresh invented case; the others work from the written note
-147,148,s07-E147 s07-E147b s07-P147a s07-P147b s07-P147c s07-P147d s07-P147e s07-P147f,Return,4,D,the missed idea gets one repair with a fresh invented case; the others work from the written note
-148,149,s07-E148 s07-E148b s07-P148a s07-P148b s07-P148c s07-P148d s07-P148e,Return,5,K,the missed idea gets one repair with a fresh invented case; the others work from the written note
-149,150,s07-E149 s07-P149a s07-P149b s07-P149c s07-P149d s07-P149e,Return,5,P,the missed idea gets one repair with a fresh invented case; the others work from the written note
-150,151,s07-P150a s07-P150b s07-P150c s07-P150d s07-P150e s07-E150 s07-P150f s07-P150g,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-151,152,s07-P151a s07-P151b s07-E151,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-152,153,s07-P152a s07-P152b s07-E152 s07-P152c s07-P152d,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-153,154,s07-E153 s07-E153b s07-P153a s07-P153b s07-P153c s07-P153d s07-P153e,Return,5,G,the missed idea gets one repair with a fresh invented case; the others work from the written note
-154,155,s07-P154a s07-P154b s07-P154c s07-P154d s07-P154e s07-E154 s07-P154f,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-155,156,s07-P155a s07-P155b s07-P155c s07-P155d s07-E155,Return,4,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-156,157,s07-P156a s07-P156b s07-P156c s07-E156 s07-P156d,Return,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-157,158,s07-P157a s07-P157b s07-P157c s07-P157d s07-E157,Feedback,5,,the missed idea gets one repair with a fresh invented case; the others work from the written note
-158,160,s07-E158 s07-E158b s07-P158a s07-P158d,Feedback,0,E,the missed idea gets one repair with a fresh invented case; the others work from the written note
-141,158,s07-P141a s07-P142d s07-P147a s07-P148e s07-P150e s07-P151a s07-P152a,Feedback,0,,records are read with the written note and revised on day 158 in the same five minutes
-159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Feedback,5,,"each child reads the teacher note on the day 159 sheet: one missed idea circled, one sentence"
-159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Groups,15,,"at most four groups by the largest gaps, one letter each, fresh cards; the others work in pairs from the written move"
-158,160,s07-P158b s07-P158c s07-P158e,Groups,0,,children not reached in the retry or the partner review are heard once at their group
+135,136,s06-Q1 s06-Q1b s06-Q1c s06-Q2 s06-Q2b s06-Q2c s06-Q2d s06-Q2e s06-Q3 s06-Q3b s06-Q4 s06-Q4b s06-Q5 s06-Q5b s06-Q5c s06-Q5d s06-Q5e s06-R1 s06-R2 s06-R2b s06-R3 s06-R4 s06-R4b,Groups,20,,At most four five-minute group rounds. Use prior examples and simultaneous marks. Reserve fresh cards for the individual task.
+134,136,s06-E134 s06-P134a s06-P134b,Feedback,0,M,Return day 134 work with day 135. Include an overlap miss in the dated-card task.
+141,142,s07-E141 s07-P141r1 s07-P141r2 s07-P141a s07-P141b s07-P141c s07-P141d s07-P141e,warm-up,5,I,Review a reason for someone else with the garden. Take map and nation gaps to the small group.
+142,143,s07-E142 s07-E142b s07-P142a s07-P142b s07-P142c s07-P142d s07-P142e,warm-up,5,A,Use Bell Hollow to separate legal founding from earlier life.
+143,144,s07-E143 s07-E143b s07-P143a s07-P143b s07-P143c s07-P143d s07-P143e,warm-up,5,C,Mark the limits of the Lark Valley sheet. Compare dated outlines in the small group for Q.
+144,145,s07-E144 s07-E144b s07-P144a s07-P144b s07-P144c s07-P144d,warm-up,5,O,Link Ash Pond jobs to demand.
+145,146,s07-E145 s07-E145b s07-P145a s07-P145b s07-P145c s07-P145d s07-P145e s07-P145f,warm-up,5,B,Sort the four moves. Use the small group for free and forced labor.
+146,147,s07-E146 s07-E146b s07-P146r s07-P146a s07-P146b s07-P146c s07-P146d s07-P146e s07-P146f,warm-up,4,N,Order Mr. Vale's memory and recording. Revisit unsupported generalizations during independent work.
+147,148,s07-E147 s07-E147b s07-P147a s07-P147b s07-P147c s07-P147d s07-P147e s07-P147f,warm-up,4,D,Sort bakery and fair claims against their records.
+148,149,s07-E148 s07-E148b s07-P148a s07-P148b s07-P148c s07-P148d s07-P148e,warm-up,5,K,Trace the market and library overlap.
+149,150,s07-E149 s07-P149a s07-P149b s07-P149c s07-P149d s07-P149e,warm-up,5,P,Revise an appearance question to ask about an action.
+150,151,s07-P150a s07-P150b s07-P150c s07-P150d s07-P150e s07-E150 s07-P150f s07-P150g,warm-up,5,,Match the detail to its maker. Confer on missing action links during independent writing.
+151,152,s07-P151a s07-P151b s07-E151,warm-up,5,,Order Lila's actions and connect the change to the move.
+152,153,s07-P152a s07-P152b s07-E152 s07-P152c s07-P152d,warm-up,5,,Return written comments before revision and confirm outside listeners. File the listener question after sharing.
+153,154,s07-E153 s07-E153b s07-P153a s07-P153b s07-P153c s07-P153d s07-P153e,warm-up,5,G,"Trace the limits of recycling, then revise the practice strip from written feedback."
+154,155,s07-P154a s07-P154b s07-P154c s07-P154d s07-P154e s07-E154 s07-P154f,warm-up,5,,Compare a reason and wish. Test an unlimited result during independent work.
+155,156,s07-P155a s07-P155b s07-P155c s07-P155d s07-E155,warm-up,4,,Rehearse equal turns and compromise with the garden box.
+156,157,s07-P156a s07-P156b s07-P156c s07-E156 s07-P156d,warm-up,5,,Separate seeing the reminder from evidence it worked.
+157,158,s07-P157a s07-P157b s07-P157c s07-P157d s07-E157,own,5,,Return notes during feedback. Meet flagged writers for five minutes to link details and repair claims.
+158,160,s07-E158 s07-E158b s07-P158a s07-P158d,Feedback,0,E,Return revisions and exit feedback with the assessment. Use missing criteria or links to guide grouping.
+141,158,s07-P141a s07-P142d s07-P147a s07-P148e s07-P150e s07-P151a s07-P152a,warm-up,0,,Read annotated records during written feedback. Revise the two flagged components during On your own.
+159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R4c s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Feedback,5,,"each child reads the teacher note on the day 159 sheet: one missed idea circled, one sentence"
+159,160,s07-Q1 s07-Q1b s07-Q1c s07-Q2 s07-Q2b s07-Q3 s07-Q4 s07-Q4b s07-Q4c s07-Q5 s07-Q5b s07-Q5c s07-Q5d s07-R1 s07-R2 s07-R2b s07-R2c s07-R3 s07-R3b s07-R4 s07-R4b s07-R4c s07-R5 s07-R5b s07-R6 s07-R7 s07-R8 s07-R8b s07-R8c,Groups,15,,Use up to four groups. Model for the largest while others use written moves. Each child gives one brief corrected line.
+158,160,s07-P158b s07-P158c s07-P158e,Groups,0,,Return day 158 notes. Practice missing moves in the action group without changing the observed retry score.
 61,62,s03-P61a s03-P61b s03-P61c s03-P61d s03-P61e,Warm-up,0,,practice page back from the folder with one written note; no talk time
 62,63,s03-P62a s03-P62b s03-P62c s03-P62d s03-P62e,Warm-up,0,,practice page back from the folder with one written note; no talk time
 63,64,s03-P63a s03-P63b s03-P63c s03-P63d,Warm-up,0,,practice page back from the folder with one written note; no talk time
@@ -250,21 +250,21 @@ from_day,to_day,what,where,minutes,error,note
 81,82,s04-P81a s04-P81b s04-P81c s04-P81d,warm-up,0,,Return marked practice with a written note at the opening.
 72,73,s04-P72a s04-P72b s04-P72c s04-P72d s04-P72e s04-P72f s04-P72g s04-P72h,warm-up,0,,Return marked practice with a written note at the opening.
 86,87,s04-P86f,warm-up,0,,Spoken partner restatement on day 86. Return any listening note with the written work. No paper response required.
-69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E3 sc1-E3b sc1-E3c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
-69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E3 sc1-E3b sc1-E3c,Groups,20,,"groups by the largest gap, one letter each; fresh cards"
+69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E2e sc1-E3 sc1-E3b sc1-E3c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
+69,71,sc1-E1 sc1-E1b sc1-E1c sc1-E1d sc1-E1e sc1-E2 sc1-E2b sc1-E2c sc1-E2d sc1-E2e sc1-E3 sc1-E3b sc1-E3c,Groups,20,,Sort by the largest gaps. Teach the largest group while others use the practice moves in pairs.
 70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Feedback,0,,same note as day 69: one circled idea and one sentence on the sheet
-70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Groups,0,,heard in the same groups; the economics and claim groups use these results
+70,71,sc1-E4 sc1-E4b sc1-E4c sc1-E5 sc1-E5b sc1-E5c,Groups,0,,Use these results in the same groups and check the clue with a partner.
 71,72,sc1-X71 sc1-X71b,warm-up,0,,Return the day 71 slips during Rain Map retrieval. Keep map-key needs for day 75.
-122,124,sc2-E1 sc2-E1b sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
-122,124,sc2-E1 sc2-E1b sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Groups,15,,"groups by the largest gap, one letter each; fresh cards"
+122,124,sc2-E1 sc2-E1d sc2-E1b sc2-E1e sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
+122,124,sc2-E1 sc2-E1d sc2-E1b sc2-E1e sc2-E1c sc2-E2 sc2-E2b sc2-E2c,Groups,10,,Sort by the largest gaps. Teach the largest group while others use the practice moves in pairs.
 123,124,sc2-E3 sc2-E3b sc2-E3c sc2-E4 sc2-E4b sc2-E4c,Feedback,0,,same note as day 122: one circled idea and one sentence
-123,124,sc2-E3 sc2-E3b sc2-E3c sc2-E4 sc2-E4b sc2-E4c,Groups,0,,heard in the same groups
-124,125,sc2-X124 sc2-X124b,Hook,0,,the day 124 slips come back as the class settles; heard marks stay on the record
+123,124,sc2-E3 sc2-E3b sc2-E3c sc2-E4 sc2-E4b sc2-E4c,Groups,0,,Use these results in the same groups and check the clue with a partner.
+124,125,sc2-X124 sc2-X124b,Warm-up,0,,Return both day 124 slips at the hook. Keep readiness marks for day 126.
 136,137,s06-P136a,Hand back,3,,the fix cards come back with one circled idea and one sentence; kept for the record only
 137,139,sc3-E1 sc3-E1b sc3-E1c sc3-E1d sc3-E1e sc3-E2 sc3-E2b sc3-E2c sc3-E2d sc3-E2e sc3-E3 sc3-E3b sc3-E3c,Feedback,5,,the sheets come back with one note each: a circled missed idea and one sentence
-137,139,sc3-E1 sc3-E1b sc3-E1c sc3-E1d sc3-E1e sc3-E2 sc3-E2b sc3-E2c sc3-E2d sc3-E2e sc3-E3 sc3-E3b sc3-E3c,Groups,20,,"groups by the largest gap, one letter each; fresh cards"
-138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5d,Feedback,0,,same note as day 137: one circled idea and one sentence
-138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5d,Groups,0,,heard in the same groups
+137,139,sc3-E1 sc3-E1b sc3-E1c sc3-E1d sc3-E1e sc3-E2 sc3-E2b sc3-E2c sc3-E2d sc3-E2e sc3-E3 sc3-E3b sc3-E3c,Groups,20,,Sort by the largest gaps. Teach the largest group while others use the practice moves in pairs.
+138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5e sc3-E5d sc3-E5f,Feedback,0,,same note as day 137: one circled idea and one sentence
+138,139,sc3-E4 sc3-E4b sc3-E4c sc3-E5 sc3-E5b sc3-E5c sc3-E5e sc3-E5d sc3-E5f,Groups,0,,Use these results in the same groups and check the clue with a partner.
 139,140,sc3-X139 sc3-X139b,Feedback,5,,the slips come back with one line: one thing now shown and one still to do
 140,141,sc3-X140 sc3-X140b,Return,0,,the confirm slips stay on the record; unit 7 begins without a repair
 121,124,s05-E121 s05-E121b,Hand back,0,,"the day 121 slips come back with the check 2 sheets, with the note on each"
@@ -273,3 +273,9 @@ from_day,to_day,what,where,minutes,error,note
 1,3,s01-E1b,Warm-up,0,O,Use the same doorway repair as E2.
 8,9,s01-E8c,own,5,B,Match the symbol to the legend after returning the exit box.
 20,21,s01-E20b,own,5,J,Sort one fact and two priorities.
+100,101,s05-E100b,On your own,5,M,Use the five passenger cards to distinguish hired workers from church members.
+111,112,s05-E111b,Warm-up,5,R,Contrast Nia and Omar with the two port records.
+113,114,s05-E113b,On your own,5,I,Follow the exchange of eggs and a hat without coins.
+114,115,s05-P114e,Warm-up,5,U,Compare the model with a repeated trip between two ports.
+117,118,s05-P117a s05-P117b,On your own,10,J,Use Fern Row to distinguish evidence from predictions. Include five minutes on AG if needed.
+128,129,s06-P128a,Warm-up,5,P,"Order the 1787 meeting, drafting and approval for P before the K group."

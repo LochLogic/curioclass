@@ -41,3 +41,11 @@ Warning cards, arrows sheets, trial tables, goal and limit cards, a cardboard mo
 ## A room with nothing
 
 Printed tables read aloud. The invented roof record. The dated adult weather record.
+
+## What every child shows
+
+On day 108 scan each box at a pause in the warning. Check every goal and limit mark on days 109 and 111. On day 110 read every tape plan before six viewing groups watch the adult run the fan. Start day 111 from the pooled counts. Day 112 teams challenge individual claims before H.
+
+Everyone retrieves on paper. Use held sheets for boards. Scan all responses and have children correct misses before moving on. Talk is optional. Keep the exit reading copy with the teacher. Withhold the ticket and any folded exit box until the end. Each child answers every part independently. Allow a drawing or recorded response without an interview. After class check both pieces together and choose the next group from the errors.
+
+The adult alone handles the rig. Allow six two-minute first visits and six one-minute retests. Use the same distance throughout. Stop and unplug before handling parts. If controls or time fail, use the invented table on day 110. Use one roof record per child.

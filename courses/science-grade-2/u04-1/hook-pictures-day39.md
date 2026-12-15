@@ -10,7 +10,7 @@ credit: ours
 
 Drawing style: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except where a card says so. Children in any picture are of different ages, skin tones and hair, shown as simple figures. Say aloud that every picture is invented for practice, and print "invented for practice" beneath each one.
 
-These stand in for photographs. The castle and boat also serve the day 40 string repair for error A. The egg set is used again on days 43 and 44 and in the day 44 repair for error C.
+These stand in for photographs. On day 39 children circle an egg prediction on Side 2. Check for an observation before groups lay out the first two pictures from each set. The castle and boat also serve the day 40 string repair for error A. The egg set is used again on days 43 and 44 and in the day 44 repair for error C.
 
 ## Set 1: the castle and the boat
 
@@ -22,7 +22,7 @@ Six large blocks, each marked with a small letter a to f so that the same block 
 
 A piece of chocolate bar in a sealed clear bag. Three pictures in a row.
 **Picture 1, labeled before:** the bag lies on a tray, the chocolate in a hard block.
-**Picture 2, labeled warm water:** the bag floats in a bowl of warm water; the chocolate inside is liquid and has flowed to the bottom. A grown-up in goggles stands at the bowl; children stand behind a line on the floor.
+**Picture 2, labeled warm water:** the bag floats in a bowl of warm water; the chocolate inside is liquid and has flowed to the bottom. A grown-up in goggles stands at the bowl; no children are present.
 **Picture 3, labeled cooled:** the bag lies flat on the tray, the chocolate a hard flat sheet, a different outline.
 
 ## Set 3: the egg

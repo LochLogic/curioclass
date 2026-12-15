@@ -62,44 +62,44 @@ from_day,to_day,what,where,minutes,error,note
 32,33,s01-A48v2,response,0,F,"contrast Nana raking with Min telling; track the I in a fresh panel; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 32,33,s01-A50v2,response,0,C,"add a word detail to a picture detail on a fresh card; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
 32,33,s01-A51v2,response,0,AI,"find the source of one fresh pictured fact: the words or the picture; inside the child's own one-item retry on a fresh card; the part's 20 minutes are shared, so no extra class minutes"
-34,35,s02-X34v2,Compare,4,ED,"reread page 5, point to the words that tell, and join them with so"
-35,36,s02-X35v2,repair,4,D,point to the story words or the fact words before naming the picture
-36,37,s02-X36bv2,repair,4,A,"place the three picture cards again with first, next, last"
-37,38,s02-X37v2,Retell,4,B,"connect one action to its result in the retell, then say a lesson"
-38,39,s02-X38av2,repair,4,A,reread the time words and place the scenes
+34,35,s02-X34v2,warm-up,4,ED,"Reread page 5, point to the words that tell and join them with so."
+35,36,s02-X35v2,warm-up,4,D,point to the story words or the fact words before naming the picture
+36,37,s02-X36bv2,warm-up,4,A,"place the three picture cards again with first, next, last"
+37,38,s02-X37v2,warm-up,4,B,"connect one action to its result in the retell, then say a lesson"
+38,39,s02-X38av2,warm-up,4,A,reread the time words and place the scenes
 38,39,s02-A1,Rotation,3,K,"next foundations group: isolate the spoken vowel, map it and blend again"
-39,40,s02-X39v2,Read,4,C,reread the passage and mark the word that tells how someone feels
-40,41,s02-X40av2,repair,4,A,reread the time words and place the picture cards
-41,42,s02-X41av2,repair,4,A,reread the time words and place the picture cards
-42,43,s02-X42v2,repair,4,B,"connect one action to its result, then say a lesson"
-43,44,s02-X43v2,repair,4,C,reread and mark the word that tells how the speaker felt
+39,40,s02-X39v2,warm-up,4,C,reread the passage and mark the word that tells how someone feels
+40,41,s02-X40av2,warm-up,4,A,reread the time words and place the picture cards
+41,42,s02-X41av2,warm-up,4,A,reread the time words and place the picture cards
+42,43,s02-X42v2,warm-up,4,B,"connect one action to its result, then say a lesson"
+43,44,s02-X43v2,warm-up,4,C,reread and mark the word that tells how the speaker felt
 43,44,s02-A3,Rotation,3,K,"next foundations group: isolate the spoken vowel, map it and blend again"
 43,44,s02-A5,Rotation,0,AA,collect only the missed letter pair again in the same rotation
-44,45,s02-X44v2,repair,4,D,point to an event or a fact before naming the kind of text
-45,46,s02-X45,repair,4,J,"map each spelling and blend, then check with the picture"
+44,45,s02-X44v2,warm-up,4,D,point to an event or a fact before naming the kind of text
+45,46,s02-X45,warm-up,4,J,"map each spelling and blend, then check with the picture"
 46,49,s02-X46v2,repair,0,B,"inside the day 49 response part; connect one action to its result, then say a lesson"
 47,49,s02-A6v2,repair,0,A,inside the day 49 response part; reread the time words and place the pictures
 48,49,s02-A9v2,repair,0,C,inside the day 49 response part; reread and mark the feeling word
 48,49,s02-A9bv2,repair,0,C,inside the day 49 response part; reread and say the feeling word
 48,49,s02-A13,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
-49,50,s02-X49v2,repair,4,A,reread the time words and place the picture strips
-50,51,s02-X50,Reread,4,E,point to the page words before choosing a question
-51,52,s02-X51v2,repair,4,A,"reread first, then, last and place the pictures"
-52,53,s02-X52,repair,4,E,"point to what we saw, then to what we read"
-53,54,s02-X53,repair,4,Q,circle each name and month and capitalize its first letter
+49,50,s02-X49v2,warm-up,4,A,reread the time words and place the picture strips
+50,51,s02-X50,warm-up,4,E,point to the page words before choosing a question
+51,52,s02-X51v2,warm-up,4,A,"reread first, then, last and place the pictures"
+52,53,s02-X52,warm-up,4,E,"point to what we saw, then to what we read"
+53,54,s02-X53,own,4,HE,Give a complete sentence for each source. Check the name and month capitals separately in the warm-up.
 53,54,s02-A15,Rotation,3,K,"next foundations group: isolate the spoken vowel, map it and blend again"
-54,55,s02-X54b,repair,4,R,say the purpose of the sentence and place its end mark
-55,56,s02-X55,repair,4,G,draw the detail a listener needs
-56,57,s02-X56v2,repair,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
-57,58,s02-X57v2,repair,5,D,"point to one made-up event or one thing a person could see, then name the purpose"
-58,59,s02-X58v2,repair,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
+54,55,s02-X54b,warm-up,4,R,say the purpose of the sentence and place its end mark
+55,56,s02-X55,warm-up,4,G,draw the detail a listener needs
+56,57,s02-X56v2,warm-up,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
+57,58,s02-X57v2,warm-up,5,D,"point to one made-up event or one thing a person could see, then name the purpose"
+58,59,s02-X58v2,warm-up,5,E,"reread the sentence, point to the words, then connect its two details with the arrow card"
 58,59,s02-A17,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
 58,59,s02-A18,Rotation,3,M,next foundations group: stretch the word and mark each sound before writing
-59,60,s02-X59a,repair,5,G,"say what the listener needs, then draw only that detail"
-59,60,s02-X59b,repair,0,S,inside the same repair when many missed it: separate the three entries with commas on a strip
-59,60,s02-X59c,repair,0,H,inside the same repair when many missed it: say who or what and what happens
+59,60,s02-X59a,warm-up,5,G,"say what the listener needs, then draw only that detail"
+59,60,s02-X59b,own,2,S,"In the small group, place commas between the three entries."
+59,60,s02-X59c,own,2,H,"In the small group, build a complete sentence naming who and what."
 60,62,s02-X60a,repair,5,E,"reread the source line, then say only what it says"
-60,62,s02-X60b,repair,0,H,inside the same repair when many missed it: say who or what and what happens
+60,62,s02-X60b,visual,2,H,Say who or what and what happens in the small group.
 61,62,s02-A19v2,Revise,4,E,"reread the source line, then say only what it says"
 61,62,s02-A21,Revise,4,O,"point to the one located fact, then name its source"
 61,62,s02-A24,Visual,5,G,"say what the listener needs to see, then draw only that"
@@ -110,40 +110,40 @@ from_day,to_day,what,where,minutes,error,note
 61,62,s02-A29,linked,3,Z,answer in a finished sentence
 62,63,s02-X62c,Rotation,3,Q,"next foundations group: find the name, circle the first letter, print the capital"
 62,63,s02-X62d,Rotation,3,R,next foundations group: point where the voice stops and add the mark
-63,64,s02-X63v2,repair,5,A,"reread the time words, then place two picture cards"
+63,64,s02-X63v2,warm-up,5,A,"reread the time words, then place two picture cards"
 63,64,s02-A30,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
 63,64,s02-A31,Rotation,3,M,next foundations group: stretch the word and mark each sound before writing
-64,65,s02-X64av2,repair,3,E,"point to a sky fact, then to an imagined part"
-64,65,s02-X64b,repair,2,H,"say who or what and what happens, then add one detail"
-65,66,s02-X65a,repair,3,F,"draw first and next, then add an ending"
-65,66,s02-X65b,repair,2,H,"say who or what and what happens, then add one detail"
-66,67,s02-X66a,repair,3,A,"reread the time words, then place two picture cards"
-66,67,s02-X66b,repair,2,F,"draw first and next, then add an ending"
-67,68,s02-X67a,repair,3,P,reread the peer question and add only its detail
-67,68,s02-X67b,repair,2,P,reread the peer question and add only its detail
-68,69,s02-X68a,repair,3,A,"reread the time words, then place two picture cards"
-68,69,s02-X68bv2,repair,2,E,"point to the article sentence, then to the imagined part"
+64,65,s02-X64av2,warm-up,3,E,"point to a sky fact, then to an imagined part"
+64,65,s02-X64b,own,2,H,"say who or what and what happens, then add one detail"
+65,66,s02-X65a,warm-up,3,F,"draw first and next, then add an ending"
+65,66,s02-X65b,own,2,H,"say who or what and what happens, then add one detail"
+66,67,s02-X66a,warm-up,3,A,"reread the time words, then place two picture cards"
+66,67,s02-X66b,own,2,F,"draw first and next, then add an ending"
+67,68,s02-X67a,warm-up,3,P,reread the peer question and add only its detail
+67,68,s02-X67b,warm-up,2,P,reread the peer question and add only its detail
+68,69,s02-X68a,warm-up,3,A,"reread the time words, then place two picture cards"
+68,69,s02-X68bv2,own,2,E,"point to the article sentence, then to the imagined part"
 68,69,s02-A32,Rotation,3,L,"next foundations group: read the base, add the ending, reread"
 68,69,s02-A33,Rotation,3,M,"next foundations group: stretch the word, mark each sound, write it"
 68,69,s02-A34,Rotation,3,M,"next foundations group: stretch the word, mark each sound, write it"
 68,69,s02-A35,Rotation,2,N,next group: follow with a finger and voice the phrase
 68,69,s02-A36,Rotation,2,N,next group: follow with a finger and voice the phrase
-69,75,s02-X69a,Response,5,A,sequence group: reorder two picture cards
-69,75,s02-X69bv2,Response,5,C,language group: reread and mark the feeling word
-71,75,s02-A38,Response,5,F,"sequence group: draw first, next and an ending"
-73,75,s02-A54,Response,5,P,revision group: reread the peer question and add only its detail
-72,73,s02-A39,Revision,5,P,reread the peer question and add only its detail
+69,75,s02-X69a,response repair,5,A,"Concurrent five-minute groups, one route per child. sequence group: reorder two picture cards"
+69,75,s02-X69bv2,response repair,0,C,"Concurrent five-minute groups, one route per child. language group: reread and mark the feeling word"
+71,75,s02-A38,response repair,0,F,"Concurrent five-minute groups, one route per child. sequence group: draw first, next and an ending"
+73,75,s02-A54,response repair,0,P,"Concurrent five-minute groups, one route per child. revision group: reread the peer question and add only its detail"
+72,73,s02-A39,revision,5,P,reread the peer question and add only its detail
 73,74,s02-A55,Finish,5,T,give the child one contribution to enter and check
-72,75,s02-A40,Response,0,H,"language group, inside the response allocation: the editing and sentence retries use only the missed component"
-72,75,s02-A48,Response,0,Q,"language group, inside the response allocation: the editing retry uses only the missed component"
-79,80,s03-X79av2,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
-80,81,s03-X80bv2,repair,5,C,mark a picture symbol or a word symbol beside each source on a fresh pair
-81,82,s03-X81av2,repair,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
-82,83,s03-X82av2,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
-83,84,s03-X83av2,repair,5,C,mark a picture symbol or a word symbol beside each source on a fresh pair
+72,75,s02-A40,response repair,0,H,"Concurrent five-minute groups, one route per child. language group, inside the response allocation: the editing and sentence retries use only the missed component"
+72,75,s02-A48,response repair,0,Q,"Concurrent five-minute groups, one route per child. language group, inside the response allocation: the editing retry uses only the missed component"
+79,80,s03-X79av2,warm-up,5,A,"sort two details under one topic on a fresh card, then say the topic again"
+80,81,s03-X80bv2,warm-up,5,C,mark a picture symbol or a word symbol beside each source on a fresh pair
+81,82,s03-X81av2,warm-up,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
+82,83,s03-X82av2,warm-up,5,A,"sort two details under one topic on a fresh card, then say the topic again"
+83,84,s03-X83av2,warm-up,5,C,mark a picture symbol or a word symbol beside each source on a fresh pair
 83,84,s03-A3,Rotation,3,L,"move one counter for each sound, on four fresh words"
-84,85,s03-X84bv2,repair,5,B,"point to the exact source sentence before explaining, on a fresh card"
-85,87,s03-X85av2,repair,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
+84,85,s03-X84bv2,warm-up,5,B,"point to the exact source sentence before explaining, on a fresh card"
+85,87,s03-X85av2,warm-up,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
 86,89,s03-A4v2,repair,0,A,"sort two details under one topic on a fresh card, then say the topic again"
 86,89,s03-A5v2,repair,0,B,"point to the exact source sentence before explaining, on a fresh card"
 86,89,s03-A6v2,repair,0,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
@@ -152,70 +152,70 @@ from_day,to_day,what,where,minutes,error,note
 88,89,s03-A8,repair,0,K,"restate the speaker's point before replying, on a fresh speaker line"
 88,89,s03-A10,repair,0,K,"restate the speaker's point before replying, on a fresh speaker line"
 88,89,s03-A12,Rotation,3,M,"stretch and map every sound, then write the word, on fresh taught words"
-89,90,s03-X89av2,repair,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
-90,91,s03-X90a,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
-91,92,s03-X91av2,repair,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
-92,93,s03-X92av2,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
-93,94,s03-X93av2,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
+89,90,s03-X89av2,warm-up,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
+90,91,s03-X90a,warm-up,5,A,"sort two details under one topic on a fresh card, then say the topic again"
+91,92,s03-X91av2,warm-up,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
+92,93,s03-X92av2,warm-up,5,A,"sort two details under one topic on a fresh card, then say the topic again"
+93,94,s03-X93av2,warm-up,5,A,"sort two details under one topic on a fresh card, then say the topic again"
 93,94,s03-A14,Rotation,3,M,"stretch and map every sound, then write the word, on fresh taught words"
-94,95,s03-X94b,repair,5,F,"end with a sentence that returns to the topic, on a fresh paragraph"
-95,96,s03-X95av2,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
-96,97,s03-X96av2,repair,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
-97,98,s03-X97a,repair,5,B,"add one located fact to the shared answer, on a fresh pair of sources"
-98,99,s03-X98bv2,repair,5,A,"sort two details under one topic on a fresh card, then say the topic again"
+94,95,s03-X94b,warm-up,5,F,"end with a sentence that returns to the topic, on a fresh paragraph"
+95,96,s03-X95av2,warm-up,5,A,"sort two details under one topic on a fresh card, then say the topic again"
+96,97,s03-X96av2,warm-up,5,D,"follow the contents or menu to its heading with a finger, the cover put away, on a fresh page"
+97,98,s03-X97a,warm-up,5,B,"add one located fact to the shared answer, on a fresh pair of sources"
+98,99,s03-X98bv2,warm-up,5,A,"sort two details under one topic on a fresh card, then say the topic again"
 98,99,s03-A16,Rotation,3,M,"stretch and map every sound, then write the word, on fresh taught words"
-99,100,s03-X99b,repair,5,B,"point to the exact source sentence before explaining, on a fresh card"
-100,101,s03-X100av2,repair,5,A,"name the whole topic, not one detail, on a fresh paragraph, then say the topic again"
-101,102,s03-X101b,repair,5,E,contrast a liking with a topic sentence on three fresh cards; each child says one topic sentence
-102,103,s03-X102b,repair,5,F,"say a closing that returns to the topic, on a fresh draft"
-103,106,s03-X103bv2,repair,5,D,"point to a heading, label or sentence before explaining, on a fresh page"
+99,100,s03-X99b,warm-up,5,B,"point to the exact source sentence before explaining, on a fresh card"
+100,101,s03-X100av2,warm-up,5,A,"name the whole topic, not one detail, on a fresh paragraph, then say the topic again"
+101,102,s03-X101b,warm-up,5,E,contrast a liking with a topic sentence on three fresh cards; each child says one topic sentence
+102,103,s03-X102b,warm-up,5,F,"say a closing that returns to the topic, on a fresh draft"
+103,106,s03-X103bv2,warm-up,5,D,"point to a heading, label or sentence before explaining, on a fresh page"
 106,107,s03-X106b,repair,5,D,"point to the source line before explaining, on a fresh card"
-107,108,s03-X107av2,repair,5,A,"name the whole topic, not one detail, on a fresh card"
-108,109,s03-X108av2,repair,5,A,"name the shared topic of three cards, not one detail, on a fresh set"
-109,110,s03-X109av2,repair,5,C,"check a label against the sentence, not the picture, on a fresh drawing card"
-110,111,s03-X110a,repair,5,A,"name the bird both sources describe, not one detail, on fresh sources"
-111,112,s03-X111bv2,repair,5,D,"follow the contents line to the page before answering, on a fresh page"
-112,113,s03-X112a,repair,5,B,"draw only a part the source states, on fresh sources"
-113,114,s03-X113av2,repair,5,A,"pick the topic card that holds every clue, on a fresh set of clues"
-114,116,s03-X114av2,repair,5,D,"find a fact by the contents line and heading, not the glossary alone, on a fresh page"
-116,117,s03-X116b,repair,5,E,contrast a liking with a verified fact on three fresh cards; say one clue
-117,118,s03-X117b,repair,5,E,"answer the peer question with a source fact, not a liking, on a fresh strip"
-120,121,s04-X120av2,repair,5,AB,"match the picture to the action words, on a fresh card"
-121,122,s04-X121b,repair,5,E,"mark the sentence clue before choosing the meaning, on a fresh card"
-122,123,s04-X122av2,repair,5,AC,"order two pictures while pointing to first and next, on a fresh pair"
-123,124,s04-X123av2,repair,5,AB,"match the picture to the action words, on a fresh card"
-124,125,s04-X124bv2,repair,5,A,"point to what each child does, not how things look, on a fresh card"
-125,126,s04-X125bv2,repair,5,A,"point to what each child does, not how things look, on a fresh card"
-126,127,s04-X126av2,repair,5,AB,"match the picture to the words of the card, on a fresh card"
-127,128,s04-X127av2,repair,5,AC,"order the paired events by first and next, on a fresh pair"
-128,130,s04-X128av2,repair,5,AC,"order the strip by first and next, on a fresh strip"
-129,130,s04-A10v2,repair,10,A,"name what each child does, not what the things look like, on a fresh pair of stories"
-130,131,s04-X130av2,repair,5,A,"sort what each child does from how things look, on strips for a new pair"
-131,132,s04-X131cv2,repair,5,S,judge a likeness and sort strips by what each page adds
-132,133,s04-X132bv2,repair,5,C,sort strips by the because test: a reason or not a reason
-133,134,s04-X133bv2,repair,5,C,judge a swapped reason and fix it with the because test
-134,135,s04-X134av2,repair,5,C,"fix a given answer with the because test, on a new case"
-135,136,s04-X135cv2,opening,5,S,"name one thing each page adds, on a fresh pair of pages"
-136,137,s04-X136b,repair,5,C,"find the reason words, not the topic words, on a fresh card"
-137,138,s04-X137b,opening,5,B,"use a reason from the source, not a liking, on a fresh card"
-138,140,s04-X138a,repair,5,N,"answer the peer's question with a new line, on a fresh page"
-139,140,s04-A13,repair,10,B,"rebuild topic, position, reason and closing from four cards"
-141,142,s04-X141a,opening,3,Y,"ask which picture holds every fact before choosing, on a fresh card"
-142,143,s04-X142av2,opening,3,C,"test whether the fact tells why before choosing, on a fresh card"
-143,144,s04-X143a,opening,3,W,"find the fact on a named page and stick its tag, on a fresh pair of notes"
-144,145,s04-X144bv2,opening,3,S,"name one thing each part adds, on a fresh card"
-145,146,s04-X145av2,opening,3,C,"test whether the fact tells why before choosing, on a fresh card"
-146,148,s04-X146a,opening,3,F,"connect -less to without on a known root, on a fresh card; given on 148 because 147 is the no-help sitting"
-148,149,s04-X148a,opening,3,Y,"ask which topic holds every detail, on a fresh card"
-149,150,s04-X149a,opening,3,W,"find the fact on a named page and stick its tag, on fresh pages"
-150,151,s04-X150a,opening,3,X,"ask for something the page says, not a feeling, on a fresh draft"
-151,152,s04-X151a,opening,3,N,"answer the peer question with a new line, on a fresh page"
-152,153,s04-X152a,opening,3,I,"match the verb to the number of the noun, on a fresh caption"
-153,154,s04-X153bv2,opening,3,A,"point to what each child does, not how things look, on a fresh card"
+107,108,s03-X107av2,warm-up,5,A,"name the whole topic, not one detail, on a fresh card"
+108,109,s03-X108av2,warm-up,5,A,"name the shared topic of three cards, not one detail, on a fresh set"
+109,110,s03-X109av2,warm-up,5,C,"check a label against the sentence, not the picture, on a fresh drawing card"
+110,111,s03-X110a,warm-up,5,A,"name the bird both sources describe, not one detail, on fresh sources"
+111,112,s03-X111bv2,warm-up,5,D,"follow the contents line to the page before answering, on a fresh page"
+112,113,s03-X112a,warm-up,5,B,"draw only a part the source states, on fresh sources"
+113,114,s03-X113av2,warm-up,5,A,"pick the topic card that holds every clue, on a fresh set of clues"
+114,116,s03-X114av2,warm-up,5,D,"find a fact by the contents line and heading, not the glossary alone, on a fresh page"
+116,117,s03-X116b,warm-up,5,E,contrast a liking with a verified fact on three fresh cards; say one clue
+117,118,s03-X117b,warm-up,5,E,"answer the peer question with a source fact, not a liking, on a fresh strip"
+120,121,s04-X120av2,warm-up,5,AB,"match the picture to the action words, on a fresh card"
+121,122,s04-X121b,warm-up,5,E,"mark the sentence clue before choosing the meaning, on a fresh card"
+122,123,s04-X122av2,warm-up,5,AC,"order two pictures while pointing to first and next, on a fresh pair"
+123,124,s04-X123av2,warm-up,5,AB,"match the picture to the action words, on a fresh card"
+124,125,s04-X124bv2,warm-up,5,A,"point to what each child does, not how things look, on a fresh card"
+125,126,s04-X125bv2,warm-up,5,A,"point to what each child does, not how things look, on a fresh card"
+126,127,s04-X126av2,warm-up,5,AB,"match the picture to the words of the card, on a fresh card"
+127,128,s04-X127av2,warm-up,5,AC,"order the paired events by first and next, on a fresh pair"
+128,130,s04-X128av2,own,5,AC,"order the strip by first and next, on a fresh strip"
+129,130,s04-A10v2,own,10,A,"name what each child does, not what the things look like, on a fresh pair of stories"
+130,131,s04-X130av2,warm-up,5,A,"sort what each child does from how things look, on strips for a new pair"
+131,132,s04-X131cv2,warm-up,5,S,judge a likeness and sort strips by what each page adds
+132,133,s04-X132bv2,warm-up,5,C,sort strips by the because test: a reason or not a reason
+133,134,s04-X133bv2,warm-up,5,C,judge a swapped reason and fix it with the because test
+134,135,s04-X134av2,warm-up,5,C,"fix a given answer with the because test, on a new case"
+135,136,s04-X135cv2,warm-up,5,S,"name one thing each page adds, on a fresh pair of pages"
+136,137,s04-X136b,warm-up,5,C,"find the reason words, not the topic words, on a fresh card"
+137,138,s04-X137b,warm-up,5,B,"use a reason from the source, not a liking, on a fresh card"
+138,140,s04-X138a,own,5,N,"answer the peer's question with a new line, on a fresh page"
+139,140,s04-A13,own,10,B,"rebuild topic, position, reason and closing from four cards"
+141,142,s04-X141a,warm-up,3,Y,"ask which picture holds every fact before choosing, on a fresh card"
+142,143,s04-X142av2,warm-up,3,C,"test whether the fact tells why before choosing, on a fresh card"
+143,144,s04-X143a,warm-up,3,W,"find the fact on a named page and stick its tag, on a fresh pair of notes"
+144,145,s04-X144bv2,warm-up,3,S,"name one thing each part adds, on a fresh card"
+145,146,s04-X145av2,warm-up,3,C,"test whether the fact tells why before choosing, on a fresh card"
+146,148,s04-X146a,warm-up,3,F,"connect -less to without on a known root, on a fresh card; given on 148 because 147 is the no-help sitting"
+148,149,s04-X148a,warm-up,3,Y,"ask which topic holds every detail, on a fresh card"
+149,150,s04-X149a,warm-up,3,W,"find the fact on a named page and stick its tag, on fresh pages"
+150,151,s04-X150a,warm-up,3,X,"ask for something the page says, not a feeling, on a fresh draft"
+151,152,s04-X151a,warm-up,3,N,"answer the peer question with a new line, on a fresh page"
+152,153,s04-X152a,warm-up,3,I,"match the verb to the number of the noun, on a fresh caption"
+153,154,s04-X153bv2,warm-up,3,A,"point to what each child does, not how things look, on a fresh card"
 154,155,s04-X154bv2,opening,3,S,"name one thing each page adds, on a fresh pair of pages"
-147,157,s04-A14,repair,3,C,"test whether the fact explains the point, on a fresh card, from the 147 record"
-153,157,s04-A64v2,repair,3,A,"point to what each child does, not how things look, on a fresh pair of stories"
-156,157,s04-A80,repair,3,B,"rebuild topic, opinion, reason and closing from four cards"
+147,157,s04-A14,own: repair,3,C,"test whether the fact explains the point, on a fresh card, from the 147 record"
+153,157,s04-A64v2,own: repair,3,A,"point to what each child does, not how things look, on a fresh pair of stories"
+156,157,s04-A80,own: repair,3,B,"rebuild topic, opinion, reason and closing from four cards"
 68,76,cycle 11 record,assessment,0,,"the cycle 11 reading and spelling record of day 68 is cited, not collected again; no child minutes"
 72,76,missing cycle 11 evidence,assessment,0,,"the day 72 gap-filling record is cited, not collected again; no child minutes"
 72,77,sentence record,assessment,0,,"the day 72 sentence record is cited, not rescored; no child minutes"
@@ -281,3 +281,22 @@ from_day,to_day,what,where,minutes,error,note
 159,160,c2-T159h,Reteach groups,1,O,"one move, taught in the group by the gap recorded"
 159,160,c2-T159j,Reteach groups,1,P,"one move, taught in the group by the gap recorded"
 7,9,s01-X7,own,4,AA,"replace an opinion with a clip fact, then try the stool"
+85,87,s03-X85-F,Rotation,0,M,Return the word slip. Remap a missing vowel inside the existing group time.
+103,106,s03-X103-F,Rotation,0,M,Return the word slip. Remap a missing vowel inside the existing group time.
+114,119,s03-X114-F,repair,0,M,Return the word slip. Remap a missing vowel inside the existing group time.
+120,121,s04-X120c,warm-up,0,,Return the marked Topic ticket during the scheduled repair. No extra turn.
+120,121,s04-X120d,warm-up,0,,Return the marked story map during the scheduled repair. No extra turn.
+121,122,s04-X121cv2,warm-up,0,,Return the marked Topic ticket during the scheduled repair. No extra turn.
+122,123,s04-X122cv2,warm-up,0,,Return the marked Topic ticket during the scheduled repair. No extra turn.
+123,124,s04-X123cv2,warm-up,0,,Return the marked Topic ticket during the scheduled repair. No extra turn.
+124,125,s04-X124dv2,warm-up,0,,Return the marked Topic ticket during the scheduled repair. No extra turn.
+125,126,s04-X125d,warm-up,0,,Return the marked Topic ticket during the scheduled repair. No extra turn.
+120,121,s04-X120f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+121,122,s04-X121f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+122,123,s04-X122f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+123,124,s04-X123f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+124,125,s04-X124f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+125,126,s04-X125f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+149,150,s04-X149f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+150,151,s04-X150f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.
+152,153,s04-X152f,warm-up,0,,Return the marked spelling box with the Topic ticket. No extra turn.

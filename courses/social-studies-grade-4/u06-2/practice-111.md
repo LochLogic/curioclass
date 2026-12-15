@@ -9,6 +9,8 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Name: __________________
 
+Show years per gap. Check the dates and subtract alone before comparing cards.
+
 Check your assigned admission card against its marked year.
 
 ________________________________________________

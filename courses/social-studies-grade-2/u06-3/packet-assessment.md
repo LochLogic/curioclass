@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 80 packet (kept back until day 80)
 
-Read the whole packet aloud once, neutrally, inside each item, and no more. One copy of each card for each child, laid flat, one pencil each; large-print copies for any child who needs them. Do not teach, hint or confirm. For items 11 to 15 each child writes the item number beside each line they underline on Memory M. No answer map is visible and no timers are shown. Every card prints its maker, date, place and how it knows. The art is described here and has not been drawn or looked at yet (planned only, not yet written). Plain black line drawing on white.
+Use your own packet. For items 9 and 11 to 15, add the item number by any line you mark. You may use numbered tabs. Keep the photograph beside the memory.
 
 ## Memory M
 
@@ -17,11 +17,11 @@ Label: "A Curio Class retelling based on Mrs. L.'s memories, told to Victoria La
 
 ## Photograph P
 
-A photograph taken by Marion Post Wolcott for a United States government office, in Berlin, New Hampshire, in March 1939 or March 1940. Caption for children: "Children of mill workers carry a sack home in a New Hampshire mill town, about 1940." The original caption is kept in the source record. Do not say it shows Mrs. L.'s family or what anyone said. It shows two children on a snowy street.
+A photograph taken by Marion Post Wolcott for a United States government office, in Berlin, New Hampshire, in March 1939 or March 1940. Caption for children: "Children of mill workers carry a sack home in a New Hampshire mill town, about 1940." [Photograph P, Library of Congress](https://www.loc.gov/item/2017756048/).
 **Picture:** the photograph itself, public domain, shown in large print. What it shows, for any child who cannot see it: two children in winter coats and hats walk away from the camera up a snowy sidewalk; one carries a large cloth sack on their back; wooden houses with porches and outside stairs line the street; snowy hills rise behind the town.
 
 ## The Oneida card (real, for item 18)
 
 "The Oneida Nation of Wisconsin is governed under its constitution, adopted in 1936. Its school system has language and culture learning every day." Credit line: "Oneida Nation of Wisconsin, oneida-nsn.gov, home page and Oneida Nation School System page. Summary by Curio Class, not an exact quotation."
 
-The key is on the teacher key, day 80 (unit 6) (key-assessment.md), kept apart from this packet.
+I think ___ because ___. The ___ shows ___, made by ___.

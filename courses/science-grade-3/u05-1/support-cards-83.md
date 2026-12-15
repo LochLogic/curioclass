@@ -24,6 +24,10 @@ Three small pictures: a seedling bent flat, a seedling standing tall, a watering
 
 Draw an arrow from a picture of the border to a picture of seedlings standing. Write one word on the arrow: keeps ______.
 
-## Fresh case (the last two minutes)
+## Fresh case (minutes 6 and 7)
 
-A school garden has seedlings by a bench. Children drop litter on them. The litter covers the leaves. Draw one way to reduce the harm. Say how it helps a plant.
+Use the litter case on your page. Work alone. Label your drawing.
+
+## Next three minutes
+
+Use the hillside and canyon pictures. Mark quick or slow. Remember a fossil detail and its source.
