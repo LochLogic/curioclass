@@ -12,4 +12,44 @@ rows: 32
 
 # Unit 4 record sheet: our class list
 
-Write each child's name down the left. Each E column is one exit, with one tick: shown (S), shown with help (H) or not yet seen (N), and the error letter if a gap shows. Days 45 and 46 are the end of the unit: one cell for each look-for, scored 2 when shown on their own, 1 when shown with help, 0 when not yet seen. On days 45 and 46 mark live as each child works, and note who was watched and who was heard. Never write 0 for a part not yet taught. Put the date in any cell tried again on day 47. A child may pass and show an answer privately; leave the cell blank.
+Enter all 30 names in seat order. For every required look-for use S for shown, H for shown with help or N for not yet seen. Record the error letter or describe an omission. Leave optional reasons and unassigned tasks blank. Use the separate day 40 columns. Return each exit result next Warm-up, except day 44 on day 47.
+
+Use one build per child. Mark separation, rebuilding and the property reason live. Check drawings and lines afterward. Only S earns a point. End 22 needs both ticks for its single point. Maximum six for one build and ten for the argument. Keep the assigned day 47 pair separate and unscored.
+
+## Observation notes
+
+Enter practice days heard separately from the build. Reuse the same row numbers as the class list. Record support on the retry.
+
+<table border="1" style="width:100%;border-collapse:collapse">
+<tr><th>Row</th><th>Practice heard</th><th>Watched 45/46</th><th>Reason heard</th><th>Repair and help</th></tr>
+<tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>8</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>9</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>10</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>11</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>12</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>13</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>14</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>15</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>16</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>17</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>18</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>19</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>20</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>21</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>22</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>23</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>24</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>25</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>26</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>27</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>28</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>29</td><td></td><td></td><td></td><td></td></tr>
+<tr><td>30</td><td></td><td></td><td></td><td></td></tr>
+</table>
