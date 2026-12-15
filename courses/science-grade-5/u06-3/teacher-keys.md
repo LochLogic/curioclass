@@ -16,6 +16,14 @@ Record language assistance separately from science understanding.
 Actual practical evidence and supplied-record reasoning remain separate.
 Equivalent supported answers count. Missing observed actions remain unobserved.
 
+## Checks and collection
+
+- 106. Teach, check every marked portion against the sketch. Resolve mismatches before assembly. Built record in the Exit box. Both responses on the ticket.
+- 107. Teach, check each collection interval. Distinguish it from pour time and check again.
+- 108. Together, trace each identifier to a slip. Stack repeats and recheck missing marks.
+
+Check every individual ticket and Exit box. Optional reports supply talk notes only.
+
 ## Day 106
 
 ### s06-P106-assembly

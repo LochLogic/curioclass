@@ -25,14 +25,17 @@ Paper analysis does not establish observed construction or conducting.
 Use a neutral reader, scribe, described diagram or adapted grip without supplying decisions.
 No personal water, household, illness or disaster information is requested.
 
-Every public talk turn may be passed. Hear six children at about 45 seconds each.
-Six turns take 4.5 minutes; all others submit paper evidence.
-Continue the named class list over five hearings; record who was actually heard.
-Simultaneous partner turns do not count as teacher listening.
+Both checks use individual records without coaching or public turns. Use the private sort on day 117 only.
 Return every judged paper on its handbacks.csv day.
 Use the formative record's one scale: shown, shown with help, not yet seen.
 The separate assessment record uses only the unit's 32-point numerical scale.
 Finalize those scores after day 117 revisions. Missing conducting remains unfilled and total pending.
+
+## Evidence each day
+
+- 115. Collect every source report, impact response and status note independently. Hold feedback until 117.
+- 116. Observe one pour per cycle. Check all individual plans, records and explanations after class.
+- 117. Scan each marked route privately and redirect mismatches. Collect R117 from everyone without points. Start R117 alone after the fresh component. Finish on the same slip.
 
 ## Science and continuity
 
@@ -46,7 +49,8 @@ Assign the first five pours to different children. The sixth repeats the first c
 Read 1 mL steps and whole seconds. Pour for two seconds; collect outlet until five seconds.
 Actual failures count as evidence. Do not supply a desired winner.
 If safe apparatus turnaround cannot fit, use reserved records and leave conducting unobserved.
-Day 117 uses five feedback minutes, twenty parallel repair minutes, ten revision minutes and ten fresh minutes.
+Day 117 uses five feedback minutes, fifteen parallel repair minutes, ten revision minutes and fifteen fresh minutes.
+The final fifteen include five on an individual component, seven starting R117 and three finishing and collecting it.
 Each assigned error gets a five-minute move. A child completes at most four moves; log extra needs.
 Revise explanations while preserving old measurements and immutable action notes.
 Fresh R117 is unscored and uses a gravel stockpile, avoiding the lower-grade sand-pile case.
