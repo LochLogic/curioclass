@@ -186,6 +186,7 @@ def rooted(text, root=None):
     return OLD_ROOT.sub(sub, text)
 
 
+DENIED = re.compile(r'(?i)access is denied|permission ?error|winerror 5|permissions? (prevented|denied)|denied (direct )?writes')
 HUNG = "That command hung, so I stopped it. Carry on with the next step and finish the job and its last message."
 CARRY = "Your connection dropped. Carry on from where you were, finish the job, and send the last message the job asks for."
 PYTHON_NOTE = """
@@ -1053,6 +1054,19 @@ class Lane:
                         grade_new += max(0, newn - sum(1 for ln in new if PENDING_DAYS.search(ln))) if newn else 0
                 sha = self.commit(course, '%s %s %s (job %s, %s%s)' % (kind.lower(), course, step['detail'], step['num'],
                                   result, ', %d new gate lines left' % newn if newn else ''), before)
+                if not sha and kind in MAKE_KINDS and DENIED.search(job['last']):
+                    # Dec 14: seven lanes' jobs (and then their reruns) were refused every file write in their worktree
+                    # (~143M tokens, nothing saved). A denied write is the worktree's fault, never the job's: the lane
+                    # stops itself instead of handing back or rerunning, until a write there works again.
+                    self.usage_row(step, 'write-denied', t0, job, newn)
+                    (self.dir / 'STOP').write_text('%s write denied in this worktree at %s\n' % (now(), key),
+                                                   encoding='utf-8')
+                    self.log('%s: the sandbox was denied writes in this worktree; lane STOPs itself (not rerun)' % key)
+                    self.wait_for_lead(key + ':write-denied', '%s: Codex could not write files in this worktree:\n%s\n'
+                                       'Do not clear this or remove STOP until a test write works here (a fresh '
+                                       'worktree fixed it on Dec 14). Save any draft the job names first.'
+                                       % (key, job['last'].strip()[-1500:]))
+                    return
                 if not sha and kind in MAKE_KINDS and result == 'ok' and job['thread'] and \
                         (STOPPED.search(job['last']) or kind in MUST_WRITE):
                     self.log('%s: no files changed and the job says it stopped; handing it back once' % key)
