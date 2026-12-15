@@ -17,7 +17,12 @@ Step 3. Days, each from its re-timed section plan:
 - B: the same, plus the minutes and item counts the plan's new times call for.
 - C: rewrite the parts the plan changed. Keep every item id and row that still fits; a new question is a new row in items.csv (with wrongs), never a renamed old one; at most one new exit item a day. The student page changes only where On your own changed.
 - D: rewrite the day from its re-planned plan, as a day writer would (docs/agents/DAY-WRITER.md), keeping its goal, items where they fit, At home and Credit.
-For every class: Tomorrow keeps the two-sided hand-off; handbacks.csv rows follow any repair that moved (write CSV rows only with `python -X utf8 scripts/rows.py`); teacher prose stays within its words-per-minute cap (cut review lines, not the `Show:` move); the exit is answered by every child.
+For every class:
+- Every piece of the section follows its days: opener.md, record sheets, exit cards and their keys, practice sheets and family notes the section folder holds are brought to the same parts, `Show:` moves and exits as the days that use them, in this job, not left on the old shape.
+- An exit or check that only a rotating six (or any few) answer is a fault: fix it to a move every child shows (fingers, cards, boards, a mark or line on paper) in the day, its exit card and its key. A rotating six heard may stay as talk.
+- One adult: an exit, check or assessment part where the teacher hears or watches children one at a time is planned as children times minutes per child for one adult, at the class size the frame names. If it does not fit the part's minutes, split it across days, move it into the small group, or change it to a move every child shows at once; never leave the arithmetic open.
+- Every Warm-up makes every child retrieve something the teacher can see (a `Show:` move, a line on paper, a mark): naming a sheet or a few children answering is not retrieval.
+- Tomorrow keeps the two-sided hand-off; handbacks.csv rows follow any repair that moved (write CSV rows only with `python -X utf8 scripts/rows.py`); teacher prose stays within its words-per-minute cap (cut review lines, not the `Show:` move); the exit is answered by every child.
 - A signed-off day: set its header `version:` to `retrofit draft {DATE}, was: <the old value>`. Lemay re-signs it after its read.
 
 Step 4. Checks before you stop: `python -X utf8 scripts/dayshape.py report --course {COURSE} --verbose` lists none of days {DAYS}; `python -X utf8 scripts/gate.py --course {COURSE}` shows no new failing line; `python -X utf8 scripts/rows.py check {COURSE}` passes. A check you cannot pass goes in the report with its line.
