@@ -4,7 +4,7 @@ school tablet,1,1 3,table tray,pair,"Share three, demonstrate on one or substitu
 paper tablet,1,1 2 3 6,table tray,student,Fold a strip for the button.,no
 crayons,1,1 2 3 4 5 6 12 13 25 26,table tray,student,"Scrap for marks, gestures or patterns. On days 25 and 26 use the paper cutouts from u4 trays.",no
 tape,1,1 2 3 4 6 7 12 14 15 16 17 18 19 20 23 27 28,table tray,room,Adults prepare props. Add short tabs for day 12 placements. Day 23 adult tapes the floor chart flat.,no
-folders,1,1 2 3 4 5 6 12 13 24 25 27 28 29,table tray,student,Shield answers. Seal sitting work separately. Days 24 and 25 cover new views until each exit.,no
+folders,1,1 2 3 4 5 6 7 12 13 24 25 27 28 29,table tray,student,Shield answers. Seal sitting work separately. Days 24 and 25 cover new views until each exit.,no
 envelopes,4,4 6,table tray,student,Collect precut sets.,no
 record sheet,1,1 2 3 4 5 6,table tray,room,Keep private. Use a fresh copy for retries.,no
 tool and job cards,1,1 3 6,closed folder,student,courses\computer-science-kindergarten\u01-1\tools.md,no
@@ -69,7 +69,7 @@ lane strip,20,20 22,private unit folder,student,lane.md with a second strip for 
 repair tabs,22,22,private unit folder,student,repair.md. Fold to expose first flagged panel.,no
 quiet tent,14,14,private unit folder,student,check14.md Hold for check only. Teacher only key-paths14.md.,no
 single print,15,15,private unit folder,student,check15.md Hold for check only. Teacher only key-paths15.md.,no
-look back,16,16,private unit folder,student,check16.md Hold for check only. Teacher only key-paths16.md.,no
+look back,16,16,private unit folder,student,check16.md full width. Print a separate mixed bank from blocks.md at 68% width and test the fit before copying. Hold for check only. Teacher only key-paths16.md.,no
 folded windows,17,17,private unit folder,student,check17.md and windows.md with two covers. Hold for check only. Teacher only key-paths17.md.,no
 side tracks,18,18,private unit folder,student,check18.md Hold for check only. Teacher only key-paths18.md.,no
 long bridge,19,19,private unit folder,student,check19.md Hold for check only. Teacher only key-paths19.md.,no
@@ -108,7 +108,7 @@ u4 parcel,27,27,private unit folder,student,parcel.md. Cut off the parcel. Name 
 u4 record,23,23 24 25 26 27 28,private unit folder,room,"Teacher only. Use record.md for turns, hearings, exceptions and retries. Keep votes anonymous.",no
 year key,27,27 28,private unit folder,room,Year-end teacher key. Keep separate from picture folders.,no
 check trays,27,27 28,private unit folder,student,"One shallow tray per child, for loose pictures at seats.",no
-retry sheets,28,28,private unit folder,student,Two single sides. Cut five tiles from side one. Keep a separate half slip for the rack.,no
+retry sheets,28,28,private unit folder,student,Two single sides. Cut five tiles from side one. Supply a blank picture strip for each flag question and a separate half slip for the rack.,no
 check pencils,27,27 28,private unit folder,student,Make marks on individual sheets. Offer directed marking.,no
 glue sticks,27,27,private unit folder,student,Attach the chosen arrow cards. Collect after use.,no
 u5 pointer,29,29,closed unit folder,room,Slide the loose tile.,no

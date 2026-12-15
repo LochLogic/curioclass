@@ -85,3 +85,44 @@ The shared source finding is charged to day 6 only.
 | 23 | 0 | 2 | 0 |
 | 29 | 0 | 2 | 0 |
 | **All** | **1** | **10** | **0** |
+
+
+## Fixes applied (2026-12-14)
+
+- Day 6, FIRM, applied. The section and day give R2 15 seconds to reveal and read, 35 per partner, five to switch and 30 to sketch. Original sitting turns keep 45 seconds.
+- Day 10, SOFT, left. The two loose vases still have matching twins. Redrawing and rereading the separate picture bank falls outside the short edits to files already changing.
+- Day 6, SOFT, applied. A child reaches toward a cart during an unfinished count of returns. Waiting lets the teacher count the tablet. The prompt, picture, scoring and day 7 follow-up agree.
+- Day 6, SOFT, applied. Keep both rows visible for tool-only retries. Touch and dot the chosen job, then score just the tool link against that choice.
+- Day 6, SOFT, applied. The globe means permission if the character wants to post. The lock means required privacy. Choosing to decline sharing alone earns no error.
+- Day 23, SOFT, applied. The day 22 return allows 45 seconds for directions, 45 for parallel marking and private clarification, then 30 for collection and logging. Hear a second child only within that time.
+- Day 23, SOFT, applied. Ask “What does this sign tell you?” privately. Use K only for a correct instruction with a conflicting action. A place mark alone leaves the diagnosis open.
+- Day 29, SOFT, applied. At the classroom and home reveal, name the worker, bird, bag and camera neutrally. Children still select the device and supply a possible action.
+- Day 17, SOFT, left. The untouched home Swap names only Folded windows. Add Two covers for the banks and provide one moving face and two forecast faces in a day 17 edit.
+- Days 6 and 17, SOFT, applied. Shared background rows HelpAbuse and Help988 now cover the disclosure pages. The [hotline](https://childhelphotline.org/) offers support and directs callers to reporting contacts. The [federal crisis page](https://www.samhsa.gov/mental-health/988) confirms 988 support.
+- Day 29, SOFT, applied. Restored all eight quotation pairs, retaining one question mark in the home prompt.
+
+**Key lines.** A case-insensitive scan of 132 Markdown pieces, excluding days and key files, found zero matches for `Key:`, `Answer:` or `Right answer`. Zero moved and zero left. The day 21 heading was a separate clue. The unit plan retains its internal task name. Use the neutral heading when administering the check.
+
+**Course gate.** Zero failing lines before and zero after, with zero new failing lines. The final run reported 14 new notes and zero new orphans. No baselined debt to fix or leave by rule. Both runs listed index-reports and plan-links as nonzero.
+
+**For the lead: sweep**
+
+- Section plans, day 6. Check for retry budgets that omit reading and switching, and fresh cases that repeat the original reason for a rule.
+- Section plans, day 21. Check for headings that reveal the only relevant command and cues that differ from the unit assessment.
+- Section plans, days 16 and 23. Check scan time, loose piece fit and directions inside private turn budgets.
+- Data, days 2, 6 and 17. Check for motives inferred from gestures and missing background rows for shared disclosure guidance.
+
+**Ledger for the lead.** Update day 6 “tablet on a cart” to the unfinished count of returned tablets. Day 7 reviews that case. For day 21 rename “Wrong Turn” to “Follow the prints” and remove the umbrella amendment from “Three signs.” No ledger edits made.
+
+**For the lead: read again**
+
+Item versions raised for these 45 items, including those sharing revised scoring pages. Day 27 scoring on the shared year-end key is unchanged. Use an independent reader. Timing and fit are desk estimates. No classroom trial ran. The gate could not render page counts for the cart, trail, cues or days 21 and 28.
+
+- Day 2. `s01-X2`.
+- Day 6. `s01-P1a`, `s01-P1b`, `s01-P1c`, `s01-P1d`, `s01-P1e`, `s01-P1f`, `s01-P1g`, `s01-P2`, `s01-P3a`, `s01-P3b`, `s01-P3c`, `s01-P3d`, `s01-P3e`.
+- Day 7. `s02-X7a`, `s02-X7b`.
+- Day 16. `s03-X16a`, `s03-X16b`.
+- Day 21. `s03-E1a`, `s03-E1b`, `s03-E2c`, `s03-E2d`, `s03-E2e`, `s03-E2f`, `s03-E3g`, `s03-E4h`, `s03-E4i`, `s03-E4j`.
+- Day 23. `s04-P23-5`, `s04-P23-6`.
+- Day 28. `s04-P28-X1`, `s04-P28-X2`, `s04-P28-X3`, `s04-P28-X4`, `s04-P28-X5`, `s04-P28-X6`, `s04-P28-X7`, `s04-P28-X8`, `s04-P28-X9`, `s04-P28-X10`, `s04-P28-X11`, `s04-P28-X12`, `s04-P28-X13`, `s04-X28`.
+- Day 29. `s05-X29`.

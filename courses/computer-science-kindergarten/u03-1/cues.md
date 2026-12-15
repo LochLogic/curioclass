@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Cut along the dashed lines. Show one card at a time in order. Skip bracketed labels when reading aloud. Crossing, teacher during classroom talk, stand by the classroom door. Keep hidden between turns.
+teacher_note: Cut along the dashed lines. Show one card at a time in order. Skip bracketed labels when reading aloud. Crossing, teacher during classroom talk, classroom bin. Keep hidden between turns.
 ---
 # School scenes
 
@@ -22,6 +22,6 @@ teacher_note: Cut along the dashed lines. Show one card at a time in order. Skip
 
 <!-- item: s03-E4j -->
 <div style="display:flex;align-items:center;gap:0.25in;border:1px dashed #333;padding:0.1in;break-inside:avoid">
-<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="220 0 110 110" role="img" aria-label="Stand by the door"><g stroke="#163449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(223 3) scale(1) rotate(0 50 50)"><rect x="0" y="0" width="104" height="104" rx="0" fill="white"/><g transform="translate(2 2) scale(1) rotate(0 50 50)"><rect x="60" y="6" width="34" height="88" rx="0" fill="#c3ebee"/><circle cx="85" cy="50" r="3" fill="#163449"/><g transform="translate(2 0) scale(0.51) rotate(0 50 50)"><path d="M6 47Q50 -29 94 47Q73 32 64 47Q46 32 35 47Q24 32 6 47Z" fill="#c3ebee" stroke-width="3"/><path d="M50 6V80Q50 99 68 81" fill="none" stroke-width="5"/></g><path d="M9 56H48L43 93H14Z" fill="#ffdc87" stroke-width="3"/></g></g></g></svg>
-<p style="font-size:18pt">[Stand by the door] What is this telling you to do?</p>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 110 110" role="img" aria-label="Classroom bin"><g stroke="#163449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="white"><rect x="3" y="3" width="104" height="104"/><path d="M12 33L23 15H87L98 33L91 94H19Z" fill="#c3ebee"/><path d="M12 33H98M27 25H83" fill="none"/><path d="M55 48Q43 40 30 44V77Q43 73 55 81Q67 73 80 77V44Q67 40 55 48V81Z"/><path d="M36 53L48 55M36 61L48 63M62 55L74 53M62 63L74 61" stroke-width="2"/></g></svg>
+<p style="font-size:18pt">[Classroom bin] What is this telling you to do?</p>
 </div>

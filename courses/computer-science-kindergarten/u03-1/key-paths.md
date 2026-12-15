@@ -10,7 +10,7 @@ audience: teacher
 
 Keep private. Skip bracketed picture labels aloud. Read each prompt separately. Accept speech, signing, gesture or a directed response. Leave unseen parts blank. Use shown, shown with help or not yet seen. Count one error once. Give feedback only after all linked responses.
 
-Offer two forward cards and one of each turn in a jumble. Leave the built route untouched. Defer the second prompt to the private turn. For Three Squares point to each successive card from top to bottom, indicating the strip below it. Say “Use this last strip for the circle.” For Wrong Turn say “Here are the prints to follow.” Collect papers. Hear the account before showing each cut scene separately. Say “At the crossing.” “During class talk.” “By the classroom door.” Keep the same materials for unfinished turns.
+Offer two forward cards and one of each turn in a jumble. Leave the built route untouched. Defer the second prompt to the private turn. For Three Squares point to each successive card from top to bottom, indicating the strip below it. Say “Use this last strip for the circle.” For Follow the prints say “Here are the prints to follow.” Collect papers. Hear the account before showing each cut scene separately. Say “At the crossing.” “During class talk.” “At a classroom bin.” Keep the same materials for unfinished turns.
 
 **E1a** “Use three cards to reach the star.” Forward, left turn, forward reaches middle left.
 
@@ -30,6 +30,6 @@ Offer two forward cards and one of each turn in a jumble. Leave the built route 
 
 **E4i** “[Class talk] What is this telling you to do?” Quiet to listen, or wait to speak. Accept another sensible response to this classroom gesture. Record meaning and matching action separately from one phrase or sign.
 
-**E4j** “[Stand by the door] What is this telling you to do?” Umbrellas belong here, so put mine in the stand. Accept leave the umbrella here. Record meaning and matching action separately from one phrase or sign.
+**E4j** “[Classroom bin] What is this telling you to do?” Books go here, so I put mine in. Accept another sensible return action. Record meaning and action separately from one phrase or gesture.
 
-Hear two from table four during paper work, then tables one to three. Allow 15 seconds for the account, seven per cue and four to record. Finish the remaining ten on day 22 before returning anything. Keep any unfinished turn open.
+Hear two from table four during paper work, then tables one to three. Allow 15 seconds for the account, seven per cue and four to record. Finish the remaining ten on day 22 before returning anything. After a short day 21, hear all twelve at tables four and five in minutes 2 to 10 of day 22. Hold feedback until all finish.

@@ -38,12 +38,14 @@ Make small paper sets for each pair. Put the model beside loose pieces. Use the 
 
 | Part | What counts |
 |---|---|
-| Flags | Any countable question, such as “How many have stripes?” Record only questions heard, signed or dictated. |
-| Tiles and shapes | Five gathered singly. Bell, clock and pencil rows hold one, three and one. On the separate chart the triangle has four, above two and three. |
+| Flags | Credit any original question answerable by counting visible features, such as “How many flags have stripes?” No answer needed. Accept a question mark with a feature sketch or equivalent, speech, signing or dictation. A copied flag alone leaves the question open. |
+| Tiles and shapes | Look for one tile held apart at each of five signals. Leave unseen pickups open even with an empty tray. Independently check bell, clock and pencil rows for one, three and one. On the separate chart the triangle has four, above two and three. |
 | Copies | Turn right at upper left to face down, step to lower left, turn left there to face right. Ring lower left. A step during a turn changes squares too soon. |
 | Nose row | Third card. From down, forward twice keeps down. A left turn points right. Replace with right to face left. |
 | Star | Read columns from the left. Forward to upper left, right turn there, forward to upper right. Turning left instead sends the last step off the mat. Reset at the lower left. Touch each arrow while moving the face. |
 | Sign and badge | Third action, open the book. Lock for the covered map. Check meanings before assigning K or F. |
 | Rack | Spots. Five spaces against two. Credit a comparison separately for two links with three spotted spaces left over, or equivalent. |
+
+During repair, model a question mark with a picture of a long ribbon. Hide it. Save each independent flag strip before partner help. Hear one pair at most during sharing. Mark each strip privately. Before reporting a gain, schedule a private 45-second turn for each unclear question during individual follow-up. Allow up to 22 minutes 30 seconds outside this lesson for 30. Record no gain without evidence.
 
 Date the new attempt beside the original. Record the support used, the change and what still needs a private check. For example, “Matched with raised dots. Now compares alone. Question still unheard.” Keep these notes for grade 1.

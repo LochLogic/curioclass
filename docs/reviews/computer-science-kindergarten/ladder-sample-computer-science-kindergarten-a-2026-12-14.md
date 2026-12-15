@@ -101,3 +101,45 @@ The short-period handoff needs the distinction already in `s03.md` field 5. Fiel
 | **All** | **4** | **8** | **0** |
 
 The pre-report course gate ran 17 checks and reported zero failing course lines. It recorded the unchanged baseline and listed `index-reports` and `plan-links` as nonzero. It printed no new failing line.
+
+
+## Fixes applied (2026-12-14)
+
+- Day 21, FIRM, applied. The section, student list, trail heading, accessible name, spoken directions, home script and key use “Follow the prints.” The four commands and second-card solution stand.
+- Day 7, FIRM, applied. The teacher uses invented labels and covered marks only and has the full disclosure procedure and home contacts beside the privacy return.
+- Day 28, FIRM, applied. Each child makes an independent picture question before sharing. Keep the strip and check it individually. A copied flag alone leaves the question open. Reserve a separate 45-second private check per unclear response before recording gains.
+- Day 21, FIRM, applied. Item 4 now shows the unit plan’s book symbol on a classroom bin. E4j accepts a sensible return gesture and records meaning and action separately. Day 12 cards stay hidden.
+- Day 28, SOFT, applied. The three pictures show hands closing, shelving or opening a book. The third no longer duplicates the sign.
+- Day 21, SOFT, applied. Stage records and scenes before turns and start early for travel. After a short lesson all twelve remaining children get minutes 2 to 10 on day 22, before feedback.
+- Day 28, SOFT, applied. Five 12-second pickup rounds let the teacher scan single tiles held apart. Leave unseen pickups open and score grouping separately.
+- Day 16, SOFT, applied. Show all four matches together. Five eight-second scans leave 20 seconds for the cue and corrections before six minutes of paired runs.
+- Day 7, SOFT, applied. Seat pairs behind folders in advance. Include silent planning in the opening minute. Hold taps, flag only observed early taps and revisit unseen steps on day 8.
+- Day 2, SOFT, applied. The teacher page and home block now include the disclosure directions.
+- Day 2, SOFT, applied. Record premature contact and retry waiting for all grabs. Use D only after private confirmation of the reason. Waiting poses need no explanation.
+- Day 16, SOFT, applied. Print a separate mixed exit bank at 68% width and test one copy against the gap first. The full-size practice bank stays available.
+
+**Key lines.** A case-insensitive scan of 132 Markdown pieces, excluding days and key files, found zero matches for `Key:`, `Answer:` or `Right answer`. Zero moved and zero left. The day 21 heading was a separate clue. The unit plan retains its internal task name. Use the neutral heading when administering the check.
+
+**Course gate.** Zero failing lines before and zero after, with zero new failing lines. The final run reported 14 new notes and zero new orphans. No baselined debt to fix or leave by rule. Both runs listed index-reports and plan-links as nonzero.
+
+**For the lead: sweep**
+
+- Section plans, day 6. Check for retry budgets that omit reading and switching, and fresh cases that repeat the original reason for a rule.
+- Section plans, day 21. Check for headings that reveal the only relevant command and cues that differ from the unit assessment.
+- Section plans, days 16 and 23. Check scan time, loose piece fit and directions inside private turn budgets.
+- Data, days 2, 6 and 17. Check for motives inferred from gestures and missing background rows for shared disclosure guidance.
+
+**Ledger for the lead.** Update day 6 “tablet on a cart” to the unfinished count of returned tablets. Day 7 reviews that case. For day 21 rename “Wrong Turn” to “Follow the prints” and remove the umbrella amendment from “Three signs.” No ledger edits made.
+
+**For the lead: read again**
+
+Item versions raised for these 45 items, including those sharing revised scoring pages. Day 27 scoring on the shared year-end key is unchanged. Use an independent reader. Timing and fit are desk estimates. No classroom trial ran. The gate could not render page counts for the cart, trail, cues or days 21 and 28.
+
+- Day 2. `s01-X2`.
+- Day 6. `s01-P1a`, `s01-P1b`, `s01-P1c`, `s01-P1d`, `s01-P1e`, `s01-P1f`, `s01-P1g`, `s01-P2`, `s01-P3a`, `s01-P3b`, `s01-P3c`, `s01-P3d`, `s01-P3e`.
+- Day 7. `s02-X7a`, `s02-X7b`.
+- Day 16. `s03-X16a`, `s03-X16b`.
+- Day 21. `s03-E1a`, `s03-E1b`, `s03-E2c`, `s03-E2d`, `s03-E2e`, `s03-E2f`, `s03-E3g`, `s03-E4h`, `s03-E4i`, `s03-E4j`.
+- Day 23. `s04-P23-5`, `s04-P23-6`.
+- Day 28. `s04-P28-X1`, `s04-P28-X2`, `s04-P28-X3`, `s04-P28-X4`, `s04-P28-X5`, `s04-P28-X6`, `s04-P28-X7`, `s04-P28-X8`, `s04-P28-X9`, `s04-P28-X10`, `s04-P28-X11`, `s04-P28-X12`, `s04-P28-X13`, `s04-X28`.
+- Day 29. `s05-X29`.
