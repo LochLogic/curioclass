@@ -448,3 +448,68 @@ s05-P115-2,Names the worker alone.,,,G,Use the observed response only. Never inf
 s05-P124-2,The flag helper because the flag helper.,,,C,Use the observed response only. Never infer an error from a pass.
 s05-P127-2,Just points there again.,,,I,Use the observed response only. Never infer an error from a pass.
 sC-138n,You put it in and then made a ball.,,,C,Move the two pictures to match the action you saw.
+s06-X139,A group.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-X140,Compact pile of ten.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X141,More drums than bells.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X141,More bells.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X142,More lying down.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-X143,Sphere.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-X143,Cube.,,,P,Confirm on fresh material. Leave unheard turns blank.
+s06-X144,A square.,,,A,Confirm on fresh material. Leave unheard turns blank.
+s06-X144,Cube alone.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-X145,Three sides in both fact spaces.,,,F,Confirm on fresh material. Leave unheard turns blank.
+s06-X146,It is curved.,,,L,Confirm on fresh material. Leave unheard turns blank.
+s06-X147,Move it because it goes over there.,,,G,Confirm on fresh material. Leave unheard turns blank.
+s06-X148,Only draws a triangle group.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-X149,More doors than arches.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X149,More arches alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X150,More sails than those.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X151,"I put it with big things, with no reply.",,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-X152,Three sides.,,,M,Confirm on fresh material. Leave unheard turns blank.
+s06-X153,More stones than shells.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X153,More shells.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X154,It has more beads.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X154,The beads are little.,,,Q,Confirm on fresh material. Leave unheard turns blank.
+s06-X155,The same number.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-X155,More fans than hats.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X156,More striped ribbons than plain ribbons.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X157,More four-corner ones without a second referent.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X157,More tiles with three corners than with four.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I1a,Square.,,,A,Confirm on fresh material. Leave unheard turns blank.
+s06-I1a,Cylinder.,,,J,Confirm on fresh material. Leave unheard turns blank.
+s06-I1a,Sphere.,,,J,Confirm on fresh material. Leave unheard turns blank.
+s06-I1b,Cube.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-I1b,Cylinder.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-I1b,Square.,,,N,Confirm on fresh material. Leave unheard turns blank.
+s06-I1c,Second card.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I1c,Third card.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I1d,Left card.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I1d,Right card.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,Mixed pile.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,These and those for labels.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,Name alone for a feature.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,More squares than triangles.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,The same number.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,More triangles alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,Eight squares and six triangles.,,,M,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,Striped and plain only.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,Shape name alone as a feature.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,Repeats four sides twice for two facts.,,,F,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,More rectangles than circles.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,More alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-I4a,Here because it goes here.,,,G,Confirm on fresh material. Leave unheard turns blank.
+s06-I4a,Restates placement without answering.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-I4a,I agree without contrasting rules at levels 5 and 6.,,,I,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,Striped and plain only.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,Shape name alone as a feature.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,Repeats four sides twice for two facts.,,,F,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,More circles than squares.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,More alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-I4b,Here because it goes here.,,,G,Confirm on fresh material. Leave unheard turns blank.
+s06-I4b,Restates placement without answering.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-I4b,I agree without contrasting rules at levels 5 and 6.,,,I,Confirm on fresh material. Leave unheard turns blank.
+s06-R160a,Cone alone.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-R160b,Spotted sphere.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-R160b,Plain cylinder.,,,P,Confirm on fresh material. Leave unheard turns blank.
+s06-R160c,More plain than dotted.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-R160d,Only repeats an earlier size rule.,,,H,Confirm on fresh material. Leave unheard turns blank.

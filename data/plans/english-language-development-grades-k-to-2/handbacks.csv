@@ -142,6 +142,29 @@ from_day,to_day,what,where,minutes,error,note
 136,138,sC-136a sC-136b sC-136t sC-136x,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 137,138,sC-137t sC-137x,Return,1,,Return second visit feedback privately. Mark only observed features.
 138,139,sC-138a sC-138b sC-138c sC-138d sC-138n,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+139,140,s06-X139,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+140,141,s06-X140,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+141,142,s06-X141,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+142,143,s06-X142,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+143,144,s06-X143,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+144,145,s06-X144,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+145,146,s06-X145,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+146,147,s06-X146,own,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+147,148,s06-X147,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+148,149,s06-X148,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+149,150,s06-X149,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+150,151,s06-X150,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+151,152,s06-X151,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+152,153,s06-X152,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+153,154,s06-X153,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+154,155,s06-X154,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+155,156,s06-X155,Warm-up,5,,Private cue after linked work. Everyone retries including unheard partners. Hear the next six in rotation and leave unheard turns blank.
+156,157,s06-X156,own,5,,"Prepared cue before visits. Independent retry, sample first at close. Revisit outstanding needs on 160."
+157,160,s06-X157,repair,5,,First comparison group after the paired retry on 157. Include all remaining naming or direction needs.
+158,159,sort draft,Set-up,2,,Return sort draft with private written feedback. Revise independently before scoring. Hold oral feedback.
+158,160,s06-I1a s06-I1b s06-I1c s06-I1d s06-I2 s06-I3a s06-I4a,sort,2,,"Return choices, revised page and both early talk rosters privately after all visits."
+159,160,s06-I3b s06-I4b,sort,1,,Return last roster privately. Respond by priority in groups.
+160,162,s06-R160a s06-R160b s06-R160c s06-R160d,Warm-up: Return,10,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 246,248,sC-246a sC-246b sC-246c sC-246d sC-246e sC-246w sC-246t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 247,248,sC-247t,Return,1,,Return second visit feedback privately. Mark only observed features.
 248,249,sC-248a sC-248b sC-248c sC-248d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.

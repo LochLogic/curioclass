@@ -1,0 +1,12 @@
+---
+piece: blank
+course: english-language-development-grades-k-to-2
+unit: 6.1
+stretch: 6
+version: draft 1, not yet taught
+credit: Curio Class originals, CC BY 4.0.
+teacher_note: Point to drawing, labels, feature, comparison and, only at 5 and 6, counts. Cover the last cue for others.
+---
+# My page
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:6.1in;height:auto" viewBox="0 0 528 180" role="img" aria-label="Separate cards"><g stroke="#173247" stroke-width="2" fill="white" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) rotate(0) scale(1)"><rect x="2" y="2" width="172" height="86" fill="white"/><g transform="translate(88.0 45.0) rotate(0) scale(1)"><path d="M-27 24L-23 8L13 -28L25 -16L-11 20ZM-23 8L-11 20M-27 24H30" fill="#c2e7ed"/></g></g><g transform="translate(176 0) rotate(0) scale(1)"><rect x="2" y="2" width="172" height="86" fill="white"/><g transform="translate(88.0 45.0) rotate(0) scale(1)"><rect x="-36" y="-14" width="72" height="28" fill="white"/><path d="M-27 0H27" fill="none"/></g></g><g transform="translate(352 0) rotate(0) scale(1)"><rect x="2" y="2" width="172" height="86" fill="white"/><g transform="translate(88.0 45.0) rotate(0) scale(1)"><path d="M-29 24V-24H28" fill="none"/><circle cx="-29" cy="-24" r="6" fill="#173247"/></g></g><g transform="translate(0 90) rotate(0) scale(1)"><rect x="2" y="2" width="172" height="86" fill="white"/><g transform="translate(88.0 45.0) rotate(0) scale(1)"><g transform="translate(-38 -15) rotate(0) scale(0.46)"><circle cx="0" cy="0" r="20" fill="white"/></g><g transform="translate(-13 -15) rotate(0) scale(0.46)"><circle cx="0" cy="0" r="20" fill="white"/></g><g transform="translate(12 -15) rotate(0) scale(0.46)"><circle cx="0" cy="0" r="20" fill="white"/></g><g transform="translate(37 -15) rotate(0) scale(0.46)"><circle cx="0" cy="0" r="20" fill="white"/></g><g transform="translate(-38 15) rotate(0) scale(0.46)"><circle cx="0" cy="0" r="20" fill="white"/></g><g transform="translate(-13 15) rotate(0) scale(0.46)"><circle cx="0" cy="0" r="20" fill="white"/></g><g transform="translate(12 15) rotate(0) scale(0.46)"><circle cx="0" cy="0" r="20" fill="white"/></g></g></g><g transform="translate(176 90) rotate(0) scale(1)"><rect x="2" y="2" width="172" height="86" fill="white"/><g transform="translate(88.0 45.0) rotate(0) scale(1)"><text x="0" y="8" text-anchor="middle" font-size="24" font-family="sans-serif" stroke="none" fill="#173247">1  2  ...</text></g></g></g></svg></div>
