@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:health-grades-k-to-2:2,docs/courses/health-grades-k-to-2/s02.md,5b5be88159a6fa29,2026-12-16,docs/reviews/health-grades-k-to-2/stamp-read-health-grades-k-to-2-delta-u02-regreen-2026-12-16-final.md,Claude final read,pass,delta,docs/courses/health-grades-k-to-2/s02.md@9f1ea9fa859f457f,ss:health-grades-k-to-2=data/plans/health-grades-k-to-2/days.csv@018e69c40f3f6f16; docs/courses/health-grades-k-to-2/scope-and-sequence.md@459c98eac7401898,,final
