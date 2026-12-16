@@ -32,9 +32,9 @@ clock picture,6,6,section folder,room,Show after first minute.,no
 retry slip,6,6,section folder,student,One assigned master only. Shield each response.,no
 finding kit,7,7 8 9 10 11 12,Unit 2 folder,student,"Scraps, crayons, privacy folders and private record. Clear paths. Discard checklist on day 12.",no
 wonder board,7,7 10,Unit 2 folder,room,Reuse unsigned questions from Unit 1.,no
-cycle pictures,10,10,Unit 2 folder,student,Use cycle.md and model.md from section 1.1. Supply both prompts if new.,no
+cycle pictures,10,10,Unit 2 folder,student,Use courses/library-and-research-skills-grade-1/u01-1/cycle.md and model.md. Supply both prompts if new.,no
 root drawing,10,10 12,Unit 2 folder,student,Save with first marks for revision only.,no
-sunflower sort,12,12,Unit 2 folder,student,Use party.md and height.md from section 1.1. Keep titles covered for sorting.,no
+sunflower sort,12,12,Unit 2 folder,student,Use courses/library-and-research-skills-grade-1/u01-1/party.md and height.md. Keep titles covered for sorting.,no
 blank slip,11,11 12,Unit 2 folder,student,Fold after private recall. Store with first marks.,no
 swap note,9,9 10 11,Unit 2 folder,room,Complete before display or print.,no
 tree guide,7,7,Unit 2 folder,student,Stack the pages behind the title. Keep the water leaf separate and shut.,no
@@ -65,3 +65,5 @@ glider list,12,12,Unit 2 folder,student,Separate copies for bookmarks and flaps.
 flaps,12,12,Unit 2 folder,student,Cut and hinge the top edges to scrap for the page turn.,no
 wing,12,12,Unit 2 folder,student,Show separately for the picture turn.,no
 club,12,12,Unit 2 folder,student,Use two scraps to shield choices.,no
+private record,7,7 8 9 10 11 12,Unit 2 folder,room,Use record.md in the finding kit. Copy only class counts before discarding on day 12.,no
+crayons,7,7,Unit 2 folder,student,Pack in the finding kit for the root sketch.,no

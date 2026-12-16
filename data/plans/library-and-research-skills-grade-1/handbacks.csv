@@ -25,4 +25,3 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E3a,Screen,5,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
 11,12,s02-E3b,Screen,0,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
 11,12,s02-E4,Screen,0,E,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
-12,16,s02-X12a s02-X12b s02-X12c s02-X12d s02-X12e,On your own: Job repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
