@@ -131,7 +131,9 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    left (above) once the math lane lands unit 8; the ELA R2 reads (grade 4 units 1 and 2, lane PR #1652); ELA grade 5
    Skills content. Known lane leftovers: SEL's 8 unit plans and section 3.2 to re-green; PE unit plans 2 to 4 day
    tables stale against days.csv (`plan.py tables`); the library lane's wait on a failed key draw (grade 1 job 021).
-   Lane recipes and briefs: the project's shared files, curriculum/retrofit-reads/README.md.
+   The ELD lane committed 22 unfinished `.md.tmp` read reports under docs/reviews/english-language-development-grades-k-to-2/:
+   finish or remove them with the ELD lane's next run. Lane recipes and briefs: the project's shared files,
+   curriculum/retrofit-reads/README.md.
 2. **Owner calls waiting:** re-sign the retrofitted science K to 3 days; the R2 go for math and ELA once their first
    lane units are read; PE and health check-note wording (the kit's three-mark scale against the frames' "met,
    partly, not yet": recommendation, switch the frames to the kit wording in one pass); the grade 2 teacher's second
