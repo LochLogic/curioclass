@@ -37,3 +37,5 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s02-E9b,repair,0,I,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
 11,13,stamp response,assessment,0,,Immediate written feedback after private explanation. Allow independent arrow revision before scoring on day 13.
 12,13,hop response,assessment,0,,Immediate written feedback after private explanation. Allow independent arrow revision before scoring on day 13.
+9,10,s02-P9-2,own,0,,Cut the two test stories apart. Enclose each with the same child’s exit feedback for the five-minute replay.
+10,11,s02-P10-2,own,0,,Cut the two test stories apart. Enclose each with the same child’s exit feedback for the five-minute replay.

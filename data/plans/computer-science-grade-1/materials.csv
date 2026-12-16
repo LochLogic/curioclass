@@ -1,18 +1,18 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6,private folder,student,Supply scrap for sketches.,no
+pencil,1,1 2 3 4 5 6 9,private folder,student,Supply scrap for sketches.,no
 record sheet,1,1 2 3 4 5 6,table tray,room,record.md. Private ratings.,no
 family note,1,1,private folder,student,family.md. Send home.,no
 waiting device,1,1 2,table tray,room,anchor.md. Retire after headphones.,no
 story cards,1,1 2 3 6,private folder,student,stories.md. Save order face down.,no
-rule strip,1,1 2 3 6,private folder,student,rules.md. Hide before solo work.,no
-turn counters,1,1 2 6,private folder,student,turns.md. Large precut pieces.,no
+rule strip,1,1 2 3 6 10,private folder,student,rules.md. Hide before solo work.,no
+turn counters,1,1 2 6 10,private folder,student,turns.md. Large precut pieces.,no
 part cards,2,2 3 4 6,private folder,student,parts.md. Cover names for recall.,no
 laptop mat,2,2 3 6,private folder,student,laptop.md. Save one arrangement per pair.,no
 access cards,2,2 6,private folder,student,access.md. Compare selectors.,no
 tool pictures,2,2,private folder,student,cook.md.,no
 chalk scene,3,3,table tray,room,chalk.md.,no
 school device,3,3,table tray,pair,Adult stages offline. Paper substitute.,no
-paper screen,3,3 4 6,private folder,student,screen.md. Fold over work.,no
+paper screen,3,3 4 6 9,private folder,student,screen.md. Fold over work.,no
 sort cards,4,4 6,private folder,student,sort.md. Model and solo sets.,no
 login record,4,4,private folder,student,trial.md. First test.,no
 color cards,4,4,private folder,student,color.md.,no
@@ -34,11 +34,11 @@ low blocks,7,7 8 9 10,table tray,pair,"Wide foam brick, cube, thin brick, equal 
 brush slip,7,7 8,private folder,student,brush.md,no
 build cards,8,8 9,private folder,student,build.md,no
 spot slip,8,8 9,private folder,student,spot.md,no
-paper login,9,9,private folder,student,login.md and the paper screen from u01-1/screen.md,no
-test strip,9,9 10,table tray,pair,trial.md. Fresh copy each day.,no
+paper login,9,9,private folder,student,login.md and the paper screen from courses/computer-science-grade-1/u01-1/screen.md,no
+test strip,9,9 10 11,table tray,pair,trial.md. Fresh copy each day.,no
 case slip,9,9 10,private folder,student,case.md and pocket.md,no
 route mat,10,10,table tray,pair,route.md. Keep two tested plans for days 16 and 20.,no
-rule replay,10,10,table tray,room,game.md with u01-1/rules.md and turns.md,no
+rule replay,10,10,table tray,room,game.md with courses/computer-science-grade-1/u01-1/rules.md and turns.md,no
 stage slip,10,10 11,private folder,student,stage.md,no
 guess cards,11,11,table tray,pair,guess.md and folds.md. Give each child a fresh solo fold.,no
 system pictures,11,11,table tray,room,systems.md,no
