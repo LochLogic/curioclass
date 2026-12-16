@@ -8,7 +8,7 @@ Cluster key,3,3 5,folder,student,cluster-key.md,no
 Cluster map,3,3 4 5 7 8 13 15 16 17 20 25 48 59 69,folder,student,map.md,no
 Loose job postings,3,3,folder,student,postings.md,no
 Plan fragment and goal steps card,4,4,folder,student,fragment.md,no
-Goal steps,4,4 5 12 13 14 15 16 19 28 30 43 56 66 82,folder,student,goals.md,yes 15
+Goal steps,4,4 5 12 13 14 15 16 19 28 30 43 56 66 82 85,folder,student,goals.md,yes 15
 School action cards,5,5,folder,student,matches.md,no
 Source slips,6,6 7 9,folder,student,sources.md,no
 Dated data sheet,6,6 7 8 9 10 11 12 13 14,folder,student,data.md,no
@@ -50,7 +50,7 @@ Units repair,16,16,folder,student,repair-units.md,no
 Choice repair,16,16,folder,student,repair-choice.md,no
 Evidence repair,16,16,folder,student,repair-evidence.md,no
 private folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 48 59,folder,student,,no
-scrap paper,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,folder,student,,no
+scrap paper,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 89 94,folder,student,,no
 shared display,3,3 7 15,front,room,Paper copies available.,no
 offline spreadsheet,10,10,station,room,Use paper rows if unavailable.,no
 readiness check,1,1 2,folder,student,readiness.md,no

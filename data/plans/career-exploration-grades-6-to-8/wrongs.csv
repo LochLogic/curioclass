@@ -339,3 +339,8 @@ s07-P5,"For how I split the task, I always arrive early.",,,O,The answer misses 
 s07-D1,$54240,54240,54240,P,"$10,560 a year (10560)."
 s07-D2,7,7,7,Q,107 jobs.
 s07-D3,$81390,81390,81390,R,No individual salary can be determined. Accept unknown.
+s07-P85-1,Copy every old line without checking.,,,E,A route feature the old map leaves uncertain.
+s07-P87-1,I will use the top result.,,,L,A heading and a reason tied to the proposed use.
+s07-P89-1,I found the job name.,,,L,Identify a measure heading that matches the selected figure.
+s07-P91-1,The national job forecast.,,,A,Identify the assigned report or request counts on the branch sheet.
+s07-P92-1,I will just copy it over.,,,F,Name a specific improvement to the decision or its evidence prompted by feedback.
