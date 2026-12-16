@@ -2,8 +2,8 @@
 
 Where the work stands and what to do next, as of 2026-12-16 (every frame and scope green; unit plans green in every
 active subject but the newest Arts and Music grades; every written core day retrofitted to the lesson day engines
-(kit 20); the Codex lanes stopped on 2026-12-15 except the math lane, which finishes math grade 1 unit 8 down to 1
-percent of the pool). A new session starts at "How to start" below. The reasons behind
+(kit 20); every Codex lane closed on 2026-12-16 at 11:20 MST with 1 percent of the pool left; math grade 1 unit 8
+written by the math lane). A new session starts at "How to start" below. The reasons behind
 decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so.
@@ -60,10 +60,15 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   2026-12-15 with about 2 percent of the pool left; the math lane was to write math grade 1 unit 8 down to a 1 percent
   floor. It wrote unit 8's section plans (PR #1668) and then stopped at its DATA job (`math-grade-1:054:stopped`:
   the job would not change existing unit 8 rows). The lead marked it done on 2026-12-16 at 06:52 MST (unit 8's
-  data already existed from PR #1322) and restarted the lane: DAY 8.1 to 8.3 (job 055) and the keys run down to the
-  1 percent floor. For unit 8's reads: days 158 and 159 have 21 solo minutes, not 25; day 160 has a 5-minute exit,
+  data already existed from PR #1322) and restarted the lane: DAY 8.1 to 8.3 (job 055) and the unit 8 key (job 057) merged in PR #1673;
+  the lane then soft-stopped at 1 percent before 062 (course check key, unit C) and 064 (retool close). On
+  2026-12-16 at 11:20 MST, on Lemay's word, every lane task (40 Curio* tasks, math too) was disabled, runners killed,
+  the old `_work\lanes\sd-*-old` worktrees removed (untracked files and old job logs saved in
+  `_scratch\lanes-old-saved-20261216\`), and each lane's last job and wait written to
+  `_scratch\sd-lanes\END-STATE-20261216.md` on the PC. Pool resets 2026-12-21 19:19 MST; PC user env
+  CURIO_SOFT_FLOOR=1. For unit 8's reads: days 158 and 159 have 21 solo minutes, not 25; day 160 has a 5-minute exit,
   not the planned 15-minute exit and response; retrieval is blank on 159 and 160; E151 reuses day 2's dot case.
-  Runner gap: after the lead clears a `:stopped` wait the lane exits instead of going on (restart it). The other 38 lane tasks are disabled with their setups saved; they restart only
+  Runner gap: after the lead clears a `:stopped` wait the lane exits instead of going on (restart it). All 40 lane tasks are disabled with their setups saved; they restart only
   on purpose (COURSE-RUN.md, "The lanes"). Their open lane pull requests (#1410, #1415, #1423, #1435, #1531, #1566,
   #1580, #1581, #1652) hold work that still fails the gate or the chain lock: each is finished and merged, or
   closed, when its lane runs again. The next pool opens 2026-12-21 at 19:19 MST. Cost per piece:
@@ -91,7 +96,8 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   days.csv and items.csv data fixes and the older unit plan minute tables (PR #1670 reports), and the picture art (manifest data/art/science-kindergarten/manifest.csv, 369 pictures; none on main
   yet). **Science grade 2:** three drawn cards for a blind read (issue #353, `outside-ok`).
 - **Math grade 1** (PR #1322, 2026-12-16): days 1 to 150 on main in the kit 20 day form, written and partly read by
-  Claude; the math lane wrote unit 8's section plans and owes its days (151 to 160) and the keys. Not yet final-read: sections 6.5 and 7.1
+  Claude; the math lane wrote unit 8 (sections, days 151 to 160, unit 8 key; PRs #1668, #1673); the course check key (062) and
+  retool close (064) are still queued. Not yet final-read: sections 6.5 and 7.1
   to 7.4, days 147 to 150; key reads pass for unit 1 only (units 2 to 4 fixed, waiting for a blind reread).
 - **Math grade 2 unit 1** (draft PR #1324): 19 days in the day shape, written for a grade 2 teacher's review (the
   review that started the day shape, 2026-12-13). Her second look waits on the owner; then a fix pass, the key loop
