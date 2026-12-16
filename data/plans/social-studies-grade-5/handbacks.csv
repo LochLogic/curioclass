@@ -362,3 +362,49 @@ from_day,to_day,what,where,minutes,error,note
 118,119,s08-P118,Return,0,,Return with the private cue. Share the existing priority block.
 119,120,s08-P119,Return,0,,Return with the private cue. Share the existing priority block.
 120,121,s08-P120,Return,0,,Return with the private cue. Share the existing priority block.
+127,128,s09-X127,Return,10,,One private cue in the shared priority block. Retain other gaps.
+128,129,s09-X128,Return,10,,One private cue in the shared priority block. Retain other gaps.
+129,130,s09-X129,Return,10,,One private cue in the shared priority block. Retain other gaps.
+130,131,s09-X130,Return,10,,One private cue in the shared priority block. Retain other gaps.
+131,132,s09-X131,Return,10,,One private cue in the shared priority block. Retain other gaps.
+132,133,s09-X132,Return,10,,One private cue in the shared priority block. Retain other gaps.
+133,134,s09-X133,Return,10,,One private cue in the shared priority block. Retain other gaps.
+134,135,s09-X134,Return,10,,One private cue in the shared priority block. Retain other gaps.
+135,136,s09-X135,Return,10,,One private cue in the shared priority block. Retain other gaps.
+136,137,s09-X136,Return,10,,One private cue in the shared priority block. Retain other gaps.
+137,138,s09-X137,Return,10,,One private cue in the shared priority block. Retain other gaps.
+138,139,s09-X138S,Return,10,,One private cue in the shared priority block. Retain other gaps.
+139,140,s09-X139,Return,10,,One private cue in the shared priority block. Retain other gaps.
+140,142,s09-X140,Groups,5,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q1,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q2,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q3,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q4,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q5,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q6,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+142,143,s09-R142AL,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142B,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142C,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142K,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142D,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142J,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142H,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142EI,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142FM,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142G,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142N,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-X142,Directions,0,,Private folder at distribution. No repair inside the course check.
+127,128,s09-P127,Return,0,,One private cue in the shared priority block. Retain other gaps.
+128,129,s09-P128,Return,0,,One private cue in the shared priority block. Retain other gaps.
+129,130,s09-P129,Return,0,,One private cue in the shared priority block. Retain other gaps.
+130,131,s09-P130,Return,0,,One private cue in the shared priority block. Retain other gaps.
+131,132,s09-P131,Return,0,,One private cue in the shared priority block. Retain other gaps.
+132,133,s09-P132,Return,0,,One private cue in the shared priority block. Retain other gaps.
+133,134,s09-P133,Return,0,,One private cue in the shared priority block. Retain other gaps.
+134,135,s09-P134,Return,0,,One private cue in the shared priority block. Retain other gaps.
+135,136,s09-P135,Return,0,,One private cue in the shared priority block. Retain other gaps.
+136,137,s09-P136,Return,0,,One private cue in the shared priority block. Retain other gaps.
+137,138,s09-P137,Return,0,,One private cue in the shared priority block. Retain other gaps.
+138,139,s09-P138,Return,0,,One private cue in the shared priority block. Retain other gaps.
+139,140,s09-P139,Return,0,,One private cue in the shared priority block. Retain other gaps.
+140,142,s09-P140,Groups,0,,One private cue in the shared priority block. Retain other gaps.
