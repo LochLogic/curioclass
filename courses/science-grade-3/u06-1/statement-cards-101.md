@@ -8,7 +8,7 @@ credit: ours
 
 # Statement cards (day 101)
 
-Invented for practice. Show one finger for the first choice and two for the second. the record shows it, or it goes beyond the record. Use a table of 10 spring rows for the town of Dunmere: Tuesday windy, Wednesday calm, six more windy and two more calm.
+Invented for practice. Show one finger for the first choice and two for the second: the record shows it, or it goes beyond the record. Use a table of 10 spring rows for the town of Dunmere: Tuesday windy, Wednesday calm, six more windy and two more calm.
 
 ## The cards
 
