@@ -23,7 +23,7 @@ Check the assigned column only. Compare counts in the original row. Accept any t
 | Judicial Systems | room and language help | room and hours |
 | Military & National Security | time commitment and relocation | training benefit and relocation |
 | Public Safety | access and host | access and time |
-| Town directories | desk and floor | hours and floor |
+| Local, State & Federal Services (swap), town directories | desk and floor | hours and floor |
 | Air & Space Transportation | gate and destination | departure and destination |
 | Ground & Rail Transportation | platform and time | platform and stop |
 | Maintenance & Repair | part code and technician role | service date and technician role |

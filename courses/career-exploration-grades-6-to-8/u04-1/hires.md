@@ -30,4 +30,11 @@ Bureau of Labor Statistics, 2021 annual analysis.
 
 Mark the measure and periods. Change ___
 
+**US auto factories, 2020**  
+Many plants closed in March and April. In late spring, production restarted and auto sales rose sharply. Jobs in auto and parts factories began to recover.  
+Source: Bureau of Labor Statistics, Monthly Labor Review, 2021, manufacturing section.
+
+How might these events have affected hiring at auto factories? Use a dated detail. ___
+
+**Invented example**  
 Imagine orders rose sharply. Draw arrows through shifts to hiring. Label any possible link. What do the figures leave unexplained? ___

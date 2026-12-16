@@ -31,10 +31,20 @@ Design links: use the action in each proposal. Job training needs graduation, ap
 
 ## Separate day 45 checks
 
-Data: US only, 15 seconds, 26 feet, twice the fuel, $48.
+Data. Area 3 × 3 = 9 square feet. Place gives a US median and no local guarantee. Pace 15 seconds, stock 26 feet, fuel twice as much, fee $48.
 
-Choices: use the width finding. Free lessons save fees but give less individual time. Adding them can open a cheaper path.
+Choices. Entry requires geometry. Inspection fails because one dot is missed. Free lessons save fees but give less individual time. Adding them can open a cheaper path.
 
 Records: restore the mark, test ink against readability, report actual timing and adjust the next start. Dates let both teams trace entries.
 
 Routes: Purchasing & Warehousing. A longer road can protect study time despite added travel.
+
+## Day 45 independent checks, teacher only
+
+Data. Area 4 × 4 = 16 square feet. No town pay follows from the national median. Pace 14 seconds, stock 32 feet, fuel half as much, fee $54.
+
+Choices. The trainee needs a high school diploma. The new fold passes both marks. Free practice saves fees but can mean less individual help than tutoring. Accept a supported change of choice.
+
+Records. Restore the date, compare visibility after the ink change with the tray change and adjust the next start from the actual retry. Units keep measurements comparable and prevent ordering the wrong quantity.
+
+Routes. Purchasing & Warehousing. Weigh less rehearsal noise against the extra mile.

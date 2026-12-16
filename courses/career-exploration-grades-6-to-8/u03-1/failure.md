@@ -17,7 +17,7 @@ Bin move ___ Remaining problem ___ Where does work wait? ___
 
 Predict effects. Align both marks on one guide ___ Bring the packing tray nearer ___
 
-Choice and reason ___ My comparison rule ___
+Choice and reason ___ My comparison rule ___ Next run, check ___
 
 | Source | Before | After |
 |---|---|---|

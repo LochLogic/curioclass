@@ -237,7 +237,7 @@ Teo’s message,83,83,private folder,student,courses/career-exploration-grades-6
 Nursing row,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/row.md,no
 Training voice,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/voice.md,no
 National outlook,84,84,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/growth.md,no
-Marking amounts,83,83,teacher file,room,courses/career-exploration-grades-6-to-8/u06-1/amounts.md,no
+Marking amounts,83,83,teacher file,room,courses/career-exploration-grades-6-to-8/u06-1/key-amounts.md,no
 Cluster map and job cards,69,69 70 72 73 76 79 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/map.md,no
 Education,69,69 70 71 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/education.md,no
 Healthcare & Human Services,72,72 73 74 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/health.md,no
@@ -302,9 +302,9 @@ Two models,90,90,teacher file,room,Cover both.,no
 Interviewer cards,90,90 92,private folder,student,Repeat original question.,no
 Interview request and answer,90,90 91 92 93,private folder,student,Retain verified answer records and email drafts.,yes 93
 Field piece,91,91 92 93,private folder,student,"Decision, written cue and revision.",yes 93
-Field keys,91,91 92 93,teacher file,room,Use matching teacher table.,no
+Field keys,91,91 92 93,teacher file,room,"Teacher only. Use the assigned column in key-field1.md, key-field2.md, key-field3.md or key-field4.md.",no
 Data marking slip,93,93,private folder,student,Separate slip.,no
-Data key,93,93,teacher file,room,After responses close.,no
+Data key,93,93,teacher file,room,Teacher only. Use key-data.md after responses close.,no
 Clean assessment inserts,93,93,private folder,student,Job title and unused real extracts. Panel on student page only.,no
 Four repair groups,94,94,private folder,student,Parallel retries.,no
 Plan revision sheet,94,94,private folder,student,Fold with original.,no

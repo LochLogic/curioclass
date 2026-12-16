@@ -265,7 +265,7 @@ from_day,to_day,what,where,minutes,error,note
 81,82,Private plan slip,Warm-up,0,,Read together with the written field cue in its one minute.
 71,82,Two learner slips,Warm-up,0,,Read with lesson feedback.
 84,85,s06-X84,On your own,1,,Return one private cue at the start of independent work.
-85,86,s07-X85,Warm-up,5,F,"Contrast, fresh retry and recheck. Folded path returns on 88."
+85,86,s07-X85,Warm-up,5,F,"Check both steps against the folded goal heading. Contrast, fresh retry and recheck. Folded path returns on 88."
 86,87,s07-X86,Warm-up,5,G,"Contrast, fresh retry and recheck. Folded path returns on 92."
 87,88,s07-X87,Warm-up,5,K,"Contrast, fresh retry and recheck."
 88,89,s07-X88,On your own,5,J,"Contrast, fresh retry and recheck. Pause for desk visit."

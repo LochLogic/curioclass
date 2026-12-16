@@ -1,5 +1,5 @@
 ---
-piece: blank
+piece: story
 course: career-exploration-grades-6-to-8
 unit: 7.1
 stretch: 7

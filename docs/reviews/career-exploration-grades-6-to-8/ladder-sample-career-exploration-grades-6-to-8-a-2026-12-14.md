@@ -91,3 +91,60 @@ The section requires E45 to flag the learner's own revision. A universally unsee
 | 65 | 0 | 1 | 0 |
 | 85 | 1 | 3 | 0 |
 | **All** | **3** | **7** | **0** |
+
+
+## Fixes applied (2026-12-14)
+
+- Day 45 FIRM, applied. The gap between d043.md and d045.md contradicted u03-1.md, Day 44, and the Unseen assessment packet row. Added d044.md with 1 to 9, linked scoring notices, closed revised submissions 10 and 11, private marks, home use and a separate feedback strip. Return with E43.
+- Day 45 FIRM, applied. The repair and retry at repair.md lines 18 to 39 lacked matching inputs for d045.md lines 34 to 44. Route a confirmed 2a miss to Area. Use one matched row for scale, dated US coverage, entry or inspection, with separate checks in keys.md. A 3-foot side gives 9 square feet and a 4-foot side gives 16.
+- Day 85 FIRM, applied. At d085.md line 55 the closed plan hid the reference for s07-X85. Copy the second goal alone before closing the plan. Collect both feasible actions with the private heading in both rooms. The same goal and scoring rule stand.
+- Day 23 SOFT, applied. In d023.md lines 40 to 50, each learner records the settlement, actual sales, stock and prevention during reconciliation. The repair ends with verification and both writing blocks remain.
+- Day 4 SOFT, left. The five-line fragment still lacks explicit route and goal labels. This needs a change to the separate model and lesson outside the files under repair.
+- Day 4 SOFT, left. Integrating the two map headings into the first two goal rows needs a change to the separate Day 4 routine.
+- Day 85 SOFT, applied. Together now uses the final line on Ren’s sheet for a written cause. Partners underline the evidence. The private plan stays closed during sharing.
+- Day 65 SOFT, left. The shortened comparison still needs a second worker on the width strip and matching directions on Day 65. Neither file was under repair.
+- Day 85 SOFT, left. The separate bilingual family piece still needs the unit topic and optional trusted-adult question from s07 field 9. Its swap and adult-student choices remain in place.
+- Day 85 SOFT, applied. Restored possessives, speech and support quotes, the home question and the multiplication sign in d085.md.
+
+### Key-line results
+
+The initial case-insensitive scan of 333 Markdown pieces after excluding days and files starting with key- found zero files with `Key:`, `Answer:` or `Right answer`. The final scan covered 332 after moving the Unit 6 marking sheet. Zero literal hits moved or left. The scan includes keys.md. The cluster key in Unit 1 is a blank marker grid.
+
+Separate table checks moved six answer files to teacher keys. In u07-1, guide1.md through guide4.md became key-field1.md through key-field4.md, and datakey.md became key-data.md. In u06-1, amounts.md became key-amounts.md. The like-named Unit 7 amounts sheet remains student practice. Teacher-only notes now take the teacher path in u02-1/observe.md, u02-1/prompts.md, u07-1/access.md and u07-1/safeguards.md.
+
+### Course gate
+
+Before, 30 failing lines, all index-reports orphans. Restored assessment days and connected the actual inserts on Days 15 (7), 29 (7), 67 (5) and 83 (11). Day 44 also needed its assessment but reused existing sheets. Added all five goal maps in days.csv.
+
+After, 5 failing lines, exit 1. All 30 original orphans cleared. All five new lines are index-reports status failures. Each of u01-1/d015.md, u02-1/d029.md, u03-1/d044.md, u05-1/d067.md and u06-1/d083.md now has a day file but no written row in ledger.csv. Only the lead may add those rows in this job. No other course failures remain.
+
+Printday, key preparation and the key page check passed. Student and home HTML contained all 113 end items across Days 15, 29, 44, 67, 83 and 93. No full answer string appeared on the corresponding student pages. Each has two marked sides. Actual printed page counts were unavailable where the gate renderer produced no file. No classroom trial or independent reread was performed.
+
+### For the lead: sweep
+
+- Unit plan, Day 54. Check economic explanations for evidence of conditions in the named period, including unused data sheets.
+- Section plan, Days 91 to 93. Inspect unused blanks for scoring tables without a key prefix. The same routing affected the Day 83 marking amounts. Check exact transcription time in other paired turns.
+- Day generation and kit, Days 15, 29, 44, 67 and 83. Check missing assessment files against form creation dates, post-feedback revisions and actual handbacks. The owner should confirm that the Day 13 evidence rehearsal satisfies P3 while Practice 12 formally opens on Day 14. The criterion has not been reduced.
+
+### Ledger for the lead
+
+Add written assessment entries for the five missing days, including the following reserved cases. No ledger edits were made.
+
+- Day 15 covers the concert, learner note, old hiring sheet, ad and technical writer profile, activity choices, survey and wage cards.
+- Day 29 covers projected employment, weather and meals, button prices, stationery shortages and complaint, desk skills and bicycle ownership.
+- Day 44 covers helper timing, scaled tiles, Pine and Oak, fees, conflicting readings, dispatch, shifts, entry notices and production options.
+- Day 67 covers framing income, pickup sign, industry gap, four learning cases and private learning reflection.
+- Day 83 covers volunteer filing, activity note, lunch replacement, Ash Town, Teo, nursing, Imri, Ren and Jo.
+- Day 13 adds an evidence-selection model and wage table coverage. Day 34 distinguishes guide placements and excludes paperwork from timing. Day 45 adds scale, place, trainee and fold retries. Day 54 adds the 2020 auto recovery to the hiring table note. Day 85 returns the goal heading with the actions.
+
+### For the lead: read again
+
+Versions raised for the following 114 items, including all items scored on the restored or changed check pages. Stems and rubric requirements remain intact.
+
+- Day 15 (24) s01-Q1 v3, s01-Q2 v3, s01-Q3 v3, s01-Q4 v3, s01-Q5 v3, s01-Q6 v3, s01-Q7 v3, s01-Q8 v3, s01-Q9 v3, s01-Q10 v3, s01-Q11 v3, s01-D1 v3, s01-D2 v2, s01-D3 v3, s01-P1a v4, s01-P1b v3, s01-P1c v3, s01-P2a v3, s01-P2b v3, s01-P2c v3, s01-P2d v3, s01-P2e v3, s01-P2f v3, s01-P3 v3.
+- Day 29 (17) s02-Q1a v3, s02-Q1b v3, s02-Q2 v3, s02-Q3a v2, s02-Q3b v3, s02-Q4 v3, s02-Q5 v3, s02-P1a v2, s02-P1b v2, s02-P1c v2, s02-P2a v2, s02-P2b v2, s02-P2c v2, s02-P3 v2, s02-P4a v2, s02-P4b v2, s02-P5 v2.
+- Day 44 (21) s03-Q1 v2, s03-Q2 v2, s03-Q3 v2, s03-Q4 v2, s03-Q5 v2, s03-Q6 v2, s03-Q7 v2, s03-Q8 v2, s03-Q9 v2, s03-Q10 v2, s03-Q11 v2, s03-Q11a v2, s03-Q11b v2, s03-Q11c v2, s03-Q11d v2, s03-Q11e v2, s03-Q1a v2, s03-Q2a v2, s03-Q3a v2, s03-Q8a v2, s03-Q10a v2.
+- Day 67 (17) s05-P1 v2, s05-P2 v2, s05-P3a v2, s05-P3b v2, s05-P4 v2, s05-P5 v2, s05-P6 v2, s05-P7 v2, s05-P8 v2, s05-Q1 v2, s05-Q2 v2, s05-Q3 v2, s05-Q4 v2, s05-Q5 v2, s05-Q6 v2, s05-Q7 v2, s05-Q8 v2.
+- Day 83 (16) s06-Q1 v2, s06-Q2 v2, s06-Q3 v2, s06-Q4 v2, s06-Q5a v2, s06-Q5b v2, s06-Q5c v2, s06-Q6 v2, s06-Q7 v2, s06-Q8 v2, s06-P1 v2, s06-P2 v2, s06-P3 v2, s06-P4 v2, s06-P5 v2, s06-P6 v2.
+- Day 85 (1) s07-X85 v2.
+- Day 93 (18) s07-S1 v2, s07-S2 v2, s07-S3 v2, s07-S4 v2, s07-S5 v2, s07-S6 v2, s07-S7 v2, s07-S8 v2, s07-S9 v2, s07-P1 v2, s07-P2 v2, s07-P3 v2, s07-P4 v2, s07-P5 v2, s07-P6 v2, s07-D1 v2, s07-D2 v2, s07-D3 v2.

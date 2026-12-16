@@ -93,3 +93,62 @@ I checked the real figures against sources.csv and opened the following primary 
 | 75 | 0 | 2 | 0 |
 | 92 | 1 | 2 | 0 |
 | **All** | **4** | **7** | **1** |
+
+
+## Fixes applied (2026-12-14)
+
+- Day 15 FIRM, applied. The gap between d014.md and d016.md contradicted u01-1.md, Day 15, and the assessment packet row. Added d015.md with closed folders, Q1 to Q11, the facing profile, D1 grid, D2 and D3, delayed key, home path and private return on 16. Day 13 now models choosing and explaining useful evidence. Day 14 opens the formal portfolio, returns a written cue and gives time to revise. P3 judges the revised reason against the earlier evidence. See the owner question below.
+- Day 92 FIRM, applied. The four blanks with answers used the student path in lesson.py lines 3246 to 3255. Moved them to key-field1.md through key-field4.md. Updated Days 91 to 93 and the materials record. Added the Local, State & Federal Services swap to the town row. Its two highest counts are desk 8 and floor 6 in A, hours 8 and floor 7 in B.
+- Day 34 FIRM, applied. At d034.md lines 38 and 50 to 52, set the same four-strip timing boundaries before paperwork. Reset the guide for each end unless testing one alignment placement. Both marks remain required. Repair before transfer and compare the matched simulations if a repair distorts queues. Retain actual actions.
+- Day 54 FIRM, applied. The hypothetical order surge in s04 field 10, u04-1.md line 211 and hires.md line 33 lacked evidence for the likely condition in the goal. Added the [2021 manufacturing analysis](https://www.bls.gov/opub/mlr/2021/article/covid-19-ends-longest-employment-expansion-in-ces-history.htm) in L430 and both plans. Use the late spring 2020 auto sales rebound and restarting production to explain likely staffing needs. Keep the invented mechanism separate. A gain of 766,000 annual hires cannot prove a cause. The mining question stays unseen.
+- Day 92 SOFT, applied. The section and d092.md line 52 put pauses and repetition inside 45 seconds. Record about 12 to 18 words exactly, confirm and keep both versions.
+- Day 15 SOFT, applied. Added the neutral coverage note to Day 13’s wage comparison in both teacher and student directions. Use the design row and [May 2025 wage tables](https://www.bls.gov/oes/tables.htm), U1M. Q7 keeps the search decision and guarantee.
+- Day 75 SOFT, left. Changing the two practice slots requires coordinating the separate notebook, account work and Day 75. Keep the nursing row reserved for 5c.
+- Day 15 SOFT, left. Partially completed practice records would require changes to study.md and the Day 7 and 8 routines. The required D1 grid stays.
+- Day 34 SOFT, applied. Keep the blank decision card visible after the supply case. Use dated evidence and consequences and record a next-run check on failure.md.
+- Day 75 SOFT, left. Moving the gap definition and label check into independent work would require opening a separate lesson for a timing change.
+- Day 92 SOFT, applied. Restored quotation marks, home punctuation and multiplication signs on Days 91 and 92.
+- Day 15 TEMPLATE, left. The skeleton uses the opening date of a form for multiple teaching dates and misses the in-class written cue on Day 14. No overnight return was added. The kit belongs to the lead.
+
+### Key-line results
+
+The initial case-insensitive scan of 333 Markdown pieces after excluding days and files starting with key- found zero files with `Key:`, `Answer:` or `Right answer`. The final scan covered 332 after moving the Unit 6 marking sheet. Zero literal hits moved or left. The scan includes keys.md. The cluster key in Unit 1 is a blank marker grid.
+
+Separate table checks moved six answer files to teacher keys. In u07-1, guide1.md through guide4.md became key-field1.md through key-field4.md, and datakey.md became key-data.md. In u06-1, amounts.md became key-amounts.md. The like-named Unit 7 amounts sheet remains student practice. Teacher-only notes now take the teacher path in u02-1/observe.md, u02-1/prompts.md, u07-1/access.md and u07-1/safeguards.md.
+
+### Course gate
+
+Before, 30 failing lines, all index-reports orphans. Restored assessment days and connected the actual inserts on Days 15 (7), 29 (7), 67 (5) and 83 (11). Day 44 also needed its assessment but reused existing sheets. Added all five goal maps in days.csv.
+
+After, 5 failing lines, exit 1. All 30 original orphans cleared. All five new lines are index-reports status failures. Each of u01-1/d015.md, u02-1/d029.md, u03-1/d044.md, u05-1/d067.md and u06-1/d083.md now has a day file but no written row in ledger.csv. Only the lead may add those rows in this job. No other course failures remain.
+
+Printday, key preparation and the key page check passed. Student and home HTML contained all 113 end items across Days 15, 29, 44, 67, 83 and 93. No full answer string appeared on the corresponding student pages. Each has two marked sides. Actual printed page counts were unavailable where the gate renderer produced no file. No classroom trial or independent reread was performed.
+
+### For the lead: sweep
+
+- Unit plan, Day 54. Check economic explanations for evidence of conditions in the named period, including unused data sheets.
+- Section plan, Days 91 to 93. Inspect unused blanks for scoring tables without a key prefix. The same routing affected the Day 83 marking amounts. Check exact transcription time in other paired turns.
+- Day generation and kit, Days 15, 29, 44, 67 and 83. Check missing assessment files against form creation dates, post-feedback revisions and actual handbacks. The owner should confirm that the Day 13 evidence rehearsal satisfies P3 while Practice 12 formally opens on Day 14. The criterion has not been reduced.
+
+### Ledger for the lead
+
+Add written assessment entries for the five missing days, including the following reserved cases. No ledger edits were made.
+
+- Day 15 covers the concert, learner note, old hiring sheet, ad and technical writer profile, activity choices, survey and wage cards.
+- Day 29 covers projected employment, weather and meals, button prices, stationery shortages and complaint, desk skills and bicycle ownership.
+- Day 44 covers helper timing, scaled tiles, Pine and Oak, fees, conflicting readings, dispatch, shifts, entry notices and production options.
+- Day 67 covers framing income, pickup sign, industry gap, four learning cases and private learning reflection.
+- Day 83 covers volunteer filing, activity note, lunch replacement, Ash Town, Teo, nursing, Imri, Ren and Jo.
+- Day 13 adds an evidence-selection model and wage table coverage. Day 34 distinguishes guide placements and excludes paperwork from timing. Day 45 adds scale, place, trainee and fold retries. Day 54 adds the 2020 auto recovery to the hiring table note. Day 85 returns the goal heading with the actions.
+
+### For the lead: read again
+
+Versions raised for the following 114 items, including all items scored on the restored or changed check pages. Stems and rubric requirements remain intact.
+
+- Day 15 (24) s01-Q1 v3, s01-Q2 v3, s01-Q3 v3, s01-Q4 v3, s01-Q5 v3, s01-Q6 v3, s01-Q7 v3, s01-Q8 v3, s01-Q9 v3, s01-Q10 v3, s01-Q11 v3, s01-D1 v3, s01-D2 v2, s01-D3 v3, s01-P1a v4, s01-P1b v3, s01-P1c v3, s01-P2a v3, s01-P2b v3, s01-P2c v3, s01-P2d v3, s01-P2e v3, s01-P2f v3, s01-P3 v3.
+- Day 29 (17) s02-Q1a v3, s02-Q1b v3, s02-Q2 v3, s02-Q3a v2, s02-Q3b v3, s02-Q4 v3, s02-Q5 v3, s02-P1a v2, s02-P1b v2, s02-P1c v2, s02-P2a v2, s02-P2b v2, s02-P2c v2, s02-P3 v2, s02-P4a v2, s02-P4b v2, s02-P5 v2.
+- Day 44 (21) s03-Q1 v2, s03-Q2 v2, s03-Q3 v2, s03-Q4 v2, s03-Q5 v2, s03-Q6 v2, s03-Q7 v2, s03-Q8 v2, s03-Q9 v2, s03-Q10 v2, s03-Q11 v2, s03-Q11a v2, s03-Q11b v2, s03-Q11c v2, s03-Q11d v2, s03-Q11e v2, s03-Q1a v2, s03-Q2a v2, s03-Q3a v2, s03-Q8a v2, s03-Q10a v2.
+- Day 67 (17) s05-P1 v2, s05-P2 v2, s05-P3a v2, s05-P3b v2, s05-P4 v2, s05-P5 v2, s05-P6 v2, s05-P7 v2, s05-P8 v2, s05-Q1 v2, s05-Q2 v2, s05-Q3 v2, s05-Q4 v2, s05-Q5 v2, s05-Q6 v2, s05-Q7 v2, s05-Q8 v2.
+- Day 83 (16) s06-Q1 v2, s06-Q2 v2, s06-Q3 v2, s06-Q4 v2, s06-Q5a v2, s06-Q5b v2, s06-Q5c v2, s06-Q6 v2, s06-Q7 v2, s06-Q8 v2, s06-P1 v2, s06-P2 v2, s06-P3 v2, s06-P4 v2, s06-P5 v2, s06-P6 v2.
+- Day 85 (1) s07-X85 v2.
+- Day 93 (18) s07-S1 v2, s07-S2 v2, s07-S3 v2, s07-S4 v2, s07-S5 v2, s07-S6 v2, s07-S7 v2, s07-S8 v2, s07-S9 v2, s07-P1 v2, s07-P2 v2, s07-P3 v2, s07-P4 v2, s07-P5 v2, s07-P6 v2, s07-D1 v2, s07-D2 v2, s07-D3 v2.
