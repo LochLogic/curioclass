@@ -979,3 +979,64 @@ sC-C146,The room stayed the same.,,,x,Match the same feature across dates.
 sC-D146,The offer proves everyone attended.,,,x,Separate the offer from evidence of who actually fit.
 sC-R146a,Stop talking once most agree.,,,G,Silencing dissent calls for the first readiness repair.
 sC-R146b,Ari is lazy for disagreeing.,,,H,A character judgment in place of an experience calls for the second repair.
+s10-X147,Only my grade matters.,,,A,Diagnose only this misconception.
+s10-X147,Only the named organizer contributed.,,,N,Diagnose only this misconception.
+s10-X148,How many people signed?,,,K,Diagnose only this misconception.
+s10-X148,Only a new law counts.,,,B,Diagnose only this misconception.
+s10-X149,The date is a meaning.,,,Q,Diagnose only this misconception.
+s10-X149,There is only one possible meaning.,,,B,Diagnose only this misconception.
+s10-X150,Anything with a matching title.,,,C,Diagnose only this misconception.
+s10-X151,The archive issued it.,,,M,Diagnose only this misconception.
+s10-X151,The instructions reveal all private beliefs.,,,D,Diagnose only this misconception.
+s10-X152,Four pages give four works.,,,L,Diagnose only this misconception.
+s10-X153,The job evidence changes nothing. Only schooling mattered.,,,S,Diagnose only this misconception.
+s10-X153,Roosevelt issued an order. Eisenhower did too.,,,F,Diagnose only this misconception.
+s10-X154,I agree so the evidence works.,,,O,Diagnose only this misconception.
+s10-X155,The group guarantees water forever.,,,I,Diagnose only this misconception.
+s10-X156,Clearer means everyone benefits.,,,I,Diagnose only this misconception.
+s10-X156,Most votes allow ignoring concerns.,,,G,Diagnose only this misconception.
+s10-X156,The concerned child is bad.,,,H,Diagnose only this misconception.
+s10-X157,Announcing proves completion.,,,J,Diagnose only this misconception.
+s10-X158,Doing the action proves lasting success.,,,P,Diagnose only this misconception.
+s10-P1,One judge did everything.,,,N,Diagnose only this misconception.
+s10-P1,Everyone gained access immediately.,,,T,Diagnose only this misconception.
+s10-P2,Only my interest matters.,,,A,Diagnose only this misconception.
+s10-P3,Any meaning I like works.,,,R,Diagnose only this misconception.
+s10-P3,A date is a meaning.,,,Q,Diagnose only this misconception.
+s10-P4,Dates replace meanings.,,,Q,Diagnose only this misconception.
+s10-P4,Each idea has only one meaning.,,,B,Diagnose only this misconception.
+s10-P5,The judge’s favorite color explains the gain.,,,K,Diagnose only this misconception.
+s10-P6,Titles alone prove relevance.,,,C,Diagnose only this misconception.
+s10-P7,The archive made the opinion.,,,M,Diagnose only this misconception.
+s10-P7,Every source answers everything.,,,D,Diagnose only this misconception.
+s10-P8,Three pages of one opinion are three works.,,,L,Diagnose only this misconception.
+s10-P9,Evidence cannot change my guess.,,,S,Diagnose only this misconception.
+s10-P10,There were families and a court. Rights matter.,,,F,Diagnose only this misconception.
+s10-P11,Nice handwriting. I agree.,,,O,Diagnose only this misconception.
+s10-P12,One approach guarantees success everywhere.,,,I,Diagnose only this misconception.
+s10-P13,The majority can silence others.,,,G,Diagnose only this misconception.
+s10-P13,Our plan proves we acted.,,,J,Diagnose only this misconception.
+s10-P13,Completion proves effectiveness.,,,P,Diagnose only this misconception.
+s10-U,The library spoke.,,,M,Diagnose only this misconception.
+s10-U,Everyone agreed because he appealed to them.,,,D,Diagnose only this misconception.
+s10-R160A,Only grades matter.,,,A,Diagnose only this misconception.
+s10-R160N,Organizers alone helped.,,,N,Diagnose only this misconception.
+s10-R160BQR,A date is a meaning.,,,Q,Diagnose only this misconception.
+s10-R160BQR,Only singing can count.,,,B,Diagnose only this misconception.
+s10-R160BQR,Whatever I like counts.,,,R,Diagnose only this misconception.
+s10-R160K,When was the builder born?,,,K,Diagnose only this misconception.
+s10-R160C,Any matching title.,,,C,Diagnose only this misconception.
+s10-R160D,It is trustworthy so it tells everything.,,,D,Diagnose only this misconception.
+s10-R160M,The office.,,,M,Diagnose only this misconception.
+s10-R160L,Two works.,,,L,Diagnose only this misconception.
+s10-R160ETFS,The promise proves access.,,,E,Diagnose only this misconception.
+s10-R160ETFS,Everyone entered immediately.,,,T,Diagnose only this misconception.
+s10-R160ETFS,There was a rule and a log.,,,F,Diagnose only this misconception.
+s10-R160ETFS,I refuse to reconsider anything.,,,S,Diagnose only this misconception.
+s10-R160O,Great claim.,,,O,Diagnose only this misconception.
+s10-R160GHI,Most agree so stop listening.,,,G,Diagnose only this misconception.
+s10-R160GHI,Anyone worried is bad.,,,H,Diagnose only this misconception.
+s10-R160GHI,Quiet is guaranteed.,,,I,Diagnose only this misconception.
+s10-R160J,Planning proves completion.,,,J,Diagnose only this misconception.
+s10-R160P,Assembly proves it helped.,,,P,Diagnose only this misconception.
+s10-X160,My answer changed because I was told.,,,F,Diagnose only this misconception.

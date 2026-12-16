@@ -414,3 +414,41 @@ from_day,to_day,what,where,minutes,error,note
 146,147,sC-D146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
 146,147,sC-R146a,Return and repair,10,G,"Section 10.1. Model for five minutes, then paired rehearsal and a fresh private mark in five."
 146,148,sC-R146b,Return and repair,10,H,"Section 10.1. Model for five minutes, then paired rehearsal and a fresh private mark in five."
+147,148,s10-X147,Reader,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+148,149,s10-X148,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+149,150,s10-X149,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+150,151,s10-X150,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+151,152,s10-X151,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+152,153,s10-X152,Return and repair,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+153,154,s10-X153,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+154,155,s10-X154,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+155,156,s10-X155,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+156,157,s10-X156,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+157,158,s10-X157,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+158,160,s10-X158,Groups,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+159,160,s10-P1,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P2,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P3,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P4,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P5,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P6,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P7,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P8,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P9,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P10,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P11,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P12,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P13,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-U,Groups,0,,Return privately with one priority cue in the common feedback block.
+147,148,Topic reflection,Reflection,5,,Return privately with criterion cue. Revise independently and retain both versions.
+148,149,Inquiry notes,Inquiry,5,,Return privately with criterion cue. Revise independently and retain both versions.
+149,150,Planning slips,Planning,5,,Return privately with criterion cue. Revise independently and retain both versions.
+150,151,Source choices,Source page,5,,Return privately with criterion cue. Revise independently and retain both versions.
+151,152,Context labels,Revised,5,,Return privately with criterion cue. Revise independently and retain both versions.
+152,153,Evidence notes,Evidence,5,,Return privately with criterion cue. Revise independently and retain both versions.
+153,154,Argument display,Dated,5,,Return privately with criterion cue. Revise independently and retain both versions.
+154,155,First critique,Later,5,,Return privately with criterion cue. Revise independently and retain both versions.
+155,156,Strategy notes,Strategy,5,,Return privately with criterion cue. Revise independently and retain both versions.
+156,157,Decision and predictions,Decision record,5,,Return privately with criterion cue. Revise independently and retain both versions.
+157,158,Implementation,Implementation,5,,Return privately with criterion cue. Revise independently and retain both versions.
+158,159,Reflection and argument,Organize,0,,Return privately with criterion cue. Revise independently and retain both versions.
