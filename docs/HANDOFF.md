@@ -59,9 +59,11 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   (all read and merged), health K to 2 units 1 and 2 landed. Lemay stopped every lane but math at 22:35 MST on
   2026-12-15 with about 2 percent of the pool left; the math lane was to write math grade 1 unit 8 down to a 1 percent
   floor. It wrote unit 8's section plans (PR #1668) and then stopped at its DATA job (`math-grade-1:054:stopped`:
-  the job would not change existing unit 8 rows). It is parked for the reset. To go on: read the 054 report (unit 8
-  timing, the E151 case conflict), fix those rows by hand or with a one-off note that allows edits, mark 054 done,
-  and DAY 8.1 to 8.3 (job 055) runs. The other 38 lane tasks are disabled with their setups saved; they restart only
+  the job would not change existing unit 8 rows). The lead marked it done on 2026-12-16 at 06:52 MST (unit 8's
+  data already existed from PR #1322) and restarted the lane: DAY 8.1 to 8.3 (job 055) and the keys run down to the
+  1 percent floor. For unit 8's reads: days 158 and 159 have 21 solo minutes, not 25; day 160 has a 5-minute exit,
+  not the planned 15-minute exit and response; retrieval is blank on 159 and 160; E151 reuses day 2's dot case.
+  Runner gap: after the lead clears a `:stopped` wait the lane exits instead of going on (restart it). The other 38 lane tasks are disabled with their setups saved; they restart only
   on purpose (COURSE-RUN.md, "The lanes"). Their open lane pull requests (#1410, #1415, #1423, #1435, #1531, #1566,
   #1580, #1581, #1652) hold work that still fails the gate or the chain lock: each is finished and merged, or
   closed, when its lane runs again. The next pool opens 2026-12-21 at 19:19 MST. Cost per piece:
