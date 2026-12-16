@@ -147,8 +147,7 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
      names three water rules health unit 13 lacks. PE unit plans 2 to 4 day tables are stale (`plan.py tables`).
    - SEL's 8 unit plans and section 3.2 to re-green; the library lane's wait on a failed key draw (grade 1 job 021).
    - Recipes and briefs: the project's shared files, curriculum/retrofit-reads/ and curriculum/regreen-reads/.
-2. **Owner calls waiting:** merge PR #1670 (science K to 3 re-sign; gate green, auto mode
-   needs your tap); the R2 go for math
+2. **Owner calls waiting:** the R2 go for math
    and ELA; the grade 2 teacher's second look (R4).
 3. **At the reset, on purpose:** restart the lanes the owner names (COURSE-RUN.md, "The lanes"): each worktree
    merges main first; the soft floor is the PC's `CURIO_SOFT_FLOOR` (1 since 2026-12-15). Then finish or close the
