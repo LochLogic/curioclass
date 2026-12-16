@@ -1040,3 +1040,11 @@ s10-R160GHI,Quiet is guaranteed.,,,I,Diagnose only this misconception.
 s10-R160J,Planning proves completion.,,,J,Diagnose only this misconception.
 s10-R160P,Assembly proves it helped.,,,P,Diagnose only this misconception.
 s10-X160,My answer changed because I was told.,,,F,Diagnose only this misconception.
+s10-P147,Only one judge did all the work.,,,N,Accept equivalent supported responses. Mark only this misconception.
+s10-P148,When was a lawyer born? That tells what the ruling changed.,,,K,Accept equivalent supported responses. Mark only this misconception.
+s10-P149,A date alone is a meaning.,,,Q,Accept equivalent supported responses. Mark only this misconception.
+s10-P150,"The title matches, so the work fits every question.",,,C,Accept equivalent supported responses. Mark only this misconception.
+s10-P151,The place keeping the work must have written it.,,,M,Accept equivalent supported responses. Mark only this misconception.
+s10-P152,Every page of one history counts as a separate work.,,,L,Accept equivalent supported responses. Mark only this misconception.
+s10-P153,My list of three facts needs no links.,,,F,Accept equivalent supported responses. Mark only this misconception.
+s10-P154,"I like the writing, so the word fits.",,,O,Accept equivalent supported responses. Mark only this misconception.

@@ -452,3 +452,11 @@ from_day,to_day,what,where,minutes,error,note
 156,157,Decision and predictions,Decision record,5,,Return privately with criterion cue. Revise independently and retain both versions.
 157,158,Implementation,Implementation,5,,Return privately with criterion cue. Revise independently and retain both versions.
 158,159,Reflection and argument,Organize,0,,Return privately with criterion cue. Revise independently and retain both versions.
+147,148,s10-P147,Reflection,0,,Return with Topic reflection at distribution in this block. Same paper and revision time.
+148,149,s10-P148,Inquiry,0,,Return with Inquiry notes at distribution in this block. Same paper and revision time.
+149,150,s10-P149,Planning,0,,Return with Planning slips at distribution in this block. Same paper and revision time.
+150,151,s10-P150,Source page,0,,Return with Source choices at distribution in this block. Same paper and revision time.
+151,152,s10-P151,Revised,0,,Return with Context labels at distribution in this block. Same paper and revision time.
+152,153,s10-P152,Evidence,0,,Return with Evidence notes at distribution in this block. Same paper and revision time.
+153,154,s10-P153,Dated,0,,Return with Argument display at distribution in this block. Same paper and revision time.
+154,155,s10-P154,Later,0,,Return with First critique at distribution in this block. Same paper and revision time.
