@@ -408,3 +408,9 @@ from_day,to_day,what,where,minutes,error,note
 138,139,s09-P138,Return,0,,One private cue in the shared priority block. Retain other gaps.
 139,140,s09-P139,Return,0,,One private cue in the shared priority block. Retain other gaps.
 140,142,s09-P140,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+146,147,sC-A146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-B146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-C146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-D146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-R146a,Return and repair,10,G,"Section 10.1. Model for five minutes, then paired rehearsal and a fresh private mark in five."
+146,148,sC-R146b,Return and repair,10,H,"Section 10.1. Model for five minutes, then paired rehearsal and a fresh private mark in five."

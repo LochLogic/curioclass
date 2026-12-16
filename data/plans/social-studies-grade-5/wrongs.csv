@@ -973,3 +973,9 @@ s09-P137,Helpers did everything for disabled organizers.,,,H,Address only this m
 s09-P138,Only school officials needed the listings.,,,E,Address only this misconception. Allow equivalent supported reasoning.
 s09-P139,The dates alone explain all later legal changes.,,,F,Address only this misconception. Allow equivalent supported reasoning.
 s09-P140,There are three different dates.,,,G,Address only this misconception. Allow equivalent supported reasoning.
+sC-A146,The later crowd caused the vote.,,,x,Check the order and explain how each earlier detail could affect the vote.
+sC-B146,The move caused the offer.,,,x,Check whether the offer came before the move.
+sC-C146,The room stayed the same.,,,x,Match the same feature across dates.
+sC-D146,The offer proves everyone attended.,,,x,Separate the offer from evidence of who actually fit.
+sC-R146a,Stop talking once most agree.,,,G,Silencing dissent calls for the first readiness repair.
+sC-R146b,Ari is lazy for disagreeing.,,,H,A character judgment in place of an experience calls for the second repair.
