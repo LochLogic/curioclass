@@ -2898,3 +2898,30 @@ Reassessment: docs/reviews/day-engines/R1-R3-reassessment.md (proofs, cold read,
   to 5 frames' skills week is rewritten to it. Content to build: word-part sequence, daily words and dictation,
   exit items, weekly fluency passages, cold-read passages, a decoding survey, routine cards.
 
+
+## 2026-12-14 to 12-16: The retrofit run (Lemay, in thread "Plan the Codex 3x push on the new model" and on cards; logged 2026-12-16)
+
+Plan: https://claude.ai/artifact/BA82nBkEtsgwomKRzSzbkh. Rules now in COURSE-RUN.md ("The waterfall", "Retrofit
+lanes", "The lanes") and ENGINES.md.
+
+- **Retrofit first, then work forward** (Dec 14): the full deliverable, not only new work. Failing lane pull requests
+  made under the old kit were closed (#1265, #1267, #1272, #1276, #1317). Full pre-approval to launch on the PC once
+  ready.
+- **One retrofit lane per course** (Dec 14), Claude reading at most two units per reader, many readers in parallel.
+  R3 cleared per subject after the first two units read (`r3:retro-<subject>`).
+- **Proof reads filed as final; R2 go for science and social studies; `proof:` go for all seven non-core subjects**
+  (Dec 15, cards: "Yes, go"). Social studies 5 unit 5: add the D2.His items, R75 exits, D1.1 practised but not
+  assessed (as recommended).
+- **Fix the chain lock** (Dec 15, card): a layer above that the same pull request turns green with its own new passing
+  final read counts as green for the layers below (PR #1646; AGENTS.md, "The lock"). Follow-up PR #1660: a final read
+  already on main for the head text counts too.
+- **Math grade 1: "Land 1-146, Codex finishes"** (Dec 15, card): Claude's days 1 to 150 merged (PR #1322); the math
+  lane writes unit 8 and runs the keys. The eight `unit/math-grade-1-u*` claim branches were deleted on the owner's
+  typed word.
+- **Stop all lanes but math** (Dec 15, 22:35 MST): math runs down to a 1 percent soft floor; the other 38 lane tasks
+  are disabled with their definitions saved and restart only on purpose. Keep the scripts that work.
+- **PE and health K to 2 marking words** (2026-12-16): switched to the kit's "shown, shown with help, not yet seen"
+  (the middle mark: seen on some tries, or only after a cue) in the frames, scopes, days.csv and unit plans, so every
+  K to 2 subject uses one scale (PR #1671). Lower layers align at their next edit.
+- **Science K to 3 re-signed off** (2026-12-16, on Lemay's pre-approval) after their retrofit final reads (PR #1670).
+- **Open, waiting on the owner:** the R2 go for math and ELA.

@@ -77,6 +77,35 @@ above, not into the run.
 Cost (math K): about 45K tokens a day all in for the section and day reads (130K to 270K an agent), about 0.3M a
 unit for the key loop with directions, about 11M for the course.
 
+## Lane runs and re-greens (2026-12-13 to 12-15)
+
+Briefs and filing scripts from these runs are in the project's shared files, curriculum/retrofit-reads/ (README.md
+first) and curriculum/regreen-reads/.
+
+- **Why green nodes drop after a lane run.** `coursegen.py` plan-fix and cleanup jobs edit green unit plans by design;
+  DATA and DAY jobs fill days.csv cells; a lane files a Codex contributor re-read after a Claude final. Scope stamps
+  hash only the upper columns of days.csv (`stamp.LOWER_COLS` holds every written-day column), so a DATA job alone no
+  longer reopens a scope.
+- **Re-green with two cold agents:** a delta read (`stamp.py line "delta <node>"`; `chain.delta_base` picks the base)
+  filed as a non-final fix pass, then an independent cold final delta read filed `--final`. `--final` needs a prior
+  passing non-final read of the same text. A scripted or templated "final re-check" is refused by the auto-mode
+  check as rubber-stamping: always use a fresh agent. `chain.py regreen <node>` covers a change that is only
+  mechanical.
+- **Re-greening a lane's work without touching the lane branch:** a worktree at the lane branch with main merged in,
+  read and file there, then cherry-pick only the stamp and report files onto a branch off main; the lane sees the
+  node green at its next pull.
+- **Retrofit reads:** one reader per two units reads each section plan, its pieces and its days, with the engine
+  invariants in substance and the one-adult arithmetic; file with `stamp.py line "section <c> N.M"` and
+  `"days <c> a-b"`. Common retrofit faults went back into the kit (pieces too, every child shows the exit in K to 2,
+  real warm-up retrieval).
+- **RIPPLE:** a delta with `RIPPLE: yes` reopens every node below. Use `RIPPLE: none` when the same change re-read the
+  lower layers.
+- **The lock and lane PRs:** a pull request may carry a unit, its sections and its days when it turns each layer
+  green with its own new final read (PR #1646), or when a final read for the head text is already on main (PR
+  #1660).
+- Run `unitplan.py check` before pushing unit plan edits (a 1,600-word cap); a fix that moves a unit past 15 percent
+  drift needs two cold full reads.
+
 ## Cost and common faults (2026-12-03 to 12-08, subagent tokens)
 
 | Layer | Tokens per read | Faults found most |

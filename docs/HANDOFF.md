@@ -1,8 +1,9 @@
 # Handoff: the current state
 
-Where the work stands and what to do next, as of 2026-12-12 (every frame and scope green; unit plans written in
-every active subject and the core electives, nearly all green; the Codex waterfall run wrote sections and core days
-from Dec 11 to 12 and is stopped until the next Codex pool). The reasons behind
+Where the work stands and what to do next, as of 2026-12-16 (every frame and scope green; unit plans green in every
+active subject but the newest Arts and Music grades; every written core day retrofitted to the lesson day engines
+(kit 20); the Codex lanes stopped on 2026-12-15 except the math lane, which finishes math grade 1 unit 8 down to 1
+percent of the pool). A new session starts at "How to start" below. The reasons behind
 decisions are in the decision log,
 [agents/decisions/DESK-ANSWERS.md](agents/decisions/DESK-ANSWERS.md). If another page disagrees with this one, find
 which is stale, fix it and say so.
@@ -46,30 +47,37 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   requests merge on the gate alone; its "Outside scope" step (PR #662) fails any file the issue does not list.
   Tools, Recess and site work take hand-written `outside-ok` issues.
 - **Arts and Music is Gemini's** (written from open issues; Claude's final reads run without asking since 2026-12-10).
-  Every arts unit plan on file is green; grades 3 to 5 are open to Gemini. Keep arts out of Codex queues. The other
-  chain subjects build from the generic kit (data/kits/subjects.csv, `scripts/kit.py`; PR #687).
-- **Codex: the waterfall run** (Lemay, 2026-12-11; COURSE-RUN.md, "The waterfall"): unit lanes plus one
-  sections-and-days lane per subject (core four, the core electives and the chain subjects except arts), each layer
-  one grade behind the one above, keys after days (kit 18). It ran from Dec 11 21:07 to Dec 12 14:58 MST on
-  gpt-6.3-astra at high (xhigh cost about 30 percent more input for no better work), 538 jobs, and stopped softly
-  with 15 percent of the weekly pool saved. Day jobs write 8 to 12 days (PR #1106). Only the core four write days:
-  the other subjects' day and data jobs are held (PRs #1112, #1163) until Lemay lifts the hold. Measured cost per
-  piece and the levers to cut it (script the per-unit DATA job, smaller job packets): the post-session review,
-  https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV. The next pool opens 2026-12-18; restarting the lanes needs
-  Lemay's typed OK in the PC thread.
+  Every arts unit plan through grade 2 is green. Gemini's grades 3 to 5 and 6 to 8 unit plans landed with
+  contributor reads on 2026-12-15 and 12-16 (PRs #1640, #1662 to #1667) and wait for Claude's final reads
+  (`chain.py queue --final`). Keep arts out of Codex queues. The other chain subjects build from the generic kit
+  (data/kits/subjects.csv, `scripts/kit.py`; PR #687).
+- **Codex lanes** (COURSE-RUN.md, "The waterfall" and "The lanes"): scripts/codex_lane.py on the owner's PC, one
+  scheduled task and one worktree per lane. Two runs so far. The waterfall (2026-12-11 to 12) wrote sections and
+  core days and stopped with 15 percent saved. The retrofit run (2026-12-15, pool reset early) first retrofitted
+  every written core day to kit 20 (one `retro-<subject>[-n]` lane per course; done on main about 07:00 MST), then
+  worked forward: science 6 and social studies 5 (gate R2), a proof unit in each of the seven non-core subjects
+  (all read and merged), health K to 2 units 1 and 2 landed. Lemay stopped every lane but math at 22:35 MST on
+  2026-12-15 with about 2 percent of the pool left; the math lane was to write math grade 1 unit 8 down to a 1 percent
+  floor. It wrote unit 8's section plans (PR #1668) and then stopped at its DATA job (`math-grade-1:054:stopped`:
+  the job would not change existing unit 8 rows). The lead marked it done on 2026-12-16 at 06:52 MST (unit 8's
+  data already existed from PR #1322) and restarted the lane: DAY 8.1 to 8.3 (job 055) and the keys run down to the
+  1 percent floor. For unit 8's reads: days 158 and 159 have 21 solo minutes, not 25; day 160 has a 5-minute exit,
+  not the planned 15-minute exit and response; retrieval is blank on 159 and 160; E151 reuses day 2's dot case.
+  Runner gap: after the lead clears a `:stopped` wait the lane exits instead of going on (restart it). The other 38 lane tasks are disabled with their setups saved; they restart only
+  on purpose (COURSE-RUN.md, "The lanes"). Their open lane pull requests (#1410, #1415, #1423, #1435, #1531, #1566,
+  #1580, #1581, #1652) hold work that still fails the gate or the chain lock: each is finished and merged, or
+  closed, when its lane runs again. The next pool opens 2026-12-21 at 19:19 MST. Cost per piece:
+  [reviews/](reviews/) and the post-session review, https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV.
 - **The lesson day shape and engines** (Lemay, 2026-12-14; docs/courses/ENGINES.md, LESSON-DAY.md "The day
   shape"): a day is blocks (ELA K to 5 runs two); each block runs an engine (math `explicit`: Warm-up, Teach,
-  Together, On your own, Partners, Exit ticket; 16 more for the other subjects, provisional until a proof); every
-  part name starts with a role word; four invariants per block (Warm-up, a `Show:` line, a solo floor, an Exit
-  ticket). scripts/dayshape.py v2 reports it everywhere (`report --triage`, `shape --course`) and binds only a course
-  in BINDING on a proven engine; math binds from grade 1 once grade 1's first unit passes. Section and day lanes
-  start on 2026-12-18 only with KIT-VERSION 19 merged. Four reassessment gates (R1 to R4 in ENGINES.md) stop the
-  work they name until Lemay says go. Math K is re-timed later; no written day is retrofitted before the 60-day
-  sample read (R3). R1 passed 2026-12-15 (KIT-VERSION 20, rule changes in ENGINES.md): ELA, science and social
-  studies lanes may write in their engines. R3 read done (docs/reviews/day-engines/): about 85% of written days need
-  parts rewritten; the retrofit waits on a plan with a cost estimate. ELA 3 to 5 Skills block runs the new `skills`
-  engine (frames rewritten 2026-12-15); its content (word-part sequence, fluency and cold-read passages, decoding survey,
-  exit items) is still to build before its sections are written, and about 245 written days re-plan their Skills block.
+  Together, On your own, Partners, Exit ticket; 17 more, among them ELA 3 to 5 `skills`); every part name starts with
+  a role word; four invariants per block (Warm-up, a `Show:` line, a solo floor, an Exit ticket). scripts/dayshape.py
+  v2 reports it (`report --triage`, `shape --course`). KIT-VERSION 20. Gates (ENGINES.md, "Reassessment gates"): R1
+  passed 2026-12-15; R3 passed and the retrofit ran; R2 passed for science and social studies (data/lanes/cleared.txt),
+  not yet for math and ELA; every non-core subject's proof unit passed (`proof:<lane>`), which lifts its day hold; R4
+  (the grade 2 teacher's review and one full grade) is open. Science K to 3's 328 days were retrofitted, final-read and
+  re-signed off on 2026-12-16 (PR #1670, Lemay's pre-approval). ELA 3 to 5 Skills content is built and read for grades 3 and 4 (`skills:<course>`);
+  grade 5 is next.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
 - **Soft reference year** (Lemay, 2026-12-07): docs/courses/CALENDAR.md is the shared 160-day grid,
@@ -79,9 +87,15 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   only at its next edit or read.
 - **One source for answers:** science K's exit and assessment keys are built from items.csv (scripts/keypages.py);
   other courses convert when they reach key reads (social studies K to 4 done).
-- **Science K, the go-live pilot:** open are the K and 1 progression re-reads and the picture art (manifest
-  data/art/science-kindergarten/manifest.csv, 369 pictures; none on main yet). **Science grade 2:** three drawn cards
-  for a blind read (issue #353, `outside-ok`).
+- **Science K, the go-live pilot:** open are the K and 1 progression re-reads, the readers' optional
+  days.csv and items.csv data fixes and the older unit plan minute tables (PR #1670 reports), and the picture art (manifest data/art/science-kindergarten/manifest.csv, 369 pictures; none on main
+  yet). **Science grade 2:** three drawn cards for a blind read (issue #353, `outside-ok`).
+- **Math grade 1** (PR #1322, 2026-12-16): days 1 to 150 on main in the kit 20 day form, written and partly read by
+  Claude; the math lane wrote unit 8's section plans and owes its days (151 to 160) and the keys. Not yet final-read: sections 6.5 and 7.1
+  to 7.4, days 147 to 150; key reads pass for unit 1 only (units 2 to 4 fixed, waiting for a blind reread).
+- **Math grade 2 unit 1** (draft PR #1324): 19 days in the day shape, written for a grade 2 teacher's review (the
+  review that started the day shape, 2026-12-13). Her second look waits on the owner; then a fix pass, the key loop
+  and a final read. Packets are in the project's shared files, not here.
 - **Work board:** curioclass.org/ops, rebuilt from main on every push by .github/workflows/ops.yml (scripts/ops_board.py to R2, served by worker/index.js; noindex, unlisted), not by the site deploy. Hatched blue cells (h) are Codex-read but held by the chain; the bubble says which grade or layer they wait for.
 - **Accessibility:** scripts/a11y scans the key pages in CI (`--strict`, not a required check).
 - **Funding outreach** is active and the owner sends everything. Funding files stay out of this public repository: docs/funding/ moved to the owner's PC archive on 2026-12-12 (it remains in git history).
@@ -116,29 +130,39 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades.
 
-1. **Before the next Codex pool (2026-12-18), in the cloud:** Claude final reads of the core electives' units and
-   the six elective pull requests' gate lines; a final-read recipe for days (about 270 new days and about 1,500
-   older K to 3 days wait for it); a design for the scripted DATA job and the job packet, for Lemay's go; effort and
-   true-result columns in the lanes' usage.csv (done, PR #1249). The DATA and packet changes went in before the pool
-   (Lemay, 2026-12-12; PR #1255). The DATA job's mechanical rows now come by script (scripts/data_prefill.py: the
-   error register before Codex, default hand-backs after), and DATA jobs run Astra at low effort (Lemay, 2026-12-13). Still open from the post-session review: whether to lift the non-core day hold,
-   whether math gets a second day lane, and what the saved 15 percent is for.
-2. **The waterfall resumes at the reset,** on Lemay's typed OK in the PC thread: the core four's days up through the
-   grades (math K, social studies grades 4 and 5, ELA K, science K first), sections in every other subject but arts.
-   The ELA K and math K scopes are green again (2026-12-13, delta reads in PR #1261; math K day 124's exit item
-   restored, Lemay's "take care of it yourself"). The lanes' lane/ela and lane/math branches carry more ELA K and math K
-   work (closed PRs #1233, #1227; they fail 2 to 3 lesson checks): a lane data job that edits a scope's days.csv
-   turns that scope "changed" again and needs one short delta read, as here. ELA K units 1 to 4 re-read green the
-   same day (unit 1 after one fix: its day 31 checks T2 and T4 are heard on day 31 again, as days.csv says).
-3. **Key reads after days** (kit 18): a Codex contributor key read per unit, then Claude's key loop (COURSE-RUN.md
-   stage 5) turns the unit green; the grade 3 day 159 photograph (open items).
-4. **Arts and Music** stays with Gemini, grades 3 to 5 next, Claude's final reads as each layer goes ready.
-5. **Science K to 3 to live:** every node read and stamped green, picture art made and checked, then the owner's word
-   to add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all curriculum is written.
-6. **Tools, steps 2 to 5 of Track 1:** once every unit plan of every subject is written (only a few units remain), and
-   on Lemay's go: one brief per instrument, then the parts bin, then one proven tool per class. Until then only the
-   instrument list runs, and new tools come in by a tool-asks.csv row whenever a plan needs one (Desk cards
-   q-tools-1 to 3, 2026-12-09).
+1. **Until the pool resets (2026-12-21, 19:19 MST), in the cloud:** every non-arts progression, frame, scope and
+   unit plan is green except math grade 1's scope (PR #1322 changed days.csv rows for days 147 to 150; it needs one
+   delta read of `ss:math-grade-1`; re-green PR #1671, 2026-12-16). Next:
+   Claude final reads of the Arts and Music grades 3 to 5 and 6 to 8 unit plans; the
+   math grade 1 reads left (above); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
+   curioclass.org/ops; recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens").
+   Known leftovers:
+   - ELA R2: grade 4 unit 2's reads pass on branch `claude/ela4-r2` (lane/ela now points at it) except days 74 to 80 (day 77
+     has no exit item). lane/ela cannot land yet: its unit 1 DATA jobs added skills rows that days 1 to 38 never use
+     (ELA 4 gate lines 205 to 301), and unit 1's days need rewriting in the engine shape.
+   - ELD K to 2: the final reads' RIPPLE means sections u03-1, u04-1, u06-1, u10-1, u12-1 and u14-1 and their check
+     days must follow the three-day talk-task schedule; days.csv check days 157, 203, 242, 292, 336, 449 and 477 miss
+     carried talk codes. The ELD lane committed 22 unfinished `.md.tmp` read reports under
+     docs/reviews/english-language-development-grades-k-to-2/: finish or remove them at its next run.
+   - PE and health K to 2 now use the kit's marks ("shown, shown with help, not yet seen") from the frame down to the
+     unit plans; some sections and days still say "met, partly": align them at their next edit. PE days.csv day 229
+     names three water rules health unit 13 lacks. PE unit plans 2 to 4 day tables are stale (`plan.py tables`).
+   - SEL's 8 unit plans and section 3.2 to re-green; the library lane's wait on a failed key draw (grade 1 job 021).
+   - Recipes and briefs: the project's shared files, curriculum/retrofit-reads/ and curriculum/regreen-reads/.
+2. **Owner calls waiting:** the R2 go for math
+   and ELA; the grade 2 teacher's second look (R4).
+3. **At the reset, on purpose:** restart the lanes the owner names (COURSE-RUN.md, "The lanes"): each worktree
+   merges main first; the soft floor is the PC's `CURIO_SOFT_FLOOR` (1 since 2026-12-15). Then finish or close the
+   nine open lane pull requests. Lanes write forward under kit 20: core days up the grades behind R2, non-core
+   sections and days from their proof units.
+4. **Key reads after days** (kit 18): a Codex contributor key read per unit, then Claude's key loop (COURSE-RUN.md
+   stage 5) turns the unit green.
+5. **Science K to 3 to live:** every node read and stamped green (done with PR #1670), picture art made and checked,
+   then the owner's word to add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all
+   curriculum is written.
+6. **Tools, steps 2 to 5 of Track 1:** once every unit plan of every subject is written and green (only the newest
+   arts grades remain), and on Lemay's go: one brief per instrument, then the parts bin, then one proven tool per
+   class. Until then new tools come in by a tool-asks.csv row whenever a plan needs one (Desk cards q-tools-1 to 3).
 7. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
 
 ## How to start
@@ -151,7 +175,7 @@ The folders (the truth is the GitHub repository, branch `main`):
 | Folder | Branch | Who works there |
 |---|---|---|
 | `S:\CurioClass` | `main` | The owner's PC checkout (Lemay-PC): the Codex readers read it, so it stays on main and is never edited while they run |
-| `S:\CurioClass\_work\` | none (git-ignored) | The PC's working files: lane worktrees, the job Python, run state. Being moved here on 2026-12-12 from the sibling `S:\CurioClass-lanes`, `S:\CurioClass-tools` and similar folders; a path in an older note may still name those |
+| `S:\CurioClass\_work\` | none (git-ignored) | The PC's working files: lane worktrees (`_work\lanes\`), the job Python (`_work\tools\`). Moved here on 2026-12-12 from `S:\CurioClass-lanes` and `S:\CurioClass-tools`; an older note may still name those. Lane scripts and the lane runbook: `_scratch\sd-lanes\README.md` |
 | `S:\CurioClass-sources` | none | Base texts and references (AGENTS.md); stays where it is |
 | `S:\CurioClass-archive` | none | Set-aside files; anything needing deletion moves to `<what>-<date>\` here |
 
