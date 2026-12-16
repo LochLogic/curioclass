@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-grade-1
+unit: 2.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Read “Tell the story of your test.” Each child draws one row.
+---
+# Our tests
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="475" viewBox="0 0 600 475" style="width:100%;height:auto" role="img" aria-label="Our tests"><g stroke="#172d43" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><text x="300" y="40" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">First driver</text><rect x="7.0" y="60" width="192.66666666666666" height="160" fill="white"/><g transform="translate(103.33333333333333 130.0) scale(1)"></g><text x="103.33333333333333" y="211" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Trial</text><rect x="203.66666666666666" y="60" width="192.66666666666666" height="160" fill="white"/><g transform="translate(300.0 130.0) scale(1)"></g><text x="300.0" y="211" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Change</text><rect x="400.3333333333333" y="60" width="192.66666666666666" height="160" fill="white"/><g transform="translate(496.66666666666663 130.0) scale(1)"></g><text x="496.66666666666663" y="211" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Result</text><text x="300" y="274" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Next driver</text><rect x="7.0" y="295" width="192.66666666666666" height="165" fill="white"/><g transform="translate(103.33333333333333 367.5) scale(1)"></g><text x="103.33333333333333" y="451" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Trial</text><rect x="203.66666666666666" y="295" width="192.66666666666666" height="165" fill="white"/><g transform="translate(300.0 367.5) scale(1)"></g><text x="300.0" y="451" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Change</text><rect x="400.3333333333333" y="295" width="192.66666666666666" height="165" fill="white"/><g transform="translate(496.66666666666663 367.5) scale(1)"></g><text x="496.66666666666663" y="451" fill="#172d43" stroke="none" font-family="Arial" font-size="22" text-anchor="middle">Result</text></g></svg>

@@ -2,3 +2,10 @@ source,title,goals,standards,unit,days,decision,why,order_conflict,harms_learnin
 year2-l5,Using IT safely,Keep shared tools usable,E1-SYS-IM-13,1.1,1,ours,Original rule replay before part matching. Archive objectives for background only. No lesson material reused.,Lesson 5 precedes lesson 1 for safe handling.,no
 year2-l1,What is IT?,Identify parts by job,E1-SYS-HW-11,1.1,2,ours,Original drawing task and control comparison. Archive objectives for background only. No lesson material reused.,Lesson 5 precedes lesson 1 for safe handling.,no
 ours,Ready for the next pair,Test handoffs and revisit misses,E1-SYS-IM-13; E1-SYS-HW-11; E1-SYS-SE-12,1.1,3 4 5 6,ours,"Original station, paper account, check and retries.",,
+robot-l1,Giving instructions,Trace steps,E1-ALG-PS-01,2.1,7,ours,Sequence only. Original paper tasks and drawings.,,
+robot-l6,Break it down,Plan parts,E1-ALG-PS-01,2.1,7,ours,Sequence only. Original paper tasks and drawings.,Lesson 6 comes before 2 to establish parts.,no
+robot-l2,Same but different,Compare orders,E1-ALG-IM-03,2.1,8,ours,Sequence only. Original paper tasks and drawings.,Lesson 6 comes before 2 to establish parts.,no
+robot-l3,Making predictions,Predict an edit,E1-ALG-IM-03; E1-ALG-PS-01,2.1,9,ours,Sequence only. Original paper tasks and drawings.,,
+robot-l5,Algorithm design,Design and test,E1-ALG-PS-01,2.1,10,ours,Sequence only. Original paper tasks and drawings.,,
+ours,Check a guess,Use examples,E1-ALG-ML-02; E1-ALG-IM-03,2.1,11,ours,Original example and observation.,,
+ours,Who can do it,Compare strengths,E1-SOC-HU-15; E1-ALG-IM-03,2.1,12,ours,Original example and observation.,,

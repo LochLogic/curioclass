@@ -16,4 +16,24 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E4b,keep-safe,1,G,Private return after all answers. Share the two repair blocks by letter.
 5,6,s01-E4c,keep-safe,0,K,Private return after all answers. Share the two repair blocks by letter.
 5,6,s01-E4d,keep-safe,0,H,Private return after all answers. Share the two repair blocks by letter.
-6,8,s01-P1a s01-P1b s01-P2a1 s01-P2b1 s01-P2a2 s01-P2b2 s01-P2a3 s01-P2b3 s01-P2a4 s01-P2b4 s01-P2a5 s01-P2b5 s01-P2a6 s01-P2b6 s01-P2a7 s01-P2b7 s01-P3 s01-P4a s01-P4b s01-P4c s01-P4d,On your own: plan repair and trace,7,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+6,8,s01-P1a s01-P1b s01-P2a1 s01-P2b1 s01-P2a2 s01-P2b2 s01-P2a3 s01-P2b3 s01-P2a4 s01-P2b4 s01-P2a5 s01-P2b5 s01-P2a6 s01-P2b6 s01-P2a7 s01-P2b7 s01-P3 s01-P4a s01-P4b s01-P4c s01-P4d,own,0,,Day 6 retries already completed. Enclose private results in the E7 return folder. No additional repair.
+7,8,s02-X7,own,5,A,Replay A and B together.
+8,9,s02-X8,own,5,C,"Pause after removal. If folded, return on day 10."
+9,10,s02-X9,own,5,B,Check B before K. Retry privately.
+10,11,s02-X10,own,5,A,Replay clearing and cleaning for A and B.
+11,12,s02-X11,own,5,E,Mask outlines and retry.
+12,14,s02-X12,repair,2,G,"Return all cues together. Hear every pending reason during 15 work minutes, five tables of six at 30 seconds each. Use one fresh placement with item 7."
+11,14,s02-E1,repair,0,C,Share the two-minute cue return with X12. Repair by letter. Keep immediate private cue and revision for day 13.
+12,14,s02-E2,repair,0,C,Share the two-minute cue return with X12. Repair by letter. Keep immediate private cue and revision for day 13.
+13,14,s02-E3a,repair,0,A,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E3b,repair,0,B,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E4,repair,0,D,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E5,repair,0,E,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E6,repair,0,F,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E7,repair,0,G,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E8a,repair,0,H,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E8b,repair,0,H,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E9a,repair,0,J,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E9b,repair,0,I,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+11,13,stamp response,assessment,0,,Immediate written feedback after private explanation. Allow independent arrow revision before scoring on day 13.
+12,13,hop response,assessment,0,,Immediate written feedback after private explanation. Allow independent arrow revision before scoring on day 13.
