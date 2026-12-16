@@ -1464,3 +1464,72 @@ s07-P142-tens,26,20+6,26,,Swaps the tens and ones.
 s07-P144-tens,12,4+8,12,,Counts the tens as ones.
 s07-P144-tens,84,80+4,84,,Swaps the tens and ones.
 s07-P142-pair,the short hand left on 4,,,F,Error F.
+sC-E147-1,13,8+6-1,13,A,Counts 8 as the first step when counting on.
+sC-E147-1,2,8-6,2,x,Takes the smaller from the larger in a joining story.
+sC-E147-2,16,16,16,B,Gives the end total as the change.
+sC-E147-2,23,7+16,23,C,Adds the start and the end total.
+sC-E147-2,10,16-7+1,10,A,Counts 7 as the first step when counting up.
+sC-E147-3,20,14+6,20,C,Adds the birds that came to the total.
+sC-E147-3,14,14,14,B,Gives the end total as the start.
+sC-E147-4,26,17+9,26,D,Adds the stamps given away.
+sC-E147-4,9,17-9+1,9,A,Counts 17 as the first step back.
+sC-E147-5,12,12,12,B,Gives the cups left as the cups that fell.
+sC-E147-5,28,16+12,28,D,Adds when the story takes away.
+sC-E147-6,2,7-5,2,H,Takes the removed cards from the cards left.
+sC-E147-6,7,7,7,B,Gives the cards left as the start.
+sC-E147-7,1,7-6,1,D,Takes away when the story puts together.
+sC-E147-7,12,7+6-1,12,A,Counts 7 as the first step.
+sC-E147-8,17,12+5,17,C,Adds the whole and the known part.
+sC-E147-8,12,12,12,B,Gives the whole as the missing part.
+sC-E147-10,15,15,15,E,Gives the larger row as how many more.
+sC-E147-10,21,15+6,21,D,Adds the rows.
+sC-E147-11,13,13,13,E,Gives a whole tower as how many fewer.
+sC-E147-11,31,13+18,31,D,Adds the towers.
+sC-E147-12,7,11-4,7,W,Takes away because the story says fewer.
+sC-E147-12,11,11,11,E,Gives Jo's number for Bo.
+sC-E147-13,19,14+5,19,W,Adds because the story says more.
+sC-E147-13,14,14,14,E,Gives Tia's number for Ray.
+sC-E147-14,49,46+3,49,Q,Adds the 3 tens as 3 ones.
+sC-E147-14,16,6+10,16,x,Adds the 3 tens to the ones and drops the 4 tens.
+sC-E147-15,112,62+50,112,x,Adds the 5 to the tens.
+sC-E147-15,66,62+5-1,66,A,Counts 62 as the first step when counting on.
+sC-E147-16,55,50+5,55,R,Keeps 5 of the 15 ones and drops the new ten.
+sC-E147-16,75,57+8+10,75,S,Counts the new ten twice.
+sC-E147-17,39,34+5,39,Q,Adds the 2 tens of 25 as ones.
+sC-E147-17,95,90+5,95,x,Writes the ones digit and the tens digit in the wrong order.
+sC-E147-21,8,7+1,8,x,Counts the line at the end as one more unit.
+sC-E147-21,6,7-1,6,x,Skips the first square.
+sC-E147-F1,10,5+4+1,10,x,"Off by one: a miscount, no group."
+sC-E147-F2,6,8-3+1,6,x,"Off by one: a miscount, no group."
+sC-E147-F3,8,6+1+1,8,x,"Off by one: a miscount, no group."
+sC-E147-F4,6,10-5+1,6,x,"Off by one: a miscount, no group."
+sC-E147-F5,9,3+5+1,9,x,"Off by one: a miscount, no group."
+sC-E147-F6,3,9-7+1,3,x,"Off by one: a miscount, no group."
+sC-E148-G1,10,1+8+1,10,x,"Off by one: a miscount, no group."
+sC-E148-G2,8,9-2+1,8,x,"Off by one: a miscount, no group."
+sC-E148-G3,8,4+3+1,8,x,"Off by one: a miscount, no group."
+sC-E148-G4,10,10-1+1,10,x,"Off by one: a miscount, no group."
+sC-E148-G5,11,5+5+1,11,x,"Off by one: a miscount, no group."
+sC-E148-G6,7,7-1+1,7,x,"Off by one: a miscount, no group."
+sC-E148-1,18,16+3-1,18,A,Counts 16 as the first step.
+sC-E148-2,16,10+6,16,I,Uses all 6 again after 1 made the ten.
+sC-E148-2,14,9+6-1,14,A,Counts 9 as a step.
+sC-E148-3,5,10-5,5,J,Takes all 5 from 10 after 3 already reached ten.
+sC-E148-3,18,13+5,18,D,Adds.
+sC-E148-4,17,17,17,K,Copies the known total.
+sC-E148-4,9,9,9,L,Gives the part that was taken.
+sC-E148-5,12,6+6,12,K,Copies the double without changing it.
+sC-E148-6,4,18-15+1,4,A,Counts 15 as a step.
+sC-E148-6,33,18+15,33,D,Adds.
+sC-E148-match,15,11+4,15,x,Counts each ten-strip as one.
+sC-E148-match,1014,1014,1014,X,Writes 10 tens as 10 and puts 14 after it.
+sC-E148-match,113,114-1,113,Y,Skips one square.
+sC-X149-add,53,50+3,53,R,Keeps 3 of the 13 ones and drops the new ten.
+sC-X149-add,73,56+7+10,73,S,Counts the new ten twice.
+sC-X149-story,15,12+3,15,W,Adds because the story says more.
+sC-X149-story,12,12,12,E,Gives Nell's number for Ray.
+sC-X149-strategy,3,10-7,3,J,Takes all 7 from 10 after 5 already reached ten.
+sC-X149-strategy,22,15+7,22,D,Adds.
+sC-X149-count,1006,1006,1006,X,Puts the 6 after 100.
+sC-X149-count,16,16,16,x,Drops the hundred.
+sC-X150-length,10,9+1,10,x,Counts the end line as one more unit.

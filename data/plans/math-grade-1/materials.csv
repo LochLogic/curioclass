@@ -205,7 +205,7 @@ day 65 half slip,65,65 66,unit 3 paper folder,student,courses/math-grade-1/u03-6
 day 66 half slip,66,66 67,unit 3 paper folder,student,courses/math-grade-1/u03-6/exit-66.md.,no
 day 67 half slip,67,67 69,unit 3 paper folder,student,courses/math-grade-1/u03-6/exit-67.md.,no
 Paper puppet for unit 3,40,40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 58 59 61 62 63 64 65,unit 3 teacher folder,room,"The unit 1 folded-paper puppet, or fold a new one. It always shows the right way first.",no
-Cube towers or ten-mark strips,47,47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64,tray,pair,"Ten snapped cubes at the table under an adult's eye, kept on trays; a folded ten-mark strip replaces a tower anywhere. Shared towers withdraw after day 64.",no
+Cube towers or ten-mark strips,47,47 48 49 50 51 52 54 55 56 57 58 59 60 61 62 63 64,tray,pair,"Ten snapped cubes at the table under an adult's eye, kept on trays; a folded ten-mark strip replaces a tower anywhere. Shared towers withdraw after day 64.",no
 Counted piece bags,47,47,tray,pair,"Adult-filled bags of 13, 15, 17 or 18 large paper pieces. Never 11 or 16.",no
 Cube or paper trains,54,54 55,tray,pair,"Three trains a story, cubes under supervision or folded paper strips with drawn segments.",no
 Unit 3 strategy folder,53,53 54 55 56 57 58 63 64 65 66 67 68 69 70,room box,student,"One folder a child for T53, P54, P55, M1 paper, M2, S63, S64, N65, M3 paper, S67, T67, S67b, C1 and C2.",no
@@ -268,7 +268,7 @@ Exit 91,91,91,Unit 4 print folder,student,courses/math-grade-1/u04-5/exit-91.md 
 About how many?,91,91,Unit 4 print folder,student,courses/math-grade-1/u04-5/estimate-practice.md Paper master; large marks and teacher read-aloud.,no
 Fresh comparisons,92,92 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/fresh-comparisons.md Paper master; large marks and teacher read-aloud.,no
 Fresh subtraction,92,92 95,Unit 4 print folder,student,courses/math-grade-1/u04-5/fresh-subtraction.md Paper master; large marks and teacher read-aloud.,no
-Ten-sticks and singles,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 95,Class trays,pair,Use large connecting cubes in marked towers or adult-prepared strips and pencil marks. Draw trays and handwrite cards. An adult counts loose pieces back in during the last turn. Cover during private mental evidence.,no
+Ten-sticks and singles,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 95 149,Class trays,pair,Use large connecting cubes in marked towers or adult-prepared strips and pencil marks. Draw trays and handwrite cards. An adult counts loose pieces back in during the last turn. Cover during private mental evidence.,no
 Folded cover for private work,71,71 80 89 90 91,Unit 4 print folder,student,"Fold plain scrap paper to cover earlier attempts, exposed models, feedback or the closed part of the packing record.",no
 Unit 5 family note,96,96,unit 5 paper envelope,student,courses/math-grade-1/u05-1/family.md.,no
 Tens and ones readiness paper,96,96,unit 5 paper envelope,student,courses/math-grade-1/u05-1/readiness.md.,no
@@ -492,7 +492,7 @@ share word cards,138,138 139 140 141,section folder,student,courses/math-grade-1
 loose comparison pieces,139,139,section folder,student,courses/math-grade-1/u07-3/loose-comparison-pieces.md. Adult precuts the semicircle and two comparable fourths. Put the straight radial sides together with the curved edges facing out to cover the semicircle. Use the long paper strips for the rectangle comparison. Do not display paired marked wholes.,no
 loose piece record,139,139,section folder,student,courses/math-grade-1/u07-3/loose-piece-record.md. Trace a detached practice half and mark where the two fourths touch. Keep the exit comparison marks separately as descriptive evidence.,no
 missing share practice,140,140,section folder,student,"courses/math-grade-1/u07-3/missing-share-practice.md. After shared worked cards are put away, have the partner name the empty share and draw its boundary on this practice card. Self-check with key-practice.md. The two practice shapes are independent and do not form a comparison pair.",no
-paper clock,141,141 142 143 144 145,section folder,student,"courses/math-grade-1/u07-4/paper-clock.md. An adult secures and covers the pivot and checks that the hands stay attached. If there is no fastener, use a penciled dial and redraw both hands together at each stage. The long hand shows minutes and the short hand shows hours.",no
+paper clock,141,141 142 143 144 145 150,section folder,student,"courses/math-grade-1/u07-4/paper-clock.md. An adult secures and covers the pivot and checks that the hands stay attached. If there is no fastener, use a penciled dial and redraw both hands together at each stage. The long hand shows minutes and the short hand shows hours.",no
 whole-hour clock cards,141,141,section folder,student,courses/math-grade-1/u07-4/whole-hour-practice.md. Build the 8:00 model with the hands from the paper clock. Draw both hands for 2:00. On the two started examples the digits tell which missing hand to draw. The key is for the teacher.,no
 clock motion cards,142,142,section folder,student,courses/math-grade-1/u07-4/clock-motion-cards.md. Adult cuts the sequence into cards and mixes the two faces. Use the unnumbered circle and strip first. Then put the printed half-past-four and five-o’clock faces in order while moving the paper hands forward. The minute hand travels halfway around from the top to the bottom. The hour hand moves only halfway to the next number.,no
 half-hour clock practice,143,143,section folder,student,"courses/math-grade-1/u07-4/half-hour-practice.md. Show the face at half past four with the :30 label. For 3:30 model setting the two hands from the digits, then cover the model. Use the partially shown face for hand-label practice. Never display the exit or record faces.",no
@@ -511,10 +511,10 @@ make equal shares and compare their sizes,137,137 138 139 140,section folder,roo
 read both clock hands and close the unit record,141,141 142 143 144 145 146,section folder,room,courses/math-grade-1/u07-4/opener.md.,no
 practice solids,129,129 130 131 145,practice stock tray,group,"Clean boxes, rolled tubes and adult-folded cones. Adult checks for damaged edges. Keep R2 and transfer stock separate.",no
 large paper tabs,130,130 134 135 136,practice stock tray,group,Fold widths of plain paper to bridge joins when reusable tabs are unavailable.,no
-adult-precut paper practice shapes,131,131 132 133 134 135 136 137 138 139 140,practice stock tray,pair,Use large scrap-paper cutouts as substitutes. Adults do all cutting.,no
+adult-precut paper practice shapes,131,131 132 133 134 135 136 137 138 139 140 150,practice stock tray,pair,Use large scrap-paper cutouts as substitutes. Adults do all cutting.,no
 private R2 solids,135,135 136,sealed assessment tray,student,"Use all four specified solids and one extra. In a no-kit room use stable clean boxes and adult-made plain tubes and cones, kept with the recording mat.",no
-private paper folders,129,129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 150,teacher cabinet,student,"Keep feedback, originals, dated revisions and stored observations; use an envelope when there is no folder.",no
-folded paper corner,134,134 135 136 146,practice stock tray,student,Adult folds a spare sheet edge to edge; no rigid square tool is needed.,no
+private paper folders,129,129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146 147 148 150 149,teacher cabinet,student,"Keep feedback, originals, dated revisions and stored observations; use an envelope when there is no folder.",no
+folded paper corner,134,134 135 136 146 150,practice stock tray,student,Adult folds a spare sheet edge to edge; no rigid square tool is needed.,no
 paper with pencils,129,129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144 145 146,student folder,student,"Use blank scrap paper for dot marks, sketches, extra work space and hand-drawn substitutes.",no
 paper share overlays,137,137 138 139 140,practice or sealed assessment tray,student,Use traced or stacked paper copies in place of clear plastic. Keep checked overlays in labeled envelopes.,no
 adult-secured paper pivot,141,141 142 143 144 145,clock model envelope,room,Cover the fastening point. In a no-kit room redraw both hands on pencil snapshots or move loose long and short paper hands.,no
@@ -596,3 +596,13 @@ Paper puppet,129,129 130 131 132 133 134 135 136 137 138 139 140 141 142 143 144
 folded practice strips,141,141,practice stock tray,student,"Two matching paper strips a child, one folded in half and one in fourths by an adult, for the day 141 warm-up retry. Scrap paper strips are the no-kit stand-in.",no
 hand-role card,142,142 144 145,Teacher folder,room,"One teacher-drawn card: a short hand labeled hour and a long hand labeled minute, for the error G repair and small group.",no
 taped prism and cone builds,145,145,practice stock tray,student,"One a child: a small clean box (or a folded paper prism) and a rolled paper cone, taped together by an adult before class, for the day 145 seam check.",no
+Class display: stories,147,147 149,Year-end check folder,student,"courses/math-grade-1/u07-4/display-147-stories.md Read aloud card by card; given, taken in and scored as the day 147 check; returned day 149.",no
+Class display: numbers and lengths,147,147 149 150,Year-end check folder,student,"courses/math-grade-1/u07-4/display-147-numbers.md Read aloud once; given, taken in and scored as the day 147 check; returned day 149, length boxes day 150.",no
+Station cards,147,147 148,Year-end teacher folder,room,"courses/math-grade-1/u07-4/station-147-148.md Teacher-held facts, count and number cards.",no
+Year-end strategy page,148,148 149,Year-end check folder,student,courses/math-grade-1/u07-4/strategy-148.md Read aloud once; scored as the day 148 check; returned day 149.,no
+Counting page,148,148 149,Year-end check folder,student,courses/math-grade-1/u07-4/counting-148.md Read aloud once; scored as the day 148 check; returned day 149.,no
+Year-end record,147,147 148 149 150,Year-end teacher folder,room,"courses/math-grade-1/u07-4/record-147-150.md Teacher record of marks, heard words, groups and Next need; for the teacher only.",no
+Year-end teacher key,147,147 148 149 150,Year-end teacher folder,room,courses/math-grade-1/u07-4/key-147-150.md For the teacher only.,no
+Day 149 transfer slip,149,149,Year-end check folder,student,courses/math-grade-1/u07-4/exit-149.md One assigned slip per child.,no
+Day 150 transfer slip,150,150,Year-end check folder,student,courses/math-grade-1/u07-4/exit-150.md One assigned slip per child.,no
+Precut paper length units,147,147 150,Class trays,student,"Ten equal large paper squares per child, adult-precut, counted out and back in; drawn squares replace them.",no
