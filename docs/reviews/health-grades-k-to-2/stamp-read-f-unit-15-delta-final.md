@@ -1,0 +1,7 @@
+STATUS: PASS
+Line: delta unit:health-grades-k-to-2:15
+RIPPLE: none
+The only change is in section 7 of docs/courses/health-grades-k-to-2/s15.md. Post-class marking moves from "met, partly or not yet" to "shown, shown with help, not yet seen" on each component. Three sentences are added: note partial independent evidence by step, leave missing observations blank, and keep the independent mark, using "shown with help" only on a successful prompted retry. This is the course's one marking scale in DEFAULTS.md, line 11, word for word as in s02, s06, s07, s09, s12 and s16. It also matches the section page u15-1.md, line 23 ("Use shown, shown with help, not yet seen throughout ... mark help only for a successful prompted retry"). Day 78's minutes (2+7+8+6+2+5 = 30), the marking time (2 minutes per child, about an hour for 30), the private retry before day 78 and the day 84 grouping are unchanged. Items 1 to 5, their codes and the days.csv day 78 row are untouched: the row still scores the goal-plan steps and the telling, judges NHES.S6.2.5 from the teacher's record and gives no grade on how well the goal went. "Leave missing observations blank" fits the opening sentence, which offers a retry to anyone not yet seen. Unit 15 has no rows in items.csv or errors.csv. There is no parent diff. Nothing below this plan is affected, since the section page already uses this scale.
+
+<!-- read-kind delta -->
+<!-- read-hashes {"unit:health-grades-k-to-2:15": {"docs/courses/health-grades-k-to-2/s15.md": "e9db24579abada8b"}} -->
