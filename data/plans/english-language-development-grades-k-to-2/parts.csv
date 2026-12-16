@@ -44,3 +44,9 @@ WIDA.ELD-MA.K.Inform.Interpretive,read,match,Match a supported printed relation 
 WIDA.ELD-MA.K.Inform.Expressive,page,show,"Show the sort, shape detail and comparison for a reader",6,6.1
 WIDA.ELD-MA.K.Inform.Expressive,report,describe,"Describe groups, a feature and a comparison for a listener",6,6.1
 ~WIDA.ELD-SI.K-3.Argue,reply,defend,Defend a placement and respond to another rule,6,6.1
+WIDA.ELD-LA.1.Inform.Interpretive,heading,identify,Identify the topic through a heading and organize heard facts around it,7,7.1
+WIDA.ELD-LA.1.Inform.Interpretive,caption,identify,Identify the caption giving a pictured fact,7,7.1
+WIDA.ELD-LA.1.Inform.Expressive,page,compose,"Compose a fact page with heading, caption, two facts and closing",7,7.1
+WIDA.ELD-LA.1.Inform.Expressive,tell,tell,Tell facts about a pictured tool,7,7.1
+~WIDA.ELD-SI.K-3.Inform,guide,give,"Give a partner usable information about a tool or routine, building to two ordered commands and a listener check",7,7.1
+~WIDA.ELD-SI.K-3.Inform,follow,follow,Follow two ordered classroom actions,7,7.1

@@ -165,6 +165,30 @@ from_day,to_day,what,where,minutes,error,note
 158,160,s06-I1a s06-I1b s06-I1c s06-I1d s06-I2 s06-I3a s06-I4a,sort,2,,"Return choices, revised page and both early talk rosters privately after all visits."
 159,160,s06-I3b s06-I4b,sort,1,,Return last roster privately. Respond by priority in groups.
 160,162,s06-R160a s06-R160b s06-R160c s06-R160d,Warm-up: Return,10,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+161,162,s07-X161,own,5,,Fold the name and detail contrast into retrieval. Give the private E161 cue during independent drawing. Check the new feature as each child places a word.
+162,163,s07-X162,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+163,164,s07-X163,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+164,165,s07-X164,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+165,166,s07-X165,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+166,167,s07-X166,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+167,168,s07-X167,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+168,169,s07-X168,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+169,170,s07-X169,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+170,171,s07-X170,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+171,172,s07-X171,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+172,173,s07-X172,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+173,174,s07-X173,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+174,175,s07-X174,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+175,176,s07-X175,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+176,177,s07-X176,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+177,178,s07-X177,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+178,179,s07-X178,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+179,180,s07-X179,Warm-up,5,,Return privately after linked turns. Replay a fictional contrast. All pairs retry. Sample previously unheard children and scan each final gesture.
+180,181,s07-X180,Warm-up,1,,Private cue at opening. Retry in solo time and revisit remaining needs in workshops on 184.
+181,184,s07-X181,own,5,,Last workshop. Contrast placing with using. Include the unheard pairs.
+182,184,s07-I1 s07-I2 s07-I3 s07-I4 s07-I5 s07-I6,sort,2,,Return marked pages and early visit records privately after every visit ends.
+183,184,s07-I4b s07-I5b s07-I6b,sort,1,,Return final visit records in the same private sort.
+184,205,s07-R184a s07-R184b s07-R184c s07-R184d s07-R184e s07-R184f,Set-up: Return,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 246,248,sC-246a sC-246b sC-246c sC-246d sC-246e sC-246w sC-246t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 247,248,sC-247t,Return,1,,Return second visit feedback privately. Mark only observed features.
 248,249,sC-248a sC-248b sC-248c sC-248d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.

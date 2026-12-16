@@ -1,0 +1,12 @@
+---
+piece: blank
+course: english-language-development-grades-k-to-2
+unit: 7.1
+stretch: 7
+version: draft 1, not yet taught
+credit: Curio Class originals, CC BY 4.0.
+teacher_note: Read across each row. Ask what sweeps dust, then what catches it. Children join each question mark to a picture.
+---
+# Which reply?
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:6in;height:auto" viewBox="0 0 516 270" role="img" aria-label="Class picture"><g stroke="#183749" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(3 3) scale(1)"><rect x="0" y="0" width="166" height="128" fill="white"/><rect x="77" y="6" width="12" height="55" fill="#ffd285"/><path d="M59 50H107L126 86H42Z" fill="#83d4cd"/><path d="M64 70L59 86M82 67V86M98 69L103 86" fill="none"/><circle cx="136" cy="86" r="3" fill="white"/><circle cx="146" cy="76" r="2" fill="white"/><text x="136" y="32" text-anchor="middle" font-family="Arial" font-size="24" stroke="none" fill="#183749">?</text></g><g transform="translate(173 3) scale(1)"><rect x="0" y="0" width="166" height="128" fill="white"/><text x="83" y="65" text-anchor="middle" font-family="Arial" font-size="24" stroke="none" fill="#183749">?</text></g><g transform="translate(343 3) scale(1)"><rect x="0" y="0" width="166" height="128" fill="white"/><text x="28" y="73" text-anchor="middle" font-family="Arial" font-size="19" stroke="none" fill="#183749">a</text><path d="M92 61L137 85L143 75L99 52Z" fill="#ffd285"/><circle cx="75" cy="42" r="35" fill="#e0edf6"/><text x="75" y="58" text-anchor="middle" font-family="Arial" font-size="52" stroke="none" fill="#183749">a</text></g><g transform="translate(3 135) scale(1)"><rect x="0" y="0" width="166" height="128" fill="white"/><rect x="73" y="5" width="18" height="48" fill="#83d4cd"/><path d="M53 40H111L145 88H16Z" fill="#ffd285"/><path d="M22 80H139M52 60L44 76M111 56L122 76" fill="none"/></g><g transform="translate(173 135) scale(1)"><rect x="0" y="0" width="166" height="128" fill="white"/><text x="83" y="65" text-anchor="middle" font-family="Arial" font-size="24" stroke="none" fill="#183749">?</text></g><g transform="translate(343 135) scale(1)"><rect x="0" y="0" width="166" height="128" fill="white"/><path d="M14 55L37 42H138V68H37Z" fill="#ffd285"/><rect x="127" y="42" width="25" height="26" fill="#f49792"/><path d="M37 42V68M14 55L24 50V60Z" fill="#183749"/></g></g></svg></div>
