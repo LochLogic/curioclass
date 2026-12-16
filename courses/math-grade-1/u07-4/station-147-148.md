@@ -8,7 +8,7 @@ teacher_note: Teacher-held cards for the year-end station; cut them apart. Day 1
 ---
 # Station cards
 
-<style>body.student { font-size: 28pt; }</style>
+<style>body.student { font-size: 18pt; } .student h2 { margin: .4em 0 0; }</style>
 
 ## F1
 

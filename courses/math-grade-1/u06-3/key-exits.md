@@ -37,7 +37,7 @@ Write the numbers from 98 to 103 in the boxes.
 
 ## s06-X120a
 
-How long is this strip? Mark your units on it.
+Mark your units on this strip. How long is it?
 
 **Answer.** 7 units, seven touching units with each joint marked. The unmarked strip is exactly seven supplied units long; loose equal units are on the table. The joints marked on the strip are the evidence; a count of 7 alone with no marks is shown with help.
 

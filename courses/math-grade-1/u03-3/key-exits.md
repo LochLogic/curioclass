@@ -36,7 +36,7 @@ Shape: Name a teen after its ones are taken. Practice changes ones with counters
 
 ## E52a (s03-X52a)
 
-Stem: How many shells are on the mat now? Write the number.
+Stem: Write how many shells are on the mat now.
 
 Key: 13.
 
@@ -48,7 +48,7 @@ Shape: Read a pictured take-from story, result unknown. Story practice acts stor
 
 ## E52b (s03-X52b)
 
-Stem: How many shells rolled away? Write the number.
+Stem: Write how many shells rolled away.
 
 Key: 3.
 

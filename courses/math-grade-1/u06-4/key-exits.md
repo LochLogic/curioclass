@@ -35,7 +35,7 @@ A strip is eight units long. A ribbon is three units longer. How long is the rib
 
 ## s06-X123a
 
-Some counters were on a tray. Seven were taken away. Nine are left. What equation shows the story?
+Some counters were on a tray. Seven were taken away. Nine are left. Write the story's equation.
 
 **Answer.** □ − 7 = 9, or 16 − 7 = 9 with sixteen traced to the start. Invented for practice. The picture shows sixteen counters with seven crossed out. Descriptive: start unknown is grade 2 proficiency.
 
@@ -59,7 +59,7 @@ Story A: some flowers were added. Write the missing number in its box.
 
 ## s06-X124b
 
-Story B: how many are yellow? Write it in its box.
+Story B: write how many are yellow in its box.
 
 **Answer.** 10, in a part box. Invented for practice. Picture B: fifteen flowers on a board, five dark (red) and ten light (yellow). The mat is one whole box over two part boxes. Judge only a 10 in a part box; 15 in the whole box and 5 in the other part box are welcome.
 

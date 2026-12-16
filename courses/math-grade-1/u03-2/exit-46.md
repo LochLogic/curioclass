@@ -12,4 +12,4 @@ teacher_note: Print before class; keep closed until the day 46 Exit ticket. Read
 <p style="font-size:18pt;margin:4px 0">Five plus three. Write the number.</p>
 
 <table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:4px">● ● ● ✓<br>counters</div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:4px">▭ ↑<br>cover and lift</div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:4px">▦ ▦<br>sort</div></td></tr></table>
-<p style="font-size:18pt;margin:4px 0">Which helped you with five plus three? Mark one.</p>
+<p style="font-size:18pt;margin:4px 0">Mark one: which helped you with five plus three?</p>

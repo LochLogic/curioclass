@@ -11,7 +11,7 @@ Teacher copy; never printed on a child's page. Mark shown, shown with help or no
 
 ## E54a (s03-X54a)
 
-Stem: Rin wants a ten first. Which two mats make ten? Circle them.
+Stem: Rin wants a ten first. Circle the two mats that make ten.
 
 Key: The eight and the two: 8 + 2 = 10.
 
@@ -23,7 +23,7 @@ Shape: Find the ten pair in a printed three-mat story. Train practice snaps cube
 
 ## E54b (s03-X54b)
 
-Stem: How many leaves in all? Write the number.
+Stem: Write how many leaves there are in all.
 
 Key: 13.
 

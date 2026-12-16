@@ -35,7 +35,7 @@ Shape: Answer one new fact to 10 on paper, no pieces. Routine rotations use the 
 
 ## E46b (s03-X46b)
 
-Stem: Which helped you with five plus three? Mark one.
+Stem: Mark one: which helped you with five plus three?
 
 Key: Any one routine picture; the teacher reads it beside E46a's answer.
 

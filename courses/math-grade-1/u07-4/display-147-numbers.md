@@ -8,44 +8,44 @@ teacher_note: Read all nine boxes aloud once at the start of the part, about 20 
 ---
 # Class display: numbers and lengths
 
-<style>body.student { font-size: 18pt; } .student pre { break-inside: avoid; }</style>
+<style>body.student { font-size: 16pt; } .student pre { break-inside: avoid; } .student h2 { margin: .4em 0 0; }</style>
 
 Invented for practice.
 
 ## 1
 
-<pre style="font: 18pt/1.3 monospace;">46 + 30 = ┌───┐      ▮ ▮ ▮ ▮  • • • • • •
+<pre style="font: 16pt/1.3 monospace;">46 + 30 = ┌───┐      ▮ ▮ ▮ ▮  • • • • • •
           └───┘</pre>
 
 ## 2
 
-<pre style="font: 18pt/1.3 monospace;">62 + 5 = ┌───┐
+<pre style="font: 16pt/1.3 monospace;">62 + 5 = ┌───┐
          └───┘</pre>
 
 ## 3
 
-<pre style="font: 18pt/1.3 monospace;">57 + 8 = ┌───┐
+<pre style="font: 16pt/1.3 monospace;">57 + 8 = ┌───┐
          └───┘</pre>
 
 ## 4
 
-<pre style="font: 18pt/1.3 monospace;">34 + 25 = ┌───┐
+<pre style="font: 16pt/1.3 monospace;">34 + 25 = ┌───┐
           └───┘</pre>
 
 ## 5
 
 Show how you add 45 + 27. Draw tens and ones, then write the total.
 
-<pre style="font: 18pt/1.3 monospace;">45 + 27 = ┌───┐
+<pre style="font: 16pt/1.3 monospace;">45 + 27 = ┌───┐
           └───┘</pre>
 
-<div style="border:2px solid;height:1.4in"></div>
+<div style="border:2px solid;height:1in"></div>
 
 ## 6
 
 Number the ribbons from shortest to longest.
 
-<pre style="font: 15pt/1.3 monospace;">│
+<pre style="font: 14pt/1.3 monospace;">│
 │ red   ════════════════════════              ( )
 │ blue  ════════════════════════════════════  ( )
 │ green ════════════════                      ( )
@@ -55,7 +55,7 @@ Number the ribbons from shortest to longest.
 
 The string fits the bench. It does not reach the end of the table. Which is longer?
 
-<pre style="font: 15pt/1.3 monospace;">bench: ┌──────────────────┐
+<pre style="font: 14pt/1.3 monospace;">bench: ┌──────────────────┐
        └──────────────────┘
 string ~~~~~~~~~~~~~~~~~~~~
 
@@ -67,7 +67,7 @@ string ~~~~~~~~~~~~~~~~~~~~</pre>
 
 How long is the pencil in squares?
 
-<pre style="font: 15pt/1.3 monospace;">◁━━━━━━━━━━━━━━━━━━━━
+<pre style="font: 14pt/1.3 monospace;">◁━━━━━━━━━━━━━━━━━━━━
 ┌──┬──┬──┬──┬──┬──┬──┐      squares: ┌───┐
 │  │  │  │  │  │  │  │               └───┘
 └──┴──┴──┴──┴──┴──┴──┘</pre>
@@ -76,7 +76,7 @@ How long is the pencil in squares?
 
 Which row measures the crayon the right way? Circle it.
 
-<pre style="font: 15pt/1.3 monospace;">crayon ▭▭▭▭▭▭▭▭▭▭▭▭▭▭
+<pre style="font: 14pt/1.3 monospace;">crayon ▭▭▭▭▭▭▭▭▭▭▭▭▭▭
        [][][]  [][][]
 
 crayon ▭▭▭▭▭▭▭▭▭▭▭▭▭▭

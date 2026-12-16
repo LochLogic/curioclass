@@ -8,7 +8,7 @@ teacher_note: Teacher-held cards for the facts station; cut them apart. Odd rost
 ---
 # Facts station cards
 
-<style>body.student { font-size: 28pt; }</style>
+<style>body.student { font-size: 20pt; } .student h2 { margin: .5em 0 0; }</style>
 
 ## A1
 

@@ -38,7 +38,7 @@ How long is the puppy path?
 
 ## s06-X127b
 
-The puppy path is twelve units. A plant path is three units shorter. How long is the plant path? Show it with bars.
+The puppy path is twelve units. A plant path is three units shorter. Draw bars: how long is it?
 
 **Answer.** 9 units. Bars of 12 and 9 from one start, the 3 marked at the end of the longer bar. Invented for practice. On a separate slip after the first is collected. Score the bars from one start and the length 9; 12 − 3 = □ is welcome, not required.
 

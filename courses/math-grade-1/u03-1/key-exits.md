@@ -11,7 +11,7 @@ Teacher copy; never printed on a child's page. Mark shown, shown with help or no
 
 ## E40a (s03-X40a)
 
-Stem: 0 + 9. Do you know it, or will you practice it? Mark one pocket.
+Stem: 0 + 9. Mark one pocket: do you know it, or will you practice it?
 
 Key: Either pocket; the choice is the child's own. Teacher value only: 9.
 
@@ -21,7 +21,7 @@ Shape: Four private know-or-practice choices on new facts, two operations. Fact 
 
 ## E40b (s03-X40b)
 
-Stem: 7 + 1. Do you know it, or will you practice it? Mark one pocket.
+Stem: 7 + 1. Mark one pocket: do you know it, or will you practice it?
 
 Key: Either pocket; the choice is the child's own. Teacher value only: 8.
 

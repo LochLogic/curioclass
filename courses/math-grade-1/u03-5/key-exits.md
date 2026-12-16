@@ -60,7 +60,7 @@ Shape: Show a two-stage removal on a printed teen. Removal practice moves paper 
 
 ## E61b (s03-X61b)
 
-Stem: How many are left? Write the number.
+Stem: Write how many are left.
 
 Key: 8.
 
@@ -84,7 +84,7 @@ Shape: Find a new teen difference from its ten and ones. Practice compares two m
 
 ## E63a (s03-X63a)
 
-Stem: Twelve take away nine. Cross out nine. How many are left? Write the number.
+Stem: Twelve take away nine. Cross out nine. Write how many are left.
 
 Key: 3.
 

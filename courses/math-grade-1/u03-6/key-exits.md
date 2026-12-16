@@ -23,7 +23,7 @@ Shape: Pick the helping fact for a new difference. Sort practice sorts differenc
 
 ## E65a (s03-X65a)
 
-Stem: The box is a number of kites. Which kites? Circle the picture.
+Stem: The box is a number of kites. Circle the picture that shows which kites.
 
 Key: The kites under the cloth, there first: 9 kites. Supported and unscored.
 
@@ -36,7 +36,7 @@ Shape: Point to the story part a box stands for. Related-story practice solves a
 
 ## E65b (s03-X65b)
 
-Stem: Which kites does the box stand for? Circle them.
+Stem: Circle the kites the box stands for.
 
 Key: The 6 kites blowing away.
 
