@@ -1346,3 +1346,16 @@ s02-K73-fog,Twig is vague.,,,AB,Check the marked part against the task and retry
 s02-K73-word,a,,,AM,Check the marked part against the task and retry privately.
 s02-K63-speech,Marks around Jo said.,,,AO,Point to the exact part on the practice line and try again.
 s02-K63-sound,Faint names the sound.,,,F,Point to the exact part on the practice line and try again.
+s02-K74-time,Stopping came first.,,,V,Return to the marked words and inspect the missed detail.
+s02-K74-root,ble,,,H,Return to the marked words and inspect the missed detail.
+s02-K74-size,Red tells size.,,,AF,Return to the marked words and inspect the missed detail.
+s02-K74-join,The bird turns away.,,,x,Return to the marked words and inspect the missed detail.
+s02-K75-date,The animal name tells when I wrote it.,,,L,Return to the marked words and inspect the missed detail.
+s02-K75-gap,Only the word bell needs support.,,,A,Return to the marked words and inspect the missed detail.
+s02-K75-root,invis is the shared root.,,,H,Return to the marked words and inspect the missed detail.
+s02-K76-word,Reads move and drops ment.,,,AM,Return to the marked words and inspect the missed detail.
+s02-K77-reason,The result explains how the clip works.,,,AJ,Return to the marked words and inspect the missed detail.
+s02-K77-limit,Two is unsupported.,,,A,Return to the marked words and inspect the missed detail.
+s02-K77-power,The shell lets it roll into a tight ball.,,,AK,Return to the marked words and inspect the missed detail.
+s02-K77-whole,Only g remains.,,,AM,Return to the marked words and inspect the missed detail.
+s02-K77-check,cover,,,AM,Return to the marked words and inspect the missed detail.
