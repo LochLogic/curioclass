@@ -154,12 +154,13 @@ names them.
   this kit; math binds from grade 1 once grade 1's first unit passes.
 - **Reads** (Lemay, 2026-12-14): a missing I2 or I3 is FIRM on a section plan or day written under this kit, SOFT on
   one written before it until its course's retrofit. Share ranges are SOFT everywhere.
-- **Lanes** (Lemay, 2026-12-14): section and day lanes start on 2026-12-18 only if this kit is merged; otherwise the
-  pool goes to unit plans, data jobs and key reads.
+- **Lanes** (Lemay, 2026-12-14): section and day lanes write under this kit only (merged 2026-12-14, KIT-VERSION 19, then 20).
 
 ## Reassessment gates
 
 **Passed:** R1, 2026-12-15 (Lemay: "Go, with the rule changes"; docs/reviews/day-engines/R1-R3-reassessment.md and r1-cold-read.md). The rule changes are in the engine table and rules above. Engines stay `provisional` until R4.
+
+**Status, 2026-12-16:** R3 passed (retrofit plan approved; the retrofit of written core days ran on 2026-12-15). R2 passed for science and social studies, not yet for math and ELA. Every non-core subject passed its proof unit. R4 is open. Cleared keys are in data/lanes/cleared.txt.
 
 Hard stops (Lemay, 2026-12-14: "lock in a few hard gates where we do a full reassessment of this implementation").
 At each gate the work named stops until Lemay reads a short reassessment and says go. The reassessment always asks
