@@ -30,12 +30,31 @@ time: a grade's section plans, then its days, then a retool, then the next grade
 **The waterfall** (Lemay, 2026-12-11). Codex runs the layers as lanes, each one grade behind the layer above: a
 grade's sections start once its units and the next grade's units are green, and its days once its sections and the
 next grade's sections are green. Key reads come after days (stage 5, "Keys after days"). Unit plans run in
-`scripts/codex-night/unit_lanes.py`, sections and days in `scripts/codex_lane.py` (one lane per subject). Only the
-core four subjects write days today; the other subjects stop at sections and plan data until the owner lifts the
-day hold (2026-12-12; `build/lanes/<lane>/ONLY` on the PC). Lanes skip days that are already signed off (science K
-to 3, and any course whose days carry a `signed-off` version line): a signed-off day changes only by the ripple rule
-(DESK-ANSWERS, 2026-12-06), never by a lane rewrite. The first run rewrote science K's (Lemay, 2026-12-12: not
-intended); the lane fix is with the Codex lanes.
+`scripts/codex-night/unit_lanes.py`, sections and days in `scripts/codex_lane.py` (one lane per subject). Lanes skip
+days that are already signed off: a signed-off day changes only by the ripple rule (DESK-ANSWERS, 2026-12-06), or by
+a retrofit the owner re-signs. Courses with some days get only the missing ones (fill mode). The non-core day hold
+(2026-12-12) lifts subject by subject when its proof unit passes (`proof:<lane>` in data/lanes/cleared.txt; all seven
+passed on 2026-12-15).
+
+**Retrofit lanes** (Lemay, 2026-12-15: "retrofit first, then work forward"). Written days are brought to the current
+kit by `retro-<subject>[-n]` lanes, one per course, one unit a job (docs/pipeline/kit/retrofit.txt), Claude reading
+two units per reader behind them. The first retrofit of every written core day finished on 2026-12-15.
+
+**The lanes** (how they run). Each lane is a scheduled task on the owner's PC with its own worktree and
+`lane/<lane>` branch; the runbook for starting, stopping and restarting them is on the PC
+(`_scratch\sd-lanes\README.md`). Rules learned the hard way:
+
+- A lane waits on a key in `build/lanes/<lane>/WAITING` (a gate, `r2:`, `r3:`, `proof:`, `skills:`); the lead clears
+  a key by a merged pull request that adds it to data/lanes/cleared.txt.
+- Before a restart each worktree merges origin/main and checks the exit status; on a conflict main wins by whole
+  files for the course paths. Never run a lane on a half-merged tree.
+- The soft floor is the PC's `CURIO_SOFT_FLOOR` environment value (code default 1 percent): check the PC, not main,
+  before saying what it is.
+- Lanes stop softly with a `STOP` file; a hard stop of the task leaves the runner's python alive (end it by PID).
+- Lane `plan-fix`, DATA and DAY jobs can turn a green unit plan or scope "changed"; the lead re-greens them with a
+  short delta read (pipeline/FINAL-READS.md, "Lane runs and re-greens").
+- Restarting a lane is on purpose, on the owner's word for that run (2026-12-15: all lanes but math disabled, their
+  task definitions kept).
 
 ### The same five parts at every stage
 

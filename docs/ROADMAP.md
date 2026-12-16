@@ -16,18 +16,20 @@ would stand up to a state adoption review (FOUNDATION section 1). The courses to
 school teaches from kindergarten to grade 12. Free for good: no paywall, no accounts, no ads, no tracking. Every
 course is finished to the bar; breadth is where the site ends up, not a reason to spread thin.
 
-## Where it stands (2026-12-12)
+## Where it stands (2026-12-16)
 
 - **Planning is green from the top down.** Every progression, course frame and scope and sequence of every active
   course has passed a Claude final read; world languages stay shelved. Unit plans are written in every active
   subject: the core four are green, the six core electives and the chain subjects were written by Codex lanes
   (Arts and Music by Gemini) and turn green by Claude final reads, nearly all done.
-- **Sections and days run as a Codex waterfall** (2026-12-11; COURSE-RUN.md, "The waterfall"): each layer one grade
-  behind the one above, keys after days. Its first run (Dec 11 to 12) wrote sections up through the grades and core
-  days (math K, social studies grade 4, the start of ELA K and science K). Only the core four write days for now.
-- **Days are the cost problem.** At the measured cost a day takes about 0.10 to 0.15 percent of a weekly Codex pool,
-  so the rest of the days need cheaper jobs (scripted data, smaller job packets, bigger day batches) before they can
-  all be written.
+- **Sections and days run as Codex lanes** (COURSE-RUN.md, "The waterfall" and "The lanes"): each layer one grade
+  behind the one above, keys after days. The first run (Dec 11 to 12) wrote sections up through the grades and core
+  days; the second (Dec 15) retrofitted every written core day to the lesson day engines (kit 20, docs/courses/
+  ENGINES.md), then wrote forward and proved each non-core subject's first unit. About 2,470 days are on main in 34
+  courses.
+- **Days are the cost problem.** A new day costs about 0.10 to 0.15 percent of a weekly Codex pool all in, a
+  retrofitted day far less (about 0.02 to 0.04), so new days still need cheaper jobs before all of them can be
+  written.
 - **Social studies sections K to 5 are green**, with key reads passing in K to 4 and grade 5 units 1 to 3. Science K
   to 3 days were signed off on 2026-11-23; social studies and ELA K to 3 days are written and fixed.
 - **Every subject outside the core four runs as a course chain** with open issues and outside work (AGENTS.md,
@@ -55,13 +57,13 @@ align up (AGENTS.md).
 
 | Subject | Done | Next |
 |---|---|---|
-| Social studies | Unit plans; sections K to 5; K to 3 days; grade 4 days (waterfall) | Grade 4 and 5 days, then their key reads; grade 6 and up |
-| Science | Unit plans; K to 3 days signed off | K to 3 to live (picture art, the owner's word); the lanes skip these signed-off days, then grade 4 and up |
-| ELA | Unit plans; K to 3 days | The waterfall's K data and days, then up |
-| Math | Unit plans; K sections and days (waterfall) | K finishes early in the next pool, then grade 1 |
+| Social studies | Unit plans; sections K to 5; days K to 4, grade 5 in part; all retrofitted to kit 20 | Grade 5 days, key reads; grade 6 and up |
+| Science | Unit plans; days K to 6; K to 3 retrofitted and re-signed off (2026-12-16) | K to 3 to live (picture art, the owner's word); grade 6 and up |
+| ELA | Unit plans; days K to 3, grade 4 started; Skills content grades 3 and 4 | R2 reads (grade 4), grade 5 Skills content, grade 4 and up |
+| Math | Unit plans; K days (retrofitted to kit 20); grade 1 days 1 to 150 | Grade 1 unit 8 (lane), grade 1 reads and keys, R2, then grade 2 |
 | Core electives | Unit plans (Codex, 2026-12-12) | Claude final reads, then sections |
-| Arts and Music | Frames, scopes; unit plans on file green | Grades 3 to 5 unit plans with Gemini, then up |
-| CS, health, PE, library, SEL, ELD, CTE | Unit plans (Codex unit lanes) | Sections up through the grades; days held |
+| Arts and Music | Frames, scopes; unit plans K to 8 on file (3 to 8 waiting for Claude's final reads) | Final reads, then grades 9 to 12 with Gemini |
+| CS, health, PE, library, SEL, ELD, CTE | Unit plans green; a proof unit each (sections and days) read and merged | Sections and days up through the grades |
 
 ## The layers
 
