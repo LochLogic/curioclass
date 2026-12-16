@@ -2,23 +2,23 @@
 piece: opener
 course: math-grade-1
 unit: 8.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Section 8.1 exit key
 
-Teacher copy. Read the cues aloud. Use shown, shown with help, and not yet seen where the response is judged. Keep unheard speech open. Attribute an error only when the child's marks or words show it.
+Keep this key with the teacher. Mark shown, shown with help or not yet seen. Record a letter only when the marks show that error, and record each error once.
 
 ## Day 151
 
-**s08-X151.** Show the addition fact this picture makes. 3 + 3 + 1 = 7, or 3 + 4 = 7 with the flap and tab joined. Look for marks linking all groups to one total. Accept a matching drawing, numbers or neutral dictation. Keep strategy evidence separate from mental fluency. Error A: 6. Starts one set of new counts at the held amount. Error A: 5. Starts both sets of new counts at the held amount.
+**s08-X151.** Write the addition fact for all the dots. Key: 4 + 5 = 9, or 5 + 4 = 9. Before the cue the teacher says that four dots are under the card. Look for a true fact that uses the hidden four, the five dots and the total 9. Accept the fact dictated to a neutral scribe. Error A: 4 + 5 = 8. Says four again on the first new dot. No letter: 5. Counts only the dots in view and leaves out the four under the card. Descriptive, no letter.
 
 ## Day 152
 
-**s08-X152.** Show the addition fact that puts all eight back together. 1 + 3 + 4 = 8, or 4 + 4 = 8 with the cup and bag joined. Look for four still on the mat and marks showing the two returned groups. Accept a picture, equation or neutral dictation that uses all locations. Error A: 4 + 4 = 7. Starts the four new counts with four.
+**s08-X152.** Write the addition fact that helps you find eight take away five. Key: 5 + 3 = 8, or 3 + 5 = 8. The slip prints 8 − 5 = □ and an empty line ___ + ___ = ___, with no dots. Look for an addition fact that joins the five taken away and the part left to make the whole, 8. The child may also fill the box. Error A: 5 + 4 = 8. Counts on from five and counts the five. No letter: 8 + 5 = 13. Adds the two printed numbers; the fact does not keep eight as the whole. Descriptive, no letter.
 
 ## Day 153
 
-**s08-X153a.** Which fact counts all the dots still outside the full ten? 4 + 1 + 3 = 8. Look for the fact that counts the three groups still outside. The moved dot belongs to the full ten. Error B: 5 + 1 + 3 = 9. Counts the moved dot in its former group.
+**s08-X153a.** Ring the ten fact that has the same total as seven plus six. Key: 10 + 3. The slip prints 7 + 6 and two choice boxes, 10 + 3 and 10 + 6. Three of the six fill the ten, so three stay outside it. Error B: 10 + 6. Moves three of the six into the ten but still counts all six.
 
-**s08-X153b.** Which strip finds how many tiles stayed out? The strip with 16 and 17. It shows 2 new counts. Look for the strip whose first new count comes after all fifteen put-away tiles. Keep the first panel covered until its mark is saved. Error A: 15, 16, 17. Includes the starting amount as a new count.
+**s08-X153b.** Ring the steps that find sixteen take away eight. Key: 16 − 6 − 2, which makes 8. Second panel, uncovered after E153a is saved. It prints 16 − 8 and two choice boxes, 16 − 6 − 2 and 16 − 6 − 8. Taking six reaches ten; two more of the eight are still to take. Error B: 16 − 6 − 8. Takes six to reach ten, then still takes all eight.

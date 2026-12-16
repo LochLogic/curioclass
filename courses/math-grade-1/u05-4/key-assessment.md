@@ -87,7 +87,7 @@ Shown: These ten circled ones are part of the 13 in 70 + 13. They make the eight
 
 ## s05-AF
 
-How would you fill in the new count label so another child can check it?
+How would you fill in the new count label so someone can check it?
 
 **Answer.** 75 squares. 50 + 10 = 60, 8 + 7 = 15, 60 + 15 = 75. Or 58 + 10 = 68, 68 + 2 = 70, 70 + 5 = 75.
 

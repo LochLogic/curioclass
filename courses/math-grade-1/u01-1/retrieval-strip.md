@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Read the five one-ask prompts in order after the day 1 Hook. Five minutes, all children answer concurrently. Record each kindergarten skill separately; use day 2 Match and record for misses. This is retrieval, not a readiness check.
+teacher_note: Read the five one-ask prompts in order in the day 1 Warm-up. Five minutes, all children answer concurrently. Record each kindergarten skill separately; use the first ten minutes of day 2 On your own for misses. This is retrieval, not a readiness check.
 ---
 # Remember
 
