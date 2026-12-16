@@ -107,6 +107,13 @@ def parse(v):
     out = {'draft': 1, 'read': '', 'signed': '', 'not_ready': False, 'other': []}
     for cl in [x.strip() for x in v.split(',') if x.strip()]:
         lo = cl.lower()
+        if lo.startswith('was:'):          # a retrofit line keeps the old status after "was:" (2026-12-14 run)
+            cl = cl[4:].strip()
+            lo = cl.lower()
+        r = re.fullmatch(r'retrofit draft (\d{4}-\d{2}-\d{2})', lo)
+        if r:                              # the engine retrofit: kept as a "retrofit DATE" clause once signed again
+            out['other'].append('retrofit ' + r.group(1))
+            continue
         m = re.fullmatch(r'draft(?: (\d+))?', lo)
         if m:
             out['draft'] = int(m.group(1) or 1)
@@ -216,6 +223,10 @@ def self_test():
           == 'draft 2, signed off 2026-11-23, not yet taught')
     check('idempotent', move(move('draft 1, not ready, not yet taught', 'signed-off', '2026-11-23'), 'signed-off',
                              '2026-11-23') == 'draft 1, signed off 2026-11-23, not ready, not yet taught')
+    check('a retrofit line signed again keeps the retrofit date and drops "was:"',
+          move('retrofit draft 2026-12-14, was: draft 1, grade read 2026-11-22, signed off 2026-11-23, not ready, '
+               'not yet taught', 'signed-off', '2026-12-16')
+          == 'draft 1, grade read 2026-11-22, signed off 2026-12-16, retrofit 2026-12-14, not ready, not yet taught')
     a = [{'day': '1', 'goal': 'x'}, {'day': '2', 'goal': 'y'}]
     it = [{'item_id': 's01-X1', 'day': '1', 'answer': '4'}]
     h1 = upstream(a, it)

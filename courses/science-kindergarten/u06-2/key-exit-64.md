@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key for day 64 exit pictures
 
-Teacher only. Keep this page apart from the [picture sets](cards-check-end.md). Read one prompt at a time. Each child touches a choice and leaves a pointer in place. Scan six tables of five before revealing the next picture. Check all four positions on each named set after class. Allow 30 seconds per child, 15 minutes total. Record each choice and support separately in X64a through X64d. Leave unseen responses blank. A wrong choice alone cannot tell you what the child believes. Keep the exit unscored.
+Teacher only. Keep this page apart from the [picture sets](cards-check-end.md). Read one prompt at a time. Each child touches a choice and leaves a pointer in place. Scan six tables of five before revealing the next picture. Check all four positions on each named set after class. After class, allow 30 seconds per child, 15 minutes total. Record each choice and support separately in X64a through X64d. Leave unseen responses blank. A wrong choice alone cannot tell you what the child believes. Keep the exit unscored.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

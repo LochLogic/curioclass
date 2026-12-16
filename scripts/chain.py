@@ -608,6 +608,11 @@ def delta_base(node):
     return None
 
 
+def _no_version(text):
+    """A day file without its front-matter `version:` line: the status day_version.py moves, which no read judges."""
+    return re.sub(r'(?m)^version:[^\n]*\n?', '', (text or '').replace('\r\n', '\n'), count=1)
+
+
 def regreen(node, dry=False):
     """Stamp a node green again when every file that moved since its passing stamp moved only mechanically."""
     r = stamp.latest().get(node)
@@ -642,6 +647,9 @@ def regreen(node, dry=False):
             return False, '%s: the text that was read is not in git history; it needs a read' % f
         if nf != f:
             old = _slice_text(nf, old.encode('utf-8'))
+        if re.search(r'/d\d{3}[a-z]?\.md$', nf) and _no_version(old) == _no_version(text_now(nf)):
+            why.append('%s: version line only (day_version.py: a grade read or sign-off)' % f)   # status, not text read
+            continue
         ok, w = mechanical(old, text_now(nf))
         if not ok:
             return False, '%s: %s' % (f, w)
@@ -1447,6 +1455,9 @@ def self_test():
             reset()
             assert not green('day:demo-k-2:1') and next_line('day:demo-k-2:1') == 'regreen day:demo-k-2:1'
             assert regreen('day:demo-k-2:1')[0] and green('day:demo-k-2:1')
+            # a sign-off moves only the version line: re-greened as status, never as a text change
+            assert _no_version('---\nversion: draft 1\n---\nA\n') == _no_version('---\nversion: draft 1, signed off 2026-12-16\n---\nA\n')
+            assert _no_version('---\nversion: x\n---\nA\n') != _no_version('---\nversion: x\n---\nB\n')
             # the unit plan changes for real: it alone is open; the section and day below are blocked
             (R / 'docs/courses/demo-k-2/s01.md').write_text('unit, with a new goal\n', encoding='utf-8')
             reset()
