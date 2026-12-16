@@ -2920,6 +2920,8 @@ lanes", "The lanes") and ENGINES.md.
   typed word.
 - **Stop all lanes but math** (Dec 15, 22:35 MST): math runs down to a 1 percent soft floor; the other 38 lane tasks
   are disabled with their definitions saved and restart only on purpose. Keep the scripts that work.
-- **Open, waiting on the owner:** PE and health check-note wording (the kit's "shown, shown with help, not yet seen"
-  against the frames' "met, partly, not yet"; recommendation: switch the frames to the kit wording in one pass);
-  the re-sign of retrofitted science K to 3; the R2 go for math and ELA.
+- **PE and health K to 2 marking words** (2026-12-16): switched to the kit's "shown, shown with help, not yet seen"
+  (the middle mark: seen on some tries, or only after a cue) in the frames, scopes, days.csv and unit plans, so every
+  K to 2 subject uses one scale (PR #1671). Lower layers align at their next edit.
+- **Open, waiting on the owner:** the re-sign of retrofitted science K to 3 (after their reads); the R2 go for math
+  and ELA.

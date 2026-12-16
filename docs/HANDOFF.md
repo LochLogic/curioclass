@@ -57,8 +57,9 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   every written core day to kit 20 (one `retro-<subject>[-n]` lane per course; done on main about 07:00 MST), then
   worked forward: science 6 and social studies 5 (gate R2), a proof unit in each of the seven non-core subjects
   (all read and merged), health K to 2 units 1 and 2 landed. Lemay stopped every lane but math at 22:35 MST on
-  2026-12-15 with about 2 percent of the pool left; the math lane writes math grade 1 unit 8 (days 151 to 160) and
-  its keys down to a 1 percent floor. The other 38 lane tasks are disabled with their setups saved; they restart only
+  2026-12-15 with about 2 percent of the pool left; the math lane was to write math grade 1 unit 8 down to a 1 percent
+  floor. It wrote unit 8's section plans (PR #1668) and then stopped at its DATA job (`math-grade-1:054:stopped`:
+  the job would not change existing unit 8 rows); it waits for the lead. The other 38 lane tasks are disabled with their setups saved; they restart only
   on purpose (COURSE-RUN.md, "The lanes"). Their open lane pull requests (#1410, #1415, #1423, #1435, #1531, #1566,
   #1580, #1581, #1652) hold work that still fails the gate or the chain lock: each is finished and merged, or
   closed, when its lane runs again. The next pool opens 2026-12-21 at 19:19 MST. Cost per piece:
@@ -86,7 +87,7 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   retrofit, and the picture art (manifest data/art/science-kindergarten/manifest.csv, 369 pictures; none on main
   yet). **Science grade 2:** three drawn cards for a blind read (issue #353, `outside-ok`).
 - **Math grade 1** (PR #1322, 2026-12-16): days 1 to 150 on main in the kit 20 day form, written and partly read by
-  Claude; the math lane writes unit 8 (days 151 to 160) and runs the keys. Not yet final-read: sections 6.5 and 7.1
+  Claude; the math lane wrote unit 8's section plans and owes its days (151 to 160) and the keys. Not yet final-read: sections 6.5 and 7.1
   to 7.4, days 147 to 150; key reads pass for unit 1 only (units 2 to 4 fixed, waiting for a blind reread).
 - **Math grade 2 unit 1** (draft PR #1324): 19 days in the day shape, written for a grade 2 teacher's review (the
   review that started the day shape, 2026-12-13). Her second look waits on the owner; then a fix pass, the key loop
@@ -125,19 +126,27 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades.
 
-1. **Until the pool resets (2026-12-21, 19:19 MST), in the cloud:** Claude final reads of the Arts and Music grades
-   3 to 5 and 6 to 8 unit plans; re-green any node a lane run turned "changed" (live list on curioclass.org/ops;
-   recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens"); the math grade 1 reads
-   left (above) once the math lane lands unit 8; the ELA R2 reads (grade 4 units 1 and 2, lane PR #1652); ELA grade 5
-   Skills content. Known lane leftovers: SEL's 8 unit plans and section 3.2 to re-green; PE unit plans 2 to 4 day
-   tables stale against days.csv (`plan.py tables`); the library lane's wait on a failed key draw (grade 1 job 021).
-   The ELD lane committed 22 unfinished `.md.tmp` read reports under docs/reviews/english-language-development-grades-k-to-2/:
-   finish or remove them with the ELD lane's next run. Lane recipes and briefs: the project's shared files,
-   curriculum/retrofit-reads/README.md.
-2. **Owner calls waiting:** re-sign the retrofitted science K to 3 days; the R2 go for math and ELA once their first
-   lane units are read; PE and health check-note wording (the kit's three-mark scale against the frames' "met,
-   partly, not yet": recommendation, switch the frames to the kit wording in one pass); the grade 2 teacher's second
-   look (R4).
+1. **Until the pool resets (2026-12-21, 19:19 MST), in the cloud:** every non-arts progression, frame, scope and
+   unit plan is green except math grade 1's scope (left to the math lane; re-green PR #1671, 2026-12-16). Next:
+   Claude final reads of the Arts and Music grades 3 to 5 and 6 to 8 unit plans; the reads science K to 3 needs
+   before its re-sign (K days 40 to 43 fail on timing; about 140 retrofitted days in grades 1 to 3 are unread); the
+   math grade 1 reads left (above); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
+   curioclass.org/ops; recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens").
+   Known leftovers:
+   - ELA R2: grade 4 unit 2's reads pass on branch `claude/ela4-r2` (lane/ela plus main) except days 74 to 80 (day 77
+     has no exit item). lane/ela cannot land yet: its unit 1 DATA jobs added skills rows that days 1 to 38 never use
+     (ELA 4 gate lines 205 to 301), and unit 1's days need rewriting in the engine shape.
+   - ELD K to 2: the final reads' RIPPLE means sections u03-1, u04-1, u06-1, u10-1, u12-1 and u14-1 and their check
+     days must follow the three-day talk-task schedule; days.csv check days 157, 203, 242, 292, 336, 449 and 477 miss
+     carried talk codes. The ELD lane committed 22 unfinished `.md.tmp` read reports under
+     docs/reviews/english-language-development-grades-k-to-2/: finish or remove them at its next run.
+   - PE and health K to 2 now use the kit's marks ("shown, shown with help, not yet seen") from the frame down to the
+     unit plans; some sections and days still say "met, partly": align them at their next edit. PE days.csv day 229
+     names three water rules health unit 13 lacks. PE unit plans 2 to 4 day tables are stale (`plan.py tables`).
+   - SEL's 8 unit plans and section 3.2 to re-green; the library lane's wait on a failed key draw (grade 1 job 021).
+   - Recipes and briefs: the project's shared files, curriculum/retrofit-reads/ and curriculum/regreen-reads/.
+2. **Owner calls waiting:** re-sign the retrofitted science K to 3 days (after the reads above); the R2 go for math
+   and ELA; the grade 2 teacher's second look (R4).
 3. **At the reset, on purpose:** restart the lanes the owner names (COURSE-RUN.md, "The lanes"): each worktree
    merges main first; the soft floor is the PC's `CURIO_SOFT_FLOOR` (1 since 2026-12-15). Then finish or close the
    nine open lane pull requests. Lanes write forward under kit 20: core days up the grades behind R2, non-core
