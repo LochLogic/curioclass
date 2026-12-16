@@ -513,3 +513,30 @@ s06-R160b,Spotted sphere.,,,B,Confirm on fresh material. Leave unheard turns bla
 s06-R160b,Plain cylinder.,,,P,Confirm on fresh material. Leave unheard turns blank.
 s06-R160c,More plain than dotted.,,,C,Confirm on fresh material. Leave unheard turns blank.
 s06-R160d,Only repeats an earlier size rule.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-P139-1,A group.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P140-1,Dotted counters.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P140-2,The group.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P140-3,Three alone.,,,x,Confirm on another arrangement before assigning a cause.
+s06-P140-4,A group.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P141-1,Keep more with squares first.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P146-1,Four corners alone.,,,L,Confirm on another arrangement before assigning a cause.
+s06-P147-1,Selects neither and names an unrelated object.,,,x,Confirm on another arrangement before assigning a cause.
+s06-P147-2,I picked it because I picked it.,,,G,Confirm on another arrangement before assigning a cause.
+s06-P150-1,Everyone can see my finger on my paper.,,,x,Confirm on another arrangement before assigning a cause.
+s06-P139-2,Names the helper alone.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P141-2,Long strips.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P142-1,Fewer short strips.,,,E,Confirm on another arrangement before assigning a cause.
+s06-P143-1,Indicates an unmatched big dot in the equal rows.,,,D,Confirm on another arrangement before assigning a cause.
+s06-P144-1,Shows the curve alone.,,,B,Confirm on another arrangement before assigning a cause.
+s06-P145-1,Square.,,,A,Confirm on another arrangement before assigning a cause.
+s06-P146-2,Repeats four sides.,,,F,Confirm on another arrangement before assigning a cause.
+s06-P148-1,It goes there.,,,G,Confirm on another arrangement before assigning a cause.
+s06-P149-1,Mine has dots.,,,H,Confirm on another arrangement before assigning a cause.
+s06-P150-2,Fewer long strips than short strips.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P151-1,Points to short strips.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P152-1,Repeats the size rule.,,,H,Confirm on another arrangement before assigning a cause.
+s06-P153-1,Three corners.,,,M,Confirm on another arrangement before assigning a cause.
+s06-P154-1,More short strips alone.,,,E,Confirm on another arrangement before assigning a cause.
+s06-P155-1,Touches big dots because each is larger.,,,Q,Confirm on another arrangement before assigning a cause.
+s06-P156-1,The bottom still has more.,,,D,Confirm on another arrangement before assigning a cause.
+s06-P157-1,Short strips.,,,C,Confirm on another arrangement before assigning a cause.
