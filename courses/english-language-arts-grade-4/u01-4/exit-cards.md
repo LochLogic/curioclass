@@ -11,6 +11,8 @@ teacher_note: Print only the current day as a half slip. Use separate reading co
 
 ## Day 14
 
+Use March 11.
+
 Name: ____________________    Date: ____________________
 
 Write an evidence note explaining what sparked Ben's revision.
@@ -21,6 +23,8 @@ __________________________________________________
 
 ## Day 15
 
+Use June 16.
+
 Name: ____________________    Date: ____________________
 
 Explain how Ben's writing problem changes by the ending, using a detail.
@@ -30,6 +34,8 @@ Response: ________________________________________
 __________________________________________________
 
 ## Day 16
+
+Use September 15 and May 6.
 
 Name: ____________________    Date: ____________________
 

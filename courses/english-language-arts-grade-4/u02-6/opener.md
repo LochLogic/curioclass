@@ -17,4 +17,6 @@ For error Z, identify which participant or part of the setting the reader cannot
 
 ## Before class
 
-Gather the component inspection sheet, saved passages, half slips, generated answer keys, folder materials and dated evidence sheets. On 69 and 72 use the partner rereading feedback card with taught prose and the whole verse. Hear the scheduled five and keep the actual record. In the writing blocks hear six briefly and collect the other 24 written responses. Return their notes in the next named part. On 72 put written notes on eligible links, endings and precise words so children can revise them independently on 73.
+Gather the component inspection sheet, saved passages, half slips, private answer keys, folder materials and dated evidence sheets. On 69 and 72 use the partner rereading feedback card with taught prose and the whole verse. Hear the scheduled five and keep the actual record. During practice hear six turns of 45 seconds each. Collect the other 24 responses on paper. Return their notes in the next named part. On 72 put written notes on eligible links, endings and precise words so children can revise them independently on 73.
+
+On teaching days, cut out just the dated pair of dictation blanks. Collect both spellings before giving the word analysis strip. Return a private cue at the next group.

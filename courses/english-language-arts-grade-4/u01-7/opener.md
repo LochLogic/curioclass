@@ -23,7 +23,11 @@ Essay structure is opening, two aspect sections, and a related ending. Inspect o
 
 ## Word work
 
-Day 20 establishes schwa as an unstressed vowel sound whose spelling must be checked, using pencil. Day 22 establishes stress as a syllable given greater emphasis: photograph/photography shifts stress; nation/national does not. Day 31 teaches scrib/script as writing; day 37 teaches tract as pulling through tractor/traction, after assessment collection. Familiar patterns and affixes are retrieved with a brief explanation when prior teaching is uncertain. Keep day 29 probe words off earlier practice.
+Use skills-key.md privately before class. Cut skills-paper.md into practice, spelling and daily boxes. Keep the two spelling lines separate from both practice and the printed word. Read the whole practice set aloud. Check a doubtful spelling by guide words. For a missed blend, return to the first lost sound, then blend again. A second miss goes to the small group. Use the current log to choose three readers with unopened passages. Keep their first reads private.
+
+Return spelling and word boxes in the next teaching Word work. Return both days 33 and 34 in day 37 Feedback. Keep actual oral evidence separate from written divisions.
+
+Keep the private word card with the teacher. Give five first turns each on days 29, 31, 32, 33, 34 and 37. Each set retries after written feedback on days 30, 32, 33, 34, 37 and 38 respectively. Hold the hallway passage until day 32. Use only the opening on day 29, including at home.
 
 ## Errors and response
 
@@ -41,7 +45,7 @@ Return papers on dates in handbacks.csv. One earliest need receives five Opening
 
 ## Before class and materials
 
-Use exit-cards.md to select the daily reading leaf and matching half-sheet exit. Longer verse stays on its reading leaf, outside the half sheet. Print authorized reading leaves, current inspection cards, source tags, feedback sheet, lined folder pages, and record continuation. Teacher-only pieces: inspection-key.md and exit-key.md; section 1.6 also uses convention-key.md. Use u01-1/assessment-key.md for unit assessment components. Use administration.md and performance-figures.md in section 1.8 for the live scene. Read keys before class; keep them off student copies. Use pencils and dictionaries or a printed reference. A board replaces a projector. Paper figures replace performers. No visitor or recording is required.
+Print the current reading and half slip from exit-cards.md, inspection-cards.md and record.md. Keep inspection-key.md, exit-key.md and u01-1/assessment-key.md private. Set out pencils, folders, source tags and spelling references. Reserve Dickinson paragraphs 3 and 4, then Frost paragraphs 5 and 3 for the first readers on days 28, 29, 31 and 32 respectively. Use december-opening.md and december-rest.md separately.
 
 ## Evidence, access and care
 

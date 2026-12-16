@@ -21,6 +21,8 @@ __________________________________________________
 
 ## Day 2
 
+Use September 20.
+
 Name: ____________________    Date: ____________________
 
 Explain Ben's thought about his unfinished notebook, using a detail.
@@ -31,6 +33,8 @@ __________________________________________________
 
 ## Day 3
 
+Use October 9.
+
 Name: ____________________    Date: ____________________
 
 Infer Ben's feeling about visitors adding writing, using a detail.
@@ -40,6 +44,8 @@ Response: ________________________________________
 __________________________________________________
 
 ## Day 4
+
+Use October 5 opening.
 
 Name: ____________________    Date: ____________________
 

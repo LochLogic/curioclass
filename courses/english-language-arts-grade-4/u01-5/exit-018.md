@@ -11,14 +11,18 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
+Use the Day 18 reading.
+
 Claims:
 Rossetti's later book contained poems for children.
 Rossetti probably wanted children to read her poems.
 
 Label each supplied claim as stated or inferred.
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________

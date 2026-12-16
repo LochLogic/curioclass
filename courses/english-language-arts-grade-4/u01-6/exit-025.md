@@ -11,11 +11,15 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
+Use the Day 25 reading.
+
 Draft: The poem has things. The things keep going.
 Develop this paragraph with a fitting link and precise words from the poem.
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________
