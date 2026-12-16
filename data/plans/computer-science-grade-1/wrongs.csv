@@ -50,3 +50,13 @@ s01-P4b,Shows the last work.,,,K,Use only for this evidence. Count a linked swap
 s01-P4c,Go Home or Close ticket.,,,G,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
 s01-P4d,Silent refusal only.,,,H,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
 s01-P4d,Hands it over.,,,I,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1-1,Pick it up right away.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P1-2,Only my turn goes after the break.,,,C,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P2-1,Point to the fork.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P2-2,Mime poking with a fork.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P2-3,Enlarge the letter.,,,B,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P3-1,Keep playing.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P3-2,Touchpad.,,,A,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P4-1,Point to the home address.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P4-2,The next person has to sign in.,,,G,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P6-1,Point to the ruler.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
