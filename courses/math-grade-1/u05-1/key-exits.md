@@ -11,7 +11,7 @@ Teacher copy. Use shown, shown with help, or not yet seen. Mark a letter only wh
 
 ## s05-X96a
 
-How many squares will the tag show when we put these in?
+How many squares will the tag show when the packet goes in?
 
 **Answer.** 56 squares. 53 + 3 = 56.
 
@@ -23,7 +23,7 @@ Shown: Marks 56; the original five tens stay. Not yet seen: Marks 11 by counting
 
 ## s05-X96b
 
-How many squares will this tag show when we put the strips in?
+How many squares will the tag show when the strips go in?
 
 **Answer.** 84 squares. 34 + 50 = 84.
 
@@ -35,7 +35,7 @@ Shown: Marks 84, with a sketch showing eight tens and four ones. Not yet seen: M
 
 ## s05-X97
 
-How many are there when you put these groups together?
+How many are there when you put these two groups together?
 
 **Answer.** 66. Two tens join four tens; two ones join four ones.
 
@@ -48,7 +48,7 @@ Shown: Six ten-strips and six single marks, 66. Not yet seen: Six sticks and six
 
 ## s05-X98
 
-What number sentences tell how you put these groups together?
+What number sentences show how these groups go together?
 
 **Answer.** 96. 60 + 30 = 90, 2 + 4 = 6, 90 + 6 = 96.
 
@@ -61,7 +61,7 @@ Shown: Writes the three true steps above beside the relevant units. Not yet seen
 
 ## s05-X99
 
-How did you work out the total?
+How did you work out 61 plus 7?
 
 **Answer.** 68. For example, 1 + 7 = 8 and 60 + 8 = 68.
 

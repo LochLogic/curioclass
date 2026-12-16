@@ -19,9 +19,9 @@ Move the ones for 26 plus 8.
 
 ## P101-trade
 
-Check the finished drawings for 28 plus 5.
+Two finished drawings: 26 plus 8 and 28 plus 5. Ring the one that counts a ten twice.
 
-33. Use the drawing with three strips and three singles.
+The 28 plus 5 drawing: three strips and thirteen singles is 43, but 28 + 5 = 33. The 26 plus 8 drawing, three strips and four singles, 34, is right.
 
 Three strips and thirteen singles gives 43 by keeping the traded ten twice.
 

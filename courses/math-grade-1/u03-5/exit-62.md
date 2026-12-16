@@ -2,16 +2,12 @@
 piece: blank
 course: math-grade-1
 unit: 3.5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Before class print this half slip. Keep it closed until day 62 Exit ticket. Read the exact stems and picture labels aloud. Teacher key: courses/math-grade-1/u03-5/key-exits.md.
+teacher_note: Print before class; keep closed until the day 62 Exit ticket. Read "Invented for practice" aloud on a story, then the picture words, then each stem exactly, one ask at a time. Teacher key: courses/math-grade-1/u03-5/key-exits.md. Read the equation aloud, then the stem.
 ---
 # Exit 62
 
-<p style="font-size:18pt;margin:4px 0">How can this ten show what stays when 7 come off 14?</p>
-
-| &nbsp; | &nbsp; |
-| :---: | :---: |
-| ● ● ● ● ●<br>● ● ● ● ● | ● ● ● ● |
-
-<div style="height: 1.3em; border: 1px solid black"></div>
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><table style="border-collapse:collapse;border:3px solid #000;display:inline-table;vertical-align:bottom;margin:4px"><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr><tr><td style="border:1px solid #000;width:16px;height:12px"></td></tr></table></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><span style="font-size:22pt;letter-spacing:6px">● ● ● ●</span></td></tr></table>
+<p style="font-size:18pt;margin:4px 0"><b style="font-size:24pt">14 − 7 = <span style="display:inline-block;width:1.6em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span></b></p>
+<p style="font-size:18pt;margin:4px 0">Fourteen take away seven. How many are left? Use the ten and the four.</p>

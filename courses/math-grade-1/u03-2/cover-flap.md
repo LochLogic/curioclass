@@ -2,16 +2,12 @@
 piece: blank
 course: math-grade-1
 unit: 3.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Adult folds the lower strip as a flap. Use one invented scene at a time and lift to verify. A folded scrap and two hand-drawn trays work.
+teacher_note: One a child. Fold the flap down over the left panel to hide the start; lift it to check. Used again on days 65 and 66. A paper scrap is an equal flap.
 ---
-# Paper cover and two-panel story mat
+# Flap card and two-panel story mat
 
-| Before | After |
-| :---: | :---: |
-| <div style="height: 2.5em; border: 1px solid black"></div> | <div style="height: 2.5em; border: 1px solid black"></div> |
-
-| Cover | Move |
-| :---: | :---: |
-| <div style="height: 2.5em; border: 1px solid black"></div> | <div style="height: 2.5em; border: 1px solid black"></div> |
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;width:10em;height:8em">at the start</div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;width:10em;height:8em">then</div></td></tr></table>
+<p style="font-size:18pt;margin:4px 0">Flap</p>
+<div style="border:2px dashed #000;width:10em;height:8em;background:#eee"></div>

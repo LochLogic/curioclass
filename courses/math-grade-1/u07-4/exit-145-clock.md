@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 7.4
 version: draft 1, not yet taught
 credit: ours
-teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. Give the clock after the copy and count. Before class the copy and clock panels can be printed together and separated by an adult.
+teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. Give the clock after the copy slip is collected. Before class the copy and clock panels can be printed together and separated by an adult.
 ---
 # Exit ticket 145 clock
 

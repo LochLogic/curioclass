@@ -17,7 +17,7 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-X130b.** Trace the first build inside your new one. Traces around the original joined cube and prism together. The trace includes both initial solids and leaves the added cylinder outside. Error D: Traces two separate solids after pulling the first build apart.
 
-**s07-X130c.** What shapes are in your build? Cube, rectangular prism, cylinder. Match the three paper picture labels to the parts or accept the corresponding words. Judge names separately from the join.
+**s07-X130c.** What shapes are in your build? Cube, rectangular prism, cylinder. Accept the three word labels circled, copied or matched to the right parts, or the names transcribed exactly. A match made only after the picture row is uncovered is shown with help. Judge names separately from the join.
 
 **s07-X131a.** Circle shapes that belong together because of their sides. Both triangles for three straight sides, or both triangles and the square for only straight sides. Credit another consistent side rule only if the group includes all and only its members. Error A: Circles only the upright triangle because the other is turned.
 

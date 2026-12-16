@@ -17,9 +17,9 @@ Show how sixteen makes a ten with ones left.
 
 One closed mark groups exactly ten; the six further ones are indicated by marks or a numeral.
 
-Shown: Circles ten and puts a 6 beside the untouched squares. Not yet seen: Labels the collection 7 after reading the circled ten as one square (D).
+Shown: Circles ten and puts a 6 beside the untouched squares. Not yet seen: Labels the collection 7 after reading the circled ten as one square; no letter, the miss goes to day 97 Rebuild bundles.
 
-- 7 (D). Counts the circled group as one square.
+- 7 (no letter). Counts the circled group as one square; the miss goes to day 97 Rebuild bundles.
 
 ## s05-R96b
 
