@@ -2923,5 +2923,5 @@ lanes", "The lanes") and ENGINES.md.
 - **PE and health K to 2 marking words** (2026-12-16): switched to the kit's "shown, shown with help, not yet seen"
   (the middle mark: seen on some tries, or only after a cue) in the frames, scopes, days.csv and unit plans, so every
   K to 2 subject uses one scale (PR #1671). Lower layers align at their next edit.
-- **Open, waiting on the owner:** the re-sign of retrofitted science K to 3 (after their reads); the R2 go for math
-  and ELA.
+- **Science K to 3 re-signed off** (2026-12-16, on Lemay's pre-approval) after their retrofit final reads (PR #1670).
+- **Open, waiting on the owner:** the R2 go for math and ELA.

@@ -58,7 +58,7 @@ align up (AGENTS.md).
 | Subject | Done | Next |
 |---|---|---|
 | Social studies | Unit plans; sections K to 5; days K to 4, grade 5 in part; all retrofitted to kit 20 | Grade 5 days, key reads; grade 6 and up |
-| Science | Unit plans; days K to 6; K to 3 retrofitted and waiting for the owner's re-sign | K to 3 to live (re-sign, picture art, the owner's word); grade 6 and up |
+| Science | Unit plans; days K to 6; K to 3 retrofitted and re-signed off (2026-12-16) | K to 3 to live (picture art, the owner's word); grade 6 and up |
 | ELA | Unit plans; days K to 3, grade 4 started; Skills content grades 3 and 4 | R2 reads (grade 4), grade 5 Skills content, grade 4 and up |
 | Math | Unit plans; K days (retrofitted to kit 20); grade 1 days 1 to 150 | Grade 1 unit 8 (lane), grade 1 reads and keys, R2, then grade 2 |
 | Core electives | Unit plans (Codex, 2026-12-12) | Claude final reads, then sections |

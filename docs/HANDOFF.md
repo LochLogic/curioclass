@@ -73,8 +73,8 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   v2 reports it (`report --triage`, `shape --course`). KIT-VERSION 20. Gates (ENGINES.md, "Reassessment gates"): R1
   passed 2026-12-15; R3 passed and the retrofit ran; R2 passed for science and social studies (data/lanes/cleared.txt),
   not yet for math and ELA; every non-core subject's proof unit passed (`proof:<lane>`), which lifts its day hold; R4
-  (the grade 2 teacher's review and one full grade) is open. Signed-off science K to 3 days were retrofitted and wait
-  for Lemay to re-sign them. ELA 3 to 5 Skills content is built and read for grades 3 and 4 (`skills:<course>`);
+  (the grade 2 teacher's review and one full grade) is open. Science K to 3's 328 days were retrofitted, final-read and
+  re-signed off on 2026-12-16 (PR #1670, Lemay's pre-approval). ELA 3 to 5 Skills content is built and read for grades 3 and 4 (`skills:<course>`);
   grade 5 is next.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
@@ -85,8 +85,8 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   only at its next edit or read.
 - **One source for answers:** science K's exit and assessment keys are built from items.csv (scripts/keypages.py);
   other courses convert when they reach key reads (social studies K to 4 done).
-- **Science K, the go-live pilot:** open are the K and 1 progression re-reads, the owner's re-sign after the
-  retrofit, and the picture art (manifest data/art/science-kindergarten/manifest.csv, 369 pictures; none on main
+- **Science K, the go-live pilot:** open are the K and 1 progression re-reads, the readers' optional
+  days.csv and items.csv data fixes and the older unit plan minute tables (PR #1670 reports), and the picture art (manifest data/art/science-kindergarten/manifest.csv, 369 pictures; none on main
   yet). **Science grade 2:** three drawn cards for a blind read (issue #353, `outside-ok`).
 - **Math grade 1** (PR #1322, 2026-12-16): days 1 to 150 on main in the kit 20 day form, written and partly read by
   Claude; the math lane wrote unit 8's section plans and owes its days (151 to 160) and the keys. Not yet final-read: sections 6.5 and 7.1
@@ -131,8 +131,7 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
 1. **Until the pool resets (2026-12-21, 19:19 MST), in the cloud:** every non-arts progression, frame, scope and
    unit plan is green except math grade 1's scope (PR #1322 changed days.csv rows for days 147 to 150; it needs one
    delta read of `ss:math-grade-1`; re-green PR #1671, 2026-12-16). Next:
-   Claude final reads of the Arts and Music grades 3 to 5 and 6 to 8 unit plans; the reads science K to 3 needs
-   before its re-sign (K days 40 to 43 fail on timing; about 140 retrofitted days in grades 1 to 3 are unread); the
+   Claude final reads of the Arts and Music grades 3 to 5 and 6 to 8 unit plans; the
    math grade 1 reads left (above); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
    curioclass.org/ops; recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens").
    Known leftovers:
@@ -148,7 +147,8 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
      names three water rules health unit 13 lacks. PE unit plans 2 to 4 day tables are stale (`plan.py tables`).
    - SEL's 8 unit plans and section 3.2 to re-green; the library lane's wait on a failed key draw (grade 1 job 021).
    - Recipes and briefs: the project's shared files, curriculum/retrofit-reads/ and curriculum/regreen-reads/.
-2. **Owner calls waiting:** re-sign the retrofitted science K to 3 days (after the reads above); the R2 go for math
+2. **Owner calls waiting:** merge PR #1670 (science K to 3 re-sign; gate green, auto mode
+   needs your tap); the R2 go for math
    and ELA; the grade 2 teacher's second look (R4).
 3. **At the reset, on purpose:** restart the lanes the owner names (COURSE-RUN.md, "The lanes"): each worktree
    merges main first; the soft floor is the PC's `CURIO_SOFT_FLOOR` (1 since 2026-12-15). Then finish or close the
@@ -156,7 +156,7 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    sections and days from their proof units.
 4. **Key reads after days** (kit 18): a Codex contributor key read per unit, then Claude's key loop (COURSE-RUN.md
    stage 5) turns the unit green.
-5. **Science K to 3 to live:** every node read and stamped green, the owner's re-sign, picture art made and checked,
+5. **Science K to 3 to live:** every node read and stamped green (done with PR #1670), picture art made and checked,
    then the owner's word to add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until all
    curriculum is written.
 6. **Tools, steps 2 to 5 of Track 1:** once every unit plan of every subject is written and green (only the newest
