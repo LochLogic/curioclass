@@ -1,0 +1,13 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 2.1
+stretch: 2
+version: draft 1
+credit: ours
+teacher_note: Hold for day 8. Left to right, seated before the game, moving fast with ribbons, putting them away. Mark the strip, then use the slip and Exit box.
+---
+
+# Bo
+
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="110" viewBox="0 0 450 110" style="width:100%;height:auto;max-width:6.6in" role="img" aria-label="Bo" fill="none" stroke="#19364a" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="146" height="106" rx="4" fill="#fff"/><rect x="36" y="71" width="52" height="8" rx="4" fill="#fff"/><path d="M42 79V99M81 79V99" fill="none"/><g transform="translate(61 40) scale(1)"><path d="M-6 30L15 32V51H22M-8 31L-7 38H6V54H12" fill="none"/><path d="M-13 30L-9 10H9L13 30Z" fill="#6cc392"/><path d="M-9 15L2 22L22 15M9 14L20 18" fill="none"/><ellipse cx="0" cy="0" rx="13" ry="13" fill="#d99969"/><path d="M-13 0Q-14 -17 3 -14Q15 -12 13 -2L6 -8Q2 -3 -13 0" fill="#19364a"/><ellipse cx="-5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><ellipse cx="5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><path d="M-3 6Q0 8 3 6" fill="none"/></g></g><g transform="translate(150 0) scale(1)"><rect x="2" y="2" width="146" height="106" rx="4" fill="#fff"/><g transform="translate(72 34) scale(1)"><path d="M-7 29L-19 45L-29 36M7 30L22 50H30" fill="none"/><path d="M-13 30L-9 10H9L13 30Z" fill="#6cc392"/><path d="M-9 14L-26 1M9 14L24 -4" fill="none"/><ellipse cx="0" cy="0" rx="13" ry="13" fill="#d99969"/><path d="M-13 0Q-14 -17 3 -14Q15 -12 13 -2L6 -8Q2 -3 -13 0" fill="#19364a"/><ellipse cx="-5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><ellipse cx="5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><path d="M-3 6Q0 8 3 6" fill="none"/></g><path d="M46 35Q20 3 12 44T37 72L30 62Q5 74 20 32L46 35Z" fill="#f58268"/><path d="M96 30Q134 8 132 46T106 78L114 65Q135 65 125 34Z" fill="#ffcf55"/></g><g transform="translate(300 0) scale(1)"><rect x="2" y="2" width="146" height="106" rx="4" fill="#fff"/><g transform="translate(54 41) scale(1)"><path d="M-8 28L-16 53H-22M8 28L15 53H21" fill="none"/><path d="M-13 30L-9 10H9L13 30Z" fill="#6cc392"/><path d="M-9 14L-19 30M9 14L19 30" fill="none"/><ellipse cx="0" cy="0" rx="13" ry="13" fill="#d99969"/><path d="M-13 0Q-14 -17 3 -14Q15 -12 13 -2L6 -8Q2 -3 -13 0" fill="#19364a"/><ellipse cx="-5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><ellipse cx="5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><path d="M-3 6Q0 8 3 6" fill="none"/></g><rect x="79" y="63" width="56" height="34" rx="4" fill="#bbdef0"/><path d="M73 71Q95 21 101 66L117 64Q91 5 73 71Z" fill="#f58268"/></g></svg>
