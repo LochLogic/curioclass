@@ -43,7 +43,6 @@ from_day,to_day,what,where,minutes,error,note
 19,20,s03-E2,Picture,0,B,Return privately after both turns. Combine related misses in one comparison. Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
 19,20,s03-E3,Note,5,C,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
 19,20,s03-E4,Note,0,D,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
-20,22,s03-X20a s03-X20b s03-X20c s03-X20d,On your own: Reader repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 28,29,sC-E28-1a,Contents,2,F,Use the question to compare heading meanings. Return privately. Group by first miss.
 28,29,sC-E28-1b,Contents,1,G,Align a paper edge with the chosen line. Return privately. Group by first miss.
 28,29,sC-E28-2a,Cover,2,H,Separate the book name from the writer. Return privately. Group by first miss.

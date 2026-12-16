@@ -90,3 +90,7 @@ s03-X20b,My helper was nice.,,,B,Accept identification by point and action by ge
 s03-X20b,Names a bystander as the lifter.,,,G,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
 s03-X20c,Jules Sol only on the finished note.,,,C,"Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
 s03-X20d,A Nest in a Tree only on the finished note.,,,D,"Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-P15-1,Just make it up.,,,x,Point to the folded bird book or describe looking inside for a detail. Accept another relevant source.
+s03-P16-1,The mouse is up in the tree.,,,A,Accept any detail on the mouse spread when the paper reaches the speaker.
+s03-P17-1,Lia Day.,,,x,Accept Bo Lee on the mouse cover. For the retry accept Ada Pine on the gate cover.
+s03-P18-1,Nest places for the colors.,,,x,Match the choice to the question. Use Feathers for colors or Materials for the nest mix.
