@@ -98,7 +98,7 @@ Shown: 8 then 7; seven remaining dots marked | Not yet seen: 9 then 8, answer 8,
 
 ## s01-X5a
 
-Count on or count back for 8 - 1. Mark your count.
+Mark a count on or back for 8 - 1.
 
 Answer: 7; hold 8 and count back to 7; or seven steps up from 1 to 8; or seven steps back from 8 to 1.
 
@@ -112,16 +112,17 @@ Shown: 8 held, one back step to 7; or seven marked steps from 1 to 8 or from 8 t
 
 ## s01-X5b
 
-Count on or count back for 5 + 5. Mark your count.
+Mark a count on or back for 5 + 5.
 
 Answer: 10; hold 5 and count 6, 7, 8, 9, 10.
 
-The child chooses the method. Keep one five counted, then mark five new words. Counting all ten from one is neither method in the directions, so it does not show counting on. Counting back here has no error letter: describe it.
+The child chooses the method. Keep one five counted, then mark five new words. Counting all ten from one is neither method in the directions, so it does not show counting on. Stepping back five from 5 to 0, treating plus as taking away, is I. Any other count back is described without a letter.
 
 Shown: 5 held; 6, 7, 8, 9, 10 marked | Not yet seen: 5, 6, 7, 8, 9, error A
 
 - 9 with five as the first step: error A. Counts the start.
 - All counters numbered 1 to 10: error C. Recounts instead of holding a group.
+- 0, after stepping back five from 5: error I. Treats plus as taking away.
 
 ## s01-X6a
 
@@ -137,7 +138,7 @@ Shown: 6 held; 7, 8, 9 marked | Not yet seen: 6, 7, 8, error A
 
 ## s01-X6b
 
-Count on or count back for 7 - 2. Mark your count.
+Mark a count on or back for 7 - 2.
 
 Answer: 5; 6, 5 when counting back; or five steps up from 2 to 7; or five steps back from 7 to 2.
 

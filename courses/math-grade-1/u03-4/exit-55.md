@@ -2,18 +2,12 @@
 piece: blank
 course: math-grade-1
 unit: 3.4
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Before class print this half slip. Keep it closed until day 55 Exit ticket. Read the exact stems and picture labels aloud. Teacher key: courses/math-grade-1/u03-4/key-exits.md.
+teacher_note: Print before class; keep closed until the day 55 Exit ticket. Read "Invented for practice" aloud on a story, then the picture words, then each stem exactly, one ask at a time. Teacher key: courses/math-grade-1/u03-4/key-exits.md.
 ---
 # Exit 55
 
-<p style="font-size:18pt;margin:4px 0">How would you move these stars to make ten and keep them all?</p>
-
-| &nbsp; | &nbsp; | &nbsp; |
-| :---: | :---: | :---: |
-| ★ ★ ★ ★ | ★ ★ ★ ★ ★ | ★ ★ ★ ★ ★<br>★ |
-
-| &nbsp; | &nbsp; |
-| :---: | :---: |
-| <div style="height: 2.5em; border: 1px solid black"></div> | <div style="height: 1.3em; border: 1px solid black"></div> |
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:6px;display:inline-block;min-width:4em"><span style="font-size:18pt;letter-spacing:6px">★ ★ ★ ★</span></div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:6px;display:inline-block;min-width:4em"><span style="font-size:18pt;letter-spacing:6px">★ ★ ★ ★ ★</span></div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:6px;display:inline-block;min-width:4em"><span style="font-size:18pt;letter-spacing:6px">★ ★ ★ ★ ★ ★</span></div></td></tr></table>
+<p style="font-size:18pt;margin:4px 0">Draw the stars again. Put two mats that make ten in the big box. Put the other mat in the small box.</p>
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:3px solid #000;width:14em;height:6em"></div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:3px solid #000;width:7em;height:6em"></div></td></tr></table>

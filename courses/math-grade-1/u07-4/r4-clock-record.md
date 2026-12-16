@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 7.4
 version: draft 1, not yet taught
 credit: ours
-teacher_note: Give six independent paper minutes outside the child’s oral turn. Keep the cards from other groups and preserve first marks. On 143 use the 10:30 writing and 1:30 drawing as descriptive practice.
+teacher_note: Give six independent paper minutes outside the child’s oral turn. Keep the cards from other groups and preserve first marks. On 143 the second clock writing and the last digit card drawing are descriptive practice.
 ---
 # R4 independent clock record
 

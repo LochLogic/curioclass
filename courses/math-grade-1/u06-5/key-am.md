@@ -2,41 +2,41 @@
 piece: story
 course: math-grade-1
 unit: 6.5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Measurement record key
 
-Teacher copy. Use shown, shown with help, or not yet seen. Date later help and retain the first paper.
+Teacher copy. Use shown, shown with help, or not yet seen. Date later help and keep the first paper.
 
 ## s06-AM-length
 
 How long is this rectangle in these units?
 
-**Answer.** 9 units. Retain nine equal touching copies and a drawing with matching unit boundaries.
+**Answer.** 9 units, nine copies touching from end to end, drawn with matching boundaries. The unmarked rectangle is exactly nine supplied units long.
 
-- 8 copies spaced across the whole. Error C. Accepts gaps.
+- 8. Error C. Spaces the copies out along the rectangle.
 
 ## s06-AM-space
 
-Would you use this count for the rectangle's length?
+What is wrong with row 1? Mark it.
 
-**Answer.** No. There is uncovered space between the pieces. Mark one gap in the row.
+**Answer.** The uncovered space between the fourth and fifth pieces is marked. The same nine-unit rectangle with eight equal pieces and a one-unit space between the fourth and fifth.
 
-- Yes, because all pieces are equal. Error C. Accepts a gapped row.
+- Marks nothing; says eight is the length. Error C. Counts gapped pieces as a length.
 
 ## s06-AM-overlap
 
-Would this row give the rectangle's length?
+What is wrong with row 2? Mark it.
 
-**Answer.** No. Some length is covered twice. Mark an overlap in the row.
+**Answer.** The two places covered twice are marked. Ten equal pieces with two half-unit overlaps across the nine units. Accept both overlaps marked; one of two marked is shown with help.
 
-- Yes, because the pieces touch. Error D. Accepts overlapping units.
+- Ten, because every piece touches. Error D. Accepts overlapping pieces.
 
 ## s06-AM-mixed
 
-Can this count go on a label for the rectangle's length?
+What is wrong with row 3? Mark it.
 
-**Answer.** No. Some pieces have different lengths. Mark two unequal pieces.
+**Answer.** The double piece is marked as a different size. Seven singles and one double piece, all touching, across the nine units.
 
-- Yes, because all the ends touch. Error E. Treats unequal pieces as one size.
+- Eight units. Error E. Counts unequal pieces as equal units.

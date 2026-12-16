@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: D1 only, day 15. Six original imaginary animals, no wings/fins/spikes or cloud-creature icons. Each group picks three pictured options. Copy selected pictures onto large paper slips, one anonymous slip per child; optional pretend slip, two groups of 15. Say invented for practice. Keep exact mixed raw list with displays; missing members get invented slips, not a preset scoring distribution.
+teacher_note: D1 only, day 15. Six original imaginary animals, no wings/fins/spikes or cloud-creature icons. Each group picks three pictured options. Print and cut this strip as the slips, one per child plus spares; each child circles one of the group's three chosen pictures, folds the slip and drops it in: one anonymous slip per child; optional pretend slip, two groups of 15. Say invented for practice. Keep exact mixed raw list with displays; missing members get invented slips, not a preset scoring distribution.
 ---
 # Imaginary choices
 

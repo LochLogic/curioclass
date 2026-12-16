@@ -2,16 +2,11 @@
 piece: blank
 course: math-grade-1
 unit: 3.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Model how the leaving group fits the box. Use large paper pins drawn as diamonds, with no sharp objects. Teacher practice key: the missing change is five.
+teacher_note: Day 52 written task: draw one acted story as a strip and ones, mark the leaving group, write its equation.
 ---
-# Rin and the paper pins
+# Take-from story record
 
-| Before | Stayed | Left |
-| :---: | :---: | :---: |
-| ▰<br>◆ ◆ ◆ ◆ ◆ ◆ ◆ | ▰<br>◆ ◆ | <div style="height: 1.3em; border: 1px solid black"></div> |
-
-17 − □ = 12
-
-Invented for practice.
+<div style="border:2px solid #000;min-height:8em;margin:6px 0;font-size:14pt;padding:2px">my drawing</div>
+<p style="font-size:18pt;margin:4px 0"><span style="display:inline-block;width:2.4em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span> − <span style="display:inline-block;width:2.4em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span> = <span style="display:inline-block;width:2.4em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>

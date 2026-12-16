@@ -13,7 +13,7 @@ We are keeping a counted group in mind and counting on. We also sort objects and
 
 If you wish, count a few large paper squares together. Cover them and add one or two more. Ask, “How many altogether?” Let your child move squares, point or say counting words. There is no race. Stop whenever you wish; nothing needs to be sent back.
 
-## Español
+## Spanish
 
 Estamos recordando un grupo ya contado y seguimos contando desde ese número. También clasificamos objetos y mostramos las elecciones con una marca por cada elección. Los dibujos que nombran los grupos ayudan a leer nuestras representaciones.
 

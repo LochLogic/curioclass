@@ -1043,7 +1043,7 @@ def ctx_list(course, unit):
             print('```diff\n%s```\n' % (git('diff', c, '--', p) or '(no diff in git: the change is uncommitted)\n'))
 
 
-def ctx_settle(course, unit, page, report, reopen=()):
+def ctx_settle(course, unit, page, report, reopen=(), dry=False):
     """Record a delta read of one page: its context items keep their read at the page as it now stands; items named in
     reopen lose their mark and go back to a blind reader."""
     page = page.replace('\\', '/')
@@ -1054,6 +1054,10 @@ def ctx_settle(course, unit, page, report, reopen=()):
         sys.exit('keyread: no delta read is due on %s' % page)
     if set(reopen) - set(v['context']) - set(v['edited']):
         sys.exit('keyread: --reopen names items not on that page: ' + ', '.join(sorted(set(reopen) - set(v['context']))))
+    if dry:
+        print('%s (dry run): %d items would keep their read, %d reopened' % (
+            page, len(v['context']) - len(set(reopen) & set(v['context'])), len(reopen)))
+        return
     every = unit_items(course, unit)
     rows = {r['item_id']: r for r in every}
     path = plans(course) / 'item-reads.csv'
@@ -1733,7 +1737,7 @@ def main():
         if a.what == 'list':
             ctx_list(a.course, a.unit)
         elif a.what == 'settle':
-            ctx_settle(a.course, a.unit, a.page, a.report, ids(a.reopen))
+            ctx_settle(a.course, a.unit, a.page, a.report, ids(a.reopen), a.dry_run)
         else:
             migrate(a.course, a.dry_run)
     else:

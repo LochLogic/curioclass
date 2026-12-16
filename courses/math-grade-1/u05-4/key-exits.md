@@ -11,7 +11,7 @@ Teacher copy. Use shown, shown with help, or not yet seen. Mark a letter only wh
 
 ## s05-X108
 
-How did you put these two groups together?
+How did you put 49 and 23 together?
 
 **Answer.** 72. 49 + 1 = 50, then 50 + 22 = 72. Or 40 + 20 = 60, 9 + 3 = 12, 60 + 12 = 72.
 
@@ -24,7 +24,7 @@ Shown: Moves one of the 23 to 49, then accounts for two tens and two remaining l
 
 ## s05-X109
 
-A child counts 38 books on one shelf and 29 on another. How many books are on the two shelves together?
+Mina counts 38 books on one shelf and 29 books on another. How many books are on the two shelves?
 
 **Answer.** 67 books. 30 + 20 = 50, 8 + 9 = 17, 50 + 17 = 67.
 
