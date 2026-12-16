@@ -141,7 +141,7 @@ from_day,to_day,what,where,minutes,error,note
 134,135,s05-I3b s05-I4b,sort,1,,"Private return after all visits. Include all rosters, even early visits."
 136,138,sC-136a sC-136b sC-136t sC-136x,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 137,138,sC-137t sC-137x,Return,1,,Return second visit feedback privately. Mark only observed features.
-138,139,sC-138a sC-138b sC-138c sC-138d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
+138,139,sC-138a sC-138b sC-138c sC-138d sC-138n,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
 246,248,sC-246a sC-246b sC-246c sC-246d sC-246e sC-246w sC-246t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 247,248,sC-247t,Return,1,,Return second visit feedback privately. Mark only observed features.
 248,249,sC-248a sC-248b sC-248c sC-248d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.

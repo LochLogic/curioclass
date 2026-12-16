@@ -216,7 +216,7 @@ job,110,110 111 112,class packet,room,job.md Show only during the private job tu
 draft,111,111 112,private folder,student,draft.md Use for the first draft. Return for revision before scoring.,no
 bench draft,111,111 112,private folder,student,Work on draft.md. Give written cues before revision.,yes 112
 paper and crayons,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135,private folder,student,"Include scrap boards, counter circles, folded strips and folders.",no
-helper record,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135,teacher envelope,room,record.md Private copy per task.,no
+helper record,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137,teacher envelope,room,record.md Private copy per task. Carry unscored into the kindergarten year-end check.,no
 jobs,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 135,teacher envelope,pair,jobs.md Read every word aloud.,no
 bank,114,114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135,private folder,student,bank.md Mix icons. At checks only levels 1 and 2.,no
 helpers,115,115 116 117,teacher envelope,room,helpers.md Read every word aloud.,no
@@ -267,3 +267,8 @@ lunch,133,133,teacher envelope,room,lunch.md Private. Hold until the named task.
 makers,133,133 134,private folder,student,makers.md Private. Hold until the named task.,no
 games,134,134,teacher envelope,room,games.md Private. Hold until the named task.,no
 helper page,133,133 134 135,private folder,student,One uninterrupted assessment across two days. No feedback until day 135.,no
+year-end listening sheet,136,136 137 138,private folders,student,Day 136 side 1. Cover each response. Return privately on day 138.,no
+seal and ring cards,136,136 137,private folders,class,Clean copy of day 136 side 1 bottom and day 137 side 1. Keep pairs separate.,no
+year-end retry strips,138,138,private folders,student,Day 138 side 2. Give only the assigned row.,no
+paper and crayons,136,136 137 138,private folders,student,"Cover sheets, drawing pages and practice scraps.",no
+screen,136,136 137,visit table,class,Use a standing folder for privacy.,no
