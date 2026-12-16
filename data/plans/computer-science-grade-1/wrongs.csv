@@ -112,3 +112,33 @@ s02-X14a9,Replaces the tune immediately.,,,J,Code only when the cause is visible
 s02-X14a10,Adds a device with no change in the tune.,,,I,Code only when the cause is visible. Check picture meanings first.
 s02-X14a6,Only people can sort four lengths.,,,G,Use only for explicit exclusion.
 s02-P14-1,Points to headphones.,,,,Review pickup versus playback with gestures. Do not use a Unit 2 letter for this hardware reminder.
+s03-X15,The jump count stays because only one number shows.,,,G,Use only with evidence after checking access.
+s03-X16,"Left, left, tap.",,,A,Use only with evidence after checking access.
+s03-X16,"Tap, left for both panels.",,,K,Use only with evidence after checking access.
+s03-X17,It starts when I lay the cards.,,,C,Use only with evidence after checking access.
+s03-X17,"Tap, right once, step.",,,D,Use only with evidence after checking access.
+s03-X18,Last forward.,,,E,Use only with evidence after checking access.
+s03-X18c,Two left after a left turn and one step.,,,J,Use only with evidence after checking access.
+s03-X19b,Unchanged right moves up a square.,,,J,Use only with evidence after checking access.
+s03-X20,"Forward, forward, right, tap.",,,A,Use only with evidence after checking access.
+s03-X20,"Tap, forward, right, forward.",,,B,Use only with evidence after checking access.
+s03-X20,"Tap, forward, right.",,,K,Use only with evidence after checking access.
+s03-X20b,The final turn travels one square.,,,J,Use only with evidence after checking access.
+s03-E1,"Left, forward, right, forward, tap.",,,A,Use only with evidence after checking access.
+s03-E1,"Tap, right, forward, left, forward.",,,B,Use only with evidence after checking access.
+s03-E2,Starts on assembly.,,,C,Use only with evidence after checking access.
+s03-E2,"Tap, forward, left once.",,,D,Use only with evidence after checking access.
+s03-E3a,Last forward.,,,E,Use only with evidence after checking access.
+s03-E3b,"Tap, left, forward, right, forward.",,,F,Use only with evidence after checking access.
+s03-E4a,Score stays because only one score shows.,,,G,Use only with evidence after checking access.
+s03-E4a,Date of birth changes on birthdays.,,,H,Use only with evidence after checking access.
+s03-E4b,Picture alone after locating the word.,,,I,Use only with evidence after checking access.
+s03-X22,"Right, forward, left, forward, forward, tap.",,,A,Use only with evidence after checking access.
+s03-X22,"Tap, left, forward, right, forward, forward.",,,B,Use only with evidence after checking access.
+s03-X22a1,Starts on assembly.,,,C,Use only with evidence after checking access.
+s03-X22a1,"Tap, forward once, left, forward.",,,D,Use only with evidence after checking access.
+s03-X22a2,Last forward.,,,E,Use only with evidence after checking access.
+s03-X22a3,"Tap, right, left, forward, forward.",,,F,Use only with evidence after checking access.
+s03-X22a4,Loose count stays because one amount shows.,,,G,Use only with evidence after checking access.
+s03-X22a4,Date of birth changes each birthday.,,,H,Use only with evidence after checking access.
+s03-X22a5,Picture alone after locating the label.,,,I,Use only with evidence after checking access.
