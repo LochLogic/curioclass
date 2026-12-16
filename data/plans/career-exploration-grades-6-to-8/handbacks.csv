@@ -265,3 +265,31 @@ from_day,to_day,what,where,minutes,error,note
 81,82,Private plan slip,Warm-up,0,,Read together with the written field cue in its one minute.
 71,82,Two learner slips,Warm-up,0,,Read with lesson feedback.
 84,85,s06-X84,On your own,1,,Return one private cue at the start of independent work.
+85,86,s07-X85,Warm-up,5,F,"Contrast, fresh retry and recheck. Folded path returns on 88."
+86,87,s07-X86,Warm-up,5,G,"Contrast, fresh retry and recheck. Folded path returns on 92."
+87,88,s07-X87,Warm-up,5,K,"Contrast, fresh retry and recheck."
+88,89,s07-X88,On your own,5,J,"Contrast, fresh retry and recheck. Pause for desk visit."
+89,90,s07-X89,Warm-up,5,L,"Contrast, fresh retry and recheck."
+90,91,s07-X90,Warm-up,5,N,"Contrast, fresh retry and recheck."
+91,92,s07-X91,Warm-up,5,F,"Contrast, fresh retry and recheck."
+92,94,s07-X92,repair,5,G,"Contrast, fresh retry and recheck. First five minutes of groups."
+94,95,s07-X94,set-up,0,I,Private cue in returned folder before the check. No scored retry.
+93,94,s07-S1,repair,10,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S2,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S3,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S4,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S5,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S6,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S7,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S8,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-S9,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-P1,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-P2,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-P3,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-P4,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-P5,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-P6,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-D1,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-D2,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+93,94,s07-D3,repair,0,,Shared ten minutes after E92. One priority per student in parallel groups.
+91,92,Written feedback on folder,Warm-up,0,,Read beside E91. Apply throughout revision.
