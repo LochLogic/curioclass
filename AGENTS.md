@@ -152,7 +152,8 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
   call, for a safety fix. Writing upstream is never blocked. A layer above that the same pull request turns green with its own new passing final read
-  counts as green for the layers below it (Lemay, 2026-12-15: section and days read in one batch land together).
+  counts as green for the layers below it (Lemay, 2026-12-15: section and days read in one batch land together). So does a layer green at head
+  whose passing final read of that head text is already on main (a lane's text read on a branch and filed first).
 - **Turning green again.** `chain.py queue` gives the cheapest read for each open node. `regreen <node>` (spelling,
   punctuation, case, generated tables only; never a number, an id or a word that carries meaning) re-stamps with no
   read, and the layers below stay green. `delta <node>` is a small-change read of the diff (at most 15 percent of the
