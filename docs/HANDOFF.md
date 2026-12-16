@@ -59,7 +59,9 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   (all read and merged), health K to 2 units 1 and 2 landed. Lemay stopped every lane but math at 22:35 MST on
   2026-12-15 with about 2 percent of the pool left; the math lane was to write math grade 1 unit 8 down to a 1 percent
   floor. It wrote unit 8's section plans (PR #1668) and then stopped at its DATA job (`math-grade-1:054:stopped`:
-  the job would not change existing unit 8 rows); it waits for the lead. The other 38 lane tasks are disabled with their setups saved; they restart only
+  the job would not change existing unit 8 rows). It is parked for the reset. To go on: read the 054 report (unit 8
+  timing, the E151 case conflict), fix those rows by hand or with a one-off note that allows edits, mark 054 done,
+  and DAY 8.1 to 8.3 (job 055) runs. The other 38 lane tasks are disabled with their setups saved; they restart only
   on purpose (COURSE-RUN.md, "The lanes"). Their open lane pull requests (#1410, #1415, #1423, #1435, #1531, #1566,
   #1580, #1581, #1652) hold work that still fails the gate or the chain lock: each is finished and merged, or
   closed, when its lane runs again. The next pool opens 2026-12-21 at 19:19 MST. Cost per piece:
@@ -127,13 +129,14 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades.
 
 1. **Until the pool resets (2026-12-21, 19:19 MST), in the cloud:** every non-arts progression, frame, scope and
-   unit plan is green except math grade 1's scope (left to the math lane; re-green PR #1671, 2026-12-16). Next:
+   unit plan is green except math grade 1's scope (PR #1322 changed days.csv rows for days 147 to 150; it needs one
+   delta read of `ss:math-grade-1`; re-green PR #1671, 2026-12-16). Next:
    Claude final reads of the Arts and Music grades 3 to 5 and 6 to 8 unit plans; the reads science K to 3 needs
    before its re-sign (K days 40 to 43 fail on timing; about 140 retrofitted days in grades 1 to 3 are unread); the
    math grade 1 reads left (above); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
    curioclass.org/ops; recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens").
    Known leftovers:
-   - ELA R2: grade 4 unit 2's reads pass on branch `claude/ela4-r2` (lane/ela plus main) except days 74 to 80 (day 77
+   - ELA R2: grade 4 unit 2's reads pass on branch `claude/ela4-r2` (lane/ela now points at it) except days 74 to 80 (day 77
      has no exit item). lane/ela cannot land yet: its unit 1 DATA jobs added skills rows that days 1 to 38 never use
      (ELA 4 gate lines 205 to 301), and unit 1's days need rewriting in the engine shape.
    - ELD K to 2: the final reads' RIPPLE means sections u03-1, u04-1, u06-1, u10-1, u12-1 and u14-1 and their check
