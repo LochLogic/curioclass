@@ -9,7 +9,7 @@ credit: ours
 
 ## Actions and changes
 
-Start with the two library scenes and the question about showing what happens. The retrieval follows the hook, then the separate workroom story is read twice. Take an action apart before naming the start, change and result. Tie movements to plus and minus on day 17, then compare the amounts on either side of an equation on day 18.
+Start with the two library scenes and the question about showing what happens. The retrieval warm-up comes first; then the hook, then the separate workroom story, read twice. Take an action apart before naming the start, change and result. Tie movements to plus and minus on day 17, then compare the amounts on either side of an equation on day 18.
 
 ## The mathematics
 
@@ -19,7 +19,7 @@ A joining action adds pieces to the counted start. A removal action takes pieces
 
 A: read the equal sign both ways. C: place the change label on the moved group. H: start the next count with the first new piece. I: cross out only the pieces that leave.
 
-Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Synthesis and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
+Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Partners and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
 
 ## Supplies
 

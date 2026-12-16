@@ -2,17 +2,24 @@
 piece: opener
 course: math-grade-1
 unit: 8.2
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 ---
 # Section 8.2 opener: find the missing amount
 
-Review Grade 1's Twelve-cell story inventory, Labeled tape diagram and Cover one quantity in a labeled model. Act out each kind on fresh paper before asking children to draw it. Review change as the amount that joins or leaves. Part names a group within the whole. The unknown is the amount to find. A label names the group. Difference is the length left over after matching. Review Kindergarten's more, fewer, numeral and Echo supplied start then continue.
+Days 154 to 156 apply the year's strategies to stories within 20, one step, two quantities. Day 157 counts, reads and writes numbers to 120, unrecorded. Every story is invented for practice: say so aloud. Rin is the one actor in every story.
 
-The situation equation keeps the unknown in the story's place. A solution equation may put it at the end. The three moving-story panels show before, move and end. A part-whole drawing holds the whole fixed. In a comparison, equal units and aligned beginnings let the gap show either how many more or how many fewer. Keep start-unknown and opposite-language feedback descriptive.
+**The math.** A situation equation follows the story's action, with the box where the story puts the unknown: 7 + □ = 12. A solution equation finds the number: 12 − 7 = 5. Both are true. In a part-whole story the whole stays fixed and both parts sit inside it. In a comparison nothing joins or leaves: line up two bars from the same start, match them square for square, and the difference is the part of the longer bar with no match. Read subtraction in story order: 11 − □ = 3 cannot be read as 3 − 11. Start-unknown stories and the "fewer" wording get support and descriptive feedback, no threshold. Ten ten-sticks are one hundred squares; counting stops at 120. Words, all review: before, change, after, part, whole, more, fewer, difference, joining, take away. A tag is a small paper label naming each panel.
 
-For error A, keep the starting count fixed. For error C, point to before, change and after separately. For error D, align the bars and mark only the unmatched part. For error E, open a ten-stick into ten visible ones and rebuild it. Assign a letter only when first marks or speech show the reasoning.
+**Errors in plain words.** Right case first, then the pretend helper's wrong one.
 
-Use the double ten-frame, story cards, open-and-cover mat, labeled comparison bar mats, counting and numeral matching cards, half slips and Exit boxes. Read the separate prompts one at a time. Keep the keys with the teacher except for the covered partner key on day 157. Send the day 157 papers home after partner feedback; tally anonymous stick-count slips for the next day and discard them.
+- A: counts the known part again when counting on (whole 12, part 8: "eight, nine, ten, eleven, twelve" gives 5). Repair in day 156 Practice, 10 minutes: cover the known part and touch only the new counts.
+- C: gives the ending amount as the change (seven tiles, some join, twelve now: "twelve joined"). Repair in day 155 Practice, 10 minutes: act a fresh change story and write the change in the middle panel only.
+- D: adds the two amounts in a comparison (bars of 11 and 6 give 17). Repair in day 157 Practice, 10 minutes: line up two counter rows, pair them and ring only the unpaired.
+- E: counts a ten-stick as one square (three sticks called three). Repair in day 158 Practice, 10 minutes, sized by the anonymous day 157 tally.
 
-Large paper squares replace cubes, joined strips replace ten-sticks, and folded scrap replaces a sleeve. Hand-draw matching bars and counting marks. An adult cuts before class. Keep pieces on a tray and away from mouths. No device is needed.
+**Turns.** Pairs act or check together while the teacher circulates. Exits: six rostered children answer privately, names 19 to 24 on 154, 25 to 30 on 155 and 1 to 6 on 156. Day 157 has no rotation: partners check each other with the covered key and the slip goes home.
+
+**Print.** Before, move and end mat, story cards, open-and-cover bar mat, part-whole cards, comparison bar mats, counting cards and start cards, half slips, the day 156 Exit box, covered partner keys and anonymous stick-count slips. Keys stay with the teacher except the folded partner key.
+
+**A room with nothing.** Draw panels and bars on scrap paper; paper squares stand in for counters; a ten-stick is a strip of ten drawn squares. An adult cuts every piece before class; keep pieces on trays and out of mouths.

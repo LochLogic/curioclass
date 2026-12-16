@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 2.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Use one portion at a time. Day 23 begin with a supplied sixteen-piece split and move one piece between parts. Day 24 place seventeen paper tabs, cover twelve and lift to verify. Day 25 use only the blank parts or hand-drawn new groups; retain the story pages separately. Day 26 check the taught seven-minus-five fact by restoring two pieces.
+teacher_note: Use one portion at a time. Day 23 begin with a supplied sixteen-piece split and move one piece between parts. Day 24 place seventeen paper tabs, cover twelve and lift to verify. Day 25 use only the blank parts or hand-drawn new groups; retain the story pages separately. Day 26 check the taught seven-minus-five fact by putting the five pieces back to make seven again.
 ---
 # Cover and split practice cards
 

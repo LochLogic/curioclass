@@ -2,14 +2,10 @@
 piece: blank
 course: math-grade-1
 unit: 3.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Use the shared frame through day 57. From day 58 offer individual copies only. Draw two frames made from two rows of five cells. Keep the frames away from mental observations.
+teacher_note: One a child from day 47. Shared frames withdraw after day 57; personal copies stay through day 67. Two frames drawn on paper are equal.
 ---
 # Double ten-frame
 
-| &nbsp; | &nbsp; |
-| :---: | :---: |
-| □ □ □ □ □<br>□ □ □ □ □ | □ □ □ □ □<br>□ □ □ □ □ |
-
-<div style="height: 1.3em; border: 1px solid black"></div>
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><table style="border-collapse:collapse;font-size:28pt;display:inline-table;margin:4px"><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr></table></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><table style="border-collapse:collapse;font-size:28pt;display:inline-table;margin:4px"><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr></table></td></tr></table>

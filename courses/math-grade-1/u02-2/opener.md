@@ -19,7 +19,7 @@ In a part-whole story the groups already belong to one collection. Finding a mis
 
 D: keep the whole outline and cover the known group. G: assign each piece exactly once. H: use one new count per piece.
 
-Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Synthesis and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
+Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Partners and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
 
 ## Supplies
 

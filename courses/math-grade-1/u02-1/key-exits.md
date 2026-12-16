@@ -35,13 +35,13 @@ Shape: Interpret a supplied total-first equation as a complete picture story.
 
 ## E19
 
-What goes in the box?
+How many stars did Jo put up this time?
 
 **Answer.** 8 stars in the arrivals panel.
 
-Jo has eleven paper stars and puts up some more. Now there are nineteen. Use 11 + □ = 19 to identify the missing arriving group.
+Jo has eleven paper stars and puts up some more. Now there are nineteen. Start and end panels are pictured; the arrivals panel is empty, with 11 + □ = 19. Take the arrival marks or a numeral in the empty panel as the box value.
 
-Shape: Reconstruct unshown arrivals from pictured before and after states.
+Shape: Reconstruct an unshown arriving group from pictured states.
 
 - **C.** 19 arriving stars. Copies the ending quantity.
 
@@ -49,13 +49,13 @@ Shape: Reconstruct unshown arrivals from pictured before and after states.
 
 ## E20
 
-What goes on the patch?
+How many flags did Sam take down?
 
-**Answer.** 6 flags came down; 18 - 6 = 12.
+**Answer.** 6 flags taken down; 18 - 6 = 12.
 
-Sam starts with eighteen paper flags. Sam takes some down and twelve stay up. The marked patch shows six departures.
+Sam starts with eighteen paper flags. Sam takes some down and twelve stay up. Before and after rows sit on separate panels with a blank change patch; 18 - □ = 12 is printed below. The child marks six departures on the patch.
 
-Shape: Infer the removal change between static before and after views.
+Shape: Infer and mark a removal change between static states.
 
 - **C.** 12 flags on the patch. Marks the number left as the change.
 
@@ -63,10 +63,10 @@ Shape: Infer the removal change between static before and after views.
 
 What joining story fits this equation?
 
-**Answer.** One actor starts with 16, adds 2 and ends with 18.
+**Answer.** One actor starts with 2, adds 4 and ends with 6.
 
-Accept any drawn or acted single-actor joining story for 16 + 2 = 18, for example Kit adds two bells to sixteen on a tray.
+Accept any drawn or acted single-actor joining story for 2 + 4 = 6, for example Kit sets two bells on a tray and puts four more beside them. Each child draws the story, then tells it to a partner or points through it.
 
-Shape: Invent the whole scene from a supplied equation.
+Shape: Invent an entire scene from a supplied equation.
 
-- **I.** 16 bells lose 2 and end with 18. Uses addition for pieces that leave.
+- **H.** A story that ends with 5. Counts two as the first new step.

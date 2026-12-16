@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 2.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Before class print this half slip and keep it closed until day 33 Exit ticket. Read the exact stem aloud. Read the three labels aloud for each case. Lee takes seven of twenty stars away. The other whole has seven patterned red stars and thirteen blue stars. The separately placed Exit box gives the third case. Teacher-only key: courses/math-grade-1/u02-4/key-exits.md.
+teacher_note: Before class print this half slip and keep it closed until day 33 Exit ticket. Read the exact stem aloud. Read 20 − 7 = □ aloud for each star picture (it is not printed), then the three labels. Lee takes seven of twenty stars away. The other whole has seven red stars (printed open) and thirteen blue stars (printed dark). The separately placed Exit box gives the third case. Teacher-only key: courses/math-grade-1/u02-4/key-exits.md.
 ---
 # Exit 33
 
