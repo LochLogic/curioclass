@@ -14,7 +14,7 @@ We are learning to name something and tell two things about it. “This is a ___
 
 If you like, point to something you see. Take turns describing it in any language. Can your listener point to the part you named? You can draw it together. Nothing needs to come back to school.
 
-## Español
+## Spanish
 
 Estamos aprendiendo a nombrar algo y a decir dos cosas sobre ello. «Esto es ___. Tiene ___. Puede ___».
 
