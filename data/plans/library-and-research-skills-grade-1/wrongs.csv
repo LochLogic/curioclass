@@ -14,3 +14,31 @@ s01-X6a,Clocks dream.,,,A,False claim.
 s01-X6b,It ticks.,,,C,Statement only.
 s01-X6c,Clock Takes a Nap,,,D,Tale chosen for a fact question.
 s01-X6d,I like the art.,,,E,Preference without a useful link.
+s02-X7,Around the trunk,,,A,Different question.
+s02-X7,Across the trunk,,,A,Different question.
+s02-X8a,Making the box,,,A,Different question.
+s02-X8a,Carrying the box,,,A,Different question.
+s02-X8b,Packing list with 15,,,B,Crosses to another line.
+s02-X9a,Calls with the offer visible.,,,D,Alert before closing.
+s02-X9b,I closed it. I won't tell anyone.,,,G,No alert.
+s02-X10a,Tip,,,H,No entry shown.
+s02-X10a,Stone,,,H,No entry shown.
+s02-X10b,There is water near it.,,,H,No entry shown.
+s02-E1a,Planting seeds,,,A,Different question.
+s02-E1a,Flowers opening,,,A,Different question.
+s02-E1b,Seeds forming with 6,,,B,Crosses to another line.
+s02-E2,By the gate,,,C,Related detail misses the question.
+s02-E2,By the wall,,,C,Related detail misses the question.
+s02-E3a,"Tell, close, no blame",,,D,Alert before closing.
+s02-E3a,Close only,,,G,No alert.
+s02-E3b,"Tell, close, no blame",,,D,Alert before closing.
+s02-E3b,Close only,,,G,No alert.
+s02-E4,Name alone,,,E,School omitted.
+s02-E4,School alone,,,F,Name omitted.
+s02-X12a,Flying,,,A,Different question.
+s02-X12b,12,,,B,Crosses to another line.
+s02-X12c,Tail stripe,,,C,Related detail misses the question.
+s02-X12d,Signal first,,,D,Alert before closing.
+s02-X12d,Close only,,,G,No alert.
+s02-X12e,Name alone,,,E,School omitted.
+s02-X12e,School alone,,,F,Name omitted.

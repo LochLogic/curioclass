@@ -3,3 +3,8 @@ AASL.I.A.2,know,say,Say a true fact from memory before looking.,1,1.1
 ~AASL.V.C.1,wonder,say,Say one question about the topic.,1,1.1
 ~AASL.IV.A.2,choice,list,Choose a likely book for a fact question from two kinds.,1,1.1
 ~AASL.IV.A.2,reason,list,Explain how a book feature helps answer the question.,1,1.1
+~AASL.IV.B.1,heading,search,Select a useful heading for a question.,2,2.1
+~AASL.IV.B.1,number,search,Track the heading to its page number.,2,2.1
+~AASL.IV.B.1,detail,search,Find evidence on the given page.,2,2.1
+~AASL.VI.A.1,stop,use,Close a surprise and alert an adult who reassures.,2,2.1
+~AASL.VI.A.1,privacy,use,Keep name and school off a page.,2,2.1
