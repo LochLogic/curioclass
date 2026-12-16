@@ -585,3 +585,27 @@ s07-I5b,Only takes the card out in words.,,,D,Test the possible cause on another
 s07-I5b,Says to set it on the folder after getting it.,,,E,Test the possible cause on another turn.
 s07-I6b,Only lifts the folder.,,,D,Test the possible cause on another turn.
 s07-I6b,Sets it inside the tray.,,,E,Test the possible cause on another turn.
+s07-P161-1,Names only the load.,,,x,Trace the tool around its load.
+s07-P161-2,It has a wheel.,,,G,Mime the job and voice the use.
+s07-P162-1,Pencil. A pencil.,,,B,Touch two separate features.
+s07-P162-2,Yes.,,,F,Follow the bristles to what moves.
+s07-P162-3,Points only to dust.,,,F,Mime holding the broom.
+s07-P163-1,Yes.,,,F,Trace the bottom of the pan.
+s07-P163-2,Chooses the magnifier.,,,F,Mime a sweep.
+s07-P163-3,Selects the pencil.,,,F,Trace the path into the pan.
+s07-P164-1,Repeats the question.,,,F,Trace both sizes.
+s07-P165-1,Stops at the handle detail.,,,C,Curve back to the middle.
+s07-P166-1,Chooses just one.,,,x,Contrast it and they.
+s07-P167-1,Touches the blocks.,,,x,Trace the wagons.
+s07-P168-1,Shows only size.,,,G,Contrast size with motion.
+s07-P169-1,Indicates the whole tool.,,,A,Follow the label to the part.
+s07-P170-1,Under the pad.,,,E,Raise the pad to compare.
+s07-P172-1,Indicates the broom.,,,H,Trace the tool name back to the heading.
+s07-P173-1,Stops at the load.,,,C,Sweep from the final line to the heading.
+s07-P174-1,Touches the handle.,,,x,Trace along the spout.
+s07-P174-2,I like the can.,,,I,Reread the line about the rose.
+s07-P175-1,Repeats the tool name twice.,,,B,Separate the part and what it does.
+s07-P177-1,Repeats this without naming anything.,,,J,Compare with an object name.
+s07-P178-1,Replies with the number of wheels.,,,F,Trace both handles and reread the body fact.
+s07-P179-1,It looks bad.,,,K,Show where the action words belong.
+s07-P180-1,Just repeats watering can.,,,B,Touch the cap and then the falling drops.
