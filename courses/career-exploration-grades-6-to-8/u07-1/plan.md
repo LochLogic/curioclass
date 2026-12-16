@@ -7,9 +7,9 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private career plan
+# My career plan
 
-Teacher eyes only. Invent goals if you like. Keep each draft. Use a fresh copy for revision.
+Keep your plan private. Only your teacher reads it. Invent goals if you like. Keep each draft. Use a fresh copy for revision.
 
 Near goal __________________________________
 

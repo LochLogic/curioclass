@@ -7,9 +7,9 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private data marks
+# Data marking slip
 
-After responses close, use this slip only.
+After responses close, mark only this slip. Keep your marks private.
 
 | Item | Meets or not yet |
 |---|---|

@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private return
+# Plan revision sheet
 
 Your plan stays private. Retain the original.
 
