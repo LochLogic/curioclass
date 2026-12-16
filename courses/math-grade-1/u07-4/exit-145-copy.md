@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 7.4
 version: draft 1, not yet taught
 credit: ours
-teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. Give this first, without the next slip. Collect before giving the picture with a copy.
+teacher_note: Print as a half slip. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. Give this first, without the clock slip. Collect it before giving the clock slip.
 ---
 # Exit ticket 145 copy
 

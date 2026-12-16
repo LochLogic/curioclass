@@ -11,7 +11,7 @@ Teacher copy. Use shown, shown with help, or not yet seen. Mark a letter only wh
 
 ## s05-X100
 
-What does 37 plus 6 look like after a trade?
+What does 37 plus 6 look like after you make the new ten?
 
 **Answer.** 43. Thirteen ones make one new ten with three ones left; now four tens and three ones.
 
@@ -24,7 +24,7 @@ Shown: Circles ten of the thirteen singles, links the circle to a new strip and 
 
 ## s05-X101
 
-How does this move help you show 39 plus 9?
+How does this move help you add 39 and 9?
 
 **Answer.** 48. 39 + 1 = 40, then 40 + 8 = 48.
 

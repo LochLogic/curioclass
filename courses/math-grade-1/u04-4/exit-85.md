@@ -2,9 +2,9 @@
 piece: blank
 course: math-grade-1
 unit: 4.4
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep this half slip closed until Exit ticket. Read the printed stems aloud, one at a time. Fold the slip on the dotted line and keep the sign strip under until each child has written an order. Teacher key at courses/math-grade-1/u04-4/key-exits.md.
+teacher_note: Keep this half slip closed until Exit ticket. Read the printed stems aloud, one at a time. The second sign ask, s04-X85c, is in the Exit box on the student page (exit-box-85.md), read after this slip is face down. Fold the slip on the dotted line and keep the sign strip under until each child has written an order. Teacher key at courses/math-grade-1/u04-4/key-exits.md.
 ---
 # Exit 85
 
@@ -19,9 +19,5 @@ teacher_note: Keep this half slip closed until Exit ticket. Read the printed ste
 <p style="font-size:18pt;margin:0.2em 0">What sign belongs between twenty-seven and sixty-two?</p>
 
 <table style="width:60%"><tr><td style="width:33%;vertical-align:top;padding:0.25em"><p style="font-size:18pt;margin:0.2em 0">27</p></td><td style="width:33%;vertical-align:top;padding:0.25em"><div style="border:2px solid black;width:1.6em;height:1.6em;margin-top:0.2em"></div></td><td style="width:33%;vertical-align:top;padding:0.25em"><p style="font-size:18pt;margin:0.2em 0">62</p></td></tr></table>
-
-<p style="font-size:18pt;margin:0.2em 0">What sign belongs between sixty-two and sixty-five?</p>
-
-<table style="width:60%"><tr><td style="width:33%;vertical-align:top;padding:0.25em"><p style="font-size:18pt;margin:0.2em 0">62</p></td><td style="width:33%;vertical-align:top;padding:0.25em"><div style="border:2px solid black;width:1.6em;height:1.6em;margin-top:0.2em"></div></td><td style="width:33%;vertical-align:top;padding:0.25em"><p style="font-size:18pt;margin:0.2em 0">65</p></td></tr></table>
 
 Invented for practice.

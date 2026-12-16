@@ -11,7 +11,7 @@ Teacher copy. Use shown, shown with help, or not yet seen. Mark a letter only wh
 
 ## s05-X104
 
-What would the two groups look like together?
+What do the two groups look like together?
 
 **Answer.** 86. Seven existing tens and sixteen ones become eight tens and six ones.
 
@@ -24,20 +24,20 @@ Shown: Marks a group of ten from the sixteen and traces it to the eighth strip, 
 
 ## s05-X105
 
-How did the two children use the same pieces in different ways?
+Where are the two tens and eight ones of 28 in each way?
 
-**Answer.** 74 both ways. 40 + 20 = 60, 6 + 8 = 14, 60 + 14 = 74. Or 46 + 20 = 66, then 66 + 8 = 74.
+**Answer.** The same 2 strips and 8 singles of 28 (20 + 8 = 28) both ways. Like units adds the 20 to 40 and the 8 to 6; adding on adds the 20 to all of 46, then the 8 to 66.
 
-In both paths mark the same two tens and eight ones from 28. One path pools like units; the other starts with all of 46. A shared total alone leaves the comparison open.
+Both colors land on the same two strips and eight singles of 28; the like-unit way joins tens and ones apart, the adding-on way starts with all of 46. Marks for only one way have not yet shown the comparison; no letter.
 
-Shown: Links two sticks and eight dots from 28 to both methods. The adding-on path starts with 46. Not yet seen: Marks 64 on the like-unit path after dropping ten (A).
+Shown: Circles the two strips and eight singles of 28 in both colors. Not yet seen: For the adding-on record, marks two singles as the 20 in 46 + 20 (C).
 
-- 64 (A). Throws away ten while pooling the ones.
-- 56 (C). Adds two singles in place of two strips, followed by eight singles.
+- Two singles marked for the 20 in 46 + 20 (C). Treats the 20 added to 46 as two ones.
+- 28 marked for one way only (no letter). The comparison is not yet shown; no letter.
 
 ## s05-X106
 
-What is happening to the pieces in this child's number sentences?
+What do the pieces look like for each line?
 
 **Answer.** 73. The lines join 6 old tens, collect 13 loose ones, and join those amounts. Ten ones become the seventh ten; 3 stay loose.
 
@@ -50,13 +50,13 @@ Shown: Shows six old strips, then thirteen loose ones, then an exchanged strip a
 
 ## s05-X107
 
-What number sentences show your way of putting these together?
+What number sentences show your way to put these together?
 
-**Answer.** 100. 80 + 10 = 90, 5 + 5 = 10, 90 + 10 = 100.
+**Answer.** 92. 70 + 10 = 80, 9 + 3 = 12, 80 + 12 = 92. Or 79 + 1 = 80, 80 + 12 = 92.
 
-Accept true steps linked to both addends and a finish of ten tens with zero loose ones.
+Accept other true linked steps, such as 79 + 10 = 89, 89 + 3 = 92. Each equation is true on its own; ten of the twelve ones make one new ten.
 
-Shown: Links the first two steps to nine old tens and ten loose ones, then makes the tenth strip. Not yet seen: Writes 85 + 15 = 90 = 100 (E).
+Shown: Writes 70 + 10 = 80, 9 + 3 = 12, 80 + 12 = 92 beside eight strips and twelve singles with ten circled. Not yet seen: Writes 79 + 13 = 80 = 92, joining unequal amounts (E).
 
-- 85 + 15 = 90 = 100 (E). Links unequal amounts with equals.
-- 90 (A). Keeps only the nine old tens after trading ten singles.
+- 79 + 13 = 80 = 92 (E). Links unequal amounts with equals.
+- 82 (A). Drops the new ten made from twelve ones.

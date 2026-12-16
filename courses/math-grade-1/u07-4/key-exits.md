@@ -29,6 +29,4 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-X145a.** Draw a copy of this joined piece. A second intact offset pair of equal squares. Both copy squares share part of a side with the offset preserved. Error D: Draws the copied squares apart.
 
-**s07-X145b.** How many squares are there altogether? 4 squares. Count each square once in the two separate motifs. Record counting slips descriptively.
-
 **s07-X145c.** Write the time on this clock in digits. 12:30. The short hand has left 12 and has not reached 1. The long hand at 6 gives :30. Error H: Writes 12:06, using the dial numeral as elapsed minutes.

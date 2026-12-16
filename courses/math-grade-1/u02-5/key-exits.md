@@ -11,19 +11,19 @@ Teacher copy. Read each exact stem from its learner piece. Use shown, shown with
 
 ## E37
 
-What small story makes this fact true?
+What fact tells the story of this move?
 
-**Answer.** One actor starts with 13, adds 1 and ends with 14.
+**Answer.** 3 + 3 = 6; three counters join the three already there.
 
-Use 13 + 1 = □. Example: Tia adds one ticket to thirteen on a tray. Read the equation aloud.
+A three-dot starting mat and an unlabeled flap picture of three arriving counters; no equation is printed. The child labels the action picture with a fact and tells it to a partner, for example Tia adds three counters to her three.
 
-Shape: Invent a story to complete the given addition fact.
+Shape: Supply a small fact for a pictured story and tell it in context.
 
-- **H.** 13 pictured at the end. Includes the start as the added step.
+- **H.** 3 + 3 = 5. Counts the starting three as the first new step.
 
 ## E38
 
-What difference fits all three boxes?
+How do these boxes show the difference in choices?
 
 **Answer.** 10 unmatched triangles; 10 fits each linked box.
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cover the square stamp panel until the child checks all three groups. Use only in the separate Unit 3 response.
+teacher_note: Day 70 On your own, the unit 3 fresh transfer: each child touches every group on the pair's card and writes the total. Cover the square stamp panel until the child checks all three groups.
 ---
 # Three stamp groups
 

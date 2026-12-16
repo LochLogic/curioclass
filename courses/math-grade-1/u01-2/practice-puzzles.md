@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Known day 10 practice counts, one pairing already supplied. Partners finish matching; day 16 reuse is unscored. No assessment case, numeral answer key or new model. Day 14 uses the same practice puzzle sheet; day 16 may copy it.
+teacher_note: Known day 10 practice counts, one pairing already supplied. Each child finishes matching alone in day 10 On your own; day 16 reuse is unscored. No assessment case, numeral answer key or new model. Day 14 uses the same practice puzzle sheet; day 16 may copy it.
 ---
 # Match the rest
 
