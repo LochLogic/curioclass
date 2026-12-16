@@ -933,7 +933,7 @@ def lock(base, head='HEAD'):
             with at_root(t):
                 base_green = {a for a in base_green if green(a)}
             reset()
-            filed = _filed_final(base, head)
+            filed = _filed_final(base, head) | _final_on(base)
             bad = [b for b in bad if not all(green(a) and (a in base_green or a in filed) for a in b[3])]
         return [b[:3] for b in bad], len(touched)
     finally:
@@ -974,6 +974,14 @@ def _filed_final(base, head='HEAD'):
     was = {_row_key(r) for _, r in _rows_at(base)}
     return {r['node'] for _, r in _rows_at(head)
             if _row_key(r) not in was and stamp.is_final(r) and (r.get('result') or 'pass') == 'pass'}
+
+
+def _final_on(base):
+    """The nodes the base already holds a passing final read for. A layer above that is green at head counts when its
+    final read is on the base (Lemay, 2026-12-15, lock fix: lane text read on a branch and filed to main before the
+    lane's own pull request lands; the base text is older, so the node is not green there, but the head text is the one
+    that final read passed)."""
+    return {r['node'] for _, r in _rows_at(base) if stamp.is_final(r) and (r.get('result') or 'pass') == 'pass'}
 
 
 def _row_key(r):
