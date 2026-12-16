@@ -29,6 +29,21 @@ from_day,to_day,what,where,minutes,error,note
 13,14,sC-E13-2,Boxes,2,C,Change a notice to a question.
 13,14,sC-E13-3,Books,2,D,Compare purposes and repeat the choice.
 13,14,sC-E13-4,Books,3,E,Trace a useful detail to the question.
+15,16,s03-X15,Job,5,E,Return privately after both turns. Combine related misses in one comparison. Watch the assigned holder action.
+16,17,s03-X16b,Cover,0,C,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+16,17,s03-X16a,Cover,5,D,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+16,17,s03-X16c,Cover,0,F,Return privately after both turns. Combine related misses in one comparison. Check delivery against the child’s note. Do not count a prior omission again. Mark the strip separately from directly heard speech.
+17,18,s03-X17a,Return,5,A,Return privately after both turns. Combine related misses in one comparison. Accept equivalent signs or a precise point. Record the sketch separately from heard speech.
+17,18,s03-X17b,Return,0,F,Return privately after both turns. Combine related misses in one comparison. Accept equivalent complete credit. Keep strip evidence separate from heard words.
+18,20,s03-X18a,circle,4,A,Return privately after both turns. Combine related misses in one comparison. Use one route only. For the loose cup replace the mural prompt with “What mix would make this cup hold together?” Judge advice against the chosen page.
+18,20,s03-X18b,circle,0,F,Return privately after both turns. Combine related misses in one comparison. Accept equivalent full credit. Compare the attached note with its cover separately. Do not infer speech from it.
+18,20,s03-X18c,circle,0,B,Return privately after both turns. Combine related misses in one comparison. Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+18,20,bird drawing,return,1,,Return with private written feedback before revision. No later score.
+19,20,s03-E1,Picture,5,A,Return privately after both turns. Combine related misses in one comparison. Check the child’s own view. Accept equivalent aided or home-language accounts.
+19,20,s03-E2,Picture,0,B,Return privately after both turns. Combine related misses in one comparison. Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+19,20,s03-E3,Note,5,C,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+19,20,s03-E4,Note,0,D,"Return privately after both turns. Combine related misses in one comparison. Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+20,22,s03-X20a s03-X20b s03-X20c s03-X20d,On your own: Reader repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 28,29,sC-E28-1a,Contents,2,F,Use the question to compare heading meanings. Return privately. Group by first miss.
 28,29,sC-E28-1b,Contents,1,G,Align a paper edge with the chosen line. Return privately. Group by first miss.
 28,29,sC-E28-2a,Cover,2,H,Separate the book name from the writer. Return privately. Group by first miss.

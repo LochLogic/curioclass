@@ -67,3 +67,26 @@ sC-X29e,Socks can sing.,,,A,Gives an imaginary ability.
 sC-X29f,These are socks.,,,C,Names the object.
 sC-X29g,"Tell first, then close, then no blame",,,J,Reverses the first two actions.
 sC-X30,I liked the book.,,,C,Gives an opinion without asking.
+s03-X15,Points to the bird and leaves it sideways.,,,E,Watch the assigned holder action.
+s03-X16b,Jo only on the finished note.,,,C,"Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X16a,Loop only on the finished note.,,,D,"Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X16c,Loop alone on an otherwise complete note.,,,F,Check delivery against the child’s note. Do not count a prior omission again. Mark the strip separately from directly heard speech.
+s03-X17a,The tag is under its foot.,,,A,Accept equivalent signs or a precise point. Record the sketch separately from heard speech.
+s03-X17b,By Kim West alone.,,,F,Accept equivalent complete credit. Keep strip evidence separate from heard words.
+s03-X17b,Tag by Ren Hill.,,,F,Accept equivalent complete credit. Keep strip evidence separate from heard words.
+s03-X18a,Gray in the chest opening.,,,A,Use one route only. For the loose cup replace the mural prompt with “What mix would make this cup hold together?” Judge advice against the chosen page.
+s03-X18a,Dry grass alone holds the cup firm.,,,A,Use one route only. For the loose cup replace the mural prompt with “What mix would make this cup hold together?” Judge advice against the chosen page.
+s03-X18b,Building a Cup alone for the cup.,,,F,Accept equivalent full credit. Compare the attached note with its cover separately. Do not infer speech from it.
+s03-X18c,My helper was nice.,,,B,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-X18c,Credits the finder for a label made solely by the teller.,,,G,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-E1,It rests on the ground on the side card.,,,A,Check the child’s own view. Accept equivalent aided or home-language accounts.
+s03-E1,It is a flat mat on the cutaway.,,,A,Check the child’s own view. Accept equivalent aided or home-language accounts.
+s03-E2,My helper was nice.,,,B,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-E2,Credits the dealer for holding a tray steadied only by someone else.,,,G,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-E3,Robin Vale only on the finished note.,,,C,"Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-E4,An Oriole's Nest Site only on the finished note.,,,D,"Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X20a,The leaf hides the whole bird.,,,A,Match the visible projection.
+s03-X20b,My helper was nice.,,,B,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-X20b,Names a bystander as the lifter.,,,G,Accept identification by point and action by gesture. Match the live event. Praise alone gives no action.
+s03-X20c,Jules Sol only on the finished note.,,,C,"Judge only the recognizable title anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
+s03-X20d,A Nest in a Tree only on the finished note.,,,D,"Judge only the recognizable author anywhere on the completed note. Accept swapped lines, selected slips, scribing and spelling slips."
