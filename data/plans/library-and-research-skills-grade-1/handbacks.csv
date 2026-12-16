@@ -25,3 +25,14 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s02-E3a,Screen,5,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
 11,12,s02-E3b,Screen,0,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
 11,12,s02-E4,Screen,0,E,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
+13,14,sC-E13-1,Boxes,3,A,Return both sheets privately. Include B in the same comparison.
+13,14,sC-E13-2,Boxes,2,C,Change a notice to a question.
+13,14,sC-E13-3,Books,2,D,Compare purposes and repeat the choice.
+13,14,sC-E13-4,Books,3,E,Trace a useful detail to the question.
+28,29,sC-E28-1a,Contents,2,F,Use the question to compare heading meanings. Return privately. Group by first miss.
+28,29,sC-E28-1b,Contents,1,G,Align a paper edge with the chosen line. Return privately. Group by first miss.
+28,29,sC-E28-2a,Cover,2,H,Separate the book name from the writer. Return privately. Group by first miss.
+28,29,sC-E28-2b,Cover,1,I,Trace the byline to the name. Return privately. Group by first miss.
+28,29,sC-E28-3a,Boxes,1,A,Include copies of the cue (error B). Check a remembered use against the reveal. Return privately. Group by first miss.
+28,29,sC-E28-3b,Boxes,1,C,Turn a notice into a question. Return privately. Group by first miss.
+28,29,sC-E28-4,Stop,2,J,Rehearse closure and adult help with reassurance. Return privately. Group by first miss.

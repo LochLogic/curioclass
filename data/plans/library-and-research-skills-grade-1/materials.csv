@@ -1,7 +1,7 @@
 material,made_day,used_days,kept_in,per,note,scored
 crayons,1,1 2 3 4 5 6,section folder,student,Keep scrap paper and privacy folders at seats.,no
 private record,1,1 2 3 4 5 6,section folder,room,Keep covered. Discard after the retry.,no
-skill card,1,1 2 3 6,section folder,pair,Hide before exits. Teacher only on days 1 and 3.,no
+skill card,1,1 2 3 6 14,section folder,pair,Hide before exits. Teacher only on days 1 and 3.,no
 cycle pictures,2,2 4 6,section folder,student,Cut and mix. Post one set. Cover for independent work.,no
 sunflower icon,1,1 4,section folder,room,Show alone before the foldout or inquiry.,no
 sunflower foldout,1,1,section folder,room,Open after modeling recall.,no
@@ -12,7 +12,7 @@ envelope and zipper cards,2,2,section folder,room,Separate plain and detailed vi
 bag pictures,2,2 6,section folder,student,Three sorting cards and a folded scene.,no
 umbrella picture,3,3 4,section folder,room,Use day 4 only if folded.,no
 bin labels,3,3 4 6,section folder,student,One extra set for two light bins.,no
-sunflower books,3,3 4 6,section folder,student,"Covers, party and height pages. Add ribbons and garden only at inquiry.",no
+sunflower books,3,3 4 6 14,section folder,student,"Covers, party and height pages. Add ribbons and garden only at inquiry.",no
 topic pictures,4,4,section folder,room,"Choose tree, shadow or sunflower.",no
 inquiry books,4,4,section folder,pair,"Choose dance and roots, run and shadows or the new sunflower pages.",no
 inquiry sheet,4,4 6,section folder,student,Fold under first ideas. Return marked on day 6.,no
@@ -58,7 +58,7 @@ drawing,10,10 12,Unit 2 folder,student,Cut off the unsigned wonder. Keep the dra
 bean list,11,11 12,Unit 2 folder,student,"Attach the spread behind this list, folded shut. Keep both circles.",no
 bean spread,11,11 12,Unit 2 folder,student,Unfold after both list choices. Turn over before the separate frame.,no
 bean frame,11,11 12,Unit 2 folder,student,Printed swap. Read labels in order. The garden is invented.,no
-mixed stop strips,11,11,Unit 2 folder,student,Cut apart. Alternate the first two across seats. Replace with the last two for the next case.,no
+mixed stop strips,11,11 28 29,Unit 2 folder,student,Cut apart. For day 11 alternate the first two across seats and change to the last two for the next case. Reprint the first pair for day 28 and the last pair for day 29.,no
 pass,11,11 12,Unit 2 folder,student,Fold second panel inside. Open only for day 12 repair. No entry.,no
 badge,12,12,Unit 2 folder,student,Show in repair only. Use loose practice tags.,no
 glider list,12,12,Unit 2 folder,student,Separate copies for bookmarks and flaps.,no
@@ -67,3 +67,10 @@ wing,12,12,Unit 2 folder,student,Show separately for the picture turn.,no
 club,12,12,Unit 2 folder,student,Use two scraps to shield choices.,no
 private record,7,7 8 9 10 11 12,Unit 2 folder,room,Use record.md in the finding kit. Copy only class counts before discarding on day 12.,no
 crayons,7,7,Unit 2 folder,student,Pack in the finding kit for the root sketch.,no
+block sheet,13,13 14,closed teacher folder,student,Side 1. Collect before showing the tower. Return with feedback.,no
+tower picture,13,13 14,closed teacher folder,room,Top of side 2. Separate before class.,no
+tunnel strip,13,13 14,closed teacher folder,student,Rest of side 2. Collect in seat order. Return privately.,no
+mid-year sheet,12,12 13 14,closed teacher folder,room,Carry only six unscored totals from day 12. Add seat rows for the new work. Discard after the day 14 response.,no
+bead picture,14,14,closed teacher folder,student,Day 14 side 2 top for the question group only.,no
+bead covers,14,14,closed teacher folder,student,Side 2 below the cut for choice and reason groups.,no
+bead half slip,14,14,closed teacher folder,student,Only for the assigned first drawing. Shield and fold before any reveal.,no
