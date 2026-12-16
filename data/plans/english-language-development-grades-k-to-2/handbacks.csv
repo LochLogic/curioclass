@@ -1,0 +1,33 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+2,3,s01-X2,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+3,4,s01-X3a and s01-X3b,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+4,5,s01-X4,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+5,6,s01-X5a and s01-X5b and s01-X5c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+6,7,s01-X6,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+7,8,s01-X7,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+8,9,s01-X8,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+9,10,s01-X9a and s01-X9b and s01-X9c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+10,11,s01-X10a and s01-X10b,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+11,12,s01-X11,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+12,13,s01-X12a and s01-X12b,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+13,14,s01-X13a and s01-X13b and s01-X13c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+14,15,s01-X14a and s01-X14b and s01-X14c,Partners,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+16,17,s01-X16a and s01-X16b and s01-X16c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+17,18,s01-X17,Return,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+18,19,s01-X18,Together,2,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+19,20,s01-X19a and s01-X19b and s01-X19c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+20,21,s01-X20,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+21,22,s01-X21a and s01-X21b and s01-X21c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+22,23,s01-X22,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+23,24,s01-X23a and s01-X23b,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+24,25,s01-X24,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+25,26,s01-X25a and s01-X25b and s01-X25c,warm-up,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+26,27,s01-X26a and s01-X26b,own,5,,Private feedback after linked turns. One shared retry for all pairs. Rotate observations next round and leave unheard responses blank.
+27,30,s01-X27,Guided,1,,Return E27 in the final round on 27. Revisit the recorded clue privately in the first minute of guided practice with a familiar toy.
+30,31,s01-R30a and s01-R30b and s01-R30c and s01-R30d and s01-R30e and s01-R30f and s01-R30g and s01-R30h,warm-up,1,,Return the retry in cleanup on 30. Give a private reminder of the observed form during the opening say-back gesture on 31. No inferred marks.
+15,16,s01-M,warm-up,5,,First 15 privately. Continue use coaching for five minutes in Together.
+18,19,s01-M,warm-up,5,,Remaining 15. Finish probes before feedback. Continue in Together with part feedback.
+28,29,bookend draft,Set-up,2,,Private written feedback on bookend draft before independent revision. Withhold facts and all linked scores until all T turns finish.
+28,30,s01-I1a and s01-I1b and s01-I1c and s01-I3 and s01-I2a and s01-I2b and s01-T and s01-Tb,Groups,2,,All three talk rosters and listening forms. Return privately.
+29,30,s01-W,Groups,1,,Return final page privately with one focus.
