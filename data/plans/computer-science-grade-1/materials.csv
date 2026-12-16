@@ -1,5 +1,5 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 9,private folder,student,Supply scrap for sketches.,no
+pencil,1,1 2 3 4 5 6 9 13 14,private folder,student,Supply scrap for sketches.,no
 record sheet,1,1 2 3 4 5 6,table tray,room,record.md. Private ratings.,no
 family note,1,1,private folder,student,family.md. Send home.,no
 waiting device,1,1 2,table tray,room,anchor.md. Retire after headphones.,no
@@ -49,3 +49,5 @@ pattern masks,12,12,private folder,student,mask.md,no
 hop response,12,12 13 14,private folder,student,hop.md. Other 15 only. Tick after explanation. Revise privately before scoring.,yes 13
 dots slip,12,12 14,private folder,student,dots.md. Record reasons only when heard.,no
 midyear packet,13,13 14,private folder,student,"welcome.md, choices.md, mural.md, request.md, artist.md, effect.md, pack.md, packet.md, machines.md and tickets.md. Secure answers before related reveals.",no
+fresh folds,14,14,private folder,student,"retry.md and again.md, tab only missed rows. ribbons.md for everyone. Separate the half slip before the remaining folds.",no
+repair pictures,14,14,table tray,pair,replay.md. Cut into strips. Close repair cards before trying the fresh folds.,no

@@ -74,7 +74,7 @@ s02-E2,Two frog cards both times.,,,C,Code only evidenced causes. Count a linked
 s02-E3a,Circles only the finished job.,,,A,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
 s02-E3b,Closes before packing.,,,B,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
 s02-E4,Picks the adder because it gives an answer.,,,D,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
-s02-E5,"Neither spotted ticket has that notch, so it cannot go there.",,,E,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E5,"Neither spotted flag has that tail, so it cannot go there.",,,E,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
 s02-E6,Computer welcomes because it feels shy too.,,,F,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
 s02-E6,Only people can order three numbers.,,,G,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
 s02-E7,Only people can order three numbers.,,,G,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
@@ -99,3 +99,16 @@ s02-P11-2,Choose a different fill in the correct outline group.,,,x,Practice onl
 s02-P12-1,The arrow chose its own direction.,,,x,Practice only. Check the picture meaning before interpreting the response.
 s02-P12-2,The computer feels sad too.,,,F,Practice only. Check the picture meaning before interpreting the response.
 s02-P11-3,Put one large and one small button in each pile.,,,x,Unscored retrieval. Model one match for each size.
+s02-X14a1,Chooses just the finished badge.,,,A,Code only when the cause is visible. Check picture meanings first.
+s02-X14a2,Threads through a missing hole.,,,B,Code only when the cause is visible. Check picture meanings first.
+s02-X14a3,Marks just the same two objects in each run.,,,C,Code only when the cause is visible. Check picture meanings first.
+s02-X14a4,Picks the copier just because it gives a result.,,,D,Code only when the cause is visible. Check picture meanings first.
+s02-X14a5,Rejects the group because no tile there is round.,,,E,Code only when the cause is visible. Check picture meanings first.
+s02-X14a6,A computer feels hurt too.,,,F,Code only when the cause is visible. Check picture meanings first.
+s02-X14,Only computers can put these four lengths in order.,,,G,Code only when the cause is visible. Check picture meanings first.
+s02-X14a7,Posts the key so anyone can enter.,,,H,Code only when the cause is visible. Check picture meanings first.
+s02-X14a8,Lends the key.,,,H,Code only when the cause is visible. Check picture meanings first.
+s02-X14a9,Replaces the tune immediately.,,,J,Code only when the cause is visible. Check picture meanings first.
+s02-X14a10,Adds a device with no change in the tune.,,,I,Code only when the cause is visible. Check picture meanings first.
+s02-X14a6,Only people can sort four lengths.,,,G,Use only for explicit exclusion.
+s02-P14-1,Points to headphones.,,,,Review pickup versus playback with gestures. Do not use a Unit 2 letter for this hardware reminder.
