@@ -665,7 +665,7 @@ c2-F158c,reads each word on its own at one pitch,,,B,word by word with no phrasi
 c2-F158d,leaves games and reads on,,,C,the misread word is left
 c2-F158e,reads sheep as shep,,,R,the vowel team is read as a short vowel
 c2-F158f,reads raced as racked,,,S,the ending is added without the base keeping its sound
-c2-F158g,sounds said as sayd,,,F,a mapped word sounded out as if regular
+c2-F158g,reads would to rhyme with mood,,,F,a mapped word sounded out as if regular
 c2-F158h,holds short for thigh because it has a th,,,G,vowel length judged by the length of the word
 c2-F158i,says sint,,,H,a cluster sound is dropped
 c2-F158j,says /sh/ for the middle of sheep,,,I,the first sound given where the middle or last is asked
@@ -680,7 +680,7 @@ c2-F159c,reads each word on its own at one pitch,,,B,word by word with no phrasi
 c2-F159d,leaves globes and reads on,,,C,the misread word is left
 c2-F159e,reads peach as pech,,,R,the vowel team is read as a short vowel
 c2-F159f,reads racing as racking,,,S,the base does not keep its sound
-c2-F159g,sounds said as sayd,,,F,a mapped word sounded out as if regular
+c2-F159g,reads would to rhyme with mood,,,F,a mapped word sounded out as if regular
 c2-F159h,holds long for cob because it has a b,,,G,vowel length judged by the length of the word
 c2-F159i,says gint,,,H,a cluster sound is dropped
 c2-F159j,says /p/ for the middle of peach,,,I,the first sound given where the middle or last is asked
@@ -690,7 +690,7 @@ c2-F159m,writes wud,,,K,a mapped word spelled as it sounds
 c2-F159n,writes y,,,J,a sound is left out
 c1-T77a,Do you have pliers at home?,,,M,"a question about the child, not the text"
 c1-T77b,a nail,,,L,another detail given for the one asked
-c1-T77c,points to the jaws,,,N,a fact the words gave is taken for a picture fact
+c1-T77c,circles the jaws,,,N,a fact the words gave is taken for a picture fact
 c1-T77d,they are red,,,N,a picture detail is given for the key idea
 c1-T77e,happy,,,M,a feeling the text does not give
 c1-T77f,at the shop,,,M,a setting the text does not give
@@ -703,11 +703,11 @@ c1-T77l,Tongs are fun.,,,P,an opinion where facts are asked
 c1-T77m,no last line,,,P,the piece has no closing
 c2-T159a,the blades,,,L,a detail named as the topic
 c2-T159b,my grandpa has shears,,,M,an answer from the child own life
-c2-T159c,points to the contents,,,Q,the contents is taken for the heading
+c2-T159c,circles the contents,,,Q,the contents is taken for the heading
 c2-T159d,page 2,,,Q,the wrong line of the contents is read
-c2-T159e,points to the label on the trowel,,,Q,a label is taken for the glossary
+c2-T159e,boxes the label on the trowel,,,Q,a label is taken for the glossary
 c2-T159f,the handle,,,Q,the label line is not followed
-c2-T159g,points to the house,,,Q,the icon is chosen without its word
+c2-T159g,marks the house,,,Q,the icon is chosen without its word
 c2-T159h,Mei looks at the kickstand.,,,O,only one event
 c2-T159i,a bicycle and a wrench,,,O,a list with no time word or order
 c2-T159j,no ending,,,P,the piece has no closing
@@ -752,3 +752,220 @@ s04-X153bv2,Nia has curly hair,,,A,a look in place of what the children do
 s04-X153bv2,They are alike.,,,S,a likeness with nothing from either page to show it
 s04-X154bv2,Birds need boxes.,,,Y,one detail taken for the whole topic
 s04-X154bv2,I have a coat hook.,,,AA,a response that does not return to the pages
+s01-X1-2,an,,,x,Compare an with am. Rebuild the missing or changed sound on the map.
+s01-X2-2,ap,,,x,Compare ap with sap. Rebuild the missing or changed sound on the map.
+s01-X3-2,as,,,x,Compare as with ash. Rebuild the missing or changed sound on the map.
+s01-X4-2,ag,,,x,Compare ag with bag. Rebuild the missing or changed sound on the map.
+s01-X5-2,ad,,,x,Compare ad with bad. Rebuild the missing or changed sound on the map.
+s01-X6-2,mat,,,x,Compare mat with math. Rebuild the missing or changed sound on the map.
+s01-X7-2,ad,,,x,Compare ad with sad. Rebuild the missing or changed sound on the map.
+s01-X9-2,das,,,x,Compare das with dash. Rebuild the missing or changed sound on the map.
+s01-X10-2,ad,,,x,Compare ad with dad. Rebuild the missing or changed sound on the map.
+s01-X11-2,at,,,x,Compare at with bat. Rebuild the missing or changed sound on the map.
+s01-X12-2,at,,,x,Compare at with rat. Rebuild the missing or changed sound on the map.
+s01-X13-2,ad,,,x,Compare ad with mad. Rebuild the missing or changed sound on the map.
+s01-X14-2,ag,,,x,Compare ag with rag. Rebuild the missing or changed sound on the map.
+s01-X15-2,am,,,x,Compare am with ram. Rebuild the missing or changed sound on the map.
+s01-X16-2,ig,,,x,Compare ig with fig. Rebuild the missing or changed sound on the map.
+s01-X17-2,im,,,x,Compare im with dim. Rebuild the missing or changed sound on the map.
+s01-X18-2,it,,,x,Compare it with fit. Rebuild the missing or changed sound on the map.
+s01-X20-2,ip,,,x,Compare ip with lip. Rebuild the missing or changed sound on the map.
+s01-X21-2,bd,,,x,Compare bd with bud. Rebuild the missing or changed sound on the map.
+s01-X22-2,mug,,,x,Compare mug with mugs. Rebuild the missing or changed sound on the map.
+s01-X23-2,hat,,,x,Compare hat with hats. Rebuild the missing or changed sound on the map.
+s01-X24-2,pin,,,x,Compare pin with pins. Rebuild the missing or changed sound on the map.
+s01-X25-2,hub,,,x,Compare hub with hubs. Rebuild the missing or changed sound on the map.
+s01-X26-2,tag,,,x,Compare tag with tags. Rebuild the missing or changed sound on the map.
+s01-X27-2,dip,,,x,Compare dip with dips. Rebuild the missing or changed sound on the map.
+s01-X28-2,pig,,,x,Compare pig with pigs. Rebuild the missing or changed sound on the map.
+s01-X29-2,van,,,x,Compare van with vans. Rebuild the missing or changed sound on the map.
+s01-X30-2,fan,,,x,Compare fan with fans. Rebuild the missing or changed sound on the map.
+s01-X31-2,dig,,,x,Compare dig with digs. Rebuild the missing or changed sound on the map.
+s01-X33-2,hum,,,x,Compare hum with hums. Rebuild the missing or changed sound on the map.
+s02-X34-F,bx,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X35-F,pt,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X36-F,dg,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X37-F,wg,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X38-F,mp,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X39-F,nt,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X40-F,bd,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X41-F,gt,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X42-F,rd,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X43-F,pnk,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X44-F,fixng,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X45-F,sts,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X46-F,fts,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P47-F,Meg tgs the red mop.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P48-F,Jen rbs the wet pan.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X49-F,dck,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X50-F,sck,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X51-F,lck,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X52-F,sck,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X53-F,pickd,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X54-F,bll,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X55-F,hd,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X56-F,hll,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X57-F,stll,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X58-F,smll,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X59-F,crb,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X60-F,grss,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P61-F,The frog is bgger.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X62-F,bggest,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X63-F,slm,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X64-F,Lft,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X65-F,liftd,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X66-F,bnk,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X67-F,lst,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X68-F,p,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-X69-F,ot,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P70-F,The tent is sft.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P71-F,Dad found a lod drum.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P72-F,We can cnt.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P73-F,The sun snk on the hill.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P74-F,The frg sat on a log.,,,M,"Mark each sound, map the missing spelling and reread the word."
+s02-P75-F,inside a word,,,J,Track the entire printed word before marking the phrase break.
+s03-X79-F,pcnic,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X80-F,bsket,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X81-F,rbbit,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X82-F,snset,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X83-F,ktten,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X84-F,bckpack,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X85-F,ctfish,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X87-F,hlltop,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X88-F,htdog,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X89-F,rbot,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X90-F,dnut,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X91-F,pen,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X92-F,lbel,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X93-F,htel,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X94-F,tpe,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X95-F,mke,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X96-F,snke,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X97-F,bkes,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X98-F,cke,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X99-F,bne,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X100-F,bke,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X101-F,dme,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X102-F,rde,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X103-F,hde,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X106-F,pncake,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X107-F,tnes,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X108-F,flte,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X109-F,bked,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X110-F,rding,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X111-F,nmed,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X112-F,skted,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X113-F,sfer,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X114-F,rdes,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X116-F,snset,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X117-F,ncer,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X118-F,snrise,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-X119-F,kte,,,M,"Stretch the word, mark the vowel sound and restore its spelling."
+s03-W79-T,Facts first.,,,E,"Model the missed step with the practice material. Check for topic, facts, closing."
+s03-W79-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W80-T,The hood.,,,A,Model the missed step with the practice material. Check for the raincoat.
+s03-W80-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W81-T,Eye for the job.,,,C,"Model the missed step with the practice material. Check for eye for red, ear for holds water."
+s03-W81-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W82-T,Page 2.,,,D,Model the missed step with the practice material. Check for page 3.
+s03-W82-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W83-T,Its lid.,,,A,Model the missed step with the practice material. Check for the lunch box.
+s03-W84-T,The pocket picture.,,,D,Model the missed step with the practice material. Check for the glossary.
+s03-W84-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W85-T,The bucket floats.,,,B,Model the missed step with the practice material. Check for the handle helps us carry the bucket.
+s03-W85-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W87-T,The cover.,,,D,"Model the missed step with the practice material. Check for holding On, the line about the hand."
+s03-W87-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W88-T,Interrupt the speaker.,,,K,Model the missed step with the practice material. Check for listen to the speaker.
+s03-W88-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W89-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W90-T,The cover.,,,D,Model the missed step with the practice material. Check for the contents entry.
+s03-W90-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W91-T,Holding food.,,,A,Model the missed step with the practice material. Check for the hawk's foot.
+s03-W91-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W92-T,Stop at the cover.,,,D,Model the missed step with the practice material. Check for follow the entry to page 2 and find its heading.
+s03-W92-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W93-T,Four toes.,,,A,Model the missed step with the practice material. Check for the sparrow's feet.
+s03-W93-F,4 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W94-T,Mud.,,,A,Model the missed step with the practice material. Check for flat beak.
+s03-W94-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W95-T,And then...,,,F,Model the missed step with the practice material. Check for its claws help it hold food.
+s03-W95-F,2 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W96-T,Water.,,,A,Model the missed step with the practice material. Check for duck feathers.
+s03-W96-F,2 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W97-T,The cover title.,,,D,Model the missed step with the practice material. Check for the Fast Hummingbird Wings contents entry.
+s03-W97-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W98-T,The decorated border.,,,G,Model the missed step with the practice material. Check for the labeled note on the comb.
+s03-W98-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W99-T,The beak pushes water.,,,B,Model the missed step with the practice material. Check for joined toes push water.
+s03-W99-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W100-T,B alone.,,,B,"Model the missed step with the practice material. Check for b and W, tears and rips."
+s03-W100-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W101-T,Meat.,,,A,Model the missed step with the practice material. Check for the hawk's beak.
+s03-W101-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W102-T,I like hawks.,,,E,Model the missed step with the practice material. Check for a hawk's hooked beak helps it eat meat.
+s03-W102-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W103-T,And then...,,,F,Model the missed step with the practice material. Check for its beak helps it sip from flowers.
+s03-W103-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W106-T,The cover.,,,D,Model the missed step with the practice material. Check for the glossary entry for webbed.
+s03-W106-F,2 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W107-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W108-T,Round.,,,A,Model the missed step with the practice material. Check for the sparrow's wings.
+s03-W108-F,2 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W109-T,The fish.,,,A,Model the missed step with the practice material. Check for the heron.
+s03-W109-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W110-T,Wings.,,,C,Model the missed step with the practice material. Check for toes.
+s03-W110-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W111-T,"M, the shape.",,,B,"Model the missed step with the practice material. Check for n, pushing water."
+s03-W111-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W112-T,"Duck Feet, 2.",,,D,"Model the missed step with the practice material. Check for duck Feathers, 4."
+s03-W112-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W113-T,Wings.,,,C,Model the missed step with the practice material. Check for tail.
+s03-W113-F,2 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W114-T,Gliding alone.,,,A,Model the missed step with the practice material. Check for wings.
+s03-W114-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W116-T,The cover.,,,D,Model the missed step with the practice material. Check for wing Beats in the contents.
+s03-W116-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W117-T,Ducks are fun.,,,E,Model the missed step with the practice material. Check for a duck has webbed feet.
+s03-W117-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W118-T,I like the bird.,,,B,Model the missed step with the practice material. Check for long toes spread the bird's weight.
+s03-W118-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s03-W119-F,3 sounds.,,,L,"Tap each sound separately, then show the count again."
+s04-X120f,cat,,,x,Compare cat with cart. Rebuild ar on the sound map.
+s04-X121f,hon,,,x,Compare hon with horn. Rebuild or on the sound map.
+s04-X122f,yad,,,x,Compare yad with yard. Rebuild ar on the sound map.
+s04-X123f,spot,,,x,Compare spot with sport. Rebuild or on the sound map.
+s04-X124f,fok,,,x,Compare fok with fork. Rebuild or on the sound map.
+s04-X125f,tun,,,x,Compare tun with turn. Rebuild ur on the sound map.
+s04-X126f,shrt,,,x,Compare shrt with shirt. Rebuild ir on the sound map.
+s04-X127f,cul,,,x,Compare cul with curl. Rebuild ur on the sound map.
+s04-X128f,hed,,,x,Compare hed with herd. Rebuild er on the sound map.
+s04-X130f,got,,,x,Compare got with goat. Rebuild oa on the sound map.
+s04-X131f,lef,,,x,Compare lef with leaf. Rebuild ea on the sound map.
+s04-X132f,mal,,,x,Compare mal with mail. Rebuild ai on the sound map.
+s04-X133f,tal,,,x,Compare tal with tail. Rebuild ai on the sound map.
+s04-X134f,set,,,x,Compare set with seat. Rebuild ea on the sound map.
+s04-X135f,tra,,,x,Compare tra with tray. Rebuild ay on the sound map.
+s04-X136f,pla,,,x,Compare pla with play. Rebuild ay on the sound map.
+s04-X137f,slo,,,x,Compare slo with slow. Rebuild ow on the sound map.
+s04-X138f,sho,,,x,Compare sho with show. Rebuild ow on the sound map.
+s04-X140f,mon,,,x,Compare mon with moon. Rebuild oo on the sound map.
+s04-X141f,dep,,,x,Compare dep with deep. Rebuild ee on the sound map.
+s04-X142f,sunni,,,x,Compare sunni with sunny. Rebuild final y on the sound map.
+s04-X143f,tretop,,,x,Compare tretop with treetop. Rebuild ee on the sound map.
+s04-X144f,wind,,,x,Compare wind with windy. Rebuild final y on the sound map.
+s04-X145f,nit,,,x,Compare nit with night. Rebuild igh on the sound map.
+s04-X146f,pi,,,x,Compare pi with pie. Rebuild ie on the sound map.
+s04-X148f,tit,,,x,Compare tit with tight. Rebuild igh on the sound map.
+s04-X149f,sit,,,x,Compare sit with sight. Rebuild igh on the sound map.
+s04-X150f,bask,,,x,Compare bask with basket. Rebuild two closed syllables on the sound map.
+s04-X151f,musc,,,x,Compare musc with music. Rebuild open first syllable on the sound map.
+s04-X152f,cupcak,,,x,Compare cupcak with cupcake. Rebuild silent e on the sound map.
+s04-X153f,raincot,,,x,Compare raincot with raincoat. Rebuild ai and oa on the sound map.
+s04-X154f,farmr,,,x,Compare farmr with farmer. Rebuild ar and er on the sound map.
+s04-X157f,rabit,,,x,Compare rabit with rabbit. Rebuild two closed syllables on the sound map.
+c1-T77n,Do you have a bicycle?,,,M,The question is about the listener instead of the story.
+c1-W78,writes only f at the start,,,H,Drops the second sound of the blend.
+c1-P78,rings jump,,,E,Chooses the base instead of the ending.
+c2-W160,ran,,,R,Uses the short vowel spelling.
+c2-P160,rowb / oat,,,T,Cuts the second part after its first sound.

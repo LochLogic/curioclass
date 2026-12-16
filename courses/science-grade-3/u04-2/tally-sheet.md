@@ -10,7 +10,7 @@ credit: ours
 
 Group: ______  Recorder: ______
 
-Our guess: the ______ moths will be picked less on the first cloth.
+Show your own guess first. Rotate hider, searcher, two counters and recorder.
 
 Round 1: first cloth
 
@@ -34,4 +34,4 @@ Round 2: cloth turned over
 | 5 | | |
 | Total | | |
 
-Each turn: hide for 30 seconds, pick the first six moths you see, then tally.
+Hide, pick and tally for 30 seconds each. Pick the first six seen. Start each turn with ten of each color. Post both totals.

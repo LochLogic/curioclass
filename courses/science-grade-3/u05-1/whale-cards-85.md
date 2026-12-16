@@ -24,7 +24,7 @@ The early whale form is extinct. None are alive anywhere. Whales are not extinct
 
 ## Eight cards
 
-Each pair sorts them into two piles: extinct (none alive anywhere), or only missing here.
+Show one finger for extinct or two for missing here. Record each choice.
 
 1. An early whale form with tiny back legs. The guide says none are alive anywhere.
 2. Elephants. None live in our town. They live in other lands.
@@ -35,6 +35,3 @@ Each pair sorts them into two piles: extinct (none alive anywhere), or only miss
 7. A flower kind found only as prints in rock. The guide says none are alive anywhere.
 8. Owls. None live in the school yard. Owls live in woods nearby.
 
-## The sort
-
-Extinct: cards 1, 3, 5 and 7. Only missing here: cards 2, 4, 6 and 8.

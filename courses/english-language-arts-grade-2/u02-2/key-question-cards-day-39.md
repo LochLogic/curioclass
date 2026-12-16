@@ -9,4 +9,4 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece question-cards-day-39.
 
-Key: 1 A (page 1), 2 A (page 1), 3 A (page 2), 4 A (page 1), 5 A (page 3), 6 A (page 5).
+Key: 1 A, Dr. Lee (page 1); 2 B, a soft brush and a paper bag (page 1); 3 A, at a pile of broken gray stones (page 2); 4 B, on a cool, bright morning (page 1); 5 B, she wanted to be sure first (page 3); 6 A, she brushed it gently (page 5).

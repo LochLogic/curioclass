@@ -8,6 +8,7 @@ credit: ours
 # Listener question and reply
 
 ## Day 28 practice
+Jot the source first. Keep that finding open for your desk turn.
 **s02-P28q**
 
 Record your listener's question and evidence-based reply.
@@ -31,4 +32,4 @@ ______________________________________________________________________
 Listener: ____________________ Speaker: ____________________
 Source used: __________________________________________________________
 
-Each partner gets one 45-second reply. Keep each student's own slip.
+Ask for 15 seconds and reply for 45. Switch roles. Keep your own slip.

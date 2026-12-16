@@ -7,7 +7,7 @@ credit: ours
 ---
 # Which Parts Could Help It Stand?
 
-A picture read-aloud for day 10. Five pages, one plant part and one job on each. Before you show it, say who made it: "We made this picture book for our class. The garden in it is pretend, and no plant is in our room today." Show one page at a time and read the words under it. After each page, name the topic ("This page is about the roots") and ask the class for the detail ("What do the roots do?"). A child may point instead of speaking. Children do not read; the only printed word is the title on page 1.
+A picture read-aloud for day 10. Five pages, one plant part and one job on each. Before you show it, say who made it: "We made this picture book for our class. The garden in it is pretend, and no plant is in our room today." Show one page at a time and read the words under it. After each page, name the topic ("This page is about the roots") and ask the class for the detail ("What do the roots do?"). Everyone lifts the matching part card. Check each display and model missed jobs before turning the page. A child may point instead of speaking. Children do not read; the only printed word is the title on page 1.
 
 Drawing style for all pages: plain black line drawing on white, thick lines, no shading, no brand names, no printed words except the title. One actor in every picture: Tomas, a child in a sun hat with a small hand trowel who stands beside a squash plant. The plant stays in the same garden bed, the same place on every page. Pages 1 and 2 are drawn with the soil cut away so the roots show.
 

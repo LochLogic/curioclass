@@ -57,10 +57,19 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   piece and the levers to cut it (script the per-unit DATA job, smaller job packets): the post-session review,
   https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV. The next pool opens 2026-12-18; restarting the lanes needs
   Lemay's typed OK in the PC thread.
-- **The lesson day shape** (Lemay, 2026-12-14; LESSON-DAY.md, "The day shape"): Warm-up, Teach, Together with every
-  child answering on a whiteboard, On your own (at least a quarter of the day, small group from the last exit),
-  Partners, Exit ticket. scripts/dayshape.py reports it everywhere and binds nowhere yet; math binds from grade 1
-  once grade 1's first unit passes in it. Math K is re-timed later.
+- **The lesson day shape and engines** (Lemay, 2026-12-14; docs/courses/ENGINES.md, LESSON-DAY.md "The day
+  shape"): a day is blocks (ELA K to 5 runs two); each block runs an engine (math `explicit`: Warm-up, Teach,
+  Together, On your own, Partners, Exit ticket; 16 more for the other subjects, provisional until a proof); every
+  part name starts with a role word; four invariants per block (Warm-up, a `Show:` line, a solo floor, an Exit
+  ticket). scripts/dayshape.py v2 reports it everywhere (`report --triage`, `shape --course`) and binds only a course
+  in BINDING on a proven engine; math binds from grade 1 once grade 1's first unit passes. Section and day lanes
+  start on 2026-12-18 only with KIT-VERSION 19 merged. Four reassessment gates (R1 to R4 in ENGINES.md) stop the
+  work they name until Lemay says go. Math K is re-timed later; no written day is retrofitted before the 60-day
+  sample read (R3). R1 passed 2026-12-15 (KIT-VERSION 20, rule changes in ENGINES.md): ELA, science and social
+  studies lanes may write in their engines. R3 read done (docs/reviews/day-engines/): about 85% of written days need
+  parts rewritten; the retrofit waits on a plan with a cost estimate. ELA 3 to 5 Skills block runs the new `skills`
+  engine (frames rewritten 2026-12-15); its content (word-part sequence, fluency and cold-read passages, decoding survey,
+  exit items) is still to build before its sections are written, and about 245 written days re-plan their Skills block.
 - **Owner calls are delegated** (Cory, 2026-12-02): Claude decides triage owner calls, rigor first, then the cheaper
   option; only foundational ones (course structure, what a course is for, policy) go to Cory.
 - **Soft reference year** (Lemay, 2026-12-07): docs/courses/CALENDAR.md is the shared 160-day grid,

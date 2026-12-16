@@ -10,35 +10,35 @@ s01-X1,The wagon went farther.,,,C,reads arrow length as distance
 s01-X2,"North, because Thursday was north.",,,H,uses one entry as proof
 s01-X2,"South, because I like south.",,,G,a liking in place of the table
 s01-X3,Change the car and the flick. Watch if it moves.,,,D,two changes in one plan; cross out all but one
-s01-X3b,"No, once is enough.",,,H,one try taken as proof
+s01-X3b,"No, once is enough.",,,H,one try taken as proof. Check all 30 shows for yes and a second roll to compare stops. The 3 to 4 speakers are for discussion only.
 s01-X4,Two arrows the same length.,,,B,equal arrows kept for a boat that moved; equal pulls would cancel
-s01-X4b,"No, it is not moving.",,,A,still is read as no force
+s01-X4b,"No, it is not moving.",,,A,still is read as no force. Check all 30 shows for equal opposite pushes from hand and wall. The 3 to 4 speakers are for discussion only.
 s01-X5,Card 4 moves left.,,,B,two equal pushes read as a start
 s01-X5,"Nothing pushes card 4, it is still.",,,A,rest read as no force
 s01-X5,The ball with the longest arrow goes farthest.,,,C,arrow length read as distance
 s01-X6,"It is fine, the direction is different.",,,D,two changes accepted
-s01-X6b,"Nothing, it has both ways.",,,H,one try of each taken as enough
+s01-X6b,"Nothing, it has both ways.",,,H,one try of each taken as enough. Check all 30 shows for more than one try on each hand. The 3 to 4 speakers are for discussion only.
 s01-X7,Equal pushes make it move.,,,B,one result read as the rule
-s01-X7b,"Erase the 3, it must be wrong.",,,G,removes data that does not fit
+s01-X7b,"Erase the 3, it must be wrong.",,,G,removes data that does not fit. Check all 30 shows for three results kept and another trial. The 3 to 4 speakers are for discussion only.
 s01-X8,"Nothing pulls it, it is still.",,,A,rest read as no force
 s01-X8,An arrow for the rope drawn as long as the rope.,,,C,length of the rope read as strength of the pull
 s01-X9,"Toward the door, it started there.",,,E,stays with the starting side instead of the alternating order
-s01-X9b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence
+s01-X9b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence. Check all 30 shows for no and a decrease from 15 to 13. The 3 to 4 speakers are for discussion only.
 s01-X10,"Right turn, it stays where it is now.",,,E,stays with the last position
 s01-X10,"Left, I like left.",,,G,a liking in place of the record
 s01-X11,"The right side again, it stays there.",,,E,stays on a side instead of the order
-s01-X11b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence
+s01-X11b,"Yes, it always goes the same.",,,F,takes a pattern past its evidence. Check all 30 shows for no and falling heights after 9 and 7. The 3 to 4 speakers are for discussion only.
 s01-X12,"Yes, it started on the left.",,,E,the start is taken as the pattern
-s01-X12b,"Nothing, it worked.",,,H,one trial taken as proof
+s01-X12b,"Nothing, it worked.",,,H,one trial taken as proof. Check all 30 shows for a second run compared with the first. The 3 to 4 speakers are for discussion only.
 s01-X13d,"Yes, two pushes start it.",,,B,two equal pushes read as a start
 s01-X13d,"No force is on it, it is still.",,,A,rest read as no force
-s01-X13e,"The far end, it stays there.",,,E,stays at one place instead of the order
-s01-P13-5,"Yes, the old pattern still tells us.",,,G,prediction without new observation
-s01-P13-5,The long arrow means it goes far.,,,C,arrow length read as distance
+s01-X13e,"The far end, it stays there.",,,E,stays at one place instead of the order. Check all 30 shows for two cycles leading back toward the wrist. The 3 to 4 speakers are for discussion only.
+s01-P13-5,"Yes, the old pattern still tells us.",,,G,prediction without new observation. Check all 30 shows for a possible speed or direction change and a need for fresh evidence. Discuss only after all show.
+s01-P13-5,The long arrow means it goes far.,,,C,arrow length read as distance. Check all 30 shows for a possible speed or direction change and a need for fresh evidence. Discuss only after all show.
 s01-X16c,One arrow only.,,,A,a resting book drawn with one push or none
 s01-X16c,The book moves.,,,B,two equal pushes read as a start
-s01-X16d,"Far left, because I like left.",,,G,a liking in place of the record
-s01-X16d,"Far left, it stays there.",,,E,stays at one place instead of the order
+s01-X16d,"Far left, because I like left.",,,G,a liking in place of the record. Check all 30 shows for the earlier left to middle move and a stop at middle. The 3 to 4 speakers are for discussion only.
+s01-X16d,"Far left, it stays there.",,,E,stays at one place instead of the order. Check all 30 shows for the earlier left to middle move and a stop at middle. The 3 to 4 speakers are for discussion only.
 s01-E1,Every turn written on the side it began.,,,E,no alternating order recorded
 s01-E1,A turn the child did not see is filled in to match the pattern.,,,x,"guessed data; a reading never made is left blank, not filled; no credit for that turn"
 s01-E2,It stays on the right because that is where it began.,,,E,stays with the starting side
@@ -131,10 +131,10 @@ s02-X20,"Red, because they match.",,,x,like ends read as pulling; try the pair a
 s02-X20b,"Yes, the blue end pushes it, because the magnet was turned.",,,C,turning taken to make steel push; draw both arrow pairs
 s02-X21,"Yes, all metals are pulled.",,,B,steel taken for every metal; hold the magnet near a foil square
 s02-X21b,"Yes, it is fair, two magnets pull more.",,,D,two changes accepted; cross out all but one
-s02-X22,There is no pull at 6 cm.,,,A,none seen read as no force; lay the ruler and the arrow across the gap
+s02-X22,There is no pull at 6 cm.,,,x,"off task for the gap plan, check the no-lean claim separately on s02-X22c"
 s02-X22b,Change the gap and turn one magnet over.,,,D,two changes accepted; cross out all but one
 s02-X22b,Change the end that faces and the gap.,,,D,two changes accepted; cross out all but one
-s02-X22c,There is no pull at 6 cm.,,,x,a wrong answer; ask the child to look at the card again
+s02-X22c,There is no pull at 6 cm.,,,A,"no visible lean taken for no pull, trace the gap"
 s02-X23,"Pat is right, there is no pull at 5 cm.",,,A,none seen read as no force; hold the comb at a far gap and a near gap
 s02-X23b,"Move it closer too, to see more.",,,D,a second change added; cross out all but one
 s02-X24,"Yes, it has to touch.",,,A,contact taken as needed; show the screw leaping 2 cm
@@ -208,7 +208,7 @@ s03-X51,(b) is from the parents.,,,C,a surroundings effect taken as inherited; t
 s03-X51,(c) is only from the parents.,,,C,sun missed in the pumpkins; both kinds weighed more in the sun
 s03-X51,(d) the hen was born knowing the rattle.,,,D,a learned response taken as inherited
 s03-X52,The seedlings are different because they are different ages.,,,x,age was matched; read the record for what was kept the same
-s03-X52b,Spacing explains every difference in the plants.,,,C,one cause taken for every difference; inherited likeness stays
+s03-X52b,Spacing explains every difference in the plants.,,,x,Limit the spacing claim to the observed difference between groups.
 s03-X53,The chicks inherited knowing the card.,,,D,a learned response taken as inherited; compare before and after
 s03-X53,The dead bee turns into its own egg.,,,A,the same individual taken to return; arrow from the eggs to a new bee
 s03-X53,Different lengths mean they cannot be related.,,,F,variation taken as not related; the same leaf form is shared
@@ -216,7 +216,7 @@ s03-X54,The bean differences are all inherited.,,,C,light missed; only the light
 s03-X54,The puppies inherited opening gates.,,,D,a learned response taken as inherited
 s03-X54,The fence made the sunflower taller.,,,E,photographs taken to prove a cause; name one condition not kept the same
 s03-X58c,Mustard dies and starts again as the same plant.,,,A,the same individual taken to return; label the new plant apart
-s03-X58d,The pods prove the mustard reproduced.,,,B,a pod taken as reproduction; a seed that begins to grow is the new plant
+s03-X58d,Just picking a pod makes a new mustard plant.,,,B,Harvest alone does not establish reproduction. Look for the new seeds inside.
 s03-X58e,Offspring must match in every feature.,,,F,young taken to match in every feature; the tallies differ
 s03-X58f,All the height differences are inherited.,,,C,water missed; compare the two watering rows
 s03-E1,The marigold height differences are all inherited.,,,C,water missed in the matched records; compare the two watering rows
@@ -588,7 +588,7 @@ c2-E80f,"The lagoon shrinks, so the flock is no help.",,,x,the group action on t
 c2-E80g,"Both flocks have watchers, so they are the same.",,,Q,group size and jobs are taken not to matter
 c2-X81e,The adult turns back into a baby beetle.,,,J,the adult is taken to return as its own young
 c2-X81e,"The beetle cycle looks just like the frog cycle, stage for stage.",,,K,two cycles are taken to match stage for stage
-c2-X81e,"The flock size does not matter, any geese will do.",,,Q,group size and jobs are taken not to matter
+c2-X81g,"The flock size does not matter, any geese will do.",,,Q,group size and jobs are taken not to matter
 c2-X81f,Day 14.,,,x,the hatching time was not added to the laying day; 120 plus 14
 c2-X81g,Flocks help because geese like company.,,,x,a liking in place of the counts; read how often each goose looks up
 c2-X81h,A flock keeps every goose safe.,,,P,a group is taken to guarantee every member's survival
@@ -622,3 +622,31 @@ c3-X120d,The bone shows the whole country was lake.,,,S,a few places are taken t
 c3-P120-4,"Yes, every plant and animal in the marsh will be saved.",,,W,a model result is taken to guarantee every living thing benefits
 c3-P120-4,"It does not count, even if it has merit, because 4 of 5 tokens is too many.",,,V,a limit is read wrongly; 4 is inside the limit of 5
 s06-X103b,"Yes, 19 is Town A's climate.",,,C,one year taken as the climate; place it beside the 30-year range
+s02-X22,Move closer and turn the magnet together.,,,D,"two changes at once, keep the facing ends fixed"
+s02-P29-14,There was no pull at 4 cm.,,,A,none visible does not rule out a pull
+s02-P29-15,Both arrows point toward the first magnet.,,,x,compare motion before and after turning
+s02-P29-16,Turn it off and swap the clip for foil.,,,D,change just the object
+s02-P29-17,Any metal at any gap will hold.,,,B,use the steel and foil records
+s02-P33-3,Move closer and turn it to see which made the clip move.,,,D,keep the facing end fixed
+s02-P33-4,One magnet and one strip.,,,E,state the need and measures as well as the limits
+s03-P37-9,Pollen is a seed.,,,x,separate the pollen route from seed movement
+s03-X41c,Both have a pupa.,,,x,check the stages against each record
+s03-P47-8,They measured the light.,,,x,distinguish the condition from the measurement
+s03-X58g,All four have long wings.,,,x,read each wing count
+s03-R58,The mother peeps.,,,x,separate the young animal signal from the adult response
+s03-X52b,All the height differences are inherited.,,,C,Compare the two spacing groups in this family.
+s05-P82-6,I remember a rock but no source.,,,x,recalls a fossil detail. identifies where it came from
+s05-R97,The warning stops the wind.,,,x,links advance notice to time for protective action. distinguishes reducing harm from stopping the wind
+s05-P83-7,I drew only the hill.,,,x,retrieves the earlier evidence: A fish and a shell.
+s05-P84-5,A solid line to hot weather.,,,x,"retrieves the earlier evidence: A solid line to roots, or a dotted line to soil."
+s05-P85-8,The valley has always been dry.,,,x,retrieves the earlier evidence: Whale bones suggest the sea.
+s05-P86-5,I marked the top layer.,,,x,retrieves the earlier evidence: I marked the lowest layer.
+s05-P88-6,They all died.,,,x,retrieves the earlier evidence: Moss dried out and a field beetle arrived.
+s05-P89-5,The tunnel cost too much.,,,x,retrieves the earlier evidence: The planted bridge cost more than allowed.
+s05-P90-5,It showed how all animals would do.,,,x,retrieves the earlier evidence: It covered only the marked fish.
+s05-P91-4,Both went up.,,,x,retrieves the earlier evidence: Fish went up and snails went down.
+s05-P92-4,Use as many tokens as needed.,,,x,retrieves the earlier evidence: Spend at most five tokens or leave some vine.
+s05-P93-6,The watered plot met both.,,,x,retrieves the earlier evidence: The meadow left alone met both.
+s05-P94-5,The weather strip reaches farther back.,,,x,retrieves the earlier evidence: The fossil layers reach farther back than the week of weather.
+s06-P99-5,The warning stops the gusts.,,,x,Trace the gusts still blowing outside after the pages are moved.
+s06-P99-6,The cover stops the rainstorm.,,,x,Point to the rain falling outside the cover.

@@ -8,7 +8,7 @@ credit: ours
 
 # Day 13 exit ticket
 
-Name: __________________  Date: _______________
+Work alone.   Name: __________________  Date: _______________
 
 Invented for practice. The same orange hits the same bottle under matching conditions. Three faster contacts each move it farther and sound louder than three slower contacts. Use the scientific account for possible warming; no temperature was measured. Now a second bottle stands in the first bottle's path. Predict the two-bottle chain if contact occurs, using the record to support your model.
 

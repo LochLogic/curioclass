@@ -7,16 +7,24 @@ credit: ours
 ---
 # Exit cards, days 88 to 90
 
-Each exit has a paper card every child marks and a spoken question heard from the rotating six. Say aloud first: "These people and banks are made up. These cards are practice." Print "invented for practice" at the bottom. Keep closed until the day.
+Keep these teacher cards hidden until the exit. Use the printed ticket as the only answer sheet. Sketch the pictures above its labels before copying. Read the invented case and point to the choices in order. Give everyone a silent first mark. Use one spoken prompt for the whole class, as noted on the record sheet. Every child shows the response at once. Scan all tables and accept speech, signs or pointing. Use the day's key after collecting.
 
-## Day 88 exit card
+## Day 88
 
-**Pictures:** a garden gate broken by a storm; a puppet-show ticket for next month; a new shelf for spring. **Read aloud** each. **Mark, read first:** circle the reason to save for something nobody planned; collect the cards. **Spoken (one ask), heard after the cards are collected:** "How are the two reasons different, the gate and the ticket?" or "The ticket is for next month. How can someone get ready to pay for it?"
+Invented for practice. A storm broke a gate. A ticket is for next month. A shelf is for spring. Circle what nobody planned. Gate   Ticket   Shelf
 
-## Day 89 exit card
+Show the broken gate, next month's puppet ticket and the spring shelf. Collect all tickets before the spoken row. Everyone signals planned with an open hand or sudden with a fist as you name gate then ticket, or mimes saving over time.
 
-**Pictures:** card one, a bank record page with Kemal's tokens; card two, a bank handing out gifts without end; card three, a bank giving tokens to anyone and keeping no record. **Read aloud:** "Card one: a bank keeps a record page that says how many tokens a saver, Kemal, put in. Card two: a bank hands out gifts without end. Card three: a bank gives tokens to anyone who asks and keeps no record." **Mark:** circle what a bank can do. **Spoken (one ask):** "Who owns the tokens Kemal keeps at the bank?" or "What is the record page for?"
+Invented for practice: a storm broke a garden gate; a puppet-show ticket is for next month; a new shelf is for spring. Spoken, heard after the mark is circled and the cards are collected, one ask chosen by the record sheet: How are the two reasons different, the gate and the ticket? Or: The ticket is for next month. How can someone get ready to pay for it?
 
-## Day 90 exit card
+## Day 89
 
-**Pictures:** Pat with 10 tokens in three jars, 5 in spend, 3 in save, 2 in share; Pat is saving for a watering can; a snack costs 6 tokens today and the spend jar holds 5. **Read aloud:** "Pat is made up. Pat has 10 tokens in three jars: 5 in spend, 3 in save and 2 in share. Pat is saving for a watering can. A snack costs 6 tokens today, and the spend jar holds only 5." **Mark:** circle the jar that holds the watering can money. **Spoken (one ask):** "Why does Pat not use the save jar for the snack today?" or "What does Pat give up today to keep saving?"
+Invented for practice. Circle what a bank can do. Record Kemal's savings   Give endless gifts   Give anyone tokens without a record. Show who owns the savings or what the record is for.
+
+Show three pictures in ticket order. The first shows Kemal and his savings tally. Everyone points to the saver or tally on their copy for the chosen prompt.
+
+## Day 90
+
+Invented for practice. Pat has 10 tokens and is saving for a watering can. A snack costs 6. Circle the jar holding the can money. Spend 5   Save 3   Share 2. Show why Pat keeps those tokens or what waits.
+
+Show Pat's jar amounts and the snack price. Everyone marks what must stay set aside or sketches the purchase delayed.

@@ -17,7 +17,7 @@ A boat workshop: one worker cuts the wood, one sands it and one paints it. They 
 
 A sail shop makes only sails. A boat shop makes only hulls. To specialize is to make mostly one kind of thing. Each needs what the other makes.
 
-## Eight job cards for the pairs
+## Eight job cards for each child
 
 Sort each into "inside one workshop" or "between businesses".
 
@@ -32,4 +32,4 @@ Sort each into "inside one workshop" or "between businesses".
 
 ## Pinecrest Main Street (made up)
 
-A picture of a made-up street with these businesses along it: a shoe repair counter, a cheese shop, a cloth shop, a fruit stand, a key cutter, a bakery, a ticket booth for the bus and a candle shop. Pairs find two specialist businesses and say what each must get from somewhere else.
+A picture of a made-up street with these businesses along it: a shoe repair counter, a cheese shop, a cloth shop, a fruit stand, a key cutter, a bakery, a ticket booth for the bus and a candle shop. Mark one specialist alone. Then check two businesses together and name what each needs.

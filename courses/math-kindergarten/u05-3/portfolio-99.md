@@ -5,7 +5,7 @@ unit: 5.3
 stretch: 5
 version: draft, not yet taught
 credit: All ours.
-teacher_note: Use this once as the student page. Read each row cue and ask separately from the private key.
+teacher_note: Use this once as the student page in On your own. Clear practice and give no feedback during marking. Read each row cue and ask separately from the private key.
 ---
 # My splits · 99
 

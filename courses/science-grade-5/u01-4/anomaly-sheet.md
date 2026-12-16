@@ -10,6 +10,8 @@ credit: All ours.
 
 Name: __________________ Date: ______ Assigned record: _______
 
+Work alone from your assigned record.
+
 Observation and its exact evidence location: ___________________
 
 ______________________________________________________________

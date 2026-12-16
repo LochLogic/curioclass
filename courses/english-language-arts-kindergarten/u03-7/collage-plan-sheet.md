@@ -16,3 +16,5 @@ A sheet in two columns, drawn by each child on days 107 to 110 while others are 
 A line at the foot is read aloud: "What does our collage not show yet?" On day 108 each child draws one note that fills a gap, with an arrow and a source label, and dictates the so sentence. Drawing and dictation are accepted.
 
 A room with nothing: fold a sheet of paper into two columns.
+
+Each child draws independently before comparing. Keep a source tab for each detail. On day 108 check the new note against its tab before filing.

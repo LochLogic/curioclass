@@ -1,133 +1,161 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-R3,supported work,10,,"readiness item 3 bridge: a partner turn with picture cues, then fade the cue"
-1,3,s01-R2,supported work,10,,"readiness item 2 bridge: enact two dolls sharing glue, contrast a helpful rule with an unexplained command"
-1,4,s01-R1,supported work,10,,"readiness item 1 bridge, small group: model a wonder with an object, contrast question and statement, invite a new wonder"
-1,2,s01-X1b,reopen,3,A,two classroom uses of an answer; a small group takes the rest in supported work
-2,3,s01-X2,reopen,3,K,"one picture, one sentence; a small group takes the rest"
-3,4,s01-X3,reopen,3,B,"one picture, one sentence; a small group takes the rest"
-4,5,s01-X4,reopen,3,B,"one picture, one sentence; a small group takes the rest"
-6,7,s01-X6,reopen,3,C,"one picture, one sentence; a small group takes the rest"
+1,2,s01-R3,own,10,,"readiness item 3 bridge: a partner turn with picture cues, then fade the cue"
+1,3,s01-R2,own,10,,"readiness item 2 bridge: enact two dolls sharing glue, contrast a helpful rule with an unexplained command"
+1,4,s01-R1,own,10,,"readiness item 1 bridge, small group: model a wonder with an object, contrast question and statement, invite a new wonder"
+1,2,s01-X1b,warm-up,2,A,Offer two uses of a classroom answer. Continue in the On your own group.
+2,3,s01-X2,warm-up,2,K,Contrast activities with shared needs. Continue in the On your own group.
+3,4,s01-X3,warm-up,1,B,"After the wall, contrast an order with clean clothes. Continue in the On your own group."
+4,5,s01-X4,warm-up,2,B,Name the benefit of the gate. Use the On your own group for remaining B or H.
+6,7,s01-X6,warm-up,3,C,Use a moving reply for C or I and follow up during On your own.
 5,9,Our Class Charter,introduce,,,"three pictured charter rules laid out at the tables for the drawing of why one chosen rule helps (practice, not scored)"
 7,9,practice notes toward s01-E2 s01-E5,assessment,0,,the practice note taken on the one day among days 3 to 7 the child is in the rotating six; the revised attempt is the child's day 9 group
-9,10,record sheet cells for s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6 s01-E7 s01-E8,move groups,13,,"at most four groups from the 0 and 1 cells, by the letter whose move repairs it (s01 field 7)"
-9,10,children not yet heard on day 9,fresh tries,15,,"unheard parts stay not yet observed, never inferred"
-5,11,s02-R11,retrieval,4,,Our Class Charter retrieved after the hook; no score
-7,13,perspective columns,reopen,2,,unit 1 talk circle and perspective columns recalled as retrieval
-11,12,s02-X11,warm-up,3,A,finished and not finished pair of pictures; spoken claim once as review
+9,10,record sheet cells for s01-E1 s01-E2 s01-E3 s01-E4 s01-E5 s01-E6 s01-E7 s01-E8,own,6,,Up to four table visits by need after the picture step. The sorting table uses the common two-minute exit for its fresh try.
+9,10,children not yet heard on day 9,own,0,,"Within the six table minutes, finish missed parts before coaching. Never infer an unheard part."
+5,11,s02-R11,warm-up,4,,"Charter retrieval after the hook and wonder wall, no score."
+7,13,perspective columns,warm-up,1,,Recall both columns before the puppet contrast.
+11,12,s02-X11,warm-up,2,A,Contrast the unfinished and finished pictures. Reserve the last minute for who benefits.
 12,13,written next step on each picture page,routines,0,,"read to each child privately in routines on days 13 to 15, about fifteen seconds each, outside the day's minutes"
 12,18,s02-E1,conversations,0,,later dated job attempts of days 13 to 17 are scored; the day 12 attempt stays practice
-12,13,s02-X12b,reopen,3,H,"inside the opening 3 minutes: one picture, one sentence for errors A or H; the rest are seen in job routines of days 13 to 17"
-13,14,s02-X13,reconnect,2,G,inside the 2-minute reconnect: puppets give each reason first for error G
-14,15,s02-X14,warm-up,3,J,"inside the 3-minute reopen for errors B, I and J: hear reasons, keep the dissent beside the plan, match each step to an action"
+12,13,s02-X12b,warm-up,2,H,Ask first and finish with puppets. Follow up in independent work and job routines.
+13,14,s02-X13,warm-up,2,G,For G listen to both puppets first. Use the independent work group for remaining G or B.
+14,15,s02-X14,warm-up,3,J,"Use one contrast for J, B or I on the record. Follow up during independent work."
 15,16,s02-X15,warm-up,3,D,point to an action with faces covered
-16,17,s02-X16c s02-X16d,reopen,3,E,inside the 3-minute reopen; the day keeps its minutes
-14,17,Our Decision Record,reopen,2,,read aloud; dissent revisited in the perspective columns
+16,17,s02-X16c s02-X16d,warm-up,2,E,Contrast agreement with action for E or cover looks for D. Continue during independent work.
+14,17,Our Decision Record,warm-up,1,,"Read the recorded decision, then use the remaining two minutes for one story contrast."
 17,18,s02-X17,revise,3,C,each child adds or changes one mark on the day 17 card after hearing the written next step
 17,18,revised did it help judgment on the day 17 card,conversations,0,F,scored on day 18; the evening of day 17 the teacher writes a next step on each card
 14,18,Our Decision Record for s02-E2 s02-E3,conversations,0,,item 2 is read from the dated record; item 3 from the day 17 confirmation
-18,19,record sheet letters A to J,small groups,10,,at most two groups of five minutes by letter; the others work in pairs from a picture card
-18,19,s02-X19 and unfinished observations,fresh try,8,,unheard parts stay not yet observed; a participation gap meets a fresh accessible shared job and decision
-5,6,s01-X5b s01-X5c,reopen,3,B,"one picture, one sentence each for errors B, E and J (the exit is repaired aloud, not returned); a small group takes the rest"
-7,8,s01-X7,reopen,4,D,"one picture, one sentence for error D, then error E: point to the paper ready and say because together"
-9,10,Garden Path for s01-E3,fresh tries,15,,the outside-setting reason for item 3 is heard on day 10 from children whose cell is blank
-20,21,s03-X20,Reopen,2,J,"a game with the day 20 words; the J contrast (one object beside a toy child, then a second); the written position-word next step is read to each pair"
-21,22,s03-X21 and s03-X21b,Reopen,2,K,if many: turn the card the same way up for everyone and name left and right on the page before the place
-22,23,s03-X22,Reopen,1,B,match the same land outline on the globe and the flat map
-22,23,s03-X22,Reopen,1,I,lay a world map beside the classroom picture map and name the area each shows
-23,24,s03-X23,Reopen,1,B,changed page position beside an unchanged place
-23,24,s03-X23,Reopen,1,I,"a world map and a room map, the area each shows"
-24,25,s03-X24b,Reopen,1,C,the small printed symbol beside the real place or its photograph
-24,25,s03-X24b,Reopen,0,H,traced from symbol to key and back inside the same minute; the other minute counts the patch of ground
-25,26,s03-X25b,Reopen,1,C,"a block is a small version, not a real tree; D and G contrasts in the same minute"
-25,26,s03-X25b,Reopen,0,D,"a pretend pond beside observed ground, inside the same minute"
-25,26,s03-X25b,Reopen,0,G,"a detail after because, inside the same minute"
-25,26,s03-X25c,Reopen,0,L,"fix one row: a mark for each counted thing, none for the spoon row, inside the same minute"
-25,26,feedback card on the first model and graph,Reopen,1,L,each child gets one picture and one line; an adult reads it aloud to each pair at the start of the revise block
-25,26,revised model and graph records,Supported,4,L,four of the ten supported minutes; these revised records are scored for s03-E4 and s03-E4b
-23,26,revised comparison for s03-E2b s03-E2c s03-E2e from the rotating group,Supported,2,B,"the scribed Both ___, but ___ sentence comes back with one written next step, read aloud; heard inside the group's spoken minutes"
-26,27,s03-X26,Reopen,1,H,"trace an unfamiliar symbol to the key and back, then say its place"
-26,27,s03-X26,Reopen,1,G,a different source detail after because
-26,28,map feedback card on the first drawn map,Introduce,1,D,given and read aloud as the redraw begins; a misplaced natural feature is moved to match what was seen
-27,28,s03-X27,Introduce,1,E,mixed-up address labels beside correctly nested cards
-26,28,redrawn map from the written feedback,Supported,4,D,four of the ten supported minutes; the redrawn map is scored for s03-E4
+18,19,record sheet letters A to J,Groups: repair,10,,"Two visits of five minutes at most, largest need first. Other groups practice with picture cards."
+18,19,s02-X19 and unfinished observations,own,8,,Use the fresh story independently. Record participation separately from actual shared work.
+5,6,s01-X5b s01-X5c,warm-up,3,B,"Use one repair for B, E or J inside the opening. Take the rest during On your own."
+7,8,s01-X7,warm-up,4,D,Compare the reasons for D or E within the opening shared choice. Revisit during On your own.
+9,10,Garden Path for s01-E3,Groups: the picture step,20,,The outside reason is heard for each child within the five picture groups. Leave unheard parts blank.
+20,21,s03-X20,warm-up,2,J,Read the position slips by picture and show why between needs two neighbors.
+21,22,s03-X21 and s03-X21b,warm-up,2,K,if many: turn the card the same way up for everyone and name left and right on the page before the place
+22,23,s03-X22,warm-up,1,B,"match the same land outline on the globe and the flat map in the opening if most common, otherwise during independent work"
+22,23,s03-X22,own,1,I,"lay a world map beside the classroom picture map and name the area each shows in the opening if most common, otherwise during independent work"
+23,24,s03-X23,warm-up,1,B,"changed page position beside an unchanged place in the opening if most common, otherwise during independent work"
+23,24,s03-X23,own,1,I,"a world map and a room map, the area each shows in the opening if most common, otherwise during independent work"
+24,25,s03-X24b,warm-up,1,C,the small printed symbol beside the real place or its photograph
+24,25,s03-X24b,warm-up,0,H,traced from symbol to key and back inside the same minute; the other minute counts the patch of ground
+25,26,s03-X25b,own,1,C,"Use one minute for the block and real feature contrast, including D and G as needed."
+25,26,s03-X25b,own,0,D,Compare the pretend pond with the observed ground in the same group.
+25,26,s03-X25b,own,0,G,Add a detail from the photo to justify the correction in the same group.
+25,26,s03-X25c,warm-up,1,L,Each child corrects the practice row against the count. Keep a labeled place for zero.
+25,26,feedback card on the first model and graph,warm-up,1,L,Read the written steps by matching picture before independent revision.
+25,26,revised model and graph records,own,4,L,four of the ten independent minutes; these revised records are scored for s03-E4 and s03-E4b
+23,26,revised comparison for s03-E2b s03-E2c s03-E2e from the rotating group,Partners,2,B,"Read day 23 feedback, then hear the group's revised comparisons in the five partner minutes."
+26,27,s03-X26,warm-up,1,H,"trace an unfamiliar symbol to the key and back, then say its place"
+26,27,s03-X26,warm-up,1,G,a different source detail after because
+26,28,map feedback card on the first drawn map,warm-up,1,D,Read the written steps by matching picture before independent revision.
+27,28,s03-X27,warm-up,1,E,mixed-up address labels beside correctly nested cards
+26,28,redrawn map from the written feedback,own,4,D,four of the ten independent minutes; the redrawn map is scored for s03-E4
 26,29,"revised model and graph records for s03-E4, s03-E4b and s03-E4c",responses,0,L,"scored from the dated records, not from a day 29 minute"
 28,29,redrawn map for s03-E4 s03-E4c,responses,0,D,"scored from the day 28 redraw, not from a day 29 minute"
-28,29,spoken parts of s03-E3 and any s03-E2b to s03-E2e explanation still missing,Hearing,8,,confirms the explanations heard on days 24 to 28 and hears at most six children whose item 2 explanation is missing; a record column names who was heard
-29,30,"day 29 record by part, one cell for each child",Reconnect,2,,"each child sees one cell, privately"
-29,30,record sheet letters A to L,Four tables,8,,"tables named by task, never as the children who missed: Words A J K; Key B C H I; Map D L; Address E F; pairs work on G"
-29,30,s03-E7 and unfinished explanations,Fresh tries,6,G,closing claims with a named source scribed beside them; unheard parts stay not yet observed
-34,35,s04-X34a (caterpillar order),Reopen,1,A,"a new three-card set, one card after the one before; the large card is not the earlier one"
-34,35,s04-X34b and s04-X34c,Reopen,1,H,"two events on the strip, earlier on the left; say before and after for each pair"
-35,36,s04-X35a and s04-X35b,Reopen,1,B,point to today's marker and move a card to either side of it
-35,36,s04-X35c,Reopen,1,H,a next-week card put behind the marker; the class moves it ahead
-36,37,s04-X36a and s04-X36b,Reopen,1,A,link each card to the one before it
-36,37,s04-X36c,Reopen,1,H,the last card put first; the class moves it to the right end
-37,38,s04-X37c,Reopen,1,C,"the gray drawing beside the dated record again, each date read aloud"
-37,38,s04-X37a and s04-X37b,Reopen,1,F,one photograph set against everybody; name what another photograph would have to show
-36,38,"day 36 dated picture log, written feedback read aloud",Supported work,6,B,"each child revises one time relation, moving or re-circling it; the revised log is the one scored for item 2"
+28,29,spoken parts of s03-E3 and any s03-E2b to s03-E2e explanation still missing,responses,0,,Use dated comparisons and private redraw evidence. Reserve Hearing for every child's fresh path explanation. Leave missing turns open for day 30.
+29,30,"day 29 record by part, one cell for each child",return and sort,2,,"each child sees one cell, privately"
+29,30,record sheet letters A to L,four tables,8,,"tables named by task, never as the children who missed: Words A J K; Key B C H I; Map D L; Address E F; pairs work on G"
+29,30,s03-E7 and unfinished explanations,own,6,G,Up to six one-minute turns including notes for absent children and communicators needing time. Item 7 only for absentees.
+34,35,s04-X34a (caterpillar order),warm-up,1,A,"a new three-card set, one card after the one before; the large card is not the earlier one"
+34,35,s04-X34b and s04-X34c,warm-up,1,H,"two events on the strip, earlier on the left; say before and after for each pair"
+35,36,s04-X35a and s04-X35b,warm-up,1,B,point to today's marker and move a card to either side of it
+35,36,s04-X35c,warm-up,1,H,a next-week card put behind the marker; the class moves it ahead
+36,37,s04-X36a and s04-X36b,warm-up,1,A,link each card to the one before it
+36,37,s04-X36c,warm-up,1,H,the last card put first; the class moves it to the right end
+37,38,s04-X37c,warm-up,1,C,"the gray drawing beside the dated record again, each date read aloud"
+37,38,s04-X37a and s04-X37b,warm-up,1,F,one photograph set against everybody; name what another photograph would have to show
+36,38,"day 36 dated picture log, written feedback read aloud",own,6,B,"each child revises one time relation, moving or re-circling it; the revised log is the one scored for item 2"
 38,39,revised day 36 dated picture log (item 2),Individual responses,0,,the earlier time-word evidence counts only from the revised log
-38,40,s04-X38a and s04-X38b,Four groups,1,D,claim and continuity table: a changed tool beside its continuing purpose
-38,40,s04-X38b and s04-X38c,Four groups,1,G,claim and continuity table: replace a ranking with a bounded comparison
+38,40,s04-X38a and s04-X38b,Groups,1,D,claim and continuity table: a changed tool beside its continuing purpose
+38,40,s04-X38b and s04-X38c,Groups,1,G,claim and continuity table: replace a ranking with a bounded comparison
 39,40,"day 39 record by part, one cell for each child",Reconnect,2,,"each child sees one cell, privately; the day 38 errors D and G are repaired in the claim group"
-39,40,s04-E1 and s04-E1b,Four groups,2,A,"sequence table, named by task and never by the children who missed: A H; link each event to the one before it"
-39,40,"s04-E2, s04-E2b, s04-E2c and s04-E2d",Four groups,2,B,time words table: anchor on the class calendar and move the event to either side
-39,40,s04-E3 and s04-E3c,Four groups,2,C,source and its limits table: point to the clue and name what another source would need to show; F also here
-39,40,s04-E3 and s04-E4 unfinished explanations,Fresh tries,6,E,"ten children not yet heard on items 3 and 4, one minute each; unheard parts stay not yet observed"
-41,42,day 41 saved card,Reopen,1,,"retrieval: who did it help us remember, and what helped you know"
-41,42,s05-X41a and s05-X41b,Reopen,2,A,only if many missed; a day-off picture beside the card; a card is not praise for the best
-41,42,s05-X41b,Reopen,2,G,praise sentence and a detail sentence side by side
-42,43,the two saved cards,Reopen,1,,retrieval: whom did each help us remember
-42,43,s05-X42c,Reopen,4,,"the record card shown again, both groups named; no register letter fits a wrong answer to this ask"
-43,44,the three saved holiday cards,Reopen,3,,"unit 4 review: first, next and last on the strip; the compelling question is posted"
-43,44,s05-X43b,Return,2,A,only if many missed
-43,44,s05-X43b,Return,2,G,praise and a source detail side by side
-44,45,s05-X44b,Return,4,H,only if many missed; a thank-you wall beside a quiet flag; no raised hands about family
-45,46,day 45 star and stripe,Reopen,1,,retrieval
-45,46,s05-X45a,Reopen,2,C,only if many missed; today's flag with tokens
-45,46,s05-X45b,Reopen,2,J,two new statements into the bins
-46,47,day 46 eagle page,Reopen,1,,retrieval
-46,47,s05-X46b and s05-X46c,Reopen,4,,"one repair, the one most missed of B, D and I"
-47,48,s05-X47a and s05-X47b,Return,4,,"one repair, the one most missed of K, E, L and N, if many missed; otherwise a small group"
-48,49,s05-X48a and s05-X48b,Return,3,,"one repair, the one most missed of F, O and M"
-49,50,s05-E11 and s05-E12,Fresh-source,3,,item 7 heard on 49; fresh on 50 only for a child not yet heard
-50,51,day 50 record by part,Reconnect,2,,"what the observation showed, by part, never by child"
-50,51,holiday items 1 and 13,Four,2,A,"component move: holiday (A, H, G)"
-50,51,book evidence items 3 and 4,Four,2,B,"component move: book evidence (B, I)"
-50,51,symbol items 5 to 10,Four,2,C,"component move: symbol (C, D, E, J, K, L, N); a group of many splits into two moves"
-50,51,tradition items 11 and 12,Four,2,F,"component move: tradition (F, M, O)"
-50,51,unheard parts from day 50,Fresh,10,,recorded not yet observed until heard
-12,52,Our Jobs Chart (R52),Hook,1,,retrieval: one row of the unit 2 chart inside the hook; never edited
-52,53,s06-X52a and s06-X52b,Reopen,2,A,the pretend cafe cook beside the home cook; the same 4 minutes repair I as a paid and not paid grid if many missed
-37,53,washing chart (R53),Reopen,2,,"retrieval: what changed, what stayed, which clue helps; if many missed A the 4 minutes are the repair and the chart moves into Then and now"
-53,54,s06-X53a to s06-X53d,Reopen,3,B,"a tool-only label beside know, do and use on a new worker; 4 minutes if many missed"
-54,55,s06-X54a and s06-X54b,Reopen,3,C,one snow card and one sun card sorted into need and want; repairs C and J together
-55,56,s06-X55a and s06-X55b,Reopen,2,D,"I like it beside only enough for one, so I choose this because ...; 4 minutes if many missed"
-56,57,s06-X56a to s06-X56c,Reopen,3,F,"an object card beside the action done for someone, then a chain on a new worker; repairs F and G in one slot; 4 minutes if many missed"
-26,57,day 26 map and key (R57),Reopen,2,,"retrieval: find a symbol, what does this picture stand for; redraw a key if the map is missing; 1 minute if many missed F and G"
-57,58,s06-X57a to s06-X57c,Reopen,3,E,who pays and who is paid in a new exchange by pairs; repairs E and F in one slot
-58,59,s06-X58a and s06-X58b,Reopen,3,D,"I like it beside the limit on a new pair, with K a swap that stops when one child says no; Our Store Record is pointed to inside the same 3 minutes (R59)"
-58,60,revised roster tries from day 58,Fresh tasks,0,,"heard on the child's roster turn on 58; items s06-E1 to s06-E3, s06-E11, s06-E12, s06-E19 and s06-E20 are scored only from the revised try; no extra minutes"
-59,60,revised roster tries from day 59,Fresh tasks,0,,heard on the child's roster turn on 59; only the revised try is scored; no extra minutes
-60,61,day 60 record by part,Reconnect,2,,"one cell per child, privately; the record by part, never by child, said aloud"
-60,61,"Work: items s06-E1 to s06-E7, s06-E19 and s06-E20",Three groups,2,A,"component move: Work (A, I, B, H)"
-60,61,Choice: items s06-E8 to s06-E12,Three groups,2,C,"component move: Choice (C, J, D)"
-60,61,Exchange: items s06-E13 to s06-E18,Three groups,2,E,"component move: Exchange (E, K, F, G)"
-60,61,fresh try for the part missed (s06-X61a to s06-X61l),Fresh tries,10,,one fresh card per part with a not yet seen cell; unheard parts stay not yet seen in the year-end record
-31,33,day 31 record by part,Reconnect,1,,"one cell per child, privately; the record by part, never by child, said aloud"
-32,33,day 32 record by part,Reconnect,1,,"one cell per child, privately"
-32,33,"Words: items sc1-E4, sc1-E4b, sc1-E5 and sc1-E5b",Three groups,2,E,"component move: Words (E, F)"
-32,33,Maps: items sc1-E6 to sc1-E8b,Three groups,2,G,"component move: Maps (G, H)"
-31,33,Because: items sc1-E1 to sc1-E3,Three groups,2,A,"component move: Because (A, B, C, D)"
-31,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 31",Fresh tries,5,,one fresh card per part with a not yet seen cell; unheard parts stay not yet seen
-32,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 32",Fresh tries,5,,same cards; the hearing of the six not yet heard on day 31 or 32
-62,64,day 62 record by part,Reconnect,1,,"one cell per child, privately"
-63,64,day 63 record by part,Reconnect,1,,"one cell per child, privately"
-62,64,Time: items sc2-E1 to sc2-E7,Four groups,2,I,"component move: Time (I, J, K)"
-62,64,Maps: items sc2-E8 and sc2-E9,Four groups,1,L,"component move: Maps (E, F, L)"
-63,64,Money: items sc2-E11 to sc2-E16b,Four groups,2,M,"component move: Money (M, N, O, P)"
-63,64,Reasons: items sc2-E10 and sc2-E17,Four groups,1,Q,"component move: Reasons (B, D, Q)"
-62,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 62",Fresh tries,5,,one fresh card per part with a not yet seen cell
-63,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 63",Fresh tries,5,,same cards; unheard parts stay not yet seen in the year-end record
-63,64,year-end record for the grade 1 teacher,Record,4,,"the record by part and what day 64 changed, written for the grade 1 teacher"
-11,12,s02-X11b,warm-up,1,A,heard from three of the six; the child not reached is marked not yet seen and asked in the day 12 job routines
-33,34,fresh tries sc1-X33a to sc1-X33g for children not heard on day 33,"routine slots, days 34 to 36",2,,"the record sheet names them; each is heard once, one card, marked shown, shown with help, not yet seen"
+39,40,s04-E1 and s04-E1b,Groups,2,A,"sequence table, named by task and never by the children who missed: A H; link each event to the one before it"
+39,40,"s04-E2, s04-E2b, s04-E2c and s04-E2d",Groups,2,B,time words table: anchor on the class calendar and move the event to either side
+39,40,s04-E3 and s04-E3c,Groups,2,C,source and its limits table: point to the clue and name what another source would need to show; F also here
+39,40,s04-E3 and s04-E4 unfinished explanations,own,10,E,"15 x 40 seconds on original choices, including notes. Record help separately. Unheard parts stay blank."
+41,42,day 41 saved card,warm-up,1,,"retrieval: who did it help us remember, and what helped you know"
+41,42,s05-X41a and s05-X41b,warm-up,2,A,One four-minute source contrast shared across both signs. Use own for a smaller group.
+41,42,s05-X41b,warm-up,2,G,One four-minute source contrast shared across both signs. Use own for a smaller group.
+42,43,the two saved cards,warm-up,1,,retrieval: whom did each help us remember
+42,43,s05-X42c,warm-up,4,,"One four-minute repair for the most common gap, the meal record or thanks for service. Use own for a smaller group."
+43,44,the three saved holiday cards,warm-up,3,,"unit 4 review: first, next and last on the strip; the compelling question is posted"
+43,44,s05-X43b,warm-up,1,A,One two-minute contrast between the card detail and a day off or praise. Use own for a smaller group.
+43,44,s05-X43b,warm-up,1,G,One two-minute contrast between the card detail and a day off or praise. Use own for a smaller group.
+44,45,s05-X44b,warm-up,4,H,only if many missed; a thank-you wall beside a quiet flag; no raised hands about family
+45,46,day 45 star and stripe,warm-up,1,,retrieval
+45,46,s05-X45a,warm-up,2,C,One four-minute source contrast shared across both signs. Use own for a smaller group.
+45,46,s05-X45b,warm-up,2,J,One four-minute source contrast shared across both signs. Use own for a smaller group.
+46,47,day 46 eagle page,warm-up,1,,retrieval
+46,47,s05-X46b and s05-X46c,warm-up,4,,"one repair, the one most missed of B, D and I"
+47,48,s05-X47a and s05-X47b,warm-up,4,,"one repair, the one most missed of K, E, L and N, if many missed; otherwise a small group"
+48,49,s05-X48a and s05-X48b,warm-up,3,,"one repair, the one most missed of F, O and M"
+49,50,s05-E11 and s05-E12,Long route only,3,,"Day 49 revised encounters count. Use the reserved pair for missing parts only, up to 12 x 15 seconds."
+50,51,day 50 record by part,Return and sort,2,,"what the observation showed, by part, never by child"
+50,51,holiday items 1 and 13,Groups,2,A,"component move: holiday (A, H, G)"
+50,51,book evidence items 3 and 4,Groups,2,B,"component move: book evidence (B, I)"
+50,51,symbol items 5 to 10,Groups,2,C,"component move: symbol (C, D, E, J, K, L, N); a group of many splits into two moves"
+50,51,tradition items 11 and 12,Groups,2,F,"component move: tradition (F, M, O)"
+50,51,unheard parts from day 50,Fresh turns,10,,"Finish twelve full observation turns before reteaching, 12 x 50 seconds. Keep missing parts blank."
+12,52,Our Jobs Chart (R52),warm-up,1,,Recall the day 12 door row during the Warm-up. Leave the chart intact.
+52,53,s06-X52a and s06-X52b,warm-up,2,A,Compare cooks. Include the paid and unpaid grid for A and I within four minutes if many missed.
+37,53,washing chart (R53),warm-up,2,,Review change and continuity. Move washing to Partners in place of the farm strip when the grid takes the Warm-up.
+53,54,s06-X53a to s06-X53d,warm-up,3,B,"Tool label against knowledge, action and tool. Use four minutes if many missed. Return the change strip too."
+54,55,s06-X54a and s06-X54b,warm-up,3,C,Compare snow and sun for C and J. Use four minutes with scarf and mat if many missed.
+55,56,s06-X55a and s06-X55b,warm-up,2,D,Contrast liking with room for one. Use three minutes including a new pair if many missed.
+56,57,s06-X56a to s06-X56c,warm-up,3,F,"Sweater, sewing and the earnings chain for F and G. Use four minutes if many missed."
+26,57,day 26 map and key (R57),warm-up,2,,Match a symbol to its place. Redraw a missing key. Allow one minute if many missed F and G.
+57,58,s06-X57a to s06-X57c,warm-up,3,E,All show payer and seller in the paper cat sale and distinguish folding from the object.
+58,59,s06-X58a and s06-X58b,warm-up,3,D,D and K together. Signal the limit and stop a refused swap. Point to a sale.
+58,60,revised roster tries from day 58,Fresh tasks,0,,"Score only the revised claim, source and supporting detail after written feedback read aloud in the turn. Items s06-E19, s06-E20 and s06-E20b."
+59,60,revised roster tries from day 59,Fresh tasks,0,,"Score only the revised claim, source and supporting detail after written feedback read aloud in the turn. Items s06-E19, s06-E20 and s06-E20b."
+60,61,day 60 record by part,Return and sort,2,,Private cell and matching picture action after the remaining observation turns.
+60,61,"Work: items s06-E1 to s06-E7, s06-E19 and s06-E20",Groups,2,A,"component move: Work (A, I, B, H)"
+60,61,Choice: items s06-E8 to s06-E12,Groups,2,C,"component move: Choice (C, J, D)"
+60,61,Exchange: items s06-E13 to s06-E18,Groups,2,E,"component move: Exchange (E, K, F, G)"
+60,61,fresh try for the part missed (s06-X61a to s06-X61l),On your own,8,,One parallel response per child. Pair s06-X61k with s06-X61m. Check responses in the three-minute exit.
+31,33,day 31 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+32,33,day 32 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+32,33,"Words: items sc1-E4, sc1-E4b, sc1-E5 and sc1-E5b",three groups,2,E,"component move: Words (E, F)"
+32,33,Maps: items sc1-E6 to sc1-E8b,three groups,2,G,"component move: Maps (G, H)"
+31,33,Because: items sc1-E1 to sc1-E3,three groups,2,A,"component move: Because (A, B, C, D)"
+31,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 31",On your own,5,,One assigned parallel case per child. Share the independent minutes across both check days. All show both ledge answers at exit. Date unfinished turns on days 34 to 36.
+32,33,"fresh try for the part missed (sc1-X33a to sc1-X33f, with sc1-X33a2, sc1-X33c2 and sc1-X33d2), children of day 32",On your own,6,,One assigned parallel case per child. Share the independent minutes across both check days. All show both ledge answers at exit. Date unfinished turns on days 34 to 36.
+62,64,day 62 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+63,64,day 63 record by part,Return and sort,1,,Return a private cue from this check. Scan the content response and verify each group picture.
+62,64,Time: items sc2-E1 to sc2-E7,four groups,2,I,"component move: Time (I, J, K)"
+62,64,Maps: items sc2-E8 and sc2-E9,four groups,2,L,"component move: Maps (E, F, L)"
+63,64,Money: items sc2-E11 to sc2-E16b,four groups,2,M,"component move: Money (M, N, O, P)"
+63,64,Reasons: items sc2-E10 and sc2-E17,four groups,2,Q,"component move: Reasons (B, D, Q)"
+62,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 62",On your own,4,,One assigned parallel case per child. Share the independent minutes across both check days. All show the prepared response at exit. Keep missing parts open.
+63,64,"fresh try for the part missed (sc2-X64a to sc2-X64h), children of day 63",On your own,5,,One assigned parallel case per child. Share the independent minutes across both check days. All show the prepared response at exit. Keep missing parts open.
+63,64,year-end record for the grade 1 teacher,Exit ticket,0,,"Tick the fresh case within the exit. Compare and finish the record after class, 30 x 20 seconds = 10 minutes."
+11,12,s02-X11b,warm-up,1,A,Every child indicates the waiting children or class. Hear outstanding explanations in job routines.
+33,34,fresh tries sc1-X33a to sc1-X33g still open from day 33,own,10,,"One assigned card per remaining child, once over days 34 to 36. Up to five pairs x two minutes today with independent placements and private reasons. Note help on the check 1 sheet."
+8,10,s01-X8b,own,0,E,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
+8,10,s01-X8c,own,0,F,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
+8,10,s01-X8b,own,0,L,Inside the picture table visit after the assessment. Use the boot mat for the new attempt.
+17,18,s02-P17-2,revise,0,,Return the practice drawing in the same three minutes as the exit feedback.
+22,23,s03-P22-1,warm-up,0,B,Return comparison notes by picture while matching the coast.
+25,26,s03-P25-1,own,0,L,Revise the practice work within the four minutes for revised records.
+26,28,s03-P26-1,own,0,D,Redraw the first map in the four revision minutes.
+28,29,s03-P28-1,responses,0,F,"File location practice, use only the redraw for scoring."
+23,24,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,25,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,26,s03-P23-1,Partners,0,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,27,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+23,28,s03-P23-1,Partners,5,B,Read the note and hear six revised comparisons. Include nearby uses on days 26 to 28.
+39,40,s04-E3b and s04-E4,Groups,0,D,"Same two minutes as day 38 D and G. Link a pictured change to a reason and continuing purpose, including error E."
+38,40,s04-X38a,Groups,0,F,Use the same source group as day 39 C and F for claims about everyone.
+33,35,fresh tries sc1-X33a to sc1-X33g still open from day 33,own,10,,"One assigned card per remaining child, once over days 34 to 36. Up to five pairs x two minutes today with independent placements and private reasons. Note help on the check 1 sheet."
+33,36,fresh tries sc1-X33a to sc1-X33g still open from day 33,own,10,,"One assigned card per remaining child, once over days 34 to 36. Up to five pairs x two minutes today with independent placements and private reasons. Note help on the check 1 sheet."
+42,43,s05-X42a and s05-X42b,warm-up,0,,Same day 42 repair slot if the service clue needs work.
+44,45,s05-X44a,warm-up,0,,Check order with the same two cards during retrieval.
+45,48,s05-P45-3,Partners,0,,Read the combined written feedback privately before revised symbol sentences.
+46,48,s05-P46-3,Partners,0,,Include the eagle note with the flag note. Keep the photo for the full turn.
+47,48,s05-P47-3,Partners,12,,Read all three notes in one short line before the three revised sentences. Thirty turns of 24 seconds.
+48,49,s05-P48-3,Partners,11,,Read comparison feedback before the new oral try. Thirty turns of 21 seconds within eleven minutes.
+48,50,s05-P48-4 s05-P48-5 s05-P48-6,Long route only,7,,Missing symbol components and extra communication slots only.
+49,51,s05-X49a s05-X49b s05-X49c,Groups,0,,Use comparison notes within the tradition move after the observation.
+59,61,s06-X59a,Groups,0,B,Route tool-only answers and circular reasons to the existing Work move after the check.
+60,61,Remaining twelve observation turns,Fresh turns,10,,"Twelve turns of fifty seconds on items 2 to 6, before coaching."
+60,61,Private fresh response and Bello scene,Exit ticket,3,,Brief individual check of all thirty followed by the simultaneous response to s06-X61l.

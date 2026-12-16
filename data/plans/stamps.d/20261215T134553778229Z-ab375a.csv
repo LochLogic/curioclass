@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:algebra-i,"docs/courses/algebra-i/scope-and-sequence.md; data/plans/algebra-i/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on",37aa00b363993c57; 29f2204d5998a730,2026-12-15,docs/reviews/algebra-i/stamp-read-algebra-i-above-delta.md,mechanical re-green (chain.py),pass,mechanical,,frame:algebra-i=docs/courses/algebra-i/frame.md@68cb18991e434c28,,

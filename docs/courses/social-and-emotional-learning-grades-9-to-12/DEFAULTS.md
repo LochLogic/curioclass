@@ -3,7 +3,7 @@
 Generated 2026-12-11 by scripts/defaults.py (later.csv L76) from its band and subject blocks; edit any line that differs for this course and it is kept. A section plan or day writes only what differs from this.
 
 - **The day.** 40 minutes (frames.csv); at most 600 words of teacher prose (15 a minute of the day).
-- **The day shape** (teaching days): Warm-up 3 to 7 min; Teach and Together 10 to 14, every child answering on a whiteboard (a sheet protector over card, and a dry-erase marker; on the paper path a sheet held up); On your own at least 10, with the teacher's small group picked from the last exit; Partners 3 to 6; Exit ticket. Check and Respond days keep their own shape.
+- **The day shape** (docs/courses/ENGINES.md; `python -X utf8 scripts/dayshape.py shape --course social-and-emotional-learning-grades-9-to-12` prints it): Understanding, Fluency and Application days `people-skill` (provisional): Warm-up, Teach (optional), Together, Partners, On your own, Exit ticket; On your own at least 6 min; `Show: fingers` (or another word on the list). Every part name starts with a role word; each block opens with a Warm-up, carries a `Show:` line before work alone and ends with an Exit ticket. A section plan names another engine for a day only with a reason. Check and Respond days keep their own shape.
 - **Student page:** at most 450 words a student reads, everything printed included (ours, untested); 12 point type.
 - **At home.** 30 to 40 minutes, a student working alone or with anyone at home, at most 170 words; no timer, grade or score.
 - **One named skill with its steps;** cases are invented and said to be; no student is asked to share a personal struggle, and the disclosure steps hold (docs/courses/sel/STANDARD.md).

@@ -216,4 +216,4 @@ C strips describe specific examples, never everyone's job. NE2 is a descendant's
 
 ## Final workload
 
-Thirty-five minutes: C1-C4 two each; C5 four; H1-H4 one each; M1 two; M2 three; P1 two; P2 four; A2a and A2b one together; A1 seven. Five minutes collect, no marking. The component record requires all 25 groups. Verify the actual two-sided print fit with response spaces at 14 point before teaching; a compressed source packet alone is not proof of physical fit. Day 160 retries one priority only. Preserve all untried gaps. No completed external answer-key read is claimed.
+Thirty-five minutes: C1-C4 two each; C5 four; H1-H4 one each; M1 two; M2 three; P1 two; P2 four; A2a and A2b one together; A1 seven. Five minutes for collection. With private cues, allow six minutes per portfolio after class, 180 for thirty. The component record requires all 25 groups. Verify the actual two-sided print fit with response spaces at 14 point before teaching; a compressed source packet alone is not proof of physical fit. Day 160 retries one priority only. Preserve all untried gaps. No completed external answer-key read is claimed.

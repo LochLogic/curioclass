@@ -12,5 +12,4 @@ Said aloud to be invented. Label: "invented for practice".
 
 A flowerpot hangs from a porch hook. Marks of the far turns in whole centimeters: 18, 17, 16, 16. A note says: "It will reach exactly the same mark forever."
 
-Pairs say what the table supports. The marks have been getting a little smaller. Pairs say what the table does not support. Nobody has watched past the fourth turn.
-
+Compare the claim with the marks in pairs. Each of you writes what the record supports and what it cannot show.

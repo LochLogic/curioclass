@@ -11,7 +11,7 @@ Say aloud first: "Hazel Town is made up. These cards are practice." Print "inven
 
 ## Retrieval card (kindergarten's civic holidays)
 
-An Independence Day calendar card with the date July 4 circled, captioned "July 4 remembers the Declaration of Independence." Source 59B (the document is dated "4th July 1776"). Ask: "What shared event does this holiday remember? Does everyone celebrate in the same way?" Answer: independence; no.
+Cover the caption until all have signaled. An Independence Day calendar card with the date July 4 circled, captioned "July 4 remembers the Declaration of Independence." Source 59B (the document is dated "4th July 1776"). Ask: "What shared event does this holiday remember? Does everyone celebrate in the same way?" Answer: independence; no.
 
 ## The timeline: two dated cards
 
@@ -27,8 +27,8 @@ Hazel Town neighbors keep Independence Day in different ways. Card 1: Mr. Pell p
 
 ## The two piles and eight cards (pairs)
 
-Pile one, "everyone shares": the Constitution paper; Independence Day; a law card (look both ways); a flag hanging in a classroom. Pile two, "neighbors differ": a kite; a favorite food; a favorite song; a way to say hello. Each pair sorts and says why for two cards.
+Pile one, "everyone shares": the Constitution paper; Independence Day; a law card (look both ways); a flag hanging in a classroom. Pile two, "neighbors differ": a kite; a favorite food; a favorite song; a way to say hello. Give each child a set. Scan shared or different signals for the scenes. Each draws both ideas alone. Pairs then sort and explain two cards.
 
 ## Repair note
 
-If error C was missed on day 59, the whole class sees the Hazel Town cards again on day 60 return and repair, with cards 1 and 2 beside card 3.
+If error C was missed on day 59, the whole class sees the Hazel Town cards again on day 60 Warm-up, with cards 1 and 2 beside card 3.

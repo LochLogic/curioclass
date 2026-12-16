@@ -9,11 +9,19 @@ credit: ours
 
 ## What the section does
 
-Three days, 78 to 80, of 30 minutes. Day 78: the look back. The class draws and counts the baseline place again, the same way, and compares it with day 70, the staff account and the action log. The class says what changed and what remains, and does not say its action caused every change. Each child writes, draws or dictates a claim, a reason and a closing that answer the compelling question. Day 79: the observation. A fresh packet is read aloud and every child answers six paper parts; five groups of six are heard, one ask each. Day 80: the response. Small groups re-teach what the observation showed, then a brief fresh try on changed cases.
+Three days, 78 to 80, of 30 minutes. Day 78: the look back. Before class the teacher draws and counts the baseline place again, the same way and at the same time of day, and the class compares it with day 70, the staff account and the action log. The class says what changed and what remains, and does not say its action caused every change. Each child writes, draws or dictates a claim, a reason and a closing that answer the compelling question. Day 79: the observation. A fresh packet is read aloud and every child answers six paper parts; five groups of six are heard, one ask each. Day 80: the response. Small groups re-teach what the observation showed, then a brief fresh try on changed cases.
 
 ## How the days run
 
-Day 78: observe and log (3), warm-up and repair (3), return and revise (5), model a look back (3), our look back (5), claim, reason, closing (5), pair check (2), exit (4). Day 79: hear the packet (5), the six items (3), paper parts and spoken groups (20), hand in (2). Day 80: return and repair (5), reteach (10), fresh try (10), review (5).
+Read each case and prompt aloud. Check every visible response before moving on. Repair day 77 in the Warm-up for a common error or during On your own for a few. Hold day 78 tickets for day 80. The day 79 check has no exit. During work, hear optional private explanations from the six listed on the record sheet, up to 20 seconds each within two minutes. Give repairs, dictation and supervision priority. Keep this talk separate from the exit.
+
+- **Day 78.** Warm-up: helpers and records (4), Teach: a look back (3), Together: compare records (4), On your own: revise and draft (10), Partners: written feedback (2), On your own: revise the claim (5), Exit ticket (2). Show: fingers.
+
+- **Day 79.** Hear the packet (5), The six items (3), Paper parts and spoken groups (20), Hand in (2).
+
+- **Day 80.** Return and repair (5), Groups: reteach (10), On your own: fresh try (10), Exit ticket: review (5). Show: cards.
+
+On exit days use the picture guide and one ticket per child. Read each oral prompt to everyone. Keep loose pictures face down until the signal. Scan one row at a time while everyone holds the answer. Scan every answer, including the evidence shown for a spoken question. Mark after class, 30 tickets at ten seconds each, five minutes. Keep the teacher keys apart.
 
 ## The ideas, at an adult's level
 
@@ -22,8 +30,9 @@ Day 78: observe and log (3), warm-up and repair (3), return and revise (5), mode
 - **A claim, a reason and a closing:** "I think ___ because ___ so ___." Completed claim examples are covered before children write; the blank frame and picture supports stay.
 - **Feedback comes before a score.** The day 76 judgments come back with a written note and are revised on day 78; the revised sheet is what counts for item 2. The day 78 local claim is practice and never scored; item 6 is scored only on the day 79 packet.
 - **Day 79 asks nothing about any child or family.** The three made-up citizenship cases are the only ones, and no person in the packet has a status stated or implied. If a child volunteers family information, do not question or record it.
-- **How day 79 runs.** Each child does the six paper parts alone at their own pace, about two and a half minutes each (items 4 and 6, about three and a half), so the work fits beside the three minutes each child is away. Meanwhile five groups of six are called to the teacher for three minutes, about thirty seconds a child, one ask each. A child not heard is heard in the rotation on day 80. Record paper evidence and spoken evidence apart; mark shown, shown with help, not yet seen.
+- **How day 79 runs.** Each child does the six paper parts alone at their own pace, about two and a half minutes each (items 4 and 6, about three and a half), so the work fits beside the three minutes each child is away. Meanwhile five groups of six are called to the teacher for three minutes, about thirty seconds a child, one ask each. Take dictation within the same turn. Check the invitation response from all 30 before the groups. Prioritize gaps during day 80 fresh work. Record paper evidence and spoken evidence apart; mark shown, shown with help, not yet seen.
 - **How day 80 uses the written moves.** Item 1: show a made-up resident who is not a citizen belonging. Item 2: link a quality to a deed. Item 3: lay the then-and-now pictures. Item 4: sort plan and record, and a problem at each scale. Item 5: one small, safe part. Item 6: claim, reason from the source, closing. Teach a shared error first if more than a third missed it. Never rehearse the day 79 cases.
+- **Day 80 timing.** Use two minutes for the common miss and two per group, then ten for an individual try. Review and give the lending exit in the last five.
 - **Facts in the packet rest on checked pages** (sources 79A and 79B): the packet is held out and printed only on day 79.
 
 ## The errors, in plain words

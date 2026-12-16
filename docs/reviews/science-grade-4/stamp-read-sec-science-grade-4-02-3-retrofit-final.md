@@ -1,0 +1,24 @@
+STATUS: PASS
+Line: section science-grade-4 2.3
+
+Read docs/courses/science-grade-4/u02-3.md in full and every piece in courses/science-grade-4/u02-3/ (opener, record, teacher-key, stored-energy-signal, mechanism-cards, parts-prices, design-plan, test-log, revision-plan, refinement-log, portfolio, feedback, alarm-fallback, x25-build-record, x28-retest-record, exit-24 to exit-29) against s02.md (fields 5, 8, U3, U6), the frame, days.csv rows 24 to 29 and items. Days 24 to 29 are one investigation run (engage to evaluate), day 27 explicit with a reason. Each block has Warm-up retrieval with its repair, a Show: with a move before work, On your own of 15, 5, 5, 13, 5 and 20 minutes (run 63 of 270, 23 percent) with the last exit's group named, and an Exit ticket before any Clean-up. Ledger arithmetic (4 + 3 + 2 + 1 = 10; 10 - 4 - 2 = 4; E24 A 5, B 8 within 8) and all keys are right. Build checks 30 x 30 s = 15 min inside 20; the single test lane 6 x (5 x 30 s + 30 s) + 2 = 20 min. One FIRM found: the day 27 block had dropped the days.csv note "Team discussion: scientists and engineers collaborate, improving everyday technologies" (the frame's nature-of-science line for the unit 2 device). Fixed.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/science-grade-4/u02-3.md:145 | FIRM | lost | Day 27 carried no trace of its days.csv note: scientists and engineers collaborate, improving everyday technologies | Done: Partners line adds "Say that scientists and engineers work in teams like this to improve everyday technologies." |
+| docs/courses/science-grade-4/u02-3.md:124 | SOFT | one-adult | Single quiet lane: five teams wait up to 15 minutes with only "prepare logs" as named work | Name a waiting task: each child writes the criterion and predicts the team's count on the log before the slot. |
+| docs/courses/science-grade-4/u02-3.md:162 | SOFT | timing | Day 28: a fresh loose placement for each of 30 turns is not budgeted in the 30-second turn | Say the adult loosens the contact while the child reads the card, inside the first 15 seconds. |
+
+Counts: 1 FIRM, 2 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: none
+For the layers below: d027 had the same loss (fixed); d026 waiting work and d028 turn budget (SOFT, in the days report).
+Checked / not checked:
+- Checked: plan and all pieces, build and lane arithmetic, performance records X25-build and X28-retest inside existing turns, portfolio routing (feedback day 30, revision day 35, score after day 38), I1 to I4, run floor, exits and keys, electrical safety.
+- Not checked: whether a child can adjust a contact in 15 seconds in a real room (needs a trial).
+The read found 1 FIRM. Fixed and re-checked:
+1. docs/courses/science-grade-4/u02-3.md:145, Day 27 Partners: added the team-collaboration sentence. days.csv goal "Use failure evidence to choose and explain an energy-based refinement."; plan line was "Predict output, compare placement and agree on one compatible team change." The fix adds teaching and tests nothing less.
+Checks after fixes: clean (dayshape report --verbose and --plans --verbose name none of days 16 to 38 after the day 27 fix; lesson.py check has no FAIL line under courses/science-grade-4/u02-*; d027 now 544 teacher words, under 675).
+
+<!-- read-hashes {"section:science-grade-4:2.3": {"courses/science-grade-4/u02-3/alarm-fallback.md": "b036591aeead6cdf", "courses/science-grade-4/u02-3/design-plan.md": "07b5f107db2cfa49", "courses/science-grade-4/u02-3/exit-24.md": "383b27557981d641", "courses/science-grade-4/u02-3/exit-25.md": "f13eb3ac4bca7ae0", "courses/science-grade-4/u02-3/exit-26.md": "70a4392df2b8c6af", "courses/science-grade-4/u02-3/exit-27.md": "a6c66a38d69df136", "courses/science-grade-4/u02-3/exit-28.md": "6941ad0db1950581", "courses/science-grade-4/u02-3/exit-29.md": "4a71af1cb4a9f5ed", "courses/science-grade-4/u02-3/feedback.md": "bc22c99d818ae6f3", "courses/science-grade-4/u02-3/mechanism-cards.md": "7b7e6b42b633929c", "courses/science-grade-4/u02-3/opener.md": "59643f32831ab5d2", "courses/science-grade-4/u02-3/parts-prices.md": "36a80a0b26000d3c", "courses/science-grade-4/u02-3/portfolio.md": "498729e5e3676cba", "courses/science-grade-4/u02-3/record.md": "32caac5c4b1e4559", "courses/science-grade-4/u02-3/refinement-log.md": "e0462a6c9adf3171", "courses/science-grade-4/u02-3/revision-plan.md": "8b05fb7334d38565", "courses/science-grade-4/u02-3/stored-energy-signal.md": "74a6f77fc96e9885", "courses/science-grade-4/u02-3/teacher-key.md": "aef18b779f5f0686", "courses/science-grade-4/u02-3/test-log.md": "0f44f11c8e344c3d", "courses/science-grade-4/u02-3/x25-build-record.md": "bec4843f64d86eee", "courses/science-grade-4/u02-3/x28-retest-record.md": "b7cf2181f5626739", "docs/courses/science-grade-4/u02-3.md": "144368f37dc190fa"}} -->

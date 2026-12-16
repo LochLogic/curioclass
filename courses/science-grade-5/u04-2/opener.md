@@ -12,7 +12,7 @@ audience: teacher
 
 ## Purpose and science
 
-Spin changes apparent sun direction/height and daily illumination. Shadows point opposite incoming light. Describe monthly differences without their seasonal mechanism. Keep hourly and monthly patterns distinct.
+Spin changes apparent sun direction/height and daily illumination. On level ground a shadow extends away from the light source. Describe monthly differences without their seasonal mechanism. Keep hourly and monthly patterns distinct.
 
 Use argument with gravity/cause or stars/scale; use graphs with sky patterns. Separate observations from model inferences.
 
@@ -24,7 +24,11 @@ Print only current-day portions: opener.md, S67.md, S68.md, D70.md, shadow-log.m
 
 Teach apparent/spin and ruler conventions on 67; baseline and units on 68. Monthly comparison requires same stick, site and sun-time convention. D70 is invented, not a public numerical extract.
 
-Explain conventions directly when earlier teaching is missing or only planned. Hear rotating six, forty-five seconds each inside five minutes. Record who; anyone may pass. Everyone returns paper. Read neutrally; a scribe preserves child choices. Student sentences have fifteen words at most.
+During the Warm-up have everyone retrieve on paper before uncovering earlier work. In Together check every response before the next step. Use a raised sheet for boards. Retrace the relevant evidence and have everyone show again on a miss.
+
+67, raise the sunlight direction. 68, show the pencil bars. 69, signal illumination before revealing the light. 70, raise the single strip before graphing daylight alone.
+
+Use On your own for individual records. In Share allow up to six voluntary reports of forty-five seconds in five minutes. Each child completes a separate unseen exit alone. Collect all thirty before any clean-up.
 
 ## Safety and fallback
 
@@ -34,12 +38,12 @@ Announce and print invented for practice on constructed records. Keep actual dat
 
 ## Errors and response
 
-A on 67 five minutes; B on 68/69 five; B/G on 70 ten; C/G on 71 ten. Graph errors alone are descriptive.
+Use the Warm-up for A on 67 and B on 68 to 70. On 70 take G during On your own. On 71 return C in the Warm-up and G during On your own. Describe graph errors separately.
 
-Five minutes per scheduled component: compare two, annotate two, submit one. Over ten of thirty matching misses replaces the group move with whole-class teaching. Other gaps get descriptive notes; never add minutes.
+Allow five minutes per repair. When more than ten of thirty miss, share the example with everyone. During independent work let others trace it on paper while you guide the group needing most help.
 
 ## Records and sources
 
-Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Allow about sixty teacher marking minutes after sittings, ours, untested.
+Formative scale: shown, shown with help, not yet seen. Initial models get descriptive notes. Points use a separate score record. Preserve originals; date revisions. Return practice and exit notes together on the next teaching day.
 
 Source rows: S04-spin; S04-daylight. Required run-date labels and actual live-read dates are recorded separately. All exact supplied records and diagrams are original; no base text.

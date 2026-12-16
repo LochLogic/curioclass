@@ -257,3 +257,8 @@ As of 2026-11-15: every science, ELA, math and social studies course has data/pl
 stage (scripts/sequence.py gates it); social studies also has 138 unit plans. Source maps use one layout in every
 subject (sequence-write.md rule 8). The grade 4 math lines above describe the older day-level data, kept as the model
 for day writing.
+
+## skills-sequence.csv (ELA grades 3 to 5, 2026-12-15)
+
+One row per teaching day of the Skills block (`skills` engine, docs/courses/ENGINES.md): day, unit, week, pattern_id, pattern, teach, together_words, dictation_words, dictation_sentence, transfer_words, warmup, exit_spell, exit_split, skill, note. Made by the job in docs/pipeline/kit/skills-content.txt; section plans cite its rows, and the section's data job turns exit_spell and exit_split into items.csv rows.
+

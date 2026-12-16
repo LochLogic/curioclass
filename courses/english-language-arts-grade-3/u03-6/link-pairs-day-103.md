@@ -7,7 +7,7 @@ credit: ours
 ---
 # Link pairs, day 103
 
-Print one for each pair, one side. Each pair is two sentences from book 2 with the link left blank. Pairs choose the link and say whether it gives a cause, a result or an example. Words to choose from are on the board: because, therefore, so, since, for example.
+Print one for each pair, one side. Each pair is two sentences from book 2 with the link left blank. Each writer shows a link on a board and marks whether it gives a cause, a result or an example. Words to choose from are on the board: because, therefore, so, since, for example.
 
 1. Chapter 3. Ben did not want Jun beside Nia and Sam. ____________ they whisper a lot about their dragon book.
 2. Chapter 3. Ben asked Jun where he wanted to sit. ____________ Ada put a card on the far bench that said QUIET READING.

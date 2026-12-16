@@ -10,7 +10,7 @@ credit: ours
 
 Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children.
 
-Show these with no captions that explain. Read the winter card aloud.
+Show these with no captions that explain. Read the winter card aloud after the pond and forest marks. Show what you noticed before talking.
 
 ## Drawing 1: the ring
 

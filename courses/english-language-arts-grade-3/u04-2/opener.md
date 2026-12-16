@@ -13,7 +13,11 @@ Two days read a short account of how a town cleans its water and set it beside t
 
 ## How the days run
 
-Each day is 90 minutes, with the same long-word and skills blocks as before. Day 126 reads the two texts in turn and builds a two-column chart, shared point first. Day 127 reads in pairs, finds the main idea of the treatment text and writes it in one sentence. Each day ends with a five-minute exit on paper.
+Teaching days begin with 30 minutes of Skills. Give each child paper for a board and a separate slip. Retrieve the day’s earlier parts or combine the two sentences. In Together, check every board before the group reads each word. Rebuild a missed part and try again. Use the weekly passage for three short reads with a partner, then work alone. Give the catch-up group ten minutes across these parts. Hear three fresh one-minute readings in the remaining five minutes, with two minutes total for changes. Use unseen passages and keep screening forms private. On Fridays include fluency practice and a free-choice book. Readers two or more years behind need intervention time outside Skills.
+
+The Unit block lasts 60 minutes. Look at every response in Together and use the named correction before release. Pull a temporary group during independent work. Public speaking may be passed. Each child returns both tickets. Check days keep the printed assessment schedule. Respond days use the displayed sort, a group repair and an individual attempt.
+
+On day 126 match each treatment job before writing both chart columns independently. On day 127 show the idea card before writing links. Partners check the evidence after each reader has a chart.
 
 ## The ideas, at an adult's level
 
@@ -30,4 +34,4 @@ Each day is 90 minutes, with the same long-word and skills blocks as before. Day
 
 ## Marking
 
-One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet, dated. Exits are unscored and a check day stays unscored on the day.
+Record independent work, support and the next step separately for every child. Check all slips after class. Use a missed word part to regroup and a missed Unit idea for the next repair. Return comments silently on checks.

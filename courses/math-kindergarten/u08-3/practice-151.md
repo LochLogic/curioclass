@@ -5,7 +5,7 @@ unit: 8.3
 stretch: 8
 version: draft 2, not yet taught
 credit: All ours.
-teacher_note: Show each original whole before covering. First model is four with one visible; the other two five-counter claims have all or none covered. Verify supplied claims, not a new hidden-five inference. Rehearsal lasts only the first five Model minutes; the separate connection check uses the last five.
+teacher_note: Show each original whole before covering. First model is four with one visible; the other two five-counter claims have all or none covered. Verify supplied claims, not a new hidden-five inference. Check the claims in Together before the separate five-minute connection check. Use the student page or this practice copy once. In Together scan each child’s mark before the next cue. Repeat the missed action and recheck. Keep individual corrections for feedback.
 ---
 # Practice 151
 

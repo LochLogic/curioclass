@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: social-studies-grade-2
 unit: 3.4
 version: draft, not yet taught
@@ -10,6 +11,8 @@ credit: ours
 Teacher only. Keep apart from the child pieces (packet-assessment.md); never hand to children.
 
 ## Card notes
+
+Use each child's own marks. No oral rounds. Budget 30 times two minutes after collection, one hour.
 
 - Packet items: item 1 is E1 and E2; item 2 is E3 to E5; item 3 is E6 to E8; item 4 (the disaster explanation) is E9 to E11, scored from the revised explanations of days 35 and 36 and not asked here; item 5 is E12 to E18; item 6 is E19 to E24; item 7 is E25 to E28; item 8 is E29 to E31.
 - Marking scale: shown, shown with help, not yet seen.

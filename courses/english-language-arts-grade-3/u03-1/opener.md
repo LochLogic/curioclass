@@ -13,7 +13,11 @@ For six days the class reads the first six chapters of book 1 of a chapter-book 
 
 ## How the days run
 
-Each day is 90 minutes. Days 81, 83 and 84 teach a chapter with a worked example; day 82 adds a short article about how series are made; days 82 and 84 are partner-rereading days. Day 85 is silent: skills retrieval only, chapter 5 read alone, five items on a printed passage, then a silent reread of answers. Day 86 returns the packet and teaches what each word class does. Every day ends with a five-minute exit on paper, alone, and the exit of one day is repaired in the next opening.
+Skills takes 30 minutes and Unit takes 60. Map the chapter problem, then cause and effect. Reserve the author and narrator lines for the exit. Day 85 is silent. On 86 sort the packet notes and check a fresh word job.
+
+On teaching days use the Skills row and the weekly passage. Scan every split before blending. Pair across halves for three short reads, then read alone. During those 15 minutes meet the catch-up group for ten (fluency on Friday), hear three fresh private minutes and allow two for changes. A repeat miss joins the group. Use the reading record to avoid repeats. Readers two or more years behind need intervention time outside this block. Check days keep independent retrieval.
+
+In Unit, scan every response before release. Use one brief warm-up repair or meet the flagged group during solo work. Collect each child’s paper at both exits. Mark Skills in ten minutes and Unit in fifteen after class (30 at 20 and 30 seconds each). Allow 30 minutes for two Unit answers. Return work on the named day.
 
 ## The ideas, at an adult's level
 
@@ -25,13 +29,13 @@ Each day is 90 minutes. Days 81, 83 and 84 teach a chapter with a worked example
 
 ## The errors, in plain words
 
-- **A:** Invents evidence absent from the text. Repair: Underline a supporting sentence before answering. 5 minutes, next day's opening repair.
-- **B:** Reverses the order of linked parts. Repair: Number the earlier cause before the later change. 5 minutes, next day's opening repair.
-- **E:** Attributes one person's view to another. Repair: Label whose words express each judgment. 5 minutes, next day's opening repair.
-- **C:** States a trait without an action or consequence. Repair: Draw action to result, then name the supported trait. 5 minutes, next day's opening repair.
-- **D:** Reads a nonliteral phrase as a physical event. Repair: Compare the physical reading with the surrounding event. 5 minutes, next day's opening repair.
-- **X:** Names a word class without explaining its function. Repair: Explain what the word does generally and here. 5 minutes, next day's opening repair.
-- **L:** Treats neat recopying as revision. Repair: Change one explanation in response to feedback. 5 minutes, next day's opening repair.
+- **A:** Invents evidence absent from the text. Repair: Underline a supporting sentence before answering. Use the next Unit warm-up or solo group.
+- **B:** Reverses the order of linked parts. Repair: Number the earlier cause before the later change. Use the next Unit warm-up or solo group.
+- **E:** Attributes one person's view to another. Repair: Label whose words express each judgment. Use the next Unit warm-up or solo group.
+- **C:** States a trait without an action or consequence. Repair: Draw action to result, then name the supported trait. Use the next Unit warm-up or solo group.
+- **D:** Reads a nonliteral phrase as a physical event. Repair: Compare the physical reading with the surrounding event. Use the next Unit warm-up or solo group.
+- **X:** Names a word class without explaining its function. Repair: Explain what the word does generally and here. Use the next Unit warm-up or solo group.
+- **L:** Treats neat recopying as revision. Repair: Change one explanation in response to feedback. Use the next Unit warm-up or solo group.
 
 ## Marking
 

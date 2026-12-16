@@ -17,6 +17,8 @@ Name: ______ Day: ____
 | 3 | | | | |
 | 4 | | | | |
 
+Hold up the row when asked.
+
 A find shows ______.
 
 I infer ______.

@@ -21,4 +21,4 @@ Model once with the Harbor Map, the Lenape account and the capital account:
 - Reason: ships coming to the docks gave people goods and a reason to settle nearby. This helped because it shows why a city grew there.
 - Closing: That is one reason a town can grow.
 
-No single reason explains every city; a capital grows because government work gathers there, and a river crossing grows because people meet there. Cover the completed example after the demonstration on day 53, and keep the frame blank. On day 54 cover every model; only blank frames stay up.
+No single reason explains every city; a capital grows because government work gathers there, and a river crossing grows because people meet there. For the crossing accept houses near the landings linked to travelers coming for the ferry. Look for a closing limited to this reason. Cover the completed example after the demonstration on day 53, and keep the frame blank. On day 54 cover every model; only blank frames stay up.

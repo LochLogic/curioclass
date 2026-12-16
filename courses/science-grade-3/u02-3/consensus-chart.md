@@ -8,7 +8,7 @@ credit: ours
 
 # Our consensus chart (day 29)
 
-Name ____________ Work in pairs. Sort our records into the four columns.
+Name ____________ Sort with your partner. Take over when your partner visits the flowers. Show each column choice.
 
 | Across a gap | Magnet to magnet | Magnet to steel | Rubbed to paper |
 |---|---|---|---|
@@ -23,4 +23,4 @@ One sentence for each column:
 3. Magnet to steel: ____________
 4. Rubbed to paper: ____________
 
-Add gravity and the thread's pull to the hung clip.
+Trace gravity and the thread's pull on the clip. Point to the column that helps with the latch.

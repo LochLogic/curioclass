@@ -1,5 +1,6 @@
 ---
 piece: blank
+audience: teacher
 course: science-kindergarten
 unit: 5.2
 version: draft, not yet taught
@@ -8,6 +9,16 @@ credit: ours
 # Teacher key: Exit cards, days 49 to 51 and 54
 
 Teacher only. Never print this page; it answers the printed piece [cards-exits-49-54](cards-exits-49-54.md).
+
+Read the invented prompts from the cards. All thirty show each response on signal. Scan for 30 seconds per prompt, one second per child. Tick exceptions by seat and complete the scale in planning. Keep an unseen answer blank. Use the error letters only for evidence of the named thinking.
+
+**Day 49.** On a reusable board with the seedling picture, draw for one minute. Hold boards up. Then say the crate prediction, point to that crate and mime why with the other hand. Check both sun and shadow before clearing boards. Look for the covered crate with a gesture stopping light above it. Only an explicit claim of immediate cooling supports F.
+
+**Day 50.** Point to a change and signal its number. Say the claim, using one hand to show where and the other to show the evidence for the change. One finger stretches the roof. Pointing to the exposed half and signaling warmth supports the claim. Decoration alone is insufficient.
+
+**Day 51.** Point to yes or no and signal thumb up for yes or down for no. Say why and mime the cause above the open seat. Thumb down leaves the seat exposed. A finger tracing sunlight to the open seat shows the cause. A clock gesture for later indicates H.
+
+**Day 54.** Point to a move and show its number. Then say why, using one hand for the blanket and the other to show what changes. One finger moves the umbrella over the blanket. Look for a gesture stopping the light before it reaches the blanket. Keep this evidence unscored.
 
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 

@@ -17,11 +17,11 @@ Puppet Pip says: "The driver needs a bus and that is all." Answer: "The bus is h
 
 ## Mina, who grows beans
 
-Picture: a pretend farm with rows of bean plants. Read: "Mina grows beans on a small farm. Mina knows when to plant and when plants need water. Mina can dig a row and pull weeds. She uses a hoe and a watering can." Pairs place the three icons beside her picture and say each aloud with "I think ..., because ...".
+Picture: a pretend farm with rows of bean plants. Read: "Mina grows beans on a small farm. Mina knows when to plant and when plants need water. Mina can dig a row and pull weeds. She uses a hoe and a watering can." Give each child a copy of the picture alone. Read it after the helper check. Each child places the three icons and sketches a clue in each box before checking with a partner.
 
 ## Two school helpers
 
-Two drawings, shown, not modeled. The school secretary: knows who is where and which child to call; can answer the phone kindly; uses a desk phone and a list. The music teacher: knows the songs and the beat; can play a drum and lead singing; uses a drum and a song chart. A real helper's photograph or visit is optional, with their agreement, and never needed.
+Show the drawings before Mina. For each clue check every child's dot on head, hand or tool before continuing. For the music teacher give playing first, drum second and knowing the beat last. The school secretary: knows who is where and which child to call; can answer the phone kindly; uses a desk phone and a list. The music teacher: knows the songs and the beat; can play a drum and lead singing; uses a drum and a song chart. A real helper's photograph or visit is optional, with their agreement, and never needed.
 
 ## Teacher key
 

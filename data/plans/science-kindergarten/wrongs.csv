@@ -303,3 +303,50 @@ c1-F3b,Touches stand under a tree.,,,K,takes a tree for shelter
 s01-E2b,Says faster when the marks show about the same.,,,E,lets the guess replace the result
 s04-N4a,Puts the seeds with the turtle.,,,,"a first-try wrong order; not yet seen, no letter"
 s05-D2c,"Says warmer, because it is covered.",,,,no register letter; shown with help
+s02-P10-0,Points only to the ball at the end.,,,x,Shows the result alone. Model the contact in the middle box and let the child record another strip.
+s03-P20-0a,Touches the last box only.,,,,shows the result instead of the contact
+s03-P20-0b,Matches the rain square to the cloudy row.,,,,matches the cloud but misses the rain strokes
+s03-P23-3,Points to the farther stop without watching the start.,,,C,uses stopping distance for speed
+s04-P32-5,Shows two for the guess about the digger.,,,x,takes a possible cause as a direct observation
+s04-P33-4,Signals only the cloud.,,,x,misses the repeated symbol
+s04-P34-3,Points to the dry pot and says plants never need water.,,,A,excludes plants from the water pattern
+s04-P34-4,Says both eat a meal because the plant eats soil.,,,C,treats soil as a meal
+s04-P35-4,Shows the plant and calls the water a meal.,,,C,treats watering as eating
+s04-P36-3,Shows hay twice and says all animals eat the same.,,,D,ignores different meals
+s04-P36-4,Chooses the dry meadow and says fish can live anywhere.,,,E,ignores the missing water
+s04-P37-3,Says it can grow anywhere without light.,,,E,overlooks a missing resource
+s04-P37-4,Signals the tap and says the building makes water.,,,F,excludes a natural source
+s04-P38-3,Points to the house and says it makes water.,,,F,overlooks the source
+s04-P38-4,Shows eye twice for the still picture.,,,x,treats a guess as a seeing
+s04-P39-3,Shows eye for the wish.,,,x,treats a possible intention as visible
+s04-P39-4,Shows the dam alone as the home.,,,x,confuses dam and lodge
+s04-P41-4,Shows eight for both and says the plans leave the same trees.,,,J,ignores the difference in trees remaining
+s04-P41-5,Signals a liking as proof.,,,I,treats preference as evidence
+s06-P55-1,Marks the shorter row.,,,x,match pictures one to one
+s06-P55-2,Marks the problem again.,,,x,trace the chart forward
+s06-P55-3,Joins the dry bank to the fish.,,,x,return to the observed water link
+s06-P55-4,Signals the leaf.,,,x,separate natural objects from loose waste
+s06-P56-3,Signals the dashed journey.,,,x,confuses a possibility with an observation
+s06-P56-4,Signals air for the trapped turtle.,,,x,follow the arrow to the affected part
+s06-P57-1,Signals the starting place.,,,x,trace the wind arrow
+s06-P57-2,Starts at the effect and points back.,,,x,return to the start of the arrow
+s06-P58-1,Signals the smaller count.,,,x,compare matched marks
+s06-P58-2,Signals a different choice.,,,x,check the trial record
+s06-P58-3,Points to bottles for paper reuse.,,,x,link the action to its material
+s06-P58-4,Shows new paper use rising because blank sides are used.,,,x,retrace the action to its effect
+s06-P59-1,Signals both because every place takes bottles.,,,x,check the school picture
+s06-P59-2,Signals the stick.,,,x,review the day 55 rule
+c1-P31-1,Shows the sun card.,,,,check the pictured evidence again
+c1-P31-2,Draws the wagon moving before the pull.,,,D,motion before contact
+c1-P31-3,Counts the first windy day twice.,,,F,one date counted twice
+c1-P31-4,Shows waiting to get wet before planning.,,,J,waits until weather changes
+c1-P31-5,Draws only a tool.,,,,check the pictured evidence again
+c1-P31-6,Traces a turn before the rail.,,,,check the pictured evidence again
+c2-P64-1,Counts one rainy day twice.,,,F,one date counted twice
+c2-P64-2,Feeds grass to the clover too.,,,O,gives a plant a meal
+c2-P64-3,Leaves the camper without a resource.,,,,check for an omitted link
+c2-P64-4,Shows the trunk unchanged.,,,,check the pictured evidence again
+c2-P64-5,Marks one snow date twice.,,,F,counts a date twice
+c2-P64-6,Circles the lower mark.,,,,check the pictured evidence again
+c2-P64-7,Adds a panel below the seat.,,,,check the pictured evidence again
+c2-P64-8,Leaves the tap dripping into the drain.,,,,check the pictured evidence again

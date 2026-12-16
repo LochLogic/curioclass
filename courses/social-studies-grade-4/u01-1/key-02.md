@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan each hatch tag, then each direction edit. Revisit the legend or turn the arrow and recheck.
+
+**Exit ticket.** Use Side 2 for the locator and a half slip for the key explanation. Collect both from everyone.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 2

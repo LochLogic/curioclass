@@ -14,7 +14,11 @@ Four days, 39 to 42. A castle of six blocks becomes a boat, and the class asks w
 
 ## How the days run
 
-Days 40 to 42 open with five minutes of return and repair of the last exit, one error letter. Read every stem aloud, one ask at a time, and say that every picture is invented for practice. Mark with one scale: shown, shown with help, not yet seen. Children read only short labels. You hear a rotating six each day and write who on the record sheet. Three class charts stay on the wall: the parts-and-whole sketch, the change-arrow model and the question board.
+Days 39 to 41 investigate pieces. Day 42 opens the temperature investigation. Everyone shows earlier thinking in the Warm-up. Return the last result there from day 40 onward. Use the castle match on day 40, floor shapes on day 41 and signs on day 42. Bring children with missed gate matches together during day 41’s independent work.
+
+Check every egg prediction, matching pair, strip sketch and chocolate prediction before releasing the class. Model again or show the relevant picture when evidence is missing. Keep the parts sketch, change arrows and question board visible. Everyone keeps a record. A rotating six may explain during practice.
+
+Read every prompt and label aloud. Announce invented pictures as invented for practice. Distribute only today’s picture page at the exit, behind folders. Read from the separate teacher key and give no hints. Accept gestures conveying the whole answer. Mark each child’s look-fors live, including help. Children may pass in public talk. Use enlarged pictures or tactile pieces as needed.
 
 ## The ideas, at an adult's level
 
@@ -26,4 +30,7 @@ Days 40 to 42 open with five minutes of return and repair of the last exit, one 
 
 ## Safety and set-up
 
-All heating is done by an adult before the children come in; children see photographs and sealed cool samples. The adult wears splash goggles at the warm-water bath, and observers stay behind a line. Children never operate the freezer. Check egg and milk allergies first, offer the photograph path to any child, and ask no one what is eaten at home. Nothing is eaten and nothing sealed is opened. Blocks stay on the table, card edges are rounded, spills are wiped at once, and hands are washed at the next scheduled washing.
+All heating is done by an adult before the children come in; children see photographs and sealed cool samples. The adult wears splash goggles at the warm-water bath, with no children present. Children never operate the freezer. Check egg and milk allergies first, offer the photograph path to any child, and ask no one what is eaten at home. Nothing is eaten and nothing sealed is opened. Blocks stay on the table, card edges are rounded, spills are wiped at once, and hands are washed at the next scheduled washing.
+
+
+Days 39 to 41 require impact glasses or goggles marked Z87 for everyone during trials and cleanup. Stop if missing. Count pieces out and back. Keep short strings away from mouths and necks.

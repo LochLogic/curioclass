@@ -628,9 +628,20 @@ def chosen(st):
     return [r for r in read_csv(plans(st['course']) / 'items.csv') if r['item_id'] in ids]
 
 
-def directions_text(directions, every):
+def directions_text(directions, every, course=''):
+    """The directions and the items whose answer they print. A choice item whose directions read its options aloud
+    holds its answer among them: that is no leak when a wrong option (wrongs.csv `shown`) is read out too (SEL K-2
+    s01-E6, 2026-12-15)."""
     said = Path(directions).read_text(encoding='utf-8').strip() if directions else ''
-    return said, prints(said, every) if said else []
+    leak = prints(said, every) if said else []
+    if leak and course:
+        body = ' %s ' % norm(said)
+        shown = {}
+        for w in read_csv(plans(course) / 'wrongs.csv'):
+            if norm(w.get('shown')):
+                shown.setdefault(w['item_id'], []).append(norm(w['shown']))
+        leak = [i for i in leak if not any(' %s ' % x in body for x in shown.get(i, []))]
+    return said, leak
 
 
 def draw_unit(course, unit, directions=''):
@@ -659,7 +670,7 @@ def draw_unit(course, unit, directions=''):
     try:
         unit = unit_name(unit)
         every = unit_items(course, unit)
-        said, leak = directions_text(directions, every)
+        said, leak = directions_text(directions, every, course)
         if leak:
             failed += 1
         else:
@@ -701,7 +712,7 @@ def pack(course, unit, ids=None, changed=False, directions=''):
     bare = sorted({rel(t) for r in items for t in text_paths(course, r) if no_text(t)})
     if bare:
         sys.exit('keyread: not packed, %s: %s' % (NOTEXT, ', '.join(bare)))
-    said, leak = directions_text(directions, every)
+    said, leak = directions_text(directions, every, course)
     if leak:
         sys.exit('keyread: not packed, the directions print the answer of: ' + ', '.join(leak))
     stamp = datetime.datetime.now()

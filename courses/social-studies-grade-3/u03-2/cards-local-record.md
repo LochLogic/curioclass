@@ -17,6 +17,6 @@ Made by Curio Class, 2026. Finch Street Bakery bakes bread from flour, water and
 
 Made by Curio Class, 2026. Alder Bike Stand fixes bicycle tires for riders. It uses water to find leaks, a pump, a tire lever and what its mechanic learned.
 
-## Table the pairs fill from each card
+## Compare the two sources on your own
 
-What the business makes or does. A good or a service. One natural, one human and one capital resource.
+What the business makes or does. A good or a service. One natural, one human and one capital resource. Write a possible choice with “might.” Check both rows with a partner.

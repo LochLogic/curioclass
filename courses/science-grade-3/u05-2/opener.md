@@ -12,6 +12,10 @@ credit: ours
 
 Five days, 87 to 91. The big question is: "When a place changes, what happens to the living things, and how do we judge a response?" Day 87 asks what a highway changes in a forest system and revises the unit 4 drawing with condition-to-organism arrows. Day 88 judges a wildlife crossing against a goal and limits. Day 89 judges a fish ladder in a dam case. Day 90 reads how losing stream shade changes temperature and the animals. Day 91 judges a response to a spreading vine, and children write product S alone. Each day ends with an exit. Days 89 and 90 hold the 5-minute weather record. Days 87, 88 and 91 hold no weather.
 
+Start with a mark from memory. Check every prediction about the moss before partners use the four forest cards. Day 88 starts at that chart. Check each goal card, then let everyone judge the crossings and improvements alone before comparing. Check each blocked route on day 89, both cup readings on day 90 and the food link on day 91. Keep the wet meadow card covered until the independent product.
+
+Use paper held up for boards. Scan all responses, model a missed link and check again before moving on. Pull a short group from the previous exit during independent work. Leave individual products unaided. Every child answers every exit prompt in writing. Use the half sheet and any covered exit box. Return both parts together. If printing is unavailable, use just the current fallback card with plain paper. Keep later cards hidden. Allow 15 minutes after class per set of 30 teaching tickets.
+
 ## The ideas, at an adult's level
 
 - **Each follows its own need.** When a place changes, some living things stay and reproduce, some move, some die and some arrive. One change at a time.
@@ -35,4 +39,4 @@ The system model drawing from unit 4. The highway cards, the crossing case and t
 
 ## A room with nothing
 
-The teacher draws on the board. Cards are printed. Two cups of water, one in sun and one in shade, can be replaced by the dated record read aloud.
+The teacher draws on the board. Cards are printed. Two cups of water, one in sun and one in shade, may be omitted. Read the dated adult weather row and the invented stream record separately.

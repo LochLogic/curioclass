@@ -1,0 +1,324 @@
+item_id,shown,compute,value,error,note
+s01-X1,The right still sees the star through the panel because lighting cannot matter.,,,D,Use only for this stated claim. Record omissions separately.
+s01-X2,Eye to mirror to cat.,,,A,Use only for this stated claim. Record omissions separately.
+s01-X3,The glass only lets light travel inward.,,,B,Use only for this stated claim. Record omissions separately.
+s01-X5,The film stays the same so changing lighting cannot affect the view.,,,D,Use only for this stated claim. Record omissions separately.
+s01-X7,Only a mirror because film cannot also transmit.,,,C,Use only for this stated claim. Record omissions separately.
+s01-X7,The view cannot change because the film stays fixed.,,,D,Use only for this stated claim. Record omissions separately.
+s01-X8,The back patch must come from elsewhere because only one route can work.,,,C,Use only for this stated claim. Record omissions separately.
+s01-X10,An arrow through the tile means absorbed.,,,E,Use only for this stated claim. Record omissions separately.
+s01-X11,The metal reflects everything so the wearer needs holes.,,,C,Use only for this stated claim. Record omissions separately.
+s01-X12,Light only passes into the hide.,,,B,Use only for this stated claim. Record omissions separately.
+s01-X12,People send sight out of their eyes.,,,A,Use only for this stated claim. Record omissions separately.
+s01-X13,Light follows nerves into the brain.,,,H,Use only for this stated claim. Record omissions separately.
+s01-X13,The eye shines toward the shelves.,,,A,Use only for this stated claim. Record omissions separately.
+s01-X14,The beam keeps curving inside the water.,,,F,Use only for this stated claim. Record omissions separately.
+s01-X15,Film passes light one way only.,,,B,Use only for this stated claim. Record omissions separately.
+s01-X15,It can only reflect or transmit.,,,C,Use only for this stated claim. Record omissions separately.
+s01-X15,Reversing lighting changes nothing because the film stays fixed.,,,D,Use only for this stated claim. Record omissions separately.
+s01-X15,Light travels into the brain.,,,H,Use only for this stated claim. Record omissions separately.
+s01-X16,No change is possible with the same window.,,,D,Use only for this stated claim. Record omissions separately.
+s01-X16,Light only passes outward.,,,B,Use only for this stated claim. Record omissions separately.
+s01-E1,Eye sends light toward the target.,,,A,Use only for this stated claim. Record omissions separately.
+s01-E2,Lighting can never change what is visible.,,,D,Use only for this stated claim. Record omissions separately.
+s01-E4,The port cannot transmit and reflect together.,,,C,Use only for this stated claim. Record omissions separately.
+s01-E5,Absorbed light goes through to the viewer.,,,E,Use only for this stated claim. Record omissions separately.
+s01-E6,Both rays curve throughout plastic.,,,F,Use only for this stated claim. Record omissions separately.
+s01-E6,Every beam must turn even at perpendicular entry.,,,G,Use only for this stated claim. Record omissions separately.
+s01-P1-1,Keep using it until the end.,,,x,Stops use and reports damage.
+s01-P1-2,Two holes with no paths.,,,x,Connect a possible cause to a view with directed light paths. Accept provisional ideas.
+s01-P1-3,I saw the car.,,,x,A question grows from an observed detail.
+s01-P2-1,Side 1 in both records.,,,x,Match the lamp to each lit object.
+s01-P2-2,Eye sends light to the book.,,,A,Both arrows follow the light to the reader.
+s01-P2-3,The lamp changes its output.,,,x,Keep output fixed and connect distance with spread.
+s01-P3-1,The eye sends the light toward the object.,,,A,The source starts the path and the eye receives light.
+s01-P3-2,It might change.,,,x,Name a predicted effect at each hole.
+s01-P3-3,My model is fine.,,,x,Identify a specific log detail needing an explanation or confirmation.
+s01-P4-1,Only the car can ever send light across the panel because passage is one way.,,,B,Use evidence for a crossing from the figure side.
+s01-P4-2,I sorted by who asked.,,,x,Classify by what might cause a difference.
+s01-P4-3,The divider has a straight edge.,,,x,Identify a disputed outcome tied to lighting.
+s01-P5-1,The eye sends light to the object.,,,A,Arrow points toward the eye.
+s01-P5-2,Moving the sensor changes which lamp is on.,,,x,Distinguish sampled light from the lamp setting.
+s01-P5-3,Only the shade changes.,,,x,Notice both shade removal and switching sides.
+s01-P6-1,Lighting cannot affect a view with the same film.,,,D,Refer to observed views without assuming the result.
+s01-P6-2,I took the second reading without sorting.,,,x,Order each triple and subtract its lowest from its highest. Include lux.
+s01-P7-1,I kept one result with no units.,,,x,Audit the number of trials and both units.
+s01-P7-2,Eighteen times.,,,x,Compare by place value or multiplication.
+s01-P7-3,"Film can only reflect, so I dropped the far path.",,,C,"Use both candidate routes and pooled evidence, keeping unresolved comparisons open."
+s01-P8-1,The same film makes changes in visibility impossible.,,,D,Link each condition to its active input where supported.
+s01-P8-2,I ruled out the rear patch on film because a bounce excludes passage.,,,C,Use both screens for each sample and distinguish unseen from impossible.
+s01-P8-3,Test everything.,,,x,Name a specific uncertain or checkable result.
+s01-P9-1,The film must choose one path.,,,C,Follow each observed patch from the sample.
+s01-P9-2,I compared every reading to the same off value.,,,x,Compare repeated readings with the matching baseline.
+s01-P9-3,The off-line value alone proves the path.,,,x,Connect both matched comparisons to a qualified inference.
+s01-P10-1,The baseline belongs behind the sample in this table.,,,x,Follow the printed front baseline and the two lit positions.
+s01-P10-2,I drew only transmission because a clear sample cannot also reflect.,,,C,Use travel arrows and cite a supporting observation per sample. Label uncertainty.
+s01-P11-1,Absorbed light passes through to the screen.,,,E,Follow the arrow across the material.
+s01-P11-2,It must reflect everything if the front patch is bright.,,,C,Check the rear patch before ruling out transmission.
+s01-P11-3,C3 because a reflecting layer cannot pass any light.,,,C,Use the two screen results together for each match.
+s01-P12-1,Only the return is possible because the film reflects.,,,C,Both patches belong to the same film.
+s01-P12-2,The eye lights the car from hole 2.,,,A,Start at the lit object and cross the divider.
+s01-P12-3,Only light from side 1 can cross the panel.,,,B,"Check both directions, evidence for arrows and retained absorption."
+s01-P12-4,The hole 2 meter also measured the other view.,,,x,Identify the detector position and distinguish the visibility puzzle from a measurement.
+s01-P13-1,The film only lets light cross from the car side.,,,B,Hold the panel fixed and reverse the lighting.
+s01-P13-2,The figure must look the same however bright the car gets.,,,D,Compare the inputs at the marked hole.
+s01-P13-3,The detector at hole 2 gives the hole 1 readings.,,,x,Use only matching readings and views.
+s01-P13-4,The light itself runs to the brain.,,,H,Distinguish light and signal and use the relative input evidence.
+s01-P14-1,Light continues through a nerve.,,,H,Use different marks for light and signal.
+s01-P14-2,Neither can change with the same film.,,,D,Trace from the changed lamp to the receiving eye.
+s01-P14-3,Both spots must shift because every crossing bends light.,,,G,Compare at a fixed card distance. Use the isolated boundary to separate wall effects.
+s01-P14-4,The beam curves all the way through water.,,,F,Locate the turn at the boundary.
+s01-P15-1,The second strip needs a curve all the way.,,,F,Check both straight lengths and their meeting point.
+s01-P15-2,Light goes straight from the receptor into the brain.,,,H,Look for absent evidence and the change from light to signal.
+s01-P15-3,The rear reading measures absorbed light passing through.,,,E,Cite positions and units and distinguish a signal from a light path.
+s01-P16-1,I marked light going onward along a nerve.,,,H,Connect the comment to a specific route.
+s01-P16-2,The view must stay fixed because the panel did.,,,D,Predict at the same viewing position.
+s01-P16-3,A stronger reflection proves transmission stopped because both cannot happen.,,,C,Compare the two observations at one fixed viewpoint.
+s02-X18,The sleeve makes cold so its box gets colder than at the start,,,I,Use only for this explicit claim.
+s02-X19,The first elapsed time is 11,,,J,Use only for this explicit claim.
+s02-X20,Choose D because the water includes the air under the cap.,,,K,Use only for this explicit claim.
+s02-X21,"Equal time gives equal energy, so skip readings",,,F,Use only for this explicit claim.
+s02-X22,The lid stops all energy transfer,,,C,Use only for this explicit claim.
+s02-X23,Cork makes cold inside,,,I,Use only for this explicit claim.
+s02-X24,No energy can enter the covered sample,,,C,Use only for this explicit claim.
+s02-X25,"Equal time means equal energy transferred, so omit temperature",,,F,Use only for this explicit claim.
+s02-X26,Both prove evaporation just because mass fell,,,L,Use only for this explicit claim.
+s02-X27,The pad lost mass so water must have left the whole box,,,K,Use only for this explicit claim.
+s02-X28,Outside drops prove the water leaked through the wall,,,G,Use only for this explicit claim.
+s02-X29,The lid gained water so the whole box must have gained it,,,K,Use only for this explicit claim.
+s02-X31,Why must cabinet particles pass through the wall to warm the water?,,,E,Use only for this explicit claim.
+s02-X32,R and S received equal energy because their times match,,,F,Use only for this explicit claim.
+s02-X33,The part that passes straight through supplies the screen's warming,,,M,Use only for this explicit claim.
+s02-X34,Cold flowed into the metal,,,A,Use only for this explicit claim.
+s02-X34,Metal particles had to enter the glass,,,E,Use only for this explicit claim.
+s02-X35,More colored squares means more dye was added,,,N,Use only for this explicit claim.
+s02-X36,Particles in the cooler tank stand still,,,O,Use only for this explicit claim.
+s02-X37,Faster particles have less kinetic energy,,,P,Use only for this explicit claim.
+s02-X38,Every particle at one temperature has its group's average energy,,,H,Use only for this explicit claim.
+s02-X39,B and C have equal totals because their temperatures match,,,D,Use only for this explicit claim.
+s02-X40,Water particles must pass through.,,,E,Use only for this explicit claim.
+s02-X40,Cold flows left.,,,A,Use only for this explicit claim.
+s02-X41,Cold escaped.,,,A,Use only for this explicit claim.
+s02-X41,Air particles had to enter through the wall.,,,E,Use only for this explicit claim.
+s02-X42,Same time means equal input,,,F,Use only for this explicit claim.
+s02-X42,Temperature alone gives the total,,,D,Use only for this explicit claim.
+s02-X45,Air in B makes cold,,,I,Use only for this explicit claim.
+s02-X45,Light passing straight through warms the pane itself,,,M,Use only for this explicit claim.
+s02-X46,Foam makes cold,,,I,Use only for this explicit claim.
+s02-X46,Metal traps a stream of cold matter,,,A,Use only for this explicit claim.
+s02-X47,My lid stops all energy,,,C,Use only for this explicit claim.
+s02-X47,The insulation makes cold,,,I,Use only for this explicit claim.
+s02-X48,A tie fails because it must warm less,,,Q,Use only for this explicit claim.
+s02-X49,Same time guarantees equal energy,,,F,Use only for this explicit claim.
+s02-X49,The spacer supplies cold,,,I,Use only for this explicit claim.
+s02-M1a,A narrow vent blocks all energy loss.,,,C,Use only for this explicit claim.
+s02-M1b,Equal minutes guarantee equal energy loss.,,,F,Use only for this explicit claim.
+s02-M2,The clock proves equal losses.,,,F,Use only for this explicit claim.
+s02-M2,Temperature tells total energy.,,,D,Use only for this explicit claim.
+s02-M3,A’s energy vanished.,,,B,Use only for this explicit claim.
+s02-M3,Cold flowed into the metal.,,,A,Use only for this explicit claim.
+s02-P50,Light passing straight through is what heats the face.,,,M,Use only for this explicit claim.
+s02-E1a,Equal time proves equal input.,,,F,Use only for this explicit claim.
+s02-E1e,Temperature alone tells total energy.,,,D,Use only for this explicit claim.
+s02-E1e,Every particle has the average energy.,,,H,Use only for this explicit claim.
+s02-E2a,Cold flows out.,,,A,Use only for this explicit claim.
+s02-E2a,Water particles must pass through the wall.,,,E,Use only for this explicit claim.
+s02-E2b,All the lost motion energy disappeared.,,,B,Use only for this explicit claim.
+s02-E3a,Insulation supplies cold.,,,I,Use only for this explicit claim.
+s02-E3a,A lid stops all transfer.,,,C,Use only for this explicit claim.
+s02-E3c,A tie fails the goal.,,,Q,Use only for this explicit claim.
+s02-E4,Foam makes cold.,,,I,Use only for this explicit claim.
+s02-E4,A lid stops all transfer.,,,C,Use only for this explicit claim.
+s02-P47,The lid stops every transfer.,,,C,Use only for this explicit claim.
+s02-P49,The new layer creates cold.,,,I,Use only for this explicit claim.
+s02-M1ar,A narrow vent blocks all energy loss.,,,C,Use only for this explicit claim.
+s02-M1br,Equal minutes guarantee equal energy loss.,,,F,Use only for this explicit claim.
+s02-M2r,The clock proves equal losses.,,,F,Use only for this explicit claim.
+s02-M2r,Temperature tells total energy.,,,D,Use only for this explicit claim.
+s02-M3r,A’s energy vanished.,,,B,Use only for this explicit claim.
+s02-M3r,Cold flowed into the metal.,,,A,Use only for this explicit claim.
+s02-X50,Foam makes cold.,,,I,Use only for this explicit claim.
+s02-X50,A lid stops all transfer.,,,C,Use only for this explicit claim.
+s02-P18-1,I drew only the surface.,,,x,Look inside the outline.
+s02-P18-2,Cold flows from water into the spoon.,,,A,Start at the warmer object.
+s02-P18-3,I would change width and lamp position.,,,x,Hold all but one condition fixed.
+s02-P18-4,Cold flows through the cup into the room.,,,A,Distinguish a measured change from a proposed path.
+s02-P19-1,I put minutes on the vertical axis.,,,x,Read minutes across first.
+s02-P19-2,I recorded only the final readings.,,,x,Read both columns on every row.
+s02-P19-3,I used one symbol without identifying the cups.,,,x,Check one complete series at a time.
+s02-P20-1,Six minutes passed because the clock ended at 6.,,,J,Count the spaces after 2.
+s02-P20-2,Only the vessel counts even when we chose the whole assembly.,,,K,Trace the chosen assembly.
+s02-P20-3,The lid rules out every energy transfer.,,,C,Compare the covered readings before choosing a cause.
+s02-P21-1,Both loops always follow the bag wall.,,,K,Name the selected parts first.
+s02-P21-2,I changed both layers and opening.,,,x,Separate the changes.
+s02-P21-3,Only time matters since equal time means equal energy.,,,F,"Check fills, exposure, starting readings and probe depths."
+s02-P22-1,It made the energy transfers equal.,,,F,Read temperature changes separately.
+s02-P22-2,I spaced the marks by trial number.,,,x,Use the rise for each position.
+s02-P22-3,I kept only the first pair.,,,x,Subtract the common start before ordering each set.
+s02-P23-1,The lid stopped all transfer so it could not rise.,,,C,Read the same column twice.
+s02-P23-2,The cover makes cold no matter which batch we use.,,,I,Compare each starting reading to the room.
+s02-P23-3,A lid prevents every energy change.,,,C,Check the covered finish against its start.
+s02-P24-1,The lid made cold inside the cup.,,,I,Check where the open series ended.
+s02-P24-2,Use different amounts in the two cups.,,,x,Improve consistency without introducing another change.
+s02-P24-3,I left the open start at 37.0 °C.,,,x,Follow one symbol through the warm rows.
+s02-P25-1,A lid blocks all energy so the reading stayed fixed.,,,C,Trace from the covered start to its finish.
+s02-P25-2,The water alone stands for each whole system.,,,K,Keep the same pieces at both weighings.
+s02-P25-3,"If water leaves the pool inside, the covered assembly must lose that much.",,,K,Trace the complete loop before judging a loss.
+s02-P26-1,Equal time guarantees equal energy transfer.,,,F,Compare both warm finishes.
+s02-P26-2,I would look only at the water level.,,,x,Look outside the weighing boundary.
+s02-P26-3,Any measured loss proves evaporation.,,,L,Compare each complete mass to its own start and check the tray.
+s02-P27-1,A loss proves evaporation without any inspection.,,,L,Read observations with the change.
+s02-P27-2,A drop under the lid must have left the assembly.,,,K,Trace the outer loop.
+s02-P27-3,Energy crossing the wall requires water particles to cross it.,,,E,Distinguish what each arrow carries.
+s02-P28-1,Only the pool counts in the full assembly.,,,K,Trace around all included parts.
+s02-P28-2,The same blue liquid would always leave a colorless mark.,,,x,Compare the wipe to the liquid inside.
+s02-P28-3,The outside drops prove leakage.,,,G,Compare colors before interpreting small changes.
+s02-P18-0,I listed only the identical water amounts.,,,x,Compare the walls and tops.
+s02-P19-0,The extra cup produced cold.,,,I,Follow each column from its first reading.
+s02-P29-1,Outside drops prove the cup leaked.,,,G,Check what could have leaked from inside.
+s02-P29-2,The lid blocked every energy route.,,,C,Trace the water route and check the probe separately.
+s02-P29-3,Any loss proves evaporation.,,,L,Check dry bases and spill notes before explaining a loss.
+s02-P31-1,A lid prevents all energy transfer.,,,C,Compare the probe readings with the cover in place.
+s02-P31-2,A balance measures how many degrees the cup warms.,,,x,Identify the unit on each instrument.
+s02-P31-3,Room particles must pass through the wall.,,,E,Keep the seal intact and trace energy separately.
+s02-P31-4,An intact lid blocks every transfer of energy.,,,C,Follow both columns before editing the arrows.
+s02-P32-1,Outside particles have to cross the wall.,,,E,Trace the seal and distinguish the two arrow styles.
+s02-P32-2,The cover stops all energy reaching the water.,,,C,Keep possible routes open until the readings arrive.
+s02-P32-3,The same time guarantees the same energy transfer.,,,F,Subtract each start before comparing and check for other inputs.
+s02-P33-1,Equal times ensure equal energy transfer.,,,F,Track both columns across the same interval.
+s02-P33-2,The ray going straight through warms the film directly.,,,M,Trace each arrow to its end.
+s02-P33-3,The lid blocks all energy transfer in darkness.,,,C,Separate what was blocked from what still touched the cup.
+s02-P34-1,The middle ray passing through warms the film directly.,,,M,Trace to the endpoint inside the film.
+s02-P34-2,Cold will flow into the bath.,,,A,Label both waters before predicting.
+s02-P34-3,Water particles had to cross the cup wall.,,,E,Use both changes and distinguish energy from matter.
+s02-P35-1,Cold moved from the cup into the bath.,,,A,Follow both readings and locate the receiver.
+s02-P35-2,Give the warm cup a larger drop to make the test fair.,,,x,Match amount and release position.
+s02-P35-3,The cool drop took 119 seconds because that was the clock reading.,,,J,Subtract the release reading for each cup.
+s02-P36-1,More spread means a larger dose.,,,N,Check the drop entries before comparing times.
+s02-P36-2,I watched one water particle all the way across.,,,x,Separate the color boundary from an unseen particle.
+s02-P36-3,Cool water particles are motionless.,,,O,Look for arrows in both fields and a caption separating measurement from prediction.
+s02-P37-1,It stays at the dot because cool particles stop.,,,O,Trace from the dot to the arrow tip.
+s02-T37-1,Lake travels farther because it points down.,,,x,Compare lengths over the same tick.
+s02-P37-2,The faster paths have less kinetic energy.,,,P,Use all three paths in each row.
+s02-P38-1,The longer path has less kinetic energy.,,,P,Align the time intervals before comparing lengths.
+s02-P38-2,Each particle has the same average energy so every speed matches.,,,H,Point to two distinct distances in the same row.
+s02-T38-1,Put a single dot at each different length and discard ties.,,,x,Keep eight marks on each strip.
+s02-P38-3,Every particle in a sample has its average energy.,,,H,Use the direction of the shift and the spread within a row.
+s02-P39-1,All particles have the group's average energy.,,,H,Identify separate positions in one row.
+s02-T39-1,The same temperature forces the combined total to stay the same.,,,D,Match stacks on the two copies and count both sets.
+s02-P39-2,Both pairs change only the amount.,,,x,Check the units beside each value.
+s02-P39-3,Equal temperatures force equal total thermal energies.,,,D,"Use the unchanged pattern, the extra particles and the example."
+s02-P40-1,Every particle has the average speed.,,,H,Apply only to this stated idea.
+s02-P40-2,Only the near end moves. Energy cannot cross a solid wall unless the water particles themselves pass through.,,,E,Apply only to this stated idea.
+s02-P40-3,Cold moved out of the cup into the bath.,,,A,Apply only to this stated idea.
+s02-P41-1,Cold left the receiver.,,,A,Apply only to this stated idea.
+s02-P41-2,It shows that particles must cross the wall.,,,E,Apply only to this stated idea.
+s02-P41-3,All particles on each side have exactly that average speed.,,,H,Apply only to this stated idea.
+s02-P42-1,Equal times would prove equal inputs.,,,F,Apply only to this stated idea.
+s02-P42-2,The starting temperature fixes the total energy regardless of amount.,,,D,Apply only to this stated idea.
+s02-P42-3,The same time guarantees the same energy input.,,,F,Apply only to this stated idea.
+s02-P43-1,The clock guarantees equal energy.,,,F,Apply only to this stated idea.
+s02-P43-2,Cold from the cup flowed into the bath.,,,A,Apply only to this stated idea.
+s02-P45-1,Water particles must cross the wall.,,,E,Apply only to this stated idea.
+s02-P45-2,The air gap supplies cold.,,,I,Apply only to this stated idea.
+s02-P45-3,Equal times prove both designs took in equal energy.,,,F,Apply only to this stated idea.
+s02-P46-1,The transmitted ray heats the surface as it passes straight through.,,,M,Apply only to this stated idea.
+s02-P46-2,A lid stops every route.,,,C,Apply only to this stated idea.
+s02-P46-3,Foam makes cold inside the cup.,,,I,Apply only to this stated idea.
+s02-P47-1,Cold flows out of the water.,,,A,Apply only to this stated idea.
+s02-P47-2,A tie would fail because the design must warm less.,,,Q,Apply only to this stated idea.
+s02-P48-1,Matching the time alone guarantees equal energy transfer.,,,F,Apply only to this stated idea.
+s02-P48-2,My cover stops all transfer.,,,C,Apply only to this stated idea.
+s02-P49-1,A tie fails because the rise must be smaller.,,,Q,Apply only to this stated idea.
+s02-P49-2,I can keep just one reading because equal trial times guarantee equal energy transfer.,,,F,Apply only to this stated idea.
+s02-P50-1,The same time proves the same amount of energy entered.,,,F,Apply only to this stated idea.
+s02-P50-2,Cold travels down the handle to the base.,,,A,Apply only to this stated idea.
+s03-X52,The log proves warm ground melted the ice into rain.,,,O,Only for the stated claim. Record one error once.
+s03-X53,Ground temperature alone decides whether hail falls.,,,P,Only for the stated claim. Record one error once.
+s03-X54a,D because millimeters show warmth.,,,Q,Only for the stated claim. Record one error once.
+s03-X54b,C because millimeters show warmth.,,,Q,Only for the stated claim. Record one error once.
+s03-P54-X1,"Up, up, down because degrees measure rain.",,,Q,Only for the stated claim. Record one error once.
+s03-P54-X2,Down each day because degrees measure rain.,,,Q,Only for the stated claim. Record one error once.
+s03-X55,Pressure is the percent reading.,,,Q,Only for the stated claim. Record one error once.
+s03-X56,Ice particles stop moving so melting is impossible.,,,C,Only for the stated claim. Record one error once.
+s03-X57,I can raise the air sensor because height never matters.,,,R,Only for the stated claim. Record one error once.
+s03-X58,Sand holds the most thermal energy just because it is hottest.,,,D,Only for the stated claim. Record one error once.
+s03-X59,Each particle grew in the warm bath.,,,N,Only for the stated claim. Record one error once.
+s03-X60,Warm particles get bigger.,,,N,Only for the stated claim. Record one error once.
+s03-X61,Air rises because its particles grow.,,,N,Only for the stated claim. Record one error once.
+s03-X62,The cloud is visible roof vapor alone.,,,H,Only for the stated claim. Record one error once.
+s03-X63,Evaporated particles are gone forever.,,,A,Only for the stated claim. Record one error once.
+s03-X64,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-X65,Vapor particles disappeared when drops formed.,,,A,Only for the stated claim. Record one error once.
+s03-X66,Solid particles start out motionless.,,,C,Only for the stated claim. Record one error once.
+s03-X66,All energy input raises temperature even while melting.,,,E,Only for the stated claim. Record one error once.
+s03-X67,Mist is only visible vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X67,The cup drops leaked through the wall.,,,B,Only for the stated claim. Record one error once.
+s03-X68,Only contact with colder air could cool either rising parcel.,,,I,Only for the stated claim. Record one error once.
+s03-X69,It could only cool by touching colder air.,,,I,Only for the stated claim. Record one error once.
+s03-X70,It stays up because a cloud is nothing but invisible gas.,,,H,Only for the stated claim. Record one error once.
+s03-X71,Double mass and input to test input alone.,,,S,Only for the stated claim. Record one error once.
+s03-X72,Lift alone makes hail grow.,,,T,Only for the stated claim. Record one error once.
+s03-X73,The whole visible cloud was vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X73,Only cold contact cooled the rising air.,,,I,Only for the stated claim. Record one error once.
+s03-X76,The sequence proves the same collision.,,,O,Only for the stated claim. Record one error once.
+s03-X77,Hectopascals go with humidity.,,,Q,Only for the stated claim. Record one error once.
+s03-X78,Pressure takes the Celsius scale.,,,Q,Only for the stated claim. Record one error once.
+s03-X79,Denser violet floats over orange because it is denser.,,,U,Only for the stated claim. Record one error once.
+s03-X80,Visible clouds are only vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X80,Cooling requires cold contact.,,,I,Only for the stated claim. Record one error once.
+s03-X81,Pressure pushes from L to H.,,,G,Only for the stated claim. Record one error once.
+s03-X82,Nine snowfalls make tonight certain.,,,J,Only for the stated claim. Record one error once.
+s03-X84,Only the west wind that afternoon defines climate.,,,K,Only for the stated claim. Record one error once.
+s03-X85,Warm particles vanish during evaporation.,,,A,Only for the stated claim. Record one error once.
+s03-X85,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-X86,Rotation supplies the heat.,,,L,Only for the stated claim. Record one error once.
+s03-X87,Only contact with snow cools rising air.,,,I,Only for the stated claim. Record one error once.
+s03-X89,Gravity supplies energy for evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-P56,The surface tells us every layer’s temperature.,,,P,Only for the stated claim. Record one error once.
+s03-P61,The order alone proves the cause.,,,O,Only for the stated claim. Record one error once.
+s03-P67,Only vapor makes up a visible cloud.,,,H,Only for the stated claim. Record one error once.
+s03-P69,Only cold contact allowed cooling.,,,I,Only for the stated claim. Record one error once.
+s03-P82,The high band guarantees rain.,,,J,Only for the stated claim. Record one error once.
+s03-P74-P1,The water particles vanish.,,,A,Only for the stated claim. Record one error once.
+s03-P74-P1,Solid particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-P74-P1,Temperature alone gives total energy.,,,D,Only for the stated claim. Record one error once.
+s03-P74-P1,All heating raises temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P1,The water particles vanish.,,,A,Only for the stated claim. Record one error once.
+s03-P1,Solid particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-P1,Temperature alone gives total energy.,,,D,Only for the stated claim. Record one error once.
+s03-P1,All heating raises temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P74-P2,Boiling requires heating because all added energy must raise temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P2,Boiling requires heating because all added energy must raise temperature.,,,E,Only for the stated claim. Record one error once.
+s03-P74-W,Evaporation destroys water.,,,A,Only for the stated claim. Record one error once.
+s03-P74-W,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-P74-W,Clouds are all vapor.,,,H,Only for the stated claim. Record one error once.
+s03-W,Evaporation destroys water.,,,A,Only for the stated claim. Record one error once.
+s03-W,Gravity powers evaporation.,,,F,Only for the stated claim. Record one error once.
+s03-W,Clouds are all vapor.,,,H,Only for the stated claim. Record one error once.
+s03-X74-EP1,Warming enlarges molecules.,,,N,Only for the stated claim. Record one error once.
+s03-X74-EP1,Ice particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-X74-EP1,Temperature alone measures totals.,,,D,Only for the stated claim. Record one error once.
+s03-X74-EP1,Vapor particles disappear.,,,A,Only for the stated claim. Record one error once.
+s03-EP1,Warming enlarges molecules.,,,N,Only for the stated claim. Record one error once.
+s03-EP1,Ice particles stop.,,,C,Only for the stated claim. Record one error once.
+s03-EP1,Temperature alone measures totals.,,,D,Only for the stated claim. Record one error once.
+s03-EP1,Vapor particles disappear.,,,A,Only for the stated claim. Record one error once.
+s03-X74-EP2,Gas has no particles because they disappeared.,,,A,Only for the stated claim. Record one error once.
+s03-EP2,Gas has no particles because they disappeared.,,,A,Only for the stated claim. Record one error once.
+s03-X83-EF,Pressure drives air toward higher pressure.,,,G,Only for the stated claim. Record one error once.
+s03-X83-EF,Six rainy cases guarantee rain.,,,J,Only for the stated claim. Record one error once.
+s03-EF,Pressure drives air toward higher pressure.,,,G,Only for the stated claim. Record one error once.
+s03-EF,Six rainy cases guarantee rain.,,,J,Only for the stated claim. Record one error once.
+s03-X88-RW,Gravity evaporates the ocean.,,,F,Only for the stated claim. Record one error once.
+s03-X88-RW,The visible cloud is vapor alone.,,,H,Only for the stated claim. Record one error once.
+s03-RW,Gravity evaporates the ocean.,,,F,Only for the stated claim. Record one error once.
+s03-RW,The visible cloud is vapor alone.,,,H,Only for the stated claim. Record one error once.
+s03-P88-XRC1,Spin heats T.,,,L,Only for the stated claim. Record one error once.
+s03-P88-XRC1,Salt cannot affect density.,,,M,Only for the stated claim. Record one error once.
+s03-RC1,Spin heats T.,,,L,Only for the stated claim. Record one error once.
+s03-RC1,Salt cannot affect density.,,,M,Only for the stated claim. Record one error once.
+s03-P88-XRC2,Rotation supplies extra energy as ice shrinks.,,,L,Only for the stated claim. Record one error once.
+s03-RC2,Rotation supplies extra energy as ice shrinks.,,,L,Only for the stated claim. Record one error once.
+s03-P88-XRC3,Gravity alone powers evaporation so plant loss makes no difference.,,,F,Only for the stated claim. Record one error once.
+s03-RC3,Gravity alone powers evaporation so plant loss makes no difference.,,,F,Only for the stated claim. Record one error once.

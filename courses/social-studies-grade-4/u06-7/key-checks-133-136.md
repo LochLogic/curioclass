@@ -137,4 +137,8 @@ Use the atlas layers at the same size as the outline. Accept small differences i
 
 ## Limits
 
+For both Feedback sorts, check every marked detail against the private cue and the displayed heading. Recheck mismatches before Groups. Use M for map errors M/Y, G for resource error Z, S for sourcing errors P/Q/R and C for claim error W.
+
+For sourcing, match origin, audience and purpose to S, S2 and S3 respectively on day 135, then S1, S2 and S on day 136. For day 136 audience and purpose use the same teaching notice with the assigned focus. Mark one independent retry and one common R1 ticket per child each day.
+
 The two history texts are later institutional accounts, not eyewitnesses. B links A. Two pages do not establish independent corroboration. Keep each child's assigned retry result separate from the common exit's evidence-correction result.

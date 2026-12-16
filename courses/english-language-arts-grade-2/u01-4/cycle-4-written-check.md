@@ -12,6 +12,8 @@ The child's sheet has four numbered lines with a printed gap. You read each sent
 1. "The cat got a ____ and ran." (fright)
 2. "Dad ____ an egg in the pan." (fried)
 3. "The wet cloth will ____ soon." (dry)
-4. "The lid is too ____ to open." (tight)
+4. "We went on a ____ in a plane." (flight)
 
-Tag wrong spellings: "frite", "frid", "dri", "tite" (Q, spelled by sound, pattern not carried over). Record other spellings separately.
+Tag wrong spellings: "frite", "frid", "dri", "flite" (Q, spelled by sound, pattern not carried over). Record other spellings separately.
+
+Use this as the teacher copy for the paced dictation. Give each child only the four gaps without answers, once. Use the student page when it already has them. Repeat each sentence twice. Scan privately for a response at each gap and collect before comparing. Keep the practice words and the final letter strip separate.

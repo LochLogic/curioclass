@@ -13,7 +13,11 @@ Days 22 and 23 answer "What can maps and globes show?" Day 22 teaches that a glo
 
 ## How the days run
 
-Day 22 begins with a look down at a tray of objects and a flat drawing of the same tray: a map is a flat drawing seen from above. Then you turn the globe and find land and water, and find land and water on a flat world map, and say one way they are alike and one way they differ. Pairs put tokens on water on a ball with paper land shapes and on a flat outline. Day 23 sets Two World Maps beside the globe. One map has the Atlantic Ocean in the middle and one has the Pacific Ocean. You say what is in the middle of each, then trace the same large land shape with a finger on the globe and on both maps: it did not move on Earth. Pairs do the same and say what each map helps us see together. You scribe one sentence for each child: "Both ___, but ___."
+On day 22 retrieve the page edges, then compare the tray with an overhead sketch. Match land and water separately on globe and flat map. Check every child's land mark before the water mark. If they switch, feel rough land and smooth water. Each child draws the coast in both views before partners check with the ball.
+
+On day 23 match the coast again. Put Two World Maps beside the globe. Check each child's mark for each ocean center. If children follow the land, frame the page and try again. Each child sketches the same land in both positions. Each child builds a "Both ___, but ___" comparison with picture cards; scribe it for the repair group and up to six more, about 12 times 25 seconds. Pairs compare what each view keeps together. Hear six practice descriptions each day at 20 seconds apiece. Write a comparison step on each page and read the steps by picture. Save day 23's pages for the revised comparisons on days 24 to 28.
+
+Give each child a source and response space. Use the last exit to choose a brief repair group during On your own. Read every label and prompt aloud. Give time for signs, tactile pictures and communication aids.
 
 ## The ideas, at an adult's level
 
@@ -26,7 +30,7 @@ A globe is a small model of Earth. It shows land and water the way they sit, but
 
 ## Supplies
 
-A globe if the school has one, otherwise a ball with paper land shapes taped on. A ball and a flat outline sheet for each pair, tokens, a tray of objects, Two World Maps (day 23), a long piece of string. Land is felt: raised or string outlines, rough paper for land and smooth for water, pattern and not color alone. A child who cannot see traces with your hand over theirs.
+A globe if the school has one, otherwise a ball with paper land shapes taped on. A ball per pair and individual outlines, tokens, a tray of objects, Two World Maps (day 23), a long piece of string. Land is felt: raised or string outlines, rough paper for land and smooth for water, pattern and not color alone. Offer raised lines for independent tracing.
 
 ## A room with nothing
 
@@ -34,4 +38,6 @@ A ball with paper land shapes taped on, one flat sheet cut from the wrapped pape
 
 ## Exit tickets
 
-Both are new cases printed "invented for practice" and never used in teaching. Every child marks a picture; the spoken part is heard from a rotating group of six each day.
+Give everyone only today's fresh picture, labeled "invented for practice." Keep the key private. Read one prompt at a time. Each child answers before anyone shares. Use a loose ring for a circle on a spoken card. Read the picture choices without pointing out the answer. Scan each display and keep every child's response on a named mat for the record. A spoken explanation can be signed or built from picture words. Practice conversations never replace exit evidence.
+
+Day 22 needs land and water twice and both comparisons. Day 23 needs the island twice and a reason for its change of position on the page.

@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:geometry,"docs/courses/geometry/scope-and-sequence.md; data/plans/geometry/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on",60597da9a890ba26; 5c91d187652c25a9,2026-12-15,docs/reviews/geometry/stamp-read-geometry-above-delta.md,mechanical re-green (chain.py),pass,mechanical,,frame:geometry=docs/courses/geometry/frame.md@1e8bb411c13c8dc3,,

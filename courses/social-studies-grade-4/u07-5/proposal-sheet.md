@@ -30,7 +30,7 @@ A principle from Florida or Japan: ________________________________________
 
 What must differ here: ________________________________________
 
-Draft parts. Keep them separate.
+Show your reader note. Finish the parts alone before checking one detail with a partner.
 
 Reader: ________________________________________________________________
 

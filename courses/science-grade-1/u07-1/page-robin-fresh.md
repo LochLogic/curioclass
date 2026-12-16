@@ -25,4 +25,4 @@ The adult robin on the nest rim, bending over two young with open beaks. No call
 
 ## For the teacher
 
-Groups mark the young, the adult, and the words or the picture for each. The words say the young cheep; neither still can show a sound. Nothing says that every cheep gets food. The exit for this day is a held-back alligator case, so keep this page free of alligators.
+Keep the page and both stills visible. Each child works alone on the student page for eight minutes including the reading. Mark the evidence for each action and sketch how it helps. The words say the young cheep; neither still can show a sound. Nothing says that every cheep gets food. Keep the bat case hidden until the exit.

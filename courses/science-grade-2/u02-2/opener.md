@@ -14,7 +14,9 @@ Five days, 16 to 20. The class uses the worn path as the problem and tests ways 
 
 ## How the days run
 
-Days 16 to 20 open with four or five minutes of return and repair: hand back the last exit, show one letter most children made, and fix it once. Read each stem aloud, one ask at a time. Children measure with paper strips first, then read the strip with a ruler to the whole centimeter. Teach zero and whole centimeters by modeling; do not use halves. Mark each exit with one scale: shown, shown with help, not yet seen.
+Begin with one visible repair in the Warm-up. Check every prediction before teams begin. Rotate the two pourers, marker, measurer and recorder at each of six tables. Day 20 uses two wall builders, two stick setters and a measurer. Everyone keeps an individual record. During On your own help the group flagged by the last exit. Day 19 begins its explanation from the class table. Check every graph before children finish alone and compare in pairs. Reserve five minutes after the ticket for equipment clean-up. Plan handwashing in six rounds of five at 50 seconds each. Switch to paper if the room cannot support that pace.
+
+Read each prompt aloud. For teaching exits give everyone their own unseen card. Children point with removable paper tabs, show a model or draw in the space provided. Collect all 30 at once and mark after class. Use shown, shown with help or not yet seen. A pass on public talk still allows a private response.
 
 ## The ideas, at an adult's level
 
@@ -26,4 +28,4 @@ Days 16 to 20 open with four or five minutes of return and repair: hand back the
 
 ## Safety
 
-Splash goggles for pouring. Spilled water is wiped at once. Wash hands after handling soil or sand. Keep sticks blunt and below faces. Tip soil into a lined bin, never a drain. Wind trials are run by you in section 2.3, not by children.
+Wear splash goggles from set-up through clean-up. Spilled water is wiped at once. Wash hands after handling soil or sand. Keep sticks blunt and below faces. Tip soil into a lined bin, never a drain. Wind trials are run by you in section 2.3, not by children.

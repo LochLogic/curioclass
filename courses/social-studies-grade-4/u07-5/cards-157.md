@@ -10,4 +10,4 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## ours
 
-Use your own draft, source notes and written feedback. Keep the draft with your revision. No completed model proposal is supplied.
+Use your own draft, source notes and written feedback. Show the action or limit you plan to change. Revise alone. Share with a chosen reader. Keep the draft with your revision.

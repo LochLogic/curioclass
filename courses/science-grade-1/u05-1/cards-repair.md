@@ -7,7 +7,7 @@ credit: ours
 ---
 # Repair cards, days 39 to 42
 
-Keep these in an envelope. Say "this is invented for practice" first. Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Each repair is one pair of pictures and one wrong sentence beside one right sentence. Children point to the picture where the light changed (error A) or where nothing else is lit (error B). The wrong sentence is a first idea, said as "someone might say", and nobody is the example of a mistake. Keys and wrong answers are in key-cards-repair.md (teacher only, never printed for children).
+Keep these in an envelope. Say "this is invented for practice" first. Plain black line drawings on white, thick lines, no shading, no brand names, diverse children, one big word under each picture. Each repair is one pair of pictures and one wrong sentence beside one right sentence. In the Warm-up all signal one or two fingers for the picture where the light changed (error A) or where nothing else is lit (error B). The wrong sentence is a first idea, said as "someone might say", and nobody is the example of a mistake. Keys and wrong answers are in key-cards-repair.md (teacher only, never printed for children).
 
 ## Error A (days 39 and 41)
 

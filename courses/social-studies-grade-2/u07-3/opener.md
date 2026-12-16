@@ -9,11 +9,13 @@ credit: ours
 
 ## What the section does
 
-Three days, 88 to 90, of 35 minutes. Day 88 teaches the step from a list of facts to a claim: one answer to the big question, two facts from named sources, and a "because" that links them. The model is Japan, using only the three facts taught on day 82 and one reason said aloud as thinking. Day 89 drafts the report (the map with its key, a fact and sticker in each of three boxes, and the claim card) and seven children take a turn of about 2.5 minutes at the shared device. Day 90 finishes the report, practices presenting it in pairs, and nine more take their turn. The other fourteen direct their first entry at their day 91 showing (7.4); for them it is practice, and a second short turn on day 92, before scoring, is the entry scored for item 4. Completed claim examples come off the wall on day 89; only the blank frame stays.
+Day 88 takes 36 minutes. Check reasons and limits in the Warm-up. Trace Japan's evidence to a supporting question, scanning every choice before pairs rehearse. Each child then writes alone. Check every river claim and its link to daily life.
 
 ## How the days run
 
-Day 88 has pairs and the rotating six. Days 89 and 90 run a digital rotation (one adult, one offline device, no account, no network, no upload): each child directs their own entry and checks it; nobody types. The teacher writes a short note card for each child after class on 89 and 90. No six are heard on 89 and 90; the paper mark and the draft are the evidence.
+Days 89 and 90 take 39 and 40 minutes and start the project that ends on day 91. Check every plan jot in Teach before drafting or revising. Remove the Japan model after each demonstration. The first four working minutes on day 89 are for source revision. Keep both versions. On day 90 return written draft feedback before revision. Each day includes sharing one feature and an individual paper exit.
+
+One adult runs one offline device. Reserve 17.5 minutes for seven children, then 22.5 for nine. Everyone prepares a display sheet. After day 90, write a short note for each child and prepare the other fourteen offline drafts from their exact words. They direct their first entries on day 91 and check their second entries on day 92. Record only the child's own contribution.
 
 ## The ideas, at an adult's level
 

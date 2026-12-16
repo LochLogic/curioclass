@@ -25,7 +25,7 @@ Invented for practice. Each row is a separate card.
 Source means where transferred energy comes from.
 Recipient means what receives that energy.
 Use solid arrows for matter and dashed arrows for energy.
-Each task uses a separate arrow or card, never a complete overlay.
+Work alone on each separate arrow or card. Check the label before sharing.
 
 ## Day 34
 

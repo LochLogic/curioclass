@@ -13,7 +13,9 @@ Two days, 20 and 21, of 30 minutes. Unit 3 asks: what makes a good leader? Day 2
 
 ## How the days run
 
-Day 20: hook (4), retrieval (5), words with pictures (3), worked example (6), sort and hear the six (8), exit (4). Day 21: reopen and repair (5), words (3), model questioning (7), co-write the supporting questions (4), pairs and hear the six (7), exit (4). Every child marks the exit card; the teacher hears the spoken part from one rotating six, and writes the question a pair asks in words beside its drawing.
+Day 20 uses Warm-up 7 (the hook, the retrieval and its repair), Teach 6, Together 4, On your own 6, Partners 3 and Exit ticket 4; day 21 uses Warm-up 5, Teach 7, Together 5, On your own 6, Partners 3 and Exit ticket 4. Open day 20 with the pictures, then retrieve Kit's story. In Together scan every team placement and action card before retrying a mismatch. On day 21 compare the neighbor's note with the four pictures. Scan all matching fingers before recording the board questions. Each child draws from a personal record before partners compare. Give everyone the clock question before showing the ticket choices.
+
+Read every prompt aloud. Use one common repair in the Warm-up if more than a third missed it. Meet other needs in short groups during On your own. During Partners sample three pairs for 30 seconds each using the record sheet rotation. Every child answers every exit prompt independently. Hold each display steady while you scan by row. Note uncertainty separately and never infer unheard words. Give everyone their results privately.
 
 ## The ideas, at an adult's level
 

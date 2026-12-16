@@ -5,14 +5,19 @@ unit: 2.7
 version: draft, not yet taught
 credit: ours
 ---
-# Sentence cards (day 60)
+# Invented finds
 
-Five printed cards for each pair, about invented finds, and the pair's phrase strips. Part A: pairs sort cards 1 to 4 into **whole sentence** and **not yet a whole sentence**. Part B: pairs lay the strips Dev, found a shell and on the beach in that order, ring the strip that can move to the front and read the new order aloud. Part C: card 5 has two brackets drawn over its two parts; pairs ring the joining word.
+Sort 1 to 4. Which are whole sentences?
 
-1. Dev found a bone. (whole)
-2. On the beach, (not yet)
-3. and her friend drew a line (not yet)
-4. Mina held a brush. (whole)
-5. Wren sorted shells, and her friend drew a line. (two parts, joined by the word and)
+1. Dev found a bone.
+2. On the beach,
+3. and her friend drew a line
+4. Mina held a brush.
 
-Say aloud that the finds are made up.
+Move a strip. Keep the meaning.
+
+Dev | found a shell | on the beach
+
+Ring the joining word.
+
+5. Wren sorted shells, and her friend drew a line.

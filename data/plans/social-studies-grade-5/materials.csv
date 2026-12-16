@@ -107,9 +107,9 @@ section 4.2 held exits,47,47 48 49 50 51,individual folder,student,Current held 
 section 4.3 source labels,52,52 53 54 55,individual folder,student,"courses/social-studies-grade-5/u04-3/recording.md; blank labels and arrows, never completed answers."
 section 4.3 teaching sources,52,52 53 54 55,"teacher folder, held pieces sealed separately",room,courses/social-studies-grade-5/u04-3/teaching-sources.md; print only that day's selection; paraphrases credited by source id.
 section 4.3 held exits,52,52 53 54 55,individual folder,student,"courses/social-studies-grade-5/u04-3/held-exits.md; use the current stimulus once. On 52, 54 and 55 the half slip carries only the first question. The remaining questions go in the covered student-page Exit box."
-section 4.4 source labels,56,56 57,individual folder,student,"u04-4/recording.md; blank labels and arrows, never completed answers."
-section 4.4 teaching sources,56,56 57,"teacher folder, held pieces sealed separately",room,u04-4/teaching-sources.md; print only that day's selection; paraphrases credited by source id.
-section 4.4 held exits,56,56 57,individual folder,student,"u04-4/held-exits.md; print only current form, half slip; 54c covered Exit box."
+section 4.4 source labels,56,56 57,individual folder,student,"courses/social-studies-grade-5/u04-4/recording.md; blank labels and arrows, never completed answers."
+section 4.4 teaching sources,56,56 57,"teacher folder, held pieces sealed separately",room,courses/social-studies-grade-5/u04-4/teaching-sources.md; print only that day's selection; paraphrases credited by source id.
+section 4.4 held exits,56,56 57,individual folder,student,courses/social-studies-grade-5/u04-4/held-exits.md; check only the current form against the half-sheet master. Print once.
 unit 4 counters and supply labels,45,45 54,"teacher folder, held pieces sealed separately",pair,"courses/social-studies-grade-5/u04-1/finance-practice.md; tokens stand for invented exchanges, never home finances."
 teaching maps,47,47 48,"teacher folder, held pieces sealed separately",room,"courses/social-studies-grade-5/u04-2/teaching-map-47.svg and teaching-map-48.svg; geographically separate pairs. One shared teaching map, not an extra student side."
 exit map 47,47,47,individual folder,student,"courses/social-studies-grade-5/u04-2/exit-map-47.svg; embedded on Side 2 in the covered Exit box, first revealed during the independent exit. No location key."
@@ -117,8 +117,8 @@ exit map 48,48,48,individual folder,student,"courses/social-studies-grade-5/u04-
 unit 4 rulers,47,47 48 58,individual folder,student,Map scale retained at matched print size; no distance score on approximate placements.
 end-of-unit packet,58,58,individual folder,student,"u04-4/assessment-print.html is the two-side 348-word master, with assessment-map.svg. assessment.md holds matching data stems. Teacher directions and key separate."
 teacher-only unit 4 answer key,44,44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59,"teacher folder, held pieces sealed separately",room,courses/social-studies-grade-5/u04-1/teacher-key.md; never displayed with held forms.
-unit 4 retry forms,59,59,individual folder,student,"u04-4/retry.md; print one assigned branch only, not all eight."
-unit 5 readiness form,59,59,individual folder,student,u04-4/next-readiness.md; last ten minutes only; hand to 61.
+unit 4 retry forms,59,59,individual folder,student,"courses/social-studies-grade-5/u04-4/retry.md; print one assigned branch only, not all eight."
+unit 5 readiness form,59,59,individual folder,student,courses/social-studies-grade-5/u04-4/next-readiness.md; last ten minutes only; hand to 61.
 day 44 practice notes,44,44 45 46,individual folder,student,"courses/social-studies-grade-5/u04-1/practice-44.md; collect all paper and return within existing priority slot. Student page includes source labels and supporting-question response; use current item-row keys. Includes covered s04-X44b, answered only during the exit."
 day 45 practice notes,45,45 46,individual folder,student,"courses/social-studies-grade-5/u04-1/practice-45.md; collect all paper and return within existing priority slot. Includes covered s04-X45b, answered only during the exit."
 day 46 practice notes,46,46 47,individual folder,student,courses/social-studies-grade-5/u04-1/practice-46.md; collect all paper and return within existing priority slot.
@@ -130,9 +130,9 @@ day 51 practice notes,51,51 52,individual folder,student,courses/social-studies-
 day 52 practice notes,52,52 53,individual folder,student,courses/social-studies-grade-5/u04-3/practice-52.md; collect all paper and return within existing priority slot.
 day 53 practice notes,53,53 54,individual folder,student,courses/social-studies-grade-5/u04-3/practice-53.md; collect all paper and return within existing priority slot.
 day 54 practice notes,54,54 55,individual folder,student,courses/social-studies-grade-5/u04-3/practice-54.md; collect all paper and return within existing priority slot.
-day 55 practice notes,55,55,individual folder,student,courses/social-studies-grade-5/u04-3/practice-55.md; collect all paper and return within existing priority slot.
-day 56 practice notes,56,56,individual folder,student,u04-4/practice-56.md; collect all paper and return within existing priority slot.
-day 57 practice notes,57,57,individual folder,student,u04-4/practice-57.md; collect all paper and return within existing priority slot.
+day 55 practice notes,55,55 56,individual folder,student,courses/social-studies-grade-5/u04-3/practice-55.md; collect all paper and return within existing priority slot.
+day 56 practice notes,56,56 57,individual folder,student,courses/social-studies-grade-5/u04-4/practice-56.md; collect all paper and return within existing priority slot.
+day 57 practice notes,57,57 59,individual folder,student,courses/social-studies-grade-5/u04-4/practice-57.md; collect all paper and return within existing priority slot.
 day 54 finance recheck,54,54 55,individual folder,student,"courses/social-studies-grade-5/u04-3/recheck-54.md; two minutes inside Return and repair, returned 55."
 day 44 half-sheet exit,44,44,teacher folder until independent exit,student,"courses/social-studies-grade-5/u04-1/exit-44.html; first judged paper item only, two tickets per sheet. The second exact stem is in the covered student-page Exit box, revealed in the same independent exit slot."
 day 45 half-sheet exit,45,45,teacher folder until independent exit,student,"courses/social-studies-grade-5/u04-1/exit-45.html; first judged paper item only, two tickets per sheet. The second exact stem is in the covered student-page Exit box, revealed in the same independent exit slot."
@@ -146,8 +146,8 @@ day 52 half-sheet exit,52,52,teacher folder until independent exit,student,cours
 day 53 half-sheet exit,53,53,teacher folder until independent exit,student,"courses/social-studies-grade-5/u04-3/exit-53.html; exact CSV stems and held stimulus, two tickets per sheet. Day 54c remains on covered student Exit box."
 day 54 half-sheet exit,54,54,teacher folder until independent exit,student,courses/social-studies-grade-5/u04-3/exit-54.html; copy only the stimulus and first item on each half slip. Mask the second item before copying. Use the covered Side 2 Exit box for the rest.
 day 55 half-sheet exit,55,55,teacher folder until independent exit,student,courses/social-studies-grade-5/u04-3/exit-55.html; copy only the stimulus and first item on each half slip. Mask the second item before copying. Use the covered Side 2 Exit box for the rest.
-day 56 half-sheet exit,56,56,teacher folder until independent exit,student,"u04-4/exit-56.html; exact CSV stems and held stimulus, two tickets per sheet. Day 54c remains on covered student Exit box."
-day 57 half-sheet exit,57,57,teacher folder until independent exit,student,"u04-4/exit-57.html; exact CSV stems and held stimulus, two tickets per sheet. Day 54c remains on covered student Exit box."
+day 56 half-sheet exit,56,56,teacher folder until independent exit,student,courses/social-studies-grade-5/u04-4/exit-56.html; mask the second question and its lines before copying. Print Pair E56 and s04-X56a only. Give s04-X56b only on Side 2.
+day 57 half-sheet exit,57,57,teacher folder until independent exit,student,courses/social-studies-grade-5/u04-4/exit-57.html; copy one half slip per child with the exact stems and pair.
 optional public-rule alternative,46,46,individual folder,student,courses/social-studies-grade-5/u04-1/parallel-evidence.md Records U/V panels only; task from current s04-P46-alt row. No shared comparison question before exit; separate maker/action annotation. Historical components not sampled stay not yet seen. Return on 47.
 section 4.1 Exit box covers,44,44 45,teacher folder,student,Opaque paper covers the student-page Exit box until the independent exit. Use spare sheets from unit 4 pencils and paper.
 day 47 fresh repair cards,47,47 48,teacher folder until assigned; individual folder after feedback,student,Print only one assigned F47 stem; models are teacher-read. Return in existing next-day ten-minute batch.
@@ -156,3 +156,70 @@ day 49 fresh repair cards,49,49 50,teacher folder until assigned; individual fol
 day 50 fresh repair cards,50,50 51,teacher folder until assigned; individual folder after feedback,student,Print only one assigned F50 stem; models are teacher-read. Return in existing next-day ten-minute batch.
 day 51 fresh repair cards,51,51 52,teacher folder until assigned; individual folder after feedback,student,Print only one assigned F51 stem; models are teacher-read. Return in existing next-day ten-minute batch.
 section 4.3 Exit box cover,52,52 54 55,teacher folder,student,Opaque paper over the entire student-page Exit box until the slip is given. Cover both prompts on day 54.
+day 56 Exit box cover,56,56,individual folder,student,Opaque paper from unit 4 pencils and paper covers the entire Side 2 Exit box until the half slip arrives.
+U5 Liberty,60,60,source folder,student,courses/social-studies-grade-5/u05-1/liberty.md. Teaching only. Keep blank copies for later use.
+U5 Recall labels,60,60,source folder,student,courses/social-studies-grade-5/u05-1/recall-labels.md. Teaching only. Keep blank copies for later use.
+U5 Question board,60,60 61 62 63 64 65 66 67 68 69 70 71 72,source folder,student,courses/social-studies-grade-5/u05-1/question-board.md. Teaching only. Keep blank copies for later use.
+U5 Source folder,60,60 61 62 63 64 65 66 67 68 69 70 71 72,source folder,student,courses/social-studies-grade-5/u05-1/source-folder.md. Teaching only. Keep blank copies for later use.
+U5 Statehood,61,61,source folder,student,courses/social-studies-grade-5/u05-1/statehood.md. Teaching only. Keep blank copies for later use.
+U5 Convention cards,61,61,source folder,student,courses/social-studies-grade-5/u05-1/convention-cards.md. Teaching only. Keep blank copies for later use.
+U5 July positions,62,62,source folder,student,courses/social-studies-grade-5/u05-1/july-positions.md. Teaching only. Keep blank copies for later use.
+U5 Influence arrows,62,62,source folder,student,courses/social-studies-grade-5/u05-1/influence-arrows.md. Teaching only. Keep blank copies for later use.
+U5 Provision strips,63,63 72,source folder,student,courses/social-studies-grade-5/u05-2/provision-strips.md. Teaching only. Keep blank copies for later use.
+U5 Power strips,64,64,source folder,student,courses/social-studies-grade-5/u05-2/power-strips.md. Teaching only. Keep blank copies for later use.
+U5 Branch diagram,64,64 65 66 67 68 69 70,source folder,student,courses/social-studies-grade-5/u05-2/branch-diagram.md. Teaching only. Keep blank copies for later use.
+U5 Checks,65,65,source folder,student,courses/social-studies-grade-5/u05-2/checks.md. Teaching only. Keep blank copies for later use.
+U5 Service cards,66,66,source folder,student,courses/social-studies-grade-5/u05-2/service-cards.md. Teaching only. Keep blank copies for later use.
+U5 Onondaga Nation,66,66,source folder,student,courses/social-studies-grade-5/u05-2/onondaga-nation.md. Teaching only. Keep blank copies for later use.
+U5 Legal notes,67,67,source folder,student,courses/social-studies-grade-5/u05-3/legal-notes.md. Teaching only. Keep blank copies for later use.
+U5 Article V strip,68,68,source folder,student,courses/social-studies-grade-5/u05-3/article-v-strip.md. Teaching only. Keep blank copies for later use.
+U5 Rights chart,69,69,source folder,student,courses/social-studies-grade-5/u05-3/rights-chart.md. Teaching only. Keep blank copies for later use.
+U5 Requests,70,70 72,source folder,student,courses/social-studies-grade-5/u05-3/requests.md. Teaching only. Keep blank copies for later use.
+U5 Claim sheet,70,70 71,source folder,student,courses/social-studies-grade-5/u05-3/claim-sheet.md. Teaching only. Keep blank copies for later use.
+U5 Audience clues,71,71,source folder,student,courses/social-studies-grade-5/u05-4/audience-clues.md. Teaching only. Keep blank copies for later use.
+U5 Claim banner,72,72,source folder,student,courses/social-studies-grade-5/u05-4/claim-banner.md. Teaching only. Keep blank copies for later use.
+U5 Earlier years,72,72,source folder,student,courses/social-studies-grade-5/u05-4/earlier-years.md. Teaching only. Keep blank copies for later use.
+repair 61,61,61,source folder,student,courses/social-studies-grade-5/u05-1/repair-61.md. One priority only.
+repair 62,62,62,source folder,student,courses/social-studies-grade-5/u05-1/repair-62.md. One priority only.
+repair 63,63,63,source folder,student,courses/social-studies-grade-5/u05-2/repair-63.md. One priority only.
+repair 64,64,64,source folder,student,courses/social-studies-grade-5/u05-2/repair-64.md. One priority only.
+repair 65,65,65,source folder,student,courses/social-studies-grade-5/u05-2/repair-65.md. One priority only.
+repair 66,66,66,source folder,student,courses/social-studies-grade-5/u05-2/repair-66.md. One priority only.
+repair 67,67,67,source folder,student,courses/social-studies-grade-5/u05-3/repair-67.md. One priority only.
+repair 68,68,68,source folder,student,courses/social-studies-grade-5/u05-3/repair-68.md. One priority only.
+repair 69,69,69,source folder,student,courses/social-studies-grade-5/u05-3/repair-69.md. One priority only.
+repair 70,70,70,source folder,student,courses/social-studies-grade-5/u05-3/repair-70.md. One priority only.
+repair 71,71,71,source folder,student,courses/social-studies-grade-5/u05-4/repair-71.md. One priority only.
+repair 72,72,72,source folder,student,courses/social-studies-grade-5/u05-4/repair-72.md. One priority only.
+X60,60,60,sealed envelope,student,courses/social-studies-grade-5/u05-1/x60.md. Give with matching exit prompt only.
+X61,61,61,sealed envelope,student,courses/social-studies-grade-5/u05-1/x61.md. Give with matching exit prompt only.
+X62,62,62,sealed envelope,student,courses/social-studies-grade-5/u05-1/x62.md. Give with matching exit prompt only.
+X63,63,63,sealed envelope,student,courses/social-studies-grade-5/u05-2/x63.md. Give with matching exit prompt only.
+X64,64,64,sealed envelope,student,courses/social-studies-grade-5/u05-2/x64.md. Give with matching exit prompt only.
+X65,65,65,sealed envelope,student,courses/social-studies-grade-5/u05-2/x65.md. Give with matching exit prompt only.
+X66,66,66,sealed envelope,student,courses/social-studies-grade-5/u05-2/x66.md. Give with matching exit prompt only.
+X67,67,67,sealed envelope,student,courses/social-studies-grade-5/u05-3/x67.md. Give with matching exit prompt only.
+X68,68,68,sealed envelope,student,courses/social-studies-grade-5/u05-3/x68.md. Give with matching exit prompt only.
+X69,69,69,sealed envelope,student,courses/social-studies-grade-5/u05-3/x69.md. Give with matching exit prompt only.
+X70,70,70,sealed envelope,student,courses/social-studies-grade-5/u05-3/x70.md. Give with matching exit prompt only.
+X71,71,71,sealed envelope,student,courses/social-studies-grade-5/u05-4/x71.md. Give with matching exit prompt only.
+X72,72,72,sealed envelope,student,courses/social-studies-grade-5/u05-4/x72.md. Give with matching exit prompt only.
+X72T,72,72,sealed envelope,student,courses/social-studies-grade-5/u05-4/x72t.md. Give with matching exit prompt only.
+packet 73,73,73,sealed envelope,student,courses/social-studies-grade-5/u05-4/packet-73.md. Student page supplies the only prompts.
+packet 74,74,74,sealed envelope,student,courses/social-studies-grade-5/u05-4/packet-74.md. Student page supplies the only prompts.
+U5 teacher key,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,private teacher folder,room,courses/social-studies-grade-5/u05-1/key-teacher.md. Adult only. Release selections only on the named day.
+U5 record,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,private teacher folder,room,courses/social-studies-grade-5/u05-1/record.md. Adult only. Release selections only on the named day.
+U5 assessment record,73,73 74 75,private teacher folder,room,courses/social-studies-grade-5/u05-1/assessment-record.md. Adult only. Release selections only on the named day.
+U5 adult readings,60,60 61 62 63 64 65 66 67 68 69 70 71,private teacher folder,room,courses/social-studies-grade-5/u05-1/adult-readings.md. Adult only. Release selections only on the named day.
+U5 adult wilson,62,62,private teacher folder,room,courses/social-studies-grade-5/u05-1/adult-wilson.md. Adult only. Release selections only on the named day.
+U5 adult hall,70,70,private teacher folder,room,courses/social-studies-grade-5/u05-3/adult-hall.md. Adult only. Release selections only on the named day.
+U5 adult held,71,71 72 74,private teacher folder,room,courses/social-studies-grade-5/u05-4/adult-held.md. Adult only. Release selections only on the named day.
+U5 readiness,60,60 61 63,private teacher folder,room,courses/social-studies-grade-5/u05-1/readiness.md. Adult only. Release selections only on the named day.
+U5 paper and pencils,60,60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75,source folder,student,"Allow extra lined space, cut strips before class. Keep all work private."
+U5 rulers,72,72 75,source folder,student,Use with equal intervals.
+U5 exit slips,60,60 61 62 63 64 65 66 67 68 69 70 71 72,source folder,student,Half slip each day. Use source sheets as response space where supplied. Release the second prompt on day 72 only with the timeline.
+U5 returned work,60,60 61 62 63 64 65 66 67 68 69 70 71 72 75,private folder,student,Collect responses individually. Return with a private cue on the named handback day. Keep assessments until 75.
+U5 private move,75,75,source folder,student,courses/social-studies-grade-5/u05-4/private-move.md. Cut one assigned strip for each retry. Use blank timeline for handoff.
+U5 retry,75,75,source folder,student,"Choose one assigned strip across courses/social-studies-grade-5/u05-4/retry.md, retry-b.md and retry-c.md. Cut before distribution. Each student sees only one."
+U5 blank time,75,75,source folder,student,courses/social-studies-grade-5/u05-4/blank-time.md. Cut one assigned strip for each retry. Use blank timeline for handoff.
+U5 family note,60,60,home,student,courses/social-studies-grade-5/u05-1/family.md. Send home at the opening of unit 5.

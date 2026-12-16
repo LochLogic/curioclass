@@ -24,6 +24,8 @@ Complete the cup trial table, keeping unreadable trials visible.
 | 6 | faster | F3 |  |  |
 |  | repeat |  |  |  |
 
+Check your rows alone. Keep the date, source and units visible.
+
 Ruler step: one centimeter. Record the nearest whole centimeter.
 Write less than one centimeter when needed.
 Keep unreadable entries; repeat once and keep both.

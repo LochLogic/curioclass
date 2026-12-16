@@ -7,7 +7,7 @@ credit: ours
 ---
 # Who-does-what cards (day 7)
 
-Six cards from the three stories of the day, set onto three mats by pairs. Fifteen pairs work at once; the teacher visits five pairs. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
+Six cards from the three stories of the day, one set per child. Keep the fits below on the teacher copy. Scan each raised card for guide and helper, returning to the source after a mismatch. Each child sorts alone and draws a contribution before comparing in pairs. Plain black line drawing on white, thick lines, no shading, no printed words except where a card names one.
 
 ## The three mats
 

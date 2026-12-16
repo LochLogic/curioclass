@@ -138,7 +138,9 @@ def grade(course):
     """The course's grade as a number (K is 0), read from data/plans/frames.csv; None for a course with no frame row."""
     cm = plan.course_meta(course)
     if cm:
-        return 0 if cm[1] == 'K' else int(cm[1])
+        # a banded course (k-2, 3-5, 9-12) counts as its youngest grade, so the young-reader caps still hold
+        low = cm[1].split('-')[0]
+        return 0 if low.upper() == 'K' else int(low)
     m = re.search(r'(\d+)$', course)
     return int(m[1]) if m else None
 
@@ -151,6 +153,8 @@ def course_name(course):
         subj, _, g = course.rpartition('-')
     subj = {'ela': 'English language arts',
             'social-studies': 'social studies'}.get(subj, subj)
+    if '-' in g:
+        return 'grades %s %s' % (g.upper(), subj)
     return ('kindergarten %s' % subj) if g == 'K' else 'grade %s %s' % (g, subj)
 
 
@@ -451,11 +455,12 @@ def check_day(d, items, days):
         got = [b[0] for b in d['blocks']]
         if got != want:
             f.append('%s: the parts run %s min; days.csv check_min says %s' % (lab, got, want))
-    import dayshape   # the day shape (LESSON-DAY.md, "The day shape"); fails only in a course in dayshape.BINDING
+    import dayshape   # the day's engines (docs/courses/ENGINES.md); fails only in a course in dayshape.BINDING
     if h.get('course') in dayshape.BINDING:
         meta = dayshape.frames().get(h['course'], {})
-        f += ['%s: shape: %s' % (lab, x) for x in dayshape.check(d['blocks'], hi, row.get('kind', ''),
-                                                                 dayshape.band_of(meta.get('grade', '')))]
+        f += ['%s: shape: %s' % (lab, x) for x in dayshape.gate_findings(
+            meta, d['blocks'], row.get('kind', ''), h.get('engine', ''), h.get('blocks', ''),
+            bool(h.get('run') or h.get('continues')))]
     f += branch_notes(d, lab)
     # Tomorrow: the next day by number, in any section folder of the course, must carry the hand-off ("day N" in it)
     nxt = int(h.get('day', 0) or 0) + 1
@@ -2071,6 +2076,13 @@ def half_slip(h):
     return h.get('exit', '').strip().lower() == 'half'
 
 
+def master_slip(h):
+    """A header `exit: master`: each child's exit is one slip matched to their need, cut from the cutting masters
+    the print line names (a feedback-and-retry day, social studies 5 day 75), so no day slip prints and no slip
+    holding every exit is fitted."""
+    return h.get('exit', '').strip().lower() == 'master'
+
+
 SLIP_W, SLIP_H = 3.504, 4.75   # inches: a slip is 48% of the 7.3 in page and 4.75 in tall (CSS .slip), two rows a page
 SLIP_HALF_W = 7.154            # a half-sheet slip (header `exit: half`) is 98% of the page wide, two to a page
 
@@ -2082,7 +2094,7 @@ def slip_fits(d, course, items, band=True):
     h = d['head']
     byid = {i['item_id']: i for i in items}
     ex = [i for i in items if i['day'] == h.get('day') and i['check'] == 'exit' and i.get('path', '') in ('', 'paper')]
-    if not ex or not CHROME.exists():
+    if not ex or not CHROME.exists() or master_slip(h):
         return None
     refs = {r for r in REF.findall(d['teacher'] + d['student']) + STEPS.findall(d['teacher']) if r in byid}
     credits = sorted({byid[r]['source'] for r in refs if byid[r].get('source')})
@@ -2337,7 +2349,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
             encoding='utf-8')
     # exit ticket, four to a sheet: the paper path only
     ex = [i for i in mine if i['check'] == 'exit' and i.get('path', '') in ('', 'paper')]
-    if ex and row['kind'] != 'Check':
+    if ex and row['kind'] != 'Check' and not master_slip(h):
         one = slip_html(h, ex, foot)
         put(out / (name + '-exit.html'), page(title + ': exit tickets', one * (2 if half_slip(h) else 4), 'student'),
             encoding='utf-8')
@@ -3186,6 +3198,8 @@ def check_piece(p, items):
         # section's pieces are finished (social studies probe, 2026-11-15); build prints English only until then
         for lang in ('English', 'Spanish'):
             sec = section(p['body'], lang)
+            if sec is None and lang == 'Spanish':
+                sec = section(p['body'], 'Español')   # the note's own name for its Spanish half (14 notes use it)
             if sec is None and lang == 'Spanish' and h.get('spanish') == 'later':
                 continue
             if sec is None:

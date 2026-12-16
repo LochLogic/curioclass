@@ -7,10 +7,10 @@ credit: ours
 ---
 # What it costs to make shoes
 
-Pair ______________________
+Name ______________________
 
 | Materials | Equipment | Workers |
 |---|---|---|
 | ______ | ______ | ______ |
 
-Draw or write one in each box.
+Work alone. Draw or write one in each box.

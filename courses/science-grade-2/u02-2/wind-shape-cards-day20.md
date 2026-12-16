@@ -12,6 +12,8 @@ Print "invented for practice" under each card. No people in any picture.
 
 ## Four shapes
 
+Only show 1 and 3 before the exit. Keep 2 and 4 covered. Check every predicted route before building. Each child draws both builds independently.
+
 1. A flat card wall facing the wind.
 2. A card wall bent into a curve, with its middle toward the wind.
 3. A single row of sticks in a line.
@@ -27,4 +29,4 @@ Print "invented for practice" under each card. No people in any picture.
 
 **Say (teacher):** "These trays start equal. What would you change to compare two windbreaks fairly: the fan place or the windbreak?"
 
-**Key (teacher):** The windbreak. The fan place stays the same.
+**Key (teacher):** The windbreak. Keep the ground, moisture, fan place and duration equal. Measure retreat.

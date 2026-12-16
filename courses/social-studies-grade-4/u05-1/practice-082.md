@@ -7,14 +7,32 @@ credit: All ours.
 ---
 # Day 82 practice
 
-1. [[s05-P82-1]]
+Use the student page for sources, diagrams and answer spaces.
 
-__________________________________________________
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P82-R]]
 
-2. [[s05-P82-2]]
+**Teach.** Follow the reading and directions.
 
-__________________________________________________
+**Together.** Show each mark before moving on.
 
-__________________________________________________
+[[s05-P82-1]]
+
+**On your own.** Use only your assigned retry. Finish the remaining work alone.
+
+[[s05-F82-1]]
+
+[[s05-F82-2]]
+
+[[s05-F82-3]]
+
+[[s05-P82-2]]
+
+[[s05-P82-3]]
+
+[[s05-P82-4]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.

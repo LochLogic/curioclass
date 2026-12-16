@@ -11,6 +11,10 @@ Teacher use only. Keep this page away from student sheets.
 
 Before class, read each answer beside its printed stimulus. Use one component scale: shown, shown with help, not yet seen.
 
+**Together.** Scan the road evidence on every page. Check line types in the key before a retry.
+
+**Exit ticket.** Give each child the Seattle views and a half slip. Collect all choices and reasons with the maps.
+
 <!-- keys: built from items.csv and wrongs.csv by scripts/keypages.py; change the item row, not this block -->
 
 ## Day 8

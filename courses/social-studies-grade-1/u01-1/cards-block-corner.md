@@ -33,4 +33,4 @@ Hold each one low with small hands. These are supporting questions: smaller ques
 
 ## Partners
 
-Partners tell each other one more smaller question for the block corner. Fifteen pairs talk at once; the teacher listens to three pairs. Any question that helps meets the aim; a statement is not yet a question (error A) and is answered with "Can you ask that as a question?". The teacher writes two of the questions heard on cards for the question board.
+During Together, check the big strip against two smaller cards with one or two fingers. Revisit whole and detail after a mismatch. After independent work, partners compare mural clues and tell each other one more smaller question for the block corner. Fifteen pairs talk at once; the teacher listens to three pairs. Any question that helps meets the aim; a statement is not yet a question (error A) and is answered with "Can you ask that as a question?". The teacher writes two of the questions heard on cards for the question board.

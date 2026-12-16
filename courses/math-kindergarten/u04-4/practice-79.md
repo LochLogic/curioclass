@@ -5,6 +5,7 @@ unit: 4.4
 stretch: 4
 version: draft, not yet taught
 credit: All ours.
+teacher_note: Together. Check every model. Use the first two On your own minutes to check individual work, then clear all examples.
 ---
 # Day 79 practice
 

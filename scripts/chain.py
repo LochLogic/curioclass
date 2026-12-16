@@ -615,10 +615,22 @@ def regreen(node, dry=False):
         return False, 'not a course node'
     if not r or (r.get('result') or 'pass') != 'pass':
         return False, 'no passing read to carry: it needs a full read'
-    if stamp.state(node) != 'changed':
-        return False, 'nothing to re-green (%s)' % stamp.state(node)
     fs, hs = r['files'].split('; '), r['hashes'].split('; ')
     now = stamp.files_of(node)
+    if sorted(f.split('#')[0] for f in fs) == sorted(f.split('#')[0] for f in now):   # an old stamp's file order
+        order = {f.split('#')[0]: i for i, f in enumerate(now)}
+        fs, hs = map(list, zip(*sorted(zip(fs, hs), key=lambda x: order[x[0].split('#')[0]]))) if fs else (fs, hs)
+    if stamp.state(node) == 'held' and fs != now and [f.split('#')[0] for f in fs] == [f.split('#')[0] for f in now]:
+        # held under an older spelling (a days.csv stamped with fewer lower columns left out): the text read is the
+        # text now, so the new spelling covers a part of what was read. Re-spell it, so a lower layer's later columns
+        # leave the scope green (2026-12-15).
+        if not dry:
+            stamp.add(node, r['report'], 'mechanical re-green (chain.py)', files=now, result='pass', kind='mechanical',
+                      trust=r.get('trust') or '')
+            reset()
+        return True, 're-spelled: %s' % '; '.join(f for f in now if f not in fs)
+    if stamp.state(node) != 'changed':
+        return False, 'nothing to re-green (%s)' % stamp.state(node)
     if [f.split('#')[0] for f in fs] != [f.split('#')[0] for f in now]:
         return False, 'its files changed (a piece added or removed): it needs a read'
     why = []
@@ -912,8 +924,18 @@ def lock(base, head='HEAD'):
             for path, n, anc in touched:
                 stop = next((a for a in reversed(anc) if not green(a)), None)
                 if stop:
-                    bad.append((path, n, stop))
-        return bad, len(touched)
+                    bad.append((path, n, stop, anc))
+        if bad and head == 'HEAD':
+            # A layer above that this same change turns green with its own final read holds for the layers below it
+            # (Lemay, 2026-12-15: a new section cannot pass the plan check without its days' items, so section and
+            # days land together once both are read). The trust step checks who filed those final reads.
+            base_green = {a for *_, anc in bad for a in anc}
+            with at_root(t):
+                base_green = {a for a in base_green if green(a)}
+            reset()
+            filed = _filed_final(base, head)
+            bad = [b for b in bad if not all(green(a) and (a in base_green or a in filed) for a in b[3])]
+        return [b[:3] for b in bad], len(touched)
     finally:
         _git('worktree', 'remove', '--force', t)
 
@@ -945,6 +967,13 @@ def _rows_at(rev):
                 v = next(csv.reader([ln]))
                 out.append(((rel, i), dict(zip(head, v + [''] * (len(head) - len(v))))))
     return out
+
+
+def _filed_final(base, head='HEAD'):
+    """The nodes a change gives a new passing final read (stamp rows at head that the base lacks)."""
+    was = {_row_key(r) for _, r in _rows_at(base)}
+    return {r['node'] for _, r in _rows_at(head)
+            if _row_key(r) not in was and stamp.is_final(r) and (r.get('result') or 'pass') == 'pass'}
 
 
 def _row_key(r):
@@ -1341,7 +1370,7 @@ def self_test():
             pn = prog_node('demo-k-2')
             assert pn == 'prog:arts-and-music:K-2:mu', pn
             assert stamp.files_of(pn) == ['data/progressions/arts.csv#grade=K|1|2&strand=mu']
-            assert stamp.files_of('ss:demo-k-2')[1] == 'data/plans/demo-k-2/days.csv#-shows'
+            assert stamp.files_of('ss:demo-k-2')[1] == stamp.days_spec('demo-k-2')
             assert stamp.files_of('section:demo-k-2:1.1') == ['docs/courses/demo-k-2/u01-1.md',
                                                                'courses/demo-k-2/u01-1/card.md']
             assert parent_of('day:demo-k-2:1') == 'section:demo-k-2:1.1' and parent_of('day:demo-k-2:3') == 'ss:demo-k-2'
@@ -1382,9 +1411,22 @@ def self_test():
             assert stamp.state('ss:demo-k-2') == 'changed' and regreen('ss:demo-k-2')[0]
             reset()
             assert green('ss:demo-k-2') and latest_anchor('ss:demo-k-2') == a0 and green('day:demo-k-2:1')
-            assert stamp.latest()['ss:demo-k-2']['files'].endswith('days.csv#-shows')
+            assert stamp.latest()['ss:demo-k-2']['files'].endswith(stamp.days_spec('demo-k-2'))
             dcsv.write_text(keep_days, encoding='utf-8')
             subprocess.run(g + ['commit', '-qam', 'unshows'], check=True)
+            reset()
+            # a scope held under the old spelling (only shows left out) is re-spelled with no read; then a unit's data
+            # job adding written-day columns leaves it green (2026-12-15)
+            stamp.add('ss:demo-k-2', 'docs/reviews/r.md', 'tester', kind='mechanical', trust='final',
+                      files=[old_fs[0], 'data/plans/demo-k-2/days.csv#-shows'])
+            reset()
+            assert stamp.state('ss:demo-k-2') == 'held' and regreen('ss:demo-k-2')[0]
+            reset()
+            assert stamp.latest()['ss:demo-k-2']['files'].endswith(stamp.days_spec('demo-k-2'))
+            dcsv.write_text(keep_days.replace('day,stretch,unit', 'day,stretch,unit,opens_min', 1), encoding='utf-8')
+            reset()
+            assert green('ss:demo-k-2')
+            dcsv.write_text(keep_days, encoding='utf-8')
             reset()
             # a va row changes: the music slice does not move
             (R / 'data' / 'progressions' / 'arts.csv').write_text(

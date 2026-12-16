@@ -8,20 +8,20 @@ credit: ours
 
 # Weather symbol cards (day 98)
 
-Each card says "invented for practice" in small letters at the bottom. Plain line drawings, no brands, no names of real children. Used only by children who missed the retrieval. Match each symbol to its label. Use them while the helper pair reads the weather.
+Invented for practice. Use with the earlier weather row. Match each symbol to its label. Use them while the helper pair reads the weather.
 
 ## The symbols
 
-1. A yellow circle with short lines around it. Label: sunny.
-2. A gray cloud. Label: cloudy.
-3. A cloud with slanted lines under it. Label: rain.
-4. A cloud with small stars under it. Label: snow.
-5. An arrow with a curly tail. Label: wind.
-6. A thermometer with a bulb at the bottom. Label: temperature.
+1. A yellow circle with short lines around it.
+2. A gray cloud.
+3. A cloud with slanted lines under it.
+4. A cloud with small stars under it.
+5. An arrow with a curly tail.
+6. A thermometer with a bulb at the bottom.
 
 ## The labels to match
 
-Sunny. Cloudy. Rain. Snow. Wind. Temperature.
+Snow. Temperature. Sunny. Wind. Rain. Cloudy.
 
 ## The reading box
 

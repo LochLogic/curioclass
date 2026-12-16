@@ -13,9 +13,9 @@ Four picture pages for days 48 and 49, drawn new by us from two community pages.
 
 Our drawing of a person at a stove turning potato pancakes in a pan, a menorah on a shelf behind. Read: "This page is from Reform Judaism, a Jewish community's own page about Hanukkah. Hanukkah is celebrated with candles, food, family and friends. The page says one food is latkes, potato pancakes fried in oil. Some families make latkes for Hanukkah. Other families have other foods."
 
-## Page 2 (day 48): rice-cake pounding (actors: the drummers)
+## Page 2 (day 48): rice-cake pounding (actors: the people pounding rice)
 
-Our drawing of two people pounding a large tub of rice with big wooden mallets while others watch. Read: "This page is from the Japanese American National Museum's blog. It tells about one festival, held on January 8, 2023, for the new year. The festival had a performance of rice-cake pounding. This is one festival at one museum, not every family's new year. The page does not say why the rice is pounded."
+Our drawing of two people pounding a large tub of rice with big wooden mallets while others watch. Read: "This page is from the Japanese American National Museum's blog. It tells about one festival, held on January 8, 2023, for Oshogatsu, the Japanese New Year. The festival had a performance of rice-cake pounding. This is one festival at one museum, not every family's new year. The page does not say why the rice is pounded."
 
 ## Page 3 (day 49): a koto player (actor: the player)
 
@@ -31,4 +31,8 @@ Model "Both ___, but ___" on the blank chart: Both pages show a special day with
 
 ## Local tradition slot
 
-Before day 48, if you have found a publicly documented celebration of your own area, from its community's own page, make a fifth page the same way (maker named aloud, one or two sentences, a drawing) and swap it for one of the pages above or add it. Leave the slot blank otherwise. No family is asked to share anything.
+Before day 48, if you have found a publicly documented celebration of your own area, from its community's own page, make a fifth page the same way (maker named aloud, one or two sentences, a drawing) and add it after the two food pages. Leave the slot blank otherwise. No family is asked to share anything.
+
+## Picture checks
+
+On day 48 give each child the two food pictures. On day 49 give both music pictures. Check each raised response before the next clue. Revisit both sources if a child misses what they share. Children draw alone before partners check the two sides of the chart.

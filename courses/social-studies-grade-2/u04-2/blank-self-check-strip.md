@@ -19,4 +19,4 @@ Make one mark in each row.
 | Imports, exports and the arrow | &nbsp; | &nbsp; | &nbsp; |
 | My claim and my source | &nbsp; | &nbsp; | &nbsp; |
 
-Point to one piece of my work that shows a mark.
+Point to your evidence. Record one change on your page.

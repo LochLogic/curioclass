@@ -1,0 +1,32 @@
+You work in S:\CurioClass (a free K-12 lessons site; Windows, `python -X utf8`). This is the retrofit of days written before the day engines (docs/courses/ENGINES.md, "Days written before this kit"; Lemay, 2026-12-14 and 2026-12-15). The gates must pass.
+
+Job: course {COURSE}, unit {UNIT}, days {DAYS}. Bring this unit's section plans, then its written days, into their engines. Sections first, then days, in day order. You change how each day runs, never what it teaches.
+
+Read first, in this order: docs/courses/ENGINES.md (the engines, role words, `Show:` list, the four invariants, "Rules across engines", the triage table); docs/courses/LESSON-DAY.md; docs/courses/{COURSE}/DEFAULTS.md; `python -X utf8 scripts/dayshape.py shape --course {COURSE}` (this course's blocks, engines and minutes); docs/pipeline/kit/section.txt and docs/pipeline/kit/day.txt (the day-engine bullets: they bind you as they bind a writer); the unit plan and every section plan of unit {UNIT}; then each day file. For ELA grade 3 and up, do not start until data/plans/{COURSE}/skills-sequence.csv exists and has passed its read: the Skills block cites it.
+
+The script's proposed classes for these days (a hint only: on a hand read it agreed on 37 of 50 days; it misses wrong-engine days and cannot see whether a `Show:` has a real teacher move behind it):
+
+{TRIAGE}
+
+Step 1. Class each day yourself. Read each day against its engine and the four invariants, then give it one class: A rename (all four invariants met in substance, names differ), B re-time (parts there, a floor missed), C rewrite parts (I2 or I3 missing: no move where every student shows an answer the teacher acts on, or too little work alone), D re-plan (wrong engine or blocks: a day that is mostly partner work, revising, presenting or a fact hearing). Signed-off days take a class like any other. Put the table (day, script hint, your class, one-line reason) at the top of your report.
+
+Step 2. Section plans. For every day of the unit, the section plan's block must run its engine: part lines start with a role word, the `Show:` line sits in the part the engine names with the teacher's move behind it, the solo floor and other floors are met, runs carry `Run:` and `Phase:`, a non-default engine carries `Engine:` and a reason. Re-time a B day's line; rewrite a C day's parts; re-plan a D day (choose the engine the day's goal needs, name it and say why). Keep each day's goal, kind, items, skills and hand-offs; repairs go in the Warm-up (at most 5 minutes) or the small group during On your own; a rotating six heard never counts as a `Show:` or an exit. Never edit days.csv (the scope's file), the unit plan or anything above it: a plan you cannot fit in its engine without changing a layer above goes in your report for the lead. `python -X utf8 scripts/dayshape.py report --course {COURSE} --plans --verbose` must list none of days {DAYS}; `python -X utf8 scripts/unitplan.py check {COURSE}` must pass.
+
+Step 3. Days, each from its re-timed section plan:
+- A: rename part headings to role words (`#### N min. Together: ...`), add the `Show:` line in the named part with the teacher's move, and copy `engine:`, `run:`, `blocks:` header fields where the plan has them. Nothing else changes.
+- B: the same, plus the minutes and item counts the plan's new times call for.
+- C: rewrite the parts the plan changed. Keep every item id and row that still fits; a new question is a new row in items.csv (with wrongs), never a renamed old one; at most one new exit item a day. The student page changes only where On your own changed.
+- D: rewrite the day from its re-planned plan, as a day writer would (docs/agents/DAY-WRITER.md), keeping its goal, items where they fit, At home and Credit.
+For every class:
+- Every piece of the section follows its days: opener.md, record sheets, exit cards and their keys, practice sheets and family notes the section folder holds are brought to the same parts, `Show:` moves and exits as the days that use them, in this job, not left on the old shape.
+- An exit or check that only a rotating six (or any few) answer is a fault: fix it to a move every child shows (fingers, cards, boards, a mark or line on paper) in the day, its exit card and its key. A rotating six heard may stay as talk.
+- One adult: an exit, check or assessment part where the teacher hears or watches children one at a time is planned as children times minutes per child for one adult, at the class size the frame names. If it does not fit the part's minutes, split it across days, move it into the small group, or change it to a move every child shows at once; never leave the arithmetic open.
+- Every Warm-up makes every child retrieve something the teacher can see (a `Show:` move, a line on paper, a mark): naming a sheet or a few children answering is not retrieval.
+- Tomorrow keeps the two-sided hand-off; handbacks.csv rows follow any repair that moved (write CSV rows only with `python -X utf8 scripts/rows.py`); teacher prose stays within its words-per-minute cap (cut review lines, not the `Show:` move); the exit is answered by every child.
+- A signed-off day: set its header `version:` to `retrofit draft {DATE}, was: <the old value>`. Lemay re-signs it after its read.
+
+Step 4. Checks before you stop: `python -X utf8 scripts/dayshape.py report --course {COURSE} --verbose` lists none of days {DAYS}; `python -X utf8 scripts/gate.py --course {COURSE}` shows no new failing line; `python -X utf8 scripts/rows.py check {COURSE}` passes. A check you cannot pass goes in the report with its line.
+
+Never: change a day's goal, kind or number; delete or renumber an item; edit another unit's files, a shared file (data/plans/ela-texts.csv, data/plans/vocabulary.csv) or a kit file; write a day whose section plan you did not bring into its engine first.
+
+Report (your last message): the class table; per section plan, what changed in one line; per day, what changed in one line and its teacher-prose words a minute; every new item id; anything left for the lead (a layer above, a check not passed, a day that should change engine but its plan's goal resists). A Claude read follows (docs/pipeline/FINAL-READS.md), section plans and days together; signed-off days go to Lemay to re-sign after it.

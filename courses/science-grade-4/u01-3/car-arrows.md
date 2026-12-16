@@ -10,14 +10,12 @@ credit: ours
 
 Invented for practice. A car moves right and touches a still block.
 
-<pre>Contact push:  CAR touches BLOCK ----> rightward push on BLOCK
+<pre>X. CAR touches [ BLOCK ]--->
 
-Energy transfer: initial car motion --> block motion
-Remaining motion: some motion energy stays with the moving car.</pre>
+Y. Car motion energy --> block motion</pre>
 
 Classify each supplied car-and-block arrow as a contact push or energy transfer.
 
-| Supplied arrow | Classification |
-|---|---|
-| Contact push |  |
-| Energy transfer |  |
+Show one finger for a push or two for energy transfer.
+
+X: ___________________   Y: ___________________

@@ -10,7 +10,15 @@ audience: teacher
 
 # Section 6.6: teacher preparation, answer key
 
-Teacher only. This appendix belongs with the section opener. Keep it separate from student copies. Read the matching question on the day page or held card before using its key. Original question wording and answers are ours; sources.csv and attributed cards retain factual provenance and excerpt rights. Equivalent supported answers count. Record language assistance separately from science understanding.
+Teacher only. Keep keys separate from student copies. Original question wording and answers are ours; sources.csv and attributed cards retain factual provenance and excerpt rights. Equivalent supported answers count. Record language assistance separately from science understanding.
+
+## Checks and collection
+
+- 115. Collect every source report, impact response and status note independently. Hold feedback until 117.
+- 116. Observe one pour per cycle. Check all individual plans, records and explanations after class.
+- 117. Scan each marked route privately and redirect mismatches. Collect R117 from everyone without points. Start R117 alone after the fresh component. Finish on the same slip.
+
+Keep the action record separate. Score original work only after revision. R117 remains unscored.
 
 ## s06-Q1a
 

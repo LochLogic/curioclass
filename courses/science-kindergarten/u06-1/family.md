@@ -9,7 +9,7 @@ credit: ours
 
 ## English
 
-In this unit we look at the litter on our school playground, count it, and ask where it might go and what the school can do. Children draw a helpful change and tell why it helps. At school an adult bags any litter, and children wear gloves and use grabbers only with an adult nearby.
+In this unit we look at the litter on our school playground, count it, and ask where it might go and what the school can do. Each child draws a change and shows why it might help. One adult checks each piece and a second holds the bag. Collectors use gloves and grabbers. We can count from photos.
 
 Your child does not need to read or write. They can point, draw, act it out or tell you in any language.
 
@@ -17,7 +17,7 @@ One easy thing to try: on a walk, out a window or in a picture, look at a patch 
 
 ## Spanish
 
-En esta unidad miramos la basura del patio de la escuela, la contamos y preguntamos adónde podría ir y qué puede hacer la escuela. Los niños dibujan un cambio que ayuda y cuentan por qué ayuda. En la escuela solo la maestra o el maestro pone la basura en la bolsa, y los niños usan guantes y pinzas solo con un adulto cerca.
+En esta unidad miramos la basura del patio de la escuela, la contamos y preguntamos adónde podría ir y qué puede hacer la escuela. Cada niño dibuja un cambio y muestra por qué podría ayudar. Un adulto revisa cada objeto y otro sostiene la bolsa. Quienes recogen usan guantes y pinzas. También podemos contar en fotos.
 
 Su hijo o hija no necesita leer ni escribir. Puede señalar, dibujar, actuar o contarles en cualquier idioma.
 

@@ -7,22 +7,32 @@ credit: All ours.
 ---
 # Day 98 practice
 
-Made-up route: |____|____|____|____|. Scale: |____| = 25 kilometers.
+Use the student page for sources, diagrams and answer spaces.
 
-1. [[s05-P98-1]]
+**Warm-up.** Recall first. Use only the assigned repair.
 
-__________________________________________________
+[[s05-P98-R]]
 
-__________________________________________________
+[[s05-F98-3]]
 
-2. [[s05-P98-2]]
+[[s05-F98-2]]
 
-__________________________________________________
+**Teach.** Follow the reading and directions.
 
-__________________________________________________
+**Together.** Show the first flag initial on paper. Save the remaining flags.
 
-3. [[s05-P98-3]]
+[[s05-P98-1]]
 
-__________________________________________________
+**On your own.** Use only your assigned retry. Finish the remaining work alone. Finish the flags after your retry.
 
-__________________________________________________
+[[s05-F98-1]]
+
+[[s05-F98-4]]
+
+[[s05-P98-2]]
+
+[[s05-P98-3]]
+
+**Partners.** Compare evidence or point silently. Hand in your work.
+
+**Exit ticket.** Work alone on the separate exit materials.

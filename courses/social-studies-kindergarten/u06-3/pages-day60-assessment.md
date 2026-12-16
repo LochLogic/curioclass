@@ -7,15 +7,19 @@ credit: ours
 ---
 # Day 60 assessment cards (reserved)
 
-Withheld until day 60. Nothing here is shown in teaching. Day 58 reads item 1's two scenes aloud once before the first store turn, as examples and never as models. Cards are printed "invented for practice" along the bottom edge, except the photograph, which is a federal print kept apart. The marking scale is one: shown, shown with help, not yet seen. The teacher reads each prompt aloud once. Pointing counts.
+Withhold pictures until day 60. Save the last twelve sets for the start of day 61. Use only picture copies with children. Keep these read-aloud prompts and key-day60-assessment.md with the adult. Nothing here is shown in teaching. Day 58 reads item 1's two scenes aloud once before the first store turn, as examples and never as models. Cards are printed "invented for practice" along the bottom edge, except the photograph, which is a federal print kept apart. The marking scale is one: shown, shown with help, not yet seen. The teacher reads each prompt aloud once. Pointing counts. Use loose dots and rings, with a smooth token for the good and a ridged one for the service. For the notebook, leave one dot on the buyer and two on the seller after pointing. Every child holds placements until checked. Use the picture page for the two photograph placements only once.
 
-Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the print must show everything the keys below name. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
+## Administration
 
-The print: [San Angelo, Texas (Russell Lee, 1939, Library of Congress fsa.8b23599, public domain)](photo-bakers-fsa-8b23599.jpg). Checked 2026-12-08 against the catalog record; it shows what the keys below name.
+Read items 2 through 6 in five blocks. Everyone responds. After all five readings, visit the same eighteen once each at seats, 35 seconds a child for all five blocks. Read both questions before the seat turns and accept short combined responses. Ask about the garden only from the close of day 60. The claim prompts below document the earlier revised evidence and are not given again during the fresh blocks.
+
+Photograph check before day 60: the print (Library of Congress reproduction number fsa.8b23599, Russell Lee, November 1939) is checked by the teacher against the catalog record; the print must show the clues named in the teacher key. If the print is not cleared, use another public-domain federal worker photograph or a drawing said to be a drawing.
+
+The print: [San Angelo, Texas (Russell Lee, 1939, Library of Congress fsa.8b23599, public domain)](photo-bakers-fsa-8b23599.jpg). Checked 2026-12-08 against the catalog record; it shows the clues in the teacher key.
 
 ## s06-E1 (whole)
 
-Two withheld Work Around Us scenes, invented for practice, read aloud on day 58 and again when the child is heard on day 60, the first day anyone is asked about them: scene one, a grown-up plants seeds in a window box at their own home and nobody pays them; scene two, a gardener takes care of a public garden in a pretend town and is paid by the town. Spoken: Tell me what each person does.
+Two withheld Work Around Us scenes, invented for practice, read aloud on day 58 and again on day 60, the first day anyone is asked about them: scene one, a grown-up plants seeds in a window box at their own home and nobody pays them; scene two, a gardener takes care of a public garden in a pretend town and is paid by the town. Spoken: Tell me what each person does.
 
 ## s06-E2 (whole)
 

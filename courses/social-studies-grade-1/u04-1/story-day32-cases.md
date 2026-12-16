@@ -26,7 +26,7 @@ Picture 3: a short bar for rug time and only one book open. Read: "There is time
 Picture 1: a group painting a tall tree for a play. Read: "One group wants to paint scenery."
 Picture 2: a group holding cloth and scissors. Read: "Another group wants to make costumes."
 Picture 3: the room with a paint table and a cloth table, and space for both. Read: "There is time and space for both."
-Ask: "How could talking help everyone agree? Give a reason." The teacher listens for three parts, kept apart: listening, a workable agreement, a reason.
+Ask: "How could talking help both groups agree? Give a reason." Scan each sketch for listening, a plan and why it works. Model a common miss before leaving the warm-up.
 
 ## The two ways, with puppets (day 32 teaching)
 
@@ -34,16 +34,16 @@ Puppet Pip and puppet Dot speak one line at a time. For the reading corner, Pip 
 
 ## Six sort cards (two hoops: talk can find a way for both; only one can happen, so vote if still apart)
 
-Talk can find a way for both:
+Read in order 1, 4, 2, 5, 3, 6. Scan one or two fingers before placing each card. Copy just one situation per child for independent drawing.
+
 1. Two children want the paint table and the clay table, and the room has space for both.
 2. One child wants to sing and one wants to clap during music, and they can do both together.
 3. Two children both want the box of crayons, and the box holds plenty.
 
-Only one can happen, so vote if still apart:
 4. The class can visit one place on outing day, the pond or the market.
 5. The one fish tank has room for one class pet, a snail or a goldfish.
 6. The class door can be painted one color, green or orange.
 
 ## For the teacher
 
-The hoop headings give the answers; the cards are for teaching. A wrong answer is voiced by a puppet or "someone might say", never by a named child. None of these cases is used in an exit card.
+Cards 1 to 3 fit both. Cards 4 to 6 fit one. Keep this guide apart from copies. A wrong answer is voiced by a puppet or "someone might say", never by a named child. None of these cases is used in an exit card.
