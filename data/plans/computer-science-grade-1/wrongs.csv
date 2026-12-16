@@ -1,0 +1,52 @@
+item_id,shown,compute,value,error,note
+s01-X1,Only I miss out if it breaks.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X1,Because it is the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X2,Touchpad for typing.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X2,Keyboard for taking pictures.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X3,Line to speakers.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X3,Calls the hanging part a camera and says it takes pictures.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X4,It can go on stickers because it is a picture.,,,F,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X4,I refuse and tell nobody.,,,H,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1a1,Only my turn matters so I carry it in one hand.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1a2,Only I lose my turn.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1a2,It is the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1b1,Next means I can grab it.,,,D,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1b2,Next means I can grab it.,,,D,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1b2,It is the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E2a,Lens linked to microphone.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E2b,Table microphone linked to room playback.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E3,Only the child loses use.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E3,The sound gets louder.,,,E,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4a,Leaves either sign-in detail out.,,,F,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4a,Includes the ordinary kite.,,,J,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4b,Home.,,,G,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4c,Last work still visible.,,,K,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4d,"No, but I will tell nobody.",,,H,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4d,I will give it to my friend.,,,I,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1a,Only I lose use.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1a,Just follow the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1b,The token lets me grab it.,,,D,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1b,Only my turn counts.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1b,Just follow the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a1,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b1,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a2,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b2,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a3,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b3,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a4,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b4,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a5,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b5,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a6,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b6,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a7,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b7,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P3,Only I lose access.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P3,Sound gets louder.,,,E,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4a,Misses a credential.,,,F,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4a,Shades the ticket.,,,J,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4b,Shows the last work.,,,K,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4c,Go Home or Close ticket.,,,G,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4d,Silent refusal only.,,,H,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4d,Hands it over.,,,I,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.

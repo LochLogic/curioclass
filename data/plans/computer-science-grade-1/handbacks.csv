@@ -1,0 +1,19 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,own,5,C,Replay spill for C and L.
+2,3,s01-X2,own,5,A,Hear pending names privately before A/B contrasts.
+3,4,s01-X3,own,2,B,Contrast hearing and picking up sound. Check reasons.
+3,4,corner response,own,6,,"Written feedback after private account. Both sets revise in day 4 solo time, 30 turns at 12 seconds. Finalize after day 5."
+3,6,s01-E1a1,rules,1,,Return final feedback after sitting. Replay lost turns and waiting together.
+3,6,s01-E1a2,rules,0,,Return final feedback after sitting. Replay lost turns and waiting together.
+4,5,queue response,collect,0,,"Written feedback after private account. Both sets revise in day 4 solo time, 30 turns at 12 seconds. Finalize after day 5."
+4,6,s01-X4,keep-safe,2,F,After the sitting replay the request for F or H.
+4,6,s01-E1b1,rules,0,,Return final feedback after sitting. Replay lost turns and waiting together.
+4,6,s01-E1b2,rules,0,,Return final feedback after sitting. Replay lost turns and waiting together.
+5,6,s01-E2a,rules,2,A,Private return after all answers. Share the two repair blocks by letter.
+5,6,s01-E2b,rules,0,B,Private return after all answers. Share the two repair blocks by letter.
+5,6,s01-E3,rules,2,C,Private return after all answers. Share the two repair blocks by letter.
+5,6,s01-E4a,keep-safe,2,F,Private return after all answers. Share the two repair blocks by letter.
+5,6,s01-E4b,keep-safe,1,G,Private return after all answers. Share the two repair blocks by letter.
+5,6,s01-E4c,keep-safe,0,K,Private return after all answers. Share the two repair blocks by letter.
+5,6,s01-E4d,keep-safe,0,H,Private return after all answers. Share the two repair blocks by letter.
+6,8,s01-P1a s01-P1b s01-P2a1 s01-P2b1 s01-P2a2 s01-P2b2 s01-P2a3 s01-P2b3 s01-P2a4 s01-P2b4 s01-P2a5 s01-P2b5 s01-P2a6 s01-P2b6 s01-P2a7 s01-P2b7 s01-P3 s01-P4a s01-P4b s01-P4c s01-P4d,On your own: plan repair and trace,7,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
