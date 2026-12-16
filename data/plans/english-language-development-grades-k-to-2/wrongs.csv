@@ -424,3 +424,26 @@ s05-R135c,Only mentions rolling.,,,D,Only on observed evidence at the assigned l
 s05-R135d,Clipping alone.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
 s05-R135d,One reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
 s05-R135d,Two reasons without a reply at 5 and 6.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-P114-1,Chair.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P115-1,Water alone.,,,x,Use the observed response only. Never infer an error from a pass.
+s05-P116-1,Rolls outside.,,,A,Use the observed response only. Never infer an error from a pass.
+s05-P117-1,The rug rolls the helper.,,,F,Use the observed response only. Never infer an error from a pass.
+s05-P118-1,The flag helper alone.,,,G,Use the observed response only. Never infer an error from a pass.
+s05-P119-1,A rake.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P120-1,Blocks because blocks.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P121-1,Points only to the dancer.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P122-1,I pick dance with no reason.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P123-1,The existing window or the carrying action.,,,H,Use the observed response only. Never infer an error from a pass.
+s05-P124-1,Scarf alone.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P125-1,The choice space.,,,x,Use the observed response only. Never infer an error from a pass.
+s05-P126-1,I like the chalk helper.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P127-1,Points only to a still object.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P128-1,Indicates the board wiper.,,,x,Use the observed response only. Never infer an error from a pass.
+s05-P129-1,Points only to the worker.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P130-1,The word because alone.,,,J,Use the observed response only. Never infer an error from a pass.
+s05-P131-1,Touches only the plant.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P132-1,Points only to the board.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P114-2,Books alone.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P115-2,Names the worker alone.,,,G,Use the observed response only. Never infer an error from a pass.
+s05-P124-2,The flag helper because the flag helper.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P127-2,Just points there again.,,,I,Use the observed response only. Never infer an error from a pass.

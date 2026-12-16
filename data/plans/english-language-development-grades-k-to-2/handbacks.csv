@@ -139,7 +139,6 @@ from_day,to_day,what,where,minutes,error,note
 132,135,s05-X132,sort,1,,Private return after all visits. After the two-minute echo on 132 revisit remaining reasons in the vote group.
 133,135,s05-I1 s05-I2 s05-I3a s05-I4a,sort,1,,"Private return after all visits. Include all rosters, even early visits."
 134,135,s05-I3b s05-I4b,sort,1,,"Private return after all visits. Include all rosters, even early visits."
-135,140,s05-R135a s05-R135b s05-R135c s05-R135d,Warm-up: Return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 136,138,sC-136a sC-136b sC-136t sC-136x,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 137,138,sC-137t sC-137x,Return,1,,Return second visit feedback privately. Mark only observed features.
 138,139,sC-138a sC-138b sC-138c sC-138d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.
