@@ -1,0 +1,327 @@
+## courses/math-grade-1/u02-3/d027.md
+context items: s02-X27
+edited items: none
+read at: ec14af067c9bea446be1124a86803243e98c3147
+
+```diff
+diff --git a/courses/math-grade-1/u02-3/d027.md b/courses/math-grade-1/u02-3/d027.md
+index 6fa986b9..ef185ede 100644
+--- a/courses/math-grade-1/u02-3/d027.md
++++ b/courses/math-grade-1/u02-3/d027.md
+@@ -3,7 +3,7 @@ day: 27
+ course: math-grade-1
+ unit: 2.3
+ version: draft 1, not ready, not yet taught
+-materials: Per child: paper pencils and revision marks, the spacing retrieval sheet, paired paper ten-frames, the student page, their marked day 26 exit, the day 27 half slip (kept closed). Per pair: tray of large patterned paper pieces, one matching rows mat. Per class: section 3 opener, unit 2 record sheet.
++materials: Per child: a whiteboard and dry-erase marker (or scrap paper to hold up), paper pencils and revision marks, the spacing retrieval sheet, paired paper ten-frames, the student page, their marked day 26 exit, the day 27 half slip (kept closed). Per pair: tray of large patterned paper pieces, one matching rows mat. Per class: section 3 opener, unit 2 record sheet.
+ print: Per child, the student page, retrieval-spacing.md and exit-27.md at half-sheet size (kept closed). Per pair, matching-mat.md. Per teacher, record.md and key-exits.md (the section 3 exit key), kept teacher only.
+ exit: half
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 1, unit 2, lesson 11, https://im.kendallhunt.com/k5/teachers/grade-1/unit-2/lesson-11/preparation.html, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+@@ -15,73 +15,79 @@ leans_on: docs/courses/math-grade-1/s02.md; docs/courses/math-grade-1/u02-3.md;
+ 
+ ### Before class
+ 
+-Read the section 3 opener. Sort day 26 exits; count error D (eleven hidden). Fill trays with large patterned paper pieces. On the board, draw the puppet's rows and cover them: sixteen stars over twelve moons, one moon linked to two stars; then seventeen cups over twelve lids, one lid linked to two cups. Keep exit-27.md closed and the section 3 exit key teacher only.
++Read the section 3 opener. Sort day 26 exits; list error D (eleven hidden). Draw and cover the three Together pictures, each with one double link: thirteen tabs over ten lids; five circles over two squares; seven squares over five. Set out whiteboards. Keep exit-27.md closed and the section 3 exit key teacher only.
+ 
+ ### The day
+ 
+-#### 5 min. Retrieval
++#### 6 min. Warm-up
+ 
+-Hand out the spacing retrieval sheet (30 seconds). Read [[s02-P27a]] once. Each child draws a line from each square to one circle, then rings the circles with no partner. Expect: circles, three with no partner. Note anyone who chooses the squares because they spread wider; they get the spacing repair on day 28. Count on together from two: three, four, five. Collect the sheets.
++Hand out the spacing retrieval sheet (30 seconds). Read [[s02-P27a]] once. Each child alone draws a line from each square to one circle, then rings the circles with no partner (2 minutes). Expect: circles, three with no partner. Note anyone who chooses the squares because they spread wider; they join the spacing group on day 28. Count on together from two: three, four, five (1 minute). Review from kindergarten: match means each object gets one partner in the other group; extra means one left with no partner. Collect the sheets (1 minute).
+ 
+-Review from kindergarten: match means each object gets one partner in the other group; extra means one left with no partner.
++#### 9 min. Teach
+ 
+-#### 10 min. Model pairing
++Say "These are invented, for practice." Draw thirteen tabs in a row and ten lids under them, all the same size. Ask "Which has more? How can we be sure?" Link one tab to one lid, left to right: "one partner each." After ten links, ring the three tabs left. "Three tabs have no partner. There are three more tabs than lids, and three fewer lids than tabs." Spread the lids apart: the links still hold; spacing does not change how many.
+ 
+-Say "These are invented, for practice." Draw thirteen tabs in a row and ten lids under them, all the same size. Ask "Which has more? How can we be sure?" Children tell a partner. Link one tab to one lid, left to right: "one partner each." After ten links, ring the three tabs left. "Three tabs have no partner. There are three more tabs than lids, and three fewer lids than tabs." Spread the lids apart: the links still hold; spacing does not change how many.
++Keep both rows in view. Write 10 + 3 = 13 under them and point: 10 is the tabs with partners, 3 the tabs with no partner, 13 all the tabs.
+ 
+-Then the folded-paper puppet links one lid to two tabs and says "two extra." Ask "What went wrong?" Expect: one lid got two partners. Erase one link: three extra again.
++#### 10 min. Together
+ 
+-#### 25 min. Practice return
++Whole class, boards and markers out (1 minute). Uncover one puppet picture at a time. The folded-paper puppet says "I matched them." Every child finds the piece with two partners, then writes how many are extra on a whiteboard. Boards up; check every board before the next picture. About 2 minutes a picture.
+ 
+-First five: hand back day 26 exits (s02-X26) privately with the written cue ("the shown part is inside the whole"). Two minutes to look, three for a fresh try alone: [[s02-P27r]] If more than 10 of 30 showed error D, cover the 8 together on the board and mark the rest; otherwise pull that group while others try.
++[[s02-T27a]] [[s02-T27b]] [[s02-T27c]]
+ 
+-Then twenty minutes in pairs, all at once, one matching rows mat a pair. Uncover the star and moon rows. Partner A lays the puppet's rows in pieces, one pattern for stars and one for moons, with the double link. Partner B fixes it so each moon has one star; both count the stars with no partner and write it: [[s02-P27b]] Trade roles for the cups and lids: [[s02-P27c]] Four-minute rounds, a 45-second turn each, then a piece check and a retry; spread the shorter row and match again if time remains. Last minute: count pieces back.
++After each, erase one double link and ring the extras. Watch for the whole row (thirteen, five, seven: error E) or the double link kept (two, two, one). If more than a third of boards are wrong, reteach with the model: one partner per piece, ring only the extras; boards up again on the same picture. Keep 2 minutes for this.
+ 
+-Check: sixteen and twelve leave four stars; seventeen and twelve leave five cups. Keeping the double link gives three and four.
++#### 21 min. On your own
++
++Each child alone. Hand back day 26 exits (s02-X26) privately with the written cue ("the shown part is inside the whole") and the pages (1 minute). Read each direction aloud once: items 1 and 2 now, 3 and 4 after about ten minutes.
++
++Items 1 and 2: the puppet's rows are printed. Cross out one of the two links, then ring the ones with no partner and write how many: [[s02-P27b]] [[s02-P27c]] Item 3: the addition is printed; ring the number for the extra stars: [[s02-P27d]] Item 4: [[s02-P27r]] About 4 minutes an item; a child who finishes checks item 1 with paper pieces from the tray.
+ 
+-#### 10 min. Label quantities
++Circulate for 6 minutes. Then pull the error D group to a table for 5 minutes: two minutes to look at the returned ticket, three for item 4 with you. If more than 10 of 30 showed error D, do item 4 with the whole class at the board in these 5 minutes instead. Everyone else keeps working alone. Circulate again; last minute, pages into folders.
+ 
+-Back to the tab and lid drawing; both rows stay in view. Write 10 + 3 = 13 under it and point: 10 is the tabs with partners, 3 the tabs with no partner, 13 all the tabs. Each child does [[s02-P27d]] on the student page; the addition is printed and they ring the number for the extra stars. Pairs check that it matches the stars they ringed in practice.
++Check: sixteen and twelve leave four stars; seventeen and twelve leave five cups. Keeping the double link gives three and four.
+ 
+-#### 5 min. Synthesis
++#### 9 min. Partners
+ 
+-Hear roster group 1, six children, one 45-second turn each and 30 seconds to change over. Write names in the Heard column; this starts the third rotation. Anyone may pass and gets a private turn later. Others tell a partner.
++Partners compare items 1 and 2, 3 minutes: each points to the link they crossed out and says why each pair left is fair.
+ 
+ **Ask.** "What makes a fair pair?" Expect: one from each group, and nothing gets two partners.
+ 
++Then hear roster group 1, six children, one 45-second turn each and 30 seconds to change over, 5 minutes. Write names in the Heard column; this starts the third rotation. Anyone may pass and gets a private turn later. Others tell a partner. Last minute: count pieces back to the tray.
++
+ #### 5 min. Exit ticket
+ 
+ Each child alone, pieces away. Hand out exit-27.md (30 seconds). Say "Invented for practice." Read [[s02-X27]] once; repeat on request. Children mark on the slip. Collect. Judge with key-exits.md after class: 15 minutes, half a minute a paper; note error E (all thirteen ringed).
+ 
+ ### Other rooms
+ 
+-With no printer, draw the spacing picture on the board for children to copy (five circles close, two squares far apart) and rule two rows by hand for the mat. Every child marks paper.
++With no printer, draw the spacing picture and the two puppet rows on the board for children to copy as marks. No whiteboards: each child holds up a scrap of paper. Every child marks paper.
+ 
+ ### At home
+ 
+-**Swap.** Spoons and cups, or any small safe objects; marks on paper instead of pieces.
++**Swap.** Spoons, cups or blocks too big to swallow; marks on paper instead of pieces.
+ 
+-**Skip.** The rotating six.
++**Skip.** The whiteboards and the rotating six.
+ 
+ - **5 min. Fresh try.** Your child draws the hidden ones. [[s02-P27r]]
+-- **15 min. Fix the puppet.** Lay sixteen of one thing above twelve of another, with one of the twelve given two partners. Your child fixes it so each has one partner and counts the ones left. Then seventeen and twelve. [[s02-P27b]] [[s02-P27c]]
+-  **Say.** "Does anything have two partners?" Expect: yes; move one so each has one.
++- **15 min. Fix the puppet.** On the page, one moon has two stars. Your child crosses out one link and counts the stars left with no partner. Then the cups and lids. [[s02-P27b]] [[s02-P27c]]
++  **Say.** "Does anything have two partners?" Expect: yes; cross one out so each has one.
+ - **5 min. Ring the number.** [[s02-P27d]]
+ - **5 min. Exit ticket.** Read the ask once; your child works alone: [[s02-X27]]
+ 
+ ### Shorter or longer
+ 
+-Shorter: one puppet picture in practice; never the exit return, the label step or the exit. Longer: say the difference the other way: "twelve moons is four fewer than sixteen stars."
++Shorter: two puppet pictures in Together; never the small group, the label step or the exit. Longer: say the difference the other way: "twelve moons is four fewer than sixteen stars."
+ 
+ ### Words and supports
+ 
+-Review: match, more, fewer and extra (kindergarten unit 2); matching pairs show how many more (unit 1, day 9); the puppet's wrong example (unit 1, day 3). Frame: "There are __ extra __." Read every stem aloud; a child may point or direct a scribe who makes only the marks the child directs. Large dark outlines on request.
++Review: match, more, fewer and extra (kindergarten unit 2); the puppet's wrong example (unit 1, day 3). Frame: "There are __ extra __." Read every stem aloud; a child may point or direct a scribe who makes only the marks the child directs. Large dark outlines on request.
+ 
+ Safety: adult-cut paper pieces bigger than a small-parts tube, blunt edges, no food or staples; keep pieces on trays and out of mouths; count them back; draw instead if needed.
+ 
+ ### Tomorrow
+ 
+-Day 28 hands back day 27 exits and the spacing sheets in its Practice return, names the difference as how many are extra after matching, and labels both rows. Roster group 2 is heard.
++If many day 27 tickets showed error E (all thirteen triangles ringed), day 28's Together reteaches ring only the extras; children whose ticket showed error E join the small group in day 28's On your own, with the spacing group after them. Day 28 names the difference as how many are extra after matching and labels both rows. Roster group 2 is heard.
+ 
+ ### Credit
+ 
+@@ -95,16 +101,20 @@ Adapted from Illustrative Mathematics K-12 Math, grade 1, unit 2, lesson 11, htt
+ 
+ Invented for practice.
+ 
+-1. [[s02-P27r]]
++1. [[s02-P27b]]
+ 
+-{sketch}
+-
+-2. [[s02-P27b]]
++<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 580 110" role="img" aria-label="Sixteen stars over twelve moons; one moon is linked to two stars" style="display:block;max-height:130px"><g fill="white" stroke="black" stroke-width="2"><text x="4" y="26" font-size="16" fill="black" stroke="none">Stars</text><path d="M100 11 102 17 109 17 104 21 105 27 100 24 95 27 96 21 91 17 98 17Z"/><path d="M130 11 132 17 139 17 134 21 135 27 130 24 125 27 126 21 121 17 128 17Z"/><path d="M160 11 162 17 169 17 164 21 165 27 160 24 155 27 156 21 151 17 158 17Z"/><path d="M190 11 192 17 199 17 194 21 195 27 190 24 185 27 186 21 181 17 188 17Z"/><path d="M220 11 222 17 229 17 224 21 225 27 220 24 215 27 216 21 211 17 218 17Z"/><path d="M250 11 252 17 259 17 254 21 255 27 250 24 245 27 246 21 241 17 248 17Z"/><path d="M280 11 282 17 289 17 284 21 285 27 280 24 275 27 276 21 271 17 278 17Z"/><path d="M310 11 312 17 319 17 314 21 315 27 310 24 305 27 306 21 301 17 308 17Z"/><path d="M340 11 342 17 349 17 344 21 345 27 340 24 335 27 336 21 331 17 338 17Z"/><path d="M370 11 372 17 379 17 374 21 375 27 370 24 365 27 366 21 361 17 368 17Z"/><path d="M400 11 402 17 409 17 404 21 405 27 400 24 395 27 396 21 391 17 398 17Z"/><path d="M430 11 432 17 439 17 434 21 435 27 430 24 425 27 426 21 421 17 428 17Z"/><path d="M460 11 462 17 469 17 464 21 465 27 460 24 455 27 456 21 451 17 458 17Z"/><path d="M490 11 492 17 499 17 494 21 495 27 490 24 485 27 486 21 481 17 488 17Z"/><path d="M520 11 522 17 529 17 524 21 525 27 520 24 515 27 516 21 511 17 518 17Z"/><path d="M550 11 552 17 559 17 554 21 555 27 550 24 545 27 546 21 541 17 548 17Z"/><text x="4" y="88" font-size="16" fill="black" stroke="none">Moons</text><circle cx="100" cy="82" r="8"/><path d="M100 30 L100 72"/><circle cx="130" cy="82" r="8"/><path d="M130 30 L130 72"/><circle cx="160" cy="82" r="8"/><path d="M160 30 L160 72"/><circle cx="190" cy="82" r="8"/><path d="M190 30 L190 72"/><circle cx="220" cy="82" r="8"/><path d="M220 30 L220 72"/><path d="M250 30 L220 72"/><circle cx="280" cy="82" r="8"/><path d="M280 30 L280 72"/><circle cx="310" cy="82" r="8"/><path d="M310 30 L310 72"/><circle cx="340" cy="82" r="8"/><path d="M340 30 L340 72"/><circle cx="370" cy="82" r="8"/><path d="M370 30 L370 72"/><circle cx="400" cy="82" r="8"/><path d="M400 30 L400 72"/><circle cx="430" cy="82" r="8"/><path d="M430 30 L430 72"/><circle cx="460" cy="82" r="8"/><path d="M460 30 L460 72"/></g></svg>
+ 
+ {small}
+ 
+-3. [[s02-P27c]]
++2. [[s02-P27c]]
++
++<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 610 110" role="img" aria-label="Seventeen cups over twelve lids; one lid is linked to two cups" style="display:block;max-height:130px"><g fill="white" stroke="black" stroke-width="2"><text x="4" y="26" font-size="16" fill="black" stroke="none">Cups</text><path d="M91 12 L109 12 L106 28 L94 28Z"/><path d="M121 12 L139 12 L136 28 L124 28Z"/><path d="M151 12 L169 12 L166 28 L154 28Z"/><path d="M181 12 L199 12 L196 28 L184 28Z"/><path d="M211 12 L229 12 L226 28 L214 28Z"/><path d="M241 12 L259 12 L256 28 L244 28Z"/><path d="M271 12 L289 12 L286 28 L274 28Z"/><path d="M301 12 L319 12 L316 28 L304 28Z"/><path d="M331 12 L349 12 L346 28 L334 28Z"/><path d="M361 12 L379 12 L376 28 L364 28Z"/><path d="M391 12 L409 12 L406 28 L394 28Z"/><path d="M421 12 L439 12 L436 28 L424 28Z"/><path d="M451 12 L469 12 L466 28 L454 28Z"/><path d="M481 12 L499 12 L496 28 L484 28Z"/><path d="M511 12 L529 12 L526 28 L514 28Z"/><path d="M541 12 L559 12 L556 28 L544 28Z"/><path d="M571 12 L589 12 L586 28 L574 28Z"/><text x="4" y="88" font-size="16" fill="black" stroke="none">Lids</text><rect x="90" y="79" width="20" height="6"/><path d="M100 30 L100 72"/><rect x="120" y="79" width="20" height="6"/><path d="M130 30 L130 72"/><rect x="150" y="79" width="20" height="6"/><path d="M160 30 L160 72"/><rect x="180" y="79" width="20" height="6"/><path d="M190 30 L190 72"/><rect x="210" y="79" width="20" height="6"/><path d="M220 30 L220 72"/><rect x="240" y="79" width="20" height="6"/><path d="M250 30 L250 72"/><rect x="270" y="79" width="20" height="6"/><path d="M280 30 L280 72"/><path d="M310 30 L280 72"/><rect x="330" y="79" width="20" height="6"/><path d="M340 30 L340 72"/><rect x="360" y="79" width="20" height="6"/><path d="M370 30 L370 72"/><rect x="390" y="79" width="20" height="6"/><path d="M400 30 L400 72"/><rect x="420" y="79" width="20" height="6"/><path d="M430 30 L430 72"/><rect x="450" y="79" width="20" height="6"/><path d="M460 30 L460 72"/></g></svg>
+ 
+ {small}
+ 
+-4. [[s02-P27d]]
++3. [[s02-P27d]]
++
++4. [[s02-P27r]]
++
++{sketch}
+```
+
+## courses/math-grade-1/u02-4/d033.md
+context items: s02-X33c
+edited items: none
+read at: 0afe269b8c8cf34b9b5ca04510f09e25c9d65b29
+
+```diff
+diff --git a/courses/math-grade-1/u02-4/d033.md b/courses/math-grade-1/u02-4/d033.md
+index 2046e3bf..5ceae1f5 100644
+--- a/courses/math-grade-1/u02-4/d033.md
++++ b/courses/math-grade-1/u02-4/d033.md
+@@ -3,7 +3,7 @@ day: 33
+ course: math-grade-1
+ unit: 2.4
+ version: draft 1, not ready, not yet taught
+-materials: Per child: paper pencils and revision marks, two sheets of scrap paper (one for each side of the equal sign), paired paper ten-frames, the student page with the day 33 Exit box, their marked day 32 exit, the day 33 half slip (kept closed). Per pair: tray of large patterned paper pieces, one matching rows mat, paper role and relationship labels, the two-side equation mat. Per class: section 4 opener, unit 2 record sheet, a cover sheet for each Exit box.
++materials: Per child: a whiteboard (a sheet protector over card) and dry-erase marker, or a scrap sheet to hold up; paper pencils and revision marks; an envelope of fifteen large paper tags and thirteen large paper clip cards; two sheets of scrap paper (one for each side of the equal sign); paired paper ten-frames; the student page with the day 33 Exit box; their marked day 32 exit; the day 33 half slip (kept closed). Per pair: tray of large patterned paper pieces, one matching rows mat, paper role and relationship labels, the two-side equation mat. Per class: section 4 opener, unit 2 record sheet, a cover sheet for each Exit box, two trays of thirteen pieces for the model.
+ print: Per child, the student page (its Exit box on Side 2 holds exit-box-33.md; print it once, as Side 2) and exit-33.md at half-sheet size (kept closed). Per pair, role-cards.md, cut apart. Per teacher, record.md and key-exits.md (the section 4 exit key), kept teacher only.
+ exit: half
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 1, unit 2, lesson 17, https://im.kendallhunt.com/k5/teachers/grade-1/unit-2/lesson-17/preparation.html, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+@@ -15,72 +15,86 @@ leans_on: docs/courses/math-grade-1/s02.md; docs/courses/math-grade-1/u02-4.md;
+ 
+ ### Before class
+ 
+-Read the section 4 opener. Sort day 32 exits; count errors E (ten extras) and H (four). Cut the role and relationship labels. Lay out two trays of thirteen pieces and fifteen tags with thirteen clips for the model. Cover each Exit box and keep exit-33.md closed and the section 4 exit key teacher only.
++Sort day 32 exits; list children with error E (ten extras) or H (four) for the small group. Fill each envelope with fifteen tags (two of them striped) and thirteen clip cards. Cut the relationship labels. Cover each Exit box; keep exit-33.md closed and the section 4 exit key teacher only.
+ 
+ ### The day
+ 
+-#### 5 min. Retrieval
++#### 5 min. Warm-up
+ 
+-Pairs, one 45-second turn each: [[s02-Ret33]] The partner taps the 12 once, then one finger for each new count. Expect: seventeen.
++Count on 3 from 12 together on a drawn number path (one minute). Then pairs, one 45-second turn each, twice round (three minutes): [[s02-Ret33]] The partner taps the 12 once, then one finger a count. Expect: seventeen. Last minute: whiteboards out.
+ 
+-#### 10 min. Model both sides
++#### 10 min. Teach
+ 
+-The shared ten-frame comes down today; children keep their own frames. Review from kindergarten: an equation says two amounts are the same; equals means is the same quantity as. Review from day 18: each side of the equal sign has its own space.
++Whole class at the equation mat. The shared ten-frame comes down; children keep their own. Review from kindergarten: an equation says two amounts are the same; equals means is the same quantity as. Review from day 18: each side of the equal sign has its own space.
+ 
+-Build 15 = 13 + 2 on the equation mat: fifteen pieces on the left, thirteen and two on the right. Mark each side's value under it: 15, 15. "The amounts match, so the equation is true." Build 17 − 1 = 14 + 2: sixteen and sixteen, true. Turn one around: 13 + 2 = 15 is still true.
++Build 15 = 13 + 2, marking each side's value under it: 15, 15. "The amounts match, so it is true." Build 17 − 1 = 14 + 2: sixteen and sixteen, true. Turn one around: 13 + 2 = 15, still true.
+ 
+-The folded-paper puppet says 3 + 2 = 5 + 1 is true after checking only the left. Build both: five and six. "The amounts are different, so the equation is false." Reverse it: 5 + 1 = 3 + 2, still false. Then two trays of thirteen: the puppet says 13 = 13 is false because nothing is added. Match the trays: same amount, true. Review from unit 1: true means the marks show it; now it means both sides show the same amount.
++The folded-paper puppet calls 3 + 2 = 5 + 1 true after checking only the left. Build both: five and six. "Different amounts, so it is false." Reversed, 5 + 1 = 3 + 2 is still false. The puppet calls 13 = 13 false because nothing is added; match two trays of thirteen: true. Review from unit 1: true means the marks show it; now it means both sides show the same amount.
+ 
+-#### 26 min. Practice return
++#### 10 min. Together
+ 
+-First five: hand back day 32 exits (s02-X32) privately with the cue ("match first; write the fact by the extras"). Two minutes to look, three for a fresh try alone: [[s02-P33r]] If more than 10 of 30 showed error E, link each square to a circle first; for error H, count only the marked extras.
++Whole class. Every child answers each problem on a whiteboard: each side's value, then T or F (paper path: a scrap sheet held up). Read the equation aloud and build its sides on the mat. Boards up after each; scan all 30 before going on.
+ 
+-Then twenty-one minutes in pairs, one puppet scene at a time, five minutes each. Say "Invented for practice." Fifteen tags on the mat. The partner moves two aside; lay the Take away label by them; read 15 − 2 = 13: [[s02-P33d]] Put the two back as a striped part, Parts label: [[s02-P33e]] Now set the fifteen tags beside thirteen clips and match, Comparing label by the extras; read 13 + 2 = 15: [[s02-P33f]] In each scene both partners point to the 2 in the picture and in the equation, a 45-second turn each. Last six minutes: pairs sort the three equation cards under the three scenes by what the 2 names: a move, a part or an extra. Last minute: count pieces back.
++1. [[s02-T33a]] Expect 15 and 15, true.
++2. [[s02-P33g]] Expect 15 and 14, false.
++3. [[s02-P33h]] Expect 6 and 5, false.
+ 
+-#### 9 min. Defend judgments
++Three minutes a problem, one to hand out boards. Check both values on every board, not only the word. If many are wrong (more than 10 of 30), build each side in its own space again (error B), then boards up once more.
+ 
+-Two four-minute rounds, one claim a round: [[s02-P33g]] [[s02-P33h]] In each round one partner builds both sides on two scraps of paper (at most 29 pieces from the tray), the other says "prove it" and the builder shows each side's value; then both circle a word on their own page. Trade builders for the second round. At the end of round 1, add one piece to the right side: 15 = 13 + 2, true. The student page stays in the folder. Leave one minute to gather pieces.
++#### 21 min. On your own
+ 
+-Check: 15 and 14, false; 6 and 5, false; 15 and 15, true.
++Each child alone with their envelope and the student page. Hand out envelopes (one minute). Say "Invented for practice." Read each ask aloud once; about six minutes a scene:
+ 
+-#### 5 min. Synthesis
++1. [[s02-P33d]] Move two tags aside, ring the 2 in the equation, circle the label.
++2. [[s02-P33e]] Put the two back as a striped part; nothing moves.
++3. [[s02-P33f]] Match the fifteen tags with thirteen clip cards; the 2 is the extras.
+ 
+-Hear roster group 2, six children, one 45-second turn each and 30 seconds to change over. Write names in the Heard column. Anyone may pass and gets a private turn later. Others show a partner.
++The child points to the 2 in the pieces and the equation, then circles a label. Circulate during scene 1: "Where is the 2 in your tags?"
++
++Small group, 5 minutes during scenes 2 and 3, at the side table: children whose day 32 exit (s02-X32) showed error E or H. Hand each exit back privately with the cue ("match first; write the fact by the extras"). Two minutes on the exit picture, three for a fresh try alone: [[s02-P33r]] Error E links each square to a circle first; error H counts only the marked extras. They finish scene 3 at their places. Last two minutes: tags back in envelopes; the student page stays in the folder.
++
++#### 9 min. Partners
++
++One four-minute round, pairs at once, with tray pieces and two scraps of paper. The puppet's claim 3 + 2 = 5 + 1: one partner builds both sides, the other says "prove it": five and six, false. Move one piece so the claim is true, 3 + 2 = 4 + 1. Trade builders: [[s02-P33h]] Both circle a word on side 1. Last half minute: count pieces back.
++
++Then hear roster group 2, six 45-second turns (four and a half minutes) and 30 seconds to change over; names in the Heard column. Anyone may pass and gets a private turn later; others show a partner.
+ 
+ **Ask.** "What is each side worth?" Expect: the child builds or points to each side and says both amounts.
+ 
+ #### 5 min. Exit ticket
+ 
+-Each child alone, Side 2 covered, labels away. Hand out exit-33.md (30 seconds). Say "Invented for practice." Say "Lee has twenty paper stars and takes seven away." Read the equation aloud, not printed: "twenty minus seven equals box." Read the three labels, take away, parts, comparing, then [[s02-X33a]] once. Say "This mat has twenty stars: seven red, the open ones, and the rest blue, the dark ones." Read "twenty minus seven equals box" again, then the labels, then [[s02-X33b]] once. The same equation fits both pictures, so the picture decides. When every slip is face down, uncover the Exit box, read "eighteen plus box equals nineteen," the labels and [[s02-X33c]] Children do not go back to the slip. Collect both. Judge with key-exits.md after class: 15 minutes, half a minute a child for both papers; note error E.
++Each child alone, Side 2 covered. Hand out exit-33.md (30 seconds). Say "Invented for practice. Lee has twenty paper stars and takes seven away." Read aloud, not printed, "twenty minus seven equals box," the three labels, then [[s02-X33a]] once. Say "This mat has twenty stars: seven red, the open ones, and the rest blue, the dark ones." Read the equation again, the labels, then [[s02-X33b]] once; the picture decides. Slips face down, uncover the Exit box, read "eighteen plus box equals nineteen," the labels and [[s02-X33c]] Collect both. Judge with key-exits.md after class, half a minute a child (15 minutes); note error E.
+ 
+ ### Other rooms
+ 
+-With no printer, write the labels on scrap and draw the exit pictures on the board for children to copy as marks. Every child marks paper.
++With no printer, write labels on scrap and draw the scenes' equations and the exit pictures on the board to copy. No whiteboards: a scrap held up.
+ 
+ ### At home
+ 
+-**Swap.** Any small safe objects; two sheets of paper for the two sides.
++**Swap.** Fifteen safe objects too big to fit in a mouth, such as spoons or socks; two sheets of paper for the two sides; paper instead of a whiteboard.
+ 
+-**Skip.** The rotating six.
++**Skip.** The small group, the tray round and the rotating six.
+ 
+-- **5 min. Fresh try.** [[s02-P33r]]
+-- **15 min. True or false?** For each, build each side on its own sheet and count both. [[s02-P33g]] [[s02-P33h]]
+-  **Say.** "What is each side worth?" Expect: fifteen and fourteen, so false; six and five, so false.
++- **5 min. Teach.** Build 15 = 13 + 2 on two sheets; count each side: fifteen and fifteen, true.
++- **10 min. On your own.** Your child moves, stripes and matches the objects for each scene, rings the 2 and circles a label: [[s02-P33d]] [[s02-P33e]] [[s02-P33f]]
++  **Say.** "What does the 2 show here?" Expect: the two that left, then a part, then the extras.
++- **5 min. Partners.** You build one side, your child the other: [[s02-P33h]]
++  **Say.** "What is each side worth?" Expect: six and five, so false.
+ - **5 min. Exit ticket.** Read each story, its equation (20 − 7 = □ for both star pictures, 18 + □ = 19 for the pins), the labels and the ask once; your child works alone: [[s02-X33a]] [[s02-X33b]] [[s02-X33c]]
+ 
+ ### Shorter or longer
+ 
+-Shorter: two puppet scenes instead of three; never the exit return, the Defend judgments round or the exit. Longer: choose another true equation for the fifteen tags, such as 2 + 13 = 15.
++Shorter: two Together problems; never an On your own scene, the small group or the exit. Longer: another true equation for the fifteen tags, such as 2 + 13 = 15.
+ 
+ ### Words and supports
+ 
+-New: false, the two sides show different amounts. Review: equation and equals (kindergarten), true (unit 1, day 11), the two-side mat (day 18), comparing (day 31). Frame: "This side is __ and that side is __, so it is __." Read every equation and label aloud; a child may point or direct a scribe who makes only the marks the child directs.
++New: false, the two sides show different amounts. Review: equation and equals (kindergarten), true (unit 1, day 11), the two-side mat (day 18), comparing (day 31). Frame: "This side is __ and that side is __, so it is __." Read every equation and label aloud; a child may point or direct a scribe.
+ 
+-Safety: adult-cut paper pieces bigger than a small-parts tube, blunt edges, no food or staples; keep pieces on trays and out of mouths; count them back; draw instead if needed.
++Safety: adult-cut paper pieces bigger than a small-parts tube, blunt edges, no food or staples; out of mouths; count them back.
+ 
+ ### Tomorrow
+ 
+-Day 34 hands back day 33 exits and Exit boxes, gives the six-row Equality strip, and names which group a box in an equation stands for. Roster group 3 is heard.
++Error E rings all nineteen pins as the clue; a mix-up picks another label's group. Day 34 hands back day 33 exits and Exit boxes in its On your own small group, gives the six-row Equality strip and names which group a box stands for. Roster group 3 is heard.
+ 
+ ### Credit
+ 
+@@ -94,22 +108,34 @@ Adapted from Illustrative Mathematics K-12 Math, grade 1, unit 2, lesson 17, htt
+ 
+ Invented for practice.
+ 
+-1. [[s02-P33r]]
++**On your own.**
+ 
+-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 260 110" role="img" aria-label="Eight circles and two squares" style="display:block;max-height:130px"><g fill="white" stroke="black" stroke-width="2"><circle cx="20" cy="20" r="8"/><circle cx="50" cy="20" r="8"/><circle cx="80" cy="20" r="8"/><circle cx="110" cy="20" r="8"/><circle cx="140" cy="20" r="8"/><circle cx="170" cy="20" r="8"/><circle cx="200" cy="20" r="8"/><circle cx="230" cy="20" r="8"/><rect x="12" y="74" width="16" height="16"/><rect x="42" y="74" width="16" height="16"/></g></svg>
++1. [[s02-P33d]]
+ 
+-{small}
++take away &nbsp;&nbsp; parts &nbsp;&nbsp; comparing
+ 
+-<!-- keyread: choices s02-P33g s02-P33h -->
++2. [[s02-P33e]]
+ 
+-2. [[s02-P33g]]
++take away &nbsp;&nbsp; parts &nbsp;&nbsp; comparing
+ 
+-true &nbsp;&nbsp;&nbsp; false
++3. [[s02-P33f]]
++
++take away &nbsp;&nbsp; parts &nbsp;&nbsp; comparing
+ 
+-3. [[s02-P33h]]
++**Partners.**
++
++4. [[s02-P33h]]
+ 
+ true &nbsp;&nbsp;&nbsp; false
+ 
++**Small group.**
++
++5. [[s02-P33r]]
++
++<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 290 110" role="img" aria-label="Nine circles and two squares" style="display:block;max-height:130px"><g fill="white" stroke="black" stroke-width="2"><circle cx="20" cy="20" r="8"/><circle cx="50" cy="20" r="8"/><circle cx="80" cy="20" r="8"/><circle cx="110" cy="20" r="8"/><circle cx="140" cy="20" r="8"/><circle cx="170" cy="20" r="8"/><circle cx="200" cy="20" r="8"/><circle cx="230" cy="20" r="8"/><circle cx="260" cy="20" r="8"/><rect x="12" y="74" width="16" height="16"/><rect x="42" y="74" width="16" height="16"/></g></svg>
++
++{small}
++
+ ### Side 2
+ 
+ **Exit box**
+```
+

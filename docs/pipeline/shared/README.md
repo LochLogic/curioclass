@@ -1,0 +1,29 @@
+# Shared pipeline files
+
+Copied unchanged on 2026-12-17 from the cloud project's shared folder, so PC and cloud sessions both find them in
+the repo. This folder is the home for them now: add new briefs, filing scripts and job packets here, not in the
+project folder. Nothing here is read by the gate or the site.
+
+**Cold readers never open this folder.** It holds earlier read reports and briefs. Where a brief says "the project's
+shared files", it means this folder.
+
+- [curriculum/](curriculum/): read briefs per layer and subject family (`<subject>-<layer>-reads/BRIEF.md`), the
+  retrofit and re-green recipes and filers (`retrofit-reads/`, README first; `regreen-reads/`), the Codex night-read
+  runner (`codex-night/night_reads.py`, older versions, queues and reports), the math grade 1 climb's job packets,
+  the math grade 2 unit 1 teacher-review packets (PDF), and the day-shape plan (`day-shape-endstate/PLAN.md`).
+- [curiosities/](curiosities/): build prompts for the Wrecking Yard and Chain Reaction curiosities.
+- [tools-rethink/](tools-rethink/): the per-tool audit tables behind "Rethinking the tool collection" (2026-12-08).
+- [reads-2026-12-01/](reads-2026-12-01/): science grade 3 key-read reports r35 to r40 and the Dec 1 read results and
+  choices.
+- [plan-docs/](plan-docs/): markdown exports of the plan docs (Claude Docs) that repo docs link to: the waterfall run
+  plan, the post-session cost review, the DATA and packet design, the Dec 15 pool plan, L54, the tool rethink, the
+  day-shape proposal and the Dec 8 close-out plan. The docs at their links may change later; these are snapshots.
+- [codex-night-reports-snapshot/](codex-night-reports-snapshot/): the night-read runner's Dec 1 state (run.log,
+  done.txt, exposed.txt and 34 reports), unpacked from the project's zip.
+- [uploads/](uploads/): files the owner uploaded to the project: the independent review of 2026-12-12 and its
+  evidence JSON, three research reports (PDF) behind the day shape and the sensitive-topics rules, and a grade 4 social
+  studies key review.
+
+Left out on purpose: Python bytecode (`__pycache__`), a git bundle used once to sync the PC (its commit is on main),
+the zip itself (unpacked above), site preview screenshots and uploaded screenshots, and anything private (funding,
+people, PC account details).

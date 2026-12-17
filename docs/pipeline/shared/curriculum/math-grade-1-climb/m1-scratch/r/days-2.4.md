@@ -1,0 +1,35 @@
+STATUS: PASS
+Line: days math-grade-1 33-36
+
+Read cold: d033.md to d036.md in full and in order. I checked each day against its block in the section plan, its days.csv row (all columns), its items (Ret, T, P, Q, N, X rows) and their wrongs, the errors, materials and handbacks rows, the pieces each day leans on, and the day 32 and day 37 hand-offs. Every day runs the day shape in its block's minutes: 33 is 5/10/10/21/9/5, 34 is 6/9/10/21/9/5, 35 is 8/10/8/20/9/5, 36 is 9/8/10/19/9/5. In every Together each child answers on a whiteboard. Every On your own has solo work on the page. dayshape.py does not list these days. Roster groups 2, 3, 4 and 5 follow day 32's group 1, and day 37 starts the fifth rotation with group 1. At home is 25, 25, 30 and 26 minutes. Safety holds: adult-cut paper pieces bigger than a small-parts tube, card clips, home objects too big to fit in a mouth, and no disclosure. The read found three FIRM faults, on days 34 and 35, all fixed in place. Verdict as found: FAIL. After fixes: PASS.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d034.md:7, 18 | FIRM | one-adult | On your own (plan field 6; s02-P34a to P34c) has each child alone move a First, Change or Result label onto a group. The day printed no labels. The only sets are day 33's per pair (materials.csv: per pair), so 15 sets serve 30 children who must work alone at the same time. | Print line now has "role-cards.md (the First, Change, Result row, cut apart)" per child. Before class now reads "For each child, fill a tray, fold a change marker and cut a role label set." |
+| d035.md:47-49 | FIRM | one-adult, timing | The 12-minute block after the strip ran 4 + 4 + 3 + 1 = 12 minutes of child work and count-back, with 0 minutes to hand out game sheets. The teacher had to read each ask aloud at minutes 0, 4 and 8, while the plan's two 5-minute small groups ran at the side table from minute 0 to 10. One adult cannot read to the class at minutes 4 and 8 while conferencing. | New timeline: minute 0 to 1, hand out sheets and read the game ask. 1 to 6, error C group. At 6, half a minute at the front to read the s02-P35c ask. 6.5 to 11.5, the Equality strip group. Last half minute, count pieces back. Children: P35a and P35b at 3.5 minutes each (1 to 8), then P35c (8 to 11.5). |
+| d035.md:49, 76-77, 109-113 | FIRM | key | Student page item 1, s02-P35c, prints "5 + 12 = 17 and 17 − 5 = 12" for Kai's cars. Item 2 on the same page, s02-P35r, is the error C fresh try "Kai has 5 cars. More come. Now 17. Mark the new cars." (key 12), so the page gives its answer away. At home also ran P35c before P35r. | The error C group folds item 1 under and does P35r in minutes 1 to 6, before P35c is read. P35c now comes with its story spoken ("Kai has five cars. More come. Now seventeen."), which it lacked. At home now runs Fresh try (P35r) before Same group (P35c). Data fix listed. |
+| d033.md:18 | SOFT | other | s02-P33e ("Two tags are striped") needs two striped tags. The envelopes held plain tags. | "fifteen tags (two of them striped)" (fixed). |
+| d033.md:111-127 | SOFT | other | The daycheck NOTE: the student page prints s02-P33f before s02-P33h, but the day uses P33h first (in Together). | None needed. P33h sits under Partners on the page. |
+| d034.md:34 | SOFT | rule4 | Together s02-T34a (11 + 2 = 13, flap on the 2: change) has the same shape as E34 (name the role of the box in a joining equation). The numbers differ and the plan prescribes it. | None, or let Together name only start and result. |
+| d035.md:38-39 | SOFT | rule4 | Together s02-T35b (19 − 3 = 16 → write the addition) has the same shape as E35 (removal situation equation → solution addition). The plan prescribes it; On your own only traces completed cards. | None. Noted for the key read. |
+| d035.md:49 | SOFT | one-adult | The Equality strip group is away from minute 6.5 to 11.5, so these children get about 5 minutes of the 10 minutes of game and page work. "They finish at their places" has no time left in the block. | Accept, or drop s02-P35c for those children. |
+| d035.md:71-79 | SOFT | other | Plan field 10 gives day 35 At home "retrieval 5". The day has no retrieval and uses those minutes for the fresh try. | Align one of the two (listed on the section report). |
+| d036.md:52 | SOFT | one-adult | "help every child" during scene 1 meant 30 children in about 5 minutes, 10 seconds each. | "help any child who is stuck" (fixed). |
+| d036.md:30 | SOFT | rule4 | Teach scene one (□ + 1 = 12, start 11) and s02-P36d (ends at 11) use 11, which is E36's answer (□ + 9 = 20). The equation and the task differ, and the plan prescribes the numbers. | None, or start Teach scene one at ten (□ + 1 = 11). This needs the plan line changed first. |
+
+Counts: 3 FIRM, 8 SOFT. Day 33: 0 FIRM, 2 SOFT. Day 34: 1 FIRM, 1 SOFT. Day 35: 2 FIRM, 3 SOFT. Day 36: 0 FIRM, 2 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead:
+- items.csv, s02-P35c: change it so it no longer prints s02-P35r's answer. Suggested: stem "19 − 14 = 5 and 5 + 14 = 19. Ring each 14.", answer "Both 14s ringed; they went in the box.", compute 19-5, value 14 (the Teach story). Or give s02-P35r fresh numbers. The day's fold-under can then go.
+- materials.csv, "paper role and relationship labels": per `pair` → `student` (day 34 On your own).
+- materials.csv, "match-a-picture game": per `pair` → `student` (day 35 On your own, each child alone).
+- handbacks.csv, row 34→35, Q34a to Q34f: where `own` → `warm-up`. Row 35→36, N35a to N35f: where `N` → `warm-up`. Both days hold the revision in the Warm-up, as the plan says.
+For the layer above: none beyond the section report: the s02.md register examples for C and F differ from errors.csv.
+Checked / not checked:
+- Checked: the order and content of every part against plan field 6 and the items; the minutes of every part and At home block; whiteboards in Together; solo page work and the small group from the last exit; the rotation of the six heard each day; the hand-backs of day 32 to 33 to 34 to 35 to 36 to 37 (exits, Q to day 35, N to day 36); exit and end items against the days.csv exit column; rule 4 for each exit; safety and disclosure.
+- Not checked: a blind solve of every item (the key read does that); the teacher-prose cap beyond daycheck; gate.py (not run, since other sections are being edited at the same time).
+The read found 3 FIRM. Fixed and re-checked:
+1. d034.md: one First, Change and Result label set printed and cut per child (print line and Before class).
+2. d035.md: On your own re-timed so that hand-out, asks and the two small groups do not overlap: 1 + 5 + 0.5 + 5 + 0.5 = 12 minutes for the teacher, 1 + 3.5 + 3.5 + 3.5 + 0.5 = 12 for the children. I trimmed the prose to stay under 900 words.
+3. d035.md: the error C group folds item 1 under and does P35r before P35c. P35c's story is spoken. At home order swapped.
+daycheck.py after fixes: clean (no FAIL lines; NOTEs only: student-page order on days 33 and 35, the latter by design with the fold-under)

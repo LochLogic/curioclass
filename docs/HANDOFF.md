@@ -72,7 +72,8 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   on purpose (COURSE-RUN.md, "The lanes"). Their open lane pull requests (#1410, #1415, #1423, #1435, #1531, #1566,
   #1580, #1581, #1652) hold work that still fails the gate or the chain lock: each is finished and merged, or
   closed, when its lane runs again. The next pool opens 2026-12-21 at 19:19 MST. Cost per piece:
-  [reviews/](reviews/) and the post-session review, https://claude.ai/artifact/17DYmqHwM6PQzYt2MBMFEV.
+  [reviews/](reviews/), [pipeline/LANE-NOTES.md](pipeline/LANE-NOTES.md) and the post-session review
+  ([pipeline/shared/plan-docs/](pipeline/shared/plan-docs/2026-12-12-codex-6-3-post-session-review.md)).
 - **The lesson day shape and engines** (Lemay, 2026-12-14; docs/courses/ENGINES.md, LESSON-DAY.md "The day
   shape"): a day is blocks (ELA K to 5 runs two); each block runs an engine (math `explicit`: Warm-up, Teach,
   Together, On your own, Partners, Exit ticket; 17 more, among them ELA 3 to 5 `skills`); every part name starts with
@@ -101,7 +102,7 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   to 7.4, days 147 to 150; key reads pass for unit 1 only (units 2 to 4 fixed, waiting for a blind reread).
 - **Math grade 2 unit 1** (draft PR #1324): 19 days in the day shape, written for a grade 2 teacher's review (the
   review that started the day shape, 2026-12-13). Her second look waits on the owner; then a fix pass, the key loop
-  and a final read. Packets are in the project's shared files, not here.
+  and a final read. Packets: docs/pipeline/shared/curriculum/math-grade-2-unit-1-review/.
 - **Work board:** curioclass.org/ops, rebuilt from main on every push by .github/workflows/ops.yml (scripts/ops_board.py to R2, served by worker/index.js; noindex, unlisted), not by the site deploy. Hatched blue cells (h) are Codex-read but held by the chain; the bubble says which grade or layer they wait for.
 - **Accessibility:** scripts/a11y scans the key pages in CI (`--strict`, not a required check).
 - **Funding outreach** is active and the owner sends everything. Funding files stay out of this public repository: docs/funding/ moved to the owner's PC archive on 2026-12-12 (it remains in git history).
@@ -116,7 +117,7 @@ time, before more days are written.
 - **Scopes and sequences** (steps 3 and 5): all 52 written, read by the expert and by Codex, fixed and through a
   structure pass (docs/courses/<course>/scope-and-sequence.md, data/plans/<course>/days.csv). The scope gate prints
   no rule 2 notes (social studies fixed 2026-11-15, later.csv L28).
-- **Unit plans**: all four core subjects green (2026-12-07 and 12-08, above). Brief templates: project files curriculum/<subject>-unit-reads/BRIEF.md ([pipeline/FINAL-READS.md](pipeline/FINAL-READS.md)).
+- **Unit plans**: all four core subjects green (2026-12-07 and 12-08, above). Brief templates: docs/pipeline/shared/curriculum/<subject>-unit-reads/BRIEF.md ([pipeline/FINAL-READS.md](pipeline/FINAL-READS.md)).
 - **Section plans and days**: the ladder runs wrote section plans and days for science K to 3 (328 days) and social studies and ELA K to 3 (1,056 days), all fixed and gated (above); the waterfall lanes (2026-12-11 and 12) wrote sections and days for math K, social studies grade 4 and the start of ELA K and science K, and sections up through the grades in the other subjects; the probe sections (US History I 5.2, World History I 3.4, science grade 5, Algebra II, ELA grade 11, science grade 7) have section plans only or a few days. Grade 4 math's older plans and 48 days, made under the retired pilot plan, are held for math's units (PRODUCTION-PATH; rework list in L13). The older Codex draft days (math kindergarten, science grades 4 and 5, social studies grades 4 and 5, part of ELA grade 4) were retired as drafts on 2026-12-08: each grade's section run writes its days fresh, and the drafts stay in git.
 - **The site**: live but not marketed (marketing starts when all curriculum is written and at least 75 percent of the instruments the written days name are built; Cory 2026-11-24, denominator restated 2026-12-13). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
@@ -154,7 +155,8 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
      unit plans; some sections and days still say "met, partly": align them at their next edit. PE days.csv day 229
      names three water rules health unit 13 lacks. PE unit plans 2 to 4 day tables are stale (`plan.py tables`).
    - SEL's 8 unit plans and section 3.2 to re-green; the library lane's wait on a failed key draw (grade 1 job 021).
-   - Recipes and briefs: the project's shared files, curriculum/retrofit-reads/ and curriculum/regreen-reads/.
+   - Recipes and briefs: docs/pipeline/shared/curriculum/retrofit-reads/ and .../regreen-reads/ ([pipeline/shared/](pipeline/shared/)).
+   - Lane costs and PC gotchas: [pipeline/LANE-NOTES.md](pipeline/LANE-NOTES.md).
 2. **Owner calls waiting:** the R2 go for math
    and ELA; the grade 2 teacher's second look (R4).
 3. **At the reset, on purpose:** restart the lanes the owner names (COURSE-RUN.md, "The lanes"): each worktree
@@ -175,6 +177,10 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
 
 Read [AGENTS.md](../AGENTS.md), then COURSE-RUN.md (PRODUCTION-PATH.md for background), [GLOSSARY.md](GLOSSARY.md), the decision log and
 [BASELINE.md](agents/decisions/BASELINE.md). The pipeline guide is [pipeline/README.md](pipeline/README.md).
+Everything a session needs lives in this repository: briefs, filing scripts, job packets, runners and markdown
+snapshots of the plan docs are in [pipeline/shared/](pipeline/shared/README.md) (moved from the cloud project's files
+on 2026-12-17). Put new ones there, never only in a project folder or a chat. Lane costs and PC gotchas:
+[pipeline/LANE-NOTES.md](pipeline/LANE-NOTES.md).
 
 The folders (the truth is the GitHub repository, branch `main`):
 
@@ -234,7 +240,7 @@ Each rule lives in one doc. Dated reports go in docs/reviews/; retired docs are 
 - There are no outside human readers: the expert, Codex, sensitivity, safety and answer-key agents take those
   places (settled 2026-11-14, see DESK-ANSWERS). Nothing here has been tried with a student or read by a working
   teacher, and the source search, the bar drafts and the standards check rest on agent reports.
-- Codex runs by script, with no clicks: the read runner night_reads.py (project shared files), the lanes
+- Codex runs by script, with no clicks: the read runner night_reads.py (docs/pipeline/shared/curriculum/codex-night/), the lanes
   (codex_lane.py, section_run.py). Usage runs out at times; every runner stops softly and resumes where it left off.
 - Questions for Cory go on the Review Desk (address in docs/agents/RUNBOOK.md) as question cards with a pick, and
   are said in chat too. A card's status goes from `question` to `answered`; Cory answers in a comment. Sara's
