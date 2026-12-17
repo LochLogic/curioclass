@@ -65,7 +65,9 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   2026-12-16 at 11:20 MST, on Lemay's word, every lane task (40 Curio* tasks, math too) was disabled, runners killed,
   the old `_work\lanes\sd-*-old` worktrees removed (untracked files and old job logs saved in
   `_scratch\lanes-old-saved-20261216\`), and each lane's last job and wait written to
-  `_scratch\sd-lanes\END-STATE-20261216.md` on the PC. Pool resets 2026-12-21 19:19 MST; PC user env
+  `_scratch\sd-lanes\END-STATE-20261216.md` on the PC (copy: pipeline/shared/pc-sd-lanes/). A stray copy,
+  `_work\lanes\sd-health-buildcopy` (not a worktree, from 2026-12-14), is still on the PC: delete it once checked.
+  Pool resets 2026-12-21 19:19 MST; PC user env
   CURIO_SOFT_FLOOR=1. For unit 8's reads: days 158 and 159 have 21 solo minutes, not 25; day 160 has a 5-minute exit,
   not the planned 15-minute exit and response; retrieval is blank on 159 and 160; E151 reuses day 2's dot case.
   Runner gap: after the lead clears a `:stopped` wait the lane exits instead of going on (restart it). All 40 lane tasks are disabled with their setups saved; they restart only

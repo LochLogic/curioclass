@@ -17,7 +17,11 @@ shared files", it means this folder.
   choices.
 - [plan-docs/](plan-docs/): markdown exports of the plan docs (Claude Docs) that repo docs link to: the waterfall run
   plan, the post-session cost review, the DATA and packet design, the Dec 15 pool plan, L54, the tool rethink, the
-  day-shape proposal and the Dec 8 close-out plan. The docs at their links may change later; these are snapshots.
+  day-shape proposal and the Dec 8 close-out plan, plus two HTML pages (kept as HTML, with a markdown copy): the
+  lesson-day research review and the lesson-day end state and roadmap. The docs at their links may change later;
+  these are snapshots.
+- [site-mockups/](site-mockups/): the source files of the "course-first mock-ups" design canvas (Main, Day, Homes).
+  They render only inside the design artifact; read them as HTML source.
 - [codex-night-reports-snapshot/](codex-night-reports-snapshot/): the night-read runner's Dec 1 state (run.log,
   done.txt, exposed.txt and 34 reports), unpacked from the project's zip.
 - [pc-sd-lanes/](pc-sd-lanes/): a copy of the PC's lane runbook folder `S:\CurioClass\_scratch\sd-lanes\` as of
@@ -30,4 +34,4 @@ shared files", it means this folder.
 
 Left out on purpose: Python bytecode (`__pycache__`), a git bundle used once to sync the PC (its commit is on main),
 the zip itself (unpacked above), site preview screenshots and uploaded screenshots, and anything private (funding,
-people, PC account details).
+people, analytics, accounts).
