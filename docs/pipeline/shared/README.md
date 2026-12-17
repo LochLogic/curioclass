@@ -20,6 +20,10 @@ shared files", it means this folder.
   day-shape proposal and the Dec 8 close-out plan. The docs at their links may change later; these are snapshots.
 - [codex-night-reports-snapshot/](codex-night-reports-snapshot/): the night-read runner's Dec 1 state (run.log,
   done.txt, exposed.txt and 34 reports), unpacked from the project's zip.
+- [pc-sd-lanes/](pc-sd-lanes/): a copy of the PC's lane runbook folder `S:\CurioClass\_scratch\sd-lanes\` as of
+  2026-12-17: README.md (start, stop, restart, conflict rule), END-STATE-20261216.md, the wrappers and helper scripts.
+  The PC copy is the one the tasks run; keep this one in step when the runbook changes. Left out: `.bak` files, a log
+  and the exported task XMLs.
 - [uploads/](uploads/): files the owner uploaded to the project: the independent review of 2026-12-12 and its
   evidence JSON, three research reports (PDF) behind the day shape and the sensitive-topics rules, and a grade 4 social
   studies key review.

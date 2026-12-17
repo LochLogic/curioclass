@@ -2,8 +2,8 @@
 
 Moved here on 2026-12-17 from the cloud project's notes, so a PC or cloud session can find them in the repo. The
 rules for running lanes are in [COURSE-RUN.md](../COURSE-RUN.md) ("The waterfall", "Retrofit lanes", "The lanes");
-the start, stop and restart runbook is on the PC (`_scratch\sd-lanes\README.md`), with the Dec 16 end state in
-`_scratch\sd-lanes\END-STATE-20261216.md`. Plan docs behind these numbers: [shared/plan-docs/](shared/plan-docs/).
+the start, stop and restart runbook is on the PC (`_scratch\sd-lanes\README.md`, copied to
+[shared/pc-sd-lanes/](shared/pc-sd-lanes/README.md)), with the Dec 16 end state in `END-STATE-20261216.md` beside it. Plan docs behind these numbers: [shared/plan-docs/](shared/plan-docs/).
 
 ## Cost (measured, Dec 11-16)
 
