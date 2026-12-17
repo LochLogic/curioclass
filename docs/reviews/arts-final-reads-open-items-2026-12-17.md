@@ -2,6 +2,13 @@
 
 All 132 Gemini unit plans (dance, media arts, music, theater, visual arts; grades K to 2, 3 to 5 and 6 to 8) got Claude final reads from the PC. Fixes inside the unit plans are already made. The items below need a change in a layer above the unit plan, or an owner's call. Reader reports are kept outside the repo.
 
+## Decided (Cory, 2026-12-17)
+
+Owner calls 1 to 6 below are decided (DESK-ANSWERS.md): 1 swap Wiley out; 2 "a vessel (a jar or a plate)"; 3 browser
+check the Ministry lesson page, else allow a steady-beat clap; 4 a reputable museum, library, festival or reference
+page with description and stills counts, swap only works with none; 5 drop the second site dance; 6 split at natural
+breaks. Claude makes every fix below and re-greens each node.
+
 ## Owner calls
 
 1. **Kehinde Wiley, visual arts 6 to 8 unit 9** (the Obama portrait; frame row 9, days.csv day 129). Museums paused his shows in June 2024 after assault accusations. A February 2025 suit (Ogechi Chieke, New York) is unresolved. In August 2026 the State Department removed his painting from the Santo Domingo embassy and cited the claims. He denies them. The unit plan keeps the work for now. The Rigaud plus the frame's self-portrait candidate would still carry VA:Re7.1.8a. Keep or swap?
