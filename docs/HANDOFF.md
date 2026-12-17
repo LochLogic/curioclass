@@ -47,9 +47,11 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   requests merge on the gate alone; its "Outside scope" step (PR #662) fails any file the issue does not list.
   Tools, Recess and site work take hand-written `outside-ok` issues.
 - **Arts and Music is Gemini's** (written from open issues; Claude's final reads run without asking since 2026-12-10).
-  Every arts unit plan through grade 2 is green but visual arts K to 2 (Gemini's reads only, 2026-12-10). Gemini's grades 3 to 5 and 6 to 8 unit plans landed with
-  contributor reads on 2026-12-15 and 12-16 (PRs #1640, #1662 to #1667) and wait for Claude's final reads
-  (`chain.py queue --final`). Keep arts out of Codex queues. The other chain subjects build from the generic kit
+  Every arts unit plan is green (Claude final reads from the PC, 2026-12-17: all 132 grades K to 2, 3 to 5 and 6 to 8
+  units in visual arts, dance, media arts, music and theater, with fix passes re-read cold) except two that failed on
+  the frame: visual arts K to 2 unit 7 (jar or plate) and music 6 to 8 unit 12 (no published "Sambalele" clap). Frame
+  and days.csv fixes and six owner calls (Kehinde Wiley, works with no open source, sections over the 15-day cap) are in
+  [reviews/arts-final-reads-open-items-2026-12-17.md](reviews/arts-final-reads-open-items-2026-12-17.md). Keep arts out of Codex queues. The other chain subjects build from the generic kit
   (data/kits/subjects.csv, `scripts/kit.py`; PR #687).
 - **Codex lanes** (COURSE-RUN.md, "The waterfall" and "The lanes"): scripts/codex_lane.py on the owner's PC, one
   scheduled task and one worktree per lane. Two runs so far. The waterfall (2026-12-11 to 12) wrote sections and
@@ -140,9 +142,9 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades.
 
 1. **Until the pool resets (2026-12-21, 19:19 MST), Claude in the cloud or on the PC:** every non-arts progression,
-   frame, scope and unit plan is green (math grade 1's scope delta read passed, PR #1672). Next: Claude final reads
-   of the Arts and Music unit plans (132 units: visual arts K to 2, which never had its final reads, and every arts
-   subject's grades 3 to 5 and 6 to 8); the math grade 1 reads left (sections 7.1 to 8.3 and days 126 to 160 have no
+   frame, scope and unit plan is green (math grade 1's scope delta read passed, PR #1672). Next: the Arts and Music
+   open items (frame and days.csv fixes are Gemini's; the owner calls are Cory's; reviews/arts-final-reads-open-items-2026-12-17.md);
+   the math grade 1 reads left (sections 7.1 to 8.3 and days 126 to 160 have no
    read on file; these are also math's R2 evidence); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
    curioclass.org/ops; recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens").
    Known leftovers:
