@@ -1,6 +1,0 @@
-d082.md: clean
-d083.md: clean
-d084.md: clean
-d085.md: clean
-d086.md: clean
-days in section: [82, 83, 84, 85, 86]
