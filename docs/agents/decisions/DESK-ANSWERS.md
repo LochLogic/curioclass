@@ -2929,3 +2929,17 @@ lanes", "The lanes") and ENGINES.md.
   the cloud or on the PC"). `chain.py trust` also accepts commits signed with a key in data/trust/allowed_signers (as
   it stands on the base); the PC key is used only by the `S:\CurioClass\_work\claude` worktree, never by a lane
   (AGENTS.md, "The lock"; FINAL-READS.md). The read briefs move from the cloud project's shared files into the repo.
+- **Arts final-read open items** (Cory, 2026-12-17, chat picks; reviews/arts-final-reads-open-items-2026-12-17.md):
+  visual arts K to 2 unit 7: the frame, scope and day 103 say "a vessel (a jar or a plate)" and the plan keeps the
+  Martinez plate. Music 6 to 8 unit 12: check the Ministry of Education lesson page in a browser; if it gives no clap,
+  the frame and day 181 allow a steady-beat clap the class adds. Kehinde Wiley is swapped out of visual arts 6 to 8
+  unit 9. Where no open copy exists, a reputable museum, library, festival or reference page with description and
+  stills counts; swap only works with no such page. Dance 6 to 8 unit 9 drops the second site dance. The ten sections
+  over 15 days split at natural breaks. Claude makes all the frame, days.csv and unit day-list fixes now (measured:
+  about 12M subagent tokens, about 11M of it the re-reads Claude owes either way), then re-greens each node.
+- **Pool work before 2026-12-21** (Cory, 2026-12-17): besides the arts fixes, ELA 4 days 74 to 80, SEL's re-green
+  with library grade 1 job 021, and the L68 sensitivity read. ELD K to 2 talk tasks and the PE and health tidy-up wait
+  for their next edit.
+- **ASL stays paused** (Cory, 2026-12-17, L93): no reader yet, so no ASL progression, scope or page is written.
+- **Spanish family notes** (Cory, 2026-12-17, L48): never machine-only; the English note ships and the Spanish one
+  says coming soon until a qualified reader checks a batch.

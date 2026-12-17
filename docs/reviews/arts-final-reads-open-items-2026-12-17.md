@@ -2,6 +2,27 @@
 
 All 132 Gemini unit plans (dance, media arts, music, theater, visual arts; grades K to 2, 3 to 5 and 6 to 8) got Claude final reads from the PC. Fixes inside the unit plans are already made. The items below need a change in a layer above the unit plan, or an owner's call. Reader reports are kept outside the repo.
 
+## Decided (Cory, 2026-12-17)
+
+Owner calls 1 to 6 below are decided (DESK-ANSWERS.md): 1 swap Wiley out; 2 "a vessel (a jar or a plate)"; 3 browser
+check the Ministry lesson page, else allow a steady-beat clap; 4 a reputable museum, library, festival or reference
+page with description and stills counts, swap only works with none; 5 drop the second site dance; 6 split at natural
+breaks. Claude makes every fix below and re-greens each node.
+
+**Done (Claude, 2026-12-17, PC).** Every fix below is made in the frames, scopes, days.csv rows and unit plans of all
+eleven courses, and every changed node is green again (a fix pass then an independent final read, each cold; units
+whose own text did not change but whose scope did were re-read the same way). Lead calls made on the way: the 15-day
+figure is only a skeleton flag (the section-cuts step later cuts every unit into 1 to 6 day sections), so splits were
+made only where listed or already begun (dance 6 to 8 unit 5; media arts 6 to 8 unit 2; theater 6 to 8 units 1, 5, 9;
+visual arts 6 to 8 units 5, 9; music 6 to 8 units 1, 2, 9, 10). Discipline words follow APPROACH's three to five, so
+media arts 3 to 5 now has five words in every unit. The Ministry page for call 3 returned 404 behind its check, so the
+steady clap the class adds stands; the IMSLP lyrics of Andrade's 1928 print show one voice, numbered verses and a
+refrain, no call and response, so music 6 to 8 now says verses and refrain (any group split is the class's
+arrangement) and keeps verse 1 cut. Wiley's place in visual arts 6 to 8 unit 9 went to the Rigaud and Morimura's
+*Daughter of Art History: Princess A* (1990, Wakayama). Media arts 6 to 8 unit 3 swapped Gravity (PG-13) for E.T.
+(PG). Media arts 6 to 8 unit 8 keeps *The Birth of a Flower* through the BFI page's description; that page's only
+still is from *Minute Bodies* (2016), so swap the film if that is not enough.
+
 ## Owner calls
 
 1. **Kehinde Wiley, visual arts 6 to 8 unit 9** (the Obama portrait; frame row 9, days.csv day 129). Museums paused his shows in June 2024 after assault accusations. A February 2025 suit (Ogechi Chieke, New York) is unresolved. In August 2026 the State Department removed his painting from the Santo Domingo embassy and cited the claims. He denies them. The unit plan keeps the work for now. The Rigaud plus the frame's self-portrait candidate would still carry VA:Re7.1.8a. Keep or swap?
