@@ -8,9 +8,9 @@ Only Claude turns a layer green (AGENTS.md, "Reads and stamps"). This page is ho
 - **One fresh agent per course** for frames and scopes, **per two to four units** of one course for unit plans, in a
   cloud session (the gate trusts only Claude's signed commits). Fetch main right before launching: a fix that lands
   mid-read makes the read stale.
-- **The brief** is one template per layer and subject family, kept in the project's shared files
-  (`curriculum/<subject>-<layer>-reads/BRIEF.md`; placeholders such as `{course}`, `{units}`, `{rows}`, `{rubric}`).
-  Every brief carries: read cold (no reviews, earlier reports, shared files or git history); the layer read and the
+- **The brief** is one template per layer and subject family, kept in [shared/curriculum/](shared/curriculum/)
+  (`docs/pipeline/shared/curriculum/<subject>-<layer>-reads/BRIEF.md`; placeholders such as `{course}`, `{units}`, `{rows}`, `{rubric}`).
+  Every brief carries: read cold (no reviews, earlier reports, docs/pipeline/shared/ or git history); the layer read and the
   green layers above it, which are never edited; layers align up ("For the layer above", "For the layers below");
   the FIRM list (AGENTS.md, "What a read fails on") with at most about eight SOFTs; fix every FIRM in the layer's own
   home only, the smallest change; then the output shape below.
@@ -43,8 +43,8 @@ Only Claude turns a layer green (AGENTS.md, "Reads and stamps"). This page is ho
 ## Sections and days (math kindergarten, 2026-12-13)
 
 One fresh agent reads a section's plan, its pieces and its days together, so the unit plan and data are read once
-for both layers; a section of more than about 8 days gets two readers who split the days. The brief is in the
-project's shared files (`curriculum/math-k-section-day-reads/BRIEF.md`, slots `{sec}`, `{uu}`, `{m}`, `{days}`).
+for both layers; a section of more than about 8 days gets two readers who split the days. The brief is
+`docs/pipeline/shared/curriculum/math-k-section-day-reads/BRIEF.md` (slots `{sec}`, `{uu}`, `{m}`, `{days}`).
 What it carries beyond the frame and scope briefs:
 
 - **Mechanical first.** The reader runs a per-section check (lesson.py's day and piece checks, printday and keyprep
@@ -79,8 +79,8 @@ unit for the key loop with directions, about 11M for the course.
 
 ## Lane runs and re-greens (2026-12-13 to 12-15)
 
-Briefs and filing scripts from these runs are in the project's shared files, curriculum/retrofit-reads/ (README.md
-first) and curriculum/regreen-reads/.
+Briefs and filing scripts from these runs are in docs/pipeline/shared/curriculum/retrofit-reads/ (README.md
+first) and docs/pipeline/shared/curriculum/regreen-reads/.
 
 - **Why green nodes drop after a lane run.** `coursegen.py` plan-fix and cleanup jobs edit green unit plans by design;
   DATA and DAY jobs fill days.csv cells; a lane files a Codex contributor re-read after a Claude final. Scope stamps

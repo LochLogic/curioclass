@@ -226,3 +226,18 @@ load data as you browse, and the reader prints the open view only.
 5. **Community pieces**: report a problem (the existing contact form with the page filled in), the corrections
    page, try a unit sign-up.
 6. **At home view and sub-ready days**, as the lesson writers add those blocks to each unit.
+
+## Owner preferences carried from the project notes (Lemay, 2026-12-01 to 12-16; moved here 2026-12-17)
+
+- **Go-live order:** science K to 3 first, as a noindex preview, on the owner's word (course_pages.SHOWN_COURSES);
+  other courses as each passes sign-off and key reads. Live courses stay noindex until marketing starts. The credit
+  line is generic ("adapted from an openly licensed curriculum", no base text named). The Key view stays public, with
+  a note.
+- **Under construction:** work in progress may be visible (2026-12-11). The browse page is a grade-first map of all
+  subjects, with empty blocks (PR 891).
+- **Open:** frame "What students learn" cells read half code, half prose. The owner wants readability options to
+  pick from (a display split, a derived plain blurb, a plain/planner toggle); none chosen yet. The overlap between the
+  course page and the Front Office waits for a larger site-design plan; print must be customizable.
+- **/ops** (unlisted, curioclass.org/ops/): the owner's main view is Stage by stage, and every green cell should open
+  its file and its passing read. Built by ops.yml on every push; a burst of merges can make it lag.
+- **GitHub-only builds:** about 383 MB of pictures and some tool bundles live only on the PC and in R2 (SITE.md).

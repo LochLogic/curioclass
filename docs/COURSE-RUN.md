@@ -42,7 +42,8 @@ two units per reader behind them. The first retrofit of every written core day f
 
 **The lanes** (how they run). Each lane is a scheduled task on the owner's PC with its own worktree and
 `lane/<lane>` branch; the runbook for starting, stopping and restarting them is on the PC
-(`_scratch\sd-lanes\README.md`). Rules learned the hard way:
+(`_scratch\sd-lanes\README.md`); measured costs and PC gotchas are in pipeline/LANE-NOTES.md. Rules learned the hard
+way:
 
 - A lane waits on a key in `build/lanes/<lane>/WAITING` (a gate, `r2:`, `r3:`, `proof:`, `skills:`); the lead clears
   a key by a merged pull request that adds it to data/lanes/cleared.txt.

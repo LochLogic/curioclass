@@ -1,0 +1,17 @@
+STATUS: PASS
+RIPPLE: none
+Line: delta section:math-grade-1:3.4
+
+One line changed since the final read of 2026-12-13: the E56 Shape line in courses/math-grade-1/u03-4/key-exits.md:59 now lists the day 56 split practice as 8 + 3, 7 + 4, 9 + 8 and 2 + 9 (it said 6 + 5 for the second sum). It matches the data and the plan: items.csv s03-X56 holds the same Shape text, the s03-P56-1 to s03-P56-4 rows are 8 + 3, 7 + 4, 9 + 8 and 2 + 9 (keys 11, 11, 17, 11), the section plan's day 56 line (docs/courses/math-grade-1/u03-4.md:104) and E56 Shape (line 42) list the same four, and split-and-trace.md prints them in that order. The math holds (7 + 4 = 7 + 3 + 1 = 11), the claim is true (no practice uses 9 + 7 or prints 10 + □), and the change moves the practice off S67's numbers (5 and 6), as handbacks.csv row 74 already intends. The line sits in a teacher-only key, so nothing on a child's page gives an answer away; wrongs.csv s03-X56 (7, error C) is unchanged and still matches line 57. Verdict: PASS. Nothing below the section copies this line, so RIPPLE: none.
+
+| file:line | FIRM or SOFT | what | fix |
+|---|---|---|---|
+| data/plans/math-grade-1/items.csv:989 (s03-P56-2 note) | SOFT | The note "written over the printed 6 + 5" describes the sheet's history. The sheet now prints 7 + 4, so the note may confuse a reader. | Optional data tidy for the lead: drop the history phrase. |
+
+## Data fixes for the lead
+
+None needed. (Optional SOFT tidy: the s03-P56-2 note, above.)
+
+## Fixed and re-checked
+
+Nothing to fix.
