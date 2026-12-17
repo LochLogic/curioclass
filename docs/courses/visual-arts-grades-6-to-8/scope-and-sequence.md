@@ -63,7 +63,7 @@ Samples VA:Cr2.1.6a (a short value study in a dry material unit 1 did not use), 
 
 - **Arc.** Lascaux and Leang Tedongnge open how art shows its era; keeping flat, 3D and digital work; the Seminole tribe's Ah-Tah-Thi-Ki Museum and patchwork; mounting and labels; a display plan drawn, critiqued, revised and hung for the year-end family show.
 - **Why here.** The year ends with a show of the year's kept work.
-- **Assessments.** Baseline look day 52; practice before the check: day 53 (the three-column chart on a second set of works, VA:Pr4.1.6a, partner-marked, nothing scored); end-of-unit day 61 (VA:Pr4.1.6a, VA:Cn11.1.6a written; VA:Pr5.1.6a, VA:Pr6.1.6a from the kept plan and response); respond day 62.
+- **Assessments.** Baseline look day 52; practice before the check: day 53 (the three-column chart on a second set of works, VA:Pr4.1.6a, partner-marked, nothing scored); end-of-unit day 61 (VA:Pr4.1.6a, VA:Cn11.1.6a written; VA:Pr5.1.6a, VA:Pr6.1.6a from the kept plan and response); respond day 62. The source-based response drafted on day 56 gets the teacher's feedback line before the day 58 revision.
 - **Retrieval.** Day 50 opener retrieves va-g5-show and va-g5-museum; day 56 va-g6-ideas and va-g6-judge.
 - **Four processes.** Present 50 to 55, 57 to 61; create 55 (the display plan drawn as a design for viewers and checked on unit 3's design-brief look-for, practice of VA:Cr2.3.6a, no claim; daily evidence line on technique and change); respond 49, 51, 56, 57, 60, 61; connect 49, 51, 56, 57, 61; respond day 62. Critique day 57, revision day 58.
 - **Candidate.** Kept at no day cost: the Seminole museum pages checked open and free when the unit plan is written, with a local museum named as the alternative.
@@ -83,6 +83,7 @@ Samples VA:Cr1.2.6a (a new planning page for a question the student picks from t
 - **Retrieval.** Day 66 opener retrieves va-g6-look and va-g6-craft.
 - **Four processes.** Create 66 to 70, 72 to 77, 81; present 78; respond 65, 67, 71, 72, 78 to 81; connect 65, 66, 71, 76, 79; respond day 82. Critique day 72, revision day 73.
 - **Candidate.** Kept: a living maker's work shown online and in a gallery, day 79.
+- **Sections.** Two, split at the project boundary: 5.1 (days 65 to 69: the hook, washes and dry brush, Fan Kuan, and the long piece planned) and 5.2 (days 70 to 82: the five sessions of the long piece with Rockwell, the critique, the duty when sharing, the showing, the end-of-unit assessment and respond).
 - **Leave-out (frame).** A unit the course page names (the Benin plaques, made for the royal palace and taken in 1897, studied by looking only). The unit plan decides whether a content note to families is needed for the 1897 taking (APPROACH). A school or family may swap a work, which keeps the unit, its showing and its ids, or leave the unit out for its community's reasons; then the course page and the family note name the ids not claimed that year: VA:Re7.1.7a, VA:Re7.2.7a, VA:Cr2.1.7a, VA:Cr2.2.7a. Never a short-year or time cut.
 - **Once a week (9 sessions).** Check and respond stay whole; 65 and 66, 67 and 68, 69 and 70, 71 and 72 merge in pairs; 73 to 75 merge (day 74's drill is day 75's opener); 76 and 77 merge; 78 and 79 merge (the living maker's two displays studied at the showing); day 80 (practice, nothing scored) is dropped.
 
@@ -129,12 +130,13 @@ Samples VA:Cr1.2.7a, VA:Re8.1.7a and VA:Re9.1.7a. It draws on units 6 and 7; uni
 
 ### Unit 9. Taste, image and borrowing (days 129 to 146, weeks 1 to 9)
 
-- **Arc.** Rigaud's Louis XIV and Wiley's Obama open the image a sitter projects; one-color then two-color relief prints with registration and a planned risk; copyright, fair use and open licenses on case cards; Cheri Samba and the settings where images sway; an edition of three with source labels and a showing.
+- **Arc.** Rigaud's Louis XIV opens the image a sitter projects; one-color then two-color relief prints with registration and a planned risk; copyright, fair use and open licenses on case cards; Cheri Samba and the settings where images sway; an edition of three with source labels and a showing.
 - **Why here.** It opens the year with the grade 8 look and craft; its source labels carry into unit 11.
 - **Assessments.** Baseline look day 131; end-of-unit day 145 (VA:Re7.1.8a, VA:Re7.2.8a written; VA:Cr2.1.8a, VA:Cr2.2.8a from the edition, risk log and label card); respond day 146. Day 144 is practice, nothing scored; dropped on the once-a-week path and the short year. The risk log carries the planned risk and one thing invented (days 134, 140), and the day 145 look-for names both, so all of VA:Cr2.1.8a (try, invent and risk) is met.
 - **Retrieval.** Day 130 opener retrieves va-g7-look and va-g7-craft.
 - **Four processes.** Create 130 to 136, 138 to 141, 145; present 143; respond 129, 137, 139, 142 to 145; connect 129, 130, 132, 133, 137, 142; respond day 146. Critique day 139, revision day 140.
-- **Candidate.** Kept: a living maker's self-portrait from Asia or Latin America, day 142.
+- **Candidate.** Kept: a living maker's self-portrait from Asia or Latin America, day 142, the unit's second portrait for VA:Re7.1.8a beside the Rigaud.
+- **Sections.** Two, split at the project boundary: 9.1 (days 129 to 137: the hook, one-color printing, copyright and borrowing, the plate drawn, Samba and the settings) and 9.2 (days 138 to 146: the edition printed, critiqued and finished, the self-portrait, the showing, the end-of-unit assessment and respond).
 - **Once a week (9 sessions).** Check and respond stay whole; 129 and 130, 131 and 132, 133 and 134, 135 and 136 (day 135's drill is the opener), 137 and 138, 139 and 140 merge in pairs; 141 to 143 merge (day 142's candidate cut to a ten-minute look at the showing); day 144 (practice, nothing scored) is dropped.
 
 ### Unit 10. Art of everyday life now (days 147 to 160, weeks 10 to 16)

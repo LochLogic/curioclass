@@ -54,7 +54,10 @@ Course `theater-grades-3-to-5`, grades 3 to 5 as three years in one file, draft,
   commedia types (unit 1), kyogen (2), Holder's Wiz designs and Roadside Theater's community plays (3), the griots and
   the Sosso-Bala (4), wayang kulit (5), Chaplin and Deaf West Theatre (6), tholu bommalata and FastHorse's Peter Pan
   (7), the meddah, Mhlophe and the Dionysus festival (8), the Tin Soldier's ending (9), pansori (10), the grape
-  strike and Laedza Batanani (11), the Zuni Poor Turkey Girl and the Cinderella stepfamily (12). Every tie to a
+  strike and Laedza Batanani (11), Rhodopis (or the Zuni Poor Turkey Girl only if Zuni sources open it) and the
+  Cinderella stepfamily (12). Content notes to families go home for units 3 (two witches die in the Oz book and The
+  Wiz), 6 (in The Gold Rush a man shoots two lawmen) and 12 (the killings in Ye Xian); unit 4's retelling leaves out
+  the Grimms' attack on the robber, so it needs none. Every tie to a
   student's own life or community offers an invented or public option marked the same, and carries health's steps
   for "If a student tells you something". The experience items of TH:Re8.1.3a, TH:Re8.1.4a and TH:Re8.1.5a are the
   one exception: the standard asks for the student's own experiences, so at least one comes from this year's theater
@@ -328,7 +331,8 @@ voices.
 
 Days 183 to 192, weeks 28 to 32 of year 5. *How do different cultures tell the same story, and how do we judge a play fairly?*
 
-Arc: three Cinderella tellings compared (Ye Xian, Perrault's Cendrillon, the Zuni Poor Turkey Girl read only), the
+Arc: three Cinderella tellings compared (Ye Xian, Perrault's Cendrillon, Rhodopis read only, or the Zuni Poor Turkey Girl in its place only if Zuni
+sources open it), the
 hidden-thought line, the First Folio's stage directions as a source for terms and customs, a class judging guide,
 then one rehearsal day with critique and revision, the showing, the written day, respond and the family showing that
 closes the band. Order: the comparison comes before the choice of telling; the stage terms come before the script

@@ -243,7 +243,7 @@ unit 3 (waves, weeks 11 to 14) runs, so its note carries the frame's bridge: wav
 
 ### Unit 7. Styles inside one genre (days 99 to 114, weeks 18 to 25)
 
-**Arc.** Beach Birds and its chance order hook the unit (99). Day 100 retrieves unit 3's tools and traditions and
+**Arc.** Beach Birds and the chance that set its lighting hook the unit (99). Day 100 retrieves unit 3's tools and traditions and
 alters tools, chance draw included (DA:Cr2.1.4a). Locking and popping carry DA:Re7.1.4a (102) and DA:Re7.1.4b (103);
 Beach Birds' meaning from moves, idea and setting carries DA:Re8.1.4a (105); the reason card carries DA:Re9.1.4a
 (106). The study around one main idea grows from the unit 6 idea card (107, DA:Cr2.1.4b), is built (108), critiqued
