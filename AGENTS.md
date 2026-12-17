@@ -145,7 +145,7 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   core four; world languages stay shelved). An arts course hangs from its band and strand of
   data/progressions/arts.csv; any other course hangs from its grade's progression node (prog:<subject>:<grade>), or a
   band node over several grades, green only while every grade in it is. Switching a subject on is the owner's call;
-  Claude's final reads on file are then carried as final (`chain.py carry`, from a cloud session). A frame or scope
+  Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
@@ -168,7 +168,10 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   which refuses a node whose latest record is not a contributor's passing read of that same text. The gate's "Trusted
   final reads" step (`chain.py trust`) enforces it in git, not by name: every final pass row a pull request adds must
   come from a commit GitHub verifies as signed by a `chain.TRUSTED_LOGINS` account, today only `claude` (Claude's cloud
-  sessions sign their commits; a Remote Control session on the PC does not, so final reads are filed from the cloud).
+  sessions), or a commit signed with a key in data/trust/allowed_signers as that file stands on the base (Claude on
+  the owner's PC). Cloud or PC makes no difference (Cory, 2026-12-16): on the PC, Claude files final reads from the
+  `S:\CurioClass\_work\claude` worktree, whose per-worktree git config signs every commit with
+  `C:\Users\Cory\.ssh\curio_claude_sign`. Only that worktree signs; the lanes and the main checkout never do.
   A mechanical `regreen` of a final read keeps it final, and stamp rows on file are never edited or removed.
   `chain.py queue --final` lists the final reads that are ready. A final read that fails is filed with `--final` too:
   the node shows red, its layer issue reopens with the report linked, and the next final read waits until the

@@ -47,7 +47,7 @@ The older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/h
   requests merge on the gate alone; its "Outside scope" step (PR #662) fails any file the issue does not list.
   Tools, Recess and site work take hand-written `outside-ok` issues.
 - **Arts and Music is Gemini's** (written from open issues; Claude's final reads run without asking since 2026-12-10).
-  Every arts unit plan through grade 2 is green. Gemini's grades 3 to 5 and 6 to 8 unit plans landed with
+  Every arts unit plan through grade 2 is green but visual arts K to 2 (Gemini's reads only, 2026-12-10). Gemini's grades 3 to 5 and 6 to 8 unit plans landed with
   contributor reads on 2026-12-15 and 12-16 (PRs #1640, #1662 to #1667) and wait for Claude's final reads
   (`chain.py queue --final`). Keep arts out of Codex queues. The other chain subjects build from the generic kit
   (data/kits/subjects.csv, `scripts/kit.py`; PR #687).
@@ -136,11 +136,11 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades.
 
-1. **Until the pool resets (2026-12-21, 19:19 MST), in the cloud:** every non-arts progression, frame, scope and
-   unit plan is green except math grade 1's scope (PR #1322 changed days.csv rows for days 147 to 150; it needs one
-   delta read of `ss:math-grade-1`; re-green PR #1671, 2026-12-16). Next:
-   Claude final reads of the Arts and Music grades 3 to 5 and 6 to 8 unit plans; the
-   math grade 1 reads left (above); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
+1. **Until the pool resets (2026-12-21, 19:19 MST), Claude in the cloud or on the PC:** every non-arts progression,
+   frame, scope and unit plan is green (math grade 1's scope delta read passed, PR #1672). Next: Claude final reads
+   of the Arts and Music unit plans (132 units: visual arts K to 2, which never had its final reads, and every arts
+   subject's grades 3 to 5 and 6 to 8); the math grade 1 reads left (sections 7.1 to 8.3 and days 126 to 160 have no
+   read on file; these are also math's R2 evidence); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
    curioclass.org/ops; recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens").
    Known leftovers:
    - ELA R2: grade 4 unit 2's reads pass on branch `claude/ela4-r2` (lane/ela now points at it) except days 74 to 80 (day 77
