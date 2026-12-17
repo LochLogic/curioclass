@@ -2925,3 +2925,7 @@ lanes", "The lanes") and ENGINES.md.
   K to 2 subject uses one scale (PR #1671). Lower layers align at their next edit.
 - **Science K to 3 re-signed off** (2026-12-16, on Lemay's pre-approval) after their retrofit final reads (PR #1670).
 - **Open, waiting on the owner:** the R2 go for math and ELA.
+- **Final reads from the PC count the same as the cloud** (Cory, 2026-12-16: "it should not matter if I use Claude in
+  the cloud or on the PC"). `chain.py trust` also accepts commits signed with a key in data/trust/allowed_signers (as
+  it stands on the base); the PC key is used only by the `S:\CurioClass\_work\claude` worktree, never by a lane
+  (AGENTS.md, "The lock"; FINAL-READS.md). The read briefs move from the cloud project's shared files into the repo.

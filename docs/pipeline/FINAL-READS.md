@@ -6,7 +6,9 @@ Only Claude turns a layer green (AGENTS.md, "Reads and stamps"). This page is ho
 ## The job
 
 - **One fresh agent per course** for frames and scopes, **per two to four units** of one course for unit plans, in a
-  cloud session (the gate trusts only Claude's signed commits). Fetch main right before launching: a fix that lands
+  Claude session in the cloud or on the PC; either is fine (Cory, 2026-12-16). The gate trusts only Claude's signed
+  commits: a cloud session signs on its own, and on the PC work and commit in `S:\CurioClass\_work\claude` (it signs
+  with the PC key in data/trust/allowed_signers; check with `chain.py trust --base origin/main`). Fetch main right before launching: a fix that lands
   mid-read makes the read stale.
 - **The brief** is one template per layer and subject family, kept in [shared/curriculum/](shared/curriculum/)
   (`docs/pipeline/shared/curriculum/<subject>-<layer>-reads/BRIEF.md`; placeholders such as `{course}`, `{units}`, `{rows}`, `{rubric}`).
