@@ -185,6 +185,8 @@ Each grown from finished courses:
 
 1. **Tracks:** sections in a year's order with pacing per subject and grade.
 2. **The Binder:** a course exported as a link, a zip or an LMS cartridge, content only.
+   A **Kolibri channel** is the first offline export: K-3 science lessons and their tools, submitted to the Kolibri
+   Community Library (Learning Equality's steps in later.csv L203, 2026-12-16).
 3. **Score codes** a student shows the teacher (never called proof), and the **state standards crosswalk** (one
    state outside the Common Core first, CASE as the format).
 
