@@ -81,7 +81,7 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s03-X15a,Warm-up,5,B,Return folded after all related answers. Return both sheets in Warm-up. Repair pause there and request during solo work.
 15,16,s03-X15b,Warm-up,,B,Return folded after all related answers. Return both sheets in Warm-up. Repair pause there and request during solo work.
 15,16,s03-X15c,On your own,5,A,Return folded after all related answers. Return both sheets in Warm-up. Repair pause there and request during solo work.
-16,17,s03-X16a,Warm-up,5,C,Return folded after all related answers. Wait through a paint line. Retry with a brush.
+16,17,s03-X16a,Warm-up,4,C,Return folded after all related answers. Wait through a paint line. Retry with a brush.
 16,17,s03-X16b,Warm-up,,C,Return folded after all related answers. Wait through a paint line. Retry with a brush.
 17,18,s03-X17a,Clean-up,1,F,Return folded after all related answers. After paper collection only. Keep closed during visits. Repair on day 28.
 17,18,s03-X17b,Clean-up,,F,Return folded after all related answers. After paper collection only. Keep closed during visits. Repair on day 28.

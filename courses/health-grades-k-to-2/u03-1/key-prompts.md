@@ -13,7 +13,7 @@ credit: ours
 
 Use practice.md for quick sketches. Set aside each set before the next check.
 
-- Day 14. Show bridge.md with faces.md. “Aya’s block bridge falls before a friend sees it. What might Aya feel?” Pause. “What happened that fits?” For a retry show only Sam’s classmate. “I’m happy.” Use message.md with the opener’s model. “What could a friend hold for Aya?”
+- Day 14. Show bridge.md with faces.md. “Aya’s block bridge falls before a friend sees it. What might Aya feel?” Pause. “What happened that fits?” For a retry show only Sam’s classmate. “I’m happy.” Use message.md with the opener’s model. “What could a friend do for Aya?”
 - Day 15. Show game.md and calm.md. “Ben waits to join an outdoor game. I think the line is long. How could Ben use this before speaking?” Switch panels. “A playmate needs more time.” Give pairs message.md. Use repair.md, top row. “Sam wants to paint. The table is full.” Then “Sam needs a place to dry the painting.”
 - Day 16. Use repair.md, bottom row. “The zipper sticks.” Then “The drawer won’t open.” Use turn.md, listen.md and stories.md. “I like the story about a train.” Switch. “I like the robot story my grandma tells in Spanish.” At lunch Mari signs “I worry I’ll forget the ending.” Switch. “I worry I’ll sing too softly.”
 - Day 17. Use art.md. “I like green paint.” Then “My brush makes wide lines.” Show the child alone. “There’s no place to paint.” Only the adult shows blocking and pushing supplies. “The teacher stops the teasing. Noor slides a sheet into reach.” For the solo listening try say “The clay is soft.”
@@ -21,7 +21,7 @@ Use practice.md for quick sketches. Set aside each set before the next check.
 
 ## Visits
 
-Hear ten private messages on day 17. On day 18 give six remaining speakers a minute each, then five earlier speakers a minute each for the private line. Finish fourteen message visits and five listening visits in two seven-minute blocks and one five-minute block this week. Allow 45 seconds for a message. If the brief detail and changeover cannot fit the remaining 15 seconds, reserve another 45 seconds per detail in routine time, up to 15 minutes for twenty. Allow another 45 seconds per scribed ask or extension. Hold feedback until linked responses are complete.
+Hear ten private messages on day 17, a minute each (45 seconds for the prompt and message, 15 to mark and change over). On day 18 first give the ten day 17 speakers the private line only, 45 seconds each (30 for the line and reply, 15 to mark and change over). Then give two children due for 1B a combined visit, 90 seconds each (45 for the message, 30 for the line and reply, 15 to mark and change over). Finish the eighteen combined visits still due in three nine-minute blocks of classroom routine this week. Allow another 45 seconds per scribed ask or extension. Hold feedback until linked responses are complete.
 
 ## Checks
 

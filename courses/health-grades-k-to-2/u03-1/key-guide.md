@@ -47,7 +47,7 @@ Take meaning in any language. Mark each part separately. Keep each later answer 
 
 **5** Communicate a considerate action responding to Teo, including getting help. A point must convey an act. Shown. Would you like company? Not yet seen. Laugh at Teo too.
 
-**6** Any plausible feeling after the remark. No explanation required. Shown. Embarrassed. Not yet seen. There can be no hurt without touching.
+**6** Any plausible feeling or effect of the words on Teo. No explanation required. Shown. Embarrassed. Not yet seen. There can be no hurt without touching.
 
 **7** Any trusted adult available at school. Shown. The counselor. Not yet seen. Only the children who laughed.
 
