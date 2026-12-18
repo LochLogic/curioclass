@@ -2943,3 +2943,6 @@ lanes", "The lanes") and ENGINES.md.
 - **ASL stays paused** (Cory, 2026-12-17, L93): no reader yet, so no ASL progression, scope or page is written.
 - **Spanish family notes** (Cory, 2026-12-17, L48): never machine-only; the English note ships and the Spanish one
   says coming soon until a qualified reader checks a batch.
+- **Work files stay in S:\CurioClass; delete again** (Cory, 2026-12-17): temporary files go in `_scratch/<task>-<date>/`,
+  not a temp folder or session scratchpad; `_scratch/` folders over 14 days old are deleted. Archiving instead of
+  deleting was a cloud-session workaround and has ended: delete what is surely not needed (AGENTS.md).
