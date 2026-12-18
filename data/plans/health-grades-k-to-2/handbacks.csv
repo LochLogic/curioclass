@@ -1,0 +1,78 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,On your own,5,,"A. After sink turns, compare pride and drying."
+1,2,s01-X1b,On your own,,A,"A. After sink turns, compare pride and drying."
+1,2,s01-X1c,On your own,,,"A. After sink turns, compare pride and drying."
+2,3,s01-X2a,Warm-up,5,,C. Return together for the bell. Revisit timing during On your own.
+2,3,s01-X2b,Warm-up,,,C. Return together for the bell. Revisit timing during On your own.
+2,3,s01-X2c,Warm-up,,C,C. Return together for the bell. Revisit timing during On your own.
+3,4,s01-X3a,On your own,5,B,B. Keep covered until every wash is complete.
+3,4,s01-X3b,On your own,,,B. Keep covered until every wash is complete.
+4,5,s01-X4a,Rehearse,1,,Return face down in final minute. D repair in day 13 groups.
+4,5,s01-X4b,Rehearse,,,Return face down in final minute. D repair in day 13 groups.
+5,13,s01-E1a,Groups,8,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E1b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E1c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E2d,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E3d,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E4a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E4b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E4c,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E5a,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+5,13,s01-E5b,Groups,,,One minute for folded returns and seven for eight parallel panels. Include D from day 4.
+2,3,Timing retry after E2,On your own,5,E,Ari after a sneeze. All retry privately.
+6,7,s02-X6a,On your own,5,D,"Return folded. Compare melon and frosting, then vary lunch."
+6,7,s02-X6b,On your own,,,"Return folded. Compare melon and frosting, then vary lunch."
+6,7,s02-X6c,On your own,,,"Return folded. Compare melon and frosting, then vary lunch."
+6,7,s02-X6d,On your own,,,"Return folded. Compare melon and frosting, then vary lunch."
+7,8,s02-X7a,Warm-up,5,C,Return folded and rehearse the everyday drink.
+7,8,s02-X7b,Warm-up,,F,Return together. Use On your own for F.
+8,9,s02-X8a,On your own,5,G,One combined beat and break retry for E and G. Mark separately.
+8,9,s02-X8b,On your own,,,One combined beat and break retry for E and G. Mark separately.
+8,9,s02-X8c,On your own,,E,One combined beat and break retry for E and G. Mark separately.
+9,10,s02-X9a,Warm-up,1,,Private return. Coach the effect during solo drawing. Full retry day 13.
+9,10,s02-X9b,Warm-up,,A,Private return. Coach the effect during solo drawing. Full retry day 13.
+9,10,s02-X9c,Warm-up,,,Private return. Coach the effect during solo drawing. Full retry day 13.
+9,10,s02-X9d,Warm-up,,,Private return. Coach the effect during solo drawing. Full retry day 13.
+10,11,s02-X10a,Rehearse,1,C,Return face down after all independent work. Retry day 13.
+10,11,s02-X10b,Rehearse,,,Return face down after all independent work. Retry day 13.
+10,11,s02-X10c,Rehearse,,B,Return face down after all independent work. Retry day 13.
+10,11,s02-X10d,Rehearse,,,Return face down after all independent work. Retry day 13.
+11,13,s02-E1a,Painting and relay,12,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E1b,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E1c,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E1d,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E1e,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E1f,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E1g,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E2a,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E2b,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E3a,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E3b,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E4a,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E4b,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E4c,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E4d,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E4e,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E5a,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E5b,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E6a,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E6b,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E6c,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+11,13,s02-E6d,Painting and relay,,,"Combine folded return and setup in minute one. Four 45-second painting prompts and one minute feedback, three minutes market and four relay. Include missed exit steps. Keep eight minutes for unit 1 and ten for day 12."
+7,8,Reason retry after E7,On your own,5,F,Change cup color and retry with a plain cup.
+12,13,sC-E12a,Star club,7,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12b,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12c,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12d,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12e,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12f,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12g,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12h,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+12,13,sC-E12i,Star club,,,One minute for folded feedback. Six minutes for fresh picture retries. Three further minutes for the transfer exit.
+13,14,sC-X13,Warm-up,1,,Give back the folded day 13 exit with a pictured next step while handing out feeling faces. Keep all five opening minutes for the faces.

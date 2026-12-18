@@ -25,7 +25,6 @@ Shape: Organize fixed marks to distinguish tens from loose ones.
 Shape: Give the value of the left digit of a bare numeral in its linked callout.
 
 - A: 2 ones. Draws two tens but counts the rods as two ones.
-- B: 2 ones from the ones place. Treats the left digit as the ones digit.
 
 ### s04-X75b
 

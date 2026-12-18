@@ -23,6 +23,7 @@ Write 1 for each demonstrated component or 0 for missing evidence. Keep partial 
 | Q5 vote, property, variation, federal limit | _ _ _ _ | ______ |
 | Q6a proposal, ratification, presidential role | _ _ _ | ______ |
 | Q6b cases 1 to 10 | _ _ _ _ _ _ _ _ _ _ | ______ |
+| Q8 spacing, mill, bridge, school, library, Q9 pair, shared years | _ _ _ _ _ / _ _ | ______ |
 | Q7a origin, purpose, Q7b comparison | _ _ / _ | ______ |
 | Q7 paragraph · A evidence, B evidence, reasoning for claim | _ _ _ | ______ |
 

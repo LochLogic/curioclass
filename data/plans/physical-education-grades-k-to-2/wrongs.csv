@@ -1,0 +1,63 @@
+item_id,shown,compute,value,error,note
+s01-X1a,Arms reach only ahead.,,,C,
+s01-X1b,Starts before go.,,,G,
+s01-X2,Stiff knees.,,,A,
+s01-X2,One foot lifts first.,,,B,
+s01-X2,One foot lands first.,,,L,
+s01-X3a,One foot lifts first.,,,B,
+s01-X3a,Stiff knees.,,,A,
+s01-X3b,Steps out to balance.,,,M,
+s01-X4a,Jumps on two for a hop.,,,J,
+s01-X4b,Hops instead.,,,,No matching register letter.
+s01-X4c,Walks throughout.,,,,No matching register letter.
+s01-X4d,Continues past stop.,,,H,
+s01-X5a,Watches shoes throughout.,,,N,
+s01-X5b,Jumps on two for a hop.,,,J,
+s01-X5c,Runs instead.,,,,No matching register letter.
+s01-X6a,Alternates leads throughout.,,,,No matching register letter.
+s01-X6b,Gallops forward for a slide.,,,K,
+s01-X6c,Steps in before agreement.,,,E,
+s01-X7a,Gallops forward for a slide.,,,K,
+s01-X7b,One foot lifts first.,,,B,
+s01-X7b,Stiff knees.,,,A,
+s01-X7c,Slides sideways.,,,,No matching register letter.
+s01-X8a,Steps in before agreement.,,,E,
+s01-X8b,Starts before go.,,,G,
+s01-X8c,Continues past stop.,,,H,
+s01-X9a,Gallops forward for a slide.,,,K,
+s01-X9b,Continues past stop.,,,H,
+s01-X9c,Stiff knees.,,,A,
+s01-X9d,Starts before go.,,,G,
+s01-X10a,Stiff knees.,,,A,
+s01-X10a,One foot lands first.,,,L,
+s01-X10b,Starts before go.,,,G,
+s01-X10c,Continues past stop.,,,H,
+s01-E3a,Steps in before agreement.,,,E,
+s01-E3b,Takes the card before a reply.,,,F,
+s01-E4a,Starts before go.,,,G,
+s01-E4b,Continues past stop.,,,H,
+s01-E4c,Repeats the old movement unchanged.,,,I,
+s01-E1a,Stiff knees.,,,A,
+s01-E1a,One foot lifts first.,,,B,
+s01-E1a,One foot lands first.,,,L,
+s01-E1b,Stiff knees.,,,A,
+s01-E1b,One foot lifts first.,,,B,
+s01-E1b,One foot lands first.,,,L,
+s01-E2a,Arms reach only ahead.,,,C,
+s01-E2b,Moves toward the busy bay.,,,D,
+s01-E1ar,Stiff knees.,,,A,
+s01-E1ar,One foot lifts first.,,,B,
+s01-E1ar,One foot lands first.,,,L,
+s01-E1br,Stiff knees.,,,A,
+s01-E1br,One foot lifts first.,,,B,
+s01-E1br,One foot lands first.,,,L,
+s01-E2ar,Arms reach only ahead.,,,C,
+s01-E2br,Moves toward the busy bay.,,,D,
+s01-X13a,Knees stay straight.,,,A,Only if this is the assigned cue.
+s01-X13b,Only shows the front.,,,C,Only if this is the assigned cue.
+s01-X13c,Keeps moving past stop.,,,H,Only if this is the assigned cue.
+s01-X13d,Takes it before the reply.,,,F,Only if this is the assigned cue.
+s01-P1-1,Chooses a spot already in use.,,,D,Accept a safe way to leave room for movement.
+s01-P1-2,Draws only in front.,,,C,Indicate space behind the person.
+s01-P2-1,Says they stay straight.,,,A,Say or show that the knees bend.
+s01-P8-1,I go when I want.,,,E,Indicate a partner's agreement in words or signs.

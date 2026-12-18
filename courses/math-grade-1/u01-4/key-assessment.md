@@ -11,7 +11,7 @@ Teacher only. Before class print and keep apart from the child check. One markin
 
 ## s01-C1a
 
-Mark how you count on for 11 + 3.
+Mark how you count on for eleven plus three.
 
 Answer: 14; hold 11 then count 12, 13, 14; holding 3 and counting 4 through 14 is also valid.
 
@@ -24,7 +24,7 @@ Shown: 11 held; 12, 13, 14 | Not yet seen: 11, 12, 13, error A
 
 ## s01-C1b
 
-Count on or count back for 16 - 12. Mark your count.
+Mark a count on or back for sixteen minus twelve.
 
 Answer: 4; four steps up from 12 to 16, or four steps back from 16 to 12, or twelve steps back from 16 to 4.
 

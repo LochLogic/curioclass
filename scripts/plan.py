@@ -1088,11 +1088,23 @@ def check(course):
             # days.csv lists every day of the year from the scope and sequence (probe, us-history-i unit 5, 2026-11-15)
             if s not in in_data:
                 continue
+            # a course-level day (unit C) is written when the year reaches it: one with no items and no day data yet
+            # is still at the scope stage, like a unit with no data (health K-2 and math grade 1, 2026-12-15: the
+            # first C day's data made every later C check day fail before its units were written)
+            if s == 'C' and not any(i['day'] == d['day'] for i in items) and not any(
+                    (d.get(k) or '').strip() for k in ('opens', 'opens_min', 'check_min', 'shows', 'exit')):
+                continue
             d = dict({k: '' for k in DAY_COLS | {'opens_min', 'tool_min'}}, **{k: v or '' for k, v in d.items()})
             used = int(d['opens_min'] or 0) + int(d['tool_min'] or 0)
-            if used > LESSON_MIN:
+            # opens_min counts the parts after the warm-up (plan-data brief). Check and Respond days run the whole
+            # period; a teaching day leaves its exit (check_min, else 5) and a warm-up of at least 2 minutes
+            # (2026-12-15: SS5 days ran warm-up 2-3 and exit 6, so the old fixed 5 + 5 failed sound days)
+            ex = d.get('check_min') or ''
+            lim = DAY_MIN if d['kind'] in ('Check', 'Respond') else \
+                max(LESSON_MIN, DAY_MIN - (int(ex) if ex.strip().isdigit() else 5) - 2)
+            if used > lim:
                 fails.append('%s: opening %s + tool %s minutes is more than the %d minute lesson'
-                             % (lab, d['opens_min'], d['tool_min'], LESSON_MIN))
+                             % (lab, d['opens_min'], d['tool_min'], lim))
             if d['tool']:
                 if d['mark'] not in MARKS:
                     fails.append('%s: tool %s is not marked key or light' % (lab, d['tool']))

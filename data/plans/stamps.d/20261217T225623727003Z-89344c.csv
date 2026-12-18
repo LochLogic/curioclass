@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+prog:arts-and-music:6-8:th,data/progressions/arts.csv#grade=6|7|8&strand=th,991feb5330835268,2026-12-17,docs/reviews/progressions/stamp-read-arts-and-music-prog-th-arts-fix-regreen-2026-12-17-fixpass.md,Claude (final-read fix pass),pass,delta,data/progressions/arts.csv#grade=6|7|8&strand=th@c7410c77e8c60d80,,,

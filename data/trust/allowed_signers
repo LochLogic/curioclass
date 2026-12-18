@@ -1,0 +1,6 @@
+# Keys whose signed commits may add a final read (chain.py trust). The gate reads this file as it stands on the
+# pull request's base, so a pull request cannot add its own key. One key per line: principal, namespaces, key.
+# claude-pc: Claude sessions on the owner's PC (Lemay-PC), key at C:\Users\Cory\.ssh\curio_claude_sign, used only by
+# the S:\CurioClass\_work\claude worktree (per-worktree git config). Added 2026-12-16 (Cory: "it should not matter if
+# I use Claude in the cloud or on the PC").
+claude-pc namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDr+vmzHdejBAuRadzU/o9Om57AXKs79kp1UMiRpXMsE

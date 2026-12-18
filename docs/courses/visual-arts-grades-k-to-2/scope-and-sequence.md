@@ -180,7 +180,7 @@ and the finished work (93 to 95), whose critique and revision are told in art wo
 
 ### Unit 7. Things we use, art we make
 
-Days 101 to 114, weeks 19 to 25 of year 1. The Ming dish (101) and the Martinez jar (103) are useful objects that are
+Days 101 to 114, weeks 19 to 25 of year 1. The Ming dish (101) and the Martinez vessel, a jar or a plate (103), are useful objects that are
 also art; the hook sorts what is in the dish (people, animals, things, plants) and day 103 adds lines, shapes and
 colors after a retrieval of unit 6's art words; the sort by use (102, with the retrieval of the kindergarten "made for" card and "because") comes before the
 pinch pot is shown (104) and drilled (105). Art beyond school (106) and the reasons chart (107) come before the sort
@@ -195,7 +195,7 @@ sheet (109) and the pot made to use (110, with the critique), revised and displa
 - Retrieval: va-k-design and va-k-judge on day 102; va-g1-revise (unit 6, same year) on day 103.
 - Candidate settled: **dropped.** A useful object from Africa: year 1 already studies an African work in unit 8 (the
   faience hippopotamus, Egypt), and the unit's three works fill its looking days.
-- Sensitivity: the Martinez jar (day 103) avoids the water serpent design and no child copies a Pueblo design; art
+- Sensitivity: the Martinez vessel (day 103) avoids the water serpent design and no child copies a Pueblo design; art
   from the child's family is optional (day 106).
 - The year-end check follows (days 115 and 116, week 26).
 
@@ -298,8 +298,8 @@ traditions are studied on work cards (183, 184) before the theme is taught (185)
 is grouped (187, with who our exhibit is for and how it helps our school, so Pr6.1.2a's inside-school part is taught
 past the hook), mounted and critiqued (188) and revised (189) for the year-end theme exhibit, which closes the band.
 
-- End-of-unit assessment: day 190 (Pr6.1.2a talk item on Cloud Gate, a museum or the class exhibit, inside or
-  outside school; Cn11.1.2a talk item with where and when each cut-paper use is found; the Pr5.1.2a kept card) and day 191, the theme
+- End-of-unit assessment: day 190 (Pr6.1.2a talk item: one way art outside school, Cloud Gate or a museum, and one
+  way art inside school, the class exhibit, help a community; Cn11.1.2a talk item with where and when each cut-paper use is found; the Pr5.1.2a kept card) and day 191, the theme
   exhibit for families, which is the unit's own assessment (Pr4.1.2a look-for). Response time: respond day 192.
 - Processes: create 187, 188 (finishing and mounting a piece); present 181, 182, 185 to 192; respond 183, 184, 188;
   connect 181, 183, 184, 187, 190, 192.

@@ -434,7 +434,13 @@ def check_day(d, items, days):
     if not check_day_kind:
         names = [b[1] for b in d['blocks']]
         k = next((i for i, n in enumerate(names) if n.lower().startswith('warm-up')), -1)
+        first = re.sub(r'\s*\d+\s*$', '', re.split(r'[;:]', row.get('opens') or '')[0]).strip().lower()
+        if k < 0 and names and names[0].lower().startswith('retrieval') and not first.startswith('retriev'):
+            k = 0   # a plan may name its warm-up Retrieval, unless days.csv says the retrieval is the opening
         if row.get('opens_min'):   # the opening may be one part or several in a row (a respond half, then teaching)
+            at = next((i for i, n in enumerate(names) if first and n.lower().startswith(first)), -1)
+            if k >= 0 and at > k + 1:   # a return or strip between the warm-up and the opening is not the opening
+                k = at - 1
             run, want = 0, int(row['opens_min'])
             for b in d['blocks'][k + 1:]:
                 run += b[0]
@@ -1070,7 +1076,7 @@ table { border-collapse: collapse; width: 100%; margin: .4em 0; } th, td { borde
 .iep { font-size: .9em; border-top: 1px solid #000; padding-top: .3em; }
 .screen svg { display: block; max-width: 100%; margin: .3em 0; } .screen li { color: #555; } .screen li.now { color: #000; font-weight: bold; }
 .pair { display: flex; gap: .4in; } .pair > div { flex: 1; border: 2px solid #000; padding: .2in; }
-.sketch.work { height: 0.8in; } .sketch.small { height: 0.5in; } .sketch.tall { height: 1.5in; } .slip .sketch { height: 1.0in; } .slip .sketch.tall { height: 1.1in; } .slip .fig svg { max-height: 1.2in; }
+.sketch.work { height: 0.8in; } .sketch.small { height: 0.5in; } .sketch.tall { height: 1.5in; } .slip .sketch { height: 1.0in; } .slip .sketch.tall { height: 1.1in; } .slip.half .sketch.tall { height: 1.0in; } .slip .fig svg { max-height: 1.2in; }
 .foot { font-size: 9pt; margin-top: 1em; border-top: 1px solid #000; padding-top: .3em; }
 .blank.fblank { width: .8in; height: 1.6em; }   /* a line holding one stands about 2em: room for a stacked fraction */
 """
@@ -2070,6 +2076,13 @@ def half_slip(h):
     return h.get('exit', '').strip().lower() == 'half'
 
 
+def master_slip(h):
+    """A header `exit: master`: each child's exit is one slip matched to their need, cut from the cutting masters
+    the print line names (a feedback-and-retry day, social studies 5 day 75), so no day slip prints and no slip
+    holding every exit is fitted."""
+    return h.get('exit', '').strip().lower() == 'master'
+
+
 SLIP_W, SLIP_H = 3.504, 4.75   # inches: a slip is 48% of the 7.3 in page and 4.75 in tall (CSS .slip), two rows a page
 SLIP_HALF_W = 7.154            # a half-sheet slip (header `exit: half`) is 98% of the page wide, two to a page
 
@@ -2081,7 +2094,7 @@ def slip_fits(d, course, items, band=True):
     h = d['head']
     byid = {i['item_id']: i for i in items}
     ex = [i for i in items if i['day'] == h.get('day') and i['check'] == 'exit' and i.get('path', '') in ('', 'paper')]
-    if not ex or not CHROME.exists():
+    if not ex or not CHROME.exists() or master_slip(h):
         return None
     refs = {r for r in REF.findall(d['teacher'] + d['student']) + STEPS.findall(d['teacher']) if r in byid}
     credits = sorted({byid[r]['source'] for r in refs if byid[r].get('source')})
@@ -2336,7 +2349,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
             encoding='utf-8')
     # exit ticket, four to a sheet: the paper path only
     ex = [i for i in mine if i['check'] == 'exit' and i.get('path', '') in ('', 'paper')]
-    if ex and row['kind'] != 'Check':
+    if ex and row['kind'] != 'Check' and not master_slip(h):
         one = slip_html(h, ex, foot)
         put(out / (name + '-exit.html'), page(title + ': exit tickets', one * (2 if half_slip(h) else 4), 'student'),
             encoding='utf-8')
@@ -3185,6 +3198,8 @@ def check_piece(p, items):
         # section's pieces are finished (social studies probe, 2026-11-15); build prints English only until then
         for lang in ('English', 'Spanish'):
             sec = section(p['body'], lang)
+            if sec is None and lang == 'Spanish':
+                sec = section(p['body'], 'Español')   # the note's own name for its Spanish half (14 notes use it)
             if sec is None and lang == 'Spanish' and h.get('spanish') == 'later':
                 continue
             if sec is None:

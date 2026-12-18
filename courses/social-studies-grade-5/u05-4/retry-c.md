@@ -9,7 +9,7 @@ credit: Curio Class original writing, CC BY 4.0. Historical excerpts are public 
 
 ## R75-7m
 
-Invented for practice. Three-Fifths exhibit. Label under review. Agreement proves the bargain was just. Correct the label and explain its mistake.
+Invented for practice. Three-Fifths exhibit. Label under review. Agreement proves the bargain was just. Correct the label by explaining its mistake.
 
 _______________________________________
 

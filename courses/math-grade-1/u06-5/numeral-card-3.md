@@ -2,7 +2,7 @@
 piece: blank
 course: math-grade-1
 unit: 6.5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 teacher_note: Show only this card during the oral number turn. Read the cue from number-observation.md.
 ---

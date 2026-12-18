@@ -1,0 +1,28 @@
+STATUS: PASS
+Line: section science-grade-2 7.2
+
+Read cold: section plan docs/courses/science-grade-2/u07-2.md in full; every piece in courses/science-grade-2/u07-2/ (opener, wet-and-dry pair and key, exit cards 70/71/73 and key, scenes-day72 and key, inventory and graph template, feedback slip, hedge-and-dune cards and key, cards-check-74, cards-check-75, cards-repair-76, record-check-74-76); against s07.md in full, days.csv rows 69 to 76, items.csv rows s07-X70/X71/X73a-b, s07-E1 to E10 and the c2-P74/H74/L75/X76 rows, the scope and sequence lines for unit 7 and the year-end check, DEFAULTS.md, ENGINES.md and `dayshape.py shape`. Verdict as found: the plan's Day 70 to 73 blocks agree with the days and the engines (day 70 investigation, Together `Show: fingers` with a retry move; day 71 explicit explain day with its reason, Together `Show: boards` with a realign move; day 72 check; day 73 respond with `Show: mark the page`). Facts, counts and keys are right. One FIRM in a piece: the day 74 check card caption read aloud gave away the answer to c2-P74b (and the piece count for c2-P74a). Fixed.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/science-grade-2/u07-2/cards-check-74.md:26 | FIRM | key | Caption read aloud says "Two rubber bands hold six sticks side by side ... held by the bands"; c2-P74b asks "What held the sticks side by side?" and c2-P74a asks to show all the pieces: a giveaway on the child's card | Caption now "The toy raft lies flat. The pieces come apart on the table. In the toy fence the sticks stand up." (picture unchanged). Fixed |
+| docs/courses/science-grade-2/u07-2.md:79 | SOFT | engine | Day 71's small group is the day 68 D group, not drawn from the last exit (X70, C), which is repaired whole-class in the Warm-up. Planned hand-back (d068 "Keep D for day 71 too"), so not a gap | Optionally: "Pull the day 68 D group, plus any child whose day 70 exit still shows C after the warm-up, for three minutes" |
+| docs/courses/science-grade-2/u07-2.md:62 | SOFT | engine | Day 70 `Show: fingers` checks only the minutes per spot, not the method (each kind once) the solo work needs; the Warm-up circle card covers it in part | Optionally add "and one finger per kind on the circle card" to the check |
+| docs/courses/science-grade-2/u07-2.md:28-30 | SOFT | other | Exit labels E70, E71, E73 sit beside end components E1 to E10 (s07-E7 vs "E70"): easy to confuse | Name exits X70, X71, X73 as items.csv does |
+
+Counts: 1 FIRM, 3 SOFT.
+Items whose printed task or key changed: c2-P74a, c2-P74b (card caption only; stems and keys unchanged)
+Data fixes for the lead: none
+For the layer above:
+- s07.md field 7 (day 73) splits "seven for fresh comparison ... totaling 35"; the respond engine floor is On your own at least 10 minutes (dayshape shape). The section plan and day use 10 (38 minutes, inside 35 to 40). Change field 7 to "ten for fresh comparison ... totaling 38".
+- s07.md fields 7 and 8 give pre-engine minute splits for days 70 and 71 (day 71: five reading, ten comparing, twelve writing, six revising, plus exit) that the re-timed explicit day 71 (Warm-up 4, Teach 3, Together 10, On your own 13, Partners 5, Exit 3, Clean-up 2) no longer follows; re-time those lines to the engine shape.
+- s07.md field 5 item 4 asks for "one evidence-based comparison ... and mark whether these pictures show every kind"; items.csv s07-E10 asks only the limit (comparisons live in E7 to E9). Align the unit plan's item 4 wording to E10, or confirm.
+For the layers below: day 71 small group (SOFT, above); day 70 Show check thin (SOFT). Day faults in detail: days report.
+Checked / not checked:
+- Checked: plan fields against s07.md and days.csv; Day 70 to 73 blocks against the days (parts, minutes, Show:, engine and phase lines); every piece's counts and keys solved cold (wet/dry 3 and 3; hedge 4, dune 3, beetle shared; scenes 4, 4, 3; X73a two; X71 no); hand-back table against d068, d069 and the days.
+- Not checked: pieces of section 7.1 beyond where my days use them; printed layout (no Chrome); classroom timing.
+The read found 1 FIRM. Fixed and re-checked:
+1. cards-check-74.md line 26: caption no longer names the bands or what holds the sticks.
+Checks after fixes: clean (dayshape days and plans name none of days 70 to 76; lesson.py: 0 failures in u07-2, two NOTEs only).
+
+<!-- read-hashes {"section:science-grade-2:7.2": {"courses/science-grade-2/u07-2/cards-check-74.md": "0c1b4e510f62a462", "courses/science-grade-2/u07-2/cards-check-75.md": "f946d7ba184e43e4", "courses/science-grade-2/u07-2/cards-exits-70-71-73.md": "2798707d39b107af", "courses/science-grade-2/u07-2/cards-repair-76.md": "a15f7e7b5416d4a1", "courses/science-grade-2/u07-2/feedback-slip-days-72-73.md": "60beffb8cf7bb410", "courses/science-grade-2/u07-2/hedge-and-dune-cards-day73.md": "780f5d6c1db980aa", "courses/science-grade-2/u07-2/inventory-and-graph-template-day72.md": "5f03b99752435149", "courses/science-grade-2/u07-2/key-cards-exits-70-71-73.md": "7451a8e2e2e6b8a1", "courses/science-grade-2/u07-2/key-hedge-and-dune-cards-day73.md": "64896fe43f0cbcdf", "courses/science-grade-2/u07-2/key-scenes-day72.md": "c3f827e6571ab44c", "courses/science-grade-2/u07-2/key-wet-and-dry-pair-days-71-73.md": "0b6b6a9b7807eff2", "courses/science-grade-2/u07-2/opener.md": "252d9884cceba9dd", "courses/science-grade-2/u07-2/record-check-74-76.md": "dbc018f6a1d90a13", "courses/science-grade-2/u07-2/scenes-day72.md": "f1fa742a1bd25175", "courses/science-grade-2/u07-2/wet-and-dry-pair-days-71-73.md": "06f6e73681e48762", "docs/courses/science-grade-2/u07-2.md": "e3bd29cd07266564"}} -->

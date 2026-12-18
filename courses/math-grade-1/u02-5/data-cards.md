@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 2.5
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: This is the invented paper path. Draw the same marks if the shared display is unavailable. Expose two labeled rows and repair one swapped label. Keep all nineteen individual marks visible when comparing quantities.
+teacher_note: This is the invented paper path. Draw the same marks if the shared display is unavailable. Expose two labeled rows and repair one swapped label. Keep every one of the nineteen marks drawn; cover the waves when comparing knots and loops.
 ---
 # Three-category data cards
 

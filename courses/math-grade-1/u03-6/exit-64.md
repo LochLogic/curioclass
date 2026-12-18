@@ -2,18 +2,11 @@
 piece: blank
 course: math-grade-1
 unit: 3.6
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Before class print this half slip. Keep it closed until day 64 Exit ticket. Read the exact stems and picture labels aloud. Teacher key: courses/math-grade-1/u03-6/key-exits.md.
+teacher_note: Print before class; keep closed until the day 64 Exit ticket. Read "Invented for practice" aloud on a story, then the picture words, then each stem exactly, one ask at a time. Teacher key: courses/math-grade-1/u03-6/key-exits.md. Read the three fact cards aloud.
 ---
 # Exit 64
 
-<p style="font-size:18pt;margin:4px 0">How would you find 18 take away 9?</p>
-
-| &nbsp; |
-| :---: |
-| ● ● ● ● ●<br>● ● ● ● ●<br>● ● ● ● ●<br>● ● ● |
-
-| Double | Ten | Count up |
-| :---: | :---: | :---: |
-| ○ ○<br>○ ○ | □ □ □ □ □<br>□ □ □ □ □ | ● → ● |
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:6px 12px">9 + 9 = 18</div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:6px 12px">10 + 8 = 18</div></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><div style="border:2px solid #000;padding:6px 12px">9 + 8 = 17</div></td></tr></table>
+<p style="font-size:18pt;margin:4px 0">Which fact helps you find eighteen take away nine? Circle it.</p>

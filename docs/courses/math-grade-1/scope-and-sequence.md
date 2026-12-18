@@ -10,7 +10,7 @@ The source map places all 146 public first-edition base lessons in their origina
 
 ## Prerequisites before placing days
 
-All earlier-grade prerequisites are kindergarten rows. Grade K is numbered 0, so grade 1 follows it directly: these receive retrieval tasks, not readiness checks. The frame uses the same grade-number rule. There is no assumed row last used two or more grades back and therefore no `readiness` slot in this course. Retrieval happens inside the named day, after its hook where it opens a unit, without a separate assessment day.
+All earlier-grade prerequisites are kindergarten rows. Grade K is numbered 0, so grade 1 follows it directly: these receive retrieval tasks, not readiness checks. The frame uses the same grade-number rule. There is no assumed row last used two or more grades back and therefore no `readiness` slot in this course. Retrieval happens inside the named day, in its warm-up (day shape, 2026-12-14), without a separate assessment day.
 
 Verified 2026-11-15 against `data/plans/math-kindergarten/days.csv`: all 20 distinct earlier-grade rows below have explicit kindergarten teaching or assessment days. Examples are counting from a given start on kindergarten days 106, 116 and 119, within-5 fluency on days 147 to 151, and numeral comparison on days 36 to 44. Kindergarten is the last-use grade for every row, by one method: an explicit teaching or assessment day, never a passing mention. Retrieval days carry these earlier row ids in `skills`; retrieval itself supplies no assessment evidence. Grade 1 rows later retrieved have explicit instruction earlier this year.
 
@@ -49,21 +49,21 @@ End-of-unit response is allocated once: units 1, 2, 3, 5 and 6 use ten minutes i
 
 Five-minute mixed warm-ups revisit taught addition and subtraction facts throughout the year, with an earlier story or place-value idea from unit 3 onward. Unit 7 reserves fifteen minutes per base lesson for number work, including its warm-up. Unit 8 targets the year-end response record. Within 20, students use strategies; grade 2 owns fluency within 20. No number line, fraction notation or standard algorithm is introduced here. Ten-frames precede ten-as-unit; towers become sticks tied to numerals; labeled tape diagrams follow matching comparisons in unit 6. Drawn tools are listed by model name. Physical materials and no-kit alternatives are in `supplies`; no digital tool or student account is needed. The `safety` cells carry the frame's and progression rows' loose-piece controls (adult-cut large pieces on trays and out of mouths, supervised cubes, measuring rows clear of walkways) on every day that hands out pieces.
 
-Focus is counted once as minutes on major-cluster codes divided by instructional minutes, with assessment and respond days excluded. Begin with 144 instructional days at 60 minutes: exclude seven separate unit assessment days, the mid-unit assessment day, four course-level check days, three respond days and day 160's embedded closure. Subtract 411 scheduled observation minutes inside instructional days and 115 response minutes inside later lessons, each once. Retained instructional products remain instruction, with no second assessment time added. Data lessons count only their five-minute number warm-up as major work; unit 7 preserves fifteen number-work minutes per teaching day. Other data and geometry/time minutes are outside major work. The allocation is 7,011 / 8,114 instructional minutes, 86.4 percent, above the K to 2 line of 75 percent. Unit plans must preserve this allocation and verify actual lesson-part minutes.
+Focus is counted once as minutes on major-cluster codes divided by instructional minutes, with assessment and respond days excluded. Begin with 144 instructional days at 60 minutes: exclude seven separate unit assessment days, the mid-unit assessment day, four course-level check days, three respond days and day 160's embedded closure. Subtract 414 scheduled observation minutes inside instructional days and 115 response minutes inside later lessons, each once. Retained instructional products remain instruction, with no second assessment time added. Data lessons count only their five-minute number warm-up as major work; unit 7 preserves fifteen number-work minutes per teaching day. Other data and geometry/time minutes are outside major work. The allocation is 7,008 / 8,111 instructional minutes, 86.4 percent, above the K to 2 line of 75 percent. Unit plans must preserve this allocation and verify actual lesson-part minutes.
 
 | Unit | Major-cluster minutes | Instructional minutes |
 |---|---:|---:|
 | 1 | 405 | 870 |
 | 2 | 1,270 | 1,270 |
-| 3 | 1,525 | 1,525 |
+| 3 | 1,522 | 1,522 |
 | 4 | 1,300 | 1,300 |
 | 5 | 810 | 810 |
 | 6 | 906 | 906 |
 | 7 | 255 | 893 |
 | 8 | 540 | 540 |
-| Total | 7,011 | 8,114 |
+| Total | 7,008 | 8,111 |
 
-The 411 observation minutes are days 14, 15, 37, 38, 53, 54, 66, 67, 108, 109, 138 and 140 at 15 each; 89 to 91 at 20 each; 125 at 16; 126 at 31; 127 at 47; 135 to 136 at 16 each; and 143 to 145 at 15 each. The 115 response minutes are days 17, 18, 40, 41, 69, 70, 111, 112, 129 and 130 at ten each, plus day 58 at fifteen. Daily kinds mark the main purpose; mixed warm-ups and applications supply practice within that purpose.
+The 414 observation minutes are days 14, 15, 37, 38, 66, 108, 109, 138 and 140 at 15 each; 53 and 54 at 18 each; 67 at 12; 89 to 91 at 20 each; 125 at 16; 126 at 31; 127 at 47; 135 to 136 at 16 each; and 143 to 145 at 15 each. The 115 response minutes are days 17, 18, 40, 41, 69, 70, 111, 112, 129 and 130 at ten each, plus day 58 at fifteen. Daily kinds mark the main purpose; mixed warm-ups and applications supply practice within that purpose.
 
 All eight practices have tasks rather than assignments alone:
 
@@ -102,7 +102,7 @@ Twenty-nine days, course days 40 to 68, weeks 8 to 14. This is the largest unit 
 
 Day 40 retrieves decompositions and within-5 facts; day 47 retrieves partners of ten and teen structure. There is no readiness check. The mid-unit assessment sits on day 57, after the first explicit make-ten work, rather than asking for it before teaching. It reuses within-10 observations from days 53 to 54, adds a make-ten sum explanation, and checks ten structure and both property strategies. The incomplete subtraction strategy range remains formative evidence until the end. Response uses fifteen minutes of day 58 centers.
 
-Days 66 to 67 each reserve fifteen minutes for 15 children's closing fluency records. Day 67 retains a three-addend story/equation, reordering/regrouping explanations, ten-ones bundle and teen representation. Day 68 names these products as its record for 1.OA.A.2, 1.OA.B.3 and 1.NBT.B.2a/b. Its only fresh work is two short equation items for 1.OA.C.6: make ten and decompose to ten. Counting-on, related-fact and easier-sum products from days 63 to 64 and earlier addition lessons complete the strategy record; days 66 to 67 supply mental fluency within 10. Nothing is re-collected child by child. Response is in days 69 to 70 centers. Practice is untimed and comparisons are with the child's own earlier work.
+Day 66 reserves fifteen minutes for 15 children's closing fluency records, day 67 twelve minutes for 12 more, and the last three are heard in day 68's first three minutes. Day 67 retains a three-addend story/equation, reordering/regrouping explanations, ten-ones bundle and teen representation. Day 68 names these products as its record for 1.OA.A.2, 1.OA.B.3 and 1.NBT.B.2a/b. Its only fresh work is two short equation items for 1.OA.C.6: make ten and decompose to ten. Counting-on, related-fact and easier-sum products from days 63 to 64 and earlier addition lessons complete the strategy record; days 66 to 68 supply mental fluency within 10. Nothing is re-collected child by child. Response is in days 69 to 70 centers. Practice is untimed and comparisons are with the child's own earlier work.
 
 Candidate settled: keep the operations-and-algebraic-thinking strategy-level comparison in planning, zero student days. Drop four-addend work to preserve mixed practice on the three-addend and two-addend grade 1 targets.
 

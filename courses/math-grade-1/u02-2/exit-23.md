@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 2.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Before class print this half slip and keep it closed until day 23 Exit ticket. Read the exact stem aloud. Say: Each fish is striped or spotted. Read the exact stem. Teacher-only key: courses/math-grade-1/u02-2/key-exits.md.
+teacher_note: Before class print this half slip and keep it closed until day 23 Exit ticket. Read the exact stem aloud. Say: There are ten fish in another imagined tank. Each fish is striped or spotted. A pattern may have no fish. Read the exact stem. Teacher-only key: courses/math-grade-1/u02-2/key-exits.md.
 ---
 # Exit 23
 

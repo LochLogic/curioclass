@@ -44,7 +44,7 @@ Printed tables read aloud. The invented roof record. The dated adult weather rec
 
 ## What every child shows
 
-On day 108 scan each box at a pause in the warning. Check every goal and limit mark on days 109 and 111. On day 110 read every tape plan before six viewing groups watch the adult run the fan. Start day 111 from the pooled counts. Day 112 teams challenge individual claims before H.
+On day 108 scan each box at a pause in the warning. Check every goal and limit mark on days 109 and 111. On day 110 read every tape plan before six viewing groups watch the adult run the fan. Start day 111 from the pooled counts. Day 112 partners challenge each other's claims before H.
 
 Everyone retrieves on paper. Use held sheets for boards. Scan all responses and have children correct misses before moving on. Talk is optional. Keep the exit reading copy with the teacher. Withhold the ticket and any folded exit box until the end. Each child answers every part independently. Allow a drawing or recorded response without an interview. After class check both pieces together and choose the next group from the errors.
 

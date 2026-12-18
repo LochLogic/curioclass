@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.4
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep this half slip closed until Exit ticket. Read the printed stems aloud. Cut the two picture cards apart before Exit ticket so each child can align them. Keep the comparison strip with the pair. Teacher key at courses/math-grade-1/u04-4/key-exits.md.
+teacher_note: Keep this half slip closed until Exit ticket. Read the printed stems aloud. Each child works alone on the two fixed pictures; nothing is cut apart. Teacher key at courses/math-grade-1/u04-4/key-exits.md.
 ---
 # Exit 86
 

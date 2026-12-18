@@ -31,7 +31,8 @@ Trusted final reads (Lemay, 2026-12-03): anyone working from an open issue may w
 passing read only makes it ready (chain state `ready`, the Dashboard's q): green needs a final read, a stamp row with
 trust=final (`stamp.py accept --final`). The gate's `trust` step enforces that in git, not by name: every final pass
 row a pull request adds must come from a commit GitHub verifies as signed by a TRUSTED_LOGINS account (the signed
-commits of Claude's cloud sessions), or be a mechanical re-green of a node whose last pass was final; rows on file may
+commits of Claude's cloud sessions) or a commit signed with a key in data/trust/allowed_signers as it stands on the
+base (Claude on the owner's PC; Cory, 2026-12-16), or be a mechanical re-green of a node whose last pass was final; rows on file may
 not be edited or removed. A final read that fails records the failure: the node shows red and its layer issue opens
 again with the report linked, and the next final read waits until the contributor's own read passes again.
 """
@@ -608,6 +609,11 @@ def delta_base(node):
     return None
 
 
+def _no_version(text):
+    """A day file without its front-matter `version:` line: the status day_version.py moves, which no read judges."""
+    return re.sub(r'(?m)^version:[^\n]*\n?', '', (text or '').replace('\r\n', '\n'), count=1)
+
+
 def regreen(node, dry=False):
     """Stamp a node green again when every file that moved since its passing stamp moved only mechanically."""
     r = stamp.latest().get(node)
@@ -642,6 +648,9 @@ def regreen(node, dry=False):
             return False, '%s: the text that was read is not in git history; it needs a read' % f
         if nf != f:
             old = _slice_text(nf, old.encode('utf-8'))
+        if re.search(r'/d\d{3}[a-z]?\.md$', nf) and _no_version(old) == _no_version(text_now(nf)):
+            why.append('%s: version line only (day_version.py: a grade read or sign-off)' % f)   # status, not text read
+            continue
         ok, w = mechanical(old, text_now(nf))
         if not ok:
             return False, '%s: %s' % (f, w)
@@ -924,8 +933,18 @@ def lock(base, head='HEAD'):
             for path, n, anc in touched:
                 stop = next((a for a in reversed(anc) if not green(a)), None)
                 if stop:
-                    bad.append((path, n, stop))
-        return bad, len(touched)
+                    bad.append((path, n, stop, anc))
+        if bad and head == 'HEAD':
+            # A layer above that this same change turns green with its own final read holds for the layers below it
+            # (Lemay, 2026-12-15: a new section cannot pass the plan check without its days' items, so section and
+            # days land together once both are read). The trust step checks who filed those final reads.
+            base_green = {a for *_, anc in bad for a in anc}
+            with at_root(t):
+                base_green = {a for a in base_green if green(a)}
+            reset()
+            filed = _filed_final(base, head) | _final_on(base)
+            bad = [b for b in bad if not all(green(a) and (a in base_green or a in filed) for a in b[3])]
+        return [b[:3] for b in bad], len(touched)
     finally:
         _git('worktree', 'remove', '--force', t)
 
@@ -959,6 +978,21 @@ def _rows_at(rev):
     return out
 
 
+def _filed_final(base, head='HEAD'):
+    """The nodes a change gives a new passing final read (stamp rows at head that the base lacks)."""
+    was = {_row_key(r) for _, r in _rows_at(base)}
+    return {r['node'] for _, r in _rows_at(head)
+            if _row_key(r) not in was and stamp.is_final(r) and (r.get('result') or 'pass') == 'pass'}
+
+
+def _final_on(base):
+    """The nodes the base already holds a passing final read for. A layer above that is green at head counts when its
+    final read is on the base (Lemay, 2026-12-15, lock fix: lane text read on a branch and filed to main before the
+    lane's own pull request lands; the base text is older, so the node is not green there, but the head text is the one
+    that final read passed)."""
+    return {r['node'] for _, r in _rows_at(base) if stamp.is_final(r) and (r.get('result') or 'pass') == 'pass'}
+
+
 def _row_key(r):
     # every column but keys (stamp.py keys --write fills it on older rows) and with absent new columns read as empty
     return tuple((r.get(k) or '') for k in stamp.COLS if k != 'keys')
@@ -988,6 +1022,40 @@ def github_trusted(sha):
     return False, '%s by %s, %s' % (sha[:8], a or 'an unknown account', 'signed' if v.get('verified') else 'not signed')
 
 
+SIGNERS_REL = 'data/trust/allowed_signers'
+SIGNER_PRINCIPALS = ('claude-pc',)   # Claude on the owner's PC (Cory, 2026-12-16): its signing key is in SIGNERS_REL
+
+
+def signer_trusted(sha, base):
+    """(trusted, why) for one commit signed on the owner's PC: its SSH signature verifies against a SIGNER_PRINCIPALS
+    key in SIGNERS_REL as that file stands on base, so a pull request cannot trust itself by adding a key."""
+    keys = _git('show', '%s:%s' % (base, SIGNERS_REL))
+    if not keys.strip():
+        return False, '%s not signed by a trusted key (no %s on the base)' % (sha[:8], SIGNERS_REL)
+    import tempfile
+    with tempfile.TemporaryDirectory() as t:
+        f = os.path.join(t, 'allowed_signers')
+        with open(f, 'wb') as h:
+            h.write(keys)
+        r = subprocess.run(['git', '-C', str(stamp.ROOT), '-c', 'gpg.format=ssh', '-c', 'gpg.ssh.allowedSignersFile=' + f,
+                            'verify-commit', sha], capture_output=True, text=True)
+    m = re.search(r'Good "git" signature for (\S+)', r.stderr or '')
+    if r.returncode == 0 and m and m.group(1) in SIGNER_PRINCIPALS:
+        return True, ''
+    return False, '%s not signed by a trusted key' % sha[:8]
+
+
+def default_trusted(base):
+    """GitHub's verified signature of a TRUSTED_LOGINS account (Claude's cloud sessions), or a trusted PC key."""
+    def trusted(sha):
+        ok, why = github_trusted(sha)
+        if ok:
+            return ok, why
+        ok2, _ = signer_trusted(sha, base)
+        return (True, '') if ok2 else (False, why)
+    return trusted
+
+
 def _mechanical_carry(row, before):
     """A final row with no trusted commit of its own is still fine when it is a mechanical re-green whose previous pass
     on that node was final and whose files moved only mechanically since (chain.regreen's own test, run again)."""
@@ -1007,7 +1075,7 @@ def _mechanical_carry(row, before):
 def trust_check(base, head='HEAD', trusted=None):
     """Problems with the chain rows of stamps.csv a change makes: a final pass row no trusted commit added (and that
     is no mechanical carry), or a row on file edited or removed. trusted(sha) -> (bool, why); GitHub by default."""
-    trusted = trusted or github_trusted
+    trusted = trusted or default_trusted(base)
     old, new = _rows_at(base), _rows_at(head)
     from collections import Counter
     was = Counter(_row_key(r) for _, r in old if in_chain(r['node']))
@@ -1422,6 +1490,9 @@ def self_test():
             reset()
             assert not green('day:demo-k-2:1') and next_line('day:demo-k-2:1') == 'regreen day:demo-k-2:1'
             assert regreen('day:demo-k-2:1')[0] and green('day:demo-k-2:1')
+            # a sign-off moves only the version line: re-greened as status, never as a text change
+            assert _no_version('---\nversion: draft 1\n---\nA\n') == _no_version('---\nversion: draft 1, signed off 2026-12-16\n---\nA\n')
+            assert _no_version('---\nversion: x\n---\nA\n') != _no_version('---\nversion: x\n---\nB\n')
             # the unit plan changes for real: it alone is open; the section and day below are blocked
             (R / 'docs/courses/demo-k-2/s01.md').write_text('unit, with a new goal\n', encoding='utf-8')
             reset()

@@ -14,7 +14,7 @@ Read aloud. Each card is 50 words or fewer. Show your hare links. Sort words wit
 
 ## Hare card
 
-A hare lives on the winter tundra. It eats willow. It needs food, a place to hide and warmth. The tundra is cold, snowy and windy. Its winter coat is white.
+A hare lives on the winter tundra. It eats willow. It needs food, a place to hide and warmth. The tundra is cold, snowy and windy. Its thick white winter coat keeps it warm.
 
 ## Polar bear card
 
