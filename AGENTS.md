@@ -254,6 +254,11 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   (`python -X utf8 scripts/homes.py kind <path>` answers for one path). Never touch a path it marks never-touch
   (docs/Return/ is Cory's private folder, .claude/ is Claude Code's) or state (changed only by its script); never
   hand-edit a generated one; put nothing in a course home that is not one of its kinds of file.
+- **Work files stay in S:\CurioClass** (Lemay, 2026-12-17). Temporary files (backups before an edit, one-off
+  scripts, reports, keyread drafts) go in `_scratch/<task>-<date>/` (git-ignored), never in a system temp folder or
+  a session scratchpad. When the task ends, move anything worth keeping into the repository and delete the rest.
+  `_scratch/` folders older than 14 days are deleted at any cleanup. Delete files that are surely not needed; when
+  unsure, ask. S:\CurioClass-archive is for things kept on purpose, not a holding bin for deletes.
 - Questions of scope, money, people or audience belong to Cory: put them in your last message, never decide them.
   Item-level choices (a number, a wording, a key) you decide and say so.
 - A decision changes the doc that holds the rule, in place, and adds one line to
