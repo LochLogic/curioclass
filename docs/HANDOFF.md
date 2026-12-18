@@ -146,8 +146,10 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    read on file; these are also math's R2 evidence); ELA grade 5 Skills content; any node a lane run turns "changed" (live list on
    curioclass.org/ops; recipe in [pipeline/FINAL-READS.md](pipeline/FINAL-READS.md), "Lane runs and re-greens").
    Known leftovers:
-   - ELA R2: grade 4 unit 2's reads pass on branch `claude/ela4-r2` (lane/ela now points at it) except days 74 to 80 (day 77
-     has no exit item). lane/ela cannot land yet: its unit 1 DATA jobs added skills rows that days 1 to 38 never use
+   - ELA R2: grade 4 unit 2's reads all pass on branch `claude/ela4-r2` (lane/ela now points at it; days 74 to 77 and 80
+     read 2026-12-17 on the PC, day 77 got exit s02-X77, day 80 exit sC-X80-source; days 78 and 79 are not written yet).
+     Its new items s02-X77, s02-P77-spell1/2 and sC-X80-source and the changed sC-P80-story still need a blind key read;
+     day 81 must hand back sC-X80-source. lane/ela cannot land yet: its unit 1 DATA jobs added skills rows that days 1 to 38 never use
      (ELA 4 gate lines 205 to 301), and unit 1's days need rewriting in the engine shape.
    - ELD K to 2: the final reads' RIPPLE means sections u03-1, u04-1, u06-1, u10-1, u12-1 and u14-1 and their check
      days must follow the three-day talk-task schedule; days.csv check days 157, 203, 242, 292, 336, 449 and 477 miss
@@ -156,7 +158,10 @@ Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up throu
    - PE and health K to 2 now use the kit's marks ("shown, shown with help, not yet seen") from the frame down to the
      unit plans; some sections and days still say "met, partly": align them at their next edit. PE days.csv day 229
      names three water rules health unit 13 lacks. PE unit plans 2 to 4 day tables are stale (`plan.py tables`).
-   - SEL's 8 unit plans and section 3.2 to re-green; the library lane's wait on a failed key draw (grade 1 job 021).
+   - SEL K to 2 unit 3's error register skips K, which section 3.2 uses (later.csv L205; 3.2 itself green, PR #1681).
+     Library grade 1 job 021: the draw passes after the u03 directions stopped reading the answer titles aloud; the
+     wait is marked done, so the lane takes it up at its restart. Environmental Science unit 5's sensitivity read is
+     applied (L68, PR #1682); its days get the same read when written (L206).
    - Recipes and briefs: docs/pipeline/shared/curriculum/retrofit-reads/ and .../regreen-reads/ ([pipeline/shared/](pipeline/shared/)).
    - Lane costs and PC gotchas: [pipeline/LANE-NOTES.md](pipeline/LANE-NOTES.md).
 2. **Owner calls waiting:** the R2 go for math
