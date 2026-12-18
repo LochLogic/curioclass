@@ -2,7 +2,7 @@
 piece: record
 course: math-grade-1
 unit: 8.1
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
 stretch: 8
 rows: 30
@@ -13,7 +13,7 @@ Use **shown**, **shown with help**, or **not yet seen** when a component was att
 
 ## Listening roster
 
-The first circuit is 151 (1 to 6), 152 (7 to 12), 153 (13 to 18), 154 (19 to 24), and 155 (25 to 30). The return circuit is 156 (1 to 6), 158 (7 to 12), 159 (13 to 18), and 160 (19 to 24, with 25 to 30 offered a turn while partners try their own riddles). Give missed children first private practice turns. Day 157 is partner feedback with no named listening record. Mark the actual prompt and date heard.
+Exit turns: 151 (1 to 6), 152 (7 to 12), 153 (13 to 18), 154 (19 to 24), 155 (25 to 30), 156 (1 to 6), 158 (7 to 12), 159 (13 to 18) and 160 (19 to 24). Product reasons, 45 seconds each: 158 (25 to 30) and 159 (1 to 6). Practice riddle turns on 160: 25 to 30. Day 157 is partner checking with no named listening record. Write the actual prompt and date heard; give a missed child the next private turn.
 
 | No. | Child | Dated prompt and heard response | Support | Next hearing |
 | --- | --- | --- | --- | --- |

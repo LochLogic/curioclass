@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 7 Sorting retrieval, five minutes, all children mark concurrently. Kindergarten retrieval, not readiness. A miss gets the day 8 ten-minute group in Fill the display.
+teacher_note: Day 7 Warm-up, five minutes, all children mark concurrently. Kindergarten retrieval, not readiness. A miss gets the ten-minute small group in day 8 On your own.
 ---
 # Remember sorting
 

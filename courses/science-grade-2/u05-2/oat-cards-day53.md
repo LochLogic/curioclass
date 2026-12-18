@@ -15,4 +15,4 @@ One set per table. Use Day 1 after the class table, Day 7 for held boards and Da
 **Day 1:** both seedlings the same size, 5 centimeters, two green leaves.
 **Day 7:** the shaded one is 18 centimeters, pale, bent, with two thin leaves. The lit one is 15 centimeters, green, upright, with four leaves.
 **Day 14:** the shaded one is 22 centimeters, falling over, with two pale leaves. The lit one is 20 centimeters, with five green leaves, firm.
-**Say:** "This is the fair test from unit 2. Mark we kept the same, we changed and we watch. Why might the taller plant be less healthy?"
+**Say:** "This is a new fair test, invented for practice. Mark we kept the same, we changed and we watch. Why might the taller plant be less healthy?"

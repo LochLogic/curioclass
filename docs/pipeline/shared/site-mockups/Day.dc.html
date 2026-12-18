@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Day 74 lesson page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fbf8f1}
+a{color:#b23a17}a:hover{color:#1f2430}
+.tab{font:inherit;font-weight:600;font-size:15px;padding:10px 16px;border-radius:10px 10px 0 0;border:1px solid transparent;border-bottom:none;background:transparent;color:#5e6472;cursor:pointer}
+.tab.on{background:#ffffff;border-color:#e4dccb;color:#1f2430;box-shadow:inset 0 3px 0 #e4572e}
+.col td{width:46px;height:46px;text-align:center;font-family:'Fraunces',Georgia,serif;font-size:30px;border:1px solid #d9d2c2}
+</style>
+</helmet>
+<div style="background: #fbf8f1; color: #1f2430; font-family: 'Instrument Sans', 'Segoe UI', system-ui, sans-serif; font-size: 16px; line-height: 1.5; min-height: 100%;">
+
+<header style="border-bottom: 1px solid #e4dccb;">
+<div style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px;">
+<a href="Main.dc.html" style="font-family: 'Fraunces', Georgia, serif; font-weight: 700; font-size: 24px; color: #1f2430; text-decoration: none;">Curio Class</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-weight: 600; font-size: 15px;">
+<a href="Main.dc.html" style="color: #1f2430; text-decoration: none; border-bottom: 3px solid #e4572e;">Courses</a>
+<a href="Homes.dc.html" style="color: #5e6472; text-decoration: none;">Find</a>
+<a href="Homes.dc.html" style="color: #5e6472; text-decoration: none;">Shelves</a>
+<a href="Homes.dc.html" style="color: #5e6472; text-decoration: none;">Explore</a>
+</nav>
+</div>
+</header>
+
+<main style="max-width: 1180px; margin: 0 auto; padding: 24px 24px 56px;">
+<nav aria-label="Breadcrumb" style="font-size: 14px; color: #5e6472;"><a href="Main.dc.html">Grade 4 Math</a> / Stretch 9 / Unit 9.2 / Day 74 of 150</nav>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: flex-end; margin-top: 12px;">
+<div style="flex: 999 1 600px; min-width: 0;">
+<h1 style="margin: 0 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 44px; line-height: 1.1;">Day 74: Ungrouping one place</h1>
+<p style="margin: 0; font-size: 19px; color: #3d4250;"><strong>I can</strong> subtract in columns when one place needs ungrouping, and say what I ungrouped.</p>
+<p style="margin: 8px 0 0; font-size: 14px; color: #5e6472;">60 minutes · 4.NBT.B.4 · Understanding day · <span style="background: #fff0d6; color: #7a4d0e; padding: 2px 8px; border-radius: 999px; font-weight: 700;">Draft 1, not yet taught</span></p>
+</div>
+<div style="flex: 1 1 260px; display: flex; gap: 8px; justify-content: flex-end;">
+<a href="#" style="text-decoration: none; padding: 10px 14px; border: 1px solid #e4dccb; border-radius: 10px; color: #1f2430; background: #ffffff;">← Day 73</a>
+<a href="#" style="text-decoration: none; padding: 10px 14px; border: 1px solid #e4dccb; border-radius: 10px; color: #1f2430; background: #ffffff;">Day 75 →</a>
+</div>
+</div>
+
+<div role="tablist" aria-label="Views of this day" style="display: flex; flex-wrap: wrap; gap: 4px; margin-top: 24px; border-bottom: 1px solid #e4dccb;">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="6">
+<button role="tab" class="{{t.cls}}" onClick="{{t.pick}}">{{t.label}}</button>
+</sc-for>
+</div>
+
+<div style="background: #ffffff; border: 1px solid #e4dccb; border-top: none; border-radius: 0 0 16px 16px; padding: 24px 26px;">
+<p style="margin: 0 0 18px; font-size: 15px; color: #5e6472;">{{blurb}}</p>
+
+<sc-if value="{{isTeach}}" hint-placeholder-val="{{true}}">
+<div style="display: flex; flex-wrap: wrap; gap: 28px; align-items: flex-start;">
+<div style="flex: 999 1 560px; min-width: 0;">
+<h2 style="margin: 0 0 10px; font-family: 'Fraunces', Georgia, serif; font-size: 24px;">The hour at a glance</h2>
+<sc-for list="{{parts}}" as="p" hint-placeholder-count="9">
+<details style="border-top: 1px solid #efe8d9; padding: 10px 0;">
+<summary style="cursor: pointer; display: flex; gap: 14px; align-items: baseline; list-style: none;"><span style="width: 58px; font-weight: 700; color: #1d5c63;">{{p.min}} min</span><span style="flex: 1; font-weight: 600;">{{p.name}}</span><span style="font-size: 13px; color: #5e6472;">{{p.who}}</span></summary>
+<p style="margin: 8px 0 0 72px; font-size: 15px; color: #3d4250;">{{p.say}}</p>
+</details>
+</sc-for>
+<p style="margin: 12px 0 0; font-size: 14px; color: #5e6472;">Each part opens to the full script: what to say, what to watch for, and the "if many" moves.</p>
+</div>
+<aside style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 14px;">
+<div style="background: #f6f2e8; border-radius: 12px; padding: 16px;">
+<h3 style="margin: 0 0 6px; font-size: 16px;">Before class</h3>
+<ul style="margin: 0; padding-left: 18px; font-size: 14px; color: #3d4250;"><li>Mark the E73 slips (circle a lost carry)</li><li>Have the day 71 readiness sheets</li><li>Place names over four columns on the board</li></ul>
+</div>
+<div style="background: #f6f2e8; border-radius: 12px; padding: 16px;">
+<h3 style="margin: 0 0 6px; font-size: 16px;">Materials</h3>
+<p style="margin: 0; font-size: 14px; color: #3d4250;">Per student: pencil, grid paper. Per class: projector with the display, a board. No document camera needed.</p>
+</div>
+<div style="background: #f6f2e8; border-radius: 12px; padding: 16px;">
+<h3 style="margin: 0 0 6px; font-size: 16px;">Watch for</h3>
+<p style="margin: 0; font-size: 14px; color: #3d4250;"><strong>F</strong>: the smaller digit taken from the larger. <strong>G</strong>: the small 1 written, the next place left as it was.</p>
+</div>
+<div style="background: #f6f2e8; border-radius: 12px; padding: 16px;">
+<h3 style="margin: 0 0 6px; font-size: 16px;">Other rooms</h3>
+<p style="margin: 0; font-size: 14px; color: #3d4250;">No printer, shorter or longer, and words and supports, each one tap away.</p>
+</div>
+</aside>
+</div>
+</sc-if>
+
+<sc-if value="{{isProject}}" hint-placeholder-val="{{false}}">
+<div style="background: #1f2430; color: #fbf8f1; border-radius: 14px; padding: 36px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: center;">
+<table class="col" style="border-collapse: collapse; background: #fbf8f1; color: #1f2430;">
+<tr><td style="font-size: 16px; font-family: inherit; color: #5e6472;">Th</td><td style="font-size: 16px; font-family: inherit; color: #5e6472;">H</td><td style="font-size: 16px; font-family: inherit; color: #5e6472;">T</td><td style="font-size: 16px; font-family: inherit; color: #5e6472;">O</td></tr>
+<tr><td></td><td></td><td style="color: #b23a17; font-size: 22px;">6</td><td style="color: #b23a17; font-size: 22px;">12</td></tr>
+<tr><td>9</td><td>3</td><td><s>7</s></td><td><s>2</s></td></tr>
+<tr><td>4</td><td>1</td><td>5</td><td>6</td></tr>
+<tr><td style="border-top: 3px solid #1f2430;">5</td><td style="border-top: 3px solid #1f2430;">2</td><td style="border-top: 3px solid #1f2430;">1</td><td style="border-top: 3px solid #1f2430;">6</td></tr>
+</table>
+<div style="max-width: 420px;">
+<p style="margin: 0 0 10px; font-family: 'Fraunces', Georgia, serif; font-size: 34px; line-height: 1.2;">9,372 − 4,156</p>
+<p style="margin: 0; font-size: 22px;">Can I take 6 from 2? No. Ungroup one ten:<br><strong>7 tens and 2 ones became 6 tens and 12 ones.</strong></p>
+</div>
+</div>
+<p style="margin: 14px 0 0; font-size: 14px; color: #5e6472;">Full-screen, large type, one screen per part of the hour. Arrow keys step through; nothing on it counts down.</p>
+</sc-if>
+
+<sc-if value="{{isStudent}}" hint-placeholder-val="{{false}}">
+<div style="display: flex; flex-wrap: wrap; gap: 20px;">
+<div style="flex: 1 1 320px; border: 1px solid #e4dccb; border-radius: 12px; padding: 18px; background: #fffdf8;">
+<h3 style="margin: 0 0 6px;">Side 1: the example, both ways</h3>
+<p style="margin: 0; font-size: 15px; color: #3d4250;">Expanded form on the left half, columns on the right. Then problems 1 and 2 with a partner.</p>
+</div>
+<div style="flex: 1 1 320px; border: 1px solid #e4dccb; border-radius: 12px; padding: 18px; background: #fffdf8;">
+<h3 style="margin: 0 0 6px;">Side 2: one ungrouping each</h3>
+<p style="margin: 0; font-size: 15px; color: #3d4250;">Problems 3 to 8 on grid paper, then Fix it (Kai and Mia) and the challenge.</p>
+</div>
+</div>
+<p style="margin: 14px 0 0; font-size: 14px; color: #5e6472;">Also in large print. Students never see the key, the error letters or the teacher notes.</p>
+</sc-if>
+
+<sc-if value="{{isKey}}" hint-placeholder-val="{{false}}">
+<table style="border-collapse: collapse; width: 100%; font-size: 15px;">
+<tr style="text-align: left; color: #5e6472;"><th style="padding: 8px; border-bottom: 1px solid #e4dccb;">Problem</th><th style="padding: 8px; border-bottom: 1px solid #e4dccb;">Answer</th><th style="padding: 8px; border-bottom: 1px solid #e4dccb;">Common wrong answers</th></tr>
+<tr><td style="padding: 8px; border-bottom: 1px solid #efe8d9;">Example</td><td style="padding: 8px; border-bottom: 1px solid #efe8d9;">5,216 (one ten ungrouped)</td><td style="padding: 8px; border-bottom: 1px solid #efe8d9;">5,226: kept a ten already traded</td></tr>
+<tr><td style="padding: 8px; border-bottom: 1px solid #efe8d9;">3 to 8</td><td style="padding: 8px; border-bottom: 1px solid #efe8d9;">Each difference and the place ungrouped</td><td style="padding: 8px; border-bottom: 1px solid #efe8d9;">F and G for each, with what to say</td></tr>
+<tr><td style="padding: 8px;">Exit slip</td><td style="padding: 8px;">3,324; "one ten: 7 tens and 13 ones"</td><td style="padding: 8px;">3,336 (F); 3,334 or "8 tens and 13 ones" (G)</td></tr>
+</table>
+<p style="margin: 14px 0 0; font-size: 14px; color: #5e6472;">Hidden until a teacher opens this view. Prints separately.</p>
+</sc-if>
+
+<sc-if value="{{isPrint}}" hint-placeholder-val="{{false}}">
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px;">
+<sc-for list="{{prints}}" as="pr" hint-placeholder-count="6">
+<a href="#" style="display: block; text-decoration: none; color: #1f2430; border: 1px solid #e4dccb; border-radius: 12px; padding: 14px; background: #fffdf8;"><strong style="display: block;">{{pr.name}}</strong><span style="font-size: 14px; color: #5e6472;">{{pr.how}}</span></a>
+</sc-for>
+</div>
+<p style="margin: 14px 0 0; font-size: 14px; color: #5e6472;">Or print the whole day in one PDF, or the whole unit as a bundle.</p>
+</sc-if>
+
+<sc-if value="{{isHome}}" hint-placeholder-val="{{false}}">
+<p style="margin: 0 0 12px; font-size: 14px; color: #7a4d0e; background: #fff0d6; padding: 8px 12px; border-radius: 8px;">Sample wording for the mock-up only. The real At home block is written with each day.</p>
+<sc-for list="{{home}}" as="h" hint-placeholder-count="5">
+<div style="display: flex; gap: 14px; padding: 10px 0; border-top: 1px solid #efe8d9;">
+<span style="width: 58px; font-weight: 700; color: #1d5c63;">{{h.min}} min</span>
+<span style="flex: 1;"><strong>{{h.name}}.</strong> <span style="color: #3d4250;">{{h.say}}</span></span>
+</div>
+</sc-for>
+<p style="margin: 12px 0 0; font-size: 14px; color: #5e6472;">Where the class works in pairs, you are the partner. Swap grid paper for lined paper turned sideways.</p>
+</sc-if>
+</div>
+
+<footer style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 8px 22px; font-size: 14px; color: #5e6472;">
+<a href="#">Report a problem with this day</a>
+<a href="#">Corrections to this course</a>
+<a href="#">Sub-ready version of this unit</a>
+<span>Version: draft 1</span>
+</footer>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2150}}'>
+class Component extends DCLogic {
+  state = { tab: 'teach' };
+  renderVals() {
+    const tab = (this.state && this.state.tab) || 'teach';
+    const list = [
+      ['teach', 'Teach', 'What the teacher reads: the hour in parts, open any part for its full script.'],
+      ['project', 'Project', 'What the class sees on the projector or board.'],
+      ['student', 'Student', 'The student page, both sides, also in large print.'],
+      ['key', 'Key', 'Answers and the wrong answers to expect, for the teacher only.'],
+      ['print', 'Print', 'Every printable for today, one tap each.'],
+      ['home', 'At home', 'The same lesson with one child, in about 35 minutes.']
+    ];
+    const tabs = list.map(([id, label]) => ({ label, cls: id === tab ? 'tab on' : 'tab', pick: () => this.setState({ tab: id }) }));
+    const blurb = list.find((x) => x[0] === tab)[2];
+    const parts = [
+      { min: 5, name: 'Warm-up: sums and facts', who: 'alone, then class', say: 'Four quick items on the board, checked together.' },
+      { min: 5, name: 'Readiness items 3 and 4', who: 'alone', say: 'Hand back the day 71 sheets, read the two items aloud once, collect. Results steer day 75.' },
+      { min: 3, name: 'E73 back', who: 'class', say: 'Hand back yesterday\'s slips. If many lined up from the left, show the estimate beside the sum.' },
+      { min: 10, name: 'Teaching first: one ten ungrouped', who: 'class', say: 'Students fill both halves of the table as you go. Ungrouping is carrying run backwards.' },
+      { min: 10, name: 'Both ways, in pairs', who: 'pairs', say: 'Partner A says each expanded-form step, partner B the matching column step; swap.' },
+      { min: 12, name: 'One ungrouping each, on grid paper', who: 'alone', say: 'Walk with one question: "Can I take this digit from that one?"' },
+      { min: 5, name: 'Fix it: Kai and Mia', who: 'alone, then talk', say: 'Kai took the smaller digit from the larger. Mia wrote the small 1 but traded nothing.' },
+      { min: 5, name: 'Pull it together', who: 'class', say: '"Where did the 12 ones come from, and what happened to the 7 tens?"' },
+      { min: 5, name: 'Exit slip', who: 'alone', say: 'Collect at the door; results go on the record sheet under E74.' }
+    ];
+    const prints = [
+      { name: 'Student page', how: '1 per student, both sides' },
+      { name: 'Exit slip', how: '1 per student' },
+      { name: 'Grid paper', how: '1 sheet per student' },
+      { name: 'Columns sheet', how: 'about 5 for the class' },
+      { name: 'Key', how: '1 for the teacher' },
+      { name: 'Large-print student page', how: 'as needed' }
+    ];
+    const home = [
+      { min: 5, name: 'Warm up', say: 'Two of the four warm-up items, said aloud.' },
+      { min: 10, name: 'Learn it', say: 'Work the example together, expanded form beside the columns.' },
+      { min: 5, name: 'Talk it', say: 'Ask what each crossed-out digit became, said as a number.' },
+      { min: 10, name: 'Try it', say: 'Problems 3, 5, 6 and 8, then Fix it with Kai and Mia.' },
+      { min: 5, name: 'Show it', say: 'The exit slip. Note the result on the record sheet.' }
+    ];
+    return {
+      tabs, blurb, parts, prints, home,
+      isTeach: tab === 'teach', isProject: tab === 'project', isStudent: tab === 'student',
+      isKey: tab === 'key', isPrint: tab === 'print', isHome: tab === 'home'
+    };
+  }
+}
+</script>
+</body>
+</html>

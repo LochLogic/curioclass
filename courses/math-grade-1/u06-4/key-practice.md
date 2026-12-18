@@ -2,7 +2,7 @@
 piece: story
 course: math-grade-1
 unit: 6.4
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Practice key
@@ -11,7 +11,7 @@ Teacher copy. Read each prompt aloud and show its matching model after children 
 
 ## s06-P121-retrieve
 
-Seven squares are on a tray. Three more arrive. How many now?
+Seven cubes are on a tray. Three more arrive. How many now?
 
 **Answer.** 10. 7 + 3 = 10. Invented for practice. Children mark the join.
 
@@ -41,6 +41,6 @@ One strip is 8 units long, 2 fewer than another. How long is the other?
 
 ## s06-E125-smaller
 
-A 12-unit strip is 2 units longer than another. How long is the other?
+A long strip is 12 units. A short strip is 2 units fewer. How long is the short strip?
 
 **Answer.** 10 units. Invented for practice. Cover the extra two along the long bar.

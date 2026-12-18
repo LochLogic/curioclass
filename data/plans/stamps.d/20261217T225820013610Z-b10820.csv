@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:theater-grades-3-to-5,docs/courses/theater-grades-3-to-5/frame.md,263fe980e2abe1c1,2026-12-17,docs/reviews/theater-grades-3-to-5/stamp-read-theater-grades-3-to-5-frame-arts-fix-regreen-2026-12-17-final.md,Claude final read,pass,delta,docs/courses/theater-grades-3-to-5/frame.md@263fe980e2abe1c1,prog:arts-and-music:3-5:th=data/progressions/arts.csv#grade=3|4|5&strand=th@754a92481ab5be69,,final

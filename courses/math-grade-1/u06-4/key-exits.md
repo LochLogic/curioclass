@@ -2,7 +2,7 @@
 piece: story
 course: math-grade-1
 unit: 6.4
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Exit ticket key
@@ -11,71 +11,73 @@ Teacher copy. Use shown, shown with help, or not yet seen. Keep papers private.
 
 ## s06-X121a
 
-Rin removes fifteen units. What equation tells the length left?
+Rin takes four cubes off this path. What equation shows how long the path is now?
 
-**Answer.** 16 − 15 = 1. Mark the five triples, one loose unit and the removed part.
+**Answer.** 15 − 4 = 11. The path is 11 cubes long. Invented for practice. The pictured path is fifteen cubes. Accept 15 − 4 = □ with 11 written, or 15 − 4 = 11; crossing out four cubes is welcome, not required.
 
-- 15 as the length left. Error I. Puts the removed amount in the ending position.
-- 16 + 15 = 31. Error J. Adds a part to the whole it already belongs to.
+- 4. Error I. Puts the cubes taken off in the ending place.
 
 ## s06-X121b
 
-Rin joins two more units. What equation tells the new length?
+Rin adds four cubes to this path. What equation shows how long it is now?
 
-**Answer.** 17 + 2 = 19. Mark both old pieces as the start and the arrival as the change.
+**Answer.** 10 + 4 = 14. The path is 14 cubes long. Invented for practice. The pictured path is ten cubes. Accept 10 + 4 = 14 or 4 + 10 = 14; drawing the four added cubes is welcome, not required.
 
-- 2 as the whole path. Error J. Treats the added part as the whole.
-- 17 as the ending. Error I. Uses the start as the ending.
+- 4. Error J. Takes the added part as the whole new path.
 
 ## s06-X122
 
-The lid is one unit longer than the strip. How would two bars show the lid's length?
+A strip is eight units long. A ribbon is three units longer. How long is the ribbon? Show it with bars.
 
-**Answer.** 15 units; 14 + 1 = 15. Two bars share a start; label the lid as the full unknown bar and mark the one-unit extension.
+**Answer.** 11 units. Bars of 8 and 11 from one start, the extra 3 marked. Invented for practice. Score the two bars from one start and the length 11; a ribbon bar marked as the unknown and 8 + 3 = □ are welcome, not required.
 
-- 1 as the entire lid. Error J. Treats the extension as the whole.
-- Lid bar is 14, with one extra unit drawn inside it. Error J. Places the extra inside the already matched part.
+- 3. Error J. Takes the extra part as the whole ribbon.
 
 ## s06-X123a
 
-Rin took away the tiles on this slip. What equation shows what happened?
+Some counters were on a tray. Seven were taken away. Nine are left. Write the story's equation.
 
-**Answer.** ? − 5 = 12, or 17 − 5 = 12 once the start is found. Match 2 and 3 to the five removed and the three groups of four to twelve left. Descriptive.
+**Answer.** □ − 7 = 9, or 16 − 7 = 9 with sixteen traced to the start. Invented for practice. The picture shows sixteen counters with seven crossed out. Descriptive: start unknown is grade 2 proficiency.
 
-- 12 − 5 = ?. Error I. Moves the end to the start.
-- ? − 12 = 5. Error I. Swaps what left and what stayed.
+- 9 − 7 = □, 2. Error I. Takes the nine left as the start.
 
 ## s06-X123b
 
-What addition equation finds Rin's starting number?
+What addition finds how many were there first?
 
-**Answer.** 12 + 5 = 17 or 12 + 2 + 3 = 17. Reversed addends also work. Trace both departure groups into the starting whole. Descriptive.
+**Answer.** 9 + 7 = 16. On a separate slip after the first is collected; same picture. Accept 7 + 9 = 16. Descriptive.
 
-- 17 + 5 = 22. Error I. Uses the original amount as the group left.
+- 9 − 7 = 2. Error I. Takes the nine left as the start.
 
 ## s06-X124a
 
-Rin wants to know how many stamps she added. Where does the missing number go in her equation?
+Story A: some flowers were added. Write the missing number in its box.
 
-**Answer.** Change position on the time mat; 0 + ? = 11. The mark links to the arrival. The final eleven and the eleven added have different roles.
+**Answer.** 6, in the middle box: 5 + 6 = 11. Invented for practice. Picture A: five paper flowers on a board, then eleven. The mat is □ + □ = □. Judge only the number in the middle box; 5 and 11 written in the other boxes are welcome.
 
-- Marks the empty start. Error I. Uses the first moment as the change.
-- Marks the final book. Error I. Uses the ending as the change.
+- 11 in the middle box. Error I. Puts the ending amount in the change box.
 
 ## s06-X124b
 
-Rin knows how many stamps there are and how many are plain. Which part of the picture shows what she still needs to find?
+Story B: write how many are yellow in its box.
 
-**Answer.** The printed-stamp part on the whole-and-parts mat. Mark only the printed part, distinct from the known plain part and the whole sealed sheet.
+**Answer.** 10, in a part box. Invented for practice. Picture B: fifteen flowers on a board, five dark (red) and ten light (yellow). The mat is one whole box over two part boxes. Judge only a 10 in a part box; 15 in the whole box and 5 in the other part box are welcome.
 
-- Marks the whole sheet. Error J. Treats the whole as the missing part.
-- Draws a second whole sheet as the missing part. Error J. Uses a whole in place of a part.
+- 15 in the part box. Error J. Puts the whole in a part box.
+- 20. Error J. Adds the part to the whole it belongs to.
 
 ## s06-X125
 
-How would you tell a partner this same difference using ‘more’ and ‘fewer’?
+How many more squares are in the long row?
 
-**Answer.** Long row: 5 more. Short row: 5 fewer. Mark both directions from the same excess span. A bare 5 gives no direction. Descriptive when language needs support.
+**Answer.** 6 more squares. 11 + 6 = 17. Two rows of squares, seventeen and eleven, matched from one start. Accept 6 with or without an equation.
 
-- 25, because more means add. Error H. Chooses from a keyword.
-- 10 as the difference. Error J. Uses the whole smaller row as the extra.
+- 28. Error H. Adds because of the word more.
+
+## s06-X125b
+
+The short row has four fewer squares. How many squares are in the short row?
+
+**Answer.** 12 squares. 16 − 4 = 12. On a separate slip after the first is collected: a long row of sixteen squares shown and the short row covered. Accept 12 with or without an equation.
+
+- 4. Error J. Takes the difference as the short row.

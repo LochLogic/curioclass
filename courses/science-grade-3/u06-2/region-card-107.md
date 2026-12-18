@@ -20,4 +20,4 @@ Source: ______
 
 What the range measures: ______________________
 
-Use the three rows on your student page for our town. After writing, post your card at the matching place. Compare your sources with a partner.
+Use the three rows on your student page for our town. After writing, post your card at our town's place. Compare your sources with a partner.

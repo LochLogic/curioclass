@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.5
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Use movable squares first. The visible ten is a separate benchmark. If pieces are unsuitable, mark the supplied picture. Select the closer estimate, then organize and check the exact count.
+teacher_note: Day 91 Together, one sheet a child: the teacher pours a movable set of 22 beside a stick; children answer on whiteboards. Use movable squares first. The visible ten is a separate benchmark. If pieces are unsuitable, mark the supplied picture. Select the closer estimate, then organize and check the exact count.
 ---
 # About how many?
 
