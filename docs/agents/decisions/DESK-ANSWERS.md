@@ -2946,3 +2946,4 @@ lanes", "The lanes") and ENGINES.md.
 - **Work files stay in S:\CurioClass; delete again** (Cory, 2026-12-17): temporary files go in `_scratch/<task>-<date>/`,
   not a temp folder or session scratchpad; `_scratch/` folders over 14 days old are deleted. Archiving instead of
   deleting was a cloud-session workaround and has ended: delete what is surely not needed (AGENTS.md).
+- **D1.1 importance in social studies 5 units 6, 8, 9** (Cory, 2026-12-18, L208: drop it only where it is assessed elsewhere, otherwise keep the rigor): units 8 and 9 already assess it, by end-check observations on days 113 and 127 (s08-X113a, s08-X113b, s09-X127), so they keep it and their unit plans now name those items in the assessment table. Unit 6 is practiced, not assessed (day 80 exit), as unit 5; D1.1 importance is end-assessed in units 1 to 4 and 7 to 10.
