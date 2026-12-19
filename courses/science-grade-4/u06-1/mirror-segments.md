@@ -13,9 +13,9 @@ Invented paper arrangements for practice. Use no full mirror-view drawing here.
 
 | Card | Given segment | Arrow direction |
 |---|---|---|
-| M1 | Flashlight to mirror | ______ |
-| M2 | Mirror toward a blank wall | ______ |
-| M3 | Lit toy toward mirror | ______ |
+| M1 | Flashlight and mirror | ______ |
+| M2 | Mirror and blank wall | ______ |
+| M3 | Lit toy and mirror | ______ |
 
 [[s06-P96]]
 

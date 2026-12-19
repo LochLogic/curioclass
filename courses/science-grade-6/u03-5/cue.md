@@ -6,7 +6,9 @@ version: draft
 credit: ours
 ---
 
-# Private feedback
+# Revision feedback
+
+Keep this slip private.
 
 Name ____   Date ____   Work ____
 
