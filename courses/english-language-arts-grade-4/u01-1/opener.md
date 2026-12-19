@@ -81,7 +81,7 @@ respond privately, reread. Keep dated work and supports without scores.
 Day 1 uses September 4's gate draft and revision only.
 Day 2 keeps September 20, on reading-002.md, for its exit. Day 3 keeps October 9,
 on reading-003.md, for its exit, and October 5 for day 4. Day 4 releases October 5's
-opening poem, on reading-004.md, for X04. The separate rhythm response, P4-X1, uses minutes two and three of Independent reading. The commentary, on reading-004-later.md, follows its collection. Hold the rest from ?Omar read it fast? until after X33.
+opening poem, on reading-004.md, for X04. The separate rhythm response, P4-X1, uses minutes two and three of Independent reading. The commentary, on reading-004-later.md, follows its collection. Hold the rest from “Omar read it fast” until after X33.
 The day 3 summary uses the last three Independent reading minutes (the last two listeners use the first three), after the exit.
 Use extra-records.md for these paper responses, not a spoken substitute.
 Role listening: three pairs on day 1, children 1 to 6, and three on day 4,
