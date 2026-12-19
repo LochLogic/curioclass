@@ -1002,3 +1002,26 @@ s01-W18a,1,1.4,18,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 3 + 8?,11,3
 s01-W18b,1,1.4,18,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 14 - 10?,4,14-10,4,,,,,,,m2-fluency-within-20
 s01-W19a,1,1.4,19,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 9?,15,6+9,15,,,,,,,m2-fluency-within-20
 s01-W19b,1,1.4,19,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 11 - 6?,5,11-6,5,,,,,,,m2-fluency-within-20
+s02-W20a,2,2.1,20,practice,12,2.OA.B.2,mental-add,Warm-up,key,What is 9 + 4?,13,9+4,13,,,,,,,m2-fluency-within-20
+s02-W20b,2,2.1,20,practice,13,2.OA.B.2,mental-subtract,Warm-up,key,What is 13 − 6?,7,13-6,7,,,,,,,m2-fluency-within-20
+s02-P20-hook,2,2.1,20,practice,14,2.NBT.B.5,subtract-within-100,,key,How many more does 42 have than 21?,21,42-21,21,,,,,,,m2-fluency-within-100
+s02-P20-all,2,2.1,20,practice,15,2.NBT.B.5,add-within-100,,key,How many votes in all?,21,18+3,21,,,,,,,m2-fluency-within-100
+s02-P20-gap,2,2.1,20,practice,16,2.NBT.B.5,subtract-within-100,,key,How many more voted up than down?,15,18-3,15,,,,,,,m2-fluency-within-100
+s02-P20-down,2,2.1,20,practice,17,2.NBT.B.5,subtract-within-100,,key,How many voted down?,3,21-18,3,,,,,,,m2-fluency-within-100
+s02-W21a,2,2.1,21,practice,5,2.OA.B.2,mental-add,Warm-up,key,What is 5 + 6?,11,5+6,11,,,,,,,m2-fluency-within-20
+s02-W21b,2,2.1,21,practice,6,2.OA.B.2,mental-subtract,Warm-up,key,What is 11 − 5?,6,11-5,6,,,,,,,m2-fluency-within-20
+s02-W22a,2,2.1,22,practice,4,2.OA.B.2,mental-add,Warm-up,key,What is 7 + 7?,14,7+7,14,,,,,,,m2-fluency-within-20
+s02-W22b,2,2.1,22,practice,5,2.OA.B.2,mental-subtract,Warm-up,key,What is 14 − 7?,7,14-7,7,,,,,,,m2-fluency-within-20
+s02-W23a,2,2.1,23,practice,7,2.OA.B.2,mental-add,Warm-up,key,What is 8 + 8?,16,8+8,16,,,,,,,m2-fluency-within-20
+s02-W23b,2,2.1,23,practice,8,2.OA.B.2,mental-subtract,Warm-up,key,What is 13 − 4?,9,13-4,9,,,,,,,m2-fluency-within-20
+s02-W24a,2,2.2,24,practice,6,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 7?,13,6+7,13,,,,,,,m2-fluency-within-20
+s02-W24b,2,2.2,24,practice,7,2.OA.B.2,mental-subtract,Warm-up,key,What is 13 − 7?,6,13-7,6,,,,,,,m2-fluency-within-20
+s02-W25a,2,2.2,25,practice,7,2.OA.B.2,mental-subtract,Warm-up,key,What is 11 − 6?,5,11-6,5,,,,,,,m2-fluency-within-20
+s02-W25b,2,2.2,25,practice,8,2.OA.B.2,mental-subtract,Warm-up,key,What is 12 − 3?,9,12-3,9,,,,,,,m2-fluency-within-20
+s02-W26a,2,2.2,26,practice,3,2.OA.B.2,mental-add,Warm-up,key,What is 9 + 9?,18,9+9,18,,,,,,,m2-fluency-within-20
+s02-W26b,2,2.2,26,practice,4,2.OA.B.2,mental-subtract,Warm-up,key,What is 14 − 3?,11,14-3,11,,,,,,,m2-fluency-within-20
+s02-P26-change,2,2.2,26,practice,5,2.NBT.B.9,explain-subtraction,,key,What changes?,"The removal grows by 5 ones. Four loose ones suffice for two but not seven, so one rod opens in the second record.",27-22,5,,,,,,,m2-explain-strategies
+s02-W27a,2,2.2,27,practice,5,2.OA.B.2,mental-add,Warm-up,key,What is 2 + 8 + 8?,18,2+8+8,18,,,,,,,m2-fluency-within-20
+s02-W27b,2,2.2,27,practice,6,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 8?,10,18-8,10,,,,,,,m2-fluency-within-20
+s02-W28a,2,2.2,28,practice,3,2.OA.B.2,mental-add,Warm-up,key,What is 4 + 7?,11,4+7,11,,,,,,,m2-fluency-within-20
+s02-W28b,2,2.2,28,practice,4,2.OA.B.2,mental-subtract,Warm-up,key,What is 11 − 4?,7,11-4,7,,,,,,,m2-fluency-within-20
