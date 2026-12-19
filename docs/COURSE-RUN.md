@@ -51,6 +51,10 @@ way:
   files for the course paths. Never run a lane on a half-merged tree.
 - The soft floor is the PC's `CURIO_SOFT_FLOOR` environment value (code default 1 percent): check the PC, not main,
   before saying what it is.
+- The sections ahead cap is the PC's `CURIO_AHEAD` (unset or 0: no cap; Lemay 2026-12-19). At N, a lane's SEC, DATA
+  and DAY jobs wait on `ahead:<lane>` while N or more sections whose days it wrote are not green (the section node or
+  a day of it not held in stamp.py). The R2 units in reassess-units.txt are exempt. The wait clears itself when the
+  reads reach main; it needs no cleared.txt key.
 - Lanes stop softly with a `STOP` file; a hard stop of the task leaves the runner's python alive (end it by PID).
 - Lane `plan-fix`, DATA and DAY jobs can turn a green unit plan or scope "changed"; the lead re-greens them with a
   short delta read (pipeline/FINAL-READS.md, "Lane runs and re-greens").
