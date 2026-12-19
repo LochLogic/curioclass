@@ -23,6 +23,8 @@ Circle the election. Captain / Artwork
 
 ## 1. Our reasons
 
+Name __________________
+
 Show why the captain vote is an election.
 
 | |

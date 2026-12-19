@@ -48,7 +48,7 @@ The Family Card and the Gardener Card are the two practice cards of item 1.
 
 - **Mary Antin.** Credit as Antin A. "Mary Antin's family moved from Europe to Boston in the 1890s to live with her father."
 - **Tao.** "Invented for practice. Made by Curio Class, 2026." "Tao came from Asia with his family to live in the United States in 2005."
-- **Choctaw people.** Credit: "National Park Service, Natchez Trace Parkway and Upper Choctaw Boundary pages, and Choctaw Nation of Oklahoma, Government page, read November 2026. Summary by Curio Class." "The Choctaw homeland was in what is now Mississippi. In 1830 the United States made the Treaty of Dancing Rabbit Creek, and Choctaw people were removed west to what is now Oklahoma. Today the Choctaw Nation of Oklahoma governs itself under its own constitution."
+- **Choctaw people.** Credit: "National Park Service, Natchez Trace Parkway and Upper Choctaw Boundary pages, and Choctaw Nation of Oklahoma, Government page, read November 2026. Summary by Curio Class." "The Choctaw homeland was mostly in what is now Mississippi. In 1830 the United States made the Treaty of Dancing Rabbit Creek, and Choctaw people were removed west to what is now Oklahoma. Today the Choctaw Nation of Oklahoma governs itself under its own constitution."
 - **Mali.** Credit: "Invented for practice. Made by Curio Class, 2026." "Mali was a child. Men took Mali from home, took Mali across the ocean and made Mali work."
 - **Ned.** "Ned visits for a week and goes home." (invented for practice)
 - **Cleo.** "Cleo was born here." (invented for practice)
