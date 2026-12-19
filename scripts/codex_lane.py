@@ -48,6 +48,10 @@ its units and the next course's units are green in chain.py, and after the lead 
 pilot, library K). The lead clears any wait from the cloud by adding its key to data/lanes/cleared.txt on main; the
 lane pulls main while it waits. build/lanes/FROZEN (or CURIO_FROZEN=1) logs retool stops to retool-later.txt instead.
 
+Sections ahead cap (Lemay, 2026-12-19): with CURIO_AHEAD=N set on the PC, a SEC, DATA or DAY job waits on ahead:<lane>
+while N or more sections whose days this lane wrote are not green in stamp.py; the R2 units in reassess-units.txt are
+exempt. The wait ends by itself once reads reach main. Unset or 0: no cap.
+
 State (git-ignored), build/lanes/<subject>/: run.log, done.txt, usage.csv, WAITING, <course>/ (queue) and jobs/
 (each Codex session's events and last message).
 """
@@ -137,6 +141,12 @@ CORE_LANES = {'math', 'science', 'social-studies', 'ela'}
 SKILLS_FIRST = {'english-language-arts-grade-%d' % g for g in (3, 4, 5)}
 R2_UNITS = int(os.environ.get('CURIO_R2_UNITS', '2'))
 PROOF_UNITS = int(os.environ.get('CURIO_PROOF_UNITS', '1'))
+# Sections ahead cap (Lemay 2026-12-19, for a Codex burn): with CURIO_AHEAD=N, a SEC, DATA or DAY job waits on
+# ahead:<lane> while N or more sections whose days this lane wrote are not green (stamp.py: the section node or one of its
+# days not held). The R2 units in reassess-units.txt are exempt both ways. Unset or 0: no cap. The wait clears itself
+# once reads land on main and the lane's pull brings the stamps in.
+AHEAD = int(os.environ.get('CURIO_AHEAD', '0') or 0)
+AHEAD_KINDS = {'SEC', 'DATA', 'DAY'}
 DRAFTED = {'math-kindergarten', 'science-grade-4', 'science-grade-5', 'social-studies-grade-4',
            'social-studies-grade-5', 'english-language-arts-grade-4'}
 CODEX_KINDS = {'SEC', 'PLAN-READ', 'PLAN-FIX', 'DATA', 'KEY', 'DAY', 'CHECKS', 'SAMPLE-READ', 'CLEANUP', 'TEXT',
@@ -536,6 +546,55 @@ class Lane:
             h.write(tag + '\n')
         return True
 
+    def written_sections(self, exempt):
+        """[(course, 'N.M')] of each section whose DAY job this lane has done under its current course queues, the units
+        named in exempt (course:uN) left out. Sections not yet written, or written by others, are not here."""
+        done, out = self.done(), []
+        for course in LANES[self.subj]:
+            q = self.dir / course / 'queue.txt'
+            if not q.exists():
+                continue
+            for line in q.read_text(encoding='utf-8').splitlines():
+                p = [x.strip() for x in line.split('|', 4)]
+                if line.startswith('#') or len(p) < 4 or p[1] != 'DAY' or '%s:%s' % (course, p[0]) not in done:
+                    continue
+                for sec in re.findall(r'\d+\.\d+', p[3]):
+                    if '%s:u%s' % (course, sec.split('.')[0]) not in exempt and (course, sec) not in out:
+                        out.append((course, sec))
+        return out
+
+    def ahead_wait(self, course, step):
+        """CURIO_AHEAD=N: before a SEC, DATA or DAY job, wait on ahead:<lane> while N or more of this lane's written
+        sections are not green. A job whose units are all R2 units (reassess-units.txt) never waits. The wait ends by
+        itself when the stamps come in from main (sync). False when stopped."""
+        f = self.dir / 'reassess-units.txt'
+        exempt = set(f.read_text(encoding='utf-8').split()) if f.exists() else set()
+        units = step_units(step)
+        if units and all('%s:u%d' % (course, u) in exempt for u in units):
+            return True
+        w, told = self.dir / 'WAITING', ''
+        while True:
+            left = not_green(self.written_sections(exempt))
+            if len(left) < AHEAD:
+                if told and w.exists():
+                    w.unlink()
+                if told:
+                    self.log('%s:%s: %d unread section(s), under the ahead cap of %d; lane goes on'
+                             % (course, step['num'], len(left), AHEAD))
+                return True
+            if self.stopped():
+                return False
+            text = '%d section(s) written by this lane are not green (cap CURIO_AHEAD=%d): %s' % (
+                len(left), AHEAD, ' '.join('%s:%s' % cs for cs in left))
+            if text != told:
+                w.write_text('%s\nkey: ahead:%s\n%s %s %s waits: %s\n' % (now(), self.subj, course, step['num'],
+                                                                         step['kind'], text), encoding='utf-8')
+                self.log('ahead cap holds %s %s %s %s: %s' % (course, step['num'], step['kind'], step['detail'],
+                                                              text[:600]))
+                told = text
+            time.sleep(POLL)
+            self.sync()
+
     def resume_waiting(self):
         """A restarted lane honours a lead stop the last run left open (Dec 12: science restarted past a pileup
         WAITING). Waterfall and core-unit waits are recomputed by the lane, so they are not resumed. False when stopped."""
@@ -544,7 +603,7 @@ class Lane:
             return True
         lines = w.read_text(encoding='utf-8').splitlines()
         key = next((l[5:].strip() for l in lines if l.startswith('key: ')), '')
-        if not key or key.endswith((':waterfall', ':units', ':key-read')) or key in self.done():
+        if not key or key.endswith((':waterfall', ':units', ':key-read')) or key.startswith('ahead:') or key in self.done():
             return True
         why = '\n'.join(l for l in lines[2:] if not l.startswith('When done:')) or key
         self.log('open WAITING from the last run: %s' % key)
@@ -974,6 +1033,8 @@ class Lane:
                     continue
                 if kind in ('DATA', 'DAY') and not self.reassess_wait(course, step):
                     return
+                if AHEAD and kind in AHEAD_KINDS and not self.ahead_wait(course, step):
+                    return
                 if kind == 'LEAD' and step['detail'].startswith('subject close'):
                     # the queue is made one course at a time, so every course ends with this line; it is the lead's
                     # step only after the lane's last course
@@ -1228,6 +1289,26 @@ def core_units_held(course):
         return held, total
     except (ValueError, IndexError):
         return 0, 0
+
+
+def not_green(sections):
+    """The (course, 'N.M') of sections whose node section:<course>:N.M or any of its days (days.csv unit column) is not
+    held in stamp.py. stamp's caches are reset first, so stamps a sync merged in since the last call count. An error
+    counts every section as not green (a half-written table holds the lane, never opens it)."""
+    import stamp
+    try:
+        stamp._reset()
+        days = {}
+        for course in {c for c, _ in sections}:
+            f = ROOT / 'data' / 'plans' / course / 'days.csv'
+            with io.open(f, encoding='utf-8-sig', newline='') if f.exists() else io.StringIO() as h:
+                days[course] = [((r.get('unit') or '').strip(), int(r['day'])) for r in csv.DictReader(h)
+                                if (r.get('day') or '').strip().isdigit()]
+        return [(c, s) for c, s in sections
+                if stamp.state('section:%s:%s' % (c, s)) != 'held'
+                or any(stamp.state('day:%s:%d' % (c, d)) != 'held' for u, d in days[c] if u == s)]
+    except Exception:
+        return list(sections)
 
 
 def units_green(course):
