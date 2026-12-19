@@ -105,7 +105,7 @@ Prompt: Mark familiar parts in returning and carefully.
 
 Answer: re-turn-ing; care-ful-ly. Base turn/care, prefix re- and suffixes ing/ful/ly.
 
-Look for: five-minute paper probe within ten Word work minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech
+Look for: five-minute paper probe in the last five Independent reading minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech | Shape: Mark parts of two unseen words.
 
 Samples: re / turn / ing; care / ful / ly | care / ful / y
 
@@ -115,11 +115,11 @@ Wrong: care / ful / y (AL).
 
 Text: Self-contained task; original probe sentence: After returning, I placed the torn page carefully beside my notebook.
 
-Prompt: Read returning and carefully alone and in the printed sentence.
+Prompt: Read each word alone. Now read the sentence.
 
 Answer: Read every letter and familiar part, preserving returning and carefully; then confirm meaning in the printed sentence.
 
-Look for: five-minute paper probe within ten Word work minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech
+Look for: five-minute paper probe in the last five Independent reading minutes | five assigned oral samples across the block, one minute each; others pending for existing later rotations | feedback 14, correction/extension 15 | paper cannot show speech | Shape: Read fresh words alone and in context.
 
 Samples: Observer: both whole words decoded fully alone and in the sentence. | Says caring for carefully without reading every part.
 

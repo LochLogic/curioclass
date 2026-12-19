@@ -23,7 +23,7 @@ Answer: The rider pauses at the woods but recalls promises. Ben thinks of his cl
 
 Judge the comparison and one relevant detail from each text. A change in Ben's writing is optional.
 
-Look for: The rider pauses at the woods but recalls promises. Ben thinks of his clock window and Grandma's cold bench; rereading makes the road seem longer. Other grounded comparisons work. | Accept other supported responses. | Shape: located source-to-response comparison
+Look for: The rider pauses at the woods but recalls promises. Ben thinks of his clock window and Grandma's cold bench; rereading makes the road seem longer. Other grounded comparisons work. | Accept other supported responses. | Shape: located source-to-response comparison | Judge only the comparison and one relevant detail from each text. A change in Ben's writing is optional.
 
 Samples: The rider stops at the lovely woods but remembers promises. Ben thinks of his clock window and Grandma's cold bench. When he rereads the last lines, the road seems longer. | Frost names a village party that Ben attends.
 

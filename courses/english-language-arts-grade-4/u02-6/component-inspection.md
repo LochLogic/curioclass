@@ -8,7 +8,7 @@ teacher_note: Put a different brief fragment on the board for each use. Students
 ---
 # Story component inspection
 
-Read the fragment. Mark the place that needs attention. Fill in today's row.
+Read the fragment. Mark the place that needs attention. Fill in today's row. Leave the other rows blank.
 
 | Day | What to look for | Place I marked |
 |---|---|---|

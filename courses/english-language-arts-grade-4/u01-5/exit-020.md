@@ -11,10 +11,14 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
+Use the Day 20 reading.
+
 Choose Frost or Dickinson for another essay. Give a profile detail guiding your choice.
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________

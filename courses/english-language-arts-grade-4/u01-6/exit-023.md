@@ -11,11 +11,15 @@ teacher_note: Release at the named independent exit only. Print as a half sheet;
 
 Name: ____________________    Date: ____________________
 
+Use the Day 23 reading.
+
 Reader: I have never visited Ben's display.
 Draft an introduction explaining the sign's change for this reader.
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
 
-__________________________________________________
+_________________________________________
+
+_________________________________________

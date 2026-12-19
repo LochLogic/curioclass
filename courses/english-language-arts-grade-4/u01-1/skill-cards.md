@@ -9,7 +9,7 @@ credit: ours
 
 ## Day 1
 
-Read sunset and robot. Mark their syllables. Check the spelling of latch in the reference.
+Read picnic and robot. Mark their syllables. Check the spelling of latch in the reference.
 
 Chunks and correction: ________________________________________
 

@@ -20,7 +20,7 @@ uses thoughts, words and actions with setting and a turning event, rather than a
 Use choice-cards.md, source-labels.md and role-feedback.md with the carried log, moves chart and story map.
 Withdraw filled maps for independent writing. Keep answer keys separate.
 Day 10 uses ten Return and repair minutes for the earlier written check, not another Opening group.
-Teacher hears six pairs selected for missing components in twelve Choice workshop minutes, then six
+Teacher hears children 1 to 12 in twelve Partners minutes, then six
 children at forty-five seconds each in the exit. Paper accounts never prove unheard speech.
 Hear the remaining 24 on the same January 9 source on day 11.
 Allow 18 minutes in Independent reading, with two minutes for the later sheet after all exchanges.
@@ -91,3 +91,7 @@ February 21 (reading-012.md) waits until day 12's exit.
 Never use those entries as earlier choice-card examples. N13 first appears day 13.
 Day 10's paper preparation and reflection are on discussion-preparation.md.
 X10 records actual speech only, including a response to the partner.
+
+## Skills papers
+
+In Together use the two practice words and the sentence for the day on the blank practice sheet (u01-1/dictation.md). Keep the spelling slip (u01-1/spelling.md) separate. At the Skills exit use the teacher’s word-key.md for two fresh words. Collect both spellings before uncovering today’s section of word-boxes.md. Mark the division and meaning separately on the unit record. Return the four marks privately at the next teaching warm-up for word work.

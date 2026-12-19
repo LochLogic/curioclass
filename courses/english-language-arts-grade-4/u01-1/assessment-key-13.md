@@ -23,7 +23,7 @@ Answer: Visitors could identify the title through a label but might not know whi
 
 Look for: Infer a plausible effect of the missing pocket number and explain it from the text | six minutes within the ten-minute fact/inference pair | feedback 36, revise 37, score 38
 
-Samples: They could find the title but might have to look through several pockets because its number is missing. | The missing number means visitors may borrow cards overnight.
+Example: They could find the title but might have to look through several pockets because its number is missing.
 
 Wrong: The missing number means visitors may borrow cards overnight. (A).
 
@@ -37,7 +37,7 @@ Answer: The list associates every title with both labels, making paragraph 1's l
 
 Look for: sentence meaning/contribution | five minutes | actual support and earlier informational reading | feedback 36, revise 37, score 38
 
-Samples: Paragraph 1 describes labels. Paragraph 2 shows how the list connects both to titles. | The list records each poet's age.
+Example: Paragraph 1 describes labels. Paragraph 2 shows how the list connects both to titles.
 
 Wrong: The list records each poet's age. (O).
 
@@ -51,7 +51,7 @@ Answer: Organized main idea connects a source feature to a specific own writing 
 
 Look for: one minute per child, 30 minutes total in six sequential groups | eligible prepared version: feedback 33, revision 34, rehearsal 37
 
-Samples: Separated object words helped me notice a detail, so I separated rain and rail. | Unordered snippets have no main idea.
+Example: Separated object words helped me notice a detail, so I separated rain and rail.
 
 Wrong: Unordered snippets have no main idea. (AC).
 
@@ -65,7 +65,7 @@ Answer: speaks at a pace listeners can follow
 
 Look for: same prepared one-minute presentation | no added turn | actual live support recorded
 
-Samples: Observer: pauses allow the listener to follow. | Observer: rushing makes words impossible to follow.
+Example: Observer: pauses allow the listener to follow.
 
 Wrong: Observer: rushing makes words impossible to follow. (AM).
 
@@ -79,7 +79,7 @@ Answer: articulates words clearly enough to hear
 
 Look for: same prepared one-minute presentation | no added turn | actual live support recorded
 
-Samples: Observer: clear words convey the explanation. | Observer: indistinct words cannot be heard clearly.
+Example: Observer: clear words convey the explanation.
 
 Wrong: Observer: indistinct words cannot be heard clearly. (AN).
 
@@ -93,13 +93,13 @@ Answer: A visual feature clarifies the main idea; optional audio only if meaning
 
 Look for: same presentation, no extra turn | explicit connection from display feature to idea
 
-Samples: The drawing places lines beside the rail parts they describe. | I added a flower because the page looked empty.
+Example: The drawing places lines beside the rail parts they describe.
 
 Wrong: I added a flower because the page looked empty. (AB).
 
 ## s01-A38c
 
-Text: Self-contained task; dated notebook, process folder and actual audience copies
+Text: dated notebook, process folder and actual audience copies
 
 Prompt: Writing over time, 38c: scored from your dated folder. Write nothing here.
 
@@ -107,13 +107,13 @@ Answer: Actual dated short notebook/paragraph work, extended essay and poem expl
 
 Look for: dates, varied tasks/purposes/audiences, extended process | no new sitting | Component record scored from saved work; students write nothing.
 
-Samples: Observer: dated notices, paragraph, essay plan/drafts and changed explanation for unfamiliar readers. | One polished page proves all eight weeks of writing.
+Example: Observer: dated notices, paragraph, essay plan/drafts and changed explanation for unfamiliar readers.
 
 Wrong: One polished page proves all eight weeks of writing. (AD).
 
 ## s01-A29-word
 
-Text: Self-contained task; two reserved words and original probe sentence; no source-text interpretation
+Text: two reserved words and original probe sentence; no source-text interpretation
 
 Prompt: Scored from your private reading of the word card. Write nothing here.
 
@@ -121,20 +121,20 @@ Answer: Reads both whole words accurately, alone and in the card sentences. Reco
 
 Look for: Shape: actual whole-word decoding alone and in context; never infer speech from paper. | Day 29 children 1 to 5; day 31 children 6 to 10; day 32 children 11 to 15; day 33 children 16 to 20; day 34 children 21 to 25; day 37 children 26 to 30. Each later group uses five existing reading minutes, replacing optional conferences. Give the retained u01-7/probe-card.md only at the private turn. | Earlier written feedback precedes each independently observed correction. The day 29 group corrects day 30 and is finalized day 31. Each later group retries in five minutes of Word work: children 6 to 10 on day 32, 11 to 15 on day 33, 16 to 20 on day 34, 21 to 25 on day 37 and 26 to 30 on day 38. Return the written notes and card. Hear each independent retry privately for one minute. Record the word, the actual reading alone and in context, date and support. Finalize eligible late evidence after this window. Leave any missing component blank.
 
-Samples: Observer: reads both whole words accurately, alone and in the sentences, using every printed part. | Says working for unworkable without reading every part.
+Example: Observer: reads both whole words accurately, alone and in the sentences, using every printed part.
 
 Wrong: Says working for unworkable without reading every part. (H).
 
 ## s01-A30-process
 
-Text: Self-contained task; Own earlier and revised work with actual written feedback; no particular reading text is required
+Text: Own earlier and revised work with actual written feedback; no particular reading text is required
 
 Prompt: Explain one change that helps your reader.
 
 Answer: Names a substantive change and explains its benefit to the intended reader.
 
-Look for: Five minutes of the existing shared revision sitting, no extra sitting. | Retain earlier feedback and independent revision. | Shape: explain one actual revision benefit.
+Look for: Five minutes of the existing shared revision sitting, no extra sitting. | Retain earlier feedback and independent revision.
 
-Samples: I changed thing to rain beads so my reader can picture what shines. | I copied the same words in green.
+Example: I changed thing to rain beads so my reader can picture what shines.
 
 Wrong: I copied the same words in green. (S).

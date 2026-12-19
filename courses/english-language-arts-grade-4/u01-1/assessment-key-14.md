@@ -15,14 +15,14 @@ Never use these completed responses as practice models.
 
 ## s01-A34a-process
 
-Text: Self-contained task; Own earlier and revised work with actual written feedback; no particular reading text is required
+Text: Own earlier and revised work with actual written feedback; no particular reading text is required
 
 Prompt: Explain how one change from your feedback makes your reading-to-poem connection clearer.
 
 Answer: Explains how a change responding to day 33 feedback clarifies the source and own-writing connection.
 
-Look for: Five minutes of the existing shared revision sitting, no extra sitting. | Retain earlier feedback and independent revision. | Shape: explain one actual revision benefit.
+Look for: Five minutes of the existing shared revision sitting, no extra sitting. | Retain earlier feedback and independent revision.
 
-Samples: I added the words wheel and barrow beside my split line, so listeners can see how the poem helped my writing. | I copied the same words in green.
+Example: I added the words wheel and barrow beside my split line, so listeners can see how the poem helped my writing.
 
 Wrong: I copied the same words in green. (S).

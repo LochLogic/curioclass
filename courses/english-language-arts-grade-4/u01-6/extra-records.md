@@ -17,11 +17,9 @@ Work independently. Keep this response with your dated work.
 The speaker pauses near woods. Snow falls, and the horse shakes its bells.
 Then the speaker remembers obligations.
 
-Weak close: Now this essay will explain garden tools.
-Why does the garden-tools ending fail to close this explanation?
+Weak close: Next we will list the colors of the horse.
+Why does the last sentence fail to close this explanation?
 
-Response: ________________________________________
+_________________________________________
 
-__________________________________________________
-
-__________________________________________________
+_________________________________________

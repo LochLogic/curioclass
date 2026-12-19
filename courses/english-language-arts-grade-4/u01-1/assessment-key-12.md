@@ -23,7 +23,7 @@ Answer: Any defensible explanation of how the feature the child named helps pres
 
 Look for: Keep dated A34b-form and A34b-evidence together. Judge the explanation with the version of the form answer it addresses. If only form changes, keep an eligible explanation with the matching earlier form response. If only evidence changes, pair the independent revision with the form response it actually uses. If both change, use the revised pair when they match. Leave evidence pending when no matching eligible pair exists. | share the six-minute form block | Judge the connection to the story. Record feature accuracy only under A34b-form. | feedback 34, revise 37, score 38
 
-Samples: The scene directions show Dara gripping the token. On stage that helps us see that giving it away is hard for her. | The scene has directions. They tell us what happens in a different story.
+Example: The scene directions show Dara gripping the token. On stage that helps us see that giving it away is hard for her.
 
 Wrong: The scene has directions. They tell us what happens in a different story. (A).
 
@@ -37,7 +37,7 @@ Answer: A small unexpected encounter can improve a difficult day; the snow chang
 
 Look for: message beyond topic with support | seven-minute theme/summary pair | feedback 35, revise 37, score 38
 
-Samples: A small event can improve a bad day: the falling snow changes the mood. | Nature.
+Example: A small event can improve a bad day: the falling snow changes the mood.
 
 Wrong: Nature. (B).
 
@@ -51,7 +51,7 @@ Answer: A crow shakes snow from a hemlock onto the speaker, changing the mood an
 
 Look for: accurate event/effect, no personal story | same seven-minute pair
 
-Samples: Snow shaken from a tree by a crow changes the speaker's mood. | I enjoy snowball fights.
+Example: Snow shaken from a tree by a crow changes the speaker's mood.
 
 Wrong: I enjoy snowball fights. (C).
 
@@ -65,7 +65,7 @@ Answer: Explains how two details help locate the speaker in the encounter. Accep
 
 Look for: Judge how two details work together to help locate the speaker, using the child's account. Score the main event and outcome in A35-summary only. If the same event mistake recurs, judge the descriptive connection using the child's account. | six minutes | feedback 35, revise 37, score 38
 
-Samples: Snow shakes down from the tree and lands on the speaker. Those details put the speaker below the branches. | The speaker is brave.
+Example: Snow shakes down from the tree and lands on the speaker. Those details put the speaker below the branches.
 
 Wrong: The speaker is brave. (D).
 
@@ -79,7 +79,7 @@ Answer: Folded napkins resemble small tents in shape.
 
 Look for: contextual comparison | four-minute pair | feedback 35, revise 37, score 38
 
-Samples: The folds give napkins tent shapes. | Guests sleep inside the napkins.
+Example: The folds give napkins tent shapes.
 
 Wrong: Guests sleep inside the napkins. (Y).
 
@@ -93,7 +93,7 @@ Answer: Place cards guide guests to seats like a map guides someone to a locatio
 
 Look for: contextual comparison | four-minute pair | feedback 35, revise 37, score 38
 
-Samples: Place cards guide guests to seats like a map. | The table is an actual road map.
+Example: Place cards guide guests to seats like a map.
 
 Wrong: The table is an actual road map. (Y).
 
@@ -107,7 +107,7 @@ Answer: Help carry plates.
 
 Look for: contextual conventional meaning | categories can overlap | three items share four minutes | feedback 35, revise 37, score 38
 
-Samples: He asks for help carrying plates. | Give away a detached hand.
+Example: He asks for help carrying plates.
 
 Wrong: Give away a detached hand. (Z).
 
@@ -121,7 +121,7 @@ Answer: Sharing jobs makes them easier.
 
 Look for: contextual conventional meaning | categories can overlap | three items share four minutes | feedback 35, revise 37, score 38
 
-Samples: Dividing jobs makes work easier. | Hands glow like lamps.
+Example: Dividing jobs makes work easier.
 
 Wrong: Hands glow like lamps. (Z).
 
@@ -135,7 +135,7 @@ Answer: Two trips avoid risking a cup spill.
 
 Look for: contextual conventional meaning | categories can overlap | three items share four minutes | feedback 35, revise 37, score 38
 
-Samples: Two trips avoid a spill. | He apologizes to the cups.
+Example: Two trips avoid a spill.
 
 Wrong: He apologizes to the cups. (Z).
 
@@ -149,7 +149,7 @@ Answer: Crowded.
 
 Look for: textual opposite | shared four-minute relationship pair
 
-Samples: Crowded. | Crowded means the same as empty.
+Example: Crowded.
 
 Wrong: Crowded means the same as empty. (AA).
 
@@ -163,7 +163,7 @@ Answer: Cool is milder; nobody shivers and coats stay on chairs, supporting less
 
 Look for: contextual degree | same four-minute pair | feedback 35, revise 37, score 38
 
-Samples: Cool is milder. Nobody shivers, and guests leave coats on chairs. | Cool and cold have identical degrees.
+Example: Cool is milder. Nobody shivers, and guests leave coats on chairs.
 
 Wrong: Cool and cold have identical degrees. (AJ).
 
@@ -177,7 +177,7 @@ Answer: Use the dated N9, The Last Token and Dust of Snow records to identify co
 
 Look for: Use retained dated responses and their existing component judgments with help recorded | no new sitting | Use the dated N9, The Last Token and Dust of Snow records to identify comprehension across prose, scene and verse. Carry over component evidence, including actual support. Do not assign another error for any answer. A missing genre sample or missing support record stays pending.
 
-Samples: Observer: prose, scene and verse were each understood; classroom prompts were recorded separately. | Only the poem has been read, so the folder proves all three forms.
+Example: Observer: prose, scene and verse were each understood; classroom prompts were recorded separately.
 
 Wrong: Only the poem has been read, so the folder proves all three forms. (A).
 
@@ -191,6 +191,6 @@ Answer: The list gives the pocket number; any accurate stated fact about finding
 
 Look for: explicit stated fact; no location required | within ten-minute fact/inference pair
 
-Samples: The list gives the pocket number. | The room opens all night.
+Example: The list gives the pocket number.
 
 Wrong: The room opens all night. (O).

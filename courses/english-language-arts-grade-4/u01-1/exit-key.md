@@ -21,7 +21,7 @@ Prompt: A paper kite is caught in a fence. Describe it for someone who cannot se
 
 Answer: Many answers work: a coherent specific image suited to a reader who cannot see the scene.
 
-Look for: Coherent description keeps the kite and fence situation. | Specific sensory detail helps the absent reader imagine it. | Accept invented colors, movement or texture. Do not require the sample wording. | Record shown, shown with help, or not yet seen by component; this first sample receives feedback, no grade.
+Look for: Coherent description keeps the kite and fence situation. | Specific sensory detail helps the absent reader imagine it. | Accept invented colors, movement or texture. Do not require the sample wording. | Record shown, shown with help, or not yet seen by component; this first sample receives feedback, no grade. | Shape: Compose a visible image for an absent reader.
 
 Samples: The torn kite slaps the fence. Its red tail catches on a nail. | A kite is there. | The thing is nice.
 
@@ -77,7 +77,7 @@ Prompt: Summarize October 9's important events.
 
 Answer: The class plans a display. Mina suggests visitor contributions. Ben plans folded poems and adds permission questions.
 
-Look for: The class plans a display. Mina suggests visitor contributions. Ben plans folded poems and adds permission questions. | Accept other supported responses. | Shape: neutral event account; separate final three Skills minutes after the exit
+Look for: The class plans a display. Mina suggests visitor contributions. Ben plans folded poems and adds permission questions. | Accept other supported responses. | Shape: neutral event account; three Independent reading minutes after X03
 
 Samples: The class plans a display. Mina suggests visitor contributions. Ben plans folded poems and adds permission questions. | I like cats.
 

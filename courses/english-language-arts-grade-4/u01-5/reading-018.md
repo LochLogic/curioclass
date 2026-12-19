@@ -8,6 +8,8 @@ teacher_note: Release only with day 18 exit. Print in 14-point type, at most two
 ---
 # Day 18 reading
 
+Christina Rossetti
+
 She wrote poems while young.
 A later book, Sing-Song, contained poems for children.
 Illness later limited some of the work she could do, but she continued writing.
