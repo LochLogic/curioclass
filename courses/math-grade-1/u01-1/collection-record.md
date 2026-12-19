@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 1.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Day 1: pairs draw a collection of 6 to 10 large classroom objects or paper squares; record how many below. Invented practice collections; accept a drawing, numeral or frame. All asks read aloud.
+teacher_note: Day 1: each child draws a collection of 6 to 10 large classroom objects or paper squares; record how many below. Invented practice collections; accept a drawing, numeral or frame. All asks read aloud.
 ---
 # My collection
 

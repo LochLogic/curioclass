@@ -2,38 +2,40 @@
 piece: blank
 course: math-grade-1
 unit: 8.2
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
-teacher_note: Print as a two-sided deck. Read one scene and its one question aloud. Children act with large squares before drawing. Use the last card for a result-unknown retry.
+teacher_note: Read each story aloud and say it is invented for practice. Pairs act each story with counters on the before, move and end mat, then write its equation. Cards 1 and 2: result unknown, 10 minutes. Cards 3 and 4: change unknown, 15 minutes. Cards 5 and 6: start unknown, with support, 10 minutes.
 ---
 # Joining and removing picture cards
 
 <p style="font-size:18pt;margin:3px 0">Invented for practice</p>
 
-<p style="font-size:18pt;margin:3px 0">Rin sets out 8 tiles. She adds 5.</p>
-<p style="font-size:18pt;margin:3px 0">How many tiles now?</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 49" role="img" aria-label="Three blank scene panels" style="display:block;max-width:100%;height:49px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="8" y="3" width="174" height="42" rx="3"/><rect x="200" y="3" width="174" height="42" rx="3"/><rect x="394" y="3" width="174" height="42" rx="3"/></g></svg>
+## Card 1
 
-<p style="font-size:18pt;margin:3px 0">Rin has 14 counters. She takes off 3.</p>
-<p style="font-size:18pt;margin:3px 0">How many counters stay?</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 49" role="img" aria-label="Three blank scene panels" style="display:block;max-width:100%;height:49px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="8" y="3" width="174" height="42" rx="3"/><rect x="200" y="3" width="174" height="42" rx="3"/><rect x="394" y="3" width="174" height="42" rx="3"/></g></svg>
+<p style="font-size:18pt;margin:3px 0">Rin has 8 tiles. Rin adds 5 more.</p>
+<p style="font-size:18pt;margin:3px 0">How many tiles are there now?</p>
 
-<p style="font-size:18pt;margin:3px 0">Rin sets out 6 rings. She adds some. Now there are 10.</p>
-<p style="font-size:18pt;margin:3px 0">How many rings did she add?</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 49" role="img" aria-label="Three blank scene panels" style="display:block;max-width:100%;height:49px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="8" y="3" width="174" height="42" rx="3"/><rect x="200" y="3" width="174" height="42" rx="3"/><rect x="394" y="3" width="174" height="42" rx="3"/></g></svg>
+## Card 2
 
-<p style="font-size:18pt;margin:3px 0">Rin has 10 squares. She puts away some. Now there are 6.</p>
-<p style="font-size:18pt;margin:3px 0">How many squares did she put away?</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 49" role="img" aria-label="Three blank scene panels" style="display:block;max-width:100%;height:49px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="8" y="3" width="174" height="42" rx="3"/><rect x="200" y="3" width="174" height="42" rx="3"/><rect x="394" y="3" width="174" height="42" rx="3"/></g></svg>
+<p style="font-size:18pt;margin:3px 0">Rin has 14 beads. Rin takes 3 away.</p>
+<p style="font-size:18pt;margin:3px 0">How many beads are there now?</p>
 
-<p style="font-size:18pt;margin:3px 0">Rin adds 3 stars. Now there are 8.</p>
-<p style="font-size:18pt;margin:3px 0">How many stars did Rin start with?</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 49" role="img" aria-label="Three blank scene panels" style="display:block;max-width:100%;height:49px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="8" y="3" width="174" height="42" rx="3"/><rect x="200" y="3" width="174" height="42" rx="3"/><rect x="394" y="3" width="174" height="42" rx="3"/></g></svg>
+## Card 3
 
-<p style="font-size:18pt;margin:3px 0">Rin takes off 3 tokens. Now there are 8.</p>
-<p style="font-size:18pt;margin:3px 0">How many tokens did Rin start with?</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 49" role="img" aria-label="Three blank scene panels" style="display:block;max-width:100%;height:49px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="8" y="3" width="174" height="42" rx="3"/><rect x="200" y="3" width="174" height="42" rx="3"/><rect x="394" y="3" width="174" height="42" rx="3"/></g></svg>
+<p style="font-size:18pt;margin:3px 0">Rin has 6 cubes. Rin adds some. Now there are 11.</p>
+<p style="font-size:18pt;margin:3px 0">How many cubes did Rin add?</p>
 
-<p style="font-size:18pt;margin:3px 0">Rin has 4 slips. She adds 8.</p>
-<p style="font-size:18pt;margin:3px 0">How many slips now?</p>
-<svg xmlns="http://www.w3.org/2000/svg" width="100%" viewBox="0 0 575 49" role="img" aria-label="Three blank scene panels" style="display:block;max-width:100%;height:49px;margin:3px auto"><g fill="white" stroke="black" stroke-width="1.5"><rect x="8" y="3" width="174" height="42" rx="3"/><rect x="200" y="3" width="174" height="42" rx="3"/><rect x="394" y="3" width="174" height="42" rx="3"/></g></svg>
+## Card 4
+
+<p style="font-size:18pt;margin:3px 0">Rin has 12 shells. Rin takes some away. Now there are 7.</p>
+<p style="font-size:18pt;margin:3px 0">How many shells did Rin take away?</p>
+
+## Card 5
+
+<p style="font-size:18pt;margin:3px 0">Rin has some stamps. Rin adds 4 more. Now there are 10.</p>
+<p style="font-size:18pt;margin:3px 0">How many stamps did Rin have at the start?</p>
+
+## Card 6
+
+<p style="font-size:18pt;margin:3px 0">Rin has some buttons. Rin takes 5 away. Now there are 9.</p>
+<p style="font-size:18pt;margin:3px 0">How many buttons did Rin have at the start?</p>

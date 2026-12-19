@@ -16,6 +16,6 @@ Your child will show an idea on paper or with a hand signal, compare evidence an
 
 ## Spanish
 
-?C?mo sabemos que un lugar ha cambiado? Usaremos f?siles para dibujar c?mo era un lugar hace mucho tiempo. Tambi?n veremos qu? les pasa a los seres vivos cuando una carretera o una presa cambia su h?bitat.
+¿Cómo sabemos que un lugar ha cambiado? Usaremos fósiles para dibujar cómo era un lugar hace mucho tiempo. También veremos qué les pasa a los seres vivos cuando una carretera o una presa cambia su hábitat.
 
-Su hijo o hija mostrar? una idea en papel o con una se?al de la mano, comparar? pistas y trabajar? por su cuenta. Cada estudiante responde todas las preguntas de salida. Las respuestas nos ayudan a decidir qu? repasar. Dos colores en el dibujo permiten ver qu? cambi?. Preg?ntele, ??Qu? pista te ayud? a cambiar tu dibujo??. Pueden hablar en cualquier idioma. No hace falta comprar nada, contar experiencias personales ni hablar de las creencias familiares. No hay nada que devolver.
+Su hijo o hija mostrará una idea en papel o con una señal de la mano, comparará pistas y trabajará por su cuenta. Cada estudiante responde todas las preguntas de salida. Las respuestas nos ayudan a decidir qué repasar. Dos colores en el dibujo permiten ver qué cambió. Pregúntele: "¿Qué pista te ayudó a cambiar tu dibujo?". Pueden hablar en cualquier idioma. No hace falta comprar nada, contar experiencias personales ni hablar de las creencias familiares. No hay nada que devolver.

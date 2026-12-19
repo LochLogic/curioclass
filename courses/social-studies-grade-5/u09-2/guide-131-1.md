@@ -1,0 +1,19 @@
+---
+piece: opener
+course: social-studies-grade-5
+unit: 9.2
+version: draft
+teacher_note: Private teacher key. Never display.
+credit: Curio Class original, CC BY 4.0. U9-04 U9-05 U9-08 U9-09 U9-14 U9-15 U9-16
+---
+# Teacher key 131 | 1
+
+Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
+
+**X131** Both sought women's suffrage. The 14th established citizenship without securing women's votes. They differed over accepting the 15th's race protection without sex protection.
+
+Contrast: Every advocate agreed. (C) The 14th already secured women's votes. (K)
+
+**P131** They wanted a national voting amendment for women.
+
+Contrast: They said citizenship already secured the vote. (K)

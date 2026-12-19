@@ -2,14 +2,12 @@
 piece: blank
 course: math-grade-1
 unit: 3.4
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Keep closed until its named assessment part. Read each stem aloud. Teacher key: courses/math-grade-1/u03-1/key-assessments.md. 
+teacher_note: M2, day 57, 6 minutes, every child. Read the stem aloud once; repeat on request; no strategy is supplied. Collect; mark after class; returned day 58.
 ---
 # Make-ten slip
 
-<p style="font-size:18pt;margin:4px 0">8 + 3 + 6. How could a ten help you find the sum?</p>
-
-<div style="height: 2.5em; border: 1px solid black"></div>
-
-________
+<table style="border-collapse:collapse;margin:4px 0"><tr><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><table style="border-collapse:collapse;font-size:22pt;display:inline-table;margin:4px"><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td></tr><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">●</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr></table></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><table style="border-collapse:collapse;font-size:22pt;display:inline-table;margin:4px"><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr><tr><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td><td style="border:2px solid #000;width:1.3em;height:1.3em;text-align:center">&nbsp;</td></tr></table></td><td style="vertical-align:bottom;padding:4px 10px;font-size:18pt;text-align:center"><span style="font-size:22pt;letter-spacing:6px">○ ○ ○ ○ ○ ○</span></td></tr></table>
+<p style="font-size:18pt;margin:4px 0">Nine plus six. Make a ten. How many in all? Write the number.</p>
+<p style="font-size:18pt;margin:4px 0"><span style="display:inline-block;width:1.6em;height:1.6em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>

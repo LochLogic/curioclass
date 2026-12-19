@@ -63,7 +63,7 @@ warm-up and first five minutes, whole class if more than a third missed, otherwi
 up (UNIT-PLAN rule 6); that next day's note names the slot. Music 3 to 5 is not a core course, so a student may
 arrive without it: the year 6 reteach is often whole class, and no unit depends on it. Rows used earlier the same year are retrieved inside the day that leans on
 them: unit 1's symbols (mu-g6-read) on days 24 and 42, unit 3's score (mu-g6-document) on day 52, mu-g7-read on days
-84, 106 and 119, mu-g7-document on day 116, mu-g8-read on days 148, 170 and 181 (samba's roots in Bahia from day 134, before "Sambalelê" is performed with
+84, 106 and 119, mu-g7-document on day 116, mu-g8-read on days 148, 170 and 181 ("Sambalelê"'s roots as a São Paulo children's circle song from day 134, before it is performed with
 practice true to its culture), mu-g8-document on day 180.
 
 ### Leans on the calendar (rule 5)
@@ -98,7 +98,7 @@ the note of each day that meets the work.
 
 ### Unit 1. How a piece works
 
-Days 1 to 18, weeks 1 to 9. Seven ids, two techniques (naming symbols one by one, the listening response), two check
+Days 1 to 18, weeks 1 to 9. Sections: 1.1 days 1 to 11 (study); 1.2 days 12 to 18 (rehearsal, showing and checks). Seven ids, two techniques (naming symbols one by one, the listening response), two check
 days. The arc opens on a lead sheet and a returning violin theme (day 1), teaches symbols in two sets (day 2 rhythm
 and pitch, day 4 dynamics and articulation) before the form of "Shady Grove" is marked (day 6) and its history read
 (day 7), so the symbols are in hand when form and style are discussed. The listening days (3, 8, 9, 10) build from
@@ -118,7 +118,7 @@ Native American maker's, so year 6 keeps one.
 
 ### Unit 2. Our interpretation
 
-Days 19 to 36, weeks 10 to 18. Five ids, a rehearsed performance and a performance program. Two Satie takes open the
+Days 19 to 36, weeks 10 to 18. Sections: 2.1 days 19 to 24 (the interpretation planned); 2.2 days 25 to 36 (choosing for a purpose, rehearsal, showing and the program page). Five ids, a rehearsed performance and a performance program. Two Satie takes open the
 question (19); the expression map is taught in steps (20) before any rehearsal, and the three listening studies (19,
 21, 22) give performer intent its evidence before students plan their own. Rehearsal starts on day 24 with the
 practice plan. Choosing for a purpose (25 performing, 26 listening) and the three-choice chart (27) come after the
@@ -212,7 +212,7 @@ Candidate (the class criteria chart carried into year 8): kept, no day cost; day
 
 ### Unit 9. Whole programs
 
-Days 129 to 146, weeks 1 to 9 of year 8. Same shape as unit 1, with reading at sight new: the four steps on the
+Days 129 to 146, weeks 1 to 9 of year 8. Sections: 9.1 days 129 to 139 (study); 9.2 days 140 to 146 (rehearsal, showing and checks). Same shape as unit 1, with reading at sight new: the four steps on the
 treble staff (131, the first step the key signature of G or F, taught on that day's step card) and the bass staff (132) come before the drill (133, 139) and the reading day (144).
 Culture-and-history effects (134) precede the program studies (135, 136); the student's own criteria (137) come
 after the programs give something to judge. Day 144 is the reading day (MU:Pr4.2.8b at sight in groups at the
@@ -226,7 +226,7 @@ fill the listening days, a fourth would cost a day, and year 8 has Brent Michael
 
 ### Unit 10. What a program says
 
-Days 147 to 164, weeks 10 to 18. Same shape as unit 2, with the backed reading taught in three steps (149) after the
+Days 147 to 164, weeks 10 to 18. Sections: 10.1 days 147 to 152 (the interpretation planned); 10.2 days 153 to 164 (the program, rehearsal, showing and the program note). Same shape as unit 2, with the backed reading taught in three steps (149) after the
 interpretation is explained (148). Day 162, the showing, carries the performance item (MU:Pr4.3.8a: two short
 excerpts and a spoken item); day 163 finishes the kept program note (MU:Pr4.1.8a); day 164 is supported practice;
 the written items (MU:Re8.1.8a, MU:Re7.1.8a, MU:Cn10.1.8a) sit in the mid-year check on day 165, the unit's
@@ -248,8 +248,8 @@ fourth work in 12 days would cost a day.
 
 ### Unit 12. Our closing concert
 
-Days 179 to 190, weeks 26 to 31. Same shape as unit 4, with the student's own criteria (180, 183) and practice taken
-from a named community source (181). Day 189, the concert, is the end-of-unit assessment for all six ids; day 190
+Days 179 to 190, weeks 26 to 31. Same shape as unit 4, with the student's own criteria (180, 183) and "Sambalelê"'s verses and refrain as given
+in Mário de Andrade's 1928 print, with a steady-beat clap the class adds (181). Day 189, the concert, is the end-of-unit assessment for all six ids; day 190
 responds. Processes: creating 180, 182, 187; performing 181, 183 to 189; responding 179, 180, 186; connecting 179,
 183, 189.
 Candidate (the samba de roda performance's source and setting recorded before the look-fors are written): kept, no

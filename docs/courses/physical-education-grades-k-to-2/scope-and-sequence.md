@@ -48,7 +48,8 @@ build/scope-writes/scratch/physical-education-grades-k-to-2/make_days.py, then f
 ## Assessment pattern
 
 - **Baseline.** Each unit's first skill day carries a baseline watch of the unit's main cue in six rotating groups
-  (met, partly, not yet), never scored. Where the unit's first day is its hook and teaches the skill too, the watch
+  (shown, shown with help, not yet seen; shown with help covers both partial and prompted performance in K to 2),
+  never scored. Where the unit's first day is its hook and teaches the skill too, the watch
   of the first try is the baseline and the day still holds no scored task.
 - **End of unit.** Units over 10 days (1, 3, 5, 9, 10, 13, 22) have two check days, groups 1 to 3 then 4 to 6, so
   each child is watched once; units of 10 days or fewer have one check day holding one skill task and a knowledge
@@ -63,7 +64,7 @@ build/scope-writes/scratch/physical-education-grades-k-to-2/make_days.py, then f
   ball struck with the paddle; day 120: a bounce to a wall and back and a balloon hit with a partner; day 178: a
   throw to a partner; day 210: a self-dropped ball struck with the long tool). No day is added.
 - **Respond days** follow every unit check except unit 20's (the frame gives it none): unit 21's day 1 instant
-  activity takes unit 20's "not yet" tactic.
+  activity takes unit 20's "not yet seen" tactic.
 - **Course-level checks** sample earlier units at new stations; see the section below.
 
 ## Readiness and retrieval
@@ -251,7 +252,7 @@ unit 13 retrieved), then fair choices with team talk. Candidate settled: the cla
 
 Days 213 to 218 (weeks 22 to 24). The tactics question is the model; tag with no elimination. Candidate settled:
 freeze tag with a jump task and rejoin is kept (day 215). One check day (218); no respond day (frame): unit 21's
-day 1 instant activity takes the "not yet" tactic.
+day 1 instant activity takes the "not yet seen" tactic.
 
 ### Unit 21. Dance sequences
 

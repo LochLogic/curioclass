@@ -35,7 +35,7 @@ Shape: Invent one labeled split without a supplied starting split.
 
 ## E24
 
-How many triangles belong here?
+How many triangles belong in the empty space?
 
 **Answer.** 9 triangles; 4 + 9 = 13.
 
@@ -49,26 +49,26 @@ Shape: Infer a missing category in a static whole.
 
 ## E25
 
-Which drawing shows this story?
+Which drawing shows the circles inside this whole?
 
-**Answer.** The unchanged whole with 5 circles and 9 squares.
+**Answer.** The mat with 5 circles and 9 squares, with its 5 circles ringed.
 
-Fourteen paper shapes include five circles and the rest are squares. Identify the matching mat by marking its known circle group. Use three equally styled layouts and vary position across copies.
+Fourteen paper shapes include five circles and the rest are squares. Three like outlines show 5 circles with 9 squares, 9 circles with 5 squares, and 5 circles with 19 squares; each child gets one version. The matching mat is first on exit-25, second on exit-25-b and third on exit-25-c. Both the circle part and the whole of fourteen must match.
 
-Shape: Recognize a fixed whole from three pictures, one of which shows removal.
+Shape: Recognize one static whole with both categories inside it.
 
 - **D.** Chooses the mat with 5 circles and 19 squares. Adds fourteen and five to find the missing category.
+
+- **No letter.** Chooses the mat with 9 circles and 5 squares. Swaps the two categories; describe it without a letter.
 
 ## E26
 
 What addition shows the covered part?
 
-**Answer.** 5 + 15 = 20 or equivalent, with 15 identified.
+**Answer.** 1 + 9 = 10 or equivalent, with 9 marked under the cover.
 
-The card shows five of twenty counters with a cover for the others and 20 - 5 = □. Mark the covered group or record the related addition in the picture.
+The mat prints ten as the whole, one counter in view, an opaque cover over the rest and 10 - 1 = □. Mark the covered group or record the related addition as the label for the picture.
 
-Shape: Generate an addition relation from a subtraction relation on a static picture.
+Shape: Generate an addition equation from a printed subtraction relation on a static picture.
 
-- **D.** 25 hidden. Adds whole and known part.
-
-- **H.** 16 hidden. Includes five as a new step.
+- **D.** 11 hidden. Adds the whole and the visible part.

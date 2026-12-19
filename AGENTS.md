@@ -145,14 +145,15 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   core four; world languages stay shelved). An arts course hangs from its band and strand of
   data/progressions/arts.csv; any other course hangs from its grade's progression node (prog:<subject>:<grade>), or a
   band node over several grades, green only while every grade in it is. Switching a subject on is the owner's call;
-  Claude's final reads on file are then carried as final (`chain.py carry`, from a cloud session). A frame or scope
+  Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
   call, for a safety fix. Writing upstream is never blocked. A layer above that the same pull request turns green with its own new passing final read
-  counts as green for the layers below it (Lemay, 2026-12-15: section and days read in one batch land together).
+  counts as green for the layers below it (Lemay, 2026-12-15: section and days read in one batch land together). So does a layer green at head
+  whose passing final read of that head text is already on main (a lane's text read on a branch and filed first).
 - **Turning green again.** `chain.py queue` gives the cheapest read for each open node. `regreen <node>` (spelling,
   punctuation, case, generated tables only; never a number, an id or a word that carries meaning) re-stamps with no
   read, and the layers below stay green. `delta <node>` is a small-change read of the diff (at most 15 percent of the
@@ -167,7 +168,10 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   which refuses a node whose latest record is not a contributor's passing read of that same text. The gate's "Trusted
   final reads" step (`chain.py trust`) enforces it in git, not by name: every final pass row a pull request adds must
   come from a commit GitHub verifies as signed by a `chain.TRUSTED_LOGINS` account, today only `claude` (Claude's cloud
-  sessions sign their commits; a Remote Control session on the PC does not, so final reads are filed from the cloud).
+  sessions), or a commit signed with a key in data/trust/allowed_signers as that file stands on the base (Claude on
+  the owner's PC). Cloud or PC makes no difference (Cory, 2026-12-16): on the PC, Claude files final reads from the
+  `S:\CurioClass\_work\claude` worktree, whose per-worktree git config signs every commit with
+  `C:\Users\Cory\.ssh\curio_claude_sign`. Only that worktree signs; the lanes and the main checkout never do.
   A mechanical `regreen` of a final read keeps it final, and stamp rows on file are never edited or removed.
   `chain.py queue --final` lists the final reads that are ready. A final read that fails is filed with `--final` too:
   the node shows red, its layer issue reopens with the report linked, and the next final read waits until the
@@ -250,6 +254,11 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   (`python -X utf8 scripts/homes.py kind <path>` answers for one path). Never touch a path it marks never-touch
   (docs/Return/ is Cory's private folder, .claude/ is Claude Code's) or state (changed only by its script); never
   hand-edit a generated one; put nothing in a course home that is not one of its kinds of file.
+- **Work files stay in S:\CurioClass** (Lemay, 2026-12-17). Temporary files (backups before an edit, one-off
+  scripts, reports, keyread drafts) go in `_scratch/<task>-<date>/` (git-ignored), never in a system temp folder or
+  a session scratchpad. When the task ends, move anything worth keeping into the repository and delete the rest.
+  `_scratch/` folders older than 14 days are deleted at any cleanup. Delete files that are surely not needed; when
+  unsure, ask. S:\CurioClass-archive is for things kept on purpose, not a holding bin for deletes.
 - Questions of scope, money, people or audience belong to Cory: put them in your last message, never decide them.
   Item-level choices (a number, a wording, a key) you decide and say so.
 - A decision changes the doc that holds the rule, in place, and adds one line to

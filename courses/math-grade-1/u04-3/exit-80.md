@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Keep this half slip closed until Exit ticket. Read the printed stems aloud. Shield both first tags and keep the mats covered until the two predictions are recorded and the scheduled reasons heard. Teacher key at courses/math-grade-1/u04-3/key-exits.md.
+teacher_note: Keep this half slip closed until Exit ticket. Read the printed stems aloud. Children write both first answers before anyone draws; children 1 to 6 draw in the boxes only after their side-table turn. Teacher key at courses/math-grade-1/u04-3/key-exits.md.
 ---
 # Exit 80
 

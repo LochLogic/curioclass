@@ -31,7 +31,7 @@ Shape: Classify a fixed whole using the same bank independently.
 
 ## E33c
 
-Which label fits the pins and tags?
+Which label fits the pins and tags? Ring it, then mark its clue in the picture.
 
 **Answer.** Comparing. Mark the 1 unmatched pin.
 
@@ -69,7 +69,7 @@ Shape: Generate a solution equation from the removal situation equation.
 
 ## E36
 
-What story fits this equation?
+What story could start with a mystery group?
 
 **Answer.** One actor starts with 11, adds 9 and ends with 20.
 

@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.1
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: In the Unit 3 centers, tell this invented scene about Rin sorting the brushes, pens and chalk. Use only if a counting group was missed. Cover the record for a fresh retry.
+teacher_note: Day 69 On your own, the fresh retry after the day 67 exit: tell this invented scene about Rin sorting the brushes, pens and chalk; each child touches every group on the pair's card and draws all three. Cover the record for a fresh retry.
 ---
 # Rin’s counted groups
 
