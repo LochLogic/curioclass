@@ -6,7 +6,7 @@ version: draft 1, not yet taught
 credit: ours
 teacher_note: Use separately from the independent record. Point to one card at a time. Children read aloud to the teacher; record exact words privately. Four brief readings at 15 seconds each plus 30 seconds to move and log. On 143 the 1:30 reading is descriptive practice only.
 ---
-# R4 private reading cards
+# R4 clock reading cards
 
 <p style="font-size:18pt;margin:3px 0">What time does this first clock show?</p>
 

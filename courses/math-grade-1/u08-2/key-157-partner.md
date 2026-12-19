@@ -2,12 +2,10 @@
 piece: blank
 course: math-grade-1
 unit: 8.2
-version: draft 1, not yet taught
+version: draft 2, not yet taught
 credit: ours
-teacher_note: Print one key per pair and fold it. Open only after both children have marked the half slip. Return the take-home half slip during the exit.
+teacher_note: One per pair, folded closed. Open only after both partners have written on the day 157 slip. Read it aloud to the pair on request.
 ---
 # Day 157 covered partner key
 
-<p style="font-size:18pt;margin:3px 0">118</p>
-
-<p style="font-size:18pt;margin:3px 0">98, 99, 100, 101, 102, 103, 104, 105</p>
+<p style="font-size:18pt;margin:3px 0">Ten sticks are 100. Eight more make 108.</p>

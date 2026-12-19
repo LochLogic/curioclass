@@ -57,7 +57,9 @@ Answer: Stars 7, moons 5, suns 1.
 
 Read the three pictured groups, one mark per response.
 
-Shown: 7, 5, 1 | Not yet seen: A group count does not match its marks; describe it
+Shown: 7, 5, 1 | Not yet seen: 6, 5, 1 with one star stroke skipped, error E
+
+- 6 stars, with one stroke skipped: error E. One star tally left uncounted; use E only when the marks show the skipped stroke.
 
 
 ## s01-X12b

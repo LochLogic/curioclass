@@ -2,21 +2,27 @@
 piece: opener
 course: math-grade-1
 unit: 3.5
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
-# Choose a pair, reach ten, or count up
+# Choosing a ten way
 
 ## The mathematics
 
-A pair making ten helps with many sums, and a known double can be a shorter path on some cases. Moving a piece within the whole preserves the total. In subtraction, partition what leaves before crossing it out. Counting up from the removed amount to the start finds the same difference as subtracting.
+Days 58 to 60 compare true methods for sums: make a ten (6 + 7 as 10 + 3) or use a near double (6 + 6 + 1); both keep every piece. In three-group stories a ten pair is added first. Days 61 to 63 subtract a one-digit number from a teen. Down to ten: in 14 − 5 the five splits as four (to reach ten) and one (from the ten), 14 − 4 − 1 = 9. From the ten: 10 − 5 = 5 and the four loose ones stay, 5 + 4 = 9. Counting up from the part to the whole counts the part that left: 16 − 14 is two counts, fifteen and sixteen.
 
-## In class
+## Why this model
 
-Use individual frames from day 58. On day 63 use separate surfaces to compare the two supplied methods. Hold the smaller count; the first mark is the next number. A child can point to the stopping amount. Pair practice uses paper marks and no timer.
+Shared frames withdraw on day 58; personal frames and strips stay. A folded strip with pencil marks shows a removal splitting at ten: cross out the loose dots, open the strip, cross out the rest. Step boxes from unit 1 hold one mark per new count.
 
-## First repairs and supplies
+## Errors in plain words
 
-For C, account for moved and remaining parts. For D, trace each term. For G, split the removed amount and cross each part once. For A, start marking at the next number. Use drawn frames, folded scraps, and outlined shapes.
+H: keeps a known answer after a change. C: counts moved pieces twice. D and M: loses a group, or pairs by position. G: subtracts the whole amount again after taking part of it. A: counts the starting number as a step when counting up.
 
-Read the prompts aloud and offer large dark pictures or a neutral scribe. Hear one rotating group of six in Synthesis or Close. Six 45-second turns leave 30 seconds to switch. Children may pass and respond privately later. Use shown, shown with help, and not yet seen. Adult-cut large pieces stay on trays and are collected after practice. Offer individual drawings whenever the printer or a shared device is unavailable. Open each reserved check only in its named part.
+## Checks in this section
+
+S63 (day 63, 6 minutes): count on from twelve on a printed strip; feedback after class, revised day 64. Day 58 opens with the mid-unit response: written notes on T53, P, M1 paper and M2, one priority repair, a fresh retry.
+
+## Supplies
+
+Two addition records sheet, Rin's tag story cards, Number pattern row, Day 60 ten-making deck, Two-stage removal record, Two records for a difference sheet, Remove and count up record, S63 strip, personal frames and strips. Every story has one actor, Rin, and is invented for practice.

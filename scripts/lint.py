@@ -78,13 +78,16 @@ UK = re.compile(r'\b(colour(?:s|ed|ing)?|centre(?:s|d)?|(?:centi|milli|kilo)?met
                 r'analys(?:e|ed|ing)|moulds?|programmes?|travell(?:ed|ing)|grey)\b', re.I)
 QUOTED = re.compile(r'"[^"\n]*"|“[^”\n]*”')
 NAME_BEFORE = re.compile(r"\b[A-Z][\w'-]*\s+$")
+NAME_AFTER = re.compile(r"^\s+(?:for|of)\s+(?:the\s+)?[A-Z]")
 
 
 def proper_name(text, m):
     """A capitalized UK form right after a capitalized word is part of a proper name, such as "Deaf-Hearing
     Communication Centre" or "Australian Centre for the Moving Image", and stays as its owner spells it (2026-12-10:
-    a source name copied from days.csv into a unit plan's day list failed the SEL lane's gate run after run)."""
-    return m.group(0)[0].isupper() and bool(NAME_BEFORE.search(text[:m.start()]))
+    a source name copied from days.csv into a unit plan's day list failed the SEL lane's gate run after run). A name
+    that opens with the form, such as "(Centre for Indigenous Knowledge Systems", counts too when "for" or "of" and a
+    capitalized word follow (2026-12-17: an arts unit plan's source line)."""
+    return m.group(0)[0].isupper() and bool(NAME_BEFORE.search(text[:m.start()]) or NAME_AFTER.search(text[m.end():]))
 
 
 def changed():

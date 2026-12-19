@@ -125,7 +125,7 @@ revised and shown in a pair gallery walk on day 12).
 
 ### Unit 2. Plan, test, produce
 
-Days 15 to 32, weeks 8 to 16. Ids: MA:Cr1.1.6, MA:Cr2.1.6, MA:Pr5.1.6a, MA:Pr5.1.6b, MA:Pr5.1.6c (ma-g6-ideas,
+Days 15 to 32, weeks 8 to 16. Sections 2.1 (days 15 to 22, methods, timing and the plan with its mockup) and 2.2 (days 23 to 32, roles, production, showing and assessment). Ids: MA:Cr1.1.6, MA:Cr2.1.6, MA:Pr5.1.6a, MA:Pr5.1.6b, MA:Pr5.1.6c (ma-g6-ideas,
 ma-g6-craft).
 
 The longest unit of the year, by load: five ids, a planning portfolio and a team production. Methods are shown (day
@@ -165,7 +165,7 @@ the critique; the sequences are shown on day 46.
   chosen criteria on a classmate's piece and production steps, with the context card and one constructive suggestion),
   with the sequence (Cr3.1.6a) and revision log (Cr3.1.6b) scored after the session. Respond: day 48.
 - Candidate (a living maker known for point-of-view shots, from Africa or the Americas): kept, a ten-minute look
-  inside day 41, no added day; the unit plan picks the maker, described and linked.
+  inside day 41, no added day; the unit plan picks the maker, described and linked, with a work suitable for grade 6, checked for its rating.
 
 ### Unit 4. Then and now: our screening
 

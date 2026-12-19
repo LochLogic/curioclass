@@ -1,0 +1,13 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 2.1
+stretch: 2
+version: draft 1
+credit: ours
+teacher_note: Pip sits in porch shade. Turn the influence card over before Ren washes after sneezing in the garden.
+---
+
+# Pip • Ren
+
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="110" viewBox="0 0 300 110" style="width:100%;height:auto;max-width:6.6in" role="img" aria-label="Pip • Ren" fill="none" stroke="#19364a" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="146" height="106" rx="4" fill="#fff"/><path d="M10 94V27H102V94M5 27L24 10H92L110 27Z" fill="#bbdef0"/><g transform="translate(128 31) scale(0.72)"><ellipse cx="0" cy="0" rx="11" ry="11" fill="#ffcf55"/><path d="M0 -15V-21M0 15V21M-15 0H-21M15 0H21M10 10L15 15M-10 10L-15 15M10 -10L15 -15M-10 -10L-15 -15" fill="none"/></g><rect x="26" y="71" width="54" height="7" rx="4" fill="#fff"/><g transform="translate(49 37) scale(1)"><path d="M-6 30L15 32V51H22M-8 31L-7 38H6V54H12" fill="none"/><path d="M-13 30L-9 10H9L13 30Z" fill="#6cc392"/><path d="M-9 15L2 22L22 15M9 14L20 18" fill="none"/><ellipse cx="0" cy="0" rx="13" ry="13" fill="#d99969"/><path d="M-13 0Q-14 -17 3 -14Q15 -12 13 -2L6 -8Q2 -3 -13 0" fill="#19364a"/><ellipse cx="-5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><ellipse cx="5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><path d="M-3 6Q0 8 3 6" fill="none"/></g></g><g transform="translate(150 0) scale(1)"><rect x="2" y="2" width="146" height="106" rx="4" fill="#fff"/><g transform="translate(34 44) scale(1)"><path d="M-6 30L15 32V51H22M-8 31L-7 38H6V54H12" fill="none"/><path d="M-13 30L-9 10H9L13 30Z" fill="#6cc392"/><path d="M-9 15L2 22L22 15M9 14L20 18" fill="none"/><ellipse cx="0" cy="0" rx="13" ry="13" fill="#d99969"/><path d="M-13 0Q-14 -17 3 -14Q15 -12 13 -2L6 -8Q2 -3 -13 0" fill="#19364a"/><ellipse cx="-5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><ellipse cx="5" cy="1" rx="0.8" ry="0.8" fill="#19364a"/><path d="M-3 6Q0 8 3 6" fill="none"/></g><rect x="16" y="77" width="20" height="6" rx="4" fill="#fff"/><path d="M71 49V31H52V38M52 43V55M57 44V53" fill="none"/><path d="M43 65H92Q88 90 48 81Z" fill="#bbdef0"/><g transform="translate(77 49) scale(0.78)"><rect x="0" y="0" width="23" height="13" rx="6" fill="#ffaabd"/><ellipse cx="19" cy="-6" rx="4" ry="4" fill="#bbdef0"/><ellipse cx="9" cy="-13" rx="3" ry="3" fill="#bbdef0"/></g><ellipse cx="53" cy="60" rx="5" ry="5" fill="#fff"/><ellipse cx="62" cy="58" rx="4" ry="4" fill="#fff"/><path d="M124 75V35L109 24Q126 20 124 35Q131 17 141 23L124 35" fill="#6cc392"/><rect x="111" y="75" width="26" height="22" rx="4" fill="#d99969"/></g></svg>
