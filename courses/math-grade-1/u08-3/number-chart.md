@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 8.3
 version: draft 2, not yet taught
 credit: ours
-teacher_note: One chart per pair and two colors. Read each clue set aloud. Pairs shade the number for one clue set, then the next. Clue sets 1 and 2 go together, then 3 and 4. Remove the shared example before R1.
+teacher_note: One chart per child, two colors, and one more for display. Read each clue set aloud and keep the later sets covered. Clue sets 1 and 2 are shaded together on the display chart in Together; each child then shades sets 3 and 4 alone on their own chart in Practice. Remove the display chart before R1. Partners compare charts afterward.
 ---
 # Number chart
 

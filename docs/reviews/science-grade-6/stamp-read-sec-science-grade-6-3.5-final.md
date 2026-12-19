@@ -1,0 +1,25 @@
+STATUS: PASS
+Line: section science-grade-6 3.5
+
+Read cold: docs/courses/science-grade-6/u03-5.md in full, all 12 pieces of courses/science-grade-6/u03-5/ (opener, case-73, case-76, p, w, ep, cue, arrows, strips, repair, winter, index, points), and the pieces the days lean on from 3.1 to 3.4 (cups, motion, parcel, states, trials, paths, hail). Judged against s03.md (rows for 73 to 76, P, W, EP shares), DEFAULTS.md, ENGINES.md, days.csv rows 73 to 76, items.csv (X73, X76, P1, P2, W, P74-*, X74-EP1/EP2), handbacks.csv, errors.csv, materials.csv. The plan agrees with the unit plan and data on days, kinds, goals, codes, minutes (50 each; 75 is 18+12+20), owned items P (10 points) and W (8 points), EP held to day 89, handback slots (E72 Gallery 5, E73 Launch 2 plus Together 3, P/W Warm-up 5, X76 Warm-up 5), the error table and the item stems and keys. The packets are the right content: the heating trace rises, levels, rises; the pond diagram puts B vertically below A across the liquid-gas boundary above the triple point; the winter strip, farm and rain cases match the items. One piece (w.md) lacked two of the five label spaces the plan names; fixed. Verdict: PASS, 0 FIRM, 5 SOFT.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/science-grade-6/u03-5/w.md:20 | SOFT (fixed) | content | Plan 3 (W) asks for spaces for plant, ice, rain, soil and energy labels; the piece printed Plant, Rain, Energy, Downhill flow only | Done: label line now "Plant ____   Ice ____   Rain ____   Soil ____   Energy ____   Downhill flow ____" |
+| docs/courses/science-grade-6/u03-5.md:1 | SOFT | other | Plan title ("Pulling the hail model together, the first drafts, and a new storm") differs from the unit plan's name for 3.5 ("Explaining storms at different scales"); not a contradiction | none needed; lead may align the title |
+| courses/science-grade-6/u03-5/repair.md:12-22 | SOFT | other | One sheet prints every strip's Check column (all seven) on every child's page, though the day says each child gets one folded line; the checks are repair hints, not an item key | Print only the child's own row, or fold the whole Check column (day 76 already says to) |
+| docs/courses/science-grade-6/u03-5.md:150 (and p.md, w.md, ep.md) | SOFT | other | Plan 9 says to bold the ask in each day 74 packet; the asks live on the student page as item stems, not in the packets (279 words in all, under the 300 target) | Bold the ask when the student page is laid out |
+| docs/courses/science-grade-6/u03-5.md:73-80 | SOFT | engine | Day 73 Teach reviews seven earlier pieces in 8 minutes (about 70 seconds each, no Show: inside; under the 15-minute rule); the plan's own list | Say "say which two reviews to cut if the Gallery check runs long", or drop Fan paths to the Hail diagram work |
+
+Counts: 0 FIRM, 5 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: none. Note, not a fault: handbacks.csv sets the E73 return at Launch for 2 minutes with the day 74 Show: jot scan; on day 74 that is tight (30 tickets plus 30 jots, about 150 seconds at 1.5 s a ticket and 2 s a jot against 120). The day page now stacks tickets in seat order, hands them out while students write, and marks H or I on each scrap in one walk. If it still runs over, move one minute from Together to Launch in handbacks.csv (2 and 3 become 3 and 2).
+For the layers below: day 73 Warm-up had no retrieval every child does (fixed in the day, see days report). Days otherwise follow the plan in order and minutes.
+Checked / not checked:
+- Checked: plan against unit plan, days.csv, items, handbacks, errors, materials; every piece text against its use; word count of packets; minutes sums; US spelling, no em dashes.
+- Not checked: grade 5 and grade 4 pieces named by the plan (u01-4, u02-1) and 2.4/2.7 pieces ("planned only"); the generated Front Office tables; the correctness of the OpenSciEd credit text beyond its form.
+The read found 0 FIRM. Fixed and re-checked: none (one SOFT piece fix: w.md labels).
+Checks after fixes: clean (daycheck u03-5 0 FAIL; dayshape triage ok 75)
+
+<!-- read-hashes {"section:science-grade-6:3.5": {"courses/science-grade-6/u03-5/arrows.md": "3e2c8bb5e9120ce4", "courses/science-grade-6/u03-5/case-73.md": "f3849024ee6a6a1d", "courses/science-grade-6/u03-5/case-76.md": "618e32c7e898ca6c", "courses/science-grade-6/u03-5/cue.md": "820f580dc19c1966", "courses/science-grade-6/u03-5/ep.md": "9665179410121db4", "courses/science-grade-6/u03-5/index.md": "190d38ea0adca4e9", "courses/science-grade-6/u03-5/opener.md": "993f9b6a8e0e4ca9", "courses/science-grade-6/u03-5/p.md": "eb24f11c63778e37", "courses/science-grade-6/u03-5/points.md": "18475a2feb971521", "courses/science-grade-6/u03-5/repair.md": "4547ad90a13d442b", "courses/science-grade-6/u03-5/strips.md": "a7ec492f54842a1d", "courses/science-grade-6/u03-5/w.md": "26e69b4798bd5158", "courses/science-grade-6/u03-5/winter.md": "b91b55069cf5ad4c", "docs/courses/science-grade-6/u03-5.md": "e89b953179da52bc"}} -->
