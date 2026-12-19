@@ -246,17 +246,15 @@ for n in SUBJ_ORDER:
             if os.path.exists(os.path.join(ROOT, f)):
                 flinks[node] = ['The ' + ('scope and sequence' if name.startswith('scope') else 'course frame'), f]
     lanes4.append(dict(title=sname(n), group=True, rows=unit_lanes))
-lanes4.append(dict(title='Reads', nodes=[N(f'units-review:{slug(n)}', sname(n)) for n in SUBJ_ORDER]))
-lanes4.append(dict(title='Gate: cold read, then owner approval', nodes=[N(f'gate4:{slug(n)}', sname(n)) for n in SUBJ_ORDER]))
+# No subject-wide units review or stage 4 gate (Lemay, 2026-12-18): each unit plan's own final read is the gate, and
+# its read checks what the grade below teaches (docs/pipeline/kits/unit-read.md, item 7).
 for i, t, cs, pre in AFTER:
     urows = []
     for c in cs:
         tot, est = units_of(c)
         urows.append(dict(title=c['title'], est=est, cells=''.join(st(f'unit:{fid(c)}:{j + 1}') for j in range(tot)), k=fid(c)))
     lanes4.append(dict(title=t, group=True, rows=urows, faint=True))
-    lanes4.append(dict(title=t + ': reads', faint=True, nodes=[N(f'units-review:{i}', 'Units review')]))
-    lanes4.append(dict(title=t + ': gate', faint=True, nodes=[N(f'gate4:{i}', 'Cold read, then owner approval')]))
-stage('units', '4. Unit plans', 'Per course, units in order. Each goal names its exit kind, a practice of a different shape and review entries that point at earlier ledger rows. One cold read from the progression down, then owner approval.', lanes4)
+stage('units', '4. Unit plans', 'Per course, units in order. Each goal names its exit kind, a practice of a different shape and review entries that point at earlier ledger rows. Each unit plan is gated by its own final read, which also checks what the grade below teaches.', lanes4)
 
 # 5. Section plans, plan data and keys: one cell a section, from days.csv's `unit` column (the section id, 5.2).
 # A section is done when its plan (docs/courses/<course>/u<uu>-<s>.md), its plan data (items.csv rows for the

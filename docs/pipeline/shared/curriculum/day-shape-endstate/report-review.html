@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson day research: what to change</title>
+<meta name="claude:search" content="A critical review of a research report on how a K-12 lesson day should be shaped, how subjects combine, and whether to add a full K-5 school day layer. It grades the report's evidence, compares it with the current lesson day template, and recommends changes with costs. Set as a plain memo with tables and one bar chart.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111318,#e8eaf2);--mute:light-dark(#555b66,#9aa1b2);--line:light-dark(#d9dde6,#262b3a);--zone:light-dark(#eef2ff,#141a2e);--acc:#1240e0;--acc2:light-dark(#1240e0,#7d9bff);--warn:light-dark(#a3360f,#ff9a6b);--ok:light-dark(#1d6b3a,#6fd49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--acc);color:#fff;padding:28px 16px 24px}
+header div,main{max-width:900px;margin:0 auto}
+h1{font:600 clamp(30px,5vw,46px)/1.05 "Space Grotesk",sans-serif;margin:0 0 10px}
+header p{margin:0;opacity:.9;max-width:70ch}
+main{padding:8px 16px 64px}
+h2{font:600 26px/1.15 "Space Grotesk",sans-serif;margin:44px 0 10px;padding-top:12px;border-top:2px solid var(--ink)}
+h3{font:600 18px/1.3 Inter,sans-serif;margin:26px 0 6px}
+p,li{max-width:70ch}
+.scroll{overflow-x:auto;display:flex;gap:18px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;white-space:nowrap}
+.scroll a{flex:none;color:var(--acc2);text-decoration:none}
+.bl{background:var(--zone);padding:18px 20px;margin:22px 0}
+.bl ol{margin:0;padding-left:22px}.bl li{margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+.g{color:var(--ok);font-weight:600}.w{color:var(--warn);font-weight:600}.m{color:var(--mute)}
+.bars{margin:14px 0 6px}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr) 4em;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bar{height:22px;background:var(--acc)}
+.small{font-size:14px;color:var(--mute)}
+code{font-size:14px;overflow-wrap:anywhere}
+a{color:var(--acc2)}
+html{scroll-padding-top:20px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div>
+<h1>Lesson day research: keep the math shape, bind other subjects on what matters, build a small K-5 week view</h1>
+<p>A review of the Gemini Deep Research report "K-12 Lesson Day Architecture" against our lesson day as of main 9bd481c (the day shape approved 14 Dec, PR 1323). Analysis only: nothing in the repo is changed.</p>
+</div></header>
+<main>
+<nav class="scroll"><a href="#bottom">Bottom line</a><a href="#trust">Trusting the report</a><a href="#compare">Report vs us</a><a href="#shape">Day shape</a><a href="#combine">Combining subjects</a><a href="#k5">K-5 full day</a><a href="#cost">Cost</a><a href="#decide">Decisions</a></nav>
+
+<section id="bottom" class="bl">
+<strong>Bottom line</strong>
+<ol>
+<li><b>The math day shape you approved this morning is what the report recommends.</b> Keep it, and let the grade 1 redraft go on as planned. Add one thing: in grade 3 and up, end <i>On your own</i> with 1 or 2 questions from earlier topics (interleaving).</li>
+<li><b>Before binding any other subject, change how the rule binds.</b> Check four things in each block (retrieval, a check of every child, time working alone, and an exit that shapes tomorrow) instead of the five slot names. Let each subject use a named engine: an investigation, a source analysis, or the two ELA K-2 blocks. Today 1,437 written non-math teaching days fail on names alone, and the ELA defaults wrongly apply one 5-slot shape across a 120-minute, two-block day.</li>
+<li><b>Combining subjects: keep separate courses and line them up on the calendar</b>, which is mostly what we already do. Add a "pairs with" link at the unit level. Never fold new math into another subject. Skip the CASE standards IDs.</li>
+<li><b>K-5 full day: yes, but small.</b> Generate a "week in grade N" page from data we already hold. Don't build a day composer and don't write new content. This makes the site easier to use; nothing shows it helps learning.</li>
+</ol>
+</section>
+
+<h2 id="trust">How far to trust the report</h2>
+<p>Its cognitive-science core is sound, and it is more careful than most reports of this kind: it flags heterogeneity and calls formative-assessment effects modest. Three things weaken it. Its ratings are inflated in a few places. Two sources are used for claims they don't make. Its citations are poor: many of its roughly 120 citations are blogs, vendor pages or a Reader's Digest list. Treat any number not traced to a primary paper as unverified.</p>
+<table class="stack">
+<thead><tr><th>Claim</th><th>Report's rating</th><th>What I found</th></tr></thead>
+<tbody>
+<tr><td>Retrieval, spacing and interleaving work in real classrooms</td><td>Strong</td><td><span class="g">Agree.</span> This is the best-replicated finding in the report.</td></tr>
+<tr><td>Explicit teaching beats unguided discovery; guided inquiry is fine</td><td>Strong</td><td><span class="g">Agree</span> (Alfieri 2011, Lazonder &amp; Harmsen 2016).</td></tr>
+<tr><td>5E model g = 0.82 (Polanin 2024)</td><td>Strong</td><td><span class="g">Checked:</span> 61 RCTs, about 70% meeting WWC standards, τ = 0.56. The authors themselves urge caution. It is real, but the true effect is probably well below 0.82.</td></tr>
+<tr><td>Literacy integrated with science and social studies: vocabulary 0.91, comprehension 0.40 (Hwang et al.)</td><td>Strong</td><td><span class="w">Accurate but incomplete.</span> On standardized measures, comprehension falls to 0.25 and vocabulary is not significant. The report leaves both out. The strong evidence for knowledge-building comes from the multi-year studies (MORE, the Core Knowledge lottery), not from single units.</td></tr>
+<tr><td>About 20% of US teachers use a curriculum "by the book" (RAND)</td><td>Survey</td><td><span class="g">Checked:</span> 30% use one curriculum, and two thirds of those use it mostly as written. That is about 20%.</td></tr>
+<tr><td>Productive failure d = 0.36 (Sinha &amp; Kapur 2021)</td><td>Strong</td><td><span class="g">Agree</span>, and the report rightly says it is weaker in elementary grades.</td></tr>
+<tr><td>Maths Mastery (England)</td><td>Moderate to strong</td><td><span class="w">Overstated.</span> The EEF primary trial found +2 months at 3/5 security, which is a small effect.</td></tr>
+<tr><td>Japanese structured problem-solving</td><td>Strong</td><td><span class="w">Overstated.</span> The support is observational (TIMSS video) plus a meta-analysis that is mostly secondary school. The Western RCT base is thin, as the report admits.</td></tr>
+<tr><td>Reading Recovery's "3 of 202 studies" as evidence against the workshop model</td><td>Strong</td><td><span class="w">Misused.</span> Reading Recovery is one-to-one tutoring, not a classroom structure, and the WWC actually rates it "potentially positive" for literacy.</td></tr>
+<tr><td>The "10-minute attention span" debunked (Bradbury 2016)</td><td>Strong</td><td><span class="w">Misused.</span> It is an editorial about adult lectures. It tells us nothing either way about 6-year-olds.</td></tr>
+<tr><td>Exit sorting cut-offs (80% / 50%), Compact/Standard/Extended timings, four day templates</td><td>Presented as recommendations</td><td><span class="w">Invented.</span> These are reasonable design ideas, not findings.</td></tr>
+<tr><td>CASE IDs give "automatic coverage maps" for any jurisdiction</td><td>Presented as a solution</td><td><span class="w">Oversold.</span> Public cross-country crosswalks are thin, so the map would be only as good as crosswalks nobody has built.</td></tr>
+</tbody></table>
+<p class="small">Gaps in the report: almost nothing on students with disabilities or English learners, nothing on homeschool or one-to-one teaching (our At home block), and nothing on what each choice costs a teacher to prepare.</p>
+
+<h2 id="compare">The report against what we have</h2>
+<table class="stack">
+<thead><tr><th>Report says</th><th>We have</th><th>Verdict</th></tr></thead>
+<tbody>
+<tr><td>Spaced retrieval starter</td><td>Warm-up, 8 to 17% of the day</td><td class="g">Have it</td></tr>
+<tr><td>Small-step modelling, then guided practice with every student answering</td><td>Teach + Together with whiteboards</td><td class="g">Have it</td></tr>
+<tr><td>Independent practice with earlier topics mixed in</td><td>On your own, at least 25%, with no mixing rule</td><td class="w">Add mixing (grade 3+ math)</td></tr>
+<tr><td>Exit with a rule for what happens next</td><td>Exit plus Tomorrow plus a small group picked from the exits, with the hand-off checked by the gate</td><td class="g">Ours is stronger</td></tr>
+<tr><td>A choice of engines by subject and day</td><td>"Other day kinds keep their own shape", but undefined and unchecked</td><td class="w">Gap</td></tr>
+<tr><td>Teacher notes on what is essential and what can be cut</td><td>Section opener, plus Shorter or longer</td><td class="g">Have it</td></tr>
+<tr><td>Times as shares of the day, not clock times</td><td>Shares of the course's day</td><td class="g">Have it</td></tr>
+<tr><td>Print first, not screens</td><td>Print pages and a display page; no slides</td><td class="g">Have it</td></tr>
+<tr><td>K-2 literacy split into foundations and knowledge blocks</td><td>ELA K-2 frames already do this (a 60-minute topic block and a 60-minute foundations block)</td><td class="w">Frames yes; the day shape ignores it</td></tr>
+<tr><td>ELA knowledge topics lined up with science and social studies</td><td>Partly. Grade 1 ELA covers sky and birds alongside 1-ESS1 and 1-LS1, and the cross_subject leans plus the late-lean check exist</td><td class="g">Mostly have it</td></tr>
+<tr><td>Phonics and math protected from thematic dilution</td><td>Separate foundations block; math is its own course</td><td class="g">Have it</td></tr>
+</tbody></table>
+
+<h3>The real problem the report exposes</h3>
+<p><code>dayshape.py report</code> on main flags every written teaching day outside math as off shape:</p>
+<div class="bars" id="bars"></div>
+<p class="small">Teaching days only (Check and Respond days excluded). Source: <code>scripts/dayshape.py report --days</code>, main 9bd481c.</p>
+<p>Most of these days already run the engines the report recommends. Their parts just aren't named as slots:</p>
+<ul>
+<li><b>ELA grade 1, day 30.</b> A topic block (word observation, text talk, revising writing, exit), then a foundations block (oral sound work, map and read, letters and dictation, a 30-minute small-group rotation). Those are two 60-minute lessons. Yet <code>DEFAULTS.md</code> tells the writer to fit the whole 120 minutes into one warm-up, one 30-to-42-minute Teach and Together, and so on. That is wrong for this day.</li>
+<li><b>Science grade 3, day 20.</b> Question, plan, investigate, class data table, revise model, exit. It is a 5E Explore day.</li>
+<li><b>Social studies grade 3, day 20.</b> Model a reading of a question, then the student's own question record, two sources and an exit. This is the source-investigation pattern, which already maps to I do, we do, you do.</li>
+</ul>
+<p>The wording check also finds that almost none of these days name an every-child check or solo work. That may be a real gap, since the grade 2 teacher found exactly that in math. It is a question for a sample read, though, not a reason to rename everything.</p>
+
+<h2 id="shape">Recommendation 1: the day shape</h2>
+<h3>Math: no change except mixing</h3>
+<p>Keep the five slots and the grade 1 redraft as they are. Add: in grade 3 and up, <i>On your own</i> ends with 1 or 2 questions from earlier units, answered with the rest and checked at the end. This is cheap because the questions already exist as rows in items.csv. The best classroom evidence for it is a grade 7 RCT, so K-2 is optional.</p>
+<p>Later, for grade 6 and up only: a <b>problem-first</b> variant that a section plan can mark on concept days (launch, solo attempt, compare methods, teach, practice, exit). It is not the default, and it is rare in K-5, where the evidence is weak.</p>
+
+<h3>Other subjects: bind on four checks per block, not slot names</h3>
+<table class="stack">
+<thead><tr><th>Check</th><th>What passes</th></tr></thead>
+<tbody>
+<tr><td>1. Retrieval</td><td>The block opens by recalling earlier work (a warm-up, a word review, or the last investigation's data)</td></tr>
+<tr><td>2. Every child checked</td><td>During guided work, every child shows an answer (whiteboard, a sheet held up, a choral response with the teacher scanning, or a spoken answer in K)</td></tr>
+<tr><td>3. Solo work</td><td>At least 20 to 25% of the block, or across a run of days for an investigation (the notebook entry counts)</td></tr>
+<tr><td>4. Exit drives tomorrow</td><td>We already have this: Exit plus Tomorrow</td></tr>
+</tbody></table>
+<p>Named engines that <code>dayshape.py</code> would learn to recognize:</p>
+<ul>
+<li><b>ELA K-2: two blocks</b>, each checked on its own. The foundations block is explicit phonics plus a small-group rotation; the topic block is read-aloud, talk and writing. ELA 3-5 keeps the reading day in APPROACH-ELA.</li>
+<li><b>Science investigation:</b> a run of days (<code>continues:</code>) tagged by 5E phase. Explain days use the explicit shape.</li>
+<li><b>Social studies source investigation:</b> model the move, a guided document, solo writing, exit.</li>
+</ul>
+<p>Leave out: the report's exit cut-offs, the timing profiles and its K-2 minute table. None of these are findings.</p>
+<p class="small">A small error to fix while we're there: the LESSON-DAY table labels its 30-minute column "K, 1", but frames.csv gives math K and grade 1 60 minutes. Only science K-1 runs 30.</p>
+
+<h2 id="combine">Recommendation 2: combining subjects</h2>
+<ul>
+<li><b>Keep separate courses, lined up in time</b> (the report's "multidisciplinary, parallel" model). This fits the chain: each course is gated alone, so no combined course has to be gated twice, and a school with separate periods runs the same days.</li>
+<li><b>Make the alignment visible.</b> Each ELA K-5 topic unit names the same-grade science or social studies unit it pairs with ("pairs with: science grade 1, unit 2"), and <code>school_year.py</code> warns when a pair falls in different terms. The site shows the link, so a teacher with a 120-minute literacy block and no science time can use it. The benefit comes from sustained, coherent topics, not from merging lessons.</li>
+<li><b>Math is never folded in.</b> Science and CS days may <i>apply</i> math taught earlier, and <code>progression.py</code> already enforces that.</li>
+<li><b>Standards:</b> our owned standards and leans already give the report's primary/secondary split. Skip CASE IDs until someone actually asks for them.</li>
+<li><b>Worth a look, not a change:</b> K social studies is 40 to 60 minutes a week. A correlational study (Tyner &amp; Kabourek) links more social studies time to better reading, but our ELA topic block already carries much of that knowledge.</li>
+</ul>
+
+<h2 id="k5">Recommendation 3: a K-5 full-day layer</h2>
+<p><b>Build it small: "A week in grade N"</b>, generated and with no new writing. For any week of the reference year it shows Monday to Friday, each course's block and that week's days (linked), and the unit topics side by side, so pairings are visible. It offers two layouts: a standard day of about 6.5 hours, and a short day of about 5 hours showing what to compress, with science and social studies alternating. Our K-5 load already averages 281 to 312 teaching minutes a day, close to the roughly 300 minutes in US data, so it fits without cuts.</p>
+<p><b>Why it's worth building:</b> it's the only place a self-contained K-5 teacher, or a parent teaching every subject, sees the whole week. It is also where topic pairing becomes visible. It costs one script and one page, from <code>calendar.csv</code>, <code>frames.csv</code> and <code>day-budget.csv</code>.</p>
+<p><b>Don't build:</b> a drag-and-drop composer, authored morning routines (the SEL course covers those), bell times, or a country-labelled template. The report found no evidence that a full-day schedule improves learning, so treat this as a usability feature. Its risk is that it reads as a lockstep pace, so label it a reference, as <code>/ops/year/</code> does.</p>
+
+<h2 id="cost">Cost to existing days</h2>
+<table class="stack">
+<thead><tr><th>Days</th><th>Written</th><th>If we bind on slot names</th><th>If we bind on the four checks</th></tr></thead>
+<tbody>
+<tr><td>Math K</td><td>166</td><td colspan="2">One re-time pass, already planned</td></tr>
+<tr><td>Math grade 2 unit 1</td><td>19</td><td colspan="2">Already redone in the shape</td></tr>
+<tr><td>Math 4</td><td>48</td><td colspan="2">Re-time when grade 4 climbs</td></tr>
+<tr><td>ELA, science and social studies K-5 (teaching days)</td><td>1,437</td><td class="w">Rewrite the parts of nearly all of them</td><td class="g">Most likely pass on structure; fix only the days that lack an every-child check or solo work</td></tr>
+</tbody></table>
+<p>A rough guess from one data point: the grade 2 redo cost about 1M tokens for 19 days, about 50K a day. Rewriting 1,437 days would be on the order of 70M tokens. A read against the four checks, with fixes on perhaps a third of days, would cost well under half that.</p>
+<p><b>Order:</b> no retrofit now. Bind math as planned. Teach <code>dayshape.py</code> the block split and the engines in report-only mode, run it, and have the curriculum-expert read 10 days per subject. Then decide on any retrofit with real numbers.</p>
+
+<h2 id="decide">Decisions for you</h2>
+<table class="stack">
+<thead><tr><th>#</th><th>Question</th><th>My call</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Bind non-math subjects on the four checks plus named engines, not slot names?</td><td>Yes</td></tr>
+<tr><td>2</td><td>Give ELA K-2 two blocks, each with its own shape, and fix its DEFAULTS?</td><td>Yes</td></tr>
+<tr><td>3</td><td>Add the mixing rule to grade 3+ math <i>On your own</i>?</td><td>Yes</td></tr>
+<tr><td>4</td><td>Add a unit-level "pairs with" link plus a calendar alignment warning?</td><td>Yes</td></tr>
+<tr><td>5</td><td>Build a generated "week in grade N" page?</td><td>Yes, small</td></tr>
+<tr><td>6</td><td>Problem-first math variant for grade 6+?</td><td>Later, when those grades are written</td></tr>
+<tr><td>7</td><td>CASE IDs, a day composer, the report's timing profiles?</td><td>No</td></tr>
+</tbody></table>
+<p class="small">Sources checked: Polanin et al. 2024, AERA Open (doaj.org/article/1cb8d26439d249b4ab45c81a1f080399); Hwang, Cabell &amp; Joyner, abstract with standardized-measure results; RAND RRA134-30 via EdWeek, July 2025; EEF Mathematics Mastery primary project page; WWC Reading Recovery intervention brief; Bradbury 2016, Adv Physiol Educ (PubMed 28145268). Repo: AGENTS.md, docs/courses/LESSON-DAY.md, scripts/dayshape.py, scripts/school_year.py, data/plans/day-budget.csv and frames.csv, ELA grade 1 frame and DEFAULTS, sample days.</p>
+</main>
+<script>
+{const d=[["Social studies",517],["English",489],["Science",431],["Math",164]];const mx=520;
+document.getElementById('bars').innerHTML=d.map(([n,v])=>`<div class="row"><span>${n}</span><div class="bar" style="width:${v/mx*100}%"></div><span>${v}</span></div>`).join('');}
+</script>
+</body>
+</html>

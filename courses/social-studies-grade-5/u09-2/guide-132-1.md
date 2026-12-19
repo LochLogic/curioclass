@@ -1,0 +1,19 @@
+---
+piece: opener
+course: social-studies-grade-5
+unit: 9.2
+version: draft
+teacher_note: Private teacher key. Never display.
+credit: Curio Class original, CC BY 4.0. U9-08 U9-09 U9-10 U9-11 U9-14 U9-15 U9-16
+---
+# Teacher key 132 | 1
+
+Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
+
+**X132** Some states allowed women's votes earlier. National protection against sex discrimination did not eliminate racist intimidation.
+
+Contrast: No woman voted before 1920. (D) Sex protection ended every racial barrier. (A)
+
+**P132** The Archives places the clubs' appeal in 1916.
+
+Contrast: No advocacy happened after ratification or before it. (J)

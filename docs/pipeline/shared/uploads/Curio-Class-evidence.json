@@ -1,0 +1,3910 @@
+{
+  "project": "Curio Class",
+  "as_of": "2026-12-12 America/Denver",
+  "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a",
+  "scope": "Independent engineering and curriculum review. Snapshot, not a certification. A zero in a screen scan does not mean accessible or playable. Row and file counts do not measure quality.",
+  "methods": {
+    "days": "Match framed course IDs and integer day IDs to dNNN.md. Legacy math-4 is excluded. Teacher HTML files counted in fresh local build with Windows print probe disabled to mimic Linux. Additional gates may report failures even when HTML was emitted.",
+    "staleness": "day_version.changed on available day marks. Null means no marks checked. Data changes are not necessarily substantive.",
+    "search": "Public search-index.json. AND of literal lowercase substrings over t,g,s,f,w,c,d. No fallback widening for these queries. Ready uses b. Count the whole match set before the UI limit of 80.",
+    "tools": "83 IDs from the live ready shelf. Locally built HTML opened offline via file URL. Chrome 159, 1366x768, 350 ms after load, axe-core 4.14.1 with wcag2a, wcag2aa, wcag21a, wcag21aa. Resize to 390x844, sample document width after 200 ms. No action required for this scan. First selector and message only per flagged rule.",
+    "print": "Local site print/record.html for K science, Chrome PDF, Letter, preferCSSPageSize. Numbers are labels, not ordinal positions. Compare first-page text against HTML. See report for visual confirmation and caveats.",
+    "repeat": "All flagged tools were rescanned with a 2100 ms wait. Compared rule IDs, not node counts. Unflagged tools were not rescanned."
+  },
+  "courses": [
+    {
+      "course": "algebra-i",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "algebra-ii",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 5,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 5,
+      "days_present_without_teacher_html": [],
+      "items": 50,
+      "teacher_judged": 8,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "biology",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "calculus",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "career-exploration-grades-6-to-8",
+      "subject": "cte",
+      "planned": 96,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "career-pathways-grades-9-to-12",
+      "subject": "cte",
+      "planned": 96,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "chemistry",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "civics-government-and-civic-life",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-1",
+      "subject": "computer-science",
+      "planned": 32,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-10",
+      "subject": "computer-science",
+      "planned": 64,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-11",
+      "subject": "computer-science",
+      "planned": 64,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-12",
+      "subject": "computer-science",
+      "planned": 64,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-2",
+      "subject": "computer-science",
+      "planned": 32,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-3",
+      "subject": "computer-science",
+      "planned": 32,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-4",
+      "subject": "computer-science",
+      "planned": 32,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-5",
+      "subject": "computer-science",
+      "planned": 32,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-6",
+      "subject": "computer-science",
+      "planned": 64,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-7",
+      "subject": "computer-science",
+      "planned": 64,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-8",
+      "subject": "computer-science",
+      "planned": 64,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-grade-9",
+      "subject": "computer-science",
+      "planned": 64,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "computer-science-kindergarten",
+      "subject": "computer-science",
+      "planned": 32,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "dance-grades-3-to-5",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "dance-grades-6-to-8",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "dance-grades-9-to-12",
+      "subject": "arts",
+      "planned": 640,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "dance-grades-k-to-2",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "earth-and-space-science",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "economics",
+      "subject": "social-studies",
+      "planned": 80,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-1",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 160,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 160,
+      "days_present_without_teacher_html": [],
+      "items": 625,
+      "teacher_judged": 625,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-10",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-11",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 5,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 5,
+      "days_present_without_teacher_html": [],
+      "items": 44,
+      "teacher_judged": 44,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-12",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-2",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 160,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 160,
+      "days_present_without_teacher_html": [],
+      "items": 644,
+      "teacher_judged": 644,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-3",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 160,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 158,
+      "days_present_without_teacher_html": [
+        37,
+        154
+      ],
+      "items": 2251,
+      "teacher_judged": 2251,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-4",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 38,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 32,
+      "days_present_without_teacher_html": [
+        9,
+        27,
+        28,
+        29,
+        32,
+        37
+      ],
+      "items": 886,
+      "teacher_judged": 867,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-5",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 763,
+      "teacher_judged": 763,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-6",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 107,
+      "teacher_judged": 107,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-7",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-8",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-grade-9",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-arts-kindergarten",
+      "subject": "ela",
+      "planned": 160,
+      "days_present": 160,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 145,
+      "days_present_without_teacher_html": [
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "items": 584,
+      "teacher_judged": 584,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-development-grades-3-to-5",
+      "subject": "eld",
+      "planned": 480,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-development-grades-6-to-8",
+      "subject": "eld",
+      "planned": 480,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-development-grades-9-to-12",
+      "subject": "eld",
+      "planned": 640,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "english-language-development-grades-k-to-2",
+      "subject": "eld",
+      "planned": 480,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "environmental-science",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "geometry",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "health-grades-3-to-5",
+      "subject": "health",
+      "planned": 90,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "health-grades-6-to-8",
+      "subject": "health",
+      "planned": 144,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "health-grades-9-to-12",
+      "subject": "health",
+      "planned": 80,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "health-grades-k-to-2",
+      "subject": "health",
+      "planned": 84,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-grade-1",
+      "subject": "library",
+      "planned": 30,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-grade-2",
+      "subject": "library",
+      "planned": 29,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-grade-3",
+      "subject": "library",
+      "planned": 30,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-grade-4",
+      "subject": "library",
+      "planned": 30,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-grade-5",
+      "subject": "library",
+      "planned": 30,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-grades-6-to-8",
+      "subject": "library",
+      "planned": 54,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-grades-9-to-12",
+      "subject": "library",
+      "planned": 72,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "library-and-research-skills-kindergarten",
+      "subject": "library",
+      "planned": 30,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-1",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 603,
+      "teacher_judged": 471,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-2",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 827,
+      "teacher_judged": 529,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-3",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 44,
+      "teacher_judged": 31,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-4",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-5",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-6",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-7",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-grade-8",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "math-kindergarten",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 160,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 142,
+      "days_present_without_teacher_html": [
+        18,
+        63,
+        83,
+        84,
+        85,
+        103,
+        119,
+        130,
+        131,
+        132,
+        133,
+        134,
+        147,
+        148,
+        150,
+        151,
+        152,
+        153
+      ],
+      "items": 2106,
+      "teacher_judged": 2042,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "media-arts-grades-3-to-5",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "media-arts-grades-6-to-8",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "media-arts-grades-9-to-12",
+      "subject": "arts",
+      "planned": 640,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "media-arts-grades-k-to-2",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "music-grades-3-to-5",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "music-grades-6-to-8",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "music-grades-9-to-12",
+      "subject": "arts",
+      "planned": 640,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "music-grades-k-to-2",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "physical-education-grades-3-to-5",
+      "subject": "physical-education",
+      "planned": 240,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "physical-education-grades-6-to-8",
+      "subject": "physical-education",
+      "planned": 288,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "physical-education-grades-9-to-12",
+      "subject": "physical-education",
+      "planned": 320,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "physical-education-grades-k-to-2",
+      "subject": "physical-education",
+      "planned": 240,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "physics",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "precalculus",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "psychology",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "science-grade-1",
+      "subject": "science",
+      "planned": 68,
+      "days_present": 68,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 68,
+      "days_present_without_teacher_html": [],
+      "items": 244,
+      "teacher_judged": 244,
+      "mark_count": 68,
+      "upstream_changed_days": [
+        1,
+        2,
+        10,
+        16,
+        18,
+        19,
+        20,
+        21,
+        24,
+        30,
+        32,
+        33,
+        38,
+        39,
+        43,
+        44,
+        53,
+        55,
+        56,
+        63,
+        64
+      ]
+    },
+    {
+      "course": "science-grade-2",
+      "subject": "science",
+      "planned": 76,
+      "days_present": 76,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 76,
+      "days_present_without_teacher_html": [],
+      "items": 275,
+      "teacher_judged": 275,
+      "mark_count": 76,
+      "upstream_changed_days": [
+        60,
+        64
+      ]
+    },
+    {
+      "course": "science-grade-3",
+      "subject": "science",
+      "planned": 120,
+      "days_present": 120,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 120,
+      "days_present_without_teacher_html": [],
+      "items": 876,
+      "teacher_judged": 876,
+      "mark_count": 120,
+      "upstream_changed_days": []
+    },
+    {
+      "course": "science-grade-4",
+      "subject": "science",
+      "planned": 120,
+      "days_present": 120,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 119,
+      "days_present_without_teacher_html": [
+        93
+      ],
+      "items": 663,
+      "teacher_judged": 663,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "science-grade-5",
+      "subject": "science",
+      "planned": 120,
+      "days_present": 120,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 114,
+      "days_present_without_teacher_html": [
+        17,
+        41,
+        61,
+        81,
+        84,
+        100
+      ],
+      "items": 617,
+      "teacher_judged": 617,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "science-grade-6",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "science-grade-7",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 6,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 6,
+      "days_present_without_teacher_html": [],
+      "items": 40,
+      "teacher_judged": 38,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "science-grade-8",
+      "subject": "science",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "science-kindergarten",
+      "subject": "science",
+      "planned": 64,
+      "days_present": 64,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 64,
+      "days_present_without_teacher_html": [],
+      "items": 357,
+      "teacher_judged": 357,
+      "mark_count": 64,
+      "upstream_changed_days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        58,
+        59,
+        62
+      ]
+    },
+    {
+      "course": "social-and-emotional-learning-grades-3-to-5",
+      "subject": "sel",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-and-emotional-learning-grades-6-to-8",
+      "subject": "sel",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-and-emotional-learning-grades-9-to-12",
+      "subject": "sel",
+      "planned": 256,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-and-emotional-learning-grades-k-to-2",
+      "subject": "sel",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-studies-grade-1",
+      "subject": "social-studies",
+      "planned": 96,
+      "days_present": 96,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 79,
+      "days_present_without_teacher_html": [
+        18,
+        33,
+        35,
+        36,
+        37,
+        38,
+        39,
+        65,
+        69,
+        70,
+        71,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "items": 280,
+      "teacher_judged": 280,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-studies-grade-2",
+      "subject": "social-studies",
+      "planned": 96,
+      "days_present": 96,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 88,
+      "days_present_without_teacher_html": [
+        4,
+        7,
+        10,
+        11,
+        13,
+        19,
+        20,
+        22
+      ],
+      "items": 923,
+      "teacher_judged": 922,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-studies-grade-3",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 160,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 149,
+      "days_present_without_teacher_html": [
+        4,
+        5,
+        6,
+        23,
+        47,
+        48,
+        66,
+        67,
+        68,
+        89,
+        118
+      ],
+      "items": 1192,
+      "teacher_judged": 1192,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-studies-grade-4",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 160,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 159,
+      "days_present_without_teacher_html": [
+        131
+      ],
+      "items": 1299,
+      "teacher_judged": 1297,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-studies-grade-5",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 51,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 47,
+      "days_present_without_teacher_html": [
+        6,
+        14,
+        26,
+        43
+      ],
+      "items": 407,
+      "teacher_judged": 407,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "social-studies-kindergarten",
+      "subject": "social-studies",
+      "planned": 64,
+      "days_present": 64,
+      "all_day_numbers_present": true,
+      "emitted_teacher_pages": 62,
+      "days_present_without_teacher_html": [
+        31,
+        32
+      ],
+      "items": 282,
+      "teacher_judged": 282,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "statistics",
+      "subject": "math",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "theater-grades-3-to-5",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "theater-grades-6-to-8",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "theater-grades-9-to-12",
+      "subject": "arts",
+      "planned": 640,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "theater-grades-k-to-2",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "us-government-and-politics",
+      "subject": "social-studies",
+      "planned": 80,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "us-history-i",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 5,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 5,
+      "days_present_without_teacher_html": [],
+      "items": 50,
+      "teacher_judged": 50,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "us-history-ii",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "visual-arts-grades-3-to-5",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "visual-arts-grades-6-to-8",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "visual-arts-grades-9-to-12",
+      "subject": "arts",
+      "planned": 640,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "visual-arts-grades-k-to-2",
+      "subject": "arts",
+      "planned": 192,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "world-geography-and-ancient-civilizations-i",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "world-geography-and-ancient-civilizations-ii",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "world-history-i",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 5,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 5,
+      "days_present_without_teacher_html": [],
+      "items": 40,
+      "teacher_judged": 40,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    },
+    {
+      "course": "world-history-ii",
+      "subject": "social-studies",
+      "planned": 160,
+      "days_present": 0,
+      "all_day_numbers_present": false,
+      "emitted_teacher_pages": 0,
+      "days_present_without_teacher_html": [],
+      "items": 0,
+      "teacher_judged": 0,
+      "mark_count": 0,
+      "upstream_changed_days": null
+    }
+  ],
+  "search": [
+    {
+      "query": "grade 3",
+      "total": 1783,
+      "ready_all_types": 1137,
+      "tools_all": 362,
+      "ready_tools": [
+        "Nonsense Words",
+        "Sight Words",
+        "Hamburger Paragraph",
+        "Shape Talk",
+        "Paint Mixer",
+        "Note Ninja",
+        "Melody Maker",
+        "Song Form Builder",
+        "Beat Lab",
+        "Stage Blocker",
+        "Label Detective",
+        "Germ Spread Sim",
+        "Snowy Mail Route",
+        "Score Keeper",
+        "Walk in Their Shoes",
+        "Comeback Club",
+        "Marching Band",
+        "Corner Store",
+        "Smoothie Lab",
+        "Factor Forge",
+        "Size of Everything",
+        "Imaginary Island",
+        "Rollercoaster Polynomials",
+        "Ferris Wheel",
+        "Undo Machine",
+        "Savings Plan",
+        "Poll Workshop",
+        "Melt or Not?",
+        "Elements Inspector",
+        "Collision Lab",
+        "State Quest",
+        "Nations of North America",
+        "Concert Ticket Market"
+      ]
+    },
+    {
+      "query": "3.nf.a.1",
+      "total": 3,
+      "ready_all_types": 1,
+      "tools_all": 1,
+      "ready_tools": []
+    },
+    {
+      "query": "fractions",
+      "total": 36,
+      "ready_all_types": 15,
+      "tools_all": 11,
+      "ready_tools": []
+    },
+    {
+      "query": "fraction",
+      "total": 43,
+      "ready_all_types": 18,
+      "tools_all": 12,
+      "ready_tools": []
+    },
+    {
+      "query": "revolution",
+      "total": 25,
+      "ready_all_types": 13,
+      "tools_all": 6,
+      "ready_tools": []
+    },
+    {
+      "query": "ms-ps1-4",
+      "total": 4,
+      "ready_all_types": 2,
+      "tools_all": 1,
+      "ready_tools": []
+    },
+    {
+      "query": "grade 2 money",
+      "total": 24,
+      "ready_all_types": 14,
+      "tools_all": 7,
+      "ready_tools": [
+        "Corner Store"
+      ]
+    },
+    {
+      "query": "multiplication",
+      "total": 24,
+      "ready_all_types": 12,
+      "tools_all": 7,
+      "ready_tools": [
+        "Imaginary Island"
+      ]
+    },
+    {
+      "query": "photosynthesis",
+      "total": 7,
+      "ready_all_types": 3,
+      "tools_all": 2,
+      "ready_tools": []
+    },
+    {
+      "query": "reading",
+      "total": 1014,
+      "ready_all_types": 919,
+      "tools_all": 18,
+      "ready_tools": [
+        "Nonsense Words",
+        "Note Ninja",
+        "Outbreak Model"
+      ]
+    },
+    {
+      "query": "kindergarten",
+      "total": 247,
+      "ready_all_types": 190,
+      "tools_all": 32,
+      "ready_tools": [
+        "Robot Dance",
+        "Hundred Hop",
+        "Me on the Map"
+      ]
+    },
+    {
+      "query": "grade 1",
+      "total": 3048,
+      "ready_all_types": 2000,
+      "tools_all": 570,
+      "ready_tools": [
+        "Hamburger Paragraph",
+        "Contraction Crusher",
+        "Classroom Phrases Game",
+        "Idiom Island",
+        "Wonder Wall",
+        "Line Safari",
+        "Art Passport",
+        "Beat Buddies",
+        "Melody Maker",
+        "Chord Explorer",
+        "Beat Lab",
+        "Stage Blocker",
+        "Frame It",
+        "Habit Hero",
+        "Lunch Tray Builder",
+        "Safety Street",
+        "Germ Spread Sim",
+        "Mind Map",
+        "Animal Moves",
+        "Snowy Mail Route",
+        "Computer Builder",
+        "Loop Garden",
+        "Fingerspell Flash",
+        "Classifier Scenes",
+        "Career Cluster Explorer",
+        "First Apartment Budget",
+        "Market Time Machine",
+        "Resilience Map",
+        "Community Project Planner",
+        "Smoothie Lab",
+        "Size of Everything",
+        "Imaginary Island",
+        "Rollercoaster Polynomials",
+        "Outbreak Model",
+        "Ferris Wheel",
+        "Undo Machine",
+        "Savings Plan",
+        "Poll Workshop",
+        "Three Pigs Lab",
+        "Melt or Not?",
+        "Habitat Hunt",
+        "How Animals See",
+        "Moon Phase Model",
+        "Elements Inspector",
+        "Motion Graph Match",
+        "Collision Lab",
+        "Field Lines",
+        "Concert Ticket Market"
+      ]
+    },
+    {
+      "query": "2.md.c.8",
+      "total": 4,
+      "ready_all_types": 4,
+      "tools_all": 1,
+      "ready_tools": [
+        "Corner Store"
+      ]
+    },
+    {
+      "query": "climate change",
+      "total": 4,
+      "ready_all_types": 1,
+      "tools_all": 1,
+      "ready_tools": []
+    },
+    {
+      "query": "phonics",
+      "total": 5,
+      "ready_all_types": 3,
+      "tools_all": 1,
+      "ready_tools": []
+    },
+    {
+      "query": "civil war",
+      "total": 5,
+      "ready_all_types": 2,
+      "tools_all": 2,
+      "ready_tools": []
+    },
+    {
+      "query": "algebra",
+      "total": 41,
+      "ready_all_types": 18,
+      "tools_all": 2,
+      "ready_tools": []
+    },
+    {
+      "query": "grade 4 fractions",
+      "total": 20,
+      "ready_all_types": 8,
+      "tools_all": 7,
+      "ready_tools": []
+    },
+    {
+      "query": "beat lab",
+      "total": 2,
+      "ready_all_types": 1,
+      "tools_all": 2,
+      "ready_tools": [
+        "Beat Lab"
+      ]
+    },
+    {
+      "query": "science",
+      "total": 786,
+      "ready_all_types": 457,
+      "tools_all": 182,
+      "ready_tools": [
+        "I Spy Science",
+        "Robot Dance",
+        "Snowy Mail Route",
+        "Computer Builder",
+        "Loop Garden",
+        "Teach the Robot",
+        "Score Keeper",
+        "Code Tracer",
+        "Game Remix",
+        "Three Pigs Lab",
+        "Melt or Not?",
+        "Habitat Hunt",
+        "How Animals See",
+        "Moon Phase Model",
+        "Elements Inspector",
+        "Motion Graph Match",
+        "Collision Lab",
+        "Field Lines"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "nonsense-words",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/nonsense-words",
+      "live": "https://curioclass.org/tools/nonsense-words/",
+      "bundle_bytes": 250716,
+      "plan_md": false,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "sight-words",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/sight-words",
+      "live": "https://curioclass.org/tools/sight-words/",
+      "bundle_bytes": 313921,
+      "plan_md": false,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "hamburger-paragraph",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/hamburger-paragraph",
+      "live": "https://curioclass.org/tools/hamburger-paragraph/",
+      "bundle_bytes": 1277046,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "contraction-crusher",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/contraction-crusher",
+      "live": "https://curioclass.org/tools/contraction-crusher/",
+      "bundle_bytes": 959084,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "nested-interactive",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "#scene"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "classroom-phrases-game",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/classroom-phrases-game",
+      "live": "https://curioclass.org/tools/classroom-phrases-game/",
+      "bundle_bytes": 1188555,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 7,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #c9eef5, background color: #1d7a8c, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "shape-talk",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/shape-talk",
+      "live": "https://curioclass.org/tools/shape-talk/",
+      "bundle_bytes": 1212447,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "i-spy-science",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/i-spy-science",
+      "live": "https://curioclass.org/tools/i-spy-science/",
+      "bundle_bytes": 3170878,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #cdeed8, background color: #2b7a4b, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "community-map-words",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/community-map-words",
+      "live": "https://curioclass.org/tools/community-map-words/",
+      "bundle_bytes": 1815995,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3 (foreground color: #ffe2c6, background color: #c2702a, font size: 11.3pt (15px), font weight: normal). Expe"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "idiom-island",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/idiom-island",
+      "live": "https://curioclass.org/tools/idiom-island/",
+      "bundle_bytes": 1781999,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #bfe5e6, background color: #0f6e7a, font size: 10.5pt (14px), font weight: normal). Ex"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "library-adventure",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/library-adventure",
+      "live": "https://curioclass.org/tools/library-adventure/",
+      "bundle_bytes": 1339012,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "wonder-wall",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/wonder-wall",
+      "live": "https://curioclass.org/tools/wonder-wall/",
+      "bundle_bytes": 881220,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 7,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.97 (foreground color: #cdeee4, background color: #2e7d6b, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "line-safari",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/line-safari",
+      "live": "https://curioclass.org/tools/line-safari/",
+      "bundle_bytes": 1556241,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.27 (foreground color: #ffdcc6, background color: #c0612b, font size: 10.5pt (14px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "art-passport",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/art-passport",
+      "live": "https://curioclass.org/tools/art-passport/",
+      "bundle_bytes": 1795100,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "paint-mixer",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/paint-mixer",
+      "live": "https://curioclass.org/tools/paint-mixer/",
+      "bundle_bytes": 187770,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 5,
+          "example_selector": [
+            "button[data-paint=\"red\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "vanishing-point-studio",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/vanishing-point-studio",
+      "live": "https://curioclass.org/tools/vanishing-point-studio/",
+      "bundle_bytes": 1149374,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "aria-required-attr",
+          "impact": "critical",
+          "nodes": 1,
+          "example_selector": [
+            "#vp"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Required ARIA attribute not present: aria-valuenow"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "beat-buddies",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/beat-buddies",
+      "live": "https://curioclass.org/tools/beat-buddies/",
+      "bundle_bytes": 499452,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "example_selector": [
+            "h1 > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.76 (foreground color: #ffd9cd, background color: #c2482f, font size: 10.5pt (14px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "sound-elevator",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/sound-elevator",
+      "live": "https://curioclass.org/tools/sound-elevator/",
+      "bundle_bytes": 232257,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 8,
+          "example_selector": [
+            "#f1 > .lab > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.62 (foreground color: #fdebed, background color: #e63946, font size: 12.0pt (16px), font weight: bold). Exp"
+        },
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 8,
+          "example_selector": [
+            "button[data-n=\"7\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "orchestra-zoo",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/orchestra-zoo",
+      "live": "https://curioclass.org/tools/orchestra-zoo/",
+      "bundle_bytes": 2095554,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 8,
+          "example_selector": [
+            "h1 > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.1 (foreground color: #cdebd5, background color: #2f7a4a, font size: 10.5pt (14px), font weight: normal). Ex"
+        },
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 4,
+          "example_selector": [
+            "button[data-home=\"strings\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "note-ninja",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/note-ninja",
+      "live": "https://curioclass.org/tools/note-ninja/",
+      "bundle_bytes": 187534,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "melody-maker",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/melody-maker",
+      "live": "https://curioclass.org/tools/melody-maker/",
+      "bundle_bytes": 278569,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "aria-required-children",
+          "impact": "critical",
+          "nodes": 1,
+          "example_selector": [
+            "#grid"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has children which are not allowed: button[aria-label]"
+        },
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 11,
+          "example_selector": [
+            "button[aria-label=\"Beat 11, sol, on\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.27 (foreground color: #ffffff, background color: #1f9bb5, font size: 12.0pt (16px), font weight: bold). Exp"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "song-form-builder",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/song-form-builder",
+      "live": "https://curioclass.org/tools/song-form-builder/",
+      "bundle_bytes": 1270121,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.34 (foreground color: #dbeaee, background color: #0e7490, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "chord-explorer",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/chord-explorer",
+      "live": "https://curioclass.org/tools/chord-explorer/",
+      "bundle_bytes": 114104,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            ".sel"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "beat-lab",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/beat-lab",
+      "live": "https://curioclass.org/tools/beat-lab/",
+      "bundle_bytes": 140476,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "stage-blocker",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/stage-blocker",
+      "live": "https://curioclass.org/tools/stage-blocker/",
+      "bundle_bytes": 431955,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 7,
+          "example_selector": [
+            "button[data-i=\"0\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "frame-it",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/frame-it",
+      "live": "https://curioclass.org/tools/frame-it/",
+      "bundle_bytes": 1680884,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "habit-hero",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/habit-hero",
+      "live": "https://curioclass.org/tools/habit-hero/",
+      "bundle_bytes": 1492764,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.3 (foreground color: #ffd9cc, background color: #d6492f, font size: 11.3pt (15px), font weight: normal). Ex"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "lunch-tray-builder",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/lunch-tray-builder",
+      "live": "https://curioclass.org/tools/lunch-tray-builder/",
+      "bundle_bytes": 1375264,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.53 (foreground color: #ffe0cf, background color: #c4572f, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "feelings-faces",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/feelings-faces",
+      "live": "https://curioclass.org/tools/feelings-faces/",
+      "bundle_bytes": 2430863,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "example_selector": [
+            "h1 > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #ffd6ea, background color: #b0407a, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "safety-street",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/safety-street",
+      "live": "https://curioclass.org/tools/safety-street/",
+      "bundle_bytes": 1630905,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 8,
+          "example_selector": [
+            "h1"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 2.65 (foreground color: #fffaf0, background color: #d98a1c, font size: 24.0pt (32px), font weight: bold). Exp"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "label-detective",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/label-detective",
+      "live": "https://curioclass.org/tools/label-detective/",
+      "bundle_bytes": 662618,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "germ-spread-sim",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/germ-spread-sim",
+      "live": "https://curioclass.org/tools/germ-spread-sim/",
+      "bundle_bytes": 360180,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "example_selector": [
+            "h1 > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.06 (foreground color: #c4ece4, background color: #1f7a6a, font size: 10.5pt (14px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "mind-map",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/mind-map",
+      "live": "https://curioclass.org/tools/mind-map/",
+      "bundle_bytes": 119334,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "animal-moves",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/animal-moves",
+      "live": "https://curioclass.org/tools/animal-moves/",
+      "bundle_bytes": 1019087,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "example_selector": [
+            "h1 > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.04 (foreground color: #cfe4f7, background color: #1f6fb2, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "robot-dance",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/robot-dance",
+      "live": "https://curioclass.org/tools/robot-dance/",
+      "bundle_bytes": 639357,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "snowy-mail-route",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/snowy-mail-route",
+      "live": "https://curioclass.org/tools/snowy-mail-route/",
+      "bundle_bytes": 994317,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "computer-builder",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/computer-builder",
+      "live": "https://curioclass.org/tools/computer-builder/",
+      "bundle_bytes": 1586751,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "loop-garden",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/loop-garden",
+      "live": "https://curioclass.org/tools/loop-garden/",
+      "bundle_bytes": 922552,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 3,
+          "example_selector": [
+            ".step"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.45 (foreground color: #ffffff, background color: #3a78c9, font size: 11.3pt (15px), font weight: bold). Exp"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "teach-the-robot",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/teach-the-robot",
+      "live": "https://curioclass.org/tools/teach-the-robot/",
+      "bundle_bytes": 1238718,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "score-keeper",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/score-keeper",
+      "live": "https://curioclass.org/tools/score-keeper/",
+      "bundle_bytes": 998243,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "aria-prohibited-attr",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "#stage"
+          ],
+          "message_excerpt": "Fix all of the following:\n  aria-label attribute cannot be used on \"div\" elements with no valid role attribute."
+        },
+        {
+          "rule": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "#prog"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "code-tracer",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/code-tracer",
+      "live": "https://curioclass.org/tools/code-tracer/",
+      "bundle_bytes": 1073734,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "game-remix",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/game-remix",
+      "live": "https://curioclass.org/tools/game-remix/",
+      "bundle_bytes": 1696830,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 5,
+          "example_selector": [
+            "button[data-fk=\"g:1\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        },
+        {
+          "rule": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "#prog"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "fingerspell-flash",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/fingerspell-flash",
+      "live": "https://curioclass.org/tools/fingerspell-flash/",
+      "bundle_bytes": 184547,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "classifier-scenes",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/classifier-scenes",
+      "live": "https://curioclass.org/tools/classifier-scenes/",
+      "bundle_bytes": 401175,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            ".now"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.71 (foreground color: #d4621f, background color: #fffdf8, font size: 9.0pt (12px), font weight: bold). Expe"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "career-cluster-explorer",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/career-cluster-explorer",
+      "live": "https://curioclass.org/tools/career-cluster-explorer/",
+      "bundle_bytes": 833301,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "example_selector": [
+            "button[data-k=\"digital\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "career-match-quiz",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/career-match-quiz",
+      "live": "https://curioclass.org/tools/career-match-quiz/",
+      "bundle_bytes": 276426,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "first-apartment-budget",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/first-apartment-budget",
+      "live": "https://curioclass.org/tools/first-apartment-budget/",
+      "bundle_bytes": 472447,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "example_selector": [
+            ".t > .pos"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.21 (foreground color: #2f8a5a, background color: #fffdf8, font size: 12.0pt (16px), font weight: bold). Exp"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "market-time-machine",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/market-time-machine",
+      "live": "https://curioclass.org/tools/market-time-machine/",
+      "bundle_bytes": 131660,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 2,
+          "example_selector": [
+            ".asset:nth-child(3) > div"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.61 (foreground color: #7c8a46, background color: #fffaf0, font size: 10.5pt (14px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "feelings-weather-report",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/feelings-weather-report",
+      "live": "https://curioclass.org/tools/feelings-weather-report/",
+      "bundle_bytes": 1822597,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 9,
+          "example_selector": [
+            "button[data-n=\"happy\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "calm-corner",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/calm-corner",
+      "live": "https://curioclass.org/tools/calm-corner/",
+      "bundle_bytes": 738506,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 6,
+          "example_selector": [
+            "h1 > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.15 (foreground color: #cfeee0, background color: #2f7a62, font size: 11.3pt (15px), font weight: normal). E"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "walk-in-their-shoes",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/walk-in-their-shoes",
+      "live": "https://curioclass.org/tools/walk-in-their-shoes/",
+      "bundle_bytes": 1958950,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "example_selector": [
+            "#cover0"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "comeback-club",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/comeback-club",
+      "live": "https://curioclass.org/tools/comeback-club/",
+      "bundle_bytes": 1871187,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 5,
+          "example_selector": [
+            "g[data-k=\"door-pattern\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "conflict-coach",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/conflict-coach",
+      "live": "https://curioclass.org/tools/conflict-coach/",
+      "bundle_bytes": 1228240,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "h1 > small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.4 (foreground color: #f4e3dd, background color: #b3471d, font size: 11.3pt (15px), font weight: normal). Ex"
+        },
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 5,
+          "example_selector": [
+            "button[aria-label=\"The Slides, with Jordan\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "decision-tree",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/decision-tree",
+      "live": "https://curioclass.org/tools/decision-tree/",
+      "bundle_bytes": 793038,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 8,
+          "example_selector": [
+            "button[data-s=\"0\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "resilience-map",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/resilience-map",
+      "live": "https://curioclass.org/tools/resilience-map/",
+      "bundle_bytes": 390247,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "community-project-planner",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/community-project-planner",
+      "live": "https://curioclass.org/tools/community-project-planner/",
+      "bundle_bytes": 809007,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "hundred-hop",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/hundred-hop",
+      "live": "https://curioclass.org/tools/hundred-hop/",
+      "bundle_bytes": 790464,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 4,
+          "example_selector": [
+            "small"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.1 (foreground color: #cdebd6, background color: #2f7a4a, font size: 11.3pt (15px), font weight: normal). Ex"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "marching-band",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/marching-band",
+      "live": "https://curioclass.org/tools/marching-band/",
+      "bundle_bytes": 974544,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "nested-interactive",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "#field"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has focusable descendants. Move them outside of the element, or remove them."
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "corner-store",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/corner-store",
+      "live": "https://curioclass.org/tools/corner-store/",
+      "bundle_bytes": 1486255,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "smoothie-lab",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/smoothie-lab",
+      "live": "https://curioclass.org/tools/smoothie-lab/",
+      "bundle_bytes": 376793,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "factor-forge",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/factor-forge",
+      "live": "https://curioclass.org/tools/factor-forge/",
+      "bundle_bytes": 205501,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "size-of-everything",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/size-of-everything",
+      "live": "https://curioclass.org/tools/size-of-everything/",
+      "bundle_bytes": 907595,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 5,
+          "example_selector": [
+            "em:nth-child(57)"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #8b8474, background color: #fffdf8, font size: 9.0pt (12px), font weight: bold). Expe"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "two-trains",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/two-trains",
+      "live": "https://curioclass.org/tools/two-trains/",
+      "bundle_bytes": 536775,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "imaginary-island",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/imaginary-island",
+      "live": "https://curioclass.org/tools/imaginary-island/",
+      "bundle_bytes": 571392,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "rollercoaster-polynomials",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/rollercoaster-polynomials",
+      "live": "https://curioclass.org/tools/rollercoaster-polynomials/",
+      "bundle_bytes": 500283,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "outbreak-model",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/outbreak-model",
+      "live": "https://curioclass.org/tools/outbreak-model/",
+      "bundle_bytes": 405823,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "scrollable-region-focusable",
+          "impact": "serious",
+          "nodes": 1,
+          "example_selector": [
+            "#readcol"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "ferris-wheel",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/ferris-wheel",
+      "live": "https://curioclass.org/tools/ferris-wheel/",
+      "bundle_bytes": 696716,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "undo-machine",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/undo-machine",
+      "live": "https://curioclass.org/tools/undo-machine/",
+      "bundle_bytes": 514231,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 14,
+          "example_selector": [
+            "button[data-p=\"add\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "savings-plan",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/savings-plan",
+      "live": "https://curioclass.org/tools/savings-plan/",
+      "bundle_bytes": 740495,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "poll-workshop",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/poll-workshop",
+      "live": "https://curioclass.org/tools/poll-workshop/",
+      "bundle_bytes": 659986,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "three-pigs-lab",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/three-pigs-lab",
+      "live": "https://curioclass.org/tools/three-pigs-lab/",
+      "bundle_bytes": 1348832,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 2,
+          "example_selector": [
+            ".t-rain"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 4.46 (foreground color: #ffffff, background color: #3a7bb8, font size: 13.5pt (18px), font weight: bold). Exp"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "melt-or-not",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/melt-or-not",
+      "live": "https://curioclass.org/tools/melt-or-not/",
+      "bundle_bytes": 1165793,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "habitat-hunt",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/habitat-hunt",
+      "live": "https://curioclass.org/tools/habitat-hunt/",
+      "bundle_bytes": 1495342,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "color-contrast",
+          "impact": "serious",
+          "nodes": 2,
+          "example_selector": [
+            ".p"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Element has insufficient color contrast of 3.53 (foreground color: #ffffff, background color: #3f9a4a, font size: 11.3pt (15px), font weight: bold). Exp"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "how-animals-see",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/how-animals-see",
+      "live": "https://curioclass.org/tools/how-animals-see/",
+      "bundle_bytes": 917568,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "moon-phase-model",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/moon-phase-model",
+      "live": "https://curioclass.org/tools/moon-phase-model/",
+      "bundle_bytes": 296383,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "elements-inspector",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/elements-inspector",
+      "live": "https://curioclass.org/tools/elements-inspector/",
+      "bundle_bytes": 792738,
+      "plan_md": false,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 120,
+          "example_selector": [
+            "#el-cell-1"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "motion-graph-match",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/motion-graph-match",
+      "live": "https://curioclass.org/tools/motion-graph-match/",
+      "bundle_bytes": 492532,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "aria-required-attr",
+          "impact": "critical",
+          "nodes": 3,
+          "example_selector": [
+            "g[transform=\"translate(46,140)\"] > g:nth-child(7) > .gfoc[aria-valuemax=\"12\"][aria-valuemin=\"0\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Required ARIA attribute not present: aria-valuenow"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "collision-lab",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/collision-lab",
+      "live": "https://curioclass.org/tools/collision-lab/",
+      "bundle_bytes": 758168,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "field-lines",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/field-lines",
+      "live": "https://curioclass.org/tools/field-lines/",
+      "bundle_bytes": 1028344,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [
+        {
+          "rule": "label-content-name-mismatch",
+          "impact": "serious",
+          "nodes": 3,
+          "example_selector": [
+            "g[transform=\"translate(173.7,354.5)\"]"
+          ],
+          "message_excerpt": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+        }
+      ],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": true
+    },
+    {
+      "id": "me-on-the-map",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/me-on-the-map",
+      "live": "https://curioclass.org/tools/me-on-the-map/",
+      "bundle_bytes": 1231324,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "resource-detective",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/resource-detective",
+      "live": "https://curioclass.org/tools/resource-detective/",
+      "bundle_bytes": 1543506,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "state-quest",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/state-quest",
+      "live": "https://curioclass.org/tools/state-quest/",
+      "bundle_bytes": 126997,
+      "plan_md": false,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "nations-of-north-america",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/nations-of-north-america",
+      "live": "https://curioclass.org/tools/nations-of-north-america/",
+      "bundle_bytes": 1180913,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    },
+    {
+      "id": "concert-ticket-market",
+      "source": "https://github.com/LochLogic/curioclass/tree/2df4784efc5afb3054b9dc375c20a68522cc0a4a/tools/concert-ticket-market",
+      "live": "https://curioclass.org/tools/concert-ticket-market/",
+      "bundle_bytes": 183694,
+      "plan_md": true,
+      "page_errors": [],
+      "http_requests": [],
+      "desktop_document_width": 1366,
+      "phone_document_width": 390,
+      "axe_flags": [],
+      "role": null,
+      "status": "beta",
+      "repeat_rules_identical": null
+    }
+  ],
+  "kindergarten_science_records": [
+    {
+      "unit": 1,
+      "pages": 3,
+      "columns_besides_name": 55,
+      "html_end_labels": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "pdf_page_one_end_labels": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "unit": 2,
+      "pages": 2,
+      "columns_besides_name": 77,
+      "html_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "pdf_page_one_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "unit": 3,
+      "pages": 2,
+      "columns_besides_name": 80,
+      "html_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "pdf_page_one_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "unit": 4,
+      "pages": 2,
+      "columns_besides_name": 114,
+      "html_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "pdf_page_one_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "unit": 5,
+      "pages": 2,
+      "columns_besides_name": 102,
+      "html_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        15,
+        9,
+        10,
+        11,
+        12,
+        16,
+        16,
+        13,
+        14
+      ],
+      "pdf_page_one_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "unit": 6,
+      "pages": 3,
+      "columns_besides_name": 49,
+      "html_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "pdf_page_one_end_labels": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  ]
+}

@@ -171,7 +171,7 @@ Day 29, week 15, respond day 30 (week 15). It is unit 2's end-of-unit assessment
 teacher's spot; MU:Cr1.1.3b kept card scored after; MU:Pr4.3.3a look-for on the group's reading; MU:Re8.1.3a written
 card on two unseen readings: one loudness and one speed difference), and samples unit 1 on the same written card
 (MU:Re7.2.3a, MU:Re9.1.3a) as a growth mark, with the second reading as its recording, so the card holds two
-excerpts under a minute each. The group reading follows day 26's showing as the discipline's own evidence, with the
+excerpts of about 30 seconds each. The group reading follows day 26's showing as the discipline's own evidence, with the
 check's own look-fors. Because it is the unit's own assessment, its unit 2 items are that unit's evidence, not a repeat; the earlier
 unit is sampled only by the one written card, as the frame says.
 
@@ -291,12 +291,12 @@ evidence).
 
 ### Unit 11. Well-crafted
 
-Days 159 to 174, weeks 16 to 23. Tate's Lowak Shoppala' and Liliʻuokalani's "Aloha ʻOe" (both by listening) and "Skip to
+Days 159 to 174, weeks 16 to 23. Tate's Lowak Shoppala' (Scene 4, "Clans", only) and Liliʻuokalani's "Aloha ʻOe" (both by listening) and "Skip to
 My Lou" as the sung two-chord model: a motif developed by repeating, changing and extending, a melody with I and V
 chord symbols written by whole and half beats, and a revision log with a reason for each change. Order as unit 3.
 Assessments: the year 5 year-end check (day 175) with the frame's finished-piece look-fors; the score and log handed
 in on day 174 (scored with the check). Candidate (the composer's page confirms concert music with no ceremonial
-song): kept, no day cost, before day 159.
+song): answered; scenes 2 and 8 are a stomp dance and scene 7 a hymn, so only "Clans" is heard.
 
 ### Year 5 year-end check
 

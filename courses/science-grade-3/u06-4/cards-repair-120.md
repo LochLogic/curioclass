@@ -59,7 +59,7 @@ Y. “It is usually warm in spring, so every spring day is warm.” Fix the last
 
 ## Marsh practice for the teacher
 
-Read the marsh prompt from the key. Everyone signals each count at the same time. Scan cost against limit, then flowers against goal. Check the merit and certainty signals separately. Only the folder lines are written.
+Read the marsh prompt from the key. Each child writes alone on scrap paper: cost against limit, flowers against goal, merit yes or no, and one thing the card does not show. Read every jot on the walk.
 
 ## At the exit only
 

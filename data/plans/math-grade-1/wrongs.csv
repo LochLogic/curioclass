@@ -1533,3 +1533,122 @@ sC-X149-strategy,22,15+7,22,D,Adds.
 sC-X149-count,1006,1006,1006,X,Puts the 6 after 100.
 sC-X149-count,16,16,16,x,Drops the hundred.
 sC-X150-length,10,9+1,10,x,Counts the end line as one more unit.
+s08-P151-hook,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P151-big,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P151-a,8,8,8,A,Repeats the starting number on the first new count.
+s08-P151-b,6,6,6,,One removal short. Touch each piece as it leaves.
+s08-P151-c,One square,,,E,Treats a ten as one single square.
+s08-P151-f1,6,6,6,A,Says the starting number again for the first new dot.
+s08-P151-f2,7,7,7,A,Says the starting number again for the first new dot.
+s08-P151-f3,9,9,9,A,Says the starting number again for the first new dot.
+s08-P151-f4,7,7,7,A,Says the starting number again for the first new dot.
+s08-P151-f5,8,8,8,A,Says the starting number again for the first new dot.
+s08-P151-f6,7,7,7,A,Says the starting number again for the first new dot.
+s08-P151-f7,9,9,9,A,Says the starting number again for the first new dot.
+s08-P151-f8,9,9,9,A,Says the starting number again for the first new dot.
+s08-P151-model,6,6,6,A,Counts five again on the first new piece.
+s08-P152-a,5,5,5,A,Repeats the starting number on the first new count.
+s08-P152-b,5,5,5,,One removal short. Touch each piece as it leaves.
+s08-P152-c,5,5,5,C,Draws the final total as the change.
+s08-P152-put,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P152-m1,Different whole,,,,Match the total to the starting amount before checking both parts.
+s08-P152-m2,Different whole,,,,Match the total to the starting amount before checking both parts.
+s08-P152-m3,Different whole,,,,Match the total to the starting amount before checking both parts.
+s08-P152-m4,Different whole,,,,Match the total to the starting amount before checking both parts.
+s08-P152-m5,Different whole,,,,Match the total to the starting amount before checking both parts.
+s08-P152-retry,8,8,8,A,Repeats six on the first touch.
+s08-P153-a,5,5,5,A,Repeats the starting number on the first new count.
+s08-P153-b,5,5,5,,One removal short. Touch each piece as it leaves.
+s08-P153-c,One square,,,E,Treats a ten as one single square.
+s08-P153-t1,15,15,15,B,Uses the full last group again after moving part or all of it.
+s08-P153-t2,14,14,14,B,Uses the full last group again after moving part or all of it.
+s08-P153-t3,6,6,6,B,Uses the full last group again after moving part or all of it.
+s08-P153-t4,15,15,15,B,Uses the full last group again after moving part or all of it.
+s08-P153-t5,13,13,13,B,Uses the full last group again after moving part or all of it.
+s08-P153-t6,17,17,17,B,Uses the full last group again after moving part or all of it.
+s08-P153-t7,5,5,5,B,Uses the full last group again after moving part or all of it.
+s08-P153-t8,7,7,7,B,Uses the full last group again after moving part or all of it.
+s08-P153-move,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P153-contrast,14,14,14,B,Counts the moved one twice.
+s08-P154-a,6,6,6,A,Repeats the starting number on the first new count.
+s08-P154-b,5,5,5,,One removal short. Touch each piece as it leaves.
+s08-P154-c,12,12,12,C,Copies the ending quantity.
+s08-P154-s1,12,12,12,A,Counts eight again on the first added tile.
+s08-P154-s2,17,17,17,,Adds the removed beads.
+s08-P154-s3,11,11,11,C,Copies the ending quantity.
+s08-P154-s4,7,7,7,C,Copies the ending quantity.
+s08-P154-s5,14,14,14,,Adds the change to the end again.
+s08-P154-s6,4,4,4,,Takes away again instead of restoring the five.
+s08-P154-retry,15,15,15,B,Uses all five after moving two.
+s08-P154-what,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P155-a,7,7,7,A,Repeats the starting number on the first new count.
+s08-P155-b,5,5,5,,One removal short. Touch each piece as it leaves.
+s08-P155-c,One square,,,E,Treats a ten as one single square.
+s08-P155-all,11,11,11,A,Counts eight again on the first blue tile.
+s08-P155-red,9,9,9,A,Counts three as the first new tile.
+s08-P155-blue,5,5,5,A,Counts nine as the first new tile.
+s08-P155-split,Five splits,,,,Check whether one color may be absent.
+s08-P155-repair,8,8,8,C,Uses the end in place of the change.
+s08-P155-follow,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P155-find,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P155-model,5,5,5,A,Counts eight as the first new count.
+s08-P156-a,8,8,8,A,Repeats the starting number on the first new count.
+s08-P156-b,2,2,2,,One removal short. Touch each piece as it leaves.
+s08-P156-c,"50, 51",,,,Returns to the start of the same decade.
+s08-P156-m1,19,19,19,D,Combines both rows.
+s08-P156-m2,14,14,14,D,Counts both rows together.
+s08-P156-m3,1,1,1,,Removes the extra length from the shorter bar.
+s08-P156-m4,15,15,15,,Extends the longer bar instead of removing the extra length.
+s08-P156-extra,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P156-model,17,17,17,D,Counts both rows together.
+s08-P157-a,5,5,5,A,Repeats the starting number on the first new count.
+s08-P157-b,3,3,3,,One removal short. Touch each piece as it leaves.
+s08-P157-c,13,13,13,D,Counts both lines together.
+s08-P157-n1,96,96,96,,Repeats the given start.
+s08-P157-n2,99,99,99,,Repeats the given start.
+s08-P157-n3,109,109,109,,Repeats the given start.
+s08-P157-n4,119,119,119,,Repeats the given start.
+s08-P157-A,7,7,7,E,Counts each joined stick as one square.
+s08-P157-B,8,8,8,E,Counts each joined stick as one square.
+s08-P157-C,13,13,13,E,Counts each joined stick as one square.
+s08-P157-D,12,12,12,E,Counts each joined stick as one square.
+s08-P157-r1,Skips a number,,,,Restart one number before the gap.
+s08-P157-r2,Skips a number,,,,Restart one number before the gap.
+s08-P157-r3,Skips a number,,,,Restart one number before the gap.
+s08-P157-r4,Skips a number,,,,Restart one number before the gap.
+s08-P157-r5,Skips a number,,,,Restart one number before the gap.
+s08-P157-loose,8,8,8,E,Counts two bundles as two single squares.
+s08-P157-model,3,3,3,E,Counts sticks as single squares.
+s08-P158-a,6,6,6,A,Repeats the starting number on the first new count.
+s08-P158-b,3,3,3,,One removal short. Touch each piece as it leaves.
+s08-P158-c,10,10,10,E,Counts eight sticks as eight singles.
+s08-P158-model,215,215,215,F,Copies the two counts side by side.
+s08-P158-s1,7,7,7,E,Counts each stick as one single square.
+s08-P158-s2,16,16,16,E,Counts each stick as one single square.
+s08-P158-s3,4,4,4,E,Counts each stick as one single square.
+s08-P158-s4,13,13,13,E,Counts each stick as one single square.
+s08-P158-repair,7,7,7,E,Counts each of five sticks as just one square.
+s08-P158-same,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P159-a,6,6,6,A,Repeats the starting number on the first new count.
+s08-P159-b,9,9,9,,One removal short. Touch each piece as it leaves.
+s08-P159-c,One square,,,E,Treats a ten as one single square.
+s08-P159-start,31 to 39,,,,Include zero ones.
+s08-P159-less,30 to 34,,,,Four is not fewer than four.
+s08-P159-more,32 and 33,,,,The old upper limit no longer applies.
+s08-P159-why,No mark,,,,No response to this prompt. Offer the picture again without choosing for the child.
+s08-P159-repair,314,314,314,F,Copies the original counts in sequence.
+s08-P159-launch,43,43,43,G,Keeps a possibility after checking only tens.
+s08-P160-a,6,6,6,A,Repeats the starting number on the first new count.
+s08-P160-b,6,6,6,,One removal short. Touch each piece as it leaves.
+s08-P160-c,1,1,1,E,Draws just one single square.
+s08-P160-n26,2 tens only,,,G,Stops after one place.
+s08-P160-n84,8 tens only,,,G,Stops after one place.
+s08-P160-test,Yes,,,G,Only tests tens.
+s08-P160-clues,Only tens,,,G,A tens clue alone leaves the ones open.
+s08-P160-strip,Skipped number,,,,Trace each step forward from 41.
+s08-P160-u1,9,9,9,,Check by restoring the whole.
+s08-P160-u2,6,6,6,,Check by restoring the whole.
+s08-P160-u3,5,5,5,,Check by restoring the whole.
+s08-P160-u4,5,5,5,,Check by restoring the whole.
+s08-P160-squares,11,11,11,E,Counts three sticks as three singles.
+s08-P156-mat1-return,19,19,19,D,Combines both bars.
