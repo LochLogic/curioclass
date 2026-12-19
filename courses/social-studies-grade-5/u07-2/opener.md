@@ -1,0 +1,24 @@
+---
+piece: opener
+course: social-studies-grade-5
+unit: 7.2
+version: draft
+credit: Curio Class original, CC BY 4.0.
+---
+# Section 7.2 | Law, force and resistance
+
+Separate Congress's law from the president's argument. Authorization gives legal permission. Consent requires freely given agreement. For A order the law, ruling and implementation, which means putting a decision into action. For J compare signatures with protests. The federal government failed to enforce the Court's jurisdiction ruling. Van Buren ordered the 1838 roundup.
+
+Reuse the May decision on 102. Differentiate a demand from the Massachusetts legislature's later action. Keep resource and June evidence sealed.
+
+On 103 name forced removal, deaths in camps and on journeys, and disruption of families. Some Cherokee enslavers forced enslaved Black people west. Cherokee Freedmen and their descendants have citizenship rights in the Cherokee Nation. Never attribute enslavement to all Cherokee people. For K follow one nation label at a time across the Mississippi. For C use a separate present civic record. Some Seminole people remained in Florida. Cherokee people rebuilt government in the west.
+
+For D distinguish positions within groups. For R label an interest and a circumstance separately. For L explain a harmful view without endorsing force. For S evaluate access and purpose instead of dismissing older evidence.
+
+Supply law and event strips, the earlier May card, dated arrows, civic sheet, appeals and logs. The maps show general displacement only. Read the rows aloud if a map is inaccessible.
+
+## Before class
+
+Set out pencils and individual folders. Prepare each day's named readings, separate X sheet and private key parts. Use the adult readings only at their designated checks. Say which cases are invented. Use the printed evidence if links are unavailable. Offer large print, described labels, a scribe and a quiet pause with a private check-in. Use a brief non-graphic rendering for the same goal. No role play, personal disclosures or speaking for a community.
+
+For source-sourcing tag maker, date, audience and purpose. Pairs work simultaneously, 45 seconds each way. Anyone may pass or exchange papers silently. One child works with an adult. Collect every paper. Return written cues privately. During a ten-minute repair model and guide one contrast for five minutes, then use a fresh detail for five. Teach all above one third missing that idea. Otherwise meet a small group while others annotate independently.

@@ -9,6 +9,8 @@ credit: ours
 
 Use separate groups of tens and ones. A ten-stick represents ten equal singles. Review ten ones and further ones with every single visible. Open and restore a marked strip before using the grouped drawing. Use **equation** for a number sentence with an equals sign. Read each side as an amount and point to the same quantity. A paper chart connects moving one cell to adding one and moving down one row to adding ten. Build the chart move with pieces first.
 
+The errors, in plain words. A marked strip is one piece worth ten; counting it as one (32 + 4 read as 9) is error D. Adding a tens amount as ones (41 + 30 read as 44) is error C. Adding singles whose ones stay below ten leaves the tens as they were; adding whole tens leaves the ones as they were. An equals sign joins two equal amounts, so 21 + 14 = 31 = 35 is error E; write 21 + 10 = 31, then 31 + 4 = 35.
+
 In Like-unit pairs, sort tens with tens and ones with ones. Record separate true equalities next to the pieces. On the movement cards, one child tries while the other checks. Retry one move and switch in all fifteen pairs. Remove the shared towers on the fluency day and keep personal sketches.
 
 For C, put whole strips on the mat beside the unchanged singles. For D, match each cell of a marked strip to a single. For E, restore separate true equations. Rebuild bundles with the readiness group on day 97. Keep exit tickets folded until their time.

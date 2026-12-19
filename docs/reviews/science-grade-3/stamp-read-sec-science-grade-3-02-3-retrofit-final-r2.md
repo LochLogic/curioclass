@@ -1,0 +1,25 @@
+STATUS: PASS
+Line: section science-grade-3 2.3
+
+Read in full: the section plan docs/courses/science-grade-3/u02-3.md and all 16 pieces in courses/science-grade-3/u02-3/ (car-statement-sheet, cards-car-case, cards-check-34-35, cards-day30-statement, cards-day31-records, cards-exits-29-33, cards-interaction-day29, cards-repair-36, cards-repair-stations, checklist-slips, consensus-chart, interaction-record, lid-record, opener, record-check-34-36, records-day31). I judged them against s02.md, the days.csv rows for days 29 to 36, items.csv, wrongs.csv, errors.csv and handbacks.csv, the scope-and-sequence course-check row, frame.md row "Course-level check 1", and ENGINES.md. The plan's day blocks 29 to 33 run their engines: day 29 investigation (apply), day 30 writing, days 31 and 32 check, day 33 respond. Every block adds up to 45 minutes and matches the days.csv check_min. Each Show: line has a teacher move behind it. The I3 floors are met (day 29: 20 min; day 30: 21 of 45 min, 47% against 40%; day 33: 12 min against 11). Copies of the exit items in field 3 match items.csv word for word. Their teacher notes are left out on purpose. The piece facts are right: like ends repel, steel is pulled by either end, brass and foil are not pulled, and the comb pull weakens with the gap. The token sums on every card check out. Days 34 to 36 are course check 1 (stretch C), so no section plan covers them. Their layers above are the scope-and-sequence course-check row and days.csv, and they agree. Verdict as found: no FIRM in the plan or pieces.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/science-grade-3/u02-3.md:92-94 | SOFT | mechanical | The day 30 Together bullet's `Show: mark the page` is followed by a blank line and an unindented paragraph, so the move text falls outside the list item when rendered. | Join it into the bullet: "- **5 min. Together: critique the statement.** Show: mark the page. Everyone marks s02-P30-2 before talk. ..." |
+| docs/courses/science-grade-3/u02-3.md:8 | SOFT | other | The Header field repeats the title and nothing else. | Leave it, or add the section's one-line purpose. |
+| courses/science-grade-3/u02-3/cards-check-34-35.md:4, cards-repair-36.md:4, record-check-34-36.md:4 | SOFT | other | These course check 1 pieces carry `unit: 2.3`. They serve stretch C days 34 to 36 (only the record sheet also says `stretch: C`). | Add `stretch: C` to the two card pieces, as on the record sheet. |
+| docs/courses/science-grade-3/u02-3.md:62 | SOFT | other | "10 minutes of pollination by the rotating six" reads as a talk round. The day 29 block runs it as three pairs at the flowers. | Write "three pairs at the flowers". |
+
+Counts: 0 FIRM, 4 SOFT.
+Items whose printed task or key changed: none (in the plan and pieces).
+Data fixes for the lead: none from the plan and pieces (see the days report for c1-E35e).
+For the layer above: none.
+For the layers below: d035: c1-E35e "Use your question" leaves the board 2 (magnet) question unasked, against the days.csv note "a testable question for each interaction type". Fixed in d035, see the days report. d036: the Return of feedback and Exit ticket parts overran their minutes. Fixed in d036.
+Checked / not checked:
+- Checked: the plan in full; every piece; the field 3 exit copies against items.csv; the arithmetic of every day block 29 to 33; the token and limit sums on cards; the force facts.
+- Checked: the plan and pieces against the course-check row for days 34 to 36.
+- Not checked: keys of s02-E1 to E6 one by one (none looked wrong); days 29 to 33 as days (passed earlier, read as context only).
+The read found 0 FIRM. Fixed and re-checked: none.
+Checks after fixes: clean (dayshape report --plans: 0 off engine; no lesson.py FAIL in u02-3).
+
+<!-- read-hashes {"section:science-grade-3:2.3": {"courses/science-grade-3/u02-3/car-statement-sheet.md": "bfb3eb18450272de", "courses/science-grade-3/u02-3/cards-car-case.md": "7c259bad492eb040", "courses/science-grade-3/u02-3/cards-check-34-35.md": "073075dd7438de37", "courses/science-grade-3/u02-3/cards-day30-statement.md": "48d9fd039e134b3e", "courses/science-grade-3/u02-3/cards-day31-records.md": "d3131c018d68a831", "courses/science-grade-3/u02-3/cards-exits-29-33.md": "2d7323b81cb5d03c", "courses/science-grade-3/u02-3/cards-interaction-day29.md": "3c72c8e80dbd8189", "courses/science-grade-3/u02-3/cards-repair-36.md": "c2f8c4d02c0c0433", "courses/science-grade-3/u02-3/cards-repair-stations.md": "bcc447686b078478", "courses/science-grade-3/u02-3/checklist-slips.md": "ca765291ebd512e9", "courses/science-grade-3/u02-3/consensus-chart.md": "79787125dabb6c07", "courses/science-grade-3/u02-3/interaction-record.md": "6b0003e12f2939b4", "courses/science-grade-3/u02-3/lid-record.md": "4d91b1334d743af4", "courses/science-grade-3/u02-3/opener.md": "596a732e44c38440", "courses/science-grade-3/u02-3/record-check-34-36.md": "9be666ba933e0847", "courses/science-grade-3/u02-3/records-day31.md": "cb0ce4f7800096bf", "docs/courses/science-grade-3/u02-3.md": "7f2d1ed2fbebe4f3"}} -->

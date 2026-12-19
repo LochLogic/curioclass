@@ -2,7 +2,7 @@
 piece: story
 course: math-grade-1
 unit: 6.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Exit ticket key
@@ -13,34 +13,32 @@ Teacher copy. Use shown, shown with help, or not yet seen. Keep papers private.
 
 How long is this rectangle in units this size?
 
-**Answer.** 6 units. Six equal lengths touch and span the rectangle. Use the stated single length. Mark both ends and the joints.
+**Answer.** 6 units. Six singles touch end to end, each joint marked. The teacher points to one single. The stock holds eight singles, one double piece and one piece longer than the rectangle.
 
-- 5 equal units with gaps. Error C. Counts open spaces as covered.
-- 7 overlapping units. Error D. Counts some length twice.
-- 5 units using four singles and a double. Error E. Counts unequal pieces as the same length.
+- 5. Error E. Counts four singles and the double as five units.
+- 7. Error D. Lays singles over each other.
 
 ## s06-X116
 
 How would you fix one row that measures the strip the wrong way?
 
-**Answer.** 5 equal units touching across the whole span. Accept fixing one faulty row: close gaps and add one, remove overlap and one excess piece, or swap the double for two singles.
+**Answer.** Any one faulty row redrawn as five singles touching, 5 units. Rows, top to bottom: four singles with spaces; five singles touching; three singles and a double; six singles overlapping. Accept closing the spaces and adding one, taking away the overlaps and the extra one, or trading the double for two singles.
 
-- Four units, gaps left open. Error C. Accepts gapped measurement.
-- Six units, overlaps left in. Error D. Accepts overlapped measurement.
-- Four single units including the double. Error E. Combines sizes into one count.
+- 4. Error E. Keeps the double and counts four pieces.
+- 6. Error D. Keeps the overlaps and counts six pieces.
 
 ## s06-X117a
 
-What count goes on the small-piece row?
+How many small units long is this rectangle?
 
-**Answer.** 8 small units. Trace each small piece once.
+**Answer.** 8 small units.
 
-- 9 after pointing to one unit twice. Error G. Counts a unit twice.
+- 9. Error G. Counts one unit twice.
 
 ## s06-X117b
 
-How can the second row measure that very same length?
+How can four big units measure the very same length?
 
-**Answer.** 4 large units cover the same span as 8 small units. Mark one large piece matching two small pieces, or show the same pairing across the row. Exploratory evidence.
+**Answer.** Each big unit covers two small units, and the ends stay the same, so four big units make the same length as eight small units. Exploratory, descriptive only. Accept a mark showing one big unit over two small ones, or the same pairing along the row, with a spoken or drawn reason.
 
-- Counts three large pieces and two small pieces as five large units. Error E. Mixes sizes in a count.
+- Three big and two small called five units. Error E. Mixes unit sizes in one count.

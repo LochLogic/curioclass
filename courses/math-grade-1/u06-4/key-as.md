@@ -2,137 +2,138 @@
 piece: story
 course: math-grade-1
 unit: 6.4
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Story record key
 
-Teacher copy. Use shown, shown with help, or not yet seen. Date later help and retain the first paper.
+Teacher copy. Use shown, shown with help, or not yet seen. Date later help and keep the first paper. Each story needs a picture whose quantities match the story and an equation with the unknown shown; a related solution equation counts with its link shown.
 
 ## s06-AS1
 
-Rin hangs the paper lanterns from this strip. How many lanterns are on the board now?
+Nine paper birds are on a board. Six more are added. How many are there now?
 
-**Answer.** 13 + 3 = 16. Link both starting rails and the separate arrival.
+**Answer.** 9 + 6 = □, 15. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 3 on the final board. Error I. Uses the arrival as the ending.
+- 6. Error I. Takes the six added as the total.
 
 ## s06-AS2
 
-Rin added paper umbrellas to the board. How many did she add?
+Eight paper stars are on a board. Some more are added. Now there are thirteen. How many were added?
 
-**Answer.** 5 + ? = 18; 13 arrive. Link both pictured boards; mark the missing arrival.
+**Answer.** 8 + □ = 13, 5. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 18 added. Error I. Uses the ending as the change.
+- 13. Error I. Puts thirteen in the change place.
 
 ## s06-AS3
 
-Rin added the leaves on this slip. How many leaves were on the board first?
+Some paper leaves are on a board. Four are added. Now there are thirteen. How many were there first?
 
-**Answer.** ? + 2 = 17; 15 first. Mark the two arrivals within seventeen. Descriptive.
+**Answer.** □ + 4 = 13, 9 (13 − 4 = 9). Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown. Descriptive evidence only.
 
-- 17 at the start. Error I. Uses the ending as the start.
+- 13 drawn as the start. Error I. Draws the ending amount first.
 
 ## s06-AS4
 
-Rin takes seven counters from a tray of eighteen. How many stay?
+Eighteen counters are on a tray. Seven are taken away. How many are left?
 
-**Answer.** 18 − 7 = 11. Show eighteen on the tray and distinguish the removed seven from the remaining group.
+**Answer.** 18 − 7 = □, 11. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 7 stay. Error I. Uses the departure as the ending.
+- 7. Error I. Takes the seven taken away as the group left.
 
 ## s06-AS5
 
-Rin took counters from these pockets. How many did she take?
+Fourteen counters are on a tray. Some are taken away. Nine are left. How many were taken away?
 
-**Answer.** 15 − ? = 2; 13 leave. Link all three pockets before and the two still present.
+**Answer.** 14 − □ = 9, 5. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 2 taken. Error I. Uses the ending as the departure.
+- 9. Error I. Takes the nine left as the group taken.
 
 ## s06-AS6
 
-Rin took these circles off the board. How many were there first?
+Some paper circles are on a tray. Six are taken away. Eight are left. How many were there first?
 
-**Answer.** ? − 3 = 17; 20 first. Join the three removed and seventeen remaining to reconstruct the start. Descriptive.
+**Answer.** □ − 6 = 8, 14 (8 + 6 = 14). Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown. Descriptive evidence only.
 
-- 17 first. Error I. Uses the end as the start.
+- 8 drawn as the start. Error I. Draws the eight left as the start.
 
 ## s06-AS7
 
-How many cards are on Rin's tray?
+A tray holds six triangle cards and seven circle cards. How many cards are on the tray?
 
-**Answer.** 1 + 16 = 17. Mark the triangle and both circle packets as parts of one whole.
+**Answer.** 6 + 7 = □, 13. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 16 altogether. Error J. Treats one part as the whole.
+- 7. Error J. Takes one part as the whole.
 
 ## s06-AS8
 
-Rin's other cards are triangles. How many triangles are there?
+Seventeen cards are on a tray. Nine are circles. The rest are triangles. How many are triangles?
 
-**Answer.** 2 + ? = 12; 10 triangles. The two circles belong within the twelve, not beside them.
+**Answer.** 9 + □ = 17, 8. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 12 triangles and 2 circles. Error J. Treats the whole as a separate part.
+- 17 triangles drawn beside the nine circles. Error J. Draws the whole as another part.
 
 ## s06-AS9a
 
-How could Rin split these cards between two trays?
+Ten cards go on two trays. A tray may be empty. Show one way.
 
-**Answer.** Any ordered pair of whole numbers totaling 19; for example, 9 + 10. Accept zero on either tray. Use all cards once.
+**Answer.** Any two whole numbers that make 10, one on each tray, such as 2 + 8 = 10. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 19 on both trays. Error J. Uses the whole as each part.
+- 20, ten on each tray. Error J. Puts the whole on each tray.
 
 ## s06-AS9b
 
-What is another split Rin could make?
+Show a different way to put the ten cards on the two trays.
 
-**Answer.** A different ordered pair totaling 19; for example, 2 + 17 after 9 + 10. Accept switching unequal counts between named trays or a zero count. Compare with the first paper.
+**Answer.** A different pair that makes 10, such as 4 + 6 = 10. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown. Asked right after s06-AS9a on its own sheet. Judge against the child's own first way: any other pair, including the same two numbers on swapped trays, is a different way; the same split again is not yet seen, with no letter.
 
-- 19 on one tray and 1 on the other. Error J. Adds a card to the whole instead of repartitioning it.
+- 20, ten on each tray. Error J. Puts the whole on each tray.
+- The same split as the first way. Repeats the first way. Noted without a letter.
 
 ## s06-AS10
 
-How many more cubes are on red than blue?
+The red tray has sixteen cubes. The blue tray has ten. How many more cubes does the red tray have?
 
-**Answer.** 15 + ? = 18; 3 more on red. Derive both totals; mark only the unmatched extra.
+**Answer.** 10 + □ = 16, 6. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 33 because of more. Error H. Uses the keyword to choose addition.
+- 26. Error H. Adds because of the word more.
 
 ## s06-AS11
 
-How many fewer cubes are on green than yellow?
+The green tray has seven cubes. The yellow tray has eleven. How many fewer cubes does the green tray have?
 
-**Answer.** 9 + ? = 16; 7 fewer on green. Match bars; mark the extra on the larger tray.
+**Answer.** 7 + □ = 11, 4. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 16 as the difference. Error J. Uses the larger whole as the extra.
+- 18, eleven drawn as an extra part beside seven. Error J. Draws the larger whole as a part.
 
 ## s06-AS12
 
-Orange has this many more cubes than purple. How many are on orange?
+The purple tray has six cubes. The orange tray has four more. How many cubes are on the orange tray?
 
-**Answer.** 9 + 4 = 13 on orange. Combine two pairs as four and extend the purple bar.
+**Answer.** 6 + 4 = □, 10. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 4 on orange. Error J. Uses the extra as the entire larger whole.
+- 6. Error J. Copies the purple tray as the answer.
 
 ## s06-AS13
 
-Brown has six fewer cubes than gray. How many are on gray?
+The brown tray has seven cubes. That is five fewer than the gray tray. How many cubes are on the gray tray?
 
-**Answer.** ? − 6 = 13; 19 on gray. Mark six beyond the brown bar. Descriptive.
+**Answer.** □ − 5 = 7, 12 (7 + 5 = 12). Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown. Descriptive evidence only.
 
-- 7 from 13 − 6 because of fewer. Error H. Chooses subtraction from a keyword.
+- 2. Error H. Subtracts because of the word fewer.
 
 ## s06-AS14
 
-White has this many fewer cubes than pink. How many are on white?
+The pink tray has sixteen cubes. The white tray has three fewer. How many cubes are on the white tray?
 
-**Answer.** 11 − 4 = 7 on white. Join the difference pieces as four; mark that span at the end of the longer bar.
+**Answer.** 16 − 3 = □, 13. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown.
 
-- 4 on white. Error J. Uses the difference as the smaller whole.
+- 3. Error J. Takes the difference as the white tray.
 
 ## s06-AS15
 
-Black has one more cube than tan. How many are on tan?
+The black tray has nineteen cubes. That is four more than the tan tray. How many cubes are on the tan tray?
 
-**Answer.** ? + 1 = 12; 11 on tan. Match bars and mark the given extra of one on the larger bar. Descriptive.
+**Answer.** □ + 4 = 19, 15. Invented for practice. Read aloud; the child answers alone on the story record sheet, drawing in the picture box and writing in the equation box. Accept a related solution equation with its link shown. Descriptive evidence only.
 
-- 13 from more. Error H. Chooses addition from a keyword.
+- 23. Error H. Adds because of the word more.

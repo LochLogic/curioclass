@@ -1,0 +1,836 @@
+# Read-stamp reads, everything else, go-live order. From scripts/stamp.py queue, 2026-12-01. Runs after queue.txt.
+prog english-language-arts K
+scope english-language-arts-kindergarten
+unit english-language-arts-kindergarten 1
+unit english-language-arts-kindergarten 2
+unit english-language-arts-kindergarten 3
+unit english-language-arts-kindergarten 4
+days english-language-arts-kindergarten 1-5
+days english-language-arts-kindergarten 6-8
+days english-language-arts-kindergarten 9-13
+days english-language-arts-kindergarten 14-14
+days english-language-arts-kindergarten 15-19
+days english-language-arts-kindergarten 20-24
+days english-language-arts-kindergarten 25-25
+days english-language-arts-kindergarten 26-30
+days english-language-arts-kindergarten 31-34
+days english-language-arts-kindergarten 35-38
+days english-language-arts-kindergarten 39-42
+days english-language-arts-kindergarten 43-46
+days english-language-arts-kindergarten 47-48
+days english-language-arts-kindergarten 49-53
+days english-language-arts-kindergarten 54-58
+days english-language-arts-kindergarten 59-63
+days english-language-arts-kindergarten 64-64
+days english-language-arts-kindergarten 65-69
+days english-language-arts-kindergarten 70-73
+days english-language-arts-kindergarten 74-78
+days english-language-arts-kindergarten 79-79
+days english-language-arts-kindergarten 80-84
+days english-language-arts-kindergarten 85-88
+days english-language-arts-kindergarten 89-93
+days english-language-arts-kindergarten 94-94
+days english-language-arts-kindergarten 95-99
+days english-language-arts-kindergarten 100-101
+days english-language-arts-kindergarten 102-106
+days english-language-arts-kindergarten 107-110
+days english-language-arts-kindergarten 111-114
+days english-language-arts-kindergarten 115-118
+days english-language-arts-kindergarten 119-123
+days english-language-arts-kindergarten 124-124
+days english-language-arts-kindergarten 125-128
+days english-language-arts-kindergarten 129-132
+days english-language-arts-kindergarten 133-136
+days english-language-arts-kindergarten 137-139
+days english-language-arts-kindergarten 140-144
+days english-language-arts-kindergarten 145-145
+days english-language-arts-kindergarten 146-150
+days english-language-arts-kindergarten 151-151
+days english-language-arts-kindergarten 152-156
+days english-language-arts-kindergarten 157-160
+prog social-studies K
+scope social-studies-kindergarten
+unit social-studies-kindergarten 1
+unit social-studies-kindergarten 2
+unit social-studies-kindergarten 3
+unit social-studies-kindergarten 4
+unit social-studies-kindergarten 5
+unit social-studies-kindergarten 6
+days social-studies-kindergarten 1-2
+days social-studies-kindergarten 3-5
+days social-studies-kindergarten 6-10
+days social-studies-kindergarten 11-12
+days social-studies-kindergarten 13-14
+days social-studies-kindergarten 15-16
+days social-studies-kindergarten 17-19
+days social-studies-kindergarten 20-21
+days social-studies-kindergarten 22-23
+days social-studies-kindergarten 24-26
+days social-studies-kindergarten 27-31
+days social-studies-kindergarten 32-33
+days social-studies-kindergarten 34-36
+days social-studies-kindergarten 37-40
+days social-studies-kindergarten 41-44
+days social-studies-kindergarten 45-47
+days social-studies-kindergarten 48-51
+days social-studies-kindergarten 52-53
+days social-studies-kindergarten 54-56
+days social-studies-kindergarten 57-61
+days social-studies-kindergarten 62-64
+prog english-language-arts 1
+scope english-language-arts-grade-1
+unit english-language-arts-grade-1 1
+unit english-language-arts-grade-1 2
+unit english-language-arts-grade-1 3
+unit english-language-arts-grade-1 4
+days english-language-arts-grade-1 1-4
+days english-language-arts-grade-1 5-9
+days english-language-arts-grade-1 10-14
+days english-language-arts-grade-1 15-19
+days english-language-arts-grade-1 20-20
+days english-language-arts-grade-1 21-24
+days english-language-arts-grade-1 25-27
+days english-language-arts-grade-1 28-32
+days english-language-arts-grade-1 33-33
+days english-language-arts-grade-1 34-38
+days english-language-arts-grade-1 39-42
+days english-language-arts-grade-1 43-46
+days english-language-arts-grade-1 47-49
+days english-language-arts-grade-1 50-54
+days english-language-arts-grade-1 55-55
+days english-language-arts-grade-1 56-59
+days english-language-arts-grade-1 60-62
+days english-language-arts-grade-1 63-67
+days english-language-arts-grade-1 68-71
+days english-language-arts-grade-1 72-76
+days english-language-arts-grade-1 77-78
+days english-language-arts-grade-1 79-83
+days english-language-arts-grade-1 84-86
+days english-language-arts-grade-1 87-89
+days english-language-arts-grade-1 90-94
+days english-language-arts-grade-1 95-99
+days english-language-arts-grade-1 100-104
+days english-language-arts-grade-1 105-105
+days english-language-arts-grade-1 106-107
+days english-language-arts-grade-1 108-111
+days english-language-arts-grade-1 112-115
+days english-language-arts-grade-1 116-119
+days english-language-arts-grade-1 120-124
+days english-language-arts-grade-1 125-129
+days english-language-arts-grade-1 130-130
+days english-language-arts-grade-1 131-135
+days english-language-arts-grade-1 136-140
+days english-language-arts-grade-1 141-144
+days english-language-arts-grade-1 145-147
+days english-language-arts-grade-1 148-152
+days english-language-arts-grade-1 153-157
+days english-language-arts-grade-1 158-160
+prog social-studies 1
+scope social-studies-grade-1
+unit social-studies-grade-1 1
+unit social-studies-grade-1 2
+unit social-studies-grade-1 3
+unit social-studies-grade-1 4
+unit social-studies-grade-1 5
+unit social-studies-grade-1 6
+unit social-studies-grade-1 7
+unit social-studies-grade-1 8
+days social-studies-grade-1 1-2
+days social-studies-grade-1 3-5
+days social-studies-grade-1 6-10
+days social-studies-grade-1 11-13
+days social-studies-grade-1 14-18
+days social-studies-grade-1 19-19
+days social-studies-grade-1 20-21
+days social-studies-grade-1 22-26
+days social-studies-grade-1 27-31
+days social-studies-grade-1 32-34
+days social-studies-grade-1 35-37
+days social-studies-grade-1 38-42
+days social-studies-grade-1 43-43
+days social-studies-grade-1 44-47
+days social-studies-grade-1 48-51
+days social-studies-grade-1 52-55
+days social-studies-grade-1 56-58
+days social-studies-grade-1 59-61
+days social-studies-grade-1 62-65
+days social-studies-grade-1 66-68
+days social-studies-grade-1 69-71
+days social-studies-grade-1 72-74
+days social-studies-grade-1 75-77
+days social-studies-grade-1 78-80
+days social-studies-grade-1 81-84
+days social-studies-grade-1 85-87
+days social-studies-grade-1 88-90
+days social-studies-grade-1 91-95
+days social-studies-grade-1 96-96
+prog english-language-arts 2
+scope english-language-arts-grade-2
+unit english-language-arts-grade-2 1
+unit english-language-arts-grade-2 2
+unit english-language-arts-grade-2 3
+unit english-language-arts-grade-2 4
+days english-language-arts-grade-2 1-5
+days english-language-arts-grade-2 6-6
+days english-language-arts-grade-2 7-11
+days english-language-arts-grade-2 12-12
+days english-language-arts-grade-2 13-15
+days english-language-arts-grade-2 16-20
+days english-language-arts-grade-2 21-25
+days english-language-arts-grade-2 26-26
+days english-language-arts-grade-2 27-31
+days english-language-arts-grade-2 32-32
+days english-language-arts-grade-2 33-37
+days english-language-arts-grade-2 38-42
+days english-language-arts-grade-2 43-45
+days english-language-arts-grade-2 46-49
+days english-language-arts-grade-2 50-53
+days english-language-arts-grade-2 54-58
+days english-language-arts-grade-2 59-63
+days english-language-arts-grade-2 64-68
+days english-language-arts-grade-2 69-73
+days english-language-arts-grade-2 74-77
+days english-language-arts-grade-2 78-81
+days english-language-arts-grade-2 82-84
+days english-language-arts-grade-2 85-87
+days english-language-arts-grade-2 88-91
+days english-language-arts-grade-2 92-95
+days english-language-arts-grade-2 96-98
+days english-language-arts-grade-2 99-101
+days english-language-arts-grade-2 102-103
+days english-language-arts-grade-2 104-108
+days english-language-arts-grade-2 109-112
+days english-language-arts-grade-2 113-116
+days english-language-arts-grade-2 117-118
+days english-language-arts-grade-2 119-122
+days english-language-arts-grade-2 123-125
+days english-language-arts-grade-2 126-128
+days english-language-arts-grade-2 129-131
+days english-language-arts-grade-2 132-136
+days english-language-arts-grade-2 137-137
+days english-language-arts-grade-2 138-142
+days english-language-arts-grade-2 143-146
+days english-language-arts-grade-2 147-149
+days english-language-arts-grade-2 150-152
+days english-language-arts-grade-2 153-157
+days english-language-arts-grade-2 158-160
+prog social-studies 2
+scope social-studies-grade-2
+unit social-studies-grade-2 1
+unit social-studies-grade-2 2
+unit social-studies-grade-2 3
+unit social-studies-grade-2 4
+unit social-studies-grade-2 5
+unit social-studies-grade-2 6
+unit social-studies-grade-2 7
+days social-studies-grade-2 1-5
+days social-studies-grade-2 6-8
+days social-studies-grade-2 9-12
+days social-studies-grade-2 13-16
+days social-studies-grade-2 17-20
+days social-studies-grade-2 21-23
+days social-studies-grade-2 24-25
+days social-studies-grade-2 26-29
+days social-studies-grade-2 30-33
+days social-studies-grade-2 34-36
+days social-studies-grade-2 37-41
+days social-studies-grade-2 42-46
+days social-studies-grade-2 47-47
+days social-studies-grade-2 48-51
+days social-studies-grade-2 52-56
+days social-studies-grade-2 57-57
+days social-studies-grade-2 58-59
+days social-studies-grade-2 60-62
+days social-studies-grade-2 63-67
+days social-studies-grade-2 68-71
+days social-studies-grade-2 72-75
+days social-studies-grade-2 76-78
+days social-studies-grade-2 79-81
+days social-studies-grade-2 82-84
+days social-studies-grade-2 85-87
+days social-studies-grade-2 88-90
+days social-studies-grade-2 91-95
+days social-studies-grade-2 96-96
+prog english-language-arts 3
+scope english-language-arts-grade-3
+unit english-language-arts-grade-3 1
+unit english-language-arts-grade-3 2
+unit english-language-arts-grade-3 3
+unit english-language-arts-grade-3 4
+days english-language-arts-grade-3 1-4
+days english-language-arts-grade-3 5-9
+days english-language-arts-grade-3 10-13
+days english-language-arts-grade-3 14-18
+days english-language-arts-grade-3 19-19
+days english-language-arts-grade-3 20-24
+days english-language-arts-grade-3 25-25
+days english-language-arts-grade-3 26-29
+days english-language-arts-grade-3 30-34
+days english-language-arts-grade-3 35-39
+days english-language-arts-grade-3 40-42
+days english-language-arts-grade-3 43-47
+days english-language-arts-grade-3 48-51
+days english-language-arts-grade-3 52-53
+days english-language-arts-grade-3 54-56
+days english-language-arts-grade-3 57-61
+days english-language-arts-grade-3 62-66
+days english-language-arts-grade-3 67-71
+days english-language-arts-grade-3 72-72
+days english-language-arts-grade-3 73-77
+days english-language-arts-grade-3 78-80
+days english-language-arts-grade-3 81-85
+days english-language-arts-grade-3 86-86
+days english-language-arts-grade-3 87-90
+days english-language-arts-grade-3 91-93
+days english-language-arts-grade-3 94-97
+days english-language-arts-grade-3 98-100
+days english-language-arts-grade-3 101-104
+days english-language-arts-grade-3 105-107
+days english-language-arts-grade-3 108-112
+days english-language-arts-grade-3 113-113
+days english-language-arts-grade-3 114-118
+days english-language-arts-grade-3 119-119
+days english-language-arts-grade-3 120-124
+days english-language-arts-grade-3 125-125
+days english-language-arts-grade-3 126-127
+days english-language-arts-grade-3 128-132
+days english-language-arts-grade-3 133-136
+days english-language-arts-grade-3 137-141
+days english-language-arts-grade-3 142-145
+days english-language-arts-grade-3 146-149
+days english-language-arts-grade-3 150-152
+days english-language-arts-grade-3 153-157
+days english-language-arts-grade-3 158-160
+prog social-studies 3
+scope social-studies-grade-3
+unit social-studies-grade-3 1
+unit social-studies-grade-3 2
+unit social-studies-grade-3 3
+unit social-studies-grade-3 4
+unit social-studies-grade-3 5
+unit social-studies-grade-3 6
+unit social-studies-grade-3 7
+days social-studies-grade-3 1-2
+days social-studies-grade-3 3-6
+days social-studies-grade-3 7-10
+days social-studies-grade-3 11-15
+days social-studies-grade-3 16-18
+days social-studies-grade-3 19-23
+days social-studies-grade-3 24-24
+days social-studies-grade-3 25-27
+days social-studies-grade-3 28-32
+days social-studies-grade-3 33-37
+days social-studies-grade-3 38-40
+days social-studies-grade-3 41-43
+days social-studies-grade-3 44-48
+days social-studies-grade-3 49-52
+days social-studies-grade-3 53-55
+days social-studies-grade-3 56-60
+days social-studies-grade-3 61-64
+days social-studies-grade-3 65-69
+days social-studies-grade-3 70-71
+days social-studies-grade-3 72-74
+days social-studies-grade-3 75-76
+days social-studies-grade-3 77-81
+days social-studies-grade-3 82-82
+days social-studies-grade-3 83-85
+days social-studies-grade-3 86-89
+days social-studies-grade-3 90-92
+days social-studies-grade-3 93-96
+days social-studies-grade-3 97-99
+days social-studies-grade-3 100-104
+days social-studies-grade-3 105-105
+days social-studies-grade-3 106-110
+days social-studies-grade-3 111-112
+days social-studies-grade-3 113-116
+days social-studies-grade-3 117-121
+days social-studies-grade-3 122-124
+days social-studies-grade-3 125-127
+days social-studies-grade-3 128-129
+days social-studies-grade-3 130-132
+days social-studies-grade-3 133-137
+days social-studies-grade-3 138-140
+days social-studies-grade-3 141-145
+days social-studies-grade-3 146-148
+days social-studies-grade-3 149-152
+days social-studies-grade-3 153-157
+days social-studies-grade-3 158-160
+prog math K
+scope math-kindergarten
+unit math-kindergarten 1
+unit math-kindergarten 2
+unit math-kindergarten 3
+unit math-kindergarten 4
+unit math-kindergarten 5
+unit math-kindergarten 6
+unit math-kindergarten 7
+unit math-kindergarten 8
+prog math 1
+scope math-grade-1
+unit math-grade-1 1
+unit math-grade-1 2
+unit math-grade-1 3
+unit math-grade-1 4
+unit math-grade-1 5
+unit math-grade-1 6
+unit math-grade-1 7
+unit math-grade-1 8
+scope health-grades-k-to-2
+prog math 2
+scope math-grade-2
+unit math-grade-2 1
+unit math-grade-2 2
+unit math-grade-2 3
+unit math-grade-2 4
+unit math-grade-2 5
+unit math-grade-2 6
+unit math-grade-2 7
+unit math-grade-2 8
+unit math-grade-2 9
+scope physical-education-grades-k-to-2
+scope health-grades-3-to-5
+prog math 3
+scope math-grade-3
+unit math-grade-3 1
+unit math-grade-3 2
+unit math-grade-3 3
+unit math-grade-3 4
+unit math-grade-3 5
+unit math-grade-3 6
+unit math-grade-3 7
+unit math-grade-3 8
+scope physical-education-grades-3-to-5
+prog english-language-arts 4
+scope english-language-arts-grade-4
+unit english-language-arts-grade-4 1
+unit english-language-arts-grade-4 2
+unit english-language-arts-grade-4 3
+unit english-language-arts-grade-4 4
+prog math 4
+scope math-grade-4
+unit math-grade-4 1
+unit math-grade-4 2
+unit math-grade-4 3
+unit math-grade-4 4
+unit math-grade-4 5
+unit math-grade-4 6
+unit math-grade-4 7
+unit math-grade-4 8
+unit math-grade-4 9
+prog science 4
+scope science-grade-4
+unit science-grade-4 1
+unit science-grade-4 2
+unit science-grade-4 3
+unit science-grade-4 4
+unit science-grade-4 5
+unit science-grade-4 6
+prog social-studies 4
+scope social-studies-grade-4
+unit social-studies-grade-4 1
+unit social-studies-grade-4 2
+unit social-studies-grade-4 3
+unit social-studies-grade-4 4
+unit social-studies-grade-4 5
+unit social-studies-grade-4 6
+unit social-studies-grade-4 7
+prog english-language-arts 5
+scope english-language-arts-grade-5
+unit english-language-arts-grade-5 1
+unit english-language-arts-grade-5 2
+unit english-language-arts-grade-5 3
+unit english-language-arts-grade-5 4
+prog math 5
+scope math-grade-5
+unit math-grade-5 1
+unit math-grade-5 2
+unit math-grade-5 3
+unit math-grade-5 4
+unit math-grade-5 5
+unit math-grade-5 6
+unit math-grade-5 7
+unit math-grade-5 8
+unit math-grade-5 9
+unit math-grade-5 10
+prog science 5
+scope science-grade-5
+unit science-grade-5 1
+unit science-grade-5 2
+unit science-grade-5 3
+unit science-grade-5 4
+unit science-grade-5 5
+unit science-grade-5 6
+prog social-studies 5
+scope social-studies-grade-5
+unit social-studies-grade-5 1
+unit social-studies-grade-5 2
+unit social-studies-grade-5 3
+unit social-studies-grade-5 4
+unit social-studies-grade-5 5
+unit social-studies-grade-5 6
+unit social-studies-grade-5 7
+unit social-studies-grade-5 8
+unit social-studies-grade-5 9
+unit social-studies-grade-5 10
+prog english-language-arts 6
+scope english-language-arts-grade-6
+unit english-language-arts-grade-6 1
+unit english-language-arts-grade-6 2
+unit english-language-arts-grade-6 3
+unit english-language-arts-grade-6 4
+unit english-language-arts-grade-6 5
+unit english-language-arts-grade-6 6
+scope health-grades-6-to-8
+prog math 6
+scope math-grade-6
+unit math-grade-6 1
+unit math-grade-6 2
+unit math-grade-6 3
+unit math-grade-6 4
+unit math-grade-6 5
+unit math-grade-6 6
+unit math-grade-6 7
+unit math-grade-6 8
+scope physical-education-grades-6-to-8
+prog science 6
+scope science-grade-6
+unit science-grade-6 1
+unit science-grade-6 2
+unit science-grade-6 3
+unit science-grade-6 4
+unit science-grade-6 5
+unit science-grade-6 6
+prog social-studies 6
+scope world-geography-and-ancient-civilizations-i
+unit world-geography-and-ancient-civilizations-i 1
+unit world-geography-and-ancient-civilizations-i 2
+unit world-geography-and-ancient-civilizations-i 3
+unit world-geography-and-ancient-civilizations-i 4
+unit world-geography-and-ancient-civilizations-i 5
+unit world-geography-and-ancient-civilizations-i 6
+unit world-geography-and-ancient-civilizations-i 7
+unit world-geography-and-ancient-civilizations-i 8
+unit world-geography-and-ancient-civilizations-i 9
+unit world-geography-and-ancient-civilizations-i 10
+unit world-geography-and-ancient-civilizations-i 11
+prog english-language-arts 7
+scope english-language-arts-grade-7
+unit english-language-arts-grade-7 1
+unit english-language-arts-grade-7 2
+unit english-language-arts-grade-7 3
+unit english-language-arts-grade-7 4
+unit english-language-arts-grade-7 5
+unit english-language-arts-grade-7 6
+prog math 7
+scope math-grade-7
+unit math-grade-7 1
+unit math-grade-7 2
+unit math-grade-7 3
+unit math-grade-7 4
+unit math-grade-7 5
+unit math-grade-7 6
+unit math-grade-7 7
+unit math-grade-7 8
+prog science 7
+scope science-grade-7
+unit science-grade-7 1
+unit science-grade-7 2
+unit science-grade-7 3
+unit science-grade-7 4
+unit science-grade-7 5
+unit science-grade-7 6
+prog social-studies 7
+scope world-geography-and-ancient-civilizations-ii
+unit world-geography-and-ancient-civilizations-ii 1
+unit world-geography-and-ancient-civilizations-ii 2
+unit world-geography-and-ancient-civilizations-ii 3
+unit world-geography-and-ancient-civilizations-ii 4
+unit world-geography-and-ancient-civilizations-ii 5
+unit world-geography-and-ancient-civilizations-ii 6
+unit world-geography-and-ancient-civilizations-ii 7
+unit world-geography-and-ancient-civilizations-ii 8
+unit world-geography-and-ancient-civilizations-ii 9
+unit world-geography-and-ancient-civilizations-ii 10
+unit world-geography-and-ancient-civilizations-ii 11
+unit world-geography-and-ancient-civilizations-ii 12
+prog social-studies 8
+scope civics-government-and-civic-life
+unit civics-government-and-civic-life 1
+unit civics-government-and-civic-life 2
+unit civics-government-and-civic-life 3
+unit civics-government-and-civic-life 4
+unit civics-government-and-civic-life 5
+unit civics-government-and-civic-life 6
+unit civics-government-and-civic-life 7
+unit civics-government-and-civic-life 8
+unit civics-government-and-civic-life 9
+unit civics-government-and-civic-life 10
+prog english-language-arts 8
+scope english-language-arts-grade-8
+unit english-language-arts-grade-8 1
+unit english-language-arts-grade-8 2
+unit english-language-arts-grade-8 3
+unit english-language-arts-grade-8 4
+unit english-language-arts-grade-8 5
+prog math 8
+scope math-grade-8
+unit math-grade-8 1
+unit math-grade-8 2
+unit math-grade-8 3
+unit math-grade-8 4
+unit math-grade-8 5
+unit math-grade-8 6
+unit math-grade-8 7
+unit math-grade-8 8
+prog science 8
+scope science-grade-8
+unit science-grade-8 1
+unit science-grade-8 2
+unit science-grade-8 3
+unit science-grade-8 4
+unit science-grade-8 5
+unit science-grade-8 6
+prog math 9
+scope algebra-i
+unit algebra-i 1
+unit algebra-i 2
+unit algebra-i 3
+unit algebra-i 4
+unit algebra-i 5
+unit algebra-i 6
+unit algebra-i 7
+prog science 9
+scope biology
+unit biology 1
+unit biology 2
+unit biology 3
+unit biology 4
+unit biology 5
+unit biology 6
+unit biology 7
+unit biology 8
+unit biology 9
+unit biology 10
+prog english-language-arts 9
+scope english-language-arts-grade-9
+unit english-language-arts-grade-9 1
+unit english-language-arts-grade-9 2
+unit english-language-arts-grade-9 3
+unit english-language-arts-grade-9 4
+unit english-language-arts-grade-9 5
+unit english-language-arts-grade-9 6
+unit english-language-arts-grade-9 7
+unit english-language-arts-grade-9 8
+scope health-grades-9-to-12
+scope physical-education-grades-9-to-12
+prog social-studies 9
+scope world-history-i
+unit world-history-i 1
+unit world-history-i 2
+unit world-history-i 3
+unit world-history-i 4
+unit world-history-i 5
+unit world-history-i 6
+unit world-history-i 7
+unit world-history-i 8
+unit world-history-i 9
+unit world-history-i 10
+prog science 10
+scope chemistry
+unit chemistry 1
+unit chemistry 2
+unit chemistry 3
+unit chemistry 4
+unit chemistry 5
+unit chemistry 6
+unit chemistry 7
+unit chemistry 8
+unit chemistry 9
+unit chemistry 10
+unit chemistry 11
+prog english-language-arts 10
+scope english-language-arts-grade-10
+unit english-language-arts-grade-10 1
+unit english-language-arts-grade-10 2
+unit english-language-arts-grade-10 3
+unit english-language-arts-grade-10 4
+unit english-language-arts-grade-10 5
+unit english-language-arts-grade-10 6
+unit english-language-arts-grade-10 7
+prog math 10
+scope geometry
+unit geometry 1
+unit geometry 2
+unit geometry 3
+unit geometry 4
+unit geometry 5
+unit geometry 6
+unit geometry 7
+unit geometry 8
+prog social-studies 10
+scope world-history-ii
+unit world-history-ii 1
+unit world-history-ii 2
+unit world-history-ii 3
+unit world-history-ii 4
+unit world-history-ii 5
+unit world-history-ii 6
+unit world-history-ii 7
+unit world-history-ii 8
+unit world-history-ii 9
+unit world-history-ii 10
+unit world-history-ii 11
+prog math 11
+scope algebra-ii
+unit algebra-ii 1
+unit algebra-ii 2
+unit algebra-ii 3
+unit algebra-ii 4
+unit algebra-ii 5
+unit algebra-ii 6
+unit algebra-ii 7
+prog english-language-arts 11
+scope english-language-arts-grade-11
+unit english-language-arts-grade-11 1
+unit english-language-arts-grade-11 2
+unit english-language-arts-grade-11 3
+unit english-language-arts-grade-11 4
+unit english-language-arts-grade-11 5
+unit english-language-arts-grade-11 6
+unit english-language-arts-grade-11 7
+unit english-language-arts-grade-11 8
+unit english-language-arts-grade-11 9
+prog science 11
+scope physics
+unit physics 1
+unit physics 2
+unit physics 3
+unit physics 4
+unit physics 5
+unit physics 6
+unit physics 7
+unit physics 8
+unit physics 9
+unit physics 10
+prog social-studies 11
+scope us-history-i
+unit us-history-i 1
+unit us-history-i 2
+unit us-history-i 3
+unit us-history-i 4
+unit us-history-i 5
+unit us-history-i 6
+unit us-history-i 7
+unit us-history-i 8
+unit us-history-i 9
+prog social-studies 12
+scope economics
+unit economics 1
+unit economics 2
+unit economics 3
+unit economics 4
+unit economics 5
+unit economics 6
+unit economics 7
+unit economics 8
+unit economics 9
+prog english-language-arts 12
+scope english-language-arts-grade-12
+unit english-language-arts-grade-12 1
+unit english-language-arts-grade-12 2
+unit english-language-arts-grade-12 3
+unit english-language-arts-grade-12 4
+unit english-language-arts-grade-12 5
+unit english-language-arts-grade-12 6
+unit english-language-arts-grade-12 7
+unit english-language-arts-grade-12 8
+scope us-government-and-politics
+unit us-government-and-politics 1
+unit us-government-and-politics 2
+unit us-government-and-politics 3
+unit us-government-and-politics 4
+unit us-government-and-politics 5
+unit us-government-and-politics 6
+unit us-government-and-politics 7
+unit us-government-and-politics 8
+unit us-government-and-politics 9
+scope us-history-ii
+unit us-history-ii 1
+unit us-history-ii 2
+unit us-history-ii 3
+unit us-history-ii 4
+unit us-history-ii 5
+unit us-history-ii 6
+unit us-history-ii 7
+unit us-history-ii 8
+unit us-history-ii 9
+unit us-history-ii 10
+unit us-history-ii 11
+unit us-history-ii 12
+scope computer-science-kindergarten
+scope library-and-research-skills-kindergarten
+scope computer-science-grade-1
+scope library-and-research-skills-grade-1
+scope computer-science-grade-2
+scope dance-grades-k-to-2
+scope english-language-development-grades-k-to-2
+scope library-and-research-skills-grade-2
+scope media-arts-grades-k-to-2
+scope music-grades-k-to-2
+scope social-and-emotional-learning-grades-k-to-2
+scope theater-grades-k-to-2
+scope visual-arts-grades-k-to-2
+scope computer-science-grade-3
+scope dance-grades-3-to-5
+scope english-language-development-grades-3-to-5
+scope library-and-research-skills-grade-3
+scope media-arts-grades-3-to-5
+scope music-grades-3-to-5
+scope social-and-emotional-learning-grades-3-to-5
+scope theater-grades-3-to-5
+scope visual-arts-grades-3-to-5
+scope computer-science-grade-4
+scope library-and-research-skills-grade-4
+scope computer-science-grade-5
+scope library-and-research-skills-grade-5
+scope career-exploration-grades-6-to-8
+scope computer-science-grade-6
+scope dance-grades-6-to-8
+scope english-language-development-grades-6-to-8
+scope library-and-research-skills-grades-6-to-8
+scope media-arts-grades-6-to-8
+scope music-grades-6-to-8
+scope social-and-emotional-learning-grades-6-to-8
+scope theater-grades-6-to-8
+scope visual-arts-grades-6-to-8
+scope computer-science-grade-7
+scope computer-science-grade-8
+scope career-pathways-grades-9-to-12
+scope computer-science-grade-9
+scope dance-grades-9-to-12
+scope english-language-development-grades-9-to-12
+scope library-and-research-skills-grades-9-to-12
+scope media-arts-grades-9-to-12
+scope music-grades-9-to-12
+scope social-and-emotional-learning-grades-9-to-12
+scope theater-grades-9-to-12
+scope visual-arts-grades-9-to-12
+scope computer-science-grade-10
+scope computer-science-grade-11
+scope calculus
+scope computer-science-grade-12
+scope earth-and-space-science
+scope environmental-science
+scope precalculus
+scope psychology
+scope statistics
+prog arts-and-music all
+prog career-and-technical-education all
+prog computer-science all
+prog english-language-development all
+prog health-and-pe all
+prog library-and-research-skills all
+prog math 12
+prog science 12
+prog social-and-emotional-learning all
+prog world-languages all

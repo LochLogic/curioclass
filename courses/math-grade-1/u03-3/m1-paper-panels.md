@@ -2,32 +2,15 @@
 piece: blank
 course: math-grade-1
 unit: 3.3
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
-teacher_note: Fold before distributing. Open only after the oral turn. Mark at the seat with the page covered from neighbors. Retain the original observation and date later paper revisions separately.
+teacher_note: Kept folded; opened only after the child's oral turn. The teacher says the six facts again, one at a time, and the child writes each answer in its box. Revised day 55 in a second color; the oral record never changes.
 ---
-# M1 folded answer panels
+# M1 paper panels
 
-<p style="font-size:18pt;margin:4px 0">0 + 2. How many?</p>
-
-<div style="height: 1.3em; border: 1px solid black"></div>
-
-<p style="font-size:18pt;margin:4px 0">0 + 4. How many?</p>
-
-<div style="height: 1.3em; border: 1px solid black"></div>
-
-<p style="font-size:18pt;margin:4px 0">1 + 6. How many?</p>
-
-<div style="height: 1.3em; border: 1px solid black"></div>
-
-<p style="font-size:18pt;margin:4px 0">3 − 2. How many?</p>
-
-<div style="height: 1.3em; border: 1px solid black"></div>
-
-<p style="font-size:18pt;margin:4px 0">5 - 0. How many?</p>
-
-<div style="height: 1.3em; border: 1px solid black"></div>
-
-<p style="font-size:18pt;margin:4px 0">7 - 7. How many?</p>
-
-<div style="height: 1.3em; border: 1px solid black"></div>
+<p style="font-size:22pt;margin:4px 0">1. <span style="display:inline-block;width:4em;height:2.2em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>
+<p style="font-size:22pt;margin:4px 0">2. <span style="display:inline-block;width:4em;height:2.2em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>
+<p style="font-size:22pt;margin:4px 0">3. <span style="display:inline-block;width:4em;height:2.2em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>
+<p style="font-size:22pt;margin:4px 0">4. <span style="display:inline-block;width:4em;height:2.2em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>
+<p style="font-size:22pt;margin:4px 0">5. <span style="display:inline-block;width:4em;height:2.2em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>
+<p style="font-size:22pt;margin:4px 0">6. <span style="display:inline-block;width:4em;height:2.2em;border:2px solid #000;vertical-align:middle;margin:2px"></span></p>

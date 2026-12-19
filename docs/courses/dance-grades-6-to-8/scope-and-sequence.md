@@ -156,7 +156,7 @@ checks".
 
 - **Calendar.** Course days 49 to 62, school days 123 to 155, weeks 25 to 31. The family showing is day 60 (week 30)
   and the written day 61 (week 31).
-- **Arc.** The Green Table (day 49), the Tang figurine's whirl (day 50) and Kaha:wi (day 51) carry cultural meaning
+- **Arc.** The Green Table (day 49), the Tang figurine beside the Sogdian whirl (day 50) and Kaha:wi (day 51) carry cultural meaning
   and the like-me line; the research card (day 52) and the viewpoint dance planned (day 53); then performing in the
   space (day 54) and production elements, with the waltz context card drafted in its last ten minutes from the day 3
   work card after a waltz retrieval warm-up (day 55); the viewpoint dance built (day 56), critiqued with a
@@ -186,7 +186,9 @@ Course day 63 (school day 158, week 32, the finals week), written day; respond d
 
 ### Unit 5. Borrowed shapes and growing bodies
 
-- **Calendar.** Course days 65 to 82, grade 7 school days 3 to 45 (band 163 to 205), weeks 1 to 9.
+- **Calendar.** Course days 65 to 82, grade 7 school days 3 to 45 (band 163 to 205), weeks 1 to 9. Sections 5.1
+  (days 65 to 71, borrowed shapes, accents and alignment) and 5.2 (days 72 to 82, habits, rehearsal goals and the
+  group dance to its showing).
 - **Arc.** The Nicholas Brothers (day 65) and borrowed body designs (day 66), the accent card (day 67) and its drill
   (day 68), qualities compared across styles (day 69); then alignment and weight shifts (day 70) with a copy-and-recall
   drill (day 71), the invented dancer's habits (day 72), Dance Theatre of Harlem's rehearsal goals (day 73) and a
@@ -269,7 +271,7 @@ Course day 127 (grade 7 school day 158, band 318, week 32), written day; respond
 ### Unit 9. Shaping space, layering time
 
 - **Calendar.** Course days 129 to 146, grade 8 school days 3 to 45 (band 323 to 365), weeks 1 to 9.
-- **Arc.** Juice and a second site dance (day 129), sculpting around people, props and the room (day 130), the Rosas
+- **Arc.** Juice (day 129), sculpting around people, props and the room (day 130), the Rosas
   chair section's breath phrasing and unequal phrases (day 131), sabar's layered time (day 132) and the layered-counts
   drill (day 133); texture (day 134), accuracy in copying and recalling (day 135) and its drill (day 136); the invented
   dancer's habits rated (day 137), personal goals and the progress record (day 138) and a site-phrase drill (day 139);
@@ -284,8 +286,8 @@ Course day 127 (grade 7 school day 158, band 318, week 32), written day; respond
   day 145, the written day (Pr5.1.8b; the progress record, Pr5.1.8c). Respond: day 146.
 - **Processes.** Create days 140 to 142; perform every day; respond days 129, 131, 132; connect days 129 (a museum as a
   site) and 132 (sabar's social and family uses).
-- **Candidate.** Kept: a site dance by a living maker from Latin America or Asia beside Juice, inside day 129 (Latin
-  America preferred, since unit 10's candidate is dropped). No day added.
+- **Candidate.** Dropped: a second site dance by a living maker from Latin America or Asia beside Juice; Juice
+  carries day 129. No day added.
 - **Bridge.** Health 6 to 8 unit 26 (grade 8 weeks 18 to 22) comes later, so day 137 gives its own habit words.
 
 ### Unit 10. Making it together
@@ -303,7 +305,7 @@ Course day 127 (grade 7 school day 158, band 318, week 32), written day; respond
 - **Processes.** Create days 148, 150 to 157; perform every day; respond days 147, 149; connect days 147 and 149 (a
   collective's time and place; khon and the Thai royal court).
 - **Candidate.** Dropped: a group-made dance by a Latin American company. The unit's two works already fill its study
-  days and its making days carry the group dance; the region is carried by unit 9's kept candidate instead.
+  days and its making days carry the group dance; Latin America is carried by unit 8's capoeira and tango (grade 7).
 
 ### Year 8 mid-year check
 
@@ -492,8 +494,8 @@ Total: 12 fold-in days, 480 minutes; the band runs 180 of the frame's 192 days (
 | 6 | A source from a Native or African maker | Kept, on the day 84 card set, no day added |
 | 7 | The Dance Notation Bureau's pages checked open and free | Kept, a unit plan task, no day added |
 | 8 | The class list of styles checked for community sources | Kept, before day 116, no day added |
-| 9 | A site dance by a living maker from Asia or Latin America | Kept, inside day 129 (Latin America preferred), no day added |
-| 10 | A group-made dance by a Latin American company | Dropped: unit 10's study days are full and its making days carry the group dance; unit 9's kept candidate carries the region |
+| 9 | A site dance by a living maker from Asia or Latin America | Dropped: none fit; Juice carries day 129 |
+| 10 | A group-made dance by a Latin American company | Dropped: unit 10's study days are full and its making days carry the group dance; Latin America is carried by unit 8's capoeira and tango (grade 7) |
 | 11 | Every class-list dance checked for an open linked page | Kept, a unit plan task, no day added |
 | 12 | The topic list checked for party politics and personal hardship | Kept, before day 180, no day added |
 
