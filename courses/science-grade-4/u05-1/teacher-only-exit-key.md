@@ -14,9 +14,9 @@ Days 77 to 80 and 82 use a half slip and covered student-page Exit box. Match th
 
 ## s05-X81
 
-Add the ocean earthquake belt and interior mountain belt with distinct symbols. Retain supported coastal associations. Interior mountains alone do not establish interior earthquakes.
+Add an ocean earthquake belt and an interior mountain belt with distinct symbols. Interior mountains alone do not establish interior earthquakes.
 
-Both maps change the supplied exclusive model; distinguish mountain from earthquake evidence. Shape: repair a supplied exclusive model from paired maps.
+Both maps change the supplied exclusive model. Distinguish mountain from earthquake evidence. Retaining a supported coastal association is acceptable, but no unprinted coastal evidence is required. Shape: repair a supplied exclusive model from paired maps.
 
 ## s05-X77-observe
 
@@ -68,9 +68,9 @@ Bounded land/seafloor pattern from the cards. Shape: Bounded land/seafloor patte
 
 ## s05-X80-exception
 
-Volcanoes form a chain here, except for one isolated volcano. Blank areas do not prove safety.
+Volcanoes form a chain here, except for one isolated volcano.
 
-Pattern with the off-chain exception retained. Shape: Pattern with the off-chain exception retained.
+Keep the volcano chain and the off-chain volcano in one bounded account. No safety claim is required by this stem. Shape: pattern with its off-chain exception.
 
 ## s05-X82-limit
 

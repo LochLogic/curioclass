@@ -1,0 +1,26 @@
+STATUS: PASS
+Line: section science-grade-5 5.4
+
+Read cold: the section plan docs/courses/science-grade-5/u05-4.md in full, all 27 pieces in courses/science-grade-5/u05-4/ (opener, access-components, consensus-stations, held-exits, held-evidence-96, held-graphs-96.svg, exit-key, assessment.md and its three axes SVGs, polar-locations.svg, assessment-key, repair-packets/-pictures/-key, five retry files, retry-axes.svg and retry-key, handoff.md/-pictures), and the u05-3 water pieces the days lean on. Judged against s05.md, the days.csv/items.csv/wrongs.csv/handbacks.csv/errors.csv/materials.csv rows of days 96-99, ENGINES, DEFAULTS and the science lens. Plan minutes (5/10/6/14/3/7; 5/10/2/16/4/8; 15/8/10/7/5; 5/15/10/5/10) each add to 45 and meet the engine floors. Point arithmetic matches (Q1 10 + Q2a 4 + Q2b 5 + Q2c 5 = 24). Axis tick positions in all five SVG axes re-computed from their scales and are exact. Verdict as found: sound plan; one FIRM (quoted R99 stems and asks did not match items.csv), fixed. PASS after fixes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/science-grade-5/u05-4.md:42-46 | FIRM | other (copy of data) | R99 route lines quote stems and asks that differ from items.csv: systems "ahead of it", air Ask "Explain this interaction using the observations", distribution Ask and stem paraphrased, salt stem "is separate from" and Ask "Explain the archive's salt category using these records", keys paraphrased | Replaced each quoted stem, Ask and Key with the items.csv text word for word (including "Invented record." leads) |
+| courses/science-grade-5/u05-4/repair-packets.md:10 | SOFT | other | The question master embedded repair-pictures.svg, whose captions carry answers (E "70 parent portions / 7 fresh portions"); d099 says the picture stays teacher-only | Replaced the embed with a teacher-only note; the picture file is unchanged |
+| courses/science-grade-5/u05-4/repair-pictures.svg | SOFT | content | Caption G "Low salt / testing evidence" does not match s05-P99-G (dissolved salt test / contamination test cards) | Caption now "G: Dissolved salt test / contamination test" |
+| courses/science-grade-5/u05-4/handoff.md, handoff-pictures.svg | SOFT | other | Orphan teacher master: it carries Name/Date fill-in lines and a picture with answer captions ("Less water remains below the intake"); d099 names it as not to print | Not changed (it says "Teacher reference"; d099 print line forbids it). Lead may delete or mark it "never print" |
+| s05-R99-air stem (items.csv) | SOFT | key | Key says air acts on "living leaves" but the stem says only "hanging leaves" | Data fix below; no change to my files |
+
+Counts: 1 FIRM, 4 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: optional, items.csv s05-R99-air stem: "hanging leaves" to "hanging living leaves" (the key and plan both say living leaves). No other CSV change.
+For the layer above: none
+For the layers below: day faults are in the days report (4 FIRM, fixed).
+Checked / not checked:
+- Checked: plan vs unit plan and days.csv (days, kinds, goals, codes, exits, E95/E96 handbacks, Q1/Q2 points, R99 routes); keys in exit-key, assessment-key, repair-key, retry-key against items.csv and wrongs.csv; no key or right-answer line on any child page (d096-d099 student pages, held-exits, retry slips); Q2 numbers (965.4 + 9.6 = 975, 975 + 25 = 1,000; 687/301/12 = 1,000; 6/2/1 = 9); held-graphs-96 bar lengths against 97/3, 69/30/1, 0.26/0.006; Side 2 design and resource drawings against their keys; day-88 and day-90 leans exist.
+- Not checked: rendered HTML pages; u05-1 record.md and score-record.md contents beyond existence; ledger rows.
+The read found 1 FIRM. Fixed and re-checked:
+1. u05-4.md route lines 42-46 now quote items.csv exactly.
+Checks after fixes: clean (daycheck: 0 FAIL on d096-d099 and plan lines; dayshape triage shows no line naming 5.4)
+
+<!-- read-hashes {"section:science-grade-5:5.4": {"courses/science-grade-5/u05-4/access-components.md": "10bcad6ec8039c9d", "courses/science-grade-5/u05-4/assessment-key.md": "3bddb5c9dcf27cd5", "courses/science-grade-5/u05-4/assessment.md": "e6ce6a016be75148", "courses/science-grade-5/u05-4/consensus-stations.md": "47694a942b98dc63", "courses/science-grade-5/u05-4/exit-key.md": "5c74f7ac8aee4c7a", "courses/science-grade-5/u05-4/handoff.md": "e49398e122b9bff3", "courses/science-grade-5/u05-4/held-evidence-96.md": "06ffbae5cf518838", "courses/science-grade-5/u05-4/held-exits.md": "0969060ee7d878d6", "courses/science-grade-5/u05-4/opener.md": "42084acf33923864", "courses/science-grade-5/u05-4/repair-key.md": "ae71c62095292782", "courses/science-grade-5/u05-4/repair-packets.md": "fb53da91716b8ac1", "courses/science-grade-5/u05-4/retry-access.md": "bccbddca504eb705", "courses/science-grade-5/u05-4/retry-air.md": "871d28fe8d522bd6", "courses/science-grade-5/u05-4/retry-distribution.md": "2b15d142528ea010", "courses/science-grade-5/u05-4/retry-key.md": "9e9824837d383967", "courses/science-grade-5/u05-4/retry-salt.md": "f5230e25fdcc979a", "courses/science-grade-5/u05-4/retry-systems.md": "36957160bad146b7", "docs/courses/science-grade-5/u05-4.md": "3189969a6d58f8cd"}} -->
