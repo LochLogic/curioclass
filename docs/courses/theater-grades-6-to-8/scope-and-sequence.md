@@ -71,6 +71,8 @@ The unit's floor line (chairs and bags to the walls, room for arms out, soft sol
 
 ### Unit 1. Who is this character? (days 1 to 18, weeks 1 to 9, school days 3 to 45)
 
+Sections (split at the first rehearsal, the end of the building project): 1.1 days 1 to 7 (routines, character map, body choices, first rehearsal); 1.2 days 8 to 18 (artist life, traits, critique, revision, showing, checks and respond).
+
 Arc: the hook on Lloyd's store scenes and the year's floor routine (day 1), then the warm-up routine (2), given circumstances on the character map (3), three body choices (4) and an acting method (6), each followed by practice and a first rehearsal (5, 7). The study of an artist's life (8) and of traits (9) feed the second rehearsal's critique (11) and the revision (12); tastes and beliefs (13) come after students have watched and joined in enough scenes to name them. Final observation rounds (14) and a run-through (15) lead to the showing check (16), the written check (17) and respond (18). Why this order: the warm-up and floor routine come first because every later day uses them; the body choice is taught before it is rehearsed, and traits are named before the critique asks for them. Unit 1 is longest (18 days): seven ids, the year's routines and two grade 5 rows retrieved. SL.6.4 is practiced, not owned; ELA grade 6 teaches presentation in unit 3 (weeks 13 to 18), later, so day 2's warm-up card carries the bridge line and nothing marks a presentation.
 
 Assessments: no readiness check (retrieval day 2). End-of-unit assessment: day 16, the showing, marks TH:Pr4.1.6b and TH:Cr3.1.6b (body and voice traits that work) live and collects the character map (TH:Cr1.1.6c), the rehearsal record (TH:Pr4.1.6b) and the rehearsal note (TH:Pr5.1.6a); day 17, the written day, carries TH:Re7.1.6a, TH:Re8.1.6a and TH:Re8.1.6c on the teacher's unseen scene and an unseen artist description, three items, so the first middle school written day holds no more than the later ones (group read of the theater scopes, finding 3). Respond day 18.
@@ -105,6 +107,8 @@ Candidate settled: **kept, no added days.** The problem list's items are checked
 
 ### Unit 5. What does the character want? (days 65 to 82, weeks 1 to 9 of year 7, school days 163 to 205)
 
+Sections (split at the first rehearsal, the end of the building project): 5.1 days 65 to 72 (warm-ups, goals, inner monologue, methods, traits, first rehearsal); 5.2 days 73 to 82 (artists' lives, critique, revision, showing, checks and respond).
+
 Arc: the Proposal hook and a first compared reaction (65), varied warm-ups (66), goals (67), the inner monologue (68), a goal drill (69), two rehearsal methods (70) and traits that fit a goal (71) before the first rehearsal (72). Artists' lives (73) and a trait and goal drill (74) feed the critique (75) and revision (76); taste and beliefs in discussion (77) follow, then final observation rounds (78) and a run-through (79), the showing (80), the written day (81) and respond (82). Why this order: a goal is named before it is played, and traits are fitted to it before rehearsal; comparison of reactions starts on day 65 so the day 81 item has had practice.
 
 Assessments: end-of-unit day 80 (TH:Pr4.1.7b, TH:Cr3.1.7b live; TH:Pr5.1.7a note with the rotating-list marks; TH:Cr1.1.7c map) and day 81 (TH:Re7.1.7a, TH:Re8.1.7a, TH:Re8.1.7c written). Respond day 82.
@@ -138,6 +142,8 @@ Candidate settled: **kept, no added days.** The interview cards are read for fai
 ## Year 8 (grade 8 ids, 24)
 
 ### Unit 9. Tactics (days 129 to 146, weeks 1 to 9 of year 8, school days 323 to 365)
+
+Sections (split at the first rehearsal, the end of the building project): 9.1 days 129 to 136 (tactics, motive, Stanislavski, Spolin, bodily response, first rehearsal); 9.2 days 137 to 146 (criteria, critique, revision, showing, checks and respond).
 
 Arc: The Rivals hook and talk about decisions noticed (129), tactics against an obstacle (130), the motive line (131), Stanislavski's objectives (132), a tactic-switch drill (133), Spolin's games and status (134), the bodily response (135) and the first rehearsal (136). Judging by criteria (137) and a bodily-response drill (138) feed the critique (139) and revision (140); taste and beliefs beside criteria (141), final observation rounds (142) and a run-through (143) lead to the showing (144), the written day (145) and respond (146). SL.8.4 is practiced, not owned; ELA grade 8 teaches presentation in unit 5 (weeks 26 to 32), later, so day 130's warm-up card carries projection and eye focus for the stage.
 

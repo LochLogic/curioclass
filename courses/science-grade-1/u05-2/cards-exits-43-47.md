@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 43 to 45 and 47
 
-Keep each day's pictures sealed separately until its exit. On day 47 the fresh evidence begins with private inspection. Prepare one set of movable choices per child. Use bold outlines, one picture per choice and no answer labels. Read only the spoken text. Each child touches and raises a choice or shows a thumb on the same signal. Give no feedback between items. Scan every response in seating order. Accept pointing or an adapted signal. Only the teacher uses the matching key.
+Keep each day's pictures sealed separately until its exit. On day 47 the fresh cards stay hidden until the exit. Prepare one set of movable choices per child. Use bold outlines, one picture per choice and no answer labels. Read only the spoken text. Each child touches and raises a choice or shows a thumb on the same signal. Give no feedback between items. Scan every response in seating order. Accept pointing or an adapted signal. Only the teacher uses the matching key.
 
 ## Day 43 (item s05-X43a)
 

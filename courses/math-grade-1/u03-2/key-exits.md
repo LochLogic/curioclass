@@ -2,79 +2,82 @@
 piece: story
 course: math-grade-1
 unit: 3.2
-version: draft 1, not ready, not yet taught
+version: draft 2, not ready, not yet taught
 credit: ours
 ---
 # Section 3.2 exit key
 
-Teacher copy. Use shown, shown with help, and not yet seen. Record a letter only when the marks or words show its reasoning.
+Teacher copy; never printed on a child's page. Mark shown, shown with help or not yet seen. Write an error letter only when the marks or the child's words show that reasoning; any other wrong answer gets a short note. Judge a later answer against the child's own earlier marks, so one error is scored once.
 
-## E45
+## E45 (s03-X45)
 
-How many boats were on the mat before Rin put the bunch there?
+Stem: Some cups were on the shelf. Ada put 8 more cups on it. Now there are 10. How many cups were on the shelf at the start? Write the number.
 
-0. The whole tied bunch arrived together and is the only group on the final mat. Record any support. This is descriptive evidence.
+Key: 2 cups; 2 + 8 = 10. Supported and unscored: record any help given.
 
-Shape: Infer a possibly empty first scene from an arrival and finish. Practice lifts a cover to verify a supplied nonempty start. Keep this empty-start boat scene out of teaching.
+Setup: E45. Invented for practice, printed and said. The shelf is under a flap; eight cups are being added; "10 now" is printed.
 
-- **H.** Writes 5 and explicitly carries over the original amount from the seal story.
+- 18, adding both numbers (K).
 
-## E46a
+Shape: Find a missing start from a joining story with the start hidden. Story rounds act missing starts with counters on a frame; no round uses cups, a shelf or 8 joining to make 10.
 
-How many points came from one equal group?
+## E46a (s03-X46a)
 
-3. Set aside the loose bonus dot. The other 6 make two equal groups of 3.
+Stem: Five plus three. Write the number.
 
-Shape: Infer one equal part from a final score and a bonus. Practice starts with the fact showing. Keep this card out of rounds.
+Key: 8.
 
-- **H.** Keeps 4 from the double four after marking one fewer in each group.
+Setup: E46a. Printed 5 + 3 = □, no pieces.
 
-## E46b
+- 7, saying "five, six, seven" from the held five (A).
 
-What subtraction shows the score that is left?
+Shape: Answer one new fact to 10 on paper, no pieces. Routine rotations use the day 40 to 44 decks; no deck card is 5 + 3 or 3 + 5.
 
-5 − 4 = 1. The empty space was never occupied. Four of the five points were crossed out.
+## E46b (s03-X46b)
 
-Shape: Recover the starting score before subtracting. Practice starts with the number on the card. Keep the six-space strip and both kinds of marks out of rounds.
+Stem: Mark one: which helped you with five plus three?
 
-- **G.** Crosses out one of the five first and then crosses out four more, leaving zero.
+Key: Any one routine picture; the teacher reads it beside E46a's answer.
 
-## E47
+Setup: E46b. Three small routine pictures beside E46a: counters check, cover and lift, pattern sort. No error letter: no choice is wrong.
 
-How could you pack these squares so a friend can count them with the sleeve shut?
+Shape: Name one's own route for one fact. Practice never asks a child to mark a routine picture.
 
-Pack the four-square strip and the six loose squares. A closed ten and seven visible squares make 17. Accept any packing preserving all 17.
+## E47 (s03-X47)
 
-Shape: Build a ten across groups and replace it with one closed unit. Practice exchanges an already filled frame. Reserve the two short strips and six loose squares.
+Stem: How many hearts? Show it with one ring around ten, then write the number.
 
-- **B.** Labels the drawing 8 after counting the closed ten as one one.
+Key: One ring around exactly ten hearts, six outside; 16.
 
-## E48
+Setup: E47. Sixteen loose paper hearts, scattered with no rows or grid. A ring round ten and 16 meets; 16 with no ring is shown with help.
 
-The box holds 13 beads. How many are in the pocket?
+- 7, the ring counted as one with the six (B).
 
-1 bead. The ten-strip and two visible singles account for 12.
+Shape: Bundle a printed loose teen and name it. Bundle practice handles real pieces and paper strips; no practice prints a loose teen picture to ring, and no collection is sixteen hearts.
 
-Shape: Account for a ten and visible ones to infer only the still-hidden ones. Practice shows all the loose pieces. Reserve this partly visible thirteen.
+## E48 (s03-X48)
 
-- **B.** Labels the pocket 10 after calling the strip one bead and counting just 3 visible.
+Stem: How many loose ones are under the card? Write the number.
 
-## E49a
+Key: 3.
 
-What number goes in the box for the bundle?
+Setup: E48. One ten-stick and a card hiding some loose ones; "13 in all" is printed and read aloud.
 
-10. The two visible groups have 4 and 3 singles, so 17 minus the 7 loose squares is 10.
+- 13, the whole put for the hidden part (F).
+- 12, the stick counted as one (B).
 
-Shape: Identify the missing ten when the visible singles are in two places. Practice lifts a single cover to check a given part.
+Shape: Write the hidden ones of a teen drawing. Teen builds make a named teen from a tower and visible cubes; only the day 48 model covers ones, and it uses eighteen and sixteen.
 
-- **B.** Writes 1 because there is one closed stick.
+## E49 (s03-X49)
 
-## E49b
+Stem: What number goes in the box? Write it.
 
-17 take away one ten. How many more squares does this answer picture need?
+Key: 10.
 
-4 more. There are 7 singles after taking away the ten, and 3 are already drawn.
+Setup: E49. One ten-stick and seven dots; printed □ + 7 = 17.
 
-Shape: Finish a partly drawn difference. Reserve these two seventeen panels and their missing parts from practice.
+- 1, the stick counted as one (B).
+- 17, the whole written in the box (F).
 
-- **A.** Adds 5 by counting 3 itself as a new step up to 7.
+Shape: Find the missing ten in a pictured teen equation. Teen equation cards have no picture and never seventeen with the ten missing; children build each with towers.
+

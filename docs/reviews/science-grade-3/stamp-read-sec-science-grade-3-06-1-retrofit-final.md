@@ -1,0 +1,36 @@
+STATUS: PASS
+Line: section science-grade-3 6.1
+
+Read cold: the section plan docs/courses/science-grade-3/u06-1.md in full and all 13 pieces in courses/science-grade-3/u06-1/ (opener, cards-exits-98-102, symbol-cards-98, dated-rows-99, season-table-99, key-cards-99, forecast-cards-99, graph-sheet-100, statement-cards-101, product-w-card, exception-cards-102, record, family), against the unit plan s06.md, days.csv rows 98 to 102, items.csv and wrongs.csv rows s06-*98 to *102, the errors.csv stretch 6 rows, ENGINES.md and `dayshape.py shape`. The retrofit plan names the run (d098 to d102, investigation), gives each day a phase, puts part lines in engine order with role words, a `Show:` line with a teacher move before solo work each day, On your own above floor every day (66 of 225 minutes across the run, 29%), and an exit every child answers. As found it held three FIRM faults: one self-contradiction on error letters, one Warm-up on day 102 that cannot run in its 7 minutes, and a day 100 exit of 5 minutes against the unit plan's four-minute rule. All three are fixed in the plan (and the matching days). Pieces are sound; their keys agree with items.csv.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/science-grade-3/u06-1.md:45 | FIRM | other | "No wrong answer here lacks a letter" contradicts line 35 (E102b wrong "(no letter)") and the days' "error x" (wrongs.csv tags s06-X99, X101, X101b, X102b, P99-5, P99-6 wrongs x) | Now: "A wrong answer that fits neither letter is marked x (no letter), such as counting every row as a rainy day (E99a) or "the usual never changes" (E102b)." Rest of line kept |
+| docs/courses/science-grade-3/u06-1.md:128 | FIRM | timing | Day 102 Warm-up 7 min = return 30 papers (about 1 min) + write and scan (about 1.5 min) + a 2-minute error B contrast + the 5-minute weather routine = about 9.5 min | Papers laid on desks before class; write and scan as they write, 2 min; error B gets one pointing move now and the 2-minute example in the On your own small group (already on line 131). 2 + 5 = 7 |
+| docs/courses/science-grade-3/u06-1.md:102-103 | FIRM | timing | Day 100 exit 5 min; unit plan field 5: "Each takes four minutes" | Exit 4 min, Share 6 min (total still 45). Four minutes fits: read aloud 0.5, graph of 3 months 2.5, unfold and X100b 0.5, collect 0.5 |
+| docs/courses/science-grade-3/u06-1.md:86 | SOFT | one-adult | Unclear whether every child or only the forecast group does P99-5 and P99-6, and where ready children's second season comes from | Group named as doing P99-5 with the teacher then P99-6 alone; ready children use another season's dated rows sheet (fixed) |
+| courses/science-grade-3/u06-1/statement-cards-101.md:11 | SOFT | other | Sentence starts lowercase after a period | "...for the second: the record shows it, or it goes beyond the record." (fixed) |
+| docs/courses/science-grade-3/u06-1.md:118 | SOFT | content | Day 101 exit has three parts (X101, X101b, X101c); unit plan field 5 says "two parts at most" | None here (days.csv and items.csv set three); listed for the layer above |
+| docs/courses/science-grade-3/u06-1.md:85 | SOFT | timing | Day 99 Groups: 30 rows read and tallied (about 30 x 12 s = 6 min) plus a cross-team recheck in 9 min is tight | Leave; Shorter or longer can drop the recheck |
+
+Counts: 3 FIRM, 4 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead:
+- days.csv day 98, column exit: "s06-X98: Fenmoor, one warm sunny winter day" does not match items.csv s06-X98 (one cold, rainy day in July) or the plan; change to "s06-X98: Fenmoor, one cold rainy July day, and a winter log with usually".
+- days.csv day 102, column exit: "a 30-day record with 20 odd days" does not match items.csv s06-X102b (24-day record, 15 odd days); change to "s06-X102: a winter record with one warm day, and a 24-day record with 15 odd days".
+For the layer above:
+- s06.md field 5, "Section exit tickets": "one question with two parts at most" vs days.csv day 101 and items s06-X101, X101b, X101c (three parts). Either allow three short parts on day 101 or drop X101c from data (owner call).
+- s06.md field 5, section exit table row 102 (two-day pictograph of spring 6 and summer 2, plus an explanation) disagrees with the goal map row 102, days.csv day 102 and items s06-X102 and X102b (Ridgeway, 15 of 24). Replace the row with the Ridgeway item as written in items.csv.
+- s06.md field 5, "Product-day time" for days 101 and 102 is stale after the engine retrofit (day 101 lists no exit; day 102 lists 15 exception and 12 model minutes). Replace with: day 101 Warm-up 5, weather 5, statement sort 5, W 20, Share 3, exit 4, Clean-up 3; day 102 Warm-up with weather 7, Teach 4, Together 7, W revision and rule 14, Partners 6, exit 4, Clean-up 3.
+- Optional: Lake (W) and Ridge (day 115) both make autumn the hottest season (30 and 32 degrees against summer 24 and 26). Invented and not wrong, but it cuts against children's own log; consider summer as the warmest.
+For the layers below: day faults are in the days report (day 102 Warm-up, day 100 exit, day 99 group wording), all fixed alongside the plan.
+Checked / not checked:
+- Checked: plan fields 1 to 11 against s06.md and days.csv; every `## Day N` block against its day (parts, minutes, Show:, run and phase lines); pieces' keys against items.csv (key cards 9 and 12; forecast order B, C, A; statement sort 1, 2, 4, 7 vs 3, 5, 6, 8 with 7 of 10 windy; exception cards all keep the usual; product W values match s06.md); safety lines against days.csv safety.
+- Not checked: the local station packet and class log pages (not yet made, as line 167 says); the weather-data viewer (spec only); sections 6.2 to 6.4 beyond the day 103 Warm-up hand-off.
+The read found 3 FIRM. Fixed and re-checked:
+1. u06-1.md:45, error letter sentence now names x (no letter).
+2. u06-1.md:128 (and d102.md Warm-up), day 102 Warm-up re-timed to 2 + 5 minutes, error B example moved to the existing small group.
+3. u06-1.md:102-103 (and d100.md), Share 6, exit 4.
+Checks after fixes: clean (dayshape report and --plans name no day 98 to 102; lesson.py check 0 failures on every u06-1 file).
+
+<!-- read-hashes {"section:science-grade-3:6.1": {"courses/science-grade-3/u06-1/cards-exits-98-102.md": "90b257e9c8cd7e29", "courses/science-grade-3/u06-1/dated-rows-99.md": "7185fa5986bcf593", "courses/science-grade-3/u06-1/exception-cards-102.md": "46feca42b773dd23", "courses/science-grade-3/u06-1/family.md": "3495ce47a9df6335", "courses/science-grade-3/u06-1/forecast-cards-99.md": "e9897e9ef9ae98a0", "courses/science-grade-3/u06-1/graph-sheet-100.md": "c02f2dea719d1f68", "courses/science-grade-3/u06-1/key-cards-99.md": "8345cc9d1f52ffc1", "courses/science-grade-3/u06-1/opener.md": "06cb2106e842afd4", "courses/science-grade-3/u06-1/product-w-card.md": "cae559c1c79f1621", "courses/science-grade-3/u06-1/record.md": "7967caa268d0f4ff", "courses/science-grade-3/u06-1/season-table-99.md": "50fd826f62449f73", "courses/science-grade-3/u06-1/statement-cards-101.md": "d8b8be8555246ea0", "courses/science-grade-3/u06-1/symbol-cards-98.md": "c7de946ab39d9467", "docs/courses/science-grade-3/u06-1.md": "1e10a1ab7a964cd5"}} -->

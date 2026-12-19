@@ -12,13 +12,13 @@ Held back, never taught from. Uncover only for the five children sitting now. Ev
 ## Panel N1. The caretaker's delivery log
 
 Two rounds. Each round shows a potted plant with red flowers being watered, a mouse drinking from a dish, a turtle drinking at a tub and a child drinking from a cup, mixed with pictures of sweeping and resting. The water labels are missing. A reduced copy of this log goes in box 1 of each child's needs mat, so each child puts drops on their own.
-**N1a:** "Invented for practice. Here is a caretaker's log of two rounds. Each round shows a potted plant with red flowers being watered, a mouse drinking, a turtle drinking and a child drinking from a cup, mixed with pictures of sweeping and resting. The water labels have fallen off. Put a water drop on every picture where something is taking in water."
+**N1a:** "Invented for practice. This is a caretaker's log of two rounds. The water labels have fallen off. Put a water drop on every picture where something is taking in water."
 **N1b:** "What did all of these need?"
 
 ## Panel N2. The recovery sequence
 
 Three pictures. First: potted plants in closed boxes with a watering can beside them. Second: the same plants unpacked into a sunny window with the same watering can. Watering stays the same. Third: days later, the plants with new green leaves. Cards: the sun in the window; the watering can; the pots.
-**N2a:** "Invented for practice. Three pictures: potted plants in closed boxes with a watering can beside them; the same plants unpacked into a sunny window with the same watering can; days later, the plants with new green leaves. Cards: the sun in the window; the watering can; the pots. Touch what was new for the plants after unpacking."
+**N2a:** "Invented for practice. These plants were in closed boxes, then unpacked into a sunny window. The watering stayed the same. Cards: the sun in the window; the watering can; the pots. Touch what was new for the plants after unpacking."
 **N2b:** "What new thing did the plants in the window get that helps them?"
 
 ## Yes and no cards

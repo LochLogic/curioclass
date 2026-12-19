@@ -19,7 +19,7 @@ In a comparison neither group moves. The difference counts members of the larger
 
 E: show one valid link per pair and ring just the marks with no partner. H: one move per new count, after the known smaller amount.
 
-Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Synthesis and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
+Use the correct example first, then the folded-paper puppet's invented error. Return feedback privately. Record one rotating group of six at 45 seconds each in Partners and collect paper marks from everyone. A child may pass in public talk. Read every stem aloud and offer large dark outlines or a scribe who makes only the marks the child directs. Mark evidence as shown, shown with help, or not yet seen.
 
 ## Supplies
 

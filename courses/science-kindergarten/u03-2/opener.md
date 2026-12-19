@@ -37,7 +37,7 @@ On days 27 and 28 one adult observes six groups of five while others draw the fa
 
 ## Safety
 
-Balls are large and soft, too big to mouth. The teacher alone cuts card and tapes the lanes. The door in the room problem is shown by the teacher only, with children back. Children keep faces back, stay outside the lane when the teacher rolls, and retrieve a ball only when it has stopped. The pretend walking strip is tape only.
+Balls are large and soft, too big to mouth. The teacher alone cuts card and tapes the lanes. The door in the room problem is shown by the teacher only, with children back; the chair is pushed empty by the teacher, and no one sits on it. Children keep faces back, stay outside the lane when the teacher rolls, and retrieve a ball only when it has stopped. The pretend walking strip is tape only.
 
 ## Supplies
 

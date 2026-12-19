@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 7.4
 version: draft 1, not yet taught
 credit: ours
-teacher_note: Use as the student page Exit box. Read the stems and picture labels aloud. Before class set aside key-exits.md for the teacher. Give after collecting the independent copy. The count uses both complete joined pieces.
+teacher_note: Held. Not printed or used on day 145; the day uses only the copy and clock slips. Kept on file with its items.csv row (s07-X145b).
 ---
 # Exit box 145
 

@@ -11,19 +11,19 @@ Teacher copy. Read each exact stem from its learner piece. Use shown, shown with
 
 ## E27
 
-Pair the square with one triangle. Which have no partner?
+Which triangles are left without a partner?
 
 **Answer.** 12 triangles marked after one valid pair.
 
-One square and thirteen triangles are unpaired. Any one triangle may be paired with the square.
+One square and thirteen triangles are printed unpaired. Any one triangle may be paired with the square; the child marks the twelve others, for example by linking the square to one triangle and ringing the rest.
 
-Shape: Find and mark every unmatched object on an unpaired picture.
+Shape: Independently find and mark unmatched marks on an unpaired print.
 
 - **E.** All 13 triangles ringed. Counts the larger group instead of the extra.
 
 ## E28
 
-What drawing shows how many more brushes?
+How can labeled rows show how many more brushes?
 
 **Answer.** 9 more brushes; 2 matched pairs and 9 extra brushes.
 
@@ -99,12 +99,12 @@ Shape: Recognize a static comparison in the same label bank.
 
 What fact tells the triangle difference?
 
-**Answer.** 8 extras; 12 + 8 = 20 or 20 - 12 = 8, or equivalent.
+**Answer.** 3 extra triangles; 7 + 3 = 10 or 10 - 7 = 3, or equivalent.
 
-The static game card has twenty triangles and twelve circles. Accept either operation linked to the marked extras.
+The static game picture has ten triangles and seven circles. The child marks the extras and places the fact by them. Accept either operation linked to the three marked extras.
 
-Shape: Generate a related fact from the extra in a static game picture.
+Shape: From a static game picture, mark the extra and generate its fact.
 
-- **E.** 20 extras. Marks all triangles.
+- **E.** 10 extras. Marks all the triangles.
 
-- **H.** 9 extras. Includes twelve as a new step.
+- **H.** 4 extras. Counts seven as a new step.
