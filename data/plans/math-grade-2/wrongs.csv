@@ -715,3 +715,26 @@ s01-W18a,10,3+8-1,10,A,Counts the held 8 as the first advance.
 s01-W18b,10,10,10,J,Gives the 10 taken away as what is left.
 s01-W19a,14,6+9-1,14,A,Counts the held 9 as the first advance.
 s01-W19b,6,6,6,J,Gives the 6 taken away as what is left.
+s02-W20a,12,12,12,x,One short. Check whether the child counted the starting number.
+s02-W20b,19,19,19,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-P20-hook,63,63,63,D,Combines both counts instead of matching them.
+s02-P20-all,15,15,15,D,Uses the opposite operation for the marked relationship. Check the picture.
+s02-P20-gap,21,21,21,D,Uses the opposite operation for the marked relationship. Check the picture.
+s02-P20-down,39,39,39,D,Uses the opposite operation for the marked relationship. Check the picture.
+s02-W21a,10,10,10,x,One short. Check whether the child counted the starting number.
+s02-W21b,16,16,16,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-W22a,13,13,13,x,One short. Check whether the child counted the starting number.
+s02-W22b,21,21,21,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-W23a,15,15,15,x,One short. Check whether the child counted the starting number.
+s02-W23b,17,17,17,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-W24a,12,12,12,x,One short. Check whether the child counted the starting number.
+s02-W24b,20,20,20,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-W25a,17,17,17,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-W25b,15,15,15,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-W26a,17,17,17,x,One short. Check whether the child counted the starting number.
+s02-W26b,17,17,17,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-P26-change,Only the answer,,,H,Omits the change in the ones and the exchange.
+s02-W27a,17,17,17,x,One short. Check whether the child counted the starting number.
+s02-W27b,26,26,26,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
+s02-W28a,10,10,10,x,One short. Check whether the child counted the starting number.
+s02-W28b,15,15,15,x,Adds instead of subtracting on a bare fact. Check the sign before inferring a story error.
