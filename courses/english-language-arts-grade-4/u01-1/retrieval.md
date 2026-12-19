@@ -20,7 +20,7 @@ Response: ________________________________________
 
 ## Day 2
 
-Use the separate paw picture and The drawing shows a paw mark on a page. Locate words that support it..
+Use the separate paw picture and The drawing shows a paw mark on a page. Locate words that support it.
 
 ## Day 3
 
