@@ -1,0 +1,31 @@
+STATUS: PASS
+Line: section math-grade-1 8.1
+
+Read cold: docs/courses/math-grade-1/u08-1.md in full, all 14 pieces in courses/math-grade-1/u08-1/ (opener, both keys, double frame, three card decks, three exit slips, feedback slip, record, family note), against s08.md, the days.csv rows 151-153, the items, wrongs and ledger rows, DEFAULTS.md, ENGINES.md, UNIT-PLAN.md and the math lens. The plan agrees with the unit plan and data on days, kinds, codes, exits, minutes (60 each, parts add up), tools, materials, safety and the error repairs (A on 152, B on 154, matching day 154's file). Every number on the pieces checks: fact-card dots counted by script (all 8 right), the ten related cards all true, strategy cards and both key files agree with items.csv. Three small faults of the page contradicting itself or the layer above were found and fixed in place. Verdict after fixes: PASS.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/math-grade-1/u08-1.md:53 (Turns); courses/math-grade-1/u08-1/opener.md (Turns); courses/math-grade-1/u08-1/key-practice.md:10 | FIRM | other (page contradicts itself and its days) | The plan and opener say the partner "checks with the folded key", key-practice says "fold it for the partner check", but the opener says "Keys stay with the teacher", all three day files say keys stay with the teacher and the partner checks with counters on the frame (plan field 8 says the same: "a check on the frame after every card"). | Plan and opener: "one checks with counters on the frame". key-practice: "Keep this with the teacher; check each pair's cards against it as you circulate." |
+| docs/courses/math-grade-1/u08-1.md:49 (field 5); opener.md "A room with nothing" | FIRM | other (contradiction) | "Draw two rows of ten boxes" makes a 2x10 strip, but double-ten-frame.md and the three days' Other rooms say two matching grids of two rows of five. A room with nothing would build the wrong tool. | Both now read "Draw two matching grids of two rows of five boxes on scrap paper". |
+| docs/courses/math-grade-1/u08-1.md:87 (day 153 goal) | FIRM | other (layer above) | s08.md row 153 goal in student words is "I can choose known facts to solve within twenty."; the plan said "I can choose a fact I know to solve within twenty." | Plan line changed to the unit plan's words (day 153 file changed the same way, see days report). |
+| docs/courses/math-grade-1/u08-1.md:127 (field 11) | SOFT | other | "Still to make: the three decks, folded practice keys, ..." is stale: those pieces now exist (draft 2). | Rewritten: lists the pieces made, "Still to make: nothing". Fixed. |
+| docs/courses/math-grade-1/u08-1.md:127 / fields 5,9 | SOFT | other | Reading load says "Only numerals and signs; every word is spoken", yet each half slip prints its cue in 18-point type. Children are not asked to read it, so no harm. | None needed; optionally add "the slip prints the cue for the adult". Not changed. |
+| docs/courses/math-grade-1/u08-1.md:35 (day 151 On your own) | SOFT | other | "Use the notes to choose the deck" for On your own, but the five On your own cards are fixed and only the partner deck can follow the notes. | None; days already describe the split. Not changed. |
+
+Counts: 3 FIRM (all fixed), 3 SOFT (1 fixed)
+Items whose printed task or key changed: none
+Data fixes for the lead: data/plans/math-grade-1/ledger.csv rows for u08-1 day 153 (the "Day 153. I can choose a fact I know to solve within twenty." tail in the notes of the routine row, the case rows 153 regrouping and E153a, and E153b take-to-ten) should read "I can choose known facts to solve within twenty." to match s08.md row 153. If the lead prefers the child-friendlier "a fact I know", the owner call is on s08.md instead (see next line).
+For the layer above: optional owner call, not a fault: s08.md line 187 goal "I can choose known facts to solve within twenty." reads less naturally to a grade 1 child than "a fact I know"; days 151 and 152 already use first person. Nothing was bent to fit; the page now follows s08.md.
+For the layers below: day faults are in days-math-grade-1-8.1.md (one FIRM, fixed; four SOFT).
+Checked / not checked:
+- Checked: plan vs s08.md, days.csv, items, wrongs, ledger; every piece's numbers; keys vs items; family note (English and Spanish agree); record roster against days 154-160 (names 1-6 to 25-30 line up); hand-off 153 to 154 (day 154 returns both choices, acts on B with 9 + 4 and 8 + 5).
+- Checked: the engine floors in the plan (Warm-up 10/8/8, Teach+Together 16/18/18, On your own 20, Partners 9) against ENGINES.md explicit; the six-heard turns (6 x 30 s = 3 min inside the 5-minute exit).
+- Not checked: the rendered student pages in the generated site; unit 7 pieces beyond the leans_on files existing.
+The read found 3 FIRM. Fixed and re-checked:
+1. "Folded key" removed from plan Turns, opener Turns and key-practice; the partner check is counters on the frame everywhere.
+2. "Two rows of ten" changed to two grids of two rows of five in plan field 5 and the opener.
+3. Day 153 goal in plan field 6 set to the unit plan's wording.
+Also: field 11 updated (SOFT).
+Checks after fixes: clean (daycheck 0 FAIL lines; dayshape triage shows no line for u08-1)
+
+<!-- read-hashes {"section:math-grade-1:8.1": {"courses/math-grade-1/u08-1/double-ten-frame.md": "2d73681b665bc125", "courses/math-grade-1/u08-1/exit-151.md": "e22706e1419ddac2", "courses/math-grade-1/u08-1/exit-152.md": "8dbf8e054edb59bd", "courses/math-grade-1/u08-1/exit-153.md": "60e7c4212bd235b3", "courses/math-grade-1/u08-1/fact-cards.md": "568909f17da15ed4", "courses/math-grade-1/u08-1/family.md": "93eb0c9d85cf4e76", "courses/math-grade-1/u08-1/feedback-slip.md": "9c6ed5dd84a9fe1d", "courses/math-grade-1/u08-1/key-exits.md": "c273ac9bbede2586", "courses/math-grade-1/u08-1/key-practice.md": "c47ced426baa3278", "courses/math-grade-1/u08-1/opener.md": "8dcd093c1a318917", "courses/math-grade-1/u08-1/record.md": "1d4c974339c05f19", "courses/math-grade-1/u08-1/related-fact-cards.md": "7a2d8939107b49c9", "courses/math-grade-1/u08-1/strategy-cards.md": "67b723d21de2df99", "docs/courses/math-grade-1/u08-1.md": "717a1ed53b9f1baf"}} -->
