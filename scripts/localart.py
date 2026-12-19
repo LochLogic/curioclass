@@ -1,4 +1,4 @@
-r"""Draw tool artwork on this PC with the local image model (FLUX.1-schnell in KoboldCpp), then finish it with art.py.
+r"""Draw tool artwork on this PC with the local image model (FLUX.2 [klein] 4B in KoboldCpp), then finish it with art.py.
 
     python scripts/localart.py <tool-id> [asset names...] [--n 3] [--force]   draw candidates
     python scripts/localart.py <tool-id> --pick name:2 [name:1 ...]            use a candidate, cut out and size it
@@ -8,10 +8,12 @@ Candidates go to art/raw/<name>.c<k>.png with a contact sheet art/raw/_sheet-<na
 picked, so look at every candidate first. --pick copies the candidate to art/raw/<name>.png and runs art.py --rekey,
 so the cutout, trim and sizing options work exactly as they do for Gemini art.
 
-Model: FLUX.1-schnell Q6_K GGUF (Apache 2.0) with the T5-XXL fp8 and CLIP-L encoders and the FLUX VAE, in
-S:\AI\models\flux, served by S:\AI\Start-FluxModel.bat on port 5002 (CURIO_SD_URL overrides). For many pictures at once,
-scripts/fluxbatch.py draws from the same files without KoboldCpp, about twice as fast. Schnell is distilled:
-4 steps, guidance 1, no negative prompt. Assets marked "people": true or "skip_local": true are never drawn here
+Model: FLUX.2 [klein] 4B Q8_0 GGUF (Apache 2.0) with its Qwen3-4B text encoder and the FLUX.2 VAE, in
+S:\AI\models\flux2klein, served by S:\AI\Start-FluxModel.bat on port 5002 (CURIO_SD_URL overrides). The same model
+family as cfart.py on Cloudflare, so local and cloud art match. It fits on the 16 GB card whole, so batches go through
+the server too (wordart.py). Klein is distilled: 4 steps, guidance 1, no negative prompt. Until 2026-12-18 this was
+FLUX.1-schnell; picks made then keep the source "flux1-schnell (local)".
+Assets marked "people": true or "skip_local": true are never drawn here
 (the first local model tried, a Pony SDXL merge, drew a 13-year-old in underwear; people get Gemini and a review).
 Color codes are left out of the prompt: FLUX paints "#00FF00" into the picture as text.
 "shadow": "dark" also removes a near-black cast shadow joined to the backdrop.
@@ -101,7 +103,7 @@ def main():
             img.save(raw / f'{name}.png')
             names.append(name)
             # record where the art came from and that it needs a look (scripts/artstatus.py tracks this)
-            asset['source'] = 'gpt-image-2 (Codex)' if int(k) >= 20 else 'flux2-klein-4b (Cloudflare)' if int(k) >= 9 else 'flux1-schnell (local)'
+            asset['source'] = 'gpt-image-2 (Codex)' if int(k) >= 20 else 'flux2-klein-4b (Cloudflare)' if int(k) >= 9 else 'flux2-klein-4b (local)'
             asset['review'] = 'pending'
         (art / 'prompts.json').write_text(json.dumps(spec, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
         subprocess.run([sys.executable, str(ROOT / 'scripts' / 'art.py'), tool, *names, '--rekey'], check=True)
