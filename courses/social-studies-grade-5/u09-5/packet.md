@@ -26,7 +26,7 @@ Historian context: Racist tests and intimidation continued.
 F1. Movement archive: Greensboro students stayed at a segregated counter in 1960.
 Others joined. Sit-ins spread.
 
-F2. Cone's oral history and historical context, paraphrased: Section 504 borrowed earlier civil rights protections.
+F2. Cone's participant account, 2013, paraphrased: Section 504 borrowed earlier civil rights protections.
 Delayed rules prompted disabled organizers' sit-in. They learned sit-ins from Black civil rights work.
 Black Panthers supplied meals. Protest and a delegation helped secure the 1977 rules.
 The goal was enforceable disability protection. The 1990 law was separate.
