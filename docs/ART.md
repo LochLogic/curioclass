@@ -51,16 +51,16 @@ Generated art is credited in each tool's `tool.json` sources as "Illustrations g
 
 ## Local art (no API)
 
-When Gemini is unavailable (no credits) or for large batches, `scripts/localart.py` draws on this PC with FLUX.1-schnell (Apache 2.0) in KoboldCpp. Start `S:\AI\Start-FluxModel.bat` first (port 5002, about 7 s an image on the RTX 5080; `--sdoffloadcpu` swaps the text encoder and the image model in and out of the 16 GB card for every image).
+When Gemini is unavailable (no credits) or for large batches, `scripts/localart.py` draws on this PC with FLUX.2 [klein] 4B (Apache 2.0) in KoboldCpp, the same model family as the Cloudflare art, so local and cloud pictures match. Start `S:\AI\Start-FluxModel.bat` first (port 5002). The model, its Qwen3-4B text encoder and the VAE all sit on the 16 GB card at once (12.3 GB): about 2 s an image at 768 px and 4 to 5 s at 1024 px and up on the RTX 5080. `scripts/wordart.py` draws Word Wall batches through the same server, one at a time.
 
-- **Batches: `scripts/fluxbatch.py`** draws from the same model files in Python (diffusers), without KoboldCpp, in two phases: it encodes every prompt with T5-XXL and CLIP-L, frees them, then keeps the FLUX transformer and VAE on the card and draws the lot back to back. About 37 s to set up, then 3.6 s an image at 768 px (20 Word Wall cards: 108 s against 144 s; a few hundred: about half the time). Peak 14.6 GB of 16 GB, so stop KoboldCpp first and keep one image per call (four at once spill into shared memory and slow to 9 s each). `txt2img_many([(prompt, w, h, seed, out_path), ...])`; `scripts/wordart.py` uses it for draw runs and `--redo` when it is available (`--kobold` falls back to the server). Same never-people rule.
+Until 2026-12-18 the local model was FLUX.1-schnell, which had to swap in and out of the card (7 s an image) and needed a separate two-phase batch script, `fluxbatch.py`, now removed. Art drawn then keeps its schnell credit and source.
 
 - `python scripts/localart.py <tool-id> [names] [--n 3]` draws candidates to `art/raw/<name>.c<k>.png` plus a contact sheet `_sheet-<name>.jpg`. Look at every candidate.
 - `python scripts/localart.py <tool-id> --pick name:2 ...` keys the backdrop flat (FLUX paints shaded backdrops and cast shadows), then runs `art.py --rekey` for the cutout and sizing.
 - Same prompts.json. `"sd"` replaces an asset's prompt for this model only. Leave hex codes out: FLUX paints "#00FF00" as text. Green or yellow-green subjects need `"key": "magenta"`.
 - Space and glowing objects work best painted "on a pure black background" without a cutout and shown with `mix-blend-mode: screen`; the pick step crushes near-black to true black.
 - **Never draw people with a local model.** An earlier Pony SDXL model drew a 13-year-old in underwear despite every safety setting; it is not used for Curio Class at all. People come from Gemini with review, or are plain silhouettes.
-- Credit it in the tool's comment and tool.json sources: "Illustrations drawn with FLUX.1-schnell (Apache 2.0) on a local computer, edited for Curio Class".
+- Credit it in the tool's comment and tool.json sources: "Illustrations drawn with FLUX.2 [klein] 4B (Apache 2.0) on a local computer, edited for Curio Class". Tools with art drawn before 2026-12-18 keep their FLUX.1-schnell credit; a tool with both says both.
 - Classroom and home scenes can bring in people even when the prompt says "No people" (a calm-corner candidate drew two children). Look at every candidate; delete any with people. Wall posters come back with fake text.
 - A cast shadow on a yellow-green key survives as a green blob (apple). Use the magenta key for red, orange and yellow subjects too, or `"shadow": "dark"`.
 
