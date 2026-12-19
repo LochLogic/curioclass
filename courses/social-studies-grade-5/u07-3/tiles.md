@@ -9,7 +9,7 @@ credit: Curio Class original, CC BY 4.0. U7-jack U7-letter U7-north U7-ny U7-ct 
 
 Reynolds map, selected states. North up. Schematic, not to scale.
 
-| Northwest | Northeast |
+| West | East |
 |---|---|
 | Indiana □ | Ohio □ |
 | Kentucky □ | Virginia □ |
