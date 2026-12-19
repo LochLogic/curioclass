@@ -11,10 +11,16 @@ credit: All ours.
 
 Cut into separate strips. Water's route is traced separately.
 
+| Clouds and rain occur along the rising path. |
+| --- |
+
 | Approaching moist air |
 | --- |
-| Land redirects air upward. |
-| Clouds and rain occur along the rising path. |
+
 | Air continues beyond the ridge with less moisture. |
+| --- |
+
+| Land redirects air upward. |
+| --- |
 
 Use your own strips. Predict before uncovering a hidden strip.
