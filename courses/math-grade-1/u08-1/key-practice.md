@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 8.1 practice key
 
-Keep this with the teacher; fold it for the partner check.
+Keep this with the teacher; check each pair's cards against it as you circulate.
 
 **Day 151 two-group cards.** 3 + 4 = 7, 6 + 2 = 8, 2 + 8 = 10, 7 + 1 = 8, 5 + 5 = 10, 3 + 6 = 9, 4 + 4 = 8, 1 + 9 = 10. Hook cards: 5 + 5 = 10 and 6 + 2 = 8. Retrieval: 6 + 3 = 9 and 8 − 3 = 5.
 

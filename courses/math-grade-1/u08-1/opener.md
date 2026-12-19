@@ -16,8 +16,8 @@ Days 151 to 153 are fluency days: no new content, no timer, no new facts intervi
 - A: says the held start again on the first new piece, so 5 + 2 becomes 6. Repair in day 152 Practice, 10 minutes: a cover card on a fresh start, touch only the new pieces, then retry 6 + 3 on paper.
 - B: counts a moved piece in the ten and again in its old group, so 9 + 4 becomes 14. Repair in day 154 Practice, 10 minutes: move pieces one at a time, cross each off its old group, then write the ten fact for 8 + 5.
 
-**Turns.** Fifteen pairs work at once: one handles, one checks with the folded key, then they switch. At each exit every child marks a half slip; six rostered children also say their answer privately (names 1 to 6 on 151, 7 to 12 on 152, 13 to 18 on 153). Every slip returns at the next Warm-up with one retry action.
+**Turns.** Fifteen pairs work at once: one handles, one checks with counters on the frame, then they switch. At each exit every child marks a half slip; six rostered children also say their answer privately (names 1 to 6 on 151, 7 to 12 on 152, 13 to 18 on 153). Every slip returns at the next Warm-up with one retry action.
 
 **Print.** Double ten-frame, two-group fact cards, related fact cards, mixed strategy cards, half slips, private return slips and the family note. Keys stay with the teacher. An adult cuts every card before class.
 
-**A room with nothing.** Draw two rows of ten boxes on scrap paper; paper squares or pencil dots stand in for counters; write the cards by hand.
+**A room with nothing.** Draw two matching grids of two rows of five boxes on scrap paper; paper squares or pencil dots stand in for counters; write the cards by hand.
