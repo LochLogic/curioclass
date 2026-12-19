@@ -1,0 +1,12 @@
+---
+piece: blank
+course: english-language-development-grades-k-to-2
+unit: 2.1
+stretch: 2
+version: draft 1, not yet taught
+credit: Curio Class originals, CC BY 4.0.
+teacher_note: Cut horizontal strips only. Vary their positions. Read each strip from left to right. Mark or tab a single strip.
+---
+# Three strips
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:6.4in;height:auto" viewBox="0 0 420 300" role="img" aria-label="Three strips"><g stroke="#182d40" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M43 14Q65 35 115 27L105 36L115 43Q67 51 43 28Z" fill="none"/></g><g transform="translate(140 0) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M43 14Q65 35 115 27L105 36L115 43Q67 51 43 28Z" fill="none"/></g><g transform="translate(280 0) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M43 14Q65 35 115 27L105 36L115 43Q67 51 43 28Z" fill="none"/></g><g transform="translate(0 100) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M44 13V81L51 74L58 81V13Z" fill="none"/></g><g transform="translate(140 100) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M43 14Q65 35 115 27L105 36L115 43Q67 51 43 28Z" fill="none"/></g><g transform="translate(280 100) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M44 13V81L51 74L58 81V13Z" fill="none"/></g><g transform="translate(0 200) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M44 13V81L51 74L58 81V13Z" fill="none"/><path d="M25 26L16 43M89 25L81 42M103 48L94 65M36 56L27 73" fill="none"/><rect x="45" y="30" width="12" height="42" fill="#777"/></g><g transform="translate(140 200) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M44 13V81L51 74L58 81V13Z" fill="none"/><path d="M25 26L16 43M89 25L81 42M103 48L94 65M36 56L27 73" fill="none"/><rect x="45" y="30" width="12" height="42" fill="#777"/></g><g transform="translate(280 200) scale(1)"><rect x="1" y="1" width="138" height="98" fill="white"/><path d="M20 13H77M44 13V81L51 74L58 81V13Z" fill="none"/><path d="M25 26L16 43M89 25L81 42M103 48L94 65M36 56L27 73" fill="none"/><rect x="45" y="30" width="12" height="42" fill="#777"/></g></g></svg></div>
