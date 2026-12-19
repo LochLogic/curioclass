@@ -1,0 +1,917 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesson day: end state and roadmap</title>
+<meta name="claude:search" content="An end-state design and roadmap for the lesson day of an open K-12 curriculum: blocks, role words, subject engines, four invariants, subject pairings and a K-5 week view, with phased work, costs, decisions and risks. Set as a plain memo with tables.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111318,#e8eaf2);--mute:light-dark(#555b66,#9aa1b2);--line:light-dark(#d9dde6,#262b3a);--zone:light-dark(#eef2ff,#141a2e);--acc:#1240e0;--acc2:light-dark(#1240e0,#7d9bff);--warn:light-dark(#a3360f,#ff9a6b);--ok:light-dark(#1d6b3a,#6fd49a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--acc);color:#fff;padding:28px 16px 24px}
+header div,main{max-width:900px;margin:0 auto}
+h1{font:600 clamp(30px,5vw,46px)/1.05 "Space Grotesk",sans-serif;margin:0 0 10px}
+header p{margin:0;opacity:.9;max-width:70ch}
+main{padding:8px 16px 64px}
+h2{font:600 26px/1.15 "Space Grotesk",sans-serif;margin:44px 0 10px;padding-top:12px;border-top:2px solid var(--ink)}
+h3{font:600 18px/1.3 Inter,sans-serif;margin:26px 0 6px}
+p,li{max-width:70ch}
+.scroll{overflow-x:auto;display:flex;gap:18px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px;white-space:nowrap}
+.scroll a{flex:none;color:var(--acc2);text-decoration:none}
+.bl{background:var(--zone);padding:18px 20px;margin:22px 0}
+.bl ol{margin:0;padding-left:22px}.bl li{margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+.g{color:var(--ok);font-weight:600}.w{color:var(--warn);font-weight:600}.m{color:var(--mute)}
+.bars{margin:14px 0 6px}
+.row{display:grid;grid-template-columns:9em minmax(0,1fr) 4em;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bar{height:22px;background:var(--acc)}
+.small{font-size:14px;color:var(--mute)}
+code{font-size:14px;overflow-wrap:anywhere}
+a{color:var(--acc2)}
+html{scroll-padding-top:20px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600}.stack td:empty{display:none}}
+blockquote{background:var(--zone);margin:20px 0;padding:14px 18px;border-left:4px solid var(--acc)}blockquote p{margin:6px 0}.tw{overflow-x:auto}table{min-width:640px}</style></head><body><header><div><h1>Lesson day: end state and roadmap</h1><p>Blocks, role words, subject engines and four invariants across K-12; pairings; a K-5 week view; and the phased path there, front-loaded before the Dec 18 Codex pool. Drafted by a Fable agent from the research report, the earlier review and the repo, then reviewed by Claude.</p></div></header><main>
+<blockquote>
+<p><strong>Reviewer's note (Claude, after reading the draft).</strong> I
+agree with the plan and would adopt it as written, with three notes. (1)
+The most urgent finding is confirmed in the repo.
+<code>docs/pipeline/kit/section.txt</code> tells every subject's section
+writer to use the math slots, and PE K-2's DEFAULTS.md asks for "every
+child answering on a whiteboard" in a 30-minute gym lesson. If the Dec
+18 lanes start on this kit, sections in seven subjects get written
+wrong. That makes decision 4, and getting phase 1 done by Dec 17, the
+real deadline. (2) Seventeen engines is the upper bound. I'd expect
+<code>language</code> and <code>people-skill</code>, and probably
+<code>studio</code> and <code>rehearsal</code>, to merge after their
+proofs. (3) Sources marked (m) were cited from memory. They're fine for
+internal design, but they need checking before any public page cites
+them.</p>
+</blockquote>
+<p>Written 2026-12-14 against main 9bd481c. Read only: nothing in the
+repository was changed. Labels used below: <strong>Strong, Moderate,
+Weak</strong> describe evidence; <strong>Ours</strong> means a design
+choice with no finding behind the number. Sources marked (m) are cited
+from memory and were not reopened today; (s) means I checked a secondary
+summary only; unmarked ones were checked today or in the earlier
+review.</p>
+<h2 id="1-end-state-in-one-page">1. End state in one page</h2>
+<p><strong>A day</strong> is one course's lesson on one school day: one
+file, the nine fixed teacher page headings, At home, the student page.
+None of that changes.</p>
+<p><strong>A block</strong> is a stretch of the day that runs one
+engine. Most days are one block. ELA K to 5 days are two, because the
+green frames already say so (K to 2: topic 60 and foundations 60; 3 to
+5: unit lesson 60 and skills 30). Each block is checked alone. Today
+DEFAULTS.md stretches one five-slot shape over 120 minutes, which is
+wrong.</p>
+<p><strong>A part</strong> is a timed step inside a block. Every part
+name starts with one of twelve <strong>role words</strong>; a label may
+follow a colon (<code>#### 12 min. Together: class data table</code>).
+The roles are the five approved math slots plus seven more:
+<code>Warm-up</code>, <code>Teach</code>, <code>Together</code>,
+<code>On your own</code>, <code>Partners</code>,
+<code>Exit ticket</code>, <code>Groups</code>, <code>Share</code>,
+<code>Launch</code>, <code>Rotation</code>, <code>Set-up</code>,
+<code>Clean-up</code>. Check and Respond days keep the part names they
+have now.</p>
+<p><strong>An engine</strong> is a named order of roles with a few
+floors. A subject uses the engines listed for it in section 2; the
+default engine comes from (subject, band, day kind), so most days carry
+no tag. Lemay's five-slot math day is the engine <code>explicit</code>,
+unchanged.</p>
+<p><strong>Four invariants</strong> hold in every block of every engine,
+K to 12:</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Invariant</th>
+<th>Passes when</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>I1</td>
+<td>Retrieval</td>
+<td>The block opens with a <code>Warm-up</code> that recalls earlier
+work. Not on a Check day</td>
+</tr>
+<tr class="even">
+<td>I2</td>
+<td>Every student shows</td>
+<td>Before students are released to work, a <code>Together</code> (or
+<code>Launch</code>) part carries a <code>Show:</code> line from a
+closed list: boards, fingers, cards, say together, jot, mark the page,
+try it on the signal (PE, arts)</td>
+</tr>
+<tr class="odd">
+<td>I3</td>
+<td>Individual work</td>
+<td><code>On your own</code> minutes meet the engine's floor, per block,
+or per run where the engine says so</td>
+</tr>
+<tr class="even">
+<td>I4</td>
+<td>Exit drives tomorrow</td>
+<td>An exit, plus the two-sided Tomorrow hand-off the gate already
+checks</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A run</strong> is a set of days that share one engine cycle
+(an investigation, a writing piece, a project). Floors are met across
+the run, with a small floor each day.</p>
+<p><strong>A pairing</strong> is one row in a shared file saying two
+units of different courses share a topic or a text. It lives in neither
+course, so neither course's chain node changes when the other moves.
+Courses are never merged, and new math is never taught inside another
+subject.</p>
+<p><strong>The K to 5 week view</strong> is a generated page per grade
+and week: each course's block, that week's days, pairings side by side,
+one weekly materials list, and "print this week". It has three fixed
+presets and a per-course "where I am" pointer. It writes no content and
+composes nothing.</p>
+<h2 id="2-the-spec">2. The spec</h2>
+<h3 id="21-where-i-push-back-on-the-earlier-recommendations">2.1 Where I
+push back on the earlier recommendations</h3>
+<ol type="1">
+<li><strong>"Bind on invariants instead of slot names" is half
+right.</strong> Drop the fixed five-slot sequence outside math, but keep
+a fixed vocabulary. dayshape.py today guesses from prose with regular
+expressions ("whiteboard", "alone"); that is why it flags 1,584 of 1,614
+days in substance, and nobody knows how many are real. Role words plus a
+<code>Show:</code> line make all four invariants mechanical. Teachers
+also get the same dozen words in every subject.</li>
+<li><strong>The 25% solo floor is ours, not a finding.</strong>
+Rosenshine supports independent practice after guided practice; no study
+sets a share. It came from one teacher's review. Keep it for
+<code>explicit</code>, and set other floors per engine without
+pretending they are evidence.</li>
+<li><strong><code>pairs_with</code> should not be a line in the unit
+plan.</strong> That makes one course's green layer depend on another
+course's calendar. Put it in a shared file (section 4).</li>
+<li><strong>Do not put the engine in days.csv.</strong> That file is the
+scope's; touching it turns 118 scopes "changed". How a day runs is
+decided in the section plan, so the tag belongs there.</li>
+<li><strong>A static "week in grade N" is wrong for a real class by week
+3,</strong> because no class keeps the reference pace in every course.
+The end state needs a per-course pointer (section 5). That is still not
+a composer.</li>
+<li><strong>The current kit is already wrong at scale.</strong>
+defaults.py tells PE K to 2 that every child answers "on a whiteboard"
+in a 30-minute gym lesson, and section.txt gives every subject the math
+slots. If the lanes start on Dec 18 with this kit, sections in seven
+subjects get written to it.</li>
+</ol>
+<h3 id="22-rules-that-hold-across-engines">2.2 Rules that hold across
+engines</h3>
+<ul>
+<li><strong>Teach is short.</strong> No <code>Teach</code> part runs
+past 8 minutes (K to 2), 12 (3 to 5) or 15 (6 to 12) without a
+<code>Show:</code> check. Ours. The reason is checking understanding
+(Rosenshine 2012), not a claimed attention span.</li>
+<li><strong>Interleaving.</strong> From grade 3, in math,
+<code>On your own</code> ends with 1 or 2 items from earlier units of a
+different problem kind, answered with the rest. One mechanism, not
+three: the warm-up spaces, the solo set mixes, and both are planned in
+section field 8 ("practice that returns") and read by
+scripts/spacing.py. Strong for grade 7 (Rohrer et al. 2020: 54 classes,
+787 students, d = 0.83 on a delayed test); extending it down to grade 3
+and out to other subjects is ours. Other subjects: optional.</li>
+<li><strong>Teaching first stays the default</strong> (UNIT-PLAN rule
+13). <code>problem-first</code> is the one named exception.</li>
+<li><strong>Flexible small group</strong> from the last exit during
+<code>On your own</code>, never fixed sets (already approved).</li>
+<li><strong>Shares are floors and caps, not targets.</strong> A read
+treats a share within 5 points as SOFT.</li>
+</ul>
+<h3 id="23-the-engines">2.3 The engines</h3>
+<p>Floors are shares of the block. "IW" is the I3 floor.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Engine</th>
+<th>Applies to</th>
+<th>Parts in order</th>
+<th>Floors and caps</th>
+<th>I2 inside it</th>
+<th>Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>explicit</code></td>
+<td>Math K to 12 by default; any skill day in any subject (grammar, map
+skills, CS unplugged or trace, library show-me, CTE skill day)</td>
+<td>Warm-up, Teach, Together, On your own, Partners, Exit ticket</td>
+<td>As approved: Warm-up 8 to 17%, Teach and Together 25 to 35%, IW 25%
+(20% in K and 1), Partners up to 15%</td>
+<td>Boards after each problem</td>
+<td>Parts Strong (Rosenshine 2012; WWC math intervention guide 2021
+(m)). Response cards: 29 mostly single-case studies, more participation
+(Marsh et al. 2021 (s)). Shares Ours</td>
+</tr>
+<tr class="even">
+<td><code>problem-first</code></td>
+<td>Math 6 to 12 Understanding days the section plan marks, at most 1 in
+4 per unit; never K to 5</td>
+<td>Warm-up, Launch, On your own (attempt), Partners (compare), Teach
+(built on the planned student solutions), Together, On your own, Exit
+ticket</td>
+<td>Launch up to 10%; attempt 15 to 20%; IW 30% in total</td>
+<td>Jot before Partners; boards in Together</td>
+<td>Moderate for concept and transfer in secondary (Sinha and Kapur
+2021, g = 0.36; no gain shown in grades 2 to 5 (m)); contested (Ashman
+et al. 2020 (m)). Frequency cap Ours</td>
+</tr>
+<tr class="odd">
+<td><code>foundations</code></td>
+<td>ELA K to 2 foundations block; ELA 3 to 5 skills block</td>
+<td>Warm-up (sounds, taught words), Teach (new pattern), Together
+(blend, map, dictation), Rotation (decodable reading and practice;
+teacher's group by need), Exit ticket (dictation or words heard)</td>
+<td>Together at least 30%; Rotation up to 50%, every station a taught
+skill with a product the teacher can check</td>
+<td>Every child writes or says each item</td>
+<td>Strong for explicit phonemic awareness and decoding, Moderate for
+connected text daily (WWC Foorman et al. 2016 (m)). Rotation share Weak,
+Ours</td>
+</tr>
+<tr class="even">
+<td><code>text</code></td>
+<td>ELA topic block K to 2; ELA unit lesson 3 to 12; reading in science
+and social studies</td>
+<td>Warm-up (knowledge and words), Teach (purpose, up to 5 words, model
+the move), Together (shared or close reading), On your own (read and
+write to the text; draw or dictate in K and 1), Share, Exit ticket</td>
+<td>IW 20% (15% in K and 1)</td>
+<td>Jot or mark the text before talk</td>
+<td>Moderate (WWC Shanahan 2010 and Kamil 2008 (m): explicit vocabulary
+and strategy teaching strong, discussion moderate at 4 to 12, minimal
+below). Shares Ours</td>
+</tr>
+<tr class="odd">
+<td><code>writing</code></td>
+<td>Writing days in any subject; usually a run</td>
+<td>Warm-up (sentence work), Teach (model text or strategy), Together
+(shared sentence), On your own (draft or revise; teacher confers),
+Partners (feedback on one look-for), Exit ticket (the marked sentence or
+revision note)</td>
+<td>IW 40%</td>
+<td>Every child writes the shared sentence</td>
+<td>Strong for teaching strategies and the process explicitly (Graham
+and Perin 2007; WWC Graham 2012, 2016 (m)). Shares Ours</td>
+</tr>
+<tr class="even">
+<td><code>seminar</code></td>
+<td>ELA and social studies 6 to 12; light form in 4 and 5; at most one
+day in six</td>
+<td>Warm-up, On your own (written claim with evidence), Share
+(structured discussion, turns tracked, or a structured controversy in
+fours), On your own (revise the claim), which is the exit</td>
+<td>IW 25% across the two solo parts</td>
+<td>The written claim, collected or scanned</td>
+<td>Weak to Moderate (Murphy et al. 2009 (m): many discussion formats
+raise talk, few raise comprehension). Pre-write and post-write are Ours
+and are the point</td>
+</tr>
+<tr class="odd">
+<td><code>investigation</code> (a run of 2 to 6 days)</td>
+<td>Science K to 12; engineering design; labs are its explore phase with
+Set-up and Clean-up</td>
+<td>Per run: engage (Launch, each child predicts), explore (Groups; each
+child keeps a record), explain (an <code>explicit</code> day on the
+class data), apply, evaluate</td>
+<td>Per run IW 20%; per day 10% and a Warm-up of at least 3 minutes
+(yesterday's data counts); an explain day before any Check</td>
+<td>The written prediction; boards on the explain day</td>
+<td>Moderate (Furtak et al. 2012: 37 studies, d = 0.50, teacher-guided
+0.65 (s); Polanin et al. 2024 5E, large but very mixed; Lazonder and
+Harmsen 2016). K to 5 thin, as APPROACH-SCIENCE already says</td>
+</tr>
+<tr class="even">
+<td><code>sources</code></td>
+<td>Social studies K to 12; library inquiry days</td>
+<td>Warm-up (the context knowledge), Teach (model the move on one
+source), Together (guided source), On your own (second source and a
+written claim), Partners (corroborate), Exit ticket (fresh
+stimulus)</td>
+<td>IW 25% (15% in K and 1)</td>
+<td>Every child marks or answers on the guided source</td>
+<td>Weak to Moderate (Reisman 2012, one grade 11 quasi-experiment (m);
+lateral reading, Wineburg et al. 2022 (m)). K to 5 Ours</td>
+</tr>
+<tr class="odd">
+<td><code>project</code> (a run)</td>
+<td>Social studies, science design, CS make days, CTE, arts products,
+library inquiry</td>
+<td>Each work day: Warm-up, Teach (one explicit mini-lesson for today's
+milestone), On your own or Groups (work time), Share (critique one
+piece), Exit ticket (progress against the milestone)</td>
+<td>Work time at least 50%; every student has one part judged alone</td>
+<td>Each student's plan line for today, checked before work time</td>
+<td>Moderate for tightly specified projects with explicit lessons (Duke
+et al. 2021, grade 2 social studies RCT, effect 0.48 (s); Krajcik et al.
+2023, Saavedra et al. 2021 (m)). Weak for loose ones</td>
+</tr>
+<tr class="even">
+<td><code>code</code></td>
+<td>Computer science Fluency (modify) days</td>
+<td>Warm-up (trace), Launch (predict a given program), Together (run and
+investigate), On your own or Partners (modify in small checked steps),
+Exit ticket</td>
+<td>IW 20%; driver and navigator swap if paired</td>
+<td>The written prediction</td>
+<td>Weak to Moderate (Sentance et al. 2019: 493 students, 13 teachers,
+control group (s))</td>
+</tr>
+<tr class="odd">
+<td><code>language</code></td>
+<td>ELD, tied to its host unit</td>
+<td>Warm-up (an earlier form), Teach (the form on host content),
+Together (echo and build), Partners (structured talk with frames, by
+level), On your own (write with the form), Exit ticket</td>
+<td>Partners at least 25%; IW 15%</td>
+<td>Say together, then boards</td>
+<td>Moderate (WWC Baker et al. 2014 (m): academic vocabulary and oral
+plus written language in content strong; structured writing
+minimal)</td>
+</tr>
+<tr class="even">
+<td><code>people-skill</code></td>
+<td>Health skills, SEL, CTE interviews</td>
+<td>Warm-up (scenario), Teach (why, steps, model), Together (class runs
+the steps on one case), Partners (rehearse on new scenarios, with a
+look-for), On your own (my words or my plan), Exit ticket (a new
+scenario)</td>
+<td>Partners at least 25%; IW 15%</td>
+<td>Fingers or cards on "which step is next"</td>
+<td>SEL Strong at program level (Durlak et al. 2011 (m): sequenced,
+active, focused, explicit programs did better). Health Moderate. Lesson
+shares Ours</td>
+</tr>
+<tr class="odd">
+<td><code>studio</code></td>
+<td>Visual and media arts</td>
+<td>Set-up, Warm-up (an earlier technique), Teach (demonstration, up to
+20%), Together (everyone tries the step once), On your own (students at
+work), Share (critique: describe, ask, suggest), Clean-up</td>
+<td>IW 50%</td>
+<td>Try it, hold it up</td>
+<td>Weak: descriptive only (Hetland et al., Studio Thinking (m)).
+Ours</td>
+</tr>
+<tr class="even">
+<td><code>rehearsal</code></td>
+<td>Music, dance, theater</td>
+<td>Warm-up (technique), Teach (model the phrase or cue), Together (all
+echo; teacher scans by section), On your own or Partners (the marked
+spot), Together (run it), Exit ticket (self-mark on one cue, or a
+rotating six heard)</td>
+<td>IW 15%: the ensemble is the point</td>
+<td>The echo, scanned</td>
+<td>Weak. Ours</td>
+</tr>
+<tr class="odd">
+<td><code>movement</code></td>
+<td>Physical education</td>
+<td>Warm-up (instant activity on an earlier skill), Teach (one cue, up
+to 10%), Together (all try on the signal), On your own or Partners
+(stations, own equipment, no lines), Groups (small-sided game), Exit
+ticket (one cue watched, or one spoken question)</td>
+<td>Moving at least 50% of the lesson; no elimination</td>
+<td>Try it on the signal, teacher scans one cue</td>
+<td>The 50% line is a public health target, not a learning finding (m).
+Cue-based practice Moderate. Ours</td>
+</tr>
+<tr class="even">
+<td><code>check</code></td>
+<td>Every subject</td>
+<td>Settle, the check done alone, collect</td>
+<td>No I1, no exit</td>
+<td>Not applicable</td>
+<td>Already defined in the repository</td>
+</tr>
+<tr class="odd">
+<td><code>respond</code></td>
+<td>Every subject</td>
+<td>Return and sort by error letter, Groups (at most four, teacher with
+the largest), On your own (a parallel case, never the same item), Exit
+ticket</td>
+<td>IW 25%</td>
+<td>Sort shown on the display</td>
+<td>Moderate (corrective teaching in mastery learning, Kulik et al. 1990
+(m); formative assessment about 0.20, Kingston and Nash 2011 (m))</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Not engines, on purpose.</strong> High school gets no shape
+of its own: it uses <code>explicit</code>, <code>problem-first</code>,
+<code>text</code>, <code>writing</code>, <code>seminar</code>,
+<code>investigation</code>, <code>sources</code> and
+<code>project</code> in 50 minutes. A lecture is an
+<code>explicit</code> day with a <code>Show:</code> check inside each
+Teach stretch. Library maps its show-me, practice and inquiry days to
+<code>explicit</code>, <code>sources</code> and <code>project</code>. A
+90-minute block schedule is two of our days.</p>
+<p><strong>Default map</strong> (the section plan overrides per day and
+says why):</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Subject</th>
+<th>Understanding</th>
+<th>Fluency</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Math</td>
+<td>explicit (6 to 12: or problem-first)</td>
+<td>explicit</td>
+<td>explicit</td>
+</tr>
+<tr class="even">
+<td>ELA topic or unit block</td>
+<td>text</td>
+<td>text</td>
+<td>writing (6 to 12: or seminar)</td>
+</tr>
+<tr class="odd">
+<td>ELA foundations or skills block</td>
+<td>foundations</td>
+<td>foundations</td>
+<td>foundations</td>
+</tr>
+<tr class="even">
+<td>Science</td>
+<td>investigation, by phase</td>
+<td>explicit</td>
+<td>investigation or project</td>
+</tr>
+<tr class="odd">
+<td>Social studies</td>
+<td>sources</td>
+<td>explicit</td>
+<td>sources, project or seminar</td>
+</tr>
+<tr class="even">
+<td>Visual and media arts / performing arts</td>
+<td>studio / rehearsal</td>
+<td>same</td>
+<td>same, or project</td>
+</tr>
+<tr class="odd">
+<td>PE / Health, SEL / ELD</td>
+<td>movement / people-skill / language</td>
+<td>same</td>
+<td>same</td>
+</tr>
+<tr class="even">
+<td>CS / Library / CTE</td>
+<td>explicit / explicit / explicit</td>
+<td>code / explicit / people-skill</td>
+<td>project / sources or project / project</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-data-and-tooling-end-state">3. Data and tooling end state</h2>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>What</th>
+<th>Where</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The rule</td>
+<td>docs/courses/LESSON-DAY.md: "The day shape" becomes "Blocks, roles,
+engines" (the math table stays as the <code>explicit</code> row; fix the
+"30 min (K, 1)" label, since math K and 1 run 60). "What changes by
+subject" points to the engine table. The table itself goes in a new
+docs/courses/ENGINES.md, with a row in HANDOFF's doc map</td>
+<td>A foundation change: lands between runs, with the kit</td>
+</tr>
+<tr class="even">
+<td>Engine data</td>
+<td>New data/kits/engines.csv (engine, role order, floors, status
+<code>proven</code> or <code>provisional</code>) and
+data/kits/engine-defaults.csv (subject, band, kind, block, engine)</td>
+<td>Same idea as data/kits/subjects.csv: a new subject is a row, not
+code</td>
+</tr>
+<tr class="odd">
+<td>Engine per day</td>
+<td>Section plan field 6: an <code>Engine:</code> line only when not the
+default; <code>Run: d020 to d024, investigation</code> on the first day
+and <code>Phase:</code> on each. Day header: <code>engine:</code> and
+<code>run:</code>, printed by scripts/day_skeleton.py from the plan;
+<code>continues:</code> stays (documented today, used by 0 days)</td>
+<td>Nothing added to days.csv</td>
+</tr>
+<tr class="even">
+<td>Blocks</td>
+<td>A header line above a block's parts in the section plan and the day:
+<code>#### Block: Foundations, 60 min</code></td>
+<td>lesson.py sums minutes per block</td>
+</tr>
+<tr class="odd">
+<td>Roles and <code>Show:</code></td>
+<td>Part headings and section plan part lines</td>
+<td>The display page may print the <code>Show:</code> cue, as it does
+<code>Check:</code></td>
+</tr>
+<tr class="even">
+<td>Checker</td>
+<td>scripts/dayshape.py v2: reads engines.csv; checks role words, order,
+floors, I1 to I4 per block and per run; keeps an alias table (old names
+to roles) for report mode on legacy days; <code>report --triage</code>
+prints each legacy day's class (section 6). Hooks in scripts/unitplan.py
+and scripts/lesson.py exist already</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>Binding</td>
+<td>Replace the hand-kept <code>BINDING</code> set with: binds for every
+section plan and day written under the new kit; <code>provisional</code>
+engines report only. Legacy lines sit in each course's gate baseline,
+which already fails only new lines</td>
+<td>No big-bang switch</td>
+</tr>
+<tr class="even">
+<td>Kit</td>
+<td>docs/pipeline/kit/section.txt and day.txt,
+docs/pipeline/briefs/section-write.md, docs/agents/DAY-WRITER.md,
+scripts/defaults.py (per-engine shape line; regenerate every
+DEFAULTS.md), scripts/day_skeleton.py</td>
+<td>Frozen while lanes run, so it lands before Dec 18 or waits for a
+grade break</td>
+</tr>
+<tr class="odd">
+<td>Approach pages</td>
+<td>One engine column in each "kinds of day" table:
+docs/APPROACH-MATH.md, -ELA, -SCIENCE, -SOCIAL-STUDIES and
+docs/courses/<subject>/APPROACH.md</td>
+<td>Pointer only</td>
+</tr>
+<tr class="even">
+<td>Interleaving</td>
+<td>scripts/spacing.py reports grade 3+ math days whose solo set has no
+earlier-unit item</td>
+<td>Report first</td>
+</tr>
+<tr class="odd">
+<td>Pairings</td>
+<td>New data/plans/pairs.csv; scripts/school_year.py <code>check</code>
+gains <code>warn pair-apart</code> and <code>warn pair-gone</code>,
+never a gate</td>
+<td>Section 4</td>
+</tr>
+<tr class="even">
+<td>Week view</td>
+<td>scripts/school_year.py <code>week</code>; scripts/course_pages.py
+(unit page "Pairs with"; grade week pages); docs/SITE-DESIGN.md and
+docs/courses/CALENDAR.md</td>
+<td>Section 5</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="4-combining-subjects-end-state">4. Combining subjects end
+state</h2>
+<ul>
+<li><strong>One file, owned by the lead:</strong> data/plans/pairs.csv
+with <code>kind</code> (topic, text), course and unit on each side,
+<code>order</code> (same weeks, a first, any), one sentence saying what
+is shared, and <code>status</code>. It is a shared file like later.csv,
+in no node's stamp. Two generated kinds are shown beside it and never
+hand-written: <code>applies</code> (from the progressions' cross_subject
+leans, already enforced by progression.py) and <code>host</code> (the
+host unit an ELD unit already names in its header).</li>
+<li><strong>Staying green:</strong> a pairing can never turn a layer
+orange, because no layer hashes it. When one side moves, school_year.py
+warns and the lead fixes the row. Unit reads of ELA, science and social
+studies K to 5 carry their pair lines as background, the way ELD and
+library reads carry late leans.</li>
+<li><strong>The hard line:</strong> a day never needs the other course
+to be taught (LESSON-DAY rule 5). If it does, that is a lean, and it
+goes through the progression row with the owner's OK. The site prints
+"Pairs with" on the unit page and one generated "Connections" line on
+the day page. No pairing prose is written into days.</li>
+<li><strong>Scope:</strong> K to 5 ELA topic units with science and
+social studies first; ELA with history in 6 to 12 later through the same
+file. Arts pairings are optional links only: arts integration evidence
+is mixed. Math is never paired by topic, only by
+<code>applies</code>.</li>
+<li><strong>Evidence:</strong> Moderate for sustained knowledge-building
+literacy over years (the MORE studies and the Core Knowledge lottery
+study (m)); Hwang, Cabell and Joyner's integration effects shrink on
+standardized measures. Nothing shows that merging lessons beats aligning
+them. Separate courses are also the only form the chain can gate.</li>
+</ul>
+<h2 id="5-k-to-5-week-view-end-state">5. K to 5 week view end state</h2>
+<ul>
+<li><strong>Page:</strong>
+<code>/grade/&lt;g&gt;/week/&lt;n&gt;/</code>, generated from
+calendar.csv, frames.csv, day-budget.csv, days.csv and pairs.csv. Rows
+are courses, columns Monday to Friday; each cell links that day; paired
+units sit side by side; ELA shows its two blocks apart, since schools
+often split them.</li>
+<li><strong>Three presets, fixed:</strong> Standard (the frames), Short
+(each course's short path where its frame has one, science and social
+studies alternating), Home (the At home minutes). No free day length: we
+only know how to shorten a course where a frame or a day's "Shorter or
+longer" says how.</li>
+<li><strong>Where I am:</strong> a per-course day pointer kept in the
+URL (math day 43, science day 20). Default is the reference calendar. No
+accounts, nothing stored on a server.</li>
+<li><strong>Print this week:</strong> a cover sheet (the grid, one
+merged materials and print-count list from the days' header lines, the
+pairings), then the existing day print bundles in order. This is the
+join to the print bundles in SITE-DESIGN.md. The merged prep list is the
+one new thing a self-contained teacher gets.</li>
+<li><strong>Not built:</strong> bell times, drag and drop, morning
+routines, new content. Label it a reference, as /ops/year/ is. Nothing
+shows a full-day schedule improves learning; this is usability.</li>
+<li><strong>When:</strong> the data (blocks, pairs) lands now because it
+shapes what is written. The page ships when a grade has math, ELA and
+one more course shown; before that it would be a page of "Lessons
+coming".</li>
+</ul>
+<h2 id="6-roadmap">6. Roadmap</h2>
+<p>Rough costs: Claude day rewrite about 50K tokens a day (the 19-day
+redo), a day read about 10K to 15K, a re-time about 15K (my guess).
+Codex costs are in pool share; a day was 0.10 to 0.15% of a weekly
+pool.</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Phase</th>
+<th>Deliverables</th>
+<th>Who</th>
+<th>Cost</th>
+<th>Depends on</th>
+<th>Done when</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>0. Decide</strong> (Dec 14 to 15)</td>
+<td>Section 7 answered. Tell the grade 1 math redraft (PR 1322) to add
+<code>Show:</code> lines now</td>
+<td>Lemay</td>
+<td>An hour</td>
+<td>This plan</td>
+<td>Decisions logged in DESK-ANSWERS</td>
+</tr>
+<tr class="even">
+<td><strong>1. Rules and kit</strong> (Dec 15 to 17)</td>
+<td>ENGINES.md and the LESSON-DAY edit; engines.csv and
+engine-defaults.csv; dayshape.py v2, report only, with self-tests; kit
+files, defaults.py, day_skeleton.py; DEFAULTS regenerated; core
+skeletons rebuilt and compared (regression baseline)</td>
+<td>Claude cloud, one <code>lead/</code> branch</td>
+<td>2M to 3M tokens</td>
+<td>Phase 0</td>
+<td>Merged by Dec 17 evening; <code>gate.py --all --site</code> shows no
+new lines; <code>dayshape.py report</code> runs on v2</td>
+</tr>
+<tr class="odd">
+<td><strong>2. Proof</strong> (Dec 16 to 18, beside phase 1)</td>
+<td>Three days each in <code>foundations</code> plus <code>text</code>
+(ELA 1), <code>investigation</code> (science 3), <code>sources</code>
+(social studies 3), rewritten from existing days; math is proven by
+grade 2 unit 1 and the grade 1 redraft. A cold curriculum-expert read.
+Ask the grade 2 teacher to look at the ELA and science sets</td>
+<td>Claude cloud; Lemay asks the teacher</td>
+<td>About 1M tokens</td>
+<td>Phase 1 drafts</td>
+<td>Each engine has one passing read; its status flips to
+<code>proven</code></td>
+</tr>
+<tr class="even">
+<td><strong>3. Lanes restart</strong> (Dec 18)</td>
+<td>Core-four lanes: a re-time job per section (roles, engines, blocks),
+one delta read, then days. Other subjects: sections only, engines
+<code>provisional</code>; the non-core day hold stays</td>
+<td>Codex lanes; Claude reads</td>
+<td>The pool</td>
+<td>Phases 1 and 2. <strong>If the kit is not merged, lanes do unit
+plans, DATA jobs and key reads, not sections or days</strong></td>
+<td>First unit per core subject passes dayshape v2 and its read</td>
+</tr>
+<tr class="odd">
+<td><strong>4. Sample read</strong> (week of Dec 18)</td>
+<td>10 written days per core subject and band (about 60) read against I1
+to I4, to calibrate the triage classes</td>
+<td>Claude cloud</td>
+<td>Under 1M tokens</td>
+<td>Phase 1</td>
+<td>A table: share of days in each class, per subject</td>
+</tr>
+<tr class="even">
+<td><strong>5. Remaining engines</strong> (Dec to Jan)</td>
+<td>One proof section each for <code>movement</code>,
+<code>people-skill</code>, <code>code</code>, <code>language</code>,
+<code>studio</code>, <code>rehearsal</code> in the pilot courses; then
+<code>problem-first</code> and <code>seminar</code> when grade 6 math
+and ELA sections start</td>
+<td>Claude cloud; Gemini for arts, briefed from the same table</td>
+<td>About 0.3M each</td>
+<td>Phase 1; each subject's section layer</td>
+<td>Status <code>proven</code>; the day hold can lift subject by subject
+on Lemay's word</td>
+</tr>
+<tr class="odd">
+<td><strong>6. Retrofit</strong> (Jan on, lowest grade first)</td>
+<td>By the triage rule below</td>
+<td>Codex lanes in fill mode; Claude delta or final reads</td>
+<td>Guess: 20M to 40M tokens against about 80M for rewriting all; phase
+4 replaces the guess</td>
+<td>Phase 4; each course's sections re-timed first</td>
+<td>Each course's shape debt in debt.csv reaches 0</td>
+</tr>
+<tr class="even">
+<td><strong>7. Pairs and week view</strong></td>
+<td>pairs.csv seeded for K to 5 (about 60 rows); school_year.py
+warnings; then the week page and print</td>
+<td>Claude cloud</td>
+<td>1M to 2M tokens</td>
+<td>Day pages shown for a grade</td>
+<td>The page builds for one grade with real days</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Triage rule for written days</strong> (dayshape v2 proposes
+the class; the day's read confirms it):</p>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>Class</th>
+<th>Test</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Leave</td>
+<td>Signed off (science K to 3, 328 days), unless class D</td>
+<td>Alias-mapped in reports; renamed at its next ripple edit</td>
+</tr>
+<tr class="even">
+<td>A. Rename</td>
+<td>All four invariants met, names differ</td>
+<td>Role prefixes and <code>Show:</code> lines added in the fix pass
+before the day's pending final read; no extra read</td>
+</tr>
+<tr class="odd">
+<td>B. Re-time</td>
+<td>Parts present, a floor missed</td>
+<td>Section plan line first, then the day's minutes and item counts;
+delta read</td>
+</tr>
+<tr class="even">
+<td>C. Rewrite parts</td>
+<td>I2 or I3 missing</td>
+<td>Rewritten from the re-timed section plan; full read</td>
+</tr>
+<tr class="odd">
+<td>D. Re-plan</td>
+<td>Wrong engine or blocks (all ELA K to 5 days until blocks exist; a
+day that is all partner work)</td>
+<td>Section plan first, then class B or C</td>
+</tr>
+</tbody>
+</table></div>
+<p>This keeps the standing call that days are kept and checked, not
+redone: a day is rewritten only when its read fails or its section
+changed above it. Math K gets its planned single re-time pass (class B).
+The 48 math-4 pilot days wait for grade 4's own section run.</p>
+<p><strong>Chain order inside every phase:</strong> LESSON-DAY and the
+kit first, then section plans, then days. A day is never re-timed ahead
+of its section plan, and nothing above is edited to fit a day.</p>
+<h2 id="7-decisions-for-lemay">7. Decisions for Lemay</h2>
+<div class="tw"><table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Fork</th>
+<th>My answer</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Adopt role words plus <code>Show:</code> lines as the binding form,
+in every subject?</td>
+<td>Yes. It is the only version a script can check and a teacher can
+learn once</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Adopt the engine table as the end state, with
+<code>provisional</code> engines until each has one passing proof?</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Is a missed I2 or I3 a FIRM read fault on newly written days?</td>
+<td>Yes for new days; SOFT on legacy days until their course's retrofit.
+Share ranges stay SOFT</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Start section and day lanes on Dec 18 only if the kit is
+merged?</td>
+<td>Yes. Otherwise spend the pool on shape-free work</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Keep the non-core day hold until each subject's engine is
+proven?</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Interleaving in grade 3+ math now, report only first?</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td><code>problem-first</code>: allowed in math 6 to 12, capped at 1 in
+4 Understanding days, never the default?</td>
+<td>Yes. Our teachers are unknown and working from print; explicit is
+the safer default</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Pairings in a shared file, not in unit plans?</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Week view with three presets and a per-course pointer, built after
+day pages show?</td>
+<td>Yes; no free day length</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Rename signed-off science K to 3 days now?</td>
+<td>No, unless the sample read finds class C or D days there</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Ask the grade 2 teacher to review an ELA two-block day and a science
+run?</td>
+<td>Yes. It is the cheapest strong signal we have</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="8-risks-and-what-would-change-the-plan">8. Risks and what would
+change the plan</h2>
+<ul>
+<li><strong>Phase 1 slips past Dec 17.</strong> Then decision 4 applies.
+Writing a week of sections in seven subjects to the math slots costs
+more than an idle section lane.</li>
+<li><strong>The sample read finds most days in class C.</strong> Then
+retrofit approaches a rewrite (60M tokens or more), and the right move
+is to retrofit only courses going live and let the rest be rewritten as
+their grades come up.</li>
+<li><strong>The sample read finds most days in class A.</strong> Then
+the wording check was the problem and retrofit is cheap.</li>
+<li><strong>Teacher feedback.</strong> If a teacher finds
+<code>Rotation</code> unworkable in K or 1, or 25% solo too long in K,
+change the floor in engines.csv; the design absorbs that without a
+rewrite. If she finds the role words confusing outside math, decision 1
+is wrong and labels should lead.</li>
+<li><strong>Role prefixes read stiffly</strong> on arts and PE pages.
+Fallback: keep roles in the section plan only and let day headings be
+free, at the cost of checking days through their plan.</li>
+<li><strong>Too many engines.</strong> Seventeen rows is the upper
+bound. If a proof shows two engines write the same day
+(<code>language</code> and <code>people-skill</code> are candidates),
+merge them before binding.</li>
+<li><strong>Evidence is thin where we chose</strong> (arts, PE, seminar,
+K to 5 sources and investigations, every share). These are sensible
+defaults, not findings, and no public page should claim otherwise.</li>
+<li><strong>Codex follows the form, not the intent:</strong> days that
+carry a <code>Show:</code> line with no real check behind it. The read
+brief must ask what the teacher does with what students show.</li>
+<li><strong>Not rechecked today:</strong> the grade moderator in Sinha
+and Kapur, and every source marked (m). Open them before any figure goes
+on a public page such as RESEARCH-BASIS.md.</li>
+</ul>
+<p>Sources opened today: IES award page for Rohrer et al. 2020
+(ies.ed.gov, "Efficacy study of interleaved mathematics practice"); a
+TUM clearinghouse summary of Furtak et al. 2012; a university-press
+summary of Duke et al. 2021; a foundation blog on Sentance et al. 2019;
+a teacher newsletter on Marsh et al. 2021. The last four are secondary.
+Repository: AGENTS.md, HANDOFF.md, LESSON-DAY.md, COURSE-RUN.md,
+UNIT-PLAN.md, the subject approach pages, scripts/dayshape.py,
+defaults.py, chain.py, school_year.py, frames.csv, the sample days, and
+today's <code>dayshape.py report</code> and
+<code>school_year.py budget</code>.</p>
+</main></body></html>

@@ -23,7 +23,7 @@ credit: ours
 <g transform="translate(640 34) rotate(90)"><use href="#bar74"/><use href="#bar74" y="31"/><use href="#bar74" y="62"/><use href="#bar74" y="93"/><use href="#bar74" y="124"/><use href="#bar74" y="155"/></g>
 <path d="M473 69 H643 M473 144 H643" stroke="black" stroke-width="8"/>
 </svg>
-<p>The toy raft lies flat. Two rubber bands hold six sticks side by side. The pieces come apart on the table. In the toy fence the sticks stand apart, held by the bands.</p>
+<p>The toy raft lies flat. The pieces come apart on the table. In the toy fence the sticks stand up.</p>
 </div>
 
 <hr>

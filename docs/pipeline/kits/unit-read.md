@@ -54,7 +54,12 @@ list it under "For the layer above" with the exact suggested change; never edit 
 5. Time fits about 30 children in the day's minutes (show the arithmetic where it is tight); as a teacher with no prep
    time the unit can be taught well; the end test fits its minutes.
 6. {carries_check}
-7. Run `python -X utf8 scripts/unitplan.py check {course}` and report lines naming your units' sNN.md files (lines
+7. The grade below (skip in the lowest grade or band): for each skill the unit assumes from an earlier grade (its
+   readiness check, retrieval rows and `assumes` links), open the earlier grade's unit plan that teaches it, found by
+   the progression row or days.csv `retrieves`, and check it is taught there to the depth this unit leans on. A skill
+   this unit teaches again from scratch, or leans on with no earlier unit teaching it, goes under "For the layer
+   above" naming both units; it is FIRM only as a ladder gap (no grade teaches it). Never edit the earlier unit.
+8. Run `python -X utf8 scripts/unitplan.py check {course}` and report lines naming your units' sNN.md files (lines
    naming uNN-*.md section files are the layer below: list them for the layers below, do not fix them).
 
 ## Severity (AGENTS.md)

@@ -152,3 +152,12 @@ the tool against this brief, not the lesson norms. The reviewer never adds a goa
 kit header, and removes any goal ladder, grade or forced finish that slipped in; a light game touch that adds fun
 and keeps play open may stay (BASELINE rule 19, 2026-11-06). Its own question is the short test: if the tool fails one of the four
 questions, that is a blocker, and the fix is to make the real material more central, not to add a game.
+
+## Cleanroom builds (Lemay, 2026-12-12; moved here from the project notes 2026-12-17)
+
+Wrecking Yard (tools/wrecking-yard, plate No. 14, replacing Earthquake Table) and Chain Reaction (tools/chain-reaction,
+No. 15, reusing the yard's engine) are run by hand in Codex on the PC, a one-off exception to the tool-building hold.
+The approach is a cleanroom build: no repository context, the model picks the look, best product first, then whittled
+into compliance (accessibility and the rest). The prompts, which are also the tool specs, are in
+docs/pipeline/shared/curiosities/. Earthquake Table (an earlier build) fell short on openness and fun (a fixed 5x8
+grid, one breaker, a numbered tests ladder) and is kept as a parts bin.

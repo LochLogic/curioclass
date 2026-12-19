@@ -121,3 +121,342 @@ from_day,to_day,what,where,minutes,error,note
 74,75,s05-Q7find,Feedback,0,,Shared five-minute return.
 74,75,s05-Q7cite,Feedback,0,,Shared five-minute return.
 71,72,s05-P71,Return,0,,Return unscored audience notes with the same private cue as X71.
+76,78,sC-A76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+76,78,sC-B76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+76,78,sC-W76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+76,78,sC-C76,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+77,78,sC-T77,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+77,78,sC-O77,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+77,78,sC-M77,Feedback,0,,Both papers returned in one five-minute block. One priority per child.
+78,79,sC-X78,Return,0,,Private cue in the shared five-minute return.
+79,80,sC-A79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-B79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-W79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-C79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-T79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-O79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+79,80,sC-X79,Warm-up,0,,Written cue in closed folder during distribution. No extra minutes.
+78,79,sC-P78,Return,0,,Return with the exit and one private cue.
+143,145,sC-A143,Feedback,0,,Return both sittings together with one private priority during feedback.
+143,145,sC-B143,Feedback,0,,Return both sittings together with one private priority during feedback.
+144,145,sC-A144,Feedback,0,,Return both sittings together with one private priority during feedback.
+144,145,sC-B144,Feedback,0,,Return both sittings together with one private priority during feedback.
+145,146,sC-X145,Return,0,,Private return with a cue before the independent retry.
+146,147,sC-X146,Warm-up,0,,Written cue at distribution. Keep the separate deliberation readiness papers for section 10.1.
+80,81,s06-X80,Return,10,,Private written cue. Share one priority slot across all papers.
+81,82,s06-X81,Return,10,,Private written cue. Share one priority slot across all papers.
+81,82,s06-X81b,Return,0,,Private written cue. Share one priority slot across all papers.
+82,83,s06-X82,Return,10,,Private written cue. Share one priority slot across all papers.
+83,84,s06-X83,Return,10,,Private written cue. Share one priority slot across all papers.
+83,84,s06-X83b,Return,0,,Private written cue. Share one priority slot across all papers.
+84,85,s06-X84,Return,10,,Private written cue. Share one priority slot across all papers.
+84,85,s06-X84b,Return,0,,Private written cue. Share one priority slot across all papers.
+85,86,s06-X85,Return,10,,Private written cue. Share one priority slot across all papers.
+85,86,s06-X85b,Return,0,,Private written cue. Share one priority slot across all papers.
+86,87,s06-X86,Return,10,,Private written cue. Share one priority slot across all papers.
+86,87,s06-X86b,Return,0,,Private written cue. Share one priority slot across all papers.
+87,88,s06-X87,Return,10,,Private written cue. Share one priority slot across all papers.
+88,89,s06-X88,Return,10,,Private written cue. Share one priority slot across all papers.
+88,89,s06-X88b,Return,0,,Private written cue. Share one priority slot across all papers.
+89,90,s06-X89,Return,10,,Private written cue. Share one priority slot across all papers.
+89,90,s06-X89b,Return,0,,Private written cue. Share one priority slot across all papers.
+90,91,s06-X90,Return,10,,Private written cue. Share one priority slot across all papers.
+90,91,s06-X90b,Return,0,,Private written cue. Share one priority slot across all papers.
+91,92,s06-X91,Return,10,,Private written cue. Share one priority slot across all papers.
+92,93,s06-X92,Return,10,,Private written cue. Share one priority slot across all papers.
+92,93,s06-X92b,Return,0,,Private written cue. Share one priority slot across all papers.
+93,94,s06-X93,Return,10,,Private written cue. Share one priority slot across all papers.
+93,94,s06-X93b,Return,0,,Private written cue. Share one priority slot across all papers.
+94,96,s06-X94,Feedback,5,,Private written cue. Share one priority slot across all papers.
+94,96,s06-X94b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q1,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q1b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q1c,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q1d,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q2a,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q2al,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q2b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q2bt,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q2bd,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q2c,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q3a,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q3ai,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q3b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q3bt,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q3c,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q3cl,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q4a,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q4b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q4c,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q4cl,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q5a,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q5as,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q5b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q5bl,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q6,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q7,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q7a,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q7b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q7c,Feedback,0,,Private written cue. Share one priority slot across all papers.
+80,81,s06-P80,Return,0,,Private written cue. Share one priority slot across all papers.
+81,82,s06-P81,Return,0,,Private written cue. Share one priority slot across all papers.
+82,83,s06-P82,Return,0,,Private written cue. Share one priority slot across all papers.
+83,84,s06-P83,Return,0,,Private written cue. Share one priority slot across all papers.
+84,85,s06-P84,Return,0,,Private written cue. Share one priority slot across all papers.
+85,86,s06-P85,Return,0,,Private written cue. Share one priority slot across all papers.
+86,87,s06-P86,Return,0,,Private written cue. Share one priority slot across all papers.
+87,88,s06-P87,Return,0,,Private written cue. Share one priority slot across all papers.
+88,89,s06-P88,Return,0,,Private written cue. Share one priority slot across all papers.
+89,90,s06-P89,Return,0,,Private written cue. Share one priority slot across all papers.
+90,91,s06-P90,Return,0,,Private written cue. Share one priority slot across all papers.
+91,92,s06-P91,Return,0,,Private written cue. Share one priority slot across all papers.
+92,93,s06-P92,Return,0,,Private written cue. Share one priority slot across all papers.
+93,94,s06-P93,Return,0,,Private written cue. Share one priority slot across all papers.
+94,96,s06-P94,Feedback,0,,Private written cue. Share one priority slot across all papers.
+96,97,s06-R1,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R2,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R3,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R3L,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R4,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R5,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R5M,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R6,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R7,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R7b,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R8,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R8b,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R9,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+96,97,s06-R10,Warm-up,0,,Closed folder at distribution. No extra teaching or promised repair.
+95,96,s06-Q3cause,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q6b,Feedback,0,,Private written cue. Share one priority slot across all papers.
+95,96,s06-Q7d,Feedback,0,,Private written cue. Share one priority slot across all papers.
+96,97,s06-X96,Warm-up,0,,Return in a closed folder at distribution. Keep the correction separate from the initial retry. No additional repair time.
+97,98,s07-X97,Return,10,,Private cue. Share one priority slot across all papers.
+97,98,s07-X97b,Return,0,,Private cue. Share one priority slot across all papers.
+98,99,s07-X98,Return,10,,Private cue. Share one priority slot across all papers.
+98,99,s07-X98b,Return,0,,Private cue. Share one priority slot across all papers.
+99,100,s07-X99,Return,10,,Private cue. Share one priority slot across all papers.
+99,100,s07-X99b,Return,0,,Private cue. Share one priority slot across all papers.
+100,101,s07-X100,Return,10,,Private cue. Share one priority slot across all papers.
+100,101,s07-X100b,Return,0,,Private cue. Share one priority slot across all papers.
+101,102,s07-X101,Return,10,,Private cue. Share one priority slot across all papers.
+102,103,s07-X102,Return,10,,Private cue. Share one priority slot across all papers.
+103,104,s07-X103,Return,10,,Private cue. Share one priority slot across all papers.
+103,104,s07-X103b,Return,0,,Private cue. Share one priority slot across all papers.
+104,105,s07-X104,Return,10,,Private cue. Share one priority slot across all papers.
+104,105,s07-X104b,Return,0,,Private cue. Share one priority slot across all papers.
+105,106,s07-X105,Return,10,,Private cue. Share one priority slot across all papers.
+105,106,s07-X105b,Return,0,,Private cue. Share one priority slot across all papers.
+106,107,s07-X106,Return,10,,Private cue. Share one priority slot across all papers.
+107,108,s07-X107,Return,10,,Private cue. Share one priority slot across all papers.
+107,108,s07-X107b,Return,0,,Private cue. Share one priority slot across all papers.
+108,109,s07-X108,Return,10,,Private cue. Share one priority slot across all papers.
+109,110,s07-X109,Return,10,,Private cue. Share one priority slot across all papers.
+110,112,s07-X110,Feedback,5,,Private cue. Share one priority slot across all papers.
+110,112,s07-X110b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1a,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1c,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1c2,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1d,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1e,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q1e2,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q2a,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q2b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3c,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q3d,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q4a,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q4a2,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q4b,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q5,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q6,Feedback,0,,Private cue. Share one priority slot across all papers.
+111,112,s07-Q6b,Feedback,0,,Private cue. Share one priority slot across all papers.
+112,113,s07-X112,Warm-up,0,,"Private folder at distribution. Unscored note only, no promised repair."
+111,112,s07-Q6c,Feedback,0,,Share the private feedback slot. For H connect an evidence need to a public stake.
+97,98,s07-P97,Return,0,,Return with the exit. One shared priority for repair.
+97,98,s07-P97w,Return,0,,Return with the exit. One shared priority for repair.
+98,99,s07-P98,Return,0,,Return with the exit. One shared priority for repair.
+99,100,s07-P99,Return,0,,Return with the exit. One shared priority for repair.
+100,101,s07-P100,Return,0,,Return with the exit. One shared priority for repair.
+101,102,s07-P101,Return,0,,Return with the exit. One shared priority for repair.
+102,103,s07-P102,Return,0,,Return with the exit. One shared priority for repair.
+103,104,s07-P103,Return,0,,Return with the exit. One shared priority for repair.
+104,105,s07-P104,Return,0,,Return with the exit. One shared priority for repair.
+105,106,s07-P105,Return,0,,Return with the exit. One shared priority for repair.
+105,106,s07-P105w,Return,0,,Return with the exit. One shared priority for repair.
+106,107,s07-P106,Return,0,,Return with the exit. One shared priority for repair.
+107,108,s07-P107,Return,0,,Return with the exit. One shared priority for repair.
+99,100,s07-P99w,Return,0,,Return the log with the written task. One shared priority.
+100,101,s07-P100w,Return,0,,Return the log with the written task. One shared priority.
+101,102,s07-P101w,Return,0,,Return the log with the written task. One shared priority.
+102,103,s07-P102w,Return,0,,Return the log with the written task. One shared priority.
+104,105,s07-P104w,Return,0,,Return the log with the written task. One shared priority.
+106,107,s07-P106w,Return,0,,Return the log with the written task. One shared priority.
+107,108,s07-P107w,Return,0,,Return the log with the written task. One shared priority.
+108,109,s07-P108,Return,0,,With the exit in the same priority slot. No separate score.
+109,110,s07-P109,Return,0,,With the exit in the same priority slot. No separate score.
+109,110,s07-P109b,Return,0,,With the exit in the same priority slot. No separate score.
+109,110,s07-P109c,Return,0,,With the exit in the same priority slot. No separate score.
+110,112,s07-P110,Feedback,0,,With the exit in the same priority slot. No separate score.
+112,113,s07-R112C,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112K,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112A,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112M,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112E,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112FQ,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112OP,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112HUT,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+112,113,s07-R112Other,Warm-up,0,,Private folder at distribution. No extra teaching or promised repair.
+113,114,s08-X113a,Return,10,,Private cue in the shared priority block.
+113,114,s08-X113b,Return,0,,Private cue in the shared priority block.
+114,115,s08-X114,Return,10,,Private cue in the shared priority block.
+115,116,s08-X115,Return,10,,Private cue in the shared priority block.
+116,117,s08-X116a,Return,10,,Private cue in the shared priority block.
+116,117,s08-X116b,Return,0,,Private cue in the shared priority block.
+117,118,s08-X117,Return,10,,Private cue in the shared priority block.
+118,119,s08-X118,Return,10,,Private cue in the shared priority block.
+119,120,s08-X119,Return,10,,Private cue in the shared priority block.
+120,121,s08-X120a,Return,10,,Private cue in the shared priority block.
+120,121,s08-X120b,Return,0,,Private cue in the shared priority block.
+121,122,s08-X121a,Return,10,,Private cue in the shared priority block.
+121,122,s08-X121b,Return,0,,Private cue in the shared priority block.
+122,123,s08-X122,Return,10,,Private cue in the shared priority block.
+123,124,s08-X123,Return,10,,Private cue in the shared priority block.
+124,126,s08-X124a,Feedback,0,,Private cue in the shared priority block.
+124,126,s08-X124b,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q1a,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q1b,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q1c,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q1d,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q2a,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q2b,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q3a,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q3b,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q3c,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q4a,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q4b,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q4c,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q5,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q6a,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q6b,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q7a,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q7b,Feedback,0,,Private cue in the shared priority block.
+125,126,s08-Q7c,Feedback,0,,Private cue in the shared priority block.
+126,127,s08-X126,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126A,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126J,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126B,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126C,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126D,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126I,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126K,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126E,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126G,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126F,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+126,127,s08-R126H,Warm-up,0,,Private folder at distribution. Carry open needs without another score.
+113,114,s08-P113,Return,0,,Return with the private cue. Share the existing priority block.
+113,114,s08-P113w,Return,0,,Return with the private cue. Share the existing priority block.
+114,115,s08-P114,Return,0,,Return with the private cue. Share the existing priority block.
+118,119,s08-P118,Return,0,,Return with the private cue. Share the existing priority block.
+119,120,s08-P119,Return,0,,Return with the private cue. Share the existing priority block.
+120,121,s08-P120,Return,0,,Return with the private cue. Share the existing priority block.
+127,128,s09-X127,Return,10,,One private cue in the shared priority block. Retain other gaps.
+128,129,s09-X128,Return,10,,One private cue in the shared priority block. Retain other gaps.
+129,130,s09-X129,Return,10,,One private cue in the shared priority block. Retain other gaps.
+130,131,s09-X130,Return,10,,One private cue in the shared priority block. Retain other gaps.
+131,132,s09-X131,Return,10,,One private cue in the shared priority block. Retain other gaps.
+132,133,s09-X132,Return,10,,One private cue in the shared priority block. Retain other gaps.
+133,134,s09-X133,Return,10,,One private cue in the shared priority block. Retain other gaps.
+134,135,s09-X134,Return,10,,One private cue in the shared priority block. Retain other gaps.
+135,136,s09-X135,Return,10,,One private cue in the shared priority block. Retain other gaps.
+136,137,s09-X136,Return,10,,One private cue in the shared priority block. Retain other gaps.
+137,138,s09-X137,Return,10,,One private cue in the shared priority block. Retain other gaps.
+138,139,s09-X138S,Return,10,,One private cue in the shared priority block. Retain other gaps.
+139,140,s09-X139,Return,10,,One private cue in the shared priority block. Retain other gaps.
+140,142,s09-X140,Groups,5,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q1,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q2,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q3,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q4,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q5,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+141,142,s09-Q6,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+142,143,s09-R142AL,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142B,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142C,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142K,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142D,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142J,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142H,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142EI,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142FM,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142G,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-R142N,Directions,0,,Private folder at distribution. No repair inside the course check.
+142,143,s09-X142,Directions,0,,Private folder at distribution. No repair inside the course check.
+127,128,s09-P127,Return,0,,One private cue in the shared priority block. Retain other gaps.
+128,129,s09-P128,Return,0,,One private cue in the shared priority block. Retain other gaps.
+129,130,s09-P129,Return,0,,One private cue in the shared priority block. Retain other gaps.
+130,131,s09-P130,Return,0,,One private cue in the shared priority block. Retain other gaps.
+131,132,s09-P131,Return,0,,One private cue in the shared priority block. Retain other gaps.
+132,133,s09-P132,Return,0,,One private cue in the shared priority block. Retain other gaps.
+133,134,s09-P133,Return,0,,One private cue in the shared priority block. Retain other gaps.
+134,135,s09-P134,Return,0,,One private cue in the shared priority block. Retain other gaps.
+135,136,s09-P135,Return,0,,One private cue in the shared priority block. Retain other gaps.
+136,137,s09-P136,Return,0,,One private cue in the shared priority block. Retain other gaps.
+137,138,s09-P137,Return,0,,One private cue in the shared priority block. Retain other gaps.
+138,139,s09-P138,Return,0,,One private cue in the shared priority block. Retain other gaps.
+139,140,s09-P139,Return,0,,One private cue in the shared priority block. Retain other gaps.
+140,142,s09-P140,Groups,0,,One private cue in the shared priority block. Retain other gaps.
+146,147,sC-A146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-B146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-C146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-D146,Warm-up,0,,Return only the assigned pair privately with sC-X146 and one written cue at distribution.
+146,147,sC-R146a,Return and repair,10,G,"Section 10.1. Model for five minutes, then paired rehearsal and a fresh private mark in five."
+146,148,sC-R146b,Return and repair,10,H,"Section 10.1. Model for five minutes, then paired rehearsal and a fresh private mark in five."
+147,148,s10-X147,Reader,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+148,149,s10-X148,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+149,150,s10-X149,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+150,151,s10-X150,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+151,152,s10-X151,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+152,153,s10-X152,Return and repair,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+153,154,s10-X153,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+154,155,s10-X154,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+155,156,s10-X155,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+156,157,s10-X156,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+157,158,s10-X157,Return,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+158,160,s10-X158,Groups,5,,One priority contrast and fresh mark. Keep secondary needs on file.
+159,160,s10-P1,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P2,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P3,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P4,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P5,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P6,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P7,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P8,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P9,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P10,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P11,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P12,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-P13,Groups,0,,Return privately with one priority cue in the common feedback block.
+159,160,s10-U,Groups,0,,Return privately with one priority cue in the common feedback block.
+147,148,Topic reflection,Reflection,5,,Return privately with criterion cue. Revise independently and retain both versions.
+148,149,Inquiry notes,Inquiry,5,,Return privately with criterion cue. Revise independently and retain both versions.
+149,150,Planning slips,Planning,5,,Return privately with criterion cue. Revise independently and retain both versions.
+150,151,Source choices,Source page,5,,Return privately with criterion cue. Revise independently and retain both versions.
+151,152,Context labels,Revised,5,,Return privately with criterion cue. Revise independently and retain both versions.
+152,153,Evidence notes,Evidence,5,,Return privately with criterion cue. Revise independently and retain both versions.
+153,154,Argument display,Dated,5,,Return privately with criterion cue. Revise independently and retain both versions.
+154,155,First critique,Later,5,,Return privately with criterion cue. Revise independently and retain both versions.
+155,156,Strategy notes,Strategy,5,,Return privately with criterion cue. Revise independently and retain both versions.
+156,157,Decision and predictions,Decision record,5,,Return privately with criterion cue. Revise independently and retain both versions.
+157,158,Implementation,Implementation,5,,Return privately with criterion cue. Revise independently and retain both versions.
+158,159,Reflection and argument,Organize,0,,Return privately with criterion cue. Revise independently and retain both versions.
+147,148,s10-P147,Reflection,0,,Return with Topic reflection at distribution in this block. Same paper and revision time.
+148,149,s10-P148,Inquiry,0,,Return with Inquiry notes at distribution in this block. Same paper and revision time.
+149,150,s10-P149,Planning,0,,Return with Planning slips at distribution in this block. Same paper and revision time.
+150,151,s10-P150,Source page,0,,Return with Source choices at distribution in this block. Same paper and revision time.
+151,152,s10-P151,Revised,0,,Return with Context labels at distribution in this block. Same paper and revision time.
+152,153,s10-P152,Evidence,0,,Return with Evidence notes at distribution in this block. Same paper and revision time.
+153,154,s10-P153,Dated,0,,Return with Argument display at distribution in this block. Same paper and revision time.
+154,155,s10-P154,Later,0,,Return with First critique at distribution in this block. Same paper and revision time.

@@ -1,0 +1,7 @@
+english-language-arts-grade-4 4 s04-E1-message,s04-E1-summary,s04-E1-topic,s04-E1-detail,s04-E1-links,s04-E1-precision,s04-E1-close,s04-E1-reader,s04-E1-inference,s04-E1-relevance
+english-language-arts-grade-5 1 s01-A22A2,s01-A22B1,s01-A22C1,s01-A22C2,s01-A22C3,s01-A22H
+english-language-arts-grade-5 1 s01-A38A1,s01-A38A2,s01-A38B1,s01-A38B2,s01-A38B3,s01-A38B4,s01-A38C1,s01-A38C2,s01-A38D1,s01-A38D2,s01-A38D3,s01-A38E1,s01-A38E2,s01-A38F1,s01-A38F2,s01-A38G1,s01-A38G2,s01-A38G3,s01-A38G4,s01-A38H1,s01-A38H2,s01-A38I1,s01-A38I2,s01-A38I3,s01-A38J1,s01-A38J2,s01-A38K1,s01-A38K2,s01-A38K3
+english-language-arts-grade-5 4 s04-A146A,s04-A146B,s04-A146C,s04-A151G,s04-X155,s04-X155B,s04-A141F
+social-studies-grade-4 6 s06-F3d,s06-F4g,s06-F2a,s06-P132-1
+social-studies-grade-5 2 s02-Q3a,s02-Q3b,s02-Q8a,s02-Q8b
+social-studies-grade-4 6 s06-M5b,s06-M5c,s06-M5m,s06-M5w,s06-M5l,s06-M2-we

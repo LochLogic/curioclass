@@ -612,3 +612,442 @@ s05-P72-scale,1748 belongs halfway between 1740 and 1750.,,,x,Compare elapsed ye
 s05-P75-limit,An old source cannot tell us anything.,,,x,A source can support some claims while leaving others open.
 s05-Q8,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception, such as crossing out the mill once the bridge is placed. Misses that earlier developments last. Replot each event on its own year with equal spaces."
 s05-Q9,Each later event replaced the earlier one.,,,P,"Use only for this stated misconception, such as saying the market ended when the ferry began. Misses overlapping chronology. Draw the three bands in parallel and mark the shared years."
+sC-A76,Washington wrote to himself.,,,x,Separate the signer from the person asked to act.
+sC-B76,Only Americans were there.,,,x,Missing detail is different from disagreement.
+sC-W76,C is automatically better because it is newer.,,,x,Fit the account to the question.
+sC-C76,Only the people in matching uniforms won.,,,x,Clothes alone do not identify the receiving forces.
+sC-T77,Use seven evenly spaced letters.,,,x,"Count elapsed years, including empty ones."
+sC-O77,Both occurred on one day.,,,x,An equal year does not imply an equal month.
+sC-M77,It is 100 km because the bar says 100.,,,x,Measure between dot centers and compare to the whole bar.
+sC-X78,Two names prove two witnesses.,,,x,Trace the information back to the person who saw it.
+sC-A79,The seedlings wrote it.,,,x,Separate the writer from the people being asked.
+sC-B79,They disagree because the line and entry happened at different times.,,,x,Compare the moments covered.
+sC-W79,The earlier report must be better.,,,x,Check what each observer could see.
+sC-C79,Everyone in town came.,,,x,A count of visitors cannot show what the whole town wanted.
+sC-T79,Put all letters on separate ticks.,,,x,Two events share a year.
+sC-O79,The two projects were the same.,,,x,A shared date can link different kinds of changes.
+sC-X79,Five marks mean 75 meters.,,,x,Count gaps between marks.
+sC-P78,A larger number always wins.,,,x,Compare the objects counted.
+sC-A143,The king rejected the petition because Congress declared independence in 1776.,,,x,Check which action happened first and how it affected the choices available.
+sC-B143,"France joined the alliance on July 4, 1776.",,,x,Distinguish meeting a condition from completing the agreement.
+sC-A144,Only free children could learn to read.,,,x,Look for the two groups in each account.
+sC-B144,Every child had an equal chance because slavery ended.,,,x,Separate the legal change from evidence of access and continuing segregation.
+sC-X145,Rain usually slows trips.,,,x,Use the order of events in this log.
+sC-X146,Children can borrow alone now.,,,x,Check the condition on the later notice.
+s06-X80,I like big maps.,,,H,Use the H contrast. Judge this component independently.
+s06-X81,All three presidents had the same policies instead of separate advisers.,,,I,Use the I contrast. Judge this component independently.
+s06-X81b,Asking proves success.,,,A,Use the A contrast. Judge this component independently.
+s06-X82,The parties had identical policies.,,,I,Use the I contrast. Judge this component independently.
+s06-X82,"Jefferson was first, so nobody left office.",,,V,Use the V contrast. Judge this component independently.
+s06-X82,The transfer created the first parties.,,,X,Use the X contrast. Judge this component independently.
+s06-X83,An aim proves every trade goal succeeded.,,,A,Use the A contrast. Judge this component independently.
+s06-X83b,Empty land meant no risk.,,,B,Use the B contrast. Judge this component independently.
+s06-X83b,France gave everyone’s consent.,,,W,Use the W contrast. Judge this component independently.
+s06-X84,The United States bought empty land.,,,B,Use the B contrast. Judge this component independently.
+s06-X84b,France signed for every nation.,,,W,Use the W contrast. Judge this component independently.
+s06-X85,Latitude goes on the west scale.,,,C,Use the C contrast. Judge this component independently.
+s06-X85b,River travel always follows the straight connector.,,,K,Use the K contrast. Judge this component independently.
+s06-X86,Sacagawea alone guided every mile and supplied everything.,,,J,Use the J contrast. Judge this component independently.
+s06-X86b,Arrival proves every nation surrendered authority.,,,W,Use the W contrast. Judge this component independently.
+s06-X87,Sailors freely signed up.,,,D,Use the D contrast. Judge this component independently.
+s06-X87,Blocking trade could never provoke conflict.,,,Z,Use the Z contrast. Judge this component independently.
+s06-X87,Demands establish Native consent.,,,W,Use the W contrast. Judge this component independently.
+s06-X88,Americans won every event.,,,M,Use the M contrast. Judge this component independently.
+s06-X88,One celebration proves everyone gained.,,,T,Use the T contrast. Judge this component independently.
+s06-X88b,Winning in January caused the December signing.,,,N,Use the N contrast. Judge this component independently.
+s06-X89,Only the coast can have mills.,,,O,Use the O contrast. Judge this component independently.
+s06-X89b,A line alone proves trade changed.,,,E,Use the E contrast. Judge this component independently.
+s06-X90,Equal totals mean equal productivity.,,,F,Use the F contrast. Judge this component independently.
+s06-X90,Machines are human capital.,,,P,Use the P contrast. Judge this component independently.
+s06-X90b,Everyone automatically gets a raise.,,,Q,Use the Q contrast. Judge this component independently.
+s06-X91,One shipping route proves change.,,,E,Use the E contrast. Judge this component independently.
+s06-X91,Everything stayed on the coast.,,,O,Use the O contrast. Judge this component independently.
+s06-X92,Apprentices’ crowded rooms are an external cost.,,,G,Use the G contrast. Judge this component independently.
+s06-X92b,Every harm is external.,,,G,Use the G contrast. Judge this component independently.
+s06-X93,Every gain arrived immediately for everyone.,,,R,Use the R contrast. Judge this component independently.
+s06-X93b,People freely chose enslavement.,,,S,Use the S contrast. Judge this component independently.
+s06-X94,All workers everywhere gained equally.,,,T,Use the T contrast. Judge this component independently.
+s06-X94,Wage work was legally identical to enslavement.,,,U,Use the U contrast. Judge this component independently.
+s06-X94b,"I like growth, so it was good.",,,H,Use the H contrast. Judge this component independently.
+s06-X94b,Wages and fewer whales. That is my whole evidence list.,,,Y,Use the Y contrast. Judge this component independently.
+s06-Q1,"Jefferson, Washington, Adams.",,,V,Use the V contrast. Judge this component independently.
+s06-Q1b,Parties first began in 1801.,,,X,Use the X contrast. Judge this component independently.
+s06-Q1b,Presidents had identical policies.,,,I,Use the I contrast. Judge this component independently.
+s06-Q1c,Wanting peace made peace certain.,,,A,Use the A contrast. Judge this component independently.
+s06-Q1d,Nomination proves success.,,,A,Use the A contrast. Judge this component independently.
+s06-Q2a,It opened empty land without inhabitants.,,,B,Use the B contrast. Judge this component independently.
+s06-Q2al,France signed on behalf of every nation.,,,W,Use the W contrast. Judge this component independently.
+s06-Q2b,Both north numbers go on the west scale.,,,C,Use the C contrast. Judge this component independently.
+s06-Q2bt,Draw a straight connector.,,,K,Use the K contrast. Judge this component independently.
+s06-Q2bt,Stop at the claim because all travel was inside it.,,,L,Use the L contrast. Judge this component independently.
+s06-Q2bd,Due north along a straight line.,,,K,Use the K contrast. Judge this component independently.
+s06-Q2c,She alone guided every mile.,,,J,Use the J contrast. Judge this component independently.
+s06-Q3a,Blocking trade never matters.,,,Z,Use the Z contrast. Judge this component independently.
+s06-Q3ai,Sailors joined voluntarily.,,,D,Use the D contrast. Judge this component independently.
+s06-Q3b,Three United States victories.,,,M,Use the M contrast. Judge this component independently.
+s06-Q3bt,The battle brought about the signature.,,,N,Use the N contrast. Judge this component independently.
+s06-Q3c,Every event was a victory.,,,M,Use the M contrast. Judge this component independently.
+s06-Q3cl,One celebration proves everyone benefited.,,,T,Use the T contrast. Judge this component independently.
+s06-Q4a,All five belong on the coast.,,,O,Use the O contrast. Judge this component independently.
+s06-Q4b,Every gain ends on payday.,,,R,Use the R contrast. Judge this component independently.
+s06-Q4b,Enslaved people chose a lost opportunity.,,,S,Use the S contrast. Judge this component independently.
+s06-Q4b,Wage earners were legally enslaved.,,,U,Use the U contrast. Judge this component independently.
+s06-Q4c,All production moved to coastal docks.,,,O,Use the O contrast. Judge this component independently.
+s06-Q4cl,A line between places proves change.,,,E,Use the E contrast. Judge this component independently.
+s06-Q5a,All 12 spools are the gain.,,,F,Use the F contrast. Judge this component independently.
+s06-Q5as,"Training includes buying the machine, so 7.",,,P,Use the P contrast. Judge this component independently.
+s06-Q5b,The machine is the worker’s human capital.,,,P,Use the P contrast. Judge this component independently.
+s06-Q5bl,More output guarantees higher wages.,,,Q,Use the Q contrast. Judge this component independently.
+s06-Q6,Both harms are external.,,,G,Use the G contrast. Judge this component independently.
+s06-Q7,My favorite work is in a mill.,,,H,Use the H contrast. Judge this component independently.
+s06-Q7a,Averill promises everyone an education.,,,T,Use the T contrast. Judge this component independently.
+s06-Q7b,Copying two lines explains them.,,,Y,Use the Y contrast. Judge this component independently.
+s06-Q7c,Every woman actually got an education.,,,T,Use the T contrast. Judge this component independently.
+s06-Q7c,Both accounts prove legal enslavement.,,,U,Use the U contrast. Judge this component independently.
+s06-P80,Which color is prettiest?,,,H,Use the H contrast. Judge this component independently.
+s06-P81,Both offices have identical duties.,,,I,Use the I contrast. Judge this component independently.
+s06-P82,Parties began after the handover.,,,X,Use the X contrast. Judge this component independently.
+s06-P83,A goal proves increased sales.,,,A,Use the A contrast. Judge this component independently.
+s06-P84,Travel ignores rivers.,,,K,Use the K contrast. Judge this component independently.
+s06-P85,Read west as latitude.,,,C,Use the C contrast. Judge this component independently.
+s06-P86,Only one person made the journey possible.,,,J,Use the J contrast. Judge this component independently.
+s06-P87,All joined freely.,,,D,Use the D contrast. Judge this component independently.
+s06-P88,All groups celebrated equally.,,,T,Use the T contrast. Judge this component independently.
+s06-P89,Only coastal sites could make cloth.,,,O,Use the O contrast. Judge this component independently.
+s06-P90,Ignore hours and compare totals only.,,,F,Use the F contrast. Judge this component independently.
+s06-P91,The route has no date so it proves change.,,,E,Use the E contrast. Judge this component independently.
+s06-P92,A worker’s injury is external.,,,G,Use the G contrast. Judge this component independently.
+s06-P93,Field workers freely chose enslavement.,,,S,Use the S contrast. Judge this component independently.
+s06-P94,Three copied facts need no links.,,,Y,Use the Y contrast. Judge this component independently.
+s06-R1,Asking fixed delays.,,,A,Use the A contrast. Judge this component independently.
+s06-R2,Signing proves consent from all.,,,W,Use the W contrast. Judge this component independently.
+s06-R2,No one lived there.,,,B,Use the B contrast. Judge this component independently.
+s06-R3,A because the axes switch.,,,C,Use the C contrast. Judge this component independently.
+s06-R3,The winding river has to be straight.,,,K,Use the K contrast. Judge this component independently.
+s06-R3L,Both segments stay inside.,,,L,Use the L contrast. Judge this component independently.
+s06-R4,One guide did everything.,,,J,Use the J contrast. Judge this component independently.
+s06-R5,Lost trade cannot cause conflict.,,,Z,Use the Z contrast. Judge this component independently.
+s06-R5,Service was voluntary.,,,D,Use the D contrast. Judge this component independently.
+s06-R5M,July caused June.,,,N,Use the N contrast. Judge this component independently.
+s06-R5M,One town proves everyone celebrated.,,,T,Use the T contrast. Judge this component independently.
+s06-R6,A route alone proves change.,,,E,Use the E contrast. Judge this component independently.
+s06-R6,Production stayed coastal.,,,O,Use the O contrast. Judge this component independently.
+s06-R7,All runs have identical productivity.,,,F,Use the F contrast. Judge this component independently.
+s06-R7,Equipment is human capital.,,,P,Use the P contrast. Judge this component independently.
+s06-R7b,All productivity gains guarantee pay.,,,Q,Use the Q contrast. Judge this component independently.
+s06-R8,Only the injury is external.,,,G,Use the G contrast. Judge this component independently.
+s06-R8b,The injury is external.,,,G,Use the G contrast. Judge this component independently.
+s06-R9,Work is fine because I like it.,,,H,Use the H contrast. Judge this component independently.
+s06-R9,Two copied notes explain themselves.,,,Y,Use the Y contrast. Judge this component independently.
+s06-R9,Everyone had both experiences.,,,T,Use the T contrast. Judge this component independently.
+s06-R10,Workers chose bondage.,,,S,Use the S contrast. Judge this component independently.
+s06-R10,Walking out was equally possible under slavery.,,,U,Use the U contrast. Judge this component independently.
+s06-R10,Every effect ended immediately.,,,R,Use the R contrast. Judge this component independently.
+s06-Q3cause,Trade rights could never lead to war.,,,Z,Address within the same component.
+s06-Q6b,Worker pay is the external benefit.,,,G,Address within the same component.
+s06-Q7d,Both writers say everyone succeeded.,,,T,Address within the same component.
+s06-X96,I prefer my old answer. I will just guess.,,,H,An unsupported preference replaces the correction. Return to evidence from the selected task.
+s06-P80-map,Nothing changed.,,,x,Compare the extent of the claims.
+s06-P80-people,The land was empty.,,,B,Look for evidence of communities.
+s06-P80-border,A line tells the whole story.,,,x,Compare the two sources.
+s06-P89-water,Both places only help ships load.,,,O,Separate waterpower from sheltered loading.
+s07-X97,What color is the exhibit sign?,,,H,Compare with the corresponding idea in the key.
+s07-X97b,I just like my question.,,,H,Compare with the corresponding idea in the key.
+s07-X98,He already controlled all their lands.,,,B,Compare with the corresponding idea in the key.
+s07-X98b,Joining made him king of every nation.,,,B,Compare with the corresponding idea in the key.
+s07-X99,It created their first authority to decide.,,,I,Compare with the corresponding idea in the key.
+s07-X99b,"Yes, only writing makes government possible.",,,I,Compare with the corresponding idea in the key.
+s07-X100,The Court passed the Worcester Act.,,,A,Compare with the corresponding idea in the key.
+s07-X100b,Legal permission means everyone agreed.,,,J,Compare with the corresponding idea in the key.
+s07-X101,The Court ordered removal.,,,A,Compare with the corresponding idea in the key.
+s07-X101,The treaty proves everyone left willingly.,,,J,Compare with the corresponding idea in the key.
+s07-X102,They claimed control over every nation's land.,,,B,Compare with the corresponding idea in the key.
+s07-X103,Everyone chose a pleasant trip.,,,J,Compare with the corresponding idea in the key.
+s07-X103b,All followed a single march.,,,K,Compare with the corresponding idea in the key.
+s07-X103b,The nations ceased to exist.,,,C,Compare with the corresponding idea in the key.
+s07-X104,Everyone in each group agreed.,,,D,Compare with the corresponding idea in the key.
+s07-X104,They simply disagreed.,,,R,Compare with the corresponding idea in the key.
+s07-X104,The older source must be false.,,,S,Compare with the corresponding idea in the key.
+s07-X104b,Understanding his reason makes force fair.,,,L,Compare with the corresponding idea in the key.
+s07-X105,Northern measures ended slavery everywhere.,,,V,Compare with the corresponding idea in the key.
+s07-X105b,Everyone became free in 1804.,,,M,Compare with the corresponding idea in the key.
+s07-X106,"The ban freed everyone, making this impossible.",,,E,Compare with the corresponding idea in the key.
+s07-X107,Tubman drove a passenger train.,,,N,Compare with the corresponding idea in the key.
+s07-X107,One speaker ended slavery alone.,,,G,Compare with the corresponding idea in the key.
+s07-X107b,Freedom automatically brought equal rights.,,,O,Compare with the corresponding idea in the key.
+s07-X108,He wrote as an enslaver.,,,Q,Compare with the corresponding idea in the key.
+s07-X108,His viewpoint makes everything false.,,,F,Compare with the corresponding idea in the key.
+s07-X109,Nobody made requests in writing before today.,,,P,Compare with the corresponding idea in the key.
+s07-X109,Posting an argument guarantees change.,,,G,Compare with the corresponding idea in the key.
+s07-X110,Wanting freedom guaranteed success.,,,T,Compare with the corresponding idea in the key.
+s07-X110b,They picked someone. He earned money.,,,H,Compare with the corresponding idea in the key.
+s07-X110b,Keeping earnings challenged control of labor. That is my only evidence.,,,U,Compare with the corresponding idea in the key.
+s07-Q1a,Worcester ordered removal.,,,A,Compare with the corresponding idea in the key.
+s07-Q1a,Printing first established Cherokee government.,,,I,Compare with the corresponding idea in the key.
+s07-Q1b,He governed every nation.,,,B,Compare with the corresponding idea in the key.
+s07-Q1c,The Supreme Court signed it.,,,A,Compare with the corresponding idea in the key.
+s07-Q1c2,Everyone freely agreed to move.,,,J,Compare with the corresponding idea in the key.
+s07-Q1c2,The Court authorized forced removal.,,,A,Compare with the corresponding idea in the key.
+s07-Q1d,They demanded power over every nation.,,,B,Compare with the corresponding idea in the key.
+s07-Q1e,People freely chose a trip.,,,J,Compare with the corresponding idea in the key.
+s07-Q1e2,All marched together in 1838.,,,K,Compare with the corresponding idea in the key.
+s07-Q1e2,No nation survived.,,,C,Compare with the corresponding idea in the key.
+s07-Q2a,Everyone on either side agreed.,,,D,Compare with the corresponding idea in the key.
+s07-Q2a,They just had different opinions.,,,R,Compare with the corresponding idea in the key.
+s07-Q2b,Settler demand made forced removal right.,,,L,Compare with the corresponding idea in the key.
+s07-Q2b,The older view must be wrong.,,,S,Compare with the corresponding idea in the key.
+s07-Q3,All eight measures took effect together in 1804.,,,M,Compare with the corresponding idea in the key.
+s07-Q3b,New Jersey freed everyone in 1804.,,,M,Compare with the corresponding idea in the key.
+s07-Q3c,Northern abolition ended slavery nationwide.,,,V,Compare with the corresponding idea in the key.
+s07-Q3d,The ban freed everyone aboard.,,,E,Compare with the corresponding idea in the key.
+s07-Q4a,Tubman operated a train.,,,N,Compare with the corresponding idea in the key.
+s07-Q4a,One person ended slavery alone.,,,G,Compare with the corresponding idea in the key.
+s07-Q4a,Freedom already guaranteed equality.,,,O,Compare with the corresponding idea in the key.
+s07-Q4a2,Garrison ended slavery single-handedly.,,,G,Compare with the corresponding idea in the key.
+s07-Q4b,He wrote as an enslaver.,,,Q,Compare with the corresponding idea in the key.
+s07-Q4b,Having a view made his account worthless.,,,F,Compare with the corresponding idea in the key.
+s07-Q5,Neither method existed earlier.,,,P,Compare with the corresponding idea in the key.
+s07-Q5,A single rally ends exclusion.,,,G,Compare with the corresponding idea in the key.
+s07-Q6,Wanting freedom always brought immediate success.,,,T,Compare with the corresponding idea in the key.
+s07-Q6b,They chose officers. He spoke.,,,H,Compare with the corresponding idea in the key.
+s07-Q6b,Choosing officers challenged outside rule. I used only M.,,,U,Compare with the corresponding idea in the key.
+s07-X112,"I wanted it, so it happened.",,,T,An aim alone cannot show the outcome. Feedback only.
+s07-Q6c,I like the question.,,,H,Preference supplies no reason the inquiry matters to another reader.
+s07-P97,A boundary tells us who voted.,,,H,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P97w,The line proves everyone agreed.,,,J,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P98,The meeting was about naming a single ruler.,,,B,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P99,Only people who ruled could read the news.,,,I,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P100,The Supreme Court gave permission to negotiate.,,,A,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P101,The Supreme Court made the removal law.,,,A,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P102,One writer spoke for all Native nations.,,,B,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P103,Every arrow represents the same Cherokee march.,,,K,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P104,He thought that because it was his opinion.,,,R,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P105,Every state gets F because Northern laws ended slavery everywhere.,,,V,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P105w,Both families agreed to move.,,,J,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P106,Both lines document a sale.,,,H,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P107,One speaker did all the work alone.,,,G,Check the relevant clue separately. Accept equivalent supported responses.
+s07-P99w,Printing.,,,I,Check the review label before adding the next idea.
+s07-P100w,Newspaper readers gained that power by reading.,,,I,Check the review label before adding the next idea.
+s07-P101w,The Supreme Court.,,,A,Check the review label before adding the next idea.
+s07-P102w,A leader of every nation.,,,B,Check the review label before adding the next idea.
+s07-P104w,Everyone in that nation agreed.,,,D,Check the review label before adding the next idea.
+s07-P106w,Everyone agreed to the work.,,,J,Check the review label before adding the next idea.
+s07-P107w,One speech automatically changes the law.,,,G,Check the review label before adding the next idea.
+s07-P108,He was the enslaver who stopped the lessons.,,,Q,Check this component separately. Accept equivalent supported answers.
+s07-P109,The students must have written it because they delivered the request.,,,x,Check this component separately. Accept equivalent supported answers.
+s07-P109b,The notice brought every gardener to help.,,,G,Check this component separately. Accept equivalent supported answers.
+s07-P109c,Everyone must have seen it.,,,G,Check this component separately. Accept equivalent supported answers.
+s07-P110,Three names and dates prove my claim.,,,H,Check this component separately. Accept equivalent supported answers.
+s07-R112C,The nation no longer governs.,,,C,Check this component separately. Accept equivalent supported answers.
+s07-R112K,All removals happened together in 1838.,,,K,Check this component separately. Accept equivalent supported answers.
+s07-R112A,The Court ordered removal.,,,A,Check this component separately. Accept equivalent supported answers.
+s07-R112M,Everyone would be free this year.,,,M,Check this component separately. Accept equivalent supported answers.
+s07-R112E,The ban ended all sales.,,,E,Check this component separately. Accept equivalent supported answers.
+s07-R112FQ,Leaving out names means his whole account is false.,,,F,Check this component separately. Accept equivalent supported answers.
+s07-R112OP,The earlier action had nothing to do with equal treatment.,,,O,Check this component separately. Accept equivalent supported answers.
+s07-R112HUT,They asked. A lamp appeared.,,,H,Check this component separately. Accept equivalent supported answers.
+s07-R112Other,I am done.,,,x,Check this component separately. Accept equivalent supported answers.
+s08-X113a,Which color do I like?,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X113b,I enjoy battle stories.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X114,Lincoln founded the whole party alone.,,,J,Mark only this gap. Accept equivalent supported reasoning.
+s08-X114,The party dispute had nothing to do with slavery.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X115,They wanted only lower taxes.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X116a,They were unrelated.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X116b,The document lists two separate problems with no link.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-X117,Grant defeated Lee at Gettysburg and ended the war.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-X118,Hearing the order ended all control instantly.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-X118,Legal change erased all later injustice.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X119,Lincoln alone amended the Constitution.,,,C,Mark only this gap. Accept equivalent supported reasoning.
+s08-X119,The order already covered loyal states.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120a,The 14th gave everyone the vote.,,,I,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120a,Only white citizens had protection.,,,K,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120a,All citizens could safely vote immediately.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X120b,The amendment stopped every exclusion.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X121a,Officials acted without Black participation.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-X121b,Only officials kept the school open.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-X122,The amendments disappeared when troops withdrew.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-X123,It mentions parties and states.,,,E,Mark only this gap. Accept equivalent supported reasoning.
+s08-X124a,War was interesting.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X124b,Texas mentioned slavery. Kentucky mentioned homes.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1a,Territories and parties were unrelated.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1b,Elections just came earlier.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1c,Immediate equality and permanent safety.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q1d,The outcomes just happened next.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q2a,P is Vicksburg and V is Gettysburg.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q2b,Grant led the Confederacy against Lee at Gettysburg.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q3a,Lincoln created the party alone.,,,J,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q3b,The order freed everyone nationwide.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q3c,Lincoln changed the Constitution by signing orders.,,,C,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4a,All slave states were covered.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4b,All three ended slavery.,,,I,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4b,Only white citizens gained protection.,,,K,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q4c,Freedom guaranteed everyone land.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q5,It lists laws and violence.,,,E,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q6a,They waited for a president to act.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q6b,The vote never affected who could represent people.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q7a,It was a good war.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q7b,Both sources are old.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-Q7c,G says territories. E says land.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-X126,A correction needs no evidence.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126A,Their concern had nothing to do with slavery.,,,A,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126J,Being nominated proves he alone founded it.,,,J,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126B,Grant's Confederate army surrendered to Union commander Lee.,,,B,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126C,Only presidents can enforce it.,,,C,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126D,Every part of every seceded state was included.,,,D,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126I,It only ends slavery.,,,I,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126K,Only white citizens receive this protection.,,,K,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126E,It mentions conventions.,,,E,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126G,It has words about demands.,,,G,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126F,People took no action for their rights.,,,F,Mark only this gap. Accept equivalent supported reasoning.
+s08-R126H,A written right proves everyone was safe.,,,H,Mark only this gap. Accept equivalent supported reasoning.
+s08-P113,They only debated the boundary.,,,A,Accept other accurate evidence. Use the cue only for this gap.
+s08-P113w,Everyone chose where to go.,,,x,Accept other accurate evidence. Use the cue only for this gap.
+s08-P114,The treaty came just before secession.,,,x,Accept other accurate evidence. Use the cue only for this gap.
+s08-P118,"July 4, Vicksburg.",,,B,Accept other accurate evidence. Use the cue only for this gap.
+s08-P119,The president can amend it by order.,,,C,Accept other accurate evidence. Use the cue only for this gap.
+s08-P120,It requires states to propose amendments.,,,I,Accept other accurate evidence. Use the cue only for this gap.
+s09-X127,Only our class grade matters.,,,N,Address only this misconception. Allow equivalent supported reasoning.
+s09-X128,The Constitution made every school equal.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-X128,Children freely chose separation.,,,L,Address only this misconception. Allow equivalent supported reasoning.
+s09-X129,A protected voter could always vote safely.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-X130,Black communities waited for outsiders to act.,,,B,Address only this misconception. Allow equivalent supported reasoning.
+s09-X130,Moving ended every racial barrier.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-X131,Every advocate agreed.,,,C,Address only this misconception. Allow equivalent supported reasoning.
+s09-X131,The 14th already secured women's votes.,,,K,Address only this misconception. Allow equivalent supported reasoning.
+s09-X132,No woman voted before 1920.,,,D,Address only this misconception. Allow equivalent supported reasoning.
+s09-X132,Sex protection ended every racial barrier.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-X133,Brown made every school immediately equal.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-X134,King did all the organizing alone.,,,M,Address only this misconception. Allow equivalent supported reasoning.
+s09-X135,The 1964 Act guaranteed complete equality.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-X135,Later dates prove the march caused both laws.,,,F,Address only this misconception. Allow equivalent supported reasoning.
+s09-X136,Both movements had identical goals.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-X136,Women stopped organizing in 1920.,,,J,Address only this misconception. Allow equivalent supported reasoning.
+s09-X137,They were the same law.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-X137,Only nondisabled helpers made decisions.,,,H,Address only this misconception. Allow equivalent supported reasoning.
+s09-X138S,They sought exactly the same school ruling.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-X138S,The later date alone proves they copied another movement.,,,F,Address only this misconception. Allow equivalent supported reasoning.
+s09-X139,Every movement sought the same legal gain.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-X139,March dates prove they caused the ruling.,,,F,Address only this misconception. Allow equivalent supported reasoning.
+s09-X140,Both laws gave everyone equal access.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-X140,Colorado voted in 1893. An entrance has a barrier.,,,G,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q1,The institutions waited for help.,,,B,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q1,School separation was a free choice.,,,L,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q1,Equal protection removed every obstacle.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q2,All advocates opposed Black men's voting.,,,C,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q2,The 14th secured women's votes.,,,K,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q2,Organizing ended in 1920.,,,J,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q3,Every woman could now vote safely.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q3,Every woman first voted in 1920.,,,D,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q3,Citizenship alone had already guaranteed the vote.,,,K,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q4,Only nondisabled helpers led the action.,,,H,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q4,The movements were unrelated.,,,I,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q4,Both groups wanted the same lunch counter ruling.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q5,The dates prove causation.,,,F,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q5,The sit-in alone produced every later gain.,,,M,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q6,E concerns voting. F2 concerns protest.,,,G,Address only this misconception. Allow equivalent supported reasoning.
+s09-Q6,One law guaranteed everyone equal access.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142AL,Passengers freely chose it.,,,L,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142AL,Constitutional protection prevented the rule.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142B,Communities did nothing.,,,B,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142C,All supporters opposed women's votes.,,,C,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142K,Citizenship automatically granted women's votes.,,,K,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142D,No woman voted before 1920.,,,D,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142J,Advocacy had ended.,,,J,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142H,Helpers alone led.,,,H,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142EI,These protections have no connection.,,,I,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142EI,Both movements had identical needs.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142FM,The later date proves the cause.,,,F,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142FM,One request caused every change.,,,M,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142G,The dates were 1917 and 1942.,,,G,Address only this misconception. Allow equivalent supported reasoning.
+s09-R142N,Only grades matter.,,,N,Address only this misconception. Allow equivalent supported reasoning.
+s09-X142,I changed it because I was told to.,,,G,Address only this misconception. Allow equivalent supported reasoning.
+s09-P127,Only my grade matters.,,,N,Address only this misconception. Allow equivalent supported reasoning.
+s09-P128,The stations could choose.,,,L,Address only this misconception. Allow equivalent supported reasoning.
+s09-P129,The rule ensured everyone could vote.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-P130,No one moved without outside orders.,,,B,Address only this misconception. Allow equivalent supported reasoning.
+s09-P131,They said citizenship already secured the vote.,,,K,Address only this misconception. Allow equivalent supported reasoning.
+s09-P132,No advocacy happened after ratification or before it.,,,J,Address only this misconception. Allow equivalent supported reasoning.
+s09-P133,The ruling immediately changed access everywhere.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-P134,Only one leader kept it going.,,,M,Address only this misconception. Allow equivalent supported reasoning.
+s09-P135,Every clause guarantees equal results.,,,A,Address only this misconception. Allow equivalent supported reasoning.
+s09-P136,Women no longer challenged barriers.,,,J,Address only this misconception. Allow equivalent supported reasoning.
+s09-P137,Helpers did everything for disabled organizers.,,,H,Address only this misconception. Allow equivalent supported reasoning.
+s09-P138,Only school officials needed the listings.,,,E,Address only this misconception. Allow equivalent supported reasoning.
+s09-P139,The dates alone explain all later legal changes.,,,F,Address only this misconception. Allow equivalent supported reasoning.
+s09-P140,There are three different dates.,,,G,Address only this misconception. Allow equivalent supported reasoning.
+sC-A146,The later crowd caused the vote.,,,x,Check the order and explain how each earlier detail could affect the vote.
+sC-B146,The move caused the offer.,,,x,Check whether the offer came before the move.
+sC-C146,The room stayed the same.,,,x,Match the same feature across dates.
+sC-D146,The offer proves everyone attended.,,,x,Separate the offer from evidence of who actually fit.
+sC-R146a,Stop talking once most agree.,,,G,Silencing dissent calls for the first readiness repair.
+sC-R146b,Ari is lazy for disagreeing.,,,H,A character judgment in place of an experience calls for the second repair.
+s10-X147,Only my grade matters.,,,A,Diagnose only this misconception.
+s10-X147,Only the named organizer contributed.,,,N,Diagnose only this misconception.
+s10-X148,How many people signed?,,,K,Diagnose only this misconception.
+s10-X148,Only a new law counts.,,,B,Diagnose only this misconception.
+s10-X149,The date is a meaning.,,,Q,Diagnose only this misconception.
+s10-X149,There is only one possible meaning.,,,B,Diagnose only this misconception.
+s10-X150,Anything with a matching title.,,,C,Diagnose only this misconception.
+s10-X151,The archive issued it.,,,M,Diagnose only this misconception.
+s10-X151,The instructions reveal all private beliefs.,,,D,Diagnose only this misconception.
+s10-X152,Four pages give four works.,,,L,Diagnose only this misconception.
+s10-X153,The job evidence changes nothing. Only schooling mattered.,,,S,Diagnose only this misconception.
+s10-X153,Roosevelt issued an order. Eisenhower did too.,,,F,Diagnose only this misconception.
+s10-X154,I agree so the evidence works.,,,O,Diagnose only this misconception.
+s10-X155,The group guarantees water forever.,,,I,Diagnose only this misconception.
+s10-X156,Clearer means everyone benefits.,,,I,Diagnose only this misconception.
+s10-X156,Most votes allow ignoring concerns.,,,G,Diagnose only this misconception.
+s10-X156,The concerned child is bad.,,,H,Diagnose only this misconception.
+s10-X157,Announcing proves completion.,,,J,Diagnose only this misconception.
+s10-X158,Doing the action proves lasting success.,,,P,Diagnose only this misconception.
+s10-P1,One judge did everything.,,,N,Diagnose only this misconception.
+s10-P1,Everyone gained access immediately.,,,T,Diagnose only this misconception.
+s10-P2,Only my interest matters.,,,A,Diagnose only this misconception.
+s10-P3,Any meaning I like works.,,,R,Diagnose only this misconception.
+s10-P3,A date is a meaning.,,,Q,Diagnose only this misconception.
+s10-P4,Dates replace meanings.,,,Q,Diagnose only this misconception.
+s10-P4,Each idea has only one meaning.,,,B,Diagnose only this misconception.
+s10-P5,The judge’s favorite color explains the gain.,,,K,Diagnose only this misconception.
+s10-P6,Titles alone prove relevance.,,,C,Diagnose only this misconception.
+s10-P7,The archive made the opinion.,,,M,Diagnose only this misconception.
+s10-P7,Every source answers everything.,,,D,Diagnose only this misconception.
+s10-P8,Three pages of one opinion are three works.,,,L,Diagnose only this misconception.
+s10-P9,Evidence cannot change my guess.,,,S,Diagnose only this misconception.
+s10-P10,There were families and a court. Rights matter.,,,F,Diagnose only this misconception.
+s10-P11,Nice handwriting. I agree.,,,O,Diagnose only this misconception.
+s10-P12,One approach guarantees success everywhere.,,,I,Diagnose only this misconception.
+s10-P13,The majority can silence others.,,,G,Diagnose only this misconception.
+s10-P13,Our plan proves we acted.,,,J,Diagnose only this misconception.
+s10-P13,Completion proves effectiveness.,,,P,Diagnose only this misconception.
+s10-U,The library spoke.,,,M,Diagnose only this misconception.
+s10-U,Everyone agreed because he appealed to them.,,,D,Diagnose only this misconception.
+s10-R160A,Only grades matter.,,,A,Diagnose only this misconception.
+s10-R160N,Organizers alone helped.,,,N,Diagnose only this misconception.
+s10-R160BQR,A date is a meaning.,,,Q,Diagnose only this misconception.
+s10-R160BQR,Only singing can count.,,,B,Diagnose only this misconception.
+s10-R160BQR,Whatever I like counts.,,,R,Diagnose only this misconception.
+s10-R160K,When was the builder born?,,,K,Diagnose only this misconception.
+s10-R160C,Any matching title.,,,C,Diagnose only this misconception.
+s10-R160D,It is trustworthy so it tells everything.,,,D,Diagnose only this misconception.
+s10-R160M,The office.,,,M,Diagnose only this misconception.
+s10-R160L,Two works.,,,L,Diagnose only this misconception.
+s10-R160ETFS,The promise proves access.,,,E,Diagnose only this misconception.
+s10-R160ETFS,Everyone entered immediately.,,,T,Diagnose only this misconception.
+s10-R160ETFS,There was a rule and a log.,,,F,Diagnose only this misconception.
+s10-R160ETFS,I refuse to reconsider anything.,,,S,Diagnose only this misconception.
+s10-R160O,Great claim.,,,O,Diagnose only this misconception.
+s10-R160GHI,Most agree so stop listening.,,,G,Diagnose only this misconception.
+s10-R160GHI,Anyone worried is bad.,,,H,Diagnose only this misconception.
+s10-R160GHI,Quiet is guaranteed.,,,I,Diagnose only this misconception.
+s10-R160J,Planning proves completion.,,,J,Diagnose only this misconception.
+s10-R160P,Assembly proves it helped.,,,P,Diagnose only this misconception.
+s10-X160,My answer changed because I was told.,,,F,Diagnose only this misconception.
+s10-P147,Only one judge did all the work.,,,N,Accept equivalent supported responses. Mark only this misconception.
+s10-P148,When was a lawyer born? That tells what the ruling changed.,,,K,Accept equivalent supported responses. Mark only this misconception.
+s10-P149,A date alone is a meaning.,,,Q,Accept equivalent supported responses. Mark only this misconception.
+s10-P150,"The title matches, so the work fits every question.",,,C,Accept equivalent supported responses. Mark only this misconception.
+s10-P151,The place keeping the work must have written it.,,,M,Accept equivalent supported responses. Mark only this misconception.
+s10-P152,Every page of one history counts as a separate work.,,,L,Accept equivalent supported responses. Mark only this misconception.
+s10-P153,My list of three facts needs no links.,,,F,Accept equivalent supported responses. Mark only this misconception.
+s10-P154,"I like the writing, so the word fits.",,,O,Accept equivalent supported responses. Mark only this misconception.
+s10-P155,Changing the plan guarantees safety.,,,I,Treats a possible result as certain.
