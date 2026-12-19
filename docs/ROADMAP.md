@@ -218,6 +218,11 @@ languages on the same engines. Growing Spanish across the site is L60.
 - **Classroom projects by standard** (docs/agents/roadmap/CLASSROOM-PROJECTS.md), **Class Cast** live class sync
   (only with funding and someone to run a server), **read-aloud for grades 3 to 12**, **instrument learning paths**
   (recorder first), the **Art Studio** Curiosity (later.csv L11).
+- **Time-travel history videos** (Lemay, 2026-12-19; last on the roadmap): short vlog-style videos where a modern
+  host "visits" a moment in history and reports from it as if on a phone, in the style of the AI-made series Chloe vs
+  History (Jonathan Laramy; we take the format, never its character, name or footage). Waits for better AI video. Each
+  video gets accuracy checks before it ships: a script tied to sources, a historian-style read, and on-screen notes
+  where the scene is invented. They would serve as hooks for social studies and science history units.
 
 ## Thin areas after the worksheet trim (2026-11-04, deal with later)
 

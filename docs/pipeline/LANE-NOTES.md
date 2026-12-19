@@ -29,6 +29,8 @@ the start, stop and restart runbook is on the PC (`_scratch\sd-lanes\README.md`,
 - Lanes have retitled headings on green days: watch lane diffs on green days.
 - The runner exits after a lead clears a `:stopped` wait: restart it (a fix is still owed).
 - The soft floor is the PC's user env `CURIO_SOFT_FLOOR` (1 since Dec 15 22:35 MST); check the PC, not main.
+- `CURIO_AHEAD=N` caps a lane at N written sections not yet green (SEC, DATA, DAY wait on `ahead:<lane>`, R2 units
+  exempt); unset or 0 is no cap. It clears itself as reads land on main.
 - Restart = `Enable-ScheduledTask` then `Start-ScheduledTask`, on the owner's word only, after merging main per the
   PC README.
 - Git through the cloud's folder access to the PC triggers delete prompts: run git and commands through a Remote
