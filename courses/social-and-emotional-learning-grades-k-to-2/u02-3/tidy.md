@@ -1,0 +1,11 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 2.3
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Use the top strip for books, bottom for pieces. First supplies in the tray, next mat away.
+---
+# Tidy pictures
+
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" style="width:100%;max-width:6in;height:auto"><g fill="none" stroke="#21394c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><g transform="translate(1 1) scale(0.6)"><path d="M9 18Q31 12 50 23Q70 12 91 18V80Q73 73 50 84Q29 73 9 80Z" fill="#ffd875"/><path d="M50 23V84M17 31L40 34M59 34L82 31M17 44L40 47" fill="none"/></g><g transform="translate(44 2) scale(0.62)"><path d="M50 12V84M36 70L50 84L64 70" fill="none"/></g><path d="M7 61H93L83 88H17Z" fill="#a5dfed"/></g><g transform="translate(100 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><g transform="translate(1 1) scale(0.6)"><rect x="9" y="23" width="82" height="56" rx="2" fill="#9ddac1"/><rect x="15" y="29" width="70" height="44" rx="2" fill="white"/></g><g transform="translate(44 2) scale(0.62)"><path d="M50 12V84M36 70L50 84L64 70" fill="none"/></g><path d="M7 61H93L83 88H17Z" fill="#a5dfed"/></g><g transform="translate(0 100) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><g transform="translate(1 1) scale(0.6)"><rect x="10" y="20" width="74" height="58" rx="2" fill="#ff9c87"/><path d="M15 28L79 68M15 44L60 72M42 25L79 49" fill="none"/></g><g transform="translate(44 2) scale(0.62)"><path d="M50 12V84M36 70L50 84L64 70" fill="none"/></g><path d="M7 61H93L83 88H17Z" fill="#a5dfed"/></g><g transform="translate(100 100) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><g transform="translate(1 1) scale(0.6)"><rect x="9" y="23" width="82" height="56" rx="2" fill="#9ddac1"/><rect x="15" y="29" width="70" height="44" rx="2" fill="white"/></g><g transform="translate(44 2) scale(0.62)"><path d="M50 12V84M36 70L50 84L64 70" fill="none"/></g><path d="M7 61H93L83 88H17Z" fill="#a5dfed"/></g></g></svg></div>

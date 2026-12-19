@@ -39,3 +39,51 @@ s01-P4-1,No chalk.,,,K,Only names the problem.
 s01-P4-2,It tells us which class she is in.,,,x,A shared interest alone cannot identify a class.
 s01-P5-1,Mimes drumming alone.,,,H,The interest alone does not show classmates.
 s01-P5-2,You’re nice.,,,N,General praise leaves out the action.
+s02-X9,Happy.,,,D,The response misses the pictured expression.
+s02-X10,Happy because the flag went up.,,,E,A detail is mistaken for the event that led to the feeling.
+s02-X11a,The bench.,,,C,The child has not located evidence on the face.
+s02-X11b,Scared because of the bench.,,,E,A detail is mistaken for the event that led to the feeling.
+s02-X12,Moves straight onto the stamp.,,,F,The stop is missing before the action.
+s02-X13,Just stop.,,,A,The second step is missing.
+s02-X13,"Breathe, then stop.",,,B,The step order is reversed.
+s02-X14a,Snatching the page.,,,F,The stop is missing before the action.
+s02-X14b,Shove the sheet off.,,,G,The next move pushes the object away.
+s02-X15a,Waits for a second sign.,,,H,The first signal has not been linked to the first action.
+s02-X15b,Circle then square.,,,I,The child has not used the picture order.
+s02-X15b,Square alone.,,,J,The mat remains out.
+s02-X16a,Moves to another bin.,,,K,The pictured finish has not been used.
+s02-X16a,Starts a stripe pattern.,,,K,The pictured finish has not been used.
+s02-X16b,Let the puppet decide.,,,M,The child has yet to use their own turn to choose in the scene.
+s02-X17a,Wait for another sign.,,,H,The first signal has not been linked to the first action.
+s02-X17b,Go play a different game.,,,K,The pictured finish has not been used.
+s02-X17c,Mat first.,,,I,The child has not used the picture order.
+s02-X17c,Put away flowers only.,,,J,The mat remains out.
+s02-X17d,Let the puppet pick.,,,M,The child has yet to use their own turn to choose in the scene.
+s02-E1,Pauses and returns to work without the breath.,,,A,The second step is missing.
+s02-E1,Breathes then pauses.,,,B,The step order is reversed.
+s02-X18,Waits for another signal.,,,H,The first signal has not been linked to the first action.
+s02-E1b,Pauses and returns to work without the breath.,,,A,The second step is missing.
+s02-E1b,Breathes then pauses.,,,B,The step order is reversed.
+s02-E2a,Happy.,,,D,The response misses the pictured expression.
+s02-E2b,The doorway.,,,C,The child has not located evidence on the face.
+s02-E3a,Mad instead of a feeling that matches the smile.,,,x,The response misses the pictured expression.
+s02-E3b,The blue towel.,,,E,A detail is mistaken for the event that led to the feeling.
+s02-E5a,Reaches immediately.,,,F,The stop is missing before the action.
+s02-E5b,"A, reaching at once.",,,F,The stop is missing before the action.
+s02-E5b,"C, pushing the marker off.",,,G,The next move pushes the object away.
+s02-E4,Reaches for another block.,,,F,The stop is missing before the action.
+s02-E6,"Left, waits for the second sign.",,,H,The first signal has not been linked to the first action.
+s02-E7,"Middle, mat first.",,,I,The child has not used the picture order.
+s02-E7,"Right, mat still out.",,,J,The mat remains out.
+s02-E8,Switches games with the peg loose.,,,K,The pictured finish has not been used.
+s02-E9,Waits for the puppet to choose.,,,M,The child has yet to use their own turn to choose in the scene.
+s02-E9,Chooses cups but leaves them stacked.,,,L,The child has yet to link the choice to an action.
+s02-X20a,Stops alone.,,,A,Use the corresponding repair contrast for this rehearsal.
+s02-X20b,Pauses and pushes it farther.,,,G,Use the corresponding repair contrast for this rehearsal.
+s02-X20c,Chooses happy.,,,D,Use the corresponding repair contrast for this rehearsal.
+s02-X20d,Points to the screen.,,,C,Use the corresponding repair contrast for this rehearsal.
+s02-X20e,Names only the screen color.,,,E,Use the corresponding repair contrast for this rehearsal.
+s02-X20f,Waits for another sign.,,,H,Use the corresponding repair contrast for this rehearsal.
+s02-X20g,Leaves the last lantern to switch jobs.,,,K,Use the corresponding repair contrast for this rehearsal.
+s02-X20h,Moves the mat first.,,,I,Use the corresponding repair contrast for this rehearsal.
+s02-X20i,Names a job without trying it.,,,L,Use the corresponding repair contrast for this rehearsal.
