@@ -13,7 +13,7 @@ Western Carolina University newspaper history, retold.
 The first issue appeared on February 21, 1828.
 It carried articles in two languages, English and Cherokee.
 
-Cherokee Nation history, retold. Chiefs from Cherokee towns chose a principal chief long ago.
+Cherokee Nation history, retold. Chiefs from Cherokee towns regularly chose a principal chief. No date is given.
 
 Language __________ Date __________ Possible readers __________ Clue __________
 
