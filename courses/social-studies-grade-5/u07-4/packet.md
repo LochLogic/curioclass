@@ -38,7 +38,7 @@ Freedom later, CT 1848, NY 1827. NJ bondage in 1860.
 
 **Thomas Hunter** 1835 manifest. Noah Nelson, enslaved, Norfolk to New Orleans.
 
-**Roles** Tubman guided. Truth sued. Douglass published.
+**Roles** Tubman · Truth · Douglass
 
 **D** Douglass, 1845 antislavery narrative after escape. Facing white listeners burdened him before speech flowed.
 
