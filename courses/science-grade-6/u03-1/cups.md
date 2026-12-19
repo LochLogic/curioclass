@@ -21,4 +21,4 @@ Puddle [ o o o o ]   Air [        ]   Soil [        ]
 
 Move four counters. Keep track across the boundary.
 
-Stores • ocean, land ice, groundwater, lakes. Oceans hold the most water.
+Stores • ocean, land ice, groundwater, lakes.
