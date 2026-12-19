@@ -115,7 +115,8 @@ way:
   skill that never returns into the fix.
 - **Fix:** one fix per unit.
 - **Retool:** the section brief, the day skeleton and the shape checks.
-- **Gate:** one cold read from the progression down across every course, then owner approval of the baseline.
+- **Gate:** none beyond each unit plan's own final read, which checks what the grade below teaches (no subject-wide
+  units review or owner approval: unit plans change during section and day work, so a snapshot goes stale).
 
 ### Stage 5. Section plans, plan data and keys (per grade, units in order)
 
