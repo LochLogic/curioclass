@@ -98,3 +98,24 @@ from_day,to_day,what,where,minutes,error,note
 18,28,s03-E7,Groups,,H,"Private folded feedback after all visits in the next classroom routine. Day 28 second five minutes of Groups, noisy table for listening and care. Include missed exit steps."
 18,28,s03-E8a,Groups,,,"Private folded feedback after all visits in the next classroom routine. Day 28 second five minutes of Groups, noisy table for listening and care. Include missed exit steps."
 18,28,s03-E8b,Groups,,G,"Private folded feedback after all visits in the next classroom routine. Day 28 second five minutes of Groups, noisy table for listening and care. Include missed exit steps."
+19,20,s04-X19,own,5,A,Sandbox with hats covered.
+20,21,s04-X20a,Warm-up,5,M,Tangled rope message. Return all three together.
+20,21,s04-X20b,Warm-up,,M,Tangled rope message. Return all three together.
+20,21,s04-X20c,Warm-up,,I,Tangled rope message. Return all three together.
+21,22,s04-X21a,Warm-up,5,B,Pool trip before motion.
+21,22,s04-X21b,Warm-up,,B,Pool trip before motion.
+22,23,s04-X22a,Warm-up,5,C,Pond helmet and protection.
+22,23,s04-X22b,Warm-up,,,Pond helmet and protection.
+23,24,s04-X23,Exit,1,,Private folded return after fair. On extension return at opening. Retry at rink on day 28.
+24,28,s04-E1a,Groups,5,A,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E1b,Groups,,A,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E2,Groups,,B,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E3a,Groups,,L,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E3b,Groups,,L,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E3c,Groups,,C,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E4,Groups,5,,Lobby round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E5,Groups,,,Lobby round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E6,Groups,,F,Lobby round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E7,Groups,,G,Lobby round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E8a,Groups,,,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
+24,28,s04-E8b,Groups,,H,Travel round. Folded feedback with all fair responses. Shared five minutes per round.
