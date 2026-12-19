@@ -1,0 +1,10 @@
+---
+piece: story
+course: physical-education-grades-k-to-2
+unit: 6.1
+version: draft, not yet taught
+credit: ours
+---
+# What is happening?
+
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="180" viewBox="0 0 364 180" role="img" aria-label="Reach to a beat, Pause"><g fill="none" stroke="#193751" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="178" height="176" rx="6" fill="white" stroke-width="1"/><g transform="translate(18 2) scale(1)"><path d="M9 134H133" stroke="#193751" stroke-width="2" fill="none"/><path d="M37 48V128M37 92H82V128" stroke="#677b87" stroke-width="6" fill="none"/><path d="M60 83L90 85V126H103" stroke="#193751" stroke-width="8" fill="none"/><path d="M64 53V78" stroke="#16847e" stroke-width="27" fill="none"/><path d="M56 53L36 38L28 16M72 53L93 37L100 16" stroke="#193751" stroke-width="7" fill="none"/><circle cx="64" cy="25" r="16" fill="#ffd195"/><circle cx="72" cy="23" r="1.6" fill="#193751"/><path d="M13 98V76L28 71V92" stroke="#193751" stroke-width="3" fill="none"/><circle cx="9" cy="98" r="4" fill="#193751"/><circle cx="24" cy="92" r="4" fill="#193751"/></g><text x="91" y="163" text-anchor="middle" font-family="sans-serif" font-size="21" stroke="none" fill="#193751">Reach to a beat</text></g><g transform="translate(182 0) scale(1)"><rect x="2" y="2" width="178" height="176" rx="6" fill="white" stroke-width="1"/><g transform="translate(18 2) scale(1)"><path d="M9 134H133" stroke="#193751" stroke-width="2" fill="none"/><path d="M37 48V128M37 92H82V128" stroke="#677b87" stroke-width="6" fill="none"/><path d="M60 83L90 85V126H103" stroke="#193751" stroke-width="8" fill="none"/><path d="M64 53V78" stroke="#16847e" stroke-width="27" fill="none"/><path d="M56 53L49 76M72 53L81 76" stroke="#193751" stroke-width="7" fill="none"/><circle cx="64" cy="25" r="16" fill="#ffd195"/><circle cx="72" cy="23" r="1.6" fill="#193751"/></g><text x="91" y="163" text-anchor="middle" font-family="sans-serif" font-size="21" stroke="none" fill="#193751">Pause</text></g></g></svg>

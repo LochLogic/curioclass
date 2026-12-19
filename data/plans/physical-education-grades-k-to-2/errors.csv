@@ -1,4 +1,21 @@
 stretch,letter,error,shows,source,example,day,if_many
+C,A,Shows only the front edge.,Leaves out space behind or beside.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Shows only the front edge.,45,Reach toward points all around a fresh spot.
+C,B,Keeps marching past the signal.,Misses the stop.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Keeps marching past the signal.,45,Interrupt heel taps with voice and palm.
+C,C,Lands with stiff knees.,Misses the bend.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Lands with stiff knees.,45,"Bend and rise, then use a tiny jump."
+C,D,Lifts one foot first.,Splits the push.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Lifts one foot first.,45,Plant both feet and lift together.
+C,E,Touches down on one foot first.,Splits the landing.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Touches down on one foot first.,45,Lower both heels together and shorten the jump.
+C,F,Steps out or reaches into nearby space.,Loses the bubble.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Steps out or reaches into nearby space.,45,Shrink the movement and recheck the edge.
+C,G,Swings high.,Loses the low level.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Swings high.,45,Move the arc near the knees.
+C,H,Rushes the slow beat.,Loses the slow pulse.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Rushes the slow beat.,45,Space the claps farther apart.
+C,I,Shakes low.,Loses the high level.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Shakes low.,45,Move the shake nearer the shoulders.
+C,J,Keeps the slow beat.,Misses the faster pulse.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Keeps the slow beat.,45,Shorten the gaps between claps.
+C,K,Free foot returns before three.,Breaks the hold early.,"From memory, docs/courses/physical-education-grades-k-to-2/u02-1.md field 4",Free foot returns before three.,45,Focus on one point and try a smaller lift with support.
+C,L,Claps without arranging a turn.,Skips agreement.,"From memory, docs/courses/physical-education-grades-k-to-2/u01-1.md field 4",Claps without arranging a turn.,45,Propose an order and await the reply before trading.
+C,M,Drops the ball from the waist.,Releases too high.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Drops the ball from the waist.,45,Trace a low swing before rolling.
+C,N,Rolls low past the side.,Loses the target direction.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Rolls low past the side.,45,Face the target and finish toward it.
+C,O,Roll stops short on line.,Needs more push.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Roll stops short on line.,45,Increase the push slightly from a closer start.
+C,P,Hands come up after arrival.,Prepares late.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Hands come up after arrival.,45,Offer hands before a slower feed.
+C,Q,Bats the ball away with ready hands.,Pushes away on contact.,"From memory, docs/courses/physical-education-grades-k-to-2/u03-1.md field 4",Bats the ball away with ready hands.,45,Draw the feed toward the chest.
 1,A,Lands with stiff knees.,Has yet to use the knees to soften the landing.,From memory,Stiff knees.,2,"Bend and rise to a beat, then soften on tiny landings."
 1,B,Steps off one foot for the two-foot jump.,Uses the takeoff for a hop.,From memory,One foot lifts first.,2,"Plant both, swing, then lift both on the same beat."
 1,C,Shows space only in front.,Thinks the bubble covers only the view ahead.,From memory,Arms reach only ahead.,1,"Trace wide circles around separate places, then step in place inside them."
@@ -13,3 +30,54 @@ stretch,letter,error,shows,source,example,day,if_many
 1,L,One foot lands first.,Splits the landing.,"u01-1.md field 4, from memory",One foot lands first.,2,"Lower both heels together, then listen for one touch on tiny jumps."
 1,M,Steps out to balance.,Needs a step to regain control.,"u01-1.md field 4, from memory",Steps out to balance.,3,Shorten the jump and pause in a steady finish on a wide mark.
 1,N,Watches shoes throughout.,Tracks feet instead of space ahead.,"u01-1.md field 4, from memory",Watches shoes throughout.,4,"Walk toward a raised hand, then repeat with another travel."
+2,A,Puts the lifted foot down before three.,The child needs a steadier one-foot hold.,From memory,Toe returns at two.,14,"Fix eyes on one spot, march, lift a foot just clear with support and retry."
+2,B,"Uses the knees in the hands-and-feet floor shape, or leaves the hands free in the wall shape.",The child needs practice choosing the named supports.,From memory,Extra hands in a kneel.,15,"Name the base, set the contacts, settle and repeat between brisk steps."
+2,C,Keeps the slower pace on the quicker claps.,The child has yet to match a move to a change in speed.,From memory,Slow hands on a quicker beat.,17,Alternate long and short gaps between claps for a single small action.
+2,D,Keeps the bend and reach at the same level.,The child has yet to show a high and low contrast.,From memory,Two middle reaches.,17,Keep one pace and move between two comfortable heights.
+2,E,Swings past the bubble.,The child needs to scale the reach to the space.,From memory,Draw an arc crossing the bubble.,17,Step and shrink a swing until its whole path fits.
+2,F,Starts before checking where neighbors are by sight or sound.,The child has yet to check the space before moving.,From memory,Begin facing down.,14,Scan or listen before a short march in each round.
+2,G,Points only to the hands.,The child misses the feet sharing the support.,From memory,Name hands alone.,15,Trace both sets on yourself after release and repeat. After item 3 use a new front view too.
+2,H,Starts before go.,The child anticipates the signal.,From memory,Start during silence.,14,Vary the pause before a short march.
+2,I,Keeps moving after stop.,The child has yet to connect the signal with stillness.,From memory,One more march step.,14,Interrupt marching with stops and reset between tries.
+2,J,Arms drift out of a pose.,Loses part of a held shape.,"u02-1.md field 4, from memory",Arms drift out of a pose.,16,Hold a visible pose with hands at hips between marches. Check the last count against the first.
+2,K,Reaches long for curl.,Confuses the two movement words.,"u02-1.md field 4, from memory",Reaches long for curl.,17,"Mirror one word, reset, then contrast it with the other in changing order."
+2,L,Repeats a twist in place of a new move.,Loses track of distinct moves.,"u02-1.md field 4, from memory",Repeats a twist in place of a new move.,20,"Make two different moves, reset and choose two unused ones. Check for repeats with a partner."
+3,A,Releases the ball from waist height.,Needs to match a low swing to a release near the floor.,From memory,Opens at waist height.,24,"Roll round. Trace the low path, then send to the wall."
+3,B,Sends a low roll wide of the seated partner or floor target.,Needs to aim the swing toward the receiver or target.,From memory,Swing cuts across the lane.,24,Roll round. Face the wall mark and finish toward it.
+3,C,Offers hands after the ball arrives.,Needs to get ready while the ball is on its way.,From memory,Hands stay down until contact.,26,Catch round. Show palms before a slow feed.
+3,D,Pushes a reachable ball away on contact.,Needs to draw the ball in and hold it.,From memory,Shoves out on contact.,26,Catch round. Gather a soft drop toward the chest.
+3,E,Says ready hands make a toss go farther.,Confuses the catcher’s job with the sender’s.,From memory,My hands make my throw longer.,26,Catch round. Trade roles and explain whose hands take it in.
+3,F,Carries the ball in one hand.,Needs to use both hands to transport it securely.,From memory,Moves with one hand on the ball.,24,Equipment round. Carry between neighboring places with both hands.
+3,G,Drops the ball when setting it down.,Needs to control it until it touches down.,From memory,Opens fingers above the floor.,24,Equipment round. Lower until the floor holds the ball.
+3,H,Bounces the ball at the roll station.,Needs to match equipment use to the station’s task.,From memory,Starts dribbling during wall rolls.,24,Equipment round. Name the job and use the ball that way.
+3,I,Leaves the ball outside the bin.,Needs to finish by returning it to the designated place.,From memory,Stops beside storage.,24,Equipment round. Find the named place and finish there.
+3,J,"Aims a low roll toward the partner or target, but the ball stops short.",Needs enough push to cover the distance.,From memory,Ball stops before the cones.,25,Roll round. Keep direction and increase the push slightly.
+4,A,Plants or shows the support foot behind the ball.,Needs to locate the spot alongside the ball.,From memory,Plants behind the starting spot.,35,Kick round. Pause beside a real ball before sending.
+4,B,Stops the kicking leg at contact.,Needs to carry the swing past where the ball started.,From memory,Leg stops as the ball moves.,35,"Kick round. Swing empty first, then send past a floor patch."
+4,C,Touches too hard and sends the ball out of reach.,Needs to use less force on a tap.,From memory,One shove sends the ball beyond reach.,37,Tap round. Reduce the push on each touch.
+4,D,Lets a close ball roll past the stop line.,Needs to make the last touch a stop.,From memory,Close taps end in a roll beyond the patch.,37,Tap round. Meet the ball with the inside edge at a nearer patch.
+4,E,Changes turns without a message.,Needs to tell the partner whose turn it is.,From memory,Switches in silence.,38,Sharing round. Offer the next turn from separate spots.
+4,F,Uses the toe for a series of foot taps.,Needs to turn the foot slightly to use its inside surface.,From memory,Pokes with the toe each time.,37,Tap round. Turn the foot a little and nudge with the inside.
+4,G,Sends the kick outside the marked lane.,Needs to check the setup and aim.,From memory,Sends across the lane boundary.,35,Kick round. Face the lane and sight its end before looking down.
+4,H,Switches roles before the partner replies.,Needs to listen or watch for the reply before moving.,From memory,Leaves while offering the turn.,38,Sharing round. Vary the pause before replying.
+4,I,Stays in lane but sends past the wrong side of a marker.,Needs finer aim within the lane.,"From memory, docs\courses\physical-education-grades-k-to-2\u04-1.md",Aims at the wrong marker in the lane.,35,Kick round. Sight one fixed mark and finish toward it.
+4,J,Full swing falls short of a patch versus reaching it.,Needs enough force to cover the gap.,"From memory, docs\courses\physical-education-grades-k-to-2\u04-1.md",Full swing stops short of the patch.,35,Kick round. Start near a patch and adjust the low send until it reaches.
+4,K,On hearing “Yes” moves before go versus waits for go.,Confuses permission with the start signal.,"From memory, docs\courses\physical-education-grades-k-to-2\u04-1.md",Moves on yes before go.,38,Sharing round. Delay go after the reply and switch only on signal.
+4,L,Chooses the kicking side for the foot that stays down.,Confuses the feet's jobs.,"From memory, docs\courses\physical-education-grades-k-to-2\u04-1.md",Points to the side of the swinging foot.,35,Kick round. Name the swinging foot and feel which foot stays down before sending.
+5,A,Stops the paddle at the ball.,Contact has become the finish line.,k-short-strike,Stops the paddle at the ball.,46,"Follow a slow empty swing past a hand-height spot, then retry."
+5,B,Checks only in front.,Overlooks the backswing.,k-short-strike,Checks only in front.,46,Park paddles. Compare an arm's reach with the tip's reach around a practice spot.
+5,C,Turns away at the bounce.,Loses the returning ball.,"k-bounce-throw-tries, teaching example from memory",Turns away at the bounce.,50,Follow a slow rebound into waiting hands.
+5,D,Toss starts above the shoulder.,Needs the low underhand path.,k-bounce-throw-tries,Toss starts above the shoulder.,51,Trace the low arc and send to a fresh broad target.
+5,E,Jumps before the rope comes around.,Takeoff and rope position are out of time.,"k-bounce-throw-tries, teaching example from memory",Jumps before the rope comes around.,52,"Pause it in front, then help with a slow turn and hop."
+5,F,Leaves the chosen task after a miss.,Needs a way to restart the chosen step.,k-class-chances,Leaves the chosen task after a miss.,53,Reopen the chosen job and repeat a small step there.
+5,G,Enters an occupied swing space.,Treats a partner's turn as over too soon.,"Frame, unit 5",Enters an occupied swing space.,46,Practice clearing an empty bay before the next entry.
+5,H,Paddle passes beside the ball with a full finish.,Needs help finding contact.,"k-short-strike, teaching example from memory",Paddle passes beside the ball with a full finish.,46,Bring a larger soft object within reach. On a tee adjust its height.
+5,I,Faces the lane squarely throughout.,Uses the looking stance to hit.,"u05-1.md field 4, day 48",Faces the lane squarely throughout.,48,Turn one shoulder toward a fixed mark and retry the release.
+5,J,Counts a miss as contact.,Confuses tries with hits.,"u05-1.md field 4, day 49",Counts a miss as contact.,49,Model hits mixed with misses and count touches quietly.
+5,K,Waits for an assignment.,Assumes the teacher chooses.,"u05-1.md field 4, day 53",Waits for an assignment.,53,Offer two reachable jobs and open the one indicated.
+5,L,Aims only at a peer’s count.,Loses the personal starting point.,"u05-1.md field 4, day 55",Aims only at a peer’s count.,55,Recall the private first count before another run.
+5,M,Finishes up on a forward send.,Confuses the two finishes.,"u05-1.md field 4, day 47",Finishes up on a forward send.,47,Alternate empty arcs up and out before a forward send.
+6,A,Counts sitting still as a fitness activity.,Confuses a rest example with active movement.,"Teaching example, from memory.",Calls a seated pause active.,61,Alternate a still pause with arm movements. Sort fresh single pictures and try the active one.
+6,B,Names the move in place of the body change.,Needs help attending to a body signal.,"Teaching example, from memory.",I ran.,60,"Feel air at rest, move at a chosen pace, then notice again. Show a difference with a hand motion or words."
+6,C,Picks hard because it is the best face.,Treats the faces as grades.,"Teaching example, from memory.",Hard gets a prize.,60,"Cover comparisons. Try two paces, one at a time. Make a private choice after each. Accept repeats."
+6,D,Keeps traveling past the first stop signal.,Needs a clearer link between the signal and the stop.,"Teaching example, from memory.",A finger keeps traveling after stop.,60,"Recheck signal access. Give repeated go and stop turns at walking pace, then change the starting place."
