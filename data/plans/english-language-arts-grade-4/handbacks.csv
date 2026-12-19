@@ -551,7 +551,7 @@ from_day,to_day,what,where,minutes,error,note
 61,62,s02-P61-inspect,Launch,0,,Return with the existing written cue. Use the same priority repair.
 78,80,Literary responses and paragraph group with written feedback,Reading and writing,20,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
 79,80,Information responses and diagram notes with written feedback,Reading and writing,10,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
-79,80,sC-A79-parts sC-A79-line sC-A79-spell sC-A79-reference,Word repair,10,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
+79,80,sC-A79-parts sC-A79-line sC-A79-spell sC-A79-reference,Word repair,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening. Apply the move to the returned work in Independent word repair.
 78,80,sC-A78-rfa sC-A78-rfb sC-A78-rfc,Fluency,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
 79,80,sC-A79-rfa sC-A79-rfb sC-A79-rfc,Fluency,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
 80,81,sC-X80,Word work,2,,Return the annotated day 80 exit ticket at the start of word work. Check the ending privately before the new root.
@@ -559,3 +559,6 @@ from_day,to_day,what,where,minutes,error,note
 158,159,sC-A158-alone sC-A158-context,Word work,6,,"Return the private note from the one spring turn. Group by omitted prefix, base or ending. Practice with other words only. No second collection."
 159,160,sC-X159,Opening,2,,Return the day 159 exit ticket privately. Have the writer locate both complete thoughts before checking the comma. No new grade.
 158,159,sC-A158-rfa sC-A158-rfb sC-A158-rfc,Partner rereading,2,,Return one private cue from the existing record in the first two minutes of the scheduled fifteen. Apply the cue to the assigned rereading. Do not collect another spring sample.
+77,80,s02-X77,Reading and writing,0,AH,Read after class. Writers showing AH join the day 80 writing group. No new mark.
+77,80,s02-P77-spell1 s02-P77-spell2,Word repair,0,N,Read after class. A missed ending joins the day 80 Word repair spelling group. No new mark.
+80,81,sC-X80-source,Background bridge,0,,Return the reason slip when day 81 brings back the source routine. No new mark.
