@@ -62,7 +62,7 @@ counts either file.
 
 ## Art and voice (you, while builds run)
 
-- **Art:** start FLUX only for an art session (it holds ~17 GB of RAM): run
+- **Art:** start FLUX (FLUX.2 [klein] 4B since 2026-12-18) only for an art session (it holds ~12 GB of VRAM): run
   `S:\AI\koboldcpp\koboldcpp.exe` with the flags in `S:\AI\Start-FluxModel.bat` plus `--skiplauncher` (run in the
   background), wait for port 5002, then `python scripts/localart.py <id> --n 3`, look at
   `art/raw/_sheet-<name>.jpg`, and `--pick name:k`. Re-prompt with an `"sd"` field when it misfires. Stop the server
@@ -102,8 +102,8 @@ then the item goes back to "ready" with a reply on the comment and the comment m
 ## Open items (update as they close)
 
 - **Word Wall art (state 2026-10-27, live with the 2026-10-27 deploy):** 4413 cards, 3634 with pictures
-  (`python scripts/check_words.py`). Picture kinds: plain text = local FLUX painting (`scripts/wordart.py`, batches through
-  `scripts/fluxbatch.py`); `svg:` = drawn in code from data/closet/words/diagrams.py; `people:` and `gpt:` = Codex through
+  (`python scripts/check_words.py`). Picture kinds: plain text = local FLUX painting (`scripts/wordart.py`, through the
+  KoboldCpp server); `svg:` = drawn in code from data/closet/words/diagrams.py; `people:` and `gpt:` = Codex through
   `scripts/wordpeople.py` (ART.md). Reviews and redo prompts: docs/agents/audit/WORDWALL-PAINTINGS.md and
   wordwall-redo-prompts-3.json (36 REDO cards for the next FLUX pass; 30 failed cards stay undrawn until then). Every
   new people or `gpt:` card with cultural, Native or hard-history content gets a fresh sensitivity agent before commit

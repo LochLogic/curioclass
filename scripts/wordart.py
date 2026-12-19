@@ -3,7 +3,6 @@ r"""Draw Word Wall pictures (docs/SUPPLY-CLOSET-PLAN.md, Phase C) with the local
     python scripts/wordart.py [--band k2,35] [--subject math] [--limit 50] [--force]   draw missing pictures
     python scripts/wordart.py --redo <module_id>/<slug> ["new prompt"] [--seed 7]     draw one again
     python scripts/wordart.py --redo <key> <key> ...                                  draw several again
-    any draw: --kobold uses the KoboldCpp server, one picture at a time, instead of fluxbatch
     python scripts/wordart.py --sheets [--band k2]                                   contact sheets to review
     python scripts/wordart.py --status                                               how many are drawn, by band
 
@@ -13,9 +12,9 @@ the card's picture text in one flat house style (simple shapes, dark outlines, w
 closet/words/art/<module_id>/<slug>.webp at 512 px. A better prompt for one card goes in closet/words/art/prompts.json
 ({"<module_id>/<slug>": "prompt"}) so a redraw keeps it. Sheets go to closet/words/art/_raw/ (gitignored): look at
 every one, then --redo the misses (image models get counts, small animals and balances wrong; they never draw people
-here, see localart.py). Draws go through scripts/fluxbatch.py (local FLUX in two phases, much faster for a batch;
-stop KoboldCpp first) when diffusers and the model files are here, else through the KoboldCpp server on port 5002
-(S:\AI\Start-FluxModel.bat), which --kobold forces.
+here, see localart.py). Draws go one at a time through the KoboldCpp server on port 5002 (S:\AI\Start-FluxModel.bat,
+FLUX.2 [klein] 4B, which fits on the card whole). Until 2026-12-18 a two-phase batch path, fluxbatch.py, worked around
+FLUX.1-schnell swapping in and out of memory; klein made it unneeded.
 """
 import csv, hashlib, json, re, sys, time
 from pathlib import Path
@@ -23,7 +22,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import check_words, fluxbatch  # noqa: E402
+import check_words  # noqa: E402
 from localart import txt2img  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -58,7 +57,7 @@ def cards(bands=None, subjects=None):
 
 
 def job(c, prompts, seed=None):
-    """(prompt, w, h, seed) for one card, as txt2img and fluxbatch take them."""
+    """(prompt, w, h, seed) for one card, as txt2img takes them."""
     seed = seed if seed is not None else int(hashlib.md5(c['key'].encode()).hexdigest()[:6], 16)
     return STYLE.format(p=prompts.get(c['key'], c['picture'])), 768, 768, seed
 
@@ -73,10 +72,8 @@ def draw(c, prompts, seed=None):
     save(txt2img(*job(c, prompts, seed)), c['art'])
 
 
-def draw_many(cs, prompts, seed=None, kobold=False):
-    """Cards through fluxbatch (each phase loaded once for the lot), or one by one through KoboldCpp."""
-    if cs and not kobold and fluxbatch.available():
-        return fluxbatch.txt2img_many([(*job(c, prompts, seed), c['art']) for c in cs], save)
+def draw_many(cs, prompts, seed=None):
+    """Cards one by one through KoboldCpp."""
     t0 = time.time()
     for i, c in enumerate(cs, 1):
         draw(c, prompts, seed)
@@ -118,7 +115,6 @@ def main():
         return
     if '--sheets' in a:
         return sheets(cs)
-    kobold = '--kobold' in a
     if '--redo' in a:
         rest = a[a.index('--redo') + 1:]
         rest = rest[:next((i for i, x in enumerate(rest) if x.startswith('--')), len(rest))]
@@ -129,12 +125,12 @@ def main():
             PROMPTS.write_text(json.dumps(prompts, indent=1, ensure_ascii=False, sort_keys=True) + '\n', encoding='utf-8')
         elif len(keys) < len(rest) or not keys:
             sys.exit(f'not a painted card: {" ".join(x for x in rest if x not in by)}')
-        draw_many([by[k] for k in keys], prompts, int(opt('--seed')) if opt('--seed') else None, kobold)
+        draw_many([by[k] for k in keys], prompts, int(opt('--seed')) if opt('--seed') else None)
         print('drew', *(by[k]['art'] for k in keys))
         return
     todo = [c for c in cs if '--force' in a or not c['art'].exists()]
     todo = todo[:int(opt('--limit'))] if opt('--limit') else todo
-    draw_many(todo, prompts, kobold=kobold)
+    draw_many(todo, prompts)
 
 
 if __name__ == '__main__':
