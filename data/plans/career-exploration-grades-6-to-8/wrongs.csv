@@ -69,3 +69,294 @@ s02-R2,"2023, my town",,,A,"Unscored bridge. Route by unit 1 error A, reads the 
 s01-P3-2,A and D stay together under every rule.,,,G,Accept a correct grouping with its rules. No pair stays together under all three.
 s01-P9-2,The ad is current so nothing is missing.,,,Q,Connect an absent point of view to a source in the set. Accept other defensible gaps.
 s01-P13-2,The decision is final.,,,K,Identify an observation that could change the decision. Accept an invented learner.
+s02-X17,Added it in 2022.,,,E,
+s02-X17,Retail because players buy puzzles.,,,R,
+s02-X18,General because anyone can use controls.,,,N,
+s02-X19,Adding racks always attracts more bikes.,,,F,
+s02-X20,Regulation because contracts mention rules.,,,R,
+s02-X20,2019,,,E,
+s02-X21,Both require four years of college.,,,C,
+s02-X22,Eleven sales cover it.,,,G,
+s02-X23,Twenty-two is close enough.,,,G,
+s02-X23,We made $60.50 profit.,,,H,
+s02-X24,Choosing colors prevents waste.,,,O,
+s02-X24,175 divided by 28 gives 6.25 percent.,,,L,
+s02-X25,Marketing & Advertising because the soup has a label.,,,R,
+s02-X25,Gathered ratings in 2024.,,,E,
+s02-X26,Handoff at noon.,,,S,
+s02-X27,No exchanges.,,,I,
+s02-X27,Both have plenty.,,,J,
+s02-X27,Small is my favorite.,,,Q,
+s02-X28,It says to check.,,,M,
+s02-Q1a,Thirty-five percent more jobs here.,,,A,
+s02-Q1a,Employment will certainly rise by 35% nationwide.,,,P,
+s02-Q1b,Every school always serves more on rainy days.,,,F,
+s02-Q2,At $4 only 15 sales are needed.,,,G,
+s02-Q2,At $4 the profit is $68.,,,H,
+s02-Q3a,We need no pads because four are left.,,,J,
+s02-Q3b,That is not our problem.,,,I,
+s02-Q4,The desk test is general because it uses communication equipment.,,,N,
+s02-Q5,Choosing hours keeps income steady.,,,T,
+s02-P1a,All schools need most staff in the middle.,,,F,
+s02-P1b,Each sale was pure profit.,,,H,
+s02-P1c,I ordered what I like.,,,Q,
+s02-P2a,Choose the highest pay alone.,,,B,
+s02-P2b,All three require degrees.,,,C,
+s02-P2b,Only men manage.,,,D,
+s02-P2c,Research pays most so the assistant job wins.,,,B,
+s02-P3,I decided everything alone.,,,K,
+s02-P4a,Choosing badges means none can go unused.,,,O,
+s02-P4b,204.36 divided by 17.03 gives 12%.,,,L,
+s02-P5,My new goal is data.,,,M,
+s03-R1,6 divided by the hourly wage gives the spoiled percent.,,,L,
+s03-R2,"Electricians here start at $63,190.",,,A,
+s02-X30,I copied the goal.,,,M,
+s02-P17-1,Any worker with the same name.,,,x,Connect the proposed job to the records Jordan studies.
+s02-P18-1,Working in a store.,,,R,"Use the action in the note, not just the place."
+s02-P19-1,Six marks.,,,x,Count only the marks beyond the printed starting point.
+s02-P20-1,At closing.,,,F,Identify the jump from one setting to all settings.
+s02-P21-1,Only managers need updates.,,,x,Accept a plausible transfer of the skill. A workplace alone suffices.
+s02-P22-1,The $18 spent.,,,x,Distinguish the spending limit from the amount used.
+s02-P23-1,Only the reporter decides.,,,K,Match the duty to the role named on the card.
+s02-P24-1,Hours per dollar.,,,x,Name both the money unit and its time base.
+s02-P25-1,$20.,,,L,Combine paid hours and hourly pay for a full week.
+s02-P26-1,It was made in 2032.,,,x,Distinguish the date of the estimate from the period it describes.
+s02-P27-1,Ten sales.,,,x,Scale both counts by the same factor.
+s02-P28-1,This week.,,,x,Compare the three time phrases in the supplied plan.
+s03-X31,Engineering because there is a drawing.,,,P,Supply a branch for a finished product check.
+s03-X32,Done at 7.,,,N,Draw two consecutive intervals from durations.
+s03-X33,Fold faster.,,,E,Generate an improvement from two fixed times.
+s03-X34,Add somebody.,,,L,Compare two staffing choices at a packing queue.
+s03-X35,A four-year degree is always required.,,,C,Infer a route from an agreement.
+s03-X36,Take the evening course just because it ends sooner.,,,B,Evaluate duration against a requirement for immediate earnings.
+s03-X37,33 boards,3*11,33,F,Derive the base from rows and round up a fractional order.
+s03-X37,36 boards,33+3,36,Q,Rounded down.
+s03-X38,Ground & Rail Transportation because trucks are involved.,,,P,Place a dock scheduler by action.
+s03-X39,Both use math.,,,I,Generate a manufacturing use for a dispatcher's count check.
+s03-X40,Keep the usual time because only the driver matters.,,,O,Propose a change with an access benefit.
+s03-X41,Everyone needs a four-year degree.,,,C,Supply two ways to learn one field.
+s03-X42,"Work, course, college, training.",,,J,Generate four transport options with consequences.
+s03-X43,Short always saves fuel.,,,G,Replace a supplied verdict using measured totals.
+s03-Q1,"Help assemble. Times 12, 14, 18. Assembly sets the pace at 14 seconds.",28/2,14,E,Recommend the fastest assignment with all changed times and resulting bottleneck.
+s03-Q2,56 tiles,2*7*2*2,56,F,Give the whole-tile order from a scaled rectangle.
+s03-Q3,"Same miles, same fuel.",,,G,Justify dispatch with both time and fuel totals for each order.
+s03-Q4,$330 in 2026.,2*165,330,H,Total the later charges with year.
+s03-Q5,Problem solving is good everywhere.,,,I,Explain a named skill's consequences at work and in class.
+s03-Q6,They both use scheduling.,,,I,Explain a concrete construction use for the same skill.
+s03-Q7,Nights win because they pay more.,,,B,Explain what each shift loses.
+s03-Q8,Both require a bachelor's first.,,,C,Match each route by name to its school requirement.
+s03-Q9,"Job, school, program, other.",,,J,"Give four different next steps near production, each with a likely result."
+s03-Q10,Any job. I want the best one.,,,M,Review the revised private plan. Three changed cluster lines with dated reasons. Mark two acceptable gain and cost pairs separately from the reason the added option changed or confirmed a choice.
+s03-Q11,Order just the floor area. I like building.,,,F,"Review the chosen revised decision. For the chosen cluster only, require a defensible decision, a correctly interpreted dated figure with source and a portfolio reason. Accept any supported route, lot or trial judgment."
+s03-Q11a,Someone else fixed it.,,,K,"Review the role and slip note. Deadline kept, specification checked and own slip repaired. Accept documented repair of a planted omission."
+s03-Q11b,We tried harder.,,,L,"Review the failure record. Remaining problem, two fixes weighed and new trial result."
+s03-Q11c,We'll finish sometime.,,,N,"Review the timeline and layout. Timed sequence, tray placement suited to handoffs and late step replanned."
+s03-Q11d,Only the driver matters.,,,O,"Review the effects list. People and place, effect weighed and justified change."
+s03-Q11e,I fixed my mark. Others said it went better.,,,I,Review the role and retest entries together. Read across existing records for commitment or repair and personal second-test action with result. Count a shared miss just once.
+s03-X45,I marked the title.,,,M,Flag a plan change and its evidence on the filed line.
+s03-Q1a,The helper makes the other stations faster too.,,,E,Read the linked evidence once. Compare the times after reassignment. Read this within the same decision.
+s03-Q2a,Each square covers one tile.,,,x,"Read the linked evidence once. The order accounts for the scale. A correct total suffices. If the base is unclear after an error, flag for follow-up without assuming a second miss."
+s03-Q3a,Both routes must use the same rates.,,,G,Read the linked evidence once. Use the matching rates for each order. Judge the dispatch choice against the student's own totals. Accept either in a fuel tie if timely.
+s03-Q8a,Both need a college degree first.,,,C,Read the linked evidence once. Credit school results linked by notice independently of route names.
+s03-Q10a,I added a path.,,,M,Read the linked evidence once. The added option changes or confirms a choice for a stated reason.
+s03-P31-1,Pick the biggest wage.,,,B,Identify a relevant feature beyond pay.
+s03-P36-1,Starting pay in this town.,,,A,"Keep national coverage, annual median and observation date together."
+s03-P37-1,Fifty boards with nothing extra.,,,F,Use eight hundredths of the base and report only the extra.
+s03-P39-1,Both jobs take effort.,,,I,Connect a specific reading action to a delivery result.
+s03-P40-1,Two minutes per mile and 1.5 gallons per mile.,,,G,Divide both quantities by the same mileage and keep both units.
+sC-E46-1,Use national wage totals for both.,,,A,Check what each source actually reports.
+sC-E46-2,Pay comes from 2026.,,,A,Follow each date to the finding it labels.
+sC-E46-3,Everyone here starts at the national median.,,,A,Separate an individual offer from a group summary.
+sC-E46-4,65%,(340-119)/340*100,65,B,Use the label cost as the part and the full budget as the whole.
+sC-E46-5,"Sound 181, Print 107, Map 89.",,,C,Move the label and count as a pair.
+sC-E46-6,"Choose first, then look for support.",,,D,Locate evidence before the choice and a check after it.
+sC-E46-7,The best title tells you everything.,,,D,Trace what each kind of information adds.
+sC-E46-8,Study both someday.,,,D,Look for a choice that can be revisited at a named time.
+sC-E46-9,Take the bigger number.,,,D,Link the evidence to the recommendation.
+sC-P47-1,Each beginner gets $23.,,,A,"Attach place, measure and date before testing a promise."
+sC-P47-2,70%,91/(39+91)*100,70,B,Recover the whole before comparing either part.
+sC-P47-3,"Badges 53, ribbons 38.",,,C,Restore the original pairings before moving the rows.
+sC-P47-4,Pick tally because it sounds best.,,,D,Weigh a concrete condition before choosing.
+sC-X47,I will work harder.,,,D,Link a single new action to evidence rather than a general intention.
+s04-R1,180 kWh,100+80,180,E,Read the two rows as months and subtract the earlier reading from the later one.
+s04-R2,"Each new worker here starts at $95,320.",,,A,Keep the national middle figure separate from a local promise.
+sC-P47-5,It covers every shop in town.,,,A,Use the narrower survey area.
+sC-P47-6,20%,26/(39+91)*100,20,B,Subtract the refund from the sign cost and keep the original budget.
+sC-P47-7,"Ribbons 59, badges 53.",,,C,Update only the named row before sorting.
+sC-P47-8,Think again.,,,D,Tie the review to an event and new information.
+s04-X48,Automation because the building has equipment.,,,Q,"File a sourced shift under the branch identified by the growing task. Avoid cuttings, isolated task-plus-schedule prompts and a labeled greenhouse map."
+s04-X48,"Evenings, no record needed.",,,R,"File a sourced shift under the branch identified by the growing task. Avoid cuttings, isolated task-plus-schedule prompts and a labeled greenhouse map."
+s04-X49,Load the bags by phone.,,,K,Supply a workable arrival route with its condition. Avoid advance reservations and a single worker's trip in practice.
+s04-X50,All through 49 because the guide allows it.,,,E,Intersect an allowed interval with a deadline on a numbered calendar. Avoid circling dates or finding a last possible day in practice.
+s04-X51,Initial training covers everything forever.,,,L,Infer a comparison skill for an unfamiliar recording problem. Avoid sound examples or asking for a missing skill from a single inspection.
+s04-X52,Just keep trying.,,,N,Explain the use of a resource for a given diagnostic step. Avoid sorting faults and filling a blank helper slot.
+s04-X53,44 kWh and $44.,186-142,44,G,Report two labeled differences from planned and actual use within one month. No budget versus actual energy or paired subtraction notice in practice.
+s04-X54,A ticket seller sells seats.,,,I,Generate one job and action for a supplied access problem. Avoid blocked paths and completing a single need with a missing job.
+s04-X55,Our town may lose 8% from 2027 to 2037.,,,A,"Edit a definite local prediction into a dated national estimate. Avoid headline editing, meter work and sentence correction on outlook cards."
+s04-X55,US meter repair jobs will certainly fall 8% from 2027 to 2037.,,,H,"Edit a definite local prediction into a dated national estimate. Avoid headline editing, meter work and sentence correction on outlook cards."
+s04-X56,The records say so.,,,R,"Replace only the cause of a given action by distinguishing unmet demand from seats offered. Avoid editing vague sample reasons, capacity data or a model that fills a missing cause."
+s04-Q1,Beets will mature in 30 days.,,,E,Defend a full order on marked spots.
+s04-Q2a,April costs more because it uses more.,,,F,Fill a two-rate savings record.
+s04-Q2a,Save $30.,120/4,30,G,Fill a two-rate savings record.
+s04-Q2b,Find a lower price per kWh.,,,P,Suggest a school action.
+s04-Q3a,Both jobs will certainly grow by 5.4%.,,,H,Compare two signed forecasts.
+s04-Q3b,This is our town’s estimate.,,,A,Limit a town prediction from the forecast sheet.
+s04-Q3b,The national result is certain.,,,H,Limit a town prediction from the forecast sheet.
+s04-Q3c,Outlooks have no place in planning.,,,M,Advise from one trend.
+s04-Q4,Payroll clerks test water for drinking.,,,I,Build two complete chains.
+s04-Q5,The hires caused demand to fall.,,,J,Explain a possible influence on monthly hires.
+s04-Q6,Eli can do all 75 jobs from home.,,,K,Complete three access rows for Eli.
+s04-Q7,Gauge training finishes the learning.,,,L,Justify learning from two scenes.
+s04-Q8a,Ren should sell tickets to collect samples.,,,I,Change a step for an interest.
+s04-Q8b,The outlook cannot affect plans.,,,M,Change a different step for a forecast.
+s04-P1a,Sow May 7 for May 28. Three weeks suffice.,,,E,Review the planting decision if chosen.
+s04-P1b,60 kWh saves $60.,,,G,Review the utilities decision if chosen.
+s04-P2,Only an outlook line with no cluster changes.,,,O,Review the three revised private plan lines.
+s04-P3,The system logs readings. Just try harder.,,,N,Review the revised Dana attachment.
+s05-R1,7 bookings.,7,7,E,Read one service and month.
+s05-R2,Our town today.,,,A,Give supported coverage.
+s04-P2a,Only the outlook matters. Skip Agriculture.,,,O,Check how a farming finding supports this field choice. Leave the change itself to P2.
+s04-P2b,Only the outlook matters. Skip Energy.,,,O,Check how an energy or resource finding supports this field choice. Leave the change itself to P2.
+s04-X58,I marked only the title.,,,R,Accept any relevant figure tied to the student’s own action. Follow earlier errors once.
+s04-P48-1,Only agronomists in one town.,,,A,Trace the actual group in the pay heading.
+s04-P52-1,The operator can follow the delivery route.,,,x,Identify a checking action that carries across jobs.
+s04-P48-2,One month.,,,x,Distinguish annual earnings from the month the pay was measured.
+s04-P51-1,The wage amount.,,,B,Use a condition of the work rather than pay.
+s04-P56-1,The sheet says so.,,,R,A learner comparing power work could flag the US line occupation estimate for 2025 to 2035.
+s05-X59,Banking and Credit because the bill is unpaid,,,L,Place an unfamiliar duty on an empty branch line.
+s05-X60,I’ll study more.,,,I,Record first independent use on a new code.
+s05-X61,Both need degrees first.,,,C,Infer relative starting time from separate requirements.
+s05-X62,We made $73 profit.,73,73,F,Interpret a deficit directly from prose.
+s05-X62,We made $18 profit.,91-73,18,M,Reverses the direction of the difference.
+s05-X63,Both jobs use pictures.,,,I,Supply a comparative work line from one joint project.
+s05-X64,Also keep the stars.,,,N,Extract requirements from mixed history and instructions.
+s05-X65,Use green because I like it.,,,G,Justify an alteration under a new viewing condition.
+s05-X66,Copy the US median as our town’s pay.,,,A,Replace an unsuited research action in another learner’s line.
+s05-P1,Pick the highest wage.,,,B,Inspect the finance line and card in the single submitted folder. A revised action supported by a correctly labeled wage and a work or training factor.
+s05-P2,"All designers here get $62,960.",,,A,Inspect the arts line and card in the single submitted folder. A revised action supported by a labeled wage and a work or training factor.
+s05-P3a,We made $195 profit.,,,F,Inspect the revised accounts if chosen in the single submitted folder. Skip for design.
+s05-P3b,I like drums.,,,G,Inspect the revised design if chosen in the single submitted folder. Skip for accounts.
+s05-P4,"The same drum twice, bigger wins.",,,H,"Inspect the revised design attachment in the single submitted folder. Mark separately for several distinct ideas, a visible combination in one of two sketches and a revised test against the brief."
+s05-P5,"I took the advice, with identical drafts.",,,I,Inspect the chosen versions and comment in the single submitted folder. An identifiable visible change following written feedback.
+s05-P6,I made it better.,,,I,"Inspect the strategy caption in the single submitted folder. Explain how a named strategy or condition helped with the change, following the student’s own revision."
+s05-P7,I’ll try a checklist next week.,,,I,"Inspect the habit record and closing note in the single submitted folder. Dated practice across two weeks and an observed effect, including no change."
+s05-P8,I’m a good worker.,,,I,Inspect the habit evidence on the work in the single submitted folder. Point to a helpful action on an identifiable piece.
+s05-Q1,$232 profit.,174+58,232,F,Interpret four mixed entries as one monthly result.
+s05-Q2,Gold and purple look prettier.,,,G,Replace a two-route color code under print limits.
+s05-Q3,"$62,970.",62970,62970,E,Find the gap between two industry medians.
+s05-Q4,Be better and do well.,,,I,Give paired advice for a flawed map.
+s05-Q5,Work on it more.,,,I,Prescribe three habits for a sequence.
+s05-Q6,I’m just a visual learner.,,,J,Adjust the setting for a copying problem.
+s05-Q7,Lee has talent.,,,J,Predict the effect of one performer’s approach.
+s05-Q8,I finished a plan.,,,K,Explain a private change in self-view.
+s06-R1,6 bookings.,6,6,E,Read one weekly count.
+s06-R2,"Our town, May 2025.",,,A,Label coverage and period of a single wage.
+s06-R2,United States alone.,,,F,Unit 6 missing date.
+s05-X68,I underlined my name.,,,I,No link to the revised action.
+s05-P1,Rule out bookkeeping because a screen reader makes checking records impossible.,,,D,Infers ability from disability instead of using the job evidence.
+s05-P59-1,Both amounts went into the shop.,,,x,Follow each payment from the payer.
+s05-P60-1,The teller accepts a deposit.,,,L,Separate recording sales from taking deposits.
+s05-P61-1,Jo thinks the first total must be right.,,,J,Trace the belief through the decision to keep looking.
+s05-P62-1,The $60 spent on materials.,,,E,Identify income before finding a share.
+s05-P63-1,Costs are still longer.,,,M,Keep the lengths fixed while swapping labels.
+s05-P64-1,They both work.,,,I,Locate the specific action in each scene.
+s05-P65-1,It must have the old decorative edge.,,,N,Trace the instruction that applies to the new card.
+s05-P66-1,I like the poster.,,,I,Name an action that supports the chosen goal.
+s06-X69,"Teaching, Training & Facilitation because tutoring is mentioned.",,,Q,Place a liaison by the service provided.
+s06-X70,Both need a four-year degree.,,,C,Contrast two thresholds from hiring notices.
+s06-X71,Put a neat dot where the arrow starts.,,,P,Repair one instruction from an observed mark.
+s06-X72,Physical Health because it’s a clinic.,,,Q,Classify records by purpose.
+s06-X73,Park ranger because parks are nice.,,,N,Generate a job possibility from a new voice.
+s06-X74,The office lead checks every tally.,,,H,Defend a supplied route across two rules.
+s06-X75,Only boys can learn sound work.,,,D,Explain exclusion through a missed trade-off.
+s06-X76,Travel & Leisure because the guest is traveling.,,,Q,Identify the service preserved by a late reservation.
+s06-X77,Both are preparation because studying earned the nearby booth.,,,K,Classify two events with the outcome supplied.
+s06-X78,Either works because $5.50 is allowed.,,,R,Use per-person charges and a strict boundary.
+s06-X79,Private business because someone prepared a list.,,,Q,Place agenda preparation by the body served.
+s06-X80,Persistence alone.,,,L,Annotate a change of method in a three-line path.
+s06-X81,Three more for $450.,,,I,Propose growth from uncommitted funds.
+s06-X82,Copy Friday neatly.,,,P,Replace an action from a new seat count.
+s06-Q1,Did you understand?,,,G,Design a corrective check after a filing error.
+s06-Q2,The physician is most senior and gets every task.,,,H,Choose a writer for an assigned activity record.
+s06-Q3,B at $4.40 fits.,,,I,Replace a bulk side under a strict cap.
+s06-Q4,"All day because $20,000 fits inside $18,000.",,,I,Choose between weekend staffing packages.
+s06-Q5a,The number proves Teo cannot do the job.,,,D,Explain a search effect from an occupational share.
+s06-Q5b,Only jobs usually held by their own groups.,,,D,List two shared possibilities for classmates.
+s06-Q5c,Men cannot learn the job.,,,D,Connect two sources to a gain and hurdle.
+s06-Q6,Only class influenced the choice.,,,J,Explain three influences on one choice.
+s06-Q7,Taking the course controlled when hiring began.,,,K,Explain interview timing from coinciding events.
+s06-Q8,"Jo stayed curious, with no action.",,,L,Support a habit from an application history.
+s06-P1,I’ll just choose the highest wage.,,,B,Check the changed Education step against its own evidence.
+s06-P2,All three jobs require the same four-year degree.,,,C,Check the changed Healthcare step against its own evidence.
+s06-P3,Every cook in my town gets $17.98.,,,A,Check the changed Hospitality step against its own evidence.
+s06-P4,I’ll use pay without checking its date.,,,F,Check the changed Public Service step against its own evidence.
+s06-P5,A title alone tells me enough.,,,N,Study an unfamiliar option inside one line.
+s06-P6,I kept it because it looks good.,,,M,Inspect one field revision beside its original and feedback.
+s06-P6,I made a clean copy without changing anything.,,,P,Look for changed reasoning after written feedback.
+s07-R1,16 packs.,,,E,Read outstanding paper packs from two columns.
+s07-R2,Our town will grow 3.1%.,,,A,Bound a town claim from a national estimate.
+s06-X84,The job title alone.,,,N,Check for a work detail or representation finding.
+s06-P69-1,Watch the learner copy the old pattern again.,,,x,Change the pattern so copying cannot hide a gap.
+s06-P70-1,Typical entry.,,,E,Trace up from the amount to the common pay label.
+s06-P71-1,Tell me you understand.,,,G,A learner must do something that reveals how the skill was used.
+s06-P72-1,An arrow from lead to runner.,,,H,Start at the person reporting the count and end with the checker.
+s06-P73-1,All employed women.,,,E,Start at the occupation heading before following the group column.
+s06-P74-1,The rank of the worker with the most schooling.,,,H,Find the assigned work before matching the person who reports it.
+s06-P75-1,Chefs and head cooks only.,,,O,Keep the table population attached to the weekly measure.
+s06-P76-1,Chefs and head cooks.,,,E,Trace across the cook’s row before using the hourly figure.
+s06-P77-1,Opening the second inn.,,,K,Move the opportunity without moving what the worker learned.
+s06-P78-1,$64 per plate.,,,x,Divide the whole bill by twenty equal servings.
+s06-P78-2,$3.50 for the whole tray.,,,x,Keep the per-plate unit after dividing by twenty.
+s06-P79-1,All conservation scientists.,,,E,Keep entry information attached to the occupation that reported it.
+s06-P80-1,Earns a promotion.,,,L,Trace an actual attempt rather than assuming success.
+s06-P81-1,Printer paper.,,,x,Follow the added time to the people who would work it.
+s06-P82-1,Copy the same work more neatly.,,,P,Follow the comment to the decision or the support it needs.
+s07-X85,Be an announcer someday.,,,F,Two feasible actions serving that goal. Accept invented goals.
+s07-X86,Take advanced singing without its required first course.,,,G,Check eligibility and fit to the recorded goal on the supplied guide page. Accept any workable option.
+s07-X87,Copy my old search.,,,K,A fresh question about the update paired with a source that could answer it.
+s07-X88,Worked near a blue curtain.,,,J,Link labeling to finding props faster. Accept equivalent wording.
+s07-X89,Keep the first result without checking.,,,L,Compare a relevant feature of both sources. Use the student's own job card.
+s07-X90,Come right after lunch.,,,N,A courteous invitation that leaves the worker a choice of time.
+s07-X91,Hope to finish soon.,,,F,A specific date before May 18 and a way to check progress.
+s07-X92,Enroll in Animation in grade 9 anyway.,,,G,Honor the new grade and retain a feasible path.
+s07-X94,I fixed it.,,,I,Connect any marked change to a specific finding or comment on the pair.
+s07-S1,Jo chose repair so the plan is finished.,,,E,Connect new information to reconsidering a step or goal.
+s07-S2,Get ready somehow.,,,F,"Include course choices, credit checks and a school contact. Accept local equivalents."
+s07-S3,High school and college.,,,H,"Verify named routes in both clean extracts for the assigned job. Accept relevant pathways, majors or apprenticeships. Hold pending without a real pair."
+s07-S4,A plan is a school assignment.,,,I,Show how a planned action can improve timeliness.
+s07-S5,Library and park.,,,J,Two places with a possible free activity and plausible skill in each. The same skill may fit both.
+s07-S6,Learning matters because it is important.,,,I,Link independent learning to doing the work.
+s07-S7,Copy the first result.,,,L,Connect a specific search and verification to a more accurate entry.
+s07-S8,Finding the opening means I am hired.,,,M,"Five workable stages covering lead, resume, cover letter, application and interview. Allow equivalent steps, flexible preparation order and joint submission."
+s07-S9,Send everything today.,,,N,A courteous invitation to talk about a specific aspect of work.
+s07-P1,I like maps. Maps are my future.,,,F,Both marked actions advance the stated goal.
+s07-P2,Take a class without meeting its prerequisite.,,,G,"Choices fit the actual guide, schedule and goal. Verify locally before scoring."
+s07-P3,Improve at science.,,,F,One school target with concrete actions and a check date.
+s07-P4,I copied the model without making a choice.,,,K,"Look across both records for an independent question and source, use of a figure and action on a next step."
+s07-P5,Give me a job.,,,N,A clear courteous request to learn about work and a reply addressing the actual question heard. Cue N for request and O for reply separately.
+s07-P6,The US projection tells exactly how many jobs my town will have.,,,A,Judge task fit and supporting counts separately from the next step supported by a correctly located dated figure. Use the assigned branch key. Carry prior errors once.
+s07-P5,"For how I split the task, I always arrive early.",,,O,The answer misses the question heard.
+s07-D1,$54240,54240,54240,P,"$10,560 a year (10560)."
+s07-D2,7,7,7,Q,107 jobs.
+s07-D3,$81390,81390,81390,R,No individual salary can be determined. Accept unknown.
+s07-P85-1,Copy every old line without checking.,,,E,A route feature the old map leaves uncertain.
+s07-P87-1,I will use the top result.,,,L,A heading and a reason tied to the proposed use.
+s07-P89-1,I found the job name.,,,L,Identify a measure heading that matches the selected figure.
+s07-P91-1,The national job forecast.,,,A,Identify the assigned report or request counts on the branch sheet.
+s07-P92-1,I will just copy it over.,,,F,Name a specific improvement to the decision or its evidence prompted by feedback.
+sC-E95-1,Operations research adds 12 jobs and budget adds two.,,,F,Compare percent changes over the same years.
+sC-E95-2,Only the smaller rate is certain.,,,F,Check geographic coverage and uncertainty separately.
+sC-E95-3,$296 profit.,167+129,296,G,Add the two payments received. Subtract all three payments made. Costs exceed sales.
+sC-E95-3,$47 profit.,238+86+19-167-129,47,G,The size of the gap is right. Check which side is larger.
+sC-E95-4,Both jobs always require the same degree.,,,H,Check both rows against the assigned profiles. Compare across matched columns.
+sC-E95-5,A beginner must get the middle amount.,,,H,For H and E distinguish one offer from a national middle.
+sC-E95-6,Sol gets two visits.,,,H,Trace the forgone benefit to the limit of one visit.
+sC-E95-7,Both visits would be fun.,,,H,Check each option for a benefit and something of value given up.
+sC-E95-8,Look at the bigger pay number first.,,,I,Compare the old step with the new action. Look for the job detail behind the change.
+sC-E95-9,Choose high school because it pays everyone the most.,,,I,Check how the evidence supports the action. A list of facts alone leaves the link missing.
+sC-P96-1,Every town gains nine shows.,,,F,Compare an estimated rate with a local count.
+sC-P96-2,$211 profit.,132+79,211,G,"Sort by the direction of the money, then subtract costs from sales."
+sC-P96-3,I can take both in full.,,,H,Pair each benefit with the opportunity lost.
+sC-P96-4,Work harder.,,,I,Use the new condition to explain the change.
+sC-X96,I will visit the school twice.,,,I,Check that both actions work without a visit and that a finding explains the new plan.
+sC-P96-5,I still like teaching.,,,I,Find two actions that move the goal forward and the finding that changed one.
