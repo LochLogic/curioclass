@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 6 Exit box. Reveal only missed parts. On each row read jobs above tools from left to right. Use bottom outlines left to right for P1e to P1g. Circle the maker’s job. Circle a tool for the maker’s job. Circle the singer’s job. Circle a tool for the singer’s job. Dot the screen. Dot the button. Dot where you’d tap the screen.
+teacher_note: Day 6 Exit box. Reveal missed parts. For tool-only retries keep both rows for that person visible. Have the child touch and dot their chosen job first. Score only the tool link. On each row read jobs above tools from left to right. Use bottom outlines left to right for P1e to P1g. Circle the maker’s job. Circle a tool for the maker’s job. Circle the singer’s job. Circle a tool for the singer’s job. Dot the screen. Dot the button. Dot where you’d tap the screen.
 ---
 # At the show
 

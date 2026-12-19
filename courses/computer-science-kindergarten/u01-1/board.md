@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 6 Exit box. Cut strips as needed. Globe for post, lock for keep back. Separate loose slip, request and trusted adult for the last move. Mark where the bear belongs. Mark where the moon belongs. Mark where the moving label belongs. Mark where the folded password belongs. Show how to get help.
+teacher_note: Day 6 Exit box. Cut strips as needed. Globe, OK to post if the character wants to. Lock, must stay private. Separate loose slip, request and trusted adult for the last move. Mark where the bear belongs. Mark where the moon belongs. Mark where the moving label belongs. Mark where the folded password belongs. Show how to get help.
 ---
 # On display
 
