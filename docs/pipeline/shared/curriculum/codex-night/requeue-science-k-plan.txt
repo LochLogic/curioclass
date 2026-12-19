@@ -1,0 +1,23 @@
+scope science-kindergarten
+unit science-kindergarten 1
+unit science-kindergarten 2
+unit science-kindergarten 3
+unit science-kindergarten 4
+unit science-kindergarten 5
+unit science-kindergarten 6
+days science-kindergarten 1-4
+days science-kindergarten 5-9
+days science-kindergarten 10-14
+days science-kindergarten 15-19
+days science-kindergarten 20-24
+days science-kindergarten 25-29
+days science-kindergarten 30-31
+days science-kindergarten 32-35
+days science-kindergarten 36-39
+days science-kindergarten 40-43
+days science-kindergarten 44-48
+days science-kindergarten 49-53
+days science-kindergarten 54-54
+days science-kindergarten 55-58
+days science-kindergarten 59-63
+days science-kindergarten 64-64

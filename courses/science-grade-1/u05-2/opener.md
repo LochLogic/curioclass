@@ -17,7 +17,7 @@ Days 43 to 45 take 35 minutes each. Day 43 opens with the toy chest and kinderga
 
 On day 45 start from the class table. Scan every child's signals for each hoop, side result and count. Recheck disputed records. Children draw plans alone before swapping.
 
-Days 46 and 47 take 30 minutes each. At the check, six groups of five each take three minutes. Allow one minute for trials, five linked accounts of 20 seconds each covering both codes and 20 seconds for changeover. Give every child a picture cue. During response scan all cue matches before revision. Use two comparison groups and a fixed-stand task, then private preparation and two simultaneous choices on fresh cases.
+Days 46 and 47 take 30 minutes each. At the check, six groups of five each take three minutes. Allow one minute for trials, five linked accounts of 20 seconds each covering both codes and 20 seconds for changeover. Give every child a picture cue. During response scan all cue matches before revision. Use two comparison groups and a fixed-stand task, then a drawn account and two simultaneous choices on fresh cases.
 
 Read labels aloud. Keep invented exit cases hidden until needed and call them invented for practice. On each signal all children lift one choice or show a thumb. Scan in seating order and tick 30 responses in 30 seconds per item. Use the heard column only for optional talk after all answers, six reasons at eight seconds each on teaching days. A child may pass in public talk. Use the record sheet for marking and support.
 

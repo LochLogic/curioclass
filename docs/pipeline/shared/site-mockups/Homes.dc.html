@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Where every piece lives</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>body{margin:0;background:#fbf8f1}</style>
+</helmet>
+<div style="background: #fbf8f1; color: #1f2430; font-family: 'Instrument Sans', 'Segoe UI', system-ui, sans-serif; font-size: 16px; line-height: 1.5; min-height: 100%;">
+<main style="max-width: 1180px; margin: 0 auto; padding: 36px 24px 60px;">
+<p style="margin: 0; font-weight: 700; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #3a6ea5;">Home check</p>
+<h1 style="margin: 4px 0 8px; font-family: 'Fraunces', Georgia, serif; font-size: 46px; line-height: 1.1;">Where every piece lives</h1>
+<p style="margin: 0; font-size: 18px; color: #3d4250; max-width: 820px;">About ten top-level doors fold into four. Every page the site has today keeps a home; nothing is removed. Counts are pages in today's build.</p>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 28px;">
+<sc-for list="{{doors}}" as="d" hint-placeholder-count="4">
+<section style="background: #ffffff; border: 1px solid #e4dccb; border-radius: 16px; padding: 20px 22px; border-top: 6px solid {{d.color}};">
+<h2 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-size: 28px;">{{d.name}}</h2>
+<p style="margin: 2px 0 12px; font-size: 15px; color: #5e6472;">{{d.job}}</p>
+<sc-for list="{{d.items}}" as="i" hint-placeholder-count="5">
+<div style="display: flex; gap: 12px; padding: 8px 0; border-top: 1px solid #efe8d9; align-items: baseline;">
+<strong style="flex: 0 0 190px; font-size: 15px;">{{i.name}}</strong>
+<span style="flex: 1; font-size: 14px; color: #3d4250;">{{i.note}}</span>
+</div>
+</sc-for>
+</section>
+</sc-for>
+</div>
+
+<section style="margin-top: 22px; background: #f3eee2; border-radius: 16px; padding: 20px 22px;">
+<h2 style="margin: 0 0 8px; font-family: 'Fraunces', Georgia, serif; font-size: 24px;">Footer and quieter homes</h2>
+<p style="margin: 0; font-size: 15px; color: #3d4250;"><strong>Footer:</strong> About, Why free, Using Curio Class (teachers) and a new Teaching at home page, Accessibility, License, Privacy, Contact. <strong>Parked or planned, no door yet:</strong> Beyond School, Class Cast, the IEP bank, score codes. Each gets a home when it ships.</p>
+</section>
+
+<section style="margin-top: 22px;">
+<h2 style="margin: 0 0 4px; font-family: 'Fraunces', Georgia, serif; font-size: 30px;">Three calls for Cory</h2>
+<p style="margin: 0 0 14px; color: #5e6472;">Each piece has a home, but these three overlap the new course pages and need a decision.</p>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;">
+<sc-for list="{{calls}}" as="c" hint-placeholder-count="3">
+<div style="background: #ffffff; border: 2px solid #e4572e; border-radius: 16px; padding: 18px;">
+<h3 style="margin: 0 0 6px; font-size: 18px;">{{c.name}}</h3>
+<p style="margin: 0 0 10px; font-size: 14px; color: #3d4250;">{{c.issue}}</p>
+<p style="margin: 0; font-size: 14px;"><strong style="color: #b23a17;">Pick:</strong> {{c.pick}}</p>
+</div>
+</sc-for>
+</div>
+</section>
+
+<p style="margin: 24px 0 0; font-size: 14px; color: #5e6472;">One small note: the Teacher Desk timers are for the teacher only. The "no timers shown to students" rule still holds, so they stay off the Project view.</p>
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const doors = [
+      { name: 'Courses', color: '#e4572e', job: 'The heart: teach a course day by day.', items: [
+        { name: 'Course pages', note: 'New. Year at a glance, status, placement, year plan, offline download.' },
+        { name: 'Unit and day pages', note: 'New. Teach, Project, Student, Key, Print, At home views.' },
+        { name: 'Unit pieces', note: 'Openers, readiness checks, record sheets, family notes, facts checks, keys.' },
+        { name: 'Sub Day', note: 'Moves here as a sub-ready day per unit (see the calls below); also listed under Shelves.' },
+        { name: 'Print bundles', note: 'Per day, per unit, the whole stretch. Binder export later.' } ] },
+      { name: 'Find', color: '#3a6ea5', job: 'Something for tomorrow, by any route.', items: [
+        { name: 'Search', note: 'Topics, standards and tools in one box.' },
+        { name: 'Standards (1,662)', note: 'Each standard lists its course days first, then tools.' },
+        { name: 'Modules (1,634)', note: 'Kept; name to settle (see the calls below).' },
+        { name: 'Grades and subjects', note: 'Grades (17), subjects (12). Grade rooms and subject wings fold in here.' },
+        { name: 'Teaching map (94)', note: 'Kept for courses not yet built (see the calls below).' } ] },
+      { name: 'Shelves', color: '#1d5c63', job: 'Everything usable on its own.', items: [
+        { name: 'Tools (801)', note: 'Each tool page says which course days use it.' },
+        { name: 'Supply Closet', note: 'Anchor charts, Break Box, Game Night, printables, research cards, Teacher Desk, Word Wall, worksheets.' },
+        { name: 'Reading Room (885)', note: 'Stays whole; course days link to the passages they use.' },
+        { name: 'Collections (72)', note: 'Stay as curated sets.' } ] },
+      { name: 'Explore', color: '#8a5a9e', job: 'Curiosity and play.', items: [
+        { name: 'Curiosities', note: 'The shelf now; the full entrance after all are built, as planned.' },
+        { name: 'Recess', note: 'Go, chess, checkers, Untangle.' },
+        { name: 'Play styles (22)', note: 'Browse tools by how they play.' } ] }
+    ];
+    const calls = [
+      { name: 'Teaching map vs course pages', issue: 'The map suggests a teaching order for every module. Course spines now do that for built courses.', pick: 'keep the map only for courses without a spine yet, and retire each part as its course lands.' },
+      { name: 'Sub Day', issue: 'Today it is one packet per tool with a lesson plan. Teachers in a course need a sub-ready day for where they are.', pick: 'add one sub-ready day per unit in each course; keep the tool packets on the shelf.' },
+      { name: '"Module" vs "unit"', issue: '1,634 module pages use a word that sounds like a course unit but means a standard-sized topic.', pick: 'rename modules to "topics" in public copy; keep internal names as they are.' }
+    ];
+    return { doors, calls };
+  }
+}
+</script>
+</body>
+</html>

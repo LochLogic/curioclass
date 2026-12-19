@@ -1,0 +1,6 @@
+science-grade-2 2 s02-X18,s02-X26e,s02-E7,s02-E8,s02-E10
+science-grade-2 3 s03-X35,s03-E7,s03-E8,s03-E9,s03-E10,s03-E11,s03-E12,s03-E13,s03-E14,s03-E15
+science-grade-2 4 s04-X40a,s04-E11,s04-E12,s04-E13,s04-E14,s04-E15,s04-E16,s04-E17,s04-E18,s04-E19,s04-E20,s04-E21,s04-E22
+science-grade-2 5 s05-X48,s05-X48b,s05-X49a,s05-X49b,s05-X50,s05-X51a,s05-X51b,s05-X56c,s05-X56d,s05-X56e,s05-X56f,s05-X56g,s05-X56h,s05-E7,s05-E8,s05-E10
+science-grade-2 6 s06-X65b,s06-E3,s06-E6,s06-E7,s06-E11,s06-E12
+science-grade-2 7 s07-X73a,s07-X73b,s07-E1,s07-E2,s07-E3,s07-E4,s07-E5,s07-E6,s07-E7,s07-E8,s07-E9,s07-E10

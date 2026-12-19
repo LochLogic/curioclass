@@ -1,0 +1,19 @@
+---
+piece: opener
+course: social-studies-grade-5
+unit: 9.3
+version: draft
+teacher_note: Private teacher key. Never display.
+credit: Curio Class original, CC BY 4.0. U9-10 U9-13 U9-18 U9-20 U9-21
+---
+# Teacher key 135 | 1
+
+Accept equivalent supported responses. Judge each component once. Carry earlier errors forward without another penalty.
+
+**X135** Marchers pressed for jobs and freedom or Hamer challenged exclusion. The 1964 law addressed public access and jobs, the 1965 law voting enforcement.
+
+Contrast: The 1964 Act guaranteed complete equality. (A) Later dates prove the march caused both laws. (F)
+
+**P135** The hiring clause covers employment discrimination.
+
+Contrast: Every clause guarantees equal results. (A)
