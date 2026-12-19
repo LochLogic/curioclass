@@ -12,7 +12,7 @@ audience: teacher
 
 Teacher master. Use up to three assigned components on Side 1, one per round. Records are invented for practice.
 
-![Separate component pictures](repair-pictures.svg)
+Teacher-only picture sheet: repair-pictures.svg. It carries answer labels; never print it for children.
 
 ## Packet A
 
