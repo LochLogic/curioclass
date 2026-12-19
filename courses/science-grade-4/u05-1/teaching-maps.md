@@ -17,7 +17,7 @@ Invented for practice. These are diagrams, not real world locations.
 ![Volcano layer U](map-u-volcanoes.svg)
 
 Map keys: round dots show earthquakes; open triangles show volcanoes on event layers.
-The same outline and north direction apply to both layers.
+The same outline and north direction apply to both layers. Event layers carry no mountain marks.
 Dates and size limits for these invented records: pretend years P to Q; selected events only.
 They are not an extract of a real catalog.
 
@@ -30,6 +30,8 @@ Mountain symbols on this relief layer show mountains, not volcano events.
 Land key: tighter hatching means higher ground.
 Seafloor key: tighter hatching means greater depth.
 Keep each key beside its own layer.
+The key box at the foot of the relief layer shows both keys. Cover it on day 77.
+The same tight hatching appears on land and on the seafloor; each key gives its own meaning.
 
 ## Movable strips
 

@@ -44,6 +44,6 @@ Day 115: ___ /20. Day 116: ___ /24. Total: ___ /44.
 Return all feedback on 117. Keep original scores.
 First missing component: ______ Route: light / sensing / plant / animal
 
-Send the flagged link and route privately on the returned feedback. Check the child?s mark before group work.
+Send the flagged link and route privately on the returned feedback. Check the child's mark before group work.
 Revision and fresh-response notes: __________________________________
 Unresolved link for course handoff: __________________________________

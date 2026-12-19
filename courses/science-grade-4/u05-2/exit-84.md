@@ -14,4 +14,4 @@ Name: ____________________ Date: __________
 
 **1.** Invented for practice. A riverside workshop needs a dry floor. Clay, sand and cardboard are available. Draw three different possible dry-floor solutions.
 
-<div class="sketch" style="height:1in;border:1px solid #555;"></div>
+<div class="sketch" style="height:2in;border:1px solid #555;"></div>
