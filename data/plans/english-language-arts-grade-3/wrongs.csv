@@ -752,10 +752,10 @@ s03-X108,Wren pauses.,,,AE,speaks the direction as if it were a line of speech
 s03-X108,A pause.,,,AF,a fragment that does not say what the voice does or what is left unsaid
 s03-X108b,Sana asked Rafe to hold the tape measure.,,,S,"gives no place, so the situation is missing"
 s03-X108b,In the workshop.,,,AF,a fragment with no children and no action
-s03-X109,Orin,,,S,names the person and gives no place
-s03-X109,Then he grinned.,,,S,names an action and not the place
-s03-X110,Then he said let us measure it.,,,AL,speech written without marks or a comma
-s03-X110,"""Then he said let us measure it.""",,,AL,marks the whole sentence as speech
+s03-X109,Pia,,,S,names the person and gives no place
+s03-X109,Then she laughed.,,,S,names an action and not the place
+s03-X110,Then she said the lid will not turn.,,,AL,speech written without marks or a comma
+s03-X110,"""Then she said the lid will not turn.""",,,AL,marks the whole sentence as speech
 s03-X110b,Rafe felt unsure.,,,T,"a feeling named with no action, thought or line to show it"
 s03-X110b,He said let us measure it.,,,T,gives the speech and not the action or thought that was asked for
 s03-X111,Orin feels very worried.,,,T,"a feeling named again, nothing added to see or hear"
