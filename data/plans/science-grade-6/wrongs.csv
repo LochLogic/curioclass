@@ -458,3 +458,19 @@ s05-A1c,A wall stops every wave.,,,E,Use only for this explicit claim.
 s05-A1c,A siren reaches everyone.,,,F,Use only for this explicit claim.
 s05-A1d,The buoy predicts earthquake onset.,,,C,Use only for this explicit claim.
 s05-P135,Pulses always get through.,,,G,Use only for this explicit claim.
+s05-P116a,It must stop at the closest station.,,,x,Give feedback on the missing distinction.
+s05-P116b,A gap means the water was still.,,,x,Give feedback on the missing distinction.
+s05-P117a,Use a high point and the next low point.,,,x,Give feedback on the missing distinction.
+s05-P118a,Every boundary must have a dot in this sample.,,,x,Give feedback on the missing distinction.
+s05-P118b,The lines give the date of the next quake.,,,A,Use only for this reasoning.
+s05-P119a,Either group works because the bars are just named categories.,,,H,Use only for this reasoning.
+s05-P119b,All dots must be ringed because every earthquake makes a tsunami.,,,D,Use only for this reasoning.
+s05-P120a,"Any shaking makes a tsunami, even if no water moves.",,,D,Use only for this reasoning.
+s05-P120b,Compare the two final wet marks without checking where the water started.,,,x,Give feedback on the missing distinction.
+s05-P121a,The first letter must always arrive first.,,,x,Give feedback on the missing distinction.
+s05-P121b,Mix the printed and observed trials to make a larger set.,,,x,Give feedback on the missing distinction.
+s05-P122a,An empty record proves that the water stayed still.,,,x,Give feedback on the missing distinction.
+s05-P122b,Shaking is enough because all earthquakes make tsunamis.,,,D,Use only for this reasoning.
+s05-P123a,A volcano always erupts on a fixed schedule.,,,A,Use only for this reasoning.
+s05-P123b,Swelling proves the volcano will erupt.,,,B,Use only for this reasoning.
+s05-P123c,The wave sensor predicted the earthquake in advance.,,,C,Use only for this reasoning.
