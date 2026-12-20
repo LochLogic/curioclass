@@ -27,7 +27,7 @@ Day 60 retry: frames afternoon orders 10; area North district, year 2024. Pat om
 
 ## Separate covered checks for day 68
 
-Jobs. The district counted 34 trainees in fall 2026. Town count unknown.
+Jobs. By cue letter. A, the district counted 34 trainees in fall 2026, town count unknown. B, names a second consideration such as the late shift end and links it to school mornings, not pay alone. C, mail clerk, because training is at work after high school. D, no, Kai still checks the entries from a readable list. E, 21. L, checking paid bills against the book is Accounting, taking cash for an account is Banking and Credit.
 
 Accounts. $84 less $57 leaves $27 profit.
 
