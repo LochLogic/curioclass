@@ -36,3 +36,7 @@ Job | Pay | Training | Hours | Conditions
 ---|---|---|---|---
 Help desk | $61,860 yearly | Six months | Evenings | Calls
 Web | $92,650 yearly | Two years | Days | Studio
+
+**Task credit.** Curio Class shortened and rewrote task descriptions for Business Intelligence Analysts (15-2051.01) to show how Jordan prepares reports and finds patterns. The U.S. Department of Labor, Employment and Training Administration publishes these tasks in the O*NET® 31.1 Database. CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>
+
+**Wage credit.** Pay figures come from the U.S. Bureau of Labor Statistics, Occupational Outlook Handbook.

@@ -38,3 +38,7 @@ Job | Pay | Training | Hours | Conditions
 ---|---|---|---|---
 Office | $69,500 yearly | One year | Weekday mornings | Oversee clerical work
 Owner | Unknown | Three months | Stall calendar | Buy supplies
+
+**Task credit.** Curio Class shortened and rewrote task descriptions for First-Line Supervisors of Office and Administrative Support Workers (43-1011.00) to show how Dev assigns work and checks deadlines. The U.S. Department of Labor, Employment and Training Administration publishes these tasks in the O*NET® 31.1 Database. CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>
+
+**Wage credit.** The U.S. Bureau of Labor Statistics supplies the office wage via O*NET® OnLine and the project wage in the Occupational Outlook Handbook.
