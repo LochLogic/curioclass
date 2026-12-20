@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 106 to 110
 
-Print "made up, for practice" on every card. The teacher reads each stem aloud once. Give every child a slip. Each answers independently in writing or with marks. Record any dictated response on that child’s slip. No Native nation or person is made up on any of these cards.
+Print "invented for practice" on every card. The teacher reads each stem aloud once. Give every child a slip. Each answers independently in writing or with marks. Record any dictated response on that child’s slip. No Native nation or person is made up on any of these cards.
 
 ## Day 106: New Cause Card (made up)
 

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Days 106 to 110 cards
 
-Print "made up, for practice" on invented cards. Read every line aloud once.
+Print "invented for practice" on invented cards. Read every line aloud once.
 
 ## Day 106 repair
 
@@ -23,12 +23,12 @@ Post "What undermined it?" on the question board.
 
 Groups of families asked for land. New towns spread from the coast inland. (U5Z.) The Massachusett and Wampanoag nations lived there and live today. Trace one arrow: tail at Salem, head inland. Say its direction.
 
-## Cause chart: four effects, four causes
+## Cause chart: four effects, each with its own cause
 
 - Disease. Disease wiped out whole villages. Cause: contact with newcomers. (Aquinnah page, U5F.)
 - Land loss. Land shrank after English arrival. Cause: new towns claimed land. (U5F.)
-- Conversion. The minister John Eliot set up praying towns, villages for Native people who had converted. The towns followed Puritan law and had schools that taught English. (Britannica, John Eliot, U5AA.) The Massachusett Tribe at Ponkapoag: its praying town was self-governing from 1657, and the Tribe governs itself today. (U5H.)
-- War. After King Philip's War, survivors fled north to live among the Abenaki. (Wabanaki essay, U5G.) Name the war once. No battle detail.
+- Conversion. The minister John Eliot set up praying towns, villages for Native people who had converted. The towns followed Puritan law and had schools that taught English. (Britannica, John Eliot, U5AA.) The Massachusett Tribe at Ponkapoag: its praying town governed itself from 1657. The Tribe governs itself today. (U5H.)
+- War. After King Philip's War, survivors fled north to live among the Abenaki. Cause: the war itself. (Wabanaki essay, U5G.) Name the war once. No battle detail.
 
 Sort each card: a choice, a pressure or a seizure (F). One cause to one effect (N).
 
@@ -48,7 +48,7 @@ Ousamequin was the Great Sachem of the Wampanoag in 1620. English records call h
 
 ## On your own: Winthrop and Metacom
 
-Card 1. John Winthrop. Colony of Massachusetts Bay. Role: led the first wave of 1630, governor 12 of the first 20 years. (U5Z.) Answered to: the colony; the king's charter.
+Card 1. John Winthrop. Colony of Massachusetts Bay. Role: led the first wave of 1630, governor 12 of the first 20 years. (U5Z.) Answered to: the colony.
 Card 2. Metacom, also called King Philip. Wampanoag. Role: sachem of the Wampanoag from 1662 to 1676, son of Massasoit. Decision: led during the war beginning in 1675, which is named for him. Why: our page does not say, so that box stays blank. (Mashpee Wampanoag Tribe, U5AC.) Answered to: his people, as a sachem.
 
 Mark leadership dates together. Fill each card alone. Keep unstated motives blank. Compare roles and decisions afterward.
