@@ -19,4 +19,4 @@ Mark equal depths and color keys first. Compare temperature at matched saltiness
 | ____ | ____ | ____ | ____ | ____ | ____ |
 | ____ | ____ | ____ | ____ | ____ | ____ |
 
-Invented for practice. At equal saltiness the cooler layer spread below the warmer one. At matching temperatures salty water moved under fresh water. No evaporation rate was measured.
+Fold this last part under until your teacher says. Invented for practice. At equal saltiness the cooler layer spread below the warmer one. At matching temperatures salty water moved under fresh water. No evaporation rate was measured.

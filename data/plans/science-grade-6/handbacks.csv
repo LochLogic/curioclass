@@ -167,3 +167,32 @@ from_day,to_day,what,where,minutes,error,note
 91,93,c1-R91a,Return and repair layers,10,,Return the three marked strands together at grouping. Use this round for layers.
 91,93,c1-R91b,Return and repair stability,10,,Return the three marked strands together at grouping. Use this round for stability.
 91,93,c1-R91c,Return and repair maps,10,,Return the three marked strands together at grouping. Use this round for maps.
+92,94,s04-X92,On your own,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+94,95,s04-X94,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+95,96,s04-X95,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+96,97,s04-X96,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+97,98,s04-X97,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+98,99,s04-X98,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+99,100,s04-X99,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+100,101,s04-X100,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+101,102,s04-X101,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+102,103,s04-X102,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+103,104,s04-X103,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+104,105,s04-X104,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+105,106,s04-X105,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+106,107,s04-X106,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+107,108,s04-X107,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+108,109,s04-X108,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+109,110,s04-X109,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+110,111,s04-X110,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+111,112,s04-X111,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+112,113,s04-X112,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+113,114,s04-X113,Warm-up,5,,Private cue and first contrast. Use parallel cards for different needs.
+93,94,s04-X93,Warm-up,0,,Place the marked revisions in private folders before retrieval.
+112,114,s04-P112-XT,Exit ticket,5,,Written feedback on original before independent revision. Score only after revision.
+112,114,s04-P112-XG,Exit ticket,5,,Written feedback on original before independent revision. Score only after revision.
+114,115,s04-P114-XR,R,15,,Written feedback on original before independent revision. Score only after revision.
+114,115,s04-P114-XP,P,15,,Written feedback on original before independent revision. Score only after revision.
+115,116,s04-X115 s04-T s04-G s04-R s04-P,On your own,5,,"Return all privately. One priority per student in parallel rock, plate, order and scale groups."
+115,117,s04-R1 s04-R2 s04-R3 s04-R4 s04-R5,Groups,5,,"Sort privately by height, spacing and code for the separate guided rounds."
+114,116,s04-X114,On your own,0,,Return with the unit packet for the same five-minute parallel repair.
