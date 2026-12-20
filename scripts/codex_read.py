@@ -4,8 +4,9 @@
 
 Fills {key} slots in the brief (subject=..., date=... is added), tells Codex it reads only and that its last message
 is the whole report, runs `codex exec` in a read-only sandbox with web search on, and writes the last message to
-<out.md>. Given course=<slug>, a course in school_year.READ_FEEDS gets its late-lean block appended (Lemay 2026-12-07).
-The report is Codex's; the caller files its findings as with any expert read.
+<out.md> (CURIO_READ_MODEL and CURIO_READ_EFFORT, when set, choose the model; CURIO_CODEX names the codex to run). Given course=<slug>, a course in
+school_year.READ_FEEDS gets its late-lean block appended (Lemay 2026-12-07). The report is Codex's; the caller
+files its findings as with any expert read.
 """
 import datetime
 import os
@@ -46,11 +47,16 @@ def main(a):
         sys.path.insert(0, os.path.join(ROOT, 'scripts'))
         import school_year
         text += school_year.read_pack(slots['course'])
-    codex = shutil.which('codex') or shutil.which('codex.cmd')
+    codex = os.environ.get('CURIO_CODEX') or shutil.which('codex') or shutil.which('codex.cmd')   # the lanes pass theirs
     if not codex:
         raise SystemExit('codex CLI not found')
     tmp = out + '.part'
-    cmd = [codex, 'exec', '-s', 'read-only', '-C', ROOT, '-c', 'tools.web_search=true',
+    opts = []                                 # the lanes' in-lane reads pass their read model (codex_lane.py, 2026-12-19)
+    if os.environ.get('CURIO_READ_MODEL'):
+        opts += ['-c', 'model="%s"' % os.environ['CURIO_READ_MODEL']]
+    if os.environ.get('CURIO_READ_EFFORT'):
+        opts += ['-c', 'model_reasoning_effort="%s"' % os.environ['CURIO_READ_EFFORT']]
+    cmd = [codex, 'exec', '-s', 'read-only', '-C', ROOT, '-c', 'tools.web_search=true', *opts,
            '--color', 'never', '-o', tmp, '-']
     r = subprocess.run(cmd, input=FRAME + text, text=True, encoding='utf-8',
                        stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
