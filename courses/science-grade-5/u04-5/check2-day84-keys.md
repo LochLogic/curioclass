@@ -49,11 +49,11 @@ Look-fors: actual or missing honest | units and conditions | supplied separate
 Meets: Actual row has date, clock convention, length in cm, direction and observed status. If cloudy, keep missing and H84 separately. | Not yet: I copied a supplied length as my personal measurement. (error U)
 
 ## c2-R84-climate
-Long-term map: P usually wet, Q usually dry. One day does not overturn a long-term climate pattern. Separate key interpretation from timescale reasoning.
+Long-term map: P usually wet, Q usually dry. One day does not overturn a long-term climate pattern. Separate key interpretation from timescale reasoning. Mark AD when the child lets one day replace the long-term pattern; mark AE only when the child reads the key backward (dots dry, stripes wet).
 
 Look-fors: P wet/Q dry | long-term source selected | one day insufficient
 
-Meets: Long-term map gives P wet and Q dry. Yesterday is weather, insufficient to overturn climate. | Not yet: Yesterday makes P dry climate and Q wet climate. (error AE)
+Meets: Long-term map gives P wet and Q dry. Yesterday is weather, insufficient to overturn climate. | Not yet: Yesterday makes P dry climate and Q wet climate. (error AD)
 
 ## c2-X84
 Read one circled form per child. Record correction, evidence and limit separately. Send a private note today and return the slip after class on day 85. Use the climate item alone to plan day 86 support.
