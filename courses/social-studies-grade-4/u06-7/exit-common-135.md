@@ -8,7 +8,7 @@ credit: ours
 ---
 # Day 135 exit ticket
 
-Feedback: A plan can change. Show what supports your correction.
+Feedback: Check the caption against the records. Show what supports your correction.
 
 [[C3-X135-R1]]
 
