@@ -22,4 +22,7 @@ Checks after fixes: dayshape clean; daycheck u02-4 0 FAIL on d024 and d025, 10 F
 
 Re-check after data pass (2026-12-20): d026 At home exit now names all nine R26 rows with the class mapping (A/I to R26a ... R per the page), the Clean-up Handoff returns the retries with a private cue, and handbacks 26 to 27 is named on d027 ('Pick up day 26's exit ticket needs'). The earlier 10 daycheck FAILs on d026 are cleared: daycheck u02-4 0 FAIL. Status moves from FAIL to PASS.
 
-<!-- read-hashes {"day:social-studies-grade-5:24": {"courses/social-studies-grade-5/u02-4/d024.md": "4ed25b076fa0583e"}, "day:social-studies-grade-5:25": {"courses/social-studies-grade-5/u02-4/d025.md": "8a595baca5abd270"}, "day:social-studies-grade-5:26": {"courses/social-studies-grade-5/u02-4/d026.md": "eeeb656f591a3bc2"}} -->
+
+Gate fixes (2026-12-20): d024 trimmed to two sides (inquiry questions joined on one line, the two 'because' answer lines made one; tasks and key unchanged). d026: R26a stays the day's exit; R26b to R26i went back to check=end in items.csv (assigned retries, kept as the day's work, not one exit slip); days.csv day 26 exit set to s02-R26a; d026 At home now names retries b to i by letter, not tag. u02-4.md day 26 got a Shared shape note and data contract s02-R26a. daycheck u02-4: 0 FAIL; print check clean; unitplan check clean; plan.py shape-note for day 26 clear.
+
+<!-- read-hashes {"day:social-studies-grade-5:24": {"courses/social-studies-grade-5/u02-4/d024.md": "ea89b2c5e23e57fd"}, "day:social-studies-grade-5:25": {"courses/social-studies-grade-5/u02-4/d025.md": "8a595baca5abd270"}, "day:social-studies-grade-5:26": {"courses/social-studies-grade-5/u02-4/d026.md": "ae56b71d9d939f6f"}} -->

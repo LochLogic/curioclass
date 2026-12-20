@@ -23,4 +23,7 @@ Checks after fixes: clean.
 
 Re-check after data pass (2026-12-20): d027 now reads 'Pick up day 26's exit ticket needs', which names the 26 to 27 hand-back (checked). The d029 to d030 seam is now named on both sides: d029 Tomorrow sends the work to day 30, and d030's Return and repair now says 'Hand back day 29's s03-X29a ...'. That matches u03-2.md ('Receive E29 in day 30 Return and repair'). daycheck u03-1: 0 FAIL.
 
-<!-- read-hashes {"day:social-studies-grade-5:27": {"courses/social-studies-grade-5/u03-1/d027.md": "99b1f4f23512351a"}, "day:social-studies-grade-5:28": {"courses/social-studies-grade-5/u03-1/d028.md": "d5026a98d9968e36"}, "day:social-studies-grade-5:29": {"courses/social-studies-grade-5/u03-1/d029.md": "4dc2bb3745e357ba"}} -->
+
+Gate fixes (2026-12-20): d028 trimmed to two sides by merging repeated lines (teaching notes, repair, schematic, exit card heading) and lowering the two schematic image heights; no task or key changed. Print check clean; daycheck u03-1: 0 FAIL.
+
+<!-- read-hashes {"day:social-studies-grade-5:27": {"courses/social-studies-grade-5/u03-1/d027.md": "99b1f4f23512351a"}, "day:social-studies-grade-5:28": {"courses/social-studies-grade-5/u03-1/d028.md": "a49d0ed3bff473e2"}, "day:social-studies-grade-5:29": {"courses/social-studies-grade-5/u03-1/d029.md": "4dc2bb3745e357ba"}} -->
