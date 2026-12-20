@@ -15,7 +15,7 @@ US median pay, May 2025 for project work and 2025 for office supervision. Federa
 
 Occupation | Median
 ---|---
-First-line supervisors of office and administrative support workers (O*NET, 2025) | $69,500 per year
+First-line supervisors of office and administrative support workers (federal occupational database, 2025) | $69,500 per year
 Project management specialists | $102,320 per year
 Owner | No wage supplied
 

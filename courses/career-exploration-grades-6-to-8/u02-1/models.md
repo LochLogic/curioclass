@@ -35,6 +35,8 @@ Invented for practice, 2026 unless dated otherwise.
 
 **Pay model.** $15 per hour times ten hours gives $150 for the week. In another case $60 of costs over ten hours means $6 per hour.
 
+**Shift.** Stocker 6 to 10 a.m. Driver 9 a.m. to 1 p.m. Both on duty 9 to 10. Fresh pair: 7 to 11 a.m. and 10 a.m. to 2 p.m.
+
 **Sale.** A poster leads a reader to ask a store about a cup. Annual pay estimates need hourly pay, paid hours per week and weeks worked.
 
 **Margin.** Write “unit added” beside a revised label.

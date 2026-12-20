@@ -17,7 +17,7 @@ Invented for practice, 2026 unless dated otherwise. **Complaint.** My refund has
 
 **Promise.** Put the order marked HELD aside before counting free stock.
 
-**Invented textile employment outlook, issued in 2026.** Our western region expects textile jobs to rise from 2027 to 2032. Mark place and period.
+**Invented textile employment outlook, prepared and issued in 2026.** Our western region expects textile jobs to rise from 2027 to 2032. Mark place and period.
 
 **Pencil order.** A store needs pencils. Arrange the slips.
 
