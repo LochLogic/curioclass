@@ -45,7 +45,7 @@ error cards,17,17,unit folder,student,courses/science-grade-6/u01-4/cards.md,no
 question board,1,1 3 4 5 12 13 15 16 17,class supplies,room,Keep open questions for unit 2,no
 model notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,student folder,student,Preserve earlier models beside dated changes,no
 box kits,1,1 2 3 5 6 13,class supplies,group,"Six taped boxes with car, figure, mounted film, plastic mirror, clear sample and battery flashlight. Extra lamp on day 13 or use records",no
-safety glasses,1,1 2 3 5 6 8 9 13 40 70,student folder,student,Individual cloths and return bin,no
+safety glasses,1,1 2 3 5 6 8 9 13 40 70 98 99,student folder,student,Individual cloths and return bin,no
 light meter,5,5 6 9 57,class supplies,room,"One shared meter, verify step or use paired records",no
 screen kits,8,8 9,class supplies,group,"Flashlight, two paper screens, film, clear plastic, plastic mirror and opaque card. One station on day 9",no
 tray kit,14,14,class supplies,room,"Teacher only. Flat plastic box, 30 mL water, white card, slit card, flashlight, splash goggles, tape, wipes and towels",no
@@ -323,11 +323,11 @@ Earthquake overlay,95,95 96 100,Unit 4 folder,pair,courses/science-grade-6/u04-1
 Mountain overlay,95,95 96 100,Unit 4 folder,pair,courses/science-grade-6/u04-1/belt.md,no
 Backup overlays,95,95,Unit 4 folder,pair,courses/science-grade-6/u04-1/backup.md,no
 Observation card,95,95,Unit 4 folder,student,courses/science-grade-6/u04-1/observations.md,no
-Sideways rates,96,96,Unit 4 folder,student,courses/science-grade-6/u04-1/rates.md,no
+Sideways rates,96,96 97,Unit 4 folder,student,courses/science-grade-6/u04-1/rates.md,no
 Mine and vent,97,97,Unit 4 folder,pair,courses/science-grade-6/u04-2/depth.md,no
-Interior clues,97,97 100,Unit 4 folder,student,courses/science-grade-6/u04-2/clues.md,no
+Interior clues,97,97 98 100 101,Unit 4 folder,student,courses/science-grade-6/u04-2/clues.md,no
 Grain fields,98,98 105,Unit 4 folder,group,courses/science-grade-6/u04-2/views.md,no
-Rock log,98,98,Unit 4 folder,student,courses/science-grade-6/u04-2/log.md,no
+Rock log,98,98 99,Unit 4 folder,student,courses/science-grade-6/u04-2/log.md,no
 Press sequence,99,99 100,Unit 4 folder,group,courses/science-grade-6/u04-2/press.md,no
 Layer positions,99,99 100,Unit 4 folder,student,courses/science-grade-6/u04-2/positions.md,no
 Direction cards,101,101,Unit 4 folder,student,courses/science-grade-6/u04-2/markers.md,no
@@ -365,3 +365,4 @@ Overlay pencils and tracing paper,95,95 96 100,Unit 4 folder,pair,Trace matched 
 Paper deposits,93,93 110 112,Unit 4 folder,group,Three 46 cm strips and one extra card.,no
 Wave and pulse flags,115,115 117,Unit 4 folder,room,"Private ungraded height, spacing and code routes.",no
 Surface extension,112,112 113 114,Unit 4 folder,student,"Same work sheet throughout, see Saved Surface account. No second score.",no
+Readiness routes,93,93,Unit 4 folder,student,Private card with three symbols for the day 91 repair groups.,no
