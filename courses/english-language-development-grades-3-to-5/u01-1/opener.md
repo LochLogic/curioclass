@@ -28,8 +28,8 @@ Model telling a fact, asking for clarification, answering and having a third voi
 
 Start with grade 2 topic and fact boxes. R2 is supported retrieval only. On day 2 read for two minutes, mark and share for three, hear and repair for five. Provide the pictured map to newcomers. Remove filled examples before independent writing on day 12.
 
-- Levels 1 and 2 use object labels, blank boxes, the main idea frame and a bank. Add the learned and question frame on 5. Remove clozes after 17. Keep individual words through 20 only.
-- Levels 3 and 4 put earlier pictures away on 1. Add the heading frame on 2, links on 3 and question on 5. Remove frames and word cards on 15.
+- Levels 1 and 2 use object labels, blank boxes and the main idea frame. Cut the picture word bank from cards. Give carrier on 1 and route, borrow and return on 3. Add the learned and question frame on 5. Remove clozes after 17. Keep pictured words through 20 only.
+- Levels 3 and 4 put earlier pictures away on 1. Add the heading frame on 2 and links on 3. Give “I learned that ___. For example, ___.” and the question strip on 5 through 14. Remove frames and word cards on 15.
 - Levels 5 and 6 see those models. Remove writing frames on 7 and question frames on 12. Remove cards on 15. Keep blank maps available.
 
 Welcome home-language planning. Compare *detalle* with *detail* and *idea* with *idea*. Read sources and cues aloud. Offer tactile materials, a verbatim scribe or usual communication aids. Judge the taught English form and meaning. Keep the same demands across accents and dialects.

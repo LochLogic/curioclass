@@ -9,7 +9,7 @@ teacher_note: Cut apart. Follow opener for release and removal. Use the last str
 ---
 # Ways to start
 
-<table class="even"><tr><td>The main idea is ___. One detail is ___.</td></tr><tr><td>I learned that ___. Can you say more?</td></tr><tr><td>Facts about ___</td></tr><tr><td>For example, ___. Also, ___.</td></tr><tr><td>What do you mean by ___?</td></tr></table>
+<table class="even"><tr><td>The main idea is ___. One detail is ___.</td></tr><tr><td>I learned that ___. Can you say more?</td></tr><tr><td>Facts about ___</td></tr><tr><td>For example, ___. Also, ___.</td></tr><tr><td>I learned that ___. For example, ___.</td></tr><tr><td>What do you mean by ___?</td></tr></table>
 
 **Try again**
 

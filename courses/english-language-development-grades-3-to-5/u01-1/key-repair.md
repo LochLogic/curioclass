@@ -22,7 +22,7 @@ Use the invented relay only. A chalk arrow marks the track. A pennant names each
 | H | 1. “A pennant.” / “The pennant names a team.” | Have a partner voice the subject, then add what was learned and pass it on. |
 | I | 7. “There is chalk.” / “Both teams help the books travel.” | Point back to both jobs. Pick the broader ending and explain what it covers. |
 | J | 6. “It starts here.” / “The book relay starts here.” | Hide the title and restore the subject in the first line. Try it on a new listener. |
-| K | 9. “It is a mobile library.” / “It is a library that comes to readers.” | Replace the name with a kind and a job. Restore the name next to that explanation. |
+| K | 9. “It is a parcel.” / “It is a package of books the runners carry.” | Replace the name with a kind and a job. Restore the name next to that explanation. |
 | L | 5. “Both teams work.” / “Helpers sort, but runners carry.” | Put jobs side by side. Point to what changes and say the difference with a link. |
 | M | 1. “Inform means make me laugh.” / “Inform means help me learn facts.” | Hear a silly sound and a report. Point to the one that teaches something and name the purpose. |
 | N | 2. “A heading ends the piece.” / “It tells which facts go together below.” | Slide the heading above the group. Cover and reveal it to predict the facts. |

@@ -5,11 +5,11 @@ unit: 1.1
 stretch: 1
 version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
-teacher_note: Split and fold each reply out of sight. Give to the listener only, after their own turn if also being assessed. Use the adult for two students needing the same hidden detail. Names from New Mexico State Library, Bookmobiles List All.
+teacher_note: Cut four slips. Fold each reply behind its opening. Give each reader only the slip to read to the other seat. Hold Two until the fresh try. Bookmobile names from New Mexico State Library, Bookmobiles List All.
 ---
 # Private listener slips
 
-**One | Invented**
+**One | Read to the left seat | Invented**
 
 A driver carries a route card.
 
@@ -17,7 +17,19 @@ A driver carries a route card.
 
 The card marks the stop where the driver picks up a box.
 
-**Two**
+---
+
+**One | Read to the right seat | Invented**
+
+A rider carries a delivery note.
+
+**After the question**
+
+The note marks the school where the rider leaves a bundle of books.
+
+---
+
+**Two | Read to the left seat**
 
 The state lists several bookmobiles.
 
@@ -28,3 +40,13 @@ There are three. Their names are West, Northeast and East.
 **Extra message | Invented**
 
 At the next stop the driver will collect a bag of maps.
+
+---
+
+**Two | Read to the right seat | Invented**
+
+The driver lists several village stops.
+
+**After the question**
+
+There are three. Their names are Pine Hill, Brook Bend and Clover Field.

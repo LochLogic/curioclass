@@ -5,7 +5,7 @@ unit: 1.1
 stretch: 1
 version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
-teacher_note: Read the selected prompt from key-respond privately. Give each part separately. For oral prompts use these lines for optional notes only. Hear the actual exchange.
+teacher_note: Give the matched cue privately. Read prompts by set as in key-respond. Give each part separately. For oral prompts use these lines for optional notes only. Judge only exchanges heard directly.
 ---
 # My next try
 
