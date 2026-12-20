@@ -17,3 +17,15 @@ Every Thursday a librarian opens the side door of a van. The van is at the Bramb
 ## At the square
 
 The van parks by the square, where readers can reach it on foot. The librarian opens the door so readers can choose books from the racks. She sets an empty bin by the door for books readers bring back. At the end of the stop she takes the bin to the depot. Those books can go out again on another trip.
+
+---
+
+## My talk card
+
+**T1** Tell me what the van does each week. Use a topic sentence and link two facts that belong with it.
+
+**T2** What do the racks do that helps the van carry books?
+
+**T3** Listen for a new fact. Ask about something you still need to know.
+
+**T4** Retell what you learned from my answer in your own words.

@@ -12,6 +12,6 @@ factcols: Level=1; R2=2; E1=1; E2=2; E3=3; E4=4; E5=5; E6=6; E7=7; E8=8; E9=9; E
 
 Use one row per student throughout. S means seen. N means not yet. Leave unheard cells blank. Enter an error letter beside N. Write exact words, support and listener on the notes sheet. Only the teacher judges direct evidence. No points or recordings.
 
-R2 guides practice only. The map on day 9 and retell on day 17 are daily evidence. On the map check each type and fact. For E17 note the relationship heard. Keep these separate from the end-of-unit assessment.
+R2 guides practice only. The map on day 9 and retell on day 17 are daily evidence. On the map check how each type and fact supports the main idea. For E17 note the relationship heard. Keep these separate from the end-of-unit assessment.
 
 I1 message, I2 distinct supports, I3 heading with evidence and service, I4 enabling step. T1 regular topic with linked facts, T2 answer about part and job, T3 question, T4 new detail. W cells follow the key. Record the first try separately from the response. Mark a repaired form only with matching evidence. Use another copy for extra forms.

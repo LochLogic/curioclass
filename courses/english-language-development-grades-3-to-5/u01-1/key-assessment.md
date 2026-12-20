@@ -25,13 +25,15 @@ I1 to I4 show how readers interpret the page. At levels 1 and 2 accept phrases a
 
 ## Private talk, days 19 and 20
 
-Use adjacent seats out of others' hearing. Give one cue at a time. Keep the list out of all banks, maps and waiting tasks. Keep the child's actual words and the new reply you gave.
+Cut off one talk card per child. During the two-minute setup each day read the card once to that day's speakers, one direction at a time. Keep the list out of all banks, maps and waiting tasks. Use adjacent seats out of others' hearing. Have the next speaker ready with a card. Point to each turn without repeating the directions.
 
-- **T1, 20 seconds.** “Tell me what the van does each week. Use a topic sentence and link two facts that belong with it.” Hear a regular action, topic and two linked details. Three separate sentences without a connection need E. This share shows expression and exchange.
-- **T2, 10 seconds.** “What do the racks do that helps the van carry books?” Use the child's word for racks. Look for a direct answer linking the part to its job. “They collect returns” confuses jobs (F).
-- **T3, 15 seconds including reply.** “At the stop the librarian carries a paper list.” “Ask a question that would clear up something about that list.” A question about favorite books or whether the list is paper misses the gap (G). Give a responsive new fact even if the question misses. For contents or purpose say “It lists books that readers have asked her to bring.” For who made it say “The librarian wrote it from readers' requests.”
-- **T4, 10 seconds.** “Retell what you just learned about the list.” Look for a summary in the child's words of the actual reply. Repeating that there is a list misses the new detail (H).
-- Give a prepared private written cue in five seconds. Save it for day 21.
+Prepare one grid per day in seat order with names, levels and supports. Set out written cues by letter. During each turn tick S or N, jot distinctive words as heard and circle the reply code. Leave unheard cells blank. The seconds below include these marks.
+
+- **T1, 18 seconds.** Hear a regular action, topic and two linked details. Three separate sentences without a connection need E. This share shows expression and exchange.
+- **T2, 9 seconds.** Point to “racks” or echo the child's term. Look for a direct answer linking the part to its job. “They collect returns” confuses jobs (F).
+- **T3, 18 seconds.** Say privately, “At the stop the librarian carries a paper list. What do you want to know about it?” Hear the question. Give a short new detail that answers it. Use 1 for contents, “Books readers asked for,” 2 for purpose, “To remember which books readers want,” or 3 for author, “The librarian wrote it.” For another question jot the brief reply. Asking about favorite books or whether the list is paper misses the gap (G). Give reply 1 even after a miss.
+- **T4, 10 seconds.** Point to T4. Listen for the new detail from that reply in the child's own words. Repeating that there is a list misses the new detail (H). Finish the notes in this turn.
+- **5 seconds.** Pass the matching written cue privately and turn to the next speaker. Save cues for day 21.
 
 ### Talk examples in order
 
@@ -56,3 +58,26 @@ Read the cues on the writing page separately. Check eight cells. W1 introduces t
 **5 and 6, precise terms and independent close.** The mobile library is a van that brings loans to a place readers can reach on foot. **Loading the library.** At the depot the librarian fills racks with raised edges. **Lending at the square.** Readers choose books from those racks. They also leave returns in a bin. The depot prepares the collection, while the square is where it reaches readers. Together the two stops keep books circulating. Opening with “Here are some facts” misses J.
 
 Allow 30 minutes after day 19 for reading cues, 60 after day 20 for writing feedback and 30 after day 21 for the record. Keep the first evidence intact. Group by form and entry point from provisional N cells. Use the response key to check the same form again.
+
+<h2 id="talk-grid" style="break-before:page">Private talk grid | Day ____ | Listener ______________</h2>
+<style>#talk-grid ~ table th:last-child { width: 36%; } #talk-grid ~ table td { height: .29in; }</style>
+
+1 Books readers asked for. 2 To remember which books readers want. 3 The librarian wrote it. Write other replies beside the child's words.
+
+| Name, level, support | T1 | T2 | T3 | T4 | Reply | Words heard |
+|---|---|---|---|---|---|---|
+| 1. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 2. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 3. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 4. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 5. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 6. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 7. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 8. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 9. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 10. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 11. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 12. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 13. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 14. | S N | S N | S N | S N | 1 2 3 | &nbsp; |
+| 15. | S N | S N | S N | S N | 1 2 3 | &nbsp; |

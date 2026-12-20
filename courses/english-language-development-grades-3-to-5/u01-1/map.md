@@ -14,9 +14,11 @@ Name _______________________    Date ______________
 
 <div style="background:none"><div style="height:.38in;border-bottom:1px solid #555"></div></div>
 
-**Main idea**
+**Main idea**  What do the facts tell you together?
 
 <div style="background:none"><div style="height:.38in;border-bottom:1px solid #555"></div><div style="height:.38in;border-bottom:1px solid #555"></div></div>
+
+Trace each fact to its heading and back to your main idea.
 
 | Heading or type | One fact | Another fact |
 |---|---|---|

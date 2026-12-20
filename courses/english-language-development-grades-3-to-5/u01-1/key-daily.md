@@ -30,7 +30,11 @@ Use these prompts aloud. Read invented situations as made-up practice. Keep mode
 
 - **E9, oral.** From *Books on the Move*, give just the actions. “A reader flips a bag label to send books back. A stop list shows when a library bus visits each village.” “Why do these details belong under different headings?” The label helps send books by mail, but the list helps meet a road library. “Both belong under Road because a bag can travel” (C).
 
-**Day 9 map.** Keep three matches, road vehicle and village visits, water carrier and boat loans, mail bag and books in canvas. A bag fact under Water is C. Keep this daily evidence separate.
+**Day 2 map.** “Riders brought books to readers far from town.” Under “How It Worked,” carriers followed mountain routes and some readers lived far from towns. Trace both facts through the heading to the idea. “Riders” alone names only the topic (A).
+
+**Day 9 map.** “Books reach readers in different ways.” “Book carriers” alone is a topic (A). Check that all three rows support the idea. Keep three matches, road vehicle and village visits, water carrier and boat loans, mail bag and books in canvas. A bag fact under Water is C. Keep this daily evidence separate.
+
+At levels 1 and 2 accept “Books reach faraway readers” on day 2 or “Books come different ways” on day 9 with pointing or dictated links. Look for connected thoughts at 3 and 4 and precise links in the child's own words at 5 and 6.
 
 - **E10, paper.** From the Boat and Road passages, adapted. “On the boat, solar panels turn sunlight into electricity to run the computers. A road library repeats its stops about every four weeks.” “Link these facts in one sentence.” Boat computers use solar power, and the road library returns about every four weeks. “Boats have power. Road libraries repeat stops” (E). Accept addition as well as contrast.
 
