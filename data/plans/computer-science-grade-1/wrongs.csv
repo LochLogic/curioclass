@@ -251,3 +251,12 @@ s05-E3b,Wait for the shop print.,,,G,Check access first. Count only this compone
 s05-E3b,Look at the film before processing.,,,G,Check access first. Count only this component and record each error once.
 s05-X32e,Phone first.,,,D,Check access first. Count only this component and record each error once.
 s05-X32f,Look for the bridge on both.,,,F,Check access first. Count only this component and record each error once.
+s05-P29-1,Points to the striped code instead of the scanner.,,,x,"Point to the phone, tablet or scanner in the scene shown."
+s05-P29-2,The tablet weighs a box.,,,C,"Mime calling, showing a picture or scanning goods for the matching scene."
+s05-P29-3,The librarian has a scanner with a handle.,,,H,The librarian can check the book out so the reader can borrow it.
+s05-P29-4,The camera moves the real block.,,,C,The live picture changes with the block. The saved photo stays still.
+s05-P29-5,Lifts the saved photo.,,,A,Lift the live view from the document camera.
+s05-P29-6,Lifts the live view after the move.,,,A,Lift the saved tower photo.
+s05-P29-7,The phone types the clinic list in this scene.,,,x,Library scanner reads the book code. Clerk reads stock. Office worker types. Grown-up calls.
+s05-P29-8,The camera.,,,B,Point back to the teacher.
+s05-P29-9,I swapped it.,,,x,"The caller can talk after the swap, or the rider can check when the bus comes. Accept an equivalent test story."
