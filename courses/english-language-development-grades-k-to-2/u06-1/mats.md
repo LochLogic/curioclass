@@ -5,7 +5,7 @@ unit: 6.1
 stretch: 6
 version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
-teacher_note: Cut across. Use the upper mat for size and the lower for dots. Enlarge or extend with paper.
+teacher_note: Cut across. Use the upper mat for size and the lower for dots. Enlarge or extend with paper. For day 160 add a scrap-paper mat headed triangles and rectangles.
 ---
 # Two mats
 
