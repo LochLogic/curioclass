@@ -667,3 +667,40 @@ s08-I5b,First you drew. Last you showed us.,,,F,Confirm in another turn. Leave u
 s08-I5b,First you draw a circle. Next you fold it. Last you show us.,,,G,Confirm in another turn. Leave unobserved evidence blank.
 s08-I5b,"You drew a circle, folded it and held it up. No time words.",,,E,Confirm in another turn. Leave unobserved evidence blank.
 s08-I6b,Which library?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-P185-1,Names an object without an event.,,,x,Trace the change from the first picture to the last after the ticket.
+s08-P186-1,Gives the wink before the nod.,,,A,Touch arrival and the nod in turn.
+s08-P186-2,Puts the rain after the indoor picnic.,,,A,Trace the weather change between the two picnic pictures.
+s08-P187-1,Stops at the nod.,,,A,Show the nod followed by the wink.
+s08-P188-1,Points outside on the path.,,,I,Follow the roof down to the work space.
+s08-P189-1,Names Kofi as the wrench user.,,,K,Reread the line about Gran picking the wrench.
+s08-P190-1,Points only to the joining words.,,,x,Move the join away and voice the action words.
+s08-P191-1,Indicates the present view.,,,L,Point from see on today to saw on yesterday.
+s08-P192-1,Stops at the nod.,,,M,Repeat the final action with last.
+s08-P193-1,Puts the wink in the middle.,,,A,Trace the two middle moves before the last wink.
+s08-P194-1,Points beyond it to the explanation.,,,N,Retrace the sentence about going up.
+s08-P195-1,Says only that the Sun went up.,,,B,Compare a move with an idea a reader can use.
+s08-P196-1,Indicates Kofi without a place.,,,I,Place the portrait inside the shed outline.
+s08-P197-1,Chooses the view at head height.,,,A,Trace the water from knees to heads.
+s08-P198-1,Points away from the gate.,,,x,Compare the sign with the space between the posts.
+s08-P199-1,Names Jo without a destination.,,,I,Follow the route toward the hall.
+s08-P200-1,Names only one house.,,,I,Trace the yard and all the houses.
+s08-P201-1,Chooses only the sign going through.,,,B,Trace the choice to turn the sign and read its lesson again.
+s08-P202-1,Indicates only the hat.,,,x,Trace the two hems.
+s08-P186-3,Chooses the wink.,,,A,Trace from arrival to the nod.
+s08-P187-2,Shows the wink again.,,,F,Fit one move between the other two.
+s08-P188-2,Waves before dressing.,,,A,Place the cape before the waving picture.
+s08-P189-2,Chooses Ana instead.,,,J,Compare the two portraits.
+s08-P190-2,Accepts the singing guess.,,,K,Replay the line about the wave.
+s08-P191-2,Starts at the wave.,,,A,Point from the cape to the raised hand.
+s08-P192-2,Points to today.,,,G,Compare play with played at the two pictures.
+s08-P193-2,Puts it before the arrival.,,,M,Trace past the final move to the thought.
+s08-P194-2,Skips from arrival to wink again.,,,F,Place the picture of the nod in the middle.
+s08-P195-2,Indicates only the house.,,,N,Listen again to the last sentence.
+s08-P196-2,Indicates only cutting.,,,B,Separate the change in length from the idea.
+s08-P197-2,Indicates the actor without a setting.,,,I,Listen for the place at the end.
+s08-P198-2,Points at a face to support singing.,,,C,Compare both cape lengths.
+s08-P199-2,Stops at the action.,,,D,Move past the last action box.
+s08-P200-2,Puts then after both actions.,,,M,Touch the start of the second action.
+s08-P201-2,Points to Ana after the change.,,,J,Match the new name to the portrait.
+s08-P202-2,Shows only the practice cape.,,,x,Use the retained reminder beside the trip.
+s08-P203-1,Indicates the nod.,,,x,Mime the wink once.
