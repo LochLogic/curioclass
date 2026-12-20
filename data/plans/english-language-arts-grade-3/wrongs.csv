@@ -239,7 +239,7 @@ s02-X44,Hurry said Frog. She felt afraid.,,,U,speech with no speech marks or com
 s02-X45,A bird looked for a new nest.,,,Q,a closing about something unrelated
 s02-X45,"Frog, log, rain.",,,S,words with no closing sentence
 s02-X46,The friend is at home.,,,A,a claim the card does not make
-s02-X46,empty,,,x,"a word about the path, not about being sure"
+s02-X46,empty,,,A,"a word about the path, not about being sure"
 s02-X47,Little Frog called from a hollow.,,,S,no reason for the call
 s02-X47,"Her friend called first, so Little Frog sat in a hollow.",,,Y,the friend and the call put in the wrong order
 s02-X48,The second frog moved most quietly than the first.,,,N,the form for three or more used for two
@@ -459,7 +459,7 @@ s02-P43-1,"1, 2, 3",,,O,events numbered as they are printed
 s02-P43-3,The whole word.,,,x,no part picked out
 s02-P43-4,hided is right.,,,L,a regular ending accepted on an irregular verb
 s02-P43-7,"Frog, pond, leaf.",,,S,words with no sentence or situation
-s02-X43b,The friend is telling it.,,,x,the friend named as the teller
+s02-X43b,The friend is telling it.,,,A,the friend named as the teller
 s02-P44-1,The tadpole sleeped.,,,L,a regular ending on an irregular verb
 s02-P44-8,Help! Ranna cried.,,,U,speech with no speech marks
 s02-P44-10,Frog went.,,,P,an event with no spoken words or feeling
@@ -1106,7 +1106,7 @@ s03-P118-7,Copies the bracket words as a spoken line,,,AE,a stage direction trea
 s04-X120,"Fresh water is safe to drink, so the sign is not needed.",,,AL,treats fresh water as safe
 s04-X120,I like the sign because it is nice.,,,M,liking alone
 s04-X120,The sign talks about a bay and a creek.,,,L,no opinion stated
-s04-X120,"Yes, because visitors like boats and the beach.",,,N,reasons that do not use the sign
+s04-X120,"Yes, because visitors like boats and the beach.",,,A,reasons that do not use the sign
 s04-X120,"Yes, because the sign names salt water and a safe creek.",,,O,no closing sentence
 s04-X121v2,It can carry litter.,,,B,a small detail as the idea
 s04-X121v2,The lake water is safe to drink.,,,AL,a claim about safety the part does not make
@@ -1575,7 +1575,7 @@ s04-P149-18,Sand.,,,AA,a fragment
 s04-P149-19,B,,,x,a meaning chosen without the sentence clue
 s04-P150-4,"stoping, driping, planing",,,AR,no doubling before the suffix
 s04-P150-4,"agen, enuf, tuch",,,AS,a regular sound pattern applied to an irregular word
-s04-P150-8,Please tell us how your workers check the filters.,,,x,the invitation marked as what the class studied
+s04-P150-8,Will you show us how you check the filters?,,,x,the invitation marked as what the class studied
 s04-P150-9,"classe, woman",,,x,the singular of classes misspelled
 s04-P150-9,"class, womans",,,R,a regular -s added to an irregular word
 s04-P150-10,"pipe, safety",,,S,a touchable object circled as an idea
@@ -1827,11 +1827,11 @@ c2-P159-16,The tent is cool. Families like it.,,,P,no linking word
 c2-P159-16,Because the tent is cool because.,,,P,the link word used wrongly
 c2-X160,It is easy to fly.,,,AE,"a last reason, not a closing"
 c2-X160,Kites are in the sky.,,,AE,a closing about something else
-c2-P159-1v2,there is water for every household,,,E,"the result, not the reason"
+c2-P159-1v2,The list changes each week,,,E,"the claim repeated, not the reason"
 c2-P159-1v2,Mr. Kioko.,,,G,no words that tell why
 c2-P159-2v2,It is about a well.,,,B,"a topic, not a lesson"
 c2-P159-2v2,Always be first in line.,,,E,a lesson the card does not show
-c2-P159-3v2,the storm,,,AL,a part of page 3 that does not point back
+c2-P159-3v2,Sand piled up,,,AL,a part of page 3 that does not point back
 c2-P159-3v2,Page 2.,,,AL,a part named but not built on
 c2-P159-4v2,Mutheu thinks the plan is fair.,,,AM,the character's view mixed with the narrator's
 c2-P159-4v2,I think it is fair.,,,AM,the reader's view given as the narrator's

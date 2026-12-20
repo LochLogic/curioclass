@@ -13,7 +13,7 @@ Panel A: "Many frogs begin as eggs in water. Tadpoles hatch. Gills allow these y
 
 **Egg → Tadpole → Froglet with legs and a short tail → Adult**
 
-Product I05: write one paragraph on how a tadpole changes. Use a topic sentence, facts and a definition, linking words, and a closing sentence.
+Product I05: write one paragraph on how a tadpole changes. Use a topic sentence, facts, a definition of tadpole or gills from the glossary on page 18 of the book, linking words, and a closing sentence.
 
 __________________________________________
 

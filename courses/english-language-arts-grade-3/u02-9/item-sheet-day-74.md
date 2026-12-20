@@ -7,7 +7,7 @@ credit: ours
 ---
 # Item sheet, day 74
 
-Print one copy for the room; children answer on the day 74 student page. Silent. Items 9 to 14 use the child's own printed glass frog excerpt.
+Print one copy for the room; children answer on the day 74 student page. Silent. Items 9 to 14 use the child's own printed glass frog excerpt. Item 8 is done at the device and has no line on the child's page, so items 9 to 14 here are numbered 8 to 13 on sheet 74B.
 
 ## The glass frog excerpt
 
@@ -21,7 +21,7 @@ Items 1 to 8 are about your own essay and folder; item 8 uses the one device for
 
    ____________________________________________
 
-2. In your essay, define transparent and give a belly detail and a forest detail from the sources.
+2. In your essay, define transparent. Give a belly detail and a forest detail from the sources.
 
    ____________________________________________
 
@@ -57,7 +57,7 @@ Items 1 to 8 are about your own essay and folder; item 8 uses the one device for
 
    ____________________________________________
 
-11. Write one sentence about glass frogs with permanent, vulnerable and a place phrase such as in forest streams.
+11. Use permanent, vulnerable and a place phrase in one sentence about glass frogs.
 
    ____________________________________________
 

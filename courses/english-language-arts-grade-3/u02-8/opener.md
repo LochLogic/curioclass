@@ -15,7 +15,7 @@ The class sorts notes from two sources, plans a page in three boxes, types one l
 
 Allow 30 minutes for Skills and 60 for Unit work. On teaching days scan every warm-up, model, then check all boards together. Rebuild a missed step and check again. Check each Skills box separately from the Unit exit. Check categories, plan boxes, introductions and evidence. Give 30 private typing turns on both 68 and 69. Keep the two cards apart. On 70 hear six groups of five in succession. Collect the clarification slip from all. On 71 keep the check separate. Regroup on 72.
 
-Use six groups of five. Practice on days 68 through 73 respectively. Give notes on 69, 70, 71, 72, 73 and 75. Save finals on 70, 71, 72, 73, 74 and 76 in order. Keep clips local.
+Recordings use six groups of five children, three minutes each. Practice clips are made on days 68 to 73, written notes follow on 69, 70, 71, 72, 73 and 75, and revised finals are saved on 70, 71, 72, 73, 74 and 76, in that order. Keep clips local.
 
 Collect every exit. Mark each part privately. Use one common repair in the next opening and take other needs in a group.
 

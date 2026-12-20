@@ -1,31 +1,36 @@
-STATUS: FAIL
+STATUS: PASS
 Line: days english-language-arts-grade-3 128-132
 
-I read days 128-132 in full against the section plan, days.csv rows, items, handbacks and the source texts. The part minutes add up on every day (Skills 30 + Unit 60; day 131 is 10+20+10+40+5+5). The Show lines have real teacher moves. Four FIRMs in the day pages were fixed. Two FIRMs remain that only a CSV change can fix (items s04-X131 and s04-P132-8v2), so the read stays FAIL for days 131 and 132.
+Re-check after the data pass (2026-12-20): The one FIRM of the first read was the quotation of s04-P130-14. Log item 24 replaced it with "Water pollution happens when harmful things get into water.", which is word for word in g3-u4-01 line 70. d130 prints the item by token at the Together part and on the student page (line 7), so it now shows the new stem; nothing in d130 held the old words. The P132-8v2 steps change does not appear on d132 (token). The discussion record is no longer said to be used on 151. I re-ran daycheck for days 128 to 132: 0 failures. All the in-page SOFT fixes of the first read still stand. The FIRM is resolved, so STATUS is now PASS. Two SOFT notes stay open (d131 dictated words printed under a fold; d128 note-filing check for the day 127 group).
+
+I read days 128 to 132 in full, against the section plan, the unit plan, the days.csv rows and the items, wrongs, handbacks and materials rows. I did the arithmetic for every part and for the discussions. Skills and Unit blocks each add to 30 and 60 on 128, 129, 130 and 132; day 131 adds to 90 (10+20+10+40+5+5). Discussions run 10 minutes (5 children times 2 minutes in each of six circles), under the 12-minute limit. Each Together has a `Show:` with a real teacher move, each On your own meets its floor and each day has a Warm-up, an exit and a Tomorrow that agrees with the handbacks. After #1779 every quotation in the exits and checks matches its text, except one item. One FIRM remains, and it is a data row I may not edit: s04-P130-14 prints a quotation that is not in the book. That keeps this read FAIL until the row is changed. Everything else was fixed in the day pages.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| d129 Teach | FIRM | content | "tagged point from section 4": the chart key uses section 6 (How People Use Water is section 4). | "section 6" (fixed). |
-| d130 On your own 20 min | FIRM | timing | Reading 7+8 (~3 min), marking (1), book log (2), town text (~4 min for 390 words) and 15 min N07 = ~25 > 20. | Reading and marking about 5 min, N07 15, town text stays on the desk (fixed). |
-| d130 Share | FIRM | timing | "five minutes for each child" is 150 min as written. | "five minutes in all ... to the circle" (fixed). |
-| d131 Items | FIRM | other | 15/8/7/10 min contradicts s04.md (12/6/6/8+8). | 12, 6, 6, 16 min (fixed). |
-| d131 exit (s04-X131) | FIRM | content | Printed lines misquote step 4 and overclaim germ removal (source: "some germs", smells only "with special charcoal"). | Data row change (see section report). Day page shows the id only; unfixable here. |
-| d132 Return/repair item s04-P132-8v2 | FIRM | content | B quotes "Water for drinking must be cleaned first." not in Water on Earth; the key depends on it. | Data row change (section report). Unfixable here. |
-| d131 A9 / page strip | SOFT | key | Side 2 strip prints "They report the damage", the A9 fix. | Layer above, see section report. |
-| d132 X132 key | SOFT | key | Model "a family may wait" not on the cards. | Data row. |
-| d129 X129v2 stem | SOFT | content | Adds "with pumps", not in the source. | Data row. |
-| d130 X130 | SOFT | engine | P130-10 (detail question) has the exit's shape. | None. |
-| d132 Return/repair | SOFT | one-adult | Other groups have no stated task for the first 2 min while the teacher models; children with no error have no named group. | Name their item in the next pass. |
-| d132 Skills 10 min | SOFT | timing | Show boards for 3 words, grouping, repair and partner reading twice with feedback is tight in 10. | Template. |
+| d130.md, Together "pollution or protection" (and student page line 7), item s04-P130-14 | FIRM (now resolved) | content | The item prints 'Read: "Pollution is something harmful in water."' in quotation marks. The book has neither that sentence nor that wording: section 7 says "Water pollution happens when harmful things get into water", and the glossary says "something harmful in water, air, or soil". #1779 made items quote their texts as written. | Data fix for the lead (see below). I cannot fix it in the day. |
+| d130.md, Teach "prepare to listen" | SOFT (fixed) | content | The part said "Read section 7" but models with "Fixing a leaky pipe helps, too", which is in section 8. | Now "Read sections 7 and 8." (plan and day). |
+| d130.md, Share "formal discussion" | SOFT (fixed) | handoff | The plan's planned question for 130, "Which text gives more about pollution, and where does it say so?", appeared nowhere in the day, and the town text was put on the desk with no use. | The five-minute compare now asks the question, with children pointing to marked lines or the town text (plan and day). |
+| d129.md, Teach "population and growth" | SOFT (fixed) | handoff | The exit s04-X129v2 asks for a so/because cause link, but nothing on 129 modeled one. | Added: "Join one cause and its result with so: more people move in, so homes and roads are built." (plan and day). Note for the lead: the row maps "Read Population Growth = s04-X129v2", but the item is on Water Paths (g3-u4-02). This is allowed for a reserved text, but the exit tests cause links, not the comparison goal. |
+| d128.md, Together "four categories" | SOFT (fixed) | other | Said to display the headings "on the category sheet with their pictures"; the sheet has no pictures. The pictures are the board boxes drawn in Before class. | Now "Use the four boxes on the board with their pictures." (plan and day). |
+| d132.md, Groups "discussion" | SOFT (fixed) | timing | "allow two minutes each for P132-14 P132-15 P132-16" could be read as two minutes per item (6 minutes a child, 30 a circle). The intent is 2 minutes a turn, 5 x 2 = 10 minutes. | Now "allow each child two minutes for ..." (plan and day). |
+| d131.md, student page side 2 | SOFT (fixed) | content | The check passages' source text carries "Invented for practice." but the page did not. | Added "*Invented for practice.*" at the top of side 2. |
+| d131.md, student page side 1 | SOFT (not fixed) | other | The eight dictated words are printed on the page under a fold, so a child can read the answers to line 1. Retrieval is unscored, and item s04-P131-2 needs the strip. | None needed. A slip handed out after dictation would be tidier. |
+| d128.md, On your own "notes and N06" | SOFT (not fixed) | other | "Check the day 127 group for a fact filed under the wrong question": 127's exit errors are B and C (main idea), not note filing. | None needed. The group is named; the check would fit better as a note that covers only one line. |
 
-Counts: 6 FIRM (4 fixed, 2 open), 5 SOFT. Per day: 128: 0 FIRM, 0 SOFT; 129: 1 FIRM fixed, 1 SOFT; 130: 2 FIRM fixed, 1 SOFT; 131: 1 FIRM fixed, 1 open, 1 SOFT; 132: 1 open, 3 SOFT.
-Items whose printed task or key changed: none.
-Data fixes for the lead: see the section report (s04-X131, s04-P132-8v2, s04-X132, s04-A9, s04-X129v2).
-For the layer above: P131B grammar strip prints the A9 key (section report).
+Counts: 1 FIRM, 8 SOFT. Per day: 128: 0 FIRM, 2 SOFT. 129: 0 FIRM, 1 SOFT. 130: 1 FIRM, 2 SOFT. 131: 0 FIRM, 2 SOFT. 132: 0 FIRM, 1 SOFT.
+Items whose printed task or key changed: none (I made no item changes; s04-P130-14 needs one, below)
+Data fixes for the lead:
+- data/plans/english-language-arts-grade-3/items.csv, s04-P130-14: change the stem to: Read: "Water pollution happens when harmful things get into water." Draw one example of pollution and label it. Keep the answer ("A drawing of something harmful in water, with a label.") and text_ref (section 7). Changes a stem, not the key or the test. RESOLVED.
+- items.csv s04-P132-8v2: steps field still reads "(drinking water is cleaned first)". Change it to "(workers at a treatment plant clean the water)". RESOLVED.
+- materials.csv "discussion record": add 151 to used_days (see the section report). RESOLVED differently: the piece header drops 151.
+For the layer above: none.
 Checked / not checked:
-- Checked: minutes and arithmetic per part, I1 to I4, Show moves, hand-offs both ways (handbacks.csv 128 to 133), safety (no disclosure, sort displayed without names), keys against texts where they looked wrong.
-- Not checked: art; skills routine files; every Skills key.
-The read found 6 FIRM. Fixed and re-checked: 4 (list above). Open: X131 and P132-8v2 data rows.
-Checks after fixes: clean (daycheck 0 FAIL, unitplan PASS).
+- Checked: every part's minutes and the one-adult arithmetic. Skills slips and boards; hearing three cold reads in 6.5 of 7 minutes with the group in 2 more; 10-minute discussions with 1 minute a circle; 5 x 2 = 10; marking time after class.
+- Checked: I1 to I4 on each day, line references against the student pages, handbacks and Tomorrow lines both ways, exit keys and wrongs against the quoted texts, wording of P131A, P131B and the strip against g3-u4-p131, safety and dignity (display without names, no disclosures, paper only).
+- Checked: the plan blocks match the day pages part for part (0 differences).
+- Not checked: art, the full Skills sequence rows beyond the lines the days print, and keys of items I did not suspect (blind key read is not mine).
+The read found 1 FIRM.
+Fixed and re-checked: the P130-14 FIRM is now fixed in data and confirmed; 6 of the 8 SOFTs fixed in the plan and day pages remain fixed.
+Checks after fixes: clean (daycheck 0 FAIL; unitplan check 39 PASS, 0 FAIL, 2026-12-20, after the data pass)
 
-<!-- read-hashes {"day:english-language-arts-grade-3:128": {"courses/english-language-arts-grade-3/u04-3/d128.md": "ae04dc391e6182cd"}, "day:english-language-arts-grade-3:129": {"courses/english-language-arts-grade-3/u04-3/d129.md": "d7ad27cefd2f486e"}, "day:english-language-arts-grade-3:130": {"courses/english-language-arts-grade-3/u04-3/d130.md": "b48825e167e56179"}, "day:english-language-arts-grade-3:131": {"courses/english-language-arts-grade-3/u04-3/d131.md": "b2fa3816be6bf929"}, "day:english-language-arts-grade-3:132": {"courses/english-language-arts-grade-3/u04-3/d132.md": "ccbf259dba14649e"}} -->
+<!-- read-hashes {"day:english-language-arts-grade-3:128": {"courses/english-language-arts-grade-3/u04-3/d128.md": "c0d10c8482a5f73a"}, "day:english-language-arts-grade-3:129": {"courses/english-language-arts-grade-3/u04-3/d129.md": "d26502fa6ee20962"}, "day:english-language-arts-grade-3:130": {"courses/english-language-arts-grade-3/u04-3/d130.md": "f769a801310b7f1b"}, "day:english-language-arts-grade-3:131": {"courses/english-language-arts-grade-3/u04-3/d131.md": "52d5229f7ae03518"}, "day:english-language-arts-grade-3:132": {"courses/english-language-arts-grade-3/u04-3/d132.md": "f430f3c9468652f7"}} -->

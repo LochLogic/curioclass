@@ -1,36 +1,41 @@
 STATUS: PASS
 Line: days english-language-arts-grade-3 133-136
 
-Read in full: d133, d134, d135 and d136 against the section plan, the days.csv rows, the items (stems, answers, steps), handbacks and the texts New Well, Shared Work, Water Paths in Kitui County, How a Town Cleans Its Water, At the Source and A Rain Garden First. Part minutes add up on every day (133 and 134: Skills 30 + Unit 60; 135: 10+20+15+35+5+5 = 90; 136: 10+17+3 and 5+10+15+25+5 = 90). Engines run in substance: real retrieval warm-ups, `Show:` lines with a teacher move (scan every card, check every board, mark the page), solo parts at or above the floor, and an exit every child answers alone with a hand-off in Tomorrow. Four FIRMs were found and fixed in my own files.
+**Re-check after the data pass (2026-12-20).** The day pages were read again against the same data changes as the section report. Changes touching 4.4: datafix items 16 and 18 (and the geese note in 16). I checked each against the text as written. s04-P136-14 now accepts topic (answer and steps), which matches m136 ending "my first topic", and d136 and plan u04-4 already say so. s04-P133-13 keeps text_ref "What this account shows" and its key now follows that section of g3-u4-02 (a map tells only part of the story; the line's length and a full container's cost), so the earlier mismatch is gone. g3-u4-m136 now has days: 136, 142, and the ela-texts row says "(geese)", agreeing with exit 136 (goose, geese) in the plan, d136 and the cards piece. The m136 demands "neighbors" spelling matches the text. The datafix note that the m136 body counts 30 words is wrong: the body counts 32, as the front matter says. Pages printing [[s04-P133-13]] and [[s04-P136-14]] (d133, d136) print no key and agree. No new FIRM. daycheck u04-4: 0 FAIL; unitplan check: all PASS.
+
+Finding status after the re-check:
+- u04-4.md §4 AU, §6 133/134/136 FIRMs: resolved (fixed earlier, still in place).
+- P136-14 data fix (topic): resolved in data.
+- P133-13 text_ref/key: resolved in data.
+- ela-texts m136 "(women)": resolved, now "(geese)".
+- m136 "dry soil drinks slowly" not in the EPA source: still open, SOFT, opinion wording.
+- d133 narrator line in the cards: still open, SOFT.
+- s04.md rows 134 to 136 vs items: still open, layer above, SOFT.
+
+I read d133, d134, d135 and d136 in full. I checked them against the section plan block, the days.csv rows and the items and wrongs. I also checked the printed texts as now written (New Well page 6, Water Paths, the town text, P135 and A Rain Garden First) and the PR #1779 diff. Each day's parts sum to 90 (Skills 30 plus Unit 60 on 133, 134 and 136). The 135 word check is 30 readers at 12 s each, which is 6 min, as the day says. No page prints a key. I found and fixed four faults in the days. The mechanical checks are clean.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| u04-4/d135.md side 2 | FIRM | content | The printed passage read "A basket caught litter later". s04.md P135 reads "A collection basket caught litter later, but it could not keep litter from entering the water." The check passage is reserved text and must match. | Restored "collection". Applied. |
-| u04-4/d135.md side 2 | SOFT | other | Reserved passage lacked the "Invented for practice." label that the text file carries. | Added the label line. Applied. |
-| u04-4/d135.md At home | FIRM | timing | At home summed 30 + 10 + 10 = 50 minutes. The day's own Carried line and DEFAULTS say 30 to 40. | Removed the 10-minute read bullet and added "the log line" to Skip: 30 + 10 = 40. Applied. |
-| u04-4/d133.md Before class | FIRM | content | Said the narrator's lines on "pages 2, 5 and 9 matter most". Page 2 of the story has no narrator view (only plot), so a teacher following it looks for a view that is not there. | Now "pages 5 and 9". Applied. |
-| u04-4/d133.md Before class | FIRM | other | The plan says the teacher page must explain why a character can disagree with the narrator and that the reader's view is not the writer's. Nothing did. | Added: "A character can disagree with the narrator: Mutheu speaks from her own turn, the narrator from the whole list. The reader's view is a fourth voice, not the writer's." Applied. |
-| d133.md Together: label a view | SOFT | engine | The two cases shown (page 7 model, the account's closing judgment) are C and W. N is never shown before solo work, although AM is the leading error. | Add the page 5 line "To me, the plan was fair" as a third show. Plan bullet must change too, so not applied. |
-| d133.md On your own, last sentence | SOFT | engine | "Help the last group compare attribution before content": the group is not named from an exit. | Say "the children who gave the narrator Mutheu's words on the day 132 slips", or name the group from X132. |
-| d134.md Exit | SOFT | handoff | The writer's "What I think" in the town text is never read on 134, so RI.3.6 on 134 rests on the exit card alone. | Have the day 133 group read the three-line section in On your own. |
-| d135.md Word check | SOFT | timing | Hearing 30 readers at 12 seconds each is 30 x 12 = 360 s = exactly the 6 minutes, no slack. | Allow reading to run into the dictation four minutes for the last children, or hear 15 each side. Within data limit (Word check 10). |
-| d136.md Words and supports | SOFT | other | The support card (child, children; woman, women; mouse, mice) is the answer set for P136-15 practice. | Show the card only after the line is written. |
-| d136.md Return and repair | SOFT | engine | Other groups attempt their item without the 2-minute corrected example; they only have the printed item. | Fits the Respond engine (teacher with the largest). No change. |
+| d133 Exit ticket: Unit | FIRM | content | The prompt "Who asks on page 6..." did not fit the quote, which is spoken ("Mutheu said"). | Changed to "Who speaks on page 6, and what does she say?" (fixed) |
+| d134 Teach: order and cause | FIRM | handoff | Day 134 never named the writer's view in the town text, though RI.3.6 is a 134 code. | Added a read of "What I think" and a naming of whose view it is. (fixed) |
+| d136 On your own: plural and idea nouns | FIRM | engine (I3) | "the day 135 group" was for plurals, but the last exit (135) is error K. | Now: "Meet at one table anyone who adds s to an irregular plural (error R, as in childs) while the rest keep writing." (fixed) |
+| d136 Groups: opinion model | FIRM | key | The model's close now says "topic", and a child can fairly underline it as the abstract noun (key says Care only). | The day now accepts topic. A data note is given in the section report. (fixed) |
+| d136 Longer line | SOFT | other | It said to write a closing sentence for the model, which already has one. | Changed to a second reason with a link word. (fixed) |
+| d136 / d135 | SOFT | one-adult | The two-sided P135 sheet was handed back twice. | Return side 2 down in Skills and turn it over in Feedback. The d135 Tomorrow line is adjusted. (fixed) |
+| d136 opinion model block | SOFT | engine | Only "watch for" was the teacher move. | Added a scan of every page and a reteach rule. (fixed) |
+| d133 Together: label a view | SOFT | engine | The cards cover a character line and the writer line, but no narrator line. | Add a narrator line, such as the page 9 sentence. (not edited: it changes the plan block and the model and its key) |
+| d136 exit X136 | SOFT | content | Goose and geese is not among the plan's taught plurals (the exit is a transfer). | Plan limit line now says the exit meets goose. (fixed) |
+| Skills 3-minute parts | SOFT | timing | Warm-up and exit parts of 3 min are tight (about 150 to 170 s of work each). They are the shared template. | None. |
 
-Counts: 4 FIRM, 6 SOFT (133: 2 FIRM, 2 SOFT; 134: 0 FIRM, 1 SOFT; 135: 2 FIRM, 2 SOFT incl. the label; 136: 0 FIRM, 2 SOFT; the section-level SOFTs are in the section report).
+Counts: 4 FIRM (all fixed), 6 SOFT. Per day: 133: 1 FIRM, 2 SOFT. 134: 1 FIRM, 1 SOFT. 135: 0 FIRM, 1 SOFT. 136: 2 FIRM, 3 SOFT.
 Items whose printed task or key changed: none
-Data fixes for the lead:
-- s04-P133-9 (and P133-12 key text, X133v2 text_ref): "page 2, 5 or 9" to "page 5 or 9". Page 2 carries no narrator view.
-- s04-P133-10 answer: the example answers are not sentences in What this account shows. Use "I believe a map of the walk tells only part of the story." or "People need water they can reach and use safely."
-For the layer above: the text files g3-u4-m136 and g3-u4-p135 differ from the day pages and s04.md (details in the section report); s04.md exit table lines 426-428 and field 2 "(women)" disagree with items.csv X134 to X136.
+Data fixes for the lead: s04-P136-14 answer "Care (topic also names an idea; accept it)". s04-P133-13 text_ref/key as in the section report.
+For the layer above: s04.md U3 rows 134-136 name exit passages that differ from items.csv X134 to X136 (see the section report).
 Checked / not checked:
-- Checked: minutes and one-adult arithmetic for every part (children x seconds plus transitions); I1 to I4; handbacks 132-133, 133-134, 134-136, 135-136, 136-137; exit not repeating practice shape or case (X133v2 reuses the page 6 line by plan design and s04.md line 425); safety and dignity (sort shown without names; no family disclosure; no physical items); keys where they looked wrong (P133-9, P133-10, P136-12); the 4.4 dayshape triage.
-- Not checked: art; every key of every check item; other sections.
-The read found 4 FIRM. Fixed and re-checked:
-1. d135 passage restored to P135 wording and labeled.
-2. d135 At home cut to 40 minutes.
-3. d133 narrator pages corrected to 5 and 9.
-4. d133 Before class explains narrator versus character and reader versus writer.
-Checks after fixes: clean (daycheck 0 FAIL on d133-d136; unitplan check PASS; dayshape triage ok).
+- Checked: the arithmetic of all parts; the exits against their wrongs; the line numbers on the student pages; the handbacks; the safety and dignity notes.
+- Not checked: art; every key (read only the suspect ones).
+The read found 4 FIRM. Fixed and re-checked: 1. d133 prompt. 2. d134 Teach (RI.3.6). 3. d136 plural group. 4. d136 "topic" accepted. The d135 and d136 sheet handback was also fixed.
+Re-checked after the data pass: all earlier fixes confirmed in place; no new fix needed.
+Checks after fixes: clean (daycheck 0 FAIL, unitplan PASS, dayshape none for these days).; re-check 2026-12-20: daycheck u04-4 0 FAIL, unitplan check PASS (all sections), no new FIRM.
 
-<!-- read-hashes {"day:english-language-arts-grade-3:133": {"courses/english-language-arts-grade-3/u04-4/d133.md": "327b5fadbb6ad874"}, "day:english-language-arts-grade-3:134": {"courses/english-language-arts-grade-3/u04-4/d134.md": "8e2a51bda29d6dd6"}, "day:english-language-arts-grade-3:135": {"courses/english-language-arts-grade-3/u04-4/d135.md": "c6966d8426cc76e4"}, "day:english-language-arts-grade-3:136": {"courses/english-language-arts-grade-3/u04-4/d136.md": "5e845968e433d3ab"}} -->
+<!-- read-hashes {"day:english-language-arts-grade-3:133": {"courses/english-language-arts-grade-3/u04-4/d133.md": "3f483c97d410d046"}, "day:english-language-arts-grade-3:134": {"courses/english-language-arts-grade-3/u04-4/d134.md": "9f62271e9bd9dbe0"}, "day:english-language-arts-grade-3:135": {"courses/english-language-arts-grade-3/u04-4/d135.md": "2a50ffb55b6e8070"}, "day:english-language-arts-grade-3:136": {"courses/english-language-arts-grade-3/u04-4/d136.md": "6aa07073df391e02"}} -->

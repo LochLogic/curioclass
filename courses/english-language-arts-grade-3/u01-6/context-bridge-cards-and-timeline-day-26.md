@@ -14,7 +14,7 @@ Eight minutes after the Warm-up on day 26, before the retelling. Read the contex
 1. Booker was born in 1856 on a farm in Virginia.
 2. In April 1865 he heard he was free.
 3. His family moved to Malden, West Virginia.
-4. In 1872 he set out for a school called Hampton Institute.
+4. In 1872 he set out for a school in Hampton, Virginia.
 
 ## The picture timeline
 
@@ -22,5 +22,5 @@ A straight line with four marks in order: 1856, 1865, a mark for the move to Mal
 
 ## Words said aloud once
 
-- **enslaved:** forced to work without pay and not free to leave.
+- **enslaved:** forced to work and not free to leave.
 - **emancipation:** being set free.
