@@ -134,11 +134,11 @@ private word probe,89,89 90 92 93 94 96,teacher folder,room,"word-probe.md; expo
 individual discussion turn record,90,90 95 99,teacher folder,group,"discussion-turn-record.md; one row per child, one group per sheet.",no
 listening notes,97,97,dated folder,student,listening-notes.md; released M2 only in this use.,no
 tale notes,102,102 103,dated folder,student,courses/english-language-arts-grade-4/u03-5/tale-notes.md,no
-comparison listening notes,104,104,dated folder,student,courses/english-language-arts-grade-4/u03-5/comparison-listening-notes.md,no
-word probe record,104,104 105 106 107 109,teacher folder,group,courses/english-language-arts-grade-4/u03-5/word-probe-record.md Use its recording grid. Use the dated words and sentences in u03-5 field 3 for the actual probe; cover the old word list.,no
+comparison listening notes,104,104,dated folder,student,Use comparison-listening-notes.md with the speech opening. Keep M3 for the exit.,no
+word probe record,104,104 105 106 107 109,teacher folder,group,courses/english-language-arts-grade-4/u03-5/reading-pairs.md Use one private pair and the dated word-probe-record.md grid.,no
 opinion components sheet,105,105 107 109 110,dated folder,student,courses/english-language-arts-grade-4/u03-6/opinion-components.md,no
 reason groups sheet,105,105 107 110 111 112 113,dated folder,student,courses/english-language-arts-grade-4/u03-6/reason-groups.md,no
-revision history sheet,113,113 114 115 118,dated folder,student,courses/english-language-arts-grade-4/u03-7/revision-history.md,no
+revision history sheet,113,113 114 115 118,dated folder,student,"Cover only. Keep the original paragraphs, written moves and dated revisions separately.",no
 critique record,114,114 115 118 119,teacher folder,group,courses/english-language-arts-grade-4/u03-7/critique-record.md,yes 119
 publication log,118,118,teacher folder,group,courses/english-language-arts-grade-4/u03-8/publication-log.md,no
 response notes,118,118 119,dated folder,student,courses/english-language-arts-grade-4/u03-8/response-notes.md,no
@@ -150,8 +150,8 @@ managed device,118,118,class set,group,Five devices in each active rotation. Pap
 listening response paper,108,108 117 119,teacher folder,student,Use plain paper with the exact assigned data item only when released. Collect 108 and 117 responses before print.,no
 spelling reference,102,102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119,desk,student,Print dictionaries or class copies. For dictation supply numbered blank lines only.,no
 half exit slip,102,102 103 104 105 106 107 109 110 111 112 113 114 118,teacher folder,student,Generate the exact exit stem from items.csv. Provide response room; supply source passages as separate leaves.,no
-individual rereading record,102,102 104 107 109 112 114 117 119,teacher folder,group,"courses/english-language-arts-grade-4/u03-1/rereading-record.md; use actual records, including poetry only when observed.",yes 117 119
-discussion moves and turns,104,104 114 118 119,teacher folder,group,"courses/english-language-arts-grade-4/u03-2/discussion-turn-record.md; record each child’s observed role, question, reply and review.",yes 119
+individual rereading record,102,102 103 104 105 106 107 109 110 111 112 113 114 117 119,teacher folder,group,"courses/english-language-arts-grade-4/u03-1/rereading-record.md; use actual records, including poetry only when observed.",no
+discussion moves and turns,104,104 114 118 119,teacher folder,group,"courses/english-language-arts-grade-4/u03-2/discussion-turn-record.md; record each child’s observed role, question, reply and review.",no
 unit record sheet,102,102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119,teacher folder,group,courses/english-language-arts-grade-4/u03-1/record.md,no
 released text leaves,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,reading folder,student,Use only the authorized spans in the day plan. Copy short parts separately at first release.,no
 dated reading and writing notebook,120,120 121 122 123 124 125 126 127 128 129 130 131 132 133 134 135 136 137 138 139 140 141,folder,student,"Retain the first response, later comment and dated correction together.",yes 156
@@ -245,3 +245,24 @@ gesture directions,95,95,section envelope,room,courses/english-language-arts-gra
 revision slip,101,101,section envelope,student,courses/english-language-arts-grade-4/u03-4/revision.md,no
 reply card,90,90,section envelope,student,courses/english-language-arts-grade-4/u03-2/reply.md,no
 claim card,95,95,section envelope,student,courses/english-language-arts-grade-4/u03-3/claim.md,no
+two opinion paragraphs,113,113 114 115,unit 3 envelope,student,Write one move on each original after 113. Keep both with the independent 114 revision for the process check.,yes 115
+dictation 3.5,102,102 103 104,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-5/spelling.md,no
+word work 3.5,102,102 103 104,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-5/analysis.md,no
+teacher dictation copy 3.5,102,102 103 104,unit 3 envelope,room,courses/english-language-arts-grade-4/u03-5/dictation-copy.md,no
+dictation 3.6,105,105 106 107 109,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-6/spelling.md,no
+word work 3.6,105,105 106 107 109,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-6/analysis.md,no
+teacher dictation copy 3.6,105,105 106 107 109,unit 3 envelope,room,courses/english-language-arts-grade-4/u03-6/dictation-copy.md,no
+dictation 3.7,110,110 111 112 113 114,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-7/spelling.md,no
+word work 3.7,110,110 111 112 113 114,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-7/analysis.md,no
+teacher dictation copy 3.7,110,110 111 112 113 114,unit 3 envelope,room,courses/english-language-arts-grade-4/u03-7/dictation-copy.md,no
+guided spelling practice,102,102 103 104 105 106 107 109 110 111 112 113 114,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-1/guided-lines.md,no
+split tale leaves,102,102 103,unit 3 envelope,student,Give each numbered range separately. Save the final Anansi leaf for after the second exit.,no
+financing leaf,104,104 105 111 114,unit 3 envelope,student,Release the full paragraph after listening. Keep the script with the teacher.,no
+hours packet,108,108,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-6/hours.md,no
+episodes packet,115,115,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-8/episodes.md,no
+arrivals packet,116,116 117,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-8/arrivals.md,no
+inspection packet,117,117,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-8/inspection.md,no
+private reading card,119,119,unit 3 envelope,room,Use private-words.md with word-record.md after spelling.,no
+retry cards,118,118 119,unit 3 envelope,pair,Give retry.md only. Before class reserve retry-key.md for the teacher.,no
+canal root reading strips,104,104 105 106 107 109,unit 3 envelope,room,courses/english-language-arts-grade-4/u03-5/reading-pairs.md,no
+expense reading,104,104 106,unit 3 envelope,student,courses/english-language-arts-grade-4/u03-5/expense-reading.md,no

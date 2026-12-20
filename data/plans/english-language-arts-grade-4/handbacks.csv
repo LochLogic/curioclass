@@ -579,3 +579,19 @@ from_day,to_day,what,where,minutes,error,note
 97,100,s03-P97-spell1 s03-P97-spell2 s03-P97-parts s03-P97-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
 100,101,s03-P100-spell1 s03-P100-spell2 s03-P100-parts s03-P100-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
 101,102,s03-P101-spell1 s03-P101-spell2 s03-P101-parts s03-P101-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
+102,103,s03-P102-spell1 s03-P102-spell2 s03-P102-parts s03-P102-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+103,104,s03-P103-spell1 s03-P103-spell2 s03-P103-parts s03-P103-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+104,105,s03-P104-spell1 s03-P104-spell2 s03-P104-parts s03-P104-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+105,106,s03-P105-spell1 s03-P105-spell2 s03-P105-parts s03-P105-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+106,107,s03-P106-spell1 s03-P106-spell2 s03-P106-parts s03-P106-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+107,109,s03-P107-spell1 s03-P107-spell2 s03-P107-parts s03-P107-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+109,110,s03-P109-spell1 s03-P109-spell2 s03-P109-parts s03-P109-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+110,111,s03-P110-spell1 s03-P110-spell2 s03-P110-parts s03-P110-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+111,112,s03-P111-spell1 s03-P111-spell2 s03-P111-parts s03-P111-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+112,113,s03-P112-spell1 s03-P112-spell2 s03-P112-parts s03-P112-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+113,114,s03-P113-spell1 s03-P113-spell2 s03-P113-parts s03-P113-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+114,118,s03-P114-spell1 s03-P114-spell2 s03-P114-parts s03-P114-sense,Word,0,,Give four private written cues in the scheduled word block. Retry one priority with another example.
+105,106,private reading group from day 105,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
+106,107,private reading group from day 106,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
+107,109,private reading group from day 107,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.
+109,110,private reading group from day 109,Repair,0,Q,Give six written cues with the return packet. Retry the difficult part privately.

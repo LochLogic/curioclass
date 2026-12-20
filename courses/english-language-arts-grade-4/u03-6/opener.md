@@ -16,4 +16,4 @@ The historical memorial and the modern opposing speech have different kinds of a
 
 Review sentence-combining: preserve complete thoughts when joining or separating clauses. A compound sentence has two complete clauses joined together. Use a comma before the coordinating conjunction joining them. Inspect a comma or conjunction in a new sentence. Let children try complete revisions independently. Keep their own drafts unjudged during these practice days.
 
-On day 108, read the new passage aloud twice. Collect the listening papers before distributing print. Return day 107 and 108 evidence in the next Return and repair. Give each child one written move. The day 109 retry uses a different taught component.
+On day 108, read the new passage aloud twice. Collect the listening papers before distributing print. Return day 107 and 108 evidence in the day 109 repair period. Give each child one written move. The day 109 retry uses a different taught component.

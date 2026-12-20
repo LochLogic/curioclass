@@ -1454,3 +1454,51 @@ s03-P101-spell1,audi,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P101-spell2,visito,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P101-parts,auditoriums,,,Q,Whole word repeated without analysis.
 s03-P101-sense,tiny closets,,,X,Unrelated sense.
+s03-P102-spell1,visitatio,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P102-spell2,graphi,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P102-parts,visibly,,,Q,Whole word repeated without analysis.
+s03-P102-sense,quietly,,,X,Unrelated sense.
+s03-P103-spell1,telephon,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P103-spell2,graph,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P103-parts,autograph,,,Q,Whole word repeated without analysis.
+s03-P103-sense,a machine for hearing,,,X,Unrelated sense.
+s03-P104-spell1,visitin,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P104-spell2,photograph,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P104-parts,telecast,,,Q,Whole word repeated without analysis.
+s03-P104-sense,a small stone,,,X,Unrelated sense.
+s03-P105-spell1,audition,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P105-spell2,telescope,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P105-parts,inaudible,,,Q,Whole word repeated without analysis.
+s03-P105-sense,easy to see,,,X,Unrelated sense.
+s03-P106-spell1,form,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P106-spell2,construct,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P106-parts,reconstructing,,,Q,Whole word repeated without analysis.
+s03-P106-sense,taking a nap,,,X,Unrelated sense.
+s03-P107-spell1,reform,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P107-spell2,structure,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P107-parts,informed,,,Q,Whole word repeated without analysis.
+s03-P107-sense,forgotten,,,X,Unrelated sense.
+s03-P109-spell1,instruction,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P109-spell2,instructin,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P109-parts,uniformity,,,Q,Whole word repeated without analysis.
+s03-P109-sense,a variety of shapes,,,X,Unrelated sense.
+s03-P110-spell1,formation,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P110-spell2,instructiona,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P110-parts,informing,,,Q,Whole word repeated without analysis.
+s03-P110-sense,hiding a fact,,,X,Unrelated sense.
+s03-P111-spell1,sectio,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P111-spell2,locatio,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P111-parts,protection,,,Q,Whole word repeated without analysis.
+s03-P111-sense,a risky game,,,X,Unrelated sense.
+s03-P112-spell1,decision,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P112-spell2,discussio,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P112-parts,expansion,,,Q,Whole word repeated without analysis.
+s03-P112-sense,a decrease,,,X,Unrelated sense.
+s03-P113-spell1,action,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P113-spell2,inventio,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P113-parts,collection,,,Q,Whole word repeated without analysis.
+s03-P113-sense,one lost object,,,X,Unrelated sense.
+s03-P114-spell1,revision,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P114-spell2,direction,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P114-parts,conclusion,,,Q,Whole word repeated without analysis.
+s03-P114-sense,the opening words,,,X,Unrelated sense.

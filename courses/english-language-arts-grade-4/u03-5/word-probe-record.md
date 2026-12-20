@@ -8,7 +8,7 @@ credit: ours
 
 # Individual word probe record
 
-Write the group and date. Ask each reader to read both words alone. Then show the sentences one at a time. Record what you actually hear. Allow 45 seconds per child and 30 seconds for the group handover. Six readers per group fit in five minutes. Give each later group a fresh pair in its existing word block.
+Write the group and date. Uncover one word, then its sentence. Repeat with the next word. Record what you actually hear. Allow 45 seconds per child and 30 seconds for the group handover. Six readers per group fit in five minutes. Give each later group a fresh pair in its existing word block.
 
 | Day | Words | Sentences |
 |---|---|---|
@@ -29,4 +29,4 @@ Group __________  Date __________
 | | | | |
 | | | | |
 
-Record only heard evidence. For the written word work, children split the words into useful parts and check uncertain spellings with a reference. Use responses to choose a different retry. This probe guides practice.
+On 104, 105, 106 and 109 the second word is review. On 107 both words are new for this probe. Record only heard evidence. For the written word work, children split the words into useful parts and check uncertain spellings with a reference. Use responses to choose a different retry. This probe guides practice.
