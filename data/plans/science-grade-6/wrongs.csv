@@ -588,3 +588,20 @@ s06-P157c,A louder call gives the same visual information as a display.,,,K,Matc
 s06-P158a,Speaking more loudly supplies a visible message.,,,K,Match only this reasoning.
 s06-P158b,Moving chairs into the turn meets every request.,,,K,Match only this reasoning.
 s06-P158c,I changed a color without using any evidence.,,,x,Give a cue for the missing component.
+c2-E159a,A beside B must be right because the shelf fits.,,,Q,Use only for this reasoning. Compare both fits and the deciding fossil pattern. Accept a labeled reconstruction.
+c2-E159b,New seafloor forms at the trench and moves toward the ridge.,,,R,Use only for this reasoning. Connect both age trends and descent to formation and recycling.
+c2-E159c,It must be exactly 800 million years old because it is the middle layer.,,,S,Use only for this reasoning. Accept a bracket on the scale with the distinction between order and dates.
+c2-E159d,The same process could never operate in the distant past.,,,T,Use only for this reasoning. Use the present pattern to support a possible past process.
+c2-E159e,The lower bend is due on a fixed date because floods repeat on schedule.,,,U,Use only for this reasoning. Require a comparison over the shared span and a limit on timing.
+c2-E159f,A gives sound immediately so everyone can use it.,,,V,Use only for this reasoning. Match both required channels and identify the delay risk. Accept a conditional choice of B that flags neither as fully adequate.
+c2-E159g,Digital is better because it always survives any damage.,,,W,Use only for this reasoning. Link the matched trial and copying rule to both comparisons. One tracked height across both methods and stages suffices.
+c2-E159h,Digital will restore a missing pulse even without a readable signal.,,,W,Use only for this reasoning. Link a missing or unreadable high to possible information loss.
+c2-E159i,R is many-celled because every repeated shape is a cell.,,,X,Use only for this reasoning. Use organization for both organisms and formation history for R.
+c2-E159j,An isolated part of P is a smaller independent living unit.,,,Y,Use only for this reasoning. Contrast life functions of P with the isolated parts.
+c2-E159k,The microscope makes P itself grow to the length of the bar.,,,Z,Use only for this reasoning. Relate the two physical sizes to newly visible detail. Accept three hundredths or a qualitative comparison.
+c2-P160a,Draw both arrows out of the trench.,,,R,Use only for this reasoning. Look for outward movement from the center and descent at the right edge.
+c2-P160b,The cracks are exactly halfway in time between the deposits.,,,S,Use only for this reasoning. Locate drying between the deposits without assigning a year.
+c2-P160c,The speck lives on its own because it is inside a cell.,,,Y,Use only for this reasoning. Label the whole cell with an independent life function.
+c2-P160d,Bright lights outside reach the crews under the roof too.,,,V,Use only for this reasoning. Connect the comparison to a limited forecast and the blind spot to a change. Accept other accessible channels.
+c2-P160e,All stored pulses are readable because the delivery was digital.,,,W,Use only for this reasoning. Distinguish receipt from retrieval and cite the missing slot.
+c2-X160,The nest came first because the top deposit is oldest.,,,K,Use only for this reasoning. Accept a labeled sequence linking both sites through the shared ash. No exact ages needed.
