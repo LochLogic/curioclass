@@ -953,13 +953,13 @@ s04-P73-minus,63,63,63,G,Takes two ones for two tens.
 s05-W74a,58,58,58,x,One short. Check the steps.
 s05-W74b,32,32,32,x,One too many. Check the removal.
 s05-P74-hook,19,19,19,A,Counts each strip as one.
-s05-P74-tray,Nine loose.,,,x,Check which squares were enclosed.
+s05-P74-tray,Seven loose.,,,x,Check which squares were enclosed.
 s05-P74-twod,6 and 3,,,B,Treats tens as ones.
-s05-P74-torn,79 and 80,,,x,Repeats the last given count.
+s05-P74-torn,109 and 110,,,x,Repeats the last given count.
 s05-P74-sign,<,,,F,Reverses the sign after naming the larger quantity.
 s05-P74-more,47,47,47,x,Adds one.
 s05-P74-less,45,45,45,x,Removes one.
-s05-P74-span,40,40,40,M,Counts the start as a space.
+s05-P74-span,8,8,8,M,Counts the start as a space.
 s05-P74-label,10,10,10,A,Counts strips without units.
 s05-P74-match,Only the grid and loose squares.,,,A,Counts strips as single ones.
 s05-P74-same,Only ten ones remain.,,,A,Loses the strip unit.
