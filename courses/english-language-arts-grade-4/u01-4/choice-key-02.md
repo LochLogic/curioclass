@@ -44,15 +44,15 @@ Wrong: No relevant selection or correction. (x).
 
 ## s01-P14-7
 
-Text: g4-u1-01; Actual selected already-taught notebook entry; March 11 only after X14; exclude part 8 until day 15.
+Text: g4-u1-01; January 24, The invitation declined, stanzas 1 and 2, after partner reading.
 
-Prompt: Read a taught entry. Log the date, title, purpose and one detail.
+Prompt: Log your January 24 reading. Include the date, title, purpose and one detail.
 
-Answer: A dated log names the actual entry, a reading purpose and a matching detail.
+Answer: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas.
 
-Look for: A dated log names the actual entry, a reading purpose and a matching detail.
+Look for: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas.
 
-Samples: A dated log names the actual entry, a reading purpose and a matching detail. | No relevant selection or correction.
+Samples: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas. | No relevant selection or correction.
 
 Wrong: No relevant selection or correction. (x).
 

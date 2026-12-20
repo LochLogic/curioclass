@@ -16,17 +16,13 @@ teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dic
 
 3. _________________________________________
 
-## Day 18. Spelling
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 18. Spelling</strong>   Name ______________<br>
 <!-- item: s01-P18-spell1 -->
 1. ____________________<br>
 <!-- item: s01-P18-spell2 -->
 2. ____________________</p>
 
-## Day 18. Word box
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 18. Word box</strong>   Name ______________<br>
 <!-- item: s01-P18-parts -->
 Split equality where its syllables meet.<br>
 equality<br>
@@ -34,17 +30,13 @@ equality<br>
 What does equality mean?<br>
 ____________________________________________</p>
 
-## Day 19. Spelling
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 19. Spelling</strong>   Name ______________<br>
 <!-- item: s01-P19-spell1 -->
 1. ____________________<br>
 <!-- item: s01-P19-spell2 -->
 2. ____________________</p>
 
-## Day 19. Word box
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 19. Word box</strong>   Name ______________<br>
 <!-- item: s01-P19-parts -->
 Show where each syllable of communicate ends.<br>
 communicate<br>
@@ -52,17 +44,13 @@ communicate<br>
 How can people communicate?<br>
 ____________________________________________</p>
 
-## Day 20. Spelling
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 20. Spelling</strong>   Name ______________<br>
 <!-- item: s01-P20-spell1 -->
 1. ____________________<br>
 <!-- item: s01-P20-spell2 -->
 2. ____________________</p>
 
-## Day 20. Word box
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 20. Word box</strong>   Name ______________<br>
 <!-- item: s01-P20-parts -->
 Divide undercover into syllables.<br>
 undercover<br>
@@ -70,17 +58,13 @@ undercover<br>
 What does undercover mean here?<br>
 ____________________________________________</p>
 
-## Day 21. Spelling
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 21. Spelling</strong>   Name ______________<br>
 <!-- item: s01-P21-spell1 -->
 1. ____________________<br>
 <!-- item: s01-P21-spell2 -->
 2. ____________________</p>
 
-## Day 21. Word box
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 21. Word box</strong>   Name ______________<br>
 <!-- item: s01-P21-parts -->
 Show the spoken parts of alive.<br>
 alive<br>
@@ -88,17 +72,13 @@ alive<br>
 What does alive mean?<br>
 ____________________________________________</p>
 
-## Day 22. Spelling
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 22. Spelling</strong>   Name ______________<br>
 <!-- item: s01-P22-spell1 -->
 1. ____________________<br>
 <!-- item: s01-P22-spell2 -->
 2. ____________________</p>
 
-## Day 22. Word box
-
-<p style="break-inside: avoid">Name ____________________<br>
+<p style="break-inside: avoid"><strong>Day 22. Word box</strong>   Name ______________<br>
 <!-- item: s01-P22-parts -->
 Mark the syllables in arena.<br>
 arena<br>

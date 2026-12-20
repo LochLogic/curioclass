@@ -92,3 +92,114 @@ The goals to preserve are day 80's “Use check evidence to reteach reading, wri
 | 110 | 1 | 1 | 0 |
 | 132 | 1 | 2 | 0 |
 | **Total** | **8** | **9** | **0** |
+
+
+## Fixes applied (2026-12-15)
+
+Verified the eight FIRM and nine SOFT findings against the named days, plans, items and source passages. Line numbers refer to the drafts as read.
+
+### FIRM
+
+- 80 | partly | Lines 18 to 36 expect two winter packets. Days 78 and 79 are absent. Missing work now stays blank and an earlier response can support practice. Neither a substitute nor the new ticket supplies the missing winter assessment.
+- 110 | applied | Day 87 line 52 and day 89 line 34 exposed all four paragraphs. Reserved chapter 4 paragraph 9 and chapter 5 paragraph 8 from the earlier releases, including home copies. Updated the unit, sections, reading notes, leaf, two keys and feedback. Collective rights and fair sharing of benefits are distinct reasons.
+- 33 | applied | Lines 42 to 50 lacked the four responses. Restored the 1/9/8/10/2 Skills schedule, split support group, Dickinson first reads, dated retries and new hearings, second copy and separate spelling and analysis slips.
+- 80 | applied | Lines 40 to 46 rehearsed the identical recommendation. A separate folded response now requires a justified revision or clarification with title and location. Return a cue on 81. No second score.
+- 132 | applied | Line 42 released only the last sentence. Unit, section, ticket and both rooms now release the whole held episode. The summary must account for the uncertain date as well as the comparison and filing decision.
+- 14 | applied | Line 24 reversed the order in February 3. The setback precedes the judgment and practice with Dad follows it. Replaced the prompt, key and unsupported-trait example.
+- 14 | applied | Lines 44 and 68 doubled up teacher work. Collect by table and allow two separate ten-minute passes after class for choices and probes, besides the ticket pass.
+- 14 | applied | Lines 48 and 68 now allocate a minute to model, two one-minute readings, a minute of feedback and two minutes for the January log. The fifth reader finishes while others file.
+
+### SOFT
+
+- 33 | applied | Post the unit question. Display the next speaker’s evidence before follow-ups. Keep replies and reflections separate.
+- 132 | applied | Dictate review words in trail and school play contexts. The two blanks stay separate from visitors.
+- 14 | applied | Pending X10 readers use P14-2 and April. Defer the March choice and home answer discussion.
+- 110 | applied | Aligned the sequence with five live blends, construct and reform, the model sentence and formations, instructional and informing. Ledger correction goes to the lead.
+- 14 | applied | Define inspiration in the preview and review precise wording without relying on the day 11 ledger claim.
+- 14 | applied | Return day 12 marks and verify yesterday by guide words in the ninth minute.
+- 132 | applied | All observed readers keep the 37-word selection. Waiting partners prepare twice alone. The last four minutes hold two readings, two cues and filing.
+- 80 | applied | Compare dishs and dishes with an entry. Reserve producing and verifying bunches for the ticket.
+- 33 | left | The hill and bag ledger row is lead-only. The live case is October 5, Omar and Leila, the door and wedge.
+
+### Winter handoff still needed
+
+The register has no matching cold narrative pair, unfamiliar poet biography or printing account with diagram and four structure extracts. The existing winter rows cover only three reading observations on 78 and three observations plus four word components on 79. The day writer cannot supply core texts. The text owner must register the packet before the two independent days, located answers, wrong examples and goal mappings can be completed. Preserve 5/30/25 and 5/35/20 in the unit blocks. Keep the existing returns to day 80.
+
+Use one private roster across the two 30-minute blocks. Record original date, title, support, purpose and meaning, successive reading, word check, isolated words and connected reading separately. Reuse matching observations within ten days. At most 15 two-minute turns per day include changes. Show misnumbered and refolding before the two printed sentences in sC-A79-line. Schedule the ten-minute batch and dictionary task once during silent work away from that child’s turn. Preserve the first try.
+
+### Key-line results
+
+The case-insensitive scan excluded day files and names starting with key-. All 36 matches are teacher-only opener pieces, labeled for private use. No child key lines moved. Paths relative to the course follow. Each range is inclusive.
+
+- u01-1/assessment-key-01.md through assessment-key-14.md, practice-key-01.md through practice-key-05.md and exit-key.md.
+- u01-2/choice-key-01.md through choice-key-05.md and exit-key.md.
+- u01-3/choice-key-01.md through choice-key-04.md and exit-key.md.
+- u01-4/choice-key-01.md through choice-key-03.md and exit-key.md.
+- u01-6/convention-key.md.
+
+The misleading practice direction on inspection-cards.md was fixed separately. It contained an answer without any of the three scanned labels.
+
+### Gate and known debt
+
+The unchanged verbose course gate counted 162 lines including 67 orphans. The final course gate counted 67 including 50 orphans, with no new failing lines. Counts include separate plan and lesson findings for the same cause.
+
+| Rule | Before | After | Action or reason |
+|---|---:|---:|---|
+| Unused responses | 72 | 0 | Restored dictation, collection before word analysis, four marks and timed practice on days 1 to 8, 23 to 26, 28, 29 and 31 to 34. |
+| Orphans | 67 | 50 | Linked 17 used pieces. Six support guides and 44 fluency or screening leaves have no matching assigned use. Do not add a second screen. |
+| Style | 7 | 6 | Rejoined Curio Class. Preserve a literal source path, an original publication title and four render-only spellings from the shared template. |
+| Repeated stems | 4 | 4 | The two numbered blanks must repeat. The teacher dictates different words. |
+| Two-sided print | 4 | 0 reported | Compacted day labels onto name lines in u01-1/spelling.md and u01-5/skills-paper.md. The sandbox gate did not return page counts for these sheets. Verify both in the runner. |
+| Text dependence | 2 | 2 | The 48% calculation includes spelling, oral, grammar and own-writing responses. Changing the denominator is a lead decision. Do not claim text dependence for these tasks. |
+| No exit item | 2 | 2 | Section 1.8 specifies an ungraded listener cue on day 37 and no new assessment. The template expects an item row. |
+| Reserved source | 2 | 2 | The Last Token is first issued at the day 34 assessment within an Application day. Keep the reservation. The template expects a Check day. |
+| Home closing task | 1 | 0 | Restored day 37’s ungraded phrase mark in both rooms. |
+| Copied exit | 1 | 1 | Day 71 collects punctuation before the detached purpose question shows the punctuated line. The second task studies the effect of the same speech. Preserve that order. |
+
+### For the lead: sweep
+
+- Unit plan, days 110 and 132. Compare reserved spans against releases in earlier blocks, home leaves and printed extracts. Test whether the last sentence supplies the entire summary.
+- Section plan, day 29. A different writing purpose cannot reserve an already read passage. Check the two blocks together for the full rereading window. Day 132 also needs the same span for successive observations.
+- Data, days 29, 80, 110 and 158. Check prompts against their own supplied answers, error letters against diagnoses, rehearsed reasons against the ticket, word sets against actual dictation and filing dates against live turns. Verify written criteria and returns independently of oral records.
+- Day production, days 78, 79, 157 and 158. Require the grade’s registered cold packets and a runnable day on each side of the handoff. No new ledger entry or read stamp was filed.
+
+### Ledger requests
+
+- Days 3 and 4 exclude October 2 stanza 4 until day 29. Reconcile stale tower, painter and lid cases with October 9 and the October 5 opening. Day 11 does not define inspiration. Day 14 supplies the definition, reviews precise words, checks yesterday by guide words and logs January 24. Keep the live March 11 ticket.
+- Day 29 checks the sense of warm before explanation and uses the borrowed coat stanza for a different-object poem. Day 33 first releases Omar and Leila’s responses to the October 5 door and wedge. Record the split reading and actual private turns.
+- Day 80 uses a separate returned response for the reason slip. Days 87 and 89 withhold chapter 4 paragraph 9 and chapter 5 paragraph 8 until day 110. Day 110 blends construct, constructing, structure, reform and uniform. Dictate construct, reform and “They construct a model.” Reserve formations, instructional and informing. Update both the guided entry and the note on the independent entry.
+- Day 132 first releases the full episode from “Inside the tin” through “Questions”. Record the new spelling contexts. Day 152 files earlier observations only.
+
+### For the lead: read again
+
+Raised 61 versions across the named changes and both compacted sheets. Use a different reader. Recheck all items printed or scored together, including unchanged companion responses.
+
+- s01-P14-3, s01-P14-7, s01-P29-1 and s01-X29. Include the full day 14 choices and log, both day 29 inspection choices and the new reading leaf.
+- sC-X80-source with sC-X80, s03-X110 with s03-X110-sources, s04-X132 and s04-S132-spell1 and s04-S132-spell2 with s04-S132-parts and s04-S132-sense.
+- sC-A158-rfa, sC-A158-rfb and sC-A158-rfc with sC-A158-alone and sC-A158-context. The paper explanation is still missing.
+- The compacted spelling and analysis pieces cover the following individual IDs.
+
+- s01-P1-spell1, s01-P1-spell2, s01-P2-spell1, s01-P2-spell2.
+- s01-P3-spell1, s01-P3-spell2, s01-P4-spell1, s01-P4-spell2.
+- s01-P5-spell1, s01-P5-spell2, s01-P6-spell1, s01-P6-spell2.
+- s01-P7-spell1, s01-P7-spell2, s01-P8-spell1, s01-P8-spell2.
+- s01-P10-spell1, s01-P10-spell2, s01-P11-spell1, s01-P11-spell2.
+- s01-P12-spell1, s01-P12-spell2, s01-P14-spell1, s01-P14-spell2.
+- s01-P15-spell1, s01-P15-spell2, s01-P16-spell1, s01-P16-spell2.
+- s01-P18-spell1, s01-P18-spell2, s01-P18-parts, s01-P18-sense.
+- s01-P19-spell1, s01-P19-spell2, s01-P19-parts, s01-P19-sense.
+- s01-P20-spell1, s01-P20-spell2, s01-P20-parts, s01-P20-sense.
+- s01-P21-spell1, s01-P21-spell2, s01-P21-parts, s01-P21-sense.
+- s01-P22-spell1, s01-P22-spell2, s01-P22-parts, s01-P22-sense.
+
+Additional companion IDs on the affected papers and records follow. Check their print order and scoring alongside the revised material.
+
+- Day 14 includes s01-X14, s01-P14-1, s01-P14-2, s01-P14-probe-paper, s01-P14-probe-oral, s01-P14-4, s01-P14-5, s01-K14-1, s01-K14-2, s01-P14-6, s01-P14-parts, s01-P14-sense.
+- Day 29 includes s01-A29-word, s01-P29-2, s01-P29-folder, s01-W29-1, s01-K29-1, s01-P29-spell1, s01-P29-spell2, s01-P29-parts, s01-P29-sense, s01-R29-priority.
+- Day 33 includes s01-X33, s01-P33-1, s01-W33, s01-P33-folder, s01-P33-talk, s01-P33-spell1, s01-P33-spell2, s01-P33-parts, s01-P33-sense.
+- Day 34 includes s01-A34-RF-purpose, s01-A34-RF-phrasing, s01-A34-RF-confirm, s01-A34a, s01-A34b-action, s01-A34b-infer, s01-A34b-form, s01-A34b-narrate, s01-A34b-oral, s01-A34b-stage, s01-A34b-evidence, s01-W34, s01-K34, s01-A34a-process, s01-P34-spell1, s01-P34-spell2, s01-P34-parts, s01-P34-sense.
+- Day 80 includes sC-P80-story, sC-P80-profile, sC-P80-group.
+- Day 110 includes s03-P110-spell1, s03-P110-spell2, s03-P110-parts, s03-P110-sense, s03-P110-open, s03-P110-show, s03-P110-recall.
+- Day 132 includes s04-K132-warm1, s04-K132-warm2, s04-K132-1.
+
+Check changed day prints and shared teacher keys against their corresponding response sets, including the day 34 collection and the retained day 29 private word record. These are requests for independent review, not passing reads.

@@ -17,9 +17,9 @@ Look for: A supplies an object, sound and movement.
 
 ## s01-P29-1
 
-The temperature claim is false; the image conveys encouragement.
+Comfort. The bird offers encouragement through trouble.
 
-Look for: The temperature claim is false; the image conveys encouragement.
+Look for: Comfort. The bird offers encouragement through trouble.
 
 ## s01-P29-2
 

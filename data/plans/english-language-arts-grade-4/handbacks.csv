@@ -69,8 +69,8 @@ from_day,to_day,what,where,minutes,error,note
 14,15,s01-X14,Opening,5,O,Return all papers/notes. One earliest component only; other needs share one Choice workshop group or independent cards. Never display a held case as the repair model.
 14,15,s01-P14-probe-paper s01-P14-probe-oral,Independent,5,H,Correct/extend from written feedback. Remaining oral samples use only existing missing-component conferences; no paper-to-oral inference.
 14,15,s01-P14-1 s01-P14-2,Opening,0,,All inspected practice returned with existing papers; no extra repair minutes. Private drafts remain unjudged.
-14,15,s01-P14-3 s01-P14-4 s01-P14-5 s01-K14-1 s01-K14-2,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
-14,15,s01-P14-6 partner rereading actual observation notes s01-P14-7,Opening,0,,Return inspected selections with existing papers; no extra repair sitting. Unjudged folder work stays with children.
+14,15,s01-P14-3 s01-P14-4 s01-P14-5 s01-K14-1 s01-K14-2,Opening,0,,"Return the setback and response with the other selections. For D, trace an unsupported trait to an action."
+14,15,s01-P14-6 partner rereading actual observation notes s01-P14-7,Opening,0,,Return the January 24 log and observed reading notes together at Opening.
 14,15,s01-P14-spell1 s01-P14-spell2 s01-P14-parts s01-P14-sense,Earlier,0,,Return privately at the start. Use the scheduled group for the first missed pattern.
 14,16,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 6 to 10, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
 14,18,s01-P14-probe-oral pending samples,Independent,5,,"Hear children 11 to 15, one minute each, returning/carefully alone and in their printed sentence. Replace optional missing-component conferences, never add them. Retain actual speech and written feedback; no inference from paper."
@@ -142,8 +142,8 @@ from_day,to_day,what,where,minutes,error,note
 29,30,poem draft and written feedback; reserved word probe feedback,Poem,0,S,"Poem revision fits existing 40-minute task. Pattern correction uses existing Word work, no additional screen."
 29,30,s01-A29-word oral decoding and word-part feedback,Word,5,H,"Correction/extension uses existing ten-minute Word work, no extra screen. Remaining oral samples only in existing rotations."
 29,30,s01-P29-folder,Poem,0,,Return the draft with day 29 written feedback before independent revision.
-29,31,s01-X29,Opening,5,,Return all papers with dated feedback. Repair one earliest need; others use the one workshop group.
-29,31,s01-P29-1 s01-P29-2,Opening,0,,Return all feature-inspection work with existing papers. No extra repair minutes.
+29,31,s01-X29,Opening,5,,"Return original work. For a copy, privately cue another object and a revealing action. Use O only for invented evidence."
+29,31,s01-P29-1 s01-P29-2,Opening,0,,Return both marks. Contrast figurative warmth with a measured temperature after attempts.
 29,31,s01-A29-word pending actual decoding,Independent,5,,"Hear children 6 to 10, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
 29,32,s01-A29-word pending actual decoding,Choice,5,,"Five assigned one-minute first hearings in existing Word work, replacing familiar-pattern samples. Partner rereading keeps its ten-minute fluency rotation. Give written feedback after class; the next existing Word work correction route remains."
 29,33,s01-A29-word pending actual decoding,Independent,5,,"Hear children 16 to 20, one minute each, in this existing part instead of optional conferences. Day 29 hears children 1 to 5. Keep the two reserved words private; no coached rehearsal. Give dated written feedback after the actual turn. Unheard evidence remains unjudged."
@@ -356,8 +356,8 @@ from_day,to_day,what,where,minutes,error,note
 109,110,s03-X109 and unjudged source-labeled notes,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
 109,110,s03-X109-ending,repair,3,AC,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
 109,110,s03-X109-comma,repair,3,T,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
-110,111,s03-X110,repair,6,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
-110,111,s03-X110-sources,repair,4,K,Return this separately marked line during the shared return block. Use the remaining time for one priority retry per child.
+110,111,s03-X110,repair,6,,Return a cue about two distinct reasons and the details supporting them. Retry one priority on a different case.
+110,111,s03-X110-sources,repair,4,K,Return a separate location cue. Match each source to its reason during repair.
 111,112,s03-X111,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
 112,113,s03-X112,repair,10,,Return each named response privately with one written next move. Retry one priority with a different taught example.
 113,114,s03-X113,repair,4,,Return each named line with written feedback in the shared block. Use the different taught example for one priority retry per child.
@@ -387,7 +387,7 @@ from_day,to_day,what,where,minutes,error,note
 129,130,s04-C1-compare s04-C1-explicit s04-C1-infer s04-C1-support s04-C-reading-purpose s04-C-reading-phrasing s04-C-reading-correction s04-C1-information,repair,4,,Return the original C1 responses and the due reading note. Reteach one shared need on a different pair. Keep both comparison marks visible and separate.
 130,131,s04-X130 s04-X130-pronoun,repair,5,,"Return both marks together. On a new scene, link a message to an action or match a relative pronoun to a person. Give one priority per child."
 131,132,s04-X131 s04-X131-adverb,repair,5,,"Return both marks together. On a different scene, use context to interpret a saying or link a relative adverb to a place. Give one priority per child."
-132,133,s04-X132,repair,5,,Return the original paper with one written next move. Remove one personal rating or unsupported detail from a fresh fragment.
+132,133,s04-X132,repair,5,,"Return the summary with a cue about uncertainty, comparison or filing. Retry one rating or unsupported claim on a different fragment."
 133,134,s04-X133,repair,5,,Return this marked response privately. Correct a literal reading using a detail in another scene.
 134,135,s04-X134 s04-R134-listening,repair,1,,"Return both marks together. On a different scene, repair a topic-only statement or link to an actual partner comment. Give one priority per child."
 134,135,day 134 word pattern probe s04-P134-spell-1 s04-P134-spell-2 s04-P134-parts-1 s04-P134-parts-2,Pattern,10,,Return both numbered responses. Reteach the observed pattern for five minutes using a different worked word. Retry with the two fresh oral words named in section 4.3. Use field 3 for the four marks and the fresh retry. Collect dictation before issuing the word card.
@@ -558,10 +558,10 @@ from_day,to_day,what,where,minutes,error,note
 157,159,sC-A157-edit sC-A157-entry,Word work,4,,"Give the original and checked spelling together. Compare one different base and ending, then have the writer check the returned word. Keep this separate from the unit 4 return slot."
 158,159,sC-A158-alone sC-A158-context,Word work,6,,"Return the private note from the one spring turn. Group by omitted prefix, base or ending. Practice with other words only. No second collection."
 159,160,sC-X159,Opening,2,,Return the day 159 exit ticket privately. Have the writer locate both complete thoughts before checking the comma. No new grade.
-158,159,sC-A158-rfa sC-A158-rfb sC-A158-rfc,Partner rereading,2,,Return one private cue from the existing record in the first two minutes of the scheduled fifteen. Apply the cue to the assigned rereading. Do not collect another spring sample.
+158,159,sC-A158-rfa sC-A158-rfb sC-A158-rfc,Partner rereading,2,,"Return one private cue, retaining original dates and titles. Day 152 was filing only. Apply the cue without another spring sample."
 77,80,s02-X77,Reading and writing,0,AH,Read after class. Writers showing AH join the day 80 writing group. No new mark.
 77,80,s02-P77-spell1 s02-P77-spell2,Word repair,0,N,Read after class. A missed ending joins the day 80 Word repair spelling group. No new mark.
-80,81,sC-X80-source,Background bridge,0,,Return the reason slip when day 81 brings back the source routine. No new mark.
+80,81,sC-X80-source,Background bridge,0,,Return the revision slip privately. Check the title and location against the leaf. Do not rescore winter work.
 81,82,s03-P81-spell1 s03-P81-spell2 s03-P81-parts s03-P81-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
 82,83,s03-P82-spell1 s03-P82-spell2 s03-P82-parts s03-P82-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
 83,84,s03-P83-spell1 s03-P83-spell2 s03-P83-parts s03-P83-sense,Word,0,,Return four written cues privately within the scheduled word group. Retry one priority.
@@ -604,7 +604,7 @@ from_day,to_day,what,where,minutes,error,note
 128,130,s04-S128-spell1 s04-S128-spell2 s04-S128-parts s04-S128-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
 130,131,s04-S130-spell1 s04-S130-spell2 s04-S130-parts s04-S130-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
 131,132,s04-S131-spell1 s04-S131-spell2 s04-S131-parts s04-S131-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
-132,133,s04-S132-spell1 s04-S132-spell2 s04-S132-parts s04-S132-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+132,133,s04-S132-spell1 s04-S132-spell2 s04-S132-parts s04-S132-sense,Skills,1,,Return both review spellings and both analysis marks privately. Check one pattern at the board.
 133,134,s04-S133-spell1 s04-S133-spell2 s04-S133-parts s04-S133-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
 134,135,s04-S134-spell1 s04-S134-spell2 s04-S134-parts s04-S134-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
 135,136,s04-S135-spell1 s04-S135-spell2 s04-S135-parts s04-S135-sense s04-P135-spell-1 s04-P135-spell-2 s04-P135-parts-1 s04-P135-parts-2,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
@@ -624,3 +624,4 @@ from_day,to_day,what,where,minutes,error,note
 154,155,s04-S154-spell1 s04-S154-spell2 s04-S154-parts s04-S154-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
 155,159,s04-S155-spell1 s04-S155-spell2 s04-S155-parts s04-S155-sense,repair,1,,Use the response group after both cold checks. Return the four marks with one pattern cue.
 157,159,sC-A157-relative sC-A157-progress sC-A157-modals sC-A157-order sC-A157-place sC-A157-boundaries sC-A157-choices sC-A157-capitals sC-A157-quotes sC-A157-join,Language,6,,"Return the ten edits together. Locate one missed feature, repair it and compare the two versions. Keep the spelling record for Word work."
+158,160,"First canal explanation, both account leaves and dated written feedback",How much can a source prove?,10,,"Return originals. Check one supported fact against the leaves, then revise separately in the next 25 minutes. Keep the first attempt unchanged."

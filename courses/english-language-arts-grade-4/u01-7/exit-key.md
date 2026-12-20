@@ -23,7 +23,7 @@ E • Spaces alone make it a poem.
 
 ## s01-X29
 
-October 5 opening verse through with both hands
+October 2, stanza 4, from I started a poem through borrowed sleeves
 
 Open response: another ordinary object with visible or audible details, a discernible imagined character and intentional line placement. A reluctant drawer that groans is one possibility, not required wording.
 
@@ -31,7 +31,9 @@ The drawer groans / and holds its spoons / behind its tight / wooden mouth. | Th
 
 Q • Things do stuff.
 
-O • Copies the wedge poem and changes only its title.
+O • Claims Ben says the doorstop shouts.
+
+For a copy of the borrowed coat stanza, privately ask for a new object and an original action. Use O only for an unsupported source claim.
 
 ## s01-X31
 

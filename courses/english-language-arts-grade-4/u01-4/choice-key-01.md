@@ -129,16 +129,15 @@ Wrong: Says caring for carefully without reading every part. (H).
 
 Text: g4-u1-01; February 3: The rehearsal, taught day 11
 
-Prompt: February 3: Visitors ask questions; Ben practices with Dad; Tansy sleeps.
-Select two connected actions.
+Prompt: In February 3, Ben feels unprepared. Which setback and later action show this?
 
-Answer: Visitors ask questions; Ben practices with Dad to prepare for real questions.
+Answer: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order.
 
-Look for: Visitors ask questions; Ben practices with Dad to prepare for real questions.
+Look for: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order.
 
-Samples: Visitors ask questions; Ben practices with Dad to prepare for real questions. | Visitors ask questions; Tansy sleeps.
+Samples: Ben forgot his introduction. Later he practiced with Dad interrupting him with questions. Accept equivalent details in order. | Ben is always lazy, so he never practices.
 
-Wrong: Visitors ask questions; Tansy sleeps. (D).
+Wrong: Ben is always lazy, so he never practices. (D).
 
 ## s01-P14-4
 

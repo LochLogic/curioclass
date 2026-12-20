@@ -211,7 +211,7 @@ s01-P25-1,Thing.,,,Q,Supplied fault inspection; own draft remains unjudged.
 s01-P25-2,Keep because.,,,P,Supplied fault inspection; own draft remains unjudged.
 s01-P26-1,Keep the sandwich detail.,,,N,Supplied fault inspection; own draft remains unjudged.
 s01-P28-1,B.,,,Q,Supplied fault inspection; own draft remains unjudged.
-s01-P29-1,The claim is true.,,,Y,Supplied fault inspection; own draft remains unjudged.
+s01-P29-1,A measured temperature.,,,Y,Contrast a thermometer reading with what the bird offers through trouble.
 s01-P29-2,Neither choice affects attention.,,,E,Supplied fault inspection; own draft remains unjudged.
 s01-P31-1,Cross out main idea.,,,AC,Supplied fault inspection; own draft remains unjudged.
 s01-P31-2,Decorate an empty corner.,,,AB,Supplied fault inspection; own draft remains unjudged.
@@ -300,13 +300,13 @@ s01-P10-3,Leave the requested words unlocated as evidence-finder.,,,AK,Assign on
 s01-P10-7,Keep I like the story best in the summary.,,,C,Assign only the demonstrated component error.
 s01-P11-9,Mina takes his paper.,,,O,Diagnose only the demonstrated fault; unobserved work is not an error.
 s01-P12-9,Ben must be the real author because he says I.,,,F,Diagnose only the demonstrated fault; unobserved work is not an error.
-s01-P14-3,Visitors ask questions; Tansy sleeps.,,,D,Assign only for this demonstrated fault; missing work remains unobserved.
+s01-P14-3,"Ben is always lazy, so he never practices.",,,D,Ask which action supports that trait. Trace the forgotten speech and later practice separately.
 s01-P14-4,No visitors used the display.,,,O,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P14-5,Supported: happiness explains every choice.,,,A,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-K14-1,Cooks; entertain; recipe.,,,x,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-K14-2,"Because, since the second fact causes the first.",,,P,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-P14-6,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
-s01-P14-7,No relevant selection or correction.,,,x,Inspect actual work before choosing a repair.
+s01-P14-7,A title without a reading detail.,,,x,Return to the invitation. Add what the reader noticed.
 s01-P15-3,It was a good card.,,,A,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-K15-1,in-for-mation; three syllables.,,,H,Assign only for this demonstrated fault; missing work remains unobserved.
 s01-K15-2,Because: giving instructions causes the cover to protect the card.,,,P,Assign only for this demonstrated fault; missing work remains unobserved.
@@ -437,7 +437,7 @@ s01-X25,"Because a builder made the door, the poem repeats.",,,P,This response m
 s01-X25,The things help readers hear things.,,,Q,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X25,A visitor unlocks the door with a key.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X26-1,My lunch is packed.,,,R,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
-s01-X29,Copies the wedge poem and changes only its title.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
+s01-X29,Ben says the doorstop shouts.,,,O,"Only for an invented source claim. For copying, cue a new object and action privately."
 s01-X31,Ben traveled to real islands.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X32,Ben copied the bird as his own light.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
 s01-X33,The teacher orders a new ending.,,,O,This response misses the named component. Return with the item; repair the earliest unmet component using another taught case.
@@ -773,7 +773,7 @@ s03-X106,Their reason is five million dollars.,,,AM,Observed response misses thi
 s03-X107,This shows it. We should wait.,,,AN,A new reader cannot tell what decision the writer means.
 s03-X107,People have questions about the canal.,,,Z,The topic is named without a position.
 s03-X109,Every finished section settles every route question.,,,S,"Observed response misses this task: A working section can show planners how part of the route works, but incomplete sections can leave route questions unanswered."
-s03-X110,Reason one is wages. Reason two is money paid to workers.,,,J,Observed response misses this task: A court or payment record cannot show everything about a Nation's relationship with its homeland. A wage figure cannot show whether workers were safe or recovered from injuries. Accept two distinct reasons with relevant source details.
+s03-X110,Reason one is wages. Reason two is money paid to workers.,,,J,Return a cue about two distinct reasons and the details supporting them. Retry one priority on a different case.
 s03-X111,They should say yes to it for those reasons.,,,AN,The proposal and reasons are unclear for a new reader.
 s03-X111,The memorial has a funding plan.,,,Z,The introduction names the topic without taking a position.
 s03-X111,The state should borrow because it already got all the promised income.,,,B,Expected income is treated as received.
@@ -800,7 +800,7 @@ s03-X101-ending,Then a circus rolled into town.,,,AC,"Observed response misses t
 s03-X106-detail,Five million dollars was the full amount paid.,,,B,Observed response misses this task: The commissioners estimated that the work would cost no more than five million dollars. That figure gave lawmakers a basis for judging affordability before the work began.
 s03-X109-ending,The canal has many kinds of boats.,,,AC,"Observed response misses this task: For example, The state should wait for clearer reports on the full route before committing to the whole project."
 s03-X109-comma,"Some crews have finished their work, but still have work to do.",,,T,"Observed response misses this task: Some crews have finished their work, but other crews still have work to do. Accept a fitting coordinating conjunction with a comma between the two complete clauses."
-s03-X110-sources,Source: that canal thing we read.,,,K,"Observed response misses this task: Accept a traceable location matching each reason. For example, chapter 4's final paragraph describes the two kinds of records, and chapter 5 paragraph 5 explains what wages cannot show."
+s03-X110-sources,Source: that canal thing we read.,,,K,Return a separate location cue. Match each source to its reason during repair.
 s03-X113-phrase,The stream passes beneath.,,,U,"Observed response misses this task: For example, The smaller stream passes beneath the aqueduct. Accept a complete phrase that puts the stream beneath the crossing."
 s03-X113-comma,"The canal followed one route, and took another.",,,T,"Observed response misses this task: The canal followed one route, and the road took another. Accept a fitting coordinating conjunction with a comma between the two complete clauses."
 s03-A115a-why,Any sentence with a joining word needs a comma.,,,T,Observed response misses this task: But joins two complete clauses. Each could stand alone as a sentence.
@@ -811,8 +811,8 @@ s04-X121,She tears the envelope up.,,,AG,Use the matching repair in the unit err
 s04-X126,He says nothing about voting rights.,,,AG,Use the matching repair in the unit error register.
 s04-X128,His statement proves that all women could register.,,,C,Use the matching repair in the unit error register.
 s04-X128,The article says there were discriminatory laws.,,,M,Use the matching repair in the unit error register.
-s04-X132,Boring Maya wastes time on dates.,,,G,Use the matching repair in the unit error register.
-s04-X132,Maya proves when the undated note was written.,,,AG,Use the matching repair in the unit error register.
+s04-X132,Boring Maya wastes time on dates.,,,G,Remove the rating. Retain the problem and decision.
+s04-X132,Maya proves when the undated note was written.,,,AG,Check which papers have dates. Explain why the chairs alone cannot date the note.
 s04-X134,The theme is relatives.,,,E,Use the matching repair in the unit error register.
 s04-X136,The theme is reading.,,,E,Use the matching repair in the unit error register.
 s04-X136,Maya refuses help.,,,AG,Use the matching repair in the unit error register.
@@ -1384,7 +1384,7 @@ sC-A158-rfc,Keeps planning for planting without checking the printed letters.,,,
 s02-X77,At the choice I will write 'go the same way as last time.',,,AH,Add the context a new reader needs.
 s02-P77-spell1,audiencs,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P77-spell2,visitin,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-sC-X80-source,The verse is better because it is more fun.,,,,Add the title and the paragraph or stanza that holds your detail.
+sC-X80-source,I made it better.,,,,"Name what changed, why the detail matters and where to find it. Leave missing evidence open."
 sC-P80-story,The narrator writes a line.,,,,Find an action by Mina and connect waiting to giving the narrator time.
 s03-P81-spell1,structur,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P81-spell2,por,,,Y,Last letter omitted and uncertainty unchecked.
