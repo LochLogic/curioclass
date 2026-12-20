@@ -1,0 +1,47 @@
+item_id,shown,compute,value,error,note
+s01-X1a,All history because they are old.,,,A,Age replaces the question.
+s01-X1a,Only buried things can be studied.,,,I,Limits all evidence to excavated objects.
+s01-X1b,All fields only dig for objects.,,,I,Limits all evidence to excavated objects.
+s01-X2,Only history because canals are old.,,,A,Age replaces the question.
+s01-X3,The reader of the name alone has settled the date.,,,B,One finding replaces a joint test.
+s01-X4,An era always lasts 100 years.,,,J,Treats eras as fixed centuries.
+s01-X4,One millennium lasts about 100 years.,,,K,Confuses a hundred with a thousand.
+s01-X5a,1800 BCE comes first because it is smaller.,,,D,BCE direction reversed.
+s01-X5b,Nine jumps through year zero.,,,E,Extra interval at the boundary.
+s01-X6a,I put the second halfway to the first to keep equal gaps.,,,C,Equal event gaps replace proportional spacing.
+s01-X6b,Any gap stays the same length when enlarged.,,,C,Equal event gaps replace proportional spacing.
+s01-X7a,Less land ice must expose more shore.,,,F,Ignores water released from land ice.
+s01-X7b,Less ice guarantees more dry ground to walk across.,,,F,Ignores water released from land ice.
+s01-X8a,The notes prove every resident moved north.,,,G,Claims more than the trace supports.
+s01-X8b,Both must leave because the climate changed.,,,H,Assumes one necessary response.
+s01-X8b,We know exactly where everyone went.,,,G,Claims more than the trace supports.
+s01-X10,4 cm because there are two gaps.,,,C,Equal event gaps replace proportional spacing.
+s01-E1a,All history because it happened long ago.,,,A,Age replaces the question.
+s01-E1b,Only buried ancient objects count in any field.,,,I,Limits all evidence to excavated objects.
+s01-E2a,The seal alone proves the whole claim.,,,B,One finding replaces a joint test.
+s01-E2b,The record proves everyone was wealthy.,,,G,Claims more than the trace supports.
+s01-E3a,It is history because it happened long ago.,,,A,Age replaces the question.
+s01-E3b,The seal proves everyone agreed.,,,G,Claims more than the trace supports.
+s01-E4a,Space the three finds equally.,,,C,Equal event gaps replace proportional spacing.
+s01-E4b,The town because larger BCE dates are later.,,,D,BCE direction reversed.
+s01-E4c,An era is always a century.,,,J,Treats eras as fixed centuries.
+s01-E4d,100 millennia because each lasts 100 years.,,,K,Confuses a hundred with a thousand.
+s01-E4e,Five jumps including a year zero.,,,E,Extra interval at the boundary.
+s01-E5a,Use three equally spaced marks because there are three events.,,,C,Equal event gaps replace proportional spacing.
+s01-E5b,Warming always uncovers coastal land.,,,F,Ignores water released from land ice.
+s01-E5c,Everyone had to leave by one route.,,,H,Assumes one necessary response.
+s01-E5d,The core directly records how little rain fell everywhere.,,,G,Claims more than the trace supports.
+s01-P1-1,Every investigator asks how old the tablet is.,,,A,Age replaces five different inquiries.
+s01-P1-2,I can see what the writer wanted.,,,G,Intent is treated as directly visible.
+s01-P2-1,Dugga must have written it.,,,G,A name alone does not identify a writer.
+s01-P2-2,All five would have to dig in the square.,,,I,Restricts all fields to excavation.
+s01-P3-1,The exchange entry proves a river journey.,,,B,An exchange gives no route.
+s01-P4-1,Both spaces represent a century because both have ticks.,,,C,The enlarged tile has its own subdivisions.
+s01-P5-1,A thousand years is one century.,,,K,Confuses the two durations.
+s01-P5-2,The bar adds 50 years because a millennium is 100 years.,,,K,Uses a century as the base unit.
+s01-P6-1,"It touches six ticks, so it lasts six millennia.",,,x,Counts tick marks instead of spaces.
+s01-P7-1,739 BCE with an arrow to the left.,,,D,Larger BCE labels are farther before CE.
+s01-P7-2,Dry ground proves everyone traveled all the way south.,,,G,A local connection cannot establish a journey.
+s01-P8-1,The ocean drops as ice melts.,,,F,Reverses the water transfer.
+s01-P8-2,Every lake and plant changed on the same day.,,,G,Treats a regional pattern as an exact local date.
+s01-P10-1,I moved it to the middle because the spaces between events should match.,,,C,Treats each event as an equal duration.

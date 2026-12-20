@@ -8,3 +8,33 @@ from_day,to_day,what,where,minutes,error,note
 6,8,s01-E1; s01-E2; s01-X6,rehearse,3,,"Two 90-second exchanges in the same rehearsal, switching play and notice roles. All respond in parallel. Record only direct evidence. Leave unheard responses blank."
 7,8,s01-E1b,rehearse,1,,Same rehearsal. Finish with a covered retry for both play groups. All respond in parallel. Record only direct evidence. Leave unheard responses blank.
 7,8,s01-E3; s01-E4; s01-E5; s01-E6; s01-E7,revise,4,,Return pictured page privately. Dot revisions beside first circles before collecting. All respond in parallel. Record only direct evidence. Leave unheard responses blank.
+9,10,s02-X9,Warm-up,5,,Match Jo before and after the bird returns. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+10,11,s02-X10,Warm-up,5,,Replay the return against the same curtain. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+11,12,s02-X11a; s02-X11b,Warm-up,3,,Frame the clue and uncover the change. Continue for two minutes during On your own. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+11,12,s02-X11a; s02-X11b,On your own,2,,Complete the same bird replay with an independent clue and cause. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+12,13,s02-X12,Warm-up,5,,Replay the lid wish with still hands. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+13,14,s02-X13,Warm-up,5,,Mirror both steps on the lid scene and reverse roles. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+14,15,s02-X14a; s02-X14b,Warm-up,5,,Right the tipped cup after pausing. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+15,16,s02-X15a; s02-X15b,Warm-up,5,,Play the book game through both tidy steps. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+16,17,s02-X16a; s02-X16b,Warm-up,5,,Choose a picture job and turn the last piece. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+17,18,s02-X17a; s02-X17b; s02-X17c; s02-X17d,Partners,5,,"Use five free working minutes across the last minute of On your own and first five of Partners. Skip the watched minute. Retry start, finish, choice and clearing a spare mat. Return privately to all. Scan simultaneous retries. Leave unheard steps blank."
+18,20,s02-X18,return,1,,Use live sign ticks. Retry in Work with the leaf tray. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+18,20,s02-E1,return,1,,Give watched cues only after all groups finish. Use fan repair. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
+19,20,s02-E1b; s02-E2a; s02-E2b; s02-E3a; s02-E3b; s02-E5a; s02-E5b; s02-E4; s02-E6; s02-E7; s02-E8; s02-E9,return,2,,"Return remaining watched cues and page. Match to fan, ticket, leaf or music. All returns share five minutes in Groups response then one minute for revisions. Return privately to all. Scan simultaneous retries. Leave unheard steps blank."
+21,22,sC-E211; sC-E212; sC-E213,return,3,,Privately return the helper page and spoken step cues. Dot the revision and replay both turns in pairs. Keep the original marks for grouping.
+23,24,s03-X23a; s03-X23b; s03-X23c,own,5,,"Scan private replays before grouping. Contrast apron and fold, study and patch, repair and wait. Give everyone a retry. Leave unheard steps blank."
+24,25,s03-P24a; s03-P24b; s03-X24a; s03-X24b,own,5,,Return slips face down during warm-up. Retry sign and two covered signals. Give everyone a retry. Leave unheard steps blank.
+25,26,s03-X25a; s03-X25b; s03-X25c,own,5,,"Return marks privately and replay sign, then start a replacement. Give everyone a retry. Leave unheard steps blank."
+26,27,s03-X26a; s03-X26b; s03-X26c,own,5,,"Retry action, helper and spacing. Hide cue before solo tries. Give everyone a retry. Leave unheard steps blank."
+27,28,s03-X27a; s03-X27b,own,4,,One minute of setup in Together precedes four minutes on the path. Scan everyone before giving feedback. Give everyone a retry. Leave unheard steps blank.
+28,30,s03-E1a; s03-E1b,return,1,,Return watched cues after all checks. Rehearse with folding screen. Give everyone a retry. Leave unheard steps blank.
+28,30,s03-X28a; s03-X28b,return,1,,Revisit private spiral marks with the folding screen. Give everyone a retry. Leave unheard steps blank.
+29,30,s03-E1c; s03-E1d; s03-E2; s03-E3; s03-E4a; s03-E4b; s03-E5a; s03-E5b; s03-E6a; s03-E6b,return,2,,Return check and remaining watched cues privately. Include process needs. Practice in parallel and revise. Give everyone a retry. Leave unheard steps blank.
+31,32,s04-X31,own,5,,Mask the parade and try another clue. Give everyone a retry. Leave unseen turns blank.
+32,33,s04-X32a; s04-X32b,own,5,,Follow each swing reach alone. Give everyone a retry. Leave unseen turns blank.
+33,34,s04-X33,own,5,,Finish any outstanding silent turns before feedback. Retry on the thumb. Give everyone a retry. Leave unseen turns blank.
+34,35,s04-X34,own,5,,Return bubbles and retry thanks with the book helper. Give everyone a retry. Leave unseen turns blank.
+35,38,s04-X35,repair,1,,Return the question privately. Ask the new player at music time. Give everyone a retry. Leave unseen turns blank.
+36,38,s04-X36 s04-P36-X2 s04-P36-X3 s04-E4a,repair,3,,Return individual messages and witnessed moves. Retry with drums and the puppet show. Give everyone a retry. Leave unseen turns blank.
+37,38,s04-E4b s04-E5a s04-E5b s04-E6a s04-E6b s04-E7 s04-E8 s04-E9 s04-E10,repair,4,,Return the page and remaining puppet cues. Give each group its routed contrast. Give everyone a retry. Leave unseen turns blank.
+38,40,s04-X38a s04-X38b s04-X38c s04-X38d s04-X38e s04-X38f s04-X38g,Warm-up: E39 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
