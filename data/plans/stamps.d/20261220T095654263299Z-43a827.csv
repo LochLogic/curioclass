@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:physics:10,docs/courses/physics/s10.md,a25cde323216db98,2026-12-20,docs/reviews/physics/stamp-read-unit_physics_10-claude.md,Claude (Opus reader),pass,delta,,"ss:physics=docs/courses/physics/scope-and-sequence.md@2902205a7994e2e3; data/plans/physics/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@0bf8ffc05d8191b2",,
