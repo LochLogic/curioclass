@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fresh source strip, day 103
 
-Read aloud by the teacher, then handed to each pair.
+Read aloud by the teacher, then handed to each child.
 
 Question: Where does the dust stick on the hummingbird?
 
