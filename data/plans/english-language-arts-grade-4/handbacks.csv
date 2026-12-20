@@ -404,11 +404,11 @@ from_day,to_day,what,where,minutes,error,note
 142,144,s04-E1 secondary feedback,repair,2,,Use the remaining priority only when the day 143 response called for it.
 143,144,s04-X143 s04-R143-question,repair,3,,"Return both marks together. On a different source, repair one note-to-source link or source-answerable question per child."
 144,145,s04-X144,repair,4,,Return this marked response privately. Use an unrelated pair to connect two details without claiming an unobserved result.
-144,145,unsupported-claim practice,repair,1,,Return the isolated judgment with a source limit marked.
+144,145,s04-P144-claim1,repair,1,,Return the isolated judgment with a source limit marked.
 145,147,s04-X145,repair,2,,Return after F1. Give one next move about listener background or a claim’s reach.
 145,147,s04-R145-register,repair,1,,Return the six observed records privately. Mark the wording used and the next listener move.
 145,147,s04-R145-register makeup turns,discussion,20,,Hear the remaining 24 children in 18 speaking minutes and two handover minutes using the same released instructional paragraph.
-145,147,inference and audience practice,repair,1,,Return each isolated judgment with one different-case repair priority.
+145,147,s04-P145-credit1 s04-P145-name2,repair,1,,Return each isolated judgment with one different-case repair priority.
 146,147,s04-F1-aspects s04-F1-notes s04-F1-integrate s04-F1-support s04-F1-outreach s04-F1-sources,repair,4,,Return notes and explanation. Repair one source or aspect criterion with a different case. Return the aspect and notes pairs together with their original work.
 146,148,s04-F1 secondary feedback,repair,2,,"Use only an unresolved priority remaining after day 147, with a fresh fragment."
 147,148,s04-R145-register completed observations,repair,1,,Return the 24 completed individual marks from day 147 privately alongside other feedback.
