@@ -950,3 +950,98 @@ s04-W73a,11,11,11,x,One short. Check the steps before assigning a cause.
 s04-W73b,16,16,16,x,One short. Check the steps before assigning a cause.
 s04-P73-plus,44,44,44,G,Adds one unit for ten.
 s04-P73-minus,63,63,63,G,Takes two ones for two tens.
+s05-W74a,58,58,58,x,One short. Check the steps.
+s05-W74b,32,32,32,x,One too many. Check the removal.
+s05-P74-hook,19,19,19,A,Counts each strip as one.
+s05-P74-tray,Nine loose.,,,x,Check which squares were enclosed.
+s05-P74-twod,6 and 3,,,B,Treats tens as ones.
+s05-P74-torn,79 and 80,,,x,Repeats the last given count.
+s05-P74-sign,<,,,F,Reverses the sign after naming the larger quantity.
+s05-P74-more,47,47,47,x,Adds one.
+s05-P74-less,45,45,45,x,Removes one.
+s05-P74-span,40,40,40,M,Counts the start as a space.
+s05-P74-label,10,10,10,A,Counts strips without units.
+s05-P74-match,Only the grid and loose squares.,,,A,Counts strips as single ones.
+s05-P74-same,Only ten ones remain.,,,A,Loses the strip unit.
+s05-W75a,19,19,19,x,One short. Check the steps.
+s05-W75b,14,14,14,x,One too many. Check the removal.
+s05-P75-tens,4,4,4,B,Counts the grids without renaming.
+s05-P75-row,40 for four grids.,,,C,Omits one empty place.
+s05-P75-retry,15,15,15,A,Counts strips as single ones.
+s05-P75-build,Two strips and eight strips.,,,B,Uses tens for hundreds.
+s05-W76b,32,32,32,x,One too many. Check the removal.
+s05-W76a,58,58,58,x,One short. Check the steps.
+s05-P76-cols,"2, 3, 5",,,B,Uses face values throughout.
+s05-P76-b,7,7,7,B,Treats tens as ones.
+s05-P76-c,27,27,27,C,Drops the empty tens position.
+s05-P76-tray,Five left loose.,,,x,Check the size of the group.
+s05-P76-twod,5 and 7,,,B,Counts five tens as five ones.
+s05-P76-torn,113 and 114,,,x,Repeats a shown label.
+s05-P76-sign,<,,,F,Reverses the sign after naming the larger amount.
+s05-P76-more,53,53,53,x,Adds a single one.
+s05-P76-less,51,51,51,x,Removes a single one.
+s05-P76-span,33,33,33,M,Counts the starting mark as a step.
+s05-P76-second,"3, 7, 1",,,B,Uses face values alone.
+s05-P76-why,We lost ten ones.,,,A,Counts each strip as one.
+s05-W77b,14,14,14,x,One too many. Check the removal.
+s05-W77a,19,19,19,x,One short. Check the steps.
+s05-P77-empty,No place is needed.,,,C,Skips the empty place.
+s05-P77-retry,5,5,5,B,Treats tens as ones.
+s05-P77-one,56,56,56,C,Drops the zero tens.
+s05-P77-two,56,56,56,C,Drops the zero ones.
+s05-P77-six,Six ones on both.,,,B,Ignores the tens position.
+s05-W78a,58,58,58,x,One short. Check the steps.
+s05-W78b,32,32,32,x,One too many. Check the removal.
+s05-P78-lift,3 + 7 + 1,,,D,Adds the face values.
+s05-P78-z,69,69,69,C,Leaves out the zero tens.
+s05-P78-b,7,7,7,B,Counts ones instead of tens.
+s05-P78-back,11,11,11,D,Adds the face values.
+s05-P78-new,2 + 3 + 5,,,D,Adds the face values.
+s05-P78-again,10,10,10,D,Adds the face values.
+s05-W79a,19,19,19,x,One short. Check the steps.
+s05-W79b,14,14,14,x,One too many. Check the removal.
+s05-P79-end,10,10,10,B,Counts the grids as ones.
+s05-P79-layers,6 + 2 + 1,,,D,Adds face values.
+s05-P79-d,7 + 4 + 3,,,D,Drops the place values.
+s05-P79-back,11,11,11,D,Adds the face values.
+s05-P79-name,Seventy-five for the second.,,,C,Removes the empty tens place.
+s05-P79-sum,6 + 2 + 1,,,D,Loses the unit of each addend.
+s05-P79-clue,20,20,20,B,Writes the value instead of the single digit.
+s05-W80b,32,32,32,x,One too many. Check the removal.
+s05-W80a,58,58,58,x,One short. Check the steps.
+s05-P80-hidden,9,9,9,x,Uses the previous clue.
+s05-P80-column,Ones,,,B,Treats eight tens as ones.
+s05-P80-value,8,8,8,B,Gives the digit alone.
+s05-P80-zero,53,53,53,C,Drops the empty tens.
+s05-P80-sum,7 + 5 + 3,,,D,Uses the three face values.
+s05-P80-add,45,45,45,K,Omits the exchanged ten.
+s05-P80-sub,53,53,53,L,Subtracts five from eight in the ones place.
+s05-W81b,14,14,14,x,One too many. Check the removal.
+s05-W81a,19,19,19,x,One short. Check the steps.
+s05-P81-step,1,1,1,x,Assumes every space on every scale is one.
+s05-P81-points,"240, 250, 260",,,M,Counts the first mark as a space.
+s05-P81-span,4,4,4,M,Counts both endpoints.
+s05-P81-c,93,93,93,C,Drops the tens place.
+s05-P81-b,8,8,8,B,Ignores its position.
+s05-P81-k,63,63,63,K,Loses the exchanged ten.
+s05-P81-l,43,43,43,L,Subtracts smaller ones from larger ones.
+s05-P81-plus,58,58,58,M,Counts the starting point.
+s05-P81-minus,Right from 74.,,,N,Adds the removal.
+s05-P81-gap,32,32,32,M,Counts both ticks.
+s05-W82a,58,58,58,x,One short. Check the steps.
+s05-W82b,32,32,32,x,One too many. Check the removal.
+s05-P82-why,The new label is 4100.,,,I,Appends a hundred after four.
+s05-P82-ten,1,1,1,J,Counts one arc as one unit.
+s05-P82-spaces,4,4,4,M,Counts both endpoints.
+s05-P82-remove,90,90,90,N,Adds the amount to be taken away.
+s05-P82-five,1,1,1,J,Uses a step of one.
+s05-P82-tens,1,1,1,J,Treats a jump as a single unit.
+s05-P82-hundreds,1,1,1,J,Counts by ones.
+s05-W83a,19,19,19,x,One short. Check the steps.
+s05-W83b,14,14,14,x,One too many. Check the removal.
+s05-P83-short,724,724,724,E,Compares tens before hundreds.
+s05-P83-right,681,681,681,E,Decides by tens alone.
+s05-P83-j,264 and 265,,,J,Uses ones.
+s05-P83-i,5100,5100,5100,I,Fails to rename the completed hundred.
+s05-P83-why,681 is greater because eight tens beat two.,,,E,Compares tens first.
+s05-P83-near,724 because it has fewer tens.,,,E,Ignores unequal hundreds.
