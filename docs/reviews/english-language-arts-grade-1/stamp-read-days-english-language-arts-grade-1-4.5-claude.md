@@ -1,32 +1,32 @@
-STATUS: FAIL
+STATUS: PASS
 Line: days english-language-arts-grade-1 141-144
 
-Read cold: d141 to d144 in full against the plan block, the days.csv rows and items.csv. Every part in the four days matches the plan word for word, the part minutes add to 120 (60 + 60), and each day has Warm-up, a Show line with a teacher check (cards and boards), On your own at or above its floor (16, 16, 19, 19 topic minutes and 30 foundations minutes), an Exit ticket every child answers alone (13, 13, 10, 13 minutes: 4 minutes shown, then 30 children at 18, 18, 12, 18 seconds in the private round, which is 9, 9, 6, 9 minutes) and a Tomorrow that matches the hand-back rows. The decodable reader uses only mapped words on each day. I fixed the day-level faults in my files (materials lists that left out the exit pages, a stray word card, the strip sort on 142, the shared-drawing tool, the 141 Warm-up load). Three FIRMs remain that I cannot fix in my files: the exits X141c, X142c and X143c are asked on a page the same day's lesson has just read, which DEFAULTS and the engine forbid.
+Read cold: the section plan docs/courses/english-language-arts-grade-1/u04-5.md, all pieces in u04-5/ (opener, task card, fact strips, point card and practice strips, word cards, organizer, Both/But sheet, exit cards, cycle 23 sample), days 141-144 in full, days.csv rows, items.csv rows for the 16 exits, s04.md lines for 4.5, DEFAULTS.md, ENGINES.md, and the texts g1-u4-03, g1-u4-06 and g1-u4-cr23 where the days use them. Under Lemay's ruling (2026-12-19) the same-day exit uses (X141c, X142c, X143c) are not counted. The four days run their engines in substance, part minutes add to 60 + 60, exits and keys match items.csv, texts support every fact and key, and the reader pages fit the words mapped by each day. The mechanical checks were clean, so I made no edits. Verdict: no FIRM.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| d141.md exit / items.csv s04-X141c | FIRM | engine (I4) | Exit asks about page 2 of Windows Birds Can See, which the day reads whole in Teach and uses for strip 2. DEFAULTS: exit is a reserved or unread part, never the worked passage. Not fixable here: the unit plan reads the article whole on 141. | Data: replace the item (see "Data fixes"). |
-| d142.md exit / items.csv s04-X142c | FIRM | engine (I4) | Exit asks "What do the dots tell the bird?" on page 3 of the window page, reread on 142 and the answer is printed on strip 3 of 141 and the 142 sort. | Data: replace the item. |
-| d143.md exit / items.csv s04-X143c | FIRM | engine (I4) | Exit asks one way to put marks on a window from Marks Outside page 2; the day reads Marks Outside whole in Together and checks "spacing". | Data: replace the item. |
-| d142.md On your own (and plan) | FIRM | other | "Sort both reasons" against a four-strip set with three reasons. | Fixed: "Sort the four strips under the point card: keep the three that tell why and set aside the curtains strip." |
-| d142.md, d144.md materials | FIRM | other | The exits read Marks Outside page 3 (142) and Nests Need Space page 3 plus Windows Birds Can See page 3 (144), but the materials and print lists did not name them; 144 also listed an unused word card "cool". | Fixed: pages added to materials and print; "cool" removed. |
-| d141 to d144 | FIRM | other | Each day's On your own sends five children to practice on the "shared drawing" while the plan said "Tools: None" and the materials had no device. | Fixed: materials name the device (or paper); plan Carried line names the tool. |
-| d141.md Warm-up | SOFT | timing | Return of tickets, repair of B, kindergarten plan review, chairs case, recall sheet and the portrait introduction in 5 minutes. | Fixed: introduction moved into Teach (6 minutes), which already reads the task card. |
-| d141.md On your own (16 min); d142 (16); d143 (19); d144 (19) | SOFT | one-adult | The teacher also gives five children one minute each at the shared drawing (5 minutes), meets the flagged group and is to "check each child's own attempt". 30 checks in the rest of the time is about 10 to 15 seconds each on 141 and 142. | Check by walk-by scan of the plan or notes; keep the label practice to the five named children. Not changed. |
-| d143.md exit; items X143a, X143b | SOFT | engine | Both items are answered by "the first note"; a child can pass the second by repeating a pointed choice. | Data: make 143b's wrong pair differ in position or key. |
-| d141 to d144 spelling exits | SOFT | engine | Each spelling word (deep, sunny, treetop, windy) is a chain or dictation word taught the same day. This is the foundations exit as designed. | None. |
-| d144.md On your own sample | SOFT | timing | 20 seconds per child for read-a-card, dictate, write "bunny" and mark both is tight for a child still writing; the unit plan uses the same 20 seconds for the 139 sample. | Mark after the move to the next desk if a child is still writing. Not changed. |
+| d141 Warm-up (5 min) | SOFT | timing | Returns tickets, repairs B, reviews the kindergarten plan and recalls topic/facts/closing in 5 min; crowded though each step is short. | Drop "Review the drawn plan from kindergarten" or move it to Teach. |
+| d141 On your own / fact-strips-day141.md | SOFT | other | Strips are text only; a child who cannot yet read them alone matches facts to pictures from memory of the read-aloud. | Add a small picture to each strip (glass with trees, many birds, dotted glass). |
+| d142 On your own / practice-strips-day142.md | SOFT | other | Four text-only strips to sort alone; same reading load. Also the piece says "two are practice strips", yet one practice strip is a kept reason; the day says keep three, set aside curtains (consistent in substance). | Add a picture to each strip; reword the piece line to "one is set aside". |
+| d144 On your own (sample) | SOFT | timing | 30 x 20 s = 600 s = exactly 10 min with no slack for show, remove card, dictate bunny, tick and move. | Allow the sample to spill into the 10-min Rotation, or take it in 25 s turns across 143-144 only if the plan allows. |
+| d144 Together frame | SOFT | other | Practice frame "Only ___ gives ___" is close to exit X144bv2's shape. | Vary the practice frame (e.g. "The box page tells ___; the window page tells ___"). |
 
-Counts: 6 FIRM found (3 fixed in the fix list above are day-level; 3 remain, all in items.csv), 5 SOFT. Per day: 141: 1 FIRM unfixed (X141c), 1 FIRM fixed, 3 SOFT; 142: 1 FIRM unfixed (X142c), 2 FIRM fixed, 2 SOFT; 143: 1 FIRM unfixed (X143c), 1 FIRM fixed, 2 SOFT; 144: 0 unfixed, 2 FIRM fixed, 2 SOFT. All four days carry the shared-drawing FIRM, fixed.
+Counts: 0 FIRM, 5 SOFT (141: 2 [incl. warm-up], 142: 1, 143: 0, 144: 2). Section total 5 SOFT, within the 6 cap.
+
+Per-day arithmetic checked:
+- 141, 142, 144: exit 13 min = 4 (read, simultaneous, collect) + 30 x 18 s = 9 min. 143: 10 = 4 + 30 x 12 s = 6. Topic 60 and Foundations 60 on each day (141: 5+6+14+16+6+13; 5+10+10+30+5; 143: 5+6+14+19+6+10; 5+10+10+20+10+5; 144: 5+8+9+19+6+13; same Foundations).
+- On your own floors met: topic 16 (floor 9) on 141/142; 19 (floor 18) on 143/144; Foundations 20 (floor 18).
+- Chains: 141 10 words x 20 s = 3.3 min in 4; 142 6 x 20 s = 2 min in 3; 144 6 x 30 s = 3 min.
+- Rotation 30 min = three 10-min groups; one adult meets one group at a time, others have named solo work.
+- 144 sample: 30 x 20 s = 10 min, inside the 20-min part with the 10-min small group.
+
 Items whose printed task or key changed: none
-Data fixes for the lead (items.csv; each needs a new key, wrongs row and text_ref):
-- s04-X141c: use an unworked page, e.g. "Show page 2 of Nests Need Space, the picture of the tree with the round hole. Say: What is a cavity?" Key: a hollow space, like a hole in a tree. Wrongs: a branch nest (AA) | a feeder (AA). text_ref: Nests Need Space page 2 (read 131 and 135, not worked on 141). Keep RI.1.10.
-- s04-X142c: e.g. "Show page 4 of Nests Need Space. Say: What does a child do if a nest is a problem?" Key: tells an adult. Wrongs: takes the nest down (AA) | nothing (AA). text_ref: Nests Need Space page 4. Keep RI.1.10.
-- s04-X143c: e.g. "Show page 1 of Nests Need Space. Say one thing a nest is for." Key: it holds eggs, or it is a home for young birds. Wrongs: a place for seed (W). text_ref: Nests Need Space page 1 (read 131, not worked on 143, W.1.8: names the page). Or hold Marks Outside page 3 for 143 and use another page for X142av2 and X142bv2.
-- Then update handbacks if X142c becomes a hand-back.
-For the layer above: s04.md lines 171 and 258 disagree on whether the drawing tool is introduced on 141 or is "152 to 154, publication only". The days follow line 171.
-Checked / not checked: part minutes and arithmetic for every part; all Show lines and their teacher moves; hand-offs both ways; safety (no real glass, no child cleans a feeder, no yard or feeder needed); reader words against mapped words; held sample words not used on 141 to 143; exit cards against items.csv and wrongs.csv. Not checked: every phonics chain word's spelling pattern against earlier units beyond day 140; art.
-The read found 6 FIRM. Fixed and re-checked: (1) 142 strip sort wording in plan and d142; (2) materials and print lines of d142 and d144 name the exit pages, "cool" removed; (3) materials of all four days name the shared drawing device; (4) 141 Warm-up lightened by moving the portrait introduction to Teach (SOFT, same edit). Three FIRMs (X141c, X142c, X143c) remain in items.csv.
-Checks after fixes: clean (daycheck 0 FAIL lines; no dayshape line for these days)
+Data fixes for the lead: none
+For the layer above: none
+Checked / not checked:
+- Checked: all four days against plan blocks, days.csv rows, items.csv stems and keys, card file, texts, reader (A Little Seed) page/word fit, hand-offs (141 to 145 text list, 143 to 144 box account), safety (no real glass, no feeder cleaning, no yard needed), error letters per plan table.
+- Not checked: art; every item key solved (none looked wrong); earlier-day references (days 44, 106, 126, 140) beyond days.csv kind and goal.
+The read found 0 FIRM. Fixed and re-checked: none
+Checks after fixes: clean (daycheck u04-5: 0 FAIL; unitplan check: PASS u04-5; dayshape triage: no lines naming these days)
 
 <!-- read-hashes {"day:english-language-arts-grade-1:141": {"courses/english-language-arts-grade-1/u04-5/d141.md": "3be65640557b27e0"}, "day:english-language-arts-grade-1:142": {"courses/english-language-arts-grade-1/u04-5/d142.md": "bbb4ce717e04144b"}, "day:english-language-arts-grade-1:143": {"courses/english-language-arts-grade-1/u04-5/d143.md": "0138062f5fc7a287"}, "day:english-language-arts-grade-1:144": {"courses/english-language-arts-grade-1/u04-5/d144.md": "ed6c5b88546077a9"}} -->

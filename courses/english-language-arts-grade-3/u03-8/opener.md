@@ -21,6 +21,8 @@ In Unit, scan every response before release. Use one brief warm-up repair or mee
 
 On days 107 to 112 record five different readers a day for three minutes each on one recorder during practice. Each reads Pond Voices twice. Choose readers outside the teacher group. Without recording, listen during the last five individual reading minutes and ten revision minutes on 107 or during 15 solo Unit minutes on 108 to 112. Reserve those minutes for listening. Write one cue per child that evening. Keep the retry note from the next partner turn, all by 116.
 
+The scene is scene 1 of the class script rewritten as prose with one action changed (the unit text calls it the original second scene). The plan card holds the situation, the events in order, the response and the closure. Day 113 is the audit: it scores each child's own earlier drafts and notes, not a new scene, once on the 2, 1, 0 scale (2 meets, 1 partly, 0 not yet). G110 (made on 110) and G112 (made on 112, for 3.9) are separate records. On 111 evening write a note on every draft and every G110 sheet (about 30 reads); return them on 112.
+
 ## The ideas, at an adult's level
 
 - **A script is for a performer.** A bracketed direction is not spoken; the voice or the body does it.

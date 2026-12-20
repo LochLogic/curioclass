@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Children read a model reading contract, then write their own: a topic sentence, two grouped explanations with facts, a closing sentence and a question. They choose a strategy for their own reading, practice a passage from one of the three stories, and record it on days 34 and 35. They learn the -ed and -ing endings with silent e and with doubled letters, and the day 30 word record is completed here.
+Children read a model reading contract, then write their own: a topic sentence, two grouped explanations with facts, a closing sentence and a question. They choose a strategy for their own reading, practice a passage from one of the three stories, and record it on days 31 to 34, six children a day. Day 35 scores the recordings. They learn the -ed and -ing endings with silent e and with doubled letters, and the day 30 word record is completed here.
 
 ## How the days run
 
@@ -21,6 +21,7 @@ Use the plain weekly passage for pairs and the marked copy for the model. Each p
 
 ## The ideas, at an adult's level
 
+- **A contract is not a report.** A report tells what happened. A contract explains one strategy so another reader can use it.
 - **A strategy is a plan that helps.** A contract names it, explains it and says when it will be used.
 - **A reason needs two details.** The details alone are a list; the reason joins them.
 - **A younger reader needs a meaning.** The first time a word may be new, say what it means.
@@ -34,9 +35,13 @@ Use the plain weekly passage for pairs and the marked copy for the model. Each p
 - **AC, P:** a word part read the wrong way, a word guessed.
 - **O, X:** a suffix without its spelling change, reading that races past the end marks.
 
+## Marking key for the model, Taking Small Steps
+
+1. Topic: the first sentence. 2. Definition: the second and third sentences. 3. Detail: Lia and the boards. 4. Link: Also. 5. Detail: Sam and the walls. 6. Conclusion: the two sentences that begin Both children and When a book. 7. Question: the last line. Children mark the printed model; this key stays with the teacher.
+
 ## Marking
 
-Same scale: shown, shown with help, not yet seen. Reading records are filed on the check sheet for days 35 and 36. Scores come only from the records, never from an exit.
+Same scale: shown, shown with help, not yet seen. Reading records are filed on the check sheet for days 35 and 36. A recording note names one move the child made and one next try, for example: "You paused at each full stop. Next, reread the long sentence more slowly." Scores come only from the records, never from an exit.
 
 ## Exit records
 

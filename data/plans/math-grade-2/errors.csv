@@ -112,3 +112,22 @@ stretch,letter,error,shows,source,example,day,if_many
 9,M,Start an added jump at zero instead of the given start.,An absolute length replaces the change from the starting point.,From memory (unit plan field 6),"A step from 62 to 83 begins at 62, not 0.",157,158 Practice: mark the known start before drawing the change.
 9,N,Read a minus sign as plus.,Adds the amount that is being taken away.,From memory (unit plan field 6),8 − 2 is 6; adding gives 10.,148,149 Arithmetic practice: name the sign and link it to the removal picture.
 9,O,Put the unknown in a different position from the equation’s square.,The story asks for another quantity.,From memory (unit plan field 6),"82 − □ = 49 asks how many moved, not how many stayed.",158,160 Response round 2: say what the square stands for and ask about that quantity.
+C,K,Omits the exchanged ten in addition.,A group of ten ones is lost.,Unit 5 error K,38 + 17 becomes 45.,90,Trade ten ones and keep the new ten.
+C,L,Subtracts the smaller ones digit from the larger one.,Digit order replaces subtraction from the starting quantity.,Unit 5 error L,85 minus 38 becomes 53.,90,Open one ten before taking the ones.
+C,O,Uses the wrong operation on the givens in a one-step story.,Misses the relationship between the unknown and known amounts.,Unit 2 error D,Removing 12 from 35 gives 47.,90,"Label the start, change and result."
+C,P,Chooses an operation from more or fewer in opposite-language comparisons.,Uses a keyword in place of the relationship.,Unit 2 error E,"The longer row has 35, twelve more. The shorter is labeled 47.",90,Align the two tapes. Mark the gap before choosing the operation.
+C,Q,Stops after the first action.,Takes the intermediate result for the requested quantity.,Unit 2 error F,"After 35 + 12, the child ignores a loss of 9.",90,Trace both events on a tape.
+C,R,Leaves out an addend in a four-addend total.,Loses one quantity while grouping.,Unit 2 error G,"In 18 + 12 + 24 + 21, omit 21.",90,Cross off each group once as it is used.
+C,S,Gives a result or procedure without explaining equal value.,Names a step without a reason.,Unit 2 error H,"To explain 38 + 17, only says to carry.",90,Match every written change to an equal group.
+C,T,Accepts parts whose sum differs from the whole.,Changes the total when splitting or rejoining.,Unit 2 error I,Splits 35 into 12 and 22.,90,Rejoin the parts and compare with the whole.
+C,A,Counts ten ten-strips as ten ones.,Counts pieces without their unit.,Unit 5 error A,Ten rods of ten are labeled ten ones.,91,Cover each rod with ten ones.
+C,B,Gives a digit its face value in ones.,Place does not set value yet.,Unit 5 error B,The hundreds in 371 are worth three ones.,91,Match a place to its unit.
+C,C,Drops a zero placeholder.,Empty places are not preserved.,Unit 5 error C,Write 56 for five hundred six.,91,Keep the empty column visible.
+C,D,Uses digit face values as expanded addends.,Expanded form is not yet a sum of place values.,Unit 5 error D,852 is expanded as 8 + 5 + 2.,91,Lift each place card to see its full value.
+C,E,Compares a lower place before unequal hundreds.,The deciding unit is missed.,Unit 5 error E,Compare 491 and 508 by tens first.,91,Cover smaller places to start.
+C,F,Reverses a sign after identifying the greater quantity.,Sign direction is insecure.,Unit 5 error F,"Read 508 as greater, then write 508 < 491.",91,Open the sign toward the greater amount.
+C,G,Cycles the tens digit at a crossing without changing hundreds.,Ten tens are not exchanged at the boundary.,Unit 5 error G,397 plus ten becomes 307.,91,Exchange ten strips for a hundred.
+C,H,Changes ones by one for a change of one hundred.,The change unit is lost.,Unit 5 error H,458 plus a hundred becomes 459.,91,Change a whole hundred grid.
+C,M,Counts marks as unit lengths.,Endpoints replace spaces as units.,Unit 5 error M,Counts the starting mark as a whole unit.,91,Cover one space at a time.
+C,U,Starts at 1 and reports the end reading.,Treats the first numeral as the start.,Unit 3 error B,Reads the end mark despite starting at one.,92,Align the end of the strip with zero.
+C,V,Treats an inch and a centimeter as equal.,Uses an unrelated unit benchmark.,Unit 3 error I,Uses a centimeter piece for inches.,92,Match the named unit to the correct edge.

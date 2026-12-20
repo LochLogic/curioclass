@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:social-studies-grade-2,docs/courses/social-studies-grade-2/frame.md,6b3ef1c023b8e6d0,2026-12-19,docs/reviews/social-studies-grade-2/stamp-read-delta-frame-social-studies-grade-2-claude.md,Claude (Opus re-check reader),pass,,,prog:social-studies:2=data/progressions/social-studies.csv#2@c3c6a08e4d148457,,

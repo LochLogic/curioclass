@@ -7,7 +7,7 @@ credit: ours
 ---
 # Cause cards
 
-Cut apart and arrange. Add a reason to each arrow.
+Arrange the cards. Add a reason to each arrow.
 
 Some colonists protested the taxes.
 

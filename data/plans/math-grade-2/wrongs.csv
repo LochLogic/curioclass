@@ -953,13 +953,13 @@ s04-P73-minus,63,63,63,G,Takes two ones for two tens.
 s05-W74a,58,58,58,x,One short. Check the steps.
 s05-W74b,32,32,32,x,One too many. Check the removal.
 s05-P74-hook,19,19,19,A,Counts each strip as one.
-s05-P74-tray,Nine loose.,,,x,Check which squares were enclosed.
+s05-P74-tray,Seven loose.,,,x,Check which squares were enclosed.
 s05-P74-twod,6 and 3,,,B,Treats tens as ones.
-s05-P74-torn,79 and 80,,,x,Repeats the last given count.
+s05-P74-torn,109 and 110,,,x,Repeats the last given count.
 s05-P74-sign,<,,,F,Reverses the sign after naming the larger quantity.
 s05-P74-more,47,47,47,x,Adds one.
 s05-P74-less,45,45,45,x,Removes one.
-s05-P74-span,40,40,40,M,Counts the start as a space.
+s05-P74-span,8,8,8,M,Counts the start as a space.
 s05-P74-label,10,10,10,A,Counts strips without units.
 s05-P74-match,Only the grid and loose squares.,,,A,Counts strips as single ones.
 s05-P74-same,Only ten ones remain.,,,A,Loses the strip unit.
@@ -1102,3 +1102,342 @@ s05-P88-pile,17,17,17,A,Counts fifteen groups of ten as individual pieces.
 s05-P88-why,Count each strip as one scrap.,,,A,Substitutes pieces for groups.
 s05-W89a,19,19,19,x,One short. Check the steps.
 s05-W89b,14,14,14,x,One too many. Check the removal.
+sC-90Fa,4,4+1-1,4,x,One short. Record the actual strategy.
+sC-90Fb,12,16-5+1,12,x,One too many. Listen for counting the start.
+sC-90S1,19,44-25,19,O,Combines the two givens with the wrong operation.
+sC-90S2,133,82+51,133,O,Combines the two givens with the wrong operation.
+sC-90S3,73,56+17,73,O,Combines the two givens with the wrong operation.
+sC-90S4,87,76+11,87,O,Combines the two givens with the wrong operation.
+sC-90S5,123,74+49,123,O,Combines the two givens with the wrong operation.
+sC-90S6,33,45-12,33,O,Combines the two givens with the wrong operation.
+sC-90S7,8,37-29,8,O,Combines the two givens with the wrong operation.
+sC-90S8,139,88+51,139,O,Combines the two givens with the wrong operation.
+sC-90S9,32 and 36,,,T,The two groups total only 68.
+sC-90S10,149,95+54,149,O,Combines the two givens with the wrong operation.
+sC-90S11,81,68+13,81,O,Combines the two givens with the wrong operation.
+sC-90S12,27,56-29,27,O,Combines the two givens with the wrong operation.
+sC-90S13,102,78+24,102,O,Combines the two givens with the wrong operation.
+sC-90S14,27,53-26,27,P,Uses the cue word alone.
+sC-90S15,129,98+31,129,P,Uses the cue word alone.
+sC-90T,66,39+27,66,Q,Stops at the first total.
+sC-90B1,84,64+21-1,84,x,Misses one.
+sC-90B2,66,60+9-3,66,L,Reverses the ones.
+sC-90B3,84,55+39-10,84,K,Loses the new ten.
+sC-90B4,53,89-37+1,53,x,Removes one too few.
+sC-90B5,78,36+14+28,78,R,Leaves out the last group.
+sC-90Wa,I carried.,,,S,Names a step without showing equal value.
+sC-90Ws,I borrowed.,,,S,Names a step without showing equal value.
+sC-91Fa,3,3+1-1,3,x,One short. Record the actual strategy.
+sC-91Fb,13,18-6+1,13,x,One too many. Listen for counting the start.
+sC-91M1,301,391-90,301,G,Wraps tens without exchanging a hundred.
+sC-91M2,798,708+90,798,G,Wraps tens without exchanging a hundred.
+sC-91M3,538,537+1,538,H,Changes a single one rather than a hundred.
+sC-91M4,772,773-1,772,H,Changes a single one rather than a hundred.
+sC-91H,10 ones,,,A,Use A only if the child counts ten single ones.
+sC-91W,400 as 4 ones,,,B,Treats the hundreds digit as ones.
+sC-91V,"6, 0, 5 ones",,,B,Reads digit faces as values.
+sC-91N1,89,,,C,Drops a place.
+sC-91N2,Forty-six,,,C,Drops the empty tens place.
+sC-91N3,8 + 6 + 3,,,D,Adds faces without units.
+sC-91N4,77,,,x,Omits the tens term.
+sC-91N5,100,,,C,Drops a zero.
+sC-91N6,One hundred,,,C,Reads the numeral without its last zero.
+sC-91N7,1 + 0 + 0 + 0,,,D,Uses the digit faces.
+sC-91CA,>,,,E,Chooses by tens despite unequal hundreds.
+sC-91RA,Tens first,,,E,Uses a lower place too early.
+sC-91CB,<,,,F,Reverses the sign after identifying the larger amount.
+sC-91RB,Hundreds only,,,x,Matching hundreds do not settle this pair.
+sC-91CC,>,,,x,Overlooks a tie.
+sC-91RC,Hundreds only,,,x,Matching hundreds do not settle this pair.
+sC-91CD,>,,,F,Reverses the sign after identifying the larger amount.
+sC-91RD,Hundreds only,,,x,Matching hundreds do not settle this pair.
+sC-91L,630 at the second space,,,M,Counts the starting tick as a step.
+sC-92Aa,78,49+39-10,78,K,Drops the new ten.
+sC-92Ab,74,70+5-1,74,L,Reverses ones.
+sC-92B,76,41+35,76,Q,Stops after joining.
+sC-92Ca,15 inches,,,V,Uses the wrong unit when the marks confirm an inch reference.
+sC-92Cb,17 cm,,,U,Starts at one and reads the far end.
+sC-92D,70,57+14-1,70,M,Counts the start as a space.
+sC-92Ea,7 + 8 + 3,,,D,Adds faces.
+sC-92Eb,646,647-1,646,H,Removes one instead of one hundred.
+sC-92Pa,41,40+6-5,41,L,Reverses ones.
+sC-92Pb,74,92-18,74,Q,Stops after one change.
+sC-92Pc,Uses a centimeter as an inch,,,V,Benchmarks with the wrong unit.
+sC-92Pd,10 inches,,,U,Reads from one through ten.
+sC-92Pe,40,98-59+1,40,M,Counts the start.
+sC-92Pf,3,3,3,B,Reads the face value.
+sC-92Pg,718,717+1,718,H,Changes the ones.
+sC-92X,696,606+90,696,G,Cycles tens without opening a hundred.
+s06-P93-a,19,19,19,x,Check the last step to twenty.
+s06-P93-b,14,14,14,x,Check that seven were removed.
+s06-P93-tri,Open figure.,,,x,Trace the missing boundary.
+s06-P93-four,Second divided rectangle.,,,x,Compare widths as well as the count.
+s06-P93-half,Both parts.,,,x,Distinguish one half from the whole.
+s06-P93-clock,4:00.,,,F,Check for a short hand treated as fixed.
+s06-P93-save,Trades now.,,,x,Distinguish a later trade from one now.
+s06-P93-one,110,110,110,x,Keep the ten when crossing to the next ten.
+s06-P93-five,26,26,26,N,Check the size of the step.
+s06-P93-ten,51,51,51,N,Check the size of the step.
+s06-P93-hundred,201,201,201,N,Check the size of the step.
+s06-P93-kite,Five after tilting.,,,A,Check whether the turn alone changed the count.
+s06-P93-groups,The two five-sided shapes need different names.,,,x,Check the inward corner.
+s06-P94-a,58,58,58,x,Check the ones total.
+s06-P94-b,32,32,32,x,Check the ones removed.
+s06-P94-turn,A different count after turning.,,,A,Check the same figure in both positions.
+s06-P94-dots,Three dots.,,,x,Check both ends of the closing stroke.
+s06-P94-match,Four angles on the dented figure.,,,x,Check the inward corner.
+s06-P94-tri,No triangle after turning.,,,A,Check orientation.
+s06-P94-four,Uneven set.,,,x,Check against the folded strip.
+s06-P94-time,2:00.,,,x,Trace the long hand.
+s06-P94-save,Counters traded now.,,,x,Look for the later choice.
+s06-P94-step,36,36,36,N,Check the step size.
+s06-P95-a,19,19,19,x,Check the last step to twenty.
+s06-P95-b,14,14,14,x,Check that seven were removed.
+s06-P95-turn,Two after rotation.,,,A,Recount after turning.
+s06-P95-tri,Second outline.,,,x,Check the straight sides.
+s06-P95-four,Second circle.,,,x,Check equal amounts.
+s06-P95-half,Whole.,,,x,Check one equal share.
+s06-P95-time,9:00.,,,x,Follow the long hand.
+s06-P95-save,Trades now.,,,x,Check which counters remain.
+s06-P95-one,100,100,100,x,Check the jump size.
+s06-P95-five,51,51,51,N,Check the jump size.
+s06-P95-ten,71,71,71,N,Check the jump size.
+s06-P95-hundred,401,401,401,N,Check the jump size.
+s06-P95-row,Gapped middle row.,,,x,Align neighbors.
+s06-P95-est,14 meters with no unit adjustment.,,,M,Compare reference sizes.
+s06-P95-long,15 cm.,,,L,Check for starting at one.
+s06-P95-mid,6 cm.,,,L,Check the zero tick.
+s06-P95-short,3 inches.,,,L,Check the zero tick.
+s06-P95-draw,Five spaces starting at one.,,,L,Check spaces and measure back.
+s06-P96-a,58,58,58,x,Check the ones total.
+s06-P96-b,32,32,32,x,Check the ones removed.
+s06-P96-faces,Three visible faces only.,,,x,"Check the back, bottom and far side."
+s06-P96-retry,10 cm.,,,L,Check for starting at one.
+s06-P96-unit,Meters.,,,M,Check actual unit sizes.
+s06-P96-view,A single flat face.,,,x,Accept imperfect perspective with recognizable depth.
+s06-P97-a,19,19,19,x,Check the last step to twenty.
+s06-P97-b,14,14,14,x,Check that seven were removed.
+s06-P97-box,Both boxes fit because both are boxes.,,,B,Check every face.
+s06-P97-mark,One of three unequal bands.,,,C,Check equal widths across the same height.
+s06-P97-label,A fourth for any folded piece.,,,x,Refer to the number of equal parts in that whole.
+s06-P97-curve,It cannot be half because the join bends.,,,x,Use the half turn to show equal amounts.
+s06-P98-a,58,58,58,x,Check the ones total.
+s06-P98-b,32,32,32,x,Check the ones removed.
+s06-P98-retry,Three uneven bands.,,,C,Check matching widths.
+s06-P98-land,Outside the outline.,,,x,Check the pivot on the diagonal.
+s06-P98-fold,Unequal bands called thirds.,,,C,Use the loose pieces to verify the area.
+s06-P98-name,Calls one of four shares a half.,,,x,Count all equal shares before choosing the word.
+s06-P99-a,19,19,19,x,Check the last step to twenty.
+s06-P99-b,14,14,14,x,Check that seven were removed.
+s06-P99-join,A join that leaves an overhang.,,,x,Check both outside edges.
+s06-P99-third,Three unequal bands.,,,C,Compare widths on the same paper.
+s06-P99-seam,No fit because the half looks different.,,,D,Stack the two short parts without overlap.
+s06-P99-fit,Rejects the match by shape alone.,,,D,Check the whole boundary.
+s06-P99-back,Rejects the long half because it is narrow.,,,D,Check for lost paper.
+s06-P99-why,They look different so they cannot match.,,,D,Listen for coverage or equivalent reasoning.
+s06-P100-a,58,58,58,x,Check the ones total.
+s06-P100-b,32,32,32,x,Check the ones removed.
+s06-P100-third,Uneven strips.,,,C,Check equality before naming thirds.
+s06-P100-fit,Rejects by shape alone.,,,D,Use both pieces.
+s06-P100-count,One piece for the whole disk.,,,K,Check whether the child names just one share.
+s06-P101-a,19,19,19,x,Check the last step to twenty.
+s06-P101-b,14,14,14,x,Check that seven were removed.
+s06-P101-hand,Always on ten.,,,F,Follow the short hand as minutes increase.
+s06-P101-turn,3,3,3,E,Count three groups of five.
+s06-P101-half,6,6,6,E,Count six groups of five.
+s06-P101-ring,One through twelve.,,,N,Count a group of five per space.
+s06-P101-sum,35,35,35,O,Check the ten made from ones.
+s06-P101-diff,40,40,40,x,Remove the ten as well as the five.
+s06-P102-a,58,58,58,x,Check the ones total.
+s06-P102-b,32,32,32,x,Check the ones removed.
+s06-P102-tip,Exactly on three.,,,F,Compare the two movements.
+s06-P102-count,4,4,4,E,Count five per space.
+s06-P102-space,Moves into the next hour at halfway.,,,x,Check the last hour passed.
+s06-P102-steps,"21, 22, 23.",,,N,Count by fives from twenty.
+s06-P102-eight,8,8,8,E,Check eight groups of five.
+s06-P102-fix,Stays at four.,,,F,Use the final space left before the top.
+s06-P102-sum,45,45,45,x,Check both parts of fifteen.
+s06-P102-diff,50,50,50,x,Check the ten removed.
+s06-P102-why,It stays on the hour until the next one.,,,F,Listen for movement through the hour.
+s06-P103-a,19,19,19,x,Check the last step to twenty.
+s06-P103-b,14,14,14,x,Check that seven were removed.
+s06-P103-am,After noon.,,,G,Use the morning clue.
+s06-P103-pm,Before noon.,,,G,Use the afternoon clue.
+s06-P103-clue,Morning.,,,G,Link the clue to the period.
+s06-P103-match,Reads 7:05 on the middle face.,,,E,Check the number of five-minute groups.
+s06-P103-sum,26,26,26,N,Add a full five.
+s06-P103-diff,39,39,39,N,Remove a full five.
+s06-P103-retry,First face says three minutes.,,,E,On the first card mark the groups. On the second mark the short tip.
+s06-P103-step,31,31,31,N,Place another five beside the first six groups.
+s06-P103-retry,Short hand stays on nine.,,,F,"On the second face, check how far the short hand has moved toward ten."
+s06-P104-a,58,58,58,x,Check the sum of the ones.
+s06-P104-b,32,32,32,x,Check the remaining ones.
+s06-P104-squares,Five for the dime by size.,,,I,Match the face to the row of squares.
+s06-P104-total,5,5,5,H,Count values instead of objects.
+s06-P104-match,7:05 for the middle face.,,,E,Trace each full group of five.
+s06-P104-period,Before noon.,,,G,Use the afternoon clue.
+s06-P104-tip,Three minutes on the first.,,,E,Check only the chosen card.
+s06-P104-name,Names the dime a nickel by size.,,,I,Accept a spoken or signed name.
+s06-P105-a,19,19,19,x,Check the final step to twenty.
+s06-P105-b,14,14,14,x,Check that seven are gone.
+s06-P105-row,4,4,4,H,Match each coin to its value.
+s06-P105-clock,p.m.,,,G,Use the morning clue.
+s06-P105-first,4,4,4,H,Track the two tens.
+s06-P105-second,5,5,5,H,Match all five coins to values.
+s06-P105-count,4,4,4,H,Replace the dimes with tens.
+s06-P105-size,5,5,5,I,Use the design even when picture sizes change.
+s06-P106-a,58,58,58,x,Check the sum of the ones.
+s06-P106-b,32,32,32,x,Check the remaining ones.
+s06-P106-trade,1¢ for the bill.,,,J,Check the sign for each unit.
+s06-P106-ten,Circles four and eight.,,,x,Look for a pair totaling ten.
+s06-P106-pair,73,73,73,Q,Check that the 23 entered a pair.
+s06-P106-bank,8,8,8,H,Count cents for each group.
+s06-P106-count,5,5,5,H,Replace every nickel with five squares.
+s06-P106-size,10,10,10,I,Trust the design over size.
+s06-P106-new,71,71,71,Q,Trace each original value into the pairing.
+s06-P107-a,19,19,19,x,Check the final step to twenty.
+s06-P107-b,14,14,14,x,Check that seven are gone.
+s06-P107-label,21¢ − 65¢ = □.,,,R,Match the whole to the starting amount.
+s06-P107-other,29,29,29,R,Cover the circles before counting.
+s06-P107-unit,$44.,,,J,Trace the unit back to the coins.
+s06-P107-split,Accepts 16 and 31 as 48.,,,S,Check both parts together.
+s06-P107-tick,58,58,58,Q,Trace the 22 into its pair.
+s06-P107-bill,5¢.,,,J,Use the dollar sign for bills.
+s06-P107-own,Labels the 32 as dollars.,,,J,Match the price and remaining amount to the drawn parts.
+s06-P108-a,58,58,58,x,Check the sum of the ones.
+s06-P108-b,32,32,32,x,Check the remaining ones.
+s06-P108-tape,Joins 83 and 27 as parts.,,,R,Trace the whole before the price.
+s06-P108-spend,Adds the price to the start.,,,R,Check the operation against the parts.
+s06-P108-long,39,39,39,T,Align both starts before using the gap.
+s06-P108-next,61,61,61,U,Trace the removal.
+s06-P108-price,73,73,73,R,Subtract the price from the start.
+s06-P108-fit,Claims the split leaves a gap.,,,S,Combine both parts to test the fit.
+s06-P108-unit,$12,,,J,Keep the coin total in cents.
+s06-P108-meaning,Kit keeps 56 cents.,,,J,Check both the unit and what remains.
+s06-P109-a,19,19,19,x,Check the final step to twenty.
+s06-P109-b,14,14,14,x,Check that seven are gone.
+s06-P109-rest,99,99,99,R,Take the price out of the starting amount.
+s06-P109-sign,6¢.,,,J,Match the unit to the bills.
+s06-P109-quarters,2,2,2,H,Check each quarter against its squares.
+s06-P109-dimes,20,20,20,I,A dime represents ten regardless of size.
+s06-P109-compare,Less than because two coins are fewer.,,,H,Read the amounts in cents.
+s06-P109-more,24,24,24,T,Use the extra length on the second row.
+s06-P109-last,41,41,41,U,Follow the second action from the first total.
+s06-P109-parts,Rejects the two parts as one short.,,,S,Trace both parts against the whole.
+s06-P109-values,20¢ < 15¢ because three coins beat two.,,,H,Use both totals in cents.
+s06-P109-equal,Chooses less than by counting coins.,,,H,Trade a quarter and nickel for three dimes.
+s06-P109-few,Three dimes and one nickel.,,,x,Check whether a pair works.
+s07-P111-a,19,19,19,x,Count the last step.
+s07-P111-b,12,12,12,x,Check the distance to twenty.
+s07-P111-hook,7,7,7,x,Count spaces rather than marks.
+s07-P111-mins,5,5,5,x,Unit 6 error E counts labels.
+s07-P111-hand,On 2,,,x,Unit 6 error F freezes the hand.
+s07-P111-sum,83,83,83,A,Count the ten from thirteen ones.
+s07-P111-more,75,75,75,x,Check the added unit.
+s07-P111-units,560,560,560,F,Six ones were marked as tens.
+s07-P111-plus,691,691,691,H,Added one hundred.
+s07-P111-minus,491,491,491,H,Removed one hundred.
+s07-P111-up,629,629,629,I,Added one ten.
+s07-P111-down,609,609,609,I,Removed one ten.
+s07-P111-gap,11,11,11,x,Count spaces.
+s07-P111-turn,441,441,441,x,Reverse the correction.
+s07-P112-a,56,56,56,x,Include both ones groups.
+s07-P112-b,34,34,34,x,Remove the ones too.
+s07-P112-sum,74,74,74,A,Include the new ten.
+s07-P112-coin,3¢,,,x,Unit 6 error H counts coins.
+s07-P112-bill,2¢,,,x,Unit 6 error J changes only the sign.
+s07-P112-tens,60 tens,,,F,Confuses ones and tens.
+s07-P112-left,860,860,860,K,Hundreds remain untouched.
+s07-P112-more,83,83,83,x,Check the added unit.
+s07-P112-place,470,470,470,F,Seven ones moved to tens.
+s07-P112-ten,794,794,794,H,Added one hundred.
+s07-P112-join,882,882,882,F,Two tens treated as two ones.
+s07-P112-remove,950,950,950,K,Two hundreds left in place.
+s07-P113-a,19,19,19,x,Count the last step.
+s07-P113-b,12,12,12,x,Check the distance to twenty.
+s07-P113-gap,889,889,889,J,Adds 229 and 660.
+s07-P113-routes,332,332,332,C,Reverses the ones.
+s07-P114-a,56,56,56,x,Include both ones groups.
+s07-P114-b,34,34,34,x,Remove the ones too.
+s07-P114-join,975,975,975,F,Counts three ones as tens.
+s07-P114-pair,8 and 5,,,x,Look for the complement of eight.
+s07-P114-sum,85,85,85,A,Count the ten made from fifteen ones.
+s07-P114-more,77,77,77,x,Add one ten.
+s07-P114-units,890,890,890,F,Nine ones recorded as tens.
+s07-P114-plus,981,981,981,H,Hundred added.
+s07-P114-minus,781,781,781,H,Hundred removed.
+s07-P114-up,775,775,775,I,Ten added.
+s07-P114-down,755,755,755,I,Ten removed.
+s07-P114-match,876,876,876,F,Two singles counted as tens.
+s07-P115-a,19,19,19,x,Count the last step.
+s07-P115-b,12,12,12,x,Check the distance to twenty.
+s07-P115-pair,10,10,10,x,Include the remaining seven.
+s07-P116-a,56,56,56,x,Include both ones groups.
+s07-P116-b,34,34,34,x,Remove the ones too.
+s07-P116-strips,8,8,8,A,Missed the new ten.
+s07-P116-sort,First only,,,x,Check three plus seven too.
+s07-P117-a,19,19,19,x,Count the last step.
+s07-P117-b,12,12,12,x,Check the distance to twenty.
+s07-P117-first,Two singles only,,,A,New strip missing.
+s07-P117-second,Four strips only,,,B,New grid missing.
+s07-P117-both,596,596,596,A,Drops the new ten before counting tens.
+s07-P117-switch,711,711,711,B,New hundred missing.
+s07-P118-a,56,56,56,x,Include both ones groups.
+s07-P118-b,34,34,34,x,Remove the ones too.
+s07-P118-ten,11,11,11,A,New strip missing.
+s07-P118-hund,8,8,8,B,New grid missing.
+s07-P119-a,19,19,19,x,Count the last step.
+s07-P119-b,12,12,12,x,Check the distance to twenty.
+s07-P119-extra,663,663,663,A,New ten missing.
+s07-P120-a,56,56,56,x,Include both ones groups.
+s07-P120-b,34,34,34,x,Remove the ones too.
+s07-P120-trace,50,50,50,B,Loses the hundred.
+s07-P120-jump,465,465,465,x,Steps forward instead of back.
+s07-P112-fresh,396,396,396,H,Adds one hundred instead of one ten.
+s07-P112-whole,933,933,933,F,Counts three tens as three ones.
+s07-P113-back,449,449,449,C,Reverses the ones.
+s07-P121-a,19,19,19,x,Count the last step.
+s07-P121-b,12,12,12,x,Check the distance to twenty.
+s07-P121-sort,0,0,0,x,Trace the change from 200 to 199.
+s07-P122-a,56,56,56,x,Include both ones groups.
+s07-P122-b,34,34,34,x,Remove the ones too.
+s07-P122-left,3,3,3,D,The strip opened into ones is still counted.
+s07-P122-ten,684,684,684,A,Drops the new ten.
+s07-P122-hundred,724,724,724,B,Drops the hundred.
+s07-P123-a,19,19,19,x,Count the last step.
+s07-P123-b,12,12,12,x,Check the distance to twenty.
+s07-P123-grids,7,7,7,K,Keeps the three hundreds.
+s07-P123-enough,6,6,6,F,Counts the tens as ones.
+s07-P124-a,56,56,56,x,Include both ones groups.
+s07-P124-b,34,34,34,x,Remove the ones too.
+s07-P124-tens,6,6,6,D,Counts the opened strip again.
+s07-P124-first,375,375,375,D,Keeps the opened ten.
+s07-P124-second,433,433,433,C,Reverses the ones.
+s07-P125-a,19,19,19,x,Count the last step.
+s07-P125-b,12,12,12,x,Check the distance to twenty.
+s07-P125-restore,838,838,838,A,Leaves out the new ten.
+s07-P126-a,56,56,56,x,Include both ones groups.
+s07-P126-b,34,34,34,x,Remove the ones too.
+s07-P126-strips,0,0,0,E,Stops at zero tens.
+s07-P126-after,10,10,10,D,Still counts the opened strip.
+s07-P126-sum,923,923,923,A,Drops the newly formed ten.
+s07-P126-mat,476,476,476,D,Retains the opened ten.
+s07-P127-a,19,19,19,x,Count the last step.
+s07-P127-b,12,12,12,x,Check the distance to twenty.
+s07-P127-gap,512,512,512,x,Records the endpoint.
+s07-P127-near,10,10,10,x,Check both jump lengths.
+s07-P127-place,924,924,924,K,Leaves all nine hundreds.
+s07-P128-a,56,56,56,x,Include both ones groups.
+s07-P128-b,34,34,34,x,Remove the ones too.
+s07-P128-remain,3,3,3,C,Reverses the ones.
+s07-P128-same,583,583,583,D,Keeps the opened ten.
+s07-P129-a,19,19,19,x,Count the last step.
+s07-P129-b,12,12,12,x,Check the distance to twenty.
+s07-P129-hundred,865,865,865,B,Drops the new hundred.
+s07-P129-ten,913,913,913,A,Drops the new ten.
+s07-P129-units,933,933,933,F,Turns three tens into three ones.
+s07-P129-take,775,775,775,K,Omits the hundreds.
+s07-P130-a,56,56,56,x,Include both ones groups.
+s07-P130-b,34,34,34,x,Remove the ones too.
+s07-P131-a,19,19,19,x,Count the last step.
+s07-P131-b,12,12,12,x,Check the distance to twenty.

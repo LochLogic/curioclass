@@ -18,6 +18,6 @@ Which detail answers a question about location?
 
 _______________________________________________
 
-What could a modern investigator learn from a posted limit?
+What could a modern investigator learn from the rule evidence?
 
 _______________________________________________

@@ -23,5 +23,5 @@ body.student {font-size:18pt; line-height:1.15}
 </style>
 
 <div class="u7">
-<p>561 + 297</p><table><thead><tr><th scope="col">Hundreds</th><th scope="col">Tens</th><th scope="col">Ones</th></tr></thead><tbody><tr><td>500</td><td>60</td><td>1</td></tr><tr><td>200</td><td>90</td><td>7</td></tr></tbody></table><div class="u7-row"><span class="u7-card">500 + 200</span><span class="u7-card">60 + 90</span><span class="u7-card">1 + 7</span></div><div class="u7-box" style="min-height:1.5em">First order&nbsp;</div><div class="u7-box" style="min-height:1.5em">Other order&nbsp;</div>
+<p>564 + 292</p><table><thead><tr><th scope="col">Hundreds</th><th scope="col">Tens</th><th scope="col">Ones</th></tr></thead><tbody><tr><td>500</td><td>60</td><td>4</td></tr><tr><td>200</td><td>90</td><td>2</td></tr></tbody></table><div class="u7-row"><span class="u7-card">500 + 200</span><span class="u7-card">60 + 90</span><span class="u7-card">4 + 2</span></div><div class="u7-box" style="min-height:1.5em">First order&nbsp;</div><div class="u7-box" style="min-height:1.5em">Other order&nbsp;</div>
 </div>

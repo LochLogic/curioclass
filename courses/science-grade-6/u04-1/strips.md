@@ -23,7 +23,7 @@ B. A deep force might raise rock.
 
 C. The upward estimate is 0.3 cm per year.
 
-D. The shift left the reported height unchanged.
+D. The survey found no appreciable height change during the shift.
 
 E. A moving base might carry the summit.
 
