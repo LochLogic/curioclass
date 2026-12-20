@@ -19,4 +19,4 @@ credit: ours
 
 <div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>Alone</b> Listen to the adult read the practice ad. “Try the new vape before time runs out!” Mark the rush words. Explain how they might change a decision.<div style="height:.38in;border-bottom:1px solid #576976"></div></div>
 
-<div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>Alone</b> A puppet leaves a nicotine offer at art club. Add a thought with a fact that supports leaving.<div style="height:.38in;border-bottom:1px solid #576976"></div></div>
+<div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>Alone</b> Someone offers a puppet a nicotine vape at art club. What could the puppet do? Add a fact that supports your choice.<div style="height:.38in;border-bottom:1px solid #576976"></div></div>

@@ -11,4 +11,4 @@ credit: ours
 
 <div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>1</b> Listen to the adult read the ad. Cross out words that create a rush.<br>“Be first to try our new vape.”<br>How could those words affect a choice? What changes without them?<div style="height:.38in;border-bottom:1px solid #576976"></div><div style="height:.38in;border-bottom:1px solid #576976"></div><div style="height:.38in;border-bottom:1px solid #576976"></div></div>
 
-<div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>2</b> Pat walks away from a nicotine offer at choir. Add a fact that supports leaving.<div style="border:2px solid #345563;border-radius:50%;height:1.35in;margin:.12in"></div>Pat thinks ...</div>
+<div style="border:1.5px solid #23495a;padding:.11in;margin:.09in 0;break-inside:avoid;font-size:14pt;line-height:1.28"><b>2</b> Someone offers Pat a nicotine vape at choir. What could Pat do? Add a fact that supports your choice.<div style="border:2px solid #345563;border-radius:50%;height:1.35in;margin:.12in"></div>Pat thinks ...</div>
