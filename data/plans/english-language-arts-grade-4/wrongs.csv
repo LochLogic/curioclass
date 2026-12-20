@@ -1544,3 +1544,25 @@ s03-P100-recall,able,,,x,Recheck the marked part. port
 s03-P101-open,our classroom,,,x,Recheck the marked part. I
 s03-P101-show,Another child’s hope.,,,x,Recheck the marked part. The teller’s own hope.
 s03-P101-recall,ed,,,x,Recheck the marked part. struct
+s03-P102-show,Nyankupon.,,,x,Trace the marked words again. Anansi.
+s03-P102-label,He carried every load himself.,,,x,Trace the marked words again. He turned water through the stalls.
+s03-P103-show,They reach the sea.,,,x,"Trace the marked words again. Momotaro accepts the dog, monkey and pheasant as companions."
+s03-P104-show,Cheaply.,,,x,Trace the marked words again. May.
+s03-P105-show,There can be no difficulty in providing funds.,,,x,Trace the marked words again. If the state shall see fit to achieve this great work.
+s03-P106-show,The New York Memorial.,,,x,"Trace the marked words again. Count the Cost, the invented speech."
+s03-P107-show,The New York Memorial.,,,K,Trace the marked words again. Citizens of New York. Accept the named drafter with the citizens.
+s03-P109-show,It adds another reason.,,,AB,Trace the marked words again. It introduces an example.
+s03-P102-open,The stalls are dirty.,,,x,Return to the marked words. Heracles turns the rivers through the stalls.
+s03-P102-recall,A ruler joins places on paper and a ruler cannot flatten hills.,,,x,Return to the marked words. A ruler joins places on paper but cannot flatten hills.
+s03-P103-open,Quickly.,,,x,"Return to the marked words. Accept rivers, stalls, oxen or another visible thing."
+s03-P103-recall,ence,,,x,Return to the marked words. aud
+s03-P104-open,An actual speaker recorded in 1817.,,,x,"Return to the marked words. Curio Class, an invented speaker considering 1817."
+s03-P104-recall,A seller may save on carriage. A seller may keep more money.,,,x,Return to the marked words. A seller may save on carriage and keep more money.
+s03-P105-open,It introduces the first reason.,,,x,Return to the marked words. It explains how a conclusion follows the reasons.
+s03-P105-recall,inter,,,x,Return to the marked words. rupt
+s03-P106-open,Place it before Memorial.,,,x,Return to the marked words. Place it before 1816.
+s03-P106-recall,con,,,x,Return to the marked words. struct
+s03-P107-open,Only the writer.,,,x,"Return to the marked words. Neighbors, people in the community."
+s03-P107-recall,A survey shows route needs and a survey helps estimate costs.,,,x,Return to the marked words. A survey shows route needs and helps estimate costs.
+s03-P109-open,The ground.,,,x,Return to the marked words. A useful route. Accept route as the simple subject.
+s03-P109-recall,Workers dig a channel and built structures.,,,x,Return to the marked words. Workers dug a channel and built structures.
