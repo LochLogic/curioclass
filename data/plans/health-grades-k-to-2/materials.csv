@@ -7,7 +7,7 @@ face card,2,2 4,Closed folder,student,Fresh private copy after each wash.,no
 bedtime pictures,4,4,Closed folder,student,Cut apart for the list.,no
 family note,1,1,Closed folder,student,Send with dates two weeks before day 3.,no
 record sheet,1,1 2 3 4 5,Closed folder,room,Private teacher folder.,no
-drawing paper,1,1 2 3 4 5,Closed folder,student,"Scraps, pencil and covers.",no
+drawing paper,1,1 2 3 4 5 27,Closed folder,student,"Scraps, pencil and covers.",no
 curtain scene,1,1,Closed folder,student,Hold for exit 1.,no
 drum scene,2,2,Closed folder,student,Hold for exit 2.,no
 pretend sink,3,3,Closed folder,student,Hold for exit 3.,no
@@ -49,7 +49,7 @@ private face card,15,15 17,Private folder,student,Reuse section 2.1. Keep with c
 talk turn card,16,16,Private folder,room,Introduce before listening card.,no
 listening card,16,16 17 34,Pair envelope,pair,Turn over before final rehearsal.,no
 story panels,16,16,Pair envelope,pair,Circle and lunch.,no
-paper puppet,16,16 17 18,Private folder,student,Fold plain scrap. Adult alone depicts hurt.,no
+paper puppet,16,16 17 18 27,Private folder,student,Fold plain scrap. Adult alone depicts hurt.,no
 art panels,17,17,Private folder,room,Show one at a time.,no
 helps or hurts mat,17,17,Private folder,student,Reuse section 2.1.,no
 play corner,18,18,Private folder,room,Response only.,no
@@ -62,7 +62,7 @@ Inez picture,18,18,Private folder,room,Private visit only.,no
 check panels,18,18,Private folder,room,"Sam, Jo, empty lunch setting and separate Teo panels.",no
 covered response sheets,18,18,Private folder,student,Fresh student page. Collect 5 through 7 before 8.,no
 folded message feedback,14,14 15 16 17 18 28,Private folder,student,Private return after linked responses.,no
-helper record,19,19 20 21 22 23 24 28,Section folder,student,"Private teacher copy, folded feedback and pencil.",no
+helper record,19,19 20 21 22 23 24 27 28,Section folder,student,"Private teacher copy, folded feedback and pencil.",no
 helper scenes,19,19 20,Section folder,pair,garden.md and sort.md. Adult cuts panels.,no
 help card,19,19 20 23,Section folder,pair,"help.md. Teacher first, pairs next, model only on day 23.",no
 helper hand,19,19,Section folder,student,hand.md. Private drawing.,no
@@ -82,7 +82,7 @@ scene prompts,19,19 20 21 22 23 24,Teacher shelf,room,key-prompts.md and key-fai
 fair strip,24,24,Section folder,student,fair.md for separate reveals and strip.md. Detach before facts.,no
 fair booklet,24,24,Section folder,student,"rides.md, counter.md, walk.md and home.md. Use as the drawing and marking spaces for the read-aloud student page. Cover later panels.",no
 music room,24,24,Section folder,pair,music.md. After collection only.,no
-rink flaps,28,28,Section folder,pair,rink.md and lobby.md. Fold before use.,no
+rink flaps,28,28,Section folder,student,courses/health-grades-k-to-2/u04-1/rink.md and courses/health-grades-k-to-2/u04-1/lobby.md. Fold feedback behind. Partners each need movable parts.,no
 shelter picture,19,19,Section folder,student,shelter.md with fresh slip.,no
 lunch picture,20,20,Section folder,student,lunch.md with fresh slip. Third response on student page.,no
 gate picture,21,21,Section folder,student,gate.md with fresh slip.,no
@@ -105,3 +105,5 @@ covered panels,26,26,Closed section folder,student,portraits.md bubble.md moment
 retry pictures,26,26,Closed section folder,pair,retry.md after collection only,no
 drawing scraps,26,26,Closed section folder,student,Free drawing during tally,no
 privacy folder,25,25 26,Closed section folder,student,Cover sheets and pencil,no
+washing tiles,27,27 28,Class envelope,student,Cut spare copies of the eighth row. Use fresh shuffled sets for the trail.,no
+year-end grid,27,27 28,Private folder,room,Teacher records each component separately. Use for groups and retain initial marks.,no
