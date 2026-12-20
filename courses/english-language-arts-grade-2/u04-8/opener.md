@@ -8,7 +8,7 @@ credit: ours
 # Unit 4.8: An invitation and a tale in two voices (days 147 to 149)
 
 ## What the section does
-The class writes a short invitation to the pollinator show, then uses capital letters and commas, lays the page out so a guest can find the room, and rehearses a tale with two different voices.
+The class writes a short invitation to the class showing of the packets, then uses capital letters and commas, lays the page out so a guest can find the room, and rehearses a tale with two different voices.
 
 ## How the days run
 
