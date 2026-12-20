@@ -84,3 +84,76 @@ I recomputed the mathematics and counted marks from the source drawings. The sto
 | 111 | 2 | 2 | 0 |
 | 137 | 1 | 1 | 0 |
 | **All** | **4** | **13** | **0** |
+
+## Fixes applied (2026-12-14)
+
+The runner protects written lessons, their section plans and shared pieces. Left findings remain open. No existing lesson or assessment item was revised.
+
+- Day 111 | FIRM handoff | Applied. Added the missing u06-5/d110.md. Directions returns s06-X109 privately. The check uses revised S, P, C and R/T without new performances. Tomorrow routes the clock groups after the hook and money groups the following day. The roster keeps missing hearings open.
+- Day 137 | FIRM content | Left. s08.md line 66 and u08-2.md lines 22 to 25 disagree. The four slips and rows yield 15, 14, 2 and 8. Neither sum tests error G. Both sets reuse earlier facts, so the unit owner needs to resolve the reserved set before any replacement. Keep day 145 tied to what children actually saw.
+- Day 3 | FIRM freshness | Left. s01.md line 133 calls for a new family. u01-1.md line 26 and exit-03.md lines 16 to 17 use 16, 3 and 19, already in grade 1 s02-P30b and sC-E148-1. Keep the key of 3 with the present tears until a coordinated replacement.
+- Day 111 | FIRM content | Left. s07.md line 45 gives 46 + 27 = 73. u07-1.md line 71, the picture, s07-P111-sum and the key use 57 + 36 = 93. Both rename 13 ones. Use 93 for the saved paper. The day 112 cue refers to yesterday's work without specifying a number.
+- Day 70 | SOFT freshness | Left. P70-start and Q3 both ask for the starting length or count. Reserve independent construction for Q3 by supplying the first partitioned tape.
+- Day 70 | SOFT goal | Left. Require a visible link between the seven extra drums, +7 and the jump from 35 to 42 before filing the sort.
+- Day 111 | SOFT handoff | Left on the existing page. Day 110 now stages the blank unit 7 clock faces. The unit 6 cards already have hands.
+- Day 3 | SOFT goal | Left. Save square placements before revealing the filled-in positions on P3-4 and P3-5.
+- Day 42 | SOFT recording | Left. Supply two estimate records per child so both predictions survive.
+- Day 42 | SOFT handoff | Left. Stage fresh verified 8 cm and 14 cm edges for B. The schematic bars cannot set those lengths.
+- Day 3 | SOFT supplies | Left. Supply 20 squares per child or have children draw their separate models.
+- Day 111 | SOFT timing | Left. Protect 15 solo minutes by moving the demonstration earlier and borrowing two partner minutes.
+- Day 70 | SOFT timing | Left. The six hearings and switches use all 300 seconds. Stage the sets and model the link before partners.
+- Day 137 | SOFT wording | Left. Name vanes as the total in X137b so four rows cannot be mistaken for the requested count.
+- Day 3 | SOFT ladder | Left. Grade 1 day 34 explicitly defines unknown. Treat the word as review and correct the day 1 ledger attribution.
+- Day 3 | SOFT timing | Left. Reducing Missing parts from 15 to 10 minutes would bring home work to 30.
+- Day 3 | SOFT credit | Left. Both locations retain the extra lesson URL.
+
+### Key lines
+
+Scanned 615 Markdown pieces under courses/math-grade-2, excluding days and key-* files. No matches for Key:, Answer: or Right answer, ignoring case. No files moved or retained with matching lines.
+
+### Course gate
+
+The unchanged verbose run reported 14 failing lines and exited 0. The final run reported 12 and exited 1. Five orphans cleared, nine baseline lines remain and three lines are new.
+
+| Rule | Before | After | Disposition |
+| --- | ---: | ---: | --- |
+| index-reports, orphans | 6 | 1 | Day 110 uses all five unit 6 masters. Day 120 explicitly uses plain paper for both orders. Leave u07-2/addition-order-drawing.md for the lead to reconcile with that choice. |
+| lesson and plan, shows phrase missing from goal | 4 + 4 | 4 + 4 | Days 137 to 140 assess mental facts alongside array goals. The mental-fact phrase is absent from the protected goals. Keep the evidence until the lead resolves the dual focus. |
+| index-reports, status | 0 | 1 | Day 110 needs a written ledger entry. The job excludes ledger writes. |
+| lesson and plan, shows missing parts | 0 | 1 + 1 | The day 110 map names all 20 fresh items. The 16 earlier R/T rows cover all 15 parts of 2.OA.A.1. Their own days have money goals. Check days can name only their own items under scripts/plan.py trace. The lead needs a way to trace retained work without claiming those stories assess money. |
+
+The gate also noted response groups J through Q. Day 110 assigns the follow-up to days 111 and 112. The new page has 60 class minutes, 822 teacher words and 144 student words. Home work is split into 18 and 22 minutes. Rendered page count was unavailable.
+
+### For the lead: sweep
+
+- Section plans 1.1, 1.4, 7.1 and 8.2 need checks for cross-grade fact reuse, competing marking turns, conflicting retrieval sums and changed private fact sets respectively. Review unused pieces at those stages. In 4.3 distinguish the screened Q cases from the original unit master.
+- Unit 6 field 5 and section 6.5 have different M2, L1, L2, N, F and A4 cases. Day 110 follows the actual section papers, rows and key. For example the map leaves $29, the strip measures 3 cm and the four groups total 97¢. Reconcile the earlier master before marking. Update the stale missing-day note in s07.md.
+- The day skeleton treats the private record and warm-up slips as scored products. The day 105 stories test 2.OA.A.1 through stories about objects. The first fresh money check is on day 110. Review the legacy materials inference and the money skill tags on R1 to R4.
+
+### Ledger for the lead
+
+Record the day 110 whole names, two purchases, four estimates, tool choice and strip, four count steps, four written strategies and four-group total as written cases. Retain earlier dates for S, P, C and R/T. Correct day 1 unknown to review of grade 1 day 34. If cases change, synchronize the day 3 tear family, day 111 retrieval and day 137 private quartet with the actual papers.
+
+### For the lead: read again
+
+The new day 110 check page needs a first independent read. No existing check row, key or paper was revised. The 20 fresh rows remain at version 2. The new warm-up rows are unscored practice. Read the following IDs together, including the retained evidence. All IDs below have prefix s06-.
+
+- Fresh work | W, W-b, W-c, M1, M2, L2, L2-cm, L2-ft, L2-m, L1-tool, L1, N, N-five, N-ten, N-hundred, F, F-b, F-c, F-d, A4.
+- Retained work | S, S-b, S-c, S-d, S-solid, S-five, S-cube, S-faces, S-square, P, P-1-name, P-2, P-2-name, P-3, P-3-name, P-4, P-4-name, P-5, P-5-name, P-6, P-6-name, P-left, P-right, P-match, C, C-draw, C-oral-face, C-oral-digital, C-oral-hand, C-am, C-pm, R1 through R14 including R10b, T.
+
+### Follow-up after the lead's gate rerun
+
+The gate now reports 10 failing lines, down from 12 on the lead's rerun and 14 before cleanup. The plan and lesson checks both cleared the day 110 story coverage finding. Nine old lines remain, one orphan and four goal mismatches in each check. The only new failure is index-reports status for the missing written ledger entry. Exit 1. This is a ledger action for the lead. No new template exception is needed.
+
+I previously overlooked the kit's saved-work format. The day 110 goal is “Complete the end-of-unit assessment using closing-window records and short tasks for the remaining parts.” Unit 6 field 5, line 99 specifies “R1 to R14 and T, zero fresh minutes.” Day 109 revisions receive separate judgments in the original Close spaces. The day 110 map links the printed saved-work notices to all 15 story parts, with no extra task or score. Feedback returns on day 111 within the original five minutes.
+
+For the lead: read again. Include s06-R-close and s06-T-close, both new at version 1, with all IDs listed above. The underlying items and their keys are unchanged. Day 110 draft 2 has 856 teacher words, 149 student words and 60 class minutes. The current run did not verify the revised print page count.
+
+Ledger for the lead. Promote the six planned u06-5 cases for day 110 with their existing notes.
+
+- W three whole names
+- M1 and M2 paper shop balances
+- L1 and L2 separate length work
+- N four count-size strips
+- F four untimed independent calculations
+- A4 four coin-group totals

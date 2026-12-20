@@ -78,3 +78,72 @@ I recalculated the quantities and reviewed the wrong routes against the register
 | 127 | 0 | 0 | 0 |
 | 158 | 0 | 2 | 1 |
 | **All** | **1** | **11** | **1** |
+
+## Fixes applied (2026-12-14)
+
+The runner protects written lessons, their section plans and shared pieces. Left findings remain open. No existing lesson or assessment item was revised.
+
+- Day 19 | FIRM timing | Left. s01.md line 175 requires hands by item. u01-4.md line 240 and d019.md line 51 spend 270 of 300 seconds on six reasons. Even 13 signals at two seconds each leave four seconds for everything else. Keep item grouping, read S11d after class and move the six hearings to the next rotation.
+- Day 87 | SOFT goal | Left. The order and marked pairs can earn credit without the hundreds and tens words required in s05.md line 121.
+- Day 158 | TEMPLATE goal | Left. The shows cell names X158 and X158b. The drawing, equation and links in X158c to X158e are practice rows, ineligible under the current trace rule.
+- Day 87 | SOFT freshness | Left. Day 85 rehearses hundreds, tens, ones and tie in that order. Mix the order and offer completed signs to defend.
+- Day 19 | SOFT freshness | Left. S11a repeats the larger-unknown format of P15-2 and P17-1. Use owner-label repair in practice.
+- Day 19 | SOFT wording | Left. Ask for labeled tapes and keep the saved work visible for dependent parts of S11 and R.
+- Day 158 | SOFT handoff | Left. Print one banner per child and keep the spare private for day 160.
+- Day 87 | SOFT timing | Left. Twenty seconds per O record leaves little time for feedback. Prepare cues and reserve a separate pass for ambiguous papers.
+- Day 19 | SOFT data | Left. All 18 story rows including the split items still carry the two-step skill. They assess one-step relationships.
+- Day 158 | SOFT data | Left. The 44 to 68 jump in s09-P158-retry-3 calls for the number-line skill.
+- Day 53 | SOFT recording | Left. Use separate close-ups for zero and the far endpoint of each long strip.
+- Day 19 | SOFT timing | Left. Split the 45-minute home assessment into sittings of 20 and 25 minutes.
+- Day 87 | SOFT ladder | Left. Grade 1 day 1 has written counting practice with 6 to 10 squares. The shared opener still calls it planned.
+
+### Key lines
+
+Scanned 615 Markdown pieces under courses/math-grade-2, excluding days and key-* files. No matches for Key:, Answer: or Right answer, ignoring case. No files moved or retained with matching lines.
+
+### Course gate
+
+The unchanged verbose run reported 14 failing lines and exited 0. The final run reported 12 and exited 1. Five orphans cleared, nine baseline lines remain and three lines are new.
+
+| Rule | Before | After | Disposition |
+| --- | ---: | ---: | --- |
+| index-reports, orphans | 6 | 1 | Day 110 uses all five unit 6 masters. Day 120 explicitly uses plain paper for both orders. Leave u07-2/addition-order-drawing.md for the lead to reconcile with that choice. |
+| lesson and plan, shows phrase missing from goal | 4 + 4 | 4 + 4 | Days 137 to 140 assess mental facts alongside array goals. The mental-fact phrase is absent from the protected goals. Keep the evidence until the lead resolves the dual focus. |
+| index-reports, status | 0 | 1 | Day 110 needs a written ledger entry. The job excludes ledger writes. |
+| lesson and plan, shows missing parts | 0 | 1 + 1 | The day 110 map names all 20 fresh items. The 16 earlier R/T rows cover all 15 parts of 2.OA.A.1. Their own days have money goals. Check days can name only their own items under scripts/plan.py trace. The lead needs a way to trace retained work without claiming those stories assess money. |
+
+The gate also noted response groups J through Q. Day 110 assigns the follow-up to days 111 and 112. The new page has 60 class minutes, 822 teacher words and 144 student words. Home work is split into 18 and 22 minutes. Rendered page count was unavailable.
+
+### For the lead: sweep
+
+- Section plans 1.1, 1.4, 7.1 and 8.2 need checks for cross-grade fact reuse, competing marking turns, conflicting retrieval sums and changed private fact sets respectively. Review unused pieces at those stages. In 4.3 distinguish the screened Q cases from the original unit master.
+- Unit 6 field 5 and section 6.5 have different M2, L1, L2, N, F and A4 cases. Day 110 follows the actual section papers, rows and key. For example the map leaves $29, the strip measures 3 cm and the four groups total 97¢. Reconcile the earlier master before marking. Update the stale missing-day note in s07.md.
+- The day skeleton treats the private record and warm-up slips as scored products. The day 105 stories test 2.OA.A.1 through stories about objects. The first fresh money check is on day 110. Review the legacy materials inference and the money skill tags on R1 to R4.
+
+### Ledger for the lead
+
+Record the day 110 whole names, two purchases, four estimates, tool choice and strip, four count steps, four written strategies and four-group total as written cases. Retain earlier dates for S, P, C and R/T. Correct day 1 unknown to review of grade 1 day 34. If cases change, synchronize the day 3 tear family, day 111 retrieval and day 137 private quartet with the actual papers.
+
+### For the lead: read again
+
+The new day 110 check page needs a first independent read. No existing check row, key or paper was revised. The 20 fresh rows remain at version 2. The new warm-up rows are unscored practice. Read the following IDs together, including the retained evidence. All IDs below have prefix s06-.
+
+- Fresh work | W, W-b, W-c, M1, M2, L2, L2-cm, L2-ft, L2-m, L1-tool, L1, N, N-five, N-ten, N-hundred, F, F-b, F-c, F-d, A4.
+- Retained work | S, S-b, S-c, S-d, S-solid, S-five, S-cube, S-faces, S-square, P, P-1-name, P-2, P-2-name, P-3, P-3-name, P-4, P-4-name, P-5, P-5-name, P-6, P-6-name, P-left, P-right, P-match, C, C-draw, C-oral-face, C-oral-digital, C-oral-hand, C-am, C-pm, R1 through R14 including R10b, T.
+
+### Follow-up after the lead's gate rerun
+
+The gate now reports 10 failing lines, down from 12 on the lead's rerun and 14 before cleanup. The plan and lesson checks both cleared the day 110 story coverage finding. Nine old lines remain, one orphan and four goal mismatches in each check. The only new failure is index-reports status for the missing written ledger entry. Exit 1. This is a ledger action for the lead. No new template exception is needed.
+
+I previously overlooked the kit's saved-work format. The day 110 goal is “Complete the end-of-unit assessment using closing-window records and short tasks for the remaining parts.” Unit 6 field 5, line 99 specifies “R1 to R14 and T, zero fresh minutes.” Day 109 revisions receive separate judgments in the original Close spaces. The day 110 map links the printed saved-work notices to all 15 story parts, with no extra task or score. Feedback returns on day 111 within the original five minutes.
+
+For the lead: read again. Include s06-R-close and s06-T-close, both new at version 1, with all IDs listed above. The underlying items and their keys are unchanged. Day 110 draft 2 has 856 teacher words, 149 student words and 60 class minutes. The current run did not verify the revised print page count.
+
+Ledger for the lead. Promote the six planned u06-5 cases for day 110 with their existing notes.
+
+- W three whole names
+- M1 and M2 paper shop balances
+- L1 and L2 separate length work
+- N four count-size strips
+- F four untimed independent calculations
+- A4 four coin-group totals

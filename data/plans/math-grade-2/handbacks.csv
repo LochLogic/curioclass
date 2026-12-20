@@ -256,7 +256,7 @@ from_day,to_day,what,where,minutes,error,note
 108,109,s06-R13 through s06-T written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
 108,110,s06-R13 through s06-T revised story record,assessment,0,,Score the revised record without another performance.
 109,110,s06-X109,Directions,0,H,Return privately after any sampled reply. Flag H/I for day 112. No public key on the original papers.
-110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement.
+110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement. Include s06-R-close and s06-T-close feedback with the revised stories. Keep each original and its dated revision together.
 110,112,money value and unit response,Response,5,,Use s06-M1 for coin value and s06-M1 or s06-M2 for money units. Use two five-minute rounds as needed and save each fresh retry.
 111,112,s07-X111,Workshop,5,H,"Return each exit paper privately. Repair H or J from s07-X111 and I from the day 111 mental changes. Use a fresh retry, with a parallel card if both lead rounds are full. Keep the first paper."
 111,112,Unit 6 time retry,Response,2,,"Return retries for s06-C-oral-face, s06-C-oral-hand and s06-C-draw within the first response round. Carry open clock hearings forward."

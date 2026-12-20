@@ -1552,3 +1552,7 @@ s09-P159-mix-3,53,28+35-10,53,F,Drops the ten made from ones. Mark it in the wri
 s09-P159-mix-4,45,(8-4)*10+(7-2),45,G,Reverses the ones. Open a ten before removing ones.
 s09-P160-mix-1,52,44+18-10,52,F,Drops the ten made from ones. Mark it in the written tens.
 s09-P160-mix-2,51,(7-2)*10+(8-7),51,G,Reverses the ones. Open a ten before removing ones.
+s06-R-close,R2 adds 21 and 82 to get 103.,21+82,103,R,The child combines the start with the total instead of finding the missing change.
+s06-R-close,R9 splits the labels into 33 and 34.,33+34,67,S,The two parts fall one short of 68.
+s06-R-close,R13 subtracts 13 from 49 to get 36.,49-13,36,T,Code only if fewer drove the subtraction despite the larger shelf being unknown.
+s06-T-close,T ends with 91 folders.,36+55,91,U,The second panel omits the removal.
