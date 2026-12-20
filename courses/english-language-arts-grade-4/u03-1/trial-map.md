@@ -8,7 +8,7 @@ teacher_note: Keep this unjudged note in the dated folder. Use only nonreserved 
 ---
 # Story-map
 
-Choose one labor you have read.
+Map the stables labor from today’s reading.
 
 Who? _______________________________________________
 
