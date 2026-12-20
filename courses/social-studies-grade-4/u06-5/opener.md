@@ -20,7 +20,7 @@ Water, land and resources offer possibilities; people choose uses, build systems
 
 specialize: a business that makes mostly one kind of thing, extended to a worker's learned skill; trade: goods move from where they are made to where they are sold; opportunity cost: the next-best thing given up, not the price, not every other choice; goods and services: a thing you can hold, work done for you.
 
-These terms and routines were looked up in the subject ledger. Give independent reminders whenever an earlier grade 4 record is only planned. No lower-grade check case is reused here. Consent was taught on grade 3 day 125; the day 127 citation in the prose plan is a later review. Source-sourcing includes audience from day 126. The ledger marks equal-year spacing on day 91; do not presume a different planned timeline citation has been taught.
+These terms and routines were looked up in the subject ledger. Give independent reminders whenever an earlier grade 4 record is only planned. No lower-grade check case is reused here. Consent was taught on grade 3 day 125; the day 127 citation in the prose plan is a later review. Source-sourcing includes audience from grade 3 day 126. The ledger marks equal-year spacing on day 91; do not presume a different planned timeline citation has been taught.
 
 ## Timing, turns and feedback
 
