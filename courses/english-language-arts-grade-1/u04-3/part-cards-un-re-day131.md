@@ -7,4 +7,4 @@ credit: ours
 ---
 # Part cards, un- and re-
 
-Two part cards, un- (the opposite) and re- (again), and root cards. Day 131 roots: safe, load, pack, paint, fill. Day 135 roots: lock, wrap, build, plant. Pairs sort each root under un-, re-, or both.
+Two part cards, un- (the opposite) and re- (again), and root cards. Day 131 roots: safe, place, load, pack, paint, fill. Day 135 roots: lock, wrap, build, plant. Pairs sort each root under un-, re-, or both.

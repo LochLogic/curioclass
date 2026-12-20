@@ -15,4 +15,4 @@ Three picture cards for each child to place on the frame: a hole in a tree, chil
 
 Four strips for the Warm-up, a hand picture and an eye picture: "Both children tell a grown-up." "Mia tells the helper and Omar tells the guard." "The glove is red." "The scarf is long."
 
-Day 135 uses the same frame with the six protection strips: "Look from far away." "The law protects wild birds." "Steps inside help baby birds climb." "Twenty boxes were built." "A cavity is a hole in a tree." "Boxes help birds that nest in holes." Its three picture cards are boards with labels, children far from a nest looking up, and a bluebird at a box.
+Day 135 uses the same frame with the six protection strips: "Look from far away." "The law protects wild birds." "Steps inside help baby birds climb." "Twenty boxes were built." "A cavity is a hole in a tree." "Boxes help birds that nest in holes." Its three picture cards are a nest box with steps inside, children far from a nest looking up, and a bluebird at a box.
