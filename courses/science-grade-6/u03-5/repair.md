@@ -8,7 +8,7 @@ credit: ours
 
 # Repair strips
 
-Choose one line. Fold the last column under. Make your own mark before checking.
+Try the line your teacher marked. Fold the last column under. Make your own mark before checking.
 
 | Strip | Try | Check |
 | --- | --- | --- |

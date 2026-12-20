@@ -16,4 +16,4 @@ Invented for practice.
        ~~~   stream  / soil
            groundwater
 
-Plant ____   Ice ____   Rain ____   Soil ____   Energy ____   Downhill flow ____
+Plant ____   Ice ____   Rain ____   Soil ____   Energy ____
