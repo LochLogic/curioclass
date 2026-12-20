@@ -401,7 +401,7 @@ fractions and percent only, taught in earlier grades; no statistics beyond readi
    FESPACO, Feelings of Mountains and Waters, Waste Land, Mana Waka, Chalabi's charts). The
    films linked to the National Film Board of Canada's site are not openly licensed, so they are linked, never
    embedded or used as unseen check items. Bead Game is not free there (checked December 2026): a paid digital copy,
-   whose $3.99 classroom licence covers one class in Canada only, so a school outside Canada buys the $99
+   whose $3.99 classroom license covers one class in Canada only, so a school outside Canada buys the $99
    institutional copy after confirming its terms with the NFB, or the film is described in our own words and linked.
 7. **National time figure.** STANDARD.md 3.4's media arts row is settled for K to 8; for 9 to 12 the 120-hour level
    descriptor sets the dose, so this frame states no weekly figure. The visual and media arts association's high
