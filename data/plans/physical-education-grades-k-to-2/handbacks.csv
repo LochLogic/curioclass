@@ -45,16 +45,20 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s01-X13c,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
 13,14,s01-X13d,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
 14,15,s02-X14,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+14,15,s02-P14-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+14,15,s02-P14-2,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 15,16,s02-X15a,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 15,16,s02-X15b,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+15,16,s02-P15-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 16,17,s02-X16,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 17,18,s02-X17,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+17,18,s02-P17-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 18,19,s02-X18,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 19,20,s02-X19,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 20,21,s02-X20,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+21,22,s02-X21,Warm-up,3,,Return the finish only. Save assessment feedback for after all checks.
 21,23,s02-E4,Groups,3,,One private cue during marching for all four records. Retry by cue without changing marks.
 21,23,s02-E2,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
-21,22,s02-X21,Warm-up,3,,Return the finish only. Save assessment feedback for after all checks.
 22,23,s02-E3,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
 22,23,s02-E1a,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
 22,23,s02-E1b,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
@@ -63,10 +67,6 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s02-X23b,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
 23,24,s02-X23c,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
 23,24,s02-X23d,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
-14,15,s02-P14-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
-14,15,s02-P14-2,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
-15,16,s02-P15-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
-17,18,s02-P17-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
 24,25,s03-X24a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
 24,25,s03-X24b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
 25,26,s03-X25a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
@@ -78,14 +78,14 @@ from_day,to_day,what,where,minutes,error,note
 30,31,s03-X30a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
 30,31,s03-X30b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
 30,31,s03-X30c,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+31,32,s03-X31a,assessment,1,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,32,s03-X31b,assessment,0,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,33,s03-X31a,assessment,1,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,33,s03-X31b,assessment,0,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
 31,34,s03-E4a,Groups,3,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
 31,34,s03-E4b,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
 31,34,s03-E4c,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
 31,34,s03-E4d,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
-31,32,s03-X31a,assessment,1,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
-31,33,s03-X31a,assessment,1,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
-31,32,s03-X31b,assessment,0,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
-31,33,s03-X31b,assessment,0,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
 32,34,s03-E1a,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
 32,34,s03-E2a,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
 32,34,s03-E3a1,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
@@ -121,16 +121,16 @@ from_day,to_day,what,where,minutes,error,note
 44,45,sC-E44-1 sC-E44-2 sC-E44-3 sC-E44-4 sC-E44-5 sC-E44-6 sC-E44-7 sC-E44-8 sC-E44-9,Groups,2,,One private cue per child across these observations. Three groups of five at eight seconds each while stepping.
 46,47,s05-X46,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 47 drops, return on 48."
 47,48,s05-X47,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
-48,59,s05-E8,Groups,3,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
 48,49,s05-X48,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 49 drops, return on 50."
+48,59,s05-E8,Groups,3,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
 49,50,s05-X49,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
 50,51,s05-X50,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
 51,52,s05-X51,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
 52,53,s05-X52,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
 53,54,s05-X53,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 54 drops, return on 55."
 54,55,s05-X54,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
-55,59,s05-E7,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
 55,56,s05-X55,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+55,59,s05-E7,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
 56,59,s05-E2,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
 57,59,s05-E3,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
 57,59,s05-E1,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
@@ -154,8 +154,8 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s06-X62b,Warm-up,0,,Six ten-second private cues during movement. Everyone retries. Share the minute across both rows. If 63 drops return on 64.
 63,64,s06-X63,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Offer another comparison for no change.
 64,65,s06-X64,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Revisit after fresh movement.
-65,67,s06-E3a,Groups,3,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
 65,66,s06-X65,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Use the first minute of the five-minute stop review.
+65,67,s06-E3a,Groups,3,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
 66,67,s06-E1,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
 66,67,s06-E3b,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
 66,67,s06-E2a,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
@@ -167,3 +167,14 @@ from_day,to_day,what,where,minutes,error,note
 67,68,s06-X67d,Warm-up,0,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
 68,70,sC-E68-1 sC-E68-2 sC-E68-3 sC-E68-4 sC-E68-5 sC-E68-6 sC-E68-7 sC-E68-8 sC-E68-9 sC-E68-10 sC-E68-11 sC-E68-12,Groups,2,,One private priority across the observed items only. Fifteen children at eight seconds each. Leave the two unused early options blank.
 69,70,sC-E69-1 sC-E69-2 sC-E69-3 sC-E69-4 sC-E69-5 sC-E69-6 sC-E69-7 sC-E69-8 sC-E69-9 sC-E69-10 sC-E69-11 sC-E69-12,Groups,2,,One private priority across the observed items only. Fifteen children at eight seconds each. Leave the two unused early options blank.
+71,72,s07-X71,Warm-up,3,,Six private cues and posture retry. Return on 73 if 72 drops.
+72,73,s07-X72,Warm-up,3,,Six private cues and a sensation retry.
+73,74,s07-X73a s07-X73b,Warm-up,3,,Return tempo and effects separately. G follows here and B during On your own. Move to 75 if 74 drops.
+74,75,s07-X74,Warm-up,3,,Six cues in motion and a fresh exchange.
+75,76,s07-X75a s07-X75b,Warm-up,3,,Return both prompts together. Move to 77 if 76 drops.
+76,77,s07-X76,Warm-up,3,,Six reminders and a fresh description.
+77,78,s07-X77,Warm-up,3,,Use an anonymous contrast and new gesture for all. No slip identification.
+78,79,s07-X78,Warm-up,5,,Six short cues inside one combined landing repair. One focus per child.
+78,80,s07-E4,Groups,0,E,Return conduct within the same private cue round as day 79. Rehearse after pending replies.
+79,80,s07-E1 s07-E2 s07-E3,Groups,5,,"One private priority across all evidence during review, ten seconds each for thirty. Hear pending replies before help. Use final waves for deferred retries."
+80,90,s07-X80,Groups: return and repair,10,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
