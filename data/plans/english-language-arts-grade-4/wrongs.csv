@@ -1502,3 +1502,21 @@ s03-P114-spell1,revision,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P114-spell2,direction,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P114-parts,conclusion,,,Q,Whole word repeated without analysis.
 s03-P114-sense,the opening words,,,X,Unrelated sense.
+s03-P81-open,sack,,,x,"Revisit this part. Accept costs, money or another word indicating expense in context."
+s03-P82-open,"Decision to study, with the study last",,,x,Revisit this part. The arrow runs from the route study to the decision to build.
+s03-P83-open,New York City as a stop on the canal itself,,,x,"Revisit this part. Accept a place on the canal line such as Albany, the Mohawk Valley or Buffalo."
+s03-P84-open,1816,,,x,Revisit this part. 1808
+s03-P85-open,Only a character name,,,x,"Revisit this part. Accept a message supported by both maps or both entries, such as noticing ordinary sounds matters."
+s03-P87-open,The date of copying the note,,,x,"Revisit this part. Accept a matching maker and source date, such as Citizens of New York and 1816."
+s03-P88-open,The court,,,x,Revisit this part. The Onondaga Nation
+s03-P89-open,The modern history writer,,,x,Revisit this part. The commissioners
+s03-P90-open,Hudson River,,,x,Revisit this part. Genesee River
+s03-P81-recall,inter,,,x,Revisit this part. rupt
+s03-P82-recall,Only the waterway definition,,,x,"Revisit this part. A canal is a waterway people build, and its route connects loading places. Accept equivalent complete combinations preserving both ideas."
+s03-P83-recall,e,,,x,Revisit this part. ject
+s03-P84-recall,Two names for the same route,,,x,"Revisit this part. One route would use Lake Ontario, but another would reach Lake Erie by inland canal. Accept equivalent combinations preserving both routes."
+s03-P85-recall,ible,,,x,Revisit this part. aud
+s03-P87-recall,Only the definition,,,x,"Revisit this part. The writers argued for canal navigation, which means traveling by water. Accept other complete combinations preserving both ideas."
+s03-P88-recall,Initial a,,,x,Revisit this part. Accept the o for the unstressed vowel or the vowel group io with a correct explanation.
+s03-P89-recall,A claim that the state had paid,,,x,Revisit this part. Opponents questioned the cost and asked how the state would pay. Accept equivalent combinations.
+s03-P90-recall,re,,,x,Revisit this part. form
