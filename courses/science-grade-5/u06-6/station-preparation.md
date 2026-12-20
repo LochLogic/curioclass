@@ -25,7 +25,7 @@ fifteen seconds finish. Each child pours once in the first five cycles; sixth re
 One adult observes 30 individual pours plus six repeats at 25 seconds each, 900 seconds total.
 The six groups also use 90 seconds each for planning and notes, another 540 seconds.
 Record actual named actions on the separate action roster. No feedback or points during sitting.
-Two minutes initial safety and four distributed transition minutes are outside observed turns.
+Two minutes initial safety; four minutes issuing goggles and gloves to groups 1 and 2, seating groups, prewetting and staging group 1's portions. Between groups the apparatus is idle 90 seconds (45 seconds finished group's notes and finish, 45 seconds next group's planning, both at desks): empty and rinse into the sediment container, towel, prewet equally, stage six stirred portions. Rehearse this 90-second reset too; if it cannot fit, select the held backup record.
 Only the active group handles. Waiting students work independently and wash at supervised nearby places afterward.
 Each child has individual goggles and nonlatex gloves. Never share goggles between station turns.
 Last-group cleanup: one waste/surface, one parallel goggle care, three soap/water washing minutes.

@@ -8,7 +8,7 @@ credit: ours
 
 # Separate causal strips
 
-Invented for practice. Cut along the table rows.
+Invented for practice. Use one row for each link.
 Trace the teaching chain together. Finish one strip on your own before sharing.
 
 ## One teaching chain
