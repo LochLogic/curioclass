@@ -288,13 +288,13 @@ science-grade-6,u04-4,109,case,E109 continents Ardo and Bel,invented for practic
 science-grade-6,u04-4,110,case,E110 folded column under flat limestone,invented for practice; exit only; day 110,written,
 science-grade-6,u04-4,111,case,"E111 town history strip, 1 cm for 100 years",invented for practice; exit only; day 111,written,
 science-grade-6,u04-4,112,case,E112 600-kilometer inland belt and two reconstructions,invented for practice; exit only; unit plan field 5; day 112,written,
-science-grade-6,u04-5,,term,dissolve: material spreads through water in parts too small to see,"review of science-grade-5 u01-2 day 5; limestone dissolution, day 113",planned,no
-science-grade-6,u04-5,,term,groundwater,"review of science-grade-6 u03-3, planned only, use the written grade 5 definition on day 113",planned,no
-science-grade-6,u04-5,,term,rock cycle: rock material changes by more than one route and is never used up,"day 114, first assembled",planned,yes
-science-grade-6,u04-5,,model,complete rock cycle with interior and solar energy,day 114; not scored as such,planned,
-science-grade-6,u04-5,,case,marine fossil near the summit of Mount Everest,unit anchor resolved day 114; fact as stated on the base text's unit page,planned,
-science-grade-6,u04-5,,case,E113 Fern Valley limestone cave,invented for practice; exit only,planned,
-science-grade-6,u04-5,,case,Juniper Basin items R and P,"invented for practice, independent assessment drafts on day 114 and revisions on day 115 only",planned,
+science-grade-6,u04-5,113,term,dissolve: material spreads through water in parts too small to see,"review of science-grade-5 u01-2 day 5; limestone dissolution, day 113; review of science-grade-5 u01-2 day 5",written,no
+science-grade-6,u04-5,113,term,groundwater,"review of science-grade-6 u03-3, planned only, use the written grade 5 definition on day 113; review of science-grade-6 u03-3 day 63",written,no
+science-grade-6,u04-5,114,term,rock cycle: rock material changes by more than one route and is never used up,"day 114, first assembled",written,yes
+science-grade-6,u04-5,114,model,complete rock cycle with interior and solar energy,"day 114; not scored as such; day 114, connect a surface loop and a separate melt route",written,
+science-grade-6,u04-5,114,case,marine fossil near the summit of Mount Everest,"unit anchor resolved day 114; fact as stated on the base text's unit page; day 114, distinguish regional evidence from the invented structure model",written,
+science-grade-6,u04-5,113,case,E113 Fern Valley limestone cave,invented for practice; exit only,written,
+science-grade-6,u04-5,114,case,Juniper Basin items R and P,"invented for practice, independent assessment drafts on day 114 and revisions on day 115 only; day 114 independent drafts, day 115 revision only",written,
 science-grade-6,u01-1,1,routine,"safety start: stop signal, safety glasses, beams below eye level and into the box only, taped edges left alone, damage reported, timed put-away","practiced day 2 for 35 minutes; course safety page still to make; review of science-grade-4 u01-1 day 1, extended to low beams",written,
 science-grade-6,u01-1,1,routine,"question board: notices become written questions sorted into viewing position, illumination, material and observer",review of science-grade-5 u01-1 day 1; extended to written questions sorted four ways; review of science-grade-5 u01-1 day 1,written,
 science-grade-6,u01-1,2,model,"light-ray model, source to object to eye (review)",review of science-grade-4 u06-1 day 95; retrieved day 2 with movable arrow cards; review of science-grade-4 u06-1 day 95,written,
@@ -827,17 +827,17 @@ science-grade-6,u04-4,110,term,geologic time scale: organizes Earth history usin
 science-grade-6,u04-4,111,term,billion: a thousand million,day 111,written,yes
 science-grade-6,u04-4,112,case,inland belt with compressed bands and a gap,"day 112, lesson 12 or invented fallback, no paired reconstructions; day 112",written,
 science-grade-6,u04-4,111,investigation,scale Earth history and locate six events with removable cards,"day 111, individual paper scale retained without points; day 111",written,
-science-grade-6,u04-5,,term,glacier: a slowly moving mass of land ice,"review of science-grade-5 u05-3 day 92, ice transport on day 113",planned,no
-science-grade-6,u04-5,,term,groundwater: water in spaces below the land surface,"review of science-grade-5 u05-3 day 92, day 113 cave evidence",planned,no
-science-grade-6,u04-5,,model,surface transport linked to the water cycle and gravity,"review of science-grade-6 u03-3, planned only, days 113 and 114",planned,
-science-grade-6,u04-5,,routine,return written evidence cues without answers before independent revision,used on day 114; review of science-grade-6 u03-5 days 73 to 76 (written evidence cues returned without answers),planned,
-science-grade-6,u04-5,,term,dissolution: the process of dissolving,"day 113, limestone removed in groundwater",planned,yes
-science-grade-6,u04-5,,term,landslide: rock or soil moving down a slope,"day 113, sudden change",planned,yes
-science-grade-6,u04-5,,case,"groundwater, surface transport and sudden change observation sort","day 113, twelve practice cards, separate from Cedar",planned,
-science-grade-6,u04-5,,case,"E114 Sable Cut, bent shell layer above a stream","invented for practice, independent fossil exit only",planned,
-science-grade-6,u04-5,,model,wave height from rest and spacing between peaks,"review of science-grade-4 u03-1 day 42, readiness only on day 115",planned,
-science-grade-6,u04-5,,term,"encode, decode and code key","review of science-grade-4 u03-3 day 49, day 115 readiness",planned,no
-science-grade-6,u04-5,,case,"wave grid pair and taller third wave, map ready and record saved pulses","day 115 unit 5 readiness, s05 field 4, invented for practice",planned,
+science-grade-6,u04-5,113,term,glacier: a slowly moving mass of land ice,"review of science-grade-5 u05-3 day 92, ice transport on day 113; review of science-grade-5 u05-3 day 92",written,no
+science-grade-6,u04-5,113,term,groundwater: water in spaces below the land surface,"review of science-grade-5 u05-3 day 92, day 113 cave evidence; review of science-grade-5 u05-3 day 92",written,no
+science-grade-6,u04-5,113,model,surface transport linked to the water cycle and gravity,"review of science-grade-6 u03-3, planned only, days 113 and 114; review of science-grade-6 u03-3 day 64",written,
+science-grade-6,u04-5,114,routine,return written evidence cues without answers before independent revision,used on day 114; review of science-grade-6 u03-5 days 73 to 76 (written evidence cues returned without answers); review of science-grade-6 u03-5 day 74,written,
+science-grade-6,u04-5,113,term,dissolution: the process of dissolving,"day 113, limestone removed in groundwater",written,yes
+science-grade-6,u04-5,113,term,landslide: rock or soil moving down a slope,"day 113, sudden change",written,yes
+science-grade-6,u04-5,113,case,"groundwater, surface transport and sudden change observation sort","day 113, twelve practice cards, separate from Cedar",written,
+science-grade-6,u04-5,114,case,"E114 Sable Cut, bent shell layer above a stream","invented for practice, independent fossil exit only",written,
+science-grade-6,u04-5,115,model,wave height from rest and spacing between peaks,"review of science-grade-4 u03-1 day 42, readiness only on day 115; review of science-grade-4 u03-1 day 42",written,
+science-grade-6,u04-5,115,term,"encode, decode and code key","review of science-grade-4 u03-3 day 49, day 115 readiness; review of science-grade-4 u03-3 day 49",written,no
+science-grade-6,u04-5,115,case,"wave grid pair and taller third wave, map ready and record saved pulses","day 115 unit 5 readiness, s05 field 4, invented for practice",written,
 science-grade-6,u05-1,,text,"non-graphic Japan account, coastal map and residual traces at 21418 and 21413","116, s05 agency and buoy records, source to check",planned,
 science-grade-6,u05-1,,case,two roof models under identical rain and trial time,"116 retrieval only, invented for practice",planned,
 science-grade-6,u05-1,,term,lessen: make smaller,"review of science-grade-3 u06-3 day 108, extend to coastal hazards",planned,no
@@ -1214,3 +1214,20 @@ science-grade-6,u04-4,111,skill,test a timeline scale for fit and equal spacing 
 science-grade-6,u04-4,112,term,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-6 u02-5 day 43,written,no
 science-grade-6,u04-4,112,skill,use a local fold and regional repetition to infer an earlier collision,day 112,written,
 science-grade-6,u04-4,112,case,Appalachian Valley and Ridge folded sedimentary beds,U4S19 with separate invented local sketch,written,
+science-grade-6,u04-5,113,term,weathering: breaking rock material down,review of science-grade-6 u04-1 day 94,written,no
+science-grade-6,u04-5,113,term,erosion,review of science-grade-6 u04-1 day 94,written,no
+science-grade-6,u04-5,113,model,mountain height change as uplift minus thickness removed over the same interval,review of science-grade-6 u04-3 day 104,written,
+science-grade-6,u04-5,113,skill,separate extent and duration when comparing rapid and gradual surface changes,"day 113, local through global records",written,
+science-grade-6,u04-5,113,model,repeated removal of dissolved limestone widens underground cracks,"day 113, supplied cave observations",written,
+science-grade-6,u04-5,113,case,Cedar Basin surface explanation extended on the original,review of science-grade-6 u04-4 day 112,written,
+science-grade-6,u04-5,114,skill,"test marine origin, compression and exposure against separate evidence","day 114, summit clues and limits of a fold",written,
+science-grade-6,u04-5,114,term,deformation: a change in rock shape,review of science-grade-6 u04-3 day 102,written,no
+science-grade-6,u04-5,114,term,uplift: land raised where plates meet,review of science-grade-6 u04-3 day 103,written,no
+science-grade-6,u04-5,114,term,compaction: pressure packs grains closer together,review of science-grade-6 u04-2 day 98,written,no
+science-grade-6,u04-5,114,term,cementation: minerals bind sediment grains together,review of science-grade-6 u04-2 day 98,written,no
+science-grade-6,u04-5,114,term,deposition,review of science-grade-6 u04-2 day 98,written,no
+science-grade-6,u04-5,114,term,crystallization: crystals grow as melted rock cools to solid,review of science-grade-6 u04-3 day 105,written,no
+science-grade-6,u04-5,114,case,"removal contrasts with a crack, bank and pond","day 114, invented parallel warm-up cards",written,
+science-grade-6,u04-5,115,routine,"private readiness sort with separate height, spacing and code flags","day 115, separate ungraded routes to day 117",written,
+science-grade-6,u04-5,115,routine,compare a cited model mark with a cue after closing revisions,"day 115, one private next evidence step",written,
+science-grade-6,u04-5,115,routine,revise original products independently from written feedback,review of science-grade-6 u04-5 day 114,written,
