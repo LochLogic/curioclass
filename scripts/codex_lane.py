@@ -4,7 +4,8 @@ r"""One Codex lane per subject: the course-run queue (docs/COURSE-RUN.md stages 
     python -X utf8 scripts/codex_lane.py status [<subject>]     done, next and any wait, per lane
     python -X utf8 scripts/codex_lane.py done <subject> <key>   the lead marks a waiting step done (a retool stop, ...)
     python -X utf8 scripts/codex_lane.py lead-commit "<message>" <path> ...   the lead's own commit, under the lanes' lock
-    python -X utf8 scripts/codex_lane.py --self-test             the in-lane reads and day rewrites, on a temp tree
+    python -X utf8 scripts/codex_lane.py --self-test             the in-lane reads, fix loop, reads-only mode, day rewrites
+                                                                 and green-parent cap, on a temp tree
 
 Cory, 2026-11-25: Codex resumes the core days, one terminal per subject, so trouble or a restart in one subject never
 touches another. Each lane is its own process; it climbs its subject's ladder (LANES) grade by grade. A course's queue
@@ -64,13 +65,39 @@ show green with no Claude read. A FAIL gets one Codex fix round on its FIRMs (la
 second FAIL stays filed for Claude's fix pass. build/lanes/<lane>/read-queue.txt lists every section the lane wrote that
 is not green: contributor PASS awaiting Claude's final, contributor FAIL needing a fix pass, or no contributor read yet.
 With the switch on, the ahead cap counts a section green only once a Claude read holds it.
+Fix rounds until clean (Lemay, 2026-12-20; CURIO_FIX_ROUNDS=N, default 1 as above): a contributor FAIL gets up to N
+Codex fix rounds, each followed by a cold re-read (a fresh codex_read.py session on the same brief; no earlier report
+reaches the reader). With N > 1 a re-read covers the nodes the fix changed and every node an in-lane read failed, so
+each day gets its own verdict. The loop stops at the first clean re-read, when a fix round changes no file, when a
+round's FIRM count (FIRM rows of the failing reports) does not drop, or after round N; the FAIL then stays filed for
+Claude. read-fixes.json holds the round, so a restart resumes it; read-tried.json lists FAILs a loop gave up on.
+Reads-only lanes (Lemay, 2026-12-20; a build/lanes/<lane>/READS_ONLY file, or CURIO_READS_ONLY=1 or a comma list):
+the lane runs no queue job and honours no WAITING; pass after pass (pulling main first) it runs the contributor read
+and fix loop on every section of its courses that is not green and not awaiting Claude: a Claude FAIL on file first,
+then a contributor FAIL, then sections with no read, each group this lane's own sections oldest first, then the other
+sections with a plan in its ladder's courses. Left out: FAILs a loop gave up on, sections with days part written, a
+chain section whose unit plan or anything above is not green (a fix would fail the chain lock), another lane's retrofit
+course, and other agents' units claimed by a unit/ branch. A READS_ONLY file holding the word "mine" limits it to the
+lane's own sections. It waits out the soft floor and usage-limit pauses, and ends with a summary once a pass starts
+no read and no fix. Contributor reads are never --final and never turn a core node green (as above).
+Green-parent cap lift (Lemay, 2026-12-20; CURIO_AHEAD_GREEN_PARENT=1): a section whose unit plan node (chain.parent_of,
+else unit:<course>:<N>) a Claude read holds on the lane's merged main (a trusted final in a chain course; elsewhere a
+held row by a Claude reader that is not a contributor) does not count toward CURIO_AHEAD. The cap holds elsewhere.
 Day rewrites (CURIO_DAY_REWRITE=1, or a comma list of lanes): after a DAY job the lane records the hashes of each
 section's plan file and its parts.csv and items.csv rows (stamp.file_hash, build/lanes/<lane>/day-plans.json); when
 they change later, the section's written days that do not hold a read are rewritten in place by a DAY job before the
 section's contributor read. Rewrites and reads run inside the ahead cap's wait, so the cap never blocks them.
 
+Held pages stay (Lemay, 2026-12-20): a CLEANUP job and the key prep fix never change a page a read holds. Before
+either job the lane notes every node of the course that holds in stamp.py; before the commit, each of those that no
+longer holds gets its files put back to HEAD (Lane.keep_held, like keep_scope for days.csv). The job's version is kept
+as a diff in docs/reviews/<course>/held-proposals/ and listed in docs/reviews/<course>/held-proposals.csv, committed
+with the job so they ride the lane's pull request to main; a pass after the run applies or drops each one. Nodes
+that held no read keep the job's edits. Every other job kind is unchanged.
+
 State (git-ignored), build/lanes/<subject>/: run.log, done.txt, usage.csv, WAITING, <course>/ (queue) and jobs/
-(each Codex session's events and last message); reads/ (raw read reports), read-queue.txt, day-plans.json.
+(each Codex session's events and last message); reads/ (raw read reports), read-queue.txt, read-fixes.json,
+read-tried.json, day-plans.json, READS_ONLY (the lead's flag).
 """
 import csv
 import ctypes
@@ -168,6 +195,16 @@ AHEAD_KINDS = {'SEC', 'DATA', 'DAY'}
 # a comma list of lane names for those lanes only (the lanes share one .cmd).
 LANE_READS = os.environ.get('CURIO_LANE_READS', '').strip()
 DAY_REWRITE = os.environ.get('CURIO_DAY_REWRITE', '').strip()
+# Fix rounds until clean, reads-only lanes and the ahead cap under a green unit (Lemay 2026-12-20, for the Codex pool
+# outside math and ELA: each Claude final read should find a section Codex already read clean). CURIO_FIX_ROUNDS=N: a
+# contributor FAIL gets up to N fix rounds, each with a cold re-read (default 1, the 2026-12-19 behavior).
+# CURIO_READS_ONLY ('1' or a comma list of lanes) or a build/lanes/<lane>/READS_ONLY file: the lane runs no queue job,
+# only the contributor read and fix loop, then ends. CURIO_AHEAD_GREEN_PARENT=1: a section whose unit plan node a
+# Claude read holds does not count toward CURIO_AHEAD.
+FIX_ROUNDS = max(1, int(os.environ.get('CURIO_FIX_ROUNDS', '1') or 1))
+READS_ONLY = os.environ.get('CURIO_READS_ONLY', '').strip()
+AHEAD_GREEN_PARENT = os.environ.get('CURIO_AHEAD_GREEN_PARENT', '').strip() not in ('', '0')
+FIRM_ROW = re.compile(r'^\s*\|[^\n]*\|\s*\**\s*FIRM\s*\**\s*\|', re.M | re.I)   # a findings table row whose severity is FIRM
 LANE_READER = 'Codex lane read'          # the reader name on every stamp an in-lane read files (never --final)
 LANE_REPORT = 'stamp-read-lane-'         # the filed name of every in-lane read report under docs/reviews/<course>/
 READ_DIR = ROOT / 'docs' / 'pipeline' / 'shared' / 'curriculum' / 'lane-reads'
@@ -315,6 +352,7 @@ class Lane:
         self.pause_until = 0.0
         self.skip_key = set()
         self.read_errors = set()     # (course, section, nodes) whose in-lane read could not be filed this run
+        self.acted = 0               # contributor reads and fix rounds started this run (the reads-only loop's progress)
 
     @property
     def gen(self):
@@ -604,6 +642,8 @@ class Lane:
             if self.extras() and not self.read_pass():
                 return False
             left = not_green(self.written_sections(exempt), strict=self.reads_on())
+            if AHEAD_GREEN_PARENT:            # a section under a unit plan a Claude read holds does not count
+                left = [cs for cs in left if not parent_green(*cs)]
             if len(left) < AHEAD:
                 if told and w.exists():
                     w.unlink()
@@ -613,8 +653,9 @@ class Lane:
                 return True
             if self.stopped():
                 return False
-            text = '%d section(s) written by this lane are not green (cap CURIO_AHEAD=%d): %s' % (
-                len(left), AHEAD, ' '.join('%s:%s' % cs for cs in left))
+            text = '%d section(s) written by this lane are not green%s (cap CURIO_AHEAD=%d): %s' % (
+                len(left), ' under a unit plan not green' if AHEAD_GREEN_PARENT else '', AHEAD,
+                ' '.join('%s:%s' % cs for cs in left))
             if text != told:
                 w.write_text('%s\nkey: ahead:%s\n%s %s %s waits: %s\n' % (now(), self.subj, course, step['num'],
                                                                          step['kind'], text), encoding='utf-8')
@@ -626,7 +667,110 @@ class Lane:
 
     # ------------------------------------------------------------ in-lane reads and day rewrites (2026-12-19)
     def reads_on(self):
-        return self.subj not in RETRO and switch_on(LANE_READS, self.subj)
+        return self.subj not in RETRO and (switch_on(LANE_READS, self.subj) or self.reads_only())
+
+    def reads_only(self):
+        """CURIO_READS_ONLY ('1' or a comma list of lanes) or build/lanes/<lane>/READS_ONLY: no queue job, only the
+        contributor read and fix loop (reads_loop)."""
+        return self.subj not in RETRO and (switch_on(READS_ONLY, self.subj) or (self.dir / 'READS_ONLY').exists())
+
+    def reads_scope(self):
+        """'mine' when the READS_ONLY file says so (only the sections this lane wrote), else 'all' (also the other
+        written sections of the lane's courses)."""
+        f = self.dir / 'READS_ONLY'
+        return 'mine' if f.exists() and 'mine' in f.read_text(encoding='utf-8').lower().split() else 'all'
+
+    def course_sections(self, course):
+        """['N.M'] of every section of a course with a written plan, in order."""
+        secs = {s.strip() for s in day_sections(course).values() if re.fullmatch(r'\d+\.\d+', s.strip())}
+        return sorted((s for s in secs if section_file(course, s).exists()), key=lambda s: [int(x) for x in s.split('.')])
+
+    def scope_sections(self, claims=False):
+        """[(course, 'N.M')] the reads-only loop covers: this lane's sections oldest first, then (scope 'all') the
+        other sections with a plan in its courses, another lane's retrofit course left out; claims: also leave out
+        those units a unit/ branch claims (one agent per unit)."""
+        out = self.lane_sections()
+        if self.reads_scope() == 'all':
+            have = set(out)
+            for course in LANES[self.subj]:
+                if any(course in cs for lane, cs in RETRO.items() if lane != self.subj):
+                    continue
+                secs = [s for s in self.course_sections(course) if (course, s) not in have]
+                taken = set(claimed(course, sorted({int(s.split('.')[0]) for s in secs}))) if secs and claims else set()
+                out += [(course, s) for s in secs if int(s.split('.')[0]) not in taken]
+        return out
+
+    def reads_candidates(self):
+        """The reads-only loop's sections, in order: those with a Claude FAIL on file (a final reader waits on them),
+        then those with a contributor FAIL, then those with no read on their text; within each, this lane's own
+        sections oldest first, then (scope 'all') the other sections of its courses in course and section order.
+        Left out: sections green or awaiting Claude (a contributor PASS), a FAIL its fix loop already gave up on
+        (read-tried.json), sections whose days are part written, a chain
+        section whose unit plan or anything above it is not green (a fix there would fail the chain lock), another
+        lane's retrofit course, and units a unit/ branch claims (others only)."""
+        import stamp
+        import chain
+        groups, tried = ([], [], []), self._json('read-tried.json')
+        for c, s in self.scope_sections(claims=True):
+            try:
+                st, unwritten = section_state(c, s)
+                sn, days = section_nodes(c, s)
+                if sn is None or st not in ('fail', 'none') or (any(w for _, _, w in days) and unwritten):
+                    continue
+                if chain.is_chain(c) and not all(chain.green(a) for a in chain.ancestors(sn)):
+                    continue
+                if st == 'none':
+                    groups[2].append((c, s))
+                    continue
+                nodes = [n for n in [sn] + [x for _, x, w in days if w] if n]
+                if set(self.fail_reports(c, s)) <= set(tried.get('%s|%s' % (c, s), [])) and \
+                        not any(node_state(n) == 'none' for n in nodes):
+                    continue                  # its fix loop gave up on this FAIL; it waits for Claude
+                claude = any(not ((stamp.latest().get(n) or {}).get('reader') or '').startswith(('Codex', 'gemini'))
+                             for n in [sn] + [x for _, x, w in days if w] if n and node_state(n) == 'fail')
+                groups[0 if claude else 1].append((c, s))
+            except Exception as e:            # a half-written table: leave the section for the next pass
+                self.log('reads-only: %s %s could not be read (%r); left out' % (c, s, e))
+        return groups[0] + groups[1] + groups[2]
+
+    def reads_loop(self):
+        """Reads-only mode: no queue job runs. Pass after pass (pulling main first, so Claude's reads count), the lane
+        runs the contributor read and fix loop (read_section with refix) on reads_candidates(), waiting out the soft
+        floor and usage-limit pauses, until a pass starts no read and no fix round; then it writes read-queue.txt, logs
+        a summary and ends."""
+        self.log('reads-only lane (%s sections): contributor reads and fix loops only, up to %d fix round(s) a FAIL; '
+                 'no queue job runs' % (self.reads_scope(), FIX_ROUNDS))
+        start, passes = self.acted, 0
+        while True:
+            if self.stopped():
+                self.log('STOP seen; reads-only lane ends')
+                return
+            self.sync()
+            reset_reads()
+            before, held = self.acted, False
+            for course, sec in self.reads_candidates():
+                if self.stopped():
+                    self.log('STOP seen; reads-only lane ends')
+                    return
+                reset_reads()
+                r = self.read_section(course, sec, refix=True)
+                if r is None:
+                    return
+                if r == 'hold':
+                    held = True
+                    break
+            passes += 1
+            if held:
+                while self.over_floor() and not self.stopped():
+                    time.sleep(POLL)
+                    self.sync()
+                continue
+            if self.acted == before:
+                break
+        reset_reads()
+        lines = self.write_read_queue(self.scope_sections())
+        self.log('reads-only lane done after %d pass(es): %d read(s) and fix round(s) started; %d section(s) not green '
+                 'remain (read-queue.txt)' % (passes, self.acted - start, len(lines)))
 
     def rewrite_on(self):
         return self.subj not in RETRO and switch_on(DAY_REWRITE, self.subj)
@@ -803,10 +947,11 @@ class Lane:
         return 'ok'
 
     # contributor reads
-    def read_section(self, course, sec):
+    def read_section(self, course, sec, refix=False):
         """The contributor read of a section's nodes not read on their text: the plan once written, the days once all
-        are written. A FAIL gets one fix round and one re-read (resumed after a restart: read-fixes.json). 'ok', 'hold'
-        or None (stopped)."""
+        are written. A FAIL gets the fix loop (fix_and_reread; resumed after a restart: read-fixes.json). refix (the
+        reads-only loop): a FAIL already on file (Codex's or Claude's) that no fix loop has tried starts one. 'ok',
+        'hold' or None (stopped)."""
         sn, days = section_nodes(course, sec)
         if sn is None or (any(w for _, _, w in days) and not all(w for _, _, w in days)):
             return 'ok'                       # no plan yet, or days still being written: read once all are
@@ -817,6 +962,15 @@ class Lane:
             pend = None
         if pend:
             return self.fix_and_reread(course, sec, pend)
+        if refix:
+            reps = self.fail_reports(course, sec)
+            if reps and not set(reps) <= set(self._json('read-tried.json').get(key, [])):
+                if self.over_floor():
+                    return 'hold'
+                pend = {'reports': reps, 'fixed': False, 'round': 1, 'firm': firm_count(reps)}
+                self.save_fix(key, pend)
+                self.log('%s %s: a FAIL on file (%s); the fix loop starts' % (course, sec, ', '.join(reps)))
+                return self.fix_and_reread(course, sec, pend)
         want = [n for n in [sn] + [x for _, x, w in days if w] if node_state(n) == 'none']
         if not want or (course, sec, tuple(want)) in self.read_errors:
             return 'ok'
@@ -831,10 +985,9 @@ class Lane:
         result, filed = res
         if result == 'pass':
             return 'ok'
-        pend = {'reports': [r for r in filed if r.endswith(('-fail.md',))] or filed, 'fixed': False}
-        fixes = self._json('read-fixes.json')
-        fixes[key] = pend
-        self._json('read-fixes.json', fixes)
+        reps = [r for r in filed if r.endswith(('-fail.md',))] or filed
+        pend = {'reports': reps, 'fixed': False, 'round': 1, 'firm': firm_count(reps)}
+        self.save_fix(key, pend)
         return self.fix_and_reread(course, sec, pend)
 
     def drop_fix(self, key):
@@ -843,62 +996,120 @@ class Lane:
         self._json('read-fixes.json', fixes)
 
     def fix_and_reread(self, course, sec, pend):
-        """One Codex fix round on a failed contributor read's FIRMs, then one re-read of the nodes it changed. A second
-        FAIL stays filed: the section waits in read-queue.txt for Claude's fix pass."""
+        """Codex fix rounds on a failed contributor read's FIRMs, each followed by a cold re-read of the nodes it changed
+        (contributor_read: a fresh codex_read session on the same brief; no earlier report reaches the reader). Up to
+        CURIO_FIX_ROUNDS rounds (default 1: one fix, one re-read). The loop stops at the first clean re-read, when a fix
+        round changes no file, when a round's FIRM count does not drop, or after the last round; a FAIL then stays filed
+        and the section waits in read-queue.txt for Claude's fix pass. read-fixes.json holds the round, the reports it
+        fixes and whether its fix ran, so a restart resumes where it stopped."""
         key = '%s|%s' % (course, sec)
-        if not pend.get('fixed'):
+        while True:
+            rnd = int(pend.get('round', 1))
+            if not pend.get('fixed'):
+                sn, days = section_nodes(course, sec)
+                import stamp
+                keep = sorted(f for n in [sn] + [x for _, x, w in days if w] if node_state(n) == 'green'
+                              for f in stamp.files_of(n))
+                reports = '\n\n'.join('=== %s ===\n%s' % (r, (ROOT / r).read_text(encoding='utf-8'))
+                                      for r in pend['reports'] if (ROOT / r).exists())
+                dnums = [d for d, _, w in days if w]
+                text = (READ_DIR / 'FIX.md').read_text(encoding='utf-8')
+                for k, v in (('course', course), ('sec', sec), ('uu', section_file(course, sec).stem),
+                             ('read', 'section %s and its days' % sec if dnums else 'section %s' % sec),
+                             ('days', ', '.join('%d' % a if a == b else '%d to %d' % (a, b) for a, b in runs(dnums))
+                              or '(none written yet)'), ('keep', ', '.join(keep) or 'none')):
+                    text = text.replace('{%s}' % k, v)
+                text += reports + NO_BROWSER + python_note() + packet(course, 'DAY', sec)
+                step = dict(num='rd%sf' % sec + ('' if rnd == 1 else str(rnd)), kind='PLAN-FIX', course=course,
+                            detail='read fix %s round %d' % (sec, rnd), file='', gate=None)
+                self.log('%s %s: read failed; Codex fix round %d of %d on its FIRMs'
+                         % (course, sec, rnd, FIX_ROUNDS))
+                self.acted += 1
+                res = self.one_job(course, step, text, 'read fix %s %s round %d' % (course, sec, rnd), gated=True)
+                if res is None:
+                    return None
+                if self.rewrite_on():
+                    self.record_plan(course, sec)
+                if not res[1]:
+                    self.log('%s %s: fix round %d changed no file (%s); the FAIL stands for Claude\'s fix pass'
+                             % (course, sec, rnd, res[0]))
+                    self.end_fix(key, pend['reports'])
+                    return 'ok'
+                pend['fixed'] = True
+                self.save_fix(key, pend)
+            reset_reads()
             sn, days = section_nodes(course, sec)
-            import stamp
-            keep = sorted(f for n in [sn] + [x for _, x, w in days if w] if node_state(n) == 'green'
-                          for f in stamp.files_of(n))
-            reports = '\n\n'.join('=== %s ===\n%s' % (r, (ROOT / r).read_text(encoding='utf-8'))
-                                  for r in pend['reports'] if (ROOT / r).exists())
-            dnums = [d for d, _, w in days if w]
-            text = (READ_DIR / 'FIX.md').read_text(encoding='utf-8')
-            for k, v in (('course', course), ('sec', sec), ('uu', section_file(course, sec).stem),
-                         ('read', 'section %s and its days' % sec if dnums else 'section %s' % sec),
-                         ('days', ', '.join('%d' % a if a == b else '%d to %d' % (a, b) for a, b in runs(dnums))
-                          or '(none written yet)'), ('keep', ', '.join(keep) or 'none')):
-                text = text.replace('{%s}' % k, v)
-            text += reports + NO_BROWSER + python_note() + packet(course, 'DAY', sec)
-            step = dict(num='rd%sf' % sec, kind='PLAN-FIX', course=course, detail='read fix %s' % sec, file='',
-                        gate=None)
-            self.log('%s %s: contributor read failed; one Codex fix round on its FIRMs' % (course, sec))
-            res = self.one_job(course, step, text, 'read fix %s %s' % (course, sec), gated=True)
-            if res is None:
-                return None
-            if self.rewrite_on():
-                self.record_plan(course, sec)
-            if not res[1]:
-                self.log('%s %s: the fix round changed no file (%s); the FAIL stands for Claude\'s fix pass'
-                         % (course, sec, res[0]))
+            # one round (the default): the re-read covers the nodes the fix changed. More rounds: every node an in-lane
+            # read failed too, changed or not, so a day a days report failed with no FIRM of its own gets its own
+            # verdict and the FIRM count compares whole re-reads (a Claude FAIL on unchanged text is never re-read)
+            want = [n for n in [sn] + [x for _, x, w in days if w] if n and (node_state(n) == 'none' or (
+                FIX_ROUNDS > 1 and node_state(n) == 'fail' and lane_fail(n)))]
+            if not want:
                 self.drop_fix(key)
                 return 'ok'
-            pend['fixed'] = True
-            fixes = self._json('read-fixes.json')
-            fixes[key] = pend
-            self._json('read-fixes.json', fixes)
-        reset_reads()
-        sn, days = section_nodes(course, sec)
-        want = [n for n in [sn] + [x for _, x, w in days if w] if node_state(n) == 'none']
-        if not want:
-            self.drop_fix(key)
-            return 'ok'
-        if (course, sec, tuple(want)) in self.read_errors:
-            return 'ok'
-        if self.over_floor():
-            return 'hold'
-        res = self.contributor_read(course, sec, want, 2)
-        if res in (None, 'hold'):
-            return res
-        if res == 'error':
-            self.read_errors.add((course, sec, tuple(want)))
-            return 'ok'
+            if (course, sec, tuple(want)) in self.read_errors:
+                return 'ok'
+            if self.over_floor():
+                return 'hold'
+            res = self.contributor_read(course, sec, want, rnd + 1)
+            if res in (None, 'hold'):
+                return res
+            if res == 'error':
+                self.read_errors.add((course, sec, tuple(want)))
+                return 'ok'
+            if res[0] == 'pass':
+                self.drop_fix(key)
+                if rnd > 1:
+                    self.log('%s %s: clean after %d fix rounds' % (course, sec, rnd))
+                return 'ok'
+            reset_reads()
+            now_fail = self.fail_reports(course, sec) or [r for r in res[1] if r.endswith('-fail.md')] or res[1]
+            firm = firm_count(now_fail)
+            if rnd >= FIX_ROUNDS:
+                self.log('%s %s: contributor read failed after %d fix round(s) (%d FIRM); filed FAIL, the section waits '
+                         'for Claude\'s fix pass' % (course, sec, rnd, firm))
+                self.end_fix(key, now_fail)
+                return 'ok'
+            prev = pend.get('firm')
+            prev = firm_count(pend['reports']) if prev is None else prev
+            if prev and firm >= prev:
+                self.log('%s %s: FIRM count did not drop in fix round %d (%d before, %d now); the loop stops, the FAIL '
+                         'waits for Claude\'s fix pass' % (course, sec, rnd, prev, firm))
+                self.end_fix(key, now_fail)
+                return 'ok'
+            self.log('%s %s: re-read after fix round %d failed (%d FIRM, %d before); next round' % (
+                course, sec, rnd, firm, prev))
+            pend = {'reports': now_fail, 'fixed': False, 'round': rnd + 1, 'firm': firm}
+            self.save_fix(key, pend)
+
+    def save_fix(self, key, pend):
+        fixes = self._json('read-fixes.json')
+        fixes[key] = pend
+        self._json('read-fixes.json', fixes)
+
+    def end_fix(self, key, reports):
+        """The fix loop gave up on these failing reports: noted in read-tried.json, so the reads-only loop does not
+        fix the same FAIL again (a new FAIL on other text, by Codex or Claude, starts a new loop)."""
         self.drop_fix(key)
-        if res[0] == 'fail':
-            self.log('%s %s: second contributor read failed; filed FAIL, the section waits for Claude\'s fix pass'
-                     % (course, sec))
-        return 'ok'
+        tried = self._json('read-tried.json')
+        tried[key] = sorted(set(tried.get(key, [])) | set(reports))
+        self._json('read-tried.json', tried)
+
+    def fail_reports(self, course, sec):
+        """The filed reports of the latest failed read of each node of the section that shows failed now."""
+        import stamp
+        sn, days = section_nodes(course, sec)
+        out = []
+        for n in [sn] + [x for _, x, w in days if w]:
+            if not n or node_state(n) != 'fail':
+                continue
+            r = stamp.latest().get(n)
+            if (not r or (r.get('result') or 'pass') != 'fail') and n.startswith('day:'):
+                r = stamp.moved(n)
+            rep = (r or {}).get('report') or ''
+            if rep and rep not in out and (ROOT / rep).exists():
+                out.append(rep)
+        return out
 
     def run_read(self, brief, out, course):
         """codex_read.py on a filled brief, read-only, with the check model: (finished, usage limit, last message)."""
@@ -967,6 +1178,7 @@ class Lane:
         step = dict(num='rd%s' % sec, kind='READ', course=course, detail='contributor read %s r%d: %s'
                     % (sec, rnd, '; '.join(lines)), file='', gate=None)
         t0 = time.time()
+        self.acted += 1
         self.log('start contributor read %s %s round %d: %s' % (course, sec, rnd, '; '.join(lines)))
         ok, limit, text = self.run_read(bf, self.dir / 'reads' / (name + '.md'), course)
         if limit:
@@ -1192,8 +1404,152 @@ class Lane:
         return steps, ''
 
     # ------------------------------------------------------------ git (the lead's step, done here)
-    def commit(self, course, msg, before, extra=()):
-        """extra: more path prefixes this commit may take (an in-lane read's stamp rows, STAMP_PATHS)."""
+    def keep_scope(self, course):
+        """Lemay 2026-12-19: a lane job never changes the scope's own columns of days.csv (every column but
+        stamp.LOWER_COLS). One changed cell turns the scope node red and blocks every unit plan, section and day under
+        it (SEL, then PE K-2 on 2026-12-19). Changed cells go back to HEAD's value and the proposal is kept in
+        build/lanes/<lane>/scope-proposals.csv and (committed with the job)
+        docs/reviews/<course>/scope-proposals.csv for a scope pass; scope columns a job adds are dropped the same way.
+        Rows added or removed are left alone and logged."""
+        import stamp
+        rel = 'data/plans/%s/days.csv' % course
+        f = ROOT / rel
+        code, old = git('show', 'HEAD:' + rel)
+        if code or not f.exists():
+            return
+        raw = f.read_bytes().decode('utf-8')
+        bom, nlc = raw.startswith('\ufeff'), '\r\n' if '\r\n' in raw else '\n'
+        new_t, old_t = raw.lstrip('\ufeff').replace('\r\n', '\n'), old.lstrip('\ufeff').replace('\r\n', '\n')
+        if new_t == old_t:
+            return
+        low = set(stamp.LOWER_COLS)
+        N, O = list(csv.reader(io.StringIO(new_t))), list(csv.reader(io.StringIO(old_t)))
+        if not N or not O:
+            return
+        hn, ho = N[0], O[0]
+        if [r[0] for r in N[1:] if r] != [r[0] for r in O[1:] if r] or not set(ho) <= set(hn):
+            self.log('note: %s rows or scope columns were added or removed by the job; left as they are' % rel)
+            return
+        added = [h for h in hn if h not in ho and h not in low]
+        keep = [i for i, h in enumerate(hn) if h not in added]
+        oi = {h: i for i, h in enumerate(ho)}
+        props, out = [], [[hn[i] for i in keep]]
+        for rn, ro in zip(N[1:], O[1:]):
+            row = list(rn) + [''] * (len(hn) - len(rn))
+            for i, h in enumerate(hn):
+                was = ro[oi[h]] if h in oi and oi[h] < len(ro) else ''
+                if h not in low and row[i] != was:
+                    props.append([now(), course, row[0], h, was, row[i]])
+                    row[i] = was
+            out.append([row[i] for i in keep])
+        if not props:
+            return
+        buf = io.StringIO()
+        csv.writer(buf, lineterminator='\n').writerows(out)
+        t = buf.getvalue()
+        if not new_t.endswith('\n'):
+            t = t[:-1]
+        f.write_bytes((('\ufeff' if bom else '') + t.replace('\n', nlc)).encode('utf-8'))
+        pf = self.dir / 'scope-proposals.csv'
+        for out_f in (pf, ROOT / 'docs' / 'reviews' / course / 'scope-proposals.csv'):   # the second is committed
+            out_f.parent.mkdir(parents=True, exist_ok=True)
+            first = not out_f.exists()
+            with open(out_f, 'a', encoding='utf-8', newline='') as w:
+                cw = csv.writer(w, lineterminator='\n')
+                if first:
+                    cw.writerow(['when', 'course', 'day', 'column', 'scope_value', 'proposed'])
+                cw.writerows(props)
+        self.log('kept the scope of %s: %d proposed cell change(s) put back, listed in %s and docs/reviews/%s/'
+                 'scope-proposals.csv' % (rel, len(props), pf.as_posix(), course))
+
+    def held_nodes(self, course):
+        """{node: [file, ...]} of every node of the course (chain.tree, progression left out) that a read holds now
+        (stamp.state 'held'), with the files that read covers ('#' slices stripped). Taken before a job keep_held
+        guards; an error gives {} (the job's edits are then kept as before)."""
+        import stamp
+        import chain
+        try:
+            reset_reads()
+            out = {}
+            for n, _ in chain.tree(course):
+                if n.startswith('prog:') or stamp.state(n) != 'held':
+                    continue
+                fs = list(stamp.files_of(n))
+                r = stamp.latest().get(n)
+                if r is not None and stamp.held_row(n) is r:      # its own read (not a moved day's): its files too
+                    fs += r['files'].split('; ')
+                out[n] = sorted({f.split('#')[0] for f in fs if f})
+            return out
+        except Exception as e:
+            self.log('note: held nodes of %s not read (%s); the job\'s edits are kept as they are' % (course, e))
+            return {}
+
+    def keep_held(self, course, held, job, before):
+        """Lemay 2026-12-20: a CLEANUP job and the key prep fix never change a page a read holds. Every node in held
+        (held_nodes, taken before the job) that no longer holds gets its files put back to HEAD; the job's version is
+        kept as a diff in docs/reviews/<course>/held-proposals/<time>-<job>.patch and listed in
+        docs/reviews/<course>/held-proposals.csv, both committed with the job, so they reach main. Putting back a
+        shared file can touch other nodes, so the check repeats, at most 3 rounds.
+        Files new in the job (not in HEAD) and files changed before the job started are left alone."""
+        import stamp
+        if not held:
+            return
+        back, rows, diffs, kept, skipped = set(), [], [], set(), set()
+        for _ in range(3):
+            reset_reads()
+            todo = []
+            for n, files in held.items():
+                if stamp.state(n) == 'held':
+                    continue
+                for f in files:
+                    if f in back or f in todo:
+                        continue
+                    if f in before:
+                        skipped.add(f)
+                        continue
+                    if git('cat-file', '-e', 'HEAD:' + f)[0] or not git('status', '--porcelain', '--', f)[1].strip():
+                        continue
+                    todo.append(f)
+                    rows.append([now(), course, job, n, f])
+                    kept.add(n)
+            if not todo:
+                break
+            diffs.append(git('diff', 'HEAD', '--', *todo)[1])
+            code, out = git('checkout', 'HEAD', '--', *todo)
+            if code:
+                self.log('note: putting back held files of %s failed: %s' % (course, out.strip()[:300]))
+                break
+            back.update(todo)
+        if skipped:
+            self.log('note: held files of %s changed before the job were left as they are: %s'
+                     % (course, ', '.join(sorted(skipped)[:12])))
+        if not rows:
+            return
+        rev = 'docs/reviews/%s/' % course
+        patch = '%sheld-proposals/%s-%s.patch' % (rev, dt.datetime.now().strftime('%Y%m%d-%H%M%S'), job)
+        (ROOT / patch).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / patch).write_text(''.join(diffs), encoding='utf-8', newline='\n')
+        pf = ROOT / rev / 'held-proposals.csv'
+        first = not pf.exists()
+        with open(pf, 'a', encoding='utf-8', newline='') as w:
+            cw = csv.writer(w, lineterminator='\n')
+            if first:
+                cw.writerow(['when', 'course', 'job', 'node', 'file', 'patch'])
+            cw.writerows(r + [patch] for r in rows)
+        reset_reads()
+        still = [n for n in held if stamp.state(n) != 'held']
+        self.log('kept %d held node(s) of %s: %d file(s) put back, listed in %s%s'
+                 % (len(kept), course, len(back), rev + 'held-proposals.csv',
+                    '; still not held: %s' % ', '.join(still[:12]) if still else ''))
+
+    def commit(self, course, msg, before, extra=(), scope=False, held=None, job=''):
+        """extra: more path prefixes this commit may take (an in-lane read's stamp rows, STAMP_PATHS). scope=True only
+        for a lead step, which may change the scope on purpose (keep_scope). held: held_nodes() taken before a job whose
+        edits may not reach a held page (keep_held), with job its number."""
+        if not scope:
+            self.keep_scope(course)
+        if held:
+            self.keep_held(course, held, job, before)
         allowed = ('docs/courses/%s/' % course, 'data/plans/%s/' % course, 'courses/%s/' % course) + tuple(extra)
         with gitlock():
             while turn_held():
@@ -1338,9 +1694,9 @@ class Lane:
                 .replace('{UNIT}', unit).replace('{CHECKS}', out)
             self.log('%s u%s: key prep checks fail; one Codex prep-fix job' % (course, unit))
             fix = dict(step, kind='PLAN-FIX', num=step['num'] + 'f', detail='keyprep fix u%s' % unit)
-            before, t0 = dict(porcelain()), time.time()
+            before, t0, held = dict(porcelain()), time.time(), self.held_nodes(course)
             job = self.codex(fix, text, model_opts('PLAN-FIX'))
-            self.commit(course, 'key prep fix %s u%s' % (course, unit), before)
+            self.commit(course, 'key prep fix %s u%s' % (course, unit), before, held=held, job=fix['num'])
             self.usage_row(fix, 'limit' if job['limit'] else ('ok' if job['last'].strip() else 'failed'), t0, job, '')
             bad, out = checks()
         self.commit(course, 'key pages %s u%s' % (course, unit), {})
@@ -1364,6 +1720,9 @@ class Lane:
                 self.run_retro()
             return
         self.log('lane starts: %s' % ' > '.join(LANES[self.subj]))
+        if self.reads_only():                 # no queue job, so no lead wait from the last run applies
+            self.reads_loop()
+            return
         if not self.resume_waiting():
             return
         if self.extras():
@@ -1485,7 +1844,7 @@ class Lane:
                 if kind == 'LEAD':
                     ok, out = self.lead_step(step)
                     if ok:
-                        self.commit(course, 'lead step %s %s' % (step['num'], step['detail'][:60]), {})
+                        self.commit(course, 'lead step %s %s' % (step['num'], step['detail'][:60]), {}, scope=True)
                         self.mark(key)
                     elif not self.wait_for_lead(key, 'lead step failed: %s\n%s' % (step['detail'], out[-2000:])):
                         return
@@ -1556,6 +1915,7 @@ class Lane:
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
                             note.read_text(encoding='utf-8')
                 before = dict(porcelain())
+                held = self.held_nodes(course) if kind == 'CLEANUP' else None    # keep_held, Lemay 2026-12-20
                 while True:
                     while self.pause_until > time.time():
                         if self.stopped():      # L144: STOP ends a lane under a usage limit too
@@ -1613,7 +1973,8 @@ class Lane:
                     if kind != 'DATA':
                         grade_new += max(0, newn - sum(1 for ln in new if PENDING_DAYS.search(ln))) if newn else 0
                 sha = self.commit(course, '%s %s %s (job %s, %s%s)' % (kind.lower(), course, step['detail'], step['num'],
-                                  result, ', %d new gate lines left' % newn if newn else ''), before)
+                                  result, ', %d new gate lines left' % newn if newn else ''), before,
+                                  held=held, job=step['num'])
                 if not sha and kind in MAKE_KINDS and DENIED.search(job['last']):
                     # Dec 14: seven lanes' jobs (and then their reruns) were refused every file write in their worktree
                     # (~143M tokens, nothing saved). A denied write is the worktree's fault, never the job's: the lane
@@ -1640,7 +2001,7 @@ class Lane:
                         code, out, new = self.gate(course)
                         newn = len(new) if code == 1 else 0
                     sha = self.commit(course, '%s %s %s (job %s, after hand-back)' % (kind.lower(), course,
-                                      step['detail'], step['num']), before)
+                                      step['detail'], step['num']), before, held=held, job=step['num'])
                 if not sha and kind in MAKE_KINDS and result == 'ok' and (STOPPED.search(job['last']) or kind in MUST_WRITE):
                     self.usage_row(step, 'stopped', t0, job, newn)
                     self.log('done %s %s %s: stopped, nothing written; not marked done' % (course, step['num'], kind))
@@ -1753,6 +2114,45 @@ def not_green(sections, strict=False):
 
 # ---------------------------------------------------------------- in-lane reads and day rewrites (2026-12-19)
 
+def parent_node(course, sec):
+    """The unit plan node a section hangs from: chain.parent_of (days.csv stretch column), else unit:<course>:<N>."""
+    import chain
+    try:
+        p = chain.parent_of('section:%s:%s' % (course, sec))
+    except Exception:
+        p = None
+    return p if p and p.startswith('unit:') else 'unit:%s:%d' % (course, int(sec.split('.')[0]))
+
+
+def parent_green(course, sec):
+    """CURIO_AHEAD_GREEN_PARENT: True when a Claude read holds the section's unit plan node on the lane's merged main:
+    a trusted final in a chain course; elsewhere a held row whose reader is Claude and not a contributor (a Codex,
+    Gemini or in-lane pass does not lift the cap). An error counts as not green, so the cap holds."""
+    import stamp
+    import chain
+    try:
+        n = parent_node(course, sec)
+        r = stamp.held_row(n) if stamp.state(n) == 'held' else None
+        if not r:
+            return False
+        if chain.in_chain(n):
+            return stamp.is_final(r)
+        who = (r.get('reader') or '').lower()
+        return who.startswith('claude') and 'contributor' not in who
+    except Exception:
+        return False
+
+
+def firm_count(reports):
+    """FIRM rows in the findings tables of these filed reports (repo-relative paths)."""
+    n = 0
+    for r in reports:
+        f = ROOT / r
+        if f.exists():
+            n += len(FIRM_ROW.findall(f.read_text(encoding='utf-8', errors='replace')))
+    return n
+
+
 def switch_on(value, subj):
     """A CURIO_LANE_READS / CURIO_DAY_REWRITE value: '1' for every lane, or a comma list of lane names."""
     v = (value or '').strip()
@@ -1783,8 +2183,21 @@ def lane_passes():
         for rel, (res, nodes) in stamp.footer_reports().items():
             if res == 'pass' and rel.rsplit('/', 1)[-1].startswith(LANE_REPORT):
                 for n, fh in nodes.items():
-                    _lane_pass.setdefault(n, []).append(fh)
+                    _lane_pass.setdefault(n, []).append((rel, fh))
     return _lane_pass
+
+
+LANE_TS = re.compile(r'-r\d+-(\d{8}T\d{6,12})-')
+
+
+def lane_fail(node):
+    """The time stamp in the report name of the node's latest row when that row is an in-lane FAIL, else ''."""
+    import stamp
+    r = stamp.latest().get(node) or {}
+    if (r.get('result') or 'pass') != 'fail' or not (r.get('reader') or '').startswith(LANE_READER):
+        return ''
+    m = LANE_TS.search((r.get('report') or '').rsplit('/', 1)[-1])
+    return m.group(1) if m else ''
 
 
 def node_state(node):
@@ -1799,10 +2212,17 @@ def node_state(node):
         if chain.in_chain(node):
             return 'green' if stamp.is_final(r) else 'pass'
         return 'pass' if (r.get('reader') or '').startswith(LANE_READER) else 'green'
+    same = lambda fh: fh and all(stamp.file_hash(f) == h for f, h in fh.items())   # noqa: E731
     if s == 'failed':
+        # a core course's in-lane PASS is a report, not a stamp: one filed after an in-lane FAIL on the same text
+        # (a cold re-read of an unchanged node in the fix loop) counts as that node's latest read
+        ts = lane_fail(node)
+        if ts and any(same(fh) and (LANE_TS.search(rel.rsplit('/', 1)[-1]) or [0, ''])[1] > ts
+                      for rel, fh in lane_passes().get(node, ())):
+            return 'pass'
         return 'fail'
-    for fh in lane_passes().get(node, ()):
-        if fh and all(stamp.file_hash(f) == h for f, h in fh.items()):
+    for rel, fh in lane_passes().get(node, ()):
+        if same(fh):
             return 'pass'
     return 'none'
 
@@ -1925,11 +2345,15 @@ def retime_sections(course, step, fill):
     current kit before their days are written; Lemay 2026-12-15, no day of a section is written from an old plan)."""
     if step['kind'] != 'SEC':
         return []
-    m = re.match(r'u?(\d+)$', step['detail'] or '')
+    m = re.match(r'u?(\d+)([ab]?)$', step['detail'] or '')   # u5a/u5b: one half of a split unit (coursegen.halves)
     if not m:
         return []
     secs, out = day_sections(course), []
-    for sec in sorted({s for s in secs.values() if s.split('.')[0] == m.group(1)}, key=lambda x: [int(p) for p in x.split('.') if p.isdigit()]):
+    unit = sorted({s for s in secs.values() if s.split('.')[0] == m.group(1)}, key=lambda x: [int(p) for p in x.split('.') if p.isdigit()])
+    if m.group(2):
+        cut = (len(unit) + 1) // 2
+        unit = unit[:cut] if m.group(2) == 'a' else unit[cut:]
+    for sec in unit:
         days = {d for d, s in secs.items() if s == sec}
         f = section_file(course, sec)
         if f.exists() and days and days <= fill:
@@ -2395,7 +2819,8 @@ def self_test():
     import stamp
     import chain
     g = globals()
-    names = ('ROOT', 'LANES_DIR', 'LANE_READS', 'DAY_REWRITE', 'AHEAD', 'POLL', 'SOFT_FLOOR', 'codex_left')
+    names = ('ROOT', 'LANES_DIR', 'LANE_READS', 'DAY_REWRITE', 'AHEAD', 'POLL', 'SOFT_FLOOR', 'codex_left',
+             'FIX_ROUNDS', 'READS_ONLY', 'AHEAD_GREEN_PARENT', 'claimed')
     keep, skeep = {k: g[k] for k in names}, (stamp.ROOT, stamp.STAMPS)
     lanes_keep = dict(LANES)
     with tempfile.TemporaryDirectory() as t:
@@ -2427,7 +2852,8 @@ def _self_test_lane(R, stamp, chain):
     pool = {'left': 50.0}
     g['codex_left'] = lambda: (pool['left'], None)
     _w(R / 'data' / 'plans' / 'course-list.csv', 'id,subject,grade,rows,status,core\n'
-       'demo-chain,library,K,grade:K,active,no\ndemo-core,math,K,grade:K,active,yes\n')
+       'demo-chain,library,K,grade:K,active,no\ndemo-core,math,K,grade:K,active,yes\n'
+       'demo-loop,math,1,grade:1,active,yes\n')
     (R / 'data' / 'plans' / 'stamps.d').mkdir(parents=True)
     _w(R / 'docs' / 'reviews' / 'r.md', 'a read\n')
     for c in ('demo-chain', 'demo-core'):
@@ -2636,6 +3062,164 @@ def _self_test_lane(R, stamp, chain):
     finally:
         os.environ.pop('FAKE_LIMIT', None)
         os.environ.pop('CURIO_CODEX', None)
+    lane.pause_until = 0
+
+    # 12. CURIO_AHEAD_GREEN_PARENT: a section under a unit plan a Claude read holds does not count toward the cap
+    reset_reads()
+    ws = lane.written_sections(set())
+    assert parent_node('demo-core', '1.1') == 'unit:demo-core:1' and not parent_green('demo-core', '1.1')
+    g['LANE_READS'] = g['DAY_REWRITE'] = ''
+    g['AHEAD'], g['AHEAD_GREEN_PARENT'] = 1, True
+    lane.sync = stop
+    step = dict(num='013', kind='DAY', detail='1.3', file='x.txt')
+    assert len(not_green(ws)) >= 1 and lane.ahead_wait('demo-chain', step) is False     # parents not green: the cap holds
+    (lane.dir / 'STOP').unlink()
+    stamp.add('unit:demo-core:1', rel, 'Codex night read')
+    reset_reads()
+    assert not parent_green('demo-core', '1.1')                     # a Codex pass does not lift the cap
+    stamp.add('unit:demo-core:1', rel, 'Claude final read')
+    stamp.add('unit:demo-chain:1', rel, 'Claude (final-read fix pass)')
+    reset_reads()
+    assert parent_green('demo-core', '1.1') and not parent_green('demo-chain', '1.1')   # a chain unit needs a final
+    stamp.add('unit:demo-chain:1', rel, 'Claude final read', trust='final')
+    reset_reads()
+    assert parent_green('demo-chain', '1.1') and lane.ahead_wait('demo-chain', step) is True
+    g['AHEAD_GREEN_PARENT'] = False
+    assert lane.ahead_wait('demo-chain', step) is False             # switch off: counted as before
+    (lane.dir / 'STOP').unlink()
+    g['AHEAD'] = 0
+    _self_test_loop(R, stamp, lane.dir)
+
+
+def _self_test_loop(R, stamp, old_dir):
+    """CURIO_FIX_ROUNDS and the reads-only loop, on a core course of three sections (fakes as in _self_test_lane)."""
+    g = globals()
+    c = 'demo-loop'
+    _w(R / 'data' / 'plans' / c / 'days.csv', 'day,stretch,unit,kind,goal\n' + ''.join(
+        '%d,1,1.%d,lesson,g%d\n' % (d, (d + 1) // 2, d) for d in range(1, 7)))
+    _w(R / 'data' / 'plans' / c / 'parts.csv', 'code,part,verb,text,stretch,unit\nX,p1,say,t,1,1.1\n')
+    _w(R / 'data' / 'plans' / c / 'items.csv', 'item_id,stretch,unit,day\ns01-X1,1,1.1,1\n')
+    _w(R / 'docs' / 'courses' / c / 's01.md', 'unit 1\n')
+    for n in (1, 2, 3):
+        _w(R / 'docs' / 'courses' / c / ('u01-%d.md' % n), 'plan 1.%d\n' % n)
+        for d in (2 * n - 1, 2 * n):
+            _w(R / 'courses' / c / ('u01-%d' % n) / ('d%03d.md' % d), '---\nday: %d\n---\nday %d\n' % (d, d))
+    LANES['selftest2'] = [c]
+    lane = Lane('selftest2')
+    _w(lane.dir / c / 'queue.txt', '# queue\n011 | DAY | %s | 1.1 | 011-day.txt\n' % c)
+    _w(lane.dir / 'done.txt', '%s:011\n' % c)
+    events, script, fixes = [], [], {}
+
+    def fake_read(brief, out, course):
+        events.append(('read', course, brief.read_text(encoding='utf-8')))
+        return True, False, script.pop(0)
+
+    def fake_job(course, step, text, msg, gated=False):
+        events.append(('job', course, step, text))
+        act = fixes.pop(step['num'], None)
+        if act == 'stop':
+            return None
+        if act:
+            act()
+        return 'ok', 'sha' if act else ''
+    lane.run_read, lane.one_job, lane.sync = fake_read, fake_job, lambda: None
+    lane.commit = lambda course, msg, before, extra=(): 'c'
+    reads = lambda: [e for e in events if e[0] == 'read']             # noqa: E731
+    jobs = lambda: [e[2]['num'] for e in events if e[0] == 'job']     # noqa: E731
+    firm = '| courses/%s/u01-1/d001.md:%%d | FIRM | timing | too long | cut |\n' % c
+    rep_ = lambda st, line, k=0: 'Reports.\n=== DAYS REPORT ===\nSTATUS: %s\n%s\n%s' % (   # noqa: E731
+        st, line, ''.join(firm % i for i in range(k)))
+
+    def edit(n, d, v):
+        return lambda: _w(R / 'courses' / c / ('u01-%d' % n) / ('d%03d.md' % d), '---\nday: %d\n---\nday %d %s\n' % (d, d, v))
+    for n in (1, 2, 3):                       # every section plan holds a Claude read: only days are read below
+        stamp.add('section:%s:1.%d' % (c, n), 'docs/reviews/r.md', 'Claude final read')
+    reset_reads()
+    assert FIX_ROUNDS == 1 and lane.reads_on() is False
+
+    # 13. CURIO_FIX_ROUNDS=3: fix, cold re-read, fix, cold re-read, clean; each re-read gets the brief only
+    g['LANE_READS'], g['FIX_ROUNDS'] = '1', 3
+    lane.read_errors.clear()
+    script[:] = [rep_('FAIL', 'Line: days %s 1-2' % c, 2), rep_('FAIL', 'Line: days %s 1-2' % c, 1),
+                 rep_('PASS', 'Line: days %s 1-2' % c)]
+    fixes['rd1.1f'], fixes['rd1.1f2'] = edit(1, 1, 'a'), edit(1, 1, 'b')
+    assert lane.read_section(c, '1.1') == 'ok' and not script, script
+    assert jobs() == ['rd1.1f', 'rd1.1f2'] and len(reads()) == 3
+    assert all('| FIRM |' not in r[2] and 'too long' not in r[2] for r in reads())     # cold: no report in a brief
+    assert 'too long' in [e for e in events if e[0] == 'job'][1][3]                        # the fix gets the reports
+    reset_reads()
+    st = (node_state('day:%s:1' % c), node_state('day:%s:2' % c), lane._json('read-fixes.json'))
+    assert st == ('pass', 'pass', {}), st
+
+    # 14. the FIRM count does not drop: the loop stops after that round, noted in read-tried.json
+    events.clear()
+    script[:] = [rep_('FAIL', 'Line: days %s 3-4' % c, 1), rep_('FAIL', 'Line: days %s 3' % c, 1)]
+    fixes['rd1.2f'] = edit(2, 3, 'a')
+    assert lane.read_section(c, '1.2') == 'ok' and not script and jobs() == ['rd1.2f']
+    assert lane._json('read-fixes.json') == {} and list(lane._json('read-tried.json')) == ['%s|1.2' % c]
+    assert lane.read_section(c, '1.2', refix=True) == 'ok' and len(events) == 3    # the same FAIL is not fixed again
+
+    # 15. resumable: a stop in round 2's fix leaves read-fixes.json at round 2; the restart goes on from there
+    events.clear()
+    script[:] = [rep_('FAIL', 'Line: days %s 5-6' % c, 2), rep_('FAIL', 'Line: days %s 5' % c, 1)]
+    fixes['rd1.3f'], fixes['rd1.3f2'] = edit(3, 5, 'a'), 'stop'
+    assert lane.read_section(c, '1.3') is None and not script
+    pend = lane._json('read-fixes.json')['%s|1.3' % c]
+    assert pend['round'] == 2 and not pend['fixed'] and pend['firm'] == 1, pend
+    script[:] = [rep_('PASS', 'Line: days %s 5' % c)]
+    fixes['rd1.3f2'] = edit(3, 5, 'b')
+    assert lane.read_section(c, '1.3') == 'ok' and not script and jobs() == ['rd1.3f', 'rd1.3f2', 'rd1.3f2']
+    reset_reads()
+    assert node_state('day:%s:5' % c) == 'pass' and lane._json('read-fixes.json') == {}
+
+    # 16. a fix round that changes no file ends the loop
+    events.clear()
+    _w(R / 'courses' / c / 'u01-3' / 'd006.md', 'day 6 edited\n')
+    script[:] = [rep_('FAIL', 'Line: days %s 6' % c, 2)]
+    assert lane.read_section(c, '1.3') == 'ok' and not script and jobs() == ['rd1.3f']
+    reset_reads()
+    assert node_state('day:%s:6' % c) == 'fail' and '%s|1.3' % c in lane._json('read-tried.json')
+
+    # 17. reads-only: no queue job; a Claude FAIL first, then this lane's sections, then the others; ends when nothing
+    #     is left. 1.1 is the lane's (green-free, read PASS), 1.2 holds a tried FAIL, 1.3 day 6 gets a Claude FAIL
+    g['LANE_READS'], g['FIX_ROUNDS'] = '', 2
+    g['claimed'] = lambda course, units: []
+    assert not lane.reads_only()
+    _w(lane.dir / 'READS_ONLY', '')
+    assert lane.reads_only() and lane.reads_on() and lane.reads_scope() == 'all'
+    _w(R / 'docs' / 'reviews' / 'cf.md', 'STATUS: FAIL\n| d006.md:3 | FIRM | content | wrong fact | fix |\n')
+    stamp.add('day:%s:6' % c, 'docs/reviews/cf.md', 'Claude final read', result='fail')
+    _w(R / 'courses' / c / 'u01-1' / 'd002.md', 'day 2 edited\n')      # the lane's own section: unread again
+    reset_reads()
+    assert lane.reads_candidates() == [(c, '1.3'), (c, '1.1')], lane.reads_candidates()
+    events.clear()
+    script[:] = [rep_('PASS', 'Line: days %s 6' % c), rep_('PASS', 'Line: days %s 2' % c)]
+    fixes['rd1.3f'] = edit(3, 6, 'fixed')
+    lane.reads_loop()
+    assert not script and jobs() == ['rd1.3f'] and len(reads()) == 2, events
+    assert 'Line: days %s 6' % c in reads()[0][2] and 'Line: days %s 2' % c in reads()[1][2]
+    q = (lane.dir / 'read-queue.txt').read_text(encoding='utf-8')
+    assert '%s 1.2 | contributor FAIL' % c in q and '%s 1.3 | contributor PASS' % c in q, q
+    assert 'reads-only lane done after 2 pass(es): 3 read(s)' in (lane.dir / 'run.log').read_text(encoding='utf-8')
+    n = len(events)
+    lane.reads_loop()                          # nothing left: one pass, no read
+    assert len(events) == n
+    # scope 'mine': only the lane's own sections (1.1); a claimed unit is left out of the others
+    _w(lane.dir / 'READS_ONLY', 'mine\n')
+    assert lane.reads_scope() == 'mine' and lane.scope_sections() == [(c, '1.1')]
+    (lane.dir / 'READS_ONLY').unlink()
+    g['claimed'] = lambda course, units: [1]
+    assert lane.scope_sections(claims=True) == [(c, '1.1')] and len(lane.scope_sections()) == 3 and not lane.reads_only()
+    # the usage-limit pause holds the loop until it ends; a STOP ends it
+    _w(R / 'courses' / c / 'u01-2' / 'd004.md', 'day 4 edited\n')
+    g['claimed'] = lambda course, units: []
+    _w(lane.dir / 'READS_ONLY', '')
+    lane.pause_until = time.time() + 3600
+    syncs = []
+    lane.sync = lambda: syncs.append(1) or (len(syncs) == 3 and _w(old_dir.parent / 'STOP', 'x'))
+    lane.reads_loop()
+    assert len(events) == n and len(syncs) == 3 and (old_dir.parent / 'STOP').exists(), syncs
+    (old_dir.parent / 'STOP').unlink()
 
 
 def _self_test_merge(G, stamp):

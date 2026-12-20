@@ -1,0 +1,72 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,own,2,A,Gate location versus hours and modern supplies.
+1,2,s01-X1b,own,3,I,Gate location versus hours and modern supplies.
+2,3,s01-X2,own,5,A,Landing location versus rules.
+3,4,s01-X3,own,5,B,Join the cargo note to its path.
+4,5,s01-X4,warm-up,5,J,Use one flexible band over ten strips.
+5,6,s01-X5a,own,2,D,Restore annual ticks on one run.
+5,6,s01-X5b,own,3,E,Restore annual ticks on one run.
+6,7,s01-X6a,own,2,C,Compare a single span with a triple span.
+6,7,s01-X6b,own,3,C,Compare a single span with a triple span.
+7,8,s01-X7a,warm-up,2,F,Move the water edge on one profile.
+7,8,s01-X7b,warm-up,3,F,Move the water edge on one profile.
+8,10,s01-X8a,feedback,1,G,Private cue during feedback. Repair alongside the priority claim or climate task.
+8,10,s01-X8b,feedback,1,H,Private cue during feedback. Repair alongside the priority claim or climate task.
+10,11,s01-X10,own,5,C,Return folder with exit and fresh try cues. Use the existing timeline group for misses.
+9,10,s01-E1a,repair,2,A,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E1b,repair,2,I,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E2a,repair,2,B,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E2b,repair,2,G,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E3a,repair,1,A,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E3b,repair,1,G,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4a,practice,2,C,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4b,practice,1,D,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4c,practice,1,J,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4d,practice,1,K,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4e,practice,1,E,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5a,practice,1,C,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5b,practice,1,F,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5c,practice,1,H,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5d,practice,1,G,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+11,12,s02-X11,own,10,R,Private cue and one joint contrast including a new independent retry.
+12,13,s02-X12,own,10,Z,Private cue and one joint contrast including a new independent retry.
+13,14,s02-X13,own,10,A,Private cue and one joint contrast including a new independent retry.
+14,15,s02-X14,own,10,C,Private cue and one joint contrast including a new independent retry.
+15,16,s02-X15,own,10,AA,Private cue and one joint contrast including a new independent retry.
+16,17,s02-X16,own,10,D,Private cue and one joint contrast including a new independent retry.
+17,18,s02-X17,own,10,I,Private cue and one joint contrast including a new independent retry.
+18,19,s02-X18,own,10,V,Private cue and one joint contrast including a new independent retry.
+19,20,s02-X19,own,10,K,Private cue and one joint contrast including a new independent retry.
+20,21,s02-X20,own,10,AE,Private cue and one joint contrast including a new independent retry.
+21,22,s02-X21,own,10,Q,Private cue and one joint contrast including a new independent retry.
+22,23,s02-X22,own,10,H,Private cue and one joint contrast including a new independent retry.
+23,25,s02-X23,feedback,2,A,Return all privately together. One priority per student in concurrent groups.
+25,26,s02-X25,opening,0,,"Private cue after class on day 25. In folder by day 26. Unit 1 C, no class time."
+24,25,s02-E1a,repair,1,X,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E1b,repair,1,F,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E1ci,repair,1,B,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E1cii,repair,1,Z,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E1ciii,repair,1,Y,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E2i,repair,1,S,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E2ii,repair,1,T,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E2iii,repair,1,AD,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E3a,repair,1,AB,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E3b,repair,1,D,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E3ci,practice,1,V,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E3cii,practice,1,V,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E3ciii,practice,1,F,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E4,practice,1,I,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5,practice,1,J,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5a,practice,1,K,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5b,practice,1,L,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5c,practice,1,M,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5d,practice,1,N,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5ei,practice,1,O,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5eii,practice,1,O,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5eiii,practice,1,O,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5fi,practice,1,P,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5fii,practice,1,AF,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5fiii,practice,1,AE,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E5g,feedback,1,G,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E6i,feedback,1,H,Return all privately together. One priority per student in concurrent groups.
+24,25,s02-E6ii,feedback,1,H,Return all privately together. One priority per student in concurrent groups.

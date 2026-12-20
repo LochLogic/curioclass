@@ -9,15 +9,15 @@ credit: ours
 
 ## What the section does
 
-For six days the class reads a short informational book about water on Earth, one section a day, and begins to compare it with a second account about how far people walk to reach water. Children practice asking a question the words can answer, finding the main idea, reading a diagram with its labels, and using a chart to join important points to key details. On days 120 and 125 the exit is a short opinion paragraph. Day 124 is a check on a new passage scored after revision; day 125 returns it with one comment and a chance to redo one item.
+On days 120 to 123 the class reads one section a day of a short informational book about water on Earth. Day 124 is a new passage, and on day 125 the class reads one more section and begins to compare the book with a second account about how far people walk to reach water. Children practice asking a question the words can answer, finding the main idea, reading a diagram with its labels, and using a chart to join important points to key details. On days 120 and 125 the exit is a short opinion paragraph. Day 124 is a check on a new passage scored after revision; day 125 returns it with one comment and a repair on a parallel case.
 
 ## How the days run
 
-Teaching days begin with 30 minutes of Skills. Give each child paper for a board and a separate slip. Retrieve the day’s earlier parts or combine the two sentences. In Together, check every board before the group reads each word. Rebuild a missed part and try again. Use the weekly passage for three short reads with a partner, then work alone. Give the catch-up group ten minutes across these parts. Hear three fresh one-minute readings in the remaining five minutes, with two minutes total for changes. Use unseen passages and keep screening forms private. On Fridays include fluency practice and a free-choice book. Readers two or more years behind need intervention time outside Skills.
+Teaching days begin with 30 minutes of Skills. Give each child paper for a board and a separate slip. Retrieve the day’s earlier parts or combine the two sentences. In Together, check every board before the group reads each word. Rebuild a missed part and try again. Use the weekly passage for three short reads with a partner, then work alone. Give the catch-up group ten minutes across these parts. Hear three fresh one-minute readings in the remaining five minutes, with 90 seconds total for changes. Use unseen passages and keep screening forms private. On Fridays include fluency practice and a free-choice book. Readers two or more years behind need intervention time outside Skills.
 
 The Unit block lasts 60 minutes. Look at every response in Together and use the named correction before release. Pull a temporary group during independent work. Public speaking may be passed. Each child returns both tickets. Check days keep the printed assessment schedule. Respond days use the displayed sort, a group repair and an individual attempt.
 
-Start with the paper map and water book. On day 122 trace the fork at land before charting alone. Day 124 uses P124 and the access slip. Day 125 sorts comments, tries a parallel case, reads the two accounts and closes with O08. Revise P124 on day 126 and score it on day 131.
+Start with the water book and its two diagrams. On day 122 trace the fork at land before charting alone. Day 124 uses P124 and the access slip. Day 125 sorts comments, tries a parallel case, reads the two accounts and closes with O08. Revise P124 on day 126 and score it on day 131.
 
 ## The ideas, at an adult's level
 

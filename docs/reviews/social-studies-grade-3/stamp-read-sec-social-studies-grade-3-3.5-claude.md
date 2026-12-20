@@ -1,0 +1,30 @@
+STATUS: PASS
+Line: section social-studies-grade-3 3.5
+
+Read cold: the section plan docs/courses/social-studies-grade-3/u03-5.md and all nine pieces in courses/social-studies-grade-3/u03-5/ (opener, cards-exits-65, key-exits-65, blank-day66-savings, packet-day67, key-day67, written-moves-day68, cards-redo-day68, key-day68), plus the cards, packet and keys that days 69 to 71 use, against s03.md, the days.csv, items.csv and sources.csv rows, DEFAULTS.md and ENGINES.md. Facts, numbers and keys check out: Packet B matches U3K (1944, palace, women in groups), bench $7 and box $4, Moss $3 more, Elm and Ash $5, 4 x $15 = $60, Cape Town D1 and Mexico City B2 fit the 6 x 3 grid. The plan's day 66 written check (30 sheets at 8 seconds, 4 minutes) was marking only 3 boxes with no reading or walking time, and its 2-minute Warm-up held a hand-back, a scan and a cue read; both were re-timed in the plan, and the opener was fixed to match. The plan has no block for days 69 to 71, which days.csv places outside any unit (stretch C), so I did not add one.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-5.md Day 66 Written check (and section 11 note) | FIRM | timing, one-adult | 30 sheets x 8 s = 240 s covers marking alone. Reading four written answers, three marks and walking between 30 desks needs about 15 s a sheet, 7.5 min, in a 5-minute part. | Marking begins during the fresh attempt as children finish (about 10 sheets); the other 20 at 10 s = 200 s, plus 60 s to move, fits 5 min. Fixed in the plan, section 11 note, and opener.md. |
+| u03-5.md Day 66 Warm-up and Together | FIRM | timing, other | The 2-minute Warm-up held a hand-back of four pieces, a retrieval show with a 30-child scan, an error J repair and a teacher cue read. Together began "Finish the five feedback minutes", which refers to nothing. | Pieces pre-placed on desks; Warm-up is read, show, one-minute scan, J fix. The cue read moved to Together as a silent 30-second child read, with one combined show scanned at 2 s each. |
+| u03-5.md Day 66 (data) | FIRM | mechanical | Items for day 66 have no `exit` row (P66e is `practice`); days.csv `shows` names Q9s. Not fixable in my files. | See Data fixes. |
+| u03-5.md plan, days 69 to 71 | SOFT | other | The plan does not cover days 69 to 71 in the folder. days.csv gives them no unit, so this follows the data. | If the lead wants them under 3.5, add Day 69 to 71 blocks. |
+| u03-5.md Day 68 groups | SOFT | one-adult | Group 4 does terse written moves in pairs for 18 minutes before the teacher arrives. | None required; allowed by the respond engine. |
+| key-check1.md E1e | SOFT | key | The legend itself calls the old mill "a landmark", so Name one landmark is a lookup. | Optional: drop "a landmark" from the legend text. |
+
+Counts: 2 FIRM fixed in the plan, 1 FIRM data (not mine), 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: items.csv, set check `exit` on s03-P66e and on s03-F68a to s03-F68k (a child answers only one letter); days.csv day 66 shows `= s03-P66e` (not Q9 to Q9c, which are asked on day 67); day 68 shows `= s03-F68a ... s03-F68k`. days.csv day 65 note says "Needs Exit Pair" and the items use Greengrocer and Depot; match the names.
+For the layer above: s03.md line 129 says day 66 is "not an exit"; this section runs it as a practice tally. If that stands, the checker's exit rule for day 66 needs an exception.
+For the layers below: days 66 (see days report); day 68 needs the exit row above.
+Checked / not checked:
+- Checked: plan against s03, days.csv and items; every piece; packet facts against sources.csv; arithmetic for days 65 to 71.
+- Not checked: the Local Production Record and day 64/49/50/60 pages beyond the lines these days use; E3 sources U2x.
+The read found 2 FIRM in the section files. Fixed and re-checked:
+1. Day 66 written-check marking moved to start in the fresh attempt (u03-5.md, opener.md).
+2. Day 66 Warm-up and Together re-timed, stray "five feedback minutes" removed (u03-5.md).
+Checks after fixes: daycheck FAIL lines only for days 66 and 68 exit data (4 lines); unitplan PASS; dayshape clean.
+
+Re-check after data pass (2026-12-20): The data pass made P66e and F68a to F68k exit rows, put the exit on the day 66 slip and the day 68 cutting master (cards-redo-day68), and added 'Shared shape' notes at days 66 and 68 of u03-5.md. I read the plan notes against d066, d068, the cards and the items rows: the notes say the finished response and the class tally are the exits, which matches the pages. cards-redo-day68 now reads as a cutting master, one card per child, the letter on their note, and the cards are invented for practice. No FIRM fault; no fix. Open note for the lead: s03.md goal map row 66 still says 'not an exit' for the savings record, true for P66a to P66d only. daycheck u03-5: 0 FAIL; unitplan check grade 3: all PASS.
+
+<!-- read-hashes {"section:social-studies-grade-3:3.5": {"courses/social-studies-grade-3/u03-5/blank-day66-savings.md": "c73edf0abdc4dabf", "courses/social-studies-grade-3/u03-5/cards-day71.md": "44287359d115e02f", "courses/social-studies-grade-3/u03-5/cards-exits-65.md": "4cf93aa9cf0d138d", "courses/social-studies-grade-3/u03-5/cards-redo-day68.md": "7e54d8b0811cc699", "courses/social-studies-grade-3/u03-5/key-check1.md": "319f25403af1dc27", "courses/social-studies-grade-3/u03-5/key-day67.md": "f14d355aa88c3490", "courses/social-studies-grade-3/u03-5/key-day68.md": "d22c006f20500dba", "courses/social-studies-grade-3/u03-5/key-exits-65.md": "bd88dc9a2a0cc105", "courses/social-studies-grade-3/u03-5/key-exits-71.md": "c94c97d0ad835886", "courses/social-studies-grade-3/u03-5/opener.md": "acb3bbc09355b3c2", "courses/social-studies-grade-3/u03-5/packet-check1.md": "bf048002b2474e0f", "courses/social-studies-grade-3/u03-5/packet-day67.md": "0c5738d23496ca48", "courses/social-studies-grade-3/u03-5/written-moves-day68.md": "3b49356db79e88ba", "docs/courses/social-studies-grade-3/u03-5.md": "851b33d625367a49"}} -->

@@ -9,13 +9,17 @@ credit: ours
 
 Print one sheet for each child, ruled. Print "Panel B is invented for practice" in small letters at the foot. Silent.
 
+## Our research question
+
+Our research question: How do a glass frog's body and home go together? Choose only relevant facts: facts that help answer the question.
+
 ## Panel B
 
 > Glass frogs have transparent skin beneath their bodies. Transparent means that light can pass through something so that objects behind it can be seen. Parts of their bodies can be seen through their bellies.
 >
 > Their habitats include forests with running streams. Habitat means the place an animal lives. The grainy Cochran frog, one kind of glass frog, blends into leaves during the day. Its eggs rest on leaves over a stream. After hatching, tadpoles drop into the water when it rains. The stream provides a place for the tadpoles to grow.
 
-Panel B is printed once and used by items 3, 4, 10 and 11. Items 1 and 9 use the glass frog page's Habitat paragraph and items 5 to 7 use pages 15 and 16 of the frog book, none read in class yet; item 8 uses page 12. Item 2 uses the one device and the local search page.
+Teacher note, do not print: Panel B is printed once and used by items 3, 4, 10 and 11. Items 1 and 9 use the glass frog page's Habitat paragraph and items 5 to 7 use pages 15 and 16 of the frog book, none read in class yet; item 8 uses page 12. Item 2 uses the one device and the local search page.
 
 ## Then answer
 

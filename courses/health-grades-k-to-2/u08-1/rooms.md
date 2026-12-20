@@ -1,0 +1,13 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 8.1
+stretch: 8
+version: draft 1
+credit: ours
+teacher_note: Sami in a noisy crowd late at night. Pip in a quiet room. Camper finds soap and water before lunch. Cut apart for sorting.
+---
+
+# Sami / Pip
+
+<svg xmlns="http://www.w3.org/2000/svg" width="162" height="165" viewBox="0 0 162 165" style="width:100%;height:auto;max-width:4.26in" role="img" aria-label="Picture panels" fill="none" stroke="#16384a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(1 1) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M9 44Q11 27 25 27T41 44Z M15 13Q24 3 35 13"/><circle cx="25" cy="16" r="10"/></g></g><g transform="translate(55 1) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M5 20H13L24 9V41L13 30H5ZM30 16Q39 25 30 34M36 9Q52 25 36 41"/></g></g><g transform="translate(109 1) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M33 5A20 20 0 1 0 45 32Q17 34 33 5Z"/></g></g><g transform="translate(1 56) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M5 43V6H45V43ZM6 7L16 17H35L44 7M16 17V32L5 43M35 17V32L45 43M16 32H35"/></g></g><g transform="translate(55 56) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M5 11V43M45 22V43M5 33H45V24H5M7 23Q12 13 18 23"/></g></g><g transform="translate(109 56) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M9 44Q11 27 25 27T41 44Z M15 13Q24 3 35 13"/><circle cx="25" cy="16" r="10"/></g></g><g transform="translate(1 111) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M4 42L24 7L46 42ZM15 42L24 24L33 42"/></g></g><g transform="translate(55 111) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M6 29H44Q40 42 25 42T6 29M12 28V12Q12 7 18 7H25V14M25 18V24M34 27V17H42V27M38 17V13H34"/></g></g><g transform="translate(109 111) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M5 23H45Q42 41 25 41T5 23M7 23Q9 10 22 13Q35 6 43 23"/><g transform="translate(21 0) scale(0.45)"><path d="M25 24V45"/><circle cx="25" cy="15" r="10"/></g></g></g></svg>

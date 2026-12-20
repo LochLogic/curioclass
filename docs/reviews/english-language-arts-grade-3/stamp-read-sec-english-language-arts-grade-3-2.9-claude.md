@@ -1,0 +1,30 @@
+STATUS: PASS
+Line: section english-language-arts-grade-3 2.9
+
+Read (scoped by the brief to the section's materials, the day 74 item sheet and the PR #1779 hunks): the #1779 diff for this section, the item sheet courses/english-language-arts-grade-3/u02-9/item-sheet-day-74.md, every u02-9 materials row (86-89, 96, 113-117, 211-217), items s02-A77 to s02-A90v2 with their wrongs, the glass frog text g3-u2-07, and the plan's owned-items and administered-items blocks. #1779 touched only the item sheet intro and its materials row here; both now agree (one room copy, kept in the teacher folder, children answer on sheets 74A and 74B; the day 74 page lists the sheet as a room item). The excerpt quotations on the sheet ("permanent bodies of running water such as streams and waterfalls", "highly vulnerable to pollution", sentence 4 "They range from southern Mexico...") match g3-u2-07 as written. Two FIRM faults found and fixed in my own files; section passes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/english-language-arts-grade-3/u02-9.md (Items administered here, day 74 (c)) | FIRM | key | The plan copied the L.3.6 key as "Permanent running water in forest streams helps glass frogs.", which omits vulnerable; the item (s02-A87) requires permanent, vulnerable and a place phrase, and the data key is "Glass frogs are vulnerable, so permanent running water in forest streams helps them." A copy of data must match word for word, and the plan's key fails its own item. | Replaced with the data key, word for word. Fixed. |
+| courses/english-language-arts-grade-3/u02-9/item-sheet-day-74.md item 11 | FIRM | key | Item 11 printed "a place phrase such as in forest streams", handing over the place phrase that is part of the key; the item's printed stem (s02-A87) says only "a place phrase". | Item 11 now reads "Use permanent, vulnerable and a place phrase in one sentence about glass frogs." (the data stem). Fixed. |
+| item-sheet-day-74.md items 8 to 14 | SOFT | other | Room copy numbers the device item 8 and the excerpt items 9 to 14; the child's sheet 74B numbers them 8 to 13 (device item has no line). A teacher could mismatch numbers. | Added one sentence to the intro mapping them (done). |
+| item-sheet-day-74.md item 2 | SOFT | other | Item 2 asks the child to define transparent as well as give a belly and forest detail (as the plan's W.3.2b Meets says); data stem s02-A78 asks only for the two details and its key has no definition. Kept so the item tests no less. | Data fix below. |
+| item-sheet-day-74.md answer lines | SOFT | other | A room copy carries blank answer lines the children never use. | Optional: drop the lines; left as is. |
+
+Counts: 2 FIRM (both fixed), 3 SOFT.
+Items whose printed task or key changed: s02-A87 (room-copy wording only, now matches the data stem; plan key now matches the data key). No data row changed.
+Data fixes for the lead: none now. The A78 change was made by the data pass (log entry 10, see below).
+For the layer above: none
+For the layers below: the day 78 FIRM (c1-A78a/c1-A78b giveaway) is resolved by the data pass; see the day 78 report.
+Checked / not checked:
+- Checked: #1779 hunks for u02-9, item sheet vs g3-u2-07 text, items s02-A84v2 to A90v2 stems/keys/wrongs, materials rows for 73-80, day 78 against the checks.
+- Not checked (out of scope per brief): the other pieces' content, days 73 to 77 and 79 to 80, and the plan beyond the owned and administered item blocks.
+The read found 2 FIRM. Fixed and re-checked: (1) plan day 74 (c) key replaced with the data key; (2) item sheet item 11 stem aligned to the data stem, item numbering note added.
+Checks after fixes: clean (daycheck 0 FAIL lines for the unit, unitplan check 39 PASS 0 FAIL, re-run 2026-12-20); dayshape not re-run
+
+Finding status after the data pass: both FIRM stay fixed. SOFT: the item-sheet numbering note (done); the A78 definition mismatch (resolved by the data pass); blank answer lines on the room copy (open, optional).
+
+Re-check after the data pass (2026-12-20)
+Log entry 10 changed s02-A78: the stem is now "In your essay, define transparent. Give a belly detail and a forest detail from the sources." (two sentences, under the word cap), the answer is "Transparent means you can see through it; glass frogs have see-through bellies and live in forests with streams.", and steps open with "defines transparent". I checked this against the plan's W.3.2b row for day 74 ("Meets: Defines transparent and gives source-supported belly and forest details"), which already agrees, and against g3-u2-07 (see-through belly, forest streams). item-sheet-day-74.md item 2 prints the new stem word for word, so the page, the sheet and the plan now agree. The plan's day 74 (c) block lists A78 by id only, so no copy of the old stem remains; the ids sit in the same order. The A87 key in the plan still equals the data. No other log entry touches days 74 to 80 here except entry 11 (day 78, see the day 78 report). The earlier open data FIRM-level suggestion (A78) is resolved. Items whose printed task or key changed by the data pass: s02-A78 (stem, answer, steps). daycheck u02-9 and unitplan are clean.
+
+<!-- read-hashes {"section:english-language-arts-grade-3:2.9": {"courses/english-language-arts-grade-3/u02-9/audit-sheet-day-76.md": "606cf3f5d8e403f3", "courses/english-language-arts-grade-3/u02-9/cards-exits-73-77.md": "810d5776bf326c66", "courses/english-language-arts-grade-3/u02-9/cards-exits-78-80.md": "269a6b3c4bdb6282", "courses/english-language-arts-grade-3/u02-9/check-1-oral-cards.md": "2ba13ac265dde999", "courses/english-language-arts-grade-3/u02-9/frog-card-sheet.md": "78c1b123ba4c327d", "courses/english-language-arts-grade-3/u02-9/group-cards-day-80.md": "3812d2fc662b33c5", "courses/english-language-arts-grade-3/u02-9/item-sheet-day-74.md": "3495b507fb46552a", "courses/english-language-arts-grade-3/u02-9/language-card-day-75.md": "479df3d65d083c4e", "courses/english-language-arts-grade-3/u02-9/opener.md": "d00ed86f43e1a046", "docs/courses/english-language-arts-grade-3/u02-9.md": "7d3f59aeefc68703"}} -->

@@ -20,7 +20,7 @@ Read every source and prompt aloud. Give each child a copy to mark, a sheet to h
 - Day 67. Allow 5 minutes for cases, 30 for independent responses and 5 for rereading, marking Q3 and collecting all papers. Keep page 5 folded.
 - Day 68. Show: fingers. Verify everyone's route in the five feedback minutes. Allow 25 minutes for up to four groups, then ten for a single independent redo. The redo is the exit.
 
-Collect everyone's day 65 slip and return it with a note. On day 66 use the first five minutes for feedback. Revise inquiry work for ten. Allow five for a fresh try, then five to mark ledger, interest and comparison on every paper. At eight seconds each, 30 papers take four minutes with one minute to move. Allow ten to revise after the marks. Use the final five for the fourth $20 and the review. The tally is a practice exit. Only revised work supplies Q9 to Q11.
+Collect everyone's day 65 slip and return it with a note. On day 66 use the first five minutes for feedback. Revise inquiry work for ten. Allow five for a fresh try, then five to mark ledger, interest and comparison on every paper. Start marking during the fresh try as children finish (about 10 papers); the other 20 at ten seconds each take under four minutes, with one minute to move. Allow ten to revise after the marks. Use the final five for the fourth $20 and the review. The tally is a practice exit. Only revised work supplies Q9 to Q11.
 
 ## The ideas, at an adult's level
 

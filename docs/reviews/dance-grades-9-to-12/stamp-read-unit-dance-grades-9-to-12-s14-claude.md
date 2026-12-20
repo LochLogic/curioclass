@@ -1,0 +1,24 @@
+STATUS: PASS
+Line: unit dance-grades-9-to-12 14
+
+I read docs/courses/dance-grades-9-to-12/s14.md in full, along with its plan_facts merged view. I judged it against the layers above: the frame's unit 14 row, Seams, models, course-level checks and the safety and sensitivity bullets; scope-and-sequence unit 14 and the Level 3 checks; the days.csv rows for days 403 to 442, all columns; the arts.csv rows da-g11-revise and da-g11-respond and their words-file lines; arts APPROACH and STANDARD; UNIT-PLAN; and AGENTS "Reads and stamps". `unitplan.py check` gives PASS. Day kinds (10/3/21/4/2), codes, assess days, retrieval day 404 and the Day list all agree with days.csv. Every owned id has an item, and every kept piece has written feedback and a revision before it is scored. The day 416, 437 and 438 timings add up to 45 minutes for one adult. I opened every work fact (premieres, makers, dates, living status) on its source, and each one held. Verdict: PASS. There is no FIRM, and the SOFTs below are for wording and form.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| s14.md:19 | SOFT | source | "Pacific birds carrying plastic": the cited Berliner Festspiele page says frigate birds on Tarawa carried "strips of black magnetic tape" from the Pacific garbage patch. It does not say plastic. | Change it to "frigate birds on Tarawa carrying strips of magnetic tape from Pacific ocean garbage". |
+| s14.md:158 | SOFT | source | The frame cell and the day 406 note ask for the company's own page and words first. Field 10 cites only the festival presenter's page and Wikipedia, and does not say the MAU page was looked for. In this read, mau.nz timed out and lemiponifasio.com did not resolve. | Add: "MAU's own page not reached (mau.nz timed out, December 2026; browser check); the presenter's page carries the company's credits and description". |
+| s14.md:18 | SOFT | source | "butoh rejecting ballet ideals" is not on either cited page. The dance-archive.net page and the Kazuo Ohno Wikipedia page do not mention ballet. Wikipedia's Butoh page does support it: Hijikata turned away from "the Western styles of dance, ballet and modern". | Add `https://en.wikipedia.org/wiki/Butoh` to field 10 as the source for the butoh-and-ballet line. |
+| s14.md:135 | SOFT | other | Error D holds three mistakes (partial score; invented symbols; score unedited after critique). UNIT-PLAN field 6 says one mistake per letter. C and F also join two claims each. | Split D into D (partial score) and G (private symbols). Keep "unedited after critique" with D, or give it a letter of its own. Do the same for C and F if the length allows. |
+| s14.md:87 | SOFT | timing | Day 439 is a check day, but the plan only says "scores kept pieces after class". It does not say what students do during the 45 minutes. | Add one line, for example: "day 439 in class: final self-check of the three kept pieces on the guide 15, collecting 5, notation read-back with a partner 17, plus set-up and room back". |
+| s14.md:25 | SOFT | other | The "Carried" line says retrieved and carried from day 404, withdrawn on days 421 and 435, and used from memory on days 435 to 438. Day 435 appears as both withdrawn and from memory, and the models carried after day 420 are not named. | Name which card goes on day 421 (the notation key) and which on day 435 (the criteria card). |
+
+Counts: 0 FIRM, 6 SOFT.
+Data fixes for the lead: none
+For the layer above: none
+Checked / not checked:
+- Checked: unitplan.py PASS; Day list against days.csv (kinds, codes, assess, retrieves); day-kind counts; id coverage and parts against the words-file lines; feedback-before-score on all four kept pieces; arithmetic for days 404, 416, 417, 437, 438 and 440; safety (floor rule, no lifts or inversions, Birds watched only, beauty ideals studied in works and never on bodies); consent and recording; family note; ladder (day 399 hand-in from unit 13; days 441 and 442 into unit 15; Level 3 year-end on day 479; Level 4 units 16 and 17).
+- Opened myself: DTH page ?p=4344 (premiered 1984, London Coliseum, staged by Franklin, reconceived by Mitchell); Wikipedia Creole Giselle (Louisiana in the 1840s, freed blacks); Wikipedia Arthur Mitchell (1934 to 2018); dance-archive.net pf71 (1977, Daiichi Seimei Hall, Tokyo, directed by Hijikata); Wikipedia Kazuo Ohno (1906 to 2010); Berliner Festspiele (premiered 8 July 2010; MAU; Ponifasio); Wikipedia Lemi Ponifasio (living, born in Samoa); Wikipedia Butoh.
+- Not checked: the Kazuo Ohno Dance Studio site (self-signed certificate); MAU's own site (unreachable); the Nova Scotia and NDEO safety PDFs.
+The read found 0 FIRM. This is a no-edit final: nothing was changed.
+
+<!-- read-hashes {"unit:dance-grades-9-to-12:14": {"docs/courses/dance-grades-9-to-12/s14.md": "8544adef14e91c73"}} -->

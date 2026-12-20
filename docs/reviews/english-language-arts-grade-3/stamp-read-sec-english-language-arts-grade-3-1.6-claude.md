@@ -1,0 +1,31 @@
+STATUS: PASS
+Line: section english-language-arts-grade-3 1.6
+
+Read cold: the section plan u01-6.md in full, all 12 pieces in u01-6/, the unit plan s01.md lines for days 26-29 and 38, days.csv, items, wrongs, handbacks and materials rows, texts g3-u1-07, 08, d28, 01, 02, the dictionary and strategy checks against the texts and library/up-from-slavery. Re-checked after PR #1779: the only 1.6 row it changed is s01-K26-3 (wrong answer now "Booker wanted to learn to read.", a sentence of g3-u1-07 paragraph 3); the plan, day 26 and chart agree. Found plan-vs-day and plan-vs-text slips; fixed all. All four exit strips, reserved quotations and the Hampton/Malden/1865 facts check against the texts. Verdict: PASS after fixes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u01-6.md sec 2 | FIRM | other | Said the E25 letter repair sits in "the day 26 skills block"; day 26 and handbacks.csv put it in the Unit warm-up (Z, 3 min). | Changed to "the day 26 Unit warm-up (three minutes)". |
+| u01-6.md sec 1, sec 3 | FIRM | content | Named the nonliteral phrase "did not give up"; no text or day has it. Day 27 teaches devour and "found a way" (s01-P27-2). | Replaced with "found a way" in both places. |
+| u01-6.md sec 7 | FIRM | other | Day 28 explanation called "(practice)"; sec 3, s01.md and day 28 score it (product I03). | Changed to "(scored, product I03)". |
+| u01-6.md sec 9 | FIRM | content | "65-word panel"; g3-u1-d28 passage is 52 words. | Changed to 52. |
+| u01-6.md sec 11, d027 Teach | FIRM | handoff | Plan says ambition, opportunity, education are previewed on day 27 and "retrieved on 28 and 29"; the day previewed none, and day 28 teaches nothing. Plan sec 5 asks "account" be said once on day 27; only the chart piece had it. | Added to day 27 Teach (plan and day, same wording): say-once account line and the three-word preview; added the words to day 27 Words and supports; dropped the "retrieved" claim. |
+| context-bridge-cards-and-timeline-day-26.md | FIRM | content | Card 4 says "Hampton Institute" (not in either text); "enslaved" gloss added "without pay" (text: forced to work, could not choose to leave). Plan: facts only from the two texts. | Card 4 now "a school in Hampton, Virginia"; gloss now "forced to work and not free to leave". |
+| u01-6.md sec 3 | SOFT | other | "the table above" and "the ten rows above" point at nothing in this plan. | Now "as keyed in s01.md" and "the ten rows of s01.md". |
+| u01-6.md sec 9 | SOFT | other | Reading load "one 90-word part" understates day 27 P27-1, which marks the whole 329-word retelling alone (about 3 minutes, fits 24). | None needed. |
+| repair-cards-day-29.md | SOFT | other | s01-P29-2 says "four invented fresh cards"; the piece lists five entries (the fifth is a task, not a card). | None; fresh-card text is fine. |
+
+Counts: 6 FIRM, 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead (done by the data pass, resolved 2026-12-20): items.csv s01-A29 text_ref: "the single-sitting explanation of the mother's response (unscored practice)" should read "(scored, product I03)"; s01.md and the day score it.
+For the layer above: s01.md line 428 (day 29 exit table) describes a boat strip ("Lia read a hard sentence twice...") but items s01-X29 and X29b use invented Mina cards; the plan and day follow the items. Align s01.md's E29 row to the items, or the items to s01.md. Also s01-P26-1 text_ref says "paragraphs 6 to 8"; the letters and evening sentences are in paragraphs 8 and 9 of g3-u1-07 (SOFT, data).
+For the layers below: none (day faults are in the days report).
+Checked / not checked:
+- Checked: plan against s01, days.csv (minutes, kinds, goals, codes), handbacks, items, wrongs, materials, skills-sequence; all pieces against texts; dictionary order; strategy menu details against g3-u1-01 and 02; reading group lines word for word.
+- Not checked: art (never judged); CSVs other than rows named; other sections.
+The read found 6 FIRM. Fixed and re-checked (the A29 text_ref data fix is now confirmed too): (1) sec 2 warm-up location; (2) "found a way" in sec 1 and 3; (3) sec 7 scored; (4) sec 9 52 words; (5) day 27 Teach and words, plan week list; (6) bridge card 4 and enslaved gloss.
+Checks after fixes: clean after the data pass (daycheck 0 FAIL, unitplan PASS, no dayshape lines)
+
+Re-check after the data pass (2026-12-20): The data pass changed s01-A29 text_ref to 'the single-sitting explanation of the mother's response (scored, product I03)'. That agrees with s01.md, u01-6.md section 7 (scored, product I03) and d028, which score A29 after class; I checked all three. Resolved: the open data fix on A29 text_ref. Nothing else this pass touched in days 26 to 29 (K26-3 and the texts are unchanged). Still open, not data pass items: the layer-above note on s01.md line 428 (E29 boat strip versus the Mina cards of X29 and X29b) and the SOFT text_ref 'paragraphs 6 to 8' on s01-P26-1. No new FIRM. Data fixes for the lead: none now.
+
+<!-- read-hashes {"section:english-language-arts-grade-3:1.6": {"courses/english-language-arts-grade-3/u01-6/cap-panel-art-spec-day-28.md": "b188c5e9326ed0e0", "courses/english-language-arts-grade-3/u01-6/cards-exits-26-29.md": "5870c90369122685", "courses/english-language-arts-grade-3/u01-6/context-and-did-chart-day-26.md": "ae7d6e288b243e3d", "courses/english-language-arts-grade-3/u01-6/context-bridge-cards-and-timeline-day-26.md": "ee81afa3e82185d0", "courses/english-language-arts-grade-3/u01-6/dictionary-page-day-27.md": "60362c50ba11b83e", "courses/english-language-arts-grade-3/u01-6/feedback-card-day-29.md": "e7ff34905787c01d", "courses/english-language-arts-grade-3/u01-6/goal-card-day-29.md": "e69d0a67aa8123f3", "courses/english-language-arts-grade-3/u01-6/opener.md": "135f7a92fe8ec9f9", "courses/english-language-arts-grade-3/u01-6/reading-group-lines-day-28.md": "f6375a82943e778f", "courses/english-language-arts-grade-3/u01-6/repair-cards-day-29.md": "24571106b6453c68", "courses/english-language-arts-grade-3/u01-6/strategy-menu-day-29.md": "d7d4ace55106fdb5", "courses/english-language-arts-grade-3/u01-6/voice-and-retelling-chart-day-27.md": "c4925d306dce23b1", "docs/courses/english-language-arts-grade-3/u01-6.md": "7f413d5dc9f37add"}} -->

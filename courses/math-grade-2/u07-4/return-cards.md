@@ -7,7 +7,7 @@ credit: ours
 teacher_note: Show a worked comparison first, on separate paper. Use only the receiving day’s fresh card after feedback. Keep the first and retry marks apart.
 ---
 
-# Private return cards
+# Return cards
 
 <style>
 body.student {font-size:18pt; line-height:1.15}

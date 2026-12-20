@@ -12,7 +12,8 @@ Sort into keep, change and watch.
 
 | Set A | Set B |
 | --- | --- |
-| Which lamp is on | Film |
+| Lighting on the tested side, off or on | Film |
+| Other side stays off | Object positions |
 | Lamp distance | Viewer height |
 | Sensor position | Sensor direction |
 | Observed view | Light reading |

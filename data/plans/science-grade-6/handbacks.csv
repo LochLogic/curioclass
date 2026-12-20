@@ -51,8 +51,8 @@ from_day,to_day,what,where,minutes,error,note
 36,37,s02-X36,Warm-up,5,O,"Warm-up 37, trace two successive positions in the cool sample."
 37,38,s02-X37,Warm-up,5,P,"Warm-up 38, match short and long paths in equal ticks to energy labels."
 38,39,s02-X38,Warm-up,5,H,"Warm-up 39, mark two distinct speeds in a single strip."
-39,40,s02-X39,own,8,D,Reserve eight minutes in day 40 On your own to duplicate a dot strip and compare combined counts and typical speeds.
-40,41,s02-X40,own,5,E,"On your own 41, mark each particle's side before and after. Repeat on the printed strip in On your own 42 for E41."
+39,40,s02-X39,own,8,D,Return privately in Warm-up. Reserve eight minutes in On your own to combine duplicate plotted strips and compare count with typical speed.
+40,41,s02-X40,own,5,E,Return the drawing on the slip privately in Warm-up. During independent work trace which side each particle stays on.
 40,41,s02-trace A,Warm-up,5,A,"Warm-up 41, trace the source and receiver on the bath record. For E41 use the same trace in On your own 42."
 41,42,s02-X41,own,5,A,"Parallel A or E, one priority. Warm-up 41, trace the source and receiver on the bath record. For E41 use the same trace in On your own 42."
 42,43,s02-X42,Warm-up,5,F,"Parallel F or D, one priority. Warm-up 43, contrast a bath timer with a dose record."
@@ -136,7 +136,7 @@ from_day,to_day,what,where,minutes,error,note
 89,90,s03-X89,Check,0,,Send the original with private scores at distribution. Compare the unscored example in day 89 response.
 56,57,s03-P56,Warm-up,0,,Return with ticket feedback.
 61,62,s03-P61,Warm-up,0,,Return with ticket feedback.
-67,68,s03-P67,Warm-up,0,,Return with ticket feedback.
+67,68,s03-P67,Warm-up,0,,"Return with the ticket. Give a separate paragraph cue on the phrase, motion marks or limit of cup evidence."
 69,70,s03-P69,Warm-up,0,,Return with ticket feedback.
 82,83,s03-P82,Warm-up,0,,Return with ticket feedback.
 74,75,s03-P74-P1,Particles,18,,Written cue first. Revise originals only. Share the model interval. No second collection.
@@ -176,8 +176,8 @@ from_day,to_day,what,where,minutes,error,note
 99,100,s04-X99,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
 100,101,s04-X100,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
 101,102,s04-X101,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
-102,103,s04-X102,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
-103,104,s04-X103,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
+102,103,s04-X102,Warm-up,5,S,Check offset against closing and widening gaps in Warm-up. Revisit top and side views during independent work.
+103,104,s04-X103,Warm-up,5,T,Share the total across years in Warm-up. During independent work trace the dropping block for error O.
 104,105,s04-X104,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
 105,106,s04-X105,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
 106,107,s04-X106,Warm-up,5,,Return privately. Use the first contrast and route remaining needs to independent practice.
@@ -196,3 +196,61 @@ from_day,to_day,what,where,minutes,error,note
 115,116,s04-X115 s04-T s04-G s04-R s04-P,On your own,5,,"Return all privately. One priority per student in parallel rock, plate, order and scale groups."
 115,117,s04-R1 s04-R2 s04-R3 s04-R4 s04-R5,Groups,5,,"Sort privately by height, spacing and code for the separate guided rounds."
 114,116,s04-X114,On your own,0,,Return with the unit packet for the same five-minute parallel repair.
+116,118,s05-X116,Warm-up,5,,Return privately. Trace the offshore water path.
+117,118,s05-X117a s05-X117b s05-X117c,Warm-up,0,,Return privately. Same five minutes as E116. Revisit flags privately.
+118,119,s05-X118,Warm-up,5,,Return privately. Sequence onset and detection.
+119,120,s05-X119,Warm-up,5,,Return privately. Join adjacent intervals.
+120,121,s05-X120,Warm-up,4,,"Check speed alone, depth and travel fixed, and vertical climb above rest. Compare paired sketches before filling."
+121,122,s05-X121,Warm-up,5,,Return privately. Separate order from rise.
+122,123,s05-X122,Warm-up,5,,Return privately. Trace the moving water.
+123,124,s05-X123a s05-X123b s05-X123c,Warm-up,5,,Return privately. Compare unequal gaps.
+124,125,s05-X124,Warm-up,5,,Return privately. Identify the variable and control.
+125,126,s05-X125,Warm-up,5,,Return privately. Contrast reduced with zero.
+126,127,s05-X126,Warm-up,5,,Return privately. Revisit remaining risk with detection.
+127,128,s05-X127,Warm-up,4,,Return privately. Follow one reading to delivery.
+128,129,s05-X128,Warm-up,5,,Return privately. Match a format to a recipient.
+129,130,s05-X129,Warm-up,5,,Return privately. Check the distant recipient.
+130,131,s05-X130,Warm-up,5,,Return privately. Contrast readable and lost pulses.
+131,132,s05-X131,Warm-up,5,,Return privately. Identify the vulnerable link.
+132,133,s05-X132,Warm-up,5,,Return privately. Check unreadable pulses.
+133,134,s05-X133,Warm-up,5,,Return privately. Compare counts with dates.
+134,135,s05-X134,Exit ticket,5,,Return privately. One parallel correction for access hours.
+118,119,Map cards,On your own,5,D,Land versus sea displacement.
+118,122,Water evidence,Together,5,D,Revisit unresolved displacement.
+123,124,Monitoring intervals,On your own,5,B,Recheck the quiet interval.
+123,127,Event order,Warm-up,0,C,Same opening contrast as E126.
+116,126,Wall claim,Warm-up,0,E,Same contrast as E125.
+124,126,Design limit,Warm-up,0,E,Same remaining water comparison.
+131,133,Lost pattern,Warm-up,0,G,Same contrast as E132.
+133,134,s05-V Valley draft,revision,15,,Return written feedback on original before independent revision. Score only the revised argument.
+134,135,s05-A2,On your own,5,G,Return written comments after closure. No new score.
+135,136,s05-A1a s05-A1b s05-A1c s05-A1d s05-P135 s05-X135,Exit ticket,0,,At the bell for home reading. No further score.
+124,132,Port Alder criteria,Warm-up,0,,Return written feedback in the portfolio during E131. File for 134.
+125,132,Shape comparison,Warm-up,0,,Return written feedback in the portfolio during E131. File for 134.
+126,132,Revised design,Warm-up,0,,Return written feedback in the portfolio during E131. File for 134.
+132,134,Design portfolio,On your own,5,,Use written feedback to revise the comparison in another color.
+136,137,s06-X136,Warm-up,5,,Private cue. Use the contrast for matching work.
+137,138,s06-X137,Warm-up,5,,Private cue. Use the contrast for matching work.
+138,139,s06-X138,Warm-up,5,,Private cue. Use the contrast for matching work.
+139,140,s06-X139,Warm-up,5,,Private cue. Use the contrast for matching work.
+140,141,s06-X140,Warm-up,5,,Private cue. Use the contrast for matching work.
+141,142,s06-X141,Warm-up,5,,Private cue. Use the contrast for matching work.
+142,143,s06-X142,Warm-up,5,,Private cue. Use the contrast for matching work.
+143,144,s06-X143,Warm-up,5,,Return by source. Check both bars and distinguish a whole outline from a spot. Record drawing analysis separately.
+144,145,s06-X144,Warm-up,5,,Private cue. Use the contrast for matching work.
+145,146,s06-X145,Warm-up,5,,Private cue. Use the contrast for matching work.
+146,147,s06-X146,Warm-up,5,,Private cue. Use the contrast for matching work.
+147,149,s06-X147,Warm-up,5,,Private cue. Use the contrast for matching work.
+149,150,s06-X149,Warm-up,5,,Private cue. Use the contrast for matching work.
+150,151,s06-X150,On your own,5,,Private cue. Use the contrast for matching work.
+151,152,s06-X151,Warm-up,5,,Private cue. Use the contrast for matching work.
+152,153,s06-X152,Warm-up,5,,Private cue. Use the contrast for matching work.
+153,154,s06-X153,Warm-up,5,E,Return with the paired record. Trace the fixed corner and separate wall support from membrane control.
+154,156,s06-X154,Groups,0,,Return alongside T. Use the first five minutes of independent response for a separate repair.
+156,157,s06-X156,Warm-up,5,,Private cue. Use the contrast for matching work.
+157,158,s06-X157,Warm-up,5,,Private cue. Use the contrast for matching work.
+158,159,s06-X158,On your own,0,,Deliver written comments privately before the independent course check begins. No repair or class minutes.
+147,151,s06-P1 s06-P2 s06-P3 s06-P4 Comparative cell investigation record,Warm-up,3,,Read written feedback prepared after 148. Amend unresolved entries during the remaining seven minutes before scoring on 152.
+148,149,s06-M1a s06-M1b s06-M2a s06-M2b s06-M3a s06-M3b s06-M3c,On your own,5,,Return comments with E147. Use one parallel round for priority feedback.
+155,156,s06-T1a1 s06-T1a2 s06-T1b s06-T1c1 s06-T1c2 s06-T1c3 s06-T1c4 s06-T2 s06-T3 s06-T4 Transfer responses,Groups,5,,Read written feedback before ten minutes of revision and five checking. Score once on 157.
+159,160,c2-E159a c2-E159b c2-E159c c2-E159d c2-E159e c2-E159f c2-E159g c2-E159h c2-E159i c2-E159j c2-E159k,Return,5,,Return one packet with private feedback. Select one model and one argument for revision without another mark.

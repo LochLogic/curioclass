@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 4.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Read the story. Give partners two minutes to draw, two to check with a pencil tape and one to give feedback. Use blank paper if the card is unavailable. Hear six while pairs work.
+teacher_note: Read the story. Give partners two minutes to draw, two to check with a pencil tape and one to give feedback. Use blank paper if the card is unavailable.
 ---
 # Partner testing card
 

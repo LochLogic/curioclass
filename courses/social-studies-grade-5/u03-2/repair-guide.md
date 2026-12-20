@@ -9,7 +9,7 @@ credit: Curio Class original work, CC BY 4.0. Historical summaries credited belo
 ---
 # Priority repair moves
 
-Teacher only. Use five minutes on one priority, then five on the held fresh slip.
+Teacher only. Use a short model on one priority, then the held fresh slip alone (day 30: Teach, then On your own; days 31 and 32: both in the five-minute Warm-up).
 More than ten sharing a gap: teach together. Otherwise meet one group; others use written cues.
 Do not show a retry case during the model. Keep unresolved needs recorded.
 

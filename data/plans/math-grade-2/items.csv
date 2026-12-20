@@ -1229,3 +1229,493 @@ s04-W73a,4,4.3,73,practice,1,2.OA.B.2,mental-add,Facts,key,Find 3 + 9.,12,3+9,12
 s04-W73b,4,4.3,73,practice,2,2.OA.B.2,mental-subtract,Facts,key,Find 20 − 3.,17,20-3,17,,,,,,,m2-fluency-within-20
 s04-P73-plus,4,4.3,73,practice,1,2.NBT.B.5,add-within-100,Sum if needed,key,Add ten to 43.,53,43+10,53,,,,,,,m2-fluency-within-100
 s04-P73-minus,4,4.3,73,practice,2,2.NBT.B.5,subtract-within-100,Sum if needed,key,Take two tens from 65.,45,65-20,45,,,,,,,m2-fluency-within-100
+s05-W74a,5,5.1,74,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W74b,5,5.1,74,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P74-hook,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Hook,teacher,How could these become one piece worth just as much?,Trade the squares for a strip and ten strips for a grid worth 100.,9*10+10,100,spoken,,Listen for both equal exchanges.,Trade the squares for a strip and ten strips for a grid worth 100.|19,,,m2-hundreds-unit
+s05-P74-tray,5,5.1,74,practice,1,1.NBT.B.2a,unitize,Retrieval,key,Circle a new ten among the loose squares.,"Group 10 loose squares, leaving 6 loose.",16-10,6,,,,,,,m1-ten-as-unit
+s05-P74-twod,5,5.1,74,practice,2,1.NBT.B.2,digit-values,Retrieval,key,What values go under the digits?,"60, 3",6*10|3,60|3,,,,,,,m1-two-digit-place-value
+s05-P74-torn,5,5.1,74,practice,3,1.NBT.A.1,count,Retrieval,key,Which labels fit the torn spots?,"110, 111",109+1|109+2,110|111,,,,,,,m1-count-to-120
+s05-P74-sign,5,5.1,74,practice,4,1.NBT.B.3,compare-signs,Retrieval,key,Which sign goes between the two amounts?,72 > 68.,72>68,True,,,,,,,m1-compare-two-digit
+s05-P74-more,5,5.1,74,practice,5,1.NBT.C.5,ten-more,Retrieval,key,Which label shows ten more?,56,46+10,56,,,,,,,m1-ten-more-less
+s05-P74-less,5,5.1,74,practice,6,1.NBT.C.5,ten-less,Retrieval,key,Which label shows ten less?,36,46-10,36,,,,,,,m1-ten-more-less
+s05-P74-span,5,5.1,74,practice,7,2.MD.B.6,points-from-zero,Retrieval,key,Shade the length from zero to the flag.,7 unit spaces.,7-0,7,,,,,,,m2-number-line
+s05-P74-label,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Bundle,key,What label fits the covered grid?,100,10*10,100,,,,,,,m2-hundreds-unit
+s05-P74-match,5,5.1,74,practice,2,2.NBT.A.1a,ten-tens,Bundle,key,Which views show the same amount?,All three show 100.,10*10,100,,,,,,,m2-hundreds-unit
+s05-P74-same,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Practice,teacher,What stayed equal?,The amount stayed at 100 because each strip covers ten squares.,10*10,100,spoken,,Listen for a row matched to each strip.,The amount stayed at 100 because each strip covers ten squares.|Only ten ones remain.,,,m2-hundreds-unit
+s05-W75a,5,5.1,75,practice,1,2.OA.B.2,mental-add,Warm-up,key,Find 17 + 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W75b,5,5.1,75,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Find 20 − 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P75-tens,5,5.1,75,practice,1,2.NBT.A.1b,whole-hundreds,Build,key,How many tens are in four grids?,40 tens.,4*10,40,,,,,,,m2-hundreds-unit
+s05-P75-row,5,5.1,75,practice,2,2.NBT.A.2,by-100,Build,key,Which card fits the row now?,"100, 200, 300, 400, 500, 600, 700, 800, 900",1*100|2*100|3*100|4*100|5*100|6*100|7*100|8*100|9*100,100|200|300|400|500|600|700|800|900,,,,,,,m2-count-skip-1000
+s05-P75-retry,5,5.1,75,practice,1,2.NBT.A.1a,ten-tens,Hundreds practice,key,How many ones are in all?,123,12*10+3,123,,,,,,,m2-hundreds-unit
+s05-P75-build,5,5.1,75,practice,2,2.NBT.A.1b,whole-hundreds,Hundreds practice,key,How many grids match each card?,Two grids for 200 and eight for 800.,200/100|800/100,2|8,,,,,,,m2-hundreds-unit
+s05-W76b,5,5.1,76,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-W76a,5,5.1,76,practice,2,2.NBT.B.5,add-within-100,Warm-up,key,What is 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-P76-cols,5,5.1,76,practice,1,2.NBT.A.1,digit-values,Exchange,key,What is each digit worth in our trade?,"200, 30, 5",2*100|3*10|5,200|30|5,,,,,,,m2-three-digit-place-value
+s05-P76-b,5,5.1,76,practice,1,2.NBT.A.1,digit-values,Return,key,What value does the 7 show?,70,7*10,70,,,,,,,m2-three-digit-place-value
+s05-P76-c,5,5.1,76,practice,2,2.NBT.A.3,numeral,Return,key,What numeral fits this mat?,207,2*100+7,207,,,,,,,m2-three-digit-place-value
+s05-P76-tray,5,5.1,76,practice,1,1.NBT.B.2a,unitize,Practice with prerequisite rechecks,key,Mark one open group of ten.,"Group 10 loose squares, leaving 4 loose.",14-10,4,,,,,,,m1-ten-as-unit
+s05-P76-twod,5,5.1,76,practice,2,1.NBT.B.2,digit-values,Practice with prerequisite rechecks,key,What is each digit worth?,"50, 7",5*10|7,50|7,,,,,,,m1-two-digit-place-value
+s05-P76-torn,5,5.1,76,practice,3,1.NBT.A.1,count,Practice with prerequisite rechecks,key,What counts fit the open spots?,"113, 115",112+1|114+1,113|115,,,,,,,m1-count-to-120
+s05-P76-sign,5,5.1,76,practice,4,1.NBT.B.3,compare-signs,Practice with prerequisite rechecks,key,What sign makes the comparison true?,81 > 77.,81>77,True,,,,,,,m1-compare-two-digit
+s05-P76-more,5,5.1,76,practice,5,1.NBT.C.5,ten-more,Practice with prerequisite rechecks,key,What is ten more than this amount?,62,52+10,62,,,,,,,m1-ten-more-less
+s05-P76-less,5,5.1,76,practice,6,1.NBT.C.5,ten-less,Practice with prerequisite rechecks,key,What is ten less than this amount?,42,52-10,42,,,,,,,m1-ten-more-less
+s05-P76-span,5,5.1,76,practice,7,2.MD.B.6,points-from-zero,Practice with prerequisite rechecks,key,Show the length from zero to the marked tick.,34 spaces.,34-0,34,,,,,,,m2-number-line
+s05-P76-second,5,5.1,76,practice,1,2.NBT.A.1,digit-values,Practice with ordered mats,key,What amounts go under the digits of 371?,"300, 70, 1",3*100|7*10|1,300|70|1,,,,,,,m2-three-digit-place-value
+s05-P76-why,5,5.1,76,practice,2,2.NBT.A.1,digit-values,Practice with ordered mats,teacher,How did the trade change the groups?,"Ten strips became a second hundred, leaving three tens and five ones. The total stayed 235.",100+13*10+5,235,spoken,,Listen for the unchanged total and the new hundred.,"Ten strips became another hundred, leaving three tens and five ones.|We lost ten ones.",,,m2-three-digit-place-value
+s05-W77b,5,5.1,77,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-W77a,5,5.1,77,practice,2,2.OA.B.2,mental-add,Warm-up,key,What is 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-P77-empty,5,5.1,77,practice,1,2.NBT.A.1,digit-values,Model,key,Which place is empty?,0 tens on the first mat and 0 ones on the second.,0|0,0|0,,,,,,,m2-three-digit-place-value
+s05-P77-retry,5,5.1,77,practice,1,2.NBT.A.1,digit-values,Return,key,What is the middle digit worth in 359?,50,5*10,50,,,,,,,m2-three-digit-place-value
+s05-P77-one,5,5.1,77,practice,1,2.NBT.A.3,numeral,Practice,key,What numeral fits the first clue?,"506, empty tens.",500+6,506,,,,,,,m2-three-digit-place-value
+s05-P77-two,5,5.1,77,practice,2,2.NBT.A.3,numeral,Practice,key,What numeral fits the second clue?,"560, empty ones.",500+60,560,,,,,,,m2-three-digit-place-value
+s05-P77-six,5,5.1,77,practice,3,2.NBT.A.1,digit-values,Practice,teacher,What does the six count on each mat?,The 6 means six ones on the first mat and six tens worth 60 on the second.,6|6*10,6|60,spoken,,Listen for both units tied to the drawings.,Six ones on the first and six tens on the second.|Six ones on both.,,,m2-three-digit-place-value
+s05-W78a,5,5.1,78,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Add 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W78b,5,5.1,78,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find the difference for 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P78-lift,5,5.1,78,practice,1,2.NBT.A.3,expanded-form,Model,key,What values do the layers show?,300 + 70 + 1.,3*100|7*10|1,300|70|1,,,,,,,m2-three-digit-place-value
+s05-P78-z,5,5.1,78,practice,1,2.NBT.A.3,numeral,Return,key,What numeral names the six-grid picture?,609,6*100+9,609,,,,,,,m2-three-digit-place-value
+s05-P78-b,5,5.1,78,practice,2,2.NBT.A.1,digit-values,Return,key,What is the 7 worth in 472?,70,7*10,70,,,,,,,m2-three-digit-place-value
+s05-P78-back,5,5.1,78,practice,1,2.NBT.A.3,numeral,Practice,key,Which numeral do the first layers make?,371,300+70+1,371,,,,,,,m2-three-digit-place-value
+s05-P78-new,5,5.1,78,practice,2,2.NBT.A.3,expanded-form,Practice,key,What sum shows the places in 235?,200 + 30 + 5.,2*100|3*10|5,200|30|5,,,,,,,m2-three-digit-place-value
+s05-P78-again,5,5.1,78,practice,3,2.NBT.A.3,numeral,Practice,key,Which numeral do the second layers make?,235,200+30+5,235,,,,,,,m2-three-digit-place-value
+s05-W79a,5,5.2,79,practice,1,2.OA.B.2,mental-add,Warm-up,key,Add 17 + 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W79b,5,5.2,79,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Find the difference for 20 − 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P79-end,5,5.2,79,practice,1,2.NBT.A.3,number-name,Endpoint,key,What do we call ten hundreds?,"One thousand, 1000.",10*100,1000,,,,,,,m2-three-digit-place-value
+s05-P79-layers,5,5.2,79,practice,1,2.NBT.A.3,expanded-form,Model,key,What value comes from each layer?,600 + 20 + 1.,6*100|2*10|1,600|20|1,,,,,,,m2-three-digit-place-value
+s05-P79-d,5,5.2,79,practice,1,2.NBT.A.3,expanded-form,Return,key,What sum fits this number?,700 + 40 + 3.,7*100|4*10|3,700|40|3,,,,,,,m2-three-digit-place-value
+s05-P79-back,5,5.2,79,practice,2,2.NBT.A.3,numeral,Return,key,Which numeral fits 800 + 10 + 2?,812,800+10+2,812,,,,,,,m2-three-digit-place-value
+s05-P79-name,5,5.2,79,practice,1,2.NBT.A.3,number-name,Practice,key,How do you write this number in words?,621 is six hundred twenty-one. 705 is seven hundred five.,600+20+1|700+5,621|705,,,,,,,m2-three-digit-place-value
+s05-P79-sum,5,5.2,79,practice,2,2.NBT.A.3,expanded-form,Practice,key,What place-value sum names this drawing?,621 = 600 + 20 + 1 and 705 = 700 + 5. Include zero tens if desired.,600+20+1|700+5,621|705,,,,,,,m2-three-digit-place-value
+s05-P79-clue,5,5.2,79,practice,3,2.NBT.A.1,digit-values,Practice,key,Which digit fits the covered tens place?,2,2,2,,,,,,,m2-three-digit-place-value
+s05-W80b,5,5.2,80,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What result do you get for 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-W80a,5,5.2,80,practice,2,2.NBT.B.5,add-within-100,Warm-up,key,What sum do you get for 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-P80-hidden,5,5.2,80,practice,1,2.NBT.A.1,digit-values,Practice with place clues,key,Which digit fits the flap?,8,80/10,8,,,,,,,m2-three-digit-place-value
+s05-P80-column,5,5.2,80,practice,2,2.NBT.A.1,digit-values,Practice with place clues,key,Where does the clue belong?,"Tens, the middle column, for a value of 80.",8*10,80,,,,,,,m2-three-digit-place-value
+s05-P80-value,5,5.2,80,practice,3,2.NBT.A.1,digit-values,Practice with place clues,key,What is the covered digit worth?,80,8*10,80,,,,,,,m2-three-digit-place-value
+s05-P80-zero,5,5.2,80,practice,1,2.NBT.A.3,numeral,Practice and Return,key,Which label shows these five grids and three ones?,503,500+3,503,,,,,,,m2-three-digit-place-value
+s05-P80-sum,5,5.2,80,practice,2,2.NBT.A.3,expanded-form,Practice and Return,key,What is the expanded form of 753?,700 + 50 + 3.,7*100|5*10|3,700|50|3,,,,,,,m2-three-digit-place-value
+s05-P80-add,5,5.2,80,practice,1,2.NBT.B.5,add-within-100,Practice with calculations,key,Find 38 + 17.,55,38+17,55,,,,,,,m2-fluency-within-100
+s05-P80-sub,5,5.2,80,practice,2,2.NBT.B.5,subtract-within-100,Practice with calculations,key,Find 85 − 38.,47,85-38,47,,,,,,,m2-fluency-within-100
+s05-W81b,5,5.2,81,practice,1,2.OA.B.2,mental-subtract,Practice with facts,key,What result do you get for 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-W81a,5,5.2,81,practice,2,2.OA.B.2,mental-add,Practice with facts,key,What sum do you get for 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-P81-step,5,5.2,81,practice,1,2.MD.B.6,points-from-zero,Model,key,What does one space count?,10 units.,(300-200)/10,10,,,,,,,m2-number-line
+s05-P81-points,5,5.2,81,practice,2,2.NBT.A.4,compare-by-place,Model,key,Where do the next three tens land?,"250, 260, 270",240+10|240+20|240+30,250|260|270,,,,,,,m2-compare-three-digit
+s05-P81-span,5,5.2,81,practice,3,2.MD.B.6,points-from-zero,Model,key,How many spaces separate 240 and 270?,3,(270-240)/10,3,,,,,,,m2-number-line
+s05-P81-c,5,5.2,81,practice,1,2.NBT.A.3,numeral,Return,key,What numeral fits the nine-grid drawing?,903,900+3,903,,,,,,,m2-three-digit-place-value
+s05-P81-b,5,5.2,81,practice,2,2.NBT.A.1,digit-values,Return,key,What is the 8 worth in 483?,80,8*10,80,,,,,,,m2-three-digit-place-value
+s05-P81-k,5,5.2,81,practice,1,2.NBT.B.5,add-within-100,Practice with F,key,How much is 27 plus 46?,73,27+46,73,,,,,,,m2-fluency-within-100
+s05-P81-l,5,5.2,81,practice,2,2.NBT.B.5,subtract-within-100,Practice with F,key,How much is 64 minus 27?,37,64-27,37,,,,,,,m2-fluency-within-100
+s05-P81-plus,5,5.2,81,practice,1,2.MD.B.6,sum-jumps,Practice with lines,key,Where does the second jump finish?,59,33+26,59,,,,,,,m2-number-line
+s05-P81-minus,5,5.2,81,practice,2,2.MD.B.6,difference-jumps,Practice with lines,key,Which way should the removal go from 74?,"Left 43, reaching 31.",74-43,31,,,,,,,m2-number-line
+s05-P81-gap,5,5.2,81,practice,3,2.MD.B.6,difference-jumps,Practice with lines,key,How long is the gap from 43 to 74?,31 units.,74-43,31,,,,,,,m2-number-line
+s05-W82a,5,5.2,82,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,How much is 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W82b,5,5.2,82,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,How much is 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P82-why,5,5.2,82,practice,1,2.NBT.A.2,count,Model,teacher,Why did the hundreds change?,"Ten tens made another hundred, giving 500.",499+1,500,spoken,,Listen for the exchange at the boundary.,"Ten tens made another hundred, giving 500.|The new label is 4100.",,,m2-count-skip-1000
+s05-P82-ten,5,5.2,82,practice,2,2.NBT.A.2,by-10,Model,key,How large is the jump from 341 to 351?,10,351-341,10,,,,,,,m2-count-skip-1000
+s05-P82-spaces,5,5.2,82,practice,1,2.MD.B.6,points-from-zero,Return,key,How many spaces lie between the labels?,3 spaces of ten units each.,(140-110)/10,3,,,,,,,m2-number-line
+s05-P82-remove,5,5.2,82,practice,2,2.MD.B.6,difference-jumps,Return,key,How can a jump show 68 minus 22?,Left 22 to 46.,68-22,46,,,,,,,m2-number-line
+s05-P82-five,5,5.2,82,practice,1,2.NBT.A.2,by-5,Practice with visible jumps,key,What step carries the count past 300?,5,301-296,5,,,,,,,m2-count-skip-1000
+s05-P82-tens,5,5.2,82,practice,2,2.NBT.A.2,by-10,Practice with visible jumps,key,How big is each jump through 505?,10,505-495,10,,,,,,,m2-count-skip-1000
+s05-P82-hundreds,5,5.2,82,practice,3,2.NBT.A.2,by-100,Practice with visible jumps,key,What size step joins 357 and 457?,100,457-357,100,,,,,,,m2-count-skip-1000
+s05-W83a,5,5.2,83,practice,1,2.OA.B.2,mental-add,Warm-up,key,How much is 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W83b,5,5.2,83,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,How much is 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P83-short,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Model,key,Which length is shorter?,Zero to 681.,681-0,681,,,,,,,m2-compare-three-digit
+s05-P83-right,5,5.2,83,practice,2,2.NBT.A.4,compare-by-place,Model,key,Which point is farther right?,724,724-0,724,,,,,,,m2-compare-three-digit
+s05-P83-j,5,5.2,83,practice,1,2.NBT.A.2,by-10,Return,key,Where do two tens jumps land?,"273, 283",263+10|263+20,273|283,,,,,,,m2-count-skip-1000
+s05-P83-i,5,5.2,83,practice,2,2.NBT.A.2,count,Return,key,What comes after 599?,600,599+1,600,,,,,,,m2-count-skip-1000
+s05-P83-why,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Practice,teacher,How do the brackets prove the comparison?,Both start at zero and 724 reaches farther right.,724>681,True,spoken,,Listen for a shared start and different endpoints.,Both start at zero and 724 reaches farther right.|681 is greater because eight tens beat two.,,,m2-compare-three-digit
+s05-P83-near,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Partners,teacher,Which point is closer to zero?,681 because the shorter length ends there.,681<724,True,spoken,,Listen for a shorter distance from the same zero.,681 because the shorter length ends there.|724 because it has fewer tens.,,,m2-compare-three-digit
+s05-W84a,5,5.3,84,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What total does 33 + 26 give?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W84b,5,5.3,84,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What remains after 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P84-e,5,5.3,84,practice,1,2.NBT.A.4,compare-by-place,Return,key,Which amount is greater?,624,624>587,True,,,,,,,m2-compare-three-digit
+s05-P84-m,5,5.3,84,practice,1,2.MD.B.6,points-from-zero,Return,key,How many ten-spaces separate 110 and 140?,3 spaces of ten units each.,(140-110)/10,3,,,,,,,m2-number-line
+s05-P84-pair,5,5.3,84,practice,1,2.NBT.A.4,compare-by-place,Practice,key,Which number has more hundreds?,741,741>685,True,,,,,,,m2-compare-three-digit
+s05-P84-up,5,5.3,84,practice,1,2.NBT.B.8,add-10,Model,key,What is 593 + 10?,603,593+10,603,,,,,,,m2-mental-ten-hundred
+s05-P84-down,5,5.3,84,practice,1,2.NBT.B.8,subtract-10,Model,key,What is 593 − 10?,583,593-10,583,,,,,,,m2-mental-ten-hundred
+s05-P84-back,5,5.3,84,practice,1,2.NBT.B.8,subtract-10,Model,key,What is 603 − 10?,593,603-10,593,,,,,,,m2-mental-ten-hundred
+s05-P84-more,5,5.3,84,practice,1,2.NBT.B.8,add-100,Model,key,What is 365 + 100?,465,365+100,465,,,,,,,m2-mental-ten-hundred
+s05-P84-less,5,5.3,84,practice,1,2.NBT.B.8,subtract-100,Model,key,What is 365 − 100?,265,365-100,265,,,,,,,m2-mental-ten-hundred
+s05-P84-why,5,5.3,84,practice,1,2.NBT.B.8,add-10,Practice,teacher,What changed at the crossing?,"Ten tens became a hundred. Three ones stayed, giving 603.",593+10,603,spoken,,Listen for a full set of ten tens traded for a hundred.,"Ten tens became a hundred. Three ones stayed, giving 603.|Only the tens changed.",,,m2-mental-ten-hundred
+s05-W85a,5,5.3,85,practice,1,2.OA.B.2,mental-add,Warm-up,key,What total does 17 + 3 give?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W85b,5,5.3,85,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What remains after 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P85-g,5,5.3,85,practice,1,2.NBT.B.8,add-10,Return,key,What is one more ten?,604,594+10,604,,,,,,,m2-mental-ten-hundred
+s05-P85-e,5,5.3,85,practice,1,2.NBT.A.4,compare-by-place,Return,key,"Which is greater, 673 or 728?",728,728>673,True,,,,,,,m2-compare-three-digit
+s05-P85-685,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 685 and 741?,<,685<741,True,,,,,,,m2-compare-three-digit
+s05-P85-854,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 854 and 845?,>,854>845,True,,,,,,,m2-compare-three-digit
+s05-P85-853,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 853 and 851?,>,853>851,True,,,,,,,m2-compare-three-digit
+s05-P85-855,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 855 and 855?,=,855==855,True,,,,,,,m2-compare-three-digit
+s05-P85-why,5,5.3,85,practice,1,2.NBT.A.4,compare-by-place,Compare,teacher,"For 685 and 741, which place settles it?",Hundreds. Seven hundreds beat six.,685<741,True,spoken,,Listen for the larger hundreds count.,"Hundreds. Seven hundreds beat six.|Tens, so 685 is greater.",,,m2-compare-three-digit
+s05-P85-name854,5,5.3,85,practice,1,2.NBT.A.3,expanded-form,Practice,key,Which sum matches 854?,854 = 800 + 50 + 4,800+50+4,854,,,,,,,m2-three-digit-place-value
+s05-P85-name845,5,5.3,85,practice,1,2.NBT.A.3,expanded-form,Practice,key,Which sum matches 845?,845 = 800 + 40 + 5,800+40+5,845,,,,,,,m2-three-digit-place-value
+s05-P85-392-add-10,5,5.3,85,practice,1,2.NBT.B.8,add-10,Practice,key,What is 392 plus 10?,402,392+10,402,,,,,,,m2-mental-ten-hundred
+s05-P85-392-subtract-10,5,5.3,85,practice,1,2.NBT.B.8,subtract-10,Practice,key,What is 392 minus 10?,382,392-10,382,,,,,,,m2-mental-ten-hundred
+s05-P85-392-add-100,5,5.3,85,practice,1,2.NBT.B.8,add-100,Practice,key,What is 392 plus 100?,492,392+100,492,,,,,,,m2-mental-ten-hundred
+s05-P85-392-subtract-100,5,5.3,85,practice,1,2.NBT.B.8,subtract-100,Practice,key,What is 392 minus 100?,292,392-100,292,,,,,,,m2-mental-ten-hundred
+s05-P85-409-add-10,5,5.3,85,practice,1,2.NBT.B.8,add-10,Practice,key,What is 409 plus 10?,419,409+10,419,,,,,,,m2-mental-ten-hundred
+s05-P85-409-subtract-10,5,5.3,85,practice,1,2.NBT.B.8,subtract-10,Practice,key,What is 409 minus 10?,399,409-10,399,,,,,,,m2-mental-ten-hundred
+s05-P85-409-add-100,5,5.3,85,practice,1,2.NBT.B.8,add-100,Practice,key,What is 409 plus 100?,509,409+100,509,,,,,,,m2-mental-ten-hundred
+s05-P85-409-subtract-100,5,5.3,85,practice,1,2.NBT.B.8,subtract-100,Practice,key,What is 409 minus 100?,309,409-100,309,,,,,,,m2-mental-ten-hundred
+s05-W86a,5,5.3,86,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,How much do 33 + 26 make together?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W86b,5,5.3,86,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What difference does 74 − 43 give?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P86-f,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice and Return,key,Which sign belongs here?,<,569<590,True,,,,,,,m2-compare-three-digit
+s05-P86-e,5,5.3,86,practice,1,2.NBT.A.4,compare-by-place,Practice and Return,key,"Which is greater, 598 or 612?",612,612>598,True,,,,,,,m2-compare-three-digit
+s05-P86-first,5,5.3,86,practice,1,2.NBT.A.4,compare-by-place,Practice with fixed order,key,Which card goes first?,657,657<675,True,,,,,,,m2-compare-three-digit
+s05-P86-657-675,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with fixed order,key,Which sign connects 657 to 675?,<,657<675,True,,,,,,,m2-compare-three-digit
+s05-P86-675-765,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with fixed order,key,Which sign connects 675 to 765?,<,675<765,True,,,,,,,m2-compare-three-digit
+s05-P86-765-675,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with reverse order,key,Which sign connects 765 to 675?,>,765>675,True,,,,,,,m2-compare-three-digit
+s05-P86-675-657,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with reverse order,key,Which sign connects 675 to 657?,>,675>657,True,,,,,,,m2-compare-three-digit
+s05-W87a,5,5.3,87,practice,1,2.OA.B.2,mental-add,Warm-up,key,How much do 17 + 3 make together?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W87b,5,5.3,87,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What difference does 20 − 7 give?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P87-add,5,5.3,87,practice,1,2.NBT.B.5,add-within-100,Practice with calculation maintenance,key,What sum do you get for 38 + 17?,55,38+17,55,,,,,,,m2-fluency-within-100
+s05-P87-sub,5,5.3,87,practice,1,2.NBT.B.5,subtract-within-100,Practice with calculation maintenance,key,What difference do you get for 85 − 38?,47,85-38,47,,,,,,,m2-fluency-within-100
+s05-P87-g,5,5.3,87,practice,1,2.NBT.B.8,subtract-10,Practice and Return,key,What is ten less than 801?,791,801-10,791,,,,,,,m2-mental-ten-hundred
+s05-P87-f,5,5.3,87,practice,1,2.NBT.A.4,comparison-signs,Practice and Return,key,Which sign connects 543 to 588?,<,543<588,True,,,,,,,m2-compare-three-digit
+s05-P87-657,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice and Return,teacher,Which place decides between 657 and 675?,Tens.,657<675,True,spoken,,Listen for named units and the tie above them if any.,Tens.|Ones.,,,m2-compare-three-digit
+s05-P87-675,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice and Return,teacher,Which place decides between 675 and 765?,Hundreds.,675<765,True,spoken,,Listen for named units and the tie above them if any.,Hundreds.|Tens.,,,m2-compare-three-digit
+s05-P87-317,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice,teacher,Which place decides between 317 and 326?,Tens.,317<326,True,spoken,,Listen for named units and the tie above them if any.,Tens.|Ones.,,,m2-compare-three-digit
+s05-P87-326,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice,teacher,Which place decides between 326 and 401?,Hundreds.,326<401,True,spoken,,Listen for named units and the tie above them if any.,Hundreds.|Tens.,,,m2-compare-three-digit
+s05-W88a,5,5.3,88,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Which number equals 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W88b,5,5.3,88,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,Which number equals 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P88-e,5,5.3,88,practice,1,2.NBT.A.4,compare-by-place,Collection,key,"Which is greater, 479 or 538?",538,538>479,True,,,,,,,m2-compare-three-digit
+s05-P88-f,5,5.3,88,practice,1,2.NBT.A.4,comparison-signs,Collection,key,Which sign connects 347 to 374?,<,347<374,True,,,,,,,m2-compare-three-digit
+s05-P88-pile,5,5.3,88,practice,1,2.NBT.A.2,count,Collection,key,How many scraps are in Mika’s pile?,152,100+5*10+2,152,,,,,,,m2-count-skip-1000
+s05-P88-why,5,5.3,88,practice,1,2.NBT.A.2,count,Synthesis,teacher,How can you check your count?,Match each mark to one group. Count loose scraps once to reach 152.,100+50+2,152,spoken,,Accept recounting by another grouping or matching marks to groups and leftovers.,Match each mark to one group. Count loose scraps once to reach 152.|Count each strip as one scrap.,,,m2-count-skip-1000
+s05-W89a,5,5.3,89,practice,1,2.OA.B.2,mental-add,Warm-up,key,Which number equals 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W89b,5,5.3,89,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,Which number equals 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+sC-90Fa,C,,90,end,1,2.OA.B.2,addition,,key,How much is 4 plus 1 in your head?,5,4+1,5,spoken,,,,,,m2-fluency-within-20
+sC-90Fb,C,,90,end,2,2.OA.B.2,subtraction,,key,What is 16 minus 5 in your head?,11,16-5,11,spoken,,,,,,m2-fluency-within-20
+sC-90S1,C,,90,end,3,2.OA.A.1,Add result,,key,How many pins now?,69. 44 + 25 = □. Equivalent relations work.,44+25,69,spoken,,,,,,m2-one-step-problems
+sC-90S2,C,,90,end,4,2.OA.A.1,Add change,,key,How many caps came in?,31. 51 + □ = 82. Equivalent relations work.,82-51,31,spoken,,,,,,m2-one-step-problems
+sC-90S3,C,,90,end,5,2.OA.A.1,Add start,,key,How many pens did Bo start with?,39. □ + 17 = 56. Equivalent relations work.,56-17,39,spoken,,,,,,m2-one-step-problems
+sC-90S4,C,,90,end,6,2.OA.A.1,Take result,,key,How many beads are left?,65. 76 - 11 = □. Equivalent relations work.,76-11,65,spoken,,,,,,m2-one-step-problems
+sC-90S5,C,,90,end,7,2.OA.A.1,Take change,,key,How many tags did Ali use?,25. 74 - □ = 49. Equivalent relations work.,74-49,25,spoken,,,,,,m2-one-step-problems
+sC-90S6,C,,90,end,8,2.OA.A.1,Take start,,key,How many shells at first?,57. □ - 12 = 45. Equivalent relations work.,45+12,57,spoken,,,,,,m2-one-step-problems
+sC-90S7,C,,90,end,9,2.OA.A.1,Whole,,key,How many buttons altogether?,66. 37 + 29 = □. Equivalent relations work.,37+29,66,spoken,,,,,,m2-one-step-problems
+sC-90S8,C,,90,end,10,2.OA.A.1,Part,,key,How many flags have stripes?,37. 51 + □ = 88. Equivalent relations work.,88-51,37,spoken,,,,,,m2-one-step-problems
+sC-90S9,C,,90,end,11,2.OA.A.1,Both parts,,teacher,How could the stamps be split?,"32 and 37, or any two positive whole numbers totaling 69.",,,spoken,,Look for two nonempty groups that use exactly 69.,"32 and 37, or any two positive whole numbers totaling 69.|32 and 36",,,m2-one-step-problems
+sC-90S10,C,,90,end,12,2.OA.A.1,Gap more,,key,How many more books on top?,41. 54 + □ = 95. Equivalent relations work.,95-54,41,spoken,,,,,,m2-one-step-problems
+sC-90S11,C,,90,end,13,2.OA.A.1,Gap fewer,,key,How many fewer cubes in Oak?,55. 13 + □ = 68. Equivalent relations work.,68-13,55,spoken,,,,,,m2-one-step-problems
+sC-90S12,C,,90,end,14,2.OA.A.1,Larger more,,key,How many clips in Blue?,85. 56 + 29 = □. Equivalent relations work.,56+29,85,spoken,,,,,,m2-one-step-problems
+sC-90S13,C,,90,end,15,2.OA.A.1,Smaller fewer,,key,How many tiles on the right?,54. 78 - 24 = □. Equivalent relations work.,78-24,54,spoken,,,,,,m2-one-step-problems
+sC-90S14,C,,90,end,16,2.OA.A.1,Larger fewer,,key,How many stars in B?,79. □ - 26 = 53. Equivalent relations work.,53+26,79,spoken,,,,,,m2-one-step-problems
+sC-90S15,C,,90,end,17,2.OA.A.1,Smaller more,,key,How many rings in B?,67. □ + 31 = 98. Equivalent relations work.,98-31,67,spoken,,,,,,m2-one-step-problems
+sC-90T,C,,90,end,18,2.OA.A.1,two events,,teacher,How many votes are on the chart now?,"55 votes. Join 39 and 27 to make 66. Remove 11. Draw the two parts and cross out 11. 39 + 27 = □, then 66 - 11 = □.",39+27-11,55,spoken,,"Look separately for both actions in the drawing, corresponding unknown equations and the final count. Accept a combined equation or removing eleven votes first.","55 votes. Join 39 and 27 to make 66. Remove 11. Draw the two parts and cross out 11. 39 + 27 = □, then 66 - 11 = □.|66",,,m2-two-step-problems
+sC-90B1,C,,90,end,19,2.NBT.B.5,add,,key,What number belongs on card 1?,85,64+21,85,spoken,,,,,,m2-fluency-within-100
+sC-90B2,C,,90,end,20,2.NBT.B.5,subtract-exchange,,key,What number belongs on card 2?,64,93-29,64,spoken,,,,,,m2-fluency-within-100
+sC-90B3,C,,90,end,21,2.NBT.B.5,add-exchange,,key,What number belongs on card 3?,94,55+39,94,spoken,,,,,,m2-fluency-within-100
+sC-90B4,C,,90,end,22,2.NBT.B.5,subtract,,key,What number belongs on card 4?,52,89-37,52,spoken,,,,,,m2-fluency-within-100
+sC-90B5,C,,90,end,23,2.NBT.B.6,four addends,,key,What number belongs on card 5?,125,36+14+28+47,125,spoken,,,,,,m2-add-four-two-digit
+sC-90Wa,C,,90,end,24,2.NBT.B.9,why,,teacher,Why does your method for card three work?,Five tens plus three tens and fourteen ones have the same value as nine tens and four ones.,,,spoken,,Look for equal regrouping or a property in the addition. Accept linked marks.,Five tens plus three tens and fourteen ones have the same value as nine tens and four ones.|I carried.,,,m2-explain-strategies
+sC-90Ws,C,,90,end,25,2.NBT.B.9,why,,teacher,Why does your method for card two work?,Nine tens and three ones become eight tens and thirteen ones. Taking two tens and nine ones leaves six tens and four ones.,,,spoken,,Look for an equal trade or an equivalent subtraction argument. Accept counting on with a labeled gap.,Nine tens and three ones become eight tens and thirteen ones. Taking two tens and nine ones leaves six tens and four ones.|I borrowed.,,,m2-explain-strategies
+sC-91Fa,C,,91,end,1,2.OA.B.2,addition,,key,How much is 3 plus 1 in your head?,4,3+1,4,spoken,,,,,,m2-fluency-within-20
+sC-91Fb,C,,91,end,2,2.OA.B.2,subtraction,,key,What is 18 minus 6 in your head?,12,18-6,12,spoken,,,,,,m2-fluency-within-20
+sC-91M1,C,,91,end,3,2.NBT.B.8,plus ten,,key,What count makes change 1 true?,401,391 + 10,401,spoken,,,,,,m2-mental-ten-hundred
+sC-91M2,C,,91,end,4,2.NBT.B.8,minus ten,,key,What count makes change 2 true?,698,708 - 10,698,spoken,,,,,,m2-mental-ten-hundred
+sC-91M3,C,,91,end,5,2.NBT.B.8,plus hundred,,key,What count makes change 3 true?,637,537 + 100,637,spoken,,,,,,m2-mental-ten-hundred
+sC-91M4,C,,91,end,6,2.NBT.B.8,minus hundred,,key,What count makes change 4 true?,673,773 - 100,673,spoken,,,,,,m2-mental-ten-hundred
+sC-91H,C,,91,end,7,2.NBT.A.1a,ten tens,,teacher,How many hundreds should the ticket show?,1 hundred. Ten packs of ten make one hundred.,,,spoken,,"Look for one hundred in place of ten tens, with the unit marked.",1 hundred. Ten packs of ten make one hundred.|10 ones,,,m2-hundreds-unit
+sC-91W,C,,91,end,8,2.NBT.A.1b,whole hundreds,,teacher,How should the class stamp labels read?,"100 to 900 in order of hundreds, one through nine hundreds respectively. Zero tens and zero ones throughout.",,,spoken,,Check all nine labels separately against their numerals. Each needs the hundreds count and both empty places.,"100 to 900 in order of hundreds, one through nine hundreds respectively. Zero tens and zero ones throughout.|400 as 4 ones",,,m2-hundreds-unit
+sC-91V,C,,91,end,9,2.NBT.A.1,digit values,,teacher,What values belong under the three digits?,"In 605, the 6 means 600, the 0 means 0 tens and the 5 means 5 ones.",,,spoken,,"Look for three values aligned to their digits, including the zero tens.","In 605, the 6 means 600, the 0 means 0 tens and the 5 means 5 ones.|6, 0, 5 ones",,,m2-three-digit-place-value
+sC-91N1,C,,91,end,10,2.NBT.A.3,N1,,teacher,What numeral fixes the blue label?,809,,,spoken,,"Match the given form independently. Accept clear spelling, optional and, or zero terms in a place-value sum.",809|89,,,m2-three-digit-place-value
+sC-91N2,C,,91,end,11,2.NBT.A.3,N2,,teacher,What name fixes the green label?,Four hundred six,,,spoken,,"Match the given form independently. Accept clear spelling, optional and, or zero terms in a place-value sum.",Four hundred six|Forty-six,,,m2-three-digit-place-value
+sC-91N3,C,,91,end,12,2.NBT.A.3,N3,,teacher,What expanded form fixes the red label?,800 + 60 + 3,,,spoken,,"Match the given form independently. Accept clear spelling, optional and, or zero terms in a place-value sum.",800 + 60 + 3|8 + 6 + 3,,,m2-three-digit-place-value
+sC-91N4,C,,91,end,13,2.NBT.A.3,N4,,teacher,What numeral fixes the gold label?,747,,,spoken,,"Match the given form independently. Accept clear spelling, optional and, or zero terms in a place-value sum.",747|77,,,m2-three-digit-place-value
+sC-91N5,C,,91,end,14,2.NBT.A.3,N5,,teacher,What numeral fixes the full roll label?,1000,,,spoken,,"Match the given form independently. Accept clear spelling, optional and, or zero terms in a place-value sum.",1000|100,,,m2-three-digit-place-value
+sC-91N6,C,,91,end,15,2.NBT.A.3,N6,,teacher,What name fixes the full roll label?,One thousand,,,spoken,,"Use the numeral on the second roll card, independent of the previous answer. Accept clear spelling and optional zero terms.",One thousand|One hundred,,,m2-three-digit-place-value
+sC-91N7,C,,91,end,16,2.NBT.A.3,N7,,teacher,What expanded form fixes the full roll label?,1000 or 1000 + 0 + 0 + 0,,,spoken,,"Use the numeral on the second roll card, independent of the previous answer. Accept clear spelling and optional zero terms.",1000 or 1000 + 0 + 0 + 0|1 + 0 + 0 + 0,,,m2-three-digit-place-value
+sC-91CA,C,,91,end,17,2.NBT.A.4,A sign,,teacher,Which sign makes label A true?,"496 < 502. Hundreds, 4 is less than 5.",,,spoken,,Check the sign separately. Use the paired reason to distinguish a reversed sign from a mistaken comparison.,"496 < 502. Hundreds, 4 is less than 5.|>",,,m2-compare-three-digit
+sC-91RA,C,,91,end,18,2.NBT.A.4,A reason,,teacher,Which places prove your sign on A?,"Hundreds, 4 is less than 5.",,,spoken,,"Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.","Hundreds, 4 is less than 5.|Tens first",,,m2-compare-three-digit
+sC-91CB,C,,91,end,19,2.NBT.A.4,B sign,,teacher,Which sign makes label B true?,"687 > 677. Tens, 8 is greater than 7.",,,spoken,,Check the sign separately. Use the paired reason to distinguish a reversed sign from a mistaken comparison.,"687 > 677. Tens, 8 is greater than 7.|<",,,m2-compare-three-digit
+sC-91RB,C,,91,end,20,2.NBT.A.4,B reason,,teacher,Which places prove your sign on B?,"Tens, 8 is greater than 7.",,,spoken,,"Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.","Tens, 8 is greater than 7.|Hundreds only",,,m2-compare-three-digit
+sC-91CC,C,,91,end,21,2.NBT.A.4,C sign,,teacher,Which sign makes label C true?,433 = 433. All three places match.,,,spoken,,Check the sign separately. Use the paired reason to distinguish a reversed sign from a mistaken comparison.,433 = 433. All three places match.|>,,,m2-compare-three-digit
+sC-91RC,C,,91,end,22,2.NBT.A.4,C reason,,teacher,Which places prove your sign on C?,All three places match.,,,spoken,,"Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.",All three places match.|Hundreds only,,,m2-compare-three-digit
+sC-91CD,C,,91,end,23,2.NBT.A.4,D sign,,teacher,Which sign makes label D true?,"923 < 927. Ones, 3 is less than 7.",,,spoken,,Check the sign separately. Use the paired reason to distinguish a reversed sign from a mistaken comparison.,"923 < 927. Ones, 3 is less than 7.|>",,,m2-compare-three-digit
+sC-91RD,C,,91,end,24,2.NBT.A.4,D reason,,teacher,Which places prove your sign on D?,"Ones, 3 is less than 7.",,,spoken,,"Accept circles around the first differing digits with preceding matches indicated, or all matched places for a tie.","Ones, 3 is less than 7.|Hundreds only",,,m2-compare-three-digit
+sC-91L,C,,91,end,25,2.NBT.A.4,order and location,,teacher,Where do the three length labels really belong?,"From 600, write 630 at space 3, 660 at space 6 and 690 at space 9, in that order.",,,spoken,,Check each location and their order on the corrected scale. Each interval stands for ten centimeters.,"From 600, write 630 at space 3, 660 at space 6 and 690 at space 9, in that order.|630 at the second space",,,m2-compare-three-digit
+sC-92Aa,C,,92,practice,1,2.NBT.B.5,add,Response,key,How many dots after joining 49 and 39?,88,49+39,88,,,,,,,m2-add-sub-within-100
+sC-92Ab,C,,92,practice,2,2.NBT.B.5,add,Response,key,How many dots remain from 91 after removing 25?,66,91-25,66,,,,,,,m2-add-sub-within-100
+sC-92B,C,,92,practice,3,2.OA.A.1,two,Response,key,How many cards are still on the table?,"57. Start at 41, add 35, then remove 19.",41+35-19,57,,,,,,,m2-two-step-problems
+sC-92Ca,C,,92,practice,4,2.MD.A.3,estimate,Response,teacher,About how many centimeters long is strip C?,About 15 cm using three familiar 5 cm spans. Accept other reasonable benchmark estimates.,,,,,Save a centimeter forecast with a sketched or indicated benchmark before revealing rulers.,About 15 cm using three familiar 5 cm spans. Accept other reasonable benchmark estimates.|15 inches,,,m2-measure-with-tools
+sC-92Cb,C,,92,practice,5,2.MD.A.1,measure,Response,teacher,What is the length of strip C in centimeters?,16 cm with zero aligned.,,,,,"Watch alignment, unit choice, endpoint and label.",16 cm with zero aligned.|17 cm,,,m2-measure-with-tools
+sC-92D,C,,92,practice,6,2.MD.B.6,line,Response,teacher,How do jumps show 57 plus 14?,Start at 57. Land at 71 after 14 rightward spaces.,57+14,71,,,Accept split jumps that preserve direction and distance.,Start at 57. Land at 71 after 14 rightward spaces.|70,,,m2-number-line
+sC-92Ea,C,,92,practice,7,2.NBT.A.3,name,Response,teacher,What sum matches seven hundred eighty-three?,700 + 80 + 3,,,,,Check the value of each place.,700 + 80 + 3|7 + 8 + 3,,,m2-three-digit-place-value
+sC-92Eb,C,,92,practice,8,2.NBT.B.8,mental,Response,key,What is one hundred less than 647?,547,647-100,547,,,,,,,m2-mental-ten-hundred
+sC-92Pa,C,,92,practice,9,2.NBT.B.5,add,Response,key,How many are missing from 95 if 56 remain?,39,95-56,39,,,,,,,m2-add-sub-within-100
+sC-92Pb,C,,92,practice,10,2.OA.A.1,two,Response,key,How many blank pages are left?,"61. Remove 18 then 13, or remove their sum.",92-18-13,61,,,,,,,m2-two-step-problems
+sC-92Pc,C,,92,practice,11,2.MD.A.3,estimate,Response,teacher,About how many inches long is strip P?,About 8 inches by repeating a familiar two-inch width four times. Accept defensible estimates.,,,,,Require a benchmark mark with the estimate before measuring.,About 8 inches by repeating a familiar two-inch width four times. Accept defensible estimates.|Uses a centimeter as an inch,,,m2-measure-with-tools
+sC-92Pd,C,,92,practice,12,2.MD.A.1,measure,Response,teacher,What is the length of strip P in inches?,9 inches with zero aligned.,,,,,"Watch the selected tool, zero, endpoint and inch label.",9 inches with zero aligned.|10 inches,,,m2-measure-with-tools
+sC-92Pe,C,,92,practice,13,2.MD.B.6,line,Response,teacher,What jump closes the gap from 59 to 98?,39 rightward spaces.,98-59,39,,,Accept a labeled series of rightward jumps with the correct total.,39 rightward spaces.|40,,,m2-number-line
+sC-92Pf,C,,92,practice,14,2.NBT.A.1,place,Response,key,What is the middle digit worth in 837?,30,3*10,30,,,,,,,m2-three-digit-place-value
+sC-92Pg,C,,92,practice,15,2.NBT.B.8,mental,Response,key,What is a hundred more than 717?,817,717+100,817,,,,,,,m2-mental-ten-hundred
+sC-92X,C,,92,exit,1,2.NBT.B.8,mental,,teacher,Which tag belongs one ten before the star?,596. Mark the tick immediately left of 606 and label it 596.,606-10,596,paper,,Look for the tick and its value together. Accept a directed mark. Record a correct location separately from an incorrect numeral.,596. Mark the tick immediately left of 606 and label it 596.|696,,,m2-mental-ten-hundred
+s06-P93-a,6,6.1,93,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P93-b,6,6.1,93,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 20 minus 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P93-tri,6,6.1,93,practice,3,2.G.A.1,identify-shapes,Hook,teacher,Mark the triangle in the first row.,First outline.,,,,,Accept an equivalent response. Trace the missing boundary.,First outline.|Open figure.,,,m2-shape-attributes
+s06-P93-four,6,6.1,93,practice,4,2.G.A.3,name-share,Retrieval,teacher,Which rectangle shows four equal shares?,First divided rectangle.,,,,,Accept an equivalent response. Compare widths as well as the count.,First divided rectangle.|Second divided rectangle.,,,m2-halves-thirds-fourths
+s06-P93-half,6,6.1,93,practice,5,2.G.A.3,name-share,Retrieval,teacher,Shade half the last rectangle.,Either equal part.,,,,,Accept an equivalent response. Distinguish one half from the whole.,Either equal part.|Both parts.,,,m2-halves-thirds-fourths
+s06-P93-clock,6,6.1,93,practice,6,2.MD.C.7,read-analog,Retrieval,teacher,Which time matches this clock?,4:30.,,,,,Accept an equivalent response. Check for a short hand treated as fixed.,4:30.|4:00.,,,m2-time-five-minutes
+s06-P93-save,6,6.1,93,practice,7,K.MD.B.3,saving,Retrieval,teacher,Which picture shows Mika saving?,Keeps for later.,,,,,Classify the counter pictures as kept for later or traded now. This is a saving reminder only. No count or score.,Keeps for later.|Trades now.,,,ss1-saving
+s06-P93-one,6,6.1,93,practice,8,2.NBT.A.2,count-within-1000,Retrieval,key,Finish the ones strip.,120,119+1,120,,,,,,,m2-count-skip-1000
+s06-P93-five,6,6.1,93,practice,9,2.NBT.A.2,count-within-1000,Retrieval,key,Finish the fives strip.,30,25+5,30,,,,,,,m2-count-skip-1000
+s06-P93-ten,6,6.1,93,practice,10,2.NBT.A.2,count-within-1000,Retrieval,key,Finish the tens strip.,60,50+10,60,,,,,,,m2-count-skip-1000
+s06-P93-hundred,6,6.1,93,practice,11,2.NBT.A.2,count-within-1000,Retrieval,key,Finish the hundreds strip.,300,200+100,300,,,,,,,m2-count-skip-1000
+s06-P93-kite,6,6.1,93,practice,12,2.G.A.1,identify-shapes,Model,teacher,How many sides after the turn?,Four.,,,,,Accept an equivalent response. Check whether the turn alone changed the count.,Four.|Five after tilting.,,,m2-shape-attributes
+s06-P93-groups,6,6.1,93,practice,13,2.G.A.1,identify-shapes,Practice,teacher,Which name fits each group?,"Four sides and corners, quadrilateral. Five, pentagon. Six, hexagon.",,,,,Accept an equivalent response. Check the inward corner.,"Four sides and corners, quadrilateral. Five, pentagon. Six, hexagon.|The two five-sided shapes need different names.",,,m2-shape-attributes
+s06-P94-a,6,6.1,94,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find the sum of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P94-b,6,6.1,94,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find the difference 74 minus 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P94-turn,6,6.1,94,practice,3,2.G.A.1,identify-shapes,Return,teacher,Mark each corner after the turn.,Four marks.,,,,,Accept an equivalent response. Check the same figure in both positions.,Four marks.|A different count after turning.,,,m2-shape-attributes
+s06-P94-dots,6,6.1,94,practice,4,2.G.A.1,draw-attributes,Model,teacher,Dot the angles of our closed outline.,One dot at each of four corners.,,,,,Accept an equivalent response. Check both ends of the closing stroke.,One dot at each of four corners.|Three dots.,,,m2-shape-attributes
+s06-P94-match,6,6.1,94,practice,5,2.G.A.1,identify-shapes,Practice,teacher,Which name fits each dotted outline?,"In print order, pentagon, quadrilateral, pentagon, hexagon.",,,,,Accept an equivalent response. Check the inward corner.,"In print order, pentagon, quadrilateral, pentagon, hexagon.|Four angles on the dented figure.",,,m2-shape-attributes
+s06-P94-tri,6,6.1,94,practice,6,2.G.A.1,identify-shapes,Practice,teacher,Mark the turned triangle.,Closed outline with three straight sides.,,,,,Accept an equivalent response. Check orientation.,Closed outline with three straight sides.|No triangle after turning.,,,m2-shape-attributes
+s06-P94-four,6,6.1,94,practice,7,2.G.A.3,name-share,Practice,teacher,Mark four equal bands.,The set with four matching widths.,,,,,Accept an equivalent response. Check against the folded strip.,The set with four matching widths.|Uneven set.,,,m2-halves-thirds-fourths
+s06-P94-time,6,6.1,94,practice,8,2.MD.C.7,read-analog,Practice,teacher,Label the new half-hour face.,2:30.,,,,,Accept an equivalent response. Trace the long hand.,2:30.|2:00.,,,m2-time-five-minutes
+s06-P94-save,6,6.1,94,practice,9,K.MD.B.3,saving,Practice,teacher,Mark what Mika keeps for later.,The saved counters.,,,,,Classify the counter pictures as kept for later or traded now. This is a saving reminder only. No count or score.,The saved counters.|Counters traded now.,,,ss1-saving
+s06-P94-step,6,6.1,94,practice,10,2.NBT.A.2,count-within-1000,Practice,key,Continue by fives from 35.,40,35+5,40,,,,,,,m2-count-skip-1000
+s06-P95-a,6,6.1,95,practice,1,2.OA.B.2,mental-add,Warm-up,key,Start at 17. Add 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P95-b,6,6.1,95,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Start at 20. Take away 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P95-turn,6,6.1,95,practice,3,2.G.A.1,identify-shapes,Return,teacher,Dot the corners of the second turned triangle.,Three dots.,,,,,Accept an equivalent response. Recount after turning.,Three dots.|Two after rotation.,,,m2-shape-attributes
+s06-P95-tri,6,6.1,95,practice,4,2.G.A.1,identify-shapes,Retrieval,teacher,Mark the triangle.,First outline.,,,,,Accept an equivalent response. Check the straight sides.,First outline.|Second outline.,,,m2-shape-attributes
+s06-P95-four,6,6.1,95,practice,5,2.G.A.3,name-share,Retrieval,teacher,Mark the circle with four equal parts.,First circle.,,,,,Accept an equivalent response. Check equal amounts.,First circle.|Second circle.,,,m2-halves-thirds-fourths
+s06-P95-half,6,6.1,95,practice,6,2.G.A.3,name-share,Retrieval,teacher,Shade half the small rectangle.,Top or bottom half.,,,,,Accept an equivalent response. Check one equal share.,Top or bottom half.|Whole.,,,m2-halves-thirds-fourths
+s06-P95-time,6,6.1,95,practice,7,2.MD.C.7,read-analog,Retrieval,teacher,Mark the matching time.,9:30.,,,,,Accept an equivalent response. Follow the long hand.,9:30.|9:00.,,,m2-time-five-minutes
+s06-P95-save,6,6.1,95,practice,8,K.MD.B.3,saving,Retrieval,teacher,Mark the saving picture.,Keeps for later.,,,,,Classify the counter pictures as kept for later or traded now. This is a saving reminder only. No count or score.,Keeps for later.|Trades now.,,,ss1-saving
+s06-P95-one,6,6.1,95,practice,9,2.NBT.A.2,count-within-1000,Retrieval,key,Fill the ones gap.,110,109+1,110,,,,,,,m2-count-skip-1000
+s06-P95-five,6,6.1,95,practice,10,2.NBT.A.2,count-within-1000,Retrieval,key,Fill the fives gap.,55,50+5,55,,,,,,,m2-count-skip-1000
+s06-P95-ten,6,6.1,95,practice,11,2.NBT.A.2,count-within-1000,Retrieval,key,Fill the tens gap.,80,70+10,80,,,,,,,m2-count-skip-1000
+s06-P95-hundred,6,6.1,95,practice,12,2.NBT.A.2,count-within-1000,Retrieval,key,Fill the hundreds gap.,500,400+100,500,,,,,,,m2-count-skip-1000
+s06-P95-row,6,6.1,95,practice,13,2.MD.A.1,measure-length,Retrieval,teacher,Which row fits the strip exactly?,Top row.,,,,,Accept an equivalent response. Align neighbors.,Top row.|Gapped middle row.,,,m2-measure-with-tools
+s06-P95-est,6,6.1,95,practice,14,2.MD.A.3,estimate-length,Model,teacher,Estimate the longest edge in centimeters.,About 14 cm. Accept a reasonable benchmark estimate.,,,,,Accept an equivalent response. Compare reference sizes.,About 14 cm. Accept a reasonable benchmark estimate.|14 meters with no unit adjustment.,,,m2-measure-with-tools
+s06-P95-long,6,6.1,95,practice,15,2.MD.A.1,measure-length,Model,teacher,How many centimeters span the longest edge?,14 cm.,,,,,Accept an equivalent response. Check for starting at one.,14 cm.|15 cm.,,,m2-measure-with-tools
+s06-P95-mid,6,6.1,95,practice,16,2.MD.A.1,measure-length,Practice,teacher,Measure the exposed middle edge in centimeters.,5 cm.,,,,,Accept an equivalent response. Check the zero tick.,5 cm.|6 cm.,,,m2-measure-with-tools
+s06-P95-short,6,6.1,95,practice,17,2.MD.A.1,measure-length,Practice,teacher,Measure the last exposed edge in inches.,2 inches.,,,,,Accept an equivalent response. Check the zero tick.,2 inches.|3 inches.,,,m2-measure-with-tools
+s06-P95-draw,6,6.1,95,practice,18,2.G.A.1,draw-attributes,Practice,teacher,Draw a side six centimeters long.,An edge spanning six centimeter spaces.,,,,,Accept an equivalent response. Check spaces and measure back.,An edge spanning six centimeter spaces.|Five spaces starting at one.,,,m2-shape-attributes
+s06-P96-a,6,6.1,96,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What total do 33 and 26 make?,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P96-b,6,6.1,96,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,What remains after taking 43 from 74?,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P96-faces,6,6.1,96,practice,3,2.G.A.1,identify-shapes,Model,teacher,How many faces are there altogether?,Six.,,,,,"Accept an equivalent response. Check the back, bottom and far side.",Six.|Three visible faces only.,,,m2-shape-attributes
+s06-P96-retry,6,6.1,96,practice,4,2.MD.A.1,measure-length,Return,teacher,Measure the fresh edge in centimeters.,9 cm.,,,,,Accept an equivalent response. Check for starting at one.,9 cm.|10 cm.,,,m2-measure-with-tools
+s06-P96-unit,6,6.1,96,practice,5,2.MD.A.3,estimate-length,Return,teacher,Which unit fits four times along this edge?,Inches.,,,,,Accept an equivalent response. Check actual unit sizes.,Inches.|Meters.,,,m2-measure-with-tools
+s06-P96-view,6,6.1,96,practice,6,2.G.A.1,draw-attributes,Practice,teacher,Sketch the cube you can see.,A front square with connected top and side views.,,,,,Accept an equivalent response. Accept imperfect perspective with recognizable depth.,A front square with connected top and side views.|A single flat face.,,,m2-shape-attributes
+s06-P97-a,6,6.2,97,practice,1,2.OA.B.2,mental-add,Warm-up,key,What number is 3 more than 17?,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P97-b,6,6.2,97,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What number is 7 less than 20?,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P97-box,6,6.2,97,practice,3,2.G.A.1,identify-shapes,Return,teacher,Mark a face the square cannot cover exactly.,A nonsquare face of the long box.,,,,,Accept an equivalent response. Check every face.,A nonsquare face of the long box.|Both boxes fit because both are boxes.,,,m2-shape-attributes
+s06-P97-mark,6,6.2,97,practice,4,2.G.A.3,name-share,Model,teacher,Mark a third on the matching strip picture.,Any one matching band of the equal set.,,,,,Accept an equivalent response. Check equal widths across the same height.,Any one matching band of the equal set.|One of three unequal bands.,,,m2-halves-thirds-fourths
+s06-P97-label,6,6.2,97,practice,5,2.G.A.3,name-share,Practice,teacher,Name one share of each folded whole.,"Half of the circle. Half, a third and a fourth or quarter of the respective rectangles.",,,,,Accept an equivalent response. Refer to the number of equal parts in that whole.,"Half of the circle. Half, a third and a fourth or quarter of the respective rectangles.|A fourth for any folded piece.",,,m2-halves-thirds-fourths
+s06-P97-curve,6,6.2,97,practice,6,2.G.A.3,name-share,Practice,teacher,Name one curved piece of the rebuilt circle.,Half of the circle.,,,,,Accept an equivalent response. Use the half turn to show equal amounts.,Half of the circle.|It cannot be half because the join bends.,,,m2-halves-thirds-fourths
+s06-P98-a,6,6.2,98,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Add 26 to 33.,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P98-b,6,6.2,98,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Subtract 43 from 74.,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P98-retry,6,6.2,98,practice,3,2.G.A.3,name-share,Return,teacher,Mark the set that shows thirds.,"Three equal bands, now second.",,,,,Accept an equivalent response. Check matching widths.,"Three equal bands, now second.|Three uneven bands.",,,m2-halves-thirds-fourths
+s06-P98-land,6,6.2,98,practice,4,2.G.A.3,compare-equal-shares,Model,teacher,Trace where the small triangle lands.,"The upper gap in the left half, meeting the upper left corner.",,,,,Accept an equivalent response. Check the pivot on the diagonal.,"The upper gap in the left half, meeting the upper left corner.|Outside the outline.",,,m2-halves-thirds-fourths
+s06-P98-fold,6,6.2,98,practice,5,2.G.A.3,name-share,Practice,teacher,Trace the divisions from each guide.,"Matching halves, thirds and fourths of each shape.",,,,,Accept an equivalent response. Use the loose pieces to verify the area.,"Matching halves, thirds and fourths of each shape.|Unequal bands called thirds.",,,m2-halves-thirds-fourths
+s06-P98-name,6,6.2,98,practice,6,2.G.A.3,name-share,Practice,teacher,Name one share from each guided drawing.,"Half, a third and a fourth or quarter of each respective whole.",,,,,Accept an equivalent response. Count all equal shares before choosing the word.,"Half, a third and a fourth or quarter of each respective whole.|Calls one of four shares a half.",,,m2-halves-thirds-fourths
+s06-P99-a,6,6.2,99,practice,1,2.OA.B.2,mental-add,Warm-up,key,What sum does 17 plus 3 give?,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P99-b,6,6.2,99,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What difference does 20 minus 7 give?,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P99-join,6,6.2,99,practice,3,2.G.A.3,compare-equal-shares,Model,teacher,Mark where the two pieces meet.,"A seam halfway across the height, parallel to the long edges.",,,,,Accept an equivalent response. Check both outside edges.,"A seam halfway across the height, parallel to the long edges.|A join that leaves an overhang.",,,m2-halves-thirds-fourths
+s06-P99-third,6,6.2,99,practice,4,2.G.A.3,name-share,Return,teacher,Mark the bands that make thirds.,The equal set.,,,,,Accept an equivalent response. Compare widths on the same paper.,The equal set.|Three unequal bands.,,,m2-halves-thirds-fourths
+s06-P99-seam,6,6.2,99,practice,5,2.G.A.3,compare-equal-shares,Return,teacher,Trace the join inside the broad copy.,A horizontal join at midheight.,,,,,Accept an equivalent response. Stack the two short parts without overlap.,A horizontal join at midheight.|No fit because the half looks different.,,,m2-halves-thirds-fourths
+s06-P99-fit,6,6.2,99,practice,6,2.G.A.3,compare-equal-shares,Practice,teacher,Show how both pieces cover the broad half.,Two matching pieces placed long edge to long edge.,,,,,Accept an equivalent response. Check the whole boundary.,Two matching pieces placed long edge to long edge.|Rejects the match by shape alone.,,,m2-halves-thirds-fourths
+s06-P99-back,6,6.2,99,practice,7,2.G.A.3,compare-equal-shares,Practice,teacher,Show both pieces inside the long half.,Both parts end to end with a middle join.,,,,,Accept an equivalent response. Check for lost paper.,Both parts end to end with a middle join.|Rejects the long half because it is narrow.,,,m2-halves-thirds-fourths
+s06-P99-why,6,6.2,99,practice,8,2.G.A.3,compare-equal-shares,Practice,teacher,How can we tell the amounts match?,Every piece fits exactly once with none left.,,,spoken,,Accept an equivalent response. Listen for coverage or equivalent reasoning.,Every piece fits exactly once with none left.|They look different so they cannot match.,,,m2-halves-thirds-fourths
+s06-P100-a,6,6.2,100,practice,1,2.NBT.B.5,add-within-100,Written slips,key,How much is 33 plus 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P100-b,6,6.2,100,practice,2,2.NBT.B.5,subtract-within-100,Written slips,key,How much is 74 minus 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P100-third,6,6.2,100,practice,3,2.G.A.3,name-share,Directions,teacher,Which set has three equal bands?,The matching strips.,,,,,Accept an equivalent response. Check equality before naming thirds.,The matching strips.|Uneven strips.,,,m2-halves-thirds-fourths
+s06-P100-fit,6,6.2,100,practice,4,2.G.A.3,compare-equal-shares,Directions,teacher,Mark the join after covering the broad piece.,A middle join across the turned outline.,,,,,Accept an equivalent response. Use both pieces.,A middle join across the turned outline.|Rejects by shape alone.,,,m2-halves-thirds-fourths
+s06-P100-count,6,6.2,100,practice,5,2.G.A.3,name-whole,Whole names,teacher,How many equal pieces fill this whole?,"Two in the strip, three in the disk, four in the rectangle.",,,spoken,,Accept an equivalent response. Check whether the child names just one share.,"Two in the strip, three in the disk, four in the rectangle.|One piece for the whole disk.",,,m2-halves-thirds-fourths
+s06-P101-a,6,6.3,101,practice,1,2.OA.B.2,mental-add,Warm-up,key,Count on 3 from 17.,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P101-b,6,6.3,101,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Count back 7 from 20.,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P101-hand,6,6.3,101,practice,3,2.MD.C.7,read-analog,Clock,teacher,Mark the short tip at each stop.,"At ten, a quarter along, halfway and three quarters toward eleven.",,,,,Accept an equivalent response. Follow the short hand as minutes increase.,"At ten, a quarter along, halfway and three quarters toward eleven.|Always on ten.",,,m2-time-five-minutes
+s06-P101-turn,6,6.3,101,practice,4,2.MD.C.7,read-analog,Groups,key,How many minutes does one quarter turn show?,15,5+5+5,15,,,,,,,m2-time-five-minutes
+s06-P101-half,6,6.3,101,practice,5,2.MD.C.7,read-analog,Groups,key,How many minutes in a half turn?,30,15+15,30,,,,,,,m2-time-five-minutes
+s06-P101-ring,6,6.3,101,practice,6,2.NBT.A.2,count-within-1000,Groups,teacher,Label each fifth minute around your circle.,"5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60 minutes counted.",,,,,Accept an equivalent response. Count a group of five per space.,"5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60 minutes counted.|One through twelve.",,,m2-count-skip-1000
+s06-P101-sum,6,6.3,101,practice,7,2.NBT.B.5,add-within-100,Arithmetic,key,How many minutes in three groups of fifteen?,45,15+15+15,45,,,,,,,m2-fluency-within-100
+s06-P101-diff,6,6.3,101,practice,8,2.NBT.B.5,subtract-within-100,Arithmetic,key,What remains after taking fifteen from forty-five?,30,45-15,30,,,,,,,m2-fluency-within-100
+s06-P102-a,6,6.3,102,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What number is 26 more than 33?,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P102-b,6,6.3,102,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,What number is 43 less than 74?,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P102-tip,6,6.3,102,practice,3,2.MD.C.7,read-analog,Clock,teacher,Mark where the short tip reaches.,One third of the way from three to four.,,,,,Accept an equivalent response. Compare the two movements.,One third of the way from three to four.|Exactly on three.,,,m2-time-five-minutes
+s06-P102-count,6,6.3,102,practice,4,2.MD.C.7,read-analog,Groups,key,How many minutes do those groups show?,20,5+5+5+5,20,,,,,,,m2-time-five-minutes
+s06-P102-space,6,6.3,102,practice,5,2.MD.C.7,read-analog,Practice,teacher,Mark the hour space at each step.,Between three and four on all three copies.,,,,,Accept an equivalent response. Check the last hour passed.,Between three and four on all three copies.|Moves into the next hour at halfway.,,,m2-time-five-minutes
+s06-P102-steps,6,6.3,102,practice,6,2.NBT.A.2,count-within-1000,Groups,teacher,Record each group count in minutes.,"Five groups give 25, six give 30, seven give 35.",,,,,Accept an equivalent response. Count by fives from twenty.,"Five groups give 25, six give 30, seven give 35.|21, 22, 23.",,,m2-count-skip-1000
+s06-P102-eight,6,6.3,102,practice,7,2.MD.C.7,read-analog,Groups,key,How many minutes at the eight?,40,5+5+5+5+5+5+5+5,40,,,,,,,m2-time-five-minutes
+s06-P102-fix,6,6.3,102,practice,8,2.MD.C.7,read-analog,Groups,teacher,Move just the short hand to fit.,"Nearly at five, still before it.",,,,,Accept an equivalent response. Use the final space left before the top.,"Nearly at five, still before it.|Stays at four.",,,m2-time-five-minutes
+s06-P102-sum,6,6.3,102,practice,9,2.NBT.B.5,add-within-100,Arithmetic,key,Join forty and fifteen.,55,40+15,55,,,,,,,m2-fluency-within-100
+s06-P102-diff,6,6.3,102,practice,10,2.NBT.B.5,subtract-within-100,Arithmetic,key,Take fifteen from fifty-five.,40,55-15,40,,,,,,,m2-fluency-within-100
+s06-P102-why,6,6.3,102,practice,11,2.MD.C.7,read-analog,Practice,teacher,Why is the short hand between numbers?,"Part of the hour has passed, so the short hand has moved partway.",,,spoken,,Accept an equivalent response. Listen for movement through the hour.,"Part of the hour has passed, so the short hand has moved partway.|It stays on the hour until the next one.",,,m2-time-five-minutes
+s06-P103-a,6,6.3,103,practice,1,2.OA.B.2,mental-add,Warm-up,key,Join 17 and 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P103-b,6,6.3,103,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Remove 7 from 20.,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P103-am,6,6.3,103,practice,3,2.MD.C.7,daily-periods,Periods,teacher,Mark rehearsal on your strip.,"Morning, before noon.",,,,,Accept an equivalent response. Use the morning clue.,"Morning, before noon.|After noon.",,,m2-time-five-minutes
+s06-P103-pm,6,6.3,103,practice,4,2.MD.C.7,daily-periods,Periods,teacher,Mark cleanup on your strip.,"Afternoon, after noon.",,,,,Accept an equivalent response. Use the afternoon clue.,"Afternoon, after noon.|Before noon.",,,m2-time-five-minutes
+s06-P103-clue,6,6.3,103,practice,5,2.MD.C.7,daily-periods,Periods,teacher,Which word puts cleanup after noon?,Afternoon.,,,spoken,,Accept an equivalent response. Link the clue to the period.,Afternoon.|Morning.,,,m2-time-five-minutes
+s06-P103-match,6,6.3,103,practice,6,2.MD.C.7,read-analog,Independent,teacher,Match the top clocks to their loose labels.,"Left to right, 11:05, 7:25, 4:40. One, five and eight groups.",,,,,Accept an equivalent response. Check the number of five-minute groups.,"Left to right, 11:05, 7:25, 4:40. One, five and eight groups.|Reads 7:05 on the middle face.",,,m2-time-five-minutes
+s06-P103-sum,6,6.3,103,practice,7,2.NBT.B.5,add-within-100,Independent,key,Add five to twenty-five.,30,25+5,30,,,,,,,m2-fluency-within-100
+s06-P103-diff,6,6.3,103,practice,8,2.NBT.B.5,subtract-within-100,Independent,key,Take five from forty.,35,40-5,35,,,,,,,m2-fluency-within-100
+s06-P103-retry,6,6.3,103,practice,9,2.MD.C.7,read-analog,Independent,teacher,Mark the hand position your card highlights.,"First face, three groups or fifteen minutes. Second, short tip just before ten.",,,,,Accept an equivalent response. On the first card mark the groups. On the second mark the short tip.,"First face, three groups or fifteen minutes. Second, short tip just before ten.|First face says three minutes.",,,m2-time-five-minutes
+s06-P103-step,6,6.3,103,practice,10,2.NBT.A.2,count-within-1000,Independent,key,Count by fives after thirty.,35,30+5,35,,,,,,,m2-count-skip-1000
+s06-P104-a,6,6.4,104,practice,4,2.NBT.B.5,add-within-100,Warm-up,key,Combine 33 and 26 in writing.,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P104-b,6,6.4,104,practice,5,2.NBT.B.5,subtract-within-100,Warm-up,key,Take 43 away from 74 in writing.,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P104-squares,6,6.4,104,practice,6,2.MD.C.8,coin-problems,Coins,teacher,Show the cent squares for this coin.,"Nickel five, dime ten, penny one.",,,,,Accept an equivalent response. Match the face to the row of squares.,"Nickel five, dime ten, penny one.|Five for the dime by size.",,,m2-money
+s06-P104-total,6,6.4,104,practice,7,2.MD.C.8,coin-problems,Guided totals,key,How many cents are in this row?,26,10+5+5+5+1,26,,,,,,,m2-money
+s06-P104-match,6,6.4,104,practice,8,2.MD.C.7,read-analog,Clock work,teacher,Match each top clock to a time.,"From left, 11:05, 7:25 and 4:40.",,,,,Accept an equivalent response. Trace each full group of five.,"From left, 11:05, 7:25 and 4:40.|7:05 for the middle face.",,,m2-time-five-minutes
+s06-P104-period,6,6.4,104,practice,9,2.MD.C.7,daily-periods,Clock work,teacher,Mark the walk on the day strip.,After noon.,,,,,Accept an equivalent response. Use the afternoon clue.,After noon.|Before noon.,,,m2-time-five-minutes
+s06-P104-tip,6,6.4,104,practice,10,2.MD.C.7,read-analog,Clock work,teacher,Mark the feature on your card.,"First card three groups, second short tip just before ten.",,,,,Accept an equivalent response. Check only the chosen card.,"First card three groups, second short tip just before ten.|Three minutes on the first.",,,m2-time-five-minutes
+s06-P104-name,6,6.4,104,practice,11,2.MD.C.8,coin-problems,Exit ticket,teacher,What is this coin called?,"Penny, nickel or dime to match the indicated coin.",,,spoken,,Accept an equivalent response. Accept a spoken or signed name.,"Penny, nickel or dime to match the indicated coin.|Names the dime a nickel by size.",,,m2-money
+s06-P105-a,6,6.4,105,practice,1,2.OA.B.2,mental-add,Warm-up,key,Think of 17 plus 3. What is the total?,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P105-b,6,6.4,105,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Think of 20 minus 7. What is left?,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P105-row,6,6.4,105,practice,3,2.MD.C.8,coin-problems,Totals,key,How many cents are in our row?,40,25+5+5+5,40,,,,,,,m2-money
+s06-P105-clock,6,6.4,105,practice,4,2.MD.C.7,daily-periods,Revision,teacher,Mark the parade's period.,a.m.,,,,,Accept an equivalent response. Use the morning clue.,a.m.|p.m.,,,m2-time-five-minutes
+s06-P105-first,6,6.4,105,practice,5,2.MD.C.8,coin-problems,Totals,key,Find the value of the first row.,46,25+10+10+1,46,,,,,,,m2-money
+s06-P105-second,6,6.4,105,practice,6,2.MD.C.8,coin-problems,Totals,key,Find the value of the second row.,57,25+25+5+1+1,57,,,,,,,m2-money
+s06-P105-count,6,6.4,105,practice,7,2.MD.C.8,coin-problems,Totals,key,How many cents are here?,22,10+10+1+1,22,,,,,,,m2-money
+s06-P105-size,6,6.4,105,practice,8,2.MD.C.8,coin-problems,Totals,key,Mark the value of the dime.,10,10,10,,,,,,,m2-money
+s06-P106-a,6,6.4,106,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 plus 26 using tens and ones.,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P106-b,6,6.4,106,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 minus 43 using tens and ones.,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P106-trade,6,6.4,106,practice,3,2.MD.C.8,coin-problems,Exchange,teacher,Show the trade in cents and dollars.,100¢ = $1.,25+25+25+25,100,,,Accept an equivalent response. Check the sign for each unit.,100¢ = $1.|1¢ for the bill.,,,m2-money
+s06-P106-ten,6,6.4,106,practice,4,2.NBT.B.5,add-within-100,Groups,teacher,Circle two groups that make ten.,"Six and four make 10, then add eight for 18.",6+4+8,18,,,Accept an equivalent response. Look for a pair totaling ten.,"Six and four make 10, then add eight for 18.|Circles four and eight.",,,m2-fluency-within-100
+s06-P106-pair,6,6.4,106,practice,5,2.NBT.B.6,add-four-amounts,Groups,key,What do the two pairs total in cents?,96,11+29+23+33,96,,,,,,,m2-add-four-two-digit
+s06-P106-bank,6,6.4,106,practice,6,2.MD.C.8,coin-problems,Groups,key,Find the bank total in cents.,100,50+40+10,100,,,,,,,m2-money
+s06-P106-count,6,6.4,106,practice,7,2.MD.C.8,coin-problems,Groups,key,Find the value in cents.,17,5+5+5+1+1,17,,,,,,,m2-money
+s06-P106-size,6,6.4,106,practice,8,2.MD.C.8,coin-problems,Groups,key,Label the small quarter in cents.,25,25,25,,,,,,,m2-money
+s06-P106-new,6,6.4,106,practice,9,2.NBT.B.6,add-four-amounts,Groups,teacher,Find the total with your pairing.,"90 cents, from 40 and 50 or 43 and 47.",12+28+31+19,90,,,Accept an equivalent response. Trace each original value into the pairing.,"90 cents, from 40 and 50 or 43 and 47.|71",,,m2-add-four-two-digit
+s06-P107-a,6,6.4,107,practice,1,2.OA.B.2,mental-add,Warm-up,key,How many altogether with 17 and 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P107-b,6,6.4,107,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,How many stay when 7 leave a group of 20?,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P107-label,6,6.4,107,practice,3,2.MD.C.8,coin-problems,Purchase,teacher,Label the start and price in the equation.,65¢ − 21¢ = □.,,,,,Accept an equivalent response. Match the whole to the starting amount.,65¢ − 21¢ = □.|21¢ − 65¢ = □.,,,m2-money
+s06-P107-other,6,6.4,107,practice,4,2.OA.A.1,take-apart-one-part-unknown,Equations,key,How many counters are not circles?,7,18-11,7,,,,,,,m2-one-step-problems
+s06-P107-unit,6,6.4,107,practice,5,2.MD.C.8,coin-problems,Equations,teacher,What sign belongs with 44?,"The cents sign, 44¢.",,,,,Accept an equivalent response. Trace the unit back to the coins.,"The cents sign, 44¢.|$44.",,,m2-money
+s06-P107-split,6,6.4,107,practice,6,2.MD.C.8,coin-problems,Equations,teacher,Check each split against the whole.,"Both fit 48 cents, since 16 + 32 and 22 + 26 each total 48.",,,,,Accept an equivalent response. Check both parts together.,"Both fit 48 cents, since 16 + 32 and 22 + 26 each total 48.|Accepts 16 and 31 as 48.",,,m2-money
+s06-P107-tick,6,6.4,107,practice,7,2.NBT.B.6,add-four-amounts,Equations,key,Find the total of these paired amounts.,80,24+16+22+18,80,,,,,,,m2-add-four-two-digit
+s06-P107-bill,6,6.4,107,practice,8,2.MD.C.8,bill-problems,Equations,teacher,Write the value of the five single bills.,$5.,1+1+1+1+1,5,,,Accept an equivalent response. Use the dollar sign for bills.,$5.|5¢.,,,m2-money
+s06-P107-own,6,6.4,107,practice,9,2.MD.C.8,coin-problems,Equations,teacher,Show your purchase with an equation.,48¢ − 16¢ = 32¢ or 48¢ − 22¢ = 26¢. Accept equivalent equations with units.,,,,,Accept an equivalent response. Match the price and remaining amount to the drawn parts.,48¢ − 16¢ = 32¢ or 48¢ − 22¢ = 26¢. Accept equivalent equations with units.|Labels the 32 as dollars.,,,m2-money
+s06-P108-a,6,6.5,108,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Record the result of 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P108-b,6,6.5,108,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Record the result of 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-P108-tape,6,6.5,108,practice,3,2.MD.C.8,bill-problems,Purchase,teacher,Show Kit's purchase on a tape.,One $83 whole with $27 spent and the remaining part unknown.,,,,,Accept an equivalent response. Trace the whole before the price.,One $83 whole with $27 spent and the remaining part unknown.|Joins 83 and 27 as parts.,,,m2-money
+s06-P108-spend,6,6.5,108,practice,4,2.MD.C.8,bill-problems,Calculations,teacher,What calculation finds the dollars Kit keeps?,83 − 27 = 56 or an equivalent missing-part calculation.,83-27,56,,,Accept an equivalent response. Check the operation against the parts.,83 − 27 = 56 or an equivalent missing-part calculation.|Adds the price to the start.,,,m2-money
+s06-P108-long,6,6.5,108,practice,5,2.OA.A.1,compare-larger-unknown-opposite-language,Calculations,key,Mark the larger button count.,73,56+17,73,,,,,,,m2-one-step-problems
+s06-P108-next,6,6.5,108,practice,6,2.OA.A.1,two-step-adding-and-taking-away,Calculations,teacher,Trace the action after the first total.,Remove 14 from 61 to leave 47.,12+49-14,47,,,Accept an equivalent response. Trace the removal.,Remove 14 from 61 to leave 47.|61,,,m2-two-step-problems
+s06-P108-price,6,6.5,108,practice,7,2.MD.C.8,coin-problems,Calculations,key,Check the cents left after paying 21 cents.,31,52-21,31,,,,,,,m2-money
+s06-P108-fit,6,6.5,108,practice,8,2.OA.A.1,take-apart-one-part-unknown,Calculations,teacher,Do these parts fill the 42-cent whole?,"Yes, 27 and 15 make 42.",27+15,42,,,Accept an equivalent response. Combine both parts to test the fit.,"Yes, 27 and 15 make 42.|Claims the split leaves a gap.",,,m2-one-step-problems
+s06-P108-unit,6,6.5,108,practice,9,2.MD.C.8,coin-problems,Calculations,teacher,Label this coin total with its sign.,12¢.,10+1+1,12,,,Accept an equivalent response. Keep the coin total in cents.,12¢.|$12,,,m2-money
+s06-P108-meaning,6,6.5,108,practice,10,2.MD.C.8,bill-problems,Calculations,teacher,What does the 56 tell us?,Kit keeps 56 dollars.,,,,,Accept an equivalent response. Check both the unit and what remains.,Kit keeps 56 dollars.|Kit keeps 56 cents.,,,m2-money
+s06-P109-a,6,6.5,109,practice,1,2.OA.B.2,mental-add,Warm-up,key,What do you get by adding 3 to 17?,20,17+3,20,,,,,,,m2-fluency-within-20
+s06-P109-b,6,6.5,109,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What do you get by taking 7 from 20?,13,20-7,13,,,,,,,m2-fluency-within-20
+s06-P109-rest,6,6.5,109,practice,3,2.MD.C.8,bill-problems,Compare,key,How many dollars are left on the first card?,49,74-25,49,,,,,,,m2-money
+s06-P109-sign,6,6.5,109,practice,4,2.MD.C.8,bill-problems,Compare,teacher,Write the value of both bills.,$6.,5+1,6,,,Accept an equivalent response. Match the unit to the bills.,$6.|6¢.,,,m2-money
+s06-P109-quarters,6,6.5,109,practice,5,2.MD.C.8,coin-problems,Practice,key,How many cents do the quarters make?,50,25+25,50,,,,,,,m2-money
+s06-P109-dimes,6,6.5,109,practice,6,2.MD.C.8,coin-problems,Practice,key,How many cents do the dimes make?,40,10+10+10+10,40,,,,,,,m2-money
+s06-P109-compare,6,6.5,109,practice,7,2.MD.C.8,coin-problems,Practice,teacher,Which sign goes between these values?,"Greater than, 50¢ > 40¢.",,,,,Accept an equivalent response. Read the amounts in cents.,"Greater than, 50¢ > 40¢.|Less than because two coins are fewer.",,,m2-money
+s06-P109-more,6,6.5,109,practice,8,2.OA.A.1,compare-larger-unknown-opposite-language,Revision,key,Mark the larger amount on the bars.,48,36+12,48,,,,,,,m2-one-step-problems
+s06-P109-last,6,6.5,109,practice,9,2.OA.A.1,two-step-adding-and-taking-away,Revision,key,Mark the result after the last action.,28,26+15-13,28,,,,,,,m2-two-step-problems
+s06-P109-parts,6,6.5,109,practice,10,2.OA.A.1,take-apart-one-part-unknown,Revision,teacher,Check the second card's split.,"The parts fit, 28 + 12 = 40.",28+12,40,,,Accept an equivalent response. Trace both parts against the whole.,"The parts fit, 28 + 12 = 40.|Rejects the two parts as one short.",,,m2-one-step-problems
+s06-P109-values,6,6.5,109,practice,11,2.MD.C.8,coin-problems,Practice,teacher,Compare the first two amounts with a sign.,20¢ > 15¢.,,,,,Accept an equivalent response. Use both totals in cents.,20¢ > 15¢.|20¢ < 15¢ because three coins beat two.,,,m2-money
+s06-P109-equal,6,6.5,109,practice,12,2.MD.C.8,coin-problems,Practice,teacher,Compare the second pair with a sign.,30¢ = 30¢.,,,,,Accept an equivalent response. Trade a quarter and nickel for three dimes.,30¢ = 30¢.|Chooses less than by counting coins.,,,m2-money
+s06-P109-few,6,6.5,109,practice,13,2.MD.C.8,coin-problems,Practice,teacher,Make that value with the fewest coins.,One quarter and one dime make 35¢. No single available coin is worth 35¢.,25+10,35,,,Accept an equivalent response. Check whether a pair works.,One quarter and one dime make 35¢. No single available coin is worth 35¢.|Three dimes and one nickel.,,,m2-money
+s07-P111-a,7,7.1,111,practice,1,2.OA.B.2,mental-add,Practice,key,Find 17 plus 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P111-b,7,7.1,111,practice,2,2.OA.B.2,mental-subtract,Practice,key,Find 20 minus 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P111-hook,7,7.1,111,practice,3,2.NBT.B.7,difference,Practice,key,How far from 397 to 403?,6,403-397,6,,,,,,,m2-subtract-within-1000
+s07-P111-mins,7,7.1,111,practice,4,2.MD.C.7,read-digital,Practice,key,Mark the minutes past five at 5:25.,"25 minutes, long hand on 5",5*5,25,,,,,,,m2-time-five-minutes
+s07-P111-hand,7,7.1,111,practice,5,2.MD.C.7,read-digital,Practice,key,Place the short hand at 2:35.,"35 minutes into the hour, just past halfway from 2 to 3",35,35,,,,,,,m2-time-five-minutes
+s07-P111-sum,7,7.1,111,practice,6,2.NBT.B.5,add-within-100,Practice,key,Show 57 plus 36.,93,57+36,93,,,,,,,m2-fluency-within-100
+s07-P111-more,7,7.1,111,practice,7,2.NBT.B.5,add-within-100,Practice,key,Mark ten more than 74.,84,74+10,84,,,,,,,m2-fluency-within-100
+s07-P111-units,7,7.1,111,practice,8,2.NBT.A.1,place-value,Practice,key,Show the units in 506.,"506 is 5 hundreds, 0 tens and 6 ones",500+6,506,,,,,,,m2-three-digit-place-value
+s07-P111-plus,7,7.1,111,practice,9,2.NBT.B.8,mental-ten,Practice,key,Add 10 to 591.,601,591+10,601,,,,,,,m2-mental-ten-hundred
+s07-P111-minus,7,7.1,111,practice,10,2.NBT.B.8,mental-ten,Practice,key,Subtract 10 from 591.,581,591-10,581,,,,,,,m2-mental-ten-hundred
+s07-P111-up,7,7.1,111,practice,11,2.NBT.B.8,mental-hundred,Practice,key,Add 100 to 619.,719,619+100,719,,,,,,,m2-mental-ten-hundred
+s07-P111-down,7,7.1,111,practice,12,2.NBT.B.8,mental-hundred,Practice,key,Subtract 100 from 619.,519,619-100,519,,,,,,,m2-mental-ten-hundred
+s07-P111-gap,7,7.1,111,practice,13,2.NBT.B.7,difference,Practice,key,Mark the distance from 694 to 704.,"10, six to 700 and four more",704-694,10,,,,,,,m2-subtract-within-1000
+s07-P111-turn,7,7.1,111,practice,14,2.NBT.B.7,difference,Practice,key,Show the jumps for 743 minus 298.,"445, back 300 to 443 and forward 2",743-298,445,,,,,,,m2-subtract-within-1000
+s07-P112-a,7,7.1,112,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 plus 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P112-b,7,7.1,112,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 minus 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P112-sum,7,7.1,112,practice,3,2.NBT.B.5,add-within-100,Practice,key,Show 65 plus 19.,84,65+19,84,,,,,,,m2-fluency-within-100
+s07-P112-coin,7,7.1,112,practice,4,2.MD.C.8,coin-problems,Practice,key,How many cents are here?,12¢,10+1+1,12,,,,,,,m2-money
+s07-P112-bill,7,7.1,112,practice,5,2.MD.C.8,bill-problems,Practice,key,Show $2 in cents.,200¢,100+100,200,,,,,,,m2-money
+s07-P112-tens,7,7.1,112,practice,6,2.NBT.B.7,addition,Practice,key,How many tens do the six strips show?,6 tens,3+3,6,,,,,,,m2-add-within-1000
+s07-P112-left,7,7.1,112,practice,7,2.NBT.B.7,difference,Practice,key,What remains after taking 310 from 870?,560 or 56 tens,870-310,560,,,,,,,m2-subtract-within-1000
+s07-P112-more,7,7.1,112,practice,8,2.NBT.B.5,add-within-100,Practice,key,Mark ten more than 82.,92,82+10,92,,,,,,,m2-fluency-within-100
+s07-P112-place,7,7.1,112,practice,9,2.NBT.A.1,place-value,Practice,key,Show the units in 407.,"407 is 4 hundreds, 0 tens and 7 ones",400+7,407,,,,,,,m2-three-digit-place-value
+s07-P112-ten,7,7.1,112,practice,10,2.NBT.B.8,mental-ten,Practice,key,Add ten to 694 mentally.,704,694+10,704,,,,,,,m2-mental-ten-hundred
+s07-P112-join,7,7.1,112,practice,11,2.NBT.B.7,addition,Practice,key,Match 780 plus 120 to your mat.,900 or 90 tens,780+120,900,,,,,,,m2-add-within-1000
+s07-P112-remove,7,7.1,112,practice,12,2.NBT.B.7,difference,Practice,key,Match 970 minus 220 to your mat.,750 or 75 tens,970-220,750,,,,,,,m2-subtract-within-1000
+s07-P113-a,7,7.1,113,practice,1,2.OA.B.2,mental-add,Warm-up,key,Give the sum of 17 and 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P113-b,7,7.1,113,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Give the difference between 20 and 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P113-gap,7,7.1,113,practice,3,2.NBT.B.7,difference,Practice,key,What goes in the square?,"431, the unknown addend",660-229,431,,,,,,,m2-subtract-within-1000
+s07-P113-routes,7,7.1,113,practice,4,2.NBT.B.7,difference,Practice,key,Show both routes for 562 minus 234.,"328. Back 200, 30 and 4. Up 6, 20, 300 and 2.",562-234,328,,,,,,,m2-subtract-within-1000
+s07-P114-a,7,7.1,114,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Write the sum of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P114-b,7,7.1,114,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Write the difference between 74 and 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P114-join,7,7.1,114,practice,3,2.NBT.B.7,addition,Practice,key,Mark each place total for 611 plus 337.,"900, 40 and 8 give 948",611+337,948,,,,,,,m2-add-within-1000
+s07-P114-pair,7,7.1,114,practice,4,2.OA.B.2,mental-add,Practice,key,Circle the pair that makes ten.,8 and 2 make 10,8+2,10,,,,,,,m2-fluency-within-20
+s07-P114-sum,7,7.1,114,practice,5,2.NBT.B.5,add-within-100,Practice,key,Show 68 plus 27.,95,68+27,95,,,,,,,m2-fluency-within-100
+s07-P114-more,7,7.1,114,practice,6,2.NBT.B.5,add-within-100,Practice,key,Mark ten more than 76.,86,76+10,86,,,,,,,m2-fluency-within-100
+s07-P114-units,7,7.1,114,practice,7,2.NBT.A.1,place-value,Practice,key,Show the units in 809.,"809 is 8 hundreds, 0 tens and 9 ones",800+9,809,,,,,,,m2-three-digit-place-value
+s07-P114-plus,7,7.1,114,practice,8,2.NBT.B.8,mental-ten,Practice,key,Add 10 to 881.,891,881+10,891,,,,,,,m2-mental-ten-hundred
+s07-P114-minus,7,7.1,114,practice,9,2.NBT.B.8,mental-ten,Practice,key,Subtract 10 from 881.,871,881-10,871,,,,,,,m2-mental-ten-hundred
+s07-P114-up,7,7.1,114,practice,10,2.NBT.B.8,mental-hundred,Practice,key,Add 100 to 765.,865,765+100,865,,,,,,,m2-mental-ten-hundred
+s07-P114-down,7,7.1,114,practice,11,2.NBT.B.8,mental-hundred,Practice,key,Subtract 100 from 765.,665,765-100,665,,,,,,,m2-mental-ten-hundred
+s07-P114-match,7,7.1,114,practice,12,2.NBT.B.7,addition,Practice,key,Match 643 plus 215 to the trays.,"800, 50 and 8 give 858",643+215,858,,,,,,,m2-add-within-1000
+s07-P115-a,7,7.1,115,practice,11,2.OA.B.2,mental-add,Warm-up,key,Start at 17 and add 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P115-b,7,7.1,115,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Start at 20 and take away 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P115-pair,7,7.1,115,practice,13,2.OA.B.2,mental-add,Practice,key,Use a helpful pair for 6 + 4 + 7.,"17, group 6 and 4 first",6+4+7,17,,,,,,,m2-fluency-within-20
+s07-P116-a,7,7.2,116,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Show 33 plus 26 on paper.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P116-b,7,7.2,116,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Show 74 minus 43 on paper.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P116-strips,7,7.2,116,practice,13,2.NBT.B.7,addition,Practice,key,How many tens are together now?,9 tens,5+3+1,9,,,,,,,m2-add-within-1000
+s07-P116-sort,7,7.2,116,practice,14,2.NBT.B.7,addition,Practice,key,Which cards have exactly ten loose ones?,Cards 1 and 3 each have 10. Cards 2 and 4 have 13 and 11.,4+6,10,,,,,,,m2-add-within-1000
+s07-P117-a,7,7.2,117,practice,1,2.OA.B.2,mental-add,Warm-up,key,What does 17 plus 3 equal?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P117-b,7,7.2,117,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What does 20 minus 7 equal?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P117-first,7,7.2,117,practice,3,2.NBT.B.7,addition,Practice,key,Show the trade in 536 plus 406.,12 ones become one ten and two ones.,6+6,12,,,,,,,m2-add-within-1000
+s07-P117-second,7,7.2,117,practice,4,2.NBT.B.7,addition,Practice,key,Show the trade in 352 plus 295.,14 tens become one hundred and four tens.,5+9,14,,,,,,,m2-add-within-1000
+s07-P117-both,7,7.2,117,practice,5,2.NBT.B.7,addition,Practice,key,Build 327 plus 279 by place.,"606, with 16 ones then 10 tens",327+279,606,,,,,,,m2-add-within-1000
+s07-P117-switch,7,7.2,117,practice,6,2.NBT.B.7,addition,Practice,key,Build 462 plus 349 by place.,"811, with 11 ones then 11 tens",462+349,811,,,,,,,m2-add-within-1000
+s07-P118-a,7,7.2,118,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Record the sum of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P118-b,7,7.2,118,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Record the difference between 74 and 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P118-ten,7,7.2,118,practice,3,2.NBT.B.7,addition,Practice,key,How many tens after the first trade?,12 tens,11+1,12,,,,,,,m2-add-within-1000
+s07-P118-hund,7,7.2,118,practice,4,2.NBT.B.7,addition,Practice,key,How many hundreds after the next trade?,9 hundreds,8+1,9,,,,,,,m2-add-within-1000
+s07-P119-a,7,7.2,119,practice,11,2.OA.B.2,mental-add,Warm-up,key,Give the total for 17 plus 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P119-b,7,7.2,119,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Give the result for 20 minus 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P119-extra,7,7.2,119,practice,13,2.NBT.B.7,addition,Practice,key,Sketch the trade in 435 plus 238.,"673, trade 13 ones for one ten and three ones.",435+238,673,,,,,,,m2-add-within-1000
+s07-P120-a,7,7.2,120,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Add 33 and 26 on paper.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P120-b,7,7.2,120,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Subtract 43 from 74 on paper.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P120-trace,7,7.2,120,practice,3,2.NBT.B.7,addition,Practice,key,Trace the fifteen tens into matching groups.,"150, one hundred and five tens",15*10,150,,,,,,,m2-add-within-1000
+s07-P120-jump,7,7.2,120,practice,4,2.NBT.B.7,addition,Practice,key,Mark the landing for 364 plus 99.,"463, one back from 464",364+99,463,,,,,,,m2-add-within-1000
+s07-P112-fresh,7,7.1,112,practice,13,2.NBT.B.8,mental-ten,Workshop,key,Add ten to 296 mentally.,306,296+10,306,,,,,,,m2-mental-ten-hundred
+s07-P112-whole,7,7.1,112,practice,14,2.NBT.B.7,addition,Workshop,key,What do 630 and 330 make together?,960,630+330,960,,,,,,,m2-add-within-1000
+s07-P113-back,7,7.1,113,practice,5,2.NBT.B.7,difference,Workshop,key,Where does counting back 229 from 660 end?,431,660-229,431,,,,,,,m2-subtract-within-1000
+s07-P121-a,7,7.3,121,practice,11,2.OA.B.2,mental-add,Warm-up,key,What is 17 plus 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P121-b,7,7.3,121,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,What is 20 minus 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P121-sort,7,7.3,121,practice,13,2.NBT.B.7,addition,Practice,key,How many steps back does A show?,1,200-199,1,,,,,,,m2-add-within-1000
+s07-P122-a,7,7.3,122,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Add 33 and 26 by place.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P122-b,7,7.3,122,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Subtract 43 from 74 by place.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P122-left,7,7.3,122,practice,13,2.NBT.B.7,difference,Practice,key,How many strips remain after removing one strip?,2,4-1-1,2,,,,,,,m2-subtract-within-1000
+s07-P122-ten,7,7.3,122,practice,14,2.NBT.B.7,addition,Practice,key,Find 456 + 238 using groups.,694,456+238,694,,,,,,,m2-add-within-1000
+s07-P122-hundred,7,7.3,122,practice,15,2.NBT.B.7,addition,Practice,key,Find 476 + 348 using groups.,824,476+348,824,,,,,,,m2-add-within-1000
+s07-P123-a,7,7.3,123,practice,11,2.OA.B.2,mental-add,Warm-up,key,How many is 17 and 3 more?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P123-b,7,7.3,123,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Take 7 from 20. What remains?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P123-grids,7,7.3,123,practice,13,2.NBT.B.7,difference,Practice,key,How many grids remain after removing three?,4,8-1-3,4,,,,,,,m2-subtract-within-1000
+s07-P123-enough,7,7.3,123,practice,14,2.NBT.B.7,difference,Practice,key,How many ones are available to take from?,4,764-760,4,,,,,,,m2-subtract-within-1000
+s07-P124-a,7,7.3,124,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Show the sum of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P124-b,7,7.3,124,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Show the difference between 74 and 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P124-tens,7,7.3,124,practice,13,2.NBT.B.7,difference,Practice,key,How many tens are left to use?,5,6-1,5,,,,,,,m2-subtract-within-1000
+s07-P124-first,7,7.3,124,practice,14,2.NBT.B.7,difference,Practice,key,Check your prediction by working 751 minus 386.,365,751-386,365,,,,,,,m2-subtract-within-1000
+s07-P124-second,7,7.3,124,practice,15,2.NBT.B.7,difference,Practice,key,Check your prediction by working 675 minus 248.,427,675-248,427,,,,,,,m2-subtract-within-1000
+s07-P125-a,7,7.3,125,practice,11,2.OA.B.2,mental-add,Warm-up,key,Add 3 to 17 in your head.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P125-b,7,7.3,125,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Take 7 from 20 in your head.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P125-restore,7,7.3,125,practice,13,2.NBT.B.7,addition,Practice,key,What does putting 149 back with 699 give?,848,699+149,848,,,,,,,m2-add-within-1000
+s07-P126-a,7,7.4,126,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 plus 26 on the slip.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P126-b,7,7.4,126,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 minus 43 on the slip.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P126-strips,7,7.4,126,practice,13,2.NBT.B.7,difference,Practice,key,How many strips replaced the grid?,10,10*1,10,,,,,,,m2-subtract-within-1000
+s07-P126-after,7,7.4,126,practice,14,2.NBT.B.7,difference,Practice,key,How many strips remain after one opens?,9,10-1,9,,,,,,,m2-subtract-within-1000
+s07-P126-sum,7,7.4,126,practice,15,2.NBT.B.7,addition,Practice,key,Find 658 plus 275 with groups.,933,658+275,933,,,,,,,m2-add-within-1000
+s07-P126-mat,7,7.4,126,practice,16,2.NBT.B.7,difference,Practice,key,Use the mat to remove 238 from 704.,466,704-238,466,,,,,,,m2-subtract-within-1000
+s07-P127-a,7,7.4,127,practice,11,2.OA.B.2,mental-add,Warm-up,key,How much is 3 more than 17?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P127-b,7,7.4,127,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,How much is 7 less than 20?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P127-gap,7,7.4,127,practice,13,2.NBT.B.7,difference,Practice,key,Mark the length of both jumps together.,14,2+12,14,,,,,,,m2-subtract-within-1000
+s07-P127-near,7,7.4,127,practice,14,2.NBT.B.7,difference,Practice,key,Trace the gap from 497 to 513.,16,513-497,16,,,,,,,m2-subtract-within-1000
+s07-P127-place,7,7.4,127,practice,15,2.NBT.B.7,difference,Practice,key,Show 936 minus 512 by place.,424,936-512,424,,,,,,,m2-subtract-within-1000
+s07-P128-a,7,7.4,128,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Write the total of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P128-b,7,7.4,128,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Write how many remain after taking 43 from 74.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P128-remain,7,7.4,128,practice,13,2.NBT.B.7,difference,Practice,key,How many ones remain on each side?,7,13-6,7,,,,,,,m2-subtract-within-1000
+s07-P128-same,7,7.4,128,practice,14,2.NBT.B.7,difference,Practice,key,Mark the starting value both records keep before removal.,573,400+160+13,573,,,,,,,m2-subtract-within-1000
+s07-P129-a,7,7.4,129,practice,11,2.OA.B.2,mental-add,Warm-up,key,Find the sum of 17 and 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P129-b,7,7.4,129,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Find the difference between 20 and 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P129-hundred,7,7.4,129,practice,13,2.NBT.B.7,addition,Practice,key,Check the sum of 581 and 384.,965,581+384,965,,,,,,,m2-add-within-1000
+s07-P129-ten,7,7.4,129,practice,14,2.NBT.B.7,addition,Practice,key,Check the sum of 624 and 299.,923,624+299,923,,,,,,,m2-add-within-1000
+s07-P129-units,7,7.4,129,practice,15,2.NBT.B.7,addition,Practice,key,Combine like units in 630 plus 330.,960,630+330,960,,,,,,,m2-add-within-1000
+s07-P129-take,7,7.4,129,practice,16,2.NBT.B.7,difference,Practice,key,Check the difference between 847 and 372.,475,847-372,475,,,,,,,m2-subtract-within-1000
+s07-P130-a,7,7.4,130,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,What total do 33 and 26 make?,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P130-b,7,7.4,130,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,What remains when you subtract 43 from 74?,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P131-a,7,7.4,131,practice,11,2.OA.B.2,mental-add,Warm-up,key,Start at 17. Add 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P131-b,7,7.4,131,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Start at 20. Subtract 7.,13,20-7,13,,,,,,,m2-fluency-within-20

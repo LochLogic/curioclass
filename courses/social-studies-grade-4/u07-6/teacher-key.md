@@ -83,7 +83,7 @@ Check every child's mark. Point back to the source on a miss and check again. Ke
   - Answer: Hmong women: Minnesota textile-making; source MW4.
   - Wrong: Every Hmong person has the same job. (error I, MW4 is a particular contribution, not a description of every member)
 - **C4-1** asks: SW1:.
-  - Answer: Taos Pueblo people: adobe homes; source SW1.
+  - Answer: Taos Pueblo people: living adobe homes; source SW1.
   - Wrong: Everyone in this group had one job. (error I, Accurate, source-linked phrase about these particular people)
 - **C4-2** asks: SW2:.
   - Answer: African Americans: Boley town; source SW2.

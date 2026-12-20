@@ -35,30 +35,30 @@ Items 1 to 4 are about your own day 71 paragraph; write them on your paragraph p
 
    ____________________________________________
 
-5. What does burrow mean in Panel D?
+5. Add a labeled sketch of the cocoon beside your paragraph.
 
    ____________________________________________
 
-6. What does inactive mean in Panel D? Use the sentence to explain.
+6. Write what happens after the summer rains.
 
    ____________________________________________
 
-7. Write one sentence about the frog with relevant, cocoon and a place phrase such as inside the burrow.
+7. How do "The western water-holding frog sheds layers of skin in its burrow, a hole in the ground." and "These layers form a cocoon, a covering around the frog." connect?
 
    ____________________________________________
 
-8. Write what happens after the summer rains.
+8. How does the second paragraph connect to the first?
 
    ____________________________________________
 
-9. How do "The western water-holding frog sheds layers of skin in its burrow, a hole in the ground." and "These layers form a cocoon." connect?
+9. What does burrow mean in Panel D?
 
    ____________________________________________
 
-10. How does the second paragraph connect to the first?
+10. What does inactive mean in Panel D? Use the sentence to explain.
 
    ____________________________________________
 
-11. Add a labeled sketch of the cocoon beside your paragraph.
+11. Write one sentence about the frog with relevant, cocoon and a place phrase such as inside the burrow.
 
    ____________________________________________
