@@ -106,3 +106,45 @@ The most demanding preparation is the set of distinct, attributed extracts, alig
 ## Browser check
 
 [Hurricane archive](https://www.nhc.noaa.gov/data/hurdat/hurdat2-atl-1851-2023-042624.txt) · s10.md:68,170 and u10-2.md:11,25–27,64,100. Verify Felix AL062007, September 1–5, 2007, five noon positions and strength changes after landfall. The archive and [alternate storm report](https://www.nhc.noaa.gov/data/tcr/AL062007_Felix.pdf) were inaccessible to the reader. Leave verification open.
+
+## Fixes applied (2026-12-19)
+
+1. Applied. Separated Avalites ivory from the credited Malao summary. Removed the unsupported destination and required an evidence limit.
+2. Applied. Preserved the opening retrieval and replaced E145 with two equally high benches differing in access and resources.
+3. Applied. Changed the unit record to net change of 15 square kilometers with direction. Separated inventory subtraction from the D error.
+4. Applied. Replaced the well and corridor on E129 with a terrace proposal excluding one group. Kept the history claim separate.
+5. Applied. Credited grade 2 projection, map comparison and shape review. Extended to latitude, layers and media.
+6. Applied. Introduced pasture directly and rebuilt the planned-only movement model.
+7. Applied. Introduced center, track and landfall with dated points and a coast, distinguishing observations from the connecting line.
+8. Applied. Separated council review from first teaching of bylaw, livelihood and highlands.
+9. Applied. Marked cape as grade 3 review and traced the projection before locating Cape Horn.
+10. Applied. Introduced the catalog through a modeled tile entry and kept the additional report choice independent.
+11. Applied. Credited the earlier hurricane name and retained formation and volcanic contrast as extensions.
+12. Applied. Replaced the repeated P explanation with a correction of a bulletin ruling out effects at one town.
+13. Applied. Withheld the name strip until collection and required a caption using the island and language clues.
+14. Applied. Separated the historical overview, small-plot evidence, organizational detail and mutual-respect wording by task.
+15. Applied. Limited palace rehearsal to architecture and assigned pseudo-glyphs to the throne vessel. Used a documented royal inscription for the bounded exit.
+16. Applied. Required the tracing-to-panel dependency and its effect on the household claim.
+17. Applied. Modeled one worn patch with a supplied question, reserving independent inquiry across two records.
+18. Applied. Added unused numbers for a city and political area with layer checks and retained all 24 targets.
+19. Applied. Used one archive caption and one conditional judgment. Split world, region and feature tasks.
+20. Applied. Integrated the three map exits and moved format actions into practice.
+21. Applied. Separated map, graph, electronic counterparts and comparison. Integrated settlement and restoration explanations.
+22. Applied. Integrated the four checks with a distinct human-cost note for forced movement.
+23. Applied. Separated tasks 2 through 6 into numbered response cells with individual shapes and all original scores.
+24. Applied. Combined each exit into a sourced caption, mapped report or qualified settlement explanation.
+25. Applied. Integrated route and bulletin decisions and separated P construction and interpretation with independent revision.
+26. Applied. Recast the four exits as one explanation, recommendation, comparison or qualified account per student.
+27. Applied. Separated the six sitting tasks by response and retained one forecast judgment.
+28. Applied. Used a justified map annotation, atlas note and quantified tradeoff with the seven-unit decline.
+29. Applied. Used a bounded leadership inference and a craft caption with separate modern attribution.
+30. Applied. Separated report, map and sequence, and inquiry log. Integrated the six evidence questions into single products.
+31. Applied. Separated map, symbol, distance, status and role cells and integrated job, source, inquiry and correction prompts.
+32. Applied. Added immediate private correction and the day 126 J strip. Preserved 128 and 131 returns.
+33. Applied. Set face-down returns and a one-minute diagnosis, two-minute contrast and two-minute retry.
+34. Applied. Placed six conferences inside the first six annotation minutes after repair and protected the final tile work.
+35. Applied. Added individual retry shapes and held fresh inputs out of original-error contrasts.
+36. Applied. Added three-site construction, two-pattern comparison and short rainfall versus long grazing evidence to the retry bank.
+37. Applied. Limited the three levels to daily notes. Kept binary assessment and P records with separate paper-path marks.
+38. Applied. Defined five rotations of six and silent gallery checks and separated orientation and gallery lengths from full readings.
+39. Applied. Replaced the clay test with an unlocated crop depiction and required comparison with room-specific remains.

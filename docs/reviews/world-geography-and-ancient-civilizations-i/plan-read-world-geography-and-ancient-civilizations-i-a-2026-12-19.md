@@ -127,3 +127,58 @@ The following are unit-plan decisions. Make each change there before updating an
 ## For the lower layers
 
 No day files were read. At production, count each complete accessible packet, calibrate scaled drawings after enlargement and retain a neutral paper or text fallback. Check the pending source details and rights before release. No additional browser check arose from the pages opened for this read.
+
+## Fixes applied (2026-12-19)
+
+1. Applied. Separated free service from ownership and forced labor in s04 and clarified the debt sale on E43.
+2. Applied. Rebuilt day 24 as a single 388-word written master with 12 words left for access text. Longer directions stay in the key.
+3. Applied. Added sustained weaving for other households and food provision. Legal status stays open.
+4. Applied. Used the documented cylinder seal impression for technology alongside written record keeping in s04 and E52.
+5. Applied. Isolated the two grass pollen counts on 5d. Only 5c mentions grass loss.
+6. Applied. Separated fixed-crew rates, distribution, forgone repair and specialization on the response cards.
+7. Applied. Corrected the s01 retrieval to Drehem, retaining the accurate section locator.
+8. Applied. Replaced empty deserts in s03 practice with a density contrast and a separate no-data category.
+9. Applied. Added opening and closure positions on annual ticks, four intervals, and parallel retry placement.
+10. Applied. Added a second invented station to s03 and E31. Students compare seasonal water needs with both measures.
+11. Applied. Specified storage and named the collectors and basket makers so changes can be traced by group.
+12. Applied. Added continuing water carrying to North and required a bounded welfare judgment from both studies.
+13. Applied. Added lost repair time to the city records and required an argument about gains and burdens.
+14. Applied. Replaced the rehearsal with fishing, herding, milk and walking. Reserved grain and grinding for 3c.
+15. Applied. Replaced the six parallel examples with repeated purchases and a voluntary versus imposed contrast.
+16. Applied. Moved voting after the predictions and concerns. Together now sets rules and a shortlist only.
+17. Applied. Marked both unit 1 returns planned only and rebuilt the legend, strip key and shelf profile.
+18. Applied. Marked the era strip planned only and supplied BCE direction before the insert.
+19. Applied. Qualified the competing claim as planned only and supplied rival-claim directions.
+20. Applied. Separated written grade 5 sourcing from the planned-only comparison and supplied the day 50 reply routine.
+21. Applied. Changed the supported sort to rule enforcement and reserved permission for the field explanation.
+22. Applied. Removed the sentence giving away the missing link between brick and house.
+23. Applied. Added an unsurveyed region and an exclusive-origin claim to the labeled map.
+24. Applied. Replaced the leading question with a curator?s claim requiring a critique of both inferences.
+25. Applied. Shifted the supported comparison to evidence for a shared finding, leaving unequal coverage for E23.
+26. Applied. Specified a Curio Class outline from credited location facts and repaired the caption quotation marks.
+27. Applied. Named the actual day 36 and 37 records for return and qualified the earlier feedback routine.
+28. Applied. Separated midpoint placement and a limited count inference from the official?s allocation evidence for N.
+29. Applied. Added the trace from zero on R2 and separated R16 measures on the grid margins.
+30. Applied. Kept the reply before deliberation and supplied a second sealed E55 case and key.
+31. Applied. Assigned 79 cue words including item IDs within an 80-word allocation. Counted credits and weather text inside panel limits.
+32. Applied. Separated each law by purpose and recipient and reserved the common-injury comparison for E48.
+33. Applied. Changed the s04 and E54 retry to grain milling, public storage and limited household access.
+34. Applied. Marked consent and authority as review.
+35. Applied. Marked artifact and reasoning as review while distinguishing objects from test results.
+36. Applied. Marked specialization as review and extended it to provisioning and sustained work.
+37. Applied. Credited grade 4 canal review and identified the new strait comparison.
+38. Applied. Marked density and irrigation as planned-only returns and migration and displacement as grade 5 review.
+39. Applied. Integrated E4 into one caption and E5 into one chronology with separately marked lease jumps.
+40. Applied. Separated 2a and 2b, 4a through 4e and 5a through 5d with individual shapes and spaces.
+41. Applied. Gave the independent log, evidence, map, chart, achievement and contact tasks separate IDs, blanks and shapes.
+42. Applied. Split the geography panels into numbered component prompts and shapes with one shared rainfall reading.
+43. Applied. Separated the day 53 actions in the numbered grid and retained one integrated argument for 4c.
+44. Applied. Changed E45 to a catalog entry and E46 to a bounded interpretation with a plain retelling.
+45. Partly. Prepared a 369-word sequence with 31 words reserved for map labels and credits. The timed trial of the finished packet remains open.
+46. Applied. Specified an authorized spare and a photo-checked description with separate catalog record and a release hold.
+47. Applied. Capped the combined accounts at 120 words, reused attribution and dates and protected thirteen independent minutes.
+48. Applied. Specified the two outer marks. Their separation is eight centimeters.
+49. Applied. Marked the named grade 6 returns planned only and distinguished irrigation review from channel comparison.
+50. Applied. Added a shape for the evidence-based correction or confirmation.
+51. Applied. Added numbered master references and individual practice exclusions to all five owning sections.
+52. Applied. Aligned the first seven s01 budgets to section routines, including 8 plus 9 supported and 20 independent minutes on day 6.
