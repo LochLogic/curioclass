@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+day:science-grade-4:76,courses/science-grade-4/u04-4/d076.md,6f77335fe9c21a26,2026-12-19,docs/reviews/science-grade-4/stamp-read-days-science-grade-4-4.4-claude.md,Claude (Sonnet section reader),pass,,,"ss:science-grade-4=docs/courses/science-grade-4/scope-and-sequence.md@5e4931fe31e56f1b; data/plans/science-grade-4/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@50675aefb6ca805f",c48a65f7392e7b63,

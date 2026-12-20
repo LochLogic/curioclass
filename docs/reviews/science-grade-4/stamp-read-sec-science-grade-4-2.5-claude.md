@@ -1,0 +1,23 @@
+STATUS: PASS
+Line: section science-grade-4 2.5
+
+Read cold: the section plan docs/courses/science-grade-4/u02-5.md in full and all 17 non-day pieces in courses/science-grade-4/u02-5/ (opener, teacher-key, station-setup, assessment-36, assessment-37, assessment-sources-37, assessment-fallback, assessment-record, record, end-feedback, response-routing, revision-responses, the four repair strips, key-checks-39/40/41, observations-39). I judged them against s02, the days.csv rows (36-41), items, wrongs, handbacks and sources rows, DEFAULTS and ENGINES. The plan agrees with the unit plan and data: days 36-38, kinds, goals, codes, the 28-point split (8+6+4+10), item stems and keys word for word, the O fallback readings (22 to 27 and 23, 29 to 26, 21 to 23, 21 to 21), handback minutes (2 + 3), and the 120 and 90 minute marking allowances. Pieces match the plan and fit grade 4. No child page prints a key. Both hydropower sources match the source rows (checked 2026-11-25, reopened 2026-11-26). No em dashes, product names or British spellings. Verdict as found: no FIRM in the plan or pieces. The only fault found was in a day page (see the days report).
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| assessment-37.md (table and "Source A/B contributes" lines) vs d037.md Side 2 | SOFT | other | The master has a component table and contribution lines. The day page prints a one-line "Labels:" list instead. A contribution point (A 1, B 1) has no printed line on the day page. | Pick one layout when printing. The day page governs. |
+| u02-5.md section 6 day 36 / station-setup.md | SOFT | timing | Heat slot is 1 + 1 + 3 = 5 minutes. The source spoon must be re-palm-warmed between waves (plan and data). No seconds are allotted for it. | Layer above: allow the reset (for example a pre-warmed spare source spoon), or accept a short wait. |
+| response-routing.md / repair-paths.md (L) | SOFT | one-adult | Strip L says "Observe a correct single-gap switch". A live demonstration cannot run unless L is the largest group, because the adult teaches only that group. | Use the archived circuit layout drawing for L (the item key says "in the familiar drawing"). |
+
+Counts: 0 FIRM, 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: SOFT only. Days.csv/s02 row 36 requires the heat source to be reset for each heat view inside a 5-minute slot (1 + 1 + 3 = 5 minutes). That leaves no time for the re-warm. Consider one pre-warmed spare source spoon.
+For the layers below: one day fault, fixed (d036 Side 1 said "Touch only when invited", against "children do not handle the equipment"). See the days report.
+Checked / not checked:
+- Checked: plan against s02 and data; every piece; keys; fallback O; sources; the day 38 routing arithmetic (5 + 15 + 20 + 5 = 45; retry branch 5 + 5 + 5 = 15); the 350-word and 15-word page rules (daycheck clean).
+- Not checked: images (out of scope); a blind solve of every key; live equipment pretests.
+The read found 0 FIRM in the section files. Fixed and re-checked: none needed.
+Checks after fixes: clean (daycheck u02-5: 0 FAIL lines; dayshape triage shows no line naming these days)
+
+<!-- read-hashes {"section:science-grade-4:2.5": {"courses/science-grade-4/u02-5/assessment-36.md": "3cd66fa9b671afdb", "courses/science-grade-4/u02-5/assessment-37.md": "c0e564f56c337b23", "courses/science-grade-4/u02-5/assessment-fallback.md": "fed98af33bb85329", "courses/science-grade-4/u02-5/assessment-record.md": "bf41908caf10619d", "courses/science-grade-4/u02-5/assessment-sources-37.md": "2029acd164a0162d", "courses/science-grade-4/u02-5/end-feedback.md": "e5116fde4ec91e9f", "courses/science-grade-4/u02-5/key-checks-39.md": "5abaa5d6e4be38ab", "courses/science-grade-4/u02-5/key-checks-40.md": "c914dc69bce63d99", "courses/science-grade-4/u02-5/key-checks-41.md": "3a8ee518769ae6a4", "courses/science-grade-4/u02-5/observations-39.md": "b7dcae27ad435a99", "courses/science-grade-4/u02-5/opener.md": "b6aebe6309da72b1", "courses/science-grade-4/u02-5/record.md": "546d73de8bd666f6", "courses/science-grade-4/u02-5/repair-design.md": "36bbc02ee79956b1", "courses/science-grade-4/u02-5/repair-observations.md": "e4935c2bf16e3db3", "courses/science-grade-4/u02-5/repair-paths.md": "a179f3b340954b5c", "courses/science-grade-4/u02-5/repair-resources.md": "d844457a1acfe034", "courses/science-grade-4/u02-5/response-routing.md": "4616a508c70278dd", "courses/science-grade-4/u02-5/revision-responses.md": "c046d1b879160296", "courses/science-grade-4/u02-5/station-setup.md": "078395ff304e5b2a", "courses/science-grade-4/u02-5/teacher-key.md": "55c6f246593f5267", "docs/courses/science-grade-4/u02-5.md": "7f844a2a00070e5f"}} -->
