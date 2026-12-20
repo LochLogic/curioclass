@@ -7,7 +7,7 @@ credit: ours
 ---
 # Matched reading card, days 113 to 117
 
-Read the cycle 19 reader to yourself. Then answer, in a few words.
+Your teacher reads these lines aloud. Read the cycle 19 reader to yourself. Then answer, in a few words.
 
 1. Where does Nan run?
 2. What does she see on the flower?

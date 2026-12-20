@@ -31,5 +31,5 @@ Each child shows the chosen fan card for reflection. No score.
 - **s03-X84bv2.** Same paragraph, read once more. Say: "Where does the pollen brush off?"
 - **s03-X84F.** Say "buckle." Read "Fasten the buckle." Repeat "buckle." Write the word you hear. Child slip: Write the missing word. Fasten the ____.
 
-Carry the first answer over from the retry. Speak the link, then point to the landing place on a blank flower.
+Carry the first answer into the second prompt. Speak the link, then point to the landing place on the flower each child drew.
 Use a fresh slip per child for the word. Keep it hidden until dictation.
