@@ -807,3 +807,6 @@ s03-W55b,14,17-2-1,14,x,One short. Check the work before assigning a cause.
 s03-W56a,82,54+29-1,82,x,One short. Check the work before assigning a cause.
 s03-W57a,7,2+6-1,7,x,One short. Check the work before assigning a cause.
 s03-W57b,14,19-4-1,14,x,One short. Check the work before assigning a cause.
+s04-R-equation,58 − 29 = 87,,,F,Use F only when the child treats a leftward move as the increase shown by the rightward arrow. Clarify an isolated sign slip.
+s04-Q1-story,42 cm,,,H,Copies the starting height into the unknown result. Record the same error just once with s04-Q1.
+s04-Q4-story,29 cm,,,H,Copies the length unrolled into the unknown remainder. Record the same error just once with s04-Q4.
