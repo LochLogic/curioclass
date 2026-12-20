@@ -322,3 +322,26 @@ s03-P88-XRC2,Rotation supplies extra energy as ice shrinks.,,,L,Only for the sta
 s03-RC2,Rotation supplies extra energy as ice shrinks.,,,L,Only for the stated claim. Record one error once.
 s03-P88-XRC3,Gravity alone powers evaporation so plant loss makes no difference.,,,F,Only for the stated claim. Record one error once.
 s03-RC3,Gravity alone powers evaporation so plant loss makes no difference.,,,F,Only for the stated claim. Record one error once.
+c1-E90a,Only the ice can appear because a transmitting pane cannot reflect.,,,A,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90b,Absorption sends the missing light through to the viewer.,,,N,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90c,Both beams keep curving through the pane.,,,B,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90d,Compare Q and R for kind even though the masses differ.,,,C,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90e,"Matching start, room and time proves equal energy input.",,,D,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90f,One thermometer reading gives the whole range of possible results.,,,O,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90g,"Q rose 3 and R rose 9, so kind alone explains their difference.",,,C,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90h,The drive wheel lost speed so its energy disappeared.,,,E,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90i,Cold flows from the block into the rail.,,,F,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90j,The six solid dots are completely still.,,,G,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90j,Three particles disappear on freezing.,,,P,Use when a closed sample loses particles.
+c1-E90k,Temperature must rise throughout melting because energy enters.,,,I,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90l,Equal thermometer readings mean equal total energy for both pairs.,,,H,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-E90m,The temperature stayed constant so it must remain vapor.,,,J,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-P91a,The light path curves throughout the plastic.,,,B,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-P91b,Two of the dots vanish on cooling.,,,P,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-P91c,The same time guarantees equal input.,,,D,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-P91d,The mallet lost speed so its motion energy vanished.,,,E,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-P91e,Cold goes from the plug to the ring.,,,F,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-X91,Compare a smaller wax bar with an even larger clay bar.,,,C,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-R91a,Gravel came first because it is on top.,,,K,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-R91b,An unchanged hour proves the cliff never changes.,,,L,Use only for this reasoning. Accept equivalent labels and diagrams.
+c1-R91c,All earthquake cells also have mountains.,,,M,Use only for this reasoning. Accept equivalent labels and diagrams.
