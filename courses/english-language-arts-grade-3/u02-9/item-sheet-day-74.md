@@ -7,7 +7,7 @@ credit: ours
 ---
 # Item sheet, day 74
 
-Print one sheet for each child, ruled. Silent. Items 9 to 14 use the child's own printed glass frog excerpt.
+Print one copy for the room; children answer on the day 74 student page. Silent. Items 9 to 14 use the child's own printed glass frog excerpt.
 
 ## The glass frog excerpt
 
