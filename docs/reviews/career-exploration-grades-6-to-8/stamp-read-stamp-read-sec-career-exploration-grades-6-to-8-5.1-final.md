@@ -1,0 +1,28 @@
+STATUS: PASS
+RIPPLE: none
+
+Re-check of the 5.1 fixes. I rendered each changed piece in memory through lesson.typed_lines and markdown (no files written, no git).
+
+Hunks:
+- arts, finance, industry, nurse (school year line): PASS. s05 field 10 gives "school year 2026 to 2027" and the frame (line 13) requires each data sheet to be dated with its school year. The "check these figures this school year" line and May 2025 wage date stay. Plan line 125 now agrees.
+- entry.md: PASS. The unsupported "2026" edition is gone and the school year and check line are added.
+- bar, crest, shelf, words (raw pre): PASS. typed_lines skips pre blocks, so no &#95; appears. Widths are intact (4-box and 5-box bars, 20-character shelf rows, crest). `>` is escaped in words. Blank lines inside the shelf pre survive.
+- music, reflection, groups (div class sketch): PASS. Each renders a real sketch box (music x2, reflection x1, groups x1). The CSS classes exist in lesson.py.
+- short, keys (Q labels): PASS. Renders as Q4 to Q7 and Q1, Q3, matching items.csv ids. The keys.md Day 60 retry wording is clear.
+- mark.md and plan lines 236-237 (day 67): PASS. Matches s05 field 7 (hands up by item sets the groups, for 1 and 3 only). Item 1 is the Framing shop sheet and item 3 the Industry gap, both per items.csv. The 5-minute block fits and names no child. Q8 stays untouched and private.
+- readiness.md: PASS. u04-1/map.md has jobs as columns, Median pay as a row and Place and date below it. The new directions follow s05 line 41 (trace row and column to the intersection).
+- shelf.md and plan line 193 (library opens Monday morning): PASS. Makes "Sunday only" derivable and no layer conflicts.
+- family.md: PASS. Both languages now match s05 field 9, with the 18-and-older sentence kept.
+- plan line 98 (more than a third), record.md lookfors P4=3, plan line 261 (E60 split, small-group pulls): PASS. 10 of 30 is a third. The day 62 seven-meeting parts (10+5+5+12+5+3+5) and the day 63 parts (6+7+6+15+8+3) still total 45 and match s05 field 5.
+
+Rejected Codex FIRMs:
+- Codex 6 (seven-meeting reallocation): rightly rejected. The plan's day 62 split equals s05's 17 for sorting and totals (5+12) and its 8 for note and plan (5+3). The day 63 repairs are teacher pulls inside the blocks, now stated.
+- Codex SOFT repair specificity, workload, 86-session interval: correctly left as not FIRM. The interval is for the layer above.
+
+No FIRM remains. No new fault from the fixes.
+
+SOFT:
+- keys.md heading "Reveal after collection on day 67" does not match the plan, where keys are revealed once attempts are secure (answers copied to the strip) and papers are collected at the end of the block. This is older than the fix. Suggested change: "Reveal on day 67 once all attempts are secure".
+- The 5-minute share block (reveal, mark, two counts, collection) is tight at about 5 minutes. It is within s05's own five.
+
+<!-- read-hashes {"section:career-exploration-grades-6-to-8:5.1": {"courses/career-exploration-grades-6-to-8/u05-1/arts.md": "5591a0fe1cc2ce15", "courses/career-exploration-grades-6-to-8/u05-1/bar.md": "7bf87131a9301347", "courses/career-exploration-grades-6-to-8/u05-1/bike.md": "fb88f527dabf66b3", "courses/career-exploration-grades-6-to-8/u05-1/branch.md": "3e5d3765050320ef", "courses/career-exploration-grades-6-to-8/u05-1/coaching.md": "0c9b51920e34b682", "courses/career-exploration-grades-6-to-8/u05-1/crest.md": "a7ef1defbff98f59", "courses/career-exploration-grades-6-to-8/u05-1/entry.md": "63be85e87801d4e3", "courses/career-exploration-grades-6-to-8/u05-1/family.md": "b1da2c7de8b869f9", "courses/career-exploration-grades-6-to-8/u05-1/festival.md": "0bf43bc37e93a0ae", "courses/career-exploration-grades-6-to-8/u05-1/finance.md": "ad6fa9c1eab1fed2", "courses/career-exploration-grades-6-to-8/u05-1/folder.md": "ad9d2970fa57fda8", "courses/career-exploration-grades-6-to-8/u05-1/frame.md": "b69415b7a8543cec", "courses/career-exploration-grades-6-to-8/u05-1/groups.md": "711ccba16648c3b1", "courses/career-exploration-grades-6-to-8/u05-1/habit.md": "5e7dea5e294cc25d", "courses/career-exploration-grades-6-to-8/u05-1/industry.md": "2850d901cba53dfe", "courses/career-exploration-grades-6-to-8/u05-1/keys.md": "c2d3748c92ddabc1", "courses/career-exploration-grades-6-to-8/u05-1/map.md": "0a61f2202b3357a0", "courses/career-exploration-grades-6-to-8/u05-1/mark.md": "63bcc8e7f4d19a67", "courses/career-exploration-grades-6-to-8/u05-1/model.md": "730f1ba1fb07f432", "courses/career-exploration-grades-6-to-8/u05-1/music.md": "edf0e174694f34c0", "courses/career-exploration-grades-6-to-8/u05-1/nurse.md": "83e2914a22dc2775", "courses/career-exploration-grades-6-to-8/u05-1/opener.md": "2310f26e1aea7743", "courses/career-exploration-grades-6-to-8/u05-1/parcel.md": "cc33b34d4318d11c", "courses/career-exploration-grades-6-to-8/u05-1/pay.md": "07a6f04d68b1fee3", "courses/career-exploration-grades-6-to-8/u05-1/pickup.md": "549cf2d603e97180", "courses/career-exploration-grades-6-to-8/u05-1/plan.md": "b5e2bc620f7fc37e", "courses/career-exploration-grades-6-to-8/u05-1/readiness.md": "4e8ebe4df895e256", "courses/career-exploration-grades-6-to-8/u05-1/record.md": "9087cb510e98091c", "courses/career-exploration-grades-6-to-8/u05-1/reflection.md": "1c9f9fd810c6d812", "courses/career-exploration-grades-6-to-8/u05-1/shelf.md": "c68185da41156cbc", "courses/career-exploration-grades-6-to-8/u05-1/short.md": "1abc802ba584db5b", "courses/career-exploration-grades-6-to-8/u05-1/strips.md": "8eee67e326069f5e", "courses/career-exploration-grades-6-to-8/u05-1/ticket.md": "7c4009aa0a0ab244", "courses/career-exploration-grades-6-to-8/u05-1/words.md": "801db06289269f7a", "docs/courses/career-exploration-grades-6-to-8/u05-1.md": "04ca9c8fd8e4f3f8"}} -->
