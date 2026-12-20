@@ -38,6 +38,6 @@ Monitoring coverage, not notice reach. Shape: Monitoring coverage, not notice re
 
 ## s05-X91-design
 
-Low-flow success supports only bounded protection; increased-flow failure rejects protection in every flow.
+Low-flow success supports only bounded protection; increased-flow failure rejects the claim that the design protects in every flow.
 
 Use changed-condition counterevidence to limit a claim. Shape: Use changed-condition counterevidence to limit a claim.

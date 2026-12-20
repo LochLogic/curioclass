@@ -60,6 +60,6 @@ No safe visible shadow means unresolved actual data, plus a separate invented ba
 ## Before class
 
 Print only the pieces named in materials.csv for today. Keep teacher-keys.md separate.
-Use held-exits.md only for independent evidence; day 111 also needs held-hopper-plot.md.
+Use held-exits.md only for independent evidence.
 Section 6.6 uses source-cards-115.md and the separate assessment sheets.
 No readiness check is planned. Every key is provisional until the separate answer-key read.
