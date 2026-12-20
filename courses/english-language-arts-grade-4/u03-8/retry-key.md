@@ -8,7 +8,7 @@ teacher_note: Before class keep this copy separate from student cards.
 ---
 # Teacher copy for Try a change
 
-Evidence. May before open signals a possibility. The month alone gives no assurance.
+Evidence. The word may marks opening as only a possibility; the note is the later report that it happened. The month alone is not the answer.
 
 Writing. Accept a specific bag, as in “I chose the striped bag.”
 
@@ -24,7 +24,7 @@ Meaning. The hint makes the puzzle clearer.
 
 Words. Listen for re in repack. Ask what goes back in the bag. Check accuracy, grouping and sense separately.
 
-Time. Was places the ongoing action in the past.
+Time. Was shows the past progressive. Noon and yesterday name the time but are not the verb.
 
 Place. Accept any object that completes the phrase, such as the pond.
 
