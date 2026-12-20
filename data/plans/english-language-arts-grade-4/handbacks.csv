@@ -613,3 +613,13 @@ from_day,to_day,what,where,minutes,error,note
 139,140,s04-S139-spell1 s04-S139-spell2 s04-S139-parts s04-S139-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
 140,141,s04-S140-spell1 s04-S140-spell2 s04-S140-parts s04-S140-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
 141,143,s04-S141-spell1 s04-S141-spell2 s04-S141-parts s04-S141-sense,Skills,1,,Return marked lines together privately. Use one pattern priority in the board check.
+143,144,s04-S143-spell1 s04-S143-spell2 s04-S143-parts s04-S143-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+144,145,s04-S144-spell1 s04-S144-spell2 s04-S144-parts s04-S144-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+145,147,s04-S145-spell1 s04-S145-spell2 s04-S145-parts s04-S145-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+147,148,s04-S147-spell1 s04-S147-spell2 s04-S147-parts s04-S147-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+148,149,s04-S148-spell1 s04-S148-spell2 s04-S148-parts s04-S148-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+149,150,s04-S149-spell1 s04-S149-spell2 s04-S149-parts s04-S149-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+150,151,s04-S150-spell1 s04-S150-spell2 s04-S150-parts s04-S150-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+151,154,s04-S151-spell1 s04-S151-spell2 s04-S151-parts s04-S151-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+154,155,s04-S154-spell1 s04-S154-spell2 s04-S154-parts s04-S154-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
+155,159,s04-S155-spell1 s04-S155-spell2 s04-S155-parts s04-S155-sense,repair,1,,Use the response group after both cold checks. Return the four marks with one pattern cue.

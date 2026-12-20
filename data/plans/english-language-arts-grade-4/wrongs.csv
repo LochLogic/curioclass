@@ -1658,3 +1658,44 @@ s04-S141-spell1,distrusst,,,X,Check spelling separately.
 s04-S141-spell2,dissobey,,,X,Check spelling separately.
 s04-S141-parts,disagreeabl|e,,,R,Rebuild and verify the word in context.
 s04-S141-sense,pleasant,,,R,Rebuild and verify the word in context.
+s04-S143-spell1,prepey,,,X,Check spelling separately.
+s04-S143-spell2,misplase,,,X,Check spelling separately.
+s04-S143-parts,m|isspelling,,,R,Check parts and sense separately.
+s04-S143-sense,a correctly written word,,,R,Check parts and sense separately.
+s04-S144-spell1,washible,,,X,Check spelling separately.
+s04-S144-spell2,paymint,,,X,Check spelling separately.
+s04-S144-parts,c|arelessness,,,R,Check parts and sense separately.
+s04-S144-sense,great attention to detail,,,R,Check parts and sense separately.
+s04-S145-spell1,unfare,,,X,Check spelling separately.
+s04-S145-spell2,famus,,,X,Check spelling separately.
+s04-S145-parts,r|eprinted,,,R,Check parts and sense separately.
+s04-S145-sense,erased for good,,,R,Check parts and sense separately.
+s04-S147-spell1,transpourt,,,X,Check spelling separately.
+s04-S147-spell2,autograf,,,X,Check spelling separately.
+s04-S147-parts,r|eported,,,R,Check parts and sense separately.
+s04-S147-sense,kept the news secret,,,R,Check parts and sense separately.
+s04-S148-spell1,struckture,,,X,Check spelling separately.
+s04-S148-spell2,yuniform,,,X,Check spelling separately.
+s04-S148-parts,info|rming,,,R,Check parts and sense separately.
+s04-S148-sense,hiding the facts,,,R,Check parts and sense separately.
+s04-S149-spell1,awdio,,,X,Check spelling separately.
+s04-S149-spell2,vizion,,,X,Check spelling separately.
+s04-S149-parts,t|elecasts,,,R,Check parts and sense separately.
+s04-S149-sense,letters sent by mail,,,R,Check parts and sense separately.
+s04-S150-spell1,reeport,,,X,Check spelling separately.
+s04-S150-spell2,suport,,,X,Check spelling separately.
+s04-S150-parts,d|escribing,,,R,Check parts and sense separately.
+s04-S150-sense,counting silently,,,R,Check parts and sense separately.
+s04-S151-spell1,paragraf,,,X,Check spelling separately.
+s04-S151-spell2,visitur,,,X,Check spelling separately.
+s04-S151-parts,p|hotocopies,,,R,Check parts and sense separately.
+s04-S151-sense,original paintings,,,R,Check parts and sense separately.
+s04-S154-spell1,projeckt,,,X,Check spelling separately.
+s04-S154-spell2,suppourt,,,X,Check spelling separately.
+s04-S154-parts,instru|ctors,,,R,Check parts and sense separately.
+s04-S154-sense,empty chairs,,,R,Check parts and sense separately.
+s04-S155-spell1,repourt,,,X,Check spelling separately.
+s04-S155-spell2,akshun,,,X,Check spelling separately.
+s04-S155-parts,d|isappointment,,,R,Check parts and sense separately.
+s04-S155-sense,joy at getting exactly what you hoped for,,,R,Check parts and sense separately.
+s04-X143,The garden sent vegetables to a pantry. I did not record my source.,,,Z,Attach a source to the individual note.
