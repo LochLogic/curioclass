@@ -3,8 +3,8 @@ class sheet,1,1 2 3 4 5 6 7 8,unit 1 teacher folder,room,courses/social-and-emot
 session log,1,1 2 3 4 5 6 7 8,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/checklist.md Keep covered until its turn.,no
 first circle,1,1,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/readiness.md Keep covered until its turn.,no
 family note,8,8,unit 1 teacher folder,student,courses/social-and-emotional-learning-grades-k-to-2/u01-1/family.md Keep covered until its turn.,no
-helper pictures,1,1 2 3 4 8,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/helpers.md Keep covered until its turn.,no
-talk turn card,1,1 2 3 4 8,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
+helper pictures,1,1 2 3 4 8 22,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/helpers.md Keep covered until its turn.,no
+talk turn card,1,1 2 3 4 8 22,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
 request cue,1,1 2,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/request.md Keep covered until its turn.,no
 zipper picture,2,2 3,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/zipper.md Keep covered until its turn.,no
 school stories,3,3,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/needs.md Keep covered until its turn.,no
@@ -14,7 +14,7 @@ shelf picture,3,3,unit 1 teacher folder,room,courses/social-and-emotional-learni
 family scenes,4,4 5,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-2/families.md Keep covered until its turn.,no
 Mina model,4,4 5 8,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/model.md Keep covered until its turn.,no
 play scenes,4,4 5 6,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/play.md Keep covered until its turn.,no
-play and notice cues,4,4 5 8,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/cues.md Keep covered until its turn.,no
+play and notice cues,4,4 5 8 22,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/cues.md Keep covered until its turn.,no
 Pip slip,4,4 5,unit 1 teacher folder,student,courses/social-and-emotional-learning-grades-k-to-2/u01-2/pip.md Keep covered until its turn.,no
 drummer picture,5,5 8,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-2/drummer.md Keep covered until its turn.,no
 private picture page,5,5 6,child folder,student,courses/social-and-emotional-learning-grades-k-to-2/u01-2/drawing.md Private. No collection.,no
@@ -29,14 +29,14 @@ teacher key,7,7 8,unit 1 teacher folder,room,courses/social-and-emotional-learni
 train scene,7,7,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-2/train.md Keep covered until its turn.,no
 door scene,7,7,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-2/door.md Keep covered until its turn.,no
 step pictures,8,8,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/repair.md Keep covered until its turn.,no
-smooth spoon,1,1 2 3 4 8,supply tray,room,Pass seated.,no
+smooth spoon,1,1 2 3 4 8 21,supply tray,room,Pass seated.,no
 puppets,1,1 2 3 4 5 6 7 8,supply tray,pair,Two for demonstration and folded paper for pairs.,no
-paper talking object,1,1 2 3 4 8,supply tray,pair,Use for handoffs.,no
+paper talking object,1,1 2 3 4 8 22,supply tray,pair,Use for handoffs.,no
 crayons,4,4 5 6 7 8,supply tray,student,Gather before moving.,no
 balloon family note,20,20,unit 2 folder,student,courses/social-and-emotional-learning-grades-k-to-2/u02-1/family.md ,no
 feelings class sheet,9,9 10 11 12 13 14 15 16 17 18 19 20,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-1/record.md ,no
 Parts taught,9,9 10 11 12 13 14 15 16 17 18 19 20,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-1/log.md Record parts separately from child work.,no
-Calm strip,18,18 19 20,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-3/watch.md Use roster order and the class sheet scale. Keep privately through day 22 only.,no
+Calm strip,18,18 19 20 21 22,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-3/watch.md Use roster order and the class sheet scale. Keep privately through day 22 only.,no
 Step marks,19,19 20,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-3/marks.md Use the class sheet scale. Keep first marks separate. Discard on day 20.,no
 Nico and the Paper Kite,9,9 10,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/nico.md Cut down the middle. Read one pair at a time. Our class hangs the kite in the window and Nico grins. A puppet takes the decorating paper. Nico pulls both brows together. A gust rattles the window and Nico opens both eyes wide. The kite must come down and Nico looks down too.,no
 Feelings faces,9,9 10 20,unit 2 folder,student,"courses/social-and-emotional-learning-grades-k-to-2/u02-1/faces.md Read happy, sad, mad, scared. Cut a second copy for matching. Save the chart.",no
@@ -75,8 +75,13 @@ center mats,15,15 16 17 18 20,table tray,student,Two on day 18.,no
 picture books,15,15 16,table tray,student,One familiar book.,no
 paper trays,9,9 10 11 12 13 14 15 16 17 18 19 20,table tray,group,Collect slips privately. Use extras for center supplies.,no
 enclosed sand timers,16,16 17 18,table tray,group,Use intact timers or an adult end cue.,no
-privacy covers,15,15 18 19 20,table tray,student,Fold scrap paper. Open toward adult.,no
-drawing crayons,11,11 14 15 16 18 19 20,table tray,student,Stow before moving.,no
-scrap sheets,9,9 10 11 12 13 14 15 16 17 18 19 20,table tray,student,Sketch missing art with the same clues.,no
+privacy covers,15,15 18 19 20 21 22,table tray,student,Fold scrap paper. Open toward adult.,no
+drawing crayons,11,11 14 15 16 18 19 20 21 22,table tray,student,Stow before moving.,no
+scrap sheets,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22,table tray,student,Sketch missing art with the same clues.,no
 Mina review,9,9,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/model.md Optional review. Give full directions.,no
 turn review,9,9,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Optional review. Give full directions.,no
+mid-year sheet,21,21 22,check folder,room,Private roster grid and session log. Discard with Calm strip after day 22.,no
+owl circle page,21,21 22,check folder,student,One pictured page in d021.md. Return privately on day 22.,no
+another turn page,22,22,check folder,student,Cover the three pictures in d022.md. Reveal just the selected one at the exit.,no
+owl circle key,21,21,check folder,room,Generated teacher copy d021-key.html. Keep out of sight.,no
+another turn key,22,22,check folder,room,Generated teacher copy d022-key.html. Keep out of sight.,no

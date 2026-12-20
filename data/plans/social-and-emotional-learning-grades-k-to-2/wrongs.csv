@@ -108,3 +108,15 @@ s02-P17-1,Changes jobs with a gap.,,,K,"Look for a whole sun, regardless of pace
 s02-P17-2,Points to the cleanup tray instead.,,,x,The next space is beside the last piece placed.
 s02-P18-1,Shows the balloon before stopping.,,,B,An easy breath after a pause also works. Offer gestures first.
 s02-P18-2,Points under a full tray.,,,x,Accept any clear place large enough to begin.
+sC-E211,Calls “Hoo!” during the gap before the pass.,,,C,The voice stopped but the spoon has not arrived.
+sC-E211,Waits for the spoon but says “I skipped listening.”,,,L,Check attention separately from the pass.
+sC-E212,Office staff,,,M,Confuses used-up clay with lost property.
+sC-E212,Nurse,,,E,No one needs help with a hurt.
+sC-E213,“I’m fishing now.”,,,A,Announces entry.
+sC-E213,“Can I keep the rod?”,,,I,Asks only for equipment.
+sC-X22a,Rows before the handoff.,,,C,Starts on the voice alone.
+sC-X22a,"After the pass, mimes swimming instead.",,,L,Misses the changed message.
+sC-X22b,Teacher,,,F,Treats found property like class supplies.
+sC-X22b,Nurse,,,E,A found scarf is not a hurt.
+sC-X22c,“I’m in charge of the pins.”,,,A,Takes a role without asking.
+sC-X22c,“Can I have that ball to keep?”,,,I,Seeks the object alone.

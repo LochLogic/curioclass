@@ -21,3 +21,4 @@ from_day,to_day,what,where,minutes,error,note
 18,20,s02-X18,return,1,,Use live sign ticks. Retry in Work with the leaf tray. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
 18,20,s02-E1,return,1,,Give watched cues only after all groups finish. Use fan repair. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
 19,20,s02-E1b; s02-E2a; s02-E2b; s02-E3a; s02-E3b; s02-E5a; s02-E5b; s02-E4; s02-E6; s02-E7; s02-E8; s02-E9,return,2,,"Return remaining watched cues and page. Match to fan, ticket, leaf or music. All returns share five minutes in Groups response then one minute for revisions. Return privately to all. Scan simultaneous retries. Leave unheard steps blank."
+21,22,sC-E211; sC-E212; sC-E213,return,3,,Privately return the helper page and spoken step cues. Dot the revision and replay both turns in pairs. Keep the original marks for grouping.
