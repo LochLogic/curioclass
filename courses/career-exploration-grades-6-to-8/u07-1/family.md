@@ -11,7 +11,7 @@ credit: ours
 
 ## English
 
-You can take a job card home. What might change how this worker does the job? Invent an answer or discuss a public profile with a trusted adult. Sharing is optional. Keep your plan and family details private.
+We explore courses and first jobs, and you may take a job card home and keep your plan private. You decide what to share: ask a family member or trusted adult "What changed how you do your work?" or answer for an invented worker or from a public profile. Family details stay private.
 
 Before our paper study, families may request these swaps within the same field.
 
@@ -23,7 +23,7 @@ The skills stay the same. If you are 18 or older, you receive this note and deci
 
 ## Spanish
 
-Puedes llevar una ficha de trabajo a casa. ¿Qué podría cambiar la forma de trabajar de esa persona? Inventa una respuesta o comenta un perfil público con un adulto de confianza. Compartir es opcional. Guarda en privado tu plan y los datos familiares.
+Exploramos cursos y primeros empleos. Puedes llevar una ficha a casa, guardar tu plan en privado y decidir si quieres preguntarle a un familiar o adulto de confianza «¿Qué cambió tu manera de trabajar?» o compartir una respuesta sobre una persona inventada o de un perfil público. Los datos familiares se mantienen en privado.
 
 Antes del estudio en papel, las familias pueden pedir estos cambios dentro del mismo sector.
 

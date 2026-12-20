@@ -9,4 +9,4 @@ credit: US Bureau of Labor Statistics, public domain
 
 # National outlook
 
-US Bureau of Labor Statistics, employment projections released in 2025. Projected US employment growth from 2024 to 2034 was 3.1%. Check these figures this school year.
+US Bureau of Labor Statistics, employment projections released in 2025. Projected US employment growth from 2024 to 2034 was 3.1%. Built for the 2026 to 2027 school year. Check these figures this school year.

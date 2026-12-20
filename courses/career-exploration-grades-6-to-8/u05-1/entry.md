@@ -11,7 +11,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 Invented for practice, Curio Class, 2026. Real data credited separately.
 
-US Bureau of Labor Statistics, Occupational Outlook Handbook, 2026. Public domain.
+US Bureau of Labor Statistics, Occupational Outlook Handbook. Public domain. Prepared for school year 2026 to 2027. Check these entry routes this school year.
 
 | Job | Typical entry |
 |---|---|

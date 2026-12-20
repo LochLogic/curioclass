@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 # Healthcare & Human Services
 
-US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Check these figures this school year. Typical routes can vary.
+US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Built for the 2026 to 2027 school year. Check these figures this school year. Typical routes can vary.
 
 Behavioral & Mental Health • Biotechnology Research & Development (study living systems) • Community & Social Services (connect people to help) • Health Data & Administration (office systems) • Personal Care Services (personal assistance) • Physical Health (care)
 

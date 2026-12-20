@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 # Public Service & Safety
 
-US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Add the separate third card. The ranger wage covers the broader conservation scientist series. Check these figures this school year. Typical routes can vary.
+US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Add the separate third card. The ranger wage covers the broader conservation scientist series. Built for the 2026 to 2027 school year. Check these figures this school year. Typical routes can vary.
 
 Emergency Response • Judicial Systems • Local, State & Federal Services (government work) • Military & National Security • Public Safety
 

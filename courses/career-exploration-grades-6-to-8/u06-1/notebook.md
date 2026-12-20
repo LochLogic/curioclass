@@ -19,7 +19,7 @@ Question about access ___
 
 How might an assumption hide an option for another worker? ___
 
-US Bureau of Labor Statistics, table 37. US full-time wage and salary workers age 16 and up. Median usual weekly earnings, 2025, eleven months without October. Check these figures this school year.
+US Bureau of Labor Statistics, table 37. US full-time wage and salary workers age 16 and up. Median usual weekly earnings, 2025, eleven months without October. Built for the 2026 to 2027 school year. Check these figures this school year.
 
 | Group | Weekly median |
 |---|---|

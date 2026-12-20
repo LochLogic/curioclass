@@ -11,7 +11,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 Invented for practice, Curio Class, 2026. Real data credited separately.
 
-US national median annual wage, May 2025, US Bureau of Labor Statistics. Federal handbook, public domain. Check these figures this school year. Median pay is the middle wage in order, averaging the middle pair if needed. Annual means per year. Entry routes are typical. Scenes and shifts are examples.
+US national median annual wage, May 2025, US Bureau of Labor Statistics. Federal handbook, public domain. Check these figures this school year. Prepared for school year 2026 to 2027. Median pay is the middle wage in order, averaging the middle pair if needed. Annual means per year. Entry routes are typical. Scenes and shifts are examples.
 
 | Occupation | Pay | Usual entry | Invented scene |
 |---|---|---|---|

@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 # Education
 
-US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Check these figures this school year. Typical routes can vary. Annual means per year. Median pay is the middle in order, averaging the middle pair when needed.
+US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Built for the 2026 to 2027 school year. Check these figures this school year. Typical routes can vary. Annual means per year. Median pay is the middle in order, averaging the middle pair when needed.
 
 Early Childhood Development (early learning) • Education Administration & Leadership (running schools) • Learner Support & Community Engagement (helping learners and communities) • Teaching, Training & Facilitation (leading learning)
 

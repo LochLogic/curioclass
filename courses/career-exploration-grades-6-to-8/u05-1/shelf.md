@@ -11,23 +11,23 @@ credit: ours
 
 Invented for practice, Curio Class, 2026. Real data credited separately.
 
-Library request. Fit the shelf strip. Include the word Stories and a book symbol. Deliver before opening on Monday.
+Library request. Fit the shelf strip. Include the word Stories and a book symbol. Deliver before opening on Monday. The library opens Monday morning.
 
 Trace the strip on spare paper. Match left edges. The upright line at the right marks the limit.
 
-    |                  |
-    |------------------|
+<pre>|                  |
+|------------------|
 
-    |                  |
-    | Stories        _ |_
-    |               / V  /
-    |              /_/|_/
+|                  |
+| Stories        _ |_
+|               / V  /
+|              /_/|_/
 
-    |  __ __           |
-    | /__V__/          |
-    | |____            |
-    |      | tories    |
-    | _____|           |
+|  __ __           |
+| /__V__/          |
+| |____            |
+|      | tories    |
+| _____|           |</pre>
 
 In the second sketch the open book forms the top of the S.
 

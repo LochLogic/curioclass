@@ -28,3 +28,7 @@ Calculations. $4. A lower price alone leaves units unchanged.
 Access. The scale is reachable while seated.
 
 Adaptation. Ask the coach to demonstrate finding an entry.
+
+## Retry keys by letter (teacher only; not for the card)
+
+A. US, not this county. H. "Could rise about 6%." J. Fewer orders could slow hiring; hires did not cause the drop. M. Add a backup route or check local openings; local data differ. R. The dated line. E. 28 days is too short; 34 fits. F. March $20, April $30; April. G. 600 cents, $6. P. Price changed; use stayed 160; $17.60 then $12.80. B. Any of hours, training, travel. C. On-site training; no college. D. No; screen work indoors. I. Paint the dock. K. No; the packer must be at the depot. Q. Animal Systems. L. Any duty tied to the machine, such as setup or checking output. N. A specific action with a named helper. O. Energy.

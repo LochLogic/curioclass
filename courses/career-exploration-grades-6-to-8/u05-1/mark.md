@@ -11,8 +11,8 @@ credit: ours
 
 Invented for practice, Curio Class, 2026. Real data credited separately.
 
-Framing result. My check ______
+Item 1, framing result. My answer ______ Met or missed ______
 
-Industry gap. My check ______
+Item 3, industry gap. My answer ______ Met or missed ______
 
 Private request for help ______

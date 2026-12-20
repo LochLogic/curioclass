@@ -11,7 +11,7 @@ credit: ours
 
 Invented for practice, Curio Class, 2026. Real data credited separately.
 
-Use the earlier Agriculture job card. Trace a job across to its pay. Box the place and year above it.
+Use the earlier Agriculture job card. Find one job in the Job row. Follow its column down to Median pay. In that same column, box the place and year in the Place and date row.
 
 ## Fresh try
 

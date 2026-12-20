@@ -15,12 +15,12 @@ Practice shop. Income $240. Materials $60.
 
 Mark the whole and shade the materials share.
 
-    |_______|_______|_______|_______|
+<pre>|_______|_______|_______|_______|</pre>
 
 Share ______ %
 
 Try again with $15 out of $75.
 
-    |______|______|______|______|______|
+<pre>|______|______|______|______|______|</pre>
 
 Share ______ %

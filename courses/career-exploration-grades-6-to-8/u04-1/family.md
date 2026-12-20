@@ -11,16 +11,12 @@ credit: ours
 
 ## English
 
-We’ll explore farm and energy work. A clean energy card can replace the mining card. Both explore the same field.
-
-Try this story together. A worker once wrote labels by hand. Now a printer makes them. What could the worker learn next? A trusted adult can imagine an answer too. Sharing is optional. Keep private plans at school.
+We'll explore farm and energy work, with a clean energy card available instead of a mining card. Your student may bring home a job card or plan page and ask a family member or trusted adult, "What task at work has changed, and how did you learn the new way?" They can also answer for an invented worker or from a public profile or interview and decide whether to share.
 
 Students 18 or older receive this note directly and choose for themselves. School rules apply.
 
 ## Spanish
 
-Exploraremos el trabajo agrícola y energético. Se puede elegir una ficha sobre energía limpia en lugar de la ficha sobre minería. Ambas exploran el mismo campo.
-
-Imaginen que alguien antes escribía etiquetas a mano. Ahora las hace una impresora. ¿Qué podría aprender esa persona? Un adulto de confianza también puede imaginar una respuesta. Compartir es opcional. Los planes privados se quedan en la escuela.
+Exploraremos el trabajo agrícola y energético, con la opción de elegir una ficha sobre energía limpia en lugar de una sobre minería. Su estudiante puede llevar a casa una ficha de trabajo o una página del plan y preguntarle a un familiar o a otra persona adulta de confianza: «¿Qué tarea ha cambiado en tu trabajo y cómo aprendiste a hacerla de la nueva manera?» También puede responder por una persona trabajadora ficticia o a partir de un perfil o una entrevista pública y decidir si comparte su respuesta.
 
 Los estudiantes de 18 años o más reciben esta nota directamente y deciden por sí mismos. Se aplican las normas escolares.

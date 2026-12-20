@@ -11,12 +11,8 @@ credit: ours
 
 ## English
 
-Take a copy of a job card home. How might this worker learn a new task? You can ask a trusted adult about the worker or imagine the answer. Sharing is optional. Keep family work private.
-
-We study teaching, care, food and public service. Before we start, families may request another card in the same cluster for sensitive topics. Students 18 or older receive this note and choose for themselves. School rules apply. We practice the same skills.
+Take home a job card about teaching, care, food or public service. Ask a family member or trusted adult “How do you learn a new task at work?” You may answer for an invented worker or public profile. Sharing is your choice. Families receive this note before the activity and can swap a sensitive card for one in the same cluster. Students 18 and older receive the note and choose for themselves. The same skills apply under school rules. Keep family work details private.
 
 ## Spanish
 
-Lleva a casa una copia de una ficha de trabajo. ¿Cómo podría aprender una tarea nueva esa persona? Puedes preguntarle a un adulto de confianza sobre el personaje o imaginar la respuesta. Tú decides si compartes. Mantén en privado los datos laborales de tu familia.
-
-Estudiamos la enseñanza, los cuidados, la alimentación y el servicio público. Antes de empezar, las familias pueden pedir otra ficha del mismo sector para temas delicados. A partir de los 18 años, cada estudiante recibe esta nota y decide por su cuenta. Se aplican las reglas escolares. Practicamos las mismas habilidades.
+Lleva a casa una ficha sobre enseñanza, cuidados, alimentación o servicio público. Pregúntale a un familiar o a otra persona adulta de confianza «¿Cómo aprendes una tarea nueva en el trabajo?». Puedes responder por un personaje inventado o a partir de un perfil público. Tú decides si compartes. Las familias reciben esta nota antes de la actividad y pueden cambiar una ficha delicada por otra del mismo sector. Desde los 18 años, cada estudiante recibe la nota y elige por su cuenta. Se aplican las reglas escolares y se practican las mismas habilidades. Mantén en privado los datos laborales de tu familia.

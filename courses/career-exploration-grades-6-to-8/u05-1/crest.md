@@ -11,14 +11,14 @@ credit: ours
 
 Invented for practice, Curio Class, 2026. Real data credited separately.
 
-    +-----------------------+
-    |      ___________      |
-    |     |     *     |     |
-    |     |    / \    |     |
-    |     |   /___\   |     |
-    |      \         /      |
-    |       \_______/       |
-    |         3 PM          |
-    +-----------------------+
+<pre>+-----------------------+
+|      ___________      |
+|     |     *     |     |
+|     |    / \    |     |
+|     |   /___\   |     |
+|      \         /      |
+|       \_______/       |
+|         3 PM          |
++-----------------------+</pre>
 
 A large school crest sits above a small meeting time, 3 PM.

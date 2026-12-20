@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 # Education data sheet
 
-US Bureau of Labor Statistics, Occupational Outlook Handbook, 2026. Check figures this school year.
+US Bureau of Labor Statistics, Occupational Outlook Handbook, 2026. Prepared for school year 2026 to 2027. Check figures this school year.
 
 US median pay per year, May 2025. Change means projected US job growth or decline from 2025 to 2035. A minus sign means fewer jobs. Typical entry routes can vary.
 

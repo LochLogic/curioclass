@@ -21,7 +21,7 @@ Use the assigned row. Keep later rows covered. Compare first. Then cover it and 
 | 73 | Filing invoices or helping someone walk? | Which is office work, billing or walking support? |
 | 74 | Tutor or demonstrates sums? | A baker tests dough. Mark the action. |
 | 75 | A runner reports to the desk lead. | A sorter reports to Pat. Draw the handoff. |
-| 76 | Few on a roster or barred by a rule? | One new member plays flute. Can others try? |
+| 76 | Few on a roster or barred by a rule? | One new member plays flute. Does the roster show others cannot try? |
 | 77 | Tour or bed? | Which service gives a place to sleep, an inn or a tour? |
 | 78 | A grant opens after practice. | Move the grant past a deadline. Did practice move? |
 | 79 | Below 8 or at most 8? | Circle values below 8 on the line. |

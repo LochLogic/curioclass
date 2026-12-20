@@ -13,7 +13,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 Readiness repair. Accountants and auditors $83,680. Bookkeeping clerks $50,670. Both US median annual wages, May 2025.
 
-Compare and retry in order. Manager. No degree stated. Circle the unit beside each value. Billing. Tests dough. Sorter to Pat. Yes. Inn. Practice stays fixed. Only 7. Starts without prompting. $20 remains so $15 fits. Prepare a sample before joining.
+Compare and retry in order. Manager. No degree stated. Circle the unit beside each value. Billing. Tests dough. Sorter to Pat. No, a roster shows who joined, not who may try. Inn. Practice stays fixed. Only 7. Starts without prompting. $20 remains so $15 fits. Prepare a sample before joining.
 
 Town duty slip. First two, then the hearing notice.
 

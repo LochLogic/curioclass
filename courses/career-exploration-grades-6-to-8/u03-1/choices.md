@@ -17,7 +17,7 @@ Taking A costs ___ Taking B costs ___ Source and year ___
 
 ## Design choices
 
-Match each proposal to a result. Use each result once.
+Cut the four proposals apart. Take one at a time, match it to a result, then cover it. Use each result once.
 
 Lettering workshop ___ Shadow a printer ___ Poster team ___ Layout course ___
 
