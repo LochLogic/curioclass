@@ -228,3 +228,26 @@ s04-X28a5,Collect data to count out a magic power.,,,J,Confirm the picture meani
 s04-X28a6,Leave the puzzle menu open with Resume available.,,,H,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
 s04-X28a7,Two squares right without changing direction.,,,F,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
 s04-X28a8,Circles the last step.,,,G,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s05-X29,Only a player on an empty stage.,,,B,Check access first. Count only this component and record each error once.
+s05-X29b,The sound-only player opens the curtain.,,,C,Check access first. Count only this component and record each error once.
+s05-X29b,The helper’s player has buttons.,,,H,Check access first. Count only this component and record each error once.
+s05-X30,Phone first.,,,D,Check access first. Count only this component and record each error once.
+s05-X30b,She looks at a map.,,,F,Check access first. Count only this component and record each error once.
+s05-X30c,Phones are worse.,,,I,Check access first. Count only this component and record each error once.
+s05-E1a,scale,,,A,Check access first. Count only this component and record each error once.
+s05-X32,player,,,A,Check access first. Count only this component and record each error once.
+s05-E1b,timer,,,A,Check access first. Count only this component and record each error once.
+s05-X32b,camera,,,A,Check access first. Count only this component and record each error once.
+s05-E1c,thermometer,,,A,Check access first. Count only this component and record each error once.
+s05-X32c,scale,,,A,Check access first. Count only this component and record each error once.
+s05-E2,A scale.,,,B,Check access first. Count only this component and record each error once.
+s05-E2,The teacher weighs the leaf with the camera.,,,C,Check access first. Count only this component and record each error once.
+s05-X32d,A player.,,,B,Check access first. Count only this component and record each error once.
+s05-X32d,The pupil weighs things with the player.,,,C,Check access first. Count only this component and record each error once.
+s05-E3a,Ring first.,,,D,Check access first. Count only this component and record each error once.
+s05-E3b,The camera is blue.,,,E,Check access first. Count only this component and record each error once.
+s05-E3b,Aim at the flower.,,,F,Check access first. Count only this component and record each error once.
+s05-E3b,Wait for the shop print.,,,G,Check access first. Count only this component and record each error once.
+s05-E3b,Look at the film before processing.,,,G,Check access first. Count only this component and record each error once.
+s05-X32e,Phone first.,,,D,Check access first. Count only this component and record each error once.
+s05-X32f,Look for the bridge on both.,,,F,Check access first. Count only this component and record each error once.

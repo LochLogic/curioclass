@@ -90,3 +90,12 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s04-P23-7,own,0,B,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
 23,24,s04-P23-8,own,0,B,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
 28,29,s04-X28 s04-X28a1 s04-X28a2 s04-X28a3 s04-X28a4 s04-X28a5 s04-X28a6 s04-X28a7 s04-X28a8 s04-X28a9,own,1,,Return the exit ticket and retry cards privately with a picture cue during On your own. Check the cue while tracing the first user and device.
+29,30,s05-X29,own,5,B,"Return all linked work privately together. Replay tower, then revise."
+29,30,s05-X29b,own,0,C,"Return all linked work privately together. Replay tower, then revise."
+31,32,s05-E1a,revision,5,A,Return all linked work privately together. Inspect picture cues and revise before targeted repair.
+31,32,s05-E1b,revision,0,A,Return all linked work privately together. Inspect picture cues and revise before targeted repair.
+31,32,s05-E1c,revision,0,A,Return all linked work privately together. Inspect picture cues and revise before targeted repair.
+31,32,s05-E2,revision,0,B,Return all linked work privately together. Inspect picture cues and revise before targeted repair.
+31,32,s05-E3a,revision,0,D,Return all linked work privately together. Inspect picture cues and revise before targeted repair.
+31,32,s05-E3b,revision,0,E,Return all linked work privately together. Inspect picture cues and revise before targeted repair.
+30,32,s05-X30 s05-X30b s05-X30c,revision,0,,Give feedback on day 30 in the final five minutes of Exit ticket. Return the saved strip with the day 31 folder on day 32. Keep covered until retries end. No further repair time.
