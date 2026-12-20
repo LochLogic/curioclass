@@ -1324,3 +1324,60 @@ s05-P83-j,5,5.2,83,practice,1,2.NBT.A.2,by-10,Return,key,Where do two tens jumps
 s05-P83-i,5,5.2,83,practice,2,2.NBT.A.2,count,Return,key,What comes after 599?,600,599+1,600,,,,,,,m2-count-skip-1000
 s05-P83-why,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Practice,teacher,How do the brackets prove the comparison?,Both start at zero and 724 reaches farther right.,724>681,True,spoken,,Listen for a shared start and different endpoints.,Both start at zero and 724 reaches farther right.|681 is greater because eight tens beat two.,,,m2-compare-three-digit
 s05-P83-near,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Partners,teacher,Which point is closer to zero?,681 because the shorter length ends there.,681<724,True,spoken,,Listen for a shorter distance from the same zero.,681 because the shorter length ends there.|724 because it has fewer tens.,,,m2-compare-three-digit
+s05-W84a,5,5.3,84,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What total does 33 + 26 give?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W84b,5,5.3,84,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What remains after 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P84-e,5,5.3,84,practice,1,2.NBT.A.4,compare-by-place,Return,key,Which amount is greater?,624,624>587,True,,,,,,,m2-compare-three-digit
+s05-P84-m,5,5.3,84,practice,1,2.MD.B.6,points-from-zero,Return,key,How many ten-spaces separate 110 and 140?,3 spaces of ten units each.,(140-110)/10,3,,,,,,,m2-number-line
+s05-P84-pair,5,5.3,84,practice,1,2.NBT.A.4,compare-by-place,Practice,key,Which number has more hundreds?,741,741>685,True,,,,,,,m2-compare-three-digit
+s05-P84-up,5,5.3,84,practice,1,2.NBT.B.8,add-10,Model,key,What is 593 + 10?,603,593+10,603,,,,,,,m2-mental-ten-hundred
+s05-P84-down,5,5.3,84,practice,1,2.NBT.B.8,subtract-10,Model,key,What is 593 − 10?,583,593-10,583,,,,,,,m2-mental-ten-hundred
+s05-P84-back,5,5.3,84,practice,1,2.NBT.B.8,subtract-10,Model,key,What is 603 − 10?,593,603-10,593,,,,,,,m2-mental-ten-hundred
+s05-P84-more,5,5.3,84,practice,1,2.NBT.B.8,add-100,Model,key,What is 365 + 100?,465,365+100,465,,,,,,,m2-mental-ten-hundred
+s05-P84-less,5,5.3,84,practice,1,2.NBT.B.8,subtract-100,Model,key,What is 365 − 100?,265,365-100,265,,,,,,,m2-mental-ten-hundred
+s05-P84-why,5,5.3,84,practice,1,2.NBT.B.8,add-10,Practice,teacher,What changed at the crossing?,"Ten tens became a hundred. Three ones stayed, giving 603.",593+10,603,spoken,,Listen for a full set of ten tens traded for a hundred.,"Ten tens became a hundred. Three ones stayed, giving 603.|Only the tens changed.",,,m2-mental-ten-hundred
+s05-W85a,5,5.3,85,practice,1,2.OA.B.2,mental-add,Warm-up,key,What total does 17 + 3 give?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W85b,5,5.3,85,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What remains after 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P85-g,5,5.3,85,practice,1,2.NBT.B.8,add-10,Return,key,What is one more ten?,604,594+10,604,,,,,,,m2-mental-ten-hundred
+s05-P85-e,5,5.3,85,practice,1,2.NBT.A.4,compare-by-place,Return,key,"Which is greater, 673 or 728?",728,728>673,True,,,,,,,m2-compare-three-digit
+s05-P85-685,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 685 and 741?,<,685<741,True,,,,,,,m2-compare-three-digit
+s05-P85-854,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 854 and 845?,>,854>845,True,,,,,,,m2-compare-three-digit
+s05-P85-853,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 853 and 851?,>,853>851,True,,,,,,,m2-compare-three-digit
+s05-P85-855,5,5.3,85,practice,1,2.NBT.A.4,comparison-signs,Compare,key,Which sign fits 855 and 855?,=,855==855,True,,,,,,,m2-compare-three-digit
+s05-P85-why,5,5.3,85,practice,1,2.NBT.A.4,compare-by-place,Compare,teacher,"For 685 and 741, which place settles it?",Hundreds. Seven hundreds beat six.,685<741,True,spoken,,Listen for the larger hundreds count.,"Hundreds. Seven hundreds beat six.|Tens, so 685 is greater.",,,m2-compare-three-digit
+s05-P85-name854,5,5.3,85,practice,1,2.NBT.A.3,expanded-form,Practice,key,Which sum matches 854?,854 = 800 + 50 + 4,800+50+4,854,,,,,,,m2-three-digit-place-value
+s05-P85-name845,5,5.3,85,practice,1,2.NBT.A.3,expanded-form,Practice,key,Which sum matches 845?,845 = 800 + 40 + 5,800+40+5,845,,,,,,,m2-three-digit-place-value
+s05-P85-392-add-10,5,5.3,85,practice,1,2.NBT.B.8,add-10,Practice,key,What is 392 plus 10?,402,392+10,402,,,,,,,m2-mental-ten-hundred
+s05-P85-392-subtract-10,5,5.3,85,practice,1,2.NBT.B.8,subtract-10,Practice,key,What is 392 minus 10?,382,392-10,382,,,,,,,m2-mental-ten-hundred
+s05-P85-392-add-100,5,5.3,85,practice,1,2.NBT.B.8,add-100,Practice,key,What is 392 plus 100?,492,392+100,492,,,,,,,m2-mental-ten-hundred
+s05-P85-392-subtract-100,5,5.3,85,practice,1,2.NBT.B.8,subtract-100,Practice,key,What is 392 minus 100?,292,392-100,292,,,,,,,m2-mental-ten-hundred
+s05-P85-409-add-10,5,5.3,85,practice,1,2.NBT.B.8,add-10,Practice,key,What is 409 plus 10?,419,409+10,419,,,,,,,m2-mental-ten-hundred
+s05-P85-409-subtract-10,5,5.3,85,practice,1,2.NBT.B.8,subtract-10,Practice,key,What is 409 minus 10?,399,409-10,399,,,,,,,m2-mental-ten-hundred
+s05-P85-409-add-100,5,5.3,85,practice,1,2.NBT.B.8,add-100,Practice,key,What is 409 plus 100?,509,409+100,509,,,,,,,m2-mental-ten-hundred
+s05-P85-409-subtract-100,5,5.3,85,practice,1,2.NBT.B.8,subtract-100,Practice,key,What is 409 minus 100?,309,409-100,309,,,,,,,m2-mental-ten-hundred
+s05-W86a,5,5.3,86,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,How much do 33 + 26 make together?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W86b,5,5.3,86,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What difference does 74 − 43 give?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P86-f,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice and Return,key,Which sign belongs here?,<,569<590,True,,,,,,,m2-compare-three-digit
+s05-P86-e,5,5.3,86,practice,1,2.NBT.A.4,compare-by-place,Practice and Return,key,"Which is greater, 598 or 612?",612,612>598,True,,,,,,,m2-compare-three-digit
+s05-P86-first,5,5.3,86,practice,1,2.NBT.A.4,compare-by-place,Practice with fixed order,key,Which card goes first?,657,657<675,True,,,,,,,m2-compare-three-digit
+s05-P86-657-675,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with fixed order,key,Which sign connects 657 to 675?,<,657<675,True,,,,,,,m2-compare-three-digit
+s05-P86-675-765,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with fixed order,key,Which sign connects 675 to 765?,<,675<765,True,,,,,,,m2-compare-three-digit
+s05-P86-765-675,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with reverse order,key,Which sign connects 765 to 675?,>,765>675,True,,,,,,,m2-compare-three-digit
+s05-P86-675-657,5,5.3,86,practice,1,2.NBT.A.4,comparison-signs,Practice with reverse order,key,Which sign connects 675 to 657?,>,675>657,True,,,,,,,m2-compare-three-digit
+s05-W87a,5,5.3,87,practice,1,2.OA.B.2,mental-add,Warm-up,key,How much do 17 + 3 make together?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W87b,5,5.3,87,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What difference does 20 − 7 give?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P87-add,5,5.3,87,practice,1,2.NBT.B.5,add-within-100,Practice with calculation maintenance,key,What sum do you get for 38 + 17?,55,38+17,55,,,,,,,m2-fluency-within-100
+s05-P87-sub,5,5.3,87,practice,1,2.NBT.B.5,subtract-within-100,Practice with calculation maintenance,key,What difference do you get for 85 − 38?,47,85-38,47,,,,,,,m2-fluency-within-100
+s05-P87-g,5,5.3,87,practice,1,2.NBT.B.8,subtract-10,Practice and Return,key,What is ten less than 801?,791,801-10,791,,,,,,,m2-mental-ten-hundred
+s05-P87-f,5,5.3,87,practice,1,2.NBT.A.4,comparison-signs,Practice and Return,key,Which sign connects 543 to 588?,<,543<588,True,,,,,,,m2-compare-three-digit
+s05-P87-657,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice and Return,teacher,Which place decides between 657 and 675?,Tens.,657<675,True,spoken,,Listen for named units and the tie above them if any.,Tens.|Ones.,,,m2-compare-three-digit
+s05-P87-675,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice and Return,teacher,Which place decides between 675 and 765?,Hundreds.,675<765,True,spoken,,Listen for named units and the tie above them if any.,Hundreds.|Tens.,,,m2-compare-three-digit
+s05-P87-317,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice,teacher,Which place decides between 317 and 326?,Tens.,317<326,True,spoken,,Listen for named units and the tie above them if any.,Tens.|Ones.,,,m2-compare-three-digit
+s05-P87-326,5,5.3,87,practice,1,2.NBT.A.4,compare-by-place,Practice,teacher,Which place decides between 326 and 401?,Hundreds.,326<401,True,spoken,,Listen for named units and the tie above them if any.,Hundreds.|Tens.,,,m2-compare-three-digit
+s05-W88a,5,5.3,88,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Which number equals 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W88b,5,5.3,88,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,Which number equals 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P88-e,5,5.3,88,practice,1,2.NBT.A.4,compare-by-place,Collection,key,"Which is greater, 479 or 538?",538,538>479,True,,,,,,,m2-compare-three-digit
+s05-P88-f,5,5.3,88,practice,1,2.NBT.A.4,comparison-signs,Collection,key,Which sign connects 347 to 374?,<,347<374,True,,,,,,,m2-compare-three-digit
+s05-P88-pile,5,5.3,88,practice,1,2.NBT.A.2,count,Collection,key,How many scraps are in Mika’s pile?,152,100+5*10+2,152,,,,,,,m2-count-skip-1000
+s05-P88-why,5,5.3,88,practice,1,2.NBT.A.2,count,Synthesis,teacher,How can you check your count?,Match each mark to one group. Count loose scraps once to reach 152.,100+50+2,152,spoken,,Accept recounting by another grouping or matching marks to groups and leftovers.,Match each mark to one group. Count loose scraps once to reach 152.|Count each strip as one scrap.,,,m2-count-skip-1000
+s05-W89a,5,5.3,89,practice,1,2.OA.B.2,mental-add,Warm-up,key,Which number equals 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W89b,5,5.3,89,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,Which number equals 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20

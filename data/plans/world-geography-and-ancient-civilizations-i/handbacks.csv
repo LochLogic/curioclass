@@ -1,0 +1,30 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,own,2,A,Gate location versus hours and modern supplies.
+1,2,s01-X1b,own,3,I,Gate location versus hours and modern supplies.
+2,3,s01-X2,own,5,A,Landing location versus rules.
+3,4,s01-X3,own,5,B,Join the cargo note to its path.
+4,5,s01-X4,warm-up,5,J,Use one flexible band over ten strips.
+5,6,s01-X5a,own,2,D,Restore annual ticks on one run.
+5,6,s01-X5b,own,3,E,Restore annual ticks on one run.
+6,7,s01-X6a,own,2,C,Compare a single span with a triple span.
+6,7,s01-X6b,own,3,C,Compare a single span with a triple span.
+7,8,s01-X7a,warm-up,2,F,Move the water edge on one profile.
+7,8,s01-X7b,warm-up,3,F,Move the water edge on one profile.
+8,10,s01-X8a,feedback,1,G,Private cue during feedback. Repair alongside the priority claim or climate task.
+8,10,s01-X8b,feedback,1,H,Private cue during feedback. Repair alongside the priority claim or climate task.
+10,11,s01-X10,own,5,C,Return folder with exit and fresh try cues. Use the existing timeline group for misses.
+9,10,s01-E1a,repair,2,A,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E1b,repair,2,I,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E2a,repair,2,B,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E2b,repair,2,G,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E3a,repair,1,A,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E3b,repair,1,G,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4a,practice,2,C,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4b,practice,1,D,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4c,practice,1,J,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4d,practice,1,K,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E4e,practice,1,E,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5a,practice,1,C,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5b,practice,1,F,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5c,practice,1,H,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
+9,10,s01-E5d,practice,1,G,Return all papers privately at opening. In this block use one priority task per student. Minutes include parallel written corrections.
