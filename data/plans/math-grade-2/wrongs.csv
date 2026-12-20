@@ -1045,3 +1045,60 @@ s05-P83-j,264 and 265,,,J,Uses ones.
 s05-P83-i,5100,5100,5100,I,Fails to rename the completed hundred.
 s05-P83-why,681 is greater because eight tens beat two.,,,E,Compares tens first.
 s05-P83-near,724 because it has fewer tens.,,,E,Ignores unequal hundreds.
+s05-W84a,58,58,58,x,One short. Check the steps.
+s05-W84b,32,32,32,x,One too many. Check the removal.
+s05-P84-e,587,587,587,E,Uses tens before unequal hundreds.
+s05-P84-m,4,4,4,M,Counts both endpoints.
+s05-P84-pair,685,685,685,E,Starts with tens.
+s05-P84-up,503,503,503,G,Cycles the tens without exchanging.
+s05-P84-down,592,592,592,x,Removes a single one.
+s05-P84-back,693,693,693,G,Keeps the opened hundred.
+s05-P84-more,366,366,366,H,Adds one single.
+s05-P84-less,364,364,364,H,Removes one single.
+s05-P84-why,Only the tens changed.,,,G,Drops the new hundred.
+s05-W85a,19,19,19,x,One short. Check the steps.
+s05-W85b,14,14,14,x,One too many. Check the removal.
+s05-P85-g,504,504,504,G,Loses the new hundred.
+s05-P85-e,673,673,673,E,Compares seven tens with two before comparing hundreds.
+s05-P85-685,>,,,F,Reverses the sign despite naming the larger amount.
+s05-P85-854,<,,,F,Reverses the sign despite naming the larger amount.
+s05-P85-853,<,,,F,Reverses the sign despite naming the larger amount.
+s05-P85-855,>,,,x,Ignores matching units.
+s05-P85-why,"Tens, so 685 is greater.",,,E,Starts with tens.
+s05-P85-name854,8 + 5 + 4,,,D,Uses face values.
+s05-P85-name845,8 + 4 + 5,,,D,Uses face values.
+s05-P85-392-add-10,302,302,302,G,Drops the new hundred.
+s05-P85-392-subtract-10,391,391,391,x,Moves a single in place of a ten.
+s05-P85-392-add-100,393,393,393,H,Moves one single.
+s05-P85-392-subtract-100,391,391,391,H,Moves one single.
+s05-P85-409-add-10,410,410,410,x,Moves a single in place of a ten.
+s05-P85-409-subtract-10,499,499,499,G,Keeps the hundred that opened.
+s05-P85-409-add-100,410,410,410,H,Moves one single.
+s05-P85-409-subtract-100,408,408,408,H,Moves one single.
+s05-W86a,58,58,58,x,One short. Check the steps.
+s05-W86b,32,32,32,x,One too many. Check the removal.
+s05-P86-f,>,,,F,Identifies 590 as greater but reverses the sign.
+s05-P86-e,598,598,598,E,Starts with nine tens.
+s05-P86-first,675,675,675,x,Misses the smaller tens count.
+s05-P86-657-675,>,,,F,Reverses the sign after naming the greater value.
+s05-P86-675-765,>,,,F,Reverses the sign after naming the greater value.
+s05-P86-765-675,<,,,F,Reverses the sign after naming the greater value.
+s05-P86-675-657,<,,,F,Reverses the sign after naming the greater value.
+s05-W87a,19,19,19,x,One short. Check the steps.
+s05-W87b,14,14,14,x,One too many. Check the removal.
+s05-P87-add,45,45,45,K,Omits the exchanged ten.
+s05-P87-sub,53,53,53,L,Subtracts five from eight in the ones place.
+s05-P87-g,891,891,891,G,Cycles tens without lowering hundreds.
+s05-P87-f,>,,,F,Recognizes 588 as larger but reverses the sign.
+s05-P87-657,Ones.,,,x,Uses a lower place before the first difference.
+s05-P87-675,Tens.,,,E,Uses a lower place before the first difference.
+s05-P87-317,Ones.,,,x,Uses a lower place before the first difference.
+s05-P87-326,Tens.,,,E,Uses a lower place before the first difference.
+s05-W88a,58,58,58,x,One short. Check the steps.
+s05-W88b,32,32,32,x,One too many. Check the removal.
+s05-P88-e,479,479,479,E,Compares tens before hundreds.
+s05-P88-f,>,,,F,Identifies 374 as greater but reverses the sign.
+s05-P88-pile,17,17,17,A,Counts fifteen groups of ten as individual pieces.
+s05-P88-why,Count each strip as one scrap.,,,A,Substitutes pieces for groups.
+s05-W89a,19,19,19,x,One short. Check the steps.
+s05-W89b,14,14,14,x,One too many. Check the removal.
