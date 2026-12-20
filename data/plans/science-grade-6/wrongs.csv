@@ -562,3 +562,29 @@ s06-P146d,The dried stem must be alive because it has a pattern.,,,C,Use only fo
 s06-P136f,The sensor and receiver have no connection.,,,x,Give a component cue.
 s06-P139c,The strip curves along its length while the joint stays fixed.,,,x,Give a component cue.
 s06-P141d,The specimen grows when the lens changes.,,,x,Give a component cue.
+s06-P147a,A blank patch proves there are no cells anywhere.,,,D,Match only this reasoning.
+s06-P147b,A missing edge proves the whole sample is empty.,,,D,Match only this reasoning.
+s06-P149a,All the specks are cells.,,,A,Match only this reasoning.
+s06-P149b,Only the far end away from the gap matters.,,,x,Give a cue for the missing component.
+s06-P149c,The gap alone tells us exactly how well the foot works.,,,x,Give a cue for the missing component.
+s06-P150a,Any speck is a new cell.,,,A,Match only this reasoning.
+s06-P150b,The bar must get longer to fit more cells.,,,x,Give a cue for the missing component.
+s06-P150c,A detached part lives alone and becomes a new cell.,,,H,Match only this reasoning.
+s06-P151a,One empty view settles the entire sample.,,,D,Match only this reasoning.
+s06-P151b,Temperature and light both changed in the light trial.,,,x,Give a cue for the missing component.
+s06-P151c,Every spot must represent exactly one cell.,,,A,Match only this reasoning.
+s06-P152a,Every living thing must contain many cells.,,,B,Match only this reasoning.
+s06-P152b,Light becomes most of the plant material.,,,x,Give a cue for the missing component.
+s06-P152c,Bone cells work independently without any supply from other tissues.,,,F,Match only this reasoning.
+s06-P153a,The tissue gets everything independently without blood.,,,F,Match only this reasoning.
+s06-P153b,An unlabeled picture of a different cell will settle the change.,,,x,Give a cue for the missing component.
+s06-P153c,The wall selects what gets in.,,,E,Match only this reasoning.
+s06-P154a,The wall controls passage.,,,E,Match only this reasoning.
+s06-P154b,Each tissue worked entirely on its own.,,,F,Match only this reasoning.
+s06-P156a,Both accounts describe the features of our classroom.,,,x,Give a cue for the missing component.
+s06-P157a,The interview describes our club meeting.,,,x,Give a cue for the missing component.
+s06-P157b,I would list what is wrong with each person.,,,x,Give a cue for the missing component.
+s06-P157c,A louder call gives the same visual information as a display.,,,K,Match only this reasoning.
+s06-P158a,Speaking more loudly supplies a visible message.,,,K,Match only this reasoning.
+s06-P158b,Moving chairs into the turn meets every request.,,,K,Match only this reasoning.
+s06-P158c,I changed a color without using any evidence.,,,x,Give a cue for the missing component.
