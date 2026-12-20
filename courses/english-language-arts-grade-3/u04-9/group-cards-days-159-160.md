@@ -18,7 +18,7 @@ Display the choices without names. Give each group only its lines. The teacher t
 
 ### Group 1
 
-**c2-P159-2v2.** Card, from New Well, Shared Work, page 9. Mutheu says: "A turn is slower than first. But it keeps the water for everyone." Ask: Say the lesson.
+**c2-P159-2v2.** Card, from New Well, Shared Work, page 7. Mr. Kioko says: "The sand holds a lot ... But it is not endless. What if a few families took all they wanted today? How much would be left for the last family on the list?" Ask: Say the lesson.
 
 **c2-P159-6.** Card: Dad said, "Let us break the ice." Ask: Write what it means.
 
@@ -30,7 +30,7 @@ Display the choices without names. Give each group only its lines. The teacher t
 
 ### Group 3
 
-**c2-P159-14v2.** Card, from How a Town Cleans Its Water. It says: "Then the water rests in a large tank." "I think a treatment plant is one of the most important places in a town ..." Ask: Underline the sentence that shows the writer's view.
+**c2-P159-14v2.** Card, from How a Town Cleans Its Water. It says: "Then the water rests in a large tank." "I think a treatment plant is one of the most important places in town ..." Ask: Underline the sentence that shows the writer's view.
 
 ### Group 4
 
@@ -40,9 +40,9 @@ Display the choices without names. Give each group only its lines. The teacher t
 
 ## Day 159 hold for independent work
 
-**c2-P159-1v2.** Card, from New Well, Shared Work, page 7. Mr. Kioko says, "Because we share, there is water for every household ..." Ask: Underline the words that tell why there is water for every household.
+**c2-P159-1v2.** Card, from New Well, Shared Work, page 4. Mr. Kioko says, "The list changes each week, so the same families are not always last." Ask: Underline the words that tell why the list changes each week.
 
-**c2-P159-3v2.** Card, from New Well, Shared Work. Page 2: "We will build a sand dam," said Mr. Kioko. Page 3: "When the storm ended, the water sank into the sand behind the wall." Ask: Circle the words on page 3 that point back to page 2.
+**c2-P159-3v2.** Card, from New Well, Shared Work. Page 2: "We will build a sand dam," said Mr. Kioko. Page 3: "Sand piled up behind the wall." Ask: Circle the words on page 3 that point back to page 2.
 
 **c2-P159-15v2.** Card. Text A is from Water on Earth. It says: "In other places, people walk a long way to reach water. Sometimes they also wait their turn." Text B is from Water Paths in Kitui County. It says: "So more people used the sources that still worked, and waiting times grew." Ask: Write what both texts say.
 
