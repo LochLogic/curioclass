@@ -474,3 +474,15 @@ s05-P122b,Shaking is enough because all earthquakes make tsunamis.,,,D,Use only 
 s05-P123a,A volcano always erupts on a fixed schedule.,,,A,Use only for this reasoning.
 s05-P123b,Swelling proves the volcano will erupt.,,,B,Use only for this reasoning.
 s05-P123c,The wave sensor predicted the earthquake in advance.,,,C,Use only for this reasoning.
+s05-P124a,Water can never get over a barrier.,,,E,Use only for this reasoning.
+s05-P125a,Either barrier will always stop all water.,,,E,Use only for this reasoning.
+s05-P126a,No push can send water past a wall.,,,E,Use only for this reasoning.
+s05-P127a,The buoy told people before the earthquake began.,,,C,Use only for this reasoning.
+s05-P128a,Map ready.,,,x,Give a specific evidence cue without a letter.
+s05-P128b,B misses it because B cannot see the signs.,,,x,Give a specific evidence cue without a letter.
+s05-P129a,It leaves out whether there is a satellite.,,,x,Give a specific evidence cue without a letter.
+s05-P130a,The receiver must know the original shape without a reference.,,,x,Give a specific evidence cue without a letter.
+s05-P130b,Pulses survive any amount of noise.,,,G,Use only for this reasoning.
+s05-P131a,The pulse version always works under any interference.,,,G,Use only for this reasoning.
+s05-P133a,Past reports tell the exact date of the next disruption.,,,A,Use only for this reasoning.
+s05-P134a,There is no need to check because all barriers keep roads dry.,,,E,Use only for this reasoning.

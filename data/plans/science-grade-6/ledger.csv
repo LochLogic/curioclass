@@ -451,7 +451,7 @@ science-grade-6,u05-3,,case,"exits E124 Lark Village mud, E125 slanted vs two-ro
 science-grade-6,u05-4,,investigation,"paper copying: analog trace and pulse message through three equal mild overlays, every copy saved",day 130,planned,
 science-grade-6,u05-4,,term,"analog signal: a signal that varies smoothly, so noise becomes part of it",day 130,planned,yes
 science-grade-6,u05-4,,term,digital signal: a message in a few distinct pulse patterns that a receiver can redraw clean,day 130,planned,yes
-science-grade-6,u05-4,,term,noise: unwanted change added to a signal,day 130,planned,yes
+science-grade-6,u05-4,130,term,noise: unwanted change added to a signal,day 130; Applied with the same guide to both signals.,written,yes
 science-grade-6,u05-4,,model,"consensus hazard system: forecast, detection, warning, protection, with cause arrows and a failure point",day 132,planned,
 science-grade-6,u05-4,,case,"exits E130 stronger noise sheet, E131 hilltop weather station, E132 Bay Street locked gate (invented for practice; exits only)",days 130 to 132,planned,
 science-grade-6,u05-5,,investigation,"local hazard placed on the consensus system from a printed map and records (fallback Cold Lake ice storms, invented for practice)",day 133,planned,
@@ -866,13 +866,13 @@ science-grade-6,u05-2,123,model,"storm energy supply, steering winds and forecas
 science-grade-6,u05-2,123,term,uncertainty: what the evidence cannot settle yet,"review of science-grade-5 u05-1 day 85, 123; review of science-grade-5 u05-1 day 85",written,no
 science-grade-6,u05-2,123,case,"lead-time chart for invented eruption, storm and tsunami records","123 comparison, distinct from three exit records; day 123",written,
 science-grade-6,u05-2,123,case,E123 monitored eruption without reported signs,"123 withheld companion to Fern Harbor and Pine Shore, invented for practice; day 123",written,
-science-grade-6,u05-3,,term,barrier,"review of science-grade-3 u06-3 day 109, foam options",planned,no
+science-grade-6,u05-3,124,term,barrier,"review of science-grade-3 u06-3 day 109, foam options; review of science-grade-3 u06-3 day 109",written,no
 science-grade-6,u05-3,,model,compare protection options against fixed criteria and constraints,"review of science-grade-6 u02-6, planned only, rebuild the design sheet",planned,
-science-grade-6,u05-3,,term,retest: repeat the test under comparable conditions after a change,"review of science-grade-4 u02-3 day 27, 126",planned,no
-science-grade-6,u05-3,,term,"encode, decode and code key","review of science-grade-4 u03-3 day 48, 128 with the 117 key",planned,no
-science-grade-6,u05-3,,term,"fair test: keep the same, change one thing, watch one thing","review of science-grade-5 u02-1 day 21, 128 communication comparison",planned,no
+science-grade-6,u05-3,126,term,retest: repeat the test under comparable conditions after a change,"review of science-grade-4 u02-3 day 27, 126; review of science-grade-6 u02-6 day 49",written,no
+science-grade-6,u05-3,128,term,"encode, decode and code key","review of science-grade-4 u03-3 day 48, 128 with the 117 key; review of science-grade-4 u03-3 day 48",written,no
+science-grade-6,u05-3,125,term,"fair test: keep the same, change one thing, watch one thing","review of science-grade-5 u02-1 day 21, 128 communication comparison; review of science-grade-5 u02-1 day 21",written,no
 science-grade-6,u05-3,,term,detect: register a change as it happens,127 distinguish a reading from public warning,planned,yes
-science-grade-6,u05-3,,term,relay: a link that passes information onward,127,planned,yes
+science-grade-6,u05-3,127,term,relay: a link that passes information onward,127; review of science-grade-6 u05-1 day 118,written,yes
 science-grade-6,u05-3,,text,original buoy description and labeled warning diagram,"127, use s05 field 10, source to check",planned,
 science-grade-6,u05-3,,text,"Port Alder sign text, fork diagram and narrated route note with transcript",129 original invented practice media,planned,
 science-grade-6,u05-3,,routine,"combine a text detail, image detail and narration detail in a linked note","129, descriptive practice before withheld recommendation",planned,
@@ -882,7 +882,7 @@ science-grade-6,u05-4,,routine,restore only distinguishable pulses and preserve 
 science-grade-6,u05-4,,text,original transmission and storage account with visual and trial evidence,"131, s05 field 10 signal sources, source to check",planned,
 science-grade-6,u05-4,,case,Port Alder source checks and anchor link evidence,"131 to 132, invented variants, separate from Valley",planned,
 science-grade-6,u05-5,,routine,retain original and revise a supported choice in a second color,"review of science-grade-6 u03-8, planned only, 134 portfolio",planned,
-science-grade-6,u05-5,,routine,return written evidence cues without answers before independent revision,"review of science-grade-6 u04-5, planned only, 133 to 134 Valley",planned,
+science-grade-6,u05-5,133,routine,return written evidence cues without answers before independent revision,"review of science-grade-6 u04-5, planned only, 133 to 134 Valley; review of science-grade-6 u04-5 day 114",written,
 science-grade-6,u05-5,,term,wetland: land covered or saturated by water for part of the year,"review of science-grade-5 u06-1 day 101, Reed Bay constraint",planned,no
 science-grade-6,u05-5,,text,"Valley flood warning account, diagram and narration with transcript","133 and 134, withheld Item 2 plus separate power comparison on revision",planned,
 science-grade-6,u06-1,,model,"structure and function: the shape fits the job (a part, its job, who it helps)","review of science-grade-4 u06-2 day 99, cactus retrieval and card joint",planned,
@@ -1277,3 +1277,70 @@ science-grade-6,u05-2,123,term,ground swelling as a possible sign of volcanic un
 science-grade-6,u05-2,123,routine,read adjacent number intervals,review of science-grade-6 u05-1 day 119,written,
 science-grade-6,u05-2,123,skill,"compare forecast limits across hazards using signs, timing and alternative paths",day 123,written,
 science-grade-6,u05-2,123,text,"storm sketch with two tracks, monitoring intervals and wave clock record",invented for practice,written,
+science-grade-6,u05-3,124,term,criterion: a way to check the need is met,review of science-grade-6 u02-6 day 46,written,no
+science-grade-6,u05-3,124,term,constraint: the familiar limit on a design,review of science-grade-6 u02-6 day 46,written,no
+science-grade-6,u05-3,124,term,hazard and lessen,review of science-grade-6 u05-1 day 116,written,no
+science-grade-6,u05-3,124,case,"Port Alder harbor plan, road, building strip, plants and open ramp","Invented for practice, retain for day 134.",written,
+science-grade-6,u05-3,124,routine,agree on dry-road and step-free path tests before comparing designs,Keep the same tests through revision.,written,
+science-grade-6,u05-3,124,skill,"audit design tests against cost, site and access limits",Check each proposed test against the agreed need.,written,
+science-grade-6,u05-3,124,case,Lark Village clinic road and mud,"Invented for practice, exit only.",written,
+science-grade-6,u05-3,125,routine,"plan strip: I change, I keep the same, I measure",review of science-grade-6 u02-1 day 21,written,
+science-grade-6,u05-3,125,term,run-up,review of science-grade-6 u05-2 day 120,written,no
+science-grade-6,u05-3,125,investigation,straight and curved foam barriers at matched depth and travel,"Three trials per shape, separate vertical rise, slope reach and road wetting.",written,
+science-grade-6,u05-3,125,routine,class station table with middle rise and reach,review of science-grade-6 u05-2 day 121,written,
+science-grade-6,u05-3,125,notation,two middle rises on one vertical millimeter scale,Compare to the fixed road threshold and check each trial.,written,
+science-grade-6,u05-3,125,skill,compare typical run-up and reductions while retaining all trials,Subtract the tested value from the starting value for a drop.,written,
+science-grade-6,u05-3,125,case,"Two barriers, slanted and two rows with a gap","Invented for practice, exit only.",written,
+science-grade-6,u05-3,126,term,overtopping: water passes over the top of a barrier,Watch water crossing separately from route wetting.,written,yes
+science-grade-6,u05-3,126,investigation,original versus shifted foam barrier with the same larger input,"Repeat both positions three times, retaining unclear observations.",written,
+science-grade-6,u05-3,126,model,design cycle revised from a barrier retest,A lower mark may still miss the every-trial road test.,written,
+science-grade-6,u05-3,126,skill,justify a change with measured evidence and a remaining risk,Keep evidence tied to the tested position.,written,
+science-grade-6,u05-3,126,case,Port Wren road and beach access,"Invented for practice, exit only.",written,
+science-grade-6,u05-3,127,term,sensor and relay buoy,review of science-grade-6 u05-1 day 118,written,no
+science-grade-6,u05-3,127,term,detect: register a change,Distinguish a pressure reading from a public warning.,written,yes
+science-grade-6,u05-3,127,model,warning chain from pressure sensor through buoy and satellite to center and public receivers,Mark what travels on each arrow.,written,
+science-grade-6,u05-3,127,text,"From pressure to people, original account and diagram",Trace pressure data and the resulting warning.,written,
+science-grade-6,u05-3,127,skill,distinguish issue time from receipt and arrival,Separate a known warning time from possible delivery.,written,
+science-grade-6,u05-3,127,case,Hill instrument near a volcano,"Invented for practice, exit only.",written,
+science-grade-6,u05-3,128,routine,long and short pulse matches,review of science-grade-6 u05-1 day 117,written,
+science-grade-6,u05-3,128,term,"fair test: keep the same, change one thing, watch one thing",review of science-grade-5 u02-1 day 21,written,no
+science-grade-6,u05-3,128,term,access: being able to get and use something,Distinguish message access from route access.,written,yes
+science-grade-6,u05-3,128,case,"Port Alder travelers, signs, radio and signed language at a staffed stop",Invented for practice. Keep for package audit.,written,
+science-grade-6,u05-3,128,skill,"rate message formats for hearing, sight, language and location, then check mobility separately",Keep the intended message fixed.,written,
+science-grade-6,u05-3,128,case,Hill Court reception roster,"Invented for practice, exit only.",written,
+science-grade-6,u05-3,129,text,"Following a sign: buoy and fork texts, diagrams and verbatim narration",Original media invented for practice.,written,
+science-grade-6,u05-3,129,term,narration: the spoken account,Compare with the picture and text.,written,yes
+science-grade-6,u05-3,129,term,transcript: the spoken words in print,Use alongside the narration.,written,yes
+science-grade-6,u05-3,129,skill,"connect a text fact, image detail and narrated fact in one descriptive note",Model a buoy note before independent work on route signs.,written,
+science-grade-6,u05-3,129,case,"Outdoor stalls, gauge, relay and siren","Invented for practice, exit only.",written,
+science-grade-6,u05-4,130,term,"message, signal, sender and receiver",review of science-grade-4 u03-1 day 43,written,no
+science-grade-6,u05-4,130,term,analog signal: a signal that varies smoothly,Noise can be copied along with the signal.,written,yes
+science-grade-6,u05-4,130,term,digital signal: a signal using distinct patterns,Here long and short high runs carry a notice.,written,yes
+science-grade-6,u05-4,130,term,transmission: sending a message,Follow received values.,written,yes
+science-grade-6,u05-4,130,term,storage: keeping a copy for later,Retain each round.,written,yes
+science-grade-6,u05-4,130,investigation,paper copying through three equal mild overlays,"Same notice, send received analog and restored pulse rows onward.",written,
+science-grade-6,u05-4,130,material,matched translucent guides and stored signal strips,One guide and three grids per round.,written,
+science-grade-6,u05-4,130,notation,"seven time columns, low 3 and high 7, halfway 5 unknown","Invented for practice, long then short.",written,
+science-grade-6,u05-4,130,skill,restore distinguishable levels before copying and retain raw evidence,Compare saved rounds one and three to originals.,written,
+science-grade-6,u05-4,130,case,Strong noise saved line and partly obscured pulse slots,"Invented for practice, exit only.",written,
+science-grade-6,u05-4,131,text,"Port Alder claims, continuous copying and pulse recognition with level diagram",Original account paired with copy records.,written,
+science-grade-6,u05-4,131,skill,"test separate text, visual and trial claims against their own evidence",Use an actual column and the severe recognition limit.,written,
+science-grade-6,u05-4,131,model,wave pattern and carrier comparison for water and a radio message,Measurements can travel by signal without the water.,written,
+science-grade-6,u05-4,131,case,Hilltop link with storage before interference,"Invented for practice, exit only.",written,
+science-grade-6,u05-4,132,model,"consensus hazard system linking forecast, preparation, detection, communication and protection","Integrate plate, wave, graph, design and cause and effect models.",written,
+science-grade-6,u05-4,132,case,2011 offshore Japan event and station residuals,review of science-grade-6 u05-1 day 116,written,
+science-grade-6,u05-4,132,routine,match observations to separate system arrows on Evidence links,Separate historical data from tray and paper models.,written,
+science-grade-6,u05-4,132,skill,explain a failed link by tracing the consequence,"Separate an altered signal, a stopped sender and a route limitation.",written,
+science-grade-6,u05-4,132,case,Bay Street mixed records and blocked route,"Invented for practice, exit only.",written,
+science-grade-6,u05-5,133,model,consensus hazard system,review of science-grade-6 u05-4 day 132,written,
+science-grade-6,u05-5,133,case,"regional flash flood, wildfire, tornado, winter storm or earthquake selection with invented neighborhood sketch",Use just the matching regional report set.,written,
+science-grade-6,u05-5,133,case,Cold Lake ice storms and dark roadside sign,"Invented for practice, alternative to regional reports.",written,
+science-grade-6,u05-5,133,skill,apply hazard links to a map while separating report counts from events,Support a chart entry with local evidence and limits.,written,
+science-grade-6,u05-5,133,case,Dry Ridge wildfire or Low Meadow tornado,"Invented for practice, alternate exits only.",written,
+science-grade-6,u05-5,133,text,"Valley flood notice, diagram and narration transcript","Invented for practice, Item 2 draft only until revision.",written,
+science-grade-6,u05-5,134,routine,retain the original and revise a supported choice in a second color,review of science-grade-6 u03-8 day 89,written,
+science-grade-6,u05-5,134,case,Port Alder packages A and B with linked trial and access records,"Invented for practice, unchanged barrier positions unless identified.",written,
+science-grade-6,u05-5,134,skill,"audit competing packages against fixed cost, site, road, route and coverage tests",Keep unsupported comparisons unknown and revise one gap.,written,
+science-grade-6,u05-5,134,case,Marsh End daytime staffing offer,"Invented for practice, exit only.",written,
+science-grade-6,u05-5,134,case,Valley failed relay and surviving remote copy,"Invented for practice, withheld Item 2 revision.",written,
+science-grade-6,u05-5,135,none,Unit 5 end-of-unit assessment and private response,New Reed Bay assessment only. Reuse the Valley score without rescoring.,written,
