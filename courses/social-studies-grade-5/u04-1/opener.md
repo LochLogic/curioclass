@@ -13,7 +13,7 @@ Days 44 to 46, forty minutes daily. Teach natural rights as inherent human right
 
 ## Organization
 
-44 Hook five, retrieval five, teaching eight, question board fourteen, exit eight. Days 45 and 46: repair ten, teaching ten, annotations twelve, exit eight. Receive the existing day 43 readiness and retry papers on 45. Finance gets priority; defer E44 adult repair to 46. Supply explicit directions rather than assuming earlier grade 5 drafts were taught.
+Day 44: warm-up five (hook, consent), teach five, together seven, on your own ten, partners five, exit eight. Day 45: warm-up five (finance priority), teach ten, together five, on your own twelve (returns, annotation, small group), exit eight. Day 46: warm-up five (one priority), teach five, together five, on your own eleven, partners six, exit eight. Receive the existing day 43 readiness and retry papers on 45. Finance gets priority in the day 45 warm-up and small group; defer E44 adult repair to 46. Supply explicit directions rather than assuming earlier grade 5 drafts were taught.
 
 Teaching selections and recording labels are in this folder. Print only today's teaching block.
 The teacher-only answer key is in u04-1/teacher-key.md. Held exits stay covered until their part.
@@ -23,8 +23,8 @@ Every child submits individual paper. Do not display held answers during teachin
 ## Common errors and response
 
 Register letters for this section: A, B, J, W. Use errors.csv and teacher-key.md for the specific evidence.
-One priority per child fits the repair block; written cues preserve other needs.
-Return papers on the named handback day. A five-minute model and five-minute fresh response share the ten-minute block.
+One priority per child fits the warm-up and small group; written cues preserve other needs.
+Return papers on the named handback day. A repair never exceeds five minutes in a warm-up; a longer one goes to the small group during On your own.
 Day 59 uses four five-minute meetings maximum; the independent five-minute retry stays protected.
 
 ## Continuity and access
@@ -45,7 +45,7 @@ Record historical content as not yet seen when the alternative does not sample i
 Print teaching-sources.md by day, recording.md, current held form, and the private record continuation.
 Use pencils, folders, timeline strips and rulers. Use counters for the named invented exchanges.
 Send u04-1/family.md on 44; it includes adult-student choice and school-rule language.
-Fifteen pairs each take concurrent 45-second turns. A rotating six can each speak once within six minutes.
+Fifteen pairs each take concurrent 45-second turns. On 46 the teacher hears a rotating six within six minutes.
 Record who was heard; no promise of thirty public turns. All remaining children submit paper.
 If web access fails in class, use these printed checked renderings. No visitor or unopened photo is required.
 The Bay of Quinte ancestry detail remains browser check; teach opened Oneida/Onondaga evidence meanwhile.
