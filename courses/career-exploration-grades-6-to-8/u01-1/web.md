@@ -4,7 +4,7 @@ course: career-exploration-grades-6-to-8
 unit: 1.1
 stretch: 1
 version: draft 1, not ready, not yet taught
-credit: Bureau of Labor Statistics, Occupational Outlook Handbook, November 2026, public domain. Task adapted from O*NET OnLine, U.S. Department of Labor, shortened, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+credit: Bureau of Labor Statistics, Occupational Outlook Handbook, November 2026, public domain. Task adapted from O*NET OnLine by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), shortened, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 ---
 
 # Web developer profile

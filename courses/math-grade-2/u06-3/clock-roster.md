@@ -1,5 +1,6 @@
 ---
 piece: story
+audience: teacher
 course: math-grade-2
 unit: 6.3
 version: draft, not yet taught

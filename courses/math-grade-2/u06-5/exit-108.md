@@ -22,5 +22,5 @@ body.student{font-size:18pt;line-height:1.16}
 <style>@page{size:8.5in 5.5in;margin:.32in}body.student h1{font-size:20pt;margin:.18em 0}</style>
 
 <div class="u6-content">
-<p>Invented for practice.</p><p>Which calculation gives the dollars still left to pay?</p><div class="u6-row"><div class="u6-cell">Price &nbsp; $84</div><div class="u6-cell">Paid &nbsp; $13</div></div><p>□ 84 − 13 in dollars</p><p>□ 84 + 13 in dollars</p><p>□ 84 − 13 in cents</p>
+<p>Invented for practice.</p><p>Which calculation gives the dollars still left to pay?</p><div class="u6-row"><div class="u6-cell">Total &nbsp; $84</div><div class="u6-cell">Paid &nbsp; $13</div></div><p>□ 84 − 13 in dollars</p><p>□ 84 + 13 in dollars</p><p>□ 84 − 13 in cents</p>
 </div>

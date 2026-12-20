@@ -9,6 +9,8 @@ credit: Bureau of Labor Statistics, Occupational Outlook Handbook, November 2026
 
 # Dated data sheet
 
+School year this sheet is prepared for: ______________
+
 Annual reminder: check these figures this school year.
 
 U.S. national median pay per year · May 2025

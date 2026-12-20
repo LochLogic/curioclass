@@ -31,7 +31,7 @@ Use the class record for the proposed change and Room 6 for evidence of reading.
 ## Day 43
 
 - **X43** asks: Invented for practice. The Hill Path card shows a steep path that turns to mud in the wet months, made by Curio Class. Finish the claim: I think the walkers should change the land, adapt or do both because ___. The Hill Path card shows ___.
-  - Answer: A choice of change, adapt or both with a reason from the card, and what the card shows, such as: I think the walkers should do both because the path is steep and muddy. The Hill Path card shows a ditch beside the path and walkers who skip muddy days.
+  - Answer: A choice of change, adapt or both with a reason from the card, and what the card shows, such as: I think the walkers should do both because the path is steep and muddy. The Hill Path card shows a steep path that turns to mud in the wet months.
   - Wrong: I think they should adapt because I like walking. (error K, a liking, not the card)
 - **X43b** asks: Hill Path case 2: walkers move their trips to the dry months. Signal change, adapt or both.
   - Answer: Adapt.

@@ -239,7 +239,7 @@ s02-X44,Hurry said Frog. She felt afraid.,,,U,speech with no speech marks or com
 s02-X45,A bird looked for a new nest.,,,Q,a closing about something unrelated
 s02-X45,"Frog, log, rain.",,,S,words with no closing sentence
 s02-X46,The friend is at home.,,,A,a claim the card does not make
-s02-X46,empty,,,x,"a word about the path, not about being sure"
+s02-X46,empty,,,A,"a word about the path, not about being sure"
 s02-X47,Little Frog called from a hollow.,,,S,no reason for the call
 s02-X47,"Her friend called first, so Little Frog sat in a hollow.",,,Y,the friend and the call put in the wrong order
 s02-X48,The second frog moved most quietly than the first.,,,N,the form for three or more used for two
@@ -459,7 +459,7 @@ s02-P43-1,"1, 2, 3",,,O,events numbered as they are printed
 s02-P43-3,The whole word.,,,x,no part picked out
 s02-P43-4,hided is right.,,,L,a regular ending accepted on an irregular verb
 s02-P43-7,"Frog, pond, leaf.",,,S,words with no sentence or situation
-s02-X43b,The friend is telling it.,,,x,the friend named as the teller
+s02-X43b,The friend is telling it.,,,A,the friend named as the teller
 s02-P44-1,The tadpole sleeped.,,,L,a regular ending on an irregular verb
 s02-P44-8,Help! Ranna cried.,,,U,speech with no speech marks
 s02-P44-10,Frog went.,,,P,an event with no spoken words or feeling
@@ -752,10 +752,10 @@ s03-X108,Wren pauses.,,,AE,speaks the direction as if it were a line of speech
 s03-X108,A pause.,,,AF,a fragment that does not say what the voice does or what is left unsaid
 s03-X108b,Sana asked Rafe to hold the tape measure.,,,S,"gives no place, so the situation is missing"
 s03-X108b,In the workshop.,,,AF,a fragment with no children and no action
-s03-X109,Orin,,,S,names the person and gives no place
-s03-X109,Then he grinned.,,,S,names an action and not the place
-s03-X110,Then he said let us measure it.,,,AL,speech written without marks or a comma
-s03-X110,"""Then he said let us measure it.""",,,AL,marks the whole sentence as speech
+s03-X109,Pia,,,S,names the person and gives no place
+s03-X109,Then she laughed.,,,S,names an action and not the place
+s03-X110,Then she said the lid will not turn.,,,AL,speech written without marks or a comma
+s03-X110,"""Then she said the lid will not turn.""",,,AL,marks the whole sentence as speech
 s03-X110b,Rafe felt unsure.,,,T,"a feeling named with no action, thought or line to show it"
 s03-X110b,He said let us measure it.,,,T,gives the speech and not the action or thought that was asked for
 s03-X111,Orin feels very worried.,,,T,"a feeling named again, nothing added to see or hear"
@@ -1106,7 +1106,7 @@ s03-P118-7,Copies the bracket words as a spoken line,,,AE,a stage direction trea
 s04-X120,"Fresh water is safe to drink, so the sign is not needed.",,,AL,treats fresh water as safe
 s04-X120,I like the sign because it is nice.,,,M,liking alone
 s04-X120,The sign talks about a bay and a creek.,,,L,no opinion stated
-s04-X120,"Yes, because visitors like boats and the beach.",,,N,reasons that do not use the sign
+s04-X120,"Yes, because visitors like boats and the beach.",,,A,reasons that do not use the sign
 s04-X120,"Yes, because the sign names salt water and a safe creek.",,,O,no closing sentence
 s04-X121v2,It can carry litter.,,,B,a small detail as the idea
 s04-X121v2,The lake water is safe to drink.,,,AL,a claim about safety the part does not make
@@ -1121,9 +1121,9 @@ s04-X125,Both cards are about schools and taps.,,,F,"a shared point only, no cho
 s04-X125,My class likes card A best.,,,M,liking alone
 s04-X125,Card B because the water is tested and the tap is near.,,,O,no closing sentence
 s04-X125,"Card A, because the children are tired and thirsty.",,,A,a fact not on the cards
-s04-X126v2,Rain comes in seasons.,,,C,"a detail from text B only, given as the shared point"
+s04-X126v2,Rain comes in two wet seasons.,,,C,"a detail from text B only, given as the shared point"
 s04-X126v2,Both say the wells are broken.,,,A,a claim the texts do not state
-s04-X126v2,A is about supply and B is about ponds.,,,F,"differences only, no shared point"
+s04-X126v2,A is about supply and B is about rain.,,,F,"differences only, no shared point"
 s04-X127v2,Fixing a leaky pipe helps.,,,B,one example as the whole idea (any single example of the part)
 s04-X127v2,Turn off the tap and fix the pipe.,,,C,the examples listed with no joining idea
 s04-X128,"Access, because the note names a creek.",,,AQ,filed under the wrong category
@@ -1171,7 +1171,7 @@ s04-A7,The main idea is a damaged pipe.,,,B,a small detail as the main idea
 s04-A7,A pipe is damaged. A list is posted. Everyone can see it.,,,C,details listed with no link to the main idea
 s04-A8,Slowly is an adverb.,,,G,names the class with no job
 s04-A9,The workers checks the pump.,,,H,a verb that does not match a plural subject
-s04-A9,The workers check the pump. They reports the damage.,,,H,a pronoun that does not match the plural noun
+s04-A9,The workers check the pump. It reports the damage.,,,I,a pronoun that does not match the plural noun
 s04-A10,Why prefer prevention? The basket stops all litter from entering.,,,AU,contradicts the passage
 s04-A10,Why a sign? Visitors like clean streams.,,,A,an unstated reason as evidence
 s04-A11,The author thinks litter baskets should come first.,,,J,the reader's judgment given to the author
@@ -1364,7 +1364,7 @@ s04-P127-10,B,,,B,one small detail as the main idea
 s04-P127-10,A,,,C,"a list of parts, no joining idea"
 s04-P127-12,Both texts use water.,,,B,"a shared word, not an idea"
 s04-P127-12,The town text has steps.,,,F,"a difference, no shared point"
-s04-P127-11,Rivers dried up. Sand dams.,,,C,details listed with no joining so
+s04-P127-11,Boreholes broke down. Sand dams.,,,C,details listed with no joining so
 s04-P127-4,It They,,,x,pronouns swapped for the noun number
 s04-X126bv2,Both say rivers hold less water.,,,F,a shared point given as the detail only B has
 s04-X126bv2,B says it never rains in Kitui County.,,,A,a claim the text does not state
@@ -1575,7 +1575,7 @@ s04-P149-18,Sand.,,,AA,a fragment
 s04-P149-19,B,,,x,a meaning chosen without the sentence clue
 s04-P150-4,"stoping, driping, planing",,,AR,no doubling before the suffix
 s04-P150-4,"agen, enuf, tuch",,,AS,a regular sound pattern applied to an irregular word
-s04-P150-8,Please tell us how your workers check the filters.,,,x,the invitation marked as what the class studied
+s04-P150-8,Will you show us how you check the filters?,,,x,the invitation marked as what the class studied
 s04-P150-9,"classe, woman",,,x,the singular of classes misspelled
 s04-P150-9,"class, womans",,,R,a regular -s added to an irregular word
 s04-P150-10,"pipe, safety",,,S,a touchable object circled as an idea
@@ -1827,11 +1827,11 @@ c2-P159-16,The tent is cool. Families like it.,,,P,no linking word
 c2-P159-16,Because the tent is cool because.,,,P,the link word used wrongly
 c2-X160,It is easy to fly.,,,AE,"a last reason, not a closing"
 c2-X160,Kites are in the sky.,,,AE,a closing about something else
-c2-P159-1v2,there is water for every household,,,E,"the result, not the reason"
+c2-P159-1v2,The list changes each week,,,E,"the claim repeated, not the reason"
 c2-P159-1v2,Mr. Kioko.,,,G,no words that tell why
 c2-P159-2v2,It is about a well.,,,B,"a topic, not a lesson"
 c2-P159-2v2,Always be first in line.,,,E,a lesson the card does not show
-c2-P159-3v2,the storm,,,AL,a part of page 3 that does not point back
+c2-P159-3v2,Sand piled up,,,AL,a part of page 3 that does not point back
 c2-P159-3v2,Page 2.,,,AL,a part named but not built on
 c2-P159-4v2,Mutheu thinks the plan is fair.,,,AM,the character's view mixed with the narrator's
 c2-P159-4v2,I think it is fair.,,,AM,the reader's view given as the narrator's

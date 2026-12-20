@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:dance-grades-9-to-12,docs/courses/dance-grades-9-to-12/frame.md,8c0a6853b2af2e23,2026-12-19,docs/reviews/dance-grades-9-to-12/stamp-read-delta-frame-dance-grades-9-to-12-claude.md,Claude (Opus final reader),pass,delta,docs/courses/dance-grades-9-to-12/frame.md@8c0a6853b2af2e23,prog:arts-and-music:9-12:da=data/progressions/arts.csv#grade=9|10|11|12&strand=da@d252be925ad7d32b,,final

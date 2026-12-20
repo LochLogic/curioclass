@@ -45,7 +45,7 @@ error cards,17,17,unit folder,student,courses/science-grade-6/u01-4/cards.md,no
 question board,1,1 3 4 5 12 13 15 16 17,class supplies,room,Keep open questions for unit 2,no
 model notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,student folder,student,Preserve earlier models beside dated changes,no
 box kits,1,1 2 3 5 6 13,class supplies,group,"Six taped boxes with car, figure, mounted film, plastic mirror, clear sample and battery flashlight. Extra lamp on day 13 or use records",no
-safety glasses,1,1 2 3 5 6 8 9 13 40 70 98 99 102 111,student folder,student,Individual cloths and return bin,no
+safety glasses,1,1 2 3 5 6 8 9 13 40 70 98 99 102 111 141 142,student folder,student,Individual cloths and return bin,no
 light meter,5,5 6 9 57,class supplies,room,"One shared meter, verify step or use paired records",no
 screen kits,8,8 9,class supplies,group,"Flashlight, two paper screens, film, clear plastic, plastic mirror and opaque card. One station on day 9",no
 tray kit,14,14,class supplies,room,"Teacher only. Flat plastic box, 30 mL water, white card, slit card, flashlight, splash goggles, tape, wipes and towels",no
@@ -309,7 +309,7 @@ Earlier shelves,114,114 115,Unit 4 folder,student,courses/science-grade-6/u04-5/
 Saved Earlier shelves,114,114 115,Private product folder,student,Written feedback before revision on day 115. Score once after revision.,yes 115
 Evidence cue,114,114 115,Unit 4 folder,student,courses/science-grade-6/u04-5/feedback.md,no
 Next evidence step,115,115,Unit 4 folder,student,courses/science-grade-6/u04-5/response.md,no
-Wave grids,115,115,Unit 4 folder,student,courses/science-grade-6/u04-5/signals.md,no
+Wave grids,115,115 117,Unit 4 folder,student,courses/science-grade-6/u04-5/signals.md,no
 Everest readings,92,92 94 96 108 114,Unit 4 folder,pair,courses/science-grade-6/u04-1/everest.md,no
 Reading strips,92,92,Unit 4 folder,pair,courses/science-grade-6/u04-1/strips.md,no
 Direction graph,92,92,Unit 4 folder,student,courses/science-grade-6/u04-1/graph.md,no
@@ -326,7 +326,7 @@ Observation card,95,95,Unit 4 folder,student,courses/science-grade-6/u04-1/obser
 Sideways rates,96,96 97,Unit 4 folder,student,courses/science-grade-6/u04-1/rates.md,no
 Mine and vent,97,97,Unit 4 folder,pair,courses/science-grade-6/u04-2/depth.md,no
 Interior clues,97,97 98 100 101,Unit 4 folder,student,courses/science-grade-6/u04-2/clues.md,no
-Grain fields,98,98 105,Unit 4 folder,group,courses/science-grade-6/u04-2/views.md,no
+Grain fields,98,98 105 159,Unit 4 folder,group,courses/science-grade-6/u04-2/views.md. Copy the retained image for each student on day 159.,no
 Rock log,98,98 99,Unit 4 folder,student,courses/science-grade-6/u04-2/log.md,no
 Press sequence,99,99 100,Unit 4 folder,group,courses/science-grade-6/u04-2/press.md,no
 Layer positions,99,99 100,Unit 4 folder,student,courses/science-grade-6/u04-2/positions.md,no
@@ -353,7 +353,7 @@ Observation strips,113,113,Unit 4 folder,pair,courses/science-grade-6/u04-5/agen
 Size and time,113,113,Unit 4 folder,student,courses/science-grade-6/u04-5/size.md,no
 Summit evidence,114,114,Unit 4 folder,group,courses/science-grade-6/u04-5/summit.md,no
 Removal contrasts,114,114,Unit 4 folder,pair,courses/science-grade-6/u04-5/contrast.md,no
-Return cards,115,116,Unit 4 folder,group,courses/science-grade-6/u04-5/repairs.md,no
+Return cards,115,115 116,Unit 4 folder,group,courses/science-grade-6/u04-5/repairs.md,no
 Moving mountains / Montañas en movimiento,92,92,Unit 4 folder,student,courses/science-grade-6/u04-1/family.md,no
 Question board,92,92 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114,Wall,room,Date the Everest list and regroup the questions.,no
 Mountain model folder,92,92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115,Unit 4 folder,student,"E92 filed after return on 94. Keep rate sheets, sketches, dated changes and the linked model.",no
@@ -366,3 +366,143 @@ Paper deposits,93,93 110 112,Unit 4 folder,group,Three 46 cm strips and one extr
 Wave and pulse flags,115,115 117,Unit 4 folder,room,"Private ungraded height, spacing and code routes.",no
 Surface extension,112,112 113 114,Unit 4 folder,student,"Same work sheet throughout, see Saved Surface account. No second score.",no
 Readiness routes,93,93,Unit 4 folder,student,Private card with three symbols for the day 91 repair groups.,no
+Cove Point,116,116,Hazard folder,student,courses/science-grade-6/u05-1/case-116.md,no
+New crests,117,117,Hazard folder,student,courses/science-grade-6/u05-1/case-117.md,no
+Pulse strip,117,117,Hazard folder,student,courses/science-grade-6/u05-1/pulse.md,no
+Two coasts,118,118,Hazard folder,student,courses/science-grade-6/u05-1/case-118.md,no
+Boundary overlay,118,118,Hazard folder,student,courses/science-grade-6/u05-1/overlay.md,no
+Rain stations,119,119,Hazard folder,student,courses/science-grade-6/u05-1/case-119.md,no
+Faster push,120,120,Hazard folder,student,courses/science-grade-6/u05-2/case-120.md,no
+Three snapshots,121,121,Hazard folder,student,courses/science-grade-6/u05-2/case-121.md,no
+Gull Coast,122,122,Hazard folder,student,courses/science-grade-6/u05-2/case-122.md,no
+Three warnings,123,123,Hazard folder,student,courses/science-grade-6/u05-2/case-123.md,no
+Lark Village,124,124,Hazard folder,student,courses/science-grade-6/u05-3/case-124.md,no
+Two barriers,125,125,Hazard folder,student,courses/science-grade-6/u05-3/case-125.md,no
+Port Wren,126,126,Hazard folder,student,courses/science-grade-6/u05-3/case-126.md,no
+Hill instrument,127,127,Hazard folder,student,courses/science-grade-6/u05-3/case-127.md,no
+Hill Court,128,128,Hazard folder,student,courses/science-grade-6/u05-3/case-128.md,no
+Outdoor stalls,129,129,Hazard folder,student,courses/science-grade-6/u05-3/case-129.md,no
+Strong noise,130,130,Hazard folder,student,courses/science-grade-6/u05-4/case-130.md,no
+Hilltop link,131,131,Hazard folder,student,courses/science-grade-6/u05-4/case-131.md,no
+Bay Street,132,132,Hazard folder,student,courses/science-grade-6/u05-4/case-132.md,no
+Dry Ridge,133,133,Hazard folder,student,courses/science-grade-6/u05-5/case-133.md,no
+Low Meadow,133,133,Hazard folder,student,courses/science-grade-6/u05-5/alternate.md,no
+Marsh End,134,134,Hazard folder,student,courses/science-grade-6/u05-5/case-134.md,no
+Valley sources,133,133 134,Hazard folder,student,courses/science-grade-6/u05-5/valley.md,no
+Relay update,134,134,Hazard folder,student,courses/science-grade-6/u05-5/update.md,no
+Reed Bay,135,135,Hazard folder,student,courses/science-grade-6/u05-5/case-135.md,no
+Reed Bay records,135,135,Hazard folder,student,courses/science-grade-6/u05-5/options.md,no
+Revision slip,135,135,Hazard folder,student,courses/science-grade-6/u05-5/response.md,no
+Wave and code repair,117,117,Hazard folder,student,courses/science-grade-6/u05-1/readiness.md,no
+A wave across the ocean,116,116 132,Hazard folder,student,courses/science-grade-6/u05-1/account.md,no
+Two ocean stations,116,116 132,Hazard folder,student,courses/science-grade-6/u05-1/anchor.md,no
+Stations West and East,116,116,Hazard folder,student,courses/science-grade-6/u05-1/quiet.md,no
+Two roof tests,116,116,Hazard folder,student,courses/science-grade-6/u05-1/roof.md,no
+Questions we can test,116,116 117 118 119 122 123 126 129 131 132 133,Hazard folder,student,courses/science-grade-6/u05-1/board.md,no
+Offshore and inland records,118,118 119 123,Hazard folder,student,courses/science-grade-6/u05-1/events.md,no
+World plate boundaries,118,118 119 123 132,Hazard folder,student,courses/science-grade-6/u05-1/world.md,no
+Event strips,118,118 119 127,Hazard folder,pair,courses/science-grade-6/u05-1/order.md,no
+Size bands,119,119 123,Hazard folder,student,courses/science-grade-6/u05-1/bands.md,no
+Reading frequencies,119,119 123 134,Hazard folder,student,courses/science-grade-6/u05-1/read.md,no
+Interval strips,119,119 120,Hazard folder,pair,courses/science-grade-6/u05-1/strips.md,no
+Matched stations,120,120 121,Hazard folder,student,courses/science-grade-6/u05-2/sketch.md,no
+Water record,121,121 122 125 126,Hazard folder,student,courses/science-grade-6/u05-2/trials.md,no
+Tray station totals,121,121 122 125 126 132,Hazard folder,room,courses/science-grade-6/u05-2/pool.md,no
+Dry station readings,121,121 122,Hazard folder,student,courses/science-grade-6/u05-2/dry.md,no
+Water in motion,122,122 123,Hazard folder,student,courses/science-grade-6/u05-2/motion.md,no
+How much lead time?,123,123 124,Hazard folder,student,courses/science-grade-6/u05-2/forecasts.md,no
+Port Alder criteria,124,124 125 126 132 134,Hazard folder,student,courses/science-grade-6/u05-3/criteria.md,no
+Shape comparison,125,125 126 132 134,Hazard folder,student,courses/science-grade-6/u05-3/barrier.md,no
+Paper trials 125,125,125 134,Hazard folder,student,courses/science-grade-6/u05-3/paper125.md,no
+Paper trials 126,126,126 134,Hazard folder,student,courses/science-grade-6/u05-3/paper126.md,no
+From pressure to people,127,127 128 129 132,Hazard folder,student,courses/science-grade-6/u05-3/chain.md,no
+Port Alder access cards,128,128 129 130 134,Hazard folder,student,courses/science-grade-6/u05-3/access.md,no
+Following a sign,129,129,Hazard folder,student,courses/science-grade-6/u05-3/media.md,no
+Signal strips,130,130 131 132,Hazard folder,pair,courses/science-grade-6/u05-4/signal.md,no
+Overlay set,130,130,Hazard folder,pair,courses/science-grade-6/u05-4/guides.md,no
+Copy record,130,130 131 132,Hazard folder,pair,courses/science-grade-6/u05-4/copy.md,no
+Supplied copies,130,130 131 132,Hazard folder,student,courses/science-grade-6/u05-4/copies.md,no
+Port Alder claims,131,131 132 133,Hazard folder,student,courses/science-grade-6/u05-4/claims.md,no
+Evidence links,132,132 133,Hazard folder,student,courses/science-grade-6/u05-4/links.md,no
+"San Bernardino, California records",133,133,Hazard folder,student,courses/science-grade-6/u05-5/local0.md,no
+"Southwestern San Juan Mountains, Colorado records",133,133,Hazard folder,student,courses/science-grade-6/u05-5/local1.md,no
+"Washington, Colorado records",133,133,Hazard folder,student,courses/science-grade-6/u05-5/local2.md,no
+"Teton Valley, Idaho records",133,133,Hazard folder,student,courses/science-grade-6/u05-5/local3.md,no
+Alaska regional sample records,133,133,Hazard folder,student,courses/science-grade-6/u05-5/local4.md,no
+Cold Lake,133,133,Hazard folder,student,courses/science-grade-6/u05-5/lake.md,no
+Package review,134,134,Hazard folder,student,courses/science-grade-6/u05-5/audit.md,no
+Valley draft,133,133 134,Private folder,student,Written feedback before independent revision. Score once after revision.,yes 134
+Tray kit,117,117 120 121 125 126,Hazard folder,group,"Shallow tray, smooth block, ruler, marker cards, dry strips, fixed slope, towels, splash goggles, wipes, bags and soap. Dry on 120.",no
+Foam shapes,125,125 126,Hazard folder,group,"Straight and curved soft foam, teacher precut.",no
+Design portfolio,124,124 125 126 132 134,Hazard folder,student,"Criteria, paired trial sheets, revised design and written cues. Formative only.",no
+Stored signal strips,130,130 131 132,Hazard folder,pair,Three Copy records per pair. Save raw and restored strips.,no
+Waves and warnings,116,116,Hazard folder,student,courses/science-grade-6/u05-1/family.md,no
+Front leg,136,136,Private science folder,student,courses/science-grade-6/u06-1/case-136.md,no
+Grip,137,137,Private science folder,student,courses/science-grade-6/u06-1/case-137.md,no
+Stem models,138,138,Private science folder,student,courses/science-grade-6/u06-1/case-138.md,no
+Finger in motion,139,139,Private science folder,student,courses/science-grade-6/u06-1/case-139.md,no
+Hand views,140,140,Private science folder,student,courses/science-grade-6/u06-1/case-140.md,no
+Missing detail,141,141,Private science folder,student,courses/science-grade-6/u06-2/case-141.md,no
+Moss windows,142,142,Private science folder,student,courses/science-grade-6/u06-2/case-142.md,no
+Two tissues,143,143,Private science folder,student,courses/science-grade-6/u06-2/case-143.md,no
+One nerve cell,144,144,Private science folder,student,courses/science-grade-6/u06-2/case-144.md,no
+Trail choice,145,145,Private science folder,student,courses/science-grade-6/u06-2/case-145.md,no
+Two powers,146,146,Private science folder,student,courses/science-grade-6/u06-2/case-146.md,no
+Three labels,147,147,Private science folder,student,courses/science-grade-6/u06-3/case-147.md,no
+Side scrape,149,149,Private science folder,student,courses/science-grade-6/u06-3/case-149.md,no
+Root patch,150,150,Private science folder,student,courses/science-grade-6/u06-3/case-150.md,no
+Two waters,151,151,Private science folder,student,courses/science-grade-6/u06-3/case-151.md,no
+Pond arrivals,152,152,Private science folder,student,courses/science-grade-6/u06-3/case-152.md,no
+Returning edges,153,153,Private science folder,student,courses/science-grade-6/u06-4/case-153.md,no
+A closed pad,154,154,Private science folder,student,courses/science-grade-6/u06-4/case-154.md,no
+Club meeting,156,156,Private science folder,student,courses/science-grade-6/u06-5/case-156.md,no
+Entrance,157,157,Private science folder,student,courses/science-grade-6/u06-5/case-157.md,no
+Change strip,157,157,Private science folder,student,courses/science-grade-6/u06-5/changes.md,no
+Park proposal,158,158,Private science folder,student,courses/science-grade-6/u06-5/case-158.md,no
+Cells and systems / Células y sistemas,136,136,Private science folder,student,courses/science-grade-6/u06-1/family.md,no
+Joint kit,139,139,Science cabinet,group,"Two punched card bones, covered fastener and two short strings per team.",no
+Microscope kit,141,141 142 147 151,Science cabinet,group,"Six scopes with device lights, sealed stem, pond, second plant and mineral slides, trays, five safety glasses per team, lens covers, wipes, soap and towels.",no
+Onion kit,153,153,Science cabinet,group,"One scope, prepared onion slide, plain water, 5 percent saltwater, two droppers, tray, towel and five splash goggles per team. Soap, towels and wipes.",no
+Class models,136,136 137 138 139 140 141 143 144 145 146 149 150 151 152 153 154 156 158,Science cabinet,room,"Question board, dated system poster, evidence display, paper boards, sticky notes and markers.",no
+Access references,158,158,Private science folder,student,courses/science-grade-6/u05-3/criteria.md and courses/science-grade-6/u05-3/access.md,no
+Transfer responses,155,155 156 157,Private science folder,student,Original student page and independent revision. Written feedback before revision.,yes 157
+Tissue photographs,141,141 142 143 144 146 147 151 153 154,Science cabinet,room,Log labeled fields and calibrated bars. Reserve a third skin field for 143 with the reference stem. On 153 use only a matched onion pair. Keep drawing analysis separate.,no
+Tomas and the gap,136,136 137 138 140 145 149 150 152 154 156 158,Private science folder,student,courses/science-grade-6/u06-1/timeline.md,no
+Questions and evidence,136,136 137 138 139 140 143 145 150 152 153 154 158,Private science folder,student,courses/science-grade-6/u06-1/board.md,no
+Parts and jobs,136,136 139 140,Private science folder,student,courses/science-grade-6/u06-1/cards.md,no
+Twelve dated cards,137,137 138 154,Science cabinet,group,courses/science-grade-6/u06-1/events.md,no
+Other changes,137,137,Science cabinet,group,courses/science-grade-6/u06-1/related.md,no
+Two possible bridges,138,138 139,Private science folder,student,courses/science-grade-6/u06-1/sketches.md,no
+Arm structures,139,139,Private science folder,student,courses/science-grade-6/u06-1/arm.md,no
+Foot landmarks,140,140 141,Private science folder,student,courses/science-grade-6/u06-1/landmarks.md,no
+Bench checks,141,141 142 147 151 153,Science cabinet,room,courses/science-grade-6/u06-2/bench.md,no
+Focus steps,141,141 142,Private science folder,student,courses/science-grade-6/u06-2/focus.md,no
+Length strips,141,141,Private science folder,student,courses/science-grade-6/u06-2/ratio.md,no
+Cells across scales,141,141 142 143 144 145 146 147 149 151 154,Private science folder,student,courses/science-grade-6/u06-2/fields.md,no
+Animal tissue fields,143,143 144 145 146 154,Private science folder,student,courses/science-grade-6/u06-2/animal.md,no
+Comparison table,142,142 143 144 146 147,Private science folder,student,courses/science-grade-6/u06-2/comparison.md,no
+Image words,143,143 144 145 146,Private science folder,student,courses/science-grade-6/u06-2/terms.md,no
+Where signals travel,144,144 145 154,Private science folder,student,courses/science-grade-6/u06-2/signals.md,no
+Connections,144,144 145,Private science folder,student,courses/science-grade-6/u06-2/network.md,no
+Comparing cellular scales,146,146,Private science folder,student,courses/science-grade-6/u06-2/scales.md,no
+Comparative cell investigation record,147,147 148 151 152 155 159,Private science folder,student,courses/science-grade-6/u06-3/investigation.md. Written feedback after 148. Clarify on 151. Reuse score only after 152.,yes 152
+History cards,147,147 149 151 152,Private science folder,student,courses/science-grade-6/u06-3/history.md,no
+Four samples,148,148,Private science folder,student,courses/science-grade-6/u06-3/checkpoint.md,no
+Evidence revision,148,148,Private science folder,student,courses/science-grade-6/u06-3/revision.md,no
+Recovery and cell replacement,149,149 150 154,Private science folder,student,courses/science-grade-6/u06-3/recovery.md,no
+Tracking two patches,150,150 154,Private science folder,student,courses/science-grade-6/u06-3/sequence.md,no
+Growth on gel,151,151 152,Private science folder,student,courses/science-grade-6/u06-3/growth.md,no
+Pond algae,151,151 152,Private science folder,student,courses/science-grade-6/u06-3/algae.md,no
+Supply cards,152,152 153 154,Private science folder,student,courses/science-grade-6/u06-3/needs.md,no
+Onion fields,153,153 154,Private science folder,student,courses/science-grade-6/u06-4/onion.md,no
+Plant boundary record,153,153 154 155,Private science folder,student,courses/science-grade-6/u06-4/boundary.md,no
+Coordinated recovery explanation,154,154 155,Private science folder,student,courses/science-grade-6/u06-4/explanation.md,no
+Growth records,155,155,Private science folder,student,courses/science-grade-6/u06-4/transfer.md,no
+Tracer and touch,155,155,Private science folder,student,courses/science-grade-6/u06-4/trial.md,no
+Repair cards,156,156,Private science folder,student,courses/science-grade-6/u06-5/repair.md,no
+Access voices,156,156 157 158,Private science folder,student,courses/science-grade-6/u06-5/accounts.md,no
+Cafeteria plan,157,157 158,Private science folder,student,courses/science-grade-6/u06-5/cafeteria.md,no
+Three requests,158,158,Private science folder,student,courses/science-grade-6/u06-5/requests.md,no
+Five stations,159,159 160,Course check folder,student,"Both sides and individual responses, returned with written cues on day 160.",no
+Station notes,159,159 160,Course check folder,room,Private roster for the eleven items and two revision choices. Keep exit evidence separate.,no
+Revision sheet,160,160,Course check folder,student,Both sides with revised evidence and next learning step. Keep in the student folder.,no

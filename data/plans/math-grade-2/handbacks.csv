@@ -214,7 +214,10 @@ from_day,to_day,what,where,minutes,error,note
 89,91,unit 5 H W P N L and retained F M O C,response,10,,"Lead E then G for five minutes each. Reuse the day 88 record and give free slots to B, D or F."
 89,91,day 89 reading sample,response,0,,Preserve the six actual readings. Leave unsampled components open and hear a fresh unrelated numeral in an available follow-up slot.
 90,91,unit 5 day 90 response retries,response,0,,Give private marked feedback at the start of the assigned block.
+90,91,sC-90Fa sC-90Fb sC-90S1 sC-90S2 sC-90S3 sC-90S4 sC-90S5 sC-90S6 sC-90S7 sC-90S8 sC-90S9 sC-90S10 sC-90S11 sC-90S12 sC-90S13 sC-90S14 sC-90S15 sC-90T sC-90B1 sC-90B2 sC-90B3 sC-90B4 sC-90B5 sC-90Wa sC-90Ws,response,0,,Return privately with written feedback inside the response block. Keep first evidence separate. Use both checks to assign support on day 92.
 91,92,unit 5 day 91 response retries,response,0,,Give private marked feedback before work. Date any remaining need.
+91,92,sC-91Fa sC-91Fb sC-91M1 sC-91M2 sC-91M3 sC-91M4 sC-91H sC-91W sC-91V sC-91N1 sC-91N2 sC-91N3 sC-91N4 sC-91N5 sC-91N6 sC-91N7 sC-91CA sC-91RA sC-91CB sC-91RB sC-91CC sC-91RC sC-91CD sC-91RD sC-91L,response,5,,Return privately with written feedback inside the response block. Keep first evidence separate. Use both checks to assign support on day 92.
+92,93,sC-92X,Warm-up,1,,Return the marked slip privately at the start of the warm-up. Keep the support note with the teacher.
 93,94,s06-X93,Return,5,A,Return privately after any sampled reply. Offer a fresh retry in the named block.
 93,94,day 93 prerequisite marks,Practice,10,,Repair the most common prior gap in parallel groups. Use fresh cards.
 94,95,s06-X94,Return,5,A,Return privately after any sampled reply. Offer a fresh retry in the named block.
@@ -237,7 +240,6 @@ from_day,to_day,what,where,minutes,error,note
 103,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
 104,105,s06-X104,Revision,0,H,Return privately after any sampled reply. Give H/I cards in Totals. Return the coin-name marks here as well.
 104,105,s06-C-am and s06-C-pm labels,Revision,0,,Return with the first clock evidence. The joint revision takes five minutes.
-104,105,s06-P104-coin-1 to s06-P104-coin-3 marks,Revision,0,,Return privately with X104.
 104,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
 105,106,s06-X105,Exchange,0,I,Return privately after any sampled reply. Use H/I cards in Groups.
 105,106,s06-X105b,Exchange,0,,Return privately after any sampled reply. Use H/I cards in Groups.
@@ -350,3 +352,4 @@ from_day,to_day,what,where,minutes,error,note
 158,159,s09-X158 s09-X158b s09-X158c s09-X158d s09-X158e,Warm-up,1,,Return all papers privately alongside familiar facts.
 159,160,s09-X159 s09-X159b,Response,1,O,"Deliver within the first minute of Response, then start parallel repair and revision."
 159,160,s09-S s09-Q1 s09-Q2 s09-Q3 s09-Q4 s09-Q5 s09-Q6 s09-Q7 s09-Q8 s09-Q9 s09-Q10a s09-Q10b s09-Q11 s09-Q12 s09-Q13 s09-Q14,Response,9,,"Return all story, picture and equation pages with written feedback. The first parallel round includes this return and the exit return. Follow with B/D/O and date revisions. Keep originals."
+104,105,s06-P104-coin-1 s06-P104-coin-2 s06-P104-coin-3,Revision,0,,Return all three coin-name marks privately with X104 in the same five-minute revision block.

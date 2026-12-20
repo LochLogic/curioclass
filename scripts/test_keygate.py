@@ -134,7 +134,7 @@ def test_draw():
             self.events.append(('reader',))
             return dict(limit=False, last='finished')
 
-        def commit(self, *args):
+        def commit(self, *args, **kw):
             return ''
 
         def usage_row(self, *args):

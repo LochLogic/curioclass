@@ -1,0 +1,20 @@
+STATUS: PASS
+Line: unit music-grades-9-to-12 19
+
+I read docs/courses/music-grades-9-to-12/s19.md (days 593 to 638) in full, with its plan_facts merged view, the unit 19 row of frame.md, its Grade 12 and leave-out rules, scope-and-sequence.md unit 19, the days.csv rows 593 to 640 (kinds and goals), and the shared course documents. `unitplan.py check` passes. The kinds (3/14/23/3/3 = 46), checkpoints 608 and 624, the showing on 628, respond days 609, 625 and 630, and the end-of-unit evidence (program notes, rehearsal plans, program as shared) agree with the frame and S&S. The earlier FIRM is closed. The fluency days after the showing in days.csv are 632, 633, 635, 636, 637 and 638, so the frame's "last fluency days (up to five)" are 633, 635, 636, 637 and 638, which is what line 77 now folds, latest first. The check arithmetic holds. With devices, 8 live x 4 min = 32 min and the rest are scored from takes after the session. In a no-device room, 16 x 2 min = 32 min on the day, and the other 14 are scored at 7 a day on the two days before (at most 8 x 2 = 16 min each). The marking load is shown (30 x 3 min for 608; 30 x 4 min for 624 and 628). Day minutes add to 45 on 609/625/630 (3+5+27+7+3) and on 624/628 (3+5+32+5). Sources I opened: the LOC blog (Joplin and Stark sent two copies to the Copyright Office in 1899, both held by the Music Division; Sedalia's Maple Leaf Club); IMSLP *Atraente* (1877, solo piano polka, scores public domain); IMSLP *Kinderszenen* (1838, Breitkopf first edition public domain, No. 7 Träumerei); IMSLP Cello Suites (1717 to 1723, solo cello, older editions public domain). A grep finds Träumerei nowhere else in the course. The revisits check out: Joplin in s01, Gonzaga in s08 and days.csv 207, and the Bach Prelude in s15 and days.csv 453. No FIRM remains.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| s19.md:29 | SOFT | other | The memory spans still leave gaps. `expression-map` is withdrawn on 616 with memory 619 to 628 (616 to 618 not named), and `practice-plan` is withdrawn on 618 with memory 620 to 628 (618 and 619 not named). | Make them "withdrawn 616, memory 616 to 628" and "withdrawn 618, memory 618 to 628". |
+| s19.md:22 | SOFT | source | "Sedalia, Missouri" as the place of the work rests on memory and on Unit 1. The opened LOC blog names Sedalia only as the possible source of the title (the Maple Leaf Club) and does not say the piece was written or published there. | Either cite a page that gives Sedalia as the place of publication (John Stark, Sedalia, 1899) or write "(Missouri, United States, 1899; title perhaps after Sedalia's Maple Leaf Club, LOC blog)". |
+| s19.md:21 | SOFT | content | "Germany, c. 1720": the suites date from 1717 to 1723 (IMSLP), from Bach's Köthen years, when Germany was not yet a country. | Make it "(Köthen, German lands, c. 1717 to 1723, solo cello)". |
+
+Counts: 0 FIRM, 3 SOFT.
+Data fixes for the lead: none.
+For the layer above: none.
+Checked / not checked:
+- Checked: unitplan check PASS; the merged view; days.csv kinds for 593 to 640 and the fold days; the frame unit 19 row, Grade 12 rule and leave-out rule; S&S unit 19; the check and marking arithmetic; the minutes on 609, 624, 625, 628 and 630; consent, 18+, no solo, no face or voice, venue check, cables on 624, 628 and 631, voice rest on 610, 618, 623 and 626; Träumerei and the revisit works by grep. Pages opened 2026-12-19/20: LOC blog on the Maple Leaf Rag; IMSLP *Atraente*, *Kinderszenen* and the Cello Suites.
+- Not checked: the IMSLP PDFs themselves (marked browser check in the plan); a loc.gov score item page; the NASM/PAMA PDFs; whether the Level 4 year-end sitting (day 639) uses a different unseen excerpt from day 635 (that sits in the year-end check, not this plan); the Spanish note beyond a light read.
+The read found 0 FIRM. This is a no-edit final: nothing was changed.
+
+<!-- read-hashes {"unit:music-grades-9-to-12:19": {"docs/courses/music-grades-9-to-12/s19.md": "ec6016fe478b6d71"}} -->

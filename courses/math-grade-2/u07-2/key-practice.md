@@ -30,4 +30,4 @@ Find 556 + 202. 758. Find 711 + 128. 839. Find 316 + 245. 561. Find 457 + 172. 6
 
 436 + 278 = ____ 714. 744 + 186 = ____ 930.
 
-Day 118: the three fitted records all show 923. Day 120: the three partial sums are 700, 150 and 8 in either order, so the total is 858.
+Day 118: the three fitted records all show 923. Day 120: the three partial sums are 700, 150 and 6 in either order, so the total is 856.

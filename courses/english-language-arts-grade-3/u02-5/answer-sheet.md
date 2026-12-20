@@ -9,19 +9,19 @@ credit: ours
 
 Name __________   Read pages 8 and 9 alone.
 
-Main idea
+Write the main idea of this section
 
 __________________________________________
 
 __________________________________________
 
-Two supporting details
+Give two details that support the main idea
 
 __________________________________________
 
 __________________________________________
 
-What the foot drawing and the words show together
+Use the webbed-foot drawing and the Toes paragraph to write what webbing does
 
 __________________________________________
 

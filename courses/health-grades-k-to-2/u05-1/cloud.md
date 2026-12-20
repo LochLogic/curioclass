@@ -1,0 +1,11 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 5.1
+stretch: 5
+version: draft 1
+credit: ours
+teacher_note: Keep folded with the day 25 half slip. Read from the adult prompts.
+---
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="450" viewBox="0 0 400 450" style="width:100%;max-width:6.4in;height:auto" stroke="#193949" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Library thought cloud"><g transform="translate(8 2) scale(0.78)"><circle cx="40" cy="32" r="22"/><path d="M19 23Q14 8 27 11Q31 0 40 9Q52 0 54 11Q69 10 61 24M31 30h1M48 30h1M33 40q7 0 14 0M10 76Q14 54 40 54Q66 54 70 76Z"/></g><g transform="translate(312 0) scale(0.8)"><rect x="4" y="6" width="72" height="68" rx="1"/><path d="M4 40H76M15 40V14H26V40M36 40V11H45V40M60 40L50 17L59 13L69 36ZM14 74V47H29V74M35 74V51H46V74M53 74V45H61V74"/></g><g transform="translate(8 102) scale(0.64)"><path d="M8 12H72V55H42L21 70L25 55H8Z M20 27H60M20 38H51"/></g><g transform="translate(106 68) scale(0.64)"><g transform="translate(0 5) scale(0.8)"><circle cx="40" cy="32" r="22"/><path d="M19 22Q39 1 61 22M18 25L10 62H21M62 25L70 62H59M31 30h1M48 30h1M33 40q7 0 14 0M10 76Q14 54 40 54Q66 54 70 76Z"/></g><g transform="translate(46 7) scale(0.5)"><path d="M17 38C8 0 71 0 60 36C58 45 48 45 47 57C44 77 24 72 25 56M27 31C29 13 59 24 43 37Q34 42 37 50"/></g></g><g transform="translate(214 107) scale(0.64)"><circle cx="40" cy="38" r="28"/><path d="M30 32h1M49 32h1M29 48q11 0 22 0"/><path d="M21 48H59M36 65V43Q40 39 44 43V65"/></g><g transform="translate(321 64) scale(0.64)"><path d="M40 22Q25 10 5 15V64Q25 59 40 70Q55 59 75 64V15Q55 10 40 22V70"/></g><g transform="translate(72 158) scale(0.64)"><path d="M30 39H5L16 28M5 39L16 50M50 39H75L64 28M75 39L64 50M40 13V66"/></g><g transform="translate(166 147) scale(0.64)"><path d="M40 7L46 29L69 18L56 41L72 56L48 53L40 75L33 53L8 56L23 41L10 18L34 29Z"/></g><g transform="translate(284 157) scale(0.64)"><path d="M40 7L46 29L69 18L56 41L72 56L48 53L40 75L33 53L8 56L23 41L10 18L34 29Z"/><path d="M6 74L74 6"/></g><path transform="translate(0 35)" d="M39 257C0 192 100 193 120 211Q187 177 231 211Q324 179 334 226Q411 235 370 286Q416 364 332 370Q310 420 222 387Q140 420 104 385Q9 405 28 337Q-10 292 39 257Z"/><circle cx="18" cy="237" r="4"/><circle cx="30" cy="246" r="7"/></svg>

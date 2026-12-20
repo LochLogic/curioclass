@@ -71,9 +71,27 @@ way:
   change after that, it runs a DAY rewrite job for the written days no Claude read holds, before the section's
   contributor read. Rewrites run inside the ahead cap's wait, so the cap never holds them. A section written before
   the switch takes its current hashes as its baseline.
+- Fix rounds are the PC's `CURIO_FIX_ROUNDS` (default 1; Lemay 2026-12-20). At N, a contributor FAIL gets up to N
+  Codex fix rounds, each followed by a cold re-read (a fresh Codex session on the same brief, no earlier report). The
+  loop stops at the first clean re-read, a fix round that changes no file, a round whose FIRM count does not drop, or
+  round N; the FAIL then waits for Claude. Contributor reads are never final and never turn a core node green.
+- A reads-only lane runs from a `build/lanes/<lane>/READS_ONLY` file (or `CURIO_READS_ONLY`, same values as
+  `CURIO_LANE_READS`; Lemay 2026-12-20). It runs no queue job, only the contributor read and fix loop over every
+  section of its courses that is not green and not awaiting Claude: Claude FAILs first, then contributor FAILs, then
+  unread sections, its own sections oldest first, then the others (the word `mine` in the file limits it to its own).
+  It skips chain sections under a unit that is not green and units a `unit/` branch claims, waits at the soft floor,
+  and ends with a summary in run.log when nothing is left.
+- `CURIO_AHEAD_GREEN_PARENT=1` (Lemay 2026-12-20): a section whose unit plan a Claude read holds (a trusted final in a
+  chain course) does not count toward `CURIO_AHEAD`; the cap holds under any other unit.
+- `scripts/firstpass.py [--since D] [--before D] [--full]` is the measure: the share of Claude closing-read episodes
+  that pass first time, by subject. Its "clean" rate also fails a first PASS whose report lists a FIRM fixed in place.
 - Lanes stop softly with a `STOP` file; a hard stop of the task leaves the runner's python alive (end it by PID).
 - Lane `plan-fix`, DATA and DAY jobs can turn a green unit plan or scope "changed"; the lead re-greens them with a
   short delta read (pipeline/FINAL-READS.md, "Lane runs and re-greens").
+- A lane job never changes the scope's own days.csv columns, and a CLEANUP job or key prep fix never changes a page a
+  read holds (Lemay 2026-12-19 and 2026-12-20). The runner puts such edits back and keeps them, committed with the
+  job, in docs/reviews/<course>/: scope-proposals.csv (cells), held-proposals.csv and held-proposals/*.patch (held
+  pages). A pass after the run applies or drops each one, with a read for any it applies.
 - Restarting a lane is on purpose, on the owner's word for that run (2026-12-15: all lanes but math disabled, their
   task definitions kept).
 

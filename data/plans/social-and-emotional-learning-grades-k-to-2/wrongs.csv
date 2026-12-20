@@ -39,3 +39,174 @@ s01-P4-1,No chalk.,,,K,Only names the problem.
 s01-P4-2,It tells us which class she is in.,,,x,A shared interest alone cannot identify a class.
 s01-P5-1,Mimes drumming alone.,,,H,The interest alone does not show classmates.
 s01-P5-2,You’re nice.,,,N,General praise leaves out the action.
+s02-X9,Happy.,,,D,The response misses the pictured expression.
+s02-X10,Happy because the flag went up.,,,E,A detail is mistaken for the event that led to the feeling.
+s02-X11a,The bench.,,,C,The child has not located evidence on the face.
+s02-X11b,Scared because of the bench.,,,E,A detail is mistaken for the event that led to the feeling.
+s02-X12,Moves straight onto the stamp.,,,F,The stop is missing before the action.
+s02-X13,Just stop.,,,A,The second step is missing.
+s02-X13,"Breathe, then stop.",,,B,The step order is reversed.
+s02-X14a,Snatching the page.,,,F,The stop is missing before the action.
+s02-X14b,Shove the sheet off.,,,G,The next move pushes the object away.
+s02-X15a,Waits for a second sign.,,,H,The first signal has not been linked to the first action.
+s02-X15b,Circle then square.,,,I,The child has not used the picture order.
+s02-X15b,Square alone.,,,J,The mat remains out.
+s02-X16a,Moves to another bin.,,,K,The pictured finish has not been used.
+s02-X16a,Starts a stripe pattern.,,,K,The pictured finish has not been used.
+s02-X16b,Let the puppet decide.,,,M,The child has yet to use their own turn to choose in the scene.
+s02-X17a,Wait for another sign.,,,H,The first signal has not been linked to the first action.
+s02-X17b,Go play a different game.,,,K,The pictured finish has not been used.
+s02-X17c,Mat first.,,,I,The child has not used the picture order.
+s02-X17c,Put away flowers only.,,,J,The mat remains out.
+s02-X17d,Let the puppet pick.,,,M,The child has yet to use their own turn to choose in the scene.
+s02-E1,Pauses and returns to work without the breath.,,,A,The second step is missing.
+s02-E1,Breathes then pauses.,,,B,The step order is reversed.
+s02-X18,Waits for another signal.,,,H,The first signal has not been linked to the first action.
+s02-E1b,Pauses and returns to work without the breath.,,,A,The second step is missing.
+s02-E1b,Breathes then pauses.,,,B,The step order is reversed.
+s02-E2a,Happy.,,,D,The response misses the pictured expression.
+s02-E2b,The doorway.,,,C,The child has not located evidence on the face.
+s02-E3a,Mad instead of a feeling that matches the smile.,,,x,The response misses the pictured expression.
+s02-E3b,The blue towel.,,,E,A detail is mistaken for the event that led to the feeling.
+s02-E5a,Reaches immediately.,,,F,The stop is missing before the action.
+s02-E5b,"A, reaching at once.",,,F,The stop is missing before the action.
+s02-E5b,"C, pushing the marker off.",,,G,The next move pushes the object away.
+s02-E4,Reaches for another block.,,,F,The stop is missing before the action.
+s02-E6,"Left, waits for the second sign.",,,H,The first signal has not been linked to the first action.
+s02-E7,"Middle, mat first.",,,I,The child has not used the picture order.
+s02-E7,"Right, mat still out.",,,J,The mat remains out.
+s02-E8,Switches games with the peg loose.,,,K,The pictured finish has not been used.
+s02-E9,Waits for the puppet to choose.,,,M,The child has yet to use their own turn to choose in the scene.
+s02-E9,Chooses cups but leaves them stacked.,,,L,The child has yet to link the choice to an action.
+s02-X20a,Stops alone.,,,A,Use the corresponding repair contrast for this rehearsal.
+s02-X20b,Pauses and pushes it farther.,,,G,Use the corresponding repair contrast for this rehearsal.
+s02-X20c,Chooses happy.,,,D,Use the corresponding repair contrast for this rehearsal.
+s02-X20d,Points to the screen.,,,C,Use the corresponding repair contrast for this rehearsal.
+s02-X20e,Names only the screen color.,,,E,Use the corresponding repair contrast for this rehearsal.
+s02-X20f,Waits for another sign.,,,H,Use the corresponding repair contrast for this rehearsal.
+s02-X20g,Leaves the last lantern to switch jobs.,,,K,Use the corresponding repair contrast for this rehearsal.
+s02-X20h,Moves the mat first.,,,I,Use the corresponding repair contrast for this rehearsal.
+s02-X20i,Names a job without trying it.,,,L,Use the corresponding repair contrast for this rehearsal.
+s02-P9-1,Signals while the adult is still speaking.,,,x,Wait for the end of the voice or sign.
+s02-P9-2,The window alone tells us.,,,C,Accept pointing between an expression and the event. A face is only a clue.
+s02-P9-3,The puppet took paper.,,,x,Accept pointing to the rattling window. The paper went earlier.
+s02-P10-1,Matches the grin.,,,D,Accept a frown gesture. Save the grin for the return.
+s02-P10-2,Raises the lowered eyes and frown.,,,x,Use the wide eyes from the gust in this story.
+s02-P11-1,Points to the curtain.,,,E,Accept a returning motion for the bird. The curtain stayed still.
+s02-P11-2,Two fingers for the mouth.,,,x,The face is a clue to the feeling. The puzzle has the gap.
+s02-P12-1,Frames the curtain.,,,C,Also accept the grin or a point to either feature.
+s02-P12-2,One finger for reaching.,,,A,Show the second step before taking a turn.
+s02-P13-1,Twists at once.,,,F,Accept any clear pause before the twist.
+s02-P13-2,Balloon first.,,,B,Accept indicating still hands without lifting a card.
+s02-P14-1,Stops alone.,,,A,Look for the gesture after stillness. No breath is required.
+s02-P14-2,One finger for rebuilding.,,,A,Rebuilding can follow the balloon.
+s02-P15-1,Grabs immediately.,,,F,Use empty hands and accept a gesture for righting the cup.
+s02-P15-2,The mat.,,,I,The book rests on the mat until it goes into the tray.
+s02-P16-1,Waits for another sign.,,,H,Accept beginning to take out the book. Leave unclear timing blank.
+s02-P16-2,One finger for changing jobs.,,,K,Turning the piece can line up the rays.
+s02-P17-1,Changes jobs with a gap.,,,K,"Look for a whole sun, regardless of pace."
+s02-P17-2,Points to the cleanup tray instead.,,,x,The next space is beside the last piece placed.
+s02-P18-1,Shows the balloon before stopping.,,,B,An easy breath after a pause also works. Offer gestures first.
+s02-P18-2,Points under a full tray.,,,x,Accept any clear place large enough to begin.
+sC-E211,Calls “Hoo!” during the gap before the pass.,,,C,The voice stopped but the spoon has not arrived.
+sC-E211,Waits for the spoon but says “I skipped listening.”,,,L,Check attention separately from the pass.
+sC-E212,Office staff,,,M,Confuses used-up clay with lost property.
+sC-E212,Nurse,,,E,No one needs help with a hurt.
+sC-E213,“I’m fishing now.”,,,A,Announces entry.
+sC-E213,“Can I keep the rod?”,,,I,Asks only for equipment.
+sC-X22a,Rows before the handoff.,,,C,Starts on the voice alone.
+sC-X22a,"After the pass, mimes swimming instead.",,,L,Misses the changed message.
+sC-X22b,Teacher,,,F,Treats found property like class supplies.
+sC-X22b,Nurse,,,E,A found scarf is not a hurt.
+sC-X22c,“I’m in charge of the pins.”,,,A,Takes a role without asking.
+sC-X22c,“Can I have that ball to keep?”,,,I,Seeks the object alone.
+s03-X23a,Fix the cart with the wheel.,,,B,Uses a picture for another job.
+s03-X23b,Wears yellow.,,,A,Names clothing alone.
+s03-X23c,The cart will be out of the way.,,,E,Gives only a benefit.
+s03-P24a,Draws before choosing.,,,J,Reverses the order.
+s03-P24b,Chooses and says the job ends there.,,,C,Explicitly stops before drawing.
+s03-X24a,Pockets both.,,,D,Hides the event.
+s03-X24b,A fair game alone.,,,E,Gives only a benefit.
+s03-X25a,It was like that.,,,D,Hides the event.
+s03-X25b,The maze will work again.,,,E,Gives only a benefit.
+s03-X25c,Wear boots.,,,A,Names clothing alone.
+s03-X26a,Just say I can.,,,F,Offers words alone.
+s03-X26b,Jo should finish alone.,,,G,Rules out a helper.
+s03-X26c,Two rushed taps together.,,,K,Keeps the rushed pace.
+s03-X27a,Say I can do it and stop.,,,F,Offers words alone.
+s03-X27b,Bea should do it alone.,,,G,Rules out a helper.
+s03-E1a,Just believe you can.,,,F,Offers words alone.
+s03-E1b,Finish alone.,,,G,Rules out a helper.
+s03-X28a,A cheer alone.,,,F,Offers words alone.
+s03-X28b,Nobody.,,,G,Rules out a helper.
+s03-E1c,Just believe you can.,,,F,Offers words alone.
+s03-E1d,Finish alone.,,,G,Rules out a helper.
+s03-E2,Marks the blue shirt alone.,,,A,Names clothing alone.
+s03-E3,Page B covers the tear.,,,B,Uses a picture for another job.
+s03-E4a,Found it bent.,,,D,Hides the event.
+s03-E4b,The adult can fix it.,,,E,Gives only a benefit.
+s03-E5a,An I can bubble alone.,,,F,Offers words alone.
+s03-E5b,Jin alone.,,,G,Rules out a helper.
+s03-E6a,Pause tip.,,,L,Exchanges the two causes.
+s03-E6a,Drink break.,,,M,Picks the unrelated event.
+s03-E6a,It worked on the first try.,,,H,Explicitly denies earlier attempts.
+s03-E6b,Repeated tries.,,,L,Exchanges the two causes.
+s03-E6b,Drink break.,,,M,Picks the unrelated event.
+s03-E6b,The tip did nothing.,,,I,Explicitly denies help.
+s03-X30a,Shows the hat alone.,,,A,Names clothing alone.
+s03-X30b,Patch a hole.,,,B,Uses a picture for another job.
+s03-X30c,Draws first.,,,J,Reverses the order.
+s03-X30d,Explicitly stops after picking.,,,C,Explicitly stops before drawing.
+s03-X30e,Roll it up to hide it.,,,D,Hides the event.
+s03-X30f,A fresh poster alone.,,,E,Gives only a benefit.
+s03-X30g,I can alone.,,,F,Offers words alone.
+s03-X30h,Finish alone.,,,G,Rules out a helper.
+s03-X30i,First try.,,,H,Explicitly denies earlier attempts.
+s03-X30i,Brush tip.,,,L,Exchanges the two causes.
+s03-X30i,Drink.,,,M,Picks the unrelated event.
+s03-X30j,The tip did nothing.,,,I,Explicitly denies help.
+s03-X30j,Many tries alone.,,,L,Exchanges the two causes.
+s03-X30j,Drink.,,,M,Picks the unrelated event.
+s03-P23-1,A cup.,,,x,Accept a folding motion that shows making the tray.
+s03-P24-1,She can wave it right away.,,,x,Accept time spent showing or fixing the tear.
+s03-P26-1,It worked the first time.,,,x,Accept repeated attempts shown by tracing the pictures.
+s03-P27-1,Just say I can.,,,F,Accept any workable paper support.
+s03-P23-2,Reaches without stopping.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P24-2,Reaches right away.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P25-2,Shows the balloon first.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P26-2,Moves to grab the pencil instead.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P27-2,Bounces the figure straight to the pencil.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P28-2,Reaches first and pauses later.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s04-X31,Scared linked only to the tall slide.,,,A,"Accept any plausible link, including excited with wide eyes. Teaching only."
+s04-X32a,Bea wants the hat.,,,B,Accept the object or a fitting action. Judge this panel alone.
+s04-X32b,Max wants the boot.,,,B,Accept the object or a fitting action. Judge this panel alone.
+s04-X33,Points to the finger and stops.,,,C,A check-in by sign or voice counts. Moving close alone is unclear.
+s04-X34,Thank you alone.,,,D,Credit thanks naming or picturing stacking or moving mats. Teaching only.
+s04-X35,You hate paths.,,,E,"Accept a direct question about liking or playing chalk paths, including pointing a question symbol from puppet to child and path. A vague invitation needs clarification."
+s04-X36,Thanks with no act.,,,D,Instruction only. Accept a thanks sign and a drawing of the tie around the stem. Read before assembly.
+s04-P36-X2,You’ll sit out.,,,E,"Instruction only. Credit a question about joining the pictured game, including a question sign directed to the newcomer with the ribbon game. An object offer alone leaves play unclear."
+s04-P36-X3,Only puts the cap back.,,,F,"Instruction only. Accept any plausible benefit, including keeping ink off belongings."
+s04-E4a,Only names the hurt.,,,C,Accept a check-in sign or words or a move to fetch help. Watch once per child across both days. Keep separate from the page.
+s04-E4b,Only names the hurt.,,,C,Accept a check-in sign or words or a move to fetch help. Watch once per child across both days. Keep separate from the page.
+s04-E5a,Names only the torn kite.,,,A,Accept any plausible feeling. Read with 5b as one link. Do not deduct twice.
+s04-E5b,Circles only the torn kite.,,,A,"Credit any visible face or body detail supporting the child’s own feeling, including lowered head for disappointment. Record one linked step."
+s04-E6a,Val wants water.,,,B,Accept dipping the brush or painting with red. Judge each reach separately.
+s04-E6b,Jo wants red paint.,,,B,Accept rinsing or filling the cup. Judge each reach separately.
+s04-E7,Their knee hurts.,,,C,Credit a fitting act including getting a grown-up. Record apart from the live turn.
+s04-E8,Thank you alone.,,,D,Credit gratitude tied to the repair in any mode.
+s04-E9,Ask a friend whether Ren likes building.,,,E,Middle choice. Asking Ren about cleanup checks a different idea.
+s04-E10,Leave a gap.,,,F,Accept putting a book back or any workable use of the space.
+s04-X38a,Sad because of the crown alone.,,,A,Unscored private retry. Link any plausible feeling to a visible clue.
+s04-X38b,The prop.,,,B,Unscored private retry. Accept reaching for the crown.
+s04-X38c,The crown.,,,B,Unscored private retry. Accept picking up the prop.
+s04-X38d,Points to the chin only.,,,C,Unscored private retry. Accept checking in too.
+s04-X38e,Thanks alone.,,,D,Unscored private retry. Credit any thanks identifying the act.
+s04-X38f,You will watch.,,,E,Unscored private retry. Ask the newcomer directly about dancing.
+s04-X38g,Stay on spots.,,,F,Unscored private retry. Accept a fitting benefit of spacing.
+s04-P31-1,Points to the frown.,,,x,Accept tracing or naming a smile. Match visible features only.
+s04-P32-1,Chooses the grin.,,,x,Accept any chart match with a similar mouth or a traced frown.
+s04-P33-1,Repeats the reach to the swing.,,,B,Look for a change from the swing toward the seat.
+s04-P34-1,Goes straight to the balloon motion.,,,x,"Accept an easy pause or signal. If unit 2 was skipped, model the single gesture and leave unmarked."
+s04-P35-1,Takes books away to borrow.,,,x,A return gesture is enough here. Save the thanks for rehearsal.
+s04-P36-1,Thanks with no sign of the job.,,,D,Accept thanks paired with a handoff gesture.
+s04-P32-2,Points only to the parade flags.,,,A,Any visible face or body detail that supports a reading counts. Cover scenery for a retry.
