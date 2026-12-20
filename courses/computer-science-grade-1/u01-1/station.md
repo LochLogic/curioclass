@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Six views per copy. Print up to three copies per child for all 14 clues. Save unused views. Cut rows into individual views. Stack one fresh view per missed clue in read order. Use a separate view for each mark.
+teacher_note: Six views per copy. Print up to three copies per child for all 14 clues. Save unused views. Cut rows into individual views. Before class write each clue's number in a corner of its view in pencil, never on the picture. Stack one fresh view per missed clue in number order. Use a separate view for each mark. Say the number, then the clue: 1 Mark the camera. 2 Mark the touchpad. 3 Mark the headphones. 4 Mark the speaker. 5 Mark the keyboard. 6 Mark the screen. 7 Mark the microphone. 8 Mark what lets you take a picture. 9 Mark what lets you steer by sliding a finger on a flat pad. 10 Mark what lets you hear through ear cups. 11 Mark what lets you play sound into the room. 12 Mark what lets you type letters. 13 Mark what lets you see words. 14 Mark what lets you pick up sound. A child marks only the view with the number called and waits otherwise.
 ---
 # Find it
 

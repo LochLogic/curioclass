@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 5.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 31 only. Cut and shuffle each row separately. Kitchen phones from behind, then computers for drawing from the front.
+teacher_note: Day 31 first use. Keep each child's sheet for open turns and the private return on day 32. Cut and shuffle each row separately. Kitchen phones from behind, then computers for drawing from the front.
 ---
 # Two pairs
 
