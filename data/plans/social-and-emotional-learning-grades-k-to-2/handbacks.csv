@@ -38,3 +38,16 @@ from_day,to_day,what,where,minutes,error,note
 36,38,s04-X36 s04-P36-X2 s04-P36-X3 s04-E4a,repair,3,,Return individual messages and witnessed moves. Retry with drums and the puppet show. Give everyone a retry. Leave unseen turns blank.
 37,38,s04-E4b s04-E5a s04-E5b s04-E6a s04-E6b s04-E7 s04-E8 s04-E9 s04-E10,repair,4,,Return the page and remaining puppet cues. Give each group its routed contrast. Give everyone a retry. Leave unseen turns blank.
 38,40,s04-X38a s04-X38b s04-X38c s04-X38d s04-X38e s04-X38f s04-X38g,Warm-up: E39 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+39,40,s05-X39,own,5,,Return privately. Give everyone a retry with puzzle greeting.
+40,41,s05-X40,Warm-up,5,,Return privately. Give everyone a retry with gear parade.
+41,42,s05-X41,own,5,,Return privately. Give everyone a retry with nearby puzzle worker.
+42,43,s05-X42,own,5,,Return privately. Give everyone a retry with bench.
+43,44,s05-X43,own,5,,Return privately. Give everyone a retry with hoop.
+44,45,s05-X44,Warm-up,5,,Return privately. Give everyone a retry with bench with moved helper.
+45,46,s05-X45,own,5,,Return privately. Give everyone a retry with hoop request.
+46,47,s05-X46,Warm-up,5,,Return privately. Give everyone a retry with garden.
+47,48,s05-X47,Warm-up,1,,"Return privately. Give everyone a retry with pass and Ampe after solo tries, continuing in Together and center play."
+48,49,s05-X48 s05-X48b s05-P48-X2,Warm-up,1,,Return privately. Give everyone a retry with private figure retry before check.
+48,50,s05-E3,return,3,,Include remaining day 49 turns. Return only after all have finished. Retry with cart and spoon.
+49,50,s05-E4 s05-E5a s05-E5b s05-E6a s05-E6b s05-E7 s05-E8a s05-E8b s05-E9 s05-E10a s05-E10b s05-E11a s05-E11b,repair,8,,Return privately. Give everyone a retry with two rounds then picnic retry.
+50,54,s05-X50a s05-X50b s05-X50c s05-X50d s05-X50e s05-X50f s05-X50g s05-X50h s05-X50i s05-X50j s05-X50k,Warm-up: E53 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
