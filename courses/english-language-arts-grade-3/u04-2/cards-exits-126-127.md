@@ -9,7 +9,7 @@ credit: ours
 
 Keep the cards covered until the individual turn. Give each child the matching slip or Exit box. Read the card twice. Keep keys separate. Use blank paper for the Skills ticket and display only the unsplit word after dictation.
 
-- **Day 126 (s04-X126v2), individual slip.** A is from Water on Earth. It says: "Supply can shrink, too. When little rain falls, rivers and wells may hold less water." B is from Water Paths in Kitui County. It says: "Rain comes in seasons, and many rivers hold water only after a storm. ... some rivers and ponds had started to dry up after the poor rains." Ask: Write one important point both texts share.
+- **Day 126 (s04-X126v2), individual slip.** A is from Water on Earth. It says: "Supply can shrink, too. When little rain falls, rivers and wells may hold less water." B is from Water Paths in Kitui County. It says: "Rain comes in two wet seasons. Many rivers flow only in wet weather. ... The long rains had brought too little water to some areas." Ask: Write one important point both texts share.
 
 - **Day 126 (s04-X126bv2), Exit box.** Use texts A and B on your slip. Write one detail only B has.
 
