@@ -10,7 +10,7 @@ credit: ours
 
 - s08-P141-1. Fills the whole rectangle with three rows of four matching squares.
 - s08-P142-1. Joins opposite marks through both guides to form aligned equal squares.
-- s08-P142-2. Labels twelve on the taller rectangle and four on the square.
+- s08-P142-2. Labels twelve on the larger rectangle and four on the square.
 - s08-P141-calc2. 88
 - s08-P141-calc3. 32
 
