@@ -53,3 +53,7 @@ How pollen moves. A butterfly does not look for pollen. It moves pollen by accid
 ## Print: day 80, from article 01-d
 
 Some flowers open after dark. Bats that drink nectar feed at night. The flowers they visit are often large, pale or white, and strong smelling. These flowers hold plenty of watery nectar.
+
+## Print: day 78, the home slip, from article 01-c
+
+For the grown-up to read aloud twice at home. Hand it out after the exit, never before. Paragraph 1. Butterflies visit in the daytime. A butterfly probes a flower for nectar. Nectar is its energy food. Adult monarch butterflies sip from many kinds of flowers. Paragraph 4. A big difference. Butterflies pick up less pollen than bees do. They are not as good at moving pollen between plants. But they still help many plants.
