@@ -16,7 +16,7 @@ Say “We made these scenes up for practice.” Keep the talk about classroom pi
 
 ## Tell and ask
 
-Read every word aloud. Sit knee to knee. Start with a fact on day 161. Add a question and an answer the next day. Say back what you heard. Trade roles. Allow three minutes each way before drawing. Point to what proves a fact. Compare “They can move bricks” with “Pueden mover ladrillos.” The second line leaves the subject understood. Show two actions with “Primero toma el libro. Luego abre el libro.”
+Read every word aloud. Sit knee to knee. Start with a fact on day 161. Add a question and an answer the next day. Say back what you heard. Trade roles. Allow three minutes each way before drawing, except 171 and 175: one three-minute round, then five minutes sharing the pen. Point to what proves a fact. Compare “They can move bricks” with “Pueden mover ladrillos.” The second line leaves the subject understood. Show two actions with “Primero toma el libro. Luego abre el libro.”
 
 Welcome planning and captions in any language. Separate meaning from the English used. Never mark accent, dialect or home language wrong. Keep signs, raised outlines, eye gaze, usual aids and exact scribing. Let newcomers try privately with a picture. Ask experienced speakers to help a reader who missed the demonstration.
 
