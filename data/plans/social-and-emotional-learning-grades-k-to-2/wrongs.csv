@@ -260,3 +260,18 @@ s05-X50h,Looks away and loses the guide.,,,N,Unscored private retry. Accept trac
 s05-X50i,Calls over the storyteller.,,,F,Unscored private retry. Use quiet nearby volume.
 s05-X50j,Both pairs jump.,,,K,Unscored private retry. Accept coordination on a beat.
 s05-X50k,They move exactly alike.,,,O,Unscored private retry. Accept another accurate action contrast.
+s05-P39-1,Starts speaking over Mina.,,,x,Accept any sign of listening until Mina finishes. No eye contact needed.
+s05-P39-2,Grabs immediately.,,,x,Accept still hands then a hand opening and closing.
+s05-P40-1,Interrupts before the pass.,,,x,Listening by sound works. Accept stillness until the spoon changes hands.
+s05-P41-1,Speeds ahead.,,,E,"Accept short steps, a pause or checking back."
+s05-P42-1,Names only the paper.,,,x,"Accept any plausible feeling by face, sign or word."
+s05-P42-2,Points away from the puppet.,,,x,"Accept a visible feature supporting the reading, including the frown."
+s05-P43-1,Pulls at the flap immediately.,,,x,Accept a pause and an opening and closing hand.
+s05-P44-1,Folds again at once.,,,x,Accept a visible stop or a gentle breath before retrying.
+s05-P45-1,Ren keeps riding.,,,C,Accept pointing to Kit or handing Kit the swing.
+s05-P46-1,Names only the bubbles.,,,x,"Accept any plausible feeling shown by expression, sign or word."
+s05-P47-1,Chooses a different hat color.,,,A,Credit entry for the bareheaded puppet without adding any hat.
+s05-P41-2,Turns to the crowd and loses the guide.,,,N,Accept following the sound of the guide or a tactile cue.
+s05-P45-2,Says no but stays on the bench.,,,H,Accept a spoken or signed refusal and any figure walk to help. Check the moves separately.
+s05-P48-1,Lets the puppet join under Green shirts only.,,,x,Accept moving the puppet only under the open rule. Show the two rules separately.
+s05-P45-2,Walks away without refusing.,,,M,Check for a spoken or signed refusal before the walk.
