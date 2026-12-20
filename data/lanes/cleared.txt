@@ -18,3 +18,4 @@ proof:physical-education   # Lemay 2026-12-15 "Yes, go." after Claude proof read
 proof:eld   # Lemay 2026-12-15 "Yes, go." after Claude proof reads (all PASS)
 r2:math   # Lemay 2026-12-19 "Yes to both" after Claude R2 reads (docs/reviews/day-engines/r2-math-ela-2026-12-19.md)
 r2:ela   # Lemay 2026-12-19 "Yes to both" after Claude R2 reads; lane rewrites grade 4 days 1-38 from the fixed plans
+skills:english-language-arts-grade-5   # Claude read PASS 2026-12-20 (39 FIRM fixed in skills-sequence.csv; docs/reviews/english-language-arts-grade-5/skills-content-final-read-2026-12-20.md on lane/ela)
