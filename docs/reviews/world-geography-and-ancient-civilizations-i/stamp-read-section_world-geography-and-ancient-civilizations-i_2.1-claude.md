@@ -1,0 +1,14 @@
+STATUS: PASS
+Line: delta section:world-geography-and-ancient-civilizations-i:2.1
+RIPPLE: none
+
+The parent diff (unit plan s02.md) has three spelling-only edits: line 159 error row AE ("coordinated labour" to "labor"), and the Partial-base record ("Catalogue" to "Catalog", line 207). No day number, code, key or count changed. I checked the section's own files (courses/.../u02-1 to u02-4 and the section plan docs/courses/world-geography-and-ancient-civilizations-i/u02-*.md): the AE misconception is used with the same meaning and spelling ("joint labor", "coordinated work"), no section file carries "labour" or "Catalogue", and the remaining "Centre" hits are the proper name "World Heritage Centre", which is correct. Verdict: the parent change does not break this node.
+
+No FIRM faults.
+
+Counts: 0 FIRM, 0 SOFT.
+Fixed and re-checked: none
+For the layer above: none
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:2.1": {"courses/world-geography-and-ancient-civilizations-i/u02-1/arrival.md": "ae9439410933470d", "courses/world-geography-and-ancient-civilizations-i/u02-1/case12.md": "46cdeff28221c19a", "courses/world-geography-and-ancient-civilizations-i/u02-1/case13.md": "85cd30a807bd85ff", "courses/world-geography-and-ancient-civilizations-i/u02-1/digest.md": "f094fc732f2cb9f8", "courses/world-geography-and-ancient-civilizations-i/u02-1/estimates.md": "62a0f76de313fa5c", "courses/world-geography-and-ancient-civilizations-i/u02-1/family.md": "1e8d518faa664487", "courses/world-geography-and-ancient-civilizations-i/u02-1/locator.md": "2bf8e5b6086e345b", "courses/world-geography-and-ancient-civilizations-i/u02-1/log.md": "31ed88800c7dc9b9", "courses/world-geography-and-ancient-civilizations-i/u02-1/opener.md": "b0742b7140488be3", "courses/world-geography-and-ancient-civilizations-i/u02-1/outline.md": "ebfdc4796e957970", "courses/world-geography-and-ancient-civilizations-i/u02-1/record.md": "2299282949ee9f36", "courses/world-geography-and-ancient-civilizations-i/u02-1/repair12.md": "0b56cfd9e2abee5a", "courses/world-geography-and-ancient-civilizations-i/u02-1/repair13.md": "a0490997890206e1", "courses/world-geography-and-ancient-civilizations-i/u02-1/repair14.md": "d523decbe705a5df", "courses/world-geography-and-ancient-civilizations-i/u02-1/routes.md": "a9c67efb357c72f8", "courses/world-geography-and-ancient-civilizations-i/u02-1/seed.md": "e4fc03d881488e37", "courses/world-geography-and-ancient-civilizations-i/u02-1/sites.md": "86256267e7d9cb48", "courses/world-geography-and-ancient-civilizations-i/u02-1/strips.md": "2f03e36620e17a90", "courses/world-geography-and-ancient-civilizations-i/u02-1/survey.md": "1c52d69834fd69e9", "courses/world-geography-and-ancient-civilizations-i/u02-1/traces.md": "06b25161f72bcb82", "docs/courses/world-geography-and-ancient-civilizations-i/u02-1.md": "93241c47b1b76d54"}} -->
