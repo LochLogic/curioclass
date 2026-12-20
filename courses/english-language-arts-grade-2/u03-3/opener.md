@@ -15,9 +15,9 @@ Children learn that words close in meaning are not the same: they sit at differe
 
 Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
 
-- **Day 85.** Words and real uses. Scan every response before releasing the class for 15 minutes of individual work. Use hands to show the surface and the two speeds. Hold up one or two fingers for the colder word, then show why.
-- **Day 86.** Precise description. Scan every response before releasing the class for 24 minutes of individual work. Indicate thing or action with the matching card while giving each word.
-- **Day 87.** Poem and process. Scan every response before releasing the class for 15 minutes of individual work. Each child points on a personal poem copy. Scan every finger for the words about the landing.
+- **Day 85.** Words and real uses. Every child marks a page (the middle rung of the ladder); scan every mark before releasing the class for 15 minutes of individual work. The exit uses hands for the surface and the two speeds, and one or two fingers for the colder word, then a reason.
+- **Day 86.** Precise description. Every child circles the animal and underlines the exact verb; check all pages before releasing the class for 24 minutes of individual work. The exit uses the thing card or the action card with each word.
+- **Day 87.** Poem and process. Every child marks a clue to the visitor; scan all pages before releasing the class for 15 minutes of individual work. The exit is a point on a personal poem copy; scan every finger for the words about the landing.
 
 In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
 

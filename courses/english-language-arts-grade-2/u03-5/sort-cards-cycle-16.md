@@ -9,6 +9,6 @@ credit: ours
 
 Eleven cards, one word on each, sorted by the ending: **-dge** or **-ge**.
 
-badge, edge, judge, bridge, ridge, dodge, rage, huge, range, large, plunge
+badge, edge, fridge, bridge, smudge, dodge, rage, huge, range, large, page
 
 Each child spells two words and uses each in a sentence.
