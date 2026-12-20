@@ -13,7 +13,7 @@ We tell stories about how a character feels and why, using “___ feels ___ beca
 
 Try a small job together. Say “I choose ___” and start on “ready, go.” Try “eyes on my work” to finish. Use “first, next” to put things away.
 
-If your school skips this unit, the eight skills listed below are left out.
+If your school skips this unit: this year's course omits the skills listed below.
 
 ## Español
 
@@ -21,7 +21,7 @@ Contamos cuentos y hablamos de cómo se siente un personaje y por qué, con «__
 
 Prueben una tarea corta. Digan «yo elijo ___» y empiecen al oír «listos, ya». Prueben «miro mi trabajo» para terminar y «primero, después» para ordenar.
 
-Si la escuela omite esta unidad, se omiten las ocho habilidades que aparecen a continuación.
+Si la escuela omite esta unidad: este año el curso omite las habilidades que aparecen a continuación.
 
 ## Skills / Habilidades
 
