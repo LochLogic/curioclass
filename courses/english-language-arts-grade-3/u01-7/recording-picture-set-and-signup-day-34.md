@@ -9,7 +9,7 @@ credit: ours
 
 ## Picture set
 
-Use the story illustrations. Choose a matching detail such as a shelf with baskets; a path with a hill; a girl and an older woman at a table. Each child chooses one display for the passage they will record.
+Use the story illustrations. Choose a matching detail such as a boat with shelves of books; a path with a hill; a girl and an older woman at a table. Each child chooses one display for the passage they will record.
 
 ## Sign-up sheet
 

@@ -5,7 +5,7 @@ unit: 4.3
 version: draft, not yet taught
 credit: ours
 ---
-# Discussion record (days 130, 132, 141, 149, 151 and 156)
+# Discussion record (days 130, 132, 141, 149 and 156)
 
 Use one sheet per circle of five. During practice a listener ticks each move. Rotate listeners. On day 156 the teacher marks each live turn. Keep the listening response separate.
 

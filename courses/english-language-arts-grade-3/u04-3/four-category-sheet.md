@@ -5,7 +5,7 @@ unit: 4.3
 version: draft, not yet taught
 credit: ours
 ---
-# Four-category sheet (day 128, used again on 129 and 137)
+# Four-category sheet (day 128, used again on 129, 137 and 144)
 
 Print one for each child, one side. Each note is a few words with its source tag, filed in one box.
 
