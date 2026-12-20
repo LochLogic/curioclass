@@ -1396,3 +1396,48 @@ s07-P120-jump,465,465,465,x,Steps forward instead of back.
 s07-P112-fresh,396,396,396,H,Adds one hundred instead of one ten.
 s07-P112-whole,933,933,933,F,Counts three tens as three ones.
 s07-P113-back,449,449,449,C,Reverses the ones.
+s07-P121-a,19,19,19,x,Count the last step.
+s07-P121-b,12,12,12,x,Check the distance to twenty.
+s07-P121-sort,0,0,0,x,Trace the change from 200 to 199.
+s07-P122-a,56,56,56,x,Include both ones groups.
+s07-P122-b,34,34,34,x,Remove the ones too.
+s07-P122-left,3,3,3,D,The strip opened into ones is still counted.
+s07-P122-ten,684,684,684,A,Drops the new ten.
+s07-P122-hundred,724,724,724,B,Drops the hundred.
+s07-P123-a,19,19,19,x,Count the last step.
+s07-P123-b,12,12,12,x,Check the distance to twenty.
+s07-P123-grids,7,7,7,K,Keeps the three hundreds.
+s07-P123-enough,6,6,6,F,Counts the tens as ones.
+s07-P124-a,56,56,56,x,Include both ones groups.
+s07-P124-b,34,34,34,x,Remove the ones too.
+s07-P124-tens,6,6,6,D,Counts the opened strip again.
+s07-P124-first,375,375,375,D,Keeps the opened ten.
+s07-P124-second,433,433,433,C,Reverses the ones.
+s07-P125-a,19,19,19,x,Count the last step.
+s07-P125-b,12,12,12,x,Check the distance to twenty.
+s07-P125-restore,838,838,838,A,Leaves out the new ten.
+s07-P126-a,56,56,56,x,Include both ones groups.
+s07-P126-b,34,34,34,x,Remove the ones too.
+s07-P126-strips,0,0,0,E,Stops at zero tens.
+s07-P126-after,10,10,10,D,Still counts the opened strip.
+s07-P126-sum,923,923,923,A,Drops the newly formed ten.
+s07-P126-mat,476,476,476,D,Retains the opened ten.
+s07-P127-a,19,19,19,x,Count the last step.
+s07-P127-b,12,12,12,x,Check the distance to twenty.
+s07-P127-gap,512,512,512,x,Records the endpoint.
+s07-P127-near,10,10,10,x,Check both jump lengths.
+s07-P127-place,924,924,924,K,Leaves all nine hundreds.
+s07-P128-a,56,56,56,x,Include both ones groups.
+s07-P128-b,34,34,34,x,Remove the ones too.
+s07-P128-remain,3,3,3,C,Reverses the ones.
+s07-P128-same,583,583,583,D,Keeps the opened ten.
+s07-P129-a,19,19,19,x,Count the last step.
+s07-P129-b,12,12,12,x,Check the distance to twenty.
+s07-P129-hundred,865,865,865,B,Drops the new hundred.
+s07-P129-ten,913,913,913,A,Drops the new ten.
+s07-P129-units,933,933,933,F,Turns three tens into three ones.
+s07-P129-take,775,775,775,K,Omits the hundreds.
+s07-P130-a,56,56,56,x,Include both ones groups.
+s07-P130-b,34,34,34,x,Remove the ones too.
+s07-P131-a,19,19,19,x,Count the last step.
+s07-P131-b,12,12,12,x,Check the distance to twenty.
