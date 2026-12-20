@@ -94,7 +94,7 @@ retrieval marks B,20,20,dated folder,student,courses/math-grade-2/u02-1/retrieva
 retrieval key,20,20,teacher folder,room,courses/math-grade-2/u02-1/key-retrieval.md.
 two ways to add,20,20,dated folder,student,courses/math-grade-2/u02-1/sum-explanations.md. Read both records. Save the child’s place-value mark. Keep the two totals private until discussion.
 two ways to add key,20,20,teacher folder,room,courses/math-grade-2/u02-1/key-two-ways.md.
-private feedback strip,20,20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40,private record folder,student,courses/math-grade-2/u02-1/feedback-strip.md. Date the cue and any later retry. Use one pictured move at a time and retain first marks.
+private feedback strip,20,20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 39 40,private record folder,student,courses/math-grade-2/u02-1/feedback-strip.md. Date the cue and any later retry. Use one pictured move at a time and retain first marks.
 missing part practice,21,21,dated folder,student,"courses/math-grade-2/u02-1/missing-part.md. Review the missing part. Read the model question first. On the other rows show the known part and leave the unknown open, then rejoin the two parts."
 missing part practice key,21,21,teacher folder,room,courses/math-grade-2/u02-1/key-missing-part.md.
 paper seal picture sequence,22,22,dated folder,student,"courses/math-grade-2/u02-1/seal-moves.md. Read each scene in forward order. Cover start, change or result one at a time. Rebuild the rest before changing the covered label."
@@ -693,3 +693,4 @@ short prompt sheet G,159,159 160,private unit folder,student,courses/math-grade-
 private retry cards 9.1,149,149 150 151 152,private unit folder,student,courses/math-grade-2/u09-1/retry-cards.md. Use only the indicated card on fresh paper.
 private retry cards 9.2,153,153 154 155 156,private unit folder,student,courses/math-grade-2/u09-2/retry-cards.md. Use only the indicated card on fresh paper.
 private retry cards 9.3,157,157 158 160,private unit folder,student,courses/math-grade-2/u09-3/retry-cards.md. Use only the indicated card on fresh paper. Production: match s09-P160-retry-4 to the revised two-step tag case in items.csv.
+fresh private feedback strip,38,38,private record folder,student,courses/math-grade-2/u02-1/feedback-strip.md. Print a new copy for the day 38 return of s02-X37. Keep the cue separate from scored revisions.
