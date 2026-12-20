@@ -37,4 +37,4 @@ Morning  ■■
 
 Afternoon  ■■■■■
 
-A cloud moved closer. Which claim would need a separate record of cloud position?
+The afternoon sun warmed a puddle by the road. By evening the puddle was smaller. A cloud moved closer. Which claim would need a separate record of cloud position?

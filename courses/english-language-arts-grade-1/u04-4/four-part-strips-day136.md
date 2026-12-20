@@ -20,10 +20,10 @@ Four strips for a model opinion paragraph: Topic, Opinion, Reason, Closing. Each
 
 **Ordering set (day 136, cut apart and shuffled, one set a pair; invented for practice, the plant corner):**
 
-- Topic: Our class has a plant by the window.
-- Opinion: I think we should water it on Monday.
-- Reason: I think so because the soil is dry after the weekend.
-- Closing: So we should water the plant on Monday.
+- Topic: We have a plant corner.
+- Opinion: I think it needs sun.
+- Reason: Light helps plants grow.
+- Closing: Keep our plants in the sun.
 
 **Day 140 sets (invented for practice; four cards laid in order, a wrong page beside a right one):**
 
