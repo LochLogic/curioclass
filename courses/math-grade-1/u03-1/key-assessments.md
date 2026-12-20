@@ -285,7 +285,7 @@ Stem: Three plus three. How many?
 
 Key: 6.
 
-Setup: M3, card 1 (3 + 3). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 1 (3 + 3). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 7. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -297,7 +297,7 @@ Stem: Seven plus zero. How many?
 
 Key: 7.
 
-Setup: M3, card 2 (7 + 0). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 2 (7 + 0). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 8. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -309,7 +309,7 @@ Stem: One plus eight. How many?
 
 Key: 9.
 
-Setup: M3, card 3 (1 + 8). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 3 (1 + 8). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 10. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -321,7 +321,7 @@ Stem: Ten take away six. How many?
 
 Key: 4.
 
-Setup: M3, card 4 (10 − 6). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 4 (10 − 6). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 5. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -333,7 +333,7 @@ Stem: Six take away zero. How many?
 
 Key: 6.
 
-Setup: M3, card 5 (6 − 0). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 5 (6 − 0). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 7. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 
@@ -345,7 +345,7 @@ Stem: Four take away four. How many?
 
 Key: 0.
 
-Setup: M3, card 6 (4 − 4). Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
+Setup: M3, card 6 (4 − 4). Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol: private, no objects, no paper during the turn. Record accurate or not, and just knows, quick mental strategy or counts all. Paper marked after the turn, revised day 68. A turn that does not show fluency is marked not yet seen, never hurried.
 
 - A different numeral, 1. A wrong numeral alone gets a note, never a letter (unit plan field 5).
 

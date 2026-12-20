@@ -1,0 +1,17 @@
+STATUS: PASS
+Line: delta section:math-grade-1:3.1
+RIPPLE: none
+
+The parent diff (docs/courses/math-grade-1/s03.md) changes: Focus minutes (1,522 / sixty-three observation minutes), M1 timing (eighteen minutes, about 70 seconds each, days 53 and 54, plus the days 53 and 54 split rows), M3 roster split (roster 1 to 15 day 66, 16 to 27 day 67, 28 to 30 day 68), and U8 (observation days 66 to 68). This section owns the unit assessment key and the unit record, which carry the M1 and M3 setup lines. M1 lines (days 53 and 54, roster 1 to 15 and 16 to 30) still match. The six M3 setup lines said M3 runs on days 66 (roster 1 to 15) and 67 (roster 16 to 30), which contradicted the parent's new split (roster 28 to 30 on day 68), and the record's M3 day cells said 66 or 67. Both were FIRM and are fixed. Sections' day pages (d066 to d068) already say 16 to 27 and 28 to 30, so nothing below is affected. Daycheck u03-1: 0 FAIL; unitplan check clean. Verdict: PASS after the fix.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/math-grade-1/u03-1/key-assessments.md:288,300,312,324,336,348 | FIRM | stale roster/day | M3 setup says roster 16 to 30 on day 67; parent says 16 to 27 on day 67 and 28 to 30 on day 68 | Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30) (applied) |
+| courses/math-grade-1/u03-1/record.md:71,72 | FIRM | stale day | M3 oral and paper day cells read 66 or 67 | 66, 67 or 68 (applied) |
+
+Counts: 2 FIRM, 0 SOFT (both fixed).
+Fixed and re-checked: key-assessments.md lines 288, 300, 312, 324, 336, 348: old "Days 66 (roster 1 to 15) and 67 (roster 16 to 30), M1's protocol" -> new "Days 66 (roster 1 to 15), 67 (roster 16 to 27) and 68 (roster 28 to 30), M1's protocol". record.md lines 71 and 72: "66 or 67" -> "66, 67 or 68". Re-checked: daycheck u03-1 0 FAIL; unitplan check no failures.
+For the layer above: none
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:math-grade-1:3.1": {"courses/math-grade-1/u03-1/addition-hook.md": "8bca69192e89a43e", "courses/math-grade-1/u03-1/build-record-42.md": "f8667bff483a57e0", "courses/math-grade-1/u03-1/deck-40.md": "f2787c6c27138fc5", "courses/math-grade-1/u03-1/deck-41.md": "0c62f68296d85a25", "courses/math-grade-1/u03-1/deck-43.md": "31be22c6d275264a", "courses/math-grade-1/u03-1/deck-44.md": "ceeb790e5db603be", "courses/math-grade-1/u03-1/exit-40.md": "f44b6c2f353e78f2", "courses/math-grade-1/u03-1/exit-41.md": "3334e3d1e89b49fc", "courses/math-grade-1/u03-1/exit-42.md": "639f92676cd3d2e2", "courses/math-grade-1/u03-1/exit-43.md": "b4b12eb7cbb59f02", "courses/math-grade-1/u03-1/exit-44.md": "4ba6a09b77eb685c", "courses/math-grade-1/u03-1/exit-box-40.md": "c2eb5a962961a92c", "courses/math-grade-1/u03-1/family.md": "608049b17e5161e4", "courses/math-grade-1/u03-1/feedback-slip.md": "ea3ff59d26350583", "courses/math-grade-1/u03-1/held-start-retrieval.md": "33c33722b06aa49c", "courses/math-grade-1/u03-1/key-assessments.md": "0a27647b22100585", "courses/math-grade-1/u03-1/key-exits.md": "8402762c7a63d9ab", "courses/math-grade-1/u03-1/opener.md": "58d8c9f186e41a0a", "courses/math-grade-1/u03-1/paper-counters.md": "23f366a6cb0a9989", "courses/math-grade-1/u03-1/personal-ten-frame.md": "47bbbf3fc9e98d71", "courses/math-grade-1/u03-1/record.md": "7caf9adab3852b48", "courses/math-grade-1/u03-1/retrieval-strip.md": "684bc08b40912c37", "courses/math-grade-1/u03-1/talk-mark.md": "03f289ff1ef262b0", "docs/courses/math-grade-1/u03-1.md": "7f7fedc0926dfd44"}} -->
