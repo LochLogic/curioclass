@@ -60,7 +60,7 @@ In row 62, say a cue before each real word without saying the word itself. For A
 | 40 | form | uniform | transform | formation | formusk | drimform |
 | 41 | unhelpful | transporter | disagreement | reconstruction | misvemping | glenformation |
 | 42 | unavoidable | curiosity | imagination | cooperation | flanteration | prevolimity |
-| 43 | ability | purity | activity | gravity | glenpity | vemmity |
+| 43 | ability | purity | humidity | gravity | glenpity | vemmity |
 | 44 | magician | historian | librarian | comedian | flustician | zempian |
 | 45 | partial | facial | social | initial | drential | vescial |
 | 46 | predict | verdict | dictate | prediction | vemdict | dictablem |
@@ -68,10 +68,10 @@ In row 62, say a cue before each real word without saying the word itself. For A
 | 48 | biology | biography | biosphere | biofuel | biozemp | biodeflem |
 | 49 | geology | geography | geometry | geologist | geoflim | geovant |
 | 50 | meter | centimeter | kilometer | thermometer | vemmeter | glenometer |
-| 51 | thermal | thermostat | thermometer | thermally | thermavem | zentherm |
-| 52 | submit | permit | mission | transmission | vemmit | flanmission |
+| 51 | thermal | thermostat | hypothermia | thermally | thermavem | zentherm |
+| 52 | submit | permit | dismiss | transmission | vemmit | flanmission |
 | 53 | interact | interstate | interview | international | interdrasp | interblem |
-| 54 | transfer | transport | transform | translate | transvemp | transflish |
+| 54 | transfer | transit | transparent | translate | transvemp | transflish |
 | 55 | credit | credible | credibility | discredit | credusk | vemcredit |
 | 56 | active | massive | creative | attractive | blemive | drentive |
 | 57 | attendance | assistance | importance | performance | flistance | grempance |
@@ -80,7 +80,7 @@ In row 62, say a cue before each real word without saying the word itself. For A
 | 60 | aquarium | aquatic | hydrate | hydropower | aquazent | hydroglim |
 | 61 | division | conservation | quality | essential | fremsion | drovity |
 | 62 | record | present | object | conduct | flenduct | prevask |
-| 63 | unpredictable | intermission | reconstruction | biodiversity | unvempable | interflission |
+| 63 | unpredictable | intermission | photosynthesis | biodiversity | unvempable | interflission |
 
 ## Form B
 
@@ -127,26 +127,26 @@ In row 62, say a cue before each real word without saying the word itself. For A
 | 39 | instructor | construction | structured | instruct | vemstruct | structen |
 | 40 | forming | reform | information | formal | glimform | formep |
 | 41 | rereading | unavailable | misstatement | reformation | unflisping | venscription |
-| 42 | unavailable | electricity | possibility | organization | dreminosity | zentification |
+| 42 | unbelievable | electricity | possibility | organization | dreminosity | zentification |
 | 43 | dignity | clarity | rarity | security | dravity | flempity |
 | 44 | musician | politician | vegetarian | guardian | drovian | speltician |
 | 45 | special | official | essential | commercial | flestial | nuscial |
 | 46 | dictionary | contradict | dictation | predictable | flandict | dictish |
 | 47 | expect | prospect | inspector | respectful | flispect | spectivek |
 | 48 | biologist | biological | biographer | biomass | biovask | biogrem |
-| 49 | geographer | geological | geometric | geothermal | geoprem | geozelt |
+| 49 | geographer | geological | geometric | geoscience | geoprem | geozelt |
 | 50 | millimeter | speedometer | barometer | pedometer | dravometer | flismeter |
 | 51 | geothermal | thermograph | thermometers | thermostats | thermozip | dravtherm |
 | 52 | admit | transmit | admission | permission | drimmit | glenmission |
 | 53 | interrupt | intercity | interconnect | interaction | interflom | interzask |
-| 54 | transmit | transplant | transmission | transportation | transgrem | transdell |
+| 54 | translation | transplant | transmission | transportation | transgrem | transdell |
 | 55 | incredible | credited | incredibly | creditor | credentish | dravcred |
 | 56 | protective | positive | effective | expensive | flosive | gremptive |
 | 57 | distance | resistance | appearance | guidance | drovance | zentance |
 | 58 | athlete | athletic | complete | completion | dravete | dravetic |
 | 59 | multiplayer | multisport | multiday | multicolored | multidrel | multizemp |
 | 60 | aqueduct | aquamarine | hydration | hydroelectric | aquavemp | hydrofrask |
-| 61 | decision | protection | ability | official | plention | zential |
+| 61 | decision | protection | community | residential | plention | zential |
 | 62 | produce | permit | project | contest | drenvict | plomest |
 | 63 | international | disagreement | autobiography | competitive | multigremish | displention |
 
