@@ -27,7 +27,7 @@ Storm sketch. Warm sea → water vapor rises → clouds form as vapor cools → 
 
 Track before wind shift ↗ toward northern coast. Updated track → toward eastern coast. Forecast issued two days before the storm reached land.
 
-Wave record. Detection 14:16 after onset. Warning 14:20. Arrival 14:44.
+Wave record. Detection came after onset, at 14:16. Warning 14:20. Arrival 14:44.
 
 | Case | Known lead time | Uncertainty |
 | --- | --- | --- |
