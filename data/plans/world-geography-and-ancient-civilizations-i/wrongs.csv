@@ -31,3 +31,17 @@ s01-E5a,Use three equally spaced marks because there are three events.,,,C,Equal
 s01-E5b,Warming always uncovers coastal land.,,,F,Ignores water released from land ice.
 s01-E5c,Everyone had to leave by one route.,,,H,Assumes one necessary response.
 s01-E5d,The core directly records how little rain fell everywhere.,,,G,Claims more than the trace supports.
+s01-P1-1,Every investigator asks how old the tablet is.,,,A,Age replaces five different inquiries.
+s01-P1-2,I can see what the writer wanted.,,,G,Intent is treated as directly visible.
+s01-P2-1,Dugga must have written it.,,,G,A name alone does not identify a writer.
+s01-P2-2,All five would have to dig in the square.,,,I,Restricts all fields to excavation.
+s01-P3-1,The exchange entry proves a river journey.,,,B,An exchange gives no route.
+s01-P4-1,Both spaces represent a century because both have ticks.,,,C,The enlarged tile has its own subdivisions.
+s01-P5-1,A thousand years is one century.,,,K,Confuses the two durations.
+s01-P5-2,The bar adds 50 years because a millennium is 100 years.,,,K,Uses a century as the base unit.
+s01-P6-1,"It touches six ticks, so it lasts six millennia.",,,x,Counts tick marks instead of spaces.
+s01-P7-1,739 BCE with an arrow to the left.,,,D,Larger BCE labels are farther before CE.
+s01-P7-2,Dry ground proves everyone traveled all the way south.,,,G,A local connection cannot establish a journey.
+s01-P8-1,The ocean drops as ice melts.,,,F,Reverses the water transfer.
+s01-P8-2,Every lake and plant changed on the same day.,,,G,Treats a regional pattern as an exact local date.
+s01-P10-1,I moved it to the middle because the spaces between events should match.,,,C,Treats each event as an equal duration.
