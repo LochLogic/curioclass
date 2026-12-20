@@ -37,3 +37,30 @@ s01-P2c,Reveal every move to preserve surprises,,,D,Count a linked error once. V
 s01-P3a,First reader only forever,,,G,Count a linked error once. Verify meaning before assigning a letter.
 s01-P3b,No feelings because it is on a screen,,,H,Count a linked error once. Verify meaning before assigning a letter.
 s01-P3c,Nothing can affect the writer,,,J,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1-1,Points to camera for speaker,,,B,Check the action before recording this letter.
+s01-P1-2,Hears the screen showing a letter,,,x,Replay the pictured action and check the meaning of the response.
+s01-P1-3,Key draws alone,,,C,Check the action before recording this letter.
+s01-P1-4,Sensing is output,,,A,Check the action before recording this letter.
+s01-P1-5,Only shows the change,,,x,Replay the pictured action and check the meaning of the response.
+s01-P1-6,Printer takes in the action,,,A,Check the action before recording this letter.
+s01-P2-1,Still empty,,,x,Replay the pictured action and check the meaning of the response.
+s01-P2-2,Letter appears anyway,,,x,Replay the pictured action and check the meaning of the response.
+s01-P2-3,Toward the keyboard,,,A,Check the action before recording this letter.
+s01-P2-4,The link going from keyboard to computer,,,A,Check the action before recording this letter.
+s01-P2-5,Both tips face the computer,,,A,Check the action before recording this letter.
+s01-P2-6,Letter comes straight from the key,,,C,Check the action before recording this letter.
+s01-P3-1,Grabbing is fair,,,x,Replay the pictured action and check the meaning of the response.
+s01-P3-2,Both feelings go under Helps,,,E,Check the action before recording this letter.
+s01-P3-3,Play on without stopping,,,D,Check the action before recording this letter.
+s01-P3-4,Only the frustration belongs,,,F,Check the action before recording this letter.
+s01-P3-5,Keep playing without a break,,,D,Check the action before recording this letter.
+s01-P4-1,Shares another artist’s work as their own,,,x,Replay the pictured action and check the meaning of the response.
+s01-P4-2,Nobody has it,,,G,Check the action before recording this letter.
+s01-P4-3,The writer cannot be affected,,,J,Check the action before recording this letter.
+s01-P4-4,Credit alone is enough,,,x,Replay the pictured action and check the meaning of the response.
+s01-P4-5,No new reader can see it,,,G,Check the action before recording this letter.
+s01-P4-6,Screen words cannot hurt the reader,,,H,Check the action before recording this letter.
+s01-P6-1,Lifts with one hand,,,x,Replay the pictured action and check the meaning of the response.
+s01-P6-2,Speaker,,,I,Check the action before recording this letter.
+s01-P6-3,Speaker to computer to microphone,,,A,Check the action before recording this letter.
+s01-P6-4,Nobody can still have it,,,G,Check the action before recording this letter.
