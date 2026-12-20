@@ -37,3 +37,7 @@ Use a fresh slip per child for the word. Keep it hidden until dictation.
 Foundations ends with the individual written check. Collect one sheet per child.
 
 Each child points on a personal poem copy. Scan every finger for the words about the landing.
+
+## Day 87 chain match (teacher only; never print)
+
+Student page lines against the 01-a chain. "It dipped in a flower" goes with Then (the bee reaches in and pollen sticks). "Gold on its legs and gold on its back" goes with Then or Next (the pollen clings, then is carried); accept either and ask why with "so" or "because". "And dusted the stigma with gold" goes with After that (some pollen rubs off on the stigma).
