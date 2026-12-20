@@ -36,7 +36,7 @@ Read and point to each choice, in order. Add the pictures described here beside 
 
 ## One adult
 
-Collect each part before moving on. At seats, invite a short explanation from each group member while others work. Group 1 during item 2 explains the election. Groups 2 and 5 during item 3 explain privacy and losing fairly. Groups 3 and 4 during item 4 explain a service and who decides. Each group takes six times 20 seconds plus one minute for movement and notes. This leaves three minutes in item 2 and one minute each in items 3 and 4 for prompts. Read in short bursts between turns. Use hearing time for dictation first. Never require an oral turn for credit.
+Collect each part before moving on. At seats, invite a short explanation from each group member while others work. Group 1 during item 2 explains the election. Groups 2 and 5 during item 3 explain privacy and losing fairly. Groups 3 and 4 during item 4 explain a service and who decides. Each group takes six turns of up to 20 seconds, ticking the heard column as each ends, plus 20 seconds to move: 140 seconds. Item 2 holds one group, which leaves 220 seconds of its 6 minutes. Items 3 and 4 hold two groups each, 280 seconds, which leaves 140 seconds of their 7 minutes for reading the prompts (about 80 seconds in item 4, with the voting conditions) and collecting 30 sheets (about 30 seconds). Read in short bursts between turns. Use hearing time for dictation first. Never require an oral turn for credit.
 
 ## Record sheet
 

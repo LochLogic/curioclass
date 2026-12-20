@@ -21,7 +21,7 @@ Invented for practice. Weaver Card. Sela hears that a far town needs weavers. He
 
 ## Day 59 exit cards: Land Card and two market cards
 
-Invented for practice. Land Card. Tavi's cousin visits each summer. Tavi wants deep soil to grow food. Tavi moves to a river plain and plants a field.
+Invented for practice. Land Card. Tavi's cousin visits each summer. Tavi says, My soil is thin; I want deep soil to grow food. Tavi moves to a river plain and plants a field.
 
 **Loose labels to cut apart and mix**
 
