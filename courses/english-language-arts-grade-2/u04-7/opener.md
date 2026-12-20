@@ -31,7 +31,7 @@ Choose two reading groups from current errors and include the least fluent reade
 - Day 146: shared writing, edit the packet.
 
 ## The ideas at an adult's level
-A set of steps is a chain of causes: each step changes something that the next step needs. A fact helps an opinion when it explains why the opinion is a good idea. A critique names one thing that works, one question and one idea.
+A set of steps is a chain of causes: each step changes something that the next step needs. A fact helps an opinion when it explains why the opinion is a good idea. A critique names one thing that works, one question and one idea. Revising (145) changes what the card says: a reason, a link or the ending, after a reader's note. Editing (146) changes how it is written: capitals, end marks, apostrophes, commas and spelling, in its own pass with a different color. The two are never done in one sweep.
 
 ## The errors in plain words
 - Steps stated in order with no reason why (because it is next).
@@ -39,4 +39,4 @@ A set of steps is a chain of causes: each step changes something that the next s
 - A reason with no link word, or no ending.
 
 ## Marking
-Shown, shown with help, not yet seen. A right retry after help is marked shown with help.
+Shown, shown with help, not yet seen. A right retry after help is marked shown with help. The first mark stays on the record beside the retry; the retry never replaces it.
