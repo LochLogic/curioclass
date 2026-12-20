@@ -1,0 +1,32 @@
+STATUS: PASS
+Line: section english-language-arts-grade-2 3.2
+
+Read in full: the section plan docs/courses/english-language-arts-grade-2/u03-2.md and every piece in courses/english-language-arts-grade-2/u03-2/ (opener, strategy-fan, clue-cards-day-82 and its key, cards-exits-82-84, written-check-sheet-cycle-13, check-answer-sheet-day-83, oral-card-cycle-14, retry-cards-day-84), against s03.md (readiness, check rows, error register, response allocation), the days.csv rows 82-84, the items A1-A24 and the X82/X84 rows, DEFAULTS, ENGINES, and the texts the days name (mira, chk-ns, chk-c1, cr13, cr14, 01-b paragraphs 2 and 3). Plan facts, codes, keys and exits agree with the unit plan and data. Four FIRM faults were found in the plan and pieces; all four are fixed. Mechanical checks were clean at the end.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| written-check-sheet-cycle-13.md | FIRM | content | Items A23 and A24 need a printed reading card (thimble) and a printed draft plus dictionary entry; d082 print names them but no piece printed them, so the child could not run the check. | Printed the card, the draft "cattel" and the entry on the sheet (no key on it). Fixed. |
+| retry-cards-day-84.md | FIRM | key | The printable repair cards carried the right answers in brackets after every strip, a giveaway on a child's card. | Removed the brackets; new teacher-only key-retry-cards-day-84.md holds them (named in d084 leans_on and print). Fixed. |
+| u03-2.md section 5; strategy-fan.md; d082 / d083 / d084 materials | FIRM | other | Plan and day 82 said one fan and one clue set per pair; the fan piece and day 82 Before class said per child; the exits (everyone holds up a card, day 83 everyone shows a card) need one per child. | Per child everywhere (plan section 5, fan piece, d082 print, d083 and d084 materials, d082 Other rooms). Fixed. |
+| u03-2.md sections 1, 7, 8, 11 | FIRM | other | Section 1 said Next Spring and the word card never appear in teaching or exits, yet day 84 hands them back; section 8 said day 84 opens with the group list while the day opens with the 3-minute word retrieval; section 7 and day 84 read the exit paragraph (01-b, "How a bee moves pollen") in On your own; "still to make" omitted the look/peek/stare picture cards. | Section 1: "before the check; day 84 hands them back for revision only"; section 8 fixed; section 7 now names the moth card as the retry case; picture cards added to section 11; counts in section 9 corrected (Mira 64, Next Spring about 60, word card 48). Fixed. |
+| u03-2.md section 9 | SOFT | other | Day 83's two check texts (about 108 words) plus the answer sheet labels reach about 150 to 160 printed words; the plan header says at most 150. The texts are verbatim from the unit plan. | Labels trimmed (Word N: to N); see "For the layer above". |
+| u03-2.md section 3 | SOFT | other | At home for days 82 and 84 must name the 01-b rows (checker), but a family has no copy of A Bee Visits. | Added "skip without the school's bee article" in the At home lines. |
+| texts/g2-u3-mira.md (not mine) | SOFT | content | Says word count 74; the text is 64 words. | Data fix below. |
+| items A1 to A20 (not mine) | SOFT | other | `path` is spoken but the day runs them on paper (30 children, one adult). | Data fix below. |
+
+Counts: 4 FIRM, 4 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: items.csv rows s03-A1, A2, A3, A4, A5, A8 to A20: path spoken -> paper (the day runs them on the answer sheet; A6 and A7 stay pointing). texts/g2-u3-mira.md word count 74 -> 64. items.csv s03-A3 answer says "across seasons"; s03 field 5 says "across generations" (make them one).
+For the layer above: (1) DEFAULTS "at most 150 words a student reads, everything printed included" cannot hold on day 83: the unit plan's own Next Spring card (about 60 with headings and diagram labels) and word card (48) fill it before any answer lines; evidence: s03 field 5 texts, counted. Either allow day 83 about 160 or shorten a card. (2) s03 section 7, day 84 window lists Connections A, B; reading C; features AB; topic AC but no word-strategy group, while field 5 says C1 revision is offered "during 84's groups"; add "word strategies AL, AP" to the 84 window (the section plan runs it for 10 minutes).
+For the layers below: day faults are in the days report.
+Checked / not checked:
+- Checked: agreement of days, kinds, goals, codes, check times (25/20/5/10), keys and wrongs, error letters and group windows with the unit plan and days.csv; every piece exists, grade 2 level, no key on a child's page; facts (pollen, stigma, nectar, buzz pollination, moth, mind/careless) against 01-b and the cards; copies of A21-A24, X82 and X84 rows match the data word for word.
+- Not checked: cycle 13 and 14 sort cards, the u03-1 oral card and picture art; the full key of cycle sort cards; A Little Table and The Stable Gate beyond word checks.
+The read found 4 FIRM. Fixed and re-checked:
+1. Check sheet now prints the thimble card, the draft and the entry.
+2. Repair-card keys moved to key-retry-cards-day-84.md.
+3. Fan and clue sets are per child in plan, pieces and days.
+4. Plan sections 1, 7, 8, 9 and 11 made consistent with the days and with the moth retry case.
+Checks after fixes: clean (daycheck u03-2: 0 FAIL; dayshape triage: no line for 3.2)
+
+<!-- read-hashes {"section:english-language-arts-grade-2:3.2": {"courses/english-language-arts-grade-2/u03-2/cards-exits-82-84.md": "795565a818889399", "courses/english-language-arts-grade-2/u03-2/check-answer-sheet-day-83.md": "081cbf77429e11f4", "courses/english-language-arts-grade-2/u03-2/clue-cards-day-82.md": "da5049492ab309f1", "courses/english-language-arts-grade-2/u03-2/key-clue-cards-day-82.md": "a90322656cc13b98", "courses/english-language-arts-grade-2/u03-2/key-retry-cards-day-84.md": "04776ab768f15683", "courses/english-language-arts-grade-2/u03-2/opener.md": "1d6f89334f97f54d", "courses/english-language-arts-grade-2/u03-2/oral-card-cycle-14.md": "17aa2b9b6b6346c3", "courses/english-language-arts-grade-2/u03-2/retry-cards-day-84.md": "9a3e923f6d28386a", "courses/english-language-arts-grade-2/u03-2/strategy-fan.md": "717d8d084d4c86c5", "courses/english-language-arts-grade-2/u03-2/written-check-sheet-cycle-13.md": "037bbcb2d6e4181f", "docs/courses/english-language-arts-grade-2/u03-2.md": "939bf9f6c232008a"}} -->
