@@ -7,7 +7,7 @@ credit: ours
 ---
 # Expert bird page sets, day 110
 
-Four birds, two pages each. Every fact is from Beaks Find Food and Feet That Help (g1-u3-01). Each page has a heading, one label, a source label (P1 and P2 for the sparrow, D1 and D2 for the duck, H1 and H2 for the heron, K1 and K2 for the hawk), a printed contents line at the top and one glossary line at the foot. The first page of each bird is numbered 2 and the second 4, so a child must use the contents line to tell them apart. The contents line lists both entries, for example "Strong Beak, 2. Four Toes, 4." The glossary lines restate the glossaries of Beaks Find Food, Feet That Help and Heron by the Water (g1-u3-01); no new fact is added.
+Four birds, two pages each. Every fact is from Beaks Find Food, Feet That Help and Heron by the Water (g1-u3-01). Each page has a heading, one label, a source label (P1 and P2 for the sparrow, D1 and D2 for the duck, H1 and H2 for the heron, K1 and K2 for the hawk), a printed contents line at the top and one glossary line at the foot. The first page of each bird is numbered 2 and the second 4, so a child must use the contents line to tell them apart. The contents line lists both entries, for example "Strong Beak, 2. Four Toes, 4." The glossary lines restate the glossaries of Beaks Find Food, Feet That Help and Heron by the Water (g1-u3-01); no new fact is added.
 
 **Sparrow, P1, Strong Beak.** A sparrow has a thick, strong beak. The beak cracks hard seeds. **P2, Four Toes.** A sparrow has four toes on each foot. The toes grip a branch.
 

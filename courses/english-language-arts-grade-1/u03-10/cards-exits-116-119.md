@@ -11,7 +11,7 @@ Teacher copy only. Prepare a clean copy of the named text or practice card and n
 
 ## Day 119 response before the exit
 
-Use only for a fresh try. Read this invented page aloud. Page 1 has the contents entry "Hiding, 2" and a menu with Hiding beside a bird icon and Glossary beside a book. Page 2 has the heading "Hiding" and a drawing of a roadrunner beside plants, labeled feathers. "A roadrunner's feathers match nearby plants. This helps the bird hide." On page 3, "match means look like." Accept a matching part and job, a route to the requested fact, or the missing piece of writing linked to this page. Keep the word list separate.
+Use only for a fresh try. Read this invented page aloud. Page 1 has the contents entry "Feathers, 2" and a menu with Feathers beside a bird icon and Glossary beside a book. Page 2 has the heading "Feathers" and a drawing of a roadrunner, labeled feathers. "A roadrunner has brown feathers. The feathers have dark streaks." On page 3, "streaks means long thin lines." Accept a matching part and job, a route to the requested fact, or the missing piece of writing linked to this page. Keep the word list separate.
 
 ## Day 116
 

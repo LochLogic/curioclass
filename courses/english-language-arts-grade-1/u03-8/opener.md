@@ -36,6 +36,7 @@ Use the oral record on 109 to 112 and the supported reading record on 110 to 112
 - **C:** a picture trusted over the words. Check the label against the sentence.
 - **B:** a fact no source gives. Point to the sentence.
 - **D:** the cover used to find a fact. Follow the contents and heading.
+- **K:** a reply that skips the partner's point. Restate first.
 - **J:** an ending left off in reading. Read the base, add the ending.
 
 ## Marking

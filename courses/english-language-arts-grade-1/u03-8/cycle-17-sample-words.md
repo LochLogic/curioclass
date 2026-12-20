@@ -11,4 +11,4 @@ Keep these words out of practice. Show only the reading card. Hide it before dic
 
 Reading card, **cube**. Dictate **these**.
 
-After ten minutes of catch-up, take two groups of fifteen. Allow 30 seconds per reader including a short line and a tick, then two and a half minutes for all fifteen to write together.
+After ten minutes of catch-up, take two groups of fifteen. Allow 25 seconds per reader including a short line and a tick, then two and a half minutes for all fifteen to write together.
