@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Cut apart by day. Show one word and then its sentence. Cover the other lines.
 ---
-# Private reading strips
+# Word and sentence reading strips
 
 **104**
 
