@@ -16,7 +16,7 @@ Written feedback reaches every child; no full-class oral-answer queue.
 Use one scale: shown; shown with help; not yet seen. Record access support separately.
 No content prompt is needed for reading, language, large-print or motor access.
 A blank response is not evidence of a misconception.
-Return and repair holds one priority: five minutes model, five fresh response.
+Return and repair holds one priority: a short model, then a fresh response alone (day 30: Teach and On your own; days 31 and 32: inside the five-minute Warm-up).
 More than ten sharing a gap: teach together. Otherwise meet one group while others use written cues.
 Keep other gaps recorded, with a later date; never promise all needs are repaired.
 Say every made-up case is invented. No child plays a nation, enslaved person or historical figure.

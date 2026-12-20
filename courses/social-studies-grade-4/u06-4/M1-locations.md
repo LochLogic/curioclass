@@ -9,7 +9,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 
 Printed per child: each child marks locations on this sheet's map and ocean dots.
 
-Use the atlas reference index during the location task.
+Your teacher reads the atlas index entries for these places aloud during the location task.
 
 ![Unlabelled location response](M-locator.svg)
 
