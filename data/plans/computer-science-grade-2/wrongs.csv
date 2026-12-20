@@ -64,3 +64,19 @@ s01-P6-1,Lifts with one hand,,,x,Replay the pictured action and check the meanin
 s01-P6-2,Speaker,,,I,Check the action before recording this letter.
 s01-P6-3,Speaker to computer to microphone,,,A,Check the action before recording this letter.
 s01-P6-4,Nobody can still have it,,,G,Check the action before recording this letter.
+s02-X7,Starts before the bell,,,A,Check symbol meaning first. Record a linked error once.
+s02-X7,"Wave, tap, tap, nod",,,B,Check symbol meaning first. Record a linked error once.
+s02-X7,Wave then three tap-nod passes,,,C,Check symbol meaning first. Record a linked error once.
+s02-X7,"Wave, nod, tap, nod, tap",,,G,Check symbol meaning first. Record a linked error once.
+s02-X8,Leaves bell in place and adds knock at the end,,,A,Check symbol meaning first. Record a linked error once.
+s02-X9,"Repeat 2 [point, clap] without a start",,,A,Check symbol meaning first. Record a linked error once.
+s02-X9,"Flag drops, repeat 2 [point], clap",,,B,Check symbol meaning first. Record a linked error once.
+s02-X9,"Flag drops, repeat 3 [point, clap]",,,C,Check symbol meaning first. Record a linked error once.
+s02-X10,Fair because both follow the rule,,,D,Check symbol meaning first. Record a linked error once.
+s02-E1,"Flag up, repeat 3 [post], rail",,,B,Check symbol meaning first. Record a linked error once.
+s02-E1,"Repeat 3 [post, rail] alone",,,A,Check symbol meaning first. Record a linked error once.
+s02-E1,"Flag up, repeat 4 [post, rail]",,,C,Check symbol meaning first. Record a linked error once.
+s02-E1,"Flag up, repeat 3 [rail, post]",,,G,Check symbol meaning first. Record a linked error once.
+s02-E2,On the input side because paper goes in,,,E,Check symbol meaning first. Record a linked error once.
+s02-E3,Shows only the sender posting,,,F,Check symbol meaning first. Record a linked error once.
+s02-E4,Fair because everyone follows the rule,,,D,Check symbol meaning first. Record a linked error once.

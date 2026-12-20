@@ -9,3 +9,7 @@ E2-SYS-IM-13,step,suggest,Address that harm,1,1.1
 E2-SYS-SE-12,reach,explain,Explain how the audience grows,1,1.1
 E2-SYS-SE-12,read,explain,Explain a consequence for the reader,1,1.1
 E2-SYS-SE-12,send,explain,Explain a consequence for the sender,1,1.1
+E2-ALG-PS-01,make,create,"Use a start, ordered steps and one repeat in a card plan",2,2.1
+E2-ALG-IM-03,fair,describe,Judge who gets first turn under a rule,2,2.1
+E2-SYS-HW-11,path,build,Place a part by role on a system path,2,2.1
+E2-SYS-SE-12,read,explain,Explain a consequence for the reader,2,2.1
