@@ -12,7 +12,7 @@ envelope and zipper cards,2,2,section folder,room,Separate plain and detailed vi
 bag pictures,2,2 6,section folder,student,Three sorting cards and a folded scene.,no
 umbrella picture,3,3 4,section folder,room,Use day 4 only if folded.,no
 bin labels,3,3 4 6,section folder,student,One extra set for two light bins.,no
-sunflower books,3,3 4 6 14,section folder,student,"Covers, party and height pages. Add ribbons and garden only at inquiry.",no
+sunflower books,3,3 4 6 14 29,section folder,student,"Covers, party and height pages. Add ribbons and garden only at inquiry.",no
 topic pictures,4,4,section folder,room,"Choose tree, shadow or sunflower.",no
 inquiry books,4,4,section folder,pair,"Choose dance and roots, run and shadows or the new sunflower pages.",no
 inquiry sheet,4,4 6,section folder,student,Fold under first ideas. Return marked on day 6.,no
@@ -58,7 +58,7 @@ drawing,10,10 12,Unit 2 folder,student,Cut off the unsigned wonder. Keep the dra
 bean list,11,11 12,Unit 2 folder,student,"Attach the spread behind this list, folded shut. Keep both circles.",no
 bean spread,11,11 12,Unit 2 folder,student,Unfold after both list choices. Turn over before the separate frame.,no
 bean frame,11,11 12,Unit 2 folder,student,Printed swap. Read labels in order. The garden is invented.,no
-mixed stop strips,11,11 28 29,Unit 2 folder,student,Cut apart. For day 11 alternate the first two across seats and change to the last two for the next case. Reprint the first pair for day 28 and the last pair for day 29.,no
+mixed stop strips,11,11 28 29 30,Unit 2 folder,student,Cut apart. For day 11 alternate the first two across seats and change to the last two for the next case. Reprint the first pair for day 28 and the last pair for day 29.,no
 pass,11,11 12,Unit 2 folder,student,Fold second panel inside. Open only for day 12 repair. No entry.,no
 badge,12,12,Unit 2 folder,student,Show in repair only. Use loose practice tags.,no
 glider list,12,12,Unit 2 folder,student,Separate copies for bookmarks and flaps.,no
@@ -105,7 +105,7 @@ search slips,22,22 23,Unit 4 folder,student,"search.md Save the sketch, page num
 toy guide,22,22 23,Unit 4 folder,student,"toys.md list.md bed11.md bed12.md bed13.md bed14.md Separate menu, contents and numbered leaves. Save both marks.",no
 draft,23,23 24 25 27,Unit 4 folder,student,draft.md compose.md Use heavy paper and sticky notes. Give written feedback on day 24. Save overlays with drafts and bind privately.,no
 Dip card,23,23 24,Unit 4 folder,student,dip.md dip-back.md copies.md Hide the back. Keep the exit scrap with the credit.,no
-cycle pictures,24,24 27,Unit 4 folder,student,cycle.md Mix for retrieval and return for reflection.,no
+cycle pictures,24,24 27 30,Unit 4 folder,student,cycle.md Mix for retrieval and return for reflection.,no
 feedback pictures,24,24 25,Unit 4 folder,student,feedback.md Hide after the first exchange and for exits.,no
 maker pages,24,24 25,Unit 4 folder,student,scarf.md pad.md Try changes on scrap overlays.,no
 ramp page,24,24,Unit 4 folder,student,ramp.md Hold for first partner exit on feedback.,no
@@ -114,8 +114,21 @@ listening words,26,26,Unit 4 folder,student,listen.md Shuffle with alternatives.
 penguin panel,26,26 27,Unit 4 folder,student,together.md Fold beneath the listening page. Preserve first marks.,no
 fresh tries,27,27,Unit 4 folder,student,retry.md lift.md hood.md Separate by route. Keep one lifting page unmarked.,no
 private record,21,21 22 23 24 25 26 27,Unit 4 folder,room,record.md Use seat codes. Transfer class totals before discarding.,no
-paper trays,21,21 22 23 24 25 26 27,Unit 4 folder,room," Pencils, crayons, blank scraps, sticky notes and overlays.",no
+paper trays,21,21 22 23 24 25 26 27 28 29 30,Unit 4 folder,room," Pencils, crayons, blank scraps, sticky notes and overlays.",no
 class book,25,25 27 30,Unit 4 folder,room, Adult binds anonymous revisions with reused cover and yarn. Save for reflection.,no
 joey kit,21,21,Unit 4 folder,student,"milk.md book.md loose.md model.md Trace the label, sentence and cover.",no
 animal boxes,22,22,Unit 4 folder,student,know.md Sketch before searching.,no
 crayons,21,21 22 23 24 25 26 27,Unit 4 paper trays,student,"Use for sketches, labels or reminder marks. Keep at seats.",no
+stage sheet,28,28 29,Year-end folder,student,"Day 28 side 1, cut off cover and slips. Return marked with a fresh copy for repair.",no
+pot cover,28,28 29,Year-end folder,student,Day 28 side 1. Return with both lines on the original sticky note.,no
+mitten sheet,28,28 29,Year-end folder,student,Day 28 side 2. Collect both boxes together. Return privately.,no
+striped mitten,28,28 29,Year-end folder,room,Cut from day 28 side 2. Hold until boxes are in.,no
+word slips,28,28 29,Year-end folder,student,Cut the seven individual words from each assigned cover sheet. Duplicate the set on day 28.,no
+sticky notes,28,28 29,Year-end folder,student,Large adhesive paper for loose words. Secure selections with tape.,no
+folders,5,5 13 14 18 19 28 29 30,Room,student,Fold paper at each seat to shield private work. Use fresh folders for the year-end check.,no
+year-end sheet,27,27 28 29 30,Year-end folder,room,Keep unscored unit 4 totals above temporary seat rows for seven moves and one retry. Destroy seat rows after last help.,no
+park sheet,29,29,Year-end folder,student,Cut from day 29 side 2 for one held point.,no
+sand cover,29,29,Year-end folder,student,"Day 29 side 2, loose words and only the assigned Exit box.",no
+sock slips,29,29,Year-end folder,student,Separate fact half slip and wonder Exit box. Cut the sock from side 1 before distribution.,no
+paint cards,30,30,Year-end folder,student,"Cut the list, cover and individual words from day 30. Last practice only.",no
+wonder slips,30,30,Year-end folder,student,One half slip per child for an unanswered question about the book. Return today.,no
