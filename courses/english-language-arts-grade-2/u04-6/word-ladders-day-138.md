@@ -10,6 +10,6 @@ credit: ours
 Two ladders for the model, drawn tall on chart paper, weakest word at the bottom. Each word is acted before it is placed.
 
 - **drink, sip, gulp.** A bee at a flower on a warm morning. A sip is small and slow; a gulp is big and quick.
-- **cold, chilly, freezing.** An early spring morning. Chilly is mild; freezing is the strongest.
+- **chilly, cold, freezing.** An early spring morning. Chilly is mild, cold is stronger, freezing is the strongest.
 
-A third strip stays blank for the pairs: "Which word makes the picture clearer?" Words come from the model opinion, never from the exit.
+A third strip stays blank for the pairs: "Which word makes the picture clearer?" Both ladders are about the model's bees and spring morning; no word comes from the exit.

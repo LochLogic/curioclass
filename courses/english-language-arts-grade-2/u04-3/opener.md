@@ -28,9 +28,10 @@ Choose two reading groups from current errors and include the least fluent reade
 ## The ideas at an adult's level
 
 - **A beat is steady.** The beat is the pulse you can clap. A repeated line is a line said again.
+- **A repeated line carries meaning.** It keeps asking. In Room for Wings the returning line is a request, room for wings, and each return makes the request stronger.
 - **A rhyme is words that end with the same sound.** Alliteration is words that start with the same sound.
 - **Naming is not enough.** A child who says "it repeats" has named the device. The child must also say what it adds, to the beat or the meaning.
-- **The poem and the song are made for our class.** Say that the practice lines are made up.
+- **The poem and the song are made for our class.** Both are Curio Class originals and need no source. Say that the practice lines are made up.
 
 ## The errors in plain words
 
