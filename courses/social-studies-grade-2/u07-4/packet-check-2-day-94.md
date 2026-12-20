@@ -15,7 +15,7 @@ Nothing here is taught before day 94. Read each account aloud once, then again i
 
 ## Account 2: the Notice
 
-**Picture:** A printed town notice and a desk. Read aloud: Joss Harrow, the town clerk, wrote this notice for the Sallow Ford paper. He was upriver that week. He writes: A neighbor told me it rained for three days. The water reached the second fence post by noon. Eleven boats were taken up the hill.
+**Picture:** A printed town notice and a desk, far from the river, with a neighbor talking to the clerk. Read aloud: Joss Harrow, the town clerk, wrote this notice for the Sallow Ford paper. He was upriver that week. He writes: A neighbor told me it rained for three days. The water reached the second fence post by noon. Eleven boats were taken up the hill.
 
 <div style="break-before:page;font-size:11pt">
 <h2>Check 2 record sheet, teacher copy</h2>

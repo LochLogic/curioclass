@@ -15,7 +15,7 @@ Credit line: "Venture Smith, A Narrative of the Life and Adventures of Venture, 
 
 Smith bought his freedom. Later he owned land by a river.
 
-Draw three labeled choices on the board before the exit. Show a small boat for sailed for fun, a house and plot by water for owned land by a river, and a crown for lived in a palace. Use the labels in ticket order when reading.
+Print three labeled choices on each child's copy and draw them on the board too, so every child has a picture to circle. Show a small boat for sailed for fun, a house and plot by water for owned land by a river, and a crown for lived in a palace. Use the labels in ticket order when reading.
 
 **1.** On the Smith Life later-life card, Smith bought his freedom; the card tells what came later. Circle the picture of Smith's life after he was free: owned land by a river, sailed for fun, lived in a palace.
 
@@ -27,7 +27,7 @@ Draw three labeled choices on the board before the exit. Show a small boat for s
 
 Credit line: "Seminole Nation of Oklahoma, Our Story page, and National Park Service, Trail of Tears National Historic Trail, read November 2026. Summary by Curio Class."
 
-Officers of the United States government told Seminole families to leave their homes in the Southeast. The families were made to go west.
+Officers of the United States government told Seminole families to leave their homes in the Southeast. The families were made to go west. Print the two words chosen and forced on each child's copy to circle.
 
 **1.** On the Seminole Card, officers of the United States government told Seminole families to leave their homes in the Southeast, and the families were made to go west. Circle chosen or forced.
 

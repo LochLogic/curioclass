@@ -13,7 +13,7 @@ Real nations, told in our words. Credit line printed under the card: "Cherokee N
 
 "Cherokee people lived in the Southeast, in homelands in the mountains and valleys. The United States government decided that Cherokee people must leave. In the summer of 1838, soldiers rounded up Cherokee families and forced them from their homes. They were made to go west. The Cherokee Nation says an estimated 4,000 of an estimated 16,000 people died. Families grieved and they rebuilt. The Muscogee (Creek), Choctaw and Chickasaw nations were forced out too, and each is its own nation. As of November 2026, three Cherokee governments govern themselves: the Cherokee Nation, with its capital in Tahlequah, Oklahoma; the United Keetoowah Band of Cherokee Indians, in Oklahoma; and the Eastern Band of Cherokee Indians, in North Carolina."
 
-**Map:** The Southeast and the middle of North America as a plain outline. A shaded homeland in the Southeast, an arrow west to Oklahoma, two labeled stars in Oklahoma for the Cherokee Nation and the United Keetoowah Band and one in North Carolina for the Eastern Band. No border lines drawn beyond a coast. 
+**Map:** The Southeast and the middle of North America as a plain outline. A shaded homeland in the Southeast, an arrow west to Oklahoma, three stars, two in Oklahoma and one in North Carolina. The stars carry no names and no state names on the children's copy (the names are slips the child places on day 61); only the teacher's copy says which star is the Cherokee Nation, the United Keetoowah Band and the Eastern Band. No border lines drawn beyond a coast. 
 
 ## Together: who decided
 
@@ -21,7 +21,7 @@ Real nations, told in our words. Credit line printed under the card: "Cherokee N
 
 ## Together: past and today
 
-Two bins, "forced out in the 1830s" and "governs itself today". The Cherokee Nation and the United Keetoowah Band each go in both. The Eastern Band goes in "governs itself today" only: its people stayed in their North Carolina homeland. Pip says M. Each nation is its own nation with its own name; day 64 reads two nations' own pages.
+Two bins, "forced out in the 1830s" and "governs itself today". Only the Cherokee Nation goes in both bins. The other two governments are met on the map only: the sources read for this card do not say how each came to its place, so the teacher does not sort them into "forced out in the 1830s". The Eastern Band's homeland is in North Carolina today; day 64 reads its own page. Pip says M. Each nation is its own nation with its own name; day 64 reads two nations' own pages.
 
 ## Teacher note
 
