@@ -432,3 +432,57 @@ s04-P112,The missing part proves that the whole stack formed at once.,,,x,Use on
 s04-P113a,Only visible grains could leave the crack.,,,H,Use only for the stated reasoning.
 s04-P113b,Strip 5 shows dust splitting in the air.,,,x,Use only for the stated reasoning.
 s04-P114,The bend tells exactly how thick the missing rock was.,,,x,Use only for the stated reasoning.
+s05-X116,The wave must stop at any wall.,,,E,Use only for this explicit claim.
+s05-X118,Connect every quake because all produce tsunamis.,,,D,Use only for this explicit claim.
+s05-X119,The bars are categories in any order.,,,H,Use only for this explicit claim.
+s05-X122,No earthquake means no tsunami.,,,I,Use only for this explicit claim.
+s05-X123b,The sensor predicted the earthquake.,,,C,Use only for this explicit claim.
+s05-X124,Any wall will stop every slide.,,,E,Use only for this explicit claim.
+s05-X125,Two rows stop all water.,,,E,Use only for this explicit claim.
+s05-X126,The extended wall stops every wave.,,,E,Use only for this explicit claim.
+s05-X128,The siren reaches all three.,,,F,Use only for this explicit claim.
+s05-X129,The siren already reaches everyone.,,,F,Use only for this explicit claim.
+s05-X130,All pulses always come back.,,,G,Use only for this explicit claim.
+s05-X131,Digital always survives.,,,G,Use only for this explicit claim.
+s05-X132,Every stored copy must match.,,,G,Use only for this explicit claim.
+s05-X133,The next event is due on schedule.,,,A,Use only for this explicit claim.
+s05-V,Digital never fails.,,,G,Use only for this explicit claim.
+s05-X134,Day staff cover everyone at night.,,,J,Use only for this explicit claim.
+s05-A2,Digital never fails.,,,G,Use only for this explicit claim.
+s05-A1a,A tsunami is due every twenty years.,,,A,Use only for this explicit claim.
+s05-A1a,Every earthquake makes a tsunami.,,,D,Use only for this explicit claim.
+s05-A1a,The bins can be shuffled.,,,H,Use only for this explicit claim.
+s05-A1b,Swelling guarantees eruption.,,,B,Use only for this explicit claim.
+s05-A1b,The buoy predicts the quake.,,,C,Use only for this explicit claim.
+s05-A1c,A wall stops every wave.,,,E,Use only for this explicit claim.
+s05-A1c,A siren reaches everyone.,,,F,Use only for this explicit claim.
+s05-A1d,The buoy predicts earthquake onset.,,,C,Use only for this explicit claim.
+s05-P135,Pulses always get through.,,,G,Use only for this explicit claim.
+s05-P116a,It must stop at the closest station.,,,x,Give feedback on the missing distinction.
+s05-P116b,A gap means the water was still.,,,x,Give feedback on the missing distinction.
+s05-P117a,Use a high point and the next low point.,,,x,Give feedback on the missing distinction.
+s05-P118a,Every boundary must have a dot in this sample.,,,x,Give feedback on the missing distinction.
+s05-P118b,The lines give the date of the next quake.,,,A,Use only for this reasoning.
+s05-P119a,Either group works because the bars are just named categories.,,,H,Use only for this reasoning.
+s05-P119b,All dots must be ringed because every earthquake makes a tsunami.,,,D,Use only for this reasoning.
+s05-P120a,"Any shaking makes a tsunami, even if no water moves.",,,D,Use only for this reasoning.
+s05-P120b,Compare the two final wet marks without checking where the water started.,,,x,Give feedback on the missing distinction.
+s05-P121a,The first letter must always arrive first.,,,x,Give feedback on the missing distinction.
+s05-P121b,Mix the printed and observed trials to make a larger set.,,,x,Give feedback on the missing distinction.
+s05-P122a,An empty record proves that the water stayed still.,,,x,Give feedback on the missing distinction.
+s05-P122b,Shaking is enough because all earthquakes make tsunamis.,,,D,Use only for this reasoning.
+s05-P123a,A volcano always erupts on a fixed schedule.,,,A,Use only for this reasoning.
+s05-P123b,Swelling proves the volcano will erupt.,,,B,Use only for this reasoning.
+s05-P123c,The wave sensor predicted the earthquake in advance.,,,C,Use only for this reasoning.
+s05-P124a,Water can never get over a barrier.,,,E,Use only for this reasoning.
+s05-P125a,Either barrier will always stop all water.,,,E,Use only for this reasoning.
+s05-P126a,No push can send water past a wall.,,,E,Use only for this reasoning.
+s05-P127a,The buoy told people before the earthquake began.,,,C,Use only for this reasoning.
+s05-P128a,Map ready.,,,x,Give a specific evidence cue without a letter.
+s05-P128b,B misses it because B cannot see the signs.,,,x,Give a specific evidence cue without a letter.
+s05-P129a,It leaves out whether there is a satellite.,,,x,Give a specific evidence cue without a letter.
+s05-P130a,The receiver must know the original shape without a reference.,,,x,Give a specific evidence cue without a letter.
+s05-P130b,Pulses survive any amount of noise.,,,G,Use only for this reasoning.
+s05-P131a,The pulse version always works under any interference.,,,G,Use only for this reasoning.
+s05-P133a,Past reports tell the exact date of the next disruption.,,,A,Use only for this reasoning.
+s05-P134a,There is no need to check because all barriers keep roads dry.,,,E,Use only for this reasoning.
