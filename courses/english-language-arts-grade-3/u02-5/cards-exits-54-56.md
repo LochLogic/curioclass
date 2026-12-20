@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 54 to 56
 
-Cut by day. Keep each card covered until its turn. Use these as display masters. Read or show the stimulus once for the class, repeating as directed. Use the printed exit slip or student page for written answers and the speaking slip for oral records. Keep device cards private. Collect one named response per child. Use the day key for each part.
+Cut by day. Keep each card covered until its turn. Use these as display masters. Read or show the stimulus once for the class, repeating as directed. Use the printed exit slip or student page for written answers and the speaking slip for oral records. Collect one named response per child. Use the day key for each part.
 
 Prepare answers alone. For spoken parts take turns in pairs. Write the speaker’s key words without hints. Have the speaker check the record.
 

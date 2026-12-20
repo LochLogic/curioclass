@@ -7,7 +7,7 @@ credit: ours
 ---
 # Bookmark strip (day 38)
 
-A tall strip of paper, about 5 cm by 20 cm, for each child. The bookmark publishes the contract.
+A tall strip of ruled paper, about 8 cm by 25 cm (room for forty words in a child's writing), for each child. The bookmark publishes the contract.
 
 - **Top:** my strategy, in a few words.
 - **Middle:** one step and its reason.

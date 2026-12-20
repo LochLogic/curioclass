@@ -33,6 +33,11 @@ Collect every exit. For speech, prepare alone, then take turns in 15 pairs. List
 - **Q:** An ending introduces an unrelated topic. Repair: Close the established problem or explanation. 3 minutes at the next teaching opening.
 - **O:** Narrative events have an incoherent order. Repair: Order event cards before adding time links. 3 minutes at the next teaching opening.
 - **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 3 minutes at the next teaching opening.
+- **B:** A topic replaces the lesson. Repair: Join two key events into a lesson statement. 3 minutes at the day 47 opening.
+- **C:** Nonliteral language is read as a real object. Repair: Contrast the literal object with the meaning here. 3 minutes at the day 47 opening.
+- **D:** A word meaning ignores its sentence clue. Repair: Underline the clue and restate. 3 minutes at the day 47 opening.
+- **E:** Certainty words are treated as the same. Repair: Place wondered, suspected and knew on a certainty line. 3 minutes at the day 47 opening.
+- **F and G:** A word part gets the wrong meaning, or a glossary meaning is guessed. Repair: Base, then word, then sentence; find the entry and test it. Small group, 8 minutes on day 47.
 - **Y:** A causal relationship is reversed. Repair: Draw a cause-to-result arrow from the source. 3 minutes at the next teaching opening.
 
 ## Marking
