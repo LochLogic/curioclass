@@ -857,49 +857,49 @@ math-grade-2,u06-3,101,case,X101 blank clock announcement,Reserved. Final quarte
 math-grade-2,u06-3,102,case,X102 clockmaker card,"Reserved. 5:10 puts the long hand at 2, short one just beyond 5.",written,
 math-grade-2,u06-3,103,case,X103 afternoon puppet show,Reserved. Match the face and the afternoon clue to 1:40 p.m. Save the independent choice before hearing six reasons.,written,
 math-grade-2,u06-3,103,case,C first clock panels and roster,"Reserved. Read 8:35, draw and say 2:50. Hear up to fifteen children privately on day 103. Carry actual names to day 104.",written,
-math-grade-2,u06-4,,term,penny,A coin worth one cent.,planned,yes
-math-grade-2,u06-4,,term,nickel,A coin worth five cents.,planned,yes
-math-grade-2,u06-4,,term,dime,A coin worth ten cents.,planned,yes
-math-grade-2,u06-4,,term,quarter,Coin sense. A coin worth twenty-five cents.,planned,yes
-math-grade-2,u06-4,,term,cents,The units used to label the value of coins.,planned,yes
-math-grade-2,u06-4,,term,dollar,A money unit equal to one hundred cents.,planned,yes
-math-grade-2,u06-4,,term,value,Coin sense. What a coin or collection is worth.,planned,yes
-math-grade-2,u06-4,,notation,Dollar and cent symbols,Put the dollar sign before the numeral and the cent sign after it.,planned,
-math-grade-2,u06-4,,term,by fives,"review of math-grade-2 u05-2 [by fives], planned only. Count nickel values on fresh stock.",planned,no
-math-grade-2,u06-4,,term,by tens,"review of math-grade-2 u05-2 [by tens], planned only. Count dime values on fresh stock.",planned,no
-math-grade-2,u06-4,,term,tape diagram,"review of math-grade-2 u02-1 [tape diagram], planned only. Draw the whole and contiguous same-unit parts of the purchase.",planned,no
-math-grade-2,u06-4,,term,equation,"review of math-grade-2 u02-1 [equation], planned only. Point to the printed Equation label before the first story records.",planned,no
-math-grade-2,u06-4,,term,unknown,"review of math-grade-2 u02-1 [unknown], planned only. Point to the square for the needed quantity.",planned,no
-math-grade-2,u06-4,,routine,Exchange and check in a paired paper bank,"review of math-grade-2 u02-2 [Exchange and check in a paired paper bank], planned only. Swap 100 cents for one paper dollar and check the trade.",planned,
-math-grade-2,u06-4,,model,Four-addend pairing and place-value record,"review of math-grade-2 u02-2 [Four-addend pairing and place-value record], planned only. Track each amount once when regrouping.",planned,
-math-grade-2,u06-4,,model,Coin value squares and written sums,Match paper coins to cent squares and written sums. Withdraw the chart on day 107.,planned,
-math-grade-2,u06-4,,material,Large play coin and bill masters,First handles coins and bills in this section. Stand-ins are labeled paper or sketches.,planned,
-math-grade-2,u06-4,,case,Unit 5 fixed warm-up slips,"review of math-grade-2 u05-1 [Unit 5 fixed warm-up slips], planned only. Alternate mental and written strategies.",planned,
-math-grade-2,u06-4,,case,Day 3 Mika paper seals,"review of math-grade-2 u01-1 [Day 3 Mika paper seals], planned only. Use the character in original material and purchase scenes.",planned,
-math-grade-2,u06-4,,case,Coin totals and four-group exchange practice,"Practice 26 and 40 cents separately, then group 11, 23, 29 and 33 cents into 96.",planned,
-math-grade-2,u06-4,,case,Day 106 and 107 prerequisite pictures,Group 6 and 4 before adding 8. On day 107 mark seven other counters in a collection of 18 containing 11 circles: 11 + square = 18.,planned,
-math-grade-2,u06-4,,case,Purchase with two stated quantities,Practice 65 cents less 21 leaves 44. Fit the quantities to a tape.,planned,
-math-grade-2,u06-4,,case,C period labels and remaining roster,"Reserved. Mark 8:35 a.m. and 2:50 p.m. on uncaptioned faces. Hear the remaining names, up to fifteen, and record any missing oral component.",planned,
-math-grade-2,u06-4,,case,R1 to R4 day 105 story set,"Reserved. Join or removal results 49, 61, 58 and 79. Use field 3 stems.",planned,
-math-grade-2,u06-4,,case,R5 to R8 day 106 story set,"Reserved. Removed clips 67, first cards 70, all coils 69, striped passes 75.",planned,
-math-grade-2,u06-4,,case,R9 to R12 day 107 story set,Reserved. Any two positive parts summing to 68. The two rack gaps are 61 and 52. Spools total 46 and the second board has 72 keys. Ten minutes in Equations.,planned,
-math-grade-2,u06-4,,case,X104 two-flap coin picture,Reserved. 30 + 5 + 2 = 37 cents.,planned,
-math-grade-2,u06-4,,case,X105 mixed-scale portraits,"Reserved. Mark the second and fourth portraits as quarters, then total all four coins independently for 65 cents.",planned,
-math-grade-2,u06-4,,case,X106 supplement to sealed amounts,Reserved. 92 cents plus a nickel and three pennies or eight pennies.,planned,
-math-grade-2,u06-4,,case,X107 missing starting balance,"Reserved. Square minus 61 equals 17, with the square worth 78 cents. The 61 cents spent and 17 cents left also add to 78 cents.",planned,
-math-grade-2,u06-5,,term,tape diagram,"review of math-grade-2 u02-1 [tape diagram], planned only. Sketch after withdrawing the supplied tapes.",planned,no
-math-grade-2,u06-5,,term,equation,"review of math-grade-2 u02-1 [equation], planned only. Use Equation on day 108 for marking the relationship.",planned,no
-math-grade-2,u06-5,,term,two-step,"review of math-grade-2 u02-4 [two-step], planned only. Carry the intermediate quantity into the removal.",planned,no
+math-grade-2,u06-4,104,term,penny,A coin worth one cent.,written,yes
+math-grade-2,u06-4,104,term,nickel,A coin worth five cents.,written,yes
+math-grade-2,u06-4,104,term,dime,A coin worth ten cents.,written,yes
+math-grade-2,u06-4,105,term,quarter,Coin sense. A coin worth twenty-five cents.,written,yes
+math-grade-2,u06-4,104,term,cents,The units used to label the value of coins.,written,yes
+math-grade-2,u06-4,105,term,dollar,A money unit equal to one hundred cents.,written,yes
+math-grade-2,u06-4,104,term,value,Coin sense. What a coin or collection is worth.,written,yes
+math-grade-2,u06-4,105,notation,Dollar and cent symbols,Put the dollar sign before the numeral and the cent sign after it.,written,
+math-grade-2,u06-4,105,term,by fives,"review of math-grade-2 u05-2 [by fives], planned only. Count nickel values on fresh stock.; review of math-grade-2 u05-2",written,no
+math-grade-2,u06-4,105,term,by tens,"review of math-grade-2 u05-2 [by tens], planned only. Count dime values on fresh stock.; review of math-grade-2 u05-2",written,no
+math-grade-2,u06-4,107,term,tape diagram,"review of math-grade-2 u02-1 [tape diagram], planned only. Draw the whole and contiguous same-unit parts of the purchase.; review of math-grade-2 u02-1",written,no
+math-grade-2,u06-4,105,term,equation,"review of math-grade-2 u02-1 [equation], planned only. Point to the printed Equation label before the first story records.; review of math-grade-2 u02-1",written,no
+math-grade-2,u06-4,105,term,unknown,"review of math-grade-2 u02-1 [unknown], planned only. Point to the square for the needed quantity.; review of math-grade-2 u02-1",written,no
+math-grade-2,u06-4,106,routine,Exchange and check in a paired paper bank,"review of math-grade-2 u02-2 [Exchange and check in a paired paper bank], planned only. Swap 100 cents for one paper dollar and check the trade.; review of math-grade-2 u02-2",written,
+math-grade-2,u06-4,106,model,Four-addend pairing and place-value record,"review of math-grade-2 u02-2 [Four-addend pairing and place-value record], planned only. Track each amount once when regrouping.; review of math-grade-2 u02-2",written,
+math-grade-2,u06-4,104,model,Coin value squares and written sums,Match paper coins to cent squares and written sums. Withdraw the chart on day 107.,written,
+math-grade-2,u06-4,104,material,Large play coin and bill masters,First handles coins and bills in this section. Stand-ins are labeled paper or sketches.,written,
+math-grade-2,u06-4,104,case,Unit 5 fixed warm-up slips,"review of math-grade-2 u05-1 [Unit 5 fixed warm-up slips], planned only. Alternate mental and written strategies.; review of math-grade-2 u05-1",written,
+math-grade-2,u06-4,105,case,Day 3 Mika paper seals,"review of math-grade-2 u01-1 [Day 3 Mika paper seals], planned only. Use the character in original material and purchase scenes.; review of math-grade-2 u01-1",written,
+math-grade-2,u06-4,106,case,Coin totals and four-group exchange practice,"Practice 26 and 40 cents separately, then group 11, 23, 29 and 33 cents into 96.",written,
+math-grade-2,u06-4,106,case,Day 106 and 107 prerequisite pictures,Group 6 and 4 before adding 8. On day 107 mark seven other counters in a collection of 18 containing 11 circles: 11 + square = 18.,written,
+math-grade-2,u06-4,107,case,Purchase with two stated quantities,Practice 65 cents less 21 leaves 44. Fit the quantities to a tape.,written,
+math-grade-2,u06-4,104,case,C period labels and remaining roster,"Reserved. Mark 8:35 a.m. and 2:50 p.m. on uncaptioned faces. Hear the remaining names, up to fifteen, and record any missing oral component.",written,
+math-grade-2,u06-4,105,case,R1 to R4 day 105 story set,"Reserved. Join or removal results 49, 61, 58 and 79. Use field 3 stems.",written,
+math-grade-2,u06-4,106,case,R5 to R8 day 106 story set,"Reserved. Removed clips 67, first cards 70, all coils 69, striped passes 75.",written,
+math-grade-2,u06-4,107,case,R9 to R12 day 107 story set,Reserved. Any two positive parts summing to 68. The two rack gaps are 61 and 52. Spools total 46 and the second board has 72 keys. Ten minutes in Equations.,written,
+math-grade-2,u06-4,104,case,X104 two-flap coin picture,Reserved. 30 + 5 + 2 = 37 cents.,written,
+math-grade-2,u06-4,105,case,X105 mixed-scale portraits,"Reserved. Mark the second and fourth portraits as quarters, then total all four coins independently for 65 cents.",written,
+math-grade-2,u06-4,106,case,X106 supplement to sealed amounts,Reserved. 92 cents plus a nickel and three pennies or eight pennies.,written,
+math-grade-2,u06-4,107,case,X107 missing starting balance,"Reserved. Square minus 61 equals 17, with the square worth 78 cents. The 61 cents spent and 17 cents left also add to 78 cents.",written,
+math-grade-2,u06-5,108,term,tape diagram,"review of math-grade-2 u02-1 [tape diagram], planned only. Sketch after withdrawing the supplied tapes.; review of math-grade-2 u02-1",written,no
+math-grade-2,u06-5,108,term,equation,"review of math-grade-2 u02-1 [equation], planned only. Use Equation on day 108 for marking the relationship.; review of math-grade-2 u02-1",written,no
+math-grade-2,u06-5,108,term,two-step,"review of math-grade-2 u02-4 [two-step], planned only. Carry the intermediate quantity into the removal.; review of math-grade-2 u02-4",written,no
 math-grade-2,u06-5,,term,by hundreds,"review of math-grade-2 u05-1 [by hundreds], planned only. Recall day 75 before independent counting.",planned,no
-math-grade-2,u06-5,,term,greater than,"review of math-grade-2 u05-3 [greater than], planned only. Compare both coin values in cents before reading the sign.",planned,no
+math-grade-2,u06-5,109,term,greater than,"review of math-grade-2 u05-3 [greater than], planned only. Compare both coin values in cents before reading the sign.; review of math-grade-2 u05-3",written,no
 math-grade-2,u06-5,,routine,Benchmark estimate before measurement,"review of math-grade-2 u03-1 [Benchmark estimate before measurement], planned only. Save all four estimates before handing out measuring tools.",planned,
-math-grade-2,u06-5,,routine,Separate dated copies for retained work,"review of math-grade-2 u04-3 [Separate dated copies for retained work], planned only. Hold R and T originals and revisions with C hearing dates.",planned,
+math-grade-2,u06-5,109,routine,Separate dated copies for retained work,"review of math-grade-2 u04-3 [Separate dated copies for retained work], planned only. Hold R and T originals and revisions with C hearing dates.; review of math-grade-2 u04-3",written,
 math-grade-2,u06-5,,routine,Two five-minute response rounds,"Give private feedback, a pictured move and a fresh retry per round.",planned,
-math-grade-2,u06-5,,case,Unit 5 fixed warm-up slips,"review of math-grade-2 u05-1 [Unit 5 fixed warm-up slips], planned only. Use familiar results for spaced practice only.",planned,
-math-grade-2,u06-5,,case,New purchase and comparison practice,83 dollars less 27 leaves 56. Two quarters exceed four dimes by value.,planned,
-math-grade-2,u06-5,,case,R13 R14 and T closing story set,Reserved. 62 masks and 44 tubes. Folders go from 36 to 91 to 76.,planned,
-math-grade-2,u06-5,,case,X108 partly paid purchase slip,Reserved. Print Total $84 and Paid $13. Choose the subtraction in dollars; 84 minus 13 leaves 71 dollars to pay.,planned,
-math-grade-2,u06-5,,case,X109 two transparent coin pouches,"Reserved. Left 31 cents, right 22 cents. Show value evidence.",planned,
+math-grade-2,u06-5,108,case,Unit 5 fixed warm-up slips,"review of math-grade-2 u05-1 [Unit 5 fixed warm-up slips], planned only. Use familiar results for spaced practice only.; review of math-grade-2 u05-1",written,
+math-grade-2,u06-5,108,case,New purchase and comparison practice,83 dollars less 27 leaves 56. Two quarters exceed four dimes by value.,written,
+math-grade-2,u06-5,108,case,R13 R14 and T closing story set,Reserved. 62 masks and 44 tubes. Folders go from 36 to 91 to 76.,written,
+math-grade-2,u06-5,108,case,X108 partly paid purchase slip,Reserved. Print Total $84 and Paid $13. Choose the subtraction in dollars; 84 minus 13 leaves 71 dollars to pay.,written,
+math-grade-2,u06-5,109,case,X109 two transparent coin pouches,"Reserved. Left 31 cents, right 22 cents. Show value evidence.",written,
 math-grade-2,u06-5,,case,W three whole names,"Reserved day 110. Name two halves, three thirds and four fourths.",planned,
 math-grade-2,u06-5,,case,M1 and M2 paper shop balances,"Reserved day 110. A 53-cent collection less 28 cents leaves 25 cents. Two twenties, a five and a one give 46 dollars. The 17-dollar map leaves 29 dollars.",planned,
 math-grade-2,u06-5,,case,L1 and L2 separate length work,"Reserved day 110. Estimate eleven inches, sixty centimeters, eight feet and five meters. Then choose a tool and measure a separate three-centimeter strip.",planned,
@@ -908,11 +908,11 @@ math-grade-2,u06-5,,case,F four untimed independent calculations,"Reserved day 1
 math-grade-2,u06-5,,case,A4 four coin-group totals,Reserved day 110. 14 + 19 + 25 + 39 = 97 cents.,planned,
 math-grade-2,u06-1,93,routine,Paper exit with the rotating six heard,"review of math-grade-1 u01-1 [Paper exit with the rotating six heard], planned only. Demonstrate a private paper response. Record actual names, hand back every paper and give waiting children the next turns.; review of math-grade-1 u01-1",written,
 math-grade-2,u06-2,98,case,Day 98 triangular half fits a rectangular half,Practice on identical oblongs. Cut the triangular half perpendicular to its long base at the midpoint. Rotate the small triangle about the cut endpoint on the diagonal.; The target is the upright left half. Stack the separate long half in two equal lengths to compare.,written,
-math-grade-2,u06-4,,model,Full-day period strip,"review of math-grade-2 u06-3 [Full-day period strip], planned only. Demonstrate the strip with fresh events after the child's C evidence.",planned,
-math-grade-2,u06-4,,routine,One clock interview across two days,"review of math-grade-2 u06-3 [One clock interview across two days], planned only. Continue the named roster on day 104. Keep missing oral components open.",planned,
-math-grade-2,u06-5,,case,Day 108 opposite comparison and two-action practice,A row of 56 buttons has 17 fewer than a row of 73. A separate two-action practice joins 12 and 49 then removes 14 to leave 47. Reserve both from later checks.,planned,
-math-grade-2,u06-5,,model,Coin value squares and written sums,"review of math-grade-2 u06-4 [Coin value squares and written sums], planned only. Review assigned values when comparing the two piles or repairing a size-based choice.",planned,
-math-grade-2,u06-5,,notation,"Three-digit comparison signs >, = and <","review of math-grade-2 u05-3 [Three-digit comparison signs >, = and <], planned only. Use the familiar signs for the two coin totals on day 109.",planned,
+math-grade-2,u06-4,104,model,Full-day period strip,"review of math-grade-2 u06-3 [Full-day period strip], planned only. Demonstrate the strip with fresh events after the child's C evidence.; review of math-grade-2 u06-3",written,
+math-grade-2,u06-4,104,routine,One clock interview across two days,"review of math-grade-2 u06-3 [One clock interview across two days], planned only. Continue the named roster on day 104. Keep missing oral components open.; review of math-grade-2 u06-3",written,
+math-grade-2,u06-5,108,case,Day 108 opposite comparison and two-action practice,A row of 56 buttons has 17 fewer than a row of 73. A separate two-action practice joins 12 and 49 then removes 14 to leave 47. Reserve both from later checks.,written,
+math-grade-2,u06-5,109,model,Coin value squares and written sums,"review of math-grade-2 u06-4 [Coin value squares and written sums], planned only. Review assigned values when comparing the two piles or repairing a size-based choice.; review of math-grade-2 u06-4",written,
+math-grade-2,u06-5,109,notation,"Three-digit comparison signs >, = and <","review of math-grade-2 u05-3 [Three-digit comparison signs >, = and <], planned only. Use the familiar signs for the two coin totals on day 109.; review of math-grade-2 u05-3",written,
 math-grade-2,u07-1,,case,Unit 5 fixed warm-up slips,"review of math-grade-2 u05-1 [Unit 5 fixed warm-up slips], planned only. Rebuild the alternating untimed mental and written practice slips.",planned,
 math-grade-2,u07-1,,routine,Keep first paper marks and date actual hearings,"review of math-grade-2 u01-1 [Keep first paper marks and date actual hearings], planned only. Preserve each first mark, actual hearing, help and the dated private retry.",planned,
 math-grade-2,u07-1,,case,Day 3 Mika paper seals,"review of math-grade-2 u01-1 [Day 3 Mika paper seals], planned only. Return to Mika in fresh invented scenes. Hold out the earlier counts and picture.",planned,
@@ -1421,3 +1421,14 @@ math-grade-2,u06-2,100,skill,"Name a whole as two halves, three thirds or four f
 math-grade-2,u06-3,101,skill,Connect half and quarter turns to clock readings,Record the hour passed and the minutes after it.,written,
 math-grade-2,u06-3,102,skill,Locate both hands to the nearest five minutes,Match the part of the hour space to the minute groups counted.,written,
 math-grade-2,u06-3,103,skill,Use event words to distinguish two daily periods,Match a morning or afternoon event with the period accompanying a clock reading.,written,
+math-grade-2,u06-4,104,case,Day 104 single practice row,"One dime, three nickels and one penny make 26 cents.",written,
+math-grade-2,u06-4,104,skill,Match three coin names and sum their values,Use cent squares before writing a sum.,written,
+math-grade-2,u06-4,105,case,Day 105 mixed rows and trades,"40 cents before and after a trade, then 46 and 57 cents.",written,
+math-grade-2,u06-4,105,skill,Include quarters in a mixed sum,Recognize both designs and count on in cents.,written,
+math-grade-2,u06-4,106,case,Day 106 choice of paired amounts,"12, 28, 31 and 19 cents total 90 with either pairing.",written,
+math-grade-2,u06-4,106,skill,Exchange 100 cents for one dollar,"Four quarters and a mixed bank each make a dollar. Read one, five and twenty dollar bills.",written,
+math-grade-2,u06-4,107,case,Day 107 missing counters and choice of price,11 circles plus seven squares make 18. Spend 16 or 22 of 48 cents.,written,
+math-grade-2,u06-4,107,skill,Represent a purchase in cents,"Label the whole and two parts, write the same-unit equation and check by joining.",written,
+math-grade-2,u06-5,108,skill,Choose a calculation for an unpaid balance,Subtract the part paid from the total in like units.,written,
+math-grade-2,u06-5,109,case,Day 109 sign practice and optional trade,"Compare 50 with 40, 20 with 15 and two totals of 30 cents. Make 35 cents with two coins.",written,
+math-grade-2,u06-5,109,skill,Compare coin collections by assigned value,Name both totals in cents and justify a comparison independently of coin count.,written,
