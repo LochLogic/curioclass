@@ -2078,11 +2078,15 @@ def retime_sections(course, step, fill):
     current kit before their days are written; Lemay 2026-12-15, no day of a section is written from an old plan)."""
     if step['kind'] != 'SEC':
         return []
-    m = re.match(r'u?(\d+)$', step['detail'] or '')
+    m = re.match(r'u?(\d+)([ab]?)$', step['detail'] or '')   # u5a/u5b: one half of a split unit (coursegen.halves)
     if not m:
         return []
     secs, out = day_sections(course), []
-    for sec in sorted({s for s in secs.values() if s.split('.')[0] == m.group(1)}, key=lambda x: [int(p) for p in x.split('.') if p.isdigit()]):
+    unit = sorted({s for s in secs.values() if s.split('.')[0] == m.group(1)}, key=lambda x: [int(p) for p in x.split('.') if p.isdigit()])
+    if m.group(2):
+        cut = (len(unit) + 1) // 2
+        unit = unit[:cut] if m.group(2) == 'a' else unit[cut:]
+    for sec in unit:
         days = {d for d, s in secs.items() if s == sec}
         f = section_file(course, sec)
         if f.exists() and days and days <= fill:

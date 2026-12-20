@@ -1674,3 +1674,48 @@ s07-P120-jump,7,7.2,120,practice,4,2.NBT.B.7,addition,Practice,key,Mark the land
 s07-P112-fresh,7,7.1,112,practice,13,2.NBT.B.8,mental-ten,Workshop,key,Add ten to 296 mentally.,306,296+10,306,,,,,,,m2-mental-ten-hundred
 s07-P112-whole,7,7.1,112,practice,14,2.NBT.B.7,addition,Workshop,key,What do 630 and 330 make together?,960,630+330,960,,,,,,,m2-add-within-1000
 s07-P113-back,7,7.1,113,practice,5,2.NBT.B.7,difference,Workshop,key,Where does counting back 229 from 660 end?,431,660-229,431,,,,,,,m2-subtract-within-1000
+s07-P121-a,7,7.3,121,practice,11,2.OA.B.2,mental-add,Warm-up,key,What is 17 plus 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P121-b,7,7.3,121,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,What is 20 minus 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P121-sort,7,7.3,121,practice,13,2.NBT.B.7,addition,Practice,key,How many steps back does A show?,1,200-199,1,,,,,,,m2-add-within-1000
+s07-P122-a,7,7.3,122,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Add 33 and 26 by place.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P122-b,7,7.3,122,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Subtract 43 from 74 by place.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P122-left,7,7.3,122,practice,13,2.NBT.B.7,difference,Practice,key,How many strips remain after removing one strip?,2,4-1-1,2,,,,,,,m2-subtract-within-1000
+s07-P122-ten,7,7.3,122,practice,14,2.NBT.B.7,addition,Practice,key,Find 456 + 238 using groups.,694,456+238,694,,,,,,,m2-add-within-1000
+s07-P122-hundred,7,7.3,122,practice,15,2.NBT.B.7,addition,Practice,key,Find 476 + 348 using groups.,824,476+348,824,,,,,,,m2-add-within-1000
+s07-P123-a,7,7.3,123,practice,11,2.OA.B.2,mental-add,Warm-up,key,How many is 17 and 3 more?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P123-b,7,7.3,123,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Take 7 from 20. What remains?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P123-grids,7,7.3,123,practice,13,2.NBT.B.7,difference,Practice,key,How many grids remain after removing three?,4,8-1-3,4,,,,,,,m2-subtract-within-1000
+s07-P123-enough,7,7.3,123,practice,14,2.NBT.B.7,difference,Practice,key,How many ones are available to take from?,4,764-760,4,,,,,,,m2-subtract-within-1000
+s07-P124-a,7,7.3,124,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Show the sum of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P124-b,7,7.3,124,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Show the difference between 74 and 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P124-tens,7,7.3,124,practice,13,2.NBT.B.7,difference,Practice,key,How many tens are left to use?,5,6-1,5,,,,,,,m2-subtract-within-1000
+s07-P124-first,7,7.3,124,practice,14,2.NBT.B.7,difference,Practice,key,Check your prediction by working 751 minus 386.,365,751-386,365,,,,,,,m2-subtract-within-1000
+s07-P124-second,7,7.3,124,practice,15,2.NBT.B.7,difference,Practice,key,Check your prediction by working 675 minus 248.,427,675-248,427,,,,,,,m2-subtract-within-1000
+s07-P125-a,7,7.3,125,practice,11,2.OA.B.2,mental-add,Warm-up,key,Add 3 to 17 in your head.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P125-b,7,7.3,125,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Take 7 from 20 in your head.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P125-restore,7,7.3,125,practice,13,2.NBT.B.7,addition,Practice,key,What does putting 149 back with 699 give?,848,699+149,848,,,,,,,m2-add-within-1000
+s07-P126-a,7,7.4,126,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 plus 26 on the slip.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P126-b,7,7.4,126,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 minus 43 on the slip.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P126-strips,7,7.4,126,practice,13,2.NBT.B.7,difference,Practice,key,How many strips replaced the grid?,10,10*1,10,,,,,,,m2-subtract-within-1000
+s07-P126-after,7,7.4,126,practice,14,2.NBT.B.7,difference,Practice,key,How many strips remain after one opens?,9,10-1,9,,,,,,,m2-subtract-within-1000
+s07-P126-sum,7,7.4,126,practice,15,2.NBT.B.7,addition,Practice,key,Find 658 plus 275 with groups.,933,658+275,933,,,,,,,m2-add-within-1000
+s07-P126-mat,7,7.4,126,practice,16,2.NBT.B.7,difference,Practice,key,Use the mat to remove 238 from 704.,466,704-238,466,,,,,,,m2-subtract-within-1000
+s07-P127-a,7,7.4,127,practice,11,2.OA.B.2,mental-add,Warm-up,key,How much is 3 more than 17?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P127-b,7,7.4,127,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,How much is 7 less than 20?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P127-gap,7,7.4,127,practice,13,2.NBT.B.7,difference,Practice,key,Mark the length of both jumps together.,14,2+12,14,,,,,,,m2-subtract-within-1000
+s07-P127-near,7,7.4,127,practice,14,2.NBT.B.7,difference,Practice,key,Trace the gap from 497 to 513.,16,513-497,16,,,,,,,m2-subtract-within-1000
+s07-P127-place,7,7.4,127,practice,15,2.NBT.B.7,difference,Practice,key,Show 936 minus 512 by place.,424,936-512,424,,,,,,,m2-subtract-within-1000
+s07-P128-a,7,7.4,128,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Write the total of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P128-b,7,7.4,128,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Write how many remain after taking 43 from 74.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P128-remain,7,7.4,128,practice,13,2.NBT.B.7,difference,Practice,key,How many ones remain on each side?,7,13-6,7,,,,,,,m2-subtract-within-1000
+s07-P128-same,7,7.4,128,practice,14,2.NBT.B.7,difference,Practice,key,Mark the starting value both records keep before removal.,573,400+160+13,573,,,,,,,m2-subtract-within-1000
+s07-P129-a,7,7.4,129,practice,11,2.OA.B.2,mental-add,Warm-up,key,Find the sum of 17 and 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P129-b,7,7.4,129,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Find the difference between 20 and 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P129-hundred,7,7.4,129,practice,13,2.NBT.B.7,addition,Practice,key,Check the sum of 581 and 384.,965,581+384,965,,,,,,,m2-add-within-1000
+s07-P129-ten,7,7.4,129,practice,14,2.NBT.B.7,addition,Practice,key,Check the sum of 624 and 299.,923,624+299,923,,,,,,,m2-add-within-1000
+s07-P129-units,7,7.4,129,practice,15,2.NBT.B.7,addition,Practice,key,Combine like units in 630 plus 330.,960,630+330,960,,,,,,,m2-add-within-1000
+s07-P129-take,7,7.4,129,practice,16,2.NBT.B.7,difference,Practice,key,Check the difference between 847 and 372.,475,847-372,475,,,,,,,m2-subtract-within-1000
+s07-P130-a,7,7.4,130,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,What total do 33 and 26 make?,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P130-b,7,7.4,130,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,What remains when you subtract 43 from 74?,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P131-a,7,7.4,131,practice,11,2.OA.B.2,mental-add,Warm-up,key,Start at 17. Add 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P131-b,7,7.4,131,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Start at 20. Subtract 7.,13,20-7,13,,,,,,,m2-fluency-within-20
