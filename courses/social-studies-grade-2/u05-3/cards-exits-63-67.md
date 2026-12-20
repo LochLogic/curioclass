@@ -47,7 +47,7 @@ Credit: "Anna Zagar Klarich, interview EI-89, 12 September 1991, Ellis Island Or
 |---|---|---|---|---|---|---|
 | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; | &nbsp; |
 
-Loose token to cut out: **A**
+Loose token, already cut out: **A**
 
 **Newcomer Card.** Invented for practice. Zeb is new in town. Zeb asks a cousin, Could we play together after school? I would like that.
 
