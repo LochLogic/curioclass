@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Hear P2 in pairs. Keep sketches separate from the sitting. The teacher is still counting tablets back from another room. Nobody said to start. A child reaches for one on the cart. How could a rule help?
+teacher_note: Read aloud. “The class tablet is back from another room. A child finds it first on a cart. Nobody has said to start. How could a rule help?” Have each child sketch the action and benefit privately before explaining in pairs at the Exit ticket. Keep sketches separate from the sitting.
 ---
 # Back in the room
 
