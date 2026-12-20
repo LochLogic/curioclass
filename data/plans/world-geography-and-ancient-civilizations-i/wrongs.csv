@@ -203,3 +203,25 @@ s03-E4a-4,Colors show why people moved.,,,F,Give a private cue for this error on
 s03-E4b-1,Rain made the islands.,,,M,Give a private cue for this error only. Accept other supported wording.
 s03-E4b-2,Water played no part.,,,N,Give a private cue for this error only. Accept other supported wording.
 s03-E4b-3,Buildings prove the population doubled.,,,G,Give a private cue for this error only. Accept other supported wording.
+s03-P26-1,Everyone chose this place for the same reason.,,,F,Separate what is visible from individual decisions.
+s03-P26-2,It tells what every resident wants.,,,F,A water line gives no motives.
+s03-P26-3,The Persian Gulf is land surrounded by water.,,,x,Check which side of the shore is land.
+s03-P27-1,Two identical lines with no distinction.,,,x,Use a separate line convention for each.
+s03-P27-2,A country outline alone locates the government office by city.,,,A,A boundary does not locate a seat.
+s03-P28-1,East points right.,,,x,Turn all four directions with north.
+s03-P28-2,Longitude stays fixed.,,,x,Follow the horizontal line to its side label.
+s03-P29-1,"9° E, 16° N.",,,P,Start at the side margin.
+s03-P29-2,Use the straight gap again.,,,C,Each turn adds a segment to measure.
+s03-P30-1,Equal rain forces the same settlement pattern.,,,x,Compare building space or access.
+s03-P30-2,One population count proves growth.,,,G,Growth needs comparable evidence over time.
+s03-P30-3,Either place must work equally well because rainfall matches.,,,x,Look for protection and access.
+s03-P31-1,A dark cell proves the population rose.,,,G,One estimate does not give a change.
+s03-P31-2,The high points show summer rain.,,,E,Check which unit belongs to a point.
+s03-P31-3,A dry month proves nobody lives there.,,,D,Distinguish a climate reading from evidence of residents.
+s03-P31-4,A river line proves all homes have drinking water.,,,L,Seek actual access evidence.
+s03-P32-1,Degrees Celsius.,,,E,Trace the bars to the rain label.
+s03-P32-2,Soil under both keys.,,,K,Read the local key for each view.
+s03-P32-3,The project says all residents have the same job.,,,x,A survey topic cannot describe every resident.
+s03-P32-4,Loss of water could never affect travel.,,,N,Check which paths depend on usable water.
+s03-P33-1,The image shows why every resident left.,,,F,A surface does not reveal motives.
+s03-P33-2,A dark patch proves every fisher returned to work.,,,F,Look for evidence of actual livelihoods.
