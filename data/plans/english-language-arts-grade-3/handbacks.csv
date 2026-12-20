@@ -154,18 +154,18 @@ from_day,to_day,what,where,minutes,error,note
 123,125,s04-X123bv2,Feedback,0,,return it with the P124 comment
 124,125,s04-P124-1 s04-P124-2 s04-P124-3 s04-P124-4,Feedback,0,,handed back with the day 124 comments
 124,125,P124 with one comment each,Feedback,5,,"read the comment silently, mark one thing to fix"
-124,125,"P124 items, any part left to redo",Return,10,,"groups by the commonest letter, redo one item and compare"
+124,125,"P124 items, any part not yet seen",Return,10,,"groups by the commonest letter, work a parallel case and compare"
 125,126,s04-X125,Unit recall,3,A,point to the line on the card before writing a claim
 126,127,s04-X126v2 s04-X126bv2,Unit recall,3,C,join each detail to the shared point with so
 127,128,s04-X127v2,Unit recall,3,B,test the sentence against every line of the passage
 128,129,s04-X128,Unit recall,3,AQ,match the note to the category question before filing it
 129,130,s04-X129v2,Unit recall,3,C,say which sentence is the cause and which the result
 131,132,P131 with one comment each,Feedback,5,,"read the comment silently, mark one thing to fix"
-131,132,"P131 items, any part left to redo",Return,10,,"groups by the commonest letter, redo one item and compare"
+131,132,"P131 items, any part not yet seen",Return,10,,"groups by the commonest letter, work a parallel case and compare"
 132,133,s04-X132,Unit recall,3,F,"write the shared point first, then the difference"
 133,134,s04-X133v2,Unit recall,3,AM,write the speaker beside each judgment
 135,136,P135 with one comment each,Feedback,5,,"read the comment silently, mark one thing to fix"
-135,136,"P135 items, any part left to redo",Return,10,,"groups by the commonest letter, redo one item and compare"
+135,136,"P135 items, any part not yet seen",Return,10,,"groups by the commonest letter, work a parallel case and compare"
 136,137,s04-X136,Unit recall,3,R,say the singular and its irregular plural together
 137,138,the C137 responses with written feedback,feedback and list form,3,,read the feedback silently and mark one thing to change in the revision on 140
 137,138,the research notes made 137,feedback and list form,2,Q,shorten one note to a few words with its source label

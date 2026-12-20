@@ -9,7 +9,7 @@ credit: ours
 
 Keep the cards covered until the individual turn. Give each child the matching slip or Exit box. Read the card twice. Keep keys separate. Use blank paper for the Skills ticket and display only the unsplit word after dictation.
 
-- **Day 133 (s04-X133v2), individual slip.** This is from New Well, Shared Work, page 6. For three days, Mutheu watched. ... On the third day, she asked, "... There is plenty of water in the sand." Ask: Who thinks there is plenty of water in the sand? Write the name and the words.
+- **Day 133 (s04-X133v2), individual slip.** This is from New Well, Shared Work, page 6. It says: "For three days, Mutheu watched the line at the well. ... 'There is plenty of water in the sand,' Mutheu said." Ask: Who thinks there is plenty of water in the sand? Write the name and the words.
 
 - **Day 134 (s04-X134), individual slip.** Invented for practice. First paragraph: "First a net lifts big leaves from a pond. Next a rake pulls out the weeds." Second paragraph: "The writer says a pond needs both jobs. Leaves and weeds are different kinds of mess." Ask: Write a response to the writer. Say if you agree. Give two reasons with a link word. Finish with a closing sentence.
 
