@@ -1327,3 +1327,72 @@ s06-P109-parts,Rejects the two parts as one short.,,,S,Trace both parts against 
 s06-P109-values,20¢ < 15¢ because three coins beat two.,,,H,Use both totals in cents.
 s06-P109-equal,Chooses less than by counting coins.,,,H,Trade a quarter and nickel for three dimes.
 s06-P109-few,Three dimes and one nickel.,,,x,Check whether a pair works.
+s07-P111-a,19,19,19,x,Count the last step.
+s07-P111-b,12,12,12,x,Check the distance to twenty.
+s07-P111-hook,7,7,7,x,Count spaces rather than marks.
+s07-P111-mins,5,5,5,x,Unit 6 error E counts labels.
+s07-P111-hand,On 2,,,x,Unit 6 error F freezes the hand.
+s07-P111-sum,83,83,83,A,Count the ten from thirteen ones.
+s07-P111-more,75,75,75,x,Check the added unit.
+s07-P111-units,560,560,560,F,Six ones were marked as tens.
+s07-P111-plus,691,691,691,H,Added one hundred.
+s07-P111-minus,491,491,491,H,Removed one hundred.
+s07-P111-up,629,629,629,I,Added one ten.
+s07-P111-down,609,609,609,I,Removed one ten.
+s07-P111-gap,11,11,11,x,Count spaces.
+s07-P111-turn,441,441,441,x,Reverse the correction.
+s07-P112-a,56,56,56,x,Include both ones groups.
+s07-P112-b,34,34,34,x,Remove the ones too.
+s07-P112-sum,74,74,74,A,Include the new ten.
+s07-P112-coin,3¢,,,x,Unit 6 error H counts coins.
+s07-P112-bill,2¢,,,x,Unit 6 error J changes only the sign.
+s07-P112-tens,60 tens,,,F,Confuses ones and tens.
+s07-P112-left,860,860,860,K,Hundreds remain untouched.
+s07-P112-more,83,83,83,x,Check the added unit.
+s07-P112-place,470,470,470,F,Seven ones moved to tens.
+s07-P112-ten,794,794,794,H,Added one hundred.
+s07-P112-join,882,882,882,F,Two tens treated as two ones.
+s07-P112-remove,950,950,950,K,Two hundreds left in place.
+s07-P113-a,19,19,19,x,Count the last step.
+s07-P113-b,12,12,12,x,Check the distance to twenty.
+s07-P113-gap,889,889,889,J,Adds 229 and 660.
+s07-P113-routes,332,332,332,C,Reverses the ones.
+s07-P114-a,56,56,56,x,Include both ones groups.
+s07-P114-b,34,34,34,x,Remove the ones too.
+s07-P114-join,975,975,975,F,Counts three ones as tens.
+s07-P114-pair,8 and 5,,,x,Look for the complement of eight.
+s07-P114-sum,85,85,85,A,Count the ten made from fifteen ones.
+s07-P114-more,77,77,77,x,Add one ten.
+s07-P114-units,890,890,890,F,Nine ones recorded as tens.
+s07-P114-plus,981,981,981,H,Hundred added.
+s07-P114-minus,781,781,781,H,Hundred removed.
+s07-P114-up,775,775,775,I,Ten added.
+s07-P114-down,755,755,755,I,Ten removed.
+s07-P114-match,876,876,876,F,Two singles counted as tens.
+s07-P115-a,19,19,19,x,Count the last step.
+s07-P115-b,12,12,12,x,Check the distance to twenty.
+s07-P115-pair,10,10,10,x,Include the remaining seven.
+s07-P116-a,56,56,56,x,Include both ones groups.
+s07-P116-b,34,34,34,x,Remove the ones too.
+s07-P116-strips,8,8,8,A,Missed the new ten.
+s07-P116-sort,First only,,,x,Check three plus seven too.
+s07-P117-a,19,19,19,x,Count the last step.
+s07-P117-b,12,12,12,x,Check the distance to twenty.
+s07-P117-first,Two singles only,,,A,New strip missing.
+s07-P117-second,Four strips only,,,B,New grid missing.
+s07-P117-both,596,596,596,A,Drops the new ten before counting tens.
+s07-P117-switch,711,711,711,B,New hundred missing.
+s07-P118-a,56,56,56,x,Include both ones groups.
+s07-P118-b,34,34,34,x,Remove the ones too.
+s07-P118-ten,11,11,11,A,New strip missing.
+s07-P118-hund,8,8,8,B,New grid missing.
+s07-P119-a,19,19,19,x,Count the last step.
+s07-P119-b,12,12,12,x,Check the distance to twenty.
+s07-P119-extra,663,663,663,A,New ten missing.
+s07-P120-a,56,56,56,x,Include both ones groups.
+s07-P120-b,34,34,34,x,Remove the ones too.
+s07-P120-trace,50,50,50,B,Loses the hundred.
+s07-P120-jump,465,465,465,x,Steps forward instead of back.
+s07-P112-fresh,396,396,396,H,Adds one hundred instead of one ten.
+s07-P112-whole,933,933,933,F,Counts three tens as three ones.
+s07-P113-back,449,449,449,C,Reverses the ones.
