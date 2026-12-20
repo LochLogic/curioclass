@@ -11,7 +11,7 @@ Imagine a story where the smile goes away. Look back one picture. What changed? 
 
 Use Mina's kite and class for a listening turn. Say “eyes look, wait my turn.” Follow a voice or signing hands. Name Nico before reading Nico and the Paper Kite. Point to the grin. “Nico feels happy because the kite is up.” Because tells why. Match each event to the face. Try “___ feels ___ because ___” or “___ se siente ___ porque ___.”
 
-Give pairs separate face crops and event cards. Keep the chart through day 10, then store it for later stories. Hide cues at every exit. If a child picks scenery, keep the backdrop still and replay the change with the bird. Frame the face to find the clue. Read Sol and Paz one panel at a time. Hear a reason from each partner before they work alone.
+Give pairs separate face crops and event cards. Keep the chart through day 10, then store it for later stories. Hide cues at every exit. If a child picks scenery, keep the backdrop still and replay the change with the bird. Frame the face to find the clue. Read Sol and Paz one panel at a time. Have each partner listen to the other's reason before they work alone. Listen closely to the day's six during rehearsal and record only what you hear.
 
 ## Every turn
 
