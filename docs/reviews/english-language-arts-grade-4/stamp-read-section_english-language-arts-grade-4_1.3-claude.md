@@ -1,0 +1,14 @@
+STATUS: PASS
+Line: delta section:english-language-arts-grade-4:1.3
+RIPPLE: none
+
+The parent s01.md changed in three places: line 25 now holds October 2 stanza 4 until X29 on day 29 (its second sentence reworded in the unit delta read to name the stanza by its first and last lines), the day 29 row gives a new minute split and releases that stanza only at X29, and line 491 sets the X18-2 inferable claim to “Rossetti probably wanted children to read her poems.” Section 1.3 (days 10 to 13) leans on line 25 only, for the stanza 4 reserve. No 1.3 piece prints the stanza or quotes it. Day 10 partner rereading uses Hughes's poem (d010.md), not the fluency passage. g4-fl02, the week 02 fluency text tagged for day 10 among others, printed stanza 4. That fix sits under section 1.2 and now holds for day 10 too. The X10 release rules on line 26 did not change. daycheck u01-3: 0 FAIL.
+
+No faults.
+
+Counts: 0 FIRM, 0 SOFT.
+Fixed and re-checked: none here (g4-fl02.md fixed under section 1.2)
+For the layer above: none
+
+<!-- read-kind delta -->
+<!-- read-hashes {"section:english-language-arts-grade-4:1.3": {"courses/english-language-arts-grade-4/u01-3/afternoon.md": "877fcc76ea17eeb2", "courses/english-language-arts-grade-4/u01-3/choice-cards.md": "a138a98dd4f851e3", "courses/english-language-arts-grade-4/u01-3/choice-key-01.md": "9c9ed18a2824cffd", "courses/english-language-arts-grade-4/u01-3/choice-key-02.md": "0ebda2c65387f5ae", "courses/english-language-arts-grade-4/u01-3/choice-key-03.md": "37e453a3da5e7635", "courses/english-language-arts-grade-4/u01-3/choice-key-04.md": "639fda7a464141dd", "courses/english-language-arts-grade-4/u01-3/choice-key.md": "2137b2448d8a8fa5", "courses/english-language-arts-grade-4/u01-3/discussion-preparation.md": "3ce4bb3790d0f203", "courses/english-language-arts-grade-4/u01-3/exit-cards.md": "fb7d30331c651b5a", "courses/english-language-arts-grade-4/u01-3/exit-key.md": "ca2da5151dc50823", "courses/english-language-arts-grade-4/u01-3/opener.md": "632c488624397484", "courses/english-language-arts-grade-4/u01-3/reading-010-later.md": "90af2cd8e5c4220b", "courses/english-language-arts-grade-4/u01-3/reading-010.md": "7f071af3c8263110", "courses/english-language-arts-grade-4/u01-3/reading-011.md": "739f80aa79c1cdc9", "courses/english-language-arts-grade-4/u01-3/reading-012.md": "0834a9ed0b1830a9", "courses/english-language-arts-grade-4/u01-3/role-feedback.md": "a36a92b0f26d0ca6", "courses/english-language-arts-grade-4/u01-3/source-labels.md": "5297c70089d38255", "courses/english-language-arts-grade-4/u01-3/word-boxes.md": "f688c8fe38a2b068", "courses/english-language-arts-grade-4/u01-3/word-cards.md": "c0ae4a5b32f0c559", "courses/english-language-arts-grade-4/u01-3/word-key.md": "0513f70863b23b17", "docs/courses/english-language-arts-grade-4/u01-3.md": "8acf261be8c51654"}} -->
