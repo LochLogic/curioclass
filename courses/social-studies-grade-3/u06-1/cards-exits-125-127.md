@@ -17,7 +17,7 @@ Ask: Bus Driver Card. Why might the driver care whose agreement the town needs?
 
 ## Day 126: Harbor Card, 1774 (real, original summary)
 
-In 1774 a law shut the harbor of Boston to shipping. Ships could not land or load goods there. Later that year the First Continental Congress, a meeting of colonists' delegates, called laws like it unjust and cruel. (Source: Declaration and Resolves of the First Continental Congress, 1774, Avalon Project.)
+In 1774 a law shut the harbor of Boston to shipping. Ships could not land or load goods there. Later that year the First Continental Congress met. It was a meeting of colonists' delegates. They called laws like it unjust and cruel. (Source: Declaration and Resolves of the First Continental Congress, 1774, Avalon Project.)
 
 Ask 1: Harbor Card. How might this help explain why they declared independence?
 

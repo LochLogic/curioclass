@@ -27,7 +27,7 @@ G is thinking one action fixes the whole problem. H is thinking the most hands w
 
 Check every child's two case strips one box at a time on day 153. Collect the Shade Card with the student Exit box. Days 154 through 158 form one project. Scan all plan lines before work starts. Return an unsupported plan to its evidence or adjust an inaccessible role. Ten triads give all 30 children a turn. Screen for 17 minutes of making with existing supplies. One class decision leads to one contribution, with a separate record for each child. Include cards-exits-154-157.md and key-exits-154-157.md. Keep both versions of each comparison, decision and action record.
 
-Use the frames as guides. Children enter each response once. Hold fresh cards until the exit. Read aloud, collect one response set per child and mark after class. Allow ten minutes for 30 sets at 20 seconds each, or 15 minutes for the Bus Card. Give written feedback on individual records before revision. File original work with the revision. A public pass is always available.
+Use the frames as guides. Children enter each response once. Hold fresh cards until the exit. Read aloud, collect one response set per child and mark after class. Allow ten minutes for 30 sets at 20 seconds each, including the three-part Shade Card on day 153. Give written feedback on individual records before revision. File original work with the revision. A public pass is always available.
 
 ## Supplies
 
