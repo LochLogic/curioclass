@@ -83,3 +83,9 @@ from_day,to_day,what,where,minutes,error,note
 25,26,s04-X25c,own,0,K,Return privately during the same five-minute repair as the exit. Refile with a method clue.
 25,26,s04-X25d,own,0,J,Return privately during the same five-minute repair as the exit. Refile with a method clue.
 24,25,s04-P24,own,0,C,Return privately during the same five-minute repair as the exit. Retry test stories during Partners.
+24,25,s04-P24-2,own,0,,Return plans and record together during Evidence repair. Check the method against the feature.
+24,25,s04-P24-3,own,0,,Return plans and record together during Evidence repair. Check the method against the feature.
+24,25,s04-P24-4,own,0,A,Return plans and record together during Evidence repair. Check the method against the feature.
+23,24,s04-P23-6,own,0,,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
+23,24,s04-P23-7,own,0,B,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
+23,24,s04-P23-8,own,0,B,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
