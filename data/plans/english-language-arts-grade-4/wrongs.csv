@@ -1586,3 +1586,75 @@ s03-P116-show,The shape of the land.,,,C,Look again at the marked part. Surveyor
 s03-P117-open,Con.,,,x,Look again at the marked part. Struct.
 s03-P117-show,Asking.,,,x,Look again at the marked part. Were.
 s03-P114-open,I marked my own opinion.,,,x,"Look again at the marked part. Mark a page, chapter, paragraph or passage label the writer used. Accept a missing-label flag if needed."
+s04-S120-spell1,projeckt,,,X,Check spelling separately.
+s04-S120-spell2,audiance,,,X,Check spelling separately.
+s04-S120-parts,reportin|g,,,R,Rebuild and verify the word in context.
+s04-S120-sense,hiding news,,,R,Rebuild and verify the word in context.
+s04-S121-spell1,stoped,,,X,Check spelling separately.
+s04-S121-spell2,swiming,,,X,Check spelling separately.
+s04-S121-parts,skippin|g,,,R,Rebuild and verify the word in context.
+s04-S121-sense,standing still,,,R,Rebuild and verify the word in context.
+s04-S122-spell1,rideing,,,X,Check spelling separately.
+s04-S122-spell2,bakeing,,,X,Check spelling separately.
+s04-S122-parts,skatin|g,,,R,Rebuild and verify the word in context.
+s04-S122-sense,walking barefoot,,,R,Rebuild and verify the word in context.
+s04-S125-spell1,happyer,,,X,Check spelling separately.
+s04-S125-spell2,savd,,,X,Check spelling separately.
+s04-S125-parts,studie|d,,,R,Rebuild and verify the word in context.
+s04-S125-sense,ignored,,,R,Rebuild and verify the word in context.
+s04-S126-spell1,colect,,,X,Check spelling separately.
+s04-S126-spell2,protekt,,,X,Check spelling separately.
+s04-S126-parts,electo|r,,,R,Rebuild and verify the word in context.
+s04-S126-sense,a place to vote,,,R,Rebuild and verify the word in context.
+s04-S127-spell1,awei,,,X,Check spelling separately.
+s04-S127-spell2,arround,,,X,Check spelling separately.
+s04-S127-parts,amen|d,,,R,Rebuild and verify the word in context.
+s04-S127-sense,leave unchanged,,,R,Rebuild and verify the word in context.
+s04-S128-spell1,finel,,,X,Check spelling separately.
+s04-S128-spell2,totel,,,X,Check spelling separately.
+s04-S128-parts,lega|l,,,R,Rebuild and verify the word in context.
+s04-S128-sense,against the law,,,R,Rebuild and verify the word in context.
+s04-S130-spell1,nashion,,,X,Check spelling separately.
+s04-S130-spell2,prutect,,,X,Check spelling separately.
+s04-S130-parts,electio|ns,,,R,Rebuild and verify the word in context.
+s04-S130-sense,places for sleeping,,,R,Rebuild and verify the word in context.
+s04-S131-spell1,biografy,,,X,Check spelling separately.
+s04-S131-spell2,autograf,,,X,Check spelling separately.
+s04-S131-parts,graphica|l,,,R,Rebuild and verify the word in context.
+s04-S131-sense,heard but never seen,,,R,Rebuild and verify the word in context.
+s04-S132-spell1,visable,,,X,Check spelling separately.
+s04-S132-spell2,audishun,,,X,Check spelling separately.
+s04-S132-parts,visito|rs,,,R,Rebuild and verify the word in context.
+s04-S132-sense,people who live there permanently,,,R,Rebuild and verify the word in context.
+s04-S133-spell1,instructer,,,X,Check spelling separately.
+s04-S133-spell2,construktion,,,X,Check spelling separately.
+s04-S133-parts,reformin|g,,,R,Rebuild and verify the word in context.
+s04-S133-sense,refusing all change,,,R,Rebuild and verify the word in context.
+s04-S134-spell1,subtraktion,,,X,Check spelling separately.
+s04-S134-spell2,distracsion,,,X,Check spelling separately.
+s04-S134-parts,prescriptio|n,,,R,Rebuild and verify the word in context.
+s04-S134-sense,a building,,,R,Rebuild and verify the word in context.
+s04-S135-spell1,discription,,,X,Check spelling separately.
+s04-S135-spell2,formashun,,,X,Check spelling separately.
+s04-S135-parts,d|isruptions,,,R,Rebuild and verify the word in context.
+s04-S135-sense,regular routines,,,R,Rebuild and verify the word in context.
+s04-S136-spell1,projekt,,,X,Check spelling separately.
+s04-S136-spell2,prezent,,,X,Check spelling separately.
+s04-S136-parts,recorde|r,,,R,Rebuild and verify the word in context.
+s04-S136-sense,a person who wins a race,,,R,Rebuild and verify the word in context.
+s04-S138-spell1,majic,,,X,Check spelling separately.
+s04-S138-spell2,majician,,,X,Check spelling separately.
+s04-S138-parts,musicia|ns,,,R,Rebuild and verify the word in context.
+s04-S138-sense,people who paint,,,R,Rebuild and verify the word in context.
+s04-S139-spell1,reegion,,,X,Check spelling separately.
+s04-S139-spell2,reginal,,,X,Check spelling separately.
+s04-S139-parts,personall|y,,,R,Rebuild and verify the word in context.
+s04-S139-sense,by a substitute,,,R,Rebuild and verify the word in context.
+s04-S140-spell1,purmit,,,X,Check spelling separately.
+s04-S140-spell2,subjeckt,,,X,Check spelling separately.
+s04-S140-parts,contestan|t,,,R,Rebuild and verify the word in context.
+s04-S140-sense,a prize,,,R,Rebuild and verify the word in context.
+s04-S141-spell1,distrusst,,,X,Check spelling separately.
+s04-S141-spell2,dissobey,,,X,Check spelling separately.
+s04-S141-parts,disagreeabl|e,,,R,Rebuild and verify the word in context.
+s04-S141-sense,pleasant,,,R,Rebuild and verify the word in context.

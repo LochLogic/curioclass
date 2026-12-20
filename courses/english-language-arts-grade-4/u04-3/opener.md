@@ -13,4 +13,4 @@ Keep the two dates leaf with the released installment. Use one meaning card at a
 
 Use the discussion roles and an actual written detail. Compare formal language for visitors with informal wording for partners who share context. Both serve a purpose. Pair partners for brief turns, and keep paper reflections separate from live observations.
 
-Collect the day 134 word pattern probe in the word block. Correct the observed pattern in the next word block with a different word. Return the reading exit in the repair block. Leave unfamiliar checked words out of the earlier word work. Keep all original marks and corrections dated.
+Collect the day 134 word pattern probe after Together word work. Correct the observed pattern in the next word block with a different word. Return the reading exit in the repair block. Leave unfamiliar checked words out of the earlier word work. Keep all original marks and corrections dated.
