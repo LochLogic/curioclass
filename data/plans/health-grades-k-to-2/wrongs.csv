@@ -172,3 +172,21 @@ s06-E6,Get two because I like two.,,,E,A preference gives no helpful effect.
 s06-E6,Drink from the same rim to keep germs apart.,,,F,Mark cup use separately.
 s06-E7,Washes and dries but drinks from another cup. Credit washing only.,,,F,Mark cup use separately.
 s06-E7,Uses own cup but skips soap. Credit cup use only.,,,G,Keep credit for the steps seen.
+s06-P29-1,Leaves the picture outside all groups without a link.,,,x,"Accept a plausible body, mind or friends placement, including overlap."
+s06-P29-2,Reaches for a cup with wet hands.,,,G,Show drying with a clean towel before picking up the cup.
+s06-P29-3,Points only to Jo's hair.,,,A,Accept mind for learning or another group with a fitting link.
+s06-P29-4,Grabs the nearest unmarked cup.,,,F,"Mime a full wash, dry and find the star cup wherever it sits."
+s06-P29-5,Places only a curl of hair.,,,A,Any repeatable care action works. Give feedback on Jo's practice only.
+s06-P30-1,Goes from wet to rinse without soap.,,,G,"Arrange wet hands, soap, scrub, rinse and dry."
+s06-P30-2,Picks a cup at snack with no bedtime link.,,,x,Accept a quiet start such as brushing teeth or a book.
+s06-P30-3,Marks only the untouched wrist.,,,x,Indicate the place touched on the second glove. Dots or a patch work.
+s06-P30-4,Goes straight to the towel.,,,G,Lift the wash tile for soap and water.
+s06-P30-5,Covers with a palm.,,,B,"Copy only the current gesture. Cover nose and mouth with the inner elbow, wash with soap and water or dry as modeled."
+s06-P30-6,Chooses curls in place of a request.,,,A,Accept a sensible placement for asking for puzzle help.
+s06-P31-1,Marks only the ear.,,,D,Indicate the eyes on the listener. Accept a directed mark.
+s06-P31-2,Marks the eyes.,,,D,Mark an ear on the listener.
+s06-P31-3,Marks only the glasses.,,,D,Mark skin under the sleeve. Supply the name for an appropriate point.
+s06-P31-4,Shows louder music.,,,D,Trace the pictured change to quieter music. Accept a gesture showing less sound.
+s06-P31-5,Goes back to the song with wet hands.,,,G,Show the towel for drying.
+s06-P31-6,Uses a palm to cover.,,,B,"Each partner supplies one move at a time in order, repairing gaps together."
+s06-P31-7,Stops at the clean-looking hand.,,,C,"Follow the napkin to the next hand, even without visible dirt."
