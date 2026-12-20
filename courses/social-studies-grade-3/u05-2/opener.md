@@ -39,6 +39,6 @@ Draw the coast on the board and use chalk arrows. Hold two pages to a window for
 ## Unsettled facts for the day writers
 
 - Smith's 1614 voyage is not on a page read, so day 94 teaches Verrazzano and Hudson. Smith's 1616 map was read on the Leventhal Map and Education Center page (U5AK) and is day 96's worked pair; check the scan's rights line in a browser before a crop is printed. Independent practice and the exit use made-up map pairs.
-- Spell it Verrazzano on the cards (the plan spells it Verrazano). Cabot is only on the day 94 exit, and Cabot's exact landfall is cut (disputed).
+- Spell it Verrazzano on the cards. Cabot is only on the day 94 exit, and Cabot's exact landfall is cut (disputed).
 - Smith's teaching lines are exact in sources.csv U5N. Do not use the "thirtie habitations" line, which is the exit line.
 - No Native nation is made up anywhere. Invented towns are labeled made up.

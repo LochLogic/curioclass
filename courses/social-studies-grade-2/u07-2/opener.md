@@ -18,7 +18,7 @@ Open with one visible repair. Model from Reedmark, Tarn Row or Oakfield. In Toge
 ## The ideas, at an adult's level
 
 - **Read a symbol against its key.** A symbol means what the key says, never what it looks like.
-- **Resource and product.** A resource is what comes from the land or water (reeds, wood); a product is what is made from it (a basket, a chair).
+- **Resource and product.** A resource is what comes from the land or water (reeds, stone); a product is what is made from it (a basket, a wall).
 - **Two pages from one set are one teller.** A copied caption is not a second witness. Two people who each saw the same thing and agree make that part more trustworthy.
 - **Some and many, not everyone.** One page about one town supports "many families go" and never "everyone does".
 - **Every fact has its sticker.** A fact with no source named is H.

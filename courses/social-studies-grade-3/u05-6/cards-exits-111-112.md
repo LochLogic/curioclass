@@ -7,7 +7,7 @@ credit: ours
 ---
 # Exit cards, days 111 and 112
 
-Print "made up, for practice" only where marked. The teacher reads each stem aloud once. Give every child a slip. Each answers independently in writing or with marks. Record any dictated response on that child’s slip.
+Print "invented for practice" only where marked. The teacher reads each stem aloud once. Give every child a slip. Each answers independently in writing or with marks. Record any dictated response on that child’s slip.
 
 ## Day 111: Charlestown Labor Card
 

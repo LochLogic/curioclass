@@ -19,7 +19,7 @@ Made by Curio Class, 2026, from Natural Earth public domain map data and the Cos
 
 **Land and water.** Costa Rica has the Caribbean Sea on its east side. It has the Pacific Ocean on its west side. The Talamanca Mountains are in the country.
 
-**Work.** Many farmers grow coffee, which is a main export. Some people fish off the Pacific coast.
+**Work.** Many farmers grow coffee, and some of it is sold to other countries. Some people fish off the Pacific coast.
 
 Made by Curio Class, 2026, from the Costa Rica tourism board and a reference encyclopedia, read November 2026. Where made: Curio Class. What it is for: to help us learn about land and water, and work.
 
@@ -46,7 +46,7 @@ Illustration: a simple line drawing of a green mountain slope with a small coffe
 | Map | San José (capital, filled square) | 84CR1 | San José is the capital, in the Central Valley |
 | Land and Work | Caribbean Sea on east, Pacific Ocean on west | 84CR1 | Caribbean Sea to the east, Pacific Ocean to the west |
 | Land and Work | Talamanca Mountains in the country | 84CR2 | Talamanca Mountains noted |
-| Land and Work | Many farmers grow coffee, a main export | 84CR2 | Coffee called the king of exports; farming noted (the eight regions and hand picking were cut: tourism page only) |
+| Land and Work | Many farmers grow coffee, a main export | 84CR2 | Coffee called the king of exports by the tourism page; printed only as grown and sold abroad, not as a main export today; farming noted (the eight regions and hand picking were cut: tourism page only) |
 | Land and Work | Some people fish off the Pacific coast | 84CR2 | Fishing takes place off the Pacific coast |
 | People | San José capital and largest city; in the Central Valley | 84CR2 84CR1 | San José is capital and largest city (CR2); in Central Valley (CR1) |
 | People | Quepos is a fishing town on the Pacific coast | 84CR2 | Quepos is described as a Pacific fishing town |
