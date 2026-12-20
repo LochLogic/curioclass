@@ -1,0 +1,16 @@
+STATUS: PASS
+RIPPLE: none
+Section plan docs/courses/library-and-research-skills-kindergarten/u03-1.md, 5 hunks, read against s03.md, scope-and-sequence.md, days.csv, materials.csv, handbacks.csv and the day pages.
+- Day 15 Together "Cover only the flower picture": OK. Burrow stays visible for the search-aloud pointing, flower stays hidden (materials.csv: second panel covered). Matches d015. No new fault.
+- Day 16 "Together: early and late answers": OK. Was Teach-and-Together hiding the Together part; text unchanged, matches d016 and the practice-day shape.
+- Day 17 "Return to the food question for 30 seconds" and "last half minute": OK. 180+90+30+450+30 = 780 s = 13 min, matches d017 (30 s replay, 30 s changes). No longer over by 30 s.
+- Day 17 and handbacks.csv:24 hand-back still fits (E16 return and replay 90 s).
+- Field 7 "one trio from each table of six": OK. Ten trios from five tables of six, one trio per table per wave; consistent with the day 19 exit using five tables of six.
+SOFT (no fail): d015 settle says "15 pairs" without naming the tables of six the trios now rely on; s03 and day 15 could say so.
+Codex rejections, checked:
+- Codex FIRM 1 (20-minute shorter path per day): rightly rejected here. The shorter path is set by scope-and-sequence.md:162-168 (retrieval 3 min, pair shares); a section cannot cut itself to fit. Evidence for the layer above, not a section fault.
+- Codex FIRM 2 (day 17 overbooked): arithmetic upheld and fixed. Re-cutting to s03's 2/4/10/3 is unreachable (780 s of work in 600 s), so layer-above item; rightly not applied.
+- Codex FIRM 3 (day 19 allocation): s03 (5/5/9/3) and days.csv (4/3/3/5/2) disagree with each other; the section follows the ledger. Both reachable, but it is a conflict between layers above, not a section fault. Rejection OK.
+For the layer above: s03.md field 5 (day 17) and field 7 (day 19) need to match the ledger and section timings; scope shorter path understates reductions for this unit.
+
+<!-- read-hashes {"section:library-and-research-skills-kindergarten:3.1": {"courses/library-and-research-skills-kindergarten/u03-1/beaver.md": "ea8fec75e17547d5", "courses/library-and-research-skills-kindergarten/u03-1/family.md": "0258655e9295f357", "courses/library-and-research-skills-kindergarten/u03-1/giraffe.md": "8c2e778de57226a5", "courses/library-and-research-skills-kindergarten/u03-1/listen.md": "6dae9d68310fef68", "courses/library-and-research-skills-kindergarten/u03-1/marks.md": "0511fab33201f9f5", "courses/library-and-research-skills-kindergarten/u03-1/opener.md": "7584e7e7daf80633", "courses/library-and-research-skills-kindergarten/u03-1/picture.md": "ba7036f8ff2629e4", "courses/library-and-research-skills-kindergarten/u03-1/rabbit.md": "f43ac1dd6be5f441", "courses/library-and-research-skills-kindergarten/u03-1/record.md": "40f8db807cdcb80e", "courses/library-and-research-skills-kindergarten/u03-1/tortoise.md": "d2ed4fb75799f048", "courses/library-and-research-skills-kindergarten/u03-1/track.md": "3d8c7afa9e5f6354", "courses/library-and-research-skills-kindergarten/u03-1/waterline.md": "0d42bc17f09794ff", "courses/library-and-research-skills-kindergarten/u03-1/zebra.md": "0411aaa4a98ee846", "docs/courses/library-and-research-skills-kindergarten/u03-1.md": "4f2c9a8c127a0898"}} -->
