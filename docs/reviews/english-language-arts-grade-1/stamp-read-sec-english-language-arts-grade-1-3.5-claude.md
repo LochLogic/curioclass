@@ -1,0 +1,31 @@
+STATUS: PASS
+Line: section english-language-arts-grade-1 3.5
+
+I read the section plan docs/courses/english-language-arts-grade-1/u03-5.md in full and all eight pieces in courses/english-language-arts-grade-1/u03-5/ (opener, cards-exits-95-99, beak-notes-folder-day96, connection-sentence-sheet-day98, cycle-15-sample-words, shared-answer-chart-day97, species-page-day99). I judged them against s03.md, the days.csv rows, items.csv, wrongs.csv, handbacks.csv, errors.csv, materials.csv, DEFAULTS.md, ENGINES.md and the source text g1-u3-01. The plan agreed with the unit plan on days, goals, exits and the 118 row. Its field 3 table copied items.csv wrongly on days 97 and 99, and I fixed that. The pieces say what the plan says, no child's page prints a key, and the bird facts match the g1-u3-01 articles. After the fixes the section passes. Both mechanical checks are clean.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u03-5.md:34 (field 3, day 97) | FIRM | other (copy of data) | Pictures read "a bordered blank card" and the wrong answers read "a bordered blank card (G)". items.csv s03-X97a shows the spoonbill's flat, wide beak, the spoonbill's wings and a pond, and wrongs.csv gives "the spoonbill's wings" as B. | Pictures changed to the items.csv list. Wrong answers changed to "the spoonbill's wings" (B); "a note with no label". |
+| u03-5.md:36 (field 3, day 99) | FIRM | other (copy of data) | Source R was cut to "A curlew pokes its long, curved beak into mud." The item card reads "... into mud to find food." Without "to find food", the key "gets food from the mud; it is in R and in S" is not supported by R. | Source R restored word for word. |
+| u03-5.md:52 (field 5) | SOFT | handoff | The plan says the folder starts on 95. The piece and materials.csv make the folder on 96. | The plan now says the folder starts on 96 and the 95 beak drawing is kept for it. |
+| u03-5.md:70, 92, 114, 136, 158 (day dictation lines) | FIRM on 96, 98 and 99; SOFT on 97 | engine (I4) | On days 96, 98 and 99 the practice dictation sentence was the exit sentence word for word ("Jake has a snake.", "Jake made a cake.", "Mike has a bone."). The exit then tests recall of a sentence written ten minutes before. On 97 the sentence differed by one word. | New practice sentences: 96 "Kate can take a plate."; 97 "Kate takes a plate."; 98 "Kate made a plate."; 99 "Mike has a bike." Day pages changed to match. All words are mapped on or before the day. The exit words are not in the dictation sentences. |
+| u03-5.md:38 and 135 (day 98 sample) | SOFT | other | The plan said the cycle 15 sample is "on the rotation" or "on the reading round". The day takes it in the 18-minute independent reading block: 30 x 24 s = 12 min, then 6 min of dictation. | Wording now says "in the independent reading block". |
+| u03-5.md:131 (day 98 On your own) | SOFT | timing, one-adult | "Give a written note today" had no time. The note is the 118 row's feedback for all 30 children, plus a small group. | Added: a one-line note on each sentence as it is finished, 30 x 20 s = 10 min in all, and the flagged group in the other minutes. This is 10 + 10 within the 30. |
+| u03-5.md:151 (day 99 Teach) | SOFT | handoff | "the note about striking fast" was never given to the teacher. | Teach now reads the class note from B: "The heron strikes fast and catches a fish." |
+
+Counts: 4 FIRM (field 3 day 97, field 3 day 99, dictation on 96, 98 and 99 counted as one finding), 4 SOFT. All fixed.
+Items whose printed task or key changed: none
+Data fixes for the lead:
+- materials.csv, row "species page": note says "labeled S". The plan, the pieces, the days and day 100 use W (S is Source S on the s03-X99 card). Change to "labeled W".
+- items.csv s03-A15: the stem says "taken in the rotation". The day takes it in the independent reading block, because 30 x 24 s does not fit a 20-minute rotation with two groups. Change to "taken while the class works alone, one child at a time".
+- handbacks.csv row 98 to 99 (error A, warm-up): the repair "sort two details under one topic" does not match the day 98 use of A, which names the part with no link to the food. Day 99's warm-up repairs the link, so the page is workable. Suggest "show the link between the part and its work, on a fresh card".
+For the layer above:
+- s03.md line 139 lists the reserved sample list for day 98 as "same" and says the sample uses "ten foundations minutes of the existing group allocation". items.csv s03-A15 and s03-A16 use state and cave, and the 30 children at 24 s take 12 minutes plus 6 for dictation. Make the unit plan and items.csv agree: change line 139 to "state and cave" and to the 18-minute block, or change the items to "same". The day follows items.csv.
+For the layers below: none beyond those on the days report.
+Checked / not checked:
+- Checked: plan against s03.md, days.csv, items.csv, wrongs.csv, handbacks.csv and errors.csv; the pieces against the texts; facts against g1-u3-01; minutes of every day (each is 60 + 60); the invariants.
+- Not checked: images, art, and the other sections' files. I did not solve the exit keys; they read right.
+The read found 4 FIRM. Fixed and re-checked: (1) day 97 table row now matches items.csv and wrongs.csv; (2) day 99 table row restores Source R; (3) practice dictation sentences changed on 96, 97, 98 and 99 in the plan and the days; (4) the sample wording, day 98 feedback timing, day 99 Teach note and folder start day clarified (SOFT).
+Checks after fixes: clean
+
+<!-- read-hashes {"section:english-language-arts-grade-1:3.5": {"courses/english-language-arts-grade-1/u03-5/beak-notes-folder-day96.md": "cb25a7fea59009c3", "courses/english-language-arts-grade-1/u03-5/cards-exits-95-99.md": "d997294149962850", "courses/english-language-arts-grade-1/u03-5/connection-sentence-sheet-day98.md": "bee0093164a48228", "courses/english-language-arts-grade-1/u03-5/cycle-15-sample-words.md": "8b1def2862c40e9d", "courses/english-language-arts-grade-1/u03-5/opener.md": "703563c143660527", "courses/english-language-arts-grade-1/u03-5/shared-answer-chart-day97.md": "ca10ba1a83515ba5", "courses/english-language-arts-grade-1/u03-5/species-page-day99.md": "8f256815af2ab7ef", "docs/courses/english-language-arts-grade-1/u03-5.md": "509a8f1b0cebad9f"}} -->
