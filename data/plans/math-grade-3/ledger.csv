@@ -270,12 +270,12 @@ math-grade-3,u02-1,,term,tile,Day 24. Cover a region with copies of a square wit
 math-grade-3,u02-1,,term,gap,review of math-kindergarten u03-4 day 60 [gap]. Space between pieces meant to meet.,planned,no
 math-grade-3,u02-1,,term,overlap,review of math-kindergarten u03-2 day 51 [overlap]. One piece covers part of another.,planned,no
 math-grade-3,u02-1,,term,rectangle,review of math-kindergarten u03-1 day 45 [rectangle]. Point to the shape in the new coverage comparison.,planned,no
-math-grade-3,u02-1,,term,same-size squares,review of math-grade-2 u08-3 [same-size squares]; planned only. Partition a reminder rectangle before measuring with equal pieces.,planned,no
+math-grade-3,u02-1,,term,same-size squares,review of math-grade-2 u08-3 day 141 [same-size squares]. Edges and corners line up when the squares are stacked. Check before partitioning.,planned,no
 math-grade-3,u02-1,,term,equal groups,review of math-grade-3 u01-3 [equal groups]; planned only. Match an addend to the whole band of tiles it counts.,planned,no
 math-grade-3,u02-1,,term,factor,review of math-grade-3 u01-3 [factor]; planned only. Mark the two quantities in the written area product.,planned,no
 math-grade-3,u02-1,,term,product,review of math-grade-3 u01-3 [product]; planned only. Name what the completed count measures.,planned,no
 math-grade-3,u02-1,,term,row,review of math-grade-3 u01-4 [row]; planned only. Mark one intact group of adjoining squares.,planned,no
-math-grade-3,u02-1,,model,Paper array with one addend per complete group,review of math-grade-2 u08-2 [Paper array with one addend per complete group]; planned only. Use a number for each full band in the sum.,planned,
+math-grade-3,u02-1,,model,Paper array with one addend per complete group,review of math-grade-2 u08-2 day 137 [Paper array with one addend per complete group]. Use one addend for each complete row. Connect tiled rows to products.,planned,
 math-grade-3,u02-1,,model,Turnable multiplication array,review of math-grade-3 u01-4 [Turnable multiplication array]; planned only. Shift from counts of objects to covered space on fresh stock.,planned,
 math-grade-3,u02-1,,model,Flush square cover,Trace one edge and shade the filled square. Carry matching coverings into grid and row models.,planned,
 math-grade-3,u02-1,,routine,Label both factor roles,review of math-grade-3 u01-3 [Label both factor roles]; planned only. Mark row groups and the squares in each.,planned,
@@ -294,7 +294,7 @@ math-grade-3,u02-1,,case,s02-X25 Reed and Rush,"Reserved widths 7,4,2 and 6,6,2.
 math-grade-3,u02-1,,case,s02-X26 Lift in whole rows,"Reserved 3 × 17 in either order with labels, 51 square units. Wrong E 20, D 72 vertices. No brackets or given labels.",planned,
 math-grade-3,u02-1,,case,Assessment item 1 inch unit square,"Reserve a child-drawn square. Four sides one inch, area one square inch, copies cover every patch once. Wrong A one inch.",planned,
 math-grade-3,u02-1,,case,Assessment item 2 three-cover check,"Original 3 by 3 repeats grade 2 u08-3 s08-X142. New stepped widths from bottom 5,10,10,6 give 31. B accepts 30 with a gap. C counts 32 with a stack. Keep both versions private.",planned,
-math-grade-3,u02-2,,term,ruler,review of math-grade-2 u03-1 [ruler]; planned only. Put zero on the start and read the complete spaces.,planned,no
+math-grade-3,u02-2,,term,ruler,review of math-grade-2 u03-1 day 41 [ruler]. Use the scale with equal spaces. Align zero and count intervals.,planned,no
 math-grade-3,u02-2,,term,length,review of math-kindergarten u03-2 day 51 [length]. Point to the side attribute compared from a common start.,planned,no
 math-grade-3,u02-2,,term,width,The across dimension of a rectangle in the chosen orientation. Point to the side label.,planned,yes
 math-grade-3,u02-2,,term,side length,How far an edge runs. Link the length label to a count across the grid.,planned,yes
@@ -305,7 +305,7 @@ math-grade-3,u02-2,,term,square meter,Name on day 28 and apply on day 29. Each s
 math-grade-3,u02-2,,term,multiplication table,Day 32. The chart where crossing factor headings give the product.,planned,yes
 math-grade-3,u02-2,,model,Area model,Day 27 tie equal rows and side labels to product. Remove supplied tiles on day 30 and supplied diagrams on day 32. Children draw and label their own rectangles.,planned,
 math-grade-3,u02-2,,model,Verified square units at two scales,Verify named square sides before use. Day 29 counts feet or meters as squares on floor or same-scale tabletop models.,planned,
-math-grade-3,u02-2,,routine,Compare two directional counts,review of math-grade-2 u08-2 [Compare two directional counts]; planned only. Point to each direction's groups on a fresh area example.,planned,
+math-grade-3,u02-2,,routine,Compare two directional counts,review of math-grade-2 u08-2 day 138 [Compare two directional counts]. Mark whole rows or columns. One direction already counts every square.,planned,
 math-grade-3,u02-2,,routine,Untimed mixed products with private feedback,review of math-grade-3 u01-4 [Untimed mixed products with private feedback]; planned only. Work on familiar groups and return one private strategy cue.,planned,
 math-grade-3,u02-2,,routine,Draw a rectangular situation from a bare product,"Day 32. Children create a situation, drawing and labels. Accept either order when each label matches.",planned,
 math-grade-3,u02-2,,material,Joined paper square-foot and square-meter exemplars,First handled as large area units on day 29. No-kit path: checked paper tape and matching scaled patterns.,planned,
@@ -324,14 +324,14 @@ math-grade-3,u02-2,,case,s02-X31 Pocket divider measured with short ruler,"Reser
 math-grade-3,u02-2,,case,s02-X32 Number line backing,Reserved 31 by 3 feet. Ninety-two square feet is one short of 93. Wrong 34 E or 93 feet A.,planned,
 math-grade-3,u02-2,,case,Assessment item 3 five square-unit readings,"Reserve both masters. Change 2 × 4 and 2 × 3 to 9,8,7,5 centimeter cells (29) and 6,5 foot cells (11). Keep 21 square inches, 3 square meters and 7 stamp squares. First region 43 vertices D or 29 centimeters A.",planned,
 math-grade-3,u02-2,,case,Assessment item 4 full tiling and product proof,Old eight sixes repeats u01-3 E10. Reserve new 5 × 17 = 85 square units and its turn. Side sum 22 is E.,planned,
-math-grade-3,u02-3,,term,decompose,Day 34. Split a shape into parts. Point to the parts and name how they cover it.,planned,yes
-math-grade-3,u02-3,,term,seam,Day 34. The line where pieces meet. Track it when the paper parts are put back.,planned,yes
+math-grade-3,u02-3,,term,decompose,review of math-kindergarten u05-1 day 87 [decompose]. Break a whole into parts. On day 34 use rectangular parts.,planned,yes
+math-grade-3,u02-3,,term,seam,review of math-grade-1 u07-2 day 136 [seam]. The edge where two pieces of a whole touch. Trace it after rejoining the paper pieces.,planned,yes
 math-grade-3,u02-3,,term,rectilinear,Teacher term for the section's figures made from rectangles.,planned,no
-math-grade-3,u02-3,,term,total length,review of math-grade-2 u03-2 [total length]; planned only. Line up the outer edge with its known piece and remaining interval.,planned,no
+math-grade-3,u02-3,,term,total length,review of math-grade-2 u03-2 day 44 [total length]. The full span of a joined length. Match it with the known and missing parts.,planned,no
 math-grade-3,u02-3,,model,Marked rectangular decomposition,"Join parts, tie each to a product, then add. Withdraw seams for saved mat and restore parts for repair.",planned,
 math-grade-3,u02-3,,routine,Return and repair,review of math-grade-3 u01-5 [Return and repair]; planned only. Carry actual hearings and one cue per learner. Match one fresh attempt to the gap.,planned,
 math-grade-3,u02-3,,routine,Untimed mixed products with private feedback,review of math-grade-3 u01-4 [Untimed mixed products with private feedback]; planned only. Continue already studied facts and log method separately.,planned,
-math-grade-3,u02-3,,routine,Private written mat revision and scoring,"Retain day 36 first paper, written component cue and dated revision. Judge once on day 37, with missing evidence pending.",planned,
+math-grade-3,u02-3,,routine,Private written mat revision and scoring,Keep the day 36 original and give written feedback after class. Open day 37 with eight minutes for the dated revision. Score the revision once. Keep missing evidence pending.,planned,
 math-grade-3,u02-3,,routine,Assessment response and next-unit handoff,review of math-grade-3 u01-5 [Assessment response and next-unit handoff]; planned only. Route a fresh attempt by component and send a cue forward.,planned,
 math-grade-3,u02-3,,case,Day 33 table practice eight eights,"8 × 8 = 64 square units from given headings. Wrong 16 E, 64 units long A. Keep reserved table entries covered.",planned,
 math-grade-3,u02-3,,case,Day 34 band and upright worked example,11 × 2 + 6 × 5 = 52 square units. Wrong 64 C counts under the upright twice. Wrong 22 F omits upright.,planned,
@@ -353,3 +353,15 @@ math-grade-3,u01-3,,case,Day 10 equal-group story card tapes,"Nia has four envel
 math-grade-3,u01-3,,case,Day 13 practice tape with five parts of nine,Five equal parts of nine give 45. Read the same equality both ways. Keep the nine sevens model separate.,planned,
 math-grade-3,u01-4,,case,Day 17 array practice cards,"Build from narrated orders before checking A, B and C. Five rows of eight give 40, seven of three give 21 and three of six give 18.",planned,
 math-grade-3,u01-5,,case,Day 21 Sound Choices comparison sheet,"Reserve for s01-E2a through s01-E2d. Bells 16, chimes 28, drums 10, shakers 36 by twos. Keys 12, 26, 18, 22. Keep the classroom-choice comparison master and its key separate from this sitting.",planned,
+math-grade-3,u02-1,,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Demonstrate raising a response sheet. Check every answer before proceeding and check corrected work again.,planned,
+math-grade-3,u02-2,,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Demonstrate raising a response sheet. Check every answer before proceeding and check corrected work again.,planned,
+math-grade-3,u02-3,,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Demonstrate raising a response sheet. Check every answer before proceeding and check corrected work again.,planned,
+math-grade-3,u02-1,,term,partition,review of math-grade-2 u08-3 day 141 [partition]. Split a whole into parts that fill it. Day 23 uses two equal rows.,planned,no
+math-grade-3,u02-2,,term,equal addends,review of math-grade-2 u08-2 day 137 [equal addends]. Each repeated number counts one whole group in the array.,planned,no
+math-grade-3,u02-2,,case,Practice three rows of four and its quarter turn,review of math-grade-2 u08-2 day 137 [Practice three rows of four and its quarter turn]. Day 27 retrieves 4 + 4 + 4 = 12 without grading. Keep this reminder off checks.,planned,
+math-grade-3,u02-2,,term,centimeter,review of math-grade-2 u03-1 day 40 [centimeter]. Check the side of the small paper square.,planned,no
+math-grade-3,u02-2,,term,meter,review of math-grade-2 u03-1 day 43 [meter]. Measure the side of the large metric paper square.,planned,no
+math-grade-3,u02-2,,term,inch,review of math-grade-2 u03-2 day 46 [inch]. Check the edge against a verified inch piece.,planned,no
+math-grade-3,u02-2,,term,foot,review of math-grade-2 u03-2 day 47 [foot]. Use a verified foot span on the edge of the floor square.,planned,no
+math-grade-3,u02-2,,term,interval,review of math-grade-2 u03-1 day 41 [interval]. Count the spaces between adjacent marks on a ruler.,planned,no
+math-grade-3,u02-3,,term,missing length,review of math-grade-2 u03-2 day 44 [missing length]. Mark the length to find on the drawing before using it to find area.,planned,no
