@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 3.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Fold shut until a successful run. Mark the box under a card. Keep corrections separate.
+teacher_note: Fold shut. Tell a child to unfold it only when the cards laid read forward, right turn, forward, whatever the token did. Mark the box under a card. Keep corrections separate.
 ---
 # Second strip
 
