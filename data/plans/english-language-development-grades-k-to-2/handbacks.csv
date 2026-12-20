@@ -189,6 +189,34 @@ from_day,to_day,what,where,minutes,error,note
 182,184,s07-I1 s07-I2 s07-I3 s07-I4 s07-I5 s07-I6,sort,2,,Return marked pages and early visit records privately after every visit ends.
 183,184,s07-I4b s07-I5b s07-I6b,sort,1,,Return final visit records in the same private sort.
 184,205,s07-R184a s07-R184b s07-R184c s07-R184d s07-R184e s07-R184f,Set-up: Return,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
+185,186,s08-X185,Together,4,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Restore the farewell during retrieval.
+186,187,s08-X186a s08-X186b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Invite the missing step.
+187,188,s08-X187a s08-X187b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Order the cape and invite more.
+188,189,s08-X188a s08-X188b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Name Ana backstage.
+189,190,s08-X189,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Check the supported detail.
+190,191,s08-X190a,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Place two actions.
+190,191,s08-X190b,own,5,L,Small group with individual retry. Compare go and went.
+191,192,s08-X191,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Contrast now and yesterday.
+192,193,s08-X192,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Restore the time flags.
+193,194,s08-X193a s08-X193b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Restore the gap in the game.
+194,195,s08-X194,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Explain the empty stage.
+195,196,s08-X195a,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Compare action and thought.
+195,196,s08-X195b,own,5,K,Small group with individual retry. Verify a heard action.
+196,197,s08-X196,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Supply a place.
+196,197,closing from s08-X196,own,5,D,Small group with individual retry. Continue beyond the last action.
+197,198,s08-X197,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Test the cape lesson.
+198,199,s08-X198,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Return sketches and continue past the fix.
+199,200,s08-X199,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Return trip drafts and add a link.
+200,201,s08-X200a s08-X200b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Name the speaker and listener benefit.
+201,202,s08-X201a s08-X201b,Warm-up,5,,Return privately. Include unheard partners in the contrast and visible retry. Recheck one priority per child. Distinguish a conclusion from a move.
+202,203,s08-X202,Warm-up,1,,"Preplace face down. Thirty seconds for private return and event pointing, then thirty for the shared signal."
+202,206,island follow-up,Closing,1,C,Check the island link in the closing group.
+203,206,s08-X203a,Closing,5,D,Include unheard pairs. Retry beyond the last action.
+203,206,s08-X203b,Sequence,5,E,Include unheard pairs. Restore time words.
+204,205,story draft,Revision,5,,Preplace each story draft face down with written feedback in the return folder. Open privately at setup. Use this protected slot to read the cue again and revise before scoring.
+204,206,s08-I1 s08-I2 s08-I3 s08-I4 s08-I5 s08-I6,sort,2,,"Return revised story and all listening and visit feedback privately, including the first ten from 203 and last ten from 205."
+205,206,s08-I3b s08-I5b s08-I6b,sort,1,,Return the final ten visit records in the same private sort.
+206,225,s08-R206a s08-R206b s08-R206c s08-R206d s08-R206e,Set-up: Return,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 246,248,sC-246a sC-246b sC-246c sC-246d sC-246e sC-246w sC-246t,Return,2,,Return listening evidence and first visit feedback privately after all visits. Include page feedback where applicable.
 247,248,sC-247t,Return,1,,Return second visit feedback privately. Mark only observed features.
 248,249,sC-248a sC-248b sC-248c sC-248d,Warm-up,1,,Hand back private picture cues during the first recall. Only observed turns get comments. All may rehearse quietly.

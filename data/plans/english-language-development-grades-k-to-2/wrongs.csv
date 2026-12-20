@@ -609,3 +609,61 @@ s07-P177-1,Repeats this without naming anything.,,,J,Compare with an object name
 s07-P178-1,Replies with the number of wheels.,,,F,Trace both handles and reread the body fact.
 s07-P179-1,It looks bad.,,,K,Show where the action words belong.
 s07-P180-1,Just repeats watering can.,,,B,Touch the cap and then the falling drops.
+s08-X185,"We played, with no farewell.",,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-X186a,First you patted your knees. Next you clapped. Then silence.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-X186b,Was it loud?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-X187a,First you opened it. Next you closed it. Last you made a dot.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-X187b,A dot?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-X188a,"He, without identifying anyone.",,,J,Confirm in another turn. Leave unobserved evidence blank.
+s08-X188b,"By him, without a place.",,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-X189,Kofi tried the big one again and it failed.,,,K,Confirm in another turn. Leave unobserved evidence blank.
+s08-X190a,We ate and then we went to the cafe.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-X190b,It is happening now.,,,L,Confirm in another turn. Leave unobserved evidence blank.
+s08-X191,She plays chess.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-X192,We searched the shelf. We looked in the pocket. We knew where it was.,,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-X192,In the end we searched the shelf. Then we checked the pocket. Last we knew.,,,M,Confirm in another turn. Leave unobserved evidence blank.
+s08-X193a,First you opened it. Next you put the note in. Last you closed it. Stops there.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-X193b,Whose mail?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-X194,Pip flew up.,,,N,Confirm in another turn. Leave unobserved evidence blank.
+s08-X195a,Dot tied the map.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-X195b,It rained.,,,K,Confirm in another turn. Leave unobserved evidence blank.
+s08-X196,Sol got lost. Then Sol followed arrows to trains. Look for signs. No place.,,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-X196,At the museum Sol got lost and then followed arrows. Stops there.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-X197,Accurate telling ending with Never eat peas.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-X198,Stops with Jo sitting under the umbrella.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-X199,"Pip went around, with a drawing but no time link anywhere in the addition.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-X200a,"He said the house was too small, with no clear referent.",,,J,Confirm in another turn. Leave unobserved evidence blank.
+s08-X200b,It is better.,,,O,Confirm in another turn. Leave unobserved evidence blank.
+s08-X201a,It tells us to start.,,,M,Confirm in another turn. Leave unobserved evidence blank.
+s08-X201b,Marks a movement alone as the lesson despite a separate clear takeaway.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-X202,Same events ending with Kit learned to swim.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-X203a,Stops at the stronger stand holding.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-X203b,"We saw a mask, a drum, a kite. No time links.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206a,First Ali left. Then Ali tied it and put it up.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206b,Lines got clear.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206c,Yesterday I eat here.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206d,Was it loud?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206e,Someone was on stage.,,,J,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206e,"Bo danced, without a place.",,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-I1,"2, 1, 3 from left, placing departure before hiding.",,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-I2,"Friends stay in trouble, without a link.",,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I2,He climbed down.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Complete account without a place.,,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Stops at departure.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Bear leaves before hiding.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Lesson says everyone should live in trees.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I4,Events lack time links.,,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-I4,A lost ball is found under a bench but the lesson says balls fly.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I4,Stops without a closing.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5,First you drew. Last you showed us.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5,First you draw a circle. Next you fold it. Last you show us.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5,"You drew a circle, folded it and held it up. No time words.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-I6,Which library?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Complete account without a place.,,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Stops at departure.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Bear leaves before hiding.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Lesson says everyone should live in trees.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5b,First you drew. Last you showed us.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5b,First you draw a circle. Next you fold it. Last you show us.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5b,"You drew a circle, folded it and held it up. No time words.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-I6b,Which library?,,,H,Confirm in another turn. Leave unobserved evidence blank.
