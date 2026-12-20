@@ -1,0 +1,24 @@
+---
+piece: blank
+course: world-geography-and-ancient-civilizations-i
+unit: 1.3
+version: draft
+credit: ours
+---
+# Fresh try 2b
+
+Invented for practice. A list mentions jars. Broken jars lie in a firing pit, where clay is hardened by heat. A rule limits access to the pit. Infer one use of the pit with a limit.
+
+_______________________________________________
+
+
+
+_______________________________________________
+
+
+
+_______________________________________________
+
+
+
+_______________________________________________
