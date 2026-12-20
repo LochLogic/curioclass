@@ -305,3 +305,36 @@ s08-E8,Learn about dragons.,,,H,"Indicate wanting, asking for or buying the snac
 s08-E9a,Only a border color with no drink indicated. Clarify before 9b.,,,I,Record either drink for 9b without a separate mark. Clarify any ambiguous selection privately.
 s08-E9b,I like the blue border.,,,I,Score only the factual link to the need for the actual choice. Either drink can relieve thirst. Accept a reason that also identifies the drink.
 s08-E10,Only punch. Water will not help.,,,G,Offer drinking water first. Accept a clear source gesture.
+s08-P41-1,Puts skipping the wash under helps.,,,x,Distinguish washing with soap before food from skipping the wash.
+s08-P41-2,Points to skipping the wash.,,,x,Recognize washing and using an individual cup.
+s08-P41-3,Points to the swing.,,,x,Identify the sink by the soap.
+s08-P41-4,Raises the cup to show drinking.,,,x,Show handwashing at the sink.
+s08-P41-5,Both rooms have the same smoke.,,,B,Find the room with clear air.
+s08-P41-6,An isolated mark the child says is a shoe with no place.,,,x,Accept a named or recognizable imaginary setting with a usable feature.
+s08-P41-7,Plays beside moving cars for protection.,,,C,Link the existing feature to a fitting action.
+s08-P41-8,Traces equal smoke in both rooms.,,,B,Trace from smoke marks to the visitor only in the smoky room. A stop gesture can indicate none.
+s08-P42-1,Puts both activities after the night's sleep.,,,x,Put brushing and a quiet story before sleep. Either quiet activity may come first.
+s08-P42-2,Sam has a book.,,,D,Link sleep to attention or readiness for learning.
+s08-P42-3,Shows only the room.,,,D,Indicate a plausible effect of quiet on Pip.
+s08-P42-4,Sorts only by wall color.,,,I,Connect the room conditions with ease of resting for the pictured characters.
+s08-P42-5,Shows only lunch.,,,x,Indicate the washing supplies.
+s08-P42-6,I see a sink.,,,D,Connect the supplies to washing hands before eating.
+s08-P42-7,Only Lee can wash.,,,A,Show a second visitor can wash at the same sink.
+s08-P42-8,Marks the driveway because cars protect players.,,,C,Find the play space separated from the driveway.
+s08-P43-1,Extra rice makes more kinds.,,,F,Choose the plate with squash instead of a second portion of rice.
+s08-P43-2,Refuses water because it cannot help thirst.,,,G,Connect drinking water to thirst.
+s08-P43-3,Points only at the plate.,,,D,Act out a plausible effect of eating.
+s08-P43-4,Water cannot help Mari with thirst.,,,G,Show a plausible effect of drinking the water.
+s08-P43-5,"I want the drink, with no link to the picture.",,,J,Relate the decoration to a possible change in interest or a decision to pass.
+s08-P43-6,Points only at the sun and crown as the story.,,,H,Identify the drink and the crackers on their respective posters.
+s08-P43-7,Names only the room.,,,x,Indicate the part of either ad drawing attention. Accept neither with an explanation.
+s08-P43-8,The wall is green.,,,I,Identify the noise or crowd in the story.
+s08-P43-9,Only repeats the sound.,,,D,Show a possible effect on rest linked to the sound shown.
+s08-P44-1,Mara may take an unknown snack without checking.,,,x,Separate Mara's uncertainty from Paz's permission.
+s08-P44-2,Asks about the weather instead.,,,x,Seek permission or clarity about what is available.
+s08-P44-3,Offers another food without a result.,,,E,Indicate a plausible result of eating.
+s08-P44-4,Chooses a food missing from the table.,,,x,Use available pictures that could give the displayed effect.
+s08-P44-5,Names the roll only.,,,E,Link the food to the displayed result.
+s08-P44-6,Repeats the first snack unchanged.,,,K,Select a different available food that could serve the given purpose.
+s08-P44-7,Tells only a story about sunshine.,,,H,Indicate the drink or crackers on the relevant ad.
+s08-P44-8,Mari wants the drink without reference to the grin.,,,J,Indicate how hiding the grin may change the appeal. Accept no change with a reason.
