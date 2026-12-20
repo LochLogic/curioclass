@@ -87,7 +87,7 @@ from_day,to_day,what,where,minutes,error,note
 82,85,s03-X82a and s03-X82b,repair,5,,All retry in parallel including unheard partners. Private feedback after linked turns. Rotate three pairs. Keep unobserved turns blank.
 83,84,report draft,self-check,5,,Private written feedback after both oral tasks. Revise before scoring.
 83,85,s03-I1 and s03-I2 and s03-I3 and s03-T and s03-N and s03-AltI1 and s03-AltI2 and s03-AltI3 and s03-AltT,sort,1,,Return all rosters privately. Use only assigned route.
-84,85,s03-Wa and s03-Wb and s03-Wc and s03-Wd and s03-AltWa and s03-AltWb and s03-AltWc and s03-AltWd,sort,1,,Return all rosters privately. Use only assigned route.
+84,85,s03-Wa and s03-Wb and s03-Wc and s03-Wd and s03-AltWa and s03-AltWb and s03-AltWc and s03-AltWd and s03-We and s03-Wf,sort,1,,Return all rosters privately. Use only assigned route.
 85,113,s03-R85 s03-R85b,Groups: Return and sort,3,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 86,87,sealed map folders,Set-up,1,,Return closed folders. No clues before outstanding visits.
 86,88,sC-86a sC-86b sC-86c sC-86d sC-86e sC-86f sC-86i sC-86n,Return,1,,Private picture feedback after final visits. Include map and listening evidence.
