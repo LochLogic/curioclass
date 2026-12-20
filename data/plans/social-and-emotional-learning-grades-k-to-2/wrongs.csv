@@ -203,3 +203,10 @@ s04-X38d,Points to the chin only.,,,C,Unscored private retry. Accept checking in
 s04-X38e,Thanks alone.,,,D,Unscored private retry. Credit any thanks identifying the act.
 s04-X38f,You will watch.,,,E,Unscored private retry. Ask the newcomer directly about dancing.
 s04-X38g,Stay on spots.,,,F,Unscored private retry. Accept a fitting benefit of spacing.
+s04-P31-1,Points to the frown.,,,x,Accept tracing or naming a smile. Match visible features only.
+s04-P32-1,Chooses the grin.,,,x,Accept any chart match with a similar mouth or a traced frown.
+s04-P33-1,Repeats the reach to the swing.,,,B,Look for a change from the swing toward the seat.
+s04-P34-1,Goes straight to the balloon motion.,,,x,"Accept an easy pause or signal. If unit 2 was skipped, model the single gesture and leave unmarked."
+s04-P35-1,Takes books away to borrow.,,,x,A return gesture is enough here. Save the thanks for rehearsal.
+s04-P36-1,Thanks with no sign of the job.,,,D,Accept thanks paired with a handoff gesture.
+s04-P32-2,Points only to the parade flags.,,,A,Any visible face or body detail that supports a reading counts. Cover scenery for a retry.
