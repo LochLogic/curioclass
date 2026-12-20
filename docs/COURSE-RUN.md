@@ -55,6 +55,22 @@ way:
   and DAY jobs wait on `ahead:<lane>` while N or more sections whose days it wrote are not green (the section node or
   a day of it not held in stamp.py). The R2 units in reassess-units.txt are exempt. The wait clears itself when the
   reads reach main; it needs no cleared.txt key.
+- In-lane contributor reads are the PC's `CURIO_LANE_READS` (unset: off; `1` every lane, or a comma list of lanes;
+  Lemay 2026-12-19). After a SEC job, and after the DAY job that writes a section's last day, the lane runs the Codex
+  contributor read (scripts/codex_read.py, pipeline/shared/curriculum/lane-reads/BRIEF.md) on the section and its
+  written days that no read on their text holds. Each report part is filed in docs/reviews/<course>/ as
+  `stamp-read-lane-*.md` with its read-hashes footer: `stamp.py accept` (a contributor row, never final) for a chain
+  course or a FAIL, the report alone for a core course's PASS (a stamp there would show green with no Claude read).
+  A FAIL gets one Codex fix round on its FIRMs and one re-read; a second FAIL stays filed for a Claude fix pass. A
+  section or day a Claude read holds is never read. Reads wait at the soft floor. The lane keeps
+  build/lanes/<lane>/read-queue.txt: each section it wrote that is not green, oldest first, with its state and nodes.
+  On the first start with it on, the lane back-fills the reads of the sections it already wrote, oldest first. With
+  it on, the ahead cap counts a section held only by a contributor read as not green.
+- Day rewrites are the PC's `CURIO_DAY_REWRITE` (same values). The lane records the hashes of a section's plan and
+  of its parts.csv and items.csv rows when its days are written (build/lanes/<lane>/day-plans.json); when they
+  change after that, it runs a DAY rewrite job for the written days no Claude read holds, before the section's
+  contributor read. Rewrites run inside the ahead cap's wait, so the cap never holds them. A section written before
+  the switch takes its current hashes as its baseline.
 - Lanes stop softly with a `STOP` file; a hard stop of the task leaves the runner's python alive (end it by PID).
 - Lane `plan-fix`, DATA and DAY jobs can turn a green unit plan or scope "changed"; the lead re-greens them with a
   short delta read (pipeline/FINAL-READS.md, "Lane runs and re-greens").
