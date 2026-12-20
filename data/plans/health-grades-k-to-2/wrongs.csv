@@ -96,3 +96,245 @@ s03-P16-1,Start my story over the speaker.,,,C,Make room for the speaker to fini
 s03-P17-1,Far away from the child.,,,x,Indicate an accessible place that leaves room to join.
 s03-P16-2,Waits until after the shout.,,,B,"Indicate a pause while the zipper is stuck, before shouting."
 s03-P17-2,Speaks over the puppet about brushes.,,,C,Let the puppet complete the paint line in any accessible way.
+s04-X19,Cam to watch for looking important.,,,A,Link Jo to listening. Note person and sign separately.
+s04-X20a,Only draws the lid and asks for help in c.,,,M,Accept any possible feeling. Use M once across a and b only if a request lacks a linked feeling.
+s04-X20b,Shows a spill instead and requests help in c.,,,M,Identify the stuck lid through the scene or marks. Credit a link across boxes.
+s04-X20c,It is stuck.,,,I,A direct appeal for relevant help can convey the need too. Accept gesture or drawing. Feedback only across all three.
+s04-X21a,Pick a blue ball.,,,B,Indicate the decision about following the ball while still inside. Record unsafe proposals separately and reteach.
+s04-X21b,Only the ball color matters.,,,B,Credit traffic danger independently of the first response.
+s04-X22a,Go because my hood is up.,,,C,Show a protective decision before motion. Credit safe alternatives.
+s04-X22b,A hood works like a helmet.,,,C,Explain the effect of the proposed protection. Accept any accurate link. Record a repeated misconception once.
+s04-X22b,I like the shine.,,,H,Explain the effect of the proposed protection. Accept any accurate link. Record a repeated misconception once.
+s04-X23,Cover to hide it.,,,D,Link leaving and telling to adult care. Note each component.
+s04-X23,Ask a friend to watch without alerting an adult.,,,K,Link leaving and telling to adult care. Note each component.
+s04-E1a,Sal to apron because of the outfit.,,,A,Val linked to listening.
+s04-E1b,Ali to ticket because of the job.,,,A,Ren linked to keeping children safe.
+s04-E2,Flag color alone.,,,B,Only the stair top. Record extra marks.
+s04-E3a,Left because straps are present.,,,L,Fastened harness only.
+s04-E3b,Right because the belt is there.,,,L,Belt worn across shoulder and lap only.
+s04-E3c,Cap on the right.,,,C,Buckled helmet only.
+s04-E4,Carries them over.,,,D,Middle only. Note both leaving and telling.
+s04-E4,Leaves without telling.,,,K,Middle only. Note both leaving and telling.
+s04-E5,Caregiver to Max.,,,E,Caregiver to Sol only. Note giver and packet separately.
+s04-E5,Playmate to Sol.,,,J,Caregiver to Sol only. Note giver and packet separately.
+s04-E6,Upper shortcut through smoke.,,,F,"Any continuous walk around the tent entirely in clear air, allowing motor variation."
+s04-E7,Most do because Pat saw it.,,,G,"Show most do neither, or equivalent minority use. Accept negation covering both in context."
+s04-E8a,No way indicated.,,,x,Unscored indication only. Carry the chosen way into b.
+s04-P19-1,Waves.,,,x,Indicate leading the way around the loose board.
+s04-P20-1,My tower fell.,,,x,Accept a feeling tied to the fall and a need.
+s04-P20-2,Kit has a nice shirt.,,,x,Repeat a useful detail of the message.
+s04-P21-1,Moves into the road before stopping.,,,B,Stop on the sidewalk with the adult before entering the road.
+s04-P22-1,Waits until the car is moving.,,,B,Indicate the pause while parked before moving.
+s04-P23-1,Points into the smoke.,,,F,Choose clear air away from the drifting smoke.
+s04-P19-2,Interrupts Kit.,,,x,Let Kit finish the message before replying.
+s04-P21-2,Points only to the helping hands.,,,M,"For the request alone, show the missing feeling about the tangle."
+s04-P23-2,Points only to the stripes.,,,H,Indicate the head with either helmet pattern.
+s05-X25,I’ll stay quiet because it didn’t hurt.,,,H,Use the library thought cloud. Convey telling a trusted adult with a reason about choice or permission to seek help. A choice alone leaves the reason unseen.
+s05-X25,I must like it because they wanted to squeeze me.,,,E,Use the library thought cloud. Convey telling a trusted adult with a reason about choice or permission to seek help. A choice alone leaves the reason unseen.
+s05-E1a,Keep quiet as asked.,,,A,Indicate telling a trusted adult. A friend may come too. Clarify speech alone privately.
+s05-E1a,Tell only a friend because any listener will do.,,,I,Indicate telling a trusted adult. A friend may come too. Clarify speech alone privately.
+s05-E1b,The person asking for secrecy.,,,B,Choose the teacher who responded to the spill. Also track k-s-trusted-helpers without scoring twice.
+s05-E1c,Help me now.,,,C,Describe the unwanted pull and convey need for help. Exact words and the word now are optional.
+s05-E1c,Someone pulled me close.,,,D,Describe the unwanted pull and convey need for help. Exact words and the word now are optional.
+s05-E2a,Only the welcome start.,,,E,Indicate the continuing hold once Lou wants to let go.
+s05-E2b,Both must stay secret.,,,F,Accept a reason based on body choice or the right to tell about touch despite secrecy. Ignore timing and helper selection. Record once.
+s05-E3,Stop asking because the first adult left.,,,G,Show telling another trusted adult. Accept equivalent messages without requiring a path.
+s05-P25-1,Points to the adult giving the hug.,,,E,Identify Jo as the person who decides for Jo.
+s05-P25-2,Says the card must stay hidden forever.,,,x,Indicate the planned later day on the calendar.
+s05-P26-1,Indicates keeping the hold going.,,,E,Indicate wanting to let go. Accept signs or words.
+sC-E27a,I want to sing. Nothing else.,,,J,"Credit a respectful message to a friend in any order. Mark thought, feeling, related event, want and request separately. A face counts for feeling. Accept any plausible reading of the event. Keep the earlier oral record."
+sC-E27b,Interrupt with my own trick.,,,K,"Any way to attend to the unfinished explanation or make room for it. No eye contact, particular posture or stillness required."
+sC-E27c,My lunch tastes nice.,,,L,"Return any accurate part of the lunch message in context, by picture, sign or words. A single detail suffices."
+sC-E27d,Pull Oz into the sun.,,,M,"An offer or action that respects the request for shade. Credit pointing that conveys an action, seeking help or attending to the wish."
+sC-E27e,"Paz, for holding the menu.",,,N,"Mai, on the right, acts to prevent a collision. Reading a menu alone gives no evidence about keeping this path safe. Score the adult independently of the sign."
+sC-E27f,A book proves someone protects us.,,,O,The protecting hand on the left for stopping traffic around the cart. No listening or reading is shown as a helping act. Score the sign separately.
+sC-E27g,While picking a book.,,,P,"The middle moment at the blocks, while there is still time to stop or take a clear way. No need to choose a route."
+sC-E27h,"Wet, lather, rinse, scrub, dry.",,,B,"Starting at the dot, wet, lather with soap, scrub, rinse, dry. Mark each move separately. Credit a clear indicated order even with imprecise placement."
+sC-E27i,Water hurts here.,,,Q,Helps. The picture shows a thirsty child drinking plain water. Accept the helping side or its gesture.
+sC-E27j,The fountain changes color.,,,G,"A sound effect of drinking water in this situation, such as satisfying thirst or replacing water. Accept an equivalent drawing. Judge the link independently."
+sC-X28,Shouting for Ada to hear.,,,M,"An encouraging response Ada can see without noise. Accept a wave, raised hands, a picture or another quiet sign of support. Accept the gesture itself."
+s06-X29,Have long legs.,,,A,Appearance alone supplies no action.
+s06-X29,Keep it because I like it.,,,E,A preference gives no helpful effect.
+s06-X30,Pass it now. My hands look clean.,,,C,No visible dirt does not rule out germs.
+s06-X30,Just rinse so the germs come off.,,,G,Keep credit for the steps seen.
+s06-X31,Quieter music keeps sun off.,,,D,The action misses the hazard or exposed part.
+s06-X31,Wear sleeves because I like blue.,,,E,A preference gives no helpful effect.
+s06-E1,Only says I am tall.,,,A,Appearance alone supplies no action.
+s06-E2,Have long arms.,,,A,Appearance alone supplies no action.
+s06-E3,Cough into a palm and resume work.,,,B,Bare hand in place of elbow.
+s06-E3,Cover correctly and wash but return with wet hands.,,,G,Keep credit for the steps seen.
+s06-E4,Eat now because my hands look clean.,,,C,No visible dirt does not rule out germs.
+s06-E4b,Go join the others anyway.,,,H,Joining the group can expose others.
+s06-E5a,Sunglasses linked to ears.,,,D,The action misses the hazard or exposed part.
+s06-E5b,Turn down the music.,,,D,The action misses the hazard or exposed part.
+s06-E5c,Wear sunglasses alone.,,,D,The action misses the hazard or exposed part.
+s06-E6,Get two because I like two.,,,E,A preference gives no helpful effect.
+s06-E6,Drink from the same rim to keep germs apart.,,,F,Mark cup use separately.
+s06-E7,Washes and dries but drinks from another cup. Credit washing only.,,,F,Mark cup use separately.
+s06-E7,Uses own cup but skips soap. Credit cup use only.,,,G,Keep credit for the steps seen.
+s06-P29-1,Leaves the picture outside all groups without a link.,,,x,"Accept a plausible body, mind or friends placement, including overlap."
+s06-P29-2,Reaches for a cup with wet hands.,,,G,Show drying with a clean towel before picking up the cup.
+s06-P29-3,Points only to Jo's hair.,,,A,Accept mind for learning or another group with a fitting link.
+s06-P29-4,Grabs the nearest unmarked cup.,,,F,"Mime a full wash, dry and find the star cup wherever it sits."
+s06-P29-5,Places only a curl of hair.,,,A,Any repeatable care action works. Give feedback on Jo's practice only.
+s06-P30-1,Goes from wet to rinse without soap.,,,G,"Arrange wet hands, soap, scrub, rinse and dry."
+s06-P30-2,Picks a cup at snack with no bedtime link.,,,x,Accept a quiet start such as brushing teeth or a book.
+s06-P30-3,Marks only the untouched wrist.,,,x,Indicate the place touched on the second glove. Dots or a patch work.
+s06-P30-4,Goes straight to the towel.,,,G,Lift the wash tile for soap and water.
+s06-P30-5,Covers with a palm.,,,B,"Copy only the current gesture. Cover nose and mouth with the inner elbow, wash with soap and water or dry as modeled."
+s06-P30-6,Chooses curls in place of a request.,,,A,Accept a sensible placement for asking for puzzle help.
+s06-P31-1,Marks only the ear.,,,D,Indicate the eyes on the listener. Accept a directed mark.
+s06-P31-2,Marks the eyes.,,,D,Mark an ear on the listener.
+s06-P31-3,Marks only the glasses.,,,D,Mark skin under the sleeve. Supply the name for an appropriate point.
+s06-P31-4,Shows louder music.,,,D,Trace the pictured change to quieter music. Accept a gesture showing less sound.
+s06-P31-5,Goes back to the song with wet hands.,,,G,Show the towel for drying.
+s06-P31-6,Uses a palm to cover.,,,B,"Each partner supplies one move at a time in order, repairing gaps together."
+s06-P31-7,Stops at the clean-looking hand.,,,C,"Follow the napkin to the next hand, even without visible dirt."
+s07-X33,"Teacher, help! I cannot keep up.",,,A,Address an available trusted adult. Ask about the boot injury and convey why going on is hard.
+s07-X33,"Teacher, my boot rubbed my heel. Help because my hat is red.",,,I,Address an available trusted adult. Ask about the boot injury and convey why going on is hard.
+s07-X34a,I worry I will forget to feed them.,,,B,Connect a feeling to possibly forgetting the feeding and appeal directly for support.
+s07-X34b,The teacher will feed them instead.,,,J,Indicate the bell reminder from the teacher. Judge listening independently of the appeal.
+s07-X35a,I already said no. I will stand here.,,,K,"Show another refusal or stop sign if staying to speak, move clear and tell a trusted adult. Credit immediate departure and telling without justification. Leave repeat blank on that route for day 40."
+s07-X35b,Because the rail is shiny.,,,I,Credit continued pressure or possible harm independently of the route.
+s07-X36,I will take it because it looks the same.,,,H,Decline or leave it with the friend and seek the responsible adult first because it may be wrong or harmful. Waiting for that check implies declining.
+s07-X36,I will ask the nurse because the bus is yellow.,,,I,Decline or leave it with the friend and seek the responsible adult first because it may be wrong or harmful. Waiting for that check implies declining.
+s07-X37,"Teacher, help! I am worried.",,,A,Appeal to an available trusted adult about the room changes and the worry they cause.
+s07-X37,"Teacher, switching rooms makes me worry about missing my bus.",,,B,Appeal to an available trusted adult about the room changes and the worry they cause.
+s07-E1A,"Auntie, please help me. I feel scared.",,,A,"One turn for both marks. Address a suitable adult, convey the event and why it matters. A feeling can show importance. Record missing event here only."
+s07-E2A,"Auntie, the lights keep flickering. I feel scared.",,,B,"Use the same evidence. Look for a feeling linked to its cause and a direct appeal. Carry the event from 1. If absent there, leave the link unobserved and judge the remaining moves separately."
+s07-E1B,"Library helper, please help me. I feel worried about going in.",,,A,"One turn for both marks. Address a suitable adult, convey the event and why it matters. A feeling can show importance. Record missing event here only."
+s07-E2B,"Library helper, the room is crowded. I feel worried about going in.",,,B,"Use the same evidence. Look for a feeling linked to its cause and a direct appeal. Carry the event from 1. If absent there, leave the link unobserved and judge the remaining moves separately."
+s07-E3a,After school.,,,C,Indicate now or an equivalent prompt time.
+s07-E3b,Gives that message only to a classmate with no adult help sought.,,,D,"Address a trusted adult, report sudden illness and convey the need for help. Accept pointing to the listener. Judge message apart from timing in 3a."
+s07-E4,Leaves and tells but gives up when the first adult is busy.,,,E,"Refuse clearly and repeat if safe, move clear, tell a trusted adult and continue to another when needed. Credit immediate departure and persistent telling. Leave skipped refusals blank for day 40. No explanation needed."
+s07-E5a,I can choose to go get it alone.,,,F,Mark the parking lot independently. Seek adult help before retrieval.
+s07-E5b,I must ask permission for either seat.,,,G,Mark the picnic independently. Recognize either seat is a free choice. Optional advice is fine.
+s07-E6,Either is fine since they look alike.,,,H,Link checking who the medicine is for to avoiding possible harm from a mix-up.
+s07-E7,Tell a counselor because the picture has a puppet.,,,I,Judge only whether the reason connects a plausible plan to support for a recurring worry. Accept another relevant unit reason.
+s07-P33-1,Only points at the board without indicating an action.,,,x,Accept a sign of listening or protection in the garden.
+s07-P33-2,Chooses only other children.,,,D,Use two fingers of the hand for two plausible adult helpers. Accept directed marks.
+s07-P33-3,Just a friend.,,,D,"An available adult Ari trusts, even during a conversation."
+s07-P33-4,"Teacher, please help!",,,A,Address the adult. Report the scrape and its effect in a request.
+s07-P33-5,Skips the event and only asks for help.,,,A,Indicate what happened in the lunch scene.
+s07-P33-6,"Please help me, leader!",,,A,Address a trusted adult and explain the event and present need for help.
+s07-P33-7,Draws only the empty room.,,,x,Sketch a reachable adult listening or taking protective action. Accept a directed mark.
+s07-P34-1,It is a game.,,,x,Connect a feeling about waiting to a need.
+s07-P34-2,Interrupts with a guess.,,,x,Pay attention and wait for the rest. Movement is fine.
+s07-P34-3,Names the color of the floor only.,,,I,Accept any feasible support for joining the circle.
+s07-P34-4,Starts echoing before the adult has finished.,,,x,Attend and wait until the speaker has finished before reflecting the offer.
+s07-P34-5,I worry about finding a place.,,,B,"Address the adult, tell the recurring worry and make a direct appeal."
+s07-P34-6,Changes walking together to singing for Noor.,,,J,Match what the partner actually offered.
+s07-P34-7,Points only to the rug color.,,,I,Point to the fall and show a relevant effect by gesture or words.
+s07-P35-1,Stays in the game.,,,K,Indicate a route away from the rough game toward safety.
+s07-P35-2,Stops at the busy coach.,,,E,Move toward another trusted adult and continue telling.
+s07-P35-3,Follows the person away.,,,x,Stay with the group and check with a trusted adult before going anywhere.
+s07-P35-4,Steps onto the damage.,,,x,Keep clear and tell a trusted adult about the damage.
+s07-P35-5,Sends an address.,,,x,Leave the message unanswered and show a trusted adult.
+s07-P35-6,Only describes the worry.,,,B,Appeal directly for help.
+s07-P35-7,Mimes singing instead.,,,J,Show the actual offer to sit together.
+s07-P36-1,Picks up the pill to take it to the teacher.,,,x,Notice the choice. Leave both objects in place and tell a trusted adult.
+s07-P36-2,Starts across alone.,,,F,Wait for adult help before crossing.
+s07-P36-3,Requires permission for every drink during the open break.,,,G,The class water station is open for free use.
+s07-P36-4,Puts the road in the child pile.,,,F,Seek help crossing and taking medicine. Water during the open break is a free choice.
+s07-P36-5,Says stop once but stays in the game.,,,K,Move away to a trusted helper. A refusal first is optional.
+s07-P36-6,Indicates the color of the coach's shirt.,,,I,Indicate continued pressure or a risk of harm.
+s07-P37-1,Paz checks by color alone.,,,H,Indicate the trusted caregiver or school adult responsible for medicine.
+s07-P37-2,Shows only the plea.,,,A,Indicate the event after addressing the listener.
+s07-P37-3,"Teacher, I worry about joining music circle.",,,B,Make a joint call to a trusted adult linking the worry about joining to a direct request.
+s07-P37-4,Indicates only the injured knee.,,,x,Indicate the trusted caregiver nearby.
+s07-P37-5,"Coach, I'm scared. Please help!",,,A,Address a suitable adult. Include the event and why help matters.
+s07-P37-6,Draws only an empty room.,,,x,Sketch or direct a mark showing an available adult listening or acting to protect Ari.
+s07-P37-7,Gives up at the coach.,,,E,Reach another trusted adult and keep telling.
+sC-E39a,Into the palm.,,,R,Choose the inner elbow covering nose and mouth without a tissue. Accept an equivalent demonstration.
+sC-E39b,It makes the car go faster.,,,R,Link the elbow cover to fewer germs reaching hands or buttons. Mark the explanation separately. Accept another valid reduction in spread.
+sC-E39c,Muffs for ears.,,,S,Choose a wide brim shading the nose. Accept another feasible way to shade or protect the nose from sun.
+sC-E39d,Points only to a thing they own.,,,T,Accept any privately picked helpful action including one the child supplies. Never ask for proof. A pass is blank.
+sC-E39e,Owning a bag.,,,T,"Pick a useful action for finding the display, including asking for directions. Accept another workable action."
+sC-E39f,Agree to drink from it.,,,U,"After an initial refusal, choose a renewed stop with departure and telling. Accept a stop sign. Immediate departure and telling also count for safety. Leave any bypassed refusal unobserved. Mark words, leaving and telling separately."
+sC-E39g,Drop the report.,,,Z,Reach a different trusted adult and keep telling until helped.
+sC-E39h,Wait for the show to finish.,,,Y,Get help promptly for the suddenly sick classmate.
+sC-E39i,Only another child.,,,V,Reach the trusted teacher. A peer may help reach an adult. Credit any available trusted adult.
+sC-E39j,I like this show.,,,V,Tell the adult the classmate feels sick and needs help promptly. Score event and need separately from listener.
+sC-E39k,Cup duty worries me. No appeal.,,,W,Identify a feeling tied to the recurring cup duty worry and an explicit request. Mark recognition only. Preserve the independent request on file.
+sC-E39l,Only a grown-up can choose.,,,X,An open choice between the two offered designs is the child’s to make. Asking for advice is fine.
+sC-E39m,Manage the sick child alone.,,,X,A trusted adult must handle the illness concern. Credit pointing to the adult sign or involving one now.
+sC-P39-1,Only the adult can decide.,,,X,"Yes, both colors are freely offered."
+sC-P39-2,Vic picks it up.,,,X,Stay away and tell a trusted adult.
+sC-P40-1,Agrees despite wanting to keep it.,,,U,In the safe bookmark scene take a stop gesture or a clear refusal at each cue separately. Record skipped steps as unseen.
+sC-P40-2,I own a viewer.,,,T,"Offer an action that includes someone. With a personal gap, privately pick a helpful action of your own without proof."
+sC-P40-3,Wipe a palm on a coat.,,,R,"Without a tissue, cover nose and mouth with the inner elbow. Wet hands, use soap, scrub all over at least 20 seconds, rinse and dry. Trace possible transfer to a shared viewer."
+sC-P40-4,Lowering volume shades the arms.,,,S,"Match pond glare to sun protective glasses or broad shade, exposed skin to shade or covering clothing, loud recorded calls to lower volume. Give a fitting reason by linking protection to body part."
+sC-P40-5,Someone else’s cup.,,,R,Use only the watcher’s own marked cup to reduce sharing germs.
+sC-P40-6,So the pond stays quiet.,,,R,Tell an adult and stay home to reduce spread. Credit a reason connected to fewer people exposed.
+sC-P40-7,I worry about reading.,,,W,"Address a trusted adult. Link worry to reading the title aloud and ask for specific help. To review a reason, show how the adult could help."
+sC-P40-8,Wait until every box is empty.,,,Y,Report the sudden illness at once to a trusted adult. Include the event and why help matters.
+sC-P40-9,Stay beside the stack after saying no.,,,U,"If safe refuse, repeat under pressure, leave and tell an adult. Keep seeking help past a busy adult. Accept going directly to help."
+sC-P40-10,Cross alone.,,,X,Wait for a trusted adult to help cross.
+sC-P40-11,Only the teacher.,,,X,Either design is the child’s own choice.
+sC-P40-12,The packet color proves whose it is.,,,x,Leave it alone and tell the responsible adult. They must check whose medicine it is to avoid a harmful mix-up.
+sC-P40-13,The wheels roll faster.,,,R,Show an elbow cover with no tissue and link it to less spread from hands to wheels. Rehearse the wash afterward.
+sC-P40-14,Wear ear covers.,,,S,Move into shade or cover the skin.
+sC-P40-15,Just have a big box.,,,T,Give a useful action. Also let children choose any helpful action privately for themselves.
+sC-P40-16,Stay after one no.,,,U,"Refuse if safe, repeat when pressed, leave and tell. If the first adult is busy find another. Accept leaving and seeking help immediately."
+sC-P40-17,The counter is here.,,,V,Call a trusted adult promptly about sudden illness and make the need clear.
+sC-P40-18,Counting worries me.,,,W,Link the recurring worry to counting and make a direct request.
+sC-P40-19,Pick up the glass alone.,,,X,An adult handles the broken glass display. Choosing a decoration from free options is the child’s choice.
+sC-X40,Put a sun hat on the robot.,,,S,"Accept a drawing or indicated action that reduces the loud sound reaching the nearby listeners. Credit turning it down or off, moving listeners away or getting adult help to quiet it."
+s08-X41,The fountain helps only the first visitor.,,,A,Connect an added feature to a plausible health benefit for visitors. One figure can represent all.
+s08-X41,Cars beside the swings protect the players.,,,C,Connect an added feature to a plausible health benefit for visitors. One figure can represent all.
+s08-X42,Window. There is a hum.,,,D,Connect any seat sound to a possible effect on rest. A seat mark can identify its sound.
+s08-X42,Door because it is red.,,,I,Connect any seat sound to a possible effect on rest. A seat mark can identify its sound.
+s08-X43,Kim buys cereal.,,,J,Link a detail through its appeal to a possible action. A rocket linked to asking for the box conveys the appeal given in the story. Accept reasoned resistance.
+s08-X43,Just a story about flying to space.,,,H,Link a detail through its appeal to a possible action. A rocket linked to asking for the box conveys the appeal given in the story. Accept reasoned resistance.
+s08-X44a,"Only one plan in all, the second. No first selection.",,,K,"Accept any nonempty selection from banana, plain yogurt, flatbread and sliced peppers."
+s08-X44b,Names the first food again with no result.,,,E,"Credit a plausible effect of the first selection, even if unavailable. Clarify the referent privately. Leave unseen if unknown."
+s08-X44c,Repeats the same plan with no change.,,,K,"A different selection from flatbread and sliced peppers, alone or together. Compare with the actual first choice. If missing, judge availability alone."
+s08-X44d,Only points back to the second snack without an effect.,,,E,Judge the actual second choice independently even if repeated or unavailable. Results may repeat. Leave unseen without a referent.
+s08-E1,Only Lian gets protection.,,,A,Connect safe water to protection from sickness from harmful germs. A group effect covers Lian.
+s08-E2,Both rooms are just as smoky.,,,B,Show less smoke reaching everyone as they breathe.
+s08-E3,Cars driving among players keep them safe.,,,C,Show how keeping cars out protects players from being hit.
+s08-E4a,The lantern looks pretty.,,,D,Identify less sleep or staying up late despite the usual wake time.
+s08-E4b,Tess has a lantern.,,,D,Credit a plausible next-morning effect of the identified influence. Accept an implied short night. Do not rescore 4a.
+s08-E5,I would hold the lantern.,,,D,A possible effect on the imagined self in the same situation. The story supplies the link. No personal account needed.
+s08-E6a,"Only one plan in all, the second. No first selection.",,,K,"Accept any nonempty selection from crackers, orange, toast and water. Either need alone is fine."
+s08-E6b,Names the first food again with no result.,,,E,"Credit a plausible effect of the first selection, even if unavailable. Clarify the referent privately. Leave unseen if unknown."
+s08-E6c,Repeats the same plan with no change.,,,K,"A different selection from the same four pictures. Compare with the actual first choice. If missing, judge availability alone."
+s08-E6d,Only points back to the second snack without an effect.,,,E,Judge the actual second choice independently even if repeated or unavailable. Results may repeat. Leave unseen without a referent.
+s08-E7,More of the same bread.,,,F,Accept any food different from bread and chickpeas.
+s08-E8,Learn about dragons.,,,H,"Indicate wanting, asking for or buying the snack."
+s08-E9a,Only a border color with no drink indicated. Clarify before 9b.,,,I,Record either drink for 9b without a separate mark. Clarify any ambiguous selection privately.
+s08-E9b,I like the blue border.,,,I,Score only the factual link to the need for the actual choice. Either drink can relieve thirst. Accept a reason that also identifies the drink.
+s08-E10,Only punch. Water will not help.,,,G,Offer drinking water first. Accept a clear source gesture.
+s08-P41-1,Puts skipping the wash under helps.,,,x,Distinguish washing with soap before food from skipping the wash.
+s08-P41-2,Points to skipping the wash.,,,x,Recognize washing and using an individual cup.
+s08-P41-3,Points to the swing.,,,x,Identify the sink by the soap.
+s08-P41-4,Raises the cup to show drinking.,,,x,Show handwashing at the sink.
+s08-P41-5,Both rooms have the same smoke.,,,B,Find the room with clear air.
+s08-P41-6,An isolated mark the child says is a shoe with no place.,,,x,Accept a named or recognizable imaginary setting with a usable feature.
+s08-P41-7,Plays beside moving cars for protection.,,,C,Link the existing feature to a fitting action.
+s08-P41-8,Traces equal smoke in both rooms.,,,B,Trace from smoke marks to the visitor only in the smoky room. A stop gesture can indicate none.
+s08-P42-1,Puts both activities after the night's sleep.,,,x,Put brushing and a quiet story before sleep. Either quiet activity may come first.
+s08-P42-2,Sam has a book.,,,D,Link sleep to attention or readiness for learning.
+s08-P42-3,Shows only the room.,,,D,Indicate a plausible effect of quiet on Pip.
+s08-P42-4,Sorts only by wall color.,,,I,Connect the room conditions with ease of resting for the pictured characters.
+s08-P42-5,Shows only lunch.,,,x,Indicate the washing supplies.
+s08-P42-6,I see a sink.,,,D,Connect the supplies to washing hands before eating.
+s08-P42-7,Only Lee can wash.,,,A,Show a second visitor can wash at the same sink.
+s08-P42-8,Marks the driveway because cars protect players.,,,C,Find the play space separated from the driveway.
+s08-P43-1,Extra rice makes more kinds.,,,F,Choose the plate with squash instead of a second portion of rice.
+s08-P43-2,Refuses water because it cannot help thirst.,,,G,Connect drinking water to thirst.
+s08-P43-3,Points only at the plate.,,,D,Act out a plausible effect of eating.
+s08-P43-4,Water cannot help Mari with thirst.,,,G,Show a plausible effect of drinking the water.
+s08-P43-5,"I want the drink, with no link to the picture.",,,J,Relate the decoration to a possible change in interest or a decision to pass.
+s08-P43-6,Points only at the sun and crown as the story.,,,H,Identify the drink and the crackers on their respective posters.
+s08-P43-7,Names only the room.,,,x,Indicate the part of either ad drawing attention. Accept neither with an explanation.
+s08-P43-8,The wall is green.,,,I,Identify the noise or crowd in the story.
+s08-P43-9,Only repeats the sound.,,,D,Show a possible effect on rest linked to the sound shown.
+s08-P44-1,Mara may take an unknown snack without checking.,,,x,Separate Mara's uncertainty from Paz's permission.
+s08-P44-2,Asks about the weather instead.,,,x,Seek permission or clarity about what is available.
+s08-P44-3,Offers another food without a result.,,,E,Indicate a plausible result of eating.
+s08-P44-4,Chooses a food missing from the table.,,,x,Use available pictures that could give the displayed effect.
+s08-P44-5,Names the roll only.,,,E,Link the food to the displayed result.
+s08-P44-6,Repeats the first snack unchanged.,,,K,Select a different available food that could serve the given purpose.
+s08-P44-7,Tells only a story about sunshine.,,,H,Indicate the drink or crackers on the relevant ad.
+s08-P44-8,Mari wants the drink without reference to the grin.,,,J,Indicate how hiding the grin may change the appeal. Accept no change with a reason.

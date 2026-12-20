@@ -3,18 +3,18 @@ Three invented mornings,1,1,folder,student,mornings.md,no
 Interest and strengths inventory,1,1 2 5,folder,student,inventory.md,no
 Work values cards,2,2 5,folder,student,values.md,no
 Percent bar and pay cards,2,2,folder,student,reteach.md,no
-First plan,2,2 4 5 8 12 13 14 15 16,folder,student,plan.md,yes 15
+First plan,2,2 4 5 8 12 13 14 15 16 17 19 23 27 28 30,folder,student,plan.md,yes 15
 Cluster key,3,3 5,folder,student,cluster-key.md,no
-Cluster map,3,3 4 5 7 8 13 15 16,folder,student,map.md,no
+Cluster map,3,3 4 5 7 8 13 15 16 17 20 25 48 59 69,folder,student,map.md,no
 Loose job postings,3,3,folder,student,postings.md,no
 Plan fragment and goal steps card,4,4,folder,student,fragment.md,no
-Goal steps,4,4 5 12 13 14 15 16,folder,student,goals.md,yes 15
+Goal steps,4,4 5 12 13 14 15 16 19 28 30 43 56 66 82 85,folder,student,goals.md,yes 15
 School action cards,5,5,folder,student,matches.md,no
 Source slips,6,6 7 9,folder,student,sources.md,no
 Dated data sheet,6,6 7 8 9 10 11 12 13 14,folder,student,data.md,no
 Web developer profile,7,7 9 11 12 13 14,folder,student,web.md,no
 Graphic designer profile,8,8 9 11 12 13 14,folder,student,design.md,no
-Job card,7,7 8 9 10 11 12 13 14 16,folder,student,study.md,no
+Job card,7,7 8 9 10 11 12 13 14 16 17 18 20 21 25 26 48 49 59 69,folder,student,study.md,no
 Pay chain slips,7,7,folder,student,rate.md,no
 Job study slips,7,7,folder,student,model.md,no
 Observation slips,8,8,folder,student,observation.md,no
@@ -31,7 +31,7 @@ Practice schedules,12,12,folder,student,cases.md,no
 Plan changes,12,12 13 14 15 16,folder,student,changes.md,yes 15
 Recommendation,13,13 14 15 16,folder,student,field.md,yes 15
 Weekend pay slip,13,13,folder,student,share.md,no
-Portfolio entry,14,14 15 16,folder,student,portfolio.md,yes 15
+Portfolio entry,14,14 15 16 56,folder,student,portfolio.md,yes 15
 Schedule heading,14,14,folder,student,schedule.md,no
 School news map inset,3,3,folder,student,news.md,no
 Training roster,10,10,folder,student,roster.md,no
@@ -49,8 +49,8 @@ Source repair,16,16,folder,student,repair-source.md,no
 Units repair,16,16,folder,student,repair-units.md,no
 Choice repair,16,16,folder,student,repair-choice.md,no
 Evidence repair,16,16,folder,student,repair-evidence.md,no
-private folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,folder,student,,no
-scrap paper,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16,folder,student,,no
+private folder,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 48 59,folder,student,,no
+scrap paper,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 89 94,folder,student,,no
 shared display,3,3 7 15,front,room,Paper copies available.,no
 offline spreadsheet,10,10,station,room,Use paper rows if unavailable.,no
 readiness check,1,1 2,folder,student,readiness.md,no
@@ -60,3 +60,253 @@ assessment packet,15,15 16,folder,student,Fresh day page with blank D1 grid. Kee
 Word picture cards,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 16,folder,student,words.md,no
 Sorted job table,10,10 12 13,folder,student,Completed paper table on Station turn. Return with station feedback for the recommendation.,no
 Unit 2 readiness slip,16,16 18,teacher file,student,Day 16 student page only. Return day 18 or day 19 on the short path.,no
+Who helps a school stand work?,17,17 18 19 20 21 22 23 24 25 26 27 28 29 30,class file,room,opener.md,no
+Which task would you try?,17,17,folder,student,family.md,no
+Two readings to revisit,18,18 19,folder,student,readiness.md,no
+Stand evidence record,17,17 18 19 20 21 22 23 24 25 26 27 28 29 30,class file,room,record.md,no
+Digital Technology branch map,17,17 18 19 28 29,folder,student,tech-map.md,yes 29
+Digital Technology task strips,17,17 18 19 28 29,folder,student,tech-tasks.md,no
+Digital Technology profiles,17,17 18 19 28 29,folder,student,tech-data.md,no
+Digital Technology job study,17,17 18 19 28 29,folder,student,tech-cards.md,yes 29
+Digital Technology plan change,19,19 28 29 30,folder,student,tech-step.md,yes 29
+Management & Entrepreneurship branch map,20,20 21 23 28 29,folder,student,office-map.md,yes 29
+Management & Entrepreneurship task strips,20,20 21 23 28 29,folder,student,office-tasks.md,no
+Management & Entrepreneurship profiles,20,20 21 23 28 29,folder,student,office-data.md,no
+Management & Entrepreneurship job study,20,20 21 23 28 29,folder,student,office-cards.md,yes 29
+Management & Entrepreneurship plan change,23,23 28 29 30,folder,student,office-step.md,yes 29
+Marketing & Sales branch map,25,25 26 27 28 29,folder,student,sales-map.md,yes 29
+Marketing & Sales task strips,25,25 26 27 28 29,folder,student,sales-tasks.md,no
+Marketing & Sales profiles,25,25 26 27 28 29,folder,student,sales-data.md,no
+Marketing & Sales job study,25,25 26 27 28 29,folder,student,sales-cards.md,yes 29
+Marketing & Sales plan change,27,27 28 29 30,folder,student,sales-step.md,yes 29
+Stand task choices,17,17 18 19 28,folder,student,start.md,no
+Cover strips,17,17 18 19 20 21 22 23 24 25 26 27 28,folder,student,models.md,no
+Two starting points,19,19,folder,student,bars.md,no
+Lunch study,19,19 28 29,folder,student,lunch.md,yes 29
+Stall calendar,20,20 21 22 23 24,folder,student,calendar.md,no
+Stand role cards,22,22 23 28 29 32,class file,group,roles.md,no
+Stand role record,22,22 23 28 29,folder,student,voices.md,yes 29
+Visit notes,22,22 23 28 29,class file,group,observe.md,no
+Stand budget,22,22 23 24 28 29 30 32,folder,student,budget.md,yes 29
+Lunch orders,23,23,class file,group,orders.md,no
+Stand defense,23,23 28 29,folder,student,bid.md,yes 29
+Wage against costs,24,24 28 29,folder,student,wage.md,yes 29
+Counter slips,25,25 26 27,folder,student,counter.md,no
+Shop letter and order,27,27 28 29,folder,student,letter.md,yes 29
+Portfolio entry,19,19 23 27 28 29 30,folder,student,portfolio.md,no
+Private retry strips,18,18 19 20 21 22 23 24 25 26 27 28 30,folder,student,retry.md,no
+Repair contrasts,18,18 19 20 21 22 23 24 25 26 27 28 30,class file,room,prompts.md,no
+Lamp notes and shift strips,26,26,folder,student,lamp.md,no
+Glove stock table,27,27,folder,student,gloves.md,no
+Employment card,29,29,folder,student,employment.md,no
+Meal counts,29,29,folder,student,meals.md,no
+Button kit,29,29,folder,student,buttons.md,no
+Stationery sheet,29,29,folder,student,stationery.md,no
+Help desk actions,29,29,folder,student,desk.md,no
+Bicycle owner,29,29,folder,student,bike.md,no
+Short response key,29,29,class file,room,key-short.md,no
+Scrap paper and pencils,17,17 18 19 20 21 22 23 24 25 26 27 28 29 30,folder,student,Use paper at desks.,no
+Private folder,17,17 18 19 20 21 22 23 24 25 26 27 28 29 30,folder,student,Use paper at desks.,no
+Board cards and markers,17,17 18 20 21 24 25 26,folder,student,Use paper at desks.,no
+Secured display,18,18 29,class file,room,Use paper at desks.,no
+Unit 3 readiness exit box,30,30 32,folder,student,Use paper at desks.,no
+Independent assessment and tick paper,29,29 30,folder,student,Use paper at desks.,no
+Digital Technology blank branch map,17,17,folder,student,tech-blank.md,no
+Management & Entrepreneurship blank branch map,20,20,folder,student,office-blank.md,no
+Marketing & Sales blank branch map,25,25,folder,student,sales-blank.md,no
+Where did the delay begin?,31,31 32 33 34 35 38 41 44 45,class file,room,opener.md,no
+Before the next handoff,31,31,class file,student,family.md,no
+Making and building record,44,44 45,class file,room,record.md,no
+Two fresh readings,32,32,class file,student,readiness.md,no
+Advanced Manufacturing,31,31,class file,student,making-map.md,no
+Order timeline,32,32,class file,student,time-line.md,no
+Training card,35,35,class file,student,training-box.md,no
+Supply Chain & Transportation,38,38,class file,student,shipping-map.md,no
+Advanced Manufacturing profiles,31,31 32 41 43,class file,group,making.md,no
+Construction profiles,35,35 36 39 41 43,class file,group,building.md,no
+Supply Chain & Transportation profiles,38,38 39 41 43,class file,group,shipping.md,no
+Three cluster job cards,31,31 35 36 38 39 41,class file,student,cards.md,no
+Workplace cases,32,32 33 34,class file,student,cases.md,no
+Cover after each demonstration,32,32 34 42 43,class file,group,models.md,no
+Fold template and paper line backup,32,32 33 34,class file,group,fold.md,no
+Station timeline and layout,32,32 33 34 43 44 45,private folder,student,timing.md,yes 44
+Role slips,34,34,class file,group,omissions.md,no
+Role and slip note,34,34 43 44 45,private folder,student,role.md,yes 44
+Failure record,34,34 43 44 45,private folder,student,failure.md,yes 44
+Setback and retest strips,34,34,class file,room,backup.md,no
+Production decision,34,34 43 44 45,private folder,student,line.md,yes 44
+Trim samples,36,36 37,class file,student,trim.md,no
+Alcove stock decision,37,37 43 44 45,private folder,student,floor.md,yes 44
+Three links and a depot leg,39,39,class file,student,transfer.md,no
+Market deliveries decision,40,40 43 44 45,private folder,student,market.md,yes 44
+Effects list,40,40 43 44 45,private folder,student,effects.md,yes 44
+Seven routes sheet,41,41,class file,pair,routes.md,no
+Route cost notes,41,41,class file,student,grid.md,no
+Crew choices,42,42,class file,student,choices.md,no
+Portfolio cover,32,32 34 37 40 42 43 44 45,private folder,student,folder.md,yes 44
+Making plan line,34,34 43 44 45,private folder,student,plan34.md,yes 44
+Building plan line,37,37 43 44 45,private folder,student,plan37.md,yes 44
+Moving goods plan line,40,40 43 44 45,private folder,student,plan40.md,yes 44
+Plan options and trade-offs,42,42 43 44 45,private folder,student,options.md,yes 44
+Private feedback strips,34,34 37 40 42 43 44 45,class file,student,feedback.md,no
+Look for the difference,32,32 33 36 37 39 40,class file,group,terms.md,no
+Fresh retry strips,32,32 33 34 35 36 37 38 39 40 41 42 43,class file,student,returns.md,no
+Four repair stations,45,45,class file,student,repair.md,no
+Independent repair retry,45,45,class file,student,retry.md,no
+Teacher keys for practice,32,32 33 34 35 36 37 38 39 40 41 42 43 45,class file,room,keys.md,no
+Paper line supplies,32,32 33 34,class file,room,"Six tray sets, scrap, pencils, six pairs of school scissors, precut blanks and classroom clock",no
+Paper boards and pencils,31,31 32 33 34 35 36 37 38 39 40 41 42 43 44 45,class file,student,Display or hand copies. Keep private folders closed.,no
+Unseen assessment packet,44,44 45,class file,student,Student page with fresh prompts and separate marking strip.,no
+Earlier goal and stand budget,31,31 32 43,class file,student,Unit 2 folder or replacement goal card and readiness sheet.,no
+Land and energy kit,48,48 49 50 51 52 53 54 55 56 57 58,private folder,student,"Paper boards, pencils, private folder, return strips, teacher keys and fresh writing paper.",no
+Greenhouse and power job studies,48,48 49 50 51 52 53 54 55 56 57 60,private folder,student,"Map, cards, profiles and table. Keep as references. Send family note on 48.",no
+Place comparison and repair,49,49,private folder,student,"Place rows, guide rehearsal and readiness repair.",no
+Split bed and Agriculture draft,50,50 56 57,private folder,student,First attempt and reference only. Return written comments on day 56. Score the separate fresh revision only on day 57.,no
+Inspection and branch cards,51,51,private folder,student,Private alternative and time strip.,no
+Dana attachment,52,52 56 57,private folder,student,First attempt and reference only. Return written comments on day 56. Score the separate fresh revision only on day 57.,no
+Power year and Energy draft,53,53 56 57,private folder,student,First attempt and reference only. Return written comments on day 56. Score the separate fresh revision only on day 57.,no
+Hires and possible direction,54,54 56 57,private folder,student,First attempt and reference only. Return written comments on day 56. Score the separate fresh revision only on day 57.,no
+Outlook draft,55,55 56 57,private folder,student,First attempt and reference only. Return written comments on day 56. Score the separate fresh revision only on day 57.,no
+Portfolio choice and three lines,56,56 57 58,private folder,student,Day 56 reason and three revised strips only. Score both field links within the strips. Keep initial drafts separately.,yes 57
+Land and energy packet,57,57 58,private folder,student,"Separate fresh data sheets, student page and marking strip.",no
+Four group cards,58,58,private folder,student,"Separate contrasts, retries and covered keys. Fresh studio and wage checks follow.",no
+Revised field decision,56,56 57 58,private folder,student,"Fresh split bed or power year, whichever is chosen. Score only the selected revision.",yes 57
+Revised practice attachment,56,56 57 58,private folder,student,"Fresh copy of the response to Dana. Score the revised actions, change, skill and support.",yes 57
+Effects list,53,53 56,private folder,student,Schedule reference on bills.md. The revised decision carries the student response.,no
+Two slips on one desk,59,59,teacher file,room,courses/career-exploration-grades-6-to-8/u05-1/opener.md,no
+Books and design,59,59,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/family.md,no
+Money and creative work record,59,59 60 61 62 63 64 65 66 67 68,teacher file,room,courses/career-exploration-grades-6-to-8/u05-1/record.md,no
+Financial Services profiles,59,59 60 61 62 66 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/finance.md,no
+Arts profiles,63,63 64 65 66 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/arts.md,no
+Cluster map and job cards,59,59 60 61 62 63 64 65 66 67 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/map.md,no
+Trace a row,60,60,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/readiness.md,no
+Habit record,60,60 61 62 63 64 65 66 67 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/habit.md,yes 67
+A chart I can read,60,60,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/reflection.md,no
+Missing slip,61,61,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/model.md,no
+April bike shop,62,62 66 67 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/bike.md,yes 67
+Career plan strips,62,62 65 66 67 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/plan.md,yes 67
+Shelf strip,64,64,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/shelf.md,no
+Music night,65,65 66 67 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/music.md,yes 67
+Portfolio filing guide,66,66 67 68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/folder.md,yes 67
+Four repair cards,68,68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/groups.md,no
+Blank map,59,59,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/branch.md,no
+Parcel tags,60,60 61,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/parcel.md,no
+Entry cards,61,61,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/entry.md,no
+Festival booklet,63,63,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/festival.md,no
+Ticket request,64,64,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/ticket.md,no
+Crest sketch,65,65,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/crest.md,no
+Pay search,66,66,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/pay.md,no
+Framing shop,67,67,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/frame.md,no
+Pickup sign,67,67,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/pickup.md,no
+Industry pay,67,67,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/industry.md,no
+Short cases,67,67,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/short.md,no
+Silent check,67,67,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/mark.md,no
+Coaching grid,68,68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/coaching.md,no
+Nursing assistant wage card,68,68,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/nurse.md,no
+Money and design keys,59,59 60 61 62 63 64 65 66 67 68,teacher file,room,courses/career-exploration-grades-6-to-8/u05-1/keys.md,no
+Paper and pencils,59,59 60 61 62 63 64 65 66 67 68,class stock,student,"Include colored pencils, scrap boards, spare copies and private folders.",no
+Fresh assessment packet,67,67 68,teacher file,student,Print items on student page. Separate last response for private folding.,no
+Work and recall strips,60,60 65,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/strips.md,no
+Shop percent bar,62,62,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/bar.md,no
+Work word pictures,60,60 61 62 63 64 65,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/words.md,no
+Who helps a community?,69,69,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/family.md,no
+A second try,69,69,teacher file,room,courses/career-exploration-grades-6-to-8/u06-1/opener.md,no
+Serving people record,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84,teacher file,room,courses/career-exploration-grades-6-to-8/u06-1/record.md,no
+School link,69,69,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/link.md,no
+Vacancy notes,70,70,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/vacancy.md,no
+The marked arrow,71,71,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/arrow.md,no
+Clinic index,72,72,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/index.md,no
+Office strips,74,74,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/office.md,no
+Festival log,75,75,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/festival.md,no
+Late guest,76,76,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/guest.md,no
+Fair grid,77,77,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/fair.md,no
+Outing prices,78,78,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/outing.md,no
+Council list,79,79,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/council.md,no
+Noisy hall,80,80,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/hall.md,no
+Lake Town,81,81,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/lake.md,no
+Updated seats,82,82,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/seats.md,no
+Volunteer files,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/files.md,no
+Activity note,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/activity.md,no
+Lunch order,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/order.md,no
+Ash Town,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/ash.md,no
+Imri’s morning,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/imri.md,no
+Ren’s opening,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/ren.md,no
+Jo’s second try,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/jo.md,no
+Supply orders,84,84,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/orders.md,no
+A park voice,73,73,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/park.md,no
+Teo’s message,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/teo.md,no
+Nursing row,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/row.md,no
+Training voice,83,83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/voice.md,no
+National outlook,84,84,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/growth.md,no
+Marking amounts,83,83,teacher file,room,courses/career-exploration-grades-6-to-8/u06-1/key-amounts.md,no
+Cluster map and job cards,69,69 70 72 73 76 79 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/map.md,no
+Education,69,69 70 71 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/education.md,no
+Healthcare & Human Services,72,72 73 74 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/health.md,no
+"Hospitality, Events & Tourism",76,76 77 78 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/hospitality.md,no
+Public Service & Safety,79,79 81 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/public.md,no
+Emergency Response card,79,79 81 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/fire.md,no
+Town planner card,79,79 81 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/swap.md,no
+Military & National Security card,79,79,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/service.md,no
+Supporting learners,69,69,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/bishop.md,no
+Follow a heading,70,70,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/readiness.md,no
+Title first,70,70,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/model.md,no
+Lesson strip,71,71 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/lesson.md,yes 83
+Two learner slips,71,71 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/peer.md,yes 83
+Private plan slip,71,71 74 78 81 82 83 84,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/step.md,yes 83
+Private job study,73,73 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/study.md,yes 83
+Two work stories,73,73 75 76 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/accounts.md,no
+Two occupation rows,73,73 75 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/shares.md,no
+A third row,75,75,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/band.md,no
+Data notebook,75,75 76 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/notebook.md,no
+Assignment tray,74,74 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/tray.md,yes 83
+Changing influences,76,76,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/paths.md,no
+Moving an opening,77,77,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/timing.md,no
+Cook outlook,77,77,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/outlook.md,no
+Paper picnic,78,78 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/menu.md,yes 83
+Two paths,80,80,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/habits.md,no
+Library personnel,81,81 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/vote.md,no
+Shift grid,81,81 82 83,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/shift.md,yes 83
+Private revision folder,71,71 74 78 81 82 83 84,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/folder.md,no
+Dated field card,69,69 70 72 73 75 76 77 79 80,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/field.md,no
+Compare and retry,70,70 71 72 73 74 75 76 77 78 79 80 81 82 84,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/returns.md,no
+Town duty slip,80,80 81,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/town.md,no
+Four repair groups,84,84,private folder,student,courses/career-exploration-grades-6-to-8/u06-1/groups.md,no
+Repair key,70,70 71 72 73 74 75 76 77 78 79 80 81 82 84,teacher file,room,courses/career-exploration-grades-6-to-8/u06-1/keys.md,no
+Financial Services profiles,70,70,private folder,student,courses/career-exploration-grades-6-to-8/u05-1/finance.md,no
+Paper and pencil,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84,private folder,student,Use scrap paper for boards and additional space.,no
+Clean assessment packet,83,83,private folder,student,Issue clean branch and profile sheets with private swaps. Hold the cases for the assessment.,no
+Private folder,69,69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84,private folder,student,"Keep drafts, cues, plan and portfolio in teacher custody.",no
+Paper and pencil,85,85 86 87 88 89 90 91 92 93 94 95 96,private folder,student,Scrap paper for boards and private responses.,no
+The next step record,85,85 86 87 88 89 90 91 92 93 94,teacher file,room,Two copies per feature for 30.,no
+Family note,85,85,private folder,student,Both languages before choice.,no
+Ren’s two plans,85,85,private folder,student,Cover before drafting.,no
+Mapping job card,85,85 87 89 91 92,private folder,student,Technician profile for mapping.,no
+My career plan,85,85 86 91 92 93 94 95 96,private folder,student,"Keep initial sketch, revisions and school target.",yes 93
+School guide and state list,85,85 86 92 93 94,private folder,student,Authorized dated copies. Reserve unused extracts.,no
+Transition guide trace,86,86,private folder,student,Practice only.,no
+Trace a row and an area,86,86,private folder,student,Separate flags.,no
+Compare and retry,86,86 87 88 89 90 91 92 94,private folder,student,Cut apart.,no
+Repair key,86,86 87 88 89 90 91 92 94,teacher file,room,Teacher only.,no
+Packet safeguards,85,85 87 89 91 92 93 94,teacher file,room,Attach for both task versions.,no
+Cluster map and packet index,87,87,private folder,student,Screen before printing. Substitute Short menu privately.,no
+Lateral reading card,87,87,private folder,student,Remove filled examples.,no
+Data sheet,87,87 89 91 92 93,private folder,student,Issue matching number or swap. Keep spare.,no
+Branch field task sheet,87,87 89 91 92 93,private folder,student,Chosen row and instructions only. A or B.,no
+Outside accounts,87,87 89,private folder,student,Include matching Other job accounts rows only.,no
+Job study packet,87,87 89 91 92 93,private folder,student,Keep job card and visit visible beside revision.,yes 93
+Job search step cards,88,88,private folder,student,Withdraw after model.,no
+From an activity to a skill,88,88,private folder,student,Use invented work.,no
+Workplace access,88,88 90,teacher file,room,Teacher only.,no
+Read the units,89,89,private folder,student,Separate invented figures.,no
+Young worker rights card,90,90,private folder,student,Attach dated state extract.,no
+Two models,90,90,teacher file,room,Cover both.,no
+Interviewer cards,90,90 92,private folder,student,Repeat original question.,no
+Interview request and answer,90,90 91 92 93,private folder,student,Retain verified answer records and email drafts.,yes 93
+Field piece,91,91 92 93,private folder,student,"Decision, written cue and revision.",yes 93
+Field keys,91,91 92 93,teacher file,room,"Teacher only. Use the assigned column in key-field1.md, key-field2.md, key-field3.md or key-field4.md.",no
+Data marking slip,93,93,private folder,student,Separate slip.,no
+Data key,93,93,teacher file,room,Teacher only. Use key-data.md after responses close.,no
+Clean assessment inserts,93,93,private folder,student,Job title and unused real extracts. Panel on student page only.,no
+Four repair groups,94,94,private folder,student,Parallel retries.,no
+Plan revision sheet,94,94,private folder,student,Fold with original.,no
+Feedback sheet,85,85 86 87 89 90 91 92,private folder,student,File written observations and next moves before revision.,no
