@@ -15,7 +15,7 @@ Mix the two choices and number their places. Accept the marked choice or its num
 
 Hear all 30 in seat order, 16 seconds per turn including marks. Allow 12 minutes for Topic including reading and response.
 
-- **Day 123 (s04-X123v2).** Reread aloud twice the note after the second telling, "Where this fable comes from." Show two picture cards: La Fontaine writing the fable in French; La Fontaine at the start of a long road beside a banner that reads The Beginning. Say: "Mark the picture that shows what the note tells us."
+- **Day 123 (s04-X123v2).** Reread aloud twice the note after the second telling, "Where this fable comes from." Read its first two sentences from text 02: "This fable was told in French verse by Jean de La Fontaine, who lived in France more than three hundred years ago. He took his ideas from older fables credited to Aesop." Show two picture cards: La Fontaine writing the fable in French; La Fontaine at the start of a long road beside a banner that reads The Beginning. Say: "Mark the picture that shows what the note tells us."
 - **Day 123 (s04-X123bv2).** Same note. Say: "Say who told this telling, as the note says."
 
 **Foundations.** Dictate the word from the teacher key in context. Repeat it once.

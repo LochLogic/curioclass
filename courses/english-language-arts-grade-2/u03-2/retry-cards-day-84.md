@@ -11,19 +11,19 @@ Say aloud each time: "These cards are made up for practice." Print "invented for
 
 **Group A (seed or pollen).** Two heading cards, "pollen dust" and "seed". Four caption strips for the pair to sort under them:
 
-1. "Yellow dust sticks to the bee's legs." (pollen dust)
-2. "A seed drops on the ground." (seed)
-3. "Some dust rubs off on the next flower." (pollen dust)
-4. "A seed grows into a new plant." (seed)
+1. "Yellow dust sticks to the bee's legs."
+2. "A seed drops on the ground."
+3. "Some dust rubs off on the next flower."
+4. "A seed grows into a new plant."
 
 **Group B (so or because).** Two small cards, "so" and "because", and six sentence strips, each with a gap. The pair lays the right small card in each gap and reads the strip. Nobody explains; the pair only places the cards.
 
-1. "The cup tipped ___ the juice spilled." (so)
-2. "The juice spilled ___ the cup tipped." (because)
-3. "The bell rang ___ the class lined up." (so)
-4. "The class lined up ___ the bell rang." (because)
-5. "The bee was hungry ___ it flew to the flower." (so)
-6. "It flew to the flower ___ the bee was hungry." (because)
+1. "The cup tipped ___ the juice spilled."
+2. "The juice spilled ___ the cup tipped."
+3. "The bell rang ___ the class lined up."
+4. "The class lined up ___ the bell rang."
+5. "The bee was hungry ___ it flew to the flower."
+6. "It flew to the flower ___ the bee was hungry."
 
 **Group features and focus.** No new card: the group uses the headings and paragraphs of Pollen on the Move (01-a of g2-u3-01).
 
