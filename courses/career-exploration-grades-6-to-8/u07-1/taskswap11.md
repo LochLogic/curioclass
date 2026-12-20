@@ -20,5 +20,3 @@ Your team needs a clearer guide. Choose your branch. Use A for reports of missin
 Only two entries fit. Make a black-and-white guide key for the two most reported or requested details. Give each a different symbol and label. 
 
 Use the field piece to explain your choice with counts. Keep the same task for revision.
-
-Use the field piece to explain your choice with counts.
