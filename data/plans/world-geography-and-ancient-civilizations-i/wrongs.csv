@@ -146,3 +146,11 @@ s02-P20-3,Wood cannot be a technology.,,,P,Restricts technology to metal.
 s02-P21-1,Finding one tool settles it.,,,N,Infers specialization from possession.
 s02-P21-2,I added up the rows to rank the people.,,,J,Misuses the checklist as a ranking.
 s02-P21-3,Without writing no information could survive.,,,G,Rules out organized speech.
+s02-P22-1,A missing building settles how everyone was governed.,,,Q,Treats missing evidence as proof.
+s02-P22-2,Payment gave the buyer control of the stall.,,,H,Treats payment as political control.
+s02-P22-3,The builders now govern the road crew.,,,H,Infers control from teaching a method.
+s02-P23-1,Everyone gained equally.,,,F,Extends one benefit to all.
+s02-P23-2,Both say every resident lived better.,,,F,Converts evidence of proximity into universal benefit.
+s02-P23-3,Fishing ended when herding began.,,,V,Loses a continuing task.
+s02-P23-4,Every person benefited because people lived close together.,,,F,Generalizes from one settlement to everyone.
+s02-P25-1,Both strips give the same number of years for a centimeter.,,,x,Recheck the two keys separately. Unit 1 error C applies only to the scale.
