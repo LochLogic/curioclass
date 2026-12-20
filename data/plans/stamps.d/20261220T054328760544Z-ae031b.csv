@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:dance-grades-9-to-12:12,docs/courses/dance-grades-9-to-12/s12.md,eecd6f9e2db29591,2026-12-19,docs/reviews/dance-grades-9-to-12/stamp-read-unit-dance-grades-9-to-12-s12-claude.md,Claude (Opus contributor reader),pass,,docs/courses/dance-grades-9-to-12/s12.md@eecd6f9e2db29591,ss:dance-grades-9-to-12=data/plans/dance-grades-9-to-12/days.csv@97368829aa45a2ad; docs/courses/dance-grades-9-to-12/scope-and-sequence.md@7b82d616b2275f7a,,

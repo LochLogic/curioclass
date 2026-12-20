@@ -222,6 +222,10 @@ and 320 (level days 159 and 160).
   response time day 236. The frame's unit 8 evidence line names the solo passage (changed in this fix pass).
 - **Processes:** creating 209 to 218, 220 to 235; performing 214, 217, 218, 228, 232 to 234; responding 207, 210, 229,
   237; connecting 208 (a community's own teaching rule), 237.
+- **Sensitivity:** Pavement treats gang, drug and gun violence and arrest: described and linked only, no re-enactment
+  (day 210); the family note carries a content note sent before day 210, or on the short path before the merged day
+  209+210+211+215 (APPROACH "Sensitive ground"); Benguelê (unit 7) replaces it in the comparison; the work may be left
+  out.
 - **Candidate:** a choreographer from Asia or Africa who blends styles: **dropped**. DA:Cr1.1.IIb names two known
   choreographers, and unit 9 brings Africa (the 2021 Rite with the École des Sables) and Korea.
 
@@ -293,7 +297,8 @@ and 480 (level days 159 and 160).
 - **Retrieval:** day 328: Level 2's ground and aerial work, transitions and rehearsal plans (`retrieves`
   da-g10-elements; da-g10-technique).
 - **Assessments:** mid day 342 (DA:Pr4.1.IIIa, DA:Pr4.1.IIIb); respond day 343. End: day 361 showing (DA:Pr4.1.IIIc,
-  DA:Pr5.1.IIIa), day 362 led rehearsals (DA:Pr5.1.IIIc), day 363 kept pieces (DA:Pr5.1.IIIa self-evaluation,
+  DA:Pr5.1.IIIa), day 362 led rehearsals (DA:Pr5.1.IIIc, marked live ten leaders a day on days 356, 360
+  and 362), day 363 kept pieces (DA:Pr5.1.IIIa self-evaluation,
   DA:Pr5.1.IIIb); response time day 364.
 - **Processes:** creating 335, 347; performing 328 to 342, 344 to 363; responding 327, 331, 355, 358; connecting 327,
   331 (the two works' settings), 340 (safe practice in one's own life).
@@ -353,7 +358,8 @@ and 480 (level days 159 and 160).
 - **Retrieval:** day 444: Level 2's production plan, concert roles and research notes, and unit 12's led rehearsals,
   used earlier this level (`retrieves` da-g10-stage; da-g10-connect; da-g11-technique).
 - **Assessments:** mid day 450 (DA:Cn10.1.IIIa, DA:Cn11.1.IIIa); respond day 451. End over four days: day 470 a led
-  rehearsal (DA:Pr6.1.IIIa), days 471 and 472 the two concerts (week 31; DA:Pr6.1.IIIb), day 473 the process portfolio,
+  rehearsal (DA:Pr6.1.IIIa; 90-second led turns watched live, 15 on day 467 and 15 on day 470, marks closed on day
+  470), days 471 and 472 the two concerts (week 31; DA:Pr6.1.IIIb), day 473 the process portfolio,
   venue designs and career capstone (DA:Pr6.1.IIIa, DA:Pr6.1.IIIb, DA:Cn10.1.IIIb); response time day 474.
 - **Processes:** creating 455, 460, 461, 463; performing 443, 452 to 455, 459 to 473; responding 443, 446, 462, 476;
   connecting 444 to 450, 456 to 458, 476, 478.
@@ -411,7 +417,8 @@ guide with a higher bar. Checkpoint 1 is days 551 and 552 (level days 71 and 72,
   kept pieces.
 - **Retrieval:** day 578: Level 3's projection strategies, led rehearsal and venue design, and the unit 16 series (`retrieves`
   da-g11-elements; da-g11-technique; da-g11-stage; da-g12-studio).
-- **Assessments:** mid checkpoint day 596 (the rehearsal plan and a led rehearsal); respond day 597. End: days 613 and
+- **Assessments:** mid checkpoint day 596 (the rehearsal plan and a led rehearsal; 5-minute led turns watched live,
+  five a day on days 587, 589, 591, 593 and 595 and the last five on day 596, marks closed on day 596); respond day 597. End: days 613 and
   614 the series showings (week 27; DA:Pr4.1.IIIa, DA:Pr5.1.IIIa), day 615 the rehearsal record and production
   (DA:Pr6.1.IIIa); response time day 616.
 - **Processes:** creating 579, 608; performing 577 to 615; responding 577, 607; connecting 577 (Café Müller's setting).
@@ -511,7 +518,7 @@ one lesson lies between them. The bridge's 6 days are 7.5 percent of 80. Level 4
 - Unit 14 (40 to 19): fold 407, 413, 421; 439 on 438; merge 405+406; 408+409+410; 411+412+414+415; 418+419+420;
   422+423+424; 425+426; 429+430+431; 432+433+434+435; 441+442.
 - Unit 15 (36 to 17): fold 459; 473 on 472; merge 445+446+447; 448+449; 452+453+454+455+456; 457+458+460+461;
-  464+465+466+467; 468+469; 475+476+477+478.
+  464+465+466; 467+468+469 (day 467's 15 led turns are the rehearsal in both venues); 475+476+477+478.
 
 No merge now puts a kept piece's draft and its revision in one lesson. The largest merges left are five days of
 lighter work (unit 10's 304+306+307+309+310 and unit 15's 452 to 456); a unit plan may swap a pair if it keeps the
