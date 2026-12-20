@@ -21,3 +21,9 @@ E1-PRO-PD-04,build,build,Code the given route under one tap,3,3.1
 E1-PRO-RD-06,read,explain,Tell what starts the run and each action in order,3,3.1
 E1-PRO-TR-07,fix,fix,Find the first mismatch and test one repair,3,3.1
 E1-PRO-VD-05,sort,sort,Recognize words for information that can change,3,3.1
+E1-DAT-DC-08,collect,collect,Gather counts and descriptions and use both,4,4.1
+E1-DAT-DI-09,sort,sort,Distinguish collection from other ways to answer,4,4.1
+E1-DAT-IM-10,need,explain,Connect a wording change to a user need,4,4.1
+E1-PRO-RD-06,read,trace,Follow an event and a turn through two steps,4,4.1
+E1-PRO-TR-07,fix,fix,Locate and move the first misplaced step,4,4.1
+E1-SYS-SE-12,out,demonstrate,End access before passing a device,4,4.1

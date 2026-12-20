@@ -167,3 +167,23 @@ s03-P20-2,Move to the next square while turning.,,,J,From facing up pivot right 
 s03-P20-3,It moves one square right.,,,J,It faces right on the starting square.
 s03-P20-4,We placed all the cards.,,,x,Compare what happened with the plan. It waited for a tap. For a full test include the order and the final position and facing.
 s03-P22-1,With a plain kite because the tails match.,,,x,Point to the group with checked faces across both tail lengths.
+s04-X23,Only three tally marks.,,,B,Show three sticks and a distinguishing feature such as raised bands. Confirm ambiguous marks.
+s04-X23,A texture sample without quantity.,,,I,Show three sticks and a distinguishing feature such as raised bands. Confirm ambiguous marks.
+s04-X24,Skips a unit and reports three for the full gap.,,,A,Show a measured four-unit fit and continued dots by drawing or placement with evidence of both tests. Accept direct alignment across the gap.
+s04-X24,Records both lengths and patterns but chooses the short strip on dots alone.,,,C,Show a measured four-unit fit and continued dots by drawing or placement with evidence of both tests. Accept direct alignment across the gap.
+s04-X25,Another way because my favorite must be most common.,,,K,Collect data. Accept any way to compare frequencies including matching like shapes in rows. Accept joint leaders in a tie.
+s04-X25b,Collect data because counting existing tiles decides my invention.,,,J,Another way. The inventor can imagine a new shape.
+s04-X26,Still the park.,,,E,"Link the switch from lights to benches to a reader finding a rest spot instead of a lit route. Accept any equivalent changed use in pictures, signs or words."
+s04-E1,Skips a cube while marking.,,,A,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E1,Only counts.,,,B,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E1,Only texture samples.,,,I,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E1,Records both features but compares only counts.,,,C,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E2a,Another way because one vote decides for everyone.,,,D,Collect data by asking the group. Only the file counts.
+s04-E2b,Collect data to count out an imaginary sound.,,,J,"Another way, imagine. Only the file counts."
+s04-E3,It is still school.,,,E,Explain how the change shifts the map to helping visitors find their entrance. Accept either perspective and equivalent communication.
+s04-E4,Down twice.,,,F,From down a left turn faces right. Both steps go right.
+s04-E5a,The final turn.,,,G,"The first step goes up as planned. Circle the second step, which goes up again."
+s04-E6,Go to the home screen.,,,H,Sign out. The other buttons leave this pretend account open.
+s04-X25c,Picks a favorite to settle frequency.,,,K,"For the box, accept counting each kind or matching rows to compare. Judge the method separately from placement."
+s04-X25d,Counts existing tiles to decide what must be invented.,,,J,"For invention, accept a picture of imagining or designing a shape. Judge method separately from placement."
+s04-P24,Checks only height despite recording overhang.,,,C,"Accept a check against the drawing with any change and retest or confirmation. Look for a suitable way to get height, count and appearance. Keep evidence in pictures."

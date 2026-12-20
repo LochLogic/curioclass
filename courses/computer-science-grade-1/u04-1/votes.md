@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-grade-1
+unit: 4.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Use top cards to signal. Cut three slips below. Center blank for a pass. Fold equally before mixing.
+---
+# Which game shall we play?
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="330" viewBox="0 0 600 330" style="width:100%;height:auto" role="img" aria-label="Which game shall we play?"><rect x="10" y="10" width="280" height="160" fill="white" stroke="#193a50" stroke-width="2"/><text x="150.0" y="158" font-size="26" font-family="sans-serif" text-anchor="middle" fill="#193a50">Echo a clap</text><g transform="translate(150 75) scale(1)"><path d="M-5 20L-27 -12L-15 -23L0 1L15 -23L27 -12L5 20Z" fill="#ffce73" stroke="#193a50" stroke-width="3"/><path d="M0 -14V-33M-13 -29L-23 -37M13 -29L23 -37" fill="none" stroke="#193a50" stroke-width="3"/></g><rect x="305" y="10" width="280" height="160" fill="white" stroke="#193a50" stroke-width="2"/><text x="445.0" y="158" font-size="26" font-family="sans-serif" text-anchor="middle" fill="#193a50">Mirror a gesture</text><g transform="translate(445 75) scale(1)"><circle cx="0" cy="-24" r="15" fill="#ffce73" stroke="#193a50" stroke-width="2"/><path d="M-22 32V8Q0 -12 22 8V32Z" fill="#bfe4ec" stroke="#193a50" stroke-width="3"/><path d="M-20 15L-40 -19M20 15L40 -19" fill="none" stroke="#193a50" stroke-width="3"/></g><rect x="60" y="215" width="80" height="100" fill="white" stroke="#193a50" stroke-width="2"/><g transform="translate(100 265) scale(1)"><path d="M-5 20L-27 -12L-15 -23L0 1L15 -23L27 -12L5 20Z" fill="#ffce73" stroke="#193a50" stroke-width="3"/><path d="M0 -14V-33M-13 -29L-23 -37M13 -29L23 -37" fill="none" stroke="#193a50" stroke-width="3"/></g><rect x="250" y="215" width="80" height="100" fill="white" stroke="#193a50" stroke-width="2"/><g transform="translate(290 265) scale(1)"></g><rect x="440" y="215" width="80" height="100" fill="white" stroke="#193a50" stroke-width="2"/><g transform="translate(480 265) scale(1)"><g transform="translate(0 0) scale(0.85)"><circle cx="0" cy="-24" r="15" fill="#ffce73" stroke="#193a50" stroke-width="2"/><path d="M-22 32V8Q0 -12 22 8V32Z" fill="#bfe4ec" stroke="#193a50" stroke-width="3"/><path d="M-20 15L-40 -19M20 15L40 -19" fill="none" stroke="#193a50" stroke-width="3"/></g></g></svg>

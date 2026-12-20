@@ -65,3 +65,21 @@ from_day,to_day,what,where,minutes,error,note
 22,23,s03-X22a3,own,0,F,Give a private next step during solo work.
 22,23,s03-X22a4,own,0,G,Give a private next step during solo work.
 22,23,s03-X22a5,own,0,I,Give a private next step during solo work.
+23,24,s04-X23,own,5,B,Record repair with leaf marks and swatch. Retry privately.
+24,25,s04-X24,own,5,A,Evidence repair. Return the pot test cue too. Check both tests.
+25,26,s04-X25,own,5,K,Method repair together. Refile privately with a reason.
+25,26,s04-X25b,own,0,J,Method repair together. Refile privately with a reason.
+26,28,s04-X26,repair,0,E,Feedback and retry in the last five working minutes of day 26. Return both sketches privately after deferred accounts.
+27,28,s04-E1,repair,5,A,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E2a,repair,0,D,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E2b,repair,0,J,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E2c,repair,0,,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E2d,repair,0,,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E3,repair,0,E,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E4,repair,0,F,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E5a,repair,0,G,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E5b,repair,0,,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+27,28,s04-E6,repair,0,H,Wait for all accounts. Return privately and repair in parallel. Retry missed moves alone.
+25,26,s04-X25c,own,0,K,Return privately during the same five-minute repair as the exit. Refile with a method clue.
+25,26,s04-X25d,own,0,J,Return privately during the same five-minute repair as the exit. Refile with a method clue.
+24,25,s04-P24,own,0,C,Return privately during the same five-minute repair as the exit. Retry test stories during Partners.
