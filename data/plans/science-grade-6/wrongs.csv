@@ -432,3 +432,29 @@ s04-P112,The missing part proves that the whole stack formed at once.,,,x,Use on
 s04-P113a,Only visible grains could leave the crack.,,,H,Use only for the stated reasoning.
 s04-P113b,Strip 5 shows dust splitting in the air.,,,x,Use only for the stated reasoning.
 s04-P114,The bend tells exactly how thick the missing rock was.,,,x,Use only for the stated reasoning.
+s05-X116,The wave must stop at any wall.,,,E,Use only for this explicit claim.
+s05-X118,Connect every quake because all produce tsunamis.,,,D,Use only for this explicit claim.
+s05-X119,The bars are categories in any order.,,,H,Use only for this explicit claim.
+s05-X122,No earthquake means no tsunami.,,,I,Use only for this explicit claim.
+s05-X123b,The sensor predicted the earthquake.,,,C,Use only for this explicit claim.
+s05-X124,Any wall will stop every slide.,,,E,Use only for this explicit claim.
+s05-X125,Two rows stop all water.,,,E,Use only for this explicit claim.
+s05-X126,The extended wall stops every wave.,,,E,Use only for this explicit claim.
+s05-X128,The siren reaches all three.,,,F,Use only for this explicit claim.
+s05-X129,The siren already reaches everyone.,,,F,Use only for this explicit claim.
+s05-X130,All pulses always come back.,,,G,Use only for this explicit claim.
+s05-X131,Digital always survives.,,,G,Use only for this explicit claim.
+s05-X132,Every stored copy must match.,,,G,Use only for this explicit claim.
+s05-X133,The next event is due on schedule.,,,A,Use only for this explicit claim.
+s05-V,Digital never fails.,,,G,Use only for this explicit claim.
+s05-X134,Day staff cover everyone at night.,,,J,Use only for this explicit claim.
+s05-A2,Digital never fails.,,,G,Use only for this explicit claim.
+s05-A1a,A tsunami is due every twenty years.,,,A,Use only for this explicit claim.
+s05-A1a,Every earthquake makes a tsunami.,,,D,Use only for this explicit claim.
+s05-A1a,The bins can be shuffled.,,,H,Use only for this explicit claim.
+s05-A1b,Swelling guarantees eruption.,,,B,Use only for this explicit claim.
+s05-A1b,The buoy predicts the quake.,,,C,Use only for this explicit claim.
+s05-A1c,A wall stops every wave.,,,E,Use only for this explicit claim.
+s05-A1c,A siren reaches everyone.,,,F,Use only for this explicit claim.
+s05-A1d,The buoy predicts earthquake onset.,,,C,Use only for this explicit claim.
+s05-P135,Pulses always get through.,,,G,Use only for this explicit claim.
