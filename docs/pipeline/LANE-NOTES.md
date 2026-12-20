@@ -31,6 +31,12 @@ the start, stop and restart runbook is on the PC (`_scratch\sd-lanes\README.md`,
 - The soft floor is the PC's user env `CURIO_SOFT_FLOOR` (1 since Dec 15 22:35 MST); check the PC, not main.
 - `CURIO_AHEAD=N` caps a lane at N written sections not yet green (SEC, DATA, DAY wait on `ahead:<lane>`, R2 units
   exempt); unset or 0 is no cap. It clears itself as reads land on main.
+- `CURIO_LANE_READS=1` (or a comma list of lanes) runs the Codex contributor read in the lane after each SEC job and
+  each section's last DAY job, with one fix round and one re-read on a FAIL; reports land as
+  docs/reviews/<course>/stamp-read-lane-*.md and the queue for Claude in build/lanes/<lane>/read-queue.txt. The
+  first start back-fills the lane's written sections. `CURIO_DAY_REWRITE=1` rewrites written days whose section
+  plan or parts/items rows changed after they were written (day-plans.json), outside the ahead cap. Both: add a
+  `set "CURIO_LANE_READS=1"` / `set "CURIO_DAY_REWRITE=1"` line to the lane .cmd while its task is stopped.
 - Restart = `Enable-ScheduledTask` then `Start-ScheduledTask`, on the owner's word only, after merging main per the
   PC README.
 - Git through the cloud's folder access to the PC triggers delete prompts: run git and commands through a Remote
