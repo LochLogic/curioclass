@@ -11,7 +11,7 @@ Printed per child: each child marks locations on this sheet's map and ocean dots
 
 Use the atlas reference index during the location task.
 
-![Unlabelled location response](F-locator.svg)
+![Unlabeled location response](F-locator.svg)
 
 ![Ocean dots](F-ocean.svg)
 

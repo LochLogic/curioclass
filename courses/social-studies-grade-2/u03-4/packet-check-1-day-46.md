@@ -15,11 +15,11 @@ credit: ours
 <path d="M35 100 q10 -10 20 0 t20 0 t20 0 M35 110 q10 -10 20 0 t20 0 t20 0 M130 68 h165 M130 98 h165 M130 128 h165" stroke-dasharray="0"/>
 <path d="M130 68 h165 M130 98 h165 M130 128 h165" stroke="white" stroke-width="5" stroke-dasharray="5 10"/>
 <circle cx="365" cy="100" r="12"/><path d="M433 105 l20 -18 20 18 M580 125 V49 l-7 16 7 -16 7 16 M548 90 h64"/>
-<path d="M25 181 v10 h100 v-10 M25 236 q10 -10 20 0 t20 0 t20 0 M193 236 h60" stroke-dasharray="0"/>
+<path d="M25 181 v10 h128 v-10 M25 236 q10 -10 20 0 t20 0 t20 0 M193 236 h60" stroke-dasharray="0"/>
 <path d="M193 236 h60" stroke="white" stroke-width="5" stroke-dasharray="5 10"/>
-<circle cx="438" cy="235" r="12"/><path d="M530 239 l20 -18 20 18"/>
+<circle cx="439" cy="235" r="12"/><path d="M530 239 l20 -18 20 18"/>
 </g>
-<text x="572" y="36">N</text><text x="140" y="194">6 paces</text><text x="346" y="194" font-weight="bold">Key</text>
+<text x="572" y="36">N</text><text x="165" y="194">6 paces</text><text x="346" y="194" font-weight="bold">Key</text>
 <text x="95" y="244">pond</text><text x="260" y="244">bean rows</text><text x="460" y="244">well</text><text x="578" y="244">shed</text>
 </svg></div>
 
