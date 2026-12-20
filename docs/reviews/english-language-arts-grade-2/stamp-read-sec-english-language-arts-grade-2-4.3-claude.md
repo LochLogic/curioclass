@@ -1,0 +1,31 @@
+STATUS: PASS
+Line: section english-language-arts-grade-2 4.3
+
+I read the section plan (docs/courses/english-language-arts-grade-2/u04-3.md) in full. I also read its nine pieces (opener, exit cards, picture cards, the two-color print note, sound chart, cycle 21 check sheet) and the days that use them. These were checked against s04.md, the days.csv rows for 126 to 128, the items, wrongs, handbacks, materials and errors rows, ENGINES.md, DEFAULTS.md, and texts 01, 02, 03, 06, cr21 and fp21. The plan agrees with the unit plan on the days, kinds, goals, codes, the four owned items (T2, T3, P1, T7, word for word) and the exit keys. It had three faults: the opener left out two explanations the plan requires of the teacher page, the "Still to make" list named pictures no exit uses, and the plan lines carried two faults that its days repeated. All are fixed below. After the fixes the mechanical checks are clean.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| courses/english-language-arts-grade-2/u04-3/opener.md (ideas at an adult's level) | FIRM | content | Plan section 1 says the teacher page must explain why a repeated line carries meaning (the request for room for wings) and that the poem and song are Curio Class originals needing no source. The opener said neither. | Added "A repeated line carries meaning. It keeps asking. In Room for Wings the returning line is a request, room for wings, and each return makes the request stronger." and "Both are Curio Class originals and need no source." |
+| docs/courses/english-language-arts-grade-2/u04-3.md, section 11 "Still to make" | FIRM | other | It listed "the bee and fox pictures", but the exits use planting, garden and ant-and-grasshopper ending pictures only (picture-cards piece, items). | Replaced with "the planting, garden and ant-and-grasshopper ending pictures". |
+| u04-3.md, section 6, Foundations Together on 126, 127 and 128 | FIRM | ladder | The cycle 21 oral card and A58 and A59 test the irregular word "does" (unit plan oral table), but the lesson only marked "says (ay)", so "does" was tested and never taught on these days. | Added "and does (oe)" to the plan line and to the day line on each of 126 to 128. |
+| u04-3.md, day 127 Teach | FIRM | engine | X127bv2 asks what rhyming words add, but the model covered only what b sounds add. | Added: "model what they add: they join the two lines, so growing and glowing go together" (plan and day). |
+| u04-3.md, day 127 Together | FIRM | engine | "Show: mark the page" sat on a sort of word pairs that are not on any page children hold, so the show had no medium. | Show: boards; "Everyone writes E for a matching end or B for a matching beginning on the slate and holds it up each time" (plan and day). |
+| written-check-sheet-cycle-21.md | SOFT | content | The sheet's dictionary part named no draft to fix (the draft lived only in item A65). | Added the line "Draft: affraid" above the instruction. |
+| u04-3.md section 7 | SOFT | engine | The plan says the day 127 strip is judged on four look-fors, but no day line says the teacher collects and judges it. | Not changed; a day-level line is the writer's call. |
+
+Counts: 4 FIRM (all fixed), 2 SOFT. The plan's day-level FIRMs are counted in the days report.
+Items whose printed task or key changed: none
+Data fixes for the lead:
+- data/plans/english-language-arts-grade-2/materials.csv, row "exit cards for days 126 to 128": note says "with the cricket, pup and frog and toad pictures". Change to "with the planting, garden and ant-and-grasshopper ending pictures".
+- materials.csv, row "cycle 21 written check sheet": note says the dictionary entry is printed on the sheet, but the piece and day use a separate entry strip kept hidden until part three. Change to "the dictionary entry is on a separate strip, hidden until part three".
+- errors.csv, letter O (stretch 4), example: "The repeated line keeps the beat and shows the hopping again and again" is stale (no hopping in 06-a). Use the plan's "plant a flower comes back, so it keeps asking us to plant, with a steady beat". Its day is 127 only, while the plan lists 126 and 127.
+- items.csv s04-X128bv2 (SOFT): the right answer "She shuts her door" is printed on the picture card of X128v2, which the child still holds. Ask a different oral question, such as "Say what the grasshopper asks for in the second telling" (key: to borrow grain, with a promise to repay).
+For the layer above: cycle 21's irregular word "does" (unit plan oral table, items A58 and A59) is not taught on days 124 and 125 either; their Together lines (section 4.2) still mark only "says (ay)". The 4.2 read should add "and does (oe)".
+For the layers below: see the days report (d126 to d128 FIRMs fixed in place).
+Checked / not checked:
+- Checked: plan against unit plan, days.csv, items, wrongs, handbacks; T2, T3, P1, T7 copies; exit keys against texts 01, 02, 03, 06; every piece exists and is grade 2 fit; no key printed on a child's page; no source needed for the originals; the word count line.
+- Not checked: art; section 4.2 and 4.4 pages beyond the hand-off lines; the full cycle 21 reader decodability.
+The read found 4 FIRM. Fixed and re-checked: (1) opener explanations added; (2) "Still to make" list corrected; (3) "does (oe)" added on 126 to 128 in plan and days; (4) rhyme effect model added to day 127 Teach and the day 127 Together show made boards, plan and day matching.
+Checks after fixes: clean (daycheck 0 FAIL; dayshape triage ok 110)
+
+<!-- read-hashes {"section:english-language-arts-grade-2:4.3": {"courses/english-language-arts-grade-2/u04-3/cards-exits-126-128.md": "9fd0a5cbc001e4cb", "courses/english-language-arts-grade-2/u04-3/opener.md": "1e9e40f86f9bde67", "courses/english-language-arts-grade-2/u04-3/picture-cards-days-126-128.md": "b3c71b2731793fd8", "courses/english-language-arts-grade-2/u04-3/print-06-in-two-colours-day-126.md": "6bf9c319f053706a", "courses/english-language-arts-grade-2/u04-3/sound-chart-day-127.md": "9376fcb1e61613b0", "courses/english-language-arts-grade-2/u04-3/written-check-sheet-cycle-21.md": "e72b920bf2998f18", "docs/courses/english-language-arts-grade-2/u04-3.md": "69552646f0a82f8d"}} -->
