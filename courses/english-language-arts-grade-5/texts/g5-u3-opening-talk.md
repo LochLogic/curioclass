@@ -10,13 +10,13 @@ use: "Day 99 listening model. Map two points and the evidence for each before in
 days: "99"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
 # An Opening Is Not the Whole Change
 
-For years, big league clubs kept Black players off their teams. Jackie Robinson was already playing professional baseball when the Brooklyn club offered him a contract.
+American and National League clubs kept Black players off their teams. Jackie Robinson was already playing professional baseball when the Brooklyn club offered him a contract.
 
 First, a club can change who gets a chance when people challenge an unfair practice. Reporter Wendell Smith helped bring Robinson’s play to the attention of Brooklyn executive Branch Rickey. Rickey signed Robinson to play for Brooklyn’s minor league team in Montreal. That contract gave Robinson a chance that earlier club decisions had denied Black players.
 
@@ -31,6 +31,6 @@ Read the script aloud. After listening, have students map each point to a suppor
 
 ## Sources for the teacher
 
-- Wendell Smith’s reporting and the Montreal contract, Jackie Robinson Museum timeline. https://www.jackierobinsonmuseum.org/wp-content/uploads/2023/09/JRF7136-Timeline-Booklet_interactive_v11.pdf (checked: 2026-11-27)
-- Montreal season, batting lead and Brooklyn debut, National Baseball Hall of Fame. https://baseballhall.org/hall-of-famers/robinson-jackie (checked: 2026-11-27)
-- Cleveland signing of Larry Doby and the pace of integration, Negro Leagues Baseball Museum. https://barrierbreakers.nlbm.com/timeline/barrier-breakers-timeline/ (checked: 2026-11-27)
+- Wendell Smith’s reporting and the Montreal contract, Jackie Robinson Museum timeline. https://www.jackierobinsonmuseum.org/wp-content/uploads/2023/09/JRF7136-Timeline-Booklet_interactive_v11.pdf (checked: 2026-12-20)
+- Montreal season, batting lead and Brooklyn debut, National Baseball Hall of Fame. https://baseballhall.org/discover-more/stories/baseball-history/remembering-jackie (checked: 2026-12-20)
+- Cleveland signing of Larry Doby and the pace of integration, Negro Leagues Baseball Museum. https://barrierbreakers.nlbm.com/timeline/barrier-breakers-timeline/ (checked: 2026-12-20)
