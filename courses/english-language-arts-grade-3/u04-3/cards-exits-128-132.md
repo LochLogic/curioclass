@@ -17,6 +17,6 @@ Keep the cards covered until the individual turn. Give each child the matching s
 
 - **Day 130 (s04-X130), individual slip.** Invented for practice. A partner says: "Litter can hurt a stream." Ask: Write one question to ask your partner for more detail.
 
-- **Day 131 (s04-X131), individual slip.** Read these lines from How a Town Cleans Its Water, step 4. “The filters catch the particles that are still left. They also take out germs and smells.” Which noun does They stand for? Explain what that thing does in this passage.
+- **Day 131 (s04-X131), individual slip.** Read these lines from How a Town Cleans Its Water, step 4. “The filters catch particles that are still left. They also remove some germs and, with special charcoal, bad smells.” Which noun does They stand for? Explain what that thing does in this passage.
 
 - **Day 132 (s04-X132), individual slip.** Invented for practice. A: "A tap in a village stays dry in the afternoons." B: "A pond near a farm has green slime on top." Ask: Which issue should a class explain first? Write your opinion, two reasons from the cards, a link word and a closing sentence.
