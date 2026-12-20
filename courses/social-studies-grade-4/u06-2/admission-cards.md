@@ -7,7 +7,7 @@ credit: Original summaries and diagrams; factual credits in sources.csv.
 ---
 # Admission reference cards
 
-The original thirteen dates mark constitutional ratification. Later dates mark admission.
+The original thirteen dates mark constitutional ratification. Later dates mark admission. The first thirteen rows, Delaware through Rhode Island, are the original thirteen.
 
 | State | Record date | State | Record date |
 |---|---|---|---|
