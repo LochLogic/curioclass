@@ -386,79 +386,79 @@ math-grade-2,u02-4,38,case,S8 shut lockers in a hallway,"Reserved S8 section ver
 math-grade-2,u02-4,38,case,S9 divider in a row of seats,Reserved S9 section version. Split 36 seats into two positive groups. Check that the parts sum to 36.,written,
 math-grade-2,u02-3,32,case,Day 32 two walls of stars,59 stars on one wall and 24 on another. Draw the difference of 35 for the more wording. Keep the first response.,written,
 math-grade-2,u02-3,32,case,Day 32 two pin boards,41 pins on one board and 72 on another. Draw the difference of 31 for the fewer wording. Save before feedback.,written,
-math-grade-2,u03-1,,term,longer,review of math-kindergarten u03-2 day 51 [longer]. Align the starts and point to the protruding end.,planned,no
-math-grade-2,u03-1,,term,shorter,review of math-kindergarten u03-2 day 51 [shorter]. Compare from aligned starts.,planned,no
-math-grade-2,u03-1,,term,gap,review of math-kindergarten u03-4 day 60 [gap]. The open space between pieces meant to meet.,planned,no
-math-grade-2,u03-1,,term,zero,review of math-kindergarten u02-4 day 30 [zero]. On the ruler zero spaces have been covered at the start.,planned,no
-math-grade-2,u03-1,,term,estimate,review of math-kindergarten u08-3 day 159 [estimate]. Apply a sensible first guess to an object length before checking.,planned,no
-math-grade-2,u03-1,,term,length unit,review of math-grade-1 u06-2 [length unit]. planned only. Demonstrate a chosen size along a fresh edge.,planned,no
-math-grade-2,u03-1,,term,end to end,review of math-grade-1 u06-2 [end to end]. planned only. Show how to place equal units so both adjacent faces meet.,planned,no
-math-grade-2,u03-1,,term,measure,review of math-grade-1 u06-2 [measure]. planned only. Learn how to cover the whole edge one span at a time.,planned,no
-math-grade-2,u03-1,,routine,Measure and check a started row,review of math-grade-1 u06-2 [Measure and check a started row]. planned only. Show an uncovered seam on new paper stock and fold it closed.,planned,
-math-grade-2,u03-1,,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]. One child handles or counts, one watches, then exchange roles. Both mark their own paper.",planned,
-math-grade-2,u03-1,,routine,Return and repair,review of math-kindergarten u01-1 day 2 [Return and repair]. One five-minute action at a time. Return paper feedback and use a new practice case.,planned,
-math-grade-2,u03-1,,case,Day 3 Mika paper seals,review of math-grade-2 u01-1 [Day 3 Mika paper seals]. planned only. Reuse the character in a fresh gate picture.,planned,
-math-grade-2,u03-1,,routine,Keep first paper marks and date actual hearings,"review of math-grade-2 u01-1 [Keep first paper marks and date actual hearings]. planned only. Model filing a separate original, assisted attempt and revision with actual dates.",planned,
-math-grade-2,u03-1,,term,mental strategy,review of math-grade-2 u01-1 [mental strategy]. planned only. Re-establish choice of a taught fact method in the warm-up.,planned,no
-math-grade-2,u03-1,,term,strategy,review of math-grade-2 u02-1 [strategy]. planned only. Demonstrate one written calculation route during warm-up.,planned,no
-math-grade-2,u03-1,,term,unit,Day 39. The piece size used all along the edge.,planned,yes
-math-grade-2,u03-1,,term,centimeter,Day 40. Name the span of one checked small cube. Use the cm label.,planned,yes
-math-grade-2,u03-1,,term,ruler,Day 41. Name the tool with equal spaces for measuring.,planned,yes
-math-grade-2,u03-1,,term,meter,Day 43. Name the long metric reference and use the m label.,planned,yes
-math-grade-2,u03-1,,term,how much longer,Day 40. Cue the measured extra span after aligning starts.,planned,no
-math-grade-2,u03-1,,term,interval,Teacher wording on day 41 for the space between adjacent marks.,planned,no
-math-grade-2,u03-1,,term,benchmark,Teacher wording for a known length used to estimate.,planned,no
-math-grade-2,u03-1,,term,larger unit,Day 39. Use a larger copy on the same span and compare the count.,planned,no
-math-grade-2,u03-1,,term,fewer units,Day 39. The count falls when each piece covers more of the same span.,planned,no
-math-grade-2,u03-1,,notation,cm and m length labels,"Teach cm on day 40 and m on day 43, paired with verified physical references.",planned,
-math-grade-2,u03-1,,model,Touching equal pieces to ruler spaces,Days 39 to 41. Go from equal paper pieces to centimeter units to a strip with joints and zero labeled.,planned,
-math-grade-2,u03-1,,model,Common-start length comparison,Day 40. Align starts and bracket the extra part with a named unit.,planned,
-math-grade-2,u03-1,,material,Verified centimeter cubes or paper tiles,Day 40. Each loose unit has one verified centimeter edge.,planned,
-math-grade-2,u03-1,,material,Verified centimeter ruler,Day 41. Build one from marked joints and check paper scale against a standard ruler.,planned,
-math-grade-2,u03-1,,material,Meter stick or checked paper meter,Day 43. Meter reference for long supported tabletop lengths.,planned,
-math-grade-2,u03-1,,routine,Benchmark estimate before measurement,"Day 42. Make and preserve a prediction using a known span before checking, and put the measured reading in its own box.",planned,
-math-grade-2,u03-1,,case,Day 39 fixed path tiled twice,Practice hook. Six short or three long units cover the same length.,planned,
-math-grade-2,u03-1,,case,"Day 39 touching, ordering and track retrieval","Keep the old track picture out of instruction. Use only the touching-row and 4, 7, 9 ordering pictures from this entry. Use the separate pennant retrieval for 34 and 21.",planned,
-math-grade-2,u03-1,,case,Day 39 two pencil sets along a desk edge,"Practice. Cover the same edge with two different uniform pencil sizes. Compare counts, then check matching strips with common centimeter units.",planned,
+math-grade-2,u03-1,39,term,longer,review of math-kindergarten u03-2 day 51 [longer]. Align the starts and point to the protruding end.; review of math-grade-1 u06-1,written,no
+math-grade-2,u03-1,39,term,shorter,review of math-kindergarten u03-2 day 51 [shorter]. Compare from aligned starts.; review of math-grade-1 u06-1,written,no
+math-grade-2,u03-1,39,term,gap,review of math-kindergarten u03-4 day 60 [gap]. The open space between pieces meant to meet.; review of math-grade-1 u06-2,written,no
+math-grade-2,u03-1,41,term,zero,review of math-kindergarten u02-4 day 30 [zero]. On the ruler zero spaces have been covered at the start.; review of math-kindergarten u02-4,written,no
+math-grade-2,u03-1,42,term,estimate,review of math-kindergarten u08-3 day 159 [estimate]. Apply a sensible first guess to an object length before checking.; review of math-kindergarten u08-3,written,no
+math-grade-2,u03-1,39,term,length unit,review of math-grade-1 u06-2 [length unit]. planned only. Demonstrate a chosen size along a fresh edge.; review of math-grade-1 u06-2,written,no
+math-grade-2,u03-1,39,term,end to end,review of math-grade-1 u06-2 [end to end]. planned only. Show how to place equal units so both adjacent faces meet.; review of math-grade-1 u06-2,written,no
+math-grade-2,u03-1,39,term,measure,review of math-grade-1 u06-2 [measure]. planned only. Learn how to cover the whole edge one span at a time.; review of math-grade-1 u06-2,written,no
+math-grade-2,u03-1,39,routine,Measure and check a started row,review of math-grade-1 u06-2 [Measure and check a started row]. planned only. Show an uncovered seam on new paper stock and fold it closed.; Demonstrated from scratch.,written,
+math-grade-2,u03-1,39,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]. One child handles or counts, one watches, then exchange roles. Both mark their own paper.; review of math-grade-2 u02-1",written,
+math-grade-2,u03-1,39,routine,Return and repair,review of math-kindergarten u01-1 day 2 [Return and repair]. One five-minute action at a time. Return paper feedback and use a new practice case.; review of math-grade-2 u01-1,written,
+math-grade-2,u03-1,39,case,Day 3 Mika paper seals,review of math-grade-2 u01-1 [Day 3 Mika paper seals]. planned only. Reuse the character in a fresh gate picture.; review of math-grade-2 u01-1,written,
+math-grade-2,u03-1,39,routine,Keep first paper marks and date actual hearings,"review of math-grade-2 u01-1 [Keep first paper marks and date actual hearings]. planned only. Model filing a separate original, assisted attempt and revision with actual dates.; review of math-grade-2 u02-4",written,
+math-grade-2,u03-1,39,term,mental strategy,review of math-grade-2 u01-1 [mental strategy]. planned only. Re-establish choice of a taught fact method in the warm-up.; review of math-grade-2 u01-1,written,no
+math-grade-2,u03-1,40,term,strategy,review of math-grade-2 u02-1 [strategy]. planned only. Demonstrate one written calculation route during warm-up.; review of math-grade-2 u02-1,written,no
+math-grade-2,u03-1,39,term,unit,Day 39. The piece size used all along the edge.,written,yes
+math-grade-2,u03-1,40,term,centimeter,Day 40. Name the span of one checked small cube. Use the cm label.,written,yes
+math-grade-2,u03-1,41,term,ruler,Day 41. Name the tool with equal spaces for measuring.,written,yes
+math-grade-2,u03-1,43,term,meter,Day 43. Name the long metric reference and use the m label.,written,yes
+math-grade-2,u03-1,40,term,how much longer,Day 40. Cue the measured extra span after aligning starts.,written,no
+math-grade-2,u03-1,41,term,interval,Teacher wording on day 41 for the space between adjacent marks.,written,no
+math-grade-2,u03-1,42,term,benchmark,Teacher wording for a known length used to estimate.,written,no
+math-grade-2,u03-1,39,term,larger unit,Day 39. Use a larger copy on the same span and compare the count.,written,no
+math-grade-2,u03-1,39,term,fewer units,Day 39. The count falls when each piece covers more of the same span.,written,no
+math-grade-2,u03-1,43,notation,cm and m length labels,"Teach cm on day 40 and m on day 43, paired with verified physical references.",written,
+math-grade-2,u03-1,41,model,Touching equal pieces to ruler spaces,Days 39 to 41. Go from equal paper pieces to centimeter units to a strip with joints and zero labeled.,written,
+math-grade-2,u03-1,39,model,Common-start length comparison,Day 40. Align starts and bracket the extra part with a named unit.,written,
+math-grade-2,u03-1,40,material,Verified centimeter cubes or paper tiles,Day 40. Each loose unit has one verified centimeter edge.,written,
+math-grade-2,u03-1,41,material,Verified centimeter ruler,Day 41. Build one from marked joints and check paper scale against a standard ruler.,written,
+math-grade-2,u03-1,43,material,Meter stick or checked paper meter,Day 43. Meter reference for long supported tabletop lengths.,written,
+math-grade-2,u03-1,42,routine,Benchmark estimate before measurement,"Day 42. Make and preserve a prediction using a known span before checking, and put the measured reading in its own box.",written,
+math-grade-2,u03-1,39,case,Day 39 fixed path tiled twice,Practice hook. Six short or three long units cover the same length.,written,
+math-grade-2,u03-1,39,case,"Day 39 touching, ordering and track retrieval","Keep the old track picture out of instruction. Use only the touching-row and 4, 7, 9 ordering pictures from this entry. Use the separate pennant retrieval for 34 and 21.",written,
+math-grade-2,u03-1,39,case,Day 39 two pencil sets along a desk edge,"Practice. Cover the same edge with two different uniform pencil sizes. Compare counts, then check matching strips with common centimeter units.",written,
 math-grade-2,u03-1,,case,Day 40 five-cube peg,Retired. Use the four-cube peg in practice. Reserve the 5 cm clasp on the pocket trace for X42.,planned,
-math-grade-2,u03-1,,case,Day 41 ruler with eighteen spaces,Practice. Mark positions 0 to 18 on the construction strip. Withdrawal of cubes ties 18 cm to intervals.,planned,
-math-grade-2,u03-1,,case,Day 42 three end-to-end eraser references,Practice. A 2 cm length imagined three times yields about 6 cm before the ruler confirms 6.,planned,
-math-grade-2,u03-1,,case,Day 43 tabletop reach and fixed metric span,Practice tool reach on a comb and long tabletop strip. One meter equals 100 cm. Reserve the short card for T.,planned,
-math-grade-2,u03-1,,case,X39 Mika gate-opening message,"Reserved. A note gives 22 narrow tiles. Mika can get only wide tiles, each twice as long. The order is 11 wide tiles. Retire the earlier 13-tile copy task.",planned,
-math-grade-2,u03-1,,case,X40 pull tab and window,"Reserved. The tab measures 27 cm beside a 20 cm window. It extends 7 cm. Retire the 16 cm window, whose 11 and 16 echoed grade 1's reserved two strips, and the earlier 15 and 14 cm version.",planned,
-math-grade-2,u03-1,,case,X41 slat with a ruler margin,Reserved. Place the 22 cm slat at zero on the movable ruler. A reading of 23 can arise from starting at 1 or counting marks.,planned,
-math-grade-2,u03-1,,case,X42 pocket-mouth trace,Reserved. Approximately five 5 cm clasp spans give about 25 cm.,planned,
-math-grade-2,u03-1,,case,X43 confined pencil tin base,"Reserved. Measure a straight groove on the base, leaving room inside the walls for the short ruler and its margins. The meter stick cannot lie flat.",planned,
-math-grade-2,u03-2,,term,tape diagram,review of math-grade-2 u02-1 [tape diagram]. planned only. Rebuild by drawing aligned lengths for a fresh comparison.,planned,no
-math-grade-2,u03-2,,term,unknown,review of math-grade-2 u02-1 [unknown]. planned only. Give the missing span its own brace and square.,planned,no
-math-grade-2,u03-2,,term,strategy,review of math-grade-2 u02-1 [strategy]. planned only. Show a route using a measured label and an excess.,planned,no
-math-grade-2,u03-2,,term,difference,review of math-grade-2 u02-1 [difference]. planned only. Use the unpaired part of two lengths after aligning their starts.,planned,no
-math-grade-2,u03-2,,model,Labeled tape diagram,review of math-grade-2 u02-1 [Labeled tape diagram]. planned only. Rebuild a length comparison and tie the labeled strips to an unknown equation.,planned,
-math-grade-2,u03-2,,routine,Cover one quantity in a labeled model,review of math-grade-1 u06-4 [Cover one quantity in a labeled model]. planned only. Demonstrate covering a rod label and using other labels before checking it.,planned,
-math-grade-2,u03-2,,case,Day 3 Mika paper seals,review of math-grade-2 u01-1 [Day 3 Mika paper seals]. planned only. Reuse Mika in a fresh pennant rod scene.,planned,
-math-grade-2,u03-2,,term,inch,Day 46. The span of a verified inch piece. Use the in label and compare checked centimeter and inch references.,planned,yes
-math-grade-2,u03-2,,term,foot,Day 47. The span of a verified foot piece. Use the ft label.,planned,yes
-math-grade-2,u03-2,,term,yard,Day 47. Name the whole length shown by a verified yardstick.,planned,yes
-math-grade-2,u03-2,,term,yardstick,The paper or rigid tool with inch and foot marks used on day 47.,planned,no
-math-grade-2,u03-2,,term,missing length,Day 44. Name the length to find and show its place on the drawing.,planned,yes
-math-grade-2,u03-2,,term,total length,Day 45. Name the full span of a joined length.,planned,yes
-math-grade-2,u03-2,,notation,in and ft length labels,Tie in to an inch on day 46 and ft to a foot on day 47.,planned,
-math-grade-2,u03-2,,model,One span in inches and feet,"Day 47. Build the foot from twelve inches. Each partner takes both readings on the five-foot border, then partners check each other.",planned,
-math-grade-2,u03-2,,model,Torn scale with two endpoint readings,Day 48. The covered intervals give length even when zero is hidden. Tie to subtraction and the missing addend.,planned,
-math-grade-2,u03-2,,material,Verified inch piece and inch ruler,Day 46. Use marked actual-size paper as the stand-in.,planned,
-math-grade-2,u03-2,,material,Flexible measuring tape,Day 46. A narrow verified paper tape follows a rim.,planned,
-math-grade-2,u03-2,,material,Verified foot strip and yardstick,Day 47. Use verified paper scales and checked foot lengths as stand-ins.,planned,
-math-grade-2,u03-2,,routine,Untimed estimate and calculation centers,"Day 45. Rotate in parallel with short paper check and feedback turns, reserving new content for later days.",planned,
-math-grade-2,u03-2,,case,Day 44 Mika pennant rods,"Practice. A 53 cm rod is 36 cm shorter, so the longer rod is 89 cm. Trace the supplied excess.",planned,
+math-grade-2,u03-1,41,case,Day 41 ruler with eighteen spaces,Practice. Mark positions 0 to 18 on the construction strip. Withdrawal of cubes ties 18 cm to intervals.,written,
+math-grade-2,u03-1,42,case,Day 42 three end-to-end eraser references,Practice. A 2 cm length imagined three times yields about 6 cm before the ruler confirms 6.,written,
+math-grade-2,u03-1,43,case,Day 43 tabletop reach and fixed metric span,Practice tool reach on a comb and long tabletop strip. One meter equals 100 cm. Reserve the short card for T.,written,
+math-grade-2,u03-1,39,case,X39 Mika gate-opening message,"Reserved. A note gives 22 narrow tiles. Mika can get only wide tiles, each twice as long. The order is 11 wide tiles. Retire the earlier 13-tile copy task.",written,
+math-grade-2,u03-1,40,case,X40 pull tab and window,"Reserved. The tab measures 27 cm beside a 20 cm window. It extends 7 cm. Retire the 16 cm window, whose 11 and 16 echoed grade 1's reserved two strips, and the earlier 15 and 14 cm version.",written,
+math-grade-2,u03-1,41,case,X41 slat with a ruler margin,Reserved. Place the 22 cm slat at zero on the movable ruler. A reading of 23 can arise from starting at 1 or counting marks.,written,
+math-grade-2,u03-1,42,case,X42 pocket-mouth trace,Reserved. Approximately five 5 cm clasp spans give about 25 cm.,written,
+math-grade-2,u03-1,43,case,X43 confined pencil tin base,"Reserved. Measure a straight groove on the base, leaving room inside the walls for the short ruler and its margins. The meter stick cannot lie flat.",written,
+math-grade-2,u03-2,44,term,tape diagram,review of math-grade-2 u02-1 [tape diagram]. planned only. Rebuild by drawing aligned lengths for a fresh comparison.; review of math-grade-2 u02-1,written,no
+math-grade-2,u03-2,44,term,unknown,review of math-grade-2 u02-1 [unknown]. planned only. Give the missing span its own brace and square.; review of math-grade-2 u02-1,written,no
+math-grade-2,u03-2,44,term,strategy,review of math-grade-2 u02-1 [strategy]. planned only. Show a route using a measured label and an excess.; review of math-grade-2 u02-1,written,no
+math-grade-2,u03-2,44,term,difference,review of math-grade-2 u02-1 [difference]. planned only. Use the unpaired part of two lengths after aligning their starts.; review of math-grade-2 u02-1,written,no
+math-grade-2,u03-2,44,model,Labeled tape diagram,review of math-grade-2 u02-1 [Labeled tape diagram]. planned only. Rebuild a length comparison and tie the labeled strips to an unknown equation.; review of math-grade-2 u02-3,written,
+math-grade-2,u03-2,44,routine,Cover one quantity in a labeled model,review of math-grade-1 u06-4 [Cover one quantity in a labeled model]. planned only. Demonstrate covering a rod label and using other labels before checking it.; review of math-grade-2 u02-3,written,
+math-grade-2,u03-2,44,case,Day 3 Mika paper seals,review of math-grade-2 u01-1 [Day 3 Mika paper seals]. planned only. Reuse Mika in a fresh pennant rod scene.; review of math-grade-2 u01-1,written,
+math-grade-2,u03-2,46,term,inch,Day 46. The span of a verified inch piece. Use the in label and compare checked centimeter and inch references.,written,yes
+math-grade-2,u03-2,47,term,foot,Day 47. The span of a verified foot piece. Use the ft label.,written,yes
+math-grade-2,u03-2,47,term,yard,Day 47. Name the whole length shown by a verified yardstick.,written,yes
+math-grade-2,u03-2,47,term,yardstick,The paper or rigid tool with inch and foot marks used on day 47.,written,no
+math-grade-2,u03-2,44,term,missing length,Day 44. Name the length to find and show its place on the drawing.,written,yes
+math-grade-2,u03-2,44,term,total length,Day 45. Name the full span of a joined length.; Teach the full span here before day 45 practice.,written,yes
+math-grade-2,u03-2,47,notation,in and ft length labels,Tie in to an inch on day 46 and ft to a foot on day 47.,written,
+math-grade-2,u03-2,47,model,One span in inches and feet,"Day 47. Build the foot from twelve inches. Each partner takes both readings on the five-foot border, then partners check each other.",written,
+math-grade-2,u03-2,48,model,Torn scale with two endpoint readings,Day 48. The covered intervals give length even when zero is hidden. Tie to subtraction and the missing addend.,written,
+math-grade-2,u03-2,46,material,Verified inch piece and inch ruler,Day 46. Use marked actual-size paper as the stand-in.,written,
+math-grade-2,u03-2,46,material,Flexible measuring tape,Day 46. A narrow verified paper tape follows a rim.,written,
+math-grade-2,u03-2,47,material,Verified foot strip and yardstick,Day 47. Use verified paper scales and checked foot lengths as stand-ins.,written,
+math-grade-2,u03-2,45,routine,Untimed estimate and calculation centers,"Day 45. Rotate in parallel with short paper check and feedback turns, reserving new content for later days.",written,
+math-grade-2,u03-2,44,case,Day 44 Mika pennant rods,"Practice. A 53 cm rod is 36 cm shorter, so the longer rod is 89 cm. Trace the supplied excess.",written,
 math-grade-2,u03-2,,case,Day 45 join 32 and 28,Retired. Reserve the 28 cm measured extension for X45. Use the 32 and 48 cm join for center practice.,planned,
-math-grade-2,u03-2,,case,Day 46 spool and bowl rim,Practice. Two checked inch spans across the spool. Teacher traces a distinct rim using a supplied flexible strip.,planned,
-math-grade-2,u03-2,,case,Day 47 flat border board,"Practice. Partners switch the inch tape and foot-marked yardstick. Each measures the same board in both units, 5 feet and 60 inches.",planned,
-math-grade-2,u03-2,,case,Day 48 torn scale from 54 to 74,Practice. Twenty covered centimeters. Rebuild end or difference on one object.,planned,
-math-grade-2,u03-2,,case,X44 fringe for an aligned blind,Reserved. From 42 cm to 73 cm takes 31 cm.,planned,
-math-grade-2,u03-2,,case,X45 measured rail extension,"Reserved. Estimate, then check the 28 cm extension. Join to 59 cm for 87 cm.",planned,
-math-grade-2,u03-2,,case,X46 flute case impression,"Reserved. Two full-size impressions, 4 and 9 inches, represent pieces joined end to end. Use the inch latch to estimate their total of about 13 inches.",planned,
-math-grade-2,u03-2,,case,X47 ramp with unlabeled tally records,Reserved. Unlabeled records show 7 tallies and 84 tallies for the same span. Smaller inch units account for the larger count.,planned,
-math-grade-2,u03-2,,case,X48 overlap past the shorter panel,Reserved. Both panels start at zero beneath a cover. Only the tips at 33 and 76 cm show. The exposed length is 43 cm.,planned,
+math-grade-2,u03-2,46,case,Day 46 spool and bowl rim,Practice. Two checked inch spans across the spool. Teacher traces a distinct rim using a supplied flexible strip.,written,
+math-grade-2,u03-2,47,case,Day 47 flat border board,"Practice. Partners switch the inch tape and foot-marked yardstick. Each measures the same board in both units, 5 feet and 60 inches.",written,
+math-grade-2,u03-2,48,case,Day 48 torn scale from 54 to 74,Practice. Twenty covered centimeters. Rebuild end or difference on one object.,written,
+math-grade-2,u03-2,44,case,X44 fringe for an aligned blind,Reserved. From 42 cm to 73 cm takes 31 cm.,written,
+math-grade-2,u03-2,45,case,X45 measured rail extension,"Reserved. Estimate, then check the 28 cm extension. Join to 59 cm for 87 cm.",written,
+math-grade-2,u03-2,46,case,X46 flute case impression,"Reserved. Two full-size impressions, 4 and 9 inches, represent pieces joined end to end. Use the inch latch to estimate their total of about 13 inches.",written,
+math-grade-2,u03-2,47,case,X47 ramp with unlabeled tally records,Reserved. Unlabeled records show 7 tallies and 84 tallies for the same span. Smaller inch units account for the larger count.,written,
+math-grade-2,u03-2,48,case,X48 overlap past the shorter panel,Reserved. Both panels start at zero beneath a cover. Only the tips at 33 and 76 cm show. The exposed length is 43 cm.,written,
 math-grade-2,u03-3,,case,Day 34 two peg actions,review of math-grade-2 u02-4 [Day 34 two peg actions]. planned only. Name the reminder and re-establish linked steps using a different scene and facts.,planned,
 math-grade-2,u03-3,,term,first,review of math-kindergarten u04-2 day 70 [first]. The event before the next action.,planned,no
 math-grade-2,u03-3,,term,then,review of math-grade-2 u02-4 [then]. planned only. Use it to tie an action to the value just found.,planned,no
@@ -521,14 +521,14 @@ math-grade-2,u03-4,,case,S11 smaller length from longer wording,"Reserved. Squar
 math-grade-2,u03-4,,case,S12 shorter length from shorter wording,Reserved. 57 less 16 is 41 cm.,planned,
 math-grade-2,u03-4,,case,S13 original join then trim,"Reserved unit-master family only. 27 and 36 make 63, then remove 19 for 44. Keep both actions and inverses away from practice.",planned,
 math-grade-2,u03-4,,case,S13 stripe arrival then trim,"Reserved section version. 41 plus 18 gives 59, then remove 27 for 32 cm.",planned,
-math-grade-2,u03-1,,model,End-to-end length iteration,review of math-grade-1 u06-2 [End-to-end length iteration]. planned only. Model covering a fresh edge with equal touching pieces before marking the joints.,planned,
-math-grade-2,u03-1,,model,Fixed comparison strip,review of math-grade-1 u06-1 [Fixed comparison strip]. planned only. Carry the same span between classroom objects to compare lengths.,planned,
-math-grade-2,u03-1,,model,One double-length unit over two singles,review of math-grade-1 u06-2 [One double-length unit over two singles]. planned only. Match long and short pieces at the same endpoints during the hook.,planned,
-math-grade-2,u03-1,,case,Day 39 aligned pennant retrieval,"Retrieve 34 and 21 units with the ends aligned. The extra 13 is a comparison, not a second tool score. Keep the cardboard tracks for D.",planned,
-math-grade-2,u03-1,,case,Day 40 four-cube peg,Practice. Four touching centimeter cubes span 4 cm. Five boundary marks surround the four spaces.,planned,
-math-grade-2,u03-2,,case,Day 45 join 32 and 48,Practice. The joined length is 80 cm. Subtraction gives 16 and leaving out the new ten gives 70.,planned,
-math-grade-2,u03-2,,case,Day 46 curved cardboard edge,Each child fits a flexible marked tape along a curved edge in partner practice. The scored route stays covered.,planned,
-math-grade-2,u03-2,,routine,Benchmark estimate before measurement,"review of math-grade-2 u03-1 [Benchmark estimate before measurement]. planned only. Demonstrate first on a new inch reference, with separate prediction and reading boxes.",planned,
+math-grade-2,u03-1,39,model,End-to-end length iteration,review of math-grade-1 u06-2 [End-to-end length iteration]. planned only. Model covering a fresh edge with equal touching pieces before marking the joints.; review of math-grade-1 u06-2,written,
+math-grade-2,u03-1,39,model,Fixed comparison strip,review of math-grade-1 u06-1 [Fixed comparison strip]. planned only. Carry the same span between classroom objects to compare lengths.; Demonstrated from scratch.,written,
+math-grade-2,u03-1,39,model,One double-length unit over two singles,review of math-grade-1 u06-2 [One double-length unit over two singles]. planned only. Match long and short pieces at the same endpoints during the hook.; review of math-grade-1 u06-2,written,
+math-grade-2,u03-1,39,case,Day 39 aligned pennant retrieval,"Retrieve 34 and 21 units with the ends aligned. The extra 13 is a comparison, not a second tool score. Keep the cardboard tracks for D.",written,
+math-grade-2,u03-1,40,case,Day 40 four-cube peg,Practice. Four touching centimeter cubes span 4 cm. Five boundary marks surround the four spaces.,written,
+math-grade-2,u03-2,45,case,Day 45 join 32 and 48,Practice. The joined length is 80 cm. Subtraction gives 16 and leaving out the new ten gives 70.,written,
+math-grade-2,u03-2,46,case,Day 46 curved cardboard edge,Each child fits a flexible marked tape along a curved edge in partner practice. The scored route stays covered.,written,
+math-grade-2,u03-2,46,routine,Benchmark estimate before measurement,"review of math-grade-2 u03-1 [Benchmark estimate before measurement]. planned only. Demonstrate first on a new inch reference, with separate prediction and reading boxes.; review of math-grade-2 u03-1",written,
 math-grade-2,u03-3,,case,Day 49 cut with hidden change,"Practice contrast for K. From 81 cm to 16 cm, the missing cut is 65 cm. Joining the two known lengths incorrectly gives 97.",planned,
 math-grade-2,u03-3,,routine,Benchmark estimate before measurement,review of math-grade-2 u03-1 [Benchmark estimate before measurement]. planned only. Demonstrate how to keep the first prediction before measuring the insert or the plot strips.,planned,
 math-grade-2,u03-4,,model,Ruler-derived whole-number line plot,"review of math-grade-2 u03-3 [Ruler-derived whole-number line plot]. planned only. Rebuild the scale with two consecutive ruler marks, then plot each reading from the same object.",planned,
@@ -768,7 +768,7 @@ math-grade-2,u05-2,,model,Layered place labels for name and sum cards,review of 
 math-grade-2,u05-2,,routine,Count by hundreds on a line,"review of math-grade-2 u05-1 [by hundreds]; planned only. Rebuild the one-hundred step, then start between whole hundreds on day 82.",planned,
 math-grade-2,u05-3,,notation,Signed change on a place-value arrow,"review of math-grade-2 u04-2 [Tail, tip and distance on an operation arrow]; planned only. On day 84 connect the starting numeral to the new numeral and read the signed change in tens or hundreds.",planned,
 math-grade-2,u05-3,,routine,Independent number labels before the name choices,On day 89 save the written labels. Hear six private readings of 904 and 1000. Cover the first work before reading the two name options to everyone.,planned,
-math-grade-2,u03-2,,term,equation,"review of math-grade-2 u02-1 [equation], planned only. Read the Equation box on exit pages from day 44 as the same word.",planned,no
+math-grade-2,u03-2,44,term,equation,"review of math-grade-2 u02-1 [equation], planned only. Read the Equation box on exit pages from day 44 as the same word.; review of math-grade-2 u02-1",written,no
 math-grade-2,u06-1,,term,triangle,review of math-kindergarten u03-1 day 45 [triangle]. Trace three straight sides of the closed figure.,planned,no
 math-grade-2,u06-1,,term,side,review of math-kindergarten u03-1 day 48 [side]. Trace the straight boundary segments.,planned,no
 math-grade-2,u06-1,,term,corner,review of math-kindergarten u03-1 day 48 [corner]. Mark where two straight sides meet.,planned,no
@@ -1320,3 +1320,34 @@ math-grade-2,u02-4,37,case,Day 37 mixed fact review,6+7 = 13 and 18-5 = 13,writt
 math-grade-2,u02-4,38,none,End-of-unit assessment for unit 2,No new teaching.,written,
 math-grade-2,u02-4,38,case,Day 38 written warm-up,57+25 = 82 and 85-32 = 53,written,
 math-grade-2,u02-4,35,case,Day 35 arithmetic checks without stories,"52 plus 5 less 8, 15 plus 8 less 5, 47 plus 4 less 6.",written,
+math-grade-2,u03-1,39,case,Day 39 unit 2 paper retries,"38 + 27, 76 - 22, four groups totaling 70, 72 - 29 and 27 + 52.",written,
+math-grade-2,u03-1,39,skill,Explain why a count needs a unit,Match two full covers of a fixed length.,written,
+math-grade-2,u03-1,39,case,Day 39 warm-up calculations,"8+8 = 16, 14-7 = 7",written,
+math-grade-2,u03-1,40,notation,cm,Centimeter label on measured spaces.,written,
+math-grade-2,u03-1,40,case,Day 40 bookmarks,"3, 7 and 13 cm. Compare the outer lengths.",written,
+math-grade-2,u03-1,40,case,Day 40 unit 2 paper retries,"74 minus 26, two actions on 35, regroup 47 plus 34, split 59.",written,
+math-grade-2,u03-1,40,skill,Compare measured lengths in centimeters,"Use touching pieces, exchange ten for an equal strip and bracket the excess.",written,
+math-grade-2,u03-1,40,case,Day 40 warm-up calculations,68-32 = 36,written,
+math-grade-2,u03-1,41,case,Day 41 two paper edges,7 and 17 cm on a handmade ruler.,written,
+math-grade-2,u03-1,41,case,Day 41 alignment recheck,"Six, eight and ten pieces. Compare 83 with 32 on paper.",written,
+math-grade-2,u03-1,41,skill,Read and compare centimeter intervals from zero,Check the endpoints and bracket only extra spaces.,written,
+math-grade-2,u03-1,41,case,Day 41 warm-up calculations,"6+7 = 13, 18-8 = 10",written,
+math-grade-2,u03-1,42,case,Day 42 pencil and brush,Estimate and check 14 and 16 cm.,written,
+math-grade-2,u03-1,42,skill,Estimate centimeters by repeating a known span,Preserve the prediction before checking from zero.,written,
+math-grade-2,u03-1,42,case,Day 42 warm-up calculations,27+34 = 61,written,
+math-grade-2,u03-1,43,skill,Choose tools for reach and fit,Estimate in meters and compare placements on open surfaces.,written,
+math-grade-2,u03-1,43,case,Day 43 warm-up calculations,"7+4 = 11, 18-9 = 9",written,
+math-grade-2,u03-2,44,case,Day 44 covered rod labels,64 less 19 gives 45. 26 plus 18 gives 44.,written,
+math-grade-2,u03-2,44,skill,Recover a missing length in a comparison,Show a known excess in a drawing and locate the unknown in an equation.,written,
+math-grade-2,u03-2,44,case,Day 44 warm-up calculations,91-27 = 64,written,
+math-grade-2,u03-2,45,case,Day 45 cut and metric trays,66 minus 17. Separate bookmark and folder edges of 18 and 15 cm.,written,
+math-grade-2,u03-2,45,case,Day 45 warm-up calculations,"6+4 = 10, 17-7 = 10",written,
+math-grade-2,u03-2,46,notation,in,Read as inch or inches after the measure.,written,
+math-grade-2,u03-2,46,case,Day 46 straight sides,Estimate and check 3 and 7 inches.,written,
+math-grade-2,u03-2,46,skill,Use a known inch and follow a curved route,Choose a tool to fit each path.,written,
+math-grade-2,u03-2,46,case,Day 46 warm-up calculations,39+32 = 71,written,
+math-grade-2,u03-2,47,skill,Compare inch and foot counts on a fixed edge,Match endpoints before comparing the two readings.,written,
+math-grade-2,u03-2,47,case,Day 47 warm-up calculations,"5+5 = 10, 17-4 = 13",written,
+math-grade-2,u03-2,48,case,Day 48 shifted paper edge,32 to 50 and 35 to 53 both span 18 cm.,written,
+math-grade-2,u03-2,48,skill,Find distance between two nonzero ruler readings,Count intervals and connect subtraction to a missing addend.,written,
+math-grade-2,u03-2,48,case,Day 48 warm-up calculations,86-27 = 59,written,

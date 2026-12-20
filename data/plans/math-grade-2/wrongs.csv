@@ -758,3 +758,36 @@ s02-W37a,12,12,12,x,One short. Trace the last count before assigning a cause.
 s02-W37b,12,12,12,x,One short. Trace the last count before assigning a cause.
 s02-W38a,72,72,72,A,Leaves the new ten out of the sum.
 s02-W38b,52,52,52,x,One short. Trace the last count before assigning a cause.
+s03-W39a,15,15,15,x,One short. Check the count before inferring a cause.
+s03-W39b,6,6,6,x,One short. Check the count before inferring a cause.
+s03-P39,More long pieces because they are bigger,,,D,The larger unit covers more each time.
+s03-P39-A,55,55,55,x,Unit 2 error A. Drops the new ten.
+s03-P39-D,98,98,98,x,Unit 2 error D. Adds the removed part instead of taking it away.
+s03-P39-G,58,58,58,x,Unit 2 error G. Leaves out the last addend.
+s03-P39-B,57,57,57,x,Unit 2 error B. Subtracts the smaller ones from the larger ones.
+s03-P39-E,25,25,25,x,Unit 2 error E. Subtracts on hearing fewer even though B is larger.
+s03-W40a,35,35,35,x,One short. Check the count before inferring a cause.
+s03-P40,5,5,5,C,Counts the five boundary lines.
+s03-P40-C,58,58,58,x,Unit 2 error C. Keeps the traded ten.
+s03-P40-F,58,58,58,x,Unit 2 error F. Stops after the first change.
+s03-P40-H,Just add.,,,x,Unit 2 error H. Gives a step without explaining equal value.
+s03-P40-I,21,21,21,x,Unit 2 error I. The parts would total 58.
+s03-W41a,12,12,12,x,One short. Check the count before inferring a cause.
+s03-W41b,9,9,9,x,One short. Check the count before inferring a cause.
+s03-P41,Two centimeters for two lines,,,C,Counts both boundary lines.
+s03-P41-gap,83,83,83,H,Labels the whole longer tape.
+s03-W42a,60,60,60,x,One short. Check the count before inferring a cause.
+s03-P42,8 cm for four boundaries,,,C,Counts the four edges as repeats.
+s03-W43a,10,10,10,x,One short. Check the count before inferring a cause.
+s03-W43b,8,8,8,x,One short. Check the count before inferring a cause.
+s03-P43,Tool names alone,,,x,Ask for a reason based on reach or handling.
+s03-W44a,63,63,63,x,One short. Check the count before inferring a cause.
+s03-W45a,9,9,9,x,One short. Check the count before inferring a cause.
+s03-W45b,9,9,9,x,One short. Check the count before inferring a cause.
+s03-W46a,70,70,70,x,One short. Check the count before inferring a cause.
+s03-P46,5 inches using centimeter spaces,,,I,The unit drawn matches centimeters.
+s03-W47a,9,9,9,x,One short. Check the count before inferring a cause.
+s03-W47b,12,12,12,x,One short. Check the count before inferring a cause.
+s03-P47,Fewer than twelve with spaces left open,,,A,Parts of the foot remain uncovered.
+s03-W48a,58,58,58,x,One short. Check the count before inferring a cause.
+s03-P48,21,21,21,C,Includes both boundary marks as units.
