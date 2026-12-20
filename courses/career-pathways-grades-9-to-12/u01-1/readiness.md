@@ -28,4 +28,6 @@ Work alone. Jo and Imani are invented for practice. Wage source • Bureau of La
 
 ## Teacher
 
+Federal wage reading, item 2. Prepared for the 2026–27 school year. Check these figures this school year.
+
 After E1 allow one minute to start, two per item and one to collect. In grade 9 use 3 and 4 for retrieval. Return during the day 2 opening.

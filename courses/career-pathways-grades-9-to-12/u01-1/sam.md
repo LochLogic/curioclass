@@ -21,6 +21,8 @@ Invented for practice.
 
 ## A national profile
 
+Prepared for the 2026–27 school year. Check these figures this school year.
+
 Computer user support specialists help people solve computer problems. The U.S. median annual wage in May 2025 was $61,860. Source • Bureau of Labor Statistics, Occupational Outlook Handbook, Computer Support Specialists.
 
 Action and aim __________________________________________

@@ -24,4 +24,6 @@ The clinic flyer is invented for practice. Use the response sheet. The first que
 
 ## Teacher
 
+Federal wage reading, item 10. Prepared for the 2026–27 school year. Check these figures this school year.
+
 Keep unseen. Give seven minutes for 10 and thirteen for 11. Collect before opening folders. Read the short keys only after collection.

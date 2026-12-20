@@ -43,6 +43,6 @@ Alternative / Alternativa • Health records / Registros de salud
 
 **Resource extraction / Extracción de recursos**
 
-Alternative / Alternativa • Solar power / Energía solar
+Alternative / Alternativa • Utilities: compare electricity use / Servicios públicos: comparar el consumo de electricidad.
 
 [ ] Use alternative / Usar alternativa • Unclaimed if skipped / Sin acreditar si se omite • g10-sub-energy-resources-resource-extraction

@@ -13,6 +13,8 @@ credit: Bureau of Labor Statistics table 1.2
 
 BLS/2025 • Bureau of Labor Statistics, table 1.2. U.S. median annual wages.
 
+Prepared for the 2026–27 school year. Check these figures this school year.
+
 Typical entry / workplace training
 
 N no formal credential • H high school/equivalent • C some college without degree • P postsecondary nondegree award • A associate's • B bachelor's
@@ -37,6 +39,8 @@ Workplaces and tasks invented for practice.
 <div style="break-before:page"></div>
 
 BLS/2025 • Bureau of Labor Statistics, table 1.2. U.S. median annual wages. Use the route key on sheet one. Examples invented for practice.
+
+Prepared for the 2026–27 school year. Check these figures this school year.
 
 | # | Occupation | USD/year | Route | Example |
 | --- | --- | --- | --- | --- |

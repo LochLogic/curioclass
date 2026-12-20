@@ -3,7 +3,7 @@ goal steps,2,2 8 9 10 11 12,closed folder,student,goals.md,yes 11
 values decision,3,3 8 9 10 11 12,closed folder,student,choice.md,yes 11
 learner timeline,4,4 8 9 10 11 12,closed folder,student,timeline.md,yes 11
 course plan,5,5 7 8 9 10 11 12,closed folder,student,school.md,yes 11
-study log,5,5 6 7 8 9 10 11 12,closed folder,student,log.md,yes 11
+study log,5,5 6 7 8 9 10 11 12,"student-held private trial record until day 8, then closed folder",student,"log.md, detachable dated trial record retained through school day 13 and returned on day 8 for rating and revision",yes 11
 study ratings,9,9 10 11 12,closed folder,student,"log.md, rating lines",yes 11
 three sorts,6,6 7 8 9 10 11 12,closed folder,student,sorts.md,yes 11
 grouping line,7,7 8 9 10 11 12,closed folder,student,grouping.md,yes 11

@@ -28,4 +28,6 @@ Budget, worker and trainee invented for practice. Use the cluster map. Wage sour
 
 ## Teacher
 
+Federal wage reading, item 2. Prepared for the 2026–27 school year. Check these figures this school year.
+
 Two minutes per item and two to collect. In grade 9 cover item 3 until day 13 after the hook. Use two minutes for orientation. Send needs to day 14.

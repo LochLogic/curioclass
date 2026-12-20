@@ -11,9 +11,11 @@ credit: ours
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 
-Try recalling the sequence before looking. Try checking against a list. Enter action and effect for each date. Leave missed trials visible. Label invented entries separately.
+## Private trial record • detach on day 5
 
-| Day | Date | Recall and effect | List and effect |
+Keep this sheet folded with you. On school days 9 to 13, even when this class does not meet, try recalling the sequence before looking and checking against a list. Date each row. Record what you did and what changed for each habit. Mark missed trials. Label invented entries separately.
+
+| School day | Date | Recall and effect | List and effect |
 | --- | --- | --- | --- |
 | 9 |   |   |   |
 | 10 |   |   |   |
@@ -22,6 +24,12 @@ Try recalling the sequence before looking. Try checking against a list. Enter ac
 | 13 |   |   |   |
 
 How each could help in a course __________________________________________
+
+On class day 8, attach this sheet to your rating page and return both in your closed folder.
+
+<div style="break-before:page"></div>
+
+## Private study log • 6 • Rating page
 
 Recall rating and dated support __________________________________________
 
