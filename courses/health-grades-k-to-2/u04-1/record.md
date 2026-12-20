@@ -11,7 +11,7 @@ credit: ours
 
 Name __________   Heard on __________   Gesture or words __________   Follow-up due __________
 
-Use shown, shown with help, not yet seen. Leave unseen work blank. Record unaided parts first. Note prompting only on a successful retry. Access support counts as independent.
+Use shown, shown with help, not yet seen. Leave unseen work blank. Record unaided parts first. Two correct tries show a step; one of two, or success on a prompted retry, is shown with help; neither is not yet seen. Note prompting separately. Access support counts as independent.
 
 | Day | Evidence | First try | Retry |
 |---|---|---|---|
@@ -30,6 +30,6 @@ Use shown, shown with help, not yet seen. Leave unseen work blank. Record unaide
 
 Day 27 follow-up __________   Day 28 travel __________   Lobby __________
 
-Class tally on one copy only. Count each child once per step.
+Class tally on one copy only. Count each child once per step, and only not yet seen steps.
 
 Helpers __________   Choice __________   Rehearse __________
