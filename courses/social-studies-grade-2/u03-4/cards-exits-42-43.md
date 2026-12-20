@@ -33,6 +33,8 @@ Hill Path case 2: walkers move their trips to the dry months. Signal change, ada
 
 Hill Path case 3: a ditch is dug beside the path and walkers also skip muddy days. Signal change, adapt or both.
 
+**Case 3 pictures (covered until its turn):** two small pictures, one labeled dig a ditch (a ditch beside the path) and one labeled skip muddy days (a walker at home on a muddy day).
+
 In Hill Path case 3, what do the walkers do to adapt?
 
-Write on the slip. Then signal one for change, two for adapt or three for both. Point to the action in case 3.
+Write on the slip. Then signal one for change, two for adapt or three for both. Point to the picture of the action in case 3 that is adapting.

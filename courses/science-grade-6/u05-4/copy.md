@@ -1,0 +1,25 @@
+---
+piece: blank
+course: science-grade-6
+unit: 5.4
+version: draft
+credit: ours
+---
+
+# Copy record
+
+Invented for practice.
+
+Round ___  Sender ___  Source ___  Align A at the left edge. Start at zero on the bottom line. Send the received smooth line and the restored pulses to the next round.
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 155" width="100%" role="img" aria-label="Seven time positions and eleven levels"><g fill="#163746" font-size="15" font-family="sans-serif"><text x="4" y="16">Smooth received</text><path d="M50 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M120 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M190 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M260 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M330 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M400 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M470 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 30h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 41h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 52h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 63h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 74h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 85h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 96h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 107h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 118h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 129h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 140h420" fill="none" stroke="#80949c" stroke-width="0.7"/><text x="18" y="36">10</text><text x="28" y="144">0</text></g></svg>
+
+
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 155" width="100%" role="img" aria-label="Seven time positions and eleven levels"><g fill="#163746" font-size="15" font-family="sans-serif"><text x="4" y="16">Raw pulses</text><path d="M50 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M120 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M190 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M260 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M330 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M400 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M470 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 30h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 41h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 52h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 63h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 74h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 85h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 96h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 107h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 118h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 129h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 140h420" fill="none" stroke="#80949c" stroke-width="0.7"/><text x="18" y="36">10</text><text x="28" y="144">0</text></g></svg>
+
+
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 155" width="100%" role="img" aria-label="Seven time positions and eleven levels"><g fill="#163746" font-size="15" font-family="sans-serif"><text x="4" y="16">Restored pulses</text><path d="M50 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M120 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M190 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M260 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M330 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M400 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M470 30v110" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 30h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 41h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 52h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 63h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 74h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 85h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 96h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 107h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 118h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 129h420" fill="none" stroke="#80949c" stroke-width="0.7"/><path d="M50 140h420" fill="none" stroke="#80949c" stroke-width="0.7"/><text x="18" y="36">10</text><text x="28" y="144">0</text></g></svg>
+
+Change during sending ___  Comparison of saved rounds 1 and 3 ___

@@ -1,0 +1,23 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 4.1
+stretch: 4
+version: draft 1
+credit: ours
+teacher_note: Read picture words separately. Allow the child to indicate order. Use blank spaces for any other marks.
+---
+
+# 7
+
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="90" viewBox="0 0 500 90" style="width:100%;max-width:6.00in;height:auto" stroke="#203948" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Picture strip"><g transform="translate(0.0 0) scale(1)"><rect x="2" y="2" width="96.0" height="86" rx="3" fill="white"/><circle cx="20" cy="31" r="7" fill="#203948"/><circle cx="40" cy="31" r="7" fill="#203948"/><circle cx="60" cy="31" r="7" fill="white"/><circle cx="80" cy="31" r="7" fill="white"/><circle cx="20" cy="55" r="7" fill="white"/><circle cx="40" cy="55" r="7" fill="white"/><circle cx="60" cy="55" r="7" fill="white"/><circle cx="80" cy="55" r="7" fill="white"/></g><g transform="translate(100.0 0) scale(1)"><rect x="2" y="2" width="96.0" height="86" rx="3" fill="white"/><g transform="translate(50 43) scale(1.4)"><rect x="-7" y="-14" width="14" height="36" rx="3" fill="#a9dad6"/><rect x="-4" y="-21" width="8" height="7" rx="3" fill="white"/><circle cx="0" cy="3" r="3" fill="white"/></g></g><g transform="translate(200.0 0) scale(1)"><rect x="2" y="2" width="96.0" height="86" rx="3" fill="white"/><g transform="translate(50 43) scale(1.4)"><circle cx="0" cy="0" r="21" fill="white"/><path d="M-14 -14L14 14" fill="none" stroke-width="4"/></g></g><g transform="translate(300.0 0) scale(1)"><rect x="2" y="2" width="96.0" height="86" rx="3" fill="white"/><g transform="translate(50 43) scale(1.4)"><rect x="-21" y="4" width="40" height="8" rx="3" fill="white"/><rect x="-21" y="4" width="11" height="8" rx="3" fill="#f6cd88"/><path d="M18 1Q10 -4 18 -9T18 -20" fill="none" stroke-width="2"/></g></g><g transform="translate(400.0 0) scale(1)"><rect x="2" y="2" width="96.0" height="86" rx="3" fill="white"/><circle cx="20" cy="31" r="7" fill="#203948"/><circle cx="40" cy="31" r="7" fill="#203948"/><circle cx="60" cy="31" r="7" fill="#203948"/><circle cx="80" cy="31" r="7" fill="#203948"/><circle cx="20" cy="55" r="7" fill="#203948"/><circle cx="40" cy="55" r="7" fill="#203948"/><circle cx="60" cy="55" r="7" fill="white"/><circle cx="80" cy="55" r="7" fill="white"/></g></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="94" viewBox="0 0 310 94" style="width:100%;max-width:5.64in;height:auto" stroke="#203948" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Picture strip"><g transform="translate(0.0 0) scale(1)"><rect x="2" y="2" width="306.0" height="90" rx="3" fill="white"/></g></svg>
+
+## 8a
+
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="90" viewBox="0 0 330 90" style="width:100%;max-width:6.00in;height:auto" stroke="#203948" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Picture strip"><g transform="translate(0.0 0) scale(1)"><rect x="2" y="2" width="161.0" height="86" rx="3" fill="white"/><g transform="translate(32 0) scale(1)"><g transform="translate(31 24) scale(0.9)"><path d="M-6 43L-8 60M6 43L8 60M-10 23L-19 41M10 23L19 41" fill="none" stroke-width="3"/><rect x="-12" y="15" width="24" height="30" rx="3" fill="#a9dad6"/><circle cx="0" cy="0" r="14" fill="white"/><circle cx="-5" cy="-2" r="1" fill="#203948"/><circle cx="5" cy="-2" r="1" fill="#203948"/><path d="M-5 6Q0 6 5 6" fill="none" stroke-width="2"/><path d="M-14 -3Q-14 -23 5 -15Q15 -13 14 -3L4 -9Z" fill="#203948" stroke-width="2"/></g><path d="M56 78L78 22M71 78L83 22" fill="none" stroke-width="2"/></g></g><g transform="translate(165.0 0) scale(1)"><rect x="2" y="2" width="161.0" height="86" rx="3" fill="white"/><g transform="translate(32 0) scale(1)"><g transform="translate(48 33) scale(1)"><rect x="-29" y="-5" width="58" height="18" rx="3" fill="#a9dad6"/><path d="M-21 -5L-10 -19H11L22 -5ZM0 -18V-5" fill="white" stroke-width="2"/><circle cx="-17" cy="13" r="6" fill="white"/><circle cx="17" cy="13" r="6" fill="white"/></g><rect x="23" y="61" width="53" height="14" rx="3" fill="#a9dad6"/></g></g></svg>
+
+## 8b
+
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="94" viewBox="0 0 310 94" style="width:100%;max-width:5.64in;height:auto" stroke="#203948" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Picture strip"><g transform="translate(0.0 0) scale(1)"><rect x="2" y="2" width="306.0" height="90" rx="3" fill="white"/></g></svg>

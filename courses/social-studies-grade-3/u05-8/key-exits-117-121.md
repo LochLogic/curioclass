@@ -20,6 +20,11 @@ Check each child’s own work after collection. Record each part separately and 
   - Wrong: It does not connect; it is just a fact. (error AH, the answer is not linked to the big question)
   - Wrong: It helps because it has words. (error AH, the answer is not linked to the big question)
 
+## Day 118
+
+- **E118** asks: Claim sheet. Revise one line of your claim below it. Mark the change and keep the first line.
+  - Answer: A revised line below the first claim, with the change marked, that keeps a detail and the maker from each of the two sources and a limit.
+
 ## Day 119
 
 - **E119** asks: Overlap Card. Did the ferry and the wharf run at the same time?

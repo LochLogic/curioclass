@@ -28,7 +28,7 @@ Check every child's mark. Point back to the source on a miss and check again. Ke
 
 - **X142** asks: Biddy Mason was once enslaved. In Los Angeles, she owned property and supported community institutions. How does this change a Gold Rush account that lists miners alone?
   - Answer: Mason owned property and supported community institutions. Community building included work beyond mining. The caption describes Mason, not every resident.
-  - Wrong: Only miners shaped Western communities. (error A, Mason supported institutions as well as owning property. Add this supported work beyond miners; no unstated identity required)
+  - Wrong: Every Western resident was a miner. (error I, Mason supported institutions as well as owning property. Add this supported work beyond miners; no unstated identity required)
 - **P142** asks: Use the West fragments and law note. Mark source labels and evidence; separate dates and limits.
   - Answer: PR-T dates Spanish garrison founding to 1776. PM-T distinguishes later Mexican authority. PICO is an Afro-Latino civic example; CH-T identifies Chinese railroad/farm/town contributions. The 1882 law restricted rights, not a measure of anyone's contribution.
   - Wrong: One source speaks for everyone. (error I, Check the actual source location, date, actor and scope; unscored practice)

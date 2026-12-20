@@ -38,8 +38,8 @@ s01-P4-1,Only the car can ever send light across the panel because passage is on
 s01-P4-2,I sorted by who asked.,,,x,Classify by what might cause a difference.
 s01-P4-3,The divider has a straight edge.,,,x,Identify a disputed outcome tied to lighting.
 s01-P5-1,The eye sends light to the object.,,,A,Arrow points toward the eye.
-s01-P5-2,Moving the sensor changes which lamp is on.,,,x,Distinguish sampled light from the lamp setting.
-s01-P5-3,Only the shade changes.,,,x,Notice both shade removal and switching sides.
+s01-P5-2,Moving the sensor changes which lamp is on.,,,I,Reset the sensor at its mark without touching the lamp.
+s01-P5-3,Only the shade changes.,,,J,Compare the shade and lit side before and after.
 s01-P6-1,Lighting cannot affect a view with the same film.,,,D,Refer to observed views without assuming the result.
 s01-P6-2,I took the second reading without sorting.,,,x,Order each triple and subtract its lowest from its highest. Include lux.
 s01-P7-1,I kept one result with no units.,,,x,Audit the number of trials and both units.
@@ -139,9 +139,8 @@ s02-M3r,A’s energy vanished.,,,B,Use only for this explicit claim.
 s02-M3r,Cold flowed into the metal.,,,A,Use only for this explicit claim.
 s02-X50,Foam makes cold.,,,I,Use only for this explicit claim.
 s02-X50,A lid stops all transfer.,,,C,Use only for this explicit claim.
-s02-P18-1,I drew only the surface.,,,x,Look inside the outline.
 s02-P18-2,Cold flows from water into the spoon.,,,A,Start at the warmer object.
-s02-P18-3,I would change width and lamp position.,,,x,Hold all but one condition fixed.
+s02-P18-3,I would change width and lamp position.,,,R,Hold lamp position fixed while comparing widths against one success criterion.
 s02-P18-4,Cold flows through the cup into the room.,,,A,Distinguish a measured change from a proposed path.
 s02-P19-1,I put minutes on the vertical axis.,,,x,Read minutes across first.
 s02-P19-2,I recorded only the final readings.,,,x,Read both columns on every row.
@@ -173,7 +172,6 @@ s02-P27-3,Energy crossing the wall requires water particles to cross it.,,,E,Dis
 s02-P28-1,Only the pool counts in the full assembly.,,,K,Trace around all included parts.
 s02-P28-2,The same blue liquid would always leave a colorless mark.,,,x,Compare the wipe to the liquid inside.
 s02-P28-3,The outside drops prove leakage.,,,G,Compare colors before interpreting small changes.
-s02-P18-0,I listed only the identical water amounts.,,,x,Compare the walls and tops.
 s02-P19-0,The extra cup produced cold.,,,I,Follow each column from its first reading.
 s02-P29-1,Outside drops prove the cup leaked.,,,G,Check what could have leaked from inside.
 s02-P29-2,The lid blocked every energy route.,,,C,Trace the water route and check the probe separately.
@@ -359,8 +357,8 @@ s04-X99,The motion must be slow throughout because all land changes slowly.,,,I,
 s04-X100,The whole plate stopped for twenty years because the edge held still.,,,J,"Record only the stated reasoning, once."
 s04-X101,Pulling apart squeezed Site 1.,,,O,"Record only the stated reasoning, once."
 s04-X101,Continents never move.,,,F,"Record only the stated reasoning, once."
-s04-X102,Z shows meeting because the line shifted sideways.,,,O,"Record only the stated reasoning, once."
-s04-X103,Station 1 rose 40 mm each year.,,,M,"Record only the stated reasoning, once."
+s04-X102,Z shows meeting because the line shifted sideways.,,,S,"On day 103 compare spacing and offset during sliding, closing and opening."
+s04-X103,Station 1 rose 40 mm each year.,,,T,Divide the whole change by the number of years. Check by multiplication.
 s04-X103,Pulling apart squeezed the land higher.,,,O,"Record only the stated reasoning, once."
 s04-X104,Nothing happened because height stayed constant.,,,J,"Record only the stated reasoning, once."
 s04-X104,Removed rock no longer exists.,,,C,"Record only the stated reasoning, once."
@@ -408,18 +406,18 @@ s04-R2,Both spacings are twelve squares.,,,x,"Record only the stated reasoning, 
 s04-R3,Three squares high with six squares between peaks.,,,x,"Record only the stated reasoning, once."
 s04-R4,Two long pulses.,,,x,"Record only the stated reasoning, once."
 s04-R5,Map ready.,,,x,"Record only the stated reasoning, once."
-s04-P92,Every bar measures one year.,,,x,Use only for the stated reasoning.
+s04-P92,Every bar measures one year.,,,R,Point to the event date and the per-year labels.
 s04-P93,Blue always formed first.,,,x,Use only for the stated reasoning.
 s04-P94,The tallest height alone shows the fastest rise.,,,K,Use only for the stated reasoning.
 s04-P95,The blank proves no earthquake can ever happen there.,,,x,Use only for the stated reasoning.
-s04-P96,32 mm is the yearly rate.,,,M,Use only for the stated reasoning.
+s04-P96,32 mm is the yearly rate.,,,T,Share the total across the year boxes and multiply back.
 s04-P97,One vent shows the entire mantle is liquid.,,,x,Use only for the stated reasoning.
 s04-P98,Each grain is 1 mm because the bar says 1 mm.,,,x,Use only for the stated reasoning.
 s04-P99,Each press always delivers the same force.,,,x,Use only for the stated reasoning.
 s04-P100,Each press stands for one year on Earth.,,,x,Use only for the stated reasoning.
 s04-P101,All three must move together because they have quakes.,,,x,Use only for the stated reasoning.
-s04-P102,Any sideways shift must raise the join.,,,O,Use only for the stated reasoning.
-s04-P103,The same meter always takes the same number of years.,,,M,Use only for the stated reasoning.
+s04-P102,Any sideways shift must raise the join.,,,V,Compare the offset above with a level profile.
+s04-P103,The same meter always takes the same number of years.,,,U,Compare travel times over equal distances at different rates.
 s04-P104,The two millimeters of rock vanish from Earth.,,,C,Use only for the stated reasoning.
 s04-P105,The band must melt to bend.,,,A,Use only for the stated reasoning.
 s04-P106,The darkest band is exactly five kilometers wide.,,,x,Use only for the stated reasoning.
@@ -432,3 +430,176 @@ s04-P112,The missing part proves that the whole stack formed at once.,,,x,Use on
 s04-P113a,Only visible grains could leave the crack.,,,H,Use only for the stated reasoning.
 s04-P113b,Strip 5 shows dust splitting in the air.,,,x,Use only for the stated reasoning.
 s04-P114,The bend tells exactly how thick the missing rock was.,,,x,Use only for the stated reasoning.
+s05-X116,The wave must stop at any wall.,,,E,Use only for this explicit claim.
+s05-X118,Connect every quake because all produce tsunamis.,,,D,Use only for this explicit claim.
+s05-X119,The bars are categories in any order.,,,H,Use only for this explicit claim.
+s05-X122,No earthquake means no tsunami.,,,I,Use only for this explicit claim.
+s05-X123b,The sensor predicted the earthquake.,,,C,Use only for this explicit claim.
+s05-X124,Any wall will stop every slide.,,,E,Use only for this explicit claim.
+s05-X125,Two rows stop all water.,,,E,Use only for this explicit claim.
+s05-X126,The extended wall stops every wave.,,,E,Use only for this explicit claim.
+s05-X128,The siren reaches all three.,,,F,Use only for this explicit claim.
+s05-X129,The siren already reaches everyone.,,,F,Use only for this explicit claim.
+s05-X130,All pulses always come back.,,,G,Use only for this explicit claim.
+s05-X131,Digital always survives.,,,G,Use only for this explicit claim.
+s05-X132,Every stored copy must match.,,,G,Use only for this explicit claim.
+s05-X133,The next event is due on schedule.,,,A,Use only for this explicit claim.
+s05-V,Digital never fails.,,,G,Use only for this explicit claim.
+s05-X134,Day staff cover everyone at night.,,,J,Use only for this explicit claim.
+s05-A2,Digital never fails.,,,G,Use only for this explicit claim.
+s05-A1a,A tsunami is due every twenty years.,,,A,Use only for this explicit claim.
+s05-A1a,Every earthquake makes a tsunami.,,,D,Use only for this explicit claim.
+s05-A1a,The bins can be shuffled.,,,H,Use only for this explicit claim.
+s05-A1b,Swelling guarantees eruption.,,,B,Use only for this explicit claim.
+s05-A1b,The buoy predicts the quake.,,,C,Use only for this explicit claim.
+s05-A1c,A wall stops every wave.,,,E,Use only for this explicit claim.
+s05-A1c,A siren reaches everyone.,,,F,Use only for this explicit claim.
+s05-A1d,The buoy predicts earthquake onset.,,,C,Use only for this explicit claim.
+s05-P135,Pulses always get through.,,,G,Use only for this explicit claim.
+s05-P116a,It must stop at the closest station.,,,x,Give feedback on the missing distinction.
+s05-P116b,A gap means the water was still.,,,x,Give feedback on the missing distinction.
+s05-P117a,Use a high point and the next low point.,,,x,Give feedback on the missing distinction.
+s05-P118a,Every boundary must have a dot in this sample.,,,x,Give feedback on the missing distinction.
+s05-P118b,The lines give the date of the next quake.,,,A,Use only for this reasoning.
+s05-P119a,Either group works because the bars are just named categories.,,,H,Use only for this reasoning.
+s05-P119b,All dots must be ringed because every earthquake makes a tsunami.,,,D,Use only for this reasoning.
+s05-P120a,"Any shaking makes a tsunami, even if no water moves.",,,D,Use only for this reasoning.
+s05-P120b,Compare the two final wet marks without checking where the water started.,,,K,Trace each rise from its own rest mark during the plan check.
+s05-P121a,The first letter must always arrive first.,,,x,Give feedback on the missing distinction.
+s05-P121b,Mix the printed and observed trials to make a larger set.,,,x,Give feedback on the missing distinction.
+s05-P122a,An empty record proves that the water stayed still.,,,x,Give feedback on the missing distinction.
+s05-P122b,Shaking is enough because all earthquakes make tsunamis.,,,D,Use only for this reasoning.
+s05-P123a,A volcano always erupts on a fixed schedule.,,,A,Use only for this reasoning.
+s05-P123b,Swelling proves the volcano will erupt.,,,B,Use only for this reasoning.
+s05-P123c,The wave sensor predicted the earthquake in advance.,,,C,Use only for this reasoning.
+s05-P124a,Water can never get over a barrier.,,,E,Use only for this reasoning.
+s05-P125a,Either barrier will always stop all water.,,,E,Use only for this reasoning.
+s05-P126a,No push can send water past a wall.,,,E,Use only for this reasoning.
+s05-P127a,The buoy told people before the earthquake began.,,,C,Use only for this reasoning.
+s05-P128a,Map ready.,,,x,Give a specific evidence cue without a letter.
+s05-P128b,B misses it because B cannot see the signs.,,,x,Give a specific evidence cue without a letter.
+s05-P129a,It leaves out whether there is a satellite.,,,x,Give a specific evidence cue without a letter.
+s05-P130a,The receiver must know the original shape without a reference.,,,x,Give a specific evidence cue without a letter.
+s05-P130b,Pulses survive any amount of noise.,,,G,Use only for this reasoning.
+s05-P131a,The pulse version always works under any interference.,,,G,Use only for this reasoning.
+s05-P133a,Past reports tell the exact date of the next disruption.,,,A,Use only for this reasoning.
+s05-P134a,There is no need to check because all barriers keep roads dry.,,,E,Use only for this reasoning.
+s06-X136,Bone works entirely alone.,,,F,Use only for the stated misconception.
+s06-X137,DBCA. Bone alone restores grip.,,,F,Use only for the stated misconception.
+s06-X138,A. Closure settles which model works.,,,I,Use only for the stated misconception.
+s06-X138,C. Standing settles which model works.,,,I,Use only for the stated misconception.
+s06-X139,The bone bends the finger by itself.,,,F,Use only for the stated misconception.
+s06-X140,1 carries signals because it attaches muscle to bone.,,,J,Use only for the stated misconception.
+s06-X141,One empty hand lens view proves there are no smaller units.,,,D,Use only for the stated misconception.
+s06-X142,The loose dots must be cells.,,,A,Use only for the stated misconception.
+s06-X143,The dark spots alone are the cells.,,,A,Use only for the stated misconception.
+s06-X144,The branches send touch straight from skin to muscle.,,,G,Use only for the stated misconception.
+s06-X145,Skin sends the choice straight to muscle.,,,G,Use only for the stated misconception.
+s06-X146,No cells appear at lower power so none exist.,,,D,Use only for the stated misconception.
+s06-X147,3 shows many cells because it has dots.,,,A,Use only for the stated misconception.
+s06-X147,1 cannot live with only one cell.,,,B,Use only for the stated misconception.
+s06-X149,B. The specks must be new cells.,,,A,Use only for the stated misconception.
+s06-X150,Detached cell parts lived independently and grew into new cells.,,,H,Use only for the stated misconception.
+s06-X151,Each organism counted must have many cells.,,,B,Use only for the stated misconception.
+s06-X152,Each inner plant cell takes in supplies independently straight from the pond.,,,F,Use only for the stated misconception.
+s06-X153,A. The wall controls passage.,,,E,Use only for the stated misconception.
+s06-X154,The skin closes without any blood supply.,,,F,Use only for the stated misconception.
+s06-X154,Skin tells muscles directly.,,,G,Use only for the stated misconception.
+s06-X157,Widening the lower path removes the step barrier.,,,K,Use only for the stated misconception.
+s06-X158,More lights will meet the request for guidance by sound.,,,K,Use only for the stated misconception.
+s06-P4,Every visible dot is a cell.,,,A,Use only for the stated misconception.
+s06-M1a,One empty view settles absence.,,,D,Use only for the stated misconception.
+s06-M2a,Specks prove cells.,,,A,Use only for the stated misconception.
+s06-M2a,Yeast must contain many cells because all life does.,,,B,Use only for the stated misconception.
+s06-M2b,Walls prove the dead leaf lives.,,,C,Use only for the stated misconception.
+s06-M3a,A smaller cell part lives independently.,,,H,Use only for the stated misconception.
+s06-M3c,One empty field proves no cells anywhere.,,,D,Use only for the stated misconception.
+s06-T1a2,One empty field proves absence.,,,D,Use only for the stated misconception.
+s06-T1b,Any speck is a cell.,,,A,Use only for the stated misconception.
+s06-T1b,Every organism needs many cells.,,,B,Use only for the stated misconception.
+s06-T1b,Walls prove the twig lives.,,,C,Use only for the stated misconception.
+s06-T1c1,An isolated cell part lives independently.,,,H,Use only for the stated misconception.
+s06-T1c4,Walls prove the twig is alive.,,,C,Use only for the stated misconception.
+s06-T1c4,One empty field proves absence.,,,D,Use only for the stated misconception.
+s06-T2,Without a wall tracer must enter.,,,E,Use only for the stated misconception.
+s06-T3,Ear tissues grow independently of blood.,,,F,Use only for the stated misconception.
+s06-T4,Skin signals directly to muscle.,,,G,Use only for the stated misconception.
+s06-P136a,The roots supply light.,,,x,Give a component cue.
+s06-P136b,Spines collect food from animals.,,,x,Give a component cue.
+s06-P136c,Light travels all the way to the brain.,,,x,Give a component cue.
+s06-P136d,Light becomes the extra matter.,,,x,Give a component cue.
+s06-P136e,Bone alone does every job.,,,F,Use only for the stated reasoning.
+s06-P137a,The bone repairs itself with no outside supply.,,,F,Use only for the stated reasoning.
+s06-P137b,All movement returns immediately because bone works alone.,,,F,Use only for the stated reasoning.
+s06-P137c,The narrower gaps show that bone does all the walking.,,,F,Use only for the stated reasoning.
+s06-P138a,The bone needs nothing from another part.,,,F,Use only for the stated reasoning.
+s06-P138b,Is the break closed at the end?,,,I,Use only for the stated reasoning.
+s06-P139a,Both cards will curl along their length.,,,x,Give a component cue.
+s06-P139b,The bones move themselves without a pull.,,,F,Use only for the stated reasoning.
+s06-P140a,The bone pulls itself.,,,F,Use only for the stated reasoning.
+s06-P140b,Pressure passes directly from skin to muscle without brain processing.,,,G,Use only for the stated reasoning.
+s06-P140c,The attachment to bone must carry the sensation.,,,J,Use only for the stated reasoning.
+s06-P141a,The tendon ends at the skin receptor to carry signals.,,,J,Use only for the stated reasoning.
+s06-P141b,1 to 60.,,,x,Give a component cue.
+s06-P141c,An empty view proves the entire stem lacks small structures.,,,D,Use only for the stated reasoning.
+s06-P142a,The first blank area proves there is nothing anywhere.,,,D,Use only for the stated reasoning.
+s06-P142b,Moving the slide proves it is living.,,,x,Give a component cue.
+s06-P142c,One unlabeled picture stands for both samples.,,,x,Give a component cue.
+s06-P143a,The mark on the mineral must be a cell.,,,A,Use only for the stated reasoning.
+s06-P143b,Every tiny mark identifies a cell.,,,A,Use only for the stated reasoning.
+s06-P143c,An organ fits inside a single cell.,,,L,Trace a cell inside a tissue inside an organ on the model.
+s06-P144a,Any empty space between distant cells shows a connection.,,,x,Give a component cue.
+s06-P144b,The network sends touch from skin straight to muscle without processing.,,,G,Use only for the stated reasoning.
+s06-P145a,Input goes directly to muscle without the brain.,,,G,Use only for the stated reasoning.
+s06-P145b,The eye sends its decision straight to the muscles.,,,G,Use only for the stated reasoning.
+s06-P145c,A receptor directly chooses what the muscle does.,,,G,Use only for the stated reasoning.
+s06-P146a,The signal bypasses the brain and goes straight to muscle.,,,G,Use only for the stated reasoning.
+s06-P146b,A field with unclear edges proves cells are absent.,,,D,Use only for the stated reasoning.
+s06-P146c,A single cell contains the whole organ.,,,x,Give a component cue.
+s06-P146d,The dried stem must be alive because it has a pattern.,,,C,Use only for the stated reasoning.
+s06-P136f,The sensor and receiver have no connection.,,,x,Give a component cue.
+s06-P139c,The strip curves along its length while the joint stays fixed.,,,x,Give a component cue.
+s06-P141d,The specimen grows when the lens changes.,,,x,Give a component cue.
+s06-P147a,A blank patch proves there are no cells anywhere.,,,D,Match only this reasoning.
+s06-P147b,A missing edge proves the whole sample is empty.,,,D,Match only this reasoning.
+s06-P149a,All the specks are cells.,,,A,Match only this reasoning.
+s06-P149b,Only the far end away from the gap matters.,,,x,Give a cue for the missing component.
+s06-P149c,The gap alone tells us exactly how well the foot works.,,,x,Give a cue for the missing component.
+s06-P150a,Any speck is a new cell.,,,A,Match only this reasoning.
+s06-P150b,The bar must get longer to fit more cells.,,,x,Give a cue for the missing component.
+s06-P150c,A detached part lives alone and becomes a new cell.,,,H,Match only this reasoning.
+s06-P151a,One empty view settles the entire sample.,,,D,Match only this reasoning.
+s06-P151b,Temperature and light both changed in the light trial.,,,x,Give a cue for the missing component.
+s06-P151c,Every spot must represent exactly one cell.,,,A,Match only this reasoning.
+s06-P152a,Every living thing must contain many cells.,,,B,Match only this reasoning.
+s06-P152b,Light becomes most of the plant material.,,,x,Give a cue for the missing component.
+s06-P152c,Bone cells work independently without any supply from other tissues.,,,F,Match only this reasoning.
+s06-P153a,The tissue gets everything independently without blood.,,,F,Match only this reasoning.
+s06-P153b,An unlabeled picture of a different cell will settle the change.,,,M,Find the same corner at the same power before inferring a change.
+s06-P153c,The wall selects what gets in.,,,E,Match only this reasoning.
+s06-P154a,The wall controls passage.,,,E,Match only this reasoning.
+s06-P154b,Each tissue worked entirely on its own.,,,F,Match only this reasoning.
+s06-P156a,Both accounts describe the features of our classroom.,,,x,Give a cue for the missing component.
+s06-P157a,The interview describes our club meeting.,,,x,Give a cue for the missing component.
+s06-P157b,I would list what is wrong with each person.,,,x,Give a cue for the missing component.
+s06-P157c,A louder call gives the same visual information as a display.,,,K,Match only this reasoning.
+s06-P158a,Speaking more loudly supplies a visible message.,,,K,Match only this reasoning.
+s06-P158b,Moving chairs into the turn meets every request.,,,K,Match only this reasoning.
+s06-P158c,I changed a color without using any evidence.,,,x,Give a cue for the missing component.
+c2-E159a,A beside B must be right because the shelf fits.,,,Q,Use only for this reasoning. Compare both fits and the deciding fossil pattern. Accept a labeled reconstruction.
+c2-E159b,New seafloor forms at the trench and moves toward the ridge.,,,R,Use only for this reasoning. Connect both age trends and descent to formation and recycling.
+c2-E159c,It must be exactly 800 million years old because it is the middle layer.,,,S,Use only for this reasoning. Accept a bracket on the scale with the distinction between order and dates.
+c2-E159d,The same process could never operate in the distant past.,,,T,Use only for this reasoning. Use the present pattern to support a possible past process.
+c2-E159e,The lower bend is due on a fixed date because floods repeat on schedule.,,,U,Use only for this reasoning. Require a comparison over the shared span and a limit on timing.
+c2-E159f,A gives sound immediately so everyone can use it.,,,V,Use only for this reasoning. Match both required channels and identify the delay risk. Accept a conditional choice of B that flags neither as fully adequate.
+c2-E159g,Digital is better because it always survives any damage.,,,W,Use only for this reasoning. Link the matched trial and copying rule to both comparisons. One tracked height across both methods and stages suffices.
+c2-E159h,Digital will restore a missing pulse even without a readable signal.,,,W,Use only for this reasoning. Link a missing or unreadable high to possible information loss.
+c2-E159i,R is many-celled because every repeated shape is a cell.,,,X,Use only for this reasoning. Use organization for both organisms and formation history for R.
+c2-E159j,An isolated part of P is a smaller independent living unit.,,,Y,Use only for this reasoning. Contrast life functions of P with the isolated parts.
+c2-E159k,The microscope makes P itself grow to the length of the bar.,,,Z,Use only for this reasoning. Relate the two physical sizes to newly visible detail. Accept three hundredths or a qualitative comparison.
+c2-P160a,Draw both arrows out of the trench.,,,R,Use only for this reasoning. Look for outward movement from the center and descent at the right edge.
+c2-P160b,The cracks are exactly halfway in time between the deposits.,,,S,Use only for this reasoning. Locate drying between the deposits without assigning a year.
+c2-P160c,The speck lives on its own because it is inside a cell.,,,Y,Use only for this reasoning. Label the whole cell with an independent life function.
+c2-P160d,Bright lights outside reach the crews under the roof too.,,,V,Use only for this reasoning. Connect the comparison to a limited forecast and the blind spot to a change. Accept other accessible channels.
+c2-P160e,All stored pulses are readable because the delivery was digital.,,,W,Use only for this reasoning. Distinguish receipt from retrieval and cite the missing slot.
+c2-X160,The nest came first because the top deposit is oldest.,,,K,Use only for this reasoning. Accept a labeled sequence linking both sites through the shared ash. No exact ages needed.

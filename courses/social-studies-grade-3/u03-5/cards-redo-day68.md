@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fresh redo cards, day 68
 
-Invented for practice. Print "invented for practice" on every card. Use the student page as the only copy. Each child answers the one letter on their note, alone. Collect all responses together. Not scored on the record sheet.
+Invented for practice. Print "invented for practice" on every card. A cutting master: cut one card for each child, the letter on their note. Each child answers that card alone, on the student page. Collect all responses together. Not scored on the record sheet.
 
 **a. Sketch Card.** A child has $9. A harmonica costs $9. A sketchbook costs $9. Sketch Card, invented. The child buys the harmonica. What is given up?
 
