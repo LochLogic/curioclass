@@ -20,4 +20,4 @@ Inspect edges, stability and slow block travel beforehand. Keep electronics away
 
 The printed middle rises are 4, 6 and 9 mm. The middle reaches are 8, 12 and 18 mm. Compare rows one and two or two and three. Six eruption gaps give no exact next date. Swelling also occurred without eruption. The printed wave warning preceded arrival by 24 minutes.
 
-Say “Invented for practice” for each constructed record. Check every paper privately. Allow a pass in public talk. Hear up to six volunteers in five minutes. Offer enlarged or tactile diagrams, read-aloud text and a scribe with the same evidence requirements.
+Say “Invented for practice” for each constructed record. Check every paper privately. Allow a pass in public talk. Hear up to four volunteers in three minutes. Offer enlarged or tactile diagrams, read-aloud text and a scribe with the same evidence requirements.
