@@ -1526,3 +1526,29 @@ sC-147S,One half and two fourths.,,,Z,Only counts three pieces.
 sC-147O,"No, with the spare overlooked.",,,x,Misses one kite.
 sC-147R,4 + 3 = 7,4+3,7,N,Adds row count and row size.
 sC-147X,Leaves just one mark at 9.,,,I,Does not count the repeated length.
+s09-P148-mix-1,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P150-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P150-mix-2,10,9+1,10,N,Reads minus as plus. Match the sign to removal.
+s09-P151-mix-1,52,44+18-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P151-mix-2,56,(7-2)*10+(8-2),56,G,Reverses the ones. Open a ten before removing ones.
+s09-P152-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P152-mix-2,11,10+1,11,N,Reads minus as plus. Match the sign to removal.
+s09-P153-mix-1,54,35+29-10,54,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P153-mix-2,45,(8-4)*10+(7-2),45,G,Reverses the ones. Open a ten before removing ones.
+s09-P154-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P154-mix-2,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P155-mix-1,52,37+25-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P155-mix-2,51,(7-2)*10+(8-7),51,G,Reverses the ones. Open a ten before removing ones.
+s09-P156-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P156-mix-2,10,9+1,10,N,Reads minus as plus. Match the sign to removal.
+s09-P157-mix-1,62,27+45-10,62,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P157-mix-2,56,(7-2)*10+(8-2),56,G,Reverses the ones. Open a ten before removing ones.
+s09-P158-banner,46,63-17,46,A,Stops at the original lower count. Mark the new lower amount after the addition.
+s09-P158-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P158-mix-2,11,10+1,11,N,Reads minus as plus. Match the sign to removal.
+s09-P159-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P159-mix-2,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P159-mix-3,53,28+35-10,53,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P159-mix-4,45,(8-4)*10+(7-2),45,G,Reverses the ones. Open a ten before removing ones.
+s09-P160-mix-1,52,44+18-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P160-mix-2,51,(7-2)*10+(8-7),51,G,Reverses the ones. Open a ten before removing ones.

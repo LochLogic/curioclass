@@ -1804,3 +1804,29 @@ sC-147S,C,,147,practice,5,2.G.A.3,partition-equal-shares,Exit box,teacher,Divide
 sC-147O,C,,147,practice,6,2.OA.C.3,parity,Exit box,teacher,Show with pairs whether the kite count is odd.,Yes. Six pairs and one spare make thirteen.,,,,,"Accept a marked count by twos ending at twelve with the thirteenth distinct, or six clear disjoint pairs and one spare. Check the label.","Yes. Six pairs and one spare make thirteen.|No, with the spare overlooked.",,,m2-odd-even
 sC-147R,C,,147,practice,7,2.OA.C.4,array-equal-addends,Exit box,teacher,Write a row equation counting only uncrossed dots.,"3 + 3 + 3 + 3 = 12, in either order.",3+3+3+3,12,,,Require four equal row addends with a total. Keep valid column reasoning as separate evidence.,"3 + 3 + 3 + 3 = 12, in either order.|4 + 3 = 7",,,m2-arrays-equal-addends
 sC-147X,C,,147,exit,1,2.MD.D.9,generate-plot,,teacher,Where does the missing mark belong?,"Add one mark above 9 cm, stacking it over the existing one.",,,paper,,Match the four tags to the three plotted marks. Accept a second clear mark in the 9 column without moving any others.,"Add one mark above 9 cm, stacking it over the existing one.|Leaves just one mark at 9.",,,m2-line-plots
+s09-P148-mix-1,9,9.1,148,practice,11,2.OA.B.2,mental-subtract,,key,Find 8 − 2.,6,8-2,6,,,,,,,m2-fluency-within-20
+s09-P150-mix-1,9,9.1,150,practice,11,2.OA.B.2,mental-add,,key,Find 6 + 7.,13,6+7,13,,,,,,,m2-fluency-within-20
+s09-P150-mix-2,9,9.1,150,practice,12,2.OA.B.2,mental-subtract,,key,What is 9 − 1?,8,9-1,8,,,,,,,m2-fluency-within-20
+s09-P151-mix-1,9,9.1,151,practice,11,2.NBT.B.5,add-within-100,,key,Find 44 + 18.,62,44+18,62,,,,,,,m2-fluency-within-100
+s09-P151-mix-2,9,9.1,151,practice,12,2.NBT.B.5,subtract-within-100,,key,Find 72 − 28.,44,72-28,44,,,,,,,m2-fluency-within-100
+s09-P152-mix-1,9,9.2,152,practice,11,2.OA.B.2,mental-add,,key,Find 7 + 6.,13,7+6,13,,,,,,,m2-fluency-within-20
+s09-P152-mix-2,9,9.2,152,practice,12,2.OA.B.2,mental-subtract,,key,Find 10 − 1.,9,10-1,9,,,,,,,m2-fluency-within-20
+s09-P153-mix-1,9,9.2,153,practice,11,2.NBT.B.5,add-within-100,,key,Find 35 + 29.,64,35+29,64,,,,,,,m2-fluency-within-100
+s09-P153-mix-2,9,9.2,153,practice,12,2.NBT.B.5,subtract-within-100,,key,Find 82 − 47.,35,82-47,35,,,,,,,m2-fluency-within-100
+s09-P154-mix-1,9,9.2,154,practice,11,2.OA.B.2,mental-add,,key,What is 6 + 7?,13,6+7,13,,,,,,,m2-fluency-within-20
+s09-P154-mix-2,9,9.2,154,practice,12,2.OA.B.2,mental-subtract,,key,What is 8 − 2?,6,8-2,6,,,,,,,m2-fluency-within-20
+s09-P155-mix-1,9,9.2,155,practice,11,2.NBT.B.5,add-within-100,,key,Find 37 + 25.,62,37+25,62,,,,,,,m2-fluency-within-100
+s09-P155-mix-2,9,9.2,155,practice,12,2.NBT.B.5,subtract-within-100,,key,Find 77 − 28.,49,77-28,49,,,,,,,m2-fluency-within-100
+s09-P156-mix-1,9,9.3,156,practice,11,2.OA.B.2,mental-add,,key,What is 7 + 6?,13,7+6,13,,,,,,,m2-fluency-within-20
+s09-P156-mix-2,9,9.3,156,practice,12,2.OA.B.2,mental-subtract,,key,9 − 1 = □,8,9-1,8,,,,,,,m2-fluency-within-20
+s09-P157-mix-1,9,9.3,157,practice,11,2.NBT.B.5,add-within-100,,key,Find 27 + 45.,72,27+45,72,,,,,,,m2-fluency-within-100
+s09-P157-mix-2,9,9.3,157,practice,12,2.NBT.B.5,subtract-within-100,,key,72 − 28 = □,44,72-28,44,,,,,,,m2-fluency-within-100
+s09-P158-banner,9,9.3,158,practice,3,2.OA.A.1,two-step-story,,key,"Instead, Jo adds 6 lower beads. How many now?",52 beads.,63-17+6,52,,,Use the original lower count on the banner tape. Change only the last action.,,,,m2-two-step-problems
+s09-P158-mix-1,9,9.3,158,practice,11,2.OA.B.2,mental-add,,key,□ = 6 + 7,13,6+7,13,,,,,,,m2-fluency-within-20
+s09-P158-mix-2,9,9.3,158,practice,12,2.OA.B.2,mental-subtract,,key,□ = 10 − 1,9,10-1,9,,,,,,,m2-fluency-within-20
+s09-P159-mix-1,9,9.3,159,practice,11,2.OA.B.2,mental-add,,key,7 + 6 = □,13,7+6,13,,,,,,,m2-fluency-within-20
+s09-P159-mix-2,9,9.3,159,practice,12,2.OA.B.2,mental-subtract,,key,8 − 2 = □,6,8-2,6,,,,,,,m2-fluency-within-20
+s09-P159-mix-3,9,9.3,159,practice,13,2.NBT.B.5,add-within-100,,key,Find 28 + 35.,63,28+35,63,,,,,,,m2-fluency-within-100
+s09-P159-mix-4,9,9.3,159,practice,14,2.NBT.B.5,subtract-within-100,,key,82 − 47 = □,35,82-47,35,,,,,,,m2-fluency-within-100
+s09-P160-mix-1,9,9.3,160,practice,11,2.NBT.B.5,add-within-100,,key,44 + 18 = □,62,44+18,62,,,,,,,m2-fluency-within-100
+s09-P160-mix-2,9,9.3,160,practice,12,2.NBT.B.5,subtract-within-100,,key,77 − 28 = □,49,77-28,49,,,,,,,m2-fluency-within-100
