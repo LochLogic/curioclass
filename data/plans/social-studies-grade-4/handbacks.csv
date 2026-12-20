@@ -105,7 +105,7 @@ from_day,to_day,what,where,minutes,error,note
 35,36,s02-P35-R,warm-up,0,,Return within existing feedback; no extra adult queue.
 36,38,s02-P36-R s02-P36-D1 s02-P36-D2 s02-P36-D3,Feedback,0,,Return within existing feedback; no extra adult queue.
 39,41,C1-E39-1 C1-E39-2 C1-E39-3 C1-E39-4 C1-E39-5 C1-E39-6,Feedback,2,,"Return privately; one component priority. Response groups holds map teaching, not Feedback."
-40,41,C1-E40-1 C1-E40-2 C1-E40-3,Feedback,3,,"Return privately; combine with map evidence to assign one priority, not two groups."
+40,41,C1-E40-1 C1-E40-2 C1-E40-3,Feedback,0,,"Return privately; combine with map evidence to assign one priority, not two groups. Return with day 39's papers in the same two minutes."
 42,43,s03-X42 s03-X42b and practice sheets; practice IDs: s03-P42a s03-P42b s03-P42c s03-P42d s03-P42e s03-P42f,Warm-up,5,,Return every paper privately. Everyone marks one retrieval task. Address one shared error if needed.
 42,43,s03-X42 s03-X42b and practice sheets; practice IDs: s03-P42a s03-P42b s03-P42c s03-P42d s03-P42e s03-P42f,On your own,5,,First five minutes only. Meet the priority group from the last exit for a fresh check of the same skill. Others work alone.
 43,44,s03-X43a s03-X43b and practice sheets; practice IDs: s03-P43-1 s03-P43-2 s03-P43-3 s03-P43-4 s03-P43-5 s03-P43-6 s03-P43-RN s03-P43-RT s03-P43-Q s03-P43-RG,Warm-up,5,,Return every paper privately. Everyone marks one retrieval task. Address one shared error if needed.
@@ -247,7 +247,7 @@ from_day,to_day,what,where,minutes,error,note
 99,100,question-board paper from every child,Warm-up,0,,Return written feedback within the shared slot. Pairs compared evidence simultaneously. No public response required.
 100,101,question-board paper from every child,Warm-up,0,,Return written feedback within the shared slot. Pairs compared evidence simultaneously. No public response required.
 104,106,C2-E104-1 C2-E104-2 C2-E104-3 C2-E104-4 C2-E104-5,Feedback,2,,One private priority across both days; teaching in Groups.
-105,106,C2-E105-1 C2-E105-2 C2-E105-3 C2-E105-4 C2-E105-5,Feedback,3,,Combine with 104; assign one component.
+105,106,C2-E105-1 C2-E105-2 C2-E105-3 C2-E105-4 C2-E105-5,Feedback,0,,Combine with 104; assign one component. Return with day 104's papers in the same two minutes.
 107,108,s06-X107a s06-X107b s06-P107-1 s06-P107-2 s06-R107a s06-R107b s06-P107-3,Warm-up,5,,"Return paper to every child, including all not heard in public. One priority per child; alternative misses share this allocation.  Includes consent retrieval and question revision; one priority only."
 108,109,s06-X108a s06-X108b s06-P108-1 s06-P108-2 s06-R108-consent s06-R108-evidence,Warm-up,5,,"Return paper to every child, including all not heard in public. One priority per child; alternative misses share this allocation. "
 109,110,s06-X109a s06-X109b s06-P109-1 s06-P109-2 s06-R109-key s06-R109-boundary,Warm-up,5,,"Return paper to every child, including all not heard in public. One priority per child; alternative misses share this allocation. "

@@ -13,7 +13,7 @@ Days 52 to 55, forty minutes daily. Congress adopted the Articles in 1777; final
 
 ## Organization
 
-Every day: repair ten, teaching ten, separate notes twelve, exit eight. Day 54 protects two minutes for R54, four for priority review, four for fresh work. The five-card exit is held; the debt response is a covered Exit box. Practice uses isolated trends and calculations, never the held sequential family case.
+Every day: warm-up five, teach five, together five, on your own twelve (with a small group), partners five, exit eight. Day 54's warm-up protects two minutes for R54, then one finance priority. The five-card exit is held; the debt response is a covered Exit box. Practice uses isolated trends and calculations, never the held sequential family case.
 
 Teaching selections and recording labels are in this folder. Print only today's teaching block.
 The teacher-only answer key is in u04-1/teacher-key.md. Held exits stay covered until their part.
@@ -23,8 +23,8 @@ Every child submits individual paper. Do not display held answers during teachin
 ## Common errors and response
 
 Register letters for this section: F, G, H, O, P, Q, T, Z. Use errors.csv and teacher-key.md for the specific evidence.
-One priority per child fits the repair block; written cues preserve other needs.
-Return papers on the named handback day. A five-minute model and five-minute fresh response share the ten-minute block.
+One class priority fits the warm-up; a second goes to the small group; written cues preserve other needs.
+Return papers on the named handback day. A repair never exceeds five minutes in a warm-up.
 Day 59 uses four five-minute meetings maximum; the independent five-minute retry stays protected.
 
 ## Continuity and access
