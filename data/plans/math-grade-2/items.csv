@@ -1176,3 +1176,56 @@ s04-P64-mark,4,4.2,64,practice,10,2.MD.B.6,sum-jumps,Practice,key,Mark the amoun
 s04-P64-start,4,4.2,64,practice,11,2.MD.B.6,sum-jumps,Practice,key,64 + 17,From 64 right to 81.,64+17,81,,,,,,,m2-number-line
 s04-P64-direction,4,4.2,64,practice,12,2.MD.B.6,sum-jumps,Practice,key,Trace the increase.,From 35 right to 58.,35+23,58,,,,,,,m2-number-line
 s04-P64-plus,4,4.2,64,practice,13,2.MD.B.6,sum-jumps,Practice,key,55 + 26,From 55 right to 81.,55+26,81,,,,,,,m2-number-line
+s04-W68a,4,4.3,68,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 41 + 12.,53,41+12,53,,,,,,,m2-fluency-within-100
+s04-W68b,4,4.3,68,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 65 − 20.,45,65-20,45,,,,,,,m2-fluency-within-100
+s04-P68-ten,4,4.3,68,practice,1,2.MD.B.6,sum-jumps,Return,key,Mark the landing one ten beyond 43.,53,43+10,53,,,,,,,m2-number-line
+s04-P68-count,4,4.3,68,practice,2,2.MD.B.6,sum-jumps,Return,key,Mark four spaces right of 41.,45,41+4,45,,,,,,,m2-number-line
+s04-P68-label,4,4.3,68,practice,1,2.MD.B.6,sum-jumps,Compare,key,Mark the distance on both pictures.,Both show 10 spaces.,81-71,10,,,,,,,m2-number-line
+s04-P68-two,4,4.3,68,practice,1,2.MD.B.6,sum-jumps,Two routes,key,Mark where twelve single steps end from 71.,83,71+12,83,,,,,,,m2-number-line
+s04-P68-route,4,4.3,68,practice,1,2.MD.B.6,sum-jumps,Practice,key,Show a route from 71 going 25 spaces through a ten.,"Reach 96, for example by going 9 then 16. Accept any rightward partition through a ten totaling 25.",71+25,96,,,,,,,m2-number-line
+s04-P68-check,4,4.3,68,practice,2,2.MD.B.6,sum-jumps,Practice,key,How far did you travel altogether?,25 spaces.,96-71,25,,,,,,,m2-number-line
+s04-P68-why,4,4.3,68,practice,3,2.MD.B.6,sum-jumps,Practice,teacher,Why did you choose that ten?,I went 9 to 80. Adding 16 there was easier than tracking 25 little steps.,80-71|25-9,9|16,spoken,,Listen for a useful stop that simplifies the remaining addition compared with counting ones. Accept other valid choices.,I went 9 to 80. Adding 16 there was easier than tracking 25 little steps.|One step adds a ten.,,,m2-number-line
+s04-W69a,4,4.3,69,practice,1,2.OA.B.2,mental-add,Warm-up,key,Find 6 + 7.,13,6+7,13,,,,,,,m2-fluency-within-20
+s04-W69b,4,4.3,69,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Find 19 − 10.,9,19-10,9,,,,,,,m2-fluency-within-20
+s04-P69-tail,4,4.3,69,practice,1,2.MD.B.6,sum-jumps,Practice,key,Which number belongs at the covered tail?,24,38-14,24,,,,,,,m2-number-line
+s04-P69-arc,4,4.3,69,practice,2,2.MD.B.6,sum-jumps,Practice,key,Which number belongs over the covered jump?,14,38-24,14,,,,,,,m2-number-line
+s04-P69-tip,4,4.3,69,practice,3,2.MD.B.6,sum-jumps,Practice,key,Which number belongs at the covered tip?,38,24+14,38,,,,,,,m2-number-line
+s04-P69-count,4,4.3,69,practice,1,2.MD.B.6,points-from-zero,Return,key,Mark four spaces past 52.,56,52+4,56,,,,,,,m2-number-line
+s04-P69-begin,4,4.3,69,practice,2,2.MD.B.6,sum-jumps,Return,key,Mark the start of the move ending at 72.,62 for the pictured ten.,72-10,62,,,,,,,m2-number-line
+s04-P69-hide,4,4.3,69,practice,4,2.MD.B.6,sum-jumps,Practice,key,Restore the first covered point.,22,28-6,22,,,,,,,m2-number-line
+s04-P69-jump,4,4.3,69,practice,5,2.MD.B.6,difference-jumps,Practice,key,Restore the covered distance on the return trip.,6,28-22,6,,,,,,,m2-number-line
+s04-P69-end,4,4.3,69,practice,6,2.MD.B.6,sum-jumps,Practice,key,Restore the last covered point.,34,24+10,34,,,,,,,m2-number-line
+s04-P69-story,4,4.3,69,practice,7,2.OA.A.1,add-to,Practice,teacher,What classroom story fits your last move?,I put out 24 tiles and added 10 more. I had 34.,24+10,34,spoken,,"Listen for one actor, a start of 24 and an increase of ten to 34. Accept any fitting setting.",I put out 24 tiles and added 10 more. I had 34.|I started with nothing and put out ten.,,,m2-one-step-problems
+s04-P69-repair,4,4.3,69,practice,3,2.OA.A.1,add-to,Return,key,Find what the square stands for.,28 cards.,77-49,28,,,,,,,m2-one-step-problems
+s04-P69-fresh,4,4.3,69,practice,4,2.OA.A.1,add-to,Return,key,How many more cards does Mika need?,24 cards.,62-38,24,,,,,,,m2-one-step-problems
+s04-W70a,4,4.3,70,practice,1,2.NBT.B.5,add-within-100,Written strategies,key,Find 51 + 20.,71,51+20,71,,,,,,,m2-fluency-within-100
+s04-W70b,4,4.3,70,practice,2,2.NBT.B.5,subtract-within-100,Written strategies,key,Find 59 − 9.,50,59-9,50,,,,,,,m2-fluency-within-100
+s04-P70-cover,4,4.3,70,practice,1,2.MD.B.6,sum-jumps,Return,key,Restore the jump under the flap.,12 spaces.,53-41,12,,,,,,,m2-number-line
+s04-P70-count,4,4.3,70,practice,2,2.MD.B.6,points-from-zero,Return,key,Dot the spaces from 53 to 59.,6 spaces.,59-53,6,,,,,,,m2-number-line
+s04-P70-brush,4,4.3,70,practice,1,2.OA.A.1,two-step,Match the story,key,Label the two brush moves in order.,"2 put away, then 5 put away. The moves reach 78 and 73.",80-2|80-2-5,78|73,,,,,,,m2-two-step-problems
+s04-P70-bracket,4,4.3,70,practice,1,2.MD.B.6,difference-jumps,Match the gap,key,Bracket the extra length on both pictures.,77 cm from 7 to 84.,84-7,77,,,,,,,m2-number-line
+s04-P70-sort,4,4.3,70,practice,1,2.OA.A.1,add-to,Practice,key,Which cards go with the drums?,"Q, T and U match B. The increase of 7 takes 35 to 42.",35+7,42,,,,,,,m2-one-step-problems
+s04-P70-talk,4,4.3,70,practice,2,2.OA.A.1,add-to,Practice,teacher,What does this jump count?,It counts the 7 more drums Mika sets out.,42-35,7,spoken,,Point to card T. Listen for seven additional drums tied to the rightward change.,It counts the 7 more drums Mika sets out.|It counts all 42 drums.,,,m2-one-step-problems
+s04-W71a,4,4.3,71,practice,1,2.OA.B.2,mental-add,Warm-up,key,Find 5 + 6.,11,5+6,11,,,,,,,m2-fluency-within-20
+s04-W71b,4,4.3,71,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Find 17 − 7.,10,17-7,10,,,,,,,m2-fluency-within-20
+s04-P71-span,4,4.3,71,practice,1,2.MD.B.6,points-from-zero,Rehearse with the line,key,Trace from zero to one past sixty.,61 spaces from zero.,60+1,61,,,,,,,m2-number-line
+s04-P71-add,4,4.3,71,practice,1,2.NBT.B.5,add-within-100,Related calculations,key,Find the sum on the first slip.,86,61+25,86,,,,,,,m2-fluency-within-100
+s04-P71-sub,4,4.3,71,practice,2,2.NBT.B.5,subtract-within-100,Related calculations,key,Find the difference on the second slip.,61,86-25,61,,,,,,,m2-fluency-within-100
+s04-P71-gap,4,4.3,71,practice,1,2.MD.B.6,difference-jumps,Return,key,Bracket the distance between 64 and 74.,10 spaces.,74-64,10,,,,,,,m2-number-line
+s04-P71-cover,4,4.3,71,practice,2,2.MD.B.6,sum-jumps,Return,key,Restore the distance hidden above the arrow.,10 spaces.,33-23,10,,,,,,,m2-number-line
+s04-P71-back,4,4.3,71,practice,1,2.NBT.B.5,subtract-within-100,Practice,key,Subtract 10 from 78.,68,78-10,68,,,,,,,m2-fluency-within-100
+s04-P71-route,4,4.3,71,practice,2,2.MD.B.6,difference-jumps,Practice,key,Trace the move back from 78 to 68.,Left 10 spaces.,78-68,10,,,,,,,m2-number-line
+s04-P71-up,4,4.3,71,practice,3,2.NBT.B.5,add-within-100,Practice,key,Add 20 to 45.,65,45+20,65,,,,,,,m2-fluency-within-100
+s04-P71-across,4,4.3,71,practice,4,2.MD.B.6,sum-jumps,Practice,key,Mark the tens on the route from 45.,Two spans of 10 reach 55 and 65.,45+10|45+20,55|65,,,,,,,m2-number-line
+s04-P71-why,4,4.3,71,practice,5,2.MD.B.6,sum-jumps,Practice,teacher,Why do the ones match on these jumps?,"Each jump covers 10 spaces, so the five extra ones stay.",65-55,10,spoken,,Listen for equal tens leaving the loose ones unchanged.,"Each jump covers 10 spaces, so the five extra ones stay.|Each ten adds a single one.",,,m2-number-line
+s04-W72a,4,4.3,72,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 43 + 10.,53,43+10,53,,,,,,,m2-fluency-within-100
+s04-W72b,4,4.3,72,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 72 − 10.,62,72-10,62,,,,,,,m2-fluency-within-100
+s04-P72-space,4,4.3,72,practice,3,2.MD.B.6,points-from-zero,Warm-up,key,Mark six spaces right of 41.,47,41+6,47,,,,,,,m2-number-line
+s04-P72-ten,4,4.3,72,practice,4,2.MD.B.6,sum-jumps,Warm-up,key,Trace one ten from 68 toward larger numbers.,78,68+10,78,,,,,,,m2-number-line
+s04-P72-mark,4,4.3,72,practice,1,2.MD.B.6,sum-jumps,Directions,key,Mark where the practice arrow begins.,41,47-6,41,,,,,,,m2-number-line
+s04-P72-pots,4,4.3,72,practice,1,2.OA.A.1,two-step,Partner testing,key,Show both moves for the pots.,59 to 63 to 81.,59+4|59+4+18,63|81,,,,,,,m2-two-step-problems
+s04-P72-test,4,4.3,72,practice,2,2.OA.A.1,two-step,Partner testing,teacher,How does the line match your tape?,The four reach 63 and the next eighteen reach 81 on both.,59+4+18,81,spoken,,"Listen for a comparison of the two changes, including a specific mismatch if the line needs correction.",The four reach 63 and the next eighteen reach 81 on both.|The first jump alone finishes the story.,,,m2-two-step-problems
+s04-W73a,4,4.3,73,practice,1,2.OA.B.2,mental-add,Facts,key,Find 3 + 9.,12,3+9,12,,,,,,,m2-fluency-within-20
+s04-W73b,4,4.3,73,practice,2,2.OA.B.2,mental-subtract,Facts,key,Find 20 − 3.,17,20-3,17,,,,,,,m2-fluency-within-20
+s04-P73-plus,4,4.3,73,practice,1,2.NBT.B.5,add-within-100,Sum if needed,key,Add ten to 43.,53,43+10,53,,,,,,,m2-fluency-within-100
+s04-P73-minus,4,4.3,73,practice,2,2.NBT.B.5,subtract-within-100,Sum if needed,key,Take two tens from 65.,45,65-20,45,,,,,,,m2-fluency-within-100
