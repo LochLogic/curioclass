@@ -7,7 +7,7 @@ face card,2,2 4,Closed folder,student,Fresh private copy after each wash.,no
 bedtime pictures,4,4,Closed folder,student,Cut apart for the list.,no
 family note,1,1,Closed folder,student,Send with dates two weeks before day 3.,no
 record sheet,1,1 2 3 4 5,Closed folder,room,Private teacher folder.,no
-drawing paper,1,1 2 3 4 5,Closed folder,student,"Scraps, pencil and covers.",no
+drawing paper,1,1 2 3 4 5 27,Closed folder,student,"Scraps, pencil and covers.",no
 curtain scene,1,1,Closed folder,student,Hold for exit 1.,no
 drum scene,2,2,Closed folder,student,Hold for exit 2.,no
 pretend sink,3,3,Closed folder,student,Hold for exit 3.,no
@@ -49,7 +49,7 @@ private face card,15,15 17,Private folder,student,Reuse section 2.1. Keep with c
 talk turn card,16,16,Private folder,room,Introduce before listening card.,no
 listening card,16,16 17 34,Pair envelope,pair,Turn over before final rehearsal.,no
 story panels,16,16,Pair envelope,pair,Circle and lunch.,no
-paper puppet,16,16 17 18,Private folder,student,Fold plain scrap. Adult alone depicts hurt.,no
+paper puppet,16,16 17 18 27,Private folder,student,Fold plain scrap. Adult alone depicts hurt.,no
 art panels,17,17,Private folder,room,Show one at a time.,no
 helps or hurts mat,17,17,Private folder,student,Reuse section 2.1.,no
 play corner,18,18,Private folder,room,Response only.,no
@@ -62,3 +62,154 @@ Inez picture,18,18,Private folder,room,Private visit only.,no
 check panels,18,18,Private folder,room,"Sam, Jo, empty lunch setting and separate Teo panels.",no
 covered response sheets,18,18,Private folder,student,Fresh student page. Collect 5 through 7 before 8.,no
 folded message feedback,14,14 15 16 17 18 28,Private folder,student,Private return after linked responses.,no
+helper record,19,19 20 21 22 23 24 27 28,Section folder,student,"Private teacher copy, folded feedback and pencil.",no
+helper scenes,19,19 20,Section folder,pair,garden.md and sort.md. Adult cuts panels.,no
+help card,19,19 20 23,Section folder,pair,"help.md. Teacher first, pairs next, model only on day 23.",no
+helper hand,19,19,Section folder,student,hand.md. Private drawing.,no
+mitten note,19,19,Section folder,student,family.md in both languages.,no
+Pat and Aya cards,20,20 21,Section folder,pair,messages.md and sandbox.md. Cover hats for repair.,no
+face check,20,20 23,Section folder,student,faces.md. Keep private.,no
+decision card,21,21 22 23,Section folder,pair,decision.md. Withdraw before picnic practice.,no
+trip strip,21,21,Section folder,student,trip.md with movable paper child.,no
+ride pictures,22,22,Section folder,pair,ride.md. Separate panels.,no
+helmet and doll,22,22,Teacher shelf,room,Borrow with straps adjusted. Use only on doll. If absent draw and schedule real turns later.,no
+doll and fair sketch paper,22,22 24,Section folder,student,Doll sketch and free drawing.,no
+pond pieces,23,23,Section folder,student,pond.md. Cut around helmet shells and leave straps as outlines on a paper frame. Cut out the center for the face.,no
+picnic sort,23,23,Section folder,student,picnic.md and air.md. Paper only.,no
+advance notice,23,23,Section folder,student,notice.md. Send day 21 instead if twice weekly. Fill local dates and contact.,no
+picture words,19,19 20 21 22 23 24,Section folder,student,words.md. Reveal individual vocabulary only when introduced.,no
+scene prompts,19,19 20 21 22 23 24,Teacher shelf,room,key-prompts.md and key-fair.md for adults. Store key-guide.md separately.,no
+fair strip,24,24,Section folder,student,fair.md for separate reveals and strip.md. Detach before facts.,no
+fair booklet,24,24,Section folder,student,"rides.md, counter.md, walk.md and home.md. Use as the drawing and marking spaces for the read-aloud student page. Cover later panels.",no
+music room,24,24,Section folder,pair,music.md. After collection only.,no
+rink flaps,28,28,Section folder,student,courses/health-grades-k-to-2/u04-1/rink.md and courses/health-grades-k-to-2/u04-1/lobby.md. Fold feedback behind. Partners each need movable parts.,no
+shelter picture,19,19,Section folder,student,shelter.md with fresh slip.,no
+lunch picture,20,20,Section folder,student,lunch.md with fresh slip. Third response on student page.,no
+gate picture,21,21,Section folder,student,gate.md with fresh slip.,no
+scooter picture,22,22,Section folder,student,scooter.md with fresh slip.,no
+slide picture,23,23,Section folder,student,slide.md with fresh slip.,no
+garden trail,25,25,Closed section folder,student,trail.md,no
+greeting scenes,25,25 26,Closed section folder,room,greetings.md,no
+pressure card,25,25 26,Closed section folder,room,pressure.md adult only,no
+help fold,25,25,Closed section folder,pair,fold.md plus teacher copy,no
+four help pictures,25,25,Closed section folder,student,moves.md cut and shuffle,no
+telling script,25,25 26,Closed section folder,pair,jo.md both days and mina.md day 25,no
+help steps faces,25,25 26,Closed section folder,student,faces.md fresh each day,no
+alternate sort,25,25 26,Closed section folder,student,alternate.md with another adult,no
+help steps roster,25,25 26,Closed section folder,room,record.md,no
+picture prompts,25,25 26,Closed section folder,room,key-prompts.md and key-guide.md adult only,no
+folded feedback flap,25,25 26,Closed section folder,student,flap.md. Print one copy per child. Keep the lower flap sealed until all checks are collected.,no
+library thought cloud,25,25,Closed section folder,student,cloud.md attach to half slip,no
+art strip,26,26,Closed section folder,student,strip.md detachable,no
+covered panels,26,26,Closed section folder,student,portraits.md bubble.md moments.md reason.md next.md in order,no
+retry pictures,26,26,Closed section folder,pair,retry.md after collection only,no
+drawing scraps,26,26,Closed section folder,student,Free drawing during tally,no
+privacy folder,25,25 26,Closed section folder,student,Cover sheets and pencil,no
+washing tiles,27,27 28,Class envelope,student,Cut spare copies of the eighth row. Use fresh shuffled sets for the trail.,no
+year-end grid,27,27 28,Private folder,room,Teacher records each component separately. Use for groups and retain initial marks.,no
+snack roster,29,29 30 31 32 39 40,Private folder,room,record.md and pencil. Date each observation privately.,no
+school snack supplies,29,29 30 31 32,Section folder or supply shelf,room,"Individual marked cups, clean running water, soap and clean towels. Observe outside class.",no
+folding cover,29,29 30 31 32,Section folder or supply shelf,student,"Scrap paper, pencil and opaque cover for private marks.",no
+wellness picture sort,29,29 30,Section folder or supply shelf,student,sort.md and jo.md. Cut headers and action tiles.,no
+wash and bedtime pictures,29,29 30 31,Section folder or supply shelf,student,steps.md. Cut apart and mix.,no
+weekly habits picture chart,29,29,Take home,student,week.md stays with the child.,no
+snack story note,29,29,Take home,student,family.md in both languages.,no
+retry symbols,29,29 30 31 32,Section folder or supply shelf,student,feedback.md. Return only selected pieces in folded slips after responses close.,no
+rolling game slip,29,29,Section folder or supply shelf,student,ball.md with generated half slip.,no
+paint tray,30,30,Section folder or supply shelf,room,"Washable paint, two suitable gloves and cleanup cloth. Teacher only. Substitute drawn prints.",no
+palm outlines,30,30,Section folder or supply shelf,student,hands.md for marking contact.,no
+choir pictures,30,30,Section folder or supply shelf,room,choir.md for the adult model.,no
+cough-and-wash card,30,30 31,Section folder or supply shelf,pair,cover.md. Teacher holds on day 30. Pairs hold then hide on day 31.,no
+gesture tiles,30,30 31,Section folder or supply shelf,student,moves.md for simultaneous shows. Hide before memory work.,no
+private face check,30,30 31,Section folder or supply shelf,student,faces.md. Keep private.,no
+wrapper slip,30,30,Section folder or supply shelf,student,bread.md with generated half slip.,no
+concert listener,31,31,Section folder or supply shelf,student,listener.md for naming and concert.md for tracing.,no
+napkin trail,31,31,Section folder or supply shelf,student,nia.md for repair.,no
+sundial slip,31,31,Section folder or supply shelf,student,wait.md with generated half slip.,no
+festival folds,32,32,Section folder or supply shelf,student,"one.md, knot.md, table.md, string.md, morning.md, stand.md, judge.md, flight.md and drink.md in order with the day page. Mask later panels.",no
+mural break,32,32,Section folder or supply shelf,room,mural.md after collection only.,no
+hurt during play talk,33,33,Private section folder,student,Send family.md in both languages.,no
+private hearing roster,33,33 34 35 36 37 38 39 40,Private section folder,room,record.md for practice names and the single hearing. Carry ratings only.,no
+private feedback slips,33,33 34 35 36 37 38 40,Private section folder,student,feedback.md. Fold and keep separate from fresh checks.,no
+folds and covers,33,33 34 35 36 37 38,Private section folder,student,"Pencils, blank paper, covers and clips. Fix all loose marks before folding.",no
+adult scripts,35,35 38 40,Private section folder,room,scripts.md. Read only the current scene.,no
+Unit 7 hand,33,33,Private section folder,student,hand.md. Enlarge. Put a mark on a finger for each adult Ari could ask.,no
+Unit 7 help,33,33 34 35 36 37,Private section folder,pair,"help.md. Fold together. Name the helper, event and why it matters. Teacher holds first, then pairs. Remove before independent checks.",no
+Unit 7 ari,33,33 34 37,Private section folder,student,"ari.md. Cut apart. Jo, Kit, a listening adult, open house, teacher, lunch, home, center, hurt, event, importance and friend. Lift one picture at the pause.",no
+Unit 7 feeling,34,34,Private section folder,pair,feeling.md. I feel ___ when ___. I need ___.,no
+Unit 7 listen,34,34,Private section folder,student,"listen.md. Attend, give space, wait and say back one detail. Cut a spare set for the pause.",no
+Unit 7 noor,34,34 35 37,Private section folder,student,"noor.md. Cam waits, Noor at music, teacher, place to sit, event and request. Reveal one at a time. Use the last two for the pause.",no
+Unit 7 faces,34,34 36,Private section folder,student,faces.md. Pick a face privately. Point to or draw a next step. Cover it.,no
+Unit 7 tess,35,35 36 37,Private section folder,student,"tess.md. Rough game, box, broken steps, game message, coach and second adult. Use scripts.md on day 35. Keep speakers apart.",no
+Unit 7 figure,35,35 36 37,Private section folder,pair,figure.md. Cut one per partner. Move on the desk only.,no
+Unit 7 paz,36,36 37,Private section folder,student,"paz.md. Bench with loose pill and vape, lighter, caregiver and school medicine adult. Reveal hazards separately. No objects.",no
+Unit 7 choices,36,36 37,Private section folder,student,"choices.md. Cut apart. Road, water station, medicine, child, grown-up and waiting. Restore after each turn. Use medicine only for the return.",no
+Unit 7 decision,36,36,Private section folder,pair,decision.md. I have a choice. Do I need a grown-up? Sort under either picture. Hide before exit.,no
+Unit 7 garden,38,38,Private section folder,room,"garden.md. After collection only. Planting, fence, delivery lane, free choice of cans, missing medicine tag or worry about losing a seedling. Select one.",no
+Unit 7 swap,38,38 40,Private section folder,room,"swap.md. Store sealed until day 40. Reading a title, unpacking, stack, drive, bookmark or torn medicine label. Separate bookmark for safe refusal.",no
+Unit 7 retry,38,38 40,Private section folder,student,retry.md. Sketch one new situation from garden or book swap for a private retry.,no
+Unit 7 kim,33,33,Private section folder,student,kim.md. Keep covered until X33. The walking group is about to start again. Kim's boot has rubbed a sore spot on one heel. A teacher and friends are close by.,no
+Unit 7 kimtiles,33,33,Private section folder,student,"kimtiles.md. Cut, mix and duplicate. Name across before mixing. friend, boot, fine, teacher, hurts, help, wait, walk on, matters now, Kim, group, blank. Supply blanks.",no
+Unit 7 uma,34,34,Private section folder,student,"uma.md. Keep covered until X34a. Every time it's Uma's turn to feed the fish, Uma worries about forgetting. The teacher is close by.",no
+Unit 7 umatiles,34,34,Private section folder,student,"umatiles.md. Cut, mix and duplicate. Name across before mixing. fish, wait, worried, feed, ask for help, teacher, forget, fine, Uma, blank, hear, turn. Supply blanks.",no
+Unit 7 reply,34,34,Private section folder,student,"reply.md. After the reply only. Cut and mix teacher, feed, Uma, bell, wait, time, fish and blank.",no
+Unit 7 lee,35,35,Private section folder,student,"lee.md. Keep covered until X35a. Someone dared Lee to slide down the rail. Lee said no. It's safe to speak here. The voice says, ‘Go on, try it!’ A teacher is nearby.",no
+Unit 7 leetiles,35,35,Private section folder,student,"leetiles.md. Cut, mix and duplicate. Name across before mixing. stay, teacher, rail, move away, fine, again, stop, hurt, friend, tell, blank, Lee. Supply blanks.",no
+Unit 7 max,36,36,Private section folder,student,max.md. Keep covered until X36. Before the class trip a friend offers Max medicine that looks like Max's.,no
+Unit 7 maxtiles,36,36,Private section folder,student,"maxtiles.md. Cut, mix and duplicate. Name across before mixing. friend, wait, Max, sick, no, bag, medicine, school medicine adult, go, ask, fine, blank. Supply blanks.",no
+Unit 7 val,37,37,Private section folder,student,"val.md. Keep covered until X37. The place to wait for the bus keeps changing. Each time, Val worries about missing the bus. The teacher on bus duty is here.",no
+Unit 7 valtiles,37,37,Private section folder,student,"valtiles.md. Cut, mix and duplicate. Name across before mixing. bus, fine, room, friend, miss it, teacher, wait, worried, ask, change again, Val, blank. Supply blanks.",no
+Unit 7 eli,37,37,Private section folder,room,"eli.md. Keep covered until E1A. At home, Eli keeps worrying each time the lights flicker during storms. Eli's aunt is nearby and listens when Eli needs help.",no
+Unit 7 inez,38,38,Private section folder,student,"inez.md. Keep covered until E3a. At school, Inez suddenly feels sick during a drawing activity.",no
+Unit 7 ineztiles,38,38,Private section folder,student,"ineztiles.md. Cut, mix and duplicate. Name across before mixing. now, after drawing, dismissal, another time, friend, teacher, sick, fine, help, wait, Inez, blank. Supply blanks.",no
+Unit 7 rafi,38,38,Private section folder,student,"rafi.md. Keep covered until E4. At a school art fair, another child calls Rafi a name that hurts.",no
+Unit 7 rafitiles,38,38,Private section folder,student,"rafitiles.md. Cut, mix and duplicate. Name across before mixing. teacher, stay, peer, again, move away, wait, counselor, stop, Rafi, tell, blank, upset. Supply blanks.",no
+Unit 7 lot,38,38,Private section folder,student,lot.md. Keep covered until E5a. A child is deciding whether to get their ball from a busy parking lot.,no
+Unit 7 picnic,38,38,Private section folder,student,picnic.md. Keep covered until E5b. The child is deciding whether to sit in the sun or shade at a class picnic with both seats beside the group.,no
+Unit 7 ren,38,38,Private section folder,student,ren.md. Keep covered until E6. At a day camp first-aid table two children's medicine containers are side by side.,no
+Unit 7 rentiles,38,38,Private section folder,student,"rentiles.md. Cut, mix and duplicate. Name across before mixing. sick, Ren, fine, another child, medicine, adult, match, blank. Supply blanks.",no
+Unit 7 asha,38,38,Private section folder,student,asha.md. Keep covered until E7. Asha keeps worrying about making a mistake at a puppet show.,no
+Unit 7 ashatiles,38,38,Private section folder,student,"ashatiles.md. Cut, mix and duplicate. Name across before mixing. wait, adult, worry, puppet, Asha, listen, leave, again, talk, friend, plan together, blank. Supply blanks.",no
+Unit 7 luz,38,38,Private section folder,room,"luz.md. Keep covered until E1B. At library club, Luz keeps worrying about walking into the crowded activity room. A library worker Luz knows and trusts is setting out materials.",no
+Unit 7 elitiles,37,37,Private section folder,room,"elitiles.md. Private access only. Cut, mix and duplicate. light, aunt, calm, storm, ask, Eli, friend, worried, leave, wait, again, blank.",no
+Unit 7 luztiles,38,38,Private section folder,room,"luztiles.md. Private access only. Cut, mix and duplicate. books, wait, friend, worried, room, worker, calm, ask, Luz, leave, again, blank.",no
+Unit 7 sketch,33,33 37 38,Private section folder,student,"sketch.md. Enlarge. Draw where Ari can reach the leader on day 33, a helper in action on day 37 or a place from a closed story on day 38. Start fresh each day.",no
+Unit 8 opener,41,41 42 43 44 45,Private section folder,room,opener.md. What can change a choice?,no
+Unit 8 family,41,41,Private section folder,student,family.md. A shared place / Un lugar compartido,no
+Unit 8 record,41,41 42 43 44 45 56,Private section folder,room,record.md. Private record,no
+Unit 8 sort,41,41,Private section folder,student,sort.md. Cut rows. Nia washes before eating or skips washing. For Lee name the last row as washing and using an individual cup. Contrast skipping the wash.,no
+Unit 8 look,41,41,Private section folder,student,look.md. I see ___. It helps or hurts. I think so because ___. Put away after the sort.,no
+Unit 8 tour,41,41 42,Private section folder,student,"tour.md. Center above, home then school below. Move Lee. Trace separate visits. Keep the driveway beyond the wall.",no
+Unit 8 air,41,41 42,Private section folder,student,air.md. Compare smoke with clear air. Move Lee and trace each visit. Cut bottom row for the school signal.,no
+Unit 8 sketch,41,41,Private section folder,student,sketch.md. Use the large space for an invented setting. Point out an existing feature.,no
+Unit 8 sam,42,42,Private section folder,student,"sam.md. Order the bedtime pictures. Below, Sam tries to follow a morning story.",no
+Unit 8 rooms,42,42 43,Private section folder,student,rooms.md. Sami in a noisy crowd late at night. Pip in a quiet room. Camper finds soap and water before lunch. Cut apart for sorting.,no
+Unit 8 ribbon,42,42,Private section folder,student,ribbon.md. A camper sees an ad for chalk tied in a shiny ribbon.,no
+Unit 8 influence,42,42,Private section folder,student,influence.md. Fold between pictures. Cover the second question until the pause. Put away before the exit.,no
+Unit 8 faces,42,42 44,Private section folder,student,faces.md. Choose a face privately and indicate a next step by pointing to the card or directing a mark.,no
+Unit 8 plates,43,43,Private section folder,student,"plates.md. Top plate has rice, beans, squash and berries. Rice replaces squash below. Water with both. Cut bottom tiles for swaps and Ravi at the water station.",no
+Unit 8 ads,43,43 44,Private section folder,student,ads.md. Reveal separately. Smiling sun and sweet drink. Paper crown and crackers. Cover only the left picture.,no
+Unit 8 choices,44,44,Private section folder,student,choices.md. Paz may use the water station. Mara is unsure about the class snacks. Separate last strip for Mara eating breakfast before school.,no
+Unit 8 snacks,44,44 45,Private section folder,student,"snacks.md. Cut apart. Pear, cucumber, hummus, roll and water. Bottom row for energy and easing hunger. Keep away until after the check for the return.",no
+Unit 8 decision,44,44,Private section folder,student,decision.md. Point across. Turn over before the last rehearsal.,no
+Unit 8 studio,45,45,Private section folder,room,"studio.md. After collection only. Mask all but one contrast. Basin visits, air, court by deliveries, noisy fan, melon and tortilla, grapes and peas, striped cup of water or dancing brush juice ad.",no
+Unit 8 mill,56,56,Private section folder,room,"mill.md. Reveal one station. Shared wash area, rooms, yard by deliveries, rest, snacks and water or dancing spoon soup ad.",no
+Unit 8 symbols,41,41 42 43 44 45,Private section folder,student,"symbols.md. Cut, duplicate, shuffle and supply blanks. Name singly. Air, book, ask, person, water, buy, less, eat, stop, calm, energy, drink, say, germs, next, bed, play, unsure, wash, more, want, tired, car, smoke, hurt, sink, add, apple, sound, blank. Trace selections.",no
+Unit 8 park,41,41,Private section folder,student,park.md. Keep covered until 41. Here is an empty plan for a new park.,no
+Unit 8 train,42,42,Private section folder,student,"train.md. Keep covered until 42. The puppet is on a train. From left to right the empty seats are by the door, in the middle and by the window.",no
+Unit 8 kim,43,43,Private section folder,student,kim.md. Keep covered until 43. Kim sees this cereal ad. A rocket trails stars across the box.,no
+Unit 8 jo,44,44,Private section folder,student,"jo.md. Keep covered until 44a. Jo is hungry at a puppet workshop break. There are banana, plain yogurt, flatbread and sliced peppers.",no
+Unit 8 again,44,44,Private section folder,student,"again.md. Keep covered until 44c. At the next break only flatbread and sliced peppers remain, alone or together.",no
+Unit 8 lian,45,45,Private section folder,student,"lian.md. Keep covered until 1. In Lian's apartment, the kitchen tap has water the building has checked is safe to drink.",no
+Unit 8 emi,45,45,Private section folder,student,"emi.md. Keep covered until 2. Smoke drifts through an open window at Emi's school. The class holds story circle in another wing, away from that window. The air is cleaner there.",no
+Unit 8 niko,45,45,Private section folder,student,"niko.md. Keep covered until 3. At a street play day, adults close one block to cars before children play. Niko plays there.",no
+Unit 8 tess,45,45,Private section folder,student,tess.md. Keep covered until 4a. Tess stays awake late making a paper lantern and has to get up at the usual time.,no
+Unit 8 imagine,45,45,Private section folder,student,imagine.md. Keep covered until 5. Imagine that same night. Keep it made up.,no
+Unit 8 ava,45,45,Private section folder,student,"ava.md. Keep covered until 6a. Ava is hungry and thirsty before music practice. Here are crackers, an orange, toast and water. All are fine for Ava. Everything is available for both choices.",no
+Unit 8 club,45,45,Private section folder,student,club.md. Keep covered until 7. The garden club has bread and chickpeas for visitors.,no
+Unit 8 market,45,45,Private section folder,student,market.md. Keep covered until 8. ,no
+Unit 8 rio,45,45,Private section folder,student,"rio.md. Keep covered until 9a. At a library craft hour, Rio is thirsty. A table has water and a sweet drink.",no
+Unit 8 team,45,45,Private section folder,student,team.md. Keep covered until 10. The ball team is coming in for a break. Here is the empty pitcher.,no
+Unit 8 scripts,41,41 42 43 44,Private section folder,room,scripts.md. Adult copy only. Keep off student desks.,no
+Unit 8 key,41,41 42 43 44 45,Private section folder,room,key.md. Adult copy only. Keep off student desks.,no
+Unit 8 checkscript,45,45,Private section folder,room,checkscript.md. Adult copy only. Keep off student desks.,no
