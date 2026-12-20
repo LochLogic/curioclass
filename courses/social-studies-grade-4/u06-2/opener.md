@@ -20,7 +20,7 @@ Equal spaces represent equal years, not equal events. The original thirteen date
 
 timeline: equal marks for equal years; admission: joining as a state; ratification: formal agreement to a constitution; constitution: a basic plan that sets up government, says what it may and may not do, and may list rights.
 
-These terms and routines were looked up in the subject ledger. Give independent reminders whenever an earlier grade 4 record is only planned. No lower-grade check case is reused here. Consent was taught on grade 3 day 125; the day 127 citation in the prose plan is a later review. Source-sourcing includes audience from day 126. The ledger marks equal-year spacing on day 91; do not presume a different planned timeline citation has been taught.
+These terms and routines were looked up in the subject ledger. Give independent reminders whenever an earlier grade 4 record is only planned. No lower-grade check case is reused here. Consent was taught on grade 3 day 125; the day 127 citation in the prose plan is a later review. Source-sourcing includes audience from day 126. The ledger marks written equal-year spacing for this section at grade 3 u07-2 day 148; do not presume a different planned timeline citation has been taught.
 
 ## Timing, turns and feedback
 

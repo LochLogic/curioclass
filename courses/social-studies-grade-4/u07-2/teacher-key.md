@@ -18,7 +18,7 @@ Check every child's mark. Point back to the source on a miss and check again. Ke
 
 143, P143. The organization traces its start to 1935. Current services have no start date here.
 
-144, P144. MT identifies community life today. An arrival date remains unknown.
+144, P144. MT identifies Makah community life in their homeland today. No start date is given.
 
 145, P145. Masons are people moving in the invented Northeast record dated 1820.
 
