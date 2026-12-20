@@ -7,12 +7,12 @@ credit: ours
 ---
 # Two-column chart (day 126, used again on 127 and 129)
 
-Use one sheet each. Write both columns before comparing them.
+Use one sheet for each pair, half a page for each child. Write the name of each text at the top of its column. On day 126 the first text is the town text and the second is the Kitui account. Write both columns before comparing them.
 
-| | Text A | Text B |
+| | First text: ____________ | Second text: ____________ |
 |---|---|---|
 | Important point | ____________________ | ____________________ |
 | Key detail | ____________________ | ____________________ |
-| A point both share | ____________________ | ____________________ |
+| Source tag | ____________________ | ____________________ |
 
-Source tag for each line: ____________________
+A point both texts make (in the middle): ____________________
