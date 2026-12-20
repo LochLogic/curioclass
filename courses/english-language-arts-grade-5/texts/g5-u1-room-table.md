@@ -7,10 +7,10 @@ kind: "literary"
 form: "two-stanza poem"
 word_count: 55
 use: "Teach speaker reflection, theme, and summary on day 36. Reread for fluency on day 37."
-days: "36 to 37"
+days: "36, 37, 39"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: 2026-12-20
 ---
 
 <!-- reading-text:start -->
@@ -29,4 +29,8 @@ I let my soup cool a little.
 
 ## Use notes
 
-Read aloud on day 36 and let students follow the verse. Label the speaker's first approach and the changed approach. Use details from both stanzas to compare possible themes about patience and to order summary details. On day 37, reread the familiar verse with a partner phrasing cue.
+Read aloud on day 36 and let students follow the verse. Label the speaker's first approach and the changed approach. Use details from both stanzas to compare possible themes about patience and to order summary details. On days 37 and 39, reread the familiar verse with a partner phrasing cue. Keep the day 40 recording poem out of this practice.
+
+## Sources
+
+- Curio Class original poem, 2026.
