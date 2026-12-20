@@ -486,3 +486,43 @@ s05-P130b,Pulses survive any amount of noise.,,,G,Use only for this reasoning.
 s05-P131a,The pulse version always works under any interference.,,,G,Use only for this reasoning.
 s05-P133a,Past reports tell the exact date of the next disruption.,,,A,Use only for this reasoning.
 s05-P134a,There is no need to check because all barriers keep roads dry.,,,E,Use only for this reasoning.
+s06-X136,Bone works entirely alone.,,,F,Use only for the stated misconception.
+s06-X137,DBCA. Bone alone restores grip.,,,F,Use only for the stated misconception.
+s06-X138,A. Closure settles which model works.,,,I,Use only for the stated misconception.
+s06-X138,C. Standing settles which model works.,,,I,Use only for the stated misconception.
+s06-X139,The bone bends the finger by itself.,,,F,Use only for the stated misconception.
+s06-X140,1 carries signals because it attaches muscle to bone.,,,J,Use only for the stated misconception.
+s06-X141,One empty hand lens view proves there are no smaller units.,,,D,Use only for the stated misconception.
+s06-X142,The loose dots must be cells.,,,A,Use only for the stated misconception.
+s06-X143,The dark spots alone are the cells.,,,A,Use only for the stated misconception.
+s06-X144,The branches send touch straight from skin to muscle.,,,G,Use only for the stated misconception.
+s06-X145,Skin sends the choice straight to muscle.,,,G,Use only for the stated misconception.
+s06-X146,No cells appear at lower power so none exist.,,,D,Use only for the stated misconception.
+s06-X147,3 shows many cells because it has dots.,,,A,Use only for the stated misconception.
+s06-X147,1 cannot live with only one cell.,,,B,Use only for the stated misconception.
+s06-X149,B. The specks must be new cells.,,,A,Use only for the stated misconception.
+s06-X150,Detached cell parts lived independently and grew into new cells.,,,H,Use only for the stated misconception.
+s06-X151,Each organism counted must have many cells.,,,B,Use only for the stated misconception.
+s06-X152,Each inner plant cell takes in supplies independently straight from the pond.,,,F,Use only for the stated misconception.
+s06-X153,A. The wall controls passage.,,,E,Use only for the stated misconception.
+s06-X154,The skin closes without any blood supply.,,,F,Use only for the stated misconception.
+s06-X154,Skin tells muscles directly.,,,G,Use only for the stated misconception.
+s06-X157,Widening the lower path removes the step barrier.,,,K,Use only for the stated misconception.
+s06-X158,More lights will meet the request for guidance by sound.,,,K,Use only for the stated misconception.
+s06-P4,Every visible dot is a cell.,,,A,Use only for the stated misconception.
+s06-M1a,One empty view settles absence.,,,D,Use only for the stated misconception.
+s06-M2a,Specks prove cells.,,,A,Use only for the stated misconception.
+s06-M2a,Yeast must contain many cells because all life does.,,,B,Use only for the stated misconception.
+s06-M2b,Walls prove the dead leaf lives.,,,C,Use only for the stated misconception.
+s06-M3a,A smaller cell part lives independently.,,,H,Use only for the stated misconception.
+s06-M3c,One empty field proves no cells anywhere.,,,D,Use only for the stated misconception.
+s06-T1a2,One empty field proves absence.,,,D,Use only for the stated misconception.
+s06-T1b,Any speck is a cell.,,,A,Use only for the stated misconception.
+s06-T1b,Every organism needs many cells.,,,B,Use only for the stated misconception.
+s06-T1b,Walls prove the twig lives.,,,C,Use only for the stated misconception.
+s06-T1c1,An isolated cell part lives independently.,,,H,Use only for the stated misconception.
+s06-T1c4,Walls prove the twig is alive.,,,C,Use only for the stated misconception.
+s06-T1c4,One empty field proves absence.,,,D,Use only for the stated misconception.
+s06-T2,Without a wall tracer must enter.,,,E,Use only for the stated misconception.
+s06-T3,Ear tissues grow independently of blood.,,,F,Use only for the stated misconception.
+s06-T4,Skin signals directly to muscle.,,,G,Use only for the stated misconception.
