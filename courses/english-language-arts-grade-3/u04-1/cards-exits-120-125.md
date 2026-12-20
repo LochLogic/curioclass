@@ -15,7 +15,7 @@ Keep the cards covered until the individual turn. Give each child the matching s
 
 - **Day 122 (s04-X122v2), individual slip.** From How a Town Cleans Its Water. Diagram: "The steps in order." A row of tanks labeled Coagulation, Flocculation, Sedimentation and Filtration. Arrows: river, then each tank in that order, then a pipe "to homes." Line: "Then the water rests in a large tank." Ask: The line tells about Sedimentation. Which label comes right after it? Write it, then write one thing the diagram shows that the line does not.
 
-- **Day 123 (s04-X123v2), individual slip.** Text A, from Water on Earth: "Communities improve access. They dig wells, build tanks, lay pipes, and repair pumps." Text B, from Water Paths in Kitui County: "People in Kitui County build sand dams to store water. ... Water fills the spaces between the grains of sand and stays underground. People can reach it through a well." Ask: Write one important point both texts share.
+- **Day 123 (s04-X123v2), individual slip.** Text A, from Water on Earth: "Communities improve access. They dig wells, build tanks, lay pipes, and repair pumps." Text B is from Water Paths in Kitui County. It says: "People in Kitui County build sand dams to store water. ... Water fills the spaces between the grains of sand and stays underground. People can reach it through a well." Ask: Write one important point both texts share.
 
 - **Day 123 (s04-X123bv2), Exit box.** Use texts A and B on your slip. Write one detail only text B has.
 
