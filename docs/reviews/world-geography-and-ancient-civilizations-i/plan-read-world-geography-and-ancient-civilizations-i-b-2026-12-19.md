@@ -125,3 +125,58 @@ For source checks I matched planned facts to unit references or pending checks a
 ## For the lower layers
 
 No day files or data tables were inspected. The unit day lists supplied the goals. This read cannot certify final source rows dated 2026-12-19, actual word counts, rights for pending extracts, print accessibility or classroom completion times. At production, count all words a student sees, including credits, legends and alternate directions. Keep the grain-sale case, both assessment ports and unreleased excerpts off earlier sheets. Retain the named fallbacks and check the report workload on a complete paper packet.
+
+## Fixes applied (2026-12-19)
+
+1. Applied. Unified s08 final records at 1 for independent success and 0 otherwise. Partial evidence stays in comments.
+2. Applied. Prioritized one blocking component within fifteen minutes and left unattempted fields open.
+3. Applied. Replaced universal closure in s05 with one complex or up to three short attempts, carrying unmet needs forward.
+4. Applied. Corrected the unit key and model to separate each passage from background learning about Jesus and monotheism.
+5. Applied. Limited P to a Cypriot context and explicitly allowed the place of inscription to remain unknown.
+6. Applied. Anchored optional algebra in Babylonian tablet BM 13901. Treated later Islamic algebra separately and limited transmission to documented links.
+7. Applied. Routed exits by actual error letter, reserving Q for BCE order.
+8. Applied. Moved five minutes for R65 and three for E64 into Together, preserving fifteen independent minutes.
+9. Applied. Replaced permanent subjection on E67 with dated changes in rule. The absolute claim stays sealed for 69.
+10. Applied. Changed E82 to one salt route and changed access to ordering with local adaptation, reserving N.
+11. Applied. Kept the Jewish duty separate from the Gospel parallel until E90 and used Mark 12:17 for teaching.
+12. Applied. Changed practice dates and required a recorded distance calculation before revealing the opening date.
+13. Applied. Made harbor access, silver, two savings, remaining cost and later purchase part of a single plan.
+14. Applied. Printed all source tests on one evidence record and required the missed field on the fresh retry.
+15. Applied. Added Upper and Lower labels with a flow reason to the final two minutes of the turned-map retry.
+16. Applied. Added separate barrier, assent, lodging and contemporary loss-record questions to E70.
+17. Applied. Routed W82 criteria separately and reserved a historical argument for students needing the judgment itself.
+18. Applied. Added a generation inset, an inscription reach test, explicit Pliny fields and a new attributed teaching comparison.
+19. Applied. Separated procession from objects, left individual status unknown and named the coercion of enslaved people.
+20. Applied. Replaced the supplied continuity with two attributed observations and kept the dated affiliation reading separate.
+21. Applied. Replaced sign definitions with modeled uses and withheld the inventory count and Greek reassignment on W.
+22. Applied. Locked independent path marks before revealing the summary for the legend.
+23. Applied. Kept the day 60 store and moved W to project supervision, tools and furnishings using the Giza excavation account.
+24. Applied. Bound both exchanges to the same partners and logged an untouched secular retry set, including private routes.
+25. Applied. Added chronology to the target and recorded the inscription argument separately from E87.
+26. Applied. Reserved two dated border patterns with a record gap and separate transmission scoring for E111 repair.
+27. Applied. Specified four plus four for E77 and added investor substitution beside the protected price comparison.
+28. Applied. Posted the current compelling question and four supporting questions with answer days at the hook.
+29. Partly. Redistributed the selection and note models and prelettered the source leaves. A full timed sample with feedback remains open.
+30. Applied. Removed the unsupported market code from the courier retrieval while preserving opportunity cost.
+31. Applied. Rebudgeted W, J, K, credits and commands, shortened the quoted housing clause and supplied its plain meaning.
+32. Applied. Split the merchant stimulus into three short sentences.
+33. Applied. Marked the silver and coin evidence for verification and isolated the invented bill.
+34. Applied. Flagged the added passages, translations, timeline and hadith details for checking. The sale account stays teacher-only.
+35. Applied. Qualified within-course returns and restored flood, site, map and royal reminders before practice.
+36. Applied. Marked cargo and interest as review and restored their meanings.
+37. Applied. Extended planned-only status to all grade 6 returns and supplied retry directions.
+38. Applied. Qualified same-unit returns and supplied the chart, log, attribution and evidence routines.
+39. Applied. Marked import and export as grade 2 review with the reference market named first.
+40. Applied. Changed the four exits to an annotated locator, seasonal plan and two evidence captions.
+41. Applied. Combined the four checks into a network, afterlife explanation, chronological note and illustrated period strip.
+42. Applied. Integrated dated comparisons on E64, E66 and E67 and recorded the economic contrast separately.
+43. Applied. Used one closing argument, one source recommendation, numbered sitting cells and separate response fields and branches.
+44. Applied. Integrated E75 through E79 and added shapes for the displaced cart and two-exchange balance.
+45. Applied. Integrated E80 through E82 and separated the check commands, matched retries and uncertainty note.
+46. Applied. Bound the retrieval and exits to single records and separated the modern estimate on E89.
+47. Applied. Used a contextual caption, shelf guide and bounded policy account with separate dated reading.
+48. Applied. Used a dated map, one two-duty caption and a correction with separate affiliation field. E95 remains unscored.
+49. Applied. Kept the chart for planning, separated sitting tasks and retry shapes, and saved change explanations for reflection.
+50. Applied. Integrated the exchange and conquest explanations and the inland forecast. Separated Z location, distance and chronology.
+51. Applied. Joined the probe to its source reason, split agreement from viewpoint and added the follow-up file field.
+52. Applied. Integrated the four exits, split the scored record and sitting actions, and gave separate shapes to the three retry routes.
