@@ -8,7 +8,7 @@ teacher_note: Choose one row for a pair. Use a different row or a returned note 
 ---
 # Try a change
 
-**Evidence** A notice says the garden may open in May. A note says it opened. Underline the word that calls the note into question.
+**Evidence** A notice says the garden may open in May. A note says it opened. Underline the word in the notice that shows opening was only a possibility.
 
 **Writing** A reader asks which bag. The draft says, “I chose it.” Replace one word to answer the reader.
 
@@ -26,7 +26,7 @@ My own retry ____________________________________
 
 **Words** Read “We can repack the bag.” Mark the part that means again. Read the line twice to a partner. Keep the words about the bag together. Check the spelling of repack in a dictionary.
 
-**Time** “At noon yesterday, I was painting.” Circle the word that places the action in the past.
+**Time** “At noon yesterday, I was painting.” Circle the helping verb that shows the action was in progress in the past.
 
 **Place** “Mia rested beside.” Add the missing object.
 
