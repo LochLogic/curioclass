@@ -1566,3 +1566,23 @@ s03-P107-open,Only the writer.,,,x,"Return to the marked words. Neighbors, peopl
 s03-P107-recall,A survey shows route needs and a survey helps estimate costs.,,,x,Return to the marked words. A survey shows route needs and helps estimate costs.
 s03-P109-open,The ground.,,,x,Return to the marked words. A useful route. Accept route as the simple subject.
 s03-P109-recall,Workers dig a channel and built structures.,,,x,Return to the marked words. Workers dug a channel and built structures.
+s03-P110-open,Chapter 2.,,,K,Look again at the marked part. Canal: Gains and Costs.
+s03-P110-show,Paragraph 1.,,,C,Look again at the marked part. Paragraph 2.
+s03-P110-recall,The letters med.,,,x,Look again at the marked part. The letters ed.
+s03-P111-open,It.,,,AN,Look again at the marked part. The grain.
+s03-P111-show,Who bore the burdens.,,,C,Look again at the marked part. Transportation or the proposed connection and trade.
+s03-P111-recall,Pen.,,,x,"Look again at the marked part. The last syllable, cil."
+s03-P112-open,1817.,,,C,Look again at the marked part. 1816.
+s03-P112-show,Payment.,,,B,Look again at the marked part. Forecast. The paragraph calls it an estimate.
+s03-P112-recall,The writers proposed an estimate.,,,C,Look again at the marked part. The writers proposed a canal and reported an estimate. Accept other accurate shared-subject forms.
+s03-P113-open,For instance.,,,AB,Look again at the marked part. In addition.
+s03-P113-show,Purpose.,,,AB,Look again at the marked part. Example. Lake Ontario is one of the two lakes.
+s03-P113-recall,Sta.,,,x,Look again at the marked part. The ending tion.
+s03-P114-recall,A survey misses the land.,,,C,Look again at the marked part. A survey shows the land but misses some effects. Accept an accurate shared subject.
+s03-P115-open,Mo.,,,x,Look again at the marked part. The ending tion.
+s03-P115-show,It.,,,x,Look again at the marked part. A ruler. Accept ruler.
+s03-P116-open,Form.,,,x,Look again at the marked part. The prefix re.
+s03-P116-show,The shape of the land.,,,C,Look again at the marked part. Surveyors.
+s03-P117-open,Con.,,,x,Look again at the marked part. Struct.
+s03-P117-show,Asking.,,,x,Look again at the marked part. Were.
+s03-P114-open,I marked my own opinion.,,,x,"Look again at the marked part. Mark a page, chapter, paragraph or passage label the writer used. Accept a missing-label flag if needed."
