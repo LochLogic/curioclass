@@ -11,7 +11,7 @@ Keep this copy with the teacher.
 
 - **s01-X1a.** 1 + 1 = 2
   Error A. The starting dot was counted as the one advance.
-  Error B. Shows where to practice deriving a nearby fact; record that the flap was lifted.
+  Record a lifted flap as help.
 - **s01-X1b.** 1
   Error I. Rejects a total on the left despite equal quantities.
 - **s01-X2a.** 6 = 6 + 0 or 6 = 0 + 6.
