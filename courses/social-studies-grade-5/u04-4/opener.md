@@ -13,7 +13,7 @@ Days 56 to 59, forty minutes daily. Review source-sourcing: maker, date, audienc
 
 ## Organization
 
-56: repair ten, gather eight, display fourteen, exit eight. 57: repair ten, claim display twelve, share six, exit twelve. 58: check thirty-six, reread/collect four, no exit. 59: feedback five, response groups twenty, retry five, next readiness ten. Q7b-e are one paragraph with separate component records; no repeated paragraph. Mark privately after class: 45 minutes for thirty (unit plan), untested, plus E57 feedback. Record day 58 components 1 or 0.
+56: warm-up two, teach two, together five, return ten, evidence display ten, partners three, exit eight. 57: warm-up two, together three, return ten, claim display seven, share six, exit twelve. 58: check thirty-six, reread/collect four, no exit. 59: feedback five, response groups twenty, retry five, next readiness ten. Q7b-e are one paragraph with separate component records; no repeated paragraph. Mark privately after class: 120 minutes for thirty, about four each (unit plan), untested, plus E57 feedback. Record day 58 components 1 or 0.
 
 Teaching selections and recording labels are in this folder. Print only today's teaching block.
 The teacher-only answer key is in u04-1/teacher-key.md. Held exits stay covered until their part.

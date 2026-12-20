@@ -4,7 +4,7 @@ course: math-grade-1
 unit: 4.5
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Write one short cue privately. Return it with the dated original next day, attached or in a folded cover. Preserve the two independent mental responses.
+teacher_note: Draw one short cue privately: a ring or an arrow, never words. Return it with the dated original next day, attached or in a folded cover. Preserve the two independent mental responses.
 ---
 # My next mark
 
