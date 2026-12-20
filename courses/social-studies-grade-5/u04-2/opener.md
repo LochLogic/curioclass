@@ -13,7 +13,7 @@ Days 47 to 51, forty minutes daily. Teach four distinct events with separate dat
 
 ## Organization
 
-47 to 50: repair ten, teaching ten, annotations twelve, exit eight. Day 51: repair ten, survey twelve, action arrows ten, exit eight. Model comparison with the made-up team case. Never practice George III/Madison or Washington/Franklin as a pair. Hold Lafayette uniforms until the retry; teach muskets only.
+Days 47 to 51: warm-up five (one repair), teach five, together five, on your own twelve (small group), partners five, exit eight. Model comparison with the made-up team case. Never practice George III/Madison or Washington/Franklin as a pair. Hold Lafayette uniforms until the retry; teach muskets only.
 
 Teaching selections and recording labels are in this folder. Print only today's teaching block.
 The teacher-only answer key is in u04-1/teacher-key.md. Held exits stay covered until their part.
@@ -23,8 +23,8 @@ Every child submits individual paper. Do not display held answers during teachin
 ## Common errors and response
 
 Register letters for this section: C, D, E, K, L, M, N, S, U, V, X, Y. Use errors.csv and teacher-key.md for the specific evidence.
-One priority per child fits the repair block; written cues preserve other needs.
-Return papers on the named handback day. A five-minute model and five-minute fresh response share the ten-minute block.
+One class priority fits the warm-up; a second letter goes to the small group; written cues preserve other needs.
+Return papers on the named handback day. A repair never exceeds five minutes in a warm-up.
 Day 59 uses four five-minute meetings maximum; the independent five-minute retry stays protected.
 
 ## Continuity and access
