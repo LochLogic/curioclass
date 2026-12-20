@@ -63,3 +63,26 @@ No day files were opened. Preserve the day 9 plan and trial note through days 12
 - Cold traces gave Dot at 2 and Ring at 3 from the first starts, then Dot at 3 and Ring at 2. Three forward-turn passes leave the leftward stroke missing. The fourth returns to the start facing up. The moon program stops after two pairs. The balanced sorter rejects width and uses beak. With the second set it stops at width, missing both sitters and neither flyer. The plain-background bird is the error in the year-end strip.
 - Filtered ledger lookups support the named lower-grade reviews, including grade 1's part and job, partner strip, tap and wait, two views over time, picture graph and guess and uncover, and kindergarten's fewer. Grade 1 unit 5 touch screen, compare, before and after remain planned only for those references. Earlier grade 2 sections are planned only. No unsupported written-stage claim found.
 - The plans direct invented, single-actor scenes, private responses, one marking scale and offline or paper work. Unit fields 10 identify the source sets and pending rights checks. No society case in these four units. This read checked source attribution in the plans. It did not inspect source rows, archived lesson packages, future tools or student pages.
+
+## Fixes applied (2026-12-20)
+
+1. u03-1.md:50,180 | Applied | Day 17 4a gives neutral cues. The child locates each block and explains it privately, with separate records for both.
+2. u03-1.md:32-34,157-158 | Applied | Day 15 changes counts only. An unchanged start rejects a false signal. The two-signal edit and record stay unseen until E15.
+3. u03-1.md:36-38,169-170 | Applied | Day 16 tests the tap program with the correct cue and resets it. Only E16 repairs a silent program by changing the start.
+4. u04-1.md:31,124-127 | Applied | Day 22 pairs invent and refine their own question from a new game fair picture and test the needed record.
+5. u02-1.md:110-115,121-126,132-139,145-150 | Applied | Days 7 to 10 reserve four minutes to pack. Day 9 includes sharing in trial notes and retains six solo minutes even in the shorter year.
+6. u03-1.md:131-136 | Applied | Day 13 uses 3, 4, 4, 8, 4 and 3 minutes before four to pack. The six practice observations still fit.
+7. u03-1.md:24-26,54-56,72-74 | Applied | E13, item 1 and R1 split naming from value comparison with separate spaces, shapes and marks. Unit 3 cues match.
+8. u03-1.md:44-46,66-68,88-90 | Applied | E18, 4b/c and R4b/c separate ordered accounts from credit with role strips, distinct shapes and marks. Unit 3 cues match.
+9. u01-1.md:113-123,226 | Applied | R2c uses a supplied puzzle problem when given alone and the child's new R2b harm when both are due.
+10. u04-1.md:45-71,92 | Applied | Day 27 now reserves nine minutes for six fresh cases with separate prompts, keys, errors, shapes and individual returns.
+11. s03.md:53-55,110-112 (u03-1.md:54-64,72-82) | Applied | Unit 3 field 7 and the section now use a falling jar count, a final tilt after two pairs and a kite run reduced from four pairs to three. Ledger notes match.
+12. u01-1.md:21-29,165-168 | Applied | Day 1 ends practice with mouse and touch screen actions. Speaker playback stays in instruction.
+13. u01-1.md:95-97,215 | Applied | Day 5 uses shared preparation on a three-frame strip, one private telling and three live ticks without follow-up prompts.
+14. u01-1.md:101-111 | Applied | R1 separates the ticket press and release from the screen transaction. Only the first panel supplies the path.
+15. u01-1.md:200,202,225 | Applied | Days 4 and 6 restore the quotation marks and reset the writer and reader for the reply.
+16. u03-1.md:192 | Applied | Day 18 listeners record what they heard before silent holds. Teacher notes stay separate and missing parts return on day 20.
+17. u04-1.md:137,159,162 | Applied | Days 23 and 25 include the read and drawing start in 45 seconds, then fifteen visits of 17 or 25 seconds including movement and notes.
+18. u04-1.md:57-59 (s04.md:51) | Applied | Unit 4 and the section target who receives an invitation and keep the separate station explanation.
+19. u02-1.md:93,160 | Applied | Day 12 retrieves after a full sitting or hears the fifth group before feedback after a short one. The 25-minute response has its own allocation.
+20. u01-1.md:71-73,95-97,101-103,125-127 and u04-1.md:53-55,57-59,61-63,69-71 | Applied | Units 1 and 4 section plans give each separately answered check and retry component its own Shape line and practice exclusion.

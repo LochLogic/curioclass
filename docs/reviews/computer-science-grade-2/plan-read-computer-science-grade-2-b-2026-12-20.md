@@ -47,3 +47,16 @@ Source coverage was checked against s05.md:110-123. The two pending browser chec
 | Practice mapping | 0 | 1 |
 | Review labeling | 0 | 1 |
 | **Total** | **3** | **7** |
+
+## Fixes applied (2026-12-20)
+
+1. s05.md:51,90,132 and u05-1.md:43,57,127,136 | Partly | Day 32 now uses individual slips, paired speech, direct listening and private feedback. Day 31 remains blocked by scope and sequence lines 146 to 150 and the Day 31 row. Five three-minute groups allow 20 seconds each plus transitions. At 45 seconds each, 30 actions alone take 22½ minutes. The lead must resolve the evidence rule before changing that sitting.
+2. u05-1.md:25-29,107-108,118 | Applied | E29 replaces display weekdays with drawn historical spans, checks the open edge, gaps and continued use, then reveals the comparison. The ledger distinguishes exhibit week from historical evidence.
+3. u05-1.md:21-23,97 | Applied | E28 removes the timing clue and secures the count meaning before offering the needs. The user has a separate cue.
+4. u05-1.md:35-37 | Applied | All three Day 31 needs now use one parcel building, with a parcel-carrying visitor and separate clerk scenes.
+5. u05-1.md:39,53-55 and s05.md:56 | Applied | All six ticks remain visible. Only the holder, the paired use years and the side-by-side sheets are withheld for R2.
+6. u05-1.md:43-45,57-59,136 | Applied | R3 separates repairing a badge from supplying an action aloud. An F-only retry gets a matching link.
+7. u05-1.md:27,69,118 | Applied | Day 30 uses the first repair minute for a raised-dot folder label and a cord record, then four for B and H.
+8. u05-1.md:7-9,93,104 | Applied | Day 28 identifies the excluded walker for ESR1. Day 29 checks the reader's additional need for HCD10.
+9. u05-1.md:157,160,164-165 | Applied | Job as task is a grade 1 review, occupation begins on day 30 and tally is planned only with a single-record demonstration on day 32.
+10. s05.md:71 and u05-1.md:94-97,105-108,116-119 | Applied | Unit 5 now matches the teaching days' 3, 5, 3, 3, 8 and 8 minutes, including four minutes for putting materials away.
