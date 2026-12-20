@@ -9,9 +9,9 @@ credit: ours
 
 # Feelings and friends • Private record
 
-Print one per child. Name __________  Heard on days __________  Visit due __________
+Keep one room set in the private folder, one sheet per child. Name __________  Heard on days __________  Visit due __________
 
-Mark S for shown, H for shown with help after a successful prompted retry, N for not yet seen. Leave unobserved cells blank. Keep first marks. Date retries separately. Note partial work and language access separately. Record the rotating six each day by marking Heard on their sheets.
+Mark S for shown, H for shown with help when the step appears on some tries or only after a successful prompted retry, N for not yet seen. Leave unobserved cells blank. Keep first marks. Date retries separately. Note partial work and language access separately. Record the rotating six each day by marking Heard on their sheets.
 
 | Message | Thought | Feeling | Event | Want | Request | Respect |
 |---|---|---|---|---|---|---|
