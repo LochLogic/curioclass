@@ -7,7 +7,7 @@ credit: ours
 teacher_note: Give one repair at a time. The first two are E and N. For H and I, supply a checked fresh 9 cm strip, or a strip you mark and check before class. Use the last panel for J. Give a private cue as the child keeps the fresh mark.
 ---
 
-# Private retries
+# Try again
 
 <style>
 body.student {font-size:18pt;line-height:1.15}

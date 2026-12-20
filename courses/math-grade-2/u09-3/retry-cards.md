@@ -7,7 +7,7 @@ credit: ours
 teacher_note: The cards are in B, L, M, A, C, D, O order. Read any long cue aloud. Give the needed card only. Use paper marks or a drawn tape in place of pieces. Return feedback privately.
 ---
 
-# Private retries
+# Try again
 
 <style>
 body.student {font-size:18pt;line-height:1.15}

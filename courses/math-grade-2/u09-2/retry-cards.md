@@ -7,7 +7,7 @@ credit: ours
 teacher_note: The cards are in K, L, F, G order. Give only the needed card. Use scrap paper for groups or marks. Give private feedback with a fresh mark.
 ---
 
-# Private retries
+# Try again
 
 <style>
 body.student {font-size:18pt;line-height:1.15}
