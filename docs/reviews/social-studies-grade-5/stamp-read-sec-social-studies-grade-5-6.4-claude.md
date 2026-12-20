@@ -1,0 +1,32 @@
+STATUS: PASS
+Line: section social-studies-grade-5 6.4
+
+Read cold: the section plan docs/courses/social-studies-grade-5/u06-4.md in full, all 28 non-day pieces in courses/social-studies-grade-5/u06-4/ (maps, strips, cards, status/labor/cotton sheets, x89 to x93, repair-89 to 93, both private keys, opener), against s06, days.csv rows 89 to 93, items.csv (X89 to X93, P89 to P93, P89-water), handbacks.csv, DEFAULTS, ENGINES, UNIT-PLAN. The plan agrees with the unit plan and data (days, minutes, codes, exits, errors O/E/F/P/Q/G/R/S, repairs). Four plan lines carried faults that the days copied (observation counts that overrun the partner parts on 89 and 90, a day 92 warm-up with no child retrieval, a day 92 Teach that never names a participant's harm as a cost inside the work); all fixed in place. Pieces hold no key or right-answer line on a child page, no content error found in the facts used (Lowell, Springfield, New Bedford, Boston, Salem; gin 1793; Lucy Larcom at eleven; Tecumseh 1813, Washington 1814; 18/6, 18/3, 18/2 = 3, 6, 9). Verdict: PASS after fixes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u06-4.md Day 89 Partners (and Return) | FIRM | timing, one-adult | Three 45 s observations (135 s) + record names (~15 s) + pair set-up (~10 s) + collecting 60 papers (~20 s) = 180 s in a 3 min part: zero slack, and the opener allows at most two heard in about two minutes. | Moved one observation: Partners now "hear two more"; Return retry now "hear four single 45-second observations during it" (4 x 45 = 180 s of the free 300 s). Still six names. |
+| u06-4.md Day 90 Partners (and Return) | FIRM | timing, one-adult | Six x 45 s = 270 s + names (~30 s) + set-up (~15 s) + collect strips and charts (~20 s) = 335 s in a 300 s part; pairs finish by ~150 s so 24 children then have no named work. | Return retry now "hear two single 45-second observations during it"; Partners now "hear four" (4 x 45 = 180 s + ~65 s handling = 245 s of 300). Still six names. |
+| u06-4.md Day 92 Warm-up | FIRM | engine (I1) | "Revisit... Identify whose alternative was given up" has the teacher point and tell; no child writes or shows anything. | "Each child writes whose alternative was given up and what it was; read every line." |
+| u06-4.md Day 92 Teach | FIRM | content | E92 and Q6 ask which cost is inside the work, but the plan never teaches that harm to a participant is internal. | Added "Name harm to a worker as a cost inside the work." |
+| courses/.../x89.md:9 | SOFT | key | "Boats carry goods below the falls" nearly states the X89b trade link, so the explanation can be copied. | Cut to "Water power needed." (an item's printed text, so left for the lead). |
+| courses/.../x91.md | SOFT | other | X91 reuses the Boston port, Lowell river mills and falls star of the teaching sheets (adds household cloth and a cotton label). | Compose the exit pair on a different town pair if the lead wants a cleaner transfer. |
+| courses/.../x93.md | SOFT | other | Restates the cotton.md facts (gin, more cotton, expanded slavery); the transfer is the benefit/cost sort only. Unavoidable given s06 day 93. | None needed. |
+| u06-4.md section 3 E90 | SOFT | timing | 5 min exit holds two written explanations (rates from three shops, pay with a limit) after about 75 s of handling. | Give day 90 six exit minutes if data allows (data row). |
+
+Counts: 4 FIRM (all fixed), 4 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: (1) days.csv row 91 lists retrieves ss4-trade-north-america, but items.csv has no retrieval item for it (day 89 has s06-P89-water); add one (for example s06-P91-trade, "Why would a northern town buy grain and sell fish? Must both sides gain equally?", key: each wants what the other has; gains need not match). (2) Optional: days.csv row 90 check_min 5 to 6 (see SOFT).
+For the layer above: none
+For the layers below: day faults are listed in the days report (all fixed).
+Checked / not checked:
+- Checked: plan against s06 and days.csv minutes and codes; every piece's facts and print safety; keys for X89 to X93; repair strips against the 88 to 93 errors; hand-offs in Tomorrow lines.
+- Not checked: images and art (maps' star offset, X89 label positions); sources against live pages (marked source to check by the plan).
+The read found 4 FIRM. Fixed and re-checked:
+1. Plan Day 89 Return and Partners observation split 3+3 changed to 4+2.
+2. Plan Day 90 Return and Partners split 6 changed to 2+4.
+3. Plan Day 92 Warm-up now has each child write.
+4. Plan Day 92 Teach names participant harm as inside cost.
+Checks after fixes: clean (daycheck 0 FAIL; dayshape triage shows no line for 6.4)
+
+<!-- read-hashes {"section:social-studies-grade-5:6.4": {"courses/social-studies-grade-5/u06-4/chart.md": "1e057847ac0f409a", "courses/social-studies-grade-5/u06-4/choice.md": "7ad46f558593d79d", "courses/social-studies-grade-5/u06-4/cotton.md": "9b81b372206db211", "courses/social-studies-grade-5/u06-4/factory.md": "4129bee6e36c348e", "courses/social-studies-grade-5/u06-4/industry.md": "09bd6302668003ce", "courses/social-studies-grade-5/u06-4/key-89-1.md": "2e9a9c40f717033a", "courses/social-studies-grade-5/u06-4/key-89-2.md": "a6cec6d5488d65c6", "courses/social-studies-grade-5/u06-4/labor.md": "8f92dbf38cf7e7a6", "courses/social-studies-grade-5/u06-4/opener.md": "bae6903cd703105c", "courses/social-studies-grade-5/u06-4/output.md": "7c36008712353470", "courses/social-studies-grade-5/u06-4/outside.md": "9fb0cc83898d6926", "courses/social-studies-grade-5/u06-4/port.md": "cdbed6581a3d34cd", "courses/social-studies-grade-5/u06-4/repair-89.md": "f7c0be2c47bf216c", "courses/social-studies-grade-5/u06-4/repair-90.md": "3b90914c24e2d9c8", "courses/social-studies-grade-5/u06-4/repair-91.md": "03ac506ffdcf9713", "courses/social-studies-grade-5/u06-4/repair-92.md": "2eb4e0dfcc103112", "courses/social-studies-grade-5/u06-4/repair-93.md": "ce9639a0e88ab943", "courses/social-studies-grade-5/u06-4/status.md": "6dad192efcc994f0", "courses/social-studies-grade-5/u06-4/trade.md": "e7a4e095646dc532", "courses/social-studies-grade-5/u06-4/x89.md": "2707a06a441126d3", "courses/social-studies-grade-5/u06-4/x90.md": "0015168dd0756375", "courses/social-studies-grade-5/u06-4/x91.md": "6bbec3bcf6bfa61b", "courses/social-studies-grade-5/u06-4/x92.md": "6d9d4a4f4be536fb", "courses/social-studies-grade-5/u06-4/x93.md": "e50658793526d5c6", "docs/courses/social-studies-grade-5/u06-4.md": "14a96bd8c96377eb"}} -->
