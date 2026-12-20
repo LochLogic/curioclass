@@ -8,6 +8,7 @@ stretch: 1
 rows: 30
 lookfors: 1=1;2=1;3=1;4=1
 factcols: Heard=1;Draw=5;Retry=6
+exitlooks: 2;3
 ---
 # Which book? | Private record
 
