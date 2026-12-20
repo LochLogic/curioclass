@@ -9,7 +9,7 @@ credit: ours
 
 ### Day 74 prerequisite pictures
 
-Circle ten of the loose squares; eight stay loose. In 63 the values are 60 and 3. The missing labels are 80 and 81. Use 76 > 69. Ten more than 46 is 56 and ten less is 36. Shade 41 equal spaces from zero.
+Circle ten of the loose squares; six stay loose. In 63 the values are 60 and 3. The missing labels are 110 and 111. Use 72 > 68. Ten more than 46 is 56 and ten less is 36. Shade 7 equal spaces from zero.
 
 ### Day 76 fresh prerequisite pictures
 
