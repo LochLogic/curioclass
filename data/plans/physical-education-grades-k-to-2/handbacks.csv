@@ -178,3 +178,15 @@ from_day,to_day,what,where,minutes,error,note
 78,80,s07-E4,Groups: review stations,0,E,Return conduct within the same private cue round as day 79. Rehearse after pending replies.
 79,80,s07-E1 s07-E2 s07-E3,Groups: review stations,5,,"One private priority across all evidence during review, ten seconds each for thirty. Hear pending replies before help. Finish delayed cues during the last stations or final waves."
 80,90,s07-X80,Groups: return and repair,0,,Unscored kindergarten closure. A recalled travel cue can be acknowledged within the existing private travel retry. No separate return or new assessment.
+81,82,s08-X81,Warm-up,3,,Six private ten-second cues and a fresh try for all. Change trail.
+82,83,s08-X82,Warm-up,3,,Six private ten-second cues and a fresh try for all. Rebuild step-hop. If 83 drops return on 84.
+83,84,s08-X83,Warm-up,3,,Six private ten-second cues and a fresh try for all. Scan a broad bend.
+84,85,s08-X84 s08-X84-2,Warm-up,3,,Six private ten-second cues and a fresh try for all. Vary level and heading.
+85,86,s08-X85 s08-X85-2,Warm-up,3,,Six private ten-second cues and a fresh try for all. Name hand height. If 86 drops return on 87.
+86,87,s08-X86 s08-X86-2,Warm-up,3,,Six private ten-second cues and a fresh try for all. Use a new destination.
+87,88,s08-X87 s08-X87-2 s08-X87-3,Warm-up,2,,Six private ten-second cues and a fresh try for all. Return plans privately before conduct.
+88,89,s08-X88 s08-X88-2,Warm-up,5,,Six private ten-second cues and a fresh try for all. Separate patterns and recall.
+88,90,s08-E5,Groups: return and repair,5,,Second round. One priority across conduct and travel. Give the original adjustment after missing replies.
+89,90,s08-E1,Groups: return and repair,5,,First round for patterns and changes. Use the second round for spacing with conduct.
+89,90,s08-E2 s08-E3 s08-E4,On your own,5,,"Third round after private makeup replies. One priority, then fresh try."
+90,91,s08-X90a s08-X90b,Warm-up,1,,During the fork and follow recall give six private ten-second reminders across variants. Everyone retries one cue while walking or holding a shape.

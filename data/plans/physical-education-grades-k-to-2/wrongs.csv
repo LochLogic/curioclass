@@ -430,3 +430,33 @@ s07-P77-1,Marching.,,,A,Contrast naming an action with describing the experience
 s07-P77-2,Waits to be assigned.,,,x,Offer two choices.
 s07-P78-1,Says happy without a movement.,,,A,Vary the reach within range.
 s07-P78-2,Looks cheerful.,,,F,Focus on how someone might feel afterward.
+s08-X81,Hops straight to the dot.,,,C,Use the C contrast on return.
+s08-X82,Walks without hops.,,,K,Use the K contrast on return.
+s08-X82,Slows straight ahead.,,,D,Use the D contrast on return.
+s08-X82,Turns at the original brisk pace.,,,E,Use the E contrast on return.
+s08-X82,Waits for a second call.,,,J,Use the J contrast on return.
+s08-X83,Cuts straight across.,,,C,Use the C contrast on return.
+s08-X83,Watches only shoes throughout.,,,L,Use the L contrast on return.
+s08-X84,Reaches high.,,,M,Use the M contrast on return.
+s08-X84-2,Moves forward instead.,,,D,Use the D contrast on return.
+s08-X85,Carries cloth above the sill.,,,M,Use the M contrast on return.
+s08-X85-2,Slow for a low sweep.,,,N,Use the N contrast on return.
+s08-X86,Continues straight.,,,D,Use the D contrast on return.
+s08-X86-2,I ran.,,,G,Use the G contrast on return.
+s08-X87,Tip points straight ahead.,,,D,Use the D contrast on return.
+s08-X87-2,Walks straight past a planned turn.,,,D,Use the D contrast on return.
+s08-X87-3,I skipped.,,,G,Use the G contrast on return.
+s08-X88,"Slide, walk, slide.",,,A,Use the A contrast on return.
+s08-X88-2,I walked.,,,O,Use the O contrast on return.
+s08-E5,Responds but repeats the old close spacing after feedback to leave more room.,,,F,Use the F contrast on return.
+s08-E5,Changes only after a second call.,,,J,Use the J contrast on return.
+s08-E1,"Walk, hop, walk.",,,A,Use the A contrast on return.
+s08-E1,Catches the child ahead.,,,B,Use the B contrast on return.
+s08-E1,Stays straight on the first signal.,,,C,Use the C contrast on return.
+s08-E1,Keeps the same heading on the second signal.,,,D,Use the D contrast on return.
+s08-E1,Keeps one pace on the third signal.,,,E,Use the E contrast on return.
+s08-E2,You walked.,,,G,Use the G contrast on return.
+s08-E3,You went faster.,,,H,Use the H contrast on return.
+s08-E4,Straight.,,,I,Use the I contrast on return.
+s08-X90a,Continues straight for a bend.,,,C,Use a private contrast at the next opportunity.
+s08-X90b,Quick taps at the old height for higher.,,,H,Use a private contrast at the next opportunity.
