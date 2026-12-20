@@ -13,7 +13,7 @@ Tecumseh allied with Britain against United States expansion. The war weakened r
 
 Shawnee Tribe • November 2022 newsletter
 
-The Tribe honors Tecumseh’s service to Shawnee people through community service.
+The Tribe honors Tecumseh’s life of service to Shawnee people. It sets a day aside for acts of community service.
 
 War museum • National symbols
 

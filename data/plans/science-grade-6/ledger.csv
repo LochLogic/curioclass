@@ -226,42 +226,42 @@ science-grade-6,u03-4,70,investigation,teacher-run guarded fan with tissue shape
 science-grade-6,u03-4,71,investigation,"warm and cool dyed water in a clear tray, three trials, circulation drawn",day 71,written,
 science-grade-6,u03-4,69,term,expansion cooling: rising air expands under lower pressure and cools,day 69; review of science-grade-6 u03-2 day 60,written,no
 science-grade-6,u03-4,71,routine,"plan table with one change, controls and repeated trials (review)","review of science-grade-6 s02 variable and control, planned only; day 71; review of science-grade-6 u02-5 day 42",written,
-science-grade-6,u04-1,,routine,question board: notices become questions,review of science-grade-4 u04-1 day 57; grouped into linked puzzles on day 94,planned,
-science-grade-6,u04-1,,term,observation and inference,"review of science-grade-4 u04-1 day 57; measured versus explanation on a record card, day 92",planned,no
-science-grade-6,u04-1,,term,tentative: open to change,"review of science-grade-4 u04-1 day 57; the class Everest list, day 92",planned,no
-science-grade-6,u04-1,,term,earthquake,review of science-grade-4 u05-1 day 77; map overlay day 95,planned,no
-science-grade-6,u04-1,,term,erosion,review of science-grade-2 u02-1 day 12; day 94 retrieval,planned,no
-science-grade-6,u04-1,,term,weathering: breaking rock material down,review of science-grade-4 u04-1 day 58; day 94 retrieval,planned,no
-science-grade-6,u04-1,,term,sediment: loose pieces of rock or soil,review of science-grade-4 u04-1 day 58; day 94 retrieval,planned,no
-science-grade-6,u04-1,,term,layer order: lower formed earlier in an undisturbed column,"review of science-grade-4 u04-3 day 67, undisturbed layer order in the day 93 repair",planned,no
-science-grade-6,u04-1,,term,rate: change in a measurement each year,day 96; review of math unit rates (math days 45 to 51),planned,yes
-science-grade-6,u04-1,,model,"class Everest list: possible causes beside the record line each explains, spoken and scribed, marked tentative",day 92; revised in later sections,planned,
-science-grade-6,u04-1,,case,Mount Everest measured height and position record card,"unit anchor; 2015 report named in s04 field 10, source to check; day 92",planned,
-science-grade-6,u04-1,,case,mountain cards: heights and motion rates of several mountain regions,"base text reference cards, s04 field 10; days 94, 103",planned,
-science-grade-6,u04-1,,case,"earthquake catalog extract and mountain map at one scale, traced overlay",day 95; extract to make; invented belt map is the fallback,planned,
-science-grade-6,u04-1,,case,E92 Mount Tarn: rose 5 cm and moved 30 cm northeast in 20 years,invented for practice; exit only,planned,
-science-grade-6,u04-1,,case,E94 Vell Range: choose the record that tests a push from below,invented for practice; exit only,planned,
-science-grade-6,u04-1,,case,"E95 Orra island map, six zones of earthquakes and mountains",invented for practice; exit only,planned,
-science-grade-6,u04-1,,case,"E96 sites P, Q and flat site R: height-gain rates and a counter-case",invented for practice; exit only; unit plan field 5,planned,
-science-grade-6,u04-2,,routine,dated change line beside original model,review of science-grade-5 u01-2 day 5; E92 drawings revised days 97 and 100,planned,
-science-grade-6,u04-2,,term,energy transfer,"review of science-grade-6 u02-3, planned only, distinguish interior and surface energy on day 97",planned,no
-science-grade-6,u04-2,,term,deposition,"day 98, named on the layered sealed sample",planned,yes
-science-grade-6,u04-2,,term,compaction: pressure packs grains closer together,day 98,planned,yes
-science-grade-6,u04-2,,term,plate: a large piece of Earth's outer rock layer that moves slowly,"day 100; mantle mostly solid, no magma ocean",planned,yes
-science-grade-6,u04-2,,term,loading and slip: stuck plate edges build strain slowly and slip suddenly in an earthquake,days 99 and 100,planned,yes
-science-grade-6,u04-2,,term,"plate boundary motions: meeting, pulling apart, sliding past","day 101; boundary here is the plate sense, not unit 2's system boundary",planned,yes
-science-grade-6,u04-2,,model,interior model with an energy arrow from inside Earth,day 97,planned,
-science-grade-6,u04-2,,model,"plate model: stuck edge, loading, slip",day 100,planned,
-science-grade-6,u04-2,,investigation,sealed rock samples compared by lens and scaled grain image,day 98; paper path with images above 24 students per adult,planned,
-science-grade-6,u04-2,,investigation,"foam layers pressed slowly until they slip, slip measured with a ruler",day 99,planned,
-science-grade-6,u04-2,,material,sealed prepared rock samples,"first handling of sealed rock sets on day 98, hand lens separately reviewed",planned,
-science-grade-6,u04-2,,material,foam or soft clay layers in a shallow tray,first handled day 99; foam where sensitivities are named,planned,
-science-grade-6,u04-2,,case,deep-mine temperature record and volcano observations,day 97; source to check,planned,
-science-grade-6,u04-2,,case,"E97 Ost Island hot spring and borehole, 25 °C at 100 m, 85 °C at 2,000 m",invented for practice; exit only,planned,
-science-grade-6,u04-2,,case,"E98 rock drawn at 40 times, rounded grains in bands",invented for practice; exit only,planned,
-science-grade-6,u04-2,,case,"E99 block pulled by a stretching rubber band, jump at 31 s",invented for practice; exit only,planned,
-science-grade-6,u04-2,,case,"E100 two stations, one stuck 20 years then 3 m in seconds",invented for practice; exit only,planned,
-science-grade-6,u04-2,,case,"E101 two mapped sites, squeezed layers and offset bands",invented for practice; exit only; unit plan field 5,planned,
+science-grade-6,u04-1,92,routine,question board: notices become questions,review of science-grade-4 u04-1 day 57; grouped into linked puzzles on day 94; review of science-grade-4 u04-1,written,
+science-grade-6,u04-1,92,term,observation and inference,"review of science-grade-4 u04-1 day 57; measured versus explanation on a record card, day 92; review of science-grade-4 u04-1",written,no
+science-grade-6,u04-1,92,term,tentative: open to change,"review of science-grade-4 u04-1 day 57; the class Everest list, day 92; review of science-grade-4 u04-1",written,no
+science-grade-6,u04-1,93,term,earthquake,review of science-grade-4 u05-1 day 77; map overlay day 95; review of science-grade-4 u05-1,written,no
+science-grade-6,u04-1,94,term,erosion,review of science-grade-2 u02-1 day 12; day 94 retrieval; review of science-grade-2 u02-1,written,no
+science-grade-6,u04-1,94,term,weathering: breaking rock material down,review of science-grade-4 u04-1 day 58; day 94 retrieval; review of science-grade-4 u04-1,written,no
+science-grade-6,u04-1,94,term,sediment: loose pieces of rock or soil,review of science-grade-4 u04-1 day 58; day 94 retrieval; review of science-grade-4 u04-1,written,no
+science-grade-6,u04-1,93,term,layer order: lower formed earlier in an undisturbed column,"review of science-grade-4 u04-3 day 67, undisturbed layer order in the day 93 repair; review of science-grade-4 u04-3",written,no
+science-grade-6,u04-1,96,term,rate: change in a measurement each year,day 96; review of math unit rates (math days 45 to 51); day 96,written,yes
+science-grade-6,u04-1,92,model,"class Everest list: possible causes beside the record line each explains, spoken and scribed, marked tentative",day 92; revised in later sections; day 92,written,
+science-grade-6,u04-1,92,case,Mount Everest measured height and position record card,"unit anchor; 2015 report named in s04 field 10, source to check; day 92; day 92",written,
+science-grade-6,u04-1,94,case,mountain cards: heights and motion rates of several mountain regions,"base text reference cards, s04 field 10; days 94, 103; day 94",written,
+science-grade-6,u04-1,95,case,"earthquake catalog extract and mountain map at one scale, traced overlay",day 95; extract to make; invented belt map is the fallback; day 95,written,
+science-grade-6,u04-1,92,case,E92 Mount Tarn: rose 5 cm and moved 30 cm northeast in 20 years,invented for practice; exit only; day 92,written,
+science-grade-6,u04-1,94,case,E94 Vell Range: choose the record that tests a push from below,invented for practice; exit only; day 94,written,
+science-grade-6,u04-1,95,case,"E95 Orra island map, six zones of earthquakes and mountains",invented for practice; exit only; day 95,written,
+science-grade-6,u04-1,96,case,"E96 sites P, Q and flat site R: height-gain rates and a counter-case",invented for practice; exit only; unit plan field 5; day 96,written,
+science-grade-6,u04-2,97,routine,dated change line beside original model,review of science-grade-5 u01-2 day 5; E92 drawings revised days 97 and 100; review of science-grade-5 u01-2,written,
+science-grade-6,u04-2,97,term,energy transfer,"review of science-grade-6 u02-3, planned only, distinguish interior and surface energy on day 97; review of science-grade-6 u02-3",written,no
+science-grade-6,u04-2,98,term,deposition,"day 98, named on the layered sealed sample; day 98",written,yes
+science-grade-6,u04-2,98,term,compaction: pressure packs grains closer together,day 98,written,yes
+science-grade-6,u04-2,100,term,plate: a large piece of Earth's outer rock layer that moves slowly,"day 100; mantle mostly solid, no magma ocean; day 100",written,yes
+science-grade-6,u04-2,99,term,loading and slip: stuck plate edges build strain slowly and slip suddenly in an earthquake,days 99 and 100; day 99,written,yes
+science-grade-6,u04-2,101,term,"plate boundary motions: meeting, pulling apart, sliding past","day 101; boundary here is the plate sense, not unit 2's system boundary; day 101",written,yes
+science-grade-6,u04-2,97,model,interior model with an energy arrow from inside Earth,day 97,written,
+science-grade-6,u04-2,100,model,"plate model: stuck edge, loading, slip",day 100,written,
+science-grade-6,u04-2,98,investigation,sealed rock samples compared by lens and scaled grain image,day 98; paper path with images above 24 students per adult; day 98,written,
+science-grade-6,u04-2,99,investigation,"foam layers pressed slowly until they slip, slip measured with a ruler",day 99,written,
+science-grade-6,u04-2,98,material,sealed prepared rock samples,"first handling of sealed rock sets on day 98, hand lens separately reviewed; day 98",written,
+science-grade-6,u04-2,99,material,foam or soft clay layers in a shallow tray,first handled day 99; foam where sensitivities are named; day 99,written,
+science-grade-6,u04-2,97,case,deep-mine temperature record and volcano observations,day 97; source to check; day 97,written,
+science-grade-6,u04-2,97,case,"E97 Ost Island hot spring and borehole, 25 °C at 100 m, 85 °C at 2,000 m",invented for practice; exit only; day 97,written,
+science-grade-6,u04-2,98,case,"E98 rock drawn at 40 times, rounded grains in bands",invented for practice; exit only; day 98,written,
+science-grade-6,u04-2,99,case,"E99 block pulled by a stretching rubber band, jump at 31 s",invented for practice; exit only; day 99,written,
+science-grade-6,u04-2,100,case,"E100 two stations, one stuck 20 years then 3 m in seconds",invented for practice; exit only; day 100,written,
+science-grade-6,u04-2,101,case,"E101 two mapped sites, squeezed layers and offset bands",invented for practice; exit only; unit plan field 5; day 101,written,
 science-grade-6,u04-3,,term,melting,"review of science-grade-6 u03-3, planned only, apply a state change to molten rock on day 105",planned,no
 science-grade-6,u04-3,,term,uplift: land raised where plates meet,day 103,planned,yes
 science-grade-6,u04-3,,term,magma and lava,day 105,planned,yes
@@ -789,28 +789,28 @@ science-grade-6,u03-8,89,routine,revise the original in another color after indi
 science-grade-6,u03-8,89,case,EP pond pressure and cooling record returned for revision,"review of science-grade-6 u03-5, planned only, same assessment draft, no new case; review of science-grade-6 u03-5 day 74",written,
 science-grade-6,u03-8,89,case,EF coastal passage forecast returned with the personal weather log,"review of science-grade-6 u03-7, planned only, same assessment draft, no new case; review of science-grade-6 u03-7 day 83",written,
 science-grade-6,u03-8,89,case,E89 forest with partial ice recovery and continued plant loss,"unscored, invented for practice; day 89",written,
-science-grade-6,u04-1,,term,interaction: one system affects another,"review of science-grade-5 u05-1 day 85, land and water on day 94",planned,no
-science-grade-6,u04-1,,term,reservoir or store: a place where water is held,"review of science-grade-5 u05-3 day 92, ocean retrieval on day 94",planned,no
-science-grade-6,u04-1,,model,stability and change across different observation spans,"review of science-grade-2 u02-1 day 14, day 93 readiness response",planned,
-science-grade-6,u04-1,,routine,post related questions and return to them with evidence,"review of science-grade-6 u03-1, planned only, days 92 and 94",planned,
-science-grade-6,u04-1,,term,elevation above sea level,"review of science-grade-6 u03-8, planned only, day 92",planned,no
-science-grade-6,u04-1,,model,rainfall model with a system boundary and energy paths,"review of science-grade-6 u03-8, planned only, day 92",planned,
-science-grade-6,u04-1,,model,graph of change with units and a stated time span,"review of science-grade-6 u02-2, planned only, day 92",planned,
-science-grade-6,u04-1,,model,cause and effect distinguished from observation,"review of science-grade-6 u01-1, planned only, day 92",planned,
-science-grade-6,u04-1,,routine,check orientation and legends before overlaying records,"review of science-grade-6 u03-6, planned only, day 95",planned,
-science-grade-6,u04-1,,model,river-to-sea transport through the water cycle,"review of science-grade-6 u03-3, planned only, day 94",planned,
-science-grade-6,u04-1,,case,"paper deposits, widening crack and paired map belts","day 93 invented practice, separate from the day 91 items",planned,
-science-grade-6,u04-1,,case,sideways motion and annual projections for markers,"day 96 invented practice, never the two height-gain sites",planned,
-science-grade-6,u04-2,,term,conduction through touching material,"review of science-grade-6 u02-5, planned only, day 97",planned,no
-science-grade-6,u04-2,,routine,check sink capacity for simultaneous groups before handling,"review of science-grade-6 u03-2, planned only, days 98 and 99",planned,
-science-grade-6,u04-2,,material,hand lens,"review of science-grade-5 u01-2 day 6, sealed samples on day 98",planned,
-science-grade-6,u04-2,,term,dissolve: material spreads through water in parts too small to see,"review of science-grade-5 u01-2 day 5, scaled image on day 98",planned,no
-science-grade-6,u04-2,,term,cementation: minerals bind sediment grains together,"day 98, distinct from compaction",planned,yes
-science-grade-6,u04-2,,term,sedimentary rock: here sediment packed and bound together,"day 98, use structures without naming minerals",planned,yes
-science-grade-6,u04-2,,term,metamorphic rock: rock changed by heat or pressure while solid,"day 98, revisit deformation on day 107",planned,yes
-science-grade-6,u04-2,,term,mantle: mostly solid rock below the crust that flows slowly,"day 97, no global magma ocean",planned,yes
-science-grade-6,u04-2,,term,plate tectonics: model of Earth's moving plates,day 100,planned,yes
-science-grade-6,u04-2,,case,mountain cards supplemented by marker directions in plan view,"day 101, invented direction overlays only",planned,
+science-grade-6,u04-1,94,term,interaction: one system affects another,"review of science-grade-5 u05-1 day 85, land and water on day 94; review of science-grade-5 u05-1",written,no
+science-grade-6,u04-1,94,term,reservoir or store: a place where water is held,"review of science-grade-5 u05-3 day 92, ocean retrieval on day 94; review of science-grade-5 u05-3",written,no
+science-grade-6,u04-1,93,model,stability and change across different observation spans,"review of science-grade-2 u02-1 day 14, day 93 readiness response; review of science-grade-2 u02-1",written,
+science-grade-6,u04-1,92,routine,post related questions and return to them with evidence,"review of science-grade-6 u03-1, planned only, days 92 and 94; review of science-grade-6 u03-1",written,
+science-grade-6,u04-1,92,term,elevation above sea level,"review of science-grade-6 u03-8, planned only, day 92; review of science-grade-6 u03-8",written,no
+science-grade-6,u04-1,92,model,rainfall model with a system boundary and energy paths,"review of science-grade-6 u03-8, planned only, day 92; review of science-grade-6 u03-8",written,
+science-grade-6,u04-1,92,model,graph of change with units and a stated time span,"review of science-grade-6 u02-2, planned only, day 92; review of science-grade-6 u02-2",written,
+science-grade-6,u04-1,92,model,cause and effect distinguished from observation,"review of science-grade-6 u01-1, planned only, day 92; review of science-grade-6 u01-1",written,
+science-grade-6,u04-1,95,routine,check orientation and legends before overlaying records,used on day 95; review of science-grade-6 u03-6 day 81 (align map keys and orientation before comparing layers); review of science-grade-6 u03-6,written,
+science-grade-6,u04-1,94,model,river-to-sea transport through the water cycle,"review of science-grade-6 u03-3, planned only, day 94; review of science-grade-6 u03-3",written,
+science-grade-6,u04-1,93,case,"paper deposits, widening crack and paired map belts","day 93 invented practice, separate from the day 91 items; day 93",written,
+science-grade-6,u04-1,96,case,sideways motion and annual projections for markers,"day 96 invented practice, never the two height-gain sites; day 96",written,
+science-grade-6,u04-2,97,term,conduction through touching material,"review of science-grade-6 u02-5, planned only, day 97; review of science-grade-6 u02-5",written,no
+science-grade-6,u04-2,98,routine,check sink capacity for simultaneous groups before handling,"review of science-grade-6 u03-2, planned only, days 98 and 99; review of science-grade-6 u03-2",written,
+science-grade-6,u04-2,98,material,hand lens,"review of science-grade-5 u01-2 day 6, sealed samples on day 98; review of science-grade-5 u01-2",written,
+science-grade-6,u04-2,98,term,dissolve: material spreads through water in parts too small to see,"review of science-grade-5 u01-2 day 5, scaled image on day 98; review of science-grade-5 u01-2",written,no
+science-grade-6,u04-2,98,term,cementation: minerals bind sediment grains together,"day 98, distinct from compaction; day 98",written,yes
+science-grade-6,u04-2,98,term,sedimentary rock: here sediment packed and bound together,"day 98, use structures without naming minerals; day 98",written,yes
+science-grade-6,u04-2,98,term,metamorphic rock: rock changed by heat or pressure while solid,"day 98, revisit deformation on day 107; day 98",written,yes
+science-grade-6,u04-2,97,term,mantle: mostly solid rock below the crust that flows slowly,"day 97, no global magma ocean; day 97",written,yes
+science-grade-6,u04-2,100,term,plate tectonics: model of Earth's moving plates,day 100,written,yes
+science-grade-6,u04-2,101,case,mountain cards supplemented by marker directions in plan view,"day 101, invented direction overlays only; day 101",written,
 science-grade-6,u04-3,,term,"ridge: a raised chain, trench: a long narrow low feature of the seafloor","review of science-grade-4 u05-1 day 78, add formation and descent on day 106",planned,no
 science-grade-6,u04-3,,term,igneous rock: rock formed as molten material cools and solidifies,"day 105, linked to cooling observations",planned,yes
 science-grade-6,u04-3,,term,deformation: a change in rock shape,"days 102 to 107, solid changes kept distinct from melting",planned,yes
@@ -1140,3 +1140,39 @@ science-grade-6,u03-8,91,skill,"isolate mass or material, predict average motion
 science-grade-6,u03-8,91,case,"coin lid, vapor strip, solid tiles, chime and ring, wax and clay claim",Invented for practice. Solid comparison exit independent.,written,
 science-grade-6,u03-8,91,skill,"readiness on undisturbed order, stability over time and earthquake and mountain belts",review of science-grade-4 u04-3 days 67 and 70; review of science-grade-4 u05-1 day 77,written,
 science-grade-6,u03-8,91,case,"mud, sand and gravel column, widening crack, earthquake exception at C3",Invented for practice. Three independent readiness records for day 93.,written,
+science-grade-6,u04-1,92,case,Pine Dome backup and rain sketch with a cloud position claim,invented for practice,written,
+science-grade-6,u04-1,92,skill,separate one summit displacement from estimated annual changes,Compare spans and directions,written,
+science-grade-6,u04-1,92,model,system boundary around a summit and moving rock,review of science-grade-6 u02-1,written,
+science-grade-6,u04-1,92,term,evaporation: liquid water leaving into air,review of science-grade-6 u03-7,written,no
+science-grade-6,u04-1,92,term,average particle motion,review of science-grade-6 u03-1,written,no
+science-grade-6,u04-1,93,case,"Fresh records with grit below ash, tilting and a shared column on paired maps",invented practice and exit evidence,written,
+science-grade-6,u04-1,93,skill,align grid symbols and trace shared mountain and earthquake belts,review of science-grade-4 u05-1,written,
+science-grade-6,u04-1,93,routine,verify a readiness response beside the first mark,review of science-grade-6 u03-8,written,
+science-grade-6,u04-1,94,case,River to sea with fast channel and slow bay,invented for practice,written,
+science-grade-6,u04-1,94,case,"Pine, Ridge, Lake and Oak backup profiles",invented for practice,written,
+science-grade-6,u04-1,94,skill,compare vertical trends in common units against a stable reference,Keep directions and missing survey dates visible,written,
+science-grade-6,u04-1,95,case,backup paired north-up overlays with A1 and A2 in common,invented for practice,written,
+science-grade-6,u04-1,95,skill,compare aligned map layers without assigning a cause to overlap,review of science-grade-6 u03-6,written,
+science-grade-6,u04-1,95,term,overlap: sharing space,review of science-grade-6 u03-6,written,no
+science-grade-6,u04-1,96,notation,mm per year and cm per year,Rates keep direction and units,written,
+science-grade-6,u04-1,96,skill,partition measured displacement by years and project only under constant rate,Check by multiplication,written,
+science-grade-6,u04-1,96,term,projection: an expected outcome that still needs observations,review of science-grade-5 u06-6,written,no
+science-grade-6,u04-2,97,term,crust: the outer rock layer,Use in the cut through Earth,written,yes
+science-grade-6,u04-2,97,notation,dashed energy arrow,review of science-grade-6 u03-3,written,
+science-grade-6,u04-2,97,skill,extend a system to include interior energy with evidence and a limit,Compare local clues and the larger model,written,
+science-grade-6,u04-2,98,term,igneous rock: rock formed from cooled melt,Contrast with other samples,written,yes
+science-grade-6,u04-2,98,notation,scale bar for comparing grain widths,Use printed lengths together,written,
+science-grade-6,u04-2,98,case,microscopic rock edge retreat and dispersed material in water,invented for practice,written,
+science-grade-6,u04-2,98,skill,distinguish missing views from observed absence,review of science-grade-5 u05-2,written,
+science-grade-6,u04-2,99,case,invented Press sequence from 2 mm to 10 mm,Positions show an 8 mm change,written,
+science-grade-6,u04-2,99,notation,press count across and edge position in whole millimeters up,review of science-grade-6 u03-6,written,
+science-grade-6,u04-2,99,routine,parallel wash-capacity check before handling,review of science-grade-6 u03-2,written,
+science-grade-6,u04-2,99,skill,distinguish observed slip from change between readings,Count is not force or elapsed time,written,
+science-grade-6,u04-2,100,term,strain: change in shape or size,Rock can deform during loading,written,yes
+science-grade-6,u04-2,100,term,earthquake,review of science-grade-4 u05-1,written,no
+science-grade-6,u04-2,100,routine,dated change line beside original model,review of science-grade-6 u04-2 day 97,written,
+science-grade-6,u04-2,100,skill,revise a plate sketch with separate limits on maps and physical analogs,Use location and deformation evidence,written,
+science-grade-6,u04-2,101,skill,infer relative plate motion from paired marker directions,Test initial fits to elevation and quake records,written,
+science-grade-6,u04-2,101,model,two-line cross section and top view of relative motion,Distinguish vertical and sideways changes,written,
+science-grade-6,u04-2,101,routine,read map orientation and keys,review of science-grade-4 u05-1,written,
+science-grade-6,u04-1,94,case,"Dated height comparison, 840 m in 2018 and 841 m in 2023",Invented for practice during snapshot repair,written,
