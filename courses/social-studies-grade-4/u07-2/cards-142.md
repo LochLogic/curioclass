@@ -10,7 +10,7 @@ credit: Original Curio Class text; factual credits in sources.csv.
 
 ## MT
 
-Makah people sustain contemporary community life in their homeland. Some Makah artists sell their work today.
+Makah people maintain community life in their homeland today. Some artists sell their work.
 
 Source: Makah Tribe.
 
@@ -28,7 +28,7 @@ Source: National Park Service.
 
 ## PM-T
 
-After Mexican independence, California officials changed their allegiance from Spain to Mexico. Their institutions also changed.
+After Mexican independence, California passed into Mexican control.
 
 Source: National Park Service.
 
@@ -40,7 +40,7 @@ Source: California State Archives.
 
 ## CH-T
 
-Chinese immigrants sought gold and later helped build railroads, farms and towns.
+Chinese immigrants sought gold and helped build railroads, farms and towns.
 
 Source: California State Parks.
 
