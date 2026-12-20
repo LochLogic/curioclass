@@ -40,7 +40,7 @@ Read each dossier card aloud. Use paper strips and a pencil. Fold a page in half
 
 ## Unsettled facts for the day writers
 
-- The law card (Massachusetts, 1641) and the Atkins record (free Black resident, 1645 to 1705, bought a house in 1670) are from the Boston exhibit (U5R). Atkins was read in a page summary only: reread the page before the day 120 packet is printed.
+- The law card (Massachusetts, 1641) and the Atkins record (free Black resident, 1645 to 1705, bought a house in 1670) are from the Boston exhibit (U5R). The marker on the live page was read on 2026-11-21: she bought a house on the site in 1670 (U5R).
 - Nothing from the Smithsonian page is used (refused). Day 99 reads only Waterhouse's sword line (U5AI); his open-houses line is held for dossier A (U5R8). The report's slur is never printed or read.
 - The marked line on the day 118 claim sheet is the writing exit. Return it with a cue on day 119.
 - Q4's drawing shows water drawn from a well and butter churned by hand. Day 110 used light and washing, so the end item is a different case.

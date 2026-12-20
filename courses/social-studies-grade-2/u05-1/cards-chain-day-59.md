@@ -22,7 +22,7 @@ Two possible reasons on cards for Anna (from the day 58 card): "to be with famil
 
 ## On your own: cut cards
 
-Cut cards from three stories, each in three pieces (reason, move, afterward), mixed:
+Cut cards from three stories, each in three pieces (reason, move, afterward), mixed. Each piece is a small picture with a label of one to three words, because children order them alone and read labels only; the teacher reads the stories aloud first:
 - **Fenn** is offered a job in a shop by a cousin. Fenn moves to the shop town. Afterward, Fenn sells cheese.
 - **Cass** lives in a dry town. The only well in Cass's town runs dry, and no water can be brought in. Cass's family leaves. Afterward, they live in a town by a river with plenty of water.
 - **Dov**'s family likes the lake. A house by the lake costs less than their house. They move to the lake town. Afterward, Dov learns to fish.

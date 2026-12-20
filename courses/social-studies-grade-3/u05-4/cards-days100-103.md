@@ -22,7 +22,7 @@ Place 1620 on the wall strip. Three bands: St. Augustine from 1565, Jamestown fr
 - A church member (source): Leiden Separatists planned the crossing. They worshiped in their own way, apart from the Church of England. (Pilgrim Hall, U5J; Plimoth Patuxet Museums, U5AD.)
 - A hired worker (source): some passengers were hired. John Alden was hired as a cooper. (U5J.)
 - A family (source): many families came with children. (U5J.)
-- Nell, a made-up church member, worshiped in her church's own way, apart from the Church of England.
+- Nell is a made-up church member. She worshiped in her church's own way.
 - Kit, a made-up hired worker, came to work for a master and earn land.
 - Mara, a made-up child, came with her family.
 
@@ -30,7 +30,7 @@ Sort the six cards into church members, hired workers and families. Name each gr
 
 ## The crossing
 
-The Mayflower left Plymouth, England in September 1620 and anchored near the tip of Cape Cod on 11 November 1620, in the calendar of that time. (Plimoth Patuxet Museums, Mayflower, U5L; the Compact text, U5P.) Children trace the route on a fresh map: tail at England, arrow across the Atlantic, head at Cape Cod. Plymouth was built on Wampanoag land. (Mashpee timeline, U5E.)
+The Mayflower left Plymouth, England in September 1620. It anchored near Cape Cod on 11 November 1620, in the calendar of that time. (Plimoth Patuxet Museums, Mayflower, U5L; the Compact text, U5P.) Children trace the route on a fresh map: tail at England, arrow across the Atlantic, head at Cape Cod. Plymouth was built on Wampanoag land. (Mashpee timeline, U5E.)
 
 ## Record card (kept in the folder)
 
@@ -55,7 +55,7 @@ Self-government means the people of a group make the rules for the group.
 
 ## The Compact, a labeled summary
 
-Made by Curio Class from the Avalon text (U5P). Signed at Cape Cod on 11 November 1620, in the calendar of that time, the day the ship anchored. The people who signed agreed to form a body to make just and equal laws for the colony.
+Made by Curio Class from the Avalon text (U5P). Signed at Cape Cod on 11 November 1620. That is the calendar of that time. It was the day the ship anchored. The people who signed agreed to make just and equal laws for the colony.
 
 Fill the table. Who made it: the signers. Who it reaches: the people of the colony who signed. The class says what it did not say.
 
@@ -79,7 +79,7 @@ Source: about half of the passengers died in the first winter. (Pilgrim Hall, U5
 
 Three made-up family records: the Hale family's garden failed; the Pruitt family's house stayed cold; the Moss family walked far for water.
 
-In the Hale example Mr. Hale dug, Mrs. Hale saved seeds and Ned carried water. In the Pruitt example a child fetched sticks, a woman patched gaps and a man tended the fire. Show jobs together. Read Moss, Wick and Dunn independently on the student page. No row belongs to men alone.
+In the Hale example Mr. Hale dug, Mrs. Hale saved seeds and Ned carried water. In the Pruitt example a child fetched sticks. A woman patched gaps. A man tended the fire. Show jobs together. Read Moss, Wick and Dunn independently on the student page. No row belongs to men alone.
 
 Record sentence, kept in the folder: one hardship and who faced it.
 
@@ -94,17 +94,17 @@ Place 1621 on the wall strip. One year after 1620, one tenth of an interval.
 ## Samoset and Ousamequin
 
 Samoset was an Abenaki sagamore from Maine. He greeted Plymouth in English in March 1621. (Pilgrim Hall Museum, Samoset, U5K.)
-Ousamequin was the Great Sachem of the Wampanoag. English records call him Massasoit. In summer 1621 two colonists visited his town, Pokanoket, with a guide, to cement an alliance. (Pilgrim Hall, U5I.)
+Ousamequin was the Great Sachem of the Wampanoag. English records call him Massasoit. In summer 1621 two colonists visited his town, Pokanoket, to cement an alliance. (Pilgrim Hall, U5I.)
 
 Alliance: two groups agree to help each other. Two clubs, made up, agree to share a pool.
 
-Leader cards. Ousamequin: Wampanoag; Great Sachem; decision: made an alliance with Plymouth. William Bradford: Plymouth colonist; leader; decision: the page names none, so leave blank.
+Leader cards. Ousamequin: Wampanoag; Great Sachem; decision: made an alliance with Plymouth. William Bradford: Plymouth colonist and leader; decision: the page names none, so leave blank.
 
 ## The harvest gathering
 
 In autumn 1621 a harvest gathering lasted three days at Plymouth. Edward Winslow, a colonist, wrote that Massasoit came with some ninety men. The only eyewitness account we have was written from the English side. (Plimoth Patuxet Museums and Pilgrim Hall Museum, U5Y.) It is not called the first Thanksgiving. No costume and no play-acting. The Wampanoag live today and tell their own history.
 
-From Wampanoag people today: in 2021 Earl Mills Sr., also called Chief Flying Eagle, was chief of the Mashpee Wampanoag. He said his people give thanks for everything, every day. He also said, "we're still here." (NPR, 25 November 2021, U5AJ.)
+From Wampanoag people today. In 2021 Earl Mills Sr. was chief of the Mashpee Wampanoag. He is also called Chief Flying Eagle. He said his people give thanks for everything, every day. He also said, "we're still here." (NPR, 25 November 2021, U5AJ.)
 
 ## Later relations: the Wabanaki
 
