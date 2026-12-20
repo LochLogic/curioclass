@@ -1,0 +1,13 @@
+---
+piece: blank
+course: health-grades-k-to-2
+unit: 8.1
+stretch: 8
+version: draft 1
+credit: ours
+teacher_note: Keep covered until 6a. Ava is hungry and thirsty before music practice. Here are crackers, an orange, toast and water. All are fine for Ava. Everything is available for both choices.
+---
+
+# Day 45 · 6a
+
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="338" viewBox="0 0 216 338" style="width:100%;height:auto;max-width:5.68in" role="img" aria-label="Picture panels" fill="none" stroke="#16384a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(1 1) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M9 44Q11 27 25 27T41 44Z M15 13Q24 3 35 13"/><circle cx="25" cy="16" r="10"/></g></g><g transform="translate(55 1) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M16 36V12L40 6V31M16 18L40 12"/><circle cx="10" cy="36" r="6"/><circle cx="34" cy="31" r="6"/></g></g><g transform="translate(109 1) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"></g></g><g transform="translate(163 1) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"></g></g><g transform="translate(1 56) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M9 6H41L38 25L41 44H9L12 25ZM10 12H40M10 38H40"/><circle cx="25" cy="25" r="9"/><circle cx="22" cy="22" r="1"/><circle cx="28" cy="26" r="1"/></g></g><g transform="translate(55 56) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M24 12Q27 3 40 6Q37 14 24 12M12 27L13 28M17 32L18 33"/><circle cx="25" cy="28" r="16"/></g></g><g transform="translate(109 56) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M12 43V24C-9 3 58 3 38 24V43ZM17 37H33V20Q25 11 17 20Z"/></g></g><g transform="translate(163 56) scale(1)"><rect width="52" height="52" rx="5" stroke="#75949b" stroke-width="1"/><g transform="translate(1 1) scale(1)"><path d="M9 7H41L36 43H14ZM12 22Q20 18 25 22T38 22"/></g></g><rect x="2" y="111" width="212" height="53" rx="4" stroke-width="1"/><rect x="2" y="168" width="212" height="53" rx="4" stroke-width="1"/><rect x="2" y="225" width="212" height="53" rx="4" stroke-width="1"/><rect x="2" y="282" width="212" height="53" rx="4" stroke-width="1"/></svg>
