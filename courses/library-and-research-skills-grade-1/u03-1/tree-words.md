@@ -14,5 +14,5 @@ teacher_note: Cut apart. Shuffle two copies per child with spare words. Keep eve
 |---|---|---|
 
 
-| in | Gate |
-|---|---|
+| in | a | Gate |
+|---|---|---|

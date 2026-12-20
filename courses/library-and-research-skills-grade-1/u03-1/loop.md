@@ -4,11 +4,13 @@ course: library-and-research-skills-grade-1
 unit: 3.1
 version: draft
 credit: Curio Class
-teacher_note: Keep the front hidden while reading the inside.
+teacher_note: The first printed line is the page heading, not part of the front. The front reads by Jo, then Loop. Keep it hidden while reading the inside.
 ---
+# Mock cover
+
 by Jo
 
-# Loop
+**Loop**
 
 ---
 
