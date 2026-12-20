@@ -116,6 +116,8 @@ Record each part once. Carry day 31 ratings unchanged. Keep toss counts separate
 
 ## Day 32 calls
 
+Give the made-up scene first: Imagine a partner with a scarf across from you.
+
 **E1a** Roll to the floor target.
 
 **E2a** Catch my three tosses from your spot.
@@ -125,6 +127,8 @@ Record each part once. Carry day 31 ratings unchanged. Keep toss counts separate
 **E3a2** How does that help you?
 
 ## Day 33 calls
+
+Give the made-up scene first: Imagine a partner with a scarf across from you.
 
 **E1b** Roll the ball to the circle on the floor.
 

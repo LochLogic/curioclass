@@ -146,4 +146,4 @@ Give only the matching call at a new empty spot.
 
 **X59f** Show your turn change here.
 
-At home in the US, the national child abuse hotline offers help with abuse concerns. Call or text 988 for crisis support.
+At home, get help with a disclosure. Do not handle it alone. In the US, the national child abuse hotline offers help with abuse concerns. Call or text 988 for crisis support.

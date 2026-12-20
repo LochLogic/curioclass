@@ -24,7 +24,7 @@ Copy for each five. Use shown, shown with help or not yet seen. Leave unseen act
 
 ## Rotating watches
 
-Watch a different pair in each set daily through day 39. Record only what you see or hear. Use extra rows for the next six on days 41 and 42. Keep retries separate.
+Watch a different pair in each set daily through day 39. On the shorter path, watch the day 38 pairs on day 39 and mark them as practice. Record only what you see or hear. Use extra rows for the next six on days 41 and 42. Keep retries separate.
 
 | Day | Name | Task | Cue | First try | Help | Retry |
 |---|---|---|---|---|---|---|
