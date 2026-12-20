@@ -1045,3 +1045,36 @@ s02-W37a,2,2.4,37,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is the sum of 
 s02-W37b,2,2.4,37,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 5?,13,18-5,13,,,,,,,m2-fluency-within-20
 s02-W38a,2,2.4,38,practice,1,2.NBT.B.5,written-add,Warm-up,key,What is 57 + 25?,82,57+25,82,,,,,,,m2-fluency-within-100
 s02-W38b,2,2.4,38,practice,2,2.NBT.B.5,written-subtract,Warm-up,key,What is 85 − 32?,53,85-32,53,,,,,,,m2-fluency-within-100
+s03-W39a,3,3.1,39,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 8 + 8?,16,8+8,16,,,,,,,m2-fluency-within-20
+s03-W39b,3,3.1,39,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 14 − 7?,7,14-7,7,,,,,,,m2-fluency-within-20
+s03-P39,3,3.1,39,practice,3,2.MD.A.2,unit-size,Practice,teacher,Why can both counts fit?,Both rows cover the same path. One long piece covers two short pieces.,,,,,Accept a spoken or pointed comparison of the spans along the same path.,Matches one long piece to two short pieces.|Claims larger pieces need a larger count.,,,m2-unit-size
+s03-P39-A,3,3.1,39,practice,4,2.NBT.B.5,add-within-100,Return,key,What is 38 + 27?,65,38+27,65,,,,,,,m2-fluency-within-100
+s03-P39-D,3,3.1,39,practice,5,2.OA.A.1,take-from,Return,key,A box holds 76 clips. Take out 22. How many stay?,54,76-22,54,,,,,,,m2-one-step-problems
+s03-P39-G,3,3.1,39,practice,6,2.NBT.B.6,four-addends,Return,key,What is 21 + 13 + 24 + 12?,70,21+13+24+12,70,,,,,,,m2-add-four-two-digit
+s03-P39-B,3,3.1,39,practice,7,2.NBT.B.5,subtract-within-100,Return,key,What is 72 − 29?,43,72-29,43,,,,,,,m2-fluency-within-100
+s03-P39-E,3,3.1,39,practice,8,2.OA.A.1,compare,Return,key,"A has 27 dots, 52 fewer than B. How many does B have?",79,27+52,79,,,,,,,m2-one-step-problems
+s03-W40a,3,3.1,40,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 68 − 32?,36,68-32,36,,,,,,,m2-fluency-within-100
+s03-P40,3,3.1,40,practice,2,2.MD.A.1,select-measure,Practice,key,How many centimeter spaces cover the peg?,4 spaces.,1+1+1+1,4,,,,,,,m2-measure-with-tools
+s03-P40-C,3,3.1,40,practice,3,2.NBT.B.5,subtract-within-100,Return,key,What is 74 − 26?,48,74-26,48,,,,,,,m2-fluency-within-100
+s03-P40-F,3,3.1,40,practice,4,2.OA.A.1,two-step,Return,key,Start with 35 dots. Add 23. Erase 12. How many remain?,46,35+23-12,46,,,,,,,m2-two-step-problems
+s03-P40-H,3,3.1,40,practice,5,2.NBT.B.5,add-within-100,Return,teacher,Why can you regroup the ones in 47 + 34?,Ten ones equal one ten. Seven tens and eleven ones are 81.,47+34,81,,,Look for an explanation that exchanging ten ones for a ten leaves the total unchanged.,"Ten ones are worth one ten, so I still have 81.|Says to add without a reason.",,,m2-fluency-within-100
+s03-P40-I,3,3.1,40,practice,6,2.OA.A.1,take-apart,Return,key,Split 59 dots into 37 and the rest. How many remain?,22,59-37,22,,,,,,,m2-one-step-problems
+s03-W41a,3,3.1,41,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 7?,13,6+7,13,,,,,,,m2-fluency-within-20
+s03-W41b,3,3.1,41,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 8?,10,18-8,10,,,,,,,m2-fluency-within-20
+s03-P41,3,3.1,41,practice,3,2.MD.A.1,select-measure,Practice,teacher,What lies between neighboring marks on this ruler?,One space one centimeter long.,,,,,Look for a bracket enclosing exactly the space between neighboring lines and its centimeter label.,Brackets one centimeter.|Counts both boundary lines.,,,m2-measure-with-tools
+s03-P41-gap,3,3.1,41,practice,4,2.OA.A.1,compare,Repair,key,How much farther does 83 reach than 32?,51 units. 32 + □ = 83.,83-32,51,,,,,,,m2-one-step-problems
+s03-W42a,3,3.1,42,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What is 27 + 34?,61,27+34,61,,,,,,,m2-fluency-within-100
+s03-P42,3,3.1,42,practice,2,2.MD.A.3,estimate-length,Practice,teacher,About how long is the eraser in centimeters?,About 6 cm using three touching two-centimeter spans.,2+2+2,6,,,Check the pictured benchmark before the ruler is shown. Accept reasonable approximations.,Shows three spans of 2 cm and predicts about 6 cm.|Counts four boundaries as spans.,,,m2-measure-with-tools
+s03-W43a,3,3.1,43,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 7 + 4?,11,7+4,11,,,,,,,m2-fluency-within-20
+s03-W43b,3,3.1,43,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 9?,9,18-9,9,,,,,,,m2-fluency-within-20
+s03-P43,3,3.1,43,practice,3,2.MD.A.1,select-measure,Practice,teacher,Which tool would you use for each edge?,A short ruler for the comb and a meter stick for the long strip. Accept justified alternatives.,,,,,Accept any justified choice that reaches the endpoints accurately. Consider handling and repeated starts.,Chooses the meter stick for the long edge because it reaches in one placement.|Names tools without showing how they fit.,,,m2-measure-with-tools
+s03-W44a,3,3.2,44,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 91 − 27?,64,91-27,64,,,,,,,m2-fluency-within-100
+s03-W45a,3,3.2,45,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 6 + 4?,10,6+4,10,,,,,,,m2-fluency-within-20
+s03-W45b,3,3.2,45,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 17 − 7?,10,17-7,10,,,,,,,m2-fluency-within-20
+s03-W46a,3,3.2,46,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What is 39 + 32?,71,39+32,71,,,,,,,m2-fluency-within-100
+s03-P46,3,3.2,46,practice,2,2.MD.A.3,estimate-length,Practice,teacher,About how many inches across the spool?,About 2 inches using two touching spans.,,,,,Accept reasonable inch predictions supported by repeats of the known inch before any measuring.,Marks about two spans labeled inches.|Uses smaller centimeter spaces and labels them inches.,,,m2-measure-with-tools
+s03-W47a,3,3.2,47,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 5 + 5?,10,5+5,10,,,,,,,m2-fluency-within-20
+s03-W47b,3,3.2,47,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 17 − 4?,13,17-4,13,,,,,,,m2-fluency-within-20
+s03-P47,3,3.2,47,practice,3,2.MD.A.2,unit-size,Practice,key,How many inch spaces fill this foot?,12 inches cover one foot.,12,12,,,,,,,m2-unit-size
+s03-W48a,3,3.2,48,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 86 − 27?,59,86-27,59,,,,,,,m2-fluency-within-100
+s03-P48,3,3.2,48,practice,2,2.MD.A.4,measure-difference,Practice,key,How long is the edge from 54 to 74?,20 cm.,74-54,20,,,,,,,m2-length-difference
