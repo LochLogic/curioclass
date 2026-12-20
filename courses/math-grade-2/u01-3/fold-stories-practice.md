@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 1.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Show one person’s still panel per scene. Compare the two readings and discuss why Ria is larger in both. Children may draw their own tapes.
+teacher_note: The sheet prints both amounts: children fold the unknown person’s half under and unfold it only to check. Show one person’s still panel per scene. Compare the two readings and discuss why Ria is larger in both. Children may draw their own tapes.
 ---
 # Paper panels for comparisons
 

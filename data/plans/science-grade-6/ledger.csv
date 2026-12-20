@@ -262,32 +262,32 @@ science-grade-6,u04-2,98,case,"E98 rock drawn at 40 times, rounded grains in ban
 science-grade-6,u04-2,99,case,"E99 block pulled by a stretching rubber band, jump at 31 s",invented for practice; exit only; day 99,written,
 science-grade-6,u04-2,100,case,"E100 two stations, one stuck 20 years then 3 m in seconds",invented for practice; exit only; day 100,written,
 science-grade-6,u04-2,101,case,"E101 two mapped sites, squeezed layers and offset bands",invented for practice; exit only; unit plan field 5; day 101,written,
-science-grade-6,u04-3,,term,melting,"review of science-grade-6 u03-3, planned only, apply a state change to molten rock on day 105",planned,no
-science-grade-6,u04-3,,term,uplift: land raised where plates meet,day 103,planned,yes
-science-grade-6,u04-3,,term,magma and lava,day 105,planned,yes
-science-grade-6,u04-3,,term,crystallization: crystals grow as melted rock cools to solid,day 105,planned,yes
-science-grade-6,u04-3,,term,ridge and trench: seafloor forms at a ridge and descends at a trench,day 106,planned,yes
-science-grade-6,u04-3,,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",day 107; carried to sections 4.4 and 4.5,planned,
-science-grade-6,u04-3,,investigation,"foam layers moved three ways: meeting, pulling apart, sliding past",day 102,planned,
-science-grade-6,u04-3,,case,"Atlantic seafloor age contours and trench cross-section model, redrawn",days 106 and 107; s04 field 10,planned,
-science-grade-6,u04-3,,case,"E102 sand on two boards, trials X, Y, Z",invented for practice; exit only,planned,
-science-grade-6,u04-3,,case,E103 Station 1 rising and Station 2 sinking at two boundaries,invented for practice; exit only,planned,
-science-grade-6,u04-3,,case,"E104 Peak S, unchanged height with equal uplift and removal",invented for practice; exit only,planned,
-science-grade-6,u04-3,,case,E105 Kell Island lava flow cooled to rock,invented for practice; exit only,planned,
-science-grade-6,u04-3,,case,"E106 Teal Sea floor ages by distance, Lines M and N",invented for practice; exit only,planned,
-science-grade-6,u04-3,,case,E107 ridge record and trench record on one plate,invented for practice; exit only; unit plan field 5,planned,
-science-grade-6,u04-4,,term,"relative age: older and younger from position, dates from separate evidence",day 110,planned,yes
-science-grade-6,u04-4,,term,ratio scale: one length stands for a fixed span of time,day 111; review of math ratios,planned,yes
-science-grade-6,u04-4,,model,Earth history strip at 1 meter for a billion years,"day 111, one possible student scale, kept unscored beside T",planned,
-science-grade-6,u04-4,,investigation,"continent cut-outs fitted by shelf edge, then rock and fossil matches",day 109,planned,
-science-grade-6,u04-4,,investigation,layer and fossil cards ordered on a strip,day 110,planned,
-science-grade-6,u04-4,,material,"paper timeline strip, meter ruler and event cards",first handled day 111,planned,
-science-grade-6,u04-4,,case,"Cedar Basin packet: column, folding, valley, dates, surface-change observations",invented for practice; items G and T only,planned,
-science-grade-6,u04-4,,case,E108 Brann Range,invented for practice; exit only,planned,
-science-grade-6,u04-4,,case,E109 continents Ardo and Bel,invented for practice; exit only,planned,
-science-grade-6,u04-4,,case,E110 folded column under flat limestone,invented for practice; exit only,planned,
-science-grade-6,u04-4,,case,"E111 town history strip, 1 cm for 100 years",invented for practice; exit only,planned,
-science-grade-6,u04-4,,case,E112 600-kilometer inland belt and two reconstructions,invented for practice; exit only; unit plan field 5,planned,
+science-grade-6,u04-3,105,term,melting,"review of science-grade-6 u03-3, planned only, apply a state change to molten rock on day 105; review of science-grade-6 u03-3 day 66",written,no
+science-grade-6,u04-3,103,term,uplift: land raised where plates meet,day 103,written,yes
+science-grade-6,u04-3,105,term,magma and lava,day 105,written,yes
+science-grade-6,u04-3,105,term,crystallization: crystals grow as melted rock cools to solid,day 105,written,yes
+science-grade-6,u04-3,106,term,ridge and trench: seafloor forms at a ridge and descends at a trench,day 106,written,yes
+science-grade-6,u04-3,107,model,"linked rock and plate model: interior energy, melting, crystallization and deformation as three separate arrows",day 107; carried to sections 4.4 and 4.5; day 107,written,
+science-grade-6,u04-3,102,investigation,"foam layers moved three ways: meeting, pulling apart, sliding past",day 102,written,
+science-grade-6,u04-3,106,case,"Atlantic seafloor age contours and trench cross-section model, redrawn",days 106 and 107; s04 field 10; day 106,written,
+science-grade-6,u04-3,102,case,"E102 sand on two boards, trials X, Y, Z",invented for practice; exit only; day 102,written,
+science-grade-6,u04-3,103,case,E103 Station 1 rising and Station 2 sinking at two boundaries,invented for practice; exit only; day 103,written,
+science-grade-6,u04-3,104,case,"E104 Peak S, unchanged height with equal uplift and removal",invented for practice; exit only; day 104,written,
+science-grade-6,u04-3,105,case,E105 Kell Island lava flow cooled to rock,invented for practice; exit only; day 105,written,
+science-grade-6,u04-3,106,case,"E106 Teal Sea floor ages by distance, Lines M and N",invented for practice; exit only; day 106,written,
+science-grade-6,u04-3,107,case,E107 ridge record and trench record on one plate,invented for practice; exit only; unit plan field 5; day 107,written,
+science-grade-6,u04-4,110,term,"relative age: older and younger from position, dates from separate evidence",day 110,written,yes
+science-grade-6,u04-4,111,term,ratio scale: one length stands for a fixed span of time,day 111; review of math ratios; day 111,written,yes
+science-grade-6,u04-4,111,model,Earth history strip at 1 meter for a billion years,"day 111, one possible student scale, kept unscored beside T; day 111",written,
+science-grade-6,u04-4,109,investigation,"continent cut-outs fitted by shelf edge, then rock and fossil matches",day 109,written,
+science-grade-6,u04-4,110,investigation,layer and fossil cards ordered on a strip,day 110,written,
+science-grade-6,u04-4,111,material,"paper timeline strip, meter ruler and event cards",first handled day 111; day 111,written,
+science-grade-6,u04-4,112,case,"Cedar Basin packet: column, folding, valley, dates, surface-change observations",invented for practice; items G and T only; day 112,written,
+science-grade-6,u04-4,108,case,E108 Brann Range,invented for practice; exit only; day 108,written,
+science-grade-6,u04-4,109,case,E109 continents Ardo and Bel,invented for practice; exit only; day 109,written,
+science-grade-6,u04-4,110,case,E110 folded column under flat limestone,invented for practice; exit only; day 110,written,
+science-grade-6,u04-4,111,case,"E111 town history strip, 1 cm for 100 years",invented for practice; exit only; day 111,written,
+science-grade-6,u04-4,112,case,E112 600-kilometer inland belt and two reconstructions,invented for practice; exit only; unit plan field 5; day 112,written,
 science-grade-6,u04-5,,term,dissolve: material spreads through water in parts too small to see,"review of science-grade-5 u01-2 day 5; limestone dissolution, day 113",planned,no
 science-grade-6,u04-5,,term,groundwater,"review of science-grade-6 u03-3, planned only, use the written grade 5 definition on day 113",planned,no
 science-grade-6,u04-5,,term,rock cycle: rock material changes by more than one route and is never used up,"day 114, first assembled",planned,yes
@@ -811,22 +811,22 @@ science-grade-6,u04-2,98,term,metamorphic rock: rock changed by heat or pressure
 science-grade-6,u04-2,97,term,mantle: mostly solid rock below the crust that flows slowly,"day 97, no global magma ocean; day 97",written,yes
 science-grade-6,u04-2,100,term,plate tectonics: model of Earth's moving plates,day 100,written,yes
 science-grade-6,u04-2,101,case,mountain cards supplemented by marker directions in plan view,"day 101, invented direction overlays only; day 101",written,
-science-grade-6,u04-3,,term,"ridge: a raised chain, trench: a long narrow low feature of the seafloor","review of science-grade-4 u05-1 day 78, add formation and descent on day 106",planned,no
-science-grade-6,u04-3,,term,igneous rock: rock formed as molten material cools and solidifies,"day 105, linked to cooling observations",planned,yes
-science-grade-6,u04-3,,term,deformation: a change in rock shape,"days 102 to 107, solid changes kept distinct from melting",planned,yes
-science-grade-6,u04-3,,case,changing-height profiles with different uplift and removal rates,"day 104, invented practice with no balanced case",planned,
-science-grade-6,u04-3,,case,volcanic flow observations sorted by evidence of cooling and crystal growth,"day 105, base lesson 7, invented fallback",planned,
-science-grade-6,u04-4,,term,continental edge and coastline are different mapped features,"review of science-grade-4 u05-1 day 79, shelf fits on day 109",planned,no
-science-grade-6,u04-4,,term,"fossil, layer, older, younger, undisturbed","review of science-grade-4 u04-3 day 68, days 109 and 110",planned,no
-science-grade-6,u04-4,,term,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-5 u02-1 day 18, layer placements and inland belt",planned,no
-science-grade-6,u04-4,,routine,justify a placement using a cited observation,"review of science-grade-6 u02-5, planned only, day 112",planned,
-science-grade-6,u04-4,,term,continental shelf: submerged margin of a continent,"day 109, compare multiple fits",planned,yes
-science-grade-6,u04-4,,term,strata: layers of rock,day 110,planned,yes
-science-grade-6,u04-4,,term,superposition: lower layers in an undisturbed stack formed earlier,"day 110, new name for day 93 reasoning",planned,yes
-science-grade-6,u04-4,,term,geologic time scale: organizes Earth history using rock and fossil evidence,"days 110 and 111, distinguish dates from order",planned,yes
-science-grade-6,u04-4,,term,billion: a thousand million,day 111,planned,yes
-science-grade-6,u04-4,,case,inland belt with compressed bands and a gap,"day 112, lesson 12 or invented fallback, no paired reconstructions",planned,
-science-grade-6,u04-4,,investigation,scale Earth history and locate six events with removable cards,"day 111, individual paper scale retained without points",planned,
+science-grade-6,u04-3,106,term,"ridge: a raised chain, trench: a long narrow low feature of the seafloor","review of science-grade-4 u05-1 day 78, add formation and descent on day 106; review of science-grade-4 u05-1 day 78",written,no
+science-grade-6,u04-3,105,term,igneous rock: rock formed as molten material cools and solidifies,"day 105, linked to cooling observations; review of science-grade-6 u04-2 day 98",written,yes
+science-grade-6,u04-3,102,term,deformation: a change in rock shape,"days 102 to 107, solid changes kept distinct from melting; day 102",written,yes
+science-grade-6,u04-3,104,case,changing-height profiles with different uplift and removal rates,"day 104, invented practice with no balanced case; day 104",written,
+science-grade-6,u04-3,105,case,volcanic flow observations sorted by evidence of cooling and crystal growth,"day 105, base lesson 7, invented fallback; day 105",written,
+science-grade-6,u04-4,109,term,continental edge and coastline are different mapped features,"review of science-grade-4 u05-1 day 79, shelf fits on day 109; review of science-grade-4 u05-1 day 79",written,no
+science-grade-6,u04-4,110,term,"fossil, layer, older, younger, undisturbed","review of science-grade-4 u04-3 day 68, days 109 and 110; review of science-grade-4 u04-3 day 68",written,no
+science-grade-6,u04-4,110,term,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-5 u02-1 day 18, layer placements and inland belt; review of science-grade-5 u02-1 day 18",written,no
+science-grade-6,u04-4,112,routine,justify a placement using a cited observation,"review of science-grade-6 u02-5, planned only, day 112; application to a folded band taught here, review of science-grade-6 u02-5 day 43 for the frame",written,
+science-grade-6,u04-4,109,term,continental shelf: submerged margin of a continent,"day 109, compare multiple fits; day 109",written,yes
+science-grade-6,u04-4,110,term,strata: layers of rock,day 110,written,yes
+science-grade-6,u04-4,110,term,superposition: lower layers in an undisturbed stack formed earlier,"day 110, new name for day 93 reasoning; day 110",written,yes
+science-grade-6,u04-4,110,term,geologic time scale: organizes Earth history using rock and fossil evidence,"days 110 and 111, distinguish dates from order; day 110",written,yes
+science-grade-6,u04-4,111,term,billion: a thousand million,day 111,written,yes
+science-grade-6,u04-4,112,case,inland belt with compressed bands and a gap,"day 112, lesson 12 or invented fallback, no paired reconstructions; day 112",written,
+science-grade-6,u04-4,111,investigation,scale Earth history and locate six events with removable cards,"day 111, individual paper scale retained without points; day 111",written,
 science-grade-6,u04-5,,term,glacier: a slowly moving mass of land ice,"review of science-grade-5 u05-3 day 92, ice transport on day 113",planned,no
 science-grade-6,u04-5,,term,groundwater: water in spaces below the land surface,"review of science-grade-5 u05-3 day 92, day 113 cave evidence",planned,no
 science-grade-6,u04-5,,model,surface transport linked to the water cycle and gravity,"review of science-grade-6 u03-3, planned only, days 113 and 114",planned,
@@ -1176,3 +1176,41 @@ science-grade-6,u04-2,101,skill,infer relative plate motion from paired marker d
 science-grade-6,u04-2,101,model,two-line cross section and top view of relative motion,Distinguish vertical and sideways changes,written,
 science-grade-6,u04-2,101,routine,read map orientation and keys,review of science-grade-4 u05-1,written,
 science-grade-6,u04-1,94,case,"Dated height comparison, 840 m in 2018 and 841 m in 2023",Invented for practice during snapshot repair,written,
+science-grade-6,u04-3,102,term,"plate boundary motions: meeting, pulling apart, sliding past",review of science-grade-6 u04-2 day 101,written,no
+science-grade-6,u04-3,102,model,two-line cross section and top view of relative motion,review of science-grade-6 u04-2 day 101,written,
+science-grade-6,u04-3,102,skill,measure a still profile in whole millimeters from the tray base,day 102,written,
+science-grade-6,u04-3,102,case,Foam profiles backup with ink marks and raised join,invented for practice,written,
+science-grade-6,u04-3,103,term,compression: squeezing rock,day 103,written,yes
+science-grade-6,u04-3,103,term,rate: change in a measurement each year,review of science-grade-6 u04-1 day 96,written,no
+science-grade-6,u04-3,103,term,elevation: height above sea level,review of science-grade-6 u03-8 day 87,written,no
+science-grade-6,u04-3,103,skill,estimate a time span from a positive vertical rate and test the steady-rate assumption,day 103,written,
+science-grade-6,u04-3,103,case,Rise spans with markers L and V and four converging boundaries,invented for practice,written,
+science-grade-6,u04-3,104,model,mountain height change as uplift minus thickness removed over the same interval,day 104,written,
+science-grade-6,u04-3,104,notation,graph of signed yearly summit changes above and below zero,day 104,written,
+science-grade-6,u04-3,104,term,erosion,review of science-grade-6 u04-1 day 94,written,no
+science-grade-6,u04-3,104,skill,compare uplift predictions to observations and revise a removal arrow,day 104,written,
+science-grade-6,u04-3,105,term,crystal: a solid with particles in a repeating pattern,day 105,written,yes
+science-grade-6,u04-3,105,skill,separate observations of liquid pockets from an inference of partial melting,day 105,written,
+science-grade-6,u04-3,105,notation,solid matter and dashed energy arrows,review of science-grade-6 u03-3 day 64,written,
+science-grade-6,u04-3,106,term,seafloor spreading: new ocean floor forms and moves away from a ridge,day 106,written,yes
+science-grade-6,u04-3,106,model,Map sequence ridge bands and separate square on descending ocean plate,invented for practice,written,
+science-grade-6,u04-3,106,skill,distinguish age patterns on schematic contours from motion in an unscaled side model,day 106,written,
+science-grade-6,u04-3,107,case,"Atlantic seafloor age contours and trench cross-section model, redrawn",review of science-grade-6 u04-3 day 106,written,
+science-grade-6,u04-3,107,routine,predict each position and check a motion arrow against the next map frame,day 107,written,
+science-grade-6,u04-3,107,skill,"track matter and energy separately through melting, crystallization and solid deformation",day 107,written,
+science-grade-6,u04-4,108,case,Mount Everest measured height and position record card,review of science-grade-6 u04-1 day 92,written,
+science-grade-6,u04-4,108,routine,"mark measured, inferred and missing links in two class models",review of science-grade-6 u03-2 day 61,written,
+science-grade-6,u04-4,108,model,"meeting plates, uplift and erosion as contributors to the Everest height trend",day 108,written,
+science-grade-6,u04-4,108,skill,distinguish a reported net rise from unmeasured contributions,day 108,written,
+science-grade-6,u04-4,109,term,fossil,review of science-grade-4 u04-3 day 68,written,no
+science-grade-6,u04-4,109,term,reconstruction: a model of a possible earlier arrangement,day 109,written,yes
+science-grade-6,u04-4,109,case,South America and Africa shelf model with forked rock marks and plant impressions,invented curves and marks for practice,written,
+science-grade-6,u04-4,109,skill,revise a shelf fit after revealing independent rock and fossil clues,day 109,written,
+science-grade-6,u04-4,110,case,"Tilted beds with leaf mud, worn contact, sand and a separately dated pebble bed",invented for practice,written,
+science-grade-6,u04-4,110,skill,place missing history at a worn surface and separate relative order from dates,day 110,written,
+science-grade-6,u04-4,111,case,six invented event dates including two fossil beds,invented for practice,written,
+science-grade-6,u04-4,111,notation,distances counted back from present on a personal Earth history grid,day 111,written,
+science-grade-6,u04-4,111,skill,test a timeline scale for fit and equal spacing before placing events,day 111,written,
+science-grade-6,u04-4,112,term,"claim-evidence-reasoning: claim, supporting observation and why they connect",review of science-grade-6 u02-5 day 43,written,no
+science-grade-6,u04-4,112,skill,use a local fold and regional repetition to infer an earlier collision,day 112,written,
+science-grade-6,u04-4,112,case,Appalachian Valley and Ridge folded sedimentary beds,U4S19 with separate invented local sketch,written,

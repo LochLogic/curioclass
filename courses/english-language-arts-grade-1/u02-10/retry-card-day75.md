@@ -15,7 +15,7 @@ Teacher copy. Keep covered until the five-minute repair ends. These cases are in
 
 Give each child loose pictures of the basket being carried, the closed gate and the open gate. Add a daytime moon inset, a calm face and a worried face.
 
-- Order the story. Show which event supports your lesson. For a narrative retry instead, write two events in order and an ending.
+- Order the story. Say what message one event could support. For a narrative retry instead, write two events in order and an ending.
 - Mark the face and the words that tell the feeling and what you could hear.
 - Mark the fact picture. Give a complete sentence about how the fact differs from the story.
 - What did the child carry? Add the missing detail to that event. For a tool retry enter or dictate the revised phrase, change the picture and help place it.
