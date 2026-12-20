@@ -30,7 +30,7 @@ Mark after each check, about sixty minutes for thirty papers. Original four case
 
 On 113 scan the lamp change on every sheet. The cat response and plant explanation are spoken practice. Only the stone model goes on the ticket. On 114 check every raised record, then let each child answer and compare one challenge privately. On 117 verify every marked route before teams start.
 
-Return papers privately. Use one five-minute contrast in the Warm-up. During independent work, draw a short group from the last papers for remaining needs. Apply this routine only on days 113 and 114. On 117 split each route into teams of at most four and lead one team on the most common need.
+Return papers privately. Use one contrast inside the five-minute Warm-up. During independent work, draw a short group from the last papers for remaining needs. Apply this routine only on days 113 and 114. On 117 split each route into teams of at most four and lead one team on the most common need.
 
 ## Participation and access
 

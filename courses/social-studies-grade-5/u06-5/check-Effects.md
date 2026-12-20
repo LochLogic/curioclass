@@ -10,4 +10,4 @@ teacher_note: Release only with the matching question. Read the adult lines in o
 
 Invented for practice
 
-Workshop injury • Fumes damage outsider’s garden • Free signal helps outside crews
+Workshop injury • Fumes damage a neighbor’s garden • Free signal helps fishing crews
