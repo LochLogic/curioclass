@@ -48,4 +48,4 @@ Reason cards and three hoops, My Saving Page, Corner Bank cards (record, interes
 
 ## A room with nothing
 
-Three bowls for jars, drawn record cards, buttons for tokens.
+Three bowls for jars, drawn record cards, paper scraps for tokens.

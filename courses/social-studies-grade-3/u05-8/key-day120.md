@@ -7,7 +7,7 @@ credit: ours
 ---
 # Teacher key: end-of-unit sheet
 
-Score every child’s own responses after collection. Allow eight minutes on the strip and 22 on the dossiers. Record any dictated answers during the task. Use only revised work for the retained parts.
+Score every child’s own responses after collection. In class the strip runs eight minutes and the dossiers twenty-two. Record any dictated answers during the task. Use only revised work for the retained parts.
 
 Teacher only. Never hand to children. Score each prompt 2, 1 or 0 after class. Letters are the error register.
 

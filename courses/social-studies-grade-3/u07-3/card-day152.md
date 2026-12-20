@@ -9,7 +9,7 @@ credit: ours
 
 ## The card
 
-A summary of at most 60 words: my person's first name, the action and the change. Then my answer to "Who has made our community what it is?"
+Write at most 60 words: my person's first name, the action and the change. Then my answer to "Who has made our community what it is?"
 
 ## The sharing record
 
