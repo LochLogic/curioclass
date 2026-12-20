@@ -7,7 +7,7 @@ credit: ours
 ---
 # Water edges
 
-Made up. North up. Equal windows. W open wetland water, H house, | canal, = road.
+Made up. North up. Equal windows. W open wetland water, . dry ground, H house, | canal, = road.
 
 <pre>Spring 2015       Spring 2023
 WWWW H   |        WW     H |
