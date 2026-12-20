@@ -418,3 +418,14 @@ s04-P98,Each grain is 1 mm because the bar says 1 mm.,,,x,Use only for the state
 s04-P99,Each press always delivers the same force.,,,x,Use only for the stated reasoning.
 s04-P100,Each press stands for one year on Earth.,,,x,Use only for the stated reasoning.
 s04-P101,All three must move together because they have quakes.,,,x,Use only for the stated reasoning.
+s04-P102,Any sideways shift must raise the join.,,,O,Use only for the stated reasoning.
+s04-P103,The same meter always takes the same number of years.,,,M,Use only for the stated reasoning.
+s04-P104,The two millimeters of rock vanish from Earth.,,,C,Use only for the stated reasoning.
+s04-P105,The band must melt to bend.,,,A,Use only for the stated reasoning.
+s04-P106,The darkest band is exactly five kilometers wide.,,,x,Use only for the stated reasoning.
+s04-P107,A bend proves the band was liquid.,,,A,Use only for the stated reasoning.
+s04-P108,All measurements in centimeters show the same kind of motion.,,,x,Use only for the stated reasoning.
+s04-P109,No match matters because continents never move.,,,F,Use only for the stated reasoning.
+s04-P110,Their lower position gives the exact year the leaves fell.,,,E,Use only for the stated reasoning.
+s04-P111,The older pair needs a wider gap for the same interval.,,,P,Use only for the stated reasoning.
+s04-P112,The missing part proves that the whole stack formed at once.,,,x,Use only for the stated reasoning.
