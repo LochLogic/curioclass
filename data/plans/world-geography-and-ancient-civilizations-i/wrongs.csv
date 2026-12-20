@@ -45,3 +45,112 @@ s01-P7-2,Dry ground proves everyone traveled all the way south.,,,G,A local conn
 s01-P8-1,The ocean drops as ice melts.,,,F,Reverses the water transfer.
 s01-P8-2,Every lake and plant changed on the same day.,,,G,Treats a regional pattern as an exact local date.
 s01-P10-1,I moved it to the middle because the spaces between events should match.,,,C,Treats each event as an equal duration.
+s02-X11,Only Morocco is possible.,,,R,Confuses documented presence with exclusive origins.
+s02-X11,Our species began in Europe.,,,S,Mislocates the supported origin.
+s02-X12,The ash test is an artifact.,,,Z,Confuses evidence categories.
+s02-X12,The digest is an ancient eyewitness report.,,,B,Confuses source layers.
+s02-X13,The second team must be right.,,,A,Confuses revision with automatic truth.
+s02-X13,Throw out the first team's observations.,,,X,Confuses revision with erasure.
+s02-X14,This proves one route.,,,C,Confuses proposed routes with direct evidence.
+s02-X14,They walked on dry land all the way to Australia.,,,T,Ignores water crossings.
+s02-X14,This dates the first departure.,,,AD,Treats the surviving record as a complete record.
+s02-X15,Start with painting.,,,AA,Confuses a later development with a period boundary.
+s02-X15,Start with our species.,,,AB,Confuses the earliest human period with our species.
+s02-X15,Everything appeared together at the beginning.,,,AC,Flattens developments within an era.
+s02-X16,All changes began together.,,,D,Treats regional periods as universal.
+s02-X16,Iron came first.,,,U,Misdates metallurgy.
+s02-X17,Herders produce nothing.,,,I,Confuses movement with subsistence.
+s02-X17,Moving makes herders an earlier stage.,,,E,Ranks adaptation as a ladder.
+s02-X18,Farming ended every old practice.,,,V,Erases continuity.
+s02-X18,Everyone must be better off.,,,F,Misses mixed outcomes and continuity.
+s02-X19,Stores prove extra production.,,,K,Ignores needs.
+s02-X19,Different houses prove fixed classes.,,,M,Infers fixed status without transmission evidence.
+s02-X19,One big house proves a city.,,,L,Confuses building size with settlement density.
+s02-X20,The hall must be monumental.,,,AE,Confuses use with scale.
+s02-X20,Spoken records do not count.,,,G,Confuses knowledge with writing.
+s02-X21,No palace means no government.,,,Q,Treats missing evidence as proof of absence.
+s02-X21,A missing trait makes people inferior.,,,J,Turns a debated definition into a hierarchy.
+s02-X22,All of it is conquest.,,,H,Confuses interaction mechanisms.
+s02-X22,Every change of faith was forced.,,,W,Equates adoption with coercion.
+s02-X23,The latest study settles everything.,,,A,Confuses revision with automatic truth.
+s02-X23,All lives improved.,,,F,Misses mixed outcomes and continuity.
+s02-X23,Nothing old could remain.,,,V,Erases continuity.
+s02-X25,Seven years because seven centimeters.,,,C,Unit 1 C. Read equal time intervals on the inset.
+s02-E1a,A becomes useless.,,,X,Confuses revision with erasure.
+s02-E1a,The oldest find proves first departure.,,,AD,Treats the surviving record as a complete record.
+s02-E1a,The newer estimate must be right.,,,A,Confuses revision with automatic truth.
+s02-E1b,All lives improved.,,,F,Misses mixed outcomes and continuity.
+s02-E1b,Everything began everywhere at once.,,,D,Treats regional periods as universal.
+s02-E1ci,Ancient eyewitnesses wrote both.,,,B,Confuses source layers.
+s02-E1cii,All three are fossils.,,,Z,Confuses evidence categories.
+s02-E1ciii,"No citation, but all studies use genetics.",,,Y,Assumes an uncited method.
+s02-E2i,Both in Europe.,,,S,Mislocates the supported origin.
+s02-E2ii,Dry land all the way to Australia.,,,T,Ignores water crossings.
+s02-E2ii,Only one certain path.,,,C,Confuses proposed routes with direct evidence.
+s02-E2iii,The new date fixes the first departure.,,,AD,Treats the surviving record as a complete record.
+s02-E3a,It began with our species.,,,AB,Confuses the earliest human period with our species.
+s02-E3a,All features started together.,,,AC,Flattens developments within an era.
+s02-E3a,Painting began the period.,,,AA,Confuses a later development with a period boundary.
+s02-E3b,One universal date.,,,D,Treats regional periods as universal.
+s02-E3b,Iron from the start.,,,U,Misdates metallurgy.
+s02-E3ci,Only change because gathering ceased.,,,V,Erases continuity.
+s02-E3cii,Copper replaced all stone.,,,V,Erases continuity.
+s02-E3ciii,The point proves farming helped everyone.,,,F,Misses mixed outcomes and continuity.
+s02-E4,Only P produces food.,,,I,Confuses movement with subsistence.
+s02-E4,Moving is a lower stage.,,,E,Ranks adaptation as a ladder.
+s02-E5,More traits mean superior people.,,,J,Turns a debated definition into a hierarchy.
+s02-E5a,Any container proves surplus.,,,K,Ignores needs.
+s02-E5b,A single large house proves a city.,,,L,Confuses building size with settlement density.
+s02-E5c,An expensive house proves hereditary class.,,,M,Infers fixed status without transmission evidence.
+s02-E5d,A single pot proves dedicated work.,,,N,Infers full-time work from one object.
+s02-E5ei,Decoration alone proves government.,,,O,Overreads one feature.
+s02-E5eii,Decoration alone proves organized religion.,,,O,Overreads one feature.
+s02-E5eiii,Decoration alone proves teaching.,,,O,Overreads one feature.
+s02-E5fi,Only metal counts.,,,P,Ignores nonmetal techniques.
+s02-E5fii,Wall painting cannot be art.,,,AF,Excludes decoration fixed to a building.
+s02-E5fiii,Public use alone proves monumental size.,,,AE,Confuses use with scale.
+s02-E5g,Only writing counts.,,,G,Confuses knowledge with writing.
+s02-E6i,All six show conquest.,,,H,Confuses interaction mechanisms.
+s02-E6i,Conversion must be forced.,,,W,Equates adoption with coercion.
+s02-E6ii,Both communities must lose their rulers in every case.,,,H,Confuses interaction mechanisms.
+s02-P11-1,This shows where all humans began.,,,R,Overextends the traces to an exclusive origin.
+s02-P11-2,Both get solid travel arrows.,,,C,Treats a route as observed.
+s02-P11-3,The map supports Europe.,,,S,Misplaces the fossil evidence.
+s02-P12-1,The caption writer saw the ancient event.,,,B,Treats a later explanation as eyewitness evidence.
+s02-P12-2,The age estimate belongs with the objects.,,,Z,Confuses a result with a find.
+s02-P12-3,The writer must have used genetics too.,,,Y,Adds an uncited study.
+s02-P13-1,Both were dug up.,,,Z,Makes an estimate into an object.
+s02-P13-2,Erase the entire first row.,,,X,Discards documented observations.
+s02-P13-3,Use the latest date because it came last.,,,A,Trusts publication order alone.
+s02-P14-1,The publication year supplies the age.,,,A,Confuses publication time with the evidence.
+s02-P14-2,A line proves the path.,,,C,Treats the proposal as observed.
+s02-P14-3,Each age gives the first departure date.,,,AD,Extends presence to first movement.
+s02-P15-1,Both strips show the whole period at the same spacing.,,,AC,Collapses the two intervals.
+s02-P15-2,Put cave painting first.,,,AA,Takes later art as the earliest boundary.
+s02-P15-3,The designs show people did everything from the very beginning.,,,AC,Projects later work back to the beginning.
+s02-P16-1,Place painting at the beginning before tools.,,,AA,Reverses the sequence.
+s02-P16-2,Start with iron.,,,U,Places iron before copper.
+s02-P16-3,All farmers began when this town began.,,,D,Applies one town's timing everywhere.
+s02-P17-1,One moment is enough for every animal population to change.,,,D,Collapses gradual and distinct processes.
+s02-P17-2,A moving herd cannot supply food.,,,I,Confuses movement with food production.
+s02-P17-3,Resting a field is an earlier stage of farming.,,,E,Ranks resource choices as stages.
+s02-P18-1,Only the plot arrow represents food production.,,,I,Excludes food from livestock.
+s02-P18-2,Farming ended stone use.,,,V,Erases continued use of stone.
+s02-P18-3,The change helped everyone equally.,,,F,Ignores differences in work.
+s02-P19-1,Stored food must be extra.,,,K,Equates storage with surplus.
+s02-P19-2,Every crop count shows a surplus.,,,K,Leaves out the needs comparison.
+s02-P19-3,A temporary sweeping assignment fixes a person's class.,,,M,Treats a changing assignment as lasting rank.
+s02-P20-1,"Storage, population density and classes.",,,K,Substitutes stores for excess.
+s02-P20-2,Only the clerk keeps records.,,,G,Overlooks trained transmission.
+s02-P20-3,Wood cannot be a technology.,,,P,Restricts technology to metal.
+s02-P21-1,Finding one tool settles it.,,,N,Infers specialization from possession.
+s02-P21-2,I added up the rows to rank the people.,,,J,Misuses the checklist as a ranking.
+s02-P21-3,Without writing no information could survive.,,,G,Rules out organized speech.
+s02-P22-1,A missing building settles how everyone was governed.,,,Q,Treats missing evidence as proof.
+s02-P22-2,Payment gave the buyer control of the stall.,,,H,Treats payment as political control.
+s02-P22-3,The builders now govern the road crew.,,,H,Infers control from teaching a method.
+s02-P23-1,Everyone gained equally.,,,F,Extends one benefit to all.
+s02-P23-2,Both say every resident lived better.,,,F,Converts evidence of proximity into universal benefit.
+s02-P23-3,Fishing ended when herding began.,,,V,Loses a continuing task.
+s02-P23-4,Every person benefited because people lived close together.,,,F,Generalizes from one settlement to everyone.
+s02-P25-1,Both strips give the same number of years for a centimeter.,,,x,Recheck the two keys separately. Unit 1 error C applies only to the scale.

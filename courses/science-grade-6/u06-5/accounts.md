@@ -10,7 +10,7 @@ credit: ours
 
 ## An artist on access
 
-In a 2019 [conversation with Alice Wong](https://disabilityvisibilityproject.com/wp-content/uploads/2020/01/Accessibility.pdf), pages 2 and 3, Shannon Finnegan asks us to consider “who's not part of the conversation”. Finnegan describes artists looking at whose voices appear in public monuments. A monument is a public work that honors someone or something. Meeting one person’s needs can still leave other people out.
+In a 2019 [conversation with Alice Wong](https://disabilityvisibilityproject.com/wp-content/uploads/2020/01/Accessibility.pdf), pages 2 and 3, Shannon Finnegan describes artists who ask “who's not part of the conversation”. One group makes digital public monuments that carry the voices of communities often left out. A monument is a public work that honors someone or something. Finnegan adds that her own needs being met does not mean other people’s needs are met.
 
 © Disability Visibility Project and speakers. Rights retained.
 
