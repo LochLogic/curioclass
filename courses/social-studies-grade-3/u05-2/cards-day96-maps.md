@@ -31,14 +31,16 @@ Say "north" if the early map is turned. Check the scan's rights line in a browse
 Early map labels: Wide Mouth; Stone Point; Reed Creek; Long Shed (a drawn building).
 Current map labels: Ferry Bay; Stone Point; Reed Creek; Dock Road.
 
-Children independently name one shared feature and one label that changed, and write both on the relationship strip.
+Children overlay the two maps. P96a finds the early label for the same bay (a changed label). P96b finds the drawn building the current map lacks. Stone Point and Reed Creek are the shared places. The relationship strip keeps the Smith comparison.
 
 ## Shows, suggests, cannot tell: three labels on a made-up map
+
+Say: this made-up map was drawn by the people who live there. Smith's map was drawn by a visitor, so it is a different case.
 
 - A new name: Harbor View.
 - A drawn town: six houses by a river.
 - A blank space.
 
-Sort: the drawn town shows people lived there. The new name suggests it. The blank space cannot tell.
+Sort: the drawn town shows people lived there. The new name might suggest it. The blank space cannot tell.
 
 Z repair: blank or new does not mean empty.

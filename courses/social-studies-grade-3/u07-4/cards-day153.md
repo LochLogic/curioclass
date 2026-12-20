@@ -13,11 +13,19 @@ William Cooper Nell wrote history. He wrote it down to inspire change. (Source: 
 
 Fill the four boxes: action, reason, result, limit.
 
+| Action | Reason | Result | Limit |
+|---|---|---|---|
+| | | | |
+
 ## Freedom Association strip (an original summary)
 
 In Boston the New England Freedom Association gave money and clothing to people seeking freedom. The page does not say what came of it. (Source: National Park Service, Boston's Underground Railroad, sources.csv U7U.)
 
 Fill the four boxes: action, reason, result, limit.
+
+| Action | Reason | Result | Limit |
+|---|---|---|---|
+| | | | |
 
 ## Litter Card (made up, for practice)
 

@@ -17,7 +17,7 @@ Ask: Seloy Exit Card. What could the Timucua decide about that food?
 
 ## Day 98: Pamunkey Exit Card
 
-Read aloud once. In the winter of 1609 to 1610, colonists kept demanding food from the Powhatan towns. Wahunsonacock ordered a siege. That means he told his people to surround the English fort. (Pamunkey history, U5C.)
+Read aloud once. In 1609, colonists kept demanding food from the Powhatan towns. Wahunsonacock ordered a siege through the winter. That means he told his people to surround the English fort. (Pamunkey history, U5C.)
 
 Ask: Pamunkey Exit Card. What problem were the Powhatan towns facing when Wahunsonacock gave that order?
 

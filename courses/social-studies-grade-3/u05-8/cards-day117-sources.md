@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 117 cards: two sources, four details
 
-Print "made up, for practice" on invented cards. Read each line aloud once.
+Print "made up, for practice" on invented cards. Read each line aloud once. Children get only Source 1, Source 2, the four detail cards and, on day 118, the closing sources. The Repair, Retrieval, Link and Frame lines are for the teacher.
 
 ## Repair (W from day 116)
 
@@ -31,7 +31,7 @@ Card 2. Smith: the groves were pleasant to see.
 Card 3. Massachusett Tribe: women gathered shellfish, greens and herbs.
 Card 4. Massachusett Tribe: women made pottery and baskets.
 
-Each child shows the count for cards 1 and 2, then 2 and 3. Scan all fingers before the next set. Two details from one maker are one source (AG).
+Each child shows the count for cards 1 and 2, then 2 and 3. Scan all fingers before the next set.
 
 ## The link
 
@@ -49,6 +49,6 @@ Frame: "I think ___ because Source 1 shows ___ and Source 2 shows ___. This does
 
 ## Day 118 only. Closing sources, in our words
 
-Plymouth. Edward Winslow, an English colonist, described the 1621 harvest gathering. Ousamequin came with about ninety men. Winslow's account appeared in 1622. (U5Y.)
+Plymouth. Edward Winslow, an English colonist, described the 1621 harvest gathering. Ousamequin came with about ninety men, and the English entertained and feasted them for three days. Winslow's account appeared in 1622. (U5Y.)
 
 Jamestown. The Pamunkey Indian Tribe tells its own history. English settlers came in 1607 and conflict began. A second war began in 1622. (U5C.)

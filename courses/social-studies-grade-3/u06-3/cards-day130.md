@@ -19,10 +19,10 @@ Maker: the Oneida Indian Nation, on its own page, which is there today. The Haud
 
 ## New Jersey
 
-New Jersey wrote its own voting law in 1776. It said "all inhabitants" who were grown, had goods or land worth fifty pounds and had lived in the county twelve months could vote. It did not say man or white. Some women and Black men who met those rules did vote. A law of 1807 changed that: only white men who were citizens and paid taxes could vote.
+New Jersey wrote its own voting law in 1776. It said "all inhabitants" could vote. They had to be grown. They had to have goods or land worth fifty pounds. They had to have lived in the county twelve months. It did not say man or white. Some women and Black men who met those rules did vote. A law of 1807 changed that: only white men who were citizens and paid taxes could vote.
 
 Two cards (invented for practice):
-- Isaac, a free Black man, 1802. He is of full age, owns land worth more than fifty pounds and has lived in his county for two years.
+- Isaac, a free Black man, 1802. He is of full age. He owns land worth more than fifty pounds. He has lived in his county for two years.
 - Hannah, 1810. She is of full age and owns land worth more than fifty pounds.
 
 Together: everyone marks both dates against the change. Scan and recheck eligibility. On your own: draw a band from 1776 to 1807 under 1787 and 1791 (item [[s06-P130b]]).
