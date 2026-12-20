@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: One per child per account. Mark key words or gestures while listening. Keep covered.
 ---
-# Private account
+# My first try and my changes
 
 Day ______　 Turn ______
 
