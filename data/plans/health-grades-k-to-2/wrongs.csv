@@ -153,3 +153,22 @@ sC-E27h,"Wet, lather, rinse, scrub, dry.",,,B,"Starting at the dot, wet, lather 
 sC-E27i,Water hurts here.,,,Q,Helps. The picture shows a thirsty child drinking plain water. Accept the helping side or its gesture.
 sC-E27j,The fountain changes color.,,,G,"A sound effect of drinking water in this situation, such as satisfying thirst or replacing water. Accept an equivalent drawing. Judge the link independently."
 sC-X28,Shouting for Ada to hear.,,,M,"An encouraging response Ada can see without noise. Accept a wave, raised hands, a picture or another quiet sign of support. Accept the gesture itself."
+s06-X29,Have long legs.,,,A,Appearance alone supplies no action.
+s06-X29,Keep it because I like it.,,,E,A preference gives no helpful effect.
+s06-X30,Pass it now. My hands look clean.,,,C,No visible dirt does not rule out germs.
+s06-X30,Just rinse so the germs come off.,,,G,Keep credit for the steps seen.
+s06-X31,Quieter music keeps sun off.,,,D,The action misses the hazard or exposed part.
+s06-X31,Wear sleeves because I like blue.,,,E,A preference gives no helpful effect.
+s06-E1,Only says I am tall.,,,A,Appearance alone supplies no action.
+s06-E2,Have long arms.,,,A,Appearance alone supplies no action.
+s06-E3,Cough into a palm and resume work.,,,B,Bare hand in place of elbow.
+s06-E3,Cover correctly and wash but return with wet hands.,,,G,Keep credit for the steps seen.
+s06-E4,Eat now because my hands look clean.,,,C,No visible dirt does not rule out germs.
+s06-E4b,Go join the others anyway.,,,H,Joining the group can expose others.
+s06-E5a,Sunglasses linked to ears.,,,D,The action misses the hazard or exposed part.
+s06-E5b,Turn down the music.,,,D,The action misses the hazard or exposed part.
+s06-E5c,Wear sunglasses alone.,,,D,The action misses the hazard or exposed part.
+s06-E6,Get two because I like two.,,,E,A preference gives no helpful effect.
+s06-E6,Drink from the same rim to keep germs apart.,,,F,Mark cup use separately.
+s06-E7,Washes and dries but drinks from another cup. Credit washing only.,,,F,Mark cup use separately.
+s06-E7,Uses own cup but skips soap. Credit cup use only.,,,G,Keep credit for the steps seen.
