@@ -21,7 +21,7 @@ Boston's trade brought sugar and molasses in. Enslaved people were forced to mak
 
 Source: National Park Service pages on Peter Faneuil's trade and on Lewis Hayden, written for readers today (sources.csv U7F, U7H).
 
-Photograph on card B (U7HP): "The Lewis and Harriet Hayden House, 66 Phillips Street, Boston. Photograph by the National Park Service, May 31, 2018." Picture description: a three-story red-brick row house with green shutters, a green front door under a white entry arch, and a plaque on the wall beside the door.
+Photograph on card B (U7HP): "The Lewis and Harriet Hayden House, 66 Phillips Street, Boston. Photograph by the National Park Service, May 31, 2018." Picture description: the red-brick front of a house with green shutters, a green front door under a white entry arch, and a plaque.
 
 ## Card C (an original summary, from a recorded memory)
 

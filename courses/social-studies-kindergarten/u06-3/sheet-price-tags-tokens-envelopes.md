@@ -13,7 +13,7 @@ Five tags, one for each price. Dots and a numeral: one dot and 1, two dots and 2
 
 ## Tokens and envelopes
 
-150 paper tokens, each worth one, the same plain circle on both sides with no printed coins or bills and no number. Each child has five in an envelope with their name. The teacher holds a bank envelope. At the end of day 58 return tokens to the bank except one per saver. Put a one-token sticker and a collection cup at each saver's place for day 59. Exchange simultaneously and return the stickers after the turn.
+150 large paper tokens (each too big to swallow, about the size of a child's palm), each worth one, the same plain circle on both sides with no printed coins or bills and no number. Each child has five in an envelope with their name. The teacher holds a bank envelope. After class on day 58 the teacher returns tokens to the bank except one per saver. Put a one-token sticker and a collection cup at each saver's place for day 59. Exchange simultaneously and return the stickers after the turn.
 
 ## Rules read aloud before the store
 

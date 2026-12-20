@@ -11,11 +11,11 @@ Every card prints "invented for practice". The art is described here and has not
 
 ## Teach: two tellers, or one
 
-**Sol (pier):** "Sol stands on the pier and writes: the boat came in at noon and a band played."
-**Ada (boat):** "Ada is on the boat and writes: the boat came in at noon and a band played."
-**The poster:** "A poster says: the boat came in at noon and a band played." The poster's maker did not see it and copied Sol.
-**Picture:** A pier with Sol, a boat with Ada, a poster on a post. A line from each writer to the boat; no line from the poster to the boat, a line from the poster to Sol.
-Each has their own way of knowing: Sol saw it from the pier, Ada from the boat, the poster did not see it. Agreement of two tellers who each saw it makes that part more trustworthy; the poster adds nothing. Different names alone do not make two tellers. Pip says G. Terms: teller, own way of knowing, copy.
+**Sol (platform):** "Sol stands on the station platform and writes: the train came in at noon and a band played."
+**Ada (train):** "Ada is on the train and writes: the train came in at noon and a band played."
+**The poster:** "A poster says: the train came in at noon and a band played." The poster's maker did not see it and copied Sol.
+**Picture:** A platform with Sol, a train with Ada, a poster on a post. A line from each writer to the train; no line from the poster to the train, a line from the poster to Sol.
+Each has their own way of knowing: Sol saw it from the platform, Ada from the train, the poster did not see it. Agreement of two tellers who each saw it makes that part more trustworthy; the poster adds nothing. Different names alone do not make two tellers. Pip says G. Terms: teller, own way of knowing, copy.
 
 ## Teach: the model claim
 

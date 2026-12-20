@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Four days, 72 to 75, of 35 to 37 minutes. The unit asks: when people move to a new place, do they change the place more, or does the place change them more? Day 72 teaches what culture is, seven parts on one wall chart (language, food, music, beliefs, holidays, art, ways of dress), and that people who share a culture still do things differently. Days 73 to 75 teach the interview: four questions (where, how, why, when), listening for what the teller really said, a follow-up, and a note that holds only what was said. The one real telling is the Posadas Card on day 72, a summary in our words with its credit line. Every other person in a card is invented, printed "invented for practice", and the teacher says so aloud.
+Four days, 72 to 75, of 35 to 40 minutes. The unit asks: when people move to a new place, do they change the place more, or does the place change them more? Day 72 teaches what culture is, seven parts on one wall chart (language, food, music, beliefs, holidays, art, ways of dress), and that people who share a culture still do things differently. Days 73 to 75 teach the interview: four questions (where, how, why, when), listening for what the teller really said, a follow-up, and a note that holds only what was said. The one real telling is the Posadas Card on day 72, a summary in our words with its credit line. Every other person in a card is invented, printed "invented for practice", and the teacher says so aloud.
 
 ## How the days run
 
