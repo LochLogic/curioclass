@@ -1160,7 +1160,7 @@ s04-P66-gap,4,4.2,66,practice,1,2.MD.B.5,length-subtract,Model,key,What length d
 s04-P66-start,4,4.2,66,practice,1,2.MD.B.6,sum-jumps,Return,key,Show an increase of eight from 41.,Right from 41 to 49.,41+8,49,,,,,,,m2-number-line
 s04-P66-right,4,4.2,66,practice,2,2.MD.B.6,sum-jumps,Return,key,Show five more than 72.,Right from 72 to 77.,72+5,77,,,,,,,m2-number-line
 s04-P66-tape,4,4.2,66,practice,1,2.MD.B.5,length-subtract,Practice,key,What extra length does the short strip need?,"73 cm, the landing after moving back nine spaces.",82-9,73,,,,,,,m2-length-problems
-s04-P66-match,4,4.2,66,practice,2,2.MD.B.5,length-add,Practice,key,Which addition equation fits the tape?,"9 + ? = 82, with 73 in the gap. Accept equivalent orders.",82-9,73,,,,,,,m2-length-problems
+s04-P66-match,4,4.2,66,practice,2,2.MD.B.5,length-add,Practice,key,Which addition equation fits the tape?,"9 + □ = 82, with 73 in the gap. Accept equivalent orders.",82-9,73,,,,,,,m2-length-problems
 s04-P66-why,4,4.2,66,practice,3,2.MD.B.6,difference-jumps,Practice,teacher,What did you count?,The arrow covers 9 spaces back. The landing names the extra 73 cm shown in the tape.,82-73|82-9,9|73,spoken,,Accept a spoken connection between the amount removed and the landing that records the extra length.,"Nine back, with 73 left over.|The extra is nine.",,,m2-number-line
 s04-W67a,4,4.2,67,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 7 + 7?,14,7+7,14,,,,,,,m2-fluency-within-20
 s04-W67b,4,4.2,67,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 3?,15,18-3,15,,,,,,,m2-fluency-within-20
