@@ -1,0 +1,24 @@
+STATUS: PASS
+Line: section world-geography-and-ancient-civilizations-i 2.1
+
+Read the section plan (docs/.../u02-1.md) in full, all 23 pieces in courses/.../u02-1/ (SVG maps read for labels, dots and keys), the unit plan s02, days.csv rows 11-14, items, wrongs, handbacks, errors, materials and sources rows for the section, and DEFAULTS. The plan agrees with the unit plan and data (days, codes, errors R S B Z Y X A AD C T, 52 cm/50,000-year strip, 160,000 and 315,000 year dates, 65,000 and 21,000 to 23,000 year site dates, source makers and years). One piece had a giveaway (Find survey); fixed. Mechanical checks clean after the fix.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u02-1/survey.md (SVG) | FIRM | key | The child's exit page printed "Morocco" and "Ethiopia" beside exactly the two answer dots (and the alt text listed countries), so the key's answer (country labels) was printed and the four decoy dots were self-evidently wrong; "locate by name on a crowded dot map" was not tested. | Removed the two country text labels; alt text now "Six unlabeled dots on an Africa map." Dots, shaded zone and claim line unchanged. |
+| survey.md alt text / dot at (314.6,378.8) | SOFT | content | The decoy dot called Botswana in the old alt text sits near 26.9E, 19S, about 0.7 degree inside Zimbabwe. Now unlabeled, so harmless; move to about (300,395) if a country is ever named. | none needed |
+| u02-1.md section 6 day 11 | SOFT | other | Plan puts "sort presence and movement statements" (P11-2) in On your own; d011 runs it in Together. | Move that sentence to Together in the plan, or leave. |
+| arrival.md note B | SOFT | other | "It says nothing about paths beyond Asia" nearly states the key line ("cannot trace later paths"); caption says "Dots show proposals" but the map has dotted lines. | Optional: reword B; "Dotted lines show proposals." |
+
+Counts: 1 FIRM, 3 SOFT.
+Items whose printed task or key changed: none (the Find survey picture for s02-X11 changed: two printed labels removed; stem and key unchanged).
+Data fixes for the lead: none
+For the layer above: none
+For the layers below: days 12, 13 and 14 On your own named no work for children not pulled to the small group; fixed in the days (see the days report).
+Checked / not checked:
+- Checked: plan against s02, days.csv, items, wrongs, handbacks, materials; all pieces; numbers (6 cm = 300,000 years, 24 cm x 500 = 12,000); source makers and dates against sources.csv (all "checked: 2026-12-19").
+- Not checked: live URLs; Met object date (taken from unit plan, which records a collection-data check); art quality.
+The read found 1 FIRM. Fixed and re-checked: (1) survey.md labels removed; daycheck rerun.
+Checks after fixes: clean (daycheck 0 FAIL; unitplan check PASS for u02-1; dayshape triage ok).
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:2.1": {"courses/world-geography-and-ancient-civilizations-i/u02-1/arrival.md": "ae9439410933470d", "courses/world-geography-and-ancient-civilizations-i/u02-1/case12.md": "46cdeff28221c19a", "courses/world-geography-and-ancient-civilizations-i/u02-1/case13.md": "85cd30a807bd85ff", "courses/world-geography-and-ancient-civilizations-i/u02-1/digest.md": "f094fc732f2cb9f8", "courses/world-geography-and-ancient-civilizations-i/u02-1/estimates.md": "62a0f76de313fa5c", "courses/world-geography-and-ancient-civilizations-i/u02-1/family.md": "1e8d518faa664487", "courses/world-geography-and-ancient-civilizations-i/u02-1/locator.md": "2bf8e5b6086e345b", "courses/world-geography-and-ancient-civilizations-i/u02-1/log.md": "31ed88800c7dc9b9", "courses/world-geography-and-ancient-civilizations-i/u02-1/opener.md": "b0742b7140488be3", "courses/world-geography-and-ancient-civilizations-i/u02-1/outline.md": "ebfdc4796e957970", "courses/world-geography-and-ancient-civilizations-i/u02-1/record.md": "2299282949ee9f36", "courses/world-geography-and-ancient-civilizations-i/u02-1/repair12.md": "0b56cfd9e2abee5a", "courses/world-geography-and-ancient-civilizations-i/u02-1/repair13.md": "a0490997890206e1", "courses/world-geography-and-ancient-civilizations-i/u02-1/repair14.md": "d523decbe705a5df", "courses/world-geography-and-ancient-civilizations-i/u02-1/routes.md": "a9c67efb357c72f8", "courses/world-geography-and-ancient-civilizations-i/u02-1/seed.md": "e4fc03d881488e37", "courses/world-geography-and-ancient-civilizations-i/u02-1/sites.md": "86256267e7d9cb48", "courses/world-geography-and-ancient-civilizations-i/u02-1/strips.md": "2f03e36620e17a90", "courses/world-geography-and-ancient-civilizations-i/u02-1/survey.md": "1c52d69834fd69e9", "courses/world-geography-and-ancient-civilizations-i/u02-1/traces.md": "06b25161f72bcb82", "docs/courses/world-geography-and-ancient-civilizations-i/u02-1.md": "93241c47b1b76d54"}} -->
