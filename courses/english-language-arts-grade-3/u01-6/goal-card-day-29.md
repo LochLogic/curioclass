@@ -7,7 +7,7 @@ credit: ours
 ---
 # Goal card (day 29)
 
-A card each child fills in from two records of their own work: a day 28 reading note and the feedback card.
+A card each child fills in from two records of their own work: the teacher's written note on the day 28 explanation and the feedback card. A reading note (a day 28 group note, a conference or a cold read) is a further record only for a child who has one.
 
 - **My strategy:** (choose one: get ready before, take small steps, read slowly and reread, ask and listen, mark where to begin)
 - **When I will use it:** ______________________
