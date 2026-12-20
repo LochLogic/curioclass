@@ -9,7 +9,7 @@ credit: ours
 
 ## What the section does
 
-Days 153 to 157 finish the portrait and close the unit. Day 153 compares two stories and gives ten more children a turn at the shared device. Day 154 compares two pages and prepares the display. Day 155 reviews the portrait and the sound record. Day 156 holds a silent opinion transfer. Day 157 shares the portraits, takes any missing observation and gives each child a fresh retry on what the record showed. Day 154 holds the sixth cycle sample.
+Days 153 to 157 finish the portrait and close the unit. Day 153 compares two stories and gives ten more children a turn at the shared device. Day 154 compares two pages and prepares the display. Day 155 reviews the portrait and the sound record. Day 156 holds a silent opinion transfer. Day 157 shares the portraits, takes any missing observation and gives each child a fresh retry on what the record showed. Day 154 holds the seventh cycle sample.
 
 ## How the days run
 
