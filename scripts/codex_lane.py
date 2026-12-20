@@ -195,6 +195,9 @@ AHEAD_KINDS = {'SEC', 'DATA', 'DAY'}
 # a comma list of lane names for those lanes only (the lanes share one .cmd).
 LANE_READS = os.environ.get('CURIO_LANE_READS', '').strip()
 DAY_REWRITE = os.environ.get('CURIO_DAY_REWRITE', '').strip()
+# CURIO_READ_PLANS=0 (Lemay 2026-12-20, writing lanes): the in-lane contributor read skips a section whose days are not
+# written yet; Claude reads plans only with their days, so the plan is read and fixed when its days are. Default 1.
+READ_PLANS = os.environ.get('CURIO_READ_PLANS', '1').strip() != '0'
 # Fix rounds until clean, reads-only lanes and the ahead cap under a green unit (Lemay 2026-12-20, for the Codex pool
 # outside math and ELA: each Claude final read should find a section Codex already read clean). CURIO_FIX_ROUNDS=N: a
 # contributor FAIL gets up to N fix rounds, each with a cold re-read (default 1, the 2026-12-19 behavior).
@@ -955,6 +958,8 @@ class Lane:
         sn, days = section_nodes(course, sec)
         if sn is None or (any(w for _, _, w in days) and not all(w for _, _, w in days)):
             return 'ok'                       # no plan yet, or days still being written: read once all are
+        if not refix and not READ_PLANS and not any(w for _, _, w in days):
+            return 'ok'                       # CURIO_READ_PLANS=0: a plan with no days waits; read with its days
         key = '%s|%s' % (course, sec)
         pend = self._json('read-fixes.json').get(key)
         if pend and not any(node_state(n) == 'fail' for n in [sn] + [x for _, x, _w in days]):
