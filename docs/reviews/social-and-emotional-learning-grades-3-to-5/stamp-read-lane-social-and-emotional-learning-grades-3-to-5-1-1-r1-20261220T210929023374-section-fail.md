@@ -1,0 +1,36 @@
+STATUS: FAIL  
+Line: section social-and-emotional-learning-grades-3-to-5 1.1
+
+I read the complete section plan, its unit plan, the five corresponding day records, the relevant ledger entries, course rules and engine specifications. No section pieces exist in this checkout. The section preserves the intended progression from naming feelings to testing a character's guess, and the assessment schedule largely fits one adult. It is not ready for the final read. Days 1 to 3 lack required engine components, day 11 omits independent application and an exit, and E3 disagrees with its ledger record.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u01-1.md:59-68 | FIRM | engine | Day 1 fails both shape reports. The opening contains retrieval, but the teacher demonstration goes straight to pairs without Together, an all-student check or independent practice. The ticket cannot supply I3. The alternative bridge leaves only six partner minutes. | Use Warm-up 5, Teach 4, Together 3, Partners 8, On your own 5, Exit ticket 5. In Together use `Show: fingers` for strength and `Show: cards` for fact versus guess. Scan everyone and remodel a missed distinction before releasing pairs. Have each student independently name, rate and reconsider a character's guess. For the bridge use Warm-up 10, Together 4 including modeling, Partners 8, On your own 5, Exit ticket 3. Preserve both earlier card forms and the grade 3 hook. |
+| u01-1.md:70-77 | FIRM | engine | Day 2 fails both shape reports. Its 15 minutes of partner work meet the partner requirement in substance, but there is no Together check or independent practice. The separate Return and repair part also conflicts with LESSON-DAY.md:187-188. | Use Warm-up 5, Together 4, Partners 11, On your own 5, Exit ticket 5. Integrate the E1 contrast with retrieval where possible. In Together use `Show: cards` to distinguish body evidence from an event and a guess from a fact. Check every response and replay the missed distinction. During independent work pull the E1 A/C group while the rest independently complete a fresh short chain. Retain both required partner scenes. |
+| u01-1.md:79-86,108 | FIRM | engine | Day 3 fails both shape reports. The 13-minute solo task is genuine independent work, but there is no partner rehearsal or Together check. The solo directions also leave the required written second thought implicit. A student could write the original chain and say the value link without writing a replacement thought, contrary to days.csv:4. | Use Warm-up 5, Together 3, Partners 8, On your own 7, Exit ticket 7. Use `Show: cards` to distinguish a thought from an action, scan all answers and repeat the contrast on a miss. Rehearse a separate familiar case in pairs without step models. Reserve Dev for independent work. Explicitly require a written alternative thought and its supporting fact. Give the E2 H/C group a brief repair on Ari before they finish Dev independently. |
+| u01-1.md:98-104 | FIRM | engine | Day 11 allocates 5 + 20 + 5 = 30 minutes. Four five-minute teacher rounds consume all 20 response minutes. The other students rehearse in pairs, leaving zero independent minutes against the eight required by `respond`. The private self-check identifies a practice target but supplies no independent parallel case or exit evidence. | Within the existing 20-minute response allocation use Groups 12 and On your own 8. Run four three-minute rounds, each with 30 seconds of modeling, 45 seconds of guided rehearsal, two 45-second retries and 15 seconds to switch. Give everyone a fresh independent case for their missed step. Use the final five minutes for an individual Exit ticket, private self-check and cleanup. Specify how the exit informs subsequent practice while discarding the class sheet. Update field 4's five-minute round instruction accordingly. |
+| u01-1.md:34-35; ledger.csv:43 | FIRM | content | E3 requires an alternative explanation using a sound knob pointing to zero. The ledger records a continuing clock instead. These clues support different inferences, and the keyed knob evidence is absent from the recorded case. | Retain the knob version and update the ledger note to match it through the ledger script. Keep the same evidence in the eventual item, samples and key. |
+| u01-1.md:102 | SOFT | timing | With two outstanding pairs, one minute to settle plus 2 × 2 minutes of observation uses all five opening minutes. Returning marked work and distributing private practice slips have no separate allowance. | Place private slips and covered marked work at seats before class. Have students open them on the teacher's signal while the remaining observations run. |
+
+Counts: 5 FIRM, 1 SOFT.
+
+**Data fixes for the lead:** In `data/plans/social-and-emotional-learning-grades-3-to-5/ledger.csv`, row 43, `where=u01-1`, `kind=case`, `entry=class recording`, replace the note `E3 sound stops but the clock advances.` with `E3 sound cuts out during Liv's part. The sound knob points to zero.` Keep the other fields unchanged. No days.csv changes.
+
+**For the layer above:** none.
+
+**For the layers below:** No day files exist to assess. Carry the corrected engine arrangements, E3 evidence and explicit written second thought into the eventual lessons. Preserve the E3 return on day 4 and E9 return on day 11.
+
+**Checked / not checked:**
+
+- Read `u01-1.md` and `s01.md` in full, all columns of days.csv for days 1, 2, 3, 10 and 11, relevant ledger entries, neighboring hand-offs, DEFAULTS.md, applicable frame and scope lines, and the prescribed planning and engine rules.
+- Both verbose `dayshape.py report` checks flag this section's days 1, 2 and 3. The report skips Respond days. A direct read-only `dayshape.check_day` check confirmed the missing Groups, On your own and Exit ticket roles on day 11.
+- `frame.py check social-and-emotional-learning-grades-3-to-5` passed with zero failures.
+- The filtered `lesson.py check` could not finish because the sandbox supplied no usable temporary directory.
+- All five original day allocations total 30 minutes. Day 10's eight observed pairs fit mathematically at 8 × (45 + 45 + 30) seconds = 16 minutes. Each observed student retains 14 minutes for the page before the five-minute completion window. Day 9's seven pairs plus day 10's eight cover 30 students.
+- Checked character-only prompts, privacy, disclosure instructions, reach-space precautions, assessment ownership, retrieval, model withdrawal and planned hand-offs. No additional safety or key fault found in the available text.
+- The section folder, items.csv, wrongs.csv, parts.csv, materials.csv and handbacks.csv are absent. No separate pieces, printed questions, rendered pictures, generated keys or day-level implementation could be verified.
+- The assessment scenes are identified as original fiction. The error predictions are marked from memory in the plans. No outside research was needed for the findings. Timing judgments are arithmetic checks, without classroom testing.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:social-and-emotional-learning-grades-3-to-5:1.1": {"docs/courses/social-and-emotional-learning-grades-3-to-5/u01-1.md": "06e96fe321fc4008"}} -->
