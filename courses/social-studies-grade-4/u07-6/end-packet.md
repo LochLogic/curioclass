@@ -26,7 +26,7 @@ MW2 African American Abbott: newspaper.
 MW3 Swedish Chellbergs: Indiana farm.
 MW4 Hmong women: Minnesota textile-making.
 
-SW1 Taos Pueblo: adobe homes.
+SW1 Taos Pueblo: living adobe homes.
 SW2 African Americans: Boley.
 SW3 Spanish: community irrigation.
 SW4 Mexican vaqueros: cattle ranching.
