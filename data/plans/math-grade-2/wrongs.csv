@@ -791,3 +791,19 @@ s03-W47b,12,12,12,x,One short. Check the count before inferring a cause.
 s03-P47,Fewer than twelve with spaces left open,,,A,Parts of the foot remain uncovered.
 s03-W48a,58,58,58,x,One short. Check the count before inferring a cause.
 s03-P48,21,21,21,C,Includes both boundary marks as units.
+s03-W49a,16,7+10-1,16,x,One short. Check the work before assigning a cause.
+s03-W49b,7,16-8-1,7,x,One short. Check the work before assigning a cause.
+s03-W50a,80,48+33-1,80,x,One short. Check the work before assigning a cause.
+s03-W51a,17,8+10-1,17,x,One short. Check the work before assigning a cause.
+s03-W51b,12,19-6-1,12,x,One short. Check the work before assigning a cause.
+s03-W52a,35,92-56-1,35,x,One short. Check the work before assigning a cause.
+s03-W53a,5,3+3-1,5,x,One short. Check the work before assigning a cause.
+s03-W53b,10,18-7-1,10,x,One short. Check the work before assigning a cause.
+s03-P54-cases,27 cm.,27,27,H,Marks the full longer case instead of the excess.
+s03-P54-flip,73 cm.,68+15-10,73,M,Drops the new ten made from eight ones and five ones.
+s03-W54a,44,84-39-1,44,x,One short. Check the work before assigning a cause.
+s03-W55a,18,9+10-1,18,x,One short. Check the work before assigning a cause.
+s03-W55b,14,17-2-1,14,x,One short. Check the work before assigning a cause.
+s03-W56a,82,54+29-1,82,x,One short. Check the work before assigning a cause.
+s03-W57a,7,2+6-1,7,x,One short. Check the work before assigning a cause.
+s03-W57b,14,19-4-1,14,x,One short. Check the work before assigning a cause.
