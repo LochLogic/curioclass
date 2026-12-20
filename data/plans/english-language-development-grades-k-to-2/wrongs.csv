@@ -230,6 +230,8 @@ s03-AltWa,Rain alone.,,,J,Use only for the indicated source or actual response. 
 s03-AltWb,Missing weather name.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
 s03-AltWc,Flag alone.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
 s03-AltWd,Detached words.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-We,"You said sunny, for a windy middle day.",,,L,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wf,Take an umbrella because it is sunny.,,,E,Use only for the indicated source or actual response. Check privately before inferring a cause.
 sC-86a,Pocket,,,A,Use row one. A feature alone does not name the whole.
 sC-86a,Dot,,,A,Use row one. A feature alone does not name the whole.
 sC-86b,Stripes,,,B,Use the second row and match the heard pattern.
