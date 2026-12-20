@@ -1,0 +1,25 @@
+STATUS: PASS
+Line: section english-language-arts-grade-2 3.6
+
+Read cold: the section plan docs/courses/english-language-arts-grade-2/u03-6.md in full, all pieces in courses/english-language-arts-grade-2/u03-6/ (opener, exit cards 96-98, two photograph pages, model strips and its key, plan page, written check sheet cycle 16, oral card cycle 17), the texts they lean on (g2-u3-bats, g2-u3-cr16, g2-u3-tp16, the 01-b to 01-e lines used), days.csv rows 96-98, items/wrongs/handbacks/errors rows, the unit plan lines for days 96-98, DEFAULTS, ENGINES, UNIT-PLAN. The plan agrees with days.csv (days, kinds, goals, codes, exits X96/b/c, X97/b/c, X98/b/c, dictation X96F/X98F, check A35-A38, materials, safety) and the pieces say what the plan says; no key is printed on a child's page. Two FIRM content/copy faults found in the plan and fixed (model paragraph word count; AF repair copy against handbacks.csv). Verdict after fixes: PASS.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/english-language-arts-grade-2/u03-6.md header and section 9 | FIRM | content | Says the model paragraph is "about 55 words"; the text g2-u3-bats has 45 words (word count line, and counted) | Changed both to "about 45" (done) |
+| docs/courses/english-language-arts-grade-2/u03-6.md section 4, row AF | FIRM | other | Plan copy says "5 minutes, next opening repair"; handbacks.csv 98->102 says where=correct, 3 minutes, and the day says 3 minutes on day 102 | Row now: "Point to the definition, say the word it explains and say what the next fact does. 3 minutes, correction on day 102." (done) |
+| u03-6.md section 11 | SOFT | other | The cycle 17 reader "Pitch and Catch in the Garden" is still to make; no text file exists (texts/ holds only g2-u3-cr16 for cycle 16), so day 98 rereads the cycle 16 reader in the cycle 17 rotation | Write the cycle 17 reader and its ela-texts row; then day 98 names it |
+| u03-6.md section 1/5 (plan page) | SOFT | handoff | Plan page is filled on day 98 from day 95 sources, but "used for the day 99 draft", which runs on new check cards | Say the page is used for its four-job structure on day 99, not its notes |
+| u03-6.md section 4 | SOFT | other | "Next opening repair" actions for C, AE, K, L, M, N, F, G differ from errors.csv ("Day 103") because handbacks.csv overrides for C and M only | None needed; note for the lead |
+
+Counts: 2 FIRM, 3 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: (1) texts/g2-u3-bats.md header: change "form: model paragraph (about 55 words)" to "about 45 words" so it matches its word count line. (2) materials.csv row "reserved photograph page": add that a copy per child goes home after the day 96 exit (at-home exit needs it); per may read "room; child (home copy)". (3) Add an ela-texts.csv row and manuscript for the cycle 17 reader (g2-u3-cr17).
+For the layer above: The unit plan "Daily exits" table (s03.md, rows 96 to 98, about lines 274-276) still shows an older picture-pair exit (day 98: "Model: A bee moves pollen...") that does not match items.csv s03-X98 (the beetle card, spoken). Change the table rows 96-98 to the items.csv exits, or mark the table as superseded. Evidence: items.csv s03-X96..X98c.
+For the layers below: Day faults found and fixed in the day report (d096 at-home exit needed the reserved photograph; d098 butterfly strips, exit card not visible to children).
+Checked / not checked:
+- Checked: agreement with days.csv and items; exit wording copies; error table against wrongs.csv and handbacks.csv; model strips against text; 01-b to 01-e facts used by day 97 strips; photograph captions against s03 and 01-b; US spelling, no em dashes.
+- Not checked: the photographs themselves (art), the other sections' pieces, any CSV beyond the rows named.
+The read found 2 FIRM. Fixed and re-checked: (1) plan word count 55 to 45 (header, section 9). (2) plan AF row now matches handbacks.csv.
+Checks after fixes: clean (daycheck 0 FAIL; no dayshape lines for 96-98)
+
+<!-- read-hashes {"section:english-language-arts-grade-2:3.6": {"courses/english-language-arts-grade-2/u03-6/cards-exits-96-98.md": "ac96ab9b1bd25b60", "courses/english-language-arts-grade-2/u03-6/key-model-paragraph-strips-day-98.md": "83d215e15b6ebf31", "courses/english-language-arts-grade-2/u03-6/model-paragraph-strips-day-98.md": "2e843faae5a838bd", "courses/english-language-arts-grade-2/u03-6/opener.md": "7c69d2f35da5f1bd", "courses/english-language-arts-grade-2/u03-6/oral-card-cycle-17.md": "0bac2cabff7b1367", "courses/english-language-arts-grade-2/u03-6/photograph-page-mining-bee-day-96.md": "53846a2d99713de9", "courses/english-language-arts-grade-2/u03-6/photograph-page-reserved-day-96.md": "35bb0e8244e3724e", "courses/english-language-arts-grade-2/u03-6/plan-page-day-98.md": "ca8a792ca68d74e3", "courses/english-language-arts-grade-2/u03-6/written-check-sheet-cycle-16.md": "f8d527f789082dfe", "docs/courses/english-language-arts-grade-2/u03-6.md": "d62267c053d85925"}} -->
