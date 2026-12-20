@@ -1,0 +1,22 @@
+STATUS: PASS
+Line: section math-grade-2 6.4
+
+Read cold: the section plan docs/courses/math-grade-2/u06-4.md in full, all 19 piece files in courses/math-grade-2/u06-4/ (opener, exits 104 to 107, story records 105 to 107, coin and clock pieces, exchange and purchase pieces, key-exits, key-assessment; picture bytes not judged), and days 104 to 107. Judged against s06.md, the days.csv rows for 104 to 107, items.csv, wrongs.csv, parts, handbacks, DEFAULTS.md and ENGINES.md. Verdict as found: the plan matches the data (days, kinds, goals, minutes, exits, item stems and keys, error letters, hand-backs, rotation groups B to E). Every number was recomputed (26, 40, 46, 57, 22, 17, 100, 96, 90, 80, 44, 48 splits, 78, 65, 8, 37) and every key is right. No child page prints a key. The clock faces on the period record are drawn at 8:35 and 2:50. No FIRM found.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/math-grade-2/u06-4.md (Day 107 Teach: "section 2.3 paper tape"; section 8 says "2.1's tape diagram"; day 107 says "unit 2 tape diagram") | SOFT | other | Three names for the same retrieved tape. Both 2.1 and 2.3 teach it, so nothing breaks. | Say "unit 2's paper tape" in all three. |
+| courses/math-grade-2/u06-4/purchase-tape-and-missing-part.md (lower panel) | SOFT | other | The lower counter panel has 9 circles and 8 squares (17). Day 107 uses 18 counters with 11 circles. Day 107 says to fold the panel under and prints "top tape only", so it never reaches a child. | Redraw to 11 circles and 7 squares, or delete the panel. |
+
+Counts: 0 FIRM, 2 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: days.csv rows 105 and 106 `codes` list only 2.MD.C.8 (106 adds 2.NBT.B.6), but R1 to R4 (day 105) and R5 to R8 (day 106) are 2.OA.A.1 items, and plan section 1 names 2.OA.A.1 for days 105 to 107. Row 107 already has it. Change row 105 codes to "2.MD.C.8; 2.OA.A.1" and row 106 codes to "2.MD.C.8; 2.NBT.B.6; 2.OA.A.1". Not a mechanical FAIL.
+For the layer above: docs/courses/math-grade-2/s06.md lines 105 to 116 print R1 to R12 as tray and flag stories (for example R2 27 to 61, R5 67 and 38, R8 72 and 26, R10 64 and 37, R12 75 and 23). items.csv, which the plan copies word for word, uses the Mika stories (R2 21 to 82, R5 86 and 19, R8 97 and 22, R10 92/31 and 88/36, R12 85 and 13). The plan says its cues are the proposed items.csv stems, so nothing here bends. Refresh the s06 table from items.csv when convenient.
+For the layers below: none. Days 104 to 107 follow the plan (see the days report).
+Checked / not checked:
+- Checked: plan against the unit plan, days.csv, items, wrongs and handbacks; each piece against the days that print it; part minutes against the plan (104: 5/10/5/5/30/5; 105: 5/5/10/5/22/8/5; 106: 5/10/10/24/6/5; 107: 5/5/5/10/23/7/5; each totals 60); the arithmetic and major-work minute rules in s06; rotation groups; hand-backs.
+- Not checked: the coin and portrait art (never judged); the day 103 pieces beyond their use here.
+The read found 0 FIRM. Fixed and re-checked: none.
+Checks after fixes: clean (daycheck 0 FAIL, 4 days; unitplan check PASS for u06-4.md; dayshape triage has no line for these days or this section).
+
+<!-- read-hashes {"section:math-grade-2:6.4": {"courses/math-grade-2/u06-4/clock-period-record.md": "acade0421d4b29b7", "courses/math-grade-2/u06-4/coin-faces-and-value-squares.md": "b1f11ff848434537", "courses/math-grade-2/u06-4/coin-name-marks.md": "3eb94f0b42df1d09", "courses/math-grade-2/u06-4/exchange-and-grouping-record.md": "7498b1b7acdc3cb9", "courses/math-grade-2/u06-4/exit-104.md": "32dc3f337d2c08e1", "courses/math-grade-2/u06-4/exit-105.md": "2c417ea08f3d5f85", "courses/math-grade-2/u06-4/exit-106.md": "03ae7da9a59c48e3", "courses/math-grade-2/u06-4/exit-107.md": "416ec49c05998eab", "courses/math-grade-2/u06-4/key-assessment.md": "514c85ecff8a5e43", "courses/math-grade-2/u06-4/key-exits.md": "d048014050ce8a79", "courses/math-grade-2/u06-4/opener.md": "3f1674beb09de521", "courses/math-grade-2/u06-4/play-coin-and-bill-stock.md": "08e2f4cdde2b3701", "courses/math-grade-2/u06-4/purchase-tape-and-missing-part.md": "aa8d4933411719b6", "courses/math-grade-2/u06-4/story-record-105.md": "77d89153026d648e", "courses/math-grade-2/u06-4/story-record-106.md": "92e70860dbb1f0e4", "courses/math-grade-2/u06-4/story-record-107.md": "c82b7f97a219cd26", "docs/courses/math-grade-2/u06-4.md": "04f090ae14151a62"}} -->
