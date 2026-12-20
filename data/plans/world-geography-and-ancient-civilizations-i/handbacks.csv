@@ -70,3 +70,49 @@ from_day,to_day,what,where,minutes,error,note
 24,25,s02-E5g,feedback,1,G,Return all privately together. One priority per student in concurrent groups.
 24,25,s02-E6i,feedback,1,H,Return all privately together. One priority per student in concurrent groups.
 24,25,s02-E6ii,feedback,1,H,Return all privately together. One priority per student in concurrent groups.
+26,27,s03-X26a,own,5,I,One ten-minute comparison for all related marks. Fresh private try.
+26,27,s03-X26b,own,5,I,One ten-minute comparison for all related marks. Fresh private try.
+27,28,s03-X27a,own,5,A,One ten-minute comparison for all related marks. Fresh private try.
+27,28,s03-X27b,own,5,A,One ten-minute comparison for all related marks. Fresh private try.
+28,29,s03-X28a,own,5,P,One ten-minute comparison for all related marks. Fresh private try.
+28,29,s03-X28b,own,5,B,One ten-minute comparison for all related marks. Fresh private try.
+29,30,s03-X29,frame,10,C,One ten-minute comparison for all related marks. Fresh private try.
+30,31,s03-X30a,own,5,D,One ten-minute comparison for all related marks. Fresh private try.
+30,31,s03-X30b,own,5,D,One ten-minute comparison for all related marks. Fresh private try.
+31,32,s03-X31,own,10,E,One ten-minute comparison for all related marks. Fresh private try.
+32,33,s03-X32,own,10,J,One ten-minute comparison for all related marks. Fresh private try.
+33,34,s03-X33a,own,5,F,One ten-minute comparison for all related marks. Fresh private try.
+33,34,s03-X33b,own,5,G,One ten-minute comparison for all related marks. Fresh private try.
+34,35,s03-X34a,own,5,O,One ten-minute comparison for all related marks. Fresh private try.
+34,35,s03-X34b,own,5,O,One ten-minute comparison for all related marks. Fresh private try.
+35,36,s03-X35a,own,5,H,One ten-minute comparison for all related marks. Fresh private try.
+35,36,s03-X35b,own,5,H,One ten-minute comparison for all related marks. Fresh private try.
+36,38,s03-X36a,repair,5,H,One ten-minute comparison for all related marks. Fresh private try.
+36,38,s03-X36b,repair,5,H,One ten-minute comparison for all related marks. Fresh private try.
+38,39,s03-X38,opening,0,,File private feedback after day 38. No class time.
+55,56,s03-X55a,opening,0,,Close privately during day 55 and file after class. No day 56 minutes.
+55,56,s03-X55b,opening,0,,Close privately during day 55 and file after class. No day 56 minutes.
+33,34,Settlement paragraph,Together,3,,Return private written comments for annotation.
+34,35,Dated choices,Warm-up,1,,Private feedback. Retry independently within this slot.
+35,36,Dated choices,Warm-up,1,,Private feedback. Retry independently within this slot.
+36,55,Class decision and dated choices,Warm-up,2,,Restore originals and teacher follow-up.
+37,38,s03-E1-1,feedback,1,I,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E1-2,feedback,1,D,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E2-1,feedback,1,A,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E2-2,feedback,1,B,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E2-3,feedback,1,B,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E2-4,practice,1,,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E2-5,practice,1,C,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E3-1,practice,1,E,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E3-2,practice,1,E,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E3-3,practice,1,D,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E3-4,practice,1,L,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E3-5,practice,1,J,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E3-6,practice,1,J,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E4a-1,practice,1,,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E4a-2,practice,1,,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E4a-3,practice,1,,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E4a-4,practice,1,K,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E4b-1,practice,1,M,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E4b-2,practice,1,N,Return together. One concurrent priority per learner. Keep all other written cues.
+37,38,s03-E4b-3,practice,1,G,Return together. One concurrent priority per learner. Keep all other written cues.
