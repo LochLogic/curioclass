@@ -122,3 +122,38 @@ The pre-edit course gate reported 470 known lines and no new lines. The runner h
 | **Total** | 16 | 10 | 26 |
 
 The section plans account for 10 FIRM and 8 SOFT findings. The unit plans account for 6 FIRM and 2 SOFT findings.
+
+## Fixes applied (2026-12-20)
+
+- F01 applied. Grade 4 written records on 43 and 106 confirm both exposures. Unit 2 and section 2.1 reserve microbiologist and deconstruction, with biochemist and misconstructed as the backup pair. Screen individual encounters before issue.
+- F02 applied. On 45, 60 and 75 hear isolated words and sentences before closed-card spelling recall. Six stations take five turns each. The live routes use 6 + 24 or 6 + 20 + 4 turns. Retain strategy evidence. The day 45 source note still needs correction outside this job.
+- F03 applied. Keep the registered E manuscript. Unit 2 and section 2.3 now hold the common trail and proposed safeguard for 54G. A new March moss versus August rock case requires a surface-specific false inference and how checking locations could prevent it. No observed gain is claimed.
+- F04 applied. Give Article 25 alone through collection of both F meanings. Release the explainer at G1 and the reference after G2.
+- F05 applied. Model mit on 91 and 94. Collect the independent dict explanation in a new sentence before discussing either sense. Verify the separate first response at 122L2.
+- F06 applied. The filed B2 first stanza supplies both bank senses. Restore the watercourse clue, rejection of the money sense, N repair and matching ledger entries. Remove the unsupported history.
+- F07 applied. Grade 4 used reconstruction, confirmed by the written day 134 probe note citing P119. The filed P120I2, P120C2 and P120S2 use reconstructive. Unit 3 now reserves that adjective and its actual sentence. Require identical forms and fresh individual evidence for 122M.
+- F08 applied. The filed pair contains both sets of details. Require the mistaken shadow judgment and retrospective opening alongside Tess moving seed bags under the porch. Keep 144 as the score.
+- F09 applied. Unit 4 and X149 now require a marked waste link or deletion for the lunch sentence and a supported close in one revision. No water savings inferred.
+- F10 applied. Unit 3 and X109 require two ordered, supported reasons answering a reader’s concern. Mark the opening clause and comma on the same argument.
+- F11 applied. Unit 3 and X98 use two claim rows, each with a heard reason and supporting detail. A shared heading captures the common concern.
+- F12 applied. Unit 2 and X56b require the warning about haste applied to a missed reunion. Keep the simile response.
+- F13 applied. X124 requires both labeled shares of all freshwater and an access inference in the caption. Reachability establishes no drinking safety.
+- F14 applied. Observe or record all 15 pairs on 61, date individual cues, return on 62 and check each pair entry for 80T. The live route takes 12½ minutes.
+- F15 applied. Sections 2.1 to 2.5 stagger grammar around the ten-minute group and three individual reads. The switch and separate three-minute slip fit without changing totals.
+- F16 applied. Accept trans·mit·ter or transmit plus -er with the doubled letter explained. Preserve the device meaning.
+- S01 applied. Mask the direct residence definition through 9G. Require stress and clause evidence, then restore the complete text.
+- S02 applied. Collect both ideas before releasing the annotations. Unit 3 and X85b refer only to the new responsibility.
+- S03 applied. Separate retention spelling from new divisions. Change the overlapping guidance before S52 and S54, replace divisions on 29, 45, 53, 68, 74 and 75, and reserve new trios on 69 and 128. Update the ledger and screen personal logs.
+- S04 applied. Model only mood on 137 and a single request on 143. Keep the other features in separate practice tasks.
+- S05 applied. Partners now locate support for a reason and mark the link. The new notices supply the first written limit.
+- S06 applied. Keep the full X134 edit required by unit 4. Separate guided functions, return meaning first and withhold comma feedback until after 135d.
+- S07 applied. Section 4.2 field 3 supplies private primary, alternate and retry cards, sentences, reading and spelling keys and shapes. Section 4.3 schedules the alternate and retry.
+- S08 applied. Unit 3 and X112 require two tagged paraphrases comparing control over naming with access to a shared meal. The second must link back.
+- S09 applied. Unit 2 and X60 use one setting account with two evidence marks and one interpretation of Amina’s advice. Retain component records.
+- S10 applied. Unit 4 and 152h use the same 13-word question on a single picture detail and its effect.
+
+### For the lead
+
+- Unit plans originated F01, F03, F09 to F12, S08 and S10. The additional unit corrections resolve the repeated cue in S02, the stale transfer noun in F07 and the four-question version of S09. No brief or template fault identified.
+- Scope and sequence calls for unfamiliar reading before spelling. The day 45 note in days.csv and its day-list copy in s02 still prescribe dictation first. Correct that source and refresh the list before issue. No goal, code, part or day changed.
+- Existing item records and printed materials are outside this plan job. Sync them before use, particularly the day 45 pair, the E folds, the redesigned tickets and the 141c grate item. Preserve the existing IDs. The original read verdict above remains on file.
