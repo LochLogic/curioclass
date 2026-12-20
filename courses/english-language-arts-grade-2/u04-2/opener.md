@@ -31,6 +31,9 @@ Choose two reading groups from current errors and include the least fluent reade
 - **Separate the texts.** Use the completed Ozaki retelling and its reserved lines for day 124. If unavailable, hold that reading and exit. The Lizard play is invented and only for practice.
 - **Different characters think different things.** Each animal says what it wants in its own words. A child who gives two animals the same view has not yet told them apart.
 - **Voices help the listener.** A different voice for each speaker shows who is talking and what that animal wants.
+- **What the credit on 03 says, and does not say.** It says three things: Wangari Maathai of Kenya took the hummingbird as her symbol and said, "I will be a hummingbird; I will do the best I can"; a film adapted from a folk tale is told in Hatxa Kuĩ, a language of the Amazon forest in Brazil, and a language-heritage group at a university in Spain shared it; people tell their own versions in other places. It does not say where the tale began, and no source we checked confirmed a Quechua or Andean origin, so none is claimed. Never attach the tale to one people.
+- **Why the invented play cannot stand in for the Japanese tale.** The Lizard play was made up for voice practice and claims no culture. The Japanese folktale on day 124 is a real tale from Japan, retold from Yei Theodora Ozaki's edition. Only it can show children a viewpoint from a living tradition, so the day 124 reading and exit wait for it and the play is practice only.
+- **A point of view is not an action.** What a character does can be seen. A point of view is what the character wants or believes, and the child finds it in the character's own words. Two characters can act alike and still want different things.
 
 ## The errors in plain words
 
