@@ -7,7 +7,7 @@ credit: ours
 ---
 # Poem pages, days 108, 109, 110, 111, 118 and 119 (g1-u3-03)
 
-Read aloud, whole, twice. The text is the written poems in courses/english-language-arts-grade-1/texts/g1-u3-03.md; print each page with its picture note.
+Read aloud, whole, twice. The text is the written poems in courses/english-language-arts-grade-1/texts/g1-u3-03.md; print each page with its picture note; print only the poem lines and picture notes, never the key line below.
 
 **Feather Coat, page 1.** My coat has no buttons. / My coat has no seams. / Feathers grow all over me, / soft as morning dreams.
 

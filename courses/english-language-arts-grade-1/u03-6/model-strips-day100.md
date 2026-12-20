@@ -14,4 +14,4 @@ The model paragraph, four sentences, each on its own paper strip, with three lab
 3. The hooked beak tears meat into small bits.
 4. That is how a hawk's beak gets its food.
 
-Cut apart and mix the strips. Each child sorts a set alone. Keep one extra strip, "I like hawks. They look fierce.", to show a liking is not a fact. The strips come from Beaks Find Food, Hooked Beaks for Meat (g1-u3-01).
+Cut one set for each pair for the Together part. For the On your own sort, write the four lines of the day 94 class paragraph on strips, one set and the three labels for each child; each child sorts a set alone. Keep one extra strip, "I like hawks. They look fierce.", to show a liking is not a fact. The strips come from Beaks Find Food, Hooked Beaks for Meat (g1-u3-01).

@@ -18,7 +18,7 @@ For a steady rise of one meter, estimate the time needed on each card.
 | --- | --- | --- | --- |
 | A | → ← | 2 | ____ |
 | B | → ← | 5 | ____ |
-| C | ↑ ↓ | 1 | ____ |
+| C | ↓ ↑ | 1 | ____ |
 | D | → ← | 8 | ____ |
 
 What can the arrows tell you that height alone cannot? ____
