@@ -6,11 +6,11 @@ year: 2026
 kind: "informational"
 form: "glossary and pronunciation cards"
 word_count: 99
-use: "Day 43 released microclimate reference. Day 48 held reference entries for the word page. Day 50 independent correction with the same entries."
-days: "43, 48, 50"
+use: "Day 44 released microclimate reference. Day 48 held reference entries for the word page. Day 50 independent correction with the same entries."
+days: "44, 48, 50"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
@@ -55,7 +55,7 @@ Use identical print and accessible digital entries. Release only Microclimate be
 
 ## Sources
 
-- Dictionary support for the local climate sense and pronunciation. [Source](<https://www.ahdictionary.com/word/search.html?q=microclimate>) (checked: 2026-11-27).
-- Dictionary support for the small habitat sense and pronunciation. [Source](<https://www.ahdictionary.com/word/search.html?q=microhabitat>) (checked: 2026-11-27).
-- Dictionary support for the build-again sense and pronunciation. [Source](<https://www.ahdictionary.com/word/search.html?q=reconstruct>) (checked: 2026-11-27).
-- [Plot dictionary entry](<https://dictionary.cambridge.org/us/dictionary/english/plot>), browser check for the land and story senses and US pronunciation.
+- Dictionary support for the local climate sense and pronunciation. [Source](<https://www.ahdictionary.com/word/search.html?q=microclimate>) (checked: 2026-12-20).
+- Dictionary support for the small habitat sense and pronunciation. [Source](<https://www.ahdictionary.com/word/search.html?q=microhabitat>) (checked: 2026-12-20).
+- Dictionary support for the build-again sense and pronunciation. [Source](<https://www.ahdictionary.com/word/search.html?q=reconstruct>) (checked: 2026-12-20).
+- Dictionary entry for the land and story meanings of plot and its US pronunciation. [Source](<https://www.merriam-webster.com/dictionary/plot>) (checked: 2026-12-20).

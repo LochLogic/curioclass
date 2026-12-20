@@ -10,18 +10,16 @@ use: "Day 61 model for explanatory focus, categories, quotation, links and concl
 days: "61 to 62"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
 # How Description Builds a Setting
-<!-- reading-text:end -->
 
 ## Source sketch, The Last Light in the Workshop
 
 The spool cast a shadow long enough to reach the door. A stripe of gold lay across the empty workbench. From the yard the gate gave two loose clacks. Inside, the clock ticked loudly enough to count between breaths. Lena held the little wooden boat straight under the stripe. She could still see the seam where its sides met.
 
-<!-- reading-text:start -->
 ## Explanation
 
 In “The Last Light in the Workshop,” Lena has only a few minutes to see her work clearly. The writer builds that setting through two kinds of concrete description. The sights show where the light still reaches. The sounds make the passing time easier to notice.

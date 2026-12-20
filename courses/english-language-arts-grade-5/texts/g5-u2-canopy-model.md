@@ -6,11 +6,11 @@ year: 2026
 kind: "literary"
 form: "first-person narrative model with writer notes"
 word_count: 328
-use: "Day 66 selected word contexts, day 68 whole narrative and arc, and day 71 selected revision and pacing contexts."
-days: "66, 68, 71"
+use: "Word contexts on 66, selected writer notes on 68, whole narrative and pacing on 71, source comparison on 75 and 76."
+days: "66, 68, 71, 75 to 76"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
@@ -41,9 +41,9 @@ I put the prints in sequence with one clause about noon. A short summary can acc
 
 ## Teacher notes
 
-On day 66 use individual released word contexts from the story and the first writer-note paragraph. Save the whole scene for day 68. Return to the final writer-note paragraph on day 71. Pair the story with the day 75 and 76 model Facts Behind My Story.
+On day 66 give only the sentence naming the researcher and isolated vocabulary from the first writer note. On day 68 use that note to compare summary and scene. Keep the story covered through the photograph exit. Read the whole story and both notes on day 71. Pair the story with the day 75 and 76 model Facts Behind My Story.
 
 ## Sources
 
-- The Forest Service places this tropical rainforest in northeastern Puerto Rico in its welcome section. [Source](<https://www.fs.usda.gov/r08/elyunque>) (checked: 2026-11-27).
-- Van Beusekom and colleagues measured light below the canopy in a Puerto Rican forest experiment. See sections 1 and 2.1.1 for how openings allow light to reach the forest floor. [Source](<https://bg.copernicus.org/articles/17/3149/2020/>) (checked: 2026-11-27).
+- The Forest Service places this tropical rainforest in northeastern Puerto Rico in its welcome section. [Source](<https://www.fs.usda.gov/r08/elyunque>) (checked: 2026-12-20).
+- Forest Service, *Biennial Monitoring Evaluation Report for El Yunque National Forest*, printed page 11. Openings above the understory let more sunlight through. [Source](<https://www.fs.usda.gov/sites/nfs/files/legacy-media/elyunque/Biennial%20Monitoring%20Evaluation%20Report%20for%20El%20Yunque%20National%20Forest%202020-2022.pdf>) (checked: 2026-12-20).
