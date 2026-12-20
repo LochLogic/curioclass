@@ -150,3 +150,21 @@ from_day,to_day,what,where,minutes,error,note
 32,40,s06-E5c,Groups,,D,Return folded day 32 feedback at day 33 paper return outside health (one minute). Day 40 shares one five-minute parallel round for Unit 6. Book remaining retries that week.
 32,40,s06-E6,Groups,,E,Return folded day 32 feedback at day 33 paper return outside health (one minute). Day 40 shares one five-minute parallel round for Unit 6. Book remaining retries that week.
 32,40,s06-E7,Groups,,F,Return folded day 32 feedback at day 33 paper return outside health (one minute). Day 40 shares one five-minute parallel round for Unit 6. Book remaining retries that week.
+33,34,s07-X33,On your own,5,A,Return folded. Replay the knee call for event and effect.
+34,35,s07-X34a,On your own,5,B,Return both together. Replay the appeal and actual offer with Noor.
+34,35,s07-X34b,On your own,,J,Return both together. Replay the appeal and actual offer with Noor.
+35,36,s07-X35a,On your own,5,K,Return both together. Trace a safe route for Tess and show the risk.
+35,36,s07-X35b,On your own,,I,Return both together. Trace a safe route for Tess and show the risk.
+36,37,s07-X36,Warm-up,5,H,Return privately. Replay the check for Paz without a color cue.
+37,40,s07-X37,Groups,5,A,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
+37,40,s07-E1A,Groups,,A,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
+37,40,s07-E2A,Groups,,B,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
+38,40,s07-E1B,Groups,,A,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
+38,40,s07-E2B,Groups,,B,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
+38,40,s07-E3a,Groups,,C,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
+38,40,s07-E3b,Groups,,D,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
+38,40,s07-E4,Groups,5,E,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round two. Share the five minutes across groups."
+38,40,s07-E5a,Groups,,F,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round two. Share the five minutes across groups."
+38,40,s07-E5b,Groups,,G,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round two. Share the five minutes across groups."
+38,40,s07-E6,Groups,,H,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round two. Share the five minutes across groups."
+38,40,s07-E7,Groups,,I,"After all hearings, return privately before day 39 in one five-minute classroom paper return. Day 40 book swap round one. Share the five minutes across groups."
