@@ -80,3 +80,36 @@ s02-E1,"Flag up, repeat 3 [rail, post]",,,G,Check symbol meaning first. Record a
 s02-E2,On the input side because paper goes in,,,E,Check symbol meaning first. Record a linked error once.
 s02-E3,Shows only the sender posting,,,F,Check symbol meaning first. Record a linked error once.
 s02-E4,Fair because everyone follows the rule,,,D,Check symbol meaning first. Record a linked error once.
+s02-P7-1,"Pack it, pack it",,,x,Mime the pause between jobs.
+s02-P7-2,Only clap,,,B,Sweep across both pictures.
+s02-P7-3,Four fingers for the three-pass dance,,,C,Count the first pass.
+s02-P7-4,Only clap circled,,,B,Find the end of one pass.
+s02-P7-5,One mark per move,,,x,Make the mark after the second move only.
+s02-P7-6,Only the claps come back,,,B,Match each pair to one trip through the pocket.
+s02-P7-2,Stomp then clap,,,G,Read left to right.
+s02-P7-3,Starts at the raised hand,,,A,Wait for the pictured signal.
+s02-P7-3,Four claps then one stomp,,,B,Complete both moves before counting.
+s02-P8-1,Input because we hear the beep,,,E,Follow the sound out.
+s02-P8-2,Four marks for repeat 3,,,C,Count the first trip through both cards.
+s02-P8-3,One uncounted pair before lifting the first finger,,,C,Lift the first finger at the first stomp.
+s02-P8-4,Starts on the bell,,,A,Look at the current start card.
+s02-P8-5,Four claps then hands up once,,,B,Locate the second move inside the pocket.
+s02-P8-6,Reports a new card without the result,,,x,Have the child show what the changed strip did.
+s02-P8-4,Stomp then clap three times,,,G,Sweep the ordered pair.
+s02-P8-4,Three claps then one stomp,,,B,Sweep across both pictures every time.
+s02-P8-4,Clap and stomp four times,,,C,Raise one finger at the first stomp.
+s02-P9-1,The sender presses send,,,F,Move the drawing to the reader.
+s02-P9-2,Only a starting signal,,,x,Invite an action a tester could show.
+s02-P9-3,Starts at either signal,,,A,Compare the signal with the chosen picture.
+s02-P9-4,Four forward strokes then one right turn,,,B,Bring the turn inside.
+s02-P9-5,Says it worked without showing a matching step,,,x,Compare one part with the goal.
+s02-P9-6,Leaves a straight line for the square without a retry,,,B,Look for the missing turn on each pass and retest.
+s02-P9-4,No start picture,,,A,Check for an event before the first move.
+s02-P9-4,An extra pass after completing the square,,,C,Stop at the intended count.
+s02-P9-4,Dances the two chosen moves in reverse order,,,G,Read the steps in order.
+s02-P10-1,One space above the start,,,x,Reset facing up and compare the orders.
+s02-P10-2,Ring stops at 4,,,x,"Count spaces moved, leaving the start uncounted."
+s02-P10-3,Ring because it moved farther,,,x,Compare the two finishes with the door.
+s02-P10-4,Both finish at 3,,,x,Move Ring two spaces toward the door.
+s02-P10-5,Neither because both get to play,,,D,Distinguish first turn from a turn later.
+s02-P10-6,Both know the directions so it is fair,,,D,Compare access to first turn on repeated runs.
