@@ -526,3 +526,39 @@ s06-T1c4,One empty field proves absence.,,,D,Use only for the stated misconcepti
 s06-T2,Without a wall tracer must enter.,,,E,Use only for the stated misconception.
 s06-T3,Ear tissues grow independently of blood.,,,F,Use only for the stated misconception.
 s06-T4,Skin signals directly to muscle.,,,G,Use only for the stated misconception.
+s06-P136a,The roots supply light.,,,x,Give a component cue.
+s06-P136b,Spines collect food from animals.,,,x,Give a component cue.
+s06-P136c,Light travels all the way to the brain.,,,x,Give a component cue.
+s06-P136d,Light becomes the extra matter.,,,x,Give a component cue.
+s06-P136e,Bone alone does every job.,,,F,Use only for the stated reasoning.
+s06-P137a,The bone repairs itself with no outside supply.,,,F,Use only for the stated reasoning.
+s06-P137b,All movement returns immediately because bone works alone.,,,F,Use only for the stated reasoning.
+s06-P137c,The narrower gaps show that bone does all the walking.,,,F,Use only for the stated reasoning.
+s06-P138a,The bone needs nothing from another part.,,,F,Use only for the stated reasoning.
+s06-P138b,Is the break closed at the end?,,,I,Use only for the stated reasoning.
+s06-P139a,Both cards will curl along their length.,,,x,Give a component cue.
+s06-P139b,The bones move themselves without a pull.,,,F,Use only for the stated reasoning.
+s06-P140a,The bone pulls itself.,,,F,Use only for the stated reasoning.
+s06-P140b,Pressure passes directly from skin to muscle without brain processing.,,,G,Use only for the stated reasoning.
+s06-P140c,The attachment to bone must carry the sensation.,,,J,Use only for the stated reasoning.
+s06-P141a,The tendon ends at the skin receptor to carry signals.,,,J,Use only for the stated reasoning.
+s06-P141b,1 to 60.,,,x,Give a component cue.
+s06-P141c,An empty view proves the entire stem lacks small structures.,,,D,Use only for the stated reasoning.
+s06-P142a,The first blank area proves there is nothing anywhere.,,,D,Use only for the stated reasoning.
+s06-P142b,Moving the slide proves it is living.,,,x,Give a component cue.
+s06-P142c,One unlabeled picture stands for both samples.,,,x,Give a component cue.
+s06-P143a,The mark on the mineral must be a cell.,,,A,Use only for the stated reasoning.
+s06-P143b,Every tiny mark identifies a cell.,,,A,Use only for the stated reasoning.
+s06-P143c,An organ fits inside a single cell.,,,x,Give a component cue.
+s06-P144a,Any empty space between distant cells shows a connection.,,,x,Give a component cue.
+s06-P144b,The network sends touch from skin straight to muscle without processing.,,,G,Use only for the stated reasoning.
+s06-P145a,Input goes directly to muscle without the brain.,,,G,Use only for the stated reasoning.
+s06-P145b,The eye sends its decision straight to the muscles.,,,G,Use only for the stated reasoning.
+s06-P145c,A receptor directly chooses what the muscle does.,,,G,Use only for the stated reasoning.
+s06-P146a,The signal bypasses the brain and goes straight to muscle.,,,G,Use only for the stated reasoning.
+s06-P146b,A field with unclear edges proves cells are absent.,,,D,Use only for the stated reasoning.
+s06-P146c,A single cell contains the whole organ.,,,x,Give a component cue.
+s06-P146d,The dried stem must be alive because it has a pattern.,,,C,Use only for the stated reasoning.
+s06-P136f,The sensor and receiver have no connection.,,,x,Give a component cue.
+s06-P139c,The strip curves along its length while the joint stays fixed.,,,x,Give a component cue.
+s06-P141d,The specimen grows when the lens changes.,,,x,Give a component cue.
