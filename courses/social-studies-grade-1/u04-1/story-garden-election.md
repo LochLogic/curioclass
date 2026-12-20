@@ -22,7 +22,7 @@ Scan everyone's deed number for watering on time and then forgetting to ask. Rer
 
 ## The rule card (read aloud)
 
-"One private ballot each. Each ballot counts the same. Two counters count. Everyone can see the tally. The higher total wins. If the totals are tied, talk for two minutes and use one new ballot; if still tied, the two made-up candidates share the job in turns."
+"One private ballot each. Each ballot counts the same. Two counters count. Everyone can see the tally. The higher total wins. If the totals are tied, talk for one minute and use one new ballot; if still tied, the two made-up candidates share the job in turns."
 
 ## How the election runs
 

@@ -11,7 +11,7 @@ Refugee Card and the reasons cards. The art is described here and has not been d
 
 ## Refugee Card (invented for practice)
 
-**Words (read aloud):** "Refugee: a person who had to leave their country because staying was not safe." Credit: open reference page, read November 2026; weak source.
+**Words (read aloud):** "Refugee: a person who had to leave their country because staying was not safe." Credit line printed under the card: "Refugee, an open reference page, and U.S. Citizenship and Immigration Services, Refugees page, read November 2026. Summary by Curio Class."
 **Refugee Card, Bel (invented for practice):** "Fighting reaches Bel's town. It is not safe to stay. Bel's family goes to another country to be safe."
 **Picture:** A small town, a road, a fence between two countries (outline only), a family walking away from the town. No people in danger are pictured.
 Each child fills a blank chain strip with no example in view, then answers "Could they have stayed?" No one is asked whether they or their family are refugees. Pip says C.
