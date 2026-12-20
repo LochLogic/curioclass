@@ -1,0 +1,11 @@
+---
+piece: blank
+course: social-and-emotional-learning-grades-k-to-2
+unit: 2.1
+version: draft 1, not ready, not yet taught
+credit: ours
+teacher_note: Read happy, sad, mad, scared. Cut a second copy for matching. Save the chart.
+---
+# Feelings faces
+
+<div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" style="width:100%;max-width:6in;height:auto"><g fill="none" stroke="#21394c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(0 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><circle cx="50" cy="50" r="39" fill="#ffedd4"/><path d="M17 32Q35 -9 80 25L62 22L66 30L43 22L30 34Z" fill="#21394c"/><path d="M26 36H42M58 36H74" fill="none"/><circle cx="34" cy="48" r="3" fill="#21394c"/><circle cx="66" cy="48" r="3" fill="#21394c"/><path d="M30 60Q50 90 70 60Q50 64 30 60Z" fill="none"/></g><g transform="translate(100 0) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><circle cx="50" cy="50" r="39" fill="#ffedd4"/><path d="M17 32Q35 -9 80 25L62 22L66 30L43 22L30 34Z" fill="#21394c"/><path d="M24 41L42 34M58 34L76 41" fill="none"/><circle cx="34" cy="53" r="3" fill="#21394c"/><circle cx="66" cy="53" r="3" fill="#21394c"/><path d="M31 74Q50 54 69 74" fill="none"/></g><g transform="translate(0 100) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><circle cx="50" cy="50" r="39" fill="#ffedd4"/><path d="M17 32Q35 -9 80 25L62 22L66 30L43 22L30 34Z" fill="#21394c"/><path d="M24 34L44 42M56 42L76 34" fill="none"/><circle cx="34" cy="48" r="3" fill="#21394c"/><circle cx="66" cy="48" r="3" fill="#21394c"/><path d="M33 71L43 65H57L67 71" fill="none"/></g><g transform="translate(100 100) scale(1)"><rect x="2" y="2" width="96" height="96" rx="2" fill="white"/><circle cx="50" cy="50" r="39" fill="#ffedd4"/><path d="M17 32Q35 -9 80 25L62 22L66 30L43 22L30 34Z" fill="#21394c"/><path d="M24 38Q33 27 42 33M58 33Q68 27 76 38" fill="none"/><circle cx="34" cy="49" r="9" fill="white"/><circle cx="34" cy="49" r="3" fill="#21394c"/><circle cx="66" cy="49" r="9" fill="white"/><circle cx="66" cy="49" r="3" fill="#21394c"/><path d="M34 72L41 66L48 72L55 66L62 72L69 66" fill="none"/></g></g></svg></div>
