@@ -9,12 +9,12 @@ credit: ours
 
 Student ______________________________________
 
-Print one set per student. Mark each judged component **2** for accurate and supported, **1** for partial or weakly supported, or **0** for absent or contradicted after feedback and independent correction. Put the score beside its item suffix. Leave a cell blank if its evidence is pending. Date the first response and any independent correction. Keep access and support details with the sample. When wording is unclear, record which detail the student can locate or explain. Mark quotation, spelling or language form separately when that is the tested skill. The fall screen and opening retrieval are unscored.
+Print one set per student. Use the first page for descriptive notes only. Record both Skills cues separately from Unit feedback. On the assessment page mark each scored component **2** for accurate and supported, **1** for partial or weakly supported, or **0** for absent or contradicted after feedback and independent correction. Put the score beside its item suffix. Leave a cell blank if its evidence is pending. Date the first response and any independent correction. Keep access and support details with the sample. When wording is unclear, record which detail the student can locate or explain. Mark quotation, spelling or language form separately when that is the tested skill. The fall screen and opening retrieval are unscored.
 
-| Exit window | Scores by exit ID | Date and support or next step |
+| Exit window | Private feedback by exit ID | Date and support or next step |
 |---|---|---|
-| 1 to 6 | X1 __ X2 __ X2b __ X3 __ X4 __ X5 __ X6 __ | __________________ |
-| 7 to 12 | X7 __ X8 __ X10 __ X11 __ | __________________ |
+| 1 to 6 | X1 __ X2 __ X2b __ X2c __ X3 __ X4 __ X5 __ X6 __ | __________________ |
+| 7 to 12 | X7 __ X8 __ X10 __ X10b __ X11 __ | __________________ |
 | 13 to 18 | X13 __ X14 __ X15 __ X16 __ X17 __ X18 __ | __________________ |
 | 19 to 22 | X19 __ X20 __ X21 __ | __________________ |
 | Later exits | _______________________________ | __________________ |
@@ -33,7 +33,7 @@ Student ______________________________________
 |---|---|---|
 | 9A–9G | ____________________________________ | __________________ |
 | 12A–12E | ____________________________________ | __________________ |
-| 22A–22G and evidence links | ____________________________________ | __________________ |
+| 22A–22H and evidence links | ____________________________________ | __________________ |
 | 28A essay revision | ____________________________________ | __________________ |
 | 33A draft feedback, diagnostic | Evidence note only | __________________ |
 | 38A–38I reading and form | ____________________________________ | __________________ |

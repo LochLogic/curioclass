@@ -10,7 +10,7 @@ credit: ours
 *Invented for practice.*
 
 - One student moves a map where more visitors can see it.
-- Another student moves a stool so a shorter visitor can look.
+- Another student moves a chair so a shorter visitor can look.
 
 Which focus fits both details?
 

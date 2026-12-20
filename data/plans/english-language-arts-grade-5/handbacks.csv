@@ -7,7 +7,7 @@ from_day,to_day,what,where,minutes,error,note
 6,7,s01-X6,Return,10,D,One matched priority per learner. Use five minutes to compare and five for a fresh retry. Group fresh details under two headers. Add the missing heading when needed.
 7,8,s01-X7,Return,10,B,One matched priority per learner. Use five minutes to compare and five for a fresh retry. Return the link and locate a different warrant in the released article.
 8,10,s01-X8,Return,10,BF,One matched priority per learner. Use five minutes to compare and five for a fresh retry. Repair the E8 or day 9 priority in this shared ten-minute track after five minutes of correction.
-10,11,s01-X10,Return,10,B,"One matched priority per learner. Use five minutes to compare and five for a fresh retry. Return all notes, including notes from students with oral evidence still pending. Check a different source warrant."
+10,11,s01-X10,Return,10,B,Return the first six cues privately. Keep pending notes private until oral evidence is collected. Use unrelated examples for repair.
 11,13,s01-X11,Return,10,A,One matched priority per learner. Use five minutes to compare and five for a fresh retry. Use the ten-minute priority track after day 12 correction to test another exact quotation or inference.
 13,14,s01-X13,Return,10,F,One matched priority per learner. Use five minutes to compare and five for a fresh retry. Return the comparison with the missing parallel action marked. Work on a different pair of actions.
 14,15,s01-X14,Return,10,H,One matched priority per learner. Use five minutes to compare and five for a fresh retry. Return the figure explanation. Test literal meaning against a different line.
@@ -27,12 +27,12 @@ from_day,to_day,what,where,minutes,error,note
 10,13,s01-X10,Independent,5,,"If local audio is unavailable or a private turn was requested, hear six pending students for 45 seconds each and return a cue. Note the date heard."
 10,14,s01-X10,rereading,5,,"If local audio is unavailable or a private turn was requested, hear six pending students for 45 seconds each and return a cue. Note the date heard."
 10,15,s01-X10,Independent,5,,"If local audio is unavailable or a private turn was requested, hear six pending students for 45 seconds each and return a cue. Note the date heard."
-9,10,9A–9G written feedback and independent correction,Return,5,,Use the first five minutes for feedback and individual correction before recording the corrected evidence.
-12,13,12A–12E written feedback and independent correction,Return,5,,Return dated component feedback before any repair modeling. Keep first and corrected responses.
-12,13,12A and 12E pending speaking or independent corrected turns,Independent,12,,"Up to six two-minute private group retries, in parallel with the E10 conference track for different students. If all are needed, 12 plus five fits the part."
-22,23,22A–22G written feedback and independent correction,Return,5,,Use the first five minutes. Score by criterion after independent correction; the next ten minutes hold one fresh repair track.
-15,16,day 15 word-check reading and spelling,Word,5,AQ,Return both cues. The remaining five minutes introduce -ian. Start private fresh-word retries with the students who need them.
-15,16,day 15 word-check pending fresh turns,Independent,10,AQ,"If more than ten need 30-second retries, use the first ten minutes here for up to 20. Across the parts there is time for all 30."
+9,10,9A–9G written feedback and independent correction,Feedback,5,,Use the first five minutes for feedback and individual correction before recording the corrected evidence.
+12,13,12A–12E written feedback and independent correction,Feedback,5,,Return dated component feedback before any repair modeling. Keep first and corrected responses.
+12,13,12E corrected speaking turns,Independent,12,,Six two-minute groups before the five-minute E10 rotation. Retry one action per student.
+22,23,22A–22G written feedback and independent correction,Feedback,5,,Use the first five minutes. Score by criterion after independent correction; the next ten minutes hold one fresh repair track.
+15,16,day 15 word-check reading and spelling,Word,5,AQ,First five minutes of Word retry during independent reading. Hear ten private turns before the next twenty.
+15,16,day 15 word-check pending fresh turns,Independent,10,AQ,Use the next ten minutes of the same 18-minute reading part for twenty more private turns.
 15,16,s01-P15,Return,0,,Return the focus choice with a cue during the same ten-minute priority repair.
 19,20,s01-P19,Return,0,,Return the selected focus with a cue within the priority track.
 20,21,s01-P20,Return,0,,Return the feedback choice within the same priority track as the exit.
@@ -730,3 +730,58 @@ from_day,to_day,what,where,minutes,error,note
 155,156,s04-X155,Response,0,A,Return the written cue in the existing first five minutes. Use a different released point and detail to retry.
 155,156,s04-X155B,Response,0,D,Return the spoken revision cue in the shared feedback period. Retry an unfamiliar-listener line with a partner or privately.
 155,156,unfinished day 155 private recordings,Choice,18,,Use six three-minute named turns first. Date further private turns outside the block and leave unavailable evidence pending.
+2,3,s01-X2c,Return,0,B,Return a private cue inside the shared repair after the paired oral evidence. Hold feedback for pending speakers until heard.
+10,11,s01-X10b,Return,0,B,Return the first six cues privately. Keep pending notes private until oral evidence is collected. Use unrelated examples for repair.
+1,2,s01-X1S1,Grammar,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+1,2,s01-X1S2,Grammar,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+2,3,s01-X2S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+2,3,s01-X2S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+3,4,s01-X3S1,Grammar,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+3,4,s01-X3S2,Grammar,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+4,5,s01-X4S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+4,5,s01-X4S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+5,6,s01-X5S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+5,6,s01-X5S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+6,7,s01-X6S1,Grammar,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+6,7,s01-X6S2,Grammar,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+7,8,s01-X7S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+7,8,s01-X7S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+8,10,s01-X8S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+8,10,s01-X8S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+10,11,s01-X10S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+10,11,s01-X10S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+11,13,s01-X11S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+11,13,s01-X11S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+13,14,s01-X13S1,Grammar,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+13,14,s01-X13S2,Grammar,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+14,15,s01-X14S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+14,15,s01-X14S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+15,16,s01-X15S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+15,16,s01-X15S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+16,17,s01-X16S1,Grammar,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+16,17,s01-X16S2,Grammar,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+17,18,s01-X17S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+17,18,s01-X17S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+18,19,s01-X18S1,Grammar,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+18,19,s01-X18S2,Grammar,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+19,20,s01-X19S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+19,20,s01-X19S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+20,21,s01-X20S1,Parts,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+20,21,s01-X20S2,Parts,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+21,23,s01-X21S1,Recall,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
+21,23,s01-X21S2,Recall,0,AQ,One private cue in the shared Skills opening. Use the decoding group for a fresh blend.
+2,3,s01-P2-screen,Warm-up,0,,Give the five readers from day 2 a private observation at the opening. Keep both screen targets closed.
+2,3,s01-P2-words,Warm-up,0,,Give the five readers from day 2 a private observation at the opening. Keep both screen targets closed.
+2,4,s01-P2-screen,Warm-up,0,,Give the five readers from day 3 a private observation at the opening. Keep both screen targets closed.
+2,4,s01-P2-words,Warm-up,0,,Give the five readers from day 3 a private observation at the opening. Keep both screen targets closed.
+2,6,s01-P2-screen,Warm-up,0,,Give the five readers from day 5 a private observation at the opening. Keep both screen targets closed.
+2,6,s01-P2-words,Warm-up,0,,Give the five readers from day 5 a private observation at the opening. Keep both screen targets closed.
+2,7,s01-P2-screen,Warm-up,0,,Give the five readers from day 6 a private observation at the opening. Keep both screen targets closed.
+2,7,s01-P2-words,Warm-up,0,,Give the five readers from day 6 a private observation at the opening. Keep both screen targets closed.
+2,10,s01-P2-screen,Parts,0,,Return day 8 observations privately with the next Skills cue.
+2,10,s01-P2-words,Parts,0,,Return day 8 observations privately with the next Skills cue.
+2,11,s01-P2-screen,Warm-up,0,,Give the five readers from day 10 a private observation at the opening. Keep both screen targets closed.
+2,11,s01-P2-words,Warm-up,0,,Give the five readers from day 10 a private observation at the opening. Keep both screen targets closed.
+15,16,s01-P15-word,Word,0,AQ,Share the scheduled private word retry after written feedback.
+15,16,s01-P15-line,Word,0,AQ,Share the scheduled private word retry after written feedback.
+15,16,s01-P15-spell,Word,0,AQ,Share the scheduled private word retry after written feedback.
