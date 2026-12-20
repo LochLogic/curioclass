@@ -39,4 +39,4 @@ A strip on rolled shelf paper or a string with pegs, one mark each hand-span. Fo
 
 ## Unsettled facts for the day writers
 
-The shore fact on day 90 is only this: in 1565 Spanish colonists under Pedro Menendez settled at Seloy, a Timucua town (U5A). Nothing else about Seloy is taught on day 90; the food line is held back for day 97 (U5R2).
+The shore fact on day 90 is only this: in 1565 Spanish colonists settled at Seloy, a Timucua town (U5A). Nothing else about Seloy is taught on day 90, not even the name of the Spanish leader, which waits for day 97; the food line is held back for day 97 (U5R2).
