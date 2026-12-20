@@ -27,7 +27,7 @@ Culture means what people make, do and share. People sharing a culture still dif
 A supporting question is a smaller question that helps answer the big one.
 On teaching days start with visible recall. Compare one priority in the Warm-up for at most five minutes. If more than a third missed it, compare as a class. Otherwise use private cues. In Together scan every answer, point back to the relevant words and check corrections before release. Each child works alone with a source. Meet up to six selected by the previous exit during the fresh retry. Collect every paper. Use no child as an example of an error.
 
-On 142 check GR and CH-T for common evidence about gold and different evidence about work. On 143 check the date against the present services. On 144 distinguish present work from an arrival date. On 145 distinguish the travelers from the rock cut.
+On 142 check GR and CH-T for common evidence about gold and different evidence about work. On 143 check the date against the present services. On 144 distinguish present work from a start date; no record here says anyone arrived. On 145 distinguish the travelers from the rock cut.
 
 B: Distinguish choice from force. D: Find terrain and social connections. K: Identify coercion and denied freedom. L: Read identity and political date. V: Read specific community, date and circumstances.
 
