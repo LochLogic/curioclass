@@ -28,6 +28,7 @@ Collect every exit. For speech, prepare alone, then take turns in 15 pairs. List
 
 - **V:** A search ignores useful text features. Repair: Choose a heading or search term from the question. 3 minutes at the next teaching opening.
 - **A:** A fact is asserted without source support. Repair: Locate the exact source sentence. 3 minutes at the next teaching opening.
+- **D:** A meaning ignores its sentence clue. Repair: Underline the clue and restate the meaning. 3 minutes at the next teaching opening.
 - **Y:** A causal relationship is reversed. Repair: Draw a cause-to-result arrow from the source. 3 minutes at the next teaching opening.
 - **B:** A topic replaces a complete central idea. Repair: Join two key events into a complete lesson statement. 3 minutes at the next teaching opening.
 - **Z:** A paragraph connection is named without checking content. Repair: Compare each paragraph's job before choosing the connection. 3 minutes at the next teaching opening.
@@ -37,4 +38,4 @@ Collect every exit. For speech, prepare alone, then take turns in 15 pairs. List
 ## Marking
 
 One scale holds all year: shown, shown with help, not yet seen. Mark on the record sheet, dated. Exits are unscored.
-The day 56 explanation is the RI.3.2 and RI.3.7 collection and goes on the end columns of the record sheet.
+The three page 8 and 9 responses on day 56 are the RI.3.2 and RI.3.7 collection and go on the end columns of the record sheet; the paragraph is Product I05.
