@@ -155,6 +155,11 @@ function firstSubdirWithIndex(distDir, subdir, predicate = null) {
   return null;
 }
 
+// Paths the scan skips for now (Lemay, 2026-12-20): tools (Curiosities included) and Recess have not been
+// worked yet. Their own pass removes them from this list. later.csv L212 keeps the Beat Lab target-size note.
+const EXEMPT_PREFIXES = ['/tools/', '/recess/'];
+const isExempt = (urlPath) => EXEMPT_PREFIXES.some((p) => urlPath.startsWith(p));
+
 function resolveKeyPages(distDir) {
   const pages = [];
   const skipped = [];
@@ -171,28 +176,8 @@ function resolveKeyPages(distDir) {
   // 1. Home
   addIfExists('/', 'index.html', 'home');
 
-  // 2. Recess shelf
-  addIfExists('/recess/', 'recess/index.html', 'recess');
-
-  // 3. One tool page (prefer beat-lab, otherwise first built tool page)
-  if (fs.existsSync(path.join(distDir, 'tools', 'beat-lab', 'index.html'))) {
-    pages.push('/tools/beat-lab/');
-  } else {
-    const fallbackTool =
-      firstSubdirWithIndex(distDir, 'tools', (dir, name) => fs.existsSync(path.join(dir, `${name}.html`))) ||
-      firstSubdirWithIndex(distDir, 'tools');
-    if (fallbackTool) pages.push(fallbackTool);
-    else skipped.push('tool page (/tools/<id>/)');
-  }
-
-  // 4. One Recess game page (prefer chess, otherwise first Recess game page)
-  if (fs.existsSync(path.join(distDir, 'recess', 'chess', 'index.html'))) {
-    pages.push('/recess/chess/');
-  } else {
-    const fallbackGame = firstSubdirWithIndex(distDir, 'recess');
-    if (fallbackGame) pages.push(fallbackGame);
-    else skipped.push('recess game page (/recess/<id>/)');
-  }
+  // Tools (Curiosities included) and Recess are exempt for now (Lemay, 2026-12-20): they have not been worked
+  // yet. See EXEMPT_PREFIXES; put them back here when their pass starts.
 
   // 5. Find / search
   addIfExists('/search/', 'search/index.html', 'search');
@@ -383,7 +368,7 @@ async function main() {
   let pagePaths;
   let skippedNotes = [];
   if (opts.all) {
-    pagePaths = walkHtmlFiles(opts.dist).map(relHtmlToUrlPath);
+    pagePaths = walkHtmlFiles(opts.dist).map(relHtmlToUrlPath).filter((u) => !isExempt(u));
   } else {
     const resolved = resolveKeyPages(opts.dist);
     pagePaths = resolved.pages;
