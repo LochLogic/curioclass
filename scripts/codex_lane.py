@@ -1728,15 +1728,20 @@ def not_green(sections, strict=False):
     """The (course, 'N.M') of sections whose node section:<course>:N.M or any of its days (days.csv unit column) is not
     held in stamp.py. stamp's caches are reset first, so stamps a sync merged in since the last call count. An error
     counts every section as not green (a half-written table holds the lane, never opens it). strict (in-lane reads on):
-    a node held only by a contributor read (node_state 'pass') is not green either."""
+    a node held only by a contributor read (node_state 'pass') is not green either. A day with no page yet (stamp has
+    no file for it, e.g. a Check day the later CHECKS job writes) is left out: counting it would hold the lane before
+    it reaches the job that writes it (computer-science-grade-1 day 5, 2026-12-19)."""
     import stamp
+
+    def page(c, d):
+        return bool(stamp.files_of('day:%s:%d' % (c, d)))
     try:
         if strict:
             reset_reads()
             days = {c: day_sections(c) for c in {c for c, _ in sections}}
             return [(c, s) for c, s in sections
                     if node_state('section:%s:%s' % (c, s)) != 'green'
-                    or any(node_state('day:%s:%d' % (c, d)) != 'green' for d, u in days[c].items() if u == s)]
+                    or any(node_state('day:%s:%d' % (c, d)) != 'green' for d, u in days[c].items() if u == s and page(c, d))]
         stamp._reset()
         days = {}
         for course in {c for c, _ in sections}:
@@ -1746,7 +1751,7 @@ def not_green(sections, strict=False):
                                 if (r.get('day') or '').strip().isdigit()]
         return [(c, s) for c, s in sections
                 if stamp.state('section:%s:%s' % (c, s)) != 'held'
-                or any(stamp.state('day:%s:%d' % (c, d)) != 'held' for u, d in days[c] if u == s)]
+                or any(stamp.state('day:%s:%d' % (c, d)) != 'held' for u, d in days[c] if u == s and page(c, d))]
     except Exception:
         return list(sections)
 
@@ -1808,10 +1813,12 @@ def node_state(node):
 
 
 def section_nodes(course, sec):
-    """(section node or None when its plan is not written, [(day, node, written)] of its days in days.csv)."""
+    """(section node or None when its plan is not written, [(day, node, written)] of its days in days.csv). A Check day
+    with no page yet is left out: the later CHECKS job writes it, and waiting on it would hold the section's read."""
     plan = section_file(course, sec).exists()
     have = {int(p.stem[1:]) for p in (ROOT / 'courses' / course).glob('u*/d[0-9][0-9][0-9].md')}
-    days = sorted(d for d, s in day_sections(course).items() if s.strip() == sec)
+    checks = check_days(course)
+    days = sorted(d for d, s in day_sections(course).items() if s.strip() == sec and (d in have or d not in checks))
     return ('section:%s:%s' % (course, sec) if plan else None), [(d, 'day:%s:%d' % (course, d), d in have) for d in days]
 
 
@@ -1957,6 +1964,16 @@ def day_sections(course):
         return {}
     with open(f, encoding='utf-8', newline='') as h:
         return {int(r['day']): r.get('unit', '') for r in csv.DictReader(h) if (r.get('day') or '').isdigit()}
+
+
+def check_days(course):
+    """Day numbers whose days.csv `kind` is Check (end-of-unit checks, written by the CHECKS job after the unit's days)."""
+    f = ROOT / 'data' / 'plans' / course / 'days.csv'
+    if not f.exists():
+        return set()
+    with open(f, encoding='utf-8-sig', newline='') as h:
+        return {int(r['day']) for r in csv.DictReader(h)
+                if (r.get('day') or '').isdigit() and (r.get('kind') or '').strip().lower() == 'check'}
 
 
 def course_level_days(course):
