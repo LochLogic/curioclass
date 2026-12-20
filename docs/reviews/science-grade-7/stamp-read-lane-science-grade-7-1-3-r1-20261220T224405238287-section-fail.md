@@ -1,0 +1,39 @@
+STATUS: FAIL  
+Line: section science-grade-7 1.3
+
+Read the complete section plan, unit plan, applicable course rules, relevant data rows and adjoining section handoffs. No section 1.3 pieces exist in this checkout. The planned investigation has a workable progression and fits the five 50-minute periods. Three FIRM findings prevent readiness for the final read. The day 14 exit requires a conclusion its evidence cannot establish, and two error-letter assignments contradict the unit register.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u01-3.md:22 | FIRM | key | E14 establishes that S differs from P, but supplies no comparison with W and never establishes that W contains only one substance. Drying a solution can recover a preexisting dissolved solid. The key also requires a new solid and an escaping-gas arrow when part (a) asks for one change. A student who adds the observed solid while withholding judgment about its origin has a defensible answer. See s01.md:41,67 and the [MS-PS1-2 evidence statement](https://www.nextgenscience.org/sites/default/files/evidence_statement/black_white/MS-PS1-2%20Evidence%20Statements%20June%202015%20asterisks.pdf). | Specify pure inputs P and W, a recovered pure solid S whose profile differs from **both** under matching conditions, and an observed gas collected outside the cup. Print the gas arrow on the starting card. Ask for one revision to the remaining material inside the boundary. Credit adding S as a supported new output and retain the unresolved particle question. |
+| u01-3.md:22,34,84 | FIRM | handoff | The answer that mixing leaves P and W unchanged is labeled B. In errors.csv:3 and s01.md:140, B means that any mixing makes a new substance. These are opposite claims. The day 15 repair consequently routes the wrong idea under B. | Use B for “A new substance formed because we mixed them.” Contrast it with the evidence from the recovered solid and an unchanged mixture. Give the unsupported unchanged-mixture answer a written comment under s01.md:151. Update the day 15 warm-up accordingly. |
+| u01-3.md:21,33,63,71 | FIRM | handoff | C13 assigns H to “Two properties differ, so we cannot tell.” H means one matching property proves identity (errors.csv:9, s01.md:146). Every property in C13 differs. The proposed answer misreads the table and supplies no evidence of H. The unit explicitly prohibits assigning an unrelated letter. | Record the inaccurate comparison by written comment. Remove H as a C13 result and hand-back. Keep the ten-minute Teach response, tracing all six comparisons and correcting incomplete readings. Retain the H contrast as review and preserve the genuine E17-to-day-18 H repair. |
+| u01-3.md:7 | SOFT | content | The quoted second action omits “from that comparison” from parts.csv:3. Both quoted actions are paraphrases of the published expectation. UNIT-PLAN.md:137,240 asks for the exact verb. | Quote “Analyze and interpret data” from the [published expectation](https://www.nextgenscience.org/sites/default/files/evidence_statement/black_white/MS-PS1-2%20Evidence%20Statements%20June%202015%20asterisks.pdf), then describe the two local parts using their exact CSV wording. |
+| u01-3.md:24 | SOFT | content | E16 leaves the temperature of both solubility comparisons and the pressure of both melting measurements implicit. The unit supplies defaults, but a student receiving the ticket alone would have to assume comparable conditions. | Add “Both solubility tests used water at 20 degrees Celsius. Both melting points were measured at one atmosphere.” This follows s01.md:180 and the [solubility definition](https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson3.html). |
+| u01-3.md:45–46 | SOFT | other | Both instrument entries point to TOOL-ASKS.md, which does not exist in this course. The cards and mat also lack an explicit fit judgment. | Remove the dangling references. State that the printed comparison table fits the comparison task and the cards partly fit because the checker must enforce conservation. Keep the day 20 simulation marked spec only. |
+| u01-3.md:113–115 | SOFT | content | Day 17 has the teacher name conditions and students check table entries. The individual task does not explicitly require students to specify the changed variable and a controlled condition, as days.csv requires on the supplied-record path. Field 5 already promises this work. | Add to the individual task, “Name the treatment that changed and one condition held the same when comparing the outputs.” Use the existing 15 minutes. |
+
+Counts: 3 FIRM, 4 SOFT.
+
+Data fixes for the lead: In `data/plans/science-grade-7/ledger.csv`, the `u01-3` routine row at line 162 says day 12 has no ledger row yet. Replace that obsolete clause with “review of the qualified claim and claim-evidence-reasoning routine planned in section 1.2, day 12.” The relevant entries now exist at lines 369 and 374. Preserve the existing B and H definitions in errors.csv.
+
+For the layer above: none.
+
+For the layers below: none. No day files were available for a day-level verdict.
+
+Checked / not checked:
+
+- Both required `dayshape.py report` commands completed. Neither listed section 1.3 or days 13 to 17. Other sections had findings.
+- `lesson.py check` stopped with `FileNotFoundError` because the sandbox had no usable temporary directory. The fallback `frame.py check science-grade-7` reported zero failures.
+- Checked the complete `days.csv` rows, applicable standard parts, error definitions, ledger entries, source map, materials, handbacks, item and wrong-answer records. No section-specific item, wrong-answer, material, handback or source rows were present for days 13 to 17.
+- Checked day 13 as a Check day, exempt from the teaching-day warm-up, Show and exit requirements. Its allocation is 5 + 30 + 10 + 5 = 50 minutes. The first 35 minutes include the case reading, consistent with s01.md:91.
+- Checked days 14 to 17 respectively at 5 + 10 + 5 + 10 + 10 + 5 + 5 = 50, 5 + 8 + 15 + 12 + 5 + 5 = 50, 5 + 5 + 17 + 13 + 5 + 5 = 50, and 5 + 6 + 12 + 15 + 7 + 5 = 50 minutes. The investigation run provides 50 individual minutes out of 200, or 25%. Day 17 independently meets the explicit engine's 13-minute floor.
+- The rotating six consume 6 × 45 = 270 seconds, leaving 30 seconds in each five-minute share. This is tight but feasible with displays ready and written responses concurrent. Card collection has two minutes inside each applicable group part. The planned simultaneous written responses, teacher scans and independent work allow one adult to operate the block.
+- Checked the day 12 question-board handoff and the day 18 H repair. The latter has an actual five-minute slot in u01-4.md:64.
+- Verified the reported condensation, approximate liquid density and contrasting electrical gas observations against the [teacher edition, printed pages 297 and 309](https://d16dnhlej6sizh.cloudfront.net/assets/portal/1670347273-7.1%20Teacher%20Edition.pdf#page=305). The paper-only route respects the unit safety limits. The E14 counterexample is also supported by the [University of Illinois explanation of dissolved salt after evaporation](https://van.physics.illinois.edu/ask/listing/31445).
+- The plan marks its error examples as from memory. I checked their consistency with the register, without treating their frequency as established research.
+- The folder `courses/science-grade-7/u01-3/` is absent. Actual sheets, figures, printed tickets, independent item keys and day-level Tomorrow text could not be checked. Field 11 identifies several of these as still to make.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:science-grade-7:1.3": {"docs/courses/science-grade-7/u01-3.md": "08270d43e02ebd58"}} -->
