@@ -13,7 +13,7 @@ For three days the class reads frog poems and two short tales that explain why a
 
 ## How the days run
 
-Allow 30 minutes for Skills and 60 for Unit work. On teaching days scan every warm-up, model, then check all boards together. Rebuild a missed step and check again. Check each Skills box separately from the Unit exit. Listen to five volunteers in discussion only. On days 40 and 42 five different children record during reading, three minutes each including changes. Check image, cause and event order before independent writing.
+Allow 30 minutes for Skills and 60 for Unit work. On teaching days scan every warm-up, model, then check all boards together. Rebuild a missed step and check again. Check each Skills box separately from the Unit exit. Listen to one group of five in discussion; the record is for those five only. On days 40 and 42 five different children record during reading, three minutes each including changes. Check image, cause and event order before independent writing.
 
 Collect every exit. For speech, prepare alone, then take turns in 15 pairs. Listeners record words and speakers confirm. Mark each part privately. Use one common repair in the next opening and take other needs in a group.
 
