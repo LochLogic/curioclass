@@ -7,7 +7,7 @@ credit: ours
 ---
 # Sort cards, cycle 17 (day 100)
 
-Ten cards to cut apart. Sort into three piles: -tch, -ch, and -er or -est.
+Ten cards to cut apart. Sort into four piles: -tch, -ch, -er and -est.
 
 - ditch
 - fetch

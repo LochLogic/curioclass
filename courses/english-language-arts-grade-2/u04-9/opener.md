@@ -5,10 +5,10 @@ unit: 4.9
 version: draft, not yet taught
 credit: ours
 ---
-# Unit 4.9: Pot labels, a poem and a reflection (days 150 to 152)
+# Unit 4.9: The packet, a poem and a reflection (days 150 to 152)
 
 ## What the section does
-The class assembles its packet, makes a label by steps, reflects aloud on a change made after feedback, and learns how a poem uses sound. Poem P is read cold for the first sitting and again for the second.
+The class assembles its packet, checks that its planting steps follow a clear order, reflects aloud on a change made after feedback, and learns how a poem uses sound. Poem P is read cold for the first sitting and again for the second.
 
 ## How the days run
 
