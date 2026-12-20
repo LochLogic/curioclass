@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 # Hospitality, Events & Tourism
 
-US Bureau of Labor Statistics handbook. US median wages, May 2025. Restaurant cooks are hourly. Other rows are annual. Check these figures this school year. Typical routes can vary.
+US Bureau of Labor Statistics handbook. US median wages, May 2025. Restaurant cooks are hourly. Other rows are annual. Built for the 2026 to 2027 school year. Check these figures this school year. Typical routes can vary.
 
 Accommodations (lodging) • Conferences & Events (gatherings) • Culinary & Food Services (meals) • Travel & Leisure (trips and recreation)
 

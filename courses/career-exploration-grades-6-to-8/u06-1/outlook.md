@@ -9,6 +9,6 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 # Cook outlook
 
-US Bureau of Labor Statistics handbook. US employment of cooks was projected to grow 7% from 2025 to 2035. Check these figures this school year.
+US Bureau of Labor Statistics handbook. US employment of cooks was projected to grow 7% from 2025 to 2035. Built for the 2026 to 2027 school year. Check these figures this school year.
 
 Mark the area and years. What can the forecast leave uncertain about an opening? ___

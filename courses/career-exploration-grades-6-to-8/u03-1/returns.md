@@ -30,7 +30,7 @@ An employer offers paid lessons. Cross out the unsupported requirement: pay, tra
 A learner needs weekends free. Compare weekend coaching with weekday classes. ___
 
 ## 38
-A strip needs 47 feet plus 5.1 feet. Compare purchases of 52 and 53 feet. ___
+A strip needs 46 feet plus 8.4 feet. Compare purchases of 54 and 55 feet. ___
 
 ## 39
 A worker repairs a cargo plane. Which action locates the branch? ___
@@ -45,4 +45,4 @@ A loud truck passes a rehearsal. Who else hears it? What change might help? ___
 A short class teaches by demonstration. Must every learner spend four years studying? ___
 
 ## 43
-Give a likely result of joining a drafting club. ___
+Give a likely result of joining an audio editing club. ___

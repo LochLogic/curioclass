@@ -27,15 +27,15 @@ Design links: use the action in each proposal. Job training needs graduation, ap
 
 ## Retry checks by day
 
-32 Compare width, quality work. 33 Start at 8 and finish at 13. 34 Inspection, try aligned marks. 35 Darker labels help reading directly. 36 Degree unsupported. 37 Weekdays preserve weekends. 38 Buy 53. 39 Repair. 40 Follow plan steps. 41 Musicians, quieter road. 42 No, demonstration. 43 Practice reading plans.
+32 Compare width, quality work. 33 Start at 8 and finish at 13. 34 Inspection, try aligned marks. 35 Darker labels help reading directly. 36 Degree unsupported. 37 Weekdays preserve weekends. 38 Buy 55. 39 Repair. 40 Follow plan steps. 41 Musicians, quieter road. 42 No, demonstration. 43 Practice cutting and joining recordings.
 
 ## Separate day 45 checks
 
 Data. Area 3 × 3 = 9 square feet. Place gives a US median and no local guarantee. Pace 15 seconds, stock 26 feet, fuel twice as much, fee $48.
 
-Choices. Entry requires geometry. Inspection fails because one dot is missed. Free lessons save fees but give less individual time. Adding them can open a cheaper path.
+Choices. Entry requires geometry. Inspection fails because one dot is missed. Free lessons save fees but give less individual time. Adding them can open a cheaper path. Offer: B fits the 4 p.m. need and gives up $3 an hour. Next steps: four distinct steps, each with its own likely result.
 
-Records: restore the mark, test ink against readability, report actual timing and adjust the next start. Dates let both teams trace entries.
+Records: restore the mark, test ink against readability, report actual timing and adjust the next start. Dates let both teams trace entries. Carry: a warehouse worker checks the order of loading steps before moving a pallet.
 
 Routes: Purchasing & Warehousing. A longer road can protect study time despite added travel.
 
@@ -43,8 +43,8 @@ Routes: Purchasing & Warehousing. A longer road can protect study time despite a
 
 Data. Area 4 × 4 = 16 square feet. No town pay follows from the national median. Pace 14 seconds, stock 32 feet, fuel half as much, fee $54.
 
-Choices. The trainee needs a high school diploma. The new fold passes both marks. Free practice saves fees but can mean less individual help than tutoring. Accept a supported change of choice.
+Choices. The trainee needs a high school diploma. The new fold passes both marks. Free practice saves fees but can mean less individual help than tutoring. Accept a supported change of choice. Offer: C fits the 7 a.m. bus and gives up $5 an hour. Next steps: four distinct steps, each with its own likely result.
 
-Records. Restore the date, compare visibility after the ink change with the tray change and adjust the next start from the actual retry. Units keep measurements comparable and prevent ordering the wrong quantity.
+Records. Restore the date, compare visibility after the ink change with the tray change and adjust the next start from the actual retry. Units keep measurements comparable and prevent ordering the wrong quantity. Carry: a cook checks each ingredient against the recipe before cooking.
 
 Routes. Purchasing & Warehousing. Weigh less rehearsal noise against the extra mile.

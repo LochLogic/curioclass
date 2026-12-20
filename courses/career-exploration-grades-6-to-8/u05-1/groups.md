@@ -35,7 +35,7 @@ A leaf can carry music lines in its veins. Check the current space limit before 
 
 New try. Combine a sun and wave inside a round club badge. Trace both ideas. For an extra test leave the lower half clear.
 
-{small}
+<div class="sketch"></div>
 
 ## Learning
 

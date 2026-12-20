@@ -6,6 +6,7 @@ stretch: 5
 version: draft 1, not ready, not yet taught
 credit: ours
 rows: 15
+lookfors: P4=3
 ---
 
 # Money and creative work record

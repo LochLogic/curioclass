@@ -11,7 +11,7 @@ credit: ours
 
 Invented for practice, including both publications.
 
-Mina copied the model. Now the job has changed. What can Mina check without a filled card?
+Mina helps a learner copy the model. Now the job has changed and the learner stalls. What can the learner check without Mina or a filled card?
 
 Model cluster map. Education to learner support to reading aide.
 

@@ -17,7 +17,7 @@ Privately draw a small school or hobby moment between two views of yourself. You
 
 Before __________
 
-{sketch}
+<div class="sketch tall"></div>
 
 After __________
 

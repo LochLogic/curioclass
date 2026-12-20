@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics, public domain
 
 # Teo’s message
 
-US Bureau of Labor Statistics, table 11. US employment, 2025 averages over eleven months without October. Check these figures this school year.
+US Bureau of Labor Statistics, table 11. US employment, 2025 averages over eleven months without October. Built for the 2026 to 2027 school year. Check these figures this school year.
 
 | Occupation | Percent women |
 |---|---|

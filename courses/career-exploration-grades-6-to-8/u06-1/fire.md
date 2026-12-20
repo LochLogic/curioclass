@@ -9,7 +9,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 # Emergency Response card
 
-US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Check these figures this school year. Typical routes can vary.
+US Bureau of Labor Statistics handbook. US median annual wages, May 2025. Built for the 2026 to 2027 school year. Check these figures this school year. Typical routes can vary.
 
 Firefighters, $59,280. High school, emergency services training and usually academy training.
 

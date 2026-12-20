@@ -4,12 +4,12 @@ course: career-exploration-grades-6-to-8
 unit: 7.1
 stretch: 7
 version: draft 1, not ready, not yet taught
-credit: US Department of Labor occupational network, original summaries of task facts
+credit: Occupational descriptions adapted and shortened by Curio Class from O*NET® OnLine, US Department of Labor, Employment and Training Administration, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
 ---
 
 # Other job accounts 2
 
-US occupational network, 2026. Compare scope before using a row. A particular job may be only one part of a larger pay group. Match duties as well as titles.
+US Department of Labor occupational information network, 2026. Compare scope before using a row. A particular job may be only one part of a larger pay group. Match duties as well as titles.
 
 | Job code | Work described |
 |---|---|

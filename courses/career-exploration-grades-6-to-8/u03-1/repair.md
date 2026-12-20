@@ -27,11 +27,14 @@ Work only on your marked row. Save your answer. Keep the second sheet covered un
 - Entry. A paid apprenticeship requires geometry before starting. What school requirement must an applicant meet?
 - Inspection. A fold must touch both dots. It misses the far dot. Does it pass? Use the marks.
 - Options. Compare free group lessons with paid individual coaching. How could adding free lessons affect the choice? Use both outcomes.
+- Offer. Job A pays $22 an hour and ends at 9 p.m. Job B pays $19 and ends at 3 p.m. A student must be home by 4 p.m. Which meets the need? What does it give up?
+- Next steps. A graduate wants to work in building maintenance. Give four different next steps, each with a likely result.
 
 ## Records
 
 - Repair. A sorter missed a label due at minute 6. Show a repair. Compare clearer ink and a larger tray. Time a retry. Move the next step if late.
 - Skill. How would correcting a missing date help a class log and a job log?
+- Carry. An electrician checks the order of wiring steps before turning on power. How could a warehouse worker use that same skill?
 
 ## Routes
 
@@ -50,6 +53,9 @@ Use the same row name. Work alone on your feedback strip.
 - Entry. A paid trainee notice asks for a high school diploma and offers training at work. What schooling does it require?
 - Inspection. A new fold reaches both guide marks. The only rule is to reach both. Judge it from the marks.
 - Options. Compare paid private tutoring with free team practice. How could adding the team affect a choice? Use both outcomes.
+- Offer. Job C pays $15 an hour and starts at 8 a.m. Job D pays $20 and starts at 6 a.m. A student's bus arrives at 7 a.m. Which meets the need? What does it give up?
+- Next steps. A graduate wants to repair vehicles. Give four different next steps, each with a likely result.
 - Repair. Repeat the repair task for a faint date due at minute 9.
 - Skill. How could checking units help in a science notebook and a stock order?
+- Carry. A bus driver checks each stop against the route sheet before leaving. How could a cook use that same skill?
 - Road. Repeat the road task beside a concert rehearsal.

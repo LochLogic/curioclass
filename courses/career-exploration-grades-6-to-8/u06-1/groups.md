@@ -29,7 +29,7 @@ Retry. Kim studied maps in school and used them on a shift. Evening care limited
 
 A lead checks a trained helper’s logs. A $12 fund covers two $6 logs. Compare a yes question with asking someone to try.
 
-Retry. A trained aide reports copies to Lee. Three copies cost $9 against an $8 cap. Follow your cue. Test a learner on a new quantity, trace the assignment or correct the order.
+Retry. A trained aide reports copies to Lee. Copies cost $3 each, with no other charge. Three copies cost $9 against an $8 cap. Follow your cue. Test a learner on a new quantity, trace the assignment or correct the order.
 
 ## Revision
 

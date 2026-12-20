@@ -15,9 +15,9 @@ A, P, Q, R. A statewide count in 2028 lists 30 jobs. In 2029 it lists 36. Label 
 
 Retry with a district count of 40 then 48 in those years and rates of $15, $22 and $20.
 
-B to H. In the fall guide, Bindery Basics needs no prior class. Book Repair requires Basics. Paper Arts accepts beginners. Compare fixing pages with designing covers. A higher wage comes with weekend hours. Pick a first course using a task and schedule. Anyone with the skill can try.
+B to H. Fall guide: Bindery Basics, period 2, no prior class, repairs pages. Book Repair, period 4, requires Basics, repairs pages. Paper Arts, period 3, accepts beginners, designs covers. The repair job pays more and works weekends. The cover job works weekdays. You can take classes in periods 2, 3 and 4. Pick a first course using the task, the schedule and the work conditions. Anyone with the skill can try.
 
-Retry for a beginner who prefers fixing pages. Name the course sequence.
+Retry for a beginner who prefers fixing pages and can take only periods 2 and 4. Name the course sequence.
 
 I to L. A learner copies a heading. Another checks the date against a new catalog. Which move could prevent an outdated choice?
 
@@ -27,4 +27,4 @@ M to O. A notice invites a sample. An offer gives a start date. Which needs an a
 
 Retry. A poster invites a short note. The reader asks which task you prefer. Write a courteous reply.
 
-Extension. Paper Arts now meets during a required class. Test a different route.
+Extension. A required class now meets in period 3, so Paper Arts is not open. Which course still fits, and what does it lead to?

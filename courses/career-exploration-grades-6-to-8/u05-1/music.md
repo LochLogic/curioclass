@@ -21,13 +21,13 @@ Draw two arrangements. Show the combination in at least one.
 
 ## First
 
-{sketch}
+<div class="sketch tall"></div>
 
 Print size and direction ______ Three inks ______ Delivery ______
 
 ## Second
 
-{sketch}
+<div class="sketch tall"></div>
 
 Print size and direction ______ Three inks ______ Delivery ______
 

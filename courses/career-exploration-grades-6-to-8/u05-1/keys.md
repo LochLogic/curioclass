@@ -17,13 +17,13 @@ Read the federal handbook headings exactly. Finance series in order, bookkeeping
 
 Match deposits to Banking and Credit, property sales to Real Estate, records to Accounting, investments to Financial Strategy and Investments and risk coverage to Insurance. Match dance to Performing Arts, sculpture to Fine Arts, page arrangement to Design and Digital Arts, rooms to Fashion and Interiors, stage sound to Lighting and Sound Technology and radio to Media Production and Broadcasting.
 
-Day 60 retry, 10 afternoon frame orders and North district in 2024. Pat omitted delivery. Correct costs are $40. For April compare $195 with $125. The shelf’s first book crosses the edge. The second fits. Only Sunday is early enough.
+Day 60 retry: frames afternoon orders 10; area North district, year 2024. Pat omitted delivery. Correct costs are $40. For April compare $195 with $125. The shelf’s first book crosses the edge. The second fits. Only Sunday is early enough.
 
 ## Reveal after collection on day 67
 
-1. Income $232 less costs $123 gives $109 profit.
+**Q1.** Income $232 less costs $123 gives $109 profit.
 
-3. Information exceeds manufacturing by $11,300 a year.
+**Q3.** Information exceeds manufacturing by $11,300 a year.
 
 ## Separate covered checks for day 68
 

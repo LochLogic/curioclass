@@ -11,7 +11,7 @@ credit: US Bureau of Labor Statistics, Occupational Outlook Handbook, public dom
 
 Invented for practice, Curio Class, 2026. Real data credited separately.
 
-Graphic designers. US median annual wages by industry, May 2025. US Bureau of Labor Statistics, Occupational Outlook Handbook, public domain. Check these figures this school year.
+Graphic designers. US median annual wages by industry, May 2025. US Bureau of Labor Statistics, Occupational Outlook Handbook, public domain. Check these figures this school year. Prepared for school year 2026 to 2027.
 
 | Industry | Annual pay |
 |---|---|

@@ -13,7 +13,7 @@ Invented for practice, Curio Class, 2026. Worked reading. Youth desk, FY2031, $8
 
 ## Town of Great Barrington, library budget
 
-FY2026 Town Meeting Vote, Libraries 01610, page 46 of the April 2026 budget adjustments. Check these figures this school year.
+FY2026 Town Meeting Vote, Libraries 01610, page 46 of the April 2026 budget adjustments. Built for the 2026 to 2027 school year. Check these figures this school year.
 
 | Personnel line | Voted amount | Mark funded jobs |
 |---|---|---|
