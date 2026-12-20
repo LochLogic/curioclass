@@ -27,7 +27,7 @@ Made by Curio Class, 2026, from EBSCO Research Starters (Norway article), read N
 
 **Cities and towns.** Oslo is the capital. Bergen and Trondheim are also large cities. Most people live in towns and cities.
 
-**Languages.** Norwegian is written in two ways, Bokmål and Nynorsk. Some people speak Sami, which is official in nine municipalities.
+**Languages.** Norwegian is written in two ways, Bokmål and Nynorsk. Some people speak Sami, which has official status in some parts of Norway.
 
 **Everyday life.** Skiing is the national sport, and many children learn to ski before school.
 
@@ -53,7 +53,7 @@ Illustration: a line drawing of a deep fjord with steep mountain sides and islan
 | People | Oslo capital; Bergen, Trondheim large cities | 84NO1 | Three largest cities. |
 | People | Most people live in towns and cities | 84NO1 | About 84 percent live in urban areas. |
 | People | Bokmål and Nynorsk | 84NO1 | Two written forms, both official. |
-| People | Sami official in nine municipalities | 84NO1 | Page states this. |
+| People | Sami has official status in some parts of Norway | 84NO1 | Page gives a count of nine municipalities; the count is not printed because it has since grown. |
 | People | Skiing national sport; children learn before school | 84NO1 | Page says many children learn to ski before school. |
 | Map | Norwegian Sea label (west) | 84NO2 | Page says Norway is bordered to the west and south by the Norwegian Sea, the North Sea and Skagerak. |
 | Land | Fjords and islands (second source) | 84NO2 | Coast broken by massive fjords and thousands of islands (no island count is used). |

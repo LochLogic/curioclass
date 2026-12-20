@@ -1,0 +1,30 @@
+STATUS: PASS
+Line: section social-studies-grade-2 7.2
+
+I read the section plan docs/courses/social-studies-grade-2/u07-2.md in full. I read every piece in courses/social-studies-grade-2/u07-2/ that is not a day: opener, blank-note-page, blank-source-stickers, blank-feedback-note, cards-reedmark-day-85, cards-oakfield-day-87, cards-repairs-86-88, cards-exits-85-87 and key-exits-85-87. I read the 7.1 pieces the days lean on (cards-repairs-83-85, blank-sourcing-card, blank-packet-layout, record, d084, one packet). I checked all of it against s07, the days.csv rows for 85 to 87, items, wrongs, errors, handbacks and materials rows, DEFAULTS, ENGINES, LESSON-DAY (At home), and the u07-3 day 88 block for the hand-off. The plan matches the unit plan and data on days, kinds, codes, exits, item ownership (item 3), minutes (37, 36, 37) and the repair routing. Every exit key is right. Four faults were fixed in my files (1 FIRM, 3 SOFT). Two SOFT are left, plus a data mismatch for the lead. Mechanical checks are clean before and after the fixes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/social-studies-grade-2/u07-2.md:123 (section 10, Teaching one child) | FIRM | rule4 | "compare one practice on the page with one at the table" can pull a child's home or family into the comparison. Section 1 says the local example is a school practice the teacher supplies, never a child's home. | Changed to "with the practice the day supplies in print (the Oakfield market and the class lining up by tables)". FIXED. |
+| docs/courses/social-studies-grade-2/u07-2.md:18 and :110 | SOFT | other | Connections and Practice that returns carry "compass rose" on day 85. No day uses it, and s07 "Carried" names only map key and region. | Removed "and compass rose" in both places. FIXED. |
+| docs/courses/social-studies-grade-2/u07-2.md (day 85 Teach, day 86 Warm-up and Together) | SOFT | other | Day 85 never modeled a source sticker, yet the exit E85c reads one. The G repair named one token where errors.csv says three symbols and a note naming the key. The "unbuilt school wall" has no picture among the three Tarn Row pictures. | Day 85 Teach adds "Model one Reedmark fact in the land box and press on its source sticker." The G repair now has three tokens (pond, school, well) and "The key says ___." The trade choice now has all point to the picture and, if needed, "cover the stone picture and point to the wall that could not be built." FIXED (days changed to match). |
+| courses/social-studies-grade-2/u07-2/opener.md:15 | SOFT | other | The adult-level resource example used wood and a chair, the held-back day 86 exit case. | Changed to "(reeds, stone)" and "(a basket, a wall)". FIXED. |
+| cards-oakfield-day-87.md, cards-reedmark-day-85.md | SOFT | key | Teacher lines with answers (the third page is a copy; Pip beside-lines; model speech) sat unmarked in class-printed cards, unlike the 7.1 cards. | Wrapped them in TEACHER-ONLY BLOCK markers. FIXED. |
+| u07-2.md:30 (section 4, row I) | SOFT | other | The row's Pip example is "A wall is a resource." errors.csv row I says "A basket is a resource." beside the reeds line. The day 86 case is Tarn Row stone and wall, so the plan follows the day. | Left as is; data fix below. |
+| u07-2.md section 3 | SOFT | other | The unit plan's "hear the spoken reason from a rotating group of about six" is not named. The plan has everyone show a point, gesture or trace as they say it, which DEFAULTS prefers over hearing 30 one by one. | Not changed. If the lead wants the six on the record sheet, add "listen closely for the day's rotating six while scanning." |
+| exits E86a and E86b | SOFT | other | E86a is a two-picture choice, and the E86b answer (making chairs) sits in the caption, so both can pass by pointing or echo. | Not changed; items are the layer above. |
+
+Counts: 1 FIRM, 7 SOFT (4 fixed, 3 left; 2 of those need the lead).
+Items whose printed task or key changed: none
+Data fixes for the lead: errors.csv, stretch 7 letter I, column example: change to `Pip: "A wall is a resource." beside: "The stone is the resource; the wall is what is made."` (the day 86 Tarn Row case; the basket example is not used on any 7.2 page).
+For the layer above: none
+For the layers below: none. The day edits are listed in the days report.
+Checked / not checked:
+- Checked: plan against s07 and days.csv; every item, wrong and handback row for 85 to 87; part minutes, which add up (37, 36, 37) and fit the 30 to 40 frame; the I1 to I4 floors (On your own 17, 17 and 16 minutes against a 25 percent floor); the exit arithmetic for one adult and about 30 children; the hand-off to day 88 (it returns the sort and notes); fact content of Reedmark, Fennel Valley, Tarn Row and Oakfield; student pages carry no key.
+- Not checked: the real country packet facts (7.1 scope); art, which is not drawn yet.
+- The read ran one read-only git diff --stat by mistake. Nothing was changed by it.
+The read found 1 FIRM. Fixed and re-checked:
+1. Section 10 "one at the table" replaced with the supplied school and Oakfield practices (u07-2.md).
+Checks after fixes: clean (daycheck 0 FAIL lines; dayshape triage no lines for 7.2; unitplan check PASS for u07-2.md and s07.md)
+
+<!-- read-hashes {"section:social-studies-grade-2:7.2": {"courses/social-studies-grade-2/u07-2/blank-feedback-note.md": "bf732d49b7f90726", "courses/social-studies-grade-2/u07-2/blank-note-page.md": "8f5605e369aff613", "courses/social-studies-grade-2/u07-2/blank-source-stickers.md": "7b080798869e02d9", "courses/social-studies-grade-2/u07-2/cards-exits-85-87.md": "03c9e57fdbbd7fea", "courses/social-studies-grade-2/u07-2/cards-oakfield-day-87.md": "2e25580db0bae316", "courses/social-studies-grade-2/u07-2/cards-reedmark-day-85.md": "e0ddff9978831c98", "courses/social-studies-grade-2/u07-2/cards-repairs-86-88.md": "02663580ca6249aa", "courses/social-studies-grade-2/u07-2/key-exits-85-87.md": "c11543272481c9a7", "courses/social-studies-grade-2/u07-2/opener.md": "c364271bdb9b8cac", "docs/courses/social-studies-grade-2/u07-2.md": "e54b4237c8760b49"}} -->

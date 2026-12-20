@@ -26,7 +26,7 @@ Ask: Cabot Route Card. Draw his route with an arrow.
 
 Read aloud once. Smith, 1616: "where wee founde some habitations and corne fields: they report a great Riuer, and at least thirtie habitations, doo possesse this Countrie." Plain summary: Smith saw some homes and cornfields. People told him about a great river and at least thirty homes.
 
-Massachusett Tribal Life, as a nation's own words: children kept birds away from the fields.
+Massachusett Tribal Life, the nation's own page, in our words: children kept birds away from the fields.
 
 Ask: Accounts Exit Pair. Smith and Massachusett Tribal Life. What does each show about the land?
 

@@ -61,7 +61,9 @@ both   |   only one   |   can be   |   passed on   |   packed   |   shared   |  
 
 Card 1: a family that came this year started a night market for foods.
 
-Card 2: families who have always lived in Eddyford keep the old orchard open to all. Card 3 is real, from the Seneca Nation of Indians' own pages: the Seneca Nation is a government whose constitution was established in 1848, and its language departments offer Seneca language classes.
+Card 2: families who have always lived in Eddyford keep the old orchard open to all.
+
+Card 3 is real, from the Seneca Nation of Indians' own pages: the Seneca Nation is a government whose constitution was established in 1848, and its language departments offer Seneca language classes.
 
 Card 4: the town hall bell rings at noon.
 

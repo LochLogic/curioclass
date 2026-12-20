@@ -12,7 +12,7 @@ Real nations, each a short summary in our words of that nation's own page, with 
 ## Eastern Band card
 
 Credit: "Eastern Band of Cherokee Indians, official website, and National Park Service, Great Smoky Mountains National Park, read November 2026. Summary by Curio Class."
-**Card:** "The Eastern Band of Cherokee Indians says it is a sovereign nation, with its own laws, elections and government. Its homeland is in the Southern Appalachian region, in western North Carolina. About 11,000 members live on the Qualla Boundary. Some Cherokee people stayed and rebuilt in their North Carolina homeland."
+**Card:** "The Eastern Band of Cherokee Indians says it is a sovereign nation, with its own laws, elections and government. Its homeland is in the Southern Appalachian region, in western North Carolina. About 11,000 members live on the Qualla Boundary. Some Cherokee people stayed in their North Carolina homeland."
 
 ## Chickasaw card
 
