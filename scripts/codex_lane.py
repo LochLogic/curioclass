@@ -69,6 +69,13 @@ section's plan file and its parts.csv and items.csv rows (stamp.file_hash, build
 they change later, the section's written days that do not hold a read are rewritten in place by a DAY job before the
 section's contributor read. Rewrites and reads run inside the ahead cap's wait, so the cap never blocks them.
 
+Held pages stay (Lemay, 2026-12-20): a CLEANUP job and the key prep fix never change a page a read holds. Before
+either job the lane notes every node of the course that holds in stamp.py; before the commit, each of those that no
+longer holds gets its files put back to HEAD (Lane.keep_held, like keep_scope for days.csv). The job's version is kept
+as a diff in docs/reviews/<course>/held-proposals/ and listed in docs/reviews/<course>/held-proposals.csv, committed
+with the job so they ride the lane's pull request to main; a pass after the run applies or drops each one. Nodes
+that held no read keep the job's edits. Every other job kind is unchanged.
+
 State (git-ignored), build/lanes/<subject>/: run.log, done.txt, usage.csv, WAITING, <course>/ (queue) and jobs/
 (each Codex session's events and last message); reads/ (raw read reports), read-queue.txt, day-plans.json.
 """
@@ -1196,7 +1203,8 @@ class Lane:
         """Lemay 2026-12-19: a lane job never changes the scope's own columns of days.csv (every column but
         stamp.LOWER_COLS). One changed cell turns the scope node red and blocks every unit plan, section and day under
         it (SEL, then PE K-2 on 2026-12-19). Changed cells go back to HEAD's value and the proposal is kept in
-        build/lanes/<lane>/scope-proposals.csv for a scope pass; scope columns a job adds are dropped the same way.
+        build/lanes/<lane>/scope-proposals.csv and (committed with the job)
+        docs/reviews/<course>/scope-proposals.csv for a scope pass; scope columns a job adds are dropped the same way.
         Rows added or removed are left alone and logged."""
         import stamp
         rel = 'data/plans/%s/days.csv' % course
@@ -1238,20 +1246,105 @@ class Lane:
             t = t[:-1]
         f.write_bytes((('\ufeff' if bom else '') + t.replace('\n', nlc)).encode('utf-8'))
         pf = self.dir / 'scope-proposals.csv'
+        for out_f in (pf, ROOT / 'docs' / 'reviews' / course / 'scope-proposals.csv'):   # the second is committed
+            out_f.parent.mkdir(parents=True, exist_ok=True)
+            first = not out_f.exists()
+            with open(out_f, 'a', encoding='utf-8', newline='') as w:
+                cw = csv.writer(w, lineterminator='\n')
+                if first:
+                    cw.writerow(['when', 'course', 'day', 'column', 'scope_value', 'proposed'])
+                cw.writerows(props)
+        self.log('kept the scope of %s: %d proposed cell change(s) put back, listed in %s and docs/reviews/%s/'
+                 'scope-proposals.csv' % (rel, len(props), pf.as_posix(), course))
+
+    def held_nodes(self, course):
+        """{node: [file, ...]} of every node of the course (chain.tree, progression left out) that a read holds now
+        (stamp.state 'held'), with the files that read covers ('#' slices stripped). Taken before a job keep_held
+        guards; an error gives {} (the job's edits are then kept as before)."""
+        import stamp
+        import chain
+        try:
+            reset_reads()
+            out = {}
+            for n, _ in chain.tree(course):
+                if n.startswith('prog:') or stamp.state(n) != 'held':
+                    continue
+                fs = list(stamp.files_of(n))
+                r = stamp.latest().get(n)
+                if r is not None and stamp.held_row(n) is r:      # its own read (not a moved day's): its files too
+                    fs += r['files'].split('; ')
+                out[n] = sorted({f.split('#')[0] for f in fs if f})
+            return out
+        except Exception as e:
+            self.log('note: held nodes of %s not read (%s); the job\'s edits are kept as they are' % (course, e))
+            return {}
+
+    def keep_held(self, course, held, job, before):
+        """Lemay 2026-12-20: a CLEANUP job and the key prep fix never change a page a read holds. Every node in held
+        (held_nodes, taken before the job) that no longer holds gets its files put back to HEAD; the job's version is
+        kept as a diff in docs/reviews/<course>/held-proposals/<time>-<job>.patch and listed in
+        docs/reviews/<course>/held-proposals.csv, both committed with the job, so they reach main. Putting back a
+        shared file can touch other nodes, so the check repeats, at most 3 rounds.
+        Files new in the job (not in HEAD) and files changed before the job started are left alone."""
+        import stamp
+        if not held:
+            return
+        back, rows, diffs, kept, skipped = set(), [], [], set(), set()
+        for _ in range(3):
+            reset_reads()
+            todo = []
+            for n, files in held.items():
+                if stamp.state(n) == 'held':
+                    continue
+                for f in files:
+                    if f in back or f in todo:
+                        continue
+                    if f in before:
+                        skipped.add(f)
+                        continue
+                    if git('cat-file', '-e', 'HEAD:' + f)[0] or not git('status', '--porcelain', '--', f)[1].strip():
+                        continue
+                    todo.append(f)
+                    rows.append([now(), course, job, n, f])
+                    kept.add(n)
+            if not todo:
+                break
+            diffs.append(git('diff', 'HEAD', '--', *todo)[1])
+            code, out = git('checkout', 'HEAD', '--', *todo)
+            if code:
+                self.log('note: putting back held files of %s failed: %s' % (course, out.strip()[:300]))
+                break
+            back.update(todo)
+        if skipped:
+            self.log('note: held files of %s changed before the job were left as they are: %s'
+                     % (course, ', '.join(sorted(skipped)[:12])))
+        if not rows:
+            return
+        rev = 'docs/reviews/%s/' % course
+        patch = '%sheld-proposals/%s-%s.patch' % (rev, dt.datetime.now().strftime('%Y%m%d-%H%M%S'), job)
+        (ROOT / patch).parent.mkdir(parents=True, exist_ok=True)
+        (ROOT / patch).write_text(''.join(diffs), encoding='utf-8', newline='\n')
+        pf = ROOT / rev / 'held-proposals.csv'
         first = not pf.exists()
         with open(pf, 'a', encoding='utf-8', newline='') as w:
             cw = csv.writer(w, lineterminator='\n')
             if first:
-                cw.writerow(['when', 'course', 'day', 'column', 'scope_value', 'proposed'])
-            cw.writerows(props)
-        self.log('kept the scope of %s: %d proposed cell change(s) put back, listed in %s'
-                 % (rel, len(props), pf.as_posix()))
+                cw.writerow(['when', 'course', 'job', 'node', 'file', 'patch'])
+            cw.writerows(r + [patch] for r in rows)
+        reset_reads()
+        still = [n for n in held if stamp.state(n) != 'held']
+        self.log('kept %d held node(s) of %s: %d file(s) put back, listed in %s%s'
+                 % (len(kept), course, len(back), rev + 'held-proposals.csv',
+                    '; still not held: %s' % ', '.join(still[:12]) if still else ''))
 
-    def commit(self, course, msg, before, extra=(), scope=False):
+    def commit(self, course, msg, before, extra=(), scope=False, held=None, job=''):
         """extra: more path prefixes this commit may take (an in-lane read's stamp rows, STAMP_PATHS). scope=True only
-        for a lead step, which may change the scope on purpose (keep_scope)."""
+        for a lead step, which may change the scope on purpose (keep_scope). held: held_nodes() taken before a job whose
+        edits may not reach a held page (keep_held), with job its number."""
         if not scope:
             self.keep_scope(course)
+        if held:
+            self.keep_held(course, held, job, before)
         allowed = ('docs/courses/%s/' % course, 'data/plans/%s/' % course, 'courses/%s/' % course) + tuple(extra)
         with gitlock():
             while turn_held():
@@ -1396,9 +1489,9 @@ class Lane:
                 .replace('{UNIT}', unit).replace('{CHECKS}', out)
             self.log('%s u%s: key prep checks fail; one Codex prep-fix job' % (course, unit))
             fix = dict(step, kind='PLAN-FIX', num=step['num'] + 'f', detail='keyprep fix u%s' % unit)
-            before, t0 = dict(porcelain()), time.time()
+            before, t0, held = dict(porcelain()), time.time(), self.held_nodes(course)
             job = self.codex(fix, text, model_opts('PLAN-FIX'))
-            self.commit(course, 'key prep fix %s u%s' % (course, unit), before)
+            self.commit(course, 'key prep fix %s u%s' % (course, unit), before, held=held, job=fix['num'])
             self.usage_row(fix, 'limit' if job['limit'] else ('ok' if job['last'].strip() else 'failed'), t0, job, '')
             bad, out = checks()
         self.commit(course, 'key pages %s u%s' % (course, unit), {})
@@ -1614,6 +1707,7 @@ class Lane:
                     text += '\n\nNote from the lead for this job (it wins over the job above):\n' + \
                             note.read_text(encoding='utf-8')
                 before = dict(porcelain())
+                held = self.held_nodes(course) if kind == 'CLEANUP' else None    # keep_held, Lemay 2026-12-20
                 while True:
                     while self.pause_until > time.time():
                         if self.stopped():      # L144: STOP ends a lane under a usage limit too
@@ -1671,7 +1765,8 @@ class Lane:
                     if kind != 'DATA':
                         grade_new += max(0, newn - sum(1 for ln in new if PENDING_DAYS.search(ln))) if newn else 0
                 sha = self.commit(course, '%s %s %s (job %s, %s%s)' % (kind.lower(), course, step['detail'], step['num'],
-                                  result, ', %d new gate lines left' % newn if newn else ''), before)
+                                  result, ', %d new gate lines left' % newn if newn else ''), before,
+                                  held=held, job=step['num'])
                 if not sha and kind in MAKE_KINDS and DENIED.search(job['last']):
                     # Dec 14: seven lanes' jobs (and then their reruns) were refused every file write in their worktree
                     # (~143M tokens, nothing saved). A denied write is the worktree's fault, never the job's: the lane
@@ -1698,7 +1793,7 @@ class Lane:
                         code, out, new = self.gate(course)
                         newn = len(new) if code == 1 else 0
                     sha = self.commit(course, '%s %s %s (job %s, after hand-back)' % (kind.lower(), course,
-                                      step['detail'], step['num']), before)
+                                      step['detail'], step['num']), before, held=held, job=step['num'])
                 if not sha and kind in MAKE_KINDS and result == 'ok' and (STOPPED.search(job['last']) or kind in MUST_WRITE):
                     self.usage_row(step, 'stopped', t0, job, newn)
                     self.log('done %s %s %s: stopped, nothing written; not marked done' % (course, step['num'], kind))

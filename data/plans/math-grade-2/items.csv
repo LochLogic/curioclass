@@ -1605,3 +1605,72 @@ s06-P109-parts,6,6.5,109,practice,10,2.OA.A.1,take-apart-one-part-unknown,Revisi
 s06-P109-values,6,6.5,109,practice,11,2.MD.C.8,coin-problems,Practice,teacher,Compare the first two amounts with a sign.,20¢ > 15¢.,,,,,Accept an equivalent response. Use both totals in cents.,20¢ > 15¢.|20¢ < 15¢ because three coins beat two.,,,m2-money
 s06-P109-equal,6,6.5,109,practice,12,2.MD.C.8,coin-problems,Practice,teacher,Compare the second pair with a sign.,30¢ = 30¢.,,,,,Accept an equivalent response. Trade a quarter and nickel for three dimes.,30¢ = 30¢.|Chooses less than by counting coins.,,,m2-money
 s06-P109-few,6,6.5,109,practice,13,2.MD.C.8,coin-problems,Practice,teacher,Make that value with the fewest coins.,One quarter and one dime make 35¢. No single available coin is worth 35¢.,25+10,35,,,Accept an equivalent response. Check whether a pair works.,One quarter and one dime make 35¢. No single available coin is worth 35¢.|Three dimes and one nickel.,,,m2-money
+s07-P111-a,7,7.1,111,practice,1,2.OA.B.2,mental-add,Practice,key,Find 17 plus 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P111-b,7,7.1,111,practice,2,2.OA.B.2,mental-subtract,Practice,key,Find 20 minus 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P111-hook,7,7.1,111,practice,3,2.NBT.B.7,difference,Practice,key,How far from 397 to 403?,6,403-397,6,,,,,,,m2-subtract-within-1000
+s07-P111-mins,7,7.1,111,practice,4,2.MD.C.7,read-digital,Practice,key,Mark the minutes past five at 5:25.,"25 minutes, long hand on 5",5*5,25,,,,,,,m2-time-five-minutes
+s07-P111-hand,7,7.1,111,practice,5,2.MD.C.7,read-digital,Practice,key,Place the short hand at 2:35.,"35 minutes into the hour, just past halfway from 2 to 3",35,35,,,,,,,m2-time-five-minutes
+s07-P111-sum,7,7.1,111,practice,6,2.NBT.B.5,add-within-100,Practice,key,Show 57 plus 36.,93,57+36,93,,,,,,,m2-fluency-within-100
+s07-P111-more,7,7.1,111,practice,7,2.NBT.B.5,add-within-100,Practice,key,Mark ten more than 74.,84,74+10,84,,,,,,,m2-fluency-within-100
+s07-P111-units,7,7.1,111,practice,8,2.NBT.A.1,place-value,Practice,key,Show the units in 506.,"506 is 5 hundreds, 0 tens and 6 ones",500+6,506,,,,,,,m2-three-digit-place-value
+s07-P111-plus,7,7.1,111,practice,9,2.NBT.B.8,mental-ten,Practice,key,Add 10 to 591.,601,591+10,601,,,,,,,m2-mental-ten-hundred
+s07-P111-minus,7,7.1,111,practice,10,2.NBT.B.8,mental-ten,Practice,key,Subtract 10 from 591.,581,591-10,581,,,,,,,m2-mental-ten-hundred
+s07-P111-up,7,7.1,111,practice,11,2.NBT.B.8,mental-hundred,Practice,key,Add 100 to 619.,719,619+100,719,,,,,,,m2-mental-ten-hundred
+s07-P111-down,7,7.1,111,practice,12,2.NBT.B.8,mental-hundred,Practice,key,Subtract 100 from 619.,519,619-100,519,,,,,,,m2-mental-ten-hundred
+s07-P111-gap,7,7.1,111,practice,13,2.NBT.B.7,difference,Practice,key,Mark the distance from 694 to 704.,"10, six to 700 and four more",704-694,10,,,,,,,m2-subtract-within-1000
+s07-P111-turn,7,7.1,111,practice,14,2.NBT.B.7,difference,Practice,key,Show the jumps for 743 minus 298.,"445, back 300 to 443 and forward 2",743-298,445,,,,,,,m2-subtract-within-1000
+s07-P112-a,7,7.1,112,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 plus 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P112-b,7,7.1,112,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 minus 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P112-sum,7,7.1,112,practice,3,2.NBT.B.5,add-within-100,Practice,key,Show 65 plus 19.,84,65+19,84,,,,,,,m2-fluency-within-100
+s07-P112-coin,7,7.1,112,practice,4,2.MD.C.8,coin-problems,Practice,key,How many cents are here?,12¢,10+1+1,12,,,,,,,m2-money
+s07-P112-bill,7,7.1,112,practice,5,2.MD.C.8,bill-problems,Practice,key,Show $2 in cents.,200¢,100+100,200,,,,,,,m2-money
+s07-P112-tens,7,7.1,112,practice,6,2.NBT.B.7,addition,Practice,key,How many tens do the six strips show?,6 tens,3+3,6,,,,,,,m2-add-within-1000
+s07-P112-left,7,7.1,112,practice,7,2.NBT.B.7,difference,Practice,key,What remains after taking 310 from 870?,560 or 56 tens,870-310,560,,,,,,,m2-subtract-within-1000
+s07-P112-more,7,7.1,112,practice,8,2.NBT.B.5,add-within-100,Practice,key,Mark ten more than 82.,92,82+10,92,,,,,,,m2-fluency-within-100
+s07-P112-place,7,7.1,112,practice,9,2.NBT.A.1,place-value,Practice,key,Show the units in 407.,"407 is 4 hundreds, 0 tens and 7 ones",400+7,407,,,,,,,m2-three-digit-place-value
+s07-P112-ten,7,7.1,112,practice,10,2.NBT.B.8,mental-ten,Practice,key,Add ten to 694 mentally.,704,694+10,704,,,,,,,m2-mental-ten-hundred
+s07-P112-join,7,7.1,112,practice,11,2.NBT.B.7,addition,Practice,key,Match 780 plus 120 to your mat.,900 or 90 tens,780+120,900,,,,,,,m2-add-within-1000
+s07-P112-remove,7,7.1,112,practice,12,2.NBT.B.7,difference,Practice,key,Match 970 minus 220 to your mat.,750 or 75 tens,970-220,750,,,,,,,m2-subtract-within-1000
+s07-P113-a,7,7.1,113,practice,1,2.OA.B.2,mental-add,Warm-up,key,Give the sum of 17 and 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P113-b,7,7.1,113,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Give the difference between 20 and 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P113-gap,7,7.1,113,practice,3,2.NBT.B.7,difference,Practice,key,What goes in the square?,"431, the unknown addend",660-229,431,,,,,,,m2-subtract-within-1000
+s07-P113-routes,7,7.1,113,practice,4,2.NBT.B.7,difference,Practice,key,Show both routes for 562 minus 234.,"328. Back 200, 30 and 4. Up 6, 20, 300 and 2.",562-234,328,,,,,,,m2-subtract-within-1000
+s07-P114-a,7,7.1,114,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Write the sum of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P114-b,7,7.1,114,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Write the difference between 74 and 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P114-join,7,7.1,114,practice,3,2.NBT.B.7,addition,Practice,key,Mark each place total for 611 plus 337.,"900, 40 and 8 give 948",611+337,948,,,,,,,m2-add-within-1000
+s07-P114-pair,7,7.1,114,practice,4,2.OA.B.2,mental-add,Practice,key,Circle the pair that makes ten.,8 and 2 make 10,8+2,10,,,,,,,m2-fluency-within-20
+s07-P114-sum,7,7.1,114,practice,5,2.NBT.B.5,add-within-100,Practice,key,Show 68 plus 27.,95,68+27,95,,,,,,,m2-fluency-within-100
+s07-P114-more,7,7.1,114,practice,6,2.NBT.B.5,add-within-100,Practice,key,Mark ten more than 76.,86,76+10,86,,,,,,,m2-fluency-within-100
+s07-P114-units,7,7.1,114,practice,7,2.NBT.A.1,place-value,Practice,key,Show the units in 809.,"809 is 8 hundreds, 0 tens and 9 ones",800+9,809,,,,,,,m2-three-digit-place-value
+s07-P114-plus,7,7.1,114,practice,8,2.NBT.B.8,mental-ten,Practice,key,Add 10 to 881.,891,881+10,891,,,,,,,m2-mental-ten-hundred
+s07-P114-minus,7,7.1,114,practice,9,2.NBT.B.8,mental-ten,Practice,key,Subtract 10 from 881.,871,881-10,871,,,,,,,m2-mental-ten-hundred
+s07-P114-up,7,7.1,114,practice,10,2.NBT.B.8,mental-hundred,Practice,key,Add 100 to 765.,865,765+100,865,,,,,,,m2-mental-ten-hundred
+s07-P114-down,7,7.1,114,practice,11,2.NBT.B.8,mental-hundred,Practice,key,Subtract 100 from 765.,665,765-100,665,,,,,,,m2-mental-ten-hundred
+s07-P114-match,7,7.1,114,practice,12,2.NBT.B.7,addition,Practice,key,Match 643 plus 215 to the trays.,"800, 50 and 8 give 858",643+215,858,,,,,,,m2-add-within-1000
+s07-P115-a,7,7.1,115,practice,11,2.OA.B.2,mental-add,Warm-up,key,Start at 17 and add 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P115-b,7,7.1,115,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Start at 20 and take away 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P115-pair,7,7.1,115,practice,13,2.OA.B.2,mental-add,Practice,key,Use a helpful pair for 6 + 4 + 7.,"17, group 6 and 4 first",6+4+7,17,,,,,,,m2-fluency-within-20
+s07-P116-a,7,7.2,116,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,Show 33 plus 26 on paper.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P116-b,7,7.2,116,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,Show 74 minus 43 on paper.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P116-strips,7,7.2,116,practice,13,2.NBT.B.7,addition,Practice,key,How many tens are together now?,9 tens,5+3+1,9,,,,,,,m2-add-within-1000
+s07-P116-sort,7,7.2,116,practice,14,2.NBT.B.7,addition,Practice,key,Which cards have exactly ten loose ones?,Cards 1 and 3 each have 10. Cards 2 and 4 have 13 and 11.,4+6,10,,,,,,,m2-add-within-1000
+s07-P117-a,7,7.2,117,practice,1,2.OA.B.2,mental-add,Warm-up,key,What does 17 plus 3 equal?,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P117-b,7,7.2,117,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What does 20 minus 7 equal?,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P117-first,7,7.2,117,practice,3,2.NBT.B.7,addition,Practice,key,Show the trade in 536 plus 406.,12 ones become one ten and two ones.,6+6,12,,,,,,,m2-add-within-1000
+s07-P117-second,7,7.2,117,practice,4,2.NBT.B.7,addition,Practice,key,Show the trade in 352 plus 295.,14 tens become one hundred and four tens.,5+9,14,,,,,,,m2-add-within-1000
+s07-P117-both,7,7.2,117,practice,5,2.NBT.B.7,addition,Practice,key,Build 327 plus 279 by place.,"606, with 16 ones then 10 tens",327+279,606,,,,,,,m2-add-within-1000
+s07-P117-switch,7,7.2,117,practice,6,2.NBT.B.7,addition,Practice,key,Build 462 plus 349 by place.,"811, with 11 ones then 11 tens",462+349,811,,,,,,,m2-add-within-1000
+s07-P118-a,7,7.2,118,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Record the sum of 33 and 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P118-b,7,7.2,118,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Record the difference between 74 and 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P118-ten,7,7.2,118,practice,3,2.NBT.B.7,addition,Practice,key,How many tens after the first trade?,12 tens,11+1,12,,,,,,,m2-add-within-1000
+s07-P118-hund,7,7.2,118,practice,4,2.NBT.B.7,addition,Practice,key,How many hundreds after the next trade?,9 hundreds,8+1,9,,,,,,,m2-add-within-1000
+s07-P119-a,7,7.2,119,practice,11,2.OA.B.2,mental-add,Warm-up,key,Give the total for 17 plus 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s07-P119-b,7,7.2,119,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Give the result for 20 minus 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s07-P119-extra,7,7.2,119,practice,13,2.NBT.B.7,addition,Practice,key,Sketch the trade in 435 plus 238.,"673, trade 13 ones for one ten and three ones.",435+238,673,,,,,,,m2-add-within-1000
+s07-P120-a,7,7.2,120,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Add 33 and 26 on paper.,59,33+26,59,,,,,,,m2-fluency-within-100
+s07-P120-b,7,7.2,120,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Subtract 43 from 74 on paper.,31,74-43,31,,,,,,,m2-fluency-within-100
+s07-P120-trace,7,7.2,120,practice,3,2.NBT.B.7,addition,Practice,key,Trace the fifteen tens into matching groups.,"150, one hundred and five tens",15*10,150,,,,,,,m2-add-within-1000
+s07-P120-jump,7,7.2,120,practice,4,2.NBT.B.7,addition,Practice,key,Mark the landing for 364 plus 99.,"463, one back from 464",364+99,463,,,,,,,m2-add-within-1000
+s07-P112-fresh,7,7.1,112,practice,13,2.NBT.B.8,mental-ten,Workshop,key,Add ten to 296 mentally.,306,296+10,306,,,,,,,m2-mental-ten-hundred
+s07-P112-whole,7,7.1,112,practice,14,2.NBT.B.7,addition,Workshop,key,What do 630 and 330 make together?,960,630+330,960,,,,,,,m2-add-within-1000
+s07-P113-back,7,7.1,113,practice,5,2.NBT.B.7,difference,Workshop,key,Where does counting back 229 from 660 end?,431,660-229,431,,,,,,,m2-subtract-within-1000
