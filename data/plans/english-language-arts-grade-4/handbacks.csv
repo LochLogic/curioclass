@@ -623,3 +623,4 @@ from_day,to_day,what,where,minutes,error,note
 151,154,s04-S151-spell1 s04-S151-spell2 s04-S151-parts s04-S151-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
 154,155,s04-S154-spell1 s04-S154-spell2 s04-S154-parts s04-S154-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
 155,159,s04-S155-spell1 s04-S155-spell2 s04-S155-parts s04-S155-sense,repair,1,,Use the response group after both cold checks. Return the four marks with one pattern cue.
+157,159,sC-A157-relative sC-A157-progress sC-A157-modals sC-A157-order sC-A157-place sC-A157-boundaries sC-A157-choices sC-A157-capitals sC-A157-quotes sC-A157-join,Language,6,,"Return the ten edits together. Locate one missed feature, repair it and compare the two versions. Keep the spelling record for Word work."
