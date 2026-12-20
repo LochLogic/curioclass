@@ -15,4 +15,6 @@ Use released reading leaves, source notebooks and dated folders. The timeline ca
 
 Ask for a located detail if a child names only the timeline. If a child treats a forecast as an outcome, have them locate the wording that shows when the event is expected. At more than ten of thirty misses, show one of these repairs with a different taught example. Otherwise work with the children who need it while others retry independently.
 
+For each Skills check, use the teacher word key, collect the dated pair and give the analysis strip. Record each of the four marks separately. Return the written moves in the next teaching group.
+
 Review **story-map** for the myth. Discuss how one labor tests a different approach. Keep the remaining reading leaves teacher-held until the part that first uses them. The myth includes non-graphic danger. Use text discussion and allow a child to pass in public talk.

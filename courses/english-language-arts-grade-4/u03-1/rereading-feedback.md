@@ -14,7 +14,7 @@ Text ________________________ Place in the text ________________
 
 Tell your partner why you are reading this part.
 
-Read a short part twice.
+Read the same part three times. Ask for feedback between readings.
 
 Pause where the words belong together.
 

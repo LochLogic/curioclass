@@ -1386,3 +1386,71 @@ s02-P77-spell1,audiencs,,,N,Spell heard word 1 independently. Keep the entire wo
 s02-P77-spell2,visitin,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
 sC-X80-source,The verse is better because it is more fun.,,,,Add the title and the paragraph or stanza that holds your detail.
 sC-P80-story,The narrator writes a line.,,,,Find an action by Mina and connect waiting to giving the narrator time.
+s03-P81-spell1,structur,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P81-spell2,por,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P81-parts,constructed,,,Q,Whole word repeated without analysis.
+s03-P81-sense,carried away,,,X,Unrelated sense.
+s03-P82-spell1,reconstructe,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P82-spell2,impor,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P82-parts,reconstruct,,,Q,Whole word repeated without analysis.
+s03-P82-sense,to take apart,,,X,Unrelated sense.
+s03-P83-spell1,construc,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P83-spell2,expor,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P83-parts,restructuring,,,Q,Whole word repeated without analysis.
+s03-P83-sense,leaving the arrangement unchanged,,,X,Unrelated sense.
+s03-P84-spell1,structura,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P84-spell2,portabl,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P84-parts,instructed,,,Q,Whole word repeated without analysis.
+s03-P84-sense,hid the directions,,,X,Unrelated sense.
+s03-P85-spell1,restructure,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P85-spell2,instructo,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P85-parts,constructive,,,Q,Whole word repeated without analysis.
+s03-P85-sense,tearing an idea down,,,X,Unrelated sense.
+s03-P87-spell1,forme,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P87-spell2,erup,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P87-parts,transformed,,,Q,Whole word repeated without analysis.
+s03-P87-sense,stayed the same,,,X,Unrelated sense.
+s03-P88-spell1,transfor,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P88-spell2,disrup,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P88-parts,reformed,,,Q,Whole word repeated without analysis.
+s03-P88-sense,left unchanged,,,X,Unrelated sense.
+s03-P89-spell1,formin,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P89-spell2,interruptin,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P89-parts,uniformly,,,Q,Whole word repeated without analysis.
+s03-P89-sense,in different ways,,,X,Unrelated sense.
+s03-P90-spell1,forma,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P90-spell2,unifor,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P90-parts,transforming,,,Q,Whole word repeated without analysis.
+s03-P90-sense,keeping the same shape,,,X,Unrelated sense.
+s03-P92-spell1,scrip,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P92-spell2,tracto,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P92-parts,descriptively,,,Q,Whole word repeated without analysis.
+s03-P92-sense,without any details,,,X,Unrelated sense.
+s03-P93-spell1,describ,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P93-spell2,attrac,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P93-parts,subtracted,,,Q,Whole word repeated without analysis.
+s03-P93-sense,added together,,,X,Unrelated sense.
+s03-P94-spell1,scrib,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P94-spell2,attractio,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P94-parts,distracted,,,Q,Whole word repeated without analysis.
+s03-P94-sense,fully focused,,,X,Unrelated sense.
+s03-P95-spell1,scribbler,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P95-spell2,distrac,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P95-parts,attractive,,,Q,Whole word repeated without analysis.
+s03-P95-sense,repulsive,,,X,Unrelated sense.
+s03-P96-spell1,rejec,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P96-spell2,expor,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P96-parts,supportive,,,Q,Whole word repeated without analysis.
+s03-P96-sense,refusing to help,,,X,Unrelated sense.
+s03-P97-spell1,projec,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P97-spell2,suppor,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P97-parts,reporter,,,Q,Whole word repeated without analysis.
+s03-P97-sense,the news itself,,,X,Unrelated sense.
+s03-P100-spell1,transporte,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P100-spell2,projector,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P100-parts,objected,,,Q,Whole word repeated without analysis.
+s03-P100-sense,agreed at once,,,X,Unrelated sense.
+s03-P101-spell1,audi,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P101-spell2,visito,,,Y,Last letter omitted and uncertainty unchecked.
+s03-P101-parts,auditoriums,,,Q,Whole word repeated without analysis.
+s03-P101-sense,tiny closets,,,X,Unrelated sense.

@@ -125,7 +125,7 @@ unit record,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101,
 family note,81,81,send home,student,family.md; English and Spanish.,no
 reference dictionary,81,81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101,classroom,pair,"Use available print references, or share one managed reference. Keep uncertain spellings pending until the child can check.",no
 rereading feedback,82,82 84 87 89 92 94 97,student folder,pair,rereading-feedback.md; copy headings into the log if needed.,no
-individual rereading record,82,82 84 87 89 92 94 97 99,teacher folder,room,rereading-record.md; use actual retained records only.,yes 99
+individual rereading record,82,82 84 87 89 92 94 97 99,teacher folder,room,rereading-record.md; use actual retained records only.,no
 research note sheet,84,84 85 86,source notebook,student,"source-notes.md; retain original, move and revision.",yes 86 119
 digital memorial leaf,84,84,teacher device,room,"Display only M2 from the registered selection. With no device, use print and leave digital evidence unfinished.",no
 Greek trial map,85,85 102,dated folder,student,trial-map.md; keep a fresh map for the newly released tale.,no
@@ -236,3 +236,12 @@ Day 68 individual discussion evidence,68,75,unit 2 folder,student,"For the day 7
 dictation,1,1 2 3 4 5 6 7 8 10 11 12 14 15 16,folder,student,courses/english-language-arts-grade-4/u01-1/dictation.md. Practice lines only. Keep the two spelling items separate.,no
 winter feedback,78,78 79 80,private folder,student,Individual written moves on the original papers and a cue from the single listening record. Return on 80.,no
 spring word strip,157,157 158,private teacher folder,room,Print only the word pair from sC-A158-alone and the two sentences from sC-A158-context on separate lines. Show one line at a time privately in the assigned turn. No answers on the strip.,no
+dictation,81,81 82 83 84 85 87 88 89 90 92 93 94 95 96 97 100 101,section envelope,student,courses/english-language-arts-grade-4/u03-1/word-lines.md,no
+word parts and meaning,81,81 82 83 84 85 87 88 89 90 92 93 94 95 96 97 100 101,section envelope,student,courses/english-language-arts-grade-4/u03-1/analysis-strip.md,no
+teacher dictation copy,81,81 82 83 84 85 87 88 89 90 92 93 94 95 96 97 100 101,section envelope,room,courses/english-language-arts-grade-4/u03-1/word-key.md,no
+guided dictation lines,81,81 82 83 84 85 87 88 89 90 92 93 94 95 96 97 100 101,section envelope,student,courses/english-language-arts-grade-4/u03-1/guided-lines.md,no
+stake performance directions,92,92,section envelope,room,courses/english-language-arts-grade-4/u03-3/performance.md,no
+gesture directions,95,95,section envelope,room,courses/english-language-arts-grade-4/u03-3/gesture.md,no
+revision slip,101,101,section envelope,student,courses/english-language-arts-grade-4/u03-4/revision.md,no
+reply card,90,90,section envelope,student,courses/english-language-arts-grade-4/u03-2/reply.md,no
+claim card,95,95,section envelope,student,courses/english-language-arts-grade-4/u03-3/claim.md,no
