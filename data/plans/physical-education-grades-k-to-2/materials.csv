@@ -30,11 +30,11 @@ light balls,26,26,separate basket,student,Light latex-free soft balls for five a
 rebound ball,26,26 27 28 29 30 31,dry indoor lane,room,Reserve through day 31. Test before use. Keep in reserve during nonbounce sessions.,no
 bottle pins,28,28 30 31,off walking routes,group,One clean uncapped plastic bottle per lane or upright paper target. Day 31 on short path.,no
 feedback slips,30,30 31 34,private folder,student,slips.md. Draw and read a cue on day 30. Retry on day 31. Use a fresh slip on day 34.,no
-station boxes,31,31 32 33 34,beside lanes,room,Five side bins. Add receiving boxes for checks. Change boxes for repair.,no
+station boxes,31,31 32 33 34 68 69 70,beside lanes,room,Five side bins. Add receiving boxes for checks. Change boxes for repair.,no
 feed supply,32,32 33,sending line,room,Fifteen soft feeds of the practiced type plus five retained rolls. With fifteen total return rolls before feeds.,no
 privacy screens,32,32 33,response spots,student,"Five screens with loose blank shapes, drawing scraps, pencils and familiar communication symbols.",no
-foot record,35,35 36 37 38 39 40 41 42 43 44,private folder,group,record.md. One per five plus extra rows for retries. Carry unscored to days 43 and 44.,no
-soft kick balls,35,35 36 37 38 39 40 41 42,side bins,pair,Fifteen plus fifteen snug sock balls for the hook. Reserve matching sets of five for kicks and taps.,no
+foot record,35,35 36 37 38 39 40 41 42 43 44 68 69 70,private folder,group,record.md. One per five plus extra rows for retries. Carry unscored to days 43 and 44.,no
+soft kick balls,35,35 36 37 38 39 40 41 42 68 69 70,side bins,pair,Fifteen plus fifteen snug sock balls for the hook. Reserve matching sets of five for kicks and taps.,no
 lane markers,35,35 36 37 38 39 40 41 42,side bins,room,"Secure flat marks for five starts, goals, patches, protected bays and review spots. Hide check marks until use.",no
 equipment picture copy,35,35,practice sleeve,room,Reuse courses/physical-education-grades-k-to-2/u03-1/equipment.md for the equipment routine.,no
 kick card,35,35 36 37 38 39 42,practice sleeve,room,kick.md. Show from the side.,no
@@ -45,15 +45,15 @@ arrow picture,41,41,closed folder,room,arrow.md. Show privately after kicks. Rai
 midyear roster,43,43 44 45,teacher folder,group,"Private teacher grid on scrap. One row per child, nine cue columns, date, access and feedback.",no
 station shapes,43,43 44,teacher folder,room,"Five sets of flush moon, star and two roof outlines. Keep covered until use.",no
 reminder slips,45,45,teacher folder,student,Fold a scrap with a single drawn cue. Read privately during movement.,no
-paddle record,46,46 47 48 49 50 51 52 53 54 55 56 57 58 59,private folder,room,Six copies for five names each. Record observations directly.,no
+paddle record,46,46 47 48 49 50 51 52 53 54 55 56 57 58 59 68 69 70,private folder,room,Six copies for five names each. Record observations directly.,no
 bay marks,46,46 47 48 49 50 51 52 53 54 55 56 57 58 59,floor kit,room,"Flush tape, covered destination marks and separate review spots. Uncover only at use.",no
-short paddles,46,46 47 48 49 50 53 54 55 56 57 58 59,side rack,pair,Fifteen with secure grips. Set out five at once. Use on 50 for tee repair only.,no
+short paddles,46,46 47 48 49 50 53 54 55 56 57 58 59 68 69 70,side rack,pair,Fifteen with secure grips. Set out five at once. Use on 50 for tee repair only.,no
 covered floats,46,46 47 48 55 56 59,adult bin,student,Thirty light latex-free balls or adult-prepared cloth-covered balloons after allergy checks. Include repairs.,no
-soft sends,46,46 48 49 50 51 52 53 54 55 56 57 58 59,side bins,room,Soft balls or snug socks. Stage 25 for tee checks plus separate toss supplies. Carry in pairs on 46.,no
-cone tees,48,48 49 50 53 54 55 56 57 58 59,lane ends,room,Five stable reachable tees. Include short path and repair rounds.,no
-rebound balls,50,50 51 52 53 54 55 56 57 58 59,separate bins,room,Five matched to first tries and five different for day 50. Keep sets separate.,no
-wide targets,51,51 52 53 54 55 56 57 58 59,target bin,room,"Five wall sections, flat mats and separate upright check target. Keep destinations covered.",no
-fitted ropes,46,46 51 52 53 54 55 56 57 58 59,size rack,room,"Show one on 46. Eight suitable ropes for one station, five in use at most. Check fit each turn.",no
+soft sends,46,46 48 49 50 51 52 53 54 55 56 57 58 59 68 69 70,side bins,room,Soft balls or snug socks. Stage 25 for tee checks plus separate toss supplies. Carry in pairs on 46.,no
+cone tees,48,48 49 50 53 54 55 56 57 58 59 68 69 70,lane ends,room,Five stable reachable tees. Include short path and repair rounds.,no
+rebound balls,50,50 51 52 53 54 55 56 57 58 59 68 69 70,separate bins,room,Five matched to first tries and five different for day 50. Keep sets separate.,no
+wide targets,51,51 52 53 54 55 56 57 58 59 68 69 70,target bin,room,"Five wall sections, flat mats and separate upright check target. Keep destinations covered.",no
+fitted ropes,46,46 51 52 53 54 55 56 57 58 59 68 69 70,size rack,room,"Show one on 46. Eight suitable ropes for one station, five in use at most. Check fit each turn.",no
 paddle card,46,46 47 48 49 53 54 55 59,picture folder,room,paddle.md for guided work only.,no
 goal steps card,53,53 54 55 59,picture folder,room,goal.md for guided choice. On 55 show only after the free interval.,no
 station pictures,53,53 54 55 59,picture folder,room,stations.md. Separate the panels and show only the current practice object.,no
@@ -73,3 +73,5 @@ circuit rebound balls,63,63,side bin,pair,One per pair or mime.,no
 home-activity card,64,64,take-home folder,student,home.md and family.md go together.,no
 two-row face slip,66,66,private folder,student,round.md. Hold until movement.,no
 retry pictures,67,67,picture folder,room,retry.md. Reveal only after recall. Cut apart.,no
+year-end roster,68,68 69 70,teacher folder,group,"Five names, date, access, cue columns, one early option, next cue and day 66 reference. For private feedback only on day 70.",no
+dock marks,68,68 69 70,marker bin,room,"Flush tape for five dots in separate dock squares, river edges, two choice spots per lane and broad boat outlines. Change to separate roads and roundhouses on day 70.",no
