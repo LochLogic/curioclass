@@ -26,9 +26,9 @@ Make thirty copies of this strip or rule thirty rows on paper. Write the date, p
 
 **Prose, "A Stump Job".** "Jed has a pick. A big stump is in the sand. Jed hacks at it. Dot yanks it. Crunch! The stump is out. "This job is quick," says Jed." Picture: two children and a stump in sand.
 
-**Poem, "In the Shed".** "The pick goes chip, chip, chip. / The mop goes flip, flop, flip. / The drill goes zip, zip, zip. / Then the tools can rest and sit." Picture: three tools on hooks.
+**Poem, "In the Shed".** "The pick can chip, chip, chip. / The mop can flip, flop, flip. / The drill can zip, zip, zip. / Then the tools can rest and sit." Picture: three tools on hooks.
 
-**Information, "Snips".** "Snips are a tool for tin. Snips have two jaws. A man grips the snips and clips. The jaws cut the tin. Snips help a man fix a tin lid." Picture: snips cutting a strip of tin.
+**Information, "Snips".** "Snips cut tin. A man grips the snips and clips. The snips cut the tin. Snips help a man fix a tin lid." Picture: snips cutting a strip of tin.
 
 ## Day 76 words (cover until the ask)
 
@@ -51,7 +51,7 @@ plug; this; skunk. For skunk, say "Spell it the way it sounds." Keep spellings h
 
 **Prose, "The Tent".** "Tavi has a tent and a sack. A gust hits the tent. It flaps and flaps. Tavi grabs a stick and jabs it in. The tent is snug. "This is a fix," says Tavi." Picture: a child, a flapping tent, a stick.
 
-**Poem, "Tools Nap".** "The pump goes pump, pump, pump. / The clamp goes snap, snap, snap. / The brush goes swish, swish, swish. / Then the tools nap in the shed." Picture: three tools on hooks.
+**Poem, "Tools Nap".** "The pump can pump, pump, pump. / The clamp can snap, snap, snap. / The brush can swish, swish, swish. / Then the tools nap in the shed." Picture: three tools on hooks.
 
 **Information, "A Crank".** "A crank is a tool. A crank has a stub and a grip. A man grips the crank and spins it. The crank can lift a tub up. A crank helps a man lift a big tub." Picture: a crank lifting a tub.
 
