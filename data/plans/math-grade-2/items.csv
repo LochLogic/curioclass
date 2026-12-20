@@ -1719,3 +1719,45 @@ s07-P130-a,7,7.4,130,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,What total
 s07-P130-b,7,7.4,130,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,What remains when you subtract 43 from 74?,31,74-43,31,,,,,,,m2-fluency-within-100
 s07-P131-a,7,7.4,131,practice,11,2.OA.B.2,mental-add,Warm-up,key,Start at 17. Add 3.,20,17+3,20,,,,,,,m2-fluency-within-20
 s07-P131-b,7,7.4,131,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Start at 20. Subtract 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P132-a,8,8.1,132,practice,20,2.NBT.B.5,add-within-100,Warm-up,key,33 + 26 = □,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P132-b,8,8.1,132,practice,21,2.NBT.B.5,add-within-100,My work,key,37 + 25 = □,62,37+25,62,,,,,,,m2-fluency-within-100
+s08-P132-c,8,8.1,132,practice,22,2.NBT.B.5,subtract-within-100,My work,key,82 − 46 = □,36,82-46,36,,,,,,,m2-fluency-within-100
+s08-P132-d,8,8.1,132,practice,23,2.NBT.B.5,add-within-100,My work,key,46 + 38 = □,84,46+38,84,,,,,,,m2-fluency-within-100
+s08-P132-e,8,8.1,132,practice,24,2.NBT.B.7,difference,My retry,key,832 − 516 = □,316,832-516,316,,,,,,,m2-subtract-within-1000
+s08-P132-f,8,8.1,132,practice,25,2.NBT.B.7,difference,My retry,key,753 − 286 = □,467,753-286,467,,,,,,,m2-subtract-within-1000
+s08-P133-a,8,8.1,133,practice,20,2.OA.B.2,mental-add,Warm-up,key,6 + 4 = □,10,6+4,10,,,,,,,m2-fluency-within-20
+s08-P133-b,8,8.1,133,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,20 − 7 = □,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P133-c,8,8.1,133,practice,22,2.NBT.B.5,subtract-within-100,My work,key,56 − 28 = □,28,56-28,28,,,,,,,m2-fluency-within-100
+s08-P133-d,8,8.1,133,practice,23,2.NBT.B.5,add-within-100,My work,key,45 + 36 = □,81,45+36,81,,,,,,,m2-fluency-within-100
+s08-P133-e,8,8.1,133,practice,24,2.NBT.B.5,subtract-within-100,My work,key,91 − 54 = □,37,91-54,37,,,,,,,m2-fluency-within-100
+s08-P133-f,8,8.1,133,practice,25,2.NBT.B.5,add-within-100,My work,key,27 + 48 = □,75,27+48,75,,,,,,,m2-fluency-within-100
+s08-P133-g,8,8.1,133,practice,26,2.NBT.B.7,addition,My retry,key,326 + 207 = □,533,326+207,533,,,,,,,m2-add-within-1000
+s08-P133-h,8,8.1,133,practice,27,2.NBT.B.7,difference,My retry,key,703 − 206 = □,497,703-206,497,,,,,,,m2-subtract-within-1000
+s08-P134-a,8,8.1,134,practice,20,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P134-b,8,8.1,134,practice,21,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P134-c,8,8.1,134,practice,22,2.NBT.B.5,subtract-within-100,My work,key,85 − 38 = □,47,85-38,47,,,,,,,m2-fluency-within-100
+s08-P134-d,8,8.1,134,practice,23,2.NBT.B.5,subtract-within-100,My work,key,52 − 16 = □,36,52-16,36,,,,,,,m2-fluency-within-100
+s08-P134-e,8,8.1,134,practice,24,2.NBT.B.5,add-within-100,My work,key,37 + 45 = □,82,37+45,82,,,,,,,m2-fluency-within-100
+s08-P134-f,8,8.1,134,practice,25,2.NBT.B.5,subtract-within-100,My work,key,64 − 37 = □,27,64-37,27,,,,,,,m2-fluency-within-100
+s08-P134-g,8,8.1,134,practice,26,2.NBT.B.5,add-within-100,My work,key,28 + 56 = □,84,28+56,84,,,,,,,m2-fluency-within-100
+s08-P135-a,8,8.1,135,practice,20,2.OA.B.2,mental-add,Warm-up,key,Add 4 to 6.,10,6+4,10,,,,,,,m2-fluency-within-20
+s08-P135-b,8,8.1,135,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,Take 7 from 20.,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P135-c,8,8.1,135,practice,22,2.OA.B.2,mental-add,My facts,key,3 + 4 = □,7,3+4,7,,,,,,,m2-fluency-within-20
+s08-P135-d,8,8.1,135,practice,23,2.OA.B.2,mental-subtract,My facts,key,16 − 6 = □,10,16-6,10,,,,,,,m2-fluency-within-20
+s08-P135-e,8,8.1,135,practice,24,2.OA.B.2,mental-add,My facts,key,8 + 8 = □,16,8+8,16,,,,,,,m2-fluency-within-20
+s08-P135-f,8,8.1,135,practice,25,2.OA.B.2,mental-subtract,My facts,key,13 − 6 = □,7,13-6,7,,,,,,,m2-fluency-within-20
+s08-P136-a,8,8.1,136,practice,20,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 74 minus 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P137-a,8,8.2,137,practice,20,2.OA.B.2,mental-add,Warm-up,key,What is 6 plus 4?,10,6+4,10,,,,,,,m2-fluency-within-20
+s08-P137-b,8,8.2,137,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,What is 20 minus 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P138-a,8,8.2,138,practice,20,2.NBT.B.5,add-within-100,Warm-up,key,Add 26 to 33.,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P138-b,8,8.2,138,practice,21,2.NBT.B.5,subtract-within-100,Warm-up,key,Subtract 43 from 74.,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P139-a,8,8.2,139,practice,20,2.OA.B.2,mental-subtract,Warm-up,key,Find 13 − 6.,7,13-6,7,,,,,,,m2-fluency-within-20
+s08-P139-b,8,8.2,139,practice,21,2.OA.B.2,mental-add,Warm-up,key,9 + 4 = □,13,9+4,13,,,,,,,m2-fluency-within-20
+s08-P140-a,8,8.2,140,practice,20,2.NBT.B.5,subtract-within-100,Warm-up,key,Take 43 from 74.,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P140-b,8,8.2,140,practice,21,2.NBT.B.5,add-within-100,Warm-up,key,What is 33 plus 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P141-a,8,8.3,141,practice,20,2.OA.B.2,mental-add,Warm-up,key,Find 9 + 4.,13,9+4,13,,,,,,,m2-fluency-within-20
+s08-P141-b,8,8.3,141,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,Find 20 − 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P141-c,8,8.3,141,practice,22,2.NBT.B.5,add-within-100,My work,key,24 + 43 = □,67,24+43,67,,,,,,,m2-fluency-within-100
+s08-P141-d,8,8.3,141,practice,23,2.NBT.B.5,subtract-within-100,My work,key,96 − 42 = □,54,96-42,54,,,,,,,m2-fluency-within-100
+s08-P141-e,8,8.3,141,practice,24,2.NBT.B.5,add-within-100,My work,key,42 + 39 = □,81,42+39,81,,,,,,,m2-fluency-within-100
+s08-P141-f,8,8.3,141,practice,25,2.NBT.B.5,subtract-within-100,My work,key,82 − 35 = □,47,82-35,47,,,,,,,m2-fluency-within-100
