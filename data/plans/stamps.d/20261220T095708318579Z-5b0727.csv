@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+frame:science-grade-4,docs/courses/science-grade-4/frame.md,dc815f89219842d9,2026-12-20,docs/reviews/science-grade-4/stamp-read-frame_science-grade-4-claude.md,Claude (reader),pass,delta,,prog:science:4=data/progressions/science.csv#4@6172d019940b3a68,,
