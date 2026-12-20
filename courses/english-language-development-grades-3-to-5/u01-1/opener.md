@@ -10,7 +10,7 @@ credit: Curio Class originals, CC BY 4.0.
 
 Ask “What is the main idea, and how do the parts hold it up?” To inform is to help a listener or reader learn. A topic names the subject. The main idea says what holds across the facts. A heading tells which facts belong together. Follow each detail back to that heading, then ask what the whole piece says.
 
-A map makes the relationship visible even when a child can say more than they can write. Trace a broad sentence into two detail boxes. Compare “For example” for an instance with “also” for an addition. Contrast jobs with “but.” Trace both jobs back to a closing idea. Carry this pattern from a relay to the work of packhorse librarians and then to road, water and mail.
+A map makes the relationship visible even when a child can say more than they can write. Trace a broad sentence into two detail boxes. Compare “For example” for an instance with “also” for an addition. On day 7 contrast “passed yesterday” with “pass every trip.” The general present signals a regular action. Use “another” to add one more relay job. Rehearse both forms on day 9. Contrast jobs with “but.” Trace both jobs back to a closing idea. Carry this pattern from a relay to the work of packhorse librarians and then to road, water and mail.
 
 ## Supplies for the section
 

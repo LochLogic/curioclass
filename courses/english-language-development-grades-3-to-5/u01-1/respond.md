@@ -11,7 +11,7 @@ teacher_note: Cut apart. Give only the matching source for the current task. Kee
 
 **One | Friday route**
 
-A mobile library visits villages in England. On one Friday it visits South Witham first. It stops at Corby Glen next. A stop list gives places and times. Readers can plan ahead. The same villages get visits about every four weeks.
+A mobile library visits villages in England. A driver takes books along village roads in a bus. Readers borrow books at stops. On one Friday the bus visits South Witham first. It stops at Corby Glen next. A stop list gives places and times. Readers can plan ahead. The same villages get visits about every four weeks.
 
 **One | Two ways**
 
@@ -35,6 +35,6 @@ On the boat, readers can borrow school books. At home, mail readers turn a label
 
 **Two | Another route**
 
-New Mexico has three bookmobiles. Each is a library on wheels. Each follows a monthly route. Readers can borrow books at stops. They can return finished books there.
+New Mexico has three bookmobiles. Drivers carry books in vehicles along roads. Each bookmobile follows a monthly route. Readers can borrow books at stops. They can return finished books there.
 
 Adapted from *Books on the Move* and *Books on Horseback*, Curio Class.
