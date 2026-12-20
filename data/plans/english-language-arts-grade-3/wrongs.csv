@@ -1121,9 +1121,9 @@ s04-X125,Both cards are about schools and taps.,,,F,"a shared point only, no cho
 s04-X125,My class likes card A best.,,,M,liking alone
 s04-X125,Card B because the water is tested and the tap is near.,,,O,no closing sentence
 s04-X125,"Card A, because the children are tired and thirsty.",,,A,a fact not on the cards
-s04-X126v2,Rain comes in seasons.,,,C,"a detail from text B only, given as the shared point"
+s04-X126v2,Rain comes in two wet seasons.,,,C,"a detail from text B only, given as the shared point"
 s04-X126v2,Both say the wells are broken.,,,A,a claim the texts do not state
-s04-X126v2,A is about supply and B is about ponds.,,,F,"differences only, no shared point"
+s04-X126v2,A is about supply and B is about rain.,,,F,"differences only, no shared point"
 s04-X127v2,Fixing a leaky pipe helps.,,,B,one example as the whole idea (any single example of the part)
 s04-X127v2,Turn off the tap and fix the pipe.,,,C,the examples listed with no joining idea
 s04-X128,"Access, because the note names a creek.",,,AQ,filed under the wrong category
@@ -1171,7 +1171,7 @@ s04-A7,The main idea is a damaged pipe.,,,B,a small detail as the main idea
 s04-A7,A pipe is damaged. A list is posted. Everyone can see it.,,,C,details listed with no link to the main idea
 s04-A8,Slowly is an adverb.,,,G,names the class with no job
 s04-A9,The workers checks the pump.,,,H,a verb that does not match a plural subject
-s04-A9,The workers check the pump. They reports the damage.,,,H,a pronoun that does not match the plural noun
+s04-A9,The workers check the pump. It reports the damage.,,,I,a pronoun that does not match the plural noun
 s04-A10,Why prefer prevention? The basket stops all litter from entering.,,,AU,contradicts the passage
 s04-A10,Why a sign? Visitors like clean streams.,,,A,an unstated reason as evidence
 s04-A11,The author thinks litter baskets should come first.,,,J,the reader's judgment given to the author
@@ -1364,7 +1364,7 @@ s04-P127-10,B,,,B,one small detail as the main idea
 s04-P127-10,A,,,C,"a list of parts, no joining idea"
 s04-P127-12,Both texts use water.,,,B,"a shared word, not an idea"
 s04-P127-12,The town text has steps.,,,F,"a difference, no shared point"
-s04-P127-11,Rivers dried up. Sand dams.,,,C,details listed with no joining so
+s04-P127-11,Boreholes broke down. Sand dams.,,,C,details listed with no joining so
 s04-P127-4,It They,,,x,pronouns swapped for the noun number
 s04-X126bv2,Both say rivers hold less water.,,,F,a shared point given as the detail only B has
 s04-X126bv2,B says it never rains in Kitui County.,,,A,a claim the text does not state
