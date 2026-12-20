@@ -1232,13 +1232,13 @@ s04-P73-minus,4,4.3,73,practice,2,2.NBT.B.5,subtract-within-100,Sum if needed,ke
 s05-W74a,5,5.1,74,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
 s05-W74b,5,5.1,74,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
 s05-P74-hook,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Hook,teacher,How could these become one piece worth just as much?,Trade the squares for a strip and ten strips for a grid worth 100.,9*10+10,100,spoken,,Listen for both equal exchanges.,Trade the squares for a strip and ten strips for a grid worth 100.|19,,,m2-hundreds-unit
-s05-P74-tray,5,5.1,74,practice,1,1.NBT.B.2a,unitize,Retrieval,key,Circle a new ten among the loose squares.,"Group 10 loose squares, leaving 8 loose.",18-10,8,,,,,,,m1-ten-as-unit
+s05-P74-tray,5,5.1,74,practice,1,1.NBT.B.2a,unitize,Retrieval,key,Circle a new ten among the loose squares.,"Group 10 loose squares, leaving 6 loose.",16-10,6,,,,,,,m1-ten-as-unit
 s05-P74-twod,5,5.1,74,practice,2,1.NBT.B.2,digit-values,Retrieval,key,What values go under the digits?,"60, 3",6*10|3,60|3,,,,,,,m1-two-digit-place-value
-s05-P74-torn,5,5.1,74,practice,3,1.NBT.A.1,count,Retrieval,key,Which labels fit the torn spots?,"80, 81",79+1|79+2,80|81,,,,,,,m1-count-to-120
-s05-P74-sign,5,5.1,74,practice,4,1.NBT.B.3,compare-signs,Retrieval,key,Which sign goes between the two amounts?,76 > 69.,76>69,True,,,,,,,m1-compare-two-digit
+s05-P74-torn,5,5.1,74,practice,3,1.NBT.A.1,count,Retrieval,key,Which labels fit the torn spots?,"110, 111",109+1|109+2,110|111,,,,,,,m1-count-to-120
+s05-P74-sign,5,5.1,74,practice,4,1.NBT.B.3,compare-signs,Retrieval,key,Which sign goes between the two amounts?,72 > 68.,72>68,True,,,,,,,m1-compare-two-digit
 s05-P74-more,5,5.1,74,practice,5,1.NBT.C.5,ten-more,Retrieval,key,Which label shows ten more?,56,46+10,56,,,,,,,m1-ten-more-less
 s05-P74-less,5,5.1,74,practice,6,1.NBT.C.5,ten-less,Retrieval,key,Which label shows ten less?,36,46-10,36,,,,,,,m1-ten-more-less
-s05-P74-span,5,5.1,74,practice,7,2.MD.B.6,points-from-zero,Retrieval,key,Shade the length from zero to the flag.,41 unit spaces.,41-0,41,,,,,,,m2-number-line
+s05-P74-span,5,5.1,74,practice,7,2.MD.B.6,points-from-zero,Retrieval,key,Shade the length from zero to the flag.,7 unit spaces.,7-0,7,,,,,,,m2-number-line
 s05-P74-label,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Bundle,key,What label fits the covered grid?,100,10*10,100,,,,,,,m2-hundreds-unit
 s05-P74-match,5,5.1,74,practice,2,2.NBT.A.1a,ten-tens,Bundle,key,Which views show the same amount?,All three show 100.,10*10,100,,,,,,,m2-hundreds-unit
 s05-P74-same,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Practice,teacher,What stayed equal?,The amount stayed at 100 because each strip covers ten squares.,10*10,100,spoken,,Listen for a row matched to each strip.,The amount stayed at 100 because each strip covers ten squares.|Only ten ones remain.,,,m2-hundreds-unit
