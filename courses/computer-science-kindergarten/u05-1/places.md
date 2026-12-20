@@ -4,7 +4,7 @@ course: computer-science-kindergarten
 unit: 5.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 31 only. Point to home, classroom and checkout separately. Keep all views available.
+teacher_note: Day 31 first use. Keep each child's sheet for open turns and the private return on day 32. Point to home, classroom and checkout separately. Keep all views available.
 ---
 # Three places
 

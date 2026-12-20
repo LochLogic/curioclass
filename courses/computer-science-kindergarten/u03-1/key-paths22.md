@@ -10,7 +10,7 @@ audience: teacher
 
 Keep private. Skip bracketed picture labels aloud. Read each prompt separately. Accept speech, signing, gesture or a directed response. Leave unseen parts blank. Use shown, shown with help or not yet seen. Count one error once. Give feedback only after all linked responses.
 
-After interviews and repair, supply missed panels. Indicate the three sketch boxes. For the snapshots point left then right and indicate the second grid for the ring. For Double pivot say “These pictures show the plan from the start.” For Hall signals say “Walk, sit, hang a coat, clap, jump, wave.” Point across the full bank. Reveal one row at a time. Say “In the hall.” “At seating time.” “By the hook.” Keep all choices visible for each scene.
+After interviews and repair, supply missed panels. Indicate the three sketch boxes. For the snapshots point left then right and indicate the second grid for the ring. For Double pivot say “These pictures show the plan from the start.” For Hall signals say “Walk, sit, hang a coat, clap, jump, wave.” Point across the full bank. Reveal one row at a time. Say “In the hall.” “In the classroom.” “By the hook.” Keep all choices visible for each scene.
 
 **P22-Xa** “Make a three-card path.” Forward, turn left, forward.
 

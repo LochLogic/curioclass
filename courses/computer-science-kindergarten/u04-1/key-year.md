@@ -9,18 +9,18 @@ credit: ours
 
 # Year-end teacher key
 
-Keep covered. Use one record per component. Mark shown, shown with help or not yet seen. Leave unseen work blank. In Heard enter day and part. Confirm the meanings of more, turn and private in the child's language. Accept signs, gaze or directed marks. Record one cause once. Give no feedback until the last private turn.
+Keep covered. Use one record per component. Mark shown, shown with help or not yet seen. Leave unseen work blank. In Heard enter day and part. Confirm the meanings of more, turn and private in the child's language. Accept signs, gaze or directed marks. Record one cause once. Charge a unit 1 or unit 3 letter only after a private replay confirms the cause; a wrong mark alone leaves it open. Give no feedback until the last private turn.
 
 ## Day 27
 
 | Picture | Evidence | Repair |
 |---|---|---|
 | Cart | A question counting visible features, such as “How many covers have stars?” No answer needed. | A for “Which is best?” |
-| Tray | Gather six singly. Check trays before allowing leftovers onto mats. Three brushes, two sponges, one roller. Check matching separately. | C for an omission, B for a mismatch. |
+| Tray | Gather all six. An empty tray shows all six were taken, not that each was taken singly: leave single pickups open unless watched. Check trays before leftovers go onto mats. Three brushes, two sponges, one roller. Check matching separately. | C for an omission, B for a mismatch. |
 | Most | Brushes, or the unique largest group actually made. For a tie at the top use only Another tray for comparison. One brush, two sponges, three rollers. Rollers. | D for choosing a smaller group. |
 | Vote | Train. Independently credit comparing four train votes with two garden votes, including matching to show two extra. | D for reversing counts. E for “I like trains.” |
 | Shadow | Middle facing down, bottom facing down, bottom facing left. Judge dots only. Circle bottom. Follow prior marks where possible. | Unit 3 C for finish alone, D for sliding on a turn, I for stepping up regardless of nose. |
-| Gate | First card. Right turn faces down. Both steps keep that facing. Left turn instead gives three up noses. | Unit 3 E for blaming a later step. |
+| Gate | First card. Right turn faces down. Both steps keep that facing. Left turn instead gives three up noses. | Unit 3 E only if a private replay confirms the child blamed a later step. |
 | Shelf | Left turn at center to face down, forward, forward to bottom center. Right turn and two steps end at top center. | Unit 3 A for reversed bend, B for early pivot on a later task. |
 | Cups | Second picture, cup into tub. | Unit 3 K only if the child recognizes the instruction but chooses a conflicting action. |
 | Parcel | Right, private. | Unit 1 F for posting a home address. |
