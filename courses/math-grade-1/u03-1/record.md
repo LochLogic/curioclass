@@ -68,8 +68,8 @@ Mark shown, shown with help or not yet seen. A letter only when the marks or wor
 | S64a and S64b adjust a fact | 64 | | | | |
 | S64c count up | 64 | | | | |
 | N65 six positions | 65 | | | | |
-| M3 oral | 66 or 67 | | | | |
-| M3 paper | 66 or 67 | | | | |
+| M3 oral | 66, 67 or 68 | | | | |
+| M3 paper | 66, 67 or 68 | | | | |
 | S67 three groups | 67 | | | | |
 | S67-story | 67 or 68 | | | | |
 | P67 and P67-removal | 67 | | | | |

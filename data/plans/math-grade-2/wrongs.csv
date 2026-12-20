@@ -1168,3 +1168,105 @@ sC-92Pe,40,98-59+1,40,M,Counts the start.
 sC-92Pf,3,3,3,B,Reads the face value.
 sC-92Pg,718,717+1,718,H,Changes the ones.
 sC-92X,696,606+90,696,G,Cycles tens without opening a hundred.
+s06-P93-a,19,19,19,x,Check the last step to twenty.
+s06-P93-b,14,14,14,x,Check that seven were removed.
+s06-P93-tri,Open figure.,,,x,Trace the missing boundary.
+s06-P93-four,Second divided rectangle.,,,x,Compare widths as well as the count.
+s06-P93-half,Both parts.,,,x,Distinguish one half from the whole.
+s06-P93-clock,4:00.,,,F,Check for a short hand treated as fixed.
+s06-P93-save,Trades now.,,,x,Distinguish a later trade from one now.
+s06-P93-one,110,110,110,x,Keep the ten when crossing to the next ten.
+s06-P93-five,26,26,26,N,Check the size of the step.
+s06-P93-ten,51,51,51,N,Check the size of the step.
+s06-P93-hundred,201,201,201,N,Check the size of the step.
+s06-P93-kite,Five after tilting.,,,A,Check whether the turn alone changed the count.
+s06-P93-groups,The two five-sided shapes need different names.,,,x,Check the inward corner.
+s06-P94-a,58,58,58,x,Check the ones total.
+s06-P94-b,32,32,32,x,Check the ones removed.
+s06-P94-turn,A different count after turning.,,,A,Check the same figure in both positions.
+s06-P94-dots,Three dots.,,,x,Check both ends of the closing stroke.
+s06-P94-match,Four angles on the dented figure.,,,x,Check the inward corner.
+s06-P94-tri,No triangle after turning.,,,A,Check orientation.
+s06-P94-four,Uneven set.,,,x,Check against the folded strip.
+s06-P94-time,2:00.,,,x,Trace the long hand.
+s06-P94-save,Counters traded now.,,,x,Look for the later choice.
+s06-P94-step,36,36,36,N,Check the step size.
+s06-P95-a,19,19,19,x,Check the last step to twenty.
+s06-P95-b,14,14,14,x,Check that seven were removed.
+s06-P95-turn,Two after rotation.,,,A,Recount after turning.
+s06-P95-tri,Second outline.,,,x,Check the straight sides.
+s06-P95-four,Second circle.,,,x,Check equal amounts.
+s06-P95-half,Whole.,,,x,Check one equal share.
+s06-P95-time,9:00.,,,x,Follow the long hand.
+s06-P95-save,Trades now.,,,x,Check which counters remain.
+s06-P95-one,100,100,100,x,Check the jump size.
+s06-P95-five,51,51,51,N,Check the jump size.
+s06-P95-ten,71,71,71,N,Check the jump size.
+s06-P95-hundred,401,401,401,N,Check the jump size.
+s06-P95-row,Gapped middle row.,,,x,Align neighbors.
+s06-P95-est,14 meters with no unit adjustment.,,,M,Compare reference sizes.
+s06-P95-long,15 cm.,,,L,Check for starting at one.
+s06-P95-mid,6 cm.,,,L,Check the zero tick.
+s06-P95-short,3 inches.,,,L,Check the zero tick.
+s06-P95-draw,Five spaces starting at one.,,,L,Check spaces and measure back.
+s06-P96-a,58,58,58,x,Check the ones total.
+s06-P96-b,32,32,32,x,Check the ones removed.
+s06-P96-faces,Three visible faces only.,,,x,"Check the back, bottom and far side."
+s06-P96-retry,10 cm.,,,L,Check for starting at one.
+s06-P96-unit,Meters.,,,M,Check actual unit sizes.
+s06-P96-view,A single flat face.,,,x,Accept imperfect perspective with recognizable depth.
+s06-P97-a,19,19,19,x,Check the last step to twenty.
+s06-P97-b,14,14,14,x,Check that seven were removed.
+s06-P97-box,Both boxes fit because both are boxes.,,,B,Check every face.
+s06-P97-mark,One of three unequal bands.,,,C,Check equal widths across the same height.
+s06-P97-label,A fourth for any folded piece.,,,x,Refer to the number of equal parts in that whole.
+s06-P97-curve,It cannot be half because the join bends.,,,x,Use the half turn to show equal amounts.
+s06-P98-a,58,58,58,x,Check the ones total.
+s06-P98-b,32,32,32,x,Check the ones removed.
+s06-P98-retry,Three uneven bands.,,,C,Check matching widths.
+s06-P98-land,Outside the outline.,,,x,Check the pivot on the diagonal.
+s06-P98-fold,Unequal bands called thirds.,,,C,Use the loose pieces to verify the area.
+s06-P98-name,Calls one of four shares a half.,,,x,Count all equal shares before choosing the word.
+s06-P99-a,19,19,19,x,Check the last step to twenty.
+s06-P99-b,14,14,14,x,Check that seven were removed.
+s06-P99-join,A join that leaves an overhang.,,,x,Check both outside edges.
+s06-P99-third,Three unequal bands.,,,C,Compare widths on the same paper.
+s06-P99-seam,No fit because the half looks different.,,,D,Stack the two short parts without overlap.
+s06-P99-fit,Rejects the match by shape alone.,,,D,Check the whole boundary.
+s06-P99-back,Rejects the long half because it is narrow.,,,D,Check for lost paper.
+s06-P99-why,They look different so they cannot match.,,,D,Listen for coverage or equivalent reasoning.
+s06-P100-a,58,58,58,x,Check the ones total.
+s06-P100-b,32,32,32,x,Check the ones removed.
+s06-P100-third,Uneven strips.,,,C,Check equality before naming thirds.
+s06-P100-fit,Rejects by shape alone.,,,D,Use both pieces.
+s06-P100-count,One piece for the whole disk.,,,K,Check whether the child names just one share.
+s06-P101-a,19,19,19,x,Check the last step to twenty.
+s06-P101-b,14,14,14,x,Check that seven were removed.
+s06-P101-hand,Always on ten.,,,F,Follow the short hand as minutes increase.
+s06-P101-turn,3,3,3,E,Count three groups of five.
+s06-P101-half,6,6,6,E,Count six groups of five.
+s06-P101-ring,One through twelve.,,,N,Count a group of five per space.
+s06-P101-sum,35,35,35,O,Check the ten made from ones.
+s06-P101-diff,40,40,40,x,Remove the ten as well as the five.
+s06-P102-a,58,58,58,x,Check the ones total.
+s06-P102-b,32,32,32,x,Check the ones removed.
+s06-P102-tip,Exactly on three.,,,F,Compare the two movements.
+s06-P102-count,4,4,4,E,Count five per space.
+s06-P102-space,Moves into the next hour at halfway.,,,x,Check the last hour passed.
+s06-P102-steps,"21, 22, 23.",,,N,Count by fives from twenty.
+s06-P102-eight,8,8,8,E,Check eight groups of five.
+s06-P102-fix,Stays at four.,,,F,Use the final space left before the top.
+s06-P102-sum,45,45,45,x,Check both parts of fifteen.
+s06-P102-diff,50,50,50,x,Check the ten removed.
+s06-P102-why,It stays on the hour until the next one.,,,F,Listen for movement through the hour.
+s06-P103-a,19,19,19,x,Check the last step to twenty.
+s06-P103-b,14,14,14,x,Check that seven were removed.
+s06-P103-am,After noon.,,,G,Use the morning clue.
+s06-P103-pm,Before noon.,,,G,Use the afternoon clue.
+s06-P103-clue,Morning.,,,G,Link the clue to the period.
+s06-P103-match,Reads 7:05 on the middle face.,,,E,Check the number of five-minute groups.
+s06-P103-sum,26,26,26,N,Add a full five.
+s06-P103-diff,39,39,39,N,Remove a full five.
+s06-P103-retry,First face says three minutes.,,,E,On the first card mark the groups. On the second mark the short tip.
+s06-P103-step,31,31,31,N,Place another five beside the first six groups.
+s06-P103-retry,Short hand stays on nine.,,,F,"On the second face, check how far the short hand has moved toward ten."
