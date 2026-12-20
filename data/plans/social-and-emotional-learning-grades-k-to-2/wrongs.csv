@@ -210,3 +210,68 @@ s04-P34-1,Goes straight to the balloon motion.,,,x,"Accept an easy pause or sign
 s04-P35-1,Takes books away to borrow.,,,x,A return gesture is enough here. Save the thanks for rehearsal.
 s04-P36-1,Thanks with no sign of the job.,,,D,Accept thanks paired with a handoff gesture.
 s04-P32-2,Points only to the parade flags.,,,A,Any visible face or body detail that supports a reading counts. Cover scenery for a retry.
+s05-X39,Calling across the room.,,,F,Accept a different mark clarified by a soft voice reaching the neighbor.
+s05-X40,Races ahead.,,,E,A pause or shorter steps to keep the line together also work.
+s05-X41,Calls across the office.,,,F,Accept a soft question audible nearby.
+s05-X42,Refuses but stays.,,,H,Credit any clear refusal followed by a walk to the teacher. Record the two moves separately.
+s05-X42,Walks to help silently.,,,M,Credit any clear refusal followed by a walk to the teacher. Record the two moves separately.
+s05-X43,I keep it.,,,C,"Either order, sharing or drawing together works if both use the chalk."
+s05-X44,Refuses but stays behind the shed.,,,H,Accept a signed refusal and a traced walk to help. Check each move.
+s05-X44,Walks away to help silently.,,,M,Accept a signed refusal and a traced walk to help. Check each move.
+s05-X45,Asks first.,,,G,A breath gesture works. Check the opening order only.
+s05-X45,Breathes and offers turns without a want.,,,L,A breath gesture works. Check the opening order only.
+s05-X46,Only players with two buttons.,,,A,Accept any open way to share one scoop.
+s05-X47,Both pairs jump.,,,K,Accept linked beat marks or a coordinated gesture.
+s05-X48,Only bigger pockets.,,,A,Item 1a. Any open turn system works. Teaching only.
+s05-X48b,The train looks nicer.,,,J,Item 1b. Credit recognition of the barrier independently of the proposed fix. Teaching only.
+s05-P48-X2,Stands beside the player and stops.,,,B,Item 2. Check position and adult help separately. Teaching only.
+s05-P48-X2,Tells from far away.,,,I,Item 2. Check position and adult help separately. Teaching only.
+s05-E3,Demands it immediately.,,,G,Observe each step once on day 48 or 49. Accept mime and any workable fair end. Keep separate from item 7.
+s05-E3,Breathes and offers turns without a want.,,,L,Observe each step once on day 48 or 49. Accept mime and any workable fair end. Keep separate from item 7.
+s05-E3,Breathes and asks but keeps it.,,,C,Observe each step once on day 48 or 49. Accept mime and any workable fair end. Keep separate from item 7.
+s05-E4,One player lays all four.,,,D,Either starts. Check four alternating placements from the start dot. Verify unclear ownership privately and judge each contribution separately.
+s05-E5a,Runs ahead.,,,E,Accept checking back or waiting for the others.
+s05-E5b,Looks away and loses the guide.,,,N,Accept tracking the guide by sound or touch.
+s05-E6a,Calls across the room.,,,F,"Credit a seat request with nearby quiet volume, including seat, question and short sound signs."
+s05-E6b,Points to the far wall as a reason to call across the room.,,,F,Accept storyteller or another detail indicating quiet listening. Check independently of volume.
+s05-E7,Asks before breathing.,,,G,Read from the start dot. Mark each step separately. Accept mime or signs and any fair arrangement.
+s05-E7,Offers turns after breathing without a want.,,,L,Read from the start dot. Mark each step separately. Accept mime or signs and any fair arrangement.
+s05-E7,Stops for breath and asks but keeps it.,,,C,Read from the start dot. Mark each step separately. Accept mime or signs and any fair arrangement.
+s05-E8a,Walks to help in silence.,,,M,Any clear refusal including a sign works. Judge speech here only.
+s05-E8b,Refuses but stays at the gate.,,,H,Accept any route inside to the helper regardless of speech.
+s05-E9,Reports from afar.,,,I,Check position and report of exclusion separately. Accept signs directed to the adult.
+s05-E9,Stands beside the player without telling.,,,B,Check position and report of exclusion separately. Accept signs directed to the adult.
+s05-E10a,Only blue stars.,,,A,Accept any open turns without token limits.
+s05-E10b,Stars look pretty.,,,J,A blocked player without a token suffices regardless of the replacement.
+s05-E11a,They move exactly alike.,,,O,Accept another accurate action contrast across the pictures.
+s05-E11b,Both pairs clap.,,,K,"Accept any shared coordination shown, regardless of the difference answer."
+s05-X50a,Only long scarves.,,,A,Unscored private retry. Accept any open rule.
+s05-X50b,The blanket looks nice.,,,J,Unscored private retry. Accept pointing to the player without the required scarf.
+s05-X50c,Stands beside the player only.,,,B,Unscored private retry. Accept signals for both steps.
+s05-X50c,Tells from far away.,,,I,Unscored private retry. Accept signals for both steps.
+s05-X50d,Keeps it after asking.,,,C,Unscored private retry. Check the routed step in the complete response.
+s05-X50d,Asks before breathing.,,,G,Unscored private retry. Check the routed step in the complete response.
+s05-X50d,Offers turns without stating a want.,,,L,Unscored private retry. Check the routed step in the complete response.
+s05-X50e,Refuses and stays.,,,H,Unscored private retry. Accept signs and a figure walk.
+s05-X50e,Walks silently.,,,M,Unscored private retry. Accept signs and a figure walk.
+s05-X50f,One player stacks them all.,,,D,Unscored private retry. Either starts. Check ownership from the bottom up.
+s05-X50g,Races away.,,,E,Unscored private retry. Accept a look back or waiting.
+s05-X50h,Looks away and loses the guide.,,,N,Unscored private retry. Accept tracking the guide by sound.
+s05-X50i,Calls over the storyteller.,,,F,Unscored private retry. Use quiet nearby volume.
+s05-X50j,Both pairs jump.,,,K,Unscored private retry. Accept coordination on a beat.
+s05-X50k,They move exactly alike.,,,O,Unscored private retry. Accept another accurate action contrast.
+s05-P39-1,Starts speaking over Mina.,,,x,Accept any sign of listening until Mina finishes. No eye contact needed.
+s05-P39-2,Grabs immediately.,,,x,Accept still hands then a hand opening and closing.
+s05-P40-1,Interrupts before the pass.,,,x,Listening by sound works. Accept stillness until the spoon changes hands.
+s05-P41-1,Speeds ahead.,,,E,"Accept short steps, a pause or checking back."
+s05-P42-1,Names only the paper.,,,x,"Accept any plausible feeling by face, sign or word."
+s05-P42-2,Points away from the puppet.,,,x,"Accept a visible feature supporting the reading, including the frown."
+s05-P43-1,Pulls at the flap immediately.,,,x,Accept a pause and an opening and closing hand.
+s05-P44-1,Folds again at once.,,,x,Accept a visible stop or a gentle breath before retrying.
+s05-P45-1,Ren keeps riding.,,,C,Accept pointing to Kit or handing Kit the swing.
+s05-P46-1,Names only the bubbles.,,,x,"Accept any plausible feeling shown by expression, sign or word."
+s05-P47-1,Chooses a different hat color.,,,A,Credit entry for the bareheaded puppet without adding any hat.
+s05-P41-2,Turns to the crowd and loses the guide.,,,N,Accept following the sound of the guide or a tactile cue.
+s05-P45-2,Says no but stays on the bench.,,,H,Accept a spoken or signed refusal and any figure walk to help. Check the moves separately.
+s05-P48-1,Lets the puppet join under Green shirts only.,,,x,Accept moving the puppet only under the open rule. Show the two rules separately.
+s05-P45-2,Walks away without refusing.,,,M,Check for a spoken or signed refusal before the walk.
