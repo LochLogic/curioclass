@@ -45,7 +45,7 @@ error cards,17,17,unit folder,student,courses/science-grade-6/u01-4/cards.md,no
 question board,1,1 3 4 5 12 13 15 16 17,class supplies,room,Keep open questions for unit 2,no
 model notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17,student folder,student,Preserve earlier models beside dated changes,no
 box kits,1,1 2 3 5 6 13,class supplies,group,"Six taped boxes with car, figure, mounted film, plastic mirror, clear sample and battery flashlight. Extra lamp on day 13 or use records",no
-safety glasses,1,1 2 3 5 6 8 9 13 40 70,student folder,student,Individual cloths and return bin,no
+safety glasses,1,1 2 3 5 6 8 9 13 40 70 98 99 102 111,student folder,student,Individual cloths and return bin,no
 light meter,5,5 6 9 57,class supplies,room,"One shared meter, verify step or use paired records",no
 screen kits,8,8 9,class supplies,group,"Flashlight, two paper screens, film, clear plastic, plastic mirror and opaque card. One station on day 9",no
 tray kit,14,14,class supplies,room,"Teacher only. Flat plastic box, 30 mL water, white card, slit card, flashlight, splash goggles, tape, wipes and towels",no
@@ -275,3 +275,94 @@ Repair sheet,91,91,course check folder,student,Side 1 and numbered work stay wit
 Rock check,91,91 93,course check folder,student,Side 2 returned for guided work and revision on day 93.,no
 Readiness notes,91,91 92 93,course check folder,room,"Separate private columns for layers, stability and patterns.",no
 unit 3 family note,52,52,unit folder,student,courses/science-grade-6/u03-1/family.md,no
+Mount Tarn,92,92,Unit 4 folder,student,courses/science-grade-6/u04-1/case-92.md,no
+Vell Range,94,94,Unit 4 folder,student,courses/science-grade-6/u04-1/case-94.md,no
+Orra zones,95,95,Unit 4 folder,student,courses/science-grade-6/u04-1/case-95.md,no
+Three sites,96,96,Unit 4 folder,student,courses/science-grade-6/u04-1/case-96.md,no
+Ost Island,97,97,Unit 4 folder,student,courses/science-grade-6/u04-2/case-97.md,no
+Microscope field,98,98,Unit 4 folder,student,courses/science-grade-6/u04-2/case-98.md,no
+Pulled block,99,99,Unit 4 folder,student,courses/science-grade-6/u04-2/case-99.md,no
+Two stations,100,100,Unit 4 folder,student,courses/science-grade-6/u04-2/case-100.md,no
+Boundary sites,101,101,Unit 4 folder,student,courses/science-grade-6/u04-2/case-101.md,no
+Sand trials,102,102,Unit 4 folder,student,courses/science-grade-6/u04-3/case-102.md,no
+Ten years,103,103,Unit 4 folder,student,courses/science-grade-6/u04-3/case-103.md,no
+Peak S,104,104,Unit 4 folder,student,courses/science-grade-6/u04-3/case-104.md,no
+Kell Island,105,105,Unit 4 folder,student,courses/science-grade-6/u04-3/case-105.md,no
+Teal Sea,106,106,Unit 4 folder,student,courses/science-grade-6/u04-3/case-106.md,no
+One ocean plate,107,107,Unit 4 folder,student,courses/science-grade-6/u04-3/case-107.md,no
+Brann Range,108,108,Unit 4 folder,student,courses/science-grade-6/u04-4/case-108.md,no
+Ardo and Bel,109,109,Unit 4 folder,student,courses/science-grade-6/u04-4/case-109.md,no
+Layer history,110,110,Unit 4 folder,student,courses/science-grade-6/u04-4/case-110.md,no
+Town strip,111,111,Unit 4 folder,student,courses/science-grade-6/u04-4/case-111.md,no
+Inland belt,112,112,Unit 4 folder,student,courses/science-grade-6/u04-4/case-112.md,no
+Fern Valley,113,113,Unit 4 folder,student,courses/science-grade-6/u04-5/case-113.md,no
+Sable Cut,114,114,Unit 4 folder,student,courses/science-grade-6/u04-5/case-114.md,no
+Cedar Basin,112,112 113 114,Unit 4 folder,student,courses/science-grade-6/u04-4/cedar.md,no
+Juniper Basin,114,114 115,Unit 4 folder,student,courses/science-grade-6/u04-5/juniper.md,no
+History grid,112,112 114,Unit 4 folder,student,courses/science-grade-6/u04-4/work-t.md,no
+Saved History grid,112,112 114,Private product folder,student,Written feedback before revision on day 114. Score once after revision.,yes 114
+Surface account,112,112 113 114,Unit 4 folder,student,courses/science-grade-6/u04-4/work-g.md,no
+Saved Surface account,112,112 113 114,Private product folder,student,Written feedback before revision on day 114. Score once after revision.,yes 114
+Material paths,114,114 115,Unit 4 folder,student,courses/science-grade-6/u04-5/work-r.md,no
+Saved Material paths,114,114 115,Private product folder,student,Written feedback before revision on day 115. Score once after revision.,yes 115
+Earlier shelves,114,114 115,Unit 4 folder,student,courses/science-grade-6/u04-5/work-p.md,no
+Saved Earlier shelves,114,114 115,Private product folder,student,Written feedback before revision on day 115. Score once after revision.,yes 115
+Evidence cue,114,114 115,Unit 4 folder,student,courses/science-grade-6/u04-5/feedback.md,no
+Next evidence step,115,115,Unit 4 folder,student,courses/science-grade-6/u04-5/response.md,no
+Wave grids,115,115,Unit 4 folder,student,courses/science-grade-6/u04-5/signals.md,no
+Everest readings,92,92 94 96 108 114,Unit 4 folder,pair,courses/science-grade-6/u04-1/everest.md,no
+Reading strips,92,92,Unit 4 folder,pair,courses/science-grade-6/u04-1/strips.md,no
+Direction graph,92,92,Unit 4 folder,student,courses/science-grade-6/u04-1/graph.md,no
+Readiness revision,93,93,Unit 4 folder,student,courses/science-grade-6/u04-1/readiness.md,no
+Repair rounds,93,93,Unit 4 folder,pair,courses/science-grade-6/u04-1/rounds.md,no
+Fresh records,93,93,Unit 4 folder,student,courses/science-grade-6/u04-1/fresh.md,no
+River to sea,94,94,Unit 4 folder,student,courses/science-grade-6/u04-1/water.md,no
+Mountain cards,94,94 95 96 101,Unit 4 folder,pair,courses/science-grade-6/u04-1/mountains.md,no
+Mountain comparisons,94,94,Unit 4 folder,student,courses/science-grade-6/u04-1/survey.md,no
+Earthquake overlay,95,95 96 100,Unit 4 folder,pair,courses/science-grade-6/u04-1/catalog.md,no
+Mountain overlay,95,95 96 100,Unit 4 folder,pair,courses/science-grade-6/u04-1/belt.md,no
+Backup overlays,95,95,Unit 4 folder,pair,courses/science-grade-6/u04-1/backup.md,no
+Observation card,95,95,Unit 4 folder,student,courses/science-grade-6/u04-1/observations.md,no
+Sideways rates,96,96 97,Unit 4 folder,student,courses/science-grade-6/u04-1/rates.md,no
+Mine and vent,97,97,Unit 4 folder,pair,courses/science-grade-6/u04-2/depth.md,no
+Interior clues,97,97 98 100 101,Unit 4 folder,student,courses/science-grade-6/u04-2/clues.md,no
+Grain fields,98,98 105,Unit 4 folder,group,courses/science-grade-6/u04-2/views.md,no
+Rock log,98,98 99,Unit 4 folder,student,courses/science-grade-6/u04-2/log.md,no
+Press sequence,99,99 100,Unit 4 folder,group,courses/science-grade-6/u04-2/press.md,no
+Layer positions,99,99 100,Unit 4 folder,student,courses/science-grade-6/u04-2/positions.md,no
+Direction cards,101,101,Unit 4 folder,student,courses/science-grade-6/u04-2/markers.md,no
+Boundary matches,101,101,Unit 4 folder,student,courses/science-grade-6/u04-2/matches.md,no
+Foam profiles,102,102,Unit 4 folder,group,courses/science-grade-6/u04-3/profiles.md,no
+Motion table,102,102 103,Unit 4 folder,student,courses/science-grade-6/u04-3/motions.md,no
+Rise spans,103,103,Unit 4 folder,student,courses/science-grade-6/u04-3/spans.md,no
+Height tests,104,104,Unit 4 folder,student,courses/science-grade-6/u04-3/test.md,no
+Flow observations,105,105,Unit 4 folder,pair,courses/science-grade-6/u04-3/flow.md,no
+Volcanic evidence,105,105,Unit 4 folder,student,courses/science-grade-6/u04-3/sort.md,no
+Ocean records,106,106 107,Unit 4 folder,pair,courses/science-grade-6/u04-3/ocean.md,no
+Map sequence,106,106 107,Unit 4 folder,pair,courses/science-grade-6/u04-3/sequence.md,no
+Ocean evidence table,106,106 107,Unit 4 folder,student,courses/science-grade-6/u04-3/comparison.md,no
+Mountain links,108,108,Unit 4 folder,student,courses/science-grade-6/u04-4/links.md,no
+Shelf cutouts,109,109 110 112 114,Unit 4 folder,pair,courses/science-grade-6/u04-4/shelves.md,no
+Fit test,109,109,Unit 4 folder,student,courses/science-grade-6/u04-4/fit.md,no
+Tilted beds,110,110,Unit 4 folder,pair,courses/science-grade-6/u04-4/stack.md,no
+Order strip,110,110 112,Unit 4 folder,student,courses/science-grade-6/u04-4/order.md,no
+Event cards,111,111,Unit 4 folder,group,courses/science-grade-6/u04-4/events.md,no
+Personal scale,111,111 112 114,Unit 4 folder,student,courses/science-grade-6/u04-4/scale.md,no
+Inland evidence,112,112,Unit 4 folder,student,courses/science-grade-6/u04-4/inland.md,no
+Observation strips,113,113,Unit 4 folder,pair,courses/science-grade-6/u04-5/agents.md,no
+Size and time,113,113,Unit 4 folder,student,courses/science-grade-6/u04-5/size.md,no
+Summit evidence,114,114,Unit 4 folder,group,courses/science-grade-6/u04-5/summit.md,no
+Removal contrasts,114,114,Unit 4 folder,pair,courses/science-grade-6/u04-5/contrast.md,no
+Return cards,115,116,Unit 4 folder,group,courses/science-grade-6/u04-5/repairs.md,no
+Moving mountains / Montañas en movimiento,92,92,Unit 4 folder,student,courses/science-grade-6/u04-1/family.md,no
+Question board,92,92 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114,Wall,room,Date the Everest list and regroup the questions.,no
+Mountain model folder,92,92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115,Unit 4 folder,student,"E92 filed after return on 94. Keep rate sheets, sketches, dated changes and the linked model.",no
+Investigation chart,95,95 96 99 100 101 102 103 104 106 107 108 110 111 112 113 114,Unit 4 folder,room,Keep observations separate from inferences and from invented trials.,no
+Sealed sample sets,98,98,Supply cabinet,group,"enclosed prepared rock samples (or no-kit scaled images); hand lens; scaled rock-grain image (no-kit); safety glasses, wipes; soap and towels. rock dust: enclosed samples only with no scraping or breaking; samples: wash hands after handling; safety glasses, 24 students per adult maximum, paper above capacity; six wash stations, wash hands, stop for broken seals or crumbling, keep solids out of drains",no
+Layer trays,99,99 102,Supply cabinet,group,"soft modeling clay or foam layers (household stand-in); shallow tray; safety glasses, wipes; millimeter rulers; soap and towels. materials: check sensitivities and offer foam alternative; models: slow hand pressure with no snapping or throwing; safety glasses, 24 students per adult maximum, paper above capacity; six wash stations, wash hands, stop for broken seals or crumbling, keep solids out of drains",no
+Timeline kits,111,111,Supply cabinet,group,"paper timeline strip; meter ruler; removable event cards; safety glasses, wipes. movement: secure strip along an accessible table and keep walkways clear; safety glasses, 24 students per adult maximum, paper above capacity; rulers flat",no
+Overlay pencils and tracing paper,95,95 96 100,Unit 4 folder,pair,Trace matched grids.,no
+Paper deposits,93,93 110 112,Unit 4 folder,group,Three 46 cm strips and one extra card.,no
+Wave and pulse flags,115,115 117,Unit 4 folder,room,"Private ungraded height, spacing and code routes.",no
+Surface extension,112,112 113 114,Unit 4 folder,student,"Same work sheet throughout, see Saved Surface account. No second score.",no
+Readiness routes,93,93,Unit 4 folder,student,Private card with three symbols for the day 91 repair groups.,no

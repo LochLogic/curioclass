@@ -810,3 +810,143 @@ s03-W57b,14,19-4-1,14,x,One short. Check the work before assigning a cause.
 s04-R-equation,58 − 29 = 87,,,F,Use F only when the child treats a leftward move as the increase shown by the rightward arrow. Clarify an isolated sign slip.
 s04-Q1-story,42 cm,,,H,Copies the starting height into the unknown result. Record the same error just once with s04-Q1.
 s04-Q4-story,29 cm,,,H,Copies the length unrolled into the unknown remainder. Record the same error just once with s04-Q4.
+s04-W58a,76,76,76,x,One short. Trace the change before assigning a cause.
+s04-P58-hook,Only the color,,,x,Look for a feature that carries length.
+s04-P58-zero,1,1,1,A,Counts the first boundary as a unit.
+s04-P58-end,9,9,9,A,Starts the ten counts on the zero mark.
+s04-P58-end,10 with one wide step,,,B,Changes the repeated length.
+s04-P58-short,7 and 9,,,A,Includes the initial mark in both lengths.
+s04-W59a,11,11,11,x,One short. Trace the change before assigning a cause.
+s04-W59b,9,9,9,x,One short. Trace the change before assigning a cause.
+s04-P59-run,13,13,13,x,Leaves four gaps untouched. Trace one at a time.
+s04-P59-count,Seven of each,,,A,Pairs the start with the first space and loses the last boundary.
+s04-P59-visible,10,10,10,A,Counts the left edge as one.
+s04-P59-gap,15,15,15,A,Counts the first dot.
+s04-P59-width,Seven unequal spaces,,,B,Uses order without a fixed width.
+s04-W60a,61,61,61,x,One short. Trace the change before assigning a cause.
+s04-P60-retry,17,17,17,A,Includes the starting boundary.
+s04-P60-dot,71,71,71,A,Counts 70 as the first step.
+s04-P60-star,26,26,26,A,Uses 25 as the first traveled unit.
+s04-P60-lower,33,33,33,A,Starts the three counts on 35.
+s04-P60-label,25 with one space,,,A,Counts the starting tick as a traveled space only if the trace confirms it.
+s04-P60-group,67,67,67,A,Counts the first mark as one.
+s04-W61a,12,12,12,x,One short. Trace the change before assigning a cause.
+s04-W61b,10,10,10,x,One short. Trace the change before assigning a cause.
+s04-P61-out,65,65,65,A,Counts 63 as the first step.
+s04-P61-back,66 ? 3 = 64,,,A,Counts 66 first on the return.
+s04-P61-retry,72,72,72,A,Begins counting at 75.
+s04-P61-round,40 to 43,,,A,Counts 40 as a traveled space.
+s04-P61-next,40,40,40,A,Starts counting with 35.
+s04-P61-left,45,45,45,G,Traces one single space for ten and two more for the ones.
+s04-P61-why,My paper moved,,,x,Compare the numbers at the ends of the move.
+s04-W62a,62,62,62,x,One short. Trace the change before assigning a cause.
+s04-P62-half,Near 60 with five crowded final steps,,,B,Uses different sizes for equal runs.
+s04-P62-retry,58,58,58,A,Counts 60 as the first space.
+s04-P62-low,At the middle with four wide spaces,,,B,Expands the first four spaces.
+s04-P62-high,At the middle with thirteen crowded steps,,,B,Changes unit size after the mark.
+s04-P62-pair,At halfway with four wide steps left to go,,,B,Expands the last four spaces.
+s04-P62-why,Both ends are just as close,,,x,Compare the two remaining lengths.
+s04-W63a,15,15,15,x,One short. Trace the change before assigning a cause.
+s04-W63b,8,8,8,x,One short. Trace the change before assigning a cause.
+s04-P63-retry,Eight unequal spaces,,,B,Changes the unit size.
+s04-P63-first,55,55,55,A,Counts 50 first.
+s04-P63-second,35,35,35,A,Counts 30 first.
+s04-P63-ten,Stops at 46,,,G,Uses a one for a ten.
+s04-P63-sum,75,75,75,G,"Adds one instead of ten, then five."
+s04-P63-sub,78,78,78,G,"Removes one instead of ten, then five."
+s04-P63-why,Both have 15,,,x,Does not show how removing a part restores the other.
+s04-W64a,42,42,42,x,One short. Trace the change before assigning a cause.
+s04-P64-tail,At zero,,,E,Starts at zero and shows only seven.
+s04-P64-tail,At 58,,,x,Reads the tip as the tail.
+s04-P64-add,0 to 7,,,E,Omits the 51 already there.
+s04-P64-add,51 to 44,,,F,Moves left to increase.
+s04-P64-back,52,52,52,A,Counts 58 first.
+s04-P64-retry,44,44,44,A,Counts 42 as the first space.
+s04-P64-overlay,48,48,48,G,Adds one for ten.
+s04-P64-fresh,75,75,75,G,Adds two ones instead of two tens.
+s04-P64-up,19,19,19,F,Shows a leftward increase.
+s04-P64-down,39,39,39,A,Counts the tail in the nine.
+s04-W65a,17,17,17,x,One short. Trace the change before assigning a cause.
+s04-W65b,9,9,9,x,One short. Trace the change before assigning a cause.
+s04-P65-return,89 ? 8 = 81,,,G,Reads three tens as three single spaces.
+s04-P65-turn,65,65,65,F,Moves left for an increase.
+s04-P65-count,65,65,65,A,Counts 68 among the four.
+s04-P65-arc,0 to 35,,,E,Omits the initial amount.
+s04-P65-write,24 ? 22 = 2,,,x,Check which way the tip points.
+s04-P65-why,Three spaces,,,G,Uses three single spaces for the three tens.
+s04-W66a,80,80,80,x,One short. Trace the change before assigning a cause.
+s04-P66-gap,84 cm,,,D,Reads the longer endpoint as the difference.
+s04-P66-gap,No rightward route,,,C,Rules out counting up to find the missing part.
+s04-P66-start,0 to 8,,,E,Shows only the added distance.
+s04-P66-right,67,67,67,F,Traces an increase to the left.
+s04-P66-tape,82 cm,,,D,Reports the longer length as the gap.
+s04-P66-match,9 + 82 = 91,,,D,Uses the longer length as the missing amount.
+s04-P66-why,The extra is nine,,,x,Confuses distance removed with the landing.
+s04-W67a,13,13,13,x,One short. Trace the change before assigning a cause.
+s04-W67b,14,14,14,x,One short. Trace the change before assigning a cause.
+s04-P67-top,60 to 61,,,G,Treats a ten as one space.
+s04-P67-join,Only a backward jump works,,,C,Rejects a missing-addend route.
+s04-P67-add,43,43,43,D,Reads the endpoint as the distance.
+s04-P67-between,49,49,49,D,Reports the larger endpoint.
+s04-P67-gap,63,63,63,D,Uses the upper endpoint for the gap.
+s04-P67-low,72 to 71,,,G,Takes one unit for a ten.
+s04-P67-why,Both take away nine,,,G,Counts one ten as one space and adds eight ones.
+s04-P67-ones,The ten changes a single one,,,G,Confuses one ten with one unit.
+s04-P59-run,18,17+1,18,A,Touches the start in addition to the gaps.
+s04-P64-mark,0,,,E,Leaves out the initial 37.
+s04-P64-start,0 to 17,,,E,Only the added part appears.
+s04-P64-direction,35 to 12,,,F,Moves left to increase.
+s04-P64-plus,55 to 29,,,F,Moves left for addition.
+s04-W68a,52,52,52,x,One short. Check the steps before assigning a cause.
+s04-W68b,44,44,44,x,One short. Check the steps before assigning a cause.
+s04-P68-ten,44,44,44,G,Moves one space for one ten.
+s04-P68-count,44,44,44,A,Counts the start as the first step.
+s04-P68-label,11,11,11,A,Counts the starting mark too.
+s04-P68-two,82,82,82,A,Starts the count at 71.
+s04-P68-route,25,25,25,E,Draws just the increase from zero.
+s04-P68-check,96,96,96,D,Reports the end instead of the distance.
+s04-P68-why,One step adds a ten.,,,G,Confuses a single space with ten spaces.
+s04-W69a,12,12,12,x,One short. Check the steps before assigning a cause.
+s04-W69b,8,8,8,x,One short. Check the steps before assigning a cause.
+s04-P69-tail,38,38,38,H,Copies the result into the start.
+s04-P69-arc,38,38,38,D,Labels the distance with the endpoint.
+s04-P69-tip,14,14,14,E,Uses the change alone from zero.
+s04-P69-count,55,55,55,A,Counts the start.
+s04-P69-begin,10,10,10,E,Treats the added amount alone as the trip from zero.
+s04-P69-hide,28,28,28,H,Copies the result.
+s04-P69-jump,7,7,7,A,Counts both marks.
+s04-P69-end,25,25,25,G,Treats one ten as one space.
+s04-P69-story,I started with nothing and put out ten.,,,E,Leaves out the starting amount.
+s04-P69-repair,49,49,49,H,Copies the starting count.
+s04-P69-fresh,38,38,38,H,Copies the starting count.
+s04-W70a,70,70,70,x,One short. Check the steps before assigning a cause.
+s04-W70b,49,49,49,x,One short. Check the steps before assigning a cause.
+s04-P70-cover,41,41,41,H,Copies the tail onto the arc.
+s04-P70-count,7,7,7,A,Counts both endpoints.
+s04-P70-brush,Only the move to 78,,,I,Stops after putting away two.
+s04-P70-bracket,84,84,84,D,Reports the endpoint as a distance.
+s04-P70-sort,The drum line goes left.,,,F,Reverses the increase.
+s04-P70-talk,It counts all 42 drums.,,,D,Reads the end as the distance.
+s04-W71a,10,10,10,x,One short. Check the steps before assigning a cause.
+s04-W71b,9,9,9,x,One short. Check the steps before assigning a cause.
+s04-P71-span,60,60,60,A,Counts zero as the first space.
+s04-P71-add,68,68,68,G,Adds two ones in place of two tens.
+s04-P71-sub,79,79,79,G,Removes two ones for two tens.
+s04-P71-gap,74,74,74,D,Reports the endpoint.
+s04-P71-cover,23,23,23,H,Copies the given start into the unknown.
+s04-P71-back,77,77,77,G,Removes just one.
+s04-P71-route,68,68,68,D,Uses the endpoint for the distance.
+s04-P71-up,47,47,47,G,Adds two ones.
+s04-P71-across,47,47,47,G,Traces two ones.
+s04-P71-why,Each ten adds a single one.,,,G,Equates a ten with a unit.
+s04-W72a,52,52,52,x,One short. Check the steps before assigning a cause.
+s04-W72b,61,61,61,x,One short. Check the steps before assigning a cause.
+s04-P72-space,46,46,46,A,Counts the starting point.
+s04-P72-ten,69,69,69,G,Treats one ten as one unit.
+s04-P72-mark,47,47,47,H,Copies the finish for the start.
+s04-P72-pots,63,63,63,I,Stops after the first addition.
+s04-P72-test,The first jump alone finishes the story.,,,I,Leaves the second move unchecked.
+s04-W73a,11,11,11,x,One short. Check the steps before assigning a cause.
+s04-W73b,16,16,16,x,One short. Check the steps before assigning a cause.
+s04-P73-plus,44,44,44,G,Adds one unit for ten.
+s04-P73-minus,63,63,63,G,Takes two ones for two tens.

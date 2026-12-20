@@ -10,10 +10,10 @@ teacher_note: Cut at the heading. Hold the second part back. Use one relevant co
 
 Illustrative examples are made up. Use the named histories for historical clues.
 
-Match health care to York’s account.
+Match care for the sick to the park account about York.
 
 ## Fold here until the fresh try
 
-Which source describes education services at Fort Hall?
+Which source says a Tribe runs its own education services?
 
 My clue ______________________    Retry ______________________

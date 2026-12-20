@@ -1,0 +1,34 @@
+STATUS: PASS
+Line: days math-grade-1 121-125
+
+I read days 121 to 125 in full (teacher page, At home, student page) against the section plan, the unit plan, days.csv, items.csv and the pieces they print. Each day runs the explicit engine in substance: a retrieval warm-up every child does, a Show: boards line with a real teacher move in Together (and say together in the Teach where it runs past 8 minutes), On your own at 19, 21, 21, 30 and 26 minutes (floor 12) with a small group named from the last exit, and an exit every child answers alone with a Tomorrow hand-off. Part minutes add to 60 on every day. Timing arithmetic held: day 121 Together 2.5 + 2.5 + 1 + 2 = 8, Partners 3 + 4.5 + 1 = 9; day 124 revisions, 30 children at 8 seconds = 4 minutes; day 125 On your own 1 + 3 + 8 + 8 + 6 = 26 with 16 private minutes for 16 children and Partners 2.5 + 6 x 40 s (4) + 0.5 = 7. Four FIRM faults found, all fixed in place.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d121.md Tomorrow | FIRM | handoff | Tomorrow says day 122's small group takes the readiness misses for ten minutes, then the other letter. Day 122 (and the plan) pull the I or J children for five minutes first, then the readiness misses for ten. The two pages disagree on order and who. | Tomorrow now reads: "its small group takes the children who showed I or J for five minutes, then the readiness misses for ten minutes." |
+| d123.md student page, line under the title | FIRM | key | The page printed "The box is the start." above items 2 to 4. In item 2 the box is Left and in item 3 it is Taken, so the line is false there, and for item 4 (key: Start) it is a giveaway on the child's page. The teacher Frame repeated it. | Page line now "The box is the number to find." (as day 121); Frame now "The box is the ___: the start, the taken or the left." |
+| d124.md Exit ticket and At home | FIRM | content | Exit B asks "how many are yellow" over a picture printed in dark and light; nothing in the day tells the teacher to say dark is red and light is yellow (only the piece's teacher_note does). Children cannot tell which flowers are yellow. | Exit part and At home now: "saying that the dark flowers are red and the light flowers are yellow". |
+| d124.md Tomorrow | FIRM | handoff | Tomorrow says day 125's small group takes "the other letter"; day 125 pulls children who showed I, then J, three minutes each (both letters, as the plan says). | Tomorrow now: "its small group takes the children who showed I, then J, three minutes each, during revisions." |
+| d121.md Teach | SOFT | other | Prep never says the four-unit strip and two-unit piece are cut from Rin's strip sheet (or are tabs); the Teach says "lay" them. | Left; a teacher can cut the sheet. |
+| d121.md Together | SOFT | engine | Plan section 4 shows a J wrong example on day 121; the puppet shows error I only. | Left; below layer note. |
+| d122.md Before class | SOFT | other | Together needs the six and four cubes in view and the puppet's seven and five (22 cubes); only ten cubes are prepared for the class. | Left; teacher borrows from a cup. |
+| d122.md On your own | SOFT | timing | Pulled children spend 5 + 10 = 15 of the 16 working minutes in groups, so some cannot finish the day's written task (bars for 9 and 11, and 15 and 13). | Left; plan sets the groups. |
+| d123.md Teach | SOFT | other | Teach writes "? − 3 = 5" while every other page uses the box; the Together tray ("eight on it, seven beside it, the start covered by a card", then "lift the card and count fifteen") is hard to picture. | Left; the plan and E123-model use "?". |
+| d123.md Together | SOFT | engine | No puppet's wrong example (error I) although the plan table promises one. | Left. |
+| d124.md On your own | SOFT | one-adult | S9a and S9b share one 3-minute turn with two sheets, and each 3-minute turn also covers handing out and collecting 30 sheets; workable only if sheets sit in each child's folder and are passed along the row. | Left; the data sets the minutes. |
+| d124.md Warm-up | SOFT | engine | The only retrieval with no repair is redrawing yesterday's panel; no within-10 facts (days 122, 123 and 125 have them). | Left; the 5-minute slot is full with the hand-back. |
+| d124.md On your own | SOFT | other | Hand-back of S4 and S5 took 4 minutes with no named work for children already holding their paper. | Fixed: "Children who hold their paper begin at once" the revision. |
+| d125.md On your own | SOFT | timing | Eight papers per child handed back with a spoken note in 3 minutes is about 6 seconds a child (day 124 allows 8 seconds for two). | Left. |
+| d125.md Together | SOFT | other | T125-2 and T125-3 say "It is 4 fewer" without "than the long bar"; the item steps give the full sentence but the day does not repeat it. | Left. |
+
+Counts: 4 FIRM, 11 SOFT. Per day: d121 1 FIRM, 2 SOFT; d122 0 FIRM, 2 SOFT; d123 1 FIRM, 2 SOFT; d124 2 FIRM, 3 SOFT; d125 0 FIRM, 2 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: days.csv row 125 note: change "Private links: 13 to 18 in Exit ticket" to "in Partners" (plan and handbacks.csv put the turns in Partners).
+For the layer above: none beyond the section report (s06.md field 5 holds S10, S11 and day 124 Picture B numbers that data moved).
+Checked / not checked:
+- Checked: every part's minutes and arithmetic; I1 to I4 on each day; Show lines and teacher moves; handbacks and Tomorrow against the next warm-up and small group; safety (cups, cut pieces done by the adult) and dignity (private notes, rosters by number); student pages for giveaways; exit and practice number sets for overlap; keys where they looked doubtful (none wrong); US spelling, no em dashes.
+- Not checked: art; a full blind solve of S items (key-as read, S1 to S9 solved without fault); docs/reviews and history (by rule). I ran no repository git commands (one `git --version` call only).
+The read found 4 FIRM. Fixed and re-checked: (1) d121 Tomorrow order and groups matched to day 122; (2) d123 page line and Frame no longer say the box is the start; (3) d124 exit and At home say dark is red and light is yellow; (4) d124 Tomorrow names both letters. One SOFT fixed (d124 revisions begin as papers arrive).
+Checks after fixes: clean (daycheck 0 FAIL for d121 to d125; dayshape triage shows no line for these days).
+
+<!-- read-hashes {"day:math-grade-1:121": {"courses/math-grade-1/u06-4/d121.md": "2ff821d9ed065f1c"}, "day:math-grade-1:122": {"courses/math-grade-1/u06-4/d122.md": "27e01a07c735ad1d"}, "day:math-grade-1:123": {"courses/math-grade-1/u06-4/d123.md": "f90f83a22e975e45"}, "day:math-grade-1:124": {"courses/math-grade-1/u06-4/d124.md": "5475ffd80fc4951d"}, "day:math-grade-1:125": {"courses/math-grade-1/u06-4/d125.md": "74a0bdddc61f6e8a"}} -->

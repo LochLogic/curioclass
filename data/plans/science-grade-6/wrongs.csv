@@ -345,3 +345,87 @@ c1-X91,Compare a smaller wax bar with an even larger clay bar.,,,C,Use only for 
 c1-R91a,Gravel came first because it is on top.,,,K,Use only for this reasoning. Accept equivalent labels and diagrams.
 c1-R91b,An unchanged hour proves the cliff never changes.,,,L,Use only for this reasoning. Accept equivalent labels and diagrams.
 c1-R91c,All earthquake cells also have mountains.,,,M,Use only for this reasoning. Accept equivalent labels and diagrams.
+s04-X92,The last height alone proves it never moved.,,,K,"Record only the stated reasoning, once."
+s04-X94,A single height against a moving mark shows absolute rise.,,,K,"Record only the stated reasoning, once."
+s04-X94,C measures vertical change.,,,x,"Record only the stated reasoning, once."
+s04-X94,D follows each individual peak.,,,x,"Record only the stated reasoning, once."
+s04-X95,The shared zones prove quakes make mountains so both maps must match.,,,L,"Record only the stated reasoning, once."
+s04-X96,P wins because 36 exceeds 35.,,,M,"Record only the stated reasoning, once."
+s04-X96,Seeing both together proves the cause.,,,L,"Record only the stated reasoning, once."
+s04-X97,Sunlight heats the deep rock.,,,B,"Record only the stated reasoning, once."
+s04-X97,Steam alone proves deeper rock is hotter.,,,N,"Record only the stated reasoning, once."
+s04-X98,Every rock must melt before it forms.,,,A,"Record only the stated reasoning, once."
+s04-X99,The motion must be slow throughout because all land changes slowly.,,,I,"Record only the stated reasoning, once."
+s04-X100,The whole plate stopped for twenty years because the edge held still.,,,J,"Record only the stated reasoning, once."
+s04-X101,Pulling apart squeezed Site 1.,,,O,"Record only the stated reasoning, once."
+s04-X101,Continents never move.,,,F,"Record only the stated reasoning, once."
+s04-X102,Z shows meeting because the line shifted sideways.,,,O,"Record only the stated reasoning, once."
+s04-X103,Station 1 rose 40 mm each year.,,,M,"Record only the stated reasoning, once."
+s04-X103,Pulling apart squeezed the land higher.,,,O,"Record only the stated reasoning, once."
+s04-X104,Nothing happened because height stayed constant.,,,J,"Record only the stated reasoning, once."
+s04-X104,Removed rock no longer exists.,,,C,"Record only the stated reasoning, once."
+s04-X105,Sunlight melted the deep rock.,,,B,"Record only the stated reasoning, once."
+s04-X105,Every rock forms this way.,,,A,"Record only the stated reasoning, once."
+s04-X106,N creates new seafloor.,,,D,"Record only the stated reasoning, once."
+s04-X107,The trench made the crystals.,,,D,"Record only the stated reasoning, once."
+s04-X107,Sunlight powered the melting.,,,B,"Record only the stated reasoning, once."
+s04-X108,Sunlight lifted the layers.,,,B,"Record only the stated reasoning, once."
+s04-X108,The plates have always been here.,,,F,"Record only the stated reasoning, once."
+s04-X109,The continents have always been apart.,,,F,"Record only the stated reasoning, once."
+s04-X110,Folding happened before the shale formed.,,,G,"Record only the stated reasoning, once."
+s04-X110,Bottom position gives the exact year.,,,E,"Record only the stated reasoning, once."
+s04-X111,A hundred years and a billion years take equal lengths on this key.,,,P,"Record only the stated reasoning, once."
+s04-X112,One quake explains the whole belt.,,,Q,"Record only the stated reasoning, once."
+s04-X112,All change is slow so the slip does not count.,,,I,"Record only the stated reasoning, once."
+s04-X113,Dissolution just makes visible sand.,,,H,"Record only the stated reasoning, once."
+s04-X113,This cave formed instantly.,,,x,"Record only the stated reasoning, once."
+s04-X114,The mud melted and the shells stayed intact.,,,A,"Record only the stated reasoning, once."
+s04-X114,The stream destroyed the missing matter.,,,C,"Record only the stated reasoning, once."
+s04-X93,The lowest layer came last.,,,x,"Record only the stated reasoning, once."
+s04-P112-XT,The bottom bed alone gives 400 million years.,,,E,"Record only the stated reasoning, once."
+s04-P112-XT,The stack bent before the sand arrived.,,,G,"Record only the stated reasoning, once."
+s04-T,The bottom bed alone gives 400 million years.,,,E,"Record only the stated reasoning, once."
+s04-T,The stack bent before the sand arrived.,,,G,"Record only the stated reasoning, once."
+s04-P112-XG,Dissolving only makes visible sand.,,,H,"Record only the stated reasoning, once."
+s04-P112-XG,All land change is slow.,,,I,"Record only the stated reasoning, once."
+s04-G,Dissolving only makes visible sand.,,,H,"Record only the stated reasoning, once."
+s04-G,All land change is slow.,,,I,"Record only the stated reasoning, once."
+s04-P114-XR,All rocks must melt.,,,A,"Record only the stated reasoning, once."
+s04-P114-XR,Sunlight melts deep rock.,,,B,"Record only the stated reasoning, once."
+s04-P114-XR,Erosion destroys matter.,,,C,"Record only the stated reasoning, once."
+s04-P114-XR,Steady height means nothing happens.,,,J,"Record only the stated reasoning, once."
+s04-R,All rocks must melt.,,,A,"Record only the stated reasoning, once."
+s04-R,Sunlight melts deep rock.,,,B,"Record only the stated reasoning, once."
+s04-R,Erosion destroys matter.,,,C,"Record only the stated reasoning, once."
+s04-R,Steady height means nothing happens.,,,J,"Record only the stated reasoning, once."
+s04-P114-XP,The trench makes new floor.,,,D,"Record only the stated reasoning, once."
+s04-P114-XP,The continents have always been apart.,,,F,"Record only the stated reasoning, once."
+s04-P,The trench makes new floor.,,,D,"Record only the stated reasoning, once."
+s04-P,The continents have always been apart.,,,F,"Record only the stated reasoning, once."
+s04-X115,I will make it nicer.,,,x,"Record only the stated reasoning, once."
+s04-R1,B is half as high.,,,x,"Record only the stated reasoning, once."
+s04-R2,Both spacings are twelve squares.,,,x,"Record only the stated reasoning, once."
+s04-R3,Three squares high with six squares between peaks.,,,x,"Record only the stated reasoning, once."
+s04-R4,Two long pulses.,,,x,"Record only the stated reasoning, once."
+s04-R5,Map ready.,,,x,"Record only the stated reasoning, once."
+s04-P92,Every bar measures one year.,,,x,Use only for the stated reasoning.
+s04-P93,Blue always formed first.,,,x,Use only for the stated reasoning.
+s04-P94,The tallest height alone shows the fastest rise.,,,K,Use only for the stated reasoning.
+s04-P95,The blank proves no earthquake can ever happen there.,,,x,Use only for the stated reasoning.
+s04-P96,32 mm is the yearly rate.,,,M,Use only for the stated reasoning.
+s04-P97,One vent shows the entire mantle is liquid.,,,x,Use only for the stated reasoning.
+s04-P98,Each grain is 1 mm because the bar says 1 mm.,,,x,Use only for the stated reasoning.
+s04-P99,Each press always delivers the same force.,,,x,Use only for the stated reasoning.
+s04-P100,Each press stands for one year on Earth.,,,x,Use only for the stated reasoning.
+s04-P101,All three must move together because they have quakes.,,,x,Use only for the stated reasoning.
+s04-P102,Any sideways shift must raise the join.,,,O,Use only for the stated reasoning.
+s04-P103,The same meter always takes the same number of years.,,,M,Use only for the stated reasoning.
+s04-P104,The two millimeters of rock vanish from Earth.,,,C,Use only for the stated reasoning.
+s04-P105,The band must melt to bend.,,,A,Use only for the stated reasoning.
+s04-P106,The darkest band is exactly five kilometers wide.,,,x,Use only for the stated reasoning.
+s04-P107,A bend proves the band was liquid.,,,A,Use only for the stated reasoning.
+s04-P108,All measurements in centimeters show the same kind of motion.,,,x,Use only for the stated reasoning.
+s04-P109,No match matters because continents never move.,,,F,Use only for the stated reasoning.
+s04-P110,Their lower position gives the exact year the leaves fell.,,,E,Use only for the stated reasoning.
+s04-P111,The older pair needs a wider gap for the same interval.,,,P,Use only for the stated reasoning.
+s04-P112,The missing part proves that the whole stack formed at once.,,,x,Use only for the stated reasoning.
