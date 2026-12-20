@@ -17,7 +17,7 @@ F. One studio counted 8 visitors at opening and 3 at closing. “All studios get
 
 G, H. A lot costs $29. Four sales at $7 each. “Costs covered. Keep all $28.”
 
-L, O. Ten hours at $20 each. Weekly costs $50. “Costs take 2.5%. Supplies I chose cannot go unused.”
+L, O. This week a worker earned $20 per hour for 10 hours total. Weekly costs were $50. “Costs take 2.5%. Supplies I chose cannot go unused.”
 
 B, C, D. A woman has organized six shifts. A morning job offers training. A night job pays more. “Only men can lead. Pick nights even if only mornings fit. Both jobs need degrees.”
 
