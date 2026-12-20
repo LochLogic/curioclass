@@ -7,7 +7,7 @@ credit: ours
 ---
 # Days 111 and 112 cards
 
-Print "made up, for practice" on invented cards. Read every line aloud once. A stop card is on each desk, and a child may pass.
+Print "invented for practice" on invented cards. Read every line aloud once. A stop card is on each desk, and a child may pass.
 
 ## Day 111 repair (O and AB from day 110)
 
@@ -21,14 +21,14 @@ Recall the earlier Booker T. Washington reading if familiar. Words from grade 2:
 
 | Colony | Began | Region | Slavery |
 |---|---|---|---|
-| Virginia (Jamestown) | 1607 | South | Africans were brought by force in 1619; slavery became law in Virginia in 1662. |
+| Virginia (Jamestown) | 1607 | South | Africans were brought by force in 1619; slavery was recognized in Virginia law in 1662. |
 | Massachusetts (Boston) | 1630 | North | Legal. |
 
 Ask: which is in the North, which in the South? Slavery was part of life in both, and the law allowed it in both. By the 1750s slavery was legal in all thirteen British colonies on the mainland, North and South (U5AL). In 1619 people were taken from their homes and brought to Virginia by force. Sources: Boston exhibit (U5R); National Park Service, African Americans at Jamestown (U5AE).
 
 ## Who was enslaved
 
-In Boston both African and Native American people were enslaved. Enslaved Bostonians worked in homes, shops, farms, shipyards and at sea. Before 1700 most enslaved people in Boston were Native American. They were held against their will. (City of Boston Archaeology, U5R.)
+In Boston both African and Native American people were enslaved. Enslaved Bostonians worked in homes, skilled crafts, farms, shipyards and at sea. Before 1700 most enslaved people in Boston were Native American. They were held against their will. (City of Boston Archaeology, U5R.)
 
 ## Some Africans were free
 

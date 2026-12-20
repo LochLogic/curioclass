@@ -1,0 +1,30 @@
+STATUS: FAIL
+Line: days social-studies-grade-3 117-124
+
+I read all eight days in full (117 to 121, then course check 2 days 122 to 124 in the same folder), against the section plan, the unit plan, days.csv, items.csv, handbacks.csv, wrongs, and the sources. The days run in their minutes (117: 5/8/8/14/3/2; 118: 5/5/20/6/4; 119: 5/2/18/5/5/3/2; 120: 3/30/5/2; 121: 5/20/10/5; 122: 2/16/16/3/3; 123: 2/8/12/12/3/3; 124: 5/10/10/5/10 plus 10 for the start page). Every Show line has a real teacher move, On your own meets the engine floors, and the hand-offs run both ways. The after-class arithmetic holds (32 x 10 s = 5:20; 32 x 6 s = 192 s; 32 x 20 s = 10:40; 32 x 8 s = 256 s). The read stays FAIL for one reason: day 118 has no exit row in items.csv or days.csv, so plan.py's two FAIL lines for day 118 stand until the lead adds it. The day itself runs a real exit (a revised line, answered alone).
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d118.md (At home, last part) | FIRM | mechanical | The last At home part was "Revise"; on a teaching day it must be the exit ticket (lesson.py FAIL). | Renamed it "Exit ticket": "Alone, add one better line below the first claim and mark the change." Minutes unchanged (35 in all). |
+| d118.md and data (days.csv row 118, items.csv) | FIRM | mechanical | plan.py FAIL: "day 118: no exit question in items.csv" and "shows names no exit of the day". The day's revised line is its exit (plan and key agree), but no row exists. Not fixable in my files. | See Data fixes for the lead. |
+| d117.md (Teach, On your own) | FIRM | ladder | E117 tests D1.4.3-5 (how a supporting answer helps the big question), but the day only said "return to the day 90 path" with no model, and nothing in the day had children do the link. The claim sheet has a "question from our board that helped me" line the day never used. | Teach now gives the model: the question "when is each group there?" helped because its answer told whether both groups could use the path (from the day 117 cards). On your own now says to fill the sheet's last line: a board question that helped, and how. |
+| d121.md (student page) | SOFT | other | The printed frame read "Frame: I fixed it because the passage says a detail." (garbled). | Replaced with "I fixed my answer because the passage says:" and a full-width line. |
+| d121.md (Groups) | SOFT | ladder | Four groups cover 17 of the error letters; B, AE, Z, D, M, E, V, AC and AB from day 120 have no group (see the section report, layer above). | Not changed (unit plan sets the groups). |
+| d121.md (Groups, 20 min) | SOFT | timing | Four groups at 5 minutes each leave no time for moving between groups: 4 x 5 = 20. | Not changed. If it runs long, give the last group 4 minutes. |
+| d119.md (Warm-up and Together) | SOFT | timing | Nine cue sets read in 5 minutes, then 30 marks checked in 2 minutes: 30 x 3 s = 90 s of a 120 s part. Workable but tight. | Not changed. |
+| d120.md (At home) | SOFT | other | The Say line asks the parent to re-ask Q6 ("Why does a harbor help a port town grow?") in the middle of an assessment that says "Do not help". | Not changed; LESSON-DAY requires a Say line. Parents see the answer with the item either way. |
+
+Counts: 3 FIRM (2 fixed, 1 open: the day 118 exit row, a data fix), 4 SOFT. Per day: 117: 1 FIRM (fixed); 118: 2 FIRM (1 fixed, 1 open); 119: 1 SOFT; 120: 1 SOFT; 121: 3 SOFT; 122, 123, 124: none.
+Items whose printed task or key changed: none
+Data fixes for the lead:
+- data/plans/social-studies-grade-3/items.csv: add `s05-E118`, day 118, check `exit`, code D4.1.3-5, stem "Claim sheet. Revise one line below your claim and mark the change.", answer "A revised line below the first claim that adds a detail, a link or a limit and is marked as the change.", skill ss3-claim-evidence; add one wrongs.csv row (the same claim copied below, error AI).
+- data/plans/social-studies-grade-3/days.csv row 118: `shows` becomes `Write and share a short claim with evidence from two named sources = s05-Q8 s05-Q8c s05-E118`.
+- Then, in d118.md, name [[s05-E118]] in the At home Exit ticket part and put it in the student page revision box.
+For the layer above: see the section report (four groups on day 121 do not cover B, AE, Z, D, M, E, V, AC, AB; Q1b's Captain U is not a Native leader).
+Checked / not checked:
+- Checked: every part's minutes and arithmetic; I1 to I4 for 117 to 119, 121 and 124; Show lines and the teacher moves behind them; hand-offs 116 to 117, 117 to 118, 118 to 119, 119 to 121, 120 to 121, 121 to 122, 122 to 123, 123 to 124, 124 to 125; the keys of the day 120 to 124 items for a right answer marked wrong (none); safety and dignity (no disclosure, groups named by idea not level, private marking).
+- Not checked: images and art; keys of every other CSV row.
+The read found 3 FIRM. Fixed and re-checked: (1) d118.md At home renamed to Exit ticket; (2) d117.md Teach and On your own now model and practice the supporting-answer link; (3) day 118 exit row is a data fix, still open.
+Checks after fixes: FAIL day 118: no exit question in items.csv; FAIL day 118: shows names no exit of the day (CSV only). No other FAIL; dayshape lists no line for these days.
+
+<!-- read-hashes {"day:social-studies-grade-3:117": {"courses/social-studies-grade-3/u05-8/d117.md": "cc0d9aeccb57a6e8"}, "day:social-studies-grade-3:118": {"courses/social-studies-grade-3/u05-8/d118.md": "7eccf96f8f930f72"}, "day:social-studies-grade-3:119": {"courses/social-studies-grade-3/u05-8/d119.md": "f9d6c5ac6360cfe8"}, "day:social-studies-grade-3:120": {"courses/social-studies-grade-3/u05-8/d120.md": "ae5011821a20b24e"}, "day:social-studies-grade-3:121": {"courses/social-studies-grade-3/u05-8/d121.md": "1576dc5ac836e919"}, "day:social-studies-grade-3:122": {"courses/social-studies-grade-3/u05-8/d122.md": "37cbb50131a03772"}, "day:social-studies-grade-3:123": {"courses/social-studies-grade-3/u05-8/d123.md": "ff5b5b7ccafcce65"}, "day:social-studies-grade-3:124": {"courses/social-studies-grade-3/u05-8/d124.md": "55c7b3fdce6fdbb5"}} -->

@@ -15,7 +15,7 @@ Box 1. A question from our board: ______
 
 Box 2. A fact the question needs: ______
 
-Box 3. One idea in it that people can read two ways (a voice by voting, or a voice by choosing someone to speak): ______
+Box 3. One idea in it that people read two ways. A voice by voting, or a voice by choosing someone: ______
 
 Box 4. My link to the big question. Include who cares and why. ______
 

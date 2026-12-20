@@ -11,14 +11,14 @@ Print "made up, for practice" on invented cards. The teacher reads each stem alo
 
 ## Day 100: Passenger Comparison (made up)
 
-Ann belonged to a church that was not allowed to pray in its own way in England. Her church sailed across the sea to start over. Bo belonged to a different church. He went along because the ship's captain hired him to work.
+Ann's church was not allowed to pray in its own way in England. Her church sailed across the sea to start over. Bo belonged to a different church. He went along because the ship's captain hired him to work.
 
 Ask 1: Passenger Comparison, invented. Why did Ann cross?
 Ask 2: Passenger Comparison. Why was Bo not a Pilgrim?
 
 ## Day 101: Compact Exit Card
 
-A list of four signers of the Compact: John Carver, William Bradford, Edward Winslow, Myles Standish. Forty-one names are signed in all. (Avalon text, U5P.)
+Four signers of the Compact: John Carver, William Bradford, Edward Winslow, Myles Standish. Forty-one names are signed in all. (Avalon text, U5P.)
 
 Ask: Compact Exit Card. What does self-government mean? Tell who makes the rules and who follows them.
 
