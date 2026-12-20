@@ -1,0 +1,2 @@
+instrument,title,unit,days,mark,job,print_cannot,note
+signal-copying,Signal copying,5.4,130,light,Vary noise over three sends and retain raw and restored copies.,Replay a changed interference level with synchronized trace and pulse views instantly.,Keyboard controls and spoken column labels. Use drawn-signal-grid for ten minutes until available.
