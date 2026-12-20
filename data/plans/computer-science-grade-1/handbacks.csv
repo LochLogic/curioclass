@@ -89,3 +89,4 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s04-P23-6,own,0,,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
 23,24,s04-P23-7,own,0,B,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
 23,24,s04-P23-8,own,0,B,Return the observation sheet in the same folder with the tray slip. Check missing clues during Record repair.
+28,29,s04-X28 s04-X28a1 s04-X28a2 s04-X28a3 s04-X28a4 s04-X28a5 s04-X28a6 s04-X28a7 s04-X28a8 s04-X28a9,own,1,,Return the exit ticket and retry cards privately with a picture cue during On your own. Check the cue while tracing the first user and device.

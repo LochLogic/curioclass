@@ -6,7 +6,7 @@ waiting device,1,1 2,table tray,room,anchor.md. Retire after headphones.,no
 story cards,1,1 2 3 6,private folder,student,stories.md. Save order face down.,no
 rule strip,1,1 2 3 6 10,private folder,student,rules.md. Hide before solo work.,no
 turn counters,1,1 2 6 10,private folder,student,turns.md. Large precut pieces.,no
-part cards,2,2 3 4 6,private folder,student,parts.md. Cover names for recall.,no
+part cards,2,2 3 4 6 28,private folder,student,parts.md. Cover names for recall.,no
 laptop mat,2,2 3 6,private folder,student,laptop.md. Save one arrangement per pair.,no
 access cards,2,2 6,private folder,student,access.md. Compare selectors.,no
 tool pictures,2,2,private folder,student,cook.md.,no
@@ -82,3 +82,5 @@ sign fold,26,26,private folder,student,park.md and a folder for two sketches.,no
 return cues,23,23 24 25 26 28,private folder,student,cues.md. Give privately after securing work.,no
 check set,27,27 28,private folder,student,"Fresh pages, comparison.md, drums.md, entrance.md, fox.md, bug.md and login.md. Keep covered until called.",no
 tower pair,27,27,closed class box,group,"Two four-cube stacks, green and yellow with distinct textures. Keep key-tower.md with teacher.",no
+repair mat,28,28,private folder,pair,replay.md. Rehearse the marked move with a partner. Cover before retries.,no
+retry cards,28,28 29,private folder,student,"kites.md, puzzle.md, flags.md, tracks.md and aprons.md. Return with picture cues on day 29.",no

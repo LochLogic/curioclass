@@ -336,9 +336,9 @@ computer-science-grade-1,u04-1,25,routine,label then group,review of computer-sc
 computer-science-grade-1,u04-1,24,routine,test story,review of computer-science-grade-1 u03-1 [test story]. planned only. Day 24 show where a record agrees or needs a change.; review of computer-science-grade-1 u03-1,written,
 computer-science-grade-1,u04-1,23,case,potted plant,review of computer-science-grade-1 u03-1 [potted plant]. planned only. Day 23 revisit the changing height. Add cubes and a common baseline.; review of computer-science-grade-1 u03-1,written,
 computer-science-grade-1,u04-1,25,model,two-pile sort,review of computer-science-grade-1 u01-1 [two-pile sort]. planned only. Day 25 use two open files for each tile question.; review of computer-science-grade-1 u01-1,written,
-computer-science-grade-1,u04-1,,model,paper login and lock,review of computer-science-grade-1 u01-1 [paper login and lock]. planned only. Reserve a new three-button paper view for the day 27 sample.,planned,
-computer-science-grade-1,u04-1,,term,account,review of computer-science-grade-1 u01-1 [account]. planned only. Use a pictured work area only in the year-end sample.,planned,no
-computer-science-grade-1,u04-1,,term,sign out,review of computer-science-grade-1 u01-1 [sign out]. planned only. Review ending access on the day 27 paper sample only.,planned,no
+computer-science-grade-1,u04-1,27,model,paper login and lock,review of computer-science-grade-1 u01-1 [paper login and lock]. Day 4 model with a new three-button view.,written,
+computer-science-grade-1,u04-1,27,term,account,review of computer-science-grade-1 u01-1 [account]. Review access to the pretend drawing.,written,no
+computer-science-grade-1,u04-1,27,term,sign out,review of computer-science-grade-1 u01-1 [sign out]. End access before passing the paper device.,written,no
 computer-science-grade-1,u04-1,23,term,collect,"Gather clues for a question, such as choices from a class.",written,yes
 computer-science-grade-1,u04-1,23,term,describe,"Show what something is like, such as a leaf reaching past a pot.",written,yes
 computer-science-grade-1,u04-1,23,term,record,Save what you found in marks or a picture.,written,yes
@@ -372,12 +372,12 @@ computer-science-grade-1,u04-1,26,case,garden beds,Locate the part needing water
 computer-science-grade-1,u04-1,26,case,library bundles,Connect book amounts to a librarian packing for classes.,written,
 computer-science-grade-1,u04-1,26,case,games for everyone,Contrast popularity with whether all can play. Change most to all.,written,
 computer-science-grade-1,u04-1,26,case,park trail signs,E26 only. Change lights to benches and explain what a sign reader can find.,written,
-computer-science-grade-1,u04-1,,case,green and yellow towers,Day 27 item 1 only. Equal counts with different colors and texture cues.,planned,
-computer-science-grade-1,u04-1,,case,drum questions,Day 27 item 2 only. Four independent judgments of method.,planned,
-computer-science-grade-1,u04-1,,case,entrance map,Day 27 item 3 only. Visitors replace students.,planned,
-computer-science-grade-1,u04-1,,case,fox trail,Day 27 item 4 only. From down a left turn points right.,planned,
-computer-science-grade-1,u04-1,,case,beetle path,Day 27 item 5 only. Move the second advance behind the turn.,planned,
-computer-science-grade-1,u04-1,,case,three login buttons,"Day 27 item 6 only. Close, home screen or sign out.",planned,
+computer-science-grade-1,u04-1,27,case,green and yellow towers,Day 27 item 1 only. Equal counts with different colors and texture cues.; Independent year-end check.,written,
+computer-science-grade-1,u04-1,27,case,drum questions,Day 27 item 2 only. Four independent judgments of method.; Independent year-end check.,written,
+computer-science-grade-1,u04-1,27,case,entrance map,Day 27 item 3 only. Visitors replace students.; Independent year-end check.,written,
+computer-science-grade-1,u04-1,27,case,fox trail,Day 27 item 4 only. From down a left turn points right.; Independent year-end check.,written,
+computer-science-grade-1,u04-1,27,case,beetle path,Day 27 item 5 only. Move the second advance behind the turn.; Independent year-end check.,written,
+computer-science-grade-1,u04-1,27,case,three login buttons,"Day 27 item 6 only. Close, home screen or sign out.; Independent year-end check.",written,
 computer-science-grade-1,u05-1,,term,older,review of computer-science-kindergarten u05-1 [older]. Use the earlier office in this pair.,planned,no
 computer-science-grade-1,u05-1,,term,newer,review of computer-science-kindergarten u05-1 [newer]. Use the later phone view.,planned,no
 computer-science-grade-1,u05-1,,term,phone,review of computer-science-kindergarten u05-1 [phone]. Show a call in the country doorway.,planned,no
@@ -510,3 +510,18 @@ computer-science-grade-1,u04-1,25,case,echo or mirror,review of computer-science
 computer-science-grade-1,u04-1,25,routine,test story,review of computer-science-grade-1 u03-1,written,
 computer-science-grade-1,u04-1,26,skill,g1-data-questions,Explain how a wording change affects the use of an answer.,written,
 computer-science-grade-1,u04-1,26,skill,g1-explain-events,review of computer-science-grade-1 u03-1,written,
+computer-science-grade-1,u04-1,27,skill,compare records and classify questions,"Review methods, records, comparison and questions from days 23 to 26.",written,
+computer-science-grade-1,u04-1,27,skill,trace and repair a tap program,Review a pivot in place and the first step off the path from unit 3.,written,
+computer-science-grade-1,u04-1,28,term,keyboard,review of computer-science-grade-1 u01-1 [keyboard]. Match typing to the keys.,written,no
+computer-science-grade-1,u04-1,28,term,screen,review of computer-science-grade-1 u01-1 [screen]. Contrast viewing with typing.,written,no
+computer-science-grade-1,u04-1,28,routine,repair and retry,Review the marked move in pairs. Hide practice before a fresh independent attempt.,written,
+computer-science-grade-1,u04-1,28,case,theater doors,Deferred first turn only. Change actors to helpers.,written,
+computer-science-grade-1,u04-1,28,case,flag strings,Compare equal shapes with different counts.,written,
+computer-science-grade-1,u04-1,28,case,kite choices,Separate choice and invention from voting and counting.,written,
+computer-science-grade-1,u04-1,28,case,puzzle account,Choose a protected screen before handing over.,written,
+computer-science-grade-1,u04-1,28,case,skater trail,Advance right then pivot and advance down.,written,
+computer-science-grade-1,u04-1,28,case,crane path,Move the first advance between right turns.,written,
+computer-science-grade-1,u04-1,28,case,apron order,Explain a changed order for cooks instead of painters.,written,
+computer-science-grade-1,u04-1,28,case,water for two jobs,Shift from gardener to driver during repair.,written,
+computer-science-grade-1,u04-1,28,skill,review methods and records,Compare and use counts and descriptions. Separate individual choices from class votes.,written,
+computer-science-grade-1,u04-1,28,skill,review turns and access,"Test the first move, pivot on one square and protect a paper account.",written,
