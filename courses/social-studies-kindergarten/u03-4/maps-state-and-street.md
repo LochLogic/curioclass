@@ -7,7 +7,7 @@ credit: ours
 ---
 # State and street map pairs (day 28)
 
-Three pairs of original, simplified diagrams, each pair showing one place at two sizes: a state map with one dot for the town, and a separate street map of that town with the building on its street. They are our own drawings, not copies and not traced from any map, so no commercial map screenshot is used. The state outlines are redrawn from the public-domain Natural Earth data (terms read 2026-11-19; geometry not inspected). Printed large, a set for each child. Labels are read aloud.
+Three pairs of original, simplified diagrams, each pair showing one place at two sizes: a state map with one dot for the town, and a separate street map of that town with the building on its street. They are our own drawings, not copies and not traced from any map, so no commercial map screenshot is used. The state outlines are simplified shapes drawn by hand and checked against an official state map before printing; no map data is copied. Printed large, a set for each child. Labels are read aloud.
 
 **What each diagram states and what it does not.** Each state map shows the state's outline and one dot with the town's name beside it. The maker places the dot from the town's coordinates and checks it against an official state map before printing; this piece states no direction or distance. Each street map shows one named street, the building on it and the town's name at the top. It is a diagram, not to scale, and shows no other streets. The only facts printed are the ones the sources support: the building's street, town and state.
 

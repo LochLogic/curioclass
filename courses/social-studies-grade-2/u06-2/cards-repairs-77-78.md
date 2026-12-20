@@ -23,9 +23,11 @@ Every card prints "invented for practice". One fresh card for the letter most mi
 - **A:** four cards: a lamp, a recipe told aloud, a basket, a lullaby. Sort in a bag or in a person.
 - **K:** two customs: a hat worn in sun and a scarf worn in snow. Say what is different and why neither is the best.
 
+## Day 78 small group (H or M)
+
 - **H:** Lia says she taught a neighbor a step. Trace what was taught to her words.
 - **M:** Lia shows a step and the neighbor shares a rhyme. Point to both gifts.
 
 ## Key (teacher sheet only)
 
-C: unknown, the box. E: the notice board copies Wren; Dov is the second teller. I: as stated. J: 2011 first. A: the lamp and basket in a bag; the recipe told aloud and the lullaby in a person. K: any real difference, no winner.
+C: unknown, the box. E: the notice board copies Wren; Dov is the second teller. I: as stated. J: 2011 first. A: the lamp and basket in a bag; the recipe told aloud and the lullaby in a person. K: any real difference, no winner. H: what was taught is the step, and only the step Lia said; nothing else is added. M: both gifts count, Lia's step and the neighbor's rhyme.
