@@ -1078,3 +1078,19 @@ s03-W47b,3,3.2,47,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 17 −
 s03-P47,3,3.2,47,practice,3,2.MD.A.2,unit-size,Practice,key,How many inch spaces fill this foot?,12 inches cover one foot.,12,12,,,,,,,m2-unit-size
 s03-W48a,3,3.2,48,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 86 − 27?,59,86-27,59,,,,,,,m2-fluency-within-100
 s03-P48,3,3.2,48,practice,2,2.MD.A.4,measure-difference,Practice,key,How long is the edge from 54 to 74?,20 cm.,74-54,20,,,,,,,m2-length-difference
+s03-W49a,3,3.3,49,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 7 + 10?,17,7+10,17,,,,,,,m2-fluency-within-20
+s03-W49b,3,3.3,49,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 16 − 8?,8,16-8,8,,,,,,,m2-fluency-within-20
+s03-W50a,3,3.3,50,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What is 48 + 33?,81,48+33,81,,,,,,,m2-fluency-within-100
+s03-W51a,3,3.3,51,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 8 + 10?,18,8+10,18,,,,,,,m2-fluency-within-20
+s03-W51b,3,3.3,51,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 19 − 6?,13,19-6,13,,,,,,,m2-fluency-within-20
+s03-W52a,3,3.3,52,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 92 − 56?,36,92-56,36,,,,,,,m2-fluency-within-100
+s03-W53a,3,3.3,53,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 3 + 3?,6,3+3,6,,,,,,,m2-fluency-within-20
+s03-W53b,3,3.3,53,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 7?,11,18-7,11,,,,,,,m2-fluency-within-20
+s03-P54-cases,3,3.4,54,practice,2,2.MD.B.5,length-subtract,,key,How much shorter is the dotted case?,4 cm.,27-23,4,,,,,,,m2-length-problems
+s03-P54-flip,3,3.4,54,practice,3,2.MD.B.5,length-add,,key,How long are the pieces together after switching ends?,83 cm.,68+15,83,,,,,,,m2-length-problems
+s03-W54a,3,3.4,54,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 84 − 39?,45,84-39,45,,,,,,,m2-fluency-within-100
+s03-W55a,3,3.4,55,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 9 + 10?,19,9+10,19,,,,,,,m2-fluency-within-20
+s03-W55b,3,3.4,55,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 17 − 2?,15,17-2,15,,,,,,,m2-fluency-within-20
+s03-W56a,3,3.4,56,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,What is 54 + 29?,83,54+29,83,,,,,,,m2-fluency-within-100
+s03-W57a,3,3.4,57,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 2 + 6?,8,2+6,8,,,,,,,m2-fluency-within-20
+s03-W57b,3,3.4,57,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 19 − 4?,15,19-4,15,,,,,,,m2-fluency-within-20
