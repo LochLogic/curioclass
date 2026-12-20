@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 9.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Paths are 106 mm and 156 mm at actual size. Verify before using or replace by measured lines. Keep them disconnected. Put each measurement tool aside until its estimate is recorded.
+teacher_note: Paths are 100 mm and 210 mm at actual size. Print landscape and verify before using, or replace by measured lines. Keep them disconnected. Put each measurement tool aside until its estimate is recorded.
 ---
 
 # Two school paths
@@ -25,5 +25,5 @@ body.student {font-size:18pt;line-height:1.15}
 
 
 <div class="u9">
-<p>Invented for practice.</p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 85" width="180mm" height="85mm" style="width:180mm;height:85mm;max-width:none" role="img" aria-label="Two disconnected practice paths"><path d="M12 30L118 30" fill="none" stroke="#111" stroke-width="1.4"/><path d="M12 78L168 78" fill="none" stroke="#111" stroke-width="1.4"/><text x="58" y="20" text-anchor="middle" font-size="6" font-family="sans-serif">School path</text><text x="81" y="68" text-anchor="middle" font-size="6" font-family="sans-serif">Garden path</text></svg><div class="box" style="min-height:1.25em">School estimate ____   Length ____</div><div class="box" style="min-height:1.25em">Garden estimate ____   Length ____</div>
+<p>Invented for practice.</p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 85" width="240mm" height="85mm" style="width:240mm;height:85mm;max-width:none" role="img" aria-label="Two disconnected practice paths"><path d="M12 30L112 30" fill="none" stroke="#111" stroke-width="1.4"/><path d="M12 78L222 78" fill="none" stroke="#111" stroke-width="1.4"/><text x="62" y="20" text-anchor="middle" font-size="6" font-family="sans-serif">School path</text><text x="117" y="68" text-anchor="middle" font-size="6" font-family="sans-serif">Garden path</text></svg><div class="box" style="min-height:1.25em">School estimate ____   Length ____</div><div class="box" style="min-height:1.25em">Garden estimate ____   Length ____</div>
 </div>
