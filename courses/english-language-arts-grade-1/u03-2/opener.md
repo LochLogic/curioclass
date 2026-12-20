@@ -17,7 +17,7 @@ Allow 60 minutes for Topic and 60 for Foundations unless the schedule below diff
 
 Read the Topic ticket aloud. Collect a mark or sketch for each part from everyone before partners speak. Children may pass in public talk. Collect an individual dictated word at the end of Foundations. Keep checks free of coaching and extra tickets.
 
-On 86 use the assessment alone. Collect all six routes from each child. Save the response for 89.
+On 86 use the assessment alone. The card is new on purpose: the Feathers part is never read to the class before the check, so what shows is each child's own skill and not memory of a lesson. Shown means five or six of the six traces right and the facts found; not yet seen otherwise, and shown with help is not used on a check. Collect all six routes from each child. Save the response for 89.
 
 - **Day 84.** Each child marks the two connected sentences. Reverse the link using because. Test the invented claim that a duck swims with its beak against the foot sentence. Trace the hawk's claws to the words about holding food. If the arrow links unrelated parts, touch the repeated part in both sentences and redraw it.
 - **Day 85.** Read the printed choices aloud. Each child marks the Wings route and its icon, then finds Wide Wings Glide. Trace the fact and explain what the icon opens. Leave the Feet route covered in practice. If a cover gets marked, close it and repeat the choice and icon steps.
@@ -32,7 +32,7 @@ On 86 use the assessment alone. Collect all six routes from each child. Save the
 
 - **B:** a claim the source does not give. Point to the exact source sentence first.
 - **D:** the cover is used instead of the route. Follow the menu or contents to the heading.
-- **A:** a detail is named as the topic in the retelling. Sort again on a fresh card.
+- **A:** a detail is marked as the topic. Sort again on a fresh card.
 
 ## Marking
 
