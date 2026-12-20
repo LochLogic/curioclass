@@ -392,20 +392,20 @@ science-grade-6,u02-7,50,case,E1: tile-drying rack and calibrated-source water a
 science-grade-6,u02-7,50,case,E2: pouch warming 8 to 17 in water cooling 26 to 22; cart grid (invented),end-of-unit item,written,
 science-grade-6,u02-7,50,case,"E4: picnic carrier with shiny layer, foam wall and snap lid (invented)",end-of-unit item; day 50 exit is its first draft,written,
 science-grade-6,u02-7,51,routine,"response by letter groups with familiar cards, no reteaching","review of science-grade-6 u01-4, supply the full response steps on day 51 after collection",written,
-science-grade-6,u06-1,,case,"Tomas's recovery: two broken foot bones, cast, walking months later (invented timeline, non-graphic diagrams)","unit 6 anchor, days 136 to 154; never an exit or check case",planned,
-science-grade-6,u06-1,,model,"class system model of the healing foot: bone, muscle, skin, blood vessels and nerves working together","started day 136; revised 139, 140, 143, 145, 146; consensus on 154",planned,
-science-grade-6,u06-1,,routine,question board,review of science-grade-6 u01-1 question board (planned only); unit 6 questions added 136 to 157,planned,
-science-grade-6,u06-1,,term,"structure and function: the shape fits the job, and so does the material",review of science-grade-2 u03-1 day 31; used days 136 and 139,planned,no
-science-grade-6,u06-1,,term,sense organ; brain; response,review of science-grade-4 u06-2 day 99; day 140,planned,no
-science-grade-6,u06-1,,material,"card joint: two card bones, a paper fastener, two short strings",first handled day 139; teacher pre-punches and covers points,planned,
-science-grade-6,u06-2,,term,cell: the smallest unit counted as alive; living things are made of one cell or many,first taught section 6.2; progression row s6-cells-body-systems,planned,yes
-science-grade-6,u06-2,,term,tissue: a group of similar cells,"section 6.2, days 143 and 146",planned,yes
-science-grade-6,u06-2,,term,magnification: how many times longer the image is than the specimen,day 141; ratio language from math days 19 to 39,planned,yes
-science-grade-6,u06-2,,term,"nerve: carries signals between receptors, the brain and muscles","carrier introduced day 140, extended on days 144 and 145. Day 13 two-arrow pathway planned only. No signal mechanism.",planned,yes
-science-grade-6,u06-2,,term,receptor,review of science-grade-6 u01-3 receptor (planned only); extended here to touch receptors in skin,planned,no
-science-grade-6,u06-2,,material,"light microscope and sealed prepared slides (plant stem, pond organism, varied tissue, nonliving)","first handled day 141; six borrowed, one per group of five; safety glasses",planned,
-science-grade-6,u06-2,,routine,"focusing order: lowest power, coarse then fine focus, center, higher power with fine focus only, record the power","modeled day 141; used 142, 147, 151, 153",planned,
-science-grade-6,u06-2,,routine,"cell comparison table: sample, power, what you see, sketch",day 142; becomes record P on 147,planned,
+science-grade-6,u06-1,136,case,"Tomas's recovery: two broken foot bones, cast, walking months later (invented timeline, non-graphic diagrams)","unit 6 anchor, days 136 to 154; never an exit or check case",written,
+science-grade-6,u06-1,136,model,"class system model of the healing foot: bone, muscle, skin, blood vessels and nerves working together","Start with tentative parts. Add joint evidence on 139, routes on 140 and smaller units on 143.",written,
+science-grade-6,u06-1,136,routine,question board,review of science-grade-6 u05-1 day 116,written,
+science-grade-6,u06-1,136,term,"structure and function: the shape fits the job, and so does the material",review of science-grade-2 u03-1 day 31; used days 136 and 139,written,no
+science-grade-6,u06-1,140,term,sense organ; brain; response,review of science-grade-4 u06-2 day 99,written,no
+science-grade-6,u06-1,139,material,"card joint: two card bones, a paper fastener, two short strings",first handled day 139; teacher pre-punches and covers points,written,
+science-grade-6,u06-2,143,term,cell: the smallest unit counted as alive; living things are made of one cell or many,first taught section 6.2; progression row s6-cells-body-systems,written,yes
+science-grade-6,u06-2,143,term,tissue: a group of similar cells,"section 6.2, days 143 and 146",written,yes
+science-grade-6,u06-2,141,term,magnification: how many times longer the image is than the specimen,day 141; ratio language from math days 19 to 39,written,yes
+science-grade-6,u06-2,144,term,"nerve: carries signals between receptors, the brain and muscles","review of science-grade-6 u06-1 day 140, extend to branching and outgoing messages",written,yes
+science-grade-6,u06-2,144,term,receptor,"review of science-grade-6 u01-3 day 13, hearing example after skin on day 140",written,no
+science-grade-6,u06-2,141,material,"light microscope and sealed prepared slides (plant stem, pond organism, varied tissue, nonliving)","first handled day 141; six borrowed, one per group of five; safety glasses",written,
+science-grade-6,u06-2,141,routine,"focusing order: lowest power, coarse then fine focus, center, higher power with fine focus only, record the power","modeled day 141; used 142, 147, 151, 153",written,
+science-grade-6,u06-2,142,routine,"cell comparison table: sample, power, what you see, sketch",day 142; becomes record P on 147,written,
 science-grade-6,u06-3,,investigation,"comparative cell investigation (record P): one-celled, many-celled and never-living slides, two fields each with power and scale","day 147 timed full, mixed or supplied fields labeled by source. Day 151 clarifies conflicts only. Score once after 152, reuse on 155.",planned,
 science-grade-6,u06-3,,term,"one-celled, many-celled, formerly living, never living",day 147,planned,yes
 science-grade-6,u06-3,,model,cell needs model: what cells need and how one-celled and many-celled organisms get it,days 151 and 152; boundary added 153,planned,
@@ -885,44 +885,44 @@ science-grade-6,u05-5,,routine,retain original and revise a supported choice in 
 science-grade-6,u05-5,133,routine,return written evidence cues without answers before independent revision,"review of science-grade-6 u04-5, planned only, 133 to 134 Valley; review of science-grade-6 u04-5 day 114",written,
 science-grade-6,u05-5,,term,wetland: land covered or saturated by water for part of the year,"review of science-grade-5 u06-1 day 101, Reed Bay constraint",planned,no
 science-grade-6,u05-5,,text,"Valley flood warning account, diagram and narration with transcript","133 and 134, withheld Item 2 plus separate power comparison on revision",planned,
-science-grade-6,u06-1,,model,"structure and function: the shape fits the job (a part, its job, who it helps)","review of science-grade-4 u06-2 day 99, cactus retrieval and card joint",planned,
-science-grade-6,u06-1,,model,"system-model: sensory input, brain processing and action","review of science-grade-4 u06-2 day 99, flower example",planned,
-science-grade-6,u06-1,,model,structure-function links roots and leaves to incoming resources,"review of science-grade-5 u02-1 day 18, oral plant matter retrieval with day 152 return",planned,
-science-grade-6,u06-1,,model,two arrow types for incoming light and a sensory signal,"review of science-grade-6 u01-3 planned only, provide both labels again",planned,
-science-grade-6,u06-1,,model,cause-and-effect and evidence displays,"review of science-grade-6 u05-1 planned only, supply displays again",planned,
-science-grade-6,u06-1,,model,connected parts in the warning system,"review of science-grade-6 u05-4 planned only, supply the links",planned,
-science-grade-6,u06-1,,routine,"rotating six heard, record sheet names who","review of science-grade-5 u01-3 day 9, collect all individual records",planned,
-science-grade-6,u06-1,,term,joint: where bones meet,139 card model,planned,yes
-science-grade-6,u06-1,,term,tendon: a link from muscle to bone,139 use with the joint images,planned,yes
-science-grade-6,u06-1,,term,blood vessel: a tube that carries blood,140 trace supply paths,planned,yes
-science-grade-6,u06-1,,case,"cactus roots and spines, flower light path, plant gain with little dry soil change",136 invented retrieval only,planned,
-science-grade-6,u06-1,,case,sprain and cut finger related recovery cards,137 invented practice,planned,
-science-grade-6,u06-1,,case,E136 cat's front leg with a mended crack,"invented for practice, exit only",planned,
-science-grade-6,u06-1,,case,E137 Priya's wrist cast and return to gripping a racket,"invented for practice, exit only",planned,
-science-grade-6,u06-1,,case,E138 stem closure by new material or dried sap,"invented for practice, exit only",planned,
-science-grade-6,u06-1,,case,E139 bending finger and pulling tendon,"invented for practice, exit only",planned,
-science-grade-6,u06-1,,case,E140 matching vessel and nerve paths in hand images,"invented for practice, exit only",planned,
-science-grade-6,u06-1,,text,A Medical Professional's View Inside the Body,"140 pages 1 to 2 link only, original foot pair as fallback",planned,
-science-grade-6,u06-2,,term,microscope: an instrument for viewing very small structures,141 use actual power and resolution,planned,yes
-science-grade-6,u06-2,,term,field of view: the area visible in one view,141 distinguish position from power,planned,yes
-science-grade-6,u06-2,,term,scale bar: a line showing a stated length in the specimen,141 to 147 use calibrated divisions,planned,yes
-science-grade-6,u06-2,,term,micrograph: an image made using a microscope,143 distinguish drawings and captured fields,planned,yes
-science-grade-6,u06-2,,term,organ: a body part with tissues working together,"143 nested structures, revise 146",planned,yes
-science-grade-6,u06-2,,term,organism: an individual living thing,142 whole pond organism and plant sample,planned,yes
-science-grade-6,u06-2,,term,signal from a receiving part to the brain,"review of science-grade-6 u01-3 planned only, rebuild in the bell example",planned,no
-science-grade-6,u06-2,,routine,Parallel wash-capacity check before any student wet handling,"review of science-grade-5 u05-2 day 89, verify before all microscope work",planned,
-science-grade-6,u06-2,,routine,retain original trials and separate invented fallback records,"review of science-grade-5 u06-3 day 107, apply to actual views and supplied drawings",planned,
-science-grade-6,u06-2,,investigation,"low and high power focus on plant stem, plant and pond comparisons",141 and 142 unscored practice,planned,
-science-grade-6,u06-2,,text,Cells across scales,"teacher fields with provenance, powers and scale bars, 143, 144 and 146",planned,
-science-grade-6,u06-2,,text,Where signals travel,144 image and reading comparison,planned,
-science-grade-6,u06-2,,text,Comparing cellular scales,146 image and reading comparison,planned,
-science-grade-6,u06-2,,case,bird hearing a bell and hand catching a ball,144 retrieval and 145 worked model,planned,
-science-grade-6,u06-2,,case,E141 Ana's prepared mushroom slice,"invented for practice, exit only",planned,
-science-grade-6,u06-2,,case,E142 moss leaf and three loose specks,"invented for practice, exit only",planned,
-science-grade-6,u06-2,,case,E143 long spotted units in a new tissue,"invented for practice, exit only",planned,
-science-grade-6,u06-2,,case,E144 branching cell with a long fiber,"invented for practice, exit only",planned,
-science-grade-6,u06-2,,case,E145 hiker choosing to lift a foot after feeling a sharp stone,"invented for practice, exit only",planned,
-science-grade-6,u06-2,,case,E146 pond plant leaf at two powers,"invented for practice, exit only",planned,
+science-grade-6,u06-1,136,model,"structure and function: the shape fits the job (a part, its job, who it helps)","review of science-grade-4 u06-2 day 99, cactus retrieval and card joint",written,
+science-grade-6,u06-1,136,model,"system-model: sensory input, brain processing and action","review of science-grade-4 u06-2 day 99, flower example",written,
+science-grade-6,u06-1,136,model,structure-function links roots and leaves to incoming resources,"review of science-grade-5 u02-1 day 18, oral plant matter retrieval with day 152 return",written,
+science-grade-6,u06-1,136,model,two arrow types for incoming light and a sensory signal,review of science-grade-6 u01-3 day 13,written,
+science-grade-6,u06-1,136,model,cause-and-effect and evidence displays,review of science-grade-6 u05-1 day 116,written,
+science-grade-6,u06-1,136,model,connected parts in the warning system,review of science-grade-6 u05-4 day 132,written,
+science-grade-6,u06-1,136,routine,"rotating six heard, record sheet names who","review of science-grade-5 u01-3 day 9, collect all individual records",written,
+science-grade-6,u06-1,139,term,joint: where bones meet,139 card model,written,yes
+science-grade-6,u06-1,139,term,tendon: a link from muscle to bone,139 use with the joint images,written,yes
+science-grade-6,u06-1,140,term,blood vessel: a tube that carries blood,"review of science-grade-6 u06-1 day 136, add the full term and map the route",written,yes
+science-grade-6,u06-1,136,case,"cactus roots and spines, flower light path, plant gain with little dry soil change",136 invented retrieval only,written,
+science-grade-6,u06-1,137,case,sprain and cut finger related recovery cards,137 invented practice; Day 137 uses only the sprain,written,
+science-grade-6,u06-1,136,case,E136 cat's front leg with a mended crack,"invented for practice, exit only",written,
+science-grade-6,u06-1,137,case,E137 Priya's wrist cast and return to gripping a racket,"invented for practice, exit only",written,
+science-grade-6,u06-1,138,case,E138 stem closure by new material or dried sap,"invented for practice, exit only",written,
+science-grade-6,u06-1,139,case,E139 bending finger and pulling tendon,"invented for practice, exit only",written,
+science-grade-6,u06-1,140,case,E140 matching vessel and nerve paths in hand images,"invented for practice, exit only",written,
+science-grade-6,u06-1,140,text,A Medical Professional's View Inside the Body,"Page 1 only, link from opener. Hide hand. Use original foot pair as fallback.",written,
+science-grade-6,u06-2,141,term,microscope: an instrument for viewing very small structures,141 use actual power and resolution,written,yes
+science-grade-6,u06-2,141,term,field of view: the area visible in one view,141 distinguish position from power,written,yes
+science-grade-6,u06-2,141,term,scale bar: a line showing a stated length in the specimen,"review of science-grade-6 u04-2 day 98, extend to specimen lengths",written,yes
+science-grade-6,u06-2,143,term,micrograph: an image made using a microscope,143 distinguish drawings and captured fields,written,yes
+science-grade-6,u06-2,143,term,organ: a body part with tissues working together,"143 nested structures, revise 146",written,yes
+science-grade-6,u06-2,142,term,organism: an individual living thing,142 whole pond organism and plant sample,written,yes
+science-grade-6,u06-2,144,term,signal from a receiving part to the brain,review of science-grade-6 u01-3 day 13,written,no
+science-grade-6,u06-2,141,routine,Parallel wash-capacity check before any student wet handling,"review of science-grade-5 u05-2 day 89, verify before all microscope work",written,
+science-grade-6,u06-2,141,routine,retain original trials and separate invented fallback records,"review of science-grade-5 u06-3 day 107, apply to actual views and supplied drawings",written,
+science-grade-6,u06-2,141,investigation,"low and high power focus on plant stem, plant and pond comparisons","Day 141 stem focusing, with supplied analysis when needed. Continue with day 142 comparison.",written,
+science-grade-6,u06-2,141,text,Cells across scales,Use calibrated teacher fields where available and label supplied drawings invented for practice.,written,
+science-grade-6,u06-2,144,text,Where signals travel,144 image and reading comparison,written,
+science-grade-6,u06-2,146,text,Comparing cellular scales,146 image and reading comparison,written,
+science-grade-6,u06-2,144,case,bird hearing a bell and hand catching a ball,144 retrieval and 145 worked model; Day 144 uses the bird only,written,
+science-grade-6,u06-2,141,case,E141 Ana's prepared mushroom slice,"invented for practice, exit only",written,
+science-grade-6,u06-2,142,case,E142 moss leaf and three loose specks,"invented for practice, exit only",written,
+science-grade-6,u06-2,143,case,E143 long spotted units in a new tissue,"invented for practice, exit only",written,
+science-grade-6,u06-2,144,case,E144 branching cell with a long fiber,"invented for practice, exit only",written,
+science-grade-6,u06-2,145,case,E145 hiker choosing to lift a foot after feeling a sharp stone,"invented for practice, exit only",written,
+science-grade-6,u06-2,146,case,E146 pond plant leaf at two powers,"invented for practice, exit only",written,
 science-grade-6,u06-3,,term,unicellular: one-celled,147 compare the whole pond organism with tissue samples,planned,yes
 science-grade-6,u06-3,,term,multicellular: many-celled,147 compare different tissues,planned,yes
 science-grade-6,u06-3,,term,nutrient: material an organism needs for growth or other life processes,151 nutrient level records,planned,yes
@@ -1344,3 +1344,57 @@ science-grade-6,u05-5,134,skill,"audit competing packages against fixed cost, si
 science-grade-6,u05-5,134,case,Marsh End daytime staffing offer,"Invented for practice, exit only.",written,
 science-grade-6,u05-5,134,case,Valley failed relay and surviving remote copy,"Invented for practice, withheld Item 2 revision.",written,
 science-grade-6,u05-5,135,none,Unit 5 end-of-unit assessment and private response,New Reed Bay assessment only. Reuse the Valley score without rescoring.,written,
+science-grade-6,u06-1,136,skill,distinguish an observed change from a proposed cause of healing,Date the original and mark uncertain connections,written,
+science-grade-6,u06-1,136,text,Tomas and the gap,Invented timeline and outline,written,
+science-grade-6,u06-1,136,model,warning chain linking sensor and warning center,review of science-grade-6 u05-3 day 127,written,
+science-grade-6,u06-1,137,text,Twelve dated cards,Invented timeline of support and movement,written,
+science-grade-6,u06-1,137,model,recovery timeline with observed changes and proposed interactions,review of science-grade-6 u06-1 day 136,written,
+science-grade-6,u06-1,137,skill,connect changing support and muscle strength to walking,Separate evidence of joining from evidence of movement,written,
+science-grade-6,u06-1,137,term,cast holds broken bone ends still,Tomas weeks two to ten,written,no
+science-grade-6,u06-1,137,term,muscle strength can change with use,Compare weeks eleven through fifteen,written,no
+science-grade-6,u06-1,138,model,Two possible bridges in the same foot gap,Invented proposals with different early locations,written,
+science-grade-6,u06-1,138,skill,ask for a closer observation that distinguishes two predictions,Contrast time and position before closure,written,
+science-grade-6,u06-1,138,routine,show predictions one at a time on boards,Check every response before the next prediction,written,
+science-grade-6,u06-1,139,term,skin protects the parts beneath it,review of science-grade-4 u06-4 day 109,written,no
+science-grade-6,u06-1,139,model,"structure and function: the shape fits the job, and so does the material",review of science-grade-2 u03-1 day 31,written,
+science-grade-6,u06-1,139,investigation,test a string pull at a pivot and compare arm positions,Apply joint mechanics to the foot model,written,
+science-grade-6,u06-1,139,text,Arm structures,Invented paired views after lesson 2,written,
+science-grade-6,u06-1,140,term,nerve: a carrier of signals,Trace from a receptor toward the brain,written,yes
+science-grade-6,u06-1,140,term,skin receptor responds to pressure,"review of science-grade-6 u01-3 day 13, extend the light example to skin",written,no
+science-grade-6,u06-1,140,model,two arrow types for input and signal,review of science-grade-6 u01-3 day 13,written,
+science-grade-6,u06-1,140,skill,align landmarks across medical images and diagrams at different scales,Distinguish inferred routes from resolved structures,written,
+science-grade-6,u06-1,140,text,Foot landmarks,Invented path drawing and fallback,written,
+science-grade-6,u06-1,140,model,class system model gains blood supply and nerve connections,review of science-grade-6 u06-1 day 136,written,
+science-grade-6,u06-1,140,routine,original-preserving revision,review of science-grade-6 u02-7 day 51,written,
+science-grade-6,u06-2,141,text,Focus steps and Length strips,Practice centering and compare a drawing to one segment,written,
+science-grade-6,u06-2,141,skill,plan a magnified view of a smaller structure,Record actual powers and mark unresolved details,written,
+science-grade-6,u06-2,141,material,hand lens,review of science-grade-6 u04-2 day 98,written,
+science-grade-6,u06-2,141,notation,ratio of image length to specimen length,"review of science-grade-6 u04-4 day 111, apply ratio language to length",written,
+science-grade-6,u06-2,141,routine,wipe and store eye protection after clearing hazards,review of science-grade-6 u05-2 day 121,written,
+science-grade-6,u06-2,142,investigation,compare prepared stem and pond slides with separate records,Unscored. Retain each slowest full time for day 147,written,
+science-grade-6,u06-2,142,routine,focusing order with clearance and fine focus only at high power,review of science-grade-6 u06-2 day 141,written,
+science-grade-6,u06-2,142,skill,distinguish a whole pond organism from a tissue sample in a field,Label source and unresolved features,written,
+science-grade-6,u06-2,142,notation,personal or supplied field label with assistance,Keep failed attempts and replacement fields separate,written,
+science-grade-6,u06-2,142,case,preserved stem and attached pond organism in paired fields,Invented drawings as fallbacks only,written,
+science-grade-6,u06-2,143,text,Image words,Use beside calibrated fields,written,
+science-grade-6,u06-2,143,text,Animal tissue fields,Supplied drawings distinguish channels from cell boundaries,written,
+science-grade-6,u06-2,143,model,cells within tissues within organs on the foot model,Preserve uncertainty about bone boundaries,written,
+science-grade-6,u06-2,143,skill,compare micrographs by pattern and calibrated scale,Keep specimen identity and evidence source,written,
+science-grade-6,u06-2,143,case,"stem, skin and bone field matches with mineral contrast",Invented fields if photographs unavailable,written,
+science-grade-6,u06-2,144,model,network of nerve cells with possible receiving contacts and outgoing fibers,Infer messages from reading evidence,written,
+science-grade-6,u06-2,144,text,Connections,"Bird arrows and linked network, movement lines saved for day 145",written,
+science-grade-6,u06-2,144,skill,separate visible branches from inferred signaling,Use both image and text,written,
+science-grade-6,u06-2,144,model,structure and function: the shape fits the job,review of science-grade-4 u06-2 day 99,written,
+science-grade-6,u06-2,144,term,hearing receptor responds to sound,"review of science-grade-6 u01-3 day 13, extend receiving role to sound",written,no
+science-grade-6,u06-2,145,case,a player sees a ball and chooses to catch it,Invented model for deliberate action,written,
+science-grade-6,u06-2,145,model,Tomas sees the next step and chooses a movement,Incoming and outgoing nerve paths added to the class system model,written,
+science-grade-6,u06-2,145,skill,revise one disputed connection with reading evidence,"Direction, endpoints and source",written,
+science-grade-6,u06-2,145,routine,original-preserving revision,review of science-grade-6 u02-7 day 51,written,
+science-grade-6,u06-2,145,term,incoming and outgoing signal directions relative to the brain,review of science-grade-6 u06-2 day 144,written,no
+science-grade-6,u06-2,146,model,"nested cells, tissues and organ across scales",review of science-grade-6 u06-2 day 143,written,
+science-grade-6,u06-2,146,skill,check a text claim against tissue edges and scale bar lengths,Annotate a supporting pattern or limit,written,
+science-grade-6,u06-2,146,routine,four histories with separate origin and activity entries,Retain for comparison on days 147 and 148,written,
+science-grade-6,u06-2,146,case,"dried stem, preserved skin, attached pond organism and mineral","Invented practice histories, separate from assessment samples",written,
+science-grade-6,u06-2,146,notation,a bar labeled 0.1 mm represents one tenth of a millimeter,review of science-grade-6 u06-2 day 141,written,
+science-grade-6,u06-2,146,term,magnification compares image length to specimen length,review of science-grade-6 u06-2 day 141,written,no
+science-grade-6,u06-1,136,term,vessel carries blood,Initial context for the gap. Day 140 names the blood vessel and traces its route.,written,no
