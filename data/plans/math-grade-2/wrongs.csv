@@ -1102,3 +1102,69 @@ s05-P88-pile,17,17,17,A,Counts fifteen groups of ten as individual pieces.
 s05-P88-why,Count each strip as one scrap.,,,A,Substitutes pieces for groups.
 s05-W89a,19,19,19,x,One short. Check the steps.
 s05-W89b,14,14,14,x,One too many. Check the removal.
+sC-90Fa,4,4+1-1,4,x,One short. Record the actual strategy.
+sC-90Fb,12,16-5+1,12,x,One too many. Listen for counting the start.
+sC-90S1,19,44-25,19,O,Combines the two givens with the wrong operation.
+sC-90S2,133,82+51,133,O,Combines the two givens with the wrong operation.
+sC-90S3,73,56+17,73,O,Combines the two givens with the wrong operation.
+sC-90S4,87,76+11,87,O,Combines the two givens with the wrong operation.
+sC-90S5,123,74+49,123,O,Combines the two givens with the wrong operation.
+sC-90S6,33,45-12,33,O,Combines the two givens with the wrong operation.
+sC-90S7,8,37-29,8,O,Combines the two givens with the wrong operation.
+sC-90S8,139,88+51,139,O,Combines the two givens with the wrong operation.
+sC-90S9,32 and 36,,,T,The two groups total only 68.
+sC-90S10,149,95+54,149,O,Combines the two givens with the wrong operation.
+sC-90S11,81,68+13,81,O,Combines the two givens with the wrong operation.
+sC-90S12,27,56-29,27,O,Combines the two givens with the wrong operation.
+sC-90S13,102,78+24,102,O,Combines the two givens with the wrong operation.
+sC-90S14,27,53-26,27,P,Uses the cue word alone.
+sC-90S15,129,98+31,129,P,Uses the cue word alone.
+sC-90T,66,39+27,66,Q,Stops at the first total.
+sC-90B1,84,64+21-1,84,x,Misses one.
+sC-90B2,66,60+9-3,66,L,Reverses the ones.
+sC-90B3,84,55+39-10,84,K,Loses the new ten.
+sC-90B4,53,89-37+1,53,x,Removes one too few.
+sC-90B5,78,36+14+28,78,R,Leaves out the last group.
+sC-90Wa,I carried.,,,S,Names a step without showing equal value.
+sC-90Ws,I borrowed.,,,S,Names a step without showing equal value.
+sC-91Fa,3,3+1-1,3,x,One short. Record the actual strategy.
+sC-91Fb,13,18-6+1,13,x,One too many. Listen for counting the start.
+sC-91M1,301,391-90,301,G,Wraps tens without exchanging a hundred.
+sC-91M2,798,708+90,798,G,Wraps tens without exchanging a hundred.
+sC-91M3,538,537+1,538,H,Changes a single one rather than a hundred.
+sC-91M4,772,773-1,772,H,Changes a single one rather than a hundred.
+sC-91H,10 ones,,,A,Use A only if the child counts ten single ones.
+sC-91W,400 as 4 ones,,,B,Treats the hundreds digit as ones.
+sC-91V,"6, 0, 5 ones",,,B,Reads digit faces as values.
+sC-91N1,89,,,C,Drops a place.
+sC-91N2,Forty-six,,,C,Drops the empty tens place.
+sC-91N3,8 + 6 + 3,,,D,Adds faces without units.
+sC-91N4,77,,,x,Omits the tens term.
+sC-91N5,100,,,C,Drops a zero.
+sC-91N6,One hundred,,,C,Reads the numeral without its last zero.
+sC-91N7,1 + 0 + 0 + 0,,,D,Uses the digit faces.
+sC-91CA,>,,,E,Chooses by tens despite unequal hundreds.
+sC-91RA,Tens first,,,E,Uses a lower place too early.
+sC-91CB,<,,,F,Reverses the sign after identifying the larger amount.
+sC-91RB,Hundreds only,,,x,Matching hundreds do not settle this pair.
+sC-91CC,>,,,x,Overlooks a tie.
+sC-91RC,Hundreds only,,,x,Matching hundreds do not settle this pair.
+sC-91CD,>,,,F,Reverses the sign after identifying the larger amount.
+sC-91RD,Hundreds only,,,x,Matching hundreds do not settle this pair.
+sC-91L,630 at the second space,,,M,Counts the starting tick as a step.
+sC-92Aa,78,49+39-10,78,K,Drops the new ten.
+sC-92Ab,74,70+5-1,74,L,Reverses ones.
+sC-92B,76,41+35,76,Q,Stops after joining.
+sC-92Ca,15 inches,,,V,Uses the wrong unit when the marks confirm an inch reference.
+sC-92Cb,17 cm,,,U,Starts at one and reads the far end.
+sC-92D,70,57+14-1,70,M,Counts the start as a space.
+sC-92Ea,7 + 8 + 3,,,D,Adds faces.
+sC-92Eb,646,647-1,646,H,Removes one instead of one hundred.
+sC-92Pa,41,40+6-5,41,L,Reverses ones.
+sC-92Pb,74,92-18,74,Q,Stops after one change.
+sC-92Pc,Uses a centimeter as an inch,,,V,Benchmarks with the wrong unit.
+sC-92Pd,10 inches,,,U,Reads from one through ten.
+sC-92Pe,40,98-59+1,40,M,Counts the start.
+sC-92Pf,3,3,3,B,Reads the face value.
+sC-92Pg,718,717+1,718,H,Changes the ones.
+sC-92X,696,606+90,696,G,Cycles tens without opening a hundred.
