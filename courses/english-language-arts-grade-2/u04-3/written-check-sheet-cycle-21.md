@@ -24,6 +24,8 @@ ___________________________________
 
 **Dictionary**
 
+Draft: affraid
+
 Look at the entry strip. Fix the draft. Mark what changed.
 
 ___________________________________
