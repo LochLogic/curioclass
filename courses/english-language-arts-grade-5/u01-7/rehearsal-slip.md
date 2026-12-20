@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
 unit: 1.7
 version: draft, not yet taught
 credit: ours
-teacher_note: Use a fresh copy for exit purpose. Keep the slip apart from the oral judgment.
+teacher_note: Use for rehearsal only. Issue the separate clock slip after the private reading.
 ---
 # My reading
 

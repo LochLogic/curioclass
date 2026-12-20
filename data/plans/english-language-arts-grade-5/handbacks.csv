@@ -60,8 +60,8 @@ from_day,to_day,what,where,minutes,error,note
 34,35,s01-X34,Return,10,AU,Restore the participle or order the actions using a fresh sentence.
 35,36,s01-X35,Return,5,Q,"Return both looks together. Pick a change that affects meaning, or replace a vague word precisely."
 35,36,s01-X35b,Return,0,Q,Return the listener note with the E35 rewrite in the same five-minute Return.
-36,37,s01-X36,Return,10,AP,"Play back or return a written phrase cue. Without audio, hear 12 private turns in eight minutes after a two-minute cue."
-37,42,s01-X37,Return,0,L,Return written notes within the first five minutes reserved for day 41 feedback. Route a separate five-minute supported source-note track. Receiving plan pending.
+36,37,s01-X36,Return,10,AP,"Without audio, give logistics only for two minutes. Hear 12 private turns in eight minutes. Give each cue after the turn. Keep all responses private until everyone is heard."
+37,42,s01-X37,Return,0,L,Return the source note and practice choice privately with the day 41 cues. Use the parallel Supported reading track for five minutes.
 25,26,s01-P25,Return,0,AW,Return this practice choice with the parallel priority cue.
 26,27,s01-P26,Return,0,N,Return this practice choice with the parallel priority cue.
 32,34,s01-P32,Return,0,U,Return this practice choice with the parallel priority cue.
@@ -785,3 +785,29 @@ from_day,to_day,what,where,minutes,error,note
 15,16,s01-P15-word,Word,0,AQ,Share the scheduled private word retry after written feedback.
 15,16,s01-P15-line,Word,0,AQ,Share the scheduled private word retry after written feedback.
 15,16,s01-P15-spell,Word,0,AQ,Share the scheduled private word retry after written feedback.
+23,24,s01-X23S1,Grammar,1,BB,Return both written cues privately during the board scan. Use the day 24 teaching group for letter comparison or a fresh blend.
+23,24,s01-X23S2,Grammar,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+24,25,s01-X24S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 25 teaching group for letter comparison or a fresh blend.
+24,25,s01-X24S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+25,26,s01-X25S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 26 teaching group for letter comparison or a fresh blend.
+25,26,s01-X25S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+26,27,s01-X26S1,Grammar,1,BB,Return both written cues privately during the board scan. Use the day 27 teaching group for letter comparison or a fresh blend.
+26,27,s01-X26S2,Grammar,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+27,28,s01-X27S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 29 teaching group for letter comparison or a fresh blend.
+27,28,s01-X27S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+29,30,s01-X29S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 30 teaching group for letter comparison or a fresh blend.
+29,30,s01-X29S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+30,31,s01-X30S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 31 teaching group for letter comparison or a fresh blend.
+30,31,s01-X30S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+31,32,s01-X31S1,Grammar,1,BB,Return both written cues privately during the board scan. Use the day 32 teaching group for letter comparison or a fresh blend.
+31,32,s01-X31S2,Grammar,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+32,33,s01-X32S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 34 teaching group for letter comparison or a fresh blend.
+32,33,s01-X32S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+34,35,s01-X34S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 35 teaching group for letter comparison or a fresh blend.
+34,35,s01-X34S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+35,36,s01-X35S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 36 teaching group for letter comparison or a fresh blend.
+35,36,s01-X35S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+36,37,s01-X36S1,Grammar,1,BB,Return both written cues privately during the board scan. Use the day 37 teaching group for letter comparison or a fresh blend.
+36,37,s01-X36S2,Grammar,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
+37,38,s01-X37S1,Recall,1,BB,Return both written cues privately during the board scan. Use the day 42 teaching group for letter comparison or a fresh blend.
+37,38,s01-X37S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.

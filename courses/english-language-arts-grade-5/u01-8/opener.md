@@ -17,7 +17,7 @@ Return the day 38 reading feedback for independent correction. Return the progra
 
 Offer a familiar and an unfamiliar audience. If the second audience cannot attend, use two audience-specific pieces with live questions. Give each child a new assigned speech for private preparation. A student may pass on public talk and use the private exchange. Keep discussion on fictional choices.
 
-Collect independent editing before feedback. Put language, discussion and reading evidence in separate rows of the same record. If a passage copy is missing, restore its exact filed version. Keep a component pending when the source or needed access is unavailable. Hear pending private turns during day 42 conferences.
+Collect independent editing before feedback. Put language, discussion and reading evidence in separate rows of the same record. If a passage copy is missing, restore its exact filed version. Keep a component pending when the source or needed access is unavailable. Return cues on day 42. Hear pending turns in the day 43 reading conferences.
 
 ## Lay out
 

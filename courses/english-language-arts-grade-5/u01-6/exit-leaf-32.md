@@ -7,7 +7,7 @@ credit: ours
 ---
 # Eggplant
 
-From the far side of the tree the word `stairs` was too small. She asked Tal to get the file of used paper. He ripped a sheet down the fold and handed her the bigger half.
+The porch now had two signs. In the morning there had been only one. Maren went down the steps to see if a person walking from the road could read either one. From the far side of the tree the word `stairs` was too small. She asked Tal to get the file of used paper. He ripped a sheet down the fold and handed her the bigger half.
 
 "I was going to take a picture of it," she said.
 

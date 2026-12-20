@@ -5,7 +5,7 @@ unit: 1.7
 version: draft, not yet taught
 credit: ours
 ---
-# Parts of a program note
+# Parts of a Program Note
 
 ## Where and when
 
@@ -20,4 +20,4 @@ The view helps a listener picture where Maren settles while Mom is at work.
 
 “a place with a view of the road”
 
-Source: Curio Class, *The Next Harvest*, “Kale”.
+Source: Curio Class, *The Next Harvest*, “Kale.”

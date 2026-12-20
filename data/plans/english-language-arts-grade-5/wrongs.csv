@@ -194,7 +194,7 @@ s01-X24,She improves it.,,,L,A claim has no relevant supporting detail.
 s01-X25,Leon wants to check a box on the envelope.,,,F,A comparison describes only one instance.
 s01-X25,The two characters do stuff.,,,O,A vague placeholder replaces a precise word.
 s01-X26,Mom shares the whole page.,,,B,An inference is unwarranted by the text.
-s01-X26,This shows kindness. The article says “born free and equal.”,,,L,A claim has no relevant supporting detail.
+s01-X26,This shows kindness. The article says “reason and conscience.”,,,L,A claim has no relevant supporting detail.
 s01-X27,Maren should paint the kitchen.,,,P,An informative ending introduces an unrelated claim.
 s01-X27,It helps with stuff.,,,O,A vague placeholder replaces a precise word.
 s01-X27,Before deciding Maren asks Leon about the stool.,,,AY,An introductory element is not separated.
@@ -893,3 +893,29 @@ s01-X20S1,"musicia, unity",,,BB,A misspelling remains after reference checking.
 s01-X20S2,vet only.,,,AQ,The reader guesses before completing decoding.
 s01-X21S1,"initia, material",,,BB,A misspelling remains after reference checking.
 s01-X21S2,fi only.,,,AQ,The reader guesses before completing decoding.
+s01-X23S1,"partia, facial",,,BB,A misspelling remains after reference checking.
+s01-X23S2,ter only.,,,AQ,The reader guesses before completing decoding.
+s01-X24S1,"socia, residential",,,BB,A misspelling remains after reference checking.
+s01-X24S2,pres only.,,,AQ,The reader guesses before completing decoding.
+s01-X25S1,"socia, initial",,,BB,A misspelling remains after reference checking.
+s01-X25S2,ed only.,,,AQ,The reader guesses before completing decoding.
+s01-X26S1,"impurit, insecurity",,,BB,A misspelling remains after reference checking.
+s01-X26S2,in only.,,,AQ,The reader guesses before completing decoding.
+s01-X27S1,"inequalit, inability",,,BB,A misspelling remains after reference checking.
+s01-X27S2,un only.,,,AQ,The reader guesses before completing decoding.
+s01-X29S1,"unofficia, inactivity",,,BB,A misspelling remains after reference checking.
+s01-X29S2,im only.,,,AQ,The reader guesses before completing decoding.
+s01-X30S1,"inequalit, unofficial",,,BB,A misspelling remains after reference checking.
+s01-X30S2,in only.,,,AQ,The reader guesses before completing decoding.
+s01-X31S1,"verdic, diction",,,BB,A misspelling remains after reference checking.
+s01-X31S2,pre only.,,,AQ,The reader guesses before completing decoding.
+s01-X32S1,"predic, dictionary",,,BB,A misspelling remains after reference checking.
+s01-X32S2,dic only.,,,AQ,The reader guesses before completing decoding.
+s01-X34S1,"verdic, dictation",,,BB,A misspelling remains after reference checking.
+s01-X34S2,con only.,,,AQ,The reader guesses before completing decoding.
+s01-X35S1,"dictat, contradict",,,BB,A misspelling remains after reference checking.
+s01-X35S2,pre only.,,,AQ,The reader guesses before completing decoding.
+s01-X36S1,"prospec, suspect",,,BB,A misspelling remains after reference checking.
+s01-X36S2,in only.,,,AQ,The reader guesses before completing decoding.
+s01-X37S1,"expec, inspection",,,BB,A misspelling remains after reference checking.
+s01-X37S2,re only.,,,AQ,The reader guesses before completing decoding.
