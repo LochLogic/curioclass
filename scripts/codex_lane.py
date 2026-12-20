@@ -1192,8 +1192,66 @@ class Lane:
         return steps, ''
 
     # ------------------------------------------------------------ git (the lead's step, done here)
-    def commit(self, course, msg, before, extra=()):
-        """extra: more path prefixes this commit may take (an in-lane read's stamp rows, STAMP_PATHS)."""
+    def keep_scope(self, course):
+        """Lemay 2026-12-19: a lane job never changes the scope's own columns of days.csv (every column but
+        stamp.LOWER_COLS). One changed cell turns the scope node red and blocks every unit plan, section and day under
+        it (SEL, then PE K-2 on 2026-12-19). Changed cells go back to HEAD's value and the proposal is kept in
+        build/lanes/<lane>/scope-proposals.csv for a scope pass; scope columns a job adds are dropped the same way.
+        Rows added or removed are left alone and logged."""
+        import stamp
+        rel = 'data/plans/%s/days.csv' % course
+        f = ROOT / rel
+        code, old = git('show', 'HEAD:' + rel)
+        if code or not f.exists():
+            return
+        raw = f.read_bytes().decode('utf-8')
+        bom, nlc = raw.startswith('\ufeff'), '\r\n' if '\r\n' in raw else '\n'
+        new_t, old_t = raw.lstrip('\ufeff').replace('\r\n', '\n'), old.lstrip('\ufeff').replace('\r\n', '\n')
+        if new_t == old_t:
+            return
+        low = set(stamp.LOWER_COLS)
+        N, O = list(csv.reader(io.StringIO(new_t))), list(csv.reader(io.StringIO(old_t)))
+        if not N or not O:
+            return
+        hn, ho = N[0], O[0]
+        if [r[0] for r in N[1:] if r] != [r[0] for r in O[1:] if r] or not set(ho) <= set(hn):
+            self.log('note: %s rows or scope columns were added or removed by the job; left as they are' % rel)
+            return
+        added = [h for h in hn if h not in ho and h not in low]
+        keep = [i for i, h in enumerate(hn) if h not in added]
+        oi = {h: i for i, h in enumerate(ho)}
+        props, out = [], [[hn[i] for i in keep]]
+        for rn, ro in zip(N[1:], O[1:]):
+            row = list(rn) + [''] * (len(hn) - len(rn))
+            for i, h in enumerate(hn):
+                was = ro[oi[h]] if h in oi and oi[h] < len(ro) else ''
+                if h not in low and row[i] != was:
+                    props.append([now(), course, row[0], h, was, row[i]])
+                    row[i] = was
+            out.append([row[i] for i in keep])
+        if not props:
+            return
+        buf = io.StringIO()
+        csv.writer(buf, lineterminator='\n').writerows(out)
+        t = buf.getvalue()
+        if not new_t.endswith('\n'):
+            t = t[:-1]
+        f.write_bytes((('\ufeff' if bom else '') + t.replace('\n', nlc)).encode('utf-8'))
+        pf = self.dir / 'scope-proposals.csv'
+        first = not pf.exists()
+        with open(pf, 'a', encoding='utf-8', newline='') as w:
+            cw = csv.writer(w, lineterminator='\n')
+            if first:
+                cw.writerow(['when', 'course', 'day', 'column', 'scope_value', 'proposed'])
+            cw.writerows(props)
+        self.log('kept the scope of %s: %d proposed cell change(s) put back, listed in %s'
+                 % (rel, len(props), pf.as_posix()))
+
+    def commit(self, course, msg, before, extra=(), scope=False):
+        """extra: more path prefixes this commit may take (an in-lane read's stamp rows, STAMP_PATHS). scope=True only
+        for a lead step, which may change the scope on purpose (keep_scope)."""
+        if not scope:
+            self.keep_scope(course)
         allowed = ('docs/courses/%s/' % course, 'data/plans/%s/' % course, 'courses/%s/' % course) + tuple(extra)
         with gitlock():
             while turn_held():
@@ -1485,7 +1543,7 @@ class Lane:
                 if kind == 'LEAD':
                     ok, out = self.lead_step(step)
                     if ok:
-                        self.commit(course, 'lead step %s %s' % (step['num'], step['detail'][:60]), {})
+                        self.commit(course, 'lead step %s %s' % (step['num'], step['detail'][:60]), {}, scope=True)
                         self.mark(key)
                     elif not self.wait_for_lead(key, 'lead step failed: %s\n%s' % (step['detail'], out[-2000:])):
                         return
