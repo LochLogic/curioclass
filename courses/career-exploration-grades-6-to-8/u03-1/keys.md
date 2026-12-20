@@ -39,6 +39,8 @@ Records: restore the mark, test ink against readability, report actual timing an
 
 Routes: Purchasing & Warehousing. A longer road can protect study time despite added travel.
 
+Q8 repair contrast: supervised paid work with related classes under one agreement is an apprenticeship. E43 fuel repair, for a day 43 miss: a fresh pair such as 12 miles using 3 gallons and 14 miles using 2 gallons; take the longer trip, it saved one gallon, with both totals cited.
+
 ## Day 45 independent checks, teacher only
 
 Data. Area 4 × 4 = 16 square feet. No town pay follows from the national median. Pace 14 seconds, stock 32 feet, fuel half as much, fee $54.
@@ -48,3 +50,5 @@ Choices. The trainee needs a high school diploma. The new fold passes both marks
 Records. Restore the date, compare visibility after the ink change with the tray change and adjust the next start from the actual retry. Units keep measurements comparable and prevent ordering the wrong quantity. Carry: a cook checks each ingredient against the recipe before cooking.
 
 Routes. Purchasing & Warehousing. Weigh less rehearsal noise against the extra mile.
+
+Q8 independent notices. The repair shop notice is an apprenticeship. Six terms at three a year is two years, two-year study.
