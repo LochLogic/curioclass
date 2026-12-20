@@ -1,0 +1,24 @@
+STATUS: PASS
+Line: unit music-grades-9-to-12 17
+
+I read docs/courses/music-grades-9-to-12/s17.md in full along with its merged view, and checked it against the frame's unit 17 row, the Level 4 mid-year and year-end rows, the scope's unit 17 entry, days.csv 537 to 560 plus 582, 605, 632, 635 and 637 (all columns), the mu-g11 read, express and respond rows and the mu-g12-criticism row, the words-file lines, APPROACH, STANDARD and UNIT-PLAN. unitplan.py check prints PASS. The checkpoint (545), the end-of-unit day (556), the respond days (546 and 557), the retrieval on days 538 and 539, the delivery to readers (552) as practiced, not claimed, and the day 558 mid-year practice all agree. I opened the sources myself: they support León's Stride (New York Philharmonic commission, Pulitzer 2021), Sowande's African Suite (1944, "Joyful Day" on a melody by Ephraim Amu, per Utah Symphony | Utah Opera) and the Chopin Op. 28 set (1838 to 1839). The September 2026 premiere of Imágenes mestizas is true, but the page the plan cites does not show it. The sample's facts on Op. 28 No. 15 (C-sharp minor B section from bar 28, A-flat respelled as G-sharp) are correct. No FIRM.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/music-grades-9-to-12/s17.md:26 | SOFT | data-agreement | The plan's words (review, analysis, interpret, evaluate, evidence) follow the progression row mu-g12-criticism but leave out its `peer`. The frame's row has `reader` where the progression has `interpret` (see "For the layer above"). | Add `peer` (a peer's score beside the look-for card, "As a peer, I name the look-for ___, not the maker."). |
+| docs/courses/music-grades-9-to-12/s17.md:21, :126 | SOFT | source | "New York Philharmonic premiere of *Imágenes mestizas*, September 2026": the tanialeon.com home page does not mention it. Her news page (tanialeon.com/news) and Bachtrack's listing (29 September 2026) do. | Cite `https://www.tanialeon.com/news/new-york-philharmonic-announces-commission-and-world-premiere-of-tania-leons-imagenes-mestizas` in field 10 for that line. |
+| docs/courses/music-grades-9-to-12/s17.md:71 | SOFT | other | Day 556 gives 35 minutes to "final polish/verification" of the set it scores, so the scored product is still being changed in the scoring period (UNIT-PLAN field 5). The set was revised on day 553 and filed on day 555. | Make day 556's 35 minutes a check of the filed set only (cited marks verified against the score, no rewriting), or a short written defense of one review's evaluation on a fresh prompt. |
+| docs/courses/music-grades-9-to-12/s17.md:71 | SOFT | other | "Baseline look: day 545 Review 1" uses the scored checkpoint, not an observation in the first practice days, and days.csv gives unit 17 no baseline day. | See the data fix below; then write "Baseline look: day 541 analysis notes in rotating groups, compared with day 556". |
+| docs/courses/music-grades-9-to-12/s17.md:71 | SOFT | source | Day 554's unseen Chopin Op. 28 No. 20 is "played from the teacher's device", but no recording or rights line is named. | Name a recording on the IMSLP Op. 28 page with a public domain or CC line, and record it in field 10. |
+
+Counts: 0 FIRM, 5 SOFT.
+Data fixes for the lead: days.csv day 541, note: append "Baseline look (APPROACH Growth): the review-analysis look-for, rotating groups, met, partly or not yet."
+For the layer above: frame.md line 287 (unit 17 Words) has "review, reader, evidence, peer, evaluate, analysis", but the progression row mu-g12-criticism (data/progressions/arts.csv, words column) has "review; analysis; evaluate; interpret; peer; evidence". The progression is the top layer, so the frame should read "review, analysis, evaluate, interpret, peer, evidence" (or the owner adds "reader" to the progression row).
+Checked / not checked:
+- Checked: unitplan.py PASS; days 537 to 558 against the Day list and fields 4, 5 and 7; the frame's three look-fors; the short path (545 and 546 not held); "No. 20 … studied nowhere else" (grep finds it only in s17); the revisit lines (León in unit 7, Sowande in unit 5, Chopin in unit 8: frame lines 277, 275 and 278).
+- Timing: day 556 is 3+5+35+2 = 45; the delivery on day 552 is 3+5+32+5 = 45 and is not scored; the respond days are 3+5+27+7+3 = 45 with 3 groups.
+- Sources I opened: tanialeon.com, the usuo.org Sowande note, the IMSLP Op. 28 page (dates; the score rows were cut off), and a web search for the León premiere.
+- Not checked: the Chopin PDF; whether the Op. 28 scores are public domain on the IMSLP page itself (Chopin died 1849, so they are from memory).
+The read found 0 FIRM. This is a no-edit final: nothing was changed.
+
+<!-- read-hashes {"unit:music-grades-9-to-12:17": {"docs/courses/music-grades-9-to-12/s17.md": "2d527a3b02e1ff85"}} -->
