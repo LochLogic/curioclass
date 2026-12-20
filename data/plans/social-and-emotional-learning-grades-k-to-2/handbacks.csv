@@ -22,3 +22,11 @@ from_day,to_day,what,where,minutes,error,note
 18,20,s02-E1,return,1,,Give watched cues only after all groups finish. Use fan repair. Return privately to all. Scan simultaneous retries. Leave unheard steps blank.
 19,20,s02-E1b; s02-E2a; s02-E2b; s02-E3a; s02-E3b; s02-E5a; s02-E5b; s02-E4; s02-E6; s02-E7; s02-E8; s02-E9,return,2,,"Return remaining watched cues and page. Match to fan, ticket, leaf or music. All returns share five minutes in Groups response then one minute for revisions. Return privately to all. Scan simultaneous retries. Leave unheard steps blank."
 21,22,sC-E211; sC-E212; sC-E213,return,3,,Privately return the helper page and spoken step cues. Dot the revision and replay both turns in pairs. Keep the original marks for grouping.
+23,24,s03-X23a; s03-X23b; s03-X23c,own,5,,"Scan private replays before grouping. Contrast apron and fold, study and patch, repair and wait. Give everyone a retry. Leave unheard steps blank."
+24,25,s03-P24a; s03-P24b; s03-X24a; s03-X24b,own,5,,Return slips face down during warm-up. Retry sign and two covered signals. Give everyone a retry. Leave unheard steps blank.
+25,26,s03-X25a; s03-X25b; s03-X25c,own,5,,"Return marks privately and replay sign, then start a replacement. Give everyone a retry. Leave unheard steps blank."
+26,27,s03-X26a; s03-X26b; s03-X26c,own,5,,"Retry action, helper and spacing. Hide cue before solo tries. Give everyone a retry. Leave unheard steps blank."
+27,28,s03-X27a; s03-X27b,own,4,,One minute of setup in Together precedes four minutes on the path. Scan everyone before giving feedback. Give everyone a retry. Leave unheard steps blank.
+28,30,s03-E1a; s03-E1b,return,1,,Return watched cues after all checks. Rehearse with folding screen. Give everyone a retry. Leave unheard steps blank.
+28,30,s03-X28a; s03-X28b,return,1,,Revisit private spiral marks with the folding screen. Give everyone a retry. Leave unheard steps blank.
+29,30,s03-E1c; s03-E1d; s03-E2; s03-E3; s03-E4a; s03-E4b; s03-E5a; s03-E5b; s03-E6a; s03-E6b,return,2,,Return check and remaining watched cues privately. Include process needs. Practice in parallel and revise. Give everyone a retry. Leave unheard steps blank.

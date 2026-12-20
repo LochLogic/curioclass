@@ -120,3 +120,50 @@ sC-X22b,Teacher,,,F,Treats found property like class supplies.
 sC-X22b,Nurse,,,E,A found scarf is not a hurt.
 sC-X22c,“I’m in charge of the pins.”,,,A,Takes a role without asking.
 sC-X22c,“Can I have that ball to keep?”,,,I,Seeks the object alone.
+s03-X23a,Fix the cart with the wheel.,,,B,Uses a picture for another job.
+s03-X23b,Wears yellow.,,,A,Names clothing alone.
+s03-X23c,The cart will be out of the way.,,,E,Gives only a benefit.
+s03-P24a,Draws before choosing.,,,J,Reverses the order.
+s03-P24b,Chooses and says the job ends there.,,,C,Explicitly stops before drawing.
+s03-X24a,Pockets both.,,,D,Hides the event.
+s03-X24b,A fair game alone.,,,E,Gives only a benefit.
+s03-X25a,It was like that.,,,D,Hides the event.
+s03-X25b,The maze will work again.,,,E,Gives only a benefit.
+s03-X25c,Wear boots.,,,A,Names clothing alone.
+s03-X26a,Just say I can.,,,F,Offers words alone.
+s03-X26b,Jo should finish alone.,,,G,Rules out a helper.
+s03-X26c,Two rushed taps together.,,,K,Keeps the rushed pace.
+s03-X27a,Say I can do it and stop.,,,F,Offers words alone.
+s03-X27b,Bea should do it alone.,,,G,Rules out a helper.
+s03-E1a,Just believe you can.,,,F,Offers words alone.
+s03-E1b,Finish alone.,,,G,Rules out a helper.
+s03-X28a,A cheer alone.,,,F,Offers words alone.
+s03-X28b,Nobody.,,,G,Rules out a helper.
+s03-E1c,Just believe you can.,,,F,Offers words alone.
+s03-E1d,Finish alone.,,,G,Rules out a helper.
+s03-E2,Marks the blue shirt alone.,,,A,Names clothing alone.
+s03-E3,Page B covers the tear.,,,B,Uses a picture for another job.
+s03-E4a,Found it bent.,,,D,Hides the event.
+s03-E4b,The adult can fix it.,,,E,Gives only a benefit.
+s03-E5a,An I can bubble alone.,,,F,Offers words alone.
+s03-E5b,Jin alone.,,,G,Rules out a helper.
+s03-E6a,Pause tip.,,,L,Exchanges the two causes.
+s03-E6a,Drink break.,,,M,Picks the unrelated event.
+s03-E6a,It worked on the first try.,,,H,Explicitly denies earlier attempts.
+s03-E6b,Repeated tries.,,,L,Exchanges the two causes.
+s03-E6b,Drink break.,,,M,Picks the unrelated event.
+s03-E6b,The tip did nothing.,,,I,Explicitly denies help.
+s03-X30a,Shows the hat alone.,,,A,Names clothing alone.
+s03-X30b,Patch a hole.,,,B,Uses a picture for another job.
+s03-X30c,Draws first.,,,J,Reverses the order.
+s03-X30d,Explicitly stops after picking.,,,C,Explicitly stops before drawing.
+s03-X30e,Roll it up to hide it.,,,D,Hides the event.
+s03-X30f,A fresh poster alone.,,,E,Gives only a benefit.
+s03-X30g,I can alone.,,,F,Offers words alone.
+s03-X30h,Finish alone.,,,G,Rules out a helper.
+s03-X30i,First try.,,,H,Explicitly denies earlier attempts.
+s03-X30i,Brush tip.,,,L,Exchanges the two causes.
+s03-X30i,Drink.,,,M,Picks the unrelated event.
+s03-X30j,The tip did nothing.,,,I,Explicitly denies help.
+s03-X30j,Many tries alone.,,,L,Exchanges the two causes.
+s03-X30j,Drink.,,,M,Picks the unrelated event.
