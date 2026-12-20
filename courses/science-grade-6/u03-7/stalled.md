@@ -10,7 +10,7 @@ credit: ours
 
 Invented for practice.
 
-Earlier outlook • precipitation favored with advancing moist air.
+The sea lies west of this station. Earlier outlook • precipitation favored with advancing moist air.
 
 | Step | Wind from | Air | Pressure | Warm edge |
 | --- | --- | --- | --- | --- |
