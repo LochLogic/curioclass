@@ -136,6 +136,12 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   PC to main often so re-reads see the fixes. Long runs live in scheduled tasks, never in a session that can end, and
   each Codex run gets its own temp folder. Raise this before any scale-up.
 
+- **Rendered images are reviewed at the end** (Lemay, 2026-12-19). Every image a page renders (SVG figures, pictures,
+  diagrams) gets one curriculum-wide quality review at the end, as its own effort, so the drawing can be done well in
+  one pass. Until then a read does not judge how a figure looks and does not redraw one: crude art is not a FIRM and
+  does not block a pass. An image that is wrong in fact, or that contradicts its key or the day, is still a content
+  FIRM, as before.
+
 ## Course chain (every subject outside the core four, since 2026-12-08)
 
 - **Each chain course is a tree of layers,** worked top down: its progression node, frame, scope and sequence (with

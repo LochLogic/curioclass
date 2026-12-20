@@ -1,0 +1,29 @@
+STATUS: PASS
+Line: section science-grade-5 5.1
+
+Read cold: the section plan docs/courses/science-grade-5/u05-1.md in full, all 14 pieces in courses/science-grade-5/u05-1/ (opener, family, anchor-records, anchor-landscape.svg, component-cards, action-strips, evidence-notes, held-exits, held-profile-86.svg, exit-key, record, score-record, readiness, readiness-key, climate-support, climate-support-key, ocean-cards), and the four days. I judged them against s05.md, the days.csv rows 85 to 88, and the items, wrongs, handbacks, materials and sources rows. Days, kinds, goals, codes, exits, minutes, error letters, hand-backs, the day-84 readiness route and the family note agree with the layers above. Two faults in the pieces were FIRM and are fixed. Mechanical checks were clean before and after the fixes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| action-strips.md:12-19 | FIRM | key | The four strips printed top to bottom in the correct order (approach, rise, clouds/rain, continue). Cut apart, they hand each child the answer to s05-P86 (order the strips) and to the day 87 hidden-stage predictions. | Reprinted as four separate one-cell strips in a scrambled order. d086 Before class now says to mix each set before handing out. |
+| readiness-key.md:17 | FIRM | other | It said "three fresh oral comparisons on 86". The plan, handbacks.csv, climate-support-key.md and d086 make the last 3 minutes a written paper comparison (P86-recheck, "Chosen record and reason"). 30 oral turns in 3 minutes is also impossible for one adult. | Changed to "three on a fresh paper comparison on 86". |
+| component-cards.md:15-22 (used d085) | SOFT | handoff | The card prints "Air occupies space, even when unseen" and the bag reminder ("the bag is not empty"). These answer the day 85 Warm-up item K85-air if the cards are on desks during the recall. | d085 Before class now says to hand out the cards at Together. |
+| anchor-records.md, component-cards.md:28 | SOFT | content | Tag "air continues beyond ridge" is labeled an observation tag, but no printed record observes continuing air. It is an inference supported by the drier east. | None made. The days present it as the claim to support with an observation. |
+| anchor-records.md | SOFT | ladder | The "west/east records" the days say to read are one sentence plus a schematic. Teaching works but the evidence is thin. | None made. A later pass could add a short invented labeled west/east record. |
+| ocean-cards.md | SOFT | other | The three teacher-only cards closely mirror the X88 exit cases (sand along a harbor, drifting animals, coastal vs inland seasons). Fine as held-in-reserve cases, but they must not be used as practice. | None made. d088 and opener already say keep them out of practice. |
+| u05-1.md section 6 day 85 | SOFT | other | The section plan has day 85 reviewing "day 23" and "day 1" teaching while section 5 says the earlier jar and container work are planned only. The day follows the plan. | None made. See "For the layer above". |
+
+Counts: 2 FIRM, 5 SOFT (before the fix pass; 0 FIRM remain).
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: SOFT only. (1) Data item s05-K86-arrow steps say "Review the jar system-model", while u05-1.md section 5 and opener.md say the jar model is planned only and must be explained directly. Suggest rewording the step to "Explain the system-model convention: a boundary selects parts and arrows show actions." (2) Unit plan goal map day 85 sets the exit shape as "comparing both anchor records", and DEFAULTS.md asks for a new case. E85 re-describes the anchor wide and close views. Accepted as the unit plan's choice for a hook day with descriptive feedback only.
+For the layers below: Days: d086 Together has only one extension item for 7 minutes for the children not in the gap group (SOFT, thin solo work). d088 P88 gives the three exit action words in the same groupings as X88 (exit passable by recognition, SOFT). Both are listed in the days report.
+Checked / not checked:
+- Checked: days, goals, kinds, codes, minutes (5/8/8/12/5/7; 5/10/10/13/7; 5/10/2/17/4/7; 5/10/6/14/3/7, each 45), Show lines, I1 to I4, hand-backs both ways, error letters, exit and practice shapes, family note English and Spanish, Blue Marble facts and credit (December 7, 1972, AS17-148-22727), safety (no equipment), US spelling, no em dashes.
+- Not checked: the live NASA, NPS, NOAA pages (not opened); no CSV edited.
+The read found 2 FIRM. Fixed and re-checked:
+1. action-strips.md reprinted in scrambled order; d086 Before class says to mix each set.
+2. readiness-key.md "oral" changed to a paper comparison.
+Checks after fixes: clean
+
+<!-- read-hashes {"section:science-grade-5:5.1": {"courses/science-grade-5/u05-1/action-strips.md": "937d5aab0b259e31", "courses/science-grade-5/u05-1/anchor-records.md": "1b45ce9a8f48291f", "courses/science-grade-5/u05-1/climate-support-key.md": "a1e377bbc26bb6b8", "courses/science-grade-5/u05-1/climate-support.md": "f61ecf956ba4adfc", "courses/science-grade-5/u05-1/component-cards.md": "d1f62ade96497bbb", "courses/science-grade-5/u05-1/evidence-notes.md": "4ab76a5ba250cce8", "courses/science-grade-5/u05-1/exit-key.md": "db4c251469bbd2dd", "courses/science-grade-5/u05-1/family.md": "567b40641a3cf69f", "courses/science-grade-5/u05-1/held-exits.md": "0185b0ac1c29b57c", "courses/science-grade-5/u05-1/ocean-cards.md": "e185e921d23bb447", "courses/science-grade-5/u05-1/opener.md": "670b5328f00f2619", "courses/science-grade-5/u05-1/readiness-key.md": "b31ef0963b31f8fc", "courses/science-grade-5/u05-1/readiness.md": "785b4f35e03334fd", "courses/science-grade-5/u05-1/record.md": "4494d6b6ca9e9045", "courses/science-grade-5/u05-1/score-record.md": "ee41722253d4dc0d", "docs/courses/science-grade-5/u05-1.md": "fd950d91dca1b03a"}} -->
