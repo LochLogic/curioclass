@@ -18,8 +18,8 @@ The limestone contains marine shell fossils. Separate dating places limestone de
 
 ## Surface records
 
-Groundwater carries dissolved limestone through microscopic cracks into an underground cave. Flowing water carries grains, moving ice carries blocks and wind carries sand.
+**Panel 1.** Groundwater carries dissolved limestone through microscopic cracks into an underground cave. Flowing water carries grains, moving ice carries blocks and wind carries sand.
 
-A landslide reshapes a slope in seconds. A quake shifts the ground in seconds. An eruption builds a cone in days. An impact digs a crater in seconds.
+**Panel 2.** A landslide reshapes a slope in seconds. A quake shifts the ground in seconds. An eruption builds a cone in days. An impact digs a crater in seconds.
 
-A regional reconstruction shows a mountain belt growing over millions of years. Global maps show repeated plate rearrangements and ridge formation over billions of years.
+**Panel 3.** A regional reconstruction shows a mountain belt growing over millions of years. Global maps show repeated plate rearrangements and ridge formation over billions of years.
