@@ -92,3 +92,55 @@ Invented observations, assumed classroom speeds, actual instrument condition and
 | 103 | 0 | 2 | 0 |
 | 143 | 1 | 2 | 0 |
 | **Total** | **1** | **11** | **0** |
+
+## Fixes applied (2026-12-14)
+
+- 143 FIRM applied. Section 6.2 line 28 prescribed a drawing despite s06 line 94. Day 141 now reserves a third nonhuman skin field. Day 143 uses it with the calibrated stem, a private pair-specific key and a separately recorded drawing fallback (original day lines 19 and 51, case lines 11 to 15).
+- 103 SOFT applied. E102 offset is S, total as annual rate T and ignored slowing U. Day 103 compares sliding, meeting and widening. Day 104 still divides across years. O and M keep their original meanings. P102 uses V and P96 uses T.
+- 67 SOFT partly applied. The paragraph key checks the phrase, moving drops, vibrating ice and cup limit separately from the mist ticket. Mapped both missing parts to s03-P67 in days.csv holds and section field 7. Left shows unchanged because plan.py restricts it to exits and end-of-unit items. P67 is collected practice.
+- 5 SOFT applied. Share keeps the two runs private until day 6 and hides the marks, cards and headings before E5.
+- 103 SOFT applied. Ten years now requests a plate-motion explanation including each average yearly change. Require compression with 4 mm/year up and stretching with 2 mm/year down.
+- 40 SOFT applied. Return E39 privately at the start. Recover or plot all eight lengths before P40-1. Duplicate the completed first strip for eight minutes of repair, leaving ten independent minutes.
+- 67 SOFT applied. Paper applies to the phase trace and cup review. Use supervised gauges when safe, dated observations if needed and no collection credit for invented entries.
+- 5 SOFT applied. The cards vary lighting on one side while the other stays off. The mixed preview remains.
+- 40 SOFT applied. Divider supplies the case. The slip receives the drawing in every version.
+- 5 SOFT applied. Registered sensor versus source as I and missing the simultaneous change as J, with reset and inventory cues.
+- 143 SOFT applied. Registered reversed nesting as L and traced cell inside tissue inside organ.
+- 143 SOFT applied. Restored quotation marks and the 30 ? 30 seconds calculation, also on the edited day 141.
+
+### Key-line scan
+
+Scanned 458 piece files, excluding days and key-* files, for ?Key:?, ?Answer:? and ?Right answer? without regard to case. No matching files, 0 moved and 0 left. Keep teacher openers private. The Bone card route is covered for retrieval.
+
+### Gate counts
+
+The unchanged course had 0 failing lines. The final course gate exited 0 with 0 failing lines, 0 new failing findings, 62 new note lines and 0 new orphans. No baselined course debt by rule. The notes include practice-only letters, updated page counts and plan word counts. The shared index-reports and plan-links checks exited nonzero on both runs. The shared link snapshot preceded the repair of 8 missing links. Generated those links with plan_facts and verified all 40 course plan links separately, with 0 mismatches. Course plan, unit plan, printday and keypages checks passed.
+
+The sandbox produced no page counts for 38 student pages or pieces. The outside-sandbox gate request was rejected. The runner still needs to verify print fit, including changed slips. Timing was checked on paper only.
+
+### For the lead: sweep
+
+- Unit plan and section plans, science 3. Check every window or outdoor station for an explicit shelter stop before assigning observers, on both teacher and student pages. The day 57 fault recurred in the shared routine from days 55 to 83. The 28 station days exclude day 75.
+- Section plan and pieces, science 6.2 and 6.4. Check that every reserved micrograph survives practice unused, a drawing fallback is identified separately, and a masked or relabeled picture does not repeat the practice geometry.
+- Section plan and day, science 5.2. Count all parallel turns and reserve the complete cleanup interval. Day 120 remains 50 minutes. Day 153 still requires successful rehearsal of disposal and eyewear care in two minutes or paper from the start.
+- Section plans and data. Check matching error letters against the actual claim, including unscored practice. Check stems against response locations and keys. Verify whether source measurements cover a region or a summit.
+- Data. The shows field excludes collected practice. Keep the separate paragraph evidence visible and consider supporting these links in the schema.
+
+### For the lead: read again
+
+Version changes across the two samples follow. Practice changes are included so the teacher keys can be checked together. No read was filed.
+
+- s01-P5-2, s01-P5-3
+- s02-P18-0, s02-P18-1, s02-P18-3, s02-X40
+- s03-P67
+- Day 74 student safety text shares the check page. Reread s03-P74-P1, s03-P74-P2, s03-P74-W, s03-X74-EP1, s03-X74-EP2 and their scored counterparts s03-P1, s03-P2, s03-W, s03-EP1, s03-EP2. Assessment prompts and scores are unchanged.
+- s04-P92, s04-P96, s04-P102, s04-X102, s04-P103, s04-X103
+- s05-P120b, s05-X120
+- s06-P143c, s06-X143, s06-P153b, s06-X153
+
+### Ledger for the lead
+
+- Day 92. Describe the Everest case and skill as a regional displacement and annual estimates from survey stations. Replace the pending source note with U4S00. Pine Dome is a separate invented example. Keep the invented Mount Tarn summit.
+- Day 143. Record the reserved third skin micrograph against the stem. Keep the long spotted units only as invented drawing analysis.
+- Day 153. Note the irregular, notched leaf and masked return in E153. Retain the onion comparison as practice.
+- No ledger writes. No unresolved browser checks.

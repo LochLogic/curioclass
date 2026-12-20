@@ -89,3 +89,58 @@ The five lessons credit units 6.2 through 6.6, lessons 1, 4, 1, 3 and 11 respect
 | **All** | **3** | **12** | **0** |
 
 Course gate before writing returned 0 with zero failing course lines and no new lines reported. It stored the unchanged baseline. Of 17 checks, `index-reports` and `plan-links` exited nonzero. The counts above are reader findings. Only this report was written.
+
+## Fixes applied (2026-12-14)
+
+- 57 FIRM applied. Original lines 23 and 95 allowed window work during storms. Both stations stop for thunder, lightning, storms or warnings. Leave equipment and follow school shelter procedures away from windows and doors. Updated the shared routine on all 28 station days using [U3S27](https://www.cdc.gov/lightning/safety/index.html).
+- 153 FIRM applied. Section 6.4 line 49 and both figures at line 15 now distinguish the exit from onion practice. Reserved an irregular leaf with a fixed notch and left corner, masked right side and returning inner edge. B fits both views. The model supplies selective passage.
+- 120 FIRM applied. Day lines 39 to 45 now respect section 5.2 line 50. Final two group minutes allow fitting and stop marking, then two parallel 30-second turns per tray. Six reserved minutes cover remaining turns (1), tables and eyewear (2) and washing (3). Use paper if rehearsal fails.
+- 92 SOFT applied. Replaced U4S00 with the [regional survey bulletin](https://zrzyt.hunan.gov.cn/zrzyt/tslm/ywgz/chgis/201608/t20160823_4397451.html). Distinguished the April shift with negligible height change from the 2005 to 2015 trends throughout the shared card sequence. Mount Tarn remains invented.
+- 18 SOFT applied. Post summed rated bounds. Compare the absolute gap, flag equality and smaller gaps, and leave reliability open for missing ratings. Display steps remain separate.
+- 153 SOFT applied. Use photographs only for the same onion field with both conditions labeled at matching scale. Otherwise use the announced drawings. Preserve unknown times and powers.
+- 120 SOFT applied. The keep line has two spaces. Require speed alone, depth and travel fixed, and vertical climb above rest at shore. Equipment and shore position are additional controls.
+- 57 SOFT applied. Archive choices covers the weather log only. The sunny-day rows precede the invented sidewalk backup for failed site readings.
+- 18 SOFT applied. Listeners flag missed links privately. Check flags for retells during the last 30 seconds of pair time.
+- 92 SOFT applied. Copy the actual event and both dated rates from the master before sorting. Pine Dome is a separate example.
+- 153 SOFT applied. Cover the Bone route after the vessel until the first trace. Reveal for checking and mark the crossing.
+- 18 SOFT applied. P18-0 and P18-1 omissions now receive feedback only. The two-change comparison is R.
+- 92 SOFT applied. Registered event versus annual interval as R with an event-date and per-year cue.
+- 120 SOFT applied. Registered an absent rest reference as K and trace both rises from their own starting lines.
+- 153 SOFT applied. Registered unmatched fields as M and check the same corner at the same power.
+
+### Key-line scan
+
+Scanned 458 piece files, excluding days and key-* files, for ?Key:?, ?Answer:? and ?Right answer? without regard to case. No matching files, 0 moved and 0 left. Keep teacher openers private. The Bone card route is covered for retrieval.
+
+### Gate counts
+
+The unchanged course had 0 failing lines. The final course gate exited 0 with 0 failing lines, 0 new failing findings, 62 new note lines and 0 new orphans. No baselined course debt by rule. The notes include practice-only letters, updated page counts and plan word counts. The shared index-reports and plan-links checks exited nonzero on both runs. The shared link snapshot preceded the repair of 8 missing links. Generated those links with plan_facts and verified all 40 course plan links separately, with 0 mismatches. Course plan, unit plan, printday and keypages checks passed.
+
+The sandbox produced no page counts for 38 student pages or pieces. The outside-sandbox gate request was rejected. The runner still needs to verify print fit, including changed slips. Timing was checked on paper only.
+
+### For the lead: sweep
+
+- Unit plan and section plans, science 3. Check every window or outdoor station for an explicit shelter stop before assigning observers, on both teacher and student pages. The day 57 fault recurred in the shared routine from days 55 to 83. The 28 station days exclude day 75.
+- Section plan and pieces, science 6.2 and 6.4. Check that every reserved micrograph survives practice unused, a drawing fallback is identified separately, and a masked or relabeled picture does not repeat the practice geometry.
+- Section plan and day, science 5.2. Count all parallel turns and reserve the complete cleanup interval. Day 120 remains 50 minutes. Day 153 still requires successful rehearsal of disposal and eyewear care in two minutes or paper from the start.
+- Section plans and data. Check matching error letters against the actual claim, including unscored practice. Check stems against response locations and keys. Verify whether source measurements cover a region or a summit.
+- Data. The shows field excludes collected practice. Keep the separate paragraph evidence visible and consider supporting these links in the schema.
+
+### For the lead: read again
+
+Version changes across the two samples follow. Practice changes are included so the teacher keys can be checked together. No read was filed.
+
+- s01-P5-2, s01-P5-3
+- s02-P18-0, s02-P18-1, s02-P18-3, s02-X40
+- s03-P67
+- Day 74 student safety text shares the check page. Reread s03-P74-P1, s03-P74-P2, s03-P74-W, s03-X74-EP1, s03-X74-EP2 and their scored counterparts s03-P1, s03-P2, s03-W, s03-EP1, s03-EP2. Assessment prompts and scores are unchanged.
+- s04-P92, s04-P96, s04-P102, s04-X102, s04-P103, s04-X103
+- s05-P120b, s05-X120
+- s06-P143c, s06-X143, s06-P153b, s06-X153
+
+### Ledger for the lead
+
+- Day 92. Describe the Everest case and skill as a regional displacement and annual estimates from survey stations. Replace the pending source note with U4S00. Pine Dome is a separate invented example. Keep the invented Mount Tarn summit.
+- Day 143. Record the reserved third skin micrograph against the stem. Keep the long spotted units only as invented drawing analysis.
+- Day 153. Note the irregular, notched leaf and masked return in E153. Retain the onion comparison as practice.
+- No ledger writes. No unresolved browser checks.
