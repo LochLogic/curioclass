@@ -7,7 +7,7 @@ credit: ours
 ---
 # Fresh retry card, day 76
 
-Say aloud: "This card is made up for practice. Nothing is marked today." Read the card twice. Print "invented for practice" in small letters at the foot of the card. Children do not read it; you read it aloud. It is not shown in teaching.
+Say aloud: "This card is made up for practice. Nothing is marked today." Read the card twice, showing its small picture: a child running along a plain path, hair and scarf blown by the wind, with no building or landmark, so the picture does not give the place. Print "invented for practice" in small letters at the foot of the card. Children do not read it; you read it aloud. It is not shown in teaching.
 
 ## The card
 

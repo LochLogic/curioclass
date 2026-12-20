@@ -9,4 +9,4 @@ credit: ours
 
 Teacher only. Never print this page; it answers the printed piece sort-cards-cycle-16.
 
-Key: -dge: badge, edge, judge, bridge, ridge, dodge. -ge: rage, huge, range, large, plunge.
+Key: -dge: badge, edge, fridge, bridge, smudge, dodge. -ge: rage, huge, range, large, page.
