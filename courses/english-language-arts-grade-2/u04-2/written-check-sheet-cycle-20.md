@@ -26,7 +26,11 @@ ___________________________________
 
 Look at the entry strip. Fix the draft. Mark what changed.
 
+Draft: partys
+
 ___________________________________
+
+**Entry strip** (cut off and hidden until part three): party: a celebration; plural parties
 
 **After my note**
 

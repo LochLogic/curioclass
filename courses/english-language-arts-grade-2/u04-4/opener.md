@@ -21,12 +21,12 @@ Choose two reading groups from current errors and include the least fluent reade
 
 **Topic and spelling tickets**
 
-- Day 131. Check the action and lesson. Dictate *incomplete* after word work.
+- Day 131. Check the event and the lesson. Dictate *incomplete* after word work.
 
 ## The ideas at an adult's level
 
 - **A check shows what is secure.** It is marked shown, shown with help or not yet seen. It is not a grade.
-- **A retry is practice.** A fresh card, a new try and a repair at the start of the next day. The check marks stay as they were.
+- **A retry is a revision.** A fresh card, a new try and a repair at the start of the next day. The first marks stay on the record; the new try is dated beside them and never written over them. Scoring comes after the revision.
 - **What the checks sample.** Order of events, a lesson that events support, different voices for different characters, and a difference found in only one version.
 
 ## The errors in plain words
@@ -35,9 +35,10 @@ Choose two reading groups from current errors and include the least fluent reade
 - A lesson is stated with no event that holds it up (B).
 - Different characters are given the same viewpoint (C).
 - A difference between versions is left out (D).
+- A similarity between versions is left out (E).
 
 Show the right answer beside the wrong one, say the link together, and let the child try again. Use one opening repair of up to five minutes. Take further repairs in the small group.
 
 ## Marking
 
-One scale for every look-for: shown, shown with help, not yet seen. Record it on the record sheet. The checks on days 129 and 130 are marked on the record; the retry on day 131 is not scored.
+One scale for every look-for: shown, shown with help, not yet seen. Record it on the record sheet. The checks on days 129 and 130 are marked on the record. The retry on day 131 is a second, dated mark beside the first, and unresolved marks wait for the second sitting on day 157.
