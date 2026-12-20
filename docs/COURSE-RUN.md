@@ -74,6 +74,10 @@ way:
 - Lanes stop softly with a `STOP` file; a hard stop of the task leaves the runner's python alive (end it by PID).
 - Lane `plan-fix`, DATA and DAY jobs can turn a green unit plan or scope "changed"; the lead re-greens them with a
   short delta read (pipeline/FINAL-READS.md, "Lane runs and re-greens").
+- A lane job never changes the scope's own days.csv columns, and a CLEANUP job or key prep fix never changes a page a
+  read holds (Lemay 2026-12-19 and 2026-12-20). The runner puts such edits back and keeps them, committed with the
+  job, in docs/reviews/<course>/: scope-proposals.csv (cells), held-proposals.csv and held-proposals/*.patch (held
+  pages). A pass after the run applies or drops each one, with a read for any it applies.
 - Restarting a lane is on purpose, on the owner's word for that run (2026-12-15: all lanes but math disabled, their
   task definitions kept).
 
