@@ -8,7 +8,7 @@ credit: ours
 
 # Two tissues
 
-Invented for practice.
+Drawing fallback only. Invented for practice.
 
 Both drawings represent 400 times. A bar shows a length in the sample.
 

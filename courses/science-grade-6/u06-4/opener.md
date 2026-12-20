@@ -12,7 +12,7 @@ Check school rules, safety sheets, onion sensitivity and equipment in advance. U
 
 ## Before class
 
-Rehearse disposal, clearing and eyewear cleaning within two minutes. Require splash goggles throughout handling and disposal. Keep liquids on trays away from power. Only the teacher changes liquids. No tasting. Stop for spills, broken glass or missing protection. Follow Bench checks for washing. Retain unresolved views and use paired teacher images or the printed fallback.
+Rehearse disposal, clearing and eyewear cleaning within two minutes. Require splash goggles throughout handling and disposal. Keep liquids on trays away from power. Only the teacher changes liquids. No tasting. Stop for spills, broken glass or missing protection. Follow Bench checks for washing. Keep unresolved views. Use labeled photographs only for the same onion field in both liquids at matching scale. Otherwise use Onion fields as invented practice.
 
 Distinguish movement of contents from the membrane model. Shrinkage alone cannot establish what passes. Keep both individual explanations unscored. Withhold the transfer records until day 155. Allow a scribe or enlarged views. Give written cues after collection, three minutes per student. Keep both versions for one score on day 157.
 
