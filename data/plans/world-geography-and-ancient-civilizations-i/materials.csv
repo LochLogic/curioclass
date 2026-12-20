@@ -1,8 +1,8 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 7 8 9 10,unit folder,student,Use paper for all responses.,no
+pencil,1,1 2 3 4 5 6 7 8 9 10 37,unit folder,student,Use paper for all responses.,no
 question board,1,1 2 3 4 5 6 7 8 10,wall,room,Supporting questions with answer days. Cover on check day.,no
 unit record,1,1 2 3 4 5 6 7 8 9 10,teacher folder,room,One row per learner. Keep private.,no
-ruler,4,4 5 6 7 8 9 10,unit folder,student,Verify the calibration bar before distributing.,no
+ruler,4,4 5 6 7 8 9 10 37,unit folder,student,Verify the calibration bar before distributing.,no
 paper strips,4,4 5 6 7 8 10 27,unit folder,student,Join edge to edge with tape. Allow margins and a separate zoom sheet.,no
 timeline pair,6,6 7 8 10,unit folder,student,Personal and class lines. Cover both during the check.,no
 tape,6,6,unit folder,pair,Join without overlaps.,no
@@ -136,7 +136,7 @@ Water paths,32,32,Unit 3 folder,student,courses/world-geography-and-ancient-civi
 Marsh voices,32,32 33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/voices.md Give at the named activity.,no
 Marsh views,33,33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/marsh.md Give at the named activity.,no
 Delta in 1984,33,33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/before.md Give at the named activity.,no
-Settlement paragraph,33,33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/claim.md Give at the named activity.,no
+Settlement paragraph,33,33 34,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/claim.md Give at the named activity.,no
 Station plan,32,32,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/station.md Give at the named activity.,no
 Water edges,33,33,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-2/edges.md Give at the named activity.,no
 Public evidence,34,34 35 36 55,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/public.md Give at the named activity.,no
@@ -178,7 +178,7 @@ Survey credit,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-ci
 Clay route,38,38,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/pass.md Cover all but the assigned probe.,no
 Unit 3 record,26,26 27 28 29 30 31 32 33 34 35 36 37 38 55,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-1/record.md Give at the named activity.,no
 Unit 3 teacher key,26,26 27 28 29 30 31 32 33 34 35 36 37 38 55,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-1/teacher-key.md Teacher only. Never show future keys.,no
-Sealed teacher key,37,37,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/end-key.md Teacher only. Keep sealed until marking.,no
+Sealed teacher key,37,37,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-3/end-key.md Teacher only. Keep sealed until marking.,no
 Response key,38,38,Unit 3 folder,room,courses/world-geography-and-ancient-civilizations-i/u03-3/response-key.md Keep private until the comparison.,no
 map supplies,26,26 27 28 29 30 31 32 33 34 35 36 37 38 55,Unit 3 folder,student,"Pencil, ruler, paper strips, blank paper and folder. Preserve scale when enlarging.",no
 regional question board,26,26 29 32 33 34 55,Unit 3 folder,room,Keep supporting questions and return dates.,no

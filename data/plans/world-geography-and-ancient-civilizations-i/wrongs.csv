@@ -225,3 +225,11 @@ s03-P32-3,The project says all residents have the same job.,,,x,A survey topic c
 s03-P32-4,Loss of water could never affect travel.,,,N,Check which paths depend on usable water.
 s03-P33-1,The image shows why every resident left.,,,F,A surface does not reveal motives.
 s03-P33-2,A dark patch proves every fisher returned to work.,,,F,Look for evidence of actual livelihoods.
+s03-P34-1,Every route would close.,,,O,Limit the effect to paths that depend on the stop.
+s03-P35-1,Nothing could interrupt it once we share.,,,H,Trace what needs to happen after sharing.
+s03-P36-1,Our audience got better water service because we shared.,,,H,Use the observed handoff or presentation.
+s03-P55-1,Stop because sharing proves access improved.,,,H,Compare the purpose with documented results.
+s03-P34-2,Supply can never affect movement.,,,N,Trace what happens to a trip when a stop disappears.
+s03-P35-2,Either plan guarantees savings once we share it.,,,H,Separate what people can do from what might follow.
+s03-P36-2,We already improved the supply.,,,H,Find the step the class can carry out.
+s03-P55-2,Sharing guaranteed the predicted result.,,,H,Recover what the result depended on.
