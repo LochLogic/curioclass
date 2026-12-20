@@ -15,9 +15,9 @@ Day 82 teaches three ways to work out a new word: the sentence around it, the pa
 
 Each day has 60 minutes for Topic and 60 for Foundations. Read directions aloud. Use a sheet held up in place of a board. Children may pass in public and answer privately. Keep their first attempts apart from work after help.
 
-- **Day 82.** Strategy and chain. Scan every response before releasing the class for 19 minutes of individual work. Choose a fan card independently. Show how the tongue moves. Act the three bee steps and the action that frees pollen.
+- **Day 82.** Strategy and chain. Scan every response, read the four claims aloud, then release the class to work alone for 15 of the 19 minutes. Choose a fan card independently. Show how the tongue moves. Act the three bee steps and the action that frees pollen.
 - **Day 83.** Collect the check before giving feedback. Keep the topic ticket unscored. Everyone shows a fan card.
-- **Day 84.** Check the displayed sort, group by the marked need and keep the independent retry. Carry the first answer over from the retry. Speak the link, then point to the landing place on a blank flower.
+- **Day 84.** Check the displayed sort, group by the marked need and keep the independent retry. Carry the first answer into the second prompt. Speak the link, then point to the landing place on the flower each child drew.
 
 In Foundations, check every spelling before blending. Meet two groups by need, including the lowest readers daily. Split six two-minute oral turns across the two groups. Record every reader once over five days. Other stations leave a sort and a reading note. The two rounds last 15 minutes each, or 11 each with a 15-minute written check. Use feedback before scoring. The child who needs intervention beyond the block keeps that time.
 

@@ -40,7 +40,7 @@ Use a fresh slip per child for the word. Keep it hidden until dictation.
 
 Foundations ends with the individual written check. Collect one sheet per child.
 
-Each reads directly to you at the desk. Allow eight seconds including movement per reader, four minutes for 30. Use the remaining minute for directions. Note accuracy and the stop.
+Each reads directly to you at the desk. The rest of the class rereads their own paragraph quietly at their places. Allow eight seconds including movement per reader, four minutes for 30. Use the remaining minute for directions. Note accuracy and the stop.
 
 ## Day 108
 
