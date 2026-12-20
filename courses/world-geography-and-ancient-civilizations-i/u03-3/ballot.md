@@ -5,7 +5,7 @@ unit: 3.3
 version: draft
 credit: ours
 ---
-# Private ballot
+# Class ballot
 
 Discuss reasons. You may pass aloud. Mark one choice privately. If tied, discuss and vote again. On the first two decisions agree beforehand to draw on another tie. At follow-up keep any remaining tie unresolved.
 
