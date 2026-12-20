@@ -50,3 +50,19 @@ from_day,to_day,what,where,minutes,error,note
 28,29,sC-E28-3a,Boxes,1,A,Include copies of the cue (error B). Check a remembered use against the reveal. Return privately. Group by first miss.
 28,29,sC-E28-3b,Boxes,1,C,Turn a notice into a question. Return privately. Group by first miss.
 28,29,sC-E28-4,Stop,2,J,Rehearse closure and adult help with reassurance. Return privately. Group by first miss.
+21,22,s04-X21,Reader,5,D,Compare sketches privately with the feeding link.
+22,23,s04-X22a,Find,5,A,Return both marks and sketch. Contrast lost place with wrong evidence.
+22,23,s04-X22b,Find,0,A,Return both marks and sketch. Contrast lost place with wrong evidence.
+22,23,s04-X22c,Find,0,G,Return both marks and sketch. Contrast lost place with wrong evidence.
+23,24,s04-X23a,Page,5,A,"One comparison for observation, label and credit. Return the scrap and note."
+23,24,s04-X23b,Page,0,B,"One comparison for observation, label and credit. Return the scrap and note."
+23,24,s04-X23c,Page,0,H,"One comparison for observation, label and credit. Return the scrap and note."
+24,25,s04-X24a,Warm-up,5,I,Return observed feedback privately. Recast on the egg page for all. Sample unheard wishes during exchange.
+24,25,s04-X24b,Warm-up,0,E,Return observed feedback privately. Recast on the egg page for all. Sample unheard wishes during exchange.
+25,27,s04-X25a,repair,3,D,Carry flags through day 26. Hear everyone on fresh prompts then. Include all flags in the last three minutes of the shared demonstration.
+25,27,s04-X25b,repair,0,E,Carry flags through day 26. Hear everyone on fresh prompts then. Include all flags in the last three minutes of the shared demonstration.
+26,27,s04-E1,repair,2,A,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+26,27,s04-E2,repair,0,C,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+26,27,s04-E3,repair,0,D,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+26,27,s04-E4,repair,0,E,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
+23,24,draft,Page,0,,Return private written feedback with the scrap. Revise on day 25. No later score.
