@@ -833,7 +833,7 @@ s04-P60-group,67,67,67,A,Counts the first mark as one.
 s04-W61a,12,12,12,x,One short. Trace the change before assigning a cause.
 s04-W61b,10,10,10,x,One short. Trace the change before assigning a cause.
 s04-P61-out,65,65,65,A,Counts 63 as the first step.
-s04-P61-back,66 ? 3 = 64,,,A,Counts 66 first on the return.
+s04-P61-back,66 − 3 = 64,,,A,Counts 66 first on the return.
 s04-P61-retry,72,72,72,A,Begins counting at 75.
 s04-P61-round,40 to 43,,,A,Counts 40 as a traveled space.
 s04-P61-next,40,40,40,A,Starts counting with 35.
@@ -868,11 +868,11 @@ s04-P64-up,19,19,19,F,Shows a leftward increase.
 s04-P64-down,39,39,39,A,Counts the tail in the nine.
 s04-W65a,17,17,17,x,One short. Trace the change before assigning a cause.
 s04-W65b,9,9,9,x,One short. Trace the change before assigning a cause.
-s04-P65-return,89 ? 8 = 81,,,G,Reads three tens as three single spaces.
+s04-P65-return,89 − 8 = 81,,,G,Reads three tens as three single spaces.
 s04-P65-turn,65,65,65,F,Moves left for an increase.
 s04-P65-count,65,65,65,A,Counts 68 among the four.
 s04-P65-arc,0 to 35,,,E,Omits the initial amount.
-s04-P65-write,24 ? 22 = 2,,,x,Check which way the tip points.
+s04-P65-write,24 − 22 = 2,,,x,Check which way the tip points.
 s04-P65-why,Three spaces,,,G,Uses three single spaces for the three tens.
 s04-W66a,80,80,80,x,One short. Trace the change before assigning a cause.
 s04-P66-gap,84 cm,,,D,Reads the longer endpoint as the difference.

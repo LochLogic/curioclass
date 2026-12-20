@@ -1100,13 +1100,13 @@ s04-P58-zero,4,4.1,58,practice,1,2.MD.B.6,points-from-zero,Model,key,How much le
 s04-P58-end,4,4.1,58,practice,2,2.MD.B.6,points-from-zero,Model,key,What label goes at the last copied mark?,10,10-0,10,,,,,,,m2-number-line
 s04-P58-short,4,4.1,58,practice,1,2.MD.B.6,points-from-zero,Practice,key,Label the ends of the two copied runs.,6 and 8 units from zero.,6-0|8-0,6|8,,,,,,,m2-number-line
 s04-W59a,4,4.1,59,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 4 + 8?,12,4+8,12,,,,,,,m2-fluency-within-20
-s04-W59b,4,4.1,59,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 14 ? 4?,10,14-4,10,,,,,,,m2-fluency-within-20
+s04-W59b,4,4.1,59,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 14 − 4?,10,14-4,10,,,,,,,m2-fluency-within-20
 s04-P59-run,4,4.1,59,practice,1,2.MD.B.6,points-from-zero,Retrieval repair,key,Mark each space in this run once.,"17 marks, one inside each gap.",18-1,17,,,,,,,m2-number-line
 s04-P59-count,4,4.1,59,practice,1,2.MD.B.6,points-from-zero,Model,key,Why are there more ticks than spaces?,7 spaces need 8 ticks. The first tick comes before any travel.,57-50|57-50+1,7|8,,,,,,,m2-number-line
 s04-P59-visible,4,4.1,59,practice,1,2.MD.B.6,points-from-zero,Practice,key,Label the end of the shaded run.,9 at the far edge.,9-0,9,,,,,,,m2-number-line
 s04-P59-gap,4,4.1,59,practice,2,2.MD.B.6,points-from-zero,Practice,key,How long is the dotted strip?,14 units.,14-0,14,,,,,,,m2-number-line
 s04-P59-width,4,4.1,59,practice,3,2.MD.B.6,points-from-zero,Practice,key,Show equal steps from 43 to 50.,7 equal spaces between 8 ordered ticks.,50-43,7,,,,,,,m2-number-line
-s04-W60a,4,4.1,60,practice,1,2.NBT.B.5,subtract-within-100,Written strategies,key,What is 86 ? 24?,62,86-24,62,,,,,,,m2-fluency-within-100
+s04-W60a,4,4.1,60,practice,1,2.NBT.B.5,subtract-within-100,Written strategies,key,What is 86 − 24?,62,86-24,62,,,,,,,m2-fluency-within-100
 s04-P60-retry,4,4.1,60,practice,1,2.MD.B.6,points-from-zero,Return,key,Mark each gap on the new row once.,16 strokes between 17 boundaries.,16-0,16,,,,,,,m2-number-line
 s04-P60-dot,4,4.1,60,practice,1,2.MD.B.6,points-from-zero,Model,key,Which number names the first dot?,72,70+2,72,,,,,,,m2-number-line
 s04-P60-star,4,4.1,60,practice,1,2.MD.B.6,points-from-zero,Practice,key,What number belongs at the star?,27,25+2,27,,,,,,,m2-number-line
@@ -1114,11 +1114,11 @@ s04-P60-lower,4,4.1,60,practice,2,2.MD.B.6,points-from-zero,Practice,key,What nu
 s04-P60-label,4,4.1,60,practice,3,2.MD.B.6,points-from-zero,Practice,teacher,Which label helped you find the star?,"For example, 25 with two spaces right or 30 with three left. Accept any correct reference and route.",,,spoken,,Accept any printed label with a matching route to the star.,Two right from 25.|One right from 25.,,,m2-number-line
 s04-P60-group,4,4.1,60,practice,4,2.MD.B.6,points-from-zero,Practice,key,Which number belongs at the new ring?,68,65+3,68,,,,,,,m2-number-line
 s04-W61a,4,4.1,61,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 7 + 6?,13,7+6,13,,,,,,,m2-fluency-within-20
-s04-W61b,4,4.1,61,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 ? 7?,11,18-7,11,,,,,,,m2-fluency-within-20
+s04-W61b,4,4.1,61,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 7?,11,18-7,11,,,,,,,m2-fluency-within-20
 s04-P61-out,4,4.1,61,practice,1,2.MD.B.6,points-from-zero,Model,key,Where do three right steps from 63 land?,66,63+3,66,,,,,,,m2-number-line
-s04-P61-back,4,4.1,61,practice,2,2.MD.B.6,points-from-zero,Model,key,What equation records the return trip?,66 ? 3 = 63. Accept the same equality reversed.,66-3,63,,,,,,,m2-number-line
+s04-P61-back,4,4.1,61,practice,2,2.MD.B.6,points-from-zero,Model,key,What equation records the return trip?,66 − 3 = 63. Accept the same equality reversed.,66-3,63,,,,,,,m2-number-line
 s04-P61-retry,4,4.1,61,practice,1,2.MD.B.6,points-from-zero,Return,key,Where do four steps left from 75 land?,71,75-4,71,,,,,,,m2-number-line
-s04-P61-round,4,4.1,61,practice,1,2.MD.B.6,points-from-zero,Practice,key,Record the trip four right from 40 and back.,40 + 4 = 44 and 44 ? 4 = 40.,40+4|44-4,44|40,,,,,,,m2-number-line
+s04-P61-round,4,4.1,61,practice,1,2.MD.B.6,points-from-zero,Practice,key,Record the trip four right from 40 and back.,40 + 4 = 44 and 44 − 4 = 40.,40+4|44-4,44|40,,,,,,,m2-number-line
 s04-P61-next,4,4.1,61,practice,2,2.MD.B.6,points-from-zero,Practice,key,Move six spaces right from 35.,41,35+6,41,,,,,,,m2-number-line
 s04-P61-left,4,4.1,61,practice,3,2.MD.B.6,points-from-zero,Practice,key,Move twelve spaces left from 48.,36,48-12,36,,,,,,,m2-number-line
 s04-P61-why,4,4.1,61,practice,4,2.MD.B.6,points-from-zero,Practice,teacher,Why did the number grow on your rightward trip?,Each step right adds a unit to the length from zero.,,,spoken,,Listen for a link between each move right and one more unit of length from zero.,Each space adds one more.|My paper moved.,,,m2-number-line
@@ -1130,15 +1130,15 @@ s04-P62-high,4,4.1,62,practice,2,2.MD.B.6,points-from-zero,Practice,key,Place 43
 s04-P62-pair,4,4.1,62,practice,3,2.MD.B.6,points-from-zero,Practice,key,Place 46 between 30 and 50.,16 right of 30 and 4 left of 50.,46-30|50-46,16|4,,,,,,,m2-number-line
 s04-P62-why,4,4.1,62,practice,4,2.MD.B.6,points-from-zero,Practice,teacher,How did both ends help you place 34?,Four spaces from 30 is much closer than sixteen from 50. Accept a sound comparison to halfway.,,,spoken,,Listen for a comparison of the two distances or a justified placement relative to halfway.,Four from 30 is closer than sixteen from 50.|Both ends are just as close.,,,m2-number-line
 s04-W63a,4,4.2,63,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 8 + 8?,16,8+8,16,,,,,,,m2-fluency-within-20
-s04-W63b,4,4.2,63,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 15 ? 6?,9,15-6,9,,,,,,,m2-fluency-within-20
+s04-W63b,4,4.2,63,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 15 − 6?,9,15-6,9,,,,,,,m2-fluency-within-20
 s04-P63-retry,4,4.2,63,practice,1,2.MD.B.6,points-from-zero,Return,key,Copy the spaces from 61 through 69.,8 equal spaces with 9 ordered boundaries.,69-61,8,,,,,,,m2-number-line
 s04-P63-first,4,4.2,63,practice,1,2.MD.B.6,points-from-zero,Locate,key,Mark 56 on the upper line.,"56, six spaces past 50.",50+6,56,,,,,,,m2-number-line
 s04-P63-second,4,4.2,63,practice,2,2.MD.B.6,points-from-zero,Locate,key,Mark 36 on the lower line.,"36, six spaces past 30.",30+6,36,,,,,,,m2-number-line
 s04-P63-ten,4,4.2,63,practice,1,2.MD.B.6,points-from-zero,Tens and ones,key,Trace the span from 45 to 55.,10 equal spaces.,55-45,10,,,,,,,m2-number-line
 s04-P63-sum,4,4.2,63,practice,1,2.NBT.B.5,add-within-100,Practice,key,69 + 15,84,69+15,84,,,,,,,m2-fluency-within-100
-s04-P63-sub,4,4.2,63,practice,2,2.NBT.B.5,subtract-within-100,Practice,key,84 ? 15,69,84-15,69,,,,,,,m2-fluency-within-100
+s04-P63-sub,4,4.2,63,practice,2,2.NBT.B.5,subtract-within-100,Practice,key,84 − 15,69,84-15,69,,,,,,,m2-fluency-within-100
 s04-P63-why,4,4.2,63,practice,3,2.NBT.B.5,subtract-within-100,Practice,teacher,How does the second calculation check the first?,Removing the same 15 from the sum restores 69.,,,spoken,,Listen for undoing the addition by removing the same amount.,Taking off the 15 gets me back to 69.|Both have 15.,,,m2-fluency-within-100
-s04-W64a,4,4.2,64,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 75 ? 32?,43,75-32,43,,,,,,,m2-fluency-within-100
+s04-W64a,4,4.2,64,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 75 − 32?,43,75-32,43,,,,,,,m2-fluency-within-100
 s04-P64-tail,4,4.2,64,practice,1,2.MD.B.6,sum-jumps,Model,key,Where did it begin?,The tail at 51.,51,51,,,,,,,m2-number-line
 s04-P64-add,4,4.2,64,practice,2,2.MD.B.6,sum-jumps,Model,key,Show a jump adding seven to 51.,From 51 right seven spaces to 58.,51+7,58,,,,,,,m2-number-line
 s04-P64-back,4,4.2,64,practice,3,2.MD.B.6,difference-jumps,Model,key,Show a jump removing seven from 58.,From 58 left seven to 51.,58-7,51,,,,,,,m2-number-line
@@ -1148,8 +1148,8 @@ s04-P64-fresh,4,4.2,64,practice,3,2.MD.B.6,sum-jumps,Return,key,How far can two 
 s04-P64-up,4,4.2,64,practice,1,2.MD.B.6,sum-jumps,Practice,key,Start at 32 and add 13.,Right thirteen spaces to 45.,32+13,45,,,,,,,m2-number-line
 s04-P64-down,4,4.2,64,practice,2,2.MD.B.6,difference-jumps,Practice,key,Start at 47 and remove 9.,Left nine spaces to 38.,47-9,38,,,,,,,m2-number-line
 s04-W65a,4,4.2,65,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 9 + 9?,18,9+9,18,,,,,,,m2-fluency-within-20
-s04-W65b,4,4.2,65,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 13 ? 3?,10,13-3,10,,,,,,,m2-fluency-within-20
-s04-P65-return,4,4.2,65,practice,1,2.MD.B.6,difference-jumps,Model,key,What equation shows the whole trip back?,"89 ? 35 = 54, or the same equality reversed. Accept subtracting 5 and 30 in sequence.",89-5-30,54,,,,,,,m2-number-line
+s04-W65b,4,4.2,65,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 13 − 3?,10,13-3,10,,,,,,,m2-fluency-within-20
+s04-P65-return,4,4.2,65,practice,1,2.MD.B.6,difference-jumps,Model,key,What equation shows the whole trip back?,"89 − 35 = 54, or the same equality reversed. Accept subtracting 5 and 30 in sequence.",89-5-30,54,,,,,,,m2-number-line
 s04-P65-turn,4,4.2,65,practice,1,2.MD.B.6,sum-jumps,Return,key,Show an increase of six from 71.,Right six spaces to 77.,71+6,77,,,,,,,m2-number-line
 s04-P65-count,4,4.2,65,practice,2,2.MD.B.6,points-from-zero,Return,key,Trace four gaps left from 68.,Stops at 64.,68-4,64,,,,,,,m2-number-line
 s04-P65-arc,4,4.2,65,practice,1,2.MD.B.6,sum-jumps,Practice,key,Show the added 35 in one jump from 54.,"Right from 54 to 89, with distance 35.",54+35,89,,,,,,,m2-number-line
@@ -1163,7 +1163,7 @@ s04-P66-tape,4,4.2,66,practice,1,2.MD.B.5,length-subtract,Practice,key,What extr
 s04-P66-match,4,4.2,66,practice,2,2.MD.B.5,length-add,Practice,key,Which addition equation fits the tape?,"9 + ? = 82, with 73 in the gap. Accept equivalent orders.",82-9,73,,,,,,,m2-length-problems
 s04-P66-why,4,4.2,66,practice,3,2.MD.B.6,difference-jumps,Practice,teacher,What did you count?,The arrow covers 9 spaces back. The landing names the extra 73 cm shown in the tape.,82-73|82-9,9|73,spoken,,Accept a spoken connection between the amount removed and the landing that records the extra length.,"Nine back, with 73 left over.|The extra is nine.",,,m2-number-line
 s04-W67a,4,4.2,67,practice,1,2.OA.B.2,mental-add,Warm-up,key,What is 7 + 7?,14,7+7,14,,,,,,,m2-fluency-within-20
-s04-W67b,4,4.2,67,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 ? 3?,15,18-3,15,,,,,,,m2-fluency-within-20
+s04-W67b,4,4.2,67,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,What is 18 − 3?,15,18-3,15,,,,,,,m2-fluency-within-20
 s04-P67-top,4,4.2,67,practice,1,2.MD.B.6,sum-jumps,Compare,key,Mark the ten on each addition route.,"Each jump covers 10 spaces, 60 to 70 and 67 to 77.",70-60|77-67,10|10,,,,,,,m2-number-line
 s04-P67-join,4,4.2,67,practice,1,2.MD.B.6,difference-jumps,Return,key,Join the gap to the start.,34 + 24 = 58.,58-34,24,,,,,,,m2-number-line
 s04-P67-add,4,4.2,67,practice,2,2.MD.B.6,difference-jumps,Return,key,How far is it from 26 to 43?,17 spaces.,43-26,17,,,,,,,m2-number-line
