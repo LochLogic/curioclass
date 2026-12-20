@@ -30,3 +30,11 @@ from_day,to_day,what,where,minutes,error,note
 28,30,s03-E1a; s03-E1b,return,1,,Return watched cues after all checks. Rehearse with folding screen. Give everyone a retry. Leave unheard steps blank.
 28,30,s03-X28a; s03-X28b,return,1,,Revisit private spiral marks with the folding screen. Give everyone a retry. Leave unheard steps blank.
 29,30,s03-E1c; s03-E1d; s03-E2; s03-E3; s03-E4a; s03-E4b; s03-E5a; s03-E5b; s03-E6a; s03-E6b,return,2,,Return check and remaining watched cues privately. Include process needs. Practice in parallel and revise. Give everyone a retry. Leave unheard steps blank.
+31,32,s04-X31,own,5,,Mask the parade and try another clue. Give everyone a retry. Leave unseen turns blank.
+32,33,s04-X32a; s04-X32b,own,5,,Follow each swing reach alone. Give everyone a retry. Leave unseen turns blank.
+33,34,s04-X33,own,5,,Finish any outstanding silent turns before feedback. Retry on the thumb. Give everyone a retry. Leave unseen turns blank.
+34,35,s04-X34,own,5,,Return bubbles and retry thanks with the book helper. Give everyone a retry. Leave unseen turns blank.
+35,38,s04-X35,repair,1,,Return the question privately. Ask the new player at music time. Give everyone a retry. Leave unseen turns blank.
+36,38,s04-X36; s04-P36-X2; s04-P36-X3; s04-E4a,repair,3,,Return individual messages and witnessed moves. Retry with drums and the puppet show. Give everyone a retry. Leave unseen turns blank.
+37,38,s04-E4b; s04-E5a; s04-E5b; s04-E6a; s04-E6b; s04-E7; s04-E8; s04-E9; s04-E10,repair,4,,Return the page and remaining puppet cues. Give each group its routed contrast. Give everyone a retry. Leave unseen turns blank.
+38,40,s04-X38a s04-X38b s04-X38c s04-X38d s04-X38e s04-X38f s04-X38g,Warm-up: E39 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
