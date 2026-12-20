@@ -1,0 +1,36 @@
+STATUS: PASS
+Line: section science-grade-6 6.1
+
+I read the section plan docs/courses/science-grade-6/u06-1.md in full and all 15 pieces of courses/science-grade-6/u06-1/ (arm, board, cards, case-136 to case-140, events, family, landmarks, opener, record, related, sketches, timeline). I checked them against s06.md, the days.csv rows 136 to 140, and items.csv, wrongs.csv, errors.csv, handbacks.csv, materials.csv and sources.csv for these days. I also checked DEFAULTS.md, ENGINES.md, LESSON-DAY.md and the science lens. I opened the local copy of the base handout PDF for day 140 to confirm that page 1 is the foot x-ray and MRI and that page 2 holds the knee and hand. The plan agrees with the unit plan and the data on days, kinds, goals, codes, exits, error letters, tools (none), materials, safety and family note. The facts about bone healing, casts, muscle weakness, tendons, nerves and vessels are correct. Every piece is original, "invented for practice", free of keys on child pages, and fits grade 6. The plan had two timing FIRMs: day 138 Partners and day 139 Share. Both were fixed in the plan, and the days were fixed to match. The section PASSES after the fixes.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| docs/courses/science-grade-6/u06-1.md:98 (Day 138, 7 min Partners) | FIRM | timing, one-adult | The part needs more than 7 minutes. Trio talk at 45 seconds each takes 3 x 45 = 135 s. Hearing six questions at 45 s takes 270 s. Together that is 405 s of the 420 s, leaving 15 s to sort about 30 slips into three columns and star questions (about 90 s needed). | "Hear six questions" changed to "Hear three questions". Now 135 + 135 + about 90 = about 360 s of 420 s. |
+| docs/courses/science-grade-6/u06-1.md:113 (Day 139, 5 min Share) | FIRM | timing, one-adult | "Hear one claim per team" is six x 45 s = 270 s of 300 s. Adding the joint parts to the model and filing 30 captions needs at least 60 s more, so it cannot run. | Changed to "Hear up to three claims about what stopped working, 45 seconds each." Now 135 s + about 105 s for the model and filing = about 240 s of 300 s. |
+| docs/courses/science-grade-6/u06-1.md:82 (Day 137, 5 min Share) | SOFT | timing, handoff | Six links at 45 s is 270 s of 300 s. The day-138 Teach starts from "the class table from 137", but day 137 never builds one. | Changed to "Hear up to three links, 45 seconds each. ... log them on the class evidence table for 138". |
+| docs/courses/science-grade-6/u06-1.md:129 (Day 140 Exit) | SOFT | engine | "Distinguish a mistaken attachment from a direct skin-to-muscle claim" cannot be done from the ticket. E140 is a pair of numbers with no explanation, and wrongs.csv holds only error J for it. | Changed to "Mark a choice of 1 for the signal route as J; the ticket cannot show G, so take G from the Groups notes." This matches the day's Tomorrow. |
+| docs/courses/science-grade-6/u06-1.md:128 (Day 140 Share) | SOFT | other | "What else connects the parts?" is answered on day 140 but was never posted. Section 5 says the board "gains" it on 140. | Changed to "Post and answer" the question, then "Post" the tissue question. |
+| docs/courses/science-grade-6/u06-1.md:14, 50, 151 | SOFT | other | Left as written, not changed. "Source to check" and "Still to make" are stale. sources.csv U6B to U6E are checked 2026-12-14, and the timeline, cards, related cases, arm, landmarks and foot pair are all written. This is the plan-stage wording used across the unit's section plans. | The lead may refresh when the unit's plans are next edited. |
+| courses/science-grade-6/u06-1/case-136.md (figure label) | SOFT | other | Left as written. The figure labels "Mended crack" while the printed stem says "close the crack". It matches the plan ("a mended crack"), so it is only a mild tension. | None needed. |
+
+Counts: 2 FIRM, 6 SOFT. (Four SOFTs were fixed; the two stale-wording notes were left.)
+Items whose printed task or key changed: none
+Data fixes for the lead: none
+For the layer above: none. s06 field 10 says handout "pages 1 to 2"; the plan and sources.csv U6E use page 1 only and hide page 2. Page 2 holds a knee and a hand, so the plan's narrower rule is right and not in conflict.
+For the layers below (day faults, all fixed in the day pages):
+- d138 Partners: hearing six volunteers did not fit 7 min, so it is now three.
+- d139 Share: six claims did not fit 5 min, so it is now up to three.
+- d139 Launch: it indicated the pivot before the prediction, which gave the answer away. It now comes after the jot.
+- d137 Share: now builds the class evidence table that day 138 uses.
+- d140 Exit and Share: the exit line and the question-board line were fixed as above.
+- All five days: the "At home" exit line and the "Tomorrow" line had lost characters ("Say ?Invented for practice.?" and "30 ? 30 seconds"). They now read "Say “Invented for practice.”" and "30 × 30 seconds".
+Checked / not checked:
+- Checked: every plan block against its days.csv row and items; E136 to E140 keys, shapes and wrongs against items.csv and wrongs.csv; the Hand views drawing's numbers 1 to 5 against the plan's mapping (1 tendon, 2 nerve to receptors, 3 vessel with blood cells, 4 bone, 5 skin); engines, floors and minutes for all five days; error letters F, G, I and J and the handbacks 135 to 141; the local handout PDF; US spelling; no em dashes; no product names outside the credit line.
+- Not checked: the live link was not fetched. The cited fracture-healing, cast-care and tendon pages (sources U6B to U6D) were not re-opened, because their claims are standard and match the pages. I did not blind-solve the keys or render the print pages.
+The read found 2 FIRM. Fixed and re-checked:
+1. Plan day 138 Partners, line 98: now hear three questions (about 360 s of 420 s).
+2. Plan day 139 Share, line 113: now up to three claims (about 240 s of 300 s).
+(The four SOFT fixes are in the table.)
+Checks after fixes: clean. daycheck u06-1 shows 0 FAIL lines for the five days. `unitplan.py check science-grade-6` shows PASS for u06-1.md. dayshape triage shows no line naming 6.1 or days 136 to 140.
+
+<!-- read-hashes {"section:science-grade-6:6.1": {"courses/science-grade-6/u06-1/arm.md": "9fb3db47138b62ab", "courses/science-grade-6/u06-1/board.md": "9543d907da29e84f", "courses/science-grade-6/u06-1/cards.md": "44a741c3c5739f2d", "courses/science-grade-6/u06-1/case-136.md": "28e37fb514df5373", "courses/science-grade-6/u06-1/case-137.md": "bb45f3079f3db19b", "courses/science-grade-6/u06-1/case-138.md": "b4a7ddd4eaa94124", "courses/science-grade-6/u06-1/case-139.md": "5cc995eb1c341f54", "courses/science-grade-6/u06-1/case-140.md": "83a2be6f2f577801", "courses/science-grade-6/u06-1/events.md": "7e48b4872e4b4931", "courses/science-grade-6/u06-1/family.md": "5b7ebadbe1b2fcbf", "courses/science-grade-6/u06-1/landmarks.md": "240812543e74f8a2", "courses/science-grade-6/u06-1/opener.md": "8e955985a1d91051", "courses/science-grade-6/u06-1/record.md": "19b4d1d0ea89033e", "courses/science-grade-6/u06-1/related.md": "a2d35cbf2398b969", "courses/science-grade-6/u06-1/sketches.md": "a7c090bec3292988", "courses/science-grade-6/u06-1/timeline.md": "cdeb3a28954b42b9", "docs/courses/science-grade-6/u06-1.md": "920c04016519f421"}} -->
