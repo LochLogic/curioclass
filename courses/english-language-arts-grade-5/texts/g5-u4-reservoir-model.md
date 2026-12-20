@@ -10,7 +10,7 @@ use: "Day 131 teacher-read model for focus, source detail, explanation, and clos
 days: "131"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
@@ -25,4 +25,4 @@ Read the four sentences as one announcement. Mark the focus, reported detail, ex
 
 ## Sources
 
-- U.S. Department of the Interior, Tanya Trujillo, *Colorado River Drought Conditions and Response Measures*, October 15, 2021. See “2021 – Overview of Current Reservoir Conditions,” first and fourth paragraphs. https://www.doi.gov/ocl/colorado-river-drought-conditions (checked: 2026-11-27)
+- U.S. Department of the Interior, Tanya Trujillo, *Colorado River Drought Conditions and Response Measures*, October 15, 2021. See “2021 – Overview of Current Reservoir Conditions,” first and fourth paragraphs. https://www.doi.gov/ocl/colorado-river-drought-conditions (checked: 2026-12-20)

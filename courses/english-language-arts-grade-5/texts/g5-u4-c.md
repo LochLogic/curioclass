@@ -10,7 +10,7 @@ use: "Day 144 cold packet C for 144a to d. Read the complete packet independentl
 days: "144"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
@@ -82,3 +82,7 @@ Keep all four parts sealed through day 143. Give each story its own page, with t
 - *Where the sound stopped*. 183 words, Flesch-Kincaid grade estimate 4.2.
 
 **Complexity.** The first story explains an initial error in hindsight. In the second, readers infer the trouble and Nico's priorities from sound, sequence, and actions. The short poem uses figurative address and asks readers to infer what listening means. The scene makes its public audience visible through the stage directions. The different structures and registers suit the day 144 comparisons. High-band evidence remains pending the independent read and the dated portfolio.
+
+## Sources
+
+- Original literary work by Curio Class. The characters and events are invented.

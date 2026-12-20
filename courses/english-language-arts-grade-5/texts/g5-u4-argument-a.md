@@ -10,7 +10,7 @@ use: "Day 129 cold reading for 129a and 129b. Keep sealed until the check."
 days: "129"
 edition: "2026 original edition"
 rights_basis: "ours"
-rights_checked: "2026-11-27"
+rights_checked: "2026-12-20"
 ---
 
 <!-- reading-text:start -->
@@ -27,5 +27,5 @@ For 129a, the damp tray supports mulching bare beds. The leaf inspection support
 
 ## Sources
 
-- University of Minnesota Extension, *Mulching for soil and garden health*, “Retains soil moisture,” for the statement about evaporation. https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health (checked: 2026-11-27)
-- Connecticut River Coastal Conservation District and Town of Chester, *Rain Recycling with Rain Barrels*, “Rain barrel tips,” for the statement about a lid keeping debris out. https://www.chesterct.gov/DocumentCenter/View/545/Recycling-rainwater-with-a-rain-barrel (checked: 2026-11-27)
+- University of Minnesota Extension, *Mulching for soil and garden health*, “Retains soil moisture,” for the statement about evaporation. https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health (checked: 2026-12-20)
+- Connecticut River Coastal Conservation District and Town of Chester, *Rain Recycling with Rain Barrels*, “Rain barrel tips,” for the statement about a lid keeping debris out. https://www.chesterct.gov/DocumentCenter/View/545/Recycling-rainwater-with-a-rain-barrel (checked: 2026-12-20)
