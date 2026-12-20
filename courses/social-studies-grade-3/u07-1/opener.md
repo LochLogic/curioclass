@@ -26,7 +26,7 @@ A is thinking the town's founding date is when life began there. B is thinking e
 
 Days 141 to 145 use a circled audience reason, page-number cards for source matches, a traced map edge, marked place and work clues, then dated figures on held-up sheets. Scan the class after each response. Return to the source and repeat any disputed match. Give every child the two accounts, map copies, notes and movement cards on the day used. For Boston the second movement record leaves the decision open. Elsewhere supply a documented forced move and a second record that either identifies choice or leaves it unknown.
 
-Use the frames as guides. Children enter each response once. Hold fresh cards until the exit. Read aloud, collect one response set per child and mark after class. Allow ten minutes for 30 sets at 20 seconds each, or 15 minutes for the Bus Card. Give written feedback on individual records before revision. File original work with the revision. A public pass is always available.
+Use the frames as guides. Children enter each response once. Hold fresh cards until the exit. Read aloud, collect one response set per child and mark after class. Allow ten minutes for 30 sets at 20 seconds each. Give written feedback on individual records before revision. File original work with the revision. A public pass is always available.
 
 ## Supplies
 
