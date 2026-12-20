@@ -30,3 +30,5 @@ Read “my goal and one step.” Offer reachable options and wait. Model a miss 
 Give waiting groups brisk steps or permitted arm drives in sight. Aim for 15 active minutes. With one lane rotate individual visits on days 46 to 48. Move to a larger space when turns or clearance require it. Empty-hand rehearsal earns no object mark. Offer a reachable tee, seated turn, larger grip, near target, rest or cue watching. Follow family and nurse directions. Leave restricted actions open. Accept signing, gaze and home language. Allow a pass in public talk. Keep language and movement separate.
 
 If a child shares a concern, listen, do not promise to keep it secret, follow the school's duty to report, and tell the student who the next adult is.
+
+At home, get help with a disclosure. Do not handle it alone. In the US, the national child abuse hotline offers help with abuse concerns. Call or text 988 for crisis support.
