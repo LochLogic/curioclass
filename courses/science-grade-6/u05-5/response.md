@@ -6,7 +6,7 @@ version: draft
 credit: ours
 ---
 
-# Private corrections
+# Revision slip
 
 Valley feedback I used ___
 
