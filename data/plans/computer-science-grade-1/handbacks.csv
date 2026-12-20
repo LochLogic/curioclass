@@ -18,10 +18,10 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E4d,keep-safe,0,H,Private return after all answers. Share the two repair blocks by letter.
 6,8,s01-P1a s01-P1b s01-P2a1 s01-P2b1 s01-P2a2 s01-P2b2 s01-P2a3 s01-P2b3 s01-P2a4 s01-P2b4 s01-P2a5 s01-P2b5 s01-P2a6 s01-P2b6 s01-P2a7 s01-P2b7 s01-P3 s01-P4a s01-P4b s01-P4c s01-P4d,own,0,,Day 6 retries already completed. Enclose private results in the E7 return folder. No additional repair.
 7,8,s02-X7,own,5,A,Replay A and B together.
-8,9,s02-X8,own,5,C,"Pause after removal. If folded, return on day 10."
+8,9,s02-X8,own,5,C,"Pause after removal. Check both drawings for the effect of covering. If folded, return on day 10."
 9,10,s02-X9,own,5,B,Check B before K. Retry privately.
 10,11,s02-X10,own,5,A,Replay clearing and cleaning for A and B.
-11,12,s02-X11,own,5,E,Mask outlines and retry.
+11,12,s02-X11,own,5,E,Use one minute for private feature points before coding E only for length. Use four to mask outlines and retry.
 12,14,s02-X12,repair,2,G,"Return all cues together. Hear every pending reason during 15 work minutes, five tables of six at 30 seconds each. Use one fresh placement with item 7."
 11,14,s02-E1,repair,0,C,Share the two-minute cue return with X12. Repair by letter. Keep immediate private cue and revision for day 13.
 12,14,s02-E2,repair,0,C,Share the two-minute cue return with X12. Repair by letter. Keep immediate private cue and revision for day 13.
@@ -30,7 +30,7 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s02-E4,repair,0,D,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
 13,14,s02-E5,repair,0,E,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
 13,14,s02-E6,repair,0,F,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
-13,14,s02-E7,repair,0,G,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
+13,14,s02-E7,repair,0,G,Before feedback on the short path hear six deferred reasons on the ticket job. Retain the original sort. Share the cue return with X12. Use ribbons only after repair.
 13,14,s02-E8a,repair,0,H,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
 13,14,s02-E8b,repair,0,H,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
 13,14,s02-E9a,repair,0,J,Share the two-minute cue return with X12. Repair by letter. Hold feedback until all related answers are in.
@@ -39,7 +39,7 @@ from_day,to_day,what,where,minutes,error,note
 12,13,hop response,assessment,0,,Immediate written feedback after private explanation. Allow independent arrow revision before scoring on day 13.
 9,10,s02-P9-2,own,0,,Cut the two test stories apart. Enclose each with the same child’s exit feedback for the five-minute replay.
 10,11,s02-P10-2,own,0,,Cut the two test stories apart. Enclose each with the same child’s exit feedback for the five-minute replay.
-14,15,s02-X14 s02-X14a1 s02-X14a2 s02-X14a3 s02-X14a4 s02-X14a5 s02-X14a6 s02-X14a7 s02-X14a8 s02-X14a9 s02-X14a10,own,1,,Return the day 14 exit ticket and completed retries together privately during On your own. Point to each next practice cue.
+14,15,s02-X14 s02-X14a1 s02-X14a2 s02-X14a3 s02-X14a4 s02-X14a5 s02-X14a6 s02-X14a7 s02-X14a8 s02-X14a9 s02-X14a10,own,1,,Return the ribbon reason and each assigned fold privately during On your own. Date each attempt separately. Check the Mask plan apart from Poster. Leave unassigned rows open.
 15,16,s03-X15,own,5,G,Replay the toss and retry.
 16,17,s03-X16,forecast,5,A,Match rug panels and retry.
 17,18,s03-X17,own,5,C,Retell the practice strip and amend forecasts.

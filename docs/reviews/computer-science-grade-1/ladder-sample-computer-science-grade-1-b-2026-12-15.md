@@ -90,3 +90,52 @@ The first entry is a verification limit from this read. The other three are exis
 | **All** | **3** | **5** | **0** |
 
 The pre-write course gate exited 0 and stored the unchanged baseline. All 11 reported lines were unit 5 orphans. It printed no new failing lines. The missing days appeared in handoff notes.
+
+
+## Fixes applied (2026-12-15)
+
+- Day 5, FIRM handoff, applied. Added the missing Check page and goal map. The day uses all five packet pieces, the private record and both observation sets. Read the two banks twice, cover each decision before prediction and hear five groups privately. Reconcile after class and return on day 6. Added home, access and disclosure directions. The 30-minute schedule is 3 + 8 + 15 + 4. The shorter sitting uses ten minutes for 30 seated visits at 15 + 5 seconds.
+- Day 17, FIRM timing, applied. Section 3.1 and the lesson put child fastening inside the two-minute forecast. Scan five tables for six seconds each, take two 30-second accounts in parallel pairs and compare for 30 seconds. The duck turns twice on its square and advances down once.
+- Day 29, FIRM timing, applied. Section 5.1 and the lesson give four minutes to draw, one to scan five tables, 90 seconds for accounts, 30 seconds to flag gaps and two minutes to collect separate stacks.
+- Day 25, SOFT exit evidence, applied. Filed both tile questions under g1-data-questions. Retained separate method evidence and the original judgments, collect data for the most common tile and invent a shape for the other question.
+- Day 5, SOFT rule 4, left. The keyboard resembles practice and picture order repeats. A new view and permutation require changing the unit's specified picture order, the assessment art, both keys and the scoring instructions together. This exceeds a short edit to the new day page. The banks remain independently shuffled.
+- Day 11, SOFT preparation, applied. The new last row puts a dotted square among triangles. The covered triangle and square confirm it belongs with squares. Use strips of four with folded ends and a marker instead of 1,680 loose cards.
+- Day 11, SOFT handoff, applied. Day 12 reserves one minute for private points to the feature used, four for replay. Record E only for clear length reasoning.
+- Day 29, SOFT words, applied. Contrast a code that identifies a book with blocks that give instructions.
+
+### Key lines
+
+Scanned 171 Markdown pieces excluding day files and key-* files. No matches for Key:, Answer: or Right answer, ignoring case. No child keys to move and no teacher-only matches to leave.
+
+### Course gate
+
+Before, 11 failing lines. After, 12 failing lines. The gate exited 1. No new orphan. The new line reads `FAIL status: courses/computer-science-grade-1/u01-1/d005.md: day 5 has a day file but no written ledger row in data/plans/computer-science-grade-1/ledger.csv`. The only new failure is index-reports status on u01-1/d005.md, which has no written ledger row. Ledger changes are reserved for the lead.
+
+The lesson check passed all 30 written days. The plan check passed 228 items and 262 wrong-answer rows. Two notes concern the text. Day 6 explicitly groups A/B, C/E, F/J, G/K and H/I despite the day 5 warning. Day 12 retains the section's 35-second turns and 2½-minute swap, with the 50-second pause allowance implicit. The renderer supplied no page counts for d005.md, d011.md, again.md, folds.md or replay.md.
+
+Known debt by rule, index-reports orphans, 0 fixed and 11 left. The material rows assign phones and lake to day 30, fork and methods to days 30 and 32, and comfort, helpers, journey, needs, pairs, read-retry and review to day 32. Neither receiving page exists. Their skeletons flag unresolved sources. Attaching these pieces to unrelated days would give the wrong print list.
+
+### For the lead: sweep
+
+- Unit plan field 7 and section 2.1, day 14. Count preparation before deferred visits and reserve fresh evidence after repair.
+- Section plans 1.1, 3.1 and 5.1, days 1, 17 and 29. Include modeling, short-path hearings, fastening, scanning and collection in the time budget.
+- Day generation, day 5. The skeleton compares each scored material with every standard's first teaching date. The corner response on day 3 scores responsible handling taught on day 1. Account safety starts on day 3 and is checked on day 5. Check similar missing pages before changing any material dates.
+- Section pieces and data. Look for repeated solo examples, keys cued by rehearsal, unclear material descriptions, missed handbacks, evidence mapped to the wrong skill, and letters assigned without the defining action. Check shared source day lists.
+
+### Ledger for the lead
+
+Add written day 5 case rows in u01-1 for the two part banks, cracked stand, private cards, sign-out prediction and password request. For day 14 add the deferred ticket job in u02-1. Keep that initial reason separate from the ribbon retry. No ledger writes made here.
+
+### For the lead: read again
+
+- Day 5, version 2, s01-E2a, s01-E2b, s01-E3, s01-E4a, s01-E4b, s01-E4c, s01-E4d. Include the linked earlier observations s01-E1a1, s01-E1a2, s01-E1b1, s01-E1b2.
+- Days 8 and 11, s02-X8 and s02-P11-2. Check the unchanged link s02-X11 with its revised return.
+- Days 13 and 14, s02-E7 with s02-E6 and the deferred placement. Include the sitting's s02-E1, s02-E2, s02-E3a, s02-E3b, s02-E4, s02-E5, s02-E8a, s02-E8b, s02-E9a, s02-E9b. Read s02-P14-1, s02-X14, s02-X14a1, s02-X14a2, s02-X14a3, s02-X14a4, s02-X14a5, s02-X14a6, s02-X14a7, s02-X14a8, s02-X14a9 and s02-X14a10 with the revised key. Check the carryover s02-X12.
+- Day 20, s03-P20-4. Check the spoken contrast with s03-X20, s03-X20b, s03-X20c and s03-X20d and the first-turn cue for s03-P20-2.
+- Days 25 and 26, s04-X25 and s04-X25b at version 3 with s04-X25c and s04-X25d, plus s04-P26-1. Timing alone changed for the exit routines on days 17 and 29. No answer changes for s03-X17, s05-X29 or s05-X29b.
+
+Timing checks used 30 children and one adult on paper. No classroom trial or rendered-page inspection.
+
+### Lead gate follow-up
+
+The lead's rerun counted 11 existing orphans and one new status failure. It confirmed one side each for day 5, day 11, again.md, folds.md and replay.md. The planned case rows in u01-1 already match the assessment. Promote `seven outside parts` for item 2, `cracked stand` for item 3 and `Puddle Star` for item 4 to written day 5. Preserve their notes. No placeholder is needed.

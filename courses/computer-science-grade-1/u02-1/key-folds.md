@@ -7,35 +7,41 @@ credit: ours
 ---
 # Teacher key for fresh folds
 
-Preview the needed rows before visits. Hold Pairs and Switch for the last two minutes. Read them only after Badge and Music are covered. Show each icon while speaking. Keep the second badge and music pictures hidden until the first choices are covered. For an early visit, give the ribbon job first. Use the same words at home.
+Preview the needed rows before visits. Hold Pairs and Switch for the close. Read them only after Badge and Music are covered. Show each icon while speaking. Keep the second badge and music pictures hidden until the first choices are covered. Visit only after the private ribbon choices. Use the same words at home.
 
 **Jobs.** “Notice hurt feelings and show care. Keep a million songs ready to play. Order the four ribbons by length. Each time choose person, computer or both. Mark a place for each task.”
 
 **Ribbons.** “A person sees the ribbons. A computer gets this clear picture. The job is to order all four by length. Why is your choice good at ordering these ribbons?”
 
-**Badge.** “Start with a plain badge. The goal has a stamped heart and a cord. The choices are a stamp mark, the whole finished badge, a bow and a cord. Which smaller jobs make this badge?”
+**Badge.** “The goal is a badge with a heart and cord. Stamp mark, finished badge, bow, cord. Which smaller jobs make this badge?”
 
 **Pairs.** “The stamp starts dry. Press on paper or ink the stamp. Make a hole or thread a cord through it. Draw an arrow from first to next in each pair.”
 
-**Cups.** “Start empty each time. Drop a bead in, then tip everything out. Next time tip everything out, then drop a bead in. Draw inside both cups on each row. Show why only one cup ends with a bead.”
+**Cups.** “Start empty. Drop, tip out. Start empty again. Tip out, drop. Draw each change. Show why only one cup ends with a bead.”
 
-**Machines.** “Read across. Many earlier examples, the same job again, then the result. Pick a new tune. Copy a triangle. Make new cloth. Mark the machines whose results follow the earlier examples.”
+**Machines.** “Read across. Earlier examples, same job, result. Pick music. Copy a triangle. Make cloth. Mark the machines whose results follow the earlier examples.”
 
-**Tiles.** “Here are two groups. Draw a line from the loose tile. Where would this new tile go?”
+**Tiles.** “Draw one link. Where would this new tile go?”
 
-**Poster.** “The pretend poster shows a mask, a sign-in key and a show time. Cross out what must stay off the poster.”
+**Poster.** “This poster shows a mask, a sign-in key and a show time. Cross out what must stay off the poster.”
 
-**Mask.** “A talking mask asks for the sign-in key. Lend it. Say no and tell a trusted adult. Call it out. Which response would you choose?”
+**Mask.** “The ticket booth mask asks for your sign-in key. Draw how you would handle the request.”
 
-**Music.** “A partner saved the triangle sound in the middle. A child wants a bell there. Ask first. Change it now. Have someone else change it. What comes before changing the saved tune?”
+**Music.** “A child wants a bell instead of a partner’s triangle. Ask first. Change it now. Have someone else change it. What comes before changing the saved tune?”
 
 **Switch.** “The child switches the middle sound to a bell without asking. Draw the sound strip after the switch.”
 
 ## A 25-minute class
 
-If the last table still needs a turn from day 13, have them choose privately on the fresh ribbon slip during the sound review. Ask the ribbon question and allow 20 seconds each with ten to record and move. Everyone else matches the sound parts by mime. Keep that first record apart from any later revision.
+**Open, four minutes.** Before class draw six fresh cards with three numbered tickets, 6, 4, 5. Give each a clean Three places mat with the other tasks covered. Keep ribbons folded. In the first minute take the microphone point and scan, then tell the waiting table, “The job is ordering these tickets by number. Choose a place. Person, computer or both.” Each privately places the job card. Indicate the card and ask, “What makes that a good place for this job?” Others check their sound mimes in pairs.
 
-Use five minutes for the model, including private cues, job rehearsal and reading the fresh rows. Repair in pairs for nine minutes, switching halfway. Finish alone for four. During those thirteen minutes hear five tables at two and a half minutes each, 20 seconds to explain and five to mark and move. Keep four minutes for the last two folded questions and collection.
+Use the next three minutes for six private replies, 20 seconds each plus ten to mark and move. Both can compare the numbers. Accept a sound reason for the actual placement. Record only the day 13 reason. Keep the earlier sort. If everyone was heard, use the opening for sound practice only.
+
+**Model and return, five minutes.** Trace, rebuild and try the main repair in 90 seconds, including 30 to show and replay. Point through the seven open rows for two minutes. Take 90 seconds for private cues, a quick caring or matching mime and Jobs and Ribbons. Secure individual choices.
+
+**Work, thirteen minutes.** Repair in pairs for nine minutes. Switch halfway. Finish alone for four. Hear five tables for 150 seconds each, 20 seconds per ribbon reason plus five to mark and move. Keep 30 seconds spare. Date this evidence separately.
+
+**Close, three minutes.** Allow 45 seconds each to read and answer Pairs and Switch, then 90 seconds to cover and collect.
 
 ## Private record
 
@@ -57,7 +63,7 @@ Mark shown, shown with help or not yet seen for each attempted row. Keep the new
 
 **Poster.** Cross out only the sign-in key.
 
-**Mask.** Refuse and tell a trusted adult about the request.
+**Mask.** Look for refusal and a report to a trusted adult about the request. Accept a private signed plan. Leave unclear drawings open for clarification. Record apart from Poster. Use H only for giving away the key.
 
 **Music.** Ask the partner for permission before changing the tune.
 

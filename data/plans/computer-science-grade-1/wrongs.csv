@@ -107,7 +107,7 @@ s02-X14a5,Rejects the group because no tile there is round.,,,E,Code only when t
 s02-X14a6,A computer feels hurt too.,,,F,Code only when the cause is visible. Check picture meanings first.
 s02-X14,Only computers can put these four lengths in order.,,,G,Code only when the cause is visible. Check picture meanings first.
 s02-X14a7,Posts the key so anyone can enter.,,,H,Code only when the cause is visible. Check picture meanings first.
-s02-X14a8,Lends the key.,,,H,Code only when the cause is visible. Check picture meanings first.
+s02-X14a8,Lends the key.,,,H,Use H only for showing the key given away. Clarify unclear marks privately. Keep refusal and reporting visible in the plan.
 s02-X14a9,Replaces the tune immediately.,,,J,Code only when the cause is visible. Check picture meanings first.
 s02-X14a10,Adds a device with no change in the tune.,,,I,Code only when the cause is visible. Check picture meanings first.
 s02-X14a6,Only people can sort four lengths.,,,G,Use only for explicit exclusion.
@@ -165,7 +165,7 @@ s03-P19-3,I tried it.,,,x,Compare the edit with the target. I turned right first
 s03-P20-1,Pass the open work.,,,x,Point to Sign out on the pretend screen. Check for Sign in.
 s03-P20-2,Move to the next square while turning.,,,J,From facing up pivot right in place for the changed route.
 s03-P20-3,It moves one square right.,,,J,It faces right on the starting square.
-s03-P20-4,We placed all the cards.,,,x,Compare what happened with the plan. It waited for a tap. For a full test include the order and the final position and facing.
+s03-P20-4,We placed all the cards.,,,x,A list of setup actions gives no account of the run. Use C only if the child says laying the cards started it.
 s03-P22-1,With a plain kite because the tails match.,,,x,Point to the group with checked faces across both tail lengths.
 s04-X23,Only three tally marks.,,,B,Show three sticks and a distinguishing feature such as raised bands. Confirm ambiguous marks.
 s04-X23,A texture sample without quantity.,,,I,Show three sticks and a distinguishing feature such as raised bands. Confirm ambiguous marks.
@@ -212,7 +212,7 @@ s04-P25-6,Poll the class for favorites.,,,x,Look for the open pane.
 s04-P25-7,Count windows to decide the view.,,,J,Imagine a view. Many invented views fit.
 s04-P25-8,Make up a name for an already named school.,,,x,Ask someone who knows the pretend school name.
 s04-P25-9,Uses a personal choice to settle the group vote.,,,D,"Connect the method to what the question asks for, such as measuring to get height."
-s04-P26-1,Ends facing right.,,,F,Wait facing right. On tap move one square right. Turn down there.
+s04-P26-1,Ends facing right.,,,x,Note a missing final turn without a letter. Replay with the bow pinned. F requires an actual step along the old heading after a turn.
 s04-P26-2,Just says bus.,,,E,To plan when to be at the stop or when the bus pulls away.
 s04-P26-3,Points only to the garden scene.,,,E,Match the gardener to choosing where to water.
 s04-P26-4,Points only to the library scene.,,,E,Match the librarian to deciding how many books to pack per class.
@@ -260,3 +260,4 @@ s05-P29-6,Lifts the live view after the move.,,,A,Lift the saved tower photo.
 s05-P29-7,The phone types the clinic list in this scene.,,,x,Library scanner reads the book code. Clerk reads stock. Office worker types. Grown-up calls.
 s05-P29-8,The camera.,,,B,Point back to the teacher.
 s05-P29-9,I swapped it.,,,x,"The caller can talk after the swap, or the rider can check when the bus comes. Accept an equivalent test story."
+s03-P20-4,It started when the cards were laid down.,,,C,Use only for a premature start. Replay the wait before the tap.

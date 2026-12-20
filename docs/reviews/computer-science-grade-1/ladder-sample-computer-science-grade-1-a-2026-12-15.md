@@ -85,3 +85,56 @@ The gap is between weekly meetings and between familiar kindergarten actions and
 | 20 | 0 | 2 | 0 |
 | 26 | 0 | 2 | 0 |
 | **All** | **2** | **10** | **0** |
+
+
+## Fixes applied (2026-12-15)
+
+- Day 14, FIRM timing, applied. Unit 2 field 7, section 2.1 and the day 14 key now give the short opening one minute for the sound check and ticket placement plus six private turns of 20 seconds and ten to log. The deferred reason uses three new ticket numbers. Ribbons stay closed until after repair. The short schedule is 4 + 5 + 9 + 4 + 3 minutes. The regular schedule remains 30.
+- Day 1, FIRM timing, applied. Section 1.1 and day 1 model both roles in Teach. Partners has two 135-second rounds and two 15-second transitions. At 25 minutes each 75-second round staggers 45-second accounts and allows three observations of 20 seconds plus five to log.
+- Day 14, SOFT rule 4, applied. Rehearse with a closed envelope. Poster is unseen. Mask now requires a private plan in a blank box instead of matching pictures. Refuse and report privately to a trusted adult. Score Poster separately.
+- Day 14, SOFT timing, applied. Scan and replay in the last 45 seconds of trying. Preview seven shorter directions. Hold Pairs and Switch until Badge and Music are covered.
+- Day 20, SOFT key, applied. Keep the middle strip and bell. Set the moved goal two right and one down. From up the first turn is right in place. Compare both runs.
+- Day 26, SOFT safety, applied. Added the day 27 disclosure and home guidance to the paper lesson.
+- Day 14, SOFT exit evidence, applied. The day row's note maps all ten assigned retries by skill. Keep the ribbon reason alone in shows because that field takes only exit or end items. The folds are practice. The handback carries all eleven IDs. Date attempts separately and leave unassigned work open.
+- Day 20, SOFT rule 4, applied. Flag navigators call the observed start or path and finish while partners silently check the panels. The squirrel requires explaining a test against the plan. The ordinary flag ends one right and one up facing left. The folded route ends one left and one down facing right.
+- Day 26, SOFT key, applied. Record a missed final turn descriptively and replay with the bow pinned. F requires a step on the old heading after a turn.
+- Day 1, SOFT ladder, applied. Recall the four familiar gestures and add four rules, including how a smudge can block the next child's view.
+- Day 8, SOFT words, applied. Explain that the square cannot be seen through and that both surfaces take ink before either row. Only the second order leaves a visible dot.
+- Day 1 and shared days, SOFT source, applied. Rows 4B and 4C now name every written day carrying the guidance, days 1 to 22 and 26 to 28. Existing source status retained.
+
+### Key lines
+
+Scanned 171 Markdown pieces excluding day files and key-* files. No matches for Key:, Answer: or Right answer, ignoring case. No child keys to move and no teacher-only matches to leave.
+
+### Course gate
+
+Before, 11 failing lines. After, 12 failing lines. The gate exited 1. No new orphan. The new line reads `FAIL status: courses/computer-science-grade-1/u01-1/d005.md: day 5 has a day file but no written ledger row in data/plans/computer-science-grade-1/ledger.csv`. The only new failure is index-reports status on u01-1/d005.md, which has no written ledger row. Ledger changes are reserved for the lead.
+
+The lesson check passed all 30 written days. The plan check passed 228 items and 262 wrong-answer rows. Two notes concern the text. Day 6 explicitly groups A/B, C/E, F/J, G/K and H/I despite the day 5 warning. Day 12 retains the section's 35-second turns and 2½-minute swap, with the 50-second pause allowance implicit. The renderer supplied no page counts for d005.md, d011.md, again.md, folds.md or replay.md.
+
+Known debt by rule, index-reports orphans, 0 fixed and 11 left. The material rows assign phones and lake to day 30, fork and methods to days 30 and 32, and comfort, helpers, journey, needs, pairs, read-retry and review to day 32. Neither receiving page exists. Their skeletons flag unresolved sources. Attaching these pieces to unrelated days would give the wrong print list.
+
+### For the lead: sweep
+
+- Unit plan field 7 and section 2.1, day 14. Count preparation before deferred visits and reserve fresh evidence after repair.
+- Section plans 1.1, 3.1 and 5.1, days 1, 17 and 29. Include modeling, short-path hearings, fastening, scanning and collection in the time budget.
+- Day generation, day 5. The skeleton compares each scored material with every standard's first teaching date. The corner response on day 3 scores responsible handling taught on day 1. Account safety starts on day 3 and is checked on day 5. Check similar missing pages before changing any material dates.
+- Section pieces and data. Look for repeated solo examples, keys cued by rehearsal, unclear material descriptions, missed handbacks, evidence mapped to the wrong skill, and letters assigned without the defining action. Check shared source day lists.
+
+### Ledger for the lead
+
+Add written day 5 case rows in u01-1 for the two part banks, cracked stand, private cards, sign-out prediction and password request. For day 14 add the deferred ticket job in u02-1. Keep that initial reason separate from the ribbon retry. No ledger writes made here.
+
+### For the lead: read again
+
+- Day 5, version 2, s01-E2a, s01-E2b, s01-E3, s01-E4a, s01-E4b, s01-E4c, s01-E4d. Include the linked earlier observations s01-E1a1, s01-E1a2, s01-E1b1, s01-E1b2.
+- Days 8 and 11, s02-X8 and s02-P11-2. Check the unchanged link s02-X11 with its revised return.
+- Days 13 and 14, s02-E7 with s02-E6 and the deferred placement. Include the sitting's s02-E1, s02-E2, s02-E3a, s02-E3b, s02-E4, s02-E5, s02-E8a, s02-E8b, s02-E9a, s02-E9b. Read s02-P14-1, s02-X14, s02-X14a1, s02-X14a2, s02-X14a3, s02-X14a4, s02-X14a5, s02-X14a6, s02-X14a7, s02-X14a8, s02-X14a9 and s02-X14a10 with the revised key. Check the carryover s02-X12.
+- Day 20, s03-P20-4. Check the spoken contrast with s03-X20, s03-X20b, s03-X20c and s03-X20d and the first-turn cue for s03-P20-2.
+- Days 25 and 26, s04-X25 and s04-X25b at version 3 with s04-X25c and s04-X25d, plus s04-P26-1. Timing alone changed for the exit routines on days 17 and 29. No answer changes for s03-X17, s05-X29 or s05-X29b.
+
+Timing checks used 30 children and one adult on paper. No classroom trial or rendered-page inspection.
+
+### Lead gate follow-up
+
+The lead's rerun counted 11 existing orphans and one new status failure. It confirmed one side each for day 5, day 11, again.md, folds.md and replay.md. The planned case rows in u01-1 already match the assessment. Promote `seven outside parts` for item 2, `cracked stand` for item 3 and `Puddle Star` for item 4 to written day 5. Preserve their notes. No placeholder is needed.

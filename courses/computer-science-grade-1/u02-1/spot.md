@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 2.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Read both orders. The blank square is opaque. Use the same spot. The pen marks either surface. Draw through both changes on the right.
+teacher_note: Before either row say, “You can’t see through this square. The pen writes on the paper and on the square. Use the same spot each time.” Read both orders. Draw through both changes on the right.
 ---
 # One spot
 
