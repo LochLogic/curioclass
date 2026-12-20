@@ -211,3 +211,37 @@ s07-E5a,I can choose to go get it alone.,,,F,Mark the parking lot independently.
 s07-E5b,I must ask permission for either seat.,,,G,Mark the picnic independently. Recognize either seat is a free choice. Optional advice is fine.
 s07-E6,Either is fine since they look alike.,,,H,Link checking who the medicine is for to avoiding possible harm from a mix-up.
 s07-E7,Tell a counselor because the picture has a puppet.,,,I,Judge only whether the reason connects a plausible plan to support for a recurring worry. Accept another relevant unit reason.
+s07-P33-1,Only points at the board without indicating an action.,,,x,Accept a sign of listening or protection in the garden.
+s07-P33-2,Chooses only other children.,,,D,Use two fingers of the hand for two plausible adult helpers. Accept directed marks.
+s07-P33-3,Just a friend.,,,D,"An available adult Ari trusts, even during a conversation."
+s07-P33-4,"Teacher, please help!",,,A,Address the adult. Report the scrape and its effect in a request.
+s07-P33-5,Skips the event and only asks for help.,,,A,Indicate what happened in the lunch scene.
+s07-P33-6,"Please help me, leader!",,,A,Address a trusted adult and explain the event and present need for help.
+s07-P33-7,Draws only the empty room.,,,x,Sketch a reachable adult listening or taking protective action. Accept a directed mark.
+s07-P34-1,It is a game.,,,x,Connect a feeling about waiting to a need.
+s07-P34-2,Interrupts with a guess.,,,x,Pay attention and wait for the rest. Movement is fine.
+s07-P34-3,Names the color of the floor only.,,,I,Accept any feasible support for joining the circle.
+s07-P34-4,Starts echoing before the adult has finished.,,,x,Attend and wait until the speaker has finished before reflecting the offer.
+s07-P34-5,I worry about finding a place.,,,B,"Address the adult, tell the recurring worry and make a direct appeal."
+s07-P34-6,Changes walking together to singing for Noor.,,,J,Match what the partner actually offered.
+s07-P34-7,Points only to the rug color.,,,I,Point to the fall and show a relevant effect by gesture or words.
+s07-P35-1,Stays in the game.,,,K,Indicate a route away from the rough game toward safety.
+s07-P35-2,Stops at the busy coach.,,,E,Move toward another trusted adult and continue telling.
+s07-P35-3,Follows the person away.,,,x,Stay with the group and check with a trusted adult before going anywhere.
+s07-P35-4,Steps onto the damage.,,,x,Keep clear and tell a trusted adult about the damage.
+s07-P35-5,Sends an address.,,,x,Leave the message unanswered and show a trusted adult.
+s07-P35-6,Only describes the worry.,,,B,Appeal directly for help.
+s07-P35-7,Mimes singing instead.,,,J,Show the actual offer to sit together.
+s07-P36-1,Picks up the pill to take it to the teacher.,,,x,Notice the choice. Leave both objects in place and tell a trusted adult.
+s07-P36-2,Starts across alone.,,,F,Wait for adult help before crossing.
+s07-P36-3,Requires permission for every drink during the open break.,,,G,The class water station is open for free use.
+s07-P36-4,Puts the road in the child pile.,,,F,Seek help crossing and taking medicine. Water during the open break is a free choice.
+s07-P36-5,Says stop once but stays in the game.,,,K,Move away to a trusted helper. A refusal first is optional.
+s07-P36-6,Indicates the color of the coach's shirt.,,,I,Indicate continued pressure or a risk of harm.
+s07-P37-1,Paz checks by color alone.,,,H,Indicate the trusted caregiver or school adult responsible for medicine.
+s07-P37-2,Shows only the plea.,,,A,Indicate the event after addressing the listener.
+s07-P37-3,"Teacher, I worry about joining music circle.",,,B,Make a joint call to a trusted adult linking the worry about joining to a direct request.
+s07-P37-4,Indicates only the injured knee.,,,x,Indicate the trusted caregiver nearby.
+s07-P37-5,"Coach, I'm scared. Please help!",,,A,Address a suitable adult. Include the event and why help matters.
+s07-P37-6,Draws only an empty room.,,,x,Sketch or direct a mark showing an available adult listening or acting to protect Ari.
+s07-P37-7,Gives up at the coach.,,,E,Reach another trusted adult and keep telling.
