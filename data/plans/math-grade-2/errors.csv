@@ -131,3 +131,10 @@ C,H,Changes ones by one for a change of one hundred.,The change unit is lost.,Un
 C,M,Counts marks as unit lengths.,Endpoints replace spaces as units.,Unit 5 error M,Counts the starting mark as a whole unit.,91,Cover one space at a time.
 C,U,Starts at 1 and reports the end reading.,Treats the first numeral as the start.,Unit 3 error B,Reads the end mark despite starting at one.,92,Align the end of the strip with zero.
 C,V,Treats an inch and a centimeter as equal.,Uses an unrelated unit benchmark.,Unit 3 error I,Uses a centimeter piece for inches.,92,Match the named unit to the correct edge.
+C,I,Shows only one mark for a repeated value.,Counts different lengths instead of observations.,Unit 3 error F,"For 2, 2 and 4, plots only two marks.",144,Tick one reading for each mark placed.
+C,J,Uses unequal parts for a double.,Preserves only the total.,Unit 8 error B,12 as 5 + 7 for two equal parts.,145,Match one member from each side.
+C,N,Adds row and column counts.,Uses dimensions as two parts.,Unit 8 error C,Three rows of four counted as seven.,145,Trace one row per addend.
+C,W,Reads minute positions as numerals.,Counts labels instead of five-minute steps.,Unit 6 error E,Long hand at six read as six minutes.,145,Mark five minutes per space between numbers.
+C,X,Leaves the short hand on the numeral.,Loses movement within the hour.,Unit 6 error F,At 1:50 draws the short hand on one.,145,Move both hands on a paper face.
+C,Y,Exchanges money symbols without changing units.,Confuses dollars and cents.,Unit 6 error J,Labels four dollars as 4¢.,145,Sort bills and coins by unit before labeling.
+C,Z,Accepts any three pieces as thirds.,Counts pieces without comparing areas.,Unit 6 error C,One half and two fourths called thirds.,147,Overlay the three strips to check equality.

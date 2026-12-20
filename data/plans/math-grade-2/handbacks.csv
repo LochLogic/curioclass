@@ -353,3 +353,9 @@ from_day,to_day,what,where,minutes,error,note
 159,160,s09-X159 s09-X159b,Response,1,O,"Deliver within the first minute of Response, then start parallel repair and revision."
 159,160,s09-S s09-Q1 s09-Q2 s09-Q3 s09-Q4 s09-Q5 s09-Q6 s09-Q7 s09-Q8 s09-Q9 s09-Q10a s09-Q10b s09-Q11 s09-Q12 s09-Q13 s09-Q14,Response,9,,"Return all story, picture and equation pages with written feedback. The first parallel round includes this return and the exit return. Follow with B/D/O and date revisions. Keep originals."
 104,105,s06-P104-coin-1 s06-P104-coin-2 s06-P104-coin-3,Revision,0,,Return all three coin-name marks privately with X104 in the same five-minute revision block.
+144,145,Unit 8 response cards attempted on day 144,Response,0,,Return written feedback in the first round on day 145. Keep day 145 fresh verifications separate.
+144,145,sC-144N1 sC-144N2 sC-144N3 sC-144N4 sC-144N5 sC-144N6 sC-144N7 sC-144N8 sC-144N9 sC-144N10 sC-144F sC-144A sC-144RA sC-144S sC-144RS sC-144M sC-144P,Response,0,,"Return comments in closed folders on day 145. Keep methods, counts and plot separate. Revisit gaps on days 146 and 147."
+145,146,Day 145 unit 8 response cards,Response,1,,Return the last card privately with a next move. Carry remaining representation needs to 147.
+145,146,sC-145F1 sC-145F2 sC-145F3 sC-145F4 sC-145F5 sC-145F6 sC-145P sC-145D sC-145R sC-145T sC-145H sC-145L sC-145B sC-145C,Response,4,,Return private station feedback with calculation and story assignments. Carry representation needs to day 147.
+146,147,sC-146F sC-146N sC-146D sC-146X,Response,5,,Return written notes on the three private marks and the ticket. Save original methods and individual needs.
+147,148,sC-147E sC-147M sC-147P sC-147C sC-147S sC-147O sC-147R sC-147X,Arithmetic,0,,Include assigned Exit box marks and the half slip with day 147 notes in the same one-minute folder return. Leave unassigned items blank.

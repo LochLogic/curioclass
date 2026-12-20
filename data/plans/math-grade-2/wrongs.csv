@@ -1483,3 +1483,46 @@ s08-P141-c,68,68,68,x,One too many. Check the last step before assigning a cause
 s08-P141-d,55,55,55,x,One too many. Check the last step before assigning a cause.
 s08-P141-e,82,82,82,x,One too many. Check the last step before assigning a cause.
 s08-P141-f,48,48,48,x,One too many. Check the last step before assigning a cause.
+sC-144N1,76,26+50,76,x,A one-off slip.
+sC-144N2,21,20+1,21,L,Takes two from three in the ones.
+sC-144N3,81,37+54-10,81,K,Drops the ten formed by eleven ones.
+sC-144N4,28,89-61,28,x,A one-off slip.
+sC-144N5,76,59+27-10,76,K,Drops the ten formed by sixteen ones.
+sC-144N6,66,60+6,66,L,Takes one from seven in the ones.
+sC-144N7,73,41+32,73,x,A one-off slip.
+sC-144N8,47,78-31,47,x,A one-off slip.
+sC-144N9,90,74+26-10,90,K,Drops the ten made from the ones.
+sC-144N10,61,60+1,61,L,Takes six from seven in the ones.
+sC-144F,108,33+28+47,108,R,Misses the last amount.
+sC-144A,833,468+375-10,833,K,Loses the ten from the ones.
+sC-144RA,I just carried.,,,S,Names a move without explaining value.
+sC-144S,324,300+20+4,324,L,Takes smaller from larger in both lower places.
+sC-144RS,I borrowed.,,,S,Names a move without explaining value.
+sC-144M,"9, 6, 9, 7 cm",8+1|5+1|8+1|6+1,9|6|9|7,M,Counts the starting tick too.
+sC-144P,Only one mark over 8.,,,I,Merges the matching readings.
+sC-145F1,19,6+13,19,x,A one-off slip. Keep the observed method separate.
+sC-145F2,6,13-7,6,x,A one-off slip. Keep the observed method separate.
+sC-145F3,16,11+5,16,x,A one-off slip. Keep the observed method separate.
+sC-145F4,14,19-5,14,x,A one-off slip. Keep the observed method separate.
+sC-145F5,15,14+1,15,x,A one-off slip. Keep the observed method separate.
+sC-145F6,10,20-10,10,x,A one-off slip. Keep the observed method separate.
+sC-145P,Odd after skipping a vote.,,,x,Skips a mark. Check the actual pairing.
+sC-145D,6 + 8 = 14,6+8,14,J,Unequal groups reach the same total.
+sC-145R,5 + 3 = 8,5+3,8,N,Adds the two dimensions.
+sC-145T,6:08 a.m.,,,W,Reads eight as minutes.
+sC-145H,Short hand on 2.,,,X,Does not advance the hour hand.
+sC-145L,a.m.,,,x,Period reversed.
+sC-145B,31¢,20+5+5+1,31,Y,Uses the cents symbol for dollars.
+sC-145C,$67,25+25+10+5+1+1,67,Y,Uses the dollar symbol for cents.
+sC-146F,5,11-6,5,x,One extra count.
+sC-146N,34,30+4,34,L,Reverses the ones.
+sC-146D,347,604-267+10,347,x,Does not reduce the new tens after trading one for ones.
+sC-146X,23,67-44,23,Q,Stops when the first tickets leave.
+sC-147E,13 inches,,,V,Uses the wrong unit.
+sC-147M,"14, 12, 14 cm",13+1|11+1|13+1,14|12|14,U,Aligns at one and reads the endpoint.
+sC-147P,One mark each at 11 and 13.,,,I,Drops a repeat.
+sC-147C,$28,25+10+5+1+1+1-15,28,Y,Labels cents as dollars.
+sC-147S,One half and two fourths.,,,Z,Only counts three pieces.
+sC-147O,"No, with the spare overlooked.",,,x,Misses one kite.
+sC-147R,4 + 3 = 7,4+3,7,N,Adds row count and row size.
+sC-147X,Leaves just one mark at 9.,,,I,Does not count the repeated length.
