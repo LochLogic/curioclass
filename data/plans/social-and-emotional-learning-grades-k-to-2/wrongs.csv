@@ -167,3 +167,13 @@ s03-X30i,Drink.,,,M,Picks the unrelated event.
 s03-X30j,The tip did nothing.,,,I,Explicitly denies help.
 s03-X30j,Many tries alone.,,,L,Exchanges the two causes.
 s03-X30j,Drink.,,,M,Picks the unrelated event.
+s03-P23-1,A cup.,,,x,Accept a folding motion that shows making the tray.
+s03-P24-1,She can wave it right away.,,,x,Accept time spent showing or fixing the tear.
+s03-P26-1,It worked the first time.,,,x,Accept repeated attempts shown by tracing the pictures.
+s03-P27-1,Just say I can.,,,F,Accept any workable paper support.
+s03-P23-2,Reaches without stopping.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P24-2,Reaches right away.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P25-2,Shows the balloon first.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P26-2,Moves to grab the pencil instead.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P27-2,Bounces the figure straight to the pencil.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
+s03-P28-2,Reaches first and pauses later.,,,x,"Use the calm card. Accept a gentle breath or gesture. If unit 2 was skipped, model one gesture without scoring."
