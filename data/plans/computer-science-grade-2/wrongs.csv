@@ -1,0 +1,39 @@
+item_id,shown,compute,value,error,note
+s01-X1a,Camera,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-X1a,Microphone,,,I,Count a linked error once. Verify meaning before assigning a letter.
+s01-X1b,Input because I hear it,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-X2a,Screen to computer to mouse,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-X2b,The mouse rubs it out alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-X3a,Nothing helps because drawing gets tiring,,,F,Count a linked error once. Verify meaning before assigning a letter.
+s01-X3b,Fun means nothing can go wrong,,,E,Count a linked error once. Verify meaning before assigning a letter.
+s01-X3c,Keep drawing without stopping to rest tired hands,,,D,Count a linked error once. Verify meaning before assigning a letter.
+s01-X4a,Only the first reader can ever see it,,,G,Count a linked error once. Verify meaning before assigning a letter.
+s01-X4b,Screen words cannot affect anyone,,,H,Count a linked error once. Verify meaning before assigning a letter.
+s01-X4c,Only readers can be affected,,,J,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1c3,The mouse lights the lamp alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1c4,The button plays music alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a1,The sound speaker takes the picture,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a2,Output for capturing,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a3,Camera,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a3,Microphone,,,I,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a4,Input for playing sound,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a5,The camera senses the tap and displays the moon,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a6,The display takes the picture in,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1b,Printer to computer to mouse,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E2a,No benefit because watching can hurt,,,F,Count a linked error once. Verify meaning before assigning a letter.
+s01-E2b,Fun means there can be no harm,,,E,Count a linked error once. Verify meaning before assigning a letter.
+s01-E2c,Watch another video to rest tired eyes,,,D,Count a linked error once. Verify meaning before assigning a letter.
+s01-E3a,Only the first reader can ever see it,,,G,Count a linked error once. Verify meaning before assigning a letter.
+s01-E3b,Screen words cannot affect anyone,,,H,Count a linked error once. Verify meaning before assigning a letter.
+s01-E3c,Only readers can be affected,,,J,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1a1,Camera for speaker,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1a1,Microphone for speaker,,,I,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1a2,Printer releases a slip as input,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1b,Printer to computer to button,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1c,Button makes ticket alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-P2a,Hints can spoil play so never help,,,F,Count a linked error once. Verify meaning before assigning a letter.
+s01-P2b,Hints can only help,,,E,Count a linked error once. Verify meaning before assigning a letter.
+s01-P2c,Reveal every move to preserve surprises,,,D,Count a linked error once. Verify meaning before assigning a letter.
+s01-P3a,First reader only forever,,,G,Count a linked error once. Verify meaning before assigning a letter.
+s01-P3b,No feelings because it is on a screen,,,H,Count a linked error once. Verify meaning before assigning a letter.
+s01-P3c,Nothing can affect the writer,,,J,Count a linked error once. Verify meaning before assigning a letter.

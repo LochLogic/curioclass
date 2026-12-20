@@ -1,0 +1,31 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,own,5,B,One shared replay. Letter and cheer.
+1,2,s01-X1b,own,0,A,Same replay. Letter and cheer.
+2,3,s01-X2a,own,5,A,One shared replay. Restore both links.
+2,3,s01-X2b,own,0,C,Same replay. Restore both links.
+3,4,s01-X3a,own,5,F,One shared replay. Compare game endings.
+3,4,s01-X3b,own,0,E,Same replay. Compare game endings.
+3,4,s01-X3c,own,0,D,Same replay. Compare game endings.
+4,6,s01-X4a,people,5,G,One shared replay. Private written cues in return. Revise before scoring.
+4,6,s01-X4b,people,0,H,Same replay. Private written cues in return. Revise before scoring.
+4,6,s01-X4c,people,0,J,Same replay. Private written cues in return. Revise before scoring.
+3,6,s01-E1c3,parts,5,C,One shared replay. Private written cues in return. Revise before scoring.
+4,6,s01-E1c4,parts,0,C,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E1a1,parts,0,B,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E1a2,parts,0,A,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E1a3,parts,0,B,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E1a4,parts,0,A,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E1a5,parts,0,B,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E1a6,parts,0,A,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E1b,parts,0,A,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E2a,people,0,F,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E2b,people,0,E,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E2c,people,0,D,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E3a,people,0,G,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E3b,people,0,H,Same replay. Private written cues in return. Revise before scoring.
+5,6,s01-E3c,people,0,J,Same replay. Private written cues in return. Revise before scoring.
+6,8,s01-P1a1 s01-P1a2 s01-P1b s01-P1c s01-P2a s01-P2b s01-P2c s01-P3a s01-P3b s01-P3c,own,0,,Enclose fresh panels privately with day 7 returns. Next steps already marked.
+3,6,lamp account,return,0,,Written picture feedback in folder. Revise in parts repair before scoring.
+4,6,music account,return,0,,Written picture feedback in folder. Revise in parts repair before scoring.
+5,6,paper answers,return,0,,Written picture feedback in folder. Revise in both repairs before scoring.
+5,6,boat account,return,0,,Written picture feedback in folder. Revise in people repair before scoring.
