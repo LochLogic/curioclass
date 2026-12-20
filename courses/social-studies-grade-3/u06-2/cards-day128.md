@@ -19,7 +19,7 @@ Beside it: the Declaration (1776) gave reasons. The Constitution sets up a gover
 
 ## Three crops with job labels
 
-- Article I, opening words: "All legislative Powers herein granted shall be vested in a Congress of the United States" Job: Congress makes laws.
+- Article I, opening words: "All legislative Powers herein granted shall be vested in a Congress of the United States ..." Job: Congress makes laws.
 - Article II, first sentence: "The executive Power shall be vested in a President of the United States of America." Job: a President carries out laws.
 - Article III, first sentence: "The judicial Power of the United States, shall be vested in one supreme Court, and in such inferior Courts as the Congress may from time to time ordain and establish." Job: courts decide cases.
 

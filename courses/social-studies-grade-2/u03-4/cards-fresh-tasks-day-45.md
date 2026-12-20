@@ -21,7 +21,7 @@ Every card prints "invented for practice" in small letters. Plain black line dra
 **Caption, read aloud:** Stony Lake is a town made up for practice. The town built a stone wall along the water.
 Group 1 only. Circle a reason to settle at Stony Lake.
 
-On the Stony Lake Card, what did the stone wall change? Trace with a finger.
+On the Stony Lake Card, what did the stone wall change? Trace with a finger, then draw it or write a few words on your personal card.
 
 ## Meadow Farm Card and Room 9's record
 
@@ -29,7 +29,7 @@ On the Stony Lake Card, what did the stone wall change? Trace with a finger.
 **Room 9's Action Record, picture:** A cup with counters in it. A message hung on a wall. A box labeled slips with one slip in it that reads I read it.
 On the Meadow Farm Card, point to the arrow that shows something the farm gets from far away.
 
-Invented for practice. Room 9's record shows a vote, a message hung up and one slip that says I read it. What can Room 9 say about its message? Point and show a number with fingers.
+Invented for practice. Room 9's record shows a vote, a message hung up and one slip that says I read it. What can Room 9 say about its message? Draw it or write a few words on your personal card.
 
 ## Cotton Town Card
 

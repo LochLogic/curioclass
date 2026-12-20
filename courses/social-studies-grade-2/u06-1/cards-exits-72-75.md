@@ -47,6 +47,12 @@ how   |   when   |   where   |   did you   |   live   |   travel   |   before   
 
 **1.** Invented for practice. Mr. Quill says: I came to this town by bus. I came for a job. Three notes: He came by bus for a job. He came by bus for a job at a big factory. He came by train for a job. Circle the note that holds only what Mr. Quill said.
 
+He came by bus for a job.
+
+He came by bus for a job at a big factory.
+
+He came by train for a job.
+
 **2.** Invented for practice. Mr. Quill said he came for a job. Ask him one follow-up question about that.
 
 Loose words
