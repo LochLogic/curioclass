@@ -1,0 +1,41 @@
+---
+piece: blank
+course: english-language-development-grades-3-to-5
+unit: 1.1
+stretch: 1
+version: draft 1, not yet taught
+credit: Curio Class originals, CC BY 4.0.
+---
+# Day 21 | Match the missed form
+
+Return the original and one cue privately. Keep the original unchanged. Use the relay contrasts for repair. Group by the specific missed form and entry point, up to four groups. Keep prompts One and Two out of groups. Give only the relevant source and prompt. Remove all banks and cover repair frames.
+
+One is a separate eight-minute independent case after groups, pending a unit timing change. Read the matching source, let each child plan and produce the form alone, then check it against the cue. For speaking, prepare words alone and keep the actual exchange oral. Keep the five-minute Two as the last fresh response for everyone. Never count paired rehearsal as solo time.
+
+Use these prompts with both sources unless different wording is given. The first example is for One and the second for Two. Accept equivalent language meeting the same demands as the assessment. Keep examples private.
+
+## Meaning
+
+- **A, I1.** Friday route / Loans. “What do these details tell readers?” Visits follow a plan readers can use. The limits tell how many books and how long. A label alone needs another try.
+- **B, I2.** Same strips. “Give two different details that support that idea.” First and next villages or stop times and repeating visits. Up to ten books and six weeks. Listen for two different facts.
+- **C, I3.** Friday route / Sending books back. “What does this heading group? Use words from the strip. How does that help readers?” The route groups visits. “South Witham first” helps readers know where to start. The return groups steps. “Turns the address label over” shows how to prepare a bag for collection. If one part was missing require it along with the rest.
+- **D, I4.** Same strips. “How does listing times help readers plan a visit?” “How does turning the label over help send books back?” Times let readers plan when to come. Turning the label shows the return address so the carrier can take the bag back. Require what becomes possible. Order alone misses D.
+
+## Expression
+
+- **T1.** Friday route / Another route. “Tell what the library does regularly. Start with the topic and link two facts.” The library repeats its visits about every four weeks. For example, it visits South Witham and also stops in Corby Glen. The bookmobile serves readers monthly. They can borrow books and also return them. Hear the whole report, including frequency, even for a missing link.
+- **W1, J.** Two ways / Different services. “Introduce the subject to a younger reader.” Books travel by road and mail. Libraries help readers borrow and return books.
+- **W2, K and W3.** Friday route / Another route. “What is this carrier? What kind is it? How does it move books?” A mobile library travels by road to village stops. A bookmobile is a library on wheels carrying books along a route. Check definition and classification separately. A name alone misses K.
+- **W4, C and W5.** Two places / Different services. “Make a heading for each place. Write a specific action under each.” Hindman, carriers fill bags. Mountains, they deliver books. Boat, readers borrow school books. Home, readers turn a return label. Check each placement and description separately.
+- **W6, L.** Two ways / Different services. “How do these jobs differ?” A road library visits villages, but the mail service sends bags. The boat lends books, while the home return gets books back. If comparing stages use Two places for One and Different services for Two. Packing prepares books, but the trip delivers them. Require both jobs and the difference.
+- **W7, E.** Friday route / Loans. “Link the facts for a younger reader.” The library visits South Witham first and then Corby Glen. Readers can borrow up to ten books and keep them for six weeks.
+- **W8, I.** Two ways / Different services. “Close with an idea that fits both facts.” Both methods get books to readers. Borrowing and returning keep library books moving. A single stray fact misses I.
+
+## Direct answer, question and retell
+
+- **F, T2.** Friday route / Sending books back. Ask “What job does the stop list do for visiting readers?” or “How does the label help the mail carrier?” It gives times and places to meet the library. It shows where to take the bag back. Require a direct answer relating the part to the job.
+- **G and H, T3 and T4.** Give each speaker a private listener with the matching folded reply. Do not show either learner a worked exchange. For One, have the learner independently prepare a question after hearing the opening. Ask it aloud and hear a new answer. Retell in the learner's own words. For Two use the other exchange. Record the question and retell separately. Keep the oral evidence even when the learner makes notes.
+- **One, invented practice.** “A driver carries a route card.” Wait for a question such as “What is on it?” Then disclose that it marks the stop where the driver picks up a box. A retell should include that pickup.
+- **Two.** “The state lists several bookmobiles.” Wait for the question. “Which ones?” or “How many?” clears a gap. Reveal three and the names West, Northeast and East. The count is in the article. The names come separately from the [New Mexico State Library list](https://www.statelibrary.dca.nm.gov/bookmobiles/bookmobiles-list-all/). If already known, add the invented stop message from the slip. For H require the newly heard information. “Bookmobiles” alone misses H. Give a new reply even after a missed question.
+
+Use the notes sheet. Write the form, entry point, support, exact evidence and listener. Mark seen or not yet for the same cell only when observed directly. A peer check guides a retry. Leave unobserved evidence blank and prioritize those speakers next time.
