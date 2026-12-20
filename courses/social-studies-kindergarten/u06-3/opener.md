@@ -17,7 +17,7 @@ On 57 check every key match before children map and price alone. On 58 check eac
 
 Hear fifteen children on 58, all during exchanges. Hear the other fifteen on 59. Use the claim card routine, including written feedback read aloud and an immediate revision. Keep every first attempt and exchange question as practice.
 
-On 60 use two minutes for directions, five three-minute blocks and three minutes to close. All respond. Hear the same eighteen in each block. The optional ten minutes extend individual communication. The remaining twelve finish their turns in the first ten minutes on 61 before any teaching. Return the record privately. Check each child's group icon and redirect a mismatch. Teach Work, Choice and Exchange, largest first. Finish with independent fresh cards and an exit for everyone.
+On 60 use two minutes for directions, five readings of 54 seconds each with everyone responding, then visit the same eighteen at their seats, 35 seconds each, and use three minutes to close. The optional ten minutes extend individual communication. The remaining twelve finish their turns in the first ten minutes on 61 before any teaching. Return the record privately. Check each child's group icon and redirect a mismatch. Teach Work, Choice and Exchange, largest first. Finish with independent fresh cards and an exit for everyone.
 
 ## The ideas, at an adult's level
 

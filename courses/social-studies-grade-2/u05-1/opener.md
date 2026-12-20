@@ -21,7 +21,7 @@ Open with a Warm-up that everyone shows. Read the source labels and model one ex
 - **People move for several reasons at once.** Some reasons push people from a place and some pull them to another. These are adult words and are not taught.
 - **Chosen and forced.** One test: could they have stayed? Chosen means they decided. Forced means they could not stay safely or freely. A hard road is still a chosen trip, and choosing a road does not make a flight chosen.
 - **The chain.** Because (the reason), they moved (the move). Afterward (what happened next). Reason first, then the move, then afterward.
-- **Anna.** The page tells of meeting family at the end of a crossing. It does not say that was her only reason. The class never says it was.
+- **Anna.** The page tells of meeting family after a trip on a boat. It does not say that was her only reason. The class never says it was.
 
 ## The errors, in plain words
 
