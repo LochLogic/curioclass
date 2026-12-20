@@ -1229,3 +1229,98 @@ s04-W73a,4,4.3,73,practice,1,2.OA.B.2,mental-add,Facts,key,Find 3 + 9.,12,3+9,12
 s04-W73b,4,4.3,73,practice,2,2.OA.B.2,mental-subtract,Facts,key,Find 20 − 3.,17,20-3,17,,,,,,,m2-fluency-within-20
 s04-P73-plus,4,4.3,73,practice,1,2.NBT.B.5,add-within-100,Sum if needed,key,Add ten to 43.,53,43+10,53,,,,,,,m2-fluency-within-100
 s04-P73-minus,4,4.3,73,practice,2,2.NBT.B.5,subtract-within-100,Sum if needed,key,Take two tens from 65.,45,65-20,45,,,,,,,m2-fluency-within-100
+s05-W74a,5,5.1,74,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W74b,5,5.1,74,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P74-hook,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Hook,teacher,How could these become one piece worth just as much?,Trade the squares for a strip and ten strips for a grid worth 100.,9*10+10,100,spoken,,Listen for both equal exchanges.,Trade the squares for a strip and ten strips for a grid worth 100.|19,,,m2-hundreds-unit
+s05-P74-tray,5,5.1,74,practice,1,1.NBT.B.2a,unitize,Retrieval,key,Circle a new ten among the loose squares.,"Group 10 loose squares, leaving 8 loose.",18-10,8,,,,,,,m1-ten-as-unit
+s05-P74-twod,5,5.1,74,practice,2,1.NBT.B.2,digit-values,Retrieval,key,What values go under the digits?,"60, 3",6*10|3,60|3,,,,,,,m1-two-digit-place-value
+s05-P74-torn,5,5.1,74,practice,3,1.NBT.A.1,count,Retrieval,key,Which labels fit the torn spots?,"80, 81",79+1|79+2,80|81,,,,,,,m1-count-to-120
+s05-P74-sign,5,5.1,74,practice,4,1.NBT.B.3,compare-signs,Retrieval,key,Which sign goes between the two amounts?,76 > 69.,76>69,True,,,,,,,m1-compare-two-digit
+s05-P74-more,5,5.1,74,practice,5,1.NBT.C.5,ten-more,Retrieval,key,Which label shows ten more?,56,46+10,56,,,,,,,m1-ten-more-less
+s05-P74-less,5,5.1,74,practice,6,1.NBT.C.5,ten-less,Retrieval,key,Which label shows ten less?,36,46-10,36,,,,,,,m1-ten-more-less
+s05-P74-span,5,5.1,74,practice,7,2.MD.B.6,points-from-zero,Retrieval,key,Shade the length from zero to the flag.,41 unit spaces.,41-0,41,,,,,,,m2-number-line
+s05-P74-label,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Bundle,key,What label fits the covered grid?,100,10*10,100,,,,,,,m2-hundreds-unit
+s05-P74-match,5,5.1,74,practice,2,2.NBT.A.1a,ten-tens,Bundle,key,Which views show the same amount?,All three show 100.,10*10,100,,,,,,,m2-hundreds-unit
+s05-P74-same,5,5.1,74,practice,1,2.NBT.A.1a,ten-tens,Practice,teacher,What stayed equal?,The amount stayed at 100 because each strip covers ten squares.,10*10,100,spoken,,Listen for a row matched to each strip.,The amount stayed at 100 because each strip covers ten squares.|Only ten ones remain.,,,m2-hundreds-unit
+s05-W75a,5,5.1,75,practice,1,2.OA.B.2,mental-add,Warm-up,key,Find 17 + 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W75b,5,5.1,75,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Find 20 − 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P75-tens,5,5.1,75,practice,1,2.NBT.A.1b,whole-hundreds,Build,key,How many tens are in four grids?,40 tens.,4*10,40,,,,,,,m2-hundreds-unit
+s05-P75-row,5,5.1,75,practice,2,2.NBT.A.2,by-100,Build,key,Which card fits the row now?,"100, 200, 300, 400, 500, 600, 700, 800, 900",1*100|2*100|3*100|4*100|5*100|6*100|7*100|8*100|9*100,100|200|300|400|500|600|700|800|900,,,,,,,m2-count-skip-1000
+s05-P75-retry,5,5.1,75,practice,1,2.NBT.A.1a,ten-tens,Hundreds practice,key,How many ones are in all?,123,12*10+3,123,,,,,,,m2-hundreds-unit
+s05-P75-build,5,5.1,75,practice,2,2.NBT.A.1b,whole-hundreds,Hundreds practice,key,How many grids match each card?,Two grids for 200 and eight for 800.,200/100|800/100,2|8,,,,,,,m2-hundreds-unit
+s05-W76b,5,5.1,76,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-W76a,5,5.1,76,practice,2,2.NBT.B.5,add-within-100,Warm-up,key,What is 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-P76-cols,5,5.1,76,practice,1,2.NBT.A.1,digit-values,Exchange,key,What is each digit worth in our trade?,"200, 30, 5",2*100|3*10|5,200|30|5,,,,,,,m2-three-digit-place-value
+s05-P76-b,5,5.1,76,practice,1,2.NBT.A.1,digit-values,Return,key,What value does the 7 show?,70,7*10,70,,,,,,,m2-three-digit-place-value
+s05-P76-c,5,5.1,76,practice,2,2.NBT.A.3,numeral,Return,key,What numeral fits this mat?,207,2*100+7,207,,,,,,,m2-three-digit-place-value
+s05-P76-tray,5,5.1,76,practice,1,1.NBT.B.2a,unitize,Practice with prerequisite rechecks,key,Mark one open group of ten.,"Group 10 loose squares, leaving 4 loose.",14-10,4,,,,,,,m1-ten-as-unit
+s05-P76-twod,5,5.1,76,practice,2,1.NBT.B.2,digit-values,Practice with prerequisite rechecks,key,What is each digit worth?,"50, 7",5*10|7,50|7,,,,,,,m1-two-digit-place-value
+s05-P76-torn,5,5.1,76,practice,3,1.NBT.A.1,count,Practice with prerequisite rechecks,key,What counts fit the open spots?,"113, 115",112+1|114+1,113|115,,,,,,,m1-count-to-120
+s05-P76-sign,5,5.1,76,practice,4,1.NBT.B.3,compare-signs,Practice with prerequisite rechecks,key,What sign makes the comparison true?,81 > 77.,81>77,True,,,,,,,m1-compare-two-digit
+s05-P76-more,5,5.1,76,practice,5,1.NBT.C.5,ten-more,Practice with prerequisite rechecks,key,What is ten more than this amount?,62,52+10,62,,,,,,,m1-ten-more-less
+s05-P76-less,5,5.1,76,practice,6,1.NBT.C.5,ten-less,Practice with prerequisite rechecks,key,What is ten less than this amount?,42,52-10,42,,,,,,,m1-ten-more-less
+s05-P76-span,5,5.1,76,practice,7,2.MD.B.6,points-from-zero,Practice with prerequisite rechecks,key,Show the length from zero to the marked tick.,34 spaces.,34-0,34,,,,,,,m2-number-line
+s05-P76-second,5,5.1,76,practice,1,2.NBT.A.1,digit-values,Practice with ordered mats,key,What amounts go under the digits of 371?,"300, 70, 1",3*100|7*10|1,300|70|1,,,,,,,m2-three-digit-place-value
+s05-P76-why,5,5.1,76,practice,2,2.NBT.A.1,digit-values,Practice with ordered mats,teacher,How did the trade change the groups?,"Ten strips became a second hundred, leaving three tens and five ones. The total stayed 235.",100+13*10+5,235,spoken,,Listen for the unchanged total and the new hundred.,"Ten strips became another hundred, leaving three tens and five ones.|We lost ten ones.",,,m2-three-digit-place-value
+s05-W77b,5,5.1,77,practice,1,2.OA.B.2,mental-subtract,Warm-up,key,What is 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-W77a,5,5.1,77,practice,2,2.OA.B.2,mental-add,Warm-up,key,What is 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-P77-empty,5,5.1,77,practice,1,2.NBT.A.1,digit-values,Model,key,Which place is empty?,0 tens on the first mat and 0 ones on the second.,0|0,0|0,,,,,,,m2-three-digit-place-value
+s05-P77-retry,5,5.1,77,practice,1,2.NBT.A.1,digit-values,Return,key,What is the middle digit worth in 359?,50,5*10,50,,,,,,,m2-three-digit-place-value
+s05-P77-one,5,5.1,77,practice,1,2.NBT.A.3,numeral,Practice,key,What numeral fits the first clue?,"506, empty tens.",500+6,506,,,,,,,m2-three-digit-place-value
+s05-P77-two,5,5.1,77,practice,2,2.NBT.A.3,numeral,Practice,key,What numeral fits the second clue?,"560, empty ones.",500+60,560,,,,,,,m2-three-digit-place-value
+s05-P77-six,5,5.1,77,practice,3,2.NBT.A.1,digit-values,Practice,teacher,What does the six count on each mat?,The 6 means six ones on the first mat and six tens worth 60 on the second.,6|6*10,6|60,spoken,,Listen for both units tied to the drawings.,Six ones on the first and six tens on the second.|Six ones on both.,,,m2-three-digit-place-value
+s05-W78a,5,5.1,78,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Add 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W78b,5,5.1,78,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Find the difference for 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P78-lift,5,5.1,78,practice,1,2.NBT.A.3,expanded-form,Model,key,What values do the layers show?,300 + 70 + 1.,3*100|7*10|1,300|70|1,,,,,,,m2-three-digit-place-value
+s05-P78-z,5,5.1,78,practice,1,2.NBT.A.3,numeral,Return,key,What numeral names the six-grid picture?,609,6*100+9,609,,,,,,,m2-three-digit-place-value
+s05-P78-b,5,5.1,78,practice,2,2.NBT.A.1,digit-values,Return,key,What is the 7 worth in 472?,70,7*10,70,,,,,,,m2-three-digit-place-value
+s05-P78-back,5,5.1,78,practice,1,2.NBT.A.3,numeral,Practice,key,Which numeral do the first layers make?,371,300+70+1,371,,,,,,,m2-three-digit-place-value
+s05-P78-new,5,5.1,78,practice,2,2.NBT.A.3,expanded-form,Practice,key,What sum shows the places in 235?,200 + 30 + 5.,2*100|3*10|5,200|30|5,,,,,,,m2-three-digit-place-value
+s05-P78-again,5,5.1,78,practice,3,2.NBT.A.3,numeral,Practice,key,Which numeral do the second layers make?,235,200+30+5,235,,,,,,,m2-three-digit-place-value
+s05-W79a,5,5.2,79,practice,1,2.OA.B.2,mental-add,Warm-up,key,Add 17 + 3.,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W79b,5,5.2,79,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,Find the difference for 20 − 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P79-end,5,5.2,79,practice,1,2.NBT.A.3,number-name,Endpoint,key,What do we call ten hundreds?,"One thousand, 1000.",10*100,1000,,,,,,,m2-three-digit-place-value
+s05-P79-layers,5,5.2,79,practice,1,2.NBT.A.3,expanded-form,Model,key,What value comes from each layer?,600 + 20 + 1.,6*100|2*10|1,600|20|1,,,,,,,m2-three-digit-place-value
+s05-P79-d,5,5.2,79,practice,1,2.NBT.A.3,expanded-form,Return,key,What sum fits this number?,700 + 40 + 3.,7*100|4*10|3,700|40|3,,,,,,,m2-three-digit-place-value
+s05-P79-back,5,5.2,79,practice,2,2.NBT.A.3,numeral,Return,key,Which numeral fits 800 + 10 + 2?,812,800+10+2,812,,,,,,,m2-three-digit-place-value
+s05-P79-name,5,5.2,79,practice,1,2.NBT.A.3,number-name,Practice,key,How do you write this number in words?,621 is six hundred twenty-one. 705 is seven hundred five.,600+20+1|700+5,621|705,,,,,,,m2-three-digit-place-value
+s05-P79-sum,5,5.2,79,practice,2,2.NBT.A.3,expanded-form,Practice,key,What place-value sum names this drawing?,621 = 600 + 20 + 1 and 705 = 700 + 5. Include zero tens if desired.,600+20+1|700+5,621|705,,,,,,,m2-three-digit-place-value
+s05-P79-clue,5,5.2,79,practice,3,2.NBT.A.1,digit-values,Practice,key,Which digit fits the covered tens place?,2,2,2,,,,,,,m2-three-digit-place-value
+s05-W80b,5,5.2,80,practice,1,2.NBT.B.5,subtract-within-100,Warm-up,key,What result do you get for 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-W80a,5,5.2,80,practice,2,2.NBT.B.5,add-within-100,Warm-up,key,What sum do you get for 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-P80-hidden,5,5.2,80,practice,1,2.NBT.A.1,digit-values,Practice with place clues,key,Which digit fits the flap?,8,80/10,8,,,,,,,m2-three-digit-place-value
+s05-P80-column,5,5.2,80,practice,2,2.NBT.A.1,digit-values,Practice with place clues,key,Where does the clue belong?,"Tens, the middle column, for a value of 80.",8*10,80,,,,,,,m2-three-digit-place-value
+s05-P80-value,5,5.2,80,practice,3,2.NBT.A.1,digit-values,Practice with place clues,key,What is the covered digit worth?,80,8*10,80,,,,,,,m2-three-digit-place-value
+s05-P80-zero,5,5.2,80,practice,1,2.NBT.A.3,numeral,Practice and Return,key,Which label shows these five grids and three ones?,503,500+3,503,,,,,,,m2-three-digit-place-value
+s05-P80-sum,5,5.2,80,practice,2,2.NBT.A.3,expanded-form,Practice and Return,key,What is the expanded form of 753?,700 + 50 + 3.,7*100|5*10|3,700|50|3,,,,,,,m2-three-digit-place-value
+s05-P80-add,5,5.2,80,practice,1,2.NBT.B.5,add-within-100,Practice with calculations,key,Find 38 + 17.,55,38+17,55,,,,,,,m2-fluency-within-100
+s05-P80-sub,5,5.2,80,practice,2,2.NBT.B.5,subtract-within-100,Practice with calculations,key,Find 85 − 38.,47,85-38,47,,,,,,,m2-fluency-within-100
+s05-W81b,5,5.2,81,practice,1,2.OA.B.2,mental-subtract,Practice with facts,key,What result do you get for 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-W81a,5,5.2,81,practice,2,2.OA.B.2,mental-add,Practice with facts,key,What sum do you get for 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-P81-step,5,5.2,81,practice,1,2.MD.B.6,points-from-zero,Model,key,What does one space count?,10 units.,(300-200)/10,10,,,,,,,m2-number-line
+s05-P81-points,5,5.2,81,practice,2,2.NBT.A.4,compare-by-place,Model,key,Where do the next three tens land?,"250, 260, 270",240+10|240+20|240+30,250|260|270,,,,,,,m2-compare-three-digit
+s05-P81-span,5,5.2,81,practice,3,2.MD.B.6,points-from-zero,Model,key,How many spaces separate 240 and 270?,3,(270-240)/10,3,,,,,,,m2-number-line
+s05-P81-c,5,5.2,81,practice,1,2.NBT.A.3,numeral,Return,key,What numeral fits the nine-grid drawing?,903,900+3,903,,,,,,,m2-three-digit-place-value
+s05-P81-b,5,5.2,81,practice,2,2.NBT.A.1,digit-values,Return,key,What is the 8 worth in 483?,80,8*10,80,,,,,,,m2-three-digit-place-value
+s05-P81-k,5,5.2,81,practice,1,2.NBT.B.5,add-within-100,Practice with F,key,How much is 27 plus 46?,73,27+46,73,,,,,,,m2-fluency-within-100
+s05-P81-l,5,5.2,81,practice,2,2.NBT.B.5,subtract-within-100,Practice with F,key,How much is 64 minus 27?,37,64-27,37,,,,,,,m2-fluency-within-100
+s05-P81-plus,5,5.2,81,practice,1,2.MD.B.6,sum-jumps,Practice with lines,key,Where does the second jump finish?,59,33+26,59,,,,,,,m2-number-line
+s05-P81-minus,5,5.2,81,practice,2,2.MD.B.6,difference-jumps,Practice with lines,key,Which way should the removal go from 74?,"Left 43, reaching 31.",74-43,31,,,,,,,m2-number-line
+s05-P81-gap,5,5.2,81,practice,3,2.MD.B.6,difference-jumps,Practice with lines,key,How long is the gap from 43 to 74?,31 units.,74-43,31,,,,,,,m2-number-line
+s05-W82a,5,5.2,82,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,How much is 33 + 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s05-W82b,5,5.2,82,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,How much is 74 − 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s05-P82-why,5,5.2,82,practice,1,2.NBT.A.2,count,Model,teacher,Why did the hundreds change?,"Ten tens made another hundred, giving 500.",499+1,500,spoken,,Listen for the exchange at the boundary.,"Ten tens made another hundred, giving 500.|The new label is 4100.",,,m2-count-skip-1000
+s05-P82-ten,5,5.2,82,practice,2,2.NBT.A.2,by-10,Model,key,How large is the jump from 341 to 351?,10,351-341,10,,,,,,,m2-count-skip-1000
+s05-P82-spaces,5,5.2,82,practice,1,2.MD.B.6,points-from-zero,Return,key,How many spaces lie between the labels?,3 spaces of ten units each.,(140-110)/10,3,,,,,,,m2-number-line
+s05-P82-remove,5,5.2,82,practice,2,2.MD.B.6,difference-jumps,Return,key,How can a jump show 68 minus 22?,Left 22 to 46.,68-22,46,,,,,,,m2-number-line
+s05-P82-five,5,5.2,82,practice,1,2.NBT.A.2,by-5,Practice with visible jumps,key,What step carries the count past 300?,5,301-296,5,,,,,,,m2-count-skip-1000
+s05-P82-tens,5,5.2,82,practice,2,2.NBT.A.2,by-10,Practice with visible jumps,key,How big is each jump through 505?,10,505-495,10,,,,,,,m2-count-skip-1000
+s05-P82-hundreds,5,5.2,82,practice,3,2.NBT.A.2,by-100,Practice with visible jumps,key,What size step joins 357 and 457?,100,457-357,100,,,,,,,m2-count-skip-1000
+s05-W83a,5,5.2,83,practice,1,2.OA.B.2,mental-add,Warm-up,key,How much is 17 + 3?,20,17+3,20,,,,,,,m2-fluency-within-20
+s05-W83b,5,5.2,83,practice,2,2.OA.B.2,mental-subtract,Warm-up,key,How much is 20 − 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s05-P83-short,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Model,key,Which length is shorter?,Zero to 681.,681-0,681,,,,,,,m2-compare-three-digit
+s05-P83-right,5,5.2,83,practice,2,2.NBT.A.4,compare-by-place,Model,key,Which point is farther right?,724,724-0,724,,,,,,,m2-compare-three-digit
+s05-P83-j,5,5.2,83,practice,1,2.NBT.A.2,by-10,Return,key,Where do two tens jumps land?,"273, 283",263+10|263+20,273|283,,,,,,,m2-count-skip-1000
+s05-P83-i,5,5.2,83,practice,2,2.NBT.A.2,count,Return,key,What comes after 599?,600,599+1,600,,,,,,,m2-count-skip-1000
+s05-P83-why,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Practice,teacher,How do the brackets prove the comparison?,Both start at zero and 724 reaches farther right.,724>681,True,spoken,,Listen for a shared start and different endpoints.,Both start at zero and 724 reaches farther right.|681 is greater because eight tens beat two.,,,m2-compare-three-digit
+s05-P83-near,5,5.2,83,practice,1,2.NBT.A.4,compare-by-place,Partners,teacher,Which point is closer to zero?,681 because the shorter length ends there.,681<724,True,spoken,,Listen for a shorter distance from the same zero.,681 because the shorter length ends there.|724 because it has fewer tens.,,,m2-compare-three-digit
