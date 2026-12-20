@@ -10,7 +10,7 @@ credit: ours
 
 Every card prints "invented for practice". One fresh card for the letter most missed on day 78. None is an exit case.
 
-- **F:** "A family moves to the harbor town. They learn the town's words. The town paints a new sign in two languages." Two change arrows: one for the family, one for the place.
+- **F:** "A family moves to the harbor town. They learn to mend nets the town's way. The town paints a new sign in two languages." Two change arrows: one for the family, one for the place.
 - **G:** "On Cobb Street, one neighbor bakes bread and one makes soup for the street party." Say one difference between the two neighbors.
 - **H:** The harbor adds a sign. Point to the exact words that show the change.
 - **K:** "A hat worn in sun and a scarf worn in snow." Say what is different and why neither is the best.
@@ -19,4 +19,4 @@ Every card prints "invented for practice". One fresh card for the letter most mi
 
 ## Key (teacher sheet only)
 
-F: the family learned words; the town got a new sign. G: any real difference. H: the town paints a sign in two languages. K: any difference, no winner. L: a present-tense sentence from the nation's own page. M: a token on each group's line.
+F: the family learned to mend nets the town's way; the town got a new sign. G: any real difference. H: the town paints a sign in two languages. K: any difference, no winner. L: a present-tense sentence from the nation's own page. M: a token on each group's line.

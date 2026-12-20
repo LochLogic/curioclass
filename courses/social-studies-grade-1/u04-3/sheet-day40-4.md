@@ -7,7 +7,7 @@ credit: ours
 ---
 # Day 40, sheet 4
 
-Invented for practice
+Name __________________    Invented for practice
 
 ## Town
 
