@@ -1019,13 +1019,13 @@ math-grade-3,u07-3,125,routine,Five-minute facts and written computation rotatio
 math-grade-3,u07-3,125,routine,Partner turns,review of math-grade-2 u01-1 [Partner turns]. Keep simultaneous turns and a paper retry for each child.; review of math-grade-2 u01-1,written,
 math-grade-3,u07-3,125,routine,Return and repair,review of math-grade-2 u01-1 [Return and repair]. Keep simultaneous turns and a paper retry for each child.; review of math-grade-2 u01-1,written,
 math-grade-3,u07-3,125,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Scan everyone before releasing the class.; review of math-grade-3 u01-1,written,
-math-grade-3,u07-4,,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 [Five-minute facts and written computation rotation]. planned only. Model a product and inverse, then check written place changes privately.",planned,
-math-grade-3,u07-4,,routine,Partner turns,review of math-grade-2 u01-1 [Partner turns]. Keep simultaneous turns and a paper retry for each child.,planned,
-math-grade-3,u07-4,,routine,Return and repair,review of math-grade-2 u01-1 [Return and repair]. Keep simultaneous turns and a paper retry for each child.,planned,
-math-grade-3,u07-4,,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Scan everyone before releasing the class.,planned,
+math-grade-3,u07-4,128,routine,Five-minute facts and written computation rotation,"review of math-grade-3 u05-1 [Five-minute facts and written computation rotation]. planned only. Model a product and inverse, then check written place changes privately.; review of math-grade-3 u05-1",written,
+math-grade-3,u07-4,128,routine,Partner turns,review of math-grade-2 u01-1 [Partner turns]. Keep simultaneous turns and a paper retry for each child.; review of math-grade-2 u01-1,written,
+math-grade-3,u07-4,129,routine,Return and repair,review of math-grade-2 u01-1 [Return and repair]. Keep simultaneous turns and a paper retry for each child.; review of math-grade-2 u01-1,written,
+math-grade-3,u07-4,128,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Scan everyone before releasing the class.; review of math-grade-3 u01-1,written,
 math-grade-3,u07-1,117,routine,Separate dated copies for retained work,"review of math-grade-2 u02-4 [Separate dated copies for retained work]. Preserve the original, written cue and dated response.; review of math-grade-2 u02-4",written,
 math-grade-3,u07-2,122,routine,Separate dated copies for retained work,"review of math-grade-2 u02-4 [Separate dated copies for retained work]. Preserve the original, written cue and dated response.; review of math-grade-2 u02-4",written,
-math-grade-3,u07-4,,routine,Separate dated copies for retained work,"review of math-grade-2 u02-4 [Separate dated copies for retained work]. Preserve the original, written cue and dated response.",planned,
+math-grade-3,u07-4,128,routine,Separate dated copies for retained work,"review of math-grade-2 u02-4 [Separate dated copies for retained work]. Preserve the original, written cue and dated response.; review of math-grade-2 u02-4",written,
 math-grade-3,u07-1,117,term,ruler,review of math-grade-2 u03-1 [ruler]. Retrieve equal spaces beginning at zero before subdividing an inch.; review of math-grade-2 u03-1,written,no
 math-grade-3,u07-1,117,term,measure,review of math-grade-2 u03-1 [measure]. Retrieve equal spaces beginning at zero before subdividing an inch.; review of math-grade-2 u03-1,written,no
 math-grade-3,u07-1,117,term,zero,review of math-grade-2 u03-1 [zero]. Retrieve equal spaces beginning at zero before subdividing an inch.; review of math-grade-2 u03-1,written,no
@@ -1141,52 +1141,52 @@ math-grade-3,u07-3,125,case,s07-X125 covered numeral,Reserve a masked five with 
 math-grade-3,u07-3,126,case,s07-X126 gate log,"Reserve mixed forms from 7:38 to 8:11, 33 minutes.",written,
 math-grade-3,u07-3,127,case,s07-X127 gallery handoff,Reserve the next start at 1:13 p.m. from 12:49 plus 24 minutes.,written,
 math-grade-3,u07-3,126,case,Clock and span contrasts,"Approaching seven, tick 36, ten minutes to four, reverse an unknown start and label the span.",written,
-math-grade-3,u07-4,,term,equation,review of math-grade-2 u01-1 [equation]. Label the missing part before deciding what to calculate.,planned,no
-math-grade-3,u07-4,,term,unknown,review of math-grade-2 u01-1 [unknown]. Label the missing part before deciding what to calculate.,planned,no
-math-grade-3,u07-4,,term,tape diagram,review of math-grade-2 u01-3 [tape diagram]. Point to whole and parts on 128.,planned,no
-math-grade-3,u07-4,,model,Labeled tape diagram,review of math-grade-2 u01-3 [Labeled tape diagram]. Restore on 128 and remove supplied tapes on 131.,planned,
-math-grade-3,u07-4,,term,factor,review of math-grade-3 u01-3 [factor]. planned only. Name the count and amount per group using measured examples.,planned,no
-math-grade-3,u07-4,,term,product,review of math-grade-3 u01-3 [product]. planned only. Name the count and amount per group using measured examples.,planned,no
-math-grade-3,u07-4,,term,equal groups,review of math-grade-3 u01-3 [equal groups]. planned only. Name the count and amount per group using measured examples.,planned,no
-math-grade-3,u07-4,,term,share equally,review of math-grade-3 u04-1 [share equally]. planned only. Rebuild the two division meanings with segments and unit labels.,planned,no
-math-grade-3,u07-4,,term,how many groups,review of math-grade-3 u04-1 [how many groups]. planned only. Rebuild the two division meanings with segments and unit labels.,planned,no
-math-grade-3,u07-4,,term,quotient,review of math-grade-3 u04-1 [quotient]. planned only. Rebuild the two division meanings with segments and unit labels.,planned,no
-math-grade-3,u07-4,,term,divide,review of math-grade-3 u04-1 [divide]. planned only. Rebuild the two division meanings with segments and unit labels.,planned,no
-math-grade-3,u07-4,,term,compose,review of math-grade-3 u03-1 [compose]. planned only. Rebuild the new ten in a sum.,planned,no
-math-grade-3,u07-4,,term,difference,review of math-grade-3 u03-2 [difference]. planned only. Mark the gap on matching-start tapes.,planned,no
-math-grade-3,u07-4,,term,reasonable,review of math-grade-3 u05-2 [reasonable]. planned only. Return a calculation to the event or measured quantity.,planned,no
-math-grade-3,u07-4,,routine,"Match a story, tape, equation and line","review of math-grade-3 u01-3 [Match a story, tape, equation and line]. planned only. Rebuild the links from physical group cards before independent translation.",planned,
-math-grade-3,u07-4,,routine,Ask a partner for the missing quantity,"review of math-grade-3 u03-4 [Ask a partner for the missing quantity]. planned only. Supply the relationship, then request and check the missing measurement.",planned,
-math-grade-3,u07-4,,routine,Compare solution posters,review of math-grade-3 u04-1 [Compare solution posters]. planned only. Present two completed approaches to a share and explain why they agree.,planned,
-math-grade-3,u07-4,,routine,Secure originals before marking short answers,"review of math-grade-3 u05-3 [Secure originals before marking short answers]. planned only. Model private return, protect initial responses and record only changed evidence.",planned,
-math-grade-3,u07-4,,routine,Component return and transfer,"review of math-grade-3 u05-3 [Component return and transfer]. planned only. Model private return, protect initial responses and record only changed evidence.",planned,
-math-grade-3,u07-4,,case,Day 82 scale readings and wax molds,review of math-grade-3 u05-2 [Day 82 scale readings and wax molds]. planned only. Introduce the mold context again with a new mass and count.,planned,
-math-grade-3,u07-4,,case,Rin sorts classroom fittings,review of math-grade-3 u01-1 [Rin sorts classroom fittings]. planned only. Reintroduce Rin at the mold table.,planned,
-math-grade-3,u07-4,,routine,Match the Measurement,"Day 128. Match each quantity to a segment and equation label, then return to the story.",planned,
-math-grade-3,u07-4,,routine,Check a claim against its quantity,"Day 130. Audit the unit, direction and measurement in one completed solution.",planned,
-math-grade-3,u07-4,,routine,Measurement component return,"Score retained records on 132, then route by letter to earlier models and fresh slips.",planned,
-math-grade-3,u07-4,,model,Time tape for a missing endpoint,Use a forward span and a backward check to distinguish the unknown start from a finish.,planned,
-math-grade-3,u07-4,,case,"Day 128 molds, tank parts and mass gap","Four elevens, 67 split into 25 and 42, and 58 compared with 32.",planned,
-math-grade-3,u07-4,,case,Day 129 models and spare stand,"64 less 29, stand 16 unused. Show five equal parts and a proposed 70 g. Hide the measured 14 g per part until requested.",planned,
-math-grade-3,u07-4,,case,Day 129 wheels and block audit,"76 less 38, spare 22. Check 27 plus 26 and four sixteens.",planned,
-math-grade-3,u07-4,,case,Day 130 display claim and pours,"4:39 to 5:02, then four pours of 16 liters.",planned,
-math-grade-3,u07-4,,case,Day 130 proposed shares and gaps,"Check 55, 62, 37 liters and a meeting of 37 minutes.",planned,
-math-grade-3,u07-4,,case,Day 131 two posters and level gap,68 shared among four trays. Compare 33 and 74 liters.,planned,
-math-grade-3,u07-4,,case,"Day 131 session, pieces and tanks","36 minutes, five pieces of 15 grams and seven shares of 12 liters.",planned,
-math-grade-3,u07-4,,case,s07-X128 missing tank start,Reserve 34 liters added to reach 83. Show a tape and equation.,planned,
-math-grade-3,u07-4,,case,s07-X129 cart readings and load limit,"Reserve red cart empty 37 kg, loaded 84 kg, maximum load 93 kg and gray cart empty 41 kg. Link selected readings to 84 − 37 = 47 kg.",planned,
-math-grade-3,u07-4,,case,s07-X130 pump reports,Reserve 6:48 to 7:19 and check the 31-minute report.,planned,
-math-grade-3,u07-4,,case,s07-X131 dye vats,Reserve 91 liters and 7 liters per vat. Defend group count.,planned,
-math-grade-3,u07-4,,case,"Item 3 eraser, bucket and scales",Benchmark choices and scale targets of 125 grams and 6 liters.,planned,
-math-grade-3,u07-4,,case,Item 4 mass packet set,"Day 132. Four cases, 45, 54, 56 and 12 grams and one explanation.",planned,
-math-grade-3,u07-4,,case,Item 5 liquid set,"Day 132. Four separate cases, 31, 26, 42 and 7 liters.",planned,
-math-grade-3,u07-4,,case,Item 6 Minute Problems,"Reserve 10:58, 3:17 and an interval of 22 minutes.",planned,
-math-grade-3,u07-4,,case,Item 7 play and tour,Reserve 2:15 p.m. finish and 10:46 a.m. start.,planned,
-math-grade-3,u07-4,,case,Operation and unit contrasts,"Gap 21 grams, written sum 85, 52 liters and count of groups in field 4.",planned,
-math-grade-3,u07-4,,case,Day 133 latch and pins,"Fresh A to D steps, spacing and repeats.",planned,
-math-grade-3,u07-4,,case,Day 133 bead and chimes,"Fresh E to I dial, clock pair and chime interval.",planned,
-math-grade-3,u07-4,,case,"Day 133 spools, clay and ruler tags","Fresh J to N grouping, composition, units and fraction names.",planned,
-math-grade-3,u07-4,,case,Day 133 explanation slips,Missing MP2 part meaning and MP5 quarter-mark reason.,planned,
+math-grade-3,u07-4,128,term,equation,review of math-grade-2 u01-1 [equation]. Label the missing part before deciding what to calculate.; review of math-grade-2 u01-1,written,no
+math-grade-3,u07-4,128,term,unknown,review of math-grade-2 u01-1 [unknown]. Label the missing part before deciding what to calculate.; review of math-grade-2 u01-1,written,no
+math-grade-3,u07-4,128,term,tape diagram,review of math-grade-2 u01-3 [tape diagram]. Point to whole and parts on 128.; review of math-grade-2 u01-3,written,no
+math-grade-3,u07-4,128,model,Labeled tape diagram,review of math-grade-2 u01-3 [Labeled tape diagram]. Restore on 128 and remove supplied tapes on 131.; review of math-grade-2 u01-3,written,
+math-grade-3,u07-4,128,term,factor,review of math-grade-3 u01-3 [factor]. planned only. Name the count and amount per group using measured examples.; review of math-grade-3 u01-3,written,no
+math-grade-3,u07-4,128,term,product,review of math-grade-3 u01-3 [product]. planned only. Name the count and amount per group using measured examples.; review of math-grade-3 u01-3,written,no
+math-grade-3,u07-4,128,term,equal groups,review of math-grade-3 u01-3 [equal groups]. planned only. Name the count and amount per group using measured examples.; review of math-grade-3 u01-3,written,no
+math-grade-3,u07-4,129,term,share equally,review of math-grade-3 u04-1 [share equally]. planned only. Rebuild the two division meanings with segments and unit labels.; review of math-grade-3 u04-1,written,no
+math-grade-3,u07-4,128,term,how many groups,review of math-grade-3 u04-1 [how many groups]. planned only. Rebuild the two division meanings with segments and unit labels.; review of math-grade-3 u04-1,written,no
+math-grade-3,u07-4,128,term,quotient,review of math-grade-3 u04-1 [quotient]. planned only. Rebuild the two division meanings with segments and unit labels.; review of math-grade-3 u04-1,written,no
+math-grade-3,u07-4,128,term,divide,review of math-grade-3 u04-1 [divide]. planned only. Rebuild the two division meanings with segments and unit labels.; review of math-grade-3 u04-1,written,no
+math-grade-3,u07-4,129,term,compose,review of math-grade-3 u03-1 [compose]. planned only. Rebuild the new ten in a sum.; review of math-grade-3 u03-1,written,no
+math-grade-3,u07-4,129,term,difference,review of math-grade-3 u03-2 [difference]. planned only. Mark the gap on matching-start tapes.; review of math-grade-3 u03-2,written,no
+math-grade-3,u07-4,130,term,reasonable,review of math-grade-3 u05-2 [reasonable]. planned only. Return a calculation to the event or measured quantity.; review of math-grade-3 u05-2,written,no
+math-grade-3,u07-4,128,routine,"Match a story, tape, equation and line","review of math-grade-3 u01-3 [Match a story, tape, equation and line]. planned only. Rebuild the links from physical group cards before independent translation.; review of math-grade-3 u01-3",written,
+math-grade-3,u07-4,129,routine,Ask a partner for the missing quantity,"review of math-grade-3 u03-4 [Ask a partner for the missing quantity]. planned only. Supply the relationship, then request and check the missing measurement.; review of math-grade-3 u03-4",written,
+math-grade-3,u07-4,131,routine,Compare solution posters,review of math-grade-3 u04-1 [Compare solution posters]. planned only. Present two completed approaches to a share and explain why they agree.; review of math-grade-3 u04-1,written,
+math-grade-3,u07-4,132,routine,Secure originals before marking short answers,"review of math-grade-3 u05-3 [Secure originals before marking short answers]. planned only. Model private return, protect initial responses and record only changed evidence.; review of math-grade-3 u05-3",written,
+math-grade-3,u07-4,133,routine,Component return and transfer,"review of math-grade-3 u05-3 [Component return and transfer]. planned only. Model private return, protect initial responses and record only changed evidence.; review of math-grade-3 u05-3",written,
+math-grade-3,u07-4,128,case,Day 82 scale readings and wax molds,review of math-grade-3 u05-2 [Day 82 scale readings and wax molds]. planned only. Introduce the mold context again with a new mass and count.; review of math-grade-3 u05-2,written,
+math-grade-3,u07-4,128,case,Rin sorts classroom fittings,review of math-grade-3 u01-1 [Rin sorts classroom fittings]. planned only. Reintroduce Rin at the mold table.; review of math-grade-3 u01-1,written,
+math-grade-3,u07-4,128,routine,Match the Measurement,"Day 128. Match each quantity to a segment and equation label, then return to the story.",written,
+math-grade-3,u07-4,130,routine,Check a claim against its quantity,"Day 130. Audit the unit, direction and measurement in one completed solution.",written,
+math-grade-3,u07-4,133,routine,Measurement component return,"Score retained records on 132, then route by letter to earlier models and fresh slips.",written,
+math-grade-3,u07-4,128,model,Time tape for a missing endpoint,Use a forward span and a backward check to distinguish the unknown start from a finish.,written,
+math-grade-3,u07-4,128,case,"Day 128 molds, tank parts and mass gap","Four elevens, 67 split into 25 and 42, and 58 compared with 32.",written,
+math-grade-3,u07-4,129,case,Day 129 models and spare stand,"64 less 29, stand 16 unused. Show five equal parts and a proposed 70 g. Hide the measured 14 g per part until requested.",written,
+math-grade-3,u07-4,129,case,Day 129 wheels and block audit,"76 less 38, spare 22. Check 27 plus 26 and four sixteens.",written,
+math-grade-3,u07-4,130,case,Day 130 display claim and pours,"4:39 to 5:02, then four pours of 16 liters.",written,
+math-grade-3,u07-4,130,case,Day 130 proposed shares and gaps,"Check 55, 62, 37 liters and a meeting of 37 minutes.",written,
+math-grade-3,u07-4,131,case,Day 131 two posters and level gap,68 shared among four trays. Compare 33 and 74 liters.,written,
+math-grade-3,u07-4,131,case,"Day 131 session, pieces and tanks","36 minutes, five pieces of 15 grams and seven shares of 12 liters.",written,
+math-grade-3,u07-4,128,case,s07-X128 missing tank start,Reserve 34 liters added to reach 83. Show a tape and equation.,written,
+math-grade-3,u07-4,129,case,s07-X129 cart readings and load limit,"Reserve red cart empty 37 kg, loaded 84 kg, maximum load 93 kg and gray cart empty 41 kg. Link selected readings to 84 − 37 = 47 kg.",written,
+math-grade-3,u07-4,130,case,s07-X130 pump reports,Reserve 6:48 to 7:19 and check the 31-minute report.,written,
+math-grade-3,u07-4,131,case,s07-X131 dye vats,Reserve 91 liters and 7 liters per vat. Defend group count.,written,
+math-grade-3,u07-4,132,case,"Item 3 eraser, bucket and scales",Benchmark choices and scale targets of 125 grams and 6 liters.,written,
+math-grade-3,u07-4,132,case,Item 4 mass packet set,"Day 132. Four cases, 45, 54, 56 and 12 grams and one explanation.",written,
+math-grade-3,u07-4,132,case,Item 5 liquid set,"Day 132. Four separate cases, 31, 26, 42 and 7 liters.",written,
+math-grade-3,u07-4,132,case,Item 6 Minute Problems,"Reserve 10:58, 3:17 and an interval of 22 minutes.",written,
+math-grade-3,u07-4,132,case,Item 7 play and tour,Reserve 2:15 p.m. finish and 10:46 a.m. start.,written,
+math-grade-3,u07-4,129,case,Operation and unit contrasts,"Gap 21 grams, written sum 85, 52 liters and count of groups in field 4.",written,
+math-grade-3,u07-4,133,case,Day 133 latch and pins,"Fresh A to D steps, spacing and repeats.",written,
+math-grade-3,u07-4,133,case,Day 133 bead and chimes,"Fresh E to I dial, clock pair and chime interval.",written,
+math-grade-3,u07-4,133,case,"Day 133 spools, clay and ruler tags","Fresh J to N grouping, composition, units and fraction names.",written,
+math-grade-3,u07-4,133,case,Day 133 explanation slips,Missing MP2 part meaning and MP5 quarter-mark reason.,written,
 math-grade-3,u07-2,123,routine,Adult-directed real transfer with tray,review of math-kindergarten u03-3 [Adult-directed real transfer with tray]. Recall safe comparison of actual amounts before using numerical units.; review of math-kindergarten u03-3,written,
 math-grade-3,u07-2,122,routine,Guided heft and hand swap,review of math-kindergarten u03-3 [Guided heft and hand swap]. Recall safe comparison of actual amounts before using numerical units.; review of math-kindergarten u03-3,written,
 math-grade-3,u08-1,,routine,Partner turns,review of math-grade-2 u01-1 [Partner turns]. Fifteen pairs. Trade the test piece and switch roles.,planned,
@@ -1546,3 +1546,9 @@ math-grade-3,u07-2,124,routine,Dated mass corrections,Return independent mass ev
 math-grade-3,u07-3,125,skill,Read and write clock time to the nearest minute,"Use complete fives, remaining ticks and continuous hour movement.",written,
 math-grade-3,u07-3,126,skill,Measure elapsed minutes across an hour,Sum the lengths on a marked line and reverse the final jump.,written,
 math-grade-3,u07-3,127,skill,Solve for a missing time or duration,"Draw a minute line, choose the direction and check the recovered point.",written,
+math-grade-3,u07-4,128,skill,Connect a measurement story to a tape and equation,Read the number and unit back into the story.,written,
+math-grade-3,u07-4,129,skill,Select measurements for a mass comparison,Omit unrelated data and solve for the difference in like units.,written,
+math-grade-3,u07-4,130,skill,Verify time and volume claims,Check a stated duration or volume against the quantities and units.,written,
+math-grade-3,u07-4,131,skill,Compare measurement solutions,Connect the same unknown across two strategies and defend the operation.,written,
+math-grade-3,u07-4,132,none,Unit 7 assessment day,No new teaching. Use revised evidence and independent checks.,written,
+math-grade-3,u07-4,133,none,Unit 7 repair and transfer,Rebuild from assessment evidence and check one fresh case.,written,
