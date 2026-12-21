@@ -354,3 +354,14 @@ s06-X64i,Clerk alone.,,,G,"Unscored private retry, one assigned panel only. Acce
 s06-X64i,All three including the cook.,,,K,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
 s06-X64j,Letters together / have them together.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Link a reachable goal and an action."
 s06-X64k,Marks only the goal on the left.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Use evidence from the actual result."
+s06-P53-1,Moves Jo on without stopping.,,,x,Accept directing the puppet to stop and breathe or tracing the gesture.
+s06-P53-2,Only red shirts can play.,,,x,Accept an open rule that includes the newcomer regardless of shirt color.
+s06-P54-1,Kit grabs it.,,,A,Accept a plausible result such as the spool rolling away.
+s06-P55-2,Only pushes harder.,,,x,Accept a possible first step and a helper shown by gesture.
+s06-P56-1,Drops it at the first cubby without looking.,,,B,Look for a comparison before choosing. Accept tracing the matching shapes.
+s06-P57-1,There is thread.,,,C,Accept a question sign with a hidden detail or words about something unknown.
+s06-P58-2,Checks only Kit’s reach.,,,F,Watch for two reaches. Accept pointing from each seat.
+s06-P59-1,Points only to the rip.,,,D,Accept any possible repair joining the edges.
+s06-P60-2,Turns toward the noise again.,,,x,Accept pointing from the eye sign to the work or an equivalent gesture.
+s06-P61-1,Points only to the shaded stage.,,,H,Accept directing the puppet to pull the blind or miming that move.
+s06-P62-1,Places Kit alone before the wall.,,,G,Include Kit and each person who hears. Once the wall blocks the song only Kit hears.
