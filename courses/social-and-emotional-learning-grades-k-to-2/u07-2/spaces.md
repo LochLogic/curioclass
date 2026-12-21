@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 7.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut apart for panel two. Keep the child’s order and attach to the response panel.
+teacher_note: Cut apart for panel two. Prepare three pairs of corner slits in box 2. Children tuck the marked spaces into the slits in their chosen order. Keep all three actions visible. Holding and joining may overlap. Record demonstrated actions and order privately.
 ---
 # Job spaces
 

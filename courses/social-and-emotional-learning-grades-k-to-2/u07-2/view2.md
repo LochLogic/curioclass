@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 7.2
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Name the loose spaces aloud, checker, holder, taper. Give them loose in that order. A child can move them or trace the order.
+teacher_note: Give loose spaces in this order and name them aloud, checker, holder, taper. Each child draws an action or copies a symbol they choose for it in each space before arranging them. For figures or gestures, privately record each action and its order. Allow extra time.
 ---
 # View 2
 
