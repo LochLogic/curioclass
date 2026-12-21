@@ -1,12 +1,12 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 7 8 9 10 37,unit folder,student,Use paper for all responses.,no
+pencil,1,1 2 3 4 5 6 7 8 9 10 37 40,unit folder,student,Use paper for all responses.,no
 question board,1,1 2 3 4 5 6 7 8 10,wall,room,Supporting questions with answer days. Cover on check day.,no
 unit record,1,1 2 3 4 5 6 7 8 9 10,teacher folder,room,One row per learner. Keep private.,no
 ruler,4,4 5 6 7 8 9 10 37,unit folder,student,Verify the calibration bar before distributing.,no
-paper strips,4,4 5 6 7 8 10 27,unit folder,student,Join edge to edge with tape. Allow margins and a separate zoom sheet.,no
+paper strips,4,4 5 6 7 8 10 27 41,unit folder,student,Join edge to edge with tape. Allow margins and a separate zoom sheet.,no
 timeline pair,6,6 7 8 10,unit folder,student,Personal and class lines. Cover both during the check.,no
 tape,6,6,unit folder,pair,Join without overlaps.,no
-family note,1,1 26,unit folder,student,English and Spanish.,no
+family note,1,1 26 39,unit folder,student,English and Spanish.,no
 exit slip 1,1,1,unit folder,student,Attach the half slip to the separate Side 2 Exit box. Issue both with the case only at the exit.,no
 exit slip 2,2,2,unit folder,student,Half slip. Issue the separate stimulus only at the exit.,no
 exit slip 3,3,3,unit folder,student,Half slip. Issue the separate stimulus only at the exit.,no
@@ -263,3 +263,4 @@ Comparison strips 2,54,54,Unit 4 folder,student,courses/world-geography-and-anci
 Comparison strips 3,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-3.md Issue only at the assigned step.,no
 Comparison strips 4,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-4.md Issue only at the assigned step.,no
 Comparison strips 5,54,54,Unit 4 folder,student,courses/world-geography-and-ancient-civilizations-i/u04-4/pairs-5.md Issue only at the assigned step.,no
+Unit 4 record,39,39 40 41 42 43 44 45 46 47 48 49 50,Class file,room,courses/world-geography-and-ancient-civilizations-i/u04-1/record.md Private component marks and feedback.,no
