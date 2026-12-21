@@ -63,3 +63,11 @@ from_day,to_day,what,where,minutes,error,note
 62,63,s06-X62 s06-X62b,Warm-up,1,,"Private feedback and retry with pictures under cover, coaching day 64."
 62,64,s06-E3,repair,2,,Return privately after all turns including day 63. Share booth rounds and retry one priority step.
 63,64,s06-E4 s06-E5 s06-E6 s06-E7 s06-E8 s06-E9a s06-E9b s06-E10 s06-E11,repair,3,,Return privately after all turns including day 63. Share booth rounds and retry one priority step.
+65,66,s07-X65,Warm-up,5,,Private return and fold replies with waiting.
+66,67,s07-X66,Warm-up,5,,"Private return, change edges and gesture on setup."
+67,68,s07-X67,Warm-up,5,,Private return and pocket jobs.
+68,69,s07-X68,Warm-up,5,,Private return and bridge test with strength offers.
+69,72,s07-X69,return,1,,Open private folder and locate the move.
+70,72,s07-X70 s07-E1 s07-E2 s07-E3,return,1,,Return slip and watched steps including deferred turns. Practice 2 and 3 get immediate partner feedback only.
+71,72,s07-E4 s07-E5 s07-E6 s07-E7,return,2,,Match private page feedback to one group and distribute pictures.
+72,74,s07-X72a s07-X72b s07-X72c s07-X72d,Warm-up: E73 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
