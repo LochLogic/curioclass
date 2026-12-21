@@ -999,3 +999,90 @@ s05-P91-L,424,300+100+20+4,424,L,Drops regrouped units.
 s05-P91-M,555,500+50+5,555,M,Subtracts smaller from larger by place.
 s05-P91-C,14,8+6,14,C,Adds factors.
 s05-P91-E,42,49-7,42,E,Subtracts once.
+s05-P78-1,12 ones,,,A,Look for three groups of four tens.
+s05-P78-2,Ones.,,,A,Check the unit of a strip.
+s05-P78-3,"10, 391, 300",,,x,Check both changes by place.
+s05-P78-4,10 ones,,,A,Match the strips to a full grid.
+s05-P78-5,30 ones,,,A,Require the same amount in both units.
+s05-P78-6,50,,,C,Zero groups leave nothing on the mat.
+s05-P78-7,9 for the product,,,C,Check both members of the pair.
+s05-P78-8,"1, 100",,,x,Check the changing place.
+s05-P78-9,16 ones,,,A,Keep the tens unit through the trade.
+s05-P78-10,21 ones,,,A,Look for the value of all 21 tens.
+s05-P79-1,20 for the quotient,,,E,Check the two related facts.
+s05-P79-2,2 and 3,,,x,Use changes in tens.
+s05-P79-3,10 apples,,,C,Expect a symbol for the total and four groups of six.
+s05-P79-4,12 mats,,,K,"Match each value to its role, including the hidden total and divisor."
+s05-P79-5,24 ones,,,A,Check the value of the strips.
+s05-P79-6,18 hooks,,,C,Match the product to all hooks.
+s05-P79-7,15 bundles,,,K,Check for one share.
+s05-P79-8,3 hooks per bundle,,,D,Count bundles of fifteen.
+s05-P80-1,5 groups,,,K,Check that the quotient labels one group.
+s05-P80-2,"2, 100",,,x,Check both place changes.
+s05-P80-3,6 singles,,,B,Require both rows of singles.
+s05-P80-4,20 and 6,,,B,Check that the height counts twice on each side.
+s05-P80-5,It looks right.,,,x,"Accept any reason showing no gaps, repeats or lost squares."
+s05-P80-6,4 per set,,,D,Check the group label.
+s05-P80-7,36,,,E,Count removals through the last full set.
+s05-P80-8,30 + 4 = 34,,,B,Look for three complete rows on each side.
+s05-P80-9,10 + 10 = 20,,,B,Divide both parts by the common height.
+s05-P81-1,16 for the quotient,,,E,Check the inverse pair.
+s05-P81-2,10 and 40,,,x,Track the hundreds and tens places.
+s05-P81-3,8,,,B,Check both short rows.
+s05-P81-4,10 + 16 = 26,,,B,Divide both parts by two.
+s05-P81-5,50 + 2 = 52,,,B,Match each area to five rows and add widths for the factor.
+s05-P81-6,30 + 6 = 36,,,B,Require equal areas justified by equal dimensions.
+s05-P82-1,12 bags,,,x,Check the label on the total and the size of one group.
+s05-P82-2,3 and 100,,,x,Check each change by place.
+s05-P82-3,7 centimeters for the first picture,,,x,Trace intervals from zero and use the unit on each scale.
+s05-P82-4,9 centimeters in all,,,C,Use three complete rows of six gaps.
+s05-P82-5,20 + 6 = 26,,,B,Count six twice.
+s05-P82-6,11 centimeters,,,C,Match the four equal lengths with the product.
+s05-P82-7,7 molds,,,K,The quotient measures mass in one mold.
+s05-P82-8,9 liters per can,,,D,Look for a count of containers.
+s05-P83-1,11 for the product,,,C,Check three tens and the inverse.
+s05-P83-2,"10, 20",,,x,Check the changed places.
+s05-P83-3,34 clasps,,,C,Match both factors and the product to the rows.
+s05-P83-4,16 for the whole,,,F,Check by putting each value back.
+s05-P83-5,7 molds,,,K,Mark the amount inside one mold.
+s05-P83-6,30 rounds,,,E,Count all complete rounds.
+s05-P83-7,54 rows,,,E,Check three rows of 27.
+s05-P83-8,27 dots,,,C,Count both full rows.
+s05-P83-9,35 rows,,,K,Check the length of one of the two equal rows.
+s05-P83-10,40 piles,,,K,Label one share.
+s05-P83-11,16 clasps,,,F,Rebuild both groups of 32.
+s05-P83-12,2 pegs per team,,,D,Label the divisor in teams.
+s05-P84-1,8 for the product,,,C,Check the inverse pair.
+s05-P84-2,22 cards,,,H,Check both changes and a named final amount.
+s05-P84-3,30 alone,,,J,Expect rounded quantities and a comparison.
+s05-P84-4,45 left,,,H,Check the second action and its reversal.
+s05-P84-5,16 clasps,,,F,Multiply the share by the count and test.
+s05-P84-6,11 + 8 = 19 alone,,,I,Check the letter meaning and both equations.
+s05-P84-7,11 alone,,,H,Require the reversal or an equivalent check.
+s05-P84-8,19 alone,,,J,Use the rounded total with the unchanged number of desks.
+s05-P85-1,5 for the product,,,C,Check the pair without using it as assessment evidence.
+s05-P85-2,221,,,L,Track eleven ones and thirteen tens before checking the sum.
+s05-P85-3,475,,,M,Check the trade across zero.
+s05-P85-4,44 buttons,,,G,Keep the three groups of four together.
+s05-P85-5,21,,,H,Use the two equal-priority signs from left to right.
+s05-P85-6,6,,,H,Use division first because it is the left member of the tie.
+s05-P85-7,Start by adding 11 and 28.,,,G,Use division before addition.
+s05-P85-8,22 cards,,,H,Check the amount after the last action.
+s05-P85-9,11 desks,,,K,Name the stamps on one desk.
+s05-P85-10,26,,,H,Match both changes in order.
+s05-P85-11,32,,,H,Find the total before taking five away.
+s05-P85-12,30,,,H,Check the full total and then the equal share.
+s05-P86-1,2 and 100,,,x,Check tens and hundreds separately.
+s05-P86-2,31 rings per pair,,,D,Count each full pair once.
+s05-P86-3,31 rows,,,K,Label the amount in a row.
+s05-P86-4,13 trays,,,K,Check ten and three per tray.
+s05-P86-5,52 sleeves,,,E,Count all groups of thirteen.
+s05-P86-6,44,,,G,Check the grouped quantity first.
+s05-P86-7,29 racks,,,K,Check the equal rows and the product.
+s05-P86-8,29 hooks per pair,,,D,Check all twenty pairs and nine more.
+s05-P78-5,65,5+60,65,C,Adds the count to one group size.
+s05-P79-4,4 per set,,,D,Labels the set count as a size.
+s05-P79-4,36 sets,48-12,36,E,Stops after one removal.
+s05-P81-3,20 for the total,2+18,20,C,Adds the two factors.
+s05-P82-7,30 grams,35-5,30,E,Subtracts five only once.
+s05-P84-2,22 + 8 = 30 alone,,,I,Omits the letter for the final amount.
