@@ -5,16 +5,16 @@ demonstration tray and cup,1,1,teacher table,room,"one tray, a 250 mL plastic cu
 observation sheet,1,1 4,group folder,group,printed from observation-sheet.md; one sheet for each group of three; read after class; the posted explanations are kept for day 4
 year safety sheet,1,1 3 8 10,science notebook,student,printed from safety-sheet.md; begun on day 1 and finished by the scenario cards on day 3
 readiness sheet,1,1 2 7 10,teacher folder,student,"printed from readiness.md; two items, 5 minutes each, alone; never graded; the sheets return on day 2"
-notebook,1,1 2 3 4 5 6 7 8 9 10 11 12,student,student,"two columns, What we saw and What we think, from day 1"
+notebook,1,1 2 3 4 5 6 7 8 9 10 11 12 14 15 16 18 19 21 23,student,student,"two columns, What we saw and What we think, from day 1"
 record card N1,1,1 5,teacher folder,class,"printed from record-card-day1.md; invented for practice, not an observation, and said aloud to be invented; stands in for the day 1 reading when the scale shows no change"
 particle cards and model mat,2,2 4 6,envelope,group,"printed from particle-cards-and-mat.md; one card set for each of ten groups, particle side only, no atom labels; ten mat sheets, each holding three mats: cut into single mats on day 2 (30, one for each student), kept whole on day 4 (the group's three mats side by side) and kept for day 6, when students add the larger boundary in pencil; the teacher cuts the cards beforehand and counts them back at clean-up"
-question board,2,2 4 5 6 7 8 9 10 11 12,classroom wall,class,"chart paper; the questions a mass reading could answer on day 2, then the board begun on day 4; unanswered questions stay visible"
+question board,2,2 4 5 6 7 8 9 10 11 12 14 17 20 21 23,classroom wall,class,"chart paper; the questions a mass reading could answer on day 2, then the board begun on day 4; unanswered questions stay visible"
 safety scenario sheet,3,3,science notebook,student,printed from scenario-cards.md; one for each student; pairs decide what is wrong and what to do; no mixing
 class chart of observations,3,3 4,classroom wall,class,one chart merging each group's table of observations that would support an explanation and that would count against it
 question slips,4,4,teacher table,group,a few paper slips for each group to post questions
 mass record cards,5,5 6,group folder,group,printed from records-day5.md; four records for each group of three; all closed readings invented for practice and said aloud to be invented
 vessel and collector card,6,6,group folder,group,printed from records-day6.md; the vessel and collector record and the three-model test grid; invented for practice and said aloud to be invented
-exit ticket,2,2 3 4 5 6 7 8 9 10 11 12,teacher folder,student,printed from the exit rows; paper path; day 1 is the group observation sheet instead
+exit ticket,2,2 3 4 5 6 7 8 9 10 11 12 14 15 16 17 18 19 20 21 23,teacher folder,student,printed from the exit rows; paper path; day 1 is the group observation sheet instead
 record sheet,1,1 2 3 4 5 6,teacher folder,room,"one row for each student; readiness, exit ticks and error letters go here; support notes, never grades"
 family note,1,1,sent home,student,English and Spanish; nothing comes back to school
 hand-washing supplies,1,1 8 10,sink,room,"soap and towels; the teacher wipes the tray, collects waste for permitted disposal and rinses the cup"
@@ -54,7 +54,7 @@ What remained after fizzing?,20,20,section folder,student,outputs.md.
 From liquid to nose,21,21,section folder,student,odor-route.md. 
 From nose to brain,21,21,section folder,student,odor-signals.md. 
 Receptor pattern cards,21,21,section folder,student,receptors.md. Cut one set per student and collect in envelopes.
-Matching odor records,21,21,section folder,student,matching.md. 
+Matching odor records,21,21 23,section folder,student,matching.md. 
 Fresh check for identification,23,23,section folder,student,recheck-identification.md. One priority only.
 Fresh check for change,23,23,section folder,student,recheck-change.md. One priority only.
 Fresh check for conservation,23,23,section folder,student,recheck-conservation.md. One priority only.
