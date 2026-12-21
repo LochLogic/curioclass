@@ -274,8 +274,8 @@ s02-P36-4,46 from overlapping intact base and column.,7*4+3*6,46,C,Counts an ove
 s02-P36-4,28 for the base alone.,7*4,28,F,Reports only one rectangular part's area for a composite figure.
 s02-E6d,46 from overlapping intact base and column.,7*4+3*6,46,C,Counts an overlapped region twice.
 s02-E6d,28 for the base alone.,7*4,28,F,Reports only one rectangular part's area for a composite figure.
-s02-P38-1c,1 centimeter.,,,A,Reports an area in length units.
-s02-P38-1d,Gaps may remain.,,,B,Accepts a covering with a gap as an area measure.
+s02-P38-1c,1 centimeter.,,,A,Uses the length of an edge for the area of the striped face.
+s02-P38-1d,A works even with a gap.,,,B,Accepts A although the white patch in the right arm is bare.
 s02-P38-2a,11 units long.,,,A,Reports an area in length units.
 s02-P38-2gap,10 tiles are enough.,,,B,Accepts a covering with a gap as an area measure.
 s02-P38-2whygap,10 tiles are enough.,,,B,Accepts a covering with a gap as an area measure.
@@ -362,7 +362,7 @@ s02-P30-2,"9, 10, 16.",7+2|5+5|6+10,9|10|16,x,Adds the factors in each fact. Reb
 s02-P30-3,6 rows of 5 before turning.,6|5,6|5,x,Reads down instead of across.
 s02-P30-4,11 square units.,5+6,11,E,Adds sides.
 s02-P30-4,30 units long.,5*6,30,A,Uses a length label.
-s02-P30-5,17 for the second outline.,4+13,17,E,Adds both sides.
+s02-P30-5,20 for the second outline.,6+14,20,E,Adds the two side lengths instead of counting six rows of fourteen.
 s02-P30-5,75 units long.,5*15,75,A,Labels length.
 s02-P30-5,29 on the first with a hole.,30-1,29,B,Leaves one square uncovered.
 s02-P31-1,"16, 12, 14.",6+10|10+2|9+5,16|12|14,x,Adds the factors in each fact. Rebuild equal groups.
@@ -1830,8 +1830,13 @@ sC-P159-6,B and C swapped,,,I,Check the model against each label.
 sC-P159-7,11 books,,,I,Check the model against each label.
 sC-P159-8,8 per bag,,,I,Check the model against each label.
 sC-P159-9,11 pens,5+6,11,AO,Check the model against each label.
-sC-X159,13 beads per bag,,,I,Ring each group before counting bags.
+sC-X159,43 beads per bag.,86/2,43,I,Labels the bag count as the number of beads in each bag.
 sC-P160-6,50,60-10,50,J,Replace all groups.
 sC-P160-10,16 for the first quotient,18-2,16,J,Check the model against each label.
 sC-X160,Box is 9 and triangle is 10.,,,I,Cover one factor at a time.
 sC-E152m,273 from adding before multiplying,(17+4)*13,273,AL,Group only the repeated disks before adding the loose ones.
+sC-X159,86 − 2 gives 84 bags.,86-2,84,J,Removing one pair leaves 84 beads. Count all the pairs.
+s02-P38-1a,An oblong.,,,x,Unequal sides. Recheck all four lengths and corners on the square route.
+s02-P38-1b,1 square centimeter on the side.,,,x,Uses area on a shared edge. Trace the side and give its length.
+s02-P38-5c,2 on both sides.,,,x,Copies the row count twice. Trace each side to recover both factors.
+s02-P38-L1,29 cm.,19+4+6,29,x,Adds both parts to the whole. Align the known parts along the strip to find the missing width.

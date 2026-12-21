@@ -1,5 +1,5 @@
 from_day,to_day,what,where,minutes,error,note
-1,2,s01-X1,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Include a cue for each child.
+1,2,s01-X1,Return,5,,Return 30 slips privately in 2½ minutes. Allow 2½ minutes for reading. Give each child a cue. On older two-shade copies credit either correct count with its category.
 1,2,s01-X1,Return,5,B,Use the matching repair on a fresh case if 11 or more need it; otherwise give targeted help within this part.
 1,2,Grade 2 graph retrieval cues,Return,5,C,Align the fresh comparison bars and isolate the unmatched part.
 1,2,Practice hearing roster,Practice,0,,Continue from the first learner still waiting. Six individual turns take 4½ minutes within practice; other pairs work in parallel. Keep the roster private.
@@ -114,7 +114,7 @@ from_day,to_day,what,where,minutes,error,note
 29,30,s02-X29,own,5,A,"Include a retry. Work with everyone at 11 of 30, otherwise pull the group."
 29,30,Practice hearing roster,Partners,0,,Hear six waiting children for 45 seconds each during practice. Log actual turns or passes.
 30,31,s02-X30,Together,5,,Read the private cue and mark the next step.
-30,31,s02-X30,own,5,E,"Include a retry. Work with everyone at 11 of 30, otherwise pull the group."
+30,31,s02-X30,own,5,E,"Check for adding sides on the slip and on Side table during practice. Retry with a full repeated row. Work with everyone at 11 of 30, otherwise pull the group."
 30,31,s02-X30,own,5,A,"Include a retry. Work with everyone at 11 of 30, otherwise pull the group."
 30,31,Practice hearing roster,Partners,0,,Hear six waiting children for 45 seconds each during practice. Log actual turns or passes.
 31,32,s02-X31,Warm-up,5,,Read the private cue and mark the next step.
@@ -143,7 +143,7 @@ from_day,to_day,what,where,minutes,error,note
 36,38,s02-X36,units,0,A,Use the matching rotation.
 36,38,Practice hearing roster,counts,0,,"Begin with two waiting learners here. Hear two more in each remaining rotation, 45 seconds each within practice."
 37,38,End-of-unit assessment feedback,Private,5,,"Include all component marks, revision and liner cue in one closed packet."
-38,39,Fresh transfer and hearing roster,Warm-up,5,,Return the dated work with a private written cue.
+38,39,Fresh transfer and hearing roster,Warm-up,5,,"Return the dated slip and a private cue. Match 1a to the square, 1b to the shared edge, 1c to the striped area, 1d to complete coverage, 5c to factors and L1 to missing width. Carry unheard names forward."
 39,40,s03-X39,own,5,G,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
 40,41,s03-X40,own,5,A,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
 41,42,s03-X41,own,5,A,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
@@ -344,7 +344,7 @@ from_day,to_day,what,where,minutes,error,note
 156,157,sC-X156,On your own,5,,Return privately with a written cue.
 157,158,sC-X157,On your own,5,,Return privately with a written cue.
 158,159,sC-X158,On your own,5,,Return privately with a written cue.
-159,160,sC-X159,On your own,5,,Return privately with a written cue.
+159,160,sC-X159,On your own,5,,Return privately with a written cue. On a tape mark two per bag and count bags for I. For J repeat pairs to reach 86.
 151,155,sC-X151,Groups,1,,Return privately with a written cue.
 152,154,Check 3 operations and fact strips,Groups,3,,Return privately with a written cue.
 153,154,Check 3 written computation,Groups,2,,Return privately with a written cue.

@@ -79,3 +79,32 @@ No sampled goal requires a change to the progression, frame or unit time. The da
 | 119 | 0 | 1 | 0 |
 | 159 | 2 | 1 | 0 |
 | **All** | **2** | **4** | **0** |
+
+## Fixes applied (2026-12-20)
+
+- Day 159 FIRM applied, exit goal. The goal is “Match equal-group situations to multiplication and division representations and explain the match.” The scope places this in “Remaining five retained source review lessons, targeted by check 3”. The old sC-X159 supplied the equation already rehearsed on card P. The new slip requires a reasoned choice between removing one pair and counting all pairs. The key accepts a labeled model with no quotient required. Updated the item, wrongs, year review key and day 160 cue.
+- Day 159 FIRM applied, timing. Line 55 left no setup time. Preplaced slips allow 30 seconds to clear and read, 240 alone, 60 to scan 30 papers and 30 to collect. After-class marking stays at 15 minutes.
+- Day 159 SOFT applied. Ticket 131 already used 91 grouped by seven. The new case packs 86 beads in pairs, giving 43 bags. A share label shows I. Subtracting once leaves 84 beads (J).
+- Day 63 SOFT left. A separate section plan, check, key and ledger reservation would need coordinated revision. The suggested 48 in four groups also occurs in s05-P79-4 and s05-P80-6. Keep the distinct started-deal task pending a fresh case.
+- Day 92 SOFT left. Halving the folded thirds before P92-7 belongs in the home directions of a separate day file.
+- Day 119 SOFT left. Requesting a visible trade on scrap belongs in a separate warm-up and student page.
+
+### Key lines in pieces
+
+Scanned 428 Markdown pieces in courses/math-grade-3, excluding day files and key-* files. No case-insensitive matches for “Key:”, “Answer:” or “Right answer”. Child pieces moved 0. Teacher-only hits left 0.
+
+### Course gate
+
+Before 2 failing lines. After 2 failing lines. Both runs list only index-reports / orphans. Fixed 0, left 2. The final run exited 0 with no new failures or orphans. Its 11 new notes cover the four 60-minute days (1, 30, 38, 159), Pet Tokens, Side table, Retry 1b, 1c and 1d, the year review key and the check of 1,741 items and 1,841 wrongs. Page counts for the five changed student pieces were unavailable because the renderer returned no output.
+
+Both u05-3/key-short.md and u05-3/private-stub.md belong to the missing day 90. Section 5.3 lines 157 to 163 require the stub and delayed key. No written ledger row covers that day. Adding its file alone would fail index status. The 60-minute draft in _scratch/l87/tmp/math-grade-3-cleanup-grade/d090.md passed the individual lesson and timing checks only. The lead should land it with written day 90 entries for “Item 1 Tens Reasoning” and “Secure originals before marking short answers” (review of u04-3). Raise s05-E1 to version 2 when the page lands and send the page for a fresh solve. Keep the dated records for items 2 through 7. No ledger edits were made.
+
+### For the lead: sweep
+
+- Data, day 159. For each matching goal, check that the item leaves the match to the child. Compare total, group size and unknown with earlier transfers. Check the separate teacher key against each changed row.
+- Ledger, day 159. Replace “91 beads packed in sevens” in “Day 159 Which card fits the story?” with 86 beads packed two per bag. Count pairs by division. Subtracting two once leaves 84 beads.
+
+### For the lead: read again
+
+- sC-X159 version 2 is the sole scored exit. The day 159 block in key-check-three.md also carries unchanged practice sC-P159-1 through sC-P159-9. No other day in that file shares the changed scoring rule.
+- Other check rows in the same teacher reference, unchanged and scored separately. sC-X149, sC-X150, sC-X151, sC-E152a, sC-E152b, sC-E152c, sC-E152d, sC-E152e, sC-E152f, sC-E152g, sC-E152h, sC-E152i, sC-E152j, sC-E152k, sC-E152l, sC-E152m, sC-E152n, sC-E152o, sC-E152p, sC-E152q, sC-E152r, sC-E152s, sC-E153a, sC-E153b, sC-E153c, sC-E153d, sC-E153e, sC-E153f, sC-E153g, sC-E153h, sC-E153i, sC-E153j, sC-E153k, sC-E153l, sC-E153m, sC-E153n, sC-E153o, sC-E153p, sC-E153q, sC-E153r, sC-E153s, sC-E153t, sC-E153u, sC-X154, sC-X155, sC-X156, sC-X157, sC-X158, sC-X160.

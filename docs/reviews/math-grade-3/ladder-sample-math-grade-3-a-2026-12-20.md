@@ -84,3 +84,37 @@ I judged adult cutting, desk handling, privacy, optional speech and age fit from
 | 106 | 0 | 0 | 0 |
 | 142 | 0 | 1 | 0 |
 | **All** | **2** | **3** | **1** |
+
+## Fixes applied (2026-12-20)
+
+- Day 38 FIRM applied. Section 2.3 line 54 and the three original masters repeated the loose square from s02-P28-4 or the explanation from s02-E1b. Retry 1b now measures a shared seam, 1c a striped tile and 1d two covers of a U. Only B covers each patch once. Updated the plan, masters, day, keys, errors and day 39 return.
+- Day 1 FIRM applied. Pet Tokens lines 67 and 69 gave both bars gray fills. The plan and figure now show Geckos outlined in black on white. Mice alone is shaded. The two lengths still give 21 and 23. The teacher directions and return note allow either correct labeled reading on older two-shade copies.
+- Day 142 SOFT left. The proposed paired inverse display and retry would change a separate warm-up file outside the active edits.
+- Day 38 SOFT applied. Added four x rows with individual cues for s02-P38-1a, s02-P38-1b, s02-P38-5c and s02-P38-L1. The last adds 19 + 4 + 6 to get 29 instead of finding the missing 9 cm.
+- Day 80 SOFT left. The reuse line is in a separate day file. Before class already directs tracing a fitted ten. The old 70 mm strip is for counting only.
+- Day 38 TEMPLATE left. The home renderer requires all 29 references and numbers them separately. The kit needs a selection list keyed by slip title. Continue issuing one slip per child.
+
+Outside sample counts, day 30 applied. The goal “Find the area of an ungridded rectangle from its labeled side lengths” calls for “Multiply labeled sides to fill an area table” in unit 2. The second Side table outline now uses 6 by 14. Its drawing, worked check (28 + 28 + 28), product 84, wrong sum 20 and repair note agree. Day 81 retains the 4 by 13 partition. Day 12 also uses four groups of thirteen in a packet task without the rectangle or partition.
+
+### Key lines in pieces
+
+Scanned 428 Markdown pieces in courses/math-grade-3, excluding day files and key-* files. No case-insensitive matches for “Key:”, “Answer:” or “Right answer”. Child pieces moved 0. Teacher-only hits left 0.
+
+### Course gate
+
+Before 2 failing lines. After 2 failing lines. Both runs list only index-reports / orphans. Fixed 0, left 2. The final run exited 0 with no new failures or orphans. Its 11 new notes cover the four 60-minute days (1, 30, 38, 159), Pet Tokens, Side table, Retry 1b, 1c and 1d, the year review key and the check of 1,741 items and 1,841 wrongs. Page counts for the five changed student pieces were unavailable because the renderer returned no output.
+
+Both u05-3/key-short.md and u05-3/private-stub.md belong to the missing day 90. Section 5.3 lines 157 to 163 require the stub and delayed key. No written ledger row covers that day. Adding its file alone would fail index status. The 60-minute draft in _scratch/l87/tmp/math-grade-3-cleanup-grade/d090.md passed the individual lesson and timing checks only. The lead should land it with written day 90 entries for “Item 1 Tens Reasoning” and “Secure originals before marking short answers” (review of u04-3). Raise s05-E1 to version 2 when the page lands and send the page for a fresh solve. Keep the dated records for items 2 through 7. No ledger edits were made.
+
+### For the lead: sweep
+
+- Section plan and pieces, days 1 and 38. Check that only the intended target is shaded and that a retry introduces a new figure or decision even when only one component is missing.
+- Data, day 38. Compare printed wrong samples to the error rows, including uncategorized responses. Section pieces, day 30. Compare earlier practice dimensions with reserved assessment figures.
+- Ledger, day 38. Update “Day 38 fresh unit square and cover routes” for the T seam, striped stair and U comparison. Keep 1a and the item 2 zigzag. Include the 6 by 14 second outline in the day 30 practice note.
+
+### For the lead: read again
+
+- s01-X1 version 3. The graph changed. This is the only scored exit on that slip.
+- s02-P38-1a, s02-P38-1b, s02-P38-1c, s02-P38-1d, s02-P38-5c and s02-P38-L1 version 2. New wrongs appear in the teacher key, including the three unchanged prompts. Only one alternative is scored per child.
+- Full day 38 exit key inventory for locating the rows. s02-P38-1a, s02-P38-1b, s02-P38-1c, s02-P38-1d, s02-P38-2a, s02-P38-2gap, s02-P38-2whygap, s02-P38-2stack, s02-P38-2whystack, s02-P38-31, s02-P38-32, s02-P38-33, s02-P38-34, s02-P38-35, s02-P38-4a, s02-P38-4b, s02-P38-4c, s02-P38-4d, s02-P38-5a, s02-P38-5b, s02-P38-5c, s02-P38-5d, s02-P38-6a, s02-P38-6b, s02-P38-6c, s02-P38-6d, s02-P38-6e, s02-P38-L1, s02-P38-L2.
+- s02-P30-5 version 2 is practice only. The separate s02-X30 and s05-E5a through s05-E5e are unchanged.

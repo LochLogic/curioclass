@@ -237,7 +237,7 @@ Day 155 uses Steps for i to l, Name for m and n, Compare for o and p and Clock f
 | 7 | 3.OA.A.4 | 33 ÷ 3 = 11 stamps per book. Identify amount per book. | I. Check the model against each label. |
 | 8 | 3.OA.A.4 | 8 × 4 = 32. There are 8 bags. Label the number of bags with a matching product. | I. Check the model against each label. |
 | 9 | 3.OA.A.4 | 5 rows of 6 show 30 pens. Show full groups and total. | AO. Check the model against each label. |
-| Exit | 3.OA.A.2 | 13 bags. Each seven fills one bag, so the missing factor counts bags. Accept a labeled drawing or words identifying the missing group count. The explanation may describe the blank without evaluating it. | I. Ring each group before counting bags. |
+| Exit | 3.OA.A.2 | 86 ÷ 2 counts bags. Each pair fills one bag, so 43 bags hold 86 beads. Require division and a link between the pairs and the total. Accept words, a labeled picture or □ × 2 = 86 with the box labeled bags. No quotient required. | I. Separate bag count from beads per bag. J. Removing one pair leaves 84 beads. Count all the pairs. |
 
 ## Day 160
 
