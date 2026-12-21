@@ -131,3 +131,80 @@ s01-P8-7,How many more clips? 1 more.,9-8,1,A,Counts the extra space as one obje
 s01-P4-8,30 designs.,22+8,30,C,Finds the combined count rather than the excess.
 s01-P3-2,9 circles.,3*3,9,E,Uses the three marks as the number represented by each.
 s01-P8-5,132 objects.,76+56,132,C,Adds both lengths rather than using the extras.
+s01-P9-1,One dot.,,,A,Counts a mark as one object.
+s01-P9-2,Six in each heap.,,,E,Labels a heap with the number of heaps.
+s01-P9-2,"Three sevens, two sixes and a nine called equal.",7*3+6*2+9,42,F,The same total can hide unequal sizes.
+s01-P9-3,5 dots.,8-3,5,A,Counts extra marks.
+s01-P9-3,22 dots.,(8+3)*2,22,C,Joins the counts instead of comparing.
+s01-P9-4,Five groups marked five in each.,,,E,Puts the group count inside a group.
+s01-P9-5,I add five for each of the five heaps.,,,E,Uses the group count as the addend.
+s01-P10-1,13 squares.,8+5,13,C,Combines the counts.
+s01-P10-2,4 slips per envelope.,,,E,Confuses envelope count with the amount in each.
+s01-P10-3,6 in each of the 6 groups.,,,E,Uses the group count as the size.
+s01-P10-3,Calls two groups of 2 and 4 equal.,,,F,Lets a short group offset a long one.
+s01-P10-4,5 strips per bundle.,,,E,Uses the bundle count as a size.
+s01-P10-5,6 clips in each jar.,,,E,Reads the number of jars as the size.
+s01-P11-1,8 parts of 4.,,,E,Reverses the two labels.
+s01-P11-2,Two parts of four.,,,E,Switches group count and size.
+s01-P11-3,8 in each of the 8 groups.,,,E,Uses the group count as the size.
+s01-P11-3,Calls two groups of 3 and 5 equal.,,,F,Lets a short group offset a long one.
+s01-P11-4,Two flags with four stripes each.,,,E,Reverses story roles.
+s01-P11-5,8 beats.,3+5,8,D,Adds the drum count to beats per drum.
+s01-P12-1,Four in each group.,,,E,Uses group count for the size.
+s01-P12-2,13 more dots.,13,13,x,Ignores the seven already shown.
+s01-P12-3,4 in each of the 4 groups.,,,E,Uses the group count as the size.
+s01-P12-3,17 in all.,4+13,17,D,Adds the factors.
+s01-P12-4,15 tiles.,2+13,15,D,Adds packet count and size.
+s01-P13-1,15 tiles.,2+13,15,D,Adds the group count and size.
+s01-P13-2,A box over one part.,,,x,Marks one known part as the unknown.
+s01-P13-3,2 in each of the 2 groups.,,,E,Uses the group count as the size.
+s01-P13-3,19 in all.,2+17,19,D,Adds the factors.
+s01-P13-4,5 + 9 = □.,5+9,14,D,Adds factors.
+s01-P13-5,The equal sign tells us to do the next step.,,,x,Does not connect both sides to equal amounts.
+s01-P14-1,9 dots.,9,9,x,Reads only one part.
+s01-P14-2,9 for the first entry.,7+2,9,D,Adds the two factors.
+s01-P14-3,Add just one mark.,,,x,Adds one object instead of one pair.
+s01-P14-4,5 in each of the 5 groups.,,,E,Uses the group count as the size.
+s01-P14-4,17 in all.,5+12,17,D,Adds the factors.
+s01-P14-5,9 sheets.,2+7,9,D,Adds the group count and size.
+s01-P14-6,16 tags.,6+10,16,D,Adds the group count and size.
+s01-P14-7,11 disks.,3+8,11,D,Adds the group count and size.
+s01-P15-1,10 because two plus eight is ten.,2+8,10,D,Adds the factors instead of doubling eight.
+s01-P15-1,Two in each of the two groups.,,,E,Uses the number of groups as their size.
+s01-P15-2,"9, 8, 16.",7+2|3+5|6+10,9|8|16,D,Adds each group count to its group size.
+s01-P15-3,10 and 10.,8+2|5+5,10|10,D,Adds each pair of factors.
+s01-P15-4,4 in each of the 4 groups.,,,E,Uses the group count as the size.
+s01-P15-4,18 in all.,4+14,18,D,Adds the factors.
+s01-P15-5,"It increases by two, so one object is left over.",,,x,Loses a partner when adding a pair.
+s01-P16-1,"10, 10, 16.",8+2|5+5|6+10,10|10|16,D,Adds each group count to its group size.
+s01-P16-2,"Four across, six down.",,,E,Swaps a row count and a row size.
+s01-P16-2,"Calls 5, 6, 6 and 7 equal rows.",5+6+6+7,24,F,Keeps the total but loses equal groups.
+s01-P16-3,2 in each of the 2 groups.,,,E,Uses the group count as the size.
+s01-P16-3,21 in all.,2+19,21,D,Adds the factors.
+s01-P16-4,10 objects.,4+6,10,D,Adds row count and row size.
+s01-P16-5,Four columns of six.,,,E,Names the rows as columns.
+s01-P17-1,"12, 14, 16.",10+2|9+5|6+10,12|14|16,D,Adds each group count to its group size.
+s01-P17-2,8 rows of 5.,,,E,Reverses the narrated groups.
+s01-P17-3,3 in each of the 3 rows.,,,E,Uses the group count as the size.
+s01-P17-3,Calls two rows of 15 and 17 equal.,,,F,Lets a short group offset a long one.
+s01-P17-4,3 rows of 7.,,,E,Reverses the narrated groups.
+s01-P17-5,6 rows of 3.,,,E,Reverses the narrated groups.
+s01-P18-1,"9, 10, 16.",7+2|5+5|6+10,9|10|16,D,Adds each group count to its group size.
+s01-P18-2,10 dots.,5+5,10,D,Adds the factors.
+s01-P18-3,4 in each of the 4 rows.,,,E,Uses the group count as the size.
+s01-P18-3,Calls two rows of 16 and 18 equal.,,,F,Lets a short group offset a long one.
+s01-P18-4,Ten rows of six.,,,E,Switches the assigned row count and row size.
+s01-P18-5,"1, 2, 3, 4, 5, 6.",,,x,Counts rows instead of dots in the running total.
+s01-P19-1,"10, 14, 16.",8+2|9+5|6+10,10|14|16,D,Adds each group count to its group size.
+s01-P19-2,14 and 16.,9+5|6+10,14|16,D,Adds each pair of factors.
+s01-P19-3,The jumps add nine each time for nine fives.,,,E,Uses group count as jump size.
+s01-P19-4,5 in each of the 5 groups.,,,E,Uses the group count as the size.
+s01-P19-4,23 in all.,5+18,23,D,Adds the factors.
+s01-P19-5,Each packet holds two tiles.,,,E,Uses the number of packets as the packet size.
+s01-P20-1,"12, 8, 16.",10+2|3+5|6+10,12|8|16,D,Adds each group count to its group size.
+s01-P20-2,29 from combining only the ones with 26.,26+3,29,x,Leaves out the ten in thirteen.
+s01-P20-3,The row turns into a row of six across.,,,x,Does not track the direction change.
+s01-P20-4,2 in each of the 2 groups.,,,E,Uses the group count as the size.
+s01-P20-4,43 in all.,2+41,43,D,Adds the factors.
+s01-P20-5,10 in each view.,4+6,10,D,Adds row count and size.
+s01-P20-6,The new column has four dots because four columns are showing.,,,E,Uses group count for size.

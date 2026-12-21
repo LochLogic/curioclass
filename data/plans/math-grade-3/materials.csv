@@ -62,4 +62,4 @@ Private half slips,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,private 
 Grade 2 handoff,1,1,private prior-grade folder,room,"If supplied, use the grade 2 facts inventory and marked papers. If missing, use current retrieval evidence and leave past evidence open.",no
 Day 22 feedback packet,22,22,private assessment folder,student,"The private returned packet includes saved graph feedback, comparison and group feedback, and the day 20 exit cue.",no
 Teacher Key for Mixed Products,14,14 15 16 17 18 19 20 22,teacher folder,room,courses/math-grade-3/u01-3/key-facts.md,no
-Teacher Key for My Next Try,14,14 15 16 17 18 19 20 22,teacher folder,room,courses/math-grade-3/u01-5/key-transfer.md,no
+Teacher Key for My Next Try,14,22,teacher folder,room,courses/math-grade-3/u01-5/key-transfer.md,no
