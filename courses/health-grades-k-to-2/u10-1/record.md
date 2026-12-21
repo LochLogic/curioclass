@@ -26,6 +26,6 @@ Copy once per child. Rotate six observations on day 51, four during Ren and two 
 | 2, appeal | ____ | ____ | ____ |
 | 3, reason | ____ | ____ | ____ |
 
-Use shown, shown with help or not yet seen. Leave missing evidence blank. Preserve independent parts. Mark shown with help only after successful prompting. Access support alone never lowers a mark.
+Use shown, shown with help or not yet seen. Use shown with help for a step seen on some tries or after a successful prompt. Preserve the first independent evidence, including partial steps. Leave missing observations blank. Access support alone never lowers a mark.
 
 Private return date ______   Retry letter ______   Ordinary help on day 56 ______
