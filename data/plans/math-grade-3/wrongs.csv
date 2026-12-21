@@ -1643,3 +1643,57 @@ s08-T148-G,149 cm,81+68,149,G,Remove the known part.
 s08-T148-H,Still 70 because border stays,,,H,Compare covered squares.
 s08-T148-I,Still 30 because area stays,,,I,Compare exposed runs.
 s08-T148-J,31 counts the seam once,28+3,31,J,Skip the inside join.
+s08-P134-1,12 for the product,8+4,12,x,Build equal groups instead of adding the factors.
+s08-P134-2,612 for the sum,368+254-10,612,x,Check the ten made from ones.
+s08-P134-5,Turning drops the square from the four-sided pile,,,A,Trace before and after turning.
+s08-P134-6,Four square corners on the uneven card because it has four sides,,,D,Fit the paper corner to each opening.
+s08-P134-7,A turn takes away one corner,,,A,Keep a finger on a corner during the turn.
+s08-P134-8,Every four-sided card goes in a rectangle pile,,,D,Check the four openings separately.
+s08-P135-1,14 for the product,5+9,14,x,Build equal groups instead of adding the factors.
+s08-P135-2,611 for the sum,425+196-10,611,x,Check the ten made from ones.
+s08-P135-5,Both loops need only four sides,,,D,Check corners for the inner loop.
+s08-P135-6,The open path belongs because it has four runs,,,x,Check that the ends meet.
+s08-P135-7,The sloping card belongs in the rectangle loop because it has four sides,,,D,Test each corner.
+s08-P136-1,11 for the product,4+7,11,x,Build equal groups instead of adding the factors.
+s08-P136-2,613 for the sum,276+347-10,613,x,Check the ten made from ones.
+s08-P136-5,It must point up,,,A,Compare the same tracing after a turn.
+s08-P136-6,The kite has four square corners because it has four sides,,,D,Fit the paper corner without bending it.
+s08-P136-7,The flat edges prove the first card stays a rectangle,,,A,Stand the long edges on end and retest.
+s08-P137-1,16 for the product,8+8,16,x,Build equal groups instead of adding the factors.
+s08-P137-2,613 for the sum,358+265-10,613,x,Check the ten made from ones.
+s08-P137-5,Both corners stay square because there are still four sides,,,D,Compare the changed end with the original.
+s08-P137-6,The sides match so no square can pass,,,B,Read only the corner condition.
+s08-P137-7,Only the broad diamond passes because square corners rule out rhombuses,,,C,Test lengths alone.
+s08-P137-8,It must be a rectangle with four sides,,,D,Test a sloping end.
+s08-P138-5,Four straight sides still guarantee a rectangle,,,D,Fit the folded corner to one sloping end.
+s08-P139-1,11 for the product,3+8,11,x,Build equal groups instead of adding the factors.
+s08-P139-2,711 for the sum,437+284-10,711,x,Check the ten made from ones.
+s08-P139-5,26 cm from combining the part and whole,17+9,26,G,Match the known part to the whole first.
+s08-P139-6,16 cm from the side product,2*8,16,E,Separate covered squares from outside steps.
+s08-P139-7,At the last corner before the starting dot,,,F,Trace the last return run.
+s08-P139-8,16 cm after missing a short run,6+4+6,16,F,Check both short runs.
+s08-P140-1,12 for the product,7+5,12,x,Build equal groups instead of adding the factors.
+s08-P140-2,624 for the sum,249+385-10,624,x,Check the ten made from ones.
+s08-P140-5,Only the first two sides change on the walk,,,F,Track each edge across to its opposite.
+s08-P140-6,The square needs extra edging for its center,,,J,Check that the center is a seam.
+s08-P140-7,Both cover 60 because the walks match,,,H,Trace one row on each cover and count the rows.
+s08-P141-1,11 for the product,6+5,11,x,Build equal groups instead of adding the factors.
+s08-P141-2,611 for the sum,376+245-10,611,x,Check the ten made from ones.
+s08-P141-5,15 units from three sides,3*5,15,F,Close the path at the start.
+s08-P141-6,14 units including the join once,12+2,14,J,Cover the join and walk the rim.
+s08-P141-7,18 units from visible labels,8+2+8,18,F,Fit the strip across from the labeled short edge.
+s08-P141-8,18 units from three sixes,3*6,18,F,Match a pair of sides to each twelve.
+s08-P141-9,Finish along the join,,,J,Watch where the start dot lies.
+s08-P142-1,17 for the product,8+9,17,x,Build equal groups instead of adding the factors.
+s08-P142-2,631 for the sum,468+173-10,631,x,Check the ten made from ones.
+s08-P142-5,66 units from joining the known parts to the whole,39+27,66,G,Put the parts under the whole.
+s08-P142-6,8 units because it matches the middle piece,,,x,Compare the endpoint with the end of the tape.
+s08-P142-7,93 units from joining the subtotal to the whole,52+41,93,G,Keep the subtotal inside the whole.
+s08-P142-8,The strip measures the whole front,,,x,Point to a place inside the rim.
+s08-P143-1,8 for the product,4+4,8,x,Build equal groups instead of adding the factors.
+s08-P143-2,811 for the sum,584+237-10,811,x,Check the ten made from ones.
+s08-P143-5,Both need 18 units around because the tiles stayed,,,I,Walk both new long sides and both short ones.
+s08-P143-6,20 units with the shared run included once,18+2,20,J,Cover the join and trace the outside only.
+s08-P143-7,25 units around from multiplying,5*5,25,E,Match each edge to an addend.
+s08-P143-8,Squares count the corners,,,x,Point to the space each tile covers.
+s08-P143-9,22 units for the first from the three given lengths,6+10+6,22,F,Read the fourth label back before adding.
