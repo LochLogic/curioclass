@@ -929,3 +929,6 @@ from_day,to_day,what,where,minutes,error,note
 74,75,s02-X74S2,Families,0,AD,Return both written cues during the opening word scan. Retry in the group with a different form.
 75,76,s02-X75S1,Word,1,AD,Return both written cues during the opening word scan. Retry in the group with a different form.
 75,76,s02-X75S2,Word,0,AD,Return both written cues during the opening word scan. Retry in the group with a different form.
+53,54,Day 53 assessment responses,assessment,0,,Verify corrected B and C as 54E and F after Preparation. Keep the originals.
+52,53,s02-P52-note,Return,0,G,Return the written note cue with the menu. Correct one priority independently.
+57,58,s02-P57-line,Return,0,AE,Return written feedback with the exit. Correct one priority independently.
