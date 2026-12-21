@@ -29,7 +29,7 @@ Decided during the burn (record only, nothing to ask):
 
 ## B. Tool / pipeline fixes
 
-1. **Lane runner ahead cap.** The plain cap counts sections whose only unheld days are bare Check days with no page (ELA5 3.8/3.9 days 121-123; math3 5.3 day 90; math2 6.5). The green-parent exemption skips them but the plain cap does not. Make the plain cap skip page-less Check days too.
+1. **Lane runner ahead cap.** The plain cap counts sections whose only unheld days are bare Check days with no page (ELA5 3.8/3.9 days 121-123; math3 5.3 day 90; math2 6.5). The green-parent exemption skips them but the plain cap does not. Make the plain cap skip page-less Check days too. A fix is written and unmerged on branch `claude/lane-runner-reads` (9af01c5b6, scripts/codex_lane.py, 2026-12-19): review it, merge it to main, then into each lane worktree before the restart.
 2. **Ledger gate (`scripts/ledger.py` gate).** It treats rows of page-less Check sections (ELA5 u03-9, days 122-123) as "planned only" forever. Three u04 rows were re-cited by hand (e3b109cb0), and later units that cite u03-9 will block the same way. Fix: count a held Check section's rows as written, or have plan data cite the taught day.
 3. **coursegen step order.** Lead step 001 (`section_skeleton all`) runs before the TEXT jobs (002-007). Any ELA course with "to write" core texts then waits at 001 on STOPs that the TEXT jobs will clear (ELA6 u4-u6, 12 sections, cleared by hand on 2026-12-21). Fix: move the skeleton step after the TEXT jobs, or make it warn rather than fail on "core text still to write" when a TEXT job for that unit is queued.
 4. **`gate.py` lesson step** crashes under the default python. Readers use Python313.
