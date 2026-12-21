@@ -59,7 +59,7 @@ from_day,to_day,what,where,minutes,error,note
 58,59,s06-X58 s06-P58-1,Warm-up,5,,Private feedback and retry with curtain.
 59,60,s06-X59,Warm-up,5,,Private feedback and retry with hum and tap.
 60,61,s06-X60 s06-P60-1,Warm-up,5,,Private feedback and retry with stage blind.
-61,62,s06-X61,Warm-up,5,,Private feedback and retry with song.
+61,62,s06-X61,Warm-up,3,,Private feedback and retry with song.
 62,63,s06-X62 s06-X62b,Warm-up,1,,"Private feedback and retry with pictures under cover, coaching day 64."
 62,64,s06-E3,repair,2,,Return privately after all turns including day 63. Share booth rounds and retry one priority step.
 63,64,s06-E4 s06-E5 s06-E6 s06-E7 s06-E8 s06-E9a s06-E9b s06-E10 s06-E11,repair,3,,Return privately after all turns including day 63. Share booth rounds and retry one priority step.
