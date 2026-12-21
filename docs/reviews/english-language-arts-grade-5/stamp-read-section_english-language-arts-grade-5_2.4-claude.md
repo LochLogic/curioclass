@@ -2,7 +2,7 @@ STATUS: PASS
 Line: delta section:english-language-arts-grade-5:2.4
 RIPPLE: none
 
-The only parent change is s02.md row 52 (day 52, section 2.3): the written-response stems for X52c and X52d were reworded ("to find out whether frogs are declining"; "Besides ground coquí, which kind of coquí do the survey results name as declining?"). Day, code, key, reading and minute values are unchanged. The node covers days 55 to 57 and has no reference to day 52, X52 or the frog-decline stems; the only hit was an unrelated "possible" in d056.md. I grepped this node's files for X52, day 52, "decline", "possible", "ground coquí" and "tree-hole". Nothing in it points at row 52. The row 52 stems are not quoted or leaned on anywhere in this node, so nothing it says or assumes now differs from the parent. Verdict: the parent change does not break this node.
+The parent diff is one line of s02.md Foundations: the hidden day 75 long word regionality (with its sentence) became originality ("The judges praised the originality of her kite design"). This section does not lean on it. I searched its unit plan and day files for regionality, originality, statistician and day 75 word cards: the only day 75 mention is a generic "last word probe" return note in u02-1/record.md, and the only "regional" hits are dialect and pronunciation allowances. The section's own files are unchanged since the read and its Foundations lean (day 45 forms and the shared diagnostic schedule) is untouched by the diff. Verdict: nothing broken.
 
 No faults.
 
