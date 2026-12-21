@@ -699,3 +699,16 @@ s13-X147h,Faces front throughout.,,,H,Record the observed feature once. Keep int
 s13-X147i,Steps during the tone.,,,I,Record the observed feature once. Keep interrupted turns open.
 s13-X147j,Touches one target twice running.,,,J,Record the observed feature once. Keep interrupted turns open.
 s13-X147k,Starts before the leader.,,,K,Record the observed feature once. Keep interrupted turns open.
+s13-P136-1,Moves straight to the spot.,,,x,Trace a bend and repeat with slow taps.
+s13-P136-2,Walks away from the spot.,,,D,Show a small bend inside the boundary and retry.
+s13-P136-3,Names only the shoe color.,,,x,Echo a tap and try again.
+s13-P139-1,Releases while the note is sounding.,,,I,Let a hand float until the hum ends.
+s13-P142-1,Calls for another turn without yielding.,,,G,Offer the turn and pause for the reply.
+s13-P137-1,Rushes into the claps.,,,A,"Count aloud with the march, then fade."
+s13-P138-1,Reaches wider at the same height.,,,C,Guide the dip below the waist.
+s13-P139-2,Keeps the previous song's speed.,,,B,Separate the songs and echo their first taps.
+s13-P140-1,Steps out during the hum.,,,I,Try a supported statue through a shorter hum.
+s13-P141-1,Moves ahead of the leader.,,,K,Reset and start a different hand motion.
+s13-P142-2,Repeats the same side.,,,J,Separate the targets and alternate with a model.
+s13-P143-1,Keeps leading through the next turn.,,,G,Model offering a marching turn and waiting.
+s13-P144-1,Moves farther sideways without rising.,,,C,Lower the starting point and trace upward.
