@@ -193,3 +193,40 @@ from_day,to_day,what,where,minutes,error,note
 55,56,s03-P55-5 s03-P55-6,own,0,,Return in the same packet and five-minute slot as the exit ticket. One private cue covers both.
 60,61,Check 1 papers and individual cue,Groups,5,,Use the first five minutes to return the closed packet and select a route.
 61,62,Selected transfer slip and cue,On your own,2,,Return privately at the start of groups from a pile. Include these two minutes in the ten for restoring rows.
+62,63,s04-X62,On your own,5,B,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+62,63,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+63,64,s04-X63,On your own,5,A,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+63,64,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+64,65,s04-X64,On your own,5,A,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+64,65,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+65,66,s04-X65,On your own,5,A,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+65,66,s04-X65,On your own,5,F,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+65,66,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+66,67,s04-X66,On your own,5,A,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+66,67,s04-X66,On your own,5,B,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+66,67,s04-X66,On your own,5,F,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+66,67,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+67,68,s04-X67,On your own,5,B,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+67,68,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+68,69,s04-X68,On your own,5,A,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+68,69,s04-X68,On your own,5,B,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+68,69,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+69,70,s04-X69,On your own,5,F,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+69,70,s04-X69,On your own,5,B,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+69,70,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+70,71,s04-X70,On your own,5,H,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+70,71,s04-X70,On your own,5,I,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+70,71,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+71,72,s04-X71,On your own,5,E,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+71,72,s04-X71,On your own,5,G,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+71,72,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+72,73,s04-X72,On your own,5,E,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+72,73,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+73,74,s04-X73,On your own,5,D,Return a private cue to each child. Retry in this slot. Use whole class at 11 misses.
+73,74,Practice hearing roster,Partners,0,,Hear six more at 45 seconds each. Record turns and passes.
+74,75,s04-X74,Together,5,C,Private folder retry in first waiting round. Group one uses round two within Together.
+74,75,s04-X74,Together,5,E,Private folder retry in first waiting round. Group one uses round two within Together.
+75,76,Fact Strategy Record s04-P75-1 s04-P75-2 s04-P75-3 s04-P75-4 s04-P75-5 s04-P75-6 s04-P75-7 s04-P75-8 s04-P75-9 s04-P75-10 s04-P75-11 s04-P75-12,Clean-up,0,,Written feedback and seven minutes for revision on day 75. Score retained work only after class.
+75,77,s04-X75,Groups,0,J,Inside the five-minute feedback packet. Replace repeated targets privately.
+76,77,End-of-unit assessment feedback,Groups,5,,Return all components including Fact Strategy Record and personal choice. Mark one repair.
+77,78,Selected transfer slip,On your own,2,,Return privately after hook and retrieval with one cue for open needs.

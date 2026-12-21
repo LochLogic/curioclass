@@ -662,3 +662,77 @@ sC-P61-X2,16 only,8*2,16,E,Omits the stem.
 sC-P61-X3,800,,,F,Uses hundreds.
 sC-P61-X4,600 without comparing,,,G,Takes the lower endpoint automatically.
 sC-P61-X5,960 alone is nearer,,,H,Denies a tie.
+s04-X62,30,35-5,30,B,Removes one group only.
+s04-X63,8 baskets of 4.,,,A,Switches group roles.
+s04-X64,Flags per row.,,,A,Switches group roles.
+s04-X65,Share 100 pins among ten hats. How many per hat?,,,A,Switches group roles.
+s04-X66,8 ÷ 40,,,F,Reverses division.
+s04-X66,40 − 8,,,B,Removes one group only.
+s04-X67,35,42-7,35,B,Removes one group only.
+s04-X68,20 tags,30-10,20,B,Removes one group only.
+s04-X68,3 stitches per tag,,,A,Switches group roles.
+s04-X69,4 ÷ 36 = 9,,,F,Reverses division.
+s04-X69,36 ÷ 4 = 32,36-4,32,B,Removes one group only.
+s04-X70,Only two more because we moved two rows.,,,H,Uses the addition step for products.
+s04-X70,Eight is the pattern.,,,I,Restates the pattern.
+s04-X71,6 × 2 + 4 = 16,6*2+4,16,E,Drops a factor on one part.
+s04-X71,42 with one repeated column,6*7,42,G,Repeats a tile or column.
+s04-X72,32 + 4 = 36,32+4,36,E,Drops a factor on one part.
+s04-X73,2 × (3 + 5) = 16,2*(3+5),16,D,Changes the operation.
+s04-X74,Add the factors for 18.,9+9,18,C,Adds factors.
+s04-X74,Multiply only the first part of a split.,,,E,Drops a factor on one part.
+s04-X75,6 × 8 twice.,,,J,Duplicates a target.
+s04-E1ai,9 groups of 6,,,A,Switches group roles.
+s04-E1aii,54 − 6 = 48,54-6,48,B,Removes one group only.
+s04-E1aiii,Folders,,,A,Switches group roles.
+s04-E1bi,6 groups of 9,,,A,Switches group roles.
+s04-E1bii,54 − 6 = 48,54-6,48,B,Removes one group only.
+s04-E1biii,Cards per folder,,,A,Switches group roles.
+s04-E2a,64,72-8,64,B,Removes one group only.
+s04-E2b,Take away eight once.,,,B,Removes one group only.
+s04-E3a,10,3+7,10,C,Adds factors.
+s04-E3b,13,2*4+5,13,C,Adds factors.
+s04-E3br,2 × (4 + 5) = 18,2*(4+5),18,D,Changes the operation.
+s04-E3cp,45 + 3 = 48,45+3,48,E,Drops a factor on one part.
+s04-E3cd,9 ÷ 72,,,F,Reverses division.
+s04-E4a,24 tiles with a doubled column.,3*8,24,G,Repeats a tile or column.
+s04-E4d,12 + 3 = 15,12+3,15,E,Drops a factor on one part.
+s04-E4e,Count the seam column twice.,,,G,Repeats a tile or column.
+s04-E5aiii,It repeats.,,,I,Restates the pattern.
+s04-E5bi,21,20+1,21,H,Uses the addition step for products.
+s04-E5bii,1,,,H,Uses the addition step for products.
+s04-E5biii,It repeats.,,,I,Restates the pattern.
+s04-P75-1,14,6+8,14,C,Adds factors.
+s04-E6a,14,6+8,14,C,Adds factors.
+s04-P75-2,16,9+7,16,C,Adds factors.
+s04-E6b,16,9+7,16,C,Adds factors.
+s04-P75-3,11,4+7,11,C,Adds factors.
+s04-E6c,11,4+7,11,C,Adds factors.
+s04-P75-4,11,8+3,11,C,Adds factors.
+s04-E6d,11,8+3,11,C,Adds factors.
+s04-P75-5,8,0+8,8,C,Adds factors.
+s04-E6e,8,0+8,8,C,Adds factors.
+s04-P75-6,10,1+9,10,C,Adds factors.
+s04-E6f,10,1+9,10,C,Adds factors.
+s04-P75-7,42,48-6,42,B,Removes one group only.
+s04-E6g,42,48-6,42,B,Removes one group only.
+s04-P75-8,54,63-9,54,B,Removes one group only.
+s04-E6h,54,63-9,54,B,Removes one group only.
+s04-P75-9,24,28-4,24,B,Removes one group only.
+s04-E6i,24,28-4,24,B,Removes one group only.
+s04-P75-10,16,24-8,16,B,Removes one group only.
+s04-E6j,16,24-8,16,B,Removes one group only.
+s04-P77-a,20,22-2,20,B,Removes one group only.
+s04-P77-as,11 bins,,,A,Switches group roles.
+s04-P77-b,30,33-3,30,B,Removes one group only.
+s04-P77-bf,3 ÷ 33,,,F,Reverses division.
+s04-P77-c,16,5+11,16,C,Adds factors.
+s04-P77-d,3 × (2 + 7) = 27,3*(2+7),27,D,Changes the operation.
+s04-P77-e,40 + 1 = 41,40+1,41,E,Drops a factor on one part.
+s04-P77-ed,10 + 4 = 14,10+4,14,E,Drops a factor on one part.
+s04-P77-eg,48 with a doubled column,4*12,48,G,Repeats a tile or column.
+s04-P77-h,1,,,H,Uses the addition step for products.
+s04-P77-h,It always does.,,,I,Restates the pattern.
+s04-P77-hi,It always does.,,,I,Restates the pattern.
+s04-P77-f,14,7+7,14,C,Adds factors.
+s04-P77-fq,42,49-7,42,B,Removes one group only.
