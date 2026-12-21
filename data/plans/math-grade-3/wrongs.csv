@@ -1286,3 +1286,74 @@ s06-P103-4,Two eighths must be longer.,,,G,Uses the larger count alone.
 s06-P103-5,"Yes, both have a two.",,,x,Matches numerals instead of lengths.
 s06-P103-6,Four sixths is longer.,,,G,Counts pieces of unequal sizes.
 s06-P103-7,"Yes, each has one part.",,,x,Ignores the sizes of the parts.
+s06-P104-1,24 for the product,,,M,Uses one fewer group of 8.
+s06-P104-1,256 for the quotient,32*8,256,N,Multiplies instead of finding the unknown factor.
+s06-P104-2,53 for the sum,,,O,Drops the new ten.
+s06-P104-2,86 for the difference,80+7-1,86,P,Reverses the ones.
+s06-P104-3,One eighth.,,,H,Changes only the whole count.
+s06-P104-4,One sixth.,,,H,Does not recount the selected panels.
+s06-P104-5,Two fourths.,,,H,Keeps the old selected count after grouping.
+s06-P104-6,Eight eighths reaches farther.,,,G,Uses the larger count alone.
+s06-P105-1,24 for the product,,,M,Uses one fewer group of 3.
+s06-P105-1,81 for the quotient,27*3,81,N,Multiplies instead of finding the unknown factor.
+s06-P105-2,35 for the sum,,,O,Drops the new ten.
+s06-P105-2,75 for the difference,70+9-4,75,P,Reverses the ones.
+s06-P105-3,Two eighths reaches farther.,,,G,Counts pieces without comparing sizes.
+s06-P105-4,Three sixths goes farther.,,,G,Ignores the shorter steps.
+s06-P105-5,Six thirds.,,,H,Keeps the old step count.
+s06-P105-6,Six sixths must go farther.,,,G,Compares only the counts.
+s06-P106-1,36 for the product,,,M,Uses one fewer group of 9.
+s06-P106-1,405 for the quotient,45*9,405,N,Multiplies instead of finding the unknown factor.
+s06-P106-2,44 for the sum,,,O,Drops the new ten.
+s06-P106-2,93 for the difference,90+6-3,93,P,Reverses the ones.
+s06-P106-3,One half step.,,,x,Stops before the whole ends.
+s06-P106-4,One sixth.,,,x,Names one step instead of the whole.
+s06-P106-5,Six whole jumps.,,,x,Counts halves as wholes.
+s06-P106-6,1/2 for two wholes.,,,I,Puts the whole count below.
+s06-P106-7,Four fourths make two wholes.,,,x,Stops after one group.
+s06-P107-1,6 for the product,,,M,Uses one fewer group of 3.
+s06-P107-1,27 for the quotient,9*3,27,N,Multiplies instead of finding the unknown factor.
+s06-P107-2,62 for the sum,,,O,Drops the new ten.
+s06-P107-2,56 for the difference,50+8-2,56,P,Reverses the ones.
+s06-P107-3,Greater than despite a shorter first run.,,,L,Reverses the sign.
+s06-P107-4,Only the starts matter.,,,K,Allows unequal wholes.
+s06-P107-5,A fourth is larger because four is larger.,,,J,Orders by the denominator.
+s06-P107-6,Compare the last pair by its ink.,,,K,Uses unequal wholes.
+s06-P107-7,More cuts mean longer pieces.,,,J,Treats a larger denominator as a larger part.
+s06-P108-1,"Four eighths first, though it reaches farthest.",,,x,Orders longest first.
+s06-P108-2,1/6 > 3/6 despite drawing a shorter first run.,,,L,Reverses the sign.
+s06-P108-3,Reuse one step from the shorter whole.,,,K,Mixes wholes.
+s06-P108-4,Keep the same sign when the larger run moves.,,,L,Does not change direction.
+s06-P109-1,9 for the product,,,M,Uses one fewer group of 9.
+s06-P109-1,162 for the quotient,18*9,162,N,Multiplies instead of finding the unknown factor.
+s06-P109-2,22 for the sum,,,O,Drops the new ten.
+s06-P109-2,43 for the difference,40+4-1,43,P,Reverses the ones.
+s06-P109-3,Sixths are bigger than fourths.,,,J,Uses whole-number order.
+s06-P109-4,Fourth is longer because four exceeds two.,,,J,Orders by denominator.
+s06-P109-5,1/3 < 1/4 because three is smaller.,,,J,Orders by denominator.
+s06-P109-6,2/6 < 2/8 because eight is larger.,,,J,Ignores size at a fixed count.
+s06-P110-1,The longer piece proves its fraction is greater.,,,K,Treats different wholes as equal.
+s06-P110-2,Only the shaded ends matter.,,,K,Ignores whole lengths.
+s06-P110-3,One sixth is greater because six exceeds three.,,,J,Uses the larger denominator.
+s06-P110-4,The top fraction wins because its shading reaches farther.,,,K,Judges by physical length alone.
+s06-P111-1,56 for the product,,,M,Uses one fewer group of 8.
+s06-P111-1,512 for the quotient,64*8,512,N,Multiplies instead of finding the unknown factor.
+s06-P111-2,72 for the sum,,,O,Drops the new ten.
+s06-P111-2,67 for the difference,60+8-1,67,P,Reverses the ones.
+s06-P111-3,The fourth wins because four exceeds two.,,,J,Orders by denominator.
+s06-P111-4,Greater than despite choosing the second length.,,,L,Reverses the sign.
+s06-P111-5,Greater because one ends farther right.,,,x,Compares positions from different starts.
+s06-P111-6,2/3 < 2/4 because four is greater.,,,J,Uses denominator order.
+s06-P111-7,5/8 < 3/8 despite showing more on the left.,,,L,Reverses the sign.
+s06-P111-8,Four eighths.,,,x,Includes an excluded endpoint.
+s06-P112-1,40 for the product,,,M,Uses one fewer group of 5.
+s06-P112-1,225 for the quotient,45*5,225,N,Multiplies instead of finding the unknown factor.
+s06-P112-2,35 for the sum,,,O,Drops the new ten.
+s06-P112-2,84 for the difference,80+6-2,84,P,Reverses the ones.
+s06-P112-3,The first step ends at zero.,,,D,Counts the starting point.
+s06-P112-4,Three sixths must exceed one half.,,,G,Counts unequal pieces.
+s06-P112-5,Less than despite more same-size parts.,,,L,Reverses the sign.
+s06-P114-1,21 for the product,,,M,Uses one fewer group of 3.
+s06-P114-1,72 for the quotient,24*3,72,N,Multiplies instead of finding the unknown factor.
+s06-P114-2,57 for the sum,,,O,Drops the new ten.
+s06-P114-2,73 for the difference,70+5-2,73,P,Reverses the ones.
