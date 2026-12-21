@@ -39,7 +39,7 @@ Accept a limit given under the separate line or stated in the paragraph. This pa
 
 ## s04-X149
 
-Because throwaway dishes add waste, visitors should use washable dishes where washing is available. The FAQ says the park declined to require disposable dishes because they generate waste.
+Keep the opening. Cross out the lunch sentence or mark a revision linking lunch to waste. Replace the last sentence with a supported close. For example, “Since disposable dishes add waste, choose washable dishes where washing is available.”
 
 Accept an ending within the waste evidence. The source gives no measured water savings. This passage awaits registration in the shared text set. Until the registry and cold copy are ready, use released material for unscored practice and leave this response pending.
 

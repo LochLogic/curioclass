@@ -719,7 +719,7 @@ from_day,to_day,what,where,minutes,error,note
 147,148,s04-X147,Return,5,AA,"Return a position or evidence cue for AA or AB on a different, released topic."
 148,149,s04-X148,Return,5,A,Return one A or AC cue. Reconnect a released detail to the point it supports.
 148,149,limits-talk turns,Revision,9,,Hear the final 12 named pupils for 45 seconds each before the device rotation.
-149,150,s04-X149,return,5,AD,Return a written cue for AD or AB during Setup and return. Try one released close.
+149,150,s04-X149,return,5,AD,Return the marked paragraph. Use a different released claim to retry a missing link or an unsupported close during Setup and return.
 152,153,"rereading turns, first makeups",Choice,9,,"Hear twelve named readers for 45 seconds each, using released print."
 152,154,"rereading turns, remaining makeups",rereading,9,,Hear the last twelve named readers for 45 seconds each during parallel reading.
 153,154,s04-A153A,Return,5,AF,Use the shared five minutes for the private cue and locate the corrected leaflet. The closing response remains on day 156.
