@@ -230,23 +230,23 @@ science-grade-7,u03-4,,model,"atom account: each atom kind counted across food, 
 science-grade-7,u03-4,,case,"invented food-combustion mass and gas records (cracker, bread)","day 59; supplied, nothing burned",planned,
 science-grade-7,u03-5,,model,"consensus six-system model (digestive, circulatory, respiratory, excretory, muscular, nervous)",day 63; carried to unit 4,planned,
 science-grade-7,u03-5,,case,young fox simplified model records (item 4),day 64 assessment only,planned,
-science-grade-7,u02-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control","review of science-grade-6 u02-3, planned only; extended to reaction systems day 27",planned,yes
-science-grade-7,u02-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-6 u02-1, planned only; day 25",planned,yes
-science-grade-7,u02-1,,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-6 u02-6 day 46; set day 26, refined day 33",planned,yes
-science-grade-7,u02-1,,term,temperature: a reading of the average motion of a sample's particles,"review of science-grade-6 u02-4 day 39; day 24 retrieval",planned,no
-science-grade-7,u02-1,,model,"class energy model: meal-heater system poster with boundary and energy arrows, revised day 28 (second color) and day 34 (third color, unwanted transfers)","begins day 25; review of science-grade-6 u02-1 class system model, planned only",planned,
-science-grade-7,u02-1,,case,"meal heater observation sequence and hand-warmer record, printed from the base records; heater never opened or run in class","days 24, 27, 28; hydrogen escape read from the base teacher record",planned,
-science-grade-7,u02-1,,case,"exit cases, invented for practice: self-warming soup can, glove warming pad, cocoa mug warmer sketch, printed-claim pouch, sealed process in a water cup",E24 to E28; keep out of later practice,planned,
-science-grade-7,u02-1,,routine,design question board: questions sorted into what it does and how could we design one,"starts day 24, returns days 28, 33, 41",planned,
-science-grade-7,u02-2,,investigation,"warming and cooling trials: 2 grams calcium chloride and 2 grams ammonium chloride each in 30 milliliters water, probe readings at minutes 0, 2, 4, 6, repeated day 30","days 29, 30; printed invented record is the fallback",planned,
-science-grade-7,u02-2,,investigation,"amount trials: 1, 2 and 3 grams calcium chloride in 30 milliliters, equal 2-minute intervals",day 31,planned,
-science-grade-7,u02-2,,material,"calcium chloride and ammonium chloride, teacher-portioned small amounts",first handled day 29 by the glove-wearer; goggles for all,planned,
-science-grade-7,u02-2,,material,"non-glass digital probe thermometer, 0.1 degree step",first handled day 29,planned,
-science-grade-7,u02-2,,routine,"lab roles in groups of three: glove-wearer, probe reader, recorder, rotated each trial day","days 29 to 31, 35, 39, 40",planned,
-science-grade-7,u02-2,,term,"constraint: a limit the design must stay within, such as most grams allowed",taught day 33,planned,yes
-science-grade-7,u02-2,,term,constant ratio: the same quotient (rise per gram) in every row of a table,"day 31 bridge from a worked grade 6 ratio table, practiced day 32; math 7 proportional tables end day 33",planned,yes
-science-grade-7,u02-2,,model,"data graph: target temperature against time, one line per group per process","begins day 29; review of science-grade-6 s02 data-graph, planned only",planned,
-science-grade-7,u02-2,,case,"exit cases, invented for practice: processes P and Q, processes R and S, water-amount cups, 1-2-4 gram table, model-heater user 21 to 26 degrees",E29 to E33,planned,
+science-grade-7,u02-1,25,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control","review of science-grade-6 u02-3, planned only; extended to reaction systems day 27; review of science-grade-6 u02-3 day 31",written,yes
+science-grade-7,u02-1,25,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-6 u02-1, planned only; day 25; review of science-grade-6 u02-1 day 20",written,yes
+science-grade-7,u02-1,26,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-6 u02-6 day 46; set day 26, refined day 33; review of science-grade-6 u02-6 day 46",written,yes
+science-grade-7,u02-1,24,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-6 u02-4 day 39; day 24 retrieval; review of science-grade-6 u02-4 day 39,written,no
+science-grade-7,u02-1,25,model,"class energy model: meal-heater system poster with boundary and energy arrows, revised day 28 (second color) and day 34 (third color, unwanted transfers)","begins day 25; review of science-grade-6 u02-1 class system model, planned only; review of science-grade-6 u02-1 day 18",written,
+science-grade-7,u02-1,24,case,"meal heater observation sequence and hand-warmer record, printed from the base records; heater never opened or run in class","days 24, 27, 28; hydrogen escape read from the base teacher record; Day 24 sequence only. Grain comparisons follow on day 27.",written,
+science-grade-7,u02-1,28,case,"exit cases, invented for practice: self-warming soup can, glove warming pad, cocoa mug warmer sketch, printed-claim pouch, sealed process in a water cup",E24 to E28; keep out of later practice; Set complete day 28. Individual cases dated separately.,written,
+science-grade-7,u02-1,24,routine,design question board: questions sorted into what it does and how could we design one,"starts day 24, returns days 28, 33, 41; review of science-grade-7 u01-2 day 10",written,
+science-grade-7,u02-2,29,investigation,"warming and cooling trials: 2 grams calcium chloride and 2 grams ammonium chloride each in 30 milliliters water, probe readings at minutes 0, 2, 4, 6, repeated day 30","days 29, 30; printed invented record is the fallback; Read the separate 10 mL water target only.",written,
+science-grade-7,u02-2,31,investigation,"amount trials: 1, 2 and 3 grams calcium chloride in 30 milliliters, equal 2-minute intervals",day 31; Use separate target readings and vary only calcium chloride mass.,written,
+science-grade-7,u02-2,29,material,"calcium chloride and ammonium chloride, teacher-portioned small amounts",first handled day 29 by the glove-wearer; goggles for all; Separate stocks and waste.,written,
+science-grade-7,u02-2,29,material,"non-glass digital probe thermometer, 0.1 degree step",first handled day 29; Probe reads the target.,written,
+science-grade-7,u02-2,29,routine,"lab roles in groups of three: glove-wearer, probe reader, recorder, rotated each trial day","days 29 to 31, 35, 39, 40; Only one gloved handler per trio.",written,
+science-grade-7,u02-2,33,term,"constraint: a limit the design must stay within, such as most grams allowed",taught day 33; review of science-grade-6 u02-6 day 46,written,yes
+science-grade-7,u02-2,32,term,constant ratio: the same quotient (rise per gram) in every row of a table,"day 31 bridge from a worked grade 6 ratio table, practiced day 32; math 7 proportional tables end day 33; Compute rise before dividing by grams.",written,yes
+science-grade-7,u02-2,29,model,"data graph: target temperature against time, one line per group per process","begins day 29; review of science-grade-6 s02 data-graph, planned only; review of science-grade-6 u02-1 day 19",written,
+science-grade-7,u02-2,33,case,"exit cases, invented for practice: processes P and Q, processes R and S, water-amount cups, 1-2-4 gram table, model-heater user 21 to 26 degrees",E29 to E33; Set complete day 33. Individual cases dated separately.,written,
 science-grade-7,u02-3,,model,"input-output trial table: inputs (amount, sleeve, lid) and target temperature at set minutes, predicted and measured columns apart","begins day 35, used days 37, 38, 41",planned,
 science-grade-7,u02-3,,investigation,"insulated cup device: warming compartment of 30 milliliters around a separate 10-milliliter target cup, first timed trial",built day 35 by ten groups; unscored baseline for item 3,planned,
 science-grade-7,u02-3,,routine,"named participation record: each child's construction contribution and own reading, marked on the class list","day 35, again days 39 and 40",planned,
@@ -553,3 +553,61 @@ science-grade-7,u01-4,21,skill,match a complete molecular model to all respondin
 science-grade-7,u01-4,22,none,Unit 1 end-of-unit assessment,No new teaching.,written,
 science-grade-7,u01-4,23,case,"white powders and closed samples, change records, water inventory and receptor pairs",Invented repair examples before the fresh sheets.,written,
 science-grade-7,u01-4,23,skill,integrate combination trials with bounded mass and qualified gas evidence,Close the bath-bomb question without claiming a direct gas identification.,written,
+science-grade-7,u02-1,24,text,Meal heater observations: separate meal and heater thermometer series,"Source U2A, two distinct records.",written,
+science-grade-7,u02-1,24,model,particle motion in a warming liquid,review of science-grade-7 u01-3 day 15,written,
+science-grade-7,u02-1,24,term,reaction evidence from substance properties,review of science-grade-7 u01-3 day 14,written,no
+science-grade-7,u02-1,24,term,design problem,review of science-grade-3 u02-2 day 25,written,no
+science-grade-7,u02-1,24,skill,turn a timed user need into a design problem question,Distinguish a proposal from a reading.,written,
+science-grade-7,u02-1,24,case,motion retrieval for a warming liquid without product data,Invented for practice.,written,
+science-grade-7,u02-1,24,case,self-warming soup can with delayed use,"Invented exit, day 24 only.",written,
+science-grade-7,u02-1,25,term,insulator,review of science-grade-6 u02-6 day 46,written,no
+science-grade-7,u02-1,25,notation,solid matter and dashed energy arrows,review of science-grade-6 u02-1 day 18,written,
+science-grade-7,u02-1,25,model,design inputs as chosen settings and outputs as measured results,Build a testable row linked to a need.,written,
+science-grade-7,u02-1,25,case,"First user need, short burst and steady predictions",Invented for practice.,written,
+science-grade-7,u02-1,25,case,warm cup retrieval with cooler air,review of science-grade-6 u02-6 day 46,written,
+science-grade-7,u02-1,25,case,"glove with warming pad, hand and outside air",Invented exit only.,written,
+science-grade-7,u02-1,25,skill,compare internal and crossing paths as a boundary moves,Keep the energy direction fixed.,written,
+science-grade-7,u02-1,26,term,prototype,review of science-grade-6 u02-6 day 46,written,no
+science-grade-7,u02-1,26,model,design cycle for a heater with a separate target,review of science-grade-6 u05-3 day 126,written,
+science-grade-7,u02-1,26,routine,"criteria chart for amount, time and target temperature",Keep proposals for day 33.,written,
+science-grade-7,u02-1,26,skill,link a proposed heater feature to a test on a personal mat,Plan a comparison before any testing.,written,
+science-grade-7,u02-1,26,case,"first water target proposal, 23 degrees at six minutes",Invented paper example.,written,
+science-grade-7,u02-1,26,case,cocoa mug warmer sketch and pack mass,Invented exit only.,written,
+science-grade-7,u02-1,27,routine,prediction and measurement sort,Separate expectations from probe readings.,written,
+science-grade-7,u02-1,27,term,control,review of science-grade-6 u02-1 day 21,written,no
+science-grade-7,u02-1,27,term,property profile,review of science-grade-7 u01-2 day 7,written,no
+science-grade-7,u02-1,27,model,claim-evidence-reasoning for possible reaction and transfer,review of science-grade-7 u01-4 day 18,written,
+science-grade-7,u02-1,27,text,Grain records for a water-activated heater and air-exposed hand warmer,"U2A, rounded readings and visible changes.",written,
+science-grade-7,u02-1,27,case,black hand-warmer grains changing to red-orange clumps,Compare with heater observations.,written,
+science-grade-7,u02-1,27,skill,separate thermal evidence over time from product identification,Compare changes with the evidence a matched control would supply.,written,
+science-grade-7,u02-1,27,case,advertised pouch with unchanged paired cup readings,Invented exit only.,written,
+science-grade-7,u02-1,28,text,Gas evidence identifying escaping hydrogen,"U2A, absent from starting materials as a gas.",written,
+science-grade-7,u02-1,28,term,hydrogen in a new gaseous product,review of science-grade-7 u01-4 day 18,written,no
+science-grade-7,u02-1,28,model,class energy model revised for the reacting heater and surroundings,review of science-grade-7 u02-1 day 25,written,
+science-grade-7,u02-1,28,notation,solid matter path for hydrogen alongside dashed energy paths,review of science-grade-6 u02-1 day 18,written,
+science-grade-7,u02-1,28,skill,use gas identity to justify a reaction while tracing energy separately,Temperature evidence alone remains insufficient.,written,
+science-grade-7,u02-1,28,case,sealed process warming surrounding water with matched cup,Invented exit only.,written,
+science-grade-7,u02-2,29,term,dissolution,review of science-grade-6 u04-5 day 113,written,no
+science-grade-7,u02-2,29,text,Dissolving evidence and recovered solid properties,Invented comparison with day 28 gas evidence.,written,
+science-grade-7,u02-2,29,text,Backup trials with separate target measurements simulated for practice,Mask future rows. Never record as observed.,written,
+science-grade-7,u02-2,29,skill,compare release and absorption of energy during physical dissolution,Use matched conditions and distinguish from reaction evidence.,written,
+science-grade-7,u02-2,29,case,two unfamiliar water samples with processes P and Q,Invented exit only.,written,
+science-grade-7,u02-2,30,investigation,repeat matched warming and cooling trials with rotated jobs,review of science-grade-7 u02-2 day 29,written,
+science-grade-7,u02-2,30,skill,rank processes by sustained target warming across repeated traces,Compare corresponding times and preserve discrepancies.,written,
+science-grade-7,u02-2,30,case,repeated R and S records with a late requirement,Invented exit only.,written,
+science-grade-7,u02-2,31,term,variable,review of science-grade-6 u05-2 day 120,written,no
+science-grade-7,u02-2,31,case,"Ratio bridge, unit cost of two lots of labels",Invented for practice.,written,
+science-grade-7,u02-2,31,skill,compare two costs per label with division in the same order,Worked bridge to rise per gram.,written,
+science-grade-7,u02-2,31,model,pooled graph of minute 4 rise against salt mass,Show repeated points and distinguish simulated rows.,written,
+science-grade-7,u02-2,31,routine,pool equal-interval records by assigned mass,Keep failures apart from substitutes.,written,
+science-grade-7,u02-2,31,case,three water volumes at fixed salt mass and matched stirring,Invented exit only.,written,
+science-grade-7,u02-2,32,notation,°C/g for degrees Celsius of rise per gram,Use one fixed comparison time.,written,
+science-grade-7,u02-2,32,text,"Rise comparisons, four invented series with two middle-row breaks",Sets A through D on paper.,written,
+science-grade-7,u02-2,32,case,"Single changes in mass, wrap fit and layers",Mark one varied setting per plan.,written,
+science-grade-7,u02-2,32,skill,justify a controlled next trial from timed evidence beyond the peak,Use the pooled table and a whole gram mass.,written,
+science-grade-7,u02-2,32,case,rise table with a final break at four grams,Invented paper exit only.,written,
+science-grade-7,u02-2,33,term,criterion for a separate target at the time of use,review of science-grade-7 u02-1 day 26,written,no
+science-grade-7,u02-2,33,text,User cards for demonstrator and supply manager sharing a device,Invented for practice.,written,
+science-grade-7,u02-2,33,model,"refined chart of timed target temperature, starting conditions, separation and mass cap",review of science-grade-7 u02-1 day 26,written,
+science-grade-7,u02-2,33,skill,check a proposed criterion against one trial without lowering the user requirement,Qualify unmatched starts.,written,
+science-grade-7,u02-2,33,case,heater user with a five-minute deadline and two masses,Invented exit only.,written,

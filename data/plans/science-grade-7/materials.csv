@@ -14,12 +14,12 @@ class chart of observations,3,3 4,classroom wall,class,one chart merging each gr
 question slips,4,4,teacher table,group,a few paper slips for each group to post questions
 mass record cards,5,5 6,group folder,group,printed from records-day5.md; four records for each group of three; all closed readings invented for practice and said aloud to be invented
 vessel and collector card,6,6,group folder,group,printed from records-day6.md; the vessel and collector record and the three-model test grid; invented for practice and said aloud to be invented
-exit ticket,2,2 3 4 5 6 7 8 9 10 11 12 14 15 16 17 18 19 20 21 23,teacher folder,student,printed from the exit rows; paper path; day 1 is the group observation sheet instead
+exit ticket,2,2 3 4 5 6 7 8 9 10 11 12 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 33,teacher folder,student,printed from the exit rows; paper path; day 1 is the group observation sheet instead
 record sheet,1,1 2 3 4 5 6,teacher folder,room,"one row for each student; readiness, exit ticks and error letters go here; support notes, never grades"
-family note,1,1,sent home,student,English and Spanish; nothing comes back to school
+family note,1,1 24,sent home,student,English and Spanish; nothing comes back to school
 hand-washing supplies,1,1 8 10,sink,room,"soap and towels; the teacher wipes the tray, collects waste for permitted disposal and rinses the cup"
 measuring cup marked at 25 mL,8,8 10,group kit,group,"a clear plastic cup or medicine cup with a 25 mL line, one in each of ten group kits for the 25 mL of water in every day 8 and day 10 trial; the teacher day 1 cup is marked at 50 mL"
-goggle wipes,3,3 8 10,teacher table,room,"goggle wipes, or a mild soap and water tub with paper towels, one for the class; goggles are dried before storage; between class periods the teacher or the first row wipes the goggles"
+goggle wipes,3,3 8 10 29 30 31,teacher table,room,"goggle wipes, or a mild soap and water tub with paper towels, one for the class; goggles are dried before storage; between class periods the teacher or the first row wipes the goggles"
 open-cup kit,8,8 10,supply bench,group,"Ten trays. Each has two open 250 mL plastic cups, two spoons and 100 mL water. Use 25 mL each trial. Teacher portions up to one eighth teaspoon per selected powder. One twist each of baking soda and citric acid on day 8, two each day 10. Separate rinse supply and waste container."
 trial safety supplies,8,8 10,wash stations,room,"Check labels, safety data sheets, sensitivities, eyewash and six wash points beforehand. Fitted splash goggles for everyone, wipes, soap and towels. Use records if protection or time fails."
 private feedback slips,7,7 8 9 10 11 12 14 15 16 17 18 19 20 23,teacher folder,student,Use written comments and one exit tick or letter. Keep assessment points separate.
@@ -78,7 +78,7 @@ Ratio bridge,31,31 32 33,section folder,student,ratio.md. Cover the temperature 
 Single changes,32,32,section folder,student,plans.md. 
 Rise comparisons,32,32,section folder,student,rates.md. 
 User cards,33,33 34 35 36 37 38 39 40,section folder,group,users.md. 
-Practice notes for the teacher,25,25 27 31 32,section folder,room,key-rates.md. Teacher only.
+Practice notes for the teacher,25,25 27 31 32,section folder,room,courses/science-grade-7/u02-2/key-rates.md. Teacher only.
 Individual participation,35,35 36 39 40 41,section folder,group,participation.md. Teacher keeps ten rosters of three. Allow 20 seconds per fitting on day 35 and 15 on day 39.
 First build,35,35 36 37 38 39 40 41,section folder,student,baseline.md. 
 Device backups,35,35 36 37 38 39 40,section folder,group,devices.md. Mask later rows. Use the matching simulated pair for reasoning if a live design differs.
@@ -95,9 +95,9 @@ Practical scoring sheet,41,41,section folder,student,key-practical.md. Teacher o
 Private repair slip,41,41,section folder,student,feedback.md. Return privately after final marking.
 Unit 3 readiness,41,41,section folder,student,next.md. Collect for unit 3. Do not repeat on day 42.
 Unit 3 readiness notes,41,41,section folder,room,key-next.md. Three private copies for 30 students.
-Glove card,25,25,section folder,student,glove.md. Exit only. Issue with half slip.
+Glove card,25,25 26,section folder,student,glove.md. Exit only on first use. Issue with half slip. Return the same copy with feedback the next day.
 Cocoa sketch,26,26,section folder,student,cocoa.md. Exit only. Issue with half slip.
-Repeat card,30,30,section folder,student,repeat.md. Exit only. Issue with half slip.
+Repeat card,30,30 31,section folder,student,repeat.md. Exit only on first use. Issue with half slip. Return the same copy with feedback the next day.
 Rise card,32,32,section folder,student,rise.md. Exit only. Issue with half slip.
 Lunch box card,34,34,section folder,student,lunch.md. Exit only. Issue with half slip.
 Trial grid,35,35,section folder,student,grid.md. Exit only. Issue with half slip.
