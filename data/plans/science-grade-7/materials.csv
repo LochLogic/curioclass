@@ -20,3 +20,42 @@ family note,1,1,sent home,student,English and Spanish; nothing comes back to sch
 hand-washing supplies,1,1,sink,room,"soap and towels; the teacher wipes the tray, collects waste for permitted disposal and rinses the cup"
 measuring cup marked at 25 mL,8,8 10,group kit,group,"a clear plastic cup or medicine cup with a 25 mL line, one in each of ten group kits for the 25 mL of water in every day 8 and day 10 trial; the teacher day 1 cup is marked at 50 mL"
 goggle wipes,3,3,teacher table,room,"goggle wipes, or a mild soap and water tub with paper towels, one for the class; goggles are dried before storage; between class periods the teacher or the first row wipes the goggles"
+open-cup kit,8,8 10,supply bench,group,"Ten trays. Each has two open 250 mL plastic cups, two spoons and 100 mL water. Use 25 mL each trial. Teacher portions up to one eighth teaspoon per selected powder. One twist each of baking soda and citric acid on day 8, two each day 10. Separate rinse supply and waste container."
+trial safety supplies,8,8 10,wash stations,room,"Check labels, safety data sheets, sensitivities, eyewash and six wash points beforehand. Fitted splash goggles for everyone, wipes, soap and towels. Use records if protection or time fails."
+private feedback slips,7,7 8 9 10 11 12 14 15 16 17 18 19 20 23,teacher folder,student,Use written comments and one exit tick or letter. Keep assessment points separate.
+paper response boards,11,11 17,section folder,student,"One sheet and marker per student, or show answers on paper."
+checkpoint response page,13,13 14,section folder,student,Print s01-P13-1 once on the student page beside the separate record. Return for correction.
+independent product,20,20 23,sealed folder,student,Print s01-E3 once on day 20 only. Release after practice. Return with comments on day 23.
+weathering assessment,22,22 23,sealed folder,student,Day 22 student page with s01-E1 and s01-E2. No second copy of the record or item 3.
+Which row separates the samples?,7,7,section folder,student,fresh-pair.md. 
+Three white powders,7,7 8 21,section folder,group,profiles.md. 
+Open cups on a tray,8,8 10,section folder,group,trial-steps.md. 
+What we saw in open cups,8,8 10,section folder,group,trials.md. Print a fresh copy each day.
+Replacement observations for day 8,8,8,section folder,group,fallback-8.md. Hold until needed.
+Replacement observations for day 10,10,10,section folder,group,fallback-10.md. Hold until needed.
+Track the separated material,9,9,section folder,student,recover.md. 
+Four trials with water,9,9 10,section folder,student,plan.md. Give pairs and trios extra planning copies. Retain one agreed plan per trio.
+Plan swap,9,9,section folder,group,checklist.md. 
+After separation,10,10,section folder,student,separation.md. 
+Which records conflict?,11,11,section folder,student,gas-grid.md. Also ten trio copies. Turn shared grids over before individual work.
+Three runs against Amber,12,12,section folder,group,runs.md. 
+Claim and evidence for day 12,12,12,section folder,student,claim.md. 
+Claim and evidence for day 17,17,17,section folder,student,claim.md. 
+U and V checkpoint table,13,13 14,section folder,student,checkpoint.md. Keep with response page.
+Particle pieces,14,14 15,section folder,group,pieces.md. Cut before class and store in envelopes.
+Particles across a boundary,14,14 15,section folder,group,mat.md. 
+Water under two treatments,15,15,section folder,student,water.md. 
+Heating and cooling records,16,16 17,section folder,student,sort.md. 
+Water comparison,17,17,section folder,student,treatments.md. 
+Why did the water model change?,18,18,section folder,student,water-model.md. 
+Atom cards,18,18 19 20,section folder,group,atoms.md. Teacher cuts ten sets before use. Keep each in its own envelope.
+Groups and repeating patterns,18,18 19 20,section folder,group,atom-mat.md. Copy before changing the arrangement.
+What remained after fizzing?,20,20,section folder,student,outputs.md. 
+From liquid to nose,21,21,section folder,student,odor-route.md. 
+From nose to brain,21,21,section folder,student,odor-signals.md. 
+Receptor pattern cards,21,21,section folder,student,receptors.md. Cut one set per student and collect in envelopes.
+Matching odor records,21,21,section folder,student,matching.md. 
+Fresh check for identification,23,23,section folder,student,recheck-identification.md. One priority only.
+Fresh check for change,23,23,section folder,student,recheck-change.md. One priority only.
+Fresh check for conservation,23,23,section folder,student,recheck-conservation.md. One priority only.
+Fresh check for receptors,23,23,section folder,student,recheck-receptors.md. One priority only.
