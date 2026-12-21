@@ -48,3 +48,17 @@ The 30-student schedule works for the timed interviews (30 × 80 seconds = 40 mi
 I checked the readiness and assessment arithmetic and date keys. For example, 6 of 24 gives 25%, 18 of 24 gives 75%, 48 of 80 gives 60%, and 28 of 32 gives 87.5%. The ledgers distinguish written Exploration entries from planned Pathways entries. Source coverage was checked against field 10. The unit records alternate youth guidance for the two unavailable pages. Local rules, selected field extracts, actual paper packets, page lengths and classroom marking speed cannot be verified from these plans. No day files or source tables were inspected.
 
 The pre-read course gate exited 0 and stored the baseline. It reported 68 existing orphan lines and no new lines. The runner handles the post-read gate.
+
+## Fixes applied (2026-12-15)
+
+1. Applied. Reserved five minutes to collect the full workplace set on 72 and five at each opening on 73 and 74 to correct the preceding field work. Kept separate revision cues for 77.
+2. Applied. Added private two-card written practice beyond 30 on 76 or folded 75. Each student seals E76 before individual teacher feedback and receives it before revising.
+3. Applied. Separated the six- and ten-loss calendars by roster. Four panels fit by combining 83/85 for six losses and also distributing 89 across 81 and 88 for ten.
+4. Applied. Sequenced provisional effects, paired returns on 84, the marked log and coverage cue on 86/87 and the new handoff correction on 88.
+5. Applied. Rebudgeted s05 and the section for five-minute workplace collection and a five-minute correction before interview practice. Kept the separate return on 73 where applicable.
+6. Applied. Distinguished six lost meetings from ten in both calendars. Only the latter loss moves 74 to 70. Both retain 73 and 76.
+7. Applied. Required an evidence link in E70 and reasoned defenses on Trial 10/O and Fit 3/K. Clarified both timing facts in the latter.
+8. Applied. Kept the numbered-image hook and replaced the overlapping teacher samples with an invented costume crew history.
+9. Applied. Labeled control and attitude as written Exploration reviews and identified the Pathways criterion and skills log reviews as planned only.
+10. Applied. Withheld keys at setup. Free row monitors distribute them only after all answers close at minute 16.
+11. Applied. Indexed draft criteria, tabbed revisions and placed short responses with the strip. Added a five-packet timing check and a second marking block when needed.

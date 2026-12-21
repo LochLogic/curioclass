@@ -64,3 +64,22 @@ The ordinary packet rounds allow 22.5 minutes for 15 individual checks in 23 min
 Filtered CTE ledger checks distinguish written Exploration work from planned-only Pathways references. Examples include Exploration u03-1 day 34 for the second trial, u05-1 day 65 for combining and testing, u06-1 days 73, 75 and 80 for open jobs, assumptions and steering habits, and u07-1 day 89 for desk checks. The studio hourly table, traveling crew posts and goal change log have planned Pathways rows. No unsupported claim of completed Pathways teaching surfaced.
 
 I checked source attribution against unit field 10. Local figures, program details, rights for future profiles, final print load and actual classroom pace remain unverified. No source CSV, day file or other unit was opened. The day 43 and day 68 endpoints and the exact Unit 5 readiness sheet fall outside this read. The existing publisher PDF browser-check note at `s01.md:159` remains with the unit. No new source checks were filed.
+
+## Fixes applied (2026-12-15)
+
+1. Applied. Moved contrast E to the E45 return. Day 45 models one classification with the earnings rows covered.
+2. Applied. Budgeted combined 58/59 and 61/62, including device turns, independent slips, dated traces and written returns.
+3. Applied. Replaced the third-turn requirement in s02 and u02-1 with shared planning and ten simultaneous prepared first presenters after reteaching.
+4. Applied. Supplied 26 independent E12 letter cases, shape boundaries, keys and matching day 13 correction cues.
+5. Applied. Moved readiness to minute zero on 14 and integrated the E13 correction into route work, preserving task time, cleanup and collection.
+6. Applied. Removed the supplied test from E2. The response must now provide a feasible dated check on the filed request.
+7. Applied. Kept E18. Rebuilt E27 around a false-alarm limit and E36 around a changed target across all field, leave-out and route versions.
+8. Applied. Added two independent D50 adjustments and a benchmark tolerance to all three slot 4 tickets. The combined estimate passes by a $1 difference within $50.
+9. Applied. Changed the practice winners and both eligibility tests. Kai's pair stays together only on item 11.
+10. Applied. Separated events and aims on 1, deferred the values verdict to 9, kept the three-sort comparison on 7 and placed the personal grouping and portfolio defenses after E7 and E10.
+11. Applied. All three explore comparisons now produce a provisional program step with dated evidence for marking and return before the full P2 defense.
+12. Applied. Added E41 and its shape and key. Guided rounds use unrelated fragments before the private rewrite with flagged evidence.
+13. Applied. Day 52 opens with a one-minute cue search, one-minute match and three-minute edit, verified as revision starts.
+14. Applied. Added the four written Exploration review references for pay, comparison talk and both habits in field 8.
+15. Applied. Recast the s01 caption and items 3, 6, 7 and 8 and s03 items 2, 3 and 8 to 10 as single responses with evidence fields. Retained the scoring requirements.
+16. Applied. Changed s02 D16 and s04 readiness 3 to single labeled entries with both required values.
