@@ -29,6 +29,9 @@ The status column says which.
 
 ## Open items for the fix pass
 
+On hold (Cory, 2026-12-21): the second draft went to her on 2026-12-21. Nothing here is acted on until her
+feedback on it is in; then both rounds go into one fix pass.
+
 1. Day 19 test: add 2-digit addition and subtraction items and a survey or graphing item.
 2. Record: offer a symbol option (great, fair, poor) on the quick record.
 3. Prep: list the prep per day and cut where we can.
