@@ -116,3 +116,71 @@ from_day,to_day,what,where,minutes,error,note
 37,38,s03-E4b-1,practice,1,M,Return together. One concurrent priority per learner. Keep all other written cues.
 37,38,s03-E4b-2,practice,1,N,Return together. One concurrent priority per learner. Keep all other written cues.
 37,38,s03-E4b-3,practice,1,G,Return together. One concurrent priority per learner. Keep all other written cues.
+39,40,s04-X39,own,5,A,Concurrent priorities. Return all cues together. One independent retry per learner.
+39,40,s04-X39b,own,5,Z,Concurrent priorities. Return all cues together. One independent retry per learner.
+40,41,s04-X40,own,10,B,Concurrent priorities. Return all cues together. One independent retry per learner.
+41,42,s04-X41a,own,4,C,Concurrent priorities. Return all cues together. One independent retry per learner.
+41,42,s04-X41b,own,3,D,Concurrent priorities. Return all cues together. One independent retry per learner.
+41,42,s04-X41c,own,3,X,Concurrent priorities. Return all cues together. One independent retry per learner.
+42,43,s04-X42a,own,5,C,Concurrent priorities. Return all cues together. One independent retry per learner.
+42,43,s04-X42b,own,5,D,Concurrent priorities. Return all cues together. One independent retry per learner.
+43,44,s04-X43,own,10,E,Concurrent priorities. Return all cues together. One independent retry per learner.
+44,45,s04-X44a,own,3,P,Concurrent priorities. Return all cues together. One independent retry per learner.
+44,45,s04-X44b,own,3,O,Concurrent priorities. Return all cues together. One independent retry per learner.
+44,45,s04-X44c,own,4,AF,Concurrent priorities. Return all cues together. One independent retry per learner.
+45,46,s04-X45,own,10,F,Concurrent priorities. Return all cues together. One independent retry per learner.
+46,47,s04-X46,own,10,V,Concurrent priorities. Return all cues together. One independent retry per learner.
+47,48,s04-X47,own,10,G,Concurrent priorities. Return all cues together. One independent retry per learner.
+48,49,s04-X48,own,10,R,Concurrent priorities. Return all cues together. One independent retry per learner.
+49,50,s04-X49,own,10,I,Concurrent priorities. Return all cues together. One independent retry per learner.
+50,51,s04-X50,own,10,AC,Concurrent priorities. Return all cues together. One independent retry per learner.
+51,52,s04-X51,own,10,C,Concurrent priorities. Return all cues together. One independent retry per learner.
+52,54,s04-X52a,Return,0,AD,Return within day 52 Exit ticket after six minutes. File both attempts. Confirm remaining priority privately on 54.
+52,54,s04-X52b,Return,0,N,Return within day 52 Exit ticket after six minutes. File both attempts. Confirm remaining priority privately on 54.
+53,54,s04-E1a-1,Return,1,AH,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1a-2,Return,1,Z,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1a-3,Return,1,A,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1a-4,Return,1,Z,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1b-1,Return,1,B,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1b-2,Return,0,AH,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1b-3,Return,0,AH,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1b-4,Return,0,B,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E1b-5,Return,0,J,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2a-1,Return,0,W,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2a-2,Return,0,AI,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2b-1,Return,0,X,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2b-2,Return,0,D,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2c-1,Return,0,C,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2c-2,Return,0,AI,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2c-3,Return,0,AI,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E2c-4,Return,0,L,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3a-1,Return,0,AG,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3a-2,Return,0,N,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3a-3,Return,0,E,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3b-1,Return,0,P,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3b-2,Return,0,N,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3c-1,Return,0,O,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3c-2,Return,0,N,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3d-1,Return,0,F,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3d-2,Return,0,U,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3d-3,Return,0,U,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3e-1,Return,0,N,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E3e-2,Return,0,AE,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4a-1,Return,0,AA,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4a-2,Return,0,V,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4a-3,Return,0,R,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4a-4,Return,0,R,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-1,Return,0,AB,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-2,Return,0,AB,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-3,Return,0,B,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-4,Return,0,Q,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-5,Return,0,Q,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-6,Return,0,Q,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-7,Return,0,Q,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4b-8,Return,0,G,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4c-1,Return,0,AC,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+53,54,s04-E4c-2,Return,0,I,Return all together in five minutes. Use one priority per learner in the ten-minute parallel repair.
+54,55,s04-X54,opening,0,AC,Private comparison on 54. File written note at close. Deliver before class on 55 without lesson time.
+41,42,Loom retrieval,Warm-up,5,,Compare rates and opportunity costs. Collect an independent retry.
+50,51,Justice paragraph,Warm-up,1,,Return private comment.
+51,52,City judgment,Warm-up,1,,Return private written feedback.
