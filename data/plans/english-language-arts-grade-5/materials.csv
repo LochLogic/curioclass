@@ -7,7 +7,7 @@ evidence log,1,1 3 4 5 7 8 10 11 13 17 20 21 24 25 26 27 37,notebook,student,cou
 reading log,1,1 2 3 5 6 8 10 11 13 15 16 18 20 21 23 25 26 28 30 31 35 36 40,reading folder,student,"courses/english-language-arts-grade-5/u01-1/reading-log.md. Date, title, purpose and one detail."
 role card,1,1 3 7 10 11 12 13 20 36 41,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/role-card.md. Three roles, agreed turns, private pass and return to the page."
 chapter map,2,2 3 5 6 7 8 10 11 13 14 15 16 17 18 19 20 21 23 24 29,reading folder,student,courses/english-language-arts-grade-5/u01-1/chapter-map.md. Use released passages only. Put a neutral bridge over held spans.
-rereading feedback card,2,2 4 7 9 12 14 17 19 22 24 27 29 32 34 36 37 39 42 44 47 49 52 54 57 59 62 64 67 69 72 74 77 79 83,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/rereading-card.md. Purpose, phrase cue, accuracy, expression and a second reading on familiar print."
+rereading feedback card,2,2 4 7 9 12 14 17 19 22 24 27 29 32 34 36 37 39 42 44 47 49 52 54 57 59 62 64 67 69 72 74 77 79 83 84 87 89 92 94,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/rereading-card.md. Purpose, phrase cue, accuracy, expression and a second reading on familiar print."
 fall screen roster,2,2 3 5 6 8 10 11,teacher folder,room,"courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md. Six groups of five, ten minutes per group; day 11 for absences."
 private fall screen leaves,2,2 3 5 6 8 10 11,teacher envelope,room,Tomatoes opening in g5-u1-01 and separate target word card courses/english-language-arts-grade-5/u01-1/fall-word-card.md. Keep out of teaching copies.
 movable source cover,1,1 2 3 4 5 6 7 8 10 11 13 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 34 35 36 37,source envelope,student,courses/english-language-arts-grade-5/u01-1/source-cover.md. Remove only the cover for the named reading or evidence slot.
@@ -175,26 +175,26 @@ sealed D reading leaves,79,79 80,teacher envelope,student,"courses/english-langu
 publication page,79,79 80,dated folder,student,"courses/english-language-arts-grade-5/u02-9/publication-page.md, cover and linked contents then image and caption. No mark."
 closing folio inventory,80,80,teacher folder,student,courses/english-language-arts-grade-5/u02-9/folio-inventory.md. Give each student the filing page and all four reference sections. Date missing actions on the filing page. Keep the scored component record with the teacher.
 Unit 2 record continuation,65,65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80,teacher folder,room,Use courses/english-language-arts-grade-5/u02-6/record-continuation.md beside the existing courses/english-language-arts-grade-5/u02-1/record.md.
-unit record sheet,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123,teacher folder,room,"u03-1/record.md. Store marks separately from support, pending turns and unscored draft work."
-family note,84,84,take-home folder,student,u03-1/family.md. Print English and Spanish together.
-passage release record,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123,teacher folder,room,"u03-1/passage-release-record.md. Keep one master of held headings, sentences and echoes for all copies."
+unit record sheet,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123,teacher folder,room,"courses/english-language-arts-grade-5/u03-1/record.md. Store marks separately from support, pending turns and unscored draft work."
+family note,84,84,take-home folder,student,courses/english-language-arts-grade-5/u03-1/family.md. Print English and Spanish together.
+passage release record,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123,teacher folder,room,"courses/english-language-arts-grade-5/u03-1/passage-release-record.md. Keep one master of held headings, sentences and echoes for all copies."
 biography packets,84,84 85 86 87 88 89 90 91 92 93 94 96 97 98 99 100 102 103 104 105 106 107 108 109 110,reading folder,student,"Print released lines of g5-u3-01 only. Keep A, B and B2 separately sealed."
-segregation explainer leaves,84,84 89 102,reading folder,student,"Issue only the released g5-u3-06 lines. Fold the held agreement, integration bridge and opportunities paragraph separately."
-choice reading log,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,reading folder,student,u03-1/choice-reading-log.md. List actual on-file text and the passages released; note independent first readings separately.
-firsthand source cards,84,84,teacher envelope,pair,u03-1/firsthand-cards.md. Use the local two-voice retrieval on 84. Keep both cards out of exits.
-quotation and main idea chart,84,84 85 86 87 89,folio,student,u03-1/quotation-and-main-idea-chart.md. Use only released details and record an exact word with its source.
-event line,87,87 89 90 91 92 93,reading folder,student,"u03-1/event-line.md. Keep causes, effects and source lines distinct. Withdraw before the independent packet 10."
-A and T check leaves,88,88,sealed teacher envelope,student,"u03-1/tense-check-card.md. Open biography line 472 for 88D, followed later by the separate T card. Keep check work out of practice."
-first word transfer card,90,90 91,teacher envelope,student,u03-2/word-transfer-90.md. Give isolated words and marked sentences privately. Keep the first read unaided before spelling.
-numbered dictation lines,90,90 105,teacher envelope,student,u03-2/dictation-lines.md. Print numbered blank lines only. Remove word cards before speaking the words.
-private word transfer record,90,90 91 105 106,teacher folder,room,"u03-2/word-transfer-record.md. Mark isolated reading, reading in a sentence, and spelling separately."
-account and purpose chart,91,91 92 93 96 100,reading folder,student,u03-2/account-and-purpose-chart.md. Use released sources only. Separate an event date from the account date.
+segregation explainer leaves,84,84 85 89 102,reading folder,student,"Issue only the released g5-u3-06 lines. Fold the held agreement, integration bridge and opportunities paragraph separately."
+choice reading log,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,reading folder,student,courses/english-language-arts-grade-5/u03-1/choice-reading-log.md. List actual on-file text and the passages released; note independent first readings separately.
+firsthand source cards,84,84,teacher envelope,pair,courses/english-language-arts-grade-5/u03-1/firsthand-cards.md. Use the local two-voice retrieval on 84. Keep both cards out of exits.
+quotation and main idea chart,84,84 85 86 87 89,folio,student,courses/english-language-arts-grade-5/u03-1/quotation-and-main-idea-chart.md. Use only released details and record an exact word with its source.
+event line,87,87 89 90 91 92 93,reading folder,student,"courses/english-language-arts-grade-5/u03-1/event-line.md. Keep causes, effects and source lines distinct. Withdraw before the independent packet 10."
+A and T check leaves,88,88,sealed teacher envelope,student,"courses/english-language-arts-grade-5/u03-1/tense-check-card.md. Open biography line 472 for 88D, followed later by the separate T card. Keep check work out of practice."
+first word transfer card,90,90 91,teacher envelope,student,courses/english-language-arts-grade-5/u03-2/word-transfer-90.md. Give isolated words and marked sentences privately. Keep the first read unaided before spelling.
+numbered dictation lines,90,90 105,teacher envelope,student,courses/english-language-arts-grade-5/u03-2/dictation-lines.md. Print numbered blank lines only. Remove word cards before speaking the words.
+private word transfer record,90,90 91 105 106,teacher folder,room,"courses/english-language-arts-grade-5/u03-2/word-transfer-record.md. Mark isolated reading, reading in a sentence, and spelling separately."
+account and purpose chart,91,91 92 93 96 100,reading folder,student,courses/english-language-arts-grade-5/u03-2/account-and-purpose-chart.md. Use released sources only. Separate an event date from the account date.
 original game and timeline extracts,91,91 92 96 98 100 102 103 104 105 106 107 108 109 110,reading folder,student,Refer to registered g5-u3-03 and 04. Issue precisely the lines named in the release record.
-discussion notes,93,93 94 103 104 120,folio,student,"u03-2/discussion-notes.md. Record one cited preparation note, role, actual peer contribution and a conclusion."
-discussion listening tally,93,93 94 103 104 120,teacher folder,room,u03-2/discussion-listening-tally.md. Use staggered group turns. Mark public passes as pending while offering private turns.
-interschool completion slip,94,94 96,folio,student,u03-2/interschool-slip.md. Issue after collecting the concert exit. Return written feedback on 96.
+discussion notes,93,93 94 103 104 120,folio,student,"courses/english-language-arts-grade-5/u03-2/discussion-notes.md. Record one cited preparation note, role, actual peer contribution and a conclusion."
+discussion listening tally,93,93 94 103 104 120,teacher folder,room,courses/english-language-arts-grade-5/u03-2/discussion-listening-tally.md. Use staggered group turns. Mark public passes as pending while offering private turns.
+interschool completion slip,94,94 96,folio,student,courses/english-language-arts-grade-5/u03-2/interschool-slip.md. Issue after collecting the concert exit. Return written feedback on 96.
 B and B2 check leaves,95,95,sealed teacher envelope,student,Use 01:476 as the silent reading. Keep 01:480 on the teacher copy and read it live when needed.
-trial timeline and count display,95,95,sealed teacher envelope,student,u03-2/trial-timeline.md. Print or display with 95C only. Supply accessible row labels.
+trial timeline and count display,95,95,sealed teacher envelope,student,courses/english-language-arts-grade-5/u03-2/trial-timeline.md. Print or display with 95C only. Supply accessible row labels.
 argument map,97,97 98 99 102 103 104 105 106 107 108 109 110,folio,student,"u03-3/argument-map.md. Use one branch for named teaching practice, then reuse the blank map for unjudged planning."
 source detail slips,97,97 98 99,teacher envelope,pair,u03-3/source-detail-slips.md. Label one released detail with its source. Keep ready-made points and held cases off the slips.
 modern testimony explanation,97,97 98 99 102 103 104 105 106 107 108 109 110,reading folder,student,Use g5-u3-02. Voice the released portions only and attribute wording to the modern explanation.
@@ -208,9 +208,9 @@ opinion folio and revision record,102,102 103 104 105 106 107 108 109 110 122,fo
 evidence link practice sheet,107,107,teacher envelope,student,u03-5/evidence-link-practice.md. Compare two explanations on one released detail before drafting.
 written critique and revision sheet,107,107 108 109 110,folio,student,u03-5/revision-record.md. Record actual feedback and one observed change; leave work for independent revision.
 D check leaves and teacher script,118,118,sealed teacher envelope,student,u03-8/check-d-reading.md and u03-8/check-d-listening.md. Print D1 to D3 for each pupil. Keep D4 on the teacher copy and read it twice.
-day 85 Exit box,85,85,folio,student,u03-1/exit-box-85.md gives the prompts for the student page. Collect with the half slip.
-day 91 Exit box,91,91,folio,student,u03-2/exit-box-91.md gives the prompts for the student page. Collect with the half slip.
-day 94 Exit box,94,94,folio,student,u03-2/exit-box-94.md gives the prompts for the student page. Collect with the half slip.
+day 85 Exit box,85,85,folio,student,courses/english-language-arts-grade-5/u03-1/exit-box-85.md gives the prompts for the student page. Collect with the half slip.
+day 91 Exit box,91,91,folio,student,courses/english-language-arts-grade-5/u03-2/exit-box-91.md gives the prompts for the student page. Collect with the half slip.
+day 94 Exit box,94,94,folio,student,courses/english-language-arts-grade-5/u03-2/exit-box-94.md gives the prompts for the student page. Collect with the half slip.
 day 98 Exit box,98,98,folio,student,u03-3/exit-box-98.md gives the prompts for the student page. Collect with the half slip.
 day 100 Exit box,100,100,folio,student,u03-3/exit-box-100.md gives the prompts for the student page. Collect with the half slip.
 day 109 Exit box,109,109,folio,student,u03-5/exit-box-109.md gives the prompts for the student page. Collect with the half slip.
@@ -379,8 +379,8 @@ Day 49 reading set,49,49,teacher folder,student,Fresh A leaves and separate copi
 Day 54 reading set,54,54,restricted teacher folder,student,"Fresh folded E with separate G release, two titled historical selections and separate passages from 01."
 Day 54 discussion stations,54,54,restricted teacher folder,room,"Six private stations with local recorders, headphones and coded turn lists, or a live listening roster."
 Day 54 evidence envelope,54,54,restricted teacher folder,student,"Hold original, correction, cue and role record together under the pupil code."
-exit and Skills record,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,teacher folder,room,u03-1/practice-record.md. Copy per pupil. Keep the assessment record separate.
-Skills response lines,84,84 85 86 87 89 90 91 92 93 94 96 97 98 99 100 102 103 104 105 106 107 109,reading folder,student,u03-1/skills-lines.md. Use one copy for each Skills exit.
+exit and Skills record,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110,teacher folder,room,courses/english-language-arts-grade-5/u03-1/practice-record.md. Copy per pupil. Keep the assessment record separate.
+Skills response lines,84,84 85 86 87 89 90 91 92 93 94 96 97 98 99 100 102 103 104 105 106 107 109,reading folder,student,courses/english-language-arts-grade-5/u03-1/skills-lines.md. Use one copy for each Skills exit.
 Skills response lines,111,111 112 113 114 115 119 120,folder,student,u03-1/skills-lines.md. Read the prompts aloud. Use a separate copy each teaching day.
 corrected comparison,115,115 116 117 122 123,folder,student,"Keep the first version, written cue and independent correction distinct."
 protected rehearsal files,120,120 121 123,restricted class files,group,Save both versions by speaker code. Verify the corrected version once per child.
