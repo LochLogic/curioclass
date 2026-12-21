@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 private record,1,1 2 3 4 5 6 7 8 9 10 11 12 13,closed folder,room,"record.md, keep observations private.",no
-flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
+flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13 113 114 115 116 117 118 119 120 121 122,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
 bubble picture,1,1 2 3,picture folder,room,"bubble.md, cover before each exit.",no
 jump card,2,2 3 7 8,picture folder,room,"jump.md, one cue at a time.",no
 station pictures,3,3,picture folder,room,"stations.md, cut apart.",no
@@ -26,7 +26,7 @@ equipment pictures,24,24 25 34,practice sleeve,room,equipment.md. Cut apart and 
 cone pairs,25,25 27 30,outside paths,group,One gate per lane or two floor seams. Days 27 and 30 on short path.,no
 scarves,26,26 27,dry basket,pair,Light cloth or paper scarves.,no
 catch card,26,26 27 28 29 34,practice sleeve,room,catch.md. Show for practice only.,no
-light balls,26,26,separate basket,student,Light latex-free soft balls for five active children. No balloons.,no
+light balls,26,26 120,separate basket,student,Light latex-free soft balls for five active children. No balloons.,no
 rebound ball,26,26 27 28 29 30 31,dry indoor lane,room,Reserve through day 31. Test before use. Keep in reserve during nonbounce sessions.,no
 bottle pins,28,28 30 31,off walking routes,group,One clean uncapped plastic bottle per lane or upright paper target. Day 31 on short path.,no
 feedback slips,30,30 31 34,private folder,student,slips.md. Draw and read a cue on day 30. Retry on day 31. Use a fresh slip on day 34.,no
