@@ -11,36 +11,6 @@ Student __________________________
 
 Mark each criterion **2** for accurate, supported and complete work. Use **1** for partial work and **0** for an absent or contradicted criterion on work received. Leave the mark blank when work or an observation is pending. Record the original and independent correction by date. Note which support was used. Keep unaided reading separate from listening. Keep unscored retrieval, draft writing and live presentation practice in the folio.
 
-## Exit tickets and judged paper work
-
-| Day | Item marks | Date, support or pending evidence |
-|---|---|---|
-| 84 | X84 ___ · X84a ___ | __________________ |
-| 85 | X85 ___ · X85a ___ · X85b ___ · X85c ___ · X85d ___ | __________________ |
-| 86 | X86 ___ · X86a ___ | __________________ |
-| 87 | X87 ___ · P87E ___ | __________________ |
-| 89 | X89 ___ · X89a ___ | __________________ |
-| 90 | X90 ___ · X90a ___ · P90I1 ___ · P90C1 ___ · P90S1 ___ | __________________ |
-| 90 | P90I2 ___ · P90C2 ___ · P90S2 ___ | __________________ |
-| 91 | X91 ___ · X91a ___ · X91b ___ · X91c ___ | __________________ |
-| 92 | X92 ___ · X92a ___ | __________________ |
-| 93 | X93 ___ · P93D ___ | __________________ |
-| 94 | X94 ___ · X94a ___ · X94b ___ · X94c ___ · P94W1 ___ | __________________ |
-| 94 | P94W2 ___ · P94W3 ___ · P94R ___ · P94D ___ | __________________ |
-| 96 | X96 ___ · X96a ___ | __________________ |
-| 97 | X97 ___ · X97a ___ | __________________ |
-| 98 | X98 ___ · X98a ___ · X98b ___ · P98R ___ | __________________ |
-| 99 | X99 ___ · X99a ___ | __________________ |
-| 100 | X100 ___ · X100a ___ · X100b ___ · P100V1 ___ · P100V2 ___ | __________________ |
-| 102 | X102 ___ · X102a ___ | __________________ |
-| 103 | X103 ___ · X103a ___ | __________________ |
-| 104 | X104 ___ · X104a ___ · P104C ___ | __________________ |
-| 105 | X105 ___ · X105a ___ · P105I1 ___ · P105C1 ___ · P105S1 ___ | __________________ |
-| 105 | P105I2 ___ · P105C2 ___ · P105S2 ___ · P105E ___ | __________________ |
-| 106 | X106 ___ | __________________ |
-| 107 | X107 ___ · P107E ___ | __________________ |
-| 109 | X109 ___ · X109a ___ · X109b ___ | __________________ |
-
 ## Assessment and saved work
 
 | Day | Item marks | Date, support or pending evidence |

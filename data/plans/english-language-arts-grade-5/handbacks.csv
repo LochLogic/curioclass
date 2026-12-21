@@ -408,7 +408,7 @@ from_day,to_day,what,where,minutes,error,note
 109,111,s03-X109,Return,10,AJ,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 109,111,s03-X109a,Return,0,N,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 109,111,s03-X109b,Return,0,AJ,Return the judged Exit box response with the other exit feedback. Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
-88,89,s03-A88D,Return,5,C,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
+88,89,s03-A88D,Return,10,C,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 88,89,s03-A88A1,Return,0,A,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 88,89,s03-A88A2,Return,0,A,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 88,89,s03-A88B1,Return,0,B,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
@@ -949,3 +949,47 @@ from_day,to_day,what,where,minutes,error,note
 82,83,sC-A82U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 83,84,sC-X83,Return,2,D,Give back day 83’s slip with the marked line. Compare who acted and correct the quotation independently within Return.
+84,85,s03-X84S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+84,85,s03-X84S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+85,86,s03-X85S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+85,86,s03-X85S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+86,87,s03-X86S1,Grammar,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+86,87,s03-X86S2,Grammar,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+87,88,s03-X87S1,Words,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+87,88,s03-X87S2,Words,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+89,90,s03-X89S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+89,90,s03-X89S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+90,91,s03-X90S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+90,91,s03-X90S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+91,92,s03-X91S1,Grammar,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+91,92,s03-X91S2,Grammar,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+92,93,s03-X92S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+92,93,s03-X92S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+93,94,s03-X93S1,Grammar,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+93,94,s03-X93S2,Grammar,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+94,95,s03-X94S1,Words,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+94,95,s03-X94S2,Words,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+96,97,s03-X96S1,Grammar,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+96,97,s03-X96S2,Grammar,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+97,98,s03-X97S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+97,98,s03-X97S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+98,99,s03-X98S1,Grammar,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+98,99,s03-X98S2,Grammar,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+99,100,s03-X99S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+99,100,s03-X99S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+100,101,s03-X100S1,Words,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+100,101,s03-X100S2,Words,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+102,103,s03-X102S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+102,103,s03-X102S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+103,104,s03-X103S1,Grammar,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+103,104,s03-X103S2,Grammar,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+104,105,s03-X104S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+104,105,s03-X104S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+105,106,s03-X105S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+105,106,s03-X105S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+106,107,s03-X106S1,Grammar,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+106,107,s03-X106S2,Grammar,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+107,108,s03-X107S1,Words,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+107,108,s03-X107S2,Words,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+109,110,s03-X109S1,Words,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+109,110,s03-X109S2,Words,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.

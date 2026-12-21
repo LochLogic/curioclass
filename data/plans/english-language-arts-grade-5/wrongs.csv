@@ -709,7 +709,6 @@ s03-X87,Three men and bats.,,,D,Alternate forecast from the section plan.
 s03-X93,Robinson taught them to pitch.,,,C,Alternate forecast from the section plan.
 s03-X106,Here are some games.,,,K,Alternate forecast from the section plan.
 s03-X107,He adapted because he was adaptable.,,,L,Alternate forecast from the section plan.
-s03-X109,Although the plaque honored Jackie it did not supply a managerial job.,,,AJ,Alternate forecast from the section plan.
 s03-A88E4,The action will happen later.,,,E,Use error E when this is the pattern in the response.
 s03-A88E5,Readiness is still in the future.,,,E,Use error E when this is the pattern in the response.
 s03-A88E6,The team already played.,,,E,Use error E when this is the pattern in the response.
@@ -1160,3 +1159,47 @@ sC-P83L,The bright leaf always marks the spot.,,,x,Check the relevant line again
 sC-P83T,Both are maps.,,,x,Check the relevant line again.
 sC-P83W,"In a different forest, because the light changed.",,,x,Check the relevant line again.
 sC-X83,Yes. “One reader put a finger beside the two dates on the right.”,,,D,Distinguish who pointed from who made the drawings.
+s03-X84S1,"inspec, ability",,,Z,Check each part against the spoken form.
+s03-X84S2,"Bio means a graph, so it describes a chart.",,,AL,Use the whole word to test the proposed meaning.
+s03-X85S1,"predictio, equality",,,Z,Check each part against the spoken form.
+s03-X85S2,Inspecting means putting something inside.,,,AL,Use the whole word to test the proposed meaning.
+s03-X86S1,"submi, mission",,,Z,Check each part against the spoken form.
+s03-X86S2,Admission means sending a letter away.,,,AL,Use the whole word to test the proposed meaning.
+s03-X87S1,"permi, transmit",,,Z,Check each part against the spoken form.
+s03-X87S2,Permitted means forbidden.,,,AL,Use the whole word to test the proposed meaning.
+s03-X89S1,"submi, admission",,,Z,Check each part against the spoken form.
+s03-X89S2,Dismissal means arriving for class.,,,AL,Use the whole word to test the proposed meaning.
+s03-X90S1,"missio, submission",,,Z,Check each part against the spoken form.
+s03-X90S2,A transmitter carries people from place to place.,,,AL,Use the whole word to test the proposed meaning.
+s03-X91S1,"transfor, interrupt",,,Z,Check each part against the spoken form.
+s03-X91S2,Intercity means inside one city.,,,AL,Use the whole word to test the proposed meaning.
+s03-X92S1,"interac, transport",,,Z,Check each part against the spoken form.
+s03-X92S2,Transplant means growing a plant from a seed.,,,AL,Use the whole word to test the proposed meaning.
+s03-X93S1,"interstat, interview",,,Z,Check each part against the spoken form.
+s03-X93S2,Interconnect means cut a connection.,,,AL,Use the whole word to test the proposed meaning.
+s03-X94S1,"internationa, translate",,,Z,Check each part against the spoken form.
+s03-X94S2,Transcontinental means staying within one town.,,,AL,Use the whole word to test the proposed meaning.
+s03-X96S1,"credite, incredibly",,,Z,Check each part against the spoken form.
+s03-X96S2,Creditable means able to borrow money.,,,AL,Use the whole word to test the proposed meaning.
+s03-X97S1,"creditin, discredit",,,Z,Check each part against the spoken form.
+s03-X97S2,Credibly means in a way nobody believes.,,,AL,Use the whole word to test the proposed meaning.
+s03-X98S1,"incredibl, crediting",,,Z,Check each part against the spoken form.
+s03-X98S2,Uncredited means praised by name.,,,AL,Use the whole word to test the proposed meaning.
+s03-X99S1,"discredi, crediting",,,Z,Check each part against the spoken form.
+s03-X99S2,Discredited means given extra praise.,,,AL,Use the whole word to test the proposed meaning.
+s03-X100S1,"incredibl, discredit",,,Z,Check each part against the spoken form.
+s03-X100S2,A creditor is the person who borrowed the money.,,,AL,Use the whole word to test the proposed meaning.
+s03-X102S1,"assistanc, massive",,,Z,Check each part against the spoken form.
+s03-X102S2,Actively means without taking part.,,,AL,Use the whole word to test the proposed meaning.
+s03-X103S1,"creativ, active",,,Z,Check each part against the spoken form.
+s03-X103S2,Resistance means helping something move faster.,,,AL,Use the whole word to test the proposed meaning.
+s03-X104S1,"attendanc, creative",,,Z,Check each part against the spoken form.
+s03-X104S2,Protectively means in a way that causes harm.,,,AL,Use the whole word to test the proposed meaning.
+s03-X105S1,"activ, effective",,,Z,Check each part against the spoken form.
+s03-X105S2,Endurance means giving up immediately.,,,AL,Use the whole word to test the proposed meaning.
+s03-X106S1,"competitiv, competitor",,,Z,Check each part against the spoken form.
+s03-X106S2,Athletically means studying the history of sports.,,,AL,Use the whole word to test the proposed meaning.
+s03-X107S1,"repetitio, repeated",,,Z,Check each part against the spoken form.
+s03-X107S2,Competitively means avoiding all contests.,,,AL,Use the whole word to test the proposed meaning.
+s03-X109S1,"competitio, competitive",,,Z,Check each part against the spoken form.
+s03-X109S2,Incomplete means completely finished.,,,AL,Use the whole word to test the proposed meaning.

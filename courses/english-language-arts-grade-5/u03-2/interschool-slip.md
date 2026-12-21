@@ -8,7 +8,7 @@ teacher_note: Day 94 only. Distribute after collecting the concert exit. Return 
 ---
 # Work out a word
 
-An interschool archive joined records from two schools.
+The interschool archive joined records from two schools.
 
 What does interschool mean here?
 
