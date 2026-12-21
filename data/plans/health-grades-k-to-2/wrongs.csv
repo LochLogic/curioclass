@@ -338,3 +338,29 @@ s08-P44-5,Names the roll only.,,,E,Link the food to the displayed result.
 s08-P44-6,Repeats the first snack unchanged.,,,K,Select a different available food that could serve the given purpose.
 s08-P44-7,Tells only a story about sunshine.,,,H,Indicate the drink or crackers on the relevant ad.
 s08-P44-8,Mari wants the drink without reference to the grin.,,,J,Indicate how hiding the grin may change the appeal. Accept no change with a reason.
+s09-X46a,I'll grab it back.,,,H,Set a limit or directly seek help without retaliation.
+s09-X46b,My coach who is away.,,,B,Identify an available trusted adult even if the first response was unclear.
+s09-X46c,Pack in tight.,,,E,Supply any workable safety rule.
+s09-X46d,Because the bag is green.,,,G,Connect the child's rule to its actual effect. Accept a sound link even if the rule needs work.
+s09-X47a,Something happened somewhere.,,,I,Call for help identifying Jo and the hand injury. Record each component. Directions are optional.
+s09-X47b,Jo can just keep playing.,,,D,Show why Jo needs help now. Count urgency already expressed in the message.
+s09-X48a,I'll be great.,,,A,Give Luz a specific safe-list action. A drawing or equivalent promise works.
+s09-X48b,Because the bell is shiny.,,,G,Link the proposed habit to a benefit at school. Accept a clarifying action here.
+s09-X49a,My teacher who's away.,,,B,Identify an available helper for Ren.
+s09-X49b,"Drink from my empty cup, then fill it.",,,J,Show two feasible actions in order. A direct fountain drink needs no cup.
+s09-X49c,Because the cup is red.,,,G,Relate a benefit to either of the child's actions independently of order.
+s09-E1a,I'll be healthy.,,,A,Identify a specific safe-list action. Accept any of the seven categories equally.
+s09-E1b,The screen has a blue edge.,,,G,Link a relevant benefit to the actual goal.
+s09-E2a,A person I can't reach.,,,B,Name a person available for this goal. A role is enough.
+s09-E2b,She can remind me in person only from a place I cannot reach.,,,,Describe a possible contribution for the chosen role. Do not charge an earlier access error twice.
+s09-E3a,I hang up my finished drawing before I make it.,,,J,Track number and order separately. Accept two or three useful actions in any workable sequence.
+s09-E3b,First I check on Saturday. Then I put the screen away.,,,C,Give a time after trying the plan. Relative times count.
+s09-E4a,Ride now even without a helmet.,,,,Give a helmet reminder or safe alternative such as waiting or skipping the ride.
+s09-E4b,Get up and keep going.,,,D,Get adult help for the hurt friend. No treatment detail required.
+s09-E5a,Stand closer.,,,E,Accept a safe rule addressing room or orderly turns. Read both rules together in either order.
+s09-E5b,Everybody squeeze in at once.,,,E,Across both rules credit space and safe turns separately. A combined rule can show both. Note whether two distinct rules were supplied.
+s09-E5c,Wait to drink until the park closes.,,,F,Offer drinking water at this break.
+s09-E6a,Only a patch of color with no choice indicated.,,,,Carry either choice into 6b without a separate score. Clarify an ambiguous mark privately.
+s09-E6b,Wash up because the sink is blue.,,,G,"Score only a relevant health link to the actual choice, including one implied here."
+s09-X49d,Squeeze in beside the runner.,,,,Offer a safe reminder about the occupied lane.
+s09-X49e,Before art begins.,,,,Choose any time after the welcome attempt.
