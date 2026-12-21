@@ -208,3 +208,13 @@ s01-P20-4,2 in each of the 2 groups.,,,E,Uses the group count as the size.
 s01-P20-4,43 in all.,2+41,43,D,Adds the factors.
 s01-P20-5,10 in each view.,4+6,10,D,Adds row count and size.
 s01-P20-6,The new column has four dots because four columns are showing.,,,E,Uses group count for size.
+s01-P22-1,"9, 14, 16.",7+2|9+5|6+10,9|14|16,D,Adds each pair of factors.
+s01-P22-2,6 objects.,6*1,6,A,Treats one mark as one object.
+s01-P22-3,One object.,1*1,1,A,Reads a space as one object despite the given scale.
+s01-P22-4,"5, 10, 20.",1*5|2*5|2*5+10,5|10|20,B,Doubles the third increment.
+s01-P22-5,154 for the gap.,86+68,154,C,Adds the two lengths instead of finding their difference.
+s01-P22-6,170 objects.,86+68+16,170,C,Adds the joined count to the longer bar.
+s01-P22-7,15 objects.,8+7,15,D,Adds the two factors.
+s01-P22-8,All rows are equal because the total is 56.,6*7+6+8,56,F,Treats the same total as proof of equal rows.
+s01-P22-9,Eight dots in one row.,,,E,Confuses row count with row size.
+s01-P22-10,Eight dots in the new column.,,,E,Uses the original row count as the length of the traced row.
