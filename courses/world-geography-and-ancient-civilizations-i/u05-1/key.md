@@ -19,6 +19,11 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **Second try 57** Upper at left upstream, Lower near the right-hand mouth.
 
-**Second try 58** B Repair the gate. I A pass allows movement despite difficulty. AB Wait for recession.
+**Second try 58** B Repair the gate. I A pass allows movement despite difficulty. For AB mark only the missed function.
+
+- AB · Seasons · Wait for recession.
+- AB · Transport · Boats can carry heavy loads between the landings. Require a link between water transport and moving goods.
+- AB · Farming · Plant in sufficiently moist soil or arrange water for the dry portion. Require a consequence of unequal water access.
+- AB · Flood damage · Lost soil may reduce the usable field or its fertility and lower the harvest. Accept another supported consequence.
 
 **Second try 59** C Status. J Possible dynasty change. X Sacred and governmental authority.
