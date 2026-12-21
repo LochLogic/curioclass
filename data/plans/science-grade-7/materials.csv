@@ -32,7 +32,7 @@ Three white powders,7,7 8 21,section folder,group,profiles.md.
 Open cups on a tray,8,8 10,section folder,group,trial-steps.md. 
 What we saw in open cups,8,8 10 11,section folder,group,trials.md. Print a fresh copy each day.
 Replacement observations for day 8,8,8,section folder,group,fallback-8.md. Hold until needed.
-Replacement observations for day 10,10,10,section folder,group,fallback-10.md. Hold until needed.
+Replacement observations for day 10,10,10 11,section folder,group,fallback-10.md. Hold for a failed trial or matched practice. Post a separate copy through day 11 when used.
 Track the separated material,9,9,section folder,student,recover.md. 
 Four trials with water,9,9 10,section folder,student,plan.md. Give pairs and trios extra planning copies. Retain one agreed plan per trio.
 Plan swap,9,9,section folder,group,checklist.md. 
@@ -59,3 +59,5 @@ Fresh check for identification,23,23,section folder,student,recheck-identificati
 Fresh check for change,23,23,section folder,student,recheck-change.md. One priority only.
 Fresh check for conservation,23,23,section folder,student,recheck-conservation.md. One priority only.
 Fresh check for receptors,23,23,section folder,student,recheck-receptors.md. One priority only.
+Single ingredients in water,8,8,section folder,group,observations-8.md. One per trio on paper.
+"Water, singles and pair",10,10 11,section folder,group,observations-10.md. One per trio on paper. One extra to post through day 11.
