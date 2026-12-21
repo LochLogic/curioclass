@@ -9,8 +9,8 @@ credit: ours
 
 Read the recorded sequence. Do not try it.
 
-1. A sealed meal pouch sits beside a heater. The contents stay apart.
-2. Water enters the heater. No flame appears.
+1. Water enters the heater. No flame appears.
+2. The heater is already warming when a sealed meal pouch is put in with it. The contents stay apart.
 3. The outside gets too hot to hold comfortably. Gas escapes.
 4. When the meal comes out, it is warm.
 
