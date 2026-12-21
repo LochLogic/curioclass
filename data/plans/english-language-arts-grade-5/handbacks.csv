@@ -577,7 +577,7 @@ from_day,to_day,what,where,minutes,error,note
 113,116,last source-focus conference turns,Choice,5,,Use six 45-second turns. Date an individual make-up only for an absence.
 113,115,pending digital source lookup,Drafting,3,,Use one managed turn per available device while other pupils write. Save the passage found under its title. Date remaining names for 119.
 115,116,"plan, first draft, written cue and independent comparison correction",Organization,5,,Locate the dated correction for the check. Keep new work diagnostic.
-115,119,remaining digital source lookups,Making,3,,Continue only among pupils with an outstanding action. Use an available managed device and preserve a named passage and date.
+115,119,remaining digital source lookups,making,3,,Continue only among pupils with an outstanding action. Use an available managed device and preserve a named passage and date.
 116,117,written revision feedback and dated change record,Revision,0,R,Use the opening of the existing independent revision block. Preserve the record for G.
 117,118,comparison process comments,Return,5,R,Return individual written comments and carry any shared repair to 119.
 118,119,D feedback and audience notes,Return,10,,At 11 of 30 address one leading issue across days 115 to 118 for five minutes. Keep five for independent corrections.
@@ -993,3 +993,20 @@ from_day,to_day,what,where,minutes,error,note
 107,108,s03-X107S2,Words,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
 109,110,s03-X109S1,Words,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
 109,110,s03-X109S2,Words,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
+111,112,s03-X111S1,Words,1,Z,Return both written cues together. Retry one missed pattern during the reading group.
+111,112,s03-X111S2,Words,0,AL,Return both written cues together. Retry one missed pattern during the reading group.
+112,113,s03-X112S1,Words,1,Z,Return both written cues together. Retry one missed pattern during the reading group.
+112,113,s03-X112S2,Words,0,AL,Return both written cues together. Retry one missed pattern during the reading group.
+113,114,s03-X113S1,Words,1,Z,Return both written cues together. Retry one missed pattern during the reading group.
+113,114,s03-X113S2,Words,0,AL,Return both written cues together. Retry one missed pattern during the reading group.
+114,115,s03-X114S1,Words,1,Z,Return both written cues together. Retry one missed pattern during the reading group.
+114,115,s03-X114S2,Words,0,AL,Return both written cues together. Retry one missed pattern during the reading group.
+115,116,s03-X115S1,Words,1,Z,Return both written cues together. Retry one missed pattern during the reading group.
+115,116,s03-X115S2,Words,0,AL,Return both written cues together. Retry one missed pattern during the reading group.
+119,120,s03-X119S1,Words,1,Z,Return both written cues together. Retry one missed pattern during the reading group.
+119,120,s03-X119S2,Words,0,AL,Return both written cues together. Retry one missed pattern during the reading group.
+120,121,s03-X120S1,Words,1,Z,Return both written cues together. Retry one missed pattern during the reading group.
+120,121,s03-X120S2,Words,0,AL,Return both written cues together. Retry one missed pattern during the reading group.
+112,119,fourth set of private rereading turns,rereading,5,,Hear six due readers at 45 seconds each with switches. Give a written cue on 120.
+119,120,successive reading evidence,Listener,1,,Give reading cues with the other private notes. Keep missed observations pending for Choice reading on 121.
+120,121,discussion observations and pending private turns,Live,5,,Return written cues. During the first transition hear up to six 45-second private responses. Use subsequent transitions for outstanding word turns and questions.

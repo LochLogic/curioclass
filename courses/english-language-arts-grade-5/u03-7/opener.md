@@ -15,4 +15,4 @@ On 114 compare unrelated sentence joins. Correlative conjunctions such as “bot
 
 On 116 verify the eligible corrected comparison from 115. File the student’s change slip and keep new composition diagnostic. On 117 return written 116 feedback before revision, carry the existing component marks once, and verify the actual source trace and writing process. If a version is missing, date the gap and arrange an independent opportunity. Move written comments and the chart to 118.
 
-Print folder labels, the change slip and the half-slips. Keep check anchors and the verification record private. Preview disability, racism, speech mockery and the fatal crash. Compare documented actions. Offer a private pass and avoid imitation, disclosure and ranking identities.
+Print the evidence choice sheet for 114. Print folder labels, the change slip and the half-slips. Keep check anchors and the verification record private. Preview disability, racism, speech mockery and the fatal crash. Compare documented actions. Offer a private pass and avoid imitation, disclosure and ranking identities.
