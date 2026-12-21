@@ -551,3 +551,85 @@ s03-P49-9,325,300+20+5,325,B,Reverses places instead of opening a group.
 s03-P49-10,376,604-238+10,376,C,Keeps the opened ten.
 s03-P49-11,633,600+30+3,633,B,Reverses places instead of opening a group.
 s03-P49-12,95 from 826.,921-826,95,x,Maximizes hundreds but leaves a smaller tens place.
+s03-P50-1,"9, 14, 11.",7+2|4+10|6+5,9|14|11,x,Adds factors. Trace each complete row.
+s03-P50-2,"319, 409, 391.",,,x,Looks at tens before hundreds.
+s03-P50-3,18 spaces past 300.,319-300-1,18,x,Counts the first tick as one.
+s03-P50-4,1.,10//10,1,x,Counts a large space as a single unit.
+s03-P50-5,85 and 17.,584-500+1|600-584+1,85|17,x,Includes the starting tick both ways.
+s03-P50-6,65 and 37.,64-0+1|100-64+1,65|37,x,Includes the starting tick both ways.
+s03-P50-7,436.,400+30+6,436,B,Reverses the ones in 682 less 258.
+s03-P50-8,700 + 60 + 13.,700|60|3+10,700|60|13,C,Keeps the donor ten.
+s03-P50-9,40 and 80.,340-300|380-300,40|80,E,Always goes to the lower hundred.
+s03-P51-1,"13, 11, 13.",8+5|9+2|3+10,13|11|13,x,Adds factors. Trace each complete row.
+s03-P51-2,2.,(400-380)//10,2,x,Counts tens without giving their value.
+s03-P51-3,56 and 44 twice.,356-300|400-356,56|44,D,Uses the hundreds scale for both.
+s03-P51-4,78 to 100.,178-100,78,E,Automatically starts toward the lower end.
+s03-P51-5,3 and 9.,2+1|8+1,3|9,x,Includes the starting mark.
+s03-P51-6,2 and 8.,2|8,2|8,D,Keeps the previous scale.
+s03-P51-7,8 and 4.,7+1|3+1,8|4,x,Includes the starting mark.
+s03-P51-8,7 and 3.,7|3,7|3,D,Keeps the previous scale.
+s03-P52-1,"17, 8, 9.",7+10|6+2|4+5,17|8|9,x,Adds factors. Trace each complete row.
+s03-P52-2,500 and 600.,5*100|6*100,500|600,D,Chooses neighboring hundreds.
+s03-P52-3,270 is closer.,,,F,Calls the upper end closer at a tie.
+s03-P52-4,7 to 80.,87-80,7,E,Always chooses the lower end.
+s03-P52-5,640.,64*10,640,D,Uses tens.
+s03-P52-6,340 twice.,(330+350)//2,340,x,Uses the center of the full span twice.
+s03-P52-7,350 is closer to 400.,,,F,Calls the upper end closer.
+s03-P52-8,200 and 300.,2*100|3*100,200|300,D,Changes the requested place.
+s03-P52-9,8 to 190.,198-190,8,E,Takes the lower ten automatically.
+s03-P52-10,100.,100,100,D,Uses the other place.
+s03-P52-11,0.,0,0,E,Always takes the lower end.
+s03-P52-12,600.,600,600,D,Uses the other place.
+s03-P52-13,300.,300,300,E,Always takes the lower end.
+s03-P52-14,648.,64+584,648,x,Reports the exact sum instead of the estimate.
+s03-P53-1,"8, 18, 9.",3+5|8+10|7+2,8|18|9,x,Adds factors. Trace each complete row.
+s03-P53-2,5 and 4. The higher ten is closer.,265-260|269-265,5|4,F,Shortens the path to the higher ten at a tie.
+s03-P53-3,314.,310+4,314,x,Includes the first tick in the five.
+s03-P53-4,"310, only 320 because closer, 320.",,,F,Ignores equal gaps in the middle.
+s03-P53-5,300 each time.,,,E,Takes the lower hundred even above halfway.
+s03-P53-6,500 and 600.,5*100|6*100,500|600,D,Uses hundreds.
+s03-P53-7,7 to 560.,567-560,7,E,Chooses the lower ten without measuring.
+s03-P53-8,450 must work because 500 is closer.,,,F,Calls the upper hundred closer at halfway.
+s03-P53-9,Both fail because neither is 450.,,,x,Confuses the original number with a rounded result.
+s03-P53-10,315 is above halfway.,,,F,Treats a tie as nearer the upper end.
+s03-P54-1,"19, 7, 13.",9+10|5+2|8+5,19|7|13,x,Adds factors. Trace each complete row.
+s03-P54-2,47 only.,32+15,47,H,Stops before the removal.
+s03-P54-3,355 at the end.,231+124,355,H,Leaves out the flags used.
+s03-P54-4,350 flags.,230+120,350,H,Omits the removal from the estimate.
+s03-P54-5,8 to 310.,318-310,8,E,Always selects the lower end.
+s03-P54-6,600 is closer.,,,F,Treats the higher hundred as nearer at a tie.
+s03-P54-7,363.,486-123,363,H,Stops before the gain.
+s03-P54-8,370.,490-120,370,H,Forgets to add the new ribbons.
+s03-P55-1,"6, 12, 16.",4+2|7+5|6+10,6|12|16,x,Adds factors. Trace each complete row.
+s03-P55-2,243 as the next start.,355-112,243,x,Uses the final count in place of the link.
+s03-P55-3,Just the part labeled 124.,,,x,Confuses a change with the shared whole.
+s03-P55-4,258 only.,142+116,258,H,Stops at the first total.
+s03-P55-5,"Tape A, equations D, 639 only.",424+215,639,H,Drops the removal.
+s03-P55-6,"Tape B, equations C, 414 only.",617-203,414,H,Ignores the second removal.
+s03-P55-7,Both are the starting stocks.,,,x,Overlooks the first action.
+s03-P56-1,"14, 13, 10.",9+5|3+10|8+2,14|13|10,x,Adds factors. Trace each complete row.
+s03-P56-2,The number before taking any away.,,,H,Omits the final change.
+s03-P56-3,639 folders.,424+215,639,H,Stops before the loss.
+s03-P56-4,345.,213+132,345,H,Skips the final subtraction.
+s03-P56-5,r = 516.,375+141,516,H,Gives only the first result.
+s03-P56-6,p = 245.,463-218,245,H,Gives only the first result.
+s03-P56-7,t = 421.,284+137,421,H,Gives only the first result.
+s03-P56-8,Above because the last sign adds.,,,x,Uses the last sign alone to decide direction.
+s03-P56-9,240.,460-220,240,H,Leaves out the gain.
+s03-P56-10,Use 218 and stop.,,,H,Leaves out the new supply.
+s03-P57-1,"17, 9, 5.",7+10|4+5|3+2,17|9|5,x,Adds factors. Trace each complete row.
+s03-P57-2,400 because 380 is closer to 375.,,,F,Calls one tied ten closer.
+s03-P57-3,The size of the box.,,,x,Requests a fact that does not affect the count.
+s03-P57-4,584 stamps.,461+123,584,H,Ignores the removal.
+s03-P57-5,580.,460+120,580,H,Drops the removal from the check.
+s03-P57-6,391.,512-121,391,H,Stops after one removal.
+s03-P57-7,423 and 375 only.,654-231|243+132,423|375,H,Stops after the first step in each story.
+s03-P57-8,Only 240 since 130 is closer to 125.,,,F,Declares a tied ten closer.
+s03-P59-1,"8, 14, 18.",6+2|9+5|8+10,8|14|18,x,Adds factors. Trace each complete row.
+s03-P59-2,513.,357+166-10,513,A,Drops the new ten.
+s03-P59-3,523 flags.,357+166,523,H,Omits the last change.
+s03-P59-4,346 + 467 = 813.,300+40+6|346+467,346|813,B,Reverses smaller places. The check exposes the mismatch.
+s03-P59-5,547 + 267 = 814.,804-267+10|547+267,547|814,C,Keeps a donated ten. The check exposes the mismatch.
+s03-P59-6,400.,,,D,Chooses hundreds.
+s03-P59-7,500.,,,E,Always goes lower.
+s03-P59-8,270 is closer.,,,F,Calls one end closer at a tie.

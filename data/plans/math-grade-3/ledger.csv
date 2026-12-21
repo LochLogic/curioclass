@@ -427,10 +427,10 @@ math-grade-3,u03-2,45,routine,Untimed mixed products with private feedback,"revi
 math-grade-3,u03-2,45,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. Demonstrate simultaneous marks and recheck on practice before individual tickets.,written,
 math-grade-3,u03-2,45,routine,Partner turns,review of math-grade-2 u01-1 day 1 [Partner turns]. Switch roles in simultaneous pairs. Keep actual names heard.,written,
 math-grade-3,u03-2,45,routine,Return and repair,"review of math-grade-2 u01-1 day 2 [Return and repair]. Give private cues, then try a fresh case.",written,
-math-grade-3,u03-3,,routine,Untimed mixed products with private feedback,"review of math-grade-3 u01-4 [Untimed mixed products with private feedback]. planned only. Rebuild groups on paper before mixing familiar twos, fives and tens. Record only observed methods.",planned,
-math-grade-3,u03-3,,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Demonstrate simultaneous marks and recheck on practice before individual tickets.,planned,
-math-grade-3,u03-3,,routine,Partner turns,review of math-grade-2 u01-1 day 1 [Partner turns]. Switch roles in simultaneous pairs. Keep actual names heard.,planned,
-math-grade-3,u03-3,,routine,Return and repair,"review of math-grade-2 u01-1 day 2 [Return and repair]. Give private cues, then try a fresh case.",planned,
+math-grade-3,u03-3,50,routine,Untimed mixed products with private feedback,"review of math-grade-3 u01-4 [Untimed mixed products with private feedback]. Rebuild groups on paper before mixing familiar twos, fives and tens. Record only observed methods.",written,
+math-grade-3,u03-3,50,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. Demonstrate simultaneous marks and recheck on practice before individual tickets.,written,
+math-grade-3,u03-3,50,routine,Partner turns,review of math-grade-2 u01-1 day 1 [Partner turns]. Switch roles in simultaneous pairs. Keep actual names heard.,written,
+math-grade-3,u03-3,50,routine,Return and repair,"review of math-grade-2 u01-1 day 2 [Return and repair]. Give private cues, then try a fresh case.",written,
 math-grade-3,u03-2,45,term,difference,review of math-grade-2 u01-1 day 1 [difference]. Match groups to find what remains without a partner.,written,no
 math-grade-3,u03-2,45,term,count up,review of math-grade-2 u04-2 day 66 [count up]. Accumulate jumps from the smaller amount to the larger one.,written,no
 math-grade-3,u03-2,45,model,Take-away and missing-addend routes,review of math-grade-2 u04-2 day 66 [Take-away and missing-addend routes]. Compare landing with total travel on 45.,written,
@@ -454,60 +454,60 @@ math-grade-3,u03-2,46,case,s03-X46 faulty trade drawing,Reserve 563 minus 248 wi
 math-grade-3,u03-2,47,case,s03-X47 middle place in both records,"Reserve 841 minus 367, showing 13 tens and 130.",written,
 math-grade-3,u03-2,48,case,s03-X48 nine tens after two openings,"Reserve 902 minus 186, explaining nine tens before removal.",written,
 math-grade-3,u03-2,49,case,s03-X49 postcard tray,Reserve 801 minus 394 = 407 with no supplied model.,written,
-math-grade-3,u03-3,,routine,Compare the first differing place,"review of math-grade-2 u05-3 day 85 [Compare the first differing place]. Compare hundreds, tens and ones in that order on 50.",planned,
-math-grade-3,u03-3,,model,Equal steps on three-digit scales,review of math-grade-2 u05-2 day 81 [Equal steps on three-digit scales]. Use equal spaces for equal amounts on 50.,planned,
-math-grade-3,u03-3,,term,number line,review of math-grade-2 u04-1 day 58 [number line]. A line with numbers spaced by equal steps.,planned,no
-math-grade-3,u03-3,,term,interval,review of math-grade-2 u03-1 day 41 [interval]. Teacher word for the space between adjacent marks.,planned,no
-math-grade-3,u03-3,,term,estimate,"review of math-grade-2 u03-1 day 42 [estimate]. Apply a sensible first guess to a quantity, then use rounded amounts to check.",planned,no
-math-grade-3,u03-3,,term,distance,review of math-grade-2 u04-2 day 64 [distance]. How many unit spaces a move covers.,planned,no
-math-grade-3,u03-3,,term,two-step,review of math-grade-2 u02-4 day 34 [two-step]. Use both changes to answer the end question.,planned,no
-math-grade-3,u03-3,,model,Labeled tape diagram,review of math-grade-3 u01-3 [Labeled tape diagram]. planned only. Model two actions with the first result as the next starting amount on 54.,planned,
-math-grade-3,u03-3,,term,nearest ten,A multiple of ten at the least distance from the number.,planned,yes
-math-grade-3,u03-3,,term,nearest hundred,A multiple of a hundred at the least distance.,planned,yes
-math-grade-3,u03-3,,term,round,Use the nearest value at the requested place. This sense concerns numbers.,planned,yes
-math-grade-3,u03-3,,term,halfway,Equally far from the two ends.,planned,yes
-math-grade-3,u03-3,,term,tie,Both neighbors are the same distance away.,planned,yes
-math-grade-3,u03-3,,term,about,Signals an estimate rather than an exact amount.,planned,yes
-math-grade-3,u03-3,,term,multiple,Teacher wording for whole groups of the named unit.,planned,no
-math-grade-3,u03-3,,model,Two scales for one number,On 51 keep tens and hundreds on separate strips. On 52 withdraw supplied lines.,planned,
-math-grade-3,u03-3,,routine,Mystery number with three clues,"Give a ten, a hundred and a direction from halfway. Test possible numbers.",planned,
-math-grade-3,u03-3,,routine,Round each amount to check a result,On 54 compare an exact answer with an estimate using the same actions.,planned,
-math-grade-3,u03-3,,case,Day 50 order and measure,"319, 391 and 409. Compare gaps for 230, 584, 64, 340 and 380.",planned,
-math-grade-3,u03-3,,case,Day 51 separate scales,"Measure to both bounds for 73, 356, 632 and 87.",planned,
-math-grade-3,u03-3,,case,Day 52 two rounding places,"Use 265 and 350 for ties. Mark both bounds for 340 by tens and 300 by hundreds. Single-place practice with 64, 73, 584 and 356.",planned,
-math-grade-3,u03-3,,case,Day 53 overlapping targets,314 through 316 between 310 and 320. For 500 by hundreds and 450 by tens include 451 to 454 plus 450 and 455 with tie choices.,planned,
-math-grade-3,u03-3,,case,Day 54 squares flags and ribbons,"Retrieve 32 plus 15 minus 18. Flags give 243 against 240, ribbons 580 against 590.",planned,
-math-grade-3,u03-3,,case,s03-X50 hidden end labels,Reserve 870 between hidden hundreds with 810 and 890 printed inside.,planned,
-math-grade-3,u03-3,,case,s03-X51 enlarged gap,Reserve 768 on linked scales and compare the gaps to 760 and 770.,planned,
-math-grade-3,u03-3,,case,s03-X52 hundreds and loose ones,"Reserve 9 hundreds and 28 ones to the nearest ten, 930.",planned,
-math-grade-3,u03-3,,case,s03-X53 interval with two ties,"Reserve all whole numbers that can round to 620 by tens, 615 through 625.",planned,
-math-grade-3,u03-3,,case,s03-X54 paper suns shortfall,"Reserve 613 minus the sum of 342 and 128, 143 against about 140.",planned,
-math-grade-3,u03-4,,routine,Untimed mixed products with private feedback,"review of math-grade-3 u01-4 [Untimed mixed products with private feedback]. planned only. Rebuild groups on paper before mixing familiar twos, fives and tens. Record only observed methods.",planned,
-math-grade-3,u03-4,,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. planned only. Demonstrate simultaneous marks and recheck on practice before individual tickets.,planned,
-math-grade-3,u03-4,,routine,Partner turns,review of math-grade-2 u01-1 day 1 [Partner turns]. Switch roles in simultaneous pairs. Keep actual names heard.,planned,
-math-grade-3,u03-4,,routine,Return and repair,"review of math-grade-2 u01-1 day 2 [Return and repair]. Give private cues, then try a fresh case.",planned,
-math-grade-3,u03-4,,model,Linked action tapes,review of math-grade-2 u02-4 day 34 [Linked action tapes]. Use the first result as the next starting amount on 55.,planned,
-math-grade-3,u03-4,,routine,"Match a story, tape, equation and line","review of math-grade-2 u04-3 day 70 [Match a story, tape, equation and line]. On 55 match the strip and equation to each amount.",planned,
-math-grade-3,u03-4,,term,tape diagram,review of math-grade-2 u01-3 day 13 [tape diagram]. Strip lengths stand for amounts.,planned,no
-math-grade-3,u03-4,,term,unknown,review of math-grade-3 u01-3 [unknown]. planned only. Point to the missing amount before replacing the box with a letter.,planned,no
-math-grade-3,u03-4,,term,equation,review of math-grade-3 u01-3 [equation]. planned only. Connect two equal amounts and name the letter in the story.,planned,no
-math-grade-3,u03-4,,routine,Assessment response and next-unit handoff,review of math-grade-3 u02-3 [Assessment response and next-unit handoff]. planned only. Show how to keep originals separate from private stubs and dated transfers.,planned,
-math-grade-3,u03-4,,notation,Letter for a missing amount,On 55 replace the box with t. On 56 combine two actions in one equation and solve.,planned,
-math-grade-3,u03-4,,routine,Ask a partner for the missing quantity,On 57 exchange facts before solving an additive two-step story.,planned,
-math-grade-3,u03-4,,routine,Component return and transfer,"On 59 use one priority cue, domain practice and a fresh paper. Preserve the original score.",planned,
-math-grade-3,u03-4,,case,Day 55 matching stock changes,318 tags gain 126 then lose 147. Match folders and buttons with final amounts 456 and 272.,planned,
-math-grade-3,u03-4,,case,Day 56 three letter equations,"375 + 141 minus 124, 463 minus 218 + 134, 284 + 137 minus 166. Results 392, 379, 255.",planned,
-math-grade-3,u03-4,,case,Day 57 stamp exchange and claim sort,461 plus 123 minus 152 gives 432. Test 311 and 250 against different stock changes.,planned,
-math-grade-3,u03-4,,case,s03-X55 paper birds,"Reserve 354 and 227 with 136 hung, two related bars with 445 left.",planned,
-math-grade-3,u03-4,,case,s03-X56 bookmarks,Reserve 447 minus 168 plus 114 = 393 as a letter equation.,planned,
-math-grade-3,u03-4,,case,s03-X57 two displays,Reserve 368 and 153 fewer. Add 215 back to 368 for 583 against 590.,planned,
-math-grade-3,u03-4,,case,Day 58 item 1 written operations,"Reserve 268 + 157, 497 + 206, 832 minus 476 and 603 minus 278. Two exchanges, method reason and inverse.",planned,
-math-grade-3,u03-4,,case,Day 58 item 2 place and tie set,"Reserve 67, 286, 82, 473, 735 and 650. Accept either supported tie.",planned,
-math-grade-3,u03-4,,case,Day 59 composition repair,357 + 166 gives 523. Contrast 513 (A).,planned,
-math-grade-3,u03-4,,case,T59a print shop tags,389 + 234 gives 623.,planned,
-math-grade-3,u03-4,,case,T59b labels and inverse,702 minus 358 gives 344 or 864 minus 236 gives 628.,planned,
-math-grade-3,u03-4,,case,T59c single place slips,"Reserve 96, 731, 89, 879, 845 and 850 with requested places.",planned,
-math-grade-3,u03-4,,case,T59h badge tray,317 plus 182 minus 135 gives 364.,planned,
+math-grade-3,u03-3,50,routine,Compare the first differing place,"review of math-grade-2 u05-3 day 85 [Compare the first differing place]. Compare hundreds, tens and ones in that order on 50.",written,
+math-grade-3,u03-3,50,model,Equal steps on three-digit scales,review of math-grade-2 u05-2 day 81 [Equal steps on three-digit scales]. Use equal spaces for equal amounts on 50.,written,
+math-grade-3,u03-3,50,term,number line,review of math-grade-2 u04-1 day 58 [number line]. A line with numbers spaced by equal steps.,written,no
+math-grade-3,u03-3,50,term,interval,review of math-grade-2 u03-1 day 41 [interval]. Teacher word for the space between adjacent marks.,written,no
+math-grade-3,u03-3,52,term,estimate,"review of math-grade-2 u03-1 day 42 [estimate]. Apply a sensible first guess to a quantity, then use rounded amounts to check.",written,no
+math-grade-3,u03-3,50,term,distance,review of math-grade-2 u04-2 day 64 [distance]. How many unit spaces a move covers.,written,no
+math-grade-3,u03-3,54,term,two-step,review of math-grade-2 u02-4 day 34 [two-step]. Use both changes to answer the end question.,written,no
+math-grade-3,u03-3,54,model,Labeled tape diagram,review of math-grade-3 u01-3 [Labeled tape diagram]. Model two actions with the first result as the next starting amount on 54.,written,
+math-grade-3,u03-3,51,term,nearest ten,A multiple of ten at the least distance from the number.,written,yes
+math-grade-3,u03-3,51,term,nearest hundred,A multiple of a hundred at the least distance.,written,yes
+math-grade-3,u03-3,52,term,round,Use the nearest value at the requested place. This sense concerns numbers.,written,yes
+math-grade-3,u03-3,52,term,halfway,Equally far from the two ends.,written,yes
+math-grade-3,u03-3,52,term,tie,Both neighbors are the same distance away.,written,yes
+math-grade-3,u03-3,52,term,about,Signals an estimate rather than an exact amount.,written,yes
+math-grade-3,u03-3,51,term,multiple,Teacher wording for whole groups of the named unit.,written,no
+math-grade-3,u03-3,51,model,Two scales for one number,On 51 keep tens and hundreds on separate strips. On 52 withdraw supplied lines.,written,
+math-grade-3,u03-3,53,routine,Mystery number with three clues,"Give a ten, a hundred and a direction from halfway. Test possible numbers.",written,
+math-grade-3,u03-3,54,routine,Round each amount to check a result,On 54 compare an exact answer with an estimate using the same actions.,written,
+math-grade-3,u03-3,50,case,Day 50 order and measure,"319, 391 and 409. Compare gaps for 230, 584, 64, 340 and 380.",written,
+math-grade-3,u03-3,51,case,Day 51 separate scales,"Measure to both bounds for 73, 356, 632 and 87.",written,
+math-grade-3,u03-3,52,case,Day 52 two rounding places,"Use 265 and 350 for ties. Mark both bounds for 340 by tens and 300 by hundreds. Single-place practice with 64, 73, 584 and 356.",written,
+math-grade-3,u03-3,53,case,Day 53 overlapping targets,314 through 316 between 310 and 320. For 500 by hundreds and 450 by tens include 451 to 454 plus 450 and 455 with tie choices.,written,
+math-grade-3,u03-3,54,case,Day 54 squares flags and ribbons,"Retrieve 32 plus 15 minus 18. Flags give 243 against 240, ribbons 580 against 590.",written,
+math-grade-3,u03-3,50,case,s03-X50 hidden end labels,Reserve 870 between hidden hundreds with 810 and 890 printed inside.,written,
+math-grade-3,u03-3,51,case,s03-X51 enlarged gap,Reserve 768 on linked scales and compare the gaps to 760 and 770.,written,
+math-grade-3,u03-3,52,case,s03-X52 hundreds and loose ones,"Reserve 9 hundreds and 28 ones to the nearest ten, 930.",written,
+math-grade-3,u03-3,53,case,s03-X53 interval with two ties,"Reserve all whole numbers that can round to 620 by tens, 615 through 625.",written,
+math-grade-3,u03-3,54,case,s03-X54 paper suns shortfall,"Reserve 613 minus the sum of 342 and 128, 143 against about 140.",written,
+math-grade-3,u03-4,55,routine,Untimed mixed products with private feedback,"review of math-grade-3 u01-4 [Untimed mixed products with private feedback]. Rebuild groups on paper before mixing familiar twos, fives and tens. Record only observed methods.",written,
+math-grade-3,u03-4,55,routine,Show each answer on paper,review of math-grade-3 u01-1 [Show each answer on paper]. Demonstrate simultaneous marks and recheck on practice before individual tickets.,written,
+math-grade-3,u03-4,55,routine,Partner turns,review of math-grade-2 u01-1 day 1 [Partner turns]. Switch roles in simultaneous pairs. Keep actual names heard.,written,
+math-grade-3,u03-4,55,routine,Return and repair,"review of math-grade-2 u01-1 day 2 [Return and repair]. Give private cues, then try a fresh case.",written,
+math-grade-3,u03-4,55,model,Linked action tapes,review of math-grade-2 u02-4 day 34 [Linked action tapes]. Use the first result as the next starting amount on 55.,written,
+math-grade-3,u03-4,55,routine,"Match a story, tape, equation and line","review of math-grade-2 u04-3 day 70 [Match a story, tape, equation and line]. On 55 match the strip and equation to each amount.",written,
+math-grade-3,u03-4,55,term,tape diagram,review of math-grade-2 u01-3 day 13 [tape diagram]. Strip lengths stand for amounts.,written,no
+math-grade-3,u03-4,55,term,unknown,review of math-grade-3 u01-3 [unknown]. Point to the missing amount before replacing the box with a letter.,written,no
+math-grade-3,u03-4,55,term,equation,review of math-grade-3 u01-3 [equation]. Connect two equal amounts and name the letter in the story.,written,no
+math-grade-3,u03-4,58,routine,Assessment response and next-unit handoff,review of math-grade-3 u02-3 [Assessment response and next-unit handoff]. Show how to keep originals separate from private stubs and dated transfers.,written,
+math-grade-3,u03-4,55,notation,Letter for a missing amount,On 55 replace the box with t. On 56 combine two actions in one equation and solve.,written,
+math-grade-3,u03-4,57,routine,Ask a partner for the missing quantity,On 57 exchange facts before solving an additive two-step story.,written,
+math-grade-3,u03-4,59,routine,Component return and transfer,"On 59 use one priority cue, domain practice and a fresh paper. Preserve the original score.",written,
+math-grade-3,u03-4,55,case,Day 55 matching stock changes,318 tags gain 126 then lose 147. Match folders and buttons with final amounts 456 and 272.,written,
+math-grade-3,u03-4,56,case,Day 56 three letter equations,"375 + 141 minus 124, 463 minus 218 + 134, 284 + 137 minus 166. Results 392, 379, 255.",written,
+math-grade-3,u03-4,57,case,Day 57 stamp exchange and claim sort,461 plus 123 minus 152 gives 432. Test 311 and 250 against different stock changes.,written,
+math-grade-3,u03-4,55,case,s03-X55 paper birds,"Reserve 354 and 227 with 136 hung, two related bars with 445 left.",written,
+math-grade-3,u03-4,56,case,s03-X56 bookmarks,Reserve 447 minus 168 plus 114 = 393 as a letter equation.,written,
+math-grade-3,u03-4,57,case,s03-X57 two displays,Reserve 368 and 153 fewer. Add 215 back to 368 for 583 against 590.,written,
+math-grade-3,u03-4,58,case,Day 58 item 1 written operations,"Reserve 268 + 157, 497 + 206, 832 minus 476 and 603 minus 278. Two exchanges, method reason and inverse.",written,
+math-grade-3,u03-4,58,case,Day 58 item 2 place and tie set,"Reserve 67, 286, 82, 473, 735 and 650. Accept either supported tie.",written,
+math-grade-3,u03-4,59,case,Day 59 composition repair,357 + 166 gives 523. Contrast 513 (A).,written,
+math-grade-3,u03-4,59,case,T59a print shop tags,389 + 234 gives 623.,written,
+math-grade-3,u03-4,59,case,T59b labels and inverse,702 minus 358 gives 344 or 864 minus 236 gives 628.,written,
+math-grade-3,u03-4,59,case,T59c single place slips,"Reserve 96, 731, 89, 879, 845 and 850 with requested places.",written,
+math-grade-3,u03-4,59,case,T59h badge tray,317 plus 182 minus 135 gives 364.,written,
 math-grade-3,u04-1,,term,divide,Use a total and one group fact to find the missing group count or size.,planned,yes
 math-grade-3,u04-1,,term,division,An operation that finds how many groups or how many in each equal group.,planned,yes
 math-grade-3,u04-1,,term,share equally,Give each group the same number and use all the objects.,planned,yes
@@ -1407,3 +1407,21 @@ math-grade-3,u03-1,42,skill,Link written place totals to a drawn exchange,Match 
 math-grade-3,u03-1,43,skill,Compare full and short addition records,Locate the unit supplied by the ones in the tens column. Explain what a small mark counts by its place.,written,
 math-grade-3,u03-2,46,skill,Revise a written subtraction reversal using a drawing,"Keep the original order. Rename the starting whole, then remove the requested amount in each place.",written,
 math-grade-3,u03-2,47,skill,Read replacement counts by place in compact subtraction,Read a short mark as a count of the unit at the top of its column. Match each replacement to its full value.,written,
+math-grade-3,u03-3,50,skill,Compare distances to adjacent hundreds,Measure the two paths on a hundred span.,written,
+math-grade-3,u03-3,50,case,Day 50 subtraction repairs,Review 721 less 467 and 804 less 267. Retry 682 less 258 and reopening 763.,written,
+math-grade-3,u03-3,51,skill,Change the scale and compare both distances,Use the sum of the two gaps to verify the scale.,written,
+math-grade-3,u03-3,51,case,Day 51 shorter retry,178 between 100 and 200.,written,
+math-grade-3,u03-3,52,skill,Round at the requested place and test a boundary,Preserve an exact multiple. Either neighbor is acceptable with equal distances.,written,
+math-grade-3,u03-3,52,case,Day 52 decision and retry sketches,"87 to tens, 642 to hundreds. Retry tens around 241 and paths from 198.",written,
+math-grade-3,u03-3,53,case,Day 53 single gaps and clues,"Test 349 through 351 by hundreds, 562 and 567 by tens. Secrets in 311 through 319.",written,
+math-grade-3,u03-3,54,skill,Judge a two-step answer with a rounded calculation,Keep both actions and compare the results.,written,
+math-grade-3,u03-3,54,case,Day 54 distance retries,318 in its tens gap and 550 in its hundreds gap.,written,
+math-grade-3,u03-4,55,skill,Connect two actions through a shared amount,Match both equations to the labeled bars.,written,
+math-grade-3,u03-4,55,case,Day 55 two changes retry,142 plus 116 less 134 gives 124.,written,
+math-grade-3,u03-4,56,skill,Write one two-step letter equation,Use the first expression in the second step. Name the quantity the letter represents.,written,
+math-grade-3,u03-4,56,case,Day 56 missing action retry,Carry 345 into a removal of 111.,written,
+math-grade-3,u03-4,57,skill,Defend a match by estimating both actions,Compare the same changes in exact and rounded work.,written,
+math-grade-3,u03-4,57,case,Day 57 two-removal retry,512 less 121 less 133 gives 258.,written,
+math-grade-3,u03-4,58,none,Unit 3 assessment only,No new instruction or fact rehearsal.,written,
+math-grade-3,u03-4,59,case,Day 59 explanation and check variants,387 + 246 gives 633. Moving four in 396 + 227 gives 400 + 223. Rename 704 as 600 + 90 + 14. Rejoin 456 and 349.,written,
+math-grade-3,u03-4,59,case,Day 59 linked repair actions,Carry 523 into the removal of 121 for 402 flags.,written,
