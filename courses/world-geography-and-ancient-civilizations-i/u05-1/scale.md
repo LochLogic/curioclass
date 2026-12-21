@@ -15,4 +15,8 @@ Separate succession notes, made up. Cut apart and group by ruling family.
 
 Reed family, ruler I | Hill family, ruler I | Reed family, ruler II
 
-Painting detail, after Art History, plate 82. In a Theban tomb painting, Nebamun hunts birds in a marsh. Mark what the painter chose to include.
+Tomb painting at Thebes, about 1386 to 1347 BCE. Pharaoh Amenhotep III sits on a throne under a canopy. Below him, people from Nubia and western Asia raise their arms in praise.
+
+After Nina de Garis Davies's 1914 painted copy, Metropolitan Museum of Art, object 15.5.1.
+
+Underline the placement clue. How does it suggest the pharaoh's importance? Whose feelings about him remain unknown?
