@@ -21,7 +21,7 @@ from_day,to_day,what,where,minutes,error,note
 10,12,root drawing,return,1,,Give back face down with written feedback before the share.
 11,12,s02-E1a,Book,5,A,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
 11,12,s02-E1b,Book,0,B,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
-11,12,s02-E2,Book,0,C,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
+11,12,s02-E2,Book,0,C,Return the overhead garden choice privately. Compare the selected view with the question in Book repair.
 11,12,s02-E3a,Screen,5,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
 11,12,s02-E3b,Screen,0,D,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
 11,12,s02-E4,Screen,0,E,Return privately in Groups. Combine corrections within each repair. Include both privacy categories.
@@ -50,7 +50,7 @@ from_day,to_day,what,where,minutes,error,note
 28,29,sC-E28-3a,Boxes,1,A,Include copies of the cue (error B). Check a remembered use against the reveal. Return privately. Group by first miss.
 28,29,sC-E28-3b,Boxes,1,C,Turn a notice into a question. Return privately. Group by first miss.
 28,29,sC-E28-4,Stop,2,J,Rehearse closure and adult help with reassurance. Return privately. Group by first miss.
-21,22,s04-X21,Reader,5,D,Compare sketches privately with the feeding link.
+21,22,s04-X21,Reader,5,D,Return every sketch or gesture record privately. Accept any finding supported by picture or sentence. Clarify a lone label. Repair preferences with the feeding example.
 22,23,s04-X22a,Find,5,A,Return both marks and sketch. Contrast lost place with wrong evidence.
 22,23,s04-X22b,Find,0,A,Return both marks and sketch. Contrast lost place with wrong evidence.
 22,23,s04-X22c,Find,0,G,Return both marks and sketch. Contrast lost place with wrong evidence.
@@ -66,6 +66,6 @@ from_day,to_day,what,where,minutes,error,note
 26,27,s04-E3,repair,0,D,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
 26,27,s04-E4,repair,0,E,Return privately at sorting after both turns. First two minutes for page makers. Reader steps share the final three minutes with day 25 flags.
 23,24,draft,Page,0,,Return private written feedback with the scrap. Revise on day 25. No later score.
-29,30,sC-X29a sC-X29b sC-X29c sC-X29d,last try,2,,Original went home. Use the Paint Time list or cover to practice the missed step after private feedback.
+29,30,sC-X29a sC-X29b sC-X29c sC-X29d,last try,2,,Original went home. Use the private record of the park point or cover copy for feedback. Practice the missed step with the Paint Time list or cover.
 29,30,sC-X29e sC-X29f,last try,1,,Original went home. Recall or ask about paintbrushes with the cards shut.
-29,30,sC-X29g,last try,2,,Original went home. Respond to a pretend surprise. Adult reassures.
+29,30,sC-X29g,last try,2,,Original went home. Use the recorded sequence from the triangle for private feedback. Respond to a pretend surprise. Adult reassures.

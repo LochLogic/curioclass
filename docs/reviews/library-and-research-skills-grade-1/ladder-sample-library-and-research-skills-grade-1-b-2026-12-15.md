@@ -91,3 +91,49 @@ No change to a higher learning goal or time allocation is needed. The day 11 pla
 | 22 | 1 | 3 | 0 |
 | 29 | 1 | 3 | 0 |
 | **All** | **3** | **10** | **0** |
+
+## Fixes applied (2026-12-15)
+
+- Day 11 FIRM picture matching, applied. The path copied the page 7 plant with a changed offset. Replaced it with an overhead branching plant and angled cutaway. Of three equal views, only the path still shows seeds growing inside an attached pod. Days 11 and 12 use the corrected frame.
+- Day 22 FIRM content, applied. The newborn repeated the older joey at a smaller scale. Corrected the menu and page 6 to show a tiny newborn and the climb toward the pouch. Kept the older animal on page 7. Updated days 22 and 23, unit field 10 and source 04ref8 using [table 6.12, red kangaroo development](https://www.wildlife.vic.gov.au/__data/assets/pdf_file/0027/671247/Part-B-Mammals-Chapter-6.pdf#page=46).
+- Day 29 FIRM timing, applied. The ordinary 12-minute retry did not fit eight minutes. The short route keeps two minutes for return and ten for repairs. Retry seconds are 45 for concurrent sock and cover starts, 90 for two dictations, 45 for list and pointers, 120 for stop and 180 for 30 private checks while packing. Total 480 seconds.
+- Day 29 SOFT stop layout, applied. Reused familiar symbols cut apart in two different triangular arrangements. Neither repeats the day 11 pointing path. The child closes and alerts, then the adult reassures.
+- Day 29 SOFT cover rehearsal, applied. Repair swapped whole lines, trace the byline and hide all models before copying independently. Sand Art and May Fox remain the retry answers.
+- Day 11 SOFT timing, applied. Separate folded covers, teacher-facing slots and a seat tally support each held point. Flag missed views for private replay during cleanup. The section retains both two-minute rounds.
+- Day 22 SOFT handoff, applied. Children touch tracked words for both parents and milk. Save marked question, heading, number and both sketches for day 23.
+- Day 22 SOFT vocabulary, applied. Introduce lining inside a coat and a cover over a box before the toy guide appears. Retain separate first-choice and tracking judgments.
+- Day 22 SOFT reused numbers, left. Replacing four leaves, the list, keys and related records exceeds a short edit in files already under correction. The questions and spatial evidence are fresh.
+- Day 29 SOFT reused numbers, applied. The list now reads Swings 21, Paths 22, Pond 23. The boat still needs Pond. Paths now leads to 22 in the middle row. Updated source 29A, key, sample, wrong response and handback.
+- Day 4 SOFT combined route, left. Replacing the umbrella and fetching block involves a separate lesson.
+- Day 4 SOFT wording, left. The center reference requires coordinated changes to the sealed flap source and section quote.
+- Day 16 SOFT credit rationale, left. The added reason belongs in an otherwise unchanged credit model.
+
+### Key lines
+
+Scanned 155 course piece files, excluding days and key files, for Key:, Answer: and Right answer, ignoring case. No matches. Moved 0 files and left 0 teacher-only matches.
+
+### Gate and known debt
+
+The verbose course gate reported 4 failing lines before and 4 after, with 0 new. The shared index-reports and plan-links checks exited nonzero on both runs. The lesson handback rule accounts for all 4, fixed 0 and left 4 as a template point. Day 6 returns s01-X6a, s01-X6b, s01-X6c and s01-X6d privately during its last three minutes, one assigned slip per child. Section 1.1 specifies no repair on day 7. The lesson check defaults to the next day and the plan check rejects same-day handback rows. No second handback was added.
+
+### For the lead: sweep
+
+- Data and section scoring. Check open findings against the whole page, including accurate picture evidence beyond the model answer. Check return instructions for the same restriction.
+- Section pieces. Compare paired views for duplicate drawings that reveal a choice. Check newborn and older animal cues against the stage named in each question.
+- Unit timing and section directions. Check visibility and recovery of missed stop points. Introduce unfamiliar spatial vocabulary before independent searches.
+
+### For the lead: read again
+
+Versions raised for the changed checks and companion items. These need an independent reader.
+
+- Day 11. s02-E1a, s02-E1b, s02-E2, s02-E3a, s02-E3b, s02-E4.
+- Day 21. s04-X21.
+- Day 22. s04-P22-3, s04-X22a, s04-X22b, s04-X22c.
+- Day 27. s04-X27a, s04-X27b, s04-X27c, s04-X27d, s04-X27e, s04-X27f.
+- Day 29. sC-X29a, sC-X29b, sC-X29c, sC-X29d, sC-X29e, sC-X29f, sC-X29g.
+
+### Ledger for the lead
+
+Day 22, answering detail, include tracked words as evidence. Day 29, Clay Pots, match swapped whole lines. For g1-device-stop-rule and park page switches by itself, record the private triangle made from separated pictures. Ledger unchanged here. Times are desk checks. No print build or classroom trial. The gate returned no rendered page counts for bean-frame.md, leaf6.md or menu.md. The revised SVGs parsed successfully.
+
+The rendered page count for d029.md also remains unverified.

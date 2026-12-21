@@ -86,3 +86,44 @@ No change to a progression, frame, scope or unit goal is needed. The day 27 sect
 | 21 | 1 | 1 | 0 |
 | 27 | 1 | 1 | 0 |
 | **Total** | **2** | **6** | **0** |
+
+## Fixes applied (2026-12-15)
+
+- Day 27 FIRM timing, applied. The old first minute left no time for the lifting prompts. Read the robin task in 45 seconds and the lifting task in 15, then allow 30 for stars during the hood reading, 90 for pairs and dictation, 60 for private replies, 120 for scans and 60 to close. Total 420 seconds. Preseat packets and total original marks beforehand.
+- Day 21 FIRM key, applied. The open prompt and unit goal allow a supported size comparison. Corrected the item, wrong response note, handback, section and days 21 and 22. Accept any supported finding, model feeding, clarify a lone label and reserve D for preference alone.
+- Day 27 SOFT exit evidence, applied. Finders trace their report on clean copies and advisers mime the addition in place. Replay at the scan, prioritize unclear replies privately and leave unheard words and tone blank.
+- Day 9 SOFT handoff, left. Separate record columns and two return routines would require edits outside the files under correction. The script already asks for separate observations.
+- Day 21 SOFT handoff, applied. Save all 30 sketches or adult gesture records before partner talk. Keep speech separate and return cues privately on day 22.
+- Day 3 SOFT timing, left. The overlapping scan needs explicit wording in an otherwise unchanged lesson.
+- Day 14 SOFT practice overlap, left. Changing the tunnel rehearsal would open a separate lesson. The bead retry remains a new case.
+- Day 3 SOFT vocabulary, left. The bridge from fact book to information book belongs in the unchanged lantern lesson.
+
+### Key lines
+
+Scanned 155 course piece files, excluding days and key files, for Key:, Answer: and Right answer, ignoring case. No matches. Moved 0 files and left 0 teacher-only matches.
+
+### Gate and known debt
+
+The verbose course gate reported 4 failing lines before and 4 after, with 0 new. The shared index-reports and plan-links checks exited nonzero on both runs. The lesson handback rule accounts for all 4, fixed 0 and left 4 as a template point. Day 6 returns s01-X6a, s01-X6b, s01-X6c and s01-X6d privately during its last three minutes, one assigned slip per child. Section 1.1 specifies no repair on day 7. The lesson check defaults to the next day and the plan check rejects same-day handback rows. No second handback was added.
+
+### For the lead: sweep
+
+- Data and section scoring. Check open findings against the whole page, including accurate picture evidence beyond the model answer. Check return instructions for the same restriction.
+- Section pieces. Compare paired views for duplicate drawings that reveal a choice. Check newborn and older animal cues against the stage named in each question.
+- Unit timing and section directions. Check visibility and recovery of missed stop points. Introduce unfamiliar spatial vocabulary before independent searches.
+
+### For the lead: read again
+
+Versions raised for the changed checks and companion items. These need an independent reader.
+
+- Day 11. s02-E1a, s02-E1b, s02-E2, s02-E3a, s02-E3b, s02-E4.
+- Day 21. s04-X21.
+- Day 22. s04-P22-3, s04-X22a, s04-X22b, s04-X22c.
+- Day 27. s04-X27a, s04-X27b, s04-X27c, s04-X27d, s04-X27e, s04-X27f.
+- Day 29. sC-X29a, sC-X29b, sC-X29c, sC-X29d, sC-X29e, sC-X29f, sC-X29g.
+
+### Ledger for the lead
+
+Day 22, answering detail, include tracked words as evidence. Day 29, Clay Pots, match swapped whole lines. For g1-device-stop-rule and park page switches by itself, record the private triangle made from separated pictures. Ledger unchanged here. Times are desk checks. No print build or classroom trial. The gate returned no rendered page counts for bean-frame.md, leaf6.md or menu.md. The revised SVGs parsed successfully.
+
+The rendered page count for d029.md also remains unverified.

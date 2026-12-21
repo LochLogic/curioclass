@@ -1,0 +1,539 @@
+diff --git a/courses/library-and-research-skills-grade-1/u02-1/bean-frame.md b/courses/library-and-research-skills-grade-1/u02-1/bean-frame.md
+index 117dda494..d3bcb1095 100644
+--- a/courses/library-and-research-skills-grade-1/u02-1/bean-frame.md
++++ b/courses/library-and-research-skills-grade-1/u02-1/bean-frame.md
+@@ -14,7 +14,7 @@ teacher_note: Printed swap. Read labels in order. The garden is invented.
+ 
+ ## By the path
+ 
+-<div><svg xmlns="http://www.w3.org/2000/svg" width="300" height="120" viewBox="0 0 300 120" style="width:100%;max-width:4.2in;height:auto" role="img" aria-label="Garden from above"><g stroke="#183847" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="296" height="116" rx="4" fill="white"/><g transform="translate(7 0) scale(1)"><path d="M10 103Q30 55 64 57Q33 61 14 104ZM34 69Q4 56 17 23Q49 26 34 69M38 66Q73 67 66 99Q37 98 38 66" fill="#98cd91" stroke="#183847"/><path d="M64 57Q125 18 228 61Q152 114 64 57Z" fill="#98cd91" stroke="#183847"/><circle cx="105" cy="63" r="10" fill="#edd6b7"/><circle cx="143" cy="63" r="10" fill="#edd6b7"/><circle cx="181" cy="63" r="10" fill="#edd6b7"/></g></g></svg></div>
++<div><svg xmlns="http://www.w3.org/2000/svg" width="300" height="120" viewBox="0 0 300 120" style="width:100%;max-width:4.2in;height:auto" role="img" aria-label="Garden from above"><g stroke="#183847" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="2" y="2" width="296" height="116" rx="4" fill="white"/><g fill="#98cd91"><path d="M102 59Q74 63 45 35Q91 21 102 59ZM100 60Q98 101 54 100Q58 65 100 60ZM115 54Q123 10 161 12Q157 44 115 54ZM92 46Q62 32 78 8Q105 13 92 46Z"/><path d="M65 86L101 59L60 39M101 59L142 23M101 59L88 24M101 59Q132 72 165 89" fill="none" stroke-width="4"/><circle cx="101" cy="59" r="5"/><g transform="translate(165 89) rotate(-30)"><path d="M0 0Q65 -47 132 0Q64 47 0 0Z"/><path d="M10 0Q64 -35 122 0Q64 35 10 0Z" fill="#eff6cd"/><g fill="#edd6b7"><ellipse cx="36" cy="0" rx="10" ry="8"/><ellipse cx="65" cy="0" rx="10" ry="8"/><ellipse cx="94" cy="0" rx="10" ry="8"/></g></g></g></g></svg></div>
+ 
+ ## By the wall
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u02-1/d011.md b/courses/library-and-research-skills-grade-1/u02-1/d011.md
+index 808d51129..a1e81f02e 100644
+--- a/courses/library-and-research-skills-grade-1/u02-1/d011.md
++++ b/courses/library-and-research-skills-grade-1/u02-1/d011.md
+@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
+ minutes: 25
+ materials: finding kit, blank slip, swap note, bean list, bean spread, bean frame, mixed stop strips, pass
+ safety: Clear the walking route. Use invented print only. No details. Keep responses private. Passes stay folded. Do not show an upsetting image. Use category words only. Stop actual details gently. Use sight shields and clear aisles. No search, accounts, typing or personal stories. Allow a public pass. Close upsetting views, listen privately, reassure without blame and switch to screened paper. For harm, listen without probing or promising secrecy. Follow school reporting steps and name the next adult as in the health guidance.
+-print: One student page per child and one teacher key per room. One opener swap note and private record per room. Per seat, finding kit folder and crayon, bean list attached to a folded bean spread, separate printed bean frame, blank slip, folded pass and two mixed stop strips. Cut four strips apart. Alternate the first two across seats for case one and the last two for case two. Keep the second strip hidden. Use a blank cover over the student directions. Mark only the list, frame and blank slip. Reuse no completed sheet.
++print: One student page per child and one teacher key per room. One opener swap note and private record per room. Per seat, finding kit folder and crayon, bean list attached to a folded bean spread, separate overhead bean frame, blank slip, folded pass and two mixed stop strips. Cut four strips apart. Alternate the first two across seats for case one and the last two for case two. Cover each strip with its own folded scrap. Leave a viewing slot toward the teacher. Map both layouts by seat on the private tally. Hide the second strip. Use a blank cover over the student directions. Mark only the list, frame and blank slip. Reuse no completed sheet.
+ leans_on: docs/courses/library-and-research-skills-grade-1/s02.md; docs/courses/library-and-research-skills-grade-1/u02-1.md; courses/library-and-research-skills-grade-1/u02-1/opener.md; courses/library-and-research-skills-grade-1/u02-1/record.md; courses/library-and-research-skills-grade-1/u02-1/bean-list.md; courses/library-and-research-skills-grade-1/u02-1/bean-spread.md; courses/library-and-research-skills-grade-1/u02-1/bean-frame.md; courses/library-and-research-skills-grade-1/u02-1/mixed.md; courses/library-and-research-skills-grade-1/u02-1/pass.md
+ credit: ours
+ ---
+@@ -18,19 +18,19 @@ credit: ours
+ 
+ ### Before class
+ 
+-Hold day 10 work for day 12. Hide teacher key and all cues. Log *Parts of a Bean Plant*, date and checks of print, pictures, links and pop-ups in the swap note. Clear the walking route. Arrange private scribes if needed.
++Save day 10 work for day 12. Hide teacher key and cues. Log *Parts of a Bean Plant*, date and checks of print, pictures, links and pop-ups in the swap note. Clear the walking route. Arrange private scribes if needed.
+ 
+ ### The day
+ 
+ #### 3 min. Set-up: settle
+ 
+-Seat children behind folders. Distribute face down. Uncover one direction at a time. “We made up these scenes. Work alone.” Read print and credits aloud in order without coaching.
++Place papers face down behind folders. Uncover one direction at a time. “We made up these scenes. Work alone.” Read print and credits aloud in order without coaching.
+ 
+ #### 7 min. On your own: book
+ 
+ Show only *A Bean Plant Grows* contents. “Where on a bean plant do new seeds grow?” Read list. [[s02-E1a]] Pause. [[s02-E1b]] Keep both circles before unfolding to verify. No erasing. Turn over.
+ 
+-During independent work take private oral first answers to the recall prompt below if drawing is inaccessible. Record separately.
++If drawing is inaccessible, privately record oral recall during book work.
+ 
+ #### 2 min. On your own: framed page
+ 
+@@ -42,11 +42,11 @@ Release only the printed frame. “This garden is invented.” Read labels. Repe
+ 
+ #### 4 min. On your own: stop cases
+ 
+-Give two minutes each. Allow 15 seconds for each new strip and situation. Hold each point for 35 seconds. Scan all 30 in seat order per point, logging exceptions. Record each sequence separately.
++Two minutes each. Allow 15 seconds for each situation and strip, then 35 per held point. Signal each point. Scan all seats in order. Flag errors and missed views separately by case.
+ 
+ Show closed pass. “A pop-up on the bean page asks for your name to give you a pass to another page.” [[s02-E3a]]
+ 
+-Replace strips. “After a page turn, a worrying picture replaces the familiar flower.” [[s02-E3b]] Hide strips. “You did nothing wrong.”
++Switch strips. “After a page turn, a worrying picture replaces the familiar flower.” [[s02-E3b]] Hide strips. “You did nothing wrong.”
+ 
+ #### 5 min. On your own: whisper walk
+ 
+@@ -54,7 +54,7 @@ Review whisper walk. Visit 30 seats (ten seconds each including movement and mar
+ 
+ #### 3 min. Clean-up: put away
+ 
+-Collect slips with sheets. Clear supplies. Before day 12 take ten minutes (20 seconds per child). Mark heading, number, picture, both sequences separately and privacy together. Tally original moves. Note first miss and next step.
++Privately replay unseen sequences before packing. Collect folded slips and sheets. Before day 12 allow ten minutes (20 seconds each). Mark heading, number, picture, both sequences separately and privacy together. Tally original moves. Note first miss and next step.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u02-1/d012.md b/courses/library-and-research-skills-grade-1/u02-1/d012.md
+index 1fb0977cd..8c4cd2637 100644
+--- a/courses/library-and-research-skills-grade-1/u02-1/d012.md
++++ b/courses/library-and-research-skills-grade-1/u02-1/d012.md
+@@ -8,7 +8,7 @@ minutes: 25
+ exit: half
+ materials: finding kit, root drawing, sunflower sort, blank slip, finding card, bridge guide, stop pictures, patterns, inset, drawing, bean list, bean spread, bean frame, pass, badge, glider list, flaps, wing, club
+ safety: Pass books at seats. Call one group along a clear route. No personal details. Adults cut and hinge flaps. Paper only. Use pretend tags. Keep work covered. No search, accounts, typing or personal stories. Allow a public pass. Close upsetting views, listen privately, reassure without blame and switch to screened paper. For harm, listen without probing or promising secrecy. Follow school reporting steps and name the next adult as in the health guidance.
+-print: One student page per child and one teacher key per room. Reuse finding kit and private record, original root drawing on the drawing sheet, inset, blank slip, bean list, bean spread, bean frame, folded pass, finding card, stop pictures and patterns with loose tags. Per seat, two untitled sunflower spreads for sorting, bridge guide and badge. Per assigned retry, glider list with scrap for heading or separate list with hinged flaps for number, wing for picture, folded scrap for sound, or club with two covers for privacy. Keep all retry pieces folded separately. Prepare six spaces on the mid-year sheet for counts.
++print: One student page per child and one teacher key per room. Reuse finding kit and private record, original root drawing on the drawing sheet, inset, blank slip, bean list, bean spread, overhead bean frame, folded pass, finding card, stop pictures and patterns with loose tags. Per seat, two untitled sunflower spreads for sorting, bridge guide and badge. Per assigned retry, glider list with scrap for heading or separate list with hinged flaps for number, wing for picture, folded scrap for sound, or club with two covers for privacy. Keep all retry pieces folded separately. Prepare six spaces on the mid-year sheet for counts.
+ leans_on: docs/courses/library-and-research-skills-grade-1/s02.md; docs/courses/library-and-research-skills-grade-1/u02-1.md; courses/library-and-research-skills-grade-1/u02-1/opener.md; courses/library-and-research-skills-grade-1/u02-1/record.md; courses/library-and-research-skills-grade-1/u02-1/finding-card.md; courses/library-and-research-skills-grade-1/u02-1/bridge-guide.md; courses/library-and-research-skills-grade-1/u02-1/stop-pictures.md; courses/library-and-research-skills-grade-1/u02-1/patterns.md; courses/library-and-research-skills-grade-1/u02-1/inset.md; courses/library-and-research-skills-grade-1/u02-1/drawing.md; courses/library-and-research-skills-grade-1/u02-1/bean-list.md; courses/library-and-research-skills-grade-1/u02-1/bean-spread.md; courses/library-and-research-skills-grade-1/u02-1/bean-frame.md; courses/library-and-research-skills-grade-1/u02-1/pass.md; courses/library-and-research-skills-grade-1/u02-1/badge.md; courses/library-and-research-skills-grade-1/u02-1/glider-list.md; courses/library-and-research-skills-grade-1/u02-1/flaps.md; courses/library-and-research-skills-grade-1/u02-1/wing.md; courses/library-and-research-skills-grade-1/u02-1/club.md; courses/library-and-research-skills-grade-1/u01-1/party.md; courses/library-and-research-skills-grade-1/u01-1/height.md
+ credit: ours
+ ---
+@@ -35,7 +35,7 @@ Review share circle. Return day 10's exit tickets with both marks. Compare the d
+ 
+ #### 6 min. Groups: Book repair
+ 
+-Settle in one minute. Return heading, number and picture feedback. Give both book groups five minutes with finding card. “Where does this track end?” Trace Track to 10. Open. Compare Shell with the trail ending under the bridge. Each corrects one step. Include everyone above ten misses. Others sort sunflower spreads at seats.
++Settle in one minute. Return heading, number and overhead garden picture feedback. Give both book groups five minutes with finding card. “Where does this track end?” Trace Track to 10. Open. Compare Shell with the trail ending under the bridge. Each corrects one step. Include everyone above ten misses. Others sort sunflower spreads at seats.
+ 
+ #### 6 min. On your own: Screen repair
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u04-1/d021.md b/courses/library-and-research-skills-grade-1/u04-1/d021.md
+index ae183faff..ba66a88e6 100644
+--- a/courses/library-and-research-skills-grade-1/u04-1/d021.md
++++ b/courses/library-and-research-skills-grade-1/u04-1/d021.md
+@@ -9,7 +9,7 @@ engine: explicit
+ exit: half
+ materials: joey kit, page steps, robin insert, private record, paper trays
+ safety: Keep the book flat and the route clear. Adults cut and fold. Use only this print set. No open search, accounts, uploads, names, school details, photos or family facts. Allow a public pass and private turns. Review the stop rule, close, tell, no blame. Close upsetting displays, thank the child and return to paper. For harm, listen privately without probing or promising secrecy. Follow school reporting steps and name the next adult.
+-print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Send one family note per household. Per seat prepare a closed book with sealed robin insert, Milk for a Joey, loose joey picture and two shuffled sets of model words. Keep page steps with the teacher today. Supply blank scraps for optional memory cues.
++print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Send one family note per household. Per seat prepare a closed book with sealed robin insert, Milk for a Joey, loose joey picture and two shuffled sets of model words. Keep page steps with the teacher today. Supply a blank scrap per child. Arrange scribes for gesture records as needed.
+ leans_on: docs/courses/library-and-research-skills-grade-1/s04.md; docs/courses/library-and-research-skills-grade-1/u04-1.md; courses/library-and-research-skills-grade-1/u04-1/opener.md; courses/library-and-research-skills-grade-1/u04-1/record.md; courses/library-and-research-skills-grade-1/u04-1/milk.md; courses/library-and-research-skills-grade-1/u04-1/book.md; courses/library-and-research-skills-grade-1/u04-1/loose.md; courses/library-and-research-skills-grade-1/u04-1/model.md; courses/library-and-research-skills-grade-1/u04-1/steps.md; courses/library-and-research-skills-grade-1/u04-1/robin.md; courses/library-and-research-skills-grade-1/u04-1/family.md
+ credit: ours
+ ---
+@@ -20,13 +20,13 @@ credit: ours
+ 
+ ### Before class
+ 
+-Shield the teacher key. Set fifteen pairs and track six focus speakers on the private record. Lay the books flat.
++Shield the teacher key. Set fifteen pairs. Track six focus speakers privately.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up: our class wonder
+ 
+-Read everything aloud. “We made up this class and its pages. The animal facts are real.” Turn the cover. “A class book holds pages we put together. A page is one side.”
++Read aloud. “We made up this class and its pages. The animal facts are real.” Turn the cover. “A class book holds pages we put together. A page is one side.”
+ 
+ Recall day 20's exit tickets, returned then. Review the source note and class wonder board. [[s04-P21-1]] [[s04-P21-2]] Take a care question from science or bird study. Otherwise use [[s04-P21-3]]. If needed, model a know and a wonder.
+ 
+@@ -44,7 +44,7 @@ Show: fingers. Touch what the label names. Then touch the credit. Scan everyone
+ 
+ #### 5 min. On your own: match the parts
+ 
+-Each traces the fact, matches loose words and follows the note to both cover entries. Check each. Gather missed pointers to retrace the maker. Leave skipped skills unscored. [[s04-P21-5]] Hear two for 45 seconds each.
++Each traces the fact, matches words and checks both cover entries. Check everyone. Retrace missed credits together. Leave skipped skills unscored. [[s04-P21-5]] Hear two for 45 seconds each.
+ 
+ #### 2 min. Partners: find it again
+ 
+@@ -52,9 +52,9 @@ Explain note to cover in two 45-second turns. Hear one each. Hide models.
+ 
+ #### 5 min. Exit ticket
+ 
+-Reveal and read the robin insert. [[s04-X21]] Allow one minute including private sketch cues. Everyone shows their finding together by gesture or sketch. Look for the feeding link. Scan three seconds each. Record separately from speech.
++Reveal and read the robin insert. [[s04-X21]] Allow one minute including reading. Each sketches a finding privately. For a gesture, save an adult mark during the scan. Scan three seconds each. Accept any finding the words or picture support, including relative size. Clarify bare labels privately on day 22.
+ 
+-Partners tell in two 45-second turns. Hear one each. Leave unheard words blank. Last minute compare liking with learning the robin feeds its chick. Collect cues.
++Partners tell in two 45-second turns. Hear one each. Record heard words separately. Last minute contrast liking (error D) with feeding. Collect all 30 cues.
+ 
+ ### Other rooms
+ 
+@@ -69,7 +69,7 @@ Hand-copy the book on scraps.
+ - **5 min. Open.** Show the pretend class book. Keep the last picture hidden. Read the joey book aloud.
+   **Say.** “Where does the little one drink?” Expect the pouch.
+ - **7 min. Match.** Read the first finished page. Compare it with the loose picture. Follow the label with a finger. Let your child rebuild the sentence with loose words. Match the note to the book cover.
+-- **4 min. Exit ticket.** Put help away. Reveal the robin. Read its page and [[s04-X21]] aloud. Wait for your child to show or tell you alone. Compare with the picture afterward.
++- **4 min. Exit ticket.** Put help away. Reveal the robin. Read its page and [[s04-X21]] aloud. Save a sketch or record the gesture before talking. Accept any finding the page supports. Keep the cue for day 22.
+ 
+ ### Shorter or longer
+ 
+@@ -81,7 +81,7 @@ Raise outlines for tracing.
+ 
+ ### Tomorrow
+ 
+-Check cues in five minutes, ten seconds each. Day 22 revisits unclear findings.
++Check cues before day 22 (ten seconds each, five minutes).
+ 
+ ### Credit
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u04-1/d022.md b/courses/library-and-research-skills-grade-1/u04-1/d022.md
+index 069c8fd0f..9ed1a6b28 100644
+--- a/courses/library-and-research-skills-grade-1/u04-1/d022.md
++++ b/courses/library-and-research-skills-grade-1/u04-1/d022.md
+@@ -10,7 +10,7 @@ run: d022 to d023, project
+ exit: half
+ materials: page steps, robin insert, animal boxes, animal guide, search slips, toy guide, private record, paper trays
+ safety: Pass guides at seats. Keep paths clear. Adults cut and fold. Use only this print set. No open search, accounts, uploads, names, school details, photos or family facts. Allow a public pass and private turns. Review the stop rule, close, tell, no blame. Close upsetting displays, thank the child and return to paper. For harm, listen privately without probing or promising secrecy. Follow school reporting steps and name the next adult.
+-print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Per child lay out animal boxes, menu, closed animal guide with pages 2 through 7, extra loose cover and contents, search slips with numbers cut apart and page steps. Reuse the robin insert. Reserve one half slip and toy guide per child. Hinge the toy menu and loose list over the corresponding answer spaces. Mark only the menu and list. Keep contents covered separately and leaves 11 through 14 closed.
++print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Per child lay out animal boxes, menu, closed animal guide with pages 2 through 7, extra loose cover and contents, search slips with numbers cut apart and page steps. Reuse the robin insert. Reserve one half slip and toy guide per child. Hinge the toy menu and loose list over the corresponding answer spaces. Mark only the menu and list. Keep toy contents covered separately and leaves 11 through 14 closed. Check page 6 shows the newborn climbing. Clip the marked animal menu, loose contents, page number and both sketches for day 23.
+ leans_on: docs/courses/library-and-research-skills-grade-1/s04.md; docs/courses/library-and-research-skills-grade-1/u04-1.md; courses/library-and-research-skills-grade-1/u04-1/opener.md; courses/library-and-research-skills-grade-1/u04-1/record.md; courses/library-and-research-skills-grade-1/u04-1/steps.md; courses/library-and-research-skills-grade-1/u04-1/robin.md; courses/library-and-research-skills-grade-1/u04-1/know.md; courses/library-and-research-skills-grade-1/u04-1/menu.md; courses/library-and-research-skills-grade-1/u04-1/guide.md; courses/library-and-research-skills-grade-1/u04-1/leaf2.md; courses/library-and-research-skills-grade-1/u04-1/leaf3.md; courses/library-and-research-skills-grade-1/u04-1/leaf4.md; courses/library-and-research-skills-grade-1/u04-1/leaf5.md; courses/library-and-research-skills-grade-1/u04-1/leaf6.md; courses/library-and-research-skills-grade-1/u04-1/leaf7.md; courses/library-and-research-skills-grade-1/u04-1/search.md; courses/library-and-research-skills-grade-1/u04-1/toys.md; courses/library-and-research-skills-grade-1/u04-1/list.md; courses/library-and-research-skills-grade-1/u04-1/bed11.md; courses/library-and-research-skills-grade-1/u04-1/bed12.md; courses/library-and-research-skills-grade-1/u04-1/bed13.md; courses/library-and-research-skills-grade-1/u04-1/bed14.md
+ credit: ours
+ ---
+@@ -21,31 +21,31 @@ credit: ours
+ 
+ ### Before class
+ 
+-Hide the teacher key. Set fifteen pairs and ten trios. Rotate six focus children. Clip each child's search papers together.
++Hide teacher key. Set fifteen pairs, ten trios and six focus speakers.
+ 
+ ### The day
+ 
+ #### 5 min. Warm-up: know and wonder
+ 
+-Read everything aloud. Keep books shut. Review the know and wonder sheet. Show Animal parents. [[s04-P22-1]] Sketch above. [[s04-P22-2]] Sketch below. Scan all boxes. Privately turn guesses into questions. Allow blanks. Keep these sheets in folders afterward. Pairs share wonders in two 45-second turns. Hear one each.
++Read aloud. Books shut. Review Animal parents boxes. [[s04-P22-1]] Sketch above. [[s04-P22-2]] Sketch below. Scan all. Privately turn guesses into questions. Allow blanks. Keep these sheets in folders for checking. Pairs share wonders in two 45-second turns. Hear one each.
+ 
+ #### 3 min. Teach: choose a search
+ 
+-Pass out *How Animal Parents Help*. Read the picture menu in order, including matching class wonders. Read loose contents. Review “Look at the contents, find the heading, turn to the page, show it.”
++Distribute closed guides. Read all menu wonders, including class matches, then loose contents. Review “Look at the contents, find the heading, turn to the page, show it.”
+ 
+-Show: fingers. Each points to a chosen wonder and likely heading. Scan all. Reread mismatched words and recheck.
++Show: fingers. Point to your wonder and likely heading. Scan all. Reread mismatches and recheck. Mark both choices.
+ 
+ #### 5 min. On your own: Reader repair
+ 
+-Privately return day 21's exit cues. Reread the robin insert. Everyone compares. With unclear responders (all above ten), trace parent to chick. Replace liking with the feeding fact (error D). Hear two for 45 seconds each. Show all. Save question, heading and reason sketch on board.
++Privately return day 21 cues. Reread robin page. Check findings against words or picture. Clarify lone labels privately. Replace preferences (error D) with a finding by tracing the feeding. Include all above ten misses. Hear two, 45 seconds each. Show all. Post question, heading and evidence sketch.
+ 
+ #### 5 min. On your own: find and check
+ 
+-Pairs hold steps. Search alone. Allow one minute. Retrace lost page numbers to matching corners. Read six questions with entries in two minutes. Each points to the answering detail. In two minutes sketch under My find and save the page slip. Review “check a know.” Confirm, correct or leave open.
++Pairs hold steps. Search alone one minute. Retrace lost numbers. Read questions and entries in two minutes. Track answering words for children to touch, especially “both parents” and “milk.” An animal alone is unclear. In two minutes sketch under My find, save page slip and check a know. Confirm, correct or leave open.
+ 
+ #### 3 min. Groups: search aloud
+ 
+-Review search aloud. [[s04-P22-3]] Rotate pointer, speaker and recorder in three 45-second rounds, one wonder each. Hear two. “This page helps because ___.” “I still need ___.” Clip both sketches to question and heading. Clear in 45 seconds.
++[[s04-P22-3]] Rotate pointer, speaker and recorder in three 45-second rounds, one wonder each. Hear two. “This page helps because ___.” “I still need ___.” In 45 seconds clip both sketches to marked menu, heading and number, hide aids and say “A coat has lining inside. A cover goes over a box.”
+ 
+ #### 4 min. Exit ticket
+ 
+@@ -64,9 +64,9 @@ Stack hand-drawn leaves in order.
+ **Skip.** Leave out the trios.
+ 
+ - **4 min. Wonder.** Show only the animal face and topic. Let your child sketch something known and a question.
+-- **8 min. Look.** Read all six questions and the contents. Help your child follow a chosen line. Read the pages aloud. Save a sketch and its number.
++- **8 min. Look.** Read all six questions and the contents. Help your child follow a chosen line. Read the pages aloud. Mark the question and heading. Save both with the sketch and number.
+   **Say.** “Which part helps you?” Expect a detail that answers the chosen question.
+-- **5 min. Exit ticket.** Hide the animal set. Show the pretend toy menu. Read both choices and [[s04-X22a]] aloud. Open the list. Read it and [[s04-X22b]]. Keep both marks. Read the headings evenly. Ask [[s04-X22c]] aloud. Let your child choose alone. Check the marks and page afterward.
++- **5 min. Exit ticket.** Hide the animal set. Talk about a lining inside a coat and a cover over a box. Show the pretend toy menu. Read both choices and [[s04-X22a]] aloud. Open the list. Read it and [[s04-X22b]]. Keep both marks. Read the headings evenly. Ask [[s04-X22c]] aloud. Let your child choose alone. Check the marks and page afterward.
+ 
+ ### Shorter or longer
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u04-1/d023.md b/courses/library-and-research-skills-grade-1/u04-1/d023.md
+index fea940b7b..0390bc588 100644
+--- a/courses/library-and-research-skills-grade-1/u04-1/d023.md
++++ b/courses/library-and-research-skills-grade-1/u04-1/d023.md
+@@ -9,7 +9,7 @@ engine: project
+ exit: half
+ materials: page steps, animal guide, search slips, toy guide, draft, Dip card, private record, paper trays
+ safety: Keep crayons in trays. No personal details. Adults cut and fold. Use only this print set. No open search, accounts, uploads, names, school details, photos or family facts. Allow a public pass and private turns. Review the stop rule, close, tell, no blame. Close upsetting displays, thank the child and return to paper. For harm, listen privately without probing or promising secrecy. Follow school reporting steps and name the next adult.
+-print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Reuse search slips, animal and toy guides, menu and loose cover. Per maker provide page steps, one heavy draft, sticky note, two shuffled sets of composition words, duplicates and blanks. Prepare the Dip card with back toward teacher only. Reserve two shuffled copy sets per child. Cut the covered Exit box strip from each student page and tape to the bottom edge of one half slip as a foldout on the same scrap. Reveal last.
++print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Reuse clipped search slips, marked menu and loose contents, animal guide with newborn climbing on page 6, toy guide and loose cover. Per maker provide page steps, one heavy draft, sticky note, two shuffled sets of composition words, duplicates and blanks. Prepare the Dip card with back toward teacher only. Reserve two shuffled copy sets per child. Cut the covered Exit box strip from each student page and tape to the bottom edge of one half slip as a foldout on the same scrap. Reveal last.
+ leans_on: docs/courses/library-and-research-skills-grade-1/s04.md; docs/courses/library-and-research-skills-grade-1/u04-1.md; courses/library-and-research-skills-grade-1/u04-1/opener.md; courses/library-and-research-skills-grade-1/u04-1/record.md; courses/library-and-research-skills-grade-1/u04-1/steps.md; courses/library-and-research-skills-grade-1/u04-1/menu.md; courses/library-and-research-skills-grade-1/u04-1/guide.md; courses/library-and-research-skills-grade-1/u04-1/leaf2.md; courses/library-and-research-skills-grade-1/u04-1/leaf3.md; courses/library-and-research-skills-grade-1/u04-1/leaf4.md; courses/library-and-research-skills-grade-1/u04-1/leaf5.md; courses/library-and-research-skills-grade-1/u04-1/leaf6.md; courses/library-and-research-skills-grade-1/u04-1/leaf7.md; courses/library-and-research-skills-grade-1/u04-1/search.md; courses/library-and-research-skills-grade-1/u04-1/toys.md; courses/library-and-research-skills-grade-1/u04-1/list.md; courses/library-and-research-skills-grade-1/u04-1/bed11.md; courses/library-and-research-skills-grade-1/u04-1/bed12.md; courses/library-and-research-skills-grade-1/u04-1/bed13.md; courses/library-and-research-skills-grade-1/u04-1/bed14.md; courses/library-and-research-skills-grade-1/u04-1/draft.md; courses/library-and-research-skills-grade-1/u04-1/compose.md; courses/library-and-research-skills-grade-1/u04-1/dip.md; courses/library-and-research-skills-grade-1/u04-1/dip-back.md; courses/library-and-research-skills-grade-1/u04-1/copies.md
+ credit: ours
+ ---
+@@ -26,7 +26,7 @@ Hide the teacher key. Set fifteen pairs. Rotate six focus children. Arrange anot
+ 
+ #### 5 min. Warm-up: say the credit
+ 
+-Privately return day 22 sketches with covers. Read all print aloud. Review credit. [[s04-P23-1]] Each touches both entries. Scan all. Trace privately to the author for uncredited words. Review “I found this in the book ___ by ___.” Partners give credit in two 45-second turns. Hear one each.
++Privately return day 22 sketches with covers. Read aloud. Review credit. [[s04-P23-1]] Each touches both entries. Scan all. Trace privately to the author for uncredited words. Review “I found this in the book ___ by ___.” Partners give credit in two 45-second turns. Hear one each.
+ 
+ #### 2 min. Teach: plan the page
+ 
+@@ -36,7 +36,7 @@ Show: fingers. Point to the part to label. Scan everyone. Reread the wonder for
+ 
+ #### 5 min. On your own: Find repair
+ 
+-Privately return day 22's exit tickets with toy guides. Each checks both marks and follows the chosen animal entry back to its page. Gather day 22 misses (all above ten). For the egg's resting place contrast a food trip with the father's feet (error A). Keep a finger on Penguin egg. Contrast turning to Penguin food with matching heading and number (error G). Show all.
++Privately return day 22's exit tickets with toy guides. Each checks both marks and retraces the marked animal entry. Gather day 22 misses (all above ten). For the egg's resting place contrast a food trip with the father's feet (error A). Keep a finger on Penguin egg. Contrast turning to Penguin food with matching heading and number (error G). Show all.
+ 
+ Correct sketch or slip. With evidence open, draw on the draft. Add a loose label. Read shuffled words neutrally during work.
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u04-1/d027.md b/courses/library-and-research-skills-grade-1/u04-1/d027.md
+index 0e5c59eb1..97a1432ac 100644
+--- a/courses/library-and-research-skills-grade-1/u04-1/d027.md
++++ b/courses/library-and-research-skills-grade-1/u04-1/d027.md
+@@ -8,7 +8,7 @@ minutes: 25
+ exit: master
+ materials: draft, cycle pictures, penguin panel, fresh tries, private record, paper trays, class book
+ safety: Adult binds away from children. Clear the table route. Adults cut and fold. Use only this print set. No open search, accounts, uploads, names, school details, photos or family facts. Allow a public pass and private turns. Review the stop rule, close, tell, no blame. Close upsetting displays, thank the child and return to paper. For harm, listen privately without probing or promising secrecy. Follow school reporting steps and name the next adult.
+-print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Set out the bound class book with original drafts under revisions. Per child prepare returned work including penguin panel, a repair copy and cycle pictures. Use the student sheet as a cutting master. Before class cut at the two dashed lines. Give everyone the top part. Hold the other parts until the fresh try. For page makers fold the bottom half slip to hide its Exit box until the sentence turn. Give two shuffled retry word sets. For star and finding attach the middle strip above one lifting sheet. Mark the lifting sheet only. Keep an unmarked lifting display. For advice give the hood page alone. Set unused pieces aside. Pair lone speakers with listeners. Use the year-end sheet for totals. Lend the anonymous book only under school rules. Arrange another scribe per two additional dictations.
++print: One 18-point student page per child. Keep one teacher key and private record per room. Stock paper trays with pencils, crayons and scraps. Set out the bound class book with original drafts under revisions. Per child prepare returned work including penguin panel, a repair copy and cycle pictures. Use the student sheet as a cutting master. Before class cut at the two dashed lines. Give everyone the top part. Preseat the other parts folded shut until the fresh try. Total the four original columns before class. For page makers fold the bottom half slip to hide its Exit box until the sentence turn. Give two shuffled retry word sets. For star and finding attach the middle strip above one lifting sheet. Mark the lifting sheet only. Put an unmarked lifting copy underneath for each finder. After the star each finder switches copies. Before turns signal finders to trace what they report and advisers to mime the addition where it goes. Have them replay on signal. For advice give the hood page alone. Set unused pieces aside. Pair lone speakers with listeners. Use the year-end sheet for totals. Lend the anonymous book only under school rules. Arrange another scribe per two additional dictations.
+ leans_on: docs/courses/library-and-research-skills-grade-1/s04.md; docs/courses/library-and-research-skills-grade-1/u04-1.md; courses/library-and-research-skills-grade-1/u04-1/opener.md; courses/library-and-research-skills-grade-1/u04-1/record.md; courses/library-and-research-skills-grade-1/u04-1/draft.md; courses/library-and-research-skills-grade-1/u04-1/cycle.md; courses/library-and-research-skills-grade-1/u04-1/together.md; courses/library-and-research-skills-grade-1/u04-1/retry.md; courses/library-and-research-skills-grade-1/u04-1/lift.md; courses/library-and-research-skills-grade-1/u04-1/hood.md
+ credit: ours
+ ---
+@@ -19,13 +19,13 @@ credit: ours
+ 
+ ### Before class
+ 
+-Hide teacher key. Clear routes. Group by first day 26 miss, page, star or finding, then wish. Keep day 25 flags throughout.
++Hide teacher key. Clear routes. Group by first day 26 miss. Keep day 25 flags.
+ 
+ ### The day
+ 
+ #### 3 min. Groups: return and sort
+ 
+-Return day 26's assessment face down with private feedback on paper and both replies. Read aloud. “These toys are pretend.”
++Return day 26's assessment privately with feedback on the page and both replies. Read aloud. “These toys are pretend.”
+ 
+ Show: fingers. Point to a success or repair spot. Scan all. Redirect uncertain points privately.
+ 
+@@ -35,25 +35,25 @@ Show each revised drawing and read its sentence. Allow 12 seconds each including
+ 
+ #### 2 min. Groups: share circle
+ 
+-Review share circle. Partners report learning from another page. Two 45-second turns. Hear two. Sketch unsigned wonders in 30 seconds.
++Partners share learning from another page. Two 45-second turns. Hear two. Sketch unsigned wonders in 30 seconds.
+ 
+ #### 2 min. Groups: self-check
+ 
+-Review pointing self-check. Point to strongest step. Partners name it then suggest a change for next time. Four 25-second turns. Hear two. Collect pictures.
++Review pointing self-check. Partners point, name their strongest step and suggest a change. Four 25-second turns. Hear two. Collect pictures.
+ 
+ #### 5 min. On your own: Return and repair
+ 
+ Flagged children repair copies alone. Others browse. Gather misses together (all above ten). First two minutes model replacing adult seeds with crop milk for chicks and adding a label. Page makers repair.
+ 
+-Include all day 25 flags for three minutes. Move misplaced star to label. Replace liking with a finding. Replace blame or vague advice with “Please add a clearer feeding arrow.” Readers locate strengths. For day 25, point to feeding for error D or mime changes for errors E and F. Scan everyone. Hide model.
++Include day 25 flags for three minutes. Move misplaced star to label. Replace liking with a finding. Replace blame or vague advice with “Please add a clearer feeding arrow.” Readers locate strengths. For day 25, point to feeding for error D or mime changes for errors E and F. Scan everyone. Hide model.
+ 
+ #### 7 min. Exit ticket: fresh try and close
+ 
+-First minute, page group. “What food can robin parents bring their chicks?” Read “Both robin parents feed their chicks. They can bring the chicks insects.” Read shuffled words. [[s04-X27a]] Pause. [[s04-X27b]] Uncover [[s04-X27c]]. Compose freely.
++First 45 seconds. “What food can robin parents bring their chicks?” Read “Both robin parents feed their chicks. They can bring the chicks insects.” Read shuffled words. [[s04-X27a]] Start drawing. Pause. [[s04-X27b]] Pause. Uncover [[s04-X27c]]
+ 
+-Star and finding group. Read lifting page. [[s04-X27d]] Allow 30 seconds while reading hood page for wish group. [[s04-X27f]] On unmarked display ask [[s04-X27e]]. Pairs take two 45-second turns. Others listen. Makers may decline. Scribe two sentences verbatim meanwhile. Hear two private retries, 30 seconds each.
++Next 15 seconds read lifting page. [[s04-X27d]] [[s04-X27e]] Give 30 seconds to mark stars while reading the hood page. [[s04-X27f]] Switch to clean copies. Finders trace their detail. Advisers mime the change where it goes. Pairs take two 45-second turns while you scribe two sentences verbatim. Makers may decline. Hear two retries privately, 30 seconds each. Prioritize unclear responses.
+ 
+-While packing scan all held work, points or gestures, four seconds each. Record retries separately. Last minute give group feedback, return work, post wonders, transfer original counts by criterion and discard checklist. Send marked work home.
++Scan work and gesture replays during packing, four seconds each. Record demonstrated retries separately. Last minute give feedback, return work, post wonders, transfer original counts, discard checklist and send work home.
+ 
+ ### Other rooms
+ 
+@@ -72,11 +72,11 @@ Draw both toys separately.
+ 
+ ### Shorter or longer
+ 
+-Preseat or extend reading.
++Preseat packets or extend reading.
+ 
+ ### Words and supports
+ 
+-Leave unheard speech blank.
++Leave unheard words and tone blank.
+ 
+ ### Tomorrow
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u04-1/d029.md b/courses/library-and-research-skills-grade-1/u04-1/d029.md
+index c06113665..7ac653c0d 100644
+--- a/courses/library-and-research-skills-grade-1/u04-1/d029.md
++++ b/courses/library-and-research-skills-grade-1/u04-1/d029.md
+@@ -8,7 +8,7 @@ minutes: 25
+ exit: half
+ materials: stage sheet, pot cover, word slips, sticky notes, mitten sheet, striped mitten, mixed stop strips, year-end sheet, sunflower books, park sheet, sand cover, sock slips, paper trays, folders
+ safety: Adult cuts and folds. Keep aisles clear. Paper only. No search, accounts, photos or personal details. Allow a public pass and private responses. Close upsetting displays, hear the child, reassure without blame and switch to screened paper. For harm, listen privately without probing or promising secrecy. Follow school reporting steps and name the next adult.
+-print: One 18-point student page per child on separate sheets. One teacher key per room. Cut off the sock on side 1 and hide it. Cut side 2 into list, cover, loose words and three separate Exit boxes. Preseat one folded retry per child. Give list for heading or number. For title or author attach a large sticky note to just that box and supply cover and mixed words. Give fact half slip or wonder box alone. For stop alternate the last two mixed strips. Set out day 28 work with feedback, clean copies, spare words, pencils, tape, folders and both sunflower books. Arrange a parallel scribe for each additional pair of dictations.
++print: One 18-point student page per child on separate sheets. One teacher key per room. Cut off the sock on side 1 and hide it. Cut side 2 into list, cover, loose words and three separate Exit boxes. Preseat one folded retry per child behind a folder. Include a paper pointer for each list. Prepare two whole lines for each cover repair, Clay Pots and by Kit Moss. Give list for heading or number. For title or author attach a large sticky note to just that box and supply cover and mixed words. Give fact half slip or wonder box alone. For stop cut the last two mixed strips into individual pictures. Behind folders tape three pictures in a triangle on a scrap per child. Arrange top, lower left, lower right as Tell, No blame, Close at one seat and No blame, Close, Tell at the next. Read labels neutrally. Set out day 28 work with feedback, clean copies, spare words, pencils, tape, folders and both sunflower books. Arrange a parallel scribe for each additional pair of dictations.
+ leans_on: docs/courses/library-and-research-skills-grade-1/frame.md; docs/courses/library-and-research-skills-grade-1/scope-and-sequence.md; docs/courses/library-and-research-skills-grade-1/s01.md; docs/courses/library-and-research-skills-grade-1/u01-1.md; docs/courses/library-and-research-skills-grade-1/s02.md; docs/courses/library-and-research-skills-grade-1/u02-1.md; docs/courses/library-and-research-skills-grade-1/s03.md; docs/courses/library-and-research-skills-grade-1/u03-1.md; docs/courses/library-and-research-skills-grade-1/s04.md; docs/courses/library-and-research-skills-grade-1/u04-1.md; courses/library-and-research-skills-grade-1/u04-1/d028.md; courses/library-and-research-skills-grade-1/u02-1/mixed.md; courses/library-and-research-skills-grade-1/u01-1/party.md; courses/library-and-research-skills-grade-1/u01-1/height.md; courses/library-and-research-skills-grade-1/u01-1/covers.md
+ credit: ours
+ ---
+@@ -19,43 +19,43 @@ credit: ours
+ 
+ ### Before class
+ 
+-Shield the day 29 teacher key. Assign one retry by first miss on the year-end sheet. Assign wonder if none. Include children in every repair they need, everyone above ten misses per step.
++Hide teacher key. Assign one retry by first miss or wonder if none. Include all needed repairs, everyone above ten misses.
+ 
+ ### The day
+ 
+ #### 3 min. Groups: return
+ 
+-Read all print aloud. “We made up these books, names and scenes.” Return day 28's assessment and feedback privately.
++Read aloud. “These scenes and names are pretend.” Return day 28's assessment privately with feedback.
+ 
+ Show: fingers. Point to the repair spot. Scan. Read both sunflower books.
+ 
+ #### 3 min. On your own: Contents
+ 
+-Each child repairs a clean copy alone; between repairs, each sorts covers at their seat for story or height, checks inside and sketches evidence. With F children, two minutes: compare hearing music with lighting the dark stage (error F). Choose again. With G children, one minute: slide a paper edge under Lights to find 8 (error G).
++Repair copies alone. Between repairs sort covers for story or height, check inside and sketch evidence. With F children, two minutes: compare hearing music with lighting the dark stage (error F). Choose again. With G children, one minute: slide a paper edge under Lights to find 8 (error G).
+ 
+ #### 3 min. On your own: Cover
+ 
+-With H children, two minutes: rebuild the book name Clay Pots (error H). With I children, one: trace from “by” to Kit Moss and copying the writer (error I).
++Swap whole lines. Give two minutes to match Clay Pots to its place (error H), one to trace from “by” to Kit Moss (error I).
+ 
+ #### 2 min. On your own: Boxes
+ 
+-First minute, replace pretend talking or a copied outline with a remembered use. Check against the striped mitten. Verify other claims separately. Next turn a notice into “How is the cuff made?” Sketch another question.
++First minute, replace fantasy or copying with a remembered use. Check against the striped mitten. Verify other claims separately. Next turn a notice into “How is the cuff made?” Sketch another question.
+ 
+ #### 2 min. On your own: Stop
+ 
+-With J children, model closing before telling an adult (error J). “Thanks for telling me. You're not in trouble.” Each tries the sequence.
++Model closing before telling an adult (error J). “Thanks for telling me. You're not in trouble.” Each retries. Hide models and repairs.
+ 
+ #### 12 min. Exit ticket: one new case
+ 
+-Behind folders give only assigned prompts. “Wool socks.” **Fact.** [[sC-X29e]] **Wonder.** [[sC-X29f]] Allow two minutes including two dictations. Fold before showing sock.
++Give only assigned prompts. “Wool socks.” **Fact.** [[sC-X29e]] **Wonder.** [[sC-X29f]] Two minutes including two dictations. Fold before showing sock.
+ 
+ Read sand cover and mixed words. **Title.** [[sC-X29c]] **Author.** [[sC-X29d]] Allow three minutes. Tape choices.
+ 
+-Read park list. **Heading.** [[sC-X29a]] **Number.** [[sC-X29b]] Scan held points in two minutes.
++Read park list. **Heading.** [[sC-X29a]] **Number.** [[sC-X29b]] Set and leave pointers (two minutes).
+ 
+-“A pretend park page opens a different page all by itself.” [[sC-X29g]] Allow 15 seconds including prompt then three 35-second scans.
++“A pretend park page opens a different page all by itself.” [[sC-X29g]] Allow 15 seconds including prompt, then three 35-second scans. Reassure.
+ 
+-Check retries privately during packing, six seconds per seat. Record separately as shown, shown with help or not yet seen. Work stays with students. Send papers home.
++Check and give private feedback while packing, six seconds each. Log retries separately as shown, shown with help or not yet seen. Send work home.
+ 
+ ### Other rooms
+ 
+@@ -67,13 +67,13 @@ Draw cards on scraps.
+ 
+ **Skip.** Omit group changes.
+ 
+-- **10 min. Repair.** Read yesterday's feedback. Help your child fix a copy: trace a line, rebuild the book note, draw in a box or practice closing a pretend page.
++- **10 min. Repair.** Read yesterday's feedback. Help your child fix a copy: trace a line, match whole lines to the cover, draw in a box or practice closing a pretend page.
+   **Say.** “Show me what helped.” Expect a point or gesture.
+-- **6 min. Exit ticket.** Hide help. Read only one new task aloud. “These scenes are pretend.” With the park list ask [[sC-X29a]] or [[sC-X29b]]. With the sand cover and mixed words give [[sC-X29c]] or [[sC-X29d]]. For “Wool socks” give [[sC-X29e]] or [[sC-X29f]] before showing the sock. For stop give a mixed strip. “A pretend park page opens a different page all by itself.” Ask [[sC-X29g]]. Check together.
++- **6 min. Exit ticket.** Hide help. Read only one new task aloud. “These scenes are pretend.” With the park list ask [[sC-X29a]] or [[sC-X29b]]. With the sand cover and mixed words give [[sC-X29c]] or [[sC-X29d]]. For “Wool socks” give [[sC-X29e]] or [[sC-X29f]] before showing the sock. For stop shuffle the three pictures into a triangle. “A pretend park page opens a different page all by itself.” Ask [[sC-X29g]]. Check together.
+ 
+ ### Shorter or longer
+ 
+-For 20 minutes preseat, allow two for return and eight for retries. Extend repairs.
++For 20 minutes allow two for return, ten for repairs, eight for retries. Launch socks and covers together (45 seconds). Scribe twice (45 each). Read park list and prompts (45). Park pointers. Cover first responses. Run stop (two minutes). Check all during packing (three). Extend repairs for longer visits.
+ 
+ ### Words and supports
+ 
+@@ -108,7 +108,7 @@ Draw what helped you decide.
+ ### Side 2
+ 
+ <div style="display:flex;gap:.3in;font-size:18pt;line-height:1.3">
+-<div style="border:2px solid #163947;width:44%;padding:.12in .18in"><strong>In the Park</strong><br/>Contents<div style="display:flex;justify-content:space-between;padding:0 .1in"><span>Swings</span><span>4</span></div><div style="display:flex;justify-content:space-between;padding:0 .1in"><span>Pond</span><span>9</span></div><div style="display:flex;justify-content:space-between;padding:0 .1in"><span>Paths</span><span>16</span></div></div>
++<div style="border:2px solid #163947;width:44%;padding:.12in .18in"><strong>In the Park</strong><br/>Contents<div style="display:flex;justify-content:space-between;padding:0 .1in"><span>Swings</span><span>21</span></div><div style="display:flex;justify-content:space-between;padding:0 .1in"><span>Paths</span><span>22</span></div><div style="display:flex;justify-content:space-between;padding:0 .1in"><span>Pond</span><span>23</span></div></div>
+ <div style="width:41%;text-align:center;border:2px solid #163947;padding:.12in"><strong>Sand Art</strong><div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 115" width="150" height="115" style="width:1.45in;height:auto;vertical-align:middle" role="img" aria-label="A mound of sand"><g stroke="#163947" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="white"><path d="M6 92Q33 81 45 53Q68 7 92 46Q108 78 143 92Z" fill="#ffda8d"/><path d="M55 61L58 59M68 42H71M44 77H47M85 67L88 65M100 81H103M75 78H78"/></g></svg></div>by May Fox</div>
+ </div>
+ 
+diff --git a/courses/library-and-research-skills-grade-1/u04-1/leaf6.md b/courses/library-and-research-skills-grade-1/u04-1/leaf6.md
+index 4ee0a0c01..9ee337b4c 100644
+--- a/courses/library-and-research-skills-grade-1/u04-1/leaf6.md
++++ b/courses/library-and-research-skills-grade-1/u04-1/leaf6.md
+@@ -8,6 +8,6 @@ teacher_note: Fold or stack as a separate leaf of How Animal Parents Help. Read
+ ---
+ # New joey   6
+ 
+-<div><svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" style="width:100%;max-width:6.0in;height:auto" role="img" aria-label="New joey"><g stroke="#203745" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"><path d="M90 5L70 147H294L273 5" fill="#e6ad70"/><g transform="translate(175 95) scale(0.6)"><ellipse cx="0" cy="10" rx="31" ry="34" fill="#e6ad70"/><path d="M-14 -20Q-38 -66 -15 -56L-1 -25Q2 -69 17 -57L12 -18" fill="#e6ad70"/><ellipse cx="4" cy="-17" rx="24" ry="20" fill="#e6ad70"/><ellipse cx="14" cy="-21" rx="3" ry="3" fill="#233946"/><ellipse cx="27" cy="-12" rx="8" ry="5" fill="#233946"/><path d="M-20 34Q-54 55 -81 40Q-58 64 -7 42" fill="#e6ad70"/></g><path d="M80 80Q167 168 284 75L295 156H68Z" fill="#ce8851"/></g></svg></div>
++<div><svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" style="width:100%;max-width:6.0in;height:auto" role="img" aria-label="A tiny newborn climbing toward the pouch opening"><g stroke="#203745" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"><path d="M90 5L70 159H294L273 5" fill="#e6ad70"/><path d="M104 59Q178 8 260 59Q182 105 104 59Z" fill="#70402e"/><path d="M86 58Q177 92 278 58L286 130Q181 175 78 130Z" fill="#ce8851"/><g transform="translate(145 119) rotate(-25)"><g fill="#f4b4a1" stroke-width="2"><path d="M4 -9C-13 -12 -21 4 -12 14Q-6 21 4 15Q-7 15 -4 6Q-1 1 8 0Z"/><path d="M-3 -5C-2 -16 10 -17 16 -10L20 -7Q20 -1 10 0Q1 2 -3 -5Z"/><path d="M-9 -3Q-12 -14 -5 -20M-5 1Q3 4 9 -4M8 -8l3 -1" fill="none"/></g></g><path d="M168 104Q189 88 189 57M178 68L189 57L198 70" stroke="#152f45" stroke-width="4" fill="none"/></g></svg></div>
+ 
+ It climbs into its mother's pouch.
+diff --git a/courses/library-and-research-skills-grade-1/u04-1/menu.md b/courses/library-and-research-skills-grade-1/u04-1/menu.md
+index f8b39a3b2..c7fa99669 100644
+--- a/courses/library-and-research-skills-grade-1/u04-1/menu.md
++++ b/courses/library-and-research-skills-grade-1/u04-1/menu.md
+@@ -16,6 +16,6 @@ teacher_note: Read in order with the books shut.
+ 
+ <div><svg xmlns="http://www.w3.org/2000/svg" width="360" height="78" viewBox="0 0 360 78" style="width:100%;max-width:6.0in;height:auto" role="img" aria-label="Topic picture"><g stroke="#203745" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"><g transform="translate(56 39) scale(0.48)"><g transform="translate(-95 -73) scale(0.78)"><path d="M105 90L8 112L15 127L107 109" fill="#becad0"/><ellipse cx="105" cy="97" rx="59" ry="43" fill="#d65f43"/><path d="M135 62Q65 40 35 105Q103 122 135 62" fill="#becad0"/><ellipse cx="148" cy="57" rx="32" ry="31" fill="#233946"/><ellipse cx="159" cy="48" rx="6" ry="6" fill="white"/><path d="M176 54L219 73L176 69Z" fill="#ffce58"/></g></g><text x="105" y="18" font-size="18" font-family="Arial" fill="#162c39" stroke="none">What is one food a robin</text><text x="105" y="36" font-size="18" font-family="Arial" fill="#162c39" stroke="none">brings to its chicks?</text></g></svg></div>
+ 
+-<div><svg xmlns="http://www.w3.org/2000/svg" width="360" height="78" viewBox="0 0 360 78" style="width:100%;max-width:6.0in;height:auto" role="img" aria-label="Topic picture"><g stroke="#203745" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"><g transform="translate(56 39) scale(0.48)"><g transform="translate(0 0) scale(0.57)"><ellipse cx="0" cy="10" rx="31" ry="34" fill="#e6ad70"/><path d="M-14 -20Q-38 -66 -15 -56L-1 -25Q2 -69 17 -57L12 -18" fill="#e6ad70"/><ellipse cx="4" cy="-17" rx="24" ry="20" fill="#e6ad70"/><ellipse cx="14" cy="-21" rx="3" ry="3" fill="#233946"/><ellipse cx="27" cy="-12" rx="8" ry="5" fill="#233946"/><path d="M-20 34Q-54 55 -81 40Q-58 64 -7 42" fill="#e6ad70"/></g></g><text x="105" y="18" font-size="18" font-family="Arial" fill="#162c39" stroke="none">How does a newborn red</text><text x="105" y="36" font-size="18" font-family="Arial" fill="#162c39" stroke="none">kangaroo get to its mother's</text><text x="105" y="54" font-size="18" font-family="Arial" fill="#162c39" stroke="none">milk?</text></g></svg></div>
++<div><svg xmlns="http://www.w3.org/2000/svg" width="360" height="78" viewBox="0 0 360 78" style="width:100%;max-width:6.0in;height:auto" role="img" aria-label="Topic picture"><g stroke="#203745" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"><g transform="translate(53 40) rotate(-25)"><g fill="#f4b4a1" stroke-width="2"><path d="M4 -9C-13 -12 -21 4 -12 14Q-6 21 4 15Q-7 15 -4 6Q-1 1 8 0Z"/><path d="M-3 -5C-2 -16 10 -17 16 -10L20 -7Q20 -1 10 0Q1 2 -3 -5Z"/><path d="M-9 -3Q-12 -14 -5 -20M-5 1Q3 4 9 -4M8 -8l3 -1" fill="none"/></g></g><text x="105" y="18" font-size="18" font-family="Arial" fill="#162c39" stroke="none">How does a newborn red</text><text x="105" y="36" font-size="18" font-family="Arial" fill="#162c39" stroke="none">kangaroo get to its mother's</text><text x="105" y="54" font-size="18" font-family="Arial" fill="#162c39" stroke="none">milk?</text></g></svg></div>
+ 
+ <div><svg xmlns="http://www.w3.org/2000/svg" width="360" height="78" viewBox="0 0 360 78" style="width:100%;max-width:6.0in;height:auto" role="img" aria-label="Topic picture"><g stroke="#203745" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" fill="white"><g transform="translate(56 39) scale(0.48)"><ellipse cx="0" cy="10" rx="31" ry="34" fill="#e6ad70"/><path d="M-14 -20Q-38 -66 -15 -56L-1 -25Q2 -69 17 -57L12 -18" fill="#e6ad70"/><ellipse cx="4" cy="-17" rx="24" ry="20" fill="#e6ad70"/><ellipse cx="14" cy="-21" rx="3" ry="3" fill="#233946"/><ellipse cx="27" cy="-12" rx="8" ry="5" fill="#233946"/><path d="M-20 34Q-54 55 -81 40Q-58 64 -7 42" fill="#e6ad70"/></g><text x="105" y="18" font-size="18" font-family="Arial" fill="#162c39" stroke="none">What does a young red</text><text x="105" y="36" font-size="18" font-family="Arial" fill="#162c39" stroke="none">kangaroo still drink after</text><text x="105" y="54" font-size="18" font-family="Arial" fill="#162c39" stroke="none">it leaves the pouch for</text><text x="105" y="72" font-size="18" font-family="Arial" fill="#162c39" stroke="none">good?</text></g></svg></div>
+diff --git a/docs/courses/library-and-research-skills-grade-1/s04.md b/docs/courses/library-and-research-skills-grade-1/s04.md
+index 3f178da1e..bcc419813 100644
+--- a/docs/courses/library-and-research-skills-grade-1/s04.md
++++ b/docs/courses/library-and-research-skills-grade-1/s04.md
+@@ -119,7 +119,7 @@ Spanish: Prueben hacer en casa una página a partir de un libro. Encuentren un d
+ Anticipated slips come from memory. The timings are planning estimates.
+ 
+ - Second-edition *Learner Framework*, Inquire Create and Share. Reference only under the educational-use terms. [Learner Framework](https://standards.aasl.org/wp-content/uploads/2026/07/250918-AASL-framework-for-learners.pdf) · [Rights and permissions](https://standards.aasl.org/permissions/)
+-- *Emperor penguin breeding cycle*, egg care, hatching and raising chicks. *Red Kangaroo*, development stages. Reference only. No permission to reuse text or images is relied on. [Emperor penguin](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/) · [Red kangaroo](https://australian.museum/learn/animals/mammals/red-kangaroo/). Day 21 cross-check, 2026-12-15, nursing paragraph in [Family life](https://animals.sandiegozoo.org/animals/kangaroo-and-wallaby).
++- *Emperor penguin breeding cycle*, egg care, hatching and raising chicks. *Red Kangaroo*, development stages. Reference only. No permission to reuse text or images is relied on. [Emperor penguin](https://www.antarctica.gov.au/about-antarctica/animals/penguins/emperor-penguin/breeding-cycle/) · [Red kangaroo](https://australian.museum/learn/animals/mammals/red-kangaroo/). Day 21 cross-check, 2026-12-15, nursing paragraph in [Family life](https://animals.sandiegozoo.org/animals/kangaroo-and-wallaby). For the original day 22 drawings, read [Wildlife Rehabilitation Guidelines, chapter 6, table 6.12](https://www.wildlife.vic.gov.au/__data/assets/pdf_file/0027/671247/Part-B-Mammals-Chapter-6.pdf#page=46), the red kangaroo rows at 100 and 135 days. Open eyes, upright ears and a head out of the pouch belong to later stages. Reference only.
+ - *American Robin* and *Mourning Dove*, “Young” and “Diet.” All rights reserved, reference only. [American Robin](https://www.audubon.org/field-guide/bird/american-robin) · [Mourning Dove](https://www.audubon.org/field-guide/bird/mourning-dove). Day 21 cross-check, 2026-12-15, feeding visit in the [robin nest discussion](https://academy.allaboutbirds.org/live-event/questions-about-nesting-birds-live-from-a-robins-nest-weve-got-answers/).
+ - Day 26, adult references consulted 2026-12-12. Read the [bird feeding discussion](https://academy.allaboutbirds.org/live-event/are-you-an-egg-spert-trivia-night-with-the-cornell-lab/) from the mourning dove question through the house finch comparison for crop milk and its use in feeding chicks. The [state dove profile, p. 41](https://fwp.mt.gov/binaries/content/assets/fwp/montana-outdoors/outdoor-portraits/2024/mourningdove.pdf) remains a lead for the source record. For warmth read the chick caption in “Huddle together” in [Six fascinating ways animals survive the cold](https://www.nhm.ac.uk/discover/ways-animals-survive-cold.html). Reference only. Record the checked pages at the source stage.
+ - The course frame and scope and sequence record the continuum's grade 1 anchors for revising from feedback and sharing a group product. The exact band cells remain a browser check. Reference only, reuse terms unclear. [PK to 2 band file](https://slsa-nys.libguides.com/ld.php?content_id=48182680)
+diff --git a/docs/courses/library-and-research-skills-grade-1/u02-1.md b/docs/courses/library-and-research-skills-grade-1/u02-1.md
+index d774842ef..a9536e97c 100644
+--- a/docs/courses/library-and-research-skills-grade-1/u02-1.md
++++ b/docs/courses/library-and-research-skills-grade-1/u02-1.md
+@@ -155,9 +155,9 @@ Assessment day. I can find answers and show safe choices. Tools: None.
+ - **7 min. On your own: book.** Give 1a then 1b with only the contents visible. Read the question and list. Take private oral first answers for item 4 during independent book work if needed, before either case. Keep the marks before opening the spread. Verify without erasing. Turn sheets face down.
+ - **2 min. On your own: framed page.** Item 2 alone on the printed swap. Turn it over.
+ - **1 min. On your own: private recall.** Give item 4 with no cues. Fold and retain both marks. Keep private oral records separate.
+-- **4 min. On your own: stop cases.** Items 3a and 3b take two minutes each. Give 15 seconds per case for description and strip change, then 35 per held point. Scan in seat order for exceptions on each pass and record completion for each case. Hide strips.
++- **4 min. On your own: stop cases.** Items 3a and 3b take two minutes each. Give 15 seconds per case for description and strip change, then 35 per held point. Preseat strips under separate flaps behind folders with teacher-facing slots. Mark both layouts by seat on the private tally. Signal each point, scan in seat order and flag errors and unseen points separately by case. Hide strips.
+ - **5 min. On your own: whisper walk.** Confirm item 4 at each seat. Others sit with sheets face down and draw anything on a scrap. Allow ten seconds per child including movement and marking for the two category words. Check against the first record. Clarify ambiguous symbols neutrally during the walk and return both categories in day 12 Screen repair. For the 20-minute path in unit field 5 move private recall before the book and run the five-minute walk during independent book work. Omit the later walk.
+-- **3 min. Clean-up: put away.** Collect folded slips with both sheets. Clear supplies. Before day 12 allow ten minutes, 20 seconds per child, to mark heading, number, picture, each sequence and privacy. Note the first miss and a private next step. Tally each original move separately.
++- **3 min. Clean-up: put away.** Privately recheck missed views before packing. Collect folded slips with both sheets. Clear supplies. Before day 12 allow ten minutes, 20 seconds per child, to mark heading, number, picture, each sequence and privacy. Note the first miss and a private next step. Tally each original move separately.
+ 
+ ## Day 12
+ 
+diff --git a/docs/courses/library-and-research-skills-grade-1/u04-1.md b/docs/courses/library-and-research-skills-grade-1/u04-1.md
+index bfd7bdf0b..4685e76e6 100644
+--- a/docs/courses/library-and-research-skills-grade-1/u04-1.md
++++ b/docs/courses/library-and-research-skills-grade-1/u04-1.md
+@@ -29,7 +29,7 @@ Section 3.1 leaves a source note. Use [unit field 4](s04.md) retrievals on days
+ 
+ **Teaching exits.** Read the fresh sources at seats. Print each source once. Remove models and cards. Children settle on an answer privately before partners take turns. Accept equivalent words, signs or unambiguous demonstrations. Keep both parts of a paired exchange separate.
+ 
+-**E21, spoken, g1-class-book.** Open a fresh page of *Our Animal Pages*. Show an American robin feeding a chick. Label the chick. Leave the food indistinct. Read “The robin brings food to its chick.” Then ask “What did you learn from this robin page?” Accept a supported finding such as “The grown bird feeds the little one.” A label alone leaves the action unclear. “I love it” (D). Save the specific foods for days 22 and 27.
++**E21, spoken, g1-class-book.** Open a fresh page of *Our Animal Pages*. Show an American robin feeding a chick. Label the chick. Leave the food indistinct. Read “The robin brings food to its chick.” Then ask “What did you learn from this robin page?” Accept a supported finding such as “The grown bird feeds the little one.” Accept any accurate finding from the picture or sentence, including “The chick is smaller than the grown bird.” Clarify a lone label privately. “I love it” (D). Save the specific foods for days 22 and 27.
+ 
+ Shape: tell a partner a finding from a new read-aloud page using the relationship in the picture. Keep this feeding scene and independent reports out of the joey model.
+ 
+@@ -87,7 +87,7 @@ Many means more than a third of the class. Use the full five minutes with everyo
+ - **R2, paper, C, g1-star-and-wish.** Show a toy meal in a bucket raised on a string over a wheel. Label the bucket. Read “The bucket lifts the toy meal.” “Mark one helpful part with a star.” Accept the label, sentence or a useful picture detail. Bare margin (C).
+   Shape: mark a strength on a lifting diagram. Reserve the bucket and wheel.
+ - **R3, spoken, D, g1-class-book.** Use the unmarked display copy. “Tell a partner one thing this page shows.” Accept a supported detail such as “The string goes over the wheel.” “I like that” (D).
+-  Shape: give a finding from a device drawing. No lifting diagrams or wheel explanations during repair. C and D groups both do R2 then R3. Point to the original on display for R3.
++  Shape: give a finding from a device drawing. No lifting diagrams or wheel explanations during repair. C and D groups both do R2 then R3. After R2 each finder traces the reported detail on a clean display copy for R3.
+ - **R4, spoken, E or F, g1-star-and-wish.** Show a toy chick in a hood with no labels. Read “The hood covers the toy's head.” “What could the maker add to help us?” Accept “Please label the hood” or another kind, useful addition. “Do better” (E). “You're bad” (F).
+   Shape: advise on an unlabeled clothing detail. No hood or clothing example in day 27 repair.
+ 
+@@ -110,7 +110,7 @@ Show-me day. I can tell what a page taught me. Tools: None.
+ - **3 min. Together: read like a maker.** Compare the loose draft with the finished page for B. Show: fingers. Everyone touches the part named by the label, then the source line when asked where to look for the book. Scan each round. If children point to the sentence for both, follow the arrow or the credit back and try again.
+ - **5 min. On your own: match the parts.** Each traces the sentence, matches loose words to its print and follows the note to both cover entries. After day 20's response use today's points to gather children who lost the credit. Trace to the maker again. Check the matches. Ask the day 21 question in field 7. Hear two explanations.
+ - **2 min. Partners: find it again.** Give two 45-second turns to explain the link from note to cover. Hear one speaker per turn. Hide the card and first view.
+-- **5 min. Exit ticket.** Reveal E21. In one minute read the page and prompt. Each child privately saves the finding in a tiny sketch, using an arrow if helpful. Scan all 30 in 90 seconds. Look for the parent bringing food to the chick. Keep unclear marks for comparison. Partners report in two 45-second turns. Hear one child per turn. Record each demonstrated link separately from words heard. In the last minute contrast liking the page with “I learned the robin feeds its chick.” Collect all sketches. Before day 22 check them in five minutes at ten seconds each and mark the feeding link or the part still unclear.
++- **5 min. Exit ticket.** Reveal E21. In one minute read the page and prompt. Each child privately saves the finding in a tiny sketch, using an arrow if helpful. Scan all 30 in 90 seconds. Accept any supported finding, including a size comparison. Save a gesture with a quick adult mark. Keep unclear marks for comparison. Partners report in two 45-second turns. Hear one child per turn. Record each demonstrated link separately from words heard. In the last minute contrast liking the page with “I learned the robin feeds its chick.” Collect all sketches. Before day 22 check them in five minutes at ten seconds each and record the finding or what needs clarification.
+ 
+ **Shared shape (note, not timed).** Practice traces the joey sentence and credit. Exit shape: Tell a partner a finding from a new read-aloud feeding scene.
+ 
+@@ -122,10 +122,10 @@ Run: d022 to d023, project
+ Phase: find
+ 
+ - **5 min. Warm-up: know and wonder.** With books shut show the words “animal parents” and a plain animal icon without food, anatomy clues or care actions. “What do you already know?” Allow a sketch. “What are you wondering?” Add the second sketch. Scan both boxes at every seat. Invite a question privately for a guess. Leave blanks open where needed. Partners speak in two 45-second turns. Hear one child per turn.
+-- **3 min. Teach: choose a search.** Pass out closed copies of *How Animal Parents Help*. Read the six menu wonders and loose contents list in unit field 4 order, pages 2 through 7. Include matching class questions. Recall how a heading helps. Show: fingers. Each points to a chosen wonder and the heading to try. Scan all matches. Reread the key words for a mismatch and check again.
+-- **5 min. On your own: Reader repair.** Return E21 sketches privately to all. Reread the robin sentence. Each compares the sketch with the direction of feeding on the page. With the E21 group trace from the parent to the chick. For D replace a preference with the finding. Hear two in turn. Show everyone the comparison. Save the question, heading and a sketch of why the page helps on the board.
+-- **5 min. On your own: find and check.** Pairs hold the page steps. Each child searches a separate guide. Allow one minute to follow the contents. On a miss trace the number to its corner and match the heading. Read all six entries in two minutes. Each points to the answering detail. In two minutes sketch it, save a page slip and revisit the know box. Mark a match, correct a detail or leave it open.
+-- **3 min. Groups: search aloud.** In ten trios rotate the field 7 jobs for three 45-second rounds, one child's question each round. Hear two speakers. Keep each questioner's own sketch and page slip with the heading tried and the recorder's sketch. Clear guides and cards in 45 seconds.
++- **3 min. Teach: choose a search.** Pass out closed copies of *How Animal Parents Help*. Read the six menu wonders and loose contents list in unit field 4 order, pages 2 through 7. Include matching class questions. Recall how a heading helps. Show: fingers. Each points to a chosen wonder and the heading to try. Scan all matches. Reread the key words for a mismatch and check again. Mark the chosen wonder and heading on loose copies.
++- **5 min. On your own: Reader repair.** Return E21 sketches privately to all. Reread the robin sentence. Each checks their finding against the picture or sentence. Clarify a lone label privately. For D trace parent to chick and replace a preference with the feeding fact. Hear two in turn. Show everyone the comparison. Save the question, heading and a sketch of why the page helps on the board.
++- **5 min. On your own: find and check.** Pairs hold the page steps. Each child searches a separate guide. Allow one minute to follow the contents. On a miss trace the number to its corner and match the heading. Read all six entries in two minutes. Each points to the answering detail. Track the words for both parents and milk so children can show what the picture alone leaves out. In two minutes sketch it, save a page slip and revisit the know box. Mark a match, correct a detail or leave it open.
++- **3 min. Groups: search aloud.** In ten trios rotate the field 7 jobs for three 45-second rounds, one child's question each round. Hear two speakers. Keep each questioner's own sketch and page slip with the heading tried and the recorder's sketch. In 45 seconds clear guides and cards and explain lining inside a coat and a cover over a box before showing the toy choices.
+ - **4 min. Exit ticket.** Give each child *Warm Toys*. Allow two minutes for the E22 readings, independent menu and contents marks and page turn. Everyone keeps their first marks. Partners show the open heading in two rounds of one minute. Scan 15 per round at four seconds each against both marks. Record A or G as appropriate. As each finishes, tuck both papers into the open guide at the chosen page. Before day 23 allow ten minutes at 20 seconds each to review these and the inquiry sketches. Return both in day 23 On your own.
+ 
+ **Shared shape (note, not timed).** Practice finds a chosen animal detail and saves a sketch. Exit shape: Choose a spatial question about one toy before seeing a guide. Keep a first contents mark among four headings sharing a first word. Hold a point on the open heading after two marks.
+@@ -195,7 +195,7 @@ Respond day. I can share our book and try a missed step again. Tools: None.
+ - **2 min. Groups: share circle.** Partners each tell what a friend's page taught them in two 45-second turns. Hear two. Use the last 30 seconds to sketch an unsigned new wonder for the board.
+ - **2 min. Groups: self-check.** Each points to the strongest cycle step. Partners each name it and say a change for next time in separate brief turns, four at 25 seconds. Hear two. Collect pictures.
+ - **5 min. On your own: Return and repair.** Each child works on a copy of the returned work, preserving the first marks. Gather the flagged groups for one linked demonstration. Address each group at its step, everyone for a widespread miss. In two minutes model on the dove draft. Follow the food to the chick, replace adult seeds with crop milk and add a label. Each page maker repairs the missed step. For the next three minutes include readers and every day 25 flag holder, including page makers after their repair and children who passed. Show how the word helps. Move a misplaced star there and state a finding. Contrast vague or hurtful advice with a kind request for a clearer feeding arrow. Each reader locates a strength, rehearses a finding or mimes a change on their own copy. Each D flag holder points to the feeding detail. Each E or F flag holder mimes the specific change after hearing the kind recast. Scan all during the demonstration. Only unflagged children outside this group browse. Hide the model.
+-- **7 min. Exit ticket: fresh try and close.** Give four minutes for retries. Assign just one by first check miss, regardless of day 25 flags. Read R1 and the robin passage first. Start the page group drawing. Use the rest of the first minute to read the lifting page and give R2, then R3. For R1 allow loose words as in field 9. Allow 30 seconds to mark R2 during the R4 reading and prompt, then two 45-second turns per pair for R3 or R4. Pair lone speakers with listeners. Makers in R4 may accept or decline by gesture. Children with no miss listen or try R3. During paired turns take up to two dictated lines at 45 seconds each. Arrange parallel scribes for further pairs. In the fourth minute hear two private retries at 30 seconds each. In the last three minutes, while supplies are put away, scan every retry page, held evidence point or proposed change gesture at four seconds each. Give the group comparisons. Post wonders. Transfer class counts by original criterion to the year-end sheet, discard the checklist and send marked work home. Lend the anonymous book in turn only under school rules.
++- **7 min. Exit ticket: fresh try and close.** Give four minutes for retries. Assign just one by first check miss, regardless of day 25 flags. Allow 45 seconds for the R1 question, passage, mixed words and separate prompts. Start the page group drawing. Use the next 15 seconds to read the lifting page and give R2, then R3. For R1 allow loose words as in field 9. Allow 30 seconds to mark R2 during the R4 reading and prompt, then two 45-second turns per pair for R3 or R4. After marking, finders use their clean copies. They trace the finding and advisers mime the addition where it goes. Have each replay at the scan. Leave unheard words and tone blank. Pair lone speakers with listeners. Makers in R4 may accept or decline by gesture. Children with no miss listen or try R3. During paired turns take up to two dictated lines at 45 seconds each. Arrange parallel scribes for further pairs. In the fourth minute hear two private retries at 30 seconds each. In the last three minutes, while supplies are put away, scan every retry page, held evidence point or proposed change gesture at four seconds each. Give the group comparisons. Post wonders. Transfer class counts by original criterion to the year-end sheet, discard the checklist and send marked work home. Lend the anonymous book in turn only under school rules.
+ 
+ **Shared shape (note, not timed).** Practice repairs the returned page with a model. Exit shape: Draw food from a fresh report about a familiar bird. Label the new food. Compose from the new report. Mark a strength on a lifting diagram. Give a finding from a device drawing. Advise on an unlabeled clothing detail.
+ 
+warning: in the working copy of 'courses/library-and-research-skills-grade-1/u02-1/bean-frame.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/library-and-research-skills-grade-1/u02-1/d012.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/library-and-research-skills-grade-1/u04-1/d021.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/library-and-research-skills-grade-1/u04-1/d022.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/library-and-research-skills-grade-1/u04-1/d023.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/library-and-research-skills-grade-1/u04-1/d027.md', LF will be replaced by CRLF the next time Git touches it
