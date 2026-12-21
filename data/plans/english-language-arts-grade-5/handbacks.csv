@@ -813,3 +813,103 @@ from_day,to_day,what,where,minutes,error,note
 37,38,s01-X37S2,Recall,0,AQ,Share the spelling return minute. Mark the missed syllable privately.
 27,28,day 27 first essay with written reader and editing cues,Revision,0,Q,Return with the conclusion ticket before 28A. Revise independently in the same 30 minutes. Save the change and separate edit.
 30,41,41D saved word record with day 31 corrections,assessment,0,,Verify the four components from original and corrected evidence after class. No additional reading or dictation.
+42,43,s02-X42S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+42,43,s02-X42S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+43,44,s02-X43S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+43,44,s02-X43S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+44,45,s02-X44S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+44,45,s02-X44S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+45,46,s02-X45S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+45,46,s02-X45S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+46,47,s02-X46S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+46,47,s02-X46S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+47,48,s02-X47S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+47,48,s02-X47S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+48,49,s02-X48S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+48,49,s02-X48S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+49,50,s02-X49S1,Recall,1,AD,Unscored. Return a practice cue with the board scan.
+49,50,s02-X49S2,Recall,0,AD,Unscored. Return a practice cue with the board scan.
+50,51,s02-X50S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+50,51,s02-X50S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+51,52,s02-X51S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+51,52,s02-X51S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+52,53,s02-X52S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+52,53,s02-X52S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+53,54,s02-X53S1,Recall,1,AD,Unscored. Return a practice cue with the board scan.
+53,54,s02-X53S2,Recall,0,AD,Unscored. Return a practice cue with the board scan.
+54,55,s02-X54S1,Recall,1,AD,Unscored. Return a practice cue with the board scan.
+54,55,s02-X54S2,Recall,0,AD,Unscored. Return a practice cue with the board scan.
+55,56,s02-X55S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+55,56,s02-X55S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+56,57,s02-X56S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+56,57,s02-X56S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+57,58,s02-X57S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+57,58,s02-X57S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+58,59,s02-X58S1,Recall,1,AD,Unscored. Return a practice cue with the board scan.
+58,59,s02-X58S2,Recall,0,AD,Unscored. Return a practice cue with the board scan.
+59,60,s02-X59S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+59,60,s02-X59S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+60,61,s02-X60S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+60,61,s02-X60S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+61,62,s02-X61S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+61,62,s02-X61S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+62,63,s02-X62S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+62,63,s02-X62S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+63,64,s02-X63S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+63,64,s02-X63S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+64,65,s02-X64S1,Stress,1,AD,Return both cues during the opening board scan. Retry privately in the group.
+64,65,s02-X64S2,Stress,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+67,68,s02-A67A,Return,0,L,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+67,68,s02-A67B,Return,0,M,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+67,68,s02-A67C,Return,0,N,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+67,68,s02-A67D,Return,0,O,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+67,68,s02-A67E,Return,0,P,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+67,68,s02-A67G1,Return,0,AE,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+67,68,s02-A67G2,Return,0,AD,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+67,68,s02-A67G3,Return,0,AD,Return the cue on the underlying work with the scheduled feedback. Verify after independent correction. No new task.
+80,84,s02-A80Q1,Hook,0,L,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80Q2,Hook,0,M,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80Q3,Hook,0,N,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80Q4,Hook,0,O,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80Q5,Hook,0,P,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80M1,Hook,0,AE,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80M2,Hook,0,AD,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80M3,Hook,0,AD,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80D,Hook,0,Q,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80E,Hook,0,R,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80F,Hook,0,S,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80G,Hook,0,T,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80H,Hook,0,P,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80A,Hook,0,X,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80B,Hook,0,AB,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80C,Hook,0,H,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80I,Hook,0,AF,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80J,Hook,0,A,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80K,Hook,0,Z,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80N,Hook,0,Y,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80O,Hook,0,Z,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80P,Hook,0,AE,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80R,Hook,0,Q,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80S,Hook,0,M,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80W,Hook,0,Z,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80X1,Hook,0,Z,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80X2,Hook,0,Z,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80Y,Hook,0,O,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80L1,Hook,0,AD,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80L2,Hook,0,AD,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80L3,Hook,0,AD,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80L4,Hook,0,AD,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80T1,Hook,0,AJ,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80T2,Hook,0,AA,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80T3,Hook,0,J,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80T4,Hook,0,K,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80U1,Hook,0,AG,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80U2,Hook,0,AG,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80U3,Hook,0,AG,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80U4,Hook,0,AJ,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80U5,Hook,0,AJ,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80V1,Hook,0,Z,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80V2,Hook,0,Z,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+80,84,s02-A80V3,Hook,0,AJ,Return the verified mark privately inside the day 80 folio as it is set out. No new response.
+55,56,Late discussion corrections after the live route,Context,8,,Hear ten private 45-second corrections before the remaining five in Independent reading.
+61,62,Private pair exchanges from day 61,Conferences,13,,"After the model group hear up to fifteen pairs for fifty seconds each, including switches."

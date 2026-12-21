@@ -264,7 +264,7 @@ s02-X57c,I got the blue part is the formal observation.,,,F,Error F in the L.5.3
 s02-X57d,The conversation is worse English.,,,F,Error F in the L.5.3b component. Apply only when the response shows this error.
 s02-X59,like wood in rain,,,Y,Error Y in the RL.5.1 component. Apply only when the response shows this error.
 s02-X59b,A lumberyard stood there.,,,Z,Error Z in the RL.5.4 component. Apply only when the response shows this error.
-s02-X60,Someone answered her first note.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
+s02-X60,Quotes “the first sound was quiet” as the exact words.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
 s02-X60b,A real island grew on the map.,,,Z,Error Z in the L.5.5a component. Apply only when the response shows this error.
 s02-X60c,She hears a second person answering.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
 s02-X60d,She wants everyone to talk.,,,AE,Error AE in the RL.5.4 component. Apply only when the response shows this error.
@@ -279,17 +279,17 @@ s02-X63b,“The dry scrape of a pencil” with no explanation.,,,M,Error M in th
 s02-X64,The lower bench faces open sky.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-X64b,"Moreover, hearing supplies a contrast to what he sees.",,,AH,Error AH in the W.5.2c component. Apply only when the response shows this error.
 s02-P45S,Leaves off the last syllable in spelling.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45I,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45C,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45L,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45Y,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P45M,Reads reconstruct in place of reconstructing.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45I,Reads construction for deconstruction.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45C,Drops de- in deconstruction.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45L,Gives a letter name without a sound.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45Y,Omits a syllable.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P45M,Names a part without its meaning.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60S,Leaves off the last syllable in spelling.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60I,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60C,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P60L,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P60Y,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P60M,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P60L,Gives a letter name without a sound.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P60Y,Omits a syllable.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-P60M,Names a part without its meaning.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P48W1,A story’s events.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
 s02-P48W2,A small piece of ground.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
 s02-P48W3,A whole forest.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
@@ -352,7 +352,7 @@ s02-A54D2,Forests are nice.,,,K,Error K in the SL.5.1d component. Apply only whe
 s02-A54E,The notebook still covers one aspect.,,,AB,Error AB in the W.5.7 component. Apply only when the response shows this error.
 s02-A54F,The paragraph is still copied.,,,H,Error H in the W.5.8 component. Apply only when the response shows this error.
 s02-A54F,One title remains missing.,,,I,Error I in the W.5.8 component. Apply only when the response shows this error.
-s02-A54G,Posts make the soil wetter.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
+s02-A54G,The map proves August was drier.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
 s02-A58A1,I called and ran.,,,Y,Error Y in the RL.5.1 component. Apply only when the response shows this error.
 s02-A58A2,Waiting had felt like doing nothing.,,,AE,Error AE in the RL.5.1 component. Apply only when the response shows this error.
 s02-A58A3,The guide said to run.,,,Y,Error Y in the RL.5.1 component. Apply only when the response shows this error.
@@ -414,11 +414,11 @@ s02-A76A1,Oh says where it happened.,,,U,Error U in the L.5.1a component. Apply 
 s02-A76A2,Because names a place.,,,U,Error U in the L.5.1a component. Apply only when the response shows this error.
 s02-A76A3,Beneath tells what the guide said.,,,U,Error U in the L.5.1a component. Apply only when the response shows this error.
 s02-A76B11,The guide rushed away.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
-s02-A76B12,The guide rushed away.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
+s02-A76B12,"It sounds different, with no effect identified.",,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-A76B21,The guide left the path.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
-s02-A76B22,The guide left the path.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
+s02-A76B22,"It sounds different, with no effect identified.",,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-A76B31,We left the notebook.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
-s02-A76B32,We left the notebook.,,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
+s02-A76B32,"It sounds different, with no effect identified.",,,V,Error V in the L.5.3a component. Apply only when the response shows this error.
 s02-A76C1,Copies the unchanged sentence.,,,R,Error R in the W.5.3b component. Apply only when the response shows this error.
 s02-A76C2,It is slower because I wrote the same sentence.,,,R,Error R in the W.5.3b component. Apply only when the response shows this error.
 s02-A78A,The stream changed the words the observer said.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
@@ -1013,3 +1013,49 @@ s01-P36-cue2,She is waiting for a bus.,,,x,Unscored practice. Check the marked f
 s01-P36-cue3,-ess.,,,x,Unscored practice. Check the marked feature and try again.
 s01-P37-cue1,One comma.,,,x,Unscored practice. Check the marked feature and try again.
 s01-P37-cue2,Maren went back a page and told her own version.,,,x,Unscored practice. Check the marked feature and try again.
+s02-X42S1,"biographie, biologists",,,AD,Check all letters and spoken parts.
+s02-X42S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X43S1,"biograph, biology",,,AD,Check all letters and spoken parts.
+s02-X43S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X44S1,"biologica, biodiversity",,,AD,Check all letters and spoken parts.
+s02-X44S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X45S1,"biologis, biographies",,,AD,Check all letters and spoken parts.
+s02-X45S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X46S1,"structur, formation",,,AD,Check all letters and spoken parts.
+s02-X46S2,"tr only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X47S1,"construc, reform",,,AD,Check all letters and spoken parts.
+s02-X47S2,"un only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X48S1,"constructio, uniform",,,AD,Check all letters and spoken parts.
+s02-X48S2,"tr only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X49S1,"instructio, transform",,,AD,Check all letters and spoken parts.
+s02-X49S2,"de only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X50S1,"formatio, structure",,,AD,Check all letters and spoken parts.
+s02-X50S2,"re only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X51S1,"geographi, geologists",,,AD,Check all letters and spoken parts.
+s02-X51S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X52S1,"geograph, geological",,,AD,Check all letters and spoken parts.
+s02-X52S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X53S1,"geologis, geographic",,,AD,Check all letters and spoken parts.
+s02-X53S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X54S1,"geolog, geographical",,,AD,Check all letters and spoken parts.
+s02-X54S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X55S1,"geologica, geography",,,AD,Check all letters and spoken parts.
+s02-X55S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X56S1,"thermometer, meters",,,AD,Check all letters and spoken parts.
+s02-X56S2,"th only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X57S1,"thermomete, kilometers",,,AD,Check all letters and spoken parts.
+s02-X57S2,"ce only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X58S1,"mete, kilometer",,,AD,Check all letters and spoken parts.
+s02-X58S2,"th only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X59S1,"centimete, thermal",,,AD,Check all letters and spoken parts.
+s02-X59S2,"th only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X60S1,"thermosta, kilometer",,,AD,Check all letters and spoken parts.
+s02-X60S2,"mi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X61S1,"photographi, predictions",,,AD,Check all letters and spoken parts.
+s02-X61S2,"ph only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X62S1,"inspecte, photographer",,,AD,Check all letters and spoken parts.
+s02-X62S2,"ph only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X63S1,"transformatio, active",,,AD,Check all letters and spoken parts.
+s02-X63S2,"ac only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X64S1,"prediction, inspection",,,AD,Check all letters and spoken parts.
+s02-X64S2,"pr only, no meaning.",,,AD,Check all letters and spoken parts.

@@ -8,6 +8,6 @@ teacher_note: Open after dictation. Check earlier exposure and record the isolat
 ---
 # Private word card 45
 
-biographer
+microbiologist
 
-reconstructing
+deconstruction
