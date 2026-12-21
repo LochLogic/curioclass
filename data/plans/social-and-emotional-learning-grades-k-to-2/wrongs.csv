@@ -275,3 +275,39 @@ s05-P41-2,Turns to the crowd and loses the guide.,,,N,Accept following the sound
 s05-P45-2,Says no but stays on the bench.,,,H,Accept a spoken or signed refusal and any figure walk to help. Check the moves separately.
 s05-P48-1,Lets the puppet join under Green shirts only.,,,x,Accept moving the puppet only under the open rule. Show the two rules separately.
 s05-P45-2,Walks away without refusing.,,,M,Check for a spoken or signed refusal before the walk.
+sC-E511,Holds still and finishes there.,,,B,Omits the second step.
+sC-E511,Shows a breath and then stops.,,,P,Reverses the sequence.
+sC-E512,Marks the clean floor.,,,D,Denies the tracks.
+sC-E512,Says the dog left them.,,,D,Changes who made them.
+sC-E513,Picks a clean floor as the reward.,,,G,Names a gain.
+sC-E513,The floor looks nice again.,,,G,Describes the benefit of the repair.
+sC-E514,Only says “I can do it!”,,,H,No action.
+sC-E514,Just says “a finished flag.”,,,Q,No start shown.
+sC-E515,Chooses the crayon alone.,,,J,A supply cannot answer.
+sC-E515,Says “the flag” alone.,,,J,Names the work.
+sC-E516,Names only the rocket.,,,K,Gives the object.
+sC-E516,Says only “paper.”,,,K,Names the material.
+sC-E517,Circles just the rocket.,,,N,Marks the event away from Sol.
+sC-E517,Points only to the flight trail.,,,N,The path is outside the body.
+sC-E518,Begins during the pause before the handoff.,,,C,The object has not arrived.
+sC-E518,"Waits, then replies to a different story about the flag.",,,L,Misses the message.
+sC-E519,Moves away to play alone.,,,O,Goes to play without helping.
+sC-E519,Goes back to drawing without responding.,,,O,No caring move.
+sC-X52a,Shows only the balloon.,,,B,Misses the stop.
+sC-X52a,Stops after showing the breath.,,,P,Order reversed.
+sC-X52b,It stayed in the case.,,,D,Repeats the mistaken claim.
+sC-X52b,It fell on the floor.,,,D,Substitutes an event.
+sC-X52c,Everyone can see the shell again.,,,G,Names a gain.
+sC-X52c,The display looks good.,,,G,Gives a benefit.
+sC-X52d,Says only “Keep trying!”,,,H,No move.
+sC-X52d,Just says “a flat mural.”,,,Q,Only names the result.
+sC-X52e,The paper itself.,,,J,No person named.
+sC-X52e,A book alone.,,,J,May serve as a weight but is not someone to ask.
+sC-X52f,Only says “bell.”,,,K,Names the object.
+sC-X52f,Only says “a clang.”,,,K,Names the sound.
+sC-X52g,Indicates only the bell.,,,N,Off the person.
+sC-X52g,Indicates just the sound marks.,,,N,Names an event detail.
+sC-X52h,Moos before the spoon arrives.,,,C,Starts early.
+sC-X52h,Waits and then barks.,,,L,Uses another animal.
+sC-X52i,Runs the puppet off to play instead.,,,O,No offer of help.
+sC-X52i,Starts a new game alone.,,,O,Ignores the hurt.
