@@ -5,7 +5,7 @@ unit: 3.4
 version: draft, not yet taught
 credit: ours
 ---
-# Private answer stub
+# Answer stub
 
 Name ___________________
 
