@@ -7,7 +7,7 @@ evidence log,1,1 3 4 5 7 8 10 11 13 17 20 21 24 25 26 27 37,notebook,student,cou
 reading log,1,1 2 3 5 6 8 10 11 13 15 16 18 20 21 23 25 26 28 30 31 35 36 40,reading folder,student,"courses/english-language-arts-grade-5/u01-1/reading-log.md. Date, title, purpose and one detail."
 role card,1,1 3 7 10 11 12 13 20 36 41,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/role-card.md. Three roles, agreed turns, private pass and return to the page."
 chapter map,2,2 3 5 6 7 8 10 11 13 14 15 16 17 18 19 20 21 23 24 29,reading folder,student,courses/english-language-arts-grade-5/u01-1/chapter-map.md. Use released passages only. Put a neutral bridge over held spans.
-rereading feedback card,2,2 4 7 9 12 14 17 19 22 24 27 29 32 34 36 37 39 42 44 47 49 52 54 57 59 62 64 67 69 72 74 77 79,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/rereading-card.md. Purpose, phrase cue, accuracy, expression and a second reading on familiar print."
+rereading feedback card,2,2 4 7 9 12 14 17 19 22 24 27 29 32 34 36 37 39 42 44 47 49 52 54 57 59 62 64 67 69 72 74 77 79 83,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/rereading-card.md. Purpose, phrase cue, accuracy, expression and a second reading on familiar print."
 fall screen roster,2,2 3 5 6 8 10 11,teacher folder,room,"courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md. Six groups of five, ten minutes per group; day 11 for absences."
 private fall screen leaves,2,2 3 5 6 8 10 11,teacher envelope,room,Tomatoes opening in g5-u1-01 and separate target word card courses/english-language-arts-grade-5/u01-1/fall-word-card.md. Keep out of teaching copies.
 movable source cover,1,1 2 3 4 5 6 7 8 10 11 13 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 34 35 36 37,source envelope,student,courses/english-language-arts-grade-5/u01-1/source-cover.md. Remove only the cover for the named reading or evidence slot.
@@ -154,7 +154,7 @@ convention strip,65,65 66 67 80,dated folder,student,"courses/english-language-a
 convention strip key,65,65 66 67 80,teacher folder,room,"courses/english-language-arts-grade-5/u02-6/convention-key.md, Before class for staff only."
 essay verification sheet,66,66 67 80,dated folder,student,"courses/english-language-arts-grade-5/u02-6/essay-verification.md, attach the pupil’s own dated essay and corrections."
 private recording prose and verse leaves,66,66 67 68 69 70 71 72 73 74,teacher envelope,student,courses/english-language-arts-grade-5/u02-6/recording-leaves-66.md. C1 marked span and the new poem. Private use only.
-private station log,66,66 67 68 69 70 71 72 73 74 80,protected school storage,room,courses/english-language-arts-grade-5/u02-6/station-log.md. Track each first take and any short corrected segment.
+private station log,66,66 67 68 69 70 71 72 73 74 80 81 82 83,protected school storage,room,courses/english-language-arts-grade-5/u02-6/station-log.md. Track each first take and any short corrected segment.
 private microphones and headphones,66,66 67 68 69 70 71 72 73 74,teacher station,group,Use school equipment. One-recorder schedule and live reading fallback in opener.
 three-box narrative arc,68,68 69 70 71 72,dated folder,student,courses/english-language-arts-grade-5/u02-7/narrative-arc.md. Keep source tags separate from event order.
 dated narrative draft sheet,69,69 70 71 72 73 74 75 76 77 78 79 80,dated folder,student,"courses/english-language-arts-grade-5/u02-7/narrative-draft.md. Keep original, dated feedback and later revisions."

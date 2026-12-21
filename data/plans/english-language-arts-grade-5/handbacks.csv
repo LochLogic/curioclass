@@ -932,3 +932,20 @@ from_day,to_day,what,where,minutes,error,note
 53,54,Day 53 assessment responses,assessment,0,,Verify corrected B and C as 54E and F after Preparation. Keep the originals.
 52,53,s02-P52-note,Return,0,G,Return the written note cue with the menu. Correct one priority independently.
 57,58,s02-P57-line,Return,0,AE,Return written feedback with the exit. Correct one priority independently.
+81,83,sC-A81I,Return,4,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81S,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81M,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81P,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81R,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81V,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82I,Return,4,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82S,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82M,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82P,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82R,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82V,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+83,84,sC-X83,Return,2,D,Give back day 83’s slip with the marked line. Compare who acted and correct the quotation independently within Return.
