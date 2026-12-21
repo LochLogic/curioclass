@@ -11,7 +11,7 @@ Fade grids, then outlines. Turning preserves the collection. Regrouping preserve
 
 ## Private rounds
 
-Prepare individual folding folders with Waiting Work, the separate inventory and folded written cues. Run four ten-minute rounds for eight, eight, seven and seven children. Start everyone writing in parallel. After two minutes hear one completed method per child privately for up to 45 seconds including a note. Allow one minute for flags and one for switching. Keep work closed between turns. Give feedback after the child's turn. Reserve seven minutes for finishing and revision, then three for two targets. For J replace a duplicate privately during the return.
+Prepare individual folding folders with Waiting Work, the separate inventory and folded written cues. Run four ten-minute rounds for eight, eight, seven and seven children. Start everyone writing in parallel. After two minutes hear one completed method per child privately for up to 45 seconds including a note. Allow one minute to flag up to two lines per child and one for switching. Keep work closed between turns. Give feedback after the child's turn. Reserve seven minutes for finishing and revision, then three for two targets. For J replace a duplicate privately during the return.
 
 ## Check and response
 
