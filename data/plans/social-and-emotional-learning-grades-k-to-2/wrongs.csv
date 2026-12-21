@@ -353,7 +353,7 @@ s06-X64h,Only one moved the lamp.,,,J,"Unscored private retry, one assigned pane
 s06-X64i,Clerk alone.,,,G,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
 s06-X64i,All three including the cook.,,,K,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
 s06-X64j,Letters together / have them together.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Link a reachable goal and an action."
-s06-X64k,Marks only the goal on the left.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Use evidence from the actual result."
+s06-X64k,Marks only the goal on the left.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Look for the unstamped letter outside the stamped row in the result on the right."
 s06-P53-1,Moves Jo on without stopping.,,,x,Accept directing the puppet to stop and breathe or tracing the gesture.
 s06-P53-2,Only red shirts can play.,,,x,Accept an open rule that includes the newcomer regardless of shirt color.
 s06-P54-1,Kit grabs it.,,,A,Accept a plausible result such as the spool rolling away.

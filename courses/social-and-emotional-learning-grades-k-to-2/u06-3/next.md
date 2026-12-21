@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: Cut apart. Day 62 use the top pair. Day 63 use the lower pair. Read just one scene privately. A puppet is about to stack a heavy block on a thin paper roof. A puppet is about to rest a full cup on folded cloth at the table edge. A puppet is about to put a wet sponge on a paper sign. A puppet is about to roll a ball toward a block wall. Show how the puppet could decide.
+teacher_note: Cut apart. Day 62 and weekly, use the top pair. “Heavy block over thin paper roof.” “Full cup over cloth at table edge.” Day 63, use the lower pair. “Wet sponge over paper sign.” “Ball aimed at block wall.” In ten seconds reveal one card per screen, whisper both labels and ask once, “Show how the puppet could decide.” Give each 15 seconds alone while the partner stays silent. Tick steps live. Finish marking in five seconds.
 ---
 # What Happens Next?
 

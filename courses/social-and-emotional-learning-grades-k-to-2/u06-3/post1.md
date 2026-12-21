@@ -4,7 +4,7 @@ course: social-and-emotional-learning-grades-k-to-2
 unit: 6.3
 version: draft 1, not ready, not yet taught
 credit: ours
-teacher_note: A puppet is about to stuff more letters in a full sack. Show how to decide.
+teacher_note: It’s full. The puppet wants to squeeze more in. Show how to decide.
 ---
 # Post office 1
 
