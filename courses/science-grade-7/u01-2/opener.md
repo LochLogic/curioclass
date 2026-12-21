@@ -13,7 +13,11 @@ Keep the day 6 boundary on the wall. Give the identification and new-substance f
 
 ## Days 8 and 10
 
-Check labels, safety data sheets, sensitivities, wash capacity and eyewash the day before. Portion powders away from students and cover stock. Fit splash goggles on everyone, tie hair and cover feet. Avoid dust and skin contact. No tasting or sniffing. Stop for spills, irritation or missing protection. Follow the safety sheet. Use the separate invented records if protection, trials or cleanup cannot fit. Keep failed trials visible as gaps.
+Check labels, safety data sheets, sensitivities, wash capacity and eyewash the day before. Portion powders away from students and cover stock. Fit splash goggles on everyone, tie hair and cover feet. Avoid dust and skin contact. No tasting or sniffing. Stop for irritation or missing protection.
+
+For spills, this rule replaces any direction to wipe them up. Students stop, step back, keep goggles on and alert the teacher immediately. The teacher secures the area and directs cleanup under the applicable safety data sheet.
+
+If protection, trials or cleanup cannot fit, use Single ingredients in water on day 8 and Water, singles and pair on day 10. Reading published results is weaker than collecting our own. Keep failed trials visible as gaps. Post supplied results separately with their sources and conditions through day 11. Label invented practice aloud and in writing.
 
 Allow one minute to secure trays and wipe surfaces, three for six simultaneous washing lines of five at 36 seconds each, then one for goggles. Collect waste for locally permitted disposal and finish rinsing equipment after class.
 
