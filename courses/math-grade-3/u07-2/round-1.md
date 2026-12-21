@@ -30,6 +30,6 @@ Predict which vessel holds more. Uncover the equal fills. Number the pours in or
 
 ## Liters
 
-Label every step. Sketch the level for 6 liters.
+Label every step. Sketch the level for 8 liters.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="76mm" viewBox="0 0 160 76" role="img" aria-label="Vertical steps" fill="none" stroke="black" stroke-width=".45"><rect x="63" y="10" width="22" height="55" fill="none"/><rect x="63" y="65" width="22" height="0" fill="#bbb"/><path d="M63 65 L85 65" stroke-width="1"/><text x="73" y="74" font-size="5" text-anchor="middle" stroke="none" fill="black" font-family="sans-serif">Liters</text><path d="M80 65 L88 65" stroke-width="0.45"/><text x="93" y="66.5" font-size="5" text-anchor="middle" stroke="none" fill="black" font-family="sans-serif">0</text><path d="M80 54 L88 54" stroke-width="0.45"/><text x="93" y="55.5" font-size="5" text-anchor="middle" stroke="none" fill="black" font-family="sans-serif">2</text><path d="M80 43 L88 43" stroke-width="0.45"/><path d="M80 32 L88 32" stroke-width="0.45"/><path d="M80 21 L88 21" stroke-width="0.45"/><path d="M80 10 L88 10" stroke-width="0.45"/><text x="93" y="11.5" font-size="5" text-anchor="middle" stroke="none" fill="black" font-family="sans-serif">10</text></svg>
