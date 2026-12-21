@@ -1595,3 +1595,51 @@ s07-P133-12,50 minutes to four.,,,I,Count to sixty.
 s07-P133-13,Removes just one group.,,,J,Count every span.
 s07-P133-13,75 for the sum.,,,K,Trade ten ones.
 s07-P133-13,Bare 52.,,,L,Trace the unit.
+s08-X134,Four sides suffice,,,D,Test for right angles.
+s08-X134,Omit the tipped card because it turned,,,A,Turn and retest.
+s08-X135,All rectangles because each has four sides,,,D,Test for right angles.
+s08-X136,None because the first leans,,,A,Turn and retest.
+s08-X136,All quadrilaterals have four right angles,,,D,Test for right angles.
+s08-X137,Equal sides rule out rectangles,,,B,Check all four corners.
+s08-X137,Square corners rule out rhombuses,,,C,Match all four sides.
+s08-X138,Turn a completed rectangle to leave its group,,,A,Turn and retest.
+s08-E1a,All rectangles because they have four sides,,,D,Test for right angles.
+s08-E1a,Exclude the tilted one because it turned,,,A,Turn and retest.
+s08-E1b,Fails the rectangle test because it stands upright,,,A,Turn and retest.
+s08-E1c,Rectangle because it has four sides,,,D,Test for right angles.
+s08-E1d,Turning rules out square,,,A,Turn and retest.
+s08-E1d,No rectangle because sides match,,,B,Check all four corners.
+s08-E1d,No rhombus because corners are square,,,C,Match all four sides.
+s08-E1e,Turn a rectangle to escape the group,,,A,Turn and retest.
+s08-X139,34 cm skips both recess walls,10+7+3+4+3+7,34,F,Trace to the start.
+s08-X140,Stop when just two adjacent sides total 44,,,F,Trace to the start.
+s08-X141,43 counts printed numbers only,10+13+20,43,F,Trace to the start.
+s08-X142,109 meters,63+15+12+19,109,G,Remove the known part.
+s08-X143,48 units from multiplying,6*8,48,E,Trace instead of covering.
+s08-X143,14 units,6+8,14,F,Trace to the start.
+s08-E2,Both must cover 36 because borders match,,,H,Compare covered squares.
+s08-E2,36 around the first,4*9,36,E,Trace instead of covering.
+s08-E2,13 around the first,4+9,13,F,Trace to the start.
+s08-E3,Both must need 16 because covers match,,,I,Compare exposed runs.
+s08-E3,8 around the first,2+6,8,F,Trace to the start.
+s08-X144,Both cover 90 because borders match,,,H,Compare covered squares.
+s08-X145,Still 36 because tiles stay,,,I,Compare exposed runs.
+s08-X145,Whole walks are 18 and 14,3+15|5+9,18|14,F,Trace to the start.
+s08-X146,26 counts both long seams once,16+5+5,26,J,Skip the inside join.
+s08-X146,8 around wide build,3+5,8,F,Trace to the start.
+s08-X146,15 from area,3*5,15,E,Trace instead of covering.
+s08-E4a,22 cm skips eight,4+5+6+7,22,F,Trace to the start.
+s08-E4b,11 cm,7+4,11,F,Trace to the start.
+s08-E4b,28 cm,7*4,28,E,Trace instead of covering.
+s08-E5,54 cm,34+11+9,54,G,Remove the known part.
+s08-T148-AD,Turned one loses its name,,,A,Turn and retest.
+s08-T148-AD,Four sides make both rectangles,,,D,Test for right angles.
+s08-T148-BC,Equal sides rule out rectangle,,,B,Check all four corners.
+s08-T148-BC,Right angles rule out rhombus,,,C,Match all four sides.
+s08-T148-draw,Turn a rectangle instead,,,A,Turn and retest.
+s08-T148-F,43 cm,16+5+7+6+9,43,F,Trace to the start.
+s08-T148-E,84 units,12*7,84,E,Trace instead of covering.
+s08-T148-G,149 cm,81+68,149,G,Remove the known part.
+s08-T148-H,Still 70 because border stays,,,H,Compare covered squares.
+s08-T148-I,Still 30 because area stays,,,I,Compare exposed runs.
+s08-T148-J,31 counts the seam once,28+3,31,J,Skip the inside join.

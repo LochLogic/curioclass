@@ -315,3 +315,26 @@ from_day,to_day,what,where,minutes,error,note
 124,132,Measurement Record volume s07-E2g s07-E2h s07-E2i,Set-up,0,,Score revised evidence after class only.
 132,133,s07-E3a s07-E3b s07-E3c s07-E3d s07-E4a s07-E4b s07-E4c s07-E4d s07-E4e s07-E5a s07-E5b s07-E5c s07-E5d s07-E6a s07-E6b s07-E6c s07-E7a s07-E7b s07-E1a s07-E1b s07-E1c s07-E2a s07-E2b s07-E2c s07-E2d s07-E2e s07-E2f s07-E2g s07-E2h s07-E2i,Groups,4,,Return component feedback and set priorities.
 133,134,s07-T133-AB s07-T133-CD s07-T133-EF s07-T133-GH s07-T133-I s07-T133-J s07-T133-KL s07-T133-MN s07-T133-MP2 s07-T133-MP5,On your own,2,,Give private follow-up on the assigned slip only.
+134,135,s08-X134,On your own,10,A,Private return. AD. Five minutes per contrast.
+135,136,s08-X135,On your own,5,D,Private return. D. Five minutes per contrast.
+136,137,s08-X136,On your own,10,A,Private return. AD. Five minutes per contrast.
+137,138,s08-X137,On your own,10,B,Private return. BC. Five minutes per contrast.
+138,139,s08-X138,On your own,5,A,Private return. A. Five minutes per contrast.
+139,140,s08-X139,On your own,5,F,Private return. F. Five minutes per contrast.
+140,141,s08-X140,On your own,5,F,Private return. F. Five minutes per contrast.
+141,142,s08-X141,On your own,5,F,Private return. F. Five minutes per contrast.
+142,143,s08-X142,On your own,5,G,Private return. G. Five minutes per contrast.
+143,144,s08-X143,On your own,10,E,Private return. EF. Five minutes per contrast.
+144,145,s08-X144,On your own,5,H,Private return. H. Five minutes per contrast.
+145,146,s08-X145,On your own,10,I,Private return. IF. Five minutes per contrast.
+146,148,s08-X146,Groups,1,E,Private return. EFJ. Run the assigned contrast in the later ten-minute group.
+135,136,Sort caption,Together,5,,Attach a private cue to the first task. Check the revised explanation.
+143,144,Patch explanation,Together,5,,Attach a private cue to the first task. Check the revised explanation.
+138,139,Category Record s08-E1a s08-E1b s08-E1c s08-E1d s08-E1e,On your own,5,,Return written component feedback before independent dated revision. Save both.
+138,147,Category Record s08-E1a s08-E1b s08-E1c s08-E1d s08-E1e,Set-up,0,,Score revised evidence after class.
+144,145,Rectangle Comparisons border s08-E2,On your own,5,,Return written component feedback before independent dated revision. Save both.
+144,147,Rectangle Comparisons border s08-E2,Set-up,0,,Score revised evidence after class.
+145,146,Rectangle Comparisons cover s08-E3,On your own,5,,Return written component feedback before independent dated revision. Save both.
+145,147,Rectangle Comparisons cover s08-E3,Set-up,0,,Score revised evidence after class.
+147,148,s08-E1a s08-E1b s08-E1c s08-E1d s08-E1e s08-E2 s08-E3 s08-E4a s08-E4b s08-E5,Groups,4,,Return marked components privately and assign a route.
+148,149,s08-T148-AD s08-T148-BC s08-T148-draw s08-T148-F s08-T148-E s08-T148-G s08-T148-H s08-T148-I s08-T148-J,On your own,2,,Return only the assigned transfer privately.
