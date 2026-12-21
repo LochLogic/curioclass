@@ -172,7 +172,7 @@ Teacher key for private marking,58,58,Private folder,room,courses/math-grade-3/u
 Trace the missing step,59,59,Section envelope,student,courses/math-grade-3/u03-4/repair.md,no
 Loose paper counters,62,62 63 64 65 66 67 68 69 70 73 77,Unit 4 folders,student,Adult cuts 18 per child. Use folded scrap mats and blank covers.,no
 Loose unit tiles,71,71 76 77,Unit 4 folders,student,Prepare 50 per child from matching printed tile stock. Check size against mats.,no
-Fact Strategy Record,75,75 76 77,Unit 4 folders,student,"Keep first work, written cue and dated revision together.",yes 76
+Fact Strategy Record,75,75 76 77 152,Unit 4 folders,student,"Keep first work, written cue and dated revision together.",yes 76
 Private work folders,62,62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77,Unit 4 folders,student,"Paper, pencils, envelopes, spare paper for covers and posters. Save individual evidence and return privately.",no
 Original check packet,76,76 77,Unit 4 folders,student,Fresh student page with separate covered division prompt and private answer stub.,no
 Bead Chains,62,62,Unit 4 folders,student,courses/math-grade-3/u04-1/bead-chains.md,no
@@ -333,3 +333,7 @@ Square paper,143,143 144 145 146 147 148,Section envelope,student,"Grids, paper 
 Robot sheet,146,146,Section envelope,student,Formative only.,no
 Boundary Problems,147,147 148,Section envelope,student,Fresh page with inserted figures and detachable stubs.,no
 Repair cards,148,148,Section envelope,student,Issue one route and then its separate transfer.,no
+Reading room plan,156,156 157,Private folder,student,Save the floor area for clips.,no
+Check 3 handoff record,152,152 153 154 155 156 157 158 159 160,Private folder,student,Teacher only. Preserve first results and dated changes.,no
+Check 3 operation sheets,152,152 154 160,Private folder,student,Keep products apart from quotients. File the originals.,no
+Check 3 calculation sheet and reasoning pages,153,153 154 155 160,Private folder,student,Return calculations separately from the reasoning pages.,no

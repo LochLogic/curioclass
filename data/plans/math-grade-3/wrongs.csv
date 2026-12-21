@@ -1729,3 +1729,109 @@ s08-P148-5,Both areas must be 100,,,H,Count unmatched squares.
 s08-P148-6,Both walks must take 24,,,I,Trace the changed rows.
 s08-P148-7,14 with the shared edge,12+2,14,J,Skip the seam.
 s08-P148-8,10 square units for the whole sign,2*5,10,x,Include the smaller panel once.
+sC-E152a,0,(1-1)*8,0,N,Restore the missing group.
+sC-E152b,40,(9-1)*5,40,N,Restore the missing group.
+sC-E152c,48,(7-1)*8,48,N,Restore the missing group.
+sC-E152d,3,1*3,3,N,Remove the extra group.
+sC-E152e,48,56-8,48,J,Rebuild the total in equal groups.
+sC-E152f,5,0+5,5,I,Distinguish the group count from an empty share.
+sC-E152g,0,8-8,0,J,Rebuild the total in equal groups.
+sC-E152h,40,45-5,40,J,Rebuild the total in equal groups.
+sC-E152i,23 tins of 4 buttons,,,I,Outline one share.
+sC-E152j,15 pins per card,,,I,Count whole packets.
+sC-E152k,77,84-7,77,J,Rebuild the dividend from equal rows.
+sC-E152l,17 + 4 × 13 = 69 alone,,,Y,Name the total on the tape.
+sC-E152m,52,4*13,52,X,Add the loose disks after finding the packs.
+sC-E152n,Only the exact total,,,Z,Compare nearby tens.
+sC-E152o,47 − 72 ÷ 4 = 29 alone,,,Y,Mark what remains on the tape.
+sC-E152p,18,72/4,18,X,Remove one share from the starting count.
+sC-E152q,Only the exact answer,,,Z,Rejoin the used and unused flags.
+sC-E152r,One hole in the third row,,,B,Fit equal tiles edge to edge.
+sC-E152s,16 from adding edges,3+13,16,C,Match each row to an equal addend.
+sC-E153a,614,376+248-10,614,AA,Track the ten from the ones.
+sC-E153b,356,803-457+10,356,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153c,672,485+197-10,672,AA,Track the ten from the ones.
+sC-E153d,366,724-368+10,366,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153e,634,258+386-10,634,AA,Track the ten from the ones.
+sC-E153f,338,900-572+10,338,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153g,824,649+185-10,824,AA,Track the ten from the ones.
+sC-E153h,278,562-294+10,278,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153i,Bracket across the entire drawing,,,W,Mark the unit before extending.
+sC-E153j,8 ticks including both ends,,,P,Arch each gap.
+sC-E153k,First eighth at zero,,,Q,Slide one space from the start.
+sC-E153l,Shorter steps after one,,,R,Slide the same length past one.
+sC-E153m,Four pieces must go farther than two.,,,AC,Pair each third with two sixths.
+sC-E153n,3/8 by changing only the bottom number,,,AD,Recount copies after splitting.
+sC-E153o,2/8 > 5/8 despite two shorter jumps together,,,U,Read the sign toward the larger run.
+sC-E153p,Sixths go farther because six is greater.,,,S,Compare one step on matched strips.
+sC-E153q,5:53,,,AE,Find the hour just passed.
+sC-E153r,Minute hand at numeral 4,,,AN,Count individual minute spaces.
+sC-E153s,67,100-39+6,67,AF,Split at the hour.
+sC-E153t,9:67,,,AF,Advance to the hour first.
+sC-E153u,6:51,,,AG,Count back from the end.
+sC-P149-5,A,,,AM,Check the model against each label.
+sC-P149-6,The entire square,,,W,Check the model against each label.
+sC-P149-7,One half by counting two pieces,,,AM,Check the model against each label.
+sC-P149-8,Near one fourth from counting backward,,,Q,Check the model against each label.
+sC-P149-9,Near one half because there are two parts,,,AM,Check the model against each label.
+sC-X149,A different length for each whole proves the match.,,,T,Align the strip with the unit interval.
+sC-P150-6,1/4 and 1/2,,,AD,Check the model against each label.
+sC-P150-7,Reversed sign despite correct positions,,,U,Check the model against each label.
+sC-P150-8,Fourth steps go farther.,,,S,Check the model against each label.
+sC-P150-9,Short final steps,,,R,Check the model against each label.
+sC-X150,Sixths reach farther because six is larger.,,,S,Align thirds with pairs of sixths.
+sC-P151-5,Any six pieces,,,AM,Check the model against each label.
+sC-P151-6,One sixth,,,AD,Check the model against each label.
+sC-P151-7,It stops one step short by counting zero.,,,P,Check the model against each label.
+sC-P151-8,"No, halves always reach farther.",,,T,Check the model against each label.
+sC-P151-9,Five steps on a different whole,,,T,Check the model against each label.
+sC-X151,Three pieces must reach farther.,,,AC,Fit three short steps over the half.
+sC-P154-5,9 teams,,,I,Check the model against each label.
+sC-P154-6,9 tags per bag,,,I,Check the model against each label.
+sC-P154-7,34,6*5+4,34,M,Check the model against each label.
+sC-P154-9,8 per team,,,X,Check the model against each label.
+sC-X154,17 rows,,,I,Cover one row on the array.
+sC-P154-X1,33,44-11,33,J,Rebuild all groups.
+sC-P154-X2,20,17+3,20,C,Make full columns first.
+sC-P154-X3,24 pins,6*4,24,X,Match the amount removed to the total.
+sC-P154-X4,333,602-279+10,333,AB,Cross out the donated ten.
+sC-P154-X5,633,397+246-10,633,AA,Move the new ten.
+sC-P155-5,Shorter steps past one,,,R,Check the model against each label.
+sC-P155-6,2/8,,,AD,Check the model against each label.
+sC-P155-7,Fourths are larger.,,,S,Check the model against each label.
+sC-P155-8,4:32,,,AG,Check the model against each label.
+sC-P155-9,One mark per label,,,AI,Check the model against each label.
+sC-P155-10,43 without units,,,AJ,Check the model against each label.
+sC-P155-11,Only rectangles,,,AH,Check the model against each label.
+sC-X155,Smaller steps after one,,,R,Slide one sixth beyond the unit.
+sC-P155-X1,5/4,,,AD,Count two fourths per half.
+sC-P155-X2,Reversed sign with correct steps,,,U,Point to the farther endpoint.
+sC-P155-X3,8:71,,,AF,Jump to the next hour first.
+sC-P155-X4,One mark each,,,AI,Cross off readings singly.
+sC-P155-X5,58 alone,,,AJ,Carry the label.
+sC-P155-X6,Its corners keep it out.,,,AH,Test all four edges.
+sC-P155-X7,36,13+8+11+4,36,AK,Touch the final side.
+sC-P156-7,Nook inside the space counted again,,,D,Check the model against each label.
+sC-P156-8,Only the large rectangle,,,E,Check the model against each label.
+sC-P156-9,Stops at the bend,,,AK,Check the model against each label.
+sC-X156,36 alone,4*9,36,E,Trace both remaining patches.
+sC-P157-7,120 alone,,,X,Check the model against each label.
+sC-P157-8,80 without removing clips,,,X,Check the model against each label.
+sC-P157-9,Exact answer without a rounding check,,,Z,Check the model against each label.
+sC-X157,210 labels left,7*30,210,X,Trace the unused part of the tape.
+sC-P158-5,35,5*7,35,N,Check the model against each label.
+sC-P158-6,80,10*8,80,N,Check the model against each label.
+sC-P158-7,20 for four sixes,4*5,20,N,Check the model against each label.
+sC-P158-8,20 for five fives,4*5,20,N,Restore the fifth row.
+sC-P158-9,18,6*3,18,N,Check the model against each label.
+sC-X158,56,7*8,56,N,Pair two equal sets of four rows.
+sC-P159-5,Six trays of three with labels swapped,,,A,Check the model against each label.
+sC-P159-6,B and C swapped,,,I,Check the model against each label.
+sC-P159-7,11 books,,,I,Check the model against each label.
+sC-P159-8,8 per bag,,,I,Check the model against each label.
+sC-P159-9,11 pens,5+6,11,AO,Check the model against each label.
+sC-X159,13 beads per bag,,,I,Ring each group before counting bags.
+sC-P160-6,50,60-10,50,J,Replace all groups.
+sC-P160-10,16 for the first quotient,18-2,16,J,Check the model against each label.
+sC-X160,Box is 9 and triangle is 10.,,,I,Cover one factor at a time.
+sC-E152m,273 from adding before multiplying,(17+4)*13,273,AL,Group only the repeated disks before adding the loose ones.

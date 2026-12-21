@@ -108,3 +108,21 @@ C,W,Extends one whole to the end of the drawing,Ignores the unit endpoint.,Unit 
 8,H,Equal perimeter forces equal area.,Treats boundary length as determining coverage. Repair: compare counted squares in two rectangles with equal checked boundaries.,from memory,A 40-unit loop covers 100 or 99 squares beside always 100 (H).,148,Overlay the two covers and count what changes.
 8,I,Equal area forces equal perimeter.,Treats coverage as determining boundary length. Repair: rearrange a fixed set of squares into two rectangles and trace their boundaries.,from memory,Twenty tiles need 24 or 18 lengths beside always 24 (I).,148,Rebuild rows and trace both borders.
 8,J,Count an interior seam in the perimeter.,Includes a segment outside the exterior boundary. Repair: trace only the exposed edge of a joined paper figure.,from memory,Two joined side-two squares need 12 lengths beside 14 (J).,148,Fold the seam under a tracing and follow exposed edges only.
+C,X,Stops after one operation,Only the first quantity is found.,Unit 5 H,Only the first quantity is found.,152,Day 154. Follow both parts of the tape.
+C,Y,Drops the letter,The missing quantity has no name.,Unit 5 I,The missing quantity has no name.,152,Day 154. Label the unknown on the tape.
+C,Z,Gives only the exact result,There is no separate check.,Unit 5 J,There is no separate check.,152,Day 154. Use a nearby ten or a mental check.
+C,AA,Loses a new unit,A new ten or hundred disappears.,Unit 3 A,A new ten or hundred disappears.,152,Day 154. Join ten units and move the bundle.
+C,AB,Keeps the donated unit,The renamed whole grows by a ten or hundred.,Unit 3 C,The renamed whole grows by a ten or hundred.,152,Day 154. Rebuild the original total.
+C,AC,Compares counts alone,Ignores a change in part size.,Unit 6 G,Ignores a change in part size.,153,Day 155. Align the endpoints.
+C,AD,Changes only the denominator,The number of copies stays fixed as each shrinks.,Unit 6 H,The number of copies stays fixed as each shrinks.,153,Day 155. Match each old part to its new pieces.
+C,AE,Names the approaching hour,Reads the next hour before the full turn.,Unit 7 G,Reads the next hour before the full turn.,153,Day 155. Track the short hand from the last hour.
+C,AF,Uses a hundred minutes per hour,An hour crossing adds forty minutes.,Unit 7 I,An hour crossing adds forty minutes.,153,Day 155. Split at the hour.
+C,AG,Reverses an interval,Steps forward from the end or back from the start.,Unit 7 J,Steps forward from the end or back from the start.,153,Day 155. Mark start and finish first.
+C,AH,Excludes a square from rhombuses,Extra corner conditions replace the side test.,Unit 8 C,Extra corner conditions replace the side test.,153,Day 155. Compare all four sides.
+C,AI,Drops a repeat,One mark stands for several readings.,Unit 7 D,One mark stands for several readings.,153,Day 155. Stack one mark per reading.
+C,AJ,Drops the unit,A measurement is missing its label.,Unit 7 L,A measurement is missing its label.,153,Day 155. Match the result to the given unit.
+C,AK,Stops before completing the boundary,Part of the outside is left untraced.,Unit 8 F,Part of the outside is left untraced.,153,Day 155. Trace to the starting point.
+C,AL,Adds before multiplying,The loose amount is repeated with every group.,Unit 5 G,The loose amount is repeated with every group.,152,Day 154. Box only the repeated quantity.
+C,AM,Treats unequal shares as equal,Counts pieces of different sizes alike.,Unit 6 A,Counts pieces of different sizes alike.,153,Day 155. Overlay the pieces.
+C,AN,Uses a face numeral as minutes,Reads a numeral instead of counting spaces.,Unit 7 H,Reads a numeral instead of counting spaces.,153,Day 155. Count ticks from the top.
+C,AO,Adds factors,Uses the group count as an addend.,Unit 4 C,Uses the group count as an addend.,152,Day 154. Draw one row per group.
