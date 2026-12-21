@@ -39,3 +39,11 @@ s01-B2,"New hires start at $39,530.",,,O,Middle is mistaken for offer
 s01-B3,Marketing because customers buy the goods.,,,X,Work is ignored
 s01-B4,10/3 hours using $81 as hourly pay.,270/81,10/3,T,Unit is lost
 s01-X12,"For P, B leads 6 to 5 without weighting.",,,P,Compare with the key for the actual letter received.
+s01-P1-1,It lists something already done.,,,U,Confuses an action with its aim.
+s01-P1-2,The opening must pay the national figure.,,,A,Treats national pay as a local offer.
+s01-P2-1,Both have the same goal because both study music.,,,W,Confuses field with aim.
+s01-P3-1,Press Save again on March 6.,,,Q,Repeats the action without testing it.
+s01-P4-1,Precision used to lead.,,,G,Gives a former rank without deciding what to do now.
+s01-P5-1,The editor trimmed a pause.,,,H,Repeats the event instead of giving a possible belief.
+s01-P7-1,They teach because the buyer is a school.,,,X,Sorts by buyer.
+s01-P7-2,Field always tells us the required degree.,,,C,Treats a field label as a degree requirement.
