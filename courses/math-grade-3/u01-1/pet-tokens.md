@@ -76,4 +76,4 @@ teacher_note: Attach the Pet Tokens stimulus to the half slip. On a hand-drawn c
 <text x="337.0" y="138" text-anchor="middle">Tokens</text>
 </svg>
 
-*The shaded bar's endpoint label is smudged.*
+Each space shows one token. The shaded bar's endpoint label is smudged.

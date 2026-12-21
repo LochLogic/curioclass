@@ -39,10 +39,10 @@ s01-X20,Both have 17 dots.,8+9,17,D,Uses the sum of the factors in place of the 
 s01-X20,The turn makes 9 rows of 9.,9*9,81,E,Uses the new group count as the new group size.
 s01-E1a,20 marks for drawing under a key of five.,20/1,20,A,A mark is counted as a single choice.
 s01-E1b,"Equal ticks read 0, 10, 20, 40.",,,B,Treats equal spaces as different numerical steps.
-s01-E2a,6,(28-16)/2,6,A,Treats each interval as one.
-s01-E2a,44,28+16,44,C,Adds the compared counts instead of finding the gap.
-s01-E2d,11,(28+10-16)/2,11,A,Treats each interval as one.
-s01-E2d,54,28+10+16,54,C,Adds the compared counts instead of finding the gap.
+s01-E2a,3,(18-12)/2,3,A,Treats each interval as one.
+s01-E2a,30,18+12,30,C,Adds the compared counts instead of finding the gap.
+s01-E2d,6,(18+6-12)/2,6,A,Treats each interval as one.
+s01-E2d,36,18+6+12,36,C,Adds the compared counts instead of finding the gap.
 s01-E3a,11,7+4,11,D,Adds the factors.
 s01-E3b,Seven loose tiles beside four loose tiles.,,,D,"Describes two amounts to add, not equal groups."
 s01-E3b,Four trays hold seven tiles each.,,,E,Reverses number of groups and group size relative to the ordered product.
@@ -63,7 +63,7 @@ s01-P22-G,Both counts are 21.,6+15,21,D,Adds factors instead of counting the obj
 s01-P22-G,15 rows of 15 after turning.,,,E,Uses the new number of rows as the row size.
 s01-P19a,Five loose pencils beside six loose pencils.,,,D,Two amounts are joined where equal groups are needed.
 s01-P19b,"Rows with 5, 7, 6, 6 and 6 objects.",5+7+3*6,30,F,Keeps the total but uses unequal rows.
-s01-E2b,13,(36-10)/2,13,A,Treats each interval as one.
-s01-E2b,46,36+10,46,C,Adds the compared counts instead of finding the gap.
-s01-E2c,9,(36+10-28)/2,9,A,Treats each interval as one.
-s01-E2c,74,36+10+28,74,C,Adds the compared counts instead of finding the gap.
+s01-E2b,9,(24-6)/2,9,A,Treats each interval as one.
+s01-E2b,30,24+6,30,C,Adds the compared counts instead of finding the gap.
+s01-E2c,6,(24+6-18)/2,6,A,Treats each interval as one.
+s01-E2c,48,24+6+18,48,C,Adds the compared counts instead of finding the gap.

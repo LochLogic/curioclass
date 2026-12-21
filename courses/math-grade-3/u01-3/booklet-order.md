@@ -24,6 +24,8 @@ credit: ours
 
 Label the number of booklets and dots per booklet.
 
+Use a box for the unknown total in your multiplication equation.
+
 Equation ________________________________
 
 Total dots __________

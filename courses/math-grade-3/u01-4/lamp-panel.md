@@ -10,6 +10,8 @@ teacher_note: Each learner gets twelve counters or twelve large paper squares. M
 
 *invented for practice*
 
+Only one lamp fits across.
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 298" role="img" aria-label="Blank upright one-lamp-wide panel" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
 <rect x="34" y="10" width="35" height="278" fill="none" stroke="#111"/>
 </svg>
