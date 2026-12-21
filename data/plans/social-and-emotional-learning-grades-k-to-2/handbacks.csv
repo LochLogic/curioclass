@@ -70,4 +70,3 @@ from_day,to_day,what,where,minutes,error,note
 69,72,s07-X69,return,1,,Open private folder and locate the move.
 70,72,s07-X70 s07-E1 s07-E2 s07-E3,return,1,,Return slip and watched steps including deferred turns. Practice 2 and 3 get immediate partner feedback only.
 71,72,s07-E4 s07-E5 s07-E6 s07-E7,return,2,,Match private page feedback to one group and distribute pictures.
-72,74,s07-X72a s07-X72b s07-X72c s07-X72d,Warm-up: E73 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
