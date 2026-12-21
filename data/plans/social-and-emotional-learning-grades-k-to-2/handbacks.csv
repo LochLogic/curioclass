@@ -50,5 +50,4 @@ from_day,to_day,what,where,minutes,error,note
 48,49,s05-X48 s05-X48b s05-P48-X2,Warm-up,1,,Return privately. Give everyone a retry with private figure retry before check.
 48,50,s05-E3,return,3,,Include remaining day 49 turns. Return only after all have finished. Retry with cart and spoon.
 49,50,s05-E4 s05-E5a s05-E5b s05-E6a s05-E6b s05-E7 s05-E8a s05-E8b s05-E9 s05-E10a s05-E10b s05-E11a s05-E11b,repair,8,,Return privately. Give everyone a retry with two rounds then picnic retry.
-50,54,s05-X50a s05-X50b s05-X50c s05-X50d s05-X50e s05-X50f s05-X50g s05-X50h s05-X50i s05-X50j s05-X50k,Warm-up: E53 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 51,52,sC-E511; sC-E512; sC-E513; sC-E514; sC-E515; sC-E516; sC-E517; sC-E518; sC-E519,return,4,,Return covered pages and private gesture feedback. Replay the priority step without replacing the first mark. Omit untaught units.
