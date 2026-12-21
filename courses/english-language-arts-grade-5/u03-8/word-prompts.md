@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Show only the requested form during the individual turn. Give no pronunciation or meaning cue. Collect or close this leaf before giving the numbered dictation slip.
 ---
-# Day 120 private reading prompts
+# Day 120: Read words and sentences aloud
 
 Read both words first. Keep the sentences covered until then.
 
