@@ -27,8 +27,8 @@ Computer user support specialists help people solve computer problems. The U.S. 
 
 Action and aim __________________________________________
 
-First shift and cause __________________________________________
+Events __________________________________________
 
-Next shift and cause __________________________________________
+Goals __________________________________________
 
 Still unknown nearby __________________________________________

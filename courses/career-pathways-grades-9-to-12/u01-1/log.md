@@ -13,7 +13,7 @@ credit: ours
 
 ## Private trial record • detach on day 5
 
-Keep this sheet folded with you. On school days 9 to 13, even when this class does not meet, try recalling the sequence before looking and checking against a list. Date each row. Record what you did and what changed for each habit. Mark missed trials. Label invented entries separately.
+Keep this sheet folded with you. On school days 9 to 13, try both habits even when this class does not meet. Recall the sequence before looking. Check against a list. Date each row. Record what you did and what changed for each habit. Mark missed trials. Label invented entries separately.
 
 | School day | Date | Recall and effect | List and effect |
 | --- | --- | --- | --- |

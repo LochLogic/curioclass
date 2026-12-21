@@ -11,11 +11,11 @@ credit: ours
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 
-**H • Invented for practice.** “I made a chart.” What belief could follow?
+**H • Invented for practice.** Which describes an action, making a chart or believing you can learn alone?
 
 Fold here • Check only after trying.
 
-I can organize information visually.
+Making the chart is an action.
 
 <hr>
 

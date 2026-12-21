@@ -35,7 +35,7 @@ Use more paper as needed.
 
 <hr>
 
-**L • Invented for practice.** May guide rates art 3 for access and 1 for variety, dance 1 and 3. Weight access 2 and variety 1. Use both methods to choose a class. Defend a preference by comparing what each shows.
+**L • Invented for practice.** May guide rates art 3 for access and 1 for variety, dance 1 and 3. Weight access 2 and variety 1. A six-step record favors art for access. What weighted working completes the comparison for the same pair?
 
 Name __________________________________________
 
@@ -47,7 +47,7 @@ Use more paper as needed.
 
 <hr>
 
-**P • Invented for practice.** Weights are 3 and 1. Team A rates 4 and 1. B rates 2 and 4. Which leads? Show both totals.
+**P • Invented for practice.** Weights are 3 and 1. Team A rates 4 and 1. B rates 2 and 4. Which team leads according to your two written totals?
 
 Name __________________________________________
 

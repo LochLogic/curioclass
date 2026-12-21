@@ -23,11 +23,11 @@ Accept equivalent evidence. Mark a separate result for the assigned skill.
 
 **G** Raise accuracy above speed to avoid another redo, or justify a different balance.
 
-**L** Name the question, both choices and May evidence. Weigh access against variety. Art wins on access, 6 + 1 over 2 + 3. Recheck at registration. Compare the steps' check with the table's visible margin and defend either method.
+**L** Art earns 3 × 2 + 1 × 1 = 7. Dance earns 1 × 2 + 3 × 1 = 5. The table also favors art.
 
 **P** A leads with 12 + 1 = 13 over 6 + 4 = 10.
 
-**Q** On Friday check that the program recorded the form, or equivalent.
+**Q** On Friday compare the posted times with school hours. Accept any feasible date from Friday with a schedule test.
 
 **V** Gather dated facts about both, then weigh the options.
 

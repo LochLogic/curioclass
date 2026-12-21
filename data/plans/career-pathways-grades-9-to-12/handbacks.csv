@@ -17,7 +17,7 @@ from_day,to_day,what,where,minutes,error,note
 12,14,s01-B3,Readiness reteach,,X,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
 1,2,s01-R4,Teach,,V,Shared readiness return. One studio table and one goal and decision demonstration.
 12,14,s01-B4,Readiness reteach,,T,Unit 2 readiness return in the ten-minute opening. In grade 9 hold R3 until day 13 retrieval.
-11,12,s01-Q1,Groups,5,,Shared rounds by missed component. Check the assigned fresh case separately.
+11,12,s01-Q1,Groups,14,,Shared by Q1 through Q11. Two five-minute practice rounds and four minutes to check and regroup.
 11,12,s01-Q2,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
 11,12,s01-Q3,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
 11,12,s01-Q4,Groups,,,Shared rounds by missed component. Check the assigned fresh case separately.
@@ -40,3 +40,4 @@ from_day,to_day,what,where,minutes,error,note
 7,10,grouping line,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 9,10,own decision,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
 6,10,job evidence,On your own,,,Written feedback returned privately. Revise this draft before day 11 scoring.
+12,13,s01-X12,On your own,3,,Open the private strip during map and compare. Use the letter cue to repair one line while others check their maps.

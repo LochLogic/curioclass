@@ -11,7 +11,7 @@ credit: ours
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 
-**Q • Invented for practice.** A student sent a program form Monday. Add a dated test of progress.
+**Q • Invented for practice.** A student sent a program form Monday. The program posts class times on Friday. What dated check could test whether the choice still fits a school schedule?
 
 Name __________________________________________
 

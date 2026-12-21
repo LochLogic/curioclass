@@ -31,12 +31,12 @@ Fold here • Check only after trying.
 
 Fold here • Check only after trying.
 
-$14 hourly. The starting offer is unknown.
+$14 hourly. Order rates before taking the middle.
 
 <hr>
 
-**S • Invented for practice.** Of 30 tasks, 6 are finished. Find the share.
+**S • Invented for practice.** Of 30 tasks, 6 are finished. Which count represents the whole?
 
 Fold here • Check only after trying.
 
-6 ÷ 30 × 100 = 20%.
+All 30 tasks.

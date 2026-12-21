@@ -47,7 +47,7 @@ Use more paper as needed.
 
 <hr>
 
-**E • Invented for practice.** A planner wants jobs open without a college degree. Defend one sort over the other two.
+**E • Invented for practice.** A planner wants jobs open without a college degree. Which of the field, entry and setting sorts best serves that need and why?
 
 Name __________________________________________
 

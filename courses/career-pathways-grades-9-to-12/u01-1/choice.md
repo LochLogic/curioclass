@@ -11,7 +11,7 @@ credit: ours
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 
-Use your plan or an invented learner. No points for a preference. Keep the early draft. Update it after the vote.
+Use a school example or label a fictional choice “Invented for practice.” No points for a preference. Keep the early draft. Update it after the vote.
 
 ## Early choice
 
@@ -21,9 +21,9 @@ More influential value and what it changed _____________________________________
 
 Less influential value and its effect __________________________________________
 
-Keep or change that balance next time __________________________________________
 
-Evidence and reason __________________________________________
+
+
 
 ## Actual eligible choice
 

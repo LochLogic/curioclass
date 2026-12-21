@@ -11,7 +11,7 @@ credit: ours
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 
-**A • Invented for practice.** A county quotes $42,000 from a national table. What evidence is missing for a county claim?
+**A • Invented for practice.** A county quotes a 2025 national median of $42,000 per year for dock workers. What evidence is missing for a county claim?
 
 Name __________________________________________
 

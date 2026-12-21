@@ -11,13 +11,13 @@ credit: ours
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 
-Use one copy for a public case and one for a private choice. Keep the same pair. Attach two job lines. Use paper for more space.
+Use one copy for a public case and one for a private choice. Keep one pair across both methods within each copy. Attach one job line for the public case and two for the private choice. Use paper for more space.
 
 Question __________________________________________
 
 Eligible options __________________________________________
 
-Two dated facts with scope, units and sources __________________________________________
+Dated facts with scope, units and sources __________________________________________
 
 Comparison beyond pay __________________________________________
 

@@ -19,11 +19,11 @@ Check attendance next Friday.
 
 <hr>
 
-**V • Invented for practice.** After listing choices, what comes before weighing?
+**V • Invented for practice.** Which travel record is stronger evidence for a new route, a guess or the current timetable?
 
 Fold here • Check only after trying.
 
-Gather dated facts.
+Use the timetable and check when it applies.
 
 <hr>
 

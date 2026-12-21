@@ -47,7 +47,7 @@ Use more paper as needed.
 
 <hr>
 
-**R • Invented for practice.** Give a workable next step for a learner who quits a long review early.
+**R • Invented for practice.** Give a scheduled, specific next step for a learner who quits a long review early.
 
 Name __________________________________________
 

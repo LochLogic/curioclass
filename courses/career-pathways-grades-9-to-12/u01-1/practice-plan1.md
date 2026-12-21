@@ -35,8 +35,8 @@ Qualifying.
 
 <hr>
 
-**W • Invented for practice.** A singer switches to composing. Is the aim unchanged because both involve music?
+**W • Invented for practice.** A singer wants to compose. Which word describes the field, music or composing?
 
 Fold here • Check only after trying.
 
-The work sought changed.
+Music names the field.
