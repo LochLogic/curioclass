@@ -5,7 +5,7 @@ unit: 10.1
 stretch: 10
 version: draft 1
 credit: ours
-teacher_note: After collection only. Cut apart. Only the adult shows the pressure card. Substitute the office adult for the leader on a later try.
+teacher_note: After collection only. Cut apart. Only the adult shows the pressure card. For error D, show Listen, Help and Bag on symbols.md. After Sol's line ask “What could the leader do to help Sol?” Each child points. Listening or getting help offers support. A bag alone gives no reason. Give feedback and repeat the line and question with the office adult, including in private practice.
 ---
 
 # After school
