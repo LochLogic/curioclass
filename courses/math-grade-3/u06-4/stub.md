@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Keep only the copy during short marking.
 ---
-# Private Copy
+# Fraction Claims Slip
 
 Copy your short answers before turning in your pages.
 
