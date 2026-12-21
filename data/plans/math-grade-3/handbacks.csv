@@ -144,3 +144,28 @@ from_day,to_day,what,where,minutes,error,note
 36,38,Practice hearing roster,counts,0,,"Begin with two waiting learners here. Hear two more in each remaining rotation, 45 seconds each within practice."
 37,38,End-of-unit assessment feedback,Private,5,,"Include all component marks, revision and liner cue in one closed packet."
 38,39,Fresh transfer and hearing roster,Warm-up,5,,Return the dated work with a private written cue.
+39,40,s03-X39,own,5,G,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+40,41,s03-X40,own,5,A,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+41,42,s03-X41,own,5,A,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+42,43,s03-X42,own,5,A,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+43,44,s03-X43,own,5,A,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+44,45,s03-X44,own,5,A,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+45,46,s03-X45,own,5,B,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+46,47,s03-X46,own,5,C,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+47,48,s03-X47,own,5,C,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+48,49,s03-X48,own,5,C,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+49,50,s03-X49,own,5,B,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+49,50,s03-X49,own,5,C,Retry after the contrast. Work together for 11 or more.
+50,51,s03-X50,own,5,E,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+51,52,s03-X51,own,5,D,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+51,52,s03-X51,own,5,E,Retry after the contrast. Work together for 11 or more.
+52,53,s03-X52,own,5,D,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+52,53,s03-X52,own,5,E,Retry after the contrast. Work together for 11 or more.
+53,54,s03-X53,own,5,E,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+53,54,s03-X53,own,5,F,Retry after the contrast. Work together for 11 or more.
+54,55,s03-X54,own,5,H,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+55,56,s03-X55,own,5,H,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+56,57,s03-X56,own,5,H,Return all privately with cues. Retry after the contrast. Work together for 11 or more.
+57,59,s03-X57,compose,5,H,"Return in the day 58 packet. Trace both actions during compose, or during subtract for the first group."
+58,59,End-of-unit assessment feedback,Groups,5,,Include day 57 cues in closed packets. Read and mark a route before groups.
+59,60,Selected transfer and open cues,Opening,5,,Return privately during opening transitions. Carry computation unchanged.

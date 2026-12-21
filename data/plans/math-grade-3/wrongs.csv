@@ -417,3 +417,42 @@ s02-P38-5,14 squares of area.,13+1,14,C,Counts one patch twice.
 s02-P38-6,14 square units.,3+11,14,E,Adds adjacent lengths.
 s02-P38-7,17 units.,11+6,17,x,Adds the part to the whole.
 s02-P38-8,33 square units.,3*11,33,F,Keeps only the larger piece.
+s03-X39,178,100+70+8,178,G,Switches hundreds and tens.
+s03-X40,422,158+274-10,422,A,Drops the new ten.
+s03-X41,"15 tens give only 50, so 554.",398+256-100,554,A,Loses the hundred.
+s03-X42,414,185+239-10,414,A,Omits the new ten.
+s03-X43,Keep only two ones from 12 to get 512.,347+175-10,512,A,Omits the new ten.
+s03-X44,771,597+184-10,771,A,Drops a ten.
+s03-X45,Take smaller from larger in each place for 184.,100+80+4,184,B,Reverses two places.
+s03-X46,Six strips and 325.,500+60+13-248,325,C,Keeps the opened ten.
+s03-X47,14 tens,4+10,14,C,Keeps the opened ten.
+s03-X48,All ten tens remain.,,,C,Ignores the donation to ones.
+s03-X49,593,500+90+3,593,B,Reverses tens and ones.
+s03-X49,417,801+10-394,417,C,Keeps the opened ten.
+s03-X50,800,,,E,Always takes the lower hundred.
+s03-X51,800,,,D,Uses hundreds.
+s03-X51,760,,,E,Always takes the lower ten.
+s03-X52,900,,,D,Rounds hundreds.
+s03-X52,920,,,E,Always selects the lower ten.
+s03-X53,Start at 620 because only lower tens win.,,,E,Excludes valid inputs.
+s03-X53,615 is closer to 620.,,,F,Calls an equal distance shorter.
+s03-X54,271,613-342,271,H,Omits the second class.
+s03-X55,Only the two colors joined.,,,H,Omits removal.
+s03-X56,b = 279,447-168,279,H,Stops after giving bookmarks away.
+s03-X57,215,368-153,215,H,Reports the second display alone.
+s03-E1a,315,268+157-110,315,A,Drops both new units.
+s03-E1b,603,497+206-100,603,A,Loses the new hundred.
+s03-E1c,444,400+40+4,444,B,Reverses smaller places.
+s03-E1d,335,603+10-278,335,C,Keeps an opened ten.
+s03-E2b,280,,,E,Always takes the lower ten.
+s03-E2e,500,,,D,Changes to hundreds.
+s03-E2j,740 is closer.,,,F,Calls the upper ten closer at a tie.
+s03-E2k,700 is closer.,,,F,Calls the upper hundred closer at a tie.
+s03-P59-a,613,389+234-10,613,A,Drops a ten.
+s03-P59-b,456,400+50+6,456,B,Reverses two places.
+s03-P59-b,354,702+10-358,354,C,Retains a ten.
+s03-P59-bs,638,864+10-236,638,C,Keeps a ten.
+s03-P59-c2,700,,,D,Changes place.
+s03-P59-c4,800,,,E,Always goes down.
+s03-P59-c7,900 is closer.,,,F,Denies the tie.
+s03-P59-h,499,317+182,499,H,Stops after the gain.
