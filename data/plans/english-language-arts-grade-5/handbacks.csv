@@ -1044,3 +1044,15 @@ from_day,to_day,what,where,minutes,error,note
 142,143,s04-X142b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
 143,144,s04-X143a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
 143,144,s04-X143b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+145,146,s04-X145a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
+145,146,s04-X145b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
+147,148,s04-X147a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
+147,148,s04-X147b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
+148,149,s04-X148a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
+148,149,s04-X148b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
+149,150,s04-X149a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
+149,150,s04-X149b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
+154,155,s04-X154a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
+154,155,s04-X154b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
+155,156,s04-X155a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
+155,156,s04-X155b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
