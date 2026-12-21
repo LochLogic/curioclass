@@ -7,7 +7,7 @@ credit: ours
 ---
 # Second try 67
 
-Made up. One drawing of a royal feast survives twice as copies. A house dated centuries later contains a hearth.
+Made up. Two copies of a royal feast scene match in every detail. Both copyists say they copied the same lost drawing. A house dated centuries later contains a hearth.
 
 R · How many underlying drawings?
 
