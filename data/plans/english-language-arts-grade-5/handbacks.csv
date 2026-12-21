@@ -606,7 +606,7 @@ from_day,to_day,what,where,minutes,error,note
 131,132,s04-X131,Return,5,AI,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
 132,133,s04-X132,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
 133,134,s04-X133,Return,5,E,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-134,135,s04-X134,Return,5,AF,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
+134,135,s04-X134,Return,5,AF,Give only a meaning cue here. Hold all punctuation feedback until after 135d.
 136,137,s04-X136,Return,5,M,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
 137,138,s04-X137,Return,5,I,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
 138,139,s04-X138,Return,5,M,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
@@ -667,7 +667,7 @@ from_day,to_day,what,where,minutes,error,note
 133,134,script feedback and revision,Revision,20,,Use ten minutes for written cues and ten for revision. Keep both copies.
 134,152,corrected informative script for A152A–E,Leaflet,0,,Verify the five components from the corrected script. Verify formatting on 153.
 135,136,full announcement retakes,completion,10,,Use six parallel stations with five turns of up to 90 seconds including changeover.
-135,136,cumulative word check absentee form,Words,5,,Use a distinct sealed form in the existing skills block.
+135,136,cumulative word check absentee form,Words,10,,Use a distinct sealed form in the existing skills block.
 137,152,sealed illustrated companion,Visual,0,,"Withhold The long table, its art and description until A152H."
 141,142,full corrected oral retakes,rereading,15,,Use six parallel stations. Five two-minute slots leave time for setup and saving.
 149,150,earlier saved essay for A150F,Essay,0,,Check the digital record with source list; cite unit 2 typing once.
@@ -1011,3 +1011,36 @@ from_day,to_day,what,where,minutes,error,note
 119,120,successive reading evidence,Listener,1,,Give reading cues with the other private notes. Keep missed observations pending for Choice reading on 121.
 120,121,discussion observations and pending private turns,Live,5,,Return written cues. During the first transition hear up to six 45-second private responses. Use subsequent transitions for outstanding word turns and questions.
 86,87,s03-P86V,Return,0,F,Return the recognition cue with the travel edit in the same ten minutes.
+134,135,X134 editing cues and marked message,Response,2,F,Return after 135d. Correct one boundary or spelling privately.
+124,125,s04-X124a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+124,125,s04-X124b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+125,126,s04-X125a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+125,126,s04-X125b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+126,127,s04-X126a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+126,127,s04-X126b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+127,128,s04-X127a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+127,128,s04-X127b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+128,129,s04-X128a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+128,129,s04-X128b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+130,131,s04-X130a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+130,131,s04-X130b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+131,132,s04-X131a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+131,132,s04-X131b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+132,133,s04-X132a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+132,133,s04-X132b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+133,134,s04-X133a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+133,134,s04-X133b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+134,135,s04-X134a,Choice,1,AH,"Give the spelling cue privately in Choice reading, away from the cumulative cards."
+134,135,s04-X134b,Choice,0,AL,"Give the spelling cue privately in Choice reading, away from the cumulative cards."
+136,137,s04-X136a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+136,137,s04-X136b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
+137,138,s04-X137a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+137,138,s04-X137b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
+138,139,s04-X138a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+138,139,s04-X138b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
+139,140,s04-X139a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+139,140,s04-X139b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
+142,143,s04-X142a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+142,143,s04-X142b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
+143,144,s04-X143a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
+143,144,s04-X143b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.

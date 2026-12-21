@@ -11,6 +11,29 @@ Student __________________________
 
 Use one scale. **2 (met)** means accurate, supported and complete. **1 (partly)** means partial. **0 (not yet)** means absent or contradicted in work received. Leave unchecked or missing evidence blank. Keep first attempts and corrections dated. Record access support separately. Give one mark per check component after the planned correction. Use the first-response categories privately for teaching exits. File diagnostic word work and live transfer without a check mark.
 
+## Skills cues
+
+Keep each numbered spelling pair and word division together. File the written cue with the next word review. Leave these practice tasks outside the component score.
+
+| Date | Word part or spelling to revisit | Cue | Follow-up date |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
 ## Teaching exits
 
 | Days | Evidence and mark | Date, cue or support |

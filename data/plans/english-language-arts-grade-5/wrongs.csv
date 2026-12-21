@@ -792,7 +792,7 @@ s04-A140C,Leena solved the problem in the best story ever.,,,L,Use the matching 
 s04-A140D,The empty tube proves it never rained.,,,AQ,Use the matching unit repair on a fresh example.
 s04-A141A,There are marks and a sky.,,,I,Use the matching unit repair on a fresh example.
 s04-A141B,The culvert is drinking.,,,M,Use the matching unit repair on a fresh example.
-s04-A141C,The leaves are being shredded.,,,N,Use the matching unit repair on a fresh example.
+s04-A141C,The speaker makes a deposit.,,,N,Use the matching unit repair on a fresh example.
 s04-A141D,I read every word but cannot explain it.,,,O,Use the matching unit repair on a fresh example.
 s04-A141E,Keeps substituting a different word.,,,P,Use the matching unit repair on a fresh example.
 s04-A141E,Reads straight through every meaningful pause.,,,Q,Use the matching unit repair on a fresh example.
@@ -1293,3 +1293,35 @@ s03-P114-4,Two batters.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P114-5,Rudolph ran all four parts of the relay.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P115-4,First base.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P115-5,Marks the i in multi.,,,x,Unscored rehearsal. Give immediate feedback.
+s04-X124a,geoligist and instruction,,,AH,Return one cue on a different word.
+s04-X124b,a building plan,,,AL,Return one cue on a different word.
+s04-X125a,structur and geology,,,AH,Return one cue on a different word.
+s04-X125b,tearing something down,,,AL,Return one cue on a different word.
+s04-X126a,hidration and hydraulic,,,AH,Return one cue on a different word.
+s04-X126b,add water,,,AL,Return one cue on a different word.
+s04-X127a,aquedukt and hydropower,,,AH,Return one cue on a different word.
+s04-X127b,remove water,,,AL,Return one cue on a different word.
+s04-X128a,hidrant and aquatics,,,AH,Return one cue on a different word.
+s04-X128b,a dock for boats,,,AL,Return one cue on a different word.
+s04-X130a,hydraton and hydropower,,,AH,Return one cue on a different word.
+s04-X130b,a trip under water,,,AL,Return one cue on a different word.
+s04-X131a,divishun and action,,,AH,Return one cue on a different word.
+s04-X131b,letting crops dry out,,,AL,Return one cue on a different word.
+s04-X132a,qualaty and official,,,AH,Return one cue on a different word.
+s04-X132b,a threat,,,AL,Return one cue on a different word.
+s04-X133a,desision and material,,,AH,Return one cue on a different word.
+s04-X133b,clean air,,,AL,Return one cue on a different word.
+s04-X134a,condishun and essential,,,AH,Return one cue on a different word.
+s04-X134b,taking away every share,,,AL,Return one cue on a different word.
+s04-X136a,produse and contest,,,AH,Return one cue on a different word.
+s04-X136b,behavior in class,,,N,Return one cue on a different word.
+s04-X137a,rekord and present,,,AH,Return one cue on a different word.
+s04-X137b,bring goods into a country,,,N,Return one cue on a different word.
+s04-X138a,permitt and progress,,,AH,Return one cue on a different word.
+s04-X138b,show only similarities,,,N,Return one cue on a different word.
+s04-X139a,projeckt and produce,,,AH,Return one cue on a different word.
+s04-X139b,goods sent abroad,,,N,Return one cue on a different word.
+s04-X142a,inspektion and formation,,,AH,Return one cue on a different word.
+s04-X142b,the whole show,,,AL,Return one cue on a different word.
+s04-X143a,biografy and instruction,,,AH,Return one cue on a different word.
+s04-X143b,easy to see,,,AL,Return one cue on a different word.
