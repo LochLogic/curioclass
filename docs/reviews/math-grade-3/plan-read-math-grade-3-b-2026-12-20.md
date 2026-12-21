@@ -93,3 +93,37 @@ The sequence is teachable with the prepared paper sets, checked rulers, station 
 Filtered math ledger checks supported the named earlier routines and cases. Examples include kindergarten 3.3 day 55 for the tray transfer, grade 1 section 7.2 day 134 for square inclusion, and grade 2 section 6.2 days 97 to 99 for overlay and rearrangement. The earlier grade 3 section entries are planned only. The grade 2 entry supports the oblong example only. It does not establish the triangle cut in finding 1.
 
 The unit source lists cover the mathematical models, with invented contexts and explicit equipment, water and string precautions. No additional real-world fact needed a browser check. This read covers the plans and filtered ledger. Physical calibration, actual classroom pace, finished diagrams, final printed word counts and delivery of the course-level days 115 and 116 remain unverified. No day files were read.
+
+
+## Fixes applied (2026-12-20)
+
+1. Applied. Replaced the impossible two-triangle fit with a midpoint cut yielding one square and two triangles that make its twin.
+2. Applied. On 87 circled a share of 27 or a pair. Triples begin with the 66 cards.
+3. Applied. Assigned talk to a desk round per group, allowed 135 seconds for trios and distributed written retries across rounds.
+4. Applied. In s05 and section 5.3 reserved 88 ÷ 22 = 4 and 76 ÷ 4 = 19. Also changed the missing dividend to 90 ÷ 3 = 30 because the clay story already uses 72 ÷ 3 = 24. Updated substitutions and ledger.
+5. Applied. In s06 reserved complete assessment cases and allowed basic fraction names in different constructions.
+6. Applied. Used seven halves and fourteen fourths on 119 and excluded all three assessed lengths from practice.
+7. Applied. Required a labeled sketch of nine remaining objects in three groups after 90.
+8. Applied. Separated the Story Grid and Two-Step Record prompts by response type. Used one tens argument and one verified equality per position.
+9. Applied. Split the fraction constructions, reasons, comparisons, tool choices and unequal-whole claim with individual Shape notes. Kept all ten records.
+10. Applied. Added the red cart’s load limit and required the two selected readings linked to 84 − 37 = 47 kg.
+11. Applied. Used one staged record each for X122 and X124 and distinct item 2 prompts for unit, estimate and observed measurement.
+12. Applied. Removed the midpoint tick. Children locate one five-cell share on the blank span.
+13. Applied. Used one least-amount diagram with both signs and shaded wedge evidence.
+14. Applied. Specified two-scale and timed dual-unit routes, advance estimates, separate wet turns and pending kilogram technique with gram-only equipment.
+15. Applied. Left ruler assignment to children, with exact readings, precision evidence and a separate plot.
+16. Applied. Gave X92, X97, X98, X102 and X103 one labeled product each.
+17. Applied. Combined each time or operation ticket into one reasoned response. Split item 3, separated MP2 and clarified time evidence.
+18. Applied. Hid 14 g until a partner requests the measured part, then checked five parts against 70 g.
+19. Applied. Scheduled five-minute L returns on 118 to 122 with unit checks, including the opening stack on 121.
+20. Applied. Made X83 a reversed equality correction. Replace 14 (F) with 56.
+21. Applied. Removed the square’s supplied test results and required both links using loose tools.
+22. Applied. Required the inequality and the larger-thirds reason together on X109.
+23. Applied. Separated the category evidence, unified each labeled rectangle comparison and required one nonoverlapping strip design.
+24. Applied. Shortened the two setup lines and named the new rectangle. The walk falls from 36 to 28 units.
+25. Applied. Specified two patches at least 21 by 11 intervals, unit spacing, labeled continuations and the turn rule.
+26. Applied. Embedded the equal-row retry in the fitted strips and carried the bags through both passes before independent work.
+27. Applied. Attached caption and patch cues to the first 136 description and 144 loop sheet, with checks before retained work.
+28. Applied. Required equal half jumps to 4 and 1 on a separate line from the 5/1 encoding.
+29. Applied. Budgeted ten minutes for first-panel checks and two for collection and flagged returns. Aligned s05 feedback timing with the section.
+30. Applied. Changed s06, s07 and s08 to one fresh exit response with separate evidence for any additional goal demands.

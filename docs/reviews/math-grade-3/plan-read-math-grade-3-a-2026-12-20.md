@@ -98,3 +98,41 @@ I treated a labeled drawing or a calculation showing one result as one response.
 ## For the lower layers
 
 No day files or rendered materials were inspected. Actual page word counts, physical scale, printed hints, day 60 and 61 handoffs outside these units, and classroom timing remain unverified. No day-level fault is asserted.
+
+
+## Fixes applied (2026-12-20)
+
+1. Applied. Restored the 34-square-foot mat and dated revision, the 63-square-foot mat and the 40-square-unit drawing in the plan and ledger.
+2. Applied. Restored the reserved graph by twos and keyed the four stubs to 6, 18, 12 and 12. Updated both ledger entries.
+3. Applied. Restored the five unit readings and the 8-by-6 tiling proof. Updated the ledger and error examples.
+4. Applied. Restored three 3-by-3 covers and the side view. The grade 2 task extends one starting square.
+5. Applied. Assigned C and E to the first free round on 75 and moved retry checks after class.
+6. Applied. Made each repair part of the required strip, surface or patch record on 27, 28 and 31.
+7. Applied. Rejoined two 4-by-3 pieces side by side without naming the inventory fact.
+8. Applied. Changed the unequal heaps to three sevens, two sixes and a nine. Both sets total 42.
+9. Applied. Modeled both bounds for 340 and 300 on 52 before the fluency work on 53.
+10. Applied. Introduced the product triangle, covered corner and private sort on 68.
+11. Applied. Gave A, B and F five minutes each on 67 and kept five minutes for the shared record.
+12. Applied. Marked the section 3.4 exchange planned only and modeled the request before trading.
+13. Applied. In s04 and section 4.3, delayed the quotient prompt and required the split and tiling evidence despite shared totals.
+14. Partly. Clarified s01 field 5 and section 1.5. The day 21 goal in days.csv still directs comparisons on saved graphs. The lead must resolve that wording and regenerate the day list. Scope reserves saved work for construction evidence and allows short comparisons.
+15. Applied. Changed s02, s03 and s04 to one response per exit with separate independent evidence when needed.
+16. Applied. Matched both day 1 displays, retrieval, contrast and ledger to the unit’s classroom choices.
+17. Applied. Named and modeled the written day 7 audit and day 10 trace. Kept the two older titles planned only.
+18. Applied. Cited the written grade 2 day 11 question sort and demonstrated the planned-only matching model.
+19. Applied. Replaced aligned rows with loose seals or scattered dots. Kept both limits and both packings.
+20. Applied. Combined both cart products in one change table with group labels.
+21. Applied. Left the expression line blank and required the row-size label under 11.
+22. Applied. Split items 1 to 4 into individual prompts and Shape notes within 4, 6, 12 and 10 minutes.
+23. Applied. Added a 13 cm strip restart after the 6 cm reading. Reserved the short-ruler rectangle.
+24. Applied. Separated the saved mat prompts, combined each ticket into one drawing and targeted only the missing retry component.
+25. Applied. Linked Jo’s total to the mirror cells. Saved the column argument separately from the two small ones.
+26. Applied. Rewrote X41 and X44 to X46 as single justified choices or labeled records.
+27. Applied. Gave X50, X51, X53 and X54 one response each with position, bounds or estimate evidence.
+28. Applied. Requested one solved letter equation on 56 and one estimated defense of the total on 57.
+29. Applied. Gave all 19 day 58 marks individual prompts and Shape notes, retaining 24 and 20 minutes.
+30. Applied. Kept one grouping task on each ticket and retained individual sharing evidence and both retellings.
+31. Applied. Saved the independent row comparison on 70. The ticket asks only for the vertical product argument.
+32. Applied. Revised X74 and separated the day 76 components and Shape notes. Kept all twelve private fact entries.
+33. Applied. Gave late attempts dated first marks, folded written cues and separate revision space. Incomplete sequences stay pending.
+34. Applied. Preset closed packets on 22, 38 and 59. Split five minutes equally between route selection and teacher scanning.
