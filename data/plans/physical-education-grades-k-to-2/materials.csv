@@ -1,6 +1,6 @@
 material,made_day,used_days,kept_in,per,note,scored
 private record,1,1 2 3 4 5 6 7 8 9 10 11 12 13,closed folder,room,"record.md, keep observations private.",no
-flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13 113 114 115 116 117 118 119 120 121 122,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
+flat marks,1,1 2 3 4 5 6 7 8 9 10 11 12 13 113 114 115 116 117 118 119 120 121 122 123 124 125,floor kit,room,Use existing lines or flush tape. Reserve visible lines for crossings.,no
 bubble picture,1,1 2 3,picture folder,room,"bubble.md, cover before each exit.",no
 jump card,2,2 3 7 8,picture folder,room,"jump.md, one cue at a time.",no
 station pictures,3,3,picture folder,room,"stations.md, cut apart.",no
@@ -42,7 +42,7 @@ tap card,37,37 38 39 42,practice sleeve,room,tap.md. Show the inside edge.,no
 cone symbols,39,39,marker box,group,cones.md. One set per lane on fixed cones or taped paper.,no
 foot slips,39,39 42,private folder,student,slips.md. Cut three sheets per round. Collect after reading.,no
 arrow picture,41,41,closed folder,room,arrow.md. Show privately after kicks. Raise the outlines for touch if needed.,no
-midyear roster,43,43 44 45,teacher folder,group,"Private teacher grid on scrap. One row per child, nine cue columns, date, access and feedback.",no
+midyear roster,43,43 44 45 123 124 125,teacher folder,group,"Private grid of five names with date, access and feedback. Use nine cue columns in kindergarten. Start a fresh grid with six columns for grade 1.",no
 station shapes,43,43 44,teacher folder,room,"Five sets of flush moon, star and two roof outlines. Keep covered until use.",no
 reminder slips,45,45,teacher folder,student,Fold a scrap with a single drawn cue. Read privately during movement.,no
 paddle record,46,46 47 48 49 50 51 52 53 54 55 56 57 58 59 68 69 70,private folder,room,Six copies for five names each. Record observations directly.,no
@@ -86,9 +86,9 @@ den scene,75,75,closed envelope,room,fox.md only at exit.,no
 active break note,75,75,take-home folder,student,family.md in both languages.,no
 choice prompt,76,76,practice folder,room,Read only the first rung of courses/physical-education-grades-k-to-2/u05-1/goal.md. Move to 77 on the short path.,no
 wall slip,77,77 78 79,covered wall,student,wall.md or scrap and crayon. Mix unsigned work. Keep private choices apart. Cover before day 78.,no
-travel record,81,81 82 83 84 85 86 87 88 89 90,private folder,room,record.md. Six copies per grid. Keep baseline and individual adjustments.,no
+travel record,81,81 82 83 84 85 86 87 88 89 90 123 124,private folder,room,record.md. Six copies per grid. Keep baseline and individual adjustments.,no
 route markers,81,81 82 83 84 85 86 87 88 89 90,equipment bin,room,"Cones and flat tape. New dots on 81, flags on 82, offset boundaries on 83, separate branches on 86, offset gates on 88 and fresh loops on 89.",no
-travel card,81,81 82 83 86,practice envelope,pair,travel.md. Hide before exits.,no
+travel card,81,81 82 83 86 125,practice envelope,pair,travel.md. Hide before exits.,no
 lane sketch,82,82,practice envelope,room,lane.md. Read tip aloud.,no
 travel scarf,85,85 88 89 90,cloth bag,student,Share one per pair on 85 and 88. Teacher uses one on 89. Give each child one on 90.,no
 class map,87,87,practice envelope,room,map.md and marker. Remove before the exit.,no
@@ -96,19 +96,19 @@ turn sheet,87,87 88,private folder,student,turn.md. Cut off arrow before distrib
 privacy screens,85,85 86 87 88 89 90,side table,group,Five screened reply places facing teacher outside traffic. Use staggered sightlines if needed.,no
 soft lane ball,85,85,bin,pair,Use a rolled sock if needed.,no
 movement-word pictures,84,84 85 86,practice envelope,room,words.md. Read one panel at a time. Withdraw both cards after 86.,no
-shift record,91,91 92 93 94 95 96 97 98 99 100 101,private file,group,record.md per five. Keep dated evidence and baseline private.,no
+shift record,91,91 92 93 94 95 96 97 98 99 100 101 123 124,private file,group,record.md per five. Keep dated evidence and baseline private.,no
 floor spaces,91,91 92 93 94 95 96 97 98 99 100 101,equipment area,room,Secure nonslip mats or permitted soft ground. One manageable mat for paired deliveries.,no
-shift card,91,91 92 93 97,picture folder,pair,shift.md. Read one cue aloud.,no
+shift card,91,91 92 93 97 125,picture folder,pair,shift.md. Read one cue aloud.,no
 station pictures,93,93 95,picture folder,room,stations.md. Show only the current symbol.,no
 flat boundaries,94,94 95 96 98 99 100 101,floor kit,room,Still ropes or flat string and existing stripes. Five separate lanes in practice.,no
 landing card,94,94 95 97,picture folder,pair,landing.md. Model on a spot.,no
 turn ropes,96,96 97 98,rope rack,room,Five fitted skipping ropes only with clearance and permission.,no
 turn pictures,96,96,picture folder,room,turn.md. Discuss the two mistakes separately.,no
 support trace,97,97,drawing tray,student,trace.md or scrap paper and pencil. Give feedback on the next link.,no
-send record,102,102 103 104 105 106 107 108 109 110 111 112,private folder,group,record.md per five. Carry day 109 ratings once. Include scrap for private feedback.,no
+send record,102,102 103 104 105 106 107 108 109 110 111 112 123 124,private folder,group,record.md per five. Carry day 109 ratings once. Include scrap for private feedback.,no
 lane kit,102,102 103 104 105 106 107 108 109 110 111 112,equipment bin,pair,"Soft ball, flat tape and optional hoop. Reserve spare balls for watched sends. See lanes.md.",no
-movement cards,102,102 103 104 105 106 107 108 112,practice folder,pair,movement.md cut apart. Hide before exits and before 109.,no
-practice faces,103,103 104 108 109 112,practice folder,room,faces.md cut apart. Hold the last row for 112. On 109 use familiar faces only during the shorter opening.,no
+movement cards,102,102 103 104 105 106 107 108 112 125,practice folder,pair,movement.md cut apart. Hide before exits and before 109.,no
+practice faces,103,103 104 108 109 112 125,practice folder,room,faces.md cut apart. Hold the last row for 112. On 109 use familiar faces only during the shorter opening.,no
 waiting portrait,103,103,separate envelope,room,waiting.md for E103a only.,no
 landing slip,105,105 106,private folder,student,landing.md and pencil. Return for adjustment.,no
 return portrait,108,108,separate envelope,room,return.md for E108d only.,no
@@ -120,3 +120,4 @@ tap card,116,116 117 118 119 120 122,practice folder,room,tap.md,no
 effort pictures,115,115,practice folder,room,effort.md,no
 calm card,115,115 116 117 118 119 120 122,sheet pocket,student,calm.md,no
 cue pocket,115,115 116 117 118 119 120 122,private folder,student,pocket.md and pencil. Fold bottom up and secure sides. Return sketch on 116. Add practice cue on 119.,no
+mat portrait,123,123 124,teacher folder,room,One unlabeled face drawn as directed. Use only at the partner spot in both sittings.,no
