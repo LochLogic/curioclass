@@ -460,7 +460,7 @@ s02-A80Y,Things in places.,,,O,Error O in the L.5.6 component. Apply only when t
 s02-A80Y,Uses moreover to signal contrast.,,,AH,Error AH in the L.5.6 component. Apply only when the response shows this error.
 s02-A80L1,Reads statistics for statistician.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-A80L2,Reads original for originality.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-A80L3,Writes regional without the ending.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
+s02-A80L3,Writes original without the ending.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-A80L4,Guesses without checking the full word.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-A80T1,Never uses the prepared source.,,,AJ,Error AJ in the SL.5.1a component. Apply only when the response shows this error.
 s02-A80T2,Has a role card but does not act on it.,,,AA,Error AA in the SL.5.1b component. Apply only when the response shows this error.
@@ -502,7 +502,7 @@ s02-X74b,Through expresses surprise.,,,U,Use error U when this response shows th
 s02-X75,The arrows show where the birds flew behind the crown.,,,AE,Use error AE when this response shows the stated gap. Check support separately.
 s02-X75b,The arrows prove where birds went behind the leaves.,,,AE,Use error AE when this response shows the stated gap. Check support separately.
 s02-P75E,A handwritten reply is offered as proof of an online save.,,,X,Use error X when this response shows the stated gap. Check support separately.
-s02-P75WS,statistishun; regional,,,AD,Use error AD when this response shows the stated gap. Check support separately.
+s02-P75WS,statistishun; original,,,AD,Use error AD when this response shows the stated gap. Check support separately.
 s02-P75WI,Reads original for originality.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
 s02-P75WC,Reads original for originality in the second sentence.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
 s02-P75WM,I looked at the first part and guessed the rest.,,,AD,Use error AD when this response shows the stated gap. Check support separately.
