@@ -1056,3 +1056,40 @@ from_day,to_day,what,where,minutes,error,note
 154,155,s04-X154b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
 155,156,s04-X155a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
 155,156,s04-X155b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
+157,159,sC-A157P,Return,4,C,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,159,sC-A157R,Return,0,B,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,159,sC-A157V,Return,0,B,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,159,sC-A157U,Return,0,C,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,159,sC-A157C,Return,0,C,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,159,sC-A157I,Return,0,A,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,159,sC-A157S,Return,0,A,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,159,sC-A157M,Return,0,A,Shared packet from day 157. Mark one priority and keep the original with the retry.
+158,159,sC-A158P,Return,4,C,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,159,sC-A158R,Return,0,B,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,159,sC-A158V,Return,0,B,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,159,sC-A158U,Return,0,C,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,159,sC-A158C,Return,0,C,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,159,sC-A158I,Return,0,A,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,159,sC-A158S,Return,0,A,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,159,sC-A158M,Return,0,A,Shared packet from day 158. Mark one priority and keep the original with the retry.
+157,160,sC-A157J,Return,4,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157L,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157O,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157D,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157T,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157H,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157Y,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157A,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157B,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157F,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157Q,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157Z,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157X,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157W,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+157,160,sC-A157N,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
+158,160,sC-A158WA,Return,4,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,160,sC-A158WB,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,160,sC-A158WC,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,160,sC-A158WD,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
+158,160,sC-A158WE,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
+159,160,sC-X159,Return,3,H,Shared packet from day 159. Mark one priority and keep the original with the retry.
