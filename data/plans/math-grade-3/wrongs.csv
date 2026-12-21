@@ -1357,3 +1357,51 @@ s06-P114-1,21 for the product,,,M,Uses one fewer group of 3.
 s06-P114-1,72 for the quotient,24*3,72,N,Multiplies instead of finding the unknown factor.
 s06-P114-2,57 for the sum,,,O,Drops the new ten.
 s06-P114-2,73 for the difference,70+5-2,73,P,Reverses the ones.
+sC-E115a,13 bags with 3 pins each,,,I,Counts bags instead of the share.
+sC-E115b,11 tabs per box in 6 boxes,,,I,Gives the size instead of the group count.
+sC-E115c,80,82-2,80,J,Subtracts once.
+sC-E115d,15 + 3 = 18,15+3,18,K,Adds the dimensions.
+sC-E115e,(4 × 2) + 6 = 14,4*2+6,14,L,Adds the last factor.
+sC-E115f,66 + 5 = 71,6*11+5,71,M,Multiplies only eleven.
+sC-E115g,40 + 12 = 52,80/2+12,52,O,Leaves the second area undivided.
+sC-E115h,18,(3-1)*9,18,N,One fewer group. Restore one row.
+sC-E115i,54,(7-1)*9,54,N,One fewer group. Restore one row.
+sC-E115j,24,(3+1)*6,24,N,Uses one extra group. Remove one row.
+sC-E115k,14,(1+1)*7,14,N,Uses one extra group. Remove one row.
+sC-E115l,252,42*6,252,V,Multiplies given numbers. Find the missing factor.
+sC-E115m,729,81*9,729,V,Multiplies given numbers. Find the missing factor.
+sC-E115n,392,56*7,392,V,Multiplies given numbers. Find the missing factor.
+sC-E115o,216,36*6,216,V,Multiplies given numbers. Find the missing factor.
+sC-E115p,Brackets 0 to 2,,,W,Counts the entire track as one edge.
+sC-E115q,"6 ticks including both ends, making 5 spaces",6-1,5,P,Counts marks.
+sC-E115r,1/6 at zero,,,Q,Starts the count at zero.
+sC-E115s,Five smaller jumps after 1,,,R,Changes scale after one.
+sC-E115t,1/8 > 6/8 with the first run shorter,,,U,Sign contradicts correct line.
+sC-E115u,4/6 < 4/8 because 8 is greater,,,S,Assumes the finer parts are larger.
+sC-E115v,"Only the fractions matter, even on different tracks.",,,T,Ignores the changed whole.
+sC-P116-4,8 teams,,,I,Gives a group count.
+sC-P116-5,8 flags per bundle,,,I,Labels a share.
+sC-P116-6,28 bundles after taking away 4,32-4,28,J,Subtracts once.
+sC-P116-7,6 + 5,6+5,11,K,Adds the dimensions.
+sC-P116-8,(5 × 3) + 2,5*3+2,17,L,Uses addition outside.
+sC-P116-9,20 and 2,5*4|6-4,20|2,M,Leaves the last width unscaled.
+sC-P116-10,"Divide 20 by 5, then use 10 as a width.",,,O,Keeps the second area.
+sC-P116-11,Shorter steps beyond 1,,,R,Changes step length.
+sC-P116-12,1/4 > 3/4 despite a shorter first run,,,U,Reverses sign.
+sC-P116-13,1/2 < 1/8 because 8 is larger,,,S,Treats eighths as larger.
+sC-P116-14,32 × 2 = □,32*2,64,V,Makes the total a factor.
+sC-P116-15,Adds just one dot,5*6+1,31,M,Skips the common height.
+sC-P116-16,Labels zero as the first landing.,,,Q,Mistakes the starting mark for the endpoint.
+sC-X116,Jump 4 ends at 1 but later steps get shorter.,,,R,Changes scale past one.
+sC-P116-X1,19 bags,,,I,Reports a group count.
+sC-P116-X2,13 loops per hook,,,I,Reports group size.
+sC-P116-X3,8 × 88 = 96,96-8,88,J,Subtracts once.
+sC-P116-X4,5 + 14,5+14,19,K,Adds the edges.
+sC-P116-X5,(6 × 2) + 5,6*2+5,17,L,Adds the last factor.
+sC-P116-X6,14 alone,21-7,14,M,Gives only width.
+sC-P116-X7,10 + 24 = 34,30/3+24,34,O,Leaves one area undivided.
+sC-P116-X8,45,5*9,45,N,Drops one nine.
+sC-P116-X9,245,35*7,245,V,Multiplies.
+sC-P116-X10,7/8 < 3/8 despite seven steps reaching farther,,,U,Reverses sign.
+sC-P116-X11,5/8 > 5/6 because 8 is larger,,,S,Treats finer parts as larger.
+sC-P116-X12,All halves have the same length.,,,T,Assumes equal wholes.

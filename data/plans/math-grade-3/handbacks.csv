@@ -291,3 +291,5 @@ from_day,to_day,what,where,minutes,error,note
 113,114,s06-E2a s06-E2b s06-E3a s06-E3b s06-E4 s06-E5a s06-E5b s06-E6 s06-E7a s06-E7b s06-E8a s06-E8b s06-E8c s06-E8d s06-E8e s06-E1 s06-E9a s06-E9b s06-E10a s06-E10b,Groups,4,,Review all returned component cues and verify one priority after the joint distribution.
 114,116,s06-T114-A s06-T114-B s06-T114-C s06-T114-D s06-T114-E s06-T114-F s06-T114-G s06-T114-H s06-T114-I s06-T114-J s06-T114-K s06-T114-L s06-T114-M s06-T114-N s06-T114-O s06-T114-P s06-T114-Tool s06-T114-Design,Groups,2,,Return a private transfer cue with course response papers. Keep unit scoring unchanged.
 112,114,s06-X112,Groups,1,A,Distribute this exit privately in the same folder as day 113 feedback. Use the following four minutes to set priorities.
+115,116,Check 2 work and selected repair cue,Groups,3,,"After the two-minute return from day 114, use three minutes to match each check to one repair."
+116,117,One assigned Check 2 transfer and cue,On your own,2,,Return slips privately after the two extra fact minutes on day 117. Include the return in the five-minute fraction group when needed.
