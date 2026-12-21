@@ -9,7 +9,7 @@ credit: ours
 
 **1.** Records from different times show that capture, birth or debt could lead to enslavement. Enslavers claimed ownership and forced people to work. Some debt obligations lasted a limited time.
 
-**2.** In court, people held in slavery sometimes argued for release. A challenge shows resistance. A surviving account may tell us little about the person's later life.
+**2.** People held in slavery sometimes went to court to argue that they should be released. Judges sometimes rejected their claims. A record may say little about what happened afterward.
 
 **3.** Women produced textiles. Some directed other people's work.
 
