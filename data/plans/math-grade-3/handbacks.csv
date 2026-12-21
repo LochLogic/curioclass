@@ -231,3 +231,34 @@ from_day,to_day,what,where,minutes,error,note
 76,77,End-of-unit assessment feedback,Groups,5,,Return all components including Fact Strategy Record and personal choice. Mark one repair.
 77,78,Selected transfer slip,On your own,2,,Return privately after hook and retrieval with one cue for open needs.
 75,77,Waiting Work retries s04-P75-16 s04-P75-17,Groups,0,,Return checked retries with the same five-minute feedback packet as the choice slip.
+81,82,Partition Record s05-E5a s05-E5b s05-E5c s05-E5d s05-E5e,On your own,5,,Written feedback and private revision. Keep both versions.
+84,85,Unit 5 Computation Record s05-E7a s05-E7b,Warm-up,5,,Written feedback and private revision. Keep both versions.
+86,87,Mixed Facts s05-E6a s05-E6b s05-E6c s05-E6d,Warm-up,5,,Written feedback and private revision. Keep both versions.
+88,89,Story Grid and Equation Positions s05-E2a1 s05-E2a2 s05-E2a3 s05-E2b1 s05-E2b2 s05-E2b3 s05-E2c1 s05-E2c2 s05-E2c3 s05-E2d1 s05-E2d2 s05-E2d3 s05-E2e1 s05-E2e2 s05-E2e3 s05-E2f1 s05-E2f2 s05-E2f3 s05-E2g1 s05-E2g2 s05-E2g3 s05-E2h1 s05-E2h2 s05-E2h3 s05-E2i1 s05-E2i2 s05-E2i3 s05-E3a s05-E3b s05-E3c s05-E3d s05-E3e s05-E3f,Partners,8,,Written feedback and private revision. Keep both versions.
+78,79,s05-X78,On your own,5,A,Private cue and retry. At 11 misses retry together.
+78,79,s05-X78,On your own,5,C,Private cue and retry. At 11 misses retry together.
+79,80,s05-X79,On your own,5,D,Private cue and retry. At 11 misses retry together.
+79,80,s05-X79,On your own,5,E,Private cue and retry. At 11 misses retry together.
+80,81,s05-X80,On your own,5,B,Private cue and retry. At 11 misses retry together.
+81,82,s05-X81,On your own,5,B,Private cue and retry. At 11 misses retry together.
+81,82,s05-X81,On your own,5,C,Private cue and retry. At 11 misses retry together.
+82,83,s05-X82,On your own,5,K,Private cue and retry. At 11 misses retry together.
+82,83,s05-X82,On your own,5,E,Private cue and retry. At 11 misses retry together.
+83,84,s05-X83,On your own,5,F,Private cue and retry. At 11 misses retry together.
+84,85,s05-X84,On your own,5,H,Private cue and retry. At 11 misses retry together.
+84,85,s05-X84,On your own,5,K,Private cue and retry. At 11 misses retry together.
+85,86,s05-X85,On your own,5,G,Private cue and retry. At 11 misses retry together.
+86,87,s05-X86,On your own,5,D,Private cue and retry. At 11 misses retry together.
+86,87,s05-X86,On your own,5,E,Private cue and retry. At 11 misses retry together.
+87,88,s05-X87,On your own,5,K,Return all slips privately. Combine both letters in one five-minute retry.
+87,88,s05-X87,On your own,0,O,Return all slips privately. Combine both letters in one five-minute retry.
+88,89,s05-X88,Warm-up,5,N,Private cue and retry. At 11 misses retry together.
+89,91,s05-X89,Groups,0,G,Inside the five-minute assessment return. Trace both steps on the cue.
+89,91,s05-X89,Groups,0,H,Inside the five-minute assessment return. Trace both steps on the cue.
+90,91,End-of-unit assessment feedback s05-E1,Groups,5,,Return every scored component with one priority. Include X89 in this same slot.
+82,90,Partition Record with written feedback and revision,Set-up,0,,Verify dated history before scoring. Keep incomplete evidence open.
+85,90,Unit 5 Computation Record with written feedback and revision,Set-up,0,,Verify dated history before scoring. Keep incomplete evidence open.
+87,90,Mixed Facts with written feedback and revision,Set-up,0,,Verify dated history before scoring. Keep incomplete evidence open.
+89,90,Story Grid and Equation Positions with written feedback and revision,Set-up,0,,Verify dated history before scoring. Keep incomplete evidence open.
+89,90,Two-Step Record with written feedback and revision s05-E4a1 s05-E4a2 s05-E4a3 s05-E4a4 s05-E4a5 s05-E4a6 s05-E4b1 s05-E4b2 s05-E4b3 s05-E4b4 s05-E4b5 s05-E4b6,Set-up,0,,Verify dated history before scoring. Keep incomplete evidence open.
+91,92,Selected transfer slip from unit 5,On your own,2,,Return the selected route privately with one written cue.

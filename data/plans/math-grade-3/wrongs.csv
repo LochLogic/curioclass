@@ -886,3 +886,116 @@ s04-P77-8,20 squares.,16+4,20,G,Counts a column twice.
 s04-P77-9,1 more.,,,H,Adds only a single square.
 s04-P77-10,The pattern says so.,,,I,Restates the pattern.
 s04-P77-11,634 for the sum.,428+196+10,634,x,Counts a new ten twice.
+s05-X78,72,8*9,72,A,Drops the tens unit.
+s05-X78,98,8+90,98,C,Adds factors.
+s05-X79,78,91-13,78,E,Subtracts once.
+s05-X79,7 chimes per row,,,D,Reports size instead of count.
+s05-X80,50 + 7 = 57,50+7,57,B,Only one part gets the factor.
+s05-X81,30 + 9 = 39,30+9,39,B,Only one part gets the factor.
+s05-X81,22,3+19,22,C,Adds factors.
+s05-X82,31 rods,,,K,Reports count instead of share.
+s05-X82,90,93-3,90,E,Subtracts once.
+s05-X83,14,28/2,14,F,Divides the quotient.
+s05-X84,55,27+28,55,H,Stops early.
+s05-X84,11 classes,,,K,Reports count instead of share.
+s05-X85,Subtract first because it comes first.,,,G,Works strictly left to right.
+s05-X86,47 playbills per push,,,D,Reports size instead of count.
+s05-X86,92,94-2,92,E,Subtracts once.
+s05-X87,14 teams,,,K,Reports count instead of share.
+s05-X87,11 each with 21 unused,77/7,11,O,Stops with closed tens.
+s05-X88,30 leaves 23 groups,(99-30)/3,23,N,Too many groups remain.
+s05-X88,60 leaves 13 groups,(99-60)/3,13,N,Too many groups remain.
+s05-X89,28,4*7,28,H,Stops early.
+s05-X89,399,(61-4)*7,399,G,Works strictly left to right.
+s05-E1,42,6*7,42,A,Drops the tens unit.
+s05-E5a,Only three tiles beyond ten columns.,,,B,Only one part gets the factor.
+s05-E5b,Split crosses only one row of the short part.,,,B,Only one part gets the factor.
+s05-E5c,40 and 3,,,B,Only one part gets the factor.
+s05-E5d,40 + 3 = 43,40+3,43,B,Only one part gets the factor.
+s05-E5e,40 ÷ 4 + 3 ÷ 4 using just three short tiles.,,,B,Only one part gets the factor.
+s05-E6a,15,7+8,15,C,Adds factors.
+s05-E6b,13,9+4,13,C,Adds factors.
+s05-E6c,48,56-8,48,E,Subtracts once.
+s05-E6d,27,36-9,27,E,Subtracts once.
+s05-E7a,615,400+200+10+5,615,L,Drops regrouped units.
+s05-E7b,474,400+70+4,474,M,Subtracts smaller from larger by place.
+s05-E2a1,4 + 16 shown as a sum. Result 20.,4+16,20,C,Adds factors.
+s05-E2a2,4 + 16 shown as a sum. Result 20.,4+16,20,C,Adds factors.
+s05-E2a3,20,4+16,20,C,Adds factors.
+s05-E2b1,72 − 4 as the whole solution. Result 68.,72-4,68,E,Subtracts once.
+s05-E2b2,72 − 4 as the whole solution. Result 68.,72-4,68,E,Subtracts once.
+s05-E2b3,68,72-4,68,E,Subtracts once.
+s05-E2b3,18 cups,,,K,Reports count instead of share.
+s05-E2c1,75 − 5 as the whole solution. Result 70.,75-5,70,E,Subtracts once.
+s05-E2c2,75 − 5 as the whole solution. Result 70.,75-5,70,E,Subtracts once.
+s05-E2c3,70,75-5,70,E,Subtracts once.
+s05-E2c3,15 cards per packet,,,D,Reports size instead of count.
+s05-E2d1,5 + 8 shown as a sum. Result 13.,5+8,13,C,Adds factors.
+s05-E2d2,5 + 8 shown as a sum. Result 13.,5+8,13,C,Adds factors.
+s05-E2d3,13,5+8,13,C,Adds factors.
+s05-E2e1,72 − 3 as the whole solution. Result 69.,72-3,69,E,Subtracts once.
+s05-E2e2,72 − 3 as the whole solution. Result 69.,72-3,69,E,Subtracts once.
+s05-E2e3,69,72-3,69,E,Subtracts once.
+s05-E2e3,24 bags,,,K,Reports count instead of share.
+s05-E2f1,84 − 7 as the whole solution. Result 77.,84-7,77,E,Subtracts once.
+s05-E2f2,84 − 7 as the whole solution. Result 77.,84-7,77,E,Subtracts once.
+s05-E2f3,77,84-7,77,E,Subtracts once.
+s05-E2f3,12 liters,,,D,Reports size instead of count.
+s05-E2g1,3 + 26 shown as a sum. Result 29.,3+26,29,C,Adds factors.
+s05-E2g2,3 + 26 shown as a sum. Result 29.,3+26,29,C,Adds factors.
+s05-E2g3,29,3+26,29,C,Adds factors.
+s05-E2h1,96 − 4 as the whole solution. Result 92.,96-4,92,E,Subtracts once.
+s05-E2h2,96 − 4 as the whole solution. Result 92.,96-4,92,E,Subtracts once.
+s05-E2h3,92,96-4,92,E,Subtracts once.
+s05-E2h3,24 rows,,,K,Reports count instead of share.
+s05-E2i1,90 − 18 as the whole solution. Result 72.,90-18,72,E,Subtracts once.
+s05-E2i2,90 − 18 as the whole solution. Result 72.,90-18,72,E,Subtracts once.
+s05-E2i3,72,90-18,72,E,Subtracts once.
+s05-E2i3,5 squares per column,,,D,Reports size instead of count.
+s05-E3a,84,87-3,84,E,Subtracts once.
+s05-E3b,88,92-4,88,E,Subtracts once.
+s05-E3c,36,2+34,36,C,Adds factors.
+s05-E3d,10,30/3,10,F,Divides the quotient.
+s05-E3e,84,88-4,84,E,Subtracts once.
+s05-E3f,72,76-4,72,E,Subtracts once.
+s05-E4a1,Only six packets.,,,H,Stops early.
+s05-E4a2,No letter.,,,I,Omits a letter.
+s05-E4a3,17 + 54 = 71,,,I,Omits a letter.
+s05-E4a4,54,6*9,54,H,Stops early.
+s05-E4a4,207,(17+6)*9,207,G,Works strictly left to right.
+s05-E4a5,Only checks 54.,,,H,Stops early.
+s05-E4a6,Only exact 71.,,,J,No rounded comparison.
+s05-E4b1,Only four shares.,,,H,Stops early.
+s05-E4b2,No letter.,,,I,Omits a letter.
+s05-E4b3,21 − 6 = 15,,,I,Omits a letter.
+s05-E4b4,21,84/4,21,H,Stops early.
+s05-E4b5,Only checks 21.,,,H,Stops early.
+s05-E4b6,Only exact 15.,,,J,No rounded comparison.
+s05-P91-A,56,7*8,56,A,Drops the tens unit.
+s05-P91-B,47,40+7,47,B,Only one part gets the factor.
+s05-P91-G1,24,5+19,24,C,Adds factors.
+s05-P91-G2,70,77-7,70,E,Subtracts once.
+s05-P91-G2,11 in each group.,,,D,Reports size instead of count.
+s05-P91-G3,11 groups instead of the amount in one.,,,K,Reports count instead of share.
+s05-P91-G4,24,5+19,24,C,Adds factors.
+s05-P91-G5,70,77-7,70,E,Subtracts once.
+s05-P91-G5,11 in each group.,,,D,Reports size instead of count.
+s05-P91-G6,11 groups instead of the amount in one.,,,K,Reports count instead of share.
+s05-P91-G7,24,5+19,24,C,Adds factors.
+s05-P91-G8,70,77-7,70,E,Subtracts once.
+s05-P91-G8,11 in each group.,,,D,Reports size instead of count.
+s05-P91-G9,11 groups instead of the amount in one.,,,K,Reports count instead of share.
+s05-P91-F1,64,96-32,64,E,Subtracts once.
+s05-P91-F2,96,100-4,96,E,Subtracts once.
+s05-P91-F3,26,3+23,26,C,Adds factors.
+s05-P91-F4,7,21/3,7,F,Divides the quotient.
+s05-P91-F5,60,63-3,60,E,Subtracts once.
+s05-P91-F6,42,63-21,42,E,Subtracts once.
+s05-P91-GH,35,5*7,35,H,Stops early.
+s05-P91-GH,161,(18+5)*7,161,G,Works strictly left to right.
+s05-P91-I,18 + 35 = 53,18+35,53,I,Omits a letter.
+s05-P91-J,53 only,18+5*7,53,J,No rounded comparison.
+s05-P91-L,424,300+100+20+4,424,L,Drops regrouped units.
+s05-P91-M,555,500+50+5,555,M,Subtracts smaller from larger by place.
+s05-P91-C,14,8+6,14,C,Adds factors.
+s05-P91-E,42,49-7,42,E,Subtracts once.
