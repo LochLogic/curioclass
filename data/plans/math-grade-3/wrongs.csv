@@ -736,3 +736,98 @@ s04-P77-h,It always does.,,,I,Restates the pattern.
 s04-P77-hi,It always does.,,,I,Restates the pattern.
 s04-P77-f,14,7+7,14,C,Adds factors.
 s04-P77-fq,42,49-7,42,B,Removes one group only.
+s04-P62-1,15 packets.,18-3,15,B,Takes out one packet and counts loose squares.
+s04-P62-2,Both answers count squares here.,,,A,Confuses the total with the number of packets.
+s04-P62-3,6 + 3 = 9.,6+3,9,C,Adds the factors.
+s04-P62-4,3 + 4 = 7.,3+4,7,C,Adds row count to row size.
+s04-P62-5,8.,10-2,8,B,Stops after removing one pair.
+s04-P62-6,14.,16-2,14,B,Takes away one pair only.
+s04-P62-7,10.,15-5,10,B,Reports what remains after one group.
+s04-P62-8,804 for the difference.,541+263,804,x,Adds instead of subtracting. Check the operation.
+s04-P62-9,7 on the first fact.,2+5,7,C,Adds the first pair of factors.
+s04-P62-10,One tally counts a square.,,,A,The tally must count a group.
+s04-P63-1,8.,10-2,8,B,Removes only one pair.
+s04-P63-2,10 on the first fact.,2+8,10,C,Adds the first pair of factors.
+s04-P63-3,130 for the difference.,92+38,130,x,Adds instead of subtracting. Check the operation.
+s04-P63-4,5 mats.,,,A,Treats the share as the number of mats.
+s04-P63-5,3 mats of 4.,,,A,Makes groups of four.
+s04-P63-6,10.,12-2,10,B,Takes away just two.
+s04-P63-7,8 mats.,,,A,Exchanges count and share.
+s04-P63-8,2 mats.,,,A,Gives the share as a mat count.
+s04-P63-9,The size of each share.,,,A,Confuses the known number of mats with the missing size.
+s04-P64-1,5 counters.,,,A,Uses the mat count as the share.
+s04-P64-2,8 on the first fact.,5+3,8,C,Adds the first pair of factors.
+s04-P64-3,791 for the difference.,634+157,791,x,Adds instead of subtracting. Check the operation.
+s04-P64-4,4 rows.,,,A,Labels the share as rows.
+s04-P64-5,3 dots per row.,,,A,Swaps the units.
+s04-P64-6,One row of 5.,,,A,Takes the number of packs for the size.
+s04-P64-7,2 trays for the sharing caption.,,,A,Interchanges the labels.
+s04-P64-8,6 clips per tray for packing.,,,A,Exchanges the count with the share.
+s04-P64-9,Down the stack of rows.,,,A,Points to the number of groups.
+s04-P65-1,5 in each.,,,A,Labels the group count as size.
+s04-P65-2,16 on the first fact.,10+6,16,C,Adds the first pair of factors.
+s04-P65-3,127 for the difference.,81+46,127,x,Adds instead of subtracting. Check the operation.
+s04-P65-4,6 mats.,,,A,Swaps the unit.
+s04-P65-5,2 ÷ 12.,,,F,Writes the group size before the whole.
+s04-P65-6,3 strips both times.,,,A,Loses the meaning of the first share.
+s04-P65-7,Make 8 mats.,,,A,Changes the given mat count.
+s04-P65-8,8 per mat.,,,A,Turns the group count into a size.
+s04-P65-9,Strips when five strips were given.,,,A,Repeats a known unit.
+s04-P66-1,8.,3+5,8,C,Adds the factors.
+s04-P66-2,10 on the first fact.,2+8,10,C,Adds the first pair of factors.
+s04-P66-3,1154 for the difference.,805+349,1154,x,Adds instead of subtracting. Check the operation.
+s04-P66-4,Cuffs under number of groups.,,,A,Three cuffs are already known.
+s04-P66-5,3 ÷ 12.,,,F,Reverses the first division.
+s04-P66-6,16 ÷ 2 for rails.,,,A,Labels the unknown as rails.
+s04-P66-7,2 + 8 = 10.,2+8,10,C,Adds count and size.
+s04-P67-1,4 rows and 3 dots across.,,,x,Reads the turned card.
+s04-P67-2,16 on the first fact.,10+6,16,C,Adds the first pair of factors.
+s04-P67-3,151 for the difference.,94+57,151,x,Adds instead of subtracting. Check the operation.
+s04-P67-4,4 rows.,,,A,The three rows are given.
+s04-P67-5,6 per loop.,,,A,Uses the number of loops as the size.
+s04-P67-6,5.,6-1,5,B,Subtracts one.
+s04-P67-7,5 dots per row.,,,A,Labels the missing count as size.
+s04-P67-8,3.,,,A,Points to the row size.
+s04-P67-9,5 rows.,,,A,Confuses the known count and share.
+s04-P67-10,14.,16-2,14,B,Removes one pair.
+s04-P67-11,4 ÷ 12.,,,F,Starts with size.
+s04-P67-12,14 in the first box.,16-2,14,B,Removes one pair.
+s04-P68-1,3 ÷ 15 = 5.,,,F,Places row size first.
+s04-P68-2,7 on the first fact.,2+5,7,C,Adds the first pair of factors.
+s04-P68-3,1191 for the difference.,763+428,1191,x,Adds instead of subtracting. Check the operation.
+s04-P68-4,7.,4+3,7,C,Adds the factors.
+s04-P68-5,3 strips.,,,A,Four strips were given.
+s04-P68-6,8.,12-4,8,B,Takes away four once.
+s04-P68-7,8.,6+2,8,C,Adds factors.
+s04-P68-8,3 bags.,,,A,Names the share as a bag count.
+s04-P68-9,14.,16-2,14,B,Removes one pair.
+s04-P68-10,2 ÷ 12 = 6.,,,F,Puts size before the total.
+s04-P69-1,12 and 17.,6+6|9+8,12|17,x,Misses a mark in the second double.
+s04-P69-2,12.,6+6,12,x,Stops after the first double.
+s04-P69-3,8 on the first fact.,10-2,8,B,Subtracts one group from the total.
+s04-P69-4,3 ÷ 15 = 5.,,,F,Reads from the bottom corner first.
+s04-P69-5,135 for the difference.,86+49,135,x,Adds instead of subtracting. Check the operation.
+s04-P69-6,10 over 2 and 8.,2+8,10,C,Adds the factors.
+s04-P69-7,16 ÷ 2 = 14.,16-2,14,B,Takes away one pair.
+s04-P70-1,"7 pairs and 2 loose marks, so odd.",,,x,Leaves a possible pair.
+s04-P70-2,They always agree.,,,I,States the rule without explaining it.
+s04-P70-3,10 on the first fact.,2+8,10,C,Adds the first pair of factors.
+s04-P70-4,19.,10*2-1,19,x,Removes one mark instead of one pair.
+s04-P70-5,Both gain 1.,,,H,Transfers the addition step to multiplication.
+s04-P70-6,11.,10+1,11,H,Adds one mark rather than a column.
+s04-P70-7,9 because the pattern continues.,,,I,Names no reason for the increase.
+s04-P70-8,16.,15+1,16,H,Adds only one mark.
+s04-P70-9,Odd and even repeat.,,,I,States the pattern only.
+s04-P70-10,1055 for the difference.,706+349,1055,x,Adds instead of subtracting. Check the operation.
+s04-P71-1,11.,6+5,11,C,Adds the sides.
+s04-P71-2,5 on the first fact.,10-5,5,B,Subtracts one group from the total.
+s04-P71-3,147 for the difference.,91+56,147,x,Adds instead of subtracting. Check the operation.
+s04-P71-4,6 + 3 = 9.,6+3,9,E,Counts only the width of the second part.
+s04-P71-5,6 ÷ 6 + 18 = 19.,6/6+18,19,E,Uses one undivided area as a length.
+s04-P71-6,Both parts include column 3.,,,G,Repeats a column.
+s04-P71-7,1 mark.,,,H,Adds only one mark.
+s04-P71-8,The pattern continues.,,,I,Gives no reason.
+s04-P71-9,Count the middle column on both sides.,,,G,Overlaps a column.
+s04-P71-10,15 + 3 = 18.,15+3,18,E,Drops the second height.
+s04-P71-11,5 ÷ 15 for a width.,,,F,Reverses the area and the height.
+s04-P71-12,Only the first piece uses 5.,,,E,Drops the second height.
