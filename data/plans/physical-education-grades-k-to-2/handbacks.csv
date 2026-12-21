@@ -247,3 +247,15 @@ from_day,to_day,what,where,minutes,error,note
 134,135,s12-E1 s12-E2 s12-E3,Groups: return and repair,10,,"Shared opening slip. Five minutes for feet and direction, five for paddle and clearance."
 134,135,s12-E4 s12-E5 s12-E6 s12-E7,On your own,5,,"Use the shared priority slip, outline and calendar. Leave unavailable evidence open."
 135,136,s12-X135a s12-X135b s12-X135c s12-X135d s12-X135e s12-X135f s12-X135g s12-X135h s12-X135i,Warm-up,1,,Keep the original assessment. Quietly remind the retry group of its next cue during opening movement.
+136,137,s13-X136,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+137,138,s13-X137,Warm-up,6,,"Six private ten-second reminders and one five-minute moving repair for all. If 138 drops, return on 139."
+138,139,s13-X138,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Omit when folded.
+139,140,s13-X139,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+140,141,s13-X140,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+141,142,s13-X141,Warm-up,6,,"Six private ten-second reminders and one five-minute moving repair for all. If 142 drops, return on 143."
+142,143,s13-X142,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Omit when folded.
+143,144,s13-X143,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+144,147,s13-X144,Groups: warm-up,3,,Thirty folded slips include check feedback and any day 144 observation. Six seconds each.
+145,147,s13-E1 s13-E2 s13-E3,Groups: return and repair,5,,First fifteen receive results with 144 in the opening. Begin the shared priority rounds. Continue by need in On your own.
+146,147,s13-E4 s13-E5 s13-E6,On your own,10,,Second fifteen receive results with 144 in the opening. Share all three rounds by need. Two further five-minute retries.
+147,148,s13-X147a s13-X147b s13-X147c s13-X147d s13-X147e s13-X147f s13-X147g s13-X147h s13-X147i s13-X147j s13-X147k,Warm-up,1,,Immediate private cue in closure for the six watched. Remind them while moving next day. Carry dance unscored.
