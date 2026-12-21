@@ -35,7 +35,7 @@ The scanner runs axe-core with the **WCAG 2.2 AA** tag set (the level the access
 From `scripts/a11y/`:
 
 ```bash
-# Scan the fixed set of key pages (home, recess, one tool page, one Recess game page, search, 404, one library page)
+# Scan the fixed set of key pages (home, search, 404, one library page; tools, Curiosities and Recess are exempt for now, see EXEMPT_PREFIXES in scan.mjs)
 node scan.mjs
 
 # Scan every HTML page in dist/ (skips standalone tool files and .assetsignore entries)
