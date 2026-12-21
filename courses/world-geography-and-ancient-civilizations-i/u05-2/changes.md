@@ -7,13 +7,12 @@ credit: ours
 ---
 # Movable signs
 
-Cut the pieces apart.
+Shuffle the three slips. Work alone. Bracket the two surfaces and underline the writing. Show your marks before moving a slip.
 
-| Surface | Surface | Writing |
+| Plant sheet | Hieroglyphic signs | Carved stone |
 |---|---|---|
-| Plant sheet | Carved stone | Hieroglyphic signs |
 
-Move the writing label. Record what stayed the same. __________
+After the check, move the writing from one surface to the other. Record what stayed the same. __________
 
 A decree on the Rosetta Stone appears in hieroglyphic, Demotic and Greek scripts. Comparing repeated content helped scholars read Egyptian writing. Demotic was another Egyptian script.
 

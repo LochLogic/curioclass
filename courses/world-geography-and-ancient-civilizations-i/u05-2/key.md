@@ -19,8 +19,14 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **Second try 60** K No crew opinion. W Expedition to Punt.
 
-**Second try 61** D Free with temporary duty. Y Courier needs sandals to deliver. L Provision only.
+**Second try 61** D Free with temporary duty. L Provision only. Y Look for all six in labeled links. E → B pharaoh orders priest to equip boat. B → C priest orders scribe to track supplies. A → F farmer supplies artisan with grain. D → F enslaved worker is forced to bring artisan wood. F → B artisan supplies priest with oars. Also accept C → B delivery list.
 
-**Second try 62** E Belief. M No proof of conduct. N Many. Z Judgment versus care for the dead. AA Continued life hoped for. AK Conduct mattered to judgment. U No.
+**Second try 62** E Belief. M No proof of conduct. N Many. Z 1 Anubis guards the dead. 2 Osiris judges deeds. AA Continued life hoped for. AK Avoiding harm to neighbors was expected. The speaker hoped such conduct would count toward a favorable judgment after death. U No.
 
-**Second try 63** AE Marker. AC Measure the cut. AB Carry water. F No, earlier work possible.
+**Second try 63** AE Old Kingdom, marker 2200 BCE → Middle Kingdom, canal plan 1800 BCE → New Kingdom, boat sketch 1200 BCE. AC Measure the cut. AB Carry water. F No, earlier work possible.
+
+**Movable signs**
+
+| Surfaces (bracket) | Writing (underline) |
+|---|---|
+| Plant sheet and carved stone | Hieroglyphic signs |

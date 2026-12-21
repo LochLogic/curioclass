@@ -15,11 +15,14 @@ M · What does the text prove about behavior?
 
 N · How many gods did polytheists recognize?
 
-Z · How did Osiris differ from Anubis?
+Z · Match Osiris and Anubis to these duties in Egyptian belief.
+
+1. Guards the dead during care for the body. __________
+2. Decides how to judge a person’s deeds after death. __________
 
 AA · Why preserve a body?
 
-AK · Why mention deeds?
+AK · Read silently. In a made-up funerary account, the speaker denies having harmed a neighbor. What behavior was expected? How did it relate to the judgment the speaker hoped for after death?
 
 U · Does modest cost show poor conduct?
 

@@ -7,11 +7,11 @@ credit: ours
 ---
 # Work and choice
 
-Old Kingdom. Pyramid crews received food as pay. Researchers also describe obligations to serve for a time. A free person could owe labor. 
+Giza, Old Kingdom. Pyramid crews received food as pay. The magazine article and A settlement at Giza describe the same excavation led by Mark Lehner.
 
-Across periods, enslavers claimed ownership of people and forced them to work. Some had been captured in war. A record of captivity leaves much of a person's life untold.
+Labor records. Loprieno describes compulsory service in the Old Kingdom. Free people could owe temporary labor. New Kingdom records describe people held as property and forced to work. Some were war captives. A record of captivity leaves much of a person's life untold.
 
-After Harvard Giza Project, Harvard Magazine and Kelsey Museum.
+After Harvard Giza Project, Harvard Magazine, Kelsey Museum and Antonio Loprieno, Slavery and Servitude (2012), pp. 1 to 2.
 
 Fold here. Mark supply and command separately.
 
