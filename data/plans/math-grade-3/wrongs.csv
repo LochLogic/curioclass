@@ -67,3 +67,67 @@ s01-E2b,9,(24-6)/2,9,A,Treats each interval as one.
 s01-E2b,30,24+6,30,C,Adds the compared counts instead of finding the gap.
 s01-E2c,6,(24+6-18)/2,6,A,Treats each interval as one.
 s01-E2c,48,24+6+18,48,C,Adds the compared counts instead of finding the gap.
+s01-P1-1,"Drawing and cards, one request.",,,x,The two labels differ.
+s01-P1-2,9 requests.,8+1,9,x,Counts one extra mark.
+s01-P1-3,How many more for puzzles? 14.,8+6,14,C,Joins both counts to find a difference.
+s01-P1-4,0 and 5.,0|1+2+1+1,0|5,B,"Labels the four equal steps 1, 3, 4, 5."
+s01-P1-5,3 requests.,2+1,3,x,Counts the starting tick.
+s01-P1-6,How many games did one child play?,,,x,Neither graph identifies players.
+s01-P2-1,95 and 105.,90+5|100+5,95|105,x,Continues the second count by fives too.
+s01-P2-2,3 + 4 = 7.,3+4,7,D,Adds the row count to the size of one row.
+s01-P2-3,"10 clasps, 3 hinges and 5 latches.",12-2,10,x,Drops two loose clasp strokes.
+s01-P2-4,18.,17+1,18,B,Skips a label in equal steps.
+s01-P2-5,29 spaces.,17+12,29,C,Combines the two lengths.
+s01-P2-6,"12, 3 and 4 marks.",5-1,4,x,Drops a latch.
+s01-P2-7,"Bars start at 1 and stop at 12, 3 and 5.",,,x,Counts the first tick as a space.
+s01-P2-8,17 clasps.,12+5,17,C,Adds the lengths.
+s01-P2-9,65 and 75.,60+5|70+5,65|75,x,Uses five for both jumps.
+s01-P2-10,2 + 3 = 5.,2+3,5,D,Adds number of rows and row size.
+s01-P3-1,1 and 3.,,,x,Treats the first space as already counted at the start.
+s01-P3-2,3 circles.,1+1+1,3,A,Counts marks alone.
+s01-P3-3,3 circles.,1+1+1,3,E,Reports how many dots there are.
+s01-P3-4,20.,19+1,20,B,Skips a number on a unit step.
+s01-P3-5,6 squares.,6,6,A,Counts marks by ones.
+s01-P3-6,5 triangles.,5,5,A,Counts dots by ones.
+s01-P3-7,"1, 2, 3, 4.",1|2|3|4,1|2|3|4,A,Counts every dot as one.
+s01-P3-8,"3, 6, 9.",3|3+3|3+3+3,3|6|9,E,Uses the number of dots sketched as the count per dot.
+s01-P4-1,"3, 6 and 5 shapes.",3|6|5,3|6|5,E,Lists marks per row instead of shapes per mark.
+s01-P4-2,"3, 2 and 1.",3|2|1,3|2|1,A,Counts each dot as a design.
+s01-P4-3,16 dots.,16,16,A,Treats one swirl as a whole dot.
+s01-P4-4,15 objects.,15,15,A,Counts a whole pair as one object.
+s01-P4-5,15 objects.,15,15,E,Reports how many pairs there are.
+s01-P4-6,22 and 8 dots.,22|8,22|8,A,Uses one mark per design.
+s01-P4-7,Each zigzag dot shows 11 designs.,22/2,11,E,Confuses the number of marks and the key.
+s01-P4-8,7 designs.,11-4,7,A,Counts the unmatched dots without expanding the pairs.
+s01-P5-1,1 design.,1,1,A,Reads one dot as a single design.
+s01-P5-2,At the tick for 20.,,,B,Treats the whole interval of ten as a step of five.
+s01-P5-3,8 designs.,8,8,A,Reads the number of dots as the design count.
+s01-P5-4,13 objects.,13,13,A,Counts one per dot.
+s01-P5-5,13 objects.,13,13,E,Reports the number of groups.
+s01-P5-6,Eight intervals ending at 18 after skipping 6.,7*2+4,18,B,Changes one step from two to four.
+s01-P5-7,Ends at 11 designs.,11,11,A,Counts the dots by ones.
+s01-P5-8,4 designs in each of four spaces.,4*4,16,E,Uses the number of marks as the value of one.
+s01-P6-1,Eight steps mean 8 designs.,8,8,A,Counts intervals by ones.
+s01-P6-2,5 pieces.,5,5,A,Counts marks as pieces.
+s01-P6-3,50 pieces.,8*5+10,50,B,Skips one five on equal steps.
+s01-P6-4,At 5 pieces on both scales.,5,5,A,Counts five intervals by ones on the first grid and carries that count across.
+s01-P6-5,Labels the fifth ten-step tick 45.,,,B,Changes the last step to five.
+s01-P6-6,Neither fits because I need 45 spaces.,45,45,A,Counts each space as one piece.
+s01-P7-1,15 squares.,9+6,15,C,Combines the two trays.
+s01-P7-2,Both ask for a total.,,,x,Treats comparison words as a request to join.
+s01-P7-3,16 and 10.,16|10,16|10,A,Counts intervals instead of pieces.
+s01-P7-4,10 matched and 6 extra.,10|6,10|6,A,Counts single spaces.
+s01-P7-5,4 pieces.,4,4,A,Treats intervals as single pieces.
+s01-P7-6,85 and 86.,84+1|84+2,85|86,B,Uses two ones then a jump of four.
+s01-P7-7,52 strips.,32+20,52,C,Adds both quantities.
+s01-P7-8,6 tabs.,16-10,6,A,Counts spaces in the gap.
+s01-P8-1,20 squares.,7+5+8,20,C,Adds yellow to the joined count.
+s01-P8-2,3 and 5.,3|5,3|5,A,Reads spaces as objects.
+s01-P8-3,8 pieces.,3+5,8,A,Combines interval counts.
+s01-P8-4,20 spaces.,76-56,20,x,Gives objects instead of spaces.
+s01-P8-5,10 objects.,(76-56)/2,10,A,Treats the extra intervals as single objects.
+s01-P8-6,85 pieces.,45+15+25,85,C,Adds the combined count to clips.
+s01-P8-7,How many more clips? 1 more.,9-8,1,A,Counts the extra space as one object.
+s01-P4-8,30 designs.,22+8,30,C,Finds the combined count rather than the excess.
+s01-P3-2,9 circles.,3*3,9,E,Uses the three marks as the number represented by each.
+s01-P8-5,132 objects.,76+56,132,C,Adds both lengths rather than using the extras.

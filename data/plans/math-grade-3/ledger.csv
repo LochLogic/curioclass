@@ -148,29 +148,29 @@ math-grade-3,s08,,term,polygon,seeded from m3-perimeter words (stage 4 fix 2026-
 math-grade-3,s08,,term,unknown side,seeded from m3-perimeter words (stage 4 fix 2026-11-24),planned,yes
 math-grade-3,s08,,term,same perimeter,seeded from m3-perimeter words (stage 4 fix 2026-11-24),planned,yes
 math-grade-3,s08,,term,different area,seeded from m3-perimeter words (stage 4 fix 2026-11-24),planned,yes
-math-grade-3,u01-1,,term,category,review of math-grade-2 u01-2 [category]; planned only. Identify the label grouping similar responses.,planned,no
-math-grade-3,u01-1,,term,picture graph,"review of math-grade-2 u01-2 [picture graph]; planned only. Read pictures grouped by label, then use a key with groups greater than one.",planned,no
-math-grade-3,u01-1,,term,bar graph,review of math-grade-2 u01-2 [bar graph]; planned only. Trace the length from zero to the count.,planned,no
-math-grade-3,u01-1,,term,tally,review of math-grade-2 u01-2 [tally]; planned only. Make one recording stroke for each sorted card.,planned,no
-math-grade-3,u01-1,,term,key,review of math-grade-2 u01-2 [key]; planned only. Identify how many things a mark represents. Leave sample outside data.,planned,no
+math-grade-3,u01-1,1,term,category,review of math-grade-2 u01-2 [category]; planned only. Identify the label grouping similar responses.; review of math-grade-2 u01-2 day 7,written,no
+math-grade-3,u01-1,1,term,picture graph,"review of math-grade-2 u01-2 [picture graph]; planned only. Read pictures grouped by label, then use a key with groups greater than one.; review of math-grade-2 u01-2 day 8",written,no
+math-grade-3,u01-1,1,term,bar graph,review of math-grade-2 u01-2 [bar graph]; planned only. Trace the length from zero to the count.; review of math-grade-2 u01-2 day 9,written,no
+math-grade-3,u01-1,2,term,tally,review of math-grade-2 u01-2 [tally]; planned only. Make one recording stroke for each sorted card.; review of math-grade-2 u01-2 day 7,written,no
+math-grade-3,u01-1,1,term,key,review of math-grade-2 u01-2 [key]; planned only. Identify how many things a mark represents. Leave sample outside data.; Taught as new. Tells what one picture represents.,written,yes
 math-grade-3,u01-1,,routine,Trace one category through two graphs,review of math-grade-2 u01-2 [Trace one category through two graphs]; planned only. Day 1 follows one classroom-choice label between records.,planned,
 math-grade-3,u01-1,,routine,Bin and tally audit,review of math-grade-2 u01-2 [Bin and tally audit]; planned only. Day 2 bins paper cards and checks both records against the sort.,planned,
-math-grade-3,u01-1,,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]; work at once, with one partner handling or counting and the other watching. Then exchange.",planned,
-math-grade-3,u01-1,,routine,Private feedback and retry,review of math-grade-2 u09-3 [Return and repair]; planned only. Return 30 private slips before targeted five-minute repairs. Use separate retry stock.,planned,
-math-grade-3,u01-1,,routine,Individual paper and six practice hearings,review of math-grade-2 u08-2 [Paper exit with the rotating six heard]; planned only. Record real names and first marks. Give each child a cue.,planned,
-math-grade-3,u01-1,,routine,First-work handoff folder,"review of math-grade-2 u09-3 [Two parallel response rounds and unscored handoff]; planned only. Preserve originals, revisions, feedback, actual hearings, methods, earlier judgments and gaps.",planned,
-math-grade-3,u01-1,,model,Zero-based equal-cell bars,review of math-grade-2 u01-2 [Zero-based equal-cell bars]; planned only. Day 1 links squares to equal spaces. Day 5 increases the count per step.,planned,
-math-grade-3,u01-1,,model,Scaled picture key,"Day 3. Make equal piles of two, five or ten, represent each by one mark, then cover the piles. Leave the key sample off the plot.",planned,
-math-grade-3,u01-1,,case,Day 1 supplied classroom choices,"Invented requests for drawing 6, building 4, puzzles 8 and cards 2. Puzzles exceeds drawing by 2. Their sum of 14 for the difference is C. Reserve the day 21 data.",planned,
-math-grade-3,u01-1,,case,Day 2 skip counts and three rows of four,Assigned unscored retrieval. 95 and 110 continue the two sequences. Three fours sum to 12. Keep both orientations off the day 16 exit.,planned,
-math-grade-3,u01-1,,case,Rin sorts classroom fittings,"review of math-grade-2 u09-3 [Day 156 music sheets and brush retrieval]; planned only. Reuse Rin for a new day 2 scene: 12 clasp cards, 3 hinge cards, 5 latch cards. Keep the old counts in the handoff.",planned,
-math-grade-3,u01-1,,case,Day 1 to 3 axis and key contrasts,"Reserve the wrong unit-axis labels and picture-key contrasts. Correct unit axis 0,1,2,3. Three fives give 15, six tens give 60 and five twos give 10.",planned,
-math-grade-3,u01-1,,case,Day 4 swirls zigzags waves practice,"At two per picture, 16, 22, 8 need 8, 11, 4 symbols. Zigzags exceed waves by 14. Keep the original for adding bars on day 5.",planned,
-math-grade-3,u01-1,,case,E1 shaded mouse-token bar,Reserved pet tokens: geckos 21 and mice 23. The endpoint is smudged. Three spaces past 20 give 23 mouse tokens. An unevenly labeled last step giving 24 is B.,planned,
-math-grade-3,u01-1,,case,E2 grouped snack tally to bars,"Reserved wafers 13, plums 7, crackers 9 at unit steps. Keep grouped tallies, the blank-grid shape and wrong axes off teaching stock.",planned,
-math-grade-3,u01-1,,case,E3 missing fossil-track key,Reserved seven marks for 35 tracks. One mark stands for five tracks. One per mark is A. Using the seven marks as the amount per mark is E.,planned,
-math-grade-3,u01-1,,case,E4 stage props with a key of ten,"Reserved capes 70, fans 50, crowns 90. Seven, five, nine marks. Keep all three counts and the full-inventory layout off teaching stock.",planned,
-math-grade-3,u01-1,,case,First graph repair stock,"Day 2 unit bars 17 and 12, gap 5. Day 3 restore a unit axis under 19 cells. Day 4 fifteen marks at two give 30. Day 5 thirteen paired marks give 26.",planned,
+math-grade-3,u01-1,1,routine,Partner turns,"review of math-kindergarten u01-1 day 1 [Partner turns]; work at once, with one partner handling or counting and the other watching. Then exchange.; review of math-grade-2 u01-1 day 1",written,
+math-grade-3,u01-1,2,routine,Private feedback and retry,review of math-grade-2 u09-3 [Return and repair]; planned only. Return 30 private slips before targeted five-minute repairs. Use separate retry stock.; review of math-grade-2 u01-1 day 2,written,
+math-grade-3,u01-1,1,routine,Individual paper and six practice hearings,review of math-grade-2 u08-2 [Paper exit with the rotating six heard]; planned only. Record real names and first marks. Give each child a cue.; review of math-grade-2 u06-1 day 93,written,
+math-grade-3,u01-1,1,routine,First-work handoff folder,"review of math-grade-2 u09-3 [Two parallel response rounds and unscored handoff]; planned only. Preserve originals, revisions, feedback, actual hearings, methods, earlier judgments and gaps.; Keep dated first attempts and actual hearings apart from new checks.",written,
+math-grade-3,u01-1,1,model,Zero-based equal-cell bars,review of math-grade-2 u01-2 [Zero-based equal-cell bars]; planned only. Day 1 links squares to equal spaces. Day 5 increases the count per step.; review of math-grade-2 u02-1 day 20,written,
+math-grade-3,u01-1,3,model,Scaled picture key,"Day 3. Make equal piles of two, five or ten, represent each by one mark, then cover the piles. Leave the key sample off the plot.; Connect equally sized piles to marks and cumulative totals.",written,
+math-grade-3,u01-1,1,case,Day 1 supplied classroom choices,"Invented requests for drawing 6, building 4, puzzles 8 and cards 2. Puzzles exceeds drawing by 2. Their sum of 14 for the difference is C. Reserve the day 21 data.; Game Station Graphs. Follow a label and compare requests.",written,
+math-grade-3,u01-1,2,case,Day 2 skip counts and three rows of four,Assigned unscored retrieval. 95 and 110 continue the two sequences. Three fours sum to 12. Keep both orientations off the day 16 exit.; review of math-grade-2 u08-2 day 137,written,
+math-grade-3,u01-1,2,case,Rin sorts classroom fittings,"review of math-grade-2 u09-3 [Day 156 music sheets and brush retrieval]; planned only. Reuse Rin for a new day 2 scene: 12 clasp cards, 3 hinge cards, 5 latch cards. Keep the old counts in the handoff.; Match parts to marks and bars.",written,
+math-grade-3,u01-1,1,case,Day 1 to 3 axis and key contrasts,"Reserve the wrong unit-axis labels and picture-key contrasts. Correct unit axis 0,1,2,3. Three fives give 15, six tens give 60 and five twos give 10.; Restore one request at each step from zero.",written,
+math-grade-3,u01-1,4,case,Day 4 swirls zigzags waves practice,"At two per picture, 16, 22, 8 need 8, 11, 4 symbols. Zigzags exceed waves by 14. Keep the original for adding bars on day 5.; Finish only the picture half and keep for day 5.",written,
+math-grade-3,u01-1,1,case,E1 shaded mouse-token bar,Reserved pet tokens: geckos 21 and mice 23. The endpoint is smudged. Three spaces past 20 give 23 mouse tokens. An unevenly labeled last step giving 24 is B.; First independent reading on Pet Tokens.,written,
+math-grade-3,u01-1,2,case,E2 grouped snack tally to bars,"Reserved wafers 13, plums 7, crackers 9 at unit steps. Keep grouped tallies, the blank-grid shape and wrong axes off teaching stock.; Independent single-unit bar construction.",written,
+math-grade-3,u01-1,3,case,E3 missing fossil-track key,Reserved seven marks for 35 tracks. One mark stands for five tracks. One per mark is A. Using the seven marks as the amount per mark is E.; Use equal groups and a known total.,written,
+math-grade-3,u01-1,4,case,E4 stage props with a key of ten,"Reserved capes 70, fans 50, crowns 90. Seven, five, nine marks. Keep all three counts and the full-inventory layout off teaching stock.; Draw the whole picture graph independently.",written,
+math-grade-3,u01-1,2,case,First graph repair stock,"Day 2 unit bars 17 and 12, gap 5. Day 3 restore a unit axis under 19 cells. Day 4 fifteen marks at two give 30. Day 5 thirteen paired marks give 26.; Compare 17 cells with 12.",written,
 math-grade-3,u01-1,,case,Grade 2 pocket fold reservation,"Keep pocket-mouth trace and folded stock, earlier masters, keys and wrong examples away from grade 3 check stock.",planned,
 math-grade-3,u01-1,,case,Earlier boat and route reservations,"Keep boat pictures, routes, inverses where applicable, keys and print masters separate from each new check.",planned,
 math-grade-3,u01-1,,case,Grade 2 measurement strip reservation,"Keep earlier length strips, their extensions, route drawings and printed variants sealed with keys.",planned,
@@ -178,25 +178,25 @@ math-grade-3,u01-1,,case,Grade 2 exchange picture reservation,"Keep both exchang
 math-grade-3,u01-1,,case,Grade 2 note tape reservation,"Keep the high-low competing note tapes, 33 and 11 fewer giving 22 then 55, and their wrong examples off new stock.",planned,
 math-grade-3,u01-1,,case,Grade 2 revised S and Q reservation,"Preserve both S versions, private cues and original and revised Q, including all answer and error variants. Never use these as grade 3 exit stock.",planned,
 math-grade-3,u01-1,,case,Grade 2 closing evidence reservation,"Keep s08-A sail art and matching repeated-addend key, s04-R 58+29=87, N equal steps from 0 to 6, N-length 37 units and D 92 minus 53 = 39 with inverse. Preserve original and changed F and within-100 papers, X160 through X160d, actual hearings and gaps.",planned,
-math-grade-3,u01-2,,term,scale,review of math-grade-2 u01-2 [scale]; planned only. Day 5 use a fixed count for every equally long bar step.,planned,no
-math-grade-3,u01-2,,term,interval,review of math-grade-2 u03-1 [interval]; planned only. Point out the space bounded by two ticks while counting graph steps.,planned,no
-math-grade-3,u01-2,,term,how many more,review of math-grade-1 u01-2 [how many more]; planned only. Day 7 asks how far a larger count exceeds a smaller count.,planned,no
-math-grade-3,u01-2,,term,how many fewer,review of math-grade-1 s02 [how many fewer]; planned only. Day 7 asks about the smaller category and counts the unmatched amount.,planned,no
-math-grade-3,u01-2,,model,Matching pairs: the extras are how many more,review of math-grade-2 u01-2 [Matching pairs: the extras are how many more]; planned only. Line up day 7 tray quantities and isolate the excess.,planned,
-math-grade-3,u01-2,,routine,Sort graph questions by what they ask,review of math-grade-2 u01-2 [Sort graph questions by what they ask]; planned only. Day 7 compare question language and select quantities before calculating.,planned,
-math-grade-3,u01-2,,model,Scaled common-zero bars,"Draw in equal steps of 2, 5 or 10. Day 5 align one keyed pile per space and label the counts. Day 6 students label axes.",planned,
-math-grade-3,u01-2,,routine,Dated graph portfolio and feedback,"Save original day 6 work, give private feedback day 7, retain dated day 8 revision and score once on day 21. Keep unscored defense and teaching graphs separate.",planned,
-math-grade-3,u01-2,,case,Day 5 add bars to the kept picture graph,"review of math-grade-3 u01-1 [Day 4 swirls zigzags waves practice]; planned only. Keep the picture counts 16,22,8 and make the bar version on day 5.",planned,
-math-grade-3,u01-2,,case,Day 5 bar labeling and scale contrasts,"Keep the wrong 0,2,4,8 and right 0,2,4,6 on equally spaced ticks. Teach the halfway point 15 between 10 and 20. Reserve 5,75,95 for E5.",planned,
-math-grade-3,u01-2,,case,Day 6 two practice scales,25 and 45 fit by fives at 5 and 9 spaces. They end halfway from 20 to 30 and from 40 to 50 by tens. Separate from item 1 and E6.,planned,
-math-grade-3,u01-2,,case,Assessment item 1 independently saved graphs,"Reserved 20,30,10,40. Picture key of 5 gives 4,6,2,8 marks. Bar scale of 10 gives 2,3,1,4 spaces. First drawing day 6, feedback and revision days 7 and 8, score day 21.",planned,
-math-grade-3,u01-2,,case,Day 7 compare two trays and two scaled bars,"Required retrieval: 9 minus 6 = 3. Practice bars by twos: 32 minus 20 = 12, six intervals. Preserve more and fewer wordings.",planned,
-math-grade-3,u01-2,,case,Day 8 combine before compare,"Required red and blue retrieval: 7+5 minus 8 gives 4. On practice bars by fives, 15+25 is five fewer than 45. Partners pose the reverse wording.",planned,
-math-grade-3,u01-2,,case,E5 reordered toy-parts bars,"Reserved wheels 19 dots, axles 15, cabs 1 at five per dot. Bars in cabs, axles, wheels order end at 5,75,95 on a scale of ten. Counts lie halfway through spaces 1,8,10.",planned,
-math-grade-3,u01-2,,case,E6 ten-space kit scale defense,"Reserved 80 hooks and 100 rings. Only scale ten fits, eight and ten spaces. Do not show a fixed-capacity choice in practice.",planned,
-math-grade-3,u01-2,,case,E7 smooth-label match-up,Reserved 62 embossed and 36 smooth labels on a scale of two. The gap is 26 labels. Counting just 13 intervals is A. Joining the supplies gives 98 (C).,planned,
-math-grade-3,u01-2,,case,E8 six bars of painted tabs,"Reserved by twos: rust 34, gold 58, lime 46, teal 66, gray 42, blue 38. Rust and gold give 92, or 50 more than gray. Counting 25 intervals is A. Adding to get 134 is C.",planned,
-math-grade-3,u01-2,,case,Scale and comparison repair stock,"Day 6 expand and label the 25 and 45 practice counts within two five-minute repairs. Day 7 fill 86 and 88 between 84 and 90. Day 8 compare 76 and 56 by twos: ten intervals, 20 objects. Day 9 compare eight pairs with three: ten extra objects.",planned,
+math-grade-3,u01-2,5,term,scale,review of math-grade-2 u01-2 [scale]; planned only. Day 5 use a fixed count for every equally long bar step.; review of math-grade-2 u03-3 day 52,written,no
+math-grade-3,u01-2,5,term,interval,review of math-grade-2 u03-1 [interval]; planned only. Point out the space bounded by two ticks while counting graph steps.; review of math-grade-2 u03-1 day 41,written,no
+math-grade-3,u01-2,7,term,how many more,review of math-grade-1 u01-2 [how many more]; planned only. Day 7 asks how far a larger count exceeds a smaller count.; review of math-kindergarten u05-3 day 97,written,no
+math-grade-3,u01-2,7,term,how many fewer,review of math-grade-1 s02 [how many fewer]; planned only. Day 7 asks about the smaller category and counts the unmatched amount.; review of math-grade-1 u01-3 day 11,written,no
+math-grade-3,u01-2,7,model,Matching pairs: the extras are how many more,review of math-grade-2 u01-2 [Matching pairs: the extras are how many more]; planned only. Line up day 7 tray quantities and isolate the excess.; review of math-grade-1 u01-2 day 9,written,
+math-grade-3,u01-2,7,routine,Sort graph questions by what they ask,review of math-grade-2 u01-2 [Sort graph questions by what they ask]; planned only. Day 7 compare question language and select quantities before calculating.; review of math-grade-2 u01-2 day 11,written,
+math-grade-3,u01-2,5,model,Scaled common-zero bars,"Draw in equal steps of 2, 5 or 10. Day 5 align one keyed pile per space and label the counts. Day 6 students label axes.; Equal intervals represent fixed groups. Locate half steps.",written,
+math-grade-3,u01-2,6,routine,Dated graph portfolio and feedback,"Save original day 6 work, give private feedback day 7, retain dated day 8 revision and score once on day 21. Keep unscored defense and teaching graphs separate.; Keep two first graphs with later written cues and dated revision for day 21.",written,
+math-grade-3,u01-2,5,case,Day 5 add bars to the kept picture graph,"review of math-grade-3 u01-1 [Day 4 swirls zigzags waves practice]; planned only. Keep the picture counts 16,22,8 and make the bar version on day 5.; review of math-grade-3 u01-1 day 4",written,
+math-grade-3,u01-2,5,case,Day 5 bar labeling and scale contrasts,"Keep the wrong 0,2,4,8 and right 0,2,4,6 on equally spaced ticks. Teach the halfway point 15 between 10 and 20. Reserve 5,75,95 for E5.; Repeat twos and locate 15 on a tens strip.",written,
+math-grade-3,u01-2,6,case,Day 6 two practice scales,25 and 45 fit by fives at 5 and 9 spaces. They end halfway from 20 to 30 and from 40 to 50 by tens. Separate from item 1 and E6.; Place Near and Far on grids counting by five and ten.,written,
+math-grade-3,u01-2,6,case,Assessment item 1 independently saved graphs,"Reserved 20,30,10,40. Picture key of 5 gives 4,6,2,8 marks. Bar scale of 10 gives 2,3,1,4 spaces. First drawing day 6, feedback and revision days 7 and 8, score day 21.; Unaided first pair on supplied grids. Feedback day 7 and revision day 8.",written,
+math-grade-3,u01-2,7,case,Day 7 compare two trays and two scaled bars,"Required retrieval: 9 minus 6 = 3. Practice bars by twos: 32 minus 20 = 12, six intervals. Preserve more and fewer wordings.; Identify the common length and count the unmatched steps by twos.",written,
+math-grade-3,u01-2,8,case,Day 8 combine before compare,"Required red and blue retrieval: 7+5 minus 8 gives 4. On practice bars by fives, 15+25 is five fewer than 45. Partners pose the reverse wording.; Join stamps and tags and compare with clips.",written,
+math-grade-3,u01-2,5,case,E5 reordered toy-parts bars,"Reserved wheels 19 dots, axles 15, cabs 1 at five per dot. Bars in cabs, axles, wheels order end at 5,75,95 on a scale of ten. Counts lie halfway through spaces 1,8,10.; Change units and track the row names on Toy Parts.",written,
+math-grade-3,u01-2,6,case,E6 ten-space kit scale defense,"Reserved 80 hooks and 100 rings. Only scale ten fits, eight and ten spaces. Do not show a fixed-capacity choice in practice.; Check the largest count against the last tick.",written,
+math-grade-3,u01-2,7,case,E7 smooth-label match-up,Reserved 62 embossed and 36 smooth labels on a scale of two. The gap is 26 labels. Counting just 13 intervals is A. Joining the supplies gives 98 (C).; Find the amount needed to equalize two stocks.,written,
+math-grade-3,u01-2,8,case,E8 six bars of painted tabs,"Reserved by twos: rust 34, gold 58, lime 46, teal 66, gray 42, blue 38. Rust and gold give 92, or 50 more than gray. Counting 25 intervals is A. Adding to get 134 is C.; Select the relevant three counts independently.",written,
+math-grade-3,u01-2,6,case,Scale and comparison repair stock,"Day 6 expand and label the 25 and 45 practice counts within two five-minute repairs. Day 7 fill 86 and 88 between 84 and 90. Day 8 compare 76 and 56 by twos: ten intervals, 20 objects. Day 9 compare eight pairs with three: ten extra objects.; Restore nine equal five-unit steps and expand five marks.",written,
 math-grade-3,u01-3,,term,equal groups,Groups with the same number of objects in each. Day 9 compare the contents of several groups.,planned,yes
 math-grade-3,u01-3,,term,groups of,"Day 9. Say the number of groups first, then the amount in one.",planned,yes
 math-grade-3,u01-3,,term,multiply,Day 11. Find the total in equal groups. Read the group count and group size.,planned,yes
@@ -257,7 +257,7 @@ math-grade-3,u01-5,,case,Day 22 groups repair contrasts,"Eight sevens make 56, n
 math-grade-3,u01-5,,case,Day 22 scale transfer and fresh retries,"A: 85 rivets at five per mark give 17 marks. A bar spanning 14 spaces of five represents 70 parts. B: restore 44,46,48 between 42 and 50. Separate retries: 44 spacers at two per mark give 22 marks, 18 steps of five give 90, and the missing ticks from 55 to 70 are 60 and 65.",planned,
 math-grade-3,u01-5,,case,Day 22 comparisons transfer and fresh retry,"Flags 52, sashes 48, cones 64 by twos. One-step gap 16. Join then compare gives 36. Use just the missed more or fewer direction. Spare fins 78, tips 54, caps 92: gaps 38 and 40 respectively.",planned,
 math-grade-3,u01-5,,case,Day 22 groups and turn transfer and retries,"Give only 9×11 for an invented story. For other slips, nine cabinets of eleven give 99. Covered six-by-fifteen tray keeps 90. Spare six frames of sixteen give 96 and a covered six-by-thirteen tray keeps 78. Give only the missed prompt.",planned,
-math-grade-3,u01-1,,material,Paper category cards,"Day 2: children sort classroom fittings by category, tally them and use the same cards to check two graphs.",planned,
+math-grade-3,u01-1,2,material,Paper category cards,"Day 2: children sort classroom fittings by category, tally them and use the same cards to check two graphs.; One set of 20 per pair.",written,
 math-grade-3,u01-3,,term,tape diagram,"review of math-grade-2 u01-3 [tape diagram], planned only. Day 10: lengths stand for amounts. Equal parts show groups of the same size.",planned,yes
 math-grade-3,u01-3,,material,Paper story-and-diagram cards,Day 10: a child reads the story card and builds or labels its equal-part drawing.,planned,
 math-grade-3,u01-3,,material,Paper story-and-equation cards,review of math-kindergarten u04-4 day 78 [Expression and equation cards]. Day 14: write an equation for the story before turning over its matching card.,planned,
@@ -348,7 +348,7 @@ math-grade-3,u02-3,,case,Day 38 fresh unit square and cover routes,"Reserve a on
 math-grade-3,u02-3,,case,Day 38 fresh area labels and product proof routes,"Reserve two strips of twelve sharing one cell, 23 in the named unit. Separate 3 × 22 rectangle, 66 square units, for the requested component.",planned,
 math-grade-3,u02-3,,case,Day 38 fresh context and factor routes,Use 5-by-19-foot notice board for 95 square feet or 2 × 37 for 74 square units with matching factors.,planned,
 math-grade-3,u02-3,,case,Day 38 fresh composite and missing width routes,"Step base 18 by 1 and upper part 11 by 2, area 40. Width uses 19 cm with 4 and 6 known, leaving 9 cm. Separate area retry 16 × 2 + 2 × 4 = 40 square centimeters.",planned,
-math-grade-3,u01-1,,routine,Show each answer on paper,Each child holds up a written response or marks a page. Scan all answers before the next step. Recheck a corrected practice response. Keep independent assessment marks private.,planned,
+math-grade-3,u01-1,1,routine,Show each answer on paper,Each child holds up a written response or marks a page. Scan all answers before the next step. Recheck a corrected practice response. Keep independent assessment marks private.; Scan every sheet and recheck corrections.,written,
 math-grade-3,u01-3,,case,Day 10 equal-group story card tapes,"Nia has four envelopes of eight slips, 32. Omar has five bundles of seven strips, 35. Ana has six jars of five clips, 30. Label one tape per story.",planned,
 math-grade-3,u01-3,,case,Day 13 practice tape with five parts of nine,Five equal parts of nine give 45. Read the same equality both ways. Keep the nine sevens model separate.,planned,
 math-grade-3,u01-4,,case,Day 17 array practice cards,"Build from narrated orders before checking A, B and C. Five rows of eight give 40, seven of three give 21 and three of six give 18.",planned,
@@ -1306,3 +1306,24 @@ math-grade-3,u08-3,,case,T148 category slips,"Paired inward views, square stamp 
 math-grade-3,u08-3,,case,T148 boundary slips,"Step 54 cm, panel 38 units and final piece 13 cm.",planned,
 math-grade-3,u08-3,,case,T148 comparison slips,Narrower replacement with 34 around or longer replacement covering 54.,planned,
 math-grade-3,u08-3,,case,T148 central tab,Outside length 28 including the exposed tab.,planned,
+math-grade-3,u01-1,1,routine,Trace one category across two graphs,review of math-grade-2 u01-2 day 10,written,
+math-grade-3,u01-1,1,skill,Pose and answer a question across matching graphs,review of math-grade-2 u01-2 day 11,written,
+math-grade-3,u01-1,2,routine,"One tally per object, then audit the tray",review of math-grade-2 u01-2 day 7,written,
+math-grade-3,u01-1,2,skill,Graph a sorted collection in two forms,Use the same labels and counts twice.,written,
+math-grade-3,u01-1,2,skill,Skip-count by fives and tens,review of math-grade-2 u05-2 day 82,written,
+math-grade-3,u01-1,2,skill,Write equal addends for rows,review of math-grade-2 u08-2 day 137,written,
+math-grade-3,u01-1,3,case,Paper shapes in three displays,"Read the Picture Key with separate units of five, ten and two.",written,
+math-grade-3,u01-1,3,case,Nineteen-cell repair,Restore consecutive whole numbers from zero.,written,
+math-grade-3,u01-1,3,skill,Read a scaled picture graph,Use the key belonging to the row before counting.,written,
+math-grade-3,u01-1,4,case,Fifteen paired marks,Distinguish fifteen groups from two per group.,written,
+math-grade-3,u01-1,4,skill,Complete and explain a scaled picture graph,Write a caption and use pairs to compare rows.,written,
+math-grade-3,u01-2,5,case,Thirteen paired marks,Separate group count from objects per mark.,written,
+math-grade-3,u01-2,5,skill,Translate keyed counts into scaled bar lengths,Carry each count to the tick or halfway point it names.,written,
+math-grade-3,u01-2,6,skill,Choose and justify a bar scale,Test capacity and exact placement of both endpoints.,written,
+math-grade-3,u01-2,7,case,Axis repair from 84 to 90,Label two intermediate ticks at 86 and 88.,written,
+math-grade-3,u01-2,7,skill,Compare scaled bars in both directions,Read lengths in objects before stating the gap.,written,
+math-grade-3,u01-2,8,case,Scaled repair bars at 76 and 56,Count ten spaces and twenty objects.,written,
+math-grade-3,u01-2,8,routine,Bracket the counts to join,Line up the combined length at zero before measuring the gap.,written,
+math-grade-3,u01-2,8,skill,Solve a two-step comparison from scaled bars,Join two named categories and compare in objects.,written,
+math-grade-3,u01-2,8,skill,Two-step addition and subtraction,review of math-grade-2 u02-4 day 34,written,
+math-grade-3,u01-1,3,term,scaled picture graph,One picture can stand for a group. Read its value in the key.,written,yes
