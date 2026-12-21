@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Collect original work before opening the teacher key.
 ---
-# Private answer stub
+# Answer stub
 
 Name ___________
 
