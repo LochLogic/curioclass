@@ -13,4 +13,3 @@ from_day,to_day,what,where,minutes,error,note
 5,6,s01-E3b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
 5,6,s01-E4,repair,0,C,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
 5,6,s01-E5,repair,0,D,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
-6,8,s01-X6a s01-X6b s01-X6c s01-X6d s01-X6e,On your own: Shelf repair,6,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
