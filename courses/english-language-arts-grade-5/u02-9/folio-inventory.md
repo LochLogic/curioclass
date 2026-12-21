@@ -23,11 +23,11 @@ Correction I still need to finish ____________________________________
 
 Date set aside for that work ______________________________________
 
-<div style="page-break-before: always"></div>
+<div style="column-count: 2; column-gap: 0.3in">
 
 ## My story, research and other writing
 
-Look for your revised story from day 77, research from days 53 and 78, and saved files from days 78 and 79. Keep your short and longer pieces together.
+Find your day 77 story, research from days 53 and 78, and files from days 78 and 79.
 
 - <!-- item: s02-A80A --> Scored from saved typing and publication. Write nothing here.
 - <!-- item: s02-A80D --> Scored from orientation and sequence in the closing story record. Write nothing here.
@@ -40,11 +40,9 @@ Look for your revised story from day 77, research from days 53 and 78, and saved
 - <!-- item: s02-A80C --> Scored from saved notes, source explanation and list. Write nothing here.
 - <!-- item: s02-A80I --> Scored from saved writing across the unit. Write nothing here.
 
-<div style="page-break-before: always"></div>
-
 ## My essay and editing card
 
-Use your day 67 essay, day 62 heading choice and work from days 64 and 65.
+Find your day 67 essay, day 62 heading and work from days 64 and 65.
 
 - <!-- item: s02-A80Q1 --> Scored from opening and groups in the day 80 essay record. Write nothing here.
 - <!-- item: s02-A80Q2 --> Scored from evidence and explanation in the day 80 essay record. Write nothing here.
@@ -59,11 +57,9 @@ Use your day 67 essay, day 62 heading choice and work from days 64 and 65.
 - <!-- item: s02-A80U4 --> Scored from marked title in the editing card. Write nothing here.
 - <!-- item: s02-A80U5 --> Scored from spelling checked with a reference in the editing card. Write nothing here.
 
-<div style="page-break-before: always"></div>
-
 ## My reading and word meanings
 
-Find your word page from day 48 and summary from day 49. Look for your story and language work from days 58 and 60.
+Find your day 48 word page, day 49 summary and day 58 and 60 language work.
 
 - <!-- item: s02-A80J --> Scored from saved cold information summary. Write nothing here.
 - <!-- item: s02-A80K --> Scored from saved technical and multiple-meaning word record. Write nothing here.
@@ -77,11 +73,9 @@ Find your word page from day 48 and summary from day 49. Look for your story and
 - <!-- item: s02-A80X1 --> Scored from saved adage explanation. Write nothing here.
 - <!-- item: s02-A80X2 --> Scored from saved idiom sentence. Write nothing here.
 
-<div style="page-break-before: always"></div>
-
 ## My reading aloud and discussion
 
-Look for your reading record from day 66 or a later turn, your day 75 word work and discussion records from days 54, 61 and 75.
+Find your day 66 or later reading record, day 75 word work and discussion records from days 54, 61 and 75.
 
 - <!-- item: s02-A80M1 --> Scored from purpose and meaning in the closing reading record. Write nothing here.
 - <!-- item: s02-A80M2 --> Scored from prose and poetry rereading in the closing reading record. Write nothing here.
@@ -94,3 +88,5 @@ Look for your reading record from day 66 or a later turn, your day 75 word work 
 - <!-- item: s02-A80T2 --> Scored from discussion role and agreement. Write nothing here.
 - <!-- item: s02-A80T3 --> Scored from linked question and reply. Write nothing here.
 - <!-- item: s02-A80T4 --> Scored from discussion conclusion. Write nothing here.
+
+</div>
