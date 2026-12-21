@@ -317,6 +317,7 @@ s06-X55,Ari went first.,,,B,Accept a link between lid security and keeping or lo
 s06-X56,It sank.,,,C,"Accept any question about an unknown in the story, including a question sign linked to a detail."
 s06-X57,"Not, Jo got no extra space.",,,F,Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
 s06-X57,"Not, only Jo moved it.",,,J,Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
+s06-X57,Not.,,,F,The other pile read aloud from the mats. Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
 s06-X58,Points only at the blocked pencil.,,,D,"Accept any feasible change that opens a reach, including going around. Read the trace or private account."
 s06-X59,Same number because the ends match.,,,E,Accept indicating scarves or joining three pairs with two scarves left. Counts optional.
 s06-X60,Have clear aisles.,,,H,"Accept any workable action toward clearing the aisle, including sliding bags under desks."
@@ -348,6 +349,7 @@ s06-X64d,It is closed.,,,C,"Unscored private retry, one assigned panel only. Acc
 s06-X64e,It is torn.,,,D,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any workable repair counts."
 s06-X64f,They tie because the pictures take up about the same space.,,,E,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Accept paired pictures with the extra heart shown."
 s06-X64g,Not because only one clerk moved.,,,J,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Cover the placement before the reason."
+s06-X64g,Not.,,,J,"The other pile read aloud from the mats. Unscored private retry, one assigned panel only. Cover the placement before the reason."
 s06-X64h,Only the clerk matters.,,,F,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Credit both users even after a misplaced mark. Count a shared error once."
 s06-X64h,Only one moved the lamp.,,,J,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Credit both users even after a misplaced mark. Count a shared error once."
 s06-X64i,Clerk alone.,,,G,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
