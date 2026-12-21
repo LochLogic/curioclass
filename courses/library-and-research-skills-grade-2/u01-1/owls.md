@@ -4,7 +4,7 @@ course: library-and-research-skills-grade-2
 unit: 1.1
 version: draft
 credit: Curio Class
-teacher_note: Read the two made-up pages and the assigned prompt aloud. Use just the matching row.
+teacher_note: Read the two made-up pages and the assigned prompt aloud. For the guide or thought row, read “When do owls hunt?” and “Which owl will I like best next year?” Use just the matching row.
 ---
 # One more try
 

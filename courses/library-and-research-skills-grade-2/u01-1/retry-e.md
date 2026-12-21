@@ -12,6 +12,6 @@ teacher_note: Cut apart before use. Give only the assigned try.
 
 
 
-Where is the jar compared with both things?
+Is there a gap or do they touch? Tell about the jar and the brush, then the jar and the rag.
 
 ________________________________
