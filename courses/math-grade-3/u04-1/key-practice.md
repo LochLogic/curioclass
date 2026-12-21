@@ -11,6 +11,6 @@ Reveal only the current practice after attempts. Packets give six threes. The ro
 
 Sharing fifteen across three gives five each. Twelve across four gives three each. Sixteen across two gives eight each. Ten across five gives two each.
 
-Caption Pairs gives two per tray in both sharing cases. Grouping gives four trays and six trays respectively. Buttons give three per strip or three strips. Counters give eight per mat or eight mats.
+The five pairs on scrap paper give two per tray when ten clips go among five trays, and five trays when they are packed in pairs. The twelve dots on Caption Pairs give two per tray among six trays and six trays when packed in pairs. Buttons give three per strip or three strips. Counters give eight per mat or eight mats.
 
 Story Sort gives 12 ÷ 3 = 4 snaps per cuff, 10 ÷ 2 = 5 pairs, 16 ÷ 2 = 8 hooks per rail and 15 ÷ 5 = 3 posts.

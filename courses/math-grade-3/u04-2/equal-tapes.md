@@ -10,7 +10,7 @@ teacher_note: Hide one label per tape. Use the stars together.
 
 Invented for practice.
 
-Eight stars on four equal strips.
+Twelve stars on four equal strips.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="20mm" viewBox="0 0 140 20" role="img" aria-label="Tape with equal parts" fill="none" stroke="black" stroke-width=".4"><rect x="3.0" y="2" width="32.0" height="15"/><rect x="35.0" y="2" width="32.0" height="15"/><rect x="67.0" y="2" width="32.0" height="15"/><rect x="99.0" y="2" width="32.0" height="15"/></svg>
 
