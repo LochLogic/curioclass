@@ -1124,3 +1124,68 @@ s05-P91-12,311,,,L,Follow each new unit to the next place.
 s05-P91-13,465,,,M,Trade a hundred and a ten before removing.
 s05-P91-6,22 cards per packet,,,D,The tally counts packets.
 s05-P91-9,12,,,H,Stops before the join.
+s06-X92,"Widths two, four and three called thirds.",,,A,Areas differ.
+s06-X93,4/1,,,C,Reverses part size and count.
+s06-X94,Only the straight piece can count.,,,B,Judges by outline.
+s06-X95,8/5,,,C,Reverses part size and count.
+s06-X96,Six strokes with gaps.,,,Q,Leaves gaps.
+s06-X97,Six marks including both ends.,,,E,Counts marks instead of spaces.
+s06-X98,1/2 at zero.,,,D,Counts zero as a landing.
+s06-X98,Two given ticks make two parts.,,,E,Counts marks instead of spaces.
+s06-X99,Six jumps because zero counts as one.,,,D,Counts zero as a landing.
+s06-X100,Five shorter jumps after one.,,,F,Changes step size after one.
+s06-X101,1/2,,,I,Reverses a whole name.
+s06-X102,1 at space fourteen by counting zero.,,,D,Counts zero as a landing.
+s06-X103,Eight eighths exceeds three thirds because eight is bigger.,,,G,Judges by numerator alone.
+s06-X104,3/8,,,H,Changes only the denominator.
+s06-X105,Two fourths goes farther because two exceeds one.,,,G,Judges by numerator alone.
+s06-X106,1/4 for four wholes.,,,I,Reverses a whole name.
+s06-X107,5/8 < 2/8 despite five covering more.,,,L,Reverses the sign.
+s06-X108,4/4 < 2/4 despite the left side filling more.,,,L,Reverses the sign.
+s06-X109,3/3 < 3/6 because six is greater.,,,J,Orders by denominator.
+s06-X110,Keep > because eight is bigger.,,,J,Orders by denominator.
+s06-X110,Keep > because the first ink is longer.,,,K,Changes the whole.
+s06-X111,4/8 exceeds 4/4 because eight is greater.,,,J,Orders by denominator.
+s06-X111,Accurate shading with 7/8 < 4/8.,,,L,Reverses the sign.
+s06-X112,Four and six called halves.,,,A,Areas differ.
+s06-E1,Six unequal areas labeled 1/6.,,,A,Areas differ.
+s06-E1,Rejects equal areas solely for different shapes.,,,B,Judges by outline.
+s06-E2a,6/1 for one share.,,,C,Reverses part size and count.
+s06-E2b,6/5 for five sixths.,,,C,Reverses part size and count.
+s06-E3a,Zero labeled 1/8.,,,D,Counts zero as a landing.
+s06-E3a,Eight marks including the ends.,,,E,Counts marks instead of spaces.
+s06-E3b,The first length ends at zero because counting starts there.,,,D,Counts zero as a landing.
+s06-E4,Shorter jumps beyond one.,,,F,Changes step size after one.
+s06-E5a,6/8 placed farther because six exceeds three.,,,G,Judges by numerator alone.
+s06-E5b,Six parts must exceed three.,,,G,Judges by numerator alone.
+s06-E6,1/6,,,H,Changes only the denominator.
+s06-E7a,1/5,,,I,Reverses a whole name.
+s06-E7b,Counts zero and places 8/2 one half early.,,,D,Counts zero as a landing.
+s06-E8a,4/6 > 5/6 despite showing less on the left.,,,L,Reverses the sign.
+s06-E8b,Different whole lengths tell me which is larger.,,,K,Changes the whole.
+s06-E8c,Eighths are larger because eight exceeds four.,,,J,Orders by denominator.
+s06-E8c,Writes > despite showing less on the left.,,,L,Reverses the sign.
+s06-E8d,My line shows eight is bigger so eighths are longer.,,,J,Orders by denominator.
+s06-E8e,The longer shading proves it.,,,K,Changes the whole.
+s06-E9a,30,5*6,30,M,Uses a nearby fact.
+s06-E9b,486,54*9,486,N,Multiplies instead of dividing.
+s06-E10a,515,500+10+5,515,O,Loses exchanges.
+s06-E10b,582,500+80+2,582,P,Takes smaller from larger by column.
+s06-T114-A,Yes because there are four.,,,A,Areas differ.
+s06-T114-B,No because shapes differ.,,,B,Judges by outline.
+s06-T114-C,8/2,,,C,Reverses part size and count.
+s06-T114-D,1/4 at zero.,,,D,Counts zero as a landing.
+s06-T114-E,Three marks.,,,E,Counts marks instead of spaces.
+s06-T114-F,Shrinks the last jump.,,,F,Changes step size after one.
+s06-T114-G,Four eighths reach farther because four exceeds two.,,,G,Judges by numerator alone.
+s06-T114-H,1/8,,,H,Changes only the denominator.
+s06-T114-I,1/3,,,I,Reverses a whole name.
+s06-T114-J,2/8 is larger because eight exceeds three.,,,J,Orders by denominator.
+s06-T114-K,Yes because the first shading is longer.,,,K,Changes the whole.
+s06-T114-L,2/6 > 3/6,,,L,Reverses the sign.
+s06-T114-M,35,,,M,Uses a nearby fact.
+s06-T114-N,384,,,N,Multiplies instead of dividing.
+s06-T114-O,314,,,O,Loses exchanges.
+s06-T114-P,563,,,P,Takes smaller from larger by column.
+s06-T114-Tool,Unequal wholes show which fraction is greater.,,,K,Changes the whole.
+s06-T114-Design,Unequal regions labeled thirds.,,,A,Areas differ.
