@@ -4,7 +4,7 @@ session log,1,1 2 3 4 5 6 7 8,unit 1 teacher folder,room,courses/social-and-emot
 first circle,1,1,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/readiness.md Keep covered until its turn.,no
 family note,8,8,unit 1 teacher folder,student,courses/social-and-emotional-learning-grades-k-to-2/u01-1/family.md Keep covered until its turn.,no
 helper pictures,1,1 2 3 4 8 22,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/helpers.md Keep covered until its turn.,no
-talk turn card,1,1 2 3 4 8 22,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
+talk turn card,1,1 2 3 4 8 22 52,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Keep covered until its turn.,no
 request cue,1,1 2,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/request.md Keep covered until its turn.,no
 zipper picture,2,2 3,unit 1 teacher folder,room,courses/social-and-emotional-learning-grades-k-to-2/u01-1/zipper.md Keep covered until its turn.,no
 school stories,3,3,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/needs.md Keep covered until its turn.,no
@@ -31,7 +31,7 @@ door scene,7,7,unit 1 teacher folder,room,courses/social-and-emotional-learning-
 step pictures,8,8,unit 1 teacher folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/repair.md Keep covered until its turn.,no
 smooth spoon,1,1 2 3 4 8 21,supply tray,room,Pass seated.,no
 puppets,1,1 2 3 4 5 6 7 8,supply tray,pair,Two for demonstration and folded paper for pairs.,no
-paper talking object,1,1 2 3 4 8 22,supply tray,pair,Use for handoffs.,no
+paper talking object,1,1 2 3 4 8 22 51 52,supply tray,pair,Use for handoffs.,no
 crayons,4,4 5 6 7 8,supply tray,student,Gather before moving.,no
 balloon family note,20,20,unit 2 folder,student,courses/social-and-emotional-learning-grades-k-to-2/u02-1/family.md ,no
 feelings class sheet,9,9 10 11 12 13 14 15 16 17 18 19 20,unit 2 folder,room,courses/social-and-emotional-learning-grades-k-to-2/u02-1/record.md ,no
@@ -43,7 +43,7 @@ Feelings faces,9,9 10 20,unit 2 folder,student,"courses/social-and-emotional-lea
 Story words,9,9 10,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/because.md Point along the frame. ___ feels ___ because ___.,no
 Jo at the show,10,10 11 12,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/stage.md The toy bird vanishes. Jo looks down. The bird comes back. Jo grins. Keep the curtain still.,no
 Under the lid,11,11,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-1/lid-story.md Sol finds an empty space in the puzzle. Paz finds the piece under the lid. Cut across for two panels.,no
-Calm steps,12,12 13 15 16 17 18 19 20,unit 2 folder,student,"courses/social-and-emotional-learning-grades-k-to-2/u02-2/calm.md Stop, breathe. Cut a spare copy apart for loose cues. Hide before exits.",no
+Calm steps,12,12 13 15 16 17 18 19 20 52,unit 2 folder,student,"courses/social-and-emotional-learning-grades-k-to-2/u02-2/calm.md Stop, breathe. Cut a spare copy apart for loose cues. Hide before exits.",no
 Paper figure,12,12 13 14 15 18 19 20,unit 2 folder,student,courses/social-and-emotional-learning-grades-k-to-2/u02-2/figure.md Cut out a silent figure. The adult holds and voices a separate copy.,no
 Game pictures,12,12 13 14,unit 2 folder,room,"courses/social-and-emotional-learning-grades-k-to-2/u02-2/game.md Cut apart. Use the spinner, then the stuck lid. Save the fallen tower and upset puppet for day 14.",no
 Tower endings,14,14,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u02-2/build.md Stack a block again. Sweep the blocks away.,no
@@ -75,9 +75,9 @@ center mats,15,15 16 17 18 20,table tray,student,Two on day 18.,no
 picture books,15,15 16,table tray,student,One familiar book.,no
 paper trays,9,9 10 11 12 13 14 15 16 17 18 19 20,table tray,group,Collect slips privately. Use extras for center supplies.,no
 enclosed sand timers,16,16 17 18,table tray,group,Use intact timers or an adult end cue.,no
-privacy covers,15,15 18 19 20 21 22,table tray,student,Fold scrap paper. Open toward adult.,no
-drawing crayons,11,11 14 15 16 18 19 20 21 22,table tray,student,Stow before moving.,no
-scrap sheets,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22,table tray,student,Sketch missing art with the same clues.,no
+privacy covers,15,15 18 19 20 21 22 51 52,table tray,student,Fold scrap paper. Open toward adult.,no
+drawing crayons,11,11 14 15 16 18 19 20 21 22 51 52,table tray,student,Stow before moving.,no
+scrap sheets,9,9 10 11 12 13 14 15 16 17 18 19 20 21 22 51 52,table tray,student,Sketch missing art with the same clues.,no
 Mina review,9,9,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-2/model.md Optional review. Give full directions.,no
 turn review,9,9,unit 2 folder,pair,courses/social-and-emotional-learning-grades-k-to-2/u01-1/turn.md Optional review. Give full directions.,no
 mid-year sheet,21,21 22,check folder,room,Private roster grid and session log. Discard with Calm strip after day 22.,no
@@ -90,7 +90,7 @@ Being me class sheet,23,23 24 25 26 27 28 29 30,Private teacher folder,room,,no
 Being me teaching log,23,23 24 25 26 27 28 29 30,Private teacher folder,room,Tick parts taught and name any part cut. Keep separate from child records.,no
 Before reaching,23,23 24 25 26 27 28,Private teacher folder,room,The figure is about to reach for a dropped pencil. Show what the figure can do before reaching.,no
 Mara and the Cup,23,23 24,Covered table packet,pair,Mara folds a neat paper tray. She picks a snail picture. “I wonder about snails.” Bump! She breaks a cup. Read the endings separately. “I bumped the cup.” “It fell by itself.” Only an adult handles the pieces. Mara may wait for another cup.,no
-Being Me Scene Cards,23,23 24 25 26,Covered table packet,pair,"Cut apart. Name good at, choose and draw, true action, cost. Remove the choice model before private work. Keep all cues out of independent checks.",no
+Being Me Scene Cards,23,23 24 25 26 52,Covered table packet,pair,"Cut apart. Name good at, choose and draw, true action, cost. Remove the choice model before private work. Keep all cues out of independent checks.",no
 Strengths page,23,23 24,Covered table packet,student,Model on a separate copy. Fold a blank cover over the drawing. Offer a puppet. Use fresh copies for retries. Children keep their work.,no
 I like,23,23 24 25 30,Covered table packet,student,Model on a separate copy. Fold a blank cover over the drawing. Offer a puppet. Use fresh copies for retries. Children keep their work.,no
 Pictures to study,23,23 24 25,Covered table packet,student,Cut into rows. Snail and leaf for Mara. Cloud and train for the private choice. Boat and leaf for a retry. Shell and star on day 25.,no
@@ -102,7 +102,7 @@ Kit,24,24,Covered table packet,student,Use above the half slip. Read both action
 Paz,25,25,Covered table packet,student,Use the bottom row with the half slip. Read the two bubbles evenly.,no
 A new climb,26,26,Covered table packet,pair,The climber wants to go up. An adult is nearby. Keep the climb on paper.,no
 A Hop for Sol,26,26,Private teacher folder,room,"Sol wants one hop. Sol tries again and again but keeps taking a step. A friend says, “Keep it small.” Sol tries a small hop. This time both feet leave the ground together.",no
-Work time cards,26,26 27 30,Covered table packet,pair,"Cut apart. I can try, then ask. Practice and help. Keep the cards hidden from day 28 through the check.",no
+Work time cards,26,26 27 30 52,Covered table packet,pair,"Cut apart. I can try, then ask. Practice and help. Keep the cards hidden from day 28 through the check.",no
 Two paper jobs,27,27,Covered table packet,pair,The envelope will not close. The paper animal tips over. Cut around the animal and leave extra paper below its feet to fold. Use a folded scrap for the envelope.,no
 Jo,26,26,Covered table packet,student,Cut the sail loose. Put the two portraits away from the boat. Cover the drum until the last turn.,no
 Bea,27,27,Covered table packet,student,Show the stuck pad and separate art teacher portrait.,no
@@ -130,7 +130,7 @@ Kind hearts / Corazones amables,38,38,Covered table packet,student,Send on day 3
 The Last Swing,31,31 32 33,Covered table packet,pair,"Read one panel at a time. Ren reaches for a ride. Kit sits beside the swing, holding a scraped knee and reaching for the bench.",no
 Tower and spill,31,31 32,Teacher folder,room,Cover the second panel until day 32. Match the puppet to a face.,no
 Paper parade,32,32,Covered table packet,group,Stand the cut figure against the flags for the live parade. Cover the flags with scrap paper.,no
-Reading others cards,31,31 32,Covered table packet,pair,"Hold up, then pass to pairs. Turn over before independent work. A grown-up can help too.",no
+Reading others cards,31,31 32 52,Covered table packet,pair,"Hold up, then pass to pairs. Turn over before independent work. A grown-up can help too.",no
 Dropped tray,33,33,Covered table packet,pair,Mina dropped a tray. Her lips tremble. Ren reaches as a cup rolls away.,no
 Mina at the slide,31,31,Covered table packet,student,Use beside the half slip. Draw a face in the blank circle and link it to a clue.,no
 Going out,32,32,Covered table packet,student,Use the two clouds on the same sheet. Name each person and both objects.,no
@@ -226,3 +226,9 @@ play review turn,39,39 40 41 45,Covered play folder,room,Reuse u01-1/turn. Read 
 play review calm,39,39 40 41 42 43 44 45 46 50,Covered play folder,room,Reuse u02-2/calm. Read aloud or use the puppet bridge.,no
 play review faces,42,42 43 46 47,Covered play folder,room,Reuse u02-1/faces. Read aloud or use the puppet bridge.,no
 play review look,42,42 46 47,Covered play folder,room,Reuse u04-1/look. Read aloud or use the puppet bridge.,no
+year-end sheet,51,51 52,check folder,room,Dated paper grid with one column per step and Heard. Destroy after day 52.,no
+flight page,51,51 52,check folder,student,One pictured sheet in d051.md. Keep covered. Return on day 52.,no
+folded flight puppets,51,51 52,check folder,student,Sketch a face on folded paper. Make a spare for the adult.,no
+flight key,51,51,check folder,room,Teacher copy d051-key.html only.,no
+garden page,52,52,check folder,student,Show one picture on d052.md only at the exit.,no
+garden key,52,52,check folder,room,Teacher copy d052-key.html only.,no
