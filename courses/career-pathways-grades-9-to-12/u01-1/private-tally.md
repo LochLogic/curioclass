@@ -7,7 +7,7 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private tally
+# My tally • 10 and 11
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 

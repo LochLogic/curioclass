@@ -7,9 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private career plan • 1
+# My career plan • 1
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
+
+Keep this page private.
 
 Need or question __________________________________________
 

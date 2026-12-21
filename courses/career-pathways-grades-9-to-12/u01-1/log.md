@@ -7,11 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private career plan • 6
+# My career plan • 6
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
 
-## Private trial record • detach on day 5
+## Trial record • detach on day 5
 
 Keep this sheet folded with you. On school days 9 to 13, try both habits even when this class does not meet. Recall the sequence before looking. Check against a list. Date each row. Record what you did and what changed for each habit. Mark missed trials. Label invented entries separately.
 
@@ -29,7 +29,7 @@ On class day 8, attach this sheet to your rating page and return both in your cl
 
 <div style="break-before:page"></div>
 
-## Private study log • 6 • Rating page
+## Study log • 6 • Rating page
 
 Recall rating and dated support __________________________________________
 
@@ -37,4 +37,4 @@ List rating and dated support __________________________________________
 
 One habit to strengthen, when and how __________________________________________
 
-Rate each as steady, uneven or just begun. Keep the draft for revision.
+Rate each as steady, uneven or just begun. Keep the draft in your closed folder for revision.

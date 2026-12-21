@@ -7,9 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private career plan • 4 and 5
+# My career plan • 4 and 5
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
+
+Keep this page private.
 
 Use your own moments or this learner.
 

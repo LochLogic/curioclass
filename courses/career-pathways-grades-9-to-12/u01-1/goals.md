@@ -7,9 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private career plan • 9
+# My career plan • 9
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
+
+Keep this page private.
 
 Use a prior plan or start here. Choose school, work or life goals. Use the practice guide if you like. Check an entry rule or trace a course sequence now if you need a completed action.
 

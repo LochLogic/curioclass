@@ -7,9 +7,11 @@ version: draft 1, not ready, not yet taught
 credit: ours
 ---
 
-# Private career plan • 2 and 3
+# My career plan • 2 and 3
 
 <style>body.student, body.student table { font-size: 12pt; } tr { break-inside: avoid; }</style>
+
+Keep this page private.
 
 Use a school example or label a fictional choice “Invented for practice.” No points for a preference. Keep the early draft. Update it after the vote.
 
