@@ -19,4 +19,4 @@ Tomb painting at Thebes, about 1386 to 1347 BCE. Pharaoh Amenhotep III sits on a
 
 After Nina de Garis Davies's 1914 painted copy, Metropolitan Museum of Art, object 15.5.1.
 
-Underline the placement clue. How does it suggest the pharaoh's importance? Whose feelings about him remain unknown?
+Underline the placement clue. Class talk, no written answer: what rank does it suggest, and whose feelings stay unknown?
