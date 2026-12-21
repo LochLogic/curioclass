@@ -7,7 +7,7 @@ credit: ours
 ---
 # Amount trial wall
 
-Enter calcium chloride mass in grams and target temperatures in °C. Mark failed and invented rows separately.
+Enter calcium chloride mass in grams and target temperatures in °C. Mark failed and invented rows separately. Keep a failed run on its own trial sheet; if its replacement needs an extra wall row, tape on a second sheet.
 
 | Team and g | Start | 2 min | 4 min | 6 min | Rise at 4 |
 | ---|---|---|---|---|--- |
