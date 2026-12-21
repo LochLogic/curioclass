@@ -5,7 +5,7 @@ unit: 4.4
 version: draft
 credit: ours
 ---
-# Private practice 52
+# Independent practice 52
 
 Made-up cases. Use one row. Fold the right column away until you try alone.
 
