@@ -7,6 +7,13 @@ credit: ours
 ---
 # Replacement observations for day 10
 
-Invented for practice. Use only for a missing trial. Keep these separate from your own observations.
+Invented for practice. Use for a missing trial or to practice a matched comparison. Keep separate from class and published observations.
 
-With equal stirring and watch times, water alone showed a few brief bubbles and stayed clear. Baking soda alone left a haze without steady bubbling. Citric acid alone cleared without steady bubbling. Both together gave a stream of bubbles and a cloudy view.
+Each open cup had 25 mL water. Each selected powder had the same portion across trials. Stirring and watch times matched.
+
+| In water | Bubbles | Clarity |
+| --- | --- | --- |
+| Water alone | A few brief bubbles | Clear |
+| Baking soda | No steady bubbling | Hazy |
+| Citric acid | No steady bubbling | Clear |
+| Both | A stream of bubbles | Cloudy |
