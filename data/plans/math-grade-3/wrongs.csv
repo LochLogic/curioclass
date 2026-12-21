@@ -381,3 +381,39 @@ s02-P32-3,42 units long.,3*14,42,A,Treats the area as a length.
 s02-P32-4,11.,6+5,11,E,Adds the two side counts.
 s02-P32-5,20 square units for the second card.,4+16,20,E,Adds side lengths.
 s02-P32-5,55 units long for the third card.,5*11,55,A,Uses a length for area.
+s02-P33-1,Both labels point along one row.,,,x,Distinguish the number of rows from the size of one row.
+s02-P33-2,"11, 11, 14.",9+2|6+5|4+10,11|11|14,x,Adds each pair. Count equal jumps.
+s02-P33-3,16 square units.,8+8,16,E,Adds side counts.
+s02-P33-3,64 units long.,8*8,64,A,Uses a length for area.
+s02-P33-4,12 square units for both.,6+6|7+5,12|12,E,Adds side counts on both frames.
+s02-P33-4,35 units long on the last frame.,7*5,35,A,Labels the area as a length.
+s02-P34-1,9 units long.,1*9,9,A,Labels a length instead of covered squares.
+s02-P34-2,"9, 9, 16.",7+2|4+5|6+10,9|9|16,x,Adds the factors. Rebuild equal groups.
+s02-P34-3,64 square units.,11*2+6*7,64,C,Counts the lower left patch twice.
+s02-P34-3,22 square units.,11*2,22,F,Keeps only the band.
+s02-P34-4,13 for the band.,10+3,13,E,Adds adjacent lengths.
+s02-P34-4,30 square units.,10*3,30,F,Omits the upper piece.
+s02-P34-5,30 units long.,18+12,30,A,Calls an area a length.
+s02-P34-5,38 square units.,9*2+4*5,38,C,Counts the bottom left twice.
+s02-P34-6,Count the squares on both sides again.,,,C,Counts covered patches twice.
+s02-P35-1,Only the bottom band is marked.,,,F,Leaves out the upper rectangle.
+s02-P35-2,"8, 10, 19.",6+2|5+5|9+10,8|10|19,x,Adds the factors. Repeat equal jumps.
+s02-P35-3,49 square units.,12*2+5*5,49,C,Counts the lower left twice.
+s02-P35-3,25 square units.,5*5,25,F,Keeps only the left square.
+s02-P35-4,65 square units.,10*3+7*5,65,C,Uses the whole band and the whole left part together.
+s02-P35-4,30 square units.,10*3,30,F,Counts only the band.
+s02-P35-5,24 square units.,8*3,24,F,Gives the first vertical block only.
+s02-P36-6,15 cm.,11+4,15,x,Adds the known part to the whole. Align the ends.
+s02-P36-7,13 square centimeters.,13*1,13,F,Counts only the band.
+s02-P36-7,28 square centimeters.,13+5*3,28,C,Counts the shared five squares twice.
+s02-P36-8,30 square centimeters.,15*2,30,F,Omits the upright.
+s02-P36-9,60 square centimeters.,14*2+8*4,60,C,Counts the lower left twice.
+s02-P36-facts,"8, 9, 17.",6+2|4+5|7+10,8|9|17,x,Adds factors. Rebuild equal groups.
+s02-P38-1,"6, 12, 13.",4+2|7+5|3+10,6|12|13,x,Adds factors. Repeat equal jumps.
+s02-P38-2,One edge marked as the area.,,,A,Uses a length for area.
+s02-P38-3,28 square units.,14*2,28,D,Counts the corners.
+s02-P38-4,12 tiles are enough.,13-1,12,B,Accepts a gap.
+s02-P38-5,14 squares of area.,13+1,14,C,Counts one patch twice.
+s02-P38-6,14 square units.,3+11,14,E,Adds adjacent lengths.
+s02-P38-7,17 units.,11+6,17,x,Adds the part to the whole.
+s02-P38-8,33 square units.,3*11,33,F,Keeps only the larger piece.
