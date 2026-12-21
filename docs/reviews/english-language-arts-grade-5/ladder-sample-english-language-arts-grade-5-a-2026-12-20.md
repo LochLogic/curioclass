@@ -99,3 +99,86 @@ The unit 2 closing claim and the section's day 77 trace can coexist with the thr
 | 111 | 0 | 2 | 0 |
 | 135 | 1 | 2 | 0 |
 | **All** | **6** | **8** | **0** |
+
+
+## Fixes applied (2026-12-20)
+
+- 80 FIRM applied. In items.csv, s02-A80C now requires the corrected 77 trace. Check dependence in 01 and protection in 03 against three individually cited facts from 02. Keep 53C, 78E, paraphrase, source lists and invention labels. Day 80 line 26 gives seven minutes and dates gaps.
+- 135 FIRM applied. Day 135 Tomorrow and section 4.2 now allow 300 minutes for two written responses and two deliveries per child at the s04 field rates, 120 more for word samples and cues, and 180 separately for the two corrected day 129 responses. This is a workload estimate. Check staffing before promising next-day feedback.
+- 12 FIRM applied. At home now uses 28 + 5 + 7 minutes. Reading, solo writing, the exchange including note revision, and the final response take 2 + 18 + 5 + 3.
+- 12 FIRM applied. The AL card at response-cards-day12.md line 36 and key-response-cards.md line 26 now include the evidence-finder. The finder points to a marked detail. Keep the actual role action for A12E2.
+- 80 FIRM applied. A80U4 requires italics or underlining for all of *Under the Shelter*. Both the wrong and the return now use AL, consistent with P65TTL. Reference use stays separate in U5.
+- 12 FIRM applied. Unit 1 error A and s01.md count four words in “The pond froze overnight.” Check punctuation separately.
+- 135 SOFT applied. The alternate on the private forms, key, section plans and 136 cue is now *overreaction*. The prior alternate occurs in A81I and A81S. Continue screening individual exposure.
+- 46 SOFT applied. Use *deconstructs*, *conforms* and *deformation* after checking logs. The suggested *reconstructs* and *formless* already occur in the grade 4 ledger. The 46 key, wrongs, slips, home dictation and handoffs agree.
+- 46 SOFT applied. Partners, Side 1 and home practice now locate what the nest heading omits. Keep both exit searches and reserve the two-source contrast for X46c.
+- 111 SOFT applied. Day 111 Return and the X109 return row route false cause to C. Compare 01 lines 452 and 456. Keep the clause, X109b comma and opinion cues distinct.
+- 111 SOFT applied. Model checking a supplied glove locator. P111N checks a walk claim against the supporting sentence on a labeled chart. On 112 return the marked claim. The two interview notes still require independent paraphrase and attribution.
+- 12 SOFT applied. A12A1 now requires both the difficulty tracking job changes and the crew's exact request. Mom's inference remains A2.
+- 12 SOFT applied. Flag oral needs during visits. Read criteria to the group after collection. Pupils select a card and the teacher confirms routing during the ten-minute retry.
+- 135 SOFT applied. Separate four-minute first turns from the short repairs and 90-second retakes on 136. Thirty missing recordings require five four-minute waves across six restored stations. Keep missing versions pending.
+
+### Key lines in pieces
+
+Scanned 476 Markdown files under the course, excluding numbered days and key-* files. One case-insensitive match, zero moves. The student novel texts/g5-u1-01.md line 1454 says “She had only a short answer” before the speaker explains the bucket route. This is narrative prose. No teacher answer appears there.
+
+### Gate and known debt
+
+The unchanged verbose course gate counted 90 lines. The final course gate counted 71 lines and exited 1. The three new lines are the missing written ledger rows for days 121, 122 and 123. Eighteen orphan findings cleared. Four more lines disappeared without a verified reprint. Day 135 now explicitly returns both day 134 Skills cues within the private conference minute.
+
+- Orphans went from 68 to 50. Restored the three section 3.9 pieces and the Water Word Card to actual lessons, linked the pump opening and the river readings, and normalized mixed path separators in six unit 4 headers. The remaining 50 are five Skills resources, 32 weekly fluency passages, 12 seasonal forms and the expressly unused g5-u2-04. The scheduled lessons use other reading copies and routines. Adding dependencies would imply use that the days do not require.
+- Six spelling findings remain. Preserve the exact archive directory in frame.md and the quoted Article 2 spelling in g5-u1-02.md. Four instances of “practises” come from the shared unit_skeleton.py template, outside this job.
+- Ten missing-ID lines remain. Plan and lesson each flag s04-X145, s04-A146A, s04-X147, s04-X148 and s04-X149. The shared registry is outside scope. A source citation cannot serve as a registered reading ID.
+- Two text-share lines remain. Plan and lesson each count 785 of 1,317 items as text-dependent, rounded to 60% against 80%. Changing the proportion requires assessment design work. Spelling, speaking and writing items retain their actual evidence requirements.
+- Four print lines are absent from this run. Both response masters on 49 and 58 now use short answer lines with numbered continuation paper. All 27 questions and both keys remain. The sandbox produced no replacement PDFs. Recheck both two-side limits and new or changed student pages on the runner. These four lines are unverified.
+- The three new status lines each say a day file has no written ledger row. They are for days 121, 122 and 123. No ledger writes were made.
+
+The same home-time issue as day 12 also affected days 9, 22, 49, 76, 116, 117, 140, 144, 146, 150 to 153, 156 and 158. Adjusted the one-adult routines. All 160 home schedules now total 30 to 40 minutes. Classroom minutes are unchanged.
+
+### For the lead: sweep
+
+- **Data.** Check unused saved-work keys against the full closing claims. See A80C, A122Z and A122AC. Compare error letters across original and carried criteria, especially A80U4. Count literal examples such as unit 1 error A. Check missing winter materials and all held water leaves against the shared registry.
+- **Section plans and pieces.** Compare role lists to retry cards and private keys. Check live alternatives for a real first speaker, an addressed reply and identical release order. Screen alternate words against earlier grades and seasons.
+- **Unit plans.** Check first recordings, short corrections and full retakes against station capacity. Budget scoring per response and delivery. Check unused home schedules against DEFAULTS.
+- **Days and materials.** Check that planned closing days actually exist. For 121 to 123, materials now distinguish early sheets from the corrected display packet, corrected caption and corrected opinion. Day 119 explicitly practices peer and panel wording before the day 120 recorded sample. The three rebuilt skeletons have no stops.
+- **Text owner.** Supply the winter three-chapter story, crop chronology, farm habitat problem and solution, chart, independent composition tasks and a different response passage. Provide an unused ending for prior readers on 83. Register the bounded park readings on 145, 146, 148, 149 and 150 and the held source-147.md with pavement-route-147.md. Link the assigned IDs, including the multiple sources in A146B and C, then check exposure before collection.
+
+### For the lead: ledger
+
+- Add written entries for day 121 (Water Word Card, final Clemente paragraphs, groups 1 to 3), 122 (corrected folio and display verification, rereading 05 line 56) and 123 (groups 4 to 6, writing record and response). Record only actual instruction or review.
+- Update the day 46 case to deconstructs, conforms, deformation. Update day 54 to geology, geophysical, geographer and the six-group live routine. Day 111 models checking a locator. Note day 119's two audiences. Replace the day 135 alternate for 136 with overreaction. Day 147 uses ventilation, imagination, reconsider.
+
+### For the lead: read again
+
+The lists include unchanged companion items scored with changed work. Versions were raised for changed items and both replacement response masters, including all 49 items on the three restored check days. Obtain an independent solve before use.
+
+- Day 12 includes `s01-A12A1`, `s01-A12A2`, `s01-A12B`, `s01-A12C`, `s01-A12D`, `s01-A12E1`, `s01-A12E2`, `s01-A12E3`, `s01-A12E4`.
+- Day 26 includes `s01-X26`, `s01-X26S1`, `s01-X26S2`, `s01-P26-cue3`.
+- Day 28 includes `s01-A28A2`, `s01-A28A3`.
+- Day 46 includes `s02-X46`, `s02-X46b`, `s02-X46c`, `s02-X46S1`, `s02-X46S2`.
+- Day 49 includes `s02-A49A1`, `s02-A49A2`, `s02-A49A3`, `s02-A49A4`, `s02-A49A5`, `s02-A49B1`, `s02-A49B2`, `s02-A49B3`, `s02-A49C1`, `s02-A49C2`, `s02-A49C3`, `s02-A49C4`, `s02-A49C5`, `s02-A49C6`.
+- Day 54 includes `s02-A54A`, `s02-A54B`, `s02-A54C1`, `s02-A54C2`, `s02-A54D1`, `s02-A54D2`, `s02-A54E`, `s02-A54F`, `s02-A54G`, `s02-X54S1`, `s02-X54S2`.
+- Day 58 includes `s02-A58A1`, `s02-A58A2`, `s02-A58A3`, `s02-A58A4`, `s02-A58B`, `s02-A58C1`, `s02-A58C2`, `s02-A58C3`, `s02-A58D1`, `s02-A58D2`, `s02-A58E1`, `s02-A58E2`, `s02-A58E3`.
+- Day 80 includes `s02-A80Q1`, `s02-A80Q2`, `s02-A80Q3`, `s02-A80Q4`, `s02-A80Q5`, `s02-A80M1`, `s02-A80M2`, `s02-A80M3`, `s02-A80D`, `s02-A80E`, `s02-A80F`, `s02-A80G`, `s02-A80H`, `s02-A80A`, `s02-A80B`, `s02-A80C`, `s02-A80I`, `s02-A80J`, `s02-A80K`, `s02-A80N`, `s02-A80O`, `s02-A80P`, `s02-A80R`, `s02-A80S`, `s02-A80W`, `s02-A80X1`, `s02-A80X2`, `s02-A80Y`, `s02-A80L1`, `s02-A80L2`, `s02-A80L3`, `s02-A80L4`, `s02-A80T1`, `s02-A80T2`, `s02-A80T3`, `s02-A80T4`, `s02-A80U1`, `s02-A80U2`, `s02-A80U3`, `s02-A80U4`, `s02-A80U5`, `s02-A80V1`, `s02-A80V2`, `s02-A80V3`.
+- Day 83 includes `sC-X83`.
+- Day 109 includes `s03-X109`, `s03-X109a`, `s03-X109b`.
+- Day 111 includes `s03-X111`, `s03-X111a`, `s03-P111N`.
+- Day 121 includes `s03-A121A`, `s03-A121B`, `s03-A121C`, `s03-A121D`.
+- Day 122 includes `s03-A122A`, `s03-A122B`, `s03-A122C`, `s03-A122D`, `s03-A122E`, `s03-A122F`, `s03-A122G`, `s03-A122H`, `s03-A122I`, `s03-A122J`, `s03-A122K`, `s03-A122L1`, `s03-A122L2`, `s03-A122M`, `s03-A122N1`, `s03-A122N2`, `s03-A122N3`, `s03-A122O`, `s03-A122P1`, `s03-A122P2`, `s03-A122P3`, `s03-A122P4`, `s03-A122Q1`, `s03-A122Q2`, `s03-A122Q3`, `s03-A122Q4`, `s03-A122Q5`, `s03-A122R`, `s03-A122S`, `s03-A122T`, `s03-A122U`, `s03-A122V1`, `s03-A122V2`, `s03-A122W`, `s03-A122X`, `s03-A122Y`, `s03-A122Z`, `s03-A122AA`, `s03-A122AB`, `s03-A122AC`.
+- Day 123 includes `s03-A123A`, `s03-A123B`, `s03-A123C`, `s03-A123D`, `s03-A123E`.
+- Day 135 includes `s04-A135A`, `s04-A135B`, `s04-A135C`, `s04-A135D`.
+- Day 147 includes `s04-X147`, `s04-X147a`, `s04-X147b`, `s04-P147-1`.
+
+### Browser check
+
+Sample B could not open the [December 29 letter, pages 1 and 2](https://www.usbr.gov/ColoradoRiverBasin/documents/SEISScopingComments/9_Colorado%20River%20Indian%20Tribes.pdf) for the requested flow and wider participation in texts/g5-u4-07.md. Sample A and the existing u4-tribal-letter row record prior support. No retry or change to that status here. Existing browser-check rows in sources.csv also retain the [declaration reproduction terms](https://digitallibrary.un.org/record/705406/files/ST_AI_189_Add-9-EN.pdf) for g5-u1-02.md and the [forest study](https://research.fs.usda.gov/iitf/projects/forest-responses-hurricanes) for the quotation, measurement start and humidity in g5-u2-02.md. No new factual source was marked checked.
+
+### Lead gate follow-up (2026-12-21)
+
+The lead confirmed that cold-a-responses.md on day 49 and cold-c-responses.md on day 58 each print on two sides with zero failures. This resolves all four print findings. The comparison counts 71 lines against 90 originally. All three new failures concern missing written ledger rows. The lesson and plan changes produced no new failures.
+
+The following existing planned entries match the lessons. Use these exact entries for promotion to written, preserving their existing notes.
+
+- Day 121, u03-8, text, `Water Word Card (g5-u3-water-words)`. Use the card for word study. Finish the three Clemente paragraphs and verify corrected recordings for groups 1 to 3.
+- Day 122, u03-9, routine, `122 component review from the corrected essay, caption, display and existing records`. Verify corrected work and the display explanation. Reread g5-u3-05 line 56 with a partner.
+- Day 123, u03-9, routine, `123 closing response and one corrected speaking score per child`. Verify groups 4 to 6, carry the first three groups once, locate the writing record and give a private retry.

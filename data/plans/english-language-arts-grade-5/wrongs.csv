@@ -48,7 +48,7 @@ s01-A9E,Welcomed.,,,I,A word meaning ignores its contextual clue.
 s01-A9F,It means going somewhere for the first time.,,,J,A morpheme is assigned the wrong meaning.
 s01-A9G1,Marks the last syllable as stressed.,,,I,A word meaning ignores its contextual clue.
 s01-A9G2,Duties of an office.,,,I,A word meaning ignores its contextual clue.
-s01-A12A1,a new line showing when people changed jobs,,,A,A copied quotation changes the source's words.
+s01-A12A1,a new line showing when people changed jobs,,,A,"The job switch is clear, but the quotation changes the original words. Check the explanation separately."
 s01-A12A2,She will check the old sheets because she found proof on them.,,,B,An inference is unwarranted by the text.
 s01-A12B,The article says everyone must get a free table.,,,BF,"A claim or right is brought in from memory or invented, not found in the text."
 s01-A12C,The chapter titles are Green Beans and Cucumbers.,,,G,Parts are listed without their relationship.
@@ -469,7 +469,7 @@ s02-A80T4,Forests are nice.,,,K,Error K in the SL.5.1d component. Apply only whe
 s02-A80U1,drips calls and wind,,,AG,Error AG in the L.5.2a component. Apply only when the response shows this error.
 s02-A80U2,after waiting we heard,,,AG,Error AG in the L.5.2b component. Apply only when the response shows this error.
 s02-A80U3,Yes Lea ... wind didnt we.,,,AG,Error AG in the L.5.2c component. Apply only when the response shows this error.
-s02-A80U4,The title is unmarked.,,,AJ,Error AJ in the L.5.2d component. Apply only when the response shows this error.
+s02-A80U4,The title is unmarked.,,,AL,The complete title needs italics or underlining. Judge reference use separately in U5.
 s02-A80U5,Under the Sheltr,,,AJ,Error AJ in the L.5.2e component. Apply only when the response shows this error.
 s02-A80V1,Both plots mean the ground.,,,Z,Error Z in the L.5.4a component. Apply only when the response shows this error.
 s02-A80V2,Micro means large.,,,Z,Error Z in the L.5.4b component. Apply only when the response shows this error.
@@ -1020,8 +1020,8 @@ s02-X44S1,"biologica, biodiversity",,,AD,Check all letters and spoken parts.
 s02-X44S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
 s02-X45S1,"biologis, biographies",,,AD,Check all letters and spoken parts.
 s02-X45S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
-s02-X46S1,"structur, formation",,,AD,Check all letters and spoken parts.
-s02-X46S2,"tr only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X46S1,"deconstrucs, conforms",,,AD,Check the last consonants in deconstructs. Retry a fresh base with an ending.
+s02-X46S2,"de only, no meaning.",,,AD,Blend all four parts and check the meaning.
 s02-X47S1,"construc, reform",,,AD,Check all letters and spoken parts.
 s02-X47S2,"un only, no meaning.",,,AD,Check all letters and spoken parts.
 s02-X48S1,"constructio, uniform",,,AD,Check all letters and spoken parts.
@@ -1036,7 +1036,7 @@ s02-X52S1,"geograph, geological",,,AD,Check all letters and spoken parts.
 s02-X52S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
 s02-X53S1,"geologis, geographic",,,AD,Check all letters and spoken parts.
 s02-X53S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
-s02-X54S1,"geolog, geographical",,,AD,Check all letters and spoken parts.
+s02-X54S1,"geolog, geophysical",,,AD,Give a practice cue on the missing ending at Recall.
 s02-X54S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
 s02-X55S1,"geologica, geography",,,AD,Check all letters and spoken parts.
 s02-X55S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
@@ -1327,7 +1327,7 @@ s04-X143a,biografy and instruction,,,AH,Return one cue on a different word.
 s04-X143b,easy to see,,,AL,Return one cue on a different word.
 s04-X145a,soshal and inspect,,,AH,Give a grouping cue and retry on a different word.
 s04-X145b,leave forever,,,AL,Give a grouping cue and retry on a different word.
-s04-X147a,publicashion and imagination,,,AH,Give a grouping cue and retry on a different word.
+s04-X147a,ventilashion and imagination,,,AH,Compare the last syllable to a familiar spelling and retry on a fresh word.
 s04-X147b,forget it,,,AL,Give a grouping cue and retry on a different word.
 s04-X148a,populasion and comparison,,,AH,Give a grouping cue and retry on a different word.
 s04-X148b,easy to forget,,,AL,Give a grouping cue and retry on a different word.
@@ -1338,7 +1338,7 @@ s04-X154b,using everything up,,,AL,Give a grouping cue and retry on a different 
 s04-X155a,desision and official,,,AH,Give a grouping cue and retry on a different word.
 s04-X155b,taking apart for good,,,AL,Give a grouping cue and retry on a different word.
 s04-P145-2,The table heading.,,,W,Reread the named lines before retrying on the board.
-s04-P147-1,I lifted the board and all the plants got water.,,,J,Reread the named lines before retrying on the board.
+s04-P147-1,I lifted the board and all the plants got water.,,,x,"Unscored. Underline if and would, then distinguish nearby plants from farther ones. Retry with the condition intact."
 s04-P148-1,The farmer wanted another reservoir.,,,A,Reread the named lines before retrying on the board.
 s04-P149-1,The whole strip was water.,,,B,Reread the named lines before retrying on the board.
 s04-P154-1,Dad called Aunt Jo first.,,,B,Reread the named lines before retrying on the board.
@@ -1407,3 +1407,4 @@ sC-P160Y,You could show either a picture nor a caption.,,,x,Pair the joining wor
 sC-P160L,I saw the rack table and photograph.,,,x,Separate the named objects.
 sC-P160Q,I read The Caption by the Door.,,,x,Check both sides of a short story title.
 sC-P160R,"No Lee the slips stayed here, didn’t they?",,,x,"Check the reply, the name and the tag."
+s02-A80C,The note gives only the dependence and never investigates protection.,,,AB,Only one aspect is traced. Check the protection evidence from 03 alongside 01 and the federal tags.

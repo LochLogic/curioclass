@@ -28,7 +28,7 @@ from_day,to_day,what,where,minutes,error,note
 10,14,s01-X10,rereading,5,,"If local audio is unavailable or a private turn was requested, hear six pending students for 45 seconds each and return a cue. Note the date heard."
 10,15,s01-X10,Independent,5,,"If local audio is unavailable or a private turn was requested, hear six pending students for 45 seconds each and return a cue. Note the date heard."
 9,10,9A–9G written feedback and independent correction,Feedback,5,,Use the first five minutes for feedback and individual correction before recording the corrected evidence.
-12,13,12A–12E written feedback and independent correction,Feedback,5,,Return dated component feedback before any repair modeling. Keep first and corrected responses.
+12,13,12A–12E written feedback and independent correction,Feedback,5,,Return dated component feedback before modeling. Check the job change explanation and exact wording in A1. Keep first and corrected responses.
 12,13,12E corrected speaking turns,Independent,12,,Six two-minute groups before the five-minute E10 rotation. Retry one action per student.
 22,23,22A–22G written feedback and independent correction,Feedback,5,,Use the first five minutes. Score by criterion after independent correction; the next ten minutes hold one fresh repair track.
 15,16,day 15 word-check reading and spelling,Word,5,AQ,First five minutes of Word retry during independent reading. Hear ten private turns before the next twenty.
@@ -51,7 +51,7 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s01-X23,Return,10,F,Find the missing second response in a fresh case. Rebuild the earlier sequence if needed.
 24,25,s01-X24,Return,10,L,"Choose one detail that supports an idea, or place it in a group that it fits."
 25,26,s01-X25,Return,10,F,Find both responses in a different case. Use a separate matched word or precision card as needed.
-26,27,s01-X26,Return,10,L,Match a new detail to a claim and identify the relationship before choosing a link.
+26,27,s01-X26,Return,10,L,Match each choice to the message and check the two quotations. Leave grouping and transitions to 28A2 and 28A3.
 27,28,s01-X27,Revision,0,P,Return the slip and written cue with the essay. Use the separate Response part for any parallel matched retry.
 29,30,s01-X29,Return,10,B,Point to a feature of a different speech beat that makes the listener wait.
 30,31,s01-X30,Return,10,R,"Locate who is speaking, where, and the immediate problem in a different sample."
@@ -179,8 +179,8 @@ from_day,to_day,what,where,minutes,error,note
 53,54,s02-A53C4,Preparation,0,I,Use the first five minutes for independent correction from the written cue before verifying the saved notebook.
 54,55,s02-A54A,Recording,5,AJ,Return each written cue and correct a short recorded segment or paper component. Preserve the original and correction. Use the private fallback for absent or unobserved turns.
 54,55,s02-A54B,Recording,0,AA,Return each written cue and correct a short recorded segment or paper component. Preserve the original and correction. Use the private fallback for absent or unobserved turns.
-54,55,s02-A54C1,Recording,0,J,Return each written cue and correct a short recorded segment or paper component. Preserve the original and correction. Use the private fallback for absent or unobserved turns.
-54,55,s02-A54C2,Recording,0,J,Return each written cue and correct a short recorded segment or paper component. Preserve the original and correction. Use the private fallback for absent or unobserved turns.
+54,55,s02-A54C1,Recording,0,J,Return the actual spoken exchange with a cue. Correct the linked question or elaboration in a separate turn. Keep missing speech pending for a fresh exchange.
+54,55,s02-A54C2,Recording,0,J,Return the actual spoken exchange with a cue. Correct the linked question or elaboration in a separate turn. Keep missing speech pending for a fresh exchange.
 54,55,s02-A54D1,Recording,0,K,Return each written cue and correct a short recorded segment or paper component. Preserve the original and correction. Use the private fallback for absent or unobserved turns.
 54,55,s02-A54D2,Recording,0,K,Return each written cue and correct a short recorded segment or paper component. Preserve the original and correction. Use the private fallback for absent or unobserved turns.
 54,55,s02-A54E,Recording,0,AB,Return each written cue and correct a short recorded segment or paper component. Preserve the original and correction. Use the private fallback for absent or unobserved turns.
@@ -221,7 +221,7 @@ from_day,to_day,what,where,minutes,error,note
 45,46,Missed source-label retrieval,Return,0,I,Match a released note to its source during the shared Return.
 51,52,"Formal discussion private sample, first three unheard groups",Research,12,,"Allow up to four minutes per group of five, one 45-second turn a pupil."
 51,53,"Formal discussion private sample, final two unheard groups",Independent,8,,"Allow four minutes for each of two groups, one 45-second turn a pupil. Return a written cue before 54."
-54,55,Live fallback for three unheard groups,Independent,18,,Use five additional minutes in Recording return. Fifteen pupils take two 45-second turns each. Combine prepared evidence and linked question in the first turn. Observe role and agreement during handoffs. Collect paper conclusions from all.
+54,55,Private discussion corrections after live observation,Independent,18,,All six groups speak before G on 54. On 55 hear six repairs in Recording return and up to 24 here at 40 seconds plus five to change. Date a missing first exchange separately.
 55,56,Written cues and correction for live fallback discussion,Independent,5,,Return feedback to pupils heard on 55. Collect correction of previously observed work; file any outstanding oral evidence as pending.
 55,56,Missed narrator and story map retrieval,Return,0,D,Review the teller and challenge on newly released material during Return.
 57,59,Missed topic versus approach retrieval,Reading,5,E,Use a released pair without an assessment case.
@@ -405,7 +405,7 @@ from_day,to_day,what,where,minutes,error,note
 105,106,s03-X105a,Return,0,L,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 106,107,s03-X106,Return,10,K,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 107,108,s03-X107,Folio,5,L,Return a written cue and keep the original. Use the existing transition or feedback slot.
-109,111,s03-X109,Return,10,AJ,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
+109,111,s03-X109,Return,10,C,Return the causal explanation separately from clause identification and punctuation. Contrast the honor in 01 line 452 with the separate hiring decision at 456. Share five cue and five correction minutes.
 109,111,s03-X109a,Return,0,N,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 109,111,s03-X109b,Return,0,AJ,Return the judged Exit box response with the other exit feedback. Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 88,89,s03-A88D,Return,10,C,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
@@ -498,10 +498,10 @@ from_day,to_day,what,where,minutes,error,note
 122,123,s03-A122W,Response,0,AH,Share verification feedback on the saved correction. Keep the original and correction together.
 122,123,s03-A122X,Response,0,E,Share verification feedback on the saved correction. Keep the original and correction together.
 122,123,s03-A122Y,Response,0,F,Share verification feedback on the saved correction. Keep the original and correction together.
-122,123,s03-A122Z,Response,0,AI,Share verification feedback on the saved correction. Keep the original and correction together.
+122,123,s03-A122Z,Response,0,AI,Return the verified day 114 correction. Check both subject positions and the shared predicate.
 122,123,s03-A122AA,Response,0,AJ,Share verification feedback on the saved correction. Keep the original and correction together.
 122,123,s03-A122AB,Response,0,AK,Share verification feedback on the saved correction. Keep the original and correction together.
-122,123,s03-A122AC,Response,0,Y,Share verification feedback on the saved correction. Keep the original and correction together.
+122,123,s03-A122AC,Response,0,Y,Return feedback on both precise terms and all three relationships. Keep missing uses pending with a date.
 123,124,s03-A123A,Return,0,U,Give individual written feedback on the saved recording or record. Keep new live speaking diagnostic.
 123,124,s03-A123B,Return,0,V,Give individual written feedback on the saved recording or record. Keep new live speaking diagnostic.
 123,124,s03-A123C,Return,0,W,Give individual written feedback on the saved recording or record. Keep new live speaking diagnostic.
@@ -552,7 +552,7 @@ from_day,to_day,what,where,minutes,error,note
 95,96,s03-A95B2,Return,0,D,Use one common five-minute repair at 11 of 30 and reserve five minutes for independent correction. This row shares that slot with the other written cues.
 111,112,s03-X111,Return,10,AG,Share this slot with other written cues. Return the first response and preserve an independently corrected copy.
 111,112,s03-X111a,Return,0,AF,Share this slot with other written cues. Return the first response and preserve an independently corrected copy.
-111,112,s03-P111N,Return,0,Y,Share this slot with other written cues. Return the first response and preserve an independently corrected copy.
+111,112,s03-P111N,Return,0,Y,Return the marked claim and supporting line. Correct the choice or flag beside the original in the shared Return slot.
 112,113,s03-X112,Return,10,AG,Share this slot with other written cues. Return the first response and preserve an independently corrected copy.
 112,113,s03-X112a,Return,0,T,Share this slot with other written cues. Return the first response and preserve an independently corrected copy.
 113,114,s03-X113,Return,10,S,Share this slot with other written cues. Return the first response and preserve an independently corrected copy.
@@ -666,7 +666,7 @@ from_day,to_day,what,where,minutes,error,note
 132,150,reserved city rule clause,Planning,0,,Keep the outdoor rules clause for the fresh essay evidence.
 133,134,script feedback and revision,Revision,20,,Use ten minutes for written cues and ten for revision. Keep both copies.
 134,152,corrected informative script for A152A–E,Leaflet,0,,Verify the five components from the corrected script. Verify formatting on 153.
-135,136,full announcement retakes,completion,10,,Use six parallel stations with five turns of up to 90 seconds including changeover.
+135,136,full announcement retakes,completion,10,,Retakes only. Use six parallel stations with five turns of up to 90 seconds including changeover. Date first recordings separately at four minutes each and retain both versions.
 135,136,cumulative word check absentee form,Words,10,,Use a distinct sealed form in the existing skills block.
 137,152,sealed illustrated companion,Visual,0,,"Withhold The long table, its art and description until A152H."
 141,142,full corrected oral retakes,rereading,15,,Use six parallel stations. Five two-minute slots leave time for setup and saving.
@@ -716,7 +716,7 @@ from_day,to_day,what,where,minutes,error,note
 145,146,s04-P145-1,Return,0,W,Return the separate research note in the existing slot. Give one locator cue where needed.
 145,146,"locator-talk turns, first makeups",Choice,5,,Hear six named pupils for 45 seconds each.
 145,147,"locator-talk turns, remaining makeups",Planning,5,,Hear the final six named pupils for 45 seconds each.
-147,148,s04-X147,Return,5,AA,"Return a position or evidence cue for AA or AB on a different, released topic."
+147,148,s04-X147,Return,5,AA,"Give a position or evidence cue on a different released topic. If the held reading lacks registration or was seen, return only practice feedback and date the missing opening and ordered reasons separately."
 148,149,s04-X148,Return,5,A,Return one A or AC cue. Reconnect a released detail to the point it supports.
 148,149,limits-talk turns,Revision,9,,Hear the final 12 named pupils for 45 seconds each before the device rotation.
 149,150,s04-X149,return,5,AD,Return the marked paragraph. Use a different released claim to retry a missing link or an unsupported close during Setup and return.
@@ -821,8 +821,8 @@ from_day,to_day,what,where,minutes,error,note
 44,45,s02-X44S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
 45,46,s02-X45S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
 45,46,s02-X45S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
-46,47,s02-X46S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
-46,47,s02-X46S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
+46,47,s02-X46S1,Recall,1,AD,Check the last consonants in deconstructs. Retry a fresh base with an ending. Keep the original and the written cue.
+46,47,s02-X46S2,Recall,0,AD,Blend all four parts and check the meaning. Keep the original and the written cue.
 47,48,s02-X47S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
 47,48,s02-X47S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
 48,49,s02-X48S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
@@ -837,7 +837,7 @@ from_day,to_day,what,where,minutes,error,note
 52,53,s02-X52S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
 53,54,s02-X53S1,Recall,1,AD,Unscored. Return a practice cue with the board scan.
 53,54,s02-X53S2,Recall,0,AD,Unscored. Return a practice cue with the board scan.
-54,55,s02-X54S1,Recall,1,AD,Unscored. Return a practice cue with the board scan.
+54,55,s02-X54S1,Recall,1,AD,Give a practice cue on the missing ending at Recall. Keep the original and the written cue.
 54,55,s02-X54S2,Recall,0,AD,Unscored. Return a practice cue with the board scan.
 55,56,s02-X55S1,Recall,1,AD,Return both cues during the opening board scan. Retry privately in the group.
 55,56,s02-X55S2,Recall,0,AD,Return both cues during the opening board scan. Retry privately in the group.
@@ -882,7 +882,7 @@ from_day,to_day,what,where,minutes,error,note
 80,84,s02-A80H,Hook,0,P,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80A,Hook,0,X,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80B,Hook,0,AB,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
-80,84,s02-A80C,Hook,0,H,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
+80,84,s02-A80C,Hook,0,H,"Return the verified mark privately at day 84 Hook. Keep the 53, 77 and 78 trail. Date a missing source connection for follow-up before marking."
 80,84,s02-A80I,Hook,0,AF,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80J,Hook,0,A,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80K,Hook,0,Z,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
@@ -906,7 +906,7 @@ from_day,to_day,what,where,minutes,error,note
 80,84,s02-A80U1,Hook,0,AG,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80U2,Hook,0,AG,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80U3,Hook,0,AG,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
-80,84,s02-A80U4,Hook,0,AJ,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
+80,84,s02-A80U4,Hook,0,AL,Return the verified title mark privately at day 84 Hook. Trace the entire title. Keep the spelling check separate.
 80,84,s02-A80U5,Hook,0,AJ,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80V1,Hook,0,Z,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
 80,84,s02-A80V2,Hook,0,Z,Return the verified mark privately at the day 84 Hook. Retain the dated folio and pending list.
@@ -948,7 +948,7 @@ from_day,to_day,what,where,minutes,error,note
 82,83,sC-A82V,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
-83,84,sC-X83,Return,2,D,Give back day 83’s slip with the marked line. Compare who acted and correct the quotation independently within Return.
+83,84,sC-X83,Return,2,D,Return the slip with its paragraph and correct the quotation independently. Keep prior readers unscored. Never use this slip as missing winter evidence.
 84,85,s03-X84S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
 84,85,s03-X84S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
 85,86,s03-X85S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
@@ -1046,7 +1046,7 @@ from_day,to_day,what,where,minutes,error,note
 143,144,s04-X143b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
 145,146,s04-X145a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
 145,146,s04-X145b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
-147,148,s04-X147a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
+147,148,s04-X147a,Words,1,AH,Compare the last syllable to a familiar spelling and retry on a fresh word. Keep the original and the written cue.
 147,148,s04-X147b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
 148,149,s04-X148a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
 148,149,s04-X148b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
