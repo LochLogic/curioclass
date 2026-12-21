@@ -1697,3 +1697,35 @@ s08-P143-6,20 units with the shared run included once,18+2,20,J,Cover the join a
 s08-P143-7,25 units around from multiplying,5*5,25,E,Match each edge to an addend.
 s08-P143-8,Squares count the corners,,,x,Point to the space each tile covers.
 s08-P143-9,22 units for the first from the three given lengths,6+10+6,22,F,Read the fourth label back before adding.
+s08-P144-7,10 after two runs,2+8,10,F,Trace the return path.
+s08-P144-5,Only two sides make a walk of 20,9+11,20,F,Trace from the starting corner back to itself.
+s08-P144-6,Both must cover 100 because the band stayed the same,,,H,Count the rows on both mats.
+s08-P144-7,16 from counting tiles,2*8,16,E,Use one step for each exposed edge.
+s08-P144-8,All six areas match because each walk takes 24 units,,,H,Compare the products for the first and last rows.
+s08-P145-5,12 and 9 as complete walks,10+2|5+4,12|9,F,Continue to the starting dot.
+s08-P145-5,Both walks take 24 because the tiles stayed,,,I,Trace the new outside.
+s08-P145-6,Every edge still counts because it belongs to a tile,,,J,Check which edges have another square beside them.
+s08-P145-7,Both cover 100 because the loop stayed,,,H,Overlay the outlines from one corner.
+s08-P146-5,Half walks of 12 and 9 given as whole walks,2+10|4+5,12|9,F,Include the two return runs.
+s08-P146-1,17 for the product,8+9,17,x,Use eight equal groups.
+s08-P146-2,633 for the sum,475+168-10,633,x,Trade ten ones for a ten.
+s08-P146-3,Equal sides rule it out,,,B,Test corners before deciding.
+s08-P146-4,14 units with the seam,12+2,14,J,Trace exposed lengths.
+s08-P146-5,Both need 24 because all the tiles stayed,,,I,Track which edges are inside.
+s08-P146-6,Two units around a unit foot,1+1,2,F,Count the two return edges.
+s08-P146-7,Multiply the sides to check the walk,,,E,Match one addend to each side.
+s08-P147-1,The square stays out because all sides match,,,B,Fit a paper corner four times.
+s08-P147-2,The first product gives its perimeter,,,E,Point along one full row and count matching rows.
+s08-P148-3,Equal sides exclude rectangles,,,B,Use the paper corner.
+s08-P148-3,Right angles exclude rhombuses,,,C,Compare the four lengths.
+s08-P148-3,Four sides prove a rectangle,,,D,Test every corner.
+s08-P148-4,10 as the full length around,2+8,10,F,Return to the starting point.
+s08-P148-4,66 left over,39+27,66,G,Cover the used part.
+s08-P148-1,9 for the product,5+4,9,x,Use five groups of four.
+s08-P148-2,733 for the sum,478+265-10,733,x,Regroup the ones.
+s08-P148-3,Turning removes a side,,,A,Mark the same start before turning.
+s08-P148-4,16 units around the panel,8*2,16,E,Trace the outside.
+s08-P148-5,Both areas must be 100,,,H,Count unmatched squares.
+s08-P148-6,Both walks must take 24,,,I,Trace the changed rows.
+s08-P148-7,14 with the shared edge,12+2,14,J,Skip the seam.
+s08-P148-8,10 square units for the whole sign,2*5,10,x,Include the smaller panel once.
