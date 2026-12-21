@@ -17,7 +17,7 @@ Center of this route • Babylon on the Euphrates held royal power early in the 
 
 North • Nineveh on the Tigris was an Assyrian capital in the first millennium BCE.
 
-Babylon became an imperial capital again in the sixth century BCE. A change of government need not erase communities.
+Babylon was again an imperial capital in the sixth century BCE. A change of government need not erase communities.
 
 Test these notes separately. Correct each in the margin.
 
