@@ -1,5 +1,5 @@
 ---
-piece: facts
+piece: blank
 course: world-geography-and-ancient-civilizations-i
 unit: 4.2
 version: draft
