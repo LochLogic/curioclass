@@ -1,0 +1,21 @@
+diff --git a/courses/math-grade-3/u07-1/contrasts.md b/courses/math-grade-3/u07-1/contrasts.md
+index 1cb64e9af..24f018c9e 100644
+--- a/courses/math-grade-3/u07-1/contrasts.md
++++ b/courses/math-grade-3/u07-1/contrasts.md
+@@ -4,12 +4,13 @@ course: math-grade-3
+ unit: 7.1
+ version: draft, not yet taught
+ credit: ours
++teacher_note: Cut the rows apart. Show the first column before the second.
+ ---
+-# Teacher cue cards
++# Ruler and line plot cue cards
+ 
+ Invented for practice.
+ 
+-Cut apart. Show the first column before the second. Use the last column on fresh paper.
++Use the last column to try again on fresh paper.
+ 
+ | Check | First idea | Try |
+ |---|---|---|
+warning: in the working copy of 'courses/math-grade-3/u07-1/contrasts.md', LF will be replaced by CRLF the next time Git touches it
