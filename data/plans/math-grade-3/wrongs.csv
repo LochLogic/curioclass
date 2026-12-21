@@ -1189,3 +1189,100 @@ s06-T114-O,314,,,O,Loses exchanges.
 s06-T114-P,563,,,P,Takes smaller from larger by column.
 s06-T114-Tool,Unequal wholes show which fraction is greater.,,,K,Changes the whole.
 s06-T114-Design,Unequal regions labeled thirds.,,,A,Areas differ.
+s06-P92-1,5 for the product,1*5,5,M,Counts one fewer group of 5.
+s06-P92-1,50 for the quotient,10*5,50,N,Multiplies instead of finding the missing factor.
+s06-P92-2,23 for the sum,27+6-10,23,O,Drops the new ten.
+s06-P92-2,52 for the difference,50+4-2,52,P,Subtracts smaller from larger in each place.
+s06-P92-3,Both liners marked.,,,A,Counts pieces without checking coverage.
+s06-P92-4,Uneven pieces called thirds.,,,A,Three pieces alone do not ensure equal area.
+s06-P92-5,8 centimeters.,,,E,Counts marks including zero.
+s06-P92-6,Eight unequal bands.,,,A,Parts have different areas.
+s06-P92-7,Unequal pieces labeled one sixth.,,,A,Check the folded edges.
+s06-P93-1,12 for the product,4*3,12,M,Counts one fewer group of 3.
+s06-P93-1,45 for the quotient,15*3,45,N,Multiplies instead of finding the missing factor.
+s06-P93-2,32 for the sum,38+4-10,32,O,Drops the new ten.
+s06-P93-2,62 for the difference,60+3-1,62,P,Subtracts smaller from larger in each place.
+s06-P93-3,4/1,,,C,Puts the whole count first.
+s06-P93-4,6/1 for sixths.,,,C,Reverses the counts.
+s06-P93-5,8/1 on an eighth.,,,C,Puts the panel count above the bar.
+s06-P94-1,21 for the product,3*7,21,M,Counts one fewer group of 7.
+s06-P94-1,196 for the quotient,28*7,196,N,Multiplies instead of finding the missing factor.
+s06-P94-2,43 for the sum,46+7-10,43,O,Drops the new ten.
+s06-P94-2,72 for the difference,70+6-4,72,P,Subtracts smaller from larger in each place.
+s06-P94-3,Only matching outlines work.,,,B,Treats outline as area.
+s06-P94-4,Only the rectangles are halves.,,,B,Rejects triangles by shape.
+s06-P94-5,The triangular piece cannot fit because it has a point.,,,B,Does not account for rearrangement.
+s06-P94-6,A triangle must be smaller than a rectangle.,,,B,Uses the outline alone.
+s06-P95-1,16 for the product,2*8,16,M,Counts one fewer group of 8.
+s06-P95-1,192 for the quotient,24*8,192,N,Multiplies instead of finding the missing factor.
+s06-P95-2,54 for the sum,59+5-10,54,O,Drops the new ten.
+s06-P95-2,85 for the difference,80+7-2,85,P,Subtracts smaller from larger in each place.
+s06-P95-3,8/3,,,C,Reverses size and count.
+s06-P95-4,4/2 for two fourths.,,,C,Swaps the counts.
+s06-P95-5,3/2,,,C,Reverses the counts.
+s06-P95-6,4/3 for three fourths.,,,C,Writes the whole count above the bar.
+s06-P96-1,25 for the product,5*5,25,M,Counts one fewer group of 5.
+s06-P96-1,150 for the quotient,30*5,150,N,Multiplies instead of finding the missing factor.
+s06-P96-2,65 for the sum,67+8-10,65,O,Drops the new ten.
+s06-P96-2,92 for the difference,90+5-3,92,P,Subtracts smaller from larger in each place.
+s06-P96-3,Four separated pieces count as one continuous run.,,,Q,Includes empty space.
+s06-P96-4,Two pieces with space between them.,,,Q,Includes a gap.
+s06-P96-5,3/2 on track three.,,,C,Swaps count and size.
+s06-P97-1,18 for the product,3*6,18,M,Counts one fewer group of 6.
+s06-P97-1,144 for the quotient,24*6,144,N,Multiplies instead of finding the missing factor.
+s06-P97-2,25 for the sum,28+7-10,25,O,Drops the new ten.
+s06-P97-2,65 for the difference,60+8-3,65,P,Subtracts smaller from larger in each place.
+s06-P97-3,Four units.,,,E,Counts all marks.
+s06-P97-4,First landing at zero.,,,D,Counts the starting point.
+s06-P97-5,First fold.,,,D,Counts zero as a landing.
+s06-P97-6,Second fold.,,,D,Starts counting at zero.
+s06-P98-1,14 for the product,2*7,14,M,Counts one fewer group of 7.
+s06-P98-1,147 for the quotient,21*7,147,N,Multiplies instead of finding the missing factor.
+s06-P98-2,35 for the sum,39+6-10,35,O,Drops the new ten.
+s06-P98-2,84 for the difference,80+5-1,84,P,Subtracts smaller from larger in each place.
+s06-P98-3,Three spaces.,,,E,Counts only the folds.
+s06-P98-4,First label at 0.,,,D,Counts the start.
+s06-P98-5,Three marks in all for thirds.,,,E,Counts boundaries in place of lengths.
+s06-P99-1,32 for the product,4*8,32,M,Counts one fewer group of 8.
+s06-P99-1,320 for the quotient,40*8,320,N,Multiplies instead of finding the missing factor.
+s06-P99-2,43 for the sum,48+5-10,43,O,Drops the new ten.
+s06-P99-2,77 for the difference,70+9-2,77,P,Subtracts smaller from larger in each place.
+s06-P99-3,At the first fold.,,,D,Counts the start as a landing.
+s06-P99-4,2/6,,,D,Counts zero first.
+s06-P99-5,Four ticks including zero.,,,E,Uses boundaries to count spaces.
+s06-P99-6,First run stops after two jumps.,,,D,Starts counting at zero.
+s06-P100-1,18 for the product,6*3,18,M,Counts one fewer group of 3.
+s06-P100-1,63 for the quotient,21*3,63,N,Multiplies instead of finding the missing factor.
+s06-P100-2,55 for the sum,56+9-10,55,O,Drops the new ten.
+s06-P100-2,95 for the difference,90+6-1,95,P,Subtracts smaller from larger in each place.
+s06-P100-3,Space 10 using a shorter last jump.,,,F,Changes the step after one.
+s06-P100-4,Space 9 after a final single space.,,,F,Halves the last step.
+s06-P100-5,Three short steps squeezed into the next space.,,,F,Shrinks the step beyond one.
+s06-P100-6,Shorter arches after one.,,,F,Moves to a different unit.
+s06-P100-7,The second whole needs smaller steps.,,,F,Changes the unit after one.
+s06-P101-1,28 for the product,7*4,28,M,Counts one fewer group of 4.
+s06-P101-1,128 for the quotient,32*4,128,N,Multiplies instead of finding the missing factor.
+s06-P101-2,63 for the sum,69+4-10,63,O,Drops the new ten.
+s06-P101-2,54 for the difference,50+7-3,54,P,Subtracts smaller from larger in each place.
+s06-P101-3,1/6,,,I,Reverses the unit and the count.
+s06-P101-4,3 after five steps.,,,D,Counts the start as a landing.
+s06-P101-5,Three groups of four marks with no shared ends.,,,E,Counts marks in place of intervals.
+s06-P101-6,First loop stops at the third tick past zero.,,,D,Counts the start.
+s06-P102-1,15 for the product,5*3,15,M,Counts one fewer group of 3.
+s06-P102-1,54 for the quotient,18*3,54,N,Multiplies instead of finding the missing factor.
+s06-P102-2,53 for the sum,57+6-10,53,O,Drops the new ten.
+s06-P102-2,84 for the difference,80+8-4,84,P,Subtracts smaller from larger in each place.
+s06-P102-3,Only two steps from zero because zero is first.,,,D,Counts the start.
+s06-P102-4,A step spanning three marks including both ends.,,,E,Counts marks instead of spaces.
+s06-P102-5,Stops at space fifteen.,,,D,Counts zero as the first step.
+s06-P102-6,Stops at space twelve.,,,D,Counts zero as the first fourth.
+s06-P102-7,At zero.,,,D,Counts the start.
+s06-P103-1,30 for the product,6*5,30,M,Counts one fewer group of 5.
+s06-P103-1,175 for the quotient,35*5,175,N,Multiplies instead of finding the missing factor.
+s06-P103-2,47 for the sum,49+8-10,47,O,Drops the new ten.
+s06-P103-2,63 for the difference,60+5-2,63,P,Subtracts smaller from larger in each place.
+s06-P103-3,Three sixths is longer because three is more than one.,,,G,Counts pieces of different sizes.
+s06-P103-4,Two eighths must be longer.,,,G,Uses the larger count alone.
+s06-P103-5,"Yes, both have a two.",,,x,Matches numerals instead of lengths.
+s06-P103-6,Four sixths is longer.,,,G,Counts pieces of unequal sizes.
+s06-P103-7,"Yes, each has one part.",,,x,Ignores the sizes of the parts.
