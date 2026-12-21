@@ -5,7 +5,7 @@ unit: 4.3
 version: draft, not yet taught
 credit: ours
 ---
-# Private marking stub
+# Marking stub
 
 Copy only answers you already wrote. Keep your work covered.
 
