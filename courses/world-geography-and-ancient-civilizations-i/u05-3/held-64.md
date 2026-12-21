@@ -9,6 +9,6 @@ credit: ours
 
 BCE anchors, approximate. Kerma 2000 | Napatan rule 700 | Meroe 200. Sites have longer histories.
 
-| Nubia Project, undated About Us | Ancient Meroe, after UNESCO and University of North Georgia |
+| Nubian Heritage Organization, undated profile | Ancient Meroe, after UNESCO and University of North Georgia |
 |---|---|
-| The group describes a campaign for official recognition of Nubian language in Egypt. | Near the Nile, remains include ironworks and evidence of trade. Farmland lay nearby. |
+| The organization says it aims to teach the Nubian language. | Near the Nile, remains include ironworks and evidence of trade. Farmland lay nearby. |

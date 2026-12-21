@@ -432,7 +432,7 @@ s05-X63,Stars have no link to dates,,,AD,Use only for this misconception. Credit
 s05-X63,Giza belongs in Middle,,,AF,Use only for this misconception. Credit supported alternatives.
 s05-X63,Everything began in one reign,,,F,Use only for this misconception. Credit supported alternatives.
 s05-X64,Nubian peoples vanished,,,P,Use only for this misconception. Credit supported alternatives.
-s05-X64,The campaigners saw ancient smelting,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X64,The organization witnessed ancient smelting.,,,S,Use only for this misconception. Credit supported alternatives.
 s05-X64,Meroe only copied Egypt,,,G,Use only for this misconception. Credit supported alternatives.
 s05-R65,Everyone agreed,,,V,Use only for this misconception. Credit supported alternatives.
 s05-R65,Praise tells us nothing,,,H,Use only for this misconception. Credit supported alternatives.
@@ -543,3 +543,7 @@ s05-P58-7,The river makes no difference to carrying grain.,,,AB,Use only for thi
 s05-P58-8,Every part of the field has the same planting conditions.,,,AB,Use only for this misconception. Credit supported alternatives.
 s05-P58-9,Stronger floods always produce larger harvests.,,,AB,Use only for this misconception. Credit supported alternatives.
 s05-X57,Boats made no difference to moving goods.,,,AB,Use for a missed transport consequence. Credit supported alternatives.
+s05-P64-3,The Foundation speaks for every Nubian person.,,,V,Accept equivalent wording for the limit and the Foundation's own aim.
+s05-P65-3,Nubian peoples vanished long ago.,,,P,Connect the Foundation's support for artists to living communities without assuming practices never change.
+s05-P65-4,The club witnessed ancient weaving.,,,S,Separate a modern aim from evidence of ancient practice.
+s05-P65-5,Kush only copied Egypt and made nothing locally.,,,G,Connect the firing evidence to local production. The design's origin remains open.

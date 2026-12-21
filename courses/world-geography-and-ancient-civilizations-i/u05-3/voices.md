@@ -9,6 +9,10 @@ credit: ours
 
 Nubian peoples live today. The Nubian Foundation says it works to preserve Nubian art, history and culture. Its mission includes making art accessible to more people.
 
-Who states this aim? _____________________
+First, write the rule from memory. Why can't one statement establish everyone's experience?
+
+______________________________________________________________
+
+Then name the group and its aim. ______________________________
 
 Nubian Foundation, Mission and Vision.
