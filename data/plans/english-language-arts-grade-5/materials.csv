@@ -142,14 +142,14 @@ Managed source pages,46,46 49 52 53,classroom folder,pair,Prepare identical pape
 Dated writing folder,42,42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64,classroom folder,student,"Keep originals, feedback and corrections together."
 Word strategy 45,45,45,teacher folder,student,u02-1/word-strategy-45.md. File after dictation and the single oral reading turn.
 Word strategy 60,60,60,teacher folder,student,u02-5/word-strategy-60.md. File after dictation and the single oral reading turn.
-sealed exit leaf 65,65,65,teacher envelope,student,u02-6/exit-65.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
-sealed exit leaf 68,68,68,teacher envelope,student,u02-7/exit-68.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
-sealed exit leaf 69,69,69,teacher envelope,student,u02-7/exit-69.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
-sealed exit leaf 70,70,70,teacher envelope,student,u02-7/exit-70.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
-sealed exit leaf 71,71,71,teacher envelope,student,u02-7/exit-71.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
-sealed exit leaf 73,73,73,teacher envelope,student,u02-8/exit-73.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
-sealed exit leaf 74,74,74,teacher envelope,student,u02-8/exit-74.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
-sealed exit leaf 75,75,75,teacher envelope,student,u02-8/exit-75.md. Open only at Exit. Print as the half ticket or attach the source leaf; use each stem once.
+sealed exit leaf 65,65,65,teacher envelope,student,u02-6/exit-65.md. Give this reading leaf separately. Print both responses on one half slip.
+sealed exit leaf 68,68,68,teacher envelope,student,u02-7/exit-68.md. Give this reading leaf separately. Print both responses on one half slip.
+sealed exit leaf 69,69,69,teacher envelope,student,u02-7/exit-69.md. Give this reading leaf separately. Print both responses on one half slip.
+sealed exit leaf 70,70,70,teacher envelope,student,u02-7/exit-70.md. Give this reading leaf separately. Print both responses on one half slip.
+sealed exit leaf 71,71,71,teacher envelope,student,u02-7/exit-71.md. Give this reading leaf separately. Print both responses on one half slip.
+sealed exit leaf 73,73,73,teacher envelope,student,u02-8/exit-73.md. Give this reading leaf separately. Print both responses on one half slip.
+sealed exit leaf 74,74,74,teacher envelope,student,u02-8/exit-74.md. Give this reading leaf separately. Print both responses on one half slip.
+sealed exit leaf 75,75,75,teacher envelope,student,u02-8/exit-75.md. Give this reading leaf separately. Print both responses on one half slip.
 convention strip,65,65 66 67 80,dated folder,student,"u02-6/convention-strip.md, independent editing. Keep original and corrected copies."
 convention strip key,65,65 66 67 80,teacher folder,room,"u02-6/convention-key.md, Before class for staff only."
 essay verification sheet,66,66 67 80,dated folder,student,"u02-6/essay-verification.md, attach the pupil’s own dated essay and corrections."
@@ -160,9 +160,9 @@ three-box narrative arc,68,68 69 70 71 72,dated folder,student,u02-7/narrative-a
 dated narrative draft sheet,69,69 70 71 72 73 74 75 76 77 78 79 80,dated folder,student,"u02-7/narrative-draft.md. Keep original, dated feedback and later revisions."
 keyboard and feedback log,73,73 75 76 78 79 80,protected school storage,room,"u02-8/device-log.md. Track keyboard quantity, actual authored actions, support and dates."
 school writing devices,73,73 75 76 78 79 80,classroom,student,Fifteen devices can serve practice in pairs. Reserve one per pupil for the uninterrupted typing sitting.
-numbered dictation lines,75,75 76 80,dated folder,student,u02-8/dictation-75.md. Collect before showing word cards.
+numbered dictation lines,75,75 76 80,dated folder,student,u02-8/dictation-75.md. Give after all readings with cards closed. Collect before the strategy slip.
 private isolated word card,75,75 76,teacher envelope,station,u02-8/word-card-75.md. Check classroom word logs first.
-private connected reading card,75,75 76,teacher envelope,station,u02-8/sentence-card-75.md. Open only after dictation and isolated reading.
+private connected reading card,75,75 76,teacher envelope,station,u02-8/sentence-card-75.md. Open after isolated reading. Collect before dictation.
 private word probe key,75,75 76 80,teacher folder,room,"u02-8/word-key-75.md, Before class for staff only. Keep the original spelling and oral evidence."
 discussion evidence sheet,75,75 76 77 78 80,dated folder,student,u02-8/discussion-record.md. Separate written observations from actual speaking turns.
 source note sheet,75,75 76 77 78 79 80,dated folder,student,"u02-8/source-note-sheet.md. Three federal tags, with inventions in a separate column."
@@ -374,3 +374,4 @@ day 40 check packet,40,40,teacher envelopes,student,Short verification rows and 
 day 41 check packet,41,41,teacher envelopes,student,Language response cells and separate discussion sheet. Use a notebook for the unscored log.
 Private word card 45 reserve,45,45,dated reading folder,student,u02-1/word-card-45-reserve.md. Use only as a complete alternate pair.
 Private sentence card 45 reserve,45,45,dated reading folder,student,u02-1/sentence-card-45-reserve.md. Use only as a complete alternate pair.
+Private word strategy slip 75,75,75 76 80,dated folder,student,u02-8/strategy-75.md. Give after spelling. Keep the original and correction.
