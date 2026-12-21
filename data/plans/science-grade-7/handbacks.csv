@@ -2,23 +2,62 @@ from_day,to_day,what,where,minutes,error,note
 1,2,s01-R1,Return and repair,5,A,"look-alike powders told apart by a supplied solubility record; whole class if more than a third missed it, else a small group while the rest sort their day 1 sheets into seen and inferred"
 1,2,s01-R2,Return and repair,5,B,"a separated solid whose properties differ from both inputs, then a fresh record to classify; same grouping rule"
 1,2,s01-X1,Return and repair,0,x,the group sheets go back; the rest of the class sorts the lines into seen and thought while the teacher takes the small repair group
-1,7,s01-R1,Warm-up,5,A,each student marks the distinguishing evidence for look-alike powders P and Q and explains why color falls short
-1,10,s01-R2,Warm-up,5,B,each student marks evidence for a new substance in the day 1 separated solid record
+1,2,s01-P1-1 s01-P1-2,Return and repair,10,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 1,3,year safety sheet,Scenario cards,0,,the sheet begun on day 1 is read again before the scenario cards; the second 25 minutes of safety work continue it
 1,4,day 1 posted explanations for the gas,Three competing models,0,,the teacher holds the groups' posted explanations; they become the three models drawn on day 4
 1,5,"day 1 scale reading, or record card N1",Records,0,,"the class's own day 1 reading, or the invented card said aloud to be invented, is record 1 of the day 5 set"
+1,7,s01-R1,Warm-up,5,A,each student marks the distinguishing evidence for look-alike powders P and Q and explains why color falls short
+1,7,s01-R1,Teach,5,A,"compare supplied solubilities under matching conditions, then distinguish a fresh pair independently"
+1,10,s01-R2,Warm-up,5,B,each student marks evidence for a new substance in the day 1 separated solid record
+1,10,s01-R2,Launch,5,B,"compare a separated mixture with a solid whose profile differs from both inputs, then classify a fresh record independently"
 2,3,s01-X2,Return and repair,3,C,an open-cup record beside a closed-pouch record: where did the mass go
 2,3,s01-X2,Return and repair,2,D,"one before-and-after card pair redrawn, counting particles in and out"
+2,3,s01-P2-1 s01-P2-2 s01-P2-3 s01-P2-4 s01-P2-5,Return and repair,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part
 2,4,class chart of questions a mass reading could answer,Question board,0,,the day 2 chart seeds the board; the teacher adds the unit questions not asked
 2,4,individual particle drawings,Three competing models,0,,each student's day 2 drawing stays in the notebook; groups draw the three explanations beside it
 3,4,s01-X3,Warm-up,5,E,four supplied bubble cases to sort; ask what else you would compare
 3,4,class chart of observations,Three competing models,0,,the day 3 chart of observations that would support or count against each explanation is used to draw the three models
+3,7,s01-P3-1 s01-P3-2 s01-P3-3,On your own,1,,First five minutes of independent work. Read the marked comment on safety and a test result and flag any question. Use the next five for the safe test sort and the last five for E6 support or independent review.
 4,5,s01-X4,Warm-up,5,D,one supplied before-and-after record and one sentence
 4,6,"written task: individual claim, evidence, reasoning",Class claim,0,,the day 4 individual claim is revised in the class claim
 4,6,three day 4 models,Groups,0,,groups redraw the three day 4 models with a boundary and test each against the mass evidence
+4,7,s01-P4-1 s01-P4-2 s01-P4-3 s01-P4-4,On your own,1,,First five minutes of independent work. Read the marked comment on what a model or a claim can show and flag any question. Use the next five for the safe test sort and the last five for E6 support or independent review.
 5,6,s01-X5,Warm-up,3,C,an open-cup record laid beside a closed-pouch record
 5,6,s01-X5,Warm-up,2,F,"draw the boundary round pouch and gas, then count again"
+5,7,s01-P5-1 s01-P5-2 s01-P5-3 s01-P5-4 s01-P5-5,On your own,1,,First five minutes of independent work. Read the marked comment on what crossed the boundary and flag any question. Use the next five for the safe test sort and the last five for E6 support or independent review.
 6,7,s01-X6,On your own,3,J,"two coded closed cases, equal mass, different gases; what else must be compared"
 6,7,s01-X6,On your own,2,C,"trace 0.8 g leaving the vessel, 0.6 g reaching the collector and 0.2 g escaping through the leak"
-1,7,s01-R1,Teach,5,A,"compare supplied solubilities under matching conditions, then distinguish a fresh pair independently"
-1,10,s01-R2,Launch,5,B,"compare a separated mixture with a solid whose profile differs from both inputs, then classify a fresh record independently"
+6,7,s01-P6-1 s01-P6-3 s01-P6-4,On your own,2,,First five minutes of independent work. Read the marked comment on why the mass record leaves gas identity open and flag any question. Use the next five for the safe test sort and the last five for E6 support or independent review.
+7,8,s01-X7,Warm-up,5,H,Compare same odor with different densities.
+8,9,s01-X8,Warm-up,3,D,Trace recovery and compare profiles.
+8,9,s01-X8,Warm-up,2,B,Trace recovery and compare profiles.
+9,10,s01-X9,On your own,5,E,"Check volume, stirring and time against a bubbling blank."
+9,10,four-trial plan,Groups,0,,Use checked plan or fallback record.
+10,11,s01-X10,Warm-up,3,B,Compare blank with mixed cup.
+10,11,s01-X10,Warm-up,2,E,Compare blank with mixed cup.
+11,12,s01-X11,Warm-up,3,A,Find the mismatch despite one shared feature.
+11,12,s01-X11,Warm-up,2,H,Find the mismatch despite one shared feature.
+12,14,s01-P12-1,Teach,0,,Return written comments with the qualified claim review.
+12,23,s01-X12,Groups,1,,Read repeat feedback. Route H to identification. Choose one priority for the shared 20 minutes.
+13,14,s01-P13-1,Warm-up,5,E,Separate bubbles from the profile.
+13,14,s01-P13-1,Teach,10,,Correct all six rows once.
+14,15,s01-X14,Warm-up,3,B,Mark product evidence and trace the gas arrow.
+14,15,s01-X14,Warm-up,2,C,Mark product evidence and trace the gas arrow.
+15,16,s01-X15,Warm-up,3,D,Match every piece across changed groups.
+15,16,s01-X15,Warm-up,2,I,Match every piece across changed groups.
+16,17,s01-X16,Warm-up,3,A,Compare properties beyond color and bubbles.
+16,17,s01-X16,Warm-up,2,E,Compare properties beyond color and bubbles.
+17,18,s01-P17-1,Warm-up,0,,Return comments with the state comparison.
+17,18,s01-X17,Warm-up,5,H,Trace states at room temperature.
+18,19,s01-X18,Warm-up,3,C,Trace gas atoms through new groups.
+18,19,s01-X18,Warm-up,2,I,Trace gas atoms through new groups.
+19,20,s01-X19,Warm-up,5,D,Count each kind in the starting set.
+20,23,s01-E3,Groups,1,,"Read model comments. Route C, D or F to conservation. Choose one priority for the shared 20 minutes."
+21,23,s01-X21,Groups,1,,Read receptor notes. Route K to receptors. Choose one priority for the shared 20 minutes.
+22,23,s01-E1,Groups,1,,Read comparisons. Route H to identification or G to physical change. Choose one priority for the shared 20 minutes.
+22,23,s01-E2,Groups,1,,Read arrangement comments. Route I to conservation. Choose one priority for the shared 20 minutes.
+23,24,s01-X23,Launch,0,,Return private written comments with the retrieval slip.
+23,24,s01-P23-1,Launch,0,,Return the individual route comment privately with the retrieval slip.
+23,24,s01-P23-2,Launch,0,,Return the individual route comment privately with the retrieval slip.
+23,24,s01-P23-3,Launch,0,,Return the individual route comment privately with the retrieval slip.
+23,24,s01-P23-4,Launch,0,,Return the individual route comment privately with the retrieval slip.
