@@ -568,3 +568,38 @@ s10-X112a,Starts up by the ear.,,,B,Record only the observed feature.
 s10-X112a,"Looks, steps across sides and swings low but sends beyond reach.",,,C,Record only the observed feature.
 s10-X112a,Skips looking toward the receiver.,,,K,Record only the observed feature.
 s10-X112b,Blames the partner and leaves them waiting.,,,H,Record only the observed feature.
+s11-X113,Lifts from underneath.,,,A,Apply only to the observed feature.
+s11-P114-1,Slaps harder at the same angle when already too far.,,,H,Apply only to the observed feature.
+s11-X114,Slaps it away.,,,H,Apply only to the observed feature.
+s11-P115-1,Shows only playing again.,,,D,Apply only to the observed feature.
+s11-X115,Resumes at once without a step.,,,D,Apply only to the observed feature.
+s11-P116-1,Points to the side for a sideways sweep.,,,C,Apply only to the observed feature.
+s11-X116,Sweeps across.,,,C,Apply only to the observed feature.
+s11-X116,Taps up with a fist.,,,I,Apply only to the observed feature.
+s11-X117a,Goes straight to a tap.,,,D,Apply only to the observed feature.
+s11-X117b,Throws after pausing.,,,F,Apply only to the observed feature.
+s11-X117b,Sweeps sideways after a pause.,,,C,Apply only to the observed feature.
+s11-E8,You ruined my turn.,,,G,Apply only to the observed feature.
+s11-X118,Tosses straight to the partner.,,,E,Apply only to the observed feature.
+s11-X118,Bounces out of reach.,,,J,Apply only to the observed feature.
+s11-E7,Switches at once without a step.,,,D,Apply only to the observed feature.
+s11-E2,Sweeps across on the first hit.,,,C,Apply only to the observed feature.
+s11-E2,Uses a fist.,,,I,Apply only to the observed feature.
+s11-E3,Catches and throws.,,,F,Apply only to the observed feature.
+s11-E3,Hits up beyond reach.,,,J,Apply only to the observed feature.
+s11-E1,Sends directly to wall.,,,E,Apply only to the observed feature.
+s11-E1,Rebound beyond reach.,,,J,Apply only to the observed feature.
+s11-E4,Scoops instead of pressing.,,,A,Apply only to the observed feature.
+s11-E4,Presses five times with fingers together. Spacing only.,,,B,Apply only to the observed feature.
+s11-E5,Scoops upward.,,,A,Apply only to the observed feature.
+s11-E6,I would get it and start bouncing again right away.,,,D,Apply only to the observed feature.
+s11-X122a,Scoops upward.,,,A,Apply only to the observed feature.
+s11-X122a,Clamps fingers.,,,B,Apply only to the observed feature.
+s11-X122a,Sends straight to wall.,,,E,Apply only to the observed feature.
+s11-X122a,Slaps away.,,,H,Apply only to the observed feature.
+s11-X122a,Rebound escapes.,,,J,Apply only to the observed feature.
+s11-X122b,Sweeps across.,,,C,Apply only to the observed feature.
+s11-X122b,Throws.,,,F,Apply only to the observed feature.
+s11-X122b,Uses knuckles.,,,I,Apply only to the observed feature.
+s11-X122b,Sends beyond reach.,,,J,Apply only to the observed feature.
+s11-X122c,Starts at once with no step.,,,D,Apply only to the observed feature.

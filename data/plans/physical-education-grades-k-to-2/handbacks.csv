@@ -219,3 +219,18 @@ from_day,to_day,what,where,minutes,error,note
 110,112,s10-E1 s10-E2,Groups: return and repair,5,,"Share both rounds across groups. Step and look first, then low swing and distance."
 111,112,s10-E1r s10-E2r,Groups: return and repair,5,,"Share both rounds across groups. Step and look first, then low swing and distance."
 112,113,s10-X112a s10-X112b,Warm-up,1,,Six private ten-second reminders as children step. Preserve check ratings.
+113,114,s11-X113,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+114,115,s11-X114,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+115,116,s11-X115,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+116,117,s11-X116,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+117,118,s11-X117a s11-X117b,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+118,119,s11-X118,Warm-up,5,,Six private reminders while moving. One shared repair and retry for all. Route to next retained warm-up if folded.
+115,116,s11-P115-1,Warm-up,1,,Return sketch privately during opening movement before the repair.
+114,115,s11-P114-1,On your own,1,,Revisit gestures with those heard during first visits. If folded use next retained practice.
+116,117,s11-P116-1,On your own,1,,Revisit gestures with those heard during first visits. If folded use next retained practice.
+119,120,practice cue,Warm-up,2,,Reopen private drawing for revision. Hold conduct.
+118,122,s11-E8,On your own,5,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
+119,122,s11-E7,On your own,0,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
+120,122,s11-E2 s11-E3 s11-E1,Groups: return and repair,5,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
+121,122,s11-E4 s11-E5 s11-E6,Groups: return and repair,5,,After outstanding turns give one priority in the opening. Share motor rounds and one five-minute conduct round. Include E6 in the settling round. Keep marks.
+122,123,s11-X122a s11-X122b s11-X122c,Warm-up,1,,Six quiet reminders during movement. Carry records unscored.
