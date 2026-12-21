@@ -12,10 +12,12 @@ Invented for practice.
 
 
 
-| Red cart | Other readings |
-|---|---|
-| Red cart empty 37 kg. | Red cart maximum load 93 kg. |
-| Red cart loaded 84 kg. | Gray cart empty 41 kg. |
+| Readings |
+|---|
+| Red cart empty 37 kg. |
+| Red cart maximum load 93 kg. |
+| Red cart loaded 84 kg. |
+| Gray cart empty 41 kg. |
 
 
 
