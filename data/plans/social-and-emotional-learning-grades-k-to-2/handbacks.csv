@@ -51,3 +51,16 @@ from_day,to_day,what,where,minutes,error,note
 48,50,s05-E3,return,3,,Include remaining day 49 turns. Return only after all have finished. Retry with cart and spoon.
 49,50,s05-E4 s05-E5a s05-E5b s05-E6a s05-E6b s05-E7 s05-E8a s05-E8b s05-E9 s05-E10a s05-E10b s05-E11a s05-E11b,repair,8,,Return privately. Give everyone a retry with two rounds then picnic retry.
 51,52,sC-E511; sC-E512; sC-E513; sC-E514; sC-E515; sC-E516; sC-E517; sC-E518; sC-E519,return,4,,Return covered pages and private gesture feedback. Replay the priority step without replacing the first mark. Omit untaught units.
+53,54,s06-X53,Warm-up,5,,Private feedback and retry with spool.
+54,55,s06-X54,Warm-up,5,,Private feedback and retry with parade tail.
+55,56,s06-X55 s06-P55-1,Warm-up,5,,Private feedback and retry with cubby tags.
+56,57,s06-X56,Warm-up,5,,Private feedback and retry with hidden thread.
+57,58,s06-X57,Warm-up,5,,Private feedback and retry with marker reach.
+58,59,s06-X58 s06-P58-1,Warm-up,5,,Private feedback and retry with curtain.
+59,60,s06-X59,Warm-up,5,,Private feedback and retry with hum and tap.
+60,61,s06-X60 s06-P60-1,Warm-up,5,,Private feedback and retry with stage blind.
+61,62,s06-X61,Warm-up,5,,Private feedback and retry with song.
+62,63,s06-X62 s06-X62b,Warm-up,1,,"Private feedback and retry with pictures under cover, coaching day 64."
+62,64,s06-E3,repair,2,,Return privately after all turns including day 63. Share booth rounds and retry one priority step.
+63,64,s06-E4 s06-E5 s06-E6 s06-E7 s06-E8 s06-E9a s06-E9b s06-E10 s06-E11,repair,3,,Return privately after all turns including day 63. Share booth rounds and retry one priority step.
+64,66,s06-X64a s06-X64b s06-X64c s06-X64d s06-X64e s06-X64f s06-X64g s06-X64h s06-X64i s06-X64j s06-X64k,Warm-up: E65 return,5,,data_prefill: the default return slot (the next day with a return or feedback part); change it where the section plan names another day or part

@@ -311,3 +311,46 @@ sC-X52h,Moos before the spoon arrives.,,,C,Starts early.
 sC-X52h,Waits and then barks.,,,L,Uses another animal.
 sC-X52i,Runs the puppet off to play instead.,,,O,No offer of help.
 sC-X52i,Starts a new game alone.,,,O,Ignores the hurt.
+s06-X53,Go fast!,,,I,"Accept the three cues in order in words or signs, including palm, thought bubble and selecting hand."
+s06-X54,The jar is open.,,,A,"Any plausible consequence works, including dirt getting in."
+s06-X55,Ari went first.,,,B,Accept a link between lid security and keeping or losing counters on either strip. A name alone gives no reason.
+s06-X56,It sank.,,,C,"Accept any question about an unknown in the story, including a question sign linked to a detail."
+s06-X57,"Not, Jo got no extra space.",,,F,Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
+s06-X57,"Not, only Jo moved it.",,,J,Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
+s06-X58,Points only at the blocked pencil.,,,D,"Accept any feasible change that opens a reach, including going around. Read the trace or private account."
+s06-X59,Same number because the ends match.,,,E,Accept indicating scarves or joining three pairs with two scarves left. Counts optional.
+s06-X60,Have clear aisles.,,,H,"Accept any workable action toward clearing the aisle, including sliding bags under desks."
+s06-X61,Kim alone.,,,G,Both and only those two.
+s06-X61,All three.,,,K,Both and only those two.
+s06-X62,Marks only the goal.,,,H,"Item 1. Use the actual snapshot. Accept any exception on a miss or the whole completed arrangement on success, books in baskets with spots clear or chairs tucked. Feedback only."
+s06-X62b,Bo alone inside.,,,G,Item 2. Judge circle membership only. Feedback only.
+s06-X62b,All inside.,,,K,Item 2. Judge circle membership only. Feedback only.
+s06-E3,Moves straight to a choice.,,,I,"Observe once on day 62 or 63. Require independent ordered cues by voice or sign with a pause, plausible prediction and linked move. Credit alternatives such as a cup tipping so move inward, a wet sign so set sponge aside, a falling wall so roll away."
+s06-E3,Repeats the opening as the prediction.,,,A,"Observe once on day 62 or 63. Require independent ordered cues by voice or sign with a pause, plausible prediction and linked move. Credit alternatives such as a cup tipping so move inward, a wet sign so set sponge aside, a falling wall so roll away."
+s06-E4,Draws only the starting tilt.,,,A,"Any plausible effect of tipping, even beads gathering at the lip."
+s06-E5,Marks Val starting first.,,,B,Require the comparison moment. A builder name alone is insufficient.
+s06-E6,There is a mitten.,,,C,"Any question about an unknown here works, including a where sign linked to the missing mate."
+s06-E7,The paper blows away.,,,D,Accept any doable fix such as moving away from the draft.
+s06-E8,Bells win because the row is longer.,,,E,"Accept four complete pairs, matching counts or a tie sign."
+s06-E9a,Good for me and you because Kit has it all.,,,F,Record the placement alone before covering. Both need chalk. Use F only with evidence of one-sided thinking.
+s06-E9b,Only one puppet moved.,,,J,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once.
+s06-E9b,Kit has plenty so both are fine.,,,F,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once.
+s06-E10,Ren alone.,,,G,Include all three and leave the painter out.
+s06-E10,All four inside.,,,K,Include all three and leave the painter out.
+s06-E11,Get pieces together / have pieces together.,,,H,"Accept any reachable end with a helpful action, including cars together by parking them on a shelf."
+s06-P55-1,Draws a broken route and says the fast try wins.,,,B,Check meeting edges and a continuous route. Clarify the attempt before assigning B.
+s06-P58-1,Points only to the open hole.,,,D,Accept a finger trace of the repair.
+s06-P60-1,Draws only the desired end twice.,,,H,Accept either pictured target with a feasible contributing move drawn beside it.
+s06-X64a,Stuff more in at once.,,,I,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Indicate the ordered cues, possible result and choice."
+s06-X64b,The sack splits.,,,A,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any possible consequence works."
+s06-X64c,Marks the quick stamp.,,,B,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Locate the check itself."
+s06-X64d,It is closed.,,,C,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any question about an unknown works."
+s06-X64e,It is torn.,,,D,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any workable repair counts."
+s06-X64f,They tie because the pictures take up about the same space.,,,E,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Accept paired pictures with the extra heart shown."
+s06-X64g,Not because only one clerk moved.,,,J,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Cover the placement before the reason."
+s06-X64h,Only the clerk matters.,,,F,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Credit both users even after a misplaced mark. Count a shared error once."
+s06-X64h,Only one moved the lamp.,,,J,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Credit both users even after a misplaced mark. Count a shared error once."
+s06-X64i,Clerk alone.,,,G,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
+s06-X64i,All three including the cook.,,,K,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
+s06-X64j,Letters together / have them together.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Link a reachable goal and an action."
+s06-X64k,Marks only the goal on the left.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Use evidence from the actual result."
