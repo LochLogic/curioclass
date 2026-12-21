@@ -1,5 +1,7 @@
 # Green plan: clear the yellow cells and cut the cost
 
+> **Record, not current (2026-12-21):** read stamps replaced it on 2026-12-01 (AGENTS.md, "Reads and stamps"). Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 **Superseded 2026-12-01 by read stamps (later.csv L182; AGENTS.md, "Reads and stamps").** Green now comes only from
 a passing read stamped on the exact files, and the reads run on the Codex runner from `stamp.py queue`. Its token
 tests (Step 0) are not scheduled: ask Cory before starting them. Kept as the record of the 2026-11-30 plan.
