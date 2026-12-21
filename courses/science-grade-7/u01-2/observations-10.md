@@ -16,6 +16,6 @@ Published records for day 10. Read only. These reports used different methods.
 | Citric acid | Lesson summary, one ingredient in a separate cup of water | No bubbles formed. |
 | Both | Class 3 shook citric acid in water until it dissolved, then added baking soda in a bottle with a balloon. | Gas filled the balloon. The class did not describe the fizz. |
 
-Clarity and bubble duration are unreported. The class gave no amounts or times. No water trial matched the combined test for stirring and container.
+Clarity and bubble duration are unreported. The class gave no amounts or times.
 
-Compare each row with your plan. What could stirring explain? Name the missing control. Keep this evidence separate from any invented comparison.
+Compare each row with your plan. What could stirring explain? What water-only trial would you need for a fair comparison with the combined test, and why? Keep this evidence separate from any invented comparison.
