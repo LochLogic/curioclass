@@ -6,7 +6,7 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Keep separate. Collect all original answers before marking.
 ---
-# Private counts
+# Count stub
 
 Name __________
 

@@ -86,7 +86,7 @@ Mat outline,36,36 37,section envelope,student,courses/math-grade-3/u02-3/mat-out
 Three covers,37,37,section envelope,student,courses/math-grade-3/u02-3/three-covers.md,no
 Five regions,37,37,section envelope,student,courses/math-grade-3/u02-3/five-regions.md,no
 Cover frame,37,37,section envelope,student,courses/math-grade-3/u02-3/cover-frame.md,no
-Private counts,37,37,section envelope,student,courses/math-grade-3/u02-3/stub.md,no
+Count stub,37,37,section envelope,student,courses/math-grade-3/u02-3/stub.md,no
 Teacher key for private counts,37,37,section envelope,room,courses/math-grade-3/u02-3/key-counts.md,no
 Rectangle hook,23,23,section envelope,student,courses/math-grade-3/u02-1/rectangle-hook.md,no
 Rin scraps,23,23,section envelope,student,courses/math-grade-3/u02-1/rin-scraps.md,no
@@ -136,4 +136,4 @@ Retry 6e,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-6e.md,n
 Retry L1,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-l1.md,no
 Retry L2,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-l2.md,no
 Unit 2 evidence record,23,23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38,section envelope,room,courses/math-grade-3/u02-1/record.md,no
-Private return slip,23,23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38,section envelope,student,courses/math-grade-3/u02-1/cue.md,no
+Return slip,23,23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38,section envelope,student,courses/math-grade-3/u02-1/cue.md,no
