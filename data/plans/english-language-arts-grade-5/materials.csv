@@ -7,7 +7,7 @@ evidence log,1,1 3 4 5 7 8 10 11 13 17 20 21 24 25 26 27 37,notebook,student,cou
 reading log,1,1 2 3 5 6 8 10 11 13 15 16 18 20 21 23 25 26 28 30 31 35 36 40,reading folder,student,"courses/english-language-arts-grade-5/u01-1/reading-log.md. Date, title, purpose and one detail."
 role card,1,1 3 7 10 11 12 13 20 36 41,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/role-card.md. Three roles, agreed turns, private pass and return to the page."
 chapter map,2,2 3 5 6 7 8 10 11 13 14 15 16 17 18 19 20 21 23 24 29,reading folder,student,courses/english-language-arts-grade-5/u01-1/chapter-map.md. Use released passages only. Put a neutral bridge over held spans.
-rereading feedback card,2,2 4 7 9 12 14 17 19 22 24 27 29 32 34 36 37 39 42 44 47 49 52 54 57,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/rereading-card.md. Purpose, phrase cue, accuracy, expression and a second reading on familiar print."
+rereading feedback card,2,2 4 7 9 12 14 17 19 22 24 27 29 32 34 36 37 39 42 44 47 49 52 54 57 59 62 64 67,pair folder,pair,"courses/english-language-arts-grade-5/u01-1/rereading-card.md. Purpose, phrase cue, accuracy, expression and a second reading on familiar print."
 fall screen roster,2,2 3 5 6 8 10 11,teacher folder,room,"courses/english-language-arts-grade-5/u01-1/fall-screen-roster.md. Six groups of five, ten minutes per group; day 11 for absences."
 private fall screen leaves,2,2 3 5 6 8 10 11,teacher envelope,room,Tomatoes opening in g5-u1-01 and separate target word card courses/english-language-arts-grade-5/u01-1/fall-word-card.md. Keep out of teaching copies.
 movable source cover,1,1 2 3 4 5 6 7 8 10 11 13 14 15 16 17 18 19 20 21 23 24 25 26 27 28 29 30 31 32 34 35 36 37,source envelope,student,courses/english-language-arts-grade-5/u01-1/source-cover.md. Remove only the cover for the named reading or evidence slot.
@@ -100,7 +100,7 @@ Reading forest relationships,42,42 43 44 45 46 47,teacher folder,room,courses/en
 Comparing information and preparing discussion,48,48 49 50 51,teacher folder,room,courses/english-language-arts-grade-5/u02-2/opener.md. Teacher section opener.
 Researching forest protection,52,52 53 54,teacher folder,room,courses/english-language-arts-grade-5/u02-3/opener.md. Teacher section opener.
 Comparing adventure narrators,55,55 56 57 58,teacher folder,room,courses/english-language-arts-grade-5/u02-4/opener.md. Teacher section opener.
-Explaining sensory language,59,59 60 61 62 63 64,teacher folder,room,u02-5/opener.md. Teacher section opener.
+Explaining sensory language,59,59 60 61 62 63 64,teacher folder,room,courses/english-language-arts-grade-5/u02-5/opener.md. Teacher section opener.
 Reading about El Yunque,42,42,dated reading folder,student,courses/english-language-arts-grade-5/u02-1/family.md. Send home on day 42.
 Unit 2 record sheet,42,42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80,teacher folder,room,courses/english-language-arts-grade-5/u02-1/record.md. Teacher record. Print the evidence windows as needed.
 Forest Feeding Links,42,42 80,dated reading folder,student,courses/english-language-arts-grade-5/u02-1/forest-feeding-links.md. Released bite only. Draw the same arrow if needed.
@@ -117,19 +117,19 @@ Observation Route,55,55 57 80,dated reading folder,student,"courses/english-lang
 Story map,55,55 56 57,dated reading folder,student,courses/english-language-arts-grade-5/u02-4/story-map.md. Use only released events.
 Story words and notes,55,55 56,dated reading folder,student,courses/english-language-arts-grade-5/u02-4/speech-record.md. Use a single released exchange.
 Quote and inference tab,55,55,dated reading folder,student,courses/english-language-arts-grade-5/u02-4/quote-and-inference.md. Fill only from released day 55 practice before the cold check.
-Evidence strips,59,59 60 61 62 63 64,dated reading folder,student,u02-5/evidence-strips.md. Use only released evidence.
-Category fold,60,60 61 62 63 64,dated reading folder,student,u02-5/category-chart.md. Keep draft paragraphs in the unscored folder.
-Literary explanation writing page,62,62 63 64 65,dated reading folder,student,u02-5/draft-sheet.md. Print separately for independent drafting.
-Heading choice,62,62 63,dated reading folder,student,u02-5/heading-decision.md. Keep the dated P62H response.
+Evidence strips,59,59 60 61 62 63 64,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/evidence-strips.md. Use only released evidence.
+Category fold,60,60 61 62 63 64,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/category-chart.md. Keep draft paragraphs in the unscored folder.
+Literary explanation writing page,62,62 63 64 65,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/draft-sheet.md. Print separately for independent drafting.
+Heading choice,62,62 63,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/heading-decision.md. Keep the dated P62H response.
 Dictation 45,45,45,dated reading folder,student,courses/english-language-arts-grade-5/u02-1/dictation-45.md. 
 Private word card 45,45,45,dated reading folder,student,courses/english-language-arts-grade-5/u02-1/word-card-45.md. 
 Private sentence card 45,45,45,dated reading folder,student,courses/english-language-arts-grade-5/u02-1/sentence-card-45.md. 
-Dictation 60,60,60,dated reading folder,student,u02-5/dictation-60.md. 
-Private word card 60,60,60,dated reading folder,student,u02-5/word-card-60.md. 
-Private sentence card 60,60,60,dated reading folder,student,u02-5/sentence-card-60.md. 
+Dictation 60,60,60,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/dictation-60.md. 
+Private word card 60,60,60,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/word-card-60.md. 
+Private sentence card 60,60,60,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/sentence-card-60.md. 
 Word page 48,48,48 50,dated reading folder,student,courses/english-language-arts-grade-5/u02-2/word-page-48.md. 
-The Route Card reading record,60,60 61,dated reading folder,student,u02-5/story-record-60.md. 
-Language record 60,60,60 61,dated reading folder,student,u02-5/language-record-60.md. 
+The Route Card reading record,60,60 61,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/story-record-60.md. 
+Language record 60,60,60 61,dated reading folder,student,courses/english-language-arts-grade-5/u02-5/language-record-60.md. 
 Day 49 assessment responses,49,49,dated reading folder,student,courses/english-language-arts-grade-5/u02-2/cold-a-responses.md. Print with the separately registered cold leaves. Keep generated keys teacher-only.
 Day 53 assessment responses,53,53 54,dated reading folder,student,courses/english-language-arts-grade-5/u02-3/cold-e-responses.md. Print with the separately registered cold leaves. Keep generated keys teacher-only.
 Day 54 assessment responses,54,54,dated reading folder,student,courses/english-language-arts-grade-5/u02-3/cold-e-discussion-responses.md. Print with the separately registered cold leaves. Keep generated keys teacher-only.
@@ -141,8 +141,8 @@ Recorder and headphones,45,45 55 60,classroom folder,group,Use local restricted 
 Managed source pages,45,45 46 49 52 53,classroom folder,pair,Prepare identical paper copies and record actual medium.
 Dated writing folder,42,42 43 44 45 46 47 48 50 51 52 53 55 56 57 58 59 60 61 62 63 64,classroom folder,student,"Keep originals, feedback and corrections together."
 Word strategy 45,45,45,teacher folder,student,courses/english-language-arts-grade-5/u02-1/word-strategy-45.md. File after dictation and the single oral reading turn.
-Word strategy 60,60,60,teacher folder,student,u02-5/word-strategy-60.md. File after dictation and the single oral reading turn.
-sealed exit leaf 65,65,65,teacher envelope,student,u02-6/exit-65.md. Give this reading leaf separately. Print both responses on one half slip.
+Word strategy 60,60,60,teacher folder,student,courses/english-language-arts-grade-5/u02-5/word-strategy-60.md. File after dictation and the single oral reading turn.
+sealed exit leaf 65,65,65,teacher envelope,student,courses/english-language-arts-grade-5/u02-6/exit-65.md. Give this reading leaf separately. Print both responses on one half slip.
 sealed exit leaf 68,68,68,teacher envelope,student,u02-7/exit-68.md. Give this reading leaf separately. Print both responses on one half slip.
 sealed exit leaf 69,69,69,teacher envelope,student,u02-7/exit-69.md. Give this reading leaf separately. Print both responses on one half slip.
 sealed exit leaf 70,70,70,teacher envelope,student,u02-7/exit-70.md. Give this reading leaf separately. Print both responses on one half slip.
@@ -150,11 +150,11 @@ sealed exit leaf 71,71,71,teacher envelope,student,u02-7/exit-71.md. Give this r
 sealed exit leaf 73,73,73,teacher envelope,student,u02-8/exit-73.md. Give this reading leaf separately. Print both responses on one half slip.
 sealed exit leaf 74,74,74,teacher envelope,student,u02-8/exit-74.md. Give this reading leaf separately. Print both responses on one half slip.
 sealed exit leaf 75,75,75,teacher envelope,student,u02-8/exit-75.md. Give this reading leaf separately. Print both responses on one half slip.
-convention strip,65,65 66 67 80,dated folder,student,"u02-6/convention-strip.md, independent editing. Keep original and corrected copies."
-convention strip key,65,65 66 67 80,teacher folder,room,"u02-6/convention-key.md, Before class for staff only."
-essay verification sheet,66,66 67 80,dated folder,student,"u02-6/essay-verification.md, attach the pupil’s own dated essay and corrections."
-private recording prose and verse leaves,66,66 67 68 69 70 71 72 73 74,teacher envelope,student,u02-6/recording-leaves-66.md. C1 marked span and the new poem. Private use only.
-private station log,66,66 67 68 69 70 71 72 73 74 80,protected school storage,room,u02-6/station-log.md. Track each first take and any short corrected segment.
+convention strip,65,65 66 67 80,dated folder,student,"courses/english-language-arts-grade-5/u02-6/convention-strip.md, independent editing. Keep original and corrected copies."
+convention strip key,65,65 66 67 80,teacher folder,room,"courses/english-language-arts-grade-5/u02-6/convention-key.md, Before class for staff only."
+essay verification sheet,66,66 67 80,dated folder,student,"courses/english-language-arts-grade-5/u02-6/essay-verification.md, attach the pupil’s own dated essay and corrections."
+private recording prose and verse leaves,66,66 67 68 69 70 71 72 73 74,teacher envelope,student,courses/english-language-arts-grade-5/u02-6/recording-leaves-66.md. C1 marked span and the new poem. Private use only.
+private station log,66,66 67 68 69 70 71 72 73 74 80,protected school storage,room,courses/english-language-arts-grade-5/u02-6/station-log.md. Track each first take and any short corrected segment.
 private microphones and headphones,66,66 67 68 69 70 71 72 73 74,teacher station,group,Use school equipment. One-recorder schedule and live reading fallback in opener.
 three-box narrative arc,68,68 69 70 71 72,dated folder,student,u02-7/narrative-arc.md. Keep source tags separate from event order.
 dated narrative draft sheet,69,69 70 71 72 73 74 75 76 77 78 79 80,dated folder,student,"u02-7/narrative-draft.md. Keep original, dated feedback and later revisions."
@@ -174,7 +174,7 @@ research folio verification sheet,78,78 79 80,dated folder,student,"u02-9/resear
 sealed D reading leaves,79,79 80,teacher envelope,student,"u02-9/reading-leaves-79.md, g5-u2-pair-d. Open both stories only in Reading."
 publication page,79,79 80,dated folder,student,"u02-9/publication-page.md, cover and linked contents then image and caption. No mark."
 closing folio inventory,80,80,teacher folder,student,u02-9/folio-inventory.md. Locate evidence and date missing actions. Keep the scored component record with the teacher.
-Unit 2 record continuation,65,65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80,teacher folder,room,Use u02-6/record-continuation.md beside the existing u02-1/record.md.
+Unit 2 record continuation,65,65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80,teacher folder,room,Use courses/english-language-arts-grade-5/u02-6/record-continuation.md beside the existing courses/english-language-arts-grade-5/u02-1/record.md.
 unit record sheet,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123,teacher folder,room,"u03-1/record.md. Store marks separately from support, pending turns and unscored draft work."
 family note,84,84,take-home folder,student,u03-1/family.md. Print English and Spanish together.
 passage release record,84,84 85 86 87 88 89 90 91 92 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123,teacher folder,room,"u03-1/passage-release-record.md. Keep one master of held headings, sentences and echoes for all copies."

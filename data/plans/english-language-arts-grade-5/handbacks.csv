@@ -116,7 +116,7 @@ from_day,to_day,what,where,minutes,error,note
 59,60,s02-X59,Return,5,Y,Return written feedback and give an independent correction within the shared five-minute priority slot. Match one priority per pupil. Other applicable letters: none.
 59,60,s02-X59b,Return,0,Z,Return written feedback and give an independent correction within the shared five-minute priority slot. Match one priority per pupil. Other applicable letters: none.
 60,61,s02-X60,Return,5,AE,Return written feedback and give an independent correction within the shared five-minute priority slot. Match one priority per pupil. Other applicable letters: none.
-60,61,s02-X60b,Return,0,Z,Return written feedback and give an independent correction within the shared five-minute priority slot. Match one priority per pupil. Other applicable letters: none.
+60,61,s02-X60b,Return,0,Z,Return the Exit box with the half slip. Give written feedback and one independent correction within the shared five-minute priority slot.
 60,61,s02-X60c,Return,0,AE,Return written feedback and give an independent correction within the shared five-minute priority slot. This judged paper item is in the Exit box; Match one priority per pupil. Other applicable letters: none.
 60,61,s02-X60d,Return,0,AE,Return written feedback and give an independent correction within the shared five-minute priority slot. This judged paper item is in the Exit box; Match one priority per pupil. Other applicable letters: none.
 61,62,s02-X61,Return,5,M,Return written feedback and give an independent correction within the shared five-minute priority slot. Match one priority per pupil. Other applicable letters: none.
