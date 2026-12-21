@@ -1,12 +1,12 @@
 material,made_day,used_days,kept_in,per,note,scored
-pencil,1,1 2 3 4 5 6 7 8 9 10 37 40,unit folder,student,Use paper for all responses.,no
+pencil,1,1 2 3 4 5 6 7 8 9 10 37 40 56 57 58 59 60 61 62 63 64 65 66 67,unit folder,student,Use paper for all responses.,no
 question board,1,1 2 3 4 5 6 7 8 10,wall,room,Supporting questions with answer days. Cover on check day.,no
 unit record,1,1 2 3 4 5 6 7 8 9 10,teacher folder,room,One row per learner. Keep private.,no
-ruler,4,4 5 6 7 8 9 10 37,unit folder,student,Verify the calibration bar before distributing.,no
+ruler,4,4 5 6 7 8 9 10 37 62,unit folder,student,Verify the calibration bar before distributing.,no
 paper strips,4,4 5 6 7 8 10 27 41,unit folder,student,Join edge to edge with tape. Allow margins and a separate zoom sheet.,no
 timeline pair,6,6 7 8 10 52,unit folder,student,Personal and class lines. Cover both during the check.,no
 tape,6,6,unit folder,pair,Join without overlaps.,no
-family note,1,1 26 39,unit folder,student,English and Spanish.,no
+family note,1,1 26 39 56,unit folder,student,English and Spanish.,no
 exit slip 1,1,1,unit folder,student,Attach the half slip to the separate Side 2 Exit box. Issue both with the case only at the exit.,no
 exit slip 2,2,2,unit folder,student,Half slip. Issue the separate stimulus only at the exit.,no
 exit slip 3,3,3,unit folder,student,Half slip. Issue the separate stimulus only at the exit.,no
@@ -146,7 +146,7 @@ Class ballot,34,34 35 55,Unit 3 folder,student,courses/world-geography-and-ancie
 District file,34,34,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/district.md Give at the named activity.,no
 Supply notice,35,35,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/notice.md Give at the named activity.,no
 Delivery log,36,36,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-3/log.md Give at the named activity.,no
-Looking back,55,55,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-4/follow.md Give at the named activity.,no
+Looking back,55,55 56,Unit 3 folder,student,courses/world-geography-and-ancient-civilizations-i/u03-4/follow.md Give at the named activity.,no
 Friday,55,55,Unit 3 folder,student,"courses/world-geography-and-ancient-civilizations-i/u03-4/friday.md Issue Friday only unless disclosed, then substitute Monday. Hold West gate until after correction.",no
 Monday,55,55,Unit 3 folder,student,"courses/world-geography-and-ancient-civilizations-i/u03-4/monday.md Issue Friday only unless disclosed, then substitute Monday. Hold West gate until after correction.",no
 West gate,55,55,Unit 3 folder,student,"courses/world-geography-and-ancient-civilizations-i/u03-4/gate.md Issue Friday only unless disclosed, then substitute Monday. Hold West gate until after correction.",no

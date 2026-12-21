@@ -495,3 +495,39 @@ s05-E8-4,A later source is an eyewitness to an earlier event.,,,S,Use only for t
 s05-E8-5,There is nothing left to ask because Huy speaks for everyone.,,,V,Use only for this misconception. Credit supported alternatives.
 s05-X70,I changed it because I got a mark.,,,AH,Use only for this misconception. Credit supported alternatives.
 s05-X70b,One order gives everyone’s views.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-P56-1,Water built the offices by itself.,,,B,Link a find to a human task.
+s05-P56-2,The Nile now flows toward Aswan from the sea.,,,A,Check the mouth against the current.
+s05-P56-3,Nubia starts exactly at the modern line because that is where history starts.,,,A,Check the extent on both sides of the line.
+s05-P57-1,The river built every bank people needed.,,,B,Accept a supported mark for water management.
+s05-P57-2,No one could reach the market across dry land.,,,I,Trace a possible journey and a cost.
+s05-P57-3,Plant the whole dry field because the calendar says so.,,,AB,Accept other feasible choices linked to water level and timing.
+s05-P58-1,River level makes no difference to work.,,,AB,Look for a task that responds to a condition.
+s05-P58-2,The official must be twice as tall.,,,C,Compare the same two people across views.
+s05-P58-3,Kneeling proves that every visitor agreed with the ruler.,,,K,Accept interpretations grounded in the setting and a visible choice. Require a genuine unknown.
+s05-P59-1,A royal beard proves everyone supported the ruler.,,,K,Separate a symbol from public reaction.
+s05-P59-2,Only the statue tells us where the expedition went.,,,W,Require the account that names the expedition.
+s05-P59-3,Everyone on the journey chose the scene together.,,,K,Separate a plausible royal interest from knowledge of a particular decision.
+s05-P59-4,"The scene shows riches, so everyone at Punt was pleased.",,,K,"Check a claim, attributed detail, reasoning about selection and a specific unanswered viewpoint."
+s05-P60-1,The ruler spoke for every builder.,,,K,Accept a specific voice absent from the display.
+s05-P60-2,The order affects nobody else’s work.,,,Y,Listen for the displaced task.
+s05-P60-3,A bakery proves everyone volunteered.,,,L,"Require a find, its role in support and a particular unknown about choice."
+s05-P61-1,Anubis and every other god had exactly the same job.,,,Z,Check one attributed role against the description.
+s05-P61-2,The denial proves that nobody caused hunger.,,,M,Accept a marked purpose or denial with a plausible explanation.
+s05-P61-3,An expensive preparation proves a person was honest.,,,U,Check a plausible resource inference and a limit specific to conduct.
+s05-P62-1,1600 BCE is earlier because the number is smaller.,,,AE,Follow the direction toward the Common Era.
+s05-P62-2,That year must be when people invented canals.,,,F,Distinguish the dated example from the origin of a practice.
+s05-P62-3,Measurement cannot help anyone distribute water.,,,AC,Accept any relevant dimension tied to a decision and an explicit limit of this model.
+s05-P63-1,The season never affected planting.,,,AB,Check for a water change linked to timing.
+s05-P63-2,Reading the stone itself gives the meaning without comparing signs.,,,T,Look for comparison across versions of the same message.
+s05-P63-3,Once there is a date the flood must arrive exactly on schedule.,,,AD,Require a link between entries and scheduling with a plausible limit.
+s05-P64-1,A resource on a map proves that every nearby person made the same product.,,,V,Accept a specific feature linked to a plausible activity.
+s05-P64-2,A line for gold tells us everything about city life.,,,AI,"Require a settlement detail, its contribution beyond the route and a specific gap."
+s05-P65-1,The scene must express the wishes of every person shown.,,,V,Accept a plausible interest grounded in a particular choice.
+s05-P65-2,Davies chose the ancient procession and interviewed everyone in it.,,,AG,"Attribute the ancient selection, connect it to an inference and ask about an unrecorded experience."
+s05-P66-1,Two independent witnesses made separate reports of the scene.,,,R,Trace both back to one selection.
+s05-P66-2,Only a king’s words can establish a royal project.,,,AI,Accept a specific independently preserved trace and what it bears on.
+s05-P66-3,The royal names translate the entire message and settle every question about life there.,,,V,"Check attribution, an inference from local evidence and a question tied to language or time."
+s05-P67-1,We know every resident's view because we can read the signs.,,,V,Restrict the claim to recognized evidence.
+s05-P67-2,Egypt controlled Kush in both periods and Kush had no power of its own.,,,G,Match each direction with its period.
+s05-P67-3,One building site and one ironworking site reveal every job in both societies.,,,V,Check a date or period and evidence on both sides. Record the limit separately.
+s05-P57-4,The river ends at the first cataract.,,,A,Look for the branching coastal end before turning maps.

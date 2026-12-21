@@ -235,3 +235,4 @@ from_day,to_day,what,where,minutes,error,note
 65,66,s05-R65,own,0,V,Return during Together on 65 with the five-minute model and retry. Confirm privately before 66.
 70,71,s05-X70,opening,0,AH,File at close on 70. Deliver privately before 71 without lesson time.
 70,71,s05-X70b,opening,0,V,File at close on 70. Deliver privately before 71 without lesson time.
+67,68,s05-P67-3,own,0,V,File written feedback in the folder before day 68. Contrast and scope recorded separately from the exit. No additional class time.
