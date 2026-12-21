@@ -1480,3 +1480,66 @@ s07-T133-MN,1/4 at the midpoint.,,,M,Use the unit repair for M.
 s07-T133-MN,1/11 for eleven.,,,N,Use the unit repair for N.
 s07-T133-MP2,The whole.,,,J,Use the unit repair for J.
 s07-T133-MP5,Calls a half step a quarter.,,,M,Use the unit repair for M.
+s07-P117-4,Uses a boundary as the whole gap.,,,B,Check both bounding marks and the point inside.
+s07-P117-5,7 inches from counting zero.,,,B,Count the six complete spaces.
+s07-P117-6,Stops after four gaps by counting zero.,,,B,Check the common start and count equal gaps.
+s07-P117-7,The paper edge always starts the length.,,,A,Look for the origin even with a paper margin.
+s07-P117-8,Measures from a blank margin.,,,A,Check each mark from the aligned zero.
+s07-P117-9,Always circles the left tick.,,,x,Compare both distances to each dot.
+s07-P117-10,Counts only the first row.,,,x,Count all three rows once.
+s07-P118-4,One fifth by counting boundary marks.,,,B,Trace four equal intervals within one inch.
+s07-P118-5,Star measures 3 2/4 inches by counting zero.,,,B,Check the shorter key first and the tie.
+s07-P118-6,Four ticks leave only three spaces.,,,B,Look for five boundaries enclosing four equal steps.
+s07-P118-7,Adds both given amounts.,,,x,Add the missing amount back to check.
+s07-P118-8,Aligns different starting points.,,,A,Accept any two shared ticks with the zeros aligned.
+s07-P119-3,Seven fourths.,,,M,"Check for matching whole lengths, aligned starts and a common endpoint."
+s07-P119-4,1/2 for two wholes.,,,N,Count two steps of size one and two sets of four fourths.
+s07-P119-5,5 and 6 without units.,,,L,Accept equal names from either ruler.
+s07-P119-6,Matches a half with only one quarter.,,,M,Trace each pair. The first ends differ by two fourths and the last by one fourth.
+s07-P119-7,Adds 6 and 4.,,,J,Match six groups to the rows of four.
+s07-P119-8,1/5 for five.,,,N,Accept any whole value from the card over one.
+s07-P120-4,One cross at each value.,,,D,Check three crosses and the inch label.
+s07-P120-5,Draws unequal half steps.,,,C,Keep the same distance for every half.
+s07-P120-6,Only one new cross at 3 1/4.,,,D,Use the existing cross and add one per new reading.
+s07-P120-7,Chooses the farthest right column.,,,x,Trace the highest column to its label.
+s07-P120-8,Adds only two crosses.,,,D,Check that the three original crosses remain and there are six in all.
+s07-P120-9,Subtracts nine once.,,,J,Use nine equal groups to check.
+s07-P120-10,One mark covers both.,,,D,Check for distinct marks in one column.
+s07-P121-6,Only one cross.,,,D,Match each reading to one cross and read the unit aloud.
+s07-P122-3,Kilograms for the tiny gram reference.,,,E,Check the reference labels after hefting.
+s07-P122-4,Kilograms for the light block.,,,E,Accept plausible positions between references. Verify both later readings with the equipment key.
+s07-P122-5,Labels the second step 2 grams.,,,F,Use four equal steps. Accept initial guesses within the marked bounds.
+s07-P122-6,Moves one space per gram.,,,F,Place the block between the first and second steps and the tile between the second and third.
+s07-P122-7,Uses a kilogram for a tiny block.,,,E,Accept a comparison with the masses actually held.
+s07-P122-8,Leaves one cross.,,,D,Look only at the assigned feature in each round.
+s07-P123-5,Chooses by height alone.,,,x,Compare the same fill size for both.
+s07-P123-6,Says different fills count equally.,,,x,Look for a common unit to make the comparison fair.
+s07-P123-7,5 liters for the fifth step.,,,F,Trace equal steps from zero through eight.
+s07-P123-8,Keeps the taller vessel as larger after counting.,,,x,"Check left and right counts by set, 2 and 4, 3 and 5, 4 and 6, 5 and 7."
+s07-P123-9,Counts by ones on every card.,,,F,Check five equal gaps on the assigned card.
+s07-P123-10,Writes a bare number.,,,L,Observe the actual pour into the empty measure and read the level.
+s07-P124-5,Counts both marks as two liters.,,,F,Trace between adjacent whole-liter marks.
+s07-P124-6,Advances one liter on every card.,,,F,Check all five increments starting from zero.
+s07-P124-7,Treats the fourth mark as four liters on every scale.,,,F,"Use steps 4, 3, 4 and 3 respectively. One fill is only part of each gap."
+s07-P125-3,6:08 a.m.,,,H,Check eight groups of five and the hour already passed.
+s07-P125-4,11:45 for quarter to eleven.,,,G,Trace one quarter turn and three quarter turns.
+s07-P125-5,Counts to one hundred.,,,I,Move both hands and verify the next hour mark.
+s07-P125-6,6:57 for the second face.,,,G,"Use the last hour reached, complete fives and extra ticks."
+s07-P125-7,1:06 on the left.,,,H,Count from the last group of five to each minute hand.
+s07-P125-8,Puts the short hand on eight.,,,G,Check the given minute hand and proportionate hour progress.
+s07-P125-9,Chooses 604 by comparing ones first.,,,x,Compare the matching hundreds before tens.
+s07-P125-10,Names the numeral instead of the count.,,,H,Check both hands move forward together.
+s07-P125-11,3 liters on the first.,,,F,Count the labeled steps and include liters.
+s07-P126-3,Reads clock numerals as minute counts.,,,H,Trace two advances of fifteen minutes.
+s07-P126-4,Counts 58 minutes to three.,,,I,Trace from 2:42 to three and check six gaps remain.
+s07-P126-5,Counts the starting tick as a minute.,,,B,Accept any two accurate splits of the middle line.
+s07-P126-6,25 without a unit.,,,L,Check the first arc against the hour and reverse the last jump.
+s07-P126-7,Divides one factor by the other.,,,J,Read both divisions as missing factors.
+s07-P126-8,Rounds the first hour to seven.,,,G,Check the last hour reached and the minute tick after a complete five.
+s07-P127-3,47 minutes.,,,I,Count seven steps to the change of hour.
+s07-P127-4,Writes 19 with no unit.,,,L,Count on from four past eleven to twenty-three past.
+s07-P127-5,17 alone.,,,L,Count forward from 31 to 48.
+s07-P127-6,Adds to get 2:58.,,,J,Count back 21 minutes and check by adding.
+s07-P127-7,Garden ends at 8:67.,,,I,"Check 12 to 39, 9 minutes then 7, 48 back 15, and 3 to 32."
+s07-P127-8,Moves backward from the start of Sketch.,,,J,"Check direction, hour break and both endpoints."
+s07-P127-9,Labels the jump from 3:50 to four as 50 minutes.,,,I,Use the indicated cue. Stop at the hour and name the unit.
