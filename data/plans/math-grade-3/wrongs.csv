@@ -831,3 +831,58 @@ s04-P71-9,Count the middle column on both sides.,,,G,Overlaps a column.
 s04-P71-10,15 + 3 = 18.,15+3,18,E,Drops the second height.
 s04-P71-11,5 ÷ 15 for a width.,,,F,Reverses the area and the height.
 s04-P71-12,Only the first piece uses 5.,,,E,Drops the second height.
+s04-P72-1,Only one height marked.,,,E,Misses the second full height.
+s04-P72-2,7 for the first product.,2+5,7,C,Adds the factors.
+s04-P72-3,131 for the difference.,82+49,131,x,Adds instead of subtracting.
+s04-P72-4,8 + 4 = 12 square units.,4*2+4,12,E,Counts only the second width.
+s04-P72-5,8 + 16.,,,x,Uses the first cut although the parts here are equal.
+s04-P72-6,3 square units.,3,3,E,Uses width alone.
+s04-P72-7,35 squares.,5*7,35,G,Counts one column twice.
+s04-P72-8,15 + 3 = 18.,15+3,18,E,Drops the height of one part.
+s04-P72-9,5 ÷ 15 for one part.,,,F,Starts with the height instead of the area.
+s04-P72-10,A separate height for every strip.,,,x,Confuses cut position with height.
+s04-P72-11,Both halves include the same middle column.,,,G,Repeats a column.
+s04-P72-12,15 units for each half.,,,x,Confuses area with length.
+s04-P73-1,4 squares on a tray.,,,x,Confuses a packet with a tray.
+s04-P73-2,18 squares.,3*(2+4),18,D,Adds the packet count to the size.
+s04-P73-3,14 for the first fact.,16-2,14,B,Removes one pair.
+s04-P73-4,905 for the difference.,621+284,905,x,Adds the given amounts.
+s04-P73-5,Only 2 packets in all.,,,x,Counts packets on one tray only.
+s04-P73-6,2 + 4 makes 6 squares per tray.,2+4,6,D,Changes the sign inside the tray.
+s04-P73-7,15 and 3 square units.,5*3|3,15|3,E,Leaves the second part at unit height.
+s04-P73-8,Only 2 whole packets.,,,x,Counts a single tray.
+s04-P73-9,2 × (2 + 4) = 12.,2*(2+4),12,D,Replaces a multiplication sign.
+s04-P73-10,Only one packet moved with the tray.,,,x,Loses half a tray.
+s04-P74-1,7 for the second product.,6+1,7,C,Adds the factors.
+s04-P74-2,5 for the second quotient.,6-1,5,B,Removes only one single.
+s04-P74-3,141 for the difference.,93+48,141,x,Uses the wrong sign.
+s04-P74-4,19 left.,20-1,19,x,Removes a mark instead of a whole row.
+s04-P74-5,4 + 6 = 10.,4+6,10,C,Adds the count of groups to the size.
+s04-P74-6,2 + 4 = 6.,2+4,6,D,Adds instead of multiplying the packet sizes.
+s04-P74-7,10.,8+2,10,x,Adds two instead of doubling.
+s04-P74-8,10.,15-5,10,B,Takes out one group.
+s04-P74-9,11.,9+2,11,C,Adds factors.
+s04-P74-10,8 + 4 = 12.,4*2+4,12,E,Omits the second height.
+s04-P74-11,Skip the last double.,,,x,Leaves only two sixes.
+s04-P74-12,7 locations total.,,,x,Counts cuts along only the longer edge.
+s04-P74-13,The edge is a helpful cut.,,,x,Leaves no second piece.
+s04-P74-14,Remove just one dot.,,,x,Does not take a complete row.
+s04-P75-15,10 for the division.,20-10,10,B,Removes just one group.
+s04-P75-16,2 + 5 = 7.,2+5,7,C,Adds the factors.
+s04-P75-17,8 + 4 = 12.,4*2+4,12,E,Uses only the second width.
+s04-P75-18,10 for the product.,2+8,10,C,Adds factors.
+s04-P75-19,10 for division.,15-5,10,B,Removes one group.
+s04-P75-20,7 for multiplication.,2+5,7,C,Adds factors.
+s04-P75-21,6 for division.,12-6,6,B,Takes away one group.
+s04-P75-22,Only repeats the answer.,,,x,The method remains unverified.
+s04-P77-1,10 on the first division.,15-5,10,B,Subtracts a group once.
+s04-P77-2,8 per pair.,,,A,Confuses the two roles.
+s04-P77-3,14 moves.,16-2,14,B,Counts what is left after one removal.
+s04-P77-4,6 + 4 = 10.,6+4,10,C,Adds the number of packets to their size.
+s04-P77-5,2 + 4 = 6.,2+4,6,D,Changes the operation.
+s04-P77-6,6 ÷ 24.,,,F,Starts with the group count.
+s04-P77-7,8 + 4 = 12 altogether.,2*4+4,12,E,Omits the second height.
+s04-P77-8,20 squares.,16+4,20,G,Counts a column twice.
+s04-P77-9,1 more.,,,H,Adds only a single square.
+s04-P77-10,The pattern says so.,,,I,Restates the pattern.
+s04-P77-11,634 for the sum.,428+196+10,634,x,Counts a new ten twice.

@@ -230,3 +230,4 @@ from_day,to_day,what,where,minutes,error,note
 75,77,s04-X75,Groups,0,J,Inside the five-minute feedback packet. Replace repeated targets privately.
 76,77,End-of-unit assessment feedback,Groups,5,,Return all components including Fact Strategy Record and personal choice. Mark one repair.
 77,78,Selected transfer slip,On your own,2,,Return privately after hook and retrieval with one cue for open needs.
+75,77,Waiting Work retries s04-P75-16 s04-P75-17,Groups,0,,Return checked retries with the same five-minute feedback packet as the choice slip.
