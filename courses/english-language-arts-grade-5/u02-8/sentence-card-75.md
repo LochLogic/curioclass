@@ -11,4 +11,4 @@ teacher_note: Open after isolated reading. Keep the connected reading and the st
 
 The statistician counted the plants in each patch.
 
-Regionality shaped how each town named the bird.
+The judges praised the originality of her kite design.

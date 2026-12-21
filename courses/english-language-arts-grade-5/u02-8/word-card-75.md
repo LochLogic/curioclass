@@ -11,4 +11,4 @@ teacher_note: Open first in private. Use before the private sentence card.
 
 statistician
 
-regionality
+originality
