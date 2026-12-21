@@ -39,7 +39,7 @@ Day ____  Task ____  Record only individuals seen or heard. Use six rows for exi
 
 ## Check day ____ | Group ____
 
-One minute for patterns, 35 seconds for travel and 25 for shapes. Finish the record during a minute of repeats. Use the two taught names in card order. Keep each feature separate. Compare only beat to the first pattern.
+Set scarves at starts. Allow 15 seconds for both names in card order, conditions and prompt, then 45 for patterns. Take 5 seconds to park scarves and ask the travel prompt, then 30 for travel. Take 10 seconds to stop at new spots and ask the shape prompt, then 15 for shapes. Finish marking during 60 seconds of repeats. Keep each feature separate. Compare only beat to the first pattern.
 
 | No. | Source 1 | Source 2 | Travel | Spot | Scarf | Beat | Item 1 |
 |---|---|---|---|---|---|---|---|

@@ -13,7 +13,7 @@ Sound a steady beat. Ask, “How do dances from different places use the beat, a
 
 Use the space map, a drum or live taps, six private records, a pencil, practice cards, short scarves or paper strips, trail slips and a plain sheet. Save the name card in a closed envelope until the check. Prepare folded slips after the second check. Send the bilingual note home at the start.
 
-Read all print aloud. Say the settings are made up for practice. Introduce each new action alone. Show it briefly, then watch six groups of five for half a minute each while others pulse. Save the first attempt, offer one cue privately and look again. Build at least fifteen brisk minutes within each child's range, including active watchers. Keep feedback about movement. No comparisons, penalties, public picks or comments on bodies.
+Read all print aloud. Say the settings are made up for practice. Keep day 136's baseline separate, six groups of five for 30 seconds each and a minute to retry. After that, set equipment within reach and show each new action alone before its three-minute round. Watch six groups of five for 25 seconds each while others pulse. Within each turn save the first attempt, offer one cue privately and look again. In the final 30 seconds signal everyone, scan, correct, repeat and reset. Build at least fifteen brisk minutes within each child's range, including active watchers. Keep feedback about movement. No comparisons, penalties, public picks or comments on bodies.
 
 ## Whose dance?
 
