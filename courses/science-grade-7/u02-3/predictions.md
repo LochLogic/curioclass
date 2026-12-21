@@ -7,7 +7,7 @@ credit: ours
 ---
 # Prediction sheet
 
-Start both proposals from the same baseline. Change one input per proposal. Keep every test cup open.
+Start both proposals with a loose outer wrap and 2 g of salt. Change only the outer fit in the first row. In the second, keep the loose wrap and change only the mass to 1 g or 3 g. Keep every test cup open.
 
 | Change | Fixed inputs | Energy path | Predicted minute 6 °C |
 | ---|---|---|--- |

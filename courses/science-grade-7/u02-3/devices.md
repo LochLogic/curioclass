@@ -7,7 +7,7 @@ credit: ours
 ---
 # Device backups
 
-Invented for practice. Keep target and room starts at 20 °C, compartment water at 30 mL and target at 10 mL. Use 2 g calcium chloride and matching stirring. Record target °C. Use the assigned model only after predicting.
+Invented for practice. Cover both snug rows before sharing. Reveal Snug wrap only at the modified test and Snug repeat only at the partner retest. Keep target and room starts at 20 °C, compartment water at 30 mL and target at 10 mL. Use 2 g calcium chloride and matching stirring. Record target °C. Use the assigned model only after predicting.
 
 | Trial | 0 min | 2 min | 4 min | 6 min |
 | ---|---|---|---|--- |
@@ -16,4 +16,4 @@ Invented for practice. Keep target and room starts at 20 °C, compartment water 
 | Snug wrap |20.0|23.0|25.0|24.8 |
 | Snug repeat |20.0|22.9|24.9|24.7 |
 
-Use loose fit as the first model and snug fit as the change. Keep actual trials separate.
+Loose wrap is the invented baseline. Keep actual trials separate.
