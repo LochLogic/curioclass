@@ -9,6 +9,8 @@ credit: ours
 
 Made-up cases. Use one row. Fold the right column away until you try alone.
 
+<!-- R [[s04-P49-3]], G [[s04-P49-4]] -->
+
 | Cue | Compare | Try alone |
 |---|---|---|
 | 49 R | Trace who pays. | A rule excuses high officials from a charge. Does rank matter? |

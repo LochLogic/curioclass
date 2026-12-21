@@ -9,6 +9,8 @@ credit: ours
 
 Made-up cases. Use one row. Fold the right column away until you try alone.
 
+<!-- H [[s04-P48-4]], AA [[s04-P48-5]], AB [[s04-P48-6]], Q [[s04-P48-7]], G [[s04-P48-8]] -->
+
 | Cue | Compare | Try alone |
 |---|---|---|
 | 48 H | Use the chronology strip. | An older fragment survives beside a later full rule. Which is earlier? |

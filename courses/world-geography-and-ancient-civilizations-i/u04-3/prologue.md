@@ -13,7 +13,7 @@ The king says the gods chose him to establish justice so the strong would not ha
 
 Code of Hammurabi, prologue. Adapted from L. W. King, public domain.
 
-Fold this margin over the source.
+Keep this margin folded back until invited.
 
 Who? __________ When? __________ For whom? __________ Why? __________
 
@@ -29,6 +29,12 @@ A • A governor ordered this monument at the end of a term to impress visitors.
 
 B • A repair crew recorded unfinished stonework that same week.
 
+<!-- [[s04-P47-4]] -->
 What could you check across these labels? __________
 
-Try alone. At opening time a donor posted a plaque thanking the builders for visitors to read. What would you ask about it? __________
+<!-- [[s04-P47-5]] -->
+Try alone. At opening time a donor posted a plaque thanking the builders for visitors to read. What would you ask about it?
+
+My missing question ______________________________________
+
+My answer or evidence to seek ______________________________

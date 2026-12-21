@@ -7,6 +7,7 @@ credit: ours
 ---
 # A single rule
 
+<!-- [[s04-P50-4]] -->
 Rule 229 • Write a paragraph judging justice for one party. Cite the clause. Answer a competing view about deterrence or severity.
 
 ________________________________________________________

@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 4.3: Whose justice did the king describe?
 
-Retrieve questions before showing The promise. After the household comparison allow the full five minutes for the monument retry. Use the chronology to check priority.
+Retrieve questions before showing The promise. On day 47, after the story repair and before the chronology comparison, allow the full five minutes for the monument retry. Use the chronology to check priority.
 
 Read penalties separately and without enactment. Rank translations vary. A term translated as “freed” need not establish previous enslavement. Mark the difference between what the law orders and what courts did. Retain the prologue, clauses and independent argument for the inquiry.
 

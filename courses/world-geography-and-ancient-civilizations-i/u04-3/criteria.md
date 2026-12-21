@@ -7,6 +7,7 @@ credit: ours
 ---
 # One problem, two tests
 
+<!-- [[s04-P49-5]] -->
 Problem • protecting borrowers in a failed harvest year
 
 Rule 48 condition __________ Time limit __________

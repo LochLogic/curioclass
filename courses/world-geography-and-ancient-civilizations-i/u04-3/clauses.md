@@ -9,15 +9,15 @@ credit: ours
 
 Babylon, eighteenth century BCE. Code of Hammurabi. Adaptations from L. W. King, public domain.
 
-196 • An eye injury calls for corresponding injury here.
+196 • Blinding an equal in one eye brings the same injury.
 
 Fold back before continuing.
 
-198 • In another rank relationship the penalty is payment for eye injury.
+198 • Blinding a lower-status free person in one eye requires payment.
 
 Fold back before continuing.
 
-199 • For injuring an enslaved person's eye the payment goes to the enslaver.
+199 • Blinding an enslaved person in one eye requires paying the enslaver.
 
 Fold back before continuing.
 
