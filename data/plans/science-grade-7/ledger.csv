@@ -352,34 +352,34 @@ science-grade-7,u05-3,,case,mealworm boxes with 10 g and 40 g of bran,"exit E13 
 science-grade-7,u05-3,,case,"goat herd mass rises, count unchanged","exit E14 day 110, invented for practice",planned,
 science-grade-7,u05-3,,case,barn mice level off at 60 nest spaces,"exit E15 day 111, invented for practice",planned,
 science-grade-7,u05-3,,case,hares on two islands with 3 and 1 food units,"exit E16 day 112, invented for practice",planned,
-science-grade-7,u01-2,,term,property,"review of science-grade-5 u03-1 day 45, day 7 tests beyond color",planned,no
-science-grade-7,u01-2,,term,density: mass in a given volume,"review of science-grade-6 u03-6 day 79, day 7 grams per milliliter and day 11 relative density",planned,no
-science-grade-7,u01-2,,term,boiling point: temperature at which a liquid boils at a given pressure,"review of science-grade-6 u03-3 day 66, day 7 records",planned,no
-science-grade-7,u01-2,,term,melting point,day 7 compare temperatures at which solid samples melt under the same conditions,planned,yes
-science-grade-7,u01-2,,term,solubility,"review of science-grade-5 s03, planned only, give the meaning and conditions on day 7",planned,yes
-science-grade-7,u01-2,,term,flammability,day 7 supplied burning records only,planned,yes
-science-grade-7,u01-2,,term,odor,"day 7 supplied descriptions only, no sniffing",planned,yes
-science-grade-7,u01-2,,term,substance,day 7 identify a material by a set of properties,planned,yes
-science-grade-7,u01-2,,term,property profile,day 7 compare several measured or recorded properties under matching conditions,planned,yes
-science-grade-7,u01-2,,term,dissolve: material spreads through water in parts too small to see,"review of science-grade-6 u04-2 day 98, day 8 observation",planned,no
-science-grade-7,u01-2,,term,blank trial,day 9 comparison with water stirred without either ingredient,planned,yes
-science-grade-7,u01-2,,term,mixture,"review of science-grade-5 s03, planned only, use the separation record to establish meaning on day 10",planned,yes
-science-grade-7,u01-2,,term,new substance: material with different properties supported by controlled evidence,"review of science-grade-5 u03-3 day 52, day 10 readiness follow-up",planned,no
-science-grade-7,u01-2,,term,candidate,day 11 possible gas identity under comparison,planned,yes
-science-grade-7,u01-2,,term,qualified claim,day 12 say what the records support and leave open,planned,yes
-science-grade-7,u01-2,,routine,question board,"review of science-grade-6 u06-1 day 136, continue the board from section 1.1 on days 10 and 12",planned,
-science-grade-7,u01-2,,routine,What we saw and What we think,continue the two-column notebook from section 1.1 for the single and combined trials,planned,
-science-grade-7,u01-2,,routine,"fair test: keep the same, change one thing, watch one thing","review of science-grade-6 u06-3 day 151, days 9 and 10",planned,
-science-grade-7,u01-2,,routine,parallel wash-capacity check before wet work,"review of science-grade-6 u05-2 day 121, days 8 and 10 use supplied records if cleanup cannot fit",planned,
-science-grade-7,u01-2,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u04-4 day 112, extend section 1.1 with is supported and is not ruled out on day 12",planned,
-science-grade-7,u01-2,,model,candidate grid for relative density and flame records,days 11 and 12 keep unknown entries open and check repeat conditions,planned,
-science-grade-7,u01-2,,material,teacher-portioned citric acid and baking soda in open cups on trays,"day 8 first student handling of this pair, separate trials, combined only on day 10",planned,
-science-grade-7,u01-2,,case,two stand-ins and a third look-alike powder,"day 7 printed profiles with checked, invented and missing cells distinguished",planned,
-science-grade-7,u01-2,,investigation,single bath-bomb ingredients in water,"day 8 separate cups with one powder each, invented observation card for failed trials",planned,
-science-grade-7,u01-2,,investigation,"stirred water blank, each ingredient alone and both together","day 9 plan and critique, day 10 open trials and comparison of gas observations",planned,
-science-grade-7,u01-2,,case,separated mixture and recovered solid with a different profile,day 10 invented readiness comparison,planned,
-science-grade-7,u01-2,,case,"coded bag gas and four candidates, then three runs against one candidate","days 11 and 12 invented records, one repeat disagrees",planned,
-science-grade-7,u01-2,,case,"exit cases M and N unknown powder test and half sample, W observations and recovery profile, R and T equal-volume controls and combination, X and Y fizz, S U V gas exclusions by density and flammability, K and L","days 7 to 12 invented for practice, tickets only",planned,
+science-grade-7,u01-2,7,term,property,"review of science-grade-5 u03-1 day 45, day 7 tests beyond color",written,no
+science-grade-7,u01-2,7,term,density: mass in a given volume,"review of science-grade-6 u03-6 day 79, day 7 grams per milliliter and day 11 relative density",written,no
+science-grade-7,u01-2,7,term,boiling point: temperature at which a liquid boils at a given pressure,"review of science-grade-6 u03-3 day 66, day 7 records",written,no
+science-grade-7,u01-2,7,term,melting point,day 7 compare temperatures at which solid samples melt under the same conditions,written,yes
+science-grade-7,u01-2,7,term,solubility,"review of science-grade-5 s03, planned only, give the meaning and conditions on day 7",written,yes
+science-grade-7,u01-2,7,term,flammability,day 7 supplied burning records only,written,yes
+science-grade-7,u01-2,7,term,odor,"day 7 supplied descriptions only, no sniffing",written,yes
+science-grade-7,u01-2,7,term,substance,day 7 identify a material by a set of properties,written,yes
+science-grade-7,u01-2,7,term,property profile,day 7 compare several measured or recorded properties under matching conditions,written,yes
+science-grade-7,u01-2,8,term,dissolve: material spreads through water in parts too small to see,"review of science-grade-6 u04-2 day 98, day 8 observation",written,no
+science-grade-7,u01-2,9,term,blank trial,day 9 comparison with water stirred without either ingredient,written,yes
+science-grade-7,u01-2,10,term,mixture,"review of science-grade-5 s03, planned only, use the separation record to establish meaning on day 10",written,yes
+science-grade-7,u01-2,10,term,new substance: material with different properties supported by controlled evidence,"review of science-grade-5 u03-3 day 52, day 10 readiness follow-up",written,no
+science-grade-7,u01-2,11,term,candidate,day 11 possible gas identity under comparison,written,yes
+science-grade-7,u01-2,12,term,qualified claim,day 12 say what the records support and leave open,written,yes
+science-grade-7,u01-2,10,routine,question board,"review of science-grade-6 u06-1 day 136, continue the board from section 1.1 on days 10 and 12",written,
+science-grade-7,u01-2,8,routine,What we saw and What we think,continue the two-column notebook from section 1.1 for the single and combined trials,written,
+science-grade-7,u01-2,9,routine,"fair test: keep the same, change one thing, watch one thing","review of science-grade-6 u06-3 day 151, days 9 and 10",written,
+science-grade-7,u01-2,8,routine,parallel wash-capacity check before wet work,"review of science-grade-6 u05-2 day 121, days 8 and 10 use supplied records if cleanup cannot fit",written,
+science-grade-7,u01-2,12,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u04-4 day 112, extend section 1.1 with is supported and is not ruled out on day 12",written,
+science-grade-7,u01-2,11,model,candidate grid for relative density and flame records,days 11 and 12 keep unknown entries open and check repeat conditions,written,
+science-grade-7,u01-2,8,material,teacher-portioned citric acid and baking soda in open cups on trays,"day 8 first student handling of this pair, separate trials, combined only on day 10",written,
+science-grade-7,u01-2,7,case,two stand-ins and a third look-alike powder,"day 7 printed profiles with checked, invented and missing cells distinguished",written,
+science-grade-7,u01-2,8,investigation,single bath-bomb ingredients in water,"day 8 separate cups with one powder each, invented observation card for failed trials",written,
+science-grade-7,u01-2,10,investigation,"stirred water blank, each ingredient alone and both together","day 9 plan and critique, day 10 open trials and comparison of gas observations",written,
+science-grade-7,u01-2,10,case,separated mixture and recovered solid with a different profile,day 10 invented readiness comparison,written,
+science-grade-7,u01-2,12,case,"coded bag gas and four candidates, then three runs against one candidate","days 11 and 12 invented records, one repeat disagrees",written,
+science-grade-7,u01-2,12,case,"exit cases M and N unknown powder test and half sample, W observations and recovery profile, R and T equal-volume controls and combination, X and Y fizz, S U V gas exclusions by density and flammability, K and L","days 7 to 12 invented for practice, tickets only",written,
 science-grade-7,u01-3,,model,"same particles vibrating in place, sliding close together or moving far apart","review of science-grade-6 u03-3 day 66, days 15 and 16 test the intact particle account",planned,
 science-grade-7,u01-3,,routine,trace water particles through evaporation and condensation,"review of science-grade-6 u03-3 day 65, day 16 retrieval and follow-up",planned,
 science-grade-7,u01-3,,case,two supplied liquids alongside water in the heating sort,"day 16 compare mass and volume under matching conditions, keep solid M off these records",planned,
@@ -501,3 +501,27 @@ science-grade-7,u06-6,,case,"E1 aquifer community, wetland and lower-use alterna
 science-grade-7,u06-6,,case,"E2 schoolyard sediment export, vegetated strip and roof tank","days 154 to 156 invented for practice, withhold paired pilot results until day 155",planned,
 science-grade-7,u06-6,,case,"E3 four-region mineral veins, trapped oil, pumped gravel layer and soil profiles","day 157 invented for practice, assessment only",planned,
 science-grade-7,u06-6,,case,extension resource map for students ready to apply feedback,"day 158 invented for practice, separate from course check",planned,
+science-grade-7,u01-2,7,notation,g/mL for density,Divide mass in grams by solid volume in milliliters.,written,
+science-grade-7,u01-2,7,case,equal total masses for Pine and Fir with different gases,invented comparison after the day 6 handback,written,
+science-grade-7,u01-2,7,case,two portions of one solid with equal density,invented ratio example,written,
+science-grade-7,u01-2,7,skill,distinguish a missing measurement from a matching property,compare known pairs under matching conditions,written,
+science-grade-7,u01-2,7,case,M and N grain density test with a smaller sample,invented day 7 exit only,written,
+science-grade-7,u01-2,8,case,two same-smelling liquids with unequal densities,invented day 8 return,written,
+science-grade-7,u01-2,8,skill,compare visible grains with a coded solubility pattern,distinguish a timed observation from a maximum,written,
+science-grade-7,u01-2,8,case,single powder W observation and recovery evidence,invented day 8 exit only,written,
+science-grade-7,u01-2,9,case,recovered solid in a two-compartment kit,invented recovery card with fixed whole mass,written,
+science-grade-7,u01-2,9,routine,plan swap,review of science-grade-3 u01-2 day 6,written,
+science-grade-7,u01-2,9,skill,plan controlled comparisons with a stirred blank and single ingredients,set common watch and stir intervals and predict patterns for three explanations,written,
+science-grade-7,u01-2,9,case,clear liquids R and T in equal total volumes,invented day 9 paper exit only,written,
+science-grade-7,u01-2,10,case,stirred blank and combined trial with brief bubbles in both,invented comparison for day 9 repair,written,
+science-grade-7,u01-2,10,skill,argue from sustained bubbling against stirred water and both singles,contrast gas release with evidence from changed properties,written,
+science-grade-7,u01-2,10,case,liquid X and powder Y fizz claim,invented day 10 exit only,written,
+science-grade-7,u01-2,11,term,relative density,Compare gas density with air under matching conditions.,written,yes
+science-grade-7,u01-2,11,case,Reed Lake and Hill with matching relative density directions and a flame conflict,invented teacher model,written,
+science-grade-7,u01-2,11,case,bag record with Amber Blue Copper and Dune,"invented two possible matches, one exclusion and one missing test",written,
+science-grade-7,u01-2,11,skill,use a conflict despite another missing gas test,keep a possible match separate from an incomplete comparison,written,
+science-grade-7,u01-2,11,case,S U and V against a colorless unknown,invented day 11 exit only,written,
+science-grade-7,u01-2,12,case,F and G share a density direction but disagree on burning,invented day 12 practice,written,
+science-grade-7,u01-2,12,case,two colorless burning gases with opposite relative densities,invented repair,written,
+science-grade-7,u01-2,12,skill,evaluate a discordant repeat with missing temperature,qualify support with two comparable records and propose a challenge,written,
+science-grade-7,u01-2,12,case,K and L tested against an unknown gas,invented day 12 exit only,written,
