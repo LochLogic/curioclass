@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:math-grade-3:1,docs/courses/math-grade-3/s01.md,e050dea2fd7de75d,2026-12-20,docs/reviews/math-grade-3/stamp-read-unit_math-grade-3_1-claude.md,Claude (Opus reader),pass,delta,,"ss:math-grade-3=docs/courses/math-grade-3/scope-and-sequence.md@a157bccd9c55a3fd; data/plans/math-grade-3/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@b3e19b201334246c",,
