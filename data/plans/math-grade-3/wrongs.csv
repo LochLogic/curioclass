@@ -1086,3 +1086,41 @@ s05-P79-4,36 sets,48-12,36,E,Stops after one removal.
 s05-P81-3,20 for the total,2+18,20,C,Adds the two factors.
 s05-P82-7,30 grams,35-5,30,E,Subtracts five only once.
 s05-P84-2,22 + 8 = 30 alone,,,I,Omits the letter for the final amount.
+s05-P87-1,372 in the first space,,,x,Check the change in hundreds before the tens.
+s05-P87-2,4 ones,,,O,Include all ten from the opened strip.
+s05-P87-3,40 + 7,,,B,Match both parts to both mats.
+s05-P87-4,27 per pair,,,D,"Count groups of two, including the pairs made from singles."
+s05-P87-5,27 mats,,,K,Label what is inside one fixed group.
+s05-P87-6,Three rows of two tens only,,,x,Include the loose ones.
+s05-P87-7,22 folders,,,K,Use the amount in one folder.
+s05-P87-8,22 cards per packet,,,D,Count groups of three to exhaustion.
+s05-P87-9,63,,,E,Check that the product rebuilds the whole.
+s05-P88-1,12,,,E,Multiply back to 18.
+s05-P88-2,516 then 526,,,x,Track the tens and hundreds separately.
+s05-P88-3,40,,,E,Check the product of four and the quotient.
+s05-P88-4,10 + 15,,,x,Divide both parts by five.
+s05-P88-5,Calls both missing factor methods despite splitting 65.,,,x,Accept any classification supported by the written routes.
+s05-P88-6,10 each with 21 unused,,,O,Deal every single into the three known groups.
+s05-P88-6,17 mats,,,K,Counts mats instead of labeling the amount on one.
+s05-P89-1,10 pairs,,,x,Count the pairs among the ten remaining marks.
+s05-P89-2,10 and 4,,,C,Rebuild four equal sixes.
+s05-P89-3,448 then 447,,,x,Check the value of the last change.
+s05-P89-4,Only shares loops.,,,H,Require enough information and two actions.
+s05-P89-5,21 for loops,,,H,Check the partner's amounts and the final action.
+s05-P89-6,25 alone for loops,,,J,Check a nearby rounded value against the exact result.
+s05-P89-1,Taking five pairs leaves twenty pairs,(50-5*2)/2,20,N,The start leaves at least ten groups.
+s05-P91-1,10 for the product,,,C,Check two equal eights.
+s05-P91-2,383 then 382,,,x,Check which place changed.
+s05-P91-3,20,,,A,Track the value of each bundle.
+s05-P91-4,20 and 5,,,B,Trace both rows of five.
+s05-P91-5,11,,,C,Use one addend per group.
+s05-P91-6,63,,,E,Count until no cards remain.
+s05-P91-7,22 folders,,,K,The three folders are fixed.
+s05-P91-8,9,,,F,Rebuild the total before dividing.
+s05-P91-9,84,,,G,Group both sixes before joining twelve.
+s05-P91-10,12 + 12 = 24 alone,,,I,Give the letter a meaning.
+s05-P91-11,24 alone,,,J,Check both rounded addends.
+s05-P91-12,311,,,L,Follow each new unit to the next place.
+s05-P91-13,465,,,M,Trade a hundred and a ten before removing.
+s05-P91-6,22 cards per packet,,,D,The tally counts packets.
+s05-P91-9,12,,,H,Stops before the join.
