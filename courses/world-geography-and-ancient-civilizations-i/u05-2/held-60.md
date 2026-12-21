@@ -7,4 +7,4 @@ credit: ours
 ---
 # Store orders
 
-Made up. A priest directs a storehouse. A scribe counts grain from farmers. An artisan makes storage jars. The pharaoh orders temporary service by free people. Both the people called up and an enslaved captive receive food.
+Made up. A priest directs a storehouse. A scribe counts grain from farmers. An artisan makes storage jars. The pharaoh orders some of those farmers to give temporary service. The store feeds those farmers and an enslaved captive.

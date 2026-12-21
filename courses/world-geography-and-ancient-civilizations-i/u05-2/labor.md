@@ -7,7 +7,7 @@ credit: ours
 ---
 # Work and choice
 
-Giza, Old Kingdom. Pyramid crews received food as pay. The magazine article and A settlement at Giza describe the same excavation led by Mark Lehner.
+Giza, Old Kingdom. Evidence suggests most pyramid builders were Egyptian workers who received food, owed compulsory service, or both. The magazine article and A settlement at Giza describe the same excavation led by Mark Lehner.
 
 Labor records. Loprieno describes compulsory service in the Old Kingdom. Free people could owe temporary labor. New Kingdom records describe people held as property and forced to work. Some were war captives. A record of captivity leaves much of a person's life untold.
 
