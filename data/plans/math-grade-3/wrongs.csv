@@ -456,3 +456,98 @@ s03-P59-c2,700,,,D,Changes place.
 s03-P59-c4,800,,,E,Always goes down.
 s03-P59-c7,900 is closer.,,,F,Denies the tie.
 s03-P59-h,499,317+182,499,H,Stops after the gain.
+s03-P39-1,476 for the second.,400+70+6,476,A,Drops ten of the sixteen ones.
+s03-P39-2,532 from 500 + 30 + 2.,500+30+2,532,G,Swaps the first two places.
+s03-P39-3,117,243-126,117,x,Subtracts instead of joining.
+s03-P39-4,805,574+231,805,x,Joins instead of removing.
+s03-P39-5,64,46+28-10,64,A,Omits the new ten.
+s03-P39-6,5,8+7-10,5,A,Counts only the ones outside the completed ten.
+s03-P39-7,"10, 13, 11.",8+2|3+10|6+5,10|13|11,x,Adds the factors. Trace one full row per group.
+s03-P39-8,325,300+20+5,325,G,Swaps tens and ones.
+s03-P39-9,642,6*100+4*10+2,642,G,Trades headings instead of units.
+s03-P39-10,472,400+60+12,472,C,Keeps all six strips after opening one.
+s03-P40-1,"15, 6, 13.",5+10|4+2|8+5,15|6|13,x,Adds the factors. Trace one full row per group.
+s03-P40-2,53,36+27-10,53,A,Drops the extra ten.
+s03-P40-3,Eight pairs cover all 18.,,,x,Stops after 16 marks.
+s03-P40-4,454,318+146-10,454,A,Omits the new ten.
+s03-P40-5,Each sum increases by two.,,,x,Changes both parts.
+s03-P40-6,642,600+40+2,642,G,Switches hundreds and tens.
+s03-P40-7,325,300+20+5,325,G,Switches hundreds and tens.
+s03-P40-8,581,419+172-10,581,A,Drops the new ten.
+s03-P40-9,321 tags.,,,x,Reports the part removed.
+s03-P41-1,"12, 8, 18.",7+5|6+2|8+10,12|8|18,x,Adds the factors. Trace one full row per group.
+s03-P41-2,50,5*10,50,x,Counts both end marks and all marks between.
+s03-P41-3,383,254+139-10,383,A,Loses a ten in the ones sum.
+s03-P41-4,438,138+300,438,x,Adds one without taking it from 138.
+s03-P41-5,461,326+145-10,461,A,Loses the composed ten.
+s03-P41-6,372,247+135-10,372,A,Loses the composed ten.
+s03-P41-7,465,328+147-10,465,A,Drops a new ten.
+s03-P41-8,442,383+159-100,442,A,Drops a hundred.
+s03-P42-1,"14, 14, 8.",4+10|9+5|6+2,14|14|8,x,Adds the factors. Trace one full row per group.
+s03-P42-2,465,328+147-10,465,A,Records only the five singles.
+s03-P42-3,373,245+138-10,373,A,Drops the traded ten.
+s03-P42-4,543,356+287-100,543,A,Drops the new hundred.
+s03-P42-5,461,326+145-10,461,A,Loses the composed ten.
+s03-P42-6,484,338+156-10,484,A,Loses the composed ten.
+s03-P42-7,386,229+167-10,386,A,Omits the ten from sixteen ones.
+s03-P42-8,519,376+243-100,519,A,Drops the grid made from strips.
+s03-P43-1,"11, 15, 12.",9+2|5+10|7+5,11|15|12,x,Adds the factors. Trace one full row per group.
+s03-P43-2,10,10*1,10,x,Reads a group of strips as singles.
+s03-P43-3,372,263+119-10,372,A,Leaves the ten out.
+s03-P43-4,"74, 76, 78.",41+33|42+34|43+35,74|76|78,x,Increases both addends.
+s03-P43-5,543,356+287-100,543,A,Loses the composed hundred.
+s03-P43-6,616,265+451-100,616,A,Loses the composed hundred.
+s03-P43-7,372,249+133-10,372,A,Drops the new ten.
+s03-P43-8,"74, 74, 74.",41+33|41+33|41+33,74|74|74,x,Treats the whole as fixed.
+s03-P44-1,"13, 17, 5.",8+5|7+10|3+2,13|17|5,x,Adds the factors. Trace one full row per group.
+s03-P44-2,1 in the ones column.,1*1,1,G,Puts the mark one place too far right.
+s03-P44-3,543,356+287-100,543,A,Loses the new hundred.
+s03-P44-4,461,326+145-10,461,A,Loses the composed ten.
+s03-P44-5,403,257+156-10,403,A,Loses the composed ten.
+s03-P44-6,613,426+197-10,613,A,Loses the new ten.
+s03-P44-7,672,519+163-10,672,A,Loses the new ten.
+s03-P44-8,683,455+238-10,683,A,Loses the new ten.
+s03-P45-1,421,943-521-1,421,x,Takes one extra single.
+s03-P45-2,437,400+30+7,437,B,Reverses places instead of opening a group.
+s03-P45-3,"16, 9, 11.",6+10|4+5|9+2,16|9|11,x,Adds the factors. Trace one full row per group.
+s03-P45-4,26,516-400-90,26,x,Stops before the last jump.
+s03-P45-5,516,493+7+16,516,x,Reads the final stop as the distance.
+s03-P45-6,461,326+145-10,461,A,Loses the new ten.
+s03-P45-7,381,235+156-10,381,A,Leaves out the ten formed from eleven ones.
+s03-P45-8,322,648-316-10,322,x,Removes an extra ten.
+s03-P45-9,22,622-600,22,x,Skips the first jump.
+s03-P46-1,"5, 19, 11.",3+2|9+10|6+5,5|19|11,x,Adds the factors. Trace one full row per group.
+s03-P46-2,346,300+40+6,346,B,Reverses the ones.
+s03-P46-3,433,572+10-149,433,C,Keeps the opened ten.
+s03-P46-4,346,300+40+6,346,B,Reverses the tens and ones.
+s03-P46-5,423,400+20+3,423,B,Reverses the removal in short places.
+s03-P46-6,497,746+10-259,497,C,Keeps one extra ten.
+s03-P47-1,"18, 7, 9.",8+10|5+2|4+5,18|7|9,x,Adds the factors. Trace one full row per group.
+s03-P47-2,736,600+130+6,736,A,Loses the ten composed from sixteen ones.
+s03-P47-3,556,784+10-238,556,C,Keeps eight tens.
+s03-P47-4,428,836+10-418,428,C,Keeps the third ten.
+s03-P47-5,599,725-136+10,599,C,Keeps the opened ten.
+s03-P47-6,479,753+10-284,479,C,Keeps the donated ten in 600 + 150 + 13.
+s03-P47-7,548,814+10-276,548,C,Keeps eleven tens in the last row.
+s03-P47-8,7 ones.,7*1,7,G,Reads the replacement in the wrong column.
+s03-P48-1,"9, 13, 14.",7+2|8+5|4+10,9|13|14,x,Adds the factors. Trace one full row per group.
+s03-P48-2,763,600+150+13,763,C,Counts the opened ten again.
+s03-P48-3,574,723+10-159,574,C,Leaves an extra ten.
+s03-P48-4,It still makes 804.,,,C,Accepts the extra ten.
+s03-P48-5,547,804+10-267,547,C,Keeps ten tens along with fourteen ones.
+s03-P48-6,537,762-235+10,537,C,Keeps the opened ten.
+s03-P48-7,427,706+10-289,427,C,Retains ten tens.
+s03-P48-8,434,400+30+4,434,B,Reverses the tens.
+s03-P48-9,When the hundred opened.,,,x,Counts fewer hundreds as a smaller whole.
+s03-P49-1,"11, 15, 10.",6+5|5+10|8+2,11|15|10,x,Adds the factors. Trace one full row per group.
+s03-P49-2,532,965-423-10,532,x,Takes an extra ten.
+s03-P49-3,A ten for the last one.,,,x,Mistakes the place receiving tens for the place opened.
+s03-P49-4,383,683-300,383,x,Omits the first jump.
+s03-P49-5,726,852-136+10,726,C,Keeps the opened ten.
+s03-P49-6,442,861-429+10,442,C,Keeps the opened ten.
+s03-P49-7,643,600+40+3,643,B,Reverses places instead of opening a group.
+s03-P49-8,449,874-435+10,449,C,Keeps the opened ten.
+s03-P49-9,325,300+20+5,325,B,Reverses places instead of opening a group.
+s03-P49-10,376,604-238+10,376,C,Keeps the opened ten.
+s03-P49-11,633,600+30+3,633,B,Reverses places instead of opening a group.
+s03-P49-12,95 from 826.,921-826,95,x,Maximizes hundreds but leaves a smaller tens place.

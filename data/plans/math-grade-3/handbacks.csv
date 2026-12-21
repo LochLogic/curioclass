@@ -169,3 +169,16 @@ from_day,to_day,what,where,minutes,error,note
 57,59,s03-X57,compose,5,H,"Return in the day 58 packet. Trace both actions during compose, or during subtract for the first group."
 58,59,End-of-unit assessment feedback,Groups,5,,Include day 57 cues in closed packets. Read and mark a route before groups.
 59,60,Selected transfer and open cues,Opening,5,,Return privately during opening transitions. Carry computation unchanged.
+39,40,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+40,41,s03-P40-9,own,0,,Return the independent record with its cue inside the exit return. Allow a correction in those same five minutes.
+40,41,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+41,42,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+42,43,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+43,44,s03-P43-4,own,0,,Return the independent record with its cue inside the exit return. Allow a correction in those same five minutes.
+43,44,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+44,45,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+45,46,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+46,47,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+47,48,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+48,49,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
+49,50,Practice hearing roster,Partners,0,,Hear the next six for 45 seconds each within partner work. Record actual names and passes.
