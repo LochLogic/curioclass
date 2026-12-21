@@ -403,3 +403,95 @@ s04-P52-7,The whole town is assured extra supplies.,,,L,Check the cited clue and
 s04-P52-8,The town began on the date of the list.,,,AD,Check the cited clue and allow a supported alternative.
 s04-P52-9,The count and the official have nothing to do with each other.,,,N,Check the cited clue and allow a supported alternative.
 s03-P55-3,"We displayed the guide, so everyone has better water access.",,,H,Separate sharing from observed use and service change.
+s05-X56,Upper belongs at the top edge,,,A,Use only for this misconception. Credit supported alternatives.
+s05-X57,No repairs are needed because the Nile does everything,,,B,Use only for this misconception. Credit supported alternatives.
+s05-X57,Nothing crosses desert,,,I,Use only for this misconception. Credit supported alternatives.
+s05-X57,The flood season has no bearing on planting,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X58,A height record,,,C,Use only for this misconception. Credit supported alternatives.
+s05-X58,A dynasty is a building,,,J,Use only for this misconception. Credit supported alternatives.
+s05-X58,Only a religious figure with no government role,,,X,Use only for this misconception. Credit supported alternatives.
+s05-X59,The builders must have welcomed it,,,K,Use only for this misconception. Credit supported alternatives.
+s05-X59,Hatshepsut left no known project,,,W,Use only for this misconception. Credit supported alternatives.
+s05-X60,Anyone making jars was enslaved,,,D,Use only for this misconception. Credit supported alternatives.
+s05-X60,A meal proves consent,,,L,Use only for this misconception. Credit supported alternatives.
+s05-X60,The store depends on nobody,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-X61,Everyone obeyed,,,M,Use only for this misconception. Credit supported alternatives.
+s05-X61,This proves events after death,,,E,Use only for this misconception. Credit supported alternatives.
+s05-X61,Just one god,,,N,Use only for this misconception. Credit supported alternatives.
+s05-X61,Both judged in the same role,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-X61,Only to show riches,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-X61,Conduct did not matter,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-X61,Costly burial guaranteed honesty,,,U,Use only for this misconception. Credit supported alternatives.
+s05-X62,Middle came first,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-X62,No measurement helps,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-X62,Irrigation changes nothing,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X62,Numbers began with this crew,,,F,Use only for this misconception. Credit supported alternatives.
+s05-X63,Papyrus is the language,,,O,Use only for this misconception. Credit supported alternatives.
+s05-X63,Hieroglyphs are the sheet,,,T,Use only for this misconception. Credit supported alternatives.
+s05-X63,Stars have no link to dates,,,AD,Use only for this misconception. Credit supported alternatives.
+s05-X63,Giza belongs in Middle,,,AF,Use only for this misconception. Credit supported alternatives.
+s05-X63,Everything began in one reign,,,F,Use only for this misconception. Credit supported alternatives.
+s05-X64,Nubian peoples vanished,,,P,Use only for this misconception. Credit supported alternatives.
+s05-X64,The campaigners saw ancient smelting,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X64,Meroe only copied Egypt,,,G,Use only for this misconception. Credit supported alternatives.
+s05-R65,Everyone agreed,,,V,Use only for this misconception. Credit supported alternatives.
+s05-R65,Praise tells us nothing,,,H,Use only for this misconception. Credit supported alternatives.
+s05-X65,Every Nubian woman served in this role,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X65,The ancient maker wrote the modern label,,,AG,Use only for this misconception. Credit supported alternatives.
+s05-X66,They prove the procession happened,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X66,They give everyone's view,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X66,Only royal finds count,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-X67,Only imitation,,,G,Use only for this misconception. Credit supported alternatives.
+s05-X67,Kandake was a personal name,,,Q,Use only for this misconception. Credit supported alternatives.
+s05-X67,Every woman had equal power,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X67,Shared poses mean identical societies,,,AJ,Use only for this misconception. Credit supported alternatives.
+s05-W68,Water organized crews.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-W68,Only the palace matters.,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-X68,The river made all the choices,,,B,Use only for this misconception. Credit supported alternatives.
+s05-X68,Royal pictures show every household,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X68,Only another royal picture counts,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-E1-1,Upper Egypt is north because it is at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E1-2,Downstream points south away from the sea.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E1-3,Upper Egypt is north because it is at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E2-1,A named Nile feature had no consequence for human life.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E2-1,Desert stopped all contact.,,,I,Use only for this misconception. Credit supported alternatives.
+s05-E2-2,The Nile built Egypt without human choices.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-E2-3,Even a flood too low to reach the fields cannot hurt crops.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E3-1,A pharaoh's sacred and governmental authority were unrelated.,,,X,Use only for this misconception. Credit supported alternatives.
+s05-E3-2,Bigger royal figures were physically taller.,,,C,Use only for this misconception. Credit supported alternatives.
+s05-E3-3,Royal art represents every subject.,,,K,Use only for this misconception. Credit supported alternatives.
+s05-E3-4,A dynasty is a monument.,,,J,Use only for this misconception. Credit supported alternatives.
+s05-E3-5,Hatshepsut left no identifiable achievement.,,,W,Use only for this misconception. Credit supported alternatives.
+s05-E4-1,Social groups worked without depending on one another.,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-E4-2,All manual workers were enslaved.,,,D,Use only for this misconception. Credit supported alternatives.
+s05-E4-3,Food rations prove freedom.,,,L,Use only for this misconception. Credit supported alternatives.
+s05-E5-1,Egyptian polytheism meant worship of one god.,,,N,Use only for this misconception. Credit supported alternatives.
+s05-E5-2,All Egyptian gods had the same role.,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-E5-3,Judgment after death was unrelated to conduct.,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-E5-4,Mummification served only to display wealth.,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Funerary texts prove what happened after death.,,,E,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Funerary declarations prove how everyone behaved.,,,M,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Wealth alone ensured moral conduct.,,,U,Use only for this misconception. Credit supported alternatives.
+s05-E6-1,The New Kingdom preceded the Old Kingdom.,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-E6-2,Any kingdom's achievement can be placed in any period.,,,AF,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,A named Nile feature had no consequence for human life.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Egyptian mathematics had no practical use.,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Star observations were unrelated to reckoning time.,,,AD,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Papyrus is a language.,,,O,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Hieroglyphs are the writing surface.,,,T,Use only for this misconception. Credit supported alternatives.
+s05-E6-4,All achievements were invented in one kingdom.,,,F,Use only for this misconception. Credit supported alternatives.
+s05-E7-1,A shared feature makes two societies identical.,,,AJ,Use only for this misconception. Credit supported alternatives.
+s05-E7-2,Kush merely copied Egypt.,,,G,Use only for this misconception. Credit supported alternatives.
+s05-E7-2,Huy served Egypt during the later period of Kushite rule over Egypt.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-E7-3,Only royal records count as historical evidence.,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-E7-4,Kandake was one queen's personal name.,,,Q,Use only for this misconception. Credit supported alternatives.
+s05-E7-5,Selected representations prove everyone's status or experience.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-E8-1,A modern source record has the same maker as its ancient subject.,,,AG,Use only for this misconception. Credit supported alternatives.
+s05-E8-2,Insufficient evidence for a claim proves its opposite.,,,AH,Use only for this misconception. Credit supported alternatives.
+s05-E8-2,A biased source is useless.,,,H,Use only for this misconception. Credit supported alternatives.
+s05-E8-3,Selected representations prove everyone's status or experience.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-E8-4,Two pictures automatically prove an event.,,,R,Use only for this misconception. Credit supported alternatives.
+s05-E8-4,A later source is an eyewitness to an earlier event.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-E8-5,There is nothing left to ask because Huy speaks for everyone.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X70,I changed it because I got a mark.,,,AH,Use only for this misconception. Credit supported alternatives.
+s05-X70b,One order gives everyone’s views.,,,V,Use only for this misconception. Credit supported alternatives.

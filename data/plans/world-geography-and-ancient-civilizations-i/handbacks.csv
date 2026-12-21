@@ -184,3 +184,54 @@ from_day,to_day,what,where,minutes,error,note
 41,42,Loom retrieval,Warm-up,5,,Compare rates and opportunity costs. Collect an independent retry.
 50,51,s04-P50-4,Warm-up,1,,Return private comment.
 51,52,City judgment,Warm-up,1,,Return private written feedback.
+56,57,s05-X56,Warm-up,5,A,Private contrast and independent retry.
+56,57,Flow follow-up,own,5,A,"Three minutes supported, two alone after the warm-up."
+57,58,s05-X57,own,5,B,Private contrast and independent retry.
+58,59,s05-X58,own,5,C,Private contrast and independent retry.
+59,60,s05-X59,own,5,K,Private contrast and independent retry.
+60,61,s05-X60,own,5,D,Private contrast and independent retry.
+61,62,s05-X61,own,5,M,Private contrast and independent retry.
+62,63,s05-X62,own,5,AE,Private contrast and independent retry.
+63,64,s05-X63,own,5,O,Private contrast and independent retry.
+64,65,s05-X64,Together,3,P,Private contrast and independent retry.
+65,66,s05-X65,own,5,V,Private contrast and independent retry.
+66,67,s05-X66,own,5,S,Private contrast and independent retry.
+67,68,s05-X67,own,5,G,Private contrast and independent retry.
+68,70,s05-W68,Return,0,B,Return together in five minutes. Repair one priority in parallel.
+68,70,s05-X68,Return,0,B,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E1-1,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E1-2,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E1-3,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E2-1,Return,1,AB,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E2-2,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E2-3,Return,0,AB,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E3-1,Return,0,X,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E3-2,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E3-3,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E3-4,Return,0,J,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E3-5,Return,0,W,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E4-1,Return,0,Y,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E4-2,Return,0,D,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E4-3,Return,0,L,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E5-1,Return,0,N,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E5-2,Return,0,Z,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E5-3,Return,0,AK,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E5-4,Return,0,AA,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E5-5,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E6-1,Return,0,AE,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E6-2,Return,0,AF,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E6-3,Return,0,AB,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E6-4,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E7-1,Return,0,AJ,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E7-2,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E7-3,Return,0,AI,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E7-4,Return,0,Q,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E7-5,Return,0,V,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E8-1,Return,0,AG,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E8-2,Return,0,AH,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E8-3,Return,0,V,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E8-4,Return,0,R,Return together in five minutes. Repair one priority in parallel.
+69,70,s05-E8-5,Return,0,V,Return together in five minutes. Repair one priority in parallel.
+65,66,s05-R65,own,0,V,Return during Together on 65 with the five-minute model and retry. Confirm privately before 66.
+70,71,s05-X70,opening,0,AH,File at close on 70. Deliver privately before 71 without lesson time.
+70,71,s05-X70b,opening,0,V,File at close on 70. Deliver privately before 71 without lesson time.
