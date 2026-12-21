@@ -70,3 +70,21 @@ Section plans account for 5 FIRM and 7 SOFT. Unit plans account for 1 FIRM and 2
 - Filtered ledger checks support the earlier-grade reviews, including the grade 1 sunflower spreads, heading search, stop rule, spoken credit, helper roles, class book and star and wish. Earlier grade 2 sections remain planned only. The cards come away before the checks, with unit 4's planned withdrawal on day 24. The three-level scale is consistent.
 - The four source records distinguish original cases, reference material and contributors. I checked attribution against unit field 10, including the named animal and pumpkin references. I did not inspect day files, source rows, future illustrations or live pages. The existing band-file host note in s01.md:92 remains a browser check. Source verification at production and the actual wording of any live visitor's answers remain open.
 - No lower-layer verdict. This read covers the plans only.
+
+## Fixes applied (2026-12-20)
+
+1. Applied. Day 26 saves each first response privately, screens questions before sharing and checks every slip separately from sampled speech.
+2. Applied. E23 now requires a new picture detail across all readings and replies. Updated the care leaves, day 24 keys and unit 4 examples together.
+3. Applied. Day 10 keeps the first view and detail folded, limits initial talk to headings and defers the exchange of findings until Share. Compare first and final work for D, I and E.
+4. Applied. Day 20 closes individual records and returns papers. Day 21 groups from its own opening points and held placements.
+5. Applied. Day 16 contrasts shell outlines from the first measuring and after growth before E16. Each child saves both age claims independently.
+6. Applied. Unit 3 and section 3.1 require all 30 daily marks on days 15 to 18, with 7½ minutes after each class. The live rotation adds observations.
+7. Applied. Day 1 keeps the board card and closes with a wonder about an unseen event heard behind a screen.
+8. Applied. E3 offers equal park references for dates, locations and distances. Only the map locates the start.
+9. Applied. Day 5 fits eight dictation turns in the writing blocks and reserves Access for extra time. Neutral boards support simultaneous composition.
+10. Applied. The garden club compares the growers’ tagged samples. Partners explain why one weight range cannot cover both varieties.
+11. Applied. If day 17 folds in, day 18 returns E16, replaces the E17 grouping with the maker try and moves the share, reflection and wonder to day 20.
+12. Applied. The snow retry compares two readings against one stripe on one post at the same bell and accepts evidence from that moment.
+13. Applied. The longer station schedule leaves 6½ minutes, including one to plan and 5½ for setup, reading and collection.
+14. Applied. Unit 3 item 3 now gives the four writer, purpose, whole-page maker and purpose directions separately. Keys and marks remain the same.
+15. Applied. Unit 1 cites written grade 1 u01-1 days 1 and 3 for the two retrievals and keeps the fallback models.
