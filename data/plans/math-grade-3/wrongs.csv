@@ -633,3 +633,32 @@ s03-P59-5,547 + 267 = 814.,804-267+10|547+267,547|814,C,Keeps a donated ten. The
 s03-P59-6,400.,,,D,Chooses hundreds.
 s03-P59-7,500.,,,E,Always goes lower.
 s03-P59-8,270 is closer.,,,F,Calls one end closer at a tie.
+sC-E60a,"4 snaps per pack, 9 packs",,,A,Reverses the units on the factors.
+sC-E60b,41 squares with one hole,6*7-1,41,B,One uncovered cell.
+sC-E60c,Oak,6+7,13,C,Adds the two lengths.
+sC-E60c,Elm,7*7,49,x,Counts an extra row.
+sC-E60d,Both full strips outlined together,,,D,Leaves their shared corner in both strips.
+sC-E60e,27 + 28 = 55 square units,9*3+4*7,55,D,Double counts the top left corner.
+sC-E60e,27 square units,9*3,27,E,Counts only the top strip.
+sC-E60f,"Low, 100 without comparing",,,G,Always selects the lower neighbor.
+sC-E60f,180 alone as a ten,,,F,Uses the wrong place.
+sC-E60g,200 alone is closer,,,H,Treats a tie as a shorter upper gap.
+sC-E60h,"Low, 630 without comparing",,,G,Always selects the lower neighbor.
+sC-E60h,600 and 700,,,F,Uses the wrong place.
+sC-E60i,940 alone is closer,,,H,Treats a tie as a shorter upper gap.
+sC-P61-4,2 more,4-2,2,x,Counts intervals as ones. Rebuild each interval as five.
+sC-P61-5,5 intervals of 4 dots,,,A,Uses the interval count as the size.
+sC-P61-7,4 + 5,4+5,9,C,Adds the side lengths.
+sC-P61-8,10 + 12 = 22,10+12,22,D,Counts the shared patch twice.
+sC-P61-9,720 without comparing,,,G,Defaults to the lower end.
+sC-P61-10,800 is nearer,,,H,Treats the upper end as closer.
+sC-P61-11,5 groups of 2 rings,,,A,Switches count and size.
+sC-P61-12,10 square units,2*5,10,E,Counts only the top band.
+sC-P61-13,730,,,F,Uses tens.
+sC-X61,9 rows of 8,,,A,Reverses count and size.
+sC-P61-X1,53 tiles with a hole,9*6-1,53,B,Incomplete cover.
+sC-P61-X2,16 + 12 = 28,8*2+2*6,28,D,Counts the join twice.
+sC-P61-X2,16 only,8*2,16,E,Omits the stem.
+sC-P61-X3,800,,,F,Uses hundreds.
+sC-P61-X4,600 without comparing,,,G,Takes the lower endpoint automatically.
+sC-P61-X5,960 alone is nearer,,,H,Denies a tie.

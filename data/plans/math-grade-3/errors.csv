@@ -19,3 +19,11 @@ stretch,letter,error,shows,source,example,day,if_many
 3,F,Calls the upper multiple closer at an exact midpoint.,Does not recognize equal distances. Repair: mark both equal distances and explain why either neighbor is allowed.,From memory.,270 called closer to 265.,53,"Day 54, mark equal distances and show both permitted choices, five minutes."
 3,G,Places a group under the wrong heading.,The value changes when the unit changes.,"u03-1.md field 4, from memory.",462 becomes 642.,40,Match groups to headings and rebuild.
 3,H,Drops one action in a two-step story.,The first result is treated as final.,"u03-3.md field 4, from memory.",Stops at 355 before using 112 flags.,55,Trace both actions and use the first result in the second step.
+C,A,Reverses factor labels,Confuses a group with the amount in it.,Unit 1 E in errors.csv,Calls the number of packs the count in one pack.,60,Day 61. Trace a whole bar interval and label both counts.
+C,B,Leaves a hole in the tile cover,Counts a partial cover as complete.,Unit 2 B in errors.csv,One unit space is bare.,60,Day 61. Slide rows together and retrace the frame.
+C,C,Adds the side lengths,Counts two edges instead of the cover.,Unit 2 E in errors.csv,Chooses a sum of edges.,60,Day 61. Match each row to one addend.
+C,D,Counts the same patch twice,Both parts include the corner.,Unit 2 C in errors.csv,Sums both full arms of a bend.,60,Day 61. Trace a seam and shade each side once.
+C,E,Omits a rectangular part,Counts only one region.,Unit 2 F in errors.csv,Stops after the long strip.,60,Day 61. Touch a separate addend for each part.
+C,F,Uses the wrong rounding place,Uses bounds spaced at the wrong interval.,Unit 3 D in errors.csv,Chooses hundreds for a tens request.,60,Day 61. Match the heading to a pair of neighbors.
+C,G,Always rounds down,Ignores the shorter distance.,Unit 3 E in errors.csv,Chooses the lower end despite a shorter upper gap.,60,Day 61. Trace both distances before choosing.
+C,H,Calls the upper end closer at a tie,Mistakes a choice for a shorter path.,Unit 3 F in errors.csv,Rejects the lower end at halfway.,60,Day 61. Fold the line midway and mark both distances.
