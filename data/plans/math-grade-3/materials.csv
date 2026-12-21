@@ -63,3 +63,77 @@ Grade 2 handoff,1,1,private prior-grade folder,room,"If supplied, use the grade 
 Day 22 feedback packet,22,22,private assessment folder,student,"The private returned packet includes saved graph feedback, comparison and group feedback, and the day 20 exit cue.",no
 Teacher Key for Mixed Products,14,14 15 16 17 18 19 20 22,teacher folder,room,courses/math-grade-3/u01-3/key-facts.md,no
 Teacher Key for My Next Try,14,22,teacher folder,room,courses/math-grade-3/u01-5/key-transfer.md,no
+Saved mat,36,36 37,private folder,student,"Keep original, written cue and dated revision together.",yes 37
+Paper area kit,23,23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38,section envelope,student,"Pencil, scrap paper, equal paper squares and folded row strips. Adults cut pieces. Raise edges with folded paper as needed.",no
+Checked scales,28,28 29 31 37 38,section envelope,student,"Use rulers or checked paper scales, including a short scale on day 31. Use checked tape for large squares.",no
+Large paper squares,28,28 29,section envelope,room,Join sheets for six foot squares and a meter square. Use a clear patch or desk models.,no
+Assessment packet,37,37 38,section envelope,student,"Fresh student page, sealed figures and private answer stub.",no
+Birds,23,23,section envelope,student,courses/math-grade-3/u02-1/birds.md,no
+Steps,24,24,section envelope,student,courses/math-grade-3/u02-1/steps.md,no
+Reed and Rush,25,25,section envelope,student,courses/math-grade-3/u02-1/reed-and-rush.md,no
+Lift panel,26,26,section envelope,student,courses/math-grade-3/u02-1/lift-panel.md,no
+Tile order,27,27,section envelope,student,courses/math-grade-3/u02-2/tile-order.md,no
+Stencil,28,28,section envelope,student,courses/math-grade-3/u02-2/stencil.md,no
+Scenery,29,29,section envelope,student,courses/math-grade-3/u02-2/scenery.md,no
+Scenery units,29,29,section envelope,student,courses/math-grade-3/u02-2/scenery-units.md,no
+Printing plate,30,30,section envelope,student,courses/math-grade-3/u02-2/printing-plate.md,no
+Pocket divider,31,31,section envelope,student,courses/math-grade-3/u02-2/pocket-divider.md,no
+Table search,33,33,section envelope,student,courses/math-grade-3/u02-3/table-search.md,no
+Corner,34,34,section envelope,student,courses/math-grade-3/u02-3/corner.md,no
+Sign,35,35,section envelope,student,courses/math-grade-3/u02-3/sign.md,no
+Liner,36,36,section envelope,student,courses/math-grade-3/u02-3/liner.md,no
+Mat outline,36,36 37,section envelope,student,courses/math-grade-3/u02-3/mat-outline.md,no
+Three covers,37,37,section envelope,student,courses/math-grade-3/u02-3/three-covers.md,no
+Five regions,37,37,section envelope,student,courses/math-grade-3/u02-3/five-regions.md,no
+Cover frame,37,37,section envelope,student,courses/math-grade-3/u02-3/cover-frame.md,no
+Private counts,37,37,section envelope,student,courses/math-grade-3/u02-3/stub.md,no
+Teacher key for private counts,37,37,section envelope,room,courses/math-grade-3/u02-3/key-counts.md,no
+Rectangle hook,23,23,section envelope,student,courses/math-grade-3/u02-1/rectangle-hook.md,no
+Rin scraps,23,23,section envelope,student,courses/math-grade-3/u02-1/rin-scraps.md,no
+Edge starts,24,24,section envelope,student,courses/math-grade-3/u02-1/edge-starts.md,no
+Order cards,25,25,section envelope,student,courses/math-grade-3/u02-1/order-cards.md,no
+Bracketed rows,26,26,section envelope,student,courses/math-grade-3/u02-1/bracketed-rows.md,no
+Row strips,27,27,section envelope,student,courses/math-grade-3/u02-2/row-strips.md,no
+Unit faces,28,28,section envelope,student,courses/math-grade-3/u02-2/unit-faces.md,no
+Floor strips,29,29,section envelope,student,courses/math-grade-3/u02-2/floor-strips.md,no
+Side table,30,30,section envelope,student,courses/math-grade-3/u02-2/side-table.md,no
+Desk patches,31,31,section envelope,student,courses/math-grade-3/u02-2/desk-patches.md,no
+Short scale,31,31,section envelope,student,courses/math-grade-3/u02-2/short-scale.md,no
+Classroom product cards,32,32,section envelope,student,courses/math-grade-3/u02-2/story-cards.md,no
+Frame practice,32,32 33,section envelope,student,courses/math-grade-3/u02-2/frame-practice.md,no
+Marked seams,34,34,section envelope,student,courses/math-grade-3/u02-3/marked-seams.md,no
+Two arrangements,35,35,section envelope,student,courses/math-grade-3/u02-3/two-arrangements.md,no
+Stepped room,35,35,section envelope,student,courses/math-grade-3/u02-3/stepped-room.md,no
+Joined lengths,36,36,section envelope,student,courses/math-grade-3/u02-3/joined-lengths.md,no
+Repair strips,38,38,section envelope,student,courses/math-grade-3/u02-3/repair-strips.md,no
+Retry 1a,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-1a.md,no
+Retry 1b,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-1b.md,no
+Retry 1c,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-1c.md,no
+Retry 1d,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-1d.md,no
+Retry 2a,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-2a.md,no
+Retry 2b,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-2gap.md,no
+Retry 2d,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-2whygap.md,no
+Retry 2c,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-2stack.md,no
+Retry 2e,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-2whystack.md,no
+Retry 31,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-31.md,no
+Retry 32,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-32.md,no
+Retry 33,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-33.md,no
+Retry 34,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-34.md,no
+Retry 35,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-35.md,no
+Retry 4a,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-4a.md,no
+Retry 4b,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-4b.md,no
+Retry 4c,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-4c.md,no
+Retry 4d,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-4d.md,no
+Retry 5a,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-5a.md,no
+Retry 5b,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-5b.md,no
+Retry 5c,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-5c.md,no
+Retry 5d,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-5d.md,no
+Retry 6a,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-6a.md,no
+Retry 6b,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-6b.md,no
+Retry 6c,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-6c.md,no
+Retry 6d,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-6d.md,no
+Retry 6e,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-6e.md,no
+Retry L1,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-l1.md,no
+Retry L2,38,38,section envelope,student,courses/math-grade-3/u02-3/retry-l2.md,no
+Unit 2 evidence record,23,23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38,section envelope,room,courses/math-grade-3/u02-1/record.md,no
+Private return slip,23,23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38,section envelope,student,courses/math-grade-3/u02-1/cue.md,no
