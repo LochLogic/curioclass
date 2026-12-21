@@ -1405,3 +1405,78 @@ sC-P116-X9,245,35*7,245,V,Multiplies.
 sC-P116-X10,7/8 < 3/8 despite seven steps reaching farther,,,U,Reverses sign.
 sC-P116-X11,5/8 > 5/6 because 8 is larger,,,S,Treats finer parts as larger.
 sC-P116-X12,All halves have the same length.,,,T,Assumes equal wholes.
+s07-X117,4 inches from the margin.,,,A,Use the unit repair for A.
+s07-X117,5 inches counting zero.,,,B,Use the unit repair for B.
+s07-X118,24 fourths.,,,B,Use the unit repair for B.
+s07-X119,6 1/2 and 6 1/4 inches.,,,M,Use the unit repair for M.
+s07-X119,7 inches from counting zero.,,,B,Use the unit repair for B.
+s07-X120,8 1/4 and 8 3/4 just once each.,,,D,Use the unit repair for D.
+s07-X121,Uneven quarter steps.,,,C,Use the unit repair for C.
+s07-X121,Just one at 7 1/4.,,,D,Use the unit repair for D.
+s07-X122,143 kg for a verified 143 g pouch.,,,E,Use the unit repair for E.
+s07-X122,Bare 143.,,,L,Use the unit repair for L.
+s07-X123,Dotted because three steps beat two.,,,F,Use the unit repair for F.
+s07-X123,"Striped, 4 versus 3 without units.",,,L,Use the unit repair for L.
+s07-X124,4 liters from four gaps.,,,F,Use the unit repair for F.
+s07-X124,Bare 12.,,,L,Use the unit repair for L.
+s07-X125,5:56.,,,G,Use the unit repair for G.
+s07-X125,4:11.,,,H,Use the unit repair for H.
+s07-X126,73 minutes.,,,I,Use the unit repair for I.
+s07-X126,Bare 33.,,,L,Use the unit repair for L.
+s07-X127,12:73 p.m.,,,I,Use the unit repair for I.
+s07-X127,12:25 p.m.,,,J,Use the unit repair for J.
+s07-X128,83 and 34 as parts of the whole.,,,J,Use the unit repair for J.
+s07-X129,121 kg.,,,J,Use the unit repair for J.
+s07-X129,Bare 47.,,,L,Use the unit repair for L.
+s07-X130,71 minutes from 52 + 19.,,,I,Use the unit repair for I.
+s07-X131,Subtract once for 84 vats.,,,J,Use the unit repair for J.
+s07-E1a,Start before zero.,,,A,Use the unit repair for A.
+s07-E1a,Pine 2 inches by counting the first tick.,,,B,Use the unit repair for B.
+s07-E1b,Counts the zero mark as a half space.,,,B,Use the unit repair for B.
+s07-E1c,Changing quarter gaps.,,,C,Use the unit repair for C.
+s07-E1c,One at the repeated length.,,,D,Use the unit repair for D.
+s07-E2a,Kilograms for a light cylinder.,,,E,Use the unit repair for E.
+s07-E2b,A number with no unit anywhere in the row.,,,L,Use the unit repair for L.
+s07-E2c,Bare 212 without a unit in the row.,,,L,Use the unit repair for L.
+s07-E2d,Grams chosen because the case feels lighter than a gram.,,,E,Use the unit repair for E.
+s07-E2e,A number with no unit anywhere in the row.,,,L,Use the unit repair for L.
+s07-E2f,Bare 2 without a unit in the row.,,,L,Use the unit repair for L.
+s07-E2g,No volume unit.,,,L,Use the unit repair for L.
+s07-E2h,A number with no unit anywhere in the row.,,,L,Use the unit repair for L.
+s07-E2i,Bare 3 without a unit in the row.,,,L,Use the unit repair for L.
+s07-E3a,60 kilograms.,,,E,Use the unit repair for E.
+s07-E3b,A bare 3 with no benchmark or unit.,,,L,Use the unit repair for L.
+s07-E3c,5 grams.,,,F,Use the unit repair for F.
+s07-E3c,Bare 125.,,,L,Use the unit repair for L.
+s07-E3d,3 liters.,,,F,Use the unit repair for F.
+s07-E3d,Bare 6.,,,L,Use the unit repair for L.
+s07-E4a,35 grams.,,,K,Use the unit repair for K.
+s07-E4b,126 grams.,,,J,Use the unit repair for J.
+s07-E4c,15 grams.,,,J,Use the unit repair for J.
+s07-E4d,Bare 12.,,,L,Use the unit repair for L.
+s07-E4e,Add seven and eight because both numbers appear.,,,J,Use the unit repair for J.
+s07-E5a,21 liters.,,,K,Use the unit repair for K.
+s07-E5b,64 liters.,,,J,Use the unit repair for J.
+s07-E5c,13 liters.,,,J,Use the unit repair for J.
+s07-E5d,Bare 7.,,,L,Use the unit repair for L.
+s07-E6a,11:58.,,,G,Use the unit repair for G.
+s07-E6a,10:11.,,,H,Use the unit repair for H.
+s07-E6b,Short hand at four.,,,G,Use the unit repair for G.
+s07-E6c,62 minutes.,,,I,Use the unit repair for I.
+s07-E7a,1:75 p.m.,,,I,Use the unit repair for I.
+s07-E7b,11:38 a.m.,,,J,Use the unit repair for J.
+s07-T133-AB,Starts at the physical edge.,,,A,Use the unit repair for A.
+s07-T133-AB,Counts 18 ticks.,,,B,Use the unit repair for B.
+s07-T133-CD,Leaves the midpoint off center.,,,C,Use the unit repair for C.
+s07-T133-CD,One at the midpoint.,,,D,Use the unit repair for D.
+s07-T133-EF,4 grams.,,,F,Use the unit repair for F.
+s07-T133-EF,8 kilograms.,,,E,Use the unit repair for E.
+s07-T133-GH,12:59 then 12:01.,,,G,Use the unit repair for G.
+s07-T133-I,77 minutes.,,,I,Use the unit repair for I.
+s07-T133-J,36 spools by subtracting once.,,,J,Use the unit repair for J.
+s07-T133-KL,315 grams.,,,K,Use the unit repair for K.
+s07-T133-KL,Bare 325.,,,L,Use the unit repair for L.
+s07-T133-MN,1/4 at the midpoint.,,,M,Use the unit repair for M.
+s07-T133-MN,1/11 for eleven.,,,N,Use the unit repair for N.
+s07-T133-MP2,The whole.,,,J,Use the unit repair for J.
+s07-T133-MP5,Calls a half step a quarter.,,,M,Use the unit repair for M.

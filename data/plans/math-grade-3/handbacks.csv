@@ -293,3 +293,25 @@ from_day,to_day,what,where,minutes,error,note
 112,114,s06-X112,Groups,1,A,Distribute this exit privately in the same folder as day 113 feedback. Use the following four minutes to set priorities.
 115,116,Check 2 work and selected repair cue,Groups,3,,"After the two-minute return from day 114, use three minutes to match each check to one repair."
 116,117,One assigned Check 2 transfer and cue,On your own,2,,Return slips privately after the two extra fact minutes on day 117. Include the return in the five-minute fraction group when needed.
+117,118,s07-X117,On your own,10,A,"Return privately. ABL cues, five minutes per move with parallel labels where needed."
+118,119,s07-X118,On your own,5,B,"Return privately. BL cues, five minutes per move with parallel labels where needed."
+119,120,s07-X119,On your own,10,M,"Return privately. MBL cues, five minutes per move with parallel labels where needed."
+120,121,s07-X120,On your own,5,D,"Return privately. DL cues, five minutes per move with parallel labels where needed."
+121,122,s07-X121,On your own,15,C,"Return privately. CDL cues, five minutes per move with parallel labels where needed."
+122,123,s07-X122,On your own,10,E,"Return privately. EL cues, five minutes per move with parallel labels where needed."
+123,124,s07-X123,On your own,10,F,"Return privately. FL cues, five minutes per move with parallel labels where needed."
+124,125,s07-X124,On your own,10,F,"Return privately. FL cues, five minutes per move with parallel labels where needed."
+125,126,s07-X125,On your own,10,G,"Return privately. GH cues, five minutes per move with parallel labels where needed."
+126,127,s07-X126,On your own,10,I,"Return privately. IL cues, five minutes per move with parallel labels where needed."
+127,128,s07-X127,On your own,10,I,"Return privately. IJ cues, five minutes per move with parallel labels where needed."
+128,129,s07-X128,On your own,5,J,"Return privately. J cues, five minutes per move with parallel labels where needed."
+129,130,s07-X129,On your own,10,J,"Return privately. JL cues, five minutes per move with parallel labels where needed."
+130,131,s07-X130,On your own,5,I,"Return privately. I cues, five minutes per move with parallel labels where needed."
+131,133,s07-X131,Groups,1,J,Return with day 132 folder. Use the earlier model block for J.
+121,132,Fractional Length Record s07-E1a s07-E1b s07-E1c,Set-up,0,,On 121 return written cues in ten minutes before eight minutes of revision. Score revised evidence after class on 132.
+123,124,Measurement Record masses s07-E2a s07-E2b s07-E2c s07-E2d s07-E2e s07-E2f,On your own,5,,Written feedback before dated revision. Keep actual technique separate.
+123,132,Measurement Record masses s07-E2a s07-E2b s07-E2c s07-E2d s07-E2e s07-E2f,Set-up,0,,Score revised evidence after class only.
+124,128,Measurement Record volume s07-E2g s07-E2h s07-E2i,On your own,5,,Written feedback before dated revision. Keep actual technique separate.
+124,132,Measurement Record volume s07-E2g s07-E2h s07-E2i,Set-up,0,,Score revised evidence after class only.
+132,133,s07-E3a s07-E3b s07-E3c s07-E3d s07-E4a s07-E4b s07-E4c s07-E4d s07-E4e s07-E5a s07-E5b s07-E5c s07-E5d s07-E6a s07-E6b s07-E6c s07-E7a s07-E7b s07-E1a s07-E1b s07-E1c s07-E2a s07-E2b s07-E2c s07-E2d s07-E2e s07-E2f s07-E2g s07-E2h s07-E2i,Groups,4,,Return component feedback and set priorities.
+133,134,s07-T133-AB s07-T133-CD s07-T133-EF s07-T133-GH s07-T133-I s07-T133-J s07-T133-KL s07-T133-MN s07-T133-MP2 s07-T133-MP5,On your own,2,,Give private follow-up on the assigned slip only.
