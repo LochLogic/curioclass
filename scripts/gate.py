@@ -18,6 +18,11 @@
     python -X utf8 scripts/gate.py list [--course <id> | --changed | --all]
     python -X utf8 scripts/gate.py plan --base <sha>  the gates a pull request needs: "all", or one gate name per line
     python -X utf8 scripts/gate.py --gates <file>    run the gates the file names (one per line, as `plan` prints them)
+    python -X utf8 scripts/gate.py --self-test       check the looked-at-nothing rule on planted outputs
+
+A check that looked at nothing fails (J3, 2026-12-22): after each gate runs, `unread` reads its output. A gate that
+printed nothing, that crashed, or whose own count of what it read is short of what is on disk gets a FAIL line, so a
+silent pass is never taken for a clean one.
 
 Pull requests (Lemay, 2026-12-03): a change that touches only course homes (courses/<c>/, docs/courses/<c>/,
 data/plans/<c>/) and read records (docs/reviews/, data/plans/stamps.csv) runs only the gates that can see it: the
@@ -61,7 +66,7 @@ SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
-             'skills', 'instruments', 'kit21')
+             'skills', 'instruments', 'kit21', 'check_safety', 'gate', 'plan', 'proposals')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -226,7 +231,118 @@ def gates(scope, raw):
     return out
 
 
+def _count(course, folder, pattern):
+    return len(list((ROOT / folder / course).glob(pattern)))
+
+
+def _items(c):
+    p = ROOT / 'data' / 'plans' / c / 'items.csv'
+    if not p.exists():
+        return 0
+    with open(p, encoding='utf-8-sig', newline='') as f:
+        return sum(1 for _ in csv.DictReader(f))
+
+
+# (gate name or its prefix, what it counts, the count in its output, the least it must be; a course's gate asks the disk)
+READS = [
+    ('plan-links', 'plans', r'plan links: (\d+) plan\(s\) read', lambda c: 1),
+    ('plan-', 'items', r'^\S+: (\d+) items and \d+ wrong answers checked', _items),
+    ('lesson-check', None, None, None),
+    ('lesson-', 'day files', r'lesson_course: \d+ failure\(s\) in (\d+) day\(s\)',
+     lambda c: _count(c, 'courses', 'u*/d[0-9][0-9][0-9].md')),
+    ('unitplan-', 'unit plans', re.compile(r'^(?:PASS|FAIL) \S+/s\d\d\.md', re.M),
+     lambda c: _count(c, 'docs/courses', 's[0-9][0-9].md')),
+    ('lint-', 'courses', r'^lint: \d+ line\(s\) over (\d+) course', lambda c: len(courses()) if c == 'all' else c != 'changed'),
+    ('skills-', 'items', r'^skills: (\d+) item\(s\) read', _items),
+    ('printday-', 'items', r'^printday \S+: (\d+) item\(s\) read', lambda c: 1),
+    ('keyprep-', 'pages', r'^keyprep \S+: (\d+) page\(s\) read', lambda c: 1),
+    ('ledger-files', 'ledgers', r'^ledger files: (\d+) on disk', lambda c: 1),
+    ('ledger-', 'rows', r'ledger: (\d+) rows', lambda c: 1),
+    ('rows-check', 'files', r'^rows check: (\d+) files', lambda c: 1),
+    ('vocabulary-check', 'rows', r'^vocabulary: (\d+) row', lambda c: 1),
+    ('keypages-check', 'pages', r'^keypages: (\d+) page', lambda c: 1),
+    ('instruments', 'rows', r'^instruments: (\d+) rows', lambda c: 1),
+    ('skel-guard', 'plans', r'^skel guard: (\d+) plan\(s\) read', lambda c: 1),
+    ('check_safety', 'tools', r'^scanned (\d+) of \d+ tools', lambda c: _count('', 'tools', '*/tool.json')),
+]
+QUIET = set()        # a gate named here may pass without printing a line
+
+
+def unread(name, text, least=None):
+    """The FAIL lines for a gate that looked at nothing: no output, a crash, or a count short of the disk. `least`
+    replaces the count on disk (the self-test)."""
+    if 'Traceback (most recent call last)' in text:
+        why = next((l for l in reversed(text.splitlines()) if l.strip()), '')
+        return ['FAIL gate-crashed: %s stopped before it finished (%s)' % (name, why.strip()[:160])]
+    if not text.strip():
+        return [] if name in QUIET else ['FAIL looked-at-nothing: %s printed nothing, so nothing shows it ran' % name]
+    if name.startswith('selftest-'):
+        return []
+    for key, what, pat, disk in READS:
+        if name != key and not (key.endswith('-') and name.startswith(key)):
+            continue
+        if what is None:
+            return []
+        c = name[len(key):]
+        if key == 'plan-' and re.search(r'^sequence %s: ' % re.escape(c), text, re.M) and not re.search(pat, text, re.M):
+            return []                      # a course at its scope: sequence.py checked days.csv, there are no items yet
+        want = int(least if least is not None else disk(c))
+        if isinstance(pat, str):
+            m = re.search(pat, text, re.M)
+            if not m:
+                return ['FAIL looked-at-nothing: %s does not say how many %s it read' % (name, what)]
+            got = int(m[1])
+        else:
+            got = len(pat.findall(text))
+        if got < want and 'not a course in data/plans/frames.csv' in text:
+            # the grade 4 pilot has plans but no frame row, so its check reads none of them: said, not failed, until
+            # the pilot is given a row or taken out (main does not pass this yet)
+            return ['note looked-at-nothing: %s read %d %s, %d on disk (no row in frames.csv)' % (name, got, what, want)]
+        if got < want:
+            return ['FAIL looked-at-nothing: %s read %d %s, %d on disk' % (name, got, what, want)]
+        return []
+    return []
+
+
+def self_test():
+    ok = True
+    crash = 'x\n--- stderr ---\nTraceback (most recent call last):\n  File "a.py"\nModuleNotFoundError: No module named \'markdown\''
+    for label, name, text, least, bad in [
+            ('a gate that printed nothing', 'frame', '', None, True),
+            ('a gate that crashed', 'lesson-x', crash, 0, True),
+            ('a day check that read no day', 'lesson-x', 'lesson_course: 0 failure(s) in 0 day(s), 0 in day files', 9, True),
+            ('a day check of a course with no days', 'lesson-x', 'lesson_course: 0 failure(s) in 0 day(s), 0 in day files', 0, False),
+            ('a plan check short of the items', 'plan-x', 'x: 3 items and 0 wrong answers checked, 0 failure(s)', 4, True),
+            ('a plan check of every item', 'plan-x', 'x: 4 items and 0 wrong answers checked, 0 failure(s)', 4, False),
+            ('a scope-stage course', 'plan-x', 'sequence x: 0 failure(s)', 0, False),
+            ('no unit plans found, with plans on disk', 'unitplan-x', 'no unit plans found for: x', 2, True),
+            ('unit plans all read', 'unitplan-x', 'PASS docs/courses/x/s01.md\nFAIL docs/courses/x/s02.md (1)', 2, False),
+            ('a pilot with no frame row is a note', 'unitplan-x', 'not a course in data/plans/frames.csv: x', 2, None),
+            ('a check that gives no count', 'rows-check', 'fine', None, True),
+            ('a file check that read none', 'rows-check', 'rows check: 0 files, 0 problems', None, True),
+            ('links are not a course named links', 'plan-links', 'plan links: 9 plan(s) read, 0 missing or out of date', None, False),
+            ('a tool scan that came up short', 'check_safety', 'scanned 3 of 9 tools: all clean', 9, True)]:
+        got = unread(name, text, least)
+        good = (bool(got) and not any(FAILING.search(l) for l in got) if bad is None else
+                bool(got) == bad and all(FAILING.search(l) for l in got))
+        ok = ok and good
+        print('%s %s' % ('ok    ' if good else 'FAILED', label))
+    print('gate self-test: %s' % ('all passed' if ok else 'FAILED'))
+    return 0 if ok else 1
+
+
+NEEDS = ('markdown', 'pypdf', 'PIL')
+
+
+def modules_missing():
+    import importlib.util
+    return [m for m in NEEDS if importlib.util.find_spec(m) is None]
+
+
 def run(scope, raw, pats=(), summary=None):
+    if modules_missing():             # backlog B4: the page checks crashed half way under a python without markdown
+        raise SystemExit('gate: this python (%s) has no %s; run the gate with the project python, 3.13'
+                         % (sys.executable, ', '.join(modules_missing())))
     if raw.exists():
         shutil.rmtree(raw, ignore_errors=True)
     raw.mkdir(parents=True, exist_ok=True)
@@ -241,9 +357,13 @@ def run(scope, raw, pats=(), summary=None):
         p = subprocess.run(PY + args, cwd=ROOT, capture_output=True, text=True, encoding='utf-8', errors='replace',
                            env=env)
         text = p.stdout + ('\n--- stderr ---\n' + p.stderr if p.stderr.strip() else '')
+        none = unread(name, text)
+        fails = [l for l in none if FAILING.search(l)]
+        if none:
+            text = text.rstrip('\n') + '\n' + '\n'.join(none) + '\n'
         (raw / (name + '.txt')).write_text(text, encoding='utf-8')
         last = next((l for l in reversed(text.splitlines()) if l.strip()), '')
-        return name, p.returncode, last[:200]
+        return name, p.returncode or (1 if fails else 0), last[:200]
 
     par = [j for j in jobs if j[0] not in SERIAL and j[0] not in SITE]
     with ThreadPoolExecutor(4) as ex:
@@ -407,6 +527,8 @@ def current_failures(raw, course=None):
 
 
 def main(a):
+    if a[:1] == ['--self-test']:
+        return self_test()
     if a[:1] == ['compare'] and len(a) == 3:
         return 1 if compare_dirs(rawdir(a[1]), rawdir(a[2]), 'compare %s -> %s' % (a[1], a[2]),
                                  REVIEWS / a[2] / ('compare-%s.txt' % a[1])) else 0
