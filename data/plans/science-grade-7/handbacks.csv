@@ -61,3 +61,38 @@ from_day,to_day,what,where,minutes,error,note
 23,24,s01-P23-2,Launch,0,,Return the individual route comment privately with the retrieval slip.
 23,24,s01-P23-3,Launch,0,,Return the individual route comment privately with the retrieval slip.
 23,24,s01-P23-4,Launch,0,,Return the individual route comment privately with the retrieval slip.
+24,25,s02-X24,Warm-up,5,,Return privately. One shared repair if over a third miss. Match need and time.
+25,26,s02-X25,Warm-up,5,,Return privately. One shared repair if over a third miss. Retrace outward transfer.
+26,27,s02-X26,Warm-up,5,,Return privately. One shared repair if over a third miss. Separate estimate from evidence.
+27,28,s02-X27,Warm-up,5,,Return privately. One shared repair if over a third miss. Check readings against claims.
+28,29,s02-X28,Warm-up,5,,Return privately. One shared repair if over a third miss. Compare hydrogen and dissolution.
+29,30,s02-X29,Warm-up,5,,Return privately. One shared repair if over a third miss. Retrace cooling path.
+30,31,s02-X30,Warm-up,5,,Return privately. One shared repair if over a third miss. Check deadline and repeat.
+31,32,s02-X31,Warm-up,5,,Return privately. One shared repair if over a third miss. Circle the input.
+32,33,s02-X32,Warm-up,5,,Return privately. One shared repair if over a third miss. Compare rates.
+33,34,s02-X33,Warm-up,5,,Return privately. One shared repair if over a third miss. Check limits and repeat.
+34,35,s02-X34,Warm-up,5,,Return privately. One shared repair if over a third miss. Trace loss.
+35,36,s02-X35,Warm-up,5,,Return privately. One shared repair if over a third miss. Add timed conditions.
+36,37,s02-X36,Warm-up,5,,Return privately. One shared repair if over a third miss. Check repeated limits.
+37,38,s02-X37,Warm-up,5,,Return privately. One shared repair if over a third miss. Follow sleeve path.
+38,39,s02-X38,Warm-up,5,,Return privately. One shared repair if over a third miss. Check both times.
+39,40,s02-X39,On your own,5,,Small group. Check repeated evidence for the step.
+27,28,s02-W27,Warm-up,0,,Private written note with returned records.
+32,33,s02-W32,Warm-up,0,,Private written note with returned records.
+35,36,s02-W35,Warm-up,0,,Private written note with returned records.
+39,40,s02-W39,Warm-up,0,,Private written note with returned records.
+24,27,particle retrieval,Groups,5,B,Contrast motion with reaction evidence.
+39,40,Rebuild record,Warm-up,5,,Written feedback and revision. Continue in Launch.
+40,41,revised Rebuild record,On your own,0,,Score once before class as s02-E3.
+40,41,s02-X40,On your own,0,F,Private written repair after assessment with day 41 feedback.
+41,42,s02-E1,Launch,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
+41,42,s02-E2,Launch,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
+41,42,s02-E3,Launch,0,,Private written return before class outside lesson time. At most two priority repairs across the assessment.
+41,43,Unit 3 readiness profiles,Warm-up,5,,Unit 3 opening repair per s03 field 4.
+41,43,Unit 3 readiness new substances,Together: item 2,10,,Unit 3 opening repair per s03 field 4.
+41,58,Unit 3 readiness matter movement,Warm-up,3,,Unit 3 opening repair per s03 field 4.
+41,43,Unit 3 readiness finish profiles,Launch,5,,Continue the day 41 paper repair.
+41,58,Unit 3 readiness reconnect cycle,Launch,3,,Continue the day 41 paper repair.
+41,58,Unit 3 readiness repair route,Together: close the readiness response,4,,Continue the day 41 paper repair.
+27,28,s02-P27-1,Warm-up,0,,Return the prediction with the written task on the same page.
+39,40,s02-P39-1,Warm-up,0,,On the returned Rebuild record. Use its existing feedback and revision time once.
