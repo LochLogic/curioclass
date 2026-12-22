@@ -1,0 +1,19 @@
+---
+piece: blank
+course: health-grades-3-to-5
+unit: 1.1
+stretch: 1
+version: draft 1
+credit: ours
+teacher_note: Day 4 only. One per child who points. Before class put a strip of tape, sticky side up, in each space. Cover the spaces for later questions. Collect with the child's papers and score after class.
+---
+
+# My choices · E
+
+Name _______________________
+
+Open the envelope for this question. Stick your choices in the spaces. Use as many as you need.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="348" viewBox="0 0 600 348" style="width:100%;height:auto;max-width:6.6in;break-inside:avoid" role="img" aria-label="Empty spaces. 13. What Sam could say. Why now" fill="none" stroke="#17384b" stroke-width="2.5"><rect x="3" y="3" width="594" height="168" rx="6" fill="white"/><text x="12" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">13. What Sam could say</text><rect x="3" y="177" width="594" height="168" rx="6" fill="white"/><text x="12" y="199" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">Why now</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="174" viewBox="0 0 600 174" style="width:100%;height:auto;max-width:6.6in;break-inside:avoid" role="img" aria-label="Empty spaces. 14. What matters most. Why" fill="none" stroke="#17384b" stroke-width="2.5"><rect x="3" y="3" width="194" height="168" rx="6" fill="white"/><text x="12" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">14. What matters most</text><rect x="203" y="3" width="394" height="168" rx="6" fill="white"/><text x="212" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">Why</text></svg>

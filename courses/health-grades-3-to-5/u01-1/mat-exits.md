@@ -1,0 +1,21 @@
+---
+piece: blank
+course: health-grades-3-to-5
+unit: 1.1
+stretch: 1
+version: draft 1
+credit: ours
+teacher_note: Exits only. Cut apart and give one row a day. One per child who points. Before class put a strip of tape, sticky side up, in each space. Cover the spaces for later questions. Collect with the child's papers and score after class.
+---
+
+# My choices · Exit tickets
+
+Name _______________________
+
+Open the envelope for this question. Stick your choices in the spaces. Use as many as you need.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="174" viewBox="0 0 600 174" style="width:100%;height:auto;max-width:6.6in;break-inside:avoid" role="img" aria-label="Empty spaces. E1. What to do. How it helps" fill="none" stroke="#17384b" stroke-width="2.5"><rect x="3" y="3" width="194" height="168" rx="6" fill="white"/><text x="12" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">E1. What to do</text><rect x="203" y="3" width="394" height="168" rx="6" fill="white"/><text x="212" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">How it helps</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="174" viewBox="0 0 600 174" style="width:100%;height:auto;max-width:6.6in;break-inside:avoid" role="img" aria-label="Empty spaces. E2. The spot. Who. How it helps" fill="none" stroke="#17384b" stroke-width="2.5"><rect x="3" y="3" width="194" height="168" rx="6" fill="white"/><text x="12" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">E2. The spot</text><rect x="203" y="3" width="194" height="168" rx="6" fill="white"/><text x="212" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">Who</text><rect x="403" y="3" width="194" height="168" rx="6" fill="white"/><text x="412" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">How it helps</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="174" viewBox="0 0 600 174" style="width:100%;height:auto;max-width:6.6in;break-inside:avoid" role="img" aria-label="Empty spaces. E3. The pace. Who. How it helps" fill="none" stroke="#17384b" stroke-width="2.5"><rect x="3" y="3" width="194" height="168" rx="6" fill="white"/><text x="12" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">E3. The pace</text><rect x="203" y="3" width="194" height="168" rx="6" fill="white"/><text x="212" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">Who</text><rect x="403" y="3" width="194" height="168" rx="6" fill="white"/><text x="412" y="25" font-family="sans-serif" font-size="18" fill="#17384b" stroke="none">How it helps</text></svg>
