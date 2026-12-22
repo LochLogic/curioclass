@@ -1,70 +1,66 @@
 STATUS: PASS
 Line: section physical-education-grades-3-to-5 2.1
 
-Read: a second read after fixes. The changed text and the whole of u02-1.md and s02.md were read live, against the same DEFAULTS.md, frame.md, scope-and-sequence.md, days.csv, u01-1.md and ENGINES.md lines as the first read, plus day 23 of u03-1.md. There are no pieces, day files or item rows for this section yet. The day 18 fault is gone: the step-up is now counted, the directions sit in Partners, and both parts add up at the plan's own rates. Every day adds to 35 minutes, and the cues, keys, codes and goals agree with the unit and days.csv. No hard fault stands. Rates used are the plan's own (u02-1.md:103): send 4 s, feed 5 s, step-up 2 s after several tries in a row, fetch 15 s with the change inside it on exits, private spoken answer 45 s.
+Read in full: u02-1.md (260 lines), s02.md and DEFAULTS.md. Read in part: the unit 2, day, safety and short-path lines of frame.md and scope-and-sequence.md, rows 12 to 22 of days.csv, the unit's progression rows, and the opening of u01-1's days. The section has no pieces, no day pages and no item, wrong, hand-back, material or source rows yet. Every watched visit was recomputed at the plan's own rates and fits, in several lanes and in a single lane, and both short paths add up. No hard fault was found.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| u02-1.md:205 | SOFT | clarity, access | "Put a second raised palm at the side wall" does not say whose palm. The one adult is at the lane, and a posted picture cannot signal a stop at the right moment. "Stop" is in hearing for the rest, so this is not FIRM. | "Seat a buddy beside a child who needs to see the signal. The buddy raises a palm on hearing Stop." |
-| u02-1.md:103 | SOFT | minutes | Day 18 is said to have 18 brisk minutes in the pace build and practice. Two of the 15 practice minutes are now directions, so it is 3 + 13 = 16. The stepping between exit visits, about 5 minutes a group, still carries it past 18. | "Day 18 has 16 in the pace build and practice, plus about five of stepping between exit visits." |
-| u02-1.md:184 | SOFT | minutes | The exit fits to the second. A dropped sock or repeated direction comes out of Sky's 42 seconds to finish sketches. | Add: "If a visit runs over, Sky finishes during Clean-up." |
+| u02-1.md:180 and :215 | SOFT | safety | Pencils and firm boards wait "at each waiting spot" (day 18) and "at each spot" (day 21), where children then step or walk briskly. Read literally, that leaves a loose pencil underfoot. "At" can also mean beside, so this is an unclear placement, not an instruction to step on them. | Day 18: "Put blank paper, a pencil and something firm to write on in a group folder outside the stepping space, handed out as each group is called." Day 21: "wait face down in group folders outside the stepping space until the ask." |
+| u02-1.md:229 | SOFT | supervision | Farther-target throwers start live "beside the teacher", but the teacher then visits four groups. | Add: "They throw only while the teacher is beside that lane, and otherwise shadow." |
+| u02-1.md:93, :128, :140 | SOFT | exit | A catch card and a roll card are used on days 13 and 14, and neither day says to put them away before E13 or E14. Both exits are movement tasks, so a card does not perform them. | Start each exit part with "Put the card away." |
+| u02-1.md:112 | SOFT | timing | Each 40-second opener visit uses 39 seconds (19 for the sock send, 20 for five bounces), so one dropped ball overruns. Line 114 already gives two minutes to children not seen. | Add: "Leave a missed bounce for the two spare minutes in On your own." |
 
-Counts: FIRM 0, SOFT 3.
+**Counts:** FIRM 0, SOFT 4.
 
-Data fixes for the lead: none. The exits, error letters A to H and the hand-backs in section 4 will need rows when the data job runs.
+**Data fixes for the lead:** none. Days, codes and goals agree with days.csv.
 
-For the layer above: none. s02.md:72 now keeps the 25-minute path's late repair on day 22, which agrees with line 21 here.
+**For the layer above:** frame.md:87 gives three to four minutes a group on two-day checks. Five throws and five catches a child take 290 seconds at the plan's rates, so a full visit is just under five minutes. The two days still hold every child.
 
-For the layers below: write day 18 from the 63-second visits and the 4 minute 20 second rounds. Day 21 needs two cards a child, one at the spot and one at the lane.
+**For the layers below:** day pages should state where pencils and boards are kept. The section sets no 25-minute version of its own. That path lives in s02.md, where the delta read has a FIRM on it.
 
-Checked and not checked
+## Checked
 
-Day sums, all 35: day 12 1+8+3+14+3+4+2; 13 1+8+2+12+6+4+2; 14 1+8+3+12+5+4+2; 15 1+8+2+18+4+2; 16 1+8+5+15+4+2; 17 1+8+2+18+4+2; 18 1+8+2+15+7+2; 19 1+8+1+19+4+2; 20 5+22+2+3+2+1; 21 2+3+1+5+18+3+2+1; 22 5+13+9+3+3+2.
+Day totals, each 35: day 12 1+8+3+14+3+4+2; 13 1+8+2+12+6+4+2; 14 1+8+3+12+5+4+2; 15 1+8+2+18+4+2; 16 1+8+5+15+4+2; 17 1+8+2+18+4+2; 18 1+8+2+15+7+2; 19 1+8+1+19+4+2; 20 5+22+2+3+2+1; 21 2+3+1+5+18+3+2+1; 22 5+13+9+3+3+2.
 
-One adult, 30 children, at the plan's rates:
-
-| Day and part | Sum | Result |
+| Visit | Arithmetic | Room |
 |---|---|---|
-| 12 solo trials | 6 x (5 x 18 + 30) = 720 s, plus 120; two throws and a step-up are 10 of the 18 s, three throws in one lane are 14 | fits 14 min |
-| 13 solo catches | 6 x (90 + 30) = 720 s | fits 12 min |
-| 14 rolls, then flights | 6 x (5 x 8 + 20) = 360 s, twice | fits 12 min |
-| 15 single lane | 40 + 10 + 20 = 70 s, 3 waves 210 + 30; final 15 x 20 = 300 s; 12 + 1 + 5 | fits 18 min |
-| 16 E16 | three spoken answers 135 of 180 s | fits |
-| 13 and 17 exits | 5 x 5 + 10 = 35 s, six are 210 + 30 | fits 4 min |
-| 18 Partners | 3 x 260 = 780, + 120 = 900 s; one lane 6 x 43 = 258 of 260 s a round, and a wave needs 5 throwers x 2 throws on signal, 8 + 15 = 23 s | fits 15 min |
-| 18 E18 | visit 5 x 8 + 4 x 2 + 15 = 63 s; 6 x 63 = 378; + 42 for Sky = 420 s | fits 7 min exactly |
-| 19 circuit; short paths | 1 + 3 x 6 = 19; 1 + 9 = 10; 1 + 3 + 3 + 1 + 2 = 10 | fits |
-| 20 item 3 | 6 x 30 = 180 s | fits 3 min |
-| 20 items 1 and 2 | 110 + 30 + 135 + 15 = 290; x 4 = 1,160; + 155 = 1,315 s | fits 22 min with 5 s, then 2 min spare |
-| 21 catches | 2 x 150 = 300 s | fits 5 min |
-| 21 visits | 5 x 150 + 235 = 985 s | fits 18 min |
-| 22 groups | 4 + 3 x 2 + 1.5 + 1.5 = 13 | fits |
-| 22 retries | 30 x 16 = 480 s + 60 | fits 9 min; F shown, or on paper past five children |
+| Exits, sends | 5 x 4 + 15 = 35 s, x 6 = 210 s | 240 s |
+| Exits, catches | 5 x 5 + 10 = 35 s, x 6 = 210 s | 240 s |
+| Day 12 baseline, day 13 solo | 5 x 18 + 30 = 120 s, x 6 = 12 min | 14 and 12 min |
+| Day 14 solo | 5 x 8 + 20 = 60 s, x 6 x 2 = 12 min | 12 min |
+| Day 15, one lane | 10 x 4 + 10 + 20 = 70 s, x 3 = 210 s; last exchange 15 x 20 = 300 s | 240 s; 300 s |
+| Day 16 spoken answers | 3 x 45 = 135 s | 180 s |
+| Day 18 exit | 10 x 4 + 4 x 2 + 15 = 63 s, x 6 = 378 s | 420 s |
+| Day 20 item 3 | 4 + 15 = 19 s of 25, x 6 at 30 s = 180 s | 180 s |
+| Day 20 visits | 110 + 30 + 135 + 15 = 290 s, x 4 = 1,160; Reed 155; total 1,315 s | 1,320 s |
+| Day 21 catches | 135 + 15 = 150 s, x 2 = 300 s | 300 s |
+| Day 21 visits | 5 x (100 + 40 + 10) = 750 s; Sky 180 + 15 + 40 = 235 of 240 s; total 990 s | 1,080 s |
+| Day 22 groups | 4 + 3 x 2 + 1.5 + 1.5 = 13 min | 13 min |
+| Day 22 retries | 30 x 16 = 480 s, plus 60 | 540 s |
+| One-lane waves | 6 x 30, 43, 50, 60 s | 3, 4:20, 5, 6 min |
+| Five-session path, day 19 | Together 1 + 9, then 1 + 9 = 20 min | Together 1 + Partners 19 |
+| 64-session path, day 19 | 1 + 3 + 3 + 1 + 2 = 10, then 1 + 9 = 20 min | 20 min |
 
-Day 18 in full: 1 + 8 + 2 + 15 + 7 + 2 = 35. Ten pooled socks give five children two each. E18 watcher order was traced: children 3, 4 and 5 watch throwers 1, 2 and 3 before their own turns, and children 1 and 2 watch 4 and 5 after theirs. No one throws and watches at once. Day 21's order (watch the next, last watches first) also works.
+Exit questions (lines in u02-1.md; "copyable" means the answer is in sight at the exit):
 
-Exits and check items:
+| Exit | Taught or practiced | Copyable? Where I looked |
+|---|---|---|
+| E12 | 113 to 115 | No. Overhand card put away, 116 |
+| E13 | 125 to 127 | No. Middle set was predictable, 55; catch card, see SOFT |
+| E14 | 137, 138 | No. New diagonal, 58; roll card, see SOFT |
+| E15 | 149, 150 | No. Pictures down, 150 |
+| E16 | 160, 161 | No. Cards face down before the ask, 161 |
+| E17 | 125 (H), 172 | No. Cards face down, 172 |
+| E18 | 160, 161, 183 | No. Checklists returned face down, 183; blank paper |
+| E19 | 137, 171, 193, 194 | No. Cards and sheets collected, 194 |
+| Items 1, 2 | 113 to 115, 125 to 127, 150 | No. Prompts covered, 204; waiting groups turned away, 205 |
+| Item 3 | 112, u01-1 routine | No. Safety signals only, 204 |
+| Items 4, 5 | 137 to 139 | No. Check gate and bag landing never modeled, 37 and 40 |
+| Item 6 | 160, 161, 170 | No. Written before any throw is watched; spoken answers out of hearing, 216 to 218 |
+| Item 7 | 161, 183, 192 | No. Blank card, new live throw, 219 |
 
-| Item | Taught or practised at (u02-1.md) | Where an answer to copy was looked for | Result |
-|---|---|---|---|
-| E12 | 113, 114 | overhand card (put away, 116), square kept covered (52) | clear |
-| E13 | 125, 126, 127 | catch card, partner sets (predictable, 127) | clear |
-| E14 | 137, 138 | roll card, side pins (135), flat targets | clear |
-| E15 | 149, 150 | step pictures (down, 150), partner reminders (none, 151) | clear |
-| E16 | 113, 160, 161 | key-parts cards (face down, 161), "My step" frame (one part, card down), spoken answers (private, 162) | clear |
-| E17 | 125 (H contrast), 172 (eyes on it) | task cards (face down, 172) | clear |
-| E18 | 160, 161, 183 | checklists (returned face down before the directions, 183), blank paper; key is the live throw | clear |
-| E19 | 137, 172, 193, 194 | cards and sheets (collected, 194) | clear |
-| Item 1 | 113, 114, 149, 150 | pictures and cue words (removed, 25; covered, 204) | clear |
-| Item 2 | 125 to 127, 150, 172 | feed order kept off stations and cards (31) | clear |
-| Item 3 | 112 (fetch rehearsal, C) and every signaled fetch after | conduct reminders (none, 204) | clear |
-| Item 4 | 137, 172, 193, 204 | gate kept off roll cards (37); day 20 contrast away from check targets | clear |
-| Item 5 | 137, 138, 150 | bag landing never modeled (40) | clear |
-| Item 6 | 113, 160, 171 | left-handed advice kept out (43), cards out, class faces away from a child who demonstrates (216), no send watched before the card is in (218) | clear |
-| Item 7 | 160, 161, 183, 192 | blank card; key is the live throw logged by the teacher | clear |
+Also checked: item keys against s02.md, the left-hand reversal, one sending direction, fetch on signal, the one-meter edge, single-lane and no-equipment paths.
 
-Also checked: the days.csv goals, codes and retrieval for days 12 to 22; the links to days 23, 43, 55 and 63; the six group names and routines in u01-1; the health disclosure wording; closed Show list and a teacher move after each.
-
-Not checked: the Nova Scotia guide was not opened, since the plan rests no claim on it and leaves lane, rebound and fetch procedures to the safety read. The rates are the plan's own and untested. No cards or art exist to judge.
+Not checked: the Nova Scotia safety guide was not opened (the plan lists it as still to be checked). Rates are untested by the plan's own statement. The grade 2 course sections were not opened.
 
 <!-- read-hashes {"section:physical-education-grades-3-to-5:2.1": {"docs/courses/physical-education-grades-3-to-5/u02-1.md": "bd5b677004ffce67"}} -->
