@@ -24,15 +24,15 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-X68** for example, boats could move food, but neither the map nor selected images establish how much reached each household. A dated household receipt could document one delivery. Accept another river benefit linked to a specific gap and justified addition. (B V AI)
 
-**s05-E1-1** Delta at northern branches for Lower Egypt, upstream southern Egyptian valley for Upper Egypt and Nubia continuing south from Aswan through the cataracts. Mark each separately. (A)
+**s05-E1-1** The letters B, A and C are enough. Delta at northern branches for Lower Egypt, upstream southern Egyptian valley for Upper Egypt and Nubia continuing south from Aswan through the cataracts. Mark each separately. (A)
 
 **s05-E1-2** Arrow from the southern reaches toward the northern sea. (A)
 
 **s05-E1-3** Upper refers to upstream and Lower to downstream. Credit river reasoning even with a prior placement error. (A)
 
-**s05-E2-1** Water and fertile silt support crops. Boats move goods. Desert hinders some attacks while travel remains possible. Flood and recession guide planting dates. Mark functions separately. (AB I)
+**s05-E2-1** Farming, water and fertile silt support crops. Defense, desert hinders some attacks while travel remains possible. Mark functions separately. Travel and Planting time are printed, so do not score them. (AB I)
 
-**s05-E2-2** People build or repair banks, schedule planting or organize transport. Accept another active decision. (B)
+**s05-E2-2** People build or repair banks, schedule planting or organize transport. Accept another active decision. A copy of the printed Travel box names no decision. (B)
 
 **s05-E2-3** A low flood can leave fields dry or an excessive flood can damage banks and crops. (AB)
 
@@ -48,7 +48,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-E4-1** For example, farmers supply estates overseen by priests with scribes recording dues. Artisans supply royal projects for the pharaoh. Enslavers force enslaved people to work. Credit three explained supply or command links covering the six groups, including defensible inferred relationships. (Y)
 
-**s05-E4-2** An occupation describes work. A free person can owe temporary service. Enslavers claim ownership of people and force them to work. (D)
+**s05-E4-2** Both do the same job, so the job does not show who is free. One owes service for a time. An enslaver claims to own the other and forces the work. (D)
 
 **s05-E4-3** Homes and bakeries support provisioning but cannot establish anyone’s freedom or consent or exclude slavery elsewhere. (L)
 
@@ -60,35 +60,31 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-E5-4** Mummification preserved the body for hoped-for continued life. (AA)
 
-**s05-E5-5** Belief cannot prove afterlife events. Denials cannot prove actual conduct. Ability to pay cannot prove goodness. Judge separately. (E M U)
+**s05-E5-5** Row 2, can show, since Card J says that access to costly preparations varies. The other three rows, cannot show. Belief cannot prove afterlife events (E). Denials cannot prove actual conduct (M). Ability to pay cannot prove goodness (U). Score each row separately. No written reason is asked for.
 
 **s05-E6-1** Earlier to later, 2500, 1850, 1300 BCE. Use relative order alone here. (AE)
 
 **s05-E6-2** Old, organized pyramid building at Giza. Middle, canals managing farmland. New, major temple construction. Score matches separately from sequence. (AF)
 
-**s05-E6-3** Managed water reaches crops. Calculation and surveying measure plots or buildings. Star observations track time and the 365-day calendar organizes seasons. Papyrus is a plant writing surface. Hieroglyphs are written signs. Mark each use separately. (AB AC AD O T)
+**s05-E6-3** Three words or fewer is full credit. For example, farm canals, waters crops. Measuring, measures fields or buildings. Watching the stars, tracks time. Calendar, plans seasons. Papyrus, writing surface. Hieroglyphs, written signs. Mark each use separately. (AB AC AD O T)
 
 **s05-E6-4** Dated use cannot exclude earlier use or show that all began together. (F)
 
-**s05-E7-1** For example, both farmed (Nile basins and Meroe fields) and had women rulers (Hatshepsut and Amanirenas). Accept two supported parallels across the societies without assuming identity. (AJ)
+**s05-E7-1** For example, both farmed (Nile basins and Meroe fields), or both had women rulers (Hatshepsut and Amanirenas). Accept one supported parallel across the societies without assuming identity. (AJ)
 
-**s05-E7-2** Pair political and economic evidence with dates on both sides. H shows an Egyptian viceroy and tribute in the fourteenth century BCE. Dynasty 25 Kushite rulers governed Egypt in the eighth and seventh centuries BCE. Giza bakeries provisioned pyramid work around 2500 BCE. K reports domestic life and research on iron production at Hamadab, third century BCE to fourth century CE. Accept equivalent dated pairs. Judge dates separately. (G S)
+**s05-E7-2** Who ruled needs a date and evidence for each side. Work or goods needs evidence for each side and no dates. H shows an Egyptian viceroy and tribute in the fourteenth century BCE. Dynasty 25 Kushite rulers governed Egypt in the eighth and seventh centuries BCE. Giza bakeries provisioned pyramid work around 2500 BCE. K reports domestic life and research on iron production at Hamadab, third century BCE to fourth century CE. Accept equivalent pairs. Judge the two ruling dates separately, and take nothing off for a missing date on work or goods. (G S)
 
-**s05-E7-3** H presents an Egyptian elite view of tribute, K adds domestic traces and a Kushite monument such as Meroe pyramids shows local royal sponsorship. (AI)
+**s05-E7-3** Painting d, report a, Kushite monument b. Score each match separately. Choice c fits nothing. (AI)
 
 **s05-E7-4** Title held by royal women in Kush, some of whom governed. (Q)
 
-**s05-E7-5** Specific cases cannot establish entire economies, all opinions or the power of all women. Accept a concrete comparison limit. (V)
-
-**s05-E8-1** H original, unnamed painters for Huy at Thebes in the 1300s BCE, facts 1 to 4, likely for elite tomb viewers to display authority. Copy, Wilkinson 1923 to 1927, production location unspecified, museum viewing and study, facts 5 and 6. K remains, unknown builders or occupants at Hamadab in Sudan, third century BCE to fourth century CE, facts 7 and 8, inferred domestic use with no clear readership. Report, Babiker in University of Khartoum journal, 2025 issue posted 2026, facts 11 and 12, probably for archaeology readers studying settlement. Accept unknown writing place. A fact number that fits the box counts as an answer. Mark each layer, supported inferences and unknowns. (AG)
+**s05-E8-1** Painting, unnamed painters (fact 2), the 1300s BCE (fact 1), inferred, to display Huy’s authority. Copy, Wilkinson, 1923 to 1927 (fact 5), to record the painting for study (fact 6). Remains, unknown builders, third century BCE to fourth century CE (fact 8), mainly for homes (fact 11). Report, Babiker, 2025 issue posted 2026 (fact 10), inferred, to study the town. A fact number that fits the box counts as an answer. Score the 12 empty boxes, with supported inferences and unknowns. Where and For whom are printed, so do not score them. (AG)
 
 **s05-E8-2** H portrays tribute at one moment. K documents later households. Neither establishes perpetual subjection and the gap alone cannot prove perpetual independence. Accept a supported challenge using known changes of rule. Credit each source’s use. (AH H)
 
 **s05-E8-3** H selects an elite display. K interprets physical traces without every resident’s voice. Accept any grounded limit for each. (V)
 
 **s05-E8-4** No. The copy depends on the painting and the independent settlement material dates centuries later. It cannot confirm this procession. (R S)
-
-**s05-E8-5** For example, what burdens did households bear under the viceroy? Seek contemporary household accounts of dues. Accept a specific question and relevant evidence. (V)
 
 **Second try 68, Title** No. Two women held the office, so steward is a title. (Q)
 
