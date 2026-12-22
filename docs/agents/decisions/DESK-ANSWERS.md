@@ -2980,3 +2980,7 @@ lanes", "The lanes") and ENGINES.md.
 - **Backlog section A** (the lead, 2026-12-21, delegated owner calls): the picks are in HANDOFF "Next steps".
 - **Correction, grade 4 math sub-ready days** (the lead, 2026-12-22, L42): one per unit and 9 units, so 9 a year. The
   2026-11-12 naming entry's 18 is wrong; the glossary was right.
+- **Tool building waits for the unit plans** (Cory, 2026-12-22: "yes, keep tool building paused until the unit plans are
+  written"): keeps the 2026-12-09 wait. The other open picks in the combined tools study (lead/push-tools) are not answered.
+- **Math grade 2 unit 1 stays held** (Cory, 2026-12-22): until the teacher reader answers on the second draft; her
+  comments may come in over the next few days (later.csv L213).

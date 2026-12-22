@@ -33,7 +33,8 @@ The work is split into nine sessions; who owns what, and the rules they share, a
 4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
    keep up with. If not, Opus writes and Sonnet does the fixes.
 
-Nothing in tools is built, removed or reshaped until Lemay approves a design.
+Nothing in tools is built, removed or reshaped until every unit plan is written and Lemay approves a design
+(Lemay, 2026-12-22).
 
 ## Started early, 2026-12-22 morning (read before starting the push)
 
