@@ -27,7 +27,7 @@ Over many years more people who were not Jewish joined, and beliefs and practice
 
 ## A governor’s report
 
-**Pliny, Letters 10.96.** About 112 CE. Pliny governed a Roman province in Asia Minor. He wrote to the emperor, Trajan. He said that people were accused of being Christians. He told them to honor the gods and the emperor’s picture. He had some who refused put to death. He also wrote that he had never been at such a trial before.
+**Pliny, Letters 10.96.** About 112 CE. Pliny governed a Roman province in Asia Minor. He wrote to the emperor, Trajan. He said that people were accused of being Christians. He had some who would not give up being Christian put to death. He let others go when they honored the gods and the emperor’s picture. He wrote that he had never been at such a trial before, and he asked what to do.
 
 *Summary by Curio Class. Internet History Sourcebooks Project, Paul Halsall, March 1996.*
 
@@ -46,4 +46,4 @@ About 200 years later, in 313 CE, the emperor Constantine helped to make Christi
 | 2010 | about 2.2 | 30.6 percent |
 | 2020 | about 2.3 | 28.8 percent |
 
-*Estimates by Pew Research Center, 2025, from censuses, surveys and population registers. The question was “What is your religion, if any?”*
+*Estimates by Pew Research Center, 2025, from censuses, surveys and population registers. Many of them asked a question like “What is your religion, if any?”*

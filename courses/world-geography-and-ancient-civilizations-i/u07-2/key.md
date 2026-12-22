@@ -15,7 +15,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P90-1** Caesar was the ruler of Rome, so Rome had power over the land and could collect taxes. Accept a question about Roman power that uses a detail from the note. A line copied from the note with no link to power earns no credit. (F)
 
-**s07-P90-2** She wanted people to see a ruler who honors a god. It leaves out what her people thought of her. Accept any fitting aim and any true gap.
+**s07-P90-2** She wanted people to see a ruler who honors a god. Accept any fitting aim.
 
 **s07-X91** Genesis. It belongs with the Hebrew Bible and the Christian Old Testament. Accept either the Hebrew Bible or the Old Testament. Naming Genesis without a place earns half. (Z G)
 
@@ -27,7 +27,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-X92** Officials should not go looking for Christians. Accept that Christians had to be accused and proved guilty first. The emperor’s sentence copied word for word earns no credit. (Q)
 
-**s07-X92b** It is one emperor’s answer to one governor, so other places and times may have been different. Accept any one of place, time, writer or a missing voice, such as the Christians themselves. (H)
+**s07-X92b** It is one emperor’s answer to one governor, so other places and times may have been different. Accept any one of place, time or writer. Accept a missing voice only when the student says that other people or places might tell it differently. (H)
 
 **s07-P92-1** People carried a letter there and read it aloud. The groups had different members and did not agree about shared meals. Accept travelers who told it by mouth. Accept any fitting reason in the student’s words, such as different customs, or that more people who were not Jewish joined. A line copied word for word earns no credit. (AE AA H)
 
@@ -41,12 +41,12 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Gospels, letters and older books.** Paul wrote the letter. “You are all one in Christ Jesus” is about belonging. The letter cannot show that people were treated as equals, or that anyone was freed.
 
-**From city to city.** Galatians: Paul writes about who eats together and who belongs. We do not hear from Peter or from the believers who were not Jewish. Pliny’s report: a governor writes about people who refuse to honor the gods and the emperor. We do not hear from the Christians in their own words. In 2010 the count was about 2.2 billion. In 2020 it was about 2.3 billion. The share of the world went down, because other groups grew more.
+**From city to city.** Galatians: Paul writes about who eats together and who belongs. We do not hear from Peter or from the believers who were not Jewish. Pliny’s report: a governor writes about how to judge people accused of being Christians. Accept that they would not honor the gods and the emperor. We do not hear from the Christians in their own words. In 2010 the count was about 2.2 billion. In 2020 it was about 2.3 billion. The share of the world went down, because other groups grew more.
 
 ## Second tries
 
 **90.** E, Jewish people went on learning and meeting after the temple was lost. The house is a sign of that. N, some stayed in Galilee and others lived in Babylonia. AG, the question asked what religion people name. It did not ask how often they go.
 
-**91.** F, for example, “Jesus was a Jewish teacher who taught in Galilee.” O, a Roman governor, or Pontius Pilate. Roman officials gave the order. Jewish people today and most Jewish people then had no part in it.
+**91.** F, for example, “Jesus was a Jewish teacher who taught in Galilee.” O, a Roman governor, or Pontius Pilate. Roman officials gave the order. Jewish people, then or now, are not to blame.
 
 **92.** Z, Exodus is a book of the Hebrew Bible and the Old Testament. A Gospel is about the life of Jesus. G, Christians kept Leviticus in the Old Testament. P, a follower of Jesus wrote it. Jesus did not. AC, the first line is messiah and the second is salvation. Both are beliefs.
