@@ -2987,3 +2987,6 @@ lanes", "The lanes") and ENGINES.md.
 - **An answer given away fails a page read** (the lead, 2026-12-22): carries the key-read bar of 2026-12-08 into page
   reads (AGENTS.md, "What a read fails on"). SEL K to 2 and a health K to 2 sample had passed page reads with it, and
   most side subjects have had no blind key read to catch it.
+- **PE K to 2 frame, unit 10 check** (the lead, 2026-12-22): about five minutes a group, the others stepping on personal
+  spots in view, as an exception to two to three minutes with stations. Two readers found the shorter time cannot hold
+  the unit's three tasks for five children, and no loose balls is easier for one adult to supervise.
