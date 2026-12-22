@@ -51,7 +51,7 @@ Each card or strip is marked by every child and goes with a spoken question hear
 
 ## Day 25 strip: three books, a back cover and two makers
 
-**Read, holding up each book:** page 5 of The Magic Bow; the first two lines of the poem Toy Clues; page 3 of Attributes of Toys. **Picture strip:** the three covers in a row, each in a ring.
+**Read, holding up each book:** page 5 of The Magic Bow; the first two lines of the poem Toy Clues; page 3 of Attributes of Toys. **Picture strip:** three pictures in a row, each in a ring: the cover of The Magic Bow; an open page with short lines of squiggles stacked and a small teddy bear at the side, for the poem; the cover of Attributes of Toys.
 
 **Mark:** circle the cover of the information book. **Spoken, to the day's six:** "What kind of book is your circled one?"
 
