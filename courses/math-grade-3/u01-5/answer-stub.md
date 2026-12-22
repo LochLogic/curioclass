@@ -10,9 +10,9 @@ teacher_note: Copy only the four answers during independent checking. Collect fi
 
 | Comparison | My answer |
 | :-- | :-- |
-| Building and drawing | |
-| Puzzles and cards | |
-| Cards and puzzles compared with building | |
-| Drawing compared with building and puzzles | |
+| Painting and singing | |
+| Dancing and chess | |
+| Chess and dancing compared with painting | |
+| Singing compared with painting and dancing | |
 
 Question to revisit _________________________________

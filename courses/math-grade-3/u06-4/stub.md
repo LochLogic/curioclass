@@ -12,9 +12,9 @@ Copy your short answers before turning in your pages.
 
 Part label ______   Whole in fraction form ______
 
-Whole numbers in order ______  ______
+8/2 = ______   2/2 = ______
 
-Signs in order ______  ______
+Signs   4/6 ____ 5/6   3/8 ____ 3/4
 
 Scored from day 112 Annotated Design. Write nothing here.
 

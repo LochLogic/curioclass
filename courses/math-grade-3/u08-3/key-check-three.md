@@ -220,7 +220,7 @@ Day 155 uses Steps for i to l, Name for m and n, Compare for o and p and Clock f
 | 5 | 3.OA.C.7 | 35 + 7 = 42. Show the extra seven. | N. Check the model against each label. |
 | 6 | 3.OA.C.7 | 80 − 8 = 72. Remove one full row. | N. Check the model against each label. |
 | 7 | 3.OA.C.7 | 24, 30, 40. Any honest method grouping works. Mark remembered, figured or still counting for each product. | N. Check the model against each label. |
-| 8 | 3.OA.C.7 | 25 < 32. Show the two products and their order. Check the model against each label. | N. Restore the fifth row. |
+| 8 | 3.OA.C.7 | 25 < 32. Show the two products and their order. | N. Check the model against each label. Restore the fifth row. |
 | 9 | 3.OA.C.7 | 21. Five threes plus two threes, or double three threes and add three. Accept two correct routes. | N. Check the model against each label. |
 | Exit | 3.OA.C.7 | Four eights are 32. Double to get 64. Accept any valid doubling strategy linked to the correct product. | N. Pair two equal sets of four rows. |
 

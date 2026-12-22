@@ -7,16 +7,22 @@ credit: ours
 ---
 # Teacher key for private marking
 
-After collection only. Show values for attempted lines. Keep explanations private.
+Show this only after all original work is collected. It is in the same order as the Answer stub.
 
-Tens 420.
+**1. Tens Reasoning** 420
 
-Groups 64 cards, 18 counters per cup, 15 packets.
+**2. Story Grid**
 
-Measures 40 centimeters, 24 grams per bag, 12 containers.
+A 64 cards, B 18 counters per cup, C 15 packets
 
-Arrays 78 squares, 24 columns, 5 rows.
+D 40 centimeters, E 24 grams per bag, F 12 containers
 
-Multiplication 29, 23, 68. Division 90, 22, 19.
+G 78 squares, H 24 columns, I 5 rows
 
-Stories 71 cards and 15 cards.
+**3. Equation Positions**
+
+1 is 29, 2 is 23, 3 is 68, 4 is 90, 5 is 22, 6 is 19
+
+**4. Two-Step Record**
+
+A 71 cards, B 15 cards
