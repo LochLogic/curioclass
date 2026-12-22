@@ -22,7 +22,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P80-2** No. The visitor judges by looks. Wedges can write a syllable, and a picture shape can stand for one sound. The signs look different, but each of them can give a sound. (F)
 
-**s06-X81** The repaired landing lets more ships come, six a season and not one, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Greek writers used some signs for vowels, and later Latin writers used changed letters. A student may name who passed them on (Etruscans, or Greek settlers in Italy, because some scholars think so), but it is not needed. (O Q)
+**s06-X81** The repaired landing lets more ships come, six a season and not one, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Greek writers used some signs for vowels, and later Latin writers used changed letters. A student may name who passed them on (Etruscans, or Greek settlers in Italy, because some scholars think so), but it is not needed. Accept any words that show the letters reached Latin. (O Q)
 
 **s06-P81-1** The vowel in the middle, u. Yes, I said it even though it is not written. (N)
 
@@ -84,17 +84,17 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E8-1** a is T, b is U, c is T, d is U, e is U, f is T. Score each one. (Q)
 
-**s06-E8-2** Chart R shows ports that ships could link. In N more ships come, and written orders tell what to bring. People see new letters often and may use them. Card P shows Phoenician writing on Cyprus. Score each of the three parts. (H)
+**s06-E8-2** Chart R shows ports that ships could link. In N more ships come, or orders are written. Card P shows Phoenician writing on Cyprus. How: ships bring people back, so they see new letters often, and written orders give them a reason to read and use the letters. Score each of the four parts, one detail from each source and the how. For the how, give 1 if only ships or only orders are explained. Copied details do not count as the how. (H) Use H only for a student who says that the bowl or the chart proves a trip. If only the how is missing, the student adds one sentence about ships and one about orders, then does Defend a choice.
 
 **s06-E8-3** People still used the old script. (O)
 
-**s06-E8-4** New letters came in, and some signs got a new use. (O)
+**s06-E8-4** Any one of these earns full credit. New letters came in. Some signs got a new use. Fewer labels used the old script, 7 and not 12. (O)
 
 **s06-E8-5** a is no, b is yes, c is no. Score each one. (H V)
 
 **s06-X84** Use the key for the assigned retry card. Credit a specific change, or a reason for keeping the answer, that names the evidence that decided it. The evidence may come from the first sources or from the retry card. Leave untried parts open.
 
-**s06-X84b** Accept one real open question about the first answer or the retry card, such as where the bowl had traveled or who carved the ferry pass, and a source that could answer it, such as a record of where the bowl was found or a record from the ferry office.
+**s06-X84b** Accept one real open question about the first answer or the retry card, such as who wrote on the bowl or who carved the ferry pass, and a source that could help, such as another piece with the same writing and a name, or a record from the ferry office.
 
 **s06-P84-1** No. A missing record leaves the question open. Another source might tell us.
 
