@@ -75,7 +75,7 @@ ___________________________________________________________
 
 ## 8
 
-Who tells the poem? Who tells the story? Show what each teller can let us know about people’s thoughts.
+Compare the tellers of the poem and the story. Show what each one can let us know about people’s thoughts.
 
 ___________________________________________________________
 
@@ -87,25 +87,25 @@ ___________________________________________________________
 
 ## 9
 
-What does the poem compare the speaker’s voice to? What does that tell you about the voice?
+The poem compares the speaker’s voice to a thing. What does that tell you about the voice?
 
 ___________________________________________________________
 
 ## 10
 
-What does the hall become in line 2? What does the poet mean?
+The hall becomes something else in line 2. What does the poet mean?
 
 ___________________________________________________________
 
 ## 11
 
-Where does the speaker say their heart was? What does that saying mean here?
+The speaker says where their heart was. What does that saying mean here?
 
 ___________________________________________________________
 
 ## 12
 
-What old saying does Grandpa use? What does it teach about any kind of work?
+Find the old saying Grandpa uses. What does it teach about any kind of work?
 
 ___________________________________________________________
 

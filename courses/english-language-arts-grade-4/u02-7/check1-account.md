@@ -15,7 +15,7 @@ Read each text before you answer about it. Look back as often as you like. Short
 
 ## 1
 
-What does the poet do with the proof? When does this happen?
+What does the poet do with the proof before the real copies are printed?
 
 ___________________________________________________________
 
@@ -61,7 +61,7 @@ ___________________________________________________________
 
 ## 7
 
-What does the blade do in paragraph 4? Why is that step needed?
+Why does the book need the blade in paragraph 4?
 
 ___________________________________________________________
 
@@ -81,7 +81,7 @@ ___________________________________________________________
 
 ## 10
 
-Look at Side 1 of the diagram. Which pages are upside down? What does Fold 1 do to them?
+Find the upside-down pages on Side 1 of the diagram. What does Fold 1 do to them?
 
 ___________________________________________________________
 
@@ -131,7 +131,7 @@ ___________________________________________________________
 
 ## 16
 
-How do the ideas in Note D fit together? Tell one thing that happened and why.
+How do the ideas in Note D fit together? Show it with one event from the note.
 
 ___________________________________________________________
 

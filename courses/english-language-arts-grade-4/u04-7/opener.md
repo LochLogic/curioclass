@@ -13,4 +13,6 @@ In the narrative scene, keep a reported action recognizable and label imagined s
 
 Use the unit record, research leaves, a spelling reference and the scene discussion slip. Print only the assigned spans. During paired rereading, keep actual dated observations with their supports. During discussion, let anyone pass in public and use the paper slip to save their thinking.
 
+For the spring check on days 157 and 158, print the canal texts leaf and the tales leaf with the reading packet check2-reading. Keep check2-word-strip for the teacher's private turns. No child sees the four check texts before day 157.
+
 Publish through the class workspace. Keep the first paragraph of Growing Food Together sealed until the day 155 exit. Prepare capture and save access before class. Allow five minutes for setup and file checks. With one camera, allow 45 seconds per child and five seconds to change. Confirm that the intended class readers can open the saved file. Give each child a turn to save and show a file. The paper release still records composition if classroom publishing is unavailable. Enter digital publication and spoken language only when the individual evidence is available.

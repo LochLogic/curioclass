@@ -742,11 +742,11 @@ s03-A115-process,I copied the same sentences neatly.,,,S,Use the matching regist
 s03-A115a,"Ben still wants the apples to travel farther but, Ada still wants the tree there.",,,T,Puts the comma after but.
 s03-A115b,Ada put her pencil down.,,,G,Uses simple past where past progressive is asked for.
 s03-A115c,The map is on.,,,U,Leaves the place phrase without its object.
-s03-A115d,Two workers left there tools there.,,,V,Use the matching register repair.
+s03-A115d,their; there opinion; They’re; two; to; a copy too,,,V,Their shows ownership. There names a place. Ask whose opinion it is.
 s03-A115-theme,The same events happen in all three tales.,,,W,Use the matching register repair.
 s03-A115-word,Herculean means the name of the hero.,,,X,Use the matching register repair.
 s03-A115-word-fruitless,Fruitless means that there were no apples.,,,X,Use the matching register repair.
-s03-A115e,Leaves an uncertain spelling without a reference check.,,,Y,Use the matching register repair.
+s03-A115e,"conversashun, apples, destination, expectation, question. No dictionary check.",,,Y,The student left an unsure spelling unchecked. Find the entry and keep both tries.
 s03-A116a,The canal is our topic.,,,Z,Use the matching register repair.
 s03-A116b,"Boats are fun, so everyone benefits.",,,A,Use the matching register repair.
 s03-A116c,I think a shared desk is nice.,,,A,Use the matching register repair.
@@ -769,7 +769,7 @@ s03-A119f,The comparison gives the final rates everyone paid.,,,B,Use the matchi
 s03-A119g,The memorial gives numbers. Hall describes Rochester.,,,AD,Use the matching register repair.
 s03-A119h,Guesses replacement words from context without decoding.,,,Q,Use the matching register repair.
 s03-A119h-part,Says the sentence gives the meaning without naming any word part.,,,Q,Use the matching register repair.
-s03-A119i,Leaves an uncertain spelling unchecked.,,,Y,Use the matching register repair.
+s03-A119i,"mesurement, mile, replacement, land. No dictionary check.",,,Y,The student left an unsure spelling unchecked. Find the entry and keep both tries.
 s03-A119j,Only one polished essay is submitted.,,,AE,Use the matching register repair.
 s03-P90-reply,Marks the linked reply as unrelated.,,,M,Use the matching register repair.
 s03-P95-claim,Calls an action supported when the direction gives a different action.,,,AI,Use the matching register repair.
@@ -1390,16 +1390,16 @@ sC-A79-rfb,Skips pointed on both tries and breaks the phrase after A.,,,,"Record
 sC-A79-rfc,Reads shorter for shelter and continues despite the mismatch.,,,,"Observe a check against print and meaning followed by a reread. Accept confirmation without an error. Use actual dated observations from 69, 72, 74 or 77 within ten days. Carry one entry forward. Leave unheard parts blank. No repeat or second mark."
 sC-A79-parts,"Reads numbered, omitting mis.",,,,"Hear both intact words. Look for sound, syllable and meaningful part evidence, including both endings. Accept natural speech differences."
 sC-A79-line,Reads packing without re in the second line.,,,,Check the letters and syllables through each base and affix. Record actual readings. Retain a missed part for feedback.
-sC-A79-spell,batchs,,,,Keep the independent spelling visible before opening the dictionary. Look for the complete base and plural ending.
+sC-A79-spell,batchs,,,,The ending -s alone is missing the sound at the end. Say the word slowly and listen for two beats.
 sC-A79-reference,Writes batches again without showing a lookup.,,,,Require the headword and correct final spelling. Accept a correction with the first attempt retained.
 sC-P80-profile,He went to school.,,,,Use a detail showing that both kinds of work continued.
 sC-P80-group,A. His birthplace.,,,,Locate the writing decision in section 2. A location alone does not develop that heading.
-sC-X80,bunchs,,,,"Check the whole base and ending. If needed, trace the final sound and find the plural entry. Give feedback during the exit ticket. No screening score."
-sC-A157-edit,chimnies,,,,Look for the complete base chimney and the plural ending s.
-sC-A157-entry,I looked up roofs and kept my other spelling.,,,,Look for the relevant headword and verified plural. A correct guess alone cannot show consultation.
+sC-X80,benchs,,,,"Check the whole base and ending. If needed, trace the final sound and find the plural entry. Give feedback during the exit ticket. No screening score."
+sC-A157-edit,fifteen; journys,,,,"The base is journey. Keep every letter of it, then add s."
+sC-A157-entry,I looked up trip and kept my other spelling.,,,,Look for the headword journey and its plural. A correct guess alone cannot show consultation.
 sC-A158-alone,Reads claimed for unclaimed.,,,,"Record accurate whole words and observed use of letters, syllables and meaningful parts. Accept natural pronunciation differences."
 sC-A158-context,Replaces misdirected with directed in the first sentence.,,,,Listen for both complete words in the new setting. Distinguish an omission from a self-correction.
-sC-X159,Landon recruited help and volunteers built the beds.,,,,Check for a comma before and between two complete clauses. Accept varied content from the child.
+sC-X159,Landon recruited help and volunteers built the beds.,,,,"Each half can stand alone, so a comma goes before and."
 sC-X160,A blank note gives the next teacher no information about support.,,,,File the actual note beside the chosen sample. Accept a request to read independently or a dictated note.
 sC-A158-rfa,I wanted to find a date. It says exactly when the beds were built.,,,,Match the stated purpose to a supported idea in the actual selection. The example uses the third sentence of the day 154 span.
 sC-A158-rfb,"Skips cannot both times, changing the meaning.",,,,"Use the original readings for accuracy, appropriate pace and expression over successive tries. Preserve the separate earlier verse observation. Prose alone cannot show verse reading."
@@ -1608,7 +1608,7 @@ s03-P116-open,"inland, with land circled",,,x,Circles the base instead of the pr
 s03-P116-show,The shape of the land.,,,C,Look again at the marked part. Surveyors.
 s03-P117-open,"construction, with con boxed",,,x,Marks the beginning instead of the root.
 s03-P117-show,"Supporters were trying to win public backing, with trying marked",,,x,Marks the main verb instead of the helper.
-s03-P114-open,I marked my own opinion.,,,x,"Look again at the marked part. Mark a page, chapter, paragraph or passage label the writer used. Accept a missing-label flag if needed."
+s03-P114-open,It is somewhere in the history book.,,,x,"The student names a source and no place in it. Look for a page, chapter or paragraph number."
 s04-S120-spell1,projeckt,,,X,Check spelling separately.
 s04-S120-spell2,audiance,,,X,Check spelling separately.
 s04-S120-parts,"arrangement, arran|gement",,,R,Finds the word but breaks it across its parts.
@@ -1812,13 +1812,13 @@ sC-A157-modals,"The train must make the trip in about fifteen hours. In spring a
 sC-A157-order,iron huge pails,,,,The student puts material before size. Say both versions aloud.
 sC-A157-place,At night the passengers slept badly.,,,,The student tells how and not where. Ask for a place that starts with a word such as on or in.
 sC-A157-boundaries,"After the tiger jumped into the cage. The oldest son ran home, the second son ran too.",,,,The student leaves the fragment and joins two sentences with only a comma. Find the complete thoughts first.
-sC-A157-choices,Their taking too pups to the park. They’re friends play there two.,,,,"Check the contraction, number, direction, ownership, place and also sense separately. Accept other fitting distributions, including their pups and Two friends."
+sC-A157-choices,troll; too; their; There; to; they’re; two,,,,"Check each word’s job: a number, a place, they are, a direction, ownership and also."
 sC-A157-capitals,"This week i read that on february 15, 1854, trains could run to Pittsburgh.",,,,The student misses the pronoun and the month. Check every name and every I.
 sC-A157-quotes,"The jackal said “How very confusing!” Dickens wrote, all these were pure delights.",,,,The student leaves out the first comma and the marks around copied words. Point to where the borrowed words begin and end.
 sC-A157-join,"The boy could not lift the pails so, the troll fetched the water.",,,,The student puts the comma after the joining word. Find the end of the first complete thought.
 sC-P159-focus,Both writers drove there together.,,,,Accept a difference in focus linked to the two accounts and the writers’ access. Give feedback in the group.
 sC-P159-limit,The report proves every family had enough.,,,,Connect the point to the evidence and the missing information. Other supported limits count. Give feedback in the group.
-sC-P159-speech,Rae whispered “Watch the nest”.,,,,"Check the introducing comma, matched quotation marks and final period inside. Accept straight marks. Give feedback now."
+sC-P159-speech,The article says “Volunteers grew vegetables to share”.,,,,The comma after says is missing and the period sits outside the marks. Touch each mark as you read the line.
 sC-P160-evidence,The volunteers planted crops while planning the beds.,,,,Look for a detail from paragraph 2 that corrects the order. Check together immediately. Leave rehearsal ungraded.
 s01-R28-priority,The writer picks an unrelated change.,,,,Trace the comment to the part it names. Leave this preparation ungraded.
 s01-R29-priority,The change ignores the comment.,,,,Trace the comment to the part it names. Leave this preparation ungraded.
@@ -1838,3 +1838,38 @@ sC-A158-link,Canals froze because trains were faster.,,,,The linking word shows 
 sC-A158-words,The boat waited at the thing.,,,,A vague word hides the subject. Find the exact word in the article.
 sC-A158-close,I hope you liked my writing.,,,,The ending says nothing about the change. Ask what was different for a traveler by 1855.
 sC-A158-source,Dickens says the train took about fifteen hours.,,,,"The fact is given to the wrong text. The train time comes from the article, written long after 1842."
+sC-A78-stated,The speaker lights a candle and calls for help.,,,,The student tells what might happen. Put a finger on the words in lines 9 to 20.
+sC-A78-infer,She is hungry because she wants lunch.,,,,The student uses a detail from another part. Ask what her face and hands do in paragraph 4.
+sC-A78-explain,She pulls the board out. It is in paragraph 7.,,,,The student gives a detail and stops. Ask what the action tells about her.
+sC-A78-theme,The lights going out.,,,,The student names the topic. Ask what the speaker learned by going upstairs.
+sC-A78-summary,I liked it when Lena made a birdhouse because birds are cute.,,,,The student gives an opinion and leaves out the events. Ask what goes wrong and how it is fixed.
+sC-A78-character,He is old and has a shop.,,,,The student gives facts and no trait. Ask how he treats Lena after he sees the rag move.
+sC-A78-form,The poem is about lights and the story is about a birdhouse.,,,,The student compares topics. Point to how the words are set on each page.
+sC-A78-narrator,They are both told by the author.,,,,The student mixes up author and narrator. Look for I in the poem and for whose thoughts paragraph 6 tells.
+sC-A78-simile,String. The speaker was tying something.,,,,The student reads the comparison as a real thing. Ask how string and a scared voice are alike.
+sC-A78-metaphor,Ink. Somebody spilled a bottle in the hall.,,,,The student takes the words as a real spill. Ask what had just happened in line 1.
+sC-A78-idiom,The speaker felt sick from eating.,,,,The student uses the real words. Ask what the speaker is about to do.
+sC-A78-proverb,"Measure twice, cut once. It means you need two rulers.",,,,The student counts tools. Ask what went wrong when Lena checked only one time.
+sC-A78-opposite,short and new,,,,The words tell about the boards. Look for the word just before cut each time.
+sC-A78-degree,Quiet and silent mean the same thing.,,,,"The meanings are close, but not the same. Ask which one leaves no sound at all."
+sC-A78-open,He died in 1906. He ran an elevator. He was born in Dayton.,,,,The facts come in no order and no topic is named. Sort them into two groups.
+sC-A78-develop,He was a great poet and everyone loved him.,,,,The student gives praise and no facts. Ask how a rider in the elevator got his book.
+sC-A78-link,He ran an elevator because he sold books.,,,,The linking word gives a cause that is not true. Say the two facts aloud before choosing the link.
+sC-A78-words,Some people gave him stuff for the thing he made.,,,,Vague words hide the subject. Find the exact words in paragraph 4.
+sC-A78-close,The end. I hope you liked it.,,,,The ending says nothing about Dunbar. Ask what was different by 1896.
+sC-A79-stated,The poet sells it to readers.,,,,The student guesses from the word book. Read the first two sentences of paragraph 2.
+sC-A79-infer,The book would cost more money.,,,,The account does not talk about cost. Ask what a reader does at the end of a line.
+sC-A79-explain,"“Last, the cover is glued on.” This shows books need covers.",,,,The words are true but do not fit the answer. Ask which sentence is about lines.
+sC-A79-main,A blade trims the book.,,,,The student gives one step. Ask what all five paragraphs are about.
+sC-A79-support,Page 5 is upside down. The cover is glued.,,,,The details are listed with no link. Ask what each one shows about how the book is made.
+sC-A79-summary,"Making books sounds boring, and I would rather draw.",,,,"The student gives an opinion. Ask what happens first, in the middle and last."
+sC-A79-how,It cuts the thread so the book opens.,,,,The thread side is not cut. Reread which side holds the thread.
+sC-A79-gathering,A party where people meet.,,,,The student uses another meaning of the word. Read the sentence before it.
+sC-A79-manuscript,A test copy of the book.,,,,That is the proof in paragraph 2. Look at what the poet has at the end of paragraph 1.
+sC-A79-diagram,8 and 1. They are at the bottom.,,,,"The student reads the wrong row. Find the words upside down, then try the fold with scrap paper."
+sC-A79-adds,It says the sheet holds eight pages.,,,,Paragraph 3 tells that too. Ask what you could not have known without the boxes.
+sC-A79-order,It compares proofs and gatherings.,,,,"Both words are in it, but the account does not compare them. Number the steps down the margin."
+sC-A79-note-a,It tells things in order because it says After that.,,,,One time word does not make the structure. Ask what trouble the note begins with.
+sC-A79-note-b,It is a problem. They had to type twelve poems.,,,,Typing is a step in the plan. Look at the days.
+sC-A79-note-c,It tells the steps for sewing a book.,,,,The note does not give steps. Ask how many books it tells about.
+sC-A79-note-d,They had nine books because someone counted wrong.,,,,The cause is not in the note. Find the sentence that begins with Because.
