@@ -10,6 +10,55 @@ which is stale, fix it and say so.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`). How to make a change that reaches past one day: [CHANGES.md](CHANGES.md).
 
+## The push from 2026-12-22 13:00 MST: Claude only
+
+Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it holds up. Codex lanes stay off until Lemay's word.
+
+| Job | Model |
+|---|---|
+| Writing days, first fixes, answer key repairs | Sonnet 5.6, once it passes the test in step 3 |
+| Cold final reads, unit plans, sensitive history, hard calls | Opus 5.6 |
+| Copying, filing, simple checks | Haiku 5.5, or a script |
+| A second opinion on a big design choice | Fable 5.2, sparingly |
+
+The final reader is never the writer.
+
+The work is split into nine sessions; who owns what, and the rules they share, are in
+[pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
+
+1. Check that PR 1882 and PR 1881 (health) merged; both had their gate findings fixed on 2026-12-22 about 12:10.
+2. Finish what is half done (the list in the next section).
+3. Test Sonnet 5.6 as the writer on science 7 section 3.2. An Opus 5.6 reader checks 3.1 and 3.2 the same way, not told who
+   wrote either. Compare the faults found and the total tokens, fixes included.
+4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
+   keep up with. If not, Opus writes and Sonnet does the fixes.
+
+Nothing in tools is built, removed or reshaped until Lemay approves a design.
+
+## Started early, 2026-12-22 morning (read before starting the push)
+
+Work stopped about 09:25 MST, before the reset. State notes: `S:/CurioClass/_scratch/curriculum-2026-12-22/STATE-*.md`.
+Nothing on a `wip/` branch or marked "WIP, unread" has had a reader; do not merge it before one.
+
+- **This branch, PR 1882:** reads and key fixes for the courses worked on 2026-12-22. Its gate failed (run 51108412031) on
+  three findings, all fixed in the commit that adds this line: (1) social studies 4 `u06-5/key-teacher.md` was stale after
+  an items.csv key edit, so `keypages.py build` was run (run it after every key edit); (2) science 2 day 61's exit
+  question changed after sign-off, the day was read again and only its mark refreshed (`day_version.py stamp` re-dates
+  every day of a course: keep only the rows really read); (3) `lint.py` counted "colours" inside a file path, and now
+  skips full paths, as `us_spelling.py` already did. Next: see that its gate passes, then merge.
+- **J1, lesson pages with missing questions:** `lead/j1-publishing`, no pull request. Next step is at the end of STATE-J1.md.
+- **J4, lane work:** math landed (PR 1880). Health (PR 1881) failed on one line, a quote mark saved as "?" in
+  `u09-1.md`; fixed 2026-12-22 about 12:10, main merged in cleanly, auto-merge on, new gate running (worktree `_work/j4h`). Then `lead/j4-sel` (no pull request), library 1410, PE 1580.
+- **J5, wrong facts:** `lead/j5-facts`, no pull request. The social studies 5 check ran; science 6 was stopped. New reads
+  are due for social studies 5 section 7.2 with day 103, and science 6 section 4.2 with day 100.
+- **D1, science 7 section 3.1 (days 42 to 46):** read and passing on `unit/science-grade-7-u03`. It lands with the rest of
+  unit 3, because the course gate fails while days 47 to 66 have no items.
+- **D2, world geography section 5.4 (days 68 to 70):** `unit/world-geography-and-ancient-civilizations-i-u05`, unmerged.
+- **World geography test lengths:** `unit/world-geography-i-test-lengths`. Units 4 and 7 are cut to fit but unread; unit 5
+  stopped part way (last commit).
+- **Half-done key fixes:** `wip/key-fixes-2026-12-22` has social studies 4 units 1, 2 and 4, computer science
+  kindergarten, and the first science 4 plan edits. English language arts 3 keys were not changed.
+
 ## State now (re-baselined 2026-12-21, after the burn)
 
 The 2026-12-16 state is [reviews/handoff-history-2026-12-16.md](reviews/handoff-history-2026-12-16.md); older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/handoff-history-2026-12-02.md) and

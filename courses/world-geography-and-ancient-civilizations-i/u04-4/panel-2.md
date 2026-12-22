@@ -7,11 +7,4 @@ credit: ours
 ---
 # 2
 
-Irrigation, farming, domestication, mining, metalworking, wheel, sail, plow
-
-P (invented) • Canal duty delays household planting, workshop pottery and town wall repairs. Six farmers’ equal-time grain rises from 18 to 30 baskets. Palace takes much extra.
-# 2
-
-Irrigation, farming, domestication, mining, metalworking, wheel, sail, plow
-
-P (invented) Canal duty delays household planting, workshop pottery and town wall repairs. Six farmers, equal time, 18→30 grain baskets. Palace takes much extra.
+P (invented) • Town assigns household and workshop workers to canal construction. Planting, pottery and wall repairs wait. Six farmers’ equal-time grain rises from 18 to 30 baskets. Palace takes much extra.
