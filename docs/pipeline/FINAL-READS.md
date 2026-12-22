@@ -120,6 +120,10 @@ Codex frame rounds (at most three) did not replace the final read: it still fail
 faults. Scope reads often surface frame slips: fix them with a short delta read of the frame, filed as
 `-frame-final-r2`.
 
+Day reads were tested on planted faults (2026-12-22): Opus 5.6 marked 58 of 60 FIRM; on the same 35 faults, Sonnet 5.6
+marked 32 and Opus 34. What each missed is in
+[planted-fault-test-2026-12-22.md](../reviews/planted-fault-test-2026-12-22.md); the briefs carry a line for it.
+
 ## Gotchas
 
 - `pip install -r requirements.txt` first: the gate needs `markdown`.

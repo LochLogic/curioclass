@@ -16,6 +16,7 @@ Column names lag the words (docs/GLOSSARY.md): `stretch` holds the unit number, 
 | `items.csv` | one question a student answers: on a readiness check, an end-of-unit assessment, an exit ticket, or inside a lesson day | `check` (readiness, end, exit; and for lesson days example, tool, fix, practice, challenge), `day`, `code`, `part`, `judged` (key or teacher), `stem`, `answer` (as printed), `compute`, `value`, `skill` (the progression skill_id the item checks, `-` where none fits; metadata that moves no day mark or key read: scripts/skills.py) |
 | `wrongs.csv` | one wrong answer we expect to an item | `shown`, `compute`, `value`, `error` (a letter in the error register), `note` |
 | `errors.csv` | one lettered error of a unit | `source`, `example`, `day`, `if_many` |
+| `words.csv` | one word rule: a pattern no question stem may match | `pattern`, `use` (what to say instead), `reason`, `unit` (optional: `1` or `1; 2`; blank is the whole course; a unit the course lacks fails; course-level rows stay under every rule) |
 
 `data/plans/defects.csv` is the defect ledger for all courses: what was found, by which reader, at which layer.
 

@@ -32,6 +32,7 @@ and the old ones are worked off by course; a miss that is gone is reported once 
 Course folders come from course-list.csv; the math-4 pilot is skipped by name and the subject folders under
 docs/courses (arts, health and the rest) are known, not courses.
 """
+import contextlib
 import csv
 import io
 import os
@@ -39,6 +40,7 @@ import re
 import sqlite3
 import sys
 import time
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -104,6 +106,13 @@ def front(text):
 
 
 def rel(p):
+    return _rel(str(p))
+
+
+@lru_cache(None)
+def _rel(p):
+    """One resolve a path, not one an edge: a build asks 730,000 times about 17,000 files, and on Windows each resolve
+    opens the file (264 of the build's 387 seconds, 2026-12-22)."""
     return Path(p).resolve().relative_to(ROOT).as_posix()
 
 
@@ -474,6 +483,42 @@ def stale():
     return False
 
 
+@contextlib.contextmanager
+def building():
+    """Hold this worktree's index while it is checked and built, so two checks that start together build it once. The
+    open file holds the lock, so a killed run frees it by itself."""
+    DB.parent.mkdir(parents=True, exist_ok=True)
+    with open(DB.with_name('index.lock.tmp'), 'a+') as f:      # ignored with the other data/index.*.tmp files
+        if os.name == 'nt':
+            import msvcrt
+            while True:
+                try:
+                    f.seek(0)
+                    msvcrt.locking(f.fileno(), msvcrt.LK_NBLCK, 1)
+                    break
+                except OSError:
+                    time.sleep(0.5)
+            try:
+                yield
+            finally:
+                f.seek(0)
+                msvcrt.locking(f.fileno(), msvcrt.LK_UNLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(f, fcntl.LOCK_EX)                      # freed when the file closes
+            yield
+
+
+def fresh(rebuild=False):
+    """(the index as the files stand now, True when this call built it)."""
+    with building():
+        if rebuild or stale():
+            ix = build()
+            save(ix)
+            return ix, True
+    return load(), False
+
+
 def load():
     """The index as saved in data/index.db."""
     ix = Index()
@@ -821,11 +866,8 @@ def main(a):
     flags = [x[2:] for x in a if x[2:] in REPORTS]
     if '--reports' in a:
         flags = list(REPORTS)
-    if '--rebuild' not in a and not stale():      # nothing it reads changed: the saved index stands (4.L row 8 (b))
-        ix, how = load(), 'fresh, loaded'
-    else:
-        ix, how = build(), 'built'
-        save(ix)
+    ix, built = fresh('--rebuild' in a)           # nothing it reads changed: the saved index stands (4.L row 8 (b))
+    how = 'built' if built else 'fresh, loaded'
     hard = sum(e[3] for e in ix.edges)
     print('index: %d nodes, %d edges (%d hard) -> %s' % (len(ix.nodes), len(ix.edges), hard, rel(DB)))
     print('index %s' % how)

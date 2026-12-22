@@ -53,6 +53,10 @@ For each day: does it run its engine in substance, not just in names?
 4. Keys: check one only where it looks wrong; a key that marks a right answer wrong is FIRM.
 5. Pictures: crude art is never a finding (images are reviewed at the end); a picture wrong in fact or against its
    key or its day is a content FIRM.
+6. Exit and check questions, one at a time (the kinds readers missed in the planted-fault test, 2026-12-22): name the line
+   of this day or an earlier one that taught each thing the question asks for; when there is none, that is FIRM. Then look
+   for its answer in everything students read, hear or keep that day, story and source files too; an answer they can copy is
+   FIRM, never SOFT. A thing a step uses that no materials or print line lists is FIRM when the step cannot run without it.
 
 ## Severity
 FIRM is a hard fault only: unsafe; wrong content or fact; a key that marks a right answer wrong, or a giveaway on a
