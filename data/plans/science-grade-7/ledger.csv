@@ -444,10 +444,10 @@ science-grade-7,u04-3,,case,"cactus growth, birch sap, dark geranium and midnigh
 science-grade-7,u04-3,,case,"illuminated pondweed, vessels without plants and darkness","day 82 item 1 only, invented for practice",planned,
 science-grade-7,u04-4,,case,sprouting beans and empty control with blue starting indicators,"days 86 and 87, invented for practice, separate from observed cups",planned,
 science-grade-7,u04-4,,term,new substance: material with different properties supported by controlled evidence,"review of science-grade-5 u03-3 day 52, printed comparison on day 88",planned,no
-science-grade-7,u04-4,,term,property profile,"review of science-grade-7 u03-1, planned only, supplied profiles day 88",planned,no
+science-grade-7,u04-4,,term,property profile,"review of science-grade-7 u01-2 day 7, two short property tables on day 88",planned,no
 science-grade-7,u04-4,,term,natural resource: something from nature that people use,"review of science-grade-4 u02-4 day 30, supply facts day 88",planned,no
 science-grade-7,u04-4,,routine,"guided source comparison of claim, methods, support, bias and limits","days 89 and 90, individual annotations before exchanging judgments",planned,
-science-grade-7,u04-4,,case,"corn gas and dry mass, removed pea halves, juice and nylon, rubber treatment, bamboo cup seller","E17 to E21 only, keep off the practice and assessment source sets",planned,
+science-grade-7,u04-4,,case,"corn gas and dry mass, removed pea halves, juice and nylon, rubber treatment, rice-husk cup seller","E17 to E21 only, keep off the practice and assessment source sets",planned,
 science-grade-7,u04-4,,case,plant-derived rigid packaging for a distributor without industrial compost collection,"item 3 only, day 90 draft and day 94 revision on one record, invented for practice",planned,
 science-grade-7,u04-5,,text,lesson 13 bread records,"days 91 and 92, printed evidence only",planned,
 science-grade-7,u04-5,,term,consumer: obtains food by eating other organisms or their parts,"review of science-grade-5 u02-3 day 28, day 92 forest routes",planned,no
@@ -741,3 +741,19 @@ science-grade-7,u04-3,84,case,"dandelion leaves in a closed tub in the dark, rea
 science-grade-7,u04-3,84,case,geranium leaf in a closed box with the light unknown,invented; exit only,written,
 science-grade-7,u04-3,85,model,"oxygen count for a leaf: made 10 and used 2 in light, made 0 and used 2 in the dark",invented numbers; shows why a sensor reads only the overall change,written,
 science-grade-7,u04-3,85,case,potato leaf cell at midnight,exit only,written,
+science-grade-7,u04-4,86,case,"four jars of beans: sprouting under a lamp, sprouting in a cupboard, wet towel only, dry beans",invented for practice; blue turns yellow when carbon dioxide goes up; not the day 75 color key,written,
+science-grade-7,u04-4,86,case,ten corn seeds sprouted in the dark: dry mass 3.0 g to 2.6 g,invented; exit only,written,
+science-grade-7,u04-4,87,case,"bean seedling in the dark: dry mass of seed halves, shoot and root on days 0, 4 and 8",invented for practice; 400 mg to 320 mg,written,
+science-grade-7,u04-4,87,case,pea seedling with both seed halves cut off,exit only,written,
+science-grade-7,u04-4,88,term,processing: changing size or separating parts while the substances stay the same,taught in Teach and printed,written,yes
+science-grade-7,u04-4,88,term,"synthetic material: made by people through a chemical change, starting from natural resources",taught in Teach and printed,written,yes
+science-grade-7,u04-4,88,term,natural resource,review of science-grade-4 u02-4 day 30,written,no
+science-grade-7,u04-4,88,case,"wheat ground into flour, and ethylene joined to make polyethylene",property table; then sea salt and window glass,written,
+science-grade-7,u04-4,88,case,"squeezed oranges, and nylon from two solids made from crude oil",exit only,written,
+science-grade-7,u04-4,89,term,credible source: one that we have good reason to trust,taught in Teach,written,yes
+science-grade-7,u04-4,89,term,bias: a push toward one side,taught in Teach,written,yes
+science-grade-7,u04-4,89,text,"three short sources on polyethylene: textbook, environment agency, invented advertisement",summaries in our own words; used again on day 90,written,
+science-grade-7,u04-4,89,routine,"four questions for a source: who wrote it, how do they know, what do they want, what is missing",on the board,written,
+science-grade-7,u04-4,89,case,rubber sap heated with sulfur,exit only,written,
+science-grade-7,u04-4,90,text,"packaging source set: agriculture report, packaging article and claim C",item 3 draft; used again on day 94,written,
+science-grade-7,u04-4,90,case,"cups pressed from rice husks and a plastic glue, with a seller card",exit only; replaces the planned bamboo cups,written,

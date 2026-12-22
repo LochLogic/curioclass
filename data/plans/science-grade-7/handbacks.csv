@@ -142,11 +142,17 @@ from_day,to_day,what,where,minutes,error,note
 78,79,s04-X78,On your own,5,B,Run the counters with half the carbon dioxide.
 79,80,s04-X79,On your own,5,B,Run 1 water with extra light turns.
 80,81,s04-X80,On your own,5,B,Ask which atoms lamp light has.
-81,83,s04-X81,Warm-up,5,A,"Ask how much of the 40 g could have come from the soil. Day 82 has no coaching, so this waits for day 83."
-82,83,s04-E1,Together,10,B,Fix one starred part and add the reading that supports it. Not scored again. Whole class first if over a third missed the same part.
+81,83,s04-X81,Together,5,A,"Ask how much of the 40 g could have come from the soil. Day 82 has no coaching, so this waits for day 83."
+82,83,s04-E1,Together,5,B,"Fix the starred part and add the reading that supports it, or say how we know for conserved atoms, or what was not measured for a limit. Not scored again. Whole class first if over a third had a star on the same part."
 83,84,s04-X83,Warm-up,5,B,"Leaves made the sugar earlier, from carbon dioxide and water."
 84,85,s04-X84,Warm-up,5,C,Ask what used the oxygen in the dark box.
 85,86,s04-X85,Warm-up,5,C,Mark the mitochondrion in the dark cell and follow the stored sugar to it.
+86,87,s04-X86,Warm-up,5,I,Follow one carbon atom out of the seed in carbon dioxide.
+87,88,s04-X87,Warm-up,5,A,Point to the mass table: the seed halves went down while the young plant went up.
+88,89,s04-X88,Warm-up,5,F,Ask which property is different at the same temperature.
+89,90,s04-X89,Warm-up,5,F,Ask which step gives new properties.
+90,91,s04-X90,Warm-up,4,H,"Ask what test the card gives. For error G, ask what the glue is made of."
+90,91,s04-W90,Warm-up,1,G,Students read the one question on the draft. The teacher keeps the draft until day 94.
 67,68,c1-E67a c1-E67b c1-E67c,On your own,5,A,"First group. It also takes check error B, a count that does not match."
 67,68,c1-E67d c1-E67e c1-E67f,On your own,5,C,Second group. It also takes check errors D and E.
 67,68,c1-E67g c1-E67h,On your own,5,F,"Third group. It also takes check error G, going over the limit."

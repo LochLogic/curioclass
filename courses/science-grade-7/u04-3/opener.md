@@ -5,13 +5,13 @@ unit: 4.3
 version: draft
 credit: ours
 ---
-# How does a plant use the food it makes?
+# How can a leafless tree supply sugar?
 
 ## How the days run
 
 Day 81 asks for a full explanation of how a plant grows, with records from the unit folder. Day 82 is the first scored check of the unit, with a new plant. Day 83 begins with 15 minutes to fix one part of that check, and then asks how a tree with no leaves can have sugar in its sap. Day 84 reads what leaves do in the dark. Day 85 puts photosynthesis and respiration in the same leaf cell.
 
-Day 82 takes about an hour to score, and the papers go back on day 83. The day 81 slips wait until day 83 too, because day 82 gives no help.
+Day 82 takes about an hour to score. As you score, fold each paper around its day 81 slip. Both go back on day 83, and not before, because day 82 gives no help.
 
 ## What the evidence shows
 
@@ -25,7 +25,7 @@ A gas sensor shows only the overall change. It cannot show each process. The lig
 
 ## Errors to watch
 
-A says that soil supplies most of a plant's food matter, and B says that light turns into matter. Look for both on days 81 to 83. C says that plants respire only at night, or never use oxygen. Look for it on days 84 and 85. I says that food turns into energy, and it may show on day 85.
+A says that soil supplies most of a plant's food matter, and B says that light turns into matter. Look for both on days 81 to 83. E says that atoms are destroyed or made new. Look for it on days 82 and 83, and have the student list the atoms that go in and find each one in the sugar or the oxygen. C says that plants respire only at night, or never use oxygen. Look for it on days 84 and 85. I says that food turns into energy, and it may show on day 85.
 
 ## Supplies and safety
 
