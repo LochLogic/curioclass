@@ -29,7 +29,7 @@ Teacher only. Mark each component separately. Accept equivalent supported reason
 
 **s04-E1b-3** Uruk at the southern dot on the lower Euphrates, Babylon at the middle dot on the Euphrates, Nineveh at the northern dot on the Tigris. Credit each dot. AH.
 
-**s04-E1b-4** Uruk row 1, Babylon row 2, Nineveh row 3, for Sumerian cities, Old Babylonian, Neo-Assyrian. Credit consistent order from prior associations and positions without repeating errors. B.
+**s04-E1b-4** Uruk 1, Babylon 2, Nineveh 3, for Sumerian cities, Old Babylonian, Neo-Assyrian. Credit consistent order from prior associations and positions without repeating errors. B.
 
 **s04-E1b-5** No. Power could return. A change of rule cannot establish that whole populations vanished. J.
 
