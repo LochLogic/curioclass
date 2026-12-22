@@ -228,8 +228,8 @@ science-grade-7,u03-4,62,term,"cellular respiration: food reacts with oxygen in 
 science-grade-7,u03-4,62,term,mitochondria,day 62; role only; role only: where respiration that uses oxygen happens,written,yes
 science-grade-7,u03-4,60,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",day 60; energy has no column; a dashed arrow shows it,written,
 science-grade-7,u03-4,59,case,"invented food-combustion mass and gas records (cracker, bread)","day 59; supplied, nothing burned; supplied, nothing burned; the candle tank record opens the day",written,
-science-grade-7,u03-5,,model,"consensus six-system model (digestive, circulatory, respiratory, excretory, muscular, nervous)",day 63; carried to unit 4,planned,
-science-grade-7,u03-5,,case,young fox simplified model records (item 4),day 64 assessment only,planned,
+science-grade-7,u03-5,63,model,"consensus six-system model (digestive, circulatory, respiratory, excretory, muscular, nervous)","day 63; carried to unit 4; day 63; class chart, kept for unit 4",written,
+science-grade-7,u03-5,64,case,young fox simplified model records (item 4),"day 64 assessment only; invented for practice, day 64 assessment; oxygen drop at the lungs, cause not given",written,
 science-grade-7,u02-1,25,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control","review of science-grade-6 u02-3, planned only; extended to reaction systems day 27; review of science-grade-6 u02-3 day 31",written,yes
 science-grade-7,u02-1,25,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-6 u02-1, planned only; day 25; review of science-grade-6 u02-1 day 20",written,yes
 science-grade-7,u02-1,26,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-6 u02-6 day 46; set day 26, refined day 33; review of science-grade-6 u02-6 day 46",written,yes
@@ -416,9 +416,9 @@ science-grade-7,u03-4,,case,"leaf to caterpillar, candle mass, human rest and ac
 science-grade-7,u03-4,61,text,pooled blood and lung gas evidence with partial-pressure labels,"day 61, unit 3 field 10 lesson 12 handout page 1 rows 2 to 5; four rows, oxygen and carbon dioxide",written,
 science-grade-7,u03-4,,case,"rabbit food carbon, nut residue, water-only product account, resting dog gas record and faulty cell model","invented for practice, E58 to E62 only",planned,
 science-grade-7,u03-5,,term,consensus: a shared explanation supported by evidence,"review of science-grade-6 u02-7 day 50, day 63",planned,no
-science-grade-7,u03-5,,case,marked carbon in unfamiliar animal cells with oxygen outcome withheld,"invented for practice, day 63 item 3 only",planned,
-science-grade-7,u03-5,,case,"packaging structure cards for methane, cellulose and a silicon network","invented for practice, day 65 item 2 only",planned,
-science-grade-7,u03-5,,case,blocked vessel and muscle food delivery with unchanged absorption and gas exchange,"invented for practice, E66 only",planned,
+science-grade-7,u03-5,63,case,marked carbon in unfamiliar animal cells with oxygen outcome withheld,"invented for practice, day 63 item 3 only",written,
+science-grade-7,u03-5,65,case,"packaging structure cards for methane, cellulose and a silicon network","invented for practice, day 65 item 2 only; invented package, real structures; day 65 item 2 only",written,
+science-grade-7,u03-5,66,case,blocked vessel and muscle food delivery with unchanged absorption and gas exchange,"invented for practice, E66 only; invented for practice, day 66 exit only",written,
 science-grade-7,u04-1,,model,Ari's nested body-system model and cell inputs,"review of science-grade-7 u03-5, planned only, supply model on day 69",planned,
 science-grade-7,u04-1,,term,cell: the smallest unit counted as alive,"review of science-grade-6 u06-2 day 143, leaf cells within an organ on day 69",planned,no
 science-grade-7,u04-1,,model,matter-cycle model with decomposer and environmental returns,"review of science-grade-5 u02-3 day 29, day 70 response",planned,
@@ -682,3 +682,8 @@ science-grade-7,u03-4,62,model,"one cell with food and oxygen in, gases out, new
 science-grade-7,u03-4,62,case,"growing root cell, healing bone, muscle cell",invented for practice; no student talks about their own body,written,
 science-grade-7,u03-4,62,case,faulty cell model of a young goat,invented; exit only,written,
 science-grade-7,u02-4,40,investigation,"join two features, each already tested alone, in one device and test it against the same criteria",Starts MS-ETS1-3; grade 8 unit 1 completes it. Each team adds one change to its own device. Formative only.,written,
+science-grade-7,u03-5,63,term,excretory system: the kidneys take dissolved waste and extra water out of the blood,day 63; no parts inside the kidney,written,yes
+science-grade-7,u03-5,63,term,nervous system: nerves carry signals that tell muscles when to move,day 63; role only,written,yes
+science-grade-7,u03-5,63,routine,"claim, record and reasoning about Ari's tired legs",review of science-grade-7 u03-3 day 53 and u03-4 day 61 records,written,
+science-grade-7,u03-5,64,term,"reference animal: a healthy animal of the same kind and age, used for comparing",day 64; read aloud with the fox records,written,yes
+science-grade-7,u03-5,66,model,"Ari last model: six systems, one muscle cell, matter arrows and a dashed energy arrow",review of science-grade-7 u03-1 day 42; kept in the unit folder,written,
