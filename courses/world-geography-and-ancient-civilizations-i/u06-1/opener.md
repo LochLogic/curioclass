@@ -13,8 +13,8 @@ These five days open unit 6. Students map the eastern Mediterranean, find out wh
 
 | Unit 5 letters still open | Where this unit meets them |
 |---|---|
-| AB, a named Nile feature made no difference to life; B, the Nile built Egypt with no human choices; I, the desert stopped all contact | Days 75 and 76, when students read the coast and name people’s choices |
-| H, a biased source is useless; S, a later source saw the event; V, chosen pictures prove everyone’s life; AG, a modern record has the same maker as its ancient subject; AH, too little evidence proves the opposite; AI, only royal records count; R, two pictures prove an event | Day 75, with the jar label, and days 81, 82 and 84 |
+| AB, a named Nile feature made no difference to life; B, the Nile built Egypt with no human choices | Days 75 and 76, when students read the coast and name people’s choices |
+| H, a biased source is useless; S, a later source saw the event; V, chosen pictures prove everyone’s life; AG, a modern record has the same maker as its ancient subject; AH, too little evidence proves the opposite; AI, only royal records count | Day 75, with the jar label, and days 81, 82 and 84 |
 | D, all manual workers were enslaved; L, food rations prove freedom | Day 79, when a job does not show who was free |
 | O, papyrus is a language; T, hieroglyphs are the writing surface | Day 80, with signs and writing surfaces |
 | F, all achievements were invented in one kingdom; G, Kush only copied Egypt | Days 81 and 82, when people invent and change what they borrow |

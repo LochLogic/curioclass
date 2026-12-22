@@ -11,7 +11,7 @@ credit: ours
 
 ## Page 3
 
-**Card W.** Three modern models of old ways to write.
+**Card W.** Three models that we made up to show old ways to write.
 
 **1.** Wedges are pressed into clay. One group is read as the word “ox.” In a longer word the same group is read as “gu.”
 
@@ -59,4 +59,4 @@ a. ______ b. ______ c. ______
 | Orders | Spoken on a visit | Written, with amounts and months |
 | Labels in the old local script | 12 | 7 |
 | Labels in the visitors’ letters | 0 | 3 |
-| Labels in the visitors’ letters with vowel signs added | 0 | 6 |
+| Labels in the visitors’ letters with some signs used in a new way | 0 | 6 |

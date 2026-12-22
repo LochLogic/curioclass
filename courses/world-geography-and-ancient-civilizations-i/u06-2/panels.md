@@ -37,7 +37,7 @@ These cases are made up.
 
 **Case S.** A weaver has cloth and wants oil. The oil seller does not want cloth. Both accept silver. Some silver is in lumps. Some is in coins with a known stamp.
 
-**Case V.** A workshop makes a container that loses less dye. A merchant pays to ship it as a trial instead of buying more of the usual cargo. A storm could sink the ship. Buyers could refuse the container.
+**Case V.** A workshop makes a container that loses less dye. A merchant has enough silver for one cargo. The merchant could buy the usual cargo or pay for a trial of the new container on a ship. The merchant picks the trial.
 
 **Map T.** A made-up trade.
 

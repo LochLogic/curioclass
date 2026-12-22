@@ -22,7 +22,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P80-2** No. The visitor judges by looks. Wedges can write a syllable, and a picture shape can stand for one sound. The signs look different, but each of them can give a sound. (F)
 
-**s06-X81** The repaired landing lets more ships come, six a season and not one, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Phoenician letters reached Greek writers, who used some signs for vowels. Etruscans adapted Greek letters, and later Latin writers used them. Accept Greek settlers in Italy as the last step, because some scholars think so. (O Q)
+**s06-X81** The repaired landing lets more ships come, six a season and not one, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Greek writers used some signs for vowels, and later Latin writers used changed letters. A student may name who passed them on (Etruscans, or Greek settlers in Italy, because some scholars think so), but it is not needed. (O Q)
 
 **s06-P81-1** The vowel in the middle, u. Yes, I said it even though it is not written. (N)
 
@@ -36,7 +36,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E1** A is on the eastern shore of the Mediterranean Sea. B is between Greece and Asia Minor. C is west of the Aegean Sea. D is between Africa and Arabia. E is east of the Aegean Sea. F is the island south of the Aegean Sea. Score each letter. (A R)
 
-**s06-E2-1** Harbors opened onto the sea. Cedar gave wood for ships. (B)
+**s06-E2-1** Harbors opened onto the sea. Cedar gave wood for ships. Accept cedar or purple dye to sell overseas. Score each of the two parts. (B)
 
 **s06-E2-2** Merchants founded Carthage. (B)
 
@@ -48,35 +48,35 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E3-3** The partner shares the loss. A loan is still owed. (J)
 
-**s06-E4-1** No search for a seller who wants cloth. Prices are easier to compare. (K)
+**s06-E4-1** No search for a seller who wants cloth. Prices are easier to compare. Score each of the two parts. (K)
 
 **s06-E4-2** Weighing the silver. (K)
 
-**s06-E4-3** It can pay later. Prices may rise. (L)
+**s06-E4-3** It can pay later. Prices may rise. Score each of the two parts. (L)
 
 **s06-E4-4** a is T, b is F, c is T. Score each one. (D)
 
-**s06-E5-1** a is N, b is E, c is I. Score each one. (E)
+**s06-E5-1** a is N, b is V, c is I. Score each one. (E)
 
 **s06-E5-2** Less dye is lost, so more can be sold if buyers want it. (E)
 
-**s06-E5-3** The usual cargo. (X)
+**s06-E5-3** The usual cargo. Accept: the sales it would likely have made. (X)
 
-**s06-E5-4** Merchant, losing money. People on the ship, drowning. (M)
+**s06-E5-4** Merchant, losing money. People on the ship, drowning. Score each of the two parts. (M)
 
 **s06-E5-5** No. It does not tell how they were hired. (I)
 
-**s06-E6-1** Cedar forest, people cut trees and sell wood. Shellfish grounds, people make dye and sell it. (B)
+**s06-E6-1** Cedar forest, people cut trees and sell wood. Shellfish grounds, people make dye and sell it. Score each of the two parts. (B)
 
 **s06-E6-2** Each coast has goods that buyers on the other coast lack. (S T)
 
-**s06-E7-1** 1, cuneiform. Accept wedge writing. 2, hieroglyphs. (F)
+**s06-E7-1** 1, cuneiform. Accept wedge writing. 2, hieroglyphs. Score each of the two parts. (F)
 
 **s06-E7-2** Sign for a sound, models 1, 2 and 3. Consonant letters only, model 3. Sign for a whole word, model 1. Silent sign, model 2. Score each row. (F N)
 
-**s06-E7-3** 22. Accept 20 to 25.
+**s06-E7-3** 22. Accept 20 to 25. If this is the only mistake, the student rereads the third paragraph of Three ways to write and does Defend a choice.
 
-**s06-E7-4** Phoenician traders. Used some signs for vowels. The Etruscans. Accept Greeks in Italy, because some scholars think so. (O)
+**s06-E7-4** Phoenician traders. Used some signs for vowels. The Etruscans. Accept Greeks in Italy, because some scholars think so. For the first line, accept ships, sailors or trade. Score each of the three parts. (O)
 
 **s06-E7-5** Many people had no lessons. (P)
 
@@ -84,17 +84,17 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E8-1** a is T, b is U, c is T, d is U, e is U, f is T. Score each one. (Q)
 
-**s06-E8-2** Chart R shows ports that ships could link. In N more ships come, and written orders tell what to bring. People see new letters often and may use them. Card P shows Phoenician writing on Cyprus. (H)
+**s06-E8-2** Chart R shows ports that ships could link. In N more ships come, and written orders tell what to bring. People see new letters often and may use them. Card P shows Phoenician writing on Cyprus. Score each of the three parts. (H)
 
 **s06-E8-3** People still used the old script. (O)
 
-**s06-E8-4** New letters came in, some with vowel signs. (O)
+**s06-E8-4** New letters came in, and some signs got a new use. (O)
 
 **s06-E8-5** a is no, b is yes, c is no. Score each one. (H V)
 
-**s06-X84** Use the key for the assigned retry card. Credit a specific change or a justified defense that names evidence from the first answer and the new case. Leave untried parts open.
+**s06-X84** Use the key for the assigned retry card. Credit a specific change, or a reason for keeping the answer, that names the evidence that decided it. The evidence may come from the first sources or from the retry card. Leave untried parts open.
 
-**s06-X84b** Accept one real open question that fits the retry card, such as who carved the ferry pass, and a source that could answer it, such as a record from the ferry office.
+**s06-X84b** Accept one real open question about the first answer or the retry card, such as where the bowl had traveled or who carved the ferry pass, and a source that could answer it, such as a record of where the bowl was found or a record from the ferry office.
 
 **s06-P84-1** No. A missing record leaves the question open. Another source might tell us.
 

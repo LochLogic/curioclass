@@ -7,7 +7,7 @@ credit: ours
 ---
 # Three cards
 
-These cards are modern models.
+We made up these cards. They are models, not copies of real objects.
 
 **Card C80.** On clay, one sign is read as the word “fish.” In the next line the same sign is read as “ha,” the start of a longer name.
 
