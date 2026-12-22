@@ -57,7 +57,7 @@ ____________________________________________________
 
 ____________________________________________________
 
-**3.5 Source list, day 110.** Credit all three leaves. Then check that parts 3.1 to 3.4 name a source beside each idea.
+**3.5 Source list, day 110.** Credit all three leaves. Then check that you named a source each time you used one in parts 3.1 to 3.4.
 
 | Maker | Title or object | Page, part or number |
 |---|---|---|

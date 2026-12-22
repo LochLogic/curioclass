@@ -57,7 +57,7 @@ ____________________________________________________
 
 ____________________________________________________
 
-**8.1** What was your question at first, what is your question about people now, and which line changed it?
+**8.1** What was your question at first, what is your question about people now, and which line changed it or made it clearer?
 
 ____________________________________________________
 

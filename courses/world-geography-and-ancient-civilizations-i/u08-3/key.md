@@ -17,7 +17,7 @@ For parts 3 to 8, judge the final record and report from day 111. Accept short p
 
 **s08-X110** Oren’s notes show that people in Reed Village were weaving on the day he visited. Accept any claim about weaving seen there that names Oren. It must drop the idea that they invented weaving or came first. (J I)
 
-**s08-X111** The marks look alike, but we cannot tell whether one group learned it from the other. They might have, or each could have made it alone. Accept a careful maybe with the missing link as the reason. We would need something from the years between. (N O)
+**s08-X111** We can say that the marks look alike. We cannot say that one group learned it from the other. Credit an answer that gives one true thing we can say and tells that we cannot be sure they learned it. Other true things are that one mark is about 1,900 years older, or that nothing with the sign has been found from the years between. “Maybe” earns credit when it comes with one true thing. No reason is needed. (N O)
 
 **s08-E1-1** Import, wine, copper or tin. Export, cotton cloth, ivory or pepper. Accept one of each. Both must be on the right side. (A)
 
@@ -47,7 +47,7 @@ For parts 3 to 8, judge the final record and report from day 111. Accept short p
 
 **s08-E3-4** Give a different view, answer it with evidence or a reason, and state a real limit of the leaves. Accept any limit that is true of them. (O)
 
-**s08-E3-5** The list names a maker, or says that the maker is unknown, a title or object, and a page, part or number where the leaf gives one. The report uses the student’s own words, or quotation marks, and names a source beside the idea. Accept a missing page when the leaf has none. (J)
+**s08-E3-5** The list names a maker, or says that the maker is unknown, a title or object, and a page, part or number where the leaf gives one. The report uses the student’s own words, or quotation marks, and names a source each time it uses an idea from a leaf. The Today line and the student’s own ideas need no source. Accept a missing page when the leaf has none. (J)
 
 **s08-E4** State an idea that Leaves B and C both support, and tell how it helps answer the student’s own question. The idea may be put in different words by each expert. See the topic lines in the key. (F)
 
