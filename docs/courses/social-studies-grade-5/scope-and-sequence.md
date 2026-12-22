@@ -95,7 +95,7 @@ Days 97 to 112, weeks 20 to 23. Codes: MA.5.T4.5, MA.5.T4.5a to d, MA.5.T5.1, MA
 
 Removal first, in time order, with Native self-government shown before the law that attacked it (98 to 101), the Mashpee Revolt of 1833 (102) before the Trail of Tears of 1838 (103), and why people differed (104); then slavery's spread (105 to 106); then the abolitionists and their means (107 to 109). Abolition closes the unit so the Civil War follows directly.
 
-- End-of-unit assessment: day 111, every owned code and lettered part: the five removal parts, one short prompt each, why people differed in context, a writer's perspective, slavery's spread with the 1808 ban and the internal trade, an abolitionist's ideas and means, means then and now, and a claim. Respond: day 112.
+- End-of-unit assessment: day 111, every owned code and lettered part: the five removal parts, one short prompt each, why people differed in context, a writer's perspective, slavery's spread with the 1808 ban and the internal trade, an abolitionist's ideas and means, means then and now, a claim, and why the unit question matters to others (D1.1). Respond: day 112.
 - Candidate (Tennessee, Sequoyah and the Cherokee newspaper): kept, day 99.
 - Leans: ELA RI.5.8 (ELA unit 3, days 84 to 123) may come later; day 108 models it once on the Douglass excerpt.
 
