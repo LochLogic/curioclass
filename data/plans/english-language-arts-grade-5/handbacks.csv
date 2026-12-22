@@ -1056,6 +1056,7 @@ from_day,to_day,what,where,minutes,error,note
 154,155,s04-X154b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
 155,156,s04-X155a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
 155,156,s04-X155b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+156,157,s04-P156-1,Setup,0,,Checked in class on day 156. Children put the slip in their folders during Setup.
 157,159,sC-A157P,Return,2,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 157,159,sC-A157R,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 157,159,sC-A157V,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
