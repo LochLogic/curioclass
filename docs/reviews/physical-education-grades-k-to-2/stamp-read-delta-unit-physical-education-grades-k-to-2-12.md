@@ -2,35 +2,36 @@ STATUS: PASS
 Line: delta unit:physical-education-grades-k-to-2:12
 RIPPLE: none
 
-The whole of s12.md was read, then the four changes in the packet: the day 126 practice shape, the day 134 marking time, the day 135 marking words and the day 134 note row. The file on disk matches the packet's new side. The new day 134 times fit, the marking words now match the course scale, and the plan, days and rows already carry every change.
+The changed lines of unit 12 were read cold with the plan, rows and days below them. The marking-time change agrees with u12-1's day 134, d134.md lines 13, 30, 44, 50, 64 and 68, answers.md and the answer-fold material row.
 
-| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
-|---|---|---|---|
-| docs/courses/physical-education-grades-k-to-2/s12.md:87 | SOFT | Fifteen held signs at the section's 3 seconds each fill the whole 45-second response for items 4 and 5. | After "separately" add "Children hold each sign until seen. Any missed go to the clarifications." |
+No findings.
 
 ## Counts
-FIRM 0. SOFT 1.
+
+FIRM 0, SOFT 0.
 
 ## For the layer above
+
 None.
 
 ## For the lower layers
-u12-1.md:143 has a FIRM of its own on the one-path room (section report). It does not come from this change: s12.md:97 asks only for a shorter supervised lane.
+
+No change needed because of this edit.
 
 ## Checked
-- Day 134: 2+3+12+8+2+2+1 = 30. Motor watch: 5+6+9 = 20 a child, five children 100, plus 20 is 120, six groups 720 seconds = 12 minutes. Knowledge: 5+45+10 = 60, four rounds, two halves, 480 seconds = 8 minutes. Clarifications 2x45 = 90 of 120.
-- Day 135: 2+3+18+3+4 = 30, matching the section's 5+10+8+7.
-- Day 133 (s12.md:41): 2+2+3+18+3+2 = 30.
-- Day list equals days.csv on kind, goal, codes and note for all ten days, by script. Stems for items 1 to 8 equal items.csv.
-- "Shown, shown with help, not yet seen" agrees with DEFAULTS.md, the plan and record.md.
 
-| Exit the change touches | Taught | Not copyable: looked at |
+134: 2+3+12+8+2+2+1=30; 5x20+20=120 s x6=12 min; two halves x4 rounds x60 s=8 min; scan 15x3=45 s.
+
+| Question | Taught or practised first at | Not copyable: place looked |
 |---|---|---|
-| 126, place and name | d126.md:42, 46 | Log picture and stems. No answer shown |
-| Item 4 | d126.md:42, 50 | Dancer scene, blank outline. No answer shown |
-| Item 5 | d126.md:42, d129.md:38 | Blank outline, no model first. No answer shown |
-| Items 6 and 7 | d130.md:41, d131.md:31 | Blank covered slips, printed questions. No answer shown |
-| Items 1 to 3 | d127.md:44, d128.md:40, d129.md:42 | Cues withdrawn, directions read without coaching. No answer shown |
+| E1, E2, E3 kick, foot taps, tee | d127:44 (kick and tap cards), d128:40 (paddle) | Coaching pictures removed d134:12, others face away |
+| E4 heart is a muscle | d126:42,48 | Blank slips, plain outline, screened responders d134:13,50,58 |
+| E5 where to feel a heartbeat | d126:42, d129:38, d130:35 | Same |
+| E6 stronger over time | d130:41, d131:31 | Same |
+| E7 health benefit | d130:41,49, d131:33 | Same |
+| E8 safe use of the stations | d127:44, d128:40, d129:31 | All cards removed, d133:14 |
+
+Rendered art was not judged (text and labels only). Source pages were not opened live. Nothing was tried in a room.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"unit:physical-education-grades-k-to-2:12": {"docs/courses/physical-education-grades-k-to-2/s12.md": "9dff1a4f2a23d28d"}} -->
