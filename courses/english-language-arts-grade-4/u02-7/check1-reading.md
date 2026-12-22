@@ -7,7 +7,7 @@ credit: ours
 ---
 # Reading packet: a poem and a story
 
-<style>.student h2 { float: left; margin: 0 .5em 0 0; font-size: 1em; line-height: 1.45; } .student h2 + p { margin-top: 0; } .student .next { page-break-before: always; }</style>
+<style>.student h2 { float: left; margin: 0 .5em 0 0; font-size: 1em; line-height: 1.45; } .student h2 + p { margin-top: 0; } .student hr { margin: .33in 0 0; } .student hr + h2 { margin-top: .12in; } .student hr + h2 + p { margin-top: .12in; } .student .next { page-break-before: always; }</style>
 
 Name _____________________  Date _____________________
 

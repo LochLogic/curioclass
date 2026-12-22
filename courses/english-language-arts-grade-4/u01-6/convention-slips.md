@@ -12,7 +12,7 @@ Work alone. Keep your first attempt.
 
 ## Day 24
 
-Correct the name and poem-title capitals. Use the title of the poem whose heart is like a singing bird: hope, a birthday or dream variation.
+Correct the name and poem-title capitals. In one poem, the heart is like a singing bird. Use its title: hope, a birthday or dream variation.
 Today nina read ____.
 
 Response: ________________________________________

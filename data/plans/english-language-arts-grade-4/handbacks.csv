@@ -471,6 +471,7 @@ from_day,to_day,what,where,minutes,error,note
 37,38,s01-W37 s01-W37-affix s01-W37-review,Feedback,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
 38,39,s01-W38,Notebook,0,,Return any marked practice with the scheduled papers. Give feedback on the feature alone.
 33,34,s01-P33-folder,Presentation,0,,Return the dated presentation copy and day 33 written feedback before revision. No score for the draft.
+37,38,s01-X37-1,Feedback,0,,Return the exit ticket with P37 and check the phrase cue. No score.
 44,45,s02-A44a-fact s02-A44a-infer s02-A44b-idea s02-A44b-summary s02-A44c s02-A44d-refuge s02-A44d-quills s02-A44e s02-A44f s02-A44g s02-A44h-sense s02-A44h-print s02-A44h-digital s02-A44i s02-A44j s02-A44k s02-A44m,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
 48,49,s02-A48a-arrow s02-A48a-scale s02-A48a-comparison s02-A48a-diagram-contribution s02-A48a-graph-contribution s02-A48b-idea s02-A48b-summary s02-A48c-1 s02-A48c-2 s02-A48c-3 s02-A48c-4 s02-A48d-listen s02-A48d-count,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.
 56,57,s02-A56a-questions s02-A56a-body s02-A56a-setting s02-A56a-protection s02-A56b s02-A56c-integration s02-A56c-reason s02-A56d s02-A56e s02-A56f-print s02-A56f-digital s02-A56f-sense,Return,0,,Return each component with the dated packet. Use one priority in the existing five minutes.

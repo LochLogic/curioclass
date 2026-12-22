@@ -31,7 +31,7 @@ Wrong: I recopied the same words neatly. (S).
 
 Text: Retained convention slip from day 25 with independent day 27 edit.
 
-Prompt: Complete thought, 27: scored from your convention slips. Write nothing here.
+Prompt: Complete thought, 27: scored from your convention slips.
 
 Answer: produces a complete sentence.
 
@@ -45,7 +45,7 @@ Wrong: Beside the classroom door. (T).
 
 Text: Retained convention slip from day 25 with independent day 27 edit.
 
-Prompt: Fragment repair, 27: scored from your convention slips. Write nothing here.
+Prompt: Fragment repair, 27: scored from your convention slips.
 
 Answer: makes a complete thought: attaches dependent clause to complete thought, or removes the word that makes it dependent.
 
@@ -59,7 +59,7 @@ Wrong: When the cloth handle came loose. (T).
 
 Text: Retained convention slip from day 25 with independent day 27 edit.
 
-Prompt: Run-on repair, 27: scored from your convention slips. Write nothing here.
+Prompt: Run-on repair, 27: scored from your convention slips.
 
 Answer: correctly joins or separates fused independent clauses.
 
@@ -73,7 +73,7 @@ Wrong: Omar tapped the rhythm Ben wrote a long line. (U).
 
 Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Proper-name capitals, 27: scored from your convention slips. Write nothing here.
+Prompt: Proper-name capitals, 27: scored from your convention slips.
 
 Answer: capitalizes proper names and titles.
 
@@ -87,7 +87,7 @@ Wrong: Today nina read a birthday. (V).
 
 Text: Day 24 sentence opening on the convention slip.
 
-Prompt: Sentence-opening capital, 27: scored from your convention slips. Write nothing here.
+Prompt: Sentence-opening capital, 27: scored from your convention slips.
 
 Answer: Repairs the opening capital in the supplied sentence while preserving its meaning.
 
@@ -101,7 +101,7 @@ Wrong: the cat came in from the wet porch. (AF).
 
 Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Speech comma, 27: scored from your convention slips. Write nothing here.
+Prompt: Speech comma, 27: scored from your convention slips.
 
 Answer: puts comma after reporting clause.
 
@@ -115,7 +115,7 @@ Wrong: Leila said "Please do not use that." (AG).
 
 Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Speech quotation marks, 27: scored from your convention slips. Write nothing here.
+Prompt: Speech quotation marks, 27: scored from your convention slips.
 
 Answer: encloses speech with paired marks.
 
@@ -129,7 +129,7 @@ Wrong: Leila said, "Please do not use that. (W).
 
 Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Text quotation comma, 27: scored from your convention slips. Write nothing here.
+Prompt: Text quotation comma, 27: scored from your convention slips.
 
 Answer: uses comma introducing quotation.
 
@@ -143,7 +143,7 @@ Wrong: The page states "The latch clacked twice." (AG).
 
 Text: Retained convention slip from day 24 with independent day 27 edit.
 
-Prompt: Text quotation marks, 27: scored from your convention slips. Write nothing here.
+Prompt: Text quotation marks, 27: scored from your convention slips.
 
 Answer: marks exact borrowed words with paired marks.
 

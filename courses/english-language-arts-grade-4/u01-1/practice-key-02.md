@@ -17,7 +17,7 @@ Never use these completed responses as practice models.
 
 Text: g4-u1-01; September 4, the second gate try
 
-Prompt: A caption says: A thing moved. Choose the clearer caption that is true to Ben's gate in September 4: The loose latch clacked. Or: The rusty hinge squeaked.
+Prompt: A caption says: A thing moved. Choose a clearer, true caption for Ben's gate in September 4: The loose latch clacked. Or: The rusty hinge squeaked.
 
 Answer: The loose latch clacked. It names the part and the sound in Ben's second try. No rusty hinge is in the entry.
 

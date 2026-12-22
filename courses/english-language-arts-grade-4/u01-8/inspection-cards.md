@@ -24,7 +24,7 @@ Name: ____________________    Date: ____________________
 
 Draft about September 4: The thing clacked twice.
 Feedback: Name the object.
-Check the entry. Choose the meaningful response: change thing to latch, change thing to bell, or trace thing neatly.
+Check the entry. Choose the meaningful response: change thing to latch, change thing to bell, or trace neatly.
 
 Response: ________________________________________
 

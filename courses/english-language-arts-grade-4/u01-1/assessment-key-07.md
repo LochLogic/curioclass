@@ -59,7 +59,7 @@ Wrong: Seeds. Mountains. (AE).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Grouping and useful format, 27: scored from your retained work. Write nothing here.
+Prompt: Grouping and useful format, 27: scored from your retained work.
 
 Answer: groups related facts; headings/visuals only if useful. Other grounded responses work.
 
@@ -73,7 +73,7 @@ Wrong: Life facts and poem details are scattered without grouping. (N).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Development, 27: scored from your retained work. Write nothing here.
+Prompt: Development, 27: scored from your retained work.
 
 Answer: develops with accurate facts, details, examples or quotations. Other grounded responses work.
 
@@ -87,7 +87,7 @@ Wrong: A patient ordered Williams to write the poem. (O).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Links, 27: scored from your retained work. Write nothing here.
+Prompt: Links, 27: scored from your retained work.
 
 Answer: uses a phrase that gives the actual relationship. Other grounded responses work.
 
@@ -101,7 +101,7 @@ Wrong: He worked as a doctor because the poem has short lines. (P).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Precise language, 27: scored from your retained work. Write nothing here.
+Prompt: Precise language, 27: scored from your retained work.
 
 Answer: Uses a precise word of any fitting part of speech and at least one correctly used poetry term.
 
@@ -115,7 +115,7 @@ Wrong: Things do things. (Q).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Conclusion, 27: scored from your retained work. Write nothing here.
+Prompt: Conclusion, 27: scored from your retained work.
 
 Answer: returns to explanation without an unrelated new topic. Other grounded responses work.
 
@@ -129,7 +129,7 @@ Wrong: Trucks are best. (R).
 
 Text: g4-u1-07 g4-u1-02 g4-u1-03 g4-u1-04 g4-u1-05 g4-u1-06; chosen complete biography and paired poem; own essay folder
 
-Prompt: Task, purpose and audience, 27: scored from your retained work. Write nothing here.
+Prompt: Task, purpose and audience, 27: scored from your retained work.
 
 Answer: Explains source context a reader new to the work needs to understand an example. Judge reader orientation beyond naming the subject. Score order and factual development in their own rows.
 

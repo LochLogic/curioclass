@@ -87,7 +87,7 @@ Wrong: Says a quiet shuffle for a quick shuffle without checking. (H).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, purpose: scored from your reading. Write nothing here.
+Prompt: Reading 27, purpose: scored from your reading.
 
 Answer: states a purpose and explains actual passage meaning. Record actual words, dates and support.
 
@@ -101,7 +101,7 @@ Wrong: Williams always felt sure of his poems. (A).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, phrasing: scored from your reading. Write nothing here.
+Prompt: Reading 27, phrasing: scored from your reading.
 
 Answer: reads prose and poetry accurately with meaningful pace/expression on successive readings. Record actual words, dates and support.
 
@@ -115,7 +115,7 @@ Wrong: Observer: ignores phrase and sentence boundaries. (I).
 
 Text: g4-u1-07 g4-u1-03; Williams profile paragraph 2 and whole XXII; successive readings; reuse matching ten-day observations
 
-Prompt: Reading 27, confirm: scored from your reading. Write nothing here.
+Prompt: Reading 27, confirm: scored from your reading.
 
 Answer: checks letters and context to confirm or correct, then rereads. Record actual words, dates and support.
 

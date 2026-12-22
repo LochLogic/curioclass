@@ -17,7 +17,7 @@ Never use these completed responses as practice models.
 
 Text: Dated draft and day 25 reference slip or later real spelling check.
 
-Prompt: Reference consultation, 27: scored from your convention slips or a later dated check. Write nothing here.
+Prompt: Reference consultation, 27: scored from your convention slips or a later dated check.
 
 Answer: documents checking genuinely doubtful spelling. These teacher-only illustrations are not practice prompts. If the student wrote none, mark this not yet seen, not wrong. Use a later real spelling check from the dated folder.
 
@@ -31,7 +31,7 @@ Wrong: I guessed inspirashun without checking. (X).
 
 Text: Dated draft and day 25 reference slip or later real spelling check.
 
-Prompt: Accurate spelling, 27: scored from your convention slips or a later dated check. Write nothing here.
+Prompt: Accurate spelling, 27: scored from your convention slips or a later dated check.
 
 Answer: The final spelling is correct for the word the child intended in the draft sentence. Accept an initially correct spelling that was confirmed. Judge the choice and documentation of the entry under reference. Leave missing evidence pending and use a later dated check when available.
 
