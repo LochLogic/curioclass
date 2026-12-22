@@ -21,7 +21,7 @@ Name _____ Team _____ Partner team _____
 | Our change, day 39 | ________ | ________ | ________ |
 | Partners’ change, day 39 | ________ | ________ | ________ |
 | Combined, our run | ________ | ________ | ________ |
-| Combined, partners’ run | ________ | ________ | ________ |
+| Combined, partners’ run (same device, matched repeat) | ________ | ________ | ________ |
 
 
 

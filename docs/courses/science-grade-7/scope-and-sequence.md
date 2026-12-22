@@ -106,7 +106,7 @@ This table traces the owned expectations to teaching and full end assessment; it
 | MS-PS1-6 | 24 to 40 | Design, construct, test and modify a thermal device using amount, time and temperature; track energy and use promising features from trials. Data-only analysis leaves construction/testing not yet observed, so it cannot yield a complete-code result. | 41 |
 | MS-ETS1-4 | 26, 31 to 40 | Student model generates controlled trial data for iterative changes and optimization; continuation of grade 6 design models. No distinct crosscutting element is assigned to this PE in the dimension file. | 41 |
 | MS-PS1-1 | 19, 43, 47 to 54 | Develop models of simple molecules, complex molecules and extended repeating structures; use scale to explain what cannot be observed directly. | 65 |
-| MS-LS1-3 | 42 to 49, 53 to 57, 61 to 64 | Spoken/written evidence argument for interacting cell-tissue-organ subsystems across all six systems; systems within systems. | 64, reused 65 |
+| MS-LS1-3 | 42 to 49, 53 to 57, 61 to 64 | Written and drawn evidence argument for interacting cell-tissue-organ subsystems across all six systems; systems within systems. | 64, reused 65 |
 | MS-LS1-7 | 58 to 64 | Student model rearranges food matter for growth/repair and oxygen-using energy release; atoms conserved, carbon dioxide/water outputs. | 63, reused 65 |
 | MS-LS1-6 | 69 to 87 | Evidence-based explanation tracing light energy, carbon dioxide/water into sugars and oxygen, including stored use. Energy drives matter rearrangement. | 95 |
 | MS-PS1-3 | 88 to 90, 94 | Gather, evaluate and synthesize multiple qualitative sources on resources, chemical change, properties/function and effects on society. | 94, reused 95 |
@@ -208,7 +208,7 @@ A year about ten course days short can fold these ten unassessed days into their
 | 28 | 27 | 50 | Attach energy-model revision to the heater-record interpretation. |
 | 37 | 38 | 50 | Include predicted design consequences in the trade-off matrix; keep both test cycles on days 35 and 39 to 40. |
 | 46 | 45 and 49 | 50 | Use one aligned record of food quantities through the digestive tract. |
-| 56 | 55 and 57 | 50 | Use one scaled micrograph comparison to support the absorption explanation and later subsystem question; preserve day 55 response. |
+| 56 | 55 and 57 | 50 | Use one original lining schematic, labeled as a model, to support the absorption explanation and later subsystem question; preserve day 55 response. |
 | 71 | 70 and 72 | 50 | Make the question board while planning the plant-input comparison; keep the individual initial model. |
 | 116 | 115 and 117 | 50 | Apply interaction patterns to a second ecosystem alongside predator-prey and mutual-benefit evidence. |
 | 137 | 136 and 138 | 50 | Integrate the community-water explanation and evidence critique with the regional transfer comparison. |
