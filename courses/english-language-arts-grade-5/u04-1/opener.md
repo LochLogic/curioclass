@@ -11,7 +11,7 @@ Begin with what each whole counts. Use one grid for all Earth's water and a diff
 
 Review a stanza as a group of lines in a poem. A stage direction is a note for the performer in brackets, read as a direction. Review evidence as the detail that supports a statement. Use a brief label to show where a detail came from. An account is a telling of what happened or, here, what one named speaker emphasized. The four accounts describe the same drought from different responsibilities. Read the nation's account first, in its own historical context. Keep every speaker's role and reported action tied to its date.
 
-Attach one detail to the point it actually supports. Compare details only after locating each one. When an answer follows the wrong column or point, go back to its heading or source label. Return written cues privately. Use released science prose as a private alternate. Keep talk about the readings and offer a pass.
+Attach one detail to the point it actually supports. Compare details only after locating each one. When an answer follows the wrong column or point, go back to its heading or source label. Check each exit from its key in the next day's Return and mark the roster. Use released science prose as a private alternate. Keep talk about the readings and offer a pass.
 
 Open storage-report.md for the second reading on 125. On 126 start with account-openings.md. Use accounts-126.md, accounts-127.md and the paired print-128.md and search-128.md only at their exits. Give a new reader the name of each speaker with the heading.
 

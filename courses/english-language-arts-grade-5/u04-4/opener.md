@@ -11,8 +11,8 @@ Review third-person narration. The teller uses names or third-person pronouns. T
 
 Keep the B1, B2 and C copies separate. Offer independent print first where reading is being checked. Cue the matching image and voice only when the item asks for them. Keep the captions exact and the visual descriptions neutral. A live performance can supply the featured pauses, stress and rhythm. Teach from released text while an unavailable check remains pending.
 
-On 141 keep oral turns private and out of earshot. Put five pupils at each of six stations. Use one four-minute turn per child for purpose, two short readings, meaning, a reading check and changeover. Match each to the actual successive prose record. Keep first and corrected evidence with written cues. Use pending status for missing samples and incomplete range evidence.
+On 141 keep oral turns private and out of earshot. Put five pupils at each of six stations. Use one four-minute turn per child for purpose, two short readings, meaning, a reading check and changeover. Match each to the actual successive prose record. The next reader checks each turn with the feedback card. The teacher hears one station that day and the others on the days the day page names. Use pending status for missing samples and incomplete range evidence.
 
-Print the media effects sheet, quotation sheet, discussion card and scene notes. Keep the three-form practice card separate from the reserved lines and packets. Give written cues in the response slots and collect independent corrections on the dates in the record.
+Print the media effects sheet, quotation sheet, discussion card and scene notes. Keep the three-form practice card separate from the reserved lines and packets. In each response block the class checks from the printed key, each child fixes one answer in another color, and the teacher marks the roster.
 
 Give pump-opening.md on day 143 before the request to the steward. Stop before Ren returns to the group.

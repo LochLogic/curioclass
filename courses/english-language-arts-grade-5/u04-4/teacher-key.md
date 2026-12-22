@@ -78,7 +78,7 @@ State the purpose before reading. After reading, explain a meaning linked to it.
 
 Private oral observation. New poem, both takes; pupil’s dated prose passage, cue and corrected take from 132–141.
 
-Listen for accurate words, an understandable pace and phrasing responsive to the meaning in both successive poem takes. Match to the pupil’s successive prose evidence and written cue. Record missing prose as pending if it cannot be collected in the scheduled slot.
+Listen for accurate words, an understandable pace and phrasing responsive to the meaning in both successive poem takes. Match to the pupil’s successive prose evidence and the partner's cue. Record missing prose as pending if it cannot be collected in the scheduled slot.
 
 - Error P. Keeps substituting a different word.
 - Error Q. Reads straight through every meaningful pause.

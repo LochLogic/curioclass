@@ -4,7 +4,7 @@ course: english-language-arts-grade-5
 unit: 4.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Keep the first response and collect the dated correction on day 147. Use additional lined space for a longer response.
+teacher_note: The child checks this sheet from the printed key on day 146 and fixes one answer in another color. Use additional lined space for a longer response.
 ---
 # Independent research
 
