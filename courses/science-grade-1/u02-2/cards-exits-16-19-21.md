@@ -51,6 +51,8 @@ All name and point to the copied part, then demonstrate with the scrap and trace
 
 ## Day 21 (unscored)
 
+<!-- keyread: choices s02-X21 -->
+
 **Item s02-X21.** Invented for practice. A bird grasps a paper berry. Beside it is a proposed paper beak whose two strips cannot meet. Touch the change that could help it pick up a paper berry. Cards: strips that close around the berry; a picture of a bird stuck on the strips; the strips colored red.
 
 Everyone raises the chosen change and mimes grasping. Leave unscored.
