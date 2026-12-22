@@ -21,7 +21,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-P119-1** Pell is at 4° N, 8° E. Fenn is at 8° S, 4° E. Pell is the capital. (B Z M)
 
-**s09-P119-2** It is about 300 kilometers from Pell to Fenn. The straight line is about 316 kilometers. Accept any number from 280 to 350 with the unit.
+**s09-P119-2** It is about 1,400 kilometers from Pell to Fenn. Accept any number from 1,250 to 1,550 with the unit.
 
 **s09-X120** No. The sizes and shapes are the same on both maps. Accept that both use the same projection or that both stretch the north. A bare no earns the first of two marks. (N C)
 

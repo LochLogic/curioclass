@@ -32,7 +32,7 @@ Your sheet for day 128.
 
 **The mosques of Timbuktu.** Mansa Musa, a ruler of Mali, had mosques and schools built in Timbuktu in the 1300s. Builders used mud brick. The city became a place where scholars met.
 
-**A book about the sky.** In 1733 a scholar named Nasir al-Din al-Ghalawi copied a book about how the stars move. The stars helped people know the seasons. Families in Timbuktu kept old books like this one for many years. Scholars still study them. The books are about law, math, poems, history and more.
+**A book about the sky.** Nasir al-Din al-Ghalawi, a scholar, wrote a book about how the stars move. The copy kept in Timbuktu was made in 1733. The stars helped people know the seasons. Families in Timbuktu kept old books like this one for many years. Scholars still study them. The books are about law, math, poems, history and more.
 
 *Summaries by Curio Class from World History, OpenStax, from a Library of Congress exhibit and from the University of Hamburg’s work on Timbuktu’s manuscripts.*
 

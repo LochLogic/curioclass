@@ -11,7 +11,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Questions
 
-**s09-X128** The recording can show what people remembered about a leader. The book can show what people studied about the stars. Accept any fitting use, such as what people valued, how learning was passed on or how a war was won. The label’s words copied with no use named earn no credit. (K AC)
+**s09-X128** The recording can show what people remembered about a leader. The book can show what people studied about the stars. Accept any fitting use, such as what people valued, how learning was passed on or how a quarrel ended. The label’s words copied with no use named earn no credit. (K AC)
 
 **s09-X128b** We do not know who told the story. Accept any true gap, such as who copied the book, who wrote the older book, if the story is exact or what other people said. (T)
 
@@ -63,9 +63,9 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-E5-2** It traded across the Red Sea. Accept its port of Adulis, ivory, taxes on trade or its own coins used in trade. (T)
 
-**s09-E5-3** More people became Christian over time. Accept slowly, some people first, or that Christianity is still important in Ethiopia today. (G P)
+**s09-E5-3** More people became Christian over time. Accept slowly or some people first. (G P)
 
-**s09-E5-4** Some crossed the ocean to trade or to live there, and they shared their faith. Accept travel on trade ships, marriages, teaching, holy people whose shrines are still cared for, or ties between Muslim communities. Do not ask for a number of people who became Muslim. (U H)
+**s09-E5-4** Some crossed the ocean to trade or to live there, and they shared their faith. Accept travel on trade ships, marriages, teaching, holy people who are still honored at their shrines, or ties between Muslim communities. Accept that some were taken there by force and kept their faith. Do not ask for a number of people who became Muslim. (U H)
 
 **s09-E5-5** The line goes from inland Africa to Kilwa, across to India and on to China. The Xs are at Kilwa and India. Accept any sensible sea path and any two stops on a coast. Score three marks, the coast of East Africa, India or South Asia, and the two stops. (V)
 
