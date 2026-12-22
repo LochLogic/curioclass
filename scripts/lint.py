@@ -31,6 +31,7 @@ Checks (each line starts with the check's name, so a gate compare shows what is 
 
 Exit 0 always: gate.py compares the lines against its stored baseline, so old lines are known and new ones fail there.
 """
+import functools
 import re
 import subprocess
 import sys
@@ -78,8 +79,21 @@ UK = re.compile(r'\b(colour(?:s|ed|ing)?|centre(?:s|d)?|(?:centi|milli|kilo)?met
                 r'analys(?:e|ed|ing)|moulds?|programmes?|travell(?:ed|ing)|grey)\b', re.I)
 QUOTED = re.compile(r'"[^"\n]*"|“[^”\n]*”')
 PATHNAME = re.compile(r'\b(?:courses|docs|data)/[\w./-]+\.(?:md|csv|svg)\b')     # only a full path, never a bare word
+SLUG = re.compile(r'(?<![\w/-])(?:[\w.-]+/)*\w+(?:-\w+)+(?![\w-])')           # a hyphenated piece name, see piece_name()
 NAME_BEFORE = re.compile(r"\b[A-Z][\w'-]*\s+$")
 NAME_AFTER = re.compile(r"^\s+(?:for|of)\s+(?:the\s+)?[A-Z]")
+
+
+@functools.lru_cache(maxsize=None)
+def piece_stems():
+    """The names of every course file that hold a UK form, such as "script-in-colours-day-124"."""
+    return frozenset(f.stem for f in (ROOT / 'courses').rglob('*.md') if UK.search(f.stem))
+
+
+def piece_name(m):
+    """A day names its pieces without the folder or the ending, "(script-in-colours-day-124; texts/g2-u4-04)". That is
+    a file's name, not prose, but only when the file is real: "two-colour" in a sentence is still flagged."""
+    return ' ' if m.group(0).rsplit('/', 1)[-1] in piece_stems() else m.group(0)
 
 
 def proper_name(text, m):
@@ -176,7 +190,7 @@ def style_text(where, text):
         bare = QUOTED.sub(' ', re.sub(r'`[^`]*`|\]\([^)]*\)|https?://\S+', ' ', ln))
         if LOST_QUOTE.search(bare):
             found.append('quote mark lost to "?"')
-        spelled = PATHNAME.sub(' ', bare)                    # a course file's path is a name, not prose (L123)
+        spelled = SLUG.sub(piece_name, PATHNAME.sub(' ', bare))     # a course file's path or name is a name, not prose (L123)
         found += ['UK spelling "%s"' % m.group(0).lower() for m in UK.finditer(spelled) if not proper_name(spelled, m)]
         for k in found:
             n, first = hits.get(k, (0, i))
