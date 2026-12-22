@@ -19,6 +19,8 @@ teacher_note: Assign the number of groups and size before practice. Use counter-
 | | |
 | | |
 
+Number of groups _________
+
 Objects in one group _________
 
 My sum _____________________

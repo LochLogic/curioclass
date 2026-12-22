@@ -27,7 +27,7 @@ body.student {font-size:18pt;line-height:1.15}
 <div class="u9">
 <div class="pair"><!-- item s09-P148-6 -->
 <section class="task"><p>Find 5 + 5.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P148-7 -->
-<section class="task"><p>Find 10 − 4.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P148-8 -->
+<section class="task"><p>Find 9 − 1.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P148-8 -->
 <section class="task"><p>Find 3 + 3.</p><div class="box" style="min-height:1.25em"></div></section><!-- item s09-P148-9 -->
 <section class="task"><p>Find 9 − 2.</p><div class="box" style="min-height:1.25em"></div></section></div>
 </div>

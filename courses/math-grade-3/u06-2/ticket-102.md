@@ -1,0 +1,13 @@
+---
+piece: blank
+course: math-grade-3
+unit: 6.2
+version: draft, not yet taught
+credit: ours
+teacher_note: Use as the sole half slip. Hold until the exit.
+---
+# Ticket 102
+
+Complete the eighths scale through 1 with 4/8 labeled.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="160mm" height="42mm" viewBox="0 0 160 42" role="img" aria-label="Ticket 102" fill="none" stroke="black" stroke-width=".45"><path d="M8 4 L8 34" stroke="#bbb" stroke-width="0.35"/><path d="M14 4 L14 34" stroke="#bbb" stroke-width="0.35"/><path d="M20 4 L20 34" stroke="#bbb" stroke-width="0.35"/><path d="M26 4 L26 34" stroke="#bbb" stroke-width="0.35"/><path d="M32 4 L32 34" stroke="#bbb" stroke-width="0.35"/><path d="M38 4 L38 34" stroke="#bbb" stroke-width="0.35"/><path d="M44 4 L44 34" stroke="#bbb" stroke-width="0.35"/><path d="M50 4 L50 34" stroke="#bbb" stroke-width="0.35"/><path d="M56 4 L56 34" stroke="#bbb" stroke-width="0.35"/><path d="M62 4 L62 34" stroke="#bbb" stroke-width="0.35"/><path d="M68 4 L68 34" stroke="#bbb" stroke-width="0.35"/><path d="M74 4 L74 34" stroke="#bbb" stroke-width="0.35"/><path d="M80 4 L80 34" stroke="#bbb" stroke-width="0.35"/><path d="M86 4 L86 34" stroke="#bbb" stroke-width="0.35"/><path d="M92 4 L92 34" stroke="#bbb" stroke-width="0.35"/><path d="M98 4 L98 34" stroke="#bbb" stroke-width="0.35"/><path d="M104 4 L104 34" stroke="#bbb" stroke-width="0.35"/><path d="M110 4 L110 34" stroke="#bbb" stroke-width="0.35"/><path d="M116 4 L116 34" stroke="#bbb" stroke-width="0.35"/><path d="M122 4 L122 34" stroke="#bbb" stroke-width="0.35"/><path d="M128 4 L128 34" stroke="#bbb" stroke-width="0.35"/><path d="M134 4 L134 34" stroke="#bbb" stroke-width="0.35"/><path d="M140 4 L140 34" stroke="#bbb" stroke-width="0.35"/><path d="M146 4 L146 34" stroke="#bbb" stroke-width="0.35"/><path d="M152 4 L152 34" stroke="#bbb" stroke-width="0.35"/><path d="M8 4 L152 4" stroke="#bbb" stroke-width="0.35"/><path d="M8 10 L152 10" stroke="#bbb" stroke-width="0.35"/><path d="M8 16 L152 16" stroke="#bbb" stroke-width="0.35"/><path d="M8 22 L152 22" stroke="#bbb" stroke-width="0.35"/><path d="M8 28 L152 28" stroke="#bbb" stroke-width="0.35"/><path d="M8 34 L152 34" stroke="#bbb" stroke-width="0.35"/><path d="M8 22 L152 22" stroke="black" stroke-width="0.45"/><path d="M8 22 L32 22" stroke="black" stroke-width="0.45"/><path d="M8 19 L8 25" stroke="black" stroke-width="0.45"/><path d="M32 19 L32 25" stroke="black" stroke-width="0.45"/><text x="8" y="31" font-family="Helvetica" font-size="5" text-anchor="middle" fill="black" stroke="none">0</text><text x="32" y="31" font-family="Helvetica" font-size="5" text-anchor="middle" fill="black" stroke="none">2/8</text></svg>

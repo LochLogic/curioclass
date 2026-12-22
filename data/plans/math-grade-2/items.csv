@@ -718,7 +718,7 @@ s08-P139-2,8,8.2,139,practice,2,2.OA.C.4,array-equal-addends,,teacher,Write the 
 s08-P140-1,8,8.2,140,practice,1,2.OA.C.4,array-equal-addends,,teacher,Show what each addend counts.,Links every supplied addend to its distinct full group on the child’s drawing.,,,,,Look for the indicated relationship on the child’s own paper. Record a support if used.,Links every supplied addend to its distinct full group on the child’s drawing.|A response that leaves the pictured relationship unmarked.,,,m2-arrays-equal-addends
 s08-P141-1,8,8.3,141,practice,1,2.G.A.2,partition,,teacher,Cover the rectangle with the paper squares.,Fills the whole rectangle with three rows of four matching squares.,,,,,Look for the indicated relationship on the child’s own paper. Record a support if used.,Fills the whole rectangle with three rows of four matching squares.|A response that leaves the pictured relationship unmarked.,,,m2-partition-rows-columns
 s08-P142-1,8,8.3,142,practice,1,2.G.A.2,partition,,teacher,Join the matching marks on both guides.,Joins opposite marks through both guides to form aligned equal squares.,,,,,Look for the indicated relationship on the child’s own paper. Record a support if used.,Joins opposite marks through both guides to form aligned equal squares.|A response that leaves the pictured relationship unmarked.,,,m2-partition-rows-columns
-s08-P142-2,8,8.3,142,practice,2,2.G.A.2,count,,teacher,Label the square count for each guide.,Labels twelve on the taller rectangle and four on the square.,,,,,Look for the indicated relationship on the child’s own paper. Record a support if used.,Labels twelve on the taller rectangle and four on the square.|A response that leaves the pictured relationship unmarked.,,,m2-partition-rows-columns
+s08-P142-2,8,8.3,142,practice,2,2.G.A.2,count,,teacher,Label the square count for each guide.,Labels twelve on the larger rectangle and four on the square.,,,,,Look for the indicated relationship on the child’s own paper. Record a support if used.,Labels twelve on the larger rectangle and four on the square.|A response that leaves the pictured relationship unmarked.,,,m2-partition-rows-columns
 s08-P132-calc10,8,8.1,132,practice,10,2.NBT.B.5,add-within-100,,key,Find 48 + 26 by making a ten.,74,48+26,74,,,,,,,m2-odd-even
 s08-P133-calc6,8,8.1,133,practice,6,2.NBT.B.5,subtract-within-100,,key,Subtract 27 from 63.,36,63-27,36,,,,,,2,m2-odd-even
 s08-P134-calc3,8,8.1,134,practice,3,2.NBT.B.5,subtract-within-100,,key,Find 71 − 27 using a written method.,44,71-27,44,,,,,,,m2-odd-even
@@ -1719,3 +1719,118 @@ s07-P130-a,7,7.4,130,practice,11,2.NBT.B.5,add-within-100,Warm-up,key,What total
 s07-P130-b,7,7.4,130,practice,12,2.NBT.B.5,subtract-within-100,Warm-up,key,What remains when you subtract 43 from 74?,31,74-43,31,,,,,,,m2-fluency-within-100
 s07-P131-a,7,7.4,131,practice,11,2.OA.B.2,mental-add,Warm-up,key,Start at 17. Add 3.,20,17+3,20,,,,,,,m2-fluency-within-20
 s07-P131-b,7,7.4,131,practice,12,2.OA.B.2,mental-subtract,Warm-up,key,Start at 20. Subtract 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P132-a,8,8.1,132,practice,20,2.NBT.B.5,add-within-100,Warm-up,key,33 + 26 = □,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P132-b,8,8.1,132,practice,21,2.NBT.B.5,add-within-100,My work,key,37 + 25 = □,62,37+25,62,,,,,,,m2-fluency-within-100
+s08-P132-c,8,8.1,132,practice,22,2.NBT.B.5,subtract-within-100,My work,key,82 − 46 = □,36,82-46,36,,,,,,,m2-fluency-within-100
+s08-P132-d,8,8.1,132,practice,23,2.NBT.B.5,add-within-100,My work,key,46 + 38 = □,84,46+38,84,,,,,,,m2-fluency-within-100
+s08-P132-e,8,8.1,132,practice,24,2.NBT.B.7,difference,My retry,key,832 − 516 = □,316,832-516,316,,,,,,,m2-subtract-within-1000
+s08-P132-f,8,8.1,132,practice,25,2.NBT.B.7,difference,My retry,key,753 − 286 = □,467,753-286,467,,,,,,,m2-subtract-within-1000
+s08-P133-a,8,8.1,133,practice,20,2.OA.B.2,mental-add,Warm-up,key,6 + 4 = □,10,6+4,10,,,,,,,m2-fluency-within-20
+s08-P133-b,8,8.1,133,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,20 − 7 = □,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P133-c,8,8.1,133,practice,22,2.NBT.B.5,subtract-within-100,My work,key,56 − 28 = □,28,56-28,28,,,,,,,m2-fluency-within-100
+s08-P133-d,8,8.1,133,practice,23,2.NBT.B.5,add-within-100,My work,key,45 + 36 = □,81,45+36,81,,,,,,,m2-fluency-within-100
+s08-P133-e,8,8.1,133,practice,24,2.NBT.B.5,subtract-within-100,My work,key,91 − 54 = □,37,91-54,37,,,,,,,m2-fluency-within-100
+s08-P133-f,8,8.1,133,practice,25,2.NBT.B.5,add-within-100,My work,key,27 + 48 = □,75,27+48,75,,,,,,,m2-fluency-within-100
+s08-P133-g,8,8.1,133,practice,26,2.NBT.B.7,addition,My retry,key,326 + 207 = □,533,326+207,533,,,,,,,m2-add-within-1000
+s08-P133-h,8,8.1,133,practice,27,2.NBT.B.7,difference,My retry,key,703 − 206 = □,497,703-206,497,,,,,,,m2-subtract-within-1000
+s08-P134-a,8,8.1,134,practice,20,2.NBT.B.5,add-within-100,Warm-up,key,Find 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P134-b,8,8.1,134,practice,21,2.NBT.B.5,subtract-within-100,Warm-up,key,Find 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P134-c,8,8.1,134,practice,22,2.NBT.B.5,subtract-within-100,My work,key,85 − 38 = □,47,85-38,47,,,,,,,m2-fluency-within-100
+s08-P134-d,8,8.1,134,practice,23,2.NBT.B.5,subtract-within-100,My work,key,52 − 16 = □,36,52-16,36,,,,,,,m2-fluency-within-100
+s08-P134-e,8,8.1,134,practice,24,2.NBT.B.5,add-within-100,My work,key,37 + 45 = □,82,37+45,82,,,,,,,m2-fluency-within-100
+s08-P134-f,8,8.1,134,practice,25,2.NBT.B.5,subtract-within-100,My work,key,64 − 37 = □,27,64-37,27,,,,,,,m2-fluency-within-100
+s08-P134-g,8,8.1,134,practice,26,2.NBT.B.5,add-within-100,My work,key,28 + 56 = □,84,28+56,84,,,,,,,m2-fluency-within-100
+s08-P135-a,8,8.1,135,practice,20,2.OA.B.2,mental-add,Warm-up,key,Add 4 to 6.,10,6+4,10,,,,,,,m2-fluency-within-20
+s08-P135-b,8,8.1,135,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,Take 7 from 20.,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P135-c,8,8.1,135,practice,22,2.OA.B.2,mental-add,My facts,key,3 + 4 = □,7,3+4,7,,,,,,,m2-fluency-within-20
+s08-P135-d,8,8.1,135,practice,23,2.OA.B.2,mental-subtract,My facts,key,16 − 6 = □,10,16-6,10,,,,,,,m2-fluency-within-20
+s08-P135-e,8,8.1,135,practice,24,2.OA.B.2,mental-add,My facts,key,8 + 8 = □,16,8+8,16,,,,,,,m2-fluency-within-20
+s08-P135-f,8,8.1,135,practice,25,2.OA.B.2,mental-subtract,My facts,key,13 − 6 = □,7,13-6,7,,,,,,,m2-fluency-within-20
+s08-P136-a,8,8.1,136,practice,20,2.NBT.B.5,subtract-within-100,Warm-up,key,What is 74 minus 43?,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P137-a,8,8.2,137,practice,20,2.OA.B.2,mental-add,Warm-up,key,What is 6 plus 4?,10,6+4,10,,,,,,,m2-fluency-within-20
+s08-P137-b,8,8.2,137,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,What is 20 minus 7?,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P138-a,8,8.2,138,practice,20,2.NBT.B.5,add-within-100,Warm-up,key,Add 26 to 33.,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P138-b,8,8.2,138,practice,21,2.NBT.B.5,subtract-within-100,Warm-up,key,Subtract 43 from 74.,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P139-a,8,8.2,139,practice,20,2.OA.B.2,mental-subtract,Warm-up,key,Find 13 − 6.,7,13-6,7,,,,,,,m2-fluency-within-20
+s08-P139-b,8,8.2,139,practice,21,2.OA.B.2,mental-add,Warm-up,key,9 + 4 = □,13,9+4,13,,,,,,,m2-fluency-within-20
+s08-P140-a,8,8.2,140,practice,20,2.NBT.B.5,subtract-within-100,Warm-up,key,Take 43 from 74.,31,74-43,31,,,,,,,m2-fluency-within-100
+s08-P140-b,8,8.2,140,practice,21,2.NBT.B.5,add-within-100,Warm-up,key,What is 33 plus 26?,59,33+26,59,,,,,,,m2-fluency-within-100
+s08-P141-a,8,8.3,141,practice,20,2.OA.B.2,mental-add,Warm-up,key,Find 9 + 4.,13,9+4,13,,,,,,,m2-fluency-within-20
+s08-P141-b,8,8.3,141,practice,21,2.OA.B.2,mental-subtract,Warm-up,key,Find 20 − 7.,13,20-7,13,,,,,,,m2-fluency-within-20
+s08-P141-c,8,8.3,141,practice,22,2.NBT.B.5,add-within-100,My work,key,24 + 43 = □,67,24+43,67,,,,,,,m2-fluency-within-100
+s08-P141-d,8,8.3,141,practice,23,2.NBT.B.5,subtract-within-100,My work,key,96 − 42 = □,54,96-42,54,,,,,,,m2-fluency-within-100
+s08-P141-e,8,8.3,141,practice,24,2.NBT.B.5,add-within-100,My work,key,42 + 39 = □,81,42+39,81,,,,,,,m2-fluency-within-100
+s08-P141-f,8,8.3,141,practice,25,2.NBT.B.5,subtract-within-100,My work,key,82 − 35 = □,47,82-35,47,,,,,,,m2-fluency-within-100
+sC-144N1,C,,144,end,1,2.NBT.B.5,add-within-100,,key,Find 26 + 51.,77,26+51,77,spoken,,,,,,m2-fluency-within-100
+sC-144N2,C,,144,end,2,2.NBT.B.5,subtract-within-100,,key,Find 72 − 53.,19,72-53,19,spoken,,,,,,m2-fluency-within-100
+sC-144N3,C,,144,end,3,2.NBT.B.5,add-within-100,,key,Find 37 + 54.,91,37+54,91,spoken,,,,,,m2-fluency-within-100
+sC-144N4,C,,144,end,4,2.NBT.B.5,subtract-within-100,,key,Find 89 − 62.,27,89-62,27,spoken,,,,,,m2-fluency-within-100
+sC-144N5,C,,144,end,5,2.NBT.B.5,add-within-100,,key,Find 59 + 27.,86,59+27,86,spoken,,,,,,m2-fluency-within-100
+sC-144N6,C,,144,end,6,2.NBT.B.5,subtract-within-100,,key,Find 81 − 27.,54,81-27,54,spoken,,,,,,m2-fluency-within-100
+sC-144N7,C,,144,end,7,2.NBT.B.5,add-within-100,,key,Find 41 + 33.,74,41+33,74,spoken,,,,,,m2-fluency-within-100
+sC-144N8,C,,144,end,8,2.NBT.B.5,subtract-within-100,,key,Find 78 − 32.,46,78-32,46,spoken,,,,,,m2-fluency-within-100
+sC-144N9,C,,144,end,9,2.NBT.B.5,add-within-100,,key,Find 74 + 26.,100,74+26,100,spoken,,,,,,m2-fluency-within-100
+sC-144N10,C,,144,end,10,2.NBT.B.5,subtract-within-100,,key,Find 96 − 37.,59,96-37,59,spoken,,,,,,m2-fluency-within-100
+sC-144F,C,,144,end,11,2.NBT.B.6,four-addends,,key,Find 33 + 28 + 47 + 19.,"127. For example, 80 + 47.",33+28+47+19,127,spoken,,,,,,m2-add-four-two-digit
+sC-144A,C,,144,end,12,2.NBT.B.7,add-both,,teacher,Show 468 + 375 with linked drawings and steps.,"843. Join 7 hundreds, 13 tens and 13 ones. Trade to get 7 hundreds, 14 tens and 3 ones, then 8 hundreds, 4 tens and 3 ones.",468+375,843,spoken,,Match written groups to the drawing. Check like units and both trades separately from the result. Accept equivalent linked methods.,"843. Join 7 hundreds, 13 tens and 13 ones. Trade to get 7 hundreds, 14 tens and 3 ones, then 8 hundreds, 4 tens and 3 ones.|833",,,m2-add-within-1000
+sC-144RA,C,,144,end,13,2.NBT.B.9,reason-add,,teacher,Why can you trade those groups when adding?,Ten ones equal one ten and ten tens equal one hundred. Both trades keep the total.,,,spoken,,Accept linked equal groups or words justifying both exchanges. Keep partial evidence by place.,Ten ones equal one ten and ten tens equal one hundred. Both trades keep the total.|I just carried.,,,m2-explain-strategies
+sC-144S,C,,144,end,14,2.NBT.B.7,sub-both,,teacher,Show 732 − 456 with linked drawings and steps.,"276. Rename 732 as 6 hundreds, 12 tens and 12 ones, then remove 4 hundreds, 5 tens and 6 ones.",732-456,276,spoken,,Match the written renaming to the drawing. Check both donor changes and like units. Accept equivalent linked methods.,"276. Rename 732 as 6 hundreds, 12 tens and 12 ones, then remove 4 hundreds, 5 tens and 6 ones.|324",,,m2-subtract-within-1000
+sC-144RS,C,,144,end,15,2.NBT.B.9,reason-sub,,teacher,Why does your starting amount stay the same?,One hundred becomes ten tens. One ten becomes ten ones. Both swaps preserve 732.,,,spoken,,Accept pictures or words equating each old unit with its replacement before removing any amount.,One hundred becomes ten tens. One ten becomes ten ones. Both swaps preserve 732.|I borrowed.,,,m2-explain-strategies
+sC-144M,C,,144,end,16,2.MD.D.9,generate-plot,,teacher,Measure each strip to the nearest centimeter.,"A 8 cm, B 5 cm, C 8 cm, D 6 cm.",8|5|8|6,8|5|8|6,spoken,,Check the four written readings against the verified strips. Keep measuring separate from plotting.,"A 8 cm, B 5 cm, C 8 cm, D 6 cm.|9, 6, 9, 7 cm",,,m2-line-plots
+sC-144P,C,,144,end,17,2.MD.D.9,generate-plot,,teacher,Make a line plot of your lengths.,"Equal steps labeled 5, 6, 7, 8 cm with one, one, zero and two marks respectively.",,,spoken,,"Use the child’s actual readings. Check consecutive equal intervals, units, empty values and one mark per strip above its number.","Equal steps labeled 5, 6, 7, 8 cm with one, one, zero and two marks respectively.|Only one mark over 8.",,,m2-line-plots
+sC-145F1,C,,145,end,1,2.OA.B.2,mental-add,,key,Find 6 + 14 mentally.,20,6+14,20,spoken,,,,,,m2-fluency-within-20
+sC-145F2,C,,145,end,2,2.OA.B.2,mental-subtract,,key,Find 13 − 8 mentally.,5,13-8,5,spoken,,,,,,m2-fluency-within-20
+sC-145F3,C,,145,end,3,2.OA.B.2,mental-add,,key,Find 11 + 6 mentally.,17,11+6,17,spoken,,,,,,m2-fluency-within-20
+sC-145F4,C,,145,end,4,2.OA.B.2,mental-subtract,,key,Find 19 − 4 mentally.,15,19-4,15,spoken,,,,,,m2-fluency-within-20
+sC-145F5,C,,145,end,5,2.OA.B.2,mental-add,,key,Find 14 + 2 mentally.,16,14+2,16,spoken,,,,,,m2-fluency-within-20
+sC-145F6,C,,145,end,6,2.OA.B.2,mental-subtract,,key,Find 20 − 9 mentally.,11,20-9,11,spoken,,,,,,m2-fluency-within-20
+sC-145P,C,,145,end,7,2.OA.C.3,parity,,teacher,Fix the star claim with pair marks.,Even. Seven pairs account for all fourteen star votes.,,,spoken,,Require a corrected label and a complete pairing or marked count by twos with no spare. Accept any disjoint pairs.,Even. Seven pairs account for all fourteen star votes.|Odd after skipping a vote.,,,m2-odd-even
+sC-145D,C,,145,end,8,2.OA.C.3,equal-addends,,teacher,Which double equation counts the star votes?,7 + 7 = 14 or 14 = 7 + 7.,7+7,14,spoken,,Check two equal addends and the correct total in an equation.,7 + 7 = 14 or 14 = 7 + 7.|6 + 8 = 14,,,m2-odd-even
+sC-145R,C,,145,end,9,2.OA.C.4,array-equal-addends,,teacher,Fix the fact card equation using whole rows.,"3 + 3 + 3 + 3 + 3 = 15, either equation order.",3+3+3+3+3,15,spoken,,Require one equal addend for each row. Keep a valid column count as evidence of total only.,"3 + 3 + 3 + 3 + 3 = 15, either equation order.|5 + 3 = 8",,,m2-arrays-equal-addends
+sC-145T,C,,145,end,10,2.MD.C.7,read-analog,,teacher,"Write the morning time, including a.m. or p.m.",6:40 a.m.,,,spoken,,Read both hands and the period. Record the time and period separately.,6:40 a.m.|6:08 a.m.,,,m2-time-five-minutes
+sC-145H,C,,145,end,11,2.MD.C.7,read-digital,,teacher,Draw both hands for 2:55.,"Long hand on 11, short hand just before 3.",,,spoken,,Check unequal hands and coherent movement from two almost to three. Allow rough positioning clearly near three on the earlier side.,"Long hand on 11, short hand just before 3.|Short hand on 2.",,,m2-time-five-minutes
+sC-145L,C,,145,end,12,2.MD.C.7,daily-periods,,teacher,Which label fits the afternoon time?,p.m.,,,spoken,,Match the afternoon scene to p.m. independently of hand placement.,p.m.|a.m.,,,m2-time-five-minutes
+sC-145B,C,,145,end,13,2.MD.C.8,bill-problems,,teacher,How much play money does Kit have in dollars?,$31,20+5+5+1,31,spoken,,Check bill values and dollar notation separately.,$31|31¢,,,m2-money
+sC-145C,C,,145,end,14,2.MD.C.8,coin-problems,,teacher,How much does Kit have in cents?,67¢,25+25+10+5+1+1,67,spoken,,"Check two quarters, a dime, a nickel and two pennies. Keep value and cent notation separate.",67¢|$67,,,m2-money
+sC-146F,C,,146,practice,1,2.OA.B.2,mental-subtract,Exit box,teacher,Find 11 − 7 mentally.,4,11-7,4,,,Check the unaided mark before any model. Do not infer recall from a written answer.,4|5,,,m2-fluency-within-20
+sC-146N,C,,146,practice,2,2.NBT.B.5,subtract-within-100,Exit box,teacher,Show your own way to find 42 − 16.,"26. For example, 32 minus 6.",42-16,26,,,Keep an independent written strategy and its accuracy separately.,"26. For example, 32 minus 6.|34",,,m2-fluency-within-100
+sC-146D,C,,146,practice,3,2.NBT.B.7,zero,Exit box,teacher,Show your trades for 604 − 267.,"337. Rename 604 as 5 hundreds, 9 tens and 14 ones.",604-267,337,,,Require the two equal trades in a linked drawing or written values. Track a correct exchange separately from subtraction.,"337. Rename 604 as 5 hundreds, 9 tens and 14 ones.|347",,,m2-subtract-within-1000
+sC-146X,C,,146,exit,1,2.OA.A.1,two-step,,teacher,How many tickets are in the box now?,51 tickets. 67 − 44 = 23 and 23 + 28 = 51.,67-44+28,51,paper,,Read the two picture changes in order. Credit a valid combined route. Keep the intermediate label or equivalent marks to distinguish a missed action from a slip.,51 tickets. 67 − 44 = 23 and 23 + 28 = 51.|23,,,m2-two-step-problems
+sC-147E,C,,147,practice,1,2.MD.A.3,estimate-length,Exit box,teacher,About how many centimeters long is strip K?,About 12 cm using two familiar 6 cm spans. Other reasonable benchmarks work.,,,,,Preserve the forecast and benchmark mark before rulers appear. Accept other plausible estimates based on a centimeter reference.,About 12 cm using two familiar 6 cm spans. Other reasonable benchmarks work.|13 inches,,,m2-measure-with-tools
+sC-147M,C,,147,practice,2,2.MD.A.1,select-measure,Exit box,teacher,"Measure strips K, L and M in centimeters.","K 13 cm, L 11 cm, M 13 cm.",13|11|13,13|11|13,,,"Observe tool choice, zero alignment and three lengths. Record only actions actually observed.","K 13 cm, L 11 cm, M 13 cm.|14, 12, 14 cm",,,m2-measure-with-tools
+sC-147P,C,,147,practice,3,2.MD.D.9,generate-plot,Exit box,teacher,Make a line plot of your readings.,"Equal steps from 11 through 13 cm with one, zero and two marks.",,,,,"Check the plot against the recorded readings, including repeats, unit labels and empty positions.","Equal steps from 11 through 13 cm with one, zero and two marks.|One mark each at 11 and 13.",,,m2-line-plots
+sC-147C,C,,147,practice,4,2.MD.C.8,coin-problems,Exit box,teacher,How much play money is left in cents?,28¢. Start with 43¢ and remove 15¢.,25+10+5+1+1+1-15,28,,,Look for the remaining value and correct cent symbol.,28¢. Start with 43¢ and remove 15¢.|$28,,,m2-money
+sC-147S,C,,147,practice,5,2.G.A.3,partition-equal-shares,Exit box,teacher,Divide this flag into thirds.,"Three equal areas covering the rectangle, such as three equal vertical strips.",,,,,Allow reasonable drawing variation and any valid equal-area partition. Shapes need not match.,"Three equal areas covering the rectangle, such as three equal vertical strips.|One half and two fourths.",,,m2-halves-thirds-fourths
+sC-147O,C,,147,practice,6,2.OA.C.3,parity,Exit box,teacher,Show with pairs whether the kite count is odd.,Yes. Six pairs and one spare make thirteen.,,,,,"Accept a marked count by twos ending at twelve with the thirteenth distinct, or six clear disjoint pairs and one spare. Check the label.","Yes. Six pairs and one spare make thirteen.|No, with the spare overlooked.",,,m2-odd-even
+sC-147R,C,,147,practice,7,2.OA.C.4,array-equal-addends,Exit box,teacher,Write a row equation counting only uncrossed dots.,"3 + 3 + 3 + 3 = 12, in either order.",3+3+3+3,12,,,Require four equal row addends with a total. Keep valid column reasoning as separate evidence.,"3 + 3 + 3 + 3 = 12, in either order.|4 + 3 = 7",,,m2-arrays-equal-addends
+sC-147X,C,,147,exit,1,2.MD.D.9,generate-plot,,teacher,Where does the missing mark belong?,"Add one mark above 9 cm, stacking it over the existing one.",,,paper,,Match the four tags to the three plotted marks. Accept a second clear mark in the 9 column without moving any others.,"Add one mark above 9 cm, stacking it over the existing one.|Leaves just one mark at 9.",,,m2-line-plots
+s09-P148-mix-1,9,9.1,148,practice,11,2.OA.B.2,mental-subtract,,key,Find 8 − 2.,6,8-2,6,,,,,,,m2-fluency-within-20
+s09-P150-mix-1,9,9.1,150,practice,11,2.OA.B.2,mental-add,,key,Find 6 + 7.,13,6+7,13,,,,,,,m2-fluency-within-20
+s09-P150-mix-2,9,9.1,150,practice,12,2.OA.B.2,mental-subtract,,key,What is 9 − 1?,8,9-1,8,,,,,,,m2-fluency-within-20
+s09-P151-mix-1,9,9.1,151,practice,11,2.NBT.B.5,add-within-100,,key,Find 44 + 18.,62,44+18,62,,,,,,,m2-fluency-within-100
+s09-P151-mix-2,9,9.1,151,practice,12,2.NBT.B.5,subtract-within-100,,key,Find 72 − 28.,44,72-28,44,,,,,,,m2-fluency-within-100
+s09-P152-mix-1,9,9.2,152,practice,11,2.OA.B.2,mental-add,,key,Find 7 + 6.,13,7+6,13,,,,,,,m2-fluency-within-20
+s09-P152-mix-2,9,9.2,152,practice,12,2.OA.B.2,mental-subtract,,key,Find 10 − 1.,9,10-1,9,,,,,,,m2-fluency-within-20
+s09-P153-mix-1,9,9.2,153,practice,11,2.NBT.B.5,add-within-100,,key,Find 35 + 29.,64,35+29,64,,,,,,,m2-fluency-within-100
+s09-P153-mix-2,9,9.2,153,practice,12,2.NBT.B.5,subtract-within-100,,key,Find 82 − 47.,35,82-47,35,,,,,,,m2-fluency-within-100
+s09-P154-mix-1,9,9.2,154,practice,11,2.OA.B.2,mental-add,,key,What is 6 + 7?,13,6+7,13,,,,,,,m2-fluency-within-20
+s09-P154-mix-2,9,9.2,154,practice,12,2.OA.B.2,mental-subtract,,key,What is 8 − 2?,6,8-2,6,,,,,,,m2-fluency-within-20
+s09-P155-mix-1,9,9.2,155,practice,11,2.NBT.B.5,add-within-100,,key,Find 37 + 25.,62,37+25,62,,,,,,,m2-fluency-within-100
+s09-P155-mix-2,9,9.2,155,practice,12,2.NBT.B.5,subtract-within-100,,key,Find 77 − 28.,49,77-28,49,,,,,,,m2-fluency-within-100
+s09-P156-mix-1,9,9.3,156,practice,11,2.OA.B.2,mental-add,,key,What is 7 + 6?,13,7+6,13,,,,,,,m2-fluency-within-20
+s09-P156-mix-2,9,9.3,156,practice,12,2.OA.B.2,mental-subtract,,key,9 − 1 = □,8,9-1,8,,,,,,,m2-fluency-within-20
+s09-P157-mix-1,9,9.3,157,practice,11,2.NBT.B.5,add-within-100,,key,Find 27 + 45.,72,27+45,72,,,,,,,m2-fluency-within-100
+s09-P157-mix-2,9,9.3,157,practice,12,2.NBT.B.5,subtract-within-100,,key,72 − 28 = □,44,72-28,44,,,,,,,m2-fluency-within-100
+s09-P158-banner,9,9.3,158,practice,3,2.OA.A.1,two-step-story,,key,"Instead, Jo adds 6 lower beads. How many now?",52 beads.,63-17+6,52,,,Use the original lower count on the banner tape. Change only the last action.,,,,m2-two-step-problems
+s09-P158-mix-1,9,9.3,158,practice,11,2.OA.B.2,mental-add,,key,□ = 6 + 7,13,6+7,13,,,,,,,m2-fluency-within-20
+s09-P158-mix-2,9,9.3,158,practice,12,2.OA.B.2,mental-subtract,,key,□ = 10 − 1,9,10-1,9,,,,,,,m2-fluency-within-20
+s09-P159-mix-1,9,9.3,159,practice,11,2.OA.B.2,mental-add,,key,7 + 6 = □,13,7+6,13,,,,,,,m2-fluency-within-20
+s09-P159-mix-2,9,9.3,159,practice,12,2.OA.B.2,mental-subtract,,key,8 − 2 = □,6,8-2,6,,,,,,,m2-fluency-within-20
+s09-P159-mix-3,9,9.3,159,practice,13,2.NBT.B.5,add-within-100,,key,Find 28 + 35.,63,28+35,63,,,,,,,m2-fluency-within-100
+s09-P159-mix-4,9,9.3,159,practice,14,2.NBT.B.5,subtract-within-100,,key,82 − 47 = □,35,82-47,35,,,,,,,m2-fluency-within-100
+s09-P160-mix-1,9,9.3,160,practice,11,2.NBT.B.5,add-within-100,,key,44 + 18 = □,62,44+18,62,,,,,,,m2-fluency-within-100
+s09-P160-mix-2,9,9.3,160,practice,12,2.NBT.B.5,subtract-within-100,,key,77 − 28 = □,49,77-28,49,,,,,,,m2-fluency-within-100
+s06-P110-a,6,6.5,110,practice,1,2.NBT.B.5,add-within-100,Warm-up,key,Show your steps for 33 + 26.,59,33+26,59,,,,,,,m2-fluency-within-100
+s06-P110-b,6,6.5,110,practice,2,2.NBT.B.5,subtract-within-100,Warm-up,key,Show your steps for 74 − 43.,31,74-43,31,,,,,,,m2-fluency-within-100
+s06-R-close,6,6.5,110,end,21,2.OA.A.1,"add-to-result-unknown, add-to-change-unknown, add-to-start-unknown, take-from-result-unknown, take-from-change-unknown, take-from-start-unknown, put-together-total-unknown, take-apart-one-part-unknown, take-apart-both-parts-unknown, compare-difference-unknown, compare-larger-unknown-direct-language, compare-smaller-unknown-direct-language, compare-larger-unknown-opposite-language, compare-smaller-unknown-opposite-language",,teacher,Scored from your days 105 to 108 papers. Write nothing here.,"Use the day 109 revisions with the first papers. R1 to R4 give 49, 61, 58, 79. R5 to R8 give 67, 70, 69, 75. R9 accepts any two positive whole numbers totaling 68. R10 and R10b give 61 and 52. R11 to R14 give 46, 72, 62, 44.",,,,,"Use the Close space for each of s06-R1 through s06-R14, including s06-R10b. Keep every judgment separate. No second score or new response. Match each picture and equation to the unknown using its original key. Accept equivalent equations. Judge calculation separately. Keep unfinished revisions open.",R2 shows 21 + □ = 82 with 61 added to 21 in the picture. | R2 gives 103 by joining the start and total (error R).,,1,m2-one-step-problems
+s06-T-close,6,6.5,110,end,22,2.OA.A.1,two-step-adding-and-taking-away,,teacher,Scored from your folder story. Write nothing here.,Use the revised s06-T panels. The first shows 36 + 55 = 91. The second shows 91 − 15 = 76 folders left.,,,,,Use the existing T Close space once. Check both pictures and both unknown equations. Accept equivalent equations. Judge the removal from the child’s own intermediate amount. Count a carried error once. Keep an unfinished revision open.,"Both panels show the arrival and removal, with 91 carried forward to leave 76. | The paper stops at 91 before the removal (error U).",,1,m2-two-step-problems

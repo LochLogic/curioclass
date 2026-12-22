@@ -1,0 +1,170 @@
+diff --git a/courses/math-grade-3/u01-4/d015.md b/courses/math-grade-3/u01-4/d015.md
+index 67ce996dc..ff8bea77d 100644
+--- a/courses/math-grade-3/u01-4/d015.md
++++ b/courses/math-grade-3/u01-4/d015.md
+@@ -5,8 +5,8 @@ unit: 1.4
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Mixed Product Bank. Private Fact Strip. Two Carts. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
+-print: One student page and half slip per child. Mixed Product Bank (student). Private Fact Strip (student). Two Carts (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
++materials: Mixed Product Bank. Fact Strip. Two Carts. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
++print: One student page and half slip per child. Mixed Product Bank (student). Fact Strip (student). Two Carts (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 1, lesson 15, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s01.md; docs/courses/math-grade-3/u01-4.md; courses/math-grade-3/u01-4/opener.md; courses/math-grade-3/u01-3/recall-bank.md; courses/math-grade-3/u01-4/fact-strip.md; courses/math-grade-3/u01-4/two-carts.md; courses/math-grade-3/u01-1/record.md; courses/math-grade-3/u01-3/key-facts.md
+ ---
+@@ -32,7 +32,7 @@ Review the Mixed Product Bank for the next five minutes with totals covered.
+ 
+ **Ask.** [[s01-P15-2]]
+ 
+-Each child fills a Private Fact Strip alone and notes one method. Scan every strip. Reveal only 14, 15 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
++Each child fills a Fact Strip alone and notes one method. Scan every strip. Reveal only 14, 15 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
+ 
+ #### 15 min. Together: Count whole groups
+ 
+diff --git a/courses/math-grade-3/u01-4/d016.md b/courses/math-grade-3/u01-4/d016.md
+index cfbd1b032..04798bdd3 100644
+--- a/courses/math-grade-3/u01-4/d016.md
++++ b/courses/math-grade-3/u01-4/d016.md
+@@ -5,8 +5,8 @@ unit: 1.4
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Mixed Product Bank. Private Fact Strip. Turnable Dot Array. Lamp Panel. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
+-print: One student page and half slip per child. Mixed Product Bank (student). Private Fact Strip (student). Turnable Dot Array (pair). Lamp Panel (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
++materials: Mixed Product Bank. Fact Strip. Turnable Dot Array. Lamp Panel. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
++print: One student page and half slip per child. Mixed Product Bank (student). Fact Strip (student). Turnable Dot Array (pair). Lamp Panel (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 1, lesson 16, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s01.md; docs/courses/math-grade-3/u01-4.md; courses/math-grade-3/u01-4/opener.md; courses/math-grade-3/u01-3/recall-bank.md; courses/math-grade-3/u01-4/fact-strip.md; courses/math-grade-3/u01-4/turnable-array.md; courses/math-grade-3/u01-4/lamp-panel.md; courses/math-grade-3/u01-1/record.md; courses/math-grade-3/u01-3/key-facts.md
+ ---
+@@ -26,7 +26,7 @@ Review the Mixed Product Bank for five minutes with totals covered.
+ 
+ **Ask.** [[s01-P16-1]]
+ 
+-Each child fills a Private Fact Strip alone and notes one method. Scan every strip. Reveal only 16, 25 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
++Each child fills a Fact Strip alone and notes one method. Scan every strip. Reveal only 16, 25 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
+ 
+ #### 8 min. Teach: Whole rows
+ 
+diff --git a/courses/math-grade-3/u01-4/d017.md b/courses/math-grade-3/u01-4/d017.md
+index 3af16f9b5..7ba56b96d 100644
+--- a/courses/math-grade-3/u01-4/d017.md
++++ b/courses/math-grade-3/u01-4/d017.md
+@@ -5,8 +5,8 @@ unit: 1.4
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Mixed Product Bank. Private Fact Strip. Array Practice Cards. Stud Shelves. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
+-print: One student page and half slip per child. Mixed Product Bank (student). Private Fact Strip (student). Array Practice Cards (pair). Stud Shelves (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
++materials: Mixed Product Bank. Fact Strip. Array Practice Cards. Stud Shelves. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
++print: One student page and half slip per child. Mixed Product Bank (student). Fact Strip (student). Array Practice Cards (pair). Stud Shelves (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 1, lesson 17, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s01.md; docs/courses/math-grade-3/u01-4.md; courses/math-grade-3/u01-4/opener.md; courses/math-grade-3/u01-3/recall-bank.md; courses/math-grade-3/u01-4/fact-strip.md; courses/math-grade-3/u01-4/practice-array-cards.md; courses/math-grade-3/u01-4/stud-shelves.md; courses/math-grade-3/u01-1/record.md; courses/math-grade-3/u01-3/key-facts.md
+ ---
+@@ -26,7 +26,7 @@ Review the Mixed Product Bank for five minutes with totals covered.
+ 
+ **Ask.** [[s01-P17-1]]
+ 
+-Each child fills a Private Fact Strip alone and notes one method. Scan every strip. Reveal only 20, 45 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
++Each child fills a Fact Strip alone and notes one method. Scan every strip. Reveal only 20, 45 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
+ 
+ #### 8 min. Teach: One row per rack
+ 
+diff --git a/courses/math-grade-3/u01-4/d018.md b/courses/math-grade-3/u01-4/d018.md
+index 5c4cd483c..0acbebae1 100644
+--- a/courses/math-grade-3/u01-4/d018.md
++++ b/courses/math-grade-3/u01-4/d018.md
+@@ -5,8 +5,8 @@ unit: 1.4
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Mixed Product Bank. Private Fact Strip. Draw the Rows. Hole Panel. Unit 1 Evidence Record. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
+-print: One student page and half slip per child. Mixed Product Bank (student). Private Fact Strip (student). Draw the Rows (student). Hole Panel (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
++materials: Mixed Product Bank. Fact Strip. Draw the Rows. Hole Panel. Unit 1 Evidence Record. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
++print: One student page and half slip per child. Mixed Product Bank (student). Fact Strip (student). Draw the Rows (student). Hole Panel (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 1, lesson 18, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s01.md; docs/courses/math-grade-3/u01-4.md; courses/math-grade-3/u01-4/opener.md; courses/math-grade-3/u01-3/recall-bank.md; courses/math-grade-3/u01-4/fact-strip.md; courses/math-grade-3/u01-4/array-drawing-practice.md; courses/math-grade-3/u01-4/hole-panel.md; courses/math-grade-3/u01-1/record.md; courses/math-grade-3/u01-3/key-facts.md
+ ---
+@@ -26,7 +26,7 @@ Review the Mixed Product Bank for five minutes with totals covered.
+ 
+ **Ask.** [[s01-P18-1]]
+ 
+-Each child fills a Private Fact Strip alone and notes one method. Scan every strip. Reveal only 14, 25 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
++Each child fills a Fact Strip alone and notes one method. Scan every strip. Reveal only 14, 25 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
+ 
+ #### 15 min. Together: From expression to rows
+ 
+diff --git a/courses/math-grade-3/u01-4/d019.md b/courses/math-grade-3/u01-4/d019.md
+index 1fd013032..38d52ccd6 100644
+--- a/courses/math-grade-3/u01-4/d019.md
++++ b/courses/math-grade-3/u01-4/d019.md
+@@ -5,8 +5,8 @@ unit: 1.4
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Mixed Product Bank. Private Fact Strip. My Multiplication Story Card. Check the Packet Solution. Apron Order. Unit 1 Evidence Record. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
+-print: One student page and half slip per child. Mixed Product Bank (student). Private Fact Strip (student). My Multiplication Story Card (student). Check the Packet Solution (student). Apron Order (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher). Print the story card on both sides.
++materials: Mixed Product Bank. Fact Strip. My Multiplication Story Card. Check the Packet Solution. Apron Order. Unit 1 Evidence Record. Pencils and paper edges. Blank graph and array grids. Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
++print: One student page and half slip per child. Mixed Product Bank (student). Fact Strip (student). My Multiplication Story Card (student). Check the Packet Solution (student). Apron Order (student). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher). Print the story card on both sides.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 1, lesson 19, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s01.md; docs/courses/math-grade-3/u01-4.md; courses/math-grade-3/u01-4/opener.md; courses/math-grade-3/u01-3/recall-bank.md; courses/math-grade-3/u01-4/fact-strip.md; courses/math-grade-3/u01-4/story-card.md; courses/math-grade-3/u01-4/solution-to-check.md; courses/math-grade-3/u01-4/apron-order.md; courses/math-grade-3/u01-1/record.md; courses/math-grade-3/u01-3/key-facts.md
+ ---
+@@ -26,7 +26,7 @@ Review the Mixed Product Bank for five minutes with totals covered.
+ 
+ **Ask.** [[s01-P19-1]]
+ 
+-Each child fills a Private Fact Strip alone and notes one method. Scan every strip. Reveal only 16, 45 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
++Each child fills a Fact Strip alone and notes one method. Scan every strip. Reveal only 16, 45 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
+ 
+ #### 15 min. Together: Practice with counting strategies
+ 
+diff --git a/courses/math-grade-3/u01-4/d020.md b/courses/math-grade-3/u01-4/d020.md
+index 09533cab5..ce2d163bb 100644
+--- a/courses/math-grade-3/u01-4/d020.md
++++ b/courses/math-grade-3/u01-4/d020.md
+@@ -5,8 +5,8 @@ unit: 1.4
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Mixed Product Bank. Private Fact Strip. Turnable Dot Array. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Blank graph and array grids (one sheet of grid paper per child). Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
+-print: One student page and half slip per child. Mixed Product Bank (student). Private Fact Strip (student). Turnable Dot Array (pair). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
++materials: Mixed Product Bank. Fact Strip. Turnable Dot Array. Unit 1 Evidence Record. Large paper squares or counters. Pencils and paper edges. Blank graph and array grids (one sheet of grid paper per child). Private half slips. Teacher Key for Mixed Products. Scrap paper for boards.
++print: One student page and half slip per child. Mixed Product Bank (student). Fact Strip (student). Turnable Dot Array (pair). Unit 1 Evidence Record (teacher). Teacher Key for Mixed Products (teacher).
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 1, lesson 20, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s01.md; docs/courses/math-grade-3/u01-4.md; courses/math-grade-3/u01-4/opener.md; courses/math-grade-3/u01-3/recall-bank.md; courses/math-grade-3/u01-4/fact-strip.md; courses/math-grade-3/u01-4/turnable-array.md; courses/math-grade-3/u01-1/record.md; courses/math-grade-3/u01-3/key-facts.md
+ ---
+@@ -26,7 +26,7 @@ Review the Mixed Product Bank for five minutes with totals covered.
+ 
+ **Ask.** [[s01-P20-1]]
+ 
+-Each child fills a Private Fact Strip alone and notes one method. Scan every strip. Reveal only 20, 15 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
++Each child fills a Fact Strip alone and notes one method. Scan every strip. Reveal only 20, 15 and 60 from the teacher key after first marks. Have children check privately. Point out a missed jump and check again. Note memory, efficient strategy or counting privately where observed. No race or public scores.
+ 
+ Review grade 2 tens and ones for five minutes.
+ 
+diff --git a/courses/math-grade-3/u01-4/fact-strip.md b/courses/math-grade-3/u01-4/fact-strip.md
+index a00533cb5..1e855d303 100644
+--- a/courses/math-grade-3/u01-4/fact-strip.md
++++ b/courses/math-grade-3/u01-4/fact-strip.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Supply three facts from the day 14 bank. Use Teacher Key for Mixed Products after first marks. A learner may draw or write the pair pattern in Practice on day 15. Keep memory, efficient strategy and counting as private method notes.
+ ---
+-# Private Fact Strip
++# Fact Strip
+ 
+ | Groups | In each | Total |
+ | :-- | :-- | :-- |
+diff --git a/docs/courses/math-grade-3/u01-4.md b/docs/courses/math-grade-3/u01-4.md
+index 036763a2b..bbabd938b 100644
+--- a/docs/courses/math-grade-3/u01-4.md
++++ b/docs/courses/math-grade-3/u01-4.md
+@@ -64,7 +64,7 @@ Use paper already in the room for boards, grids and slips. No purchase is needed
+ 
+ **Fluency.** I can find totals for groups of two, five and ten.
+ 
+-- **10 min. Warm-up.** For five minutes each child writes 8 + 8 = 16 and shows why two eights can be paired. Scan all drawings for no leftovers. Then take five minutes for mixed retrieval on the Private Fact Strip. Check seven pairs, three fives and six tens for 14, 15 and 60. Give private feedback.
++- **10 min. Warm-up.** For five minutes each child writes 8 + 8 = 16 and shows why two eights can be paired. Scan all drawings for no leftovers. Then take five minutes for mixed retrieval on the Fact Strip. Check seven pairs, three fives and six tens for 14, 15 and 60. Give private feedback.
+ - **15 min. Together: Count whole groups.** Revisit the Mixed Product Bank. Skip-count to fill partial strips for eight pairs and five fives. Show: boards. Scan each total for 16 and 25. Trace one known group per jump if a child added the factors. Compare the sketches for seven pairs and eight pairs.
+ - **24 min. On your own: Return and fact strip.** Give E14 cues for five minutes. Pull D and E for five minutes each on four fourteens. Children complete their strip and sketch or write what happens when one more pair joins an even collection. Look for a rise of two with every object still paired. Rebuild a missed double with paper squares.
+ - **6 min. Partners: Practice.** Each partner traces the added pair in a sketch and explains why the new total is even. Keep individual fact records private.

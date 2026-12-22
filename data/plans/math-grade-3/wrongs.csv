@@ -39,10 +39,10 @@ s01-X20,Both have 17 dots.,8+9,17,D,Uses the sum of the factors in place of the 
 s01-X20,The turn makes 9 rows of 9.,9*9,81,E,Uses the new group count as the new group size.
 s01-E1a,20 marks for drawing under a key of five.,20/1,20,A,A mark is counted as a single choice.
 s01-E1b,"Equal ticks read 0, 10, 20, 40.",,,B,Treats equal spaces as different numerical steps.
-s01-E2a,6,(28-16)/2,6,A,Treats each interval as one.
-s01-E2a,44,28+16,44,C,Adds the compared counts instead of finding the gap.
-s01-E2d,11,(28+10-16)/2,11,A,Treats each interval as one.
-s01-E2d,54,28+10+16,54,C,Adds the compared counts instead of finding the gap.
+s01-E2a,3,(18-12)/2,3,A,Treats each interval as one.
+s01-E2a,30,18+12,30,C,Adds the compared counts instead of finding the gap.
+s01-E2d,6,(18+6-12)/2,6,A,Treats each interval as one.
+s01-E2d,36,18+6+12,36,C,Adds the compared counts instead of finding the gap.
 s01-E3a,11,7+4,11,D,Adds the factors.
 s01-E3b,Seven loose tiles beside four loose tiles.,,,D,"Describes two amounts to add, not equal groups."
 s01-E3b,Four trays hold seven tiles each.,,,E,Reverses number of groups and group size relative to the ordered product.
@@ -63,7 +63,1780 @@ s01-P22-G,Both counts are 21.,6+15,21,D,Adds factors instead of counting the obj
 s01-P22-G,15 rows of 15 after turning.,,,E,Uses the new number of rows as the row size.
 s01-P19a,Five loose pencils beside six loose pencils.,,,D,Two amounts are joined where equal groups are needed.
 s01-P19b,"Rows with 5, 7, 6, 6 and 6 objects.",5+7+3*6,30,F,Keeps the total but uses unequal rows.
-s01-E2b,13,(36-10)/2,13,A,Treats each interval as one.
-s01-E2b,46,36+10,46,C,Adds the compared counts instead of finding the gap.
-s01-E2c,9,(36+10-28)/2,9,A,Treats each interval as one.
-s01-E2c,74,36+10+28,74,C,Adds the compared counts instead of finding the gap.
+s01-E2b,9,(24-6)/2,9,A,Treats each interval as one.
+s01-E2b,30,24+6,30,C,Adds the compared counts instead of finding the gap.
+s01-E2c,6,(24+6-18)/2,6,A,Treats each interval as one.
+s01-E2c,48,24+6+18,48,C,Adds the compared counts instead of finding the gap.
+s01-P1-1,"Drawing and cards, one request.",,,x,The two labels differ.
+s01-P1-2,9 requests.,8+1,9,x,Counts one extra mark.
+s01-P1-3,How many more for puzzles? 14.,8+6,14,C,Joins both counts to find a difference.
+s01-P1-4,0 and 5.,0|1+2+1+1,0|5,B,"Labels the four equal steps 1, 3, 4, 5."
+s01-P1-5,3 requests.,2+1,3,x,Counts the starting tick.
+s01-P1-6,How many games did one child play?,,,x,Neither graph identifies players.
+s01-P2-1,95 and 105.,90+5|100+5,95|105,x,Continues the second count by fives too.
+s01-P2-2,3 + 4 = 7.,3+4,7,D,Adds the row count to the size of one row.
+s01-P2-3,"10 clasps, 3 hinges and 5 latches.",12-2,10,x,Drops two loose clasp strokes.
+s01-P2-4,18.,17+1,18,B,Skips a label in equal steps.
+s01-P2-5,29 spaces.,17+12,29,C,Combines the two lengths.
+s01-P2-6,"12, 3 and 4 marks.",5-1,4,x,Drops a latch.
+s01-P2-7,"Bars start at 1 and stop at 12, 3 and 5.",,,x,Counts the first tick as a space.
+s01-P2-8,17 clasps.,12+5,17,C,Adds the lengths.
+s01-P2-9,65 and 75.,60+5|70+5,65|75,x,Uses five for both jumps.
+s01-P2-10,2 + 3 = 5.,2+3,5,D,Adds number of rows and row size.
+s01-P3-1,1 and 3.,,,x,Treats the first space as already counted at the start.
+s01-P3-2,3 circles.,1+1+1,3,A,Counts marks alone.
+s01-P3-3,3 circles.,1+1+1,3,E,Reports how many dots there are.
+s01-P3-4,20.,19+1,20,B,Skips a number on a unit step.
+s01-P3-5,6 squares.,6,6,A,Counts marks by ones.
+s01-P3-6,5 triangles.,5,5,A,Counts dots by ones.
+s01-P3-7,"1, 2, 3, 4.",1|2|3|4,1|2|3|4,A,Counts every dot as one.
+s01-P3-8,"3, 6, 9.",3|3+3|3+3+3,3|6|9,E,Uses the number of dots sketched as the count per dot.
+s01-P4-1,"3, 6 and 5 shapes.",3|6|5,3|6|5,E,Lists marks per row instead of shapes per mark.
+s01-P4-2,"3, 2 and 1.",3|2|1,3|2|1,A,Counts each dot as a design.
+s01-P4-3,16 dots.,16,16,A,Treats one swirl as a whole dot.
+s01-P4-4,15 objects.,15,15,A,Counts a whole pair as one object.
+s01-P4-5,15 objects.,15,15,E,Reports how many pairs there are.
+s01-P4-6,22 and 8 dots.,22|8,22|8,A,Uses one mark per design.
+s01-P4-7,Each zigzag dot shows 11 designs.,22/2,11,E,Confuses the number of marks and the key.
+s01-P4-8,7 designs.,11-4,7,A,Counts the unmatched dots without expanding the pairs.
+s01-P5-1,1 design.,1,1,A,Reads one dot as a single design.
+s01-P5-2,At the tick for 20.,,,B,Treats the whole interval of ten as a step of five.
+s01-P5-3,8 designs.,8,8,A,Reads the number of dots as the design count.
+s01-P5-4,13 objects.,13,13,A,Counts one per dot.
+s01-P5-5,13 objects.,13,13,E,Reports the number of groups.
+s01-P5-6,Eight intervals ending at 18 after skipping 6.,7*2+4,18,B,Changes one step from two to four.
+s01-P5-7,Ends at 11 designs.,11,11,A,Counts the dots by ones.
+s01-P5-8,4 designs in each of four spaces.,4*4,16,E,Uses the number of marks as the value of one.
+s01-P6-1,Eight steps mean 8 designs.,8,8,A,Counts intervals by ones.
+s01-P6-2,5 pieces.,5,5,A,Counts marks as pieces.
+s01-P6-3,50 pieces.,8*5+10,50,B,Skips one five on equal steps.
+s01-P6-4,At 5 pieces on both scales.,5,5,A,Counts five intervals by ones on the first grid and carries that count across.
+s01-P6-5,Labels the fifth ten-step tick 45.,,,B,Changes the last step to five.
+s01-P6-6,Neither fits because I need 45 spaces.,45,45,A,Counts each space as one piece.
+s01-P7-1,15 squares.,9+6,15,C,Combines the two trays.
+s01-P7-2,Both ask for a total.,,,x,Treats comparison words as a request to join.
+s01-P7-3,16 and 10.,16|10,16|10,A,Counts intervals instead of pieces.
+s01-P7-4,10 matched and 6 extra.,10|6,10|6,A,Counts single spaces.
+s01-P7-5,4 pieces.,4,4,A,Treats intervals as single pieces.
+s01-P7-6,85 and 86.,84+1|84+2,85|86,B,Uses two ones then a jump of four.
+s01-P7-7,52 strips.,32+20,52,C,Adds both quantities.
+s01-P7-8,6 tabs.,16-10,6,A,Counts spaces in the gap.
+s01-P8-1,20 squares.,7+5+8,20,C,Adds yellow to the joined count.
+s01-P8-2,3 and 5.,3|5,3|5,A,Reads spaces as objects.
+s01-P8-3,8 pieces.,3+5,8,A,Combines interval counts.
+s01-P8-4,20 spaces.,76-56,20,x,Gives objects instead of spaces.
+s01-P8-5,10 objects.,(76-56)/2,10,A,Treats the extra intervals as single objects.
+s01-P8-6,85 pieces.,45+15+25,85,C,Adds the combined count to clips.
+s01-P8-7,How many more clips? 1 more.,9-8,1,A,Counts the extra space as one object.
+s01-P4-8,30 designs.,22+8,30,C,Finds the combined count rather than the excess.
+s01-P3-2,9 circles.,3*3,9,E,Uses the three marks as the number represented by each.
+s01-P8-5,132 objects.,76+56,132,C,Adds both lengths rather than using the extras.
+s01-P9-1,One dot.,,,A,Counts a mark as one object.
+s01-P9-2,Six in each heap.,,,E,Labels a heap with the number of heaps.
+s01-P9-2,"Three sevens, two sixes and a nine called equal.",7*3+6*2+9,42,F,The same total can hide unequal sizes.
+s01-P9-3,5 dots.,8-3,5,A,Counts extra marks.
+s01-P9-3,22 dots.,(8+3)*2,22,C,Joins the counts instead of comparing.
+s01-P9-4,Five groups marked five in each.,,,E,Puts the group count inside a group.
+s01-P9-5,I add five for each of the five heaps.,,,E,Uses the group count as the addend.
+s01-P10-1,13 squares.,8+5,13,C,Combines the counts.
+s01-P10-2,4 slips per envelope.,,,E,Confuses envelope count with the amount in each.
+s01-P10-3,6 in each of the 6 groups.,,,E,Uses the group count as the size.
+s01-P10-3,Calls two groups of 2 and 4 equal.,,,F,Lets a short group offset a long one.
+s01-P10-4,5 strips per bundle.,,,E,Uses the bundle count as a size.
+s01-P10-5,6 clips in each jar.,,,E,Reads the number of jars as the size.
+s01-P11-1,8 parts of 4.,,,E,Reverses the two labels.
+s01-P11-2,Two parts of four.,,,E,Switches group count and size.
+s01-P11-3,8 in each of the 8 groups.,,,E,Uses the group count as the size.
+s01-P11-3,Calls two groups of 3 and 5 equal.,,,F,Lets a short group offset a long one.
+s01-P11-4,Two flags with four stripes each.,,,E,Reverses story roles.
+s01-P11-5,8 beats.,3+5,8,D,Adds the drum count to beats per drum.
+s01-P12-1,Four in each group.,,,E,Uses group count for the size.
+s01-P12-2,13 more dots.,13,13,x,Ignores the seven already shown.
+s01-P12-3,4 in each of the 4 groups.,,,E,Uses the group count as the size.
+s01-P12-3,17 in all.,4+13,17,D,Adds the factors.
+s01-P12-4,15 tiles.,2+13,15,D,Adds packet count and size.
+s01-P13-1,15 tiles.,2+13,15,D,Adds the group count and size.
+s01-P13-2,A box over one part.,,,x,Marks one known part as the unknown.
+s01-P13-3,2 in each of the 2 groups.,,,E,Uses the group count as the size.
+s01-P13-3,19 in all.,2+17,19,D,Adds the factors.
+s01-P13-4,5 + 9 = □.,5+9,14,D,Adds factors.
+s01-P13-5,The equal sign tells us to do the next step.,,,x,Does not connect both sides to equal amounts.
+s01-P14-1,9 dots.,9,9,x,Reads only one part.
+s01-P14-2,9 for the first entry.,7+2,9,D,Adds the two factors.
+s01-P14-3,Add just one mark.,,,x,Adds one object instead of one pair.
+s01-P14-4,5 in each of the 5 groups.,,,E,Uses the group count as the size.
+s01-P14-4,17 in all.,5+12,17,D,Adds the factors.
+s01-P14-5,9 sheets.,2+7,9,D,Adds the group count and size.
+s01-P14-6,16 tags.,6+10,16,D,Adds the group count and size.
+s01-P14-7,11 disks.,3+8,11,D,Adds the group count and size.
+s01-P15-1,10 because two plus eight is ten.,2+8,10,D,Adds the factors instead of doubling eight.
+s01-P15-1,Two in each of the two groups.,,,E,Uses the number of groups as their size.
+s01-P15-2,"9, 8, 16.",7+2|3+5|6+10,9|8|16,D,Adds each group count to its group size.
+s01-P15-3,10 and 10.,8+2|5+5,10|10,D,Adds each pair of factors.
+s01-P15-4,4 in each of the 4 groups.,,,E,Uses the group count as the size.
+s01-P15-4,18 in all.,4+14,18,D,Adds the factors.
+s01-P15-5,"It increases by two, so one object is left over.",,,x,Loses a partner when adding a pair.
+s01-P16-1,"10, 10, 16.",8+2|5+5|6+10,10|10|16,D,Adds each group count to its group size.
+s01-P16-2,"Four across, six down.",,,E,Swaps a row count and a row size.
+s01-P16-2,"Calls 5, 6, 6 and 7 equal rows.",5+6+6+7,24,F,Keeps the total but loses equal groups.
+s01-P16-3,2 in each of the 2 groups.,,,E,Uses the group count as the size.
+s01-P16-3,21 in all.,2+19,21,D,Adds the factors.
+s01-P16-4,10 objects.,4+6,10,D,Adds row count and row size.
+s01-P16-5,Four columns of six.,,,E,Names the rows as columns.
+s01-P17-1,"12, 14, 16.",10+2|9+5|6+10,12|14|16,D,Adds each group count to its group size.
+s01-P17-2,8 rows of 5.,,,E,Reverses the narrated groups.
+s01-P17-3,3 in each of the 3 rows.,,,E,Uses the group count as the size.
+s01-P17-3,Calls two rows of 15 and 17 equal.,,,F,Lets a short group offset a long one.
+s01-P17-4,3 rows of 7.,,,E,Reverses the narrated groups.
+s01-P17-5,6 rows of 3.,,,E,Reverses the narrated groups.
+s01-P18-1,"9, 10, 16.",7+2|5+5|6+10,9|10|16,D,Adds each group count to its group size.
+s01-P18-2,10 dots.,5+5,10,D,Adds the factors.
+s01-P18-3,4 in each of the 4 rows.,,,E,Uses the group count as the size.
+s01-P18-3,Calls two rows of 16 and 18 equal.,,,F,Lets a short group offset a long one.
+s01-P18-4,Ten rows of six.,,,E,Switches the assigned row count and row size.
+s01-P18-5,"1, 2, 3, 4, 5, 6.",,,x,Counts rows instead of dots in the running total.
+s01-P19-1,"10, 14, 16.",8+2|9+5|6+10,10|14|16,D,Adds each group count to its group size.
+s01-P19-2,14 and 16.,9+5|6+10,14|16,D,Adds each pair of factors.
+s01-P19-3,The jumps add nine each time for nine fives.,,,E,Uses group count as jump size.
+s01-P19-4,5 in each of the 5 groups.,,,E,Uses the group count as the size.
+s01-P19-4,23 in all.,5+18,23,D,Adds the factors.
+s01-P19-5,Each packet holds two tiles.,,,E,Uses the number of packets as the packet size.
+s01-P20-1,"12, 8, 16.",10+2|3+5|6+10,12|8|16,D,Adds each group count to its group size.
+s01-P20-2,29 from combining only the ones with 26.,26+3,29,x,Leaves out the ten in thirteen.
+s01-P20-3,The row turns into a row of six across.,,,x,Does not track the direction change.
+s01-P20-4,2 in each of the 2 groups.,,,E,Uses the group count as the size.
+s01-P20-4,43 in all.,2+41,43,D,Adds the factors.
+s01-P20-5,10 in each view.,4+6,10,D,Adds row count and size.
+s01-P20-6,The new column has four dots because four columns are showing.,,,E,Uses group count for size.
+s01-P22-1,"9, 14, 16.",7+2|9+5|6+10,9|14|16,D,Adds each pair of factors.
+s01-P22-2,6 objects.,6*1,6,A,Treats one mark as one object.
+s01-P22-3,One object.,1*1,1,A,Reads a space as one object despite the given scale.
+s01-P22-4,"5, 10, 20.",1*5|2*5|2*5+10,5|10|20,B,Doubles the third increment.
+s01-P22-5,154 for the gap.,86+68,154,C,Adds the two lengths instead of finding their difference.
+s01-P22-6,170 objects.,86+68+16,170,C,Adds the joined count to the longer bar.
+s01-P22-7,15 objects.,8+7,15,D,Adds the two factors.
+s01-P22-8,All rows are equal because the total is 56.,6*7+6+8,56,F,Treats the same total as proof of equal rows.
+s01-P22-9,Eight dots in one row.,,,E,Confuses row count with row size.
+s01-P22-10,Eight dots in the new column.,,,E,Uses the original row count as the length of the traced row.
+s02-X23,"Equal, ignoring the bare tail.",,,B,Accepts a covering with a gap as an area measure.
+s02-X23,"Finch, counting its wing twice.",,,C,Counts an overlapped region twice.
+s02-X24,18 with a gap.,19-1,18,B,Accepts a covering with a gap as an area measure.
+s02-X24,20 with a stack.,19+1,20,C,Counts an overlapped region twice.
+s02-X24,19 units long.,,,A,Reports an area in length units.
+s02-X25,24 each from corners.,8+8+5+3,24,D,Counts grid intersection points instead of squares.
+s02-X25,13 and 14 units long.,,,A,Reports an area in length units.
+s02-X26,20 square units.,17+3,20,E,Adds adjacent side lengths to find rectangular area.
+s02-X26,72 corners.,4*18,72,D,Counts grid intersection points instead of squares.
+s02-X27,"Enough, 26 square units.",3+23,26,E,Adds adjacent side lengths to find rectangular area.
+s02-X27,69 units long.,,,A,Reports an area in length units.
+s02-X28,34 corners.,9+9+8+8,34,D,Counts grid intersection points instead of squares.
+s02-X28,17 centimeters.,,,A,Reports an area in length units.
+s02-X29,4 with a gap.,5-1,4,B,Accepts a covering with a gap as an area measure.
+s02-X29,5 meters.,,,A,Reports an area in length units.
+s02-X30,26 square inches.,22+4,26,E,Adds adjacent side lengths to find rectangular area.
+s02-X30,88 inches.,,,A,Reports an area in length units.
+s02-X31,21 square centimeters.,14+7,21,E,Adds adjacent side lengths to find rectangular area.
+s02-X31,98 centimeters.,,,A,Reports an area in length units.
+s02-X32,"Yes, 34 square feet.",31+3,34,E,Adds adjacent side lengths to find rectangular area.
+s02-X32,"No, 93 feet.",,,A,Reports an area in length units.
+s02-X33,18 square units.,9+9,18,E,Adds adjacent side lengths to find rectangular area.
+s02-X33,81 units long.,,,A,Reports an area in length units.
+s02-X34,17 from the base alone.,17*1,17,F,Reports only one rectangular part's area for a composite figure.
+s02-X34,65 with overlap.,17+12*4,65,C,Counts an overlapped region twice.
+s02-X35,45 from the stem only.,15*3,45,F,Reports only one rectangular part's area for a composite figure.
+s02-X35,83 with overlap.,23+15*4,83,C,Counts an overlapped region twice.
+s02-X36,75 for the base alone.,25*3,75,F,Reports only one rectangular part's area for a composite figure.
+s02-X36,91 centimeters.,,,A,Reports an area in length units.
+s02-E1a,Area 1 inch.,,,A,Reports an area in length units.
+s02-E1b,Gaps are fine.,,,B,Accepts a covering with a gap as an area measure.
+s02-E2a,16 corners.,4*4,16,D,Counts grid intersection points instead of squares.
+s02-E2b,8 tiles measure it all.,9-1,8,B,Accepts a covering with a gap as an area measure.
+s02-E2c,10 square units.,9+1,10,C,Counts an overlapped region twice.
+s02-E3a,15 corners.,5*3,15,D,Counts grid intersection points instead of squares.
+s02-E3a,8 centimeters.,,,A,Reports an area in length units.
+s02-E3b,32 corners.,8*4,32,D,Counts grid intersection points instead of squares.
+s02-E3c,12 corners.,4*3,12,D,Counts grid intersection points instead of squares.
+s02-E3d,8 corners.,4*2,8,D,Counts grid intersection points instead of squares.
+s02-E3e,16 corners.,8*2,16,D,Counts grid intersection points instead of squares.
+s02-E4a,One cell left bare.,,,B,Accepts a covering with a gap as an area measure.
+s02-E4b,14 square units.,8+6,14,E,Adds adjacent side lengths to find rectangular area.
+s02-E4c,Adding sides counts all the squares.,,,E,Adds adjacent side lengths to find rectangular area.
+s02-E5a,16 square feet.,7+9,16,E,Adds adjacent side lengths to find rectangular area.
+s02-E5a,63 feet.,,,A,Reports an area in length units.
+s02-E5b,13 square units.,5+8,13,E,Adds adjacent side lengths to find rectangular area.
+s02-P36-1,Overlapping base and full left column.,,,C,Counts an overlapped region twice.
+s02-E6a,Overlapping base and full left column.,,,C,Counts an overlapped region twice.
+s02-P36-2,Labels both the full base and full left column across their shared patch.,,,C,Counts an overlapped region twice.
+s02-E6b,Labels both the full base and full left column across their shared patch.,,,C,Counts an overlapped region twice.
+s02-P36-3,Only 28 for the bottom of a two-part horizontal split.,7*4,28,F,Reports only one rectangular part's area for a composite figure.
+s02-E6c,Only 28 for the bottom of a two-part horizontal split.,7*4,28,F,Reports only one rectangular part's area for a composite figure.
+s02-P36-4,46 from overlapping intact base and column.,7*4+3*6,46,C,Counts an overlapped region twice.
+s02-P36-4,28 for the base alone.,7*4,28,F,Reports only one rectangular part's area for a composite figure.
+s02-E6d,46 from overlapping intact base and column.,7*4+3*6,46,C,Counts an overlapped region twice.
+s02-E6d,28 for the base alone.,7*4,28,F,Reports only one rectangular part's area for a composite figure.
+s02-P38-1c,1 centimeter.,,,A,Uses the length of an edge for the area of the striped face.
+s02-P38-1d,A works even with a gap.,,,B,Accepts A although the white patch in the right arm is bare.
+s02-P38-2a,11 units long.,,,A,Reports an area in length units.
+s02-P38-2gap,10 tiles are enough.,,,B,Accepts a covering with a gap as an area measure.
+s02-P38-2whygap,10 tiles are enough.,,,B,Accepts a covering with a gap as an area measure.
+s02-P38-2stack,12 squares of area.,,,C,Counts an overlapped region twice.
+s02-P38-2whystack,12 squares of area.,,,C,Counts an overlapped region twice.
+s02-P38-31,24 counting the crossing twice.,12+12,24,C,Counts an overlapped region twice.
+s02-P38-31,23 units long.,,,A,Reports an area in length units.
+s02-P38-32,24 counting the crossing twice.,12+12,24,C,Counts an overlapped region twice.
+s02-P38-32,23 units long.,,,A,Reports an area in length units.
+s02-P38-33,24 counting the crossing twice.,12+12,24,C,Counts an overlapped region twice.
+s02-P38-33,23 units long.,,,A,Reports an area in length units.
+s02-P38-34,24 counting the crossing twice.,12+12,24,C,Counts an overlapped region twice.
+s02-P38-34,23 units long.,,,A,Reports an area in length units.
+s02-P38-35,24 counting the crossing twice.,12+12,24,C,Counts an overlapped region twice.
+s02-P38-35,23 units long.,,,A,Reports an area in length units.
+s02-P38-4a,One square left bare.,,,B,Accepts a covering with a gap as an area measure.
+s02-P38-4b,66 units long.,,,A,Reports an area in length units.
+s02-P38-4c,25 from adding sides.,22+3,25,E,Adds adjacent side lengths to find rectangular area.
+s02-P38-4d,Adding both edges counts the tiles.,,,E,Adds adjacent side lengths to find rectangular area.
+s02-P38-5a,24 square feet.,5+19,24,E,Adds adjacent side lengths to find rectangular area.
+s02-P38-5b,One cell missing from the cover.,,,B,Accepts a covering with a gap as an area measure.
+s02-P38-5d,39 from adding sides.,2+37,39,E,Adds adjacent side lengths to find rectangular area.
+s02-P38-6a,Marks overlapping full base and left column.,,,C,Counts an overlapped region twice.
+s02-P38-6b,18 by 1 and 11 by 3 with overlap.,,,C,Counts an overlapped region twice.
+s02-P38-6c,Only 18 × 1.,,,F,Reports only one rectangular part's area for a composite figure.
+s02-P38-6d,18 alone.,,,F,Reports only one rectangular part's area for a composite figure.
+s02-P38-6d,51 including the overlap.,18+11*3,51,C,Counts an overlapped region twice.
+s02-P38-6e,40 units long.,,,A,Reports an area in length units.
+s02-P38-L2,32 from the base alone.,16*2,32,F,Reports only one rectangular part's area for a composite figure.
+s02-P38-L2,40 centimeters.,,,A,Reports an area in length units.
+s02-P23-1,They match despite the bare patch.,,,B,Overlooks the uncovered part.
+s02-P23-2,7 from adding 2 and 5.,2+5,7,x,Uses the row count as an addend.
+s02-P23-3,"12, 14, 16.",10+2|9+5|6+10,12|14|16,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P23-4,The slit is covered.,,,B,Leaves space unmarked.
+s02-P23-4,Counts the shared patch twice.,,,C,Counts the overlap as two patches.
+s02-P23-5,The outlines match.,,,B,Ignores the exposed square.
+s02-P24-1,No patch left.,,,B,Accepts a gap.
+s02-P24-2,"16, 9, 10.",6+10|7+2|5+5,16|9|10,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P24-3,6 units long.,4+2,6,A,Names length for area.
+s02-P24-3,5 square units with a gap.,6-1,5,B,Misses one patch.
+s02-P24-3,7 square units with a stack.,6+1,7,C,Counts one patch twice.
+s02-P24-4,The face covers 1 unit of length.,1,1,A,Uses a length label for a face.
+s02-P24-5,19 square units on the left with a gap.,20-1,19,B,Leaves one patch empty.
+s02-P24-5,15 on the right with one stack.,14+1,15,C,Counts a stacked tile twice.
+s02-P25-1,1 unit long.,1,1,A,Labels a side.
+s02-P25-2,"8, 16, 12.",3+5|6+10|10+2,8|16|12,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P25-3,24 square units.,2*12,24,D,Counts both lines of corners.
+s02-P25-3,11 units long.,11,11,A,Names length.
+s02-P25-4,"12, 18 and 22 square units.",2*6|2*9|2*11,12|18|22,D,Counts vertices on both edges.
+s02-P25-5,"24, 25 and 30 square units.",4*6|5*5|3*10,24|25|30,D,Counts grid corners.
+s02-P26-1,13 units long.,13,13,A,Labels a length.
+s02-P26-2,"8, 9, 16.",3+5|7+2|6+10,8|9|16,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P26-3,20 square units.,7+13,20,E,Adds the two side counts.
+s02-P26-3,112 square units.,8*14,112,D,Counts corners.
+s02-P26-4,13 brackets with 7 squares across.,13|7,13|7,x,Reverses the labels on the given rows.
+s02-P26-5,60 and 52 square units.,5*12|4*13,60|52,D,Counts grid points.
+s02-P26-5,44 and 36 units long.,4*11|3*12,44|36,A,Gives length units.
+s02-P26-6,15 for each.,4+11|3+12,15|15,E,Adds the side counts.
+s02-P27-1,4 + 4 = 8.,4+4,8,x,Misses one row.
+s02-P27-2,"9, 16, 8.",7+2|6+10|3+5,9|16|8,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P27-3,4 across and 19 down.,4|19,4|19,x,Switches roles without turning the grid.
+s02-P27-4,23 square units.,4+19,23,E,Adds adjacent lengths.
+s02-P27-4,76 units long.,4*19,76,A,Uses a length unit.
+s02-P27-5,19 square units.,4+15,19,E,Adds sides instead of equal groups.
+s02-P27-6,17 square units.,5+12,17,E,Adds side lengths.
+s02-P27-6,78 square units.,6*13,78,D,Counts grid points.
+s02-P28-1,"10, 12, 16.",5+5|10+2|6+10,10|12|16,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P28-2,2 centimeters.,1+1,2,x,Counts both marks instead of the space.
+s02-P28-3,22 square inches.,2*11,22,D,Counts vertices.
+s02-P28-3,10 inches.,5+5,10,A,Labels a length.
+s02-P28-4,The inch face covers 1 inch.,1,1,A,Labels the edge twice.
+s02-P28-5,8 square inches.,2+6,8,E,Adds the inch grid sides.
+s02-P28-5,10 paper steps.,2*5,10,A,Names an edge unit.
+s02-P28-5,40 square centimeters.,4*10,40,D,Counts intersections.
+s02-P29-1,1 foot.,1,1,A,Uses a length unit.
+s02-P29-2,"16, 8, 9.",6+10|3+5|7+2,16|8|9,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P29-3,5 square feet with a gap.,6-1,5,B,Leaves one patch uncovered.
+s02-P29-3,6 feet.,6,6,A,Gives the strip length.
+s02-P29-4,27 square feet.,3*9,27,D,Counts grid points.
+s02-P29-4,10 meters.,2*5,10,A,Reports length.
+s02-P29-5,Each large one means 1 meter.,1,1,A,Names only the side.
+s02-P30-1,1 foot.,1,1,A,Names an edge unit.
+s02-P30-2,"9, 10, 16.",7+2|5+5|6+10,9|10|16,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P30-3,6 rows of 5 before turning.,6|5,6|5,x,Reads down instead of across.
+s02-P30-4,11 square units.,5+6,11,E,Adds sides.
+s02-P30-4,30 units long.,5*6,30,A,Uses a length label.
+s02-P30-5,20 for the second outline.,6+14,20,E,Adds the two side lengths instead of counting six rows of fourteen.
+s02-P30-5,75 units long.,5*15,75,A,Labels length.
+s02-P30-5,29 on the first with a hole.,30-1,29,B,Leaves one square uncovered.
+s02-P31-1,"16, 12, 14.",6+10|10+2|9+5,16|12|14,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P31-2,7 centimeters.,6+1,7,x,Counts both endpoint marks.
+s02-P31-3,3 centimeters.,13-10,3,x,Drops the first span.
+s02-P31-4,13 cm across.,12+1,13,x,Counts marks from zero.
+s02-P31-5,20 square centimeters.,8+12,20,E,Adds lengths.
+s02-P31-5,96 centimeters.,8*12,96,A,Labels area as length.
+s02-P31-6,12 cm across.,11+1,12,x,Counts the starting mark.
+s02-P31-7,17 square centimeters.,6+11,17,E,Adds the readings.
+s02-P31-7,66 centimeters.,6*11,66,A,Gives a length.
+s02-P32-1,12 centimeters.,11+1,12,x,Counts the starting mark.
+s02-P32-2,"12, 8, 16.",10+2|3+5|6+10,12|8|16,x,Adds the factors in each fact. Rebuild equal groups.
+s02-P32-3,17 square units.,3+14,17,E,Adds the sides.
+s02-P32-3,42 units long.,3*14,42,A,Treats the area as a length.
+s02-P32-4,11.,6+5,11,E,Adds the two side counts.
+s02-P32-5,20 square units for the second card.,4+16,20,E,Adds side lengths.
+s02-P32-5,55 units long for the third card.,5*11,55,A,Uses a length for area.
+s02-P33-1,Both labels point along one row.,,,x,Distinguish the number of rows from the size of one row.
+s02-P33-2,"11, 11, 14.",9+2|6+5|4+10,11|11|14,x,Adds each pair. Count equal jumps.
+s02-P33-3,16 square units.,8+8,16,E,Adds side counts.
+s02-P33-3,64 units long.,8*8,64,A,Uses a length for area.
+s02-P33-4,12 square units for both.,6+6|7+5,12|12,E,Adds side counts on both frames.
+s02-P33-4,35 units long on the last frame.,7*5,35,A,Labels the area as a length.
+s02-P34-1,9 units long.,1*9,9,A,Labels a length instead of covered squares.
+s02-P34-2,"9, 9, 16.",7+2|4+5|6+10,9|9|16,x,Adds the factors. Rebuild equal groups.
+s02-P34-3,64 square units.,11*2+6*7,64,C,Counts the lower left patch twice.
+s02-P34-3,22 square units.,11*2,22,F,Keeps only the band.
+s02-P34-4,13 for the band.,10+3,13,E,Adds adjacent lengths.
+s02-P34-4,30 square units.,10*3,30,F,Omits the upper piece.
+s02-P34-5,30 units long.,18+12,30,A,Calls an area a length.
+s02-P34-5,38 square units.,9*2+4*5,38,C,Counts the bottom left twice.
+s02-P34-6,Count the squares on both sides again.,,,C,Counts covered patches twice.
+s02-P35-1,Only the bottom band is marked.,,,F,Leaves out the upper rectangle.
+s02-P35-2,"8, 10, 19.",6+2|5+5|9+10,8|10|19,x,Adds the factors. Repeat equal jumps.
+s02-P35-3,49 square units.,12*2+5*5,49,C,Counts the lower left twice.
+s02-P35-3,25 square units.,5*5,25,F,Keeps only the left square.
+s02-P35-4,65 square units.,10*3+7*5,65,C,Uses the whole band and the whole left part together.
+s02-P35-4,30 square units.,10*3,30,F,Counts only the band.
+s02-P35-5,24 square units.,8*3,24,F,Gives the first vertical block only.
+s02-P36-6,15 cm.,11+4,15,x,Adds the known part to the whole. Align the ends.
+s02-P36-7,13 square centimeters.,13*1,13,F,Counts only the band.
+s02-P36-7,28 square centimeters.,13+5*3,28,C,Counts the shared five squares twice.
+s02-P36-8,30 square centimeters.,15*2,30,F,Omits the upright.
+s02-P36-9,60 square centimeters.,14*2+8*4,60,C,Counts the lower left twice.
+s02-P36-facts,"8, 9, 17.",6+2|4+5|7+10,8|9|17,x,Adds factors. Rebuild equal groups.
+s02-P38-1,"6, 12, 13.",4+2|7+5|3+10,6|12|13,x,Adds factors. Repeat equal jumps.
+s02-P38-2,One edge marked as the area.,,,A,Uses a length for area.
+s02-P38-3,28 square units.,14*2,28,D,Counts the corners.
+s02-P38-4,12 tiles are enough.,13-1,12,B,Accepts a gap.
+s02-P38-5,14 squares of area.,13+1,14,C,Counts one patch twice.
+s02-P38-6,14 square units.,3+11,14,E,Adds adjacent lengths.
+s02-P38-7,17 units.,11+6,17,x,Adds the part to the whole.
+s02-P38-8,33 square units.,3*11,33,F,Keeps only the larger piece.
+s03-X39,178,100+70+8,178,G,Switches hundreds and tens.
+s03-X40,422,158+274-10,422,A,Drops the new ten.
+s03-X41,"15 tens give only 50, so 554.",398+256-100,554,A,Loses the hundred.
+s03-X42,414,185+239-10,414,A,Omits the new ten.
+s03-X43,Keep only two ones from 12 to get 512.,347+175-10,512,A,Omits the new ten.
+s03-X44,771,597+184-10,771,A,Drops a ten.
+s03-X45,Take smaller from larger in each place for 184.,100+80+4,184,B,Reverses two places.
+s03-X46,Six strips and 325.,500+60+13-248,325,C,Keeps the opened ten.
+s03-X47,14 tens,4+10,14,C,Keeps the opened ten.
+s03-X48,All ten tens remain.,,,C,Ignores the donation to ones.
+s03-X49,593,500+90+3,593,B,Reverses tens and ones.
+s03-X49,417,801+10-394,417,C,Keeps the opened ten.
+s03-X50,800,,,E,Always takes the lower hundred.
+s03-X51,800,,,D,Uses hundreds.
+s03-X51,760,,,E,Always takes the lower ten.
+s03-X52,900,,,D,Rounds hundreds.
+s03-X52,920,,,E,Always selects the lower ten.
+s03-X53,Start at 620 because only lower tens win.,,,E,Excludes valid inputs.
+s03-X53,615 is closer to 620.,,,F,Calls an equal distance shorter.
+s03-X54,271,613-342,271,H,Omits the second class.
+s03-X55,Only the two colors joined.,,,H,Omits removal.
+s03-X56,b = 279,447-168,279,H,Stops after giving bookmarks away.
+s03-X57,215,368-153,215,H,Reports the second display alone.
+s03-E1a,315,268+157-110,315,A,Drops both new units.
+s03-E1b,603,497+206-100,603,A,Loses the new hundred.
+s03-E1c,444,400+40+4,444,B,Reverses smaller places.
+s03-E1d,335,603+10-278,335,C,Keeps an opened ten.
+s03-E2b,280,,,E,Always takes the lower ten.
+s03-E2e,500,,,D,Changes to hundreds.
+s03-E2j,740 is closer.,,,F,Calls the upper ten closer at a tie.
+s03-E2k,700 is closer.,,,F,Calls the upper hundred closer at a tie.
+s03-P59-a,613,389+234-10,613,A,Drops a ten.
+s03-P59-b,456,400+50+6,456,B,Reverses two places.
+s03-P59-b,354,702+10-358,354,C,Retains a ten.
+s03-P59-bs,638,864+10-236,638,C,Keeps a ten.
+s03-P59-c2,700,,,D,Changes place.
+s03-P59-c4,800,,,E,Always goes down.
+s03-P59-c7,900 is closer.,,,F,Denies the tie.
+s03-P59-h,499,317+182,499,H,Stops after the gain.
+s03-P39-1,476 for the second.,400+70+6,476,A,Drops ten of the sixteen ones.
+s03-P39-2,532 from 500 + 30 + 2.,500+30+2,532,G,Swaps the first two places.
+s03-P39-3,117,243-126,117,x,Subtracts instead of joining.
+s03-P39-4,805,574+231,805,x,Joins instead of removing.
+s03-P39-5,64,46+28-10,64,A,Omits the new ten.
+s03-P39-6,5,8+7-10,5,A,Counts only the ones outside the completed ten.
+s03-P39-7,"10, 13, 11.",8+2|3+10|6+5,10|13|11,x,Adds the factors. Trace one full row per group.
+s03-P39-8,325,300+20+5,325,G,Swaps tens and ones.
+s03-P39-9,642,6*100+4*10+2,642,G,Trades headings instead of units.
+s03-P39-10,472,400+60+12,472,C,Keeps all six strips after opening one.
+s03-P40-1,"15, 6, 13.",5+10|4+2|8+5,15|6|13,x,Adds the factors. Trace one full row per group.
+s03-P40-2,53,36+27-10,53,A,Drops the extra ten.
+s03-P40-3,Eight pairs cover all 18.,,,x,Stops after 16 marks.
+s03-P40-4,454,318+146-10,454,A,Omits the new ten.
+s03-P40-5,Each sum increases by two.,,,x,Changes both parts.
+s03-P40-6,642,600+40+2,642,G,Switches hundreds and tens.
+s03-P40-7,325,300+20+5,325,G,Switches hundreds and tens.
+s03-P40-8,581,419+172-10,581,A,Drops the new ten.
+s03-P40-9,321 tags.,,,x,Reports the part removed.
+s03-P41-1,"12, 8, 18.",7+5|6+2|8+10,12|8|18,x,Adds the factors. Trace one full row per group.
+s03-P41-2,50,5*10,50,x,Counts both end marks and all marks between.
+s03-P41-3,383,254+139-10,383,A,Loses a ten in the ones sum.
+s03-P41-4,438,138+300,438,x,Adds one without taking it from 138.
+s03-P41-5,461,326+145-10,461,A,Loses the composed ten.
+s03-P41-6,372,247+135-10,372,A,Loses the composed ten.
+s03-P41-7,465,328+147-10,465,A,Drops a new ten.
+s03-P41-8,442,383+159-100,442,A,Drops a hundred.
+s03-P42-1,"14, 14, 8.",4+10|9+5|6+2,14|14|8,x,Adds the factors. Trace one full row per group.
+s03-P42-2,465,328+147-10,465,A,Records only the five singles.
+s03-P42-3,373,245+138-10,373,A,Drops the traded ten.
+s03-P42-4,543,356+287-100,543,A,Drops the new hundred.
+s03-P42-5,461,326+145-10,461,A,Loses the composed ten.
+s03-P42-6,484,338+156-10,484,A,Loses the composed ten.
+s03-P42-7,386,229+167-10,386,A,Omits the ten from sixteen ones.
+s03-P42-8,519,376+243-100,519,A,Drops the grid made from strips.
+s03-P43-1,"11, 15, 12.",9+2|5+10|7+5,11|15|12,x,Adds the factors. Trace one full row per group.
+s03-P43-2,10,10*1,10,x,Reads a group of strips as singles.
+s03-P43-3,372,263+119-10,372,A,Leaves the ten out.
+s03-P43-4,"74, 76, 78.",41+33|42+34|43+35,74|76|78,x,Increases both addends.
+s03-P43-5,543,356+287-100,543,A,Loses the composed hundred.
+s03-P43-6,616,265+451-100,616,A,Loses the composed hundred.
+s03-P43-7,372,249+133-10,372,A,Drops the new ten.
+s03-P43-8,"74, 74, 74.",41+33|41+33|41+33,74|74|74,x,Treats the whole as fixed.
+s03-P44-1,"13, 17, 5.",8+5|7+10|3+2,13|17|5,x,Adds the factors. Trace one full row per group.
+s03-P44-2,1 in the ones column.,1*1,1,G,Puts the mark one place too far right.
+s03-P44-3,543,356+287-100,543,A,Loses the new hundred.
+s03-P44-4,461,326+145-10,461,A,Loses the composed ten.
+s03-P44-5,403,257+156-10,403,A,Loses the composed ten.
+s03-P44-6,613,426+197-10,613,A,Loses the new ten.
+s03-P44-7,672,519+163-10,672,A,Loses the new ten.
+s03-P44-8,683,455+238-10,683,A,Loses the new ten.
+s03-P45-1,421,943-521-1,421,x,Takes one extra single.
+s03-P45-2,437,400+30+7,437,B,Reverses places instead of opening a group.
+s03-P45-3,"16, 9, 11.",6+10|4+5|9+2,16|9|11,x,Adds the factors. Trace one full row per group.
+s03-P45-4,26,516-400-90,26,x,Stops before the last jump.
+s03-P45-5,516,493+7+16,516,x,Reads the final stop as the distance.
+s03-P45-6,461,326+145-10,461,A,Loses the new ten.
+s03-P45-7,381,235+156-10,381,A,Leaves out the ten formed from eleven ones.
+s03-P45-8,322,648-316-10,322,x,Removes an extra ten.
+s03-P45-9,22,622-600,22,x,Skips the first jump.
+s03-P46-1,"5, 19, 11.",3+2|9+10|6+5,5|19|11,x,Adds the factors. Trace one full row per group.
+s03-P46-2,346,300+40+6,346,B,Reverses the ones.
+s03-P46-3,433,572+10-149,433,C,Keeps the opened ten.
+s03-P46-4,346,300+40+6,346,B,Reverses the tens and ones.
+s03-P46-5,423,400+20+3,423,B,Reverses the removal in short places.
+s03-P46-6,497,746+10-259,497,C,Keeps one extra ten.
+s03-P47-1,"18, 7, 9.",8+10|5+2|4+5,18|7|9,x,Adds the factors. Trace one full row per group.
+s03-P47-2,736,600+130+6,736,A,Loses the ten composed from sixteen ones.
+s03-P47-3,556,784+10-238,556,C,Keeps eight tens.
+s03-P47-4,428,836+10-418,428,C,Keeps the third ten.
+s03-P47-5,599,725-136+10,599,C,Keeps the opened ten.
+s03-P47-6,479,753+10-284,479,C,Keeps the donated ten in 600 + 150 + 13.
+s03-P47-7,548,814+10-276,548,C,Keeps eleven tens in the last row.
+s03-P47-8,7 ones.,7*1,7,G,Reads the replacement in the wrong column.
+s03-P48-1,"9, 13, 14.",7+2|8+5|4+10,9|13|14,x,Adds the factors. Trace one full row per group.
+s03-P48-2,763,600+150+13,763,C,Counts the opened ten again.
+s03-P48-3,574,723+10-159,574,C,Leaves an extra ten.
+s03-P48-4,It still makes 804.,,,C,Accepts the extra ten.
+s03-P48-5,547,804+10-267,547,C,Keeps ten tens along with fourteen ones.
+s03-P48-6,537,762-235+10,537,C,Keeps the opened ten.
+s03-P48-7,427,706+10-289,427,C,Retains ten tens.
+s03-P48-8,434,400+30+4,434,B,Reverses the tens.
+s03-P48-9,When the hundred opened.,,,x,Counts fewer hundreds as a smaller whole.
+s03-P49-1,"11, 15, 10.",6+5|5+10|8+2,11|15|10,x,Adds the factors. Trace one full row per group.
+s03-P49-2,532,965-423-10,532,x,Takes an extra ten.
+s03-P49-3,A ten for the last one.,,,x,Mistakes the place receiving tens for the place opened.
+s03-P49-4,383,683-300,383,x,Omits the first jump.
+s03-P49-5,726,852-136+10,726,C,Keeps the opened ten.
+s03-P49-6,442,861-429+10,442,C,Keeps the opened ten.
+s03-P49-7,643,600+40+3,643,B,Reverses places instead of opening a group.
+s03-P49-8,449,874-435+10,449,C,Keeps the opened ten.
+s03-P49-9,325,300+20+5,325,B,Reverses places instead of opening a group.
+s03-P49-10,376,604-238+10,376,C,Keeps the opened ten.
+s03-P49-11,633,600+30+3,633,B,Reverses places instead of opening a group.
+s03-P49-12,95 from 826.,921-826,95,x,Maximizes hundreds but leaves a smaller tens place.
+s03-P50-1,"9, 14, 11.",7+2|4+10|6+5,9|14|11,x,Adds factors. Trace each complete row.
+s03-P50-2,"319, 409, 391.",,,x,Looks at tens before hundreds.
+s03-P50-3,18 spaces past 300.,319-300-1,18,x,Counts the first tick as one.
+s03-P50-4,1.,10//10,1,x,Counts a large space as a single unit.
+s03-P50-5,85 and 17.,584-500+1|600-584+1,85|17,x,Includes the starting tick both ways.
+s03-P50-6,65 and 37.,64-0+1|100-64+1,65|37,x,Includes the starting tick both ways.
+s03-P50-7,436.,400+30+6,436,B,Reverses the ones in 682 less 258.
+s03-P50-8,700 + 60 + 13.,700|60|3+10,700|60|13,C,Keeps the donor ten.
+s03-P50-9,40 and 80.,340-300|380-300,40|80,E,Always goes to the lower hundred.
+s03-P51-1,"13, 11, 13.",8+5|9+2|3+10,13|11|13,x,Adds factors. Trace each complete row.
+s03-P51-2,2.,(400-380)//10,2,x,Counts tens without giving their value.
+s03-P51-3,56 and 44 twice.,356-300|400-356,56|44,D,Uses the hundreds scale for both.
+s03-P51-4,78 to 100.,178-100,78,E,Automatically starts toward the lower end.
+s03-P51-5,3 and 9.,2+1|8+1,3|9,x,Includes the starting mark.
+s03-P51-6,2 and 8.,2|8,2|8,D,Keeps the previous scale.
+s03-P51-7,8 and 4.,7+1|3+1,8|4,x,Includes the starting mark.
+s03-P51-8,7 and 3.,7|3,7|3,D,Keeps the previous scale.
+s03-P52-1,"17, 8, 9.",7+10|6+2|4+5,17|8|9,x,Adds factors. Trace each complete row.
+s03-P52-2,500 and 600.,5*100|6*100,500|600,D,Chooses neighboring hundreds.
+s03-P52-3,270 is closer.,,,F,Calls the upper end closer at a tie.
+s03-P52-4,7 to 80.,87-80,7,E,Always chooses the lower end.
+s03-P52-5,640.,64*10,640,D,Uses tens.
+s03-P52-6,340 twice.,(330+350)//2,340,x,Uses the center of the full span twice.
+s03-P52-7,350 is closer to 400.,,,F,Calls the upper end closer.
+s03-P52-8,200 and 300.,2*100|3*100,200|300,D,Changes the requested place.
+s03-P52-9,8 to 190.,198-190,8,E,Takes the lower ten automatically.
+s03-P52-10,100.,100,100,D,Uses the other place.
+s03-P52-11,0.,0,0,E,Always takes the lower end.
+s03-P52-12,600.,600,600,D,Uses the other place.
+s03-P52-13,300.,300,300,E,Always takes the lower end.
+s03-P52-14,648.,64+584,648,x,Reports the exact sum instead of the estimate.
+s03-P53-1,"8, 18, 9.",3+5|8+10|7+2,8|18|9,x,Adds factors. Trace each complete row.
+s03-P53-2,5 and 4. The higher ten is closer.,265-260|269-265,5|4,F,Shortens the path to the higher ten at a tie.
+s03-P53-3,314.,310+4,314,x,Includes the first tick in the five.
+s03-P53-4,"310, only 320 because closer, 320.",,,F,Ignores equal gaps in the middle.
+s03-P53-5,300 each time.,,,E,Takes the lower hundred even above halfway.
+s03-P53-6,500 and 600.,5*100|6*100,500|600,D,Uses hundreds.
+s03-P53-7,7 to 560.,567-560,7,E,Chooses the lower ten without measuring.
+s03-P53-8,450 must work because 500 is closer.,,,F,Calls the upper hundred closer at halfway.
+s03-P53-9,Both fail because neither is 450.,,,x,Confuses the original number with a rounded result.
+s03-P53-10,315 is above halfway.,,,F,Treats a tie as nearer the upper end.
+s03-P54-1,"19, 7, 13.",9+10|5+2|8+5,19|7|13,x,Adds factors. Trace each complete row.
+s03-P54-2,47 only.,32+15,47,H,Stops before the removal.
+s03-P54-3,355 at the end.,231+124,355,H,Leaves out the flags used.
+s03-P54-4,350 flags.,230+120,350,H,Omits the removal from the estimate.
+s03-P54-5,8 to 310.,318-310,8,E,Always selects the lower end.
+s03-P54-6,600 is closer.,,,F,Treats the higher hundred as nearer at a tie.
+s03-P54-7,363.,486-123,363,H,Stops before the gain.
+s03-P54-8,370.,490-120,370,H,Forgets to add the new ribbons.
+s03-P55-1,"6, 12, 16.",4+2|7+5|6+10,6|12|16,x,Adds factors. Trace each complete row.
+s03-P55-2,243 as the next start.,355-112,243,x,Uses the final count in place of the link.
+s03-P55-3,Just the part labeled 124.,,,x,Confuses a change with the shared whole.
+s03-P55-4,258 only.,142+116,258,H,Stops at the first total.
+s03-P55-5,"Tape A, equations D, 639 only.",424+215,639,H,Drops the removal.
+s03-P55-6,"Tape B, equations C, 414 only.",617-203,414,H,Ignores the second removal.
+s03-P55-7,Both are the starting stocks.,,,x,Overlooks the first action.
+s03-P56-1,"14, 13, 10.",9+5|3+10|8+2,14|13|10,x,Adds factors. Trace each complete row.
+s03-P56-2,The number before taking any away.,,,H,Omits the final change.
+s03-P56-3,639 folders.,424+215,639,H,Stops before the loss.
+s03-P56-4,345.,213+132,345,H,Skips the final subtraction.
+s03-P56-5,r = 516.,375+141,516,H,Gives only the first result.
+s03-P56-6,p = 245.,463-218,245,H,Gives only the first result.
+s03-P56-7,t = 421.,284+137,421,H,Gives only the first result.
+s03-P56-8,Above because the last sign adds.,,,x,Uses the last sign alone to decide direction.
+s03-P56-9,240.,460-220,240,H,Leaves out the gain.
+s03-P56-10,Use 218 and stop.,,,H,Leaves out the new supply.
+s03-P57-1,"17, 9, 5.",7+10|4+5|3+2,17|9|5,x,Adds factors. Trace each complete row.
+s03-P57-2,400 because 380 is closer to 375.,,,F,Calls one tied ten closer.
+s03-P57-3,The size of the box.,,,x,Requests a fact that does not affect the count.
+s03-P57-4,584 stamps.,461+123,584,H,Ignores the removal.
+s03-P57-5,580.,460+120,580,H,Drops the removal from the check.
+s03-P57-6,391.,512-121,391,H,Stops after one removal.
+s03-P57-7,423 and 375 only.,654-231|243+132,423|375,H,Stops after the first step in each story.
+s03-P57-8,Only 240 since 130 is closer to 125.,,,F,Declares a tied ten closer.
+s03-P59-1,"8, 14, 18.",6+2|9+5|8+10,8|14|18,x,Adds factors. Trace each complete row.
+s03-P59-2,513.,357+166-10,513,A,Drops the new ten.
+s03-P59-3,523 flags.,357+166,523,H,Omits the last change.
+s03-P59-4,346 + 467 = 813.,300+40+6|346+467,346|813,B,Reverses smaller places. The check exposes the mismatch.
+s03-P59-5,547 + 267 = 814.,804-267+10|547+267,547|814,C,Keeps a donated ten. The check exposes the mismatch.
+s03-P59-6,400.,,,D,Chooses hundreds.
+s03-P59-7,500.,,,E,Always goes lower.
+s03-P59-8,270 is closer.,,,F,Calls one end closer at a tie.
+sC-E60a,"4 snaps per pack, 9 packs",,,A,Reverses the units on the factors.
+sC-E60b,41 squares with one hole,6*7-1,41,B,One uncovered cell.
+sC-E60c,Oak,6+7,13,C,Adds the two lengths.
+sC-E60c,Elm,7*7,49,x,Counts an extra row.
+sC-E60d,Both full strips outlined together,,,D,Leaves their shared corner in both strips.
+sC-E60e,27 + 28 = 55 square units,9*3+4*7,55,D,Double counts the top left corner.
+sC-E60e,27 square units,9*3,27,E,Counts only the top strip.
+sC-E60f,"Low, 100 without comparing",,,G,Always selects the lower neighbor.
+sC-E60f,180 alone as a ten,,,F,Uses the wrong place.
+sC-E60g,200 alone is closer,,,H,Treats a tie as a shorter upper gap.
+sC-E60h,"Low, 630 without comparing",,,G,Always selects the lower neighbor.
+sC-E60h,600 and 700,,,F,Uses the wrong place.
+sC-E60i,940 alone is closer,,,H,Treats a tie as a shorter upper gap.
+sC-P61-4,2 more,4-2,2,x,Counts intervals as ones. Rebuild each interval as five.
+sC-P61-5,5 intervals of 4 dots,,,A,Uses the interval count as the size.
+sC-P61-7,4 + 5,4+5,9,C,Adds the side lengths.
+sC-P61-8,10 + 12 = 22,10+12,22,D,Counts the shared patch twice.
+sC-P61-9,720 without comparing,,,G,Defaults to the lower end.
+sC-P61-10,800 is nearer,,,H,Treats the upper end as closer.
+sC-P61-11,5 groups of 2 rings,,,A,Switches count and size.
+sC-P61-12,10 square units,2*5,10,E,Counts only the top band.
+sC-P61-13,730,,,F,Uses tens.
+sC-X61,9 rows of 8,,,A,Reverses count and size.
+sC-P61-X1,53 tiles with a hole,9*6-1,53,B,Incomplete cover.
+sC-P61-X2,16 + 12 = 28,8*2+2*6,28,D,Counts the join twice.
+sC-P61-X2,16 only,8*2,16,E,Omits the stem.
+sC-P61-X3,800,,,F,Uses hundreds.
+sC-P61-X4,600 without comparing,,,G,Takes the lower endpoint automatically.
+sC-P61-X5,960 alone is nearer,,,H,Denies a tie.
+s04-X62,30,35-5,30,B,Removes one group only.
+s04-X63,8 baskets of 4.,,,A,Switches group roles.
+s04-X64,Flags per row.,,,A,Switches group roles.
+s04-X65,Share 100 pins among ten hats. How many per hat?,,,A,Switches group roles.
+s04-X66,8 ÷ 40,,,F,Reverses division.
+s04-X66,40 − 8,,,B,Removes one group only.
+s04-X67,35,42-7,35,B,Removes one group only.
+s04-X68,20 tags,30-10,20,B,Removes one group only.
+s04-X68,3 stitches per tag,,,A,Switches group roles.
+s04-X69,4 ÷ 36 = 9,,,F,Reverses division.
+s04-X69,36 ÷ 4 = 32,36-4,32,B,Removes one group only.
+s04-X70,Only two more because we moved two rows.,,,H,Uses the addition step for products.
+s04-X70,Eight is the pattern.,,,I,Restates the pattern.
+s04-X71,6 × 2 + 4 = 16,6*2+4,16,E,Drops a factor on one part.
+s04-X71,42 with one repeated column,6*7,42,G,Repeats a tile or column.
+s04-X72,32 + 4 = 36,32+4,36,E,Drops a factor on one part.
+s04-X73,2 × (3 + 5) = 16,2*(3+5),16,D,Changes the operation.
+s04-X74,Add the factors for 18.,9+9,18,C,Adds factors.
+s04-X74,Multiply only the first part of a split.,,,E,Drops a factor on one part.
+s04-X75,6 × 8 twice.,,,J,Duplicates a target.
+s04-E1ai,9 groups of 6,,,A,Switches group roles.
+s04-E1aii,54 − 6 = 48,54-6,48,B,Removes one group only.
+s04-E1aiii,Folders,,,A,Switches group roles.
+s04-E1bi,6 groups of 9,,,A,Switches group roles.
+s04-E1bii,54 − 6 = 48,54-6,48,B,Removes one group only.
+s04-E1biii,Cards per folder,,,A,Switches group roles.
+s04-E2a,64,72-8,64,B,Removes one group only.
+s04-E2b,Take away eight once.,,,B,Removes one group only.
+s04-E3a,10,3+7,10,C,Adds factors.
+s04-E3b,13,2*4+5,13,C,Adds factors.
+s04-E3br,2 × (4 + 5) = 18,2*(4+5),18,D,Changes the operation.
+s04-E3cp,45 + 3 = 48,45+3,48,E,Drops a factor on one part.
+s04-E3cd,9 ÷ 72,,,F,Reverses division.
+s04-E4a,24 tiles with a doubled column.,3*8,24,G,Repeats a tile or column.
+s04-E4d,12 + 3 = 15,12+3,15,E,Drops a factor on one part.
+s04-E4e,Count the seam column twice.,,,G,Repeats a tile or column.
+s04-E5aiii,It repeats.,,,I,Restates the pattern.
+s04-E5bi,21,20+1,21,H,Uses the addition step for products.
+s04-E5bii,1,,,H,Uses the addition step for products.
+s04-E5biii,It repeats.,,,I,Restates the pattern.
+s04-P75-1,14,6+8,14,C,Adds factors.
+s04-E6a,14,6+8,14,C,Adds factors.
+s04-P75-2,16,9+7,16,C,Adds factors.
+s04-E6b,16,9+7,16,C,Adds factors.
+s04-P75-3,11,4+7,11,C,Adds factors.
+s04-E6c,11,4+7,11,C,Adds factors.
+s04-P75-4,11,8+3,11,C,Adds factors.
+s04-E6d,11,8+3,11,C,Adds factors.
+s04-P75-5,8,0+8,8,C,Adds factors.
+s04-E6e,8,0+8,8,C,Adds factors.
+s04-P75-6,10,1+9,10,C,Adds factors.
+s04-E6f,10,1+9,10,C,Adds factors.
+s04-P75-7,42,48-6,42,B,Removes one group only.
+s04-E6g,42,48-6,42,B,Removes one group only.
+s04-P75-8,54,63-9,54,B,Removes one group only.
+s04-E6h,54,63-9,54,B,Removes one group only.
+s04-P75-9,24,28-4,24,B,Removes one group only.
+s04-E6i,24,28-4,24,B,Removes one group only.
+s04-P75-10,16,24-8,16,B,Removes one group only.
+s04-E6j,16,24-8,16,B,Removes one group only.
+s04-P77-a,20,22-2,20,B,Removes one group only.
+s04-P77-as,11 bins,,,A,Switches group roles.
+s04-P77-b,30,33-3,30,B,Removes one group only.
+s04-P77-bf,3 ÷ 33,,,F,Reverses division.
+s04-P77-c,16,5+11,16,C,Adds factors.
+s04-P77-d,3 × (2 + 7) = 27,3*(2+7),27,D,Changes the operation.
+s04-P77-e,40 + 1 = 41,40+1,41,E,Drops a factor on one part.
+s04-P77-ed,10 + 4 = 14,10+4,14,E,Drops a factor on one part.
+s04-P77-eg,48 with a doubled column,4*12,48,G,Repeats a tile or column.
+s04-P77-h,1,,,H,Uses the addition step for products.
+s04-P77-h,It always does.,,,I,Restates the pattern.
+s04-P77-hi,It always does.,,,I,Restates the pattern.
+s04-P77-f,14,7+7,14,C,Adds factors.
+s04-P77-fq,42,49-7,42,B,Removes one group only.
+s04-P62-1,15 packets.,18-3,15,B,Takes out one packet and counts loose squares.
+s04-P62-2,Both answers count squares here.,,,A,Confuses the total with the number of packets.
+s04-P62-3,6 + 3 = 9.,6+3,9,C,Adds the factors.
+s04-P62-4,3 + 4 = 7.,3+4,7,C,Adds row count to row size.
+s04-P62-5,8.,10-2,8,B,Stops after removing one pair.
+s04-P62-6,14.,16-2,14,B,Takes away one pair only.
+s04-P62-7,10.,15-5,10,B,Reports what remains after one group.
+s04-P62-8,804 for the difference.,541+263,804,x,Adds instead of subtracting. Check the operation.
+s04-P62-9,7 on the first fact.,2+5,7,C,Adds the first pair of factors.
+s04-P62-10,One tally counts a square.,,,A,The tally must count a group.
+s04-P63-1,8.,10-2,8,B,Removes only one pair.
+s04-P63-2,10 on the first fact.,2+8,10,C,Adds the first pair of factors.
+s04-P63-3,130 for the difference.,92+38,130,x,Adds instead of subtracting. Check the operation.
+s04-P63-4,5 mats.,,,A,Treats the share as the number of mats.
+s04-P63-5,3 mats of 4.,,,A,Makes groups of four.
+s04-P63-6,10.,12-2,10,B,Takes away just two.
+s04-P63-7,8 mats.,,,A,Exchanges count and share.
+s04-P63-8,2 mats.,,,A,Gives the share as a mat count.
+s04-P63-9,The size of each share.,,,A,Confuses the known number of mats with the missing size.
+s04-P64-1,5 counters.,,,A,Uses the mat count as the share.
+s04-P64-2,8 on the first fact.,5+3,8,C,Adds the first pair of factors.
+s04-P64-3,791 for the difference.,634+157,791,x,Adds instead of subtracting. Check the operation.
+s04-P64-4,4 rows.,,,A,Labels the share as rows.
+s04-P64-5,3 dots per row.,,,A,Swaps the units.
+s04-P64-6,One row of 5.,,,A,Takes the number of packs for the size.
+s04-P64-7,2 trays for the sharing caption.,,,A,Interchanges the labels.
+s04-P64-8,6 clips per tray for packing.,,,A,Exchanges the count with the share.
+s04-P64-9,Down the stack of rows.,,,A,Points to the number of groups.
+s04-P65-1,5 in each.,,,A,Labels the group count as size.
+s04-P65-2,16 on the first fact.,10+6,16,C,Adds the first pair of factors.
+s04-P65-3,127 for the difference.,81+46,127,x,Adds instead of subtracting. Check the operation.
+s04-P65-4,6 mats.,,,A,Swaps the unit.
+s04-P65-5,2 ÷ 12.,,,F,Writes the group size before the whole.
+s04-P65-6,3 strips both times.,,,A,Loses the meaning of the first share.
+s04-P65-7,Make 8 mats.,,,A,Changes the given mat count.
+s04-P65-8,8 per mat.,,,A,Turns the group count into a size.
+s04-P65-9,Strips when five strips were given.,,,A,Repeats a known unit.
+s04-P66-1,8.,3+5,8,C,Adds the factors.
+s04-P66-2,10 on the first fact.,2+8,10,C,Adds the first pair of factors.
+s04-P66-3,1154 for the difference.,805+349,1154,x,Adds instead of subtracting. Check the operation.
+s04-P66-4,Cuffs under number of groups.,,,A,Three cuffs are already known.
+s04-P66-5,3 ÷ 12.,,,F,Reverses the first division.
+s04-P66-6,16 ÷ 2 for rails.,,,A,Labels the unknown as rails.
+s04-P66-7,2 + 8 = 10.,2+8,10,C,Adds count and size.
+s04-P67-1,4 rows and 3 dots across.,,,x,Reads the turned card.
+s04-P67-2,16 on the first fact.,10+6,16,C,Adds the first pair of factors.
+s04-P67-3,151 for the difference.,94+57,151,x,Adds instead of subtracting. Check the operation.
+s04-P67-4,4 rows.,,,A,The three rows are given.
+s04-P67-5,6 per loop.,,,A,Uses the number of loops as the size.
+s04-P67-6,5.,6-1,5,B,Subtracts one.
+s04-P67-7,5 dots per row.,,,A,Labels the missing count as size.
+s04-P67-8,3.,,,A,Points to the row size.
+s04-P67-9,5 rows.,,,A,Confuses the known count and share.
+s04-P67-10,14.,16-2,14,B,Removes one pair.
+s04-P67-11,4 ÷ 12.,,,F,Starts with size.
+s04-P67-12,14 in the first box.,16-2,14,B,Removes one pair.
+s04-P68-1,3 ÷ 15 = 5.,,,F,Places row size first.
+s04-P68-2,7 on the first fact.,2+5,7,C,Adds the first pair of factors.
+s04-P68-3,1191 for the difference.,763+428,1191,x,Adds instead of subtracting. Check the operation.
+s04-P68-4,7.,4+3,7,C,Adds the factors.
+s04-P68-5,3 strips.,,,A,Four strips were given.
+s04-P68-6,8.,12-4,8,B,Takes away four once.
+s04-P68-7,8.,6+2,8,C,Adds factors.
+s04-P68-8,3 bags.,,,A,Names the share as a bag count.
+s04-P68-9,14.,16-2,14,B,Removes one pair.
+s04-P68-10,2 ÷ 12 = 6.,,,F,Puts size before the total.
+s04-P69-1,12 and 17.,6+6|9+8,12|17,x,Misses a mark in the second double.
+s04-P69-2,12.,6+6,12,x,Stops after the first double.
+s04-P69-3,8 on the first fact.,10-2,8,B,Subtracts one group from the total.
+s04-P69-4,3 ÷ 15 = 5.,,,F,Reads from the bottom corner first.
+s04-P69-5,135 for the difference.,86+49,135,x,Adds instead of subtracting. Check the operation.
+s04-P69-6,10 over 2 and 8.,2+8,10,C,Adds the factors.
+s04-P69-7,16 ÷ 2 = 14.,16-2,14,B,Takes away one pair.
+s04-P70-1,"7 pairs and 2 loose marks, so odd.",,,x,Leaves a possible pair.
+s04-P70-2,They always agree.,,,I,States the rule without explaining it.
+s04-P70-3,10 on the first fact.,2+8,10,C,Adds the first pair of factors.
+s04-P70-4,19.,10*2-1,19,x,Removes one mark instead of one pair.
+s04-P70-5,Both gain 1.,,,H,Transfers the addition step to multiplication.
+s04-P70-6,11.,10+1,11,H,Adds one mark rather than a column.
+s04-P70-7,9 because the pattern continues.,,,I,Names no reason for the increase.
+s04-P70-8,16.,15+1,16,H,Adds only one mark.
+s04-P70-9,Odd and even repeat.,,,I,States the pattern only.
+s04-P70-10,1055 for the difference.,706+349,1055,x,Adds instead of subtracting. Check the operation.
+s04-P71-1,11.,6+5,11,C,Adds the sides.
+s04-P71-2,5 on the first fact.,10-5,5,B,Subtracts one group from the total.
+s04-P71-3,147 for the difference.,91+56,147,x,Adds instead of subtracting. Check the operation.
+s04-P71-4,6 + 3 = 9.,6+3,9,E,Counts only the width of the second part.
+s04-P71-5,6 ÷ 6 + 18 = 19.,6/6+18,19,E,Uses one undivided area as a length.
+s04-P71-6,Both parts include column 3.,,,G,Repeats a column.
+s04-P71-7,1 mark.,,,H,Adds only one mark.
+s04-P71-8,The pattern continues.,,,I,Gives no reason.
+s04-P71-9,Count the middle column on both sides.,,,G,Overlaps a column.
+s04-P71-10,15 + 3 = 18.,15+3,18,E,Drops the second height.
+s04-P71-11,5 ÷ 15 for a width.,,,F,Reverses the area and the height.
+s04-P71-12,Only the first piece uses 5.,,,E,Drops the second height.
+s04-P72-1,Only one height marked.,,,E,Misses the second full height.
+s04-P72-2,7 for the first product.,2+5,7,C,Adds the factors.
+s04-P72-3,131 for the difference.,82+49,131,x,Adds instead of subtracting.
+s04-P72-4,8 + 4 = 12 square units.,4*2+4,12,E,Counts only the second width.
+s04-P72-5,8 + 16.,,,x,Uses the first cut although the parts here are equal.
+s04-P72-6,3 square units.,3,3,E,Uses width alone.
+s04-P72-7,35 squares.,5*7,35,G,Counts one column twice.
+s04-P72-8,15 + 3 = 18.,15+3,18,E,Drops the height of one part.
+s04-P72-9,5 ÷ 15 for one part.,,,F,Starts with the height instead of the area.
+s04-P72-10,A separate height for every strip.,,,x,Confuses cut position with height.
+s04-P72-11,Both halves include the same middle column.,,,G,Repeats a column.
+s04-P72-12,15 units for each half.,,,x,Confuses area with length.
+s04-P73-1,4 squares on a tray.,,,x,Confuses a packet with a tray.
+s04-P73-2,18 squares.,3*(2+4),18,D,Adds the packet count to the size.
+s04-P73-3,14 for the first fact.,16-2,14,B,Removes one pair.
+s04-P73-4,905 for the difference.,621+284,905,x,Adds the given amounts.
+s04-P73-5,Only 2 packets in all.,,,x,Counts packets on one tray only.
+s04-P73-6,2 + 4 makes 6 squares per tray.,2+4,6,D,Changes the sign inside the tray.
+s04-P73-7,15 and 3 square units.,5*3|3,15|3,E,Leaves the second part at unit height.
+s04-P73-8,Only 2 whole packets.,,,x,Counts a single tray.
+s04-P73-9,2 × (2 + 4) = 12.,2*(2+4),12,D,Replaces a multiplication sign.
+s04-P73-10,Only one packet moved with the tray.,,,x,Loses half a tray.
+s04-P74-1,7 for the second product.,6+1,7,C,Adds the factors.
+s04-P74-2,5 for the second quotient.,6-1,5,B,Removes only one single.
+s04-P74-3,141 for the difference.,93+48,141,x,Uses the wrong sign.
+s04-P74-4,19 left.,20-1,19,x,Removes a mark instead of a whole row.
+s04-P74-5,4 + 6 = 10.,4+6,10,C,Adds the count of groups to the size.
+s04-P74-6,2 + 4 = 6.,2+4,6,D,Adds instead of multiplying the packet sizes.
+s04-P74-7,10.,8+2,10,x,Adds two instead of doubling.
+s04-P74-8,10.,15-5,10,B,Takes out one group.
+s04-P74-9,11.,9+2,11,C,Adds factors.
+s04-P74-10,8 + 4 = 12.,4*2+4,12,E,Omits the second height.
+s04-P74-11,Skip the last double.,,,x,Leaves only two sixes.
+s04-P74-12,7 locations total.,,,x,Counts cuts along only the longer edge.
+s04-P74-13,The edge is a helpful cut.,,,x,Leaves no second piece.
+s04-P74-14,Remove just one dot.,,,x,Does not take a complete row.
+s04-P75-15,10 for the division.,20-10,10,B,Removes just one group.
+s04-P75-16,2 + 5 = 7.,2+5,7,C,Adds the factors.
+s04-P75-17,8 + 4 = 12.,4*2+4,12,E,Uses only the second width.
+s04-P75-18,10 for the product.,2+8,10,C,Adds factors.
+s04-P75-19,10 for division.,15-5,10,B,Removes one group.
+s04-P75-20,7 for multiplication.,2+5,7,C,Adds factors.
+s04-P75-21,6 for division.,12-6,6,B,Takes away one group.
+s04-P75-22,Only repeats the answer.,,,x,The method remains unverified.
+s04-P77-1,10 on the first division.,15-5,10,B,Subtracts a group once.
+s04-P77-2,8 per pair.,,,A,Confuses the two roles.
+s04-P77-3,14 moves.,16-2,14,B,Counts what is left after one removal.
+s04-P77-4,6 + 4 = 10.,6+4,10,C,Adds the number of packets to their size.
+s04-P77-5,2 + 4 = 6.,2+4,6,D,Changes the operation.
+s04-P77-6,6 ÷ 24.,,,F,Starts with the group count.
+s04-P77-7,8 + 4 = 12 altogether.,2*4+4,12,E,Omits the second height.
+s04-P77-8,20 squares.,16+4,20,G,Counts a column twice.
+s04-P77-9,1 more.,,,H,Adds only a single square.
+s04-P77-10,The pattern says so.,,,I,Restates the pattern.
+s04-P77-11,634 for the sum.,428+196+10,634,x,Counts a new ten twice.
+s05-X78,72,8*9,72,A,Drops the tens unit.
+s05-X78,98,8+90,98,C,Adds factors.
+s05-X79,78,91-13,78,E,Subtracts once.
+s05-X79,7 chimes per row,,,D,Reports size instead of count.
+s05-X80,50 + 7 = 57,50+7,57,B,Only one part gets the factor.
+s05-X81,30 + 9 = 39,30+9,39,B,Only one part gets the factor.
+s05-X81,22,3+19,22,C,Adds factors.
+s05-X82,31 rods,,,K,Reports count instead of share.
+s05-X82,90,93-3,90,E,Subtracts once.
+s05-X83,14,28/2,14,F,Divides the quotient.
+s05-X84,55,27+28,55,H,Stops early.
+s05-X84,11 classes,,,K,Reports count instead of share.
+s05-X85,Subtract first because it comes first.,,,G,Works strictly left to right.
+s05-X86,47 playbills per push,,,D,Reports size instead of count.
+s05-X86,92,94-2,92,E,Subtracts once.
+s05-X87,14 teams,,,K,Reports count instead of share.
+s05-X87,11 each with 21 unused,77/7,11,O,Stops with closed tens.
+s05-X88,30 leaves 23 groups,(99-30)/3,23,N,Too many groups remain.
+s05-X88,60 leaves 13 groups,(99-60)/3,13,N,Too many groups remain.
+s05-X89,28,4*7,28,H,Stops early.
+s05-X89,399,(61-4)*7,399,G,Works strictly left to right.
+s05-E1,42,6*7,42,A,Drops the tens unit.
+s05-E5a,Only three tiles beyond ten columns.,,,B,Only one part gets the factor.
+s05-E5b,Split crosses only one row of the short part.,,,B,Only one part gets the factor.
+s05-E5c,40 and 3,,,B,Only one part gets the factor.
+s05-E5d,40 + 3 = 43,40+3,43,B,Only one part gets the factor.
+s05-E5e,40 ÷ 4 + 3 ÷ 4 using just three short tiles.,,,B,Only one part gets the factor.
+s05-E6a,15,7+8,15,C,Adds factors.
+s05-E6b,13,9+4,13,C,Adds factors.
+s05-E6c,48,56-8,48,E,Subtracts once.
+s05-E6d,27,36-9,27,E,Subtracts once.
+s05-E7a,615,400+200+10+5,615,L,Drops regrouped units.
+s05-E7b,474,400+70+4,474,M,Subtracts smaller from larger by place.
+s05-E2a1,4 + 16 shown as a sum. Result 20.,4+16,20,C,Adds factors.
+s05-E2a2,4 + 16 shown as a sum. Result 20.,4+16,20,C,Adds factors.
+s05-E2a3,20,4+16,20,C,Adds factors.
+s05-E2b1,72 − 4 as the whole solution. Result 68.,72-4,68,E,Subtracts once.
+s05-E2b2,72 − 4 as the whole solution. Result 68.,72-4,68,E,Subtracts once.
+s05-E2b3,68,72-4,68,E,Subtracts once.
+s05-E2b3,18 cups,,,K,Reports count instead of share.
+s05-E2c1,75 − 5 as the whole solution. Result 70.,75-5,70,E,Subtracts once.
+s05-E2c2,75 − 5 as the whole solution. Result 70.,75-5,70,E,Subtracts once.
+s05-E2c3,70,75-5,70,E,Subtracts once.
+s05-E2c3,15 cards per packet,,,D,Reports size instead of count.
+s05-E2d1,5 + 8 shown as a sum. Result 13.,5+8,13,C,Adds factors.
+s05-E2d2,5 + 8 shown as a sum. Result 13.,5+8,13,C,Adds factors.
+s05-E2d3,13,5+8,13,C,Adds factors.
+s05-E2e1,72 − 3 as the whole solution. Result 69.,72-3,69,E,Subtracts once.
+s05-E2e2,72 − 3 as the whole solution. Result 69.,72-3,69,E,Subtracts once.
+s05-E2e3,69,72-3,69,E,Subtracts once.
+s05-E2e3,24 bags,,,K,Reports count instead of share.
+s05-E2f1,84 − 7 as the whole solution. Result 77.,84-7,77,E,Subtracts once.
+s05-E2f2,84 − 7 as the whole solution. Result 77.,84-7,77,E,Subtracts once.
+s05-E2f3,77,84-7,77,E,Subtracts once.
+s05-E2f3,12 liters,,,D,Reports size instead of count.
+s05-E2g1,3 + 26 shown as a sum. Result 29.,3+26,29,C,Adds factors.
+s05-E2g2,3 + 26 shown as a sum. Result 29.,3+26,29,C,Adds factors.
+s05-E2g3,29,3+26,29,C,Adds factors.
+s05-E2h1,96 − 4 as the whole solution. Result 92.,96-4,92,E,Subtracts once.
+s05-E2h2,96 − 4 as the whole solution. Result 92.,96-4,92,E,Subtracts once.
+s05-E2h3,92,96-4,92,E,Subtracts once.
+s05-E2h3,24 rows,,,K,Reports count instead of share.
+s05-E2i1,90 − 18 as the whole solution. Result 72.,90-18,72,E,Subtracts once.
+s05-E2i2,90 − 18 as the whole solution. Result 72.,90-18,72,E,Subtracts once.
+s05-E2i3,72,90-18,72,E,Subtracts once.
+s05-E2i3,5 squares per column,,,D,Reports size instead of count.
+s05-E3a,84,87-3,84,E,Subtracts once.
+s05-E3b,88,92-4,88,E,Subtracts once.
+s05-E3c,36,2+34,36,C,Adds factors.
+s05-E3d,10,30/3,10,F,Divides the quotient.
+s05-E3e,84,88-4,84,E,Subtracts once.
+s05-E3f,72,76-4,72,E,Subtracts once.
+s05-E4a1,Only six packets.,,,H,Stops early.
+s05-E4a2,No letter.,,,I,Omits a letter.
+s05-E4a3,17 + 54 = 71,,,I,Omits a letter.
+s05-E4a4,54,6*9,54,H,Stops early.
+s05-E4a4,207,(17+6)*9,207,G,Works strictly left to right.
+s05-E4a5,Only checks 54.,,,H,Stops early.
+s05-E4a6,Only exact 71.,,,J,No rounded comparison.
+s05-E4b1,Only four shares.,,,H,Stops early.
+s05-E4b2,No letter.,,,I,Omits a letter.
+s05-E4b3,21 − 6 = 15,,,I,Omits a letter.
+s05-E4b4,21,84/4,21,H,Stops early.
+s05-E4b5,Only checks 21.,,,H,Stops early.
+s05-E4b6,Only exact 15.,,,J,No rounded comparison.
+s05-P91-A,56,7*8,56,A,Drops the tens unit.
+s05-P91-B,47,40+7,47,B,Only one part gets the factor.
+s05-P91-G1,24,5+19,24,C,Adds factors.
+s05-P91-G2,70,77-7,70,E,Subtracts once.
+s05-P91-G2,11 in each group.,,,D,Reports size instead of count.
+s05-P91-G3,11 groups instead of the amount in one.,,,K,Reports count instead of share.
+s05-P91-G4,24,5+19,24,C,Adds factors.
+s05-P91-G5,70,77-7,70,E,Subtracts once.
+s05-P91-G5,11 in each group.,,,D,Reports size instead of count.
+s05-P91-G6,11 groups instead of the amount in one.,,,K,Reports count instead of share.
+s05-P91-G7,24,5+19,24,C,Adds factors.
+s05-P91-G8,70,77-7,70,E,Subtracts once.
+s05-P91-G8,11 in each group.,,,D,Reports size instead of count.
+s05-P91-G9,11 groups instead of the amount in one.,,,K,Reports count instead of share.
+s05-P91-F1,64,96-32,64,E,Subtracts once.
+s05-P91-F2,96,100-4,96,E,Subtracts once.
+s05-P91-F3,26,3+23,26,C,Adds factors.
+s05-P91-F4,7,21/3,7,F,Divides the quotient.
+s05-P91-F5,60,63-3,60,E,Subtracts once.
+s05-P91-F6,42,63-21,42,E,Subtracts once.
+s05-P91-GH,35,5*7,35,H,Stops early.
+s05-P91-GH,161,(18+5)*7,161,G,Works strictly left to right.
+s05-P91-I,18 + 35 = 53,18+35,53,I,Omits a letter.
+s05-P91-J,53 only,18+5*7,53,J,No rounded comparison.
+s05-P91-L,424,300+100+20+4,424,L,Drops regrouped units.
+s05-P91-M,555,500+50+5,555,M,Subtracts smaller from larger by place.
+s05-P91-C,14,8+6,14,C,Adds factors.
+s05-P91-E,42,49-7,42,E,Subtracts once.
+s05-P78-1,12 ones,,,A,Look for three groups of four tens.
+s05-P78-2,Ones.,,,A,Check the unit of a strip.
+s05-P78-3,"10, 391, 300",,,x,Check both changes by place.
+s05-P78-4,10 ones,,,A,Match the strips to a full grid.
+s05-P78-5,30 ones,,,A,Require the same amount in both units.
+s05-P78-6,50,,,C,Zero groups leave nothing on the mat.
+s05-P78-7,9 for the product,,,C,Check both members of the pair.
+s05-P78-8,"1, 100",,,x,Check the changing place.
+s05-P78-9,16 ones,,,A,Keep the tens unit through the trade.
+s05-P78-10,21 ones,,,A,Look for the value of all 21 tens.
+s05-P79-1,20 for the quotient,,,E,Check the two related facts.
+s05-P79-2,2 and 3,,,x,Use changes in tens.
+s05-P79-3,10 apples,,,C,Expect a symbol for the total and four groups of six.
+s05-P79-4,12 mats,,,K,"Match each value to its role, including the hidden total and divisor."
+s05-P79-5,24 ones,,,A,Check the value of the strips.
+s05-P79-6,18 hooks,,,C,Match the product to all hooks.
+s05-P79-7,15 bundles,,,K,Check for one share.
+s05-P79-8,3 hooks per bundle,,,D,Count bundles of fifteen.
+s05-P80-1,5 groups,,,K,Check that the quotient labels one group.
+s05-P80-2,"2, 100",,,x,Check both place changes.
+s05-P80-3,6 singles,,,B,Require both rows of singles.
+s05-P80-4,20 and 6,,,B,Check that the height counts twice on each side.
+s05-P80-5,It looks right.,,,x,"Accept any reason showing no gaps, repeats or lost squares."
+s05-P80-6,4 per set,,,D,Check the group label.
+s05-P80-7,36,,,E,Count removals through the last full set.
+s05-P80-8,30 + 4 = 34,,,B,Look for three complete rows on each side.
+s05-P80-9,10 + 10 = 20,,,B,Divide both parts by the common height.
+s05-P81-1,16 for the quotient,,,E,Check the inverse pair.
+s05-P81-2,10 and 40,,,x,Track the hundreds and tens places.
+s05-P81-3,8,,,B,Check both short rows.
+s05-P81-4,10 + 16 = 26,,,B,Divide both parts by two.
+s05-P81-5,50 + 2 = 52,,,B,Match each area to five rows and add widths for the factor.
+s05-P81-6,30 + 6 = 36,,,B,Require equal areas justified by equal dimensions.
+s05-P82-1,12 bags,,,x,Check the label on the total and the size of one group.
+s05-P82-2,3 and 100,,,x,Check each change by place.
+s05-P82-3,7 centimeters for the first picture,,,x,Trace intervals from zero and use the unit on each scale.
+s05-P82-4,9 centimeters in all,,,C,Use three complete rows of six gaps.
+s05-P82-5,20 + 6 = 26,,,B,Count six twice.
+s05-P82-6,11 centimeters,,,C,Match the four equal lengths with the product.
+s05-P82-7,7 molds,,,K,The quotient measures mass in one mold.
+s05-P82-8,9 liters per can,,,D,Look for a count of containers.
+s05-P83-1,11 for the product,,,C,Check three tens and the inverse.
+s05-P83-2,"10, 20",,,x,Check the changed places.
+s05-P83-3,34 clasps,,,C,Match both factors and the product to the rows.
+s05-P83-4,16 for the whole,,,F,Check by putting each value back.
+s05-P83-5,7 molds,,,K,Mark the amount inside one mold.
+s05-P83-6,30 rounds,,,E,Count all complete rounds.
+s05-P83-7,54 rows,,,E,Check three rows of 27.
+s05-P83-8,27 dots,,,C,Count both full rows.
+s05-P83-9,35 rows,,,K,Check the length of one of the two equal rows.
+s05-P83-10,40 piles,,,K,Label one share.
+s05-P83-11,16 clasps,,,F,Rebuild both groups of 32.
+s05-P83-12,2 pegs per team,,,D,Label the divisor in teams.
+s05-P84-1,8 for the product,,,C,Check the inverse pair.
+s05-P84-2,22 cards,,,H,Check both changes and a named final amount.
+s05-P84-3,30 alone,,,J,Expect rounded quantities and a comparison.
+s05-P84-4,45 left,,,H,Check the second action and its reversal.
+s05-P84-5,16 clasps,,,F,Multiply the share by the count and test.
+s05-P84-6,11 + 8 = 19 alone,,,I,Check the letter meaning and both equations.
+s05-P84-7,11 alone,,,H,Require the reversal or an equivalent check.
+s05-P84-8,19 alone,,,J,Use the rounded total with the unchanged number of desks.
+s05-P85-1,5 for the product,,,C,Check the pair without using it as assessment evidence.
+s05-P85-2,221,,,L,Track eleven ones and thirteen tens before checking the sum.
+s05-P85-3,475,,,M,Check the trade across zero.
+s05-P85-4,44 buttons,,,G,Keep the three groups of four together.
+s05-P85-5,21,,,H,Use the two equal-priority signs from left to right.
+s05-P85-6,6,,,H,Use division first because it is the left member of the tie.
+s05-P85-7,Start by adding 11 and 28.,,,G,Use division before addition.
+s05-P85-8,22 cards,,,H,Check the amount after the last action.
+s05-P85-9,11 desks,,,K,Name the stamps on one desk.
+s05-P85-10,26,,,H,Match both changes in order.
+s05-P85-11,32,,,H,Find the total before taking five away.
+s05-P85-12,30,,,H,Check the full total and then the equal share.
+s05-P86-1,2 and 100,,,x,Check tens and hundreds separately.
+s05-P86-2,31 rings per pair,,,D,Count each full pair once.
+s05-P86-3,31 rows,,,K,Label the amount in a row.
+s05-P86-4,13 trays,,,K,Check ten and three per tray.
+s05-P86-5,52 sleeves,,,E,Count all groups of thirteen.
+s05-P86-6,44,,,G,Check the grouped quantity first.
+s05-P86-7,29 racks,,,K,Check the equal rows and the product.
+s05-P86-8,29 hooks per pair,,,D,Check all twenty pairs and nine more.
+s05-P78-5,65,5+60,65,C,Adds the count to one group size.
+s05-P79-4,4 per set,,,D,Labels the set count as a size.
+s05-P79-4,36 sets,48-12,36,E,Stops after one removal.
+s05-P81-3,20 for the total,2+18,20,C,Adds the two factors.
+s05-P82-7,30 grams,35-5,30,E,Subtracts five only once.
+s05-P84-2,22 + 8 = 30 alone,,,I,Omits the letter for the final amount.
+s05-P87-1,372 in the first space,,,x,Check the change in hundreds before the tens.
+s05-P87-2,4 ones,,,O,Include all ten from the opened strip.
+s05-P87-3,40 + 7,,,B,Match both parts to both mats.
+s05-P87-4,27 per pair,,,D,"Count groups of two, including the pairs made from singles."
+s05-P87-5,27 mats,,,K,Label what is inside one fixed group.
+s05-P87-6,Three rows of two tens only,,,x,Include the loose ones.
+s05-P87-7,22 folders,,,K,Use the amount in one folder.
+s05-P87-8,22 cards per packet,,,D,Count groups of three to exhaustion.
+s05-P87-9,63,,,E,Check that the product rebuilds the whole.
+s05-P88-1,12,,,E,Multiply back to 18.
+s05-P88-2,516 then 526,,,x,Track the tens and hundreds separately.
+s05-P88-3,40,,,E,Check the product of four and the quotient.
+s05-P88-4,10 + 15,,,x,Divide both parts by five.
+s05-P88-5,Calls both missing factor methods despite splitting 65.,,,x,Accept any classification supported by the written routes.
+s05-P88-6,10 each with 21 unused,,,O,Deal every single into the three known groups.
+s05-P88-6,17 mats,,,K,Counts mats instead of labeling the amount on one.
+s05-P89-1,10 pairs,,,x,Count the pairs among the ten remaining marks.
+s05-P89-2,10 and 4,,,C,Rebuild four equal sixes.
+s05-P89-3,448 then 447,,,x,Check the value of the last change.
+s05-P89-4,Only shares loops.,,,H,Require enough information and two actions.
+s05-P89-5,21 for loops,,,H,Check the partner's amounts and the final action.
+s05-P89-6,25 alone for loops,,,J,Check a nearby rounded value against the exact result.
+s05-P89-1,Taking five pairs leaves twenty pairs,(50-5*2)/2,20,N,The start leaves at least ten groups.
+s05-P91-1,10 for the product,,,C,Check two equal eights.
+s05-P91-2,383 then 382,,,x,Check which place changed.
+s05-P91-3,20,,,A,Track the value of each bundle.
+s05-P91-4,20 and 5,,,B,Trace both rows of five.
+s05-P91-5,11,,,C,Use one addend per group.
+s05-P91-6,63,,,E,Count until no cards remain.
+s05-P91-7,22 folders,,,K,The three folders are fixed.
+s05-P91-8,9,,,F,Rebuild the total before dividing.
+s05-P91-9,84,,,G,Group both sixes before joining twelve.
+s05-P91-10,12 + 12 = 24 alone,,,I,Give the letter a meaning.
+s05-P91-11,24 alone,,,J,Check both rounded addends.
+s05-P91-12,311,,,L,Follow each new unit to the next place.
+s05-P91-13,465,,,M,Trade a hundred and a ten before removing.
+s05-P91-6,22 cards per packet,,,D,The tally counts packets.
+s05-P91-9,12,,,H,Stops before the join.
+s06-X92,"Widths two, four and three called thirds.",,,A,Areas differ.
+s06-X93,4/1,,,C,Reverses part size and count.
+s06-X94,Only the straight piece can count.,,,B,Judges by outline.
+s06-X95,8/5,,,C,Reverses part size and count.
+s06-X96,Six strokes with gaps.,,,Q,Leaves gaps.
+s06-X97,Six marks including both ends.,,,E,Counts marks instead of spaces.
+s06-X98,1/2 at zero.,,,D,Counts zero as a landing.
+s06-X98,Two given ticks make two parts.,,,E,Counts marks instead of spaces.
+s06-X99,Six jumps because zero counts as one.,,,D,Counts zero as a landing.
+s06-X100,Five shorter jumps after one.,,,F,Changes step size after one.
+s06-X101,1/2,,,I,Reverses a whole name.
+s06-X102,1 at space fourteen by counting zero.,,,D,Counts zero as a landing.
+s06-X103,Eight eighths exceeds three thirds because eight is bigger.,,,G,Judges by numerator alone.
+s06-X104,3/8,,,H,Changes only the denominator.
+s06-X105,Two fourths goes farther because two exceeds one.,,,G,Judges by numerator alone.
+s06-X106,1/4 for four wholes.,,,I,Reverses a whole name.
+s06-X107,5/8 < 2/8 despite five covering more.,,,L,Reverses the sign.
+s06-X108,4/4 < 2/4 despite the left side filling more.,,,L,Reverses the sign.
+s06-X109,3/3 < 3/6 because six is greater.,,,J,Orders by denominator.
+s06-X110,Keep > because eight is bigger.,,,J,Orders by denominator.
+s06-X110,Keep > because the first ink is longer.,,,K,Changes the whole.
+s06-X111,4/8 exceeds 4/4 because eight is greater.,,,J,Orders by denominator.
+s06-X111,Accurate shading with 7/8 < 4/8.,,,L,Reverses the sign.
+s06-X112,Four and six called halves.,,,A,Areas differ.
+s06-E1,Six unequal areas labeled 1/6.,,,A,Areas differ.
+s06-E1,Rejects equal areas solely for different shapes.,,,B,Judges by outline.
+s06-E2a,6/1 for one share.,,,C,Reverses part size and count.
+s06-E2b,6/5 for five sixths.,,,C,Reverses part size and count.
+s06-E3a,Zero labeled 1/8.,,,D,Counts zero as a landing.
+s06-E3a,Eight marks including the ends.,,,E,Counts marks instead of spaces.
+s06-E3b,The first length ends at zero because counting starts there.,,,D,Counts zero as a landing.
+s06-E4,Shorter jumps beyond one.,,,F,Changes step size after one.
+s06-E5a,6/8 placed farther because six exceeds three.,,,G,Judges by numerator alone.
+s06-E5b,Six parts must exceed three.,,,G,Judges by numerator alone.
+s06-E6,1/6,,,H,Changes only the denominator.
+s06-E7a,1/5,,,I,Reverses a whole name.
+s06-E7b,Counts zero and places 8/2 one half early.,,,D,Counts zero as a landing.
+s06-E8a,4/6 > 5/6 despite showing less on the left.,,,L,Reverses the sign.
+s06-E8b,Different whole lengths tell me which is larger.,,,K,Changes the whole.
+s06-E8c,Eighths are larger because eight exceeds four.,,,J,Orders by denominator.
+s06-E8c,Writes > despite showing less on the left.,,,L,Reverses the sign.
+s06-E8d,My line shows eight is bigger so eighths are longer.,,,J,Orders by denominator.
+s06-E8e,The longer shading proves it.,,,K,Changes the whole.
+s06-E9a,30,5*6,30,M,Uses a nearby fact.
+s06-E9b,486,54*9,486,N,Multiplies instead of dividing.
+s06-E10a,515,500+10+5,515,O,Loses exchanges.
+s06-E10b,582,500+80+2,582,P,Takes smaller from larger by column.
+s06-T114-A,Yes because there are four.,,,A,Areas differ.
+s06-T114-B,No because shapes differ.,,,B,Judges by outline.
+s06-T114-C,8/2,,,C,Reverses part size and count.
+s06-T114-D,1/4 at zero.,,,D,Counts zero as a landing.
+s06-T114-E,Three marks.,,,E,Counts marks instead of spaces.
+s06-T114-F,Shrinks the last jump.,,,F,Changes step size after one.
+s06-T114-G,Four eighths reach farther because four exceeds two.,,,G,Judges by numerator alone.
+s06-T114-H,1/8,,,H,Changes only the denominator.
+s06-T114-I,1/3,,,I,Reverses a whole name.
+s06-T114-J,2/8 is larger because eight exceeds three.,,,J,Orders by denominator.
+s06-T114-K,Yes because the first shading is longer.,,,K,Changes the whole.
+s06-T114-L,2/6 > 3/6,,,L,Reverses the sign.
+s06-T114-M,35,,,M,Uses a nearby fact.
+s06-T114-N,384,,,N,Multiplies instead of dividing.
+s06-T114-O,314,,,O,Loses exchanges.
+s06-T114-P,563,,,P,Takes smaller from larger by column.
+s06-T114-Tool,Unequal wholes show which fraction is greater.,,,K,Changes the whole.
+s06-T114-Design,Unequal regions labeled thirds.,,,A,Areas differ.
+s06-P92-1,5 for the product,1*5,5,M,Counts one fewer group of 5.
+s06-P92-1,50 for the quotient,10*5,50,N,Multiplies instead of finding the missing factor.
+s06-P92-2,23 for the sum,27+6-10,23,O,Drops the new ten.
+s06-P92-2,52 for the difference,50+4-2,52,P,Subtracts smaller from larger in each place.
+s06-P92-3,Both liners marked.,,,A,Counts pieces without checking coverage.
+s06-P92-4,Uneven pieces called thirds.,,,A,Three pieces alone do not ensure equal area.
+s06-P92-5,8 centimeters.,,,E,Counts marks including zero.
+s06-P92-6,Eight unequal bands.,,,A,Parts have different areas.
+s06-P92-7,Unequal pieces labeled one sixth.,,,A,Check the folded edges.
+s06-P93-1,12 for the product,4*3,12,M,Counts one fewer group of 3.
+s06-P93-1,45 for the quotient,15*3,45,N,Multiplies instead of finding the missing factor.
+s06-P93-2,32 for the sum,38+4-10,32,O,Drops the new ten.
+s06-P93-2,62 for the difference,60+3-1,62,P,Subtracts smaller from larger in each place.
+s06-P93-3,4/1,,,C,Puts the whole count first.
+s06-P93-4,6/1 for sixths.,,,C,Reverses the counts.
+s06-P93-5,8/1 on an eighth.,,,C,Puts the panel count above the bar.
+s06-P94-1,21 for the product,3*7,21,M,Counts one fewer group of 7.
+s06-P94-1,196 for the quotient,28*7,196,N,Multiplies instead of finding the missing factor.
+s06-P94-2,43 for the sum,46+7-10,43,O,Drops the new ten.
+s06-P94-2,72 for the difference,70+6-4,72,P,Subtracts smaller from larger in each place.
+s06-P94-3,Only matching outlines work.,,,B,Treats outline as area.
+s06-P94-4,Only the rectangles are halves.,,,B,Rejects triangles by shape.
+s06-P94-5,The triangular piece cannot fit because it has a point.,,,B,Does not account for rearrangement.
+s06-P94-6,A triangle must be smaller than a rectangle.,,,B,Uses the outline alone.
+s06-P95-1,16 for the product,2*8,16,M,Counts one fewer group of 8.
+s06-P95-1,192 for the quotient,24*8,192,N,Multiplies instead of finding the missing factor.
+s06-P95-2,54 for the sum,59+5-10,54,O,Drops the new ten.
+s06-P95-2,85 for the difference,80+7-2,85,P,Subtracts smaller from larger in each place.
+s06-P95-3,8/3,,,C,Reverses size and count.
+s06-P95-4,4/2 for two fourths.,,,C,Swaps the counts.
+s06-P95-5,3/2,,,C,Reverses the counts.
+s06-P95-6,4/3 for three fourths.,,,C,Writes the whole count above the bar.
+s06-P96-1,25 for the product,5*5,25,M,Counts one fewer group of 5.
+s06-P96-1,150 for the quotient,30*5,150,N,Multiplies instead of finding the missing factor.
+s06-P96-2,65 for the sum,67+8-10,65,O,Drops the new ten.
+s06-P96-2,92 for the difference,90+5-3,92,P,Subtracts smaller from larger in each place.
+s06-P96-3,Four separated pieces count as one continuous run.,,,Q,Includes empty space.
+s06-P96-4,Two pieces with space between them.,,,Q,Includes a gap.
+s06-P96-5,3/2 on track three.,,,C,Swaps count and size.
+s06-P97-1,18 for the product,3*6,18,M,Counts one fewer group of 6.
+s06-P97-1,144 for the quotient,24*6,144,N,Multiplies instead of finding the missing factor.
+s06-P97-2,25 for the sum,28+7-10,25,O,Drops the new ten.
+s06-P97-2,65 for the difference,60+8-3,65,P,Subtracts smaller from larger in each place.
+s06-P97-3,Four units.,,,E,Counts all marks.
+s06-P97-4,First landing at zero.,,,D,Counts the starting point.
+s06-P97-5,First fold.,,,D,Counts zero as a landing.
+s06-P97-6,Second fold.,,,D,Starts counting at zero.
+s06-P98-1,14 for the product,2*7,14,M,Counts one fewer group of 7.
+s06-P98-1,147 for the quotient,21*7,147,N,Multiplies instead of finding the missing factor.
+s06-P98-2,35 for the sum,39+6-10,35,O,Drops the new ten.
+s06-P98-2,84 for the difference,80+5-1,84,P,Subtracts smaller from larger in each place.
+s06-P98-3,Three spaces.,,,E,Counts only the folds.
+s06-P98-4,First label at 0.,,,D,Counts the start.
+s06-P98-5,Three marks in all for thirds.,,,E,Counts boundaries in place of lengths.
+s06-P99-1,32 for the product,4*8,32,M,Counts one fewer group of 8.
+s06-P99-1,320 for the quotient,40*8,320,N,Multiplies instead of finding the missing factor.
+s06-P99-2,43 for the sum,48+5-10,43,O,Drops the new ten.
+s06-P99-2,77 for the difference,70+9-2,77,P,Subtracts smaller from larger in each place.
+s06-P99-3,At the first fold.,,,D,Counts the start as a landing.
+s06-P99-4,2/6,,,D,Counts zero first.
+s06-P99-5,Four ticks including zero.,,,E,Uses boundaries to count spaces.
+s06-P99-6,First run stops after two jumps.,,,D,Starts counting at zero.
+s06-P100-1,18 for the product,6*3,18,M,Counts one fewer group of 3.
+s06-P100-1,63 for the quotient,21*3,63,N,Multiplies instead of finding the missing factor.
+s06-P100-2,55 for the sum,56+9-10,55,O,Drops the new ten.
+s06-P100-2,95 for the difference,90+6-1,95,P,Subtracts smaller from larger in each place.
+s06-P100-3,Space 10 using a shorter last jump.,,,F,Changes the step after one.
+s06-P100-4,Space 9 after a final single space.,,,F,Halves the last step.
+s06-P100-5,Three short steps squeezed into the next space.,,,F,Shrinks the step beyond one.
+s06-P100-6,Shorter arches after one.,,,F,Moves to a different unit.
+s06-P100-7,The second whole needs smaller steps.,,,F,Changes the unit after one.
+s06-P101-1,28 for the product,7*4,28,M,Counts one fewer group of 4.
+s06-P101-1,128 for the quotient,32*4,128,N,Multiplies instead of finding the missing factor.
+s06-P101-2,63 for the sum,69+4-10,63,O,Drops the new ten.
+s06-P101-2,54 for the difference,50+7-3,54,P,Subtracts smaller from larger in each place.
+s06-P101-3,1/6,,,I,Reverses the unit and the count.
+s06-P101-4,3 after five steps.,,,D,Counts the start as a landing.
+s06-P101-5,Three groups of four marks with no shared ends.,,,E,Counts marks in place of intervals.
+s06-P101-6,First loop stops at the third tick past zero.,,,D,Counts the start.
+s06-P102-1,15 for the product,5*3,15,M,Counts one fewer group of 3.
+s06-P102-1,54 for the quotient,18*3,54,N,Multiplies instead of finding the missing factor.
+s06-P102-2,53 for the sum,57+6-10,53,O,Drops the new ten.
+s06-P102-2,84 for the difference,80+8-4,84,P,Subtracts smaller from larger in each place.
+s06-P102-3,Only two steps from zero because zero is first.,,,D,Counts the start.
+s06-P102-4,A step spanning three marks including both ends.,,,E,Counts marks instead of spaces.
+s06-P102-5,Stops at space fifteen.,,,D,Counts zero as the first step.
+s06-P102-6,Stops at space twelve.,,,D,Counts zero as the first fourth.
+s06-P102-7,At zero.,,,D,Counts the start.
+s06-P103-1,30 for the product,6*5,30,M,Counts one fewer group of 5.
+s06-P103-1,175 for the quotient,35*5,175,N,Multiplies instead of finding the missing factor.
+s06-P103-2,47 for the sum,49+8-10,47,O,Drops the new ten.
+s06-P103-2,63 for the difference,60+5-2,63,P,Subtracts smaller from larger in each place.
+s06-P103-3,Three sixths is longer because three is more than one.,,,G,Counts pieces of different sizes.
+s06-P103-4,Two eighths must be longer.,,,G,Uses the larger count alone.
+s06-P103-5,"Yes, both have a two.",,,x,Matches numerals instead of lengths.
+s06-P103-6,Four sixths is longer.,,,G,Counts pieces of unequal sizes.
+s06-P103-7,"Yes, each has one part.",,,x,Ignores the sizes of the parts.
+s06-P104-1,24 for the product,,,M,Uses one fewer group of 8.
+s06-P104-1,256 for the quotient,32*8,256,N,Multiplies instead of finding the unknown factor.
+s06-P104-2,53 for the sum,,,O,Drops the new ten.
+s06-P104-2,86 for the difference,80+7-1,86,P,Reverses the ones.
+s06-P104-3,One eighth.,,,H,Changes only the whole count.
+s06-P104-4,One sixth.,,,H,Does not recount the selected panels.
+s06-P104-5,Two fourths.,,,H,Keeps the old selected count after grouping.
+s06-P104-6,Eight eighths reaches farther.,,,G,Uses the larger count alone.
+s06-P105-1,24 for the product,,,M,Uses one fewer group of 3.
+s06-P105-1,81 for the quotient,27*3,81,N,Multiplies instead of finding the unknown factor.
+s06-P105-2,35 for the sum,,,O,Drops the new ten.
+s06-P105-2,75 for the difference,70+9-4,75,P,Reverses the ones.
+s06-P105-3,Two eighths reaches farther.,,,G,Counts pieces without comparing sizes.
+s06-P105-4,Three sixths goes farther.,,,G,Ignores the shorter steps.
+s06-P105-5,Six thirds.,,,H,Keeps the old step count.
+s06-P105-6,Six sixths must go farther.,,,G,Compares only the counts.
+s06-P106-1,36 for the product,,,M,Uses one fewer group of 9.
+s06-P106-1,405 for the quotient,45*9,405,N,Multiplies instead of finding the unknown factor.
+s06-P106-2,44 for the sum,,,O,Drops the new ten.
+s06-P106-2,93 for the difference,90+6-3,93,P,Reverses the ones.
+s06-P106-3,One half step.,,,x,Stops before the whole ends.
+s06-P106-4,One sixth.,,,x,Names one step instead of the whole.
+s06-P106-5,Six whole jumps.,,,x,Counts halves as wholes.
+s06-P106-6,1/2 for two wholes.,,,I,Puts the whole count below.
+s06-P106-7,Four fourths make two wholes.,,,x,Stops after one group.
+s06-P107-1,6 for the product,,,M,Uses one fewer group of 3.
+s06-P107-1,27 for the quotient,9*3,27,N,Multiplies instead of finding the unknown factor.
+s06-P107-2,62 for the sum,,,O,Drops the new ten.
+s06-P107-2,56 for the difference,50+8-2,56,P,Reverses the ones.
+s06-P107-3,Greater than despite a shorter first run.,,,L,Reverses the sign.
+s06-P107-4,Only the starts matter.,,,K,Allows unequal wholes.
+s06-P107-5,A fourth is larger because four is larger.,,,J,Orders by the denominator.
+s06-P107-6,Compare the last pair by its ink.,,,K,Uses unequal wholes.
+s06-P107-7,More cuts mean longer pieces.,,,J,Treats a larger denominator as a larger part.
+s06-P108-1,"Four eighths first, though it reaches farthest.",,,x,Orders longest first.
+s06-P108-2,1/6 > 3/6 despite drawing a shorter first run.,,,L,Reverses the sign.
+s06-P108-3,Reuse one step from the shorter whole.,,,K,Mixes wholes.
+s06-P108-4,Keep the same sign when the larger run moves.,,,L,Does not change direction.
+s06-P109-1,9 for the product,,,M,Uses one fewer group of 9.
+s06-P109-1,162 for the quotient,18*9,162,N,Multiplies instead of finding the unknown factor.
+s06-P109-2,22 for the sum,,,O,Drops the new ten.
+s06-P109-2,43 for the difference,40+4-1,43,P,Reverses the ones.
+s06-P109-3,Sixths are bigger than fourths.,,,J,Uses whole-number order.
+s06-P109-4,Fourth is longer because four exceeds two.,,,J,Orders by denominator.
+s06-P109-5,1/3 < 1/4 because three is smaller.,,,J,Orders by denominator.
+s06-P109-6,2/6 < 2/8 because eight is larger.,,,J,Ignores size at a fixed count.
+s06-P110-1,The longer piece proves its fraction is greater.,,,K,Treats different wholes as equal.
+s06-P110-2,Only the shaded ends matter.,,,K,Ignores whole lengths.
+s06-P110-3,One sixth is greater because six exceeds three.,,,J,Uses the larger denominator.
+s06-P110-4,The top fraction wins because its shading reaches farther.,,,K,Judges by physical length alone.
+s06-P111-1,56 for the product,,,M,Uses one fewer group of 8.
+s06-P111-1,512 for the quotient,64*8,512,N,Multiplies instead of finding the unknown factor.
+s06-P111-2,72 for the sum,,,O,Drops the new ten.
+s06-P111-2,67 for the difference,60+8-1,67,P,Reverses the ones.
+s06-P111-3,The fourth wins because four exceeds two.,,,J,Orders by denominator.
+s06-P111-4,Greater than despite choosing the second length.,,,L,Reverses the sign.
+s06-P111-5,Greater because one ends farther right.,,,x,Compares positions from different starts.
+s06-P111-6,2/3 < 2/4 because four is greater.,,,J,Uses denominator order.
+s06-P111-7,5/8 < 3/8 despite showing more on the left.,,,L,Reverses the sign.
+s06-P111-8,Four eighths.,,,x,Includes an excluded endpoint.
+s06-P112-1,40 for the product,,,M,Uses one fewer group of 5.
+s06-P112-1,225 for the quotient,45*5,225,N,Multiplies instead of finding the unknown factor.
+s06-P112-2,35 for the sum,,,O,Drops the new ten.
+s06-P112-2,84 for the difference,80+6-2,84,P,Reverses the ones.
+s06-P112-3,The first step ends at zero.,,,D,Counts the starting point.
+s06-P112-4,Three sixths must exceed one half.,,,G,Counts unequal pieces.
+s06-P112-5,Less than despite more same-size parts.,,,L,Reverses the sign.
+s06-P114-1,21 for the product,,,M,Uses one fewer group of 3.
+s06-P114-1,72 for the quotient,24*3,72,N,Multiplies instead of finding the unknown factor.
+s06-P114-2,57 for the sum,,,O,Drops the new ten.
+s06-P114-2,73 for the difference,70+5-2,73,P,Reverses the ones.
+sC-E115a,13 bags with 3 pins each,,,I,Counts bags instead of the share.
+sC-E115b,11 tabs per box in 6 boxes,,,I,Gives the size instead of the group count.
+sC-E115c,80,82-2,80,J,Subtracts once.
+sC-E115d,15 + 3 = 18,15+3,18,K,Adds the dimensions.
+sC-E115e,(4 × 2) + 6 = 14,4*2+6,14,L,Adds the last factor.
+sC-E115f,66 + 5 = 71,6*11+5,71,M,Multiplies only eleven.
+sC-E115g,40 + 12 = 52,80/2+12,52,O,Leaves the second area undivided.
+sC-E115h,18,(3-1)*9,18,N,One fewer group. Restore one row.
+sC-E115i,54,(7-1)*9,54,N,One fewer group. Restore one row.
+sC-E115j,24,(3+1)*6,24,N,Uses one extra group. Remove one row.
+sC-E115k,14,(1+1)*7,14,N,Uses one extra group. Remove one row.
+sC-E115l,252,42*6,252,V,Multiplies given numbers. Find the missing factor.
+sC-E115m,729,81*9,729,V,Multiplies given numbers. Find the missing factor.
+sC-E115n,392,56*7,392,V,Multiplies given numbers. Find the missing factor.
+sC-E115o,216,36*6,216,V,Multiplies given numbers. Find the missing factor.
+sC-E115p,Brackets 0 to 2,,,W,Counts the entire track as one edge.
+sC-E115q,"6 ticks including both ends, making 5 spaces",6-1,5,P,Counts marks.
+sC-E115r,1/6 at zero,,,Q,Starts the count at zero.
+sC-E115s,Five smaller jumps after 1,,,R,Changes scale after one.
+sC-E115t,1/8 > 6/8 with the first run shorter,,,U,Sign contradicts correct line.
+sC-E115u,4/6 < 4/8 because 8 is greater,,,S,Assumes the finer parts are larger.
+sC-E115v,"Only the fractions matter, even on different tracks.",,,T,Ignores the changed whole.
+sC-P116-4,8 teams,,,I,Gives a group count.
+sC-P116-5,8 flags per bundle,,,I,Labels a share.
+sC-P116-6,28 bundles after taking away 4,32-4,28,J,Subtracts once.
+sC-P116-7,6 + 5,6+5,11,K,Adds the dimensions.
+sC-P116-8,(5 × 3) + 2,5*3+2,17,L,Uses addition outside.
+sC-P116-9,20 and 2,5*4|6-4,20|2,M,Leaves the last width unscaled.
+sC-P116-10,"Divide 20 by 5, then use 10 as a width.",,,O,Keeps the second area.
+sC-P116-11,Shorter steps beyond 1,,,R,Changes step length.
+sC-P116-12,1/4 > 3/4 despite a shorter first run,,,U,Reverses sign.
+sC-P116-13,1/2 < 1/8 because 8 is larger,,,S,Treats eighths as larger.
+sC-P116-14,32 × 2 = □,32*2,64,V,Makes the total a factor.
+sC-P116-15,Adds just one dot,5*6+1,31,M,Skips the common height.
+sC-P116-16,Labels zero as the first landing.,,,Q,Mistakes the starting mark for the endpoint.
+sC-X116,Jump 4 ends at 1 but later steps get shorter.,,,R,Changes scale past one.
+sC-P116-X1,19 bags,,,I,Reports a group count.
+sC-P116-X2,13 loops per hook,,,I,Reports group size.
+sC-P116-X3,8 × 88 = 96,96-8,88,J,Subtracts once.
+sC-P116-X4,5 + 14,5+14,19,K,Adds the edges.
+sC-P116-X5,(6 × 2) + 5,6*2+5,17,L,Adds the last factor.
+sC-P116-X6,14 alone,21-7,14,M,Gives only width.
+sC-P116-X7,10 + 24 = 34,30/3+24,34,O,Leaves one area undivided.
+sC-P116-X8,45,5*9,45,N,Drops one nine.
+sC-P116-X9,245,35*7,245,V,Multiplies.
+sC-P116-X10,7/8 < 3/8 despite seven steps reaching farther,,,U,Reverses sign.
+sC-P116-X11,5/8 > 5/6 because 8 is larger,,,S,Treats finer parts as larger.
+sC-P116-X12,All halves have the same length.,,,T,Assumes equal wholes.
+s07-X117,4 inches from the margin.,,,A,Use the unit repair for A.
+s07-X117,5 inches counting zero.,,,B,Use the unit repair for B.
+s07-X118,24 fourths.,,,B,Use the unit repair for B.
+s07-X119,6 1/2 and 6 1/4 inches.,,,M,Use the unit repair for M.
+s07-X119,7 inches from counting zero.,,,B,Use the unit repair for B.
+s07-X120,8 1/4 and 8 3/4 just once each.,,,D,Use the unit repair for D.
+s07-X121,Uneven quarter steps.,,,C,Use the unit repair for C.
+s07-X121,Just one at 7 1/4.,,,D,Use the unit repair for D.
+s07-X122,143 kg for a verified 143 g pouch.,,,E,Use the unit repair for E.
+s07-X122,Bare 143.,,,L,Use the unit repair for L.
+s07-X123,Dotted because three steps beat two.,,,F,Use the unit repair for F.
+s07-X123,"Striped, 4 versus 3 without units.",,,L,Use the unit repair for L.
+s07-X124,4 liters from four gaps.,,,F,Use the unit repair for F.
+s07-X124,Bare 12.,,,L,Use the unit repair for L.
+s07-X125,5:56.,,,G,Use the unit repair for G.
+s07-X125,4:11.,,,H,Use the unit repair for H.
+s07-X126,73 minutes.,,,I,Use the unit repair for I.
+s07-X126,Bare 33.,,,L,Use the unit repair for L.
+s07-X127,12:73 p.m.,,,I,Use the unit repair for I.
+s07-X127,12:25 p.m.,,,J,Use the unit repair for J.
+s07-X128,83 and 34 as parts of the whole.,,,J,Use the unit repair for J.
+s07-X129,121 kg.,,,J,Use the unit repair for J.
+s07-X129,Bare 47.,,,L,Use the unit repair for L.
+s07-X130,71 minutes from 52 + 19.,,,I,Use the unit repair for I.
+s07-X131,Subtract once for 84 vats.,,,J,Use the unit repair for J.
+s07-E1a,Start before zero.,,,A,Use the unit repair for A.
+s07-E1a,Pine 2 inches by counting the first tick.,,,B,Use the unit repair for B.
+s07-E1b,Counts the zero mark as a half space.,,,B,Use the unit repair for B.
+s07-E1c,Changing quarter gaps.,,,C,Use the unit repair for C.
+s07-E1c,One at the repeated length.,,,D,Use the unit repair for D.
+s07-E2a,Kilograms for a light cylinder.,,,E,Use the unit repair for E.
+s07-E2b,A number with no unit anywhere in the row.,,,L,Use the unit repair for L.
+s07-E2c,Bare 212 without a unit in the row.,,,L,Use the unit repair for L.
+s07-E2d,Grams chosen because the case feels lighter than a gram.,,,E,Use the unit repair for E.
+s07-E2e,A number with no unit anywhere in the row.,,,L,Use the unit repair for L.
+s07-E2f,Bare 2 without a unit in the row.,,,L,Use the unit repair for L.
+s07-E2g,No volume unit.,,,L,Use the unit repair for L.
+s07-E2h,A number with no unit anywhere in the row.,,,L,Use the unit repair for L.
+s07-E2i,Bare 3 without a unit in the row.,,,L,Use the unit repair for L.
+s07-E3a,60 kilograms.,,,E,Use the unit repair for E.
+s07-E3b,A bare 3 with no benchmark or unit.,,,L,Use the unit repair for L.
+s07-E3c,5 grams.,,,F,Use the unit repair for F.
+s07-E3c,Bare 125.,,,L,Use the unit repair for L.
+s07-E3d,3 liters.,,,F,Use the unit repair for F.
+s07-E3d,Bare 6.,,,L,Use the unit repair for L.
+s07-E4a,35 grams.,,,K,Use the unit repair for K.
+s07-E4b,126 grams.,,,J,Use the unit repair for J.
+s07-E4c,15 grams.,,,J,Use the unit repair for J.
+s07-E4d,Bare 12.,,,L,Use the unit repair for L.
+s07-E4e,Add seven and eight because both numbers appear.,,,J,Use the unit repair for J.
+s07-E5a,21 liters.,,,K,Use the unit repair for K.
+s07-E5b,64 liters.,,,J,Use the unit repair for J.
+s07-E5c,13 liters.,,,J,Use the unit repair for J.
+s07-E5d,Bare 7.,,,L,Use the unit repair for L.
+s07-E6a,11:58.,,,G,Use the unit repair for G.
+s07-E6a,10:11.,,,H,Use the unit repair for H.
+s07-E6b,Short hand at four.,,,G,Use the unit repair for G.
+s07-E6c,62 minutes.,,,I,Use the unit repair for I.
+s07-E7a,1:75 p.m.,,,I,Use the unit repair for I.
+s07-E7b,11:38 a.m.,,,J,Use the unit repair for J.
+s07-T133-AB,Starts at the physical edge.,,,A,Use the unit repair for A.
+s07-T133-AB,Counts 18 ticks.,,,B,Use the unit repair for B.
+s07-T133-CD,Leaves the midpoint off center.,,,C,Use the unit repair for C.
+s07-T133-CD,One at the midpoint.,,,D,Use the unit repair for D.
+s07-T133-EF,4 grams.,,,F,Use the unit repair for F.
+s07-T133-EF,8 kilograms.,,,E,Use the unit repair for E.
+s07-T133-GH,12:59 then 12:01.,,,G,Use the unit repair for G.
+s07-T133-I,77 minutes.,,,I,Use the unit repair for I.
+s07-T133-J,36 spools by subtracting once.,,,J,Use the unit repair for J.
+s07-T133-KL,315 grams.,,,K,Use the unit repair for K.
+s07-T133-KL,Bare 325.,,,L,Use the unit repair for L.
+s07-T133-MN,1/4 at the midpoint.,,,M,Use the unit repair for M.
+s07-T133-MN,1/11 for eleven.,,,N,Use the unit repair for N.
+s07-T133-MP2,The whole.,,,J,Use the unit repair for J.
+s07-T133-MP5,Calls a half step a quarter.,,,M,Use the unit repair for M.
+s07-P117-4,Uses a boundary as the whole gap.,,,B,Check both bounding marks and the point inside.
+s07-P117-5,7 inches from counting zero.,,,B,Count the six complete spaces.
+s07-P117-6,Stops after four gaps by counting zero.,,,B,Check the common start and count equal gaps.
+s07-P117-7,The paper edge always starts the length.,,,A,Look for the origin even with a paper margin.
+s07-P117-8,Measures from a blank margin.,,,A,Check each mark from the aligned zero.
+s07-P117-9,Always circles the left tick.,,,x,Compare both distances to each dot.
+s07-P117-10,Counts only the first row.,,,x,Count all three rows once.
+s07-P118-4,One fifth by counting boundary marks.,,,B,Trace four equal intervals within one inch.
+s07-P118-5,Star measures 3 2/4 inches by counting zero.,,,B,Check the shorter key first and the tie.
+s07-P118-6,Four ticks leave only three spaces.,,,B,Look for five boundaries enclosing four equal steps.
+s07-P118-7,Adds both given amounts.,,,x,Add the missing amount back to check.
+s07-P118-8,Aligns different starting points.,,,A,Accept any two shared ticks with the zeros aligned.
+s07-P119-3,Seven fourths.,,,M,"Check for matching whole lengths, aligned starts and a common endpoint."
+s07-P119-4,1/2 for two wholes.,,,N,Count two steps of size one and two sets of four fourths.
+s07-P119-5,5 and 6 without units.,,,L,Accept equal names from either ruler.
+s07-P119-6,Matches a half with only one quarter.,,,M,Trace each pair. The first ends differ by two fourths and the last by one fourth.
+s07-P119-7,Adds 6 and 4.,,,J,Match six groups to the rows of four.
+s07-P119-8,1/5 for five.,,,N,Accept any whole value from the card over one.
+s07-P120-4,One cross at each value.,,,D,Check three crosses and the inch label.
+s07-P120-5,Draws unequal half steps.,,,C,Keep the same distance for every half.
+s07-P120-6,Only one new cross at 3 1/4.,,,D,Use the existing cross and add one per new reading.
+s07-P120-7,Chooses the farthest right column.,,,x,Trace the highest column to its label.
+s07-P120-8,Adds only two crosses.,,,D,Check that the three original crosses remain and there are six in all.
+s07-P120-9,Subtracts nine once.,,,J,Use nine equal groups to check.
+s07-P120-10,One mark covers both.,,,D,Check for distinct marks in one column.
+s07-P121-6,Only one cross.,,,D,Match each reading to one cross and read the unit aloud.
+s07-P122-3,Kilograms for the tiny gram reference.,,,E,Check the reference labels after hefting.
+s07-P122-4,Kilograms for the light block.,,,E,Accept plausible positions between references. Verify both later readings with the equipment key.
+s07-P122-5,Labels the second step 2 grams.,,,F,Use four equal steps. Accept initial guesses within the marked bounds.
+s07-P122-6,Moves one space per gram.,,,F,Place the block between the first and second steps and the tile between the second and third.
+s07-P122-7,Uses a kilogram for a tiny block.,,,E,Accept a comparison with the masses actually held.
+s07-P122-8,Leaves one cross.,,,D,Look only at the assigned feature in each round.
+s07-P123-5,Chooses by height alone.,,,x,Compare the same fill size for both.
+s07-P123-6,Says different fills count equally.,,,x,Look for a common unit to make the comparison fair.
+s07-P123-7,5 liters for the fifth step.,,,F,Trace equal steps from zero through eight.
+s07-P123-8,Keeps the taller vessel as larger after counting.,,,x,"Check left and right counts by set, 2 and 4, 3 and 5, 4 and 6, 5 and 7."
+s07-P123-9,Counts by ones on every card.,,,F,Check five equal gaps on the assigned card.
+s07-P123-10,Writes a bare number.,,,L,Observe the actual pour into the empty measure and read the level.
+s07-P124-5,Counts both marks as two liters.,,,F,Trace between adjacent whole-liter marks.
+s07-P124-6,Advances one liter on every card.,,,F,Check all five increments starting from zero.
+s07-P124-7,Treats the fourth mark as four liters on every scale.,,,F,"Use steps 4, 3, 4 and 3 respectively. One fill is only part of each gap."
+s07-P125-3,6:08 a.m.,,,H,Check eight groups of five and the hour already passed.
+s07-P125-4,11:45 for quarter to eleven.,,,G,Trace one quarter turn and three quarter turns.
+s07-P125-5,Counts to one hundred.,,,I,Move both hands and verify the next hour mark.
+s07-P125-6,6:57 for the second face.,,,G,"Use the last hour reached, complete fives and extra ticks."
+s07-P125-7,1:06 on the left.,,,H,Count from the last group of five to each minute hand.
+s07-P125-8,Puts the short hand on eight.,,,G,Check the given minute hand and proportionate hour progress.
+s07-P125-9,Chooses 604 by comparing ones first.,,,x,Compare the matching hundreds before tens.
+s07-P125-10,Names the numeral instead of the count.,,,H,Check both hands move forward together.
+s07-P125-11,3 liters on the first.,,,F,Count the labeled steps and include liters.
+s07-P126-3,Reads clock numerals as minute counts.,,,H,Trace two advances of fifteen minutes.
+s07-P126-4,Counts 58 minutes to three.,,,I,Trace from 2:42 to three and check six gaps remain.
+s07-P126-5,Counts the starting tick as a minute.,,,B,Accept any two accurate splits of the middle line.
+s07-P126-6,25 without a unit.,,,L,Check the first arc against the hour and reverse the last jump.
+s07-P126-7,Divides one factor by the other.,,,J,Read both divisions as missing factors.
+s07-P126-8,Rounds the first hour to seven.,,,G,Check the last hour reached and the minute tick after a complete five.
+s07-P127-3,47 minutes.,,,I,Count seven steps to the change of hour.
+s07-P127-4,Writes 19 with no unit.,,,L,Count on from four past eleven to twenty-three past.
+s07-P127-5,17 alone.,,,L,Count forward from 31 to 48.
+s07-P127-6,Adds to get 2:58.,,,J,Count back 21 minutes and check by adding.
+s07-P127-7,Garden ends at 8:67.,,,I,"Check 12 to 39, 9 minutes then 7, 48 back 15, and 3 to 32."
+s07-P127-8,Moves backward from the start of Sketch.,,,J,"Check direction, hour break and both endpoints."
+s07-P127-9,Labels the jump from 3:50 to four as 50 minutes.,,,I,Use the indicated cue. Stop at the hour and name the unit.
+s07-P128-3,The grams in one mold.,,,J,The cover spans all four molds and hides their count.
+s07-P128-4,Four grams in each mold.,,,J,Link each equal section to one mold. The product measures total mass.
+s07-P128-5,The whole 67 liters.,,,J,Match the unknown to the span from 25 to 67 liters. Check by joining.
+s07-P128-6,90 grams from joining.,,,J,Accept a labeled gap showing the extra mass. Both readings start at zero.
+s07-P128-7,42 and 26 without units.,,,L,Match each part to its unit and explain how it completes the whole.
+s07-P128-8,50 minutes to four.,,,I,Split at the hour. Follow the arrow from mural work to the walk.
+s07-P128-8,Moves backward from the start of mural work.,,,J,Trace the event in order.
+s07-P129-3,Drops the new ten.,,,K,Ring a group of ten ones or the matching new ten.
+s07-P129-4,Adds the masses to get 93 grams.,,,J,Set aside the stand. Count up from 29 to 64 or subtract.
+s07-P129-5,Asks only for the total again.,,,J,Ask for a measured part before accepting the total.
+s07-P129-6,Adds five and 14 for 19 grams.,,,J,Split 14 into ten and four. Undo the product with division.
+s07-P129-7,Uses the spare label for a 54 g gap.,,,J,"Match starts, then label the unmatched span. Check by adding back."
+s07-P129-8,43 grams.,,,K,Combine four tens with the new ten and keep three ones.
+s07-P129-9,Adds four and 16 for 20 grams.,,,J,Four tens and four sixes make 40 and 24 grams.
+s07-P129-10,Requests the spare label as a wheel mass.,,,J,Accept a precise request for the mass of one part on the other card.
+s07-P129-11,43 grams as the gap.,,,J,Mark the extension of 11 to 32. Trade ten of the fifteen ones.
+s07-P129-11,75 in the sum.,,,K,Exchange ten ones for one ten.
+s07-P130-3,59 minutes.,,,I,Count to 60 on the way to nine.
+s07-P130-4,63 minutes.,,,I,Count the minutes in both spans. The claim of 63 counts to 100.
+s07-P130-5,Adds four and 16 to make 20 liters.,,,J,Accept a question answered by the drawing and work. Check a share by rebuilding.
+s07-P130-6,Adds to get 16 liters.,,,J,Show five tens and five ones or equivalent.
+s07-P130-7,52 liters.,,,K,Check the sum by joining tens and trading ten ones or use subtraction.
+s07-P130-8,37 without a unit.,,,L,Rejoin the gap to the lower reading or subtract.
+s07-P130-9,Moves forward from the finish.,,,J,Go back 30 minutes and then seven or use an equivalent split.
+s07-P130-10,Names 16 and 64 without units.,,,L,The question must fit the work and distinguish the count from the measurements.
+s07-P130-11,43 g for the gap.,,,J,Trace the unmatched part or follow the number back to the liquid unit.
+s07-P130-11,52 alone.,,,L,Follow the measurement back to liters.
+s07-P131-3,Uses five eights and three eights.,,,J,Accept any split of nine accounting for all nine groups of eight.
+s07-P131-4,Calls the remaining 28 grams one share.,,,J,Match one share from each partial division to the two amounts dealt to one tray.
+s07-P131-5,Joins the readings for 107 liters.,,,J,A jump of seven then 34 reaches 74. Check that subtracting 33 leaves the same difference.
+s07-P131-6,Moves forward from the finish.,,,J,Trace both paths and label the same elapsed minutes.
+s07-P131-7,Counts the five ones only once.,,,J,Connect five tens and five fives to the repeated sum of 75 grams.
+s07-P131-8,Bare 12.,,,L,Each tank receives ten and two liters. Seven such shares restore 84 liters.
+s07-P131-9,Subtract just because there are two numbers.,,,J,Accept any comparison that links both methods to the same quantity and explains the operation.
+s07-P131-10,Fifty minutes.,,,I,Count to sixty and reset at the hour.
+s07-P133-10,Counts five spaces between five marks.,,,B,For the fraction cues show two fourths at one half or four wholes as 4/1.
+s07-P133-11,Labels the second ten as 2.,,,F,Use the assigned comparison or show two equal jumps of ten.
+s07-P133-12,7:54 on the first clock.,,,G,"Accept the assigned case with the hour just passed, minute ticks or hour break shown."
+s07-P133-13,Uses 43 g for the gap.,,,J,Use the assigned strip. For a missing start trace backward from the end.
+s07-P133-14,Reading without a unit.,,,L,"Require prior estimate with reference, independent zero or empty check, placement or transfer and reading. Keep an unseen step pending."
+s07-P133-15,Names a number without its unit or meaning.,,,L,Accept a specific action and the measurement it supports from any record.
+s07-P133-10,Starts at the edge.,,,A,Align zero.
+s07-P133-10,Uneven half steps.,,,C,Copy equal spaces.
+s07-P133-10,One mark for twins.,,,D,Cross off each reading once.
+s07-P133-10,One fourth for one half.,,,M,Align equal wholes.
+s07-P133-10,1/4 for four.,,,N,Count whole inches.
+s07-P133-11,Kilogram block for a light tag.,,,E,Compare both references.
+s07-P133-12,2:07 on the second clock.,,,H,Count minute ticks.
+s07-P133-12,50 minutes to four.,,,I,Count to sixty.
+s07-P133-13,Removes just one group.,,,J,Count every span.
+s07-P133-13,75 for the sum.,,,K,Trade ten ones.
+s07-P133-13,Bare 52.,,,L,Trace the unit.
+s08-X134,Four sides suffice,,,D,Test for right angles.
+s08-X134,Omit the tipped card because it turned,,,A,Turn and retest.
+s08-X135,All rectangles because each has four sides,,,D,Test for right angles.
+s08-X136,None because the first leans,,,A,Turn and retest.
+s08-X136,All quadrilaterals have four right angles,,,D,Test for right angles.
+s08-X137,Equal sides rule out rectangles,,,B,Check all four corners.
+s08-X137,Square corners rule out rhombuses,,,C,Match all four sides.
+s08-X138,Turn a completed rectangle to leave its group,,,A,Turn and retest.
+s08-E1a,All rectangles because they have four sides,,,D,Test for right angles.
+s08-E1a,Exclude the tilted one because it turned,,,A,Turn and retest.
+s08-E1b,Fails the rectangle test because it stands upright,,,A,Turn and retest.
+s08-E1c,Rectangle because it has four sides,,,D,Test for right angles.
+s08-E1d,Turning rules out square,,,A,Turn and retest.
+s08-E1d,No rectangle because sides match,,,B,Check all four corners.
+s08-E1d,No rhombus because corners are square,,,C,Match all four sides.
+s08-E1e,Turn a rectangle to escape the group,,,A,Turn and retest.
+s08-X139,34 cm skips both recess walls,10+7+3+4+3+7,34,F,Trace to the start.
+s08-X140,Stop when just two adjacent sides total 44,,,F,Trace to the start.
+s08-X141,43 counts printed numbers only,10+13+20,43,F,Trace to the start.
+s08-X142,109 meters,63+15+12+19,109,G,Remove the known part.
+s08-X143,48 units from multiplying,6*8,48,E,Trace instead of covering.
+s08-X143,14 units,6+8,14,F,Trace to the start.
+s08-E2,Both must cover 36 because borders match,,,H,Compare covered squares.
+s08-E2,36 around the first,4*9,36,E,Trace instead of covering.
+s08-E2,13 around the first,4+9,13,F,Trace to the start.
+s08-E3,Both must need 16 because covers match,,,I,Compare exposed runs.
+s08-E3,8 around the first,2+6,8,F,Trace to the start.
+s08-X144,Both cover 90 because borders match,,,H,Compare covered squares.
+s08-X145,Still 36 because tiles stay,,,I,Compare exposed runs.
+s08-X145,Whole walks are 18 and 14,3+15|5+9,18|14,F,Trace to the start.
+s08-X146,26 counts both long seams once,16+5+5,26,J,Skip the inside join.
+s08-X146,8 around wide build,3+5,8,F,Trace to the start.
+s08-X146,15 from area,3*5,15,E,Trace instead of covering.
+s08-E4a,22 cm skips eight,4+5+6+7,22,F,Trace to the start.
+s08-E4b,11 cm,7+4,11,F,Trace to the start.
+s08-E4b,28 cm,7*4,28,E,Trace instead of covering.
+s08-E5,54 cm,34+11+9,54,G,Remove the known part.
+s08-T148-AD,Turned one loses its name,,,A,Turn and retest.
+s08-T148-AD,Four sides make both rectangles,,,D,Test for right angles.
+s08-T148-BC,Equal sides rule out rectangle,,,B,Check all four corners.
+s08-T148-BC,Right angles rule out rhombus,,,C,Match all four sides.
+s08-T148-draw,Turn a rectangle instead,,,A,Turn and retest.
+s08-T148-F,43 cm,16+5+7+6+9,43,F,Trace to the start.
+s08-T148-E,84 units,12*7,84,E,Trace instead of covering.
+s08-T148-G,149 cm,81+68,149,G,Remove the known part.
+s08-T148-H,Still 70 because border stays,,,H,Compare covered squares.
+s08-T148-I,Still 30 because area stays,,,I,Compare exposed runs.
+s08-T148-J,31 counts the seam once,28+3,31,J,Skip the inside join.
+s08-P134-1,12 for the product,8+4,12,x,Build equal groups instead of adding the factors.
+s08-P134-2,612 for the sum,368+254-10,612,x,Check the ten made from ones.
+s08-P134-5,Turning drops the square from the four-sided pile,,,A,Trace before and after turning.
+s08-P134-6,Four square corners on the uneven card because it has four sides,,,D,Fit the paper corner to each opening.
+s08-P134-7,A turn takes away one corner,,,A,Keep a finger on a corner during the turn.
+s08-P134-8,Every four-sided card goes in a rectangle pile,,,D,Check the four openings separately.
+s08-P135-1,14 for the product,5+9,14,x,Build equal groups instead of adding the factors.
+s08-P135-2,611 for the sum,425+196-10,611,x,Check the ten made from ones.
+s08-P135-5,Both loops need only four sides,,,D,Check corners for the inner loop.
+s08-P135-6,The open path belongs because it has four runs,,,x,Check that the ends meet.
+s08-P135-7,The sloping card belongs in the rectangle loop because it has four sides,,,D,Test each corner.
+s08-P136-1,11 for the product,4+7,11,x,Build equal groups instead of adding the factors.
+s08-P136-2,613 for the sum,276+347-10,613,x,Check the ten made from ones.
+s08-P136-5,It must point up,,,A,Compare the same tracing after a turn.
+s08-P136-6,The kite has four square corners because it has four sides,,,D,Fit the paper corner without bending it.
+s08-P136-7,The flat edges prove the first card stays a rectangle,,,A,Stand the long edges on end and retest.
+s08-P137-1,16 for the product,8+8,16,x,Build equal groups instead of adding the factors.
+s08-P137-2,613 for the sum,358+265-10,613,x,Check the ten made from ones.
+s08-P137-5,Both corners stay square because there are still four sides,,,D,Compare the changed end with the original.
+s08-P137-6,The sides match so no square can pass,,,B,Read only the corner condition.
+s08-P137-7,Only the broad diamond passes because square corners rule out rhombuses,,,C,Test lengths alone.
+s08-P137-8,It must be a rectangle with four sides,,,D,Test a sloping end.
+s08-P138-5,Four straight sides still guarantee a rectangle,,,D,Fit the folded corner to one sloping end.
+s08-P139-1,11 for the product,3+8,11,x,Build equal groups instead of adding the factors.
+s08-P139-2,711 for the sum,437+284-10,711,x,Check the ten made from ones.
+s08-P139-5,26 cm from combining the part and whole,17+9,26,G,Match the known part to the whole first.
+s08-P139-6,16 cm from the side product,2*8,16,E,Separate covered squares from outside steps.
+s08-P139-7,At the last corner before the starting dot,,,F,Trace the last return run.
+s08-P139-8,16 cm after missing a short run,6+4+6,16,F,Check both short runs.
+s08-P140-1,12 for the product,7+5,12,x,Build equal groups instead of adding the factors.
+s08-P140-2,624 for the sum,249+385-10,624,x,Check the ten made from ones.
+s08-P140-5,Only the first two sides change on the walk,,,F,Track each edge across to its opposite.
+s08-P140-6,The square needs extra edging for its center,,,J,Check that the center is a seam.
+s08-P140-7,Both cover 60 because the walks match,,,H,Trace one row on each cover and count the rows.
+s08-P141-1,11 for the product,6+5,11,x,Build equal groups instead of adding the factors.
+s08-P141-2,611 for the sum,376+245-10,611,x,Check the ten made from ones.
+s08-P141-5,15 units from three sides,3*5,15,F,Close the path at the start.
+s08-P141-6,14 units including the join once,12+2,14,J,Cover the join and walk the rim.
+s08-P141-7,18 units from visible labels,8+2+8,18,F,Fit the strip across from the labeled short edge.
+s08-P141-8,18 units from three sixes,3*6,18,F,Match a pair of sides to each twelve.
+s08-P141-9,Finish along the join,,,J,Watch where the start dot lies.
+s08-P142-1,17 for the product,8+9,17,x,Build equal groups instead of adding the factors.
+s08-P142-2,631 for the sum,468+173-10,631,x,Check the ten made from ones.
+s08-P142-5,66 units from joining the known parts to the whole,39+27,66,G,Put the parts under the whole.
+s08-P142-6,8 units because it matches the middle piece,,,x,Compare the endpoint with the end of the tape.
+s08-P142-7,93 units from joining the subtotal to the whole,52+41,93,G,Keep the subtotal inside the whole.
+s08-P142-8,The strip measures the whole front,,,x,Point to a place inside the rim.
+s08-P143-1,8 for the product,4+4,8,x,Build equal groups instead of adding the factors.
+s08-P143-2,811 for the sum,584+237-10,811,x,Check the ten made from ones.
+s08-P143-5,Both need 18 units around because the tiles stayed,,,I,Walk both new long sides and both short ones.
+s08-P143-6,20 units with the shared run included once,18+2,20,J,Cover the join and trace the outside only.
+s08-P143-7,25 units around from multiplying,5*5,25,E,Match each edge to an addend.
+s08-P143-8,Squares count the corners,,,x,Point to the space each tile covers.
+s08-P143-9,22 units for the first from the three given lengths,6+10+6,22,F,Read the fourth label back before adding.
+s08-P144-7,10 after two runs,2+8,10,F,Trace the return path.
+s08-P144-5,Only two sides make a walk of 20,9+11,20,F,Trace from the starting corner back to itself.
+s08-P144-6,Both must cover 100 because the band stayed the same,,,H,Count the rows on both mats.
+s08-P144-7,16 from counting tiles,2*8,16,E,Use one step for each exposed edge.
+s08-P144-8,All six areas match because each walk takes 24 units,,,H,Compare the products for the first and last rows.
+s08-P145-5,12 and 9 as complete walks,10+2|5+4,12|9,F,Continue to the starting dot.
+s08-P145-5,Both walks take 24 because the tiles stayed,,,I,Trace the new outside.
+s08-P145-6,Every edge still counts because it belongs to a tile,,,J,Check which edges have another square beside them.
+s08-P145-7,Both cover 100 because the loop stayed,,,H,Overlay the outlines from one corner.
+s08-P146-5,Half walks of 12 and 9 given as whole walks,2+10|4+5,12|9,F,Include the two return runs.
+s08-P146-1,17 for the product,8+9,17,x,Use eight equal groups.
+s08-P146-2,633 for the sum,475+168-10,633,x,Trade ten ones for a ten.
+s08-P146-3,Equal sides rule it out,,,B,Test corners before deciding.
+s08-P146-4,14 units with the seam,12+2,14,J,Trace exposed lengths.
+s08-P146-5,Both need 24 because all the tiles stayed,,,I,Track which edges are inside.
+s08-P146-6,Two units around a unit foot,1+1,2,F,Count the two return edges.
+s08-P146-7,Multiply the sides to check the walk,,,E,Match one addend to each side.
+s08-P147-1,The square stays out because all sides match,,,B,Fit a paper corner four times.
+s08-P147-2,The first product gives its perimeter,,,E,Point along one full row and count matching rows.
+s08-P148-3,Equal sides exclude rectangles,,,B,Use the paper corner.
+s08-P148-3,Right angles exclude rhombuses,,,C,Compare the four lengths.
+s08-P148-3,Four sides prove a rectangle,,,D,Test every corner.
+s08-P148-4,10 as the full length around,2+8,10,F,Return to the starting point.
+s08-P148-4,66 left over,39+27,66,G,Cover the used part.
+s08-P148-1,9 for the product,5+4,9,x,Use five groups of four.
+s08-P148-2,733 for the sum,478+265-10,733,x,Regroup the ones.
+s08-P148-3,Turning removes a side,,,A,Mark the same start before turning.
+s08-P148-4,16 units around the panel,8*2,16,E,Trace the outside.
+s08-P148-5,Both areas must be 100,,,H,Count unmatched squares.
+s08-P148-6,Both walks must take 24,,,I,Trace the changed rows.
+s08-P148-7,14 with the shared edge,12+2,14,J,Skip the seam.
+s08-P148-8,10 square units for the whole sign,2*5,10,x,Include the smaller panel once.
+sC-E152a,0,(1-1)*8,0,N,Restore the missing group.
+sC-E152b,40,(9-1)*5,40,N,Restore the missing group.
+sC-E152c,48,(7-1)*8,48,N,Restore the missing group.
+sC-E152d,3,1*3,3,N,Remove the extra group.
+sC-E152e,48,56-8,48,J,Rebuild the total in equal groups.
+sC-E152f,5,0+5,5,I,Distinguish the group count from an empty share.
+sC-E152g,0,8-8,0,J,Rebuild the total in equal groups.
+sC-E152h,40,45-5,40,J,Rebuild the total in equal groups.
+sC-E152i,23 tins of 4 buttons,,,I,Outline one share.
+sC-E152j,15 pins per card,,,I,Count whole packets.
+sC-E152k,77,84-7,77,J,Rebuild the dividend from equal rows.
+sC-E152l,17 + 4 × 13 = 69 alone,,,Y,Name the total on the tape.
+sC-E152m,52,4*13,52,X,Add the loose disks after finding the packs.
+sC-E152n,Only the exact total,,,Z,Compare nearby tens.
+sC-E152o,47 − 72 ÷ 4 = 29 alone,,,Y,Mark what remains on the tape.
+sC-E152p,18,72/4,18,X,Remove one share from the starting count.
+sC-E152q,Only the exact answer,,,Z,Rejoin the used and unused flags.
+sC-E152r,One hole in the third row,,,B,Fit equal tiles edge to edge.
+sC-E152s,16 from adding edges,3+13,16,C,Match each row to an equal addend.
+sC-E153a,614,376+248-10,614,AA,Track the ten from the ones.
+sC-E153b,356,803-457+10,356,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153c,672,485+197-10,672,AA,Track the ten from the ones.
+sC-E153d,366,724-368+10,366,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153e,634,258+386-10,634,AA,Track the ten from the ones.
+sC-E153f,338,900-572+10,338,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153g,824,649+185-10,824,AA,Track the ten from the ones.
+sC-E153h,278,562-294+10,278,AB,AB applies only if a donated ten remains. Check the renamed total.
+sC-E153i,Bracket across the entire drawing,,,W,Mark the unit before extending.
+sC-E153j,8 ticks including both ends,,,P,Arch each gap.
+sC-E153k,First eighth at zero,,,Q,Slide one space from the start.
+sC-E153l,Shorter steps after one,,,R,Slide the same length past one.
+sC-E153m,Four pieces must go farther than two.,,,AC,Pair each third with two sixths.
+sC-E153n,3/8 by changing only the bottom number,,,AD,Recount copies after splitting.
+sC-E153o,2/8 > 5/8 despite two shorter jumps together,,,U,Read the sign toward the larger run.
+sC-E153p,Sixths go farther because six is greater.,,,S,Compare one step on matched strips.
+sC-E153q,5:53,,,AE,Find the hour just passed.
+sC-E153r,Minute hand at numeral 4,,,AN,Count individual minute spaces.
+sC-E153s,67,100-39+6,67,AF,Split at the hour.
+sC-E153t,9:67,,,AF,Advance to the hour first.
+sC-E153u,6:51,,,AG,Count back from the end.
+sC-P149-5,A,,,AM,Check the model against each label.
+sC-P149-6,The entire square,,,W,Check the model against each label.
+sC-P149-7,One half by counting two pieces,,,AM,Check the model against each label.
+sC-P149-8,Near one fourth from counting backward,,,Q,Check the model against each label.
+sC-P149-9,Near one half because there are two parts,,,AM,Check the model against each label.
+sC-X149,A different length for each whole proves the match.,,,T,Align the strip with the unit interval.
+sC-P150-6,1/4 and 1/2,,,AD,Check the model against each label.
+sC-P150-7,Reversed sign despite correct positions,,,U,Check the model against each label.
+sC-P150-8,Fourth steps go farther.,,,S,Check the model against each label.
+sC-P150-9,Short final steps,,,R,Check the model against each label.
+sC-X150,Sixths reach farther because six is larger.,,,S,Align thirds with pairs of sixths.
+sC-P151-5,Any six pieces,,,AM,Check the model against each label.
+sC-P151-6,One sixth,,,AD,Check the model against each label.
+sC-P151-7,It stops one step short by counting zero.,,,P,Check the model against each label.
+sC-P151-8,"No, halves always reach farther.",,,T,Check the model against each label.
+sC-P151-9,Five steps on a different whole,,,T,Check the model against each label.
+sC-X151,Three pieces must reach farther.,,,AC,Fit three short steps over the half.
+sC-P154-5,9 teams,,,I,Check the model against each label.
+sC-P154-6,9 tags per bag,,,I,Check the model against each label.
+sC-P154-7,34,6*5+4,34,M,Check the model against each label.
+sC-P154-9,8 per team,,,X,Check the model against each label.
+sC-X154,17 rows,,,I,Cover one row on the array.
+sC-P154-X1,33,44-11,33,J,Rebuild all groups.
+sC-P154-X2,20,17+3,20,C,Make full columns first.
+sC-P154-X3,24 pins,6*4,24,X,Match the amount removed to the total.
+sC-P154-X4,333,602-279+10,333,AB,Cross out the donated ten.
+sC-P154-X5,633,397+246-10,633,AA,Move the new ten.
+sC-P155-5,Shorter steps past one,,,R,Check the model against each label.
+sC-P155-6,2/8,,,AD,Check the model against each label.
+sC-P155-7,Fourths are larger.,,,S,Check the model against each label.
+sC-P155-8,4:32,,,AG,Check the model against each label.
+sC-P155-9,One mark per label,,,AI,Check the model against each label.
+sC-P155-10,43 without units,,,AJ,Check the model against each label.
+sC-P155-11,Only rectangles,,,AH,Check the model against each label.
+sC-X155,Smaller steps after one,,,R,Slide one sixth beyond the unit.
+sC-P155-X1,5/4,,,AD,Count two fourths per half.
+sC-P155-X2,Reversed sign with correct steps,,,U,Point to the farther endpoint.
+sC-P155-X3,8:71,,,AF,Jump to the next hour first.
+sC-P155-X4,One mark each,,,AI,Cross off readings singly.
+sC-P155-X5,58 alone,,,AJ,Carry the label.
+sC-P155-X6,Its corners keep it out.,,,AH,Test all four edges.
+sC-P155-X7,36,13+8+11+4,36,AK,Touch the final side.
+sC-P156-7,Nook inside the space counted again,,,D,Check the model against each label.
+sC-P156-8,Only the large rectangle,,,E,Check the model against each label.
+sC-P156-9,Stops at the bend,,,AK,Check the model against each label.
+sC-X156,36 alone,4*9,36,E,Trace both remaining patches.
+sC-P157-7,120 alone,,,X,Check the model against each label.
+sC-P157-8,80 without removing clips,,,X,Check the model against each label.
+sC-P157-9,Exact answer without a rounding check,,,Z,Check the model against each label.
+sC-X157,210 labels left,7*30,210,X,Trace the unused part of the tape.
+sC-P158-5,35,5*7,35,N,Check the model against each label.
+sC-P158-6,80,10*8,80,N,Check the model against each label.
+sC-P158-7,20 for four sixes,4*5,20,N,Check the model against each label.
+sC-P158-8,20 for five fives,4*5,20,N,Restore the fifth row.
+sC-P158-9,18,6*3,18,N,Check the model against each label.
+sC-X158,56,7*8,56,N,Pair two equal sets of four rows.
+sC-P159-5,Six trays of three with labels swapped,,,A,Check the model against each label.
+sC-P159-6,B and C swapped,,,I,Check the model against each label.
+sC-P159-7,11 books,,,I,Check the model against each label.
+sC-P159-8,8 per bag,,,I,Check the model against each label.
+sC-P159-9,11 pens,5+6,11,AO,Check the model against each label.
+sC-X159,43 beads per bag.,86/2,43,I,Labels the bag count as the number of beads in each bag.
+sC-P160-6,50,60-10,50,J,Replace all groups.
+sC-P160-10,16 for the first quotient,18-2,16,J,Check the model against each label.
+sC-X160,Box is 9 and triangle is 10.,,,I,Cover one factor at a time.
+sC-E152m,273 from adding before multiplying,(17+4)*13,273,AL,Group only the repeated disks before adding the loose ones.
+sC-X159,86 − 2 gives 84 bags.,86-2,84,J,Removing one pair leaves 84 beads. Count all the pairs.
+s02-P38-1a,An oblong.,,,x,Unequal sides. Recheck all four lengths and corners on the square route.
+s02-P38-1b,1 square centimeter on the side.,,,x,Uses area on a shared edge. Trace the side and give its length.
+s02-P38-5c,2 on both sides.,,,x,Copies the row count twice. Trace each side to recover both factors.
+s02-P38-L1,29 cm.,19+4+6,29,x,Adds both parts to the whole. Align the known parts along the strip to find the missing width.
