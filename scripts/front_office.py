@@ -26,7 +26,9 @@ from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import course_pages as cp  # noqa: E402
+import day_pages  # noqa: E402
 import front_office_docs as fod  # noqa: E402
+import practice_label  # noqa: E402
 
 from pathlib import Path
 ROOT = Path(cp.ROOT)
@@ -180,17 +182,47 @@ def stage(st, shown):
     return 'planned' if st['scope'] else 'outlined'
 
 
-def build_data(docdir=None):
-    courses = cp.load(every=True)
+def tidy_docs(docdir, course, have):
+    """After course_docs has written a course: take out the plans of held sections (data/plans/holds.csv; their days
+    were never passed in), and in K to 2 and math take the "Invented for practice" label off each day's student page."""
+    slug, off = course['slug'], day_pages.held(course['slug'])
+    quiet = practice_label.teacher_only(slug, 0 if all(g in ('K', '1', '2') for g in cp.band_grades(course['grade'])) else None)
+    if not (off or quiet):
+        return
+    for n, u in have['units'].items():
+        p = docdir / slug / ('u%02d.json' % n)
+        if not p.exists():
+            continue
+        text = p.read_text(encoding='utf-8')
+        doc = json.loads(text)
+        for sid in off & set(doc['sections']):
+            del doc['sections'][sid]
+            u['sections'].remove(sid)
+        for d in doc['days'].values() if quiet else ():
+            teach, mark, child = d['h'].partition('<h2>Student page</h2>')
+            d['h'] = teach + mark + practice_label.strip(child)
+        new = json.dumps(doc, ensure_ascii=False, separators=(',', ':'))
+        if new != text:
+            p.write_text(new, encoding='utf-8')
+
+
+def build_data(docdir=None, only=None):
+    """`only`: a set of course slugs, so a test need not render every course."""
+    courses = [c for c in cp.load(every=True) if only is None or c['slug'] in only]
     out = {}
     totals = Counter()
     for subj, label, color in cp.ALL_SUBJECTS:
         cs = []
         for c in [c for c in courses if c['subject'] == subj]:
             st = layer_status(c['slug'])
-            days = days_for(c['slug'])
+            off = day_pages.held(c['slug'])
+            hidden = {d['d'] for d in days_for(c['slug']) if d['s'] in off}
+            days = [d for d in days_for(c['slug']) if d['d'] not in hidden]
+            st['written'] = [d for d in st['written'] if d not in hidden]
             written = set(st['written'])
             have = fod.course_docs(ROOT, c['slug'], days, docdir) if docdir and not BLIND.search(c['slug']) else None
+            if have:
+                tidy_docs(docdir, c, have)
             hu = (have or {}).get('units', {})
             by_unit = defaultdict(lambda: defaultdict(list))
             for d in days:
@@ -389,6 +421,15 @@ def build(dist, env=None, render=None):
     return totals
 
 
+# A question's own words are course content: a desk to measure, the agents of a source. Only those two words are let
+# by, and only inside the span that marks a question (front_office_docs.question).
+QUESTION = re.compile(r'<span class=\\"fo-q\\">.*?</span>', re.S)
+
+
+def ask_words(m):
+    return re.sub(r'\b(?:Desk|agents?)\b', '', m[0])
+
+
 def check(dist):
     totals = build(dist)
     bad = []
@@ -396,7 +437,7 @@ def check(dist):
         if p.is_file():
             text = p.read_text(encoding='utf-8')
             visible = re.sub(r'<script\b.*?</script>|<style\b.*?</style>', '', text, flags=re.S)
-            for m in FORBIDDEN.finditer(visible if p.suffix == '.html' else text):
+            for m in FORBIDDEN.finditer(visible if p.suffix == '.html' else QUESTION.sub(ask_words, text)):
                 bad.append('%s: %r' % (p.relative_to(dist), text[max(0, m.start() - 40):m.end() + 40]))
     n = sum(1 for p in (dist / 'front-office').rglob('*') if p.is_file())
     print('front office: %d files; %s' % (n, dict(totals)))
@@ -405,8 +446,40 @@ def check(dist):
     return 1 if bad else 0
 
 
+def self_test():
+    """A held section and its days are in no public file, and no K to 2 student page prints the practice label."""
+    import tempfile
+    root = Path(tempfile.mkdtemp(prefix='front-office-'))
+    with open(ROOT / 'data' / 'plans' / 'holds.csv', encoding='utf-8') as f:
+        holds = list(csv.DictReader(f))
+    (root / 'front-office' / 'data').mkdir(parents=True)
+    data, _ = build_data(root / 'front-office' / 'docs', {'math-grade-1'} | {r['course'] for r in holds})
+    courses = {c['slug']: c for s in data.values() for c in s['courses']}
+    for r in holds:
+        c, un = courses[r['course']], int(r['section'].split('.')[0])
+        u = next(u for u in c['units'] if u['n'] == un)
+        assert r['section'] not in u['sp'] + [s['id'] for s in u['sections']], 'the map lists held %s' % r
+        doc = json.loads((root / 'front-office' / 'docs' / r['course'] / ('u%02d.json' % un)).read_text(encoding='utf-8'))
+        gone = {p.stem[1:].lstrip('0') for p in (ROOT / 'courses' / r['course']).glob(
+            'u%02d-%s/d[0-9][0-9][0-9].md' % (un, r['section'].split('.')[1]))}
+        assert r['section'] not in doc['sections'] and not gone & set(doc['days']), 'the reader holds held %s' % r
+    seen = 0
+    for c in courses.values():
+        if all(g in ('K', '1', '2') for g in cp.band_grades(c['g'])):
+            for p in (root / 'front-office' / 'docs' / c['slug']).glob('u*.json'):
+                for n, d in json.loads(p.read_text(encoding='utf-8'))['days'].items():
+                    child = d['h'].partition('<h2>Student page</h2>')[2]
+                    seen += bool(child)
+                    assert not re.search(r'(?<!["“])Invented for practice\.', child), 'label on %s day %s' % (c['slug'], n)
+    assert seen, 'no K to 2 student page was looked at'
+    print('front_office.py self-test: ok (%d held sections, %d K to 2 student pages)' % (len(holds), seen))
+    return 0
+
+
 def main(argv):
     from pathlib import Path
+    if '--self-test' in argv:
+        return self_test()
     cmd = argv[1] if len(argv) > 1 else 'check'
     if cmd == 'build':
         dist = Path(argv[2] if len(argv) > 2 else os.environ.get('CURIO_DIST', ROOT / 'dist'))

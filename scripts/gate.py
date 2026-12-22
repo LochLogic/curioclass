@@ -32,7 +32,8 @@ status gates, and the Front Office check unless the change is only day pages and
 lock and the trusted final reads are separate steps of the gate job and always run in full.
 
 Per course: plan.py check, lesson_course.py, unitplan.py check, ledger.py check for its subject, frame.py check, the
-index reports (scripts/index.py) and lint (scripts/lint.py) for the course. --all adds ledger.py files, rows.py
+index reports (scripts/index.py), publish_check.py (what a reader would see wrong on its published and printed pages:
+a missing question, a code, an empty bracket, a broken drawing) and lint (scripts/lint.py) for the course. --all adds ledger.py files, rows.py
 check, the marker guard, sequence.py check, the self-tests (the skeletons, rows.py, safe_write.py, ledger.py,
 index.py), lesson.py check, front_office.py check, build_db.py --check (the catalogue), check_tools.py, check_safety.py, tool_stages.py check,
 tool_record.py check, board.py, course_status.py and
@@ -66,7 +67,8 @@ SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
-             'skills', 'instruments', 'kit21', 'check_safety', 'gate', 'plan', 'proposals')
+             'skills', 'instruments', 'kit21', 'check_safety', 'gate', 'plan', 'proposals', 'practice_label', 'library_sw',
+             'front_office', 'publish_check')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -93,6 +95,8 @@ def course_gates(c):
     g = [('plan-' + c, ['scripts/plan.py', 'check', c]), ('lesson-' + c, ['scripts/lesson_course.py', c]),
          ('unitplan-' + c, ['scripts/unitplan.py', 'check', c]), ('lint-' + c, ['scripts/lint.py', '--course', c]),
          ('kit21-' + c, ['scripts/kit21.py', 'check', c])]   # only days whose header says kit: 21
+    if any((ROOT / 'courses' / c).glob('u*/d[0-9][0-9][0-9].md')):   # what a reader sees on its pages (J1)
+        g.append(('publish-' + c, ['scripts/publish_check.py', c]))
     s = subject_ledger(c)
     if s:
         g.append(('ledger-' + s, ['scripts/ledger.py', 'check', s]))
@@ -113,6 +117,8 @@ def shared():
             ('rows-check', ['scripts/rows.py', 'check']), ('skel-guard', ['scripts/skel_strip.py', '--guard']),
             ('ids-check', ['scripts/ids.py', 'check']), ('vocabulary-check', ['scripts/vocabulary.py', 'check']),
             ('keypages-check', ['scripts/keypages.py', 'check']),
+            ('example-days', ['scripts/example_days.py', 'check']),       # 12 frozen days publish as they were read
+            ('example-faults', ['scripts/example_days.py', 'faults']),
             ('plan-links', ['scripts/plan_facts.py', 'links']),
             ('page-length', ['scripts/page_length.py']),    # report only: pictures that may print long, never FAIL
             ('school-year', ['scripts/school_year.py', 'check']),   # report only: day budget and late leans, never FAIL
