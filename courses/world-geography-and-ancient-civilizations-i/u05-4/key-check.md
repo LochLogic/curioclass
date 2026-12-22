@@ -50,7 +50,7 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 ## Day 72
 
-**sC-E72-1** Food surplus, 4, so much stored rice may mean more than people needed. Many people close together, 7, walls and groups of homes. Social classes, 5, some people were buried with much more than others. Specialized work, 1, people who carved jade for a living. Government, religion or learning, 6 or 9, a likely palace or altars. Technology, art or monuments, 8, dams and canals, or 1, 5, 6, 7 or 9 with a reason. Record keeping, 3, marks that may be writing. Fact 2 fits no trait by itself. (P)
+**sC-E72-1** Food surplus, 4, more rice was stored than people may have needed at once. Many people close together, 7, many homes stood near each other in one city. Social classes, 5, some people had more wealth or a higher rank than others. Specialized work, 1, some people made one thing for a living. Government, religion or learning, 6 or 9, rulers may have led from a palace, or people met for ceremonies. Technology, art or monuments, 8, people knew how to control water, or 1, 5, 6, 7 or 9 with a reason. Record keeping, 3, people may have written things down, but this is not certain. Accept another fact that fits with a reason, such as 8 for government because someone had to plan the work. Fact 2 fits no trait by itself. Score 1 if the numbers fit but the last column only copies the card. (P)
 
 **sC-E72-2** For example, record keeping, because scholars disagree about whether the marks are writing. Accept many people close together, because the card does not count people, or government, because the palace is only likely. Accept food surplus, because stored rice does not show how much people needed. Score 1 for a sentence copied from the card with no trait named. (Q)
 
@@ -66,7 +66,7 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-E72-8** For example, the people he ruled, his officials, later kings or the gods. Any one is enough. (U)
 
-**sC-E72-9** For example, that he was a strong and able king, because he says that he rebuilt six fortresses in two months. (U)
+**sC-E72-9** For example, that he was a strong and able king, because he says that he rebuilt six fortresses in two months. Accept any words from the card that fit, such as “the mighty king.” The answer must also say what he wanted people to think. Score 1 for words copied from the card alone. (U)
 
 **sC-E72-10** For example, in an inscription from the eighteenth century BCE, Samsu-iluna claims that he rebuilt six fortresses that had fallen into ruins. He says that he did it in two months. Strong fortresses could help defend his land and make him look like a strong king. Look for a reason, the source named and one correct detail. King notes that these may have been walls and not fortresses. Accept either word. (T)
 
@@ -115,7 +115,7 @@ The inscription does not say who did the building, whether they were paid, or wh
 
 **sC-X74** No. One cloth shows that someone wove it or brought it. It does not show that weaving was anyone’s full-time work. (O)
 
-**sC-X74b** A corrected answer in a full sentence, with a detail from a card or map underlined. A student with nothing to correct may write the strongest answer. (T)
+**sC-X74b** A corrected answer in a full sentence, with the words that support it underlined. These may be a detail from a card or the question, or a reason, such as “the traits describe how a society is organized.” A student with nothing to correct may write the strongest answer. (T)
 
 **Retry questions, side 2**
 
