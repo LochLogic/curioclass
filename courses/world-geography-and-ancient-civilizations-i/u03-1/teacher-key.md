@@ -43,7 +43,7 @@ Teacher only. Keep separate. Accept equivalent evidence. Give one private cue fo
 
 **s03-X35b** A dated repair, continued interruptions or comparable verifiable evidence appropriate to the proposed step.
 
-**s03-X36a** The question reached the office.
+**s03-X36a** The question reached the office. The log does not show a repair or better water service.
 
 **s03-X36b** Dated service evidence showing better access on those streets than before. Accept comparable records.
 
