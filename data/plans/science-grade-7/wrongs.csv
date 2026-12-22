@@ -11,7 +11,7 @@ s01-X2,They are different drawings.,,,x,no drawing chosen; ask which drawing agr
 s01-X3,"Bubbles show a reaction, so her claim is proved.",,,E,
 s01-X3,Test it again.,,,x,"a test with no result named; written comment, no letter"
 s01-X4,"The evidence is enough: it dried up, so the water is gone.",,,D,
-s01-X4,Look at it again.,,,x,a second look is not a second kind of evidence; written comment
+s01-X4,Not seeing it proves it went into the air.,,,x,losing sight does not show where the water went; written comment
 s01-X5,Equal readings show gas has no mass.,,,C,
 s01-X5,A closed pouch that makes gas should read lower.,,,F,
 s01-X5,It fell by 1.0 g.,F(612;10)-F(602;10),1.0,x,the readings subtracted wrongly
