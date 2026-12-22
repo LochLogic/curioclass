@@ -46,4 +46,4 @@ About 200 years later, in 313 CE, the emperor Constantine helped to make Christi
 | 2010 | about 2.2 | 30.6 percent |
 | 2020 | about 2.3 | 28.8 percent |
 
-*Estimates by Pew Research Center, 2025, from censuses, surveys and population registers. Many of them asked a question like “What is your religion, if any?”*
+*Estimates by Pew Research Center, 2025, from censuses, surveys and population registers. Many surveys ask a question like “What is your religion, if any?”*

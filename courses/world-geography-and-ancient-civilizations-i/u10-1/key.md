@@ -15,7 +15,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-P132-2** It cannot tell what they call themselves or what matters to them. Accept language, history, laws or choices. (C)
 
-**s10-X132** Taíno people. The news is about Borikén, and the list on the sheet puts Taíno people there. Accept Taino without the accent. Accept Puerto Rico as the clue. Accept a clue remembered from Card 1. The name alone earns no credit for how the student knows. (E K)
+**s10-X132** Taíno people. The news is about Borikén, the Taíno name for Puerto Rico. Accept ruling out the other three places. Accept a clue remembered from Card 1. Accept Taino without the accent. The name alone earns no credit for how the student knows. (E K)
 
 **s10-P133-1** The labels match Maps 2 and 3. Students check their own labels against Maps 2 and 3. Write only one cue. (B N)
 

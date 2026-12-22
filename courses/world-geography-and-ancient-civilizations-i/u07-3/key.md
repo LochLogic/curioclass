@@ -15,9 +15,17 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P93-1** Yes. The other dates are all much later, so a small mistake in the birth year does not change the order. Accept any reason that compares the dates. (R)
 
+**s07-P93-2** Egypt and Arabia. Accept Africa for Egypt.
+
+**s07-P93-3** The first century CE. Accept the years from 1 to 100 CE.
+
 **s07-X94** The hijra was the move from Mecca to Medina in 622 CE. Muslims believe that the Qur’an is God’s message to Muhammad. Accept a missing or near date if the move is right. Accept revelation, or scripture in Arabic from God. (I X Y)
 
 **s07-P94-1** The Kingston account, because Muslims wrote it to explain what they believe about the Qur’an. Accept the history account if the student gives a reason about belief from it. (Y)
+
+**s07-P94-2** The weavers could teach their neighbors. Accept neighbors who watch and copy, families who mix or any other fitting link.
+
+**s07-P94-3** Mecca. Accept Makkah.
 
 **s07-X95** Many Muslims fast during Ramadan, and some people are excused. Comments only, no score. Accept a sign that says only that fasting is a duty for Muslims, not for visitors. (J S)
 
@@ -25,11 +33,19 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P95-1** It warns people who push away orphans and do not care about feeding the poor. Giving is a way to help those people. A copied line from the passage earns credit only when the student links it to giving. (AD)
 
+**s07-P95-2** Pay the neighbor for the loss. Accept pay with grain.
+
+**s07-P95-3** They believe that it is the word of God. Accept God’s message or a revelation. (Y)
+
 **s07-X96** They have different beliefs about Jesus. All three teach that there is one God. Accept different scriptures, different accounts of Abraham or a historical link, such as Christianity beginning among Jewish people. Honoring Abraham is printed in the note, so it earns no credit as the other thing. (K T)
 
 **s07-P96-1** The number of Muslims grew by more than the number of Christians. The table cannot tell how people practice their faith. Accept any true comparison and anything that the survey did not ask. (AG T)
 
 **s07-P96-2** Paul wrote to people he knew about their own problems. Genesis tells about people who lived long before. Accept any true difference in writer, readers, time or purpose. (K)
+
+**s07-P96-3** They may have used different methods. Accept a newer test, more finds or a different way to read the evidence.
+
+**s07-P96-4** Christians. Accept Christian communities.
 
 ## Sheets
 

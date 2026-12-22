@@ -13,7 +13,7 @@ Name ______________________________
 
 ## Page 1
 
-**1.1** [[s09-E1-1]] Three letters are extra.
+**1.1** Use Map 1. Write the letter for each place. Three letters are extra.
 
 **Map 1**
 
@@ -21,7 +21,7 @@ Name ______________________________
 
 Africa ____ Atlantic Ocean ____ Indian Ocean ____ Mediterranean Sea ____
 
-**1.2** [[s09-E1-2]]
+**1.2** Use Map 2. Write the letter for each region.
 
 **Map 2**
 
@@ -37,7 +37,7 @@ North ____ West ____ Central ____ East ____ Southern ____
 
 ## Page 2
 
-**1.3** [[s09-E1-3]]
+**1.3** Use Map 3. Write the letter for each place.
 
 **Map 3**
 
@@ -45,7 +45,7 @@ North ____ West ____ Central ____ East ____ Southern ____
 
 Sahara ____ Sahel ____ savanna ____ rain forest ____ Kilimanjaro ____ Cape of Good Hope ____ Great Rift Valley ____ Lake Victoria ____
 
-**2.1** [[s09-E2-1]]
+**2.1** Use Map 4. Name the country, its capital and one other city.
 
 **Map 4**
 

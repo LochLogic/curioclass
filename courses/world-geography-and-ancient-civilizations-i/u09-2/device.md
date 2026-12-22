@@ -9,8 +9,8 @@ credit: ours
 
 Use this card only if you have a device. Use the table on your P sheet. Work alone.
 
-**P.3** [[s09-P3]]
+**P.3** If you have a device, make the same keyed map on it. Save it.
 
-**P.4** [[s09-P4]]
+**P.4** If you have a device, make the same graph on it. Save it.
 
 Save both files on the device with your initials.

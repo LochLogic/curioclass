@@ -16,6 +16,6 @@ credit: ours
 | Kalinago | Dominica |
 | Lenca | Honduras |
 | Miskitu | Honduras and Nicaragua |
-| Taíno | Borikén, which is also called Puerto Rico, and other islands |
+| Taíno | Puerto Rico and other islands |
 
 *Summary by Curio Class. The name of the people is left out.*

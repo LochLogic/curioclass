@@ -13,7 +13,7 @@ Name ______________________________
 
 ## Page 1
 
-**1.1** [[s10-E1-1]] Some circles are extra.
+**1.1** Look at Map A. Write the number of each place. Some circles are extra.
 
 Central America ____ Caribbean Sea ____ Gulf of Mexico ____  
 Yucatan Peninsula ____ Panama Canal ____ Pacific Ocean ____
@@ -30,13 +30,13 @@ Yucatan Peninsula ____ Panama Canal ____ Pacific Ocean ____
 
 Some numbers and one letter are extra. A line joins a number to its place.
 
-**2.1** [[s10-E2-1]]
+**2.1** Look at Map B. Write the number of each country.
 
 Belize ____ Costa Rica ____ Cuba ____ Dominican Republic ____  
 El Salvador ____ Guatemala ____ Haiti ____ Honduras ____  
 Jamaica ____ Nicaragua ____ Panama ____ The Bahamas ____
 
-**2.2** [[s10-E2-2]]
+**2.2** Look at Map B. Write the letter of each city.
 
 Guatemala City ____ Havana ____ Panama City ____ Santo Domingo ____
 

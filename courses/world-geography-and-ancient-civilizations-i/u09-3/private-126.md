@@ -7,7 +7,7 @@ credit: ours
 ---
 # A question to answer alone
 
-[[s09-P126-3]]
+Could tax money make it right to force people to move? Tell why.
 
 ______________________________________________________________
 

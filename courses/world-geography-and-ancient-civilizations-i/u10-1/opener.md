@@ -9,13 +9,13 @@ credit: ours
 
 These three days open unit 10. Students meet four peoples through their own public pages. Then they label the seas and countries of Central America and the Caribbean, and explain why people live and work where they do.
 
-**Before day 132.** Print the section 10.1 pack once for each student and staple it. It holds Four peoples speak, Three maps, Two blank maps, and Lark and other places. Post the unit question on the board. Keep the news slip out of sight.
+**Before day 132.** Print the section 10.1 pack once for each student and staple it. It holds Four peoples speak, Maps 1 and 2, Map 3, Two blank maps, and Lark and other places. Post the unit question on the board. Keep the news slip out of sight.
 
 **After each day.** Mark the exit slips, about 20 seconds each, 10 minutes for thirty. Sort them by letter as you go.
 
 **Before day 133.** Print eight copies of Second try 133.
 
-**Before day 134.** Print eight copies of Second try 134. Ask students to bring back both maps.
+**Before day 134.** Print eight copies of Second try 134. Ask students to bring back both maps. Print one clean Two blank maps for each student.
 
 **With care.** Taíno, Kalinago, Lenca and Miskitu people live today. Use the names that they use. Older books say Carib and Miskito, so students may meet those words. Talk about each people in the present tense. Never ask a student about their own family or ancestors. Leave out prayers and ceremonies. If a student says that a people is gone, point to the date on the card.
 

@@ -33,7 +33,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-X139** Card A tells about Lenca people. Card B tells about Miskitu people. Score the two names together. Accept Miskito. (K)
 
-**s10-X139b** On Card A, people choose to work together to defend the land. On Card B, farmers choose to rest their fields. Score each choice. A copied line with no word such as choose, but, while or instead earns no credit for the difference. (C O)
+**s10-X139b** On Card A, people choose to work together to defend the land. On Card B, farmers choose to rest their fields. Score each choice. Two different choices in the student's own words earn credit, with or without a joining word. Lines copied word for word earn no credit. (C O)
 
 **s10-P140-1** A bus goes there twice a day, so people can choose to visit. (C)
 
@@ -81,7 +81,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 **s10-E6-3** They share their life and respect each other. Accept working together or making decisions together. Copying Line 2 earns no credit. (C)
 
-**s10-E6-4** In Line 1 islanders use the sea to trade by canoe. In Line 2 Miskitu people talk about sharing and respect. One mark. It needs one true detail from each line. Accept any two details that differ. A copied line with no word such as but, while or different earns no credit. (C K L)
+**s10-E6-4** In Line 1 islanders use the sea to trade by canoe. In Line 2 Miskitu people talk about sharing and respect. One mark. It needs one true detail from each line. Accept any two details that differ. Two details that differ, in the student's own words, earn credit, with or without a joining word. Lines copied word for word earn no credit. (C K L)
 
 **s10-X142** I changed my answer about the storm map, because the line shows only the center. Accept a specific change, or a reason for keeping the answer, with evidence from a sheet, a map or a retry card.
 
@@ -109,7 +109,7 @@ Teacher only. Score what the question asks for, and nothing more. Give credit fo
 
 ## Retry cards
 
-**Turned map.** A, 1. It is between Central America and the islands. N, 2. It is south and west of Central America. G, the Panama Canal. People dug it. Number 3 is the Yucatan Peninsula.
+**Turned map.** A, 1. It is between Central America and the islands. N, 2. It is south and west of Central America. Accept south or west. G, the Panama Canal. People dug it. Number 3 is the Yucatan Peninsula.
 
 **Three places to sort.** B, Santo Domingo is the city. El Salvador is the country. Hispaniola is the island.
 

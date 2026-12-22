@@ -13,11 +13,11 @@ These six days close the unit. Students read what outsiders wrote and what peopl
 
 **Before day 140.** Print Three cards and lined paper for each student. Copy or show The steep trail. Put away the pack before students write.
 
-**Before day 141.** Put both Evidence sheets together as one booklet for each student. Lay each student’s final storm map in a folder. Give a finished storm map to a student whose own map is not done.
+**Before day 141.** Tuck Evidence, pages 3 and 4 behind pages 1 and 2 for each student. Do not staple the two sheets together. Lay each student’s final storm map in a folder. Give a finished storm map to a student whose own map is not done.
 
 **After each lesson.** Mark the exit slips, about 10 minutes for thirty. On days 137, 138 and 139 add ten storm maps, 5 minutes. On day 140 also sort the paragraphs into ready and not yet, with one letter each. That takes about 20 seconds each, or 10 minutes, so the evening is about 20 minutes. Write no comments on the paragraphs.
 
-**On day 141.** Students hand in Evidence, pages 1 and 2, when Parts 1 and 2 are done. They may ask for them back. If no one needs you, mark those pages with an answer strip while the class works, about 15 seconds each, or 8 minutes. That evening mark the rest, about 100 seconds a student, which is 50 minutes for thirty. This is a long evening, because students need the test back on day 142. If the strip has to wait, it is about 58 minutes. Each short question has one mark, with no half marks and no comments.
+**On day 141.** Students hand in Evidence, pages 1 and 2, when Parts 1 and 2 are done. They may ask for them back. If no one needs you, mark those pages with an answer strip while the class works, about 25 seconds each, or 12 minutes. For each matching set, circle only the misses and write one count. The six matching sets are 1.1, 2.1, 2.2, 2.3, 5.1 and 5.3. That evening mark the rest, about two minutes a student, or 63 minutes for thirty. This is a long evening, because students need the test back on day 142. If pages 1 and 2 have to wait, it is about 75 minutes. Each short question has one mark, with no half marks and no comments.
 
 **After day 142.** Read the retries and the last slips, about 18 minutes for thirty. They can wait a day.
 

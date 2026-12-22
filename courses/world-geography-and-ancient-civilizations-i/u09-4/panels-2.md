@@ -33,6 +33,6 @@ credit: ours
 
 <svg xmlns="http://www.w3.org/2000/svg" width="510" height="40" viewBox="0 0 510 40" style="max-width:100%;height:auto" role="img"><rect x="1" y="1" width="508" height="38" fill="#f6efdc" stroke="#172635"/><g font-family="Arial" font-size="16" fill="#182f45"><circle cx="15" cy="20" r="3.5" fill="#152534"/><text x="25" y="26">homes</text><rect x="100" y="14" width="12" height="12" fill="#fff" stroke="#152534" stroke-width="2"/><text x="118" y="26">well</text><path d="M180 20 215 20" fill="none" stroke="#7e3520" stroke-width="2.5" stroke-dasharray="6 4"/><path d="M205.1 15.2L215 20L205.1 24.8" fill="none" stroke="#7e3520" stroke-width="2.5"/><text x="224" y="26">paths of herders</text><rect x="375" y="12" width="22" height="16" fill="#9cc7dc" stroke="#115f88"/><text x="404" y="26">river</text></g></svg>
 
-**4.4** [[s09-E4-4]]
+**4.4** Put an X on the second map where people may disagree. What do both groups want there?
 
 ______________________________________________
