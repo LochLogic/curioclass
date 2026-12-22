@@ -1078,6 +1078,12 @@ def check(course):
             if len(nums) > 2 and run(nums[1:]):
                 notes.append('unit %s: day %d opens the unit early, the rest runs %d to %d; is the early start meant?'
                              % (s, nums[0], nums[1], nums[-1]))
+            # one held later day that closes the unit after the next unit starts, the rest in a row before it
+            # (WGAC-I unit 3 keeps its informed action look-back to day 55, the start of unit 5, by the frame and the
+            # scope and sequence, 2026-11-14) is the same design the other way round, read as a note
+            elif len(nums) > 2 and run(nums[:-1]):
+                notes.append('unit %s: day %d is held back to close the unit late, the rest runs %d to %d; is the late '
+                             'day meant?' % (s, nums[-1], nums[0], nums[-2]))
             else:
                 fails.append('unit %s: day numbers are not consecutive: %s' % (s, nums))
         for d in sd:
