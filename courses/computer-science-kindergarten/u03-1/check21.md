@@ -1,0 +1,14 @@
+---
+piece: blank
+course: computer-science-kindergarten
+unit: 3.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Offer two forward cards and one of each turn shuffled. Leave the strip intact behind a folder.
+---
+# Corner Star
+
+<!-- item: s03-E1a -->
+Use three cards to reach the star.
+
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="435" viewBox="-45 0 410 435" style="width:100%;height:auto" role="img" aria-label="Corner Star"><g stroke="#163449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(10 10) scale(1) rotate(0 50 50)"><rect x="0" y="0" width="100" height="100" rx="0" fill="white"/><g transform="translate(4 4) scale(0.92) rotate(0 50 50)"></g><rect x="100" y="0" width="100" height="100" rx="0" fill="white"/><g transform="translate(104 4) scale(0.92) rotate(0 50 50)"></g><rect x="200" y="0" width="100" height="100" rx="0" fill="white"/><g transform="translate(204 4) scale(0.92) rotate(0 50 50)"></g><rect x="0" y="100" width="100" height="100" rx="0" fill="white"/><g transform="translate(4 104) scale(0.92) rotate(0 50 50)"><path d="M50.0,6.0 61.8,33.8 91.8,36.4 69.0,56.2 75.9,85.6 50.0,70.0 24.1,85.6 31.0,56.2 8.2,36.4 38.2,33.8Z" fill="#ffdc87" stroke-width="3"/></g><rect x="100" y="100" width="100" height="100" rx="0" fill="white"/><g transform="translate(104 104) scale(0.92) rotate(0 50 50)"></g><rect x="200" y="100" width="100" height="100" rx="0" fill="white"/><g transform="translate(204 104) scale(0.92) rotate(0 50 50)"></g><rect x="0" y="200" width="100" height="100" rx="0" fill="white"/><g transform="translate(4 204) scale(0.92) rotate(0 50 50)"></g><rect x="100" y="200" width="100" height="100" rx="0" fill="white"/><g transform="translate(104 204) scale(0.92) rotate(0 50 50)"><rect x="19" y="27" width="62" height="59" rx="14" fill="#c3ebee"/><path d="M36 27L50 5L64 27Z" fill="#163449" stroke-width="3"/><circle cx="38" cy="47" r="5" fill="#163449"/><circle cx="62" cy="47" r="5" fill="#163449"/><path d="M37 65Q50 76 63 65" fill="none" stroke-width="3"/><path d="M17 40L4 54L17 68Z" fill="#ffdc87" stroke-width="3"/><circle cx="88" cy="54" r="8" fill="#ffdc87"/></g><rect x="200" y="200" width="100" height="100" rx="0" fill="white"/><g transform="translate(204 204) scale(0.92) rotate(0 50 50)"></g></g><g transform="translate(10 325) scale(1) rotate(0 50 50)"><path d="M0 0V100" fill="#163449" stroke-width="9"/><g transform="translate(0 0) scale(1) rotate(0 50 50)"><rect x="4" y="1" width="95" height="98" rx="0" fill="white"/></g><g transform="translate(100 0) scale(1) rotate(0 50 50)"><rect x="4" y="1" width="95" height="98" rx="0" fill="white"/></g><g transform="translate(200 0) scale(1) rotate(0 50 50)"><rect x="4" y="1" width="95" height="98" rx="0" fill="white"/></g></g></g></svg>

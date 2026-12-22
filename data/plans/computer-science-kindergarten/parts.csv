@@ -6,3 +6,37 @@ EK-SYS-IM-13,action,identify,Choose a careful and fair move,1,1.1
 EK-SYS-IM-13,effect,identify,Explain who benefits and how,1,1.1
 EK-SYS-SE-12,sort,differentiate,Separate shareable and private information,1,1.1
 EK-SYS-SE-12,help,differentiate,Report a request while keeping the password private,1,1.1
+EK-ALG-PS-01,follow,carry out,Follow the pictured actions in order,2,2.1
+EK-ALG-PS-01,build,carry out,Arrange a school routine,2,2.1
+EK-ALG-PS-01,name,carry out,Name the ordered steps an algorithm,2,2.1
+EK-ALG-IM-03,task,describe,Identify the chosen job,2,2.1
+EK-ALG-IM-03,part,describe,Name one supplied action,2,2.1
+EK-ALG-IM-03,order,describe,Show the order and identify the first step,2,2.1
+EK-SOC-HU-15,maker,explain,Identify a human game maker,2,2.1
+EK-SOC-HU-15,design,explain,Describe work before play,2,2.1
+EK-ALG-ML-02,feature,recognize,Identify what each group shares,2,2.1
+EK-ALG-ML-02,place,recognize,Apply the feature to another card,2,2.1
+EK-SYS-SE-12,sort,differentiate,Sample unit 1 contact privacy,2,2.1
+EK-SYS-IM-13,action,identify,Sample unit 1 turn taking,2,2.1
+EK-PRO-VD-05,meaning,identify,Read a sign or gesture in context,3,3.1
+EK-PRO-VD-05,action,identify,Connect the message to an action,3,3.1
+EK-PRO-PD-04,route,create,Order commands for a goal and demonstrate their effect,3,3.1
+EK-PRO-RD-06,steps,describe,Show each successive action or position,3,3.1
+EK-PRO-RD-06,finish,describe,Show the final position,3,3.1
+EK-PRO-TR-07,first,identify,Find the first departure from the plan,3,3.1
+EK-DAT-DI-09,ask,pose,Ask a concrete question that counting can answer,4,4.1
+EK-DAT-DI-09,collect,collect,Gather one answer at a time,4,4.1
+EK-DAT-DC-08,group,record,Record each answer once with its matching picture,4,4.1
+EK-DAT-DC-08,compare,compare,Read the groups by count,4,4.1
+EK-DAT-IM-10,choice,decide,Choose by the agreed count rule,4,4.1
+EK-DAT-IM-10,reason,compare,Support a decision with counts,4,4.1
+EK-PRO-RD-06,steps,describe,Track successive positions,4,4.1
+EK-PRO-RD-06,finish,describe,Show the final position,4,4.1
+EK-PRO-TR-07,first,identify,Find the first wrong command,4,4.1
+EK-PRO-PD-04,route,create,Build a three-command route,4,4.1
+EK-PRO-VD-05,action,identify,Connect a sign with an action,4,4.1
+EK-SYS-SE-12,sort,differentiate,Sort a pretend detail by privacy,4,4.1
+EK-SOC-CE-16,find,identify,Find a computing device in each setting,5,5.1
+EK-SOC-CE-16,use,describe,Connect a device to a possible task,5,5.1
+EK-SOC-HI-14,order,order,Place the earlier device on the left,5,5.1
+EK-SOC-HI-14,change,describe,Compare visible features,5,5.1
