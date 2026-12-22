@@ -1,5 +1,7 @@
 # Consolidation plan: one flat product, then an architecture that scales
 
+> **Record, not current (2026-12-21):** steps 0 to 4 are done; the open step 5 items are later.csv L131; step 6 never ran. Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 Status: 2026-11-25. Steps 0 to 4 are done (reports in docs/reviews/consolidation/; step 4 closed with 4.L and the
 pedagogy-architecture review's changes 1 to 9). Step 5: items 1 and 5 are done; items 2 to 4 and 6 are tool work and
 wait for Cory's go (the tool catalog is deferred, curriculum first). Step 6, the close, is not done. Curriculum writing
