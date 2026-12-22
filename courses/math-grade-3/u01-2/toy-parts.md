@@ -85,4 +85,6 @@ Title _____________________________
 <text x="3" y="94">Wheels</text>
 </svg>
 
+Dark lines mark whole spaces. Light lines mark halfway points.
+
 Count axis ______________________________

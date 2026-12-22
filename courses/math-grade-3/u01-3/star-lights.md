@@ -9,7 +9,11 @@ credit: ours
 
 *invented for practice*
 
+Each light makes eleven stars.
+
 Light symbol: □
+
+Count only the lights inside the plan.
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 137" role="img" aria-label="Floor plan with light symbols" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
 <rect x="21" y="14" width="326" height="102" fill="none" stroke="#111"/>

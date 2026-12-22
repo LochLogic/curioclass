@@ -338,3 +338,13 @@ s08-P44-5,Names the roll only.,,,E,Link the food to the displayed result.
 s08-P44-6,Repeats the first snack unchanged.,,,K,Select a different available food that could serve the given purpose.
 s08-P44-7,Tells only a story about sunshine.,,,H,Indicate the drink or crackers on the relevant ad.
 s08-P44-8,Mari wants the drink without reference to the grin.,,,J,Indicate how hiding the grin may change the appeal. Accept no change with a reason.
+s10-X51a,Wait because I told once.,,,A,No further attempt.
+s10-X51b,I like that desk.,,,D,Unrelated detail.
+s10-E1,Stays with the art teacher to wait.,,,A,No new adult.
+s10-E1,Only the classmate.,,,E,Stops with a peer.
+s10-E2,I promised to keep it secret.,,,B,Withholds the concern.
+s10-E2,Help me!,,,C,Credit the appeal only.
+s10-E3,I like that bag.,,,D,Decoration alone.
+s10-P51-1,Stops at the first adult to wait.,,,A,Continue the path to another trusted adult.
+s10-P51-2,Ends the call at Tell.,,,x,Point to asking for help now after naming the concern.
+s10-P52-1,Points only to Ms. Kay.,,,x,Locate the friend whose concern Ren carries.
