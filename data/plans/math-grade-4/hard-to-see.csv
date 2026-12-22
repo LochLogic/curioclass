@@ -1,0 +1,44 @@
+day,idea,kind,note
+1,"When one side stays at 3, the area can only grow by a whole line of 3, so 20 is never reached.",moves,Students who think 20 works want to add two loose tiles.
+2,"The search can stop, because every rectangle with a longer side already showed up with its short side.",hidden,"The untested pairs are the ones already found, turned around."
+3,"A prime number is known by the tries that fail, not by one that works.",many tries,Students who stop at one or two failed tests guess right without a proof.
+4,"A close multiple does not fit: the last row comes up short, however near the number is.",picture is enough,A drawing with one short last row shows it.
+5,"The turns that touch one locker are its factors, though each turn is seen as multiples.",moves,The same marks are read across for one turn and down for one locker.
+6,An answer that comes quickly still needs a reason that proves it.,none,Students often know the answer and leave out the second multiple.
+7,Nothing new to picture. This is the unit assessment.,none,Students may draw their own rectangles.
+8,"A list is complete because every smaller side was tested, not because no more pairs come to mind.",many tries,This is the reason that most often needs a rewrite.
+9,"An amount past 1 still counts parts of one whole, not of both strips.",picture is enough,An outline around one strip settles it.
+10,A comparison of parts holds only when the two wholes are the same size.,hidden,The same-size whole is usually drawn and never said.
+11,Cutting a line leaves every point where it was.,moves,Watch the old mark stay while new marks appear.
+12,Two names can stand at one point because they tell the same distance.,hidden,"Students read a name as a place, not a length."
+13,A benchmark says which side a fraction is on without finding its exact distance.,picture is enough,One line with 1/2 and 1 shows it.
+14,"Every part is cut, so both numbers change and the amount does not.",moves,The new lines cross the shaded and unshaded parts alike.
+15,A denominator can be made when the old parts split evenly into it.,many tries,Trying 14 twentieths shows what does not fit.
+16,A true equation can sit beside a wrong reason.,hidden,Students judge the numbers and skip the sentences.
+17,The multiplier counts the new pieces in each old piece.,picture is enough,One cut part shows it.
+18,Grouping joins parts without moving the point.,moves,Darker marks leave the point fixed.
+19,"When both are on one side of 1/2, the benchmark no longer settles it.",many tries,The gap to 1 is a second step.
+20,Matching one number turns two comparisons into one.,picture is enough,A line in the finer parts shows it.
+21,A claim needs the model and the reason as well as the equation.,none,Students know the answer and leave out one piece.
+22,A common denominator is a number of parts both wholes can be cut into.,hidden,The list of multiples does not show the cuts.
+23,"The quickest way depends on the numbers, so look before renaming.",many tries,Several ways are right.
+25,"Fixing one idea means saying what was wrong, not copying the new answer.",none,The day has no new idea.
+26,A fraction past 1 is one small part counted over and over.,hidden,A drawn strip shows the same part again and again.
+27,"The number of boxes is one factor, and the label in a box is the other.",hidden,The tape keeps both in view.
+28,The count changes while the size of a part stays.,many tries,One example does not show the pattern.
+29,"Three groups of three fourths are nine fourths, with no new cuts.",moves,Folded strips are laid end to end.
+30,One tape can be grouped by pans or by fifths.,moves,A second color regroups the same tape.
+31,A total sits between two whole numbers that can be written in the same parts.,hidden,The whole numbers are renamed to compare.
+32,A new order is not a new group.,moves,A pencil slides along the strip to change the groups.
+33,Four fourths inside a sum make one more whole.,moves,A ring closes around four parts.
+34,Taking away and counting up find the same missing part.,moves,Two jumps go opposite ways on one line.
+35,One whole can be opened into parts without changing the amount.,moves,A tape is cut and one part is crossed out.
+36,Two ways give the same difference.,many tries,Several problems show when each way is quick.
+37,The exchanged whole leaves the count of wholes.,moves,A strip is folded and moved out of the wholes.
+38,"The missing number can be at the start, the middle or the end.",hidden,A tape shows which part is missing.
+39,One third of a short strip and one third of a long strip differ.,hidden,Strips of two lengths are taped to the board.
+40,A mark halfway between two fourths is an eighth.,moves,Students cut each fourth of an inch in half.
+41,"One dot is one object, and equal lengths stack.",many tries,Many records are plotted on one scale.
+42,The scale stays even where no dot falls.,hidden,Empty spaces on the line still count.
+43,Nothing new to picture. This is the unit assessment.,none,Students may draw their own strips.
+44,"A mistake is changed, not hidden.",none,The packet and a second color show the change.
