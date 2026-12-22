@@ -1,5 +1,7 @@
 # Local-model drafting: the pilots (days set up 2026-11-26, not run; section plans running 2026-11-26)
 
+> **Record, not current (2026-12-21):** a pilot from before the lanes. Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 Cory 2026-11-26: "could we then use a local, academic LLM to draft all the days? then have you or codex run the fixes
 and then a refinement that's done only by you?" Set up, not run, on his word. The question it answers: does a free
 local draft plus a fix pass cost less than writing the day fresh, at the same bar?

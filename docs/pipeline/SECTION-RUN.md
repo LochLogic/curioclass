@@ -1,5 +1,7 @@
 # Curio Class section run
 
+> **Record, not current (2026-12-21):** section_run.py was the pre-lane runner; sections now run in the Codex lanes (COURSE-RUN.md, "The lanes"). Kept for its history and inbound links; for the current state read docs/HANDOFF.md.
+
 Cory set the section run cadence on November 27, 2026. One process per subject writes section plans and their data, then reviews the plans of finished units. A separate worker does each unit's key read later (see "After the review"). Day writing is a later stage of [the course run](../COURSE-RUN.md).
 
 | Lane | Course order |
