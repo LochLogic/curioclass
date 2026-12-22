@@ -1,0 +1,36 @@
+STATUS: FAIL
+Line: section health-grades-k-to-2 10.1
+
+I read the complete section plan, all 17 pieces, unit 10, the applicable course rules and data rows, and the incoming and outgoing hand-offs. The section preserves the sensitive-unit safeguards, gives children an accessible way to answer independently and provides a workable alternative activity. One required repair is incomplete. Children who miss the reason step can finish the response round without practicing that step.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u10-1.md:45,87-89 and retry.md:13-17 | FIRM | handoff | For D, the teacher demonstrates what the adult can do, but children repeat only Sol's request. That line supplies no reason for choosing the helper. Unit field 7 requires a reason, and scope-and-sequence.md:27 requires children to rehearse the most frequently missed step. The same omission carries into the private retry. | For D, retain the written appeal and add a pictured reason task after collection. Have each child indicate what the leader could do that would help Sol, then retry with the office adult. Use the existing Listen, Help and Bag symbols. Give 60 seconds for modeling, 45 seconds per child for the first turn, 60 seconds for feedback and 45 seconds per child for the retry, totaling 300 seconds. |
+| u10-1.md:29,76 and track.md:13 | SOFT | content | Item 2 moves Lee from the community center in s10.md:39 to a track meet. The concern and tested action survive, but the section changes a unit-owned assessment scene without explaining how the settings fit together. | Locate the track meet at the community center. Retain the separate track and coach pictures and the current item ID. |
+| u10-1.md:48,121 | SOFT | other | The source handoff still calls the crisis-support source outstanding, although sources.csv:117 records 10H as checked. The Missouri reference named here has no matching source row. | Identify 10H as the crisis-support reference. Replace the unverified Missouri citation with the applicable recorded references 10C-10F, or have the lead verify and register Missouri separately if it contributes a distinct fact. |
+| opener.md:10-24 | SOFT | other | The opener explains participation, disclosure and access well, but omits the error register and the supply summary expected by LESSON-DAY.md:32-36. A teacher must reconstruct these from the two days. | Add a compact A-E table with the observed sign and response, including the corrected D repair. Add the per-child folder contents, teacher-only record and separate garden materials. |
+
+Counts: 1 FIRM, 3 SOFT
+
+Data fixes for the lead:
+
+- `errors.csv:113`, stretch 10, letter D, replace `if_many` with `Return or Respond. Show what the adult can do. After collection, have each child indicate how the helper could help Sol. Give feedback and retry with another adult.`
+- `errors.csv:114`, stretch 10, letter E, set `shows` to `Treats a peer alone as sufficient protection when adult help is still needed.` Set `source` to `Anticipated from the classmate portrait in item 1, from memory.` The present `shows` cell contains the source and the `source` cell contains a prefill instruction. Match `example` and `if_many` to u10-1.md:46.
+
+For the layer above: none. Unit field 7 already supplies the missing D action.
+
+For the layers below: Day 52 needs the D repair in its final five minutes and corresponding private retry. Keep the assessment independent and the repair materials sealed until collection. See the days report.
+
+Checked / not checked:
+
+- Read the section, pieces, unit, defaults, relevant frame and scope lines, engine and lesson rules, applicable ledger, assessment, material, source and hand-back rows. Checked the unit 9 notice and day 56 routing.
+- Both `dayshape.py` reports returned zero off-engine findings. The recorded rehearsal engine permits the optional second Together round. The section explains its engine choice.
+- `lesson.py check` could not create temporary print files. The text-only rerun reported zero failures for all 17 pieces and both days, with a nonzero overall exit outside the filtered results. `frame.py check` returned zero failures.
+- Verified the practice actions against [NHES 2024](https://shapeamerica.org/standards/health/new-he-standards/) and the outcome against [HECAT Appendix 3, page 3](https://www.cdc.gov/healthy-youth/hecat/pdfs/HECAT_Appendix_03.pdf#page=3).
+- Checked autonomy, disclosure and continued telling against [Council of Europe guidance](https://www.coe.int/en/web/children/kiko-and-the-hand), [NSPCC Talk PANTS](https://www.nspcc.org.uk/advice-for-families/pants-underwear-rule), [NSPCC caregiver guidance](https://www.nspcc.org.uk/advice-for-families/pants-underwear-rule/pants-how-to-answer-questions/) and [NSW Stage 1 guidance](https://education.nsw.gov.au/content/dam/main-education/documents/teaching-and-learning/curriculum/respectful-relationships-education/rre-teaching-s1.pdf#page=35). The [cited NSW Early Stage 1 document](https://education.nsw.gov.au/content/dam/main-education/documents/teaching-and-learning/curriculum/respectful-relationships-education/rre-teaching-es1.pdf#page=23) was available in search excerpts. Its full document and the [Missouri guidance](https://www.missourikidsfirst.org/wp-content/uploads/OCCR-child-sexual-abuse-prevention-education-1.pdf) could not be opened.
+- Verified the hotline descriptions against [Child Welfare Information Gateway, page 5](https://artifacts.childwelfare.gov/public/documents/what-is-child-abuse-neglect-recognizing-signs-symptoms.pdf?VersionId=09Onrqkk1hD1tkCnyOFJs4EZDRjNHdTZ#page=5) and the [988 Lifeline](https://988lifeline.org/).
+- Checked picture content against the tasks and keys. Rendered appearance, print fit, local reporting procedures, actual supervision arrangements and classroom timing were not verified. The anticipated errors A-E are explicitly from memory. The timing estimates are untested.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:health-grades-k-to-2:10.1": {"courses/health-grades-k-to-2/u10-1/bo.md": "3feabe60b477c535", "courses/health-grades-k-to-2/u10-1/club.md": "7038d02ca9702fff", "courses/health-grades-k-to-2/u10-1/cover.md": "55975f4db2bea8eb", "courses/health-grades-k-to-2/u10-1/faces.md": "860523966b7cf264", "courses/health-grades-k-to-2/u10-1/fair.md": "1d916b237fe5b8b9", "courses/health-grades-k-to-2/u10-1/family.md": "74becd3f147a6789", "courses/health-grades-k-to-2/u10-1/garden.md": "adabf4081a3f2986", "courses/health-grades-k-to-2/u10-1/help.md": "dcccb1cb2aa44387", "courses/health-grades-k-to-2/u10-1/home.md": "62e5d2cae33dc2b6", "courses/health-grades-k-to-2/u10-1/kit.md": "eca19dba1445f05f", "courses/health-grades-k-to-2/u10-1/opener.md": "2bd13bb19f5b3798", "courses/health-grades-k-to-2/u10-1/record.md": "1c83b732dc4a290d", "courses/health-grades-k-to-2/u10-1/ren.md": "2f9168232a8f479e", "courses/health-grades-k-to-2/u10-1/retry.md": "1c92b550ab355933", "courses/health-grades-k-to-2/u10-1/space.md": "84c0435879f80270", "courses/health-grades-k-to-2/u10-1/symbols.md": "e38e29087792b765", "courses/health-grades-k-to-2/u10-1/track.md": "a4a43f057ded9269", "docs/courses/health-grades-k-to-2/u10-1.md": "cf44334034123313"}} -->
