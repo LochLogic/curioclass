@@ -23,9 +23,9 @@ On these three days each student picks one topic, writes questions, and learns t
 
 The test on trade and conquest is day 112. Only two short question sets are new that day.
 
-**Your marking.** After day 109, circle cues on the Feedback slip. Plan about two minutes a student, or 60 minutes for thirty, and leave the day 109 exits to a quick sort. After day 110, sort only the exits. After day 111, score the final record and report, about two minutes each, or 60 minutes. After day 112, mark only the test, about 50 minutes. If you can, put a weekend after day 109 or day 111.
+**Your marking.** After day 109, circle cues on the Feedback slip. Plan about 60 to 80 minutes for thirty, and leave the day 109 exits to a quick sort. After day 110, sort only the exits. After day 111, score the final record and report, about 60 to 80 minutes for thirty. After day 112, mark only the test, about 50 minutes. If you can, put a weekend after day 109 or day 111.
 
-**Before day 105.** Print the topic sheet and the Question slip for each student. **Before day 106.** Print the practice leaves each student chose, plus the market pages. **Before day 109.** Print the matching Research pack. Keep all four packs sealed, because an unused one becomes the retry on day 113.
+**Before day 105.** Print the topic sheet for each student, with the Question slip on its back. **Before day 106.** Print the practice leaves each student chose, plus the market pages. **Before day 109.** Print the matching Research pack. Keep all four packs sealed, because an unused one becomes the retry on day 113.
 
 **With care.** The Egyptian calendar still lives in the calendar of the Coptic Orthodox Church, and Coptic people today are not ancient people. Al-Khwarizmi worked in Baghdad under a Muslim ruler. Credit him and other named people, not a whole faith. No student has to choose a topic linked to a faith, say what they believe, or speak for a group. No topic is a contest over who was first or best.
 

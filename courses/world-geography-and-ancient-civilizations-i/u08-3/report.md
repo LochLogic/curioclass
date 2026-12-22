@@ -11,7 +11,7 @@ credit: ours
 
 Name ______________________________ Draft ____ Final ____
 
-**Why does an ancient society still matter today?** Write one or two sentences in each part. Name a source each time you use one.
+**Why does an ancient society still matter today?** Write one or two sentences in each part. Use your own words, or put a source’s words in quotation marks. Name a source each time you use one.
 
 **3.1 The contribution.** Name the contribution, and show it with a detail from Leaf A.
 
@@ -57,7 +57,7 @@ ____________________________________________________
 
 ____________________________________________________
 
-**3.5 Source list, day 110.** Credit all three leaves.
+**3.5 Source list, day 110.** Credit all three leaves. Then check that parts 3.1 to 3.4 name a source beside each idea.
 
 | Maker | Title or object | Page, part or number |
 |---|---|---|

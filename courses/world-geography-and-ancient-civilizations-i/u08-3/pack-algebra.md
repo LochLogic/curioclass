@@ -21,7 +21,7 @@ These leaves are new. Use the letters and numbers to point to a line.
 
 **Leaf B. Al-Khwarizmi, last changed in 1999.** A web page for students by J. J. O’Connor and E. F. Robertson, who write about the history of math. They compare what several historians say. Our summary.
 
-**B1** Our word algebra comes from the title of his book. Algorithm comes from his name.
+**B1** He meant the book to be practical, for things such as inheritance and trade. Our word algebra comes from its title.
 
 **B2** One of his other books, on numbers, was changed a good deal when it was put into Latin.
 

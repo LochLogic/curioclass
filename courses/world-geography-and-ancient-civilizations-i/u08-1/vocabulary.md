@@ -18,6 +18,6 @@ credit: ours
 | 100 | Network | Many places joined by links. |
 | 101 | Empire | One power rules several lands or peoples. |
 | 101 | Conquest | Taking control by force. |
-| 101 | Displacement | Having to leave a place because it cannot be used safely. |
+| 101 | Displacement | Having to leave a place because it cannot be used safely. Sometimes people are forced out by a ruler or an army. |
 
 Cut the rows apart. Post each word on its day.

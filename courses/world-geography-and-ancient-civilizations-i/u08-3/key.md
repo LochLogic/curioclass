@@ -21,13 +21,13 @@ For parts 3 to 8, judge the final record and report from day 111. Accept short p
 
 **s08-E1-1** Import, wine, copper or tin. Export, cotton cloth, ivory or pepper. Accept one of each. Both must be on the right side. (A)
 
-**s08-E1-2** It could go by land from Chang’an through Bactra to Barygaza. Then a ship could take it to the Red Sea. Naming one place where land meets sea, or the order land and then sea, is enough. (K)
+**s08-E1-2** It could go by land from Chang’an through Bactra to Barygaza. Then a ship could take it to the Red Sea. The answer must name a place on the map where the trip changes from land to sea. (K)
 
 **s08-E1-3** T, M, N, K. (Q C)
 
 **s08-E1-4** Writing can travel on things that people carry or trade. Greek letters had reached India on coins. Accept that some people in India saw or used coins with Greek writing. Only copying the words on the card does not say what they suggest. (L)
 
-**s08-E1-5** A design can pass from one people to another. A design known in Egyptian art was used on a carving in a Phoenician style, and the carving ended up in Assyria. Accept any answer that shows a design passing from one people to another, with the two named. An answer that only says the ivory traveled does not tell about the design. (A)
+**s08-E1-5** A design can pass from one people to another. A design known in Egyptian art was used on a carving in a Phoenician style, and the carving ended up in Assyria. Accept any answer that shows a design passing from one people to another, with two peoples from the card named. An answer that only says the ivory traveled does not tell about the design. (A)
 
 **s08-E1-6** No. A few coins and one carving cannot tell what most people spoke or believed. Accept that people can use or copy a thing and keep their own language and beliefs. (L O)
 
@@ -39,7 +39,7 @@ For parts 3 to 8, judge the final record and report from day 111. Accept short p
 
 **s08-E2-2** Accept any gap about the takeover, such as whether there was a war, when it happened, who ruled before, or why he did it. (O)
 
-**s08-E3-1** Name what people made or worked out, and give one fitting detail from the primary leaf in the student’s own words. See the topic lines in the key. (E)
+**s08-E3-1** Name what people made or worked out, and give one fitting detail from the primary leaf, in the student’s own words or in quotation marks. See the topic lines in the key. (E)
 
 **s08-E3-2** Name at least two groups or users, tell one change, and use an idea from each expert. See the topic lines in the key. (E)
 
@@ -63,7 +63,7 @@ For parts 3 to 8, judge the final record and report from day 111. Accept short p
 
 **s08-E7-2** Name a line and give a sound reason, such as that it does not help the question, it repeats another line, or the maker could not know it. Any line that is not used in the report can be right. (O)
 
-**s08-E8-1** Give the first question, a new or narrower question about people, and the line that led to it. The line must fit the change. (G)
+**s08-E8-1** Give the first question, a new or narrower question about people, and the line that led to it. The line must fit the change. Accept the same question about people made clearer, if the line shows how. Accept a change to a supporting question. Accept a line from a practice leaf. (G)
 
 **s08-E8-2** Name a group of users and tell what they could do because of it, with a sense of time or reach. Do not claim that a likeness proves a link. (M N)
 
@@ -77,9 +77,9 @@ These are examples. Students may use other lines.
 
 **A year of 365 days.** Contribution, a year of twelve months of thirty days and five more. Passed on, a calendar under Roman rule kept dates in step, and the Coptic calendar still has a short month. Both experts describe twelve months of thirty days and extra days, and both see a year that later changed. Belmonte cares about sky, dates and government. Wassef cares about a calendar that his church still uses. Lines that fit, A2 and A3 with B1, B3 with C2. Fair to leave out, A1, because priests who lived long after the start were praising their own land. A limit, no leaf shows who made the calendar.
 
-**Counting by sixties.** Contribution, numbers grouped by sixties. A1 shows a scribe using them. Passed on, from Sumerians to Babylonians to Greek astronomers to clocks. Both experts say that the system came from the Sumerians and that nobody knows why sixty was picked. O’Connor and Robertson care about how the numbers work. Lombardi cares about time. Lines that fit, B1 with C1, B2 with C1. Easy to leave out, A3 or B3. A limit, the tablet is not a clock.
+**Counting by sixties.** Contribution, numbers grouped by sixties. A1 shows a scribe using them. Passed on, from Sumerians to Babylonians to Greek astronomers to clocks. Both experts say that the system came from the Sumerians and that nobody knows why sixty was picked. O’Connor and Robertson care about how the numbers work. Lombardi cares about time. Lines that fit, B1 with C1, B2 with C1, and A2 with B1 or C1, because these are about counting by sixties. Easy to leave out, A3 or B3. A limit, the tablet is not a clock.
 
-**Algebra.** Contribution, a book that taught a way to solve everyday problems. Passed on, in Arabic first, then in Latin in Europe. Both experts show that his work moved into Latin and reached new readers. O’Connor and Robertson care about the man and what historians say of him. Heeffer cares about copies of the book. Lines that fit, B2 with C1, A1 with A2. Easy to leave out, C3 or A3. A limit, the leaves do not show that he was the first to solve such problems.
+**Algebra.** Contribution, a book that taught a way to solve everyday problems. Passed on, in Arabic first, then in Latin in Europe. Both experts show that his work moved into Latin and reached new readers. O’Connor and Robertson care about the man and what historians say of him. Heeffer cares about copies of the book. Lines that fit, A1 with B1, because both are about his book, and B2 with C1. Easy to leave out, C3 or A3. A limit, the leaves do not show that he was the first to solve such problems.
 
 **Market paragraphs** For day 109, “A cart could pass” is a use the sketch allows. It does not show what the planner wanted. Add “may have.” For day 110, the source line needs “sketch and words of a stall keeper, side 1,” so a reader can find it.
 
