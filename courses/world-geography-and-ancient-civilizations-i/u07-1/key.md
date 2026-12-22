@@ -37,7 +37,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-X89** People already learned and gathered in synagogues before 70 CE. After the loss, rabbis still studied and taught. So Jewish learning did not end with the temple. Score two parts, use of both notes and what went on. Copying both notes without saying what went on earns the first part only. (E N)
 
-**s07-P89-1** They taught the law to students, and they set times for daily prayer in words. Accept any words that mean the same. A line copied word for word from an account earns no credit. (E)
+**s07-P89-1** They passed on the law by teaching it, and they had people say prayers each day in place of the offerings. For Account 1, accept that their teachings were gathered in the Mishnah. Accept any words that mean the same. A line copied word for word from an account earns no credit. (E)
 
 **s07-P89-2** The Middle East and North Africa, and North America. It cannot tell how often people go to services. Accept any thing that the question did not ask, such as what each person believes or how a family keeps a holiday. (AG)
 

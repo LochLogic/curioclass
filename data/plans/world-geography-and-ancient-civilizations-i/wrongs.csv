@@ -846,3 +846,106 @@ s09-X118,The lake is east of the ocean.,,,X,Use only for this misconception. Cre
 s09-P118-1,Africa is sand from end to end.,,,A,Use only for this misconception. Credit supported alternatives.
 s09-P118-1,Africa is one country with one kind of land.,,,L,Use only for this misconception. Credit supported alternatives.
 s09-X119,"The capital is at 10° S, 2° W.",,,Z,Use only for this misconception. Credit supported alternatives.
+s09-X119,"The capital is at 2° N, 10° W.",,,B,Use only for this misconception. Credit supported alternatives.
+s09-X119,"The capital is at 8° N, 2° W.",,,M,Use only for this misconception. Credit supported alternatives.
+s09-X119,The capital is all the land inside the line.,,,Y,Use only for this misconception. Credit supported alternatives.
+s09-P119-1,"Pell is at 8° N, 4° E.",,,B,Use only for this misconception. Credit supported alternatives.
+s09-P119-1,"Fenn is at 8° N, 4° E.",,,Z,Use only for this misconception. Credit supported alternatives.
+s09-P119-1,Pell and Fenn are both capitals.,,,M,Use only for this misconception. Credit supported alternatives.
+s09-X120,Yes. A screen shows the true sizes.,,,N,Use only for this misconception. Credit supported alternatives.
+s09-X120,Yes. The land itself got bigger.,,,C,Use only for this misconception. Credit supported alternatives.
+s09-P120-1,The land under the patch got bigger.,,,C,Use only for this misconception. Credit supported alternatives.
+s09-P120-2,The bars do not have to match the trails.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-X121,"The bars reach 350 and 950, but the symbols are switched.",,,D,Use only for this misconception. Credit supported alternatives.
+s09-X121,"Site K gets the square, because rain makes a market permanent.",,,W,Use only for this misconception. Credit supported alternatives.
+s09-P121-1,Site A has the most rain.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-P121-2,Nothing else. Rain decides it.,,,W,Use only for this misconception. Credit supported alternatives.
+s09-P1,"The key says 900, but the mark is beside Site E.",,,D,Use only for this misconception. Credit supported alternatives.
+s09-P2,"The steps go 0, 300, 600, 900, 1,500 with the same space between each two.",,,D,Use only for this misconception. Credit supported alternatives.
+s09-P3,The saved map has rainfall but shows the markets in the wrong places.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-P4,The bars do not match the table.,,,D,Use only for this misconception. Credit supported alternatives.
+s09-P5,Rain makes the markets permanent.,,,W,Use only for this misconception. Credit supported alternatives.
+s09-X122,Dry weather forces everyone to fish.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-P122-1,The same weather means that everyone does the same work.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-P122-2,Nothing. The weather is still the same.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-X123,Yes. The dry year caused thirty years of damage.,,,AB,Use only for this misconception. Credit supported alternatives.
+s09-X123,Yes. A dry year proves that people made a desert.,,,F,Use only for this misconception. Credit supported alternatives.
+s09-X123b,It cannot help. They will fight.,,,O,Use only for this misconception. Credit supported alternatives.
+s09-P123-1,The maps show that the herders were at war.,,,O,Use only for this misconception. Credit supported alternatives.
+s09-P123-2,"No. The dry years caused it all, so turns cannot help.",,,AB,Use only for this misconception. Credit supported alternatives.
+s09-P123-2,No. A dry year proves that people cannot fix the land.,,,F,Use only for this misconception. Credit supported alternatives.
+s09-X124b,Everyone in the kingdom changed faith within a week.,,,G,Use only for this misconception. Credit supported alternatives.
+s09-X124b,King Ezana brought Christianity and Islam on the same day.,,,P,Use only for this misconception. Credit supported alternatives.
+s09-P124-1,"The guide, because writing is always fair and true.",,,S,Use only for this misconception. Credit supported alternatives.
+s09-P124-2,It shows that everyone was Christian by then.,,,G,Use only for this misconception. Credit supported alternatives.
+s09-X125,Both arrows say April to August.,,,Q,Use only for this misconception. Credit supported alternatives.
+s09-X125b,"Outsiders made all the choices, and Africans only watched.",,,H,Use only for this misconception. Credit supported alternatives.
+s09-X125b,"Islam began in Axum, and ships carried it away.",,,U,Use only for this misconception. Credit supported alternatives.
+s09-X125b,One ship had to carry the faith straight there.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-P125-1,Arab settlers brought the whole culture with them.,,,H,Use only for this misconception. Credit supported alternatives.
+s09-P125-2,Yes. One ship brought them straight from China.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-X126,"The X is on the south coast, in today’s Ghana.",,,I,Use only for this misconception. Credit supported alternatives.
+s09-X126,"The X is at Timbuktu, because it was the capital.",,,R,Use only for this misconception. Credit supported alternatives.
+s09-X126b,They owned every mine in Africa.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P126-1,"Al-Bakri’s report, and it tells about every town in Africa.",,,T,Use only for this misconception. Credit supported alternatives.
+s09-P126-2,It proves that every town in Africa sold ivory.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P126-3,"Yes, if the kingdom grew rich.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X127,Nothing is needed. One visit makes the town Muslim.,,,AD,Use only for this misconception. Credit supported alternatives.
+s09-X127b,"It was fine, because it made the towns rich.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X127b,"It was the same, because the traders paid and the people agreed.",,,AA,Use only for this misconception. Credit supported alternatives.
+s09-P127-1,Camels made every kingdom in Africa strong.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P127-2,"Nobody did, because the traders paid.",,,AA,Use only for this misconception. Credit supported alternatives.
+s09-P127-2,"It was worth it, because towns grew.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X128,The recording is only a made-up story.,,,K,Use only for this misconception. Credit supported alternatives.
+s09-X128,The book’s copier saw everything in it.,,,AC,Use only for this misconception. Credit supported alternatives.
+s09-X128b,Nothing. One record tells about everyone.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-P128-1,"The story is made up, so the order does not matter.",,,K,Use only for this misconception. Credit supported alternatives.
+s09-P128-1,Pickett was there and wrote what he saw.,,,AC,Use only for this misconception. Credit supported alternatives.
+s09-P128-2,"Yes. He wrote it, so he must have been there.",,,AC,Use only for this misconception. Credit supported alternatives.
+s09-P128-2,Yes. Writing is always fair.,,,S,Use only for this misconception. Credit supported alternatives.
+s09-W129,Every crossing was good for everyone.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-W129,"Forced crossings were fine, because trade grew.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-X129,"Everywhere, because lost land always means war.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-X129,Nowhere. The land only needs rain.,,,AB,Use only for this misconception. Credit supported alternatives.
+s09-X129b,Nothing can help. They must fight.,,,O,Use only for this misconception. Credit supported alternatives.
+s09-E1-1,The Atlantic is F and the Indian Ocean is A.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E1-2,West is J and East is H.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E1-2,"It is one country, so there are no regions.",,,L,Use only for this misconception. Credit supported alternatives.
+s09-E1-3,Every letter is the Sahara.,,,A,Use only for this misconception. Credit supported alternatives.
+s09-E1-3,The Cape of Good Hope is Q.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E2-1,Gaborone is the country.,,,Y,Use only for this misconception. Credit supported alternatives.
+s09-E2-1,Francistown is the capital.,,,M,Use only for this misconception. Credit supported alternatives.
+s09-E2-2,"25° N, 26° E.",,,Z,Use only for this misconception. Credit supported alternatives.
+s09-E2-2,"26° S, 25° E.",,,B,Use only for this misconception. Credit supported alternatives.
+s09-E2-3,It is southwest of the capital.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E3-1,"Africa shrank, so it is smaller on the globe.",,,C,Use only for this misconception. Credit supported alternatives.
+s09-E3-2,"Map 5, because Africa really is that small.",,,C,Use only for this misconception. Credit supported alternatives.
+s09-E3-2,"Either one, if it is on a screen.",,,N,Use only for this misconception. Credit supported alternatives.
+s09-E3-3,Nothing. Some maps have no distortion.,,,N,Use only for this misconception. Credit supported alternatives.
+s09-E4-1,The weather makes them all farm.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-E4-2,Dry land means that everyone has the same job.,,,E,Use only for this misconception. Credit supported alternatives.
+s09-E4-3,The drought. It proves that a desert came.,,,F,Use only for this misconception. Credit supported alternatives.
+s09-E4-3,The drought caused twenty years of damage.,,,AB,Use only for this misconception. Credit supported alternatives.
+s09-E4-4,"X on everything, because war will come everywhere.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-E4-5,"It cannot help, because people always fight over land.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-E4-6,"It must fail, because war is certain.",,,O,Use only for this misconception. Credit supported alternatives.
+s09-E5-1,Axum is 3 and Kilwa is 2.,,,X,Use only for this misconception. Credit supported alternatives.
+s09-E5-2,It ruled every port in Africa.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-E5-3,Everyone changed at once.,,,G,Use only for this misconception. Credit supported alternatives.
+s09-E5-3,They became Muslim that same year.,,,P,Use only for this misconception. Credit supported alternatives.
+s09-E5-4,Islam began in Axum.,,,U,Use only for this misconception. Credit supported alternatives.
+s09-E5-4,They did nothing. Only outsiders did.,,,H,Use only for this misconception. Credit supported alternatives.
+s09-E5-5,"One line goes straight from Kilwa to China, because no one stopped.",,,V,Use only for this misconception. Credit supported alternatives.
+s09-E5-6,Chinese dishes left Africa.,,,V,Use only for this misconception. Credit supported alternatives.
+s09-E5-7,"The wind always blows to India, so ships rowed home.",,,Q,Use only for this misconception. Credit supported alternatives.
+s09-E6-1,Ancient Ghana is 5.,,,I,Use only for this misconception. Credit supported alternatives.
+s09-E6-1,"Timbuktu is 1, because it was Ghana’s capital.",,,R,Use only for this misconception. Credit supported alternatives.
+s09-E6-2,"It had ports on the coast, where Ghana is now.",,,I,Use only for this misconception. Credit supported alternatives.
+s09-E6-3,It was the capital of ancient Ghana.,,,R,Use only for this misconception. Credit supported alternatives.
+s09-E6-4,Card M proves that every port sold ivory.,,,T,Use only for this misconception. Credit supported alternatives.
+s09-E6-4,"Card M is written, so it must be right about Africa.",,,S,Use only for this misconception. Credit supported alternatives.
+s09-E6-5,Yes. Someone paid for them.,,,AA,Use only for this misconception. Credit supported alternatives.
+s09-E6-5,"It does not matter, because traders made money.",,,J,Use only for this misconception. Credit supported alternatives.
+s09-E6-6,Nothing. The writer knew everything.,,,AC,Use only for this misconception. Credit supported alternatives.
+s09-E6-7,"One Muslim merchant came, so the whole town changed.",,,AD,Use only for this misconception. Credit supported alternatives.
+s09-E6-8,Nothing. The stories were only made up.,,,K,Use only for this misconception. Credit supported alternatives.
