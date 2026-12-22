@@ -1,0 +1,166 @@
+---
+piece: blank
+course: world-geography-and-ancient-civilizations-i
+unit: 5.4
+version: draft
+credit: ours
+---
+# Section 5.4 teacher key
+
+Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each requested component. Credit equivalent supported responses. Follow the student’s own earlier reasoning and count a mistake once. Give no hints.
+
+**s05-W68** Credit both answers, one attributed detail per source, explained human choices and local power, a reasoned reply and a specific limit. For example, water enabled farming but could not organize the Giza bakeries. Rekhmire’s procession shows Egyptian selection. Meroe pyramids show local royal investment while leaving household opinion open. (B AI)
+
+**s05-X68** for example, boats could move food, but neither the map nor selected images establish how much reached each household. A dated household receipt could document one delivery. Accept another river benefit linked to a specific gap and justified addition. (B V AI)
+
+**s05-E1-1** Delta at northern branches for Lower Egypt, upstream southern Egyptian valley for Upper Egypt and Nubia continuing south from Aswan through the cataracts. Mark each separately. (A)
+
+**s05-E1-2** Arrow from the southern reaches toward the northern sea. (A)
+
+**s05-E1-3** Upper refers to upstream and Lower to downstream. Credit river reasoning even with a prior placement error. (A)
+
+**s05-E2-1** Water and fertile silt support crops. Boats move goods. Desert hinders some attacks while travel remains possible. Flood and recession guide planting dates. Mark functions separately. (AB I)
+
+**s05-E2-2** People build or repair banks, schedule planting or organize transport. Accept another active decision. (B)
+
+**s05-E2-3** A low flood can leave fields dry or an excessive flood can damage banks and crops. (AB)
+
+**s05-E3-1** Royal dress or throne signals governing rank. The inscriptions link that office to divine standing. (X)
+
+**s05-E3-2** The king’s greater size stresses rank over those presenting tribute, not measured height. (C)
+
+**s05-E3-3** People in the procession or other subjects whose consent the scene cannot establish. (K)
+
+**s05-E3-4** A succession of rulers, usually related. (J)
+
+**s05-E3-5** Commissioned the Deir el-Bahari temple or ordered the Punt expedition. (W)
+
+**s05-E4-1** For example, farmers supply estates overseen by priests with scribes recording dues. Artisans supply royal projects for the pharaoh. Enslavers force enslaved people to work. Credit three explained supply or command links covering the six groups, including defensible inferred relationships. (Y)
+
+**s05-E4-2** An occupation describes work. A free person can owe temporary service. Enslavers claim ownership of people and force them to work. (D)
+
+**s05-E4-3** Homes and bakeries support provisioning but cannot establish anyone’s freedom or consent or exclude slavery elsewhere. (L)
+
+**s05-E5-1** Polytheism means belief in many gods. (N)
+
+**s05-E5-2** Osiris judges the dead and Anubis protects the dead or oversees embalming. Accept Ma’at linked to truth and order as one of two distinct roles. (Z)
+
+**s05-E5-3** Denying dishonest measures expresses the expectation that honest conduct matters for favorable judgment after death. (AK)
+
+**s05-E5-4** Mummification preserved the body for hoped-for continued life. (AA)
+
+**s05-E5-5** Belief cannot prove afterlife events. Denials cannot prove actual conduct. Ability to pay cannot prove goodness. Judge separately. (E M U)
+
+**s05-E6-1** Earlier to later, 2500, 1850, 1300 BCE. Use relative order alone here. (AE)
+
+**s05-E6-2** Old, organized pyramid building at Giza. Middle, canals managing farmland. New, major temple construction. Score matches separately from sequence. (AF)
+
+**s05-E6-3** Managed water reaches crops. Calculation and surveying measure plots or buildings. Star observations track time and the 365-day calendar organizes seasons. Papyrus is a plant writing surface. Hieroglyphs are written signs. Mark each use separately. (AB AC AD O T)
+
+**s05-E6-4** Dated use cannot exclude earlier use or show that all began together. (F)
+
+**s05-E7-1** For example, both farmed (Nile basins and Meroe fields) and had women rulers (Hatshepsut and Amanirenas). Accept two supported parallels across the societies without assuming identity. (AJ)
+
+**s05-E7-2** Pair political and economic evidence with dates on both sides. H shows Egyptian viceroy and tribute power in fourteenth-century BCE Nubia. Dynasty 25 Kushite rulers governed Egypt in the eighth and seventh centuries BCE. Giza bakeries provisioned pyramid work around 2500 BCE. K reports domestic life and research on iron production at Hamadab, third century BCE to fourth century CE. Accept equivalent dated pairs. Judge dates separately. (G S)
+
+**s05-E7-3** H presents an Egyptian elite view of tribute, K adds domestic traces and a Kushite monument such as Meroe pyramids shows local royal sponsorship. (AI)
+
+**s05-E7-4** Title held by royal women in Kush, some of whom governed. (Q)
+
+**s05-E7-5** Specific cases cannot establish entire economies, all opinions or the power of all women. Accept a concrete comparison limit. (V)
+
+**s05-E8-1** H original, unnamed painters for Huy at Thebes around 1347 to 1318 BCE, likely for elite tomb viewers to display authority. Copy, Wilkinson 1923 to 1927, production location unspecified, museum viewing and study. K remains, unknown builders or occupants at Hamadab in Sudan, third century BCE to fourth century CE, inferred domestic use with no clear readership. Report, Babiker in University of Khartoum journal, 2025 issue posted 2026, probably for archaeology readers studying settlement. Accept unknown writing place. Mark each layer, supported inferences and unknowns. (AG)
+
+**s05-E8-2** H portrays tribute at one moment. K documents later households. Neither establishes perpetual subjection and the gap alone cannot prove perpetual independence. Accept a supported challenge using known changes of rule. Credit each source’s use. (AH H)
+
+**s05-E8-3** H selects an elite display. K interprets physical traces without every resident’s voice. Accept any grounded limit for each. (V)
+
+**s05-E8-4** No. The copy depends on the painting and the independent settlement material dates centuries later. It cannot confirm this procession. (R S)
+
+**s05-E8-5** For example, what burdens did households bear under the viceroy? Seek contemporary household accounts of dues. Accept a specific question and relevant evidence. (V)
+
+**Second try 68** Q Title. G Later rule. AJ No. V Residents outside office.
+
+**River A** Lower at the mouth, Upper upstream, then Nubia beyond Aswan.
+
+**Bank AB** Water is too far away for normal loading.
+
+**Bank B** Move loading closer to the channel or adjust planting to available water.
+
+**Bank I** Travel remains possible despite difficulty.
+
+**Wall C** Rank.
+
+**Wall X** Divine standing backs government action.
+
+**Wall K** Taxpayers or other subjects.
+
+**Wall J** Succession in a family matters more than buildings.
+
+**Wall W** Commissioned her temple or sent the Punt expedition.
+
+**Flax Y** Royal orders reach temple leadership. Farm deliveries support weaving and scribes track supplies. Authority compels service.
+
+**Flax D** Temporary duty for a free person differs from claimed ownership and forced labor.
+
+**Flax L** Nothing about consent.
+
+**Care E** No, it conveys belief.
+
+**Care M** No, it gives an ideal.
+
+**Care N** More than one god.
+
+**Care Z** Osiris judges. Anubis cares for the dead.
+
+**Care AA** For hoped-for continued life.
+
+**Care AK** Avoiding harm mattered to hoped-for judgment.
+
+**Care U** No, resources need not show good conduct.
+
+**Fold AE** Old, Middle, New.
+
+**Fold AF** Old Giza pyramids, Middle canals, New temples or dated alternatives.
+
+**Fold F** No, earlier plans could be lost.
+
+**Fold AB** Brings water to trees.
+
+**Fold AC** Measure plot boundaries.
+
+**Fold AD** Track seasonal recurrence on a calendar.
+
+**Fold O** Papyrus.
+
+**Fold T** Hieroglyphs, if the pictures are Egyptian hieroglyphic signs. Accept that pictures alone are inconclusive.
+
+**Power G** Contrast New Kingdom Egyptian control with later Dynasty 25 Kushite rule over Egypt. Both had rulers and organized production or temple building.
+
+**Power Q** Royal title held by women.
+
+**Power V** It cannot establish general equality.
+
+**Power S** Egypt over Nubian lands.
+
+**Power AI** Material evidence of production.
+
+**Power AJ** No, rule or other features can differ.
+
+**Power P** A claim that Nubian peoples disappeared.
+
+**Port AG** 410 BCE officials commission quay praise for merchants, carver unknown. 2010 student classroom copy likely for study. 300 BCE anchor makers unknown, likely for boat users, no intended readership. 2020 harbor team reporting to researchers, writing place unspecified.
+
+**Port AH** A safety claim, neither universal safety nor universal disaster.
+
+**Port H** Officials’ desired message.
+
+**Port R** Depends on the original.
+
+**Port S** No, later by 110 years.
+
+**Port V** For example, a dated port loss register.
+
+**s05-X70** Apply only the assigned retry component key. Credit a specific change or justified defense tied to the original and fresh evidence. Keep untried components open. (AH)
+
+**s05-X70b** Accept a particular remaining uncertainty linked to the chosen response, such as whether other subjects agreed with a royal order. (V)

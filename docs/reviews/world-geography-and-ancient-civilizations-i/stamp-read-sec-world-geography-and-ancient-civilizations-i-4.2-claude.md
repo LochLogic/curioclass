@@ -1,0 +1,27 @@
+STATUS: PASS
+Line: section world-geography-and-ancient-civilizations-i 4.2
+
+Read the section plan (docs/courses/world-geography-and-ancient-civilizations-i/u04-2.md) in full, all 16 pieces in courses/world-geography-and-ancient-civilizations-i/u04-2/, s04.md, days.csv rows 43 to 46, items, wrongs and handbacks rows, DEFAULTS.md and the engine floors. Verdict as found: one real FIRM (the whole-class repair branch, plan line 62, left 9 of 16 solo minutes against the 13-minute floor), now fixed. The Codex r3 section FIRM was correct; its fix was adopted with a lighter teach step. History, enslavement treatment, the two epic passages (matching s04 lines 95 and 108) and the unit-assessment ladder are sound.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u04-2.md:62 (and day blocks 98, 113, 130, 145) | FIRM | engine | Above a third missed: teach all 5 + retry 3 + collect 2 = 10 of 16 minutes, leaving 3 + 6 = 9 solo (floor 13). Even counting collection as solo it is 11. | Whole-class branch now: teach 2, all compare alone 3, private retry 3, begin new source while you collect 2, then 6 more: solo = 3 + 3 + 2 + 6 = 14 of 16. Group branch unchanged (5 + 3 + 2 with the group, rest solo). Day blocks say "by group or whole class (section 4)". Same in opener.md. |
+| u04-2.md:98 | FIRM | other (lost) | Day 43 goal and s04 practice row 43 sort six roles against the traits; plan said sort role details, but days narrowed it to examples 4 and 5 (ruler, soldiers), leaving priests, farmers, craftspeople, enslaved people and the specialized-work and stratified-class rows unevidenced before an exit that needs two linked traits. | Plan line 98 now says sort from line 1 and settings 4 to 7, only where they speak, subparts marked separately. |
+| u04-2.md:23 | SOFT (fixed) | content | N wording differed from wrongs.csv (s04-X43 N). | Now "Occupations and the power to command labor have no connection". |
+| u04-2.md:171 | SOFT (fixed) | content | Seal authorization listed as unchecked; sources.csv 44M20 is checked 2026-12-19. | Reworded to "the seal entry is checked". |
+| opener.md:14 | SOFT (fixed) | mechanical | Said "teach all" with no time, contradicting the new branch. | Now "teach all for two minutes, then all compare and retry alone". |
+| T cue (plan table, day 46) | SOFT | other | T is forecast only; no X45 wrong carries T, so the day 46 T return has no ticket trigger. | None; it reads as a forecast. |
+| households.md:12 | SOFT | content | Codex: court records are formulaic. The line already says a record may say little afterward. | None. |
+
+Counts: 2 FIRM (fixed), 5 SOFT (3 fixed, 2 left).
+Items whose printed task or key changed: none
+Data fixes for the lead: none required. Note only: handbacks.csv rows 127 to 132 name one letter per exit item (X43 E; X44b O; X45 F; X44a P) while wrongs.csv and the plan route E, M, N / O, S / F, U. The days route all letters, so nothing breaks; adding the other letters would match.
+For the layer above: s04.md:133 (day 44 exit) says "names the belief and five forms". The assessment item 3c, E44 (s04:106), items.csv s04-X44b and the exit all have four forms (ziggurat, relief sculpture, mosaic, cylinder seal) plus the belief. Change "five forms" to "four forms".
+For the layers below: none open; the day faults were fixed (see days report).
+Checked / not checked:
+- Checked: plan against days.csv, items, wrongs and handbacks; word counts; E43 to E46 texts; Thompson lines against s04 lines 95 and 108 and sources.csv (checked 2026-12-19). The live sacred-texts page was blocked to me (bot wall), so I did not re-open it.
+- Not checked: rendered pages, art quality, classroom pacing.
+The read found 2 FIRM. Fixed and re-checked: (1) repair branch in u04-2.md:62, 98, 113, 130, 145 and opener.md:14; (2) role sort in u04-2.md:98. Plan trimmed neither; it still passes.
+Checks after fixes: clean (daycheck 0 FAIL, unitplan PASS u04-2.md; no dayshape lines for 4.2).
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:4.2": {"courses/world-geography-and-ancient-civilizations-i/u04-2/edges.md": "b7643fcd5bfd63ff", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-43.md": "89cc02720b2442a1", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-44.md": "415af71acd1de8d2", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-45.md": "032617c1fee941fd", "courses/world-geography-and-ancient-civilizations-i/u04-2/held-46.md": "5b1941317e677cbe", "courses/world-geography-and-ancient-civilizations-i/u04-2/households.md": "24b443304698fc00", "courses/world-geography-and-ancient-civilizations-i/u04-2/key.md": "f838942070065b22", "courses/world-geography-and-ancient-civilizations-i/u04-2/opener.md": "dbe80ee4d5d6952c", "courses/world-geography-and-ancient-civilizations-i/u04-2/opening.md": "a920b69b97256629", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-43.md": "1d9fa4c2f80ffa88", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-44.md": "37c2840c6896d3c5", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-45.md": "17fa5169c8074e05", "courses/world-geography-and-ancient-civilizations-i/u04-2/repair-46.md": "22e612db6412784d", "courses/world-geography-and-ancient-civilizations-i/u04-2/signs.md": "dd02b1c5f3349af7", "courses/world-geography-and-ancient-civilizations-i/u04-2/traits.md": "6fb9854b8ec1a5ae", "docs/courses/world-geography-and-ancient-civilizations-i/u04-2.md": "a5f274dfa465dee5"}} -->

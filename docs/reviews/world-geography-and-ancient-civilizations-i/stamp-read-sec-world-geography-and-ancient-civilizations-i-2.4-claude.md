@@ -1,0 +1,24 @@
+STATUS: PASS
+Line: section world-geography-and-ancient-civilizations-i 2.4
+
+Read in full: the section plan docs/courses/world-geography-and-ancient-civilizations-i/u02-4.md, every piece in courses/.../u02-4/ (opener, market, repair22, repair23, case22, case23, details, groups, try, try-key, sources-24, cases-24, shelf; SVG and image data skipped as art), the unit plan s02, the days.csv rows 22 to 25, the items, errors and handbacks rows the section uses, DEFAULTS.md, ENGINES.md rules, and the day pieces borrowed from 2.1 to 2.3 (town, work, study, log, strips). Plan and days agree on minutes (5/10/15/15/5; 5/40/5; 5/10/15/10/8/2), codes, goals, item ownership and error letters. Keys agree with the case text on every piece checked (Harbor chronicle, Cereal studies, six contact lines, P to R, site clues). No key or right-answer line prints on a child page. The shared Hershkovitz, Sharp and Paces, Zeder and Fuller quotations and the Met record could not be re-fetched (PubMed and the museum blocked automated reads); they stand on the data layer's "checked: 2026-12-19" status. Verdict: no FIRM found.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u02-4.md:226 / s02 | SOFT | one-adult | After class on day 24: 4 minutes for each of 28 components (about 8.6 s each) x 30 children = 120 minutes, plus 30 minutes for day 23 slips. Heavy but it is the unit plan's own number, not a class-time fault. | None here; the lead may split the day 23 slips to day 24 evening and day 25 morning. |
+| courses/.../sources-24.md, cases-24.md, d024 student page | SOFT | other | Printed check words count about 390 to 425 depending on whether row labels (3a, 5ei) count, against the plan's 400 cap. | Recount at production; if over, drop the "Chart order." lead-in and the "Invented cases" label. |
+| u02-4.md:176 | SOFT | other | Plan names error J nowhere in its day 22 routing, but the day 22 page uses J; handbacks.csv routes only Q to day 22. | Optional: add J to the plan's day 22 repair note or drop J from d022. |
+| u02-4.md:213 | SOFT | engine | Day 23 asks all to write the unscored paragraph in the last "remaining" 5 minutes after a 10-minute group; thin for a paragraph with a rival view. | Accept bullets for the paragraph, as the plan already allows concise sentences. |
+
+Counts: 0 FIRM, 4 SOFT.
+Items whose printed task or key changed: none
+Data fixes for the lead: s02-E5fiii answer reads "Forty-meter stone platform built by crews"; the printed case (cases-24.md) says "Crews built a forty-meter platform" with no "stone". Change the key to "Forty-meter platform built by crews. Look for scale and coordinated work." (a key word, not a giveaway). handbacks.csv: optionally add error J to row 21,22.
+For the layer above: none (s02 fields 3, 5, 7 and the 120-minute marking number agree with the plan).
+For the layers below: day faults, none; day SOFTs are in the days report.
+Checked / not checked:
+- Checked: plan vs unit plan and days.csv, pieces vs plan and items, every day's block minutes, Show lines and hand-offs, safety and dignity, facts in Larsen and World Heritage summaries as printed in the shared pieces, E25 arithmetic (9,000/18 = 500; 7 x 500 = 3,500).
+- Not checked: art and maps; live source pages and the museum record (blocked); the unit plan's other sections.
+The read found 0 FIRM. Fixed and re-checked: none
+Checks after fixes: clean (daycheck u02-4: 0 FAIL line(s); dayshape triage ok 21, nothing naming u02-4; unitplan check PASS for u02-4.md). No files were edited.
+
+<!-- read-hashes {"section:world-geography-and-ancient-civilizations-i:2.4": {"courses/world-geography-and-ancient-civilizations-i/u02-4/case22.md": "f57ff7589058a2c3", "courses/world-geography-and-ancient-civilizations-i/u02-4/case23.md": "b9d7e4d62f470922", "courses/world-geography-and-ancient-civilizations-i/u02-4/cases-24.md": "2ae300c0d6f442dd", "courses/world-geography-and-ancient-civilizations-i/u02-4/details.md": "0d8c9387242cba82", "courses/world-geography-and-ancient-civilizations-i/u02-4/groups.md": "72c2c705c6ce8376", "courses/world-geography-and-ancient-civilizations-i/u02-4/market.md": "37591ddbe218e5ef", "courses/world-geography-and-ancient-civilizations-i/u02-4/opener.md": "8f1234bbbb57f251", "courses/world-geography-and-ancient-civilizations-i/u02-4/repair22.md": "83723a897e6b28b5", "courses/world-geography-and-ancient-civilizations-i/u02-4/repair23.md": "7acaf0ce3d6de95c", "courses/world-geography-and-ancient-civilizations-i/u02-4/shelf.md": "21cc29c3a4e8701a", "courses/world-geography-and-ancient-civilizations-i/u02-4/sources-24.md": "04ce5114331ce1aa", "courses/world-geography-and-ancient-civilizations-i/u02-4/try-key.md": "0e45680075221a30", "courses/world-geography-and-ancient-civilizations-i/u02-4/try.md": "78cc06d5b0373df0", "docs/courses/world-geography-and-ancient-civilizations-i/u02-4.md": "8fb57a37910ab353"}} -->
