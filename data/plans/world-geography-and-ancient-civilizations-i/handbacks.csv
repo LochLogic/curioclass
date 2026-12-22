@@ -319,16 +319,16 @@ from_day,to_day,what,where,minutes,error,note
 94,95,s07-X94,own,5,I,Private contrast and independent retry.
 95,96,s07-X95,own,5,J,Comments only. No score.
 96,97,s07-X96,own,5,K,Private contrast and independent retry.
-85,86,s07-R85,own,0,L,"Written feedback, returned with the exit. No class time of its own."
-85,86,s07-P85-1,own,0,L,"Written feedback, returned with the exit. No class time of its own."
-85,86,s07-P85-2,own,0,A,"Written feedback, returned with the exit. No class time of its own."
-86,87,s07-P86-1,own,0,B,"Written feedback, returned with the exit. No class time of its own."
-86,87,s07-P86-2,own,0,M,"Written feedback, returned with the exit. No class time of its own."
-87,88,s07-P87-1,own,0,L,"Written feedback, returned with the exit. No class time of its own."
-88,89,s07-P88-1,own,0,AF,"Written feedback, returned with the exit. No class time of its own."
-88,89,s07-P88-2,own,0,L,"Written feedback, returned with the exit. No class time of its own."
-89,90,s07-P89-1,own,0,E,"Written feedback, returned with the exit. No class time of its own."
-89,90,s07-P89-2,own,0,AG,"Written feedback, returned with the exit. No class time of its own."
+85,86,s07-R85,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+85,86,s07-P85-1,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+85,86,s07-P85-2,Warm-up,0,A,"Written feedback, returned with the exit. No class time of its own."
+86,87,s07-P86-1,Warm-up,0,B,"Written feedback, returned with the exit. No class time of its own."
+86,87,s07-P86-2,Warm-up,0,M,"Written feedback, returned with the exit. No class time of its own."
+87,88,s07-P87-1,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+88,89,s07-P88-1,Warm-up,0,AF,"Written feedback, returned with the exit. No class time of its own."
+88,89,s07-P88-2,Warm-up,0,L,"Written feedback, returned with the exit. No class time of its own."
+89,90,s07-P89-1,Warm-up,0,E,"Written feedback, returned with the exit. No class time of its own."
+89,90,s07-P89-2,Warm-up,0,AG,"Written feedback, returned with the exit. No class time of its own."
 90,91,s07-P90-1,own,0,F,"Written feedback, returned with the exit. No class time of its own."
 91,92,s07-P91-1,own,0,P,"Written feedback, returned with the exit. No class time of its own."
 91,92,s07-P91-2,own,0,AC,"Written feedback, returned with the exit. No class time of its own."
@@ -560,10 +560,18 @@ from_day,to_day,what,where,minutes,error,note
 142,143,s10-X142,Warm-up,1,,Read after class. Hand back at the start of unit 11.
 142,143,s10-X142b,Warm-up,0,,Read after class. Hand back at the start of unit 11.
 136,142,s10-M136,Return,0,D,The teacher keeps the map for day 141. Hand back the score on day 142.
-86,87,s07-P86-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
-87,88,s07-P87-2,own,0,,"Written feedback, returned with the exit. No class time of its own."
-88,89,s07-P88-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
-89,90,s07-P89-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+86,87,s07-P86-3,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
+87,88,s07-P87-2,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
+88,89,s07-P88-3,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
+89,90,s07-P89-3,Warm-up,0,,"Written feedback, returned with the exit. No class time of its own."
 90,91,s07-P90-2,own,0,,"Written feedback, returned with the exit. No class time of its own."
 91,92,s07-P91-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
 92,93,s07-P92-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+93,94,s07-P93-2,own,0,x,Checked in class and returned with the exit. No class time of its own.
+93,94,s07-P93-3,own,0,x,Checked in class and returned with the exit. No class time of its own.
+94,95,s07-P94-2,own,0,x,Checked in class and returned with the exit. No class time of its own.
+94,95,s07-P94-3,own,0,x,Checked in class and returned with the exit. No class time of its own.
+95,96,s07-P95-2,own,0,x,Checked in class and returned with the exit. No class time of its own.
+95,96,s07-P95-3,own,0,Y,Checked in class and returned with the exit. No class time of its own.
+96,97,s07-P96-3,own,0,x,Checked in class and returned with the exit. No class time of its own.
+96,97,s07-P96-4,own,0,x,Checked in class and returned with the exit. No class time of its own.

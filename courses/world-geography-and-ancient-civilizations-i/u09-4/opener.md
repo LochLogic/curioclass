@@ -13,7 +13,7 @@ Students compare told and written records, answer the unit question, take the en
 
 **Before day 129.** Print Three clean leaves. Students use Grass, herds and time from section 9.2 in the Together part. Put away finished chains and charts before the paragraph.
 
-**Before day 130.** Staple the Evidence booklet, pages 1 to 6. Clear the walls of maps, words and the time strip. Read aloud any page that a student asks for.
+**Before day 130.** Staple Evidence pages 1 to 5. Keep page 6 apart and hand it out when task 6 starts. Clear the walls of maps, words and the time strip. Read aloud any page that a student asks for.
 
 | Part | Minutes | Open to |
 |---|---|---|
