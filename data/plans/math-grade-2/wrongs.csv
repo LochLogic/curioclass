@@ -201,7 +201,7 @@ s03-S12,42 cm from counting the start line,57-16+1,42,C,Counts the line at 57 as
 s03-S13,59 cm,41+18,59,L,Reports the first result as the final length.
 s03-D-length,29 + 12 = □,,,K,Puts the unknown at the total instead of the difference.
 s03-L-story,Draws the parts side by side and marks the gap.,,,G,Models a join as a comparison.
-s03-D-story,Brackets the full longer track.,,,H,Marks the whole longer track instead of the extra length.
+s03-D-story,Colors or brackets the whole long track.,,,H,Marks the whole longer track instead of the extra length.
 s03-F-L,53 cm,37+26-10,53,M,Drops the newly composed ten.
 s03-R39a,Gapped row,,,A,Ignores the uncovered sections.
 s03-R39c,34 units,,,H,Uses the longer whole.
@@ -319,11 +319,11 @@ s05-O,Writes > because nine tens exceed zero tens.,,,E,The response shows the na
 s05-O,"Names 491 smaller, then writes >.",,,F,Correct amount judgment with a reversed sign.
 s05-O-place,Marks the tens as deciding.,,,E,Looks past the unequal hundreds.
 s05-O-b,Names 641 larger but writes <.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-b-place,Marks the ones as deciding.,,,,Looks past the first differing place.
+s05-O-b-place,Marks the ones as deciding.,,,O,Looks past the first differing place.
 s05-O-c,Names 739 larger but writes >.,,,F,The response shows the named error. Assign a letter only with the stated evidence.
-s05-O-c-place,Marks the hundreds as deciding.,,,,Marks a tied place as the one that decides.
-s05-O-d,Writes > in the sign box.,,,,Misses that every place ties.
-s05-O-d-place,Marks only the hundreds as matching.,,,,Stops before checking every place.
+s05-O-c-place,Marks the hundreds as deciding.,,,O,Marks a tied place as the one that decides.
+s05-O-d,Writes > in the sign box.,,,O,Misses that every place ties.
+s05-O-d-place,Marks only the hundreds as matching.,,,O,Stops before checking every place.
 s05-O-first,Pins it at 440.,,,M,Counts 400 as the first space.
 s05-O-middle,Pins it at 510.,,,M,Counts 400 as the first space.
 s05-O-last,Pins it at 570.,,,M,Counts 400 as the first space.
@@ -524,7 +524,7 @@ s08-X139b,Maps two addends to the same complete panel.,,,D,Assign here only if t
 s08-X140,10 from the two dimensions.,5+5,10,C,Counts row and column dimensions.
 s08-X140,50 after combining both directional totals.,25+25,50,D,Counts each dot twice.
 s08-X140b,Links two addends to the same full row.,,,D,Code here only if the first response did not already show the same double count.
-s08-X141,Draws a wider last column and calls its cells matching squares.,,,E,Changes tile size.
+s08-X141,Draws extra lines through one row and calls all the pieces matching squares.,,,E,Changes tile size.
 s08-X141,Marks only the outside squares as covering the panel.,,,F,Omits the middle.
 s08-X142,A wider middle column.,,,E,Changes the reference width.
 s08-X142b,8 on a complete partition after counting only the rim.,3+3+1+1,8,F,Leaves out the center.
@@ -567,11 +567,11 @@ s09-X154,816,579+247-10,816,F,Accept any drawn decomposition that accounts for a
 s09-X154b,31,(6-3)*10+(9-8),31,G,Any correct independent strategy works. Mark support separately.
 s09-X155,74,58+26-10,74,F,Take the first answer while the second panel is covered. Credit any independent route.
 s09-X156c,109,71+38,109,B,Accept a sound drawing or equation. Record a repeated misread only once.
-s09-X156d,Cross it out because that is the rule,,,L,Credit a marked link from a ten to ten ones or another valid equality reason.
+s09-X156d,Cross it out because that is the rule,,,L,Look for the opened ten. Credit a marked link from a ten to ten ones or another valid equality reason. Repeating the two labels as equal gives no reason yet.
 s09-X157b,From 0 to 19,,,M,"Credit the correct start, direction and end. Read the line left to right."
 s09-X158b,44 low notes,33+11,44,B,"Accept an equivalent open equation. If the selection was wrong, note an equation consistent with their tape separately."
 s09-X158d,22 notes in all,33-11,22,A,Use the counts in the child’s own drawing. A stop after the first step is recorded once.
-s09-X159,Asks how many remain,,,O,Accept any single-actor classroom scene with an answerable start question. Record neutral dictation as support.
+s09-X159,Asks how many remain,,,O,"Accept any scene and any number of people. The story takes 19 away, leaves 36 and asks for the start. Record neutral dictation as support."
 s09-X159b,17 first,36-19,17,B,Accept any coherent drawing showing the whole. Note a drawing consistent with the child’s own story separately if the story misplaced the unknown.
 s09-X160,26 tiles,35-9,26,A,Credit the requested removal. Count an intermediate-value substitution only once.
 s09-X160b,"44 before the addition, then 4 removed",48-(35+9),4,B,Accept valid forward or backward marks for both actions. Assess the two relationships separately from a carried arithmetic slip.
@@ -756,7 +756,7 @@ s02-W36a,47,47,47,C,Keeps the exchanged ten as well as its ten ones.
 s02-W36b,36,36,36,A,Leaves the new ten out of the sum.
 s02-W37a,12,12,12,x,One short. Trace the last count before assigning a cause.
 s02-W37b,12,12,12,x,One short. Trace the last count before assigning a cause.
-s02-W38a,72,72,72,A,Leaves the new ten out of the sum.
+s02-W38a,83,83,83,A,Leaves the new ten out of the sum.
 s02-W38b,52,52,52,x,One short. Trace the last count before assigning a cause.
 s03-W39a,15,15,15,x,One short. Check the count before inferring a cause.
 s03-W39b,6,6,6,x,One short. Check the count before inferring a cause.
@@ -775,7 +775,7 @@ s03-P40-I,21,21,21,x,Unit 2 error I. The parts would total 58.
 s03-W41a,12,12,12,x,One short. Check the count before inferring a cause.
 s03-W41b,9,9,9,x,One short. Check the count before inferring a cause.
 s03-P41,Two centimeters for two lines,,,C,Counts both boundary lines.
-s03-P41-gap,83,83,83,H,Labels the whole longer tape.
+s03-P41-gap,86,86,86,H,Labels the whole longer tape.
 s03-W42a,60,60,60,x,One short. Check the count before inferring a cause.
 s03-P42,8 cm for four boundaries,,,C,Counts the four edges as repeats.
 s03-W43a,10,10,10,x,One short. Check the count before inferring a cause.
@@ -1121,7 +1121,7 @@ sC-90S14,27,53-26,27,P,Uses the cue word alone.
 sC-90S15,129,98+31,129,P,Uses the cue word alone.
 sC-90T,66,39+27,66,Q,Stops at the first total.
 sC-90B1,84,64+21-1,84,x,Misses one.
-sC-90B2,66,60+9-3,66,L,Reverses the ones.
+sC-90B2,76,(9-2)*10+(9-3),76,L,Reverses the ones.
 sC-90B3,84,55+39-10,84,K,Loses the new ten.
 sC-90B4,53,89-37+1,53,x,Removes one too few.
 sC-90B5,78,36+14+28,78,R,Leaves out the last group.
@@ -1455,28 +1455,28 @@ s08-P133-e,38,38,38,x,One too many. Check the last step before assigning a cause
 s08-P133-f,76,76,76,x,One too many. Check the last step before assigning a cause.
 s08-P133-g,534,534,534,x,One too many. Check the last step before assigning a cause.
 s08-P133-h,498,498,498,x,One too many. Check the last step before assigning a cause.
-s08-P134-a,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P134-a,78,78,78,x,One too many. Check the last step before assigning a cause.
 s08-P134-b,32,32,32,x,One too many. Check the last step before assigning a cause.
 s08-P134-c,48,48,48,x,One too many. Check the last step before assigning a cause.
 s08-P134-d,37,37,37,x,One too many. Check the last step before assigning a cause.
 s08-P134-e,83,83,83,x,One too many. Check the last step before assigning a cause.
 s08-P134-f,28,28,28,x,One too many. Check the last step before assigning a cause.
 s08-P134-g,85,85,85,x,One too many. Check the last step before assigning a cause.
-s08-P135-a,11,11,11,x,One too many. Check the last step before assigning a cause.
-s08-P135-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P135-a,12,12,12,x,One too many. Check the last step before assigning a cause.
+s08-P135-b,26,26,26,H,Adds the removed part instead of taking it away.
 s08-P135-c,6,6,6,G,Stops at the smaller double.
 s08-P135-d,22,22,22,H,Adds the removed part instead of taking it away.
 s08-P135-e,17,17,17,x,One too many. Check the last step before assigning a cause.
 s08-P135-f,19,19,19,H,Adds the removed part instead of taking it away.
-s08-P136-a,32,32,32,x,One too many. Check the last step before assigning a cause.
+s08-P136-a,44,44,44,x,One too many. Check the last step before assigning a cause.
 s08-P137-a,11,11,11,x,One too many. Check the last step before assigning a cause.
 s08-P137-b,27,27,27,H,Adds the removed part instead of taking it away.
 s08-P138-a,60,60,60,x,One too many. Check the last step before assigning a cause.
 s08-P138-b,32,32,32,x,One too many. Check the last step before assigning a cause.
 s08-P139-a,19,19,19,H,Adds the removed part instead of taking it away.
 s08-P139-b,14,14,14,x,One too many. Check the last step before assigning a cause.
-s08-P140-a,32,32,32,x,One too many. Check the last step before assigning a cause.
-s08-P140-b,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P140-a,36,36,36,x,One too many. Check the last step before assigning a cause.
+s08-P140-b,75,75,75,x,One too many. Check the last step before assigning a cause.
 s08-P141-a,14,14,14,x,One too many. Check the last step before assigning a cause.
 s08-P141-b,27,27,27,H,Adds the removed part instead of taking it away.
 s08-P141-c,68,68,68,x,One too many. Check the last step before assigning a cause.

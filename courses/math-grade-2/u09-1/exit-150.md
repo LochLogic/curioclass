@@ -27,5 +27,5 @@ body.student {font-size:18pt;line-height:1.15}
 <div class="u9">
 <p>Invented for practice.</p><p>Use the Gate and Pond Map.</p><!-- item s09-X150 -->
 <section class="task"><p>Estimate each path in centimeters.</p><div class="box" style="min-height:1.25em">Start to Gate ____  Gate to Pond ____</div></section><!-- item s09-X150b -->
-<section class="task"><p>Circle a tool for this map.</p><div class="box" style="min-height:1.25em">Centimeter ruler     Inch ruler</div></section>
+<section class="task"><p>Circle a tool for this map.</p><div class="box" style="min-height:1.25em;display:grid;grid-template-columns:1fr 1fr"><span>Centimeter ruler</span><span>Inch ruler</span></div></section>
 </div>

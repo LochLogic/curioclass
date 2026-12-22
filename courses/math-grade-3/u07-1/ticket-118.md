@@ -12,7 +12,7 @@ Invented for practice.
 
 Cord panel
 
-Show the cord’s length to the nearest quarter inch with labeled jumps.
+Show the cord’s length to the nearest quarter inch with labeled jumps. Label the quarter step.
 
 
 

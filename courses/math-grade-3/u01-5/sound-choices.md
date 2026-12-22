@@ -6,11 +6,11 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Keep sealed for day 21. Print the graph separately from the student page with its questions.
 ---
-# Classroom Choices
+# Afternoon Clubs
 
 *invented for practice*
 
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" role="img" aria-label="A horizontal bar graph of four classroom choices" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" role="img" aria-label="A horizontal bar graph of four afternoon clubs" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
 <line x1="112" y1="167" x2="544" y2="167" stroke="#111"/>
 <line x1="112" x2="112" y1="8" y2="173" stroke="#777"/>
 <text x="112" y="191" text-anchor="middle">0</text>
@@ -38,13 +38,13 @@ teacher_note: Keep sealed for day 21. Print the graph separately from the studen
 <text x="508" y="191" text-anchor="middle">22</text>
 <line x1="544" x2="544" y1="8" y2="173" stroke="#777"/>
 <text x="544" y="191" text-anchor="middle">24</text>
-<text x="4" y="29">Drawing</text>
+<text x="4" y="29">Singing</text>
 <rect x="112" y="12" width="216" height="23" fill="#bbb" stroke="#111"/>
-<text x="4" y="66">Building</text>
+<text x="4" y="66">Painting</text>
 <rect x="112" y="49" width="324" height="23" fill="#bbb" stroke="#111"/>
-<text x="4" y="103">Puzzles</text>
+<text x="4" y="103">Dancing</text>
 <rect x="112" y="86" width="108" height="23" fill="#bbb" stroke="#111"/>
-<text x="4" y="140">Cards</text>
+<text x="4" y="140">Chess</text>
 <rect x="112" y="123" width="432" height="23" fill="#bbb" stroke="#111"/>
-<text x="328" y="214" text-anchor="middle">Choices</text>
+<text x="328" y="214" text-anchor="middle">Children</text>
 </svg>

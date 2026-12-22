@@ -385,11 +385,11 @@ section 5.2 opener,79,79 80 81 82 83,teacher folder,room,courses/math-grade-2/u0
 section 5.2 private exit key,79,79 80 81 82 83,teacher folder,room,courses/math-grade-2/u05-2/key-exits.md. Name in Before class and keep with the teacher.
 section 5.3 opener,84,84 85 86 87 88 89,teacher folder,room,courses/math-grade-2/u05-3/opener.md. Teacher preparation.
 section 5.3 private exit key,84,84 85 86 87 88,teacher folder,room,courses/math-grade-2/u05-3/key-exits.md. Name in Before class and keep with the teacher.
-exchange pieces,74,74 75 76 77 78 84,student folder,pair,courses/math-grade-2/u05-1/exchange-pieces.md. Use paper; hand-copy when no printer is available.
-place mats,76,76 77 78 79 80 84,student folder,student,courses/math-grade-2/u05-1/place-mats.md. Use paper; hand-copy when no printer is available.
+exchange pieces,74,74 75 76 77 78 84,student folder,pair,"courses/math-grade-2/u05-1/exchange-pieces.md. One sheet has 2 grids, 20 strips and 18 squares at 1 cm. Print at actual size. 15 sheets a class on day 74, one a pair; clip and keep for later days. Use paper; hand-copy when no printer is available."
+place mats,76,76 77 78 79 80 84,student folder,student,courses/math-grade-2/u05-1/place-mats.md. Prints on its side at actual size. Use paper; hand-copy when no printer is available.
 whole hundred cards,75,75,student folder,pair,courses/math-grade-2/u05-1/whole-hundred-cards.md. Use paper; hand-copy when no printer is available.
-intact zero cards,77,77,student folder,pair,courses/math-grade-2/u05-1/intact-zero-cards.md. Use paper; hand-copy when no printer is available.
-folded value cards,78,78 79 80,student folder,pair,courses/math-grade-2/u05-1/folded-value-cards.md. Use paper; hand-copy when no printer is available.
+intact zero cards,77,77 78,student folder,pair,courses/math-grade-2/u05-1/intact-zero-cards.md. Use paper; hand-copy when no printer is available.
+folded value cards,78,78 79 80,student folder,child,courses/math-grade-2/u05-1/folded-value-cards.md. Print at actual size. Use paper; hand-copy when no printer is available.
 prerequisite pictures,74,74,student folder,student,courses/math-grade-2/u05-1/prerequisite-pictures.md. Use paper; hand-copy when no printer is available.
 prerequisite retry pictures,76,76,student folder,student,courses/math-grade-2/u05-1/prerequisite-retry-pictures.md. Use paper; hand-copy when no printer is available.
 mixed fact slips,74,74 75 76 77 78 79 80 81 82 83 84 85 86 87 88,student folder,student,courses/math-grade-2/u05-1/mixed-fact-slips.md. Use paper; hand-copy when no printer is available.
@@ -564,7 +564,7 @@ flexible subtraction and closing evidence,126,126,teacher folder,room,courses/ma
 family note,111,111,section folder,student,courses/math-grade-2/u07-1/family.md. Send home on day 111. English followed by Spanish.
 unit 7 private record,111,111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131,teacher folder,room,courses/math-grade-2/u07-1/record.md. One copy per child. File separately from work other children can see.
 unit 7 mixed fact slips,111,111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130,section folder,student,"courses/math-grade-2/u05-1/mixed-fact-slips.md. Use the earlier fixed, untimed slips."
-"fitted squares, strips and hundred grids",111,111 112 114 116 117 118 122 123 124 126,section folder,pair,courses/math-grade-2/u05-1/exchange-pieces.md. Use adult-precut paper or draw matching units on checked square paper.
+"fitted squares, strips and hundred grids",111,111 112 114 116 117 118 122 123 124 126,section folder,pair,"courses/math-grade-2/u05-1/exchange-pieces.md. Reuse the 15 kept sets from unit 5, one a pair: six grids, nine from day 112, with 20 strips and 18 squares. A child without pieces draws matching units on checked square paper."
 uncaptioned coin portraits and cent squares,112,112,section folder,student,courses/math-grade-2/u06-4/coin-faces-and-value-squares.md. Use earlier uncaptioned portraits for name hearing; reveal cent squares afterward.
 exit ticket day 132,132,132 133,private exit folder,student,courses/math-grade-2/u08-1/exit-132.md. Use this picture form as the only half slip. Return privately at the next meeting.
 exit ticket day 133,133,133 134,private exit folder,student,courses/math-grade-2/u08-1/exit-133.md. Use this picture form as the only half slip. Return privately at the next meeting.
@@ -713,3 +713,5 @@ calculation exit box and ticket,146,146,private folder,child,"courses/math-grade
 representation exit box and ticket,147,147,private folder,child,"courses/math-grade-2/u08-3/year-measure.md, courses/math-grade-2/u08-3/year-pictures.md, courses/math-grade-2/u08-3/year-cuts.md, courses/math-grade-2/u08-3/year-exit-147.md. Individual paper."
 large paper counters,147,147,response folders,child,Adult cuts a fresh set from scrap paper for the saved vote chart. Draw dots if needed.
 year-end reading directions,144,144 145 146 147,teacher folder,room,courses/math-grade-2/u08-3/year-directions.md. Read from this copy while children mark their papers.
+place retry slips,77,77 78,section folder,class,"courses/math-grade-2/u05-1/place-retry-slips.md. Thirty copies, one a child. Use paper; hand-copy when no printer is available."
+extra hundred grids,75,75 76 77 78 84 112,student folder,pair,"courses/math-grade-2/u05-1/hundred-grids.md. Four 10 cm grids a sheet; print at actual size. 15 sheets a class on day 75, 12 more on day 112. Clip and keep with the exchange pieces. Use paper; hand-copy when no printer is available."

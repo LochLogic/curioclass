@@ -4,7 +4,7 @@ course: math-grade-3
 unit: 4.3
 version: draft, not yet taught
 credit: ours
-teacher_note: Fact Strategy Record. Print one copy per child on day 75 only. Fold closed between turns. Use the separate cue strip.
+teacher_note: Fact Strategy Record. Print one copy per child on day 75 only. Fold lines 7 to 12 under until lines 1 to 6 have first marks. Fold closed between turns. Use the separate cue strip, or write an early cue beside the line.
 ---
 # Folded fact sheet
 

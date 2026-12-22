@@ -10,7 +10,7 @@ teacher_note: Separate before distribution. Give only the matched slip. Supply s
 
 **T77ed**    Name ______________
 
-Two adjoining parts have areas 40 and 4 and height four. Show why their lengths add to the full length you find.
+Two rectangles sit side by side. They share a full side 4 units high. Their areas are 40 and 4 square units. Show how their lengths add to the whole length you find.
 
 _________________________________________
 
@@ -30,7 +30,7 @@ Move tried __________________
 
 **T77h**    Name ______________
 
-× Sheet. The row heading is eleven. Move one column right. Change ___. Why does the answer change by that amount?
+× Sheet. The row heading is eleven. Stay within columns one to four. Move one column right. The answer changes by ___. Why does the answer change by that amount?
 
 _________________________________________
 
@@ -40,7 +40,7 @@ Move tried __________________
 
 **T77hi**    Name ______________
 
-+ Sheet. The row heading is eleven. Move one column right. Change ___. Why does the answer change by that amount?
++ Sheet. The row heading is eleven. Stay within columns one to four. Move one column right. The answer changes by ___. Why does the answer change by that amount?
 
 _________________________________________
 
