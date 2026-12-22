@@ -35,6 +35,6 @@ Christianity began among Jewish people. Islam began later, in Arabia, where Jewi
 | Christians | up by 122 million |
 | Jewish people | up by nearly 1 million |
 
-*Estimates by Pew Research Center, 2025, from censuses, surveys and population registers. The question was “What is your religion, if any?”*
+*Estimates by Pew Research Center, 2025, from censuses, surveys and population registers. Many surveys ask a question like “What is your religion, if any?”*
 
 In 2020 about one person in four in the world was Muslim.

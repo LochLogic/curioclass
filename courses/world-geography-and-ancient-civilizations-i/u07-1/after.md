@@ -36,7 +36,7 @@ Many Jewish people lived outside the land before 70 CE, in Babylonia and in citi
 
 ## Jewish people in the world, 2020
 
-About 14.8 million people. The survey question was “What is your religion, if any?”
+About 14.8 million people. Many surveys ask a question like “What is your religion, if any?”
 
 | Region | Share of all Jewish people |
 |---|---|
