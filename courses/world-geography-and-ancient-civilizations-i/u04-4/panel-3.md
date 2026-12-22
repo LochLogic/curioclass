@@ -7,9 +7,7 @@ credit: ours
 ---
 # 3
 
-Roles • Ruler commands soldiers. Priest manages offerings. Soldier guards. Craftsperson makes tools. Farmer grows grain. Enslaved person labors under ownership.
-
-Women weave. Free people may owe labor. Scribes list deliveries, seldom opinions.
+Women weave. Free people may owe labor. Scribes list deliveries.
 
 Inanna and Enki
 

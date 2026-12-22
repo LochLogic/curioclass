@@ -67,15 +67,17 @@ Gloss: *thrush*, a songbird; *sermonizing*, giving moral advice; *pempi*, the ro
 griots (jeliw), who kept Mali's history in words; Ibn Battuta called their dress "ridiculous", a visitor's judgment.
 
 **Source L. Kandé Kanoté, a griot, tells of Sundiata as king.** Kandé Kanoté, a Khassonke griot (the Khassonke are a
-Mande-speaking people), told the story of Sundiata at Nioro, in today's Mali, to Franz de Zeltner, a French collector on missions for the
-French government and its colony, between 1904 and 1912. Zeltner worked through an interpreter and wrote it down only in French; he says the
-griot first gave a shortened version, then, when pressed, the full one printed here. From *Contes du Sénégal et du Niger* (Paris, 1913), p. 33. Public domain; our
-translation.
+Mande-speaking people), told the story of Sundiata at Nioro, in today's Mali, to Franz de Zeltner, a French collector
+on missions for the French government and its colony, between 1904 and 1912. Zeltner worked through an interpreter and
+wrote it down only in French; he says the griot first gave a shortened version, then, when pressed, the full one
+printed here. From *Contes du Sénégal et du Niger* (Paris, 1913), p. 33. Public domain; our translation.
 
 > So Soundiata is king of the Manding. The day he enters the village, he has a big hole dug, has it filled with water,
 > throws seventeen measures of gold into it, and says to the griots: "Now take as much of it as you want." Every month
 > he did the same thing.
 
-Gloss: *Soundiata*, Sundiata Keita; *the Manding*, the Mali heartland. Limit: this was told more than 600 years after
-Sundiata's time. It shows what a griot's tradition, learned and passed on by skilled keepers, kept about a generous king; it is
-not a record made that day.
+Gloss: *Soundiata*, Sundiata Keita; *the Manding*, the Mali heartland; *seventeen measures*, about 34 kilos by
+Zeltner's note, though the measure varied from place to place. This excerpt stops before the griot's next lines, where
+Sundiata sends fifty captives with gold to another king to buy horses. Limit: this was told more than 600 years after
+Sundiata's time. It shows what a griot's tradition, learned and passed on by skilled keepers, kept about a generous
+king; it is not a record made that day.
