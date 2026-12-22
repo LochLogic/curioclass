@@ -1,10 +1,10 @@
 # T6. How the pick would look and play
 
-Drawn 2026-12-22. Five flat pictures, not working tools. Numbers, dates and notes in them were checked. Each comes from a day drawn in [T2](T2-days.csv).
+Drawn 2026-12-22. Five flat pictures, not working tools. These show how a tool could look; the pick in [T5](T5-structure.md) builds only the first one. Three were corrected after [T7](T7-challenge.md). Each comes from a day drawn in [T2](T2-days.csv).
 
 All five share one frame: **1 Guess, 2 Try it, 3 Say why, 4 Now you.** Each picture shows the moment after the try, when the reason matters.
 
-## 1. Fraction Line (grade 4 math, day 15)
+## 1. Fraction Line (grade 4 math, plan day 15)
 
 ![Fraction Line](mockups/1-fraction-line.png)
 
@@ -14,7 +14,7 @@ The child cuts each fourth into 2, 3, 4 or 5 parts. Every cut line slides in, th
 
 ![Particles](mockups/2-particles.png)
 
-Two bottles run side by side, one capped. Children guess both readings first. The gas can be slowed and followed as it leaves. The lesson bans closed containers because one can burst, so the screen shows what the room safely cannot. Other starts: molecule or crystal, heat along a handle, solid to liquid to gas, and the dance lesson that acts it out.
+A sealed pouch and an open bottle run side by side. Children guess both readings first. The gas can be slowed and followed as it leaves. The lesson runs no closed container in class, so the screen shows what the room does not. It is a model, not evidence, and says so. Other starts: molecule or crystal, heat along a handle, solid to liquid to gas, and the dance lesson that acts it out.
 
 ## 3. Life Up Close, on a phone (grade 2 science, day 60)
 
