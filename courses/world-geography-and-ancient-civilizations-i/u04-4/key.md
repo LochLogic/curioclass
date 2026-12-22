@@ -27,13 +27,13 @@ Teacher only. Mark each component separately. Accept equivalent supported reason
 
 **s04-E1b-2** Uruk, Sumerian cities. Babylon, Old Babylonian. Nineveh, Neo-Assyrian. Credit each, independent of placement. AH.
 
-**s04-E1b-3** Uruk southern lower Euphrates, Babylon on Euphrates between sites, Nineveh northern Tigris. Accept southern Mesopotamia for Babylon with correct river. AH.
+**s04-E1b-3** Uruk at the southern dot on the lower Euphrates, Babylon at the middle dot on the Euphrates, Nineveh at the northern dot on the Tigris. Credit each dot. AH.
 
-**s04-E1b-4** Sumerian cities, Old Babylonian, Neo-Assyrian in sample order. Credit consistent order from prior associations and positions without repeating errors. B.
+**s04-E1b-4** Uruk row 1, Babylon row 2, Nineveh row 3, for Sumerian cities, Old Babylonian, Neo-Assyrian. Credit consistent order from prior associations and positions without repeating errors. B.
 
 **s04-E1b-5** No. Power could return. A change of rule cannot establish that whole populations vanished. J.
 
-**s04-E2a-1** Irrigation delivers water, farming produces crops, domestication supplies food or traction, mining extracts ore, metalworking shapes tools, wheels transport loads, sails harness wind, plows prepare soil. Score each plausible contribution separately. W, AI.
+**s04-E2a-1** Irrigation d, farming j, domestication e, mining f, metalworking h, wheel c, sail g, plow a. Score each match separately. Choices b and i fit nothing. W, AI.
 
 **s04-E2a-2** More food can support a larger settlement. Accept any sound link from a named development, carrying forward the student’s own contribution. AI.
 
@@ -49,7 +49,7 @@ Teacher only. Mark each component separately. Accept equivalent supported reason
 
 **s04-E2c-4** No. Palace collection can limit access for producers. Accept another supported distribution constraint. L.
 
-**s04-E3a-1** Rulers govern, priests organize worship or resources, soldiers defend, craftspeople make goods, farmers grow crops, enslaved people are compelled to work under ownership. Credit each distinct function. AG, M.
+**s04-E3a-1** Ruler d, priest f, soldier b, craftsperson g, farmer a, enslaved person e. Score each match separately. Choices c and h fit nothing. AG, M.
 
 **s04-E3a-2** The ruler can command soldiers. Credit any supported power difference. N.
 
@@ -91,7 +91,7 @@ Teacher only. Mark each component separately. Accept equivalent supported reason
 
 **s04-E4b-5** Present royal justice or establish authority over disputes. Q.
 
-**s04-E4b-6** L protects an owner’s harvest while requiring proof of neglect. K casts the ruler as helping claimants. Credit supported links between royal priorities and each selection. Q.
+**s04-E4b-6** One card only. L protects an owner’s harvest while requiring proof of neglect. K casts the ruler as helping claimants. Credit a supported link between royal priorities and the chosen selection. Q.
 
 **s04-E4b-7** Tenant or another affected person without direct testimony. Q.
 

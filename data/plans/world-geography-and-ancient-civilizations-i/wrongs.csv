@@ -279,11 +279,11 @@ s04-E1a-4,All western land grew crops.,,,Z,Use the matching contrast. Correct th
 s04-E1b-1,650 belongs at the earliest end.,,,B,Use the matching contrast. Correct the first unsupported step only.
 s04-E1b-1,These are founding dates.,,,AD,Use the matching contrast. Correct the first unsupported step only.
 s04-E1b-2,Nineveh was Sumerian.,,,AH,Use the matching contrast. Correct the first unsupported step only.
-s04-E1b-3,Uruk on northern Tigris.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-3,Uruk named at the northern Tigris dot.,,,AH,Use the matching contrast. Correct the first unsupported step only.
 s04-E1b-4,Smaller BCE always earlier.,,,B,Use the matching contrast. Correct the first unsupported step only.
 s04-E1b-5,Earlier peoples vanished.,,,J,Use the matching contrast. Correct the first unsupported step only.
-s04-E2a-1,Mining finds copper in every field.,,,W,Use the matching contrast. Correct the first unsupported step only.
-s04-E2a-1,Wheels served no useful purpose.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-1,"Mining b, finds copper in every field.",,,W,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-1,"Wheel i, adds nothing useful.",,,AI,Use the matching contrast. Correct the first unsupported step only.
 s04-E2a-2,Transport cannot help settlements grow.,,,AI,Use the matching contrast. Correct the first unsupported step only.
 s04-E2b-1,Only rulers can benefit.,,,X,Use the matching contrast. Correct the first unsupported step only.
 s04-E2b-2,Nothing waits.,,,D,Use the matching contrast. Correct the first unsupported step only.
@@ -292,8 +292,8 @@ s04-E2c-1,More workers alone proves productivity.,,,C,Use the matching contrast.
 s04-E2c-2,Surplus cannot support skilled work.,,,AI,Use the matching contrast. Correct the first unsupported step only.
 s04-E2c-3,More useful goods cannot improve life.,,,AI,Use the matching contrast. Correct the first unsupported step only.
 s04-E2c-4,Everyone gains equally.,,,L,Use the matching contrast. Correct the first unsupported step only.
-s04-E3a-1,Everyone has the same job.,,,AG,Use the matching contrast. Correct the first unsupported step only.
-s04-E3a-1,Only men produce goods.,,,M,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-1,"Priest h, has the same job as everyone.",,,AG,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-1,"Craftsperson c, makes goods, a job only men did.",,,M,Use the matching contrast. Correct the first unsupported step only.
 s04-E3a-2,Orders have no link to power.,,,N,Use the matching contrast. Correct the first unsupported step only.
 s04-E3a-3,All farmers were enslaved.,,,E,Use the matching contrast. Correct the first unsupported step only.
 s04-E3b-1,Only one god.,,,P,Use the matching contrast. Correct the first unsupported step only.
@@ -318,7 +318,7 @@ s04-E4b-2,The king recorded each case as witness.,,,AB,Use the matching contrast
 s04-E4b-3,Eighteenth century CE.,,,B,Use the matching contrast. Correct the first unsupported step only.
 s04-E4b-4,No possible audience because biased.,,,Q,Use the matching contrast. Correct the first unsupported step only.
 s04-E4b-5,No purpose can be inferred.,,,Q,Use the matching contrast. Correct the first unsupported step only.
-s04-E4b-6,Royal interests make both useless.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-6,Royal interests make the card useless.,,,Q,Use the matching contrast. Correct the first unsupported step only.
 s04-E4b-7,No perspective is missing.,,,Q,Use the matching contrast. Correct the first unsupported step only.
 s04-E4b-8,The promise proves every outcome.,,,G,Use the matching contrast. Correct the first unsupported step only.
 s04-E4c-1,The king was bad and I need no evidence.,,,AC,Use the matching contrast. Correct the first unsupported step only.
