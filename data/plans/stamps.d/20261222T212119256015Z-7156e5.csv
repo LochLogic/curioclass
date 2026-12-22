@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+ss:chemistry,"data/plans/chemistry/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on; docs/courses/chemistry/scope-and-sequence.md",2fb5ef7eaacd543e; 1896faaf9f0de106,2026-12-22,docs/reviews/chemistry/stamp-read-ss-chemistry-delta-2026-12-22.md,Claude final read,pass,delta,,frame:chemistry=docs/courses/chemistry/frame.md@fe21b3e40fcb7227,,
