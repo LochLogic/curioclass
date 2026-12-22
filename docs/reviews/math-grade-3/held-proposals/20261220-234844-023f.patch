@@ -1,0 +1,260 @@
+diff --git a/courses/math-grade-3/u02-1/cue.md b/courses/math-grade-3/u02-1/cue.md
+index 7972fb050..b421ff418 100644
+--- a/courses/math-grade-3/u02-1/cue.md
++++ b/courses/math-grade-3/u02-1/cue.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Write one private cue after class for every learner. File each slip with the work.
+ ---
+-# Private return slip
++# Return slip
+ 
+ Name __________   Day ________
+ 
+diff --git a/courses/math-grade-3/u02-1/d023.md b/courses/math-grade-3/u02-1/d023.md
+index ebbbc9a65..3c8dcf01e 100644
+--- a/courses/math-grade-3/u02-1/d023.md
++++ b/courses/math-grade-3/u02-1/d023.md
+@@ -5,8 +5,8 @@ unit: 2.1
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Birds. Rectangle hook. Rin scraps. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Opening folders and sheets of grid paper.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Birds. Rectangle hook. Rin scraps. Private return slip. Copy the family note for each household. Make spare cutting copies of all three masters. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Birds. Rectangle hook. Rin scraps. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Opening folders and sheets of grid paper.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Birds. Rectangle hook. Rin scraps. Return slip. Copy the family note for each household. Make spare cutting copies of all three masters. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 1, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-1.md; courses/math-grade-3/u02-1/opener.md; courses/math-grade-3/u02-1/birds.md; courses/math-grade-3/u02-1/rectangle-hook.md; courses/math-grade-3/u02-1/rin-scraps.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md; courses/math-grade-3/u02-1/family.md
+ ---
+@@ -78,7 +78,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Review the paper exit routine. Give out Birds and the loose pieces. Allow sliding, turning and flipping. Keep the comparison and all marks on Birds. The slip gives directions only. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark the comparison and the supporting match separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark the comparison and the supporting match separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-1/d024.md b/courses/math-grade-3/u02-1/d024.md
+index 6d33211a9..9461a7a5e 100644
+--- a/courses/math-grade-3/u02-1/d024.md
++++ b/courses/math-grade-3/u02-1/d024.md
+@@ -5,8 +5,8 @@ unit: 2.1
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Steps. Edge starts. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Equal paper squares for tiles.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Steps. Edge starts. Private return slip. Make spare grids for cutting. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Steps. Edge starts. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Equal paper squares for tiles.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Steps. Edge starts. Return slip. Make spare grids for cutting. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 2, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-1.md; courses/math-grade-3/u02-1/opener.md; courses/math-grade-3/u02-1/steps.md; courses/math-grade-3/u02-1/edge-starts.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -70,7 +70,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Give out Steps and the matched loose squares. Have children trace all loose placements and label directly on Steps. Use the slip only for the prompt. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark coverage, count and area unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark coverage, count and area unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-1/d025.md b/courses/math-grade-3/u02-1/d025.md
+index 6267eada0..8a5b8d1b0 100644
+--- a/courses/math-grade-3/u02-1/d025.md
++++ b/courses/math-grade-3/u02-1/d025.md
+@@ -5,8 +5,8 @@ unit: 2.1
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Reed and Rush. Order cards. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Equal paper tiles.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Reed and Rush. Order cards. Private return slip. Make two copies of Order cards plus cutting spares. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Reed and Rush. Order cards. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Equal paper tiles.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Reed and Rush. Order cards. Return slip. Make two copies of Order cards plus cutting spares. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 3, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-1.md; courses/math-grade-3/u02-1/opener.md; courses/math-grade-3/u02-1/reed-and-rush.md; courses/math-grade-3/u02-1/order-cards.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -70,7 +70,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Open Reed and Rush. Use the figures for counting and the half slip for both area labels. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark the two counts and the units separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark the two counts and the units separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-1/d026.md b/courses/math-grade-3/u02-1/d026.md
+index 114ffb7a4..e5f97c8c2 100644
+--- a/courses/math-grade-3/u02-1/d026.md
++++ b/courses/math-grade-3/u02-1/d026.md
+@@ -5,8 +5,8 @@ unit: 2.1
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Lift panel. Bracketed rows. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Square grid paper and folded row guides.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Lift panel. Bracketed rows. Private return slip. Make three copies of Bracketed rows plus a cutting master per child. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Lift panel. Bracketed rows. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Square grid paper and folded row guides.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Lift panel. Bracketed rows. Return slip. Make three copies of Bracketed rows plus a cutting master per child. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 4, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-1.md; courses/math-grade-3/u02-1/opener.md; courses/math-grade-3/u02-1/lift-panel.md; courses/math-grade-3/u02-1/bracketed-rows.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -74,7 +74,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Give out Lift panel. Children use the half slip for the entire response. Leave the panel intact. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark the product, area and each factor meaning separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark the product, area and each factor meaning separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-2/d027.md b/courses/math-grade-3/u02-2/d027.md
+index b0481e938..704470da3 100644
+--- a/courses/math-grade-3/u02-2/d027.md
++++ b/courses/math-grade-3/u02-2/d027.md
+@@ -5,8 +5,8 @@ unit: 2.2
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Tile order. Row strips. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Paper tiles and folded strips.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Tile order. Row strips. Private return slip. Make spare Row strips for cutting and retries. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Tile order. Row strips. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Paper tiles and folded strips.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Tile order. Row strips. Return slip. Make spare Row strips for cutting and retries. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 5, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-2.md; courses/math-grade-3/u02-2/opener.md; courses/math-grade-3/u02-2/tile-order.md; courses/math-grade-3/u02-2/row-strips.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -78,7 +78,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Give out Tile order. Put the drawing, product and decision on that sheet only. Use the half slip for directions. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark cover, product and decision separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark cover, product and decision separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-2/d028.md b/courses/math-grade-3/u02-2/d028.md
+index 13cf87f2b..4f9f3d4ed 100644
+--- a/courses/math-grade-3/u02-2/d028.md
++++ b/courses/math-grade-3/u02-2/d028.md
+@@ -5,8 +5,8 @@ unit: 2.2
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Checked scales. Large paper squares. Stencil. Unit faces. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Checked paper rulers and tapes, centimeter and inch grids.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Checked scales. Stencil. Unit faces. Private return slip. Copy Unit faces with spares. Prepare one room set of Large paper squares. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Checked scales. Large paper squares. Stencil. Unit faces. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Checked paper rulers and tapes, centimeter and inch grids.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Checked scales. Stencil. Unit faces. Return slip. Copy Unit faces with spares. Prepare one room set of Large paper squares. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 6, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-2.md; courses/math-grade-3/u02-2/opener.md; courses/math-grade-3/u02-2/stencil.md; courses/math-grade-3/u02-2/unit-faces.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -74,7 +74,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Give out Stencil with its loose units. Children trace placements and label on Stencil only. The slip gives directions. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark fit, count and unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark fit, count and unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-2/d029.md b/courses/math-grade-3/u02-2/d029.md
+index 218072052..4f53ad3ca 100644
+--- a/courses/math-grade-3/u02-2/d029.md
++++ b/courses/math-grade-3/u02-2/d029.md
+@@ -5,8 +5,8 @@ unit: 2.2
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Checked scales. Large paper squares. Scenery. Scenery units. Floor strips. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Checked paper tape and a clear strip or matching desk copy.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Checked scales. Scenery. Scenery units. Floor strips. Private return slip. Use the room set of Large paper squares. Copy spare Floor strips. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Checked scales. Large paper squares. Scenery. Scenery units. Floor strips. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Checked paper tape and a clear strip or matching desk copy.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Checked scales. Scenery. Scenery units. Floor strips. Return slip. Use the room set of Large paper squares. Copy spare Floor strips. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 7, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-2.md; courses/math-grade-3/u02-2/opener.md; courses/math-grade-3/u02-2/scenery.md; courses/math-grade-3/u02-2/scenery-units.md; courses/math-grade-3/u02-2/floor-strips.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -70,7 +70,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Give out Scenery and both Scenery units. Allow repeated tracing. Put all marks and the label on Scenery. Use the half slip for directions only. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark choice, exact cover and area label separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark choice, exact cover and area label separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-2/d030.md b/courses/math-grade-3/u02-2/d030.md
+index 63fddaa23..2100856ca 100644
+--- a/courses/math-grade-3/u02-2/d030.md
++++ b/courses/math-grade-3/u02-2/d030.md
+@@ -5,8 +5,8 @@ unit: 2.2
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Printing plate. Side table. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Folded row guides and paper repair squares.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Printing plate. Side table. Private return slip. Make spare ungridded outlines. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Printing plate. Side table. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Folded row guides and paper repair squares.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Printing plate. Side table. Return slip. Make spare ungridded outlines. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 8, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-2.md; courses/math-grade-3/u02-2/opener.md; courses/math-grade-3/u02-2/printing-plate.md; courses/math-grade-3/u02-2/side-table.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -68,7 +68,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Hand out Printing plate. Keep it as a reference. Put the full response on the half slip. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark row reasoning, total and unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark row reasoning, total and unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-2/d031.md b/courses/math-grade-3/u02-2/d031.md
+index accfd73c1..c2942416a 100644
+--- a/courses/math-grade-3/u02-2/d031.md
++++ b/courses/math-grade-3/u02-2/d031.md
+@@ -5,8 +5,8 @@ unit: 2.2
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Checked scales. Pocket divider. Desk patches. Short scale. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Full rulers or checked paper rulers.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Checked scales. Pocket divider. Desk patches. Short scale. Private return slip. Make one spare Desk patches sheet per child for retries. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Checked scales. Pocket divider. Desk patches. Short scale. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Full rulers or checked paper rulers.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Checked scales. Pocket divider. Desk patches. Short scale. Return slip. Make one spare Desk patches sheet per child for retries. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 9, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-2.md; courses/math-grade-3/u02-2/opener.md; courses/math-grade-3/u02-2/pocket-divider.md; courses/math-grade-3/u02-2/desk-patches.md; courses/math-grade-3/u02-2/short-scale.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -76,7 +76,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Remove full rulers. Give only the unmarked Pocket divider, Short scale, pencil and half slip. Allow pencil marks on the edge. Record the whole response on the slip. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark readings, multiplication and area unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark readings, multiplication and area unit separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+diff --git a/courses/math-grade-3/u02-2/d032.md b/courses/math-grade-3/u02-2/d032.md
+index 66eefd973..b439c0d38 100644
+--- a/courses/math-grade-3/u02-2/d032.md
++++ b/courses/math-grade-3/u02-2/d032.md
+@@ -5,8 +5,8 @@ unit: 2.2
+ version: draft 1, not ready, not yet taught
+ engine: explicit
+ exit: half
+-materials: Paper area kit. Classroom product cards. Frame practice. Unit 2 evidence record. Private return slip. Pencil and loose paper for boards. Blank drawing paper.
+-print: Each child needs one student page, one half slip and this set. Paper area kit. Classroom product cards. Frame practice. Private return slip. Make duplicate cards for cutting. Save the masked table for day 33. Keep one daily key and the Unit 2 evidence record with the teacher.
++materials: Paper area kit. Classroom product cards. Frame practice. Unit 2 evidence record. Return slip. Pencil and loose paper for boards. Blank drawing paper.
++print: Each child needs one student page, one half slip and this set. Paper area kit. Classroom product cards. Frame practice. Return slip. Make duplicate cards for cutting. Save the masked table for day 33. Keep one daily key and the Unit 2 evidence record with the teacher.
+ credit: Adapted from Illustrative Mathematics K-12 Math, grade 3, unit 2, lesson 10, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Changed by Curio Class.
+ leans_on: docs/courses/math-grade-3/s02.md; docs/courses/math-grade-3/u02-2.md; courses/math-grade-3/u02-2/opener.md; courses/math-grade-3/u02-2/story-cards.md; courses/math-grade-3/u02-2/frame-practice.md; courses/math-grade-3/u02-1/record.md; courses/math-grade-3/u02-1/cue.md
+ ---
+@@ -68,7 +68,7 @@ During practice hear six waiting children for 45 seconds each, 4½ minutes total
+ 
+ Clear practice. Remove cards and tables. Give everyone the half slip with space for the complete decision and drawing. Read the half slip aloud. Everyone works alone at once. Scan all 30 papers and collect privately.
+ 
+-After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark side labels, area with units and decision separately as shown, shown with help or not yet seen. Leave absences pending. Write a Private return slip for each child. Carry the hearing roster forward.
++After class allow 30 × 30 seconds, 15 minutes, for marking and cues. On the Unit 2 evidence record mark side labels, area with units and decision separately as shown, shown with help or not yet seen. Leave absences pending. Write a Return slip for each child. Carry the hearing roster forward.
+ 
+ ### Other rooms
+ 
+warning: in the working copy of 'courses/math-grade-3/u02-1/cue.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-1/d023.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-1/d024.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-1/d025.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-1/d026.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-2/d027.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'courses/math-grade-3/u02-2/d031.md', LF will be replaced by CRLF the next time Git touches it

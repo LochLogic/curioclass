@@ -15,6 +15,8 @@ On day 11, read × as “times” and tie the factors to their roles. The first 
 
 ## Materials and access
 
+Keep Teacher Key for Mixed Products in your folder. Reveal only the practiced facts after first answers.
+
 Use counters or large paper squares, a group record, whole-story cards, equal-part tapes, the packet sheet, and equation cards. Draw matching equal-width boxes if paper strips are unavailable. Give raised loops, large print or scribing of the child's directions. Use loose pieces flat on desks and keep them for tabletop use. Read all independent prompts aloud as written. Keep independent choice cards and practice stories on separate piles.
 
 ## Errors to watch

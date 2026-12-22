@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 9.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Adult-cut and calibrate the three paper ribbons. The displayed labels are names. Keep these strips apart from the exit stock.
+teacher_note: Adult-cut and calibrate the three paper ribbons: A 210 mm, B 240 mm, C 240 mm. Print landscape at actual size. The displayed labels are names. Keep these strips apart from the exit stock.
 ---
 
 # Paper ribbons
@@ -25,5 +25,5 @@ body.student {font-size:18pt;line-height:1.15}
 
 
 <div class="u9">
-<p>Invented for practice.</p><svg xmlns="http://www.w3.org/2000/svg" width="180mm" height="72mm" viewBox="0 0 180 72" style="width:180mm;height:72mm;max-width:none" role="img" aria-label="Three separate strips for measuring."><rect x="3" y="4" width="120" height="16" fill="none" stroke="#111" stroke-width="1.4"/><text x="9" y="15" text-anchor="middle" font-size="6" font-family="sans-serif">A</text><rect x="3" y="26" width="140" height="16" fill="none" stroke="#111" stroke-width="1.4"/><text x="9" y="37" text-anchor="middle" font-size="6" font-family="sans-serif">B</text><rect x="3" y="48" width="140" height="16" fill="none" stroke="#111" stroke-width="1.4"/><text x="9" y="59" text-anchor="middle" font-size="6" font-family="sans-serif">C</text></svg>
+<p>Invented for practice.</p><svg xmlns="http://www.w3.org/2000/svg" width="250mm" height="72mm" viewBox="0 0 250 72" style="width:250mm;height:72mm;max-width:none" role="img" aria-label="Three separate strips for measuring."><rect x="3" y="4" width="210" height="16" fill="none" stroke="#111" stroke-width="1.4"/><text x="9" y="15" text-anchor="middle" font-size="6" font-family="sans-serif">A</text><rect x="3" y="26" width="240" height="16" fill="none" stroke="#111" stroke-width="1.4"/><text x="9" y="37" text-anchor="middle" font-size="6" font-family="sans-serif">B</text><rect x="3" y="48" width="240" height="16" fill="none" stroke="#111" stroke-width="1.4"/><text x="9" y="59" text-anchor="middle" font-size="6" font-family="sans-serif">C</text></svg>
 </div>
