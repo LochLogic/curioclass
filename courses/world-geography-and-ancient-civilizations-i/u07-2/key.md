@@ -25,7 +25,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-X92b** It is one emperor’s answer to one governor, so other places and times may have been different. Accept any one of place, time, writer or a missing voice, such as the Christians themselves. (H)
 
-**s07-P92-1** People carried a letter there and read it aloud. The groups had different members and did not agree about shared meals. A line copied from Note A earns the first part only. Any other copied line earns nothing. (AE AA H)
+**s07-P92-1** People carried a letter there and read it aloud. The groups had different members and did not agree about shared meals. Accept travelers who told it by mouth. Accept any fitting reason in the student’s words, such as different customs, or that more people who were not Jewish joined. A line copied word for word earns no credit. (AE AA H)
 
 **s07-P92-2** From 2010 to 2020 the number of Christians went up. The table cannot tell how often people go to church. The sentence needs a year and what was counted. A number alone earns no credit. Accept a falling share, or any thing that the survey did not ask. (AG)
 
