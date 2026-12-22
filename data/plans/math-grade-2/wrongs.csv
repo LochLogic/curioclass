@@ -1441,3 +1441,118 @@ s07-P130-a,56,56,56,x,Include both ones groups.
 s07-P130-b,34,34,34,x,Remove the ones too.
 s07-P131-a,19,19,19,x,Count the last step.
 s07-P131-b,12,12,12,x,Check the distance to twenty.
+s08-P132-a,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P132-b,63,63,63,x,One too many. Check the last step before assigning a cause.
+s08-P132-c,37,37,37,x,One too many. Check the last step before assigning a cause.
+s08-P132-d,85,85,85,x,One too many. Check the last step before assigning a cause.
+s08-P132-e,317,317,317,x,One too many. Check the last step before assigning a cause.
+s08-P132-f,468,468,468,x,One too many. Check the last step before assigning a cause.
+s08-P133-a,11,11,11,x,One too many. Check the last step before assigning a cause.
+s08-P133-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P133-c,29,29,29,x,One too many. Check the last step before assigning a cause.
+s08-P133-d,82,82,82,x,One too many. Check the last step before assigning a cause.
+s08-P133-e,38,38,38,x,One too many. Check the last step before assigning a cause.
+s08-P133-f,76,76,76,x,One too many. Check the last step before assigning a cause.
+s08-P133-g,534,534,534,x,One too many. Check the last step before assigning a cause.
+s08-P133-h,498,498,498,x,One too many. Check the last step before assigning a cause.
+s08-P134-a,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P134-b,32,32,32,x,One too many. Check the last step before assigning a cause.
+s08-P134-c,48,48,48,x,One too many. Check the last step before assigning a cause.
+s08-P134-d,37,37,37,x,One too many. Check the last step before assigning a cause.
+s08-P134-e,83,83,83,x,One too many. Check the last step before assigning a cause.
+s08-P134-f,28,28,28,x,One too many. Check the last step before assigning a cause.
+s08-P134-g,85,85,85,x,One too many. Check the last step before assigning a cause.
+s08-P135-a,11,11,11,x,One too many. Check the last step before assigning a cause.
+s08-P135-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P135-c,6,6,6,G,Stops at the smaller double.
+s08-P135-d,22,22,22,H,Adds the removed part instead of taking it away.
+s08-P135-e,17,17,17,x,One too many. Check the last step before assigning a cause.
+s08-P135-f,19,19,19,H,Adds the removed part instead of taking it away.
+s08-P136-a,32,32,32,x,One too many. Check the last step before assigning a cause.
+s08-P137-a,11,11,11,x,One too many. Check the last step before assigning a cause.
+s08-P137-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P138-a,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P138-b,32,32,32,x,One too many. Check the last step before assigning a cause.
+s08-P139-a,19,19,19,H,Adds the removed part instead of taking it away.
+s08-P139-b,14,14,14,x,One too many. Check the last step before assigning a cause.
+s08-P140-a,32,32,32,x,One too many. Check the last step before assigning a cause.
+s08-P140-b,60,60,60,x,One too many. Check the last step before assigning a cause.
+s08-P141-a,14,14,14,x,One too many. Check the last step before assigning a cause.
+s08-P141-b,27,27,27,H,Adds the removed part instead of taking it away.
+s08-P141-c,68,68,68,x,One too many. Check the last step before assigning a cause.
+s08-P141-d,55,55,55,x,One too many. Check the last step before assigning a cause.
+s08-P141-e,82,82,82,x,One too many. Check the last step before assigning a cause.
+s08-P141-f,48,48,48,x,One too many. Check the last step before assigning a cause.
+sC-144N1,76,26+50,76,x,A one-off slip.
+sC-144N2,21,20+1,21,L,Takes two from three in the ones.
+sC-144N3,81,37+54-10,81,K,Drops the ten formed by eleven ones.
+sC-144N4,28,89-61,28,x,A one-off slip.
+sC-144N5,76,59+27-10,76,K,Drops the ten formed by sixteen ones.
+sC-144N6,66,60+6,66,L,Takes one from seven in the ones.
+sC-144N7,73,41+32,73,x,A one-off slip.
+sC-144N8,47,78-31,47,x,A one-off slip.
+sC-144N9,90,74+26-10,90,K,Drops the ten made from the ones.
+sC-144N10,61,60+1,61,L,Takes six from seven in the ones.
+sC-144F,108,33+28+47,108,R,Misses the last amount.
+sC-144A,833,468+375-10,833,K,Loses the ten from the ones.
+sC-144RA,I just carried.,,,S,Names a move without explaining value.
+sC-144S,324,300+20+4,324,L,Takes smaller from larger in both lower places.
+sC-144RS,I borrowed.,,,S,Names a move without explaining value.
+sC-144M,"9, 6, 9, 7 cm",8+1|5+1|8+1|6+1,9|6|9|7,M,Counts the starting tick too.
+sC-144P,Only one mark over 8.,,,I,Merges the matching readings.
+sC-145F1,19,6+13,19,x,A one-off slip. Keep the observed method separate.
+sC-145F2,6,13-7,6,x,A one-off slip. Keep the observed method separate.
+sC-145F3,16,11+5,16,x,A one-off slip. Keep the observed method separate.
+sC-145F4,14,19-5,14,x,A one-off slip. Keep the observed method separate.
+sC-145F5,15,14+1,15,x,A one-off slip. Keep the observed method separate.
+sC-145F6,10,20-10,10,x,A one-off slip. Keep the observed method separate.
+sC-145P,Odd after skipping a vote.,,,x,Skips a mark. Check the actual pairing.
+sC-145D,6 + 8 = 14,6+8,14,J,Unequal groups reach the same total.
+sC-145R,5 + 3 = 8,5+3,8,N,Adds the two dimensions.
+sC-145T,6:08 a.m.,,,W,Reads eight as minutes.
+sC-145H,Short hand on 2.,,,X,Does not advance the hour hand.
+sC-145L,a.m.,,,x,Period reversed.
+sC-145B,31¢,20+5+5+1,31,Y,Uses the cents symbol for dollars.
+sC-145C,$67,25+25+10+5+1+1,67,Y,Uses the dollar symbol for cents.
+sC-146F,5,11-6,5,x,One extra count.
+sC-146N,34,30+4,34,L,Reverses the ones.
+sC-146D,347,604-267+10,347,x,Does not reduce the new tens after trading one for ones.
+sC-146X,23,67-44,23,Q,Stops when the first tickets leave.
+sC-147E,13 inches,,,V,Uses the wrong unit.
+sC-147M,"14, 12, 14 cm",13+1|11+1|13+1,14|12|14,U,Aligns at one and reads the endpoint.
+sC-147P,One mark each at 11 and 13.,,,I,Drops a repeat.
+sC-147C,$28,25+10+5+1+1+1-15,28,Y,Labels cents as dollars.
+sC-147S,One half and two fourths.,,,Z,Only counts three pieces.
+sC-147O,"No, with the spare overlooked.",,,x,Misses one kite.
+sC-147R,4 + 3 = 7,4+3,7,N,Adds row count and row size.
+sC-147X,Leaves just one mark at 9.,,,I,Does not count the repeated length.
+s09-P148-mix-1,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P150-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P150-mix-2,10,9+1,10,N,Reads minus as plus. Match the sign to removal.
+s09-P151-mix-1,52,44+18-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P151-mix-2,56,(7-2)*10+(8-2),56,G,Reverses the ones. Open a ten before removing ones.
+s09-P152-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P152-mix-2,11,10+1,11,N,Reads minus as plus. Match the sign to removal.
+s09-P153-mix-1,54,35+29-10,54,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P153-mix-2,45,(8-4)*10+(7-2),45,G,Reverses the ones. Open a ten before removing ones.
+s09-P154-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P154-mix-2,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P155-mix-1,52,37+25-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P155-mix-2,51,(7-2)*10+(8-7),51,G,Reverses the ones. Open a ten before removing ones.
+s09-P156-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P156-mix-2,10,9+1,10,N,Reads minus as plus. Match the sign to removal.
+s09-P157-mix-1,62,27+45-10,62,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P157-mix-2,56,(7-2)*10+(8-2),56,G,Reverses the ones. Open a ten before removing ones.
+s09-P158-banner,46,63-17,46,A,Stops at the original lower count. Mark the new lower amount after the addition.
+s09-P158-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P158-mix-2,11,10+1,11,N,Reads minus as plus. Match the sign to removal.
+s09-P159-mix-1,12,6+6,12,E,Stops at the smaller double. Attach the extra one.
+s09-P159-mix-2,10,8+2,10,N,Reads minus as plus. Match the sign to removal.
+s09-P159-mix-3,53,28+35-10,53,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P159-mix-4,45,(8-4)*10+(7-2),45,G,Reverses the ones. Open a ten before removing ones.
+s09-P160-mix-1,52,44+18-10,52,F,Drops the ten made from ones. Mark it in the written tens.
+s09-P160-mix-2,51,(7-2)*10+(8-7),51,G,Reverses the ones. Open a ten before removing ones.
+s06-R-close,R2 adds 21 and 82 to get 103.,21+82,103,R,The child combines the start with the total instead of finding the missing change.
+s06-R-close,R9 splits the labels into 33 and 34.,33+34,67,S,The two parts fall one short of 68.
+s06-R-close,R13 subtracts 13 from 49 to get 36.,49-13,36,T,Code only if fewer drove the subtraction despite the larger shelf being unknown.
+s06-T-close,T ends with 91 folders.,36+55,91,U,The second panel omits the removal.
