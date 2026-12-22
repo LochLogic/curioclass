@@ -12,28 +12,28 @@ teacher_note: Give each child only today’s word box after collecting spelling.
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P10-parts -->
-Mark the syllables in dreamer.<br>
-dreamer<br>
+Read stanza 5 of January 6. How different is Omar's new work? Find the word. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P10-sense -->
-Who is a dreamer?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 11. Word box
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P11-parts -->
-Split turtle into syllables.<br>
-turtle<br>
+In stanza 3 of February 3, find the word that names what Ben forgot. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P11-sense -->
-What does turtle name?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 12. Word box
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P12-parts -->
-Show where garlic divides.<br>
-garlic<br>
+In stanza 1 of February 10, the room fills with sounds. Find the word that tells what the paper is doing. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P12-sense -->
-Give its meaning.<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>

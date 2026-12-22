@@ -26,7 +26,7 @@ Response: ________________________________________
 
 __________________________________________________
 
-Explain how paragraph 2's first sentence develops paragraph 1.
+Explain how the first sentence of the second paragraph develops the opening paragraph.
 
 Response: ________________________________________
 

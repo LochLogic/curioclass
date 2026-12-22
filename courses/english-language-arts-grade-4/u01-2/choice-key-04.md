@@ -29,17 +29,17 @@ Wrong: A title alone proves understanding. (x).
 
 ## s01-P7-10
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; December 2, stanza 4
 
-Prompt: Choose glad's opposite: sad; delighted. Order glad and delighted by strength.
+Prompt: In stanza 4 of December 2, find the word for how Ben felt. Choose its opposite: pleased; furious. Then order Ben's word and furious from weaker to stronger.
 
-Answer: Sad is the opposite; glad then delighted is the usual weaker-to-stronger order.
+Answer: Annoyed. Pleased is the opposite. Annoyed, then furious, goes from weaker to stronger.
 
-Look for: Sad is the opposite; glad then delighted is the usual weaker-to-stronger order.
+Look for: Annoyed. Pleased is the opposite. Annoyed, then furious, goes from weaker to stronger.
 
-Samples: Sad is the opposite; glad then delighted is the usual weaker-to-stronger order. | Delighted is the opposite.
+Samples: annoyed; pleased; annoyed, furious | Furious is the opposite of annoyed.
 
-Wrong: Delighted is the opposite. (AA).
+Wrong: Furious is the opposite of annoyed. (AA).
 
 ## s01-P8-3
 
@@ -113,17 +113,17 @@ Wrong: A supplied complete comparison to copy. (x).
 
 ## s01-P8-7
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-08; The Missing Line, first-person prose, paragraph 1
 
-Prompt: Read sunset and daydream in chunks. Cover and spell sunset. Check the dictionary.
+Prompt: Read paragraph 1 of the first-person prose. Is Ben inside the classroom? Find the word that tells you. Then find the part his poem does not have. Read both words in chunks. Cover and spell the first. Check the dictionary.
 
-Answer: sun/set; day/dream. Compare sunset letter by letter with the reference.
+Answer: out/side; end/ing. Compare outside letter by letter with the reference.
 
-Look for: sun/set; day/dream. Compare sunset letter by letter with the reference.
+Look for: out/side; end/ing. Compare outside letter by letter with the reference.
 
-Samples: sun/set; day/dream. Compare sunset letter by letter with the reference. | Read sunset as sunseat without checking.
+Samples: out/side; end/ing | Read outside as outsid without checking.
 
-Wrong: Read sunset as sunseat without checking. (H).
+Wrong: Read outside as outsid without checking. (H).
 
 ## s01-P8-8
 

@@ -8,8 +8,8 @@ teacher_note: Teacher only. Keep covered during all attempts.
 ---
 # Word work prompts and key
 
-Day 33, u01-8/skills-paper.md. Practice: rewrite; describe. Please rewrite the ending. Ticket: scribbling, describing. Then show unscripted. Mark the meaningful parts in unscripted. What makes a talk unscripted? Division: un-script-ed. Meaning: spoken without a prepared text.
+Day 33, u01-8/skills-paper.md. Practice: rewrite; describe. Please rewrite the ending. Ticket: scribbling, describing. Collect the spelling. Then open May 19, last stanza. Read the last stanza of May 19. The shelf looks crooked. Find the word for what Ben did not do. Write it and mark its parts. What does that word mean in that sentence? Word: redraw. Division: re-draw. Meaning: draw again. Accept make a new drawing of it.
 
-Day 34, u01-8/skills-paper.md. Practice: script; describe. We read the script with care. Ticket: prescribed, scripted. Then show subscription. Mark the meaningful parts in subscription. What does a magazine subscription arrange? Division: sub-script-ion. Meaning: regular deliveries.
+Day 34, u01-8/skills-paper.md. Practice: script; describe. We read the script with care. Ticket: prescribed, scripted. Collect the spelling. Then open March 4, last stanza. Read the last stanza of March 4. Find the word for how Omar looked. Write it and mark its parts. What does that word mean in that sentence? Word: disappointed. Division: dis-appoint-ed. Meaning: let down. Accept sad because it was not what he hoped for.
 
 Accept defensible divisions and equivalent meanings separately. Record spelling on each line. Verify any suspected substitution by listening to the child read.

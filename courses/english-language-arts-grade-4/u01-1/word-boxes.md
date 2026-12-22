@@ -12,38 +12,38 @@ teacher_note: Give each child only today’s word box after collecting spelling.
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P1-parts -->
-Mark the parts of sunset.<br>
-sunset<br>
+Read the last line of the second gate try. What does Ben stop before the third one comes? Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P1-sense -->
-What does the whole word mean?<br>
+What does that word mean in that line?<br>
 ____________________________________________</p>
 
 ## Day 2. Word box
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P2-parts -->
-Show the syllables in robin.<br>
-robin<br>
+In stanza 1 of September 11, Ben checks both of his hands. Find the word that tells what neither hand did. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P2-sense -->
-Tell what a robin is.<br>
+What does that word mean in that line?<br>
 ____________________________________________</p>
 
 ## Day 3. Word box
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P3-parts -->
-Split octopus into syllables.<br>
-octopus<br>
+In the last stanza of October 2, the wheelbarrow poem helps Ben stop doing something. Find the word. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P3-sense -->
-What does the word name?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 4. Word box
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P4-parts -->
-Divide pelican into syllables.<br>
-pelican<br>
+In stanza 3 of October 16, no music tells Ben whether something worked. Find the word for what he hopes worked. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P4-sense -->
-Describe a pelican briefly.<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>

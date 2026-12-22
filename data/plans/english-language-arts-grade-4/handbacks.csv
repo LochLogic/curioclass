@@ -555,7 +555,7 @@ from_day,to_day,what,where,minutes,error,note
 78,80,sC-A78-rfa sC-A78-rfb sC-A78-rfc,Fluency,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
 79,80,sC-A79-rfa sC-A79-rfb sC-A79-rfc,Fluency,5,,Return private feedback and model the relevant move on a familiar example. One priority per child. Keep first attempts. No new screening.
 80,81,sC-X80,Word work,2,,Return the annotated day 80 exit ticket at the start of word work. Check the ending privately before the new root.
-157,159,sC-A157-edit sC-A157-entry,Word work,4,,"Give the original and checked spelling together. Compare one different base and ending, then have the writer check the returned word. Keep this separate from the unit 4 return slot."
+157,159,sC-A157-access sC-A157-focus sC-A157-info sC-A157-reasons sC-A157-evidence sC-A157-both sC-A157-trick sC-A157-theme sC-A157-pattern,Groups,2,,"Return the reading packet with its feedback; the three piles from answers 5, 6 and 9 choose the groups."
 158,159,sC-A158-alone sC-A158-context,Word work,6,,"Return the private note from the one spring turn. Group by omitted prefix, base or ending. Practice with other words only. No second collection."
 159,160,sC-X159,Opening,2,,Return the day 159 exit ticket privately. Have the writer locate both complete thoughts before checking the comma. No new grade.
 158,159,sC-A158-rfa sC-A158-rfb sC-A158-rfc,Partner rereading,2,,"Return one private cue, retaining original dates and titles. Day 152 was filing only. Apply the cue without another spring sample."
@@ -624,4 +624,4 @@ from_day,to_day,what,where,minutes,error,note
 154,155,s04-S154-spell1 s04-S154-spell2 s04-S154-parts s04-S154-sense,Skills,1,,Return all four marks privately. Use one pattern cue during retrieval.
 155,159,s04-S155-spell1 s04-S155-spell2 s04-S155-parts s04-S155-sense,repair,1,,Use the response group after both cold checks. Return the four marks with one pattern cue.
 157,159,sC-A157-relative sC-A157-progress sC-A157-modals sC-A157-order sC-A157-place sC-A157-boundaries sC-A157-choices sC-A157-capitals sC-A157-quotes sC-A157-join,Language,6,,"Return the ten edits together. Locate one missed feature, repair it and compare the two versions. Keep the spelling record for Word work."
-158,160,"First canal explanation, both account leaves and dated written feedback",How much can a source prove?,10,,"Return originals. Check one supported fact against the leaves, then revise separately in the next 25 minutes. Keep the first attempt unchanged."
+158,160,sC-A158-task sC-A158-open sC-A158-develop sC-A158-link sC-A158-words sC-A158-close sC-A158-source,How much can a source prove?,4,,"Return the explanation with its one cue. Scores may follow later. Replaces or joins the existing 158 to 160 row, which names the same paper."

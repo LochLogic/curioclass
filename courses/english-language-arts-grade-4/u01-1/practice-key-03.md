@@ -15,15 +15,15 @@ Never use these completed responses as practice models.
 
 ## s01-P2-7
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; September 7, stanzas 1 and 3; September 4, line 2
 
-Prompt: Read cabin and hotel. Mark their syllables. Check notebok against notebook. Correct it.
+Prompt: In September 7, find what Omar says the shelf is waiting for. Then find where Ben tries to put noises. Mark the syllables in both words. Check notebok against Ben's word in line 2 of September 4. Correct it.
 
-Answer: cab/in has closed syllables; ho/tel begins with an open syllable. The book part needs two o letters: notebook.
+Answer: tro/phy begins with an open syllable; pock/ets has closed syllables. The book part needs two o letters: notebook.
 
-Look for: cab/in has closed syllables; ho/tel begins with an open syllable. The book part needs two o letters: notebook.
+Look for: tro/phy begins with an open syllable; pock/ets has closed syllables. The book part needs two o letters: notebook.
 
-Samples: cab/in has closed syllables; ho/tel begins with an open syllable. The book part needs two o letters: notebook. | notebok stays unchanged after checking.
+Samples: tro/phy; pock/ets; notebook | notebok stays unchanged after checking.
 
 Wrong: notebok stays unchanged after checking. (AL).
 
@@ -113,14 +113,14 @@ Wrong: Keep the invented teacher command to share. (O).
 
 ## s01-P3-5
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; October 2, stanza 3
 
-Prompt: Date an ordinary or imagined notice in your notebook. You may use a labeled sketch.
+Prompt: Name one small thing Ben notices in October 2. Then date a notice of your own about a small thing, real or imagined. You may use a labeled sketch.
 
-Answer: A dated private notice or labeled sketch; unjudged folder work.
+Answer: A true detail, such as the yellow doorstop, its scratch or its tiny number. Then a dated private notice or labeled sketch; unjudged folder work.
 
-Look for: Ungraded folder work. Retain the actual dated response and any support; do not score or display it.
+Look for: Check the named detail against October 2. | Ungraded folder work. Retain the actual dated response and any support; do not score or display it.
 
-Samples: A dated private notice or labeled sketch; unjudged folder work. | A private family experience must be shared.
+Samples: Ben notices a tiny number on the doorstop. Sept. 7: My shoelace has a gray knot. | Ben notices a silver trophy.
 
-Wrong: A private family experience must be shared. (x).
+Wrong: Ben notices a silver trophy. (O).

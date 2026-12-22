@@ -12,28 +12,28 @@ teacher_note: Give each child only today’s word box after collecting spelling.
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P14-parts -->
-Mark the syllables in carpenter.<br>
-carpenter<br>
+Read stanza 1 of April 7. Tansy settles in her chair. Find the word that tells about one paw. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P14-sense -->
-What does a carpenter do?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 15. Word box
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P15-parts -->
-Divide barnacle into syllables.<br>
-barnacle<br>
+Read stanza 3 of May 19. Find the word for what the class did to the copies. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P15-sense -->
-What is a barnacle?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 16. Word box
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P16-parts -->
-Show the parts of education.<br>
-education<br>
+Read the last stanza of May 19. Find the word for what Ben left inside the book. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P16-sense -->
-Explain what education means.<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>

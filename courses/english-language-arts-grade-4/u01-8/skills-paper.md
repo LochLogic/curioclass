@@ -28,10 +28,10 @@ teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dic
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P33-parts -->
-Mark the meaningful parts in unscripted.<br>
-unscripted<br>
+Read the last stanza of May 19. The shelf looks crooked. Find the word for what Ben did not do. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P33-sense -->
-What makes a talk unscripted?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 34. Spelling
@@ -46,8 +46,8 @@ ____________________________________________</p>
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P34-parts -->
-Mark the meaningful parts in subscription.<br>
-subscription<br>
+Read the last stanza of March 4. Find the word for how Omar looked. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P34-sense -->
-What does a magazine subscription arrange?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>

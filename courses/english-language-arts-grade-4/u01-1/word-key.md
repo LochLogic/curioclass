@@ -11,24 +11,24 @@ Use a separate mark for each spelling, the division and the meaning. Accept defe
 
 ## Day 1
 
-Say each word twice. One, kitten. Two, tulip. Collect before releasing sunset.
+Say each word twice. One, kitten. Two, tulip. Collect the spelling. Then open September 4, the second gate try, last line for the word box.
 
-Division: sun-set. Meaning: the time the sun goes down.
+Word: complaint. Division: com-plaint. Meaning: a grumble, or saying that something is wrong. Accept a grumbling noise, or telling someone you are unhappy.
 
 ## Day 2
 
-Say each word twice. One, seven. Two, paper. Collect before releasing robin.
+Say each word twice. One, seven. Two, paper. Collect the spelling. Then open September 11, stanza 1 for the word box.
 
-Division: rob-in. Meaning: a bird with a reddish breast.
+Word: misunderstood. Division: mis-under-stood. Meaning: got the wrong idea. Accept took the wrong meaning, or did not understand.
 
 ## Day 3
 
-Say each word twice. One, family. Two, tomato. Collect before releasing octopus.
+Say each word twice. One, family. Two, tomato. Collect the spelling. Then open October 2, last stanza for the word box.
 
-Division: oc-to-pus. Meaning: a sea animal with eight arms.
+Word: overlooking. Division: over-look-ing. Meaning: not noticing. Accept missing something, or looking past it.
 
 ## Day 4
 
-Say each word twice. One, regular. Two, calendar. Collect before releasing pelican.
+Say each word twice. One, regular. Two, calendar. Collect the spelling. Then open October 16, stanza 3 for the word box.
 
-Division: pel-i-can. Meaning: a bird with a pouch under its bill.
+Word: apology. Division: a-pol-o-gy. Meaning: saying you are sorry. Accept words that show you are sorry for what you did.

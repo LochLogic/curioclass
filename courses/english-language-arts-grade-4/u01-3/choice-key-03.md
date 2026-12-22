@@ -99,17 +99,21 @@ Wrong: Copy a prepared portrait without reading. (x).
 
 ## s01-P12-5
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; February 10, stanzas 2, 3 and 5
 
-Prompt: Read remember, farmer, and handle. Divide each into chunks. Check and correct spellings.
+Prompt: Find three words in February 10.
+1. Who covered his ears.
+2. Where the class put a few cards.
+3. What tapped its edge.
+Divide each word into chunks. Check and correct your spellings.
 
-Answer: re/mem/ber; far/mer; han/dle. Read every chunk, blend, compare all letters with the reference, and correct any mismatch.
+Answer: vis/i/tor; ta/ble; fin/ger. Read every chunk, blend, compare all letters with the reference, and correct any mismatch.
 
-Look for: re/mem/ber; far/mer; han/dle. Read every chunk, blend, compare all letters with the reference, and correct any mismatch.
+Look for: vis/i/tor; ta/ble; fin/ger. Read every chunk, blend, compare all letters with the reference, and correct any mismatch.
 
-Samples: re/mem/ber; far/mer; han/dle. Read every chunk, blend, compare all letters with the reference, and correct any mismatch. | Keep rember after seeing remember in the reference.
+Samples: vis/i/tor; ta/ble; fin/ger | Keep vistor after seeing visitor in the entry.
 
-Wrong: Keep rember after seeing remember in the reference. (AL).
+Wrong: Keep vistor after seeing visitor in the entry. (AL).
 
 ## s01-P12-6
 

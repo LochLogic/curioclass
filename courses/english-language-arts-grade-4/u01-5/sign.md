@@ -6,8 +6,8 @@ version: draft, not yet taught
 credit: ours
 teacher_note: Use during sign inspection only.
 ---
-# Visitor sign
+# Ben's invitation, one step
 
-Return it there.
+Unfold it.
 
-Circle words that leave visitors unsure.
+Circle the word that leaves a visitor unsure. Read the step before it in January 17. Write the noun that word stands for.

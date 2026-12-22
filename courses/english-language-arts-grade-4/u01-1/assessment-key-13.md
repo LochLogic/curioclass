@@ -31,7 +31,7 @@ Wrong: The missing number means visitors may borrow cards overnight. (A).
 
 Text: g4-u1-tw; paragraph 2 sentence 1 connected to paragraph 1
 
-Prompt: Explain how paragraph 2's first sentence develops paragraph 1.
+Prompt: Explain how the first sentence of the second paragraph develops the opening paragraph.
 
 Answer: The list associates every title with both labels, making paragraph 1's labels usable for finding cards.
 

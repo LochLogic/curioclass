@@ -28,10 +28,10 @@ teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dic
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P23-parts -->
-Split cotton where its syllables meet.<br>
-cotton<br>
+Read the last stanza of January 24. Find the word for what the empty card does not stand for. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P23-sense -->
-What kind of material is cotton?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 24. Spelling
@@ -46,10 +46,10 @@ ____________________________________________</p>
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P24-parts -->
-Show where each syllable of peaceful ends.<br>
-peaceful<br>
+Read the last sentence of paragraph 2 of the Williams profile. Find the word for how he may not always have felt. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P24-sense -->
-How would a peaceful place feel?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 25. Spelling
@@ -64,10 +64,10 @@ ____________________________________________</p>
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P25-parts -->
-Divide petal into syllables.<br>
-petal<br>
+Read the first sentence of paragraph 2 of the Williams profile. Find the word that tells what kind of rhythm he tried. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P25-sense -->
-Which part of a flower is a petal?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 26. Spelling
@@ -82,8 +82,8 @@ ____________________________________________</p>
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P26-parts -->
-Show the spoken parts of regional.<br>
-regional<br>
+Read stanza 2 of February 10. Ben remembers the fourth visitor. Find the word for where that visitor had been. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P26-sense -->
-What does regional describe?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>

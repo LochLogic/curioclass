@@ -12,9 +12,9 @@ teacher_note: Print only the current day. Keep the inspection answer key separat
 
 Name: ____________________    Date: ____________________
 
-Source note: The speaker repeats a sound.
-Claim: This proves the writer won a race.
-Cross out the unsupported claim.
+Source note: In November 3, Ben reads the rider's last lines twice.
+Claim: The words changed the second time.
+Check the entry. Cross out the claim if the text does not support it.
 
 Response: ________________________________________
 
@@ -22,8 +22,9 @@ Response: ________________________________________
 
 Name: ____________________    Date: ____________________
 
+Draft about September 4: The thing clacked twice.
 Feedback: Name the object.
-Choose the meaningful response: change thing to hinge, or trace thing neatly.
+Check the entry. Choose the meaningful response: change thing to latch, change thing to bell, or trace thing neatly.
 
 Response: ________________________________________
 

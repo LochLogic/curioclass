@@ -15,17 +15,17 @@ Never use these completed responses as practice models.
 
 ## s01-P2-1
 
-Text: Self-contained task; Self-contained directions, familiar word practice, or own unjudged folder work; no reading text required
+Text: g4-u1-01; September 4, the second gate try
 
-Prompt: Choose a clearer gate caption: A thing moved. Or: The loose latch clacked.
+Prompt: A caption says: A thing moved. Choose the clearer caption that is true to Ben's gate in September 4: The loose latch clacked. Or: The rusty hinge squeaked.
 
-Answer: The loose latch clacked names the part and sound.
+Answer: The loose latch clacked. It names the part and the sound in Ben's second try. No rusty hinge is in the entry.
 
-Look for: The loose latch clacked names the part and sound.
+Look for: The loose latch clacked. It names the part and the sound in Ben's second try. No rusty hinge is in the entry.
 
-Samples: The loose latch clacked names the part and sound. | A thing moved.
+Samples: The loose latch clacked. | A thing moved. | The rusty hinge squeaked.
 
-Wrong: A thing moved. (Q).
+Wrong: A thing moved. (Q). The rusty hinge squeaked. (O).
 
 ## s01-R3
 

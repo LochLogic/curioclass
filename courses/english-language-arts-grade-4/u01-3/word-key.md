@@ -11,18 +11,18 @@ Use a separate mark for each spelling, the division and the meaning. Accept defe
 
 ## Day 10
 
-Say each word twice. One, sunrise. Two, greenest. Collect before releasing dreamer.
+Say each word twice. One, sunrise. Two, greenest. Collect the spelling. Then open January 6, stanza 5 for the word box.
 
-Division: dream-er. Meaning: someone who dreams.
+Word: entirely. Division: en-tire-ly. Meaning: completely. Accept all the way, or in every part.
 
 ## Day 11
 
-Say each word twice. One, farmer. Two, candle. Collect before releasing turtle.
+Say each word twice. One, farmer. Two, candle. Collect the spelling. Then open February 3, stanza 3 for the word box.
 
-Division: tur-tle. Meaning: an animal with a shell.
+Word: introduction. Division: in-tro-duc-tion. Meaning: words that start a talk. Accept the opening part, or how you begin.
 
 ## Day 12
 
-Say each word twice. One, winter. Two, puzzle. Collect before releasing garlic.
+Say each word twice. One, winter. Two, puzzle. Collect the spelling. Then open February 10, stanza 1 for the word box.
 
-Division: gar-lic. Meaning: a bulb with a strong smell.
+Word: unfolding. Division: un-fold-ing. Meaning: opening out. Accept coming open so it is flat.

@@ -11,9 +11,9 @@ Teacher only. Before class, keep this key off student copies.
 
 ## s01-P28-1
 
-A supplies an object, sound and movement.
+A. It supplies the object, sound and place that Ben hears.
 
-Look for: A supplies an object, sound and movement.
+Look for: A. It supplies the object, sound and place that Ben hears.
 
 ## s01-P29-1
 
@@ -23,30 +23,30 @@ Look for: Comfort. The bird offers encouragement through trouble.
 
 ## s01-P29-2
 
-A ends after bangs, holding attention on sound before its location. Discuss other justified effects without a full poem.
+Talking. The line ends on the sound before its place. Accept other justified effects without a full poem.
 
-Look for: A ends after bangs, holding attention on sound before its location. Discuss other justified effects without a full poem.
+Look for: Talking. The line ends on the sound before its place. Accept other justified effects without a full poem.
 
 ## s01-P31-1
 
-Cross out unrelated lunch.
+Cross out a wet umbrella. It belongs to September 7.
 
-Look for: Cross out unrelated lunch.
+Look for: Cross out a wet umbrella. It belongs to September 7.
 
 ## s01-P31-2
 
-Clarify the sound source.
+It helps explain the loose latch clacking against its metal post. Its purpose is to clarify the sound source.
 
-Look for: Clarify the sound source.
+Look for: It helps explain the loose latch clacking against its metal post. Its purpose is to clarify the sound source.
 
 ## s01-P32-1
 
-Cross out My shoes cost less.
+Cross out detail 2. The poem does not say it, and it tells nothing about the lines. Detail 1 matches line 3.
 
-Look for: Cross out My shoes cost less.
+Look for: Cross out detail 2. The poem does not say it, and it tells nothing about the lines. Detail 1 matches line 3.
 
 ## s01-R12
 
-Fragment C names the gate-sound topic; B supplies the hinge creak. A is unrelated.
+Fragment C names the gate-sound topic; B supplies the latch and its sound. A belongs to September 15 and is unrelated.
 
 Concurrent pairs; hear at most two actual samples inside three minutes.

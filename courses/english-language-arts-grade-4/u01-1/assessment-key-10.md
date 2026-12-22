@@ -23,9 +23,9 @@ Answer: produces a complete sentence.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: The pencil rolls.
+Example: The doorstop holds the classroom door.
 
-Wrong: The pencil near the door. (T).
+Wrong: Beside the classroom door. (T).
 
 ## s01-A36b-fragment
 
@@ -37,9 +37,9 @@ Answer: makes a complete thought: attaches dependent clause to complete thought,
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: Although the cover was bent, it still fit.
+Example: When the cloth handle came loose, the poems slid onto the table.
 
-Wrong: Although the cover was bent. (T).
+Wrong: When the cloth handle came loose. (T).
 
 ## s01-A36b-runon
 
@@ -51,9 +51,9 @@ Answer: correctly joins or separates fused independent clauses.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: The folder opens. Its pages slide out.
+Example: Omar tapped the rhythm. Ben wrote a long line.
 
-Wrong: The folder opens its pages slide out. (U).
+Wrong: Omar tapped the rhythm Ben wrote a long line. (U).
 
 ## s01-A36b-name
 
@@ -65,9 +65,9 @@ Answer: capitalizes proper names and titles.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: Today Nina wrote Moon Steps.
+Example: Today Nina read A Birthday.
 
-Wrong: Today nina wrote moon steps. (V).
+Wrong: Today nina read a birthday. (V).
 
 ## s01-A36b-opening
 
@@ -79,9 +79,9 @@ Answer: Repairs the opening capital in the supplied sentence while preserving it
 
 Look for: Check the opening capital in C24-opening's supplied sentence. Accept a repair that keeps its meaning. A substitute sentence gives no evidence of this repair. | day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: The page rests beside a lamp.
+Example: The cat came in from the wet porch.
 
-Wrong: the page rests beside a lamp. (AF).
+Wrong: the cat came in from the wet porch. (AF).
 
 ## s01-A36b-speech-comma
 
@@ -93,9 +93,9 @@ Answer: puts comma after reporting clause.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: The guide said, "Please enter quietly."
+Example: Leila said, "Please do not use that."
 
-Wrong: The guide said "Please enter quietly." (AG).
+Wrong: Leila said "Please do not use that." (AG).
 
 ## s01-A36b-speech-marks
 
@@ -107,9 +107,9 @@ Answer: encloses speech with paired marks.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: The guide said, "Please enter quietly."
+Example: Leila said, "Please do not use that."
 
-Wrong: The guide said, "Please enter quietly. (W).
+Wrong: Leila said, "Please do not use that. (W).
 
 ## s01-A36b-quote-comma
 
@@ -121,9 +121,9 @@ Answer: uses comma introducing quotation.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: The note states, "Three bells rang."
+Example: The page states, "The latch clacked twice."
 
-Wrong: The note states "Three bells rang." (AG).
+Wrong: The page states "The latch clacked twice." (AG).
 
 ## s01-A36b-quote-marks
 
@@ -135,9 +135,9 @@ Answer: marks exact borrowed words with paired marks.
 
 Look for: day 24 speech/quotation/capital samples and day 25 sentence/spelling samples | feedback 26, independent revision 27, score 36 | no added sitting
 
-Example: The note states, "Three bells rang."
+Example: The page states, "The latch clacked twice."
 
-Wrong: The note states, "Three bells rang. (W).
+Wrong: The page states, "The latch clacked twice. (W).
 
 ## s01-A36b-reference
 

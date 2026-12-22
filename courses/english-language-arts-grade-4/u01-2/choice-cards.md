@@ -32,7 +32,7 @@ Match simile to the phrase using like in Rossetti.
 
 My choice or repair: ________________________________________
 
-Order glad and delighted from weaker to stronger happiness.
+Order glad and delighted from weaker to stronger happiness. Then read line 7 of A Birthday. Copy the word that shows which strength fits the heart.
 
 My choice or repair: ________________________________________
 

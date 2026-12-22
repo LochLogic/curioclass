@@ -28,10 +28,10 @@ teacher_note: Cut apart before use. Give Practice first. At the Skills exit, dic
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P28-parts -->
-Split photographers where its syllables meet.<br>
-photographers<br>
+Read stanza 5 of February 14. Find the word for what the door made. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P28-sense -->
-What do photographers do?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 29. Spelling
@@ -46,10 +46,10 @@ ____________________________________________</p>
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P29-parts -->
-Show where each syllable of electricity ends.<br>
-electricity<br>
+Read stanza 2 of December 5. Ben asks how hope has to feel. Find the word. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P29-sense -->
-What can electricity do?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 31. Spelling
@@ -64,10 +64,10 @@ ____________________________________________</p>
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P31-parts -->
-Mark the meaningful parts in manuscript.<br>
-manuscript<br>
+Read stanza 5 of February 14. Find the word for what the door did not make the people do. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P31-sense -->
-What is a manuscript?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
 
 ## Day 32. Spelling
@@ -82,8 +82,8 @@ ____________________________________________</p>
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P32-parts -->
-Mark the meaningful parts in descriptions.<br>
-descriptions<br>
+Read the last stanza of February 14. Find the word for what Ben left under the poem. Write it and mark its parts.<br>
+____________________________________________<br>
 <!-- item: s01-P32-sense -->
-What do descriptions give a reader?<br>
+What does that word mean in that sentence?<br>
 ____________________________________________</p>
