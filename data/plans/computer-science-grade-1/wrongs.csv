@@ -1,0 +1,263 @@
+item_id,shown,compute,value,error,note
+s01-X1,Only I miss out if it breaks.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X1,Because it is the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X2,Touchpad for typing.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X2,Keyboard for taking pictures.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X3,Line to speakers.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X3,Calls the hanging part a camera and says it takes pictures.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X4,It can go on stickers because it is a picture.,,,F,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-X4,I refuse and tell nobody.,,,H,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1a1,Only my turn matters so I carry it in one hand.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1a2,Only I lose my turn.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1a2,It is the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1b1,Next means I can grab it.,,,D,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1b2,Next means I can grab it.,,,D,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E1b2,It is the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E2a,Lens linked to microphone.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E2b,Table microphone linked to room playback.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E3,Only the child loses use.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E3,The sound gets louder.,,,E,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4a,Leaves either sign-in detail out.,,,F,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4a,Includes the ordinary kite.,,,J,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4b,Home.,,,G,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4c,Last work still visible.,,,K,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4d,"No, but I will tell nobody.",,,H,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-E4d,I will give it to my friend.,,,I,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1a,Only I lose use.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1a,Just follow the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1b,The token lets me grab it.,,,D,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1b,Only my turn counts.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1b,Just follow the rule.,,,L,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a1,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b1,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a2,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b2,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a3,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b3,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a4,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b4,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a5,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b5,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a6,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b6,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2a7,Marks the mouse.,,,A,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P2b7,Marks the mouse.,,,B,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P3,Only I lose access.,,,C,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P3,Sound gets louder.,,,E,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4a,Misses a credential.,,,F,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4a,Shades the ticket.,,,J,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4b,Shows the last work.,,,K,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4c,Go Home or Close ticket.,,,G,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4d,Silent refusal only.,,,H,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P4d,Hands it over.,,,I,Use only for this evidence. Count a linked swap once. Leave an unheard answer open.
+s01-P1-1,Pick it up right away.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P1-2,Only my turn goes after the break.,,,C,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P2-1,Point to the fork.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P2-2,Mime poking with a fork.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P2-3,Enlarge the letter.,,,B,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P3-1,Keep playing.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P3-2,Touchpad.,,,A,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P4-1,Point to the home address.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P4-2,The next person has to sign in.,,,G,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s01-P6-1,Point to the ruler.,,,x,Unmarked rehearsal. Repeat the cue before interpreting a miss.
+s02-X7,Stored brush alone.,,,A,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X7,Inserts through closed lid.,,,B,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X8,Draws loose pieces only.,,,C,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X9,Moves take-out after close.,,,B,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X9,Drops close and accepts the open empty case.,,,K,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X10,Draws only the show.,,,A,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X10,Stands the stage before opening its feet.,,,B,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X11,"Neither, it is too long.",,,E,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-X12,Only a computer can count to six.,,,G,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E1,Both had the same counter.,,,C,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E2,Two frog cards both times.,,,C,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E3a,Circles only the finished job.,,,A,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E3b,Closes before packing.,,,B,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E4,Picks the adder because it gives an answer.,,,D,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E5,"Neither spotted flag has that tail, so it cannot go there.",,,E,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E6,Computer welcomes because it feels shy too.,,,F,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E6,Only people can order three numbers.,,,G,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E7,Only people can order three numbers.,,,G,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E7,Computer feels shy too.,,,F,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E8a,Displays the sequence for others to use.,,,H,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E8b,Hands over the card.,,,H,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E9a,Erases immediately.,,,J,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-E9b,Adds a device without a change in the work.,,,I,Code only evidenced causes. Count a linked mistake once. Check picture meaning first.
+s02-P7-1,Push a hand in before opening.,,,B,Practice only. Check the picture meaning before interpreting the response.
+s02-P7-2,The cube can rest on the missing brick.,,,B,Practice only. Check the picture meaning before interpreting the response.
+s02-P7-3,Tidy the table.,,,A,Practice only. Check the picture meaning before interpreting the response.
+s02-P7-4,Only when the entire job is done.,,,A,Practice only. Check the picture meaning before interpreting the response.
+s02-P8-1,The clap card decides.,,,x,Practice only. Check the picture meaning before interpreting the response.
+s02-P8-2,Point to the base.,,,x,Practice only. Check the picture meaning before interpreting the response.
+s02-P8-3,They both use blocks.,,,C,Practice only. Check the picture meaning before interpreting the response.
+s02-P9-1,Leave work open.,,,x,Practice only. Check the picture meaning before interpreting the response.
+s02-P9-2,I changed a card so I am done.,,,K,Practice only. Check the picture meaning before interpreting the response.
+s02-P10-1,It is a plug.,,,I,Practice only. Check the picture meaning before interpreting the response.
+s02-P10-2,I drew a new picture and stopped.,,,K,Practice only. Check the picture meaning before interpreting the response.
+s02-P11-1,It went with the circles.,,,x,Practice only. Check the picture meaning before interpreting the response.
+s02-P11-2,Choose a different fill in the correct outline group.,,,x,Practice only. Check the picture meaning before interpreting the response.
+s02-P12-1,The arrow chose its own direction.,,,x,Practice only. Check the picture meaning before interpreting the response.
+s02-P12-2,The computer feels sad too.,,,F,Practice only. Check the picture meaning before interpreting the response.
+s02-P11-3,Put one large and one small button in each pile.,,,x,Unscored retrieval. Model one match for each size.
+s02-X14a1,Chooses just the finished badge.,,,A,Code only when the cause is visible. Check picture meanings first.
+s02-X14a2,Threads through a missing hole.,,,B,Code only when the cause is visible. Check picture meanings first.
+s02-X14a3,Marks just the same two objects in each run.,,,C,Code only when the cause is visible. Check picture meanings first.
+s02-X14a4,Picks the copier just because it gives a result.,,,D,Code only when the cause is visible. Check picture meanings first.
+s02-X14a5,Rejects the group because no tile there is round.,,,E,Code only when the cause is visible. Check picture meanings first.
+s02-X14a6,A computer feels hurt too.,,,F,Code only when the cause is visible. Check picture meanings first.
+s02-X14,Only computers can put these four lengths in order.,,,G,Code only when the cause is visible. Check picture meanings first.
+s02-X14a7,Posts the key so anyone can enter.,,,H,Code only when the cause is visible. Check picture meanings first.
+s02-X14a8,Lends the key.,,,H,Use H only for showing the key given away. Clarify unclear marks privately. Keep refusal and reporting visible in the plan.
+s02-X14a9,Replaces the tune immediately.,,,J,Code only when the cause is visible. Check picture meanings first.
+s02-X14a10,Adds a device with no change in the tune.,,,I,Code only when the cause is visible. Check picture meanings first.
+s02-X14a6,Only people can sort four lengths.,,,G,Use only for explicit exclusion.
+s02-P14-1,Points to headphones.,,,,Review pickup versus playback with gestures. Do not use a Unit 2 letter for this hardware reminder.
+s03-X15,The jump count stays because only one number shows.,,,G,Use only with evidence after checking access.
+s03-X16,"Left, left, tap.",,,A,Use only with evidence after checking access.
+s03-X16,"Tap, left for both panels.",,,K,Use only with evidence after checking access.
+s03-X17,It starts when I lay the cards.,,,C,Use only with evidence after checking access.
+s03-X17,"Tap, right once, step.",,,D,Use only with evidence after checking access.
+s03-X18,Last forward.,,,E,Use only with evidence after checking access.
+s03-X18c,Two left after a left turn and one step.,,,J,Use only with evidence after checking access.
+s03-X19b,Unchanged right moves up a square.,,,J,Use only with evidence after checking access.
+s03-X20,"Forward, forward, right, tap.",,,A,Use only with evidence after checking access.
+s03-X20,"Tap, forward, right, forward.",,,B,Use only with evidence after checking access.
+s03-X20,"Tap, forward, right.",,,K,Use only with evidence after checking access.
+s03-X20b,The final turn travels one square.,,,J,Use only with evidence after checking access.
+s03-E1,"Left, forward, right, forward, tap.",,,A,Use only with evidence after checking access.
+s03-E1,"Tap, right, forward, left, forward.",,,B,Use only with evidence after checking access.
+s03-E2,Starts on assembly.,,,C,Use only with evidence after checking access.
+s03-E2,"Tap, forward, left once.",,,D,Use only with evidence after checking access.
+s03-E3a,Last forward.,,,E,Use only with evidence after checking access.
+s03-E3b,"Tap, left, forward, right, forward.",,,F,Use only with evidence after checking access.
+s03-E4a,Score stays because only one score shows.,,,G,Use only with evidence after checking access.
+s03-E4a,Date of birth changes on birthdays.,,,H,Use only with evidence after checking access.
+s03-E4b,Picture alone after locating the word.,,,I,Use only with evidence after checking access.
+s03-X22,"Right, forward, left, forward, forward, tap.",,,A,Use only with evidence after checking access.
+s03-X22,"Tap, left, forward, right, forward, forward.",,,B,Use only with evidence after checking access.
+s03-X22a1,Starts on assembly.,,,C,Use only with evidence after checking access.
+s03-X22a1,"Tap, forward once, left, forward.",,,D,Use only with evidence after checking access.
+s03-X22a2,Last forward.,,,E,Use only with evidence after checking access.
+s03-X22a3,"Tap, right, left, forward, forward.",,,F,Use only with evidence after checking access.
+s03-X22a4,Loose count stays because one amount shows.,,,G,Use only with evidence after checking access.
+s03-X22a4,Date of birth changes each birthday.,,,H,Use only with evidence after checking access.
+s03-X22a5,Picture alone after locating the label.,,,I,Use only with evidence after checking access.
+s03-P15-1,The crayon.,,,x,Show the book matching the sign.
+s03-P15-2,The rug moved.,,,x,Point from the starting square to the token one square past the rug. The token changes squares.
+s03-P15-3,The birthday changes the birth date.,,,H,Age can change. The birth date and number of sides stay the same.
+s03-P15-4,It has to stay at two.,,,G,The score could go up. Accept a gesture showing more.
+s03-P15-5,I like the picture.,,,x,Connect the label to what could differ or must stay fixed. The plant can grow taller.
+s03-P16-1,Both arrows mean forward.,,,x,Raise forward for straight and right for the bent arrow with a circle.
+s03-P16-2,The last two panels.,,,x,Point to the first two forward panels.
+s03-P16-3,"Tap, forward, right, forward, forward, forward.",,,B,"Tap, forward, forward, right, forward, forward. Match both approaches before turning."
+s03-P16-4,I just laid the cards down.,,,x,"Show the wait, tap and run to the rug facing right."
+s03-P17-1,Step toward page right.,,,x,Turn right in place toward page left. Step one square left.
+s03-P17-2,It turns when the strip is ready.,,,C,The token stays still facing right.
+s03-P17-3,One up and one left.,,,x,Mark two squares above and one left of center.
+s03-P17-4,It moved.,,,x,Describe the actual moves and compare to the prediction. I expected one step up but saw two.
+s03-P18-1,The last picture.,,,E,Point to putting the crayon in before opening.
+s03-P18-2,Move put in earlier.,,,x,Lift the open picture.
+s03-P18-3,At the last step.,,,E,"After two steps, one turns right while the other moves up."
+s03-P18-4,I put that step first and it worked.,,,F,Show the first difference and retest. I moved the early step past the turn and reached the rug.
+s03-P19-1,Both orders leave a circle.,,,x,Blank after drawing then erasing. A circle after erasing then drawing.
+s03-P19-2,Two right and one above.,,,x,"Two left of center and one above, facing up. Accept the square alone."
+s03-P19-3,I tried it.,,,x,Compare the edit with the target. I turned right first and reached the new bell. Accept an accurate reverse trial.
+s03-P20-1,Pass the open work.,,,x,Point to Sign out on the pretend screen. Check for Sign in.
+s03-P20-2,Move to the next square while turning.,,,J,From facing up pivot right in place for the changed route.
+s03-P20-3,It moves one square right.,,,J,It faces right on the starting square.
+s03-P20-4,We placed all the cards.,,,x,A list of setup actions gives no account of the run. Use C only if the child says laying the cards started it.
+s03-P22-1,With a plain kite because the tails match.,,,x,Point to the group with checked faces across both tail lengths.
+s04-X23,Only three tally marks.,,,B,Show three sticks and a distinguishing feature such as raised bands. Confirm ambiguous marks.
+s04-X23,A texture sample without quantity.,,,I,Show three sticks and a distinguishing feature such as raised bands. Confirm ambiguous marks.
+s04-X24,Skips a unit and reports three for the full gap.,,,A,Show a measured four-unit fit and continued dots by drawing or placement with evidence of both tests. Accept direct alignment across the gap.
+s04-X24,Records both lengths and patterns but chooses the short strip on dots alone.,,,C,Show a measured four-unit fit and continued dots by drawing or placement with evidence of both tests. Accept direct alignment across the gap.
+s04-X25,Another way because my favorite must be most common.,,,K,Collect data. Accept any way to compare frequencies including matching like shapes in rows. Accept joint leaders in a tie.
+s04-X25b,Collect data because counting existing tiles decides my invention.,,,J,Another way. The inventor can imagine a new shape.
+s04-X26,Still the park.,,,E,"Link the switch from lights to benches to a reader finding a rest spot instead of a lit route. Accept any equivalent changed use in pictures, signs or words."
+s04-E1,Skips a cube while marking.,,,A,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E1,Only counts.,,,B,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E1,Only texture samples.,,,I,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E1,Records both features but compares only counts.,,,C,"Mark separately how collected, both records and comparison. Four per tower, green versus yellow or corresponding textures. Accept equivalent evidence. Compare from own records and count a carried error once."
+s04-E2a,Another way because one vote decides for everyone.,,,D,Collect data by asking the group. Only the file counts.
+s04-E2b,Collect data to count out an imaginary sound.,,,J,"Another way, imagine. Only the file counts."
+s04-E3,It is still school.,,,E,Explain how the change shifts the map to helping visitors find their entrance. Accept either perspective and equivalent communication.
+s04-E4,Down twice.,,,F,From down a left turn faces right. Both steps go right.
+s04-E5a,The final turn.,,,G,"The first step goes up as planned. Circle the second step, which goes up again."
+s04-E6,Go to the home screen.,,,H,Sign out. The other buttons leave this pretend account open.
+s04-X25c,Picks a favorite to settle frequency.,,,K,"For the box, accept counting each kind or matching rows to compare. Judge the method separately from placement."
+s04-X25d,Counts existing tiles to decide what must be invented.,,,J,"For invention, accept a picture of imagining or designing a shape. Judge method separately from placement."
+s04-P24,Checks only height despite recording overhang.,,,C,"Accept a check against the drawing with any change and retest or confirmation. Look for a suitable way to get height, count and appearance. Keep evidence in pictures."
+s04-P23-1,Space.,,,x,Animal. Three beats two space books and one train book.
+s04-P23-2,Six proves it grew.,,,x,It is six cubes tall today. Its earlier height is missing.
+s04-P23-3,Later for the row of four.,,,x,"Show the earlier picture for four and the later picture for six, one at a time."
+s04-P23-4,Six marks give the color.,,,B,Point to the matching swatch or colored leaf.
+s04-P23-5,Two votes on one slip.,,,x,Accept either game picture or a blank pass. Keep only one slip.
+s04-P23-6,One fewer mark than chairs.,,,x,"One mark per chair at this table, including the first mark already there."
+s04-P23-7,A row of height marks.,,,B,Match the leaf with a swatch or texture cue.
+s04-P23-8,Only a count of crayons.,,,B,"Accept a mark the child links to the actual texture, such as a flowing line for smooth paper."
+s04-P23-9,Still at the tip.,,,x,Four cubes end below the tip.
+s04-P23-10,Five marks for six touching cubes.,,,A,Accept closing spaces and filling to six or matching each mark to a cube and checking the swatch against a leaf.
+s04-P24-1,Blames the last turn.,,,G,Point to Step. It sends the duck above its starting square instead of toward the pond.
+s04-P24-2,Counts leaves for height.,,,x,"Match a method to a clue, such as measuring the shoot with equal cubes."
+s04-P24-3,Counts leaves to find overhang.,,,x,"Choose suitable methods for the remaining features. Look for a measure, a leaf count and a check of tips against the rim across the plans."
+s04-P24-4,Five marks for six cubes.,,,A,Measure six equal units. Count four leaves. Show the pot with two leaves reaching outside.
+s04-P24-5,We fixed it.,,,x,"Tell what you compared with the drawing, any change and how you checked again, or how you confirmed a match."
+s04-P24-6,Records both but uses only height.,,,C,Choose bigger. Six cubes meets the height rule. Four counts the leaves. Only looking shows two past the sides.
+s04-P25-1,Chooses the shorter row.,,,x,Use the longer row. Play both for a tie or no votes.
+s04-P25-2,One round vote settles it.,,,D,Ask everyone. The five square votes outnumber the two round votes.
+s04-P25-3,The group decides my favorite.,,,x,Ask the chooser to pick for themself. Either choice is possible.
+s04-P25-4,Ask for a favorite.,,,x,Count each window in the pretend room once.
+s04-P25-5,Count the windows.,,,x,Measure it from bottom to top with matching units.
+s04-P25-6,Poll the class for favorites.,,,x,Look for the open pane.
+s04-P25-7,Count windows to decide the view.,,,J,Imagine a view. Many invented views fit.
+s04-P25-8,Make up a name for an already named school.,,,x,Ask someone who knows the pretend school name.
+s04-P25-9,Uses a personal choice to settle the group vote.,,,D,"Connect the method to what the question asks for, such as measuring to get height."
+s04-P26-1,Ends facing right.,,,x,Note a missing final turn without a letter. Replay with the bow pinned. F requires an actual step along the old heading after a turn.
+s04-P26-2,Just says bus.,,,E,To plan when to be at the stop or when the bus pulls away.
+s04-P26-3,Points only to the garden scene.,,,E,Match the gardener to choosing where to water.
+s04-P26-4,Points only to the library scene.,,,E,Match the librarian to deciding how many books to pack per class.
+s04-P26-5,Both just ask about games.,,,E,"For best, choose a favorite. For all, check room for every player."
+s04-P26-6,Says it is the same game and stops.,,,E,Point to a player without a place. Four places fit most of five and leave one out.
+s04-X28,It is still about aprons.,,,E,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a1,Skips a flag while marking.,,,A,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a1,Records only two and five.,,,B,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a1,Shows only a shape sample for each string.,,,I,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a1,Records both features but uses only shape to compare.,,,C,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a4,Another way because my choice counts for the class.,,,D,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a5,Collect data to count out a magic power.,,,J,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a6,Leave the puzzle menu open with Resume available.,,,H,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a7,Two squares right without changing direction.,,,F,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s04-X28a8,Circles the last step.,,,G,Confirm the picture meaning. Record only the cause the work shows. Count a carried error once.
+s05-X29,Only a player on an empty stage.,,,B,Check access first. Count only this component and record each error once.
+s05-X29b,The sound-only player opens the curtain.,,,C,Check access first. Count only this component and record each error once.
+s05-X29b,The helper’s player has buttons.,,,H,Check access first. Count only this component and record each error once.
+s05-X30,Phone first.,,,D,Check access first. Count only this component and record each error once.
+s05-X30b,She looks at a map.,,,F,Check access first. Count only this component and record each error once.
+s05-X30c,Phones are worse.,,,I,Check access first. Count only this component and record each error once.
+s05-E1a,scale,,,A,Check access first. Count only this component and record each error once.
+s05-X32,player,,,A,Check access first. Count only this component and record each error once.
+s05-E1b,timer,,,A,Check access first. Count only this component and record each error once.
+s05-X32b,camera,,,A,Check access first. Count only this component and record each error once.
+s05-E1c,thermometer,,,A,Check access first. Count only this component and record each error once.
+s05-X32c,scale,,,A,Check access first. Count only this component and record each error once.
+s05-E2,A scale.,,,B,Check access first. Count only this component and record each error once.
+s05-E2,The teacher weighs the leaf with the camera.,,,C,Check access first. Count only this component and record each error once.
+s05-X32d,A player.,,,B,Check access first. Count only this component and record each error once.
+s05-X32d,The pupil weighs things with the player.,,,C,Check access first. Count only this component and record each error once.
+s05-E3a,Ring first.,,,D,Check access first. Count only this component and record each error once.
+s05-E3b,The camera is blue.,,,E,Check access first. Count only this component and record each error once.
+s05-E3b,Aim at the flower.,,,F,Check access first. Count only this component and record each error once.
+s05-E3b,Wait for the shop print.,,,G,Check access first. Count only this component and record each error once.
+s05-E3b,Look at the film before processing.,,,G,Check access first. Count only this component and record each error once.
+s05-X32e,Phone first.,,,D,Check access first. Count only this component and record each error once.
+s05-X32f,Look for the bridge on both.,,,F,Check access first. Count only this component and record each error once.
+s05-P29-1,Points to the striped code instead of the scanner.,,,x,"Point to the phone, tablet or scanner in the scene shown."
+s05-P29-2,The tablet weighs a box.,,,C,"Mime calling, showing a picture or scanning goods for the matching scene."
+s05-P29-3,The librarian has a scanner with a handle.,,,H,The librarian can check the book out so the reader can borrow it.
+s05-P29-4,The camera moves the real block.,,,C,The live picture changes with the block. The saved photo stays still.
+s05-P29-5,Lifts the saved photo.,,,A,Lift the live view from the document camera.
+s05-P29-6,Lifts the live view after the move.,,,A,Lift the saved tower photo.
+s05-P29-7,The phone types the clinic list in this scene.,,,x,Library scanner reads the book code. Clerk reads stock. Office worker types. Grown-up calls.
+s05-P29-8,The camera.,,,B,Point back to the teacher.
+s05-P29-9,I swapped it.,,,x,"The caller can talk after the swap, or the rider can check when the bus comes. Accept an equivalent test story."
+s03-P20-4,It started when the cards were laid down.,,,C,Use only for a premature start. Replay the wait before the tap.
