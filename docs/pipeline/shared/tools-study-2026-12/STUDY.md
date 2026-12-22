@@ -42,7 +42,7 @@ On 2026-12-21 you reopened every tool rule and asked for the study. This page ke
 | # | Decision | My pick | Changes a December answer? |
 |---|---|---|---|
 | 1 | Approve this design: six classes, opened by starts, with a **start card** in the lesson (a still picture, the first question, the minutes, what to do with no screen)? | **Yes.** It has no full price yet. The study put 20 pictures with 160 starts at about 65 million tokens | No. It adds the card, and starts no building by itself |
-| 2 | When does tool work start? December said after every unit plan. The plan of 2026-12-22 says after you approve a design | **Keep December's wait.** The full list of needs comes from the plans | **No. Starting sooner would** |
+| 2 | When does tool work start? December said after every unit plan. The plan of 2026-12-22 says after you approve a design | **Answered by Cory, 2026-12-22: keep December's wait** | **No** |
 | 3 | What comes first then? | **Connect good live tools to 20 lessons, then finish one tool of each kind.** Connecting: about 9 million, phone repairs included. Fraction Line: about 2 million more. The rest: not priced | **Yes, the order.** It puts connecting before December's written briefs |
 | 4 | Which tools may be promoted now? | **These ten:** Teach the Robot, Robot Dance, Three Pigs Lab, Smoothie Lab, Two Trains, Ferris Wheel, Concert Ticket Market, Motion Graph Match, Code Tracer, and Moon Phase Model for grade 8 only. Check a small reported fault in Smoothie Lab and in Concert Ticket Market first | No |
 | 5 | Fix confirmed faults during the pause? | **Yes:** five content faults and Note Ninja's broken key, then check the reported ones. Your December 21 hold allows it, but the lead says you have since paused all tool work | No |
