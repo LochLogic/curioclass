@@ -4,7 +4,7 @@ course: math-grade-3
 unit: 1.4
 version: draft, not yet taught
 credit: ours
-teacher_note: Show only in Practice after collecting the separate independent story cards. This is a worked solution to verify.
+teacher_note: Show only during verification after collecting the separate independent story cards. This is a worked solution to verify.
 ---
 # Check the Packet Solution
 

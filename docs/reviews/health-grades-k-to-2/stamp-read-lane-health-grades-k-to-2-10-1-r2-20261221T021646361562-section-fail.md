@@ -1,0 +1,36 @@
+STATUS: FAIL  
+Line: section health-grades-k-to-2 10.1
+
+I read the full section plan, all 17 non-day pieces, the unit plan, applicable course rules and supporting CSV rows. The section preserves the sensitive-content safeguards, alternative activity, independent assessment and ordinary-help return. One allocation conflicts with the unit plan. The two home lessons also need repair before final read, as detailed in the days report.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| u10-1.md:69-74 | FIRM | timing | Unit plan `s10.md:109` reserves the first ten minutes for retrieval and review or the bridge, then five minutes to model at art club and five for pairs. The section gives the first ten minutes, two minutes Together and eight minutes Partners. Both totals are 30, but three of the five required post-bridge modeling minutes have become partner practice. The discrepancy matters particularly when children missed unit 5. | Preserve the first ten minutes. Use the two Together minutes and the first three minutes of Partners for a teacher-led demonstration and guided rehearsal of the complete call. Reserve the remaining five minutes for independent pair turns, feedback, withdrawal and clearing. Specify the same division on day 51. |
+| u10-1.md:29; track.md:13 | SOFT | content | The unit's Lee scene takes place at a community center. The section substitutes a track meet. The ledger deliberately distinguishes this scene from Lee's earlier facilities lesson, but the two descriptions need not differ. | Locate the track meet at the community center in the section setup and both day 52 versions. Keep the new coach, secrecy demand and pictured track. |
+| u10-1.md:70 | SOFT | other | The reference to field 7's questions is ambiguous because the preceding directions refer to unit fields. Unit field 7 is response allocation. The questions are in section field 7 and unit field 2. | Write “Use the two questions in section field 7.” |
+| u10-1.md:46 | SOFT | content | The example and repair for E differ in wording from `errors.csv:114`. The intended action is consistent. | Use the registered example and repair verbatim, including “Carry the message beyond the buddy to the adult. Retry together.” |
+| u10-1.md:119-121 | SOFT | other | The outstanding-work list still calls for the supplied panels, scripts, covers and record. The source handoff still describes the crisis-support row as pending, although `sources.csv:117` contains it. | Distinguish completed pieces from local preparation, accessible copies, dated notices and pending expert and sensitivity reads. Identify 10H as recorded. |
+
+Counts: 1 FIRM, 4 SOFT.
+
+Data fixes for the lead: none. The day 51 allocation can be repaired within the existing `opens` and `opens_min` values by dividing the partner block as specified.
+
+For the layer above: `s10.md:89` attributes continued telling after an unsuccessful request to the Council of Europe page. That page supports autonomy, secrets and a network of trusted adults. Cite the [National Office for Child Safety's guidance on responding to tricky questions](https://www.childsafety.gov.au/having-conversations/having-conversations-children-and-young-people/responding-tricky-questions) alongside it for the explicit instruction to continue telling until someone helps.
+
+For the layers below: Restore the required modeling allocation on day 51 and supply the missing home materials for both days. See the days report.
+
+Checked / not checked:
+
+- Read all 17 pieces, including the SVG content, teacher notes, bilingual slips, private record and separate garden activity. No factual picture contradiction or printed answer giveaway found. Drawing quality was outside this read.
+- Checked the three assessment parts, E51, practice prompts, error letters, observation record, supports and handbacks against their CSV rows. The ordinary day 56 return fits section 9.1's existing second five-minute round.
+- Both `dayshape.py report` runs returned zero findings. All 17 pieces returned zero failures in the nonprint lesson checks.
+- The original `lesson.py check` stopped because the sandbox had no writable temporary directory. The retry without browser printing produced the scoped results above. `frame.py check health-grades-k-to-2` returned zero failures. Printed fit was not checked.
+- Verified the practice indicators against [NHES 2024](https://shapeamerica.org/standards/health/new-he-standards/) and the outcome against [HECAT Appendix 3, page 3](https://www.cdc.gov/healthy-youth/hecat/pdfs/HECAT_Appendix_03.pdf#page=3).
+- Checked body autonomy, trusted adults, secrets and supportive responses against [Council of Europe guidance](https://www.coe.int/en/web/children/kiko-and-the-hand), [NSPCC Talk PANTS](https://www.nspcc.org.uk/advice-for-families/pants-underwear-rule) and [NSPCC caregiver guidance](https://www.nspcc.org.uk/advice-for-families/pants-underwear-rule/pants-how-to-answer-questions/).
+- Verified the support-service descriptions against [Child Welfare Information Gateway, page 5](https://artifacts.childwelfare.gov/public/documents/what-is-child-abuse-neglect-recognizing-signs-symptoms.pdf?VersionId=09Onrqkk1hD1tkCnyOFJs4EZDRjNHdTZ#page=5) and [988 Lifeline](https://988lifeline.org/).
+- Browser check needed for the cited [Missouri guidance](https://www.missourikidsfirst.org/wp-content/uploads/OCCR-child-sexual-abuse-prevention-education-1.pdf) and [NSW Early Stage 1 guidance](https://education.nsw.gov.au/content/dam/main-education/documents/teaching-and-learning/curriculum/respectful-relationships-education/rre-teaching-es1.pdf#page=23). Neither opened. Alternative sources supported the underlying advice.
+- Anticipated errors A through E are marked from memory in the curriculum. Timing is untested. Local reporting procedures, actual supervision, notice delivery and classroom performance remain unverified.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:health-grades-k-to-2:10.1": {"courses/health-grades-k-to-2/u10-1/bo.md": "3feabe60b477c535", "courses/health-grades-k-to-2/u10-1/club.md": "7038d02ca9702fff", "courses/health-grades-k-to-2/u10-1/cover.md": "55975f4db2bea8eb", "courses/health-grades-k-to-2/u10-1/faces.md": "860523966b7cf264", "courses/health-grades-k-to-2/u10-1/fair.md": "1d916b237fe5b8b9", "courses/health-grades-k-to-2/u10-1/family.md": "74becd3f147a6789", "courses/health-grades-k-to-2/u10-1/garden.md": "adabf4081a3f2986", "courses/health-grades-k-to-2/u10-1/help.md": "dcccb1cb2aa44387", "courses/health-grades-k-to-2/u10-1/home.md": "62e5d2cae33dc2b6", "courses/health-grades-k-to-2/u10-1/kit.md": "eca19dba1445f05f", "courses/health-grades-k-to-2/u10-1/opener.md": "2bd13bb19f5b3798", "courses/health-grades-k-to-2/u10-1/record.md": "1c83b732dc4a290d", "courses/health-grades-k-to-2/u10-1/ren.md": "2f9168232a8f479e", "courses/health-grades-k-to-2/u10-1/retry.md": "1c92b550ab355933", "courses/health-grades-k-to-2/u10-1/space.md": "84c0435879f80270", "courses/health-grades-k-to-2/u10-1/symbols.md": "e38e29087792b765", "courses/health-grades-k-to-2/u10-1/track.md": "a4a43f057ded9269", "docs/courses/health-grades-k-to-2/u10-1.md": "e22459a7ef52748f"}} -->

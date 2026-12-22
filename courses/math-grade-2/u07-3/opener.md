@@ -12,7 +12,7 @@ credit: ours
 
 ## Mathematics
 
-On day 121 reuse the nearby-hundred move before choosing an addition method. Review decompose a ten. Decompose means break a unit into equal smaller parts here. A ten becomes ten ones, so one ten leaves the tens record. A hundred becomes ten tens and one hundred leaves the hundreds record. If the ones trade changes the tens available, check the tens again before removing anything. Park supplied pieces on day 125. Revisit Check a missing part by rejoining and Written partner check by a related calculation.
+On day 121 reuse the nearby-hundred move before choosing an addition method. Review decompose a ten. Decompose means break a whole into parts. Here a ten becomes ten ones, so one ten leaves the tens record. A hundred becomes ten tens and one hundred leaves the hundreds record. If the ones trade changes the tens available, check the tens again before removing anything. Park supplied pieces on day 125. Revisit Check a missing part by rejoining and Written partner check by a related calculation.
 
 ## Before the section
 
