@@ -4,7 +4,7 @@ course: computer-science-grade-2
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Day 6. Only for the last prompt alone say the guide shows every move before the child can try. Otherwise use the trouble the child drew.
+teacher_note: Day 6. If the child draws how it could spoil the fun, use that trouble for the last prompt. If that prompt is skipped, say the guide shows every move before the child can try. Say it just before the last prompt.
 ---
 # Puzzle guide
 

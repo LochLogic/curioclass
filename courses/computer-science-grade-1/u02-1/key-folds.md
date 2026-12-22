@@ -47,7 +47,7 @@ Use the next three minutes for six private replies, 20 seconds each plus ten to 
 
 Mark shown, shown with help or not yet seen for each attempted row. Keep the new date beside the old evidence. Accept signed explanations, a trace or a scribed response. Confirm the child understood the pictures before recording a letter. Never infer feelings or reasoning from a wrong mark alone.
 
-**Jobs.** Person for noticing hurt feelings and showing care, computer for storing a million songs, both for ordering four ribbons by length. Accept a supported alternative.
+**Jobs.** Person for noticing hurt feelings and showing care, computer for storing a million songs, both for ordering four ribbons by length. Accept a supported alternative. Mark only the places here. Count an unsound ribbon reason once, in the spoken ribbon reason.
 
 **Ribbons.** Both can compare ends from a common start. A person can look and a computer can compare the lengths in the picture. Accept a sound alternative.
 

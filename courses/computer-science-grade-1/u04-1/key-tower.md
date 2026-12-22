@@ -16,4 +16,4 @@ Keep this page out of sight. Give the green cubes a smooth wrap and the yellow c
 | Record | Four strokes beside a green patch and four beside a yellow patch |
 | Use | Join the equal counts and set the two colors apart |
 
-Four marks per box joined without any description show counting alone. Accept equivalent methods, including a texture comparison. Read the comparison against the child's own records. Count a slip only once.
+Four marks per box joined without any description show counting alone. The comparison must use both kinds of data, a count and a description. Accept equivalent methods, including a texture comparison. Read the comparison against the child's own records. Count a slip only once.
