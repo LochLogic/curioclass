@@ -5,7 +5,7 @@ unit: 9.1
 stretch: 9
 version: draft 1
 credit: ours
-teacher_note: Keep sealed until 49a. At library play hour Ren has an empty cup. Ren wants a water break. There's a drinking fountain. The teacher is away. The library and club are open with adults on duty.
+teacher_note: Keep sealed until 49a. At library play hour Ren has an empty cup. Ren wants a water break. There's a drinking fountain. The teacher is away.
 ---
 
 # Day 49 · 49a

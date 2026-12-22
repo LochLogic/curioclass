@@ -22,11 +22,11 @@ Use the child’s own earlier response. Credit other sound answers and equivalen
 
 **47a** Call for help identifying Jo and the hand injury. Record each component. Directions are optional. Shown. Jo hurt a hand at the garden gate. Please come! Not yet seen. Something happened somewhere.
 
-**47b** Show why Jo needs help now. Count urgency already expressed in the message. Shown. Jo's hand hurts and needs attention now. Not yet seen. Jo can just keep playing.
+**47b** Show why Jo needs help now. Count a reason already given in the message. Shown. Jo's hand hurts and needs attention now. Not yet seen. Jo can just keep playing.
 
 **48a** Give Luz a specific safe-list action. A drawing or equivalent promise works. Shown. I'll go to bed in time to sleep. Not yet seen. I'll be great.
 
-**48b** Link the proposed habit to a benefit at school. Accept a clarifying action here. Shown. I can pay attention after enough sleep. Not yet seen. Because the bell is shiny.
+**48b** Link the proposed habit to a benefit at school. Accept a clarifying action here. Repeating the scene is not enough. Shown. I can pay attention after enough sleep. Not yet seen. Because the bell is shiny.
 
 **49a** Identify an available helper for Ren. Shown. The librarian. Not yet seen. My teacher who's away.
 
@@ -46,13 +46,13 @@ Use the child’s own earlier response. Credit other sound answers and equivalen
 
 **3b** Give a time after trying the plan. Relative times count. Shown. I'll check with my aunt on Saturday after trying on Friday. Not yet seen. First I check on Saturday. Then I put the screen away.
 
-**4a** Give a helmet reminder or safe alternative such as waiting or skipping the ride. Shown. Wait for your helmet. Not yet seen. Ride now even without a helmet.
+**4a** Give a helmet reminder or safe alternative such as waiting or skipping the ride. Naming the missing helmet alone is not enough. Look for what Jay says or does. Shown. Wait for your helmet. Not yet seen. Ride now even without a helmet.
 
 **4b** Get adult help for the hurt friend. No treatment detail required. Shown. I tell the park leader my friend fell and needs help. Not yet seen. Get up and keep going.
 
-**5a** Accept a safe rule addressing room or orderly turns. Read both rules together in either order. Shown. Leave room between players. Not yet seen. Stand closer.
+**5a** Accept a safe rule addressing room or orderly turns. Read both rules together in either order. Repeating the squeezing or rushing from the scene is not enough. Shown. Leave room between players. Not yet seen. Stand closer.
 
-**5b** Across both rules credit space and safe turns separately. A combined rule can show both. Note whether two distinct rules were supplied. Shown. Go one at a time. Not yet seen. Everybody squeeze in at once.
+**5b** Across both rules credit space and safe turns separately. 5b needs a second rule that differs from 5a. Accept walking or going one at a time. Repeating the rushing from the scene is not enough. Shown. Go one at a time. Not yet seen. Everybody squeeze in at once.
 
 **5c** Offer drinking water at this break. Shown. Water now. Not yet seen. Wait to drink until the park closes.
 

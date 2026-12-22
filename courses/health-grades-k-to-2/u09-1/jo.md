@@ -5,7 +5,7 @@ unit: 9.1
 stretch: 9
 version: draft 1
 credit: ours
-teacher_note: Keep sealed until 47a. Your friend Jo caught a hand in the gate. It hurts. The teacher cannot see the garden gate.
+teacher_note: Keep sealed until 47a. Your friend Jo caught a hand in the gate. The teacher cannot see the garden gate.
 ---
 
 # Day 47 · 47a

@@ -5,7 +5,7 @@ unit: 9.1
 stretch: 9
 version: draft 1
 credit: ours
-teacher_note: Keep sealed until 46a. It's Fran's turn. Someone grabs the beanbag out of turn. The coach is away. Other adults are on duty at the game.
+teacher_note: Keep sealed until 46a. It's Fran's turn. Someone grabs the beanbag out of turn. The coach is away. The game is at school.
 ---
 
 # Day 46 · 46a
