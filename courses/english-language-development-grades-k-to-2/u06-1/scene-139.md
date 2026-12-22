@@ -1,0 +1,12 @@
+---
+piece: blank
+course: english-language-development-grades-k-to-2
+unit: 6.1
+stretch: 6
+version: draft 1, not yet taught
+credit: Curio Class originals, CC BY 4.0.
+teacher_note: Keep covered until this turn. Read all words aloud.
+---
+# Window
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="100%" style="max-width:6.1in;height:auto" viewBox="0 0 540 170" role="img" aria-label="Window"><g stroke="#173247" stroke-width="2" fill="white" stroke-linecap="round" stroke-linejoin="round"><rect x="60" y="6" width="420" height="160" fill="white"/><rect x="70" y="16" width="400" height="140" fill="white"/><g transform="translate(139 53) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g><g transform="translate(220 53) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g><g transform="translate(301 53) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g><g transform="translate(382 53) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g><g transform="translate(168 116) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g><g transform="translate(249 116) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g><g transform="translate(330 116) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g><g transform="translate(411 116) rotate(0) scale(1)"><circle cx="0" cy="0" r="20" fill="white"/><circle cx="-8" cy="9" r="2.4" fill="#173247"/><circle cx="8" cy="9" r="2.4" fill="#173247"/><circle cx="0" cy="-5" r="2.4" fill="#173247"/></g></g></svg></div>
