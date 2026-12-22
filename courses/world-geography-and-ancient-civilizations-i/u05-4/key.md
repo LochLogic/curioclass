@@ -38,7 +38,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-E3-1** Royal dress or throne signals governing rank. The inscriptions link that office to divine standing. (X)
 
-**s05-E3-2** The king’s greater size stresses rank over those presenting tribute, not measured height. (C)
+**s05-E3-2** The king’s greater size stresses rank over those presenting tribute, not measured height. The tribute shows Egypt’s king claiming goods from Nubia, as Egyptian painters chose to show it. (C)
 
 **s05-E3-3** People in the procession or other subjects whose consent the scene cannot establish. (K)
 
