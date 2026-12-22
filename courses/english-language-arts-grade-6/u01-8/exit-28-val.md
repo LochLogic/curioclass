@@ -4,9 +4,11 @@ course: english-language-arts-grade-6
 unit: 1.8
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold for day 28 Exit ticket. Print one half slip per student. Collect the first response. Give partners different forms. Preserve the independent map and first read before feedback.
+teacher_note: Release only in Exit ticket on day 28. Print half the class each card and give partners different cards. Students write before anyone reads aloud. Keep the cards for the private readings on days 29, 32, 35 and 36.
 ---
 # Val reader card
+
+Name: ____________________________    Date: ______________
 
 (1) While the sand was wet, / Val pressed a shell into it.
 
@@ -14,14 +16,16 @@ teacher_note: Hold for day 28 Exit ticket. Print one half slip per student. Coll
 
 A slash marks a phrase break.
 
-**Read aloud.** Read the passage aloud in the marked phrases.
-
 | First action | Changed action |
 |---|---|
-| __________ | __________ |
+| <br><br><br><br><br>&nbsp; | <br><br><br><br><br>&nbsp; |
 
-What theme does Val’s change map show?
+**What theme does Val’s change map show?**
 
-____________________________________________________________________________
+| Theme |
+|---|
+| <br><br><br><br><br><br><br>&nbsp; |
 
-____________________________________________________________________________
+**Then read to your partner.** Read the passage aloud in the marked phrases.
+
+**Listener:** words that held together ______________________   words to try again ______________________

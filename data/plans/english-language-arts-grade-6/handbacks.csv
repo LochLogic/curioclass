@@ -17,7 +17,7 @@ from_day,to_day,what,where,minutes,error,note
 10,11,one extra private reading follow-up if due,conferences,0,,No separate turn. Seven two-minute turns fit in the conference time; day 11 is the last day for them.
 10,19,day ten written discussion cues,preparation,3,,Second cohort revises its claim or question before day twenty. Keep the other cohort’s scored evidence separate.
 10,20,pending E10 private speech turns and paired discussion cues,discussion,0,,"A name still pending from day 10 sits in the first fifteen on day 20. Label peer evidence, observed turns and pending components separately."
-10,30,s01-P7 earlier day ten discussion observations,submit,0,,"Reuse dated notes, day five cues and day nine preparation. Collect inside the portfolio submission block."
+10,30,s01-P7 earlier day ten discussion observations,submit,0,,Practice only. Not scored.
 11,12,s01-X11a s01-X11b,repair,5,I,"Numbered 1 (E) or 2 (G, I and all others). Order two events, or give an opening a teller and a place."
 12,13,s01-X12,repair,5,E,Slips come back numbered 1 (E) or 2 (C and all others). The timeline and the newer episode map are in the folder.
 13,14,s01-X13a1 s01-X13a2 s01-X13b1 s01-X13b2,warm-up,5,D,"Return every independent summary and dated listener cue. Numbers: 1 for A, 2 for D, 3 for a missing action."
@@ -28,9 +28,9 @@ from_day,to_day,what,where,minutes,error,note
 14,16,s01-X14,groups,0,B,"Return the slip inside the same block as the cold work. Numbers: 2 for B, 3 when the slip does not say what changed, 4 for E."
 15,16,s01-B1a s01-B1b s01-B2 s01-B3,groups,10,,"Return both leaves, each with one number at most beside the answer it belongs to: 1 for A, 2 for B, 3 for V or a missing part, 5 on a second leaf with nothing to fix. Students start with the second leaf and write the new part on its back. The log stays an evidence note."
 16,17,s01-X16,repair,5,B,"Return the slip inside the day 15 leaves. Numbers: 1 for A, 2 for B or a dropped question. A student who took the day 15 check late writes the day 16 exit in the first four minutes."
-20,30,s01-P7 earlier day twenty discussion observations,submit,0,,Reuse the second cohort’s notes and preserve the dated preparation and feedback.
-30,32,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5 s01-P6 s01-P7,hand-back,0,,Return private portfolio feedback inside the shared return block. Day thirty speech and annotation carry no new score.
-31,32,s01-C1a s01-C1b s01-C2a s01-C2b s01-C3a s01-C3b s01-C4 s01-C5 s01-C6 s01-C7 s01-C8 s01-C9,hand-back,5,,Return cold component feedback. Use separate repair and earlier-answer revision time.
+20,30,s01-P7 earlier day twenty discussion observations,submit,0,,Keep the first fifteen’s day 20 scores. Score only the other fifteen on day 30.
+30,32,s01-P1 s01-P2 s01-P3 s01-P4 s01-P5 s01-P6 s01-P7,hand-back,0,,"The N1 story comes back on top, with one line under the ending. Cues for talk were given at the table on day 30."
+31,32,s01-C1a s01-C1b s01-C2a s01-C2b s01-C3a s01-C3b s01-C4 s01-C5 s01-C6 s01-C7 s01-C8 s01-C9,hand-back,5,,"One number a student: 1 A, 2 B, 3 C, 4 D, 5 E, 6 F, 7 V or a part left out. Component marks for later leaves are finished in class on day 32 and in quiet reading on day 33. A 6 on an unread third leaf means say more. A student absent on day 31 gets the number, slip and better answer in day 35 reading time."
 1,2,s01-Q1a s01-Q1b s01-Q1c,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 2,3,s01-Q2a s01-Q2b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 3,4,s01-Q3a s01-Q3b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
@@ -46,6 +46,7 @@ from_day,to_day,what,where,minutes,error,note
 11,12,s01-Q11a,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 12,13,s01-Q12a s01-Q12b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 13,14,s01-Q13a s01-Q13b,repair,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
+13,28,named E13 private reading follow-up,partners,5,,"Up to three readers still owed the reread after day 23, 90 seconds each, first on the day 28 list. They read in the last five minutes of Partners."
 14,16,s01-Q14a s01-Q14b,hand-back,0,,Return the formative cue in the same individual hand-back. Leave the dated first work in its folder.
 15,17,day 15 check leaves for the folder,repair,0,,Each leaf goes back with the day 16 slip and is filed the same day.
 16,17,s01-Q16a s01-Q16b,repair,0,,Students tick or mend both answers from the board in the last minute of the Warm-up. The day 16 page stays in the folder.
@@ -59,23 +60,23 @@ from_day,to_day,what,where,minutes,error,note
 24,25,s01-X24a s01-X24b,repair,5,K,Return the role and intensive slips. Match case to its job or remove emphasis to locate the subject.
 25,26,s01-X25,repair,5,N,"Return first paper or file with one written cue. Name the intended speaker, plural owners or unclear referent."
 26,27,s01-X26a s01-X26b,repair,5,O,Return the private explanation and update. Cue audience fit or the subject form. Keep pending digital acts separate.
-27,28,s01-X27a s01-X27b,repair,5,J,"Return the revision and effect note. Cue a change to meaning, the narrator’s voice or the effect on a reader."
-28,29,s01-X28a1 s01-X28a2 s01-X28b1 s01-X28b2,repair,5,C,"Return every first map and a listener cue, with one priority on sequence, theme or reading. Preserve peer and teacher listening evidence separately."
-29,30,s01-X29,repair,5,B,Return the first synthesis. Cue the scope of the test or selection of a relevant detail.
-30,32,s01-X30,repair,0,J,Give each student the E30 cue within the ten-minute priority repair. Use a separate R or T cue for the practice discussion when needed.
-32,33,s01-X32a s01-X32b,opening,5,B,Return both first slips and a written cue. Hold the first five minutes for the receiving section’s opening to use a matching released repair.
+27,28,s01-X27a s01-X27b,repair,5,J,"Numbers: 1 for J, 2 for F, 3 for Q."
+28,29,s01-X28a1 s01-X28a2 s01-X28b1 s01-X28b2,repair,5,C,"Numbers: 1 for C, 2 for E, 3 for A or a missing action. Underlined words are the reading cue. The cards return to the teacher for private readings."
+29,30,s01-X29,repair,5,B,"Numbers: 1 for B, 2 for V or a source left out. The ticket travels inside the N1 folder."
+30,32,s01-X30,hand-back,0,J,A caret marks where the reason belongs. The ticket sits under the N1 story in the hand-back stack.
+32,33,s01-X32a s01-X32b,opening,5,B,"Numbers: 1 for C, 2 for B, with a few words on the next move."
 20,23,P7 missing private discussion contexts,feedback,10,,Use the given prepared detail and cue. Hear two groups of five in five minutes each while classmates exchange written feedback.
 20,23,P7 third private discussion group,approach,5,,Use the first five minutes for up to one more group of five. Save the context and date or carry the pending evidence.
 22,23,dated N1 first draft and adult comments,repair,0,,"The one question was left beside the starred lines in class, for twelve writers on day 21 and eighteen on day 22. Students read it in the same return."
 23,24,"dated N1 draft, comments and revision plan",revise,0,,Attach both written comments and keep the reasons for the change with the first version.
 26,27,"pending N1 files, publication, comments and replies",respond,0,,Log the actual school digital act. Keep paper as language evidence where school access is pending.
 27,29,day 27 held language samples and written cues,retry,5,,Give the written cue and only the matched independent card. Finish longer written retries during Synthesis.
-27,29,dated P4 private first turns and spoken retries,synthesis,16,,"Use up to twenty-one 45-second turns. Start with up to eleven first turns, then the matched spoken retries. Give written cues for any new retry needed. Carry the remainder to days 35, 36 and 40."
-27,30,s01-P1 s01-P2 s01-P3 s01-P5 s01-P6 N1 versions and digital acts,submit,0,,Gather the actual dated artifacts and reading records. Record evidence or pending access without a new task.
+27,29,dated P4 private first turns and spoken retries,synthesis,15,,"Nineteen 45-second turns: eleven first turns, then up to eight retries. Carry the rest to days 35, 36 and 40."
+27,30,s01-P1 s01-P2 s01-P3 s01-P5 s01-P6 N1 versions and digital acts,submit,0,,Folders come in at the start of day 28 and are read in class on days 28 to 31. They go back for day 30.
 29,30,s01-P4 earlier application and matched retry,submit,0,,"Use the first response, written cue and independent retry together. Keep missing evidence pending by part and mode."
 29,35,P4 overflow private spoken turns,conferences,6,,Up to six one-minute turns with the change of seats. First turns come before cued retries. Names still waiting go to day 40.
-28,29,E28 first group of six named private reading turns,conferences,5,,"Replace extended conferences with six 45-second individual reads of the pupil’s held form. Enter words, phrasing and any self-correction separately."
-28,32,E28 second group of six named private reading turns,conferences,5,,"Replace extended conferences with six 45-second individual reads of the pupil’s held form. Enter words, phrasing and any self-correction separately."
+28,29,E28 first group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
+28,32,E28 second group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
 28,35,E28 third group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
 28,36,E28 fourth group of six named private reading turns,conferences,8,,"Six rereads of each student's own day 28 card, 75 seconds each with the change of seats. Note words, phrasing and self-correction separately."
 32,33,dated next reading actions and pending roster,opening,0,,Keep each goal and named gap with the first and revised work. Carry the date and context to the next eligible individual record.
