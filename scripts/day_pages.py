@@ -59,6 +59,7 @@ def child_copy(text):
     return TEACHER_SECTION.sub(one, text), cut[0]
 
 
+DAY_FILE = re.compile(r'd\d{3}-(?:teacher|student|student-large|exit|key|display|home)\.html$')   # the day's own pages; d158-ticket is a sheet
 INTERNAL_ROWS = re.compile(r'<tr><td>(?:Day|Leans on|Version|At home|Uses when it exists)</td><td>.*?</td></tr>', re.S)
 # a source file named in a print line, "(pod-pictures.md)" or "(u06-1 record.md)": the sheet's title says it already
 MD_REF = re.compile(r'(?:(?:courses|docs)/[A-Za-z0-9/_-]*/)?(u\d\d-\d+ )?\b([A-Za-z0-9][A-Za-z0-9-]*)\.md\b')   # any other mention of a source file
@@ -180,8 +181,8 @@ def load(course, unit_urls):
         sheets = []
         if built.is_dir():
             for f in sorted(built.glob('*.html')):
-                if not re.match(r'd\d{3}-', f.name):
-                    key = bool(re.search(r'(^|-)(?:answer-)?keys?(-|\.html$)', f.name))   # key-x, teacher-key-x, x-keys
+                if not DAY_FILE.match(f.name):
+                    key = bool(re.search(r'(^|-)(?:answer-)?keys?(-|\.html$)', f.name)) and f.name != 'keys-student.html'   # key-x, teacher-key-x, x-keys; a sheet about keys is not one
                     cut = not key and child_copy(f.read_text(encoding='utf-8'))[1]
                     sheets.append(dict(file=f.name, title=title_of(f), key=key, src=f,
                                        teacher_copy=f.name[:-5] + '-teacher.html' if cut else None))

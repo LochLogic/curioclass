@@ -204,7 +204,7 @@ def made_up(d):
         q = ROOT / x
         if x.startswith('courses/') and x.endswith('.md') and q.exists() and not re.match(r'd\d{3}$', q.stem):
             pc = parse_piece(q)
-            if pc and pc['head'].get('piece') in ('blank', 'check', 'facts') and not q.stem.startswith('key') \
+            if pc and pc['head'].get('piece') in ('blank', 'check', 'facts') and not teacher_key(q.stem, pc['title']) \
                     and practice_label.ANY.search(pc['body']):
                 out.append(practice_label.strip(pc['title']).strip(' .') or q.stem)
     return out
@@ -260,10 +260,10 @@ def sheet_labels(d, items):
     out = {}
     for rel in (x.strip() for x in d['head'].get('leans_on', '').split(';')):
         sp = ROOT / rel
-        if not rel.startswith('courses/') or sp.suffix != '.md' or not sp.is_file() or sp.stem.startswith('key') or re.match(r'd\d{3}$', sp.stem):
+        if not rel.startswith('courses/') or sp.suffix != '.md' or not sp.is_file() or re.match(r'd\d{3}$', sp.stem):
             continue
         pc = parse_piece(sp)
-        if not pc or pc['head'].get('piece') != 'blank':
+        if not pc or pc['head'].get('piece') != 'blank' or teacher_key(sp.stem, pc['title']):
             continue
         body = pc['body']
         for i in ends:
@@ -3160,6 +3160,12 @@ def part_of(i):
     return '%s%s%s' % (i['code'], ' (%s)' % i['part'] if i.get('part') else '', ', ' + i['practice'] if i.get('practice') else '')
 
 
+def teacher_key(name, title):
+    """A piece file named key... is the teacher's key and never prints for a child. One exception: a file named exactly
+    keys whose title is not about a key is a sheet about keys (the computer's keyboard, or a map's)."""
+    return name.startswith('key') and (name != 'keys' or bool(re.search(r'\bkeys?\b', title, re.I)))
+
+
 def print_sides(src):
     """Print the student page to PDF with headless Chrome and count its sides. A PDF newer than its page is
     counted as it stands; a fresh print that matches the old PDF but for its dates leaves the old file alone, so an
@@ -3186,13 +3192,16 @@ def print_sides(src):
     if not pdf.exists():
         return 'page count not checked (Chrome wrote nothing)'
     time.sleep(0.3)   # let Chrome finish the file
-    new = undated(pdf.read_bytes())
-    if final.exists() and undated(final.read_bytes()) == new:
-        pdf.unlink()
-        os.utime(final)   # the same PDF: keep its bytes, mark it current
-    else:
-        pdf.write_bytes(new)
-        os.replace(pdf, final)
+    try:   # two runs may print the same page at once: the loser says so, and the course goes on
+        new = undated(pdf.read_bytes())
+        if final.exists() and undated(final.read_bytes()) == new:
+            pdf.unlink()
+            os.utime(final)   # the same PDF: keep its bytes, mark it current
+        else:
+            pdf.write_bytes(new)
+            os.replace(pdf, final)
+    except OSError:
+        return 'page count not checked (another run was printing this page)'
     return count_sides(final)
 
 
@@ -3207,7 +3216,11 @@ def undated(b):
 
 def count_sides(pdf):
     from pypdf import PdfReader
-    n = len(PdfReader(str(pdf)).pages)
+    from pypdf.errors import PyPdfError
+    try:
+        n = len(PdfReader(str(pdf)).pages)
+    except (OSError, PyPdfError):   # another run replaced or locked the file while it was read
+        return 'page count not checked (the PDF could not be read)'
     return '%d side(s)%s' % (n, '' if n <= 2 else ' FAIL: more than two')
 
 
@@ -3403,6 +3416,8 @@ def build_piece(p, items, wrongs, errors):
     out = OUT / course / p['path'].parent.name
     out.mkdir(parents=True, exist_ok=True)
     name, kind, title = p['path'].stem, h['piece'], p['title']
+    if re.fullmatch(r'd\d{3}-key', name):   # a piece named like the day's own key page would replace it
+        name = name[:-4] + '-teacher-key'
     body = re.sub(r'^# .+\n', '', p['body'], count=1, flags=re.M)
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
@@ -3410,14 +3425,14 @@ def build_piece(p, items, wrongs, errors):
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
     if kind in ('opener', 'family', 'story', 'blank'):
-        body = piece_questions(body, items, kind == 'blank' and not name.startswith('key'))
+        body = piece_questions(body, items, kind == 'blank' and not teacher_key(name, title))
     if kind == 'story':
         body = art_in(body, course, p['path'], out)
     if kind in ('opener', 'family', 'story'):   # prose for the teacher or family: a blank is never bold (sheets keep theirs)
         put(out / (name + '.html'), page(title, '<h1>%s</h1>%s%s' % (
             html.escape(title), mdh(blanks(body)), unit_foot(h, course, name)), 'teacher'), encoding='utf-8')
         return out
-    if kind == 'blank' and name.startswith('key'):   # a key written as a blank is the teacher's: print it as a key,
+    if kind == 'blank' and teacher_key(name, title):   # a key written as a blank is the teacher's: print it as a key,
         # never on the student path (science K plan reads, 2026-12-01: 124 key files printed as student sheets)
         put(out / (name + '-key.html'), page(title, '<h1>%s</h1>%s%s' % (
             html.escape(title), mdh(body), unit_foot(h, course, name)), 'key'), encoding='utf-8')
@@ -3872,6 +3887,8 @@ def self_test():
     assert words('<STYLE type="text/css">\nh1 { margin: 0 }\n</STYLE >Two words') == 2
     assert words('<script>var x = 1;</script><!-- a note -->One') == 1
     assert words('If a < b and c > d, say so.') == 8
+    assert teacher_key('keys', 'Repair key') and teacher_key('key-101-1', 'At the desk') and not teacher_key('keys', 'At the desk')
+    assert count_sides(ROOT / 'no-such.pdf').startswith('page count not checked')
     assert words('**Bold** and _____ blanks | 42 |') == 3
     svg = '<p>One</p><svg viewBox="0 0 9 9">'+ '<g><rect width="3" height="3"/><circle r="2"/></g></svg>\n\nTwo'
     plain = lambda x: markdown.markdown(x, extensions=['tables'])
@@ -3957,7 +3974,7 @@ def main(a):
         fails = check_piece(pc, items)
         note = ''
         if not fails and pc['head'].get('piece') in ('check', 'facts', 'blank') and CHROME.exists() \
-                and not (pc['head'].get('piece') == 'blank' and p.stem.startswith('key')):   # keys print as keys
+                and not (pc['head'].get('piece') == 'blank' and teacher_key(p.stem, pc['title'])):   # keys print as keys
             out = build_piece(pc, items, wrongs, errors)
             note = ', student page ' + print_sides(out / (p.stem + '-student.html'))
             if 'FAIL' in note:
