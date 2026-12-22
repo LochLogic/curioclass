@@ -24,7 +24,7 @@ Find your letter. Read what the answer may have said. Then go back to your own a
 | **E** | “The text proves what happened after death.” | Start again with “The text says” or “Egyptians believed.” What can we know from a text about a belief? |
 | **M** | “Everyone behaved the way the text says.” | A rule tells people what they should do. What kind of record could show what someone did? |
 | **N** | “Egyptians believed in one god.” | Underline each name on Card J that belongs to a god or goddess. How many did you find? |
-| **Z** | “All the gods did the same job.” | Write two names from Card J. Beside each one, write what that god does. |
-| **AA** | “Mummies were only for showing wealth.” | Find the sentence on Card J about hopes. What did people hope for? |
+| **Z** | “All the gods did the same job.” | Open A hope for continued life in your folder. Write the names Osiris and Anubis. Beside each one, write what that god does. |
+| **AA** | “Mummies were only for showing wealth.” | Open A hope for continued life in your folder. Find the sentence that begins “People hoped.” What did they hope for, and why did the body matter? |
 | **AK** | “Behavior did not matter after death.” | Who listens to the person on Card J? Why would that person talk about honest measuring there? |
 | **U** | “Rich people were good people.” | Say what a costly burial can show. Then say what it cannot show about how a person acted. |

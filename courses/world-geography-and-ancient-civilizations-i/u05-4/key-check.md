@@ -50,9 +50,9 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 ## Day 72
 
-**sC-E72-1** Food surplus, 4, a large store of rice. Many people close together, 7, walls and groups of homes. Social classes, 5, rich and plain graves. Specialized work, 1, people who carved jade for a living. Government, religion or learning, 6 or 9, a likely palace or altars. Technology, art or monuments, 8, dams and canals, or 1, 5, 6 or 7 with a reason. Record keeping, 3, marks that may be writing. Fact 2 fits no trait by itself. (P)
+**sC-E72-1** Food surplus, 4, so much stored rice may mean more than people needed. Many people close together, 7, walls and groups of homes. Social classes, 5, some people were buried with much more than others. Specialized work, 1, people who carved jade for a living. Government, religion or learning, 6 or 9, a likely palace or altars. Technology, art or monuments, 8, dams and canals, or 1, 5, 6, 7 or 9 with a reason. Record keeping, 3, marks that may be writing. Fact 2 fits no trait by itself. (P)
 
-**sC-E72-2** For example, record keeping, because scholars disagree about whether the marks are writing. Accept many people close together, because the card does not count people, or government, because the palace is only likely. (Q)
+**sC-E72-2** For example, record keeping, because scholars disagree about whether the marks are writing. Accept many people close together, because the card does not count people, or government, because the palace is only likely. Accept food surplus, because stored rice does not show how much people needed. Score 1 for a sentence copied from the card with no trait named. (Q)
 
 **sC-E72-3** For example, more marks in rows or repeated in the same order. The find must match the trait chosen in 1.2. (Q)
 
@@ -62,13 +62,13 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-E72-6** No. The traits describe how a society is organized. They do not measure how much people are worth. (N)
 
-**sC-E72-7** No. L. W. King put them into English in 1900. Samsu-iluna, king of Babylon, had them written in the eighteenth century BCE. (V)
+**sC-E72-7** No. The words are much older than 1900. Samsu-iluna had them written when he was king, in the eighteenth century BCE. L. W. King only changed the language. Score 1 for sentences copied from the card that do not say which came first. (V)
 
 **sC-E72-8** For example, the people he ruled, his officials, later kings or the gods. Any one is enough. (U)
 
 **sC-E72-9** For example, that he was a strong and able king, because he says that he rebuilt six fortresses in two months. (U)
 
-**sC-E72-10** For example, in an inscription from the eighteenth century BCE, Samsu-iluna claims that he rebuilt six fortresses that had fallen into ruins. He says that he did it in two months. Strong fortresses could help defend his land and make him look like a strong king. Look for a reason, the source named and one correct detail. (T)
+**sC-E72-10** For example, in an inscription from the eighteenth century BCE, Samsu-iluna claims that he rebuilt six fortresses that had fallen into ruins. He says that he did it in two months. Strong fortresses could help defend his land and make him look like a strong king. Look for a reason, the source named and one correct detail. King notes that these may have been walls and not fortresses. Accept either word. (T)
 
 **sC-E72-11** For example, who did the building, whether they had a choice, or whether it really took two months. (R)
 

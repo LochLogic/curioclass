@@ -266,10 +266,10 @@ from_day,to_day,what,where,minutes,error,note
 73,74,sC-X73b,opening,0,J,In the folder with a note before class. No lesson time.
 74,75,sC-X74,opening,0,O,In the folder with a note before class. No lesson time.
 74,75,sC-X74b,opening,0,T,In the folder with a note before class. No lesson time.
-75,76,s06-X75,own,5,A,Private contrast and independent retry.
-76,77,s06-X76,own,5,B,Private contrast and independent retry.
-77,78,s06-X77,own,5,C,Private contrast and independent retry.
-78,79,s06-X78,own,5,B,Private contrast and independent retry.
+75,76,s06-X75,own,10,A,Private contrast and independent retry.
+76,77,s06-X76,own,10,B,Private contrast and independent retry.
+77,78,s06-X77,own,8,C,Private contrast and independent retry.
+78,79,s06-X78,own,10,B,Private contrast and independent retry.
 79,80,s06-X79,own,5,E,Private contrast and independent retry.
 80,81,s06-X80,own,5,F,Private contrast and independent retry.
 81,82,s06-X81,own,5,O,Private contrast and independent retry.

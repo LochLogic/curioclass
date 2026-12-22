@@ -51,7 +51,7 @@ Samsu-iluna was king of Babylon in the eighteenth century BCE. These lines are p
 
 | Words on the card | Meaning |
 |---|---|
-| fortresses | strong places built for defense |
+| fortresses | strong places or walls built for defense |
 | through their own accord | by themselves |
 | brickwork | walls of brick |
 | summits | tops |

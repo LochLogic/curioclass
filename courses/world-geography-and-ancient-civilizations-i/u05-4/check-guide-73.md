@@ -20,7 +20,7 @@ Find your letter. Read what the answer may have said. Then go back to your own a
 | **C** | “I added the two numbers.” | Write each year in order across the era line. Is there a year between 1 BCE and 1 CE? Count the jumps again. |
 | **D** | “A millennium is 100 years.” | Write the number of years in a century and in a millennium. How many centuries fit in a millennium? |
 | **E** | “Every era is 100 years long.” | Find the start and end of the part of the line before the era line. How many years does it cover? |
-| **F** | “836 is in the 8th century.” | Years 1 to 100 are the first century. Years 101 to 200 are the second. Keep going until you reach the date. |
+| **F** | “836 is in the 8th century.” | Start at the era line. Years 1 to 100 are the first century, in CE and in BCE. Years 101 to 200 are the second. Keep going until you reach the date. |
 | **G** | “Circa means exactly that year.” | Cover the word circa and read the card. Then uncover it. What did the word change? |
 
 **Region**

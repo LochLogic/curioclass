@@ -36,7 +36,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-E2-3** A low flood can leave fields dry or an excessive flood can damage banks and crops. (AB)
 
-**s05-E3-1** Royal dress or throne signals governing rank. The inscriptions link that office to divine standing. (X)
+**s05-E3-1** Royal dress or throne signals governing rank. The inscriptions link that office to divine standing. The answer must say which clue shows which power. Copied card sentences alone score 1. (X)
 
 **s05-E3-2** The king’s greater size stresses rank over those presenting tribute, not measured height. The tribute shows Egypt’s king claiming goods from Nubia, as Egyptian painters chose to show it. (C)
 
@@ -82,7 +82,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-E8-2** H portrays tribute at one moment. K documents later households. Neither establishes perpetual subjection and the gap alone cannot prove perpetual independence. Accept a supported challenge using known changes of rule. Credit each source’s use. (AH H)
 
-**s05-E8-3** H selects an elite display. K interprets physical traces without every resident’s voice. Accept any grounded limit for each. (V)
+**s05-E8-3** For example, Card H is Egypt’s own picture, so we cannot learn what the people from Nubia thought. Or, Card K does not name the residents, so we cannot learn what they thought about their town. Accept any grounded limit of either card, tied to what it keeps us from knowing. A copied card sentence alone scores 1. (V)
 
 **s05-E8-4** No. The copy depends on the painting and the independent settlement material dates centuries later. It cannot confirm this procession. (R S)
 
