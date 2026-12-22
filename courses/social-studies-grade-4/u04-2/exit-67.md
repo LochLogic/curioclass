@@ -22,7 +22,7 @@ ________________________________________________________________
 
 ________________________________________________________________
 
-Explain whether the reports independently confirm the landing.
+What do both reports say about the number of boats? Explain whether the reports independently confirm the landing.
 
 ________________________________________________________________
 

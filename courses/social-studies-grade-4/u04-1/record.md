@@ -16,7 +16,7 @@ Shown means independently supported evidence. Shown with help means work complet
 
 | Item/component | Label | Access or content help | Next move/day |
 |---|---|---|---|
-| s04-X60-1, 1: An evidence-seeking question connects arrivals with people already living there. | _____ | _____ | _____ |
+| s04-X60-1, 1: An evidence-seeking question connects arrivals with people already living there; not copied from the lesson. | _____ | _____ | _____ |
 | s04-X60-2, 1: Names another reader and a specific accuracy need. | _____ | _____ | _____ |
 | s04-X61-1, 1: Connects each record to a distinct contribution. | _____ | _____ | _____ |
 | s04-X62-1, 1: Audience inference rests on an inside clue. | _____ | _____ | _____ |
@@ -30,10 +30,10 @@ Shown means independently supported evidence. Shown with help means work complet
 | s04-X66-1, 1: Draws the two parts in order: Guanahani to Cuba, then Cuba to the island that holds Haiti today. | _____ | _____ | _____ |
 | s04-X66-2, 1: Links the relocation order to separation from home or community, or loss of control over where they go; does not add feelings or a fulfilled return. | _____ | _____ | _____ |
 | s04-X67-1, 1: Names the added detail accurately; an addition is not independent confirmation. | _____ | _____ | _____ |
-| s04-X67-2, 1: Uses the shared three-boat detail and the stated copying; wording alone is not proof of copying. | _____ | _____ | _____ |
+| s04-X67-2, 1: Names the shared three-boat detail. Says no because of the stated copying; matching words alone are not proof of copying. | _____ | _____ | _____ |
 | s04-P68-2, practice. Record cattle direction separately from wheat. | _____ | _____ | _____ |
 | s04-X68-1, 1: Links maize to an added food crop, without an equal-benefit claim. | _____ | _____ | _____ |
-| s04-X68-2, 1: Links smallpox to severe illness or Native losses, without a single-cause claim. | _____ | _____ | _____ |
+| s04-X68-2, 1: Says Native people, or people in the Americas, became very ill or died from smallpox; does not say disease caused every loss. | _____ | _____ | _____ |
 | s04-X69-1, 1: Draws the two parts in order: Tlaxcala to Cholula, then Cholula to Tenochtitlan. | _____ | _____ | _____ |
 | s04-X69-2, 1: Uses both the named opposition and other leaders' support to show different positions. | _____ | _____ | _____ |
 | s04-X70-1, 1: Links a present artistic activity to the Taíno card. | _____ | _____ | _____ |
@@ -54,7 +54,7 @@ Shown means independently supported evidence. Shown with help means work complet
 | s04-E1b, 1: Specific portrayal detail and journal detail linked to different uses. | _____ | _____ | _____ |
 | s04-E1c, 1: Uses the stated access limit, not date alone. | _____ | _____ | _____ |
 | s04-E1d, 1: Explains complementary contributions and limits beyond listing kinds. | _____ | _____ | _____ |
-| s04-E2a, 1: Identity, broad period and route; no first-people claim. | _____ | _____ | _____ |
+| s04-E2a, 1: Identity, broad period (around 1000) and route; no first-people claim. | _____ | _____ | _____ |
 | s04-E2b, 1: Separates archaeological presence from later accounts, not pin as meeting proof. | _____ | _____ | _____ |
 | s04-E2c, 1: Location or identity limit; does not deny all encounters. | _____ | _____ | _____ |
 | s04-E3a, 1: Both routes in correct order/direction; separate record cells. | _____ | _____ | _____ |

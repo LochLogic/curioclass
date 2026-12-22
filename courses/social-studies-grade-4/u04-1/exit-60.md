@@ -12,7 +12,7 @@ Name: ____________________
 
 Made up for this task. An exhibit compares voyages with life on shore. Descendants ask for accurate labels.
 
-Write a supporting question for this exhibit.
+Write your own supporting question for this exhibit. Ask how arrivals affected people already living on shore. Do not reuse a question from today's lesson.
 
 ________________________________________________________________
 

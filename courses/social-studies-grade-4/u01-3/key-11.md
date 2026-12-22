@@ -48,7 +48,7 @@ Before class, read each answer beside its printed stimulus. Use one component sc
   - Wrong: Pima County contains Arizona. (error E, Does not meet the geographic or source look-for)
   - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
 - **P11-E** asks: Explain whether Card N's nation must be an independent country.
-  - Answer: No. Citizen Potawatomi Nation has its own government today within the United States.
+  - Answer: No. A Native nation can have its own constitution and government without being an independent country. It can govern itself within the United States.
   - Wrong: Every nation must be an independent country. (error L, Does not meet the geographic or source look-for)
   - Wrong: Any other unsupported response. (error x, Use the teacher look-fors; do not score handwriting or grammar)
   - Wrong: Citizen Potawatomi Nation has government only in the past. (error F, Card N describes government today, not only the past)
