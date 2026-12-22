@@ -8,13 +8,13 @@ teacher_note: Collect both responses before opening the separate anchor-text exi
 ---
 # Language record 60
 
-1. What advice does “Look before you leap” give?
+1. Name the step Isa nearly took as part 1 ended. What does ‘Look before you leap’ advise there?
 
    ______________________________________________
 
    ______________________________________________
 
-2. Write a sentence with “keep an eye on” about checking notes.
+2. What does Maribel do after saying two birds passed? Tell it in a sentence with ‘keep an eye on.’
 
    ______________________________________________
 

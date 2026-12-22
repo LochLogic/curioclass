@@ -16,7 +16,7 @@ We reconstructed our broken model, building it again.
 
 We marked the patch’s microhabitat, the small place where its beetles lived.
 
-1. What does plot mean in the first sentence?
+1. What is a plot in February’s first paragraph? Tell how the cover differed at the two plots.
 
    ______________________________________________
 
@@ -24,11 +24,11 @@ We marked the patch’s microhabitat, the small place where its beetles lived.
 
    ______________________________________________
 
-3. What does microhabitat mean in the last sentence?
+3. Tell what microhabitat means in the last sentence. Which place ending July’s first paragraph fits it?
 
    ______________________________________________
 
-4. Which nearby words helped you work out microhabitat?
+4. Which words in February’s first paragraph tell you what a plot is there?
 
    ______________________________________________
 
@@ -36,7 +36,7 @@ We marked the patch’s microhabitat, the small place where its beetles lived.
 
    ______________________________________________
 
-6. What does re mean in reconstructed?
+6. Find the word in July’s first sentence that starts like reconstructed. What does re mean in both words?
 
    ______________________________________________
 

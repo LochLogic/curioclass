@@ -287,12 +287,12 @@ s02-P60C,Reads thermal in place of thermographic.,,,AD,Error AD in the RF.5.3a c
 s02-P60L,Gives a letter name without a sound.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60Y,Omits a syllable.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
 s02-P60M,Names a part without its meaning.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
-s02-P48W1,A story’s events.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
+s02-P48W1,A story’s events. Both plots had the same cover.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P48W2,A small piece of ground.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
-s02-P48W3,A whole forest.,,,Z,Error Z in the RI.5.4 component. Apply only when the response shows this error.
-s02-P48W4,The words our broken model.,,,Z,Error Z in the L.5.4a component. Apply only when the response shows this error.
+s02-P48W3,A whole forest. El Yunque fits.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
+s02-P48W4,The words fallen leaves.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P48W5,Large.,,,Z,Error Z in the L.5.4b component. Apply only when the response shows this error.
-s02-P48W6,Before.,,,Z,Error Z in the L.5.4b component. Apply only when the response shows this error.
+s02-P48W6,reopened. Re means before.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P48W7,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
 s02-P48W8,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
 s02-P48W9,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
@@ -308,8 +308,8 @@ s02-P48W18,The entry was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply o
 s02-P60R1,"Leaf, card, railing, arrow, with no connected sequence.",,,AE,Error AE in the RL.5.10 component. Apply only when the response shows this error.
 s02-P60R2,The teller decides which bird it was.,,,AE,Error AE in the RL.5.10 component. Apply only when the response shows this error.
 s02-P60R3,The first drop lands below the leaf.,,,AE,Error AE in the RL.5.10 component. Apply only when the response shows this error.
-s02-P60LA,Jump before checking the path.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
-s02-P60LI,Put an eye on the paper.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
+s02-P60LA,She should go around the bend quickly.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
+s02-P60LI,Maribel puts an eye on the bench.,,,Z,Use error Z when this response shows the stated gap. Check support separately.
 s02-P51D,We discussed parrots.,,,K,Error K in the SL.5.1d component. Apply only when the response shows this error.
 s02-P61D,We talked about headings.,,,K,Error K in the SL.5.1d component. Apply only when the response shows this error.
 s02-P62H,All writing must have headings.,,,L,Error L in the W.5.2a component. Apply only when the response shows this error.
@@ -451,8 +451,8 @@ s02-A80P,A disconnected list without a supported response.,,,AE,Error AE in the 
 s02-A80R,You know what happened.,,,Q,Error Q in the W.5.4 component. Apply only when the response shows this error.
 s02-A80S,The explanation lists quotes without explaining how they matter.,,,M,Error M in the W.5.9a component. Apply only when the response shows this error.
 s02-A80W,The cloth and island were both real.,,,Z,Error Z in the L.5.5a component. Apply only when the response shows this error.
-s02-A80X1,Jump before checking the path.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
-s02-A80X2,Put a detached eye on the paper.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
+s02-A80X1,She should go around the bend quickly.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
+s02-A80X2,Maribel puts an eye on the bench.,,,Z,Error Z in the L.5.5b component. Apply only when the response shows this error.
 s02-A80Y,Things in places.,,,O,Error O in the L.5.6 component. Apply only when the response shows this error.
 s02-A80Y,Uses moreover to signal contrast.,,,AH,Error AH in the L.5.6 component. Apply only when the response shows this error.
 s02-A80L1,Reads statistics for statistician.,,,AD,Error AD in the RF.5.3a component. Apply only when the response shows this error.
@@ -463,26 +463,26 @@ s02-A80T1,Never uses the prepared source.,,,AJ,Error AJ in the SL.5.1a component
 s02-A80T2,Has a role card but does not act on it.,,,AA,Error AA in the SL.5.1b component. Apply only when the response shows this error.
 s02-A80T3,I agree.,,,J,Error J in the SL.5.1c component. Apply only when the response shows this error.
 s02-A80T4,Forests are nice.,,,K,Error K in the SL.5.1d component. Apply only when the response shows this error.
-s02-A80U1,drips calls and wind,,,AG,Error AG in the L.5.2a component. Apply only when the response shows this error.
-s02-A80U2,after waiting we heard,,,AG,Error AG in the L.5.2b component. Apply only when the response shows this error.
-s02-A80U3,Yes Lea ... wind didnt we.,,,AG,Error AG in the L.5.2c component. Apply only when the response shows this error.
+s02-A80U1,a steady rumble quick ticks and a sharp knock,,,AG,Error AG in the L.5.2a component. Apply only when the response shows this error.
+s02-A80U2,In El Yunque with Carmen Isa heard,,,AG,Error AG in the L.5.2b component. Apply only when the response shows this error.
+s02-A80U3,Yes Dani a drop struck a dry stem didnt it.,,,AG,Error AG in the L.5.2c component. Apply only when the response shows this error.
 s02-A80U4,The title is unmarked.,,,AL,The complete title needs italics or underlining. Judge reference use separately in U5.
-s02-A80U5,Under the Sheltr,,,AJ,Error AJ in the L.5.2e component. Apply only when the response shows this error.
+s02-A80U5,Waiting Beneath the Leafs,,,AJ,Error AJ in the L.5.2e component. Apply only when the response shows this error.
 s02-A80V1,Both plots mean the ground.,,,Z,Error Z in the L.5.4a component. Apply only when the response shows this error.
 s02-A80V2,Micro means large.,,,Z,Error Z in the L.5.4b component. Apply only when the response shows this error.
 s02-A80V3,One reference format was skipped.,,,AJ,Error AJ in the L.5.4c component. Apply only when the response shows this error.
 s02-X65,I kept the claim because they heard the sounds.,,,P,Use error P when this response shows the stated gap. Check support separately.
 s02-X65b,Next the parrots win a prize.,,,P,Use error P when this response shows the stated gap. Check support separately.
 s02-X65b,Both things do stuff.,,,O,Use error O for this independently observed gap.
-s02-P65CAP,yes lea,,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65YES,"Yes Lea, after waiting, we heard drips, calls and wind, didn’t we?",,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65ADR,"Yes, Lea after waiting, ...",,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65INT,After waiting we heard drips.,,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65SER,drips calls and wind,,,AG,Use error AG when this response shows the stated gap. Check support separately.
-s02-P65TAG,wind didn’t we.,,,AK,Use error AK when this response shows the stated gap. Check support separately.
-s02-P65TTL,Leaves the title unmarked.,,,AL,Use error AL when this response shows the stated gap. Check support separately.
-s02-P65SPL,Keeps Sheltr without checking the reference.,,,AJ,Use error AJ when this response shows the stated gap. Check support separately.
-s02-P65QTE,The notes were dry.,,,Y,Use error Y when this response shows the stated gap. Check support separately.
+s02-P65CAP,in el yunque with carmen isa heard,,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65YES,"No, Dani, a bird struck a dry stem, didn’t it?",,,G,Use error G when this response shows the stated gap. Check support separately.
+s02-P65ADR,"Yes, Dani a drop struck a dry stem",,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65INT,In El Yunque with Carmen Isa heard,,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65SER,a steady rumble quick ticks and a sharp knock,,,AG,Use error AG when this response shows the stated gap. Check support separately.
+s02-P65TAG,a drop struck a dry stem didn’t it.,,,AK,Use error AK when this response shows the stated gap. Check support separately.
+s02-P65TTL,"Waiting Beneath the Leaves, with no title marking",,,AL,Use error AL when this response shows the stated gap. Check support separately.
+s02-P65SPL,Leafs,,,AJ,Use error AJ when this response shows the stated gap. Check support separately.
+s02-P65QTE,"Isa says, “The stem made a small wooden knock.”",,,Y,Use error Y when this response shows the stated gap. Check support separately.
 s02-P65END,Then everyone went to a race.,,,P,Use error P when this response shows the stated gap. Check support separately.
 s02-X68,It happened there.,,,Q,Use error Q when this response shows the stated gap. Check support separately.
 s02-X68b,One branch closed all the gaps in the forest.,,,B,Use error B when this response shows the stated gap. Check support separately.
@@ -1010,76 +1010,76 @@ s01-P36-cue3,-ul.,,,x,Leaves f off the suffix.
 s01-P37-cue1,Mom asked who counts the time.,,,A,Changes her words and leaves out the marks.
 s01-P37-cue2,Maren went back a page and told her own version.,,,x,Unscored practice. Check the marked feature and try again.
 s02-X42S1,"biographie, biologists",,,AD,Check all letters and spoken parts.
-s02-X42S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X42S2,"un·cer·tain, very sure",,,Z,Point back to the sentence and test the meaning there.
 s02-X43S1,"biograph, biology",,,AD,Check all letters and spoken parts.
-s02-X43S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X43S2,"in·ter·rupt·ed, joined it together",,,Z,Point back to the sentence and test the meaning there.
 s02-X44S1,"biologica, biodiversity",,,AD,Check all letters and spoken parts.
-s02-X44S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X44S2,"o·ver·lap·ping, standing far apart",,,Z,Point back to the sentence and test the meaning there.
 s02-X45S1,"biologis, biographies",,,AD,Check all letters and spoken parts.
-s02-X45S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X45S2,"a·vail·a·ble, used up",,,Z,Point back to the sentence and test the meaning there.
 s02-X46S1,"deconstrucs, conforms",,,AD,Check the last consonants in deconstructs. Retry a fresh base with an ending.
-s02-X46S2,"de only, no meaning.",,,AD,Blend all four parts and check the meaning.
+s02-X46S2,"un·an·swered, solved",,,Z,Point back to the sentence and test the meaning there.
 s02-X47S1,"construc, reform",,,AD,Check all letters and spoken parts.
-s02-X47S2,"un only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X47S2,"sim·pli·fied, made harder",,,Z,Point back to the sentence and test the meaning there.
 s02-X48S1,"constructio, uniform",,,AD,Check all letters and spoken parts.
-s02-X48S2,"tr only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X48S2,"meas·ure·ments, guesses",,,Z,Point back to the sentence and test the meaning there.
 s02-X49S1,"instructio, transform",,,AD,Check all letters and spoken parts.
-s02-X49S2,"de only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X49S2,"suit·a·ble, wrong for the job",,,Z,Point back to the sentence and test the meaning there.
 s02-X50S1,"formatio, structure",,,AD,Check all letters and spoken parts.
-s02-X50S2,"re only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X50S2,"ar·ti·fi·cial, grown in nature",,,Z,Point back to the sentence and test the meaning there.
 s02-X51S1,"geographi, geologists",,,AD,Check all letters and spoken parts.
-s02-X51S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X51S2,"des·ig·nat·ed, closed to everyone",,,Z,Point back to the sentence and test the meaning there.
 s02-X52S1,"geograph, geological",,,AD,Check all letters and spoken parts.
-s02-X52S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X52S2,"im·me·di·ate, far in the future",,,Z,Point back to the sentence and test the meaning there.
 s02-X53S1,"geologis, geographic",,,AD,Check all letters and spoken parts.
-s02-X53S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X53S2,"in·tend·ed, chosen by accident",,,Z,Point back to the sentence and test the meaning there.
 s02-X54S1,"geolog, geophysical",,,AD,Give a practice cue on the missing ending at Recall.
-s02-X54S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X54S2,"cor·rect·ed, left with its mistake",,,Z,Point back to the sentence and test the meaning there.
 s02-X55S1,"geologica, geography",,,AD,Check all letters and spoken parts.
-s02-X55S2,"ge only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X55S2,"in·tro·duce, say goodbye",,,Z,Point back to the sentence and test the meaning there.
 s02-X56S1,"thermometer, meters",,,AD,Check all letters and spoken parts.
-s02-X56S2,"th only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X56S2,"con·nec·tion, a gap between two things",,,Z,Point back to the sentence and test the meaning there.
 s02-X57S1,"thermomete, kilometers",,,AD,Check all letters and spoken parts.
-s02-X57S2,"ce only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X57S2,"re·mem·bered, forgot it",,,Z,Point back to the sentence and test the meaning there.
 s02-X58S1,"mete, kilometer",,,AD,Check all letters and spoken parts.
-s02-X58S2,"th only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X58S2,"op·po·site, the very same",,,Z,Point back to the sentence and test the meaning there.
 s02-X59S1,"centimete, thermal",,,AD,Check all letters and spoken parts.
-s02-X59S2,"th only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X59S2,"van·ished, stayed in view",,,Z,Point back to the sentence and test the meaning there.
 s02-X60S1,"thermosta, kilometer",,,AD,Check all letters and spoken parts.
-s02-X60S2,"mi only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X60S2,"cov·ered, open to the sky",,,Z,Point back to the sentence and test the meaning there.
 s02-X61S1,"photographi, predictions",,,AD,Check all letters and spoken parts.
-s02-X61S2,"ph only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X61S2,"no·tice·a·ble, easy to miss",,,Z,Point back to the sentence and test the meaning there.
 s02-X62S1,"inspecte, photographer",,,AD,Check all letters and spoken parts.
-s02-X62S2,"ph only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X62S2,"em·ploy·ee, a lost visitor",,,Z,Point back to the sentence and test the meaning there.
 s02-X63S1,"transformatio, active",,,AD,Check all letters and spoken parts.
-s02-X63S2,"ac only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X63S2,"un·fold·ed, folded it smaller",,,Z,Point back to the sentence and test the meaning there.
 s02-X64S1,"prediction, inspection",,,AD,Check all letters and spoken parts.
-s02-X64S2,"pr only, no meaning.",,,AD,Check all letters and spoken parts.
+s02-X64S2,"down·hill, up at the top",,,Z,Point back to the sentence and test the meaning there.
 s02-X65S1,"musicia, inspect",,,AD,Check every syllable and the letters that represent it.
-s02-X65S2,"photo only, no meaning.",,,AD,Check every syllable and the letters that represent it.
+s02-X65S2,"pro·duced, stopped",,,Z,Point back to the sentence and test the meaning there.
 s02-X68S1,"telescop, paragraph",,,AD,Check every syllable and the letters that represent it.
-s02-X68S2,"tele only, no meaning.",,,AD,Check every syllable and the letters that represent it.
+s02-X68S2,"sep·a·rate·ly, all mixed together",,,Z,Point back to the sentence and test the meaning there.
 s02-X69S1,"telephon, graph",,,AD,Check every syllable and the letters that represent it.
-s02-X69S2,"tele only, no meaning.",,,AD,Check every syllable and the letters that represent it.
+s02-X69S2,"de·cid·ed, not chosen yet",,,Z,Point back to the sentence and test the meaning there.
 s02-X70S1,"telephon, photocopy",,,AD,Check every syllable and the letters that represent it.
-s02-X70S2,"tele only, no meaning.",,,AD,Check every syllable and the letters that represent it.
+s02-X70S2,"gleam·ing, dull and dark",,,Z,Point back to the sentence and test the meaning there.
 s02-X71S1,"socia, unity",,,AD,Check every syllable and the letters that represent it.
-s02-X71S2,"mo only, no meaning.",,,AD,Check every syllable and the letters that represent it.
+s02-X71S2,"un·der·neath, on top",,,Z,Point back to the sentence and test the meaning there.
 s02-X73S1,"musicia, partial",,,AD,Check every syllable and the letters that represent it.
-s02-X73S2,"hos only, no meaning.",,,AD,Check every syllable and the letters that represent it.
+s02-X73S2,"door·way, the middle of a road",,,Z,Point back to the sentence and test the meaning there.
 s02-X74S1,"realit, magician",,,AD,Check every syllable and the letters that represent it.
-s02-X74S2,"com only, no meaning.",,,AD,Check every syllable and the letters that represent it.
+s02-X74S2,"for·got·ten, kept in mind",,,Z,Point back to the sentence and test the meaning there.
 s02-X75S1,"officia, security",,,AD,Check every syllable and the letters that represent it.
-s02-X75S2,"res only, no meaning.",,,AD,Check every syllable and the letters that represent it.
-s02-P42-cue1,pre,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P43-cue1,tor,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P44-cue1,ver,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P45-cue1,tic,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P46-cue1,ed,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P47-cue1,ing,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P48-cue1,or,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-X75S2,"con·firmed, only guessed",,,Z,Point back to the sentence and test the meaning there.
+s02-P42-cue1,action,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P43-cue1,ward,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P44-cue1,turn,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P45-cue1,diversity,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P46-cue1,read,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P47-cue1,ed,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P48-cue1,ways,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P50-cue1,tion,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P51-cue1,ic,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P51-cue1,climate,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P42-cue2,He saw enough to identify the species.,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P43-cue2,They chose the points after labeling the photographs.,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P44-cue2,All parts of the forest had the same light.,,,x,Unscored board practice. Return to the marked letters or the released line.
@@ -1089,26 +1089,26 @@ s02-P47-cue2,The arrow shows a change in shade.,,,x,Unscored board practice. Ret
 s02-P48-cue2,The line of photographs.,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P50-cue2,The fruit alone supplies every need.,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P51-cue2,A map shows where the forest grows.,,,x,Unscored board practice. Return to the marked letters or the released line.
-s02-P52-root,tion,,,x,Unscored. Trace the meaningful letters and blend again.
+s02-P52-root,short only,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P52-need,It supplies fruit.,,,x,Return to the relevant line and compare the wording.
 s02-P52-note,The forest is beautiful.,,,G,No relevant nesting detail from the named source.
-s02-P53-root,logical,,,x,Unscored. Trace the meaningful letters and blend again.
-s02-P54-root,ist,,,x,Unscored. Trace the meaningful letters and blend again.
-s02-P55-root,log,,,x,Unscored. Trace the meaningful letters and blend again.
+s02-P53-root,wild only,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P54-root,ward,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P55-root,out only,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P55-name,Isabelita,,,x,Return to the relevant line and compare the wording.
-s02-P56-root,photo,,,x,Unscored. Trace the meaningful letters and blend again.
+s02-P56-root,class,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P56-rain,A snake hisses beside the bench.,,,x,Return to the relevant line and compare the wording.
-s02-P57-root,graph,,,x,Unscored. Trace the meaningful letters and blend again.
+s02-P57-root,book,,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P57-want,At the start of the path.,,,x,Return to the relevant line and compare the wording.
 s02-P57-line,He hates watching. No evidence given.,,,AE,Return to the relevant line and compare the wording.
-s02-P58-root,gram,,,x,Unscored. Trace the meaningful letters and blend again.
-s02-P59-root,kilo,,,x,Unscored. Trace the related letters and blend again.
-s02-P60-root,meter,,,x,Unscored. Trace the related letters and blend again.
-s02-P61-root,photo,,,x,Unscored. Trace the related letters and blend again.
-s02-P62-root,tion,,,x,Unscored. Trace the related letters and blend again.
-s02-P63-root,trans,,,x,Unscored. Trace the related letters and blend again.
-s02-P64-root,pre,,,x,Unscored. Trace the related letters and blend again.
-s02-P65-root,"Last syllable, graph.",,,x,Unscored. Trace the related letters and blend again.
+s02-P58-root,oculars,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P59-root,small,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P60-root,wood,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P61-root,bench,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P62-root,noon,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P63-root,faint,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P64-root,quiet,,,x,Unscored board practice. Return to the marked letters or the released line.
+s02-P65-root,"Last syllable, ing.",,,x,Unscored board practice. Return to the marked letters or the released line.
 s02-P59-stream,The stream is overhead.,,,x,Unscored. Check the source words and try again.
 s02-P59-light,He has a long time to study them.,,,x,Unscored. Check the source words and try again.
 s02-P61-stripe,She wants to paint the boat gold.,,,x,Unscored. Check the source words and try again.
