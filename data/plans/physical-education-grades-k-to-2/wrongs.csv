@@ -61,3 +61,701 @@ s01-P1-1,Chooses a spot already in use.,,,D,Accept a safe way to leave room for 
 s01-P1-2,Draws only in front.,,,C,Indicate space behind the person.
 s01-P2-1,Says they stay straight.,,,A,Say or show that the knees bend.
 s01-P8-1,I go when I want.,,,E,Indicate a partner's agreement in words or signs.
+s02-X14,Foot lands at two.,,,A,
+s02-X15a,Hands prop up the kneel.,,,B,
+s02-X15a,Palms hover at the wall.,,,B,
+s02-X15b,Shows hands alone after leaning on hands and feet.,,,G,
+s02-X16,Arms drop at two.,,,J,
+s02-X17,Reaches long instead of rounding.,,,K,
+s02-X17,Shakes outside the bubble.,,,E,
+s02-X18,Both actions slow.,,,C,
+s02-X18,Both actions low.,,,D,
+s02-X19,Moves before go.,,,H,
+s02-X19,Keeps twisting after stop.,,,I,
+s02-X20,Repeats the twist instead of a fourth move.,,,L,
+s02-X20,Keeps moving after stop.,,,I,
+s02-X20,Stays slow during quick claps.,,,C,
+s02-E4,Starts in the pause.,,,H,
+s02-E4,Takes another beat after stop.,,,I,
+s02-E2,Keeps the slow pace.,,,C,
+s02-E2,Bend and stretch at one height.,,,D,
+s02-E2,Swings beyond the bubble.,,,E,
+s02-E2,Starts without checking.,,,F,
+s02-X21,Lifted foot lands at two.,,,A,
+s02-E3,Points only to hands.,,,G,
+s02-E1a,Steps at two.,,,J,
+s02-E1b,Free foot touches at two.,,,A,
+s02-E1c,Knees replace feet on the mat.,,,B,
+s02-E1c,Hands hover at the wall.,,,B,
+s02-X23a,Lowers it at two.,,,A,
+s02-X23b,Swing still crosses the edge.,,,E,
+s02-X23c,Moves before go.,,,H,
+s02-X23d,Indicates hands alone.,,,G,
+s03-X24a,Drops before contact with the floor.,,,G,
+s03-X24b,Drops from waist height.,,,A,
+s03-X24b,Sends low past one side.,,,B,
+s03-X25a,Drops from waist height.,,,A,
+s03-X25a,Sends low past one side.,,,B,
+s03-X25a,Rolls on line but stops short.,,,J,
+s03-X25b,Carries in one hand.,,,F,
+s03-X25b,Drops before contact with the floor.,,,G,
+s03-X25b,Leaves it beside the designated place.,,,I,
+s03-X26,Hands rise after arrival.,,,C,
+s03-X26,Tracks early but bats it away.,,,D,
+s03-X27,Hands rise after arrival.,,,C,
+s03-X27,Tracks early but bats it away.,,,D,
+s03-X28,Drops from waist height.,,,A,
+s03-X28,Sends low past one side.,,,B,
+s03-X28,Rolls on line but stops short.,,,J,
+s03-X29,Hands rise after arrival.,,,C,
+s03-X29,Tracks early but bats it away.,,,D,
+s03-X30a,Drops from waist height.,,,A,
+s03-X30a,Sends low past one side.,,,B,
+s03-X30a,Rolls on line but stops short.,,,J,
+s03-X30b,Hands rise after arrival.,,,C,
+s03-X30b,Tracks early but bats it away.,,,D,
+s03-X30c,Carries in one hand.,,,F,
+s03-X30c,Drops before contact with the floor.,,,G,
+s03-X30c,Leaves it beside the designated place.,,,I,
+s03-E4a,Carries in one hand.,,,F,
+s03-E4b,Drops before contact with the floor.,,,G,
+s03-E4c,Starts bouncing at the roll station.,,,H,
+s03-E4d,Leaves it beside the designated place.,,,I,
+s03-X31a,Drops from waist height.,,,A,
+s03-X31a,Sends low past one side.,,,B,
+s03-X31a,Rolls on line but stops short.,,,J,
+s03-X31b,Hands rise after arrival.,,,C,
+s03-X31b,Tracks early but bats it away.,,,D,
+s03-E1a,Drops from waist height.,,,A,
+s03-E1a,Sends low past one side.,,,B,
+s03-E1a,Rolls on line but stops short.,,,J,
+s03-E2a,Raises hands late on two feeds.,,,C,
+s03-E2a,Offers hands early but bats two away.,,,D,
+s03-E3a1,Keeps hands behind until arrival.,,,C,
+s03-E3a2,It makes my toss go farther.,,,E,
+s03-E1b,Drops from waist height.,,,A,
+s03-E1b,Sends low past one side.,,,B,
+s03-E1b,Rolls on line but stops short.,,,J,
+s03-E2b,Raises hands late on two feeds.,,,C,
+s03-E2b,Offers hands early but bats two away.,,,D,
+s03-E3b1,Keeps hands behind until arrival.,,,C,
+s03-E3b2,It makes my toss go farther.,,,E,
+s03-X34a,Drops from waist height.,,,A,
+s03-X34a,Sends low past one side.,,,B,
+s03-X34a,Rolls on line but stops short.,,,J,
+s03-X34b,Hands rise after arrival.,,,C,
+s03-X34b,Tracks early but bats it away.,,,D,
+s03-X34c,It makes my toss go farther.,,,E,
+s03-X34d,Carries in one hand.,,,F,
+s03-X34d,Drops before contact with the floor.,,,G,
+s03-X34d,Starts bouncing at the roll station.,,,H,
+s03-X34d,Leaves it beside the designated place.,,,I,
+s03-P24-1,I can drop it from up here.,,,A,Send low toward a partner.
+s03-P24-2,I wait until it hits me to reach.,,,C,Prepare before arrival.
+s03-P24-3,Points to the waist.,,,A,Open near the floor.
+s03-P26-1,That makes my throw go farther.,,,E,Early hands receive the arriving ball.
+s03-P30-1,While one ball is still rolling.,,,x,Wait until loose balls are secure.
+s03-P24-4,Points across another lane.,,,B,Indicate the agreed direction down the clear lane.
+s03-P25-1,Lets go above the floor.,,,G,Mime lowering a ball until supported.
+s03-P26-2,Swings across the lane.,,,B,Move an empty hand close to the floor pointing forward.
+s03-P27-1,Palms bat the cloth away.,,,D,Prepare early and draw the centered drop in.
+s03-P28-1,Pushes palms away on contact.,,,D,Offer hands before the imagined arrival and draw in.
+s03-P29-1,Crosses the lane.,,,B,Swing an empty hand in line with the wall place.
+s03-P30-2,Pushes hands outward.,,,D,Show hands moving inward on contact.
+s03-P31-1,Mimes carrying with one hand.,,,F,Mime a secure two-handed carry in place.
+s04-X35,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-X35,On course with a full swing but stops short of crossing.,,,J,Kick round. Start near a patch and adjust the low send until it reaches.
+s04-X35,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-X35,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-X35,Heads toward a different place within the lane.,,,I,Kick round. Sight one fixed mark and finish toward it.
+s04-X36,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-X36,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-X36,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-X37,Ball escapes beyond one easy step.,,,C,Tap round. Reduce the push on each touch.
+s04-X37,Repeated toe pokes.,,,F,Tap round. Turn the foot a little and nudge with the inside.
+s04-X38a,Heads toward a different place within the lane.,,,I,Kick round. Sight one fixed mark and finish toward it.
+s04-X38a,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-X38a,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-X38a,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-X38a,On course with a full swing but stops short of crossing.,,,J,Kick round. Start near a patch and adjust the low send until it reaches.
+s04-X38b,Changes without a message.,,,E,Sharing round. Offer the next turn from separate spots.
+s04-X38b,Moves before the reply.,,,H,Sharing round. Vary the pause before replying.
+s04-X38b,Hears the reply and switches before the signal.,,,K,Sharing round. Delay go after the reply and switch only on signal.
+s04-X39,Heads toward a different place within the lane.,,,I,Kick round. Sight one fixed mark and finish toward it.
+s04-X39,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-X39,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-X39,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-E6,Changes without a message.,,,E,Sharing round. Offer the next turn from separate spots.
+s04-E6,Moves before the reply.,,,H,Sharing round. Vary the pause before replying.
+s04-E6,Hears the reply and switches before the signal.,,,K,Sharing round. Delay go after the reply and switch only on signal.
+s04-X40a,Ball escapes beyond one easy step.,,,C,Tap round. Reduce the push on each touch.
+s04-X40a,Repeated toe pokes.,,,F,Tap round. Turn the foot a little and nudge with the inside.
+s04-X40b,Ball escapes beyond one easy step.,,,C,Tap round. Reduce the push on each touch.
+s04-X40b,Repeated toe pokes.,,,F,Tap round. Turn the foot a little and nudge with the inside.
+s04-X40d,Ball stays close but rolls past the stop line.,,,D,Tap round. Meet the ball with the inside edge at a nearer patch.
+s04-X40c,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-X40c,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-X40c,On course with a full swing but stops short of crossing.,,,J,Kick round. Start near a patch and adjust the low send until it reaches.
+s04-X40c,Heads toward a different place within the lane.,,,I,Kick round. Sight one fixed mark and finish toward it.
+s04-X40c,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-E1,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-E1,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-E1,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-E1,Heads toward a different place within the lane.,,,I,Kick round. Sight one fixed mark and finish toward it.
+s04-E3,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-E3,Points beside the ball on the kicking side.,,,L,Kick round. Name the swinging foot and feel which foot stays down before sending.
+s04-E2,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-E2,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-E2,On course with a full swing but stops short of crossing.,,,J,Kick round. Start near a patch and adjust the low send until it reaches.
+s04-E2,Heads toward a different place within the lane.,,,I,Kick round. Sight one fixed mark and finish toward it.
+s04-E2,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-E4,Ball escapes beyond one easy step.,,,C,Tap round. Reduce the push on each touch.
+s04-E4,Repeated toe pokes.,,,F,Tap round. Turn the foot a little and nudge with the inside.
+s04-E5,Ball escapes beyond one easy step.,,,C,Tap round. Reduce the push on each touch.
+s04-E5,Repeated toe pokes.,,,F,Tap round. Turn the foot a little and nudge with the inside.
+s04-E5,Ball stays close but rolls past the stop line.,,,D,Tap round. Meet the ball with the inside edge at a nearer patch.
+s04-X42a,Support foot behind the ball.,,,A,Kick round. Pause beside a real ball before sending.
+s04-X42a,On course with a full swing but stops short of the island.,,,J,Kick round. Start near a patch and adjust the low send until it reaches.
+s04-X42a,Leg halts at contact.,,,B,"Kick round. Swing empty first, then send past a floor patch."
+s04-X42a,Ball leaves the lane.,,,G,Kick round. Face the lane and sight its end before looking down.
+s04-X42a,Heads toward a different place within the lane.,,,I,Kick round. Sight one fixed mark and finish toward it.
+s04-X42b,Ball escapes beyond one easy step.,,,C,Tap round. Reduce the push on each touch.
+s04-X42b,Repeated toe pokes.,,,F,Tap round. Turn the foot a little and nudge with the inside.
+s04-X42b,Ball stays close but rolls past the disk.,,,D,Tap round. Meet the ball with the inside edge at a nearer patch.
+s04-X42c,Changes without a message.,,,E,Sharing round. Offer the next turn from separate spots.
+s04-X42c,Moves before the reply.,,,H,Sharing round. Vary the pause before replying.
+s04-X42c,Hears the reply and switches before the signal.,,,K,Sharing round. Delay go after the reply and switch only on signal.
+s04-P35-1,Toss it.,,,x,Mime rolling at this spot.
+s04-P35-2,Points across another lane.,,,G,Face the open lane.
+s04-P35-3,Right where it hit.,,,B,Continue the swing beyond contact.
+s04-P37-1,Give it a big push.,,,C,Make the push smaller.
+s04-P38-1,As soon as my partner says yes.,,,K,Stay in place after the reply until the teacher signals.
+s04-P36-1,Stops behind the spot.,,,A,Pause beside the spot.
+s04-P37-2,Holds the foot behind the mark.,,,A,Move alongside before swinging.
+s04-P38-2,Points to the tip of the shoe.,,,F,Turn the foot slightly to show the inside edge.
+s04-P39-1,Switches silently.,,,E,Give a word or sign before switching.
+s04-P40-1,Steps behind for a beside reminder.,,,A,Place the resting foot alongside for this reminder.
+sC-E43-1,Shows only the front edge.,,,A,Reach toward points all around a fresh spot.
+sC-E43-2,Keeps marching past the signal.,,,B,Interrupt heel taps with voice and palm.
+sC-E43-3,Lands with stiff knees.,,,C,"Bend and rise, then use a tiny jump."
+sC-E43-3,Lifts one foot first.,,,D,Plant both feet and lift together.
+sC-E43-3,Touches down on one foot first.,,,E,Lower both heels together and shorten the jump.
+sC-E43-4,Steps out or reaches into nearby space.,,,F,Shrink the movement and recheck the edge.
+sC-E43-4,Swings high.,,,G,Move the arc near the knees.
+sC-E43-4,Rushes the slow beat.,,,H,Space the claps farther apart.
+sC-E43-5,Steps out or reaches into nearby space.,,,F,Shrink the movement and recheck the edge.
+sC-E43-5,Shakes low.,,,I,Move the shake nearer the shoulders.
+sC-E43-5,Keeps the slow beat.,,,J,Shorten the gaps between claps.
+sC-E43-6,Free foot returns before three.,,,K,Focus on one point and try a smaller lift with support.
+sC-E43-7,Claps without arranging a turn.,,,L,Propose an order and await the reply before trading.
+sC-E43-8,Drops the ball from the waist.,,,M,Trace a low swing before rolling.
+sC-E43-8,Rolls low past the side.,,,N,Face the target and finish toward it.
+sC-E43-8,Roll stops short on line.,,,O,Increase the push slightly from a closer start.
+sC-E43-9,Hands come up after arrival.,,,P,Offer hands before a slower feed.
+sC-E43-9,Bats the ball away with ready hands.,,,Q,Draw the feed toward the chest.
+sC-E44-1,Shows only the front edge.,,,A,Reach toward points all around a fresh spot.
+sC-E44-2,Keeps marching past the signal.,,,B,Interrupt heel taps with voice and palm.
+sC-E44-3,Lands with stiff knees.,,,C,"Bend and rise, then use a tiny jump."
+sC-E44-3,Lifts one foot first.,,,D,Plant both feet and lift together.
+sC-E44-3,Touches down on one foot first.,,,E,Lower both heels together and shorten the jump.
+sC-E44-4,Steps out or reaches into nearby space.,,,F,Shrink the movement and recheck the edge.
+sC-E44-4,Swings high.,,,G,Move the arc near the knees.
+sC-E44-4,Rushes the slow beat.,,,H,Space the claps farther apart.
+sC-E44-5,Steps out or reaches into nearby space.,,,F,Shrink the movement and recheck the edge.
+sC-E44-5,Shakes low.,,,I,Move the shake nearer the shoulders.
+sC-E44-5,Keeps the slow beat.,,,J,Shorten the gaps between claps.
+sC-E44-6,Free foot returns before three.,,,K,Focus on one point and try a smaller lift with support.
+sC-E44-7,Claps without arranging a turn.,,,L,Propose an order and await the reply before trading.
+sC-E44-8,Drops the ball from the waist.,,,M,Trace a low swing before rolling.
+sC-E44-8,Rolls low past the side.,,,N,Face the target and finish toward it.
+sC-E44-8,Roll stops short on line.,,,O,Increase the push slightly from a closer start.
+sC-E44-9,Hands come up after arrival.,,,P,Offer hands before a slower feed.
+sC-E44-9,Bats the ball away with ready hands.,,,Q,Draw the feed toward the chest.
+sC-X45,The mime reaches beyond the new space.,,,F,Try a smaller motion privately. No mark.
+s05-X46,Stops at the balloon.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-X46,Swings past without touching.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-X47,Stops underneath at contact.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-X47,Hits straight up.,,,M,Alternate empty arcs up and out before a forward send.
+s05-X47,Finishes without contact.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E8,Starts into the bay during the other turn.,,,G,Practice clearing an empty bay before the next entry.
+s05-X48,Faces the lane squarely the whole time.,,,I,Turn one shoulder toward a fixed mark and retry the release.
+s05-X49,Shows three after two contacts.,,,J,Model hits mixed with misses and count touches quietly.
+s05-X49,Misses beside the ball three times and correctly shows zero. Contact only.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-X50,Turns away at the floor.,,,C,Follow a slow rebound into waiting hands.
+s05-X51,Throws from above the shoulder.,,,D,Trace the low arc and send to a fresh broad target.
+s05-X52,Jumps with the rope behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-X53,Asks the adult to decide despite two accessible options.,,,K,Offer two reachable jobs and open the one indicated.
+s05-X54,Leaves after missing with another turn available.,,,F,Reopen the chosen job and repeat a small step there.
+s05-E7,Waits for assignment despite accessible choices.,,,K,Offer two reachable jobs and open the one indicated.
+s05-E7,Abandons the toss at a miss despite time and supplies.,,,F,Reopen the chosen job and repeat a small step there.
+s05-X55,Uses only a peer’s total as the aim.,,,L,Recall the private first count before another run.
+s05-E2,Stops at the hit.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-E2,Swings past without touching.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E3,Checks only ahead.,,,B,Park paddles. Compare an arm's reach with the tip's reach around a practice spot.
+s05-E1,Five taps stopping on contact.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-E1,Five full swings beside the ball.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E4,Looks away before the return.,,,C,Follow a slow rebound into waiting hands.
+s05-E5,Starts over the shoulder.,,,D,Trace the low arc and send to a fresh broad target.
+s05-E6,Leaves the floor with the rope behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-E3r,Checks only ahead.,,,B,Park paddles. Compare an arm's reach with the tip's reach around a practice spot.
+s05-E1r,Five taps stopping on contact.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-E1r,Five full swings beside the ball.,,,H,Bring a larger soft object within reach. On a tee adjust its height.
+s05-E4r,Looks away before the return.,,,C,Follow a slow rebound into waiting hands.
+s05-E5r,Starts over the shoulder.,,,D,Trace the low arc and send to a fresh broad target.
+s05-E6r,Leaves the floor with the rope behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-X59a,Stops at imagined contact on a finish retry.,,,A,"Follow a slow empty swing past a hand-height spot, then retry."
+s05-X59b,Turns away at the bottom.,,,C,Follow a slow rebound into waiting hands.
+s05-X59c,Starts high by the ear.,,,D,Trace the low arc and send to a fresh broad target.
+s05-X59d,Steps with the imagined cord behind.,,,E,"Pause it in front, then help with a slow turn and hop."
+s05-X59e,Leaves after the imagined miss on a restart retry.,,,F,Reopen the chosen job and repeat a small step there.
+s05-X59f,Enters during the imagined turn.,,,G,Practice clearing an empty bay before the next entry.
+s05-P46-1,Drops the ball in a crowd.,,,x,Reopen space and lower with two hands.
+s05-P46-2,Steps into another swing.,,,G,Stop and show separate spaces.
+s05-P46-3,Only names a color.,,,x,Show a moving ball.
+s05-P46-4,Waits for an assignment.,,,K,Show two possibilities without picking.
+s05-P47-1,Stops the line at the balloon.,,,A,Trace past the touch.
+s05-P51-1,Shows a hand over the shoulder.,,,D,Trace from below the waist.
+s05-P53-1,Walks away despite an available turn.,,,F,Model taking another ball.
+s05-P47-2,Stops at the float.,,,A,Guide the trace higher.
+s05-P48-1,Traces only up.,,,M,Contrast the two directions.
+s05-P49-1,Faces the mark squarely.,,,I,Model a sideways start.
+s05-P50-1,Adds a count for passing beside the ball.,,,J,Replay one miss in slow motion.
+s05-P51-2,Hand stops at the bottom.,,,C,Follow a slower return together.
+s05-P52-1,Starts above the shoulder.,,,D,Show the low starting point again.
+s05-P53-2,Steps while it is behind.,,,E,Pause in front and repeat.
+s05-P54-1,Waits for an assignment.,,,K,Give time to indicate either action.
+s05-P55-1,Leaves the spot instead of restarting.,,,x,Model stopping and resuming in place.
+s05-P56-1,Shows a tap that stops at contact as the finish.,,,A,Retry the motion beyond the tap.
+s06-X60,Hard wins.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X61,Chooses sitting still as the exercise.,,,A,Distinguish chosen stillness from active movement. Honor rest and access needs.
+s06-X62a,Picks hard to win the dance row.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X62b,Picks hard to win the walk row.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X63,I rolled it.,,,B,Contrast naming an action with noticing a body signal.
+s06-X64,I waved my arms.,,,B,Contrast naming an action with noticing a body signal.
+s06-E3a,Keeps moving until called again.,,,D,Stop unsafe travel immediately. Verify signal access before coding.
+s06-X65,Continues out after the stop.,,,D,Stop unsafe travel immediately. Verify signal access before coding.
+s06-E1,"Run, dance and sit still.",,,A,Distinguish chosen stillness from active movement. Honor rest and access needs.
+s06-E3b,Travels until a repeat.,,,D,Stop unsafe travel immediately. Verify signal access before coding.
+s06-E2a,Chooses hard for the best grade on the walk.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-E2b,Chooses hard for the best grade on the dance.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-E2c,I danced.,,,B,Contrast naming an action with noticing a body signal.
+s06-X67a,Shows rest as the active choice.,,,A,Distinguish chosen stillness from active movement. Honor rest and access needs.
+s06-X67b,Shows only the steps.,,,B,Contrast naming an action with noticing a body signal.
+s06-X67c,Chooses hard to win.,,,C,Use only for an explicit ranking. Never infer from a face.
+s06-X67d,Continues after the call.,,,D,Stop unsafe travel immediately. Verify signal access before coding.
+s06-P60-1,Names only the steps.,,,B,Warm-up. Ari steps faster in place. Compare two tapping speeds.
+s06-P60-2,Says only where the feet went.,,,B,Warm-up. Invite a silent prediction to revisit after moving.
+s06-P61-1,Looks only at the middle for all three.,,,x,Warm-up. Read each label separately and check access.
+s06-P61-2,Picks the quiet rest as active.,,,A,Warm-up. Show the full mixed sort. Accept a point to an active example.
+s06-P61-3,Groups the dancer with rest because of the seat.,,,x,Partner talk. Show only the seated dancer against the two piles.
+s06-P62-1,Offers a still pause as the movement.,,,A,Warm-up. Use a seated position or mime one. Respect prescribed rest.
+s06-P62-2,Says every move needs a different face.,,,x,Partner talk. Compare possibilities without sharing ratings.
+s06-P63-1,Calls it second place.,,,C,Warm-up. Recall the scale while stepping.
+s06-P64-1,Shows only the leg action.,,,B,Warm-up. Notice the air while stepping.
+s06-P65-1,Only repeats the reach.,,,B,Warm-up. Compare easy and brisk reaches during moving review.
+sC-E68-1,Carries loose in one hand.,,,R,Hold the ball between two hands on the trip.
+sC-E69-1,Carries loose in one hand.,,,R,Hold the ball between two hands on the trip.
+sC-E68-2,Drops it from above.,,,R,Keep hands on until the floor holds it.
+sC-E69-2,Drops it from above.,,,R,Keep hands on until the floor holds it.
+sC-E68-3,Points behind the ball.,,,S,Set a pretend ball even with the shoe.
+sC-E68-3,Points to the kicking side.,,,S,Keep the supporting foot on its own side.
+sC-E69-3,Points behind the ball.,,,S,Set a pretend ball even with the shoe.
+sC-E69-3,Points to the kicking side.,,,S,Keep the supporting foot on its own side.
+sC-E68-4,Knocks it beyond reach.,,,T,Soften each nudge.
+sC-E68-4,Uses repeated toe jabs.,,,T,Turn the foot to present its inside.
+sC-E68-4,Starts a hand bounce at the foot job.,,,R,Match the action to the station job.
+sC-E69-4,Knocks it beyond reach.,,,T,Soften each nudge.
+sC-E69-4,Uses repeated toe jabs.,,,T,Turn the foot to present its inside.
+sC-E69-4,Starts a hand bounce at the foot job.,,,R,Match the action to the station job.
+sC-E68-5,Plants behind the ball.,,,S,Place the other foot even with the ball.
+sC-E68-5,Checks the leg at contact.,,,U,Finish past the ball.
+sC-E68-5,Sends sideways out of the lane.,,,U,Face the destination and finish toward it.
+sC-E69-5,Plants behind the ball.,,,S,Place the other foot even with the ball.
+sC-E69-5,Checks the leg at contact.,,,U,Finish past the ball.
+sC-E69-5,Sends sideways out of the lane.,,,U,Face the destination and finish toward it.
+sC-E68-6,Leaves it beside the box.,,,R,Finish inside the storage place.
+sC-E69-6,Leaves it beside the box.,,,R,Finish inside the storage place.
+sC-E68-7,Waits for assignment despite two accessible options.,,,V,Point to a choice before starting.
+sC-E68-7,Quits after one attempt with time for another.,,,V,Restart the same job after a pause.
+sC-E69-7,Waits for assignment despite two accessible options.,,,V,Point to a choice before starting.
+sC-E69-7,Quits after one attempt with time for another.,,,V,Restart the same job after a pause.
+sC-E68-8,Checks only in front.,,,W,Trace the whole boundary with an empty hand.
+sC-E68-8,Checks only to fingertip distance.,,,W,Include the length of the paddle.
+sC-E69-8,Checks only in front.,,,W,Trace the whole boundary with an empty hand.
+sC-E69-8,Checks only to fingertip distance.,,,W,Include the length of the paddle.
+sC-E68-9,Swings past without contact.,,,X,Track the ball on a stable tee.
+sC-E68-9,Stops the paddle at contact.,,,X,Finish past the tee.
+sC-E69-9,Swings past without contact.,,,X,Track the ball on a stable tee.
+sC-E69-9,Stops the paddle at contact.,,,X,Finish past the tee.
+sC-E68-10,Turns away before the return.,,,Y,Follow the ball back up after it meets the floor.
+sC-E69-10,Turns away before the return.,,,Y,Follow the ball back up after it meets the floor.
+sC-E68-11,Sends from the shoulder.,,,Z,Start the swing low beside the leg.
+sC-E69-11,Sends from the shoulder.,,,Z,Start the swing low beside the leg.
+sC-E68-12,Takes off with the cord behind.,,,AA,Wait for the cord to reach the floor in front.
+sC-E69-12,Takes off with the cord behind.,,,AA,Wait for the cord to reach the floor in front.
+sC-X70,Leaves out the chosen cue.,,,V,Recall one part of the chosen activity privately.
+s07-X71,Says only “An owl walks.”,,,A,Vary one feature of a given step.
+s07-X72,I made shelves.,,,A,Separate the position from how it felt.
+s07-X73a,Same pace across a perceived switch.,,,G,Match one pulse at a time.
+s07-X73b,Feel quiet and calm.,,,B,Replace the repeated idea.
+s07-X74,Shifts silently without a message.,,,E,Pause to exchange a message.
+s07-X75a,Says proud without giving a move.,,,A,Add an action to the given feeling.
+s07-X75b,I look proud.,,,F,Consider what might change afterward.
+s07-X76,I tossed.,,,A,Describe how the toss felt.
+s07-X77,Only a scarf with no other meaning indicated.,,,A,Link an action and feeling in a fresh example.
+s07-X78,Feet touch together but knees stay stiff.,,,C,Practice giving at the knees with feet planted.
+s07-X78,Knees bend but one foot lands first.,,,D,Match the two contacts on one broad spot.
+s07-E4,Makes room without communicating.,,,E,Exchange messages before adjusting.
+s07-E1,Paddling alone with no feeling indicated.,,,A,Connect the action to a feeling.
+s07-E2,More pep and more energy.,,,B,Find a different effect.
+s07-E3,Feet touch together but knees stay stiff.,,,C,Practice giving at the knees with feet planted.
+s07-E3,Knees bend but one foot lands first.,,,D,Match the two contacts on one broad spot.
+s07-X80,Shows a stiff finish for a soft landing.,,,C,Revisit the bend privately.
+s07-P71-1,Moves into an occupied spot.,,,x,Stop and scan before traveling.
+s07-P71-2,Names only a feeling.,,,A,Try changing one part of a step.
+s07-P71-3,Names the bear alone.,,,x,Repeat both walks on the same beat.
+s07-P72-1,Repeats the same arm position.,,,A,Offer a choice of two heights.
+s07-P72-2,I walked.,,,A,Indicate the quality of the steps.
+s07-P73-1,Ranks other marchers.,,,x,Choose privately for your own movement.
+s07-P73-2,Only names the march.,,,x,Compare breathing privately.
+s07-P73-3,Stays still for the activity.,,,x,Contrast seated dancing with stillness.
+s07-P73-4,Only names the tune.,,,x,Watch one hand follow the beat.
+s07-P73-5,Everyone must feel happy.,,,x,Allow each dancer a different response.
+s07-P74-1,Looks excited.,,,F,Pause and think about afterward.
+s07-P75-1,Only names the music.,,,x,Demonstrate a single feature and retry.
+s07-P75-2,Looks tired.,,,F,Distinguish a look from a possible effect.
+s07-P76-1,Waits for assignment.,,,x,Offer two open jobs and let the child pick.
+s07-P76-2,My arms looked tall.,,,F,Compare the look during a move with a possible effect afterward.
+s07-P77-1,Marching.,,,A,Contrast naming an action with describing the experience.
+s07-P77-2,Waits to be assigned.,,,x,Offer two choices.
+s07-P78-1,Says happy without a movement.,,,A,Vary the reach within range.
+s07-P78-2,Looks cheerful.,,,F,Focus on how someone might feel afterward.
+s08-X81,Hops straight to the dot.,,,C,Use the C contrast on return.
+s08-X82,Walks without hops.,,,K,Use the K contrast on return.
+s08-X82,Slows straight ahead.,,,D,Use the D contrast on return.
+s08-X82,Turns at the original brisk pace.,,,E,Use the E contrast on return.
+s08-X82,Waits for a second call.,,,J,Use the J contrast on return.
+s08-X83,Cuts straight across.,,,C,Use the C contrast on return.
+s08-X83,Watches only shoes throughout.,,,L,Use the L contrast on return.
+s08-X84,Reaches high.,,,M,Use the M contrast on return.
+s08-X84-2,Moves forward instead.,,,D,Use the D contrast on return.
+s08-X85,Carries cloth above the sill.,,,M,Use the M contrast on return.
+s08-X85-2,Slow for a low sweep.,,,N,Use the N contrast on return.
+s08-X86,Continues straight.,,,D,Use the D contrast on return.
+s08-X86-2,I ran.,,,G,Use the G contrast on return.
+s08-X87,Tip points straight ahead.,,,D,Use the D contrast on return.
+s08-X87-2,Walks straight past a planned turn.,,,D,Use the D contrast on return.
+s08-X87-3,I skipped.,,,G,Use the G contrast on return.
+s08-X88,"Slide, walk, slide.",,,A,Use the A contrast on return.
+s08-X88-2,I walked.,,,O,Use the O contrast on return.
+s08-E5,Responds but repeats the old close spacing after feedback to leave more room.,,,F,Use the F contrast on return.
+s08-E5,Changes only after a second call.,,,J,Use the J contrast on return.
+s08-E1,"Walk, hop, walk.",,,A,Use the A contrast on return.
+s08-E1,Catches the child ahead.,,,B,Use the B contrast on return.
+s08-E1,Stays straight on the first signal.,,,C,Use the C contrast on return.
+s08-E1,Keeps the same heading on the second signal.,,,D,Use the D contrast on return.
+s08-E1,Keeps one pace on the third signal.,,,E,Use the E contrast on return.
+s08-E2,You walked.,,,G,Use the G contrast on return.
+s08-E3,You went faster.,,,H,Use the H contrast on return.
+s08-E4,Straight.,,,I,Use the I contrast on return.
+s08-X90a,Continues straight for a bend.,,,C,Use a private contrast at the next opportunity.
+s08-X90b,Quick taps at the old height for higher.,,,H,Use a private contrast at the next opportunity.
+s08-P81-1,Says one walk counts twice as two different ways.,,,A,Restart with another foot pattern.
+s08-P81-2,Shows a straight line throughout.,,,C,Retrace the bend slowly.
+s08-P82-1,Shows waiting for a second signal before changing.,,,J,Check access and rehearse responding on the first call.
+s08-P83-1,Looks only at shoes.,,,L,Locate the clear end before restarting.
+s08-P84-1,Walks to another spot without showing a change in place.,,,x,Try a smaller gesture over still feet.
+s08-P85-1,Says fast when only the height changed.,,,N,Repeat at the same pace with two heights.
+s08-P86-1,Speeds up toward the child ahead.,,,B,"Stop, reset farther apart and slow sooner."
+s08-P81-3,Closes the gap on another mover.,,,B,Reset and find open space first.
+s08-P82-2,Stays on the straight line.,,,C,Trace a bend before walking it.
+s08-P83-2,Walks through the hop.,,,K,Separate step and hop before joining them.
+s08-P84-2,Steps off the spot to bend.,,,x,Narrow the bend and repeat.
+s08-P85-2,Sends the ball up into the air.,,,x,Show a low release closer to the line.
+s08-P86-2,Says fast for a high hand.,,,N,Keep one height through changing speeds.
+s08-P87-1,Names a slide without showing a direction.,,,G,Contrast an action with where it goes.
+s08-P88-1,Says walk without indicating the landmark.,,,G,Name the destination separately from the action.
+s09-X91,Only brushes the floor with fingers.,,,A,"Pause at contact, ease forward and feel the change. Vary the pause before a new try."
+s09-X91,Drops onto the palms.,,,B,"Slow the same shift. Place palms quietly first, then move a little at a time."
+s09-X92,Bends knees but stays seated.,,,A,"Pause at contact, ease forward and feel the change. Vary the pause before a new try."
+s09-X93,Moves the arms while keeping all weight on the same base.,,,A,"Pause at contact, ease forward and feel the change. Vary the pause before a new try."
+s09-X93,Drops onto the palms.,,,B,"Slow the same shift. Place palms quietly first, then move a little at a time."
+s09-X95,Steps away after one count.,,,D,Hold a still shape as the partner counts twice. Try again after a tiny jump.
+s09-X95,Lands beyond the patch.,,,J,"Try a smaller push toward a close line. Vary the start slightly, aiming for the same line."
+s09-X98,Moves the arms while keeping all weight on the same base.,,,A,"Pause at contact, ease forward and feel the change. Vary the pause before a new try."
+s09-X98,Drops onto the palms.,,,B,"Slow the same shift. Place palms quietly first, then move a little at a time."
+s09-E4,Pulls one end before the partner is ready.,,,F,Exchange ready signals before a pretend lift and lower. Swap who starts the exchange. Retry together.
+s09-E1,Moves the arms while keeping all weight on the same base.,,,A,"Pause at contact, ease forward and feel the change. Vary the pause before a new try."
+s09-E1,Drops onto the palms.,,,B,"Slow the same shift. Place palms quietly first, then move a little at a time."
+s09-E2,One foot leaves first.,,,C,Use a tiny jump in place. Bring the two pushes together before a line crossing.
+s09-E2,Lands stiffly on both feet.,,,G,Show a small jump and knee bend on a soft spot. Watch a quiet landing before reopening a rope.
+s09-E3,Names the knees alone.,,,E,"Freeze a different shift midway. Indicate old supports, then feel the new pressure and name it on a repeat."
+s09-E1r,Moves the arms while keeping all weight on the same base.,,,A,"Pause at contact, ease forward and feel the change. Vary the pause before a new try."
+s09-E1r,Drops onto the palms.,,,B,"Slow the same shift. Place palms quietly first, then move a little at a time."
+s09-E2r,One foot leaves first.,,,C,Use a tiny jump in place. Bring the two pushes together before a line crossing.
+s09-E2r,Lands stiffly on both feet.,,,G,Show a small jump and knee bend on a soft spot. Watch a quiet landing before reopening a rope.
+s09-E3r,Names the seat alone.,,,E,"Freeze a different shift midway. Indicate old supports, then feel the new pressure and name it on a repeat."
+s09-E2b,Steps away after one count.,,,D,Hold a still shape as the partner counts twice. Try again after a tiny jump.
+s09-E2br,Steps away after one count.,,,D,Hold a still shape as the partner counts twice. Try again after a tiny jump.
+s09-X94,One foot leaves first.,,,C,Use a tiny jump in place. Bring the two pushes together before a line crossing.
+s09-X94,Lands stiffly on both feet.,,,G,Show a small jump and knee bend on a soft spot. Watch a quiet landing before reopening a rope.
+s09-X94,Steps away after one count.,,,D,Hold a still shape as the partner counts twice. Try again after a tiny jump.
+s09-X96,Leaves the cord behind.,,,H,"Check rope fit and space. Trace the whole path empty-handed, then retry a guided forward turn in cleared lanes."
+s09-X96,Jumps during the turn.,,,I,Keep feet still through an empty-hand sweep. Repeat at a new pace before taking the handles.
+s09-X97,Moves the arms while keeping all weight on the same base.,,,A,"Pause at contact, ease forward and feel the change. Vary the pause before a new try."
+s09-X97,Drops onto the palms.,,,B,"Slow the same shift. Place palms quietly first, then move a little at a time."
+s09-X97,One foot leaves first.,,,C,Use a tiny jump in place. Bring the two pushes together before a line crossing.
+s09-X97,Steps away after one count.,,,D,Hold a still shape as the partner counts twice. Try again after a tiny jump.
+s09-X97,Lands stiffly on both feet.,,,G,Show a small jump and knee bend on a soft spot. Watch a quiet landing before reopening a rope.
+s09-X101a,Drops onto palms.,,,B,Repeat the private priority cue on the next return.
+s09-X101b,Lands hard.,,,G,Repeat the private priority cue on the next return.
+s09-X101c,Steps after one.,,,D,Repeat the private priority cue on the next return.
+s09-X101d,Points only to the seat.,,,E,Repeat the private priority cue on the next return.
+s09-X101e,Pulls before any reply.,,,F,Repeat the private priority cue on the next return.
+s09-P91-1,Wiggles fingers without pressing.,,,A,Separate touching from taking weight.
+s09-P92-1,Indicates a hand held in the air.,,,A,Check which parts press into the mat.
+s09-P94-1,Suggests taking another step away.,,,D,Show two fingers staying where they land.
+s09-P97-1,Shows only two feet for a shape supported by hands and knees.,,,A,Match the marks to the parts pressing down.
+s09-P91-2,Steps away after one count.,,,D,Widen the base and retry beside the teacher.
+s09-P92-2,Drops onto both palms.,,,B,Separate placing from pressing.
+s09-P93-1,Bends knees without changing support.,,,A,Pause and feel what presses into the mat.
+s09-P94-2,Lands with stiff knees.,,,G,Watch a tiny landing with knees bending before crossing.
+s09-P95-1,One foot leaves before the other.,,,C,Use a smaller jump to coordinate the push.
+s09-P96-1,Steps across one foot at a time.,,,C,Watch a small two-foot jump on soft ground.
+s09-P97-2,Jumps during the arm sweep.,,,I,Try with a pause and keep feet planted.
+s09-P98-1,Shows a hold but steps out immediately.,,,D,Return the hold with a partner count at the flat station.
+s10-X102,Right hand sends with right foot forward.,,,A,Record only the observed feature.
+s10-X102,Starts up by the ear.,,,B,Record only the observed feature.
+s10-X103a,Calls the tense face happy.,,,F,Record only the observed feature.
+s10-X103b,Takes the ball to do it instead.,,,G,Record only the observed feature.
+s10-X104a,Drops from waist height.,,,D,Record only the observed feature.
+s10-X104a,Low roll passes outside the tabs.,,,I,Record only the observed feature.
+s10-X104b,Hands come up after arrival.,,,E,Record only the observed feature.
+s10-X104c,Takes the ball to do it instead.,,,G,Record only the observed feature.
+s10-X105,Right hand sends with right foot forward.,,,A,Record only the observed feature.
+s10-X105,Starts up by the ear.,,,B,Record only the observed feature.
+s10-X105,Sound toss lands beyond the cross.,,,I,Record only the observed feature.
+s10-X106,Says “You spoiled it” and denies another turn.,,,H,Record only the observed feature.
+s10-X107a,"Looks, steps across sides and swings low but sends beyond reach.",,,C,Record only the observed feature.
+s10-X107a,Hands come up after arrival.,,,E,Record only the observed feature.
+s10-X107a,Blames the partner and leaves them waiting.,,,H,Record only the observed feature.
+s10-X107b,Counts only personal catches and omits a partner catch.,,,J,Record only the observed feature.
+s10-X108a,Drops from waist height.,,,D,Record only the observed feature.
+s10-X108b,Right hand sends with right foot forward.,,,A,Record only the observed feature.
+s10-X108b,"Looks, steps across sides and swings low but sends beyond reach.",,,C,Record only the observed feature.
+s10-X108d,Calls the broad smile worried.,,,L,Record only the observed feature.
+s10-X108e,Takes the ball to do it instead.,,,G,Record only the observed feature.
+s10-X109a,Skips looking toward the receiver.,,,K,Record only the observed feature.
+s10-X109a,Right hand sends with right foot forward.,,,A,Record only the observed feature.
+s10-X109a,Starts up by the ear.,,,B,Record only the observed feature.
+s10-X109a,"Looks, steps across sides and swings low but sends beyond reach.",,,C,Record only the observed feature.
+s10-X109b,Skips looking toward the receiver.,,,K,Record only the observed feature.
+s10-E5,Calls the tense face happy.,,,F,Record only the observed feature.
+s10-E5,Calls the broad smile worried.,,,L,Record only the observed feature.
+s10-E6,Takes the ball to do it instead.,,,G,Record only the observed feature.
+s10-E7,Blames the partner and leaves them waiting.,,,H,Record only the observed feature.
+s10-E1,All five arrive but same-side foot leads every time. Credit accuracy only for the arrivals.,,,A,Record only the observed feature.
+s10-E1,Starts all five up by the ear despite correct steps.,,,B,Record only the observed feature.
+s10-E1,Only two arrive despite sound cues throughout.,,,C,Record only the observed feature.
+s10-E2,Indicates the foot on the same side as the stated hand.,,,A,Record only the observed feature.
+s10-E1r,All five arrive but same-side foot leads every time. Credit accuracy only for the arrivals.,,,A,Record only the observed feature.
+s10-E1r,Starts all five up by the ear despite correct steps.,,,B,Record only the observed feature.
+s10-E1r,Only two arrive despite sound cues throughout.,,,C,Record only the observed feature.
+s10-E2r,Indicates the foot on the same side as the stated hand.,,,A,Record only the observed feature.
+s10-E5r,Calls the tense face happy.,,,F,Record only the observed feature.
+s10-E5r,Calls the broad smile worried.,,,L,Record only the observed feature.
+s10-X112a,Right hand sends with right foot forward.,,,A,Record only the observed feature.
+s10-X112a,Starts up by the ear.,,,B,Record only the observed feature.
+s10-X112a,"Looks, steps across sides and swings low but sends beyond reach.",,,C,Record only the observed feature.
+s10-X112a,Skips looking toward the receiver.,,,K,Record only the observed feature.
+s10-X112b,Blames the partner and leaves them waiting.,,,H,Record only the observed feature.
+s11-X113,Lifts from underneath.,,,A,Apply only to the observed feature.
+s11-P114-1,Slaps harder at the same angle when already too far.,,,H,Apply only to the observed feature.
+s11-X114,Slaps it away.,,,H,Apply only to the observed feature.
+s11-P115-1,Shows only playing again.,,,D,Apply only to the observed feature.
+s11-X115,Resumes at once without a step.,,,D,Apply only to the observed feature.
+s11-P116-1,Points to the side for a sideways sweep.,,,C,Apply only to the observed feature.
+s11-X116,Sweeps across.,,,C,Apply only to the observed feature.
+s11-X116,Taps up with a fist.,,,I,Apply only to the observed feature.
+s11-X117a,Goes straight to a tap.,,,D,Apply only to the observed feature.
+s11-X117b,Throws after pausing.,,,F,Apply only to the observed feature.
+s11-X117b,Sweeps sideways after a pause.,,,C,Apply only to the observed feature.
+s11-E8,You ruined my turn.,,,G,Apply only to the observed feature.
+s11-X118,Tosses straight to the partner.,,,E,Apply only to the observed feature.
+s11-X118,Bounces out of reach.,,,J,Apply only to the observed feature.
+s11-E7,Switches at once without a step.,,,D,Apply only to the observed feature.
+s11-E2,Sweeps across on the first hit.,,,C,Apply only to the observed feature.
+s11-E2,Uses a fist.,,,I,Apply only to the observed feature.
+s11-E3,Catches and throws.,,,F,Apply only to the observed feature.
+s11-E3,Hits up beyond reach.,,,J,Apply only to the observed feature.
+s11-E1,Sends directly to wall.,,,E,Apply only to the observed feature.
+s11-E1,Rebound beyond reach.,,,J,Apply only to the observed feature.
+s11-E4,Scoops instead of pressing.,,,A,Apply only to the observed feature.
+s11-E4,Presses five times with fingers together. Spacing only.,,,B,Apply only to the observed feature.
+s11-E5,Scoops upward.,,,A,Apply only to the observed feature.
+s11-E6,I would get it and start bouncing again right away.,,,D,Apply only to the observed feature.
+s11-X122a,Scoops upward.,,,A,Apply only to the observed feature.
+s11-X122a,Clamps fingers.,,,B,Apply only to the observed feature.
+s11-X122a,Sends straight to wall.,,,E,Apply only to the observed feature.
+s11-X122a,Slaps away.,,,H,Apply only to the observed feature.
+s11-X122a,Rebound escapes.,,,J,Apply only to the observed feature.
+s11-X122b,Sweeps across.,,,C,Apply only to the observed feature.
+s11-X122b,Throws.,,,F,Apply only to the observed feature.
+s11-X122b,Uses knuckles.,,,I,Apply only to the observed feature.
+s11-X122b,Sends beyond reach.,,,J,Apply only to the observed feature.
+s11-X122c,Starts at once with no step.,,,D,Apply only to the observed feature.
+sC-E123-1,Repeats a travel way on the last stretch.,,,AB,Contrast a walk around a bend with a slide. Change the foot pattern.
+sC-E123-2,Changes the outline without changing support.,,,AC,Pause on the mat to notice which new part actually supports you.
+sC-E123-3,Steps with the tossing side.,,,AD,Match a raised tossing hand with the foot across from it.
+sC-E123-4,Names a tap without identifying its speed.,,,AE,Repeat one action at two speeds and name the change.
+sC-E123-5,Reads the drawn frown as a happy smile.,,,AF,Compare separate drawings with opposite mouth curves.
+sC-E123-6,Takes over a hesitant partner’s turn.,,,AG,Face the partner and offer a cheer that leaves the turn open.
+sC-E124-1,Repeats a travel way on the last stretch.,,,AB,Contrast a walk around a bend with a slide. Change the foot pattern.
+sC-E124-2,Changes the outline without changing support.,,,AC,Pause on the mat to notice which new part actually supports you.
+sC-E124-3,Steps with the tossing side.,,,AD,Match a raised tossing hand with the foot across from it.
+sC-E124-4,Names a tap without identifying its speed.,,,AE,Repeat one action at two speeds and name the change.
+sC-E124-5,Reads the drawn frown as a happy smile.,,,AF,Compare separate drawings with opposite mouth curves.
+sC-E124-6,Takes over a hesitant partner’s turn.,,,AG,Face the partner and offer a cheer that leaves the turn open.
+sC-X125,Copies a different group’s reminder.,,,AH,Recall the private reminder and show just that detail again.
+s12-X126a,Points to the knee.,,,E,Check on the chest.
+s12-X126b,A bone.,,,D,Recall the squeezing heart muscle.
+s12-X127a,Plants behind the ball.,,,A,Step beside the still ball.
+s12-X127a,Lines up across lanes.,,,H,Stop before contact. Reset down the lane.
+s12-X127b,Pushes the ball out of reach and chases it.,,,B,Make the next touch small enough to reach again.
+s12-X128,Brakes the paddle at contact.,,,C,Trace past the ball.
+s12-X128,Raises the paddle before the space clears.,,,I,Stop immediately. Park until clear all around.
+s12-X129,Points to the knee.,,,E,Check on the chest.
+s12-X130a,One fast beat made it stronger right away.,,,F,Separate a quick beat today from strength over weeks.
+s12-X130b,Moving often cannot help at all.,,,G,Recall how repeated play can help bones.
+s12-X131a,Draws only a paddle.,,,J,Privately recall what you noticed and try a mark for it.
+s12-X131b,Draws only a paddle.,,,J,Privately recall what you noticed and try a mark for it.
+s12-X132,Moving often cannot help at all.,,,G,Recall how repeated play can help bones.
+s12-E8,Lines up across lanes.,,,H,Stop before contact. Reset down the lane.
+s12-E8,Raises the paddle before the space clears.,,,I,Stop immediately. Park until clear all around.
+s12-X133a,Pushes the ball out of reach and chases it.,,,B,Make the next touch small enough to reach again.
+s12-X133b,Brakes the paddle at contact.,,,C,Trace past the ball.
+s12-X133c,Plants behind the ball.,,,A,Step beside the still ball.
+s12-E1,Plants behind the ball.,,,A,Step beside the still ball.
+s12-E2,Pushes the ball out of reach and chases it.,,,B,Make the next touch small enough to reach again.
+s12-E3,Brakes the paddle at contact.,,,C,Trace past the ball.
+s12-E4,A bone.,,,D,Recall the squeezing heart muscle.
+s12-E5,Points to the knee.,,,E,Check on the chest.
+s12-E6,One fast beat made it stronger right away.,,,F,Separate a quick beat today from strength over weeks.
+s12-E7,Moving often cannot help at all.,,,G,Recall how repeated play can help bones.
+s12-X135a,Plants behind the ball.,,,A,Step beside the still ball.
+s12-X135b,Pushes the ball out of reach and chases it.,,,B,Make the next touch small enough to reach again.
+s12-X135c,Brakes the paddle at contact.,,,C,Trace past the ball.
+s12-X135d,A bone.,,,D,Recall the squeezing heart muscle.
+s12-X135e,Points to the knee.,,,E,Check on the chest.
+s12-X135f,One fast beat made it stronger right away.,,,F,Separate a quick beat today from strength over weeks.
+s12-X135g,Moving often cannot help at all.,,,G,Recall how repeated play can help bones.
+s12-X135h,Lines up across lanes.,,,H,Stop before contact. Reset down the lane.
+s12-X135i,Raises the paddle before the space clears.,,,I,Stop immediately. Park until clear all around.
+s12-P126-1,Names a bone.,,,D,Model the cue and watch the immediate retry.
+s12-P127-1,Steps behind the ball.,,,A,Model the cue and watch the immediate retry.
+s12-P128-1,Stops at the ball.,,,C,Model the cue and watch the immediate retry.
+s12-P126-2,Names a change of shoes only.,,,x,Ari moves in place. Show the effort faces to prompt a retry.
+s12-P126-3,Chooses only watching a game.,,,x,Show the jump picture if needed. Accept an accessible movement game.
+s12-P127-2,Plants behind the pretend ball.,,,A,Rehearse the old wall setup without sending. Accept either foot beside the ball.
+s12-P127-3,Pushes the ball away on the first touch.,,,B,Repeat in place. Accept an imagined ball in a tight space.
+s12-P128-2,Stops at the imagined ball.,,,C,Check all around before the sideways rehearsal.
+s12-P129-1,Holds at contact.,,,C,Repeat the guided empty finish from a side view.
+s12-P130-1,Looks for a beat at the knee.,,,E,Guide a check after easy steps at familiar spots. Never ask for a number.
+s12-P131-1,Says moving often cannot help.,,,G,Complete a reason about bones while marching. Accept equivalent language.
+s12-P132-1,Traces only a piece of equipment.,,,J,Private self-check. Model the air motion. Never inspect or grade a personal observation.
+s12-P133-1,Says regular play does nothing for bones.,,,G,Finish a familiar oral reason while stepping. No motor cues.
+s13-X136,Steps on taps but claps between them.,,,A,Record the observed feature once. Keep interrupted turns open.
+s13-X137,Turns but sweeps only high.,,,C,Record the observed feature once. Keep interrupted turns open.
+s13-X137,Sweeps at both levels facing the same way throughout.,,,H,Record the observed feature once. Keep interrupted turns open.
+s13-X138,Continues at the first speed.,,,B,Record the observed feature once. Keep interrupted turns open.
+s13-X139,Walks through the tone.,,,I,Record the observed feature once. Keep interrupted turns open.
+s13-X140,Steps on through the hold.,,,I,Record the observed feature once. Keep interrupted turns open.
+s13-X140,Starts on the first tap ahead of the leader.,,,K,Record the observed feature once. Keep interrupted turns open.
+s13-X141,Repeats one side.,,,J,Record the observed feature once. Keep interrupted turns open.
+s13-X142,Keeps directing both turns.,,,G,Record the observed feature once. Keep interrupted turns open.
+s13-X142,Repeats one heel.,,,J,Record the observed feature once. Keep interrupted turns open.
+s13-X143,One rate throughout.,,,B,Record the observed feature once. Keep interrupted turns open.
+s13-X143,No change of height anywhere.,,,C,Record the observed feature once. Keep interrupted turns open.
+s13-X144,Rushes at each switch.,,,A,Record the observed feature once. Keep interrupted turns open.
+s13-E1,Rushes at the join.,,,A,Record the observed feature once. Keep interrupted turns open.
+s13-E1,Stays rooted throughout.,,,D,Record the observed feature once. Keep interrupted turns open.
+s13-E1,Carries an idle scarf.,,,E,Record the observed feature once. Keep interrupted turns open.
+s13-E1,Uses only scarf-dance figures.,,,F,Record the observed feature once. Keep interrupted turns open.
+s13-E2,Keeps the opening speed.,,,B,Record the observed feature once. Keep interrupted turns open.
+s13-E3,Broad then narrow at the same height.,,,C,Record the observed feature once. Keep interrupted turns open.
+s13-E4,Rushes at the join.,,,A,Record the observed feature once. Keep interrupted turns open.
+s13-E4,Stays rooted throughout.,,,D,Record the observed feature once. Keep interrupted turns open.
+s13-E4,Carries an idle scarf.,,,E,Record the observed feature once. Keep interrupted turns open.
+s13-E4,Uses only scarf-dance figures.,,,F,Record the observed feature once. Keep interrupted turns open.
+s13-E5,Keeps the opening speed.,,,B,Record the observed feature once. Keep interrupted turns open.
+s13-E6,Broad then narrow at the same height.,,,C,Record the observed feature once. Keep interrupted turns open.
+s13-X147a,Hurries on the turn.,,,A,Record the observed feature once. Keep interrupted turns open.
+s13-X147b,Keeps one rate.,,,B,Record the observed feature once. Keep interrupted turns open.
+s13-X147c,Changes width only.,,,C,Record the observed feature once. Keep interrupted turns open.
+s13-X147d,Claps in place throughout.,,,D,Record the observed feature once. Keep interrupted turns open.
+s13-X147e,Holds paper still.,,,E,Record the observed feature once. Keep interrupted turns open.
+s13-X147f,Uses only heel figures.,,,F,Record the observed feature once. Keep interrupted turns open.
+s13-X147g,Signals but directs the next start too.,,,G,Record the observed feature once. Keep interrupted turns open.
+s13-X147h,Faces front throughout.,,,H,Record the observed feature once. Keep interrupted turns open.
+s13-X147i,Steps during the tone.,,,I,Record the observed feature once. Keep interrupted turns open.
+s13-X147j,Touches one target twice running.,,,J,Record the observed feature once. Keep interrupted turns open.
+s13-X147k,Starts before the leader.,,,K,Record the observed feature once. Keep interrupted turns open.
+s13-P136-1,Moves straight to the spot.,,,x,Trace a bend and repeat with slow taps.
+s13-P136-2,Walks away from the spot.,,,D,Show a small bend inside the boundary and retry.
+s13-P136-3,Names only the shoe color.,,,x,Echo a tap and try again.
+s13-P139-1,Releases while the note is sounding.,,,I,Let a hand float until the hum ends.
+s13-P142-1,Calls for another turn without yielding.,,,G,Offer the turn and pause for the reply.
+s13-P137-1,Rushes into the claps.,,,A,"Count aloud with the march, then fade."
+s13-P138-1,Reaches wider at the same height.,,,C,Guide the dip below the waist.
+s13-P139-2,Keeps the previous song's speed.,,,B,Separate the songs and echo their first taps.
+s13-P140-1,Steps out during the hum.,,,I,Try a supported statue through a shorter hum.
+s13-P141-1,Moves ahead of the leader.,,,K,Reset and start a different hand motion.
+s13-P142-2,Repeats the same side.,,,J,Separate the targets and alternate with a model.
+s13-P143-1,Keeps leading through the next turn.,,,G,Model offering a marching turn and waiting.
+s13-P144-1,Moves farther sideways without rising.,,,C,Lower the starting point and trace upward.
+sC-E148-1,Scoops up under the bouncing ball.,,,AI,Compare a lifting palm with a downward push. Spread the fingers for the next two pushes.
+sC-E148-2,Holds the light ball between hits.,,,AJ,"Let the ball fall a little. Meet it from below with a flat hand, then tap up again."
+sC-E148-3,Plants behind the still ball.,,,AK,"Place a mark level with the ball. Step there and swing past the ball, then remove the mark."
+sC-E148-4,Stops the paddle as it touches the ball.,,,AL,Trace past the contact point while side-on. Repeat from the tee under direct supervision.
+sC-E148-5,Calls the heart a bone.,,,AM,Open and close a hand to model squeezing. Name the heart as a muscle.
+sC-E148-6,Describes only a faster beat during one jump.,,,AN,Point to one day for a quicker beat and sweep across weeks for a heart that can grow stronger.
+sC-E148-7,Names winning as the health change.,,,AO,"Link regular jumping to stronger bones, even in a game with no score."
+sC-E148-8,Names only rebuilding the cones.,,,AP,Pause the pretend scene before rebuilding. Name one step that could help the player settle.
+sC-E148-9,Names counting but immediately starts stacking.,,,AQ,Model the selected step before any return to play. Let the child try it privately.
+sC-E148-10,Takes over after the partner misses the tee ball.,,,AR,Give the partner a welcoming sign and wait for readiness without taking the turn.
+sC-E149-1,Scoops up under the bouncing ball.,,,AI,Compare a lifting palm with a downward push. Spread the fingers for the next two pushes.
+sC-E149-2,Holds the light ball between hits.,,,AJ,"Let the ball fall a little. Meet it from below with a flat hand, then tap up again."
+sC-E149-3,Plants behind the still ball.,,,AK,"Place a mark level with the ball. Step there and swing past the ball, then remove the mark."
+sC-E149-4,Stops the paddle as it touches the ball.,,,AL,Trace past the contact point while side-on. Repeat from the tee under direct supervision.
+sC-E149-5,Calls the heart a bone.,,,AM,Open and close a hand to model squeezing. Name the heart as a muscle.
+sC-E149-6,Describes only a faster beat during one jump.,,,AN,Point to one day for a quicker beat and sweep across weeks for a heart that can grow stronger.
+sC-E149-7,Names winning as the health change.,,,AO,"Link regular jumping to stronger bones, even in a game with no score."
+sC-E149-8,Names only rebuilding the cones.,,,AP,Pause the pretend scene before rebuilding. Name one step that could help the player settle.
+sC-E149-9,Names counting but immediately starts stacking.,,,AQ,Model the selected step before any return to play. Let the child try it privately.
+sC-E149-10,Takes over after the partner misses the tee ball.,,,AR,Give the partner a welcoming sign and wait for readiness without taking the turn.
+sC-X150,Replays the whole station without isolating the reminder.,,,AS,Name one detail privately. Let the child slow that part alone.
+s14-X151,Takes another step after the turn.,,,B,Travel during the words and stop at the turn.
+s14-X152,Keeps going briskly until the stop.,,,A,Switch to slow on the signal and stop at the turn.
+s14-X152,Slows but rolls past the turn.,,,B,Switch to slow on the signal and stop at the turn.
+s14-X153,Sits down to watch by choice.,,,D,Take a ring spot and continue stepping there.
+s14-X154b,Repeats the favorite without a mode.,,,G,Indicate alone or with others for the chosen move. Credit mode even if the move needs clarification.
+s14-X154c,Rushes into the round without settling.,,,K,Demonstrate a settling action. Defer for rest or an opted-out turn.
+s14-X155,Restarts without settling.,,,K,Settle and resume play in the open place. Record the two features separately.
+s14-X155,Counts but chooses to sit out after the swap.,,,D,Settle and resume play in the open place. Record the two features separately.
+s14-X156a,I won.,,,I,Identify a particular success in the movement.
+s14-X156b,A drum.,,,H,Identify a movement detail to practice from the same try.
+s14-X157a,Only a winner’s cup.,,,I,Find one specific movement success. Give a written question only. Score the revision once in item 5.
+s14-X157b,A toy alone.,,,H,Find a movement to practice from the turn. Keep the first attempt for revision.
+s14-E1a,Leaves play at the swap.,,,D,Walk the outside arc with a gap and continue playing on changing roles.
+s14-E6,Tells the returning player to sit out.,,,J,Separately observe a spontaneous welcome from the incoming leader while staying in play.
+s14-X158,One speed only.,,,A,Show slow and brisk travel and stop promptly at the unexpected turn.
+s14-X158,One more step after the turn.,,,B,Show slow and brisk travel and stop promptly at the unexpected turn.
+s14-E1b,Keeps one pace.,,,A,Travel under control at both speeds on the signals and freeze at the turn. Compare change and freeze separately with 151 in the same mode.
+s14-E1b,Takes another step after the turn.,,,B,Travel under control at both speeds on the signals and freeze at the turn. Compare change and freeze separately with 151 in the same mode.
+s14-E1c,Performs but gives no cue after a repeat.,,,C,"Recall one relevant travel or game cue by action, sign or words."
+s14-E2b,Mexico after Mugunghwa with no supported connection.,,,E,Match the child’s own game to a place of play. Accept Korea for Mugunghwa and Mexico for Doña Blanca or another substantiated pairing. Clarify an unclear referent without options. Mark the pair once.
+s14-E3,Explains that the picture means only balancing alone.,,,F,Identify an activity playable together. Accept a shared version of a solo skill. Ask about ambiguous marks before judging.
+s14-E4b,Only repeats the activity without indicating how.,,,G,"Indicate a plausible mode for the child’s own choice by a single mark for alone, paired marks for together or equivalent. Judge mode independently."
+s14-E5a,Winning alone.,,,I,Identify a concrete success from the chosen movement. Use the final panel with any private explanation. Retain the first mark and log help.
+s14-E5b,A prize alone.,,,H,Identify a particular move to work on next. Use the final panel with any private explanation. Retain the first mark and log help.
+s14-X160,Points only to a desired prize instead of a movement to retry.,,,H,Isolate and retry a movement detail chosen for practice. Record change beside the original without rescoring the check.
