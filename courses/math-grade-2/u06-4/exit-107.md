@@ -22,5 +22,5 @@ body.student{font-size:18pt;line-height:1.16}
 <style>@page{size:8.5in 5.5in;margin:.32in}body.student h1{font-size:20pt;margin:.18em 0}</style>
 
 <div class="u6-content">
-<p>Invented for practice.</p><p>What equation shows how many cents Mika started with?</p><div class="u6-row"><div class="u6-cell">Stencil &nbsp; 61¢</div><div class="u6-cell">Left &nbsp; 17¢</div></div><p>Equation</p><div class="u6-room" style="min-height:1.7em"></div>
+<p>Invented for practice.</p><p>What equation shows how many cents Mika started with? Use a money symbol for the start.</p><div class="u6-row"><div class="u6-cell">Stencil &nbsp; 61¢</div><div class="u6-cell">Left &nbsp; 17¢</div></div><p>Equation</p><div class="u6-room" style="min-height:1.7em"></div>
 </div>

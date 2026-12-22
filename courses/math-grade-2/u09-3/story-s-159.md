@@ -27,10 +27,10 @@ body.student {font-size:18pt;line-height:1.15}
 <div class="u9">
 <p>Invented for practice.</p><p>37 + 22 − 16</p><!-- item s09-S -->
 <section class="task"><p>What classroom story fits this expression?</p><div class="box" style="min-height:2.35em">My story</div></section><!-- item s09-S-question -->
-<section class="task"><p>What question fits your story?</p><div class="box" style="min-height:1.25em">My question</div></section><div class="pair"><!-- item s09-S-tape1 -->
+<section class="task"><p>What question does the whole expression answer in your story?</p><div class="box" style="min-height:1.25em">My question</div></section><div class="pair"><!-- item s09-S-tape1 -->
 <section class="task"><p>Draw a labeled tape for your first step.</p><div class="box" style="min-height:2.35em">First tape</div></section><!-- item s09-S-equation1 -->
-<section class="task"><p>What □ equation solves your first step?</p><div class="box" style="min-height:1.25em">First equation</div></section></div><div class="pair"><!-- item s09-S-tape2 -->
+<section class="task"><p>Write and solve a □ equation for your first step.</p><div class="box" style="min-height:1.25em">First equation</div></section></div><div class="pair"><!-- item s09-S-tape2 -->
 <section class="task"><p>Draw a labeled tape for your second step.</p><div class="box" style="min-height:2.35em">Second tape</div></section><!-- item s09-S-equation2 -->
-<section class="task"><p>What □ equation solves your second step?</p><div class="box" style="min-height:1.25em">Second equation</div></section></div><!-- item s09-S-check -->
+<section class="task"><p>Write and solve a □ equation for your second step.</p><div class="box" style="min-height:1.25em">Second equation</div></section></div><!-- item s09-S-check -->
 <section class="task"><p>Show a check for your story answer.</p><div class="box" style="min-height:1.25em">My check</div></section>
 </div>

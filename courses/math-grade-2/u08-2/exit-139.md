@@ -4,7 +4,7 @@ course: math-grade-2
 unit: 8.2
 version: draft, not yet taught
 credit: ours
-teacher_note: Read every cue and label aloud. Use this as the only paper half slip. Keep the key in the teacher folder. Say: Start with the choice bank. Make a match for each label. For the next cue, link one number in each sum you picked to the group it counts.
+teacher_note: Read every cue and label aloud. Use this as the only paper half slip. Keep the key in the teacher folder. Say: Start with the choice bank. Make a match for each label. For the next cue, link every number in the sums you picked to the group it counts.
 ---
 
 # Exit ticket
@@ -38,5 +38,5 @@ body.student {font-size:18pt;line-height:1.18}
 <path d="M152,53 Q160,34 168,53 Z M160,45 v8" fill="none" stroke="#111" stroke-width="1.5"/>
 <path d="M209,53 Q217,34 225,53 Z M217,45 v8" fill="none" stroke="#111" stroke-width="1.5"/>
 <path d="M266,53 Q274,34 282,53 Z M274,45 v8" fill="none" stroke="#111" stroke-width="1.5"/>
-</svg><p>Which sums match the rows and the columns?</p><div class="two"><div><p>Rows</p><p>Columns</p></div><div><p>2 + 5</p><p>5 + 5</p><p>10 + 10</p><p>2 + 2 + 2 + 2 + 2</p></div></div><p>Where is one group from each sum you picked?</p>
+</svg><p>Which sums match the rows and the columns?</p><div class="two"><div><p>Rows</p><p>Columns</p></div><div><p>2 + 5</p><p>5 + 5</p><p>10 + 10</p><p>2 + 2 + 2 + 2 + 2</p></div></div><p>Link each number in the sums you picked to its own row or column.</p>
 </div>

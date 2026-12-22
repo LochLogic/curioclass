@@ -26,6 +26,6 @@ body.student {font-size:18pt;line-height:1.15}
 
 <div class="u9">
 <p>Invented for practice.</p><p>579 + 247</p><!-- item s09-X154 -->
-<section class="task"><p>Show this addition in the frame.</p><div class="box" style="min-height:2.8em">Hundreds                 Tens                 Ones</div></section><!-- item s09-X154b -->
+<section class="task"><p>Draw the groups for this addition in the frame.</p><div class="box" style="min-height:2.8em">Hundreds                 Tens                 Ones</div></section><!-- item s09-X154b -->
 <section class="task"><p>What is 68 minus 39?</p><div class="box" style="min-height:1.25em">Answer</div></section>
 </div>
