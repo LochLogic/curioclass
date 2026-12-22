@@ -7,12 +7,13 @@ credit: ours
 ---
 # Choose a focus
 
-*Invented for practice.*
+Look back at Cucumbers, paragraph 2. What does Tal do at the bottom of the sheet?
 
-- One student moves a map where more visitors can see it.
-- Another student moves a chair so a shorter visitor can look.
+Look back at Green Beans. Find the paragraph that begins “They found brown paper.” Where does Maren move the notice? Why?
 
 Which focus fits both details?
 
-- The students make room for visitors to look.
-- The students learn how to draw a map.
+- The children leave room for someone else to write.
+- The children fill the paper with their own words.
+
+One deciding detail: ______________________________

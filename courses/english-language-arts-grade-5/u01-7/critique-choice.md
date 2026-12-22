@@ -7,14 +7,14 @@ credit: ours
 ---
 # Choose a reader’s note
 
-*Invented for practice.*
+A writer drafts this opening for Tal in Cucumbers.
 
-“I’m Tessa. I waited beside the curtain before I stepped aside.”
+“I’m Tal. I was still embarrassed at the foot of the hill.”
 
 Which note gives the writer a change that will help a new listener?
 
 A. Copy your opening in your neatest writing.
 
-B. Tell the listener why you step aside.
+B. Tell the listener what you did to the proposal.
 
-______________________________
+Look back at the paragraph that begins “The cucumber floated.” Add the fact: ______________________________

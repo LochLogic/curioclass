@@ -2,7 +2,7 @@ item_id,shown,compute,value,error,note
 s01-X1,A richer person matters more.,,,B,An inference is unwarranted by the text.
 s01-X1,Everyone deserves a car.,,,BF,"A claim or right is brought in from memory or invented, not found in the text."
 s01-X2,Runs Mom's last sentence into A month sounded without a break.,,,AP,Rushing removes meaningful phrase boundaries.
-s01-X2b,"Marks only apart, leaving the final syllable unaccounted for.",,,AQ,The reader guesses before completing decoding.
+s01-X2b,"a-part, so there is a part in town.",,,AQ,Stops before the last beat.
 s01-X3,She hates Noor.,,,B,An inference is unwarranted by the text.
 s01-X3,She made Noor play one more round fairly.,,,A,A copied quotation changes the source's words.
 s01-X4,Only the final category counts.,,,I,A word meaning ignores its contextual clue.
@@ -45,7 +45,7 @@ s01-A9B3,People can move between towns.,,,D,Only one of two main ideas is identi
 s01-A9C,A mood or condition.,,,K,An unrelated contextual sense is chosen.
 s01-A9D,People can go anywhere on vacation because I remember it.,,,BF,"A claim or right is brought in from memory or invented, not found in the text."
 s01-A9E,Welcomed.,,,I,A word meaning ignores its contextual clue.
-s01-A9F,It means going somewhere for the first time.,,,J,A morpheme is assigned the wrong meaning.
+s01-A9F,Return means going somewhere for the first time.,,,J,Drops the back sense of re-.
 s01-A9G1,Marks the last syllable as stressed.,,,I,A word meaning ignores its contextual clue.
 s01-A9G2,Duties of an office.,,,I,A word meaning ignores its contextual clue.
 s01-A12A1,a new line showing when people changed jobs,,,A,"The job switch is clear, but the quotation changes the original words. Check the explanation separately."
@@ -69,8 +69,8 @@ s01-A22D2,Maren sharpens a pencil onto the card.,,,H,A figurative phrase is read
 s01-A22E,The new directions still send people upstairs.,,,B,An inference is unwarranted by the text.
 s01-A22F1,Climb onto a tree branch to see the card.,,,H,A figurative phrase is read literally.
 s01-A22F2,The wet card is attached to a broken chain.,,,H,A figurative phrase is read literally.
-s01-A22G1,One is completely dry.,,,K,An unrelated contextual sense is chosen.
-s01-A22G2,Both refer to the same floor.,,,K,An unrelated contextual sense is chosen.
+s01-A22G1,Second. It is the other card.,,,K,"Matches the cards, not the meanings."
+s01-A22G2,Copied and carried. She did one after the other.,,,K,"Pairs two actions in order, not two opposite places."
 s01-A22G3,Both mean a stamp showing the town symbol.,,,K,An unrelated contextual sense is chosen.
 s01-A28A1,Mixes evidence about unrelated choices under one heading.,,,M,Unrelated ideas are put in one writing group.
 s01-A28A2,"Help is important, without a relevant detail.",,,L,A claim has no relevant supporting detail.
@@ -101,14 +101,14 @@ s01-A38E2,Yes. The article only protects people who keep a job.,,,B,An inference
 s01-A38F1,A neighborhood.,,,K,An unrelated contextual sense is chosen.
 s01-A38F2,A guard stationed at a door.,,,K,An unrelated contextual sense is chosen.
 s01-A38G1,Optional extras.,,,I,A word meaning ignores its contextual clue.
-s01-A38G2,"Spect means speak, so a spectator calls out the plays.",,,J,A morpheme is assigned the wrong meaning.
+s01-A38G2,Unemployment means starting a new job.,,,J,"Skips un-, which turns the meaning around."
 s01-A38G3,Stresses hood.,,,I,A word meaning ignores its contextual clue.
 s01-A38G4,A neighborhood.,,,I,A word meaning ignores its contextual clue.
 s01-A38H1,Tomas offers Mira an extra hand to keep.,,,H,A figurative phrase is read literally.
 s01-A38H2,Hands make the room brighter.,,,H,A figurative phrase is read literally.
 s01-A38I1,Both mean locked shut.,,,K,An unrelated contextual sense is chosen.
 s01-A38I2,They describe the same door position.,,,K,An unrelated contextual sense is chosen.
-s01-A38I3,"Lamp light makes the work easier, so the words have the same meaning.",,,K,An unrelated contextual sense is chosen.
+s01-A38I3,It means a glow in both places.,,,K,Uses the lamp sense in the poem too.
 s01-A38J1,"The note claims the article guarantees a new job, with no supporting line.",,,L,A claim has no relevant supporting detail.
 s01-A38J2,Uses moreover to signal a contradiction.,,,N,A transition expresses the wrong relationship.
 s01-A39A1,"Over there it happened, with no speaker or situation identified.",,,R,The narrative situation is not established.
@@ -143,28 +143,26 @@ s01-A41A3,Repeats the opening view without using the reply.,,,V,A discussion rep
 s01-A41A4,Copies the first claim without using an idea from discussion.,,,AM,The conclusion does not review discussion ideas.
 s01-A41B1,Shows a speech that assumes the new listener knows the place and problem.,,,R,The narrative situation is not established.
 s01-A41B2,Offers one undated page.,,,AR,One undated piece is used to claim routine writing.
-s01-A41C1,Mira liked apples at lunch before Tomas reached the door.,,,AS,Sentence expansion adds irrelevant information.
-s01-A41C2,Tomas opened the door and reached for Mira's box.,,,AS,Sentence expansion adds irrelevant information.
-s01-A41C3,Mira thought for another hour before she moved.,,,AS,Sentence expansion adds irrelevant information.
+s01-A41C1,Mira liked apples at lunch before Tomas reached the door.,,,AS,Adds words that have nothing to do with the scene.
+s01-A41C2,Tomas opened the door and took Mira’s box.,,,BF,Adds an action the scene does not show at the door.
+s01-A41C3,Tomas holds the door open and waits there for a long time.,,,x,Makes the line longer.
 s01-A41C4,Longer is always better.,,,AS,Sentence expansion adds irrelevant information.
-s01-A41C5,And shows the location of the paper.,,,AT,A preposition is identified as a conjunction.
-s01-A41C6,Against joins two complete thoughts.,,,AT,A preposition is identified as a conjunction.
-s01-A41C7,Oh tells where the door is.,,,AT,A preposition is identified as a conjunction.
-s01-A41C8,Mira had balance the box before Tomas opened the door.,,,AU,A perfect verb lacks its past participle.
-s01-A41C9,Mira has balance the box.,,,AU,A perfect verb lacks its past participle.
-s01-A41C10,Mira will have balance the box.,,,AU,A perfect verb lacks its past participle.
-s01-A41C11,Tomas reached the door before Mira balanced the box.,,,T,A time expression reverses the intended sequence.
-s01-A41C12,She became unsure before she balanced the box.,,,T,A time expression reverses the intended sequence.
-s01-A41C13,"If Tomas steadies the box tomorrow, Mira carried it yesterday.",,,T,A time expression reverses the intended sequence.
-s01-A41C14,Leaves offers in the past narrative.,,,AV,A past narrative shifts unintentionally to present.
-s01-A41C15,Either Mira nor Tomas; neither Mira or Tomas.,,,AW,Correlative conjunctions are mismatched.
-s01-A41C16,Inside lay books pencils and paper.,,,AX,A written series has no separators.
-s01-A41C17,After a pause Mira stopped.,,,AY,An introductory element is not separated.
-s01-A41C18,"Yes, Tomas the box is heavy, isn't it?",,,AZ,Direct address is not set off.
-s01-A41C18,"Yes Tomas, the box is heavy, isn't it?",,,BC,An introductory yes or no is not separated.
-s01-A41C18,"Yes, Tomas, the box is heavy isn't it?",,,BD,A tag question is not separated.
-s01-A41C19,No it is not.,,,BC,An introductory yes or no is not separated.
-s01-A41C20,Leaves A Shelf for Everyone unmarked.,,,BA,A work's title is left unmarked.
+s01-A41C5,Or tells where the door is.,,,x,Gives the job of a place word.
+s01-A41C6,Between joins two complete thoughts.,,,AT,Gives the job of a conjunction.
+s01-A41C7,Oh tells which end he should take.,,,x,Treats the feeling word as part of the directions.
+s01-A41C8,I had try the handle before Tomas asked.,,,AU,Uses the base verb after had.
+s01-A41C9,Tomas has clear a shelf.,,,AU,Uses the base word after has.
+s01-A41C10,They will have fill the low shelf by noon.,,,AU,Uses the base verb after will have.
+s01-A41C11,Tried is first because Mira does it.,,,T,Reverses the order in the scene.
+s01-A41C12,Both verbs tell about a time before she came.,,,x,Misses that the second verb is about now.
+s01-A41C13,"If Tomas keeps the door unlatched, Mira carried the box yesterday.",,,T,Puts the result before the condition.
+s01-A41C14,"Then Tomas offers to share the load, and Mira lowered the box.",,,AV,Leaves offers in a past story.
+s01-A41C15,Nor keep the door unlatched; or the second.,,,AW,Swaps the partner words.
+s01-A41C16,Tomas slides books clears a shelf and holds the door.,,,AX,Leaves the series with no commas.
+s01-A41C17,At the side entrance she tries the handle twice.,,,AY,Leaves out the comma after the opening phrase.
+s01-A41C18,"Yes, Tomas you can take this end, can’t you?",,,AZ,Leaves out the comma after the name.
+s01-A41C19,No he asks Mira where she wants to begin.,,,BC,Leaves out the comma after No.
+s01-A41C20,"In The Open Door, Tomas clears a shelf.",,,BA,Leaves the title without marks.
 s01-A41C21,Dignaty stays as printed.,,,BB,A misspelling remains after reference checking.
 s01-A41C22,I wrote dignaty because it looked familiar.,,,BB,A misspelling remains after reference checking.
 s01-A41D1,Guesses a word from the first syllable.,,,AQ,The reader guesses before completing decoding.
@@ -183,9 +181,9 @@ s01-P2-words,Reads occupied for unoccupied.,,,AQ,The reader guesses before compl
 s01-P15-word,Reads obscure after seeing only the start.,,,AQ,The reader guesses before completing decoding.
 s01-P15-line,Guesses a different word about fading.,,,AQ,The reader guesses before completing decoding.
 s01-P15-spell,Writes obscurety.,,,AQ,The reader guesses before completing decoding.
-s01-P15,Chooses a focus about how to draw a map.,,,L,A claim has no relevant supporting detail.
-s01-P19,Chooses an opening about bringing food.,,,M,Unrelated ideas are put in one writing group.
-s01-P20,Chooses the note asking for neater handwriting.,,,Q,Revision merely recopies the draft.
+s01-P15,The children fill the paper with their own words.,,,C,Notices that they write and misses the space they leave.
+s01-P19,Maren decides each step of the move.,,,B,Gives Maren choices that the paragraph gives to others.
+s01-P20,Could you make your handwriting neater?,,,Q,"Picks a change in looks, so the action is still missing."
 s01-A28A7,I added a heading to decorate the page.,,,M,The formatting choice does not help the reader follow the evidence groups.
 s01-X23,Mom: He liked them hot.,,,F,A comparison describes only one instance.
 s01-X23,Dad grew them to sell.,,,B,An inference is unwarranted by the text.
@@ -210,16 +208,15 @@ s01-X34,Water stung my eye after Mom had show me how.,,,AU,A perfect verb lacks 
 s01-X34,Water jumps into my eye after Mom had shown me how.,,,AV,A past narrative shifts unintentionally to present.
 s01-X35,Maren let him explain.,,,Q,Revision merely recopies the draft.
 s01-X35,I fixed things with stuff.,,,O,A vague placeholder replaces a precise word.
-s01-X35b,I copied the line neatly.,,,Q,Revision merely recopies the draft.
-s01-X35b,It does stuff for the listener.,,,O,A vague placeholder replaces a precise word.
+s01-X35b,I copied the line neatly.,,,Q,"Names neat copying, not a detail or an effect."
 s01-X36,Reads as though the passage only says her shift is over.,,,AO,The reader cannot explain the passage's meaning.
 s01-X36,Rushes through the earlier and present times without separating the thoughts.,,,AP,Rushing removes meaningful phrase boundaries.
 s01-X37,The town bans children from the cupboard.,,,B,An inference is unwarranted by the text.
 s01-X37,The room is easy to use. Source: Broccoli.,,,L,A claim has no relevant supporting detail.
-s01-P25,and,,,AW,Correlative conjunctions are mismatched.
-s01-P26,"A, especially.",,,N,A transition expresses the wrong relationship.
-s01-P32,"B, a stranger brings a new stand.",,,U,A narrative ending has no preparation in prior events.
-s01-P35,"A, copy your opening in your neatest writing.",,,Q,Revision merely recopies the draft.
+s01-P25,Tray; and.,,,AW,Pairs either with and.
+s01-P26,"A, especially.",,,N,Uses a word that singles out a detail where the two wishes differ.
+s01-P32,"B, a stranger brings a new sign.",,,U,Nothing before it prepares for the stranger.
+s01-P35,"A, copy your opening in your neatest writing.",,,Q,Changes the look and still leaves the listener lost.
 s01-P37,"B, pick peas and eat from the bowl, marked as exact words from Peas.",,,A,A copied quotation changes the source's words.
 s01-P37,"C, exact words attributed to Radishes.",,,B,An inference is unwarranted by the text.
 s02-X42,The tree might eat the animal.,,,B,Error B in the RI.5.3 component. Apply only when the response shows this error.
@@ -855,108 +852,108 @@ s04-P156-1,"The federal account, the city account and the park notice.",,,V,Give
 s01-X2c,She knows the apartment will be permanent.,,,B,An inference is unwarranted by the text.
 s01-X10b,The crew had a rule against drinking.,,,B,An inference is unwarranted by the text.
 s01-X1S1,"baske, pilot",,,BB,A misspelling remains after reference checking.
-s01-X1S2,sun only.,,,AQ,The reader guesses before completing decoding.
+s01-X1S2,"be / long / ings, places where a person fits in.",,,I,Uses belong as fit in and skips the list of what a person has.
 s01-X2S1,"lemo, wagon",,,BB,A misspelling remains after reference checking.
-s01-X2S2,pas only.,,,AQ,The reader guesses before completing decoding.
+s01-X2S2,"veg / e / ta / ble, a kind of farm animal.",,,I,Takes only farm from the sentence and misses what this farm grows.
 s01-X3S1,"penci, music",,,BB,A misspelling remains after reference checking.
-s01-X3S2,but only.,,,AQ,The reader guesses before completing decoding.
+s01-X3S2,"man / ger, a person in charge.",,,AQ,Skips the weak middle beat.
 s01-X4S1,"ribbo, window",,,BB,A misspelling remains after reference checking.
-s01-X4S2,tel only.,,,AQ,The reader guesses before completing decoding.
+s01-X4S2,"break / a / ble, already in pieces.",,,J,Reads -able as finished. It means can be broken.
 s01-X5S1,"speake, silent",,,BB,A misspelling remains after reference checking.
-s01-X5S2,peb only.,,,AQ,The reader guesses before completing decoding.
+s01-X5S2,"mat / tress / es, small rugs for a floor.",,,I,Stops at mat and does not check the whole word in the moving scene.
 s01-X6S1,"decoratio, helicopter",,,BB,A misspelling remains after reference checking.
-s01-X6S2,dis only.,,,AQ,The reader guesses before completing decoding.
+s01-X6S2,"mem / ber / ship, a boat for a group.",,,J,Reads -ship as a boat. Here it means the state of being a member.
 s01-X7S1,"caterpilla, education",,,BB,A misspelling remains after reference checking.
-s01-X7S2,re only.,,,AQ,The reader guesses before completing decoding.
+s01-X7S2,"neigh / bor / hoods, people who live next door.",,,I,"Names the people, but Maren and Tal add places to a city."
 s01-X8S1,"elevato, operator",,,BB,A misspelling remains after reference checking.
-s01-X8S2,mis only.,,,AQ,The reader guesses before completing decoding.
+s01-X8S2,"au / to / mat / i / cal / ly, run by a machine.",,,K,Picks the machine sense. Pilar does the checking herself.
 s01-X10S1,"watermelo, discovery",,,BB,A misspelling remains after reference checking.
-s01-X10S2,re only.,,,AQ,The reader guesses before completing decoding.
+s01-X10S2,"im / me / di / ate / ly, after a long wait.",,,I,Uses Maren’s waiting as the meaning of how he might say yes.
 s01-X11S1,"unit, dignity",,,BB,A misspelling remains after reference checking.
-s01-X11S2,mo only.,,,AQ,The reader guesses before completing decoding.
+s01-X11S2,"pro / pos / al, a rule everyone must follow.",,,I,"The shelf idea still needs a decision, so it is not yet a rule."
 s01-X13S1,"abilit, quality",,,BB,A misspelling remains after reference checking.
-s01-X13S2,clar only.,,,AQ,The reader guesses before completing decoding.
+s01-X13S2,"sug / ges / tion, a final order.",,,I,The form is only going to the next meeting.
 s01-X14S1,"dignit, humidity",,,BB,A misspelling remains after reference checking.
-s01-X14S2,sim only.,,,AQ,The reader guesses before completing decoding.
+s01-X14S2,"re / spon / si / ble, able to answer a phone.",,,J,Uses answer from the root but not the job in the sentence.
 s01-X15S1,"qualit, purity",,,BB,A misspelling remains after reference checking.
-s01-X15S2,di only.,,,AQ,The reader guesses before completing decoding.
+s01-X15S2,"cor / rec / tions, the hours people worked.",,,I,"Names what is on the sheet, not the changes made to it."
 s01-X16S1,"politicia, comedian",,,BB,A misspelling remains after reference checking.
-s01-X16S2,cus only.,,,AQ,The reader guesses before completing decoding.
+s01-X16S2,"re / frig / a / tor, a cold box for food.",,,AQ,Drops the weak er beat.
 s01-X17S1,"musicia, guardian",,,BB,A misspelling remains after reference checking.
-s01-X17S2,pe only.,,,AQ,The reader guesses before completing decoding.
+s01-X17S2,"meas / ure / ment, a kind of ruler.",,,I,Names a tool. Jo’s dad is talking about checking a size again.
 s01-X18S1,"clinicia, magician",,,BB,A misspelling remains after reference checking.
-s01-X18S2,math only.,,,AQ,The reader guesses before completing decoding.
+s01-X18S2,"re / gard / less, only if they lived there long.",,,J,Misses -less. The length of time makes no difference.
 s01-X19S1,"libraria, politician",,,BB,A misspelling remains after reference checking.
-s01-X19S2,op only.,,,AQ,The reader guesses before completing decoding.
+s01-X19S2,"con / ver / sa / tion, a loud guess.",,,I,Takes one part of the talk for the whole word.
 s01-X20S1,"musicia, unity",,,BB,A misspelling remains after reference checking.
-s01-X20S2,vet only.,,,AQ,The reader guesses before completing decoding.
+s01-X20S2,"tem / po / rar / i / ly, for good.",,,I,A stone moved into place for a test does not hold a door for good.
 s01-X21S1,"initia, material",,,BB,A misspelling remains after reference checking.
-s01-X21S2,fi only.,,,AQ,The reader guesses before completing decoding.
+s01-X21S2,"rea / son / a / ble, easy to count.",,,I,"Uses the numbers in the scene, not the sense of the answers."
 s01-X23S1,"partia, facial",,,BB,A misspelling remains after reference checking.
-s01-X23S2,ter only.,,,AQ,The reader guesses before completing decoding.
+s01-X23S2,"trans / par / ent, piled up high.",,,I,"Pictures the shreds in the bowl and skips trans-, through."
 s01-X24S1,"socia, residential",,,BB,A misspelling remains after reference checking.
-s01-X24S2,pres only.,,,AQ,The reader guesses before completing decoding.
+s01-X24S2,"res / er / va / tion, something left over.",,,K,Thinks of saving food. The form saves shelf space.
 s01-X25S1,"socia, initial",,,BB,A misspelling remains after reference checking.
-s01-X25S2,ed only.,,,AQ,The reader guesses before completing decoding.
+s01-X25S2,"vol / un / teered, was ordered to stay.",,,I,The words “he himself” show that Ed offered.
 s01-X26S1,"impurit, insecurity",,,BB,A misspelling remains after reference checking.
-s01-X26S2,in only.,,,AQ,The reader guesses before completing decoding.
+s01-X26S2,"un / fold / ing, folding one more time.",,,J,Reads un- as again. It turns the action around.
 s01-X27S1,"inequalit, inability",,,BB,A misspelling remains after reference checking.
-s01-X27S2,un only.,,,AQ,The reader guesses before completing decoding.
+s01-X27S2,"dif / fer / ent / ly, in the same words again.",,,I,Misses that Maren changes what she had planned to ask.
 s01-X29S1,"unofficia, inactivity",,,BB,A misspelling remains after reference checking.
-s01-X29S2,im only.,,,AQ,The reader guesses before completing decoding.
+s01-X29S2,"un / wrapped, covered it with a towel.",,,J,"Drops the job of un-, which reverses wrap."
 s01-X30S1,"inequalit, unofficial",,,BB,A misspelling remains after reference checking.
-s01-X30S2,in only.,,,AQ,The reader guesses before completing decoding.
+s01-X30S2,"un / der / side, the inside.",,,I,"The part that lay on the ground is outside, at the bottom."
 s01-X31S1,"verdic, diction",,,BB,A misspelling remains after reference checking.
-s01-X31S2,pre only.,,,AQ,The reader guesses before completing decoding.
+s01-X31S2,"in / tro / duced, asked him to leave.",,,I,"Skips the name Amos, which shows what Mom told them."
 s01-X32S1,"predic, dictionary",,,BB,A misspelling remains after reference checking.
-s01-X32S2,dic only.,,,AQ,The reader guesses before completing decoding.
+s01-X32S2,"be / fore / hand, held in front of you.",,,J,Reads hand as a body part and misses the time of the meeting.
 s01-X34S1,"verdic, dictation",,,BB,A misspelling remains after reference checking.
-s01-X34S2,con only.,,,AQ,The reader guesses before completing decoding.
+s01-X34S2,"ex / cla / ma / tion, a question.",,,K,Mixes up two end marks.
 s01-X35S1,"dictat, contradict",,,BB,A misspelling remains after reference checking.
-s01-X35S2,pre only.,,,AQ,The reader guesses before completing decoding.
+s01-X35S2,"em / bar / rassed, proud of the drawing.",,,I,Skips that Tal drew the wet line by mistake.
 s01-X36S1,"prospec, suspect",,,BB,A misspelling remains after reference checking.
-s01-X36S2,in only.,,,AQ,The reader guesses before completing decoding.
+s01-X36S2,"rec / og / nized, drew it again.",,,J,"Uses again from re- but not know, the main idea of the word."
 s01-X37S1,"expec, inspection",,,BB,A misspelling remains after reference checking.
-s01-X37S2,re only.,,,AQ,The reader guesses before completing decoding.
+s01-X37S2,"o / ver / heard, did not listen.",,,J,Mixes this up with overlooked.
 s01-P1-open1,bicycle,,,BF,Unscored warm-up. Compare the marked part with the model and try again.
 s01-P1-open2,equal in honor and rights,,,A,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P1-open3,li,,,AQ,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P1-open3,bers,,,x,"Marks the second syllable, not the first."
 s01-P2-open1,shelter,,,BF,Unscored warm-up. Compare the marked part with the model and try again.
 s01-P2-open2,The pipes rattled the sound came in threes.,,,x,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P3-open1,day,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P3-open1,Minnesota,,,BF,Names the state they move to. Leon names the one they live in now.
 s01-P3-open2,After furniture,,,AP,Unscored warm-up. Compare the marked part with the model and try again.
 s01-P4-open1,Leon drew a knob he drew more.,,,x,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P4-open2,The one-word label is the message.,,,E,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P5-open1,The first i,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P4-open2,The one-word label is the message.,,,E,Takes the topic label for the whole message.
+s01-P5-open1,Purple: the le,,,BF,"Names the door he pictured, not what the wood gave him."
 s01-P5-open2,the club,,,I,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P6-open1,gard,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P6-open1,rack,,,x,Finds a small word that is not the base.
 s01-P6-open2,The line matches throughout.,,,A,Unscored warm-up. Compare the marked part with the model and try again.
 s01-P7-open1,Noor picked one root Leon put the others in the bowl.,,,x,Unscored warm-up. Compare the marked part with the model and try again.
 s01-P7-open2,Both details under pay.,,,D,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P8-open1,ear,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P8-open1,sing,,,x,Takes a letter from the base into the ending.
 s01-P8-open2,A third person,,,B,Unscored warm-up. Compare the marked part with the model and try again.
 s01-P10-open1,A bare article number.,,,L,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P10-open2,-ness,,,x,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P11-open1,The c alone,,,x,Unscored warm-up. Compare the marked part with the model and try again.
-s01-P11-open2,After Jo.,,,x,Unscored warm-up. Compare the marked part with the model and try again.
+s01-P10-open2,new,,,x,"Marks the base, not the prefix."
+s01-P11-open1,The l alone,,,x,Marks a consonant.
+s01-P11-open2,After Nia.,,,x,Cuts the first subject from its verb.
 s01-P13-open2,Copies a title only.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P13-open1,Only ty.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P13-open1,Only age.,,,x,"Marks the ending, not the part from store."
 s01-P14-open1,Maren looked for glue she found a screwdriver.,,,x,Unscored retrieval. Show the relevant part and check again.
 s01-P14-open2,Only the crayon.,,,x,Unscored retrieval. Show the relevant part and check again.
 s01-P15-open2,Only the word pilot.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P15-open1,Only y.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P16-open1,The final beat.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P15-open1,Only ss.,,,x,"Marks two letters, not the whole suffix."
+s01-P16-open1,The final beat.,,,x,Moves the stress to the end.
 s01-P16-open2,It names a reaction.,,,x,Unscored retrieval. Show the relevant part and check again.
 s01-P17-open1,Maren measured only the car.,,,x,Unscored retrieval. Show the relevant part and check again.
 s01-P17-open2,A model of a hall.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P18-open1,The first e only.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P18-open2,A comma after Ed.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P18-open1,The first o only.,,,x,"Marks one vowel, not the ending."
+s01-P18-open2,A comma after Ed.,,,AY,Cuts the opening clause apart.
 s01-P19-open1,Maren turns the handle and watched.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P19-open2,Changes are to were despite still being here now.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P20-open1,The ch in tech.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P20-open2,Points first to the new version.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P21-open1,Only n.,,,x,Unscored retrieval. Show the relevant part and check again.
-s01-P21-open2,Darken the letters.,,,x,Unscored retrieval. Show the relevant part and check again.
+s01-P19-open2,Marks only set of crates.,,,x,"Marks the object, not the time words."
+s01-P20-open1,The d and i at the start.,,,x,Marks letters that do not make the sound.
+s01-P20-open2,Points first to the new version.,,,x,Puts the change before the comment that led to it.
+s01-P21-open1,Only r.,,,x,Marks one letter of the ending.
+s01-P21-open2,Darken the letters.,,,Q,"Changes how it looks, not what it tells."
 s01-P13-talk1,The wheels.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
 s01-P13-talk2,To decorate the map.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
 s01-P14-talk1,The handle gets longer.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
@@ -975,26 +972,26 @@ s01-P20-talk1,Only the committee’s ideas.,,,x,Unscored discussion cue. Return 
 s01-P20-talk2,Only those present matter.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
 s01-P21-talk1,The cart beside the door in Beets.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
 s01-P21-talk2,Only the chapter numbers.,,,x,Unscored discussion cue. Return to the named passage and locate the action.
-s01-P23-cue1,Only l.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P23-cue1,Only l.,,,x,Marks one letter of the ending.
 s01-P23-cue2,Both names are written down.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P24-cue1,There were no chairs.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P24-cue2,They are long.,,,x,Unscored practice. Point back to the relevant feature and try again.
-s01-P25-cue1,-al.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P25-cue1,-ble.,,,x,Leaves a off the suffix.
 s01-P25-cue2,Only the setting.,,,x,Unscored practice. Point back to the relevant feature and try again.
-s01-P26-cue1,re,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P26-cue1,re,,,x,Circles the prefix.
 s01-P26-cue2,A word that only highlights one detail.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P27-cue1,Mom was waiting for a call.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P27-cue2,It is all stuff.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P29-cue1,She only wanted a ride.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P29-cue2,They both speak at the table.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P29-cue3,Carrots.,,,x,Unscored practice. Point back to the relevant feature and try again.
-s01-P30-cue1,ind-,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P30-cue1,ar-,,,x,Marks the first letters.
 s01-P30-cue2,The listener knows everything.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P30-cue3,Kira asks when they started.,,,x,Unscored practice. Point back to the relevant feature and try again.
-s01-P31-cue1,The last beat.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P31-cue1,The last beat.,,,x,Moves the stress to the ending.
 s01-P31-cue2,At every word equally.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P31-cue3,An interjection.,,,x,Unscored practice. Point back to the relevant feature and try again.
-s01-P31-cue4,After makes the actions simultaneous.,,,x,Unscored practice. Point back to the relevant feature and try again.
+s01-P31-cue4,"After Kira clears the drain, Amos carries crates.",,,T,"After puts one job second, but the scene has both going on."
 s01-P32-cue1,He pointed before opening his mouth.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P32-cue2,Someone suddenly helps.,,,x,Unscored practice. Point back to the relevant feature and try again.
 s01-P32-cue3,Rey waved.,,,x,Unscored practice. Point back to the relevant feature and try again.
@@ -1004,13 +1001,13 @@ s01-P34-cue3,The truck came before the clearing.,,,x,Unscored practice. Point ba
 s01-P24-cue3,Maren tightens the nut first.,,,x,Unscored retrieval. Model the missing step.
 s01-P25-cue3,Almost shut.,,,x,Unscored retrieval. Model the missing step.
 s01-P26-cue3,Maren is the dialogue.,,,x,Unscored retrieval. Model the missing step.
-s01-P27-cue3,Quotation marks alone.,,,x,Unscored retrieval. Model the missing step.
-s01-P35-cue1,pre and -al.,,,x,Unscored practice. Check the marked feature and try again.
+s01-P27-cue3,Quotation marks around both titles.,,,BA,Marks the whole book like a chapter.
+s01-P35-cue1,juris and -tion.,,,x,Marks the first part and skips the final ending.
 s01-P35-cue2,Clear.,,,x,Unscored practice. Check the marked feature and try again.
 s01-P36-cue1,A break inside a name.,,,x,Unscored practice. Check the marked feature and try again.
 s01-P36-cue2,She is waiting for a bus.,,,x,Unscored practice. Check the marked feature and try again.
-s01-P36-cue3,-ess.,,,x,Unscored practice. Check the marked feature and try again.
-s01-P37-cue1,One comma.,,,x,Unscored practice. Check the marked feature and try again.
+s01-P36-cue3,-ul.,,,x,Leaves f off the suffix.
+s01-P37-cue1,Mom asked who counts the time.,,,A,Changes her words and leaves out the marks.
 s01-P37-cue2,Maren went back a page and told her own version.,,,x,Unscored practice. Check the marked feature and try again.
 s02-X42S1,"biographie, biologists",,,AD,Check all letters and spoken parts.
 s02-X42S2,"bi only, no meaning.",,,AD,Check all letters and spoken parts.
