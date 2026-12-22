@@ -11,7 +11,7 @@ These three days close unit 5. On day 68 students answer the big question in wri
 
 **Before day 68.** Check that every Unit 5 folder holds River turn, A settlement at Giza, A procession detail and Local monuments. Mark yesterday's exit tickets and list the small group.
 
-**Before day 69.** Print one student page and one Evidence booklet for each student. Keep both out of sight until the assessment. Plan about three hours to score a class of thirty, because this is the piece of the unit that is scored in full.
+**Before day 69.** Print one student page and one Evidence booklet for each student. Keep both out of sight until the assessment. Plan about three and a quarter hours to score a class of thirty, because this is the piece of the unit that is scored in full.
 
 **Before day 70.** Sort the scored work into four groups: River, Society and belief, Achievements, and Kush and sources. Print the Repair guide and only the retry cards you need.
 

@@ -16,7 +16,7 @@ Shown means independently supported evidence. Shown with help means work complet
 
 | Item/component | Label | Access or content help | Next move/day |
 |---|---|---|---|
-| s04-X60-1, 1: An evidence-seeking question connects arrivals with people already living there; not copied from the lesson. | _____ | _____ | _____ |
+| s04-X60-1, 1: An evidence-seeking question connects arrivals with one named part of life for people already living there; not copied from the lesson. | _____ | _____ | _____ |
 | s04-X60-2, 1: Names another reader and a specific accuracy need. | _____ | _____ | _____ |
 | s04-X61-1, 1: Connects each record to a distinct contribution. | _____ | _____ | _____ |
 | s04-X62-1, 1: Audience inference rests on an inside clue. | _____ | _____ | _____ |
@@ -28,9 +28,9 @@ Shown means independently supported evidence. Shown with help means work complet
 | s04-X65-1, 1: Links the treasury or cargo clue to gaining wealth. | _____ | _____ | _____ |
 | s04-P66-6, Exit box. Multiple causes of population losses. | _____ | _____ | _____ |
 | s04-X66-1, 1: Draws the two parts in order: Guanahani to Cuba, then Cuba to the island that holds Haiti today. | _____ | _____ | _____ |
-| s04-X66-2, 1: Links the relocation order to separation from home or community, or loss of control over where they go; does not add feelings or a fulfilled return. | _____ | _____ | _____ |
+| s04-X66-2, 1: Links the relocation order to separation from home or community, or loss of control over where they go. A feeling added to that link does not count against it; a feeling alone is not enough. Does not claim that they returned home. | _____ | _____ | _____ |
 | s04-X67-1, 1: Names the added detail accurately; an addition is not independent confirmation. | _____ | _____ | _____ |
-| s04-X67-2, 1: Names the shared three-boat detail. Says no because of the stated copying; matching words alone are not proof of copying. | _____ | _____ | _____ |
+| s04-X67-2, 1: Names a shared detail (three boats, or the red shed). Says no because of the stated copying; matching words alone are not proof of copying. | _____ | _____ | _____ |
 | s04-P68-2, practice. Record cattle direction separately from wheat. | _____ | _____ | _____ |
 | s04-X68-1, 1: Links maize to an added food crop, without an equal-benefit claim. | _____ | _____ | _____ |
 | s04-X68-2, 1: Says Native people, or people in the Americas, became very ill or died from smallpox; does not say disease caused every loss. | _____ | _____ | _____ |
@@ -57,11 +57,13 @@ Shown means independently supported evidence. Shown with help means work complet
 | s04-E2a, 1: Identity, broad period (around 1000) and route; no first-people claim. | _____ | _____ | _____ |
 | s04-E2b, 1: Separates archaeological presence from later accounts, not pin as meeting proof. | _____ | _____ | _____ |
 | s04-E2c, 1: Location or identity limit; does not deny all encounters. | _____ | _____ | _____ |
-| s04-E3a, 1: Both routes in correct order/direction; separate record cells. | _____ | _____ | _____ |
+| s04-E3a, 1: Columbus's route in correct order and direction. | _____ | _____ | _____ |
+| s04-E3a, 2: Cartier's route in correct order and direction. | _____ | _____ | _____ |
 | s04-E3b, 1: Links Taíno people to the Caribbean arrival. | _____ | _____ | _____ |
 | s04-E3c, 1: Chooses resources, or wealth or gold, with the seek gold clue as reason; another aim needs specific support. | _____ | _____ | _____ |
 | s04-E3d, 1: Contrasts intended gain with sourced human consequence; never infers consent. | _____ | _____ | _____ |
-| s04-E4a, 1: Equal centuries; positions within 2 millimeters. Score historical placements and scale separately. | _____ | _____ | _____ |
+| s04-E4a, 1: Scale: equal centuries, ten centimeters each. | _____ | _____ | _____ |
+| s04-E4a, 2: 1492 and 1521 placed within 2 millimeters. | _____ | _____ | _____ |
 | s04-E4b, 1: 1515 origin, 1 centimeter per year; endpoint pairs within 5 millimeters. | _____ | _____ | _____ |
 | s04-E4c, 1: Shared interval, different activities/places; overlap does not prove cause. | _____ | _____ | _____ |
 | s04-E5a, 1: Uses document metadata, not later printing or adapter. | _____ | _____ | _____ |

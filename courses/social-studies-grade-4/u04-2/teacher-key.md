@@ -78,7 +78,7 @@ Accept equivalent accurate wording; separate language needs from content gaps.
   - Answer: Guanahani to Cuba, then to the island that holds Haiti today.
   - Wrong: The line skips Cuba. (error x, Missed stop; reread the travel note. Judge the route separately from what the child knows about people)
   - Wrong: The islands were empty. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **X66-2** asks: How could being taken to Spain affect where these people live or whom they live with?
+- **X66-2** asks: How could being taken to Spain affect where and with whom these people live?
   - Answer: Forced removal to Spain separates them from their island community. The order controls where they go.
   - Wrong: They chose a holiday. (error N, Predicted, untested. Judge evidence separately from spelling; permit dictation)
   - Wrong: No one lived there. (error C, Predicted, untested. Judge evidence separately from spelling; permit dictation)
@@ -106,8 +106,8 @@ Accept equivalent accurate wording; separate language needs from content gaps.
 - **X67-1** asks: Explain what Report B adds to Report A.
   - Answer: B adds watching families; A does not mention them.
   - Wrong: Every detail is confirmed because both are reports. (error B, Predicted, untested. Judge evidence separately from spelling; permit dictation)
-- **X67-2** asks: What do both reports say about the number of boats? Explain whether the reports independently confirm the landing.
-  - Answer: Both say three boats landed. No, they do not independently confirm it, because Report B copied Report A.
+- **X67-2** asks: What is one detail both reports give? Explain whether they independently confirm the landing.
+  - Answer: Both say three boats landed beside the red shed. No, they do not independently confirm it, because Report B copied Report A.
   - Wrong: Two printings confirm it independently. (error K, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P67-1** asks: Circle the original record in this origin chain.
   - Answer: The tide register.

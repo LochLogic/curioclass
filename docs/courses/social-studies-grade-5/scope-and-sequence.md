@@ -105,7 +105,7 @@ Days 113 to 126, weeks 23 to 26. Codes: MA.5.T5.2, MA.5.T5.4 to 6; D2.His.14, 17
 
 Causes weighed from the seceding states' own words (114 to 116), the war on a map and timeline (117), then emancipation and the amendments (118 to 120) and Reconstruction and its end (121 to 122), then a short history summarized (123). MA.5.T5.6a and 6b are taught in unit 9, as the frame sets.
 
-- End-of-unit assessment: day 125, every owned code: several causes and two outcomes, the leaders and battles, Lincoln's part, what the Proclamation and each amendment changed, a history's central claim summarized, and a claim. Respond: day 126.
+- End-of-unit assessment: day 125, every owned code: several causes and two outcomes, the leaders and battles, Lincoln's part, what the Proclamation and each amendment changed, a history's central claim summarized, and a claim. D1.1 is observed on day 113 (final six minutes), not on 125. Respond: day 126.
 - Candidates (Tennessee): the Freedmen's Bureau and freed people's schools, kept, day 121; the end of Reconstruction in 1877, kept, day 122.
 
 ## Unit 9. After Reconstruction: rights won and denied. "Why did winning rights in law not end the fight for them?"
@@ -114,7 +114,7 @@ Days 127 to 142, weeks 26 to 29. Codes: MA.5.T5.6a, MA.5.T5.6b, MA.5.T5.7, MA.5.
 
 Jim Crow and the communities that pushed back (128 to 130), women's suffrage (131 to 132), then the African American civil rights movement (133 to 135) before the movements it became a model for (136 to 139), so "model" means something when students reach it. The unit runs in time order through its core (128 to 135), then is movement-based (136 to 139): each movement goes on a parallel timeline, so students see the movements overlap rather than one ending before the next began.
 
-- End-of-unit assessment: day 141, every owned code and lettered part: life under Jim Crow and the communities that pushed back, women's rights work around the 14th and 15th Amendments, the 19th Amendment and who it left out, one movement modeled on another, and a claim on what changed and what stayed. Respond: day 142.
+- End-of-unit assessment: day 141, every owned code and lettered part: life under Jim Crow and the communities that pushed back, women's rights work around the 14th and 15th Amendments, the 19th Amendment and who it left out, one movement modeled on another, and a claim on what changed and what stayed. D1.1 is observed on day 127 (final six minutes), not on 141. Respond: day 142.
 - Candidate (Tennessee, the Great Migration): kept, inside day 130.
 
 ## Unit 10. Researching civil rights, then acting. "What does it take to win a right?"

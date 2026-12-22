@@ -126,7 +126,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **Care Z** Osiris judges. Anubis cares for the dead.
 
-**Care AA** For hoped-for continued life.
+**Care AA** The family hoped the person would live on after death, and believed the body was needed for that.
 
 **Care AK** Avoiding harm mattered to hoped-for judgment.
 
