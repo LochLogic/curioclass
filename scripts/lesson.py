@@ -2307,7 +2307,7 @@ SAID = re.compile(r'["\u201c]([^"\u201c\u201d\n]{8,160}\?)["\u201d]')
 KEY_MAX = 5
 
 
-def key_questions(d, exits, byid):
+def key_questions(d, exits, byid, goal=''):
     """Up to five questions for the top of the teacher page, in the day's own words: what the teacher asks aloud and the
     questions the day names, in order; tasks fill in only when there are fewer than three; the exit ticket's question
     last, whole. Nothing is written new."""
@@ -2330,7 +2330,7 @@ def key_questions(d, exits, byid):
                 if not i or i['check'] == 'exit' or len(stem(i)) > 180:
                     continue
                 q = plain(stem(i))
-            if warm and letters(q).strip() not in letters(d['head'].get('goal', '')):   # the day's main question may open it
+            if warm and letters(q).strip() not in letters(goal):   # the day's main question may open it
                 continue
             if re.search(r'\bA[.)] .*\bB[.)] ', q) or len(re.findall(r'[A-Za-z]{2,}', q)) < 3:   # a choice item, a bare sum
                 continue
@@ -2355,7 +2355,7 @@ def name_errors(text, names, unit='', start=0, first_day=False):
     def other(part):
         return (any(u != unit for u in re.findall(r'\b[Uu]nits? (\d+)', part))
                 or any(int(x) < start for x in re.findall(r'\b[Dd]ays? (\d+)', part))
-                or first_day and re.search(r'\breturn|yesterday|last unit|earlier unit', part, re.I))
+                or first_day and re.search(r'\breturn|yesterday|last unit|earlier unit|closing record', part, re.I))
     skip = {k for part in parts if other(part) for m in ERR_REF.finditer(part) for k in re.findall(r'\b[A-Z]\b', m[2])}
     out = []
     for part in parts:
@@ -2377,14 +2377,17 @@ def name_errors(text, names, unit='', start=0, first_day=False):
                 seen.add(k)
                 words = set(re.findall(r'[a-z]{5,}', what.lower()))
                 if len([w for w in words if w in near]) < min(2, len(words) or 1):   # the page may say it already
-                    say_it[k] = first_lower(re.split(r' instead of ', what)[0]).strip().rstrip('.')
-            if not say_it:
+                    short = first_lower(re.split(r' instead of |[:;] ', what)[0]).strip()
+                    short = re.sub(r'\.? (?:Correct|Wrong)$', '', short).rstrip('.')
+                    if len(short) <= 90 and 'not an error' not in what:   # a long one is read in the unit plan, not mid-lesson
+                        say_it[k] = short
+            if not say_it or re.match(r',? (?:and |or )?[A-Z] (?:to|through) [A-Z]\b', part[m.end():]):
                 return m[0]
             tail = m[3] or ''
             if len(letters) == 1:
                 what = say_it[letters[0]]
                 shut = part[m.end():m.end() + 1] == ')'
-                return m[1] + m[2] + tail + (': ' + what if inside and shut else ', ' + what + ',' if inside else ' (%s)' % what)
+                return m[1] + m[2] + tail + (': ' + what if inside and shut else ', ' + what + ('' if part[m.end():m.end() + 1] in ',;:.' else ',') if inside else ' (%s)' % what)
             if inside or tail:
                 return m[0]
             return m[1] + re.sub(r'\b[A-Z]\b', lambda k: '%s (%s)' % (k[0], say_it[k[0]]) if k[0] in say_it else k[0], m[2])
@@ -2542,7 +2545,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     side = branch_only(d, mine) if not end else set()
     errname = {e['letter']: err_name(e['error']) for e in errors if e['stretch'] == row['stretch']}
     top, last = header_table(d, row, parts, tt, side)
-    asks = key_questions(d, [i for i in mine if i['check'] == 'exit' and i.get('path', '') in ('', 'paper')], byid)
+    asks = key_questions(d, [i for i in mine if i['check'] == 'exit' and i.get('path', '') in ('', 'paper')], byid, row['goal'])
     if asks:
         top += '<h3>Key questions</h3><ol class="keyq">%s</ol>' % ''.join('<li>%s</li>' % html.escape(q) for q in asks)
     start = unit_start(days, row)
@@ -3985,11 +3988,15 @@ def self_test():
     for same in ('For error A, adds both sides, model. See error Z.', 'Watch errors A to C.', 'See unit 1 error A.',
                  'Return day 16 slips.\n\nFor error A model it.', 'Use unit 1 error A.\n### On your own\nError A is common.'):
         assert ne(same) == same, same
+    assert ne('Run it (error A, error B).') == 'Run it (error A, adds the sides, error B: skips zero).'
+    assert name_errors('For error A model.', {'A': '"It is so." Correct: check it.'}) == 'For error A ("It is so.") model.'
+    assert ne('Run it (error A: 27).') == 'Run it (error A, adds the sides: 27).'
     assert ne('Return the slips. For error A model it.', True) == 'Return the slips. For error A model it.'
     assert unit_start([{'day': str(n), 'stretch': s} for n, s in ((1, '1'), (2, 'C'), (3, '1'), (4, '1'))], {'day': '4', 'stretch': '1'}) == 3
-    kd = {'head': {'goal': 'See more.'}, 'blocks': [
+    kd = {'blocks': [
         (2, 'Warm-up', 'Say "What did we do last time?"'), (9, 'Teach', 'Ask "What do you see in here?" Do [[q1]] and [[x1]].')]}
     kx = {'check': 'exit', 'stem': 'Which one fits?'}
+    assert key_questions(kd, [], {}, 'What did we do last time?')[0] == 'What did we do last time?'
     assert key_questions(kd, [kx], {'q1': {'check': 'practice', 'stem': 'Sam has a ___ and a pot.'}, 'x1': kx}) == [
         'What do you see in here?', 'Sam has a ___ and a pot.', 'Exit ticket: Which one fits?']
     assert words('<style>.a{color:red} body p {font-size:14pt}</style>Hello there <b>friend</b>') == 3
