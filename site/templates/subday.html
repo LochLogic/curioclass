@@ -125,7 +125,7 @@
     <div class="ws-view">{{ sheet.html | safe }}</div>
     <div class="ws-view show-key sub-ws-key">
       <p class="eyebrow">Backup sheet, your copy with the answers · use it if the tool will not open</p>
-      <p class="sub-how">Copy the page before this one, one for each child: <b>{{ sheet.title }}</b>, {{ sheet.label }}, about {{ sheet.minutes }} minutes. You need: {{ sheet.materials }}. Read the directions out loud first.</p>
+      <p class="sub-how">Copy the sheet before this one (all of its pages), one for each child: <b>{{ sheet.title }}</b>, {{ sheet.label }}, about {{ sheet.minutes }} minutes. You need: {{ sheet.materials }}. Read the directions out loud first.</p>
       {{ sheet.html | safe }}
     </div>
     {% else %}
