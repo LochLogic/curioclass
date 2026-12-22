@@ -26,7 +26,7 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import lesson  # noqa: E402
 
 NOT_WORDS = re.compile(r'<(style|script|svg|pre|code)\b.*?</\1>|<!--.*?-->', re.S)
-END = r'(?:<strong>Ask\b|</p>(?!\s*<[uo]l>)|</li>|</td>|<br|\Z)'
+END = r'(?:<strong>Ask\b|</p>(?!\s*<[uo]l>)(?!\s*<p>(?:(?!</p>).)*\?(?:\s|</\w+>)*(?:<strong>\[(?:(?!</p>).)*\]</strong>\s*)?</p>)|</li>|</td>|<br|\Z)'
 FAULTS = (('"Ask." with no question', re.compile(r'<strong>Ask\.?</strong>[\s.]*(?=%s)' % END)),
           ('empty bracket', re.compile(r'\((?!(?:and|or)\))(?=[^()]*(?:and|or|,\s*,))\s*(?:(?:and|or)\b|[,;:]|\s)+\)|\(\s+(?:and|or)\b[^()]*\)')),
           ('layout code', re.compile(r'\{(?:sketch|work|small|tall)\}')),
@@ -131,6 +131,10 @@ def self_test():
     assert kinds('<p><strong>Ask.</strong> <strong>Ask.</strong></p>') == ['"Ask." with no question'] * 2
     assert not kinds('<p><strong>Ask.</strong></p> <ul> <li>How many?</li></ul>')      # the list holds the questions
     assert kinds('<p><strong>Ask.</strong> How many?</p>') == []
+    # the question may stand in the next paragraph; one that asks nothing there is still a fault (library K day 18)
+    assert kinds('<p><strong>Ask.</strong></p> <p><span class="q">What does the koala do?</span></p>') == []
+    assert kinds('<p><strong>Ask.</strong></p> <p>What does it eat? <strong>[Leaves. Accept a phrase.]</strong></p>') == []
+    assert kinds('<p><strong>Ask.</strong></p> <p>Read the page once.</p> <p>Why?</p>') == ['"Ask." with no question']
     assert kinds('<p>panels ( and -sum) back</p>') == ['empty bracket']
     assert kinds('<p>f(x) (and so on) () [ ] tick ( , ) a (or) b</p>') == []
     assert kinds('<p>{small}</p><style>p{margin:0}</style>') == ['layout code']
