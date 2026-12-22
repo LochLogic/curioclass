@@ -205,8 +205,6 @@ from_day,to_day,what,where,minutes,error,note
 100,101,s09-E2r,Groups: return and repair,2,,"Second shared round, takeoff and soft landing before crossing."
 100,101,s09-E2br,On your own,2,,"Third shared round, balance on a fresh line. Then retry."
 99,101,s09-E4,Groups: warm-up,4,,Use the last half minute of setup and first half minute of warm-up for contrast and signals. Then four minutes of F practice and paired retries.
-123,125,sC-E123-1 sC-E123-2 sC-E123-3 sC-E123-4 sC-E123-5 sC-E123-6,Groups,2,,Fifteen private eight-second reminders during movement. One priority per child across the six observations.
-124,125,sC-E124-1 sC-E124-2 sC-E124-3 sC-E124-4 sC-E124-5 sC-E124-6,Groups,2,,Fifteen private eight-second reminders during movement. One priority per child across the six observations.
 136,137,s13-X136,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
 137,138,s13-X137,Warm-up,6,,"Six private ten-second reminders and one five-minute moving repair for all. If 138 drops, return on 139."
 138,139,s13-X138,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Omit when folded.
@@ -215,9 +213,7 @@ from_day,to_day,what,where,minutes,error,note
 141,142,s13-X141,Warm-up,6,,"Six private ten-second reminders and one five-minute moving repair for all. If 142 drops, return on 143."
 142,143,s13-X142,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Omit when folded.
 143,144,s13-X143,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
-144,147,s13-X144,Groups: warm-up,3,,Thirty folded slips include check feedback and any day 144 observation. Six seconds each.
+144,147,s13-X144,Groups: warm-up,3,,Thirty folded slips include check feedback and any day 144 observation. Laid at each spot before class and opened on one signal. Private words only for children marked not yet seen, up to ten at 12 seconds each.
 145,147,s13-E1 s13-E2 s13-E3,Groups: return and repair,5,,First fifteen receive results with 144 in the opening. Begin the shared priority rounds. Continue by need in On your own.
 146,147,s13-E4 s13-E5 s13-E6,On your own,10,,Second fifteen receive results with 144 in the opening. Share all three rounds by need. Two further five-minute retries.
 147,148,s13-X147a s13-X147b s13-X147c s13-X147d s13-X147e s13-X147f s13-X147g s13-X147h s13-X147i s13-X147j s13-X147k,Warm-up,1,,Immediate private cue in closure for the six watched. Remind them while moving next day. Carry dance unscored.
-148,150,sC-E148-1 sC-E148-2 sC-E148-3 sC-E148-4 sC-E148-5 sC-E148-6 sC-E148-7 sC-E148-8 sC-E148-9 sC-E148-10,Groups,2,,One priority across ten calls. Fifteen private returns of eight seconds each during movement.
-149,150,sC-E149-1 sC-E149-2 sC-E149-3 sC-E149-4 sC-E149-5 sC-E149-6 sC-E149-7 sC-E149-8 sC-E149-9 sC-E149-10,Groups,2,,One priority across ten calls. Fifteen private returns of eight seconds each during movement.
