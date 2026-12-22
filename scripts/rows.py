@@ -16,6 +16,7 @@ through safe_write (a lock per file, a temp name per process); only the changed,
 changes, so every other line, its quoting and its line ending stay byte for byte. --dry-run prints the change and
 writes nothing. The ledger is never written here: it has its own command (scripts/ledger.py).
 """
+import contextlib
 import csv
 import io
 import os
@@ -202,9 +203,13 @@ def self_test():
     good = f.read_bytes()
     assert check(['c']) == 0
     f.write_bytes(good + b'x9,one, two,three\r\n')          # an unquoted comma: four cells under three columns
-    assert check(['c']) == 1, 'a row longer than the header passed'
+    with contextlib.redirect_stdout(io.StringIO()):         # the planted FAIL lines are not this repository's
+        long_row = check(['c'])
+    assert long_row == 1, 'a row longer than the header passed'
     f.write_bytes(good)
-    assert check(['no-such-course']) == 1, 'a check of no file passed'
+    with contextlib.redirect_stdout(io.StringIO()):
+        no_file = check(['no-such-course'])
+    assert no_file == 1, 'a check of no file passed'
     procs = [subprocess.Popen([sys.executable, __file__, '--race-worker', str(d), str(k)],
                               stdout=subprocess.DEVNULL) for k in range(5)]
     assert [p.wait() for p in procs] == [0] * 5
