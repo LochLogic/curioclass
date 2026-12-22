@@ -23,7 +23,7 @@ Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it hol
 
 The final reader is never the writer.
 
-1. Fix PR 1882, then PR 1881 (health).
+1. Check that PR 1882 and PR 1881 (health) merged; both had their gate findings fixed on 2026-12-22 about 12:30.
 2. Finish what is half done (the list in the next section).
 3. Test Sonnet 5.6 as the writer on science 7 section 3.2. An Opus 5.6 reader checks 3.1 and 3.2 the same way, not told who
    wrote either. Compare the faults found and the total tokens, fixes included.
@@ -44,8 +44,8 @@ Nothing on a `wip/` branch or marked "WIP, unread" has had a reader; do not merg
   every day of a course: keep only the rows really read); (3) `lint.py` counted "colours" inside a file path, and now
   skips full paths, as `us_spelling.py` already did. Next: see that its gate passes, then merge.
 - **J1, lesson pages with missing questions:** `lead/j1-publishing`, no pull request. Next step is at the end of STATE-J1.md.
-- **J4, lane work:** math landed (PR 1880). Health (PR 1881) conflicts with main and its last gate failed: read the
-  failing lines, merge main keeping both sides' rows. Then `lead/j4-sel` (no pull request), library 1410, PE 1580.
+- **J4, lane work:** math landed (PR 1880). Health (PR 1881) failed on one line, a quote mark saved as "?" in
+  `u09-1.md`; fixed 2026-12-22 about 12:30, main merged in cleanly, auto-merge on, new gate running (worktree `_work/j4h`). Then `lead/j4-sel` (no pull request), library 1410, PE 1580.
 - **J5, wrong facts:** `lead/j5-facts`, no pull request. The social studies 5 check ran; science 6 was stopped. New reads
   are due for social studies 5 section 7.2 with day 103, and science 6 section 4.2 with day 100.
 - **D1, science 7 section 3.1 (days 42 to 46):** read and passing on `unit/science-grade-7-u03`. It lands with the rest of
