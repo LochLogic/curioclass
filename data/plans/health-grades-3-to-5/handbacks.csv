@@ -1,0 +1,46 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1,On your own,2,A,E1 A/O. Private cue at opening. Reconnect the mural action to belonging. Whole class at 11 of 30.
+1,2,s01-X1r,On your own,,O,E1 A/O. Private cue at opening. Reconnect the mural action to belonging. Whole class at 11 of 30.
+2,3,s01-X2,On your own,2,C,E2 C/O. Private cue at opening. Garden cover reduces exposure. Give a benefit. Whole class at 11 of 30.
+3,4,s01-X3,Collection,1,L,E3 L/O. Return privately only after all assessment responses are collected.
+4,5,s01-E1,Exit ticket,3,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E2,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E3,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E4,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E5,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E5r,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E6,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E6r,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E7,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E8,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E8r,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E9,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E10,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E11,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E11r,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E12a,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E12ar,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E12b,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E12br,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E13,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E14,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,s01-E14r,Exit ticket,,,Private return at opening. One fresh attempt per child across all rows in three shared minutes. Reserve two minutes for day 5 evidence. Count once.
+4,5,Marked assessment and cue,Retrieval,1,,Return privately as the opening begins. Keep the retrieval prompt intact.
+5,6,s02-X5,On your own,2,A,Return face down at opening. Connect a plum display to a choice. One shared slot.
+6,7,s02-X6,On your own,2,B,Return face down at opening. Match egg and oats to group jobs. One shared slot.
+6,7,s02-X6,On your own,,F,Return face down at opening. Match egg and oats to group jobs. One shared slot.
+7,8,s02-X7,Partners,1,F,Return at opening. Compare reversed strips together in the last paired minute. Check this group first during independent revision.
+7,8,s02-X7,Partners,,H,Return at opening. Compare reversed strips together in the last paired minute. Check this group first during independent revision.
+8,9,s02-X8,Collection,2,A,"After all checks are in, revise the appeal, nicotine reason or air claim privately. One shared slot."
+8,9,s02-X8,Collection,,D,"After all checks are in, revise the appeal, nicotine reason or air claim privately. One shared slot."
+8,9,s02-X8,Collection,,E,"After all checks are in, revise the appeal, nicotine reason or air claim privately. One shared slot."
+8,9,s02-X8,Collection,,,Missing advice or supporting fact. Complete the missing part privately in the same shared slot after all checks are in.
+9,10,Marked unit 2 check,Retrieval,1,,Return privately with one cue. Keep the helper retrieval.
+9,10,s02-E1,Exit ticket,3,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+9,10,s02-E2,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+9,10,s02-E3,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+9,10,s02-E4,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+9,10,s02-E5,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+9,10,s02-E6,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+9,10,s02-E7,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
+9,10,s02-E8,Exit ticket,,,One fresh attempt across all items. Keep two minutes for E10. Count the three minutes once.
