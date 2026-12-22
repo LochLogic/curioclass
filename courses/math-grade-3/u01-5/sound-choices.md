@@ -46,5 +46,5 @@ teacher_note: Keep sealed for day 21. Print the graph separately from the studen
 <rect x="112" y="86" width="108" height="23" fill="#bbb" stroke="#111"/>
 <text x="4" y="140">Chess</text>
 <rect x="112" y="123" width="432" height="23" fill="#bbb" stroke="#111"/>
-<text x="328" y="214" text-anchor="middle">Clubs</text>
+<text x="328" y="214" text-anchor="middle">Children</text>
 </svg>

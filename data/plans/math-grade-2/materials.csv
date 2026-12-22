@@ -389,7 +389,7 @@ exchange pieces,74,74 75 76 77 78 84,student folder,pair,"courses/math-grade-2/u
 place mats,76,76 77 78 79 80 84,student folder,student,courses/math-grade-2/u05-1/place-mats.md. Prints on its side at actual size. Use paper; hand-copy when no printer is available.
 whole hundred cards,75,75,student folder,pair,courses/math-grade-2/u05-1/whole-hundred-cards.md. Use paper; hand-copy when no printer is available.
 intact zero cards,77,77 78,student folder,pair,courses/math-grade-2/u05-1/intact-zero-cards.md. Use paper; hand-copy when no printer is available.
-folded value cards,78,78 79 80,student folder,pair,courses/math-grade-2/u05-1/folded-value-cards.md. Print at actual size. Use paper; hand-copy when no printer is available.
+folded value cards,78,78 79 80,student folder,child,courses/math-grade-2/u05-1/folded-value-cards.md. Print at actual size. Use paper; hand-copy when no printer is available.
 prerequisite pictures,74,74,student folder,student,courses/math-grade-2/u05-1/prerequisite-pictures.md. Use paper; hand-copy when no printer is available.
 prerequisite retry pictures,76,76,student folder,student,courses/math-grade-2/u05-1/prerequisite-retry-pictures.md. Use paper; hand-copy when no printer is available.
 mixed fact slips,74,74 75 76 77 78 79 80 81 82 83 84 85 86 87 88,student folder,student,courses/math-grade-2/u05-1/mixed-fact-slips.md. Use paper; hand-copy when no printer is available.
@@ -713,5 +713,5 @@ calculation exit box and ticket,146,146,private folder,child,"courses/math-grade
 representation exit box and ticket,147,147,private folder,child,"courses/math-grade-2/u08-3/year-measure.md, courses/math-grade-2/u08-3/year-pictures.md, courses/math-grade-2/u08-3/year-cuts.md, courses/math-grade-2/u08-3/year-exit-147.md. Individual paper."
 large paper counters,147,147,response folders,child,Adult cuts a fresh set from scrap paper for the saved vote chart. Draw dots if needed.
 year-end reading directions,144,144 145 146 147,teacher folder,room,courses/math-grade-2/u08-3/year-directions.md. Read from this copy while children mark their papers.
-place retry slips,77,77 78,section folder,class,"courses/math-grade-2/u05-1/place-retry-slips.md. Ten copies, more if more than ten children need the retry. Use paper; hand-copy when no printer is available."
+place retry slips,77,77 78,section folder,class,"courses/math-grade-2/u05-1/place-retry-slips.md. Thirty copies, one a child. Use paper; hand-copy when no printer is available."
 extra hundred grids,75,75 76 77 78 84 112,student folder,pair,"courses/math-grade-2/u05-1/hundred-grids.md. Four 10 cm grids a sheet; print at actual size. 15 sheets a class on day 75, 12 more on day 112. Clip and keep with the exchange pieces. Use paper; hand-copy when no printer is available."
