@@ -44,3 +44,176 @@ from_day,to_day,what,where,minutes,error,note
 13,14,s01-X13b,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
 13,14,s01-X13c,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
 13,14,s01-X13d,Warm-up,0,,One shared minute. Give a private reminder during the opening space and stop activity. Keep original marks.
+14,15,s02-X14,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+14,15,s02-P14-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+14,15,s02-P14-2,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+15,16,s02-X15a,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+15,16,s02-X15b,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+15,16,s02-P15-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+16,17,s02-X16,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+17,18,s02-X17,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+17,18,s02-P17-1,Warm-up,0,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+18,19,s02-X18,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+19,20,s02-X19,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+20,21,s02-X20,Warm-up,3,,"Shared moving retry. Cue the six privately and coach all. If shortened, use the next retained warm-up."
+21,22,s02-X21,Warm-up,3,,Return the finish only. Save assessment feedback for after all checks.
+21,23,s02-E4,Groups,3,,One private cue during marching for all four records. Retry by cue without changing marks.
+21,23,s02-E2,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+22,23,s02-E3,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+22,23,s02-E1a,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+22,23,s02-E1b,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+22,23,s02-E1c,Groups,0,,One private cue during marching for all four records. Retry by cue without changing marks.
+23,24,s02-X23a,Warm-up,1,,Remind set 3 privately during opening movement. No new score.
+23,24,s02-X23b,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
+23,24,s02-X23c,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
+23,24,s02-X23d,Warm-up,0,,Remind set 3 privately during opening movement. No new score.
+24,25,s03-X24a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+24,25,s03-X24b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+25,26,s03-X25a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+25,26,s03-X25b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+26,27,s03-X26,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+27,28,s03-X27,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+28,29,s03-X28,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+29,30,s03-X29,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+30,31,s03-X30a,Warm-up,1,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+30,31,s03-X30b,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+30,31,s03-X30c,Warm-up,0,,One shared minute for six private cues during steps. All retry. Use the next retained warm-up on the short path.
+31,32,s03-X31a,assessment,1,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,32,s03-X31b,assessment,0,,Groups 1 to 3 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,33,s03-X31a,assessment,1,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,33,s03-X31b,assessment,0,,Groups 4 to 6 only. Share reset time after all responses. For late answers give feedback after the closure turn.
+31,34,s03-E4a,Groups,3,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+31,34,s03-E4b,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+31,34,s03-E4c,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+31,34,s03-E4d,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+32,34,s03-E1a,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+32,34,s03-E2a,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+32,34,s03-E3a1,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+32,34,s03-E3a2,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E1b,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E2b,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E3b1,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+33,34,s03-E3b2,Groups,0,,"One shared three-minute return during stepping. Give one private cue per child across all parts, then retry by cue."
+34,35,s03-X34a,Warm-up,1,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+34,35,s03-X34b,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+34,35,s03-X34c,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+34,35,s03-X34d,Warm-up,0,,Shared private reminder for six during equipment recall. Keep retry notes separate.
+35,36,s04-X35,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+36,37,s04-X36,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+37,38,s04-X37,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+38,39,s04-X38a,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+38,39,s04-X38b,Warm-up,0,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+39,40,s04-X39,Warm-up,1,,"One shared minute for six private cues. Everyone retries. If day 38 drops, return day 37 on day 39."
+40,42,s04-E6,Groups,3,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40a,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40b,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40d,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+40,42,s04-X40c,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E1,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E2,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E3,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E4,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+41,42,s04-E5,Groups,0,,One shared three-minute return for all six tasks. One private priority cue per child after all responses. Retry in the matching round.
+42,43,s04-X42a,Warm-up,1,,One minute shared by six private reminders during movement. Carry unscored.
+42,43,s04-X42b,Warm-up,0,,One minute shared by six private reminders during movement. Carry unscored.
+42,43,s04-X42c,Warm-up,0,,One minute shared by six private reminders during movement. Carry unscored.
+43,45,sC-E43-1 sC-E43-2 sC-E43-3 sC-E43-4 sC-E43-5 sC-E43-6 sC-E43-7 sC-E43-8 sC-E43-9,Groups,2,,One private cue per child across these observations. Three groups of five at eight seconds each while stepping.
+44,45,sC-E44-1 sC-E44-2 sC-E44-3 sC-E44-4 sC-E44-5 sC-E44-6 sC-E44-7 sC-E44-8 sC-E44-9,Groups,2,,One private cue per child across these observations. Three groups of five at eight seconds each while stepping.
+46,47,s05-X46,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 47 drops, return on 48."
+47,48,s05-X47,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+48,49,s05-X48,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 49 drops, return on 50."
+48,59,s05-E8,Groups,3,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+49,50,s05-X49,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+50,51,s05-X50,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+51,52,s05-X51,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+52,53,s05-X52,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+53,54,s05-X53,Warm-up,1,,"Six private reminders at ten seconds each during steps. Everyone retries. If 54 drops, return on 55."
+54,55,s05-X54,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+55,56,s05-X55,Warm-up,1,,Six private reminders at ten seconds each during steps. Everyone retries. 
+55,59,s05-E7,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+56,59,s05-E2,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E3,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E1,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E4,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E5,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+57,59,s05-E6,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E3r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E1r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E4r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E5r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+58,59,s05-E6r,Groups,0,,"One shared return with item 8. Six groups of five, six seconds per child for one private priority cue. Retry in practice."
+59,60,s05-X59a,Warm-up,1,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59b,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59c,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59d,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59e,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+59,60,s05-X59f,Warm-up,0,,"Six private reminders during opening steps, ten seconds each. Only the assigned variant."
+60,61,s06-X60,Warm-up,1,,Six ten-second private cues during movement. Everyone retries.
+61,62,s06-X61,Warm-up,1,,Six ten-second private cues during movement. Everyone retries.
+62,63,s06-X62a,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Share the minute across both rows. If 63 drops return on 64.
+62,63,s06-X62b,Warm-up,0,,Six ten-second private cues during movement. Everyone retries. Share the minute across both rows. If 63 drops return on 64.
+63,64,s06-X63,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Offer another comparison for no change.
+64,65,s06-X64,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Revisit after fresh movement.
+65,66,s06-X65,Warm-up,1,,Six ten-second private cues during movement. Everyone retries. Use the first minute of the five-minute stop review.
+65,67,s06-E3a,Groups,3,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E1,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E3b,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E2a,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E2b,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+66,67,s06-E2c,Groups,0,,"One priority cue across all evidence in three minutes, six groups of five. Hear pending reports before related feedback. Retry in the assigned round."
+67,68,s06-X67a,Warm-up,1,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
+67,68,s06-X67b,Warm-up,0,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
+67,68,s06-X67c,Warm-up,0,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
+67,68,s06-X67d,Warm-up,0,,"Only the assigned retry. Six private reminders during opening movement, ten seconds each across variants."
+68,70,sC-E68-1 sC-E68-2 sC-E68-3 sC-E68-4 sC-E68-5 sC-E68-6 sC-E68-7 sC-E68-8 sC-E68-9 sC-E68-10 sC-E68-11 sC-E68-12,Groups,2,,One private priority across the observed items only. Fifteen children at eight seconds each. Leave the two unused early options blank.
+69,70,sC-E69-1 sC-E69-2 sC-E69-3 sC-E69-4 sC-E69-5 sC-E69-6 sC-E69-7 sC-E69-8 sC-E69-9 sC-E69-10 sC-E69-11 sC-E69-12,Groups,2,,One private priority across the observed items only. Fifteen children at eight seconds each. Leave the two unused early options blank.
+71,72,s07-X71,Warm-up,3,,Six private cues and posture retry. Return on 73 if 72 drops.
+72,73,s07-X72,Warm-up,3,,Six private cues and a sensation retry.
+73,74,s07-X73a s07-X73b,Warm-up,3,,Return tempo and effects separately. G follows here and B during On your own. Move to 75 if 74 drops.
+74,75,s07-X74,Warm-up,3,,Six cues in motion and a fresh exchange.
+75,76,s07-X75a s07-X75b,Warm-up,3,,Return both prompts together. Move to 77 if 76 drops.
+76,77,s07-X76,Warm-up,3,,Six reminders and a fresh description.
+77,78,s07-X77,Warm-up,3,,Use an anonymous contrast and new gesture for all. No slip identification.
+78,79,s07-X78,Warm-up,5,,Six short cues inside one combined landing repair. One focus per child.
+78,80,s07-E4,Groups: review stations,0,E,Return conduct within the same private cue round as day 79. Rehearse after pending replies.
+79,80,s07-E1 s07-E2 s07-E3,Groups: review stations,5,,"One private priority across all evidence during review, ten seconds each for thirty. Hear pending replies before help. Finish delayed cues during the last stations or final waves."
+80,90,s07-X80,Groups: return and repair,0,,Unscored kindergarten closure. A recalled travel cue can be acknowledged within the existing private travel retry. No separate return or new assessment.
+81,82,s08-X81,Warm-up,3,,Six private ten-second cues and a fresh try for all. Change trail.
+82,83,s08-X82,Warm-up,3,,Six private ten-second cues and a fresh try for all. Rebuild step-hop. If 83 drops return on 84.
+83,84,s08-X83,Warm-up,3,,Six private ten-second cues and a fresh try for all. Scan a broad bend.
+84,85,s08-X84 s08-X84-2,Warm-up,3,,Six private ten-second cues and a fresh try for all. Vary level and heading.
+85,86,s08-X85 s08-X85-2,Warm-up,3,,Six private ten-second cues and a fresh try for all. Name hand height. If 86 drops return on 87.
+86,87,s08-X86 s08-X86-2,Warm-up,3,,Six private ten-second cues and a fresh try for all. Use a new destination.
+87,88,s08-X87 s08-X87-2 s08-X87-3,Warm-up,2,,Six private ten-second cues and a fresh try for all. Return plans privately before conduct.
+88,89,s08-X88 s08-X88-2,Warm-up,5,,Six private ten-second cues and a fresh try for all. Separate patterns and recall.
+88,90,s08-E5,Groups: return and repair,5,,Second round. One priority across conduct and travel. Give the original adjustment after missing replies.
+89,90,s08-E1,Groups: return and repair,5,,First round for patterns and changes. Use the second round for spacing with conduct.
+89,90,s08-E2 s08-E3 s08-E4,On your own,5,,"Third round after private makeup replies. One priority, then fresh try."
+90,91,s08-X90a s08-X90b,Warm-up,1,,During the fork and follow recall give six private ten-second reminders across variants. Everyone retries one cue while walking or holding a shape.
+91,92,s09-X91,Warm-up,5,,Six ten-second private cues during opening steps. One five-minute repair for A or B. Everyone retries.
+92,93,s09-X92,Warm-up,5,,Six ten-second private cues during opening steps. One five-minute repair for A. Everyone retries. If 93 drops return on 94.
+93,94,s09-X93,Warm-up,5,,Six ten-second private cues during opening steps. One five-minute repair for A or B. Everyone retries.
+94,95,s09-X94,Warm-up,5,,"Six ten-second private cues during opening steps. One five-minute repair for C, G or D. Everyone retries. If 95 drops return on 96."
+95,96,s09-X95,Warm-up,5,,Six ten-second private cues during opening steps. One five-minute repair for D or J. Everyone retries.
+96,97,s09-X96,Warm-up,5,,Six ten-second private cues during opening steps. One five-minute repair for H or I. Everyone retries.
+97,98,s09-X97,Warm-up,5,,Six ten-second private cues during opening steps. One five-minute repair for A or B. Everyone retries. For D use the flat station instead.
+98,99,s09-X98,Warm-up,5,,Six ten-second private cues during opening steps. One five-minute repair for A or B. Everyone retries. End coaching before checks.
+99,101,s09-E1 s09-E3,Groups: return and repair,3,,"First round, shifts and pressure. Share the same five minutes across forms. Give one private priority cue."
+99,101,s09-E2,Groups: return and repair,2,,"Second shared round, takeoff and soft landing before crossing."
+99,101,s09-E2b,On your own,2,,"Third shared round, balance on a fresh line. Then retry."
+100,101,s09-E1r s09-E3r,Groups: return and repair,3,,"First round, shifts and pressure. Share the same five minutes across forms. Give one private priority cue."
+100,101,s09-E2r,Groups: return and repair,2,,"Second shared round, takeoff and soft landing before crossing."
+100,101,s09-E2br,On your own,2,,"Third shared round, balance on a fresh line. Then retry."
+99,101,s09-E4,Groups: warm-up,4,,Use the last half minute of setup and first half minute of warm-up for contrast and signals. Then four minutes of F practice and paired retries.
+136,137,s13-X136,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+137,138,s13-X137,Warm-up,6,,"Six private ten-second reminders and one five-minute moving repair for all. If 138 drops, return on 139."
+138,139,s13-X138,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Omit when folded.
+139,140,s13-X139,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+140,141,s13-X140,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+141,142,s13-X141,Warm-up,6,,"Six private ten-second reminders and one five-minute moving repair for all. If 142 drops, return on 143."
+142,143,s13-X142,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Omit when folded.
+143,144,s13-X143,Warm-up,6,,Six private ten-second reminders and one five-minute moving repair for all. Retry without help.
+144,147,s13-X144,Groups: warm-up,3,,Thirty folded slips include check feedback and any day 144 observation. Laid beside each spot before class and opened on one signal. Private words only for children marked not yet seen. Up to ten at 12 seconds each.
+145,147,s13-E1 s13-E2 s13-E3,Groups: return and repair,5,,First fifteen receive results with 144 in the opening. Begin the shared priority rounds. Continue by need in On your own.
+146,147,s13-E4 s13-E5 s13-E6,On your own,10,,Second fifteen receive results with 144 in the opening. Share all three rounds by need. Two further five-minute retries.
+147,148,s13-X147a s13-X147b s13-X147c s13-X147d s13-X147e s13-X147f s13-X147g s13-X147h s13-X147i s13-X147j s13-X147k,Warm-up,1,,Immediate private cue in closure for the six watched. Remind them while moving next day. Carry dance unscored.
