@@ -11,10 +11,10 @@ teacher_note: Give during Editing after the unrelated practice. Collect the orig
 
 **Look back**
 
-Use *Waiting Beneath the Leaves*. Mark each place you check.
+Use Isa’s story. Mark each place you check.
 
-- Part 1: the title, the first sentence, Carmen’s arrival, the first pair of sounds, the bench and the bottle.
-- Part 2: the drop and the stem.
+- Part 1: the title, the first sentence, the guide’s arrival, the first pair of sounds, the bench and the bottle.
+- Part 2: the sentences about the stem.
 
 **Lines to finish and edit**
 
@@ -22,7 +22,7 @@ Use *Waiting Beneath the Leaves*. Mark each place you check.
 
 **Line 2.** ________ ______________ a ______________ struck a dry stem didnt it.
 
-**Line 3.** In ______________ beneath the ______________ Isa says The stem gave a ______________ wooden knock.
+**Line 3.** In ______________ Beneath the ______________ Isa says The stem gave a ______________ wooden knock.
 
 **Edit here**
 

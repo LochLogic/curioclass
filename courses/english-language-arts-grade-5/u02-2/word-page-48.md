@@ -24,7 +24,7 @@ We marked the patch’s microhabitat, the small place where its beetles lived.
 
    ______________________________________________
 
-3. Tell what microhabitat means in the last sentence. Which place ending July’s first paragraph fits it?
+3. Tell what microhabitat means in the last sentence. Which place named at the end of July’s first paragraph fits it?
 
    ______________________________________________
 
