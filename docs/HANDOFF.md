@@ -10,6 +10,25 @@ which is stale, fix it and say so.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`). How to make a change that reaches past one day: [CHANGES.md](CHANGES.md).
 
+## Started early, 2026-12-22 morning (read before starting the push)
+
+Work stopped about 09:25 MST, before the reset. State notes: `S:/CurioClass/_scratch/curriculum-2026-12-22/STATE-*.md`.
+Nothing on a `wip/` branch or marked "WIP, unread" has had a reader; do not merge it before one.
+
+- **This branch, PR 1882** (auto-merge on): reads and key fixes for the courses worked on 2026-12-22.
+- **J1, lesson pages with missing questions:** `lead/j1-publishing`, no pull request. Next step is at the end of STATE-J1.md.
+- **J4, lane work:** math landed (PR 1880). Health (PR 1881) conflicts with main and its last gate failed: read the
+  failing lines, merge main keeping both sides' rows. Then `lead/j4-sel` (no pull request), library 1410, PE 1580.
+- **J5, wrong facts:** `lead/j5-facts`, no pull request. The social studies 5 check ran; science 6 was stopped. New reads
+  are due for social studies 5 section 7.2 with day 103, and science 6 section 4.2 with day 100.
+- **D1, science 7 section 3.1 (days 42 to 46):** read and passing on `unit/science-grade-7-u03`. It lands with the rest of
+  unit 3, because the course gate fails while days 47 to 66 have no items.
+- **D2, world geography section 5.4 (days 68 to 70):** `unit/world-geography-and-ancient-civilizations-i-u05`, unmerged.
+- **World geography test lengths:** `unit/world-geography-i-test-lengths`. Units 4 and 7 are cut to fit but unread; unit 5
+  stopped part way (last commit).
+- **Half-done key fixes:** `wip/key-fixes-2026-12-22` has social studies 4 units 1, 2 and 4, computer science
+  kindergarten, and the first science 4 plan edits. English language arts 3 keys were not changed.
+
 ## State now (re-baselined 2026-12-21, after the burn)
 
 The 2026-12-16 state is [reviews/handoff-history-2026-12-16.md](reviews/handoff-history-2026-12-16.md); older dated entries are in [reviews/handoff-history-2026-12-02.md](reviews/handoff-history-2026-12-02.md) and
