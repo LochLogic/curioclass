@@ -2,26 +2,23 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:96
 RIPPLE: none
 
-The caption no longer says slow. “Moved along little by little” was taught as the meaning of slow the day before, and “quickly” in the first line gives the contrast. A child who followed can say “slowly.”
+The last pull is now told as "little by little", so the child must turn a heard description into slowly.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| d096.md:42 and :60, u04-1.md:55 | SOFT | "Little by little" is not used before the exit. A newcomer can still reach the answer because the line sets it against "quickly". | In a later pass, mime "little by little" once with the box in Partners, away from the sled. |
 
-Counts: 0 FIRM, 0 SOFT
+**Counts:** FIRM 0, SOFT 1.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Minutes 5+6+8+5+6 = 30. Six at 45 s plus 90 s = 6. “Little by little” is taught at S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u04-1/d095.md:30 (“Mime slow, moving little by little, and fast, moving quickly”). scene96 draws both pulls alike, so the picture gives no speed clue; the words carry it. The home exit, the section plan line, the items.csv answer, steps and samples, and wrongs.csv all agree with the day page.
+**Checked:** scene96.md drawing: the same sled at the left and then the right in both rows, with no speed marks, so the picture does not hand over the answer. Minutes: 6 voices at 45 seconds plus 90 seconds is 6. The plan, home part and data agree (wrong 333, error O).
 
-| Exit | Taught or practised (file:line) | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| X96 | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u04-1/d095.md:30 and S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u04-1/d096.md:30,34 | Lines 42 and 60, scene96, motion cards (cleared). “Quickly” is said only of the first pull; “slow” is not said. |
+| s04-X96 | d096.md:30 sorts slow and fast by ear; :34 "We pulled the box slowly" | The line says "quickly" for the first pull only. "Slowly" is not spoken at the exit; hands stay still. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:96": {"courses/english-language-development-grades-k-to-2/u04-1/d096.md": "aae5ffe15752973c"}} -->

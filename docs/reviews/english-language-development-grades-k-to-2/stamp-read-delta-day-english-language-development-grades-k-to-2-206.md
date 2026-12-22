@@ -2,26 +2,24 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:206
 RIPPLE: none
 
-The Ali and Paz sources now give events without the time words or the lesson. Three actions can be linked with first, then, at the end, and slowing down is the lesson the Paz scene supports.
+The drawing story now shows the fix and its result without stating a lesson, and the bare detail is marked as not yet.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 0 SOFT
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Minutes 3+6+6+12+3 = 30. Exit 1 + 1.5 + 0.5 = 3. The home exit, the section plan line, the items.csv answer, steps and samples, and wrongs.csv all agree with the day page.
+**Checked:** Minutes: 1 for cues, 90 seconds for marks or two voices, half a minute to collect, 3 in all, inside the exit time. u08-1.md:88 and :90, home part and data agree (wrongs 646 to 648).
 
-| Exit | Taught or practised (file:line) | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| R206a, R206b | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u08-1/d206.md:29,35 | Lines 45 and 63, frames hidden. No time word in the Ali line. “One line at a time” is what Paz did, not the lesson; the key marks it alone as not yet. |
+| s08-R206a | d206.md:29 repairs first, next, last with Ana | The line runs three acts together with no time words. Repeating it is not yet. |
+| s08-R206b | d206.md:35 adds the thought after an action | "One line at a time" is heard, and alone it is error B. The lesson, going slowly, is not said. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:206": {"courses/english-language-development-grades-k-to-2/u08-1/d206.md": "1f588f6d30f8940e"}} -->

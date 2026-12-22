@@ -2,34 +2,24 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:83
 RIPPLE: none
 
-Two lines changed. The sort after class now includes E and L in chart work, which matches the section's chart group and the two added turns. The home talk part now includes the echo and because turns. Both are right and fit their minutes. The file matches the packet.
+The day now names both added turns with their seconds, in the same order as the days on each side.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/english-language-development-grades-k-to-2/u03-1/d083.md:38 | SOFT | "Name one day for the echo" leaves out the weather. The child must return the weather the teacher said. | "say one day with its weather for the echo (8 seconds)" |
-| courses/english-language-development-grades-k-to-2/u03-1/d083.md:58 to 60 | SOFT | The home part lists the two new turns, but gives words and an expected answer only for the three dates. A parent has to find the rest on day 84's page. | After line 60 add: "Then say one day with its weather and ask for it back. Last, ask what we should do on one day, with because." |
-| data/plans/english-language-development-grades-k-to-2/days.csv:84 (day 83) | SOFT | The shows field lists T and N but not We and Wf, though the ten heard today take all four. | Add s03-We and s03-Wf to the talk tasks in the day 83 shows field, if one item may be listed on two days. |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 3 SOFT.
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
+**For the layer above:** None.
 
-s03.md:61 tags a wrong source in I3 as C, and this page sorts it under details (C, D). See the unit 3 report.
+**For the lower layers:** None.
 
-## For the lower layers
+**Checked:** Visit arithmetic: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten children = 20 minutes. Whole day 2 + 7 + 20 + 1 = 30. The error letters sorted at d083.md:44 include E and L, which the two added turns can show. s03.md:64 has the new Explain row; days.csv agrees.
 
-None. This is a day.
-
-## Checked
-
-- Day: 2 + 7 + 20 + 1 = 30.
-- Listening: 1.5 + 3 x 1.5 + 1 = 7.
-- Visit: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten in 20 minutes. Each visitor keeps 18 minutes to draft.
-- After class: 30 x 40 seconds = 20 minutes.
-- At home: 8 + 5 + 17 = 30. One child's four turns take about 2 minutes of the 5.
-- Error letters A, B, I / C, D / E, F, H, J, L all exist in errors.csv and sit in the matching section groups.
-- Listening choices match the unit: seedling, living plant growing leaves, jug and lamp. Weather: schoolyard, windy, both move.
-- Teacher words in the day: 309, limit 450.
+| Exit | Taught | Not copyable |
+|---|---|---|
+| s03-We | d067.md:30, :34 and :42 say one part and hand it straight back | This is an echo turn by design. The scored part is giving back the right day's weather in words, and the strip carries dates only. |
+| s03-Wf | d068.md:30 to :46 join a choice to a reason with because; coat and shade choices at :38 | Frames are down, the strip has pictures and dates, and the adult gives no choice or reason. The rehearsed coat and shade choices are not asked for. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:83": {"courses/english-language-development-grades-k-to-2/u03-1/d083.md": "fb46bf73bb8b9b8b"}} -->

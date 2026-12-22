@@ -2,26 +2,23 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:34
 RIPPLE: none
 
-The leaf print story now asks for Kit’s last move. The story gives Kit one move (press) and Rae the later one (hang up), so a child who tracks one friend can answer. “Rae hung the print up” is the natural wrong answer and is keyed so.
+The exit question now asks for Kit's last move, and the answer has to be picked out of four sentences and two named children. The day, home part, plan, items and wrongs all carry the same story and question.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 0 SOFT
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Minutes 5+6+3+8+5+3 = 30. Print drawing shows three separate leaf scenes with no names or order marks. The home exit, the section plan line, the items.csv answer, steps and samples, and wrongs.csv all agree with the day page.
+**Checked:** print.md drawing: three separate scenes, one child with a leaf, one pressing it on paper, one with the finished print. u02-1.md:53 and :188 agree. Minutes: 45 seconds for the passage plus two voices at 45 seconds is 2:15 of 3. items.csv and wrongs.csv rows (wrongs 98 and 99) name Rae's move and the wrong actor, both error K.
 
-| Exit | Taught or practised (file:line) | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| X34 | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u02-1/d034.md:30-36 | Lines 46 and 61 (read-aloud), print picture. The story states the action because recall is the skill; the choice between two friends is left to the child. |
+| s02-X34 | d034.md:30 and :38 follow one named actor through a story and separate closing turns; :42 matches a name to the move | Heard passage gives both children's moves with equal weight; the last sentence belongs to Rae, so repeating the end is wrong. Nothing on the student page. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:34": {"courses/english-language-development-grades-k-to-2/u02-1/d034.md": "d20f60bcf35e37b1"}} -->

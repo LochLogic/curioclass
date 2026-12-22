@@ -2984,3 +2984,6 @@ lanes", "The lanes") and ENGINES.md.
   written"): keeps the 2026-12-09 wait. The other open picks in the combined tools study (lead/push-tools) are not answered.
 - **Math grade 2 unit 1 stays held** (Cory, 2026-12-22): until the teacher reader answers on the second draft; her
   comments may come in over the next few days (later.csv L213).
+- **An answer given away fails a page read** (the lead, 2026-12-22): carries the key-read bar of 2026-12-08 into page
+  reads (AGENTS.md, "What a read fails on"). SEL K to 2 and a health K to 2 sample had passed page reads with it, and
+  most side subjects have had no blind key read to catch it.

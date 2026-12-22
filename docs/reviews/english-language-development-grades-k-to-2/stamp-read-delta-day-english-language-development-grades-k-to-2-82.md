@@ -2,33 +2,24 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:82
 RIPPLE: none
 
-One line changed: the teacher now prepares the day 84 directions as well as day 83's, because the echo and reason turns come from day 84. That is right and matches the visit list on the same page. The file matches the packet.
+The two short talk turns on echo and reason now sit inside the same two minute visit, and the seconds still add up.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| courses/english-language-development-grades-k-to-2/u03-1/d082.md:10 | SOFT | The page now uses day 84 directions, but leans_on lists only d083.md. | Add "; courses/english-language-development-grades-k-to-2/u03-1/d084.md" at the end of leans_on. |
-| courses/english-language-development-grades-k-to-2/u03-1/d082.md:9 | SOFT | The print line still names only day 83 listening directions, so the day 84 page can be missed at the table. | "Prepare visit strips, day 83 listening directions and the day 84 echo and because prompts." |
-| courses/english-language-development-grades-k-to-2/u03-1/d082.md:40 | SOFT | "Day 84 echo turn 8" does not say that the teacher first speaks one day with its weather. That is only on day 84's page. | "day 84 echo turn, saying one day with its weather first, 8" |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 3 SOFT.
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
+**For the layer above:** None.
 
-s03.md:123 says the first ten are heard on T and N. This page rightly has all four turns.
+**For the lower layers:** None. (s03.md:123 still lists only T and N for this day; noted on the unit report.)
 
-## For the lower layers
+**Checked:** Visit arithmetic: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten children = 20 minutes. Day 82: four visits in Partners (8 minutes) and six in On your own (12). Same seconds in d083.md:38, d084.md:28, u03-1.md:426 and s03.md:95. scene82.md: three porches (sun, rain, wind), then a windy yard with a bent tree and a flying sheet. days.csv carries the Narrate and Explain codes.
 
-None. This is a day.
-
-## Checked
-
-- Day: 1 + 1 + 13 + 12 + 3 = 30.
-- Table: 1.5 for two readings + 3 marks in 3.5 = 5, then 8 minutes for four visits. Six more visits in 12. Ten in all.
-- Visit: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds.
-- Each table pair loses 4 of 20 minutes: 8 + 5 + 3 = 16 left.
-- Exit: 1 minute to point + 2 x 45 seconds + 30 seconds = 3.
-- Teacher words in the day: 299, limit 450.
-- The first ten hear the text out of earshot of the other twenty. days.csv row 82 lists both classroom codes heard at the visits.
+| Exit | Taught | Not copyable |
+|---|---|---|
+| s03-We | d067.md:30, :34 and :42 say one part and hand it straight back | This is an echo turn by design. The scored part is giving back the right day's weather in words, and the strip carries dates only. |
+| s03-Wf | d068.md:30 to :46 join a choice to a reason with because; coat and shade choices at :38 | Frames are down, the strip has pictures and dates, and the adult gives no choice or reason. The rehearsed coat and shade choices are not asked for. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:82": {"courses/english-language-development-grades-k-to-2/u03-1/d082.md": "9a2ea502cc1fffed"}} -->

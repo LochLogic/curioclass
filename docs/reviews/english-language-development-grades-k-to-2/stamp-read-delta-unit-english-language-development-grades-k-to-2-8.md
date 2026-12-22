@@ -2,22 +2,19 @@ STATUS: PASS
 Line: delta unit:english-language-development-grades-k-to-2:8
 RIPPLE: none
 
-The new prompts for check items 1 to 6 ask for the same evidence as before, and each can be answered from what is read and shown.
+The day 204 prompts are shorter and match the section and data. The criteria are still told before each turn.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| S:/CurioClass/_work/push-side/data/plans/english-language-development-grades-k-to-2/days.csv:205 | SOFT | The note still says “seen” or “not yet” where the plan now says shown or not yet seen. | Use “shown” and “not yet seen” in the notes. |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 1 SOFT
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Visit 10+50+10+25+25 = 120 s. Day 203: 1+5+1+20+3 = 30. Day 204: 7+1+20+2 = 30. Day 205: 3+20+5+2 = 30. Rows 62 to 64 checked against the item list.
+**Checked:** s08.md:62 to :64 against u08-1.md:25 to :31, d204.md:24 to :34 and items s08-I1 to I6. The order key 3, 1, 2 is right for the mixed pictures. The day tells the three finished parts and time words before the paper turn, as the unit asks.
 
 <!-- read-kind delta -->
 <!-- read-hashes {"unit:english-language-development-grades-k-to-2:8": {"docs/courses/english-language-development-grades-k-to-2/s08.md": "26d491875e4b5bb6"}} -->

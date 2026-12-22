@@ -2,26 +2,24 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:77
 RIPPLE: none
 
-The line “This plant needs the light” is gone. The child still sees the beam on the leaves and hears “The lamp shines on the leaves.” Light as a plant need was taught on days 73 to 76, so the answer is reachable and no longer read out. The rail is no longer named on the weather route.
+The lamp line now states only what is seen, so the child must turn light on leaves into a need. The weather route now points the eye and does not name the rail. The child can answer it by naming or pointing.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u03-1/d077.md:42 (weather route) | SOFT | The teacher no longer names the rail. A child may not have the word and will say “on the stairs.” | Add after the cue: “Accept ‘on the stairs’ or a point with ‘there.’” |
+| d077.md:42 and items.csv:195 (s03-AltX77a) | SOFT | The key asks for "On the stair rail." The word rail was met on day 75 as a picture but is not retaught here, and the plan says any corresponding sign counts. | Add to the key: "Accept pointing to the rail or any clear name for it, such as bar or stairs." |
 
-Counts: 0 FIRM, 1 SOFT
+**Counts:** FIRM 0, SOFT 1.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Minutes 2+4+8+5+11 = 30. Six turns at 45 s fit in six minutes. scene77 shows a lamp, two beam lines and a leaf. sky77 shows one ray landing on the rail. The sky77 teacher note matches line 42.
+**Checked:** sky77.md drawing: a sun with one long ray ending just above the slanted rail of a short stair; teacher note says not to name the rail. scene77.md: a lamp with two beams reaching a leaf of a potted plant. Minutes: 6 voices at 45 seconds is 4:30 inside 6, then 5 on paper, 11 in all. u03-1.md:81, :137 and :344 agree with the data (wrong 218, error M).
 
-| Exit | Taught or practised (file:line) | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| X77a, X77b, AltX77a, AltX77b | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u03-1/d077.md:30,34; light as a need S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u03-1/d075.md:30 | Lines 42, 44, 62, scene77, sky77 note. No line says the plant needs light and none names the rail. |
+| s03-X77a, X77b | d077.md:30 completes "Our plant needs water" and describes the sun's light; :34 matches facts to photos | The lamp line says "shines on the leaves", never needs. Maps and models are away. |
+| s03-AltX77a, b | d075.md:44 sorts pool and rail pictures by sun; d077.md:26 touches a sky sign and a ground detail | The cue is "Look where the light lands." The rail is not named. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:77": {"courses/english-language-development-grades-k-to-2/u03-1/d077.md": "73148a91956b8f5a"}} -->

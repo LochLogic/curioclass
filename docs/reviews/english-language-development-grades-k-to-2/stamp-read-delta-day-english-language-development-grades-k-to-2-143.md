@@ -2,26 +2,23 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:143
 RIPPLE: none
 
-Fresh read after the last edit. One home line moved: “Your child touches that part.” It now points back to the flat face or the point just named. The exit is unchanged and still has one answer, the cylinder.
+The home practice no longer builds the curved and flat pair that the exit asks for.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 0 SOFT
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Minutes 5+5+3+8+5+4 = 30. Exit 1 + 2 + 1 = 4. Home line at d143.md:62. Day page, u06-1.md:68 and items.csv s06-X143 agree. Models sheet shows a cube, a sphere and a cylinder with no names.
+**Checked:** scene-143.md drawing: a cube, a ball and an upright cylinder with its round top showing. There is no cone, so only one picture has both a curved part and a flat face. Minutes: 1 + 2 + 1 = 4. u06-1.md:68, home part and data agree (wrongs 460 and 461).
 
-| Exit | Taught or practised (file:line) | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| X143 | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u06-1/d143.md:30,38 | Lines 46 and 64, Models sheet, tray (cleared). No shape name is said or printed. |
+| s06-X143 | d143.md:30 strokes each part of cylinder, cone, sphere and cube; :34 finds a face | The two clues never name the shape. Examples are cleared. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:143": {"courses/english-language-development-grades-k-to-2/u06-1/d143.md": "e3282fe596c21f96"}} -->

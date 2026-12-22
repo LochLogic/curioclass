@@ -107,7 +107,10 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
 - **What a read fails on.** FIRM is a hard fault only: unsafe, wrong content or key, a part that cannot run in its
   minutes, a claim the ledger or source does not support, files of the layer read that contradict each other or
   the layer above, or a ladder gap. A weaker exit, an exit passable by pointing, or taste is SOFT and never fails a
-  read (Cory, 2026-12-01).
+  read (Cory, 2026-12-01). An answer given away is FIRM in a page read too, as in a key read (Lemay, 2026-12-08): the
+  scored answer was just said in the scene line, the stem or a cause already named, or is printed on something the
+  child holds. Reading a picture, retelling or acting out is the skill itself and passes. The final reader lists each
+  scored question with where it is taught and where they looked for its answer.
 - **Layers align up** (Lemay, 2026-12-03). The progression is the top; frame, scope and sequence, unit plans and days
   align up to it in that order. A read of a layer may consider the layers below but never fails it for disagreeing
   with them: that disagreement is the lower page's fault, listed for its own read, and a fix changes the lower page,

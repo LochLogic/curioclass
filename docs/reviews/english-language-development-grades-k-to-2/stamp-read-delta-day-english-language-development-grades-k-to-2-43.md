@@ -2,26 +2,23 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:43
 RIPPLE: none
 
-The visitor now says only what was heard. The missing place is no longer hinted, and the full view shows the gap at top left, so a child can still add it.
+The puppet no longer says what it is missing, so the child must see the gap and work out what the listener needs. All copies agree.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | none | No findings. | None. |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 0 SOFT
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Minutes 5+5+8+5+7 = 30. Six turns at 45 s = 4.5 minutes. The corner drawing shows the gap at top left and has no label. The home exit, the section plan line, the items.csv answer, steps and samples, and wrongs.csv all agree with the day page.
+**Checked:** corner.md drawing: a three by three grid, every square gray but the open white one at top left; it carries no words. tile.md shows only a turning tile and a close gap. Minutes: 6 voices at 45 seconds is 4:30 of 7. u02-1.md:71 and :299 agree with items.csv and wrongs.csv (wrong 112, error N).
 
-| Exit | Taught or practised (file:line) | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| X43 | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u02-1/d043.md:30,34 | Lines 42 and 57, folded wider view (unmarked), puppet line. None names the gap or says why it helps. |
+| s02-X43 | d043.md:30 asks what the visitor could not see and adds where room was made; :34 adds a detail for a puppet who saw nothing | The puppet says only that the tile turned and fit. The place is seen in the wider view and never named; the reason is not spoken anywhere. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:43": {"courses/english-language-development-grades-k-to-2/u02-1/d043.md": "b9d4c6f2a12b0bbf"}} -->

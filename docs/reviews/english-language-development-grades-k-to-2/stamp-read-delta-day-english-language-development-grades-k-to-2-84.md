@@ -2,35 +2,24 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:84
 RIPPLE: none
 
-Two lines changed. Feedback now opens only after all four oral turns, and the sort now covers the chart errors E, F, H, J and L. Both are right and match the opener and the section. The file matches the packet. One matching row (Wf in items.csv) has a sample that is looser than its own answer. It predates this change and the day page does not repeat it, so I list it as SOFT.
+The day hears the last ten on all four turns and opens feedback only after all four, as the opener and record now say.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| data/plans/english-language-development-grades-k-to-2/items.csv:212 (s03-Wf) | SOFT | The levels 1 and 2 sample counts "Umbrella, pointing to rain" as shown. The answer asks for a choice joined with because, and because is what the item checks. | Change the sample to "Umbrella because rain, pointing to rain. / Umbrella, pointing to sun." |
-| courses/english-language-development-grades-k-to-2/u03-1/d084.md:38 | SOFT | The topic group lists only error A. The last ten give T today, and starting with "it" is error I. | "for topics (errors A, I)" |
-| courses/english-language-development-grades-k-to-2/u03-1/d084.md:28 | SOFT | "The ten heard on days 82 and 83" reads as one group of ten. It was ten each day. | "The twenty heard on days 82 and 83 took We and Wf at their visits." |
-| data/plans/english-language-development-grades-k-to-2/handbacks.csv:88 | SOFT | The note still says feedback comes "after both oral tasks". This page now says all four oral turns. | "Private written feedback after all four oral turns. Revise before scoring." |
+| none | - | No finding. | - |
 
-Counts: 0 FIRM, 4 SOFT.
+**Counts:** FIRM 0, SOFT 0.
 
-## For the layer above
+**For the layer above:** None.
 
-s03.md field 6 has no row for L, which this page sorts by. The section and errors.csv define it.
+**For the lower layers:** None.
 
-## For the lower layers
+**Checked:** Visit arithmetic: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten children = 20 minutes. d084.md:28 and :30, u03-1/record.md and u03-1/opener.md:47 agree. s03.md:68 and :69 hold both keys, and wrongs 234 and 235 match them (L and E).
 
-None. This is a day.
-
-## Checked
-
-- Day: 2 + 20 + 6 + 2 = 30.
-- Visit: 10 + 40 + 5 + 35 + 8 + 12 + 10 = 120 seconds, ten in 20 minutes. 10 + 10 + 10 = 30 children, each once.
-- Late visitors: the five revision minutes fit in the 6-minute Finish.
-- Scribing: 6 x 45 seconds = 4.5 minutes, leaving 1.5 for switches.
-- After class: 30 x 30 seconds = 15 minutes.
-- At home: 5 + 15 + 10 = 30, and the talk visit is skipped if done.
-- Chart letters E, F, H, J, L match day 83 and the section's chart group.
-- Teacher words in the day: 322, limit 450.
+| Exit | Taught | Not copyable |
+|---|---|---|
+| s03-We | d067.md:30, :34 and :42 say one part and hand it straight back | This is an echo turn by design. The scored part is giving back the right day's weather in words, and the strip carries dates only. |
+| s03-Wf | d068.md:30 to :46 join a choice to a reason with because; coat and shade choices at :38 | Frames are down, the strip has pictures and dates, and the adult gives no choice or reason. The rehearsed coat and shade choices are not asked for. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:84": {"courses/english-language-development-grades-k-to-2/u03-1/d084.md": "9421e1ed690b3baf"}} -->

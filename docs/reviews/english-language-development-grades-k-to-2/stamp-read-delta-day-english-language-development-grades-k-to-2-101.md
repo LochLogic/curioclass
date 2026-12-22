@@ -2,26 +2,23 @@ STATUS: PASS
 Line: delta day:english-language-development-grades-k-to-2:101
 RIPPLE: none
 
-The record now names the flat end and the fold, not sun and shade. The drawing shows the folded end in shade and the flat end lit, so the child joins the two and says “in the sun” or “the sunny end.”
+The heard record gives both ends of the mat, one warmer and one cooler, and the child must pick the right one and tell the light there. A repeat of "the flat end" now brings a follow-up question, so an echo is not the whole of the evidence. It passes.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u04-1/d101.md:42; S:/CurioClass/_work/push-side/data/plans/english-language-development-grades-k-to-2/items.csv:304 | SOFT | “The flat end” can be echoed from the read line and is accepted. The aim is to say where from a heard record, so this is not firm, but it does not show the sun and shade words the day practised. | Add to the key: “If the child says only ‘the flat end,’ ask ‘What was the light like there?’ and note both answers.” |
+| d101.md:42, items.csv:304, u04-1.md:65 | SOFT | "The flat end" is spoken just before the question and also stands first in the key. The follow-up catches an echo, but "note both answers" does not say how to mark a child who cannot answer it. | Replace "and note both answers" with "Mark shown when the child tells the sunny light there. The flat end alone is not yet shown." in all three places. In items.csv also drop "Flat end," from the start of the key. |
 
-Counts: 0 FIRM, 1 SOFT
+**Counts:** FIRM 0, SOFT 1.
 
-## For the layer above
-Nothing.
+**For the layer above:** None.
 
-## For the lower layers
-Nothing.
+**For the lower layers:** None.
 
-## Checked
-Minutes 5+6+8+5+6 = 30. Rendered scene101: folded left end in shade, flat right end in light. The home exit, the section plan line, the items.csv answer, steps and samples, and wrongs.csv all agree with the day page.
+**Checked:** scene101.md drawing: a mat whose left end is folded over in gray shade and whose right end lies flat and yellow under the sun. Minutes: 6 voices at 45 seconds plus 90 seconds is 6. Day, home part, plan and data carry the same words (wrong 338, error B).
 
-| Exit | Taught or practised (file:line) | Not copyable: places looked |
+| Exit | Taught | Not copyable |
 |---|---|---|
-| X101 | S:/CurioClass/_work/push-side/courses/english-language-development-grades-k-to-2/u04-1/d101.md:30,34 | Lines 42 and 60, scene101. The words sun and shade are not read; “the flat end” is read and can be echoed (see the SOFT row). |
+| s04-X101 | d101.md:30 and :34 pair sun with warm and shade with cool | Both ends are heard with equal weight. The sun and the light at the flat end are seen, not said. |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:english-language-development-grades-k-to-2:101": {"courses/english-language-development-grades-k-to-2/u04-1/d101.md": "38ccbb505b320bfe"}} -->
