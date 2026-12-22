@@ -4,18 +4,18 @@ course: english-language-arts-grade-6
 unit: 1.6
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold for day 21 Exit ticket. Print one half slip per student. Collect the first response.
+teacher_note: Release only in Exit ticket on day 21. Use the large-print or accessible copy of the same words.
 ---
-# From home to the exhibition
+# Day 21 exit ticket
+
+Name: ____________________________    Date: ______________
 
 (1) I wrote the question at home.
 
 (2) I showed it at the exhibition the following afternoon.
 
-How would you join the events in a scene using different cues for time and place?
+**W.6.3c.** How would you join the events in a scene using different cues for time and place?
 
-____________________________________________________________________________
-
-____________________________________________________________________________
-
-____________________________________________________________________________
+| Your scene |
+|---|
+| <br><br><br><br><br><br><br><br><br><br><br><br><br><br>&nbsp; |
