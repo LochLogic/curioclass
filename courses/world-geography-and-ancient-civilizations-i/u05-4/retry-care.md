@@ -7,7 +7,7 @@ credit: ours
 ---
 # Retry Care
 
-In a funerary text made for a man named Nu, the speaker says he has not caused anyone pain. The text is addressed to the gods who judge the dead. Another account says that caring for a body was linked to hopes for life after death. Two of the gods were Osiris and Anubis.
+In a funerary text made for a man named Nu, the speaker says he has not caused anyone pain. The text is addressed to the gods who judge the dead. Another account says that caring for a body was linked to hopes for life after death. Osiris and Anubis both appear in Egyptian accounts of death.
 
 After University College London, Book of the Dead 125A, and Harvard Giza Project.
 
@@ -19,7 +19,7 @@ After University College London, Book of the Dead 125A, and Harvard Giza Project
 
 **Z** How were the jobs of Osiris and Anubis different?
 
-**AA** Why did people take care of a body after death?
+**AA** Why would losing the body worry a family?
 
 **AK** Why might a person want to say this after death?
 

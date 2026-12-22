@@ -17,13 +17,13 @@ A deceased person (someone who died) denies dishonest measuring before divine ju
 
 Curio Class, after Book of the Dead 125A.
 
-**Timeline.** Out of order.
+**Timeline.** Both columns are out of order. A card does not match the kingdom beside it.
 
 | Dated cards | Kingdoms |
 |---|---|
-| About 1300 BCE. A large temple is built. | New Kingdom, 1530 to 1070 BCE |
-| About 2500 BCE. Pyramids are built at Giza. | Old Kingdom, 2660 to 2160 BCE |
-| About 1850 BCE. Canals bring more land into farming. | Middle Kingdom, 2040 to 1640 BCE |
+| About 1300 BCE. A large temple is built. | Middle Kingdom, 2040 to 1640 BCE |
+| About 2500 BCE. Pyramids are built at Giza. | New Kingdom, 1530 to 1070 BCE |
+| About 1850 BCE. Canals bring more land into farming. | Old Kingdom, 2660 to 2160 BCE |
 
 | | Earliest | Next | Latest |
 |---|---|---|---|
@@ -73,6 +73,6 @@ a. remains of homes and work • b. what builders in Kush made to honor someone 
 | | Who made it? | When? | Where? | For whom? | Why? |
 |---|---|---|---|---|---|
 | The ancient painting | <br><br><br> |  | Thebes, in Huy’s tomb | **I** Tomb visitors |  |
-| Wilkinson's copy | <br><br><br> |  | **U** | Museum visitors |  |
+| The modern copy | <br><br><br> |  | **U** | Museum visitors |  |
 | The remains of the town | <br><br><br> |  | Hamadab, Sudan | Not made for readers |  |
-| Babiker's report | <br><br><br> |  | **U** | **I** Researchers |  |
+| The modern report | <br><br><br> |  | **U** | **I** Researchers |  |
