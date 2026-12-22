@@ -9,7 +9,7 @@ credit: ours
 
 ## How the days run
 
-This section closes the unit. Day 63 joins six body systems into one class model of Ari, and then students model a new cell alone. Day 64 asks for a written argument about a fox. Day 65 asks for models of three new materials. Day 66 hands everything back to be fixed. The three assessed tasks are called items 3, 4 and 2, in that order. Each one is scored once and held until day 66, so its answers are never discussed before then. Each score has its own boxes in the Unit 3 class record.
+This section closes the unit. Day 63 joins six body systems into one class model of Ari, and then students model a new cell alone. Day 64 asks for a written argument about a fox. Day 65 asks for models of three new materials. Day 66 hands everything back to be fixed. The three assessed tasks are called items 3, 4 and 2, in that order. Each one is scored once and held until day 66, so the teacher does not go over its answers before then. On day 64 students share only which record helped them. Each score has its own boxes in the Unit 3 class record.
 
 ## What the model explains
 
