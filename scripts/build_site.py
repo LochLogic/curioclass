@@ -876,17 +876,17 @@ BASIS = {'pd-1930': 'Public domain in the United States (first published {year})
          'us-gov': 'A work of the U.S. government, in the public domain.'}
 GLOSS = re.compile(r'\{([^{}|\n]+)\|([^{}\n]+)\}')
 lib_sources = {s['key']: s for s in read('library/sources.csv')}
+import library_sw  # noqa: E402  data/library/stories-sw-credits.csv
+sw_credits = library_sw.load_credits()   # stops the build on a blank or missing book credit
 
 
 def lib_story(r, collection):
     g = r['grades'].lower()
     s = dict(r, collection=collection, grades=g, fit=expand(g), url=f'/library/{r["id"]}/', shelf=KIND_SHELF.get(r['kind']),
              band=next(b for b in bands if expand(g)[0] in bands[b]['grade_list']), ready=False, meta={})
-    if 'sw_id' in r:  # StoryWeaver: names and blurb come from the saved export
-        sw = LIB / '_sources' / 'storyweaver' / f'{r["sw_id"]}.json'
-        book = json.loads(sw.read_text(encoding='utf-8')) if sw.exists() else {}
-        s.update(author=book.get('authors') or r['publisher'], summary=' '.join(book.get('description', '').split()),
-                 credit=f'{r["license"]}. Published by {r["publisher"]} on StoryWeaver.', source_url=book.get('url', ''))
+    if 'sw_id' in r:  # StoryWeaver: names come from the committed credit table; the blurb is the story's own story.json
+        c = sw_credits[r['id']]
+        s.update(author=c['author'], credit=library_sw.credit_line(c), source_url=c['link'])
     else:
         src = lib_sources[r['source']]
         s['credit'] = BASIS.get(src['basis'], src['license'] + '.').format(year=src['year'])
