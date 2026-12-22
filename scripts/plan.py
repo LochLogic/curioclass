@@ -610,8 +610,10 @@ def cross_day(course, days, items, materials, last, fails, notes):
         for n in (a, b):
             if not exists(n):
                 fails.append('%s: day %d is not a day of the course' % (lab, n))
-        if b <= a:
+        if b < a:
             fails.append('%s: to_day %d is not later than from_day %d' % (lab, b, a))
+        elif b == a:
+            fails += same_day_failures(lab, h, parse(a), byid)
         if h['minutes'] and not h['minutes'].isdigit():
             fails.append('%s: minutes "%s" is not a whole number' % (lab, h['minutes']))
         d = parse(b)
@@ -1491,6 +1493,17 @@ def defects():
         print('made at: ' + ', '.join('%s %d' % kv for kv in sorted(made.items())))
 
 
+def same_day_failures(lab, h, d, byid):
+    """A hand-back on the day it was made is allowed only when the written page says each slip is returned."""
+    ids = h['what'].split()
+    if d is None or not ids or any(x not in byid for x in ids):
+        return ['%s: to_day %s is not later than from_day; a same-day return needs item ids and a written day'
+                % (lab, h['to_day'])]
+    import lesson
+    return ['%s: to_day %s is the same day, but its page never says the slip of %s is returned' % (lab, h['to_day'], x)
+            for x in ids if not lesson.returned_same_day(d, x)]
+
+
 def self_test():
     row = {'made_day': '2', 'used_days': '2 4 5 6'}
     check_days = {4, 6}
@@ -1524,6 +1537,16 @@ def self_test():
     ok = len(fails) == 1 and fails[0].startswith('materials.csv row 2 (essay folder): mark scored')
     print('%s  the plan check names the row with a blank mark' % ('ok   ' if ok else 'FAIL '))
     bad += not ok
+    row = dict(what='X6a', from_day='6', to_day='6')
+    page = lambda text: {'blocks': [(5, 'Exit ticket', text)]}
+    for name, what, day, count in (
+            ('a same-day return the page states is allowed', 'X6a', page('[[X6a]] Mark and return each slip.'), 0),
+            ('a same-day return the page never states fails', 'X6a', page('[[X6a]] Collect the slips.'), 1),
+            ('a same-day return on an unwritten day fails', 'X6a', None, 1),
+            ('a same-day return of no known item fails', 'the slips', page('[[X6a]] Return each slip.'), 1)):
+        ok = len(same_day_failures('row', dict(row, what=what), day, {'X6a': {}})) == count
+        print('%s  %s' % ('ok   ' if ok else 'FAIL ', name))
+        bad += not ok
     print('all passed' if not bad else '%d failed' % bad)
     return bad
 
