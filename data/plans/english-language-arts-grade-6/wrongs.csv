@@ -1,7 +1,7 @@
 item_id,shown,compute,value,error,note
 s01-X1,He kept it covered.,,,A,Contradicts the lifted bowl.
 s01-X1,He wanted to sell the bird.,,,B,No words suggest a sale.
-s01-X2a,Kit helps before the display tilts.,,,E,Reverses cause and response.
+s01-X2a,Ana helps before the display tilts.,,,E,Reverses cause and response.
 s01-X2b,Carrying.,,,C,Names a subject without a message.
 s01-X3,It fell at the exhibition.,,,A,Contradicts the outcome.
 s01-X3,The model stood through the exhibition.,,,F,Gives a detail without a theme or explanation.
@@ -108,3 +108,10 @@ s01-X29,The mason lives near a river.,,,V,Substitutes unrelated information for 
 s01-X30,I would copy the two sentences neatly and leave them as they are.,,,J,Makes no change that answers the reader’s question.
 s01-X32a,Flowers.,,,C,Names the topic instead of a message.
 s01-X32b,No birds visited the flower beds on Monday.,,,B,Treats an unobserved place as evidence that no birds visited.
+s01-Q1d,"She knows, because Grandpa hates the river.",,,B,No words say he hates the river.
+s01-Q2o,The house has two front doors.,,,A,Reads two drawings as two real doors.
+s01-Q2p,He wants to sell the counter.,,,B,No words suggest a sale.
+s01-Q2c,"Unfair, because Kit tears up the notice.",,,A,He adds a question mark and does not tear it.
+s01-Q3o,Repairs.,,,C,"Names a topic, with no action."
+s01-Q3c,"“A name, a rough idea of the repair, and a time were all there.”",,,F,Copies the line and explains nothing.
+s01-Q3d,"Yes, because all eleven things were fixed.",,,A,Nine were repaired.
