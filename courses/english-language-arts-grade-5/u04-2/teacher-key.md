@@ -75,21 +75,23 @@ Hear two versions of the same content. The conversational one can use shared con
 
 ## s04-A135C
 
-Independent check. Invented punctuation card, line 1.
+Independent check. The water table in 06.
 
-We protect streams, ponds and wetlands. Accept a serial comma.
+Freshwater is also in groundwater, lakes, and rivers. Accept the list without the last comma.
 
-- Error E. We protect streams ponds and wetlands.
+- Error E. Freshwater is also in groundwater lakes and rivers.
 
 ## s04-A135D
 
-Independent check. Invented punctuation card, lines 2–4.
+Independent check. The account openings, the city and the farmer.
 
-Yes, Maya, we can help. No, we should not rinse the bucket here. It drains to the pond, doesn't it?
+Yes, Maya, southern Nevada used less water. No, the farmer was not sure of his supply. Planning was hard, wasn't it?
 
-- Error F. No we should not rinse the bucket here.
-- Error G. Yes, Maya we can help.
-- Error H. It drains to the pond doesn't it?
+Accept any true tag question with its comma.
+
+- Error F. No the farmer was not sure of his supply.
+- Error G. Yes, Maya southern Nevada used less water.
+- Error H. Planning was hard wasn't it?
 
 ## Private cumulative word turns
 
@@ -97,20 +99,20 @@ On 135 use redistribution (ree-dis-truh-BYOO-shun). Reserve miscalculation (mis-
 
 ## Skills 130
 
-Dictate hydration and hydropower with print covered. Then show hydroplane. Accept hydro·plane, slide on a sheet of water. Allow another sound division that keeps the target part.
+Dictate hydration and hydropower with print covered. Then open leaders 130. Accept gov·ern·ment·s, the groups of people that run places and make their rules. Allow another sound division that keeps the word parts whole.
 
 ## Skills 131
 
-Dictate division and action with print covered. Then show irrigation. Accept ir·ri·gat·ion, bringing water to crops. Allow another sound division that keeps the target part.
+Dictate division and action with print covered. Then open drain 131. Accept wat·er·way, a path that water flows along, such as a stream. Allow another sound division that keeps the word parts whole.
 
 ## Skills 132
 
-Dictate quality and official with print covered. Then show protection. Accept pro·tect·ion, the act of keeping something safe. Allow another sound division that keeps the target part.
+Dictate quality and official with print covered. Then open plants 132. Accept re·place, take one thing out and put another in its spot. Allow another sound division that keeps the word parts whole.
 
 ## Skills 133
 
-Dictate decision and material with print covered. Then show pollution. Accept pol·lut·ion, harmful matter in the air or water. Allow another sound division that keeps the target part.
+Dictate decision and material with print covered. Then open flow 133. Accept sus·tain, keep alive or keep going. Allow another sound division that keeps the word parts whole.
 
 ## Skills 134
 
-Dictate condition and essential with print covered. Then show allocation. Accept al·lo·cat·ion, a share set aside for a purpose. Allow another sound division that keeps the target part.
+Dictate condition and essential with print covered. Then open water 134. Accept treat·ment, work done to clean something or make it safe. Allow another sound division that keeps the word parts whole.

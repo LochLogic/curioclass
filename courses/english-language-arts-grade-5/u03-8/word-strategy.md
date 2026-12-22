@@ -8,7 +8,7 @@ teacher_note: Give after collecting the private reading card and spelling slip.
 ---
 # How I read a word
 
-How did letters, syllables, and word parts help you read one word?
+Find the word in line 270 that describes the club where Robinson led the league. How did letters, syllables and parts help you read it?
 
 ______________________________________________________________
 

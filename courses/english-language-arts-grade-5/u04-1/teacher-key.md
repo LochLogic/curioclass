@@ -71,20 +71,20 @@ Keep or hold. Covered soil stays damp while bare soil loses water.
 
 ## Skills 124
 
-Dictate geologist and instruction with print covered. Then show infrastructure. Accept infra·struct·ure, basic systems such as roads and pipes. Allow another sound division that keeps the target part.
+Dictate geologist and instruction with print covered. Then open the water table opening. Accept per·ma·nent, lasting all year or for a long time. Allow another sound division that keeps the word parts whole.
 
 ## Skills 125
 
-Dictate structure and geology with print covered. Then show constructive. Accept con·struct·ive, helpful for making improvements. Allow another sound division that keeps the target part.
+Dictate structure and geology with print covered. Then open the water table opening. Accept es·ti·mate, a careful guess that is close but not exact. Allow another sound division that keeps the word parts whole.
 
 ## Skills 126
 
-Dictate hydration and hydraulic with print covered. Then show dehydrate. Accept de·hydr·ate, remove water from something. Allow another sound division that keeps the target part.
+Dictate hydration and hydraulic with print covered. Then open the account openings. Accept es·tab·lish·ed, set up in a way that is official. Allow another sound division that keeps the word parts whole.
 
 ## Skills 127
 
-Dictate aqueduct and hydropower with print covered. Then show rehydrate. Accept re·hydr·ate, put water back into something. Allow another sound division that keeps the target part.
+Dictate aqueduct and hydropower with print covered. Then open accounts 127. Accept pro·duct·ive, able to grow or make a lot. Allow another sound division that keeps the word parts whole.
 
 ## Skills 128
 
-Dictate hydrant and aquatics with print covered. Then show hydrofoil. Accept hy·dro·foil, a wing that lifts a boat as it moves through water. Allow another sound division that keeps the target part.
+Dictate hydrant and aquatics with print covered. Then open search 128. Accept re·cov·er·ed, got back so it could be used again. Allow another sound division that keeps the word parts whole.

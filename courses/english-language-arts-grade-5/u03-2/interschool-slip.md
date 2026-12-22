@@ -8,16 +8,16 @@ teacher_note: Day 94 only. Distribute after collecting the concert exit. Return 
 ---
 # Work out a word
 
-The interschool archive joined records from two schools.
+Read the first four sentences of biography line 156. Find the word prospective.
 
-What does interschool mean here?
-
-________________________________
-
-Which exact words help you work out interschool?
+What does prospective mean in biography line 156?
 
 ________________________________
 
-What does inter add to school?
+Which exact words in line 156 help you work out prospective?
+
+________________________________
+
+What does spect add to the word prospective in line 156?
 
 ________________________________

@@ -534,7 +534,7 @@ s03-X85b,He used to play sports.,,,B,Use error B when this is the pattern in the
 s03-X85c,He had earned letters and won championships.,,,B,Use error B when this is the pattern in the response.
 s03-X85d,His move to California was still ahead.,,,E,Use error E when this is the pattern in the response.
 s03-X86,Baseball.,,,B,Use error B when this is the pattern in the response.
-s03-X86a,The Monarchs traveled while Rachel remains in California.,,,F,Use error F when this is the pattern in the response.
+s03-X86a,The Monarchs traveled while Rachel completes her degree.,,,F,Use error F when this is the pattern in the response.
 s03-X87,Muchnick hired Robinson.,,,C,Use error C when this is the pattern in the response.
 s03-X89,Baseball practice.,,,B,Use error B when this is the pattern in the response.
 s03-X89a,Winning proved they already knew one another.,,,C,Use error C when this is the pattern in the response.
@@ -561,8 +561,8 @@ s03-X98b,Both explain how the error names the club.,,,I,Use error I when this is
 s03-X99,Jobs and baseball.,,,J,Use error J when this is the pattern in the response.
 s03-X99a,Seven teams admitted four hundred players.,,,G,Use error G when this is the pattern in the response.
 s03-X100,Every club benefited.,,,C,Use error C when this is the pattern in the response.
-s03-X100a,When the game ended readers still had questions.,,,AJ,Use error AJ when this is the pattern in the response.
-s03-X100b,We read Looking Back at 1947.,,,AK,Use error AK when this is the pattern in the response.
+s03-X100a,When Brooklyn changed its hiring Robinson made the first out with a teammate.,,,AJ,Use error AJ when this is the pattern in the response.
+s03-X100b,Looking Back at 1947,,,AK,Use error AK when this is the pattern in the response.
 s03-X102,There were athletes.,,,K,Use error K when this is the pattern in the response.
 s03-X102a,"The biography, the timeline, and the explainer.",,,O,Use error O when this is the pattern in the response.
 s03-X103,Me too.,,,AC,Use error AC when this is the pattern in the response.
@@ -583,10 +583,10 @@ s03-A88B1,This is about baseball.,,,B,Use error B when this is the pattern in th
 s03-A88B2,It is also about teams.,,,B,Use error B when this is the pattern in the response.
 s03-A88B3,The passage is about a sport.,,,B,Use error B when this is the pattern in the response.
 s03-A88C,Brooklyn's hire immediately changed every team.,,,C,Use error C when this is the pattern in the response.
-s03-A88E1,They will practice yesterday.,,,E,Use error E when this is the pattern in the response.
-s03-A88E2,They were ready tomorrow.,,,E,Use error E when this is the pattern in the response.
-s03-A88E3,They played tomorrow.,,,E,Use error E when this is the pattern in the response.
-s03-A88F,The coach rolls out the equipment.,,,F,Use error F when this is the pattern in the response.
+s03-A88E1,The organizer will arrange a field.,,,E,Use error E when this is the pattern in the response.
+s03-A88E2,They had a place to stay tomorrow.,,,E,Use error E when this is the pattern in the response.
+s03-A88E3,Someone told them tomorrow.,,,E,Use error E when this is the pattern in the response.
+s03-A88F,The teams reached the field and someone tells the spectators where to go.,,,F,Use error F when this is the pattern in the response.
 s03-A95B,Robinson and Joe Louis were there.,,,D,Use error D when this is the pattern in the response.
 s03-A95A,Robinson's fame made him an officer.,,,C,Use error C when this is the pattern in the response.
 s03-A95C,Two officers decided nine charges.,,,G,Use error G when this is the pattern in the response.
@@ -675,9 +675,9 @@ s03-A122Z,Joins a subject to a nonparallel sentence element.,,,AI,Use error AI w
 s03-A122AA,Leaves out the comma after the opening clause.,,,AJ,Use error AJ when this is the pattern in the response.
 s03-A122AB,Leaves the work title unmarked.,,,AK,Use error AK when this is the pattern in the response.
 s03-A122AC,Uses a term or connector that contradicts its context.,,,Y,Use error Y when this is the pattern in the response.
-s03-P94W1,Within only one school.,,,Y,Use error Y when this is the pattern in the response.
-s03-P94W2,They kept separate records.,,,Y,Use error Y when this is the pattern in the response.
-s03-P94W3,Inter means after.,,,AL,Use error AL when this is the pattern in the response.
+s03-P94W1,Already sitting at the game.,,,Y,Use error Y when this is the pattern in the response.
+s03-P94W2,"“two teams, a field, a date, and a time”",,,Y,Use error Y when this is the pattern in the response.
+s03-P94W3,"Spect means speak, so they are talking.",,,AL,Use error AL when this is the pattern in the response.
 s03-P90I1,Drops or substitutes a syllable.,,,Z,Use error Z when this is the pattern in the response.
 s03-P90C1,Guesses from meaning and leaves out a printed syllable.,,,Z,Use error Z when this is the pattern in the response.
 s03-P90S1,Writes only the shorter familiar base.,,,Z,Use error Z when this is the pattern in the response.
@@ -695,7 +695,7 @@ s03-P105I1,credible,,,Z,Reduces the longer word to a familiar form.
 s03-P87E,A plausible line that the source does not contain.,,,A,Use error A when this is the pattern in the response.
 s03-P93D,A copied detail with no connection to the partner's idea.,,,Q,Use error Q when this is the pattern in the response.
 s03-P94R,Several names with no relationship stated.,,,D,Use error D when this is the pattern in the response.
-s03-P94D,Dict means write quietly.,,,AL,Use error AL when this is the pattern in the response.
+s03-P94D,"Dict means write, so Rickey could not write to the manager.",,,AL,Use error AL when this is the pattern in the response.
 s03-P98R,It belongs there because both sentences use the same word.,,,I,Use error I when this is the pattern in the response.
 s03-P100V1,It always means a physical fence.,,,Y,Use error Y when this is the pattern in the response.
 s03-P100V2,"Doby struck out. However, he made an out.",,,Y,Use error Y when this is the pattern in the response.
@@ -706,9 +706,9 @@ s03-X87,Three men and bats.,,,D,Alternate forecast from the section plan.
 s03-X93,Robinson taught them to pitch.,,,C,Alternate forecast from the section plan.
 s03-X106,Here are some games.,,,K,Alternate forecast from the section plan.
 s03-X107,He adapted because he was adaptable.,,,L,Alternate forecast from the section plan.
-s03-A88E4,The action will happen later.,,,E,Use error E when this is the pattern in the response.
-s03-A88E5,Readiness is still in the future.,,,E,Use error E when this is the pattern in the response.
-s03-A88E6,The team already played.,,,E,Use error E when this is the pattern in the response.
+s03-A88E4,Arranged shows the action will happen later.,,,E,Use error E when this is the pattern in the response.
+s03-A88E5,A place to stay. Have shows it is still in the future.,,,E,Use error E when this is the pattern in the response.
+s03-A88E6,Where the game will be. Someone already told them.,,,E,Use error E when this is the pattern in the response.
 s03-A95B2,His name was Jackie Robinson.,,,D,Use error D when this is the pattern in the response.
 s03-X109,It ends by naming a favorite sport.,,,N,Alternate forecast from the section plan.
 s03-X91c,The score made the papers print short reports.,,,C,The passage describes different amounts of press coverage without attributing the difference to the score.
@@ -739,7 +739,7 @@ s03-P120S1,lingual,,,Z,The written form omits a sounded prefix.
 s03-P120I2,constructive,,,Z,The reading drops a printed word part.
 s03-P120C2,constructive,,,Z,The reading drops a printed word part.
 s03-P120S2,constructive,,,Z,The written form omits a sounded prefix.
-s03-P120E,I guessed from the sentence.,,,Z,Context is used in place of decoding from the printed word.
+s03-P120E,Affiliated. I guessed from the sentence.,,,Z,Context is used in place of decoding from the printed word.
 s04-X124,Fresh lakes fill 0.007 of a freshwater cell.,,,A,Use the matching unit repair on a fresh example.
 s04-X125,All pale cells count freshwater.,,,A,Use the matching unit repair on a fresh example.
 s04-X125,Low runoff made the western climate hotter.,,,AS,Use the matching unit repair on a fresh example.
@@ -778,10 +778,10 @@ s04-A129A,The damp-soil result proves that barrel lids block leaves.,,,A,Use the
 s04-A129B,Very large.,,,B,Use the matching unit repair on a fresh example.
 s04-A135A,Whispers the report so the listener cannot hear it.,,,C,Use the matching unit repair on a fresh example.
 s04-A135B,"You know, our usual spot.",,,D,Use the matching unit repair on a fresh example.
-s04-A135C,We protect streams ponds and wetlands.,,,E,Use the matching unit repair on a fresh example.
-s04-A135D,No we should not rinse the bucket here.,,,F,Use the matching unit repair on a fresh example.
-s04-A135D,"Yes, Maya we can help.",,,G,Use the matching unit repair on a fresh example.
-s04-A135D,It drains to the pond doesn't it?,,,H,Use the matching unit repair on a fresh example.
+s04-A135C,Freshwater is also in groundwater lakes and rivers.,,,E,Use the matching unit repair on a fresh example.
+s04-A135D,No the farmer was not sure of his supply.,,,F,Use the matching unit repair on a fresh example.
+s04-A135D,"Yes, Maya southern Nevada used less water.",,,G,Use the matching unit repair on a fresh example.
+s04-A135D,Planning was hard wasn’t it?,,,H,Use the matching unit repair on a fresh example.
 s04-A140A,"There is a pail, a ruler and a tube.",,,I,Use the matching unit repair on a fresh example.
 s04-A140B,She washed the ruler and lowered it.,,,J,Use the matching unit repair on a fresh example.
 s04-A140C,Water is the theme.,,,K,Use the matching unit repair on a fresh example.
@@ -814,7 +814,7 @@ s04-A151C,The paragraph lists statements without linking them.,,,AC,Use the matc
 s04-A151D,The last sentence switches to a new action.,,,AD,Use the matching unit repair on a fresh example.
 s04-A151E,I changed only the title font.,,,AF,Use the matching unit repair on a fresh example.
 s04-A151F,There is a handwritten revision but no digital file.,,,AG,Use the matching unit repair on a fresh example.
-s04-A151G,Leaves evidense after guessing.,,,AH,Use the matching unit repair on a fresh example.
+s04-A151G,Leaves athority after guessing.,,,AH,Use the matching unit repair on a fresh example.
 s04-A152A,Lists unrelated facts without an explanatory focus.,,,AI,Use the matching unit repair on a fresh example.
 s04-A152B,Water is nice and important.,,,AJ,Use the matching unit repair on a fresh example.
 s04-A152C,Supply and Protection are two isolated lists.,,,AK,Use the matching unit repair on a fresh example.
@@ -1157,85 +1157,86 @@ sC-P83T,Both are maps.,,,x,Check the relevant line again.
 sC-P83W,"In a different forest, because the light changed.",,,x,Check the relevant line again.
 sC-X83,Yes. “One reader put a finger beside the two dates on the right.”,,,D,Distinguish who pointed from who made the drawings.
 s03-X84S1,"inspec, ability",,,Z,Check each part against the spoken form.
-s03-X84S2,"Bio means a graph, so it describes a chart.",,,AL,Use the whole word to test the proposed meaning.
+s03-X84S2,Housekeeper means someone who owns a house.,,,AL,Use the whole word to test the proposed meaning.
 s03-X85S1,"predictio, equality",,,Z,Check each part against the spoken form.
-s03-X85S2,Inspecting means putting something inside.,,,AL,Use the whole word to test the proposed meaning.
+s03-X85S2,Possibilities means things that can never happen.,,,AL,Use the whole word to test the proposed meaning.
 s03-X86S1,"submi, mission",,,Z,Check each part against the spoken form.
-s03-X86S2,Admission means sending a letter away.,,,AL,Use the whole word to test the proposed meaning.
+s03-X86S2,Applicant means the person who gives out places.,,,AL,Use the whole word to test the proposed meaning.
 s03-X87S1,"permi, transmit",,,Z,Check each part against the spoken form.
-s03-X87S2,Permitted means forbidden.,,,AL,Use the whole word to test the proposed meaning.
+s03-X87S2,Sportswriter means a player who signs a team’s list.,,,AL,Use the whole word to test the proposed meaning.
 s03-X89S1,"submi, admission",,,Z,Check each part against the spoken form.
-s03-X89S2,Dismissal means arriving for class.,,,AL,Use the whole word to test the proposed meaning.
+s03-X89S2,Unspoken means said again.,,,AL,Use the whole word to test the proposed meaning.
 s03-X90S1,"missio, submission",,,Z,Check each part against the spoken form.
-s03-X90S2,A transmitter carries people from place to place.,,,AL,Use the whole word to test the proposed meaning.
+s03-X90S2,Uncertainty means being completely sure.,,,AL,Use the whole word to test the proposed meaning.
 s03-X91S1,"transfor, interrupt",,,Z,Check each part against the spoken form.
-s03-X91S2,Intercity means inside one city.,,,AL,Use the whole word to test the proposed meaning.
+s03-X91S2,Unaware means very careful.,,,AL,Use the whole word to test the proposed meaning.
 s03-X92S1,"interac, transport",,,Z,Check each part against the spoken form.
-s03-X92S2,Transplant means growing a plant from a seed.,,,AL,Use the whole word to test the proposed meaning.
+s03-X92S2,Confrontation means standing at the front of a line.,,,AL,Use the whole word to test the proposed meaning.
 s03-X93S1,"interstat, interview",,,Z,Check each part against the spoken form.
-s03-X93S2,Interconnect means cut a connection.,,,AL,Use the whole word to test the proposed meaning.
+s03-X93S2,Journalists means people who take journeys.,,,AL,Use the whole word to test the proposed meaning.
 s03-X94S1,"internationa, translate",,,Z,Check each part against the spoken form.
-s03-X94S2,Transcontinental means staying within one town.,,,AL,Use the whole word to test the proposed meaning.
+s03-X94S2,Indefinitely means until a set date.,,,AL,Use the whole word to test the proposed meaning.
 s03-X96S1,"credite, incredibly",,,Z,Check each part against the spoken form.
-s03-X96S2,Creditable means able to borrow money.,,,AL,Use the whole word to test the proposed meaning.
+s03-X96S2,Placement means first place in a contest.,,,AL,Use the whole word to test the proposed meaning.
 s03-X97S1,"creditin, discredit",,,Z,Check each part against the spoken form.
-s03-X97S2,Credibly means in a way nobody believes.,,,AL,Use the whole word to test the proposed meaning.
+s03-X97S2,Observers means people who serve food.,,,AL,Use the whole word to test the proposed meaning.
 s03-X98S1,"incredibl, crediting",,,Z,Check each part against the spoken form.
-s03-X98S2,Uncredited means praised by name.,,,AL,Use the whole word to test the proposed meaning.
+s03-X98S2,Congressional means praising a winner.,,,AL,Use the whole word to test the proposed meaning.
 s03-X99S1,"discredi, crediting",,,Z,Check each part against the spoken form.
-s03-X99S2,Discredited means given extra praise.,,,AL,Use the whole word to test the proposed meaning.
+s03-X99S2,Incorrectly means in the right way.,,,AL,Use the whole word to test the proposed meaning.
 s03-X100S1,"incredibl, discredit",,,Z,Check each part against the spoken form.
-s03-X100S2,A creditor is the person who borrowed the money.,,,AL,Use the whole word to test the proposed meaning.
+s03-X100S2,Precisely means before anything happens.,,,AL,Use the whole word to test the proposed meaning.
 s03-X102S1,"assistanc, massive",,,Z,Check each part against the spoken form.
-s03-X102S2,Actively means without taking part.,,,AL,Use the whole word to test the proposed meaning.
+s03-X102S2,Extraordinary means extra plain.,,,AL,Use the whole word to test the proposed meaning.
 s03-X103S1,"creativ, active",,,Z,Check each part against the spoken form.
-s03-X103S2,Resistance means helping something move faster.,,,AL,Use the whole word to test the proposed meaning.
+s03-X103S2,"Disturbance means a calm, quiet time.",,,AL,Use the whole word to test the proposed meaning.
 s03-X104S1,"attendanc, creative",,,Z,Check each part against the spoken form.
-s03-X104S2,Protectively means in a way that causes harm.,,,AL,Use the whole word to test the proposed meaning.
+s03-X104S2,Hostility means a warm welcome for guests.,,,AL,Use the whole word to test the proposed meaning.
 s03-X105S1,"activ, effective",,,Z,Check each part against the spoken form.
-s03-X105S2,Endurance means giving up immediately.,,,AL,Use the whole word to test the proposed meaning.
+s03-X105S2,Recognition means doing a job a second time.,,,AL,Use the whole word to test the proposed meaning.
 s03-X106S1,"competitiv, competitor",,,Z,Check each part against the spoken form.
-s03-X106S2,Athletically means studying the history of sports.,,,AL,Use the whole word to test the proposed meaning.
+s03-X106S2,Promotion means a move down to a lower rank.,,,AL,Use the whole word to test the proposed meaning.
 s03-X107S1,"repetitio, repeated",,,Z,Check each part against the spoken form.
-s03-X107S2,Competitively means avoiding all contests.,,,AL,Use the whole word to test the proposed meaning.
+s03-X107S2,Managerial means made by the crowd.,,,AL,Use the whole word to test the proposed meaning.
 s03-X109S1,"competitio, competitive",,,Z,Check each part against the spoken form.
-s03-X109S2,Incomplete means completely finished.,,,AL,Use the whole word to test the proposed meaning.
+s03-X109S2,Preparedness means fixing something that broke.,,,AL,Use the whole word to test the proposed meaning.
 s03-X111S1,"multist, multiday",,,Z,Reblend a missing part.
-s03-X111S2,Multilane means one lane.,,,AL,Check each part against the whole meaning.
+s03-X111S2,Opposing means playing on the same side.,,,AL,Check each part against the whole meaning.
 s03-X112S1,"multicolor, multistory",,,Z,Reblend a missing part.
-s03-X112S2,Multisport means one sport.,,,AL,Check each part against the whole meaning.
+s03-X112S2,Disregarded means looked at with care.,,,AL,Check each part against the whole meaning.
 s03-X113S1,"multigra, multiyear",,,Z,Reblend a missing part.
-s03-X113S2,Multiroom means one room.,,,AL,Check each part against the whole meaning.
+s03-X113S2,Coordination means each runner acting alone.,,,AL,Check each part against the whole meaning.
 s03-X114S1,"multista, multipage",,,Z,Reblend a missing part.
-s03-X114S2,Multipart means one part.,,,AL,Check each part against the whole meaning.
+s03-X114S2,Responsibilities means answers to a quiz.,,,AL,Check each part against the whole meaning.
 s03-X115S1,"multirou, multiseason",,,Z,Reblend a missing part.
-s03-X115S2,Multiuse means only one use.,,,AL,Check each part against the whole meaning.
+s03-X115S2,Participation means splitting something into parts.,,,AL,Check each part against the whole meaning.
 s03-X119S1,"adaptati, explanation",,,Z,Reblend a missing part.
-s03-X119S2,Information means a request for facts.,,,AL,Check each part against the whole meaning.
+s03-X119S2,Substantial means under the ground.,,,AL,Check each part against the whole meaning.
 s03-X120S1,"collecti, invention",,,Z,Reblend a missing part.
-s03-X120S2,Protection means putting something in danger.,,,AL,Check each part against the whole meaning.
+s03-X120S2,Objection means a thing you can hold.,,,AL,Check each part against the whole meaning.
 s03-X112a,"He chose his name. People ate inside. Wilma Rudolph: A Public Choice, line 100.",,,M,Two facts without a link explaining the difference in participation.
 s03-P86V,First. Sought and deny.,,,F,The second verb changes time within the completed event.
+s03-P86V,Third. Officials gave him a place.,,,C,Reread the second sentence of line 118 for what officials decided.
 s03-P84-cue1,He won the World Series.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P84-cue2,ator,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P84-cue2,"players, with play marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P85-cue1,Race and job go with performance.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P85-cue2,tor,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P85-cue2,"biography, with graph marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P86-cue1,Leaving college.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P86-cue2,ate,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P86-cue2,"dignity, with dig marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P87-cue1,A refusal gave him a place on the post team.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P87-cue2,omi,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P87-cue2,"admitting, with ad marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P89-cue1,A team leader.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P89-cue2,dis,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P89-cue2,"commitment, with ment marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P90-cue1,His batting results that season.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P90-cue2,trans,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P90-cue2,"prospect, with pro marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P91-cue1,"1946, his first game for Brooklyn.",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P91-cue2,-al,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P91-cue2,"authority, with au marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P92-cue1,The game took place in 2026.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P92-cue2,fer,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P92-cue2,"transfer, with fer marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P93-cue1,He won the World Series that year.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P93-cue2,tran and sport,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P93-cue2,sco and rebook,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P94-cue1,The word season.,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
-s03-P94-cue2,mit,,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
+s03-P94-cue2,"permitted, with per marked",,,x,Unscored practice. Check the mark on the board and cue a second look immediately.
 s03-P96-focus,A newspaper headline.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
 s03-P97-focus,Everyone who protested.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
 s03-P98-focus,Who else speaks.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
@@ -1245,25 +1246,25 @@ s03-P102-focus,The season began on April 15.,,,x,Give immediate feedback on the 
 s03-P103-focus,The attendance estimate varied.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
 s03-P106-focus,The hearing transcript.,,,x,Give immediate feedback on the practice mark. Keep it unscored.
 s03-P96-cue1,The game took place in 2026.,,,x,Unscored board practice. Give immediate feedback.
-s03-P96-cue2,pre,,,x,Unscored board practice. Give immediate feedback.
+s03-P96-cue2,"dictate, with ate marked",,,x,Unscored board practice. Give immediate feedback.
 s03-P97-cue1,Opinions.,,,x,Unscored board practice. Give immediate feedback.
-s03-P97-cue2,ible,,,x,Unscored board practice. Give immediate feedback.
+s03-P97-cue2,"credit, with it boxed",,,x,Unscored board practice. Give immediate feedback.
 s03-P98-cue1,Everyone believed the same thing.,,,x,Unscored board practice. Give immediate feedback.
-s03-P98-cue2,ible,,,x,Unscored board practice. Give immediate feedback.
+s03-P98-cue2,"credit, with edit boxed",,,x,Unscored board practice. Give immediate feedback.
 s03-P99-cue1,Stanky doubled.,,,x,Unscored board practice. Give immediate feedback.
-s03-P99-cue2,it,,,x,Unscored board practice. Give immediate feedback.
+s03-P99-cue2,"discrimination, with tion marked",,,x,Unscored board practice. Give immediate feedback.
 s03-P100-cue1,Brooklyn led,,,x,Unscored board practice. Give immediate feedback.
-s03-P100-cue2,state,,,x,Unscored board practice. Give immediate feedback.
+s03-P100-cue2,"international, with nation marked",,,x,Unscored board practice. Give immediate feedback.
 s03-P102-cue1,The hearing account.,,,x,Unscored board practice. Give immediate feedback.
-s03-P102-cue2,form,,,x,Unscored board practice. Give immediate feedback.
-s03-P103-cue1,Baseball.,,,x,Unscored board practice. Give immediate feedback.
-s03-P103-cue2,"edit, to change",,,x,Unscored board practice. Give immediate feedback.
+s03-P102-cue2,"appearance, with ap marked",,,x,Unscored board practice. Give immediate feedback.
+s03-P103-cue1,Stanky played baseball.,,,x,Unscored board practice. Give immediate feedback.
+s03-P103-cue2,"attendance, with ten boxed",,,x,Unscored board practice. Give immediate feedback.
 s03-P104-cue1,I agree.,,,x,Unscored board practice. Give immediate feedback.
-s03-P104-cue2,ive,,,x,Unscored board practice. Give immediate feedback.
-s03-P105-cue1,I marked my own summary as a quotation.,,,x,Unscored board practice. Give immediate feedback.
-s03-P105-cue2,tect,,,x,Unscored board practice. Give immediate feedback.
+s03-P104-cue2,"guidance, with guid boxed",,,x,Unscored board practice. Give immediate feedback.
+s03-P105-cue1,“a great jump at college”,,,x,Unscored board practice. Give immediate feedback.
+s03-P105-cue2,"defensive, with de marked",,,x,Unscored board practice. Give immediate feedback.
 s03-P106-cue1,Everyone already knows this.,,,x,Unscored board practice. Give immediate feedback.
-s03-P106-cue2,The o.,,,x,Unscored board practice. Give immediate feedback.
+s03-P106-cue2,"compete, with the o marked",,,x,Unscored board practice. Give immediate feedback.
 s03-P107-1,All the books.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P109-1,Whether.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P109-2,Everywhere.,,,x,Unscored rehearsal. Give immediate feedback.
@@ -1273,7 +1274,7 @@ s03-P111-3,The wall tells him who won.,,,x,Unscored rehearsal. Give immediate fe
 s03-P112-1,Throw the ball to the infield.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P112-2,The runner always has to go to third.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P113-1,"Three Athletes Who Led Change, without a line.",,,x,Unscored rehearsal. Give immediate feedback.
-s03-P114-1,The editor and painting.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P114-1,Both Smith and writing about integration.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P114-2,It is interesting.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P115-1,Did.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P115-2,Another title.,,,x,Unscored rehearsal. Give immediate feedback.
@@ -1281,59 +1282,59 @@ s03-P107-4,A photograph of the witness.,,,x,Unscored rehearsal. Give immediate f
 s03-P107-5,Montreal promoted him long after the game.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P109-4,He always worked alone.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P109-5,Robinson walked before Stanky came up.,,,x,Unscored rehearsal. Give immediate feedback.
-s03-P111-5,Marks only the last letter.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P111-5,"biography, with only the y marked",,,x,Unscored rehearsal. Give immediate feedback.
 s03-P112-4,The batter.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P112-5,The second join makes it the actor.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P113-4,The runner stands still.,,,x,Unscored rehearsal. Give immediate feedback.
-s03-P113-5,After mult in both words.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P113-5,"unfamiliar, marked after unfa",,,x,Unscored rehearsal. Give immediate feedback.
 s03-P114-4,Two batters.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P114-5,Rudolph ran all four parts of the relay.,,,x,Unscored rehearsal. Give immediate feedback.
 s03-P115-4,First base.,,,x,Unscored rehearsal. Give immediate feedback.
-s03-P115-5,Marks the i in multi.,,,x,Unscored rehearsal. Give immediate feedback.
+s03-P115-5,"teammate, with the final e marked",,,x,Unscored rehearsal. Give immediate feedback.
 s04-X124a,geoligist and instruction,,,AH,Return one cue on a different word.
-s04-X124b,a building plan,,,AL,Return one cue on a different word.
+s04-X124b,"per·ma·nent, melting every spring",,,AL,Go back to the line and test the meaning there.
 s04-X125a,structur and geology,,,AH,Return one cue on a different word.
-s04-X125b,tearing something down,,,AL,Return one cue on a different word.
+s04-X125b,"es·ti·mate, an exact count",,,AL,Go back to the line and test the meaning there.
 s04-X126a,hidration and hydraulic,,,AH,Return one cue on a different word.
-s04-X126b,add water,,,AL,Return one cue on a different word.
+s04-X126b,"es·tab·lish·ed, taken away",,,AL,Go back to the line and test the meaning there.
 s04-X127a,aquedukt and hydropower,,,AH,Return one cue on a different word.
-s04-X127b,remove water,,,AL,Return one cue on a different word.
+s04-X127b,"pro·duct·ive, too dry to grow crops",,,AL,Go back to the line and test the meaning there.
 s04-X128a,hidrant and aquatics,,,AH,Return one cue on a different word.
-s04-X128b,a dock for boats,,,AL,Return one cue on a different word.
+s04-X128b,"re·cov·er·ed, lost for good",,,AL,Go back to the line and test the meaning there.
 s04-X130a,hydraton and hydropower,,,AH,Return one cue on a different word.
-s04-X130b,a trip under water,,,AL,Return one cue on a different word.
+s04-X130b,"gov·ern·ment·s, companies that sell water",,,AL,Go back to the line and test the meaning there.
 s04-X131a,divishun and action,,,AH,Return one cue on a different word.
-s04-X131b,letting crops dry out,,,AL,Return one cue on a different word.
+s04-X131b,"wat·er·way, a road beside a parking lot",,,AL,Go back to the line and test the meaning there.
 s04-X132a,qualaty and official,,,AH,Return one cue on a different word.
-s04-X132b,a threat,,,AL,Return one cue on a different word.
+s04-X132b,"re·place, water it more often",,,AL,Go back to the line and test the meaning there.
 s04-X133a,desision and material,,,AH,Return one cue on a different word.
-s04-X133b,clean air,,,AL,Return one cue on a different word.
+s04-X133b,"sus·tain, carry away",,,AL,Go back to the line and test the meaning there.
 s04-X134a,condishun and essential,,,AH,Return one cue on a different word.
-s04-X134b,taking away every share,,,AL,Return one cue on a different word.
+s04-X134b,"treat·ment, more salt",,,AL,Go back to the line and test the meaning there.
 s04-X136a,produse and contest,,,AH,Return one cue on a different word.
-s04-X136b,behavior in class,,,N,Return one cue on a different word.
+s04-X136b,"gen·er·ous, too short",,,N,Go back to the line and test the meaning there.
 s04-X137a,rekord and present,,,AH,Return one cue on a different word.
-s04-X137b,bring goods into a country,,,N,Return one cue on a different word.
+s04-X137b,"at·tend·ant, a person waiting for water",,,N,Go back to the line and test the meaning there.
 s04-X138a,permitt and progress,,,AH,Return one cue on a different word.
-s04-X138b,show only similarities,,,N,Return one cue on a different word.
+s04-X138b,"un·screw·ed, fastened more tightly",,,N,Go back to the line and test the meaning there.
 s04-X139a,projeckt and produce,,,AH,Return one cue on a different word.
-s04-X139b,goods sent abroad,,,N,Return one cue on a different word.
+s04-X139b,"dis·ap·pear·ed, came into view",,,N,Go back to the line and test the meaning there.
 s04-X142a,inspektion and formation,,,AH,Return one cue on a different word.
-s04-X142b,the whole show,,,AL,Return one cue on a different word.
+s04-X142b,"wid·en·ed, became thinner",,,AL,Go back to the line and test the meaning there.
 s04-X143a,biografy and instruction,,,AH,Return one cue on a different word.
-s04-X143b,easy to see,,,AL,Return one cue on a different word.
+s04-X143b,"cer·tain·ly, maybe later",,,AL,Go back to the line and test the meaning there.
 s04-X145a,soshal and inspect,,,AH,Give a grouping cue and retry on a different word.
-s04-X145b,leave forever,,,AL,Give a grouping cue and retry on a different word.
+s04-X145b,"re·strict·ions, extra supplies of water",,,AL,Go back to the line and test the meaning there.
 s04-X147a,ventilashion and imagination,,,AH,Compare the last syllable to a familiar spelling and retry on a fresh word.
-s04-X147b,forget it,,,AL,Give a grouping cue and retry on a different word.
+s04-X147b,"infra·struct·ure, a storm with heavy rain",,,AL,Go back to the line and test the meaning there.
 s04-X148a,populasion and comparison,,,AH,Give a grouping cue and retry on a different word.
-s04-X148b,easy to forget,,,AL,Give a grouping cue and retry on a different word.
+s04-X148b,"vis·it·ors, workers who fix the pipes",,,AL,Go back to the line and test the meaning there.
 s04-X149a,transportashun and education,,,AH,Give a grouping cue and retry on a different word.
-s04-X149b,in perfect order,,,AL,Give a grouping cue and retry on a different word.
+s04-X149b,"re·quir·ing, letting people choose",,,AL,Go back to the line and test the meaning there.
 s04-X154a,transmision and inspection,,,AH,Give a grouping cue and retry on a different word.
-s04-X154b,using everything up,,,AL,Give a grouping cue and retry on a different word.
+s04-X154b,"eco·sys·tems, large farms",,,AL,Go back to the line and test the meaning there.
 s04-X155a,desision and official,,,AH,Give a grouping cue and retry on a different word.
-s04-X155b,taking apart for good,,,AL,Give a grouping cue and retry on a different word.
+s04-X155b,"vol·un·tar·y, forced on people",,,AL,Go back to the line and test the meaning there.
 s04-P145-2,The table heading.,,,W,Reread the named lines before retrying on the board.
 s04-P147-1,I lifted the board and all the plants got water.,,,x,"Unscored. Underline if and would, then distinguish nearby plants from farther ones. Retry with the condition intact."
 s04-P148-1,The farmer wanted another reservoir.,,,A,Reread the named lines before retrying on the board.
@@ -1365,18 +1366,18 @@ sC-P157B,The poem is wrong because its words sound ordinary.,,,x,"Look for audie
 sC-A157J,It tells where.,,,E,Check the ideas on both sides.
 sC-A157L,It shows a surprise.,,,E,Find the object and its location.
 sC-A157O,It connects the two actions.,,,E,Listen for the reaction.
-sC-A157D,"packed, pack, will pack",,,E,Check the helping verbs against each time.
-sC-A157T,"am, was, stayed, left",,,E,"Mark yesterday, now and the possible future."
-sC-A157H,Last night we wave and cheer.,,,E,Keep both actions in the stated past.
-sC-A157Y,Choose either tea nor juice.,,,E,Check both halves of the pair.
-sC-A157A,"Bring hats gloves, and boots.",,,F,Find the three things.
-sC-A157B,"After, the bell rang we stood.",,,F,Find the whole opening clause.
-sC-A157F,"Yes Tess, I can sew. No I cannot knit. You can knit can’t you?",,,F,"Check both replies, the name and the tag."
-sC-A157Q,I read Night Buttons without marking the title.,,,F,Mark the whole book title.
+sC-A157D,"closed the notebook, add, will finish",,,E,Check the helping verbs against each time.
+sC-A157T,"notices, were, fell, covered",,,E,"Mark yesterday, now and the possible future."
+sC-A157H,Drops struck the page and the leader calls the group. The writer wants to finish.,,,E,Keep both actions in the stated past.
+sC-A157Y,The writer could either finish the last line nor join the group.,,,E,Check both halves of the pair.
+sC-A157A,"Ana noticed the rain spoke to her partner, and carried the notebook under the roof.",,,F,Find the three things.
+sC-A157B,"After, the group reached the shelter the writer added a note about the pause.",,,F,Find the whole opening clause.
+sC-A157F,"No Tess, I did not finish it. Yes the notes are safe. We went together didn’t we?",,,F,"Check both replies, the name and the tag."
+sC-A157Q,"The play is Before the Truck Leaves, with no title mark.",,,F,Mark the whole title.
 sC-A157Z,microhabbitat,,,F,Check the two sides of the b.
-sC-A157X,The cart rolled away.,,,E,Read for an audible detail.
-sC-A157W,Gus bowed and Gus smiled.,,,E,Keep one subject for both actions.
-sC-A157N,There was a drum.,,,E,Remove repetition and keep the shape.
+sC-A157X,I closed the notebook quickly.,,,E,Read for an audible detail.
+sC-A157W,Cover your page. And together.,,,E,Keep both actions in one whole sentence.
+sC-A157N,They carried it.,,,E,Remove extra words and keep the place.
 sC-A158WA,We went home. Some tags.,,,G,Locate the starting trouble before the first choice.
 sC-A158WB,We found the answer quickly.,,,G,Let someone speak and show the next small movement.
 sC-A158WC,Then we looked. Then we looked again.,,,G,Try a link that tells when one action happens in relation to another.
@@ -1403,5 +1404,5 @@ sC-P160F,By Friday the class made a collection of flowers.,,,x,Check the future 
 sC-P160Y,You could show either a picture nor a caption.,,,x,Pair the joining words and keep both texts in view.
 sC-P160L,I saw the rack table and photograph.,,,x,Separate the named objects.
 sC-P160Q,I read The Caption by the Door.,,,x,Check both sides of a short story title.
-sC-P160R,"No Lee the slips stayed here, didn’t they?",,,x,"Check the reply, the name and the tag."
+sC-P160R,"No Lee the class found three slips, didn’t it?",,,x,"Check the reply, the name and the tag."
 s02-A80C,The note gives only the dependence and never investigates protection.,,,AB,Only one aspect is traced. Check the protection evidence from 03 alongside 01 and the federal tags.

@@ -56,4 +56,6 @@ Word count includes everything inside the reading markers, headings and word hel
 - [How a thread sewn book is made, a printer’s account](https://www.instantprint.co.uk/printspiration/be-inspired/how-a-threadsewn-book-is-made). checked: 2026-12-22. Printing, folding into sections, gathering in order, sewing, trimming three sides and adding the cover.
 - [Quarto](https://en.wikipedia.org/wiki/Quarto). checked: 2026-12-22. A sheet of eight pages, four to a side, folded twice; leaves sewn through the fold and cut along the other folds.
 - [Drew University Library, Sewing the text block](https://omeka.drew.edu/exhibits/show/booksinthetime/sewing-the-text-block). checked: 2026-12-22. The word gathering, and sewing gatherings in order.
-- The page places in the diagram are ours, worked out from the two folds. The editor and proof steps are common practice and need an expert read.
+- [Galley proof](https://en.wikipedia.org/wiki/Galley_proof). checked: 2026-12-22. A proof is a version made before the final printing, reviewed by authors and editors so mistakes can be fixed.
+- [Manuscript](https://en.wikipedia.org/wiki/Manuscript). checked: 2026-12-22. In publishing, a copy of a work written by its author.
+- The page places in the diagram are ours, worked out from the two folds.

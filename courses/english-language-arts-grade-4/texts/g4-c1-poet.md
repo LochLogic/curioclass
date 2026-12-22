@@ -5,7 +5,7 @@ author: "Curio Class"
 year: 2026
 kind: "informational"
 form: "short biography"
-word_count: 254
+word_count: 253
 use: "Cold reading and source for the informative paragraphs of the winter check, day 78; returned on day 80"
 days: "78, 80"
 first_day: 78
@@ -30,7 +30,7 @@ Word count includes everything inside the reading markers, headings and word hel
 
 3. In 1892 a former teacher invited him to read at a meeting of writers. Another poet heard him and praised him in an article. The article was printed across the Midwest.
 
-4. Dunbar wanted to make a book. Printing it would cost 125 dollars. A Dayton publishing house saw his talent and lent him the money. The book, *Oak and Ivy*, came out in 1893. Dunbar sold copies for one dollar each, often to people riding in his elevator. He paid back the loan in two weeks.
+4. Dunbar wanted to make a book. Printing it would cost 125 dollars. A Dayton publishing house saw his talent and lent him the money. The book, *Oak and Ivy*, came out in 1893. Dunbar sold copies for one dollar each to people riding in his elevator. He paid back the loan in two weeks.
 
 5. In 1896 a famous writer praised Dunbar’s poems in a national magazine. More people bought his books. Dunbar read his poems aloud across the United States and in Great Britain. He died in 1906, when he was only 33. People still read his poems today.
 <!-- reading-text:end -->

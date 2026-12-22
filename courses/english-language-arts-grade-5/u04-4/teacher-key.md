@@ -143,8 +143,8 @@ Label Where the sound stopped and quote “The pipe there made no sound.” Labe
 
 ## Skills 142
 
-Dictate inspection and formation with print covered. Then show audition. Accept aud·i·tion, a tryout for a part. Allow another sound division that keeps the target part.
+Dictate inspection and formation with print covered. Then open the ranch coda at its last paragraph. Accept wid·en·ed, became wider. Allow another sound division that keeps the word parts whole.
 
 ## Skills 143
 
-Dictate biography and instruction with print covered. Then show invisible. Accept in·vis·ible, impossible to see. Allow another sound division that keeps the target part.
+Dictate biography and instruction with print covered. Then open the pump opening. Accept cer·tain·ly, yes, of course. Allow another sound division that keeps the word parts whole.

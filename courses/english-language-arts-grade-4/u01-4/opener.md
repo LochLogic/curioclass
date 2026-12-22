@@ -15,7 +15,7 @@ Writing can preserve a memory without curing grief. Never require a personal los
 
 Reader, purpose and form guide organization. An informative paragraph introduces its topic,
 groups relevant details, uses accurate development and fitting links, chooses precise words,
-and closes on the explanation. Inspect one weakness in a fictional display-sign paragraph.
+and closes on the explanation. Inspect one weakness in the last sign of January 17.
 Do not demonstrate a complete inspiration paragraph or judge the child's own parallel draft.
 
 Use sign-inspection.md, choice-cards.md, pattern-probe.md and writing-feedback.md.

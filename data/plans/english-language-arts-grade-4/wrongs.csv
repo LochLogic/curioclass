@@ -701,7 +701,7 @@ s03-X92,Holding the stake follows the stage direction.,,,AI,Observed response mi
 s03-X93,He is nice.,,,F,Observed response misses this task: Ben realizes Ada was thinking about the start of the journey. He stops counting trips until he knows what the blocks mean and sets only one block beside the boat. Accept a supported description of that response.
 s03-X94,It is a nice place.,,,F,"Observed response misses this task: The gust lifts a corner of the map, so Ada catches it."
 s03-X95,The script and the reading give Ben the same number of apples.,,,AI,Use the matching register repair.
-s03-C95-ownership,There reason is larger trade.,,,V,Finds the reason but keeps the place word where ownership is meant.
+s03-C95-ownership,There talk is in the kitchen.,,,V,Finds the place but keeps a place word where ownership is meant.
 s03-X96,They want the canal.,,,H,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt."
 s03-X96,Toll payments already paid the debt.,,,B,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt."
 s03-X97,One text has a map. One has a homeland.,,,AD,Observed response misses this task: Ben takes the family's question beyond its own fence. The history shows why other people and Nations have their own concerns about land: the Onondaga Nation describes care for its homeland across generations. Accept another connection grounded in both texts that keeps the family's perspective distinct.

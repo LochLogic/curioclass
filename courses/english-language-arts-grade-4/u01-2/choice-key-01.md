@@ -171,7 +171,7 @@ Wrong: Tap every letter. (E).
 
 Text: g4-u1-01; September 4, the second gate try
 
-Prompt: In September 4, Ben says the gate makes a third complaint. Find the line just before that names its real sound. Then choose what the gate really does: makes noise; talks.
+Prompt: In September 4, Ben writes about the gate's third complaint. Find the line in that second try that names the real sound. Then choose what the gate really does: makes noise; talks.
 
 Answer: The line says the loose latch clacked twice. The gate makes noise. Complaint imagines the sound as grumbling.
 

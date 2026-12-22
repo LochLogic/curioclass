@@ -47,16 +47,16 @@ Rain Ledger moves from dust to actual rain and a record worth making. One tap fo
 
 ## Skills 136
 
-Dictate produce and contest with print covered. Then show conduct a rehearsal. Accept con·duct, to lead or direct. Allow another sound division that keeps the target part.
+Dictate produce and contest with print covered. Then open farm released 136. Accept gen·er·ous, more than enough. Allow another sound division that keeps the word parts whole.
 
 ## Skills 137
 
-Dictate record and present with print covered. Then show export goods. Accept ex·port, to send goods to another country. Allow another sound division that keeps the target part.
+Dictate record and present with print covered. Then open farm released 137. Accept at·tend·ant, a person whose job is to look after something. Allow another sound division that keeps the word parts whole.
 
 ## Skills 138
 
-Dictate permit and progress with print covered. Then show contrast the accounts. Accept con·trast, to compare differences. Allow another sound division that keeps the target part.
+Dictate permit and progress with print covered. Then open ranch released 138. Accept un·screw·ed, turned until it came off. Allow another sound division that keeps the word parts whole.
 
 ## Skills 139
 
-Dictate project and produce with print covered. Then show an import. Accept im·port, a product brought from another country. Allow another sound division that keeps the target part.
+Dictate project and produce with print covered. Then open ranch released 139. Accept dis·ap·pear·ed, went out of sight. Allow another sound division that keeps the word parts whole.

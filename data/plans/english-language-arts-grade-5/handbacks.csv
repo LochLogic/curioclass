@@ -597,65 +597,49 @@ from_day,to_day,what,where,minutes,error,note
 113,122,independently corrected research and digital record,Verification,0,,Use the original and dated 114 correction for existing research criteria. Preserve actual print and digital evidence.
 113,124,dated research notes and pending source actions,Hook,0,,Send the earlier research folder to the planned earlier-research retrieval. Keep missing actions dated.
 113,125,dated research notes and source labels,Research,0,,"Reuse the source tag routine during the new inquiry, with the new federal sources."
-124,125,s04-X124,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-125,126,s04-X125,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-126,127,s04-X126,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-127,128,s04-X127,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-128,129,s04-X128,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-130,131,s04-X130,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-131,132,s04-X131,Return,5,AI,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-132,133,s04-X132,Return,5,A,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-133,134,s04-X133,Return,5,E,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-134,135,s04-X134,Return,5,AF,Give only a meaning cue here. Hold all punctuation feedback until after 135d.
-136,137,s04-X136,Return,5,M,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-137,138,s04-X137,Return,5,I,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-138,139,s04-X138,Return,5,M,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-139,140,s04-X139,Return,5,I,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-142,143,s04-X142,Return,5,S,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-143,144,s04-X143,Return,5,U,Return a written cue. Use a fresh example and prioritize one repair; groups share these minutes.
-129,130,s04-A129A,Return,5,A,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-129,135,s04-A129A,Response,0,,Verify and score the corrected evidence once after class.
-129,130,s04-A129B,Return,0,B,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-129,135,s04-A129B,Response,0,,Verify and score the corrected evidence once after class.
-135,136,s04-A135A,Return,5,C,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-135,140,s04-A135A,filing,0,,Verify and score the corrected evidence once after class.
-135,136,s04-A135B,Return,0,D,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-135,140,s04-A135B,filing,0,,Verify and score the corrected evidence once after class.
-135,136,s04-A135C,Return,0,E,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-135,140,s04-A135C,filing,0,,Verify and score the corrected evidence once after class.
-135,136,s04-A135D,Return,0,F,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-135,140,s04-A135D,filing,0,,Verify and score the corrected evidence once after class.
-140,141,s04-A140A,Response,5,I,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-140,141,s04-A140B,Response,0,J,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-140,141,s04-A140C,Response,0,K,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-140,141,s04-A140D,Response,0,AQ,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-141,142,s04-A141A,Return,5,I,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-141,144,s04-A141A,Response,0,,Verify and score the corrected evidence once after class.
-141,142,s04-A141B,Return,0,M,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-141,144,s04-A141B,Response,0,,Verify and score the corrected evidence once after class.
-141,142,s04-A141C,Return,0,N,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-141,144,s04-A141C,Response,0,,Verify and score the corrected evidence once after class.
-141,142,s04-A141D,Return,0,O,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-141,144,s04-A141D,Response,0,,Verify and score the corrected evidence once after class.
-141,142,s04-A141E,Return,0,P,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-141,144,s04-A141E,Response,0,,Verify and score the corrected evidence once after class.
-141,142,s04-A141F,Return,0,R,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-141,144,s04-A141F,Response,0,,Verify and score the corrected evidence once after class.
-144,145,s04-A144A,Return,5,S,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-144,146,s04-A144A,Response,0,,Verify and score the corrected evidence once after class.
-144,145,s04-A144B,Return,0,T,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-144,146,s04-A144B,Response,0,,Verify and score the corrected evidence once after class.
-144,145,s04-A144C,Return,0,U,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-144,146,s04-A144C,Response,0,,Verify and score the corrected evidence once after class.
-144,145,s04-A144D,Return,0,J,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-144,146,s04-A144D,Response,0,,Verify and score the corrected evidence once after class.
-146,147,s04-A146A,Return,5,W,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-146,152,s04-A146A,Leaflet,0,,Verify and score the corrected evidence once after class.
-146,147,s04-A146B,Return,0,X,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-146,152,s04-A146B,Leaflet,0,,Verify and score the corrected evidence once after class.
-146,147,s04-A146C,Return,0,Y,"Return the original, checklist and teacher cue for independent correction in one shared slot. File both dated versions."
-146,152,s04-A146C,Leaflet,0,,Verify and score the corrected evidence once after class.
-124,125,unit 4 retrieval repair,Return,5,,"Use the existing ten minutes with the exit cue. Prioritize genre, labeling or hundredths."
+124,125,s04-X124,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+125,126,s04-X125,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+126,127,s04-X126,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+127,128,s04-X127,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+128,129,s04-X128,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+130,131,s04-X130,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+131,132,s04-X131,Return,5,AI,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+132,133,s04-X132,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+133,134,s04-X133,Return,5,E,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+134,135,s04-X134,Return,5,AF,Read only the part of the key about the drinking claim. Hold the punctuation and spelling key until after 135d.
+136,137,s04-X136,Return,5,M,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+137,138,s04-X137,Return,5,I,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+138,139,s04-X138,Return,5,M,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+139,140,s04-X139,Return,5,I,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+142,143,s04-X142,Return,5,S,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+143,144,s04-X143,Return,5,U,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+129,130,s04-A129A,Return,5,A,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+129,130,s04-A129B,Return,0,B,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+135,136,s04-A135A,Return,5,C,A partner checked the clip with the card. Each child marks one delivery change on the script. Meet the children marked not yet from station 1.
+135,136,s04-A135B,Return,0,D,A partner checked the clip with the card. Each child marks one delivery change on the script. Meet the children marked not yet from station 1.
+135,136,s04-A135C,Return,0,E,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+135,136,s04-A135D,Return,0,F,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+140,141,s04-A140A,Response,5,I,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+140,141,s04-A140B,Response,0,J,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+140,141,s04-A140C,Response,0,K,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+140,141,s04-A140D,Response,0,AQ,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+141,142,s04-A141A,Return,5,I,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+141,142,s04-A141B,Return,0,M,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+141,142,s04-A141C,Return,0,N,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+141,142,s04-A141D,Return,0,O,A partner checked the reading with the card. Each child plans a short retake for the Skills block.
+141,142,s04-A141E,Return,0,P,A partner checked the reading with the card. Each child plans a short retake for the Skills block.
+141,142,s04-A141F,Return,0,R,A partner checked the reading with the card. Each child plans a short retake for the Skills block.
+144,145,s04-A144A,Return,5,S,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+144,145,s04-A144B,Return,0,T,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+144,145,s04-A144C,Return,0,U,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+144,145,s04-A144D,Return,0,J,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+146,147,s04-A146A,Return,5,W,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+146,152,s04-A146A,Exit filing,0,,"Hand back the corrected day 146 research. Each child checks it from the key for 152f and 152g, and the teacher scans the lists."
+146,147,s04-A146B,Return,0,X,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+146,152,s04-A146B,Exit filing,0,,"Hand back the corrected day 146 research. Each child checks it from the key for 152f and 152g, and the teacher scans the lists."
+146,147,s04-A146C,Return,0,Y,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+146,152,s04-A146C,Exit filing,0,,"Hand back the corrected day 146 research. Each child checks it from the key for 152f and 152g, and the teacher scans the lists."
+124,125,unit 4 retrieval repair,Return,5,,"Use the last five minutes of the ten, after the exit check. Prioritize genre, labeling or hundredths."
 124,125,water source notes and earlier research,Research,0,,Use earlier dated notes or the fresh 124 fallback.
 125,155,reserved federal talk paragraph 4,Exit,0,,"Keep the transcript, audio and display locator withheld until the 155 exit."
 126,147,reserved farmer food and community detail,Retrieval,0,,Keep this sentence for the argument-map retrieval.
@@ -664,72 +648,59 @@ from_day,to_day,what,where,minutes,error,note
 128,150,reserved dam delivery clause,Planning,0,,Keep the release clause out of early excerpts and searches.
 130,131,remaining private discussion observations,Choice,18,,Hear the remaining 24 pupils for 45 seconds each. Use their prepared note for a short conference cue.
 132,150,reserved city rule clause,Planning,0,,Keep the outdoor rules clause for the fresh essay evidence.
-133,134,script feedback and revision,Revision,20,,Use ten minutes for written cues and ten for revision. Keep both copies.
-134,152,corrected informative script for A152A–E,Leaflet,0,,Verify the five components from the corrected script. Verify formatting on 153.
-135,136,full announcement retakes,completion,10,,Retakes only. Use six parallel stations with five turns of up to 90 seconds including changeover. Date first recordings separately at four minutes each and retain both versions.
+133,134,script feedback and revision,Revision,20,,A partner gives one cue in Critique. Use this time for revision. Keep both copies.
+134,152,corrected informative script for A152A–E,Leaflet,0,,"Hand back the script corrected on day 134. Each child marks where it meets 152a to 152e, and the teacher scans for the focus sentence."
+135,136,full announcement retakes,completion,10,,"Run retakes at six stations, five turns of up to 90 seconds with switches. Play station 2's five announcements and mark the roster. Keep both versions."
 135,136,cumulative word check absentee form,Words,10,,Use a distinct sealed form in the existing skills block.
 137,152,sealed illustrated companion,Visual,0,,"Withhold The long table, its art and description until A152H."
 141,142,full corrected oral retakes,rereading,15,,Use six parallel stations. Five two-minute slots leave time for setup and saving.
-149,150,earlier saved essay for A150F,Essay,0,,Check the digital record with source list; cite unit 2 typing once.
-151,156,opinion and spelling verification feedback,Response,5,,Return all writing cues within the shared response window.
-152,153,earlier leaflet draft and revised formatting,Publication,0,,Check earlier revised leaflet for A153A and the formatting criterion in A152A.
-152,153,s04-A152H,filing,0,,Verify the independently corrected media response after class.
-153,156,leaflet and independent reading feedback,Response,0,,Return written notes and any pending range criteria in the shared response window.
+149,150,earlier saved essay for A150F,Setup,0,,Each child opens the day 149 essay and its source list. Scan the screens and mark the roster. Cite unit 2 typing once.
+152,153,earlier leaflet draft and revised formatting,Publication,0,,Hand back the day 152 versions. Each child points to the change for 153a.
+152,153,s04-A152H,Choice,0,,Checked in class on day 152. Meet the children marked not yet while the others read.
 132,141,dated successive prose readings and cue from 132,Choice,0,,"Bring the dated first and corrected takes, cue and meaning response. Make up missing samples in the existing choice-reading rotation."
 134,141,dated successive prose readings and cue from 134,Choice,0,,"Bring the dated first and corrected takes, cue and meaning response. Make up missing samples in the existing choice-reading rotation."
 136,141,dated successive prose readings and cue from 136,Choice,0,,"Bring the dated first and corrected takes, cue and meaning response. Make up missing samples in the existing choice-reading rotation."
 137,141,dated successive prose readings and cue from 137,Choice,0,,"Bring the dated first and corrected takes, cue and meaning response. Make up missing samples in the existing choice-reading rotation."
 138,141,dated successive prose readings and cue from 138,Choice,0,,"Bring the dated first and corrected takes, cue and meaning response. Make up missing samples in the existing choice-reading rotation."
-150,151,s04-A150A,Revision,0,,Use the earlier cue and score the corrected criterion once.
-155,156,s04-A156A,Response,0,,Return feedback from the earlier corrected evidence. Live transfer remains unscored.
-150,151,s04-A150B,Revision,0,,Use the earlier cue and score the corrected criterion once.
-155,156,s04-A156B,Response,0,,Return feedback from the earlier corrected evidence. Live transfer remains unscored.
-150,151,s04-A150C,Revision,0,,Use the earlier cue and score the corrected criterion once.
-155,156,s04-A156C,Response,0,,Return feedback from the earlier corrected evidence. Live transfer remains unscored.
-150,151,s04-A150D,Revision,0,,Use the earlier cue and score the corrected criterion once.
-155,156,s04-A156D,Response,0,,Return feedback from the earlier corrected evidence. Live transfer remains unscored.
-150,151,s04-A150E,Revision,0,,Use the earlier cue and score the corrected criterion once.
-155,156,s04-A156E,Response,0,,Return feedback from the earlier corrected evidence. Live transfer remains unscored.
-150,156,s04-A150F,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-151,156,s04-A151A,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-151,156,s04-A151B,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-151,156,s04-A151C,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-151,156,s04-A151D,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-151,156,s04-A151E,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-151,156,s04-A151F,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-151,156,s04-A151G,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152A,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152B,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152C,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152D,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152E,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152F,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152G,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-152,156,s04-A152H,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-153,156,s04-A153A,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-153,156,s04-A153B,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-153,156,s04-A153C,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-153,156,s04-A153D,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-153,156,s04-A153E,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-153,156,s04-A153F,Response,0,,"Return individual written feedback during the shared five-minute cue-reading period. Keep first evidence, correction and pending status."
-145,146,s04-X145,Return,5,W,Return one cue for W or V. Retry one locator or connection on released text.
-145,146,s04-P145-1,Return,0,W,Return the separate research note in the existing slot. Give one locator cue where needed.
+150,151,s04-A150A,Setup,0,,Hand back the draft with its source list and essay half page. A partner writes one note on the half page. No score goes on the draft.
+155,156,s04-A156A,Response,0,,Heard live on day 155 and marked on the roster. Meet the children marked not yet during the matched retries.
+150,151,s04-A150B,Setup,0,,Hand back the draft with its source list and essay half page. A partner writes one note on the half page. No score goes on the draft.
+155,156,s04-A156B,Response,0,,Heard live on day 155 and marked on the roster. Meet the children marked not yet during the matched retries.
+150,151,s04-A150C,Setup,0,,Hand back the draft with its source list and essay half page. A partner writes one note on the half page. No score goes on the draft.
+155,156,s04-A156C,Response,0,,Heard live on day 155 and marked on the roster. Meet the children marked not yet during the matched retries.
+150,151,s04-A150D,Setup,0,,Hand back the draft with its source list and essay half page. A partner writes one note on the half page. No score goes on the draft.
+155,156,s04-A156D,Response,0,,Heard live on day 155 and marked on the roster. Meet the children marked not yet during the matched retries.
+150,151,s04-A150E,Setup,0,,Hand back the draft with its source list and essay half page. A partner writes one note on the half page. No score goes on the draft.
+151,156,s04-A151A,Response,5,,Hand back the essay half page with its score. Each child reads the score before pointing to dated pieces in the folder.
+151,156,s04-A151B,Response,0,,Hand back the essay half page with its score. Each child reads the score before pointing to dated pieces in the folder.
+151,156,s04-A151C,Response,0,,Hand back the essay half page with its score. Each child reads the score before pointing to dated pieces in the folder.
+151,156,s04-A151D,Response,0,,Hand back the essay half page with its score. Each child reads the score before pointing to dated pieces in the folder.
+151,156,s04-A151E,Response,0,,Hand back the essay half page with its score. Each child reads the score before pointing to dated pieces in the folder.
+152,153,s04-A152F,Choice,0,,Checked in class on day 152. Meet the children marked not yet while the others read.
+152,153,s04-A152G,Choice,0,,Checked in class on day 152. Meet the children marked not yet while the others read.
+153,154,s04-A153B,Return,0,,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+153,154,s04-A153C,Return,0,,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+153,154,s04-A153D,Return,0,,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+153,154,s04-A153E,Return,0,,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+153,154,s04-A153F,Return,0,,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
+145,146,s04-X145,Return,5,W,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+145,146,s04-P145-1,Return,0,W,Hand back the research note with the exit and check it from the same key.
 145,146,"locator-talk turns, first makeups",Choice,5,,Hear six named pupils for 45 seconds each.
 145,147,"locator-talk turns, remaining makeups",Planning,5,,Hear the final six named pupils for 45 seconds each.
-147,148,s04-X147,Return,5,AA,"Give a position or evidence cue on a different released topic. If the held reading lacks registration or was seen, return only practice feedback and date the missing opening and ordered reasons separately."
-148,149,s04-X148,Return,5,A,Return one A or AC cue. Reconnect a released detail to the point it supports.
+147,148,s04-X147,Return,5,AA,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group. If the held reading was seen before, treat the answer as practice and leave the roster open."
+148,149,s04-X148,Return,5,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
 148,149,limits-talk turns,Revision,9,,Hear the final 12 named pupils for 45 seconds each before the device rotation.
-149,150,s04-X149,return,5,AD,Return the marked paragraph. Use a different released claim to retry a missing link or an unsupported close during Setup and return.
+149,150,s04-X149,return,5,AD,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group. Retry a missing link or an unsupported close on a different released claim."
 152,153,"rereading turns, first makeups",Choice,9,,"Hear twelve named readers for 45 seconds each, using released print."
 152,154,"rereading turns, remaining makeups",rereading,9,,Hear the last twelve named readers for 45 seconds each during parallel reading.
-153,154,s04-A153A,Return,5,AF,Use the shared five minutes for the private cue and locate the corrected leaflet. The closing response remains on day 156.
+153,154,s04-A153A,Return,5,AF,Checked in class from the key the day before. Hand the work back and meet the children marked not yet. Change the roster mark when a child shows it.
 153,154,"publication-talk turns, first makeups",Planning,9,,Hear twelve named pupils for 45 seconds each while others plan.
 153,155,"publication-talk turns, remaining makeups",conferences,9,,Hear the remaining twelve named pupils for 45 seconds each during released choice reading.
-154,155,s04-X154,Return,5,AP,Return an A or AP cue. Choose a fresh detail or visual on released work.
+154,155,s04-X154,Return,5,AP,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
 154,155,planning talk follow-up,Discussion,0,,The 24 not heard on day 154 have named turns in the existing day 155 rotation.
-155,156,s04-X155,Response,0,A,Return the written cue in the existing first five minutes. Use a different released point and detail to retry.
-155,156,s04-X155B,Response,0,D,Return the spoken revision cue in the shared feedback period. Retry an unfamiliar-listener line with a partner or privately.
-155,156,unfinished day 155 private recordings,Choice,18,,Use six three-minute named turns first. Date further private turns outside the block and leave unavailable evidence pending.
+155,156,s04-X155,Words,2,A,"Read the key aloud. Each child fixes one answer in another color. Scan for the look-for, mark the roster and show one example to the class. The children marked not yet are the next small group."
+155,156,s04-X155B,Choice,17,D,"Play the visitor lines from stations 2 to 6 while children read alone, and mark the roster. A partner checked each line with the card."
+155,156,unfinished day 155 private recordings,Choice,3,,Partners run any unfinished recording at a station. Use three minutes for notes and date any gap that remains.
 2,3,s01-X2c,Return,0,B,Return a private cue inside the shared repair after the paired oral evidence. Hold feedback for pending speakers until heard.
 10,11,s01-X10b,Return,0,B,Return the first six cues privately. Keep pending notes private until oral evidence is collected. Use unrelated examples for repair.
 1,2,s01-X1S1,Grammar,1,BB,Return both Skills responses together. Compare letters privately during the opening board task.
@@ -1011,85 +982,85 @@ from_day,to_day,what,where,minutes,error,note
 119,120,successive reading evidence,Listener,1,,Give reading cues with the other private notes. Keep missed observations pending for Choice reading on 121.
 120,121,discussion observations and pending private turns,Live,5,,Return written cues. During the first transition hear up to six 45-second private responses. Use subsequent transitions for outstanding word turns and questions.
 86,87,s03-P86V,Return,0,F,Return the recognition cue with the travel edit in the same ten minutes.
-134,135,X134 editing cues and marked message,Response,2,F,Return after 135d. Correct one boundary or spelling privately.
-124,125,s04-X124a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-124,125,s04-X124b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-125,126,s04-X125a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-125,126,s04-X125b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-126,127,s04-X126a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-126,127,s04-X126b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-127,128,s04-X127a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-127,128,s04-X127b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-128,129,s04-X128a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-128,129,s04-X128b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-130,131,s04-X130a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-130,131,s04-X130b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-131,132,s04-X131a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-131,132,s04-X131b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-132,133,s04-X132a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-132,133,s04-X132b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-133,134,s04-X133a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-133,134,s04-X133b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-134,135,s04-X134a,Choice,1,AH,"Give the spelling cue privately in Choice reading, away from the cumulative cards."
-134,135,s04-X134b,Choice,0,AL,"Give the spelling cue privately in Choice reading, away from the cumulative cards."
-136,137,s04-X136a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-136,137,s04-X136b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
-137,138,s04-X137a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-137,138,s04-X137b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
-138,139,s04-X138a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-138,139,s04-X138b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
-139,140,s04-X139a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-139,140,s04-X139b,Words,0,N,Share the opening word review minute. Give a private written cue for the next grouping.
-142,143,s04-X142a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-142,143,s04-X142b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-143,144,s04-X143a,Words,1,AH,Share the opening word review minute. Give a private written cue for the next grouping.
-143,144,s04-X143b,Words,0,AL,Share the opening word review minute. Give a private written cue for the next grouping.
-145,146,s04-X145a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
-145,146,s04-X145b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
-147,148,s04-X147a,Words,1,AH,Compare the last syllable to a familiar spelling and retry on a fresh word. Keep the original and the written cue.
-147,148,s04-X147b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
-148,149,s04-X148a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
-148,149,s04-X148b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
-149,150,s04-X149a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
-149,150,s04-X149b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
-154,155,s04-X154a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
-154,155,s04-X154b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
-155,156,s04-X155a,Words,1,AH,Return the pair and division with a written cue in the first minute. Use only for grouping.
-155,156,s04-X155b,Words,0,AL,Return the pair and division with a written cue in the first minute. Use only for grouping.
-157,159,sC-A157P,Return,4,C,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,159,sC-A157R,Return,0,B,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,159,sC-A157V,Return,0,B,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,159,sC-A157U,Return,0,C,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,159,sC-A157C,Return,0,C,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,159,sC-A157I,Return,0,A,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,159,sC-A157S,Return,0,A,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,159,sC-A157M,Return,0,A,Shared packet from day 157. Mark one priority and keep the original with the retry.
-158,159,sC-A158P,Return,4,C,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,159,sC-A158R,Return,0,B,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,159,sC-A158V,Return,0,B,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,159,sC-A158U,Return,0,C,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,159,sC-A158C,Return,0,C,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,159,sC-A158I,Return,0,A,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,159,sC-A158S,Return,0,A,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,159,sC-A158M,Return,0,A,Shared packet from day 158. Mark one priority and keep the original with the retry.
-157,160,sC-A157J,Return,4,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157L,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157O,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157D,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157T,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157H,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157Y,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157A,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157B,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157F,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157Q,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157Z,Return,0,F,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157X,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157W,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-157,160,sC-A157N,Return,0,E,Shared packet from day 157. Mark one priority and keep the original with the retry.
-158,160,sC-A158WA,Return,4,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,160,sC-A158WB,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,160,sC-A158WC,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,160,sC-A158WD,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
-158,160,sC-A158WE,Return,0,G,Shared packet from day 158. Mark one priority and keep the original with the retry.
-159,160,sC-X159,Return,3,H,Shared packet from day 159. Mark one priority and keep the original with the retry.
+134,135,X134 editing cues and marked message,Response,2,F,Read the editing key aloud after 135d. Each child fixes one boundary or spelling in another color.
+124,125,s04-X124a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+124,125,s04-X124b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+125,126,s04-X125a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+125,126,s04-X125b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+126,127,s04-X126a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+126,127,s04-X126b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+127,128,s04-X127a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+127,128,s04-X127b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+128,129,s04-X128a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+128,129,s04-X128b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+130,131,s04-X130a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+130,131,s04-X130b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+131,132,s04-X131a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+131,132,s04-X131b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+132,133,s04-X132a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+132,133,s04-X132b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+133,134,s04-X133a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+133,134,s04-X133b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+134,135,s04-X134a,Choice,1,AH,"Check both from the key in one minute of Choice reading, away from the cumulative cards."
+134,135,s04-X134b,Choice,0,AL,"Check both from the key in one minute of Choice reading, away from the cumulative cards."
+136,137,s04-X136a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+136,137,s04-X136b,Words,0,N,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+137,138,s04-X137a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+137,138,s04-X137b,Words,0,N,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+138,139,s04-X138a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+138,139,s04-X138b,Words,0,N,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+139,140,s04-X139a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+139,140,s04-X139b,Words,0,N,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+142,143,s04-X142a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+142,143,s04-X142b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+143,144,s04-X143a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+143,144,s04-X143b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+145,146,s04-X145a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+145,146,s04-X145b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+147,148,s04-X147a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+147,148,s04-X147b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+148,149,s04-X148a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+148,149,s04-X148b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+149,150,s04-X149a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+149,150,s04-X149b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+154,155,s04-X154a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+154,155,s04-X154b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+155,156,s04-X155a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+155,156,s04-X155b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
+157,159,sC-A157P,Return,4,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157R,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157V,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157U,Return,0,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157C,Return,0,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157I,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157S,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157M,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158P,Return,4,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158R,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158V,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158U,Return,0,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158C,Return,0,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158I,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158S,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158M,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,160,sC-A157J,Return,6,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157L,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157O,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157D,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157T,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157H,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157Y,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157A,Return,0,F,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157B,Return,0,F,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157F,Return,0,F,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157Q,Return,0,F,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157Z,Return,0,F,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157X,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157W,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+157,160,sC-A157N,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
+158,160,sC-A158WA,Return,2,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
+158,160,sC-A158WB,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
+158,160,sC-A158WC,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
+158,160,sC-A158WD,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
+158,160,sC-A158WE,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
+159,160,sC-X159,Return,3,H,Read the key aloud. Each child fixes the answer in another color. Scan for the open question about shade and mark the roster.

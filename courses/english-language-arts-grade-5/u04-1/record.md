@@ -42,7 +42,7 @@ Print one roster for the room. Walk while the class checks from the key, and loo
 | 148 | X148 | A date and a place beside each fact | | |
 | 149 | X149 | The marked change to the lunch detail | | |
 | 150 | A150F | The day 149 file and its list open | | |
-| 151 | A151F, A151G | The saved revision opens; four corrected words with entries | | |
+| 151 | A151F, A151G | The saved revision opens; four corrected words with headings | | |
 | 152 | A152A to A152E | One sentence that names the focus | | |
 | 152 | A152F, A152G | Every source used is on the list | | |
 | 152 | A152H | A picture detail with what it adds | | |
@@ -52,6 +52,10 @@ Print one roster for the room. Walk while the class checks from the key, and loo
 | 155 | X155, X155B | A detail beside each point; an audible line | | |
 | 155 | A156A to A156D | The feature is tied to the main idea | | |
 | 156 | A156E | Two dated pieces for different readers | | |
+| 157 | A157J to A157N, checked on day 160 | The three perfect forms in the notebook sentences | | |
+| 158 | A158WA to A158WE | Talk or a detail that slows one moment | | |
+| 159 | X159, checked on day 160 | The open question about shade | | |
+| 160 | X160 | The plant that moved given as the cause | | |
 
 ## Essay half page
 

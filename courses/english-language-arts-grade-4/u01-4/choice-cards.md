@@ -35,7 +35,7 @@ Check the entry. Find the misplaced detail.
 My choice or repair: ________________________________________
 
 Match these January 17 pieces to plan, draft, feedback and revision. Then put them in order.
-The last sign.
+Mina's question instead of steps.
 Leila's drawing of three steps.
 It sounded like homework.
 Ben's four-step invitation.

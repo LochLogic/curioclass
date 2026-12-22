@@ -12,7 +12,7 @@ teacher_note: Give each child only today’s word box after collecting spelling.
 
 <p style="break-inside: avoid">Name ____________________<br>
 <!-- item: s01-P1-parts -->
-Read the last line of the second gate try. What does Ben stop before the third one comes? Write it and mark its parts.<br>
+Read the last line of the second gate try. Which word names what the gate was about to make for the third time? Write it and mark its parts.<br>
 ____________________________________________<br>
 <!-- item: s01-P1-sense -->
 What does that word mean in that line?<br>

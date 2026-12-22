@@ -99,7 +99,7 @@ Wrong: Copy a prepared portrait without reading. (x).
 
 ## s01-P12-5
 
-Text: g4-u1-01; February 10, stanzas 2, 3 and 5
+Text: g4-u1-01; February 10, stanzas 2, 3 and 4
 
 Prompt: Find three words in February 10.
 1. Who covered his ears.
