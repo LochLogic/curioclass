@@ -54,6 +54,10 @@ only a CSV change can fix goes under "Data fixes for the lead".
 4. Safety (choking-size pieces, scissors, food, movement), and no child made to disclose family, home or money.
 5. Do not solve every check item yourself: a blind key read solves them all after you. Check a key only where it
    looks wrong to you; a key that marks a right answer wrong is FIRM.
+6. Exit and check questions, one at a time (the kinds readers missed in the planted-fault test, 2026-12-22): name the line
+   of this day or an earlier one that taught each thing the question asks for; when there is none, that is FIRM. Then look
+   for its answer in everything students read, hear or keep that day, story and source files too; an answer they can copy is
+   FIRM, never SOFT. A thing a step uses that no materials or print line lists is FIRM when the step cannot run without it.
 
 ## Severity (AGENTS.md)
 FIRM is a hard fault only: unsafe; wrong content or fact; a key that marks a right answer wrong or gives the answer

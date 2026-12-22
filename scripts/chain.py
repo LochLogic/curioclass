@@ -2,6 +2,7 @@ r"""Course chain: each course of a chain subject is a tree of layers, and only w
 change (Lemay, 2026-12-02; the test runs on Arts and Music only).
 
     python -X utf8 scripts/chain.py status [<course>] [--all]    the tree: every node's own stamp state and chain state
+    python -X utf8 scripts/chain.py older <course>               held nodes whose parent changed after their read
     python -X utf8 scripts/chain.py queue [--final]              the next read line for every workable node (--final:
                                                                  the trusted final reads that are ready)
     python -X utf8 scripts/chain.py regreen <node> [--dry-run]   a spelling or punctuation edit turns a node green again
@@ -242,7 +243,7 @@ def _fh(files, hashes):
 
 
 def _unfh(s):
-    return dict(x.rsplit('@', 1) for x in s.split('; ') if '@' in x) if s else {}
+    return dict(x.rsplit('@', 1) for x in re.split(r'; | \| ', s) if '@' in x) if s else {}   # ' | ' joins a band's grades
 
 
 def _rows_of(node):
@@ -778,6 +779,36 @@ def _parent_then(node, full):
     return out
 
 
+def older(course):
+    """[(node, parent, files)] of the held nodes whose parent text moved since the read, by more than its spelling
+    (backlog B7: a compare with the parent's latest stamp row raised false alarms on chain courses, whose reads record
+    the parent's anchor). `files` is None when the parent text read is not on record."""
+    out = []
+    for node, p in tree(course):
+        if not p or stamp.state(node) != 'held':
+            continue
+        r = stamp.latest().get(node)
+        was = _parent_then(node, r) if r else None
+        if was is None:
+            out.append((node, p, None))
+            continue
+        base = {f.split('#')[0]: (f, h) for f, h in was.items()}
+        moved = []
+        for f, h in _unfh(parent_text(p)).items():
+            wf, wh = (f, was[f]) if f in was else base.get(f.split('#')[0], (None, None))
+            if wf is None or (wf, wh) == (f, h):
+                continue
+            old = text_at(wf, wh)
+            if old is not None and wf != f:
+                old = _slice_text(f, old.encode('utf-8'))
+            cur = (text_at(f, h) if in_chain(node) else text_now(f)) or ''
+            if old is None or not mechanical(old, cur)[0]:
+                moved.append(f)
+        if moved:
+            out.append((node, p, moved))
+    return out
+
+
 def delta_ready(node):
     d = drift(node)
     if not tracked(node):
@@ -813,7 +844,7 @@ def delta_info(node):
         else:
             base = {wf.split('#')[0]: wf for wf in was}
             for f, h in now.items():
-                wf = base.get(f.split('#')[0])
+                wf = f if f in was else base.get(f.split('#')[0])      # a band's grades share one file name
                 if wf is None and was:        # a parent file not on record with the read: checked as it stands
                     continue
                 if wf == f and was[f] == h:
@@ -1537,6 +1568,7 @@ def self_test():
             reset()
             assert not green('day:demo-k-2:1') and next_line('day:demo-k-2:1') == 'regreen day:demo-k-2:1'
             assert regreen('day:demo-k-2:1')[0] and green('day:demo-k-2:1')
+            assert older('demo-k-2') == [], older('demo-k-2')
             # a sign-off moves only the version line: re-greened as status, never as a text change
             assert _no_version('---\nversion: draft 1\n---\nA\n') == _no_version('---\nversion: draft 1, signed off 2026-12-16\n---\nA\n')
             assert _no_version('---\nversion: x\n---\nA\n') != _no_version('---\nversion: x\n---\nB\n')
@@ -1568,6 +1600,9 @@ def self_test():
             except SystemExit:
                 pass
             stamp.accept(str(rep), 'contributor')                                 # a full read: the anchor moves
+            reset()
+            assert [x[:2] for x in older('demo-k-2')] == [('section:demo-k-2:1.1', 'unit:demo-k-2:1')], older('demo-k-2')
+            assert _unfh('a.csv#1@x | a.csv#2@y; b@z') == {'a.csv#1': 'x', 'a.csv#2': 'y', 'b': 'z'}
             reset()
             assert chain_state('unit:demo-k-2:1') == 'ready' and chain_state('section:demo-k-2:1.1') == 'blocked'
             assert [x[2] for x in layers('demo-k-2')][3] == 'final read'
@@ -1735,6 +1770,8 @@ def main(a):
     p.add_argument('--why', required=True)
     p.add_argument('--codex', action='store_true', help='a side subject\'s Codex pass counts as final (marked kind codex)')
     p.add_argument('--course', help='with --codex: every ready node of this side-subject course, top down')
+    p = sub.add_parser('older', help='held nodes whose parent changed after they were read')
+    p.add_argument('course')
     p = sub.add_parser('issues')
     p.add_argument('--apply', action='store_true')
     o = ap.parse_args(a)
@@ -1780,6 +1817,12 @@ def main(a):
                 print('%s: %s' % (n, w))
         for n in o.nodes:
             print('%s: %s' % (n, carry(n, o.why, o.codex)[1]))
+    elif o.cmd == 'older':
+        got = older(o.course)
+        for n, p, fs in got:
+            print('%-55s %s' % (n, 'read against a parent not on record' if fs is None else
+                                '%s moved since: %s' % (p, ', '.join(fs))))
+        print('chain older %s: %d held node(s) read against an older parent' % (o.course, sum(1 for x in got if x[2])))
     elif o.cmd == 'issues':
         for x in issues(apply=o.apply):
             print(x)
