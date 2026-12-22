@@ -220,8 +220,8 @@ science-grade-7,u03-2,,investigation,"membrane comparison: starch and glucose in
 science-grade-7,u03-2,,term,membrane,day 47,planned,yes
 science-grade-7,u03-2,,term,"digestion: breakup of large food molecules into small ones, adding water, no atoms lost",days 49 to 52,planned,yes
 science-grade-7,u03-2,,term,conservation of atoms,review of science-grade-7 u01-4; planned only,planned,no
-science-grade-7,u03-3,,term,villus,day 55,planned,yes
-science-grade-7,u03-3,,case,"intestine lining schematics at stated scale (folds, villi, lining cells)",days 55 and 56,planned,
+science-grade-7,u03-3,55,term,villus,day 55; day 55; more than one are villi,written,yes
+science-grade-7,u03-3,55,case,"intestine lining schematics at stated scale (folds, villi, lining cells)","days 55 and 56; three drawings, each closer, marked not to scale; folds and villi used again on day 56",written,
 science-grade-7,u03-4,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32,planned,no
 science-grade-7,u03-4,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-5 u02-3 day 28,planned,no
 science-grade-7,u03-4,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",day 62,planned,yes
@@ -403,10 +403,10 @@ science-grade-7,u03-2,,term,"fair test: keep the same, change one thing, watch o
 science-grade-7,u03-2,,term,control: a matched comparison that leaves out the tested change,"review of science-grade-6 u02-1 day 21, days 47 and 48",planned,no
 science-grade-7,u03-2,,case,"plant pots differing in light, protein and fat along the gut, cracker and pasta indicator records","invented practice, days 47, 49 and 50, iodine results on paper only",planned,
 science-grade-7,u03-2,,term,indicator,"day 50, a test signal interpreted with the printed key",planned,yes
-science-grade-7,u03-2,51,model,linked starch and protein units contrasted with three fatty-acid parts joined to glycerol,"day 51, printed arrangements with separate product cards; day 51",written,
+science-grade-7,u03-2,51,model,linked starch and protein units contrasted with three fatty-acid parts joined to glycerol,"day 51, printed arrangements; day 51",written,
 science-grade-7,u03-2,,case,"unmatched bag temperatures, salt and protein passage, remaining fiber, bread crumb signals, five-unit chain and two-sugar breakup","invented for practice, E47 to E52 only",planned,
 science-grade-7,u03-3,,term,scale bar: a line showing a stated length in the specimen,"review of science-grade-6 u06-2 day 141, day 55 ruler example only",planned,no
-science-grade-7,u03-3,,case,"peroxide, linked carbohydrate and diamond with a laboratory membrane","invented practice record, day 54 item 1 and supporting prompt only",planned,
+science-grade-7,u03-3,54,case,"peroxide, linked carbohydrate and diamond with a laboratory membrane","invented practice record, day 54 item 1 and supporting prompt only; invented membrane record, day 54 item 1 and supporting prompt only",written,
 science-grade-7,u03-3,,case,folded towel at a spill and interrupted delivery to shops,"analogy sketches only, days 56 and 57",planned,
 science-grade-7,u03-3,,case,"blood sugar change, fish gut schematics, mucus layer and reduced folding with lower blood delivery","invented for practice, E53 and E55 to E57 only",planned,
 science-grade-7,u03-4,,model,energy arrows across the system boundary,"review of science-grade-7 u02-1, planned only, show the arrows locally on day 58",planned,
@@ -659,3 +659,9 @@ science-grade-7,u03-2,50,case,"cracker, pasta and sugar water indicator records,
 science-grade-7,u03-2,51,term,amino acid: a small unit that protein chains are built from,day 51,written,yes
 science-grade-7,u03-2,51,term,glycerol and fatty acid: the parts a fat is built from,day 51,written,yes
 science-grade-7,u03-2,52,skill,"count atoms before and after a breakup, water included",day 52; count table kept for day 53,written,
+science-grade-7,u03-3,53,model,"solid and dashed model arrows: solid for a record, dashed for maybe",day 53; the blood arrow turns solid on day 55,written,
+science-grade-7,u03-3,53,case,"damaged lining, starch broken as usual, blood sugar rises less (exit only)",invented for practice,written,
+science-grade-7,u03-3,55,case,"two model fish guts, smooth folds and finger-covered folds (exit only)","invented for practice, in words",written,
+science-grade-7,u03-3,56,case,"looped towel and flat cloth held up dry; four model linings with 12, 30, 80 and 15 units crossing",invented lining record,written,
+science-grade-7,u03-3,56,case,mucus layer three times as thick as usual (exit only),invented for practice,written,
+science-grade-7,u03-3,57,case,"blocked road and empty shops, matched to lining, blood and muscles",analogy; the fewer-folds record is the exit only,written,

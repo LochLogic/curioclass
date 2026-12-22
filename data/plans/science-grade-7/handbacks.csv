@@ -92,8 +92,8 @@ from_day,to_day,what,where,minutes,error,note
 41,43,Unit 3 readiness new substances,Launch,10,,Unit 3 opening repair per s03 field 4.
 41,58,Unit 3 readiness matter movement,Warm-up,3,,Unit 3 opening repair per s03 field 4.
 41,43,Unit 3 readiness finish profiles,Launch,5,,Continue the day 41 paper repair.
-41,58,Unit 3 readiness reconnect cycle,Launch,3,,Continue the day 41 paper repair.
-41,58,Unit 3 readiness repair route,Together: close the readiness response,4,,Continue the day 41 paper repair.
+41,58,Unit 3 readiness reconnect cycle,Launch,2,,Continue the day 41 paper repair.
+41,58,Unit 3 readiness repair route,Launch,3,,Students who passed write what the drawing leaves out.
 27,28,s02-P27-1,Warm-up,0,,Return the prediction with the written task on the same page.
 39,40,s02-P39-1,Warm-up,0,,On the returned Rebuild record. Use its existing feedback and revision time once.
 42,43,s03-X42,On your own,5,,Small group draws one labeled arrow. Whole class if many.
@@ -108,3 +108,15 @@ from_day,to_day,what,where,minutes,error,note
 50,51,s03-X50,Warm-up,3,C,Ask where the starch atoms went.
 51,52,s03-X51,Warm-up,3,A,Loop whole molecules.
 52,53,s03-X52,Warm-up,5,C,Count the atoms in a two-sugar breakup again. Keep the count table from day 52.
+53,55,s03-X53,Warm-up,5,E,Draw the route from the intestine to the blood to the muscles.
+54,55,s03-E1,Launch,10,,Fix the starred part in a second color. Not scored again. Whole class together if over a third missed the same part.
+54,55,s03-X54,On your own,5,F,Name what living lining has that the membrane does not. Not scored.
+55,56,s03-X55,Warm-up,5,,Count a smooth edge and a bumpy edge over the same squares. The not yet pile meets in On your own.
+56,57,s03-X56,Warm-up,5,E,Follow the blood to two other parts of the body. The not yet pile meets in On your own.
+56,57,s03-W56,Warm-up,0,,Read in class against the look-fors. Goes back in the folder with no score.
+57,58,s03-X57,On your own,5,E,Connect the lining to what reaches the cells.
+58,59,s03-X58,Warm-up,3,D,Circle what can hold a carbon atom.
+59,60,s03-X59,Warm-up,3,C,Find the rest of the toast in the tank.
+60,61,s03-X60,Warm-up,5,D,Put the carbon in a product and keep energy separate.
+61,62,s03-X61,Warm-up,3,E,Draw the blood loop that joins lungs and muscle.
+62,63,s03-X62,Warm-up,5,D,"Trace one food atom through the cell. If more students showed G, use G here and D in On your own."
