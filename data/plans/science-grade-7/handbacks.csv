@@ -136,3 +136,7 @@ from_day,to_day,what,where,minutes,error,note
 72,73,s04-X72,Warm-up,3,,Name the change and one constant in a new plan.
 73,74,s04-X73,Warm-up,3,A,Compare a gain with a soil loss.
 74,75,s04-X74,Warm-up,5,B,Use the atom table: what could light put in it?
+67,68,c1-E67a c1-E67b c1-E67c,On your own,5,A,"First group. It also takes check error B, a count that does not match."
+67,68,c1-E67d c1-E67e c1-E67f,On your own,5,C,Second group. It also takes check errors D and E.
+67,68,c1-E67g c1-E67h,On your own,5,F,"Third group. It also takes check error G, going over the limit."
+68,69,c1-X68,Warm-up,0,,"A written line only, folded inside the day 66 slip. No class time."

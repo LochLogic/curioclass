@@ -27,7 +27,7 @@ A says that plant food comes mostly from soil. B says that sunlight supplies ato
 
 ## Supplies and safety
 
-Days 72 and 73 use ten sets of cups, beans and paper towels. Each set needs six untreated beans, two clear plastic cups, two paper towels, two loose covers, a tray, a ruler and 40 mL of water, half of it saved for later days. Handlers wear splash goggles to pour, and they wash with soap afterward. Follow allergy plans privately. Nobody tastes anything, and covers are never sealed. Days 70, 73 and 74 use paper response boards. Days 69 and 71 use sticky notes and chart paper. All plant mass records are invented for practice, and you say so aloud.
+Days 72 and 73 use ten sets of cups, beans and paper towels. Each set needs six untreated beans, two clear plastic cups, two paper towels, two loose covers, a tray, a ruler, a small cup for the water and 40 mL of water, half of it saved for later days. The class needs one measuring cup or syringe marked at 20 mL. Handlers wear splash goggles to pour, and they wash with soap afterward. Follow allergy plans privately. Nobody tastes anything, and covers are never sealed. Days 70, 73 and 74 use paper response boards. Days 69 and 71 use sticky notes and chart paper. All plant mass records are invented for practice, and you say so aloud.
 
 ## A room with nothing
 
