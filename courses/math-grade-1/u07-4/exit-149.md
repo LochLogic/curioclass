@@ -8,7 +8,7 @@ teacher_note: Cut the four slips apart and give each child only the slip for the
 ---
 # Transfer slips, day 149
 
-<style>body.student { font-size: 18pt; } .student pre { break-inside: avoid; }</style>
+<style>body.student { font-size: 18pt; } .student pre { break-inside: avoid; } .student h2, .student h2 + p { break-after: avoid; }</style>
 
 Invented for practice.
 

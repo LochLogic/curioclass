@@ -1240,7 +1240,7 @@ def md(text, items, teacher=False):
         '{work}', '<div class="sketch work"></div>').replace('{small}', '<div class="sketch small"></div>').replace(
         '{tall}', '<div class="sketch tall"></div>')
     text = re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>' % (len(m[0]) * 0.45), text)
-    return tables(markdown.markdown(text, extensions=['tables', 'sane_lists']))
+    return tables(keep_drawings(text, lambda x: markdown.markdown(x, extensions=['tables', 'sane_lists'])))
 
 
 UNIT_WORD = {'ft': 'feet', 'in': 'inches', 'cm': 'centimeters', 'm': 'meters', 'yd': 'yards', 'units': 'units'}
@@ -3235,6 +3235,28 @@ def art_in(body, course, path, out):
     return body
 
 
+SVG_BLOCK = re.compile(r'<svg\b.*?</svg>', re.S)
+SVG_SHAPE = re.compile(r'<(?:path|rect|circle|ellipse|line|polyline|polygon|text|use|image)\b')
+
+
+def shapes_in(t):
+    """How many shapes sit inside the drawings of a page."""
+    return sum(len(SVG_SHAPE.findall(s)) for s in SVG_BLOCK.findall(t))
+
+
+def keep_drawings(text, convert):
+    """convert(text), with every drawing whole. An <svg> set hard against other content is parsed as prose: markdown
+    lifts its shapes out and it prints empty (59 math grade 1 and 2 pieces, 2026-12-22). When shapes are lost, convert
+    again with each drawing held out and put back; a page that loses none is returned as it always was."""
+    out = convert(text)
+    if shapes_in(out) >= shapes_in(text):
+        return out
+    held = SVG_BLOCK.findall(text)
+    k = iter(range(len(held)))
+    out = convert(SVG_BLOCK.sub(lambda m: '<span data-drawing="%d"></span>' % next(k), text))
+    return re.sub(r'<span data-drawing="(\d+)"></span>', lambda m: held[int(m[1])], out)
+
+
 def build_piece(p, items, wrongs, errors):
     h, course = p['head'], p['head']['course']
     WORD_AT[:] = [course, None]
@@ -3244,7 +3266,7 @@ def build_piece(p, items, wrongs, errors):
     body = re.sub(r'^# .+\n', '', p['body'], count=1, flags=re.M)
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
-    mdh = lambda t: markdown.markdown(typed_lines(t), extensions=['tables'])
+    mdh = lambda t: keep_drawings(typed_lines(t), lambda x: markdown.markdown(x, extensions=['tables']))
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
     if kind == 'story':
@@ -3707,6 +3729,10 @@ def self_test():
     assert words('<script>var x = 1;</script><!-- a note -->One') == 1
     assert words('If a < b and c > d, say so.') == 8
     assert words('**Bold** and _____ blanks | 42 |') == 3
+    svg = '<p>One</p><svg viewBox="0 0 9 9">'+ '<g><rect width="3" height="3"/><circle r="2"/></g></svg>\n\nTwo'
+    plain = lambda x: markdown.markdown(x, extensions=['tables'])
+    assert shapes_in(keep_drawings(svg, plain)) == 2          # a drawing set against other content keeps its shapes
+    assert keep_drawings('One\n\nTwo', plain) == plain('One\n\nTwo')
     print('lesson.py self-test: ok')
     return 0
 
