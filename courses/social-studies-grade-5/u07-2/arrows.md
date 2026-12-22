@@ -7,6 +7,8 @@ credit: Curio Class original, CC BY 4.0. U7-cher U7-uk U7-act U7-round U7-trail 
 ---
 # Homelands and displacement
 
+<style>table ~ table td, table ~ table th { height: auto !important; padding-top: .12em !important; padding-bottom: .12em !important; } table ~ table th:first-child { width: 25%; } table ~ table th:nth-child(2) { width: 22%; } li { line-height: 1.25; } .student p { margin: .2em 0; } .student ul { margin: .2em 0; }</style>
+
 Park histories and nation accounts. Approximate directions, north up, not to scale.
 
 Dated records
