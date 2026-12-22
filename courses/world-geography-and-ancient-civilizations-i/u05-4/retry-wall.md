@@ -7,16 +7,16 @@ credit: ours
 ---
 # Retry Wall
 
-Made up. A royal child fills a wall. A smaller adult holds the ruler’s tax order. A divine title appears above.
+This case is made up. A wall painting shows a royal child who is as tall as the wall. A much smaller adult stands beside the child and holds the ruler’s tax order. Words above the child say “child of the god.”
 
-**C** What does size suggest?
+**C** What does the size of the child suggest?
 
-**X** How do the title and order link powers?
+**X** How do the title and the tax order join two kinds of power?
 
-**K** Whose agreement cannot be read from the wall?
+**K** Whose opinion does the wall not show?
 
 **J** Why might related rulers in different buildings belong to one dynasty?
 
-**W** A caption credits Hatshepsut with no projects. What named action corrects it?
+**W** A museum label says that Hatshepsut ordered no projects. What would you write to correct it?
 
-Evidence ____________________________________________
+Write your answer on your student page.

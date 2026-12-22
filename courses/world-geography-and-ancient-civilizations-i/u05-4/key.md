@@ -7,9 +7,20 @@ credit: ours
 ---
 # Section 5.4 teacher key
 
-Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each requested component. Credit equivalent supported responses. Follow the student’s own earlier reasoning and count a mistake once. Give no hints.
+Teacher only. Score every part 2 when it is right without help, 1 when it is partly right, and 0 when it needs teaching. Accept any other answer that the evidence supports. Count one mistake only once, even when it affects two answers. The letters after each answer name the mistakes to look for, and they match the Repair guide.
 
-**s05-W68** Credit both answers, one attributed detail per source, explained human choices and local power, a reasoned reply and a specific limit. For example, water enabled farming but could not organize the Giza bakeries. Rekhmire’s procession shows Egyptian selection. Meroe pyramids show local royal investment while leaving household opinion open. (B AI)
+| Repair group | Letters |
+|---|---|
+| River | A, AB (part 2), B, I |
+| Society and belief | C, X, K, J, W, Y, D, L, E, M, N, Z, AA, AK, U |
+| Achievements | AE, AF, F, AB (part 6), AC, AD, O, T |
+| Kush and sources | G, Q, P, AJ, AI, AG, H, R, S, V, AH |
+
+**s05-P68-1** For example, clear mud out of the channel and agree whose field gets water first. Accept planting, weeding, guarding or mending a bank. (B)
+
+**The table on day 68** River turn: the Nile, no date, made for class after a history textbook. A settlement at Giza: Giza, about 2500 BCE, after the excavators’ account. A procession detail: Thebes, about 1504 to 1425 BCE, unnamed Egyptian painters; the copy is by Nina de Garis Davies, 1925. Local monuments: Meroe and Hamadab in Kush, late first century BCE for the stela, after UNESCO and Michael Zach.
+
+**s05-W68** In class, look for a choice that people made. For a full reading, credit both answers, one attributed detail per source, explained human choices and local power, a reasoned reply and a specific limit. For example, water enabled farming but could not organize the Giza bakeries. Rekhmire’s procession shows Egyptian selection. Meroe pyramids show local royal investment while leaving household opinion open. (B AI)
 
 **s05-X68** for example, boats could move food, but neither the map nor selected images establish how much reached each household. A dated household receipt could document one delivery. Accept another river benefit linked to a specific gap and justified addition. (B V AI)
 
@@ -61,7 +72,7 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **s05-E7-1** For example, both farmed (Nile basins and Meroe fields) and had women rulers (Hatshepsut and Amanirenas). Accept two supported parallels across the societies without assuming identity. (AJ)
 
-**s05-E7-2** Pair political and economic evidence with dates on both sides. H shows Egyptian viceroy and tribute power in fourteenth-century BCE Nubia. Dynasty 25 Kushite rulers governed Egypt in the eighth and seventh centuries BCE. Giza bakeries provisioned pyramid work around 2500 BCE. K reports domestic life and research on iron production at Hamadab, third century BCE to fourth century CE. Accept equivalent dated pairs. Judge dates separately. (G S)
+**s05-E7-2** Pair political and economic evidence with dates on both sides. H shows an Egyptian viceroy and tribute in the fourteenth century BCE. Dynasty 25 Kushite rulers governed Egypt in the eighth and seventh centuries BCE. Giza bakeries provisioned pyramid work around 2500 BCE. K reports domestic life and research on iron production at Hamadab, third century BCE to fourth century CE. Accept equivalent dated pairs. Judge dates separately. (G S)
 
 **s05-E7-3** H presents an Egyptian elite view of tribute, K adds domestic traces and a Kushite monument such as Meroe pyramids shows local royal sponsorship. (AI)
 
@@ -69,7 +80,7 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **s05-E7-5** Specific cases cannot establish entire economies, all opinions or the power of all women. Accept a concrete comparison limit. (V)
 
-**s05-E8-1** H original, unnamed painters for Huy at Thebes around 1347 to 1318 BCE, likely for elite tomb viewers to display authority. Copy, Wilkinson 1923 to 1927, production location unspecified, museum viewing and study. K remains, unknown builders or occupants at Hamadab in Sudan, third century BCE to fourth century CE, inferred domestic use with no clear readership. Report, Babiker in University of Khartoum journal, 2025 issue posted 2026, probably for archaeology readers studying settlement. Accept unknown writing place. Mark each layer, supported inferences and unknowns. (AG)
+**s05-E8-1** H original, unnamed painters for Huy at Thebes in the 1300s BCE, facts 1 to 4, likely for elite tomb viewers to display authority. Copy, Wilkinson 1923 to 1927, production location unspecified, museum viewing and study, facts 5 and 6. K remains, unknown builders or occupants at Hamadab in Sudan, third century BCE to fourth century CE, facts 7 and 8, inferred domestic use with no clear readership. Report, Babiker in University of Khartoum journal, 2025 issue posted 2026, facts 11 and 12, probably for archaeology readers studying settlement. Accept unknown writing place. A fact number that fits the box counts as an answer. Mark each layer, supported inferences and unknowns. (AG)
 
 **s05-E8-2** H portrays tribute at one moment. K documents later households. Neither establishes perpetual subjection and the gap alone cannot prove perpetual independence. Accept a supported challenge using known changes of rule. Credit each source’s use. (AH H)
 
@@ -79,9 +90,15 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **s05-E8-5** For example, what burdens did households bear under the viceroy? Seek contemporary household accounts of dues. Accept a specific question and relevant evidence. (V)
 
-**Second try 68** Q Title. G Later rule. AJ No. V Residents outside office.
+**Second try 68, Title** No. Two women held the office, so steward is a title. (Q)
 
-**River A** Lower at the mouth, Upper upstream, then Nubia beyond Aswan.
+**Second try 68, Own power** Vale later ruled Hill. (G)
+
+**Second try 68, Alike and different** No. For example, Hill ruled first and Vale ruled later. (AJ)
+
+**Second try 68, Missing people** For example, the people who worked on the halls. (V)
+
+**River A** Lower Egypt, Upper Egypt, then Nubia. Lower is downstream near the sea, and Upper is upstream.
 
 **Bank AB** Water is too far away for normal loading.
 
@@ -103,13 +120,13 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **Flax D** Temporary duty for a free person differs from claimed ownership and forced labor.
 
-**Flax L** Nothing about consent.
+**Flax L** It proves nothing about choice.
 
 **Care E** No, it conveys belief.
 
 **Care M** No, it gives an ideal.
 
-**Care N** More than one god.
+**Care N** Egyptians believed in many gods, which is polytheism.
 
 **Care Z** Osiris judges. Anubis cares for the dead.
 
@@ -119,7 +136,7 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **Care U** No, resources need not show good conduct.
 
-**Fold AE** Old, Middle, New.
+**Fold AE** Old on the left, New on the right.
 
 **Fold AF** Old Giza pyramids, Middle canals, New temples or dated alternatives.
 
@@ -141,26 +158,28 @@ Teacher only. Use 0 needs teaching, 1 partial, 2 secure independently for each r
 
 **Power V** It cannot establish general equality.
 
-**Power S** Egypt over Nubian lands.
+**Power S** Egypt ruled Nubian lands first, in the New Kingdom, 1530 to 1070 BCE. Kushite kings ruled Egypt later, in the eighth and seventh centuries BCE.
 
 **Power AI** Material evidence of production.
 
 **Power AJ** No, rule or other features can differ.
 
-**Power P** A claim that Nubian peoples disappeared.
+**Power P** Nubian people live today, and Nubian artists are at work.
 
 **Port AG** 410 BCE officials commission quay praise for merchants, carver unknown. 2010 student classroom copy likely for study. 300 BCE anchor makers unknown, likely for boat users, no intended readership. 2020 harbor team reporting to researchers, writing place unspecified.
 
-**Port AH** A safety claim, neither universal safety nor universal disaster.
+**Port AH** They prove neither. They show only that officials said voyages were safe.
 
-**Port H** Officials’ desired message.
+**Port H** What the officials wanted merchants to believe.
 
-**Port R** Depends on the original.
+**Port R** No. The copy depends on the original sign.
 
 **Port S** No, later by 110 years.
 
 **Port V** For example, a dated port loss register.
 
-**s05-X70** Apply only the assigned retry component key. Credit a specific change or justified defense tied to the original and fresh evidence. Keep untried components open. (AH)
+**s05-P70-1** Observed, a clay pot beside burned soil. Inferred, someone may have cooked there. Accept another inference that the find supports.
+
+**s05-X70** Use the key for the letter the student tried. Credit a specific change or justified defense tied to the original and fresh evidence. Leave an idea that was not tried open. (AH)
 
 **s05-X70b** Accept a particular remaining uncertainty linked to the chosen response, such as whether other subjects agreed with a royal order. (V)

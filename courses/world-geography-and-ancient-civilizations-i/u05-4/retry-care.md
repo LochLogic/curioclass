@@ -7,22 +7,22 @@ credit: ours
 ---
 # Retry Care
 
-Nu’s funerary text rejects causing pain. A separate account links body care with hopes beyond death. Consider Osiris and Anubis.
+In a funerary text made for a man named Nu, the speaker says he has not caused anyone pain. The text is addressed to the gods who judge the dead. Another account says that caring for a body was linked to hopes for life after death. Two of the gods were Osiris and Anubis.
 
 After University College London, Book of the Dead 125A, and Harvard Giza Project.
 
-**E** Can the text verify an afterlife?
+**E** Can the text prove that there was life after death? Explain.
 
-**M** Does it prove actual conduct?
+**M** Does the text prove how people really behaved? Explain.
 
-**N** What shows plurality?
+**N** What do the two names tell you about Egyptian religion? Use the word polytheism.
 
-**Z** How do the two gods differ?
+**Z** How were the jobs of Osiris and Anubis different?
 
-**AA** Why preserve the body?
+**AA** Why did people take care of a body after death?
 
-**AK** How might conduct matter?
+**AK** Why might a person want to say this after death?
 
-**U** Does wealth establish virtue?
+**U** Does being rich prove that a person was good? Explain.
 
-Evidence ____________________________________________
+Write your answer on your student page.

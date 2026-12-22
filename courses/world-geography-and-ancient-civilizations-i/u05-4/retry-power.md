@@ -7,24 +7,24 @@ credit: ours
 ---
 # Retry Power
 
-New Kingdom Egypt controlled Nubian lands and sponsored temples. In the eighth and seventh centuries BCE, Kushite kings governed Egypt from Memphis. Later Meroe had iron workshops. Amanirenas, kandake, ruled in Kush late in the first century BCE.
+In the New Kingdom, 1530 to 1070 BCE, Egypt controlled Nubian lands and built temples there. In the eighth and seventh centuries BCE, Kushite kings ruled Egypt and made Memphis their capital. Later, people at Meroe in Kush made iron. Late in the first century BCE, Amanirenas, a kandake, ruled in Kush.
 
-Today the Nubian Foundation seeks to support artists.
+Today the Nubian Foundation for Preserving a Cultural Heritage says that it supports Nubian artists.
 
 After Kendall, UNESCO, Zach and the Foundation.
 
-**G** What dated contrast and two similarities complicate a claim that Kush only followed Egypt?
+**G** A visitor says that Kush only followed Egypt. Give one change in who ruled, with dates, and two ways the two were alike.
 
-**Q** What does kandake mean beside Amanirenas?
+**Q** What does the word kandake tell you about Amanirenas?
 
-**V** How far does her position show other women’s power?
+**V** What does her position tell you about the power of other women in Kush?
 
-**S** Which direction of rule came first here?
+**S** Which came first, Egypt ruling Nubian lands or Kushite kings ruling Egypt? Use dates.
 
-**AI** What could a workshop add to a royal account?
+**AI** What could an iron workshop tell you that a story about a king could not?
 
-**AJ** Does a shared industry make two societies identical?
+**AJ** Suppose both societies made iron. Would that make them the same? Explain.
 
-**P** What does this arts aim challenge?
+**P** A visitor says that Nubian people are gone. What would you answer?
 
-Evidence ____________________________________________
+Write your answer on your student page.
