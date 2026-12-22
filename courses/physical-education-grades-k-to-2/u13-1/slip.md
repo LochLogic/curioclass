@@ -4,7 +4,7 @@ course: physical-education-grades-k-to-2
 unit: 13.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Sketch a strength and one action to try. Mark the back privately by name and fold pictures inward. Lay each slip face down beside its child's spot before class, clear of the feet. Tell the whole class what the star and arrow mean, then speak privately only to children marked not yet seen, up to ten. Collect before the retry.
+teacher_note: Sketch a strength and one action to try. Mark the back privately by name and fold pictures inward. Lay each slip name side down beside its child's spot before class, clear of the feet. Tell the whole class what the star and arrow mean, then speak privately only to children marked not yet seen, up to ten. Collect before the retry.
 ---
 # My dance
 
