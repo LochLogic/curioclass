@@ -5,7 +5,7 @@ unit: 3.1
 stretch: 3
 version: draft 1, not yet taught
 credit: Curio Class originals, CC BY 4.0.
-teacher_note: Say “The sun shines on the stair rail.”
+teacher_note: Say “Look where the light lands.” Do not name the rail.
 ---
 # Look again • 77
 

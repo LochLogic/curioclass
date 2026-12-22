@@ -12,7 +12,7 @@ credit: Curio Class originals, CC BY 4.0.
 
 Make 15 sets of practice cards and 30 copies of each individual sheet. Adults cut. Enlarge or trace raised outlines. Read all words aloud. Use paper puppets and seated gestures. Say “We made up these pictures and stories for practice.” Offer another scene freely. Leave family jobs private. Listen privately to disclosures, promise no secrecy, follow school reporting steps and name the next adult.
 
-Ask when Work and trade opens. Until then use picture makers and carriers and say “makes something” or “does something for someone.” Bring in the baker and guide in five partner minutes when the unit opens, on day 135 if it opens during visits.
+Ask when Work and trade opens. Until then use picture makers and carriers and say “a new thing” or “help.” Bring in the baker and guide in five partner minutes when the unit opens, on day 135 if it opens during visits.
 
 ## Knee-to-knee partners
 

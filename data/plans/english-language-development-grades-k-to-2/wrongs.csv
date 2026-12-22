@@ -95,7 +95,7 @@ s02-X32a,Today we picked marks. We wore badges.,,,B,Only for this observed contr
 s02-X32b,Drew a cat after hearing only about wearing a badge.,,,H,Only for this observed contrast. Count once.
 s02-X33a,Traced before listening.,,,A,Only for this observed contrast. Count once.
 s02-X33b,You clapped after hearing about a loop and call.,,,H,Only for this observed contrast. Count once.
-s02-X34,Rae painted the leaf as her last action.,,,G,Only for this observed contrast. Count once.
+s02-X34,Rae hung the print up.,,,K,Only for this observed contrast. Count once.
 s02-X34,Kit hung the print.,,,K,Only for this observed contrast. Count once.
 s02-X35,Only another hanging scene.,,,L,Only for this observed contrast. Count once.
 s02-X36a,Middle.,,,L,Only for this observed contrast. Count once.
@@ -115,6 +115,7 @@ s02-X45,Sad without supporting context.,,,O,Only for this observed contrast. Cou
 s02-X47,Stops at rebuilding.,,,G,Only for this observed contrast. Count once.
 s02-X48,Tucked before flying.,,,A,Only for this observed contrast. Count once.
 s02-X49a,The teacher.,,,K,Only for this observed contrast. Count once.
+s02-X49a,Ana.,,,K,Only for this observed contrast. Count once.
 s02-X49b,Gym.,,,D,Only for this observed contrast. Count once.
 s02-X50,Where Dee was.,,,M,Only for this observed contrast. Count once.
 s02-X51,Stops when it fills.,,,G,Only for this observed contrast. Count once.
@@ -380,6 +381,7 @@ s05-X116,The mail brings Jo.,,,F,Only on observed evidence at the assigned level
 s05-X117,There’s a cook.,,,G,Only on observed evidence at the assigned level. Do not infer from silence.
 s05-X118,A guard outside.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
 s05-X119,Cones.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X119,The grass is wet.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
 s05-X120,"Tag, I like tag.",,,C,Only on observed evidence at the assigned level. Do not infer from silence.
 s05-X120,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
 s05-X121,Singing.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
@@ -467,7 +469,7 @@ s06-X149,More doors than arches.,,,C,Confirm on fresh material. Leave unheard tu
 s06-X149,More arches alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
 s06-X150,More sails than those.,,,E,Confirm on fresh material. Leave unheard turns blank.
 s06-X151,"I put it with big things, with no reply.",,,H,Confirm on fresh material. Leave unheard turns blank.
-s06-X152,Three sides.,,,M,Confirm on fresh material. Leave unheard turns blank.
+s06-X152,Four sides.,,,M,Confirm on fresh material. Leave unheard turns blank.
 s06-X153,More stones than shells.,,,C,Confirm on fresh material. Leave unheard turns blank.
 s06-X153,More shells.,,,E,Confirm on fresh material. Leave unheard turns blank.
 s06-X154,It has more beads.,,,C,Confirm on fresh material. Leave unheard turns blank.
@@ -643,6 +645,7 @@ s08-X203a,Stops at the stronger stand holding.,,,D,Confirm in another turn. Leav
 s08-X203b,"We saw a mask, a drum, a kite. No time links.",,,E,Confirm in another turn. Leave unobserved evidence blank.
 s08-R206a,First Ali left. Then Ali tied it and put it up.,,,A,Confirm in another turn. Leave unobserved evidence blank.
 s08-R206b,Lines got clear.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206b,One line at a time.,,,B,Confirm in another turn. Leave unobserved evidence blank.
 s08-R206c,Yesterday I eat here.,,,G,Confirm in another turn. Leave unobserved evidence blank.
 s08-R206d,Was it loud?,,,H,Confirm in another turn. Leave unobserved evidence blank.
 s08-R206e,Someone was on stage.,,,J,Confirm in another turn. Leave unobserved evidence blank.
