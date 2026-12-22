@@ -2954,3 +2954,8 @@ lanes", "The lanes") and ENGINES.md.
 - **Accessibility scan skips tools, Curiosities and Recess for now** (Cory, 2026-12-20): they have not been worked
   yet; `scripts/a11y/scan.mjs` EXEMPT_PREFIXES drops /tools/ and /recess/, and later.csv L212 brings them back with
   the Beat Lab target-size fix when their pass starts.
+- **A Codex pass counts as final in the side subjects** (Cory, 2026-12-21: "Yes the codex pass can count as long as it's
+  marked. Fix all the real faults."): computer science, health and PE, library, SEL, ELD and CTE (not math, ELA,
+  science, social studies or arts). `chain.py carry --codex` records it as a final row of kind `codex`, never shown
+  as a Claude read (AGENTS.md, "Course chain"); Claude sample reads per subject follow (later.csv L220). Landed the
+  lane pull requests whose chain lock refused only for want of a final read.
