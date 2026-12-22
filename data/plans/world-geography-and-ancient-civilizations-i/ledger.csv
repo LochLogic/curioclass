@@ -1097,10 +1097,10 @@ world-geography-and-ancient-civilizations-i,u07-1,89,term,continuity: something 
 world-geography-and-ancient-civilizations-i,u07-1,,term,change: something differs across the dated evidence,review of social-studies-grade-5 u08-3 day 120,planned,no
 world-geography-and-ancient-civilizations-i,u07-1,,model,"continuity-change record: one change and one thing that stayed, each with a source",review of social-studies-grade-5 u08-3 day 120,planned,
 world-geography-and-ancient-civilizations-i,u07-1,,term,"population (how many people live in a place, from a dated count or estimate)",review of social-studies-grade-3 u07-1 day 145,planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,routine,"source log: maker, date, audience, purpose",review of social-studies-grade-5 u01-1 day 1,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,routine,perspective: two sides of one event,review of social-studies-grade-5 u08-2 day 118,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,term,missionary work: trying to spread one's religion,review of social-studies-grade-4 u05-2 day 85,planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,term,network: people connected through help and communication,review of social-studies-grade-5 u07-3 day 107,planned,no
+world-geography-and-ancient-civilizations-i,u07-2,90,routine,"source log: maker, date, audience, purpose",review of social-studies-grade-5 u01-1 day 1; review of social-studies-grade-5 u01-1 day 1; Two sources table,written,
+world-geography-and-ancient-civilizations-i,u07-2,92,routine,perspective: two sides of one event,review of social-studies-grade-5 u08-2 day 118; review of social-studies-grade-5 u08-2 day 118; Table on From city to city,written,
+world-geography-and-ancient-civilizations-i,u07-2,92,term,missionary work: trying to spread one's religion,"review of social-studies-grade-4 u05-2 day 85; review of social-studies-grade-4 u05-2 day 85; From city to city, Note A",written,no
+world-geography-and-ancient-civilizations-i,u07-2,92,term,network: people connected through help and communication,"review of social-studies-grade-5 u07-3 day 107; review of social-studies-grade-5 u07-3 day 107; From city to city, map",written,no
 world-geography-and-ancient-civilizations-i,u07-3,,model,timeline: equal gaps for equal years and ten-year marks,review of social-studies-grade-5 u01-3 day 9,planned,
 world-geography-and-ancient-civilizations-i,u07-3,,term,migration: moving to live elsewhere,review of social-studies-grade-5 u09-1 day 130,planned,no
 world-geography-and-ancient-civilizations-i,u07-4,,routine,"claim sheet: claim, two sources with makers, a detail from each, a limit",review of social-studies-grade-5 u10-3 day 153,planned,
@@ -1123,9 +1123,9 @@ world-geography-and-ancient-civilizations-i,u07-1,,term,relative location read a
 world-geography-and-ancient-civilizations-i,u07-1,,case,Cypriot jar and the uncertainty of a reconstructed crossing,"review of world-geography-and-ancient-civilizations-i u06-1, planned only. Give independent directions.",planned,
 world-geography-and-ancient-civilizations-i,u07-1,,routine,one group gets a private return before independent source work,"review of world-geography-and-ancient-civilizations-i u06-1, planned only. Give independent directions.",planned,
 world-geography-and-ancient-civilizations-i,u07-1,,routine,everyone marks the source and produces an individual written claim,"review of world-geography-and-ancient-civilizations-i u06-2, planned only. Give independent directions.",planned,
-world-geography-and-ancient-civilizations-i,u07-2,,term,empire applied to Rome and the territories it governed,"review of world-geography-and-ancient-civilizations-i u04-1, planned only. Give independent directions.",planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,routine,compare the official viewpoint with a missing community voice,"review of world-geography-and-ancient-civilizations-i u06-1, planned only. Give independent directions.",planned,
-world-geography-and-ancient-civilizations-i,u07-2,,routine,write from a source sheet without a completed argument,"review of world-geography-and-ancient-civilizations-i u06-2, planned only. Give independent directions.",planned,
+world-geography-and-ancient-civilizations-i,u07-2,90,term,empire applied to Rome and the territories it governed,"review of world-geography-and-ancient-civilizations-i u04-1, planned only. Give independent directions.; review of world-geography-and-ancient-civilizations-i u04-1, planned only. Give independent directions.; A question about Caesar, History note",written,no
+world-geography-and-ancient-civilizations-i,u07-2,92,routine,compare the official viewpoint with a missing community voice,"review of world-geography-and-ancient-civilizations-i u06-1, planned only. Give independent directions.; review of world-geography-and-ancient-civilizations-i u06-1, planned only. Give independent directions.; Table on From city to city",written,
+world-geography-and-ancient-civilizations-i,u07-2,90,routine,write from a source sheet without a completed argument,"review of world-geography-and-ancient-civilizations-i u06-2, planned only. Give independent directions.; review of world-geography-and-ancient-civilizations-i u06-2, planned only. Give independent directions.; Exit box s07-P90-1",written,
 world-geography-and-ancient-civilizations-i,u07-3,,case,western Arabia in the peninsula outline,"review of world-geography-and-ancient-civilizations-i u03-1, planned only. Give independent directions.",planned,
 world-geography-and-ancient-civilizations-i,u07-3,,case,Red Sea as a regional water anchor,"review of world-geography-and-ancient-civilizations-i u03-1, planned only. Give independent directions.",planned,
 world-geography-and-ancient-civilizations-i,u07-3,,routine,orient a coastal outline before following relative directions,"review of world-geography-and-ancient-civilizations-i u03-1, planned only. Give independent directions.",planned,
@@ -1175,35 +1175,35 @@ world-geography-and-ancient-civilizations-i,u07-1,,case,E86 two-generation summa
 world-geography-and-ancient-civilizations-i,u07-1,87,case,E87 inverted destruction notebook sentence,"Reserve for the named individual exit only.; Exit s07-X87, A line to fix",written,
 world-geography-and-ancient-civilizations-i,u07-1,88,case,E88 invented king's theft exemption,"Reserve for the named individual exit only.; Exit s07-X88, A ruler speaks",written,
 world-geography-and-ancient-civilizations-i,u07-1,,case,E89 study and gathering summary beside a Jewish affiliation panel,Reserve for the named individual exit only.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,term,Gospel: a Christian account of Jesus's life and teachings,Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,"messiah: anointed one, a title Christians apply to Jesus",Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,"salvation: in Christian teaching, rescue from sin through Jesus",Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,resurrection: rising from death in Christian belief,Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,persecution: mistreatment for identity or beliefs,Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,civic worship: worship connected to public authority,Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,Old Testament: Christian collection containing many writings shared with Judaism,Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,New Testament: Christian collection including Gospels and letters,Define and use with an attributed example.,planned,yes
-world-geography-and-ancient-civilizations-i,u07-2,,term,Christianity as a movement with Jewish beginnings and diverse communities,Use in section 7.2 with the named sources.,planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,term,crucifixion as a form of execution under Roman authority,Use in section 7.2 with the named sources.,planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,term,letter in the sense of a written message to a community,Use in section 7.2 with the named sources.,planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,term,spiritual equality distinguished from equal social power,Use in section 7.2 with the named sources.,planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,term,denounced glossed as accused,Use in section 7.2 with the named sources.,planned,no
-world-geography-and-ancient-civilizations-i,u07-2,,model,overlapping contents lists with a separate genre field,Use in section 7.2 with the named sources.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,model,imperial network sketch with possible connections and separate audience notes,Use in section 7.2 with the named sources.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,routine,"distinguish speaker, writer and later interpreter",Use in section 7.2 with the named sources.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,routine,compare a letter of guidance with an official report by audience and concern,Use in section 7.2 with the named sources.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,text,"Leviticus 19 background, Mark 12:17 and a historical account of Roman authority",Use s07 field 10 and section references. Verify wording and credits at data step.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,text,Christian community explanations of the two collections,Use s07 field 10 and section references. Verify wording and credits at data step.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,text,Galatians 3:28 to 29 on belonging and promise,Use s07 field 10 and section references. Verify wording and credits at data step.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,text,Pliny 10.96 on civic worship and official actions,Use s07 field 10 and section references. Verify wording and credits at data step.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,text,2020 Christian affiliation methods and findings panels,Use s07 field 10 and section references. Verify wording and credits at data step.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,90 payment to Caesar and the political setting of Jesus's teaching,Keep teaching and supported repair separate from reserved evidence.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,91 Christian contents lists and Paul's account of belonging,Keep teaching and supported repair separate from reserved evidence.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,"92 networks, differences among audiences, Pliny and later imperial support",Keep teaching and supported repair separate from reserved evidence.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,"90 to 92 study-place label, teaching context, contents fragment and belief glossary for repair",Keep teaching and supported repair separate from reserved evidence.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,E90 Mark 12:31 and a contextualized life event,Reserve for the named individual exit only.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,E91 invented Genesis shelf error with letter guide and Christian beliefs,Reserve for the named individual exit only.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,E92 Trajan 10.97 and Christian affiliation estimate,Reserve for the named individual exit only.,planned,
+world-geography-and-ancient-civilizations-i,u07-2,90,term,Gospel: a Christian account of Jesus's life and teachings,Define and use with an attributed example.; Taught with Note 1 of Two notes,written,yes
+world-geography-and-ancient-civilizations-i,u07-2,91,term,"messiah: anointed one, a title Christians apply to Jesus","Define and use with an attributed example.; Teach, word strip",written,yes
+world-geography-and-ancient-civilizations-i,u07-2,91,term,"salvation: in Christian teaching, rescue from sin through Jesus","Define and use with an attributed example.; Teach, word strip",written,yes
+world-geography-and-ancient-civilizations-i,u07-2,91,term,resurrection: rising from death in Christian belief,"Define and use with an attributed example.; Teach, word strip",written,yes
+world-geography-and-ancient-civilizations-i,u07-2,92,term,persecution: mistreatment for identity or beliefs,Define and use with an attributed example.; A governor’s report,written,yes
+world-geography-and-ancient-civilizations-i,u07-2,92,term,civic worship: worship connected to public authority,"Define and use with an attributed example.; A governor’s report, said in Teach",written,yes
+world-geography-and-ancient-civilizations-i,u07-2,91,term,Old Testament: Christian collection containing many writings shared with Judaism,Define and use with an attributed example.; Two collections,written,yes
+world-geography-and-ancient-civilizations-i,u07-2,90,term,New Testament: Christian collection including Gospels and letters,Define and use with an attributed example.; Taught with The scene,written,yes
+world-geography-and-ancient-civilizations-i,u07-2,92,term,Christianity as a movement with Jewish beginnings and diverse communities,Use in section 7.2 with the named sources.; Line under Notes A and B,written,no
+world-geography-and-ancient-civilizations-i,u07-2,90,term,crucifixion as a form of execution under Roman authority,Use in section 7.2 with the named sources.; History note,written,no
+world-geography-and-ancient-civilizations-i,u07-2,91,term,letter in the sense of a written message to a community,"Use in section 7.2 with the named sources.; Three texts, Galatians",written,no
+world-geography-and-ancient-civilizations-i,u07-2,91,term,spiritual equality distinguished from equal social power,"Use in section 7.2 with the named sources.; Read a letter, taught without the term",written,no
+world-geography-and-ancient-civilizations-i,u07-2,92,term,denounced glossed as accused,Use in section 7.2 with the named sources.; Word help on An answer from the emperor,written,no
+world-geography-and-ancient-civilizations-i,u07-2,91,model,overlapping contents lists with a separate genre field,Use in section 7.2 with the named sources.; Two collections and Sort,written,
+world-geography-and-ancient-civilizations-i,u07-2,92,model,imperial network sketch with possible connections and separate audience notes,"Use in section 7.2 with the named sources.; From city to city, both sides",written,
+world-geography-and-ancient-civilizations-i,u07-2,90,routine,"distinguish speaker, writer and later interpreter",Use in section 7.2 with the named sources.; Mark the page; again on day 91,written,
+world-geography-and-ancient-civilizations-i,u07-2,92,routine,compare a letter of guidance with an official report by audience and concern,Use in section 7.2 with the named sources.; Table on From city to city,written,
+world-geography-and-ancient-civilizations-i,u07-2,90,text,"Leviticus 19 background, Mark 12:17 and a historical account of Roman authority",Use s07 field 10 and section references. Verify wording and credits at data step.; The scene and History note; Leviticus linked on day 91,written,
+world-geography-and-ancient-civilizations-i,u07-2,91,text,Christian community explanations of the two collections,Use s07 field 10 and section references. Verify wording and credits at data step.; Two collections,written,
+world-geography-and-ancient-civilizations-i,u07-2,91,text,Galatians 3:28 to 29 on belonging and promise,Use s07 field 10 and section references. Verify wording and credits at data step.; Read a letter; 3:29 from the board,written,
+world-geography-and-ancient-civilizations-i,u07-2,92,text,Pliny 10.96 on civic worship and official actions,Use s07 field 10 and section references. Verify wording and credits at data step.; A governor’s report,written,
+world-geography-and-ancient-civilizations-i,u07-2,92,text,2020 Christian affiliation methods and findings panels,Use s07 field 10 and section references. Verify wording and credits at data step.; Christians in the world,written,
+world-geography-and-ancient-civilizations-i,u07-2,90,case,90 payment to Caesar and the political setting of Jesus's teaching,Keep teaching and supported repair separate from reserved evidence.; The scene and s07-P90-1,written,
+world-geography-and-ancient-civilizations-i,u07-2,91,case,91 Christian contents lists and Paul's account of belonging,"Keep teaching and supported repair separate from reserved evidence.; Sort, s07-P91-1 and s07-P91-2",written,
+world-geography-and-ancient-civilizations-i,u07-2,92,case,"92 networks, differences among audiences, Pliny and later imperial support",Keep teaching and supported repair separate from reserved evidence.; s07-P92-1 and In order,written,
+world-geography-and-ancient-civilizations-i,u07-2,90,case,"90 to 92 study-place label, teaching context, contents fragment and belief glossary for repair","Keep teaching and supported repair separate from reserved evidence.; Second try 90, 91 and 92",written,
+world-geography-and-ancient-civilizations-i,u07-2,90,case,E90 Mark 12:31 and a contextualized life event,"Reserve for the named individual exit only.; Exit s07-X90, One line from Mark",written,
+world-geography-and-ancient-civilizations-i,u07-2,91,case,E91 invented Genesis shelf error with letter guide and Christian beliefs,"Reserve for the named individual exit only.; Exit s07-X91, A library sign",written,
+world-geography-and-ancient-civilizations-i,u07-2,92,case,E92 Trajan 10.97 and Christian affiliation estimate,Reserve for the named individual exit only.; Exits s07-X92 and s07-X92b; the estimate is taught in s07-P92-2,written,
 world-geography-and-ancient-civilizations-i,u07-3,,term,hijra: migration of Muhammad and followers from Mecca to Medina in 622 CE,Define and use with an attributed example.,planned,yes
 world-geography-and-ancient-civilizations-i,u07-3,,term,prophet: someone believers understand to convey God's message,Define and use with an attributed example.,planned,yes
 world-geography-and-ancient-civilizations-i,u07-3,,term,revelation: a message believed to come from God,Define and use with an attributed example.,planned,yes
@@ -1263,8 +1263,8 @@ world-geography-and-ancient-civilizations-i,u07-4,,case,E99 Leviticus harvest du
 world-geography-and-ancient-civilizations-i,u07-4,,case,"E99 repair shop wheel, incomplete source record, shifted life strip or duty index",Day 99 independent E99 branch only.,planned,
 world-geography-and-ancient-civilizations-i,u07-4,,case,E99 invented town survey or duplicate report extension,Day 99 independent E99 branch only.,planned,
 world-geography-and-ancient-civilizations-i,u07-1,,text,Genesis 46:5 to 7 and Exodus 24:12 on movement to Egypt and law,Day 86 teaching summaries with separate generation labels.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,text,Acts 15:22 to 23 and Galatians 2:11 to 12 on communication and community practice,Day 92 short summaries with distinct voices.,planned,
-world-geography-and-ancient-civilizations-i,u07-2,,case,92 Jerusalem message to Antioch and a disagreement there over meals,Use for teaching only. Attribute the account to its writer.,planned,
+world-geography-and-ancient-civilizations-i,u07-2,92,text,Acts 15:22 to 23 and Galatians 2:11 to 12 on communication and community practice,Day 92 short summaries with distinct voices.; Notes A and B,written,
+world-geography-and-ancient-civilizations-i,u07-2,92,case,92 Jerusalem message to Antioch and a disagreement there over meals,Use for teaching only. Attribute the account to its writer.; Notes A and B and s07-P92-1,written,
 world-geography-and-ancient-civilizations-i,u07-3,,text,Report in al-Bukhari 6094 on truthful speech,Teaching on 95. Distinguish a report from scripture.,planned,
 world-geography-and-ancient-civilizations-i,u07-4,,text,Report in al-Bukhari 2079 on describing defects during a sale,"Teacher basis for item 10 and response, withheld from students.",planned,
 world-geography-and-ancient-civilizations-i,u07-4,,case,E99 alternate Genesis 12 limit and supplemental community comparisons,Reserve for matching independent response only.,planned,

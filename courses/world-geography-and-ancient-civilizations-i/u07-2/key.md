@@ -15,11 +15,15 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P90-1** Caesar was the ruler of Rome, so Rome had power over the land and could collect taxes. Accept a question about Roman power that uses a detail from the note. A line copied from the note with no link to power earns no credit. (F)
 
+**s07-P90-2** She wanted people to see a ruler who honors a god. It leaves out what her people thought of her. Accept any fitting aim and any true gap.
+
 **s07-X91** Genesis. It belongs with the Hebrew Bible and the Christian Old Testament. Accept either the Hebrew Bible or the Old Testament. Naming Genesis without a place earns half. (Z G)
 
 **s07-P91-1** The letter, because Paul writes to those communities about who belongs. (P Z)
 
 **s07-P91-2** The messiah is the one God chose, and Christians believe that he is Jesus. Salvation means being saved from sin through Jesus. Accept anointed one for messiah and rescue for salvation. (AC)
+
+**s07-P91-3** They wrote down deliveries and taxes. Accept rules, stories, poems or any other true use.
 
 **s07-X92** Officials should not go looking for Christians. Accept that Christians had to be accused and proved guilty first. The emperor’s sentence copied word for word earns no credit. (Q)
 
@@ -28,6 +32,8 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 **s07-P92-1** People carried a letter there and read it aloud. The groups had different members and did not agree about shared meals. Accept travelers who told it by mouth. Accept any fitting reason in the student’s words, such as different customs, or that more people who were not Jewish joined. A line copied word for word earns no credit. (AE AA H)
 
 **s07-P92-2** From 2010 to 2020 the number of Christians went up. The table cannot tell how often people go to church. The sentence needs a year and what was counted. A number alone earns no credit. Accept a falling share, or any thing that the survey did not ask. (AG)
+
+**s07-P92-3** The stone gives only the king’s claim. Things made in Nubia could support it or show another side. Accept any reason for checking one side against another.
 
 ## Sheets
 
