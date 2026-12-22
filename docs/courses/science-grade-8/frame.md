@@ -73,7 +73,7 @@ Picked up from Science, Grade 7 (and grade 3 to 6 skills that grade 7 does not c
 
 | What an earlier grade hands on | Row it comes from | Where this course picks it up |
 |---|---|---|
-| Comparing designs, identifying promising features | s7-design-optimize | Unit 1 (s8-design-test-combine completes MS-ETS1-3) |
+| Comparing designs, combining the best features | s7-design-optimize | Unit 1 (s8-design-test-combine completes MS-ETS1-3) |
 | A design problem defined with criteria and constraints | s7-define-design-problem | Unit 1 (s8-design-evaluate completes MS-ETS1-2) |
 | Reactions that release or take in energy | s7-reaction-energy | Unit 3 (s8-energy-transfer-argument) |
 | Body systems working together; smell receptors | s7-body-systems-food; s7-reactions-atoms | Unit 2 (s8-senses-brain completes MS-LS1-8) |
