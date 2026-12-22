@@ -71,8 +71,8 @@ Packet items: item 1 is E1, E1b and E2; item 2 is E3 to E8; item 3 is E12 (map B
   - Wrong: Up. (error C, a page direction in place of a cardinal direction)
 - **E10** asks: Circle what lies north of Reed. Show your clue.
   - Answer: The farmland. The indicator on map C points toward the right edge of the page, so north is that way, and the farmland is on that side of Reed. The bridge or the river beside it is on that side too, so circling either also counts. Accept the same meaning shown on the individual map or response strip. Check every child.
-  - Wrong: Circles the lake, because north is the top of the page. (error C, north taken as the page top)
   - Wrong: North is always up. (error C, north taken as a page position)
+  - Wrong: Circles the mountain, because north is the top of the page. (error C, north taken as the page top)
 - **E11** asks: On map C. Spoken: Which direction is Reed from the fields?
   - Answer: South. The fields are north of Reed, so Reed is south of the fields. Accept the same meaning shown on the individual map or response strip. Check every child.
   - Wrong: West, because Reed is on the left. (error C, a page side taken for a direction)
