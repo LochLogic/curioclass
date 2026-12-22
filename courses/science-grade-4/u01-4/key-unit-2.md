@@ -16,7 +16,7 @@ Prompt: Invented for practice. Same spool, hanging flap, surface, flap start and
 
 Expected response: The faster spool has more motion energy. Every faster flap travel, 11, 12 and 11 centimeters, exceeds every slower travel, 4, 5 and 4 centimeters. Energy passes at contact and changes flap motion. Repeated greater flap movements support more energy available to transfer; centimeters measure movement, not energy.
 
-Look for: Same spool: faster motion has more energy. Use the repeated difference between both speed sets. Explain energy transfer at contact into flap motion. Link greater flap movement to more energy available to transfer. The child need not list the conditions that stay the same.
+Look for: Same spool: faster motion has more energy. Use the repeated difference between both speed sets. Accept a comparison of all trials without listing every number. Explain energy transfer at contact into flap motion. Link greater flap movement to more energy available to transfer. The child need not list the conditions that stay the same.
 
 Expected wrong responses: Same spool means equal starting energy (A); The spool has 12 centimeters of energy (B).
 
@@ -26,9 +26,19 @@ Prompt: Use the spool-and-flap record in item 1. Ask a testable question about s
 
 Expected response: Will a slower spool roll make the same flap swing less when all other conditions match?
 
-Look for: Question varies approach speed. The child need not list the conditions that stay the same. Question names an observable effect indicating energy transfer.
+Look for: Question varies approach speed. The child need not list the conditions that stay the same. Question names an observable effect indicating energy transfer. Accept equivalent open questions and other observable outcomes, such as sound loudness or spool slowing.
 
 Expected wrong responses: Which speed is best? (F).
+
+## s01-A2b
+
+Prompt: Use item 1's spool record. Listeners stood in the same spot. They heard quieter sounds on slower rolls and louder sounds on faster rolls. Background: when objects collide, energy can slightly warm the objects and nearby air. No temperatures were measured for the spool and flap. Our equipment cannot detect such a tiny change. Predict what happens to both objects if a slower roll in the record is repeated. Use the records as evidence. Also use the background, which is a science account, not a record. Make a before-and-after energy drawing. Show every place the energy goes.
+
+Expected response: Expect a short flap swing, like the slower rolls (4, 5 and 4 centimeters). Comparing with the faster rolls (11, 12 and 11) also works. Sound is usually quieter than in faster contacts. The spool slows but keeps moving as some energy passes into flap motion. The words or drawing show the motion energy the spool keeps. Show sound and slight warming of objects and air; the child need not name the source of warming.
+
+Look for: The written prediction and drawing, taken together, show the flap gaining motion energy and the spool losing some but keeping some. Either part may show each change. Support the prediction with the supplied records. The slower flap travels alone are enough; no separate sentence about listener reports is needed. The drawing includes sound; accept defensible uncertainty. The drawing shows slight warming of both the objects and the air, not just one; no source is needed. Do not accept a claim that warming was measured. Labels or a scribe's record of the child's words count in the drawing.
+
+Expected wrong responses: All energy vanishes when the spool slows (C); All energy becomes sound (D); Warming must be felt to exist (E); The force arrow carries energy into air (J).
 
 ## s01-P15-1
 
@@ -90,23 +100,13 @@ Expected wrong responses: Erase the record and replace it with a prediction (I).
 
 Expected response: Judge the revised explanation with the answer and look-fors for s01-A1.
 
-Look for these components in the revised packet. Record four separate categorical look-fors: same-spool faster motion has more energy; repeated evidence from both speed sets; energy transfer at contact changes flap motion; greater flap movement supports more available transfer; the child need not list the conditions that stay the same. Accept a comparison of all trials without listing every number. Do not infer energy quantities from centimeters. Accept labels, drawings or a scribe for language access; score the science supplied by the child. Record each category once. Retain originals and note content help.
+Record four separate categorical look-fors: same-spool faster motion has more energy; repeated evidence from both speed sets; energy transfer at contact changes flap motion; greater flap movement supports more available transfer; the child need not list the conditions that stay the same. Accept a comparison of all trials without listing every number. Do not infer energy quantities from centimeters. Accept labels, drawings or a scribe for language access; score the science supplied by the child. Record each category once. Retain originals and note content help.
 
 ## s01-A4
 
 Expected response: Judge the revised question and prediction with the answers and look-fors for s01-A2 and s01-A2b.
 
-Look for these components in the revised packet. Record six categorical look-fors: question varies speed; question names observable transfer outcome; the written prediction and drawing, taken together, show the flap gaining motion energy and the spool losing some but keeping some, and either part may show each change; prediction uses the supplied evidence (the slower flap travels alone are enough); drawing includes sound; drawing includes slight warming of objects and air; no source is needed. Do not accept a claim that warming was measured. Labels or a scribe's record of the child's words count in the drawing. Accept equivalent questions and defensible sound uncertainty. Force arrows are not energy paths into air. Scribing records the child response without coaching. Record and keep the work as for s01-A3.
-
-## s01-A2b
-
-Prompt: Use item 1's spool record. Same-place listeners report quieter slower contacts and louder faster contacts. Background: when objects collide, energy can slightly warm the objects and nearby air. No temperatures were measured for the spool and flap. Our equipment cannot detect such a tiny change. Predict what happens to both objects if a slower roll in the record is repeated. Use the records and the background above as evidence. Make a before-and-after energy drawing. Show every place the energy goes.
-
-Expected response: Expect a short flap swing, like the slower rolls (4, 5 and 4 centimeters). Comparing with the faster rolls (11, 12 and 11) also works. Sound is usually quieter than in faster contacts. The spool slows but keeps moving as some energy passes into flap motion. The words or drawing show the motion energy the spool keeps. Show sound and slight warming of objects and air; the child need not name the source of warming.
-
-Look for: The written prediction and drawing, taken together, show the flap gaining motion energy and the spool losing some but keeping some. Either part may show each change. Support the prediction with the supplied records. The slower flap travels alone are enough; no separate sentence about listener reports is needed. The drawing includes sound; accept defensible uncertainty. The drawing includes slight warming of objects and air; no source is needed. Do not accept a claim that warming was measured. Labels or a scribe's record of the child's words count in the drawing.
-
-Expected wrong responses: All energy vanishes when the spool slows (C); All energy becomes sound (D); Warming must be felt to exist (E); The force arrow carries energy into air (J).
+Record six categorical look-fors: question varies speed; question names observable transfer outcome; the written prediction and drawing, taken together, show the flap gaining motion energy and the spool losing some but keeping some, and either part may show each change; prediction uses the supplied evidence (the slower flap travels alone are enough); drawing includes sound; drawing shows slight warming of both the objects and the air, not just one; no source is needed. Do not accept a claim that warming was measured. Labels or a scribe's record of the child's words count in the drawing. Accept what s01-A2 accepts, and defensible sound uncertainty. Force arrows are not energy paths into air. Scribing records the child response without coaching. Record and keep the work as for s01-A3.
 
 ## Next-unit readiness
 
