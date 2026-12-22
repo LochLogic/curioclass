@@ -23,6 +23,9 @@ Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it hol
 
 The final reader is never the writer.
 
+The work is split into nine sessions; who owns what, and the rules they share, are in
+[pipeline/shared/plan-docs/2026-12-22-push-streams.md](pipeline/shared/plan-docs/2026-12-22-push-streams.md).
+
 1. Check that PR 1882 and PR 1881 (health) merged; both had their gate findings fixed on 2026-12-22 about 12:10.
 2. Finish what is half done (the list in the next section).
 3. Test Sonnet 5.6 as the writer on science 7 section 3.2. An Opus 5.6 reader checks 3.1 and 3.2 the same way, not told who
