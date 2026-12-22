@@ -11,7 +11,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Questions
 
-**s07-X93** Mecca is the lower of the two dots near the middle of the sea’s eastern shore. Muhammad lived after Jesus. He was born about 570 CE. Accept any date from Muhammad’s life, such as 610, 622 or 632, or his century. Accept that Christianity began before Islam. After without a reason earns half of the second part. (V R)
+**s07-X93** Mecca is the lower of the two dots near the middle of the sea’s eastern shore. Muhammad lived after Jesus. He was born about 570 CE. Accept any date from Muhammad’s life, such as 610, 622 or 632, or his century. Accept that Christianity began before Islam. Score two parts, the dot and the order with its reason. (V R)
 
 **s07-P93-1** Yes. The other dates are all much later, so a small mistake in the birth year does not change the order. Accept any reason that compares the dates. (R)
 

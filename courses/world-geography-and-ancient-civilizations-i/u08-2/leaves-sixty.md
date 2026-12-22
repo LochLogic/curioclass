@@ -11,7 +11,7 @@ credit: ours
 
 These leaves are for practice. Mark them as you read.
 
-**Leaf A (practice). Round clay tablet.** From Mesopotamia, between 1900 and 1600 BCE. Yale Babylonian Collection, YBC 7289. We drew it in today’s numbers.
+**Leaf A (practice). Round clay tablet.** From Mesopotamia, between 1900 and 1600 BCE. Yale Babylonian Collection, YBC 7289. Our drawing leaves the numbers out.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" style="max-width:100%;height:auto" role="img"><g font-family="Arial" font-size="16" fill="#172635"><circle cx="100" cy="100" r="94" fill="#f6efdc" stroke="#172635" stroke-width="2"/><path d="M100 22L178 100L100 178L22 100Z M22 100H178 M100 22V178" fill="none" stroke="#172635" stroke-width="2"/></g></svg>
 

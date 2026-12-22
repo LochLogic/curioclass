@@ -11,7 +11,7 @@ credit: ours
 
 ## The scene
 
-**Mark 12:14 to 17.** From the Christian New Testament. Christians say that the writer was Mark. Some people come to Jesus with a question.
+**Mark 12:14 to 17.** From the Christian New Testament. The New Testament is a set of Christian writings about Jesus and the first communities. Christians say that the writer was Mark. Some people come to Jesus with a question.
 
 > “Is it lawful to pay taxes to Caesar, or not?”
 

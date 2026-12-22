@@ -25,7 +25,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P86-2** Genesis 12 helps, because it tells about the promise. The stone names David’s family and a war. It does not mention Abraham or his trip. Accept any true reason, such as the date of the stone. (M L)
 
-**s07-X87** Babylon destroyed the first temple. Later, Rome destroyed the second temple. Accept the years 586 BCE and 70 CE as extra. A line that only turns the order around earns the order part, not the temples. (C)
+**s07-X87** Babylon destroyed the first temple. Later, Rome destroyed the second temple. Accept the years 586 BCE and 70 CE as extra. Score two parts, the order and the temples. A line that only turns the order around earns the first part. (C)
 
 **s07-P87-1** No. The stone names the House of David, so it supports a ruling family. It does not give the size of the kingdom. Accept partly right, if the student says that the stone supports a family but not the size. (L)
 
@@ -35,7 +35,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P88-2** I would need a record of what the king really did, such as an account from someone who saw him. Accept any source about his actions. (L)
 
-**s07-X89** People already learned and gathered in synagogues before 70 CE. After the loss, rabbis still studied and taught. So Jewish learning did not end with the temple. Score the before note, the after note and what lasted. Copying both notes without saying what went on earns the first two parts only. (E N)
+**s07-X89** People already learned and gathered in synagogues before 70 CE. After the loss, rabbis still studied and taught. So Jewish learning did not end with the temple. Score two parts, use of both notes and what went on. Copying both notes without saying what went on earns the first part only. (E N)
 
 **s07-P89-1** They taught the law to students, and they set times for daily prayer in words. (E)
 
