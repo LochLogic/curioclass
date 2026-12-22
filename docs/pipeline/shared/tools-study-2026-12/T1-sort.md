@@ -20,6 +20,8 @@ Written 2026-12-22. AI helpers played all 83 live tools at laptop size (1366 by 
 
 ## The 10 that would fit any design
 
+**Changed 2026-12-22:** Motion Graph Match and Code Tracer replace Paint Mixer and How Animals See, which cannot be used on an upright phone. See [T8](T8-compared.md).
+
 Each scores 18 or more, scores 4 on "beyond print", and lets a child change something and see why.
 
 | Tool | Grades | Why it earns its place | Phone |

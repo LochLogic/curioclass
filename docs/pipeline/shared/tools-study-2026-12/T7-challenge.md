@@ -1,6 +1,6 @@
 # T7. The case against the pick, and my answers
 
-Written 2026-12-22. A fresh reader (a different model, which had seen none of the reasoning) was asked to break the first pick: about 20 big pictures with 160 starts, for about 35 million tokens. Its verdict was **"go with changes: run the trial only."** I checked each point. Five changed the pick.
+Written 2026-12-22 by Opus 5.6, before the study was combined with the December review. [STUDY.md](STUDY.md) has the current picks. A fresh reader (Fable 5.2, confirmed from the session log; it had seen none of the reasoning) was asked to break the first pick: about 20 big pictures with 160 starts, for about 35 million tokens. Its verdict was **"go with changes: run the trial only."** I checked each point. Five changed the pick.
 
 | Objection | What I found | Answer |
 |---|---|---|
@@ -8,7 +8,7 @@ Written 2026-12-22. A fresh reader (a different model, which had seen none of th
 | **2. The cost edge is one guess.** A start at 0.05 leaves out review | **Right.** With review and the lesson edit a start is nearer 0.25. Then Design A costs about 65 million tokens, not 35, and more for each day served than one picture per lesson | T5's costs are redone. Step 1 measures the real cost |
 | **3. The mock-ups clash with lessons and facts** | **Two of four right.** Chalk is banned in grade 2 day 60, and the sealed container should be a pouch: both redrawn. The map was right: Howe's path runs up Chesapeake Bay, but it had no label, so one is added. Fraction Line matches plan day 15 of the current grade 4 course; the reader opened the older one | Every start is checked against its lesson by a second reader before use |
 | **4. The need is thin** | **Mostly right.** On 31 of the 36 days a class would lose little without the screen, and on 21 the best single choice is an object, drawing or sheet. The screen adds much there, as a second step | Test each new picture against its paper version |
-| **5. The stop rule cannot fail** | **Right.** "Children can say why" had no mark and no judge | A rule with numbers is in the study |
+| **5. The stop rule cannot fail** | **Right.** "Children can say why" had no mark and no judge | A rule with numbers went into the study. It was later dropped as a gate, because Cory decided no play test is required |
 | **6. Repair was never costed** | **Right** | Repair and connecting are now step 1 |
 | **7. "Met more than once" is stretched** | **Right.** Over 13 grades a child might meet a picture once a year | The table now says so |
 | **8. Lessons have no room and still move** | **Right on room.** The two lessons it checked fill their period exactly | Each start card names the minutes it replaces. Starts are tied to the lesson's question, not only its day number |

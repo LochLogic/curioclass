@@ -112,11 +112,12 @@ From the plans and the tools' own text. I have not tried them in the lesson.
 | Which moves land one figure on another (grade 8, day 14) | Rigid Motion Twins | unpublished, played |
 | Traits shifting over generations (grade 8, day 148) | Bug Hunt | unpublished |
 | A crystal that repeats, a molecule that ends (grade 7, day 65) | Molecule Forge | unpublished |
-| Naming a chord or interval by ear (music, day 244) | Theory Gym | unpublished |
 
-That is 6 of 36. So most strong needs still have no tool, and step 1 will not close the gap by itself. It tells us whether lessons, teachers and children use tools at all before more are built.
+That is 5 of 36. (Theory Gym was listed for naming chords by ear and has been removed: the full audit found it can be solved by cycling a counter.) So most strong needs still have no tool, and step 1 will not close the gap by itself. It tells us whether lessons, teachers and children use tools at all before more are built.
 
 ## How the earlier evidence tests this
+
+**Correction, 2026-12-22.** The three audits in `tools-rethink/` were read only in part when this section was written (the first few pages of each). They have since been read in full. [T8](T8-compared.md) holds the full comparison, and [STUDY.md](STUDY.md) replaces the pick on this page: the tool work waits for the unit plans, and the practice engine, workbenches and map maker stay in.
 
 Read only after T1 to T4 were done, mainly the review of 2026-12-08 and the counts in `data/instruments.csv`.
 
