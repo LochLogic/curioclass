@@ -365,6 +365,49 @@ SPEECH = re.compile(r'\b(?:says|said|wrote|writes|asks|asked|thinks|claims|answe
 DIRECTION = re.compile(r'^\s*No (?:drawing|line(?: given)?|strips?|grid)\b')
 
 
+def word_rules(table, units):
+    """([(pattern, use, reason, unit set or None)], failures) from words.csv rows. The optional `unit` column holds one
+    unit or a list ("1" or "1; 2"); blank or no column is the whole course. A unit the course does not have fails, and
+    its rule stays on the whole course, so a typo never switches a rule off."""
+    rules, fails = [], []
+    for k, w in enumerate(table, 2):
+        cell = (w.get('unit') or '').strip()
+        got = {x.strip() for x in cell.split(';') if x.strip()}
+        bad = sorted(got - units)
+        if bad or (cell and not got):
+            fails.append('words.csv row %d: unit "%s" is not a unit of the course; write 1, or 1; 2, or leave it blank for '
+                         'the whole course' % (k, '; '.join(bad) or cell))
+            got = set()
+        rules.append((w['pattern'], w['use'], w['reason'], got or None))
+    return rules, fails
+
+
+def word_breaks(item, rules):
+    """[(use, reason)] for each word rule an item's stem breaks. An item of no unit (stretch C, blank) is under all."""
+    s = (item.get('stretch') or '').strip()
+    return [(use, why) for pat, use, why, only in rules
+            if (only is None or not s.isdigit() or s in only) and re.search(pat, item['stem'], re.I)]
+
+
+def words_self_test():
+    def hits(stretch, unit):
+        row = {'pattern': r'\bcarbon dioxide\b', 'use': 'the gas', 'reason': 'r'}
+        if unit is not None:
+            row['unit'] = unit
+        rules, fails = word_rules([row], {'1', '2', '3'})
+        return len(word_breaks({'stretch': stretch, 'stem': 'Where does the carbon dioxide go?'}, rules)), len(fails)
+    return [
+        ('word rule for unit 1: a unit 1 item is caught', hits('1', '1') == (1, 0)),
+        ('word rule for unit 1: a unit 3 item passes', hits('3', '1') == (0, 0)),
+        ('word rule for units 1 and 2: 2 is caught, 3 passes', (hits('2', '1; 2'), hits('3', '1; 2')) == ((1, 0), (0, 0))),
+        ('word rule with a blank or no unit: every unit is caught',
+         {hits(s, u) for s in ('1', '3', 'C') for u in ('', None)} == {(1, 0)}),
+        ('word rule for unit 1: a course-level item is still caught', hits('C', '1') == (1, 0)),
+        ('word rule for a unit the course lacks: it fails and stays on',
+         {hits('3', u) for u in ('9', '1, 2', '1; 9', ';')} == {(1, 1)}),
+    ]
+
+
 def stray_quote(stem):
     """A stem that wraps its student text in quote marks after (or before) plan words: the marks and the plan words
     print on the student page (unit 3 reads, days 23 and 24). A whole-stem quote is stripped by lesson.py, and a
@@ -813,7 +856,11 @@ def check(course):
         if share < 0.8:   # plan-codex-ela.md: at least 80 percent of questions, tasks and exits need the text
             fails.append('items.csv: %d percent of %squestions need the text; at least 80 percent must'
                          % (round(share * 100), 'reading ' if k3 else ''))
-    wordrules = [(w['pattern'], w['use'], w['reason']) for w in rows(course, 'words')]   # settled wording, per course
+    n_units = str((frame.meta(course) or {}).get('units') or '')
+    units = {d['stretch'] for d in days if d['stretch'].isdigit()} | (
+        {str(n) for n in range(1, int(n_units) + 1)} if n_units.isdigit() else set())
+    wordrules, bad_units = word_rules(rows(course, 'words'), units)   # settled wording, per course or per unit
+    fails += bad_units
     letters = {(e['stretch'], e['letter']) for e in errors}
     in_data = {p['stretch'] for p in parts} | {i['stretch'] for i in items}   # units with day-level data
     stretches = sorted(in_data,   # only units with day-level data; a scope-stage unit has nothing to check here
@@ -856,9 +903,8 @@ def check(course):
         if q is not None:
             fails.append('%s: stem wraps student text in quote marks beside other words ("%s..."); the marks print'
                          % (i['item_id'], q[:30]))
-        for pat, use, why in wordrules:
-            if re.search(pat, i['stem'], re.I):
-                fails.append('%s: stem breaks a settled word rule (%s): use %s' % (i['item_id'], why, use))
+        for use, why in word_breaks(i, wordrules):
+            fails.append('%s: stem breaks a settled word rule (%s): use %s' % (i['item_id'], why, use))
         src = i.get('source', '')
         if src and (re.search(r'\bnc\b|noncommercial|sharealike|-sa\b|\bnd\b|-nd\b|noderivatives', src, re.I)
                     or 'http' not in src or not re.search(r'cc by|cc0|public domain', src, re.I)):
@@ -1434,7 +1480,7 @@ def lag_self_test():
          letters_missing({'1': {'A', 'B'}}, [('1', 'A', 'w'), ('1', 'C', 'w'), ('1', 'C', 'h'), ('1', 'x', 'w'), ('2', 'C', 'w')])
          == [('1', 'C', 'w')]),
         ('plan day list: a changed goal and a missing row both count', lines_apart('a\n| 1 | old |\n| 2 | x |', 'a\n| 1 | new |') == 2),
-    ]
+    ] + words_self_test()
 
 
 def cell(t):
