@@ -40,10 +40,6 @@ Ancient Ghana ____ Timbuktu ____
 
 **Card T.** Timbuktu, about 1526. Al-Hasan al-Wazzan, also called Leo Africanus, wrote for readers in Europe.
 
-> “The king has a rich treasure of coins and gold ingots.”
+He wrote that the king had a large store of coins and gold. He also wrote that books copied by hand came from North Africa and were for sale in the city.
 
-> “Many hand-written books imported from Barbary are also sold.”
-
-**Ingots** are bars of metal. **Barbary** means North Africa.
-
-*Translated by Paul Brians.*
+*Retold by Curio Class from an English translation by Paul Brians.*

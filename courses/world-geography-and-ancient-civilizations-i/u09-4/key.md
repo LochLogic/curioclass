@@ -65,7 +65,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s09-E5-3** More people became Christian over time. Accept slowly, some people first, or that Christianity is still important in Ethiopia today. (G P)
 
-**s09-E5-4** They traded there and shared their faith. Accept visits, marriages, teaching or ties between Muslim communities. (U H)
+**s09-E5-4** Some crossed the ocean to trade or to live there, and they shared their faith. Accept travel on trade ships, marriages, teaching, holy people whose shrines are still cared for, or ties between Muslim communities. Do not ask for a number of people who became Muslim. (U H)
 
 **s09-E5-5** The line goes from inland Africa to Kilwa, across to India and on to China. The Xs are at Kilwa and India. Accept any sensible sea path and any two stops on a coast. Score three marks, the coast of East Africa, India or South Asia, and the two stops. (V)
 

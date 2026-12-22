@@ -59,7 +59,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **125.** G, the queen wore blue, and some people may have done so later. P, Ezana comes first. The merchants come later, after the 600s.
 
-**126.** Q, in December. H, town leaders planned and paid for the town, and visitors traded there. U, Islam began in Arabia. Later, merchants from East Africa traded with other Muslims and shared the faith. V, any two ways, such as a trade from town to town or a gift.
+**126.** Q, in December. H, town leaders planned and paid for the town, and visitors traded there. U, Islam began in Arabia. V, any two ways, such as a trade from town to town or a gift.
 
 **127.** I, any title that puts it inland or near the Sahara. R, no. Timbuktu grew great after ancient Ghana’s time. T, the road was safe for one trader in June.
 

@@ -23,6 +23,10 @@ Your sheet for day 125.
 
 *Summary by Curio Class from the Library of Congress guide to Africa in the Indian Ocean world, from World History, OpenStax, and from reports on digs along the coast.*
 
+**Across the ocean to India.** For many centuries, travelers and traders from Africa and Asia shared goods, languages and ways of worship. Some Muslims from Africa sailed to Gujarat, in western India. Some of them became known as saints, or very holy people. Muslims with family roots in East Africa still care for their shrines. A **shrine** is a holy place.
+
+*Summary by Curio Class from an article by Jazmin Graves Eyssallenne, JSTOR Daily, 2022.*
+
 **People who were forced to go.** Some traders also sold people. Captives were marched to the coast, and many died on the way. They were taken across the sea and made to work. They did not choose to go. No profit made it right.
 
 

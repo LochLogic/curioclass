@@ -11,7 +11,7 @@ credit: ours
 
 **H.** This sign is made up. “Visitors built this town.” But town leaders chose the place and paid the builders. The visitors sold cloth. Fix the sign.
 
-**U.** A made-up sign says that Islam began in Axum. Where did it begin? What did merchants from East Africa do later?
+**U.** A made-up sign says that Islam began in Axum. Where did it begin?
 
 **V.** This find is made up. A bead from India turns up in a town far inland. Tell two ways that it could have come there.
 
