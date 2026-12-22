@@ -12,10 +12,10 @@ credit: ours
 Day 91 follows food that nobody eats, with a real record of moldy bread and an invented record of two leaf bags. Day 92 adds the return arrows to the forest web. Days 93, 94 and 95 hold the three end items. Day 96 gives feedback, a chance to improve, a last model of breakfast and three questions that look ahead to unit 5.
 
 - **Item 2, day 93, 30 minutes.** A model of a new woodland. Give one minute of feedback before day 96, and score it after day 97.
-- **Item 3, day 94, 20 minutes.** The evidence record that students began on day 90. Score it after class on day 95.
+- **Item 3, day 94, 20 minutes.** The evidence record that students began on day 90. Score it after class that day.
 - **Item 4, day 95, 40 minutes.** An explanation of a new plant. Give feedback before day 96, and score it after day 97.
 
-The evening of day 95 is the heaviest, with about two hours of marking. You can score some of item 3 while the class writes item 4.
+The evenings of days 94 and 95 take about 70 minutes of marking each. The longest job is the last score of items 2 and 4, about 120 minutes after day 97.
 
 ## What to know about matter and energy
 
@@ -31,7 +31,7 @@ The bread readings are real, but they are read from graphs. Nobody measured brea
 
 ## Errors to watch
 
-E and I show on days 91 and 92: rotting destroys atoms, or food turns into energy. D shows on days 92 to 94: energy goes round with the atoms. B and C can come back on day 95: light is plant matter, and plants respire only at night.
+E and I show on days 91 and 92: rotting destroys atoms, or food turns into energy. D shows on days 92 to 94: energy goes round with the atoms. B and C can come back on day 95: light is plant matter, and plants respire only at night. I can also come back on day 95. F, G and H can show on day 94.
 
 ## Keep these out of sight
 

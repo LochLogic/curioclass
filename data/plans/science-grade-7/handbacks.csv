@@ -157,7 +157,7 @@ from_day,to_day,what,where,minutes,error,note
 92,93,s04-X92,Warm-up,4,D,Matter goes back to the water and the mud. Energy does not go back.
 93,96,s04-E2,On your own,5,D,Fix the starred box in colored pencil. Everyone hears the answers in Together before the last score.
 94,96,s04-E3,Warm-up,2,G,"Returned with its last score. The teacher visits the desks on the item 3 list, and everyone hears the answers in Together."
-94,96,s04-W94,On your own,0,D,Names on the day 94 list join group 3.
+94,96,s04-W94,On your own,0,D,Names on the day 94 list join group 3 if they are in no group yet.
 95,96,s04-E4,On your own,10,B,Fix the starred box in colored pencil. Everyone hears the answers in Together before the last score.
 96,97,s04-X96,Warm-up,0,D,"A written line only, folded inside. No class time."
 96,100,s05-R1,Launch,10,,Shade keeps the strong sun off the chick.

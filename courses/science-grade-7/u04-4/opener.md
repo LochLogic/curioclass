@@ -11,7 +11,7 @@ credit: ours
 
 Day 86 looks at the bean cups for the last time and then reads four invented jars. Day 87 follows the matter in a bean seedling that grows in the dark. Day 88 turns to materials, and separates processing from making a synthetic material. Day 89 teaches students to question a source. On day 90 students weigh plastic bags and begin the record for unit item 3.
 
-The day 90 record is a draft. Write one question on each draft before day 91. Students finish it on day 94, and it is scored after day 95.
+The day 90 record is a draft. Write one question on each draft before day 91. Students finish it on day 94, and it is scored after class that day.
 
 ## What the evidence shows
 
