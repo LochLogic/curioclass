@@ -20,7 +20,7 @@ The heating and gas-test portion of base lesson 9 is condensed to day 16. Use su
 
 ## Unit 2. Chemical reactions and energy
 
-**18 days: course days 24 to 41, weeks 5 to 9.** Sections 2.1 to 2.4: days 24 to 28, 29 to 33, 34 to 38, and 39 to 41. A flameless meal heater raises the design problem. Initial criteria and an energy-transfer model precede controlled warming/cooling comparisons; amount trials then refine the criteria. Students build, test, compare, modify and retest a device. Partner feedback concerns whether written instructions reproduce the design, not presentation polish.
+**18 days: course days 24 to 41, weeks 5 to 9.** Sections 2.1 to 2.4: days 24 to 28, 29 to 33, 34 to 38, and 39 to 41. A flameless meal heater raises the design problem. Initial criteria and an energy-transfer model precede controlled warming/cooling comparisons; amount trials then refine the criteria. Students build, test, compare, modify and retest a device. On day 40 paired groups use their day 39 results to join two features, each already tested alone, in one device and test it. Partner feedback concerns whether written instructions reproduce the design, not presentation polish.
 
 The two rows have different loads. The new thermal-process idea gets days 24 to 32; the completion of iterative model-based design is carried through days 26 and 31 to 40 using that same evidence. Day 25 retrieves grade 6 energy transfer and insulator design. Days 31 and 32 include a worked grade 6 ratio-table bridge because math's proportional-tables unit, days 13 to 33, is not yet complete. Independent proportionality judgments wait until after day 33.
 
@@ -28,7 +28,7 @@ There is no separate midpoint requirement for 18 days. Initial trial and critiqu
 
 Small, teacher-portioned calcium chloride and ammonium chloride trials replace the base recipe. Dissolution alone is not proof of a reaction; supplied property/reaction evidence supports that distinction. Use supplied observations for the commercial heater because it releases hydrogen and gets very hot. **Minimum supervised practical route:** ten groups of three construct small plastic-cup devices, collect an initial trial on day 35, modify and physically retest on days 39 to 40. Each student has a named construction contribution, reading, model prediction and revision reason. Eye protection, gloves, no tasting and teacher quantity/temperature controls apply. On the supplied-data-only route, construction and physical testing are **not yet observed**, and the record cannot award complete MS-PS1-6. Day 67 carries that status unchanged. Base lesson 9 retains the modified test and shortened partner instruction trial.
 
-**Candidate settled:** no addition, zero added days. Grade 8 owns the final expectations for systematic design comparison and combining features; their starts here add no new ownership.
+**Candidate settled:** no addition, zero added days. Grade 8 owns the final expectations for systematic design comparison and combining features. Combining starts here on day 40, inside its 50 minutes, and adds no new ownership; grade 8 completes MS-ETS1-3.
 
 ## Unit 3. Metabolic reactions
 
@@ -124,6 +124,24 @@ This table traces the owned expectations to teaching and full end assessment; it
 Literacy is embedded, with no new ownership or added day: unit 1 procedural/property records and evidence arguments; unit 2 trial instructions and design arguments; unit 3 cited case evidence and diagrams; unit 4 source summaries, research and explanations; unit 5 distinguishing evidence from speculation and evaluating claims; unit 6 cited climate/resource research and causal arguments. The corresponding RST.6-8 and WHST.6-8 codes remain the frame's crosswalk, not replacement science standards. The state STE framework is likewise a crosswalk only.
 
 Across the year, students pose testable questions and define constrained problems; revise mechanism models; plan fair comparisons and repeated trials; interpret patterns and uncertainty; use ratios, rates and percentages; explain and design; argue and critique; and judge source evidence. Patterns, cause/effect, scale, systems, energy/matter, structure/function and stability/change have concrete uses in the table. Element-level section goals and scoring evidence are owed by the unit plans, not inferred from a code appearing in the CSV.
+
+## Practice and crosscutting concept coverage
+
+Each cell lists the course days on which students do the practice or reason with the concept, read from the section plans (field 1), the unit plans and days.csv as written; a label in passing does not count, and "none" means no day in that row is written to use it. Respond days count only where the plan says what students do. The course-level check and response days have their own row.
+
+Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Using Models; I, Planning and Carrying Out Investigations; D, Analyzing and Interpreting Data; Mth, Using Mathematics and Computational Thinking; E, Constructing Explanations and Designing Solutions; A, Engaging in Argument from Evidence; O, Obtaining, Evaluating, and Communicating Information. Crosscutting concepts: Pat, Patterns; CE, Cause and Effect; Sc, Scale, Proportion, and Quantity; Sys, Systems and System Models; EM, Energy and Matter; SF, Structure and Function; SC, Stability and Change.
+
+| Unit | Q | M | I | D | Mth | E | A | O | Pat | CE | Sc | Sys | EM | SF | SC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Chemical reactions and matter (days 1 to 23) | 2 to 4 | 2, 4, 6, 14, 15, 18 to 20, 23 | 3, 9 | 5 to 8, 10, 11, 13, 16, 17, 22 | none | 21 to 23 | 4, 10, 12, 17 | 18 | 7, 13, 22 | none | 19, 22 | 5, 14 | 5, 6, 20 | none | none |
+| 2. Chemical reactions and energy (days 24 to 41) | 24, 26, 33 | 25, 28, 34, 35, 37, 38, 41 | 29 to 31, 35, 39, 40 | 27, 30 to 32, 36, 40 | 31, 32 | 26, 34, 38 to 41 | 36 | 39 | 31 | none | none | 25, 28, 34, 35, 37, 41 | 25, 27 to 31, 34, 41 | none | none |
+| 3. Metabolic reactions (days 42 to 66) | 42, 44, 57 | 42, 43, 51 to 55, 58, 60, 62, 63, 65, 66 | 47 | 45, 46, 48 to 50, 59, 61 | none | 49, 56 | 64 | none | 46 | none | 43, 47, 51, 54, 65 | 42, 44, 46, 48, 49, 53, 57, 61, 63, 64, 66 | 52, 58 to 63, 66 | 45, 55, 56 | none |
+| 4. Matter cycling and photosynthesis (days 69 to 96) | 71 | 69, 78, 79, 85, 92, 93, 96 | 70, 72, 78 | 73, 75, 76, 84, 86, 91 | none | 81, 82, 87, 95, 96 | 81 | 88 to 90, 94 | 84 | none | 77 | 93, 94 | 69, 73, 74, 76, 80, 82, 85, 87, 91 to 93, 95 | 77, 90, 94 | none |
+| 5. Ecosystem dynamics (days 97 to 128) | 98, 104, 107, 122, 124 | 98, 106, 114, 119, 124, 126 | 99, 105, 109 to 111, 125 | 97, 103, 106, 113, 127 | 102, 108 | 100, 101, 112, 116, 118 | 99, 113, 114, 122, 123, 125, 126 | 104, 120 | 115 to 117 | 106, 109 to 114, 118, 127 | 106, 121 | 98, 119 | 97, 115 | none | 105, 106, 118, 119, 121, 126 |
+| 6. Earth's resources and human impact (days 129 to 158) | 129, 131, 141, 148 | 130, 133, 136, 138, 140, 146, 149, 158 | 134, 152 | 132, 139, 142, 145 | 139, 150 | 135, 137, 143, 145, 147, 152 to 154, 156, 157 | 137, 144, 155, 156 | 156 | 132 | 130, 137, 139, 141, 143 to 145, 147, 148, 157 | 133, 150, 151 | 133, 136, 146 | 140, 146 | none | 132, 142, 148 |
+| Course checks and responses (days 67, 68, 159, 160) | none | 67 | none | 67, 159 | none | 159 | 159 | none | 67 | 159 | none | none | 67, 159 | none | 159 |
+
+Gaps: every one of the eight practices and seven crosscutting concepts has at least one day in a unit.
 
 ## Earlier-row audit
 
