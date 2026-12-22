@@ -6,9 +6,9 @@ The "Words to read" column above is an estimate and runs low. A count of the rea
 
 | Unit | Reported | Counted | Reading at 120 a minute | Writing at 10 a minute | Total and minutes given |
 |---|---|---|---|---|---|
-| 4, day 53 | 400 | 660 | 5.5 | 34.4 | 40 of 46 |
+| 4, day 53 | 400 | 600 | 5.0 | 34.4 | 39 of 46 |
 | 5, day 69, before the cuts | 590 | 1,203 | 10.0 | 44 | 54 of 42, too long |
-| 5, day 69, now | none | 1,129 | 9.4 | 24.5 | 34 of 42 |
+| 5, day 69, now | none | 1,110 | 9.2 | 24.5 | 34 of 42 |
 | 7, day 98, from the plan (not written) | 440 | about 580 | 4.8 | 30.6 | 36 of 42 |
 
 Finding each question and making each map or match mark adds about 8 minutes to unit 5 and 6 to unit 4, so neither paper has room for more. The rule's 600-word limit rested on the low estimate and is gone; the frame now states the minutes rule only. Read the other rows' word counts as low too.

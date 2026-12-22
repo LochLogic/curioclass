@@ -48,7 +48,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-E4-1** For example, farmers supply estates overseen by priests with scribes recording dues. Artisans supply royal projects for the pharaoh. Enslavers force enslaved people to work. Credit three explained supply or command links covering the six groups, including defensible inferred relationships. (Y)
 
-**s05-E4-2** Both do the same job, so the job does not show who is free. One owes service for a time. An enslaver claims to own the other and forces the work. (D)
+**s05-E4-2** Both statuses must be tied to the two farmers. Copied card sentences alone score 1. Both do the same job, so the job does not show who is free. One owes service for a time. An enslaver claims to own the other and forces the work. (D)
 
 **s05-E4-3** Homes and bakeries support provisioning but cannot establish anyone’s freedom or consent or exclude slavery elsewhere. (L)
 

@@ -13,7 +13,7 @@ credit: ours
 
 **Card J. What some Egyptian texts say about death**
 
-A deceased person (someone who died) denies dishonest measuring before divine judges. Ma’at concerns truth and order. Osiris judges. Anubis protects the dead. Mummification and funerary texts express hopes of continued life. Access to costly preparations varies.
+A deceased person (someone who died) denies dishonest measuring before divine judges. Ma’at concerns truth and order. Osiris and Anubis had different jobs. Bodies were mummified. Funerary texts were written for the dead. Access to costly preparations varies.
 
 Curio Class, after Book of the Dead 125A.
 
