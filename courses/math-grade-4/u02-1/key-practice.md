@@ -64,3 +64,5 @@ For the teacher only. Show a day's answers after students have tried the work. E
 | Finished early | The count of parts is less than half the parts in one whole |
 | Card sort | Less than 1/2: 1/6, 2/5, 3/8, 4/12. Equal: 2/4, 4/8, 5/10. Greater: 2/3, 5/8, 3/4, 9/12, 6/5 |
 
+An equal name counts, such as 1/5 for 2/10, 2/3 for 8/12, or 1 1/5 for 6/5. If a student writes only "2 spaces", ask how long one space is.
+

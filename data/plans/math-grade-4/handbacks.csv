@@ -30,7 +30,7 @@ from_day,to_day,what,where,minutes,error,note
 8,9,s01-X8,Warm-up,1,A,Return the slips. A gap is repaired in the unit 2 warm-ups.
 8,9,s01-X8,Warm-up,0,B,Inside the same warm-up.
 9,10,s02-X9,Warm-up,5,H,Outline one whole. Error B students join the day 10 small group.
-10,11,s02-X10,Warm-up,5,E,Errors F and B go to the day 11 small group.
+10,11,s02-X10,Warm-up,5,E,"Errors E, F and G go to the day 11 small group."
 11,12,s02-X11,Warm-up,4,D,
 12,13,s02-X12,Warm-up,4,B,
 13,14,s02-X13,Warm-up,4,H,Error G is read in the day 14 small group.
