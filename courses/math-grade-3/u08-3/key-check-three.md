@@ -144,9 +144,9 @@ Day 155 uses Steps for i to l, Name for m and n, Compare for o and p and Clock f
 | 5 | 3.OA.A.2 | 9 tags per team. Label quantity per team. | I. Check the model against each label. |
 | 6 | 3.OA.A.2 | 9 bags. Label the group count. | I. Check the model against each label. |
 | 7 | 3.MD.C.7c | 6 × 5 + 6 × 4 = 54. Use the shared height twice. | M. Check the model against each label. |
-| 8 | 3.OA.D.8 | 74 labels.  | Match each part to the model again. |
-| 9 | 3.OA.D.8 | 5 pins per team. Identify the amount still with each team. Trace the two actions. | X. Check the model against each label. |
-| 10 | 3.MD.C.7d | 22 square units.  | Match each part to the model again. |
+| 8 | 3.MD.C.7d | 22 square units.  | Match each part to the model again. |
+| 9 | 3.OA.D.8 | 74 labels.  | Match each part to the model again. |
+| 10 | 3.OA.D.8 | 5 pins per team. Identify the amount still with each team. Trace the two actions. | X. Check the model against each label. |
 | Exit | 3.OA.B.6 | 17 gems. Four rows of 17 make 68. Show a labeled product or product diagram verifying the row size. | I. Cover one row on the array. |
 | Facts. | 3.OA.C.7 | 4. Four elevens make 44. A product or equal groups drawing with the quotient works. | J. Rebuild all groups. |
 | Tiles. | 3.MD.C.7a | 17 × 3 = 51 square units. Show the full rows or columns with the matching product and area. | C. Make full columns first. |
@@ -248,7 +248,7 @@ Day 155 uses Steps for i to l, Name for m and n, Compare for o and p and Clock f
 | 3 | 3.NBT.A.2 | 651  | Check by the inverse operation. |
 | 4 | 3.NBT.A.2 | 376  | Check by the inverse operation. |
 | 5 | 3.OA.C.7 | 8 and 4.  | Check by the inverse operation. |
-| 6 | 3.OA.B.6 | 10 × 6 = 60, so 6. Show the matching factors and total. Check the model against each label. | J. Replace all groups. |
+| 6 | 3.OA.B.6 | 10 × 6 = 60, so 6. Show the matching factors and total. | J. Check the model against each label. Replace all groups. |
 | 7 | 3.OA.C.7 | 9, 3, 1.  | Check by the inverse operation. |
 | 8 | 3.OA.C.7 | 8, 4, 1.  | Check by the inverse operation. |
 | 9 | 3.OA.C.7 | 28 ÷ 4 gives 7, greater than 6.  | Check by the inverse operation. |

@@ -42,3 +42,12 @@ Printed and looked at: all eleven exit slips, calculation-check-f, tracks-D, sta
 4. **year-time, page (not one of the changed pages).** It prints a second side with only the footer. Change: in both clock drawings, `width="240"` to `width="215"`, then print it again.
 
 Not checked: physical strips, tracks and routes, the private keys' print, and the text of older versions that could not be found.
+
+## Later the same day
+
+| Page | Change | Verdict |
+| :-- | :-- | :-- |
+| courses/math-grade-2/u06-5/d110.md | "Written strategies." is now "Strategies." and the last line of side 1, for adults, is gone | Holds. No item changed. The teacher page still gives the adults that job. |
+| courses/math-grade-2/u08-3/year-time.md | The two clocks are a little smaller | Holds. The sheet prints one side and both clocks read clearly. No answer changed. |
+
+No blocking fault. Unit 1 was not read: a teacher is reviewing it.
