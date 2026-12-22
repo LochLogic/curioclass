@@ -27,7 +27,7 @@ Use the five fresh blocks in order. Check all placements. In one visit to each o
 - s06-E10: The crown or the pinwheel is fun but not needed to stay well. Look for: says it is fun or liked and not needed to stay well.
 - s06-E11: There is not enough paper to make both. Look for: names the limit, not enough paper for both.
 - s06-E12: A reason about the thing chosen; either choice can meet, such as: I can tell a story with the puppet. Look for: gives a reason about the picked thing; either choice meets.
-- s06-E13: A relevant question, such as: What did the person pay? or Will the other child say yes? Look for: asks a real question about one scene, including what might happen next; asking and answering are recorded apart.
+- s06-E13: A relevant question, such as: What did the person pay? or Will the other child say yes? Look for: asks a real question about one scene, including what might happen next; recorded apart from the answers in s06-E14 and s06-E15.
 - s06-E14: Then there is no trade; each child keeps their own thing. Look for: says no ends the swap; each keeps their own.
 - s06-E15: Points to the person who pays as the buyer, then to the shopkeeper as the seller. Look for: buyer is the one who pays; seller is the one who is paid and hands over the notebook.
 - s06-E16: The wooden spoon. Look for: token on the wooden spoon; not on the repair.
