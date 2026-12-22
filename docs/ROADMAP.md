@@ -16,28 +16,26 @@ would stand up to a state adoption review (FOUNDATION section 1). The courses to
 school teaches from kindergarten to grade 12. Free for good: no paywall, no accounts, no ads, no tracking. Every
 course is finished to the bar; breadth is where the site ends up, not a reason to spread thin.
 
-## Where it stands (2026-12-16)
+## Where it stands (2026-12-21)
 
-- **Planning is green from the top down.** Every progression, course frame and scope and sequence of every active
-  course has passed a Claude final read; world languages stay shelved. Unit plans are written in every active
-  subject: the core four are green, the six core electives and the chain subjects were written by Codex lanes
-  (Arts and Music by Gemini) and turn green by Claude final reads, nearly all done.
-- **Sections and days run as Codex lanes** (COURSE-RUN.md, "The waterfall" and "The lanes"): each layer one grade
-  behind the one above, keys after days. The first run (Dec 11 to 12) wrote sections up through the grades and core
-  days; the second (Dec 15) retrofitted every written core day to the lesson day engines (kit 20, docs/courses/
-  ENGINES.md), then wrote forward and proved each non-core subject's first unit. About 2,470 days are on main in 34
-  courses.
-- **Days are the cost problem.** A new day costs about 0.10 to 0.15 percent of a weekly Codex pool all in, a
-  retrofitted day far less (about 0.02 to 0.04), so new days still need cheaper jobs before all of them can be
-  written.
-- **Social studies sections K to 5 are green**, with key reads passing in K to 4 and grade 5 units 1 to 3. Science K
-  to 3 days were signed off on 2026-11-23; social studies and ELA K to 3 days are written and fixed.
-- **Every subject outside the core four runs as a course chain** with open issues and outside work (AGENTS.md,
-  "Course chain"), built from the kit (data/kits/subjects.csv, scripts/kit.py).
+- **Planning is green from the top down** in every active subject (progressions, frames, scopes, unit plans; arts
+  and music all 132 unit plans green 2026-12-17). World languages stay shelved.
+- **Sections and days run as Codex lanes** (COURSE-RUN.md). Three runs so far: the waterfall (Dec 11 to 12), the
+  retrofit run (Dec 15 to 16, kit 20) and the burn (Dec 19 to 21), which wrote and Claude-read days up through math
+  grade 3, ELA grade 5, science grade 7, social studies grade 5 and WGAC-I, and the non-core subjects' next units.
+  The burn's work is on the lane branches until their pull requests land (later.csv L214). Every lane is
+  soft-stopped since 2026-12-21; the next Codex pool opens 2026-12-26.
+- **Days are the cost problem.** A new day costs about 0.10 to 0.15 percent of a weekly Codex pool all in, and
+  Claude's final reads are the other limit; the burn's first-pass rate was about 61 percent. The fixes that raise it
+  are later.csv L215 and L218.
+- **Every subject outside the core four runs as a course chain** built from the kit (AGENTS.md, "Course chain").
 - **Tools are rebuilt around demand** (2026-12-09): the catalog is a parts bin, the instrument list is what days
   may name, and the build order is Track 1.
 - **Work lands only by pull request** through the gate; every passing push to main deploys. The site is live, not
   marketed, and shows no course yet.
+
+The state in detail and the next action: docs/HANDOFF.md. Everything parked: data/plans/later.csv, with the burn's
+list in docs/reviews/post-burn-backlog-2026-12-21.md.
 
 Counts by course: docs/COURSES-STATUS.md. The live board: curioclass.org/ops. Parked work: data/plans/later.csv.
 
@@ -57,13 +55,13 @@ align up (AGENTS.md).
 
 | Subject | Done | Next |
 |---|---|---|
-| Social studies | Unit plans; sections K to 5; days K to 4, grade 5 in part; all retrofitted to kit 20 | Grade 5 days, key reads; grade 6 and up |
-| Science | Unit plans; days K to 6; K to 3 retrofitted and re-signed off (2026-12-16) | K to 3 to live (picture art, the owner's word); grade 6 and up |
-| ELA | Unit plans; days K to 3, grade 4 started; Skills content grades 3 and 4 | R2 reads (grade 4), grade 5 Skills content, grade 4 and up |
-| Math | Unit plans; K days (retrofitted to kit 20); grade 1 days 1 to 150 | Grade 1 unit 8 (lane), grade 1 reads and keys, R2, then grade 2 |
+| Social studies | Unit plans; sections K to 5; days K to 4 on main, grade 5 (160) and WGAC-I (66) on lane/social-studies | Land the lane PR, grade 5 key reads, WGAC-I on; grade 6 and up |
+| Science | Unit plans; days K to 6; K to 3 re-signed off (2026-12-16); grade 7 (41 days) on lane/science | Land the lane PR; K to 3 to live (picture art, the owner's word); grade 7 on |
+| ELA | Unit plans; days K to 3 on main; grade 4 (156) and grade 5 (160) on lane/ela; Skills content grades 3 to 5; R2 passed | Land the lane PR, ELA 5 unit 4 marking redesign, ELA 4 days 157-158, grade 6 sections and days |
+| Math | Unit plans; K and grade 1 days on main; grade 2 (160) and grade 3 (159, read through 148) on lane/math; R2 passed | Land the lane PR, grade 2 section 6.5 read, grade 3 close, grade 4 |
 | Core electives | Unit plans (Codex, 2026-12-12) | Claude final reads, then sections |
-| Arts and Music | Frames, scopes; unit plans K to 8 on file (3 to 8 waiting for Claude's final reads) | Final reads, then grades 9 to 12 with Gemini |
-| CS, health, PE, library, SEL, ELD, CTE | Unit plans green; a proof unit each (sections and days) read and merged | Sections and days up through the grades |
+| Arts and Music | Frames, scopes; unit plans K to 8 all green (2026-12-17) | Grades 9 to 12 with Gemini |
+| CS, health, PE, library, SEL, ELD, CTE | Unit plans green; proof units merged; the burn wrote further sections and days on each lane branch | Land the lane PRs, then sections and days up through the grades |
 
 ## The layers
 
