@@ -59,7 +59,7 @@ feedback strip,19,19,private assessment folder,student,courses/math-grade-2/u01-
 family note,1,1,family,student,courses/math-grade-2/u01-1/family.md
 unit evidence record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19,teacher folder,room,courses/math-grade-2/u01-1/record.md; keep roster and individual records private.
 large paper squares,1,1 2 3 4 5 6 7 8 9 11 12 13 14 15 17 18 19,paper envelope,pair,Use wide torn scrap in place of counters and manipulatives. Keep it on the table.
-pencils,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 88 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131,classroom,student,Use a marker or trace a mark with a neutral scribe if needed.
+pencils,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 88 93 94 95 96 97 98 99 100 101 102 103 104 105 106 107 108 109 110 111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131 148 149 150 151 152 153 154 155 156 157 158 159 160,classroom,student,Use a marker or trace a mark with a neutral scribe if needed.
 classroom sorting objects,7,7,sorting tray,pair,Use supplied classroom object cards or draw pictures when there are no loose objects.
 paper loop changes,6,6,work folder,student,courses/math-grade-2/u01-1/pictures-changes-06.md. Use large paper scraps or draw marks.
 exit ticket day 20,20,20,private exit folder,student,"courses/math-grade-2/u02-1/exit-20.md. Print one half-page copy per child. Read the caption, labels and question aloud. Save the first paper mark."
@@ -607,7 +607,7 @@ private section key,137,137 138 139 140,private teacher folder,room,courses/math
 private section key,141,141 142 143,private teacher folder,room,courses/math-grade-2/u08-3/key-checks.md. Name in Before class and keep private.
 private practice key,132,132 133 134 135 136,private teacher folder,room,courses/math-grade-2/u08-1/key-practice.md. Preparation and individual feedback only.
 private practice key,137,137 138 139 140,private teacher folder,room,courses/math-grade-2/u08-2/key-practice.md. Preparation and individual feedback only.
-private practice key,141,141 142 144 145,private teacher folder,room,courses/math-grade-2/u08-3/key-practice.md. Preparation and individual feedback only.
+private practice key,141,141 142 143 144 145,private teacher folder,room,courses/math-grade-2/u08-3/key-practice.md. Preparation and individual feedback only.
 response card A,144,144 145,private response folders,student,courses/math-grade-2/u08-3/response-a.md. Keep verification covered during repair.
 response card B,144,144 145,private response folders,student,courses/math-grade-2/u08-3/response-b.md. Keep verification covered during repair.
 response card C,144,144 145,private response folders,student,courses/math-grade-2/u08-3/response-c.md. Keep verification covered during repair.
@@ -705,3 +705,11 @@ midyear key,90,90 91 92,teacher folder,room,courses/math-grade-2/u05-3/midyear-k
 unit 7 private hearing rotation,111,111 112 113 114 115 116 117 118 119 120 121 122 123 124 125 126 127 128 129 130 131,teacher folder,room,courses/math-grade-2/u07-1/rotation-roster.md. Keep the class list private. Carry waiting names to day 132.
 unit 7 private p conferences,129,129 130 131,teacher folder,room,courses/math-grade-2/u07-4/conference-roster.md. Keep the class list private. Carry waiting names to day 132.
 mental warm-up master,131,131,teacher folder,room,courses/math-grade-2/u05-1/mixed-fact-slips.md. Read the top row aloud from one clean copy. Children mark on scrap paper. Unscored.
+year-end methods and lengths,144,144,private folder,child,"courses/math-grade-2/u08-3/year-methods.md, courses/math-grade-2/u08-3/year-lengths.md, courses/math-grade-2/u08-3/year-strips.md. Individual paper."
+year-end private record,144,144 145 146 147,teacher folder,child,courses/math-grade-2/u08-3/year-record.md. Keep private.
+year-end station key,144,144 145 146 147,teacher folder,room,courses/math-grade-2/u08-3/year-key.md. Keep private.
+year-end claim and time sheets,145,145,private folder,child,"courses/math-grade-2/u08-3/year-claims.md, courses/math-grade-2/u08-3/year-time.md. Individual paper."
+calculation exit box and ticket,146,146,private folder,child,"courses/math-grade-2/u08-3/year-calculate.md, courses/math-grade-2/u08-3/year-exit-146.md. Individual paper."
+representation exit box and ticket,147,147,private folder,child,"courses/math-grade-2/u08-3/year-measure.md, courses/math-grade-2/u08-3/year-pictures.md, courses/math-grade-2/u08-3/year-cuts.md, courses/math-grade-2/u08-3/year-exit-147.md. Individual paper."
+large paper counters,147,147,response folders,child,Adult cuts a fresh set from scrap paper for the saved vote chart. Draw dots if needed.
+year-end reading directions,144,144 145 146 147,teacher folder,room,courses/math-grade-2/u08-3/year-directions.md. Read from this copy while children mark their papers.

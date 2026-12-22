@@ -9,6 +9,8 @@ credit: ours
 
 *invented for practice*
 
+Eleven aprons each have seven pockets in a row.
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 292" role="img" aria-label="Blank array response grid" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
 <rect x="0" y="1" width="504" height="288" fill="none" stroke="#111"/>
 <line x1="42" y1="1" x2="42" y2="289" stroke="#777" stroke-width="1.3"/>

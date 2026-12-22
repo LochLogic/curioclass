@@ -22,12 +22,6 @@ Mara orders two packets. Each packet holds thirteen tiles.
 <circle cx="97" cy="38" r="4.5" fill="#171717"/>
 <circle cx="114" cy="38" r="4.5" fill="#171717"/>
 <circle cx="131" cy="38" r="4.5" fill="#171717"/>
-<circle cx="148" cy="38" r="4.5" fill="#171717"/>
-<circle cx="165" cy="38" r="4.5" fill="#171717"/>
-<circle cx="182" cy="38" r="4.5" fill="#171717"/>
-<circle cx="199" cy="38" r="4.5" fill="#171717"/>
-<circle cx="216" cy="38" r="4.5" fill="#171717"/>
-<circle cx="233" cy="38" r="4.5" fill="#171717"/>
 </svg>
 
 My sum ______________________

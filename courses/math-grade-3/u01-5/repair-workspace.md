@@ -30,6 +30,8 @@ Start at 0. Label equal steps.
 
 **Comparisons**
 
+Each space shows two objects.
+
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 146" role="img" aria-label="Two bars to align during repair" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
 <line x1="112" y1="93" x2="562" y2="93" stroke="#111" stroke-width="1.3"/>
 <line x1="112" y1="8" x2="112" y2="93" stroke="#111" stroke-width="1.8"/>

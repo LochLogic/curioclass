@@ -240,6 +240,7 @@ from_day,to_day,what,where,minutes,error,note
 103,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
 104,105,s06-X104,Revision,0,H,Return privately after any sampled reply. Give H/I cards in Totals. Return the coin-name marks here as well.
 104,105,s06-C-am and s06-C-pm labels,Revision,0,,Return with the first clock evidence. The joint revision takes five minutes.
+104,105,s06-P104-coin-1 s06-P104-coin-2 s06-P104-coin-3,Revision,0,,Return all three coin-name marks privately with X104 in the same five-minute revision block.
 104,110,s06-C combined clock record,assessment,0,,Use one dated combined record. No second hearing.
 105,106,s06-X105,Exchange,0,I,Return privately after any sampled reply. Use H/I cards in Groups.
 105,106,s06-X105b,Exchange,0,,Return privately after any sampled reply. Use H/I cards in Groups.
@@ -255,7 +256,7 @@ from_day,to_day,what,where,minutes,error,note
 108,109,s06-R13 through s06-T written feedback,Revision,0,,Joint ten-minute block. Keep original marks and date the revision.
 108,110,s06-R13 through s06-T revised story record,assessment,0,,Score the revised record without another performance.
 109,110,s06-X109,Directions,0,H,Return privately after any sampled reply. Flag H/I for day 112. No public key on the original papers.
-110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement.
+110,111,day 110 assessment feedback,Response,5,,Return the day 110 papers privately in the first clock response round. Route s06-C-oral-face to minute groups and s06-C-oral-hand or s06-C-draw to hour hand placement. Include s06-R-close and s06-T-close feedback with the revised stories. Keep each original and its dated revision together.
 110,112,money value and unit response,Response,5,,Use s06-M1 for coin value and s06-M1 or s06-M2 for money units. Use two five-minute rounds as needed and save each fresh retry.
 111,112,s07-X111,Workshop,5,H,"Return each exit paper privately. Repair H or J from s07-X111 and I from the day 111 mental changes. Use a fresh retry, with a parallel card if both lead rounds are full. Keep the first paper."
 111,112,Unit 6 time retry,Response,2,,"Return retries for s06-C-oral-face, s06-C-oral-hand and s06-C-draw within the first response round. Carry open clock hearings forward."
@@ -326,30 +327,41 @@ from_day,to_day,what,where,minutes,error,note
 143,144,s08-A s08-A-groups,Response,5,,Return marked A privately within the response block. Keep any new retry separate.
 143,145,s08-F137-1 s08-F137-2 s08-F137-3 s08-F137-4 s08-F138-1 s08-F138-2 s08-F138-3 s08-F138-4 s08-F139-1 s08-F139-2 s08-F139-3 s08-F139-4 s08-F140-1 s08-F140-2 s08-F140-3 s08-F140-4,Response,0,,Reuse the existing evidence without another observation or score. Unseen entries stay open.
 143,145,Remaining Unit 8 repair and verification,Response,10,,"Use two groups of five minutes each. Prioritize C and E, substituting by actual evidence. Return prior retries privately."
+144,145,Unit 8 response cards attempted on day 144,Response,0,,Return written feedback in the first round on day 145. Keep day 145 fresh verifications separate.
+144,145,sC-144N1 sC-144N2 sC-144N3 sC-144N4 sC-144N5 sC-144N6 sC-144N7 sC-144N8 sC-144N9 sC-144N10 sC-144F sC-144A sC-144RA sC-144S sC-144RS sC-144M sC-144P,Response,0,,"Return comments in closed folders on day 145. Keep methods, counts and plot separate. Revisit gaps on days 146 and 147."
 144,154,Day 144 within-100 calculation record,Practice,0,,Teacher reference. A missing original leaves change unknown.
+145,146,Day 145 unit 8 response cards,Response,1,,Return the last card privately with a next move. Carry remaining representation needs to 147.
+145,146,sC-145F1 sC-145F2 sC-145F3 sC-145F4 sC-145F5 sC-145F6 sC-145P sC-145D sC-145R sC-145T sC-145H sC-145L sC-145B sC-145C,Response,4,,Return private station feedback with calculation and story assignments. Carry representation needs to day 147.
 145,148,Unit 8 fact inventory and hearing roster,Targeted,0,,Use prior records to choose unresolved facts.
+146,147,sC-146F sC-146N sC-146D sC-146X,Response,5,,Return written notes on the three private marks and the ticket. Save original methods and individual needs.
 147,148,Days 144 to 147 response notes and open needs,Arithmetic,1,,Check original records before the day and transfer dated needs.
+147,148,sC-147E sC-147M sC-147P sC-147C sC-147S sC-147O sC-147R sC-147X,Arithmetic,0,,Include assigned Exit box marks and the half slip with day 147 notes in the same one-minute folder return. Leave unassigned items blank.
 148,149,s09-X148 s09-X148b s09-X148c,Arithmetic,5,E,Use parallel E/N cues; return all individual paper and any Exit box privately.
 148,160,Day 148 dated yearlong facts inventory updates,Partner,1,,Transfer original methods and unresolved recall gaps.
 149,150,s09-X149 s09-X149b,Warm-up,5,,Return paper and use one lingering E/N repair if needed.
 149,150,Day 149 private E and N retries,Measurement,1,,Return each first mark and next cue privately.
+149,150,s09-P149-retry-2,Measurement,0,,Include the minus-sign retry in the one-minute private E and N return.
 149,160,Day 149 dated yearlong facts inventory updates,Partner,1,,Transfer original methods and unresolved recall gaps.
 150,151,s09-X150,Measurement,1,I,Return the first estimates. Show the checked 10 cm reference while giving the unit cue.
 150,151,s09-X150c,Measurement,2,H,Return both labeled measurements. Trace intervals from zero and name the unit.
 150,151,s09-X150b s09-X150d s09-X150e,Measurement,2,,Return tool choice and both equations privately. Show the joining or comparison cue as needed.
 151,152,s09-X151 s09-X151b s09-X151c s09-X151d,Practice,5,J,Return ticket and Exit box. Practice H/I/J in parallel using fresh strips.
 151,152,Day 151 measurement record and plot,Practice,1,,Use alongside the returned ticket. Retain the child’s own readings.
+151,152,s09-P151-retry-3 s09-P151-retry-4,Practice,0,,Include the strip and plot retries with the measurement record in its one-minute return.
 152,153,s09-X152 s09-X152b s09-X152c s09-X152d,Practice,5,K,Return all work. Run K and L as needed in the same five minutes.
 153,154,s09-X153 s09-X153b s09-X153c s09-X153d s09-X153e,Practice,5,L,Use a fresh exchange to show preserved value.
+153,154,s09-P153-retry-2,Practice,0,,Return the exchange retry with X153 in the five-minute L group.
 154,155,s09-X154 s09-X154b s09-X154c,Practice,5,F,Return both calculations and linked writing; run F/G/L in parallel.
 154,155,Day 154 independent sample with private cue,Practice,1,,Return first marks privately after the new independent sample.
 154,160,Day 154 changed written fluency sample,Partner,1,,Transfer dated accuracy and strategy changes. Keep unverified changes open.
 155,156,s09-X155 s09-X155b,Practice,5,F,Return both panels and offer a fresh parallel F/G/L retry.
 155,156,Day 155 independent sample with private cue,Practice,1,,Return original marks privately.
+155,156,s09-P155-retry-3 s09-P155-retry-4,Practice,0,,Return the ten and subtraction retries with X155 in the five-minute F/G/L group.
 155,160,Day 155 changed written fluency sample,Partner,1,,Transfer dated accuracy and strategy changes. Keep unverified changes open.
 156,157,s09-X156 s09-X156b s09-X156c s09-X156d,Practice,5,B,Return card marks and Exit box. Run B/L as needed in parallel.
 157,158,s09-X157 s09-X157b s09-X157c s09-X157d,Practice,5,M,Return ticket and Exit box with a fresh jump retry.
+157,158,s09-P157-retry-2,Practice,0,,Include the equal-value retry with the private X157 return before the jump repair.
 158,159,s09-X158 s09-X158b s09-X158c s09-X158d s09-X158e,Warm-up,1,,Return all papers privately alongside familiar facts.
+158,159,s09-P158-spare s09-P158-retry-3,Warm-up,0,,Include the jump retry and any spare-story work with X158 in the first minute. Keep a clean spare for day 160. No reteaching.
 159,160,s09-X159 s09-X159b,Response,1,O,"Deliver within the first minute of Response, then start parallel repair and revision."
 159,160,s09-S s09-Q1 s09-Q2 s09-Q3 s09-Q4 s09-Q5 s09-Q6 s09-Q7 s09-Q8 s09-Q9 s09-Q10a s09-Q10b s09-Q11 s09-Q12 s09-Q13 s09-Q14,Response,9,,"Return all story, picture and equation pages with written feedback. The first parallel round includes this return and the exit return. Follow with B/D/O and date revisions. Keep originals."
-104,105,s06-P104-coin-1 s06-P104-coin-2 s06-P104-coin-3,Revision,0,,Return all three coin-name marks privately with X104 in the same five-minute revision block.
