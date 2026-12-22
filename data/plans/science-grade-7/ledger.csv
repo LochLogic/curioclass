@@ -222,12 +222,12 @@ science-grade-7,u03-2,,term,"digestion: breakup of large food molecules into sma
 science-grade-7,u03-2,,term,conservation of atoms,review of science-grade-7 u01-4; planned only,planned,no
 science-grade-7,u03-3,55,term,villus,day 55; day 55; more than one are villi,written,yes
 science-grade-7,u03-3,55,case,"intestine lining schematics at stated scale (folds, villi, lining cells)","days 55 and 56; three drawings, each closer, marked not to scale; folds and villi used again on day 56",written,
-science-grade-7,u03-4,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32,planned,no
-science-grade-7,u03-4,,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-5 u02-3 day 28,planned,no
-science-grade-7,u03-4,,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",day 62,planned,yes
-science-grade-7,u03-4,,term,mitochondria,day 62; role only,planned,yes
-science-grade-7,u03-4,,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",day 60,planned,
-science-grade-7,u03-4,,case,"invented food-combustion mass and gas records (cracker, bread)","day 59; supplied, nothing burned",planned,
+science-grade-7,u03-4,58,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; review of science-grade-5 u02-4 day 32; taught again in one spoken line,written,no
+science-grade-7,u03-4,58,term,matter cycle: matter returns through environmental pools and can be reused,review of science-grade-5 u02-3 day 28; review of science-grade-5 u02-3 day 28; the route is repaired in Launch,written,no
+science-grade-7,u03-4,62,term,"cellular respiration: food reacts with oxygen in cells, giving carbon dioxide and water and releasing energy",day 62; no steps inside respiration,written,yes
+science-grade-7,u03-4,62,term,mitochondria,day 62; role only; role only: where respiration that uses oxygen happens,written,yes
+science-grade-7,u03-4,60,model,"atom account: each atom kind counted across food, oxygen, carbon dioxide and water",day 60; energy has no column; a dashed arrow shows it,written,
+science-grade-7,u03-4,59,case,"invented food-combustion mass and gas records (cracker, bread)","day 59; supplied, nothing burned; supplied, nothing burned; the candle tank record opens the day",written,
 science-grade-7,u03-5,,model,"consensus six-system model (digestive, circulatory, respiratory, excretory, muscular, nervous)",day 63; carried to unit 4,planned,
 science-grade-7,u03-5,,case,young fox simplified model records (item 4),day 64 assessment only,planned,
 science-grade-7,u02-1,25,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control","review of science-grade-6 u02-3, planned only; extended to reaction systems day 27; review of science-grade-6 u02-3 day 31",written,yes
@@ -411,9 +411,9 @@ science-grade-7,u03-3,,case,folded towel at a spill and interrupted delivery to 
 science-grade-7,u03-3,,case,"blood sugar change, fish gut schematics, mucus layer and reduced folding with lower blood delivery","invented for practice, E53 and E55 to E57 only",planned,
 science-grade-7,u03-4,,model,energy arrows across the system boundary,"review of science-grade-7 u02-1, planned only, show the arrows locally on day 58",planned,
 science-grade-7,u03-4,,model,atom-card consensus model,"review of science-grade-7 u01-4, planned only, supply complete counts on day 60",planned,
-science-grade-7,u03-4,,term,weighing boundary: everything included in the comparison,"review of science-grade-6 u02-2 day 25, day 59",planned,no
+science-grade-7,u03-4,59,term,weighing boundary: everything included in the comparison,"review of science-grade-6 u02-2 day 25, day 59; review of science-grade-6 u02-2 day 25",written,no
 science-grade-7,u03-4,,case,"leaf to caterpillar, candle mass, human rest and activity table, root and muscle cells","invented practice, days 58, 59, 61 and 62, separate from source observations",planned,
-science-grade-7,u03-4,,text,pooled blood and lung gas evidence with partial-pressure labels,"day 61, unit 3 field 10 lesson 12 handout page 1 rows 2 to 5",planned,
+science-grade-7,u03-4,61,text,pooled blood and lung gas evidence with partial-pressure labels,"day 61, unit 3 field 10 lesson 12 handout page 1 rows 2 to 5; four rows, oxygen and carbon dioxide",written,
 science-grade-7,u03-4,,case,"rabbit food carbon, nut residue, water-only product account, resting dog gas record and faulty cell model","invented for practice, E58 to E62 only",planned,
 science-grade-7,u03-5,,term,consensus: a shared explanation supported by evidence,"review of science-grade-6 u02-7 day 50, day 63",planned,no
 science-grade-7,u03-5,,case,marked carbon in unfamiliar animal cells with oxygen outcome withheld,"invented for practice, day 63 item 3 only",planned,
@@ -665,3 +665,19 @@ science-grade-7,u03-3,55,case,"two model fish guts, smooth folds and finger-cove
 science-grade-7,u03-3,56,case,"looped towel and flat cloth held up dry; four model linings with 12, 30, 80 and 15 units crossing",invented lining record,written,
 science-grade-7,u03-3,56,case,mucus layer three times as thick as usual (exit only),invented for practice,written,
 science-grade-7,u03-3,57,case,"blocked road and empty shops, matched to lining, blood and muscles",analogy; the fewer-folds record is the exit only,written,
+science-grade-7,u03-4,58,notation,solid matter and dashed energy arrows,review of science-grade-7 u02-1 day 25,written,
+science-grade-7,u03-4,58,case,"snail and leaf, young bird and insects: where the grams of food matter went",invented for practice,written,
+science-grade-7,u03-4,58,case,rabbit and one sugar carbon atom,invented; exit only,written,
+science-grade-7,u03-4,59,text,"cooking oil burned in an open dish and in a sealed container: mass, flame, walls, carbon dioxide","source lesson observations, in words, no numbers",written,
+science-grade-7,u03-4,59,skill,keep what was measured or seen apart from what it might mean,"a two-column table; ""might"" marks an inference",written,
+science-grade-7,u03-4,59,case,"nut burned in a sealed tank, with the mass of each gas","invented; exit only, used again with the day 60 small group",written,
+science-grade-7,u03-4,60,case,"sugar, vinegar and yogurt atom accounts","printed counts, no equations",written,
+science-grade-7,u03-4,60,case,small sugar account with only water as a product,invented; exit only,written,
+science-grade-7,u03-4,61,term,pooled blood: blood from the whole body mixed together,cannot single out one muscle,written,yes
+science-grade-7,u03-4,61,term,partial pressure: a number that tells how much of one gas is there,comparison only; unit mm Hg,written,yes
+science-grade-7,u03-4,61,model,one loop of blood between the lungs and the body cells,the heart is left out and students are told so,written,
+science-grade-7,u03-4,61,case,blood coming back while sitting still and while walking uphill,invented for practice,written,
+science-grade-7,u03-4,61,case,two unlabeled blood samples from a resting dog,"invented; exit only, used again with the day 62 small group",written,
+science-grade-7,u03-4,62,model,"one cell with food and oxygen in, gases out, new cell material kept and a separate energy arrow",kept in the folder for day 63,written,
+science-grade-7,u03-4,62,case,"growing root cell, healing bone, muscle cell",invented for practice; no student talks about their own body,written,
+science-grade-7,u03-4,62,case,faulty cell model of a young goat,invented; exit only,written,
