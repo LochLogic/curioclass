@@ -27,7 +27,7 @@ Arrows point across the Mississippi River toward Indian Territory. Dates identif
 | Indian Territory | ← | Mississippi, treaty 1830 | ______ |
 | Indian Territory | ↖ | Florida, through 1858 | ______ |
 
-| People who stayed | Where | Nation today |
+| People who stayed, examples | Where | Nation today |
 |---|---|---|
 | No arrow | Florida | Seminole Tribe of Florida |
 | No arrow | North Carolina | Eastern Band of Cherokee Indians |
@@ -35,4 +35,4 @@ Arrows point across the Mississippi River toward Indian Territory. Dates identif
 | No arrow | Alabama | Poarch Band of Creek Indians |
 
 Trace each direction. Use the dated records to write each nation.
-Some people resisted removal and remained. Their descendants govern these nations.
+Some people resisted removal. Others were allowed to stay. Their descendants govern these nations.
