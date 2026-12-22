@@ -7,9 +7,11 @@ credit: ours
 ---
 # Reading packet: how a poetry book is made
 
+<style>.student h2 { float: left; margin: 0 .5em 0 0; font-size: 1em; line-height: 1.45; } .student h2 + p { margin-top: 0; }</style>
+
 Name _____________________  Date _____________________
 
-Read each text before you answer about it. Look back as often as you like. Short answers are fine.
+Read the account before you answer about it. Look back as often as you like. Short answers are fine.
 
 **Pages 1 and 2.** Read How a Poetry Book Is Made and look at its diagram.
 
@@ -90,48 +92,6 @@ ___________________________________________________________
 ## 11
 
 What does the diagram help you understand that paragraph 3 does not tell?
-
-___________________________________________________________
-
-___________________________________________________________
-
-**Page 3.** Wait for your teacher. Then use the account again and read Four Notes from Room 9.
-
-## 12
-
-How is How a Poetry Book Is Made put together from start to end? Give two steps that show it.
-
-___________________________________________________________
-
-___________________________________________________________
-
-## 13
-
-How do the ideas in Note A fit together? Tell what goes wrong and what the class does.
-
-___________________________________________________________
-
-___________________________________________________________
-
-## 14
-
-How do the ideas in Note B fit together? Use two events to show it.
-
-___________________________________________________________
-
-___________________________________________________________
-
-## 15
-
-How do the ideas in Note C fit together? Give one way the two books are alike and one way they differ.
-
-___________________________________________________________
-
-___________________________________________________________
-
-## 16
-
-How do the ideas in Note D fit together? Show it with one event from the note.
 
 ___________________________________________________________
 

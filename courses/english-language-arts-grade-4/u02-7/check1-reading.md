@@ -7,6 +7,8 @@ credit: ours
 ---
 # Reading packet: a poem and a story
 
+<style>.student h2 { float: left; margin: 0 .5em 0 0; font-size: 1em; line-height: 1.45; } .student h2 + p { margin-top: 0; } .student .next { page-break-before: always; }</style>
+
 Name _____________________  Date _____________________
 
 Read the poem and the story first. Look back as often as you like. Short answers are fine.
@@ -63,7 +65,7 @@ ___________________________________________________________
 
 ___________________________________________________________
 
-**Page 2. How each one is told**
+<p class="next"><strong>Page 2. How each one is told</strong></p>
 
 ## 7
 

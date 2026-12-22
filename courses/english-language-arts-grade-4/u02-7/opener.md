@@ -17,10 +17,10 @@ On 75, gather the actual folder and device evidence. Children can mark pages ind
 
 ## The winter check, days 78 and 79
 
-Print the day 78 poem, story and biography with the reading packet check1-reading. Print the day 79 account, its diagram and the four notes with check1-account. Keep check1-word-strip for the teacher's private turns. No child sees any of these texts before its day. Everything goes back on day 80.
+Print the day 78 poem, story and biography with the reading packet check1-reading. Print the day 79 account, its diagram and the four notes with check1-account and check1-account-page3. Keep check1-word-strip for the teacher's private turns. No child sees any of these texts before its day. Everything goes back on day 80.
 
 ## Before class
 
 Set out the folder audit sheet, dated evidence sheets, half slips and private teacher keys. Prepare the saved readings and the labeled print display if projection fails. Use the existing device schedule and open files before the editing block. On 77, give both groups their device turns before the gallery. A printed gallery keeps the audience available if a device or visiting reader is absent. Record any digital criterion still pending. Keep the fluency records for the next check window.
 
-On teaching days, cut out just the dated pair of dictation blanks. Collect both spellings before giving the word analysis strip. Return a private cue at the next group.
+On teaching days, cut out just the dated pair of dictation blanks. Collect both spellings before giving the word analysis strip. Day 77 has spelling only, with no strip. Return a private cue at the next group.

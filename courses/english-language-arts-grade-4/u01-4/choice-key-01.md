@@ -73,7 +73,7 @@ Wrong: total disappearance of grief (O).
 
 Text: g4-u1-01; January 17, stanzas 2 and 5
 
-Prompt: Notes for an explanation of the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
+Prompt: Notes to explain the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
 Check the entry. Find the misplaced detail.
 
 Answer: The bowl Dad moves. It belongs to January 13, not to the ideas for the sign.

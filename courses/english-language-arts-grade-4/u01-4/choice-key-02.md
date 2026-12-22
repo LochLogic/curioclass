@@ -53,9 +53,9 @@ Answer: A dated log names The invitation declined, a purpose and a matching deta
 
 Look for: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas.
 
-Samples: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas. | No relevant selection or correction.
+Samples: A dated log names The invitation declined, a purpose and a matching detail from the opening two stanzas. | A title without a reading detail.
 
-Wrong: No relevant selection or correction. (x).
+Wrong: A title without a reading detail. (x).
 
 ## s01-P15-3
 

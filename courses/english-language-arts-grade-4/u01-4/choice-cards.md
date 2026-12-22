@@ -29,7 +29,7 @@ My choice or repair: ________________________________________
 
 ## Day 16
 
-Notes for an explanation of the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
+Notes to explain the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
 Check the entry. Find the misplaced detail.
 
 My choice or repair: ________________________________________

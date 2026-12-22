@@ -18,13 +18,13 @@ An explanation is about January 17. Choose its related ending: These words let v
 
 My choice: ________________________________________
 
-Notes for an explanation of the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
+## Day 16
+
+Notes to explain the January 17 sign: Mina's question; Leila's three steps; the bowl Dad moves.
 
 Check the entry. Find the misplaced detail.
 
 Misplaced detail: ________________________________________
-
-## Day 16
 
 ## Folder pieces
 
