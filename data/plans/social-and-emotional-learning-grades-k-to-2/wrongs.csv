@@ -162,7 +162,7 @@ s03-X30f,A fresh poster alone.,,,E,Gives only a benefit.
 s03-X30g,I can alone.,,,F,Offers words alone.
 s03-X30h,Finish alone.,,,G,Rules out a helper.
 s03-X30i,First try.,,,H,Explicitly denies earlier attempts.
-s03-X30i,Brush tip.,,,L,Exchanges the two causes.
+s03-X30i,The friend's tip.,,,L,Exchanges the two causes.
 s03-X30i,Drink.,,,M,Picks the unrelated event.
 s03-X30j,The tip did nothing.,,,I,Explicitly denies help.
 s03-X30j,Many tries alone.,,,L,Exchanges the two causes.
