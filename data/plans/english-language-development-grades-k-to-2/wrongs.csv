@@ -90,3 +90,622 @@ s01-P23-1,The rolling path.,,,J,Model the contrast and offer another turn.
 s01-P24-1,It has a sail.,,,B,Model the contrast and offer another turn.
 s01-P25-1,That thing.,,,L,Model the contrast and offer another turn.
 s01-P26-1,It has a sail after hearing about wheels.,,,B,Model the contrast and offer another turn.
+s02-X31,Gate first.,,,A,Only for this observed contrast. Count once.
+s02-X32a,Today we picked marks. We wore badges.,,,B,Only for this observed contrast. Count once.
+s02-X32b,Drew a cat after hearing only about wearing a badge.,,,H,Only for this observed contrast. Count once.
+s02-X33a,Traced before listening.,,,A,Only for this observed contrast. Count once.
+s02-X33b,You clapped after hearing about a loop and call.,,,H,Only for this observed contrast. Count once.
+s02-X34,Rae hung the print up.,,,K,Only for this observed contrast. Count once.
+s02-X34,Kit hung the print.,,,K,Only for this observed contrast. Count once.
+s02-X35,Only another hanging scene.,,,L,Only for this observed contrast. Count once.
+s02-X36a,Middle.,,,L,Only for this observed contrast. Count once.
+s02-X36b,Locked the shop.,,,M,Only for this observed contrast. Count once.
+s02-X37,Stops at looking under the bench.,,,G,Only for this observed contrast. Count once.
+s02-X38a,The pup runs home.,,,J,Only for this observed contrast. Count once.
+s02-X38b,Says the cat for a strip naming the pup.,,,K,Only for this observed contrast. Count once.
+s02-X39,We see a kite.,,,J,Only for this observed contrast. Count once.
+s02-X40,Covered and then tapped.,,,A,Only for this observed contrast. Count once.
+s02-X40,You tapped it. You covered it.,,,B,Only for this observed contrast. Count once.
+s02-X41a,Points at greeting during showing.,,,C,Only for this observed contrast. Count once.
+s02-X41b,You sang after hearing only about a nod and book.,,,H,Only for this observed contrast. Count once.
+s02-X42,Fit before turn.,,,A,Only for this observed contrast. Count once.
+s02-X43,I added the corner because I like it.,,,N,Only for this observed contrast. Count once.
+s02-X44,Happy without supporting context.,,,O,Only for this observed contrast. Count once.
+s02-X45,Sad without supporting context.,,,O,Only for this observed contrast. Count once.
+s02-X47,Stops at rebuilding.,,,G,Only for this observed contrast. Count once.
+s02-X48,Tucked before flying.,,,A,Only for this observed contrast. Count once.
+s02-X49a,The teacher.,,,K,Only for this observed contrast. Count once.
+s02-X49a,Ana.,,,K,Only for this observed contrast. Count once.
+s02-X49b,Gym.,,,D,Only for this observed contrast. Count once.
+s02-X50,Where Dee was.,,,M,Only for this observed contrast. Count once.
+s02-X51,Stops when it fills.,,,G,Only for this observed contrast. Count once.
+s02-X52,Repeats picking up the brush with no new event.,,,L,Only for this observed contrast. Count once.
+s02-X53,Opens before folding.,,,A,Only for this observed contrast. Count once.
+s02-X53,No time cue at opening.,,,B,Only for this observed contrast. Count once.
+s02-X54,"For that opening only, repeats the key discovery without advancing.",,,L,Only for this observed contrast. Count once.
+s02-X55,First.,,,L,Only for this observed contrast. Count once.
+s02-X56,It says how Val feels.,,,M,Only for this observed contrast. Count once.
+s02-X57,Stops after entering.,,,G,Only for this observed contrast. Count once.
+s02-X58,Omits following the tracks.,,,L,Only for this observed contrast. Count once.
+s02-R61,We bend it and then we slide it.,,,J,Only for this observed contrast. Count once.
+s02-M,Filed before drawing or laid down before lifting.,,,A,Only for this observed contrast. Count once.
+s02-M,Both actions with no time cue.,,,B,Only for this observed contrast. Count once.
+s02-M,Same picture for both actions.,,,C,Only for this observed contrast. Count once.
+s02-I1a,Jay.,,,K,Only for this observed contrast. Count once.
+s02-I1b,Gym.,,,D,Only for this observed contrast. Count once.
+s02-I1c,Red.,,,K,Only for this observed contrast. Count once.
+s02-I2,Catch last.,,,A,Only for this observed contrast. Count once.
+s02-I3,It was windy.,,,E,Only for this observed contrast. Count once.
+s02-I4,Stays sideways.,,,F,Only for this observed contrast. Count once.
+s02-I4,Stays down in rain.,,,F,Only for this observed contrast. Count once.
+s02-T,Stops with the chase.,,,G,Only for this observed contrast. Count once.
+s02-T,Puts the catch after the secure hold.,,,A,Only for this observed contrast. Count once.
+s02-T,At 5 and 6 gives a feeling alone.,,,I,Only for this observed contrast. Count once.
+s02-S,Points to star both times.,,,C,Only for this observed contrast. Count once.
+s02-S,No link.,,,B,Only for this observed contrast. Count once.
+s02-Sb,Went outside after hearing only about looking and waving.,,,H,Only for this observed contrast. Count once.
+s02-W,No time labels.,,,B,Only for this observed contrast. Count once.
+s02-W,No starting place in telling or picture.,,,D,Only for this observed contrast. Count once.
+s02-W,At 5 and 6 a feeling without a reason.,,,I,Only for this observed contrast. Count once.
+s02-P31-1,We crossed the hall first.,,,A,Replay the familiar scene and try the form again.
+s02-P31-2,We left the room again.,,,A,Replay the familiar scene and try the form again.
+s02-P34-1,Took the shoe off.,,,K,Replay the familiar scene and try the form again.
+s02-P43-1,The puppet saw everything.,,,N,Replay the familiar scene and try the form again.
+s02-P49-1,Full of clouds.,,,K,Replay the familiar scene and try the form again.
+s02-P50-1,In the gym.,,,K,Replay the familiar scene and try the form again.
+s03-X62,Rainy on the sunny insert.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X63,Wind alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X64,Windy.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X65,Today it is sunny.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X66,"First rain, then sun.",,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X66,"Rain, sun, rain.",,,H,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X67a,"First sunny, then windy, then rainy on the first strip.",,,F,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X67b,You said it ended rainy after a sunny ending.,,,L,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X68a,Move it because the sun shines.,,,E,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X68a,Because it rains.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X68b,Rain alone after a full message.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X69,Net as topic.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X69,Rain and net drops only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X70,Windy. The sign flutters.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71a,Rain for the bright lunch view.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71b,Rain on a sun drawing.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71b,Blank label.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X71c,Windy for own sun.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X72a,Rain after hearing sunshine.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X72b,Windy after a sun relay.,,,L,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X73,Stem instead of beam.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X74a,It needs leaves.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X74b,They flowers.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X75a,Water on one side only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X75b,Leaves as intake.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X75c,Names animal without a need.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X76,It needs air and water with no introduction.,,,I,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X77a,It needs leaves from the lamp.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X77b,Detached label with no clear match.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X78a,It needs a tail to drink.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X78b,It a tail.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X79,It's rainy.,,,M,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X80a,It names a part.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X80b,Names a word without checking it.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X81a,Food missing.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X81a,Labels with no visible match.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X81b,Leaves out food shown on own page.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X82a,Sunny porch.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-X82b,Only scarf mentioned.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-R85,Leaves as intake.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-R85b,"First sun, then wind, then rain.",,,F,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-I1,Bird.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-I2,Paper model.,,,B,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-I3,Rain and lamp light.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-T,It needs lamp light and jug water without introducing plant.,,,I,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-T,Plant needs lamp light only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-T,Plant needs leaves and water.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-N,"Rain, wind, sun for sun, wind, rain.",,,F,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-N,"Sunny, windy, rainy without time word.",,,H,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-N,"First sun, then wind only.",,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wa,Bird alone.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wb,No name.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wc,Water alone.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wc,Leaves and water as needs.,,,C,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wd,Both words floating apart without links.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX73,Roof instead of bench.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX74a,It rainy.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX74b,They drops.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX75a,Missing one group.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX75b,Falling drops alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX75c,Sun rays alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX76,Windy hill with flowers bending only.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX77a,Sunny without a place.,,,M,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX77b,No label.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX78a,It rainy.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX78b,It wet top.,,,K,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX80a,Rainy.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX80b,No label judgment.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX81a,Missing shadow label.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltX81b,Omits visible labeled bucket.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltI1,Lunch.,,,A,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltI2,Rain.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltI3,Only leaves moving.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltT,Flag only after naming windy recess.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWa,Rain alone.,,,J,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWb,Missing weather name.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWc,Flag alone.,,,D,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-AltWd,Detached words.,,,G,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-We,"You said sunny, for a windy middle day.",,,L,Use only for the indicated source or actual response. Check privately before inferring a cause.
+s03-Wf,Take an umbrella because it is sunny.,,,E,Use only for the indicated source or actual response. Check privately before inferring a cause.
+sC-86a,Pocket,,,A,Use row one. A feature alone does not name the whole.
+sC-86a,Dot,,,A,Use row one. A feature alone does not name the whole.
+sC-86b,Stripes,,,B,Use the second row and match the heard pattern.
+sC-86c,One pocket,,,B,Use the third row. Read both choices aloud.
+sC-86d,Swing before running,,,C,Use the loose pictures. Follow the child’s indicated direction.
+sC-86d,Running before slide,,,C,Use the loose pictures. Follow the child’s indicated direction.
+sC-86e,Only slide and swing,,,E,Check the map apart from the time label.
+sC-86f,First on the swing,,,D,Follow the link to the intended scene. Keep sequence evidence separate.
+sC-86f,Last on the slide,,,D,Follow the link to the intended scene. Keep sequence evidence separate.
+sC-86i,Stool alone,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-86i,It is there,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-86n,Ends with the run,,,E,Hear this route once. Use the day 86 story.
+sC-86n,Omits slide,,,E,Hear this route once. Use the day 86 story.
+sC-87i,Stool alone,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-87i,It is there,,,F,Hear this route once. Note topic and each distinct fact separately. See day 87 card.
+sC-87n,Ends with the run,,,E,Hear this route once. Use the day 86 story.
+sC-87n,Omits slide,,,E,Hear this route once. Use the day 86 story.
+sC-88a,Zipper,,,A,Use the first pair after reading the vest note.
+sC-88b,Heart,,,B,Show only the patch pair after the note.
+sC-88i,Just the loop,,,F,Use the bag alone. Listen for distinct details.
+sC-88i,It is a bag,,,F,Use the bag alone. Listen for distinct details.
+sC-88o,Tipping out,,,C,Use the mixed beach strip after the story.
+sC-88o,Finding the shell,,,C,Use the mixed beach strip after the story.
+sC-88t,Last,,,D,Point out the finding scene after reading. Ask for its time label only.
+sC-88t,Next,,,D,Point out the finding scene after reading. Ask for its time label only.
+sC-88n,Stops at the pail,,,E,Use the mixed beach pictures and heard story.
+sC-136a,Only a rain sign.,,,B,Check the response against the given information.
+sC-136b,Points only to the resting seal.,,,G,Find what made the change.
+sC-136t,"We put it around the cushion, then lifted it.",,,C,Retrace the order with the pictures.
+sC-136x,It slid because it moved.,,,G,Find what made the change.
+sC-137t,"We put it around the cushion, then lifted it.",,,C,Retrace the order with the pictures.
+sC-137x,It slid because it moved.,,,G,Find what made the change.
+sC-138a,Sun.,,,B,Check the response against the given information.
+sC-138b,Rain alone.,,,F,Supply a distinct fact the listener can use.
+sC-138c,Points at the stripe.,,,G,Find what made the change.
+sC-138d,It rolled because it rolled.,,,G,Find what made the change.
+sC-246a,Selects the part label.,,,J,Contrast the functions of the lines.
+sC-246b,Selects crank alone.,,,J,Contrast the functions of the lines.
+sC-246c,Standing arch before the fold.,,,C,Retrace the order with the pictures.
+sC-246d,Add more paper to every weak spot.,,,B,Check the response against the given information.
+sC-246e,Picks the table statement.,,,B,Check the response against the given information.
+sC-246w,Only the name beside a drawing.,,,F,Supply a distinct fact the listener can use.
+sC-246t,Use the rack because I like it.,,,I,Match evidence to the decision.
+sC-247t,Use the rack because I like it.,,,I,Match evidence to the decision.
+sC-248a,Points only to tag.,,,J,Contrast the functions of the lines.
+sC-248b,Tag punch.,,,F,Supply a distinct fact the listener can use.
+sC-248c,The short box.,,,B,Check the response against the given information.
+sC-248d,Long because long is nice.,,,I,Match evidence to the decision.
+sC-296a,Only the arrival.,,,B,Check the response against the given information.
+sC-296b,The moon made the curtain bright.,,,G,Find what made the change.
+sC-296c,Draws only a moon.,,,E,Recover the missing part.
+sC-296d,Places Spur around the pool.,,,B,Check the response against the given information.
+sC-296w,"Fin Cove has paths, with no other details.",,,F,Supply a distinct fact the listener can use.
+sC-296t,Tells all events but stops at the gate with no lesson.,,,H,Try the idea in another story.
+sC-297t,Tells all events but stops at the gate with no lesson.,,,H,Try the idea in another story.
+sC-298a,She played at the show.,,,H,Try the idea in another story.
+sC-298b,Stops at the performance.,,,H,Try the idea in another story.
+sC-298c,Selects the ear.,,,G,Find what made the change.
+sC-298d,Only names the hum.,,,E,Recover the missing part.
+sC-298e,Takes the bench path.,,,B,Check the response against the given information.
+sC-298f,Says only path.,,,F,Supply a distinct fact the listener can use.
+sC-401a,Picks the basket detail.,,,A,Distinguish the whole from a detail.
+sC-401b,Seventy-five alone.,,,K,Make the step visible before naming the total.
+sC-401c,Puts gathering after the finished path.,,,C,Retrace the order with the pictures.
+sC-401w,Lists two objects without their locations or a topic.,,,F,Supply a distinct fact the listener can use.
+sC-401t,Only eighty-four.,,,K,Make the step visible before naming the total.
+sC-402t,Only eighty-four.,,,K,Make the step visible before naming the total.
+sC-403a,Poems on hooks.,,,A,Distinguish the whole from a detail.
+sC-403b,Only paintings hang from clips.,,,F,Supply a distinct fact the listener can use.
+sC-403c,Seventy-seven.,,,K,Make the step visible before naming the total.
+sC-403d,Just eighty-three.,,,K,Make the step visible before naming the total.
+sC-403e,Printing before gathering.,,,C,Retrace the order with the pictures.
+sC-403f,Names only the basket.,,,F,Supply a distinct fact the listener can use.
+sC-453a,Moves one out of forty-nine into twenty-four.,,,B,Check the response against the given information.
+sC-453b,Yes.,,,B,Check the response against the given information.
+sC-453c,Indicates only the size of Q.,,,B,Check the response against the given information.
+sC-453d,Selects the first speaker.,,,B,Check the response against the given information.
+sC-453w,Only the numerals with no drawing or evidence.,,,I,Match evidence to the decision.
+sC-453t,Only gives seventy-three.,,,K,Make the step visible before naming the total.
+sC-454t,Only gives seventy-three.,,,K,Make the step visible before naming the total.
+sC-455a,Ten again.,,,B,Check the response against the given information.
+sC-455b,Sixty-one alone.,,,K,Make the step visible before naming the total.
+sC-455c,No.,,,B,Check the response against the given information.
+sC-455d,M because I like it.,,,I,Match evidence to the decision.
+sC-455e,Chooses the smaller claim because of the ones.,,,L,Compare the largest unmatched place first.
+sC-455f,Says 624 wins on ones.,,,L,Compare the largest unmatched place first.
+s04-X89a,Only points at the towel.,,,L,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X89b,A towel.,,,L,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X90a,"Shelf first, close it after.",,,D,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X90b,That is all.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X91,Rinse it and put it in the cup.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X92,Spin before push.,,,D,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X92,Correct order without time word.,,,M,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X93,Left or right column.,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X94a,Only the hand pushing.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X94b,Names only the puck on a drawing of passage.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X95,"When we pushed, the tower fell because we watched.",,,N,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X96,Fast.,,,O,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X97,The soft push sent it across.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X98,Two because I like it.,,,G,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X99,The gentle push hit it.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X100,Material or shorter exposure.,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X101,A mat with no location.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X102,Pan and awning alone.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X103a,Just the sponge at the divider.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X103b,Only sponge for an unlabeled bend.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104a,Paper only.,,,L,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104b,Sorts correctly but stops without why.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104c,Repeats only details already heard.,,,P,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X104d,Omits an added location from the strip.,,,P,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X105,Wipe it and close it.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X106a,Exchanges the two shadow placements.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X106b,Sheet because I like it.,,,G,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X107a,It flattened because we looked.,,,N,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X107b,Marks only the object with no link identified.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X107c,It joins looking to flattening.,,,N,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X108a,Hard push linked to pocket.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X108b,Names only the object in place of its outcome.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X108c,Hard push despite a gentle success chain.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X109,Because it was later.,,,F,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-X110,We pulled a string.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-I1,Stopper or which cart.,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-I2a,Only first look.,,,E,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-I2b,Shade.,,,A,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-T,Stops reversed.,,,C,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-T,Better because I like it.,,,G,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-T,A different cart made it work.,,,H,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-J,Push in before getting up.,,,D,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-J,Ends with steps.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-J,Only one purpose at levels 5 and 6.,,,J,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wa,Shade makes it warmer.,,,A,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wb,Names the bench twice without naming the result.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wc,The sun was out. I saw a bench.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wd,Later time caused the warmth.,,,F,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-Wd,Only describes the first look.,,,E,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113a,First view only.,,,E,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113b,Which hoop is bigger?,,,K,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113c,Only names court.,,,B,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113d,Stops at closing.,,,I,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s04-R113e,One purpose only.,,,J,Use only on observed evidence. Check meaning privately. Count a linked error once.
+s05-X114,Paper.,,,K,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X115,Indoor filler.,,,A,Probe each clue separately before inferring a strategy.
+s05-X115,Playground carrier.,,,A,Probe each clue separately before inferring a strategy.
+s05-X115,Indoor carrier.,,,L,Probe each clue separately before inferring a strategy.
+s05-X116,The mail brings Jo.,,,F,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X117,There’s a cook.,,,G,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X118,A guard outside.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X119,Cones.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X119,The grass is wet.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X120,"Tag, I like tag.",,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X120,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X121,Singing.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X121,At 5 and 6 gives two benefits without answering the puppet.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X121,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X122,Both goods.,,,H,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X122,Both services.,,,H,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X123,There’s a mat.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X124,Door helper and snack helper in the two spaces.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X124,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X125,I like the painter.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X125,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X126,Empty steps labeled steps.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X127,She puts the games there.,,,I,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X128,The bell helper again.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X128,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X129,"I said because, with no judgment of meaning.",,,J,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X130,A table.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X130,Thanks to the coat helper with no reason.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X131,I think because.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X131,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X132,Clock.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-X132,Only one reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I1,"Top left, park distribution.",,,A,Probe each clue separately before inferring a strategy.
+s05-I1,"Top right, school collection.",,,A,Probe each clue separately before inferring a strategy.
+s05-I1,"Bottom right, park collection.",,,L,Probe each clue separately before inferring a strategy.
+s05-I2,Bowl labeled bowl alone.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I2,"At 3 and 4, potter and clay alone.",,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I2,"At 5 and 6, only the potter makes a bowl.",,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3a,Bike alone.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3a,At 5 and 6 describes just one repair.,,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4a,Bike alone.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4a,At 5 and 6 replies with one reason.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4a,At 5 and 6 gives two reasons but ignores the other vote.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3b,Ball alone.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I3b,At 5 and 6 describes just one repair.,,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4b,Ball alone.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4b,At 5 and 6 replies with one reason.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-I4b,At 5 and 6 gives two reasons but ignores the other vote.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135a,Indoor clipping.,,,A,Probe each clue separately before inferring a strategy.
+s05-R135a,Indoor rolling.,,,L,Probe each clue separately before inferring a strategy.
+s05-R135b,Prints.,,,B,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135c,Only mentions rolling.,,,D,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135d,Clipping alone.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135d,One reason at 5 and 6.,,,C,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-R135d,Two reasons without a reply at 5 and 6.,,,E,Only on observed evidence at the assigned level. Do not infer from silence.
+s05-P114-1,Chair.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P115-1,Water alone.,,,x,Use the observed response only. Never infer an error from a pass.
+s05-P116-1,Rolls outside.,,,A,Use the observed response only. Never infer an error from a pass.
+s05-P117-1,The rug rolls the helper.,,,F,Use the observed response only. Never infer an error from a pass.
+s05-P118-1,The flag helper alone.,,,G,Use the observed response only. Never infer an error from a pass.
+s05-P119-1,A rake.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P120-1,Blocks because blocks.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P121-1,Points only to the dancer.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P122-1,I pick dance with no reason.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P123-1,The existing window or the carrying action.,,,H,Use the observed response only. Never infer an error from a pass.
+s05-P124-1,Scarf alone.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P125-1,The choice space.,,,x,Use the observed response only. Never infer an error from a pass.
+s05-P126-1,I like the chalk helper.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P127-1,Points only to a still object.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P128-1,Indicates the board wiper.,,,x,Use the observed response only. Never infer an error from a pass.
+s05-P129-1,Points only to the worker.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P130-1,The word because alone.,,,J,Use the observed response only. Never infer an error from a pass.
+s05-P131-1,Touches only the plant.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P132-1,Points only to the board.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P114-2,Books alone.,,,B,Use the observed response only. Never infer an error from a pass.
+s05-P115-2,Names the worker alone.,,,G,Use the observed response only. Never infer an error from a pass.
+s05-P124-2,The flag helper because the flag helper.,,,C,Use the observed response only. Never infer an error from a pass.
+s05-P127-2,Just points there again.,,,I,Use the observed response only. Never infer an error from a pass.
+sC-138n,You put it in and then made a ball.,,,C,Move the two pictures to match the action you saw.
+s06-X139,A group.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-X140,Compact pile of ten.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X141,More drums than bells.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X141,More bells.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X142,More lying down.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-X143,Sphere.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-X143,Cube.,,,P,Confirm on fresh material. Leave unheard turns blank.
+s06-X144,A square.,,,A,Confirm on fresh material. Leave unheard turns blank.
+s06-X144,Cube alone.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-X145,Three sides in both fact spaces.,,,F,Confirm on fresh material. Leave unheard turns blank.
+s06-X146,It is curved.,,,L,Confirm on fresh material. Leave unheard turns blank.
+s06-X147,Move it because it goes over there.,,,G,Confirm on fresh material. Leave unheard turns blank.
+s06-X148,Only draws a triangle group.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-X149,More doors than arches.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X149,More arches alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X150,More sails than those.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X151,"I put it with big things, with no reply.",,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-X152,Four sides.,,,M,Confirm on fresh material. Leave unheard turns blank.
+s06-X153,More stones than shells.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X153,More shells.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X154,It has more beads.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X154,The beads are little.,,,Q,Confirm on fresh material. Leave unheard turns blank.
+s06-X155,The same number.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-X155,More fans than hats.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X156,More striped ribbons than plain ribbons.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-X157,More four-corner ones without a second referent.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-X157,More tiles with three corners than with four.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I1a,Square.,,,A,Confirm on fresh material. Leave unheard turns blank.
+s06-I1a,Cylinder.,,,J,Confirm on fresh material. Leave unheard turns blank.
+s06-I1a,Sphere.,,,J,Confirm on fresh material. Leave unheard turns blank.
+s06-I1b,Cube.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-I1b,Cylinder.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-I1b,Square.,,,N,Confirm on fresh material. Leave unheard turns blank.
+s06-I1c,Second card.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I1c,Third card.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I1d,Left card.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I1d,Right card.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,Mixed pile.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,These and those for labels.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,Name alone for a feature.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,More squares than triangles.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,The same number.,,,D,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,More triangles alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-I2,Eight squares and six triangles.,,,M,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,Striped and plain only.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,Shape name alone as a feature.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,Repeats four sides twice for two facts.,,,F,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,More rectangles than circles.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I3a,More alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-I4a,Here because it goes here.,,,G,Confirm on fresh material. Leave unheard turns blank.
+s06-I4a,Restates placement without answering.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-I4a,I agree without contrasting rules at levels 5 and 6.,,,I,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,Striped and plain only.,,,O,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,Shape name alone as a feature.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,Repeats four sides twice for two facts.,,,F,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,More circles than squares.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-I3b,More alone.,,,E,Confirm on fresh material. Leave unheard turns blank.
+s06-I4b,Here because it goes here.,,,G,Confirm on fresh material. Leave unheard turns blank.
+s06-I4b,Restates placement without answering.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-I4b,I agree without contrasting rules at levels 5 and 6.,,,I,Confirm on fresh material. Leave unheard turns blank.
+s06-R160a,Cone alone.,,,K,Confirm on fresh material. Leave unheard turns blank.
+s06-R160b,Spotted sphere.,,,B,Confirm on fresh material. Leave unheard turns blank.
+s06-R160b,Plain cylinder.,,,P,Confirm on fresh material. Leave unheard turns blank.
+s06-R160c,More plain than dotted.,,,C,Confirm on fresh material. Leave unheard turns blank.
+s06-R160d,Only repeats an earlier size rule.,,,H,Confirm on fresh material. Leave unheard turns blank.
+s06-P139-1,A group.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P140-1,Dotted counters.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P140-2,The group.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P140-3,Three alone.,,,x,Confirm on another arrangement before assigning a cause.
+s06-P140-4,A group.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P141-1,Keep more with squares first.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P146-1,Four corners alone.,,,L,Confirm on another arrangement before assigning a cause.
+s06-P147-1,Selects neither and names an unrelated object.,,,x,Confirm on another arrangement before assigning a cause.
+s06-P147-2,I picked it because I picked it.,,,G,Confirm on another arrangement before assigning a cause.
+s06-P150-1,Everyone can see my finger on my paper.,,,x,Confirm on another arrangement before assigning a cause.
+s06-P139-2,Names the helper alone.,,,K,Confirm on another arrangement before assigning a cause.
+s06-P141-2,Long strips.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P142-1,Fewer short strips.,,,E,Confirm on another arrangement before assigning a cause.
+s06-P143-1,Indicates an unmatched big dot in the equal rows.,,,D,Confirm on another arrangement before assigning a cause.
+s06-P144-1,Shows the curve alone.,,,B,Confirm on another arrangement before assigning a cause.
+s06-P145-1,Square.,,,A,Confirm on another arrangement before assigning a cause.
+s06-P146-2,Repeats four sides.,,,F,Confirm on another arrangement before assigning a cause.
+s06-P148-1,It goes there.,,,G,Confirm on another arrangement before assigning a cause.
+s06-P149-1,Mine has dots.,,,H,Confirm on another arrangement before assigning a cause.
+s06-P150-2,Fewer long strips than short strips.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P151-1,Points to short strips.,,,C,Confirm on another arrangement before assigning a cause.
+s06-P152-1,Repeats the size rule.,,,H,Confirm on another arrangement before assigning a cause.
+s06-P153-1,Three corners.,,,M,Confirm on another arrangement before assigning a cause.
+s06-P154-1,More short strips alone.,,,E,Confirm on another arrangement before assigning a cause.
+s06-P155-1,Touches big dots because each is larger.,,,Q,Confirm on another arrangement before assigning a cause.
+s06-P156-1,The bottom still has more.,,,D,Confirm on another arrangement before assigning a cause.
+s06-P157-1,Short strips.,,,C,Confirm on another arrangement before assigning a cause.
+s07-X161,Tape. Tape.,,,B,Test the possible cause on another turn.
+s07-X162,Yes to What does it do?,,,F,Test the possible cause on another turn.
+s07-X163,Repeats With what? as the reply.,,,F,Test the possible cause on another turn.
+s07-X164,Mark on edge alone in the part label.,,,A,Test the possible cause on another turn.
+s07-X165,Bell in every space.,,,B,Test the possible cause on another turn.
+s07-X166,Brushes. They are brushes.,,,B,Test the possible cause on another turn.
+s07-X167,They are blue.,,,G,Test the possible cause on another turn.
+s07-X168,Get the mat alone.,,,D,Test the possible cause on another turn.
+s07-X169,On the picture.,,,E,Test the possible cause on another turn.
+s07-X170,Pick up the ruler only.,,,D,Test the possible cause on another turn.
+s07-X170,Put the ruler on the cup.,,,E,Test the possible cause on another turn.
+s07-X171,Same page ending at the handle detail.,,,C,Test the possible cause on another turn.
+s07-X172,I want a sandwich.,,,H,Test the possible cause on another turn.
+s07-X173,Stops after those two facts.,,,C,Test the possible cause on another turn.
+s07-X174,Scoops. I like scoops.,,,I,Test the possible cause on another turn.
+s07-X175,Tongs instead of both facts.,,,B,Test the possible cause on another turn.
+s07-X176,Cup and mat alone.,,,D,Test the possible cause on another turn.
+s07-X176,Put it under the mat after turning it over.,,,E,Test the possible cause on another turn.
+s07-X177,First get this. Then put it there with no pictures.,,,J,Test the possible cause on another turn.
+s07-X178,I like it in reply to How do we know time is up?,,,F,Test the possible cause on another turn.
+s07-X179,It's good alone.,,,K,Test the possible cause on another turn.
+s07-X180,Stops after the turning detail.,,,C,Test the possible cause on another turn.
+s07-X181,Get the cloth. Put it by the book.,,,L,Test the possible cause on another turn.
+s07-I1,Dot at handle.,,,A,Test the possible cause on another turn.
+s07-I2,Ring around handle.,,,A,Test the possible cause on another turn.
+s07-I3,Repeats clip in both fact positions.,,,B,Test the possible cause on another turn.
+s07-I3,Stops after the opening detail.,,,C,Test the possible cause on another turn.
+s07-I4,Clip. That clip.,,,B,Test the possible cause on another turn.
+s07-I5,Only takes the card out in words.,,,D,Test the possible cause on another turn.
+s07-I5,Says to set it on the folder after getting it.,,,E,Test the possible cause on another turn.
+s07-I6,Only lifts the folder.,,,D,Test the possible cause on another turn.
+s07-I6,Sets it inside the tray.,,,E,Test the possible cause on another turn.
+s07-R184a,Marks tooth.,,,A,Test the possible cause on another turn.
+s07-R184b,Marks tooth.,,,A,Test the possible cause on another turn.
+s07-R184c,A magnet alone.,,,B,Test the possible cause on another turn.
+s07-R184d,Repeats only It saves our place.,,,C,Test the possible cause on another turn.
+s07-R184e,Only gets it.,,,D,Test the possible cause on another turn.
+s07-R184e,Puts it under after getting it.,,,E,Test the possible cause on another turn.
+s07-R184f,Lifts it only.,,,D,Test the possible cause on another turn.
+s07-R184f,Puts it on top after lifting it.,,,E,Test the possible cause on another turn.
+s07-I4b,Clip. That clip.,,,B,Test the possible cause on another turn.
+s07-I5b,Only takes the card out in words.,,,D,Test the possible cause on another turn.
+s07-I5b,Says to set it on the folder after getting it.,,,E,Test the possible cause on another turn.
+s07-I6b,Only lifts the folder.,,,D,Test the possible cause on another turn.
+s07-I6b,Sets it inside the tray.,,,E,Test the possible cause on another turn.
+s07-P161-1,Names only the load.,,,x,Trace the tool around its load.
+s07-P161-2,It has a wheel.,,,G,Mime the job and voice the use.
+s07-P162-1,Pencil. A pencil.,,,B,Touch two separate features.
+s07-P162-2,Yes.,,,F,Follow the bristles to what moves.
+s07-P162-3,Points only to dust.,,,F,Mime holding the broom.
+s07-P163-1,Yes.,,,F,Trace the bottom of the pan.
+s07-P163-2,Chooses the magnifier.,,,F,Mime a sweep.
+s07-P163-3,Selects the pencil.,,,F,Trace the path into the pan.
+s07-P164-1,Repeats the question.,,,F,Trace both sizes.
+s07-P165-1,Stops at the handle detail.,,,C,Curve back to the middle.
+s07-P166-1,Chooses just one.,,,x,Contrast it and they.
+s07-P167-1,Touches the blocks.,,,x,Trace the wagons.
+s07-P168-1,Shows only size.,,,G,Contrast size with motion.
+s07-P169-1,Indicates the whole tool.,,,A,Follow the label to the part.
+s07-P170-1,Under the pad.,,,E,Raise the pad to compare.
+s07-P172-1,Indicates the broom.,,,H,Trace the tool name back to the heading.
+s07-P173-1,Stops at the load.,,,C,Sweep from the final line to the heading.
+s07-P174-1,Touches the handle.,,,x,Trace along the spout.
+s07-P174-2,I like the can.,,,I,Reread the line about the rose.
+s07-P175-1,Repeats the tool name twice.,,,B,Separate the part and what it does.
+s07-P177-1,Repeats this without naming anything.,,,J,Compare with an object name.
+s07-P178-1,Replies with the number of wheels.,,,F,Trace both handles and reread the body fact.
+s07-P179-1,It looks bad.,,,K,Show where the action words belong.
+s07-P180-1,Just repeats watering can.,,,B,Touch the cap and then the falling drops.
+s08-X185,"We played, with no farewell.",,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-X186a,First you patted your knees. Next you clapped. Then silence.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-X186b,Was it loud?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-X187a,First you opened it. Next you closed it. Last you made a dot.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-X187b,A dot?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-X188a,"He, without identifying anyone.",,,J,Confirm in another turn. Leave unobserved evidence blank.
+s08-X188b,"By him, without a place.",,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-X189,Kofi tried the big one again and it failed.,,,K,Confirm in another turn. Leave unobserved evidence blank.
+s08-X190a,We ate and then we went to the cafe.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-X190b,It is happening now.,,,L,Confirm in another turn. Leave unobserved evidence blank.
+s08-X191,She plays chess.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-X192,We searched the shelf. We looked in the pocket. We knew where it was.,,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-X192,In the end we searched the shelf. Then we checked the pocket. Last we knew.,,,M,Confirm in another turn. Leave unobserved evidence blank.
+s08-X193a,First you opened it. Next you put the note in. Last you closed it. Stops there.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-X193b,Whose mail?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-X194,Pip flew up.,,,N,Confirm in another turn. Leave unobserved evidence blank.
+s08-X195a,Dot tied the map.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-X195b,It rained.,,,K,Confirm in another turn. Leave unobserved evidence blank.
+s08-X196,Sol got lost. Then Sol followed arrows to trains. Look for signs. No place.,,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-X196,At the museum Sol got lost and then followed arrows. Stops there.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-X197,Accurate telling ending with Never eat peas.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-X198,Stops with Jo sitting under the umbrella.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-X199,"Pip went around, with a drawing but no time link anywhere in the addition.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-X200a,"He said the house was too small, with no clear referent.",,,J,Confirm in another turn. Leave unobserved evidence blank.
+s08-X200b,It is better.,,,O,Confirm in another turn. Leave unobserved evidence blank.
+s08-X201a,It tells us to start.,,,M,Confirm in another turn. Leave unobserved evidence blank.
+s08-X201b,Marks a movement alone as the lesson despite a separate clear takeaway.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-X202,Same events ending with Kit learned to swim.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-X203a,Stops at the stronger stand holding.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-X203b,"We saw a mask, a drum, a kite. No time links.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206a,First Ali left. Then Ali tied it and put it up.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206b,Lines got clear.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206b,One line at a time.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206c,Yesterday I eat here.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206d,Was it loud?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206e,Someone was on stage.,,,J,Confirm in another turn. Leave unobserved evidence blank.
+s08-R206e,"Bo danced, without a place.",,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-I1,"2, 1, 3 from left, placing departure before hiding.",,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-I2,"Friends stay in trouble, without a link.",,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I2,He climbed down.,,,B,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Complete account without a place.,,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Stops at departure.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Bear leaves before hiding.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3,Lesson says everyone should live in trees.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I4,Events lack time links.,,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-I4,A lost ball is found under a bench but the lesson says balls fly.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I4,Stops without a closing.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5,First you drew. Last you showed us.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5,First you draw a circle. Next you fold it. Last you show us.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5,"You drew a circle, folded it and held it up. No time words.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-I6,Which library?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Complete account without a place.,,,I,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Stops at departure.,,,D,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Bear leaves before hiding.,,,A,Confirm in another turn. Leave unobserved evidence blank.
+s08-I3b,Lesson says everyone should live in trees.,,,C,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5b,First you drew. Last you showed us.,,,F,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5b,First you draw a circle. Next you fold it. Last you show us.,,,G,Confirm in another turn. Leave unobserved evidence blank.
+s08-I5b,"You drew a circle, folded it and held it up. No time words.",,,E,Confirm in another turn. Leave unobserved evidence blank.
+s08-I6b,Which library?,,,H,Confirm in another turn. Leave unobserved evidence blank.
+s08-P185-1,Names an object without an event.,,,x,Trace the change from the first picture to the last after the ticket.
+s08-P186-1,Gives the wink before the nod.,,,A,Touch arrival and the nod in turn.
+s08-P186-2,Puts the rain after the indoor picnic.,,,A,Trace the weather change between the two picnic pictures.
+s08-P187-1,Stops at the nod.,,,A,Show the nod followed by the wink.
+s08-P188-1,Points outside on the path.,,,I,Follow the roof down to the work space.
+s08-P189-1,Names Kofi as the wrench user.,,,K,Reread the line about Gran picking the wrench.
+s08-P190-1,Points only to the joining words.,,,x,Move the join away and voice the action words.
+s08-P191-1,Indicates the present view.,,,L,Point from see on today to saw on yesterday.
+s08-P192-1,Stops at the nod.,,,M,Repeat the final action with last.
+s08-P193-1,Puts the wink in the middle.,,,A,Trace the two middle moves before the last wink.
+s08-P194-1,Points beyond it to the explanation.,,,N,Retrace the sentence about going up.
+s08-P195-1,Says only that the Sun went up.,,,B,Compare a move with an idea a reader can use.
+s08-P196-1,Indicates Kofi without a place.,,,I,Place the portrait inside the shed outline.
+s08-P197-1,Chooses the view at head height.,,,A,Trace the water from knees to heads.
+s08-P198-1,Points away from the gate.,,,x,Compare the sign with the space between the posts.
+s08-P199-1,Names Jo without a destination.,,,I,Follow the route toward the hall.
+s08-P200-1,Names only one house.,,,I,Trace the yard and all the houses.
+s08-P201-1,Chooses only the sign going through.,,,B,Trace the choice to turn the sign and read its lesson again.
+s08-P202-1,Indicates only the hat.,,,x,Trace the two hems.
+s08-P186-3,Chooses the wink.,,,A,Trace from arrival to the nod.
+s08-P187-2,Shows the wink again.,,,F,Fit one move between the other two.
+s08-P188-2,Waves before dressing.,,,A,Place the cape before the waving picture.
+s08-P189-2,Chooses Ana instead.,,,J,Compare the two portraits.
+s08-P190-2,Accepts the singing guess.,,,K,Replay the line about the wave.
+s08-P191-2,Starts at the wave.,,,A,Point from the cape to the raised hand.
+s08-P192-2,Points to today.,,,G,Compare play with played at the two pictures.
+s08-P193-2,Puts it before the arrival.,,,M,Trace past the final move to the thought.
+s08-P194-2,Skips from arrival to wink again.,,,F,Place the picture of the nod in the middle.
+s08-P195-2,Indicates only the house.,,,N,Listen again to the last sentence.
+s08-P196-2,Indicates only cutting.,,,B,Separate the change in length from the idea.
+s08-P197-2,Indicates the actor without a setting.,,,I,Listen for the place at the end.
+s08-P198-2,Points at a face to support singing.,,,C,Compare both cape lengths.
+s08-P199-2,Stops at the action.,,,D,Move past the last action box.
+s08-P200-2,Puts then after both actions.,,,M,Touch the start of the second action.
+s08-P201-2,Points to Ana after the change.,,,J,Match the new name to the portrait.
+s08-P202-2,Shows only the practice cape.,,,x,Use the retained reminder beside the trip.
+s08-P203-1,Indicates the nod.,,,x,Mime the wink once.
