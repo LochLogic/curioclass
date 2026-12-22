@@ -354,14 +354,31 @@ def switch_on_files(node):
     return fs, hs
 
 
-def carry(node, why):
+# Codex passes count as final in the side subjects (Cory, 2026-12-21: "the codex pass can count as long as it's
+# marked"): carry(node, why, codex=True) writes kind 'codex' and a reader line that names the Codex pass, so a stamp
+# row never shows it as a Claude read. Not math, ELA, science, social studies or arts.
+CODEX_FINAL = ON - {'arts'}
+
+
+def codex_ok(node):
+    p = node.split(':')
+    slug = p[1] if p[0] == 'prog' else None
+    if slug is None:
+        r = _meta().get(p[1]) if len(p) >= 2 else None
+        return bool(r and r['subject'] in CODEX_FINAL)
+    return slug in {CHAIN[s] for s in CODEX_FINAL}
+
+
+def carry(node, why, codex=False):
     """Carry a ready node's contributor read over as final with no new read (a 'carried' row, the owner's call for reads
-    on file before final reads began). It is a final row like any other: only a trusted commit may add it. A node read
+    on file before final reads began; with codex, a 'codex' row: a side subject's Codex pass counted as final). It is a final row like any other: only a trusted commit may add it. A node read
     before its subject ran as a chain (no parent recorded) is carried when git shows the read saw its parent's text as
     it stands (switch_on_files)."""
     if is_band(node):
-        out = [carry(m, why) for m in members(node) if not green(m)]
+        out = [carry(m, why, codex) for m in members(node) if not green(m)]
         return all(ok for ok, _ in out), '; '.join(w for _, w in out) or 'green already'
+    if codex and not codex_ok(node):
+        return False, 'not a side subject: a Codex pass counts as final only outside math, ELA, science, social studies and arts'
     r = stamp.held_row(node)
     if chain_state(node) == 'ready':
         fs, hs = r['files'].split('; '), r['hashes'].split('; ')
@@ -370,10 +387,34 @@ def carry(node, why):
         if not got:
             return False, 'not ready (%s)' % chain_state(node)
         fs, hs = got
-    stamp.add(node, r['report'], 'carried over (%s): %s' % (r['reader'], why), files=fs, hashes=hs, result='pass',
-              kind='carried', trust='final')
+    if codex:
+        stamp.add(node, r['report'], 'Codex pass counted as final, not a Claude read (%s): %s' % (r['reader'], why),
+                  files=fs, hashes=hs, result='pass', kind='codex', trust='final')
+    else:
+        stamp.add(node, r['report'], 'carried over (%s): %s' % (r['reader'], why), files=fs, hashes=hs, result='pass',
+                  kind='carried', trust='final')
     reset()
-    return True, 'green, carried from %s' % r['report']
+    return True, 'green, %s from %s' % ('Codex pass' if codex else 'carried', r['report'])
+
+
+def carry_course(course, why):
+    """Carry every ready node of a side-subject course as final, top down, until none is left (a node turns ready only
+    when the one above it is green). A node whose passing read is Codex's gets a 'codex' row; one whose passing read
+    is Claude's (a contributor or re-check read never marked final) gets a 'carried' row. Returns [(node, why)]."""
+    done = []
+    while True:
+        ready = [m for _, _, _, ns in layers(course) for m, s, _ in ns if s == 'ready' and not is_band(m)]
+        added = False
+        for m in ready:
+            if not codex_ok(m):
+                continue
+            claude = (stamp.held_row(m) or {}).get('reader', '').startswith('Claude')
+            ok, w = carry(m, why, codex=not claude)
+            if ok:
+                done.append((m, w))
+                added = True
+        if not added:
+            return done
 
 
 def final_ready(nodes):
@@ -1684,8 +1725,10 @@ def main(a):
     p = sub.add_parser('trust')
     p.add_argument('--base', required=True)
     p = sub.add_parser('carry')
-    p.add_argument('nodes', nargs='+')
+    p.add_argument('nodes', nargs='*')
     p.add_argument('--why', required=True)
+    p.add_argument('--codex', action='store_true', help='a side subject\'s Codex pass counts as final (marked kind codex)')
+    p.add_argument('--course', help='with --codex: every ready node of this side-subject course, top down')
     p = sub.add_parser('issues')
     p.add_argument('--apply', action='store_true')
     o = ap.parse_args(a)
@@ -1724,8 +1767,13 @@ def main(a):
         print('trusted final reads: %d problems' % len(bad))
         return 1 if bad else 0
     elif o.cmd == 'carry':
+        if o.course:
+            if not o.codex:
+                sys.exit('chain carry: --course needs --codex')
+            for n, w in carry_course(o.course, o.why):
+                print('%s: %s' % (n, w))
         for n in o.nodes:
-            print('%s: %s' % (n, carry(n, o.why)[1]))
+            print('%s: %s' % (n, carry(n, o.why, o.codex)[1]))
     elif o.cmd == 'issues':
         for x in issues(apply=o.apply):
             print(x)
