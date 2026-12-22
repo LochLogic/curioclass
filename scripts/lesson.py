@@ -19,6 +19,7 @@ import markdown
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import plan  # noqa: E402
+import practice_label  # noqa: E402
 import vocabulary  # noqa: E402
 
 ROOT = plan.ROOT
@@ -190,6 +191,21 @@ def piece_notes(d):
             pc = parse_piece(q)
             if pc and pc['head'].get('teacher_note'):
                 out.append('%s: %s' % (q.stem, pc['head']['teacher_note']))
+    return out
+
+
+def made_up(d):
+    """K to 2: the children's pages of this day whose "Invented for practice" label the build takes off (practice_label)."""
+    if not practice_label.young(grade(d['path'].parent.parent.name)):
+        return []
+    out = ['the student page'] if practice_label.ANY.search(d['student'] + d.get('asks', '')) else []
+    for x in leans(d):
+        q = ROOT / x
+        if x.startswith('courses/') and x.endswith('.md') and q.exists() and not re.match(r'd\d{3}$', q.stem):
+            pc = parse_piece(q)
+            if pc and pc['head'].get('piece') in ('blank', 'check', 'facts') and not q.stem.startswith('key') \
+                    and practice_label.ANY.search(pc['body']):
+                out.append(practice_label.strip(pc['title']).strip(' .') or q.stem)
     return out
 
 
@@ -1094,6 +1110,8 @@ def nkey(i):
 def put(path, text, encoding='utf-8'):
     """Write a built file only when its text changed, so an unchanged page keeps its date and its PDF is not
     printed again."""
+    if practice_label.CHILD_FILE.search(path.name):   # K to 2: the "Invented for practice" label is the teacher's (J5)
+        text = practice_label.child_page(path, text, grade(path.parent.parent.name))
     if not (path.exists() and path.read_text(encoding=encoding) == text):
         path.write_text(text, encoding=encoding)
 
@@ -2262,7 +2280,8 @@ def header_table(d, row, parts, tt, side=frozenset()):
                % (d['path'].stem, sum(p[0] for p in home_parts(d))))] if 'At home' in d['secs'] else []) + [
              ('Leans on', '; '.join(x for x in leans(d) if not x.lower().startswith(WHEN)) or 'nothing'),
              ] + ([('Uses when it exists', '; '.join(optional(d)))] if optional(d) else []) + (
-             [('Piece notes', '; '.join(piece_notes(d)))] if piece_notes(d) else []) + [
+             [('Piece notes', '; '.join(piece_notes(d)))] if piece_notes(d) else []) + (
+             [('Invented for practice', '; '.join(made_up(d)))] if made_up(d) else []) + [
              ('Version', h['version']), ('Credit', h['credit'])]
     return '<table class="meta">%s</table>' % ''.join(
         '<tr><td>%s</td><td>%s</td></tr>' % (html.escape(a), html.escape(b)) for a, b in cells)
@@ -2385,6 +2404,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
         end = []
     pk = {(i['code'], p) for i in (end or mine) for p in plan.partset(i)}   # a cell may name several: "f, g"
     parts = [p for p in parts_all if (p['code'], p['part']) in pk]
+    d['asks'] = ' '.join(i['stem'] for i in (end or mine))   # for made_up(): the label may stand in a question
     out = OUT / course / d['path'].parent.name
     out.mkdir(parents=True, exist_ok=True)
     name = d['path'].stem

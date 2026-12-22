@@ -62,7 +62,8 @@ SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
-             'skills', 'instruments', 'kit21', 'publish_check')
+             'skills', 'instruments', 'kit21', 'practice_label', 'library_sw', 'front_office',
+             'publish_check')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
