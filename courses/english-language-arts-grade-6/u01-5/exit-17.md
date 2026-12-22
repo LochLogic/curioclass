@@ -4,16 +4,16 @@ course: english-language-arts-grade-6
 unit: 1.5
 version: draft, not yet taught
 credit: ours
-teacher_note: Hold for day 17 Exit ticket. Print one half slip per student. Collect the first response.
+teacher_note: Release only in Exit ticket on day 17. Use the large-print or accessible copy of the same words.
 ---
-# An opening for classmates
+# Day 17 exit ticket
 
-Draft: Then it happened. Somebody spoke. It ended.
+Name: ____________________________    Date: ______________
 
-How would you rewrite the opening for classmates at a river-town exhibition?
+**Draft.** Then it happened. Somebody spoke. It ended.
 
-____________________________________________________________________________
+**W.6.3a.** How would you rewrite the opening for classmates at a river-town exhibition?
 
-____________________________________________________________________________
-
-____________________________________________________________________________
+| Your opening |
+|---|
+| <br><br><br><br><br><br><br><br><br><br>&nbsp; |

@@ -1,11 +1,8 @@
 material,made_day,used_days,kept_in,per,note
-class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 30 31 32,teacher folder,room,record.md
 family note,1,1,home,student,family.md; send both languages.
 discussion sheet,5,5 7 9 10,reading folder,student,discussion-sheet.md; prepare a detail and keep confirmed paraphrase.
 three-column page,10,10,reading folder,student,three-column-page.md
 discussion observation record,10,10 19 20 21 23 30,teacher folder,student,discussion-record.md; preserve actual and pending speech evidence.
-listener card,13,13 14,reading folder,pair,listener-card.md; distinguish practice from the first held reading.
-staffing notes,14,14 16,reading folder,student,staffing-notes.md
 cold Snowmelt excerpt,15,15 16,sealed till check,student,snowmelt-excerpt.md; fixed two paragraphs and accessible copy.
 cold stream survey,15,15 16,sealed till check,student,stream-survey-map.md; keep the patterned boundary and ordered description.
 day 1 exit release copy,1,1,held until closing,student,exit-01.md
@@ -23,13 +20,8 @@ day 13 exit release copy,13,13,held until closing,student,"exit-13-ren.md, exit-
 day 14 exit release copy,14,14,held until closing,student,exit-14.md
 day 16 exit release copy,16,16,held until closing,student,exit-16.md
 noticeboard narrative model,17,17 18 19 22,student folder,student,courses/english-language-arts-grade-6/texts/g6-u1-noticeboard.md
-annotated noticeboard sample,17,17,student folder,student,courses/english-language-arts-grade-6/u01-5/annotated-noticeboard.md
 narrative guide,17,17 18 19 21 22 23 24 25 26 27,student folder,student,courses/english-language-arts-grade-6/u01-5/narrative-guide.md
-N1 story map,18,18 19 20 21 27 30,student folder,student,courses/english-language-arts-grade-6/u01-5/story-map.md
-N1 source note,18,18 19 20 21 22 23 27 30,student folder,student,courses/english-language-arts-grade-6/u01-5/source-note.md
-discussion preparation slip,19,19 20 21 23 30,student folder,student,courses/english-language-arts-grade-6/u01-5/discussion-preparation.md
 exit record,17,17 18 19 20 21 22 23 24 25 26 27 28 29 30 32,teacher folder,room,courses/english-language-arts-grade-6/u01-5/exit-record.md
-N1 revision plan,23,23 24 25 26 27 30,student folder,student,courses/english-language-arts-grade-6/u01-6/revision-plan.md
 language reference,24,24 25 26,student folder,student,courses/english-language-arts-grade-6/u01-7/language-reference.md
 digital work log,25,25 26 27 29 30,student folder,student,courses/english-language-arts-grade-6/u01-7/digital-work-log.md
 meeting transcript,26,26,student folder,student,courses/english-language-arts-grade-6/texts/g6-u1-meeting-words.md
@@ -64,16 +56,31 @@ day 30 exit release copy,30,30,teacher folder,student,courses/english-language-a
 day 32 exit release copy,32,32,teacher folder,student,courses/english-language-arts-grade-6/u01-8/exit-32.md
 quotation notes,1,1 2 3 8 11 14,reading folder,student,quotation-notes.md
 individual component record,6,6 7 15 16 30 31 32,teacher folder,student,courses/english-language-arts-grade-6/u01-1/component-record.md
-Yu retelling,4,4 5 29,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u1-02.md; print the story only. The notes describe the frame, so keep them with the teacher."
 hall and field map,4,4 5,reading folder,student,hall-and-field-map.md
 cold myth,6,6 7,sealed till check,student,courses/english-language-arts-grade-6/texts/g6-u1-gatekeeper.md; print the five paragraphs and title; keep teaching notes separate.
-evidence paragraph frame,3,3 16,reading folder,student,paragraph-frame.md; withdraw before the day sixteen exit.
-reading log,1,1 5 7 8 9 10 11 14 15 16 20 21 25 26 29 30 31 32,reading folder,student,reading-log.md; include supported and independent logs.
 feedback slip,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 32,reading folder,student,feedback-slip.md; record individual cue and return date.
 first flood excerpt,8,8 18 19 29,reading folder,student,flood-excerpt-day8.md; retain masked copy through day fifteen; release the full text only starting day sixteen.
 episode map,2,2 3 4 9 11 12,reading folder,student,"episode-map.md; hand out a fresh copy on day 9 for the second trial. Rows are added on days 9, 11 and 12."
 novella packet,1,1 2 3 4 5 7 8 9 10 11 12 13 14 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30,reading folder,student,courses/english-language-arts-grade-6/texts/g6-u1-01.md
 Bellwether map,8,8 9 13 14,reading folder,student,bellwether-map.md; row-ordered access copy available.
 second flood excerpt,9,9 12 18 19 29,reading folder,student,flood-excerpt-day9.md; Flash Flooding only. Never hand out the whole packet before day 16.
-private reading passage,7,7 8 9 10 11,teacher folder,student,courses/english-language-arts-grade-6/texts/g6-u1-kite.md; a pupil reads it only once. Avoid flagging a student publicly.
 two-drawing timeline,12,12 13 20 22 28,reading folder,student,two-drawing-timeline.md
+annotated noticeboard sample,17,17,teacher folder,room,courses/english-language-arts-grade-6/u01-5/annotated-noticeboard.md; keep covered until students have marked their own.
+N1 story map,17,17 18 19 20 21 27 30,student folder,student,courses/english-language-arts-grade-6/u01-5/story-map.md; part of the story-writing set copied once on day 17.
+N1 source note,17,17 18 19 20 21 22 23 27 30,student folder,student,courses/english-language-arts-grade-6/u01-5/source-note.md; part of the story-writing set copied once on day 17.
+discussion preparation slip,17,17 19 20 21 23 30,student folder,student,courses/english-language-arts-grade-6/u01-5/discussion-preparation.md; part of the story-writing set copied once on day 17.
+staffing notes,14,14 16 17,reading folder,student,staffing-notes.md
+listener card,13,13 14 17,reading folder,pair,listener-card.md; distinguish practice from the first held reading.
+private reading passage,7,7 8 9 10 11,teacher folder,student,courses/english-language-arts-grade-6/texts/g6-u1-kite.md; a pupil reads it only once. Avoid flagging a student publicly.
+Yu retelling,4,4 5 17 29,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u1-02.md; print the story only. The notes describe the frame, so keep them with the teacher."
+class record,1,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 30 31 32,teacher folder,room,record.md
+N1 revision plan,23,23 24 25 26 27 30,student folder,student,courses/english-language-arts-grade-6/u01-6/revision-plan.md; printed on Side 2 of the day 23 student page; the full page is for large print.
+Babylon feature packet,33,33 34 36,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-01.md; four leaves, printed once for the unit."
+stone feature packet,35,35 36,reading folder,student,"courses/english-language-arts-grade-6/texts/g6-u2-02.md; four leaves, printed once for the unit."
+conference roster,35,35 36 40,teacher folder,room,courses/english-language-arts-grade-6/u02-1/roster.md; names still waiting from unit 1.
+day 33 exit release copy,33,33,teacher folder,student,courses/english-language-arts-grade-6/u02-1/exit-33.md
+day 34 exit release copy,34,34,teacher folder,student,courses/english-language-arts-grade-6/u02-1/exit-34.md
+day 35 exit release copy,35,35,teacher folder,student,courses/english-language-arts-grade-6/u02-1/exit-35.md
+day 36 exit release copy,36,36,teacher folder,student,courses/english-language-arts-grade-6/u02-1/exit-36.md
+evidence paragraph frame,3,3 16 34,reading folder,student,paragraph-frame.md; withdraw before the day sixteen exit.
+reading log,1,1 5 7 8 9 10 11 14 15 16 20 21 25 26 29 30 31 32 35 36,reading folder,student,reading-log.md; include supported and independent logs.
