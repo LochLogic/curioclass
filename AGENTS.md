@@ -57,8 +57,8 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
   requests can conflict: keep side by side work to different courses where possible, and settle any conflict in the
   later pull request.
 - **Lanes (since 2026-12-01, L179).** `scripts/codex_lane.py` (sections and days) pushes to `lane/<subject>`,
-  `scripts/codex-night/unit_lanes.py` (unit plans) to `lane/units-<lane>` and the older `scripts/section_run.py` to
-  `lane/sections-<subject>`, each after merging origin/main in; how the lanes trail each other is COURSE-RUN.md, "The
+  `scripts/codex-night/unit_lanes.py` (unit plans, idle: the CurioUnits tasks are disabled) to `lane/units-<lane>` and
+  the older `scripts/section_run.py` (retired) to `lane/sections-<subject>`, each after merging origin/main in; how the lanes trail each other is COURSE-RUN.md, "The
   waterfall"; `codex_lane.py lead-commit` pushes to
   `lead/lane-commits`. Nothing pushes to main. A lane is one agent working its units in order: before each job it
   waits while the job's unit is claimed by a `unit/` branch. The lead opens and merges the lane's pull request once
@@ -67,7 +67,7 @@ courses/<course>/uNN-*/, its plans docs/courses/<course>/sNN.md and uNN-*.md, an
 Agents may work side by side when each works in a different course. Two workers never write the same course, or
 the same file, at once. Ledgers are per course and written through locked writes (scripts/rows.py), so separate
 courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are the lead's to change.
-`python -X utf8 scripts/turn.py status` shows the queue. The pipeline guide is docs/pipeline/README.md.
+The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipeline guide is docs/pipeline/README.md.
 
 ## Reads and stamps
 
@@ -154,6 +154,11 @@ courses do not collide. Shared files (data/plans/later.csv, docs/, scripts/) are
   Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
+  In the side subjects (computer science, health and PE, library, SEL, ELD, CTE; not arts) a Codex pass counts as
+  final: `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
+  "Codex pass counted as final, not a Claude read", so it is never shown as Claude's; a Claude read on file that was
+  never marked final is carried the same way as kind `carried`. Claude sample-reads each side subject later
+  (later.csv L220).
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's

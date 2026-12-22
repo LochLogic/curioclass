@@ -92,8 +92,8 @@ way:
   read holds (Lemay 2026-12-19 and 2026-12-20). The runner puts such edits back and keeps them, committed with the
   job, in docs/reviews/<course>/: scope-proposals.csv (cells), held-proposals.csv and held-proposals/*.patch (held
   pages). A pass after the run applies or drops each one, with a read for any it applies.
-- Restarting a lane is on purpose, on the owner's word for that run (2026-12-15: all lanes but math disabled, their
-  task definitions kept).
+- Restarting a lane is on purpose, on the owner's word for that run (since 2026-12-21, 14:12 MST: every lane soft-stopped
+  by a STOP file in its `build\lanes\<lane>\`, not permanent; remove the file, then start the task).
 
 ### The same five parts at every stage
 
