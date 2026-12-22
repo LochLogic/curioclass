@@ -1,43 +1,39 @@
 STATUS: PASS
 Line: days social-and-emotional-learning-grades-k-to-2 27-27
 
-Read d027.md in full again as a day, with its pieces, plan and data rows. One wording changed, and "open envelope" now agrees with the plan and the part name. The minutes still work and nothing on the table gives an answer. Not strictly cold: I wrote the findings these edits answer.
-
-Paths: day and pieces are in `courses/social-and-emotional-learning-grades-k-to-2/u03-2/`; plan is `docs/courses/social-and-emotional-learning-grades-k-to-2/u03-2.md`; data is in `data/plans/social-and-emotional-learning-grades-k-to-2/`.
+Read d027.md in full from disk, with u03-2.md, s03.md, DEFAULTS.md, the engine and lesson-day rules, days 26 and 28, the pieces bea, jobs, next, work, opener, start and record, and the day 27 rows of days, items, wrongs, handbacks, errors and materials. The day runs in 20 minutes, keeps every personal answer private and unscored, teaches both story steps before asking them, and agrees with its plan and rows. No hard fault. The file on disk is newer than the packet's copy; the disk text was judged.
 
 | file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
 |---|---|---|---|---|
-| d027.md:57 | SOFT | missing time at point of use | The ten seconds to read and think for each question are only in the print notes (line 14). The lead left this out for the word cap. The notes do cover it. | If words free up, add "Think (ten seconds)." after "[[s03-X27a]]". |
+| u03-2/d027.md:59 | SOFT | substitute | The private question "Show one part that changed or stayed hard" follows the Bea story and the class part does not say it is about the clap. The home part does. | Swap "Under cover" for "For the clap, under cover" and trim three words elsewhere; the page is at 300. |
+| u03-2/d027.md:57 | SOFT | order | "After each, tell silent listeners" comes after both questions, so a substitute could run both scans first. | Move the telling turn to follow the first scan: "Scan six tables (ten seconds each). Tell silent listeners (ten seconds each way)." Then end the second with "Tell again." |
+| u03-2/d027.md:37 | SOFT | materials | Children point to "the card" before the page says pairs have the cues. The print line gives each pair both cards. | Change "on the card" to "on the work card". |
 
-Counts: 0 FIRM, 1 SOFT. Day 27: 0 FIRM, 1 SOFT.
+**Counts:** day 27: FIRM 0, SOFT 3.
 
-## Data fixes for the lead
-None. materials.csv:108 now matches bea.md:7.
+**Data fixes for the lead:** none.
 
-## For the layer above
-None.
+**For the layer above:** none.
 
-## For the layers below
-None.
+**For the layers below:** none.
 
-## Checked and not checked
+**Checked**
 
-| Question | Taught before asked | Where a copyable answer was looked for | Verdict |
+- Parts 3 + 1 + 5 + 5 + 6 = 20 minutes. Partners: 2 jobs x (30 + 90 s) + 60 s = 5 min. On your own 2 + 1 + 2 = 5.
+- Exit: first question 10 s reading + 6 tables x 10 s + 2 x 10 s = 90 s. Second 10 + 6 x 5 + 20 = 60 s. Private turns 90 + 90. Clear 30. Total 360 s = 6 min.
+- Heard: 2 in Partners + one child in each of 4 telling turns = 6.
+- Clap work: 2 min of solo tries + 3 min private = 5 min, as the plan and days.csv say.
+- Safety: seated, soft taps, one easy breath, no scissors for children, no personal struggle asked, slips stay with the child.
+- Hand-back from day 26 lands in On your own (5 min). Day 27 story steps go to day 28 (4 min).
+- Teacher prose 300 words, at the cap. At home 145 words, 3 parts, 16 minutes.
+
+| Exit | Taught or practiced before | Places looked for a giveaway | Result |
 |---|---|---|---|
-| X27a | d026.md:34; d027.md:35-45 | line 55 gives only the problem; line 57; bea.md; cards hidden at lines 45 and 51; student page "Can you help me?" | pass |
-| X27b | d026.md:34; d027.md:45 | line 55 names nobody; line 57 reads both choices evenly; both have a picture; student page names no one | pass |
-| X27c | d026.md:50; d027.md:51 | private and unscored; no model shown | pass |
-| X27d | d027.md:51 | private and unscored; two ideas and a blank | pass |
+| X27a | d026.md:34 and 40, d027.md:35, 41 to 45, 49 | bea.md (rendered), Work time cards (hidden, line 51), Two paper jobs (hidden, line 45), student page, reading | Clear. No move is shown or read. |
+| X27b | d026.md:34 and 46, d027.md:37, 45, 49 | bea.md portrait, reading "Art teacher. Bea alone.", student page "Can you help me?" | Clear. Both choices are read evenly. |
+| X27c | d026.md:50, d027.md:51 | next.md (covered) | Private, any answer. No giveaway possible. |
+| X27d | d026.md:36 and 50, d027.md:51 | next.md, reading of the choices | Private, any answer. |
 
-- Day: 3 + 1 + 5 + 5 + 6 = 20 min.
-- Partners: 2 jobs x (30 + 45 + 45 s) = 4 min, plus 1 min to coach.
-- On your own: 2 + 1 + 2 = 5 min. The return covers day 26's action, helper and spacing.
-- Exit: X27a 10 + 6 x 10 + 20 = 90 s; X27b 10 + 6 x 5 + 20 = 60 s; X27c and X27d 90 s each; 30 s to clear. Total 6 min.
-- Heard: 2 in Partners plus 4 telling turns = 6 children.
-- Safety: seated, soft claps, one easy breath, invented cases, private marks. No scissors in the lesson.
-- Goal, exits, minutes and materials agree with the plan, items.csv:108-111 and handbacks.csv:28-29.
-- At home: 6 + 5 + 5 = 16 min, with a sketch of Bea and the teacher for the choices.
-
-Not checked: the Spanish and the source web pages.
+**Not checked:** the built print pages, local reporting procedures, and a real class run.
 
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:27": {"courses/social-and-emotional-learning-grades-k-to-2/u03-2/d027.md": "f5f780f0de07b1bc"}} -->

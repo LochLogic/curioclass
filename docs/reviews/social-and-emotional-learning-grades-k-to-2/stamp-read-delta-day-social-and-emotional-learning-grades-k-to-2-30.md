@@ -2,32 +2,30 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:30
 RIPPLE: none
 
-Re-checked d030.md. The screen repair has its ask back, the slide repair asks what helped each change, other groups have named work, and the home sketch shows the dots. I read the whole file in the last round. This round I re-opened the changed lines and what they touch. Not strictly cold: I wrote the findings these edits answer.
-
-Paths: day is `courses/social-and-emotional-learning-grades-k-to-2/u03-2/d030.md`; plan is `docs/courses/social-and-emotional-learning-grades-k-to-2/u03-2.md`.
+Read day 30 in full with window.md, repair.md and its ten rows. The shorter repair lines still say what to do beside the picture set and the print line. The exit readings no longer name the dots skill, the missed show or the nearby teacher.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| d030.md:56 | SOFT | "A friend suggests the brush's point. It's thin." This can sound as if the point is thin, not the line. | "A friend suggests the brush's point. Now thin." (same length) |
+| u03-2/d030.md:51 | SOFT | The teacher shows Mina and the window but does not say she made the dots. A child may only look at the hat. | Swap "Show Mina at the window in a hat." for "Show Mina, in a hat, by her window." It adds one word, so trim one elsewhere. |
+| u03-2/d030.md:56 | SOFT | "It's thin" follows the friend's idea with no word that a new line was drawn. The three pictures show it. | Swap "It's thin." for "Now it's thin." and trim one word. |
 
-Counts: 0 FIRM, 1 SOFT.
+**Counts:** FIRM 0, SOFT 2.
 
-For the layer above: none.
+**For the layer above:** none.
 
-For the lower layers: none.
+**For the lower layers:** key wording for s03-X30j, listed in the section 3.2 report.
 
-Checked:
-- 4 + 7 + 5 + 4 = 20 min. Repair: 5 min together, or 3 + 3 + 1 to revise. On your own 2 + 2 + 1 = 5.
-- Exit: the longest beat (line 56) with its choices and one question is about 40 words, near 20 s. Six tables at 5 s = 30 s. That leaves about 10 s to coach in the minute.
-- Short lines that still work: 38 "Check order", 40 "Fold screen. Ask a friend", 41, 45, 49 and 53.
-- "Mina alone" has a picture: the shade with nobody by it (window.md:7).
+**Checked**
 
-| Exit (all unscored) | Taught | Not copyable, place looked | Verdict |
+- Parts 4 + 7 + 5 + 4 = 20. Repair 5 + 2 or 3 + 3 + 1. On your own 2 + 2 + 1. Exit 1 + 3.
+- R30 stays unscored, one beat only. Teacher prose 300 words, at the cap. At home 156.
+
+| Exit | Taught or practiced before | Places looked for a giveaway | Result |
 |---|---|---|---|
-| X30a | d023.md:34 | d030.md:51 and 74, window.md | pass |
-| X30f | d024.md:41, d025.md:41 | d030.md:54 and 77; the child must join the wait and the show | pass |
-| X30g, X30h | d026.md:34, d027.md:45 | d030.md:55 and 78; read evenly | pass |
-| X30i, X30j | d026.md:36, d029.md:41 | d030.md:56 and 79; two causes to tell apart | pass |
+| X30a | d030.md:38 | window.md, reading | Skill not named |
+| X30e, X30f | d030.md:39 | window.md, reading | Missed show not stated as the answer |
+| X30g, X30h | d030.md:40 | window.md, reading, Work time cards (hidden) | Clear |
+| X30i, X30j | d030.md:41 | window.md last row, reading | All three choices offered; clear |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:30": {"courses/social-and-emotional-learning-grades-k-to-2/u03-2/d030.md": "71e5032448a6589c"}} -->

@@ -2,28 +2,25 @@ STATUS: PASS
 Line: delta day:computer-science-kindergarten:3
 RIPPLE: none
 
-Re-read whole after the trim. The trims took only small words. The recording line lets an action be seen or heard and a benefit be explained in words or signs, which matches the row. Nothing a teacher or parent needs has gone. Judged on the final live file, which matches the "+" side of the packet.
+The marking line now lets a child show the action by gesture and give the benefit in words or signs, which matches the item row. The rest is trimming.
 
 | Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| none | | | |
+| courses/computer-science-kindergarten/u01-1/d003.md:65 | SOFT | Reading two scenes, 30 seconds of cues and two 45-second turns fill minutes 23 to 25 with no slack. | No edit needed; cleanup keeps its own four minutes. |
 
-Counts: 0 FIRM, 0 SOFT
+Counts: FIRM 0, SOFT 1
 
-For the layer above: none.
+For the layer above: none
 
-For the lower layers: none.
+For the lower layers: none
 
-Checked:
-- Day: 3+2+8+10+7 = 30 minutes. Five 4 minute waves run from minute 5.
-- Exit: 30 s + 2 x 45 s + 1 min walk = 3 min, minutes 23 to 26; clean-up 26 to 30.
-- Row s01-X3 says the same as d003.md:65.
-- Safety kept: two hands, battery and charging by adults, clear paths, offline screens (d003.md:13, :25, :67).
-- Home page keeps all four parts, the hidden rules and the full exit scene (d003.md:79 to 84).
+## Checked
 
-| Exit question | Taught or practised before (file:line) | Not copyable: where I looked | Verdict |
-|---|---|---|---|
-| s01-X3, how could a class rule help here | u01-1/d002.md:49 to 53 and :68, d003.md:39 and :59 | d003.md:63 (strips hidden at minute 23), the two scene lines read aloud, interrupt.md panels | Taught yes. Not given away: the scenes state the problem, never the rule or its effect. |
+3 + 2 + 8 + 10 + 7 = 30. Five waves of 4 min from minute 5 to 25 with the last wave ending in the exit at 23. Exit 30 s + 2 x 45 s = 2 min, walk 1, cleanup 4. Home 3 + 5 + 7 + 5 = 20.
+
+| Exit question | Taught or practised first | Not copyable: where I looked |
+|---|---|---|
+| s01-X3 | d003.md:59 (what did waiting let your partner do), d002.md partner benefits | d003.md:63 hides strips; student page has only job and tool boxes; interrupt.md shows scenes, no rule |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:computer-science-kindergarten:3": {"courses/computer-science-kindergarten/u01-1/d003.md": "1f372a086a4a24bc"}} -->

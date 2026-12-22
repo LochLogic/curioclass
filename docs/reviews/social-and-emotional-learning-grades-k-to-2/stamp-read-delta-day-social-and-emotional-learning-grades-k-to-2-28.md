@@ -2,30 +2,29 @@ STATUS: PASS
 Line: delta day:social-and-emotional-learning-grades-k-to-2:28
 RIPPLE: none
 
-Re-checked d028.md. "Show portraits and puppet figure. Pointing, read evenly" can be followed, and all three choices now have something to point to. I read the whole file in the last round. This round I re-opened the changed lines and what they touch. Not strictly cold: I wrote the findings these edits answer.
+Read day 28 in full. The change drops the nearby helpers, reads three choices evenly, gives each deferred child a fresh spiral pair and fixes "self-check and clears".
 
-Paths: day is `courses/social-and-emotional-learning-grades-k-to-2/u03-2/d028.md`.
-
-No findings.
-
-Counts: 0 FIRM, 0 SOFT.
-
-For the layer above: none.
-
-For the lower layers: none.
-
-Checked:
-- 3 + 1 + 4 + 6 + 6 = 20 min.
-- Watched pair: 10 + 5 + 10 + 5 + 10 + 5 = 45 s. Eight pairs = 6 min; four pairs = 3 min. The three names and the ask are 8 words, near 4 s, so they fit the 5 s.
-- Spirals: 6 x 25 s = 150 s, plus 30 s to clear = 3 min. Six fresh sets.
-- At home: 3 + 9 + 4 = 16 min, with a sketch of the teacher, classmate and Luz.
-
-| Exit | Taught | Not copyable, place looked | Verdict |
+| Where (file:line) | FIRM or SOFT | Finding | Exact fix |
 |---|---|---|---|
-| E1a | d026.md:34, d028.md:40-44 | d028.md:46; the problem only | pass |
-| E1b | d026.md:34, d028.md:40-44 | d028.md:46-48 and 69, luz.md, portraits | pass |
-| X28a | d026.md:34, d028.md:40 | d028.md:54; the problem only | pass |
-| X28b | d026.md:34, d028.md:40 | d028.md:54 and 69, spirals.md; read evenly, each with a picture or figure | pass |
+| u03-2/d028.md:54 | SOFT | 25 seconds a child holds the reading, two asks, two answers and marks. It fits only if the next child is waiting at the side table. | If edited, swap "Call those six singly with fresh spirals" for "Call those six singly, the next one waiting, with fresh spirals" and trim three words elsewhere. |
+| u03-2/d028.md:54 | SOFT | My step shows a teacher picture and the six have just marked it. It is covered, and the portraits are choices anyway. | If edited, have children leave My step face down at their seats. |
+
+**Counts:** FIRM 0, SOFT 2.
+
+**For the layer above:** none.
+
+**For the lower layers:** none.
+
+**Checked**
+
+- Parts 3 + 1 + 4 + 6 + 6 = 20. Luz 45 s x 8 = 6 min and x 4 = 3 min. Spirals 6 x 25 + 30 = 180 s.
+- 24 children on Luz + 6 deferred = 30. Six hooked pairs in the print line, the page and spirals.md.
+- Teacher prose 300 words, at the cap. At home 146.
+
+| Exit | Taught or practiced before | Places looked for a giveaway | Result |
+|---|---|---|---|
+| E1a, E1b | d027.md:39 to 49, d028.md:38 to 44 | luz.md, people.md, both readings | Clear |
+| X28a, X28b | d028.md:38 to 44 | spirals.md symbols, private.md, people.md | Clear |
 
 <!-- read-kind delta -->
 <!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:28": {"courses/social-and-emotional-learning-grades-k-to-2/u03-2/d028.md": "ec999b0ea72397e8"}} -->
