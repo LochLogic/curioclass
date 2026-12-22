@@ -47,7 +47,7 @@ Check all 30 sets. Keep each response separate. Record only what the child shows
 
 **X46a.** Circles the eagle on the seal.
 
-**X46b.** Leaders picked the bald eagle for the Great Seal, a bird that lives only in North America. The page says so. Either taught reason, leaders picked it or it lives only in North America, meets. "People say it shows strength" alone does not yet meet: ask what the page says about who picked it or where it lives.
+**X46b.** Leaders picked the bald eagle for the Great Seal, a bird that lives only in North America. The page says so. Either taught reason, leaders picked it or it lives only in North America, meets. "People say it shows strength" alone does not yet meet: ask, What else does our page say?
 
 **X46c.** Any question the page can answer, such as Who picked it? The child points to the page.
 

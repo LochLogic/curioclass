@@ -13,7 +13,7 @@ Teacher preparation. Give out only the day's pictures and movable pieces, one pr
 
 Shuffle three equal-sized pictures. Supply six loose dots, the three sequence labels, a sing-along picture and a calendar strip. Read each label as children place it.
 
-Invented for practice. Read aloud: The butterfly comes out of the chrysalis. The caterpillar makes the chrysalis. On the shuffled caterpillar, chrysalis and butterfly cards, put one, two and three loose dots to show first, next and last. Invented for practice: a paper strip of three squares labeled yesterday, today and tomorrow, with today's square marked, and one card of a pretend class sing-along planned for tomorrow. Mark: put the card where tomorrow's sing-along goes. On the same pictures, show the order as you point. Place the first, next and last labels as I say them.
+Invented for practice. Read aloud: The butterfly comes out of the chrysalis. The caterpillar makes the chrysalis. On the shuffled butterfly, caterpillar and chrysalis cards, put one, two and three loose dots to show first, next and last. Invented for practice: a paper strip of three squares labeled yesterday, today and tomorrow, with today's square marked, and one card of a pretend class sing-along planned for tomorrow. Mark: put the card where tomorrow's sing-along goes. On the same pictures, show the order as you point. Place the first, next and last labels as I say them.
 
 ## Day 35
 
