@@ -54,7 +54,7 @@ Wrong D: Improvement needs no tests.
 
 ## s02-X34-graph
 
-Gas and sunlight each have four shares; wind has two. Order the four-share bars before wind, with either tied bar first. Label the resources and share scale; key one grid square represents one share.
+Gas and sunlight each have four shares; wind has two. Order the four-share bars before wind, with either tied bar first; least first is also right. Label the resources and share scale; key one grid square represents one share.
 
 Wrong x: Wind has four shares. Confer using the two-share wind record.
 

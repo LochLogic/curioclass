@@ -311,3 +311,95 @@ sC-X52h,Moos before the spoon arrives.,,,C,Starts early.
 sC-X52h,Waits and then barks.,,,L,Uses another animal.
 sC-X52i,Runs the puppet off to play instead.,,,O,No offer of help.
 sC-X52i,Starts a new game alone.,,,O,Ignores the hurt.
+s06-X53,Go fast!,,,I,"Accept the three cues in order in words or signs, including palm, thought bubble and selecting hand."
+s06-X54,The jar is open.,,,A,"Any plausible consequence works, including dirt getting in."
+s06-X55,Ari went first.,,,B,Accept a link between lid security and keeping or losing counters on either strip. A name alone gives no reason.
+s06-X56,It sank.,,,C,"Accept any question about an unknown in the story, including a question sign linked to a detail."
+s06-X57,"Not, Jo got no extra space.",,,F,Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
+s06-X57,"Not, only Jo moved it.",,,J,Accept this pile on either side. No reason required. Assign letters only for a clear explanation.
+s06-X57,Not.,,,,Wrong placement. Record without an error letter unless the child gives a clear explanation. Ask privately before choosing a contrast.
+s06-X58,Points only at the blocked pencil.,,,D,"Accept any feasible change that opens a reach, including going around. Read the trace or private account."
+s06-X59,Same number because the ends match.,,,E,Accept indicating scarves or joining three pairs with two scarves left. Counts optional.
+s06-X60,Have clear aisles.,,,H,"Accept any workable action toward clearing the aisle, including sliding bags under desks."
+s06-X61,Kim alone.,,,G,Both and only those two.
+s06-X61,All three.,,,K,Both and only those two.
+s06-X62,Marks only the goal.,,,H,"Item 1. Use the actual snapshot. Accept any exception on a miss or the whole completed arrangement on success, books in baskets with spots clear or chairs tucked. Feedback only."
+s06-X62b,Bo alone inside.,,,G,Item 2. Judge circle membership only. Feedback only.
+s06-X62b,All inside.,,,K,Item 2. Judge circle membership only. Feedback only.
+s06-E3,Moves straight to a choice.,,,I,"Observe once on day 62 or 63. Require independent ordered cues by voice or sign with a pause, plausible prediction and linked move. Credit alternatives such as a cup tipping so move inward, a wet sign so set sponge aside, a falling wall so roll away."
+s06-E3,Repeats the opening as the prediction.,,,A,"Observe once on day 62 or 63. Require independent ordered cues by voice or sign with a pause, plausible prediction and linked move. Credit alternatives such as a cup tipping so move inward, a wet sign so set sponge aside, a falling wall so roll away."
+s06-E4,Draws only the starting tilt.,,,A,"Any plausible effect of tipping, even beads gathering at the lip."
+s06-E5,Marks Val starting first.,,,B,Require the comparison moment. A builder name alone is insufficient.
+s06-E6,There is a mitten.,,,C,"Any question about an unknown here works, including a where sign linked to the missing mate."
+s06-E7,The paper blows away.,,,D,Accept any doable fix such as moving away from the draft.
+s06-E8,Bells win because the row is longer.,,,E,"Accept four complete pairs, matching counts or a tie sign."
+s06-E9a,Good for me and you because Kit has it all.,,,F,Record the placement alone before covering. Both need chalk. Use F only with evidence of one-sided thinking.
+s06-E9b,Only one puppet moved.,,,J,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once.
+s06-E9b,Kit has plenty so both are fine.,,,F,Credit evidence about access for both or the excluded user even after a misplaced mark. Count a shared error only once.
+s06-E10,Ren alone.,,,G,Include all three and leave the painter out.
+s06-E10,All four inside.,,,K,Include all three and leave the painter out.
+s06-E11,Get pieces together / have pieces together.,,,H,"Accept any reachable end with a helpful action, including cars together by parking them on a shelf."
+s06-P55-1,Draws a broken route and says the fast try wins.,,,B,Check meeting edges and a continuous route. Clarify the attempt before assigning B.
+s06-P58-1,Points only to the open hole.,,,D,Accept a finger trace of the repair.
+s06-P60-1,Draws only the desired end twice.,,,H,Accept either pictured target with a feasible contributing move drawn beside it.
+s06-X64a,Stuff more in at once.,,,I,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Indicate the ordered cues, possible result and choice."
+s06-X64b,The sack splits.,,,A,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any possible consequence works."
+s06-X64c,Marks the quick stamp.,,,B,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Locate the check itself."
+s06-X64d,It is closed.,,,C,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any question about an unknown works."
+s06-X64e,It is torn.,,,D,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Any workable repair counts."
+s06-X64f,They tie because the pictures take up about the same space.,,,E,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Accept paired pictures with the extra heart shown."
+s06-X64g,Not because only one clerk moved.,,,J,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Cover the placement before the reason."
+s06-X64g,Not.,,,J,"The other pile read aloud from the mats. Unscored private retry, one assigned panel only. Cover the placement before the reason."
+s06-X64h,Only the clerk matters.,,,F,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Credit both users even after a misplaced mark. Count a shared error once."
+s06-X64h,Only one moved the lamp.,,,J,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Credit both users even after a misplaced mark. Count a shared error once."
+s06-X64i,Clerk alone.,,,G,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
+s06-X64i,All three including the cook.,,,K,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Include only those affected."
+s06-X64j,Letters together / have them together.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Link a reachable goal and an action."
+s06-X64k,Marks only the goal on the left.,,,H,"Unscored private retry, one assigned panel only. Accept equivalent picture messages. Look for the unstamped letter outside the stamped row in the result on the right."
+s06-P53-1,Moves Jo on without stopping.,,,x,Accept directing the puppet to stop and breathe or tracing the gesture.
+s06-P53-2,Only red shirts can play.,,,x,Accept an open rule that includes the newcomer regardless of shirt color.
+s06-P54-1,Kit grabs it.,,,A,Accept a plausible result such as the spool rolling away.
+s06-P55-2,Only pushes harder.,,,x,Accept a possible first step and a helper shown by gesture.
+s06-P56-1,Drops it at the first cubby without looking.,,,B,Look for a comparison before choosing. Accept tracing the matching shapes.
+s06-P57-1,There is thread.,,,C,Accept a question sign with a hidden detail or words about something unknown.
+s06-P58-2,Checks only Kit’s reach.,,,F,Watch for two reaches. Accept pointing from each seat.
+s06-P59-1,Points only to the rip.,,,D,Accept any possible repair joining the edges.
+s06-P60-2,Turns toward the noise again.,,,x,Accept pointing from the eye sign to the work or an equivalent gesture.
+s06-P61-1,Points only to the shaded stage.,,,H,Accept directing the puppet to pull the blind or miming that move.
+s06-P62-1,Places Kit alone before the wall.,,,G,Include Kit and each person who hears. Once the wall blocks the song only Kit hears.
+s07-X65,I have a hat.,,,B,"Picture 65. Accept any response using the length or reach idea, including a short streamer ending in the gap with a head shake. A nod alone leaves the link unclear."
+s07-X66,I like music.,,,B,Picture 66. Show a link to the proposed arrangement. A different layer order shown as a counterproposal works too.
+s07-X67,Adds a second car tester instead of steadying the road.,,,C,"Picture 67. Any stabilizing move works, including pressing both ends flat. Credit a directed drawing."
+s07-X68,Nice!,,,D,Picture 68. Identify a useful setup action in its moment. Showing the brushes ready at the places as painting starts works.
+s07-X69,Cool!,,,D,"Picture 69. Credit any useful action situated in the scene, including highlighting how Jo cleared the table. Allow a picture in the bubble."
+s07-X70,You're nice.,,,D,"Picture 70. Credit a specific useful move in context, including moving the ribbon out of the way to close the box."
+s07-E1,Traces the proposed wheels and replies before the speaker finishes.,,,A,"Watch once on day 70 or 71. Mark waiting through the final word or sign separately from using the actual proposal. Accept disagreement, a linked sign or a change based on the idea. Moving alone is ambiguous. Ignore sorting accuracy."
+s07-E1,Waits and talks about lunch.,,,B,"Watch once on day 70 or 71. Mark waiting through the final word or sign separately from using the actual proposal. Accept disagreement, a linked sign or a change based on the idea. Moving alone is ambiguous. Ignore sorting accuracy."
+s07-E2,Great!,,,D,Feedback only. Use the actual action in its moment or the paper teammate finding a fin during the sort. Accept a linked gesture.
+s07-E3,I can hop high.,,,E,"Feedback only. Any skill that would distinguish tags fits, including cutting different shapes or using textures."
+s07-E4,I got a new hat.,,,B,"Panel one. Use the sign, shelf or finding idea in a reply. A different place for the signs also works. No reason or agreement required."
+s07-E5,Three checkers test with nobody joining.,,,C,Panel two. Credit any workable arrangement with all three distinct actions. Holding and taping can overlap. Keep the test of the join possible. Accept ordered drawings or a recorded figure sequence.
+s07-E6,You're great.,,,D,Panel three. Identify a useful Uma action in its moment. Clearing a scrap to make space before the join also fits if the message shows that help. Credit a pictured link.
+s07-E7,I can sing loudly.,,,E,"Panel four. Credit any offered skill that helps equal sharing, including dealing one each in rounds or comparing matching rows."
+s07-X72a,Starts marching during the proposal.,,,A,"One assigned retry only. Give private feedback on day 72. Tell children before the proposal that their turn comes next. Mark waiting live only. Check relevance against the actual ending, past or around. Accept words or signs using the pace or route."
+s07-X72a,Waits and answers about a snack.,,,B,"One assigned retry only. Give private feedback on day 72. Tell children before the proposal that their turn comes next. Mark waiting live only. Check relevance against the actual ending, past or around. Accept words or signs using the pace or route."
+s07-X72b,Tests the fit again and leaves the ends apart.,,,C,One assigned retry only. Give private feedback on day 72. Credit a pictured or demonstrated join with the paper tab. The checker already tests the fit.
+s07-X72c,Super!,,,D,One assigned retry only. Give private feedback on day 72. Show Bo's helpful move at the opening. Accept a composed message linking the rising scene and start.
+s07-X72d,I can fold paper.,,,E,"One assigned retry only. Give private feedback on day 72. Offer a skill that helps recover the middle, such as singing the missing steps or drawing reminders."
+s07-P65-1,Starts the puppet talking over the speaker.,,,A,Any way of attending counts. Watch the start of the turn.
+s07-P65-2,All three test without building.,,,C,Accept any workable group idea. Let the question open the story.
+s07-P65-3,I want lunch.,,,B,Listen for a link to folding. Accept a different suggestion about the fold.
+s07-P66-1,Starts during “so it bends up.”,,,A,Watch the timing of the first sign or word.
+s07-P66-2,Chooses another taper.,,,C,"Once the pocket is joined, look for a test."
+s07-P67-1,Waits and points to lunch.,,,B,Look for a link to the chosen edge. Check waiting separately during live turns.
+s07-P67-2,Tests the pocket before it is joined.,,,C,The seam needs joining before anyone can test it.
+s07-P67-3,Everyone tests without joining the deck.,,,C,Use the actual moves for evidence. Credit each distinct contribution regardless of the crossing.
+s07-P68-1,You're wonderful.,,,x,Accept naming or acting the visible move. Timing comes later.
+s07-P68-2,Wow!,,,D,Listen for the helpful action before adding the moment.
+s07-P68-3,Points only to Kit.,,,D,Listen for the moment paired with Kit’s action.
+s07-P69-1,Points only to the puppet.,,,x,Accept pointing out the tray’s movement or replaying it.
+s07-P69-2,Points only to the helper.,,,D,Look for the occasion of the signal.
+s07-P69-3,I can untangle knots.,,,E,Accept any skill that helps all the players stop together.
+s07-P70-1,Moves straight on without pausing.,,,x,Accept a quiet pause or the equivalent hand motion.
+s07-P70-2,Points before the puppet finishes.,,,A,Check the start of the response and its connection to the puppet's cover. Replay on another parade cover if needed. Leave the sorting proposals unseen.
+s07-P70-2,"Waits, then points to an unrelated cover.",,,B,Check the start of the response and its connection to the puppet's cover. Replay on another parade cover if needed. Leave the sorting proposals unseen.

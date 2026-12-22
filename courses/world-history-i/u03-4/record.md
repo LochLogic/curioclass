@@ -16,4 +16,4 @@ One sheet for the whole unit, kept here until section 3.1's pieces are written (
 the first section's folder; this probe wrote 3.4 first). Exits on days 42, 43, 44 and 46 take one tick a look-for
 met; other exits take one tick for the ticket. End items take one cell a look-for, marked 2, 1 or 0. W44 is the
 closing claim, with its six look-fors. The map product (P42-2, P43-2) is practice until it is revised, and is scored
-as A2 from the folder on the evening of day 44.
+as A2 from the folder after class on day 45.

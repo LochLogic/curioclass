@@ -1,0 +1,49 @@
+STATUS: FAIL
+Line: days social-and-emotional-learning-grades-k-to-2 60-64
+
+I read days 60 through 64 in full and in order, including their teacher instructions, preparation, student pages, home versions and referenced assessment rows. All five days total 20 minutes and match the section's timed headings. Day 60 passes the hard-fault threshold. Days 61–64 need corrections to the substance of independent work, administration of unseen observations and delivery of the differentiated retry.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| d060.md:47–49 | SOFT | engine | The independent task itself is genuine, but the teacher's follow-up group from E59 is left in the opening. The independent instructions identify only tallying and drawing. | During the first two minutes, check the E59 group's matching move while the other children draw their proposals. Retain the final independent revision and teacher tally. Check the 300-word cap after revising. |
+| d060.md:77–79 | SOFT | handoff | Tomorrow says the two papers return without telling the teacher what to look for. The receiving day does address H. | Name the sign and action directly, for example, “For a repeated goal without a move, contrast the wish and the blind action tomorrow.” |
+| d061.md:43–45 | FIRM | engine | The nominal four-minute independent part contains 1 minute locating materials, 1 preparing, 1 performing and 1 frozen while the adult draws. The maximum substantive solo practice is two minutes, below the three-minute floor. | Preset materials, then use one minute for an individual reconstruction of the plan while coaching the E60 group, one minute for a private picture rehearsal, one minute for the real attempt and one minute for recording the frozen result. |
+| d061.md:73–75 | SOFT | handoff | Tomorrow identifies listeners and the snapshot but omits both diagnostic signs from E61. Day 62 does provide the required contrasts. | State that Kim alone routes to tracing the change to Paz (G), while all three routes to excluding the unaffected figure (K). Retain the lost-record contingency. |
+| d062.md:14,43–47; next.md:7 | FIRM | one-adult | The instructions require every picture to be read aloud, yet the ordinary 45-second visit budgets only five seconds for two different unseen scenes and their prompt. The supplied descriptions and common prompt total 36 words, requiring 432 words per minute. Twelve visits already consume 12 × (5 + 15 + 15 + 10) + 60 = 600 seconds. Reserving extra time for individual access does not cover the ordinary presentation requirement. | Use the short neutral labels specified in the section report. Allocate ten seconds to reveal and describe both cards and ask the common question, 15 seconds per independent turn and five seconds to complete live marks. Keep the same total of ten minutes with transitions. |
+| d062.md:29–37 | SOFT | engine | The song exchange occurs before the named Together check. The teacher scans initial individual placements, but the exchange begins without an explicit correction based on that scan. | State the response to the scan before releasing partners, or conduct both opening placements individually under teacher direction. Keep the later stage check. |
+| d062.md:75–77 | SOFT | handoff | Tomorrow omits the difference between the immediate feedback on the two slips and the delayed coaching and observation return. | Specify that day 63 returns the two slips under cover, completes unseen turns and holds observation coaching for day 64. |
+| d063.md:12,31–35; next.md:7 | FIRM | one-adult | The remaining observation turns repeat the five-second presentation problem. The two descriptions plus one prompt total 31 words, requiring 372 words per minute. Three visits at 45 seconds plus 45 seconds for transitions consume the full 180 seconds. | Give short neutral descriptions of the sponge over the paper sign and the ball facing the block wall. Use ten seconds for descriptions and prompt, two 15-second turns and five seconds to finish live marks. Preserve the independent self-check for waiting children. |
+| d063.md:39,53 | SOFT | timing | Item 10 has a 42-word stem plus four portraits to identify and a tracing direction. The stem alone requires 168 words per minute in the prescribed 15 seconds. | Use 25 seconds to present this panel, 40 for responding and ten for covering. The eight panels still take 8 × 75 = 600 seconds. |
+| d064.md:13,34–44 | FIRM | content | The preparation instruction tells the teacher to show shade in the model whenever votes and tickets both need class time. This can replace the actual most-missed step, contrary to the day 64 goal. With 15 I, 12 E and 11 G misses, I must receive the priority model. The two 90-second portions already fill the three-minute model block. | Keep the model and exchange for the actual most-missed step. In the simultaneous vote-and-ticket branch, show the shade contrast during round two's first minute, pair votes during its exchange and use the individual minute for tickets. Make the timed instruction conditional instead of always requiring tent fixes. |
+| d064.md:48–61,80–89 | FIRM | key | The whole-class reading of all needed scenes before the simultaneous response tells panel 1 children that a sack splits and gives panel 9 children the proposed goal of putting all letters in the sack. These are substantive parts of their own answers. | Replace the overlapping panel 2 and 10 contexts as specified in the section report. Update both classroom and home directions and their matching masters. Preserve one private, unscored response per child. |
+| d064.md:13,38–48 | SOFT | timing | The preparation line switches from decisions to flight questions after two minutes, while the timed text uses a full 2½-minute kite round and places the flight question in independent work. A teacher following both directions would interrupt the second partner's 45-second turn after 15 seconds. | Give the kite contrast 30 seconds and its complete exchange 90 seconds. Use the remaining 30 seconds for the flight-question contrast, then the full 150 seconds for round two. Keep the solo flight question as the second attempt. This also preserves the two-minute and three-minute handback allocations. |
+
+Counts: 5 FIRM, 7 SOFT.
+
+| Day | FIRM | SOFT |
+|---|---:|---:|
+| 60 | 0 | 2 |
+| 61 | 1 | 1 |
+| 62 | 1 | 2 |
+| 63 | 1 | 1 |
+| 64 | 2 | 1 |
+| **Total** | **5** | **7** |
+
+**Data fixes for the lead:** Apply the coordinated `s06-X64b` and `s06-X64k` item, wrong-answer and case-ledger changes specified in the section report. No changes to the five `days.csv` goals, kinds, school days, part minutes, exit IDs or handback destinations are needed.
+
+**For the layer above:** Correct `u06-3.md:111,127–130,141–142,154–156,159,168` and the affected picture masters as specified in the section report. The day 61 independent-work deficit and the observation and response conflicts originate there. No change to the unit plan, scope, frame or progression is required.
+
+**Checked / not checked:**
+
+- Verified all five days against their complete `days.csv` rows. Supplies, safety wording and listed material dependencies agree, and all referenced paths exist. The source-map goals and standards match.
+- Verified all timed parts against the section plan. Day totals are 5 + 3 + 1 + 5 + 3 + 3, 5 + 2 + 6 + 4 + 3, 3 + 1 + 3 + 10 + 3, 4 + 3 + 10 + 3 and 4 + 3 + 5 + 5 + 3 respectively.
+- Checked retrieval, the closed-list shows, teacher responses, solo work, partner turns, private exits and both sides of the available handbacks. Applied the Check and Respond exceptions. The day 62 exit slips are answered individually before collection, as the unit requires.
+- Checked day 60's three exchanges plus clearing at 3 × 90 + 30 = 300 seconds and day 61's four exchanges at 4 × 90 = 360 seconds. Day 64's solo allocation is 120 + 90 + 90 = 300 seconds, and its closing scan and cleanup are 30 × 4 + 60 = 180 seconds. These have little spare time but do not independently establish another hard fault.
+- Checked the private record, bilingual family note, teacher key, invented scenarios, paper alternatives, disclosure directions, chair restrictions and preservation of the actual class result. Home durations are 15, 16, 15, 20 and 15 minutes.
+- Both requested day-shape reports were clean. The ordinary lesson check could not obtain a temporary directory. The rerun with browser printing disabled reported zero failures for every in-scope day and piece, with informational day 65 notices. The overall command exited 1. The fallback frame check passed with zero failures.
+- Day 65 is unwritten. Its planned team-talk opening was checked against the CSV, but its eventual receiving instructions could not be checked. Printed fit, classroom execution and a separate blind key read were outside the verified results.
+- No outside sources were required. The expected-error register explicitly identifies its examples as drawn from memory.
+
+**Fixed and re-checked:** none (a contributor read; the lane's fix round acts on the FIRMs).
+
+<!-- read-hashes {"day:social-and-emotional-learning-grades-k-to-2:60": {"courses/social-and-emotional-learning-grades-k-to-2/u06-3/d060.md": "d3d71c7c4526962a"}, "day:social-and-emotional-learning-grades-k-to-2:61": {"courses/social-and-emotional-learning-grades-k-to-2/u06-3/d061.md": "177f1b4e5e3365f5"}, "day:social-and-emotional-learning-grades-k-to-2:62": {"courses/social-and-emotional-learning-grades-k-to-2/u06-3/d062.md": "89db02f576c5ba99"}, "day:social-and-emotional-learning-grades-k-to-2:63": {"courses/social-and-emotional-learning-grades-k-to-2/u06-3/d063.md": "6fe27a47b3a013e5"}, "day:social-and-emotional-learning-grades-k-to-2:64": {"courses/social-and-emotional-learning-grades-k-to-2/u06-3/d064.md": "b48ef9104aa34c79"}} -->

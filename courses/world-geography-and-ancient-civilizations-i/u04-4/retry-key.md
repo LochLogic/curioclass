@@ -124,3 +124,77 @@ Teacher only. Select by missed component. Read only that feedback after the inde
 4c change • Busy times only saves effort but misses quiet risks.
 
 4c reply • One escort might miss another corner.
+
+## Cues for the comparison strips
+
+The first answer goes with Compare, the second with Guided practice. Copy only the assigned row.
+
+A • Water is lost and crops may fail. **Guided** The gate and banks.
+
+B • 1000 BCE is earlier. **Guided** 1300 comes after 1400 BCE.
+
+C • The number of workers. **Guided** The same rate, four knots an hour.
+
+D • Sanding. **Guided** Sorting.
+
+E • No. Service can be owed without ownership. **Guided** Ownership and forced work.
+
+F • The script. **Guided** No. Look at the words.
+
+G • Whether people really get free water. **Guided** A dated inspection of finished work.
+
+H • Ur-Nammu's. **Guided** Yes. It shows a later collection was not first.
+
+I • A line gives order but may block the way. Turns spread people out but add waiting. **Guided** A quiet zone takes space. Silent intervals take time. Test both against noise.
+
+J • The language. **Guided** Only the flag changed for certain. Residents may have stayed.
+
+K • No. **Guided** No. They date use. Earlier examples may be lost.
+
+L • Anyone who is not a merchant. **Guided** Their access is unknown.
+
+M • The women who supervise. **Guided** The woman's.
+
+N • It feeds them while they keep records. **Guided** Whoever controls the clay can direct the building.
+
+O • No. The clue is a temple. **Guided** Height alone does not show use.
+
+P • Polytheism. **Guided** Yes. One song cannot show every belief.
+
+Q • What the donor wanted admired. **Guided** What the speaker wanted remembered.
+
+R • Rank removed the penalty. **Guided** The person's rank.
+
+S • No. It may be a design. **Guided** No. It may be a picture.
+
+T • The signs. **Guided** No. The script records the hymn.
+
+U • How much was received or owed. **Guided** Giving an instruction.
+
+V • A storyteller or character, not a witness. **Guided** Ideas in the story, not a real flight.
+
+W • Somewhere along the river or beyond. **Guided** No. The copper was imported.
+
+X • Households or bakers. **Guided** Shop workers and customers.
+
+Y • The repair takes the morning, so cleaning waits. **Guided** The trip.
+
+Z • In the sand beyond the belt. **Guided** It may be dry. Check it separately.
+
+AA • A ruler. **Guided** A hero acts in a story. A rule writer sets conduct.
+
+AB • No. **Guided** No. It says what to avoid.
+
+AC • The ceiling on what they pay. **Guided** Any verdict that uses the one-hour limit.
+
+AD • They may have come before the jar. **Guided** No. It dates the bead.
+
+AE • No. **Guided** Conditions there are unknown.
+
+AF • An order cannot show consent. **Guided** Only the volunteer's.
+
+AG • A soldier. A ruler. **Guided** A craftsperson. A farmer.
+
+AH • The Tigris. **Guided** The Euphrates.
+
+AI • Goods can travel with less effort. **Guided** Food or supplies can reach more people.

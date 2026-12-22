@@ -9,7 +9,7 @@ credit: ours
 
 Invented for practice. Model predictions in °C for a separate water target starting at 20 °C. Follow one input at a time.
 
-| Same wrap | 2 min | 4 min | 6 min |
+| Loose wrap | 2 min | 4 min | 6 min |
 | ---|---|---|--- |
 | 1 g |21.5|22.5|22.1 |
 | 2 g |23.0|25.0|24.2 |

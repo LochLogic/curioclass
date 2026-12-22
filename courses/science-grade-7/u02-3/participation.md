@@ -7,7 +7,9 @@ credit: ours
 ---
 # Individual participation
 
-Team _____   Date _____   Mark observed actions only. Leave gaps open. Copy each student’s own entry privately.## Day 35
+Team _____   Date _____   Mark observed actions only. Leave gaps open. Copy each student’s own entry privately.
+
+## Day 35
 
 Trial ID from Trial sheet ______   Salt and grams ______   Water volumes (compartment, target) ______
 
