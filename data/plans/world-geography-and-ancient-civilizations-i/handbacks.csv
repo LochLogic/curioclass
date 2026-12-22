@@ -226,12 +226,10 @@ from_day,to_day,what,where,minutes,error,note
 69,70,s05-E7-2,Return,0,G,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E7-3,Return,0,AI,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E7-4,Return,0,Q,Return together in five minutes. Repair one priority in parallel.
-69,70,s05-E7-5,Return,0,V,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-1,Return,0,AG,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-2,Return,0,AH,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-3,Return,0,V,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-4,Return,0,R,Return together in five minutes. Repair one priority in parallel.
-69,70,s05-E8-5,Return,0,V,Return together in five minutes. Repair one priority in parallel.
 65,66,s05-R65,own,0,V,Return during Together on 65 with the five-minute model and retry. Confirm privately before 66.
 70,71,s05-X70,opening,0,AH,File at close on 70. Deliver privately before 71 without lesson time.
 70,71,s05-X70b,opening,0,V,File at close on 70. Deliver privately before 71 without lesson time.
