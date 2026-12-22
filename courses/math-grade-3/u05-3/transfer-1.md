@@ -20,7 +20,7 @@ Changed step _______________
 
 **B**   Name __________
 
-Invented for practice. Show two products that make 4 × 17.
+Invented for practice. Show two products that add up to 4 × 17.
 
 ___________________________
 

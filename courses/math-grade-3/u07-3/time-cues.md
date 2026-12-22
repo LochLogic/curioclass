@@ -21,5 +21,5 @@ Invented for practice.
 | 6:54 | 7:54 (G) | Trace from six. |
 | 2:36 | 2:07 (H) | Count fives and ones. |
 | 10 minutes from 3:50 to four | 50 minutes (I) | Stop at the hour. |
-| Start before finish | Start later (J) | Reverse the arrow. |
+| Known time to a later one | Jumped earlier (J) | Reverse the arrow. |
 | 16 minutes | 16 alone (L) | Label the span. |

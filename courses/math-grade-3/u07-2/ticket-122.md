@@ -19,4 +19,3 @@ Complete the pouch record with a benchmark sketch, estimate and measured grams.
 | Reference sketch and estimate | Measured grams |
 |---|---|
 |   |   |
-|   |   |

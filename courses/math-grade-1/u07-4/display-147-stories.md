@@ -8,7 +8,7 @@ teacher_note: Read each card's words aloud once, one card at a time, and repeat 
 ---
 # Class display: stories
 
-<style>body.student { font-size: 16pt; } .student pre { break-inside: avoid; } .student h2 { margin: .4em 0 0; }</style>
+<style>body.student { font-size: 16pt; } .student pre { break-inside: avoid; margin: .15em 0; line-height: 1.12; } .student p { margin: .2em 0; } .student h2 { margin: .4em 0 0; } .student h2, .student h2 + p { break-after: avoid; }</style>
 
 Invented for practice. A number fell off each card. Write it in the box.
 

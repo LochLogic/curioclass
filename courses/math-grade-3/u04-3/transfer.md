@@ -10,7 +10,7 @@ teacher_note: Separate before distribution. Give only the matched slip. Supply s
 
 **T77a**    Name ______________
 
-Invented for practice. Pack 22 markers in pairs. What does 22 ÷ 2 tell you?
+Invented for practice. Pack 22 markers in pairs. What does 22 ÷ 2 tell you? Give the number and what it counts.
 
 _________________________________________
 
