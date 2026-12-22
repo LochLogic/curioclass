@@ -403,7 +403,7 @@ science-grade-7,u03-2,,term,"fair test: keep the same, change one thing, watch o
 science-grade-7,u03-2,,term,control: a matched comparison that leaves out the tested change,"review of science-grade-6 u02-1 day 21, days 47 and 48",planned,no
 science-grade-7,u03-2,,case,"plant pots differing in light, protein and fat along the gut, cracker and pasta indicator records","invented practice, days 47, 49 and 50, iodine results on paper only",planned,
 science-grade-7,u03-2,,term,indicator,"day 50, a test signal interpreted with the printed key",planned,yes
-science-grade-7,u03-2,,model,linked starch and protein units contrasted with three fatty-acid parts joined to glycerol,"day 51, printed arrangements with separate product cards",planned,
+science-grade-7,u03-2,51,model,linked starch and protein units contrasted with three fatty-acid parts joined to glycerol,"day 51, printed arrangements with separate product cards; day 51",written,
 science-grade-7,u03-2,,case,"unmatched bag temperatures, salt and protein passage, remaining fiber, bread crumb signals, five-unit chain and two-sugar breakup","invented for practice, E47 to E52 only",planned,
 science-grade-7,u03-3,,term,scale bar: a line showing a stated length in the specimen,"review of science-grade-6 u06-2 day 141, day 55 ruler example only",planned,no
 science-grade-7,u03-3,,case,"peroxide, linked carbohydrate and diamond with a laboratory membrane","invented practice record, day 54 item 1 and supporting prompt only",planned,
@@ -648,3 +648,14 @@ science-grade-7,u03-1,45,model,"folded paper strip: 28 cm folded onto a 10 cm ba
 science-grade-7,u03-1,45,case,"healthy and damaged small-intestine lining, 20 sugar units in, 2 and 11 still inside; large-intestine pair (exit only)",invented for practice,written,
 science-grade-7,u03-1,46,term,absorb: small molecules cross the intestine lining into the blood,defined on the student page,written,yes
 science-grade-7,u03-1,46,case,"meal record in grams at four places: starch, small sugars, protein, small protein pieces","invented for practice, water that joins in is left out",written,
+science-grade-7,u03-2,47,investigation,"membrane comparison: starch and glucose in one tube, water in the other, outside water tested with glucose strips",teacher demonstration planned by students; invented record fallback,written,
+science-grade-7,u03-2,47,term,membrane: a thin wall that lets some things through and not others,day 47,written,yes
+science-grade-7,u03-2,47,term,"control and repeat: a pot or bag kept to compare with, and a trial run again",day 47; review of earlier fair-test work,written,no
+science-grade-7,u03-2,48,model,"dialysis tube as a partial model of the small intestine: passage by size only, no living cells or blood",day 48,written,
+science-grade-7,u03-2,49,case,"grams of protein, fat and their small parts along the gut (invented)",day 49,written,
+science-grade-7,u03-2,49,term,large intestine: where material not taken in moves next,day 49; review of science-grade-7 u03-1 day 44,written,no
+science-grade-7,u03-2,50,term,indicator: a test signal you read with a key,day 50,written,yes
+science-grade-7,u03-2,50,case,"cracker and pasta indicator records, before and after a modeled digestion step (invented)",day 50,written,
+science-grade-7,u03-2,51,term,amino acid: a small unit that protein chains are built from,day 51,written,yes
+science-grade-7,u03-2,51,term,glycerol and fatty acid: the parts a fat is built from,day 51,written,yes
+science-grade-7,u03-2,52,skill,"count atoms before and after a breakup, water included",day 52; count table kept for day 53,written,
