@@ -2978,3 +2978,5 @@ lanes", "The lanes") and ENGINES.md.
 - **Two marketing gates** (Cory, 2026-12-21): tools may be promoted once the study names the ones that fit any design.
   Courses keep the older rule. This changes the 2026-11-24 rule for tools only.
 - **Backlog section A** (the lead, 2026-12-21, delegated owner calls): the picks are in HANDOFF "Next steps".
+- **Correction, grade 4 math sub-ready days** (the lead, 2026-12-22, L42): one per unit and 9 units, so 9 a year. The
+  2026-11-12 naming entry's 18 is wrong; the glossary was right.
