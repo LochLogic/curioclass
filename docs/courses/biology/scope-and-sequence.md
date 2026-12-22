@@ -183,6 +183,28 @@ This table traces the 30 owned expectations to teaching and assessment. It ident
 | HS-LS4-6 | 141, 146 to 148, 150 to 152 | Day 154: revised species-protection simulation, causal comparison and design constraints |
 | HS-ETS1-4 | 141, 149 to 152 | Day 154: simulation predictions, tested solutions and interactions within and between systems |
 
+## Practice and crosscutting concept coverage
+
+Each cell lists the course days on which students do the practice or reason with the concept, read from the unit plans and days.csv as written; a label in passing does not count, and "none" means no day in that row is written to use it. Respond days count only where the plan says what students do. The course-level check and response days have their own row.
+
+Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Using Models; I, Planning and Carrying Out Investigations; D, Analyzing and Interpreting Data; Mth, Using Mathematics and Computational Thinking; E, Constructing Explanations and Designing Solutions; A, Engaging in Argument from Evidence; O, Obtaining, Evaluating, and Communicating Information. Crosscutting concepts: Pat, Patterns; CE, Cause and Effect; Sc, Scale, Proportion, and Quantity; Sys, Systems and System Models; EM, Energy and Matter; SF, Structure and Function; SC, Stability and Change.
+
+| Unit | Q | M | I | D | Mth | E | A | O | Pat | CE | Sc | Sys | EM | SF | SC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Steady inside (days 1 to 13) | 1 | 1 to 3, 9 to 13 | 4, 6 to 8, 12 | 5, 7, 8 | none | none | none | none | none | 9, 10 | none | 1 to 3, 9, 11 to 13 | none | 2, 3 | 9 to 12 |
+| 2. One cell, many kinds (days 14 to 25) | 14 | 14, 17, 19, 21, 24 | 15 | 18, 20 | none | 16, 17, 22 to 24 | none | none | none | none | none | 19 to 21, 24 | none | 16, 17, 22, 24 | none |
+| 3. Where the mass goes (days 26 to 43) | 26 | 26, 28 to 31, 34, 35, 40, 41 | 27, 32, 36, 38 | 26, 32, 36 to 38 | none | 33, 36, 39, 42 | none | none | none | none | none | 37 | 26, 28 to 31, 33 to 43 | none | none |
+| 4. Energy and carbon through an ecosystem (days 47 to 57) | 47 | 47, 51 to 54, 56, 57 | none | 47, 51, 53, 54 | 48 to 50, 55, 56 | 54 | 50 | none | none | none | 47, 48, 50, 55, 56 | 51 to 53, 56 | 47, 49 to 52, 54 to 57 | none | none |
+| 5. Populations rise, fall and hold (days 58 to 75) | 58 | 58, 68 | none | 58, 59, 61, 63, 65 | 60 to 64, 72, 73 | 62, 64, 65, 71 to 73 | 66 to 70, 72, 74, 75 | none | none | 66, 70, 71, 74 | 59, 63 to 65, 73 | none | none | none | 67, 68, 74 |
+| 6. Inheritance and variation (days 79 to 94) | 79 to 81, 92 | 79, 80, 82, 90 | 87, 88 | 86, 88, 89, 91 | 85, 86, 88, 89, 93 | 91 | 84, 93 | none | 79, 88 | 81, 83, 84, 89, 90, 92, 93 | 85, 86, 88, 91, 93 | none | none | none | none |
+| 7. The evidence for evolution (days 95 to 112) | 95 | 95, 101, 108, 110 | none | 96, 97, 100, 102 to 104, 111 | 102, 103, 107, 111 | 95, 98 to 101, 104, 105, 107, 111 | 108 | 106, 107, 109, 111 | 96 to 98, 102, 103, 111 | 99 to 101, 104, 105, 111 | none | none | none | none | none |
+| 8. Life and Earth change each other (days 113 to 123) | 113 | 113, 115, 121 | none | 114, 116, 117, 119 | none | none | 117 to 122 | none | none | 114, 116 to 118, 122 | none | 113, 115 | none | none | 114, 115, 118, 120 to 123 |
+| 9. Designing for a river (days 124 to 140) | 124 to 126 | 124, 130, 131 | none | 128, 132, 135 | none | 127, 129, 131 to 135, 137, 139 | 128, 138 | 136, 137 | none | none | none | 124, 130, 135 | none | none | 130, 139 |
+| 10. Testing rules before the ocean does (days 141 to 155) | 141 | 141, 144, 146, 148, 155 | none | 144, 147, 148, 152 | 142 to 152, 154, 155 | 147, 148, 150, 151, 154 | 152 | none | none | 147, 148 | none | 141, 142, 149, 153 to 155 | none | none | 144, 145 |
+| Course checks and responses (days 44 to 46, 76 to 78, 156 to 160) | 157 | 46, 76 | 44 | 44 | 76, 156 | 157, 159 | 44, 45, 77, 156 | 158 | 158 | 77, 156 | 76, 156 | 44, 76 | 45, 76 | none | 44, 77 |
+
+Gaps: every one of the eight practices and seven crosscutting concepts has at least one day in a unit.
+
 ## Course-level checks
 
 Checks use new cases and task forms absent from the last two weeks. These are samples of named elements, not a claim to assess every dimension of every course code. Full coverage belongs to the unit assessments and their named portfolios. No course check re-scores a unit artifact or collects a practical/talk again. None of the check windows needs a recent one-to-one record; the observed unit records are not check evidence.

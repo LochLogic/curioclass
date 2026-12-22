@@ -149,6 +149,24 @@ These are the element-level teaching and assessment commitments from the dimensi
 
 The frame's cause-and-effect emphasis for conservation and patterns emphasis for material identification remain useful connections; their assigned crosscutting element is scale, proportion and quantity, explicitly taught through standard units. Nature-of-science work is reserved on day 15 for consistent natural patterns, days 21 and 31 for evidence changing explanations, and days 102 and 107 for empirical claims and repeated tests. Engineering builds on grade 4 testing but completes planned controlled testing here. The handoff retains unseen particles and conserved matter for grade 6, ecosystem matter and food energy for grade 7, and relative-distance and center-directed-gravity models for later middle school.
 
+## Practice and crosscutting concept coverage
+
+Each cell lists the course days on which students do the practice or reason with the concept, read from the section plans (field 1), the unit plans and days.csv as written; a label in passing does not count, and "none" means no day in that row is written to use it. Respond days count only where the plan says what students do. The course-level check and response days have their own row.
+
+Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Using Models; I, Planning and Carrying Out Investigations; D, Analyzing and Interpreting Data; Mth, Using Mathematics and Computational Thinking; E, Constructing Explanations and Designing Solutions; A, Engaging in Argument from Evidence; O, Obtaining, Evaluating, and Communicating Information. Crosscutting concepts: Pat, Patterns; CE, Cause and Effect; Sc, Scale, Proportion, and Quantity; Sys, Systems and System Models; EM, Energy and Matter; SF, Structure and Function; SC, Stability and Change.
+
+| Unit | Q | M | I | D | Mth | E | A | O | Pat | CE | Sc | Sys | EM | SF | SC |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1. Matter too small to see (days 1 to 17) | 1 | 1 to 7, 13, 15, 16 | 5, 8 to 13 | 14 | 8 to 11, 13, 15, 16 | 15 | 6, 14 | none | none | 1, 4 to 6, 12 to 14 | 1 to 11, 13, 15, 16 | none | none | none | none |
+| 2. Where a tree comes from (days 18 to 41) | 18 | 23, 24, 28 to 36, 38, 40, 41 | 20, 35, 37 | 18, 19, 21, 26, 37 | none | none | 21, 22, 25, 26, 39, 41 | none | none | none | none | 23, 28 to 33, 38, 40 | 18 to 22, 24, 26, 27, 29 to 31, 34 to 36, 38 to 41 | 20 | none |
+| 3. Mystery materials (days 45 to 61) | 45 | 52, 56 to 58 | 45 to 50, 53 to 56, 59, 60 | 49, 51, 57 | none | none | 57 | none | 45, 47 to 49, 51 | 52 to 57, 60 | 47, 49, 50, 59 | none | none | none | none |
+| 4. Earth and sky (days 62 to 81) | 62, 67 | 62 to 64, 66, 69, 72, 73, 77 | 67, 68 | 67, 68, 70, 71, 74, 79, 81 | none | 75, 78 | 65, 66, 76 to 78, 80, 81 | none | 67 to 74, 79 | 62 to 66, 80 | 75 to 78, 80 | none | none | none | none |
+| 5. Earth's systems and its water (days 85 to 99) | 85 | 85 to 91, 97 to 99 | 89 | none | 93 to 98 | 96, 97 | none | none | none | none | 92 to 98 | 85 to 91, 97 to 99 | none | none | none |
+| 6. Protecting water by design (days 100 to 117) | 100, 103 | 100, 102, 109 | 105 to 107, 110, 114, 116, 117 | 108, 111, 112, 116 | none | 104, 106, 109, 110 | none | 101, 102, 112, 113, 115, 117 | none | 100, 102, 112 | none | 100, 102, 109, 112, 113, 115, 116 | none | none | none |
+| Course checks and responses (days 42 to 44, 82 to 84, 118 to 120) | none | 42, 118 | 82, 119 | 83 | 42, 118 | none | 43, 83 | 119 | 83 | 82 | 42, 82, 83, 118 | 118 to 120 | 43 | none | none |
+
+Gaps: no unit has a day for Stability and Change; every other practice and concept has at least one. The thinnest: Structure and Function (day 20).
+
 ## Materials, tools and continuing records
 
 The CSV lists physical supplies and a hazard/control decision for every day that uses them. `none` means the materials were weighed and no hazard identified, chiefly printed records and paper models. Ordinary pencil-and-paper explanation days need no supply entry. No built digital tool is assumed: `tools` is empty because this sequence uses physical models and printed evidence. The six frame simulation ideas remain unit-plan tool choices to list later, with the same printed-data path; their availability is not a prerequisite for any numbered day.
