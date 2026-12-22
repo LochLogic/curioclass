@@ -72,7 +72,7 @@ and the research page wording were corrected on 2026-12-21; check them, do not r
    Make it build or fetch every tool, print "scanned N of M" and fail when N is short. Keep one bad tool as a permanent
    test. Apply the same rule to each check in `scripts/gate.py`: a check that looked at nothing fails.
 2. CSV rows with more cells than the header fail in `scripts/rows.py check`. Fix the 5 known rows by reading each one.
-3. Backlog section B in docs/reviews/post-burn-backlog-2026-12-21.md, in this order: B1, B2, B3, B6, B15, then the rest.
+3. Backlog section B in docs/reviews/post-burn-backlog-2026-12-21.md, B1, B2, B3, B6 and B15 are done (2026-12-21); do the rest.
    B1 has a fix on branch `claude/lane-runner-reads` (9af01c5b6): review it first.
 4. Move the item-to-plan wording check (backlog E2) and the error-letter check (E9) into `scripts/plan.py` as notes, not
    failures, and report how many each finds.

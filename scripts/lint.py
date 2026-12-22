@@ -159,6 +159,9 @@ def never(files):
             for f in files for r in [homes.row_of(f)] if r and r['kind'] in ('never-touch', 'state')]
 
 
+LOST_QUOTE = re.compile(r'(?:^|[\s(|])\?(?=[A-Za-z])')     # a curly quote saved as "?" by a Codex shell write (B15)
+
+
 def style_text(where, text):
     """Style lines for one file, one per kind with its count, so an edit that only moves lines
     changes nothing, and one more hit changes the count (a new line for the gate compare)."""
@@ -170,6 +173,8 @@ def style_text(where, text):
         if re.search(r'\bCurio\b(?! Class)', ln):
             found.append('"Curio" not followed by " Class"')
         bare = QUOTED.sub(' ', re.sub(r'`[^`]*`|\]\([^)]*\)|https?://\S+', ' ', ln))
+        if LOST_QUOTE.search(bare):
+            found.append('quote mark lost to "?"')
         found += ['UK spelling "%s"' % m.group(0).lower() for m in UK.finditer(bare) if not proper_name(bare, m)]
         for k in found:
             n, first = hits.get(k, (0, i))
