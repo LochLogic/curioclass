@@ -174,8 +174,6 @@ s03-X34a,The map alone describes supply everywhere.,,,O,Give a private cue for t
 s03-X34b,The report covers every home.,,,O,Give a private cue for this error only. Accept other supported wording.
 s03-X35a,Post a slogan because that proves savings.,,,H,Give a private cue for this error only. Accept other supported wording.
 s03-X35b,Displaying a slogan proves water was saved.,,,H,Give a private cue for this error only. Accept other supported wording.
-s03-X36a,The inbox entry proves better supply.,,,H,Give a private cue for this error only. Accept other supported wording.
-s03-X36b,The inbox entry.,,,H,Give a private cue for this error only. Accept other supported wording.
 s03-X38,The answer is different.,,,,Give a private cue for this error only. Accept other supported wording.
 s03-X55a,Everyone now has service.,,,O,Give a private cue for this error only. Accept other supported wording.
 s03-X55a,Our message proves we improved supply.,,,H,Give a private cue for this error only. Accept other supported wording.
@@ -582,3 +580,118 @@ s05-P67-7,"If no meal is recorded, nobody ate.",,,AH,Credit no. Silence cannot e
 s05-P67-8,The royal feast shows what all families ate then.,,,V,Accept a specific missing perspective bounded by the royal scene and the later date of the house.
 s05-P68-1,The river does everything once the channel is open.,,,B,Ask who keeps the channel open.
 s05-P70-1,The digger observed a family cooking supper.,,,x,Ask what was in the ground. The cooking is an inference.
+sC-E71-1,"From left to right, 3500 BCE, 4500 BCE, 500 CE and 1500 CE.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-E71-2,The four letters are spaced evenly along the line.,,,B,Use only for this misconception. Credit supported alternatives.
+sC-E71-3,"Event D, because 518 is smaller than 1275.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-E71-4,Event A is in the 8th century. Event D is in the 5th century.,,,F,Use only for this misconception. Credit supported alternatives.
+sC-E71-5,"Seven years, because 4 and 3 make 7.",,,C,Use only for this misconception. Credit supported alternatives.
+sC-E71-6,500 CE and 700 CE.,,,D,Use only for this misconception. Credit supported alternatives.
+sC-E71-7,It means that he began to rule in exactly 1275 BCE.,,,G,Use only for this misconception. Credit supported alternatives.
+sC-E71-8,Yes. An era is the same as a century.,,,E,Use only for this misconception. Credit supported alternatives.
+sC-E71-9,"It is at the top, above Mali.",,,H,Use only for this misconception. Credit supported alternatives.
+sC-E71-10,P is on an oil and gas field.,,,J,Use only for this misconception. Credit supported alternatives.
+sC-E71-11,"There is soil, rain and oil in Algeria.",,,L,Use only for this misconception. Credit supported alternatives.
+sC-E71-12,"The student is right, because a desert has no water.",,,I,Use only for this misconception. Credit supported alternatives.
+sC-E71-13,"Yes. Oil brings money, so most people live next to it.",,,J,Use only for this misconception. Credit supported alternatives.
+sC-E71-14,Yes. The sea has plenty of water.,,,K,Use only for this misconception. Credit supported alternatives.
+sC-E71-15,"Teaching, anywhere, nothing.",,,L,Use only for this misconception. Credit supported alternatives.
+sC-E72-1,"Food surplus, 2, wet land.",,,P,Use only for this misconception. Credit supported alternatives.
+sC-E72-2,Record keeping. They did not have any.,,,Q,Use only for this misconception. Credit supported alternatives.
+sC-E72-3,They cannot learn any more.,,,Q,Use only for this misconception. Credit supported alternatives.
+sC-E72-4,Yes. People without writing cannot know much.,,,M,Use only for this misconception. Credit supported alternatives.
+sC-E72-5,"Yes. There was a lot of rice, so everyone had plenty.",,,O,Use only for this misconception. Credit supported alternatives.
+sC-E72-6,Yes. More traits means a better people.,,,N,Use only for this misconception. Credit supported alternatives.
+sC-E72-7,"L. W. King, in 1900.",,,T,Use only for this misconception. Credit supported alternatives.
+sC-E72-8,Nobody.,,,U,Use only for this misconception. Credit supported alternatives.
+sC-E72-9,He dug a canal.,,,U,Use only for this misconception. Credit supported alternatives.
+sC-E72-10,The canal was good and everybody was happy.,,,T,Use only for this misconception. Credit supported alternatives.
+sC-E72-11,"It tells us everything, because the king wrote it.",,,R,Use only for this misconception. Credit supported alternatives.
+sC-E72-12,The same inscription again.,,,R,Use only for this misconception. Credit supported alternatives.
+sC-E72-13,Yes. A source with an opinion tells us nothing.,,,S,Use only for this misconception. Credit supported alternatives.
+sC-P73-1,"Nothing, because nobody paid money.",,,x,Ask what the group or the town still does without.
+sC-P73-2,"The gate, the bridge and then the well.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-P73-3,"The desert, because copper is worth more.",,,J,Use only for this misconception. Credit supported alternatives.
+sC-X73,"The inn, because 205 is smaller.",,,A,Use only for this misconception. Credit supported alternatives.
+sC-X73b,"The hill, because everyone wants gold.",,,J,Use only for this misconception. Credit supported alternatives.
+sC-P74-1,No. Only people who stay in one place produce food.,,,x,Ask what people can get from a goat.
+sC-P74-2,"Social classes, because there are houses.",,,P,Use only for this misconception. Credit supported alternatives.
+sC-P74-3,It shows that everyone loved the park.,,,R,Use only for this misconception. Credit supported alternatives.
+sC-X74,Yes. Only a full-time weaver could make cloth.,,,O,Use only for this misconception. Credit supported alternatives.
+sC-X74b,I fixed it.,,,T,Use only for this misconception. Credit supported alternatives.
+s06-X75,The Red Sea is between Greece and Asia Minor.,,,A,Use only for this misconception. Credit supported alternatives.
+s06-X75,Phoenicia is on the mainland of Greece.,,,R,Use only for this misconception. Credit supported alternatives.
+s06-P75-2,The name on the jar proves that it sailed from Tyre.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-P75-2,Baalay wrote the name.,,,Q,Use only for this misconception. Credit supported alternatives.
+s06-X76,"This coast has clay and olives, so it will always be rich.",,,B,Use only for this misconception. Credit supported alternatives.
+s06-X76,"The grain port buys the oil, so the Phoenicians rule it.",,,W,Use only for this misconception. Credit supported alternatives.
+s06-X76,They trade because there is a route.,,,T,Use only for this misconception. Credit supported alternatives.
+s06-X76,The grain port has the same clay and olives.,,,S,Use only for this misconception. Credit supported alternatives.
+s06-P76-3,The harbor made them rich without any work.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-X77,The trader only sells.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-X77,The lender sells the timber.,,,U,Use only for this misconception. Credit supported alternatives.
+s06-X77,The trader can keep the loan money.,,,J,Use only for this misconception. Credit supported alternatives.
+s06-P77-1,The voyage.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-P77-2,Dov is the seller both times.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-P77-3,Nobody pays Mika back after a poor sale.,,,J,Use only for this misconception. Credit supported alternatives.
+s06-X78,A good harbor means the merchant controls the trade.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-X78,Silver takes away every cost.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-X78,Saved silver will always buy the same number of tools.,,,L,Use only for this misconception. Credit supported alternatives.
+s06-P78-2,Paying 12 coins at East ends every cost.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-P78-3,No. Coins ended credit.,,,D,Use only for this misconception. Credit supported alternatives.
+s06-X79,"Yes, because a new idea always makes a profit.",,,E,Use only for this misconception. Credit supported alternatives.
+s06-X79,The merchant and the crew only risk money.,,,M,Use only for this misconception. Credit supported alternatives.
+s06-X79,"The crew chose this job, so they were free.",,,I,Use only for this misconception. Credit supported alternatives.
+s06-X79,The merchant gave up the steering gear.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-P79-1,The voyage.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-P79-2,Yes. Every person with a job was free.,,,I,Use only for this misconception. Credit supported alternatives.
+s06-P79-3,Everyone who worked with dye got rich.,,,E,Use only for this misconception. Credit supported alternatives.
+s06-X80,The bird is only a picture.,,,F,Use only for this misconception. Credit supported alternatives.
+s06-X80,Phoenicians did not say vowels.,,,N,Use only for this misconception. Credit supported alternatives.
+s06-X80,Everyone could read the letters.,,,P,Use only for this misconception. Credit supported alternatives.
+s06-X80,The letters were the first writing.,,,G,Use only for this misconception. Credit supported alternatives.
+s06-P80-2,"All the signs are only pictures, so shape is enough.",,,F,Use only for this misconception. Credit supported alternatives.
+s06-X81,Latin writers copied Phoenician letters exactly.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-X81,"The label looks Phoenician, so a Phoenician wrote it.",,,Q,Use only for this misconception. Credit supported alternatives.
+s06-P81-1,The word has no vowel.,,,N,Use only for this misconception. Credit supported alternatives.
+s06-P81-2,The jar proves that Baalay sailed to Cyprus.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-P81-2,Baalay wrote the label.,,,Q,Use only for this misconception. Credit supported alternatives.
+s06-W82,The jar proves that this ship sailed to Greece.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-X82,"The coast has seawater, so it was sure to be rich.",,,B,Use only for this misconception. Credit supported alternatives.
+s06-X82,The inland buyers copied the orders exactly.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-X82,By 600 BCE everyone could read.,,,V,Use only for this misconception. Credit supported alternatives.
+s06-E1,B is between Africa and Arabia.,,,A,Use only for this misconception. Credit supported alternatives.
+s06-E1,A is on the mainland of Greece.,,,R,Use only for this misconception. Credit supported alternatives.
+s06-E2-1,Harbors made them rich.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-E2-2,The sea did it all.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-E2-3,Nothing. They ruled every port.,,,W,Use only for this misconception. Credit supported alternatives.
+s06-E3-1,The merchant is the seller in every row.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-E3-1,"Loan, the lender sells jars.",,,U,Use only for this misconception. Credit supported alternatives.
+s06-E3-2,The merchant only sells jars.,,,C,Use only for this misconception. Credit supported alternatives.
+s06-E3-3,Neither one matters. A loan is a gift.,,,J,Use only for this misconception. Credit supported alternatives.
+s06-E4-1,It makes everything free.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-E4-2,None.,,,K,Use only for this misconception. Credit supported alternatives.
+s06-E4-3,It will always buy the same amount.,,,L,Use only for this misconception. Credit supported alternatives.
+s06-E4-4,a is F. Coins began trade.,,,D,Use only for this misconception. Credit supported alternatives.
+s06-E4-4,b is T. Coins ended swapping.,,,D,Use only for this misconception. Credit supported alternatives.
+s06-E5-1,"b is N, because the trial is sure to make money.",,,E,Use only for this misconception. Credit supported alternatives.
+s06-E5-2,A better container always makes a profit.,,,E,Use only for this misconception. Credit supported alternatives.
+s06-E5-3,The trial.,,,X,Use only for this misconception. Credit supported alternatives.
+s06-E5-4,Both only risk money.,,,M,Use only for this misconception. Credit supported alternatives.
+s06-E5-5,"Yes. They had jobs, so they were free.",,,I,Use only for this misconception. Credit supported alternatives.
+s06-E6-1,The cedar and shellfish reach buyers with no work.,,,B,Use only for this misconception. Credit supported alternatives.
+s06-E6-2,Both coasts have the same things.,,,S,Use only for this misconception. Credit supported alternatives.
+s06-E6-2,Because the lines go both ways.,,,T,Use only for this misconception. Credit supported alternatives.
+s06-E7-1,"2 is a drawing, not writing.",,,F,Use only for this misconception. Credit supported alternatives.
+s06-E7-2,"Sign for a sound, model 3 only.",,,F,Use only for this misconception. Credit supported alternatives.
+s06-E7-4,Nobody changed them. Latin writers copied them.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-E7-5,Everyone could read the letters.,,,P,Use only for this misconception. Credit supported alternatives.
+s06-E7-6,a is F. They had no vowels.,,,N,Use only for this misconception. Credit supported alternatives.
+s06-E7-6,b is T. Phoenicians began writing.,,,G,Use only for this misconception. Credit supported alternatives.
+s06-E8-2,The bowl sailed on every line of Map R.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-E8-3,Nothing. Everyone copied the visitors.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-E8-4,They copied the letters exactly.,,,O,Use only for this misconception. Credit supported alternatives.
+s06-E8-5,a is yes.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-E8-5,c is yes.,,,V,Use only for this misconception. Credit supported alternatives.
+s03-X36a,The inbox entry proves better supply.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X36b,The inbox entry.,,,H,Give a private cue for this error only. Accept other supported wording.
+s06-E8-1,b is T. A Phoenician trader wrote it.,,,Q,Use only for this misconception. Credit supported alternatives.

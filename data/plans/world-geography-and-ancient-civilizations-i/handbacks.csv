@@ -234,3 +234,75 @@ from_day,to_day,what,where,minutes,error,note
 70,71,s05-X70,opening,0,AH,File at close on 70. Deliver privately before 71 without lesson time.
 70,71,s05-X70b,opening,0,V,File at close on 70. Deliver privately before 71 without lesson time.
 67,68,s05-P67-3,own,0,V,File written feedback in the folder before day 68. Contrast and scope recorded separately from the exit. No additional class time.
+71,73,sC-E71-1,Return,5,A,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-2,Return,0,B,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-3,Return,0,A,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-4,Return,0,F,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-5,Return,0,C,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-6,Return,0,D,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-7,Return,0,G,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-8,Return,0,E,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-9,Return,0,H,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-10,Return,0,J,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-11,Return,0,L,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-12,Return,0,I,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-13,Return,0,J,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-14,Return,0,K,All papers go back together in one five-minute part. Each student repairs one letter.
+71,73,sC-E71-15,Return,0,L,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-1,Return,5,P,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-2,Return,0,Q,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-3,Return,0,Q,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-4,Return,0,M,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-5,Return,0,O,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-6,Return,0,N,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-7,Return,0,T,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-8,Return,0,U,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-9,Return,0,U,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-10,Return,0,T,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-11,Return,0,R,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-12,Return,0,R,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-13,Return,0,S,All papers go back together in one five-minute part. Each student repairs one letter.
+73,74,sC-X73,opening,0,A,In the folder with a note before class. No lesson time.
+73,74,sC-X73b,opening,0,J,In the folder with a note before class. No lesson time.
+74,75,sC-X74,opening,0,O,In the folder with a note before class. No lesson time.
+74,75,sC-X74b,opening,0,T,In the folder with a note before class. No lesson time.
+75,76,s06-X75,own,5,A,Private contrast and independent retry.
+76,77,s06-X76,own,5,B,Private contrast and independent retry.
+77,78,s06-X77,own,5,C,Private contrast and independent retry.
+78,79,s06-X78,own,5,B,Private contrast and independent retry.
+79,80,s06-X79,own,5,E,Private contrast and independent retry.
+80,81,s06-X80,own,5,F,Private contrast and independent retry.
+81,82,s06-X81,own,5,O,Private contrast and independent retry.
+82,84,s06-W82,Return,0,H,Returned inside the unit repair. Meet one priority.
+82,84,s06-X82,Return,0,B,Returned inside the unit repair. Meet one priority.
+83,84,s06-E1,Return,1,A,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E2-1,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E2-2,Return,1,B,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E2-3,Return,1,W,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E3-1,Return,1,C,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E3-2,Return,0,C,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E3-3,Return,0,J,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-1,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-2,Return,0,K,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-3,Return,0,L,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E4-4,Return,0,D,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-1,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-2,Return,0,E,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-3,Return,0,X,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-4,Return,0,M,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E5-5,Return,0,I,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E6-1,Return,0,B,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E6-2,Return,0,S,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-1,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-2,Return,0,F,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-3,Return,0,,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-4,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-5,Return,0,P,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E7-6,Return,0,G,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-1,Return,0,Q,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-2,Return,0,H,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-3,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-4,Return,0,O,Return together in five minutes. Repair one priority in parallel.
+83,84,s06-E8-5,Return,0,H,Return together in five minutes. Repair one priority in parallel.
+84,85,s06-X84,opening,0,,Read after class. Keep the open question for unit 7.
+84,85,s06-X84b,opening,0,,Read after class. Keep the open question for unit 7.
