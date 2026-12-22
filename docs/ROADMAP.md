@@ -176,7 +176,7 @@ Detail: docs/SITE.md and docs/SITE-DESIGN.md. Live but not marketed. Marketing h
 curriculum is written and at least 75 percent of the instruments the written days name (data/instruments.csv) are built. Course and unit pages are built but hidden until a course is finished.
 
 - **First course live:** science K to 3, on Cory's word, noindex until all curriculum is written.
-- **Any time:** the www redirect, dark mode, a request page for teachers.
+- **Any time:** dark mode, a request page for teachers.
 - **Before launch:** the credits and attribution wording, with one full credits list in one place (later.csv L21;
   Lemay asked for a recommendation across the structure), the Front Office banner and noindex (L70), and whether to
   publish a year-at-a-glance page per grade (L18).

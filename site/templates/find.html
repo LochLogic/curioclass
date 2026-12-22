@@ -44,7 +44,7 @@
     <p class="hint">Each subject page runs from kindergarten to 12th grade.</p>
     <div class="find-subjects">
       {% for sid, s in subjects.items() %}
-      <a href="/subjects/{{ sid }}/" style="--c:var(--{{ s.color }})"><b>{{ s.label }}</b><span>{{ s.covers }}</span><span class="n" >{{ subject_total[sid] }} tools</span></a>
+      <a href="/subjects/{{ sid }}/" style="--c:var(--{{ s.color }})"><b>{{ s.label }}</b><span>{{ s.covers }}</span><span class="n" >{{ subject_total[sid] }}</span></a>
       {% endfor %}
     </div>
   </section>
