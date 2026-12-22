@@ -19,6 +19,8 @@ teacher_note: For tactile copies, outline equal boxes with raised lines. Keep le
 <line x1="174" y1="8" x2="174" y2="48" stroke="#111" stroke-width="1.3"/>
 </svg>
 
+One part shows ___________. All parts show ___________.
+
 **Card B**
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 58" role="img" aria-label="Tape with five equal parts" style="display:block;width:100%;max-width:7in;height:auto" font-family="sans-serif" font-size="16">
@@ -28,6 +30,8 @@ teacher_note: For tactile copies, outline equal boxes with raised lines. Keep le
 <line x1="174" y1="8" x2="174" y2="48" stroke="#111" stroke-width="1.3"/>
 <line x1="228" y1="8" x2="228" y2="48" stroke="#111" stroke-width="1.3"/>
 </svg>
+
+One part shows ___________. All parts show ___________.
 
 **Card C**
 

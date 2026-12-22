@@ -9,6 +9,10 @@ credit: ours
 
 *invented for practice*
 
+One cart holds eleven sleeves of five pieces. The other has two more full sleeves.
+
+Each full sleeve holds the same number of pieces.
+
 | Cart | Sleeves | Pieces in each sleeve | Total pieces |
 | :-- | :-- | :-- | :-- |
 | First | | | |
