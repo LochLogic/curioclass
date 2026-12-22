@@ -154,6 +154,11 @@ The open work is data/plans/later.csv and docs/HANDOFF.md "Next steps". The pipe
   Claude's final reads on file are then carried as final (`chain.py carry`). A frame or scope
   read before the switch is carried only when git shows the read saw its parent's text as it stands; the rest wait
   for a read (2026-12-08: the frames and scopes of health K to 2, PE K to 2 and SEL 3 to 5).
+  In the side subjects (computer science, health and PE, library, SEL, ELD, CTE; not arts) a Codex pass counts as
+  final: `chain.py carry --codex --course <course>` writes a final row of kind `codex` whose reader line says
+  "Codex pass counted as final, not a Claude read", so it is never shown as Claude's; a Claude read on file that was
+  never marked final is carried the same way as kind `carried`. Claude sample-reads each side subject later
+  (later.csv L220).
 - **The lock.** A layer may change only while every layer above it is green in the chain: stamped (above) and read
   against the parent's text as it stands. The gate's "Course chain lock" step fails a pull request (or a push to main)
   that reaches below a layer that is not green. The label `chain-override` turns that into a report: the owner's
