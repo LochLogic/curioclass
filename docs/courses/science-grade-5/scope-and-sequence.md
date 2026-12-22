@@ -161,11 +161,11 @@ Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Usi
 | 2. Where a tree comes from (days 18 to 41) | 18 | 23, 24, 28 to 36, 38, 40, 41 | 20, 35, 37 | 18, 19, 21, 26, 37 | none | none | 21, 22, 25, 26, 39, 41 | none | none | none | none | 23, 28 to 33, 38, 40 | 18 to 22, 24, 26, 27, 29 to 31, 34 to 36, 38 to 41 | 20 | none |
 | 3. Mystery materials (days 45 to 61) | 45 | 52, 56 to 58 | 45 to 50, 53 to 56, 59, 60 | 49, 51, 57 | none | none | 57 | none | 45, 47 to 49, 51 | 52 to 57, 60 | 47, 49, 50, 59 | none | none | none | none |
 | 4. Earth and sky (days 62 to 81) | 62, 67 | 62 to 64, 66, 69, 72, 73, 77 | 67, 68 | 67, 68, 70, 71, 74, 79, 81 | none | 75, 78 | 65, 66, 76 to 78, 80, 81 | none | 67 to 74, 79 | 62 to 66, 80 | 75 to 78, 80 | none | none | none | none |
-| 5. Earth's systems and its water (days 85 to 99) | 85 | 85 to 91, 97 to 99 | 89 | none | 93 to 98 | 96, 97 | none | none | none | none | 92 to 98 | 85 to 91, 97 to 99 | none | none | none |
+| 5. Earth's systems and its water (days 85 to 99) | 85 | 85 to 91, 97 to 99 | 89 | none | 93 to 98 | 96, 97 | none | none | none | none | 92 to 98 | 85 to 91, 97 to 99 | none | none | 89 |
 | 6. Protecting water by design (days 100 to 117) | 100, 103 | 100, 102, 109 | 105 to 107, 110, 114, 116, 117 | 108, 111, 112, 116 | none | 104, 106, 109, 110 | none | 101, 102, 112, 113, 115, 117 | none | 100, 102, 112 | none | 100, 102, 109, 112, 113, 115, 116 | none | none | none |
 | Course checks and responses (days 42 to 44, 82 to 84, 118 to 120) | none | 42, 118 | 82, 119 | 83 | 42, 118 | none | 43, 83 | 119 | 83 | 82 | 42, 82, 83, 118 | 118 to 120 | 43 | none | none |
 
-Gaps: no unit has a day for Stability and Change; every other practice and concept has at least one. The thinnest: Structure and Function (day 20).
+Gaps: none; every practice and concept has at least one day. The thinnest: Structure and Function (day 20); Stability and Change (day 89).
 
 ## Materials, tools and continuing records
 
