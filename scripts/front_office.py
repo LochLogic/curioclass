@@ -184,10 +184,10 @@ def stage(st, shown):
 
 def tidy_docs(docdir, course, have):
     """After course_docs has written a course: take out the plans of held sections (data/plans/holds.csv; their days
-    were never passed in), and in K to 2 take the "Invented for practice" label off each day's student page."""
+    were never passed in), and in K to 2 and math take the "Invented for practice" label off each day's student page."""
     slug, off = course['slug'], day_pages.held(course['slug'])
-    young = all(g in ('K', '1', '2') for g in cp.band_grades(course['grade']))
-    if not (off or young):
+    quiet = practice_label.teacher_only(slug, 0 if all(g in ('K', '1', '2') for g in cp.band_grades(course['grade'])) else None)
+    if not (off or quiet):
         return
     for n, u in have['units'].items():
         p = docdir / slug / ('u%02d.json' % n)
@@ -198,7 +198,7 @@ def tidy_docs(docdir, course, have):
         for sid in off & set(doc['sections']):
             del doc['sections'][sid]
             u['sections'].remove(sid)
-        for d in doc['days'].values() if young else ():
+        for d in doc['days'].values() if quiet else ():
             teach, mark, child = d['h'].partition('<h2>Student page</h2>')
             d['h'] = teach + mark + practice_label.strip(child)
         new = json.dumps(doc, ensure_ascii=False, separators=(',', ':'))

@@ -1,17 +1,19 @@
-"""The "Invented for practice" label on made-up cases, kept to teacher pages in kindergarten to grade 2.
+"""The "Invented for practice" label on made-up cases, kept to teacher pages in kindergarten to grade 2 and in math.
 
 A child of five to eight does not need the label printed on the page: the teacher says it, and the teacher page shows
 it. The source files keep the label. The builds take it off the pages children see:
 
-    lesson.py put()          the student, large print, exit and display files of a K to 2 course
+    lesson.py put()          the student, large print, exit and display files of those courses
     lesson.py header_table() the teacher page names each page the label came off ("Invented for practice" row)
-    front_office.py          the student page part of a K to 2 day document
+    front_office.py          the student page part of those courses' day documents
 
 Only the label itself goes. A direction to an adult that quotes it (Say "Invented for practice.") stays as written.
-Grades 3 and up are not changed.
+In math of any grade the label goes too: every story problem is made up and nothing turns on it. The other courses of
+grades 3 and up keep it, because there a student weighs a source, a data table or a map as evidence, and pages mix real
+figures with invented ones.
 
     python -X utf8 scripts/practice_label.py --self-test
-    python -X utf8 scripts/practice_label.py list          files that print the label, by course, grades 3 and up last
+    python -X utf8 scripts/practice_label.py list          files that print the label, by course, those that keep it last
 """
 import re
 import sys
@@ -37,6 +39,9 @@ STEPS = [
 # the label as its own sentence, or opening one: "Invented for practice. A caption says", "Invented for practice: a club"
 LEAD = re.compile(r'(?<![%s])(?<!quot;)(?<!the words )I%s\s*(?:[.:,]\s*|(?=<|$))(?![%s])([a-z]?)' % (QUOTE, CORE[1:], QUOTE))
 
+# the words a hover or a screen reader gives for a picture or a blank: title="Invented for practice. Share 54 cards"
+SPOKEN = re.compile(r'((?:title|alt|aria-label)=")%s\s*(?:[.:,]\s*|(?="))([a-z]?)' % CORE, re.I)
+
 
 def strip(text):
     """The page's HTML without the label. Text with no label comes back unchanged."""
@@ -44,6 +49,7 @@ def strip(text):
         return text
     for rx, to in STEPS:
         text = rx.sub(to, text)
+    text = SPOKEN.sub(lambda m: m[1] + m[2].upper(), text)
     text = LEAD.sub(lambda m: GONE + m[1].upper(), text)
     while WRAP.search(text):   # an element that held only the label goes with it
         text = WRAP.sub(GONE, text)
@@ -55,9 +61,14 @@ def young(grade):
     return grade is not None and grade <= 2
 
 
-def child_page(path, text, grade):
-    """What put() writes: a child's page of a K to 2 course loses the label, anything else is unchanged."""
-    return strip(text) if CHILD_FILE.search(Path(path).name) and young(grade) else text
+def teacher_only(course, grade):
+    """Does this course (its slug or folder name) keep the label to teacher pages?"""
+    return young(grade) or bool(re.match(r'math-|algebra-|geometry|precalculus|pre-calculus|statistics|calculus', course))
+
+
+def child_page(path, text, grade, course=''):
+    """What put() writes: a child's page of a K to 2 or math course loses the label, anything else is unchanged."""
+    return strip(text) if CHILD_FILE.search(Path(path).name) and teacher_only(course, grade) else text
 
 
 def self_test():
@@ -77,6 +88,7 @@ def self_test():
         ('<p>Say "Invented for practice." Begin.</p>', '<p>Say "Invented for practice." Begin.</p>'),
         ('<p>Say “Invented for practice” first.</p>', '<p>Say “Invented for practice” first.</p>'),
         ('<p>Say &quot;Invented for practice.&quot; Begin.</p>', '<p>Say &quot;Invented for practice.&quot; Begin.</p>'),
+        ('<span title="Invented for practice. share 5 cards">x</span>', '<span title="Share 5 cards">x</span>'),
         ('<p></p><p>No label here.</p>', '<p></p><p>No label here.</p>'),
         ('<p>Invented for practice.</p><p>A <span class="blank"></span></p>', '<p>A <span class="blank"></span></p>'),
     ]:
@@ -85,7 +97,9 @@ def self_test():
     assert child_page('d001-student.html', page, 0) == '<p>Go.</p>'
     assert child_page('d001-exit.html', page, 2) == '<p>Go.</p>'
     for name, g in [('d001-teacher.html', 0), ('d001-key.html', 1), ('d001-student.html', 3), ('d001-student.html', None)]:
-        assert child_page(name, page, g) == page, (name, g)
+        assert child_page(name, page, g, 'science-grade-3') == page, (name, g)
+    assert child_page('d001-student.html', page, 3, 'math-grade-3') == '<p>Go.</p>'
+    assert child_page('d001-teacher.html', page, 3, 'math-grade-3') == page
     print('practice_label.py self-test: ok')
     return 0
 
@@ -96,8 +110,8 @@ def listing():
     for p in sorted((ROOT / 'courses').glob('*/u*/*.md')):
         if ANY.search(p.read_text(encoding='utf-8')):
             rows.setdefault(p.parent.parent.name, []).append(p)
-    for c in sorted(rows, key=lambda c: (not young(lesson.grade(c)), c)):
-        print('%-50s %5d files%s' % (c, len(rows[c]), ' (off child pages)' if young(lesson.grade(c)) else ''))
+    for c in sorted(rows, key=lambda c: (not teacher_only(c, lesson.grade(c)), c)):
+        print('%-50s %5d files%s' % (c, len(rows[c]), ' (off child pages)' if teacher_only(c, lesson.grade(c)) else ''))
     print(sum(map(len, rows.values())), 'files')
     return 0
 

@@ -195,8 +195,9 @@ def piece_notes(d):
 
 
 def made_up(d):
-    """K to 2: the children's pages of this day whose "Invented for practice" label the build takes off (practice_label)."""
-    if not practice_label.young(grade(d['path'].parent.parent.name)):
+    """K to 2 and math: the children's pages of this day whose "Invented for practice" label the build takes off (practice_label)."""
+    course = d['path'].parent.parent.name
+    if not practice_label.teacher_only(course, grade(course)):
         return []
     out = ['the student page'] if practice_label.ANY.search(d['student'] + d.get('asks', '')) else []
     for x in leans(d):
@@ -1110,8 +1111,9 @@ def nkey(i):
 def put(path, text, encoding='utf-8'):
     """Write a built file only when its text changed, so an unchanged page keeps its date and its PDF is not
     printed again."""
-    if practice_label.CHILD_FILE.search(path.name):   # K to 2: the "Invented for practice" label is the teacher's (J5)
-        text = practice_label.child_page(path, text, grade(path.parent.parent.name))
+    if practice_label.CHILD_FILE.search(path.name):   # the "Invented for practice" label is the teacher's
+        course = path.parent.parent.name
+        text = practice_label.child_page(path, text, grade(course), course)
     if not (path.exists() and path.read_text(encoding=encoding) == text):
         path.write_text(text, encoding=encoding)
 
