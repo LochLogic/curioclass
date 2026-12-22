@@ -12,6 +12,7 @@ days: spring screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 Malik had agreed to turn the pages of music for his aunt because the job sounded wonderfully simple. During rehearsal she would nod when she reached the bottom of a page. He would lift the corner carefully and turn it over.
 
 On the evening of the performance, however, the piano stood beside an open window. A breeze carried the smell of freshly cut grass into the room. It lifted the first page before his aunt had played a single note.
@@ -23,6 +24,7 @@ Halfway through the opening piece, a stronger breeze lifted several pages togeth
 When the last notes faded, his aunt remained seated and raised one eyebrow. Malik knew that look from the dinner table. She was trying to hide a smile.
 
 He rose from his chair and walked the short distance to the window. It closed with a satisfying click. Someone in the audience began to clap. This time his aunt made no attempt to hide her smile.
+<!-- reading-text:end -->
 
 ## Sources
 

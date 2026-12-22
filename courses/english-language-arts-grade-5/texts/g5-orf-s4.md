@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 A class wants to find out which of two calendars is easier to read. One uses a different color for each event. The other uses small drawings to show what takes place each day. Both give the same information.
 
 At first the students plan to show each person the calendar with colors and ask them to locate the next music lesson. Then they will ask the same question using the page with drawings. A shorter search might mean that one design is clearer.
@@ -23,6 +24,7 @@ There is a problem with this plan. Anyone who remembers the date from the first 
 Instead, the class could sort the readers into two groups by drawing names from a bag. Each group would see just one design and answer the same set of questions. The size of the print, the distance from the page and the time allowed would remain the same for everyone.
 
 It would help to keep track of correct answers as well as search times. A design that leads to quick guesses might appear successful until the class checks how many of those guesses were wrong.
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 The manager of a theater wants to shorten the line at the ticket window. First she checks how long each person waits. She works out the average wait, but that one number can hide the very problem she hopes to solve.
 
 Think of two shows with just five guests each. On Friday, each guest waits four minutes. On Saturday, four people get their tickets right away. The last guest waits twenty minutes while the clerk hunts for a name on a long list.
@@ -23,6 +24,7 @@ Both nights have a total of twenty minutes of waiting. If we divide each total b
 The notes for each night tell us more. On Friday, one more clerk at the window might help several guests get their tickets sooner. On Saturday, the manager might look at how the names are listed and what would help a clerk find the right one.
 
 These examples show why it helps to keep a short note about anything unusual. A number tells the manager how long the final guest waited. A note about the missing name gives the staff a reason to check one step in the process before they change the whole system.
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 The kite had hung from the highest branch of the courtyard tree for nearly a month. Nobody seemed eager to claim it. Its long purple tail had twisted around the branches, and a string hung almost to the ground.
 
 Every morning on my way to rehearsal, I noticed a change. First the yellow paper faded to the color of butter. Then a corner folded back to show the thin wooden frame beneath it.
@@ -25,6 +26,7 @@ I knew the careful shading of my friend Luis. He rarely left home without a sket
 By Monday the envelope contained six different views, including one from inside the fountain. One artist had even drawn the scene as it might look in a shiny bike bell.
 
 When the manager returned the kite to its owner, we asked if the envelope could stay. It now hangs beside the entrance, where anyone can deliver a different view.
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

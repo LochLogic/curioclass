@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 Two players can enjoy this memory game with a single set of picture cards. You can make the cards from a sheet of thick paper. Fold the paper in half three times, then open it carefully and examine the lines. Tear along the lines to make eight cards.
 
 Draw a yellow star on the front of two cards and a silver moon on two more. Put a fish on each of the next two cards. Pick a shape for the last pair. Leave the backs of all the cards plain.
@@ -21,6 +22,7 @@ Mix the cards together and arrange them in two equal rows. Keep the pictures dow
 Now the other player gets a turn. Take turns until all the pairs are gone. Count the pairs in each pile to find out who has more.
 
 What if both players have two pairs? That is a tie. Mix up the cards and play again. This time you might find the fish on your first turn.
+<!-- reading-text:end -->
 
 ## Source
 

@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 A town has one large room for clubs to use at night. On Wednesdays a chess club needs tables for sixteen players, a choir needs space to rehearse, and a group of artists needs bright light for drawing. Each group has asked for an hour between six and eight.
 
 A plan based only on the number of chairs might put the choir beside the chess players. There is plenty of space for both groups, but the players need quiet while they consider their moves. The artists can work while people sing, provided that nobody blocks the windows or the lamps.
@@ -23,6 +24,7 @@ To build a useful schedule, list the needs that cannot be changed. The choir nee
 One plan gives the first hour to the artists and the choir. The chess club takes the second hour. That plan leaves no time to clear away the drawing materials, however.
 
 A closer look at the artists' routine offers a solution. They spend the last ten minutes by a wall where they discuss their work. If they finish clearing the tables before the discussion, the chess players can begin on time.
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

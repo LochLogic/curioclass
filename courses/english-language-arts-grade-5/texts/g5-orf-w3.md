@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 The envelope arrived on a Wednesday, addressed to the person who owned the golden coat. Since the coat belonged to the theater, the director handed me the letter. I was responsible for costumes that winter.
 
 Inside was a photograph of a girl wearing the coat on a stage I recognized. On the back, someone had written a question in careful pencil. Was the little pocket still there?
@@ -25,6 +26,7 @@ A narrow opening in the hem was just wide enough for two fingers. From it I pull
 That evening I wrote to the girl in the photograph. By then she must have been nearly as old as my grandmother. I traced the star at the bottom of the page and colored it with a yellow pencil.
 
 Before I sealed the envelope, I added a question of my own. Would she like to see the coat on stage again?
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

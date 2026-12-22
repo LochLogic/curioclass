@@ -14,6 +14,7 @@ rights_checked: "2026-12-21"
 glossary_panel: "route, noun, the path from one place to another. Reroute, verb, send along a different path."
 ---
 
+<!-- reading-text:start -->
 # The Star on the Box
 
 Imagine a book sale in a building with a hall downstairs and a loft upstairs. At the loading door, a volunteer named Sam has a stack of boxes to sort. Some have a star on the lid. Before Sam can send the boxes on their way, he has to decipher the mark. What does the star tell the crew?
@@ -25,3 +26,4 @@ A third box of books goes straight into the hall. Its lid is bare. Then a box of
 There's a way to test the other reading without waiting for another delivery. A seller in the hall needs tablecloths. The crew decides to reroute the box halfway up the stairs. Its new route takes it back down to the hall. Before the movers turn around, one of them rubs out the chalk star. Nobody has even lifted the lid.
 
 Sam can sort the next load. But there's a question he can't settle in this building. Does the star mean "loft" or just "upstairs"? The loft is the only room up there.
+<!-- reading-text:end -->

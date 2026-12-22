@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 By the time Suri reached the library, the great puzzle showed almost the whole night sky. An empty space near the center showed the brown surface of the table beneath it.
 
 The librarian handed her a small blue piece. “You began this puzzle in the fall, so I think you should finish it.”
@@ -31,6 +32,7 @@ Instead, she set it in the space without pressing it down. One edge stood up lik
 Twelve fingers reached across the sky. Some landed on the loose piece, and others settled on the stars around it. Together they pressed until the surface was smooth.
 
 For a moment nobody moved. Then one of the twins asked whether anyone knew where to find another puzzle.
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 A class is making a book of stories. The cover has several jobs to do. It gives the book a name, gives a hint about the tales inside and helps you spot the book again. A drawing that looks fine on a large poster may need some changes before it can do those jobs.
 
 Think of a book of mysteries set in an old hotel. A picture shows the whole building. A tiny man leans out of a window with a key in his hand. That key is the main clue in the first tale.
@@ -21,6 +22,7 @@ Think of a book of mysteries set in an old hotel. A picture shows the whole buil
 On a small cover, the man almost disappears. One solution is to show just the window and a narrow section of the wall. This leaves room for a larger hand holding a key. A reader can still tell that the scene takes place above the street if the picture includes the top of a nearby tree.
 
 To test the plan, make a copy the size of the finished book. Ask several readers to look at it briefly and describe what they remember. If every reader recalls the tree but no one recalls the key, the artist has learned something useful. A change in the position or color of the key might bring it to their attention.
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

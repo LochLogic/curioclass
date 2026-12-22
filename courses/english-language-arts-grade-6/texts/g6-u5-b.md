@@ -17,6 +17,7 @@ poem_words: 79
 source: "Curio Class original, unit 5, field 5, Form B"
 ---
 
+<!-- reading-text:start -->
 # The spaces
 
 **1.** At the window I began to record the rain tapping on the metal sill. I put a mark for each tap, leaving equal spaces between the marks. I liked my orderly row; my sister called it regimented. I thought its regular pattern would tell someone exactly what I had heard.
@@ -43,3 +44,4 @@ Now every gap can mean a pause,
 not just a step toward the door.
 
 *sill = window ledge*
+<!-- reading-text:end -->

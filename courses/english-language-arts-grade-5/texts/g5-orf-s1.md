@@ -14,6 +14,7 @@ rights_checked: 2026-12-20
 
 ## Student copy
 
+<!-- reading-text:start -->
 Each time guests came into the studio, my grandfather turned the unfinished portrait toward the wall. I thought he was keeping it a secret until the show. Yet everyone on our street knew whose face he was painting.
 
 My aunt had posed for him on six different afternoons. Each time she arrived, she took off her large glasses, smoothed her hair and settled into the straightest chair in the room. Within minutes she looked like a stranger.
@@ -27,6 +28,7 @@ Grandfather dropped his mixing stick. “Please stay exactly where you are.”
 The driver stood still on the step. My aunt explained that the request was probably meant for her.
 
 By the time I took the box to its owner, Grandfather had begun another portrait on a clean sheet of paper. This time my aunt was leaning forward, one eyebrow raised above her glasses. Even before he had drawn her mouth, I could almost hear her giving directions.
+<!-- reading-text:end -->
 
 ## Teacher scoring copy
 

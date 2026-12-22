@@ -13,6 +13,8 @@ rights_basis: "ours"
 rights_checked: "2026-12-21"
 ---
 
+<!-- reading-text:start -->
 # Keep the paper notice
 
 The council should keep paper notices as well as its device display. Both show the approved wording, but reach different visitors. In the invented market survey, four of ten visitors had no device with them. All four found the paper notice. Keeping paper therefore gives those visitors another way to read the rule. A notice is a doorway into the decision, not merely decoration. Once every rule is posted on paper, disputes will disappear forever. The council should retain paper and compare it with the signed wording each week.
+<!-- reading-text:end -->

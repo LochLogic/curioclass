@@ -17,6 +17,7 @@ poem_words: 79
 source: "Curio Class original, unit 5, field 5, Form A"
 ---
 
+<!-- reading-text:start -->
 # The arrow
 
 **1.** From the upstairs window, I watched rainwater collect in the courtyard. I drew its route toward the drain on a chart. My arrow was straight and precise. I liked that word better than fussy, which was what my brother called my tiny marks. A neat chart ought to make the water's next move easy to predict.
@@ -43,3 +44,4 @@ My chart will follow where I look;
 it cannot tell the rain to go.
 
 *hollow = low spot*
+<!-- reading-text:end -->

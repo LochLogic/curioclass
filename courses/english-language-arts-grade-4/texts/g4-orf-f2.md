@@ -12,6 +12,7 @@ days: fall screening or rotating cold read, once per child
 
 ## Student copy
 
+<!-- reading-text:start -->
 In one town, families can borrow games as well as books. A game may come back with a piece missing, even when the players have taken care of it. A small green tree can look like part of the rug. A wooden wheel can roll beneath a chair.
 
 How can the next group tell whether a game is ready to play? Inside each lid there is a picture of all the pieces. The picture shows them in rows, with the number of each kind printed beside the row. Players sort the pieces into the same groups before they begin.
@@ -21,6 +22,7 @@ A missing tree might seem like a good reason to close the box. Look again at the
 A missing card with printed rules is a different matter. Only that card tells a player what to do on a certain turn. The group puts a note in the box and chooses another game.
 
 At the end of the day, a helper reads the notes. Each game that needs a repair moves to a separate shelf until the missing part is found or replaced.
+<!-- reading-text:end -->
 
 ## Sources
 
