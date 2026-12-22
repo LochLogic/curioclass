@@ -649,9 +649,7 @@ s06-X80,The hand is only a picture.,,,F,Use only for this misconception. Credit 
 s06-X80,Phoenicians did not say vowels.,,,N,Use only for this misconception. Credit supported alternatives.
 s06-X80,Everyone could read the letters.,,,P,Use only for this misconception. Credit supported alternatives.
 s06-X80,The letters were the first writing.,,,G,Use only for this misconception. Credit supported alternatives.
-s06-P80-2,"All the signs are only pictures, so shape is enough.",,,F,Use only for this misconception. Credit supported alternatives.
 s06-X81,Latin writers copied Phoenician letters exactly.,,,O,Use only for this misconception. Credit supported alternatives.
-s06-X81,"The label looks Phoenician, so a Phoenician wrote it.",,,Q,Use only for this misconception. Credit supported alternatives.
 s06-P81-1,The word has no vowel.,,,N,Use only for this misconception. Credit supported alternatives.
 s06-P81-2,The jar proves that Baalay sailed to Cyprus.,,,H,Use only for this misconception. Credit supported alternatives.
 s06-P81-2,Baalay wrote the label.,,,Q,Use only for this misconception. Credit supported alternatives.
@@ -695,3 +693,5 @@ s03-X36a,The inbox entry proves better supply.,,,H,Give a private cue for this e
 s03-X36b,The inbox entry.,,,H,Give a private cue for this error only. Accept other supported wording.
 s06-E8-1,b is T. A Phoenician trader wrote it.,,,Q,Use only for this misconception. Credit supported alternatives.
 s06-E8-2,The bowl sailed on every line of Chart R.,,,H,Use only for this misconception. Credit supported alternatives.
+s06-P80-2,"The visitor is right, because wedges and pictures have no sounds.",,,F,Use only for this misconception. Credit supported alternatives.
+s06-X81,"The jar marks match the crew’s letters, so a crew member made them.",,,Q,Use only for this misconception. Credit supported alternatives.

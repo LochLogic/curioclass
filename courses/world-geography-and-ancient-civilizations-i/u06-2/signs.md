@@ -27,7 +27,7 @@ After Shai Gordin and Luis Sáenz, eAkkadian; the Harvard Giza Project; PBS; and
 
 **Try it.** Say the word map. It has one beat. Written with letters for consonants only, it is **mp**.
 
-**A closer look.** Two Egyptian words can have the same consonants. A silent sign at the end shows which word is meant. Next to it, another picture shape gives a sound.
+**A closer look.** Made up. A museum shows a group of wedges, a picture shape and a Phoenician letter side by side. A visitor says, “Only the letter gives a sound. The others are too different.”
 
 **Order**
 

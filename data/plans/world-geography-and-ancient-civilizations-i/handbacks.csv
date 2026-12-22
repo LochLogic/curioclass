@@ -270,9 +270,9 @@ from_day,to_day,what,where,minutes,error,note
 76,77,s06-X76,own,10,B,Private contrast and independent retry.
 77,78,s06-X77,own,8,C,Private contrast and independent retry.
 78,79,s06-X78,own,10,B,Private contrast and independent retry.
-79,80,s06-X79,own,5,E,Private contrast and independent retry.
-80,81,s06-X80,own,5,F,Private contrast and independent retry.
-81,82,s06-X81,own,5,O,Private contrast and independent retry.
+79,80,s06-X79,own,10,E,Private contrast and independent retry.
+80,81,s06-X80,own,10,F,Private contrast and independent retry.
+81,82,s06-X81,own,10,O,Private contrast and independent retry.
 82,84,s06-W82,Return,0,H,Returned inside the unit repair. Meet one priority.
 82,84,s06-X82,Return,0,B,Returned inside the unit repair. Meet one priority.
 83,84,s06-E1,Return,1,A,Return together in five minutes. Repair one priority in parallel.

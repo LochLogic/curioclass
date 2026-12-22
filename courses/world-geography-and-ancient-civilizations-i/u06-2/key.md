@@ -20,9 +20,9 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P80-1** The surface changes from stone to papyrus. The words and signs can stay the same.
 
-**s06-P80-2** Both signs look like pictures, but they do different jobs. One gives a sound. The other is silent and shows which word is meant. (F)
+**s06-P80-2** No. The visitor judges by looks. Wedges can write a syllable, and a picture shape can stand for one sound. The signs look different, but each of them can give a sound. (F)
 
-**s06-X81** The repaired landing lets ships come often, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Phoenician letters reached Greek writers, who used some signs for vowels. Etruscans adapted Greek letters, and later Latin writers used them. Accept Greek settlers in Italy as the last step, because some scholars think so. (O Q)
+**s06-X81** The repaired landing lets more ships come, six a season and not one, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Phoenician letters reached Greek writers, who used some signs for vowels. Etruscans adapted Greek letters, and later Latin writers used them. Accept Greek settlers in Italy as the last step, because some scholars think so. (O Q)
 
 **s06-P81-1** The vowel in the middle, u. Yes, I said it even though it is not written. (N)
 

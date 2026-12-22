@@ -7,7 +7,7 @@ credit: ours
 ---
 # Evidence, pages 1 and 2
 
-<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; }</style>
+<style>body.student:not(.large) { font-size: 12pt; line-height: 1.25; } body.student:not(.large) p { margin: .35em 0; } body.student:not(.large) h2 { margin: .3em 0; } body.student table { table-layout: fixed; width: 100%; } body.student:not(.large) td { height: 1.5em; } body.student th:first-child { width: 16%; } body.student th:nth-child(4) { width: 44%; }</style>
 
 ## Page 1
 
@@ -27,6 +27,14 @@ These cases are made up.
 
 **Case M.** A potter hands over jars for silver. A free packer loads them for wages. A lender hands over silver. The merchant who planned the trip must give back more later.
 
+**3.1** Fill in the table for Case M.
+
+| | Buyer | Seller | What each side gives |
+|---|---|---|---|
+| Loan | | | |
+| Jars | | | |
+| Loading | | | |
+
 **Case S.** A weaver has cloth and wants oil. The oil seller does not want cloth. Both accept silver. Some silver is in lumps. Some is in coins with a known stamp.
 
 **Case V.** A workshop makes a container that loses less dye. A merchant pays to ship it as a trial instead of buying more of the usual cargo. A storm could sink the ship. Buyers could refuse the container.
@@ -34,3 +42,9 @@ These cases are made up.
 **Map T.** A made-up trade.
 
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="130" viewBox="0 0 560 130" style="max-width:100%;height:auto" role="img"><g font-family="Arial" font-size="16" fill="#182f45"><rect x="4" y="10" width="210" height="112" fill="#f6efdc" stroke="#172635" stroke-width="1.5"/><text x="14" y="34">Coast 1</text><text x="14" y="62">Cedar forest</text><text x="14" y="90">Shellfish grounds</text><rect x="346" y="10" width="210" height="112" fill="#f6efdc" stroke="#172635" stroke-width="1.5"/><text x="356" y="34">Coast 2</text><text x="356" y="62">Copper hills</text><text x="356" y="90">No cedar, no shellfish</text><path d="M218 56 H342" fill="none" stroke="#7e3520" stroke-width="2" stroke-dasharray="7 5"/><path d="M342 84 H218" fill="none" stroke="#7e3520" stroke-width="2" stroke-dasharray="7 5"/><text x="262" y="44">Sea</text></g></svg>
+
+**6.1** What do people do with each resource on Coast 1, and what can they sell?
+
+Cedar forest ______________________________________________
+
+Shellfish grounds _________________________________________

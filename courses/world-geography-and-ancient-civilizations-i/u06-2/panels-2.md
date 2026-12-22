@@ -19,11 +19,32 @@ credit: ours
 
 **3.** A trader writes a name with three Phoenician letters, for k, r and t. The reader says “Karat.”
 
+**7.1** Name the ways of writing in models 1 and 2 on Card W.
+
+1 ______________________________ 2 ______________________________
+
+**7.2** What does each model show? Check every box that fits.
+
+| | 1 | 2 | 3 |
+|---|---|---|---|
+| Sign for a sound | | | |
+| Consonant letters only | | | |
+| Sign for a whole word | | | |
+| Silent sign | | | |
+
 <div style="page-break-before:always"></div>
 
 ## Page 4
 
 **Card P.** A piece of a marble bowl from Cyprus, about 389 BCE. It has Phoenician writing on it. Metropolitan Museum of Art, 74.51.2284. Card by Curio Class.
+
+**8.1** Does Card P tell you this? Write T if it tells or U if it does not. a. When the bowl was made. b. Who wrote on it. c. Which island it comes from. d. Who read it. e. Why someone wrote on it. f. Who made the card.
+
+a. ______ b. ______ c. ______ d. ______ e. ______ f. ______
+
+**8.5** Can Card P show this? Write yes or no. a. This bowl sailed to Carthage. b. Someone wrote with Phoenician letters. c. Everyone on Cyprus could read.
+
+a. ______ b. ______ c. ______
 
 **Chart R.** A modern chart by Curio Class. Dashed lines show links ships could have made. Boxes do not show direction or distance.
 
