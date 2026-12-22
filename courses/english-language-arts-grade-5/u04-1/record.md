@@ -9,12 +9,12 @@ credit: ours
 
 ## Class roster
 
-Print one roster for the room. Walk while the class checks from the key, and look for the one thing in the row. Write only the names of children who needed a cue or are not there yet. Every child you do not name has shown it. Write an absent child’s name with a date. Change a mark when the child shows it later.
+Print one roster for the room. Walk while the class checks from the key, and look for the one thing in the row. Write only the names of children who needed a cue or are not there yet. Every child you do not name has shown it. The checked page or recording in the folder shows the rest. Write an absent child’s name with a date. Change a mark when the child shows it later.
 
 | Day | Items | Look for | With help | Not yet |
 |---|---|---|---|---|
 | 124 | X124 | Each share matched to its own whole | | |
-| 125 | X125 | Lower runoff given as the cause of less stored water | | |
+| 125 | X125 | Two supported ideas, one from the talk and one from the display | | |
 | 126 | X126 | A named account beside each detail | | |
 | 127 | X127 | Each detail joined to its own point | | |
 | 128 | X128 | A heading or search word that leads back to the fact | | |
@@ -50,7 +50,11 @@ Print one roster for the room. Walk while the class checks from the key, and loo
 | 153 | A153C to A153F | Only the first teller shares thoughts | | |
 | 154 | X154 | A feature tied to a fact | | |
 | 155 | X155, X155B | A detail beside each point; an audible line | | |
-| 155 | A156A to A156D | The feature is tied to the main idea | | |
+| 155 | A156A | Facts in order, in a voice all can hear | | |
+| 155 | A156B | The feature is tied to the main idea | | |
+| 155 | A156C | A term explained for new listeners | | |
+| 155 | A156D | Three sources joined, not just named | | |
+| 156 | P156-1 | One link among the three sources | | |
 | 156 | A156E | Two dated pieces for different readers | | |
 | 157 | A157J to A157N, checked on day 160 | The three perfect forms in the notebook sentences | | |
 | 158 | A158WA to A158WE | Talk or a detail that slows one moment | | |

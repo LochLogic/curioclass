@@ -75,7 +75,7 @@ Hear two versions of the same content. The conversational one can use shared con
 
 ## s04-A135C
 
-Independent check. The water table in 06.
+Independent check. The water table in 06 and its continuation.
 
 Freshwater is also in groundwater, lakes, and rivers. Accept the list without the last comma.
 
@@ -83,7 +83,7 @@ Freshwater is also in groundwater, lakes, and rivers. Accept the list without th
 
 ## s04-A135D
 
-Independent check. The account openings, the city and the farmer.
+Independent check. Accounts 126 for the city and the account openings for the farmer.
 
 Yes, Maya, southern Nevada used less water. No, the farmer was not sure of his supply. Planning was hard, wasn't it?
 
