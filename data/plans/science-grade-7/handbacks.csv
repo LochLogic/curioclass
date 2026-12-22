@@ -153,6 +153,16 @@ from_day,to_day,what,where,minutes,error,note
 89,90,s04-X89,Warm-up,5,F,Ask which step gives new properties.
 90,91,s04-X90,Warm-up,4,H,"Ask what test the card gives. For error G, ask what the glue is made of."
 90,91,s04-W90,Warm-up,1,G,Students read the one question on the draft. The teacher keeps the draft until day 94.
+91,92,s04-X91,Warm-up,5,E,"Name the bodies, the air and the soil as the places where the apple atoms are now. For error I, matter does not turn into energy."
+92,93,s04-X92,Warm-up,4,D,Matter goes back to the water and the mud. Energy does not go back.
+93,96,s04-E2,On your own,5,D,Fix the starred box in colored pencil. Everyone hears the answers in Together before the last score.
+94,96,s04-E3,Warm-up,2,G,"Returned with its last score. The teacher visits the desks on the item 3 list, and everyone hears the answers in Together."
+94,96,s04-W94,On your own,0,D,Names on the day 94 list join group 3.
+95,96,s04-E4,On your own,10,B,Fix the starred box in colored pencil. Everyone hears the answers in Together before the last score.
+96,97,s04-X96,Warm-up,0,D,"A written line only, folded inside. No class time."
+96,100,s05-R1,Launch,10,,Shade keeps the strong sun off the chick.
+96,101,s05-R2,Launch,10,,"The insects lost the water that they live in, so the plan must give it back."
+96,101,s05-R3,Together,10,,Sending dirty water farther away does not stop it.
 67,68,c1-E67a c1-E67b c1-E67c,On your own,5,A,"First group. It also takes check error B, a count that does not match."
 67,68,c1-E67d c1-E67e c1-E67f,On your own,5,C,Second group. It also takes check errors D and E.
 67,68,c1-E67g c1-E67h,On your own,5,F,"Third group. It also takes check error G, going over the limit."

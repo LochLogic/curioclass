@@ -5,7 +5,7 @@ unit: 4.4
 version: draft
 credit: ours
 ---
-# What can a seed do with its stored food, and what can people make from plants?
+# Where else can plant matter go?
 
 ## How the days run
 
@@ -33,10 +33,12 @@ C and I may still show on days 86 and 87: plants need no energy at night, and fo
 
 Day 86 needs the ten bean trays, soap and paper towels. Check the cups for mold before class, and throw out all the beans that day. The other days need only paper.
 
-Day 90 needs fifteen sets of source pages. Print them early in the week, and keep them for day 94.
+Day 90 needs fifteen sets of source pages, one for each pair. Print the report pages after day 88, and keep the sets for day 94. The page numbers are PDF pages.
 
-- The agriculture report: technical report on compostable materials, U.S. Department of Agriculture, 2025. Print the cover, page 1, printed page 59 and the references. https://www.ams.usda.gov/sites/default/files/media/2025-LS-TR-CompostableMaterials_Final.pdf
-- The packaging article: "Rethinking Plastic Packaging," Trash Free Waters Article Series, U.S. Environmental Protection Agency, September 21, 2020. Print page 2. https://www.epa.gov/sites/default/files/2020-09/documents/tfw_article_3_formatted.pdf
+- The agriculture report: "Compostable Materials (Compostables)," a report for the U.S. Department of Agriculture, April 25, 2025. Print PDF pages 1 (cover), 2 (printed page 1), 50 (references) and 60 (printed page 59, the table). https://www.ams.usda.gov/sites/default/files/media/2025-LS-TR-CompostableMaterials_Final.pdf
+- The packaging article: "Rethinking Plastic Packaging," U.S. Environmental Protection Agency, September 21, 2020. Use PDF page 2, and cover its photo before you copy it. https://www.epa.gov/sites/default/files/2020-09/documents/tfw_article_3_formatted.pdf
+
+One set is five printed sides on three sheets. Fifteen sets are 75 sides on 45 sheets.
 
 ## A room with nothing
 
