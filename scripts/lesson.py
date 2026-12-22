@@ -1098,7 +1098,36 @@ def put(path, text, encoding='utf-8'):
         path.write_text(text, encoding=encoding)
 
 
+def young(course):
+    """Kindergarten to grade 2 (a grade or a K-2 band)."""
+    if not course:
+        return False
+    if 'k-to-2' in course:
+        return True
+    g = grade(course)
+    return g is not None and g <= 2
+
+
+# "Invented for practice" means nothing to a child of 5 to 8 (grade 2 teacher review, Lemay 2026-12-14): in K-2 it
+# never prints on a page or is read aloud. The fact stays honest in the files (the label rule binds the writing);
+# only the printed and spoken words drop it.
+_INVENTED = [
+    re.compile(r'\s*Say:? [“"](?:This (?:card|picture|story|sheet) is )?[Ii]nvented for practice\.?[”"]'),
+    re.compile(r'(?:(?<=>)|(?<=^)|(?<=[.:!?] ))\s*(?:This (?:card|picture|story|sheet) is )?[Ii]nvented for practice'
+               r'(?:\.\s*|(?=<))', re.M),
+]
+
+
+def unlabel(body):
+    new = body
+    for rx in _INVENTED:
+        new = rx.sub('', new)
+    return re.sub(r'<p[^>]*>\s*</p>', '', new) if new != body else body
+
+
 def page(title, body, cls):
+    if young(WORD_AT[0]):
+        body = unlabel(body)
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" '
             'content="width=device-width,initial-scale=1"><title>%s</title><style>%s</style></head>'
             '<body class="%s">%s</body></html>' % (html.escape(title), CSS, cls, body))
@@ -1195,11 +1224,72 @@ def typed_lines(text):
     return re.sub(r'_{2,}', lambda m: m[0] if any(x <= m.start() < y for x, y in skip) else run(m), text)
 
 
+BOX = {'{sketch}': 'sketch', '{work}': 'sketch work', '{small}': 'sketch small', '{tall}': 'sketch tall'}
+
+
+def boxes(text):
+    """The layout codes of a page as the boxes they stand for."""
+    for code, cls in BOX.items():
+        text = text.replace(code, '<div class="%s"></div>' % cls)
+    return text
+
+
+def in_sentence(text, at, end=None):
+    """A [[id]] at `at` stands inside a sentence ("Read [[id]] once"), so its question goes in quotes. Not when it
+    starts a line or follows a bold label ("**Ask.** [[id]]"); ids in a row read as the first one does. With `end`,
+    what follows counts too: "[[id]], alone, on paper" is a sentence."""
+    if end is not None and re.match(r'[ \t]*(?:[,;]|[a-z])', text[end:end + 20]):
+        return True
+    before = text[text.rfind('\n', 0, at) + 1:at]
+    before = re.sub(r'(?:\[\[[A-Za-z0-9-]+\]\]\s*)+$', '', before)
+    return bool(re.search(r'(?:[A-Za-z0-9]\w*|\]\]),?\s+$', before))
+
+
+def id_lists(text):
+    """A line of ids alone ("[[a]] [[b]] [[c]]") is a list of questions to read: one to a line."""
+    return re.sub(r'^[ \t]*((?:\[\[[A-Za-z0-9-]+\]\][ \t,]*){2,})\r?$',
+                  lambda m: '\n' + '\n'.join('%d. [[%s]]' % (k + 1, r) for k, r in enumerate(REF.findall(m[1]))) + '\n',
+                  text, flags=re.M)
+
+
+def in_words(i, again=False):
+    """A question set inside a sentence: its own words on one line. A long one named before on the page (`again`)
+    gives its last sentence, which is what it asks, or its opening words when that sentence is long or bare."""
+    q = re.sub(r'\s+', ' ', stem(i)).strip()
+    if not again or len(q.split(' ')) <= 25:
+        return q
+    last = re.split(r'(?<=[.?!:])["”)]*\s+(?=[A-Z"“])', q)[-1]
+    return '... ' + last if 4 <= len(last.split(' ')) <= 25 else ' '.join(q.split(' ')[:10]).rstrip('.,;:') + ' ...'
+
+
+COMMENT = re.compile(r'<!--.*?-->', re.S)
+
+
+def piece_questions(body, items, student):
+    """A piece's [[id]] as its question's own words, never its answer (191 student sheets printed the bare code,
+    2026-12-22). A student's sheet prints it as the student page does; a teacher's or a story quotes it in a
+    sentence. A note to the writers (<!-- [[id]] -->) is left alone."""
+    byid = {i['item_id']: i for i in items}
+    notes = [m.span() for m in COMMENT.finditer(body)]
+
+    def sub(m):
+        i = byid.get(m[1])
+        if not i or any(a <= m.start() < b for a, b in notes):
+            return m[0]
+        if student:
+            return part_lines(frac_blanks(stacked(stem(i)), i))
+        return '“%s”' % in_words(i) if in_sentence(m.string, m.start()) else stem(i)
+    return REF.sub(sub, body)
+
+
 def md(text, items, teacher=False):
     """Day-file markdown to HTML. [[id]] prints the question, upright (and on the teacher page its answer; on a
     student page its fractions stacked); [[steps:id]] prints the worked steps from the row, the same cell the
     display reveals."""
     byid = {i['item_id']: i for i in items}
+    named = set()
+    if teacher:
+        text = id_lists(text)
 
     def sub(m):
         i = byid.get(m[1])
@@ -1207,11 +1297,13 @@ def md(text, items, teacher=False):
             return m[0]
         if not teacher:
             return part_lines(frac_blanks(stacked(stem(i)), i))
-        # an id inside a sentence prints a short label, not the whole stem and answer, which broke the sentence
-        # (Algebra II expert, 2026-11-18, finding 11); the key gives the item in full
-        ls = m.string.rfind('\n', 0, m.start()) + 1
-        if re.search(r'(?:[A-Za-z]\w*|\]\]),?\s+$', m.string[ls:m.start()]) and not re.search(r'\*\*\s*$', m.string[ls:m.start()]):
-            return 'item **%s**' % m[1].split('-', 1)[-1]
+        # an id inside a sentence prints its question in quotes and leaves the answer to the key: the whole stem with
+        # its answer broke the sentence (Algebra II expert, 2026-11-18, finding 11), and a bare "item X1a" told a
+        # teacher nothing (grade 2 teacher review, 2026-12-14)
+        again = m[1] in named
+        named.add(m[1])
+        if in_sentence(m.string, m.start()):
+            return '“%s”' % in_words(i, again)
         return stem(i) + (' **[%s]**' % i['answer'] if i['answer'] else '')
 
     def sub_steps(m):
@@ -1236,9 +1328,7 @@ def md(text, items, teacher=False):
     # [[word:<sense>|shown]]: highlighted when the word table has a printable row for the page's band, else plain (4.I)
     text = vocabulary.render(text, WORD_AT[0], WORD_AT[1]) if WORD_AT[0] else vocabulary.WORD.sub(
         lambda m: m[2] or vocabulary.shown_from(m[1]), text)
-    text = REF.sub(sub, text).replace('{sketch}', '<div class="sketch"></div>').replace(
-        '{work}', '<div class="sketch work"></div>').replace('{small}', '<div class="sketch small"></div>').replace(
-        '{tall}', '<div class="sketch tall"></div>')
+    text = boxes(REF.sub(sub, text))
     text = re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>' % (len(m[0]) * 0.45), text)
     return tables(keep_drawings(text, lambda x: markdown.markdown(x, extensions=['tables', 'sane_lists'])))
 
@@ -2140,8 +2230,26 @@ def branch_only(d, rows):
             - {(i['code'], p) for i in rows if i['item_id'] in hit for p in plan.partset(i)})
 
 
+_PIECE_FILE = re.compile(r'(?<![/\w.-])`?([a-z0-9][a-z0-9-]*)\.md`?(?![\w/-])')
+
+
+def piece_titles(text, folder):
+    """A piece named by its file ("Hand out hook-dots.md") prints by its title ("Hand out *Hook dots*"): file names
+    read as jargon to a teacher (grade 2 teacher review, 2026-12-14). A path with folders (Leans on) is left alone."""
+    def sub(m):
+        f = folder / (m[1] + '.md')
+        if not f.is_file():   # a piece of another section of the course ("record.md from section 1.1")
+            f = next(iter(sorted(folder.parent.glob('*/%s.md' % m[1]))), f)
+        if not f.is_file() or re.fullmatch(r'd\d{3}', m[1]):
+            return m[0]
+        t = re.search(r'^# (.+)$', f.read_text(encoding='utf-8'), re.M)
+        return '*%s*' % t[1].strip() if t else m[0]
+    return _PIECE_FILE.sub(sub, text)
+
+
 def header_table(d, row, parts, tt, side=frozenset()):
-    h = d['head']
+    h = dict(d['head'])
+    h['print'] = piece_titles(h.get('print', ''), d['path'].parent).replace('*', '')
     ps = '; '.join('%s (%s) %s%s' % (p['code'], p['part'], p['text'],
                                      ' (on a branch or Longer only)' if (p['code'], p['part']) in side else '') for p in parts)
     cells = [('Day', '%s, section %s, %s day' % (h['day'], h['unit'], KIND_WORD.get(row['kind'], row['kind'].lower()))),
@@ -2299,7 +2407,7 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
     warn = ('<p class="warn">Not ready to teach: %s missing.</p>' % html.escape(', '.join(gone))) if gone else ''
     side = branch_only(d, mine) if not end else set()
     tb = '<h1>%s</h1><p>Teacher page</p>%s%s%s%s%s' % (html.escape(title), warn, header_table(d, row, parts, tt, side),
-                                                       md(teacher_prose(d), items, teacher=True), iep_fit(row, end or mine),
+                                                       md(piece_titles(teacher_prose(d), d['path'].parent), items, teacher=True), iep_fit(row, end or mine),
                                                        foot)
     put(out / (name + '-teacher.html'), page(title + ': teacher page', tb, 'teacher'), encoding='utf-8')
     sb = student_html(d, course, items)
@@ -2617,6 +2725,8 @@ def build_day(d, course, items, days, parts_all, errors, wrongs, pdf):
                 if not qm:   # an unquoted Ask ("**Ask.** What went in? Expect: ...") is its own question (probe 4)
                     uq = re.match(r'\s*([^"?\n]{3,240}\?)', m[3])
                     qs = [uq[1]] if uq else []
+                    if uq and '[[' in uq[1]:   # "**Ask.** [[id]] Let everyone try ...?": the question named, in its words
+                        qs = [stem(byid[r]) for r in REF.findall(uq[1]) if r in byid]
                 for a, b in zip(qm, qm[1:]):
                     gap = m[3][a.end():b.start()]
                     if (b[1].rstrip().endswith('?') and b[1] not in qs and
@@ -3266,9 +3376,11 @@ def build_piece(p, items, wrongs, errors):
     body = re.sub(r'^# .+\n', '', p['body'], count=1, flags=re.M)
     # a blank, "__", is a line to write on, never markdown's bold: "It must keep going because __." read as
     # "__ ... __" in bold across a sentence (unit 3 openers), as md() already does for a day page
-    mdh = lambda t: keep_drawings(typed_lines(t), lambda x: markdown.markdown(x, extensions=['tables']))
+    mdh = lambda t: keep_drawings(typed_lines(boxes(t)), lambda x: markdown.markdown(x, extensions=['tables']))
     blanks = lambda t: re.sub(r'_{2,}', lambda m: '<span class="blank" style="width:%.1fem"></span>'
                               % (len(m[0]) * 0.45 if len(m[0]) > 2 else 2.5), t)
+    if kind in ('opener', 'family', 'story', 'blank'):
+        body = piece_questions(body, items, kind == 'blank' and not name.startswith('key'))
     if kind == 'story':
         body = art_in(body, course, p['path'], out)
     if kind in ('opener', 'family', 'story'):   # prose for the teacher or family: a blank is never bold (sheets keep theirs)

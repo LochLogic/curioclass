@@ -5,6 +5,11 @@ Called by front_office.build. Writes, under /front-office/:
     docs/<course>/course.json       the course frame and the scope and sequence
     docs/<course>/u<NN>.json        one unit: its unit plan, its section plans and its written days
 
+A question is named in a document by its id, [[s05-P80-1]], and its words live in data/plans/<course>/items.csv. The
+page prints those words where the mark stands (hold, below). It never prints the answer: a published day shows its
+student page beside its teacher page, so the answers stay on the printed teacher page and key. Drawings and the boxes
+that {small}, {work}, {sketch} and {tall} stand for are held out of the cleaning too, and go back whole.
+
 Cleaning, in order: drop internal sections by heading; drop day front matter (materials and print kept);
 unwrap planning markers; remove parentheticals, sentences and list items that name files, people, dates of
 production or internal steps; remove skill and item ids; render; then a last gate drops any line that still
@@ -12,11 +17,20 @@ matches front_office.FORBIDDEN, and front_office.check fails the build on any le
 Never reads the blind paths (math-4, ela-6).
 """
 import csv
+import html as _html
 import json
 import re
+import sys
 from collections import defaultdict
+from functools import lru_cache
+from pathlib import Path
 
 import markdown
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / 'scripts'))
+import lesson  # noqa: E402
+import vocabulary  # noqa: E402
 
 SKILL_ID = re.compile(r'\b(?:e(?:k|\d{1,2})|m(?:k|\d)|s(?:k|\d)|ss(?:k|\d)|calc|alg[12]|geo|pc|stat|bio|chem|phys|env|'
                       r'ess|wh[12]|psy|us[12]|econ|gov)-[a-z0-9]+(?:-[a-z0-9]+)*\b')
@@ -40,6 +54,120 @@ DROP_HEAD = re.compile(
     r'.*writer notes.*)', re.I)
 
 
+# ---- what the cleaning must not touch: questions, drawings and boxes, each held as one mark and put back at the end
+HELD = re.compile('\ue000(\\d+)\ue001')
+ASKED = re.compile('(?:\\*\\*Ask\\.?\\*\\*\\s*)?\ue000\\d+\ue001')
+FILE_NAME = re.compile(r'\s*\([^()]*\.(?:md|csv)\)|\b[\w/-]+\.(?:md|csv)\b')
+ITEM_ID_ANY = re.compile(r'(?<![\w\[:/-])[a-z]\w{1,2}-[A-Z]+\d+[\w-]*(?![\w\]/])')
+MARK = re.compile(r'\[\[(?:(steps|note|fig):)?([A-Za-z0-9-]+)\]\]')
+STUDENT = re.compile(r'^## Student page\b', re.M)
+
+
+@lru_cache(8)
+def items_in(path):
+    if not Path(path).exists():
+        return {}
+    with open(path, encoding='utf-8', newline='') as f:
+        return {r['item_id']: r for r in csv.DictReader(f)}
+
+
+def items_for(path, course):
+    """The question rows a document names: the items.csv beside it (the example days), else its course's."""
+    beside = Path(path).parent / 'items.csv'
+    return items_in(str(beside if beside.exists() else ROOT / 'data' / 'plans' / course / 'items.csv'))
+
+
+def question(i, quoted, again):
+    """A question's own words, as one marked span, so front_office.check can tell them from planning words."""
+    q = lesson.in_words(i, again) if quoted else lesson.stem(i)
+    q = re.sub('“([^“”]*)”', '‘\\1’', q) if quoted else q
+    q = _html.escape(FILE_NAME.sub('', q).strip(), quote=False)
+    q = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', q)
+    q = re.sub(r'\s*\n\s*', '<br>', q)
+    return '<span class="fo-q">%s</span>' % ('“%s”' % q if quoted else q)
+
+
+def hold(text, items):
+    """The text with each question, drawing and box replaced by a mark, and the HTML each mark stands for. The worked
+    steps of an example are named, not shown, since they hold its answer; nothing here prints an answer."""
+    kept, named = [], set()
+
+    def keep(h):
+        kept.append(h)
+        return '\ue000%d\ue001' % (len(kept) - 1)
+
+    def part(t, teacher):
+        if teacher:
+            t = lesson.id_lists(t)
+
+        def bare(m):
+            line = m.string[m.string.rfind('\n', 0, m.start()) + 1:m.start()]
+            i = items.get(m[0])
+            if not i or line.count('(') > line.count(')') or line.startswith('#'):
+                return m[0]                      # in brackets it is a reference, and goes with them
+            named.add(m[0])
+            return keep(question(i, True, True))
+
+        def one(m):
+            i, kind = items.get(m[2]), m[1]
+            if not i:
+                return m[0]
+            inside = teacher and lesson.in_sentence(m.string, m.start(), m.end())
+            if kind == 'steps':    # they hold the answer: said, never shown
+                return '' if not teacher else 'the worked steps' if inside else 'Show the worked steps.'
+            if kind == 'note':
+                return keep('<span class="fo-q">%s</span>' % _html.escape(lesson.note(i), quote=False))
+            if kind == 'fig':
+                return keep('<div class="fo-fig">%s</div>' % lesson.student_fig(lesson.figures(i)[0])) \
+                    if lesson.figures(i) else ''
+            again = m[2] in named
+            named.add(m[2])
+            return keep(question(i, inside, teacher and again))
+        t = re.sub(r'(Show the worked steps\.)(?:\s+\1)+', r'\1', MARK.sub(one, t))
+        if teacher and day:        # an id typed bare ("return day 48's s02-R9") reads as its question too
+            t = ITEM_ID_ANY.sub(bare, t)
+        for code, cls in lesson.BOX.items():
+            t = t.replace(code, keep('<div class="fo-box %s"></div>' % cls.split()[-1])) if code in t else t
+        return t
+    text = re.sub(r'<style\b.*?</style>', '', text, flags=re.S | re.I)   # a sheet's print sizes, never this page's
+    text = lesson.SVG_BLOCK.sub(lambda m: keep(m[0]), text)
+    m = day = STUDENT.search(text)
+    at = m.start() if m else len(text)
+    return part(text[:at], True) + part(text[at:], False), kept
+
+
+BLOCK = '<div'
+
+
+def put_back(html, kept):
+    """The held pieces in place of their marks. A box or a figure closes the paragraph it stands in."""
+    def para(m):
+        parts = re.split('(\ue000\\d+\ue001)', m[1])
+        if not any(HELD.fullmatch(x) and kept[int(x[1:-1])].startswith(BLOCK) for x in parts):
+            return m[0]
+        out, run = [], ''
+        for x in parts + [None]:                 # None: the end of the paragraph
+            block = x and HELD.fullmatch(x) and kept[int(x[1:-1])].startswith(BLOCK)
+            if x and not block:
+                run += x
+                continue
+            if (block or x is None) and run.strip():
+                out.append('<p>%s</p>' % run.strip())
+                run = ''
+            if block:
+                out.append(x)
+        return '\n'.join(out)
+    html = re.sub(r'<p>((?:(?!</?p>).)*)</p>', para, html, flags=re.S)
+    return HELD.sub(lambda m: kept[int(m[1])], html)
+
+
+def asked_in(s):
+    """The questions of a sentence the cleaning drops: the sentence goes, its questions stay, and so does the end of
+    a bold label it opens with ("Exit ticket.** Uncover ...")."""
+    label = s[:s.index('**') + 2] + ' ' if s.count('**') % 2 and '\ue000' not in s[:s.index('**')] else ''
+    return (label + ' '.join(m[0] for m in ASKED.finditer(s))).strip()
+
+
 def front_matter(text):
     m = re.match(r'---\n(.*?)\n---\n', text, re.S)
     if not m:
@@ -51,9 +179,16 @@ def front_matter(text):
     return meta, text[m.end():]
 
 
+def _id_only(s):
+    """What stands in brackets is an item's id and a joining word or two: "(s05-X79 and s05-X79-sum)"."""
+    return ITEM_ID.search(s) and '\ue000' not in s and len(re.findall(r'[A-Za-z]{4,}', re.sub(
+        r'\b[su]\d\d[\w-]*', '', s))) < 2
+
+
 def _paren_pass(s):
     while True:
-        t = re.sub(r'\s*\(([^()]*)\)', lambda m: '' if INTERNAL.search(m.group(1)) or SKILL_ID.search(m.group(1))
+        t = re.sub(r'\s*\(([^()]*)\)', lambda m: ' ' + asked_in(m[1]) if '\ue000' in m[1] and INTERNAL.search(m[1])
+                   else '' if _id_only(m[1]) or INTERNAL.search(m.group(1)) or SKILL_ID.search(m.group(1))
                    and not re.search(r'[A-Za-z]{4,} [A-Za-z]{4,}', SKILL_ID.sub('', m.group(1))) else m.group(0), s)
         if t == s:
             return t
@@ -71,12 +206,12 @@ def clean_text(s):
     s = re.sub(r'`([^`]*)`', lambda m: '' if re.search(r'[-/._]', m.group(1)) and ' ' not in m.group(1)
                else m.group(1), s)
     s = _paren_pass(s)
-    s = ITEM_ID.sub('', s)
+    s = re.sub(r'\(\s+', '(', ITEM_ID.sub('', s)) if ITEM_ID.search(s) else s
     if SKILL_ID.search(s):
         s = SKILL_ID.sub('', s)
         s = re.sub(r'(?:\s*[;,]\s*){2,}', '; ', s)
-    parts = re.split(r'(?<=[.!?])\s+(?=[A-Z*"“(])', s)
-    s = ' '.join(p for p in parts if not INTERNAL.search(p) and not FORBIDDEN.search(p))
+    parts = re.split('(?<=[.!?\ue001])\\s+(?=[A-Z*"“(])', s)
+    s = ' '.join(filter(None, (asked_in(p) if INTERNAL.search(p) or FORBIDDEN.search(p) else p for p in parts)))
     s = re.sub(r'\(\s*[;,]?\s*\)', '', s)
     s = re.sub(r'\s+([,.;:!?])', r'\1', s)
     s = re.sub(r'([,;:])(?:\s*[,;:])+', r'\1', s)
@@ -87,7 +222,8 @@ def clean_text(s):
 
 
 def _words(s):
-    return len(re.findall(r'[A-Za-z]{2,}', re.sub(r'\*\*[^*]+\*\*', '', s)))
+    """How many words a line says, a held question, drawing or box counting as a whole line of them."""
+    return len(re.findall(r'[A-Za-z]{2,}', re.sub(r'\*\*[^*]+\*\*', '', s))) + 6 * len(HELD.findall(s))
 
 
 BLOCK_START = re.compile(r'\s*(?:#|\||>|[-*+]\s|\d+[.)]\s|```|<)')
@@ -161,7 +297,8 @@ def clean_markdown(text):
         res.append(line)
     md = '\n'.join(res)
     md = re.sub(r'\n{3,}', '\n\n', md)
-    md = '\n'.join(x for x in md.split('\n') if not FORBIDDEN.search(x))   # the last gate
+    md = '\n'.join(asked_in(x) if FORBIDDEN.search(x) else x for x in md.split('\n')
+                   if not FORBIDDEN.search(x) or asked_in(x))   # the last gate
     return md
 
 
@@ -172,18 +309,18 @@ def to_html(md):
 
 
 def doc_html(path, strip_title=True):
-    import sys
-    from pathlib import Path
-    sys.path.insert(0, str(Path(__file__).resolve().parent))
     import plan_facts    # a written plan shows today's facts from data beside its prose (4.E2)
     text = plan_facts.read(path)
     meta, text = front_matter(text)
+    course = meta.get('course') or Path(path).resolve().parent.name
+    text = vocabulary.render(re.sub(r'<!--.*?-->', '', text, flags=re.S), course, meta.get('day'), html=False)
+    text, kept = hold(text, items_for(path, course))
     md = clean_markdown(text)
     title = ''
     m = re.match(r'\s*#\s+(.*)\n', md)
     if m and strip_title:
-        title, md = m.group(1).strip(), md[m.end():]
-    return title, meta, to_html(md)
+        title, md = HELD.sub('', m.group(1)).strip(), md[m.end():]
+    return title, meta, put_back(to_html(md), kept)
 
 
 def day_doc(path):

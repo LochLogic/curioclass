@@ -389,6 +389,15 @@ def build(dist, env=None, render=None):
     return totals
 
 
+# A question's own words are course content: a desk to measure, the agents of a source. Only those two words are let
+# by, and only inside the span that marks a question (front_office_docs.question).
+QUESTION = re.compile(r'<span class=\\"fo-q\\">.*?</span>', re.S)
+
+
+def ask_words(m):
+    return re.sub(r'\b(?:Desk|agents?)\b', '', m[0])
+
+
 def check(dist):
     totals = build(dist)
     bad = []
@@ -396,7 +405,7 @@ def check(dist):
         if p.is_file():
             text = p.read_text(encoding='utf-8')
             visible = re.sub(r'<script\b.*?</script>|<style\b.*?</style>', '', text, flags=re.S)
-            for m in FORBIDDEN.finditer(visible if p.suffix == '.html' else text):
+            for m in FORBIDDEN.finditer(visible if p.suffix == '.html' else QUESTION.sub(ask_words, text)):
                 bad.append('%s: %r' % (p.relative_to(dist), text[max(0, m.start() - 40):m.end() + 40]))
     n = sum(1 for p in (dist / 'front-office').rglob('*') if p.is_file())
     print('front office: %d files; %s' % (n, dict(totals)))
