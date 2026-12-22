@@ -327,6 +327,36 @@ def self_test():
                 bool(got) == bad and all(FAILING.search(l) for l in got))
         ok = ok and good
         print('%s %s' % ('ok    ' if good else 'FAILED', label))
+    import contextlib
+    import io
+    import tempfile
+    global modules_missing
+    with tempfile.TemporaryDirectory() as t:
+        good, other, empty, refused = (Path(t) / n for n in ('good', 'other', 'empty', 'refused'))
+        for d in (good, other, empty):
+            d.mkdir()
+        for d in (good, other):
+            (d / 'summary.csv').write_text('gate,exit,last_line\nx,0,fine\n', encoding='utf-8')
+            (d / 'x.txt').write_text('fine\n', encoding='utf-8')
+        real, modules_missing = modules_missing, lambda: ['PIL']
+        try:
+            run(('all', None), refused)
+        except SystemExit:
+            pass
+        finally:
+            modules_missing = real
+        for label, da, db, want, words in [
+                ('two runs with the same result pass', good, other, 0, None),
+                ('a new run refused for a missing module fails and names it', good, refused, 1, 'has no PIL'),
+                ('two runs that never started do not pass', refused, refused, 1, 'never started'),
+                ('a new run with no result fails', good, empty, 1, 'never started'),
+                ('a baseline that never started is said', refused, good, 0, 'baseline run never started')]:
+            said = io.StringIO()
+            with contextlib.redirect_stdout(said):
+                got = compare_runs(da, db, 'self-test')
+            hit = (got != 0) == bool(want) and (words is None or words in said.getvalue()) and 'GATE GONE' not in said.getvalue()
+            ok = ok and hit
+            print('%s %s' % ('ok    ' if hit else 'FAILED', label))
     print('gate self-test: %s' % ('all passed' if ok else 'FAILED'))
     return 0 if ok else 1
 
@@ -339,16 +369,44 @@ def modules_missing():
     return [m for m in NEEDS if importlib.util.find_spec(m) is None]
 
 
+def refuse(raw, why):
+    """Stop before any gate runs, and leave the reason in the run's folder for `compare` (a refused run used to show
+    only as one GATE GONE line a gate: PR 1885, 2026-12-22). The next run that starts clears it."""
+    raw.mkdir(parents=True, exist_ok=True)
+    (raw / 'DID-NOT-START').write_text(why + '\n', encoding='utf-8')
+    raise SystemExit('gate: ' + why)
+
+
+def not_started(d):
+    """Why the run in this folder holds no result, or None when gates ran."""
+    f = d / 'DID-NOT-START'
+    if f.exists():
+        return f.read_text(encoding='utf-8').strip()
+    return None if exits(d) else 'no gate result is stored in %s' % d.name
+
+
+def compare_runs(da, db, label, out_file=None):
+    """compare_dirs for two saved runs, which says so when a run never started. A new run with no result always fails."""
+    why = not_started(db)
+    if why:
+        print('gate: the new run never started, so nothing was compared: %s' % why)
+        return 1
+    why = not_started(da)
+    if why:
+        print('gate: the baseline run never started, so old failures show below as new: %s' % why)
+    return compare_dirs(da, db, label, out_file)
+
+
 def run(scope, raw, pats=(), summary=None):
     if modules_missing():             # backlog B4: the page checks crashed half way under a python without markdown
-        raise SystemExit('gate: this python (%s) has no %s; run the gate with the project python, 3.13'
-                         % (sys.executable, ', '.join(modules_missing())))
+        refuse(raw, 'this python (%s) has no %s; run the gate with the project python, 3.13, and '
+                    '`pip install -r requirements.txt`' % (sys.executable, ', '.join(modules_missing())))
     if raw.exists():
         shutil.rmtree(raw, ignore_errors=True)
     raw.mkdir(parents=True, exist_ok=True)
     jobs = [j for j in gates(scope, raw) if not pats or any(fnmatch.fnmatch(j[0], p) for p in pats)]
     if not jobs:
-        raise SystemExit('no gate matches %s' % ' '.join(pats))
+        refuse(raw, 'no gate matches %s' % ' '.join(pats))
     site = raw / 'dist'
     env = dict(os.environ, CURIO_DIST=str(site))
 
@@ -530,7 +588,7 @@ def main(a):
     if a[:1] == ['--self-test']:
         return self_test()
     if a[:1] == ['compare'] and len(a) == 3:
-        return 1 if compare_dirs(rawdir(a[1]), rawdir(a[2]), 'compare %s -> %s' % (a[1], a[2]),
+        return 1 if compare_runs(rawdir(a[1]), rawdir(a[2]), 'compare %s -> %s' % (a[1], a[2]),
                                  REVIEWS / a[2] / ('compare-%s.txt' % a[1])) else 0
     if a[:1] == ['plan'] and '--base' in a:
         names = pr_plan(diff_files(a[a.index('--base') + 1]))
