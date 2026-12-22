@@ -25,7 +25,7 @@
           {% for u in s.units %}{% set n = built.get(u, {}) | length %}
           <a class="ws-class{% if n %} has-ready{% endif %}" href="/closet/worksheets/{{ u }}/">
             <span class="ws-class-name">{{ units[u].label }}</span>
-            <span class="ws-class-count">{{ rows[u] | length }} sheets{% if n %} · <b>{{ n }} ready</b>{% endif %}</span>
+            <span class="ws-class-count">{% set p = rows[u] | length - n %}{% if n %}<b>{{ n }} ready</b>{% if p %}, {% endif %}{% endif %}{% if p %}{{ p }} planned{% endif %}</span>
           </a>
           {% endfor %}
         </div>

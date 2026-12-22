@@ -184,8 +184,14 @@ def module_groups(mods):
 env = Environment(loader=FileSystemLoader(SITE / 'templates'), autoescape=select_autoescape(['html', 'xml']),
                   trim_blocks=True, lstrip_blocks=True)
 env.globals.update(subjects=subjects, formats=formats, grade_label=grade_label, grade_short=grade_short, grade_href=grade_href,
-                   slug=slug, std_framework=std_framework, year=date.today().year, n_tools=len(tools),
-                   n_built=len(built), n_bench=len(bench), BAND_SLUG=BAND_SLUG, FREE_FORMATS=FREE_FORMATS)
+                   slug=slug, std_framework=std_framework, year=date.today().year,
+                   BAND_SLUG=BAND_SLUG, FREE_FORMATS=FREE_FORMATS)
+# Tools drawn as one wide scene: their page asks a phone held upright to turn (S1, 2026-12-22; looked at each built
+# tool at 375 x 740). Add a row when a new tool shrinks its scene to fit.
+WIDE = {r['tool_id'] for r in csv.DictReader((ROOT / 'data' / 'wide-tools.csv').open(encoding='utf-8'))}
+if WIDE - {t['tool_id'] for t in built}:
+    sys.exit('data/wide-tools.csv names a tool that is not built: ' + ', '.join(sorted(WIDE - {t['tool_id'] for t in built})))
+env.globals['WIDE'] = WIDE
 # The Reading Room stays out of deploy builds until its pilot stories are ready (Cory, 2026-10-25).
 # --library builds it; --preview builds it plus the made-up fixture story.
 LIBRARY_LIVE = bool({'--library', '--preview'} & set(sys.argv))
@@ -270,7 +276,7 @@ def _ready_hit(term):
     return False
 hints = [h for h in HINT_TRY if _ready_hit(h)]
 hints = ([h for h in hints if not re.search(r'\d', h)][:2] + [h for h in hints if re.search(r'\d', h)][:1])[:3]
-render('home.html', '/', built=built, bands=bands, picks=picks, hints=hints)
+render('home.html', '/', built=built, bands=bands, picks=picks, hints=hints, live_count=tally(built))
 
 
 def browse_page(path, title, lede, trail, sections, nav_label, fit=(), **extra):
@@ -285,7 +291,7 @@ def browse_page(path, title, lede, trail, sections, nav_label, fit=(), **extra):
                     seen.add(t['tool_id'])
                     ready.append(t)
     ready += [t for t in built if t['tool_id'] not in seen and set(t['fit']) & set(fit)]
-    count = tally(t for s in sections for m in s['mods'] for t in m['tools'])
+    count = tally([t for s in sections for m in s['mods'] for t in m['tools']] + ready)
     render('browse.html', path, title=title, lede=lede.format(count=count, n=len(sections)), trail=trail,
            sections=sections, nav_label=nav_label, ready=ready, count=count, **extra)
 
@@ -345,17 +351,18 @@ for sid, s in subjects.items():
                 langs=langs if len(langs) > 1 else [], courses_here=[c for c in course_list if c['subject'] == sid])
 
 # play styles and collections
-render('styles.html', '/styles/', counts={f: tally(t for t in tools if t['format'] == f) for f in formats})
+render('styles.html', '/styles/', live_formats={t['format'] for t in built}, counts={f: tally(t for t in tools if t['format'] == f) for f in formats})
 for fid, f in formats.items():
     render('list.html', f'/styles/{fid}/', title=f['label'], lede=f['what_it_feels_like'] + '.',
-           items=[t for t in tools if t['format'] == fid], count=tally(t for t in tools if t['format'] == fid), crumb=('Play styles', '/styles/'))
+           items=[t for t in tools if t['format'] == fid], count=tally(t for t in tools if t['format'] == fid), crumb=('Play styles', '/styles/'),
+           index=any(t['built'] for t in tools if t['format'] == fid))
 # a collection shows once one of its tools is live; its own page stays reachable from the tools that name it
 shown = [(f, ts) for f, ts in families.items() if any(t['built'] for t in ts)]
 render('collections.html', '/collections/', families=[(f, ts, tally(ts)) for f, ts in sorted(shown, key=lambda kv: -len(kv[1]))])
 for fam, items in families.items():
     render('list.html', f'/collections/{fam}/', title=fam.replace('-', ' ').title(),
            lede='A family of tools that share one engine and grow with students across grades.',
-           items=items, count=tally(items), crumb=('Collections', '/collections/'))
+           items=items, count=tally(items), crumb=('Collections', '/collections/'), index=any(t['built'] for t in items))
 
 # Word Wall cards (docs/SUPPLY-CLOSET-PLAN.md, Phase C); a bad word list stops a closet build.
 # Loaded before the standard pages, which link each module to its cards
@@ -380,7 +387,7 @@ for code, items in standards.items():
         if t['tool_id'] not in seen:
             seen.add(t['tool_id'])
             uniq.append(t)
-    render('standard.html', f'/standards/{slug(code)}/', code=code, framework=std_framework[code], items=uniq,
+    render('standard.html', f'/standards/{slug(code)}/', code=code, framework=std_framework[code], items=uniq, count=tally(uniq),
            mods=sorted(code_modules[code], key=lambda m: GRADES.index(m['grades'][0])), walls=words, index=False,
            map_spots=map_spots(code_modules[code]) if MAP_LIVE else [])
 
@@ -499,6 +506,16 @@ for u, rows_ in ws_rows.items():
             ws_by_module[mod['module_id']].append(dict(row, unit=u, label=ws_units[u]['label'], built=row['n'] in ws_built.get(u, {}) or bool(g), gen=g,
                                                        url=f'/closet/worksheets/sheet/#{u}/{row["n"]}' if row['n'] in ws_built.get(u, {}) else g['url'] if g else f'/closet/worksheets/{u}/'))
 
+# the backup sheet of each K to 2 Sub Day packet: a finished worksheet of that age (data/closet/sub-backup.csv)
+sub_backup = {}
+with (ROOT / 'data' / 'closet' / 'sub-backup.csv').open(encoding='utf-8', newline='') as f:
+    for r in csv.DictReader(f):
+        n = int(r['n'])
+        if n not in ws_built.get(r['unit'], {}):
+            sys.exit(f'data/closet/sub-backup.csv: {r["tool_id"]} names {r["unit"]} {n}, which is not a finished worksheet')
+        sub_backup[r['tool_id']] = dict(ws_built[r['unit']][n], materials=next(s['materials'] for s, _ in ws.load(r['unit'])[1] if s['n'] == n),
+                                        label=ws_units[r['unit']]['label'], url=f'/closet/worksheets/sheet/#{r["unit"]}/{n}')
+
 # topic pages (/topics/<id>/; the code still says module): the hub for everything one topic has
 for m in modules.values():
     mt = by_module[m['module_id']]
@@ -506,7 +523,7 @@ for m in modules.values():
     cards = words.get(m['module_id'], [])
     rcards = [c for c in RESEARCH['cards'] if m['module_id'] in c['modules']] or (RESEARCH['cards'] if m['module_id'] in RESEARCH['for_all'] else [])
     rcards = rcards if CLOSET_LIVE else []  # research cards live in the Supply Closet, so no links while it is held back
-    render('module.html', m['url'], m=m, items=mt, plans=plans, words=cards, subject=subjects[m['subject']], rcards=rcards, rc_all=m['module_id'] in RESEARCH['for_all'],
+    render('module.html', m['url'], m=m, items=mt, count=tally(mt), plans=plans, words=cards, subject=subjects[m['subject']], rcards=rcards, rc_all=m['module_id'] in RESEARCH['for_all'],
            games=games_by_module.get(m['module_id'], []), course=courses.get(m['course_id']), chart=charts.get(m['module_id']),
            sheets=ws_by_module.get(m['module_id'], []) if CLOSET_LIVE else [], gens=gen_links.links(m, bool(cards)) if CLOSET_LIVE else [],
            index=any(t['built'] for t in mt) or bool(cards))
@@ -533,7 +550,7 @@ for m in modules.values():
 
 # tools
 render('list.html', '/tools/', title='Ready to use', lede='Every built tool. Each one is a single file that works offline.',
-       items=built, crumb=None)
+       items=built, count=tally(built), crumb=None)
 # The /bench/ list page was retired 2026-11-03 (Cory): sketched tools still show on their module pages.
 for t in tools:
     related = [x for x in tools if x['module']['subject'] == t['module']['subject'] and x is not t
@@ -553,7 +570,9 @@ for t in tools:
                    cards=words.get(t['module']['module_id'], []),
                    sections=[(title, mins, markdown.markdown(text)) for title, mins, text in plan['sections']])
             if t['exit'] and CLOSET_LIVE:  # Sub Day packet (Phase B): cover, plan, notes, exit tickets, backup sheet
-                render('subday.html', t['url'] + 'sub/', index=False, t=t, ex=t['exit'],
+                if check_words.band(t['module']['grade']) == 'k2' and t['tool_id'] not in sub_backup:
+                    sys.exit(f'data/closet/sub-backup.csv: no backup worksheet for {t["tool_id"]}')
+                render('subday.html', t['url'] + 'sub/', index=False, t=t, ex=t['exit'], sheet=sub_backup.get(t['tool_id']),
                        qr=qr.svg('https://curioclass.org' + t['url'], f'QR code for curioclass.org{t["url"]}'),
                        sections=[(title, mins, markdown.markdown(text)) for title, mins, text in plan['sections']],
                        band=check_words.band(t['module']['grade']), words=words.get(t['module']['module_id'], []),
@@ -566,14 +585,14 @@ for t in tools:
 CLOSET = [  # slug, label, what it holds
     ('sub-day', 'Sub Day', 'A print-ready packet for a substitute: cover page, lesson plan, teacher notes, exit tickets '
      'and a backup sheet for when the tech fails.'),
-    ('word-wall', 'Word Wall', 'Vocabulary cards for every topic, with pictures for the younger grades, plus a student glossary.'),
-    ('anchor-charts', 'Posters and Anchor Charts', 'The big idea of each topic on one page, finished or fill-in, and posters '
+    ('word-wall', 'Word Wall', 'Vocabulary cards for topics in every grade, with pictures for the younger grades, plus a student glossary.'),
+    ('anchor-charts', 'Posters and Anchor Charts', 'The big idea of a topic on one page, finished or fill-in, and posters '
      'that stay up all year. Print on one page or tile them big.'),
     ('game-night', 'Family Game Night', 'Games to play at home with paper, pencils, cards or dice. Nothing to buy.'),
     ('break-box', 'Break Box', 'Projects for a school break, K to 12: build, make, cook, play or explore for an hour or two. '
      'One printed sheet each, written for the child, with a note for the grown-up.'),
-    ('worksheets', 'Worksheets', 'Printable practice sheets for every class, K-12: 40 to 50 a year per class, each with '
-     'an answer key and a teacher page.'),
+    ('worksheets', 'Worksheets', 'Printable practice sheets for K-12 classes, each with an answer key and a teacher page. '
+     'New sheets are added over time.'),
     ('printables', 'Printables', 'Everyday paper for the classroom: handwriting and graph paper, graphic organizers, '
      'number lines, hundreds charts, name plates and certificates.'),
     ('research-cards', 'Research Cards', 'A first taste of research for grades K to 2: a person, place, thing or animal '
@@ -1056,6 +1075,10 @@ if CLOSET_LIVE:  # Supply Closet items, so "fractions vocabulary" or "photosynth
               for g in games.values()]
     index += [{'t': f"Break Box: {b['title']}", 'u': b['url'], 'g': grade_label(b['grade']), 's': 'Supply Closet',
                'f': 'Break Box', 'w': b['kind'], 'c': '', 'd': b['idea'], 'b': True} for b in breaks.values()]
+    index += [{'t': ti, 'u': f'/closet/printables/{i}/', 'g': 'Grades K-12', 's': 'Supply Closet', 'f': 'Printable', 'w': h, 'c': '',
+               'd': b, 'b': True} for h, _, items in PRINTABLES for i, ti, b in items]
+    index += [{'t': label, 'u': f'/closet/{sid}/', 'g': 'Grades K-12', 's': 'Supply Closet', 'f': 'Shelf', 'w': '', 'c': '', 'd': what, 'b': True}
+              for sid, label, what in CLOSET]
     index += ws_index
 # Course and unit pages (scripts/course_pages.py): built only with --courses; in the sitemap and search only once shown
 if COURSES_LIVE:
