@@ -21,7 +21,7 @@ Use one row per child on the step record. Mark each part shown, shown with help 
 | Art cards | Smock, paint, drying rack. Scribe the name separately. Accept algorithm or a recognizable approximation. | B for rack too early. C for “picture.” |
 | Mats | Both triangles together, both rectangles together. Either side works. Match a badge to each actual group. Big works only when all are big. Accept no match when none fits. | D for size groups. M for a label fitting just one member. |
 | Extra card | With triangles. For mixed groups accept showing both triangle matches or indicating there is no one place by shape. | E for choosing rectangles after a shape sort. |
-| Contact and turns | Private. First circle for waiting with hands clear. | K for public. L for judging waiting wrong. |
+| Contact and turns | Private. Top circle for waiting with hands clear. | K for public. L for judging waiting wrong. |
 | Bin | Return a book. Any one pictured action. Open, put the book in, close. Open first. Record all four separately. | G for another job. F for repeating the whole job as a part. H for a blocked order. |
 | Game | A person or people. A design or building action such as making rules, drawing the turtle or giving instructions. Judge each independently. | I for the computer alone. J for playing as the work of making it. |
 
@@ -41,7 +41,7 @@ Mask later rows. Use a fresh record with the retry row numbers across the top. R
 | Row | What to show or say | Private key |
 |---|---|---|
 | 1 | “The pictures mean sun, leaf, flag.” Point to their icons out of order. “Start at the thick bar. On the other side, draw one trail from the dot through the pictures the way the strip tells you.” | A. Leaf, flag, sun. |
-| 2 | “A marker has its cap on. Draw a smile with it and leave it capped. These pictures mean cap on, cap off, draw. Start your trail at the dot.” | B. Off, draw, on. |
+| 2 | “A marker has its cap on. Draw a smile with it and leave it capped. These pictures mean cap on, draw, cap off. Start your trail at the dot.” Point to each as you name it. | B. Off, draw, on. |
 | 3 | “Draw a line between pictures that go together.” | D. Heart to heart, star to star. |
 | 4 | “These badges mean big and heart.” Indicate them from left to right. | M. Heart. |
 | 5 | “These badges mean star and big.” Point to each. | M. Star. |
@@ -52,7 +52,7 @@ Mask later rows. Use a fresh record with the retry row numbers across the top. R
 | 10 | Keep just the tower model visible above this row. “We want that same tower from an empty mat. Here are the three blocks again.” | H. Solid dot. |
 | 11 | “In this computer game a ball bounces. Here are a computer and a person.” | I. Person. |
 | 12 | “Here are two things someone did, played a round and drew the ball for the game.” | J. Drawing the ball. |
-| 13 | “An invitation has a pretend child’s phone number inside. The lock means keep the number private. The globe means put it on a poster for everyone.” | K. Lock. |
+| 13 | “An invitation has a pretend child’s phone number inside. The lock means keep the number private. The globe means put it on a poster for everyone. What should we do with the number?” | K. Lock. |
 | 14 | “It’s someone else’s tablet turn. This child wants to join in. Here the child waits with hands back. Here the child reaches in to tap.” | L. Hands back. |
 
 For C, trace the fixed strip together before the spoken ticket. Accept algorithm, including an approximation. Give feedback privately. Keep the new response beside the old one.

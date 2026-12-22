@@ -46,6 +46,6 @@ Source: California State Parks.
 
 ## EX-T
 
-The 1882 law restricted Chinese labor immigration and barred naturalization. Some groups had exceptions.
+The Chinese Exclusion Act of 1882 barred Chinese laborers from immigrating for ten years. It also barred Chinese immigrants from becoming citizens. Some officials were exempt.
 
 Source: National Archives.

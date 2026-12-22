@@ -3,7 +3,7 @@ piece: opener
 course: world-history-i
 unit: 3.4
 version: draft
-credit: All ours. Primary sources are public domain, one caption translation is CC BY, and one short Secret History excerpt is CC BY-NC-ND, quoted unchanged; each source sheet prints its rights line.
+credit: All ours. Primary sources are public domain (we translated Source L), one caption translation is CC BY, and one short Secret History excerpt is CC BY-NC-ND, quoted unchanged; each source sheet prints its rights line.
 ---
 # Section 3.4 opener: mapping power and defending a claim
 
@@ -27,7 +27,7 @@ Nothing in this section is scored before a student has read your written feedbac
 - **The map.** Collect the folders after day 43. In short phrases, about 5 minutes a map, write on dated
   geography, politics, economy, culture, every link (trade, alliance, war, exchange) and the limit of a source used.
   A dated note that no source records an alliance scores 2; an invented alliance scores 0. Day 44 gives five minutes
-  to read and eight to revise; the folders then stay with you, and you score A2 from them that evening.
+  to read and eight to revise; the folders then stay with you, and you score A2 from them after class on day 45.
 - **The claim.** Collect the closing claims after day 44. Write six lines: the weighing, two explained details, the
   counterclaim, the limit, Chinggis to Khubilai, and the Silk Roads consequence with harms kept. Day 45's first five
   minutes revise it; the revised claim is scored in A2d.
@@ -43,7 +43,8 @@ Nothing in this section is scored before a student has read your written feedbac
 | A2 two sources, evidence and inference | F: trace each half of a statement to its source. |
 | A2a, A2b, A2d | H, with J, K or D. |
 | A3 | C and O: trace each route both ways, market to market. |
-| A4, A5a, A5b | E, F, G. |
+| A4, A5a, A5b | E; F, M; G. |
+| A6 | Q: two regions' bands on one axis. |
 | E44 | P: who gained and who paid. |
 
 ## The sources, and how to handle them
@@ -54,10 +55,11 @@ data/plans/world-history-i/sources.csv. The day 45 packet is reserved: do not sh
 - **Who made each source.** Ibn Battuta and Rubruck were visitors writing for readers at home; Ibn Battuta dictated
   his book in 1355, years after his journeys. Polo told his book to Rustichello for European readers. Ibn al-Athir,
   a historian in Mosul, wrote for Muslim readers about a disaster to his own world; he did not see these events and
-  heard them from people who fled. Ask every day: who made it, when, for whom, and what can it not show?
-- **Their own histories.** Compare the credited Mande keeper’s account with Ibn Battuta’s report of the poets.
+  heard them from people who fled. Ask: who made it, when, for whom?
+- **Their own histories.** On day 42 everyone compares Source L, told by the griot Kandé Kanoté,
+  with Ibn Battuta’s report of the poets (Source H).
   The sheets name the Tarikh al-Sudan, the Kilwa Chronicle and Ezana’s inscriptions as background. The Secret History of
-  the Mongols has one; option d quotes it as Source K.
+  the Mongols has a free translation; option d quotes it as Source K.
 - **Translators' words.** Use the edited excerpts and credited paraphrases on the sheets.
   Identify the peoples and places in each account by name where the evidence permits.
   Use “enslaved people” in course prose and explain that “Tartars” was an outsider’s name for the Mongols.

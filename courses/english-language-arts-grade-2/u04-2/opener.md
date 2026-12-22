@@ -9,11 +9,11 @@ credit: ours
 
 ## What the section does
 
-For three days the class reads a tale that is told in many places and a Japanese folktale, with an invented play for voice practice. Children say who told a tale as the book says it, and nothing more, and tell apart what two animals in a tale think. On day 123 the cycle 20 written check closes the plural work.
+For three days the class reads a tale that is told in many places and a Japanese folktale, with an invented play for voice practice. Children say who told a tale as the book says it, and nothing more, and tell apart what two characters in a tale want. On day 123 the cycle 20 written check closes the plural work.
 
 ## How the days run
 
-Both blocks last 60 minutes. On teaching days ask everyone to show the recalled word or idea. Model the move. Stop at Together to scan every response. If the clue is missing, trace it and ask everyone to try again. Use personal copies for work alone and compare afterward. Wait for the complete Japanese script and reserved exchange before teaching day 124 or using its exit in the next lesson. Keep oral reading turns separate from discussion. Give a private way to respond when a child passes in public.
+Both blocks last 60 minutes. On teaching days ask everyone to show the recalled word or idea. Model the move. Stop at Together to scan every response. If the clue is missing, trace it and ask everyone to try again. Use personal copies for work alone and compare afterward. Keep the two kept lines of the Japanese script out of sight until the day 124 exit. Keep oral reading turns separate from discussion. Give a private way to respond when a child passes in public.
 
 For each exit keep separate marks for the paper task, each spoken response and the dictated word. Read the question from the card. Move down the rows so everyone answers privately. Use the key for that row and record support. Fold the word part out of sight until Foundations. Return marks the next day. A check sitting stays independent and has no extra ticket. A response day starts with notes and a displayed sort.
 
@@ -28,11 +28,12 @@ Choose two reading groups from current errors and include the least fluent reade
 ## The ideas at an adult's level
 
 - **Say only what the book says.** A tale can be told in many places. If the book says who told it, say that. If nobody knows where it began, say that too. Do not guess an origin.
-- **Separate the texts.** Use the completed Ozaki retelling and its reserved lines for day 124. If unavailable, hold that reading and exit. The Lizard play is invented and only for practice.
+- **Separate the texts.** Use the Japanese folktale and its two kept lines for day 124. The Lizard play is invented and only for practice.
 - **Different characters think different things.** Each animal says what it wants in its own words. A child who gives two animals the same view has not yet told them apart.
 - **Voices help the listener.** A different voice for each speaker shows who is talking and what that animal wants.
 - **What the credit on 03 says, and does not say.** It says three things: Wangari Maathai of Kenya took the hummingbird as her symbol and said, "I will be a hummingbird; I will do the best I can"; a film adapted from a folk tale is told in Hatxa Kuĩ, a language of the Amazon forest in Brazil, and a language-heritage group at a university in Spain shared it; people tell their own versions in other places. It does not say where the tale began, and no source we checked confirmed a Quechua or Andean origin, so none is claimed. Never attach the tale to one people.
-- **Why the invented play cannot stand in for the Japanese tale.** The Lizard play was made up for voice practice and claims no culture. The Japanese folktale on day 124 is a real tale from Japan, retold from Yei Theodora Ozaki's edition. Only it can show children a viewpoint from a living tradition, so the day 124 reading and exit wait for it and the play is practice only.
+- **Why the invented play cannot stand in for the Japanese tale.** The Lizard play was made up for voice practice. It is close to a traditional Mexican tale but is not that tale, and must not be taught as one. The Japanese folktale on day 124 is a real tale from Japan, retold from Yei Theodora Ozaki's edition. Only it can show children a viewpoint from a living tradition, so the day 124 reading and exit use it and the play is practice only.
+- **What we can say about the Japanese tale.** It was passed on by word of mouth and printed in picture books for children in Japan more than two hundred years ago. Its first source is not known. Tellings differ: in some the tree is a pine, and the flowers are not always cherry. Ozaki’s English telling, from more than one hundred years ago, follows a modern Japanese version by the writer Iwaya Sazanami. The tale is set long ago and is not a picture of Japan today.
 - **A point of view is not an action.** What a character does can be seen. A point of view is what the character wants or believes, and the child finds it in the character's own words. Two characters can act alike and still want different things.
 
 ## The errors in plain words

@@ -41,15 +41,15 @@ Teacher only. Read every child’s own response after collection. Include the ma
 - **E14** asks: Fenmark Panel, invented for practice. Use the key: what kind of feature is place A?
   - Answer: A cape: land that sticks out into water, as the key shows.
   - Wrong: A bay. (error F, a cape called a bay)
-  - Wrong: It is the brown one. (error B, color in place of the key)
+  - Wrong: It is the white one. (error B, color in place of the key)
 - **E14b** asks: On the Fenmark Panel, what kind of feature is place B?
   - Answer: A bay: water that curves into the land, as the key shows.
   - Wrong: A cape. (error F, a bay called a cape)
 - **E14c** asks: On the Fenmark Panel, what kind of feature is place C?
-  - Answer: Mountains: the key's brown triangles show a row of mountains.
+  - Answer: Mountains: the key's triangles show a row of mountains.
   - Wrong: Fenmark. (error F, a state or place name given as a landform)
 - **E14d** asks: On the Fenmark Panel, what kind of feature is place D?
-  - Answer: A river: the key's wavy blue line shows a river.
+  - Answer: A river: the key's wavy line shows a river.
   - Wrong: A lake. (error F, a river called a lake)
 
 ## Day 15
@@ -63,7 +63,7 @@ Teacher only. Read every child’s own response after collection. Include the ma
 
 Teacher example, not shown to children: Massachusetts touches New Hampshire, Vermont, New York, Connecticut and Rhode Island (source 12B).
 
-Drawing notes for the Fenmark Panel (for whoever prints it): A is land that sticks out into the water; B is water that curves into the land; C is a row of brown triangles; D is a wavy blue line. The key says brown triangles are mountains, a wavy blue line is a river, a cape is land that sticks out into water and a bay is water that curves into the land. The exit card (cards-exits-11-15.md) carries the same placements and key.
+The Fenmark Panel is printed on the day 14 slips (blank-exit-day14) in black and white. No printer: draw it from these notes. A is land that sticks out into the water; B is water that curves into the land; C is a row of triangles; D is a wavy line. The key says triangles are mountains, a wavy line is a river, a cape is land that sticks out into water and a bay is water that curves into the land. Print the letters, the drawing and the key on the child's panel. Do not print which kind each letter is.
 
 ## Practice card keys (teacher only)
 
