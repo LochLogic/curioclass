@@ -23,7 +23,7 @@ Valley hunters gathered, cut with stone. Grain farming, goat breeding increased 
 
 P permanent fields beside homes. Q seasonal herd moves. R shifting plots, resting fields.
 
-Granaries exceed yearly needs. Many homes cluster together. Unequal inherited land rights. Others feed year-round potters. Councils set rules. Shared religious rites. Craft apprentices. Cast metal tools, woven water-lifting baskets, painted walls. Crews built a forty-meter platform. Trained speakers transmit land histories across generations.
+This year's grain harvest exceeds the community's yearly food needs. Many homes cluster together. Unequal inherited land rights. Others feed year-round potters. Councils set rules. Families gather each season for worship. Beginners practice weekly under experienced potters. Workers pour molten metal into blade molds and weave tight baskets for a well. Painted walls. Crews built a forty-meter platform. Trained speakers transmit land histories across generations.
 
 Towns swap grain and stone.  
 Visitors teach weaving.  
