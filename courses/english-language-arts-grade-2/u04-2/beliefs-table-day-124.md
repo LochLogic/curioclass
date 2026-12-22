@@ -11,9 +11,9 @@ Write your own notes. Use each speaker’s words.
 
 Day 124
 
-Old man | Words ______ | Hope ______
+Old man | Did ______ | Words ______ | Hope ______
 
-Neighbor | Words ______ | Hope ______
+Neighbor | Did ______ | Words ______ | Hope ______
 
 Day 125. Invented play
 

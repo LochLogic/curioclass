@@ -28,7 +28,7 @@ Teacher guide. Prepare the indicated pictures. Display the separate ruler page o
 
 ## Day 61 exit: a mitten model and a ruler
 
-**Picture:** a smooth plastic mitten model with a card seed that keeps sliding off. Two cards: swap in fuzzy cloth where the seed touches, and paint the mitten red. Also a paper bird on a string, wings up. A ruler drawn in whole centimeters from 0 at a taped line, with a card seed's edge stopping at the 17 mark.
+**Picture:** a smooth plastic mitten model with a card seed that keeps sliding off. Two cards: swap in fuzzy cloth where the seed touches, and paint the mitten red. Also a paper bird on a string, wings up. A ruler drawn in whole centimeters from 0 at a taped line, with a card seed's front edge stopping at the 17 mark and an arrow, labeled front edge, pointing at that edge.
 
 **Say (a):** "Look at a card seed that keeps sliding off a smooth plastic mitten model. Touch what to change: swap in fuzzy cloth where the seed touches, or paint the mitten red."
 
@@ -38,7 +38,7 @@ Teacher guide. Prepare the indicated pictures. Display the separate ruler page o
 
 **Key (teacher):** anything it leaves out: how a real bird flies, its weight, what it eats. An omission gets descriptive feedback.
 
-**Say (c):** "Look at the ruler picture. Zero is at the taped line. A card seed rode on a felt strip and stopped with its edge at one mark. Read where the edge stops, to the whole centimeter."
+**Say (c):** "Look at the ruler picture. Zero is at the taped line. A card seed rode on a felt strip and stopped with its front edge at one mark. Read where the front edge stops, to the whole centimeter."
 
 **Key (teacher):** 17 centimeters. Each child selects one digit for tens and one for ones. A misread ruler gets descriptive feedback and no letter.
 
@@ -69,7 +69,7 @@ Teacher guide. Prepare the indicated pictures. Display the separate ruler page o
 
 <div style="page-break-before:always;font-size:18pt">Day 61c. Invented for practice</div>
 
-<div style="margin:.2in 0"><svg xmlns="http://www.w3.org/2000/svg" width="820" height="220" viewBox="0 0 820 220" style="width:100%;height:auto" role="img" aria-label="Centimeter ruler and strip"><g stroke="#151515" stroke-width="3" fill="white"><rect x="45" y="108" width="720" height="70"/><rect x="45" y="43" width="612" height="60" fill="#eee"/><path d="M45 20 V134" stroke-width="6"/><rect x="580" y="25" width="77" height="78"/><path d="M45 108v25M81 108v25M117 108v25M153 108v25M189 108v25M225 108v25M261 108v25M297 108v25M333 108v25M369 108v25M405 108v25M441 108v25M477 108v25M513 108v25M549 108v25M585 108v25M621 108v25M657 108v25M693 108v25M729 108v25M765 108v25"/></g><g font-family="Helvetica" font-size="28" fill="black"><text x="65" y="82">felt</text><text x="5" y="210">tape</text><text x="727" y="210">cm</text><text x="587" y="70">seed</text><text x="37" y="164">0</text><text x="73" y="164">1</text><text x="109" y="164">2</text><text x="145" y="164">3</text><text x="181" y="164">4</text><text x="217" y="164">5</text><text x="253" y="164">6</text><text x="289" y="164">7</text><text x="325" y="164">8</text><text x="361" y="164">9</text><text x="389" y="164">10</text><text x="425" y="164">11</text><text x="461" y="164">12</text><text x="497" y="164">13</text><text x="533" y="164">14</text><text x="569" y="164">15</text><text x="605" y="164">16</text><text x="641" y="164">17</text><text x="677" y="164">18</text><text x="713" y="164">19</text><text x="749" y="164">20</text></g></svg></div>
+<div style="margin:.2in 0"><svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 -40 820 260" style="width:100%;height:auto" role="img" aria-label="Centimeter ruler and strip"><g stroke="#151515" stroke-width="3" fill="white"><rect x="45" y="108" width="720" height="70"/><rect x="45" y="43" width="612" height="60" fill="#eee"/><path d="M45 20 V134" stroke-width="6"/><rect x="580" y="25" width="77" height="78"/><path d="M45 108v25M81 108v25M117 108v25M153 108v25M189 108v25M225 108v25M261 108v25M297 108v25M333 108v25M369 108v25M405 108v25M441 108v25M477 108v25M513 108v25M549 108v25M585 108v25M621 108v25M657 108v25M693 108v25M729 108v25M765 108v25"/><path d="M657 -32V8"/><path d="M648 4h18l-9 17z" fill="#151515"/></g><g font-family="Helvetica" font-size="28" fill="black"><text x="65" y="82">felt</text><text x="5" y="210">tape</text><text x="727" y="210">cm</text><text x="587" y="70">seed</text><text x="672" y="-8">front edge</text><text x="37" y="164">0</text><text x="73" y="164">1</text><text x="109" y="164">2</text><text x="145" y="164">3</text><text x="181" y="164">4</text><text x="217" y="164">5</text><text x="253" y="164">6</text><text x="289" y="164">7</text><text x="325" y="164">8</text><text x="361" y="164">9</text><text x="389" y="164">10</text><text x="425" y="164">11</text><text x="461" y="164">12</text><text x="497" y="164">13</text><text x="533" y="164">14</text><text x="569" y="164">15</text><text x="605" y="164">16</text><text x="641" y="164">17</text><text x="677" y="164">18</text><text x="713" y="164">19</text><text x="749" y="164">20</text></g></svg></div>
 
 <div style="page-break-before:always;font-size:18pt">
 <h2>Choice cards</h2>

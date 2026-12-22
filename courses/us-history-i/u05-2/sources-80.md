@@ -49,10 +49,10 @@ counted people as property.
 **Source D. William Morris Smith, photograph, Company E, 4th United States Colored Infantry, at Fort Lincoln,
 District of Columbia, between 1863 and 1866.** Public domain; Library of Congress, Civil War glass negatives.
 
-![A company of Black soldiers in uniform stands in two rows with rifles, officers in front](https://upload.wikimedia.org/wikipedia/commons/5/5e/District_of_Columbia._Company_E%2C_4th_U.S._Colored_Infantry%2C_at_Fort_Lincoln_LOC_cwpb.04294.jpg)
+![A company of Black soldiers in uniform stands in two rows with rifles, a sergeant with a sword at the left end](https://upload.wikimedia.org/wikipedia/commons/5/5e/District_of_Columbia._Company_E%2C_4th_U.S._Colored_Infantry%2C_at_Fort_Lincoln_LOC_cwpb.04294.jpg)
 
-In words: about thirty soldiers in uniform stand in two rows with rifles at their sides; their officers stand in
-front. It is a posed company photograph at a fort that guarded Washington.
+In words: about thirty soldiers in uniform stand in two rows, most with rifles; a sergeant with a sword
+stands at the left end. It is a posed company photograph at a fort that guarded Washington.
 
 **Source E. Thomas Nast, "Franchise. And Not This Man?", Harper's Weekly, August 5, 1865.** Public domain; Library
 of Congress.

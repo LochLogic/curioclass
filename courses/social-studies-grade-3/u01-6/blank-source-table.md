@@ -1,10 +1,18 @@
 ---
 piece: blank
+teacher_note: Each child fills two rows alone, for the two sources they chose. Use the Nation Card for the nation's passage, once it has passed the sensitivity read.
 course: social-studies-grade-3
 unit: 1.6
 version: draft, not yet taught
 credit: ours
 ---
-# Source Table (days 20 and 21)
+# Source Table (day 20)
 
-A table of the unit's four sources: the current town map, the early map, the landmark photograph and caption, and the nation's passage (once it has passed the sensitivity read). Columns: source, what it shows, one detail we could use in a claim. Each child completes two chosen rows independently. Use the Nation Card for the spoken passage. Day 21 uses the two maps.
+Pick two sources. Fill in their rows.
+
+| Source | What it shows | One detail I could use in a claim |
+|---|---|---|
+| Current town map<br><br><br><br> | | |
+| Early map of our town<br><br><br><br> | | |
+| Landmark photograph and caption<br><br><br><br> | | |
+| Nation Card<br><br><br><br> | | |
