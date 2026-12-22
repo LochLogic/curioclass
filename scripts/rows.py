@@ -2,7 +2,8 @@
 
     python -X utf8 scripts/rows.py upsert <course> <table> --key <col>[,<col>...] <col>=<value> ... [--value-file <col>=<file>] [--dry-run]
     python -X utf8 scripts/rows.py delete <course> <table> --key <col>[,<col>...] <col>=<value> ... [--dry-run]
-    python -X utf8 scripts/rows.py check [<course> ...]     every plan CSV splits into the same records as Python's csv reader
+    python -X utf8 scripts/rows.py check [<course> ...]     every plan CSV splits into the same records as Python's csv reader,
+                                                            and no row has more cells than its header (an unquoted comma)
     python -X utf8 scripts/rows.py --self-test
 
 <table> is a file of data/plans/<course>/ without .csv (items, wrongs, days, materials, handbacks, sources, ...);
@@ -20,6 +21,7 @@ import io
 import os
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -136,20 +138,32 @@ def check(courses):
     files = [p for c in courses or sorted(x.name for x in PLANS.iterdir() if x.is_dir())
              for p in sorted((PLANS / c).glob('*.csv'))]
     if not courses:                            # the shared tables too (debt.csv, pass-marks.csv, later.csv, ...)
-        files += sorted(PLANS.glob('*.csv'))
-    for p in files:
+        files += sorted(PLANS.glob('*.csv')) + [p for p in (PLANS.parent / 'homes.csv',) if p.exists()]
+    with ThreadPoolExecutor(8) as ex:          # thousands of small stamp files: read them side by side
+        texts = list(ex.map(lambda p: p.read_bytes().decode('utf-8'), files))
+    for p, text in zip(files, texts):
         n += 1
-        text = p.read_bytes().decode('utf-8')
+        name = p.relative_to(PLANS.parent if p.parent == PLANS.parent else PLANS).as_posix()
         try:
             recs = records(text)
         except SystemExit as e:
-            print('FAIL %s: %s' % (p.relative_to(PLANS).as_posix(), e))
+            print('FAIL %s: %s' % (name, e))
             bad += 1
             continue
         ref = list(csv.reader(io.StringIO(text, newline='')))
         if ''.join(r for r, _ in recs) != text or [f for _, f in recs] != ref:
-            print('FAIL %s: records differ from the csv reader' % p.relative_to(PLANS).as_posix())
+            print('FAIL %s: records differ from the csv reader' % name)
             bad += 1
+        at = 1                      # the line each record starts on, so the row can be found
+        for raw, f in recs:
+            if len(f) > len(recs[0][1]):
+                print('FAIL %s line %d: %d cells under a %d-column header; quote the cell that holds a comma (%s)'
+                      % (name, at, len(f), len(recs[0][1]), f[0][:40]))
+                bad += 1
+            at += raw.count('\n')
+    if not n:
+        print('FAIL rows check: it looked at no file')
+        bad += 1
     print('rows check: %d files, %d problems' % (n, bad))
     return 1 if bad else 0
 
@@ -185,6 +199,12 @@ def self_test():
             raise AssertionError('accepted %s' % (bad,))
         except SystemExit:
             pass
+    good = f.read_bytes()
+    assert check(['c']) == 0
+    f.write_bytes(good + b'x9,one, two,three\r\n')          # an unquoted comma: four cells under three columns
+    assert check(['c']) == 1, 'a row longer than the header passed'
+    f.write_bytes(good)
+    assert check(['no-such-course']) == 1, 'a check of no file passed'
     procs = [subprocess.Popen([sys.executable, __file__, '--race-worker', str(d), str(k)],
                               stdout=subprocess.DEVNULL) for k in range(5)]
     assert [p.wait() for p in procs] == [0] * 5
