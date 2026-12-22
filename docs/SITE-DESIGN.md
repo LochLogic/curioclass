@@ -155,7 +155,7 @@ For administrators and policy readers, from a state department of education down
 top to bottom, and how it is built. Not a teacher or student page, so the print-and-offline rule bends here: the pages
 load data as you browse, and the reader prints the open view only.
 
-- **Draft banner and noindex** stay until marketing starts: all curriculum written and at least 75 percent of the
+- **Draft banner and noindex** stay until course marketing starts: all curriculum written and at least 75 percent of the
   instruments the written days name built (Cory, 2026-11-29, Desk q-front-office-1; denominator 2026-12-13).
 - **The Front Office** shows the six layers as a flow with counts, a skill ladder per subject (strand by grade), every
   course by grade, and a reader drawer. Each view has its own link (`#subject/course/unit`).

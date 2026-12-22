@@ -2967,3 +2967,14 @@ lanes", "The lanes") and ENGINES.md.
 - **The ELA needs-text rule stays** (Cory, 2026-12-21, option B): at least 80 percent of a grade's questions must
   need the text, spelling and talk items included; ELA grades 4 and 5 items are rewritten after the reset before PR
   #1652 lands (later.csv L224). Leaving those item kinds out of the count was the alternative not taken.
+- **The forward plan** (Cory, 2026-12-21, in chat after the cleanroom review: "you now own this project", then "lets go
+  ahead and write it all up"): docs/pipeline/shared/plan-docs/2026-12-22-forward-plan.md, phased in ROADMAP "The way
+  forward". New lesson days do not pause; they get about half of each pool, because unused tokens are lost. The review
+  had advised a pause until classroom results.
+- **Tools are open again** (Cory, 2026-12-21): "that entire premise is open for change and no rules are firm". He wants
+  visual tools that go with lessons, serve teachers, parents, homeschoolers and tutors, are at least semi-fun, and are
+  high quality in content and graphics. A full study comes first; nothing is built, removed or reshaped until he
+  approves a design. This suspends the 2026-12-09 build order (ROADMAP Track 1).
+- **Two marketing gates** (Cory, 2026-12-21): tools may be promoted once the study names the ones that fit any design.
+  Courses keep the older rule. This changes the 2026-11-24 rule for tools only.
+- **Backlog section A** (the lead, 2026-12-21, delegated owner calls): the picks are in HANDOFF "Next steps".
