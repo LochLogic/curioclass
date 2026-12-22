@@ -5,7 +5,7 @@ author: "Curio Class"
 year: 2026
 kind: "literary"
 form: "short story in three chapters"
-word_count: 490
+word_count: 492
 use: "Cold reading for the winter check, days 81 and 82; returned on day 83"
 days: "81, 82, 83"
 first_day: 81
@@ -19,7 +19,7 @@ Keep this out of every lesson, home page and practice before day 81. Invented. A
 
 The scarf and the loose loop are there because a tight or rough tie can hurt a young trunk. The knot is not named and no steps are given to copy.
 
-Word count includes everything inside the reading markers, headings included. No numerical reading-level result is claimed. Sensitivity and expert text reads are pending.
+Word count includes everything inside the reading markers, headings included. No numerical reading-level result is claimed. Sensitivity read passed 2026-12-22. Expert text read is pending.
 
 <!-- reading-text:start -->
 ### The Dock Knot
@@ -50,7 +50,7 @@ Word count includes everything inside the reading markers, headings included. No
 
 **Chapter 3. The Nail**
 
-10. In the morning, the other workers came to look. “Who tied this?” asked one of them. Her daughter Inez was in Dario’s class. “I did,” said Dario. It was the most he had said to anyone in weeks. “Show me,” said Inez. She got it wrong twice, laughed, and got it right.
+10. In the morning, the other workers came to look. “Who tied this?” asked one of them. Her daughter Inez was in Dario’s class. “I did,” said Dario. It was the most he had said to anyone from school in weeks. “Show me,” said Inez. She got it wrong twice, laughed, and got it right.
 
 11. That evening Dario emptied his bag. The rope was still outside, holding up the tree. He put his fishing cap on the nail, on top of his mother’s hat. “There,” he said.
 

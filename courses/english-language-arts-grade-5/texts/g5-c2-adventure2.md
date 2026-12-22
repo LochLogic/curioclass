@@ -17,7 +17,7 @@ rights_checked: "2026-12-22"
 
 Keep this out of every lesson, home page and practice before day 157. Invented. The outside teller reports what Joss does and says and never states his thoughts. The paragraph about the second group shows something Joss cannot see. Do not state the shared lesson for children. Okoro is said oh-KOR-oh.
 
-Word count includes everything inside the reading markers, headings and labels included. No numerical reading-level result is claimed. Sensitivity and expert text reads are pending.
+Word count includes everything inside the reading markers, headings and labels included. No numerical reading-level result is claimed. Sensitivity read passed 2026-12-22. Expert text read is pending.
 
 <!-- reading-text:start -->
 ### The Last Ribbon

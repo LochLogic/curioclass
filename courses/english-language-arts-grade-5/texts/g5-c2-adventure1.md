@@ -15,9 +15,9 @@ rights_checked: "2026-12-22"
 
 ## Reading notes
 
-Keep this out of every lesson, home page and practice before day 157. Invented. The teller is a child in the story and shares private thoughts, including a lie the teller thinks about and does not tell. The adult guide is present throughout, and the group turns back. Do not state the shared lesson for children. Delfina is said del-FEE-nuh.
+Keep this out of every lesson, home page and practice before day 157. Invented. The teller is a child in the story and shares private thoughts, including a cover story the teller thinks about and does not tell. The adult guide is present throughout, and the group turns back. Do not state the shared lesson for children. Delfina is said del-FEE-nuh.
 
-Word count includes everything inside the reading markers, headings and labels included. No numerical reading-level result is claimed. Sensitivity and expert text reads are pending.
+Word count includes everything inside the reading markers, headings and labels included. No numerical reading-level result is claimed. Sensitivity read passed 2026-12-22. Expert text read is pending.
 
 <!-- reading-text:start -->
 ### The Spare Light

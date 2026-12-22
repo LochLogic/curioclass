@@ -69,7 +69,7 @@ ___________________________________________________________
 
 ## 7
 
-How could deep plowing in fall lead to fewer pumpkins the next summer? Explain each step.
+Suppose a deep plow broke into many squash bee nests in the fall. What might happen to the pumpkins there the next summer? Explain each step.
 
 ___________________________________________________________
 
@@ -93,11 +93,11 @@ ___________________________________________________________
 
 An editor needs three facts fast. Write the number of the source that gives each one.
 
-a. Which plant blooms in September?
+a. The plant that blooms in September.
 
-b. How long after the first flowers does the second kind open?
+b. The wait between the first flowers and the second kind.
 
-c. How deep do many squash bees nest?
+c. The depth of many squash bee nests.
 
 a. Source ______  b. Source ______  c. Source ______
 

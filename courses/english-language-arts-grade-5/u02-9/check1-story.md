@@ -71,7 +71,7 @@ ___________________________________________________________
 
 ## 7
 
-What must a reader know from Chapter 1 when Dario runs inside in Chapter 2? Explain why it matters.
+What must a reader know from the first chapter to understand why Dario runs inside? Explain why it matters.
 
 ___________________________________________________________
 

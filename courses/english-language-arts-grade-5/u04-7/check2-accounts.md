@@ -33,7 +33,7 @@ What matters most to each writer about the planting? Write one line for each wri
 
 Dr. Rao makes two points. What evidence supports each one?
 
-| Trees along the creek can join the patches. | Trees should be planted close together. |
+| His point about trees along the creek | His point about spacing the trees |
 | --- | --- |
 | ____________________ | ____________________ |
 | ____________________ | ____________________ |

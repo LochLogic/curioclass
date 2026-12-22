@@ -15,9 +15,9 @@ rights_checked: "2026-12-22"
 
 ## Reading notes
 
-Keep this out of every lesson, home page and practice before day 157. Invented. Papaw speaks a regional English of the southern Appalachian mountains with Callie and a more formal English on the radio. “Fixing to” means about to. “Might could” means might be able to. These forms follow rules of their own and are not mistakes; never correct them, act them out for laughs or ask a child to imitate them. The poem’s speaker uses everyday speech. Do not tell children these meanings during the check unless a child asks what a phrase means; then give the meaning only and note it.
+Keep this out of every lesson, home page and practice before day 157. Invented. Papaw speaks a regional English of the southern Appalachian mountains with Callie and a more formal English on the radio. “Fixing to” means about to. “Might could” means might be able to. “Them clouds” means those clouds. These forms follow rules of their own and are not mistakes; never correct them, act them out for laughs or ask a child to imitate them. The poem’s speaker uses everyday speech that follows rules too. “Ain’t nobody rushing you” means nobody is rushing you, and “gonna” means going to. Do not tell children these meanings during the check unless a child asks what a phrase means; then give the meaning only and note it.
 
-Word count includes everything inside the reading markers, headings and labels included. No numerical reading-level result is claimed. Sensitivity and expert text reads are pending.
+Word count includes everything inside the reading markers, headings and labels included. No numerical reading-level result is claimed. Sensitivity read passed 2026-12-22. Expert text read is pending.
 
 <!-- reading-text:start -->
 ### At the Trail Gate
@@ -57,4 +57,6 @@ and say, *Well, now.*
 
 - [Yale Grammatical Diversity Project, Multiple modals](https://ygdp.yale.edu/phenomena/multiple-modals). checked: 2026-12-22. “Might could” is spoken across the South Midland and southern United States, North Carolina included.
 - [Yale Grammatical Diversity Project, Fixin’ to](https://ygdp.yale.edu/phenomena/fixin-to). checked: 2026-12-22. Used by speakers in the southern United States for something about to happen.
+- [Yale Grammatical Diversity Project, Demonstrative them](https://ygdp.yale.edu/phenomena/demonstrative-them). checked: 2026-12-22. “Them” before a noun, meaning those, is used in Appalachian English and other varieties.
+- [Yale Grammatical Diversity Project, Negative inversion](https://ygdp.yale.edu/phenomena/negative-inversion). checked: 2026-12-22. Patterns like “Ain’t nobody” follow rules in African American English and in southern white varieties, Appalachian English included.
 - Original scene and poem by Curio Class.
