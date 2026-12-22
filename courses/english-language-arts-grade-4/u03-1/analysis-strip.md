@@ -10,20 +10,20 @@ teacher_note: Cut rows apart. Hand out only the current row after spelling colle
 
 | Day | | |
 |---|---|---|
-| 81 | Mark the parts of constructed. | What does constructed mean? |
-| 82 | Mark the parts of reconstruct. | What does reconstruct mean? |
-| 83 | Mark the parts of restructuring. | What does restructuring mean? |
-| 84 | Mark the parts of instructed. | What does instructed mean? |
-| 85 | Mark the parts of constructive. | What does constructive mean? |
-| 87 | Mark the parts of transformed. | What does transformed mean? |
-| 88 | Mark the parts of reformed. | What does reformed mean? |
-| 89 | Mark the parts of uniformly. | What does uniformly mean? |
-| 90 | Mark the parts of transforming. | What does transforming mean? |
-| 92 | Mark the parts of descriptively. | What does descriptively mean? |
-| 93 | Mark the parts of subtracted. | What does subtracted mean? |
-| 94 | Mark the parts of distracted. | What does distracted mean? |
-| 95 | Mark the parts of attractive. | What does attractive mean? |
-| 96 | Mark the parts of supportive. | What does supportive mean? |
-| 97 | Mark the parts of reporter. | What does reporter mean? |
-| 100 | Mark the parts of objected. | What does objected mean? |
-| 101 | Mark the parts of auditoriums. | What does auditoriums mean? |
+| 81 | In overview paragraph 8, find the word that tells how boats floated. Write it and mark its parts. | What does that word mean in that sentence? |
+| 82 | In chapter 1, paragraph 7, find the word for what led to different judgments. Write it and mark its parts. | What does that word mean in that sentence? |
+| 83 | In chapter 3, paragraph 2, find how a nickname can make an argument. Write that word and mark its parts. | What does that word mean in that sentence? |
+| 84 | In paragraph 4 of the speech, find the word that describes the crossing. Write it and mark its parts. | What does that word mean in that sentence? |
+| 85 | In Heracles paragraph 3, find the word that tells how clearing the stalls seemed. Write it and mark its parts. | What does that word mean in that sentence? |
+| 87 | In chapter 4, paragraph 1, find the word that describes the story some maps tell. Write it and mark its parts. | What does that word mean in that sentence? |
+| 88 | In chapter 4, paragraph 4, find the word that describes the purchase. It is in the last sentence. Write it and mark its parts. | What does that word mean in that sentence? |
+| 89 | In Hall’s June 25 account, trees hide the lake from view. Find the word just before “forest.” Write it and mark its parts. | What does that word mean in that sentence? |
+| 90 | In chapter 5, paragraph 4, find the word that describes the embankment. Write it and mark its parts. | What does that word mean in that sentence? |
+| 92 | In scene 1, what did Mother think Ada was doing? Find the word before “fallen.” Write it and mark its parts. | What does that word mean in that sentence? |
+| 93 | In the opening direction of scene 2, find what Ben is doing. Write that word and mark its parts. | What does that word mean in that sentence? |
+| 94 | In scene 3, what does Ada compare the width of the bend to? Write that word and mark its parts. | What does that word mean in that sentence? |
+| 95 | In scene 4, Mrs. Reed tells the purpose of the paper. Find what its writers want to do to the legislature. Write that word and mark its parts. | What does that word mean in that sentence? |
+| 96 | In chapter 2, paragraph 4, a comparison helps us imagine a project. Find the word that describes that project. Write it and mark its parts. | What does that word mean in that sentence? |
+| 97 | In scene 5, find the word that tells how the memorial speaks. Write it and mark its parts. | What does that word mean in that sentence? |
+| 100 | In the opening direction of scene 7, find the word for how Mother reads. Write it and mark its parts. | What does that word mean in that sentence? |
+| 101 | In scene 8, where does Ben set the wooden boat? Write that word and mark its parts. | What does that word mean in that sentence? |

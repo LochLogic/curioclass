@@ -7,10 +7,10 @@ credit: ours
 ---
 # Word study
 
-Mark the shared root in eruptive and disrupts.
+Read Article C, Warnings in sequence, paragraph 2. Which word shares a root with eruptive? Mark that root in both words.
 
 ___________________________
 
-What does the shared part mean?
+In that scene, what can a warning do to the fox’s approach? Use the meaning of the root.
 
 ___________________________

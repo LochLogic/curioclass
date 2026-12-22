@@ -10,7 +10,7 @@ teacher_note: Cut rows in date order. Give only the matching row after collectin
 
 | | |
 |---|---|
-| Mark the parts of inaudible. __________ | What does inaudible mean? __________________ |
-| Mark the parts of reconstructing. __________ | What does reconstructing mean? __________________ |
-| Mark the parts of informed. __________ | What does informed mean? __________________ |
-| Mark the parts of uniformity. __________ | What does uniformity mean? __________________ |
+| In chapter 8, paragraph 1, find the word for how the first claim leaves cost. Write it and mark its parts. __________ | What does that word mean in that sentence? __________________ |
+| In chapter 8, paragraph 5, a link cannot turn some facts into support. Find the word for such a fact. Write it and mark its parts. __________ | What does that word mean in that sentence? __________________ |
+| In chapter 8, paragraph 4, find what the invented speaker cannot become. Write that word and mark its parts. __________ | What does that word mean in that sentence? __________________ |
+| In the paragraph beginning “First,” find what the writers look for in similar works. Write that word and mark its parts. __________ | What does that word mean in that sentence? __________________ |

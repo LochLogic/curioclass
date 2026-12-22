@@ -641,7 +641,7 @@ s02-X68,It needs work.,,,AJ,Connect the located detail to the claim with an expl
 s02-X68,The drawing has to come first because the researcher used it to test the armor's strength.,,,A,Locate a detail and explain its connection to the claim.
 s02-X69,It waited there for them.,,,Z,Establish the situation and participants before the choice.
 s02-X69,The skunk was in a nice place.,,,AB,Replace one generic phrase with a concrete sensory detail.
-s02-X71,"Eli said, I cannot see her now.",,,AO,Enclose the speech and place the separating comma in a model before editing.
+s02-X71,"Eli said, I cannot see Pip now.",,,AO,Enclose the speech and place the separating comma in a model before editing.
 s02-X73,A pale broad patch lay beside Pip.,,,AF,Rehearse size before physical quality in the model sentence.
 s02-X73-detail,Everything looked nice beside Pip.,,,AB,Replace one generic phrase with a concrete sensory detail.
 s02-X66,I shared my corrected sketch. Only afterward did I check the diagram and make the correction.,,,AA,Reorder events so each grows from the preceding one.
@@ -678,12 +678,12 @@ s03-X92,Holding the stake follows the stage direction.,,,AI,Observed response mi
 s03-X93,He is nice.,,,F,Observed response misses this task: Ben realizes Ada was thinking about the start of the journey. He stops counting trips until he knows what the blocks mean and sets only one block beside the boat. Accept a supported description of that response.
 s03-X94,It is a nice place.,,,F,"Observed response misses this task: The gust lifts a corner of the map, so Ada catches it."
 s03-X95,The script and the reading give Ben the same number of apples.,,,AI,Use the matching register repair.
-s03-C95-ownership,There map remains beside the basket.,,,V,Use the matching register repair.
+s03-C95-ownership,There reason is larger trade.,,,V,Finds the reason but keeps the place word where ownership is meant.
 s03-X96,They want the canal.,,,H,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt."
 s03-X96,Toll payments already paid the debt.,,,B,"Observed response misses this task: The memorial expects new revenues to pay borrowing costs. Income from public salt works or higher state land values could cover interest, or tolls could pay down the debt."
 s03-X97,One text has a map. One has a homeland.,,,AD,Observed response misses this task: Ben takes the family's question beyond its own fence. The history shows why other people and Nations have their own concerns about land: the Onondaga Nation describes care for its homeland across generations. Accept another connection grounded in both texts that keeps the family's perspective distinct.
 s03-X97,The play family speaks for the Onondaga Nation.,,,C,Observed response misses this task: Ben takes the family's question beyond its own fence. The history shows why other people and Nations have their own concerns about land: the Onondaga Nation describes care for its homeland across generations. Accept another connection grounded in both texts that keeps the family's perspective distinct.
-s03-X100,"A character says I in the play, so both versions have first-person narrators.",,,AJ,Use the matching register repair.
+s03-X100,"A character says I in the play, so both versions have first-person narrators.",,,AJ,Takes a character’s spoken I as the teller of the stage direction.
 s03-X101,I put them down. Then I went.,,,AK,"Observed response misses this task: For example, I stood at the kitchen table with our family's questions about the canal route. Accept first-person openings that establish who is telling, the setting and why the family is gathering its papers."
 s03-R101-decision,"The reply guarantees the tree is safe, so Ada stops asking.",,,C,Use the matching register repair.
 s03-A86a,I asked twice whether transport would be cheap.,,,J,Use the matching register repair.
@@ -700,7 +700,7 @@ s03-A91d,Busy cities are my favorite.,,,A,Use the matching register repair.
 s03-A98a,Ada plants the stake to protect the boat.,,,C,Use the matching register repair.
 s03-A98b,Ada is nice.,,,F,Use the matching register repair.
 s03-A98c,Ada changes because she is my favorite.,,,A,Use the matching register repair.
-s03-A98d,Ada watched Ben.,,,G,Use the matching register repair.
+s03-A98d,Ada folded the map.,,,G,Uses simple past where past progressive is asked for.
 s03-A99a,Sheds already protect all waiting grain.,,,B,Use the matching register repair.
 s03-A99b,Wait to open the canal.,,,H,Use the matching register repair.
 s03-A99b-example,Delay the opening until storage is ready.,,,H,Use the matching register repair.
@@ -716,9 +716,9 @@ s03-A108b-counts,Three boats arrived in the afternoon.,,,C,Use the matching regi
 s03-A108c,I like mornings better.,,,A,Use the matching register repair.
 s03-A108c-limit,The log shows every crew needs morning service all season.,,,R,Use the matching register repair.
 s03-A115-process,I copied the same sentences neatly.,,,S,Use the matching register repair.
-s03-A115a,"The boat could carry apples but, the family still had questions.",,,T,"Observed response misses this task: The boat could carry apples, but the family still had questions."
-s03-A115b,The crew dug yesterday.,,,G,Use the matching register repair.
-s03-A115c,The workers were walking along.,,,U,"Observed response misses this task: For example, The workers were walking along the route. Accept any fitting complete place phrase."
+s03-A115a,"Ben still wants the apples to travel farther but, Ada still wants the tree there.",,,T,Puts the comma after but.
+s03-A115b,Ada put her pencil down.,,,G,Uses simple past where past progressive is asked for.
+s03-A115c,The map is on.,,,U,Leaves the place phrase without its object.
 s03-A115d,Two workers left there tools there.,,,V,Use the matching register repair.
 s03-A115-theme,The same events happen in all three tales.,,,W,Use the matching register repair.
 s03-A115-word,Herculean means the name of the hero.,,,X,Use the matching register repair.
@@ -799,12 +799,12 @@ s03-X101-time,"I put the papers down. For example, I picked them up.",,,AB,"Obse
 s03-X101-ending,Then a circus rolled into town.,,,AC,"Observed response misses this task: For example, I left our questions beside the map, ready for the morning. Accept an ending consistent with gathering the papers and continuing to ask about the route."
 s03-X106-detail,Five million dollars was the full amount paid.,,,B,Observed response misses this task: The commissioners estimated that the work would cost no more than five million dollars. That figure gave lawmakers a basis for judging affordability before the work began.
 s03-X109-ending,The canal has many kinds of boats.,,,AC,"Observed response misses this task: For example, The state should wait for clearer reports on the full route before committing to the whole project."
-s03-X109-comma,"Some crews have finished their work, but still have work to do.",,,T,"Observed response misses this task: Some crews have finished their work, but other crews still have work to do. Accept a fitting coordinating conjunction with a comma between the two complete clauses."
+s03-X109-comma,"A shorter section may teach us something, but cannot answer every question.",,,T,Puts a comma before but when the second part has no subject.
 s03-X110-sources,Source: that canal thing we read.,,,K,Return a separate location cue. Match each source to its reason during repair.
 s03-X113-phrase,The stream passes beneath.,,,U,"Observed response misses this task: For example, The smaller stream passes beneath the aqueduct. Accept a complete phrase that puts the stream beneath the crossing."
-s03-X113-comma,"The canal followed one route, and took another.",,,T,"Observed response misses this task: The canal followed one route, and the road took another. Accept a fitting coordinating conjunction with a comma between the two complete clauses."
-s03-A115a-why,Any sentence with a joining word needs a comma.,,,T,Observed response misses this task: But joins two complete clauses. Each could stand alone as a sentence.
-s03-A115c-action,It describes the workers.,,,AB,Observed response misses this task: It describes were walking. Accept walking.
+s03-X113-comma,"The water level falls, and lowers the boat.",,,T,Puts a comma before and when the second part has no subject.
+s03-A115a-why,Any sentence with a joining word needs a comma.,,,T,"Overlooks Mother’s sentence, which has and but no comma."
+s03-A115c-action,It describes Ben.,,,AB,Joins the phrase to the person instead of the action.
 s04-X120,Every woman could attend.,,,A,Use the matching repair in the unit error register.
 s04-X121,She is kind because I like her.,,,A,Use the matching repair in the unit error register.
 s04-X121,She tears the envelope up.,,,AG,Use the matching repair in the unit error register.
@@ -848,14 +848,14 @@ s04-D2-idiom,It is an actual door to the meeting.,,,F,Use the matching repair in
 s04-D2-paper,An onion is tucked in the letter.,,,F,Use the matching repair in the unit error register.
 s04-D2-access,Maya is trying to find a chair.,,,F,Use the matching repair in the unit error register.
 s04-D2-caution,Grandmother wants Maya to look down before jumping.,,,F,Use the matching repair in the unit error register.
-s04-D3-who,"Maya, which reads the letter, checks the title.",,,H,Use the matching repair in the unit error register.
-s04-D3-whose,Maya is the one whom notes her brother reads.,,,H,Use the matching repair in the unit error register.
-s04-D3-whom,"Maya asks her brother, whose Grandmother trusts.",,,H,Use the matching repair in the unit error register.
-s04-D3-which,"The letter, whom is fragile, lies on the table.",,,H,Use the matching repair in the unit error register.
-s04-D3-that,The account who Maya reads raises questions.,,,H,Use the matching repair in the unit error register.
-s04-D3-where,The table when Maya works holds the notes.,,,H,Use the matching repair in the unit error register.
-s04-D3-when,Evening is the time where they finish.,,,H,Use the matching repair in the unit error register.
-s04-D3-why,Missing evidence is the reason whom Maya changes the title.,,,H,Use the matching repair in the unit error register.
+s04-D3-who,"Maya, which crossed out the word Everyone, wrote a new title.",,,H,Uses a form for things to describe a person.
+s04-D3-whose,Maya is the girl whom first title was Everyone Could Vote.,,,H,Uses the receiver form where the title belongs to Maya.
+s04-D3-whom,"Grandmother spoke to Maya, whose she told to read the next account.",,,H,Uses the ownership form for the person who was told.
+s04-D3-which,"The paper, whom was as thin as an onion skin, lay on the table.",,,H,Uses a form for a person to describe paper.
+s04-D3-that,The invitation who Maya reread was to a meeting.,,,H,Uses a form for a person to describe an invitation.
+s04-D3-where,The display is the place when Maya added a question about barriers.,,,H,Uses the time form for a place.
+s04-D3-when,That was the moment where Grandmother glanced at the growing pile of sources.,,,H,Uses the place form for a time.
+s04-D3-why,The reason whom Maya changed the title is that the invitation did not say who could register.,,,H,Uses a form for a person to describe a reason.
 s04-B2-purpose,The child sounds the words without explaining the passage.,,,AD,Use the matching repair in the unit error register.
 s04-B2-phrasing,"Finishes faster, but runs across stops and changes the meaning.",,,Q,Use the matching repair in the unit error register.
 s04-B2-correction,Guesses the word from the picture without checking its letters.,,,R,Use the matching repair in the unit error register.
@@ -973,12 +973,12 @@ s04-J1-portfolio,One undated final page shows all my writing.,,,Y,Use the matchi
 s04-J1-portfolio-extended,I put another copy of the short response in the folder.,,,Y,Use the matching repair in the unit error register.
 s04-P134-spell-1,abrubt,,,X,Use the matching repair in the unit error register.
 s04-P134-spell-2,extractabel,,,X,Use the matching repair in the unit error register.
-s04-P134-parts-1,abr + upt,,,R,Use the matching repair in the unit error register.
-s04-P134-parts-2,extrac + table,,,R,Use the matching repair in the unit error register.
+s04-P134-parts-1,"correction, corr + ection",,,R,Finds the word but cuts across its meaningful parts.
+s04-P134-parts-2,"improvement, impro + vement",,,R,Finds the word but cuts across its meaningful parts.
 s04-P135-spell-1,postskript,,,X,Use the matching repair in the unit error register.
 s04-P135-spell-2,adjustabel,,,X,Use the matching repair in the unit error register.
-s04-P135-parts-1,posts + cript,,,R,Use the matching repair in the unit error register.
-s04-P135-parts-2,adjus + table,,,R,Use the matching repair in the unit error register.
+s04-P135-parts-1,"unsupported, uns + upport + ed",,,R,Finds the word but cuts across its meaningful parts.
+s04-P135-parts-2,"comfortable, comf + ortable",,,R,Finds the word but cuts across its meaningful parts.
 s02-X61-spelling,"restarant, left unchanged.",,,N,Compare it with a reference and record the correction.
 s04-A3-allusion,Maya is holding up the sky in the attic.,,,F,Use the matching repair in the unit error register.
 s04-D2-allusion,A creature with many heads is hiding near the display.,,,F,Use the matching repair in the unit error register.
@@ -1101,261 +1101,261 @@ s01-P34-parts,subscriptio,,,H,Accept other defensible divisions. Confirm apparen
 s01-P34-sense,one loose page,,,H,Accept an equivalent meaning independently of the division. Check actual reading before attributing a decoding error.
 s02-P39-spell1,attracte,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P39-spell2,distractin,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P39-parts,retrac,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P39-sense,push forward,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P39-parts,relation,,,AM,Finish the word: check for ship and s.
+s02-P39-sense,kinds of food,,,E,Reread the sentences about the octopus as hunter and hunted.
 s02-P40-spell1,detrac,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P40-spell2,contracte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P40-parts,extrac,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P40-sense,put back in,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P40-parts,contrasting,,,F,That word tells about the coat. Look right before spray.
+s02-P40-sense,easy to smell,,,E,Strong-smelling already says that. Use the part defens.
 s02-P41-spell1,graph,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P41-spell2,photocopie,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P41-parts,paragraph,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P41-sense,single letters,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P41-parts,jointed,,,F,Jointed tells about the real bands. Find the solid case sentence.
+s02-P41-sense,very hard,,,E,Hard parts would not bend. Reread the sentence before.
 s02-P42-spell1,photograph,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P42-spell2,photographer,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P42-parts,photosensitiv,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P42-sense,unaffected by light,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P42-parts,closed,,,F,Closed tells about a container. Find the sentence about the drawing.
+s02-P42-sense,showing the way,,,E,Mis changes lead. Ask whether the drawing is true.
 s02-P43-spell1,phonograp,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P43-spell2,pictograp,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P43-parts,biographe,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P43-sense,a person who repairs clocks,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P43-parts,alone,,,F,Alone tells about the color. Find how the relationship is left.
+s02-P43-sense,finished,,,E,In means not here. Ask what color alone leaves out.
 s02-P45-spell1,graphe,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P45-spell2,pictograph,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P45-parts,autographe,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P45-sense,erased,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P45-parts,small,,,F,Small tells what many frogs eat in the wild. Find the kept frogs.
+s02-P45-sense,full of poison,,,E,Non means not. These insects gave no poison.
 s02-P46-spell1,telephone,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P46-spell2,telescope,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P46-parts,televise,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P46-sense,hidden from view,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P46-parts,disturbed,,,AM,The first part is missing. Read from un to ed.
+s02-P46-sense,moved to a new place,,,E,Un means not. Ask what a careful watcher does.
 s02-P47-spell1,teletho,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P47-spell2,telecommut,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P47-parts,telegram,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P47-sense,spoken greetings in the room,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P47-parts,protection,,,F,The explanation covers that. Find the photograph sentence.
+s02-P47-sense,when something arrives,,,E,Appear can mean arrive. Here a photograph shows it.
 s02-P49-spell1,telecast,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P49-spell2,telephonin,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P49-parts,telescopin,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P49-sense,staying a fixed length,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P49-parts,suddenly,,,F,Suddenly tells how the fox moved forward. Find drew back.
+s02-P49-sense,with a pointed edge,,,E,That is another sense of sharp. Picture the fox moving.
 s02-P50-spell1,telecommutin,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P50-spell2,television,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P50-parts,telephone,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P50-sense,wrote a letter,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P50-parts,conceal,,,AM,The ending is missing. Read through ment.
+s02-P50-sense,moving very fast,,,E,Movement comes after it. Ask what the octopus did first.
 s02-P51-spell1,importe,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P51-spell2,transportin,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P51-parts,transporte,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P51-sense,left in place,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P51-parts,living,,,F,No living animals take part. Find the word before octopus.
+s02-P51-sense,very colorful,,,E,Use the part imagin. Ask if this octopus was alive.
 s02-P52-spell1,reporter,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P52-spell2,transportabl,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P52-parts,exporte,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P52-sense,a person who buys only local goods,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P52-parts,research,,,AM,Read the ending er. It names a person.
+s02-P52-sense,a person who is lost,,,E,Search has another use. Ask why this person draws.
 s02-P53-spell1,portag,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P53-spell2,reportin,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P53-parts,porter,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P53-sense,bags,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P53-parts,harmful,,,F,Harmful tells about the skin secretions. Find appearance.
+s02-P53-sense,hard to see,,,E,A predator must know the colors again.
 s02-P54-spell1,exporter,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P54-spell2,portable,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P54-parts,transporte,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P54-sense,a fixed wall,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P54-parts,certainty,,,AM,The first part is missing. Un changes the meaning.
+s02-P54-sense,being sure,,,E,Un means not. Reread the words careful language.
 s02-P55-spell1,importer,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P55-spell2,reporte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P55-parts,portabilit,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P55-sense,the weight alone,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P55-parts,tightly,,,F,Tightly tells about the ball in the picture. Read sentence 1.
+s02-P55-sense,slowly,,,E,"The sentence is about how far, not how fast."
 s02-P57-spell1,erupt,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P57-spell2,erupte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P57-parts,disrup,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P57-sense,to keep going as usual,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P57-parts,explain,,,F,A name cannot explain a defense. Find the last sentence.
+s02-P57-sense,look down from above,,,E,That sense fits a hill. Here the reader misses something.
 s02-P58-spell1,interrup,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P58-spell2,interrupt,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P58-parts,disruptiv,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P58-sense,helping everything continue,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P58-parts,insects,,,F,Insects are its food. Find the sentence with wearing.
+s02-P58-sense,its hard covering,,,E,The armor goes with it. Ask what is all around it.
 s02-P59-spell1,disruptio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P59-spell2,eruptin,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P59-parts,uninterrupte,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P59-sense,often stopped,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P59-parts,less noticeable,,,F,Less noticeable goes with camouflage. Read the mimicry sentence.
+s02-P59-sense,hard to see,,,E,That fits camouflage. Reread the word very.
 s02-P60-spell1,eruptio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P60-spell2,disrupte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P60-parts,ruptur,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P60-sense,a repair,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P60-parts,animal,,,F,The claim is about the animal. Ask who makes the claim.
+s02-P60-sense,a person who guesses,,,E,This person needs evidence. Use the part observ.
 s02-P61-spell1,rejec,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P61-spell2,projecte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P61-parts,projection,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P61-sense,sounds heard through a wall,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P61-parts,supported,,,AM,The first part is missing. Read from un to ed.
+s02-P61-sense,not held up by a wall,,,E,That is another sense of support. Here it is about evidence.
 s02-A44l-parts,Repeats both words without explaining any sound or part.,,,H,Explain how the parts guide decoding. A separate diagnostic within the same private turn.
 s02-A74g-oral,The hagfish inflates and pushes the predator away.,,,AC,Explain the heard contribution in writing in two minutes after D74h and before print.
-s02-P59-probe1,Marks er and dis.,,,H,Locate a shared root on the separate probe.
-s02-P59-probe2,It means to carry.,,,H,Give the shared root meaning independently.
+s02-P59-probe1,Approach. Mark er and ap.,,,H,Look for the same four letters in both words.
+s02-P59-probe2,It can make the approach faster.,,,H,Rupt means break. Ask what stops midstep.
 s02-A56b-list,Only the print source is listed.,,,L,List both sources in the separate two minutes. Keep the list out of practice.
 s02-P63-spell1,injectio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P63-spell2,injecte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P63-parts,rejection,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P63-sense,a set of invitations,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P63-parts,dark,,,F,Dark tells about the stone on one route. Find between two.
+s02-P63-sense,high in the air,,,E,Sub means under. Ask where Pip is swimming.
 s02-P64-spell1,objec,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P64-spell2,injection,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P64-parts,ejection,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P64-sense,times when someone is welcomed inside,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P64-parts,finished,,,AM,The first part is missing. Read what Zara says.
+s02-P64-sense,thrown away,,,E,Zara keeps the drawing. Un means not.
 s02-P65-spell1,projectil,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P65-spell2,subjecte,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P65-parts,objection,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P65-sense,reasons to agree,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P65-parts,muscular,,,F,Muscular tells about the covering. Look right before fish.
+s02-P65-sense,swimming away,,,E,Pip is the one leaving. Ask what the fish is doing.
 s02-P66-spell1,statio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P66-spell2,vacatio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P66-parts,collectio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P66-sense,one object left behind,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P66-parts,invented,,,F,Invented tells about the characters. Find mechanisms.
+s02-P66-sense,made by a machine,,,E,Bio means life. These are parts of animals.
 s02-P67-spell1,expressio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P67-spell2,professio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P67-parts,admissio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P67-sense,being refused entry,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P67-parts,background,,,F,The background is what the animal blends with. Find reduce.
+s02-P67-sense,being hungry,,,E,Camouflage hides an animal. Ask what happens less.
 s02-P68-spell1,decisio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P68-spell2,revisio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P68-parts,explosio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P68-sense,a quiet pause,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P68-parts,drawings,,,F,The drawings are not enough. Read the last sentence.
+s02-P68-sense,rules people must follow,,,E,Observe has another use. Here someone watches a real bird.
 s02-P69-spell1,donatio,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P69-spell2,impressio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P69-parts,confessio,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P69-sense,a question about the future,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P69-parts,arrange,,,AM,The ending is missing. Read through ment.
+s02-P69-sense,a plan to meet,,,E,That is another sense. Here it is about the plates.
 s02-P71-spell1,audibl,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P71-spell2,auditio,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P71-parts,inaudibl,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P71-sense,easy to hear,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P71-parts,ragged,,,F,Ragged tells about the edge. Look right before stone.
+s02-P71-sense,not a fair share,,,E,That is another sense of even. Picture the stone.
 s02-P72-spell1,audi,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P72-spell2,audienc,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P72-parts,auditione,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P72-sense,watched a performance,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P72-parts,dark,,,AM,The word goes on past dark. Read through ed.
+s02-P72-sense,very deep,,,E,Ask what the ink did to the water.
 s02-P73-spell1,visualizin,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P73-spell2,visit,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P73-parts,visibilit,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P73-sense,how far sound travels,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P73-parts,dark,,,F,Dark tells about the cloud in the last line. Find the arrows.
+s02-P73-sense,held inside,,,E,Ask what Pip did with the ink.
 s02-P74-spell1,revisite,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P74-spell2,viso,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P74-parts,visualize,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P74-sense,measured with a ruler,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P74-parts,answered,,,AM,The first part is missing. Read from un to ed.
+s02-P74-sense,solved,,,E,Un means not. Ask whether one word tells enough.
 s02-P75-spell1,vision,,,N,Spell heard word 1 independently. Keep the entire word off the paper. Compare all letters.
 s02-P75-spell2,audiovisua,,,N,Spell heard word 2 independently. Keep the entire word off the paper. Compare all letters.
-s02-P75-parts,revisi,,,AM,Divide the visible word. Accept defensible boundaries and spelling changes. Confirm an apparent omission orally.
-s02-P75-sense,to leave forever,,,E,"Give the sense separately. Accept other accurate senses of the printed word, independent of the division."
+s02-P75-parts,familiar,,,F,Familiar tells about the name. Look right before fish or bird.
+s02-P75-sense,scared,,,E,The pufferfish is the one in danger.
 s02-P39-inspect,It makes the armadillo invisible.,,,A,Reopen the cited lines and compare the marked words with what they support.
 s02-P40-inspect,A warning is not a wall.,,,L,Reopen the cited lines and compare the marked words with what they support.
 s02-P41-inspect,Jointed bands.,,,AJ,Reopen the cited lines and compare the marked words with what they support.
 s02-P42-inspect,Every hunter will avoid it.,,,Q,Reopen the cited lines and compare the marked words with what they support.
 s02-P43-inspect,The fox stamped.,,,AD,Reopen the cited lines and compare the marked words with what they support.
-s02-P45-inspect,The bands curve across the body.,,,C,Reopen the cited lines and compare the marked words with what they support.
-s02-P46-inspect,Animals saved.,,,AL,Reopen the cited lines and compare the marked words with what they support.
+s02-P45-inspect,Arrows point to features.,,,A,Reread the sentence with the word touch.
+s02-P46-inspect,How the octopus always hides.,,,AD,Follow the arrows. Then read the word sometimes.
 s02-P47-inspect,They are the same type of shield.,,,U,Reopen the cited lines and compare the marked words with what they support.
 s02-P49-inspect,Cross out skunk.,,,A,Reopen the cited lines and compare the marked words with what they support.
 s02-P50-inspect,Ran toward the skunk.,,,F,Reopen the cited lines and compare the marked words with what they support.
 s02-K39-recall,The plates change color.,,,A,"Revisit the marked feature, then try independently."
 s02-K39-word,Therefore.,,,V,"Revisit the marked feature, then try independently."
 s02-K40-recall,Walks.,,,E,"Revisit the marked feature, then try independently."
-s02-K40-word,Tor and ion.,,,H,"Revisit the marked feature, then try independently."
+s02-K40-word,Relationships.,,,H,Read the sentence that begins These words. Find its action word.
 s02-K41-recall,A chemical defense.,,,L,"Revisit the marked feature, then try independently."
-s02-K41-word,The e in the first syllable.,,,AM,"Revisit the marked feature, then try independently."
+s02-K41-word,Armor. Mark the a.,,,x,Say armor slowly. The first beat is stronger.
 s02-K42-recall,The bands.,,,B,"Revisit the marked feature, then try independently."
 s02-K42-word,Unless.,,,V,"Revisit the marked feature, then try independently."
 s02-K43-recall,The frog.,,,R,"Revisit the marked feature, then try independently."
-s02-K43-word,Sub.,,,H,"Revisit the marked feature, then try independently."
-s02-K45-recall,Add your favorite animal.,,,C,"Revisit the marked feature, then try independently."
-s02-K45-word,Ics.,,,H,"Revisit the marked feature, then try independently."
-s02-K46-recall,Remove The sketch records shape.,,,C,"Revisit the marked feature, then try independently."
-s02-K46-word,The last beat.,,,AM,"Revisit the marked feature, then try independently."
-s02-K47-recall,Escapes.,,,AL,"Revisit the marked feature, then try independently."
+s02-K43-word,Control.,,,H,Control is what the muscles do. Find expand or.
+s02-K45-recall,The sentence that says precise names help us.,,,A,Find the word detach. Check which animal it goes with.
+s02-K45-word,Photograph. Mark photo.,,,H,Photo means light. Look for the part that means write or record.
+s02-K46-recall,Remove The drawing records shape.,,,Q,Read the last two sentences of the sketch paragraph.
+s02-K46-word,Pigment. The second beat.,,,x,Say pigment both ways. Listen for the louder beat.
+s02-K47-recall,Octopuses that escaped.,,,AL,Read the graph title again. No animal takes part.
 s02-K47-word,So the first causes the second.,,,V,"Revisit the marked feature, then try independently."
-s02-K49-recall,An arrow always counts animals.,,,AD,"Revisit the marked feature, then try independently."
+s02-K49-recall,A hard barrier over much of the body.,,,V,Put a finger on jointed bands. Follow only that arrow.
 s02-K49-word,Because the plates cause all the behaviors.,,,V,"Revisit the marked feature, then try independently."
 s02-K50-recall,The sac disappears.,,,A,"Revisit the marked feature, then try independently."
-s02-K50-word,Scope and bio.,,,H,"Revisit the marked feature, then try independently."
+s02-K50-word,Telephone and photograph. Mark phone and photo.,,,H,Tele means far. Graph means write.
 s02-K51-recall,Every guarantees safety.,,,Q,Compare with the stated job or source. Retry the missed step privately.
-s02-P51-inspect,"Yes, because the first words differ.",,,J,Compare with the stated job or source. Retry the missed step privately.
-s02-K51-word,tion,,,H,Compare with the stated job or source. Retry the missed step privately.
-s02-K52-recall,Shape and feeding overlap.,,,J,Compare with the stated job or source. Retry the missed step privately.
+s02-P51-inspect,No. The plates cross and the bands bend.,,,J,Find what crosses the middle. Then read the next sentence.
+s02-K51-word,Defense.,,,H,Read the last sentence. Look after the word scientific.
+s02-K52-recall,The first and last. The tongue answers both.,,,J,"Find smell, then tongue. Write each one’s job."
 s02-P52-inspect,Both movements are possible for this armadillo.,,,A,Compare with the stated job or source. Retry the missed step privately.
 s02-K52-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
-s02-K53-recall,The second sentence fully explains the movement.,,,AJ,Compare with the stated job or source. Retry the missed step privately.
-s02-K53-tag,The title is missing.,,,L,Compare with the stated job or source. Retry the missed step privately.
+s02-K53-recall,The bands are hard.,,,AJ,Hard tells about protection. Find what the joints allow.
+s02-K53-tag,What the armor cannot do.,,,L,That paragraph 2 is about food. Look for the word jointed.
 s02-P53-inspect,Remove the detail about smell.,,,K,Compare with the stated job or source. Retry the missed step privately.
-s02-K53-word,vision,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K53-word,Telephone. Mark phone.,,,H,Phone means sound. Look at the start of the word.
 s02-K54-recall,B.,,,L,Compare with the stated job or source. Retry the missed step privately.
 s02-P54-inspect,Later avoidance starts the path.,,,AD,Compare with the stated job or source. Retry the missed step privately.
 s02-K54-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
-s02-K55-recall,Note.,,,T,Compare with the stated job or source. Retry the missed step privately.
+s02-K55-recall,The tongue.,,,F,The tongue gathers food. Read the first sentence.
 s02-P55-inspect,Keep it because curling is movement.,,,T,Compare with the stated job or source. Retry the missed step privately.
-s02-K55-word,im,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K55-word,Sharp.,,,H,Sharp tells about the quills. Look right before difference.
 s02-K57-retrieve,Marks a title as the entire opening.,,,T,Compare with the stated job or source. Retry the missed step privately.
 s02-P57-inspect,Keep Claws grip under How quills detach.,,,T,Compare with the stated job or source. Retry the missed step privately.
 s02-K57-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
 s02-K58-recall,Remove the smell note.,,,T,Compare with the stated job or source. Retry the missed step privately.
 s02-P58-inspect,Appearance has no support.,,,T,Compare with the stated job or source. Retry the missed step privately.
-s02-K58-word,or,,,H,Compare with the stated job or source. Retry the missed step privately.
-s02-K59-recall,Quill tips.,,,A,Compare with the stated job or source. Retry the missed step privately.
+s02-K58-word,Contract. Mark con.,,,H,Con means together. Look at the rest of the word.
+s02-K59-recall,The section on bands.,,,A,Look for each topic under that heading.
 s02-K59-link,Because misstates the cause.,,,V,Compare with the stated job or source. Retry the missed step privately.
-s02-P59-inspect,Bending changes the topic.,,,W,Compare with the stated job or source. Retry the missed step privately.
+s02-P59-inspect,Moving in armor.,,,W,Count to sentence 2. Then name its topic.
 s02-K59-word,inter,,,H,Compare with the stated job or source. Retry the missed step privately.
 s02-K59-word,Drops the second thought.,,,V,Compare with the stated job or source. Retry the missed step privately.
-s02-K60-recall,Sharp quills.,,,W,Compare with the stated job or source. Retry the missed step privately.
+s02-K60-recall,The plates.,,,W,Look for each word in the paragraph.
 s02-P60-inspect,Stepped shows the opposite direction.,,,F,Compare with the stated job or source. Retry the missed step privately.
-s02-K60-feedback,Copy more neatly.,,,AE,Compare with the stated job or source. Retry the missed step privately.
-s02-K60-word,able and inter,,,H,Compare with the stated job or source. Retry the missed step privately.
-s02-P60-retry-root,Marks ed and ion.,,,H,Compare with the stated job or source. Retry the missed step privately.
-s02-P60-retry-sense,Noise.,,,H,Compare with the stated job or source. Retry the missed step privately.
-s02-K61-recall,Visitors.,,,Y,Compare with the stated job or source. Retry the missed step privately.
+s02-K60-feedback,"They are jointed, so it can bend well.",,,AE,The reader still cannot tell what is jointed. Name the part.
+s02-K60-word,Resembles.,,,H,Read the first sentence. Look right before comparison.
+s02-P60-retry-root,Remember. Mark re.,,,H,Look at what Dad was doing. Find the same four letters.
+s02-P60-retry-sense,They made it louder.,,,H,Rupt means break. Picture the speaker stopping.
+s02-K61-recall,Must.,,,Y,Read what follows the mistake. Find the helping word.
 s02-P61-inspect,Put it before writes.,,,AP,Compare with the stated job or source. Retry the missed step privately.
-s02-K61-word,ing,,,H,Compare with the stated job or source. Retry the missed step privately.
-s02-K62-sort,Groups by first letter.,,,H,Compare with the stated job or source. Retry the missed step privately.
+s02-K61-word,Diagram.,,,H,A diagram can show change. Find the words skin pattern.
+s02-K62-sort,"Transport, portable and disrupt share port.",,,H,Look for rupt inside the scene word. It means break.
 s02-K62-join,Calls stamps the subject.,,,V,Compare with the stated job or source. Retry the missed step privately.
-s02-K57-recall,The category name alone.,,,L,Compare with the stated job or source. Retry the missed step privately.
-s02-K55-purpose,Anything about any armadillo.,,,T,Compare with the stated job or source. Retry the missed step privately.
-s02-K63-start,A conclusion starts another topic.,,,W,Check the marked part against the task and retry privately.
-s02-K63-arrow,The starting word is missing.,,,Z,Check the marked part against the task and retry privately.
-s02-K63-feature,Packed is the time link.,,,V,Check the marked part against the task and retry privately.
-s02-K63-word,dis,,,H,Check the marked part against the task and retry privately.
+s02-K57-recall,Skin and ink.,,,L,Use the heading first. Then count to the second paragraph.
+s02-K55-purpose,It curls into a tight ball.,,,A,That fact fits some other armadillos. Read the first sentence.
+s02-K63-start,They start a new topic.,,,W,Look back at the book title. Match its ideas to these lines.
+s02-K63-arrow,Both lead to spray.,,,AA,Put a finger on one path at a time. Read the next words.
+s02-K63-feature,In the first.,,,AA,That drawing shows the bird coming near. Find turns away.
+s02-K63-word,Spread.,,,H,Spread tells about the water. Look right before the children.
 s02-K64-arc,Switches from staying beside the ledge to reaching the crevice.,,,AA,Check the marked part against the task and retry privately.
 s02-K64-response,Boxes ledge as a time word.,,,V,Check the marked part against the task and retry privately.
 s02-K64-borrow,Meyer explains that it can also spray ink.,,,AP,Check the marked part against the task and retry privately.
 s02-K64-power,The body is protected by plates.,,,AK,Check the marked part against the task and retry privately.
 s02-K64-join,Camouflage is its only protection.,,,V,Check the marked part against the task and retry privately.
-s02-K64-word,jecte and d,,,AM,Check the marked part against the task and retry privately.
-s02-K65-start,The path tells the story.,,,Z,Check the marked part against the task and retry privately.
+s02-K64-word,Muscles.,,,H,Find the word called. The answer comes just before it.
+s02-K65-start,Zara stayed on the path.,,,Z,Zara is a child. Find who stayed with the children.
 s02-K65-phrase,The arm uncurled.,,,AB,Check the marked part against the task and retry privately.
-s02-K65-word,ted,,,AM,Check the marked part against the task and retry privately.
-s02-K66-start,She waved at her.,,,Z,Check the marked part against the task and retry privately.
+s02-K65-word,Jets. The ending starts after jet.,,,AM,Read the sentence with siphon. Copy the whole word.
+s02-K66-start,Pip.,,,Z,Pip is the octopus. Find who has a notebook.
 s02-K66-link,The word eye reverses them.,,,V,Check the marked part against the task and retry privately.
-s02-K66-word,scope,,,H,Check the marked part against the task and retry privately.
-s02-K67-start,Relief is the only event.,,,W,Check the marked part against the task and retry privately.
+s02-K66-word,Prose.,,,H,Prose explains the mechanism. Read the first sentence.
+s02-K67-start,The event is startled. The feeling is dark.,,,F,Ask what happened first. Then ask how Zara felt.
 s02-K67-limit,Works is the promise of certainty.,,,Q,Check the marked part against the task and retry privately.
 s02-K67-join,The counts are research findings.,,,V,Check the marked part against the task and retry privately.
-s02-K67-word,ion,,,H,Check the marked part against the task and retry privately.
+s02-K67-word,Position. Underline tion.,,,F,Jetting changes position. Find the ink sentence.
 s02-K68-start,The whole plan needs work.,,,AJ,Check the marked part against the task and retry privately.
 s02-K68-source,I dislike the idea.,,,A,Check the marked part against the task and retry privately.
 s02-K68-reflect,I still like my plan.,,,AT,Check the marked part against the task and retry privately.
-s02-K68-word,re,,,H,Check the marked part against the task and retry privately.
+s02-K68-word,Object. Box ob.,,,H,Ob is the prefix. The root comes after it.
 s02-K69-start,The narrator speaks the words.,,,Z,Check the marked part against the task and retry privately.
-s02-K69-place,The rocks tell who leaned closer.,,,Z,Check the marked part against the task and retry privately.
+s02-K69-place,A ledge.,,,Z,A ledge cannot kneel. Find who is beside Eli.
 s02-K69-join,Students count living animals.,,,V,Check the marked part against the task and retry privately.
-s02-K69-word,tn,,,AM,Check the marked part against the task and retry privately.
-s02-K70-sort,Writes sesion without checking the second s.,,,N,Check the marked part against the task and retry privately.
+s02-K69-word,Uncertainty. Circle ty.,,,F,Read the first sentence of that paragraph.
+s02-K70-sort,Expantion ends in tion.,,,N,Compare each letter with the article. Then check the dictionary.
 s02-K71-start,After said.,,,AO,Check the marked part against the task and retry privately.
 s02-K71-mark,A period before the tag.,,,AO,Check the marked part against the task and retry privately.
 s02-K71-hear,"You could finish it now, he suggested.",,,AO,Check the marked part against the task and retry privately.
-s02-K71-word,trans,,,H,Check the marked part against the task and retry privately.
+s02-K71-word,Preserve.,,,H,A photograph could preserve the shape. Find the folder sentence.
 s02-K72-start,He said he was leaving.,,,AG,Check the marked part against the task and retry privately.
 s02-K72-gap,Eli is a speaker.,,,AG,Check the marked part against the task and retry privately.
 s02-K72-ignore,That gap tells what happened ignores the event.,,,AG,Check the marked part against the task and retry privately.
 s02-K72-join,All hover flies have yellow and black bands.,,,V,Check the marked part against the task and retry privately.
-s02-K72-word,ably,,,H,Check the marked part against the task and retry privately.
+s02-K72-word,Inaudible. Box aud.,,,A,Read the line after the murmur. Eli replies to her.
 s02-K73-start,Drawing describes fish.,,,AF,Check the marked part against the task and retry privately.
 s02-K73-size,Spiny tells size.,,,AF,Check the marked part against the task and retry privately.
-s02-K73-fog,Twig is vague.,,,AB,Check the marked part against the task and retry privately.
-s02-K73-word,a,,,AM,Check the marked part against the task and retry privately.
-s02-K63-speech,Marks around Jo said.,,,AO,Point to the exact part on the practice line and try again.
-s02-K63-sound,Faint names the sound.,,,F,Point to the exact part on the practice line and try again.
+s02-K73-fog,Fish.,,,AB,Find what spread. Ink is in the sentence before.
+s02-K73-word,Actions. Mark the a.,,,x,The a is in the strong beat. Listen just before n.
+s02-K63-speech,The outline changed.,,,AP,Look for the pair of marks. Copy both of them.
+s02-K63-sound,It rattled.,,,F,The suitcase rattled. Find the crossing button.
 s02-K74-time,Stopping came first.,,,V,Return to the marked words and inspect the missed detail.
-s02-K74-root,ble,,,H,Return to the marked words and inspect the missed detail.
-s02-K74-size,Red tells size.,,,AF,Return to the marked words and inspect the missed detail.
+s02-K74-root,Tiny.,,,H,Tiny tells about each structure. Find the word become.
+s02-K74-size,Yellow-and-black and visible.,,,x,Size tells how big. Look right before bird.
 s02-K74-join,The bird turns away.,,,x,Return to the marked words and inspect the missed detail.
-s02-K75-date,The animal name tells when I wrote it.,,,L,Return to the marked words and inspect the missed detail.
-s02-K75-gap,Only the word bell needs support.,,,A,Return to the marked words and inspect the missed detail.
-s02-K75-root,invis is the shared root.,,,H,Return to the marked words and inspect the missed detail.
+s02-K75-date,"Five Animals, Five Defenses.",,,L,The title alone is not enough. Add the heading or card.
+s02-K75-gap,The fish passed close to Pip.,,,A,Find where the fish moves along the ledge. Look for what it noticed.
+s02-K75-root,Unnoticed.,,,H,It can remain unnoticed. Read the words after without.
 s02-K76-word,Reads move and drops ment.,,,AM,Return to the marked words and inspect the missed detail.
-s02-K77-reason,The result explains how the clip works.,,,AJ,Return to the marked words and inspect the missed detail.
-s02-K77-limit,Two is unsupported.,,,A,Return to the marked words and inspect the missed detail.
+s02-K77-reason,The predator was scared.,,,AJ,Read what happens right after water is pumped in.
+s02-K77-limit,All.,,,Y,Find porcupinefish with longer spines. Read the word before it.
 s02-K77-power,The shell lets it roll into a tight ball.,,,AK,Return to the marked words and inspect the missed detail.
 s02-K77-whole,Only g remains.,,,AM,Return to the marked words and inspect the missed detail.
 s02-K77-check,cover,,,AM,Return to the marked words and inspect the missed detail.
@@ -1388,162 +1388,162 @@ sC-X80-source,I made it better.,,,,"Name what changed, why the detail matters an
 sC-P80-story,The narrator writes a line.,,,,Find an action by Mina and connect waiting to giving the narrator time.
 s03-P81-spell1,structur,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P81-spell2,por,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P81-parts,constructed,,,Q,Whole word repeated without analysis.
-s03-P81-sense,carried away,,,X,Unrelated sense.
+s03-P81-parts,carefully: care + ful + ly,,,x,"Names a word from the end of the paragraph, not the word about the boats."
+s03-P81-sense,slowly and quietly,,,X,Guesses how boats move and skips the part success.
 s03-P82-spell1,reconstructe,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P82-spell2,impor,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P82-parts,reconstruct,,,Q,Whole word repeated without analysis.
-s03-P82-sense,to take apart,,,X,Unrelated sense.
+s03-P82-parts,different: differ + ent,,,x,Copies a word about the judgments instead of the cause.
+s03-P82-sense,being sure about the plan,,,X,Leaves out the meaning of un.
 s03-P83-spell1,construc,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P83-spell2,expor,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P83-parts,restructuring,,,Q,Whole word repeated without analysis.
-s03-P83-sense,leaving the arrangement unchanged,,,X,Unrelated sense.
+s03-P83-parts,wrong,,,x,Picks what a nickname cannot prove about an estimate.
+s03-P83-sense,easy to prove,,,X,Mixes up remembering an argument with proving it.
 s03-P84-spell1,structura,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P84-spell2,portabl,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P84-parts,instructed,,,Q,Whole word repeated without analysis.
-s03-P84-sense,hid the directions,,,X,Unrelated sense.
+s03-P84-parts,shorter: short + er,,,x,"Picks the word that describes the section, not the crossing."
+s03-P84-sense,all done,,,X,Leaves out the meaning of un.
 s03-P85-spell1,restructure,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P85-spell2,instructo,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P85-parts,constructive,,,Q,Whole word repeated without analysis.
-s03-P85-sense,tearing an idea down,,,X,Unrelated sense.
+s03-P85-parts,dirty: dirt + y,,,x,"Picks the word that describes the stalls, not the job."
+s03-P85-sense,near the end,,,X,Reads end and leaves out less.
 s03-P87-spell1,forme,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P87-spell2,erup,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P87-parts,transformed,,,Q,Whole word repeated without analysis.
-s03-P87-sense,stayed the same,,,X,Unrelated sense.
+s03-P87-parts,ancestral: ancestr + al,,,x,"Picks the word that describes the homeland, not the story."
+s03-P87-sense,telling the whole story,,,X,Leaves out the meaning of in.
 s03-P88-spell1,transfor,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P88-spell2,disrup,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P88-parts,reformed,,,Q,Whole word repeated without analysis.
-s03-P88-sense,left unchanged,,,X,Unrelated sense.
+s03-P88-parts,lawful: law + ful,,,x,Picks what the purchase did not become.
+s03-P88-sense,allowed by the law,,,X,Leaves out the meaning of un.
 s03-P89-spell1,formin,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P89-spell2,interruptin,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P89-parts,uniformly,,,Q,Whole word repeated without analysis.
-s03-P89-sense,in different ways,,,X,Unrelated sense.
+s03-P89-parts,beautiful: beauti + ful,,,x,Picks the word that describes the waterfalls.
+s03-P89-sense,not felt by a hand,,,X,"Uses the everyday sense of touch, which does not fit a forest."
 s03-P90-spell1,forma,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P90-spell2,unifor,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P90-parts,transforming,,,Q,Whole word repeated without analysis.
-s03-P90-sense,keeping the same shape,,,X,Unrelated sense.
+s03-P90-parts,carefully: care + ful + ly,,,x,Picks the word about how the crossing was built.
+s03-P90-sense,pressed flat,,,X,Takes press as its everyday meaning and misses the sentence.
 s03-P92-spell1,scrip,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P92-spell2,tracto,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P92-parts,descriptively,,,Q,Whole word repeated without analysis.
-s03-P92-sense,without any details,,,X,Unrelated sense.
+s03-P92-parts,looking: look + ing,,,x,"Picks what Ada does near the stake, not what Mother thought."
+s03-P92-sense,breaking branches off the tree,,,X,Misses that the branches had already fallen.
 s03-P93-spell1,describ,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P93-spell2,attrac,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P93-parts,subtracted,,,Q,Whole word repeated without analysis.
-s03-P93-sense,added together,,,X,Unrelated sense.
+s03-P93-parts,sorting: sort + ing,,,x,Picks what Mother is doing with the apples.
+s03-P93-sense,knocking things down,,,X,Does not fit blocks set beside a boat as loads.
 s03-P94-spell1,scrib,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P94-spell2,attractio,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P94-parts,distracted,,,Q,Whole word repeated without analysis.
-s03-P94-sense,fully focused,,,X,Unrelated sense.
+s03-P94-parts,paper: pa + per,,,x,"Names what the bend is drawn on, not what Ada compares it to."
+s03-P94-sense,a metal nail as long as a finger,,,X,Uses a different sense of nail from the one in the scene.
 s03-P95-spell1,scribbler,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P95-spell2,distrac,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P95-parts,attractive,,,Q,Whole word repeated without analysis.
-s03-P95-sense,repulsive,,,X,Unrelated sense.
+s03-P95-parts,supporting: sup + port + ing,,,x,"Picks what the paper does for the canal, not for the legislature."
+s03-P95-sense,to order someone to do something,,,X,Treats a request as a command.
 s03-P96-spell1,rejec,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P96-spell2,expor,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P96-parts,supportive,,,Q,Whole word repeated without analysis.
-s03-P96-sense,refusing to help,,,X,Unrelated sense.
+s03-P96-parts,similar: sim + i + lar,,,x,Picks the word for the projects used in the comparison.
+s03-P96-sense,well known,,,X,Leaves out the meaning of un.
 s03-P97-spell1,projec,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P97-spell2,suppor,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P97-parts,reporter,,,Q,Whole word repeated without analysis.
-s03-P97-sense,the news itself,,,X,Unrelated sense.
+s03-P97-parts,carefully: care + ful + ly,,,x,Picks how Mother wants to read the memorial.
+s03-P97-sense,in a secret way,,,X,Mixes the word up with confidential.
 s03-P100-spell1,transporte,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P100-spell2,projector,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P100-parts,objected,,,Q,Whole word repeated without analysis.
-s03-P100-sense,agreed at once,,,X,Unrelated sense.
+s03-P100-parts,folded: fold + ed,,,x,Picks the word that describes the reply.
+s03-P100-sense,"in a loud, clear voice",,,X,Gives the opposite of silent.
 s03-P101-spell1,audi,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P101-spell2,visito,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P101-parts,auditoriums,,,Q,Whole word repeated without analysis.
-s03-P101-sense,tiny closets,,,X,Unrelated sense.
+s03-P101-parts,table: ta + ble,,,x,"Names where the map lies, not where the boat goes."
+s03-P101-sense,the glass in a window,,,X,Names a part of a window that could not hold a boat.
 s03-P102-spell1,visitatio,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P102-spell2,graphi,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P102-parts,visibly,,,Q,Whole word repeated without analysis.
-s03-P102-sense,quietly,,,X,Unrelated sense.
+s03-P102-parts,question: ques + tion,,,x,Picks how he later shows the matter to the bees.
+s03-P102-sense,a quiet rest,,,X,Misses that it was loud and kept changing sides.
 s03-P103-spell1,telephon,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P103-spell2,graph,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P103-parts,autograph,,,Q,Whole word repeated without analysis.
-s03-P103-sense,a machine for hearing,,,X,Unrelated sense.
+s03-P103-parts,inside: in + side,,,x,Picks where the child came from.
+s03-P103-sense,to the bottom of the river,,,X,Uses down alone and forgets the peach was floating.
 s03-P104-spell1,visitin,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P104-spell2,photograph,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P104-parts,telecast,,,Q,Whole word repeated without analysis.
-s03-P104-sense,a small stone,,,X,Unrelated sense.
+s03-P104-parts,beneficial: ben + e + fic + ial,,,x,Picks the word that describes the spending.
+s03-P104-sense,helpful to people,,,X,"Misses burden, which means a heavy load."
 s03-P105-spell1,audition,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P105-spell2,telescope,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P105-parts,inaudible,,,Q,Whole word repeated without analysis.
-s03-P105-sense,easy to see,,,X,Unrelated sense.
+s03-P105-parts,protected: pro + tect + ed,,,x,Picks a word about the workers.
+s03-P105-sense,made very clear,,,X,Leaves out the meaning of un.
 s03-P106-spell1,form,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P106-spell2,construct,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P106-parts,reconstructing,,,Q,Whole word repeated without analysis.
-s03-P106-sense,taking a nap,,,X,Unrelated sense.
+s03-P106-parts,useful: use + ful,,,x,Picks the word that describes linking words.
+s03-P106-sense,not true,,,X,Mixes up a fact that does not fit with a false one.
 s03-P107-spell1,reform,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P107-spell2,structure,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P107-parts,informed,,,Q,Whole word repeated without analysis.
-s03-P107-sense,forgotten,,,X,Unrelated sense.
+s03-P107-parts,visitor: vis + it + or,,,x,"Picks the word for Hall, who was really there."
+s03-P107-sense,a person who makes up a story,,,X,Describes the invented speaker instead of the word.
 s03-P109-spell1,instruction,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P109-spell2,instructin,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P109-parts,uniformity,,,Q,Whole word repeated without analysis.
-s03-P109-sense,a variety of shapes,,,X,Unrelated sense.
+s03-P109-parts,attention: at + ten + tion,,,x,Picks what the comparison deserves.
+s03-P109-sense,money to pay for the work,,,X,Guesses from the topic of cost.
 s03-P110-spell1,formation,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P110-spell2,instructiona,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P110-parts,informing,,,Q,Whole word repeated without analysis.
-s03-P110-sense,hiding a fact,,,X,Unrelated sense.
+s03-P110-parts,collective: col + lect + ive,,,x,Picks the word that describes a Nation’s rights.
+s03-P110-sense,very different from each other,,,X,Gives the opposite of the word.
 s03-P111-spell1,sectio,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P111-spell2,locatio,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P111-parts,protection,,,Q,Whole word repeated without analysis.
-s03-P111-sense,a risky game,,,X,Unrelated sense.
+s03-P111-parts,duties: du + ties,,,x,Picks the charges for using the canal.
+s03-P111-sense,money that is borrowed,,,X,Mixes up what people gave with the debt.
 s03-P112-spell1,decision,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P112-spell2,discussio,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P112-parts,expansion,,,Q,Whole word repeated without analysis.
-s03-P112-sense,a decrease,,,X,Unrelated sense.
+s03-P112-parts,shovels: shov + el + s,,,x,Picks a digging tool named earlier in the paragraph.
+s03-P112-sense,long metal drills,,,X,Repeats the other way of removing rock.
 s03-P113-spell1,action,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P113-spell2,inventio,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P113-parts,collection,,,Q,Whole word repeated without analysis.
-s03-P113-sense,one lost object,,,X,Unrelated sense.
+s03-P113-parts,connection: con + nec + tion,,,x,Picks what the plans hoped to make.
+s03-P113-sense,a test for students,,,X,Uses a school sense that does not fit the canal routes.
 s03-P114-spell1,revision,,,Y,Last letter omitted and uncertainty unchecked.
 s03-P114-spell2,direction,,,Y,Last letter omitted and uncertainty unchecked.
-s03-P114-parts,conclusion,,,Q,Whole word repeated without analysis.
-s03-P114-sense,the opening words,,,X,Unrelated sense.
+s03-P114-parts,benefit: ben + e + fit,,,x,"Picks what is promised, not what borrowing creates."
+s03-P114-sense,gifts you may keep,,,X,Misses that borrowed money must be paid back.
 s03-P81-open,sack,,,x,"Revisit this part. Accept costs, money or another word indicating expense in context."
 s03-P82-open,"Decision to study, with the study last",,,x,Revisit this part. The arrow runs from the route study to the decision to build.
 s03-P83-open,New York City as a stop on the canal itself,,,x,"Revisit this part. Accept a place on the canal line such as Albany, the Mohawk Valley or Buffalo."
 s03-P84-open,1816,,,x,Revisit this part. 1808
-s03-P85-open,Only a character name,,,x,"Revisit this part. Accept a message supported by both maps or both entries, such as noticing ordinary sounds matters."
-s03-P87-open,The date of copying the note,,,x,"Revisit this part. Accept a matching maker and source date, such as Citizens of New York and 1816."
+s03-P85-open,A gate made a noise.,,,x,Gives an event from one entry instead of a message from both.
+s03-P87-open,Basil Hall,,,x,Names the writer of a later account.
 s03-P88-open,The court,,,x,Revisit this part. The Onondaga Nation
 s03-P89-open,The modern history writer,,,x,Revisit this part. The commissioners
 s03-P90-open,Hudson River,,,x,Revisit this part. Genesee River
-s03-P81-recall,inter,,,x,Revisit this part. rupt
-s03-P82-recall,Only the waterway definition,,,x,"Revisit this part. A canal is a waterway people build, and its route connects loading places. Accept equivalent complete combinations preserving both ideas."
-s03-P83-recall,e,,,x,Revisit this part. ject
-s03-P84-recall,Two names for the same route,,,x,"Revisit this part. One route would use Lake Ontario, but another would reach Lake Erie by inland canal. Accept equivalent combinations preserving both routes."
-s03-P85-recall,ible,,,x,Revisit this part. aud
-s03-P87-recall,Only the definition,,,x,"Revisit this part. The writers argued for canal navigation, which means traveling by water. Accept other complete combinations preserving both ideas."
-s03-P88-recall,Initial a,,,x,Revisit this part. Accept the o for the unstressed vowel or the vowel group io with a correct explanation.
-s03-P89-recall,A claim that the state had paid,,,x,Revisit this part. Opponents questioned the cost and asked how the state would pay. Accept equivalent combinations.
-s03-P90-recall,re,,,x,Revisit this part. form
+s03-P81-recall,measures,,,x,Copies the word already given in the question.
+s03-P82-recall,A canal is a waterway people build.,,,x,Leaves out what the route connects.
+s03-P83-recall,"project, with pro marked",,,x,Marks the part that means forward.
+s03-P84-recall,Both routes would use Lake Ontario.,,,C,Treats two plans as the same route.
+s03-P85-recall,"returning, with ing marked",,,x,Marks the ending instead of the beginning.
+s03-P87-recall,Navigation means traveling by water.,,,x,Leaves out what the writers argued for.
+s03-P88-recall,"transaction, with the first a circled",,,x,Marks a vowel in the first syllable.
+s03-P89-recall,"Supporters said it would cost less, and opponents said the state had paid.",,,C,Turns the opponents’ question into a payment already made.
+s03-P90-recall,"information, with in underlined",,,x,Marks the beginning instead of the root.
 s03-P92-open,The hallway,,,x,Recheck the marked part. MINA
 s03-P92-show,Has anyone told you what this mark means?,,,AI,"Recheck the marked part. Mother approaches with an empty basket, or her stop between the children and stake."
 s03-P92-recall,Contractors organized.,,,x,"Recheck the marked part. Contractors organized parts of the work, and many of them were local farmers who took on short sections. Accept any join preserving both ideas."
 s03-P93-open,He talks about the city.,,,x,Recheck the marked part. He puts his boat on the ground beside the stake.
-s03-P93-show,are,,,x,Recheck the marked part. were
-s03-P93-recall,ible,,,x,Recheck the marked part. vis
+s03-P93-show,is sorting,,,x,Uses a present helper for a past action.
+s03-P93-recall,"visible, with ible boxed",,,x,Marks the ending instead of the root.
 s03-P94-open,In the kitchen,,,x,"Recheck the marked part. Any complete thought in the opening direction, such as Mother is sorting apples."
 s03-P94-show,along,,,U,Recheck the marked part. path
 s03-P94-recall,A boat changed height along the route.,,,x,"Recheck the marked part. The land changed height along the route, and a boat could not simply sail up an ordinary hillside. Accept any sensible join preserving both thoughts."
 s03-P95-open,Break after soul and circle a comma.,,,x,Recheck the marked part. After feathers and after face down.
-s03-P95-show,There,,,x,Recheck the marked part. They are
-s03-P95-recall,e,,,x,Recheck the marked part. scrib
+s03-P95-show,There asking for action.,,,x,Uses a place word that sounds like they’re.
+s03-P95-recall,"describe, with de marked",,,x,Marks the beginning instead of the root.
 s03-P96-open,A statue honoring someone.,,,x,Recheck the marked part. A written request asking lawmakers to act.
 s03-P96-show,reported,,,B,"Recheck the marked part. cost, used as a statement of the actual expense."
-s03-P96-recall,re,,,x,Recheck the marked part. tract
+s03-P96-recall,"contractors, with con underlined",,,x,Marks the beginning instead of the root.
 s03-P97-open,The actors in the play.,,,x,"Recheck the marked part. Citizens of New York, the petitioners."
 s03-P97-show,Ada,,,C,"Recheck the marked part. The memorial writers, citizens of New York. Accept the petitioners or their drafter speaking for them."
 s03-P97-recall,A useful map answers everything.,,,x,"Recheck the marked part. A useful map answers some questions, but it leaves others open. Accept equivalent combinations."
 s03-P100-open,Mother,,,x,Recheck the marked part. Ada
 s03-P100-show,Then the tree is safe.,,,C,Recheck the marked part. I will come. Accept the entire speech or a clear mark on the offer to go with Ada.
-s03-P100-recall,able,,,x,Recheck the marked part. port
+s03-P100-recall,"support, with sup underlined",,,x,Marks the beginning instead of the root.
 s03-P101-open,our classroom,,,x,Recheck the marked part. I
-s03-P101-show,Another child’s hope.,,,x,Recheck the marked part. The teller’s own hope.
-s03-P101-recall,ed,,,x,Recheck the marked part. struct
+s03-P101-show,Ben’s wish for the apples to travel farther.,,,x,Picks a wish Ada only hears about.
+s03-P101-recall,"structures, with ures boxed",,,x,Marks the ending instead of the root.
 s03-P102-show,Nyankupon.,,,x,Trace the marked words again. Anansi.
 s03-P102-label,He carried every load himself.,,,x,Trace the marked words again. He turned water through the stalls.
 s03-P103-show,They reach the sea.,,,x,"Trace the marked words again. Momotaro accepts the dog, monkey and pheasant as companions."
@@ -1555,149 +1555,149 @@ s03-P109-show,It adds another reason.,,,AB,Trace the marked words again. It intr
 s03-P102-open,The stalls are dirty.,,,x,Return to the marked words. Heracles turns the rivers through the stalls.
 s03-P102-recall,A ruler joins places on paper and a ruler cannot flatten hills.,,,x,Return to the marked words. A ruler joins places on paper but cannot flatten hills.
 s03-P103-open,Quickly.,,,x,"Return to the marked words. Accept rivers, stalls, oxen or another visible thing."
-s03-P103-recall,ence,,,x,Return to the marked words. aud
+s03-P103-recall,"unfamiliar, with iar marked",,,x,Marks the ending instead of the beginning.
 s03-P104-open,An actual speaker recorded in 1817.,,,x,"Return to the marked words. Curio Class, an invented speaker considering 1817."
 s03-P104-recall,A seller may save on carriage. A seller may keep more money.,,,x,Return to the marked words. A seller may save on carriage and keep more money.
 s03-P105-open,It introduces the first reason.,,,x,Return to the marked words. It explains how a conclusion follows the reasons.
-s03-P105-recall,inter,,,x,Return to the marked words. rupt
+s03-P105-recall,"interrupt, with inter marked",,,x,Marks the beginning instead of the root.
 s03-P106-open,Place it before Memorial.,,,x,Return to the marked words. Place it before 1816.
-s03-P106-recall,con,,,x,Return to the marked words. struct
+s03-P106-recall,"reconstructed, with re circled",,,x,Marks the beginning instead of the root.
 s03-P107-open,Only the writer.,,,x,"Return to the marked words. Neighbors, people in the community."
 s03-P107-recall,A survey shows route needs and a survey helps estimate costs.,,,x,Return to the marked words. A survey shows route needs and helps estimate costs.
 s03-P109-open,The ground.,,,x,Return to the marked words. A useful route. Accept route as the simple subject.
 s03-P109-recall,Workers dig a channel and built structures.,,,x,Return to the marked words. Workers dug a channel and built structures.
 s03-P110-open,Chapter 2.,,,K,Look again at the marked part. Canal: Gains and Costs.
 s03-P110-show,Paragraph 1.,,,C,Look again at the marked part. Paragraph 2.
-s03-P110-recall,The letters med.,,,x,Look again at the marked part. The letters ed.
+s03-P110-recall,"explored, with red underlined",,,x,Takes a letter from the base along with the ending.
 s03-P111-open,It.,,,AN,Look again at the marked part. The grain.
 s03-P111-show,Who bore the burdens.,,,C,Look again at the marked part. Transportation or the proposed connection and trade.
-s03-P111-recall,Pen.,,,x,"Look again at the marked part. The last syllable, cil."
+s03-P111-recall,"problem, with prob marked",,,x,Marks the stressed syllable.
 s03-P112-open,1817.,,,C,Look again at the marked part. 1816.
 s03-P112-show,Payment.,,,B,Look again at the marked part. Forecast. The paragraph calls it an estimate.
-s03-P112-recall,The writers proposed an estimate.,,,C,Look again at the marked part. The writers proposed a canal and reported an estimate. Accept other accurate shared-subject forms.
+s03-P112-recall,"The writers argued for canal navigation, and they wanted an investment.",,,x,Keeps both actions but gives the second one its own subject.
 s03-P113-open,For instance.,,,AB,Look again at the marked part. In addition.
-s03-P113-show,Purpose.,,,AB,Look again at the marked part. Example. Lake Ontario is one of the two lakes.
-s03-P113-recall,Sta.,,,x,Look again at the marked part. The ending tion.
-s03-P114-recall,A survey misses the land.,,,C,Look again at the marked part. A survey shows the land but misses some effects. Accept an accurate shared subject.
-s03-P115-open,Mo.,,,x,Look again at the marked part. The ending tion.
+s03-P113-show,"In order to, one was Lake Ontario.",,,AB,Uses a purpose link where the note gives an example.
+s03-P113-recall,"information, with in underlined",,,x,Marks the beginning instead of the quiet ending.
+s03-P114-recall,"A survey measures a place, and a survey can show a hill.",,,x,Has both ideas but repeats the subject.
+s03-P115-open,"connection, with con marked",,,x,Marks the beginning instead of the ending.
 s03-P115-show,It.,,,x,Look again at the marked part. A ruler. Accept ruler.
-s03-P116-open,Form.,,,x,Look again at the marked part. The prefix re.
+s03-P116-open,"inland, with land circled",,,x,Circles the base instead of the prefix.
 s03-P116-show,The shape of the land.,,,C,Look again at the marked part. Surveyors.
-s03-P117-open,Con.,,,x,Look again at the marked part. Struct.
-s03-P117-show,Asking.,,,x,Look again at the marked part. Were.
+s03-P117-open,"construction, with con boxed",,,x,Marks the beginning instead of the root.
+s03-P117-show,"Supporters were trying to win public backing, with trying marked",,,x,Marks the main verb instead of the helper.
 s03-P114-open,I marked my own opinion.,,,x,"Look again at the marked part. Mark a page, chapter, paragraph or passage label the writer used. Accept a missing-label flag if needed."
 s04-S120-spell1,projeckt,,,X,Check spelling separately.
 s04-S120-spell2,audiance,,,X,Check spelling separately.
-s04-S120-parts,reportin|g,,,R,Rebuild and verify the word in context.
-s04-S120-sense,hiding news,,,R,Rebuild and verify the word in context.
+s04-S120-parts,"arrangement, arran|gement",,,R,Finds the word but breaks it across its parts.
+s04-S120-sense,a row of things on a shelf,,,F,"Takes the sense of objects set in order, not a family plan."
 s04-S121-spell1,stoped,,,X,Check spelling separately.
 s04-S121-spell2,swiming,,,X,Check spelling separately.
-s04-S121-parts,skippin|g,,,R,Rebuild and verify the word in context.
-s04-S121-sense,standing still,,,R,Rebuild and verify the word in context.
+s04-S121-parts,"waving, wa|ving",,,R,Finds the word but breaks it across its parts.
+s04-S121-sense,saying hello with a hand,,,F,Takes the greeting sense. A banner has no hand.
 s04-S122-spell1,rideing,,,X,Check spelling separately.
 s04-S122-spell2,bakeing,,,X,Check spelling separately.
-s04-S122-parts,skatin|g,,,R,Rebuild and verify the word in context.
-s04-S122-sense,walking barefoot,,,R,Rebuild and verify the word in context.
+s04-S122-parts,"understandable, unders|tandable",,,R,Finds the word but breaks it across its parts.
+s04-S122-sense,not allowed to be heard,,,F,Guesses from Maya’s upset feeling and skips the word’s parts.
 s04-S125-spell1,happyer,,,X,Check spelling separately.
 s04-S125-spell2,savd,,,X,Check spelling separately.
-s04-S125-parts,studie|d,,,R,Rebuild and verify the word in context.
-s04-S125-sense,ignored,,,R,Rebuild and verify the word in context.
+s04-S125-parts,"hurried, hur|rie|d",,,R,Finds the word but breaks it across its parts.
+s04-S125-sense,stopped to rest,,,F,Names an action that does not fit the change to slowing down.
 s04-S126-spell1,colect,,,X,Check spelling separately.
 s04-S126-spell2,protekt,,,X,Check spelling separately.
-s04-S126-parts,electo|r,,,R,Rebuild and verify the word in context.
-s04-S126-sense,a place to vote,,,R,Rebuild and verify the word in context.
+s04-S126-parts,"separated, sepa|rated",,,R,Finds the word but breaks it across its parts.
+s04-S126-sense,sorted into groups,,,F,Takes the sorting sense. One sheet broke along a fold.
 s04-S127-spell1,awei,,,X,Check spelling separately.
 s04-S127-spell2,arround,,,X,Check spelling separately.
-s04-S127-parts,amen|d,,,R,Rebuild and verify the word in context.
-s04-S127-sense,leave unchanged,,,R,Rebuild and verify the word in context.
+s04-S127-parts,"confidence, conf|iden|ce",,,R,Finds the word but breaks it across its parts.
+s04-S127-sense,a secret told to one person,,,F,"Takes the sense of sharing a secret, not feeling sure."
 s04-S128-spell1,finel,,,X,Check spelling separately.
 s04-S128-spell2,totel,,,X,Check spelling separately.
-s04-S128-parts,lega|l,,,R,Rebuild and verify the word in context.
-s04-S128-sense,against the law,,,R,Rebuild and verify the word in context.
+s04-S128-parts,"requirements, requ|irem|ents",,,R,Finds the word but breaks it across its parts.
+s04-S128-sense,things people may choose to do,,,F,Reverses the sense. The voters had no choice about these.
 s04-S130-spell1,nashion,,,X,Check spelling separately.
 s04-S130-spell2,prutect,,,X,Check spelling separately.
-s04-S130-parts,electio|ns,,,R,Rebuild and verify the word in context.
-s04-S130-sense,places for sleeping,,,R,Rebuild and verify the word in context.
+s04-S130-parts,"uncertainty, unc|ert|ainty",,,R,Finds the word but breaks it across its parts.
+s04-S130-sense,being completely sure,,,F,Misses what un- does to the meaning.
 s04-S131-spell1,biografy,,,X,Check spelling separately.
 s04-S131-spell2,autograf,,,X,Check spelling separately.
-s04-S131-parts,graphica|l,,,R,Rebuild and verify the word in context.
-s04-S131-sense,heard but never seen,,,R,Rebuild and verify the word in context.
+s04-S131-parts,"accusation, accu|sat|ion",,,R,Finds the word but breaks it across its parts.
+s04-S131-sense,a kind offer of help,,,F,Misses the blame Maya felt.
 s04-S132-spell1,visable,,,X,Check spelling separately.
 s04-S132-spell2,audishun,,,X,Check spelling separately.
-s04-S132-parts,visito|rs,,,R,Rebuild and verify the word in context.
-s04-S132-sense,people who live there permanently,,,R,Rebuild and verify the word in context.
+s04-S132-parts,"undated, und|ated",,,R,Finds the word but breaks it across its parts.
+s04-S132-sense,written a very long time ago,,,F,Guesses that the note is old. The sentence is about a missing date.
 s04-S133-spell1,instructer,,,X,Check spelling separately.
 s04-S133-spell2,construktion,,,X,Check spelling separately.
-s04-S133-parts,reformin|g,,,R,Rebuild and verify the word in context.
-s04-S133-sense,refusing all change,,,R,Rebuild and verify the word in context.
+s04-S133-parts,"participation, part|icip|ation",,,R,Finds the word but breaks it across its parts.
+s04-S133-sense,living near other people,,,F,"Gives the meaning of community, the word beside it."
 s04-S134-spell1,subtraktion,,,X,Check spelling separately.
 s04-S134-spell2,distracsion,,,X,Check spelling separately.
-s04-S134-parts,prescriptio|n,,,R,Rebuild and verify the word in context.
-s04-S134-sense,a building,,,R,Rebuild and verify the word in context.
+s04-S134-parts,"appointment, app|oint|ment",,,R,Finds the word but breaks it across its parts.
+s04-S134-sense,being chosen for a job,,,F,Takes the sense of being named to a job.
 s04-S135-spell1,discription,,,X,Check spelling separately.
 s04-S135-spell2,formashun,,,X,Check spelling separately.
-s04-S135-parts,d|isruptions,,,R,Rebuild and verify the word in context.
-s04-S135-sense,regular routines,,,R,Rebuild and verify the word in context.
+s04-S135-parts,"decorative, deco|rat|ive",,,R,Finds the word but breaks it across its parts.
+s04-S135-sense,telling when to come,,,F,"Names the job of the printed time, not the border."
 s04-S136-spell1,projekt,,,X,Check spelling separately.
 s04-S136-spell2,prezent,,,X,Check spelling separately.
-s04-S136-parts,recorde|r,,,R,Rebuild and verify the word in context.
-s04-S136-sense,a person who wins a race,,,R,Rebuild and verify the word in context.
+s04-S136-parts,"criticism, cri|tici|sm",,,R,Finds the word but breaks it across its parts.
+s04-S136-sense,words of praise,,,F,Reverses the sense. Maya felt hurt.
 s04-S138-spell1,majic,,,X,Check spelling separately.
 s04-S138-spell2,majician,,,X,Check spelling separately.
-s04-S138-parts,musicia|ns,,,R,Rebuild and verify the word in context.
-s04-S138-sense,people who paint,,,R,Rebuild and verify the word in context.
+s04-S138-parts,"recollection, reco|llect|ion",,,R,Finds the word but breaks it across its parts.
+s04-S138-sense,a group of things gathered again,,,F,Reads re- and collect without checking the sentence.
 s04-S139-spell1,reegion,,,X,Check spelling separately.
 s04-S139-spell2,reginal,,,X,Check spelling separately.
-s04-S139-parts,personall|y,,,R,Rebuild and verify the word in context.
-s04-S139-sense,by a substitute,,,R,Rebuild and verify the word in context.
+s04-S139-parts,"troublesome, troubl|es|ome",,,R,Finds the word but breaks it across its parts.
+s04-S139-sense,easy to read,,,F,Misses that the greeting was not clear.
 s04-S140-spell1,purmit,,,X,Check spelling separately.
 s04-S140-spell2,subjeckt,,,X,Check spelling separately.
-s04-S140-parts,contestan|t,,,R,Rebuild and verify the word in context.
-s04-S140-sense,a prize,,,R,Rebuild and verify the word in context.
+s04-S140-parts,"demonstrating, demons|trating",,,R,Finds the word but breaks it across its parts.
+s04-S140-sense,marching to ask for a change,,,F,Takes the protest sense. Leo is at a table with a card.
 s04-S141-spell1,distrusst,,,X,Check spelling separately.
 s04-S141-spell2,dissobey,,,X,Check spelling separately.
-s04-S141-parts,disagreeabl|e,,,R,Rebuild and verify the word in context.
-s04-S141-sense,pleasant,,,R,Rebuild and verify the word in context.
+s04-S141-parts,"unreadable, unre|adable",,,R,Finds the word but breaks it across its parts.
+s04-S141-sense,not yet written,,,F,"Reads un- as not, but loses the base read."
 s04-S143-spell1,prepey,,,X,Check spelling separately.
 s04-S143-spell2,misplase,,,X,Check spelling separately.
-s04-S143-parts,m|isspelling,,,R,Check parts and sense separately.
-s04-S143-sense,a correctly written word,,,R,Check parts and sense separately.
+s04-S143-parts,"interview, int|erv|iew",,,R,Finds the word but breaks it across its parts.
+s04-S143-sense,give food to someone,,,F,"Names the pantry’s work, not the report’s."
 s04-S144-spell1,washible,,,X,Check spelling separately.
 s04-S144-spell2,paymint,,,X,Check spelling separately.
-s04-S144-parts,c|arelessness,,,R,Check parts and sense separately.
-s04-S144-sense,great attention to detail,,,R,Check parts and sense separately.
+s04-S144-parts,"dismissing, dism|iss|ing",,,R,Finds the word but breaks it across its parts.
+s04-S144-sense,sending a class home,,,F,Takes the school sense. This is about how people treat work.
 s04-S145-spell1,unfare,,,X,Check spelling separately.
 s04-S145-spell2,famus,,,X,Check spelling separately.
-s04-S145-parts,r|eprinted,,,R,Check parts and sense separately.
-s04-S145-sense,erased for good,,,R,Check parts and sense separately.
+s04-S145-parts,"recruited, rec|ruit|ed",,,R,Finds the word but breaks it across its parts.
+s04-S145-sense,paid for a grant,,,F,Uses the nearby grant detail in place of the word.
 s04-S147-spell1,transpourt,,,X,Check spelling separately.
 s04-S147-spell2,autograf,,,X,Check spelling separately.
-s04-S147-parts,r|eported,,,R,Check parts and sense separately.
-s04-S147-sense,kept the news secret,,,R,Check parts and sense separately.
+s04-S147-parts,"independently, inde|pen|dently",,,R,Finds the word but breaks it across its parts.
+s04-S147-sense,together with the first article,,,F,Reverses the sense. The articles share one report.
 s04-S148-spell1,struckture,,,X,Check spelling separately.
 s04-S148-spell2,yuniform,,,X,Check spelling separately.
-s04-S148-parts,info|rming,,,R,Check parts and sense separately.
-s04-S148-sense,hiding the facts,,,R,Check parts and sense separately.
+s04-S148-parts,"organization, org|aniz|ation",,,R,Finds the word but breaks it across its parts.
+s04-S148-sense,a club that people join,,,F,Takes the group sense. The sentence is about the order of the work.
 s04-S149-spell1,awdio,,,X,Check spelling separately.
 s04-S149-spell2,vizion,,,X,Check spelling separately.
-s04-S149-parts,t|elecasts,,,R,Check parts and sense separately.
-s04-S149-sense,letters sent by mail,,,R,Check parts and sense separately.
+s04-S149-parts,"combined, comb|ined",,,R,Finds the word but breaks it across its parts.
+s04-S149-sense,took apart,,,F,Reverses the sense of joining several parts.
 s04-S150-spell1,reeport,,,X,Check spelling separately.
 s04-S150-spell2,suport,,,X,Check spelling separately.
-s04-S150-parts,d|escribing,,,R,Check parts and sense separately.
-s04-S150-sense,counting silently,,,R,Check parts and sense separately.
+s04-S150-parts,"introduction, int|rod|uction",,,R,Finds the word but breaks it across its parts.
+s04-S150-sense,telling two people each other’s names,,,F,Takes the sense of people meeting. Maya is reading a talk.
 s04-S151-spell1,paragraf,,,X,Check spelling separately.
 s04-S151-spell2,visitur,,,X,Check spelling separately.
-s04-S151-parts,p|hotocopies,,,R,Check parts and sense separately.
-s04-S151-sense,original paintings,,,R,Check parts and sense separately.
+s04-S151-parts,"unfriendly, unf|riend|ly",,,R,Finds the word but breaks it across its parts.
+s04-S151-sense,too hard to answer,,,F,Guesses a trouble with questions and skips un- and friend.
 s04-S154-spell1,projeckt,,,X,Check spelling separately.
 s04-S154-spell2,suppourt,,,X,Check spelling separately.
-s04-S154-parts,instru|ctors,,,R,Check parts and sense separately.
-s04-S154-sense,empty chairs,,,R,Check parts and sense separately.
+s04-S154-parts,"inventing, inv|ent|ing",,,R,Finds the word but breaks it across its parts.
+s04-S154-sense,building a new machine,,,F,Takes the machine sense. The object here is details.
 s04-S155-spell1,repourt,,,X,Check spelling separately.
 s04-S155-spell2,akshun,,,X,Check spelling separately.
-s04-S155-parts,d|isappointment,,,R,Check parts and sense separately.
-s04-S155-sense,joy at getting exactly what you hoped for,,,R,Check parts and sense separately.
+s04-S155-parts,"distribute, dist|rib|ute",,,R,Finds the word but breaks it across its parts.
+s04-S155-sense,grow in a garden,,,F,Names the garden’s job in place of the pantry’s.
 s04-X143,The garden sent vegetables to a pantry. I did not record my source.,,,Z,Attach a source to the individual note.
 s04-K120-1,Maya tells it herself.,,,AG,Inspect the cited words again during guided work.
 s04-K120-2,Maybe she helped change the law.,,,AG,Inspect the cited words again during guided work.
@@ -1707,82 +1707,82 @@ s04-K127-1,The red door label places Jo there.,,,AG,Inspect the cited words agai
 s04-K128-1,She moved it away from the center.,,,AG,Inspect the cited words again during guided work.
 s04-K128-2,The sentence about the change in the law.,,,M,Inspect the cited words again during guided work.
 s04-K120-warm1,The archive proposed it in 1920.,,,C,Check the source or word against the mark before moving on.
-s04-K120-warm2,Box por and circle on.,,,R,Check the source or word against the mark before moving on.
+s04-K120-warm2,"Information, with infor boxed and mation circled.",,,R,Cuts across the root and suffix.
 s04-K121-warm1,"Top shelf, above the winter coats.",,,AG,Check the source or word against the mark before moving on.
-s04-K121-warm2,Underline only ph.,,,R,Check the source or word against the mark before moving on.
+s04-K121-warm2,"Photograph, with photo underlined.",,,R,Marks the part that means light.
 s04-K122-warm1,Did.,,,J,Check the source or word against the mark before moving on.
 s04-K122-warm2,"So, since the sound caused the tin to be empty.",,,L,Check the source or word against the mark before moving on.
 s04-K125-warm1,Leo tells this part himself.,,,AG,Check the source or word against the mark before moving on.
-s04-K125-warm2,Runn is the base.,,,R,Check the source or word against the mark before moving on.
-s04-K126-warm1,The original base is copi.,,,R,Check the source or word against the mark before moving on.
-s04-K126-warm2,Mark struc and tion as the root and suffix.,,,R,Check the source or word against the mark before moving on.
+s04-K125-warm2,Tapped: tapp is the base.,,,R,Takes the doubled letter as part of the base.
+s04-K126-warm1,Copied; the base is copi.,,,R,Leaves the changed letter in the base.
+s04-K126-warm2,Preparations: prep plus arations.,,,R,Cuts the base short.
 s04-K127-warm1,The clerk.,,,C,Check the source or word against the mark before moving on.
 s04-K127-warm2,"So, since drawing caused the damage.",,,L,Check the source or word against the mark before moving on.
 s04-K128-warm1,"The vote article, somewhere.",,,Z,Check the source or word against the mark before moving on.
-s04-K128-warm2,"Hop, with no lost letter.",,,R,Check the source or word against the mark before moving on.
-s04-K130-warm1,Only a later reader.,,,C,Revisit the marked part before continuing.
-s04-K130-warm2,Stress the last syllable.,,,R,Revisit the marked part before continuing.
+s04-K128-warm2,Choosing; the base is choos.,,,R,Does not restore the lost final e.
+s04-K130-warm1,"The clerk, because he received the statement.",,,C,Treats receiving a statement as knowing the choice firsthand.
+s04-K130-warm2,"Association, with the strongest beat on tion.",,,R,Stresses the weak final syllable.
 s04-K131-warm1,The sleeve owns the artist.,,,H,Revisit the marked part before continuing.
-s04-K131-warm2,Only the final n.,,,R,Revisit the marked part before continuing.
+s04-K131-warm2,"Assignment, with only nt marked.",,,R,"Marks final letters, not a syllable."
 s04-K131-1,Leila really went sailing.,,,F,Revisit the marked part before continuing.
 s04-K132-warm1,Where points to time.,,,H,Revisit the marked part before continuing.
 s04-K132-warm2,"So, because ruining the chart causes a discovery.",,,L,Revisit the marked part before continuing.
 s04-K132-1,Stacked the empty cups.,,,G,Revisit the marked part before continuing.
 s04-K133-warm1,A shipwreck.,,,AG,Revisit the marked part before continuing.
-s04-K133-warm2,The first beat in both.,,,R,Revisit the marked part before continuing.
+s04-K133-warm2,Both words have the strongest beat first.,,,R,Does not hear the beat move.
 s04-K134-warm1,The lamp.,,,H,Revisit the marked part before continuing.
 s04-K134-warm2,"So, because the letters made the arrows fall.",,,L,Revisit the marked part before continuing.
 s04-K134-1,The snack question.,,,O,Revisit the marked part before continuing.
 s04-K135-warm1,Cards.,,,H,Revisit the marked part before continuing.
-s04-K135-warm2,Track.,,,R,Revisit the marked part before continuing.
-s04-K136-warm1,A break inside a word.,,,H,Revisit the marked part before continuing.
-s04-K136-warm2,Tran and sport.,,,R,Revisit the marked part before continuing.
+s04-K135-warm2,"Attractive, with active underlined.",,,R,"Sees a word inside the word, not its root."
+s04-K136-warm1,The clause runs from who through room.,,,H,Runs the clause into the main action.
+s04-K136-warm2,"Reconsider, with rec boxed and onsider underlined.",,,R,Adds a base letter to the prefix.
 s04-K136-1,Remove the main event so the reader cannot follow it.,,,G,Revisit the marked part before continuing.
-s04-K138-warm1,A demand that the reader agree.,,,K,Revisit the marked part before continuing.
-s04-K138-warm2,The last beat starts at ph at the very end.,,,R,Revisit the marked part before continuing.
+s04-K138-warm1,They organized clubs.,,,K,Picks a supporting fact as the topic sentence.
+s04-K138-warm2,"Photograph, with the last syllable starting at the final ph.",,,R,"Marks the last sound, not the last syllable."
 s04-K138-1,Testing the Design.,,,K,Revisit the marked part before continuing.
-s04-K139-warm1,Something happened.,,,K,Revisit the marked part before continuing.
+s04-K139-warm1,Something happened; Maya found a prize.,,,K,Names no subject and gives an event that is not in the book.
 s04-K139-warm2,"So, because dates cause places.",,,L,Revisit the marked part before continuing.
-s04-K140-warm1,That thing.,,,AB,Revisit the marked part before continuing.
-s04-K140-warm2,Stress cord in the noun.,,,R,Revisit the marked part before continuing.
+s04-K140-warm1,She had letters about work for the vote.,,,K,"Gives the second line, not the event that opens the story."
+s04-K140-warm2,"Record, with the strong beat on cord.",,,R,Gives the verb’s stress to the noun.
 s04-K140-1,Hana used a clip.,,,AF,Revisit the marked part before continuing.
-s04-K141-warm1,Because always shows time.,,,L,Revisit the marked part before continuing.
-s04-K141-warm2,Carri.,,,X,Revisit the marked part before continuing.
-s04-K143-warm1,I marked a guess about a prize.,,,AG,Recheck the specific detail or word before trying again.
-s04-K143-warm2,The last beat is stronger in the noun.,,,R,Recheck the specific detail or word before trying again.
+s04-K141-warm1,She remembered the work behind each one. Because shows time.,,,L,Names the wrong relationship for the link.
+s04-K141-warm2,Carried; the base is carri.,,,R,Leaves the changed letter in the base.
+s04-K143-warm1,She locked the tin away.,,,AG,Reports an action the passage says she did not take.
+s04-K143-warm2,"Project, with the strong beat on ject.",,,R,Gives the verb’s stress to the noun.
 s04-K143-read3,The line only names vegetables.,,,AE,Recheck the specific detail or word before trying again.
 s04-K144-warm1,Keep Ramp Trial for the flag.,,,Z,Recheck the specific detail or word before trying again.
 s04-K144-warm2,She had checked every label she had made the timeline.,,,H,Recheck the specific detail or word before trying again.
 s04-K144-read3,Only Landon did the work.,,,AG,Recheck the specific detail or word before trying again.
 s04-P144-claim1,The certification date proves everyone voted.,,,AC,Recheck the specific detail or word before trying again.
 s04-K145-warm1,Ramp Trial covers both.,,,I,Recheck the specific detail or word before trying again.
-s04-K145-warm2,reheat,,,R,Recheck the specific detail or word before trying again.
+s04-K145-warm2,"Reused, with reu boxed.",,,R,Adds a base letter to the prefix.
 s04-K145-read3,It is outside.,,,M,Recheck the specific detail or word before trying again.
 s04-P145-credit1,"Landon got credit, so he worked alone.",,,M,Recheck the specific detail or word before trying again.
-s04-P145-name2,Together identifies the people.,,,AI,Recheck the specific detail or word before trying again.
+s04-P145-name2,The students learned together.,,,AB,"Gives a group the paragraph does not name, so the listener is misled."
 s04-K147-warm1,Recruiting.,,,K,Recheck the specific detail or word before trying again.
 s04-K147-warm2,Leo put the title first and Tessa put the timeline next.,,,AG,Recheck the specific detail or word before trying again.
-s04-K148-warm1,Every listener knows our plan.,,,AI,Recheck the specific detail or word before trying again.
-s04-K148-warm2,I stressed the last syllable.,,,R,Recheck the specific detail or word before trying again.
+s04-K148-warm1,Everyone already knows about the garden.,,,AI,Treats every listener as sharing the same knowledge.
+s04-K148-warm2,"Donations, with na marked as weak.",,,R,Marks the strong beat as weak.
 s04-K148-read3,Mapped proves everyone liked it.,,,M,Recheck the specific detail or word before trying again.
 s04-K149-warm1,Because gives a new fact.,,,M,Recheck the specific detail or word before trying again.
 s04-K149-warm2,Maya wrote quietly and Leo heard her.,,,AG,Recheck the specific detail or word before trying again.
 s04-K149-read3,Every visitor knows it already.,,,AB,Recheck the specific detail or word before trying again.
 s04-K150-warm1,Ours tells a stranger everything.,,,AB,Recheck the specific detail or word before trying again.
-s04-K150-warm2,Box trans and underline read.,,,R,Recheck the specific detail or word before trying again.
+s04-K150-warm2,"Misplaced, with mi underlined and splaced boxed.",,,R,Splits the prefix.
 s04-K150-read3,Which always fits people.,,,H,Recheck the specific detail or word before trying again.
-s04-K151-warm2,I stressed the last syllable of musician.,,,R,Recheck the specific detail or word before trying again.
+s04-K151-warm2,"Disappointed, with di marked and the strong beat on ed.",,,R,Splits the prefix and stresses the ending.
 s04-K154-topic,it,,,AB,Accept a specific noun or noun phrase from the actual message.
 s04-K154-move,Describing Its Parts,,,K,Cutting the base belongs under Making a Model.
 s04-K154-mark,about outdoor sports,,,AG,Accept a phrase naming how to grow food.
 s04-K154-sort,Keep it under education.,,,K,Flag the mismatch and use food provision.
 s04-K154-join,The earlier invitation who named one time differed from the letter describing a change.,,,H,Keep both facts and mark a complete boundary or use a fitting clause.
-s04-K154-root,con,,,R,Accept struct as the root.
+s04-K154-root,"Instruction, with in underlined.",,,R,"Marks the prefix, not the root."
 s04-K155-shift,Landon D’Agate,,,K,Mark Once or the clause beginning Once.
 s04-K155-order,They gave away the vegetables first.,,,K,Accept building beds or putting soil in them.
 s04-K155-file,Leave it with outdoor learning.,,,K,Move the building note under preparation.
-s04-K155-stress,pho-TO-graph,,,R,Mark stress on the first syllable.
-s04-K155-base,agre|ement,,,X,Keep the final e of agree before ment.
+s04-K155-stress,"Photograph, with the strongest beat on to.",,,R,Uses the stress of photography.
+s04-K155-base,Agreement: agre|ement.,,,R,Drops the final e of agree from the base.
 sC-A157-relative,The drummer where won showed us the room who she practices.,,,,Check the person link and the place link separately. Accept that for who.
 sC-A157-progress,Yesterday I sewed. Now I am sewing. Tomorrow I will sew.,,,,Check each time separately for a fitting form of be with sewing. Accept contractions.
 sC-A157-modals,I must juggle. It can rain. We may stop.,,,,"Record each match to ability, possibility and obligation. The choices must work together."

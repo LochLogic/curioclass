@@ -5,10 +5,10 @@ unit: 4.3
 version: draft, not yet taught
 credit: ours
 ---
-Mark the meaningful parts of postscript.
+In installment 13, find the paragraph starting “Grandmother asked her”. What kind of claim had Maya made? Write the describing word. Mark its meaningful parts.
 
 ______________________
 
-Mark the meaningful parts of adjustable.
+In installment 13, find the paragraph starting “We borrowed chairs again”. What kind of guess did Annie name? Write the describing word. Mark its meaningful parts.
 
 ______________________
