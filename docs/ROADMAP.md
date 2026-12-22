@@ -24,7 +24,7 @@ course is finished to the bar; breadth is where the site ends up, not a reason t
   retrofit run (Dec 15 to 16, kit 20) and the burn (Dec 19 to 21), which wrote and Claude-read days up through math
   grade 3, ELA grade 5, science grade 7, social studies grade 5 and WGAC-I, and the non-core subjects' next units.
   The burn's work is on the lane branches until their pull requests land (later.csv L214). Every lane is
-  soft-stopped since 2026-12-21; the next Codex pool opens 2026-12-26.
+  soft-stopped since 2026-12-21; the next Codex pool opens 2026-12-26. Claude writes days itself from 2026-12-22.
 - **Days are the cost problem.** A new day costs about 0.10 to 0.15 percent of a weekly Codex pool all in, and
   Claude's final reads are the other limit; the burn's first-pass rate was about 61 percent. The fixes that raise it
   are later.csv L215 and L218.
@@ -38,6 +38,21 @@ The state in detail and the next action: docs/HANDOFF.md. Everything parked: dat
 list in docs/reviews/post-burn-backlog-2026-12-21.md.
 
 Counts by course: docs/COURSES-STATUS.md. The live board: curioclass.org/ops. Parked work: data/plans/later.csv.
+
+## The way forward (2026-12-22)
+
+Approved by Cory 2026-12-21, after the cleanroom review. The working plan, job queue and where each finding goes:
+[2026-12-22-forward-plan.md](pipeline/shared/plan-docs/2026-12-22-forward-plan.md).
+
+| Phase | What | Ends when |
+|---|---|---|
+| 1. Repair the base | Lesson publishing, public facts, checks, the lane pull requests, wrong facts, better writing rules, a planted-fault test | The queue's J1 to J7 are done and live |
+| 2. New days and course fixes | Science 7, World Geography I, ELA 6 and math 4, one pilot section each before going wide; the backlog's course fixes beside them | Runs on; about half of every pool |
+| 3. Tools study and site | A full study of what needs a tool, how tools teach, and how they are organized and built; search, link previews, sample packets | Cory approves a tool design |
+| 4. Regular work | Close open work first, then lessons, the approved tools and the site at a steady weekly pace | Standing |
+
+Phases 1 to 3 overlap: wide writing waits only for the better writing rules and a passing pilot, and the study starts
+at once.
 
 ## The course work: the order
 
@@ -105,9 +120,11 @@ gaps), docs/TOOL-CONTRACT.md (what every tool must do). The decision and its rea
 - **State.** The per-topic catalog is a parts bin, not a queue: nothing is deleted, live tools stay live and claim no
   course coverage, and no catalog row is built because it exists. Demand comes only from plans and days, through
   the instrument list. Fixes that hold whatever happens (a wrong fact, a broken control) go ahead.
-- **The order** (Lemay, 2026-12-09, Desk cards q-tools-1 to 3). Step 1 runs now. Steps 2 to 5, and firm tool
-  guidelines, wait until every unit plan of every subject is written (not only the core four), so they work from the
-  whole demand, and then start on Lemay's go:
+- **On hold for the tools study** (Cory, 2026-12-21). What a tool is for, what needs one, how tools are organized,
+  linked to lessons and built are all open again, and no earlier tool rule is firm. The study is phase 3 of the
+  forward plan. Until Cory approves a design, nothing is built, removed or reshaped (a wrong fact or broken control
+  may still be fixed), and new days record their hardest idea to see in place of asking for a tool. The order below
+  (Lemay, 2026-12-09, Desk cards q-tools-1 to 3) is what the study starts from; step 1 is done, steps 2 to 5 wait:
   1. **The instrument list and its gate check.** Done (PR 703): 129 instruments; every days.csv tool name resolves;
      the check binds, a writer brings in a new tool with one row in the course's tool-asks.csv, and the lead
      adopts it into the list with `instruments.py adopt <course> <instrument>`.
@@ -154,8 +171,9 @@ to 2 read-aloud as voices allow, later the Excerpts shelf and Speeches and Docum
 
 ## Track 4: The site
 
-Detail: docs/SITE.md and docs/SITE-DESIGN.md. Live but not marketed; marketing starts when all curriculum is written
-and at least 75 percent of the instruments the written days name (data/instruments.csv) are built. Course and unit pages are built but hidden until a course is finished.
+Detail: docs/SITE.md and docs/SITE-DESIGN.md. Live but not marketed. Marketing has two gates (Cory,
+2026-12-21): tools may be promoted once the tools study names the ones that fit any design; courses wait until all
+curriculum is written and at least 75 percent of the instruments the written days name (data/instruments.csv) are built. Course and unit pages are built but hidden until a course is finished.
 
 - **First course live:** science K to 3, on Cory's word, noindex until all curriculum is written.
 - **Any time:** the www redirect, dark mode, a request page for teachers.
