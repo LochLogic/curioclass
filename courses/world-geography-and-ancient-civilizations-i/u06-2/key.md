@@ -36,9 +36,9 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E1** A is on the eastern shore of the Mediterranean Sea. B is between Greece and Asia Minor. C is west of the Aegean Sea. D is between Africa and Arabia. E is east of the Aegean Sea. F is the island south of the Aegean Sea. Score each letter. (A R)
 
-**s06-E2-1** Harbors opened onto the sea. Cedar gave wood for ships. Accept cedar or purple dye to sell overseas. Score each of the two parts. (B)
+**s06-E2-1** Harbors opened onto the sea. Cedar could be sold overseas. Accept purple dye to sell, or wood for ships. Score each of the two parts. (B)
 
-**s06-E2-2** Merchants founded Carthage. (B)
+**s06-E2-2** Merchants founded Carthage. Accept cutting and selling cedar, making dye, building ships or setting up trading posts. (B)
 
 **s06-E2-3** Storms sank ships. Accept rivals or rule by an empire. (W)
 
@@ -50,13 +50,13 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E4-1** No search for a seller who wants cloth. Prices are easier to compare. Score each of the two parts. (K)
 
-**s06-E4-2** Weighing the silver. (K)
+**s06-E4-2** Weighing the silver. Accept testing it, carrying the goods or paying for the trip. (K)
 
 **s06-E4-3** It can pay later. Prices may rise. Score each of the two parts. (L)
 
 **s06-E4-4** a is T, b is F, c is T. Score each one. (D)
 
-**s06-E5-1** a is N, b is V, c is I. Score each one. (E)
+**s06-E5-1** a is N. Accept V, because a trip with the usual cargo can lose money too. b is V, c is I. Score each one. (E)
 
 **s06-E5-2** Less dye is lost, so more can be sold if buyers want it. (E)
 
@@ -76,7 +76,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E7-3** 22. Accept 20 to 25. If this is the only mistake, the student rereads the third paragraph of Three ways to write and does Defend a choice.
 
-**s06-E7-4** Phoenician traders. Used some signs for vowels. The Etruscans. Accept Greeks in Italy, because some scholars think so. For the first line, accept ships, sailors or trade. Score each of the three parts. (O)
+**s06-E7-4** Phoenician traders. Some consonant signs into vowels. The Etruscans. Accept Greeks in Italy, because some scholars think so. For the first line, accept ships, sailors or trade. Score each of the three parts. (O)
 
 **s06-E7-5** Many people had no lessons. (P)
 
@@ -84,7 +84,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E8-1** a is T, b is U, c is T, d is U, e is U, f is T. Score each one. (Q)
 
-**s06-E8-2** Chart R shows ports that ships could link. In N more ships come, or orders are written. Card P shows Phoenician writing on Cyprus. How: ships bring people back, so they see new letters often, and written orders give them a reason to read and use the letters. Score each of the four parts, one detail from each source and the how. For the how, give 1 if only ships or only orders are explained. Copied details do not count as the how. (H) Use H only for a student who says that the bowl or the chart proves a trip. If only the how is missing, the student adds one sentence about ships and one about orders, then does Defend a choice.
+**s06-E8-2** Chart R shows ports that ships could link. In N more ships come, or orders are written. Card P shows Phoenician writing on Cyprus. How: ships bring people back, so they see new letters often, and written orders give them a reason to read and use the letters. Also accept that written orders carry details when no one is there to speak. Score each of the four parts, one detail from each source and the how. For the how, give 1 if only ships or only orders are explained. Copied details do not count as the how. (H) Use H only for a student who says that the bowl or the chart proves a trip. If only the how is missing, the student adds one sentence about ships and one about orders, then does Defend a choice.
 
 **s06-E8-3** People still used the old script. (O)
 
