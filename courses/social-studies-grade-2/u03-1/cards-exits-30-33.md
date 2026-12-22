@@ -33,7 +33,7 @@ Invented for practice: a school in a rainy place paves a new path across its mud
 
 Invented for practice. On the Windy Shore Card, circle one picture that shows people adapting to the wind. Then finish the line: They adapt by ___.
 
-Signal one for adapt, two for change or three for both. Circle on the card. Finish on the slip.
+Signal one for change, two for adapt or three for both. Circle on the card. Finish on the slip.
 
 ## Day 32 exit card: Hill Farm Card
 
