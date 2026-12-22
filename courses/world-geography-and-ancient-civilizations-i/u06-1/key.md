@@ -15,7 +15,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P75-2** The map shows that Cyprus lies near Phoenicia, so people could cross with goods and writing. The jar does not name a trip, so we cannot prove that it sailed from Tyre. (H Q)
 
-**s06-X76** People shape local clay into jars and press local olives for oil. Merchants load the filled jars at the inlet and trade them for grain, which this coast lacks. Storms or rival sellers could still stop the trade. (B W S T)
+**s06-X76** People shape local clay into jars and press local olives for oil. People at the grain port want oil. Merchants load the filled jars at the inlet and trade them for grain, which this coast lacks. Storms or rival sellers could still stop the trade. (B W S T)
 
 **s06-P76-1** A bar with a number and a unit, such as 100 kilometers. It compares a length on the map with a real distance on the ground.
 
@@ -29,7 +29,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P77-2** First day, Dov is the buyer. Silver goes from Dov to the sail maker and the sail comes back. Tenth day, Dov is the seller. The sail goes from Dov to Rina and silver comes back. (C)
 
-**s06-P77-3** Ana and Beni could lose, because their agreement shares losses. Mika is still owed the loan plus interest whatever happens on the trip. (J)
+**s06-P77-3** Ana and Beni could lose, because their agreement shares losses. Mika is still owed the loan plus interest whatever happens on the trip. Accept Dov too, because he must pay back 22 whatever happens. (J)
 
 **s06-X78** The sheltered harbor makes it easier to load fish and send them to buyers overseas. Silver saves the search for a tool seller who wants fish, and it makes prices easy to compare. Checking the silver or paying for the trip still costs something. The merchant can keep silver to buy tools later, but prices may rise. (B K L)
 
@@ -39,7 +39,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P78-3** The payment is due at the next full moon, and silver will pay it. Yes. Credit, weighed metal and coins can be used at the same time. (D)
 
-**s06-X79** The new steering gear is the innovation. Paying for and organizing the trial is the venture. For example, yes. Fewer delays might bring repeat orders if buyers want the cargo. Next-best choice lost, the warehouse. Merchant risks, losing the money spent. Crew risks, injury or death in a storm. Evidence about crew freedom, none, because the case does not give their terms. (E M I X)
+**s06-X79** The new steering gear is the innovation. Paying for the trial is the venture. For example, yes. Fewer delays might bring repeat orders if buyers want the cargo. A no with a reason is also right. Given up if the merchant picks the gear, the warehouse. Merchant risks, losing the money spent. Crew risks, injury or death in a storm. Evidence about crew freedom, none, because the case does not give their terms. (E M I X)
 
 **s06-P79-1** The market stall. (X)
 

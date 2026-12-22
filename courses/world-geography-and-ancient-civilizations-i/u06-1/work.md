@@ -11,7 +11,7 @@ credit: ours
 
 **Account 1. Purple dye**
 
-At Tel Shiqmona, on the coast of what is now Israel, workers made purple dye from sea snails. The workshop ran for almost 500 years. In 2020 two divers gathered about 400 of these snails nearby in 90 minutes. The study shows that people made dye on a large scale. The report we read does not say who the workers were or how much money anyone made.
+At Tel Shiqmona, on the coast of what is now Israel, workers made purple dye from sea snails. The workshop ran for almost 500 years. In 2020 two divers found about 400 of these snails nearby in 90 minutes. The study shows that people made dye on a large scale. The report we read does not say who the workers were or how much money anyone made.
 
 After a PLOS One study, 2025, and its news release.
 
@@ -25,9 +25,9 @@ After the University of California San Diego.
 
 **Account 3. Who did the work?**
 
-The historian Juli B. Tsirkin studied writing from and about Phoenician cities. Some craftworkers served a king. One of them, Hiram, was a builder and a coppersmith. Private merchants owned ships, and so did kings. Enslaved people also lived in these cities. Enslavers claimed to own them and forced them to work. The pages we read do not say which homes or workshops they worked in.
+The historian Juli B. Tsirkin studied writing from and about Phoenician cities. Some craftworkers served a king. One of them, Hiram, was a builder and a coppersmith. People of Tyre owned ships, and so did kings. Enslaved people also lived in these cities. Enslavers claimed to own them and forced them to work. The pages we read do not say which homes or workshops they worked in.
 
-What about the people who rowed? Tsirkin says the evidence cannot settle whether they were free. His guess is that not all of them were enslaved.
+What about the people who rowed? Tsirkin says there is too little evidence to be sure whether they were free. His guess is that they were not enslaved.
 
 After Juli B. Tsirkin, pages 40 to 43.
 
