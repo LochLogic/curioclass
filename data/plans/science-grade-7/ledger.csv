@@ -254,7 +254,7 @@ science-grade-7,u02-3,36,routine,"gallery critique: sticky-note marks of feature
 science-grade-7,u02-3,38,term,"trade-off: what a design change gains and what it costs in amount, time or temperature","taught day 38; Use mass, time and temperature together.",written,yes
 science-grade-7,u02-3,34,term,"prototype: a first working version of a design, built to test",day 34; review of science-grade-7 u02-1 day 26,written,yes
 science-grade-7,u02-3,38,case,"exit cases, invented for practice: lunch-box warmer, felt-lined warming box, groups X and Y with and without a lid, sleeve around the target cup, 1.5 and 2.5 gram models",E34 to E38; Individual cases dated separately. Set complete day 38.,written,
-science-grade-7,u02-4,40,routine,"partner instruction retest: groups swap numbered build instructions, build the partner's change and run one trial",day 40; Return the full series and questions.,written,
+science-grade-7,u02-4,40,routine,"partner instruction retest: groups swap numbered build instructions, build the partner's change and run one trial","day 40; The partner's change is added to the team's own day 39 device, so both paired teams run the same combined device. Questions go back on the sheet.",written,
 science-grade-7,u02-4,41,case,"wax-model cooling compartment, ammonium chloride dissolution, invented for practice",day 41 items 1 and 2 only; never in teaching; Assessment transfer only. Unit 3 readiness is separate.,written,
 science-grade-7,u02-4,40,case,"exit cases, invented for practice: device on a cloth pad, instructions missing the water amount","E39, E40; Set complete day 40. Missing compartment volume is the day 40 exit.",written,
 science-grade-7,u06-4,,term,fossil fuel: carbon from living things buried and pressed over millions of years (day 143),,planned,yes
@@ -633,7 +633,7 @@ science-grade-7,u02-4,39,model,pair baseline and modified trials against the sam
 science-grade-7,u02-4,39,skill,write reproducible numbered instructions backed by the retest,Keep measured evidence apart from invented rows.,written,
 science-grade-7,u02-4,39,routine,witness a named fitting and timed reading during modification,review of science-grade-7 u02-3 day 35,written,
 science-grade-7,u02-4,39,case,device raised on a folded cloth pad with repeated readings,Invented exit only.,written,
-science-grade-7,u02-4,40,investigation,replicate the partner team's single modification under matched conditions,Formative only.,written,
+science-grade-7,u02-4,40,investigation,replicate the partner team's single modification under matched conditions,The modification is rebuilt on a device that already holds the team's own change. Formative only.,written,
 science-grade-7,u02-4,40,skill,revise an instruction and design claim from returned trial evidence,Treat differences under 0.3 degrees as unclear here.,written,
 science-grade-7,u02-4,40,model,"connect particle motion, energy paths, system inputs, graph and design revision",review of science-grade-7 u02-1 day 25,written,
 science-grade-7,u02-4,40,text,heater grain changes and hydrogen evidence,review of science-grade-7 u02-1 day 28,written,
@@ -681,3 +681,4 @@ science-grade-7,u03-4,61,case,two unlabeled blood samples from a resting dog,"in
 science-grade-7,u03-4,62,model,"one cell with food and oxygen in, gases out, new cell material kept and a separate energy arrow",kept in the folder for day 63,written,
 science-grade-7,u03-4,62,case,"growing root cell, healing bone, muscle cell",invented for practice; no student talks about their own body,written,
 science-grade-7,u03-4,62,case,faulty cell model of a young goat,invented; exit only,written,
+science-grade-7,u02-4,40,investigation,"join two features, each already tested alone, in one device and test it against the same criteria",Starts MS-ETS1-3; grade 8 unit 1 completes it. Each team adds one change to its own device. Formative only.,written,

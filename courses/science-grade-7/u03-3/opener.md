@@ -27,7 +27,7 @@ A says that a molecule is one atom. B says that a crystal is a pile of separate 
 
 ## Supplies and safety
 
-These are paper days with nothing to spill. Day 56 needs one bath towel with loops and one flat cloth, both dry. Days 53 and 57 use the response boards.
+These are paper days with nothing to spill. Day 56 needs one bath towel with loops and one flat cloth, both dry. Bring them from home the day before. Days 53 and 57 use the response boards.
 
 ## A room with nothing
 

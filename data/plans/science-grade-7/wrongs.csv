@@ -274,7 +274,7 @@ s03-P59-4,Mass: the oil was destroyed in the open dish.,,,C,
 s03-P59-5,"Cracker, measured: 5 g turned into gas.",,,,Puts a reason in the measured column. No unit 3 letter.
 s03-P59-6,"The cracker, because it lost 5 g.",,,C,
 s03-P59-7,"When food burns, it turns into ash and energy.",,,D,
-s03-X59,(a) Nowhere. The 9.5 g were destroyed. (b) 10 g went down to 0.5 g.,,,C,
+s03-X59,(a) Nowhere. The 9 g were destroyed. (b) 10 g went down to 1 g.,,,C,
 s03-P60-1,They are gone.,,,C,
 s03-P60-2,"3 atoms, one for each molecule.",,,A,
 s03-P60-3,Oxygen 6 before and 18 after.,,,,Leaves out the oxygen molecules. No unit 3 letter.
@@ -319,3 +319,5 @@ s03-P66-2,"Food goes into the muscle, and an energy arrow is all that comes out.
 s03-P66-3,I made it bigger and added color.,,,,No unit 3 letter.
 s03-P66-4,Watch the fox and see if it looks tired.,,,,No unit 3 letter.
 s03-X66,"(b) The blocked vessel cannot affect the muscle's repair, because blood and muscle are separate systems.",,,E,
+s02-P40-2,We can change the wrap and the salt together the first time and know which one helped.,,,F,
+s02-P40-3,"It worked today, so it will always work.",,,E,
