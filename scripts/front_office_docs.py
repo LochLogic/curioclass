@@ -211,6 +211,7 @@ def clean_text(s):
     s = re.sub(r'\(\s+', '(', ITEM_ID.sub('', s)) if ITEM_ID.search(s) else s
     if SKILL_ID.search(s):
         s = SKILL_ID.sub('', s)
+        s = re.sub(r'\(\s+(?:and|or)\s+(?=[^()\s])', '(', s)     # two ids went, their joining word goes too
         s = re.sub(r'(?:\s*[;,]\s*){2,}', '; ', s)
     parts = re.split('(?<=[.!?\ue001])\\s+(?=[A-Z*"“(])', s)
     s = ' '.join(filter(None, (asked_in(p) if INTERNAL.search(p) or FORBIDDEN.search(p) else p for p in parts)))
