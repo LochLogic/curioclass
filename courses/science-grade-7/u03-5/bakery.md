@@ -31,11 +31,13 @@ A factory grows yeast in a tank of water. It feeds the cells sugar and bubbles a
 - **Record E.** The air that leaves the tank has less oxygen and more carbon dioxide than the air that goes in. Another test shows that the cells also make water.
 - **Record F.** The tank keeps warming up, so cold pipes have to cool it.
 
+<div style="break-before:page"></div>
+
 **Part 3. Two changes in the kitchen**
 
 **Change 1.** A solid fat is warmed until it is a clear liquid. Then it is cooled again. **Change 2.** A white powder is heated in the oven for an hour. Then it is cooled.
 
-| Measured at 20 °C | Fat before | Fat after | Powder before | Powder after |
+| Measured at 20 °C | Fat before | Fat after | Powder before | Powder after |
 | --- | --- | --- | --- | --- |
 | Looks | white solid | white solid | white powder | white powder |
 | Density (g/mL) | 0.9 | 0.9 | 2.2 | 2.5 |
@@ -43,9 +45,9 @@ A factory grows yeast in a tank of water. It feeds the cells sugar and bubbles a
 
 **Part 4. The dough warmer**
 
-A warming pack sits under a small tub of dough. The dough must be from 26 °C to 30 °C at minute 10 and again at minute 40. The room is at 19 °C.
+A warming pack sits under a small tub of dough. The dough must be from 26 °C to 30 °C at minute 10 and again at minute 40. The room is at 19 °C.
 
 | Test | Powder in the pack | Lid on the tub | Dough at minute 10 | Dough at minute 40 |
 | --- | --- | --- | --- | --- |
-| 1 | 20 g | no | 28 °C | 23 °C |
-| 2 | 30 g | no | 32 °C | 25 °C |
+| 1 | 20 g | no | 28 °C | 23 °C |
+| 2 | 30 g | no | 32 °C | 25 °C |
