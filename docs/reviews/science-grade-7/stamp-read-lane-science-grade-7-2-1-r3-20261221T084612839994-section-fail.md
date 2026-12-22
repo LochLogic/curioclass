@@ -1,0 +1,41 @@
+STATUS: FAIL
+Line: section science-grade-7 2.1
+
+Read the complete section plan, all 14 supporting pieces, the complete unit plan, the applicable course rules and CSV records, and the corresponding archived source pages. The investigation develops a coherent progression from observations to a revised energy model. The recorded temperatures and grain changes are accurate. Three content faults remain, including a reversed observation sequence and a claim about a temperature peak that the supplied readings cannot establish.
+
+| file:line | FIRM or SOFT | kind | what is wrong | the exact fix |
+|---|---|---|---|---|
+| sequence.md:12-15 | FIRM | content | The numbered observation sequence puts the meal pouch beside the heater before water enters. The cited lesson 1 transcript, page 2, 03:48 to 04:33, records water entering first, warming already underway, then insertion of the meal. The order matters because it supplies evidence that warming begins independently of the meal. | Put water activation first, then the observed onset of warming and insertion of the separate sealed meal pouch, then the hot exterior and escaping gas, then the warm meal. Retain the prohibition on trying it. |
+| u02-1.md:55 | FIRM | content | The plan says the soup's peak comes before use. E24 supplies 18 °C at minute 0, 52 °C at minute 6 and 40 °C at minute 20. A curve reaching 55 °C at minute 16 fits every supplied reading and peaks after use. The temperature at minute 15 is also unknown. | Replace “whose peak comes before use” with “whose highest recorded temperature is before use and whose temperature at the requested time is unknown.” Keep the exit and its design-question goal. |
+| u02-1.md:5-6 | FIRM | content | Both quoted standard actions are paraphrases presented as quotations. UNIT-PLAN.md rule 15 requires the exact verb. The published [performance expectations](https://openscied.org/instructional-materials/7-2-chemical-reactions-energy/) use different actions. | Quote “Undertake a design project to construct, test, and modify” for MS-PS1-6 and “Develop a model to generate data” for MS-ETS1-4. Retain the existing explanation of the limited work undertaken in this section. |
+| u02-1.md:23 | SOFT | key | “A stayed at 21 °C” can imply continuous observation. The two endpoint readings leave intermediate changes unknown. The key correctly acknowledges offsetting transfers. | Say “A read 21 °C at both recorded times, matching B. There is no detectable net warming between those readings.” Retain the qualification about offsetting transfers. |
+| u02-1.md:38 | SOFT | content | “Every reading is printed from the base records” overlooks the invented retrieval, comparison and exit readings. The other fields distinguish these correctly. | Limit the statement to the heater and hand-warmer investigation records. State separately that invented cases are identified aloud. |
+| u02-1.md:123 | SOFT | key | The written-task look-for permits a claim about reaction, transfer “or both.” The actual s02-W27 stem and its two look-fors require both kinds of evidence and their interpretation. | Require a statement about energy transfer and a separate judgment about a possible reaction, each supported by the relevant observation. |
+| u02-1.md:20-23 | SOFT | other | Several printed exit descriptions and wrong-answer quotations differ verbally from the corresponding item and wrong-answer rows. The numerical cases and intended judgments agree. | Use the exact stems and wrong-answer wording from s02-X24 through s02-X27 when presenting them as printed copy. Keep the supplementary teacher explanations outside quotation marks. |
+| u02-1.md:143 | SOFT | other | The final field still lists the day pages, record sets and exits as unmade. All are now present. It also omits error D's memory origin. | Update the remaining-work list to reflect the existing pieces and item rows. Identify A and D as carrying memory-based origins from unit field 6. |
+| u02-1.md:1-3 | SOFT | other | The section header omits the required course, unit-plan link, day range, kind counts and plan designation. | Add the course, a link to s02.md, days 24 to 28, three Understanding days, two Application days and “A plan, not a lesson.” |
+
+Counts: 3 FIRM, 6 SOFT
+
+Data fixes for the lead: In `items.csv`, row `s02-X27`, replace “A stayed at 21 °C and matched B at 21 °C” in `answer` and the meeting example in `samples` with “A and B both read 21 °C at the start and at minute 10.” Preserve the remaining evidence qualification and scoring requirements.
+
+For the layer above:
+
+- `s02.md:32` says no day 23 Tomorrow line exists. `d023.md:74-76` now explicitly routes the closing explanation and assigned recheck to day 24. Replace the obsolete statement with that handoff.
+- `s02.md:136` describes replacing the frame's live demonstration. `frame.md:63,148,197` already requires supplied observations. Say that day 24 follows the frame's supplied-observation requirement.
+- `s02.md:79` and `items.csv` s02-X28 retain the same temperature comparison, but the current item explicitly states the room temperature and asks about reaction evidence. Synchronize the unit's quoted exit with the current item stem, retaining all three boundaries and both explanation requirements.
+
+For the layers below: Day 25 reverses the planned order of hiding and revealing the peak predictions. Day 24 asks for more precise thermometer-contact information than its sheet supplies. See the days report.
+
+Checked / not checked:
+
+- Read all section pieces, including the English and Spanish family note, record sheet, both SVG figures and all eleven student record or drawing sheets.
+- Checked the unit's fields, applicable frame and scope lines, defaults, engine requirements, lesson-day rules, section-plan rules, and matching days, items, wrongs, parts, materials, handbacks, errors, ledger and source records.
+- Verified the [OpenSciEd Unit 7.2](https://openscied.org/instructional-materials/7-2-chemical-reactions-energy/) lesson 1 transcript pages 2-3, lesson 2 example observations page 1 and Teacher Edition page 22 in :codex-file-citation{path="S:\CurioClass-sources\openscied-ms\unit-7.2-chemical-reactions-energy\full-unit\OpenSciEd Unit 7.2.zip" purpose="source"}. Heater readings round to 24, 65, 83 and 82 °C. Hand-warmer readings round to 25, 27, 29 and 30 °C. The property changes and hydrogen identification agree.
+- Checked the published [MS-PS1-6](https://www.nextgenscience.org/pe/ms-ps1-6-matter-and-its-interactions) and [MS-ETS1-4](https://www.nextgenscience.org/pe/ms-ets1-4-engineering-design) boundaries and practices. Error examples A and D retain the unit register's memory qualification. No independent outside factual finding here rests on memory.
+- Both day-shape reports named only section 1.1. The frame check returned zero failures. The original lesson check stopped because the sandbox had no writable temporary directory. Its browser-disabled rerun returned zero failures for all 14 pieces and five days, with a nonzero repository-wide exit.
+- Checked factual agreement of the figures. Rendered appearance and print fit were not checked.
+
+Fixed and re-checked: none (a contributor read; the lane's fix round acts on the FIRMs)
+
+<!-- read-hashes {"section:science-grade-7:2.1": {"courses/science-grade-7/u02-1/cocoa.md": "6b9f4f48e3217925", "courses/science-grade-7/u02-1/cup.md": "44743a6c208e95a1", "courses/science-grade-7/u02-1/family.md": "c5bc4a3fd3583ade", "courses/science-grade-7/u02-1/gas.md": "99e18713804e8c33", "courses/science-grade-7/u02-1/glove.md": "4d9c4645a352c337", "courses/science-grade-7/u02-1/grains.md": "e1b6f6941c81f518", "courses/science-grade-7/u02-1/mat.md": "1b3c8564a184c3c2", "courses/science-grade-7/u02-1/motion.md": "cbcf367cddcbab4f", "courses/science-grade-7/u02-1/needs.md": "c3226e96393c87d0", "courses/science-grade-7/u02-1/opener.md": "5b11d273b99ac649", "courses/science-grade-7/u02-1/record.md": "60747f650205bbbb", "courses/science-grade-7/u02-1/sequence.md": "d17bcc9538844b60", "courses/science-grade-7/u02-1/sort.md": "2d3fec48ecf8be42", "courses/science-grade-7/u02-1/system.md": "78c3e1d7fc8dc26d", "docs/courses/science-grade-7/u02-1.md": "80064f6d52f608ea"}} -->
