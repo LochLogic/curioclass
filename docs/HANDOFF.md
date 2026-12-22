@@ -37,8 +37,12 @@ Nothing in tools is built, removed or reshaped until Lemay approves a design.
 Work stopped about 09:25 MST, before the reset. State notes: `S:/CurioClass/_scratch/curriculum-2026-12-22/STATE-*.md`.
 Nothing on a `wip/` branch or marked "WIP, unread" has had a reader; do not merge it before one.
 
-- **This branch, PR 1882:** reads and key fixes for the courses worked on 2026-12-22. Its gate failed (run 51108412031);
-  the cause has not been looked at. Fix it first.
+- **This branch, PR 1882:** reads and key fixes for the courses worked on 2026-12-22. Its gate failed (run 51108412031) on
+  three findings, all fixed in the commit that adds this line: (1) social studies 4 `u06-5/key-teacher.md` was stale after
+  an items.csv key edit, so `keypages.py build` was run (run it after every key edit); (2) science 2 day 61's exit
+  question changed after sign-off, the day was read again and only its mark refreshed (`day_version.py stamp` re-dates
+  every day of a course: keep only the rows really read); (3) `lint.py` counted "colours" inside a file path, and now
+  skips full paths, as `us_spelling.py` already did. Next: see that its gate passes, then merge.
 - **J1, lesson pages with missing questions:** `lead/j1-publishing`, no pull request. Next step is at the end of STATE-J1.md.
 - **J4, lane work:** math landed (PR 1880). Health (PR 1881) conflicts with main and its last gate failed: read the
   failing lines, merge main keeping both sides' rows. Then `lead/j4-sel` (no pull request), library 1410, PE 1580.

@@ -77,6 +77,7 @@ UK = re.compile(r'\b(colour(?:s|ed|ing)?|centre(?:s|d)?|(?:centi|milli|kilo)?met
                 r'behaviours?|favourites?|organis(?:e|es|ed|ing|ation|ations)|recognis(?:e|es|ed|ing)|'
                 r'analys(?:e|ed|ing)|moulds?|programmes?|travell(?:ed|ing)|grey)\b', re.I)
 QUOTED = re.compile(r'"[^"\n]*"|“[^”\n]*”')
+PATHNAME = re.compile(r'\b(?:courses|docs|data)/[\w./-]+\.(?:md|csv|svg)\b')     # only a full path, never a bare word
 NAME_BEFORE = re.compile(r"\b[A-Z][\w'-]*\s+$")
 NAME_AFTER = re.compile(r"^\s+(?:for|of)\s+(?:the\s+)?[A-Z]")
 
@@ -175,7 +176,8 @@ def style_text(where, text):
         bare = QUOTED.sub(' ', re.sub(r'`[^`]*`|\]\([^)]*\)|https?://\S+', ' ', ln))
         if LOST_QUOTE.search(bare):
             found.append('quote mark lost to "?"')
-        found += ['UK spelling "%s"' % m.group(0).lower() for m in UK.finditer(bare) if not proper_name(bare, m)]
+        spelled = PATHNAME.sub(' ', bare)                    # a course file's path is a name, not prose (L123)
+        found += ['UK spelling "%s"' % m.group(0).lower() for m in UK.finditer(spelled) if not proper_name(spelled, m)]
         for k in found:
             n, first = hits.get(k, (0, i))
             hits[k] = (n + 1, first)
