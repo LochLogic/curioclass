@@ -224,7 +224,7 @@ s01-P31-1,Cross out a loose latch.,,,AC,A supporting detail is removed and the u
 s01-P31-2,Decorate an empty corner.,,,AB,The visual is not linked to the words it explains.
 s01-P32-1,Keep the chicken detail.,,,A,The detail has no support in the poem.
 s01-P33-1,Keep the changed-words claim.,,,O,The entry says the opposite.
-s01-P37-1,Trace thing neatly.,,,S,The note is not answered; the meaning stays the same.
+s01-P37-1,Trace neatly.,,,S,The note is not answered; the meaning stays the same.
 s01-P37-1,Change thing to bell.,,,O,"The noun is precise, but the entry has no bell."
 s01-P38-1,Keep the claim.,,,E,Supplied fault inspection; own draft remains unjudged.
 s01-C24-name,Today nina read a birthday.,,,V,The name and the title words stay lowercase. The title choice itself is not scored here.
@@ -362,7 +362,7 @@ s01-K24-3,B.,,,W,The introducing comma and the closing mark are missing.
 s01-K24-3,C.,,,O,"The marks are correct, but Ben does not say this in October 16."
 s01-R26,Interrupts with an unrelated claim.,,,K,Actual observed evidence only.
 s01-P26-listen,I did not listen.,,,M,No idea from the talk is recorded.
-s01-F28-1,Recopy thing neatly.,,,S,The note is not answered; the meaning stays the same.
+s01-F28-1,Recopy neatly.,,,S,The note is not answered; the meaning stays the same.
 s01-F28-1,Put the coat back.,,,O,"The noun is precise, but Ben's plan has no coat."
 s01-K28-1,Any line ending always means the same thing.,,,E,The choice of line ending is treated as having no effect.
 s01-K28-2,The prose lists the cast.,,,E,A paragraph telling events is taken for drama.
