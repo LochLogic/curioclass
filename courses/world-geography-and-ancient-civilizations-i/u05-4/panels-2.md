@@ -17,7 +17,7 @@ A deceased person (someone who died) denies dishonest measuring before divine ju
 
 Curio Class, after Book of the Dead 125A.
 
-**Timeline.** Both columns are out of order. A card does not match the kingdom beside it.
+**Timeline.** Both columns are mixed up. Rows do not match.
 
 | Dated cards | Kingdoms |
 |---|---|
@@ -55,12 +55,12 @@ Curio Class, after Book of the Dead 125A.
 
 **10.** Abdelmonim A. A. Babiker wrote the report for a University of Khartoum journal, 2025 issue, posted in 2026.
 
-**11.** Babiker writes that “most of its houses were primarily residential buildings,” which means they were mainly homes.
+**11.** Babiker writes that “most of its houses were primarily residential buildings,” meaning mainly homes.
 
 
 [Babiker, Meroitic Urbanism, page 353 and figure 5](https://onlinejournals.uofk.edu/JFA/en/article/download/2066/1857#page=5).
 
-**Match for 7.3.** Write one letter in each box. One letter is extra.
+**Match for 7.3.** Write one letter a box. One is extra.
 
 a. remains of homes and work • b. what builders in Kush made to honor someone • c. nothing, since only royal records count • d. a picture of tribute, made in Egypt
 
@@ -68,7 +68,7 @@ a. remains of homes and work • b. what builders in Kush made to honor someone 
 |---|---|---|
 | <br> | | |
 
-**Source grid for 8.1.** Write a number from Card H or K, or your own words. **I** means you inferred it. **U** means unknown.
+**Source grid for 8.1.** Use card numbers or your own words. **I** means you inferred it. **U** means unknown.
 
 | | Who made it? | When? | Where? | For whom? | Why? |
 |---|---|---|---|---|---|

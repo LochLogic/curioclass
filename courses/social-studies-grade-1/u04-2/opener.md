@@ -25,7 +25,7 @@ Check elected or hired, public or private, then which account supports a detail.
 
 Read each case aloud. All children show every answer. Allow two minutes for the choice, then three for the reason including any signal. Allow one minute for a private dictation within that time. Collect before discussing. Track choice, signal where used and reason separately.
 
-- **Day 35.** The governor leads the state. Log the mayor signal individually. Look for a hiring scene for the librarian. Use one finger for mayor and two for librarian.
+- **Day 35.** The governor leads the state. Log the mayor signal individually. Look for a hiring scene for the librarian, or voters choosing the mayor to lead the town. Use one finger for mayor and two for librarian.
 - **Day 36.** Shared payment through taxes and one pool task, such as setting rules or paying cleaners.
 - **Day 37.** Voters choose again. Accept a job voters might consider, finished or unfinished. Liking the mayor alone gives no work to judge.
 
