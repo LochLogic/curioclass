@@ -2959,3 +2959,11 @@ lanes", "The lanes") and ENGINES.md.
   science, social studies or arts). `chain.py carry --codex` records it as a final row of kind `codex`, never shown
   as a Claude read (AGENTS.md, "Course chain"); Claude sample reads per subject follow (later.csv L220). Landed the
   lane pull requests whose chain lock refused only for want of a final read.
+- **Unread side sections cut so their lane PRs land** (Cory, 2026-12-21, option A: "Cut those 8 sections and their
+  days for now"): PE K to 2 sections 10.1, 11.1, 12.1 and 14.1 and health 3 to 5 sections 1.1 and 2.1 and K to 2
+  9.1 and 11.1 had no passing read, so they and their days came out of PRs #1580 and #1839, kept on
+  `hold/physical-education-uncut-2026-12-21` and `hold/health-uncut-2026-12-21`; restored after the Codex reset
+  (later.csv L221). ELD #1581 stays open on its lane instead of being cut (L222).
+- **The ELA needs-text rule stays** (Cory, 2026-12-21, option B): at least 80 percent of a grade's questions must
+  need the text, spelling and talk items included; ELA grades 4 and 5 items are rewritten after the reset before PR
+  #1652 lands (later.csv L224). Leaving those item kinds out of the count was the alternative not taken.

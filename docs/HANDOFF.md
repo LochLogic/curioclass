@@ -64,8 +64,12 @@ The 2026-12-16 state is [reviews/handoff-history-2026-12-16.md](reviews/handoff-
   runner has exited and every last job is pushed; the retro and CurioUnits tasks stay disabled. Each lane's last job
   and wait: [pipeline/shared/pc-sd-lanes/END-STATE-20261221.md](pipeline/shared/pc-sd-lanes/END-STATE-20261221.md).
   The Codex pool resets Saturday 2026-12-26 at 15:17 MST. Lanes restart only on Lemay's word: delete the STOP file,
-  then `Start-ScheduledTask CurioSD-<lane>`. The 11 open lane pull requests (#1410, #1415, #1580, #1581, #1652,
-  #1828, #1833, #1839, #1840, #1859, #1865) hold the burn's work and land by later.csv L214. Lane costs and PC
+  then `Start-ScheduledTask CurioSD-<lane>`. Lane pull requests (close-out, evening of 2026-12-21): science #1865, CS
+  #1415 and CTE #1840 merged; library #1410, SEL #1859, social studies #1828, PE #1580, health #1839 and math #1833
+  went on auto-merge with fixes pushed (any that failed its gate waits for the next session: check `gh pr list`
+  first). Held on purpose: ELD #1581 (re-checks under its changed K to 2 scope, L222) and ELA #1652 (needs-text
+  items, L224). Cut out to land and kept on `hold/*-uncut-2026-12-21` branches: 8 unread PE and health sections
+  (L221) and unused math and ELA pieces (L223). Lane costs and PC
   gotchas: [pipeline/LANE-NOTES.md](pipeline/LANE-NOTES.md).
 - **The lesson day shape and engines** (Lemay, 2026-12-14; docs/courses/ENGINES.md, LESSON-DAY.md "The day
   shape"): a day is blocks (ELA K to 5 runs two); each block runs an engine (math `explicit`: Warm-up, Teach,
@@ -135,8 +139,9 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades. The working list for
 steps 1 to 4 is [reviews/post-burn-backlog-2026-12-21.md](reviews/post-burn-backlog-2026-12-21.md).
 
-1. **Land the burn's work** (later.csv L214): finish and merge the 11 lane pull requests; each lands when its gate shows
-   no new failures. Nothing new is written until this is done.
+1. **Land the burn's work** (later.csv L214): mostly done 2026-12-21 (above). Check that the six auto-merge lane pull
+   requests landed and fix any gate failure; ELD #1581 and ELA #1652 land after their re-checks and item rewrites
+   (L222, L224, after the 2026-12-26 reset), then the held pieces come back (L221, L223).
 2. **Owner calls** (L219): the ELA grade 5 unit 4 marking load, the social studies grade 5 assessment scale, the
    checker rule for Respond days that close on a readiness check, and the others in the backlog's section A. Also
    the grade 2 teacher's second look (R4, L213).
