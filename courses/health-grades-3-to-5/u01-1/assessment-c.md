@@ -12,7 +12,7 @@ teacher_note: Day 4 only. Keep under a cover until its turn. Reveal one question
 
 Name _______________________ 
 
-<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>7.</b> Sam played briskly for an hour today. Tomorrow has only quiet games. What change would meet tomorrow's activity goal?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
+<div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>7.</b> Sam was very active at the fair today. Tomorrow has only quiet games. How much activity, and how hard, would meet tomorrow's goal?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
 
 <div style="font-size:16pt;line-height:1.24;break-inside:avoid;margin:0 0 .18in"><b>8.</b> Sam can climb with long breaks or dance briskly. Which should fill most of the activity hour, and why?<div style="height:.4in;border-bottom:1px solid #41546a"></div><div style="height:.4in;border-bottom:1px solid #41546a"></div></div>
 
