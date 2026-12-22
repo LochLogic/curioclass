@@ -2987,3 +2987,8 @@ lanes", "The lanes") and ENGINES.md.
 - **An answer given away fails a page read** (the lead, 2026-12-22): carries the key-read bar of 2026-12-08 into page
   reads (AGENTS.md, "What a read fails on"). SEL K to 2 and a health K to 2 sample had passed page reads with it, and
   most side subjects have had no blind key read to catch it.
+- **Answer keys before new units** (Cory, 2026-12-22: "please implement all your improvements and recommendations"): a
+  stream finishes the units it has started, then clears its answer keys before starting more. Narrows the 2026-12-11
+  rule that days do not wait for keys. A grade can land with keys open but is not called done.
+- **A Codex pass is final for landing only** (Cory, same answer): narrows the 2026-12-21 rule; the key pass decides done.
+- **Use the pool well by the reset, not quickly** (Cory, same answer): replaces the pace set earlier the same day.

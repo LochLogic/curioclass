@@ -33,6 +33,10 @@ The work is split into nine sessions; who owns what, and the rules they share, a
 4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
    keep up with. If not, Opus writes and Sonnet does the fixes.
 
+**Answer keys come before new units** (Lemay, 2026-12-22). On 2026-12-22 only 74 of 225 written units had a current key pass
+(65 failed, 43 incomplete, 35 never read, 8 changed). Each stream finishes the units it has started, then clears its keys;
+the arts unit plans go on. The live count: `python -X utf8 scripts/keyread.py count`.
+
 Nothing in tools is built, removed or reshaped until every unit plan is written and Lemay approves a design
 (Lemay, 2026-12-22).
 

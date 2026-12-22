@@ -2,7 +2,8 @@
 
 Who does what in the Claude-only push. It carries out the [forward plan](2026-12-22-forward-plan.md) and its
 [job briefs](2026-12-22-job-briefs.md); where a brief differs from this page, this page is newer. Lemay, 2026-12-22: open up
-fully, split the work into sessions, spend the whole pool quickly, and give every token a purpose.
+fully, split the work into sessions, and give every token a purpose. Later the same day: use the pool well by the
+reset instead of quickly, and clear the answer keys before new units (rule 12).
 
 ## The streams
 
@@ -44,7 +45,7 @@ and questions for Lemay.
 8. **Chain subjects** (outside math, science, ELA and social studies): put the finished final-read report in `ready/` with its line.
    The lead files it, because only the signing worktree may.
 9. **Pace.** Check usage (`get_usage`) after each large job. Past 90 percent of the weekly pool start nothing new; finish, push
-   and write the state note. Do not slow down before that. When your list is empty, say so and end; do not invent work.
+   and write the state note. Do not start new pages just to use tokens. When your list is empty, say so and end; do not invent work.
 10. **Not yours to do:** building or reshaping a tool, making a course public, sending anything outside, spending, account settings,
     changing a standard or a progression row, the pages of math grade 2 unit 1, lowering a check, restarting a Codex lane.
     Write such a need in your state note and go on.
@@ -52,6 +53,21 @@ and questions for Lemay.
     `python -X utf8 S:/CurioClass/_scratch/push-2026-12-22/gate_slot.py python -X utf8 scripts/gate.py --course <course>`. Run it in the
     background, since waiting counts against a timeout. Use it for full builds too. While fixing, run the narrow check; run the
     course gate once, when the piece is done.
+
+12. **Keys before new units** (AGENTS.md). Finish the units you have started, then bring your written units to a key pass,
+    lowest grade first. Start from the open reports, fix at the cause, then a blind reread of the open and changed items
+    only; a unit never read gets a full blind read. A key reader has never seen the answers. State notes give the count
+    (`scripts/keyread.py count <course>`) before and after.
+
+| Stream | Its answer keys, in order |
+|---|---|
+| math | Grade 2 units 3, 5, 6, 7, 8, 9 (unit 1 is held); grade 3; grade 4 as its units finish; algebra II unit 1 |
+| ela | Kindergarten to grade 3; grade 4 unit 1; grade 6 units it has started; grade 11 unit 1 |
+| science | Kindergarten, grades 1, 3, 5, 6; grade 7 as its units finish |
+| social | Kindergarten unit 4; grade 4 units 1, 2, 4; grade 5; World Geography I; US history I unit 5; world history I unit 3 |
+| side | Health and SEL K to 2 after their exit fixes; ELD K to 2 (L236); library K to 2 (L237) |
+| checks | Computer science grades 1 and 2; PE K to 2; career exploration 6 to 8; career pathways unit 1 (moved from side) |
+| arts | None yet: it goes on with its unit plans |
 
 ## What stays parked from later.csv
 
