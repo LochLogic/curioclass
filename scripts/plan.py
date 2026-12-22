@@ -1,7 +1,7 @@
 """Course plans as data: gates, generated tables, reading packs, defect ledger.
 
     python -X utf8 scripts/plan.py check  [course]            gates; exit 1 on any failure
-    python -X utf8 scripts/plan.py --self-test                check the scored-material rules
+    python -X utf8 scripts/plan.py --self-test                check the scored-material rules and the plan-lag notes
     python -X utf8 scripts/plan.py tables [course]            rewrite the generated blocks in the plan files
     python -X utf8 scripts/plan.py pack   <course> <unit>     print one agent's reading pack
     python -X utf8 scripts/plan.py defect [--status=open|fixed|rejected] [--made-at=STAGE] <course> <artifact> <layer> <found_by> <kind> "<summary>" [ref]
@@ -1313,6 +1313,130 @@ def new_gates(course):
 
 
 # ------------------------------------------------------------------ generated tables
+# ------------------------------------------------------------------ plan-lag notes (backlog B9, E2 and E9, 2026-12-22)
+# Notes, never failures: a plan is read by people, and older plans lag their data in many courses.
+ITEM_ID = re.compile(r'(?<![\w.-])\w+-[\w.-]*\w')       # any id-shaped word; only ids in items.csv count
+QUOTED = re.compile('"([^"\n]+)"|\u201c([^\u201d\n]+)\u201d')
+LAG_LOW = 0.6            # below this the quote is other words (a cue, a card line), not an older wording of the stem
+
+
+def plain(s):
+    return ' '.join(re.findall(r'[a-z0-9]+', re.sub(r"[\u2019']", '', s.lower())))
+
+
+def wording_lag(text, stems):
+    """[(item id, the plan's words, the item's words)] for each item whose stem a plan quotes in an older wording: a
+    quote of five words or more after the item's id (and before the next id on the line) that is close to a sentence
+    run of the stem but not in it. An id with any quote that matches is in step."""
+    import difflib
+    out, seen = [], set()
+    for line in text.split('\n'):
+        ids = [m for m in ITEM_ID.finditer(line) if m[0] in stems]
+        for k, m in enumerate(ids):
+            seg = line[m.end():ids[k + 1].start() if k + 1 < len(ids) else len(line)]
+            stem = plain(stems[m[0]])
+            best = None
+            for q in (a or b for a, b in QUOTED.findall(seg)):
+                n = plain(q)
+                if len(n.split()) < 5 or not stem:
+                    continue
+                if n in stem or stem in n:
+                    best = None
+                    break
+                w, sw = n.split(), stem.split()
+                r = difflib.SequenceMatcher(None, w, sw, autojunk=False).ratio()
+                if r >= LAG_LOW and (best is None or r > best[0]):
+                    best = (r, q)
+            if best and m[0] not in seen:
+                seen.add(m[0])
+                out.append((m[0], best[1], stems[m[0]]))
+    return out
+
+
+def field6_letters(text):
+    """The letters of a unit plan's field 6 table, or None when the plan has no such table to compare with."""
+    m = re.search(r'^## 6\. Error register[^\n]*\n(.*?)(?=^## |\Z)', text, re.S | re.M)
+    got = set(re.findall(r'^\|[\s*`]*([A-Z]{1,2})[\s*`]*\|', m[1], re.M)) if m else set()
+    return got or None
+
+
+def letters_missing(registers, used):
+    """[(unit, letter, where it is used first)] for each letter the data uses that the unit plan's register lacks.
+    registers: {unit: set of letters or None}; used: [(unit, letter, where)]."""
+    out, seen = [], set()
+    for st, letter, where in used:
+        if registers.get(st) and re.fullmatch('[A-Z]{1,2}', letter) and letter not in registers[st] \
+                and (st, letter) not in seen:
+            seen.add((st, letter))
+            out.append((st, letter, where))
+    return out
+
+
+def lag_notes(course):
+    """The plan-lag notes of one course: 'plan-wording: ...' (E2) and 'plan-letters: ...' (E9)."""
+    out = []
+    items = rows(course, 'items')
+    stems = {i['item_id']: i['stem'] for i in items}
+    for f in sorted((DOCS / course).glob('*.md')):
+        if re.fullmatch(r's\d\d|u\d\d-\d+', f.stem):
+            for iid, was, now in wording_lag(plan_read(f), stems):
+                out.append('plan-wording: %s quotes %s as "%s"; items.csv says "%s"' % (f.name, iid, was[:90], now[:90]))
+    regs = {}
+    for f in (DOCS / course).glob('s[0-9][0-9].md'):
+        regs[str(int(f.stem[1:]))] = field6_letters(plan_read(f))
+    unit = {i['item_id']: i['stretch'] for i in items}
+    of_day = {d['day']: d['stretch'] for d in rows(course, 'days')}
+    used = [(e['stretch'], e['letter'], 'errors.csv') for e in rows(course, 'errors')]
+    used += [(unit.get(w['item_id'], ''), w['error'], 'wrongs.csv, %s' % w['item_id']) for w in rows(course, 'wrongs')]
+    # a hand back can return an earlier unit's error, so its letter is only read against the unit it comes from
+    used += [(of_day.get(h['from_day'], ''), h['error'], 'handbacks.csv, from day %s' % h['from_day'])
+             for h in rows(course, 'handbacks')]
+    for st, letter, where in letters_missing(regs, used):
+        out.append('plan-letters: s%02d.md field 6 has no error %s, which %s uses' % (int(st), letter, where))
+    return out + day_list_lag(course)
+
+
+def day_list_lag(course):
+    """One note per written unit plan whose generated Day list differs from days.csv in any column (backlog B9:
+    index.py reads only the kind column, so goals, codes and notes drifted unseen)."""
+    import unit_skeleton as u
+    out = []
+    for f in sorted((DOCS / course).glob('s[0-9][0-9].md')):
+        plan = f.read_text(encoding='utf-8')
+        if u.DAYHEAD not in plan:
+            continue
+        try:
+            n = lines_apart(plan, u.swap_day_list(plan, u.build(course, int(f.stem[1:]))))
+        except (u.DataError, KeyError, ValueError):
+            continue                     # a plan the generator cannot rebuild is unitplan.py's to report
+        if n:
+            out.append('plan-daylist: %s: %d Day list row(s) differ from days.csv (scripts/unit_skeleton.py --day-lists %s '
+                       'rewrites them; the plan is then read again)' % (f.name, n, course))
+    return out
+
+
+def lines_apart(a, b):
+    a, b = a.split('\n'), b.split('\n')
+    return sum(x != y for x, y in zip(a, b)) + abs(len(a) - len(b))
+
+
+def lag_self_test():
+    stems = {'s01-X1': 'Invented for practice. A dog hears a gate click. Which part tells the neck to turn?',
+             's01-X2': 'Count the red counters and write the number.'}
+    now = '- **E1, s01-X1.** "A dog hears a gate click. Which part tells the neck to turn?" s01-X2: "Count the red counters"'
+    old = '- **E1, s01-X1.** "A dog hears a gate click. Which organ makes the neck turn?" s01-X2: say "Look at me first, then begin."'
+    reg = '# P\n## 6. Error register\n\n| | The error |\n|---|---|\n| A | x |\n| **B** | y |\n\n## 7. Next\n| C | z |\n'
+    return [
+        ('plan wording: an older quote of a stem is noted, a cue is not', [x[0] for x in wording_lag(old, stems)] == ['s01-X1']),
+        ('plan wording: a quote that matches is quiet', wording_lag(now, stems) == []),
+        ('plan letters: field 6 letters are read from field 6 only', field6_letters(reg) == {'A', 'B'}),
+        ('plan letters: a letter the register lacks is noted once',
+         letters_missing({'1': {'A', 'B'}}, [('1', 'A', 'w'), ('1', 'C', 'w'), ('1', 'C', 'h'), ('1', 'x', 'w'), ('2', 'C', 'w')])
+         == [('1', 'C', 'w')]),
+        ('plan day list: a changed goal and a missing row both count', lines_apart('a\n| 1 | old |\n| 2 | x |', 'a\n| 1 | new |') == 2),
+    ]
+
+
 def cell(t):
     return t.replace('|', '\\|')
 
@@ -1524,6 +1648,9 @@ def self_test():
     ok = len(fails) == 1 and fails[0].startswith('materials.csv row 2 (essay folder): mark scored')
     print('%s  the plan check names the row with a blank mark' % ('ok   ' if ok else 'FAIL '))
     bad += not ok
+    for name, ok in lag_self_test():
+        print('%s  %s' % ('ok   ' if ok else 'FAIL ', name))
+        bad += not ok
     print('all passed' if not bad else '%d failed' % bad)
     return bad
 
@@ -1566,6 +1693,8 @@ def main(a):
             for x in ng:
                 print('  FAIL', x)
             bad += len(ng)
+            for x in lag_notes(c):
+                print('  note', x)
         if not rest:
             import progression
             for s in [s for s in progression.STD_FILES if progression.load(s) is not None]:

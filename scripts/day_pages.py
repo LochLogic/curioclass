@@ -169,7 +169,10 @@ def load(course, unit_urls):
         sheets = []
         if built.is_dir():
             for f in sorted(built.glob('*.html')):
-                if not re.match(r'd\d{3}-', f.name):
+                # dNNN-*.html are a day's own pages, unless the section holds a piece of that name (d024-covers.md)
+                names = {f.name[:-5], re.sub(r'-(?:student(?:-large)?|key|teacher)$', '', f.name[:-5])}
+                if not re.match(r'd\d{3}-', f.name) or any(re.match(r'd\d{3}-', x) and (folder / (x + '.md')).exists()
+                                                           for x in names):
                     key = bool(re.search(r'(^|-)(?:answer-)?keys?(-|\.html$)', f.name))   # key-x, teacher-key-x, x-keys
                     cut = not key and child_copy(f.read_text(encoding='utf-8'))[1]
                     sheets.append(dict(file=f.name, title=title_of(f), key=key, src=f,
