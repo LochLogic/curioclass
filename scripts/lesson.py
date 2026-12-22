@@ -3445,6 +3445,11 @@ def build_piece(p, items, wrongs, errors):
         return out
     if kind == 'sheet':   # a page for the teacher: the preset's link, then the piece's own notes
         g = preset(h)
+        if not g and not h.get('preset'):   # no preset named: the page as written, for the teacher to copy from (social
+            # studies 5 unit 3, 2026-12-22: eight sheets the lessons name crashed here and were missing from the site)
+            put(out / (name + '.html'), page(title, '<h1>%s</h1>%s%s' % (
+                html.escape(title), mdh(blanks(body)), unit_foot(h, course, name)), 'teacher'), encoding='utf-8')
+            return out
         url = 'https://curioclass.org' + g['url']
         put(out / (name + '.html'), page(title, '<h1>%s</h1><p><b>Make and print it:</b> <a href="%s">%s</a>. '
             'Each press of New sheet gives a fresh sheet and its key; print one sheet per student and the key for '
