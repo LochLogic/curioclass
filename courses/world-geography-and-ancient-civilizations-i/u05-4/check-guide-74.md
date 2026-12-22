@@ -29,3 +29,4 @@ Find your letter. Read what the answer may have said. Then go back to your own a
 | **S** | “He praises himself, so the source is useless.” | Think about what a person chooses to boast about. What does that tell you about him? |
 | **T** | “I made a claim but did not say where it came from.” | Add who made the source and when. Then add one detail from it. |
 | **U** | “I only said what the words say.” | Imagine someone in Babylon who hears these words. What does the king want that person to think? |
+| **V** | “L. W. King wrote it in 1900.” | Find the sentence that says what King did. Then find whose name the words were written in. Which came first? |

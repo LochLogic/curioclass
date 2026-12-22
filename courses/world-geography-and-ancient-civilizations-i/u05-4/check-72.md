@@ -39,23 +39,23 @@ After China Daily, NBC News and LibreTexts.
 
 ## Page 2
 
-**Card 3. The Hammurabi canal**
+**Card 3. Six fortresses**
 
-Hammurabi was king of Babylon in the eighteenth century BCE. These lines are part of an inscription written in his name. L. W. King put it into English in 1900. Three dots show where words are left out.
+Samsu-iluna was king of Babylon in the eighteenth century BCE. These lines are part of an inscription written in his name. L. W. King put it into English in 1900. Three dots show where words are left out.
 
-> “When Anu and Bel gave (me) the land of Sumer and Akkad to rule … I dug out the Hammurabi-canal … which bringeth abundance of water unto the land of Sumer and Akkad.”
+> “Samsu-iluna, the mighty king, the king of Babylon … am I.”
 
-> “Both the banks thereof I changed to fields for cultivation …”
+> “These six strong fortresses … in their old age through their own accord had fallen into ruins. In two months I rebuilt their brickwork … I raised their summits like unto a mountain.”
 
-> “I collected the scattered peoples thereof, and I procured food and drink for them.”
+> “I have exalted the name of Babylon …”
 
 | Words on the card | Meaning |
 |---|---|
-| Anu and Bel | two gods |
-| bringeth abundance | brings plenty |
-| the banks thereof | the sides of the canal |
-| cultivation | growing crops |
-| the scattered peoples thereof | people of that land who lived far apart |
-| procured | got |
+| fortresses | strong places built for defense |
+| through their own accord | by themselves |
+| brickwork | walls of brick |
+| summits | tops |
+| like unto | like |
+| exalted | raised up |
 
-L. W. King, *The Letters and Inscriptions of Hammurabi*, volume 3, pages 188 to 191.
+L. W. King, *The Letters and Inscriptions of Hammurabi*, volume 3, pages 205 to 206. Date after the Louvre Museum.

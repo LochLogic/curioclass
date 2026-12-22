@@ -14,7 +14,7 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 | Timeline, day 73 | A, B, C, D, E, F, G |
 | Region, day 73 | H, I, J, K, L |
 | Traits, day 74 | M, N, O, P, Q |
-| Source, day 74 | R, S, T, U |
+| Source, day 74 | R, S, T, U, V |
 
 ## Day 71
 
@@ -38,9 +38,9 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-E71-10** P is on or near the northern coast, on the plain north of the mountains. Accept land among the northern mountains if 2.3 supports it. (J)
 
-**sC-E71-11** For example, the plain near the coast has the best soil, so people can grow food there. About 600 millimeters of rain falls, which helps crops and fills wells. Ports send out oil and gas, so people can find work there. The Sahara gets much less rain, so food is harder to grow. Look for each of the three linked to living or working there. (L)
+**sC-E71-11** For example, the plain near the coast has the best soil, so people can grow food there. About 600 millimeters of rain falls, which helps crops and fills wells. Ports send out gas, so people can find work there. The Sahara gets much less rain, so food is harder to grow. Look for each of the three linked to living or working there. (L)
 
-**sC-E71-12** There are towns in the Sahara. They get nearly all their water from wells. (I)
+**sC-E71-12** No. Wells reach water deep under the ground, so a town can last with very little rain. Score 1 for a sentence copied from the card with no link to the rain. (I)
 
 **sC-E71-13** No. The fields are in the dry Sahara, while soil and rain are better near the coast. Oil can bring workers without bringing most of the people. The map and card do not count people, so accept a careful maybe with a reason. (J)
 
@@ -62,21 +62,21 @@ Teacher only. Score every question 2 when it is right without help, 1 when it is
 
 **sC-E72-6** No. The traits describe how a society is organized. They do not measure how much people are worth. (N)
 
-**sC-E72-7** Hammurabi, king of Babylon, in the eighteenth century BCE. (T)
+**sC-E72-7** No. L. W. King put them into English in 1900. Samsu-iluna, king of Babylon, had them written in the eighteenth century BCE. (V)
 
 **sC-E72-8** For example, the people he ruled, his officials, later kings or the gods. Any one is enough. (U)
 
-**sC-E72-9** For example, that he was a good king chosen by the gods, because the card says that Anu and Bel gave him the land. Accept that he cared for people, with “procured food and drink.” (U)
+**sC-E72-9** For example, that he was a strong and able king, because he says that he rebuilt six fortresses in two months. (U)
 
-**sC-E72-10** For example, in an inscription from the eighteenth century BCE, Hammurabi claims that his canal brought plenty of water to Sumer and Akkad. He says that he turned its banks into fields. The canal could help him feed people and look like a strong king. Look for a reason, the source named and one correct detail. (T)
+**sC-E72-10** For example, in an inscription from the eighteenth century BCE, Samsu-iluna claims that he rebuilt six fortresses that had fallen into ruins. He says that he did it in two months. Strong fortresses could help defend his land and make him look like a strong king. Look for a reason, the source named and one correct detail. (T)
 
-**sC-E72-11** For example, who did the digging, whether they had a choice, whether the water reached every farm, or what people thought of it. (R)
+**sC-E72-11** For example, who did the building, whether they had a choice, or whether it really took two months. (R)
 
-**sC-E72-12** For example, a list of workers and their pay, a letter from a farmer, or an old canal bed. It must match the answer to 2.5. (R)
+**sC-E72-12** For example, a list of workers and their pay, a letter from a worker, or a dig at one of the fortresses. It must match the answer to 2.5. (R)
 
 **sC-E72-13** No. It still shows what the king was proud of and wanted people to believe. A historian can check it against other sources. (S)
 
-The inscription does not say who dug the canal, whether they were paid, or whether they had a choice. A student who says that the workers were forced has gone beyond this source. Give credit for asking the question.
+The inscription does not say who did the building, whether they were paid, or whether they had a choice. A student who says that the workers were forced has gone beyond this source. Give credit for asking the question.
 
 ## Day 73
 
@@ -128,3 +128,4 @@ The inscription does not say who dug the canal, whether they were paid, or wheth
 - **S** It shows that the council wanted credit, that a bridge was built, and what it was proud of.
 - **T** For example, the council of Renna claimed on a stone in 1605 that it built the bridge.
 - **U** People who crossed the bridge. The council wanted them to be grateful.
+- **V** The council of Renna, in 1605. The guide only changed the language.

@@ -40,6 +40,6 @@ Dates after Livius and the Massachusetts Institute of Technology.
 - The best farm soil is on the plains near the coast.
 - About 600 millimeters of rain falls near the coast in a year. Less than 100 millimeters falls in the Sahara.
 - The Sahara covers more than four fifths of the country. Its towns get nearly all their water from wells. Many wells are over 200 meters deep.
-- Much of the oil and gas goes to Europe from ports on the coast.
+- Much of the oil and gas is sold to Europe. Some of the gas leaves by ship from ports on the coast.
 
 After the British Geological Survey, the Food and Agriculture Organization and the United States Energy Information Administration. Outline after Natural Earth. Mountains are drawn as a guide only.

@@ -231,8 +231,8 @@ from_day,to_day,what,where,minutes,error,note
 69,70,s05-E8-3,Return,0,V,Return together in five minutes. Repair one priority in parallel.
 69,70,s05-E8-4,Return,0,R,Return together in five minutes. Repair one priority in parallel.
 65,66,s05-R65,own,0,V,Return during Together on 65 with the five-minute model and retry. Confirm privately before 66.
-70,71,s05-X70,opening,0,AH,File at close on 70. Deliver privately before 71 without lesson time.
-70,71,s05-X70b,opening,0,V,File at close on 70. Deliver privately before 71 without lesson time.
+70,71,s05-X70,Set-up,1,AH,File at close on 70. Deliver privately in the first minute of day 71.
+70,71,s05-X70b,Set-up,0,V,File at close on 70. Deliver privately in the first minute of day 71.
 67,68,s05-P67-3,own,0,V,File written feedback in the folder before day 68. Contrast and scope recorded separately from the exit. No additional class time.
 71,73,sC-E71-1,Return,5,A,All papers go back together in one five-minute part. Each student repairs one letter.
 71,73,sC-E71-2,Return,0,B,All papers go back together in one five-minute part. Each student repairs one letter.
@@ -255,7 +255,7 @@ from_day,to_day,what,where,minutes,error,note
 72,74,sC-E72-4,Return,0,M,All papers go back together in one five-minute part. Each student repairs one letter.
 72,74,sC-E72-5,Return,0,O,All papers go back together in one five-minute part. Each student repairs one letter.
 72,74,sC-E72-6,Return,0,N,All papers go back together in one five-minute part. Each student repairs one letter.
-72,74,sC-E72-7,Return,0,T,All papers go back together in one five-minute part. Each student repairs one letter.
+72,74,sC-E72-7,Return,0,V,All papers go back together in one five-minute part. Each student repairs one letter.
 72,74,sC-E72-8,Return,0,U,All papers go back together in one five-minute part. Each student repairs one letter.
 72,74,sC-E72-9,Return,0,U,All papers go back together in one five-minute part. Each student repairs one letter.
 72,74,sC-E72-10,Return,0,T,All papers go back together in one five-minute part. Each student repairs one letter.
@@ -306,3 +306,4 @@ from_day,to_day,what,where,minutes,error,note
 83,84,s06-E8-5,Return,0,H,Return together in five minutes. Repair one priority in parallel.
 84,85,s06-X84,opening,0,,Read after class. Keep the open question for unit 7.
 84,85,s06-X84b,opening,0,,Read after class. Keep the open question for unit 7.
+70,71,s05-P70-1,Set-up,0,x,Stays in the folder. Students may look at it again in the first minute of day 71.

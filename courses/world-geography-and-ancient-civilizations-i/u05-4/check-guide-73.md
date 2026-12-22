@@ -31,4 +31,4 @@ Find your letter. Read what the answer may have said. Then go back to your own a
 | **I** | “Nobody can live in a desert.” | Find the sentence on Card 1 about towns in the Sahara. What do people there use? |
 | **J** | “People live where the oil is.” | Name three things a family needs every day. Which part of the map gives them most easily? |
 | **K** | “A coast has plenty of water to drink.” | What is in sea water? Find two other places on Card 1 where water comes from. |
-| **L** | “There is a coast, rain and soil.” | Finish this for each thing you listed: “This helps people live here because ___.” |
+| **L** | “There is a coast, rain and soil.” | Finish this for each thing you listed: “This helps people live or work here because ___.” |
