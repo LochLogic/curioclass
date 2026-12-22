@@ -39,7 +39,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P78-3** The payment is due at the next full moon, and silver will pay it. Yes. Credit, weighed metal and coins can be used at the same time. (D)
 
-**s06-X79** For example, yes. Fewer delays might bring repeat orders if buyers want the cargo. Next-best choice lost, the warehouse. Merchant risks, losing the money spent. Crew risks, injury or death in a storm. Evidence about crew freedom, none, because the case does not give their terms. (E M I X)
+**s06-X79** The new steering gear is the innovation. Paying for and organizing the trial is the venture. For example, yes. Fewer delays might bring repeat orders if buyers want the cargo. Next-best choice lost, the warehouse. Merchant risks, losing the money spent. Crew risks, injury or death in a storm. Evidence about crew freedom, none, because the case does not give their terms. (E M I X)
 
 **s06-P79-1** The market stall. (X)
 
@@ -51,7 +51,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **Practice trip** 6 bars, 40 kilometers for each bar, 240 kilometers in all.
 
-**Deals behind a voyage** Rope, Dov buys and Lena sells, silver for rope. Sailing, Dov buys work and Tamar sells it, silver for a season of sailing. Loan, Dov buys the use of silver and Mika sells it, 20 pieces now for 22 later. Good sales, 15 pieces each. Poor sales, 6 pieces each, so each loses 4. (C U J)
+**Deals behind a voyage** Rope, Dov buys and Lena sells, silver for rope. In the talk about the other two, Sailing, Dov buys work and Tamar sells it, silver for a season of sailing. Loan, Dov buys the use of silver and Mika sells it, 20 pieces now for 22 later. Good sales, 15 pieces each. Poor sales, 6 pieces each, so each loses 4. (C U J)
 
 **A basket seller’s savings** This year, 10 meals. Next year, 6 meals. (L)
 

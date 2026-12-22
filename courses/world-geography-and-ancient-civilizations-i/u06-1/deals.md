@@ -20,8 +20,6 @@ Every deal on this sheet is made up.
 | Deal | Who buys? | Who sells? | What does each side give? |
 |---|---|---|---|
 | Rope | | | |
-| Sailing | | | |
-| Loan | | | |
 
 **Shared voyage.** Ana and Beni each put in 10 pieces of silver. They will share what the voyage earns or loses.
 

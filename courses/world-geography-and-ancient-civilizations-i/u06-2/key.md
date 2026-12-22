@@ -22,7 +22,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-P80-2** Both signs look like pictures, but they do different jobs. One gives a sound. The other is silent and shows which word is meant. (F)
 
-**s06-X81** The repaired landing lets ships come often, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Phoenician letters reached Greek writers, who used some signs for vowels. Etruscans adapted Greek letters, and later Latin writers used them. (O Q)
+**s06-X81** The repaired landing lets ships come often, so people meet again and again. Written orders carry details when no one is there to speak. Local people can borrow the signs and may change them. Phoenician letters reached Greek writers, who used some signs for vowels. Etruscans adapted Greek letters, and later Latin writers used them. Accept Greek settlers in Italy as the last step, because some scholars think so. (O Q)
 
 **s06-P81-1** The vowel in the middle, u. Yes, I said it even though it is not written. (N)
 
@@ -70,13 +70,13 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s06-E6-2** Each coast has goods that buyers on the other coast lack. (S T)
 
-**s06-E7-1** 1, cuneiform. 2, hieroglyphs. (F)
+**s06-E7-1** 1, cuneiform. Accept wedge writing. 2, hieroglyphs. (F)
 
 **s06-E7-2** Sign for a sound, models 1, 2 and 3. Consonant letters only, model 3. Sign for a whole word, model 1. Silent sign, model 2. Score each row. (F N)
 
 **s06-E7-3** 22. Accept 20 to 25.
 
-**s06-E7-4** Phoenician traders. Used some signs for vowels. The Etruscans. (O)
+**s06-E7-4** Phoenician traders. Used some signs for vowels. The Etruscans. Accept Greeks in Italy, because some scholars think so. (O)
 
 **s06-E7-5** Many people had no lessons. (P)
 

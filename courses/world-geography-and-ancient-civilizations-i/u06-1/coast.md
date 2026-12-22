@@ -11,13 +11,13 @@ credit: ours
 
 **Phoenicia, about 1000 to 300 BCE**
 
-Phoenicia was a narrow coast in what is now Lebanon. Its people lived in rival port cities such as Tyre and Sidon. Cedar trees grew in the mountains behind the coast. Merchants sold cedar wood in Egypt, where buyers wanted it.
+Phoenicia was a narrow coast in what is now Lebanon. Its people lived in port cities such as Tyre and Sidon. Each city had its own king. Cedar trees grew in the mountains behind the coast. Merchants sold cedar wood in Egypt, where buyers wanted it.
 
 At Tel Shiqmona, farther south on the coast, workers made purple dye from sea snails for almost 500 years.
 
 Phoenician sailors and traders set up posts across the Mediterranean. They founded Carthage, in what is now Tunisia. People already lived in that region.
 
-Trade had limits. The Phoenician cities competed with one another. From the 700s BCE, larger empires ruled over them.
+Trade had limits. Greek traders set up posts across the Mediterranean too. From the 700s BCE, larger empires ruled over the Phoenician cities.
 
 After OpenStax World History; Jona Lendering, Livius; and a PLOS One study of Tel Shiqmona, 2025.
 

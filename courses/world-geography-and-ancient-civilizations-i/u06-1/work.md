@@ -25,11 +25,11 @@ After the University of California San Diego.
 
 **Account 3. Who did the work?**
 
-The historian Juan Tsirkin studied writing from and about Phoenician cities. Some craftworkers served a king. One of them, Hiram, was a builder and a coppersmith. Private merchants owned ships, and so did kings. Enslaved people also lived in these cities. Enslavers claimed to own them and forced them to work. The pages we read do not say which homes or workshops they worked in.
+The historian Juli B. Tsirkin studied writing from and about Phoenician cities. Some craftworkers served a king. One of them, Hiram, was a builder and a coppersmith. Private merchants owned ships, and so did kings. Enslaved people also lived in these cities. Enslavers claimed to own them and forced them to work. The pages we read do not say which homes or workshops they worked in.
 
 What about the people who rowed? Tsirkin says the evidence cannot settle whether they were free. His guess is that not all of them were enslaved.
 
-After Juan Tsirkin, pages 40 to 43.
+After Juli B. Tsirkin, pages 40 to 43.
 
 **Made-up dock.** A bigger ship is ready. It can carry 60 jars. Buyers have ordered 15.
 

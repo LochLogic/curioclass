@@ -264,8 +264,8 @@ from_day,to_day,what,where,minutes,error,note
 72,74,sC-E72-13,Return,0,S,All papers go back together in one five-minute part. Each student repairs one letter.
 73,74,sC-X73,opening,0,A,In the folder with a note before class. No lesson time.
 73,74,sC-X73b,opening,0,J,In the folder with a note before class. No lesson time.
-74,75,sC-X74,opening,0,O,In the folder with a note before class. No lesson time.
-74,75,sC-X74b,opening,0,T,In the folder with a note before class. No lesson time.
+74,75,sC-X74,own,8,O,Day 75's On your own gives them 8 minutes.
+74,75,sC-X74b,own,8,T,Day 75's On your own gives them 8 minutes.
 75,76,s06-X75,own,10,A,Private contrast and independent retry.
 76,77,s06-X76,own,10,B,Private contrast and independent retry.
 77,78,s06-X77,own,8,C,Private contrast and independent retry.

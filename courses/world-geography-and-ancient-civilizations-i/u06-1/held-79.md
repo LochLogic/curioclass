@@ -9,7 +9,7 @@ credit: ours
 
 This case is made up.
 
-A merchant can pay for a new warehouse or for a trial of new steering gear. The merchant picks the steering gear. Ships now spend less time off course. Crews still face storms.
+A merchant can pay for a new warehouse or for a trial of new steering gear. The merchant is thinking of picking the steering gear. Ships would spend less time off course. The gear does not change the weather.
 
 | Next-best choice lost | Merchant risks | Crew risks | Evidence about crew freedom |
 |---|---|---|---|

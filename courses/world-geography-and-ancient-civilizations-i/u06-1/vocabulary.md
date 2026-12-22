@@ -20,5 +20,12 @@ credit: ours
 | Innovation | A new or better way to make or do something. |
 | Entrepreneur | A person who organizes a business that might fail. |
 | Venture | A business plan with a risk. |
+| Demand | Buyers want something and can pay for it. |
+| Cargo | The goods carried on a trip. |
+| Investment | Money that a person puts into a venture. |
+| Labor market | Where people offer work for pay. |
+| Financial market | Where people agree on the use of money. |
+| Trading cost | Time, work or money spent on making a trade. |
+| Store of value | Something that holds value over time, such as money. |
 
 Cut the rows apart. Post a word on the day you teach it.

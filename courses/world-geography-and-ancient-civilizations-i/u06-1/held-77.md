@@ -9,4 +9,4 @@ credit: ours
 
 This case is made up.
 
-A trader pays a lumberyard for timber. A free carpenter agrees to repair the ship for wages. A lender hands over money for the repairs. The trader must pay it back with interest.
+A trader pays a lumberyard for timber. A free carpenter agrees to repair the ship for wages. A lender hands over money for the repairs, to be paid back with interest.
