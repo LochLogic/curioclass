@@ -21,7 +21,7 @@ Short phrases are fine. Point to lines by letter, such as A1. Change your answer
 | B | <br><br><br> | <br><br><br> | ____ fits ____ |
 | C | <br><br><br> | <br><br><br> | ____ fits ____ |
 
-**7.2** Name a line that you left out of your report. Give your reason.
+**7.2** Do this on day 110. Name a line that you left out of your report. Give your reason.
 
 ____________________________________________________
 
@@ -33,7 +33,7 @@ ____________________________________________________
 
 <div style="page-break-before:always"></div>
 
-**5.1** How did a supporting question change or sharpen your big question?
+**5.1** How did a supporting question change your big question or make it clearer?
 
 ____________________________________________________
 

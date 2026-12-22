@@ -17,8 +17,8 @@ On these three days each student picks one topic, writes questions, and learns t
 | 106 | Reads three practice leaves | 14 |
 | 107 | Tests the leaves and takes a credited note | 15 |
 | 108 | Narrows the question | 15 |
-| 109 | Fills in the record and drafts the report from new leaves | 32 |
-| 110 | Revises, then finishes the source list | 15 |
+| 109 | Fills in the record and drafts report parts 3.1 to 3.4 from new leaves | 32 |
+| 110 | Revises, then writes the source list, part 3.5, and part 7.2 | 15 |
 | 111 | Revises for the last time and hands in | 15 |
 
 The test on trade and conquest is day 112. Only two short question sets are new that day.

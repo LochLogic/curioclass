@@ -9,7 +9,7 @@ credit: ours
 
 This case is made up.
 
-**Record 1.** Town clerk, canal crew, 200 BCE. Kept to authorize wages.
+**Record 1.** Town clerk, canal crew, 200 BCE. Kept to show who has been paid.
 
 | Worker | Season | Pay |
 |---|---|---|
@@ -19,5 +19,3 @@ This case is made up.
 **Record 2.** A slip kept by the crew, 200 BCE. “Spring. Rin has her silver.”
 
 **List of files in the town store.** More crew slips. Field yields. Work lists.
-
-*Wages* are pay for agreed work. To *authorize* is to give permission.
