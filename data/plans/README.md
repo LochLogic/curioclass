@@ -109,7 +109,7 @@ Tool rounds need no file of their own: they are already item rows with `check` t
 
 What the gates hold (plan.py; lesson.py where a written day file is read):
 
-- **handbacks:** both days exist in days.csv; `to_day` is later; a written `to_day` file names the day it comes
+- **handbacks:** both days exist in days.csv; `to_day` is later, or the same day when `what` holds item ids and the page says each slip is returned; a written `to_day` file names the day it comes
   from; the minutes landing in one part of a day fit that part's minutes (a NOTE when they may not).
 - **materials:** every day in `used_days` exists; a written day that is listed names the material in its Materials
   or Before class section; no day before `made_day` uses it.

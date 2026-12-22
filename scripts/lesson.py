@@ -805,9 +805,27 @@ def body_of(path):
     return re.sub(r'^---.*?---', '', path.read_text(encoding='utf-8'), flags=re.S)
 
 
+RETURNS_EACH = re.compile(r'\b(?:return|(?:hand|give) back) (?:each|every|all)(?: [\w-]+){0,2} (?:slips?|(?:exit )?tickets?)\b'
+                          r'|\b(?:hand|give) (?:each|every|all)(?: [\w-]+){0,2} (?:slips?|(?:exit )?tickets?) back\b', re.I)
+NOT_TODAY = re.compile(r"\b(?:not|never|don't|cannot|can't|tomorrow|later|next|if|unless|until|day \d+)\b", re.I)
+
+
+def returned_same_day(d, item_id):
+    """True when the day's own teacher page says the item's slip goes back in the same part: after the part's
+    [[item_id]], a sentence such as "mark and return each slip". A sentence with a condition or another day
+    ("return each slip tomorrow", "if time allows") does not count, nor does one in an earlier part."""
+    for _, _, text in d['blocks']:
+        at = text.rfind('[[%s]]' % item_id)
+        if at >= 0 and any(RETURNS_EACH.search(x) and not NOT_TODAY.search(x)
+                           for x in re.split(r'(?<=[.!?])\s+|\n{2,}', text[at:].replace('\u2019', "'"))):
+            return True
+    return False
+
+
 def handed_back(d, item_id, nxt, alt, lab, what, whole=False):
     """Where a judged item goes back: the to_day of every handbacks.csv row of the course that lists it from this day,
-    else the next day. A day not written yet is a note for its writer; a written one must name the item (or alt)."""
+    else the next day. A day not written yet is a note for its writer; a written one must name the item (or alt).
+    A row whose to_day is this same day holds only when this page says each slip is returned (returned_same_day)."""
     h, out = d['head'], []
     try:
         hb = plan.rows(h.get('course', ''), 'handbacks')
@@ -816,6 +834,10 @@ def handed_back(d, item_id, nxt, alt, lab, what, whole=False):
     to = sorted({int(r['to_day']) for r in hb if r.get('from_day') == h.get('day')
                  and item_id in r.get('what', '').split()}) or [nxt]
     for t in to:
+        if str(t) == h.get('day'):
+            if not returned_same_day(d, item_id):
+                out.append('%s: %s its own page never says each slip is returned the same day (handbacks.csv)' % (lab, what))
+            continue
         tf = next(iter(sorted(d['path'].parent.parent.glob('u*/d%03d.md' % t))), None)
         if tf is None:
             out.append('NOTE %s: %s day %d is not written yet; its writer must hand back %s' % (lab, what, t, item_id))
@@ -3733,6 +3755,16 @@ def self_test():
     plain = lambda x: markdown.markdown(x, extensions=['tables'])
     assert shapes_in(keep_drawings(svg, plain)) == 2          # a drawing set against other content keeps its shapes
     assert keep_drawings('One\n\nTwo', plain) == plain('One\n\nTwo')
+    # a same-day hand-back counts only when the item's own part says each slip goes back, after the item, today
+    back = lambda *parts: returned_same_day({'blocks': [(5, 'Exit ticket', x) for x in parts]}, 's01-X6a')
+    assert back('Read [[s01-X6a]]. Draw alone. As pairs store bins, scan, mark and return each slip privately with a cue.')
+    assert back('[[s01-X6a]] Mark, then hand every exit ticket back.')
+    for bad in (['Read [[s01-X6a]]. Collect the slips.'],                                  # nothing goes back
+                ['Return each slip from day 4. Read [[s01-X6a]].'],                        # said before the item
+                ['Return each slip.', 'Read [[s01-X6a]]. Collect.'],                       # said in another part
+                ['Read [[s01-X6a]]. Return each slip tomorrow.'], ['[[s01-X6a]] Do not return each slip.'],
+                ['[[s01-X6a]] Return each slip if time allows.'], ['[[s01-X6b]] Return each slip.']):
+        assert not back(*bad), bad
     print('lesson.py self-test: ok')
     return 0
 
