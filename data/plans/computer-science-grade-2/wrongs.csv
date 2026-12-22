@@ -1,0 +1,125 @@
+item_id,shown,compute,value,error,note
+s01-X1a,Camera,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-X1a,Microphone,,,I,Count a linked error once. Verify meaning before assigning a letter.
+s01-X1b,Input because I hear it,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-X2a,Screen to computer to mouse,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-X2b,The mouse rubs it out alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-X3a,Nothing helps because drawing gets tiring,,,F,Count a linked error once. Verify meaning before assigning a letter.
+s01-X3b,Fun means nothing can go wrong,,,E,Count a linked error once. Verify meaning before assigning a letter.
+s01-X3c,Keep drawing without stopping to rest tired hands,,,D,Count a linked error once. Verify meaning before assigning a letter.
+s01-X4a,Only the first reader can ever see it,,,G,Count a linked error once. Verify meaning before assigning a letter.
+s01-X4b,Screen words cannot affect anyone,,,H,Count a linked error once. Verify meaning before assigning a letter.
+s01-X4c,Only readers can be affected,,,J,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1c3,The mouse lights the lamp alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1c4,The button plays music alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a1,The sound speaker takes the picture,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a2,Output for capturing,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a3,Camera,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a3,Microphone,,,I,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a4,Input for playing sound,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a5,The camera senses the tap and displays the moon,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1a6,The display takes the picture in,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E1b,Printer to computer to mouse,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-E2a,No benefit because watching can hurt,,,F,Count a linked error once. Verify meaning before assigning a letter.
+s01-E2b,Fun means there can be no harm,,,E,Count a linked error once. Verify meaning before assigning a letter.
+s01-E2c,Watch another video to rest tired eyes,,,D,Count a linked error once. Verify meaning before assigning a letter.
+s01-E3a,Only the first reader can ever see it,,,G,Count a linked error once. Verify meaning before assigning a letter.
+s01-E3b,Screen words cannot affect anyone,,,H,Count a linked error once. Verify meaning before assigning a letter.
+s01-E3c,Only readers can be affected,,,J,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1a1,Camera for speaker,,,B,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1a1,Microphone for speaker,,,I,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1a2,Printer releases a slip as input,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1b,Printer to computer to button,,,A,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1c,Button makes ticket alone,,,C,Count a linked error once. Verify meaning before assigning a letter.
+s01-P2a,Hints can spoil play so never help,,,F,Count a linked error once. Verify meaning before assigning a letter.
+s01-P2b,Hints can only help,,,E,Count a linked error once. Verify meaning before assigning a letter.
+s01-P2c,Reveal every move to preserve surprises,,,D,Count a linked error once. Verify meaning before assigning a letter.
+s01-P3a,First reader only forever,,,G,Count a linked error once. Verify meaning before assigning a letter.
+s01-P3b,No feelings because it is on a screen,,,H,Count a linked error once. Verify meaning before assigning a letter.
+s01-P3c,Nothing can affect the writer,,,J,Count a linked error once. Verify meaning before assigning a letter.
+s01-P1-1,Points to camera for speaker,,,B,Check the action before recording this letter.
+s01-P1-2,Hears the screen showing a letter,,,x,Replay the pictured action and check the meaning of the response.
+s01-P1-3,Key draws alone,,,C,Check the action before recording this letter.
+s01-P1-4,Sensing is output,,,A,Check the action before recording this letter.
+s01-P1-5,Only shows the change,,,x,Replay the pictured action and check the meaning of the response.
+s01-P1-6,Printer takes in the action,,,A,Check the action before recording this letter.
+s01-P2-1,Still empty,,,x,Replay the pictured action and check the meaning of the response.
+s01-P2-2,Letter appears anyway,,,x,Replay the pictured action and check the meaning of the response.
+s01-P2-3,Toward the keyboard,,,A,Check the action before recording this letter.
+s01-P2-4,The link going from keyboard to computer,,,A,Check the action before recording this letter.
+s01-P2-5,Both tips face the computer,,,A,Check the action before recording this letter.
+s01-P2-6,Letter comes straight from the key,,,C,Check the action before recording this letter.
+s01-P3-1,Grabbing is fair,,,x,Replay the pictured action and check the meaning of the response.
+s01-P3-2,Both feelings go under Helps,,,E,Check the action before recording this letter.
+s01-P3-3,Play on without stopping,,,D,Check the action before recording this letter.
+s01-P3-4,Only the frustration belongs,,,F,Check the action before recording this letter.
+s01-P3-5,Keep playing without a break,,,D,Check the action before recording this letter.
+s01-P4-1,Shares another artist’s work as their own,,,x,Replay the pictured action and check the meaning of the response.
+s01-P4-2,Nobody has it,,,G,Check the action before recording this letter.
+s01-P4-3,The writer cannot be affected,,,J,Check the action before recording this letter.
+s01-P4-4,Credit alone is enough,,,x,Replay the pictured action and check the meaning of the response.
+s01-P4-5,No new reader can see it,,,G,Check the action before recording this letter.
+s01-P4-6,Screen words cannot hurt the reader,,,H,Check the action before recording this letter.
+s01-P6-1,Lifts with one hand,,,x,Replay the pictured action and check the meaning of the response.
+s01-P6-2,Speaker,,,I,Check the action before recording this letter.
+s01-P6-3,Speaker to computer to microphone,,,A,Check the action before recording this letter.
+s01-P6-4,Nobody can still have it,,,G,Check the action before recording this letter.
+s02-X7,Starts before the bell,,,A,Check symbol meaning first. Record a linked error once.
+s02-X7,"Wave, tap, tap, nod",,,B,Check symbol meaning first. Record a linked error once.
+s02-X7,Wave then three tap-nod passes,,,C,Check symbol meaning first. Record a linked error once.
+s02-X7,"Wave, nod, tap, nod, tap",,,G,Check symbol meaning first. Record a linked error once.
+s02-X8,Leaves bell in place and adds knock at the end,,,A,Check symbol meaning first. Record a linked error once.
+s02-X9,"Repeat 2 [point, clap] without a start",,,A,Check symbol meaning first. Record a linked error once.
+s02-X9,"Flag drops, repeat 2 [point], clap",,,B,Check symbol meaning first. Record a linked error once.
+s02-X9,"Flag drops, repeat 3 [point, clap]",,,C,Check symbol meaning first. Record a linked error once.
+s02-X10,Fair because both follow the rule,,,D,Check symbol meaning first. Record a linked error once.
+s02-E1,"Flag up, repeat 3 [post], rail",,,B,Check symbol meaning first. Record a linked error once.
+s02-E1,"Repeat 3 [post, rail] alone",,,A,Check symbol meaning first. Record a linked error once.
+s02-E1,"Flag up, repeat 4 [post, rail]",,,C,Check symbol meaning first. Record a linked error once.
+s02-E1,"Flag up, repeat 3 [rail, post]",,,G,Check symbol meaning first. Record a linked error once.
+s02-E2,On the input side because paper goes in,,,E,Check symbol meaning first. Record a linked error once.
+s02-E3,Shows only the sender posting,,,F,Check symbol meaning first. Record a linked error once.
+s02-E4,Fair because everyone follows the rule,,,D,Check symbol meaning first. Record a linked error once.
+s02-P7-1,"Pack it, pack it",,,x,Mime the pause between jobs.
+s02-P7-2,Only clap,,,B,Sweep across both pictures.
+s02-P7-3,Four fingers for the three-pass dance,,,C,Count the first pass.
+s02-P7-4,Only clap circled,,,B,Find the end of one pass.
+s02-P7-5,One mark per move,,,x,Make the mark after the second move only.
+s02-P7-6,Only the claps come back,,,B,Match each pair to one trip through the pocket.
+s02-P7-2,Stomp then clap,,,G,Read left to right.
+s02-P7-3,Starts at the raised hand,,,A,Wait for the pictured signal.
+s02-P7-3,Four claps then one stomp,,,B,Complete both moves before counting.
+s02-P8-1,Input because we hear the beep,,,E,Follow the sound out.
+s02-P8-2,Four marks for repeat 3,,,C,Count the first trip through both cards.
+s02-P8-3,One uncounted pair before lifting the first finger,,,C,Lift the first finger at the first stomp.
+s02-P8-4,Starts on the bell,,,A,Look at the current start card.
+s02-P8-5,Four claps then hands up once,,,B,Locate the second move inside the pocket.
+s02-P8-6,Reports a new card without the result,,,x,Have the child show what the changed strip did.
+s02-P8-4,Stomp then clap three times,,,G,Sweep the ordered pair.
+s02-P8-4,Three claps then one stomp,,,B,Sweep across both pictures every time.
+s02-P8-4,Clap and stomp four times,,,C,Raise one finger at the first stomp.
+s02-P9-1,The sender presses send,,,F,Move the drawing to the reader.
+s02-P9-2,Only a starting signal,,,x,Invite an action a tester could show.
+s02-P9-3,Starts at either signal,,,A,Compare the signal with the chosen picture.
+s02-P9-4,Four forward strokes then one right turn,,,B,Bring the turn inside.
+s02-P9-5,Says it worked without showing a matching step,,,x,Compare one part with the goal.
+s02-P9-6,Leaves a straight line for the square without a retry,,,B,Look for the missing turn on each pass and retest.
+s02-P9-4,No start picture,,,A,Check for an event before the first move.
+s02-P9-4,An extra pass after completing the square,,,C,Stop at the intended count.
+s02-P9-4,Dances the two chosen moves in reverse order,,,G,Read the steps in order.
+s02-P10-1,One space above the start,,,x,Reset facing up and compare the orders.
+s02-P10-2,Ring stops at 4,,,x,"Count spaces moved, leaving the start uncounted."
+s02-P10-3,Ring because it moved farther,,,x,Compare the two finishes with the door.
+s02-P10-4,Both finish at 3,,,x,Move Ring two spaces toward the door.
+s02-P10-5,Neither because both get to play,,,D,Distinguish first turn from a turn later.
+s02-P10-6,Both know the directions so it is fair,,,D,Compare access to first turn on repeated runs.
+s02-P12-1,Screen before the computer,,,E,Follow the picture signal out.
+s02-P12-2,Four marks after an extra pass,,,C,Count from the first stomp.
+s02-P12-3,Neither because both follow the rule,,,D,Track who can start on each run.
+s02-X12,"Bell, repeat 2 [dot, leaf]",,,A,Match the start to the given sound.
+s02-X12,"Drum, repeat 2 [dot], leaf",,,B,Trace the edge of the pocket.
+s02-X12,"Drum, repeat 3 [dot, leaf]",,,C,Match each pass to the pictured pair.
+s02-X12,"Drum, repeat 2 [leaf, dot]",,,G,Compare the first mark with the goal.
+s02-P12-X2,Speaker in the left box,,,E,Follow the information from the computer.
+s02-P12-X3,Only the sender writing the time,,,F,Follow the news to the second puppet.
+s02-P12-X4,Fair because both know the rule,,,D,Trace who has a chance to start again.

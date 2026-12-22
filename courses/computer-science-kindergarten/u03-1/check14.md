@@ -1,0 +1,11 @@
+---
+piece: blank
+course: computer-science-kindergarten
+unit: 3.1
+version: draft, not yet taught
+credit: ours
+teacher_note: Cut between scenes. Show the reading tent first. Then show only the robot mat and card.
+---
+# Reading tent
+
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="335" viewBox="0 0 410 335" style="width:100%;height:auto" role="img" aria-label="Reading tent"><g stroke="#163449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g transform="translate(30 5) scale(1.5) rotate(0 50 50)"><path d="M5 87L50 6L95 87ZM30 87L50 50L70 87Z" fill="#c3ebee" stroke-width="3"/><path d="M21 66L49 74L79 66V90L49 97L21 90ZM49 74V97" fill="white" stroke-width="3"/></g><g transform="translate(210 5) scale(1.5) rotate(0 50 50)"><circle cx="50" cy="47" r="39" fill="#ffdc87"/><circle cx="35" cy="36" r="4" fill="#163449"/><circle cx="65" cy="36" r="4" fill="#163449"/><path d="M34 61H66" fill="none" stroke-width="3"/><path d="M43 94V53Q49 43 55 53V76Q71 72 73 94" fill="white" stroke-width="3"/></g><g transform="translate(6 200) scale(1) rotate(0 50 50)"><rect x="0" y="0" width="100" height="100" rx="0" fill="white"/><g transform="translate(4 4) scale(0.92) rotate(0 50 50)"></g><rect x="100" y="0" width="100" height="100" rx="0" fill="white"/><g transform="translate(104 4) scale(0.92) rotate(0 50 50)"><g transform="translate(0 0) scale(1) rotate(90 50 50)"><rect x="19" y="27" width="62" height="59" rx="14" fill="#c3ebee"/><path d="M36 27L50 5L64 27Z" fill="#163449" stroke-width="3"/><circle cx="38" cy="47" r="5" fill="#163449"/><circle cx="62" cy="47" r="5" fill="#163449"/><path d="M37 65Q50 76 63 65" fill="none" stroke-width="3"/><path d="M17 40L4 54L17 68Z" fill="#ffdc87" stroke-width="3"/><circle cx="88" cy="54" r="8" fill="#ffdc87"/></g></g><rect x="200" y="0" width="100" height="100" rx="0" fill="white"/><g transform="translate(204 4) scale(0.92) rotate(0 50 50)"></g></g><g transform="translate(313 200) scale(0.9) rotate(0 50 50)"><path d="M0 0V100" fill="#163449" stroke-width="9"/><g transform="translate(0 0) scale(1) rotate(0 50 50)"><rect x="4" y="1" width="95" height="98" rx="0" fill="white"/><path d="M41 86V40H21L50 9L79 40H59V86Z" fill="#163449" stroke-width="3"/></g></g></g></svg>
