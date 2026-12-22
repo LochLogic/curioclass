@@ -4,61 +4,61 @@ s01-E2,a749dfb05319644b,0f53080e4220d742,owner-accept-science-grade-2-u1-2026-12
 s01-E3,7b30c877dedd2757,49016d8202260d92,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,courses/science-grade-2/u01-2/d008.md=39c3b47daaa5da69
 s01-E4,0217079b5da1cfb0,0eca8a16d9f38239,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,courses/science-grade-2/u01-3/d009.md=f495a898b7dc8418
 s01-E5,b04981ee9cc8ffdf,dd9ab22414a4e5a1,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,courses/science-grade-2/u01-3/d009.md=f495a898b7dc8418
-s01-E6,22410cdfcf07f468,a22f05e7c64afa5a,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,courses/science-grade-2/u01-3/d009.md=f495a898b7dc8418; courses/science-grade-2/u01-3/packet-day9.md=334f8b5099905c51
-s01-X1,808d9f6dd0fda86c,2ae1192640c0eeed,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X10,7edd2aef524f7dfa,d0196817284811cc,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X10b,9a1ab3114cbbf229,062b23f002e83fee,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X10c,213e7e0621fb536f,0ef1f2915757a6f1,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X2,ba95e4ee2f4263d9,f3f312f5dcf36fd8,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X3,4c466b9aa01964b9,2641666bbff40fe2,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X4,502ea43a00a51124,22c43226fe5ada17,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X5,f4965f185f347631,14b87d8b9571488d,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,courses/science-grade-2/u01-2/cards-exits-5-7.md=b969411c6ebdad99
-s01-X6,d8d85ba3e261f2a0,03ff0e97fc34ab98,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
-s01-X7,bbffd29e412b6701,2de9b9bceea91a95,owner-accept-science-grade-2-u1-2026-12-01,2026-12-01,
+s01-E6,22410cdfcf07f468,a22f05e7c64afa5a,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-3/d009.md=be3b0c44298fc1c14.f495a898b7dc8418; courses/science-grade-2/u01-3/packet-day9.md=be3b0c44298fc1c14.03e9683d54337e81
+s01-X1,808d9f6dd0fda86c,2ae1192640c0eeed,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.65608e8d47fca6e5
+s01-X10,7edd2aef524f7dfa,d0196817284811cc,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-3/retry-packet-day10.md=be3b0c44298fc1c14.181726280abe321f
+s01-X10b,9a1ab3114cbbf229,062b23f002e83fee,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-3/retry-packet-day10.md=be3b0c44298fc1c14.de1e0dec0eb5c139
+s01-X10c,213e7e0621fb536f,0ef1f2915757a6f1,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-3/retry-packet-day10.md=be3b0c44298fc1c14.bba73816ac03da07
+s01-X2,ba95e4ee2f4263d9,f3f312f5dcf36fd8,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.bb48c9fade44c156
+s01-X3,4c466b9aa01964b9,2641666bbff40fe2,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.ffc6c60ffd47a9d2
+s01-X4,502ea43a00a51124,22c43226fe5ada17,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-1/cards-exits-1-4.md=be3b0c44298fc1c14.6b981b444dda9257
+s01-X5,f4965f185f347631,14b87d8b9571488d,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-2/cards-exits-5-7.md=be3b0c44298fc1c14.437031f8636a724d
+s01-X6,d8d85ba3e261f2a0,03ff0e97fc34ab98,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-2/cards-exits-5-7.md=be3b0c44298fc1c14.3bdb1b420f00f8c7
+s01-X7,bbffd29e412b6701,2de9b9bceea91a95,science-grade-2-u01-20261222-1,2026-12-22,courses/science-grade-2/u01-2/cards-exits-5-7.md=be3b0c44298fc1c14.8d2fa6f1a1239b5b
 s02-E1,677814faec2123d0,7871411d801293be,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d023.md=b409fb5c18b2a1c9
 s02-E10,35fbd0ac1e331b15,daab1735b144ab3a,owner-accept-science-grade-2-u2-2026-12-03,2026-12-03,
 s02-E11,a6452a065cdfde76,2285bab3a29baa00,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d025.md=c600641ed5e36f8c
 s02-E12,b11d3def6b306ebc,b3d87c1138ee21d4,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d025.md=c600641ed5e36f8c
 s02-E2,3392688fd4187ec4,aa88f682e7fed0ea,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d023.md=b409fb5c18b2a1c9
-s02-E3,9bef0d3ac8be6fcb,dae1a061875ff9ca,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d023.md=b409fb5c18b2a1c9; courses/science-grade-2/u02-3/packet-day23.md=f66f65fc433defcf
+s02-E3,9bef0d3ac8be6fcb,dae1a061875ff9ca,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-3/anchor-path-sheet-day23.md=be3b0c44298fc1c14.a74b6080b47e08a1; courses/science-grade-2/u02-3/d023.md=be3b0c44298fc1c14.b409fb5c18b2a1c9; courses/science-grade-2/u02-3/packet-day23.md=be3b0c44298fc1c14.fcc8620b18408a6c
 s02-E4,59718aa58818b024,6a83816743b0b9f2,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d024.md=8989e9d88dacdb48
 s02-E5,9ac48cfe588f1dc8,140366769114ffb6,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d024.md=8989e9d88dacdb48
 s02-E6,803bc61699df4056,c76559e761b4ead6,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,courses/science-grade-2/u02-3/d024.md=8989e9d88dacdb48
 s02-E7,f8301a5ddc664e44,a16ea9dc3f0bd6b8,owner-accept-science-grade-2-u2-2026-12-03,2026-12-03,
 s02-E8,171329c53131dfeb,c5c07c5e0af7de47,owner-accept-science-grade-2-u2-2026-12-03,2026-12-03,
 s02-E9,9e1241e11a01af7c,e256fa0f83f71d11,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X11,bd1eff33ab4475b9,1754d1225297af3f,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X12,7b791a7349f76336,210e8881a675db99,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X13,d29699552f9ef832,977603ae4cdb802e,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X14,24d996b49962eecf,1f99df3c2eb9beb2,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X15a,714576b8e8608f87,1010b4ab3222f0c8,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X15b,4280af6567e71e2f,98d914af4a752bb7,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X16,e0865a610cd0ed38,a16870deba990bf5,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X16b,f787ae635bc0e4e3,e18b38e508531c50,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X17,6b49bf6c2f618388,146e3cf8d3762c04,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X18,b519b9d92a1a2cfa,e4627a9d8452acfd,owner-accept-science-grade-2-u2-2026-12-03,2026-12-03,
-s02-X19,f5332eb0f17d8590,adf47d9a8e7c0dc6,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X20a,657a179fd3b75bbb,eb1a5d36850cd64a,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X20b,8d5ceee9bbdba021,824fb5029797484c,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X21,6d49525d850c692b,c5ee76a11af0bf1b,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
-s02-X22,d4b300f316fdb73d,91eb5a238be4a1f9,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
+s02-X11,bd1eff33ab4475b9,1754d1225297af3f,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-1/cards-exits-11-15.md=be3b0c44298fc1c14.a20e5ba284439b42
+s02-X12,7b791a7349f76336,210e8881a675db99,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-1/cards-exits-11-15.md=be3b0c44298fc1c14.bfff96293363c35f
+s02-X13,d29699552f9ef832,977603ae4cdb802e,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-1/cards-exits-11-15.md=be3b0c44298fc1c14.80240ff631e48f67
+s02-X14,24d996b49962eecf,1f99df3c2eb9beb2,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-1/cards-exits-11-15.md=be3b0c44298fc1c14.b738101fe89f7056
+s02-X15a,714576b8e8608f87,1010b4ab3222f0c8,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-1/cards-exits-11-15.md=be3b0c44298fc1c14.b579dfd68a2e2a52
+s02-X15b,4280af6567e71e2f,98d914af4a752bb7,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-1/cards-exits-11-15.md=be3b0c44298fc1c14.7e35816a0e27ba3f
+s02-X16,e0865a610cd0ed38,a16870deba990bf5,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-2/cards-exits-16-20.md=be3b0c44298fc1c14.96757d0a8356113f
+s02-X16b,f787ae635bc0e4e3,e18b38e508531c50,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-2/cards-exits-16-20.md=be3b0c44298fc1c14.91aac7a52834b2dd
+s02-X17,6b49bf6c2f618388,146e3cf8d3762c04,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-2/cards-exits-16-20.md=be3b0c44298fc1c14.56d562efd23d25d4
+s02-X18,b519b9d92a1a2cfa,e4627a9d8452acfd,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-2/cards-exits-16-20.md=be3b0c44298fc1c14.ab8fbeb36fbbb3c9
+s02-X19,f5332eb0f17d8590,adf47d9a8e7c0dc6,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-2/cards-exits-16-20.md=be3b0c44298fc1c14.e3feedee45957e93
+s02-X20a,657a179fd3b75bbb,eb1a5d36850cd64a,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-2/cards-exits-16-20.md=be3b0c44298fc1c14.d07e4cc88c1ed433
+s02-X20b,8d5ceee9bbdba021,824fb5029797484c,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-2/cards-exits-16-20.md=be3b0c44298fc1c14.73c8fff0d9a3c7bb
+s02-X21,6d49525d850c692b,c5ee76a11af0bf1b,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-3/cards-exits-21-22.md=be3b0c44298fc1c14.09f3f9c8869a0596
+s02-X22,d4b300f316fdb73d,91eb5a238be4a1f9,science-grade-2-u02-20261222-1,2026-12-22,courses/science-grade-2/u02-3/cards-exits-21-22.md=be3b0c44298fc1c14.2fff5a36c8ea42ae
 s02-X26a,3cee0297a47c30d9,b07a2f9e52de6414,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
 s02-X26b,87e9a1e8a8c5cdc1,6fdfe03c1acb4e19,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
 s02-X26c,d6514e20b7eca4cb,820d32729a2db3c0,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
 s02-X26d,a7a571ae8cdd62fd,927cc2faf1e15ba9,owner-accept-science-grade-2-u2-2026-12-01,2026-12-01,
 s02-X26e,974bd4ab2f8c6f65,d23126793bf400fd,owner-accept-science-grade-2-u2-2026-12-03,2026-12-03,
-s03-E1,18852c28b7660405,a694532b0930ea1f,owner-accept-science-grade-2-u3-2026-12-01,2026-12-01,courses/science-grade-2/u03-2/d036.md=7dc5bf56ee0b50ab
+s03-E1,18852c28b7660405,a694532b0930ea1f,science-grade-2-u03-20261222-1,2026-12-22,courses/science-grade-2/u03-2/d036.md=be3b0c44298fc1c14.bfa56caf1d49eab4; courses/science-grade-2/u03-2/picture-sort-day36.md=be3b0c44298fc1c14.6deebdb35cf5d4ec; courses/science-grade-2/u03-2/record-day36.md=be3b0c44298fc1c14.128e4e2f70eca925
 s03-E10,42b9d2971013953f,78435fc03adab7c1,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
 s03-E11,71e0323cf028c0da,1c7debc569c89ddf,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
 s03-E12,002924c2f1a63f38,dd9cdcaf87f55cce,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
 s03-E13,45b35553f97a6309,16482acff99d6532,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
 s03-E14,6a4aa9f2dbaa175f,fc486a60f2b27739,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
 s03-E15,99dd5139f81a7a11,df5466b6d1170752,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
-s03-E2,32691b71a51f5cf4,16bb8380a6e233d8,owner-accept-science-grade-2-u3-2026-12-01,2026-12-01,courses/science-grade-2/u03-2/d036.md=7dc5bf56ee0b50ab
-s03-E3,03d8c9544646563c,13428385684ebd44,owner-accept-science-grade-2-u3-2026-12-01,2026-12-01,courses/science-grade-2/u03-2/d036.md=7dc5bf56ee0b50ab
-s03-E4,616cfafaaa999dd8,50f3749965b1d5c9,owner-accept-science-grade-2-u3-2026-12-01,2026-12-01,courses/science-grade-2/u03-2/d036.md=7dc5bf56ee0b50ab
-s03-E5,ae61a797905164ad,4107ca1db38d2369,owner-accept-science-grade-2-u3-2026-12-01,2026-12-01,courses/science-grade-2/u03-2/d036.md=7dc5bf56ee0b50ab
-s03-E6,8b24a2dcf4731e15,3300365939bf6759,owner-accept-science-grade-2-u3-2026-12-01,2026-12-01,courses/science-grade-2/u03-2/d036.md=7dc5bf56ee0b50ab
+s03-E2,32691b71a51f5cf4,16bb8380a6e233d8,science-grade-2-u03-20261222-1,2026-12-22,courses/science-grade-2/u03-2/d036.md=be3b0c44298fc1c14.bfa56caf1d49eab4; courses/science-grade-2/u03-2/picture-sort-day36.md=be3b0c44298fc1c14.6deebdb35cf5d4ec; courses/science-grade-2/u03-2/record-day36.md=be3b0c44298fc1c14.128e4e2f70eca925
+s03-E3,03d8c9544646563c,13428385684ebd44,science-grade-2-u03-20261222-2,2026-12-22,courses/science-grade-2/u03-2/d036.md=be3b0c44298fc1c14.bfa56caf1d49eab4; courses/science-grade-2/u03-2/record-day36.md=be3b0c44298fc1c14.128e4e2f70eca925
+s03-E4,616cfafaaa999dd8,50f3749965b1d5c9,science-grade-2-u03-20261222-2,2026-12-22,courses/science-grade-2/u03-2/d036.md=be3b0c44298fc1c14.bfa56caf1d49eab4; courses/science-grade-2/u03-2/record-day36.md=be3b0c44298fc1c14.128e4e2f70eca925
+s03-E5,ae61a797905164ad,4107ca1db38d2369,science-grade-2-u03-20261222-1,2026-12-22,courses/science-grade-2/u03-2/d036.md=be3b0c44298fc1c14.bfa56caf1d49eab4; courses/science-grade-2/u03-2/picture-sort-day36.md=be3b0c44298fc1c14.6deebdb35cf5d4ec; courses/science-grade-2/u03-2/record-day36.md=be3b0c44298fc1c14.128e4e2f70eca925
+s03-E6,8b24a2dcf4731e15,3300365939bf6759,science-grade-2-u03-20261222-2,2026-12-22,courses/science-grade-2/u03-2/d036.md=be3b0c44298fc1c14.bfa56caf1d49eab4; courses/science-grade-2/u03-2/record-day36.md=be3b0c44298fc1c14.128e4e2f70eca925
 s03-E7,f0d7d5dfea904ed7,cd5cfd4ad784e5c0,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
 s03-E8,aa7248bc6ddaaac1,02a9bc6856296b88,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
 s03-E9,f1c5f43d6137c6cb,2b2db3c4529db69b,owner-accept-science-grade-2-u3-2026-12-03,2026-12-03,
@@ -109,7 +109,7 @@ s04-X40a,640881c263135e78,0d62b03b04dcc6a3,owner-accept-science-grade-2-u4-2026-
 s04-X40b,2cbe03aabf5bbdf2,c6963dd8a5ba403e,owner-accept-science-grade-2-u4-2026-12-01,2026-12-01,
 s04-X41,29856888230d690e,be3816186125283d,owner-accept-science-grade-2-u4-2026-12-01,2026-12-01,
 s04-X42,6358f7cb42c5d9b8,ca52cfe7e6d73fd5,owner-accept-science-grade-2-u4-2026-12-01,2026-12-01,
-s04-X43,3e80f763a6bc568f,47974dbed0c575d6,owner-accept-science-grade-2-u4-2026-12-01,2026-12-01,
+s04-X43,1702e2f8b0a0e172,9c05499c889b8f37,science-grade-2-u04-20261222-1,2026-12-22,courses/science-grade-2/u04-2/cards-exits-43-44.md=be3b0c44298fc1c14.ab14e8959c89cfcc
 s04-X44,ab80ac000d38ee9b,027b1f6e7f974c30,owner-accept-science-grade-2-u4-2026-12-01,2026-12-01,
 s04-X47a,207b6d8d6a7a0543,6e43b0713c78cf7f,owner-accept-science-grade-2-u4-2026-12-01,2026-12-01,
 s04-X47b,b60996fdee531f37,aa80bb0f50b96105,owner-accept-science-grade-2-u4-2026-12-01,2026-12-01,
@@ -166,6 +166,7 @@ s06-X60a,c15c3270053aeac9,f33c64f22c0b6d0d,owner-accept-science-grade-2-u6-2026-
 s06-X60b,d42897d29dd49bc7,88a89268d380aff0,owner-accept-science-grade-2-u6-2026-12-01,2026-12-01,
 s06-X61a,9d32c0471c4604fc,ab6e469b85340fb5,owner-accept-science-grade-2-u6-2026-12-01,2026-12-01,
 s06-X61b,6f33ab4eba73cc94,465a559a3a1516d6,owner-accept-science-grade-2-u6-2026-12-01,2026-12-01,
+s06-X61c,8beea3336ecbdcb6,2427e822e240f6d2,science-grade-2-u06-20261222-4,2026-12-22,
 s06-X62a,0f1e0ddfe548d834,3e9ebe2f766365bb,owner-accept-science-grade-2-u6-2026-12-01,2026-12-01,
 s06-X62b,45b299a164402417,b30ae1d9e2e5b607,owner-accept-science-grade-2-u6-2026-12-01,2026-12-01,
 s06-X65a,11ee1256c40ed1ab,642159e9d429090d,owner-accept-science-grade-2-u6-2026-12-01,2026-12-01,
@@ -185,7 +186,9 @@ s07-X66b,5b2f82e11d929527,45b6188889c422eb,owner-accept-science-grade-2-u7-2026-
 s07-X67,d6eedf4e562c21d9,ad338823ee73f617,owner-accept-science-grade-2-u7-2026-12-01,2026-12-01,
 s07-X68a,92ce25acb10575f3,852eca999d7a4396,owner-accept-science-grade-2-u7-2026-12-01,2026-12-01,
 s07-X68b,2d05fa258aed7549,599b4912cc1ab280,owner-accept-science-grade-2-u7-2026-12-01,2026-12-01,
-s07-X70,7be4f4efc61b7b6e,3ba737e6fa3cab22,owner-accept-science-grade-2-u7-2026-12-01,2026-12-01,courses/science-grade-2/u07-2/cards-exits-70-71-73.md=c3b02a7f4296ee71
-s07-X71,8b6ec284a67e8284,0f0fb9928a4b6c8f,owner-accept-science-grade-2-u7-2026-12-01,2026-12-01,
-s07-X73a,eea71b2e5b4bb6a9,e2be996bf200c532,owner-accept-science-grade-2-u7-2026-12-03,2026-12-03,
-s07-X73b,e106db5da476b67c,e772ee28f55a221f,owner-accept-science-grade-2-u7-2026-12-03,2026-12-03,
+s07-X69a,ad700845433a641e,8af0449193519c4c,science-grade-2-u07-20261222-2,2026-12-22,
+s07-X69b,0da1c8fca64a4125,13133ef6967f2f90,science-grade-2-u07-20261222-2,2026-12-22,
+s07-X70,7be4f4efc61b7b6e,3ba737e6fa3cab22,science-grade-2-u07-20261222-1,2026-12-22,courses/science-grade-2/u07-2/cards-exits-70-71-73.md=be3b0c44298fc1c14.155050df1e831634
+s07-X71,8b6ec284a67e8284,0f0fb9928a4b6c8f,science-grade-2-u07-20261222-1,2026-12-22,courses/science-grade-2/u07-2/cards-exits-70-71-73.md=be3b0c44298fc1c14.c1b349fb20424250
+s07-X73a,eea71b2e5b4bb6a9,e2be996bf200c532,science-grade-2-u07-20261222-1,2026-12-22,courses/science-grade-2/u07-2/cards-exits-70-71-73.md=be3b0c44298fc1c14.1eabb89a266c4f76
+s07-X73b,e106db5da476b67c,e772ee28f55a221f,science-grade-2-u07-20261222-1,2026-12-22,courses/science-grade-2/u07-2/cards-exits-70-71-73.md=be3b0c44298fc1c14.96a96738ad14573a

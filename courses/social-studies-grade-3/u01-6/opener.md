@@ -48,6 +48,6 @@ Read the sources aloud and write the claim frame on the board.
 
 ## Preparing the fresh copies
 
-Give each child the matching source pair on days 19 and 21. Day 20 uses a different question from the record. Day 22 needs two marks exactly five scale bars apart, with one printed bar and no count. For day 24 draw the north arrow pointing left and the well directly below the barn on the page. Keep directions off the well.
+Give each child the matching source pair on days 19 and 21. Day 20 uses a different question from the record. Day 22's bar map is printed on its slips (blank-exit-day22). No printer: put two marks exactly five scale bars apart, with one bar and no count. A half-inch bar with marks 2.5 inches apart fits. Give out uncut strips, since each map has its own bar. Day 24's Pine Fold Map is printed on its slips (blank-exit-day24). No printer: draw the north arrow pointing left and the well directly below the barn on the page. Keep directions off the well.
 
 For day 24, prepare a Pebble Lane card with a tree directly above a square and a north arrow pointing down. On a north-up world card mark a city above the equator and west of the prime meridian. Set out the region key and a fresh physical map with a labeled river in the Northeast. Cut apart the six parallel cases. Assign just one by the missed skill. For an extension use the gate case and ask for the limit of the evidence.

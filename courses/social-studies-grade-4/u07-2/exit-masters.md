@@ -16,6 +16,14 @@ ________________________________________________
 
 ________________________________________________
 
+## Day 142: s07-X142b
+
+Made up: A worker in China wants to move here in 1885. What does the 1882 law do?
+
+________________________________________________
+
+________________________________________________
+
 ## Day 143: s07-X143
 
 Japanese American families built flower businesses in Richmond, California. In 1942, the government forced them into confinement. Explain how force changed this community contribution.

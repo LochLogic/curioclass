@@ -21,9 +21,9 @@ dictated his travels in 1355, for readers in Morocco; translated by H. A. R. Gib
 Ibn Battuta also describes enslaved people mining salt for the Massufa and food brought in from outside Taghaza.
 He says pieces of salt were used to buy and sell goods (Gibb translation, pp. 317 to 323, paraphrased).
 
-Gloss: *subsist on*, live on; *Massufa*, an Amazigh (Berber) people of the desert who guided caravans; the salt diggers were people the Massufa
+Gloss: *Massufa*, an Amazigh (Berber) people of the desert who guided caravans; the salt diggers were people the Massufa
 held in slavery; *mithqal*, a weight of
-gold used as money; *Iwalatan*, Walata; *medium of exchange*, money.
+gold used as money; *Iwalatan*, Walata.
 
 **P2. The Catalan Atlas, Majorca, 1375.** A map of the known world attributed to Abraham Cresques, a Jewish
 mapmaker who worked in Majorca, an island in the Mediterranean, far from West Africa; possibly commissioned by the
