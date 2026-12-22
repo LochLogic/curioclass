@@ -439,7 +439,7 @@ science-grade-7,u04-3,,routine,"claim-evidence-reasoning: claim, supporting obse
 science-grade-7,u04-3,,term,sap,"day 83 gloss with the maple record, source to check",planned,yes
 science-grade-7,u04-3,,term,net gas change,day 84 overall change across an interval,planned,yes
 science-grade-7,u04-3,,text,lesson 10 light and dark gas series,"days 84 and 85, separate from the invented spinach comparison",planned,
-science-grade-7,u04-3,,model,cellular respiration and mitochondria overlay on the leaf model,"review of science-grade-7 u03-4, planned only, supply the routes and inset days 84 and 85",planned,
+science-grade-7,u04-3,,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u03-4 day 62; overlay on the leaf model,planned,
 science-grade-7,u04-3,,case,"cactus growth, birch sap, dark geranium and midnight potato leaf","E13 to E16 only, separate from bamboo draft, invented for practice",planned,
 science-grade-7,u04-3,,case,"illuminated pondweed, vessels without plants and darkness","day 82 item 1 only, invented for practice",planned,
 science-grade-7,u04-4,,case,sprouting beans and empty control with blue starting indicators,"days 86 and 87, invented for practice, separate from observed cups",planned,
@@ -709,3 +709,22 @@ science-grade-7,u03-5,67,case,"bread dough mass records, a sugar-to-ethanol draf
 science-grade-7,u03-5,67,model,"yeast cell with oxygen in, carbon dioxide and water out, and energy apart from matter",review of science-grade-7 u03-5 day 63; new cell,written,
 science-grade-7,u03-5,68,case,crickets and dry food in a sealed tank,"invented for practice, day 68 exit only",written,
 science-grade-7,u03-5,68,case,methane burning draft with one water missing; a growing puppy,"invented for practice, day 68 practice",written,
+science-grade-7,u04-2,75,term,indicator: a liquid whose color changes with the carbon dioxide in it,"key: purple less than air, red the same, yellow more",written,yes
+science-grade-7,u04-2,75,case,"four spinach tubes: light, foil, no leaf, short time",invented for practice,written,
+science-grade-7,u04-2,75,case,watercress tubes that start yellow,invented; exit only,written,
+science-grade-7,u04-2,76,case,"dandelion leaves in a closed tub: carbon dioxide, oxygen and water vapor over 10 minutes",real readings; direction only,written,
+science-grade-7,u04-2,76,case,"van Helmont willow: 5 to 169 pounds, soil lost 2 ounces",real record; also in science-grade-5 section 2.1,written,
+science-grade-7,u04-2,76,case,mint in a sealed box beside an empty box,"invented; exit only, used again with the day 77 small group",written,
+science-grade-7,u04-2,77,term,"opening and guard cells: a tiny opening in a leaf, with two cells that open or close it",stoma named for the teacher only,written,yes
+science-grade-7,u04-2,77,term,air space: a gap between cells inside a leaf,,written,yes
+science-grade-7,u04-2,77,term,chloroplast: the part of a plant cell where food is made,,written,yes
+science-grade-7,u04-2,77,term,"micrometer: a unit for very small lengths, 1,000 in a millimeter",read from a scale bar,written,yes
+science-grade-7,u04-2,77,model,"broad bean leaf in two scaled views, underside and cut through","original drawings, not photographs",written,
+science-grade-7,u04-2,77,case,"corn leaf openings that close on a hot, dry afternoon",in words; exit only,written,
+science-grade-7,u04-2,78,model,leaf cell counters: one water and one carbon dioxide used in each light turn; no counter for light,8 water and 6 carbon dioxide a set; used days 78 and 79,written,
+science-grade-7,u04-2,78,skill,change one input in a model and name the trials that test it,carbon dioxide kept at 6 all day,written,
+science-grade-7,u04-2,79,skill,the input that runs out first limits the food,five runs,written,
+science-grade-7,u04-2,79,case,"two sunflowers: strong sun and dry soil, half-day sun and watered soil",invented; exit only,written,
+science-grade-7,u04-2,80,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,no equation,written,yes
+science-grade-7,u04-2,80,case,ivy plant with almost no carbon dioxide around it,invented; Warm-up,written,
+science-grade-7,u04-2,80,case,lettuce grown in a warehouse with lamp light,invented; exit only,written,
