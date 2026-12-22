@@ -16,14 +16,14 @@ Five days, 11 to 15. Day 11 sorts states into the classroom's five regions with 
 Give each child their own sources, response sheet and work pages. In Warm-up scan every child's recall. In Together inspect each response before moving on. Return to the source and repeat a missed step. Use the last exit to choose a flexible group during On your own. Everyone answers the fresh exit alone. Collect the marked maps, boxes and slips together.
 
 - Day 11. Two maps. Show: mark the page. Allow 15 minutes for On your own.
-- Day 12. Trace New England. Show: mark the page. Allow 15 minutes for On your own.
+- Day 12. Trace New England. Show: mark the page. Allow 14 minutes for On your own.
 - Day 13. Cover and name. Show: boards. Allow 14 minutes for On your own.
 - Day 14. Match pictures to symbols. Show: cards. Allow 12 minutes for On your own.
 - Day 15. The same place in two views. Show: mark the page. Allow 14 minutes for On your own.
 
 ## The ideas, at an adult's level
 
-- **Region, state and landform are different kinds of name.** A region holds states; a state is one place on the political map; a river or a bay is a landform.
+- **Region, state and landform are different kinds of name.** A region holds states; a state is one place on the political map; a river, a bay or a mountain range is a land or water feature.
 - **We use the classroom five-region key.** It is ours, and other maps may group states differently.
 - **A region is complete only when all its states are named.**
 - **A physical map has its own key.** Brown triangles may show mountains on one map and nothing on another.
@@ -46,4 +46,4 @@ Draw a rough region outline on the board, write the key on paper, use the town m
 
 ## Preparing the fresh copies
 
-Use the five-region key for day 11, remove it and the bank on day 12, then supply the assigned version and key on day 13. Use the Fenmark drawing notes in the teacher key (key-exits-11-15.md) for day 14. The photograph and map for Hillford show the same crossing.
+Use the five-region key for day 11, remove it and the bank on day 12, then supply the assigned version and key on day 13, with the US political map in view. Use the Fenmark drawing notes in the teacher key (key-exits-11-15.md) for day 14. The photograph and map for Hillford show the same crossing.
