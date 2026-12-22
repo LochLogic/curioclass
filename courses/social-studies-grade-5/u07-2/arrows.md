@@ -10,6 +10,7 @@ credit: Curio Class original, CC BY 4.0. U7-cher U7-uk U7-act U7-round U7-trail 
 Park histories and nation accounts. Approximate directions, north up, not to scale.
 
 Dated records
+
 - Choctaw Nation of Oklahoma. Treaty, 1830. Removals from 1831. Homeland: Mississippi.
 - Seminole Nation of Oklahoma. Removals through 1858. Homeland: Florida.
 - Cherokee Nation. Roundup, 1838. Homeland: Southern Appalachians.
