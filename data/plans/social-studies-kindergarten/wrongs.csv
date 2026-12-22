@@ -149,7 +149,7 @@ s04-X40b,"On the last month side, because it is a big card.",,,H,
 s04-X40b,"Right on today, because the show is soon.",,,B,no after-today anchor
 s04-X40c,Nobody carries chairs by hand now.,,,D,
 s04-X40c,The old way was bad.,,,G,
-s04-X40d,Points to the whole frame and says it is all clues.,,,x,no single detail chosen; a place to point at one jar or one child
+s04-X40d,Points to the whole frame and says it is all clues.,,,x,no single detail chosen; a place to point at one shelf or one child
 s04-E1,Puts the young bird first because it is the nicest.,,,A,
 s04-E1,"Jo returned the mitten, then Jo found it, then Ari dropped it.",,,H,
 s04-E1,Making a Path: people use the path first.,,,H,
@@ -231,15 +231,15 @@ s05-E11,Names a difference only.,,,O,
 s05-E12,One of them is strange.,,,M,
 s05-E13,We remember them because they are the best.,,,G,
 s06-X52a,"Circles only the window cleaner, because that one is paid.",,,A,
-s06-X52a,Circles the swing as well as the two work cards.,,,x,"a guess about play, no register letter; ask who the swing helps and look again"
+s06-X52a,Circles the swing as well as the two work cards.,,,x,"a guess about play; mark not yet seen, then ask who the swing helps and look again"
 s06-X52b,"No, nobody pays.",,,A,
 s06-X53a,Points to the stop sign or to the walking picture for what she knows.,,,B,
-s06-X53a,Points to the hammer or the loaf of bread.,,,x,"a guess, no register letter; read the page again"
+s06-X53a,Points to the hammer or the loaf of bread.,,,x,"a guess; mark not yet seen, then read the page again"
 s06-X53b,Points to the stop sign for what she does.,,,B,
-s06-X53c,Points to the head picture for what she uses.,,,x,"knowing and using are mixed; no register letter, read the page again"
+s06-X53c,Points to the head picture for what she uses.,,,x,"knowing and using are mixed; mark not yet seen, then read the page again"
 s06-X53d,A stop sign.,,,B,
 s06-X53d,She is a crossing helper.,,,B,
-s06-X53e,"Circles the flower bed, which stayed the same.",,,x,"stayed is mixed with changed; no register letter, look at the strip again"
+s06-X53e,"Circles the flower bed, which stayed the same.",,,x,"stayed is mixed with changed; mark not yet seen, then look at the strip again"
 s06-X54a,Circles the ribbon or the lantern.,,,C,
 s06-X54b,Because I want it.,,,C,
 s06-X54b,Everybody needs the same kind of bed.,,,J,
@@ -255,22 +255,22 @@ s06-X58a,"A dot on one item, because it is best.",,,D,
 s06-X58b,The windmill is best.,,,D,
 s06-X59a,A ferry.,,,B,
 s06-X59a,Because people work.,,,H,
-s06-E1,Says the names of the jobs and no action.,,,x,"a job name alone describes no work; no register letter, model one action"
-s06-E2,I do not know.,,,x,"no link made; no register letter, point to Our Jobs Chart and ask again"
+s06-E1,Says the names of the jobs and no action.,,,x,"a job name alone describes no work; mark not yet seen, then model one action"
+s06-E2,I do not know.,,,x,"no link made; mark not yet seen, then point to Our Jobs Chart and ask again"
 s06-E3,Only the gardener works because only that person gets money.,,,A,
 s06-E3,"The one at home is not work, because work at home is never paid.",,,I,
-s06-E4,Dots the bare wall.,,,x,"a part of the room that shows no work; no register letter, ask what the people are doing"
+s06-E4,Dots the bare wall.,,,x,"a part of the room that shows no work; mark not yet seen, then ask what the people are doing"
 s06-E5,A baker uses pans.,,,B,
 s06-E5,A baker is a baker.,,,B,
 s06-E6,Pie tins.,,,B,
-s06-E7,Circles a person.,,,x,"a worker is not a tool; no register letter, ask what the worker holds or uses"
-s06-E7,Circles the dough or the flour.,,,x,"dough and flour are used up, not tools; no register letter, ask what the bakers hold to work it"
+s06-E7,Circles a person.,,,x,"a worker is not a tool; mark not yet seen, then ask what the worker holds or uses"
+s06-E7,Circles the dough or the flour.,,,x,"dough and flour are used up, not tools; mark not yet seen, then ask what the bakers hold to work it"
 s06-E8,"Dots the crown, because I want it.",,,C,
 s06-E9,"Everybody needs mittens, so we all need the same things.",,,J,
 s06-E10,Wanting something makes it a need.,,,C,
 s06-E11,The puppet is best.,,,D,
 s06-E12,It is the best.,,,D,
-s06-E13,That is a notebook.,,,x,"a description, not a question; no register letter, model a question"
+s06-E13,That is a notebook.,,,x,"a description, not a question; mark not yet seen, then model a question"
 s06-E14,Then he takes the dinosaur.,,,K,
 s06-E15,Points to the shopkeeper as the buyer.,,,E,
 s06-E15,Points to the same person for buyer and seller.,,,E,
@@ -293,10 +293,10 @@ s06-X61j,Everybody needs the same things.,,,J,
 s06-X61k,Takes the fan from the teacher without asking.,,,x,"taking, not asking; a place to act asking and waiting with the fan and frog"
 s06-X61l,"Yes, he has little money, so he did not work hard.",,,L,
 s06-K57-1,The seller gets the drawing.,,,E,
-s06-P57-1,The star is the real shelf.,,,x,symbol mistaken for the place; no register letter
-s06-P57-2,Lays a tag without counting.,,,x,counting not done; no register letter
+s06-P57-1,The star is the real shelf.,,,x,symbol mistaken for the place; mark not yet seen and model the move
+s06-P57-2,Lays a tag without counting.,,,x,counting not done; mark not yet seen and model the move
 s06-P58-1,I give the hat and I get the tokens.,,,E,
-s06-P58-2,The map is right because the symbol is pretty.,,,x,looks of a symbol replace its place; no register letter
+s06-P58-2,The map is right because the symbol is pretty.,,,x,looks of a symbol replace its place; mark not yet seen and model the move
 s06-P59-1,People work because they work.,,,H,
 sc1-E1,The teacher made the rule.,,,A,
 sc1-E1,Because it is the rule.,,,B,
@@ -376,7 +376,6 @@ s01-X5c,I would just change it so I go first.,,,x,"a self-serving change, not sk
 s01-X5c,I would change the rule myself and not say.,,,J,
 s01-X8b,It is best because it is best.,,,E,
 s01-X8b,"Asked why, the child says only Take turns.",,,L,
-s01-X8c,The partner asks what color the bucket is and never asks about the claim.,,,F,
 s01-E3b,"Nothing would happen, it is just a rule.",,,B,
 s02-X12b,Takes a card from the partner without asking to finish quickly.,,,H,
 s02-X12b,Sorts the cards and leaves them on the table: I am done.,,,A,
@@ -499,3 +498,4 @@ s06-P58-3,The boy buys the cat.,,,E,
 s06-P58-4,I can buy both the stars and flowers with five.,,,D,
 s06-P59-2,Liking the star is what stops me buying both.,,,D,
 s06-P59-3,The tally shows Mina's name.,,,H,
+s01-X8c,Asks the partner what color the bucket is and never asks about the claim.,,,F,
