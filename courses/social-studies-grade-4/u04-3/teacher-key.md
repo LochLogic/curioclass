@@ -21,7 +21,7 @@ Use shown, shown with help, or not yet seen; leave unobserved components blank.
   - Answer: It added a food crop there.
   - Wrong: All groups gained equally. (error E, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **X68-2** asks: Explain one effect of introduced smallpox in this record.
-  - Answer: It caused severe illness and Native losses. It does not explain every loss.
+  - Answer: Many Native people became very ill, and many died. It does not explain every loss.
   - Wrong: Disease caused every loss. (error L, Predicted, untested. Judge evidence separately from spelling; permit dictation)
 - **P68-1** asks: Mark this movement on the direction sheet.
   - Answer: Americas toward Europe.

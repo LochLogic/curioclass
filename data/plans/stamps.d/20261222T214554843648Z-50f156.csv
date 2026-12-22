@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:social-studies-grade-4:1,docs/courses/social-studies-grade-4/s01.md,508099338eb6d08b,2026-12-22,docs/reviews/social-studies-grade-4/stamp-read-ss4-u1-delta.md,Claude final read,pass,delta,,"ss:social-studies-grade-4=docs/courses/social-studies-grade-4/scope-and-sequence.md@c48471cfbd23002f; data/plans/social-studies-grade-4/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@bd4224c7a592f2ed",,
