@@ -13,11 +13,11 @@ credit: ours
 
 Christopher Columbus wrote a letter in Spanish in February 1493. He was on his way back from the Caribbean. He wrote to a man at the royal court of Spain. Soon the letter was printed for many readers.
 
-**He took the islands.** He says that he claimed them for the king and queen by reading words aloud and raising a flag. He adds, “and I was not contradicted.” That means that no one spoke against him.
+**He took the islands.** He says that he claimed them for the king and queen by reading words aloud and raising a flag. He adds, “and I was not gainsaid.” That means that no one spoke against him.
 
 **He took people.** He says that he took some islanders by force. He wanted them to learn his language and tell him about the land. They were captives.
 
-*English by B. W. Ife, King’s College London. Summary by Curio Class.*
+*Quotation from an English translation printed in 1893 and 1906. It is in the public domain. Summary by Curio Class.*
 
 1. Who would read this letter?
 2. Whose words are missing?

@@ -501,3 +501,62 @@ from_day,to_day,what,where,minutes,error,note
 129,131,s09-X129b,Return,0,O,Returned inside the unit repair. Meet one priority.
 131,132,s09-X131,Warm-up,0,,Read after class. Keep the open question for unit 10.
 131,132,s09-X131b,Warm-up,0,,Read after class. Keep the open question for unit 10.
+132,133,s10-P132-1,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+132,133,s10-P132-2,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+132,133,s10-X132,own,5,E,Private contrast and independent retry.
+133,134,s10-P133-1,own,0,B,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+133,134,s10-P133-2,own,0,H,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+133,134,s10-P133-3,own,0,B,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+133,134,s10-X133,own,5,A,Private contrast and independent retry.
+133,134,s10-X133b,own,0,B,Returned with X133 on the same slip.
+134,135,s10-R134,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+134,135,s10-P134-1,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+134,135,s10-P134-2,own,0,I,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+134,135,s10-X134,own,5,C,Private contrast and independent retry.
+134,135,s10-X134b,own,0,I,Returned with X134 on the same slip.
+135,136,s10-P135-1,Warm-up,0,D,"One tick or one circled row, written in class. No score. Hand back the draft with the exit."
+135,136,s10-X135,Warm-up,5,D,Private contrast and independent retry.
+135,136,s10-X135b,Warm-up,0,N,Returned with X135.
+136,137,s10-M136b,own,0,J,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+136,137,s10-P136-1,own,0,M,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+136,137,s10-X136,own,5,J,Private contrast and independent retry.
+136,137,s10-X136b,own,0,J,Returned with X136 on the same slip.
+137,138,s10-P137-1,own,0,C,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+137,138,s10-P137-2,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+137,138,s10-X137,own,5,C,Private contrast and independent retry.
+138,139,s10-R138,own,0,P,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+138,139,s10-P138-1,own,0,F,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+138,139,s10-P138-2,own,0,L,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+138,139,s10-X138,own,5,F,Private contrast and independent retry.
+138,139,s10-X138b,own,0,L,Returned with X138 on the same slip.
+139,140,s10-P139-1,own,0,K,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+139,140,s10-P139-2,own,0,O,"Checked while students work, with a written cue. Returned with the exit. No class time of its own."
+139,140,s10-X139,own,5,K,Private contrast and independent retry.
+139,140,s10-X139b,own,0,C,Returned with X139 on the same slip.
+140,142,s10-P140-1,Return,0,C,Returned inside the unit repair. Meet one priority.
+140,142,s10-W140,Return,0,C,"Sorted, with one letter. No comments and no score."
+140,142,s10-X140,Return,0,C,Returned inside the unit repair. Meet one priority.
+141,142,s10-E1-1,Return,1,A,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E1-2,Return,1,G,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E1-3,Return,1,H,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-1,Return,1,B,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-2,Return,1,B,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-3,Return,0,N,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E2-4,Return,0,B,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-1,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-2,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-3,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-4,Return,0,H,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E3-5,Return,0,I,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E4-1,Return,0,J,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E4-2,Return,0,M,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E5-1,Return,0,K,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E5-2,Return,0,K,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E5-3,Return,0,E,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-1,Return,0,F,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-2,Return,0,F,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-3,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+141,142,s10-E6-4,Return,0,C,Return together in five minutes. Repair one priority in the groups.
+142,143,s10-X142,Warm-up,1,,Read after class. Hand back at the start of unit 11.
+142,143,s10-X142b,Warm-up,0,,Read after class. Hand back at the start of unit 11.
+136,142,s10-M136,Return,0,D,The teacher keeps the map for day 141. Hand back the score on day 142.

@@ -11,7 +11,7 @@ rows: 30
 
 Private copy for __________  Access support __________
 
-Mark each component separately. Use 1 for secure without help and 0 for needs work, and write a note when part of an answer is right. Leave untried cells blank. Charge an error once. Keep each original and record the new evidence separately. The day 140 paragraph gets comments only. The draft map gets written cues and no score.
+Mark each component separately. Use 1 for secure without help and 0 for needs work, and write a note when part of an answer is right. Leave untried cells blank. Charge an error once. Keep each original and record the new evidence separately. The day 140 paragraph is sorted and has no score. The draft map gets a tick or a circled row in class and has no score. The final map has three marks. Each short question on the assessment has one mark.
 
 | Evidence | First marks | Written cue | Retry and date | Still open |
 |---|---|---|---|---|
@@ -20,11 +20,10 @@ Mark each component separately. Use 1 for secure without help and 0 for needs wo
 | s10-X133b · B N | ______ | ______ | ______ | ______ |
 | s10-X134 · C | ______ | ______ | ______ | ______ |
 | s10-X134b · I | ______ | ______ | ______ | ______ |
-| s10-P135-1 · D N | cues only | ______ | ______ | ______ |
+| s10-P135-1 · D N | tick only | ______ | ______ | ______ |
 | s10-X135 · D N | ______ | ______ | ______ | ______ |
 | s10-X135b · N | ______ | ______ | ______ | ______ |
 | s10-M136 · D N | ______ | ______ | ______ | ______ |
-| s10-M136b · J | ______ | ______ | ______ | ______ |
 | s10-X136 · J | ______ | ______ | ______ | ______ |
 | s10-X136b · J M | ______ | ______ | ______ | ______ |
 | s10-X137 · C K | ______ | ______ | ______ | ______ |
@@ -32,7 +31,7 @@ Mark each component separately. Use 1 for secure without help and 0 for needs wo
 | s10-X138b · L F | ______ | ______ | ______ | ______ |
 | s10-X139 · K | ______ | ______ | ______ | ______ |
 | s10-X139b · C O | ______ | ______ | ______ | ______ |
-| s10-W140 · C K | comments | ______ | ______ | ______ |
+| s10-W140 · C K | sort only | ______ | ______ | ______ |
 | s10-X140 · C | ______ | ______ | ______ | ______ |
 | s10-E1-1 · A N | ______ | ______ | ______ | ______ |
 | s10-E1-2 · G | ______ | ______ | ______ | ______ |

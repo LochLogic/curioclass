@@ -7,7 +7,7 @@ credit: ours
 ---
 # Section 10.3 teacher key
 
-Teacher only. Score every part that the question asks for, and nothing more. Give credit for any answer that means the same. Letters name a likely mistake. Use one only when the answer shows that mistake.
+Teacher only. Score what the question asks for, and nothing more. Give credit for any answer that means the same. Letters name a likely mistake. Use one only when the answer shows that mistake.
 
 ## Questions
 
@@ -37,7 +37,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s10-P140-1** A bus goes there twice a day, so people can choose to visit. (C)
 
-**s10-W140** Land gives people things to use and to care for. Kalinago people share land on an island where they make crafts. Miskitu families fish and farm near the coast. But land does not decide everything. COPINH shows that Lenca people choose to work together to protect their mountains. Score three card details, one link from a place to who people are, and an answer to the other view. Accept any view that the details support. Comments only. No score. (C K)
+**s10-W140** Land gives people things to use and to care for. Kalinago people share land on an island where they make crafts. Miskitu families fish and farm near the coast. But land does not decide everything. COPINH shows that Lenca people choose to work together to protect their mountains. Look for three card details, one link from a place to who people are, and an answer to the other view. Accept any view that the details support. Sort into ready and not yet, and put one letter on the record. No comments and no score. (C K)
 
 **s10-X140** One town builds boats together, and the other saves stories in many languages. They chose to pass on different things. The answer must say why the difference matters, such as skills, language, memory or choice. The two lines from the card alone earn no credit. (C)
 
@@ -55,7 +55,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s10-E2-4** Haiti is on the west side, and the Dominican Republic is on the east side. Score the two countries with their sides together. (B N)
 
-**s10-E3-1** The valley is flat enough to build on, and the river gives water. Score two parts, land and water. Accept that steep land is hard to farm or build on. “It is gentle” alone is on the card and earns no credit, because the answer must say what people can do there. (C)
+**s10-E3-1** The valley is flat enough to build on, and the river gives water. One mark. It needs both land and water. Accept that steep land is hard to farm or build on. “It is gentle” alone is on the card and earns no credit, because the answer must say what people can do there. (C)
 
 **s10-E3-2** The rich soil makes farm work possible. Accept the river with fishing or watering crops. (C)
 
@@ -71,7 +71,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s10-E5-1** Kalinago L. Lenca J. Miskitu M. Taíno K. Four letters. (K E)
 
-**s10-E5-2** Kalinago people make canoes. They also share their land. Score two details. Accept any detail from the unit that fits the people, such as Miskitu fishing, small fields or language, Lenca work to protect rivers and mountains, or Taíno art and language lessons. (K O)
+**s10-E5-2** Kalinago people make canoes. They also share their land. One mark. It needs two details. Accept any detail from the unit that fits the people, such as Miskitu fishing, small fields or language, Lenca work to protect rivers and mountains, or Taíno art and language lessons. (K O)
 
 **s10-E5-3** a. no. b. no. c. yes. Three lines. (E K O)
 
@@ -81,7 +81,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s10-E6-3** They share their life and respect each other. Accept working together or making decisions together. Copying Line 2 earns no credit. (C)
 
-**s10-E6-4** In Line 1 islanders use the sea to trade by canoe. In Line 2 Miskitu people talk about sharing and respect. Score two parts, one true detail from each line. Accept any two details that differ. A copied line with no word such as but, while or different earns no credit. (C K L)
+**s10-E6-4** In Line 1 islanders use the sea to trade by canoe. In Line 2 Miskitu people talk about sharing and respect. One mark. It needs one true detail from each line. Accept any two details that differ. A copied line with no word such as but, while or different earns no credit. (C K L)
 
 **s10-X142** I changed my answer about the storm map, because the line shows only the center. Accept a specific change, or a reason for keeping the answer, with evidence from a sheet, a map or a retry card.
 
@@ -99,7 +99,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Second tries
 
-**137.** J, the wind broke a meter far from the dot. M, two storms went two ways, so one line cannot tell.
+**137.** J, the wind broke a meter far from the dot. M, the first is an observation, because someone measured it on a date. The second is a prediction, because June has not come yet.
 
 **138.** C, the people who wrote the songs. K, people in one village do this at harvest.
 

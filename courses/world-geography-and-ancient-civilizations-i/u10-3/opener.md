@@ -15,7 +15,11 @@ These six days close the unit. Students read what outsiders wrote and what peopl
 
 **Before day 141.** Put both Evidence sheets together as one booklet for each student. Lay each student’s final storm map in a folder. Give a finished storm map to a student whose own map is not done.
 
-**After day 141.** Mark with the key beside you. Parts 1 and 2 go fast with an answer strip. Plan about three and a half minutes a student, which is 105 minutes for thirty. Spread it over two sittings, or mark Parts 1 and 2 on the evening of day 141 and the rest before school on day 142. If there is not enough time, hand back Parts 1 to 4 first.
+**After each lesson.** Mark the exit slips, about 10 minutes for thirty. On days 137, 138 and 139 add ten storm maps, 5 minutes. On day 140 also sort the paragraphs into ready and not yet, with one letter each. That takes about 20 seconds each, or 10 minutes, so the evening is about 20 minutes. Write no comments on the paragraphs.
+
+**On day 141.** Students hand in Evidence, pages 1 and 2, when Parts 1 and 2 are done. They may ask for them back. If no one needs you, mark those pages with an answer strip while the class works, about 15 seconds each, or 8 minutes. That evening mark the rest, about 100 seconds a student, which is 50 minutes for thirty. This is a long evening, because students need the test back on day 142. If the strip has to wait, it is about 58 minutes. Each short question has one mark, with no half marks and no comments.
+
+**After day 142.** Read the retries and the last slips, about 18 minutes for thirty. They can wait a day.
 
 **Before day 142.** Put one priority letter on each student’s record. Print the repair guides and the retry cards that you need.
 

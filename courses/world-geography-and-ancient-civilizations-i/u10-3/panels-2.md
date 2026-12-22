@@ -40,17 +40,17 @@ Name ______________________________
 
 **Part 6**
 
-**Line 1.** Christopher Columbus wrote this in 1493. He wrote to a royal official who had helped to pay for the trip. “These” means canoes. **Merchandise** means goods.
+**Line 1.** Christopher Columbus wrote this in 1493. He wrote to a royal official who had helped to pay for the trip. “These” means canoes. **Ply their traffic** means carry goods to trade. **Commerce** means trade.
 
-> “And with these they sail around all those islands, which are countless, and trade in their merchandise.”
+> “And with these, they navigate through all those islands, which are numberless, and ply their traffic.”
 
-Later he tells the reader to expect “great trade and profit.”
+Later he tells the reader to expect “great commerce and profit.”
 
 **Line 2.** MASTA wrote this in October 2012, for Miskitu communities and for outsiders who want to work on their land. **Collective** means done by people together.
 
 > “collective life framed by mutual respect”
 
-*Line 1: English by B. W. Ife, King’s College London. Line 2: translated by Curio Class.*
+*Line 1: English translation printed in 1893 and 1906, public domain. Line 2: translated by Curio Class.*
 
 <div style="page-break-before:always"></div>
 
