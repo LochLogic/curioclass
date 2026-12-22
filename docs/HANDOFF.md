@@ -10,12 +10,35 @@ which is stale, fix it and say so.
 
 Where every kind of file lives and who writes it: [../data/homes.csv](../data/homes.csv) (`scripts/homes.py kind <path>`). How to make a change that reaches past one day: [CHANGES.md](CHANGES.md).
 
+## The push from 2026-12-22 13:00 MST: Claude only
+
+Lemay, 2026-12-22: Claude only, on the new models, with Sonnet writing if it holds up. Codex lanes stay off until Lemay's word.
+
+| Job | Model |
+|---|---|
+| Writing days, first fixes, answer key repairs | Sonnet 5.6, once it passes the test in step 3 |
+| Cold final reads, unit plans, sensitive history, hard calls | Opus 5.6 |
+| Copying, filing, simple checks | Haiku 5.5, or a script |
+| A second opinion on a big design choice | Fable 5.2, sparingly |
+
+The final reader is never the writer.
+
+1. Fix PR 1882, then PR 1881 (health).
+2. Finish what is half done (the list in the next section).
+3. Test Sonnet 5.6 as the writer on science 7 section 3.2. An Opus 5.6 reader checks 3.1 and 3.2 the same way, not told who
+   wrote either. Compare the faults found and the total tokens, fixes included.
+4. If Sonnet holds up, it is the main writer: several writers on different courses, only as many as the Opus readers can
+   keep up with. If not, Opus writes and Sonnet does the fixes.
+
+Nothing in tools is built, removed or reshaped until Lemay approves a design.
+
 ## Started early, 2026-12-22 morning (read before starting the push)
 
 Work stopped about 09:25 MST, before the reset. State notes: `S:/CurioClass/_scratch/curriculum-2026-12-22/STATE-*.md`.
 Nothing on a `wip/` branch or marked "WIP, unread" has had a reader; do not merge it before one.
 
-- **This branch, PR 1882** (auto-merge on): reads and key fixes for the courses worked on 2026-12-22.
+- **This branch, PR 1882:** reads and key fixes for the courses worked on 2026-12-22. Its gate failed (run 51108412031);
+  the cause has not been looked at. Fix it first.
 - **J1, lesson pages with missing questions:** `lead/j1-publishing`, no pull request. Next step is at the end of STATE-J1.md.
 - **J4, lane work:** math landed (PR 1880). Health (PR 1881) conflicts with main and its last gate failed: read the
   failing lines, merge main keeping both sides' rows. Then `lead/j4-sel` (no pull request), library 1410, PE 1580.
