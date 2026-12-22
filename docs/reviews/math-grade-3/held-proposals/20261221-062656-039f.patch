@@ -1,0 +1,14 @@
+diff --git a/courses/math-grade-3/u05-1/cue-bank.md b/courses/math-grade-3/u05-1/cue-bank.md
+index 105e20ef1..ab33e3d7b 100644
+--- a/courses/math-grade-3/u05-1/cue-bank.md
++++ b/courses/math-grade-3/u05-1/cue-bank.md
+@@ -6,7 +6,7 @@ version: draft, not yet taught
+ credit: ours
+ teacher_note: Mark a cue per component. Copy as needed. Preserve originals.
+ ---
+-# Private revision strip
++# Revision strip
+ 
+ Name __________  Record __________  Part ______  Date ______
+ 
+warning: in the working copy of 'courses/math-grade-3/u05-1/cue-bank.md', LF will be replaced by CRLF the next time Git touches it
