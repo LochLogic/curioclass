@@ -1,0 +1,2 @@
+node,files,hashes,date,report,reader,result,kind,anchor,parents,keys,trust
+unit:physics:2,docs/courses/physics/s02.md,781c6c2fc3403106,2026-12-22,docs/reviews/physics/stamp-read-physics-s02-change.md,Claude final read,pass,delta,,"ss:physics=docs/courses/physics/scope-and-sequence.md@8598f0c41fb1262b; data/plans/physics/days.csv#-shows,tools,supplies,safety,opens,opens_min,holds,by_hand,exit,check_min,tool,mark,tool_use,tool_min,leans_on@0bf8ffc05d8191b2",,
