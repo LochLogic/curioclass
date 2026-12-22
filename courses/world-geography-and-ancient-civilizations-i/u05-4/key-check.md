@@ -115,7 +115,7 @@ The inscription does not say who did the building, whether they were paid, or wh
 
 **sC-X74** No. One cloth shows that someone wove it or brought it. It does not show that weaving was anyone’s full-time work. (O)
 
-**sC-X74b** A corrected answer in a full sentence, with the words that support it underlined. These may be a detail from a card or the question, or a reason, such as “the traits describe how a society is organized.” A student with nothing to correct may write the strongest answer. (T)
+**sC-X74b** A full corrected answer, with the words that support it underlined. A short phrase is fine. The words may be a detail from a card or the question, or a reason, such as “the traits describe how a society is organized.” Score 1 for a card sentence copied with no answer to the question. A student with nothing to correct may write the strongest answer. (T)
 
 **Retry questions, side 2**
 
