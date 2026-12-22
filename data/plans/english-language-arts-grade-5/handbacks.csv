@@ -911,6 +911,17 @@ from_day,to_day,what,where,minutes,error,note
 81,83,sC-A81V,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 81,83,sC-A81U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 81,83,sC-A81C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+81,83,sC-A81-quote,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-infer,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-compare,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-word,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-simile,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-metaphor,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-opening,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-turn,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-challenge,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-theme,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
+81,83,sC-A81-summary,Return,0,,Goes back with the day 81 papers inside the same four minutes. The packet or the writing sheet carries one cue in words.
 82,83,sC-A82I,Return,4,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82S,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82M,Return,0,A,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
@@ -919,6 +930,24 @@ from_day,to_day,what,where,minutes,error,note
 82,83,sC-A82V,Return,0,B,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82U,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
 82,83,sC-A82C,Return,0,C,One private packet per reader. Share the four minutes for this day across all components. Flag one repair and date any missing turn.
+82,83,sC-A82-quote,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-infer,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-main,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-summary,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-relate,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-intact,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-generation,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-structure,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-sources,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-solve,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-story,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-open,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-group,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-develop,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-link,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-words,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-close,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
+82,83,sC-A82-evidence,Return,0,,Goes back with the day 82 papers inside the same four minutes. The packet or the writing carries one cue in words.
 83,84,sC-X83,Return,2,D,Return the slip with its paragraph and correct the quotation independently. Keep prior readers unscored. Never use this slip as missing winter evidence.
 84,85,s03-X84S1,Parts,1,Z,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
 84,85,s03-X84S2,Parts,0,AL,Return both written cues together during the first minute. Retry in the five-minute portion of the Skills group.
@@ -1027,7 +1056,7 @@ from_day,to_day,what,where,minutes,error,note
 154,155,s04-X154b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
 155,156,s04-X155a,Words,1,AH,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
 155,156,s04-X155b,Words,0,AL,Check both from the key in the first minute. Each child fixes a miss in another color. Use the misses only for grouping.
-157,159,sC-A157P,Return,4,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+157,159,sC-A157P,Return,2,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 157,159,sC-A157R,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 157,159,sC-A157V,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 157,159,sC-A157U,Return,0,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
@@ -1035,7 +1064,7 @@ from_day,to_day,what,where,minutes,error,note
 157,159,sC-A157I,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 157,159,sC-A157S,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 157,159,sC-A157M,Return,0,A,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
-158,159,sC-A158P,Return,4,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
+158,159,sC-A158P,Return,2,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 158,159,sC-A158R,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 158,159,sC-A158V,Return,0,B,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
 158,159,sC-A158U,Return,0,C,The station log stays with the teacher. Model the miss heard most on one released line for the class. The log places the groups.
@@ -1058,9 +1087,20 @@ from_day,to_day,what,where,minutes,error,note
 157,160,sC-A157X,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
 157,160,sC-A157W,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
 157,160,sC-A157N,Return,0,E,Hand back the unmarked language pages. Read the key aloud. Each child circles every miss and fixes one in another color. Scan for the three perfect forms and mark the roster.
-158,160,sC-A158WA,Return,2,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
-158,160,sC-A158WB,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
-158,160,sC-A158WC,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
-158,160,sC-A158WD,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
-158,160,sC-A158WE,Return,0,G,Marked on the roster in day 158 Self-check. Hand the scene back for the writer to reread. The writers marked not yet meet in Revision.
+157,159,sC-A157RN,Return,4,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RK,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RT,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RW,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RA,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RV,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RP,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RE,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,159,sC-A157RC,Return,0,,Hand back the decision sheet. Read the key aloud for the answer most children missed. Each child fixes one answer in another color. Answers 4 and 8 choose the story and source groups.
+157,160,sC-A157LC,Return,0,,"Marked after class on day 159. The mark goes back on the language page, inside the six minutes already counted."
+157,160,sC-A157LV,Return,0,,"Marked after class on day 159. The mark goes back on the language page, inside the six minutes already counted."
+158,160,sC-A158WA,Return,2,G,"Marked on the roster for all five parts on days 158 and 159, with one dot beside the part that most needs work. Hand the scene back for the writer to reread that part. The writers marked not yet meet in Revision."
+158,160,sC-A158WB,Return,0,G,"Marked on the roster for all five parts on days 158 and 159, with one dot beside the part that most needs work. Hand the scene back for the writer to reread that part. The writers marked not yet meet in Revision."
+158,160,sC-A158WC,Return,0,G,"Marked on the roster for all five parts on days 158 and 159, with one dot beside the part that most needs work. Hand the scene back for the writer to reread that part. The writers marked not yet meet in Revision."
+158,160,sC-A158WD,Return,0,G,"Marked on the roster for all five parts on days 158 and 159, with one dot beside the part that most needs work. Hand the scene back for the writer to reread that part. The writers marked not yet meet in Revision."
+158,160,sC-A158WE,Return,0,G,"Marked on the roster for all five parts on days 158 and 159, with one dot beside the part that most needs work. Hand the scene back for the writer to reread that part. The writers marked not yet meet in Revision."
 159,160,sC-X159,Return,3,H,Read the key aloud. Each child fixes the answer in another color. Scan for the open question about shade and mark the roster.

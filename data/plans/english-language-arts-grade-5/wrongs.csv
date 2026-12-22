@@ -1124,13 +1124,6 @@ sC-A81R,Breaks every phrase into single words on both passes.,,,B,Group words ar
 sC-A81V,Rushes through both lines without a phrase break on either pass.,,,B,Listen for a complete thought across lines.
 sC-A81U,Iris walks up to the leaf.,,,C,Locate one action in each selection.
 sC-A81C,I picked a word that sounded close.,,,C,Confirm the last sound and check the sentence.
-sC-P81Q,The driver refused to help.,,,x,Check the relevant line again.
-sC-P81F,She wants to leave early.,,,x,Check the relevant line again.
-sC-P81D,Both only want more room.,,,x,Check the relevant line again.
-sC-P81T,She never approaches the truck.,,,x,Check the relevant line again.
-sC-P81L,Repair a clock.,,,x,Check the relevant line again.
-sC-P81H,The clock is on the wall.,,,x,Check the relevant line again.
-sC-P81B,A towel gets wet.,,,x,Check the relevant line again.
 sC-A82I,Reads classification for reclassification.,,,A,Track every syllable from the first letter.
 sC-A82S,Reads classification for reclassification.,,,A,Keep the whole ending when reading the sentence.
 sC-A82M,I guessed from the first letter.,,,A,"Check sound, syllable and meaningful part together."
@@ -1139,16 +1132,6 @@ sC-A82R,Breaks every phrase into single words on both passes.,,,B,Group words ar
 sC-A82V,Rushes through both lines without a phrase break on either pass.,,,B,Listen for a complete thought across lines.
 sC-A82U,They put the drawings in a pile.,,,C,Locate one action in each selection.
 sC-A82C,I picked a word that sounded close.,,,C,Confirm the last sound and check the sentence.
-sC-P82Q,In June.,,,x,Check the relevant line again.
-sC-P82F,All places have the same light.,,,x,Check the relevant line again.
-sC-P82M,A branch fell and there was a branch.,,,x,Check the relevant line again.
-sC-P82B,Every plant grew faster.,,,x,Check the relevant line again.
-sC-P82R,The branch produced more light.,,,x,Check the relevant line again.
-sC-P82V,Created.,,,x,Check the relevant line again.
-sC-P82N,The soil under the plants.,,,x,Check the relevant line again.
-sC-P82T,Both list months.,,,x,Check the relevant line again.
-sC-P82L,A2 says sunlight hid stones.,,,x,Check the relevant line again.
-sC-P82W,Teams study plants. I like walks.,,,x,Check the relevant line again.
 sC-P83R,The tree disappeared.,,,x,Check the relevant line again.
 sC-P83I,It blocked the sun.,,,x,Check the relevant line again.
 sC-P83M,There was a leaf and a post.,,,x,Check the relevant line again.
@@ -1357,27 +1340,6 @@ sC-A158C,I guessed from the picture.,,,C,Reread the phrase to test the whole wor
 sC-A158I,Reads arrangement for rearrangement.,,,A,Track each syllable in print.
 sC-A158S,Reads arrangement for rearrangement.,,,A,Read through each ending in the sentence.
 sC-A158M,I just used the first sound.,,,A,"Match a sound, blend all beats and check meaningful parts."
-sC-P157N,Both tell us what the adult thinks.,,,x,Find whose thinking each teller reveals.
-sC-P157T,They both have rain.,,,x,Move from shared topic to actions and message.
-sC-P157V,All say the frogs are gone.,,,x,Compare the purpose and emphasis of each account.
-sC-P157R,Two calls prove two frogs.,,,x,Tie each observation to its own point.
-sC-P157K,Frogs always call twice.,,,x,Connect the three labeled details around a single idea.
-sC-P157B,The poem is wrong because its words sound ordinary.,,,x,"Look for audience, similarities and differences without ranking voices."
-sC-A157J,It tells where.,,,E,Check the ideas on both sides.
-sC-A157L,It shows a surprise.,,,E,Find the object and its location.
-sC-A157O,It connects the two actions.,,,E,Listen for the reaction.
-sC-A157D,"closed the notebook, add, will finish",,,E,Check the helping verbs against each time.
-sC-A157T,"notices, were, fell, covered",,,E,"Mark yesterday, now and the possible future."
-sC-A157H,Drops struck the page and the leader calls the group. The writer wants to finish.,,,E,Keep both actions in the stated past.
-sC-A157Y,The writer could either finish the last line nor join the group.,,,E,Check both halves of the pair.
-sC-A157A,"Ana noticed the rain spoke to her partner, and carried the notebook under the roof.",,,F,Find the three things.
-sC-A157B,"After, the group reached the shelter the writer added a note about the pause.",,,F,Find the whole opening clause.
-sC-A157F,"No Tess, I did not finish it. Yes the notes are safe. We went together didn’t we?",,,F,"Check both replies, the name and the tag."
-sC-A157Q,"The play is Before the Truck Leaves, with no title mark.",,,F,Mark the whole title.
-sC-A157Z,microhabbitat,,,F,Check the two sides of the b.
-sC-A157X,I closed the notebook quickly.,,,E,Read for an audible detail.
-sC-A157W,Cover your page. And together.,,,E,Keep both actions in one whole sentence.
-sC-A157N,They carried it.,,,E,Remove extra words and keep the place.
 sC-A158WA,We went home. Some tags.,,,G,Locate the starting trouble before the first choice.
 sC-A158WB,We found the answer quickly.,,,G,Let someone speak and show the next small movement.
 sC-A158WC,Then we looked. Then we looked again.,,,G,Try a link that tells when one action happens in relation to another.
@@ -1406,3 +1368,58 @@ sC-P160L,I saw the rack table and photograph.,,,x,Separate the named objects.
 sC-P160Q,I read The Caption by the Door.,,,x,Check both sides of a short story title.
 sC-P160R,"No Lee the class found three slips, didn’t it?",,,x,"Check the reply, the name and the tag."
 s02-A80C,The note gives only the dependence and never investigates protection.,,,AB,Only one aspect is traced. Check the protection evidence from 03 alongside 01 and the federal tags.
+sC-A157RN,The Spare Light has a lantern. The Last Ribbon has a ribbon.,,,x,"The student names an object from each story and leaves out the teller. Ask who is telling, and what that teller can know."
+sC-A157RK,Both stories show that it is dark.,,,x,The student repeats the topic given in the question. Send the student back to one paragraph in each story to find what that story adds.
+sC-A157RT,Always bring a good lantern.,,,x,"The lesson fits one story only, and is about gear. Ask what both children did after things went wrong."
+sC-A157RW,Both children say they are sorry and go home.,,,x,"Only one child says sorry, and no difference is given. Have the student put a finger on the line where each child tells the truth."
+sC-A157RA,They all think the trees will save the farm.,,,x,Only the farmer writes about saving land. Check the idea against each of the three accounts.
+sC-A157RV,Farmer: trees. Scientist: trees. Mia: trees.,,,x,The student gives the shared topic three times. Point to the sentence in each account that begins “For me” or “To me.”
+sC-A157RP,Join the patches: close trees shaded out the grass. Close together: 41 pictures of cassowaries.,,,x,The student found both pieces of evidence and switched them. Read each point aloud with its evidence and ask which one it proves.
+sC-A157RE,It supports it because he is a scientist.,,,x,The student trusts the job title in place of the evidence. Ask what the cameras or the test plot showed.
+sC-A157RC,People planted trees. It was muddy and everyone cheered.,,,x,Every fact comes from one account. Have the student label each fact with the writer it came from.
+sC-A157LC,"“Frogs clicked,” “He lifts it,” and “Easy now, little bit.”",,,x,"The first two tell what happens, and nobody says them. Look for the quotation marks in the story and the names in the scene."
+sC-A157LV,The story is right and the other two have mistakes.,,,x,"The student ranks the ways of speaking. Explain that people in many places say “fixing to,” and ask who is listening each time."
+sC-A157J,It tells where.,,,E,Check the ideas on both sides.
+sC-A157L,It shows a surprise.,,,E,Find the object and its location.
+sC-A157O,It connects the two actions.,,,E,Listen for the reaction.
+sC-A157D,"forgot, tell, will go",,,E,Check the helping verbs against each time.
+sC-A157T,"ties, was, came, found",,,E,"Mark yesterday, now and the possible future."
+sC-A157H,Joss stared at the map and winds a scrap around his thumb. He tells Mr. Okoro it is wrong.,,,E,Keep both actions in the stated past.
+sC-A157Y,The teller could either say the lantern had broken nor tell the truth.,,,E,Check both halves of the pair.
+sC-A157A,"Joss tied the ribbon stared at the map, and told Mr. Okoro.",,,F,Find the three things.
+sC-A157B,"When, the lantern blinked out Aunt Delfina asked for the spare.",,,F,Find the whole opening clause.
+sC-A157F,"No Beto, it does not work. Yes we are going back. You can hear me can’t you?",,,F,Mark the pause around each part.
+sC-A157Q,"The scene is At the Trail Gate, with no title mark.",,,F,Mark the whole title so a reader can see where it starts and ends.
+sC-A157Z,cassowarys,,,F,Check both the middle and the ending against the account.
+sC-A157X,I pressed the switch quickly.,,,E,Add something the teller could hear.
+sC-A157W,We won’t cross. And the wide trail.,,,E,Keep both ideas in one whole sentence.
+sC-A157N,They walked.,,,E,"Check that a reader still knows who, what and where."
+sC-A81-quote,Grandpa gave him a rope for the boats.,,,,The student retold the sentence and did not copy it. Point to paragraph 2 and check it word by word.
+sC-A81-infer,"He feels fine, because he “said his day was fine.”",,,,The student took his words as the truth. Read the next sentence in paragraph 4 together.
+sC-A81-compare,Dario’s mother unpacks and sweeps and learns to prune trees.,,,,The student told about one person only. Ask what Dario did with his bag that same night.
+sC-A81-word,"It means broken, because the wind was strong.",,,,The string did not break. Ask what the loops did next and what kind of string lets that happen.
+sC-A81-simile,A truck was driving down the hill.,,,,The student took the comparison as something that happened. Ask what the wind and the truck have in common.
+sC-A81-metaphor,He wants to go sailing at school.,,,,The student saw the boat but not the missing dock. Read the next sentence and ask what drifting looks like at lunch.
+sC-A81-opening,Chapter 1 tells about the plates and the pear trees.,,,,"The details are true, but they do not explain the run inside. Ask what he went in to get."
+sC-A81-turn,"The wind blows, and then it is April and the tree has leaves.",,,,The student named events in order but not how one led to the next. Ask why Inez came to talk to him.
+sC-A81-challenge,He was sad about the move and then he was happy.,,,,The student named feelings but not what he did. Ask for one thing he did in each chapter.
+sC-A81-theme,It is about a boy who ties a tree to a post.,,,,"The student gave the topic, not a lesson. Ask what someone else who moves could learn from Dario."
+sC-A81-summary,Dario saves a tree with a rope. I liked that part best.,,,,The student told one event and an opinion. Ask what was wrong before the storm and what is different after it.
+sC-A82-quote,Flowers are open for one week.,,,,The student took the week from paragraph 2. That week is the wait between two kinds of flower. Reread paragraph 3.
+sC-A82-infer,The rain would be too much water and the seeds would wash away.,,,,The source does not say that. Ask what bees do in heavy rain and how long the flower waits.
+sC-A82-main,Squash bees live in the ground. Many nests are 5 to 10 inches down.,,,,"Both sentences are details about nests. Ask what problem paragraph 2 is about, and then paragraph 3."
+sC-A82-summary,The soil should be 65 degrees. The seeds go less than an inch deep.,,,,The student copied two small facts from the start. Ask what happens in summer and in fall.
+sC-A82-relate,The plow digs up the pumpkins before people can pick them.,,,,The plow comes after the harvest. Ask what is under the field in fall and what comes out in summer.
+sC-A82-intact,It means empty.,,,,"The student guessed from the field that looks empty. Ask what the deep plow does to nests, and then what happens to them with a tool that does not dig so far."
+sC-A82-generation,It means one baby bee.,,,,"The student counted one bee. Reread the next sentence, which speaks of the young bees, and ask how many that could be."
+sC-A82-structure,Source 1 is about pumpkins and Source 2 is about bees.,,,,The student compared topics. Ask what comes first and next in each source.
+sC-A82-sources,a. 1; b. 1; c. 2,,,,Source 1 never names sunflowers. Ask which source lists plants by month.
+sC-A82-solve,"September, because the pumpkins are done. Source 1.",,,,Sunflowers still bloom in September. Run a finger down each month in the chart and look for an empty one.
+sC-A82-story,He is glad that the tree did not fall over.,,,,The student used a different moment. Ask who says that word first in the story and what she does just before it.
+sC-A82-open,I am going to tell you some facts.,,,,No topic is named yet. Ask what the new farmer should understand by the end.
+sC-A82-group,Bees carry pollen. Plows dig 8 inches. Flowers open in the morning. Nests are in the ground.,,,,"The facts are true but mixed. Mark each one P for helps pumpkins or B for helps bees, and then sort."
+sC-A82-develop,Bees are amazing and farmers should love them.,,,,The student gives praise and no facts. Ask what a bee does during the hours a flower is open.
+sC-A82-link,Bees fly. Flowers open. Plows dig. Pumpkins grow.,,,,"The sentences stand alone. Ask how the first one leads to the next, and add that word."
+sC-A82-words,Bees bring the yellow stuff to the flowers with the bump.,,,,"The idea is right and the words are vague. Find the two exact words in Source 1, paragraph 2."
+sC-A82-close,The end. Thank you for reading.,,,,"The piece stops but does not close. Ask what the farmer should remember, and write that."
+sC-A82-evidence,Pumpkin seeds need soil that is about 65 degrees.,,,,The fact is true but does not prove that bees and pumpkins need each other. Ask what it has to do with bees.
