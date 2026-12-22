@@ -205,6 +205,8 @@ def clean_text(s):
     s = s.replace('—', ', ').replace('–', ' to ') if '—' in s else s
     s = re.sub(r'`([^`]*)`', lambda m: '' if re.search(r'[-/._]', m.group(1)) and ' ' not in m.group(1)
                else m.group(1), s)
+    s = re.sub(r'\s*\((?=[^()]*(?:\b(?:and|or)\b|,))(?!(?:and|or)\))(?:\s|[,;]|\b(?:and|or)\b)+\)', '', s)   # it held only file names
+    s = re.sub(r'\(\s+(?:and|or)\s+(?=[^()\s])', '(', s)                       # its first name went, the rest stays
     s = _paren_pass(s)
     s = re.sub(r'\(\s+', '(', ITEM_ID.sub('', s)) if ITEM_ID.search(s) else s
     if SKILL_ID.search(s):
