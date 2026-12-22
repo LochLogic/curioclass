@@ -1280,6 +1280,12 @@ def in_words(i, again=False):
     return '... ' + last if 4 <= len(last.split(' ')) <= 25 else ' '.join(q.split(' ')[:10]).rstrip('.,;:') + ' ...'
 
 
+def one_stop(text, byid):
+    """"Item: [[id]]." with a question that ends its own sentence: the full stop after the mark goes."""
+    return re.sub(r'(\[\[([A-Za-z0-9-]+)\]\])\.(?!\.)', lambda m: m[1] if m[2] in byid and re.search(
+        r'[.?!]\W*$', stem(byid[m[2]])) else m[0], text)
+
+
 COMMENT = re.compile(r'<!--.*?-->', re.S)
 
 
@@ -1288,6 +1294,7 @@ def piece_questions(body, items, student):
     2026-12-22). A student's sheet prints it as the student page does; a teacher's or a story quotes it in a
     sentence. A note to the writers (<!-- [[id]] -->) is left alone."""
     byid = {i['item_id']: i for i in items}
+    body = one_stop(body, byid)
     notes = [m.span() for m in COMMENT.finditer(body)]
 
     def sub(m):
@@ -1306,6 +1313,7 @@ def md(text, items, teacher=False):
     display reveals."""
     byid = {i['item_id']: i for i in items}
     named = set()
+    text = one_stop(text, byid)
     if teacher:
         text = id_lists(text)
 

@@ -142,6 +142,8 @@ def self_test():
     assert lost('Read [[a-1]] and [[steps:a-2]].', '<p>Read How many are left?</p>',
                 {'a-1': {'stem': 'How many are left?'}, 'a-2': {'stem': 'Why?'}}) == []
     assert lost('Read [[a-1]].', '<p>Read.</p>', {'a-1': {'stem': 'How many are left?'}}) == ['a-1']
+    two = {'a-1': {'stem': 'How many?'}, 'a-2': {'stem': 'Draw 3 +'}}
+    assert lesson.one_stop('Item: [[a-1]]. Then [[a-2]]. [[a-1]]...', two) == 'Item: [[a-1]] Then [[a-2]]. [[a-1]]...'
     assert check([]) == 1                             # looking at nothing is a failure
     import front_office                               # noqa: F401
     import front_office_docs as fod

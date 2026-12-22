@@ -97,6 +97,7 @@ def hold(text, items):
         return '\ue000%d\ue001' % (len(kept) - 1)
 
     def part(t, teacher):
+        t = lesson.one_stop(t, items)
         if teacher:
             t = lesson.id_lists(t)
 
