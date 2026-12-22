@@ -27,7 +27,7 @@ B says that sunlight supplies atoms, and it is the main error on all six days. A
 
 ## Supplies and safety
 
-Days 78 and 79 need ten counter sets, each with 8 counters for water and 6 for carbon dioxide. Paper squares in two colors work. Days 77 and 80 use paper response boards. Every other day needs only pencil and paper. No live indicator is used, because its strength has not been fixed for class use.
+Days 78 and 79 need ten counter sets, each with 8 counters for water and 6 for carbon dioxide. Paper squares in two colors work. Make them before day 78. Squares about 1 centimeter wide fit the trays when piled. Days 77 and 80 use paper response boards. Every other day needs only pencil and paper. No live indicator is used, because its strength has not been fixed for class use.
 
 The bean cups from day 72 stay out until day 86. Feel the towel in each Water cup after school, and add about 10 mL of tap water if it is drying. Check on Friday as well, because the cups sit all weekend. Throw out moldy beans in a sealed bag.
 

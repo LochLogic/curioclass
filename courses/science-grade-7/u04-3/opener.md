@@ -21,7 +21,7 @@ Trees store some of their sugar as starch in their wood. While a maple has no le
 
 ## What the records cannot show
 
-A gas sensor shows only the overall change. It cannot show each process. The light and dark readings are real, but no empty tub was measured. The maple table is simplified and gives no amounts. The oxygen count on day 85 uses invented numbers.
+A gas sensor shows only the overall change. It cannot show each process. The light and dark readings are real, but no empty tub was measured. The maple table is simplified and gives no amounts. The oxygen count on day 85 uses invented numbers. On day 75 the foil tube showed no change, but its color test is less exact than the day 84 sensors.
 
 ## Errors to watch
 

@@ -196,7 +196,7 @@ science-grade-7,u04-3,,term,mitochondria,day 85,planned,yes
 science-grade-7,u04-3,,term,stored food,days 83 to 85,planned,yes
 science-grade-7,u04-3,,case,bamboo shoot growth record,"day 81, invented for practice",planned,
 science-grade-7,u04-3,,case,maple sap from leafless trees,"day 83, source to check",planned,
-science-grade-7,u04-3,,case,spinach leaf light and dark gas records,"day 84, invented for practice",planned,
+science-grade-7,u04-3,,case,spinach leaf light and dark gas records,not used: day 84 teaches from the real light and dark records instead,planned,
 science-grade-7,u04-4,,term,synthetic material,day 88,planned,yes
 science-grade-7,u04-4,,term,"processing (change of form, same substance)",day 88,planned,yes
 science-grade-7,u04-4,,term,credible source; bias,days 89 to 90,planned,yes
@@ -431,15 +431,15 @@ science-grade-7,u04-1,,term,dry mass,day 73 compare mass after drying with fresh
 science-grade-7,u04-1,,case,"rose bush inputs, fallen petals and caterpillar matter routes","day 70 response only, invented for practice",planned,
 science-grade-7,u04-1,,case,"yogurt and cow feed, lamp tomato, potato dirt claim, pea water plan, okra mass and nitrogen input","E1 to E6 only, supplied paper cases, keep off practice cards",planned,
 science-grade-7,u04-2,,case,historical willow and dry-soil record,"review of science-grade-5 u02-1 day 18, day 76 comparison, distinct from invented tree data",planned,
-science-grade-7,u04-2,,text,lesson 4 leaf gas series,day 76 printed oxygen record with a separate invented fallback,planned,
+science-grade-7,u04-2,,text,lesson 4 leaf gas series,day 76 printed record of three gases,planned,
 science-grade-7,u04-2,,term,scale bar: a line showing a stated length in the specimen,"review of science-grade-6 u06-2 day 141, day 77",planned,no
 science-grade-7,u04-2,,term,photosynthesis,day 80 connect inputs to rearrangement of matter and storage of energy,planned,yes
-science-grade-7,u04-2,,case,"pondweed indicator, tank oxygen, corn pores, halved carbon dioxide, dry and watered plants, warehouse lettuce","E7 to E12 only, hold all six cases off teaching cards",planned,
+science-grade-7,u04-2,,case,"watercress tubes, mint in a sealed box, corn leaf openings, halved carbon dioxide, dry and watered sunflowers, warehouse lettuce","E7 to E12 only, hold all six cases off teaching cards",planned,
 science-grade-7,u04-3,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u04-4 day 112, day 81 draft",planned,
 science-grade-7,u04-3,,term,sap,"day 83 gloss with the maple record, source to check",planned,yes
 science-grade-7,u04-3,,term,net gas change,day 84 overall change across an interval,planned,yes
 science-grade-7,u04-3,,text,lesson 10 light and dark gas series,"days 84 and 85, separate from the invented spinach comparison",planned,
-science-grade-7,u04-3,,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u03-4 day 62; overlay on the leaf model,planned,
+science-grade-7,u04-3,85,model,cellular respiration and mitochondria overlay on the leaf model,review of science-grade-7 u03-4 day 62; overlay on the leaf model; review of science-grade-7 u03-4 day 62; day cell and night cell,written,
 science-grade-7,u04-3,,case,"cactus growth, birch sap, dark geranium and midnight potato leaf","E13 to E16 only, separate from bamboo draft, invented for practice",planned,
 science-grade-7,u04-3,,case,"illuminated pondweed, vessels without plants and darkness","day 82 item 1 only, invented for practice",planned,
 science-grade-7,u04-4,,case,sprouting beans and empty control with blue starting indicators,"days 86 and 87, invented for practice, separate from observed cups",planned,
@@ -707,8 +707,8 @@ science-grade-7,u04-1,74,model,"input table: which glucose atoms water, carbon d
 science-grade-7,u04-1,74,case,nitrogen gas alone as the input for glucose,exit only; not named earlier in the section,written,
 science-grade-7,u03-5,67,case,"bread dough mass records, a sugar-to-ethanol draft model and a marked-carbon yeast tank","invented for practice, day 67 course check; repaired on day 68",written,
 science-grade-7,u03-5,67,model,"yeast cell with oxygen in, carbon dioxide and water out, and energy apart from matter",review of science-grade-7 u03-5 day 63; new cell,written,
-science-grade-7,u03-5,67,case,"kitchen fat and powder changes compared by their property records","invented for practice, day 67 course check",written,
-science-grade-7,u03-5,67,case,"dough warmer readings kept between 26 and 30 degrees Celsius","invented for practice, day 67 course check",written,
+science-grade-7,u03-5,67,case,kitchen fat and powder changes compared by their property records,"invented for practice, day 67 course check",written,
+science-grade-7,u03-5,67,case,dough warmer readings kept between 26 and 30 degrees Celsius,"invented for practice, day 67 course check",written,
 science-grade-7,u03-5,68,case,crickets and dry food in a sealed tank,"invented for practice, day 68 exit only",written,
 science-grade-7,u03-5,68,case,methane burning draft with one water missing; a growing puppy,"invented for practice, day 68 practice",written,
 science-grade-7,u04-2,75,term,indicator: a liquid whose color changes with the carbon dioxide in it,"key: purple less than air, red the same, yellow more",written,yes
@@ -730,3 +730,14 @@ science-grade-7,u04-2,79,case,"two sunflowers: strong sun and dry soil, half-day
 science-grade-7,u04-2,80,term,photosynthesis: a plant uses energy from light to turn carbon dioxide and water into sugar and oxygen,no equation,written,yes
 science-grade-7,u04-2,80,case,ivy plant with almost no carbon dioxide around it,invented; Warm-up,written,
 science-grade-7,u04-2,80,case,lettuce grown in a warehouse with lamp light,invented; exit only,written,
+science-grade-7,u04-3,81,skill,"claim, evidence and reason in one explanation",review of science-grade-6 u04-4 day 112; three spoken lines on an open cup,written,
+science-grade-7,u04-3,81,case,"bamboo plant in a sunny garden, with no numbers, explained from folder records",invented for practice,written,
+science-grade-7,u04-3,81,case,"cactus in a pot for two years: 40 g of dry mass gained, 1 g of soil lost","invented; exit only, used again in the day 83 first group",written,
+science-grade-7,u04-3,82,case,"pondweed in three vessels: planted in light, empty in light, planted in the dark",unit assessment item 1 only; gases in the dark vessel are printed as not recorded,written,
+science-grade-7,u04-3,83,term,sap: the watery liquid that moves inside a tree,taught in Partners and printed,written,yes
+science-grade-7,u04-3,83,case,"sugar maple wood starch and sap in July, October, March and May","words only, simplified from extension sources",written,
+science-grade-7,u04-3,83,case,birch tree with sugary sap before its leaves,exit only,written,
+science-grade-7,u04-3,84,case,"dandelion leaves in a closed tub in the dark, real sensor readings",lesson 10 handout; set beside the day 76 light record,written,
+science-grade-7,u04-3,84,case,geranium leaf in a closed box with the light unknown,invented; exit only,written,
+science-grade-7,u04-3,85,model,"oxygen count for a leaf: made 10 and used 2 in light, made 0 and used 2 in the dark",invented numbers; shows why a sensor reads only the overall change,written,
+science-grade-7,u04-3,85,case,potato leaf cell at midnight,exit only,written,
