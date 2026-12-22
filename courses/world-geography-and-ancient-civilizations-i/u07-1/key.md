@@ -45,7 +45,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Three accounts of Abraham.** Card 1, Jewish people, and Christians too. Abraham receives God’s promise for his family. Card 2, Christians. People who belong to Christ count as Abraham’s family. Card 3, Muslims. Abraham gave himself to God and did not worship statues or many gods. The full verse of Card 3 also says that Abraham was “not a Jew, nor yet a Christian.” Christian and Jewish readers understand him in their own ways. If a student asks, say that each community tells its own account.
 
-**Places and dates.** At about 850 BCE the shore has Israel and Judah. At about 150 CE it is called Palestine, the name Rome gave the province in the 130s CE.
+**Places and dates.** At about 850 BCE the shore has Israel and Judah. At about 150 CE it is called Palestine. After the Jewish revolt of 132 to 136 CE, Rome made Judea part of a province named Syria-Palaestina.
 
 **Two journeys.** Ur to Haran to Canaan, then Jacob’s family to Egypt, then Moses and the Israelites out of Egypt. No route or date is known from things found in the ground.
 
