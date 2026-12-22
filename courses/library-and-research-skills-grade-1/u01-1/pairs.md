@@ -1,0 +1,15 @@
+---
+piece: blank
+course: library-and-research-skills-grade-1
+unit: 1.1
+version: draft
+credit: Curio Class
+teacher_note: Cut apart. Hand out one row per round.
+---
+# Know · Wonder
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" style="width:100%;max-width:6in;height:auto" role="img" aria-label="Fact and question"><g stroke="#17384a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="396" height="146" rx="3" fill="white"/><g transform="translate(0 0) scale(1)"></g><path d="M200 2V148" fill="none"/><g transform="translate(200 0) scale(1)"></g></g></svg></div>
+
+Know · Wonder
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="400" height="150" viewBox="0 0 400 150" style="width:100%;max-width:6in;height:auto" role="img" aria-label="Second fact and question"><g stroke="#17384a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="396" height="146" rx="3" fill="white"/><g transform="translate(0 0) scale(1)"></g><path d="M200 2V148" fill="none"/><g transform="translate(200 0) scale(1)"></g></g></svg></div>

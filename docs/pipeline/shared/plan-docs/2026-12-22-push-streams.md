@@ -48,6 +48,10 @@ and questions for Lemay.
 10. **Not yours to do:** building or reshaping a tool, making a course public, sending anything outside, spending, account settings,
     changing a standard or a progression row, the pages of math grade 2 unit 1, lowering a check, restarting a Codex lane.
     Write such a need in your state note and go on.
+11. **One gate at a time per stream, through the shared queue** (three slots for the whole PC, which was full at 13:35):
+    `python -X utf8 S:/CurioClass/_scratch/push-2026-12-22/gate_slot.py python -X utf8 scripts/gate.py --course <course>`. Run it in the
+    background, since waiting counts against a timeout. Use it for full builds too. While fixing, run the narrow check; run the
+    course gate once, when the piece is done.
 
 ## What stays parked from later.csv
 

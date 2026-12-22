@@ -8,7 +8,7 @@ s01-E1,"Ask, find, reflect, share.",,,E,Reflects before sharing.
 s01-E2,"I wonder, the mitten is red.",,,A,Only reports a color.
 s01-E3,Tray picture with “The bean is on a tray.”,,,C,Tray alone says nothing about the inside.
 s01-E3,Ball alone labeled “red.”,,,C,Color alone does not explain the stop.
-s01-P6-1,That's nice.,,,D,Reaction alone conveys no detail.
+s01-P6-1,That's nice.,,,D,"Praise alone gives no learned detail, even with a point. Model one during Listen again."
 s01-P1-1,It curves.,,,A,Repeats the notice without asking.
 s01-P2-1,A seed is in the scoop.,,,A,States what is visible.
 s01-P2-2,It's stuck.,,,A,Repeats the problem.
@@ -21,3 +21,139 @@ s01-P3-2,There's a star.,,,A,Names only the decoration.
 s01-P4-1,It is wet.,,,A,Names what is visible.
 s01-P4-2,It's curly.,,,A,Describes it.
 s01-P6-2,At the very top of the hat.,,,C,Shows the tip instead of the tucked end.
+s02-X7,Tugs at the middle of the edge.,,,L,Lift just one page at either free corner and lay it over gently.
+s02-X8,Fact book.,,,B,Accept story book or any indication of a made-up story.
+s02-X9,Points at the fork.,,,D,Indicate only the comb box in either layout.
+s02-P10-1,Shows only the puddle page.,,,H,Indicate any detail on each open spread. Keep both first ticks and note later looks separately. Unscored.
+s02-P10-2,Draws only the boots.,,,I,Any answering fact from the water page with a picture or dictated label. Accept one word. Ignore penmanship. Unscored.
+s02-X10,Arrow toward high right.,,,M,"Arrow from the drop along the path toward low left, any length. Let the child indicate an ambiguous tip."
+s02-E1,Leaf book when star is named.,,,A,"Use the spoken bin, star or leaf. Either title from that bin meets. Front placement selects the book for the next turn."
+s02-E2,Fact for Suri.,,,B,Judge only the actual book. Story for Suri's Snail Shell. Fact for A Land Snail's Shell. Accept equivalent signs or words.
+s02-E2,Story for the shell explanation.,,,J,Judge only the actual book. Story for Suri's Snail Shell. Fact for A Land Snail's Shell. Accept equivalent signs or words.
+s02-E3,Points to Suri instead.,,,C,"Select A Land Snail's Shell on either side, independently of the earlier answer."
+s02-E4,Leaf spine to star bin.,,,D,"Match the actual spine to its bin, even after a fetch miss."
+s02-E5,Tell and reassure only.,,,E,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order."
+s02-E5,Close and reassure only.,,,F,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order."
+s02-E5,Close and tell only.,,,G,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order."
+s02-E5,"Tell, close, reassure.",,,K,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order."
+s02-X12,Tell and reassure only.,,,E,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order. Accept actions, speech or an aid. Give feedback after all waves."
+s02-X12,Close and reassure only.,,,F,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order. Accept actions, speech or an aid. Give feedback after all waves."
+s02-X12,Close and tell only.,,,G,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order. Accept actions, speech or an aid. Give feedback after all waves."
+s02-X12,"Tell, close, reassure.",,,K,"Close, tell a trusted adult, then adult reassurance without blame. For omissions mark only the first missing step. Use K only if all three are present out of order. Accept actions, speech or an aid. Give feedback after all waves."
+s02-P8-1,Touches share.,,,x,Chooses a different step.
+s02-P8-2,Names an unrelated book.,,,x,The source must match the class experience.
+s02-P9-1,The can tipped.,,,x,States a notice instead of asking.
+s02-P10-3,Points to umbrella.,,,A,Chooses a different sign.
+s02-P10-4,Shows the puddle page.,,,x,That page does not give the names.
+s02-P10-5,Points to the boots.,,,C,A name for boots does not explain the rain.
+s02-P12-1,Points to the bow instead.,,,C,The story shows a handle but its words describe dancing and bowing.
+s02-P12-2,Chooses the singing pocket alone.,,,C,Singing does not explain button placement.
+s02-P7-1,I keep it forever.,,,x,The next reader cannot get the book.
+sC-E1,"Ask, share, find, reflect.",,,B,Tells before looking for a finding.
+sC-E1,"Ask, find, reflect, share.",,,E,Thinks back before sharing.
+sC-E2,There is a door.,,,A,Names a detail without seeking information.
+sC-E2,Where is my pencil?,,,x,A question unrelated to this scene. Redirect attention to the picture.
+sC-P14-1,Share.,,,B,Tries to tell before finding.
+sC-P14-2,I see the tent too.,,,A,Adds agreement without a question.
+sC-X14-1,"Share, ask, find, reflect.",,,B,Leads with sharing.
+sC-X14-1,"Ask, find, share.",,,E,Leaves out looking back.
+sC-X14-2,The star moved.,,,A,Reports the difference.
+sC-X14-2,What is a table?,,,x,Unrelated to the change. Bring the pictures together again.
+sC-E3,It lifts water.,,,F,Heard the water detail instead of the food.
+sC-E3,It eats bananas.,,,G,Names food absent from this reading.
+sC-E4,Its skin is gray.,,,A,Reports a detail.
+sC-E4,Where is my hat?,,,x,Off topic.
+sC-E5,Takes a book from pear.,,,H,Misses the named sign.
+sC-E6,Wagon Wishes is a fact book.,,,I,Treats the wish to fly as a fact.
+sC-E6,A Closer Look is a story.,,,J,Misses the description supported by the side view.
+sC-E7,Points to Wagon Wishes.,,,C,The wish gives no stripe location. Only A Closer Look shows where it runs.
+sC-E8,Puts a pear spine at crown.,,,D,Follows the earlier spoken name instead of the spine.
+sC-E8,Puts a crown spine at pear.,,,D,Marks differ.
+sC-X29-1,To keep bugs away.,,,F,Gives the reason for the mud.
+sC-X29-1,To say hello.,,,G,Adds an idea outside the passage.
+sC-X29-2,There are flowers in it.,,,A,Describes the scene.
+sC-X29-2,Who took the bus?,,,x,Unrelated question.
+sC-X29-3,Fetches from ladder.,,,H,Misses clock.
+sC-X29-4,Calls Fan in Flight a fact book.,,,I,Treats the wish as a report.
+sC-X29-4,Calls Folding a Fan a story.,,,J,Misses the demonstrated folds.
+sC-X29-5,Selects Fan in Flight.,,,C,The tale gives no directions.
+sC-X29-6,Returns clock to ladder.,,,D,Spine and sign differ.
+sC-X29-6,Returns ladder to clock.,,,D,Returns by spoken name after a fetch miss.
+sC-X30-1,We talked about rain.,,,A,Recalls a topic without a question.
+sC-X30-1,I liked that picture.,,,x,Gives a preference only.
+sC-X30-2,I liked the tree.,,,x,Names a topic instead of a step.
+s03-X15,It lives in a valley.,,,A,Gives another detail from this reading.
+s03-X15,Wildflowers.,,,B,Not in this reading.
+s03-X16,It swims.,,,A,Gives another detail from this reading.
+s03-X16,It’s round.,,,B,Not in this reading.
+s03-P17-1,Tail labeled fluffy tail.,,,A,Gives another detail from this reading.
+s03-P17-1,Carrot labeled carrot.,,,B,Not in this reading.
+s03-X17,Brown fur alone.,,,A,Gives another detail from this reading.
+s03-X17,A bed.,,,B,Not in this reading.
+s03-E1,It naps in a tree.,,,A,Gives another detail from this reading.
+s03-E1,It eats carrots.,,,B,Not in this reading.
+s03-X19,Surfacing for air alone.,,,A,Gives another detail from this reading.
+s03-X19,A fish as food.,,,B,Not in this reading.
+s03-P15-1,Moves the sail bin.,,,x,"Slide the boot bin toward the reader, wherever it sits."
+s03-P15-2,It goes into a burrow.,,,A,Listen for wildflowers in the second sentence. Accept flowers or a clear equivalent.
+s03-P15-2,I think it eats beans.,,,B,Listen for wildflowers in the second sentence. Accept flowers or a clear equivalent.
+s03-P15-3,Which flowers does it eat?,,,A,"Accept a question about the place the tortoise goes, including a clear fragment."
+s03-P16-1,Returns the drum book to the cloud bin.,,,x,"Match the spine picture to the bin. Cloud for Rain on the Ground, drum for Milo's Rain Walk."
+s03-P16-2,I like that box.,,,x,Accept naming or pointing between the matching spine and bin pictures.
+s03-P16-3,Just guess again.,,,B,Use the words in the giraffe book. Accept a request to read or hear it again.
+s03-P16-4,It has patches.,,,A,Accept fruit or a phrase about eating fruit.
+s03-P16-4,Beans.,,,B,Accept fruit or a phrase about eating fruit.
+s03-P16-5,It has stripes.,,,A,Accept grass or the tips of grass.
+s03-P16-6,It packs in mud.,,,A,Accept water plants or an equivalent description.
+s03-P16-6,It eats sticks.,,,B,Accept water plants or an equivalent description.
+s03-P17-2,Touches the sharing hands.,,,x,Indicate the ask bubble.
+s03-P17-3,Touches the question bubble.,,,x,Indicate the find picture.
+s03-P17-4,Chooses only a fluffy tail.,,,A,"Before reading, mime eating to show the kind of answer. After listening, look for clover in the first sketch. No extra oral retell."
+s03-P17-4,Chooses a carrot.,,,B,"Before reading, mime eating to show the kind of answer. After listening, look for clover in the first sketch. No extra oral retell."
+s03-P17-5,It has a fluffy tail.,,,A,Accept the child's own label or short dictation describing the food picture. Record the words as given.
+s03-P17-5,It eats carrots.,,,B,Accept the child's own label or short dictation describing the food picture. Record the words as given.
+s03-P19-1,Mentions a carrot absent from the picture and caption.,,,B,Accept a detail the partner actually conveyed in words or pictures. Check the match separately from accuracy.
+s03-P19-2,Points only to the animal without choosing a step.,,,x,Accept any one self-selected step by name or point.
+s03-P19-3,I like rabbits.,,,x,"Accept any specific change in asking, finding, sharing or thinking back."
+s03-P19-4,It has brown fur.,,,A,Accept under a bush or equivalent brush. Use this to revisit the earlier slip only.
+s03-P19-4,In a bed.,,,B,Accept under a bush or equivalent brush. Use this to revisit the earlier slip only.
+s03-P19-5,It goes into its burrow.,,,A,"Accept the second sentence, flowers or wildflowers."
+s03-P19-6,Beans.,,,B,Accept fruit after the replay. Set aside the bean guess.
+s04-X20,It wants a crown.,,,A,Any visible fact. A bare touch alone leaves the claim unclear.
+s04-X21,Points to Ari Gil.,,,C,Tess Wu. Accept either part of the name.
+s04-X21,Points to One Leaf.,,,D,Tess Wu. Accept either part of the name.
+s04-X22,Ray Kim.,,,C,"Pia Sol. Accept either distinctive name part spoken or signed, including recognizable approximations."
+s04-X22,In Bloom.,,,D,"Pia Sol. Accept either distinctive name part spoken or signed, including recognizable approximations."
+s04-X23,Squirrel carrying a lunch box.,,,A,"Read drawing and caption together against the chosen flap. Accept any supported living detail or identified part. Ignore spelling, placement and drawing skill."
+s04-X23,Beetle wearing boots.,,,A,"Read drawing and caption together against the chosen flap. Accept any supported living detail or identified part. Ignore spelling, placement and drawing skill."
+s04-X23,Worm pulling a wagon.,,,A,"Read drawing and caption together against the chosen flap. Accept any supported living detail or identified part. Ignore spelling, placement and drawing skill."
+s04-X24,Points to bark when the speaker explained only the beetle.,,,B,Accept a point or words distinguishing the detail the assigned speaker explained. Switch the key with the explanation. A whole-page point needs clarification.
+s04-E1,The ant wants a ride.,,,A,"Accept any visible finding on the assigned panel, including a clear point. Voice only the indicated detail."
+s04-E1,The slug is looking for its lost hat.,,,A,"Accept any visible finding on the assigned panel, including a clear point. Voice only the indicated detail."
+s04-E2,"Luz saw the spider, when only Eli shared the spider and Luz shared the ant.",,,B,"Match either friend’s actual contribution, even if imagined. Accept a unique detail alone or a speaker and matching point. If both said it, accept either."
+s04-E3,Points to Jo Lin.,,,C,Mel Paz. Accept an independent point on Mel or Paz.
+s04-E3,Points to After the Rain.,,,D,Mel Paz. Accept an independent point on Mel or Paz.
+s04-X26a,It wants to play.,,,A,Any visible detail of the fox scene by word or point.
+s04-X26b,Reports the puddle when the partner showed only the raised foot.,,,B,Compare the listener choice with the actual detail the speaker showed before covering it.
+s04-X26c,Points to Sol Dee.,,,C,Sol Dee made the pictures. Either part of Kim Kay identifies the writer.
+s04-X26c,Points to A Shell.,,,D,A Shell names the book. Kim Kay wrote the words.
+s04-P20-1,Long legs.,,,x,Signal at the second sentence and accept tall grass in the retelling.
+s04-P20-2,It wishes for cake.,,,A,Accept any supported detail offered for the group replay.
+s04-P20-3,Sam showed the stone.,,,B,"Match Sam’s point to the tail, including its bend."
+s04-P21-1,The growing guide is a story book.,,,x,Use the purpose line. The two guides teach and the dancing adventure is pretend.
+s04-P21-3,Bo wrote that.,,,C,Trace the bend to the picture and Lia Day’s credit while tracking together.
+s04-P22-1,There is a bump.,,,x,Accept a genuine question sparked by any part of the scene.
+s04-P22-2,"The knot, when that friend showed the wing.",,,B,Match the pointing speaker to the shared detail as the trio replays the turn.
+s04-P22-3,Nia Fox.,,,C,Trace the wing together to Ed May’s picture credit. The sentence does not describe it.
+s04-P23-1,Shows sharing first.,,,x,Accept a search motion for find.
+s04-P23-2,The Tree Boat.,,,x,Either guide offers evidence. The sailing story offers an imagined trip.
+s04-P23-3,The tree looking for a hat.,,,A,Point to a living thing the page shows near the tree or signal at the moth sentence.
+s04-P24-1,I can tell my own story without listening.,,,x,Accept a reply that shows what became clearer or what still needs explaining.
+s04-P26-1,Indicates only the animal in the drawing.,,,x,The animal alone does not identify a step the child did well.
+s04-P26-2,Names a favorite animal without a change.,,,x,Accept any intended change to a step.
+s04-P24-2,Matches the drawing to a different book with no supporting detail.,,,x,Accept the source panel for the child’s own drawing. Check the saved cover and caption if unclear.
+s04-P21-3,At Our Tree.,,,D,The book title does not name the artist. Trace the bend to Lia Day.
+sC-P29-1,It has a handle.,,,F,Gives a feature instead of an action.
+sC-P30-1,Bo Lee.,,,x,Points to the writer instead of the illustrator.
+sC-P29-1,It sang.,,,G,Adds an action absent from the reading.
+s04-P21-2,,,,x,Reread the covered sentence. Check who supplied the bend on the next question. Bo there is C and the book title is D.
