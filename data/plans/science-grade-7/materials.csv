@@ -92,7 +92,7 @@ Wax case,41,41,section folder,student,wax.md. Assessment only. Read verbatim.
 Test strip,41,41,section folder,student,test.md. Hold separately until predictions are recorded.
 Cooling model comparison,41,41,section folder,room,key-model.md. Keep private until the five-minute comparison. Display with pens down.
 Practical scoring sheet,41,41,section folder,student,key-practical.md. Teacher only.
-Private repair slip,41,41,section folder,student,feedback.md. Return privately after final marking.
+Private repair slip,41,41 42,section folder,student,feedback.md. Return privately after final marking.
 Unit 3 readiness,41,41,section folder,student,next.md. Collect for unit 3. Do not repeat on day 42.
 Unit 3 readiness notes,41,41 43,section folder,room,key-next.md. Three private copies for 30 students.
 Glove card,25,25 26,section folder,student,glove.md. Exit only on first use. Issue with half slip. Return the same copy with feedback the next day.
