@@ -17,6 +17,6 @@ This sheet is for the teacher. Keep it in the teacher folder. Sheet 1 is for exi
 - **0** means not yet shown.
 - A blank means there is no evidence yet.
 
-Write an error letter beside a 1 or a 0. Reading aloud, large print or a scribe does not lower a mark. Write H beside a mark if the student had help with the math.
+Write an error letter beside a 1 or a 0. Reading aloud, large print or a scribe does not lower a mark. Write "help" beside a mark if the student had help with the math.
 
 After day 7, circle only what is not shown. After day 8, write the final marks. A circled reason can earn a new mark from the day 8 rewrite. A short answer keeps its day 7 mark, because the key was on the board.
