@@ -3,18 +3,18 @@ piece: blank
 course: world-history-i
 unit: 3.4
 version: draft, sources checked 2026-11-15
-credit: Sources A, B and H are public domain; the fact cards are ours; rights, citations and links in data/plans/world-history-i/sources.csv.
+credit: Sources A, B, H and L are public domain (the English of L is our translation); the fact cards are ours; rights, citations and links in data/plans/world-history-i/sources.csv.
 ---
 # Days 42 to 44 sources, option a: Ghana, Mali and Songhai
 
 Keep this sheet in your folder until day 46; the option b and d sheets are there for links to other regions. Ibn
-Battuta was an outsider writing for readers at home. This sheet uses excerpts and credited paraphrases.
+Battuta was an outsider writing for readers at home; Source L is a griot's telling. This sheet uses excerpts and credited paraphrases.
 In your own writing, name people as people.
 
 **Their own histories.** The peoples of Mali kept their own history. Griots (jeliw) still sing the epic of Sundiata;
 UNESCO lists the Sosso-Bala, the balafon kept by the Kouyate griots of Niagassola, as their heritage. Timbuktu's
 scholars later wrote chronicles, among them the Tarikh al-Sudan, and Timbuktu's families still keep libraries of
-manuscripts today. Read the credited Mande keeper’s account supplied with this sheet alongside Source H.
+manuscripts today. Read Source L, a griot's account, beside Source H.
 What does the keeper preserve about a ruler? What could Ibn Battuta observe as a visitor, and what reaches him through someone else?
 
 **Fact card (ours).** Ghana (Wagadu), founded by Soninke people, traded gold north across the Sahara and was named
@@ -50,9 +50,9 @@ The sultan was Mansa Sulayman, Musa's brother.
 > He takes nothing but pieces of salt and glass ornaments, which the people call beads, and some aromatic goods.
 
 Ibn Battuta reports that village women brought travelers grain, milk, chickens, fruit and beans
-(Gibb translation, paraphrased).
+and that the traveler bought what he wanted (Gibb translation, paraphrased).
 
-Gloss: *provisions*, food for the journey; *aromatic goods*, spices and perfumes; *millet*, a grain.
+Gloss: *provisions*, food for the journey; *aromatic goods*, spices and perfumes.
 
 **Source H. Ibn Battuta, the poets at the sultan's festival, 1352 to 1353.** Same book and translation, pp. 323 to
 335. Public domain.
@@ -65,3 +65,17 @@ Gloss: *provisions*, food for the journey; *aromatic goods*, spices and perfumes
 
 Gloss: *thrush*, a songbird; *sermonizing*, giving moral advice; *pempi*, the royal platform in Source A. These were
 griots (jeliw), who kept Mali's history in words; Ibn Battuta called their dress "ridiculous", a visitor's judgment.
+
+**Source L. Kandé Kanoté, a griot, tells of Sundiata as king.** Kandé Kanoté, a Khassonke griot (the Khassonke are a
+Mande-speaking people), told the story of Sundiata at Nioro, in today's Mali, to Franz de Zeltner, a French collector on missions for the
+French government and its colony, between 1904 and 1912. Zeltner worked through an interpreter and wrote it down only in French; he says the
+griot first gave a shortened version, then, when pressed, the full one printed here. From *Contes du Sénégal et du Niger* (Paris, 1913), p. 33. Public domain; our
+translation.
+
+> So Soundiata is king of the Manding. The day he enters the village, he has a big hole dug, has it filled with water,
+> throws seventeen measures of gold into it, and says to the griots: "Now take as much of it as you want." Every month
+> he did the same thing.
+
+Gloss: *Soundiata*, Sundiata Keita; *the Manding*, the Mali heartland. Limit: this was told more than 600 years after
+Sundiata's time. It shows what a griot's tradition, learned and passed on by skilled keepers, kept about a generous king; it is
+not a record made that day.

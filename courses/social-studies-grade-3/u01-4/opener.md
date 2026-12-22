@@ -46,4 +46,4 @@ Draw a rough region outline on the board, write the key on paper, use the town m
 
 ## Preparing the fresh copies
 
-Use the five-region key for day 11, remove it and the bank on day 12, then supply the assigned version and key on day 13, with the US political map in view. Use the Fenmark drawing notes in the teacher key (key-exits-11-15.md) for day 14. The photograph and map for Hillford show the same crossing.
+Use the five-region key for day 11, remove it and the bank on day 12, then supply the assigned version and key on day 13, with the US political map in view. Day 14's Fenmark Panel is printed on its slips (blank-exit-day14). No printer: draw it from the notes in the teacher key (key-exits-11-15.md). The photograph and map for Hillford show the same crossing.

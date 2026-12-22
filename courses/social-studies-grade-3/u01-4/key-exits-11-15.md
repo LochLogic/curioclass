@@ -63,7 +63,7 @@ Teacher only. Read every child’s own response after collection. Include the ma
 
 Teacher example, not shown to children: Massachusetts touches New Hampshire, Vermont, New York, Connecticut and Rhode Island (source 12B).
 
-Drawing notes for the Fenmark Panel (for whoever prints it): A is land that sticks out into the water; B is water that curves into the land; C is a row of brown triangles; D is a wavy blue line. The key says brown triangles are mountains, a wavy blue line is a river, a cape is land that sticks out into water and a bay is water that curves into the land. Print the letters, the drawing and the key on the child's panel. Do not print which kind each letter is.
+The Fenmark Panel is printed on the day 14 slips (blank-exit-day14) in black and white: the triangles and the wavy line stand for the brown and blue ones. No printer: draw it from these notes. A is land that sticks out into the water; B is water that curves into the land; C is a row of brown triangles; D is a wavy blue line. The key says brown triangles are mountains, a wavy blue line is a river, a cape is land that sticks out into water and a bay is water that curves into the land. Print the letters, the drawing and the key on the child's panel. Do not print which kind each letter is.
 
 ## Practice card keys (teacher only)
 
