@@ -3514,8 +3514,10 @@ def build_piece(p, items, wrongs, errors):
 
     def asked(i):
         return facts_list(i)[0] + '.' if facts_list(i) else stacked(stem(i))
+    at = {i['item_id']: k + 1 for k, i in enumerate(rs)}     # a check names its question by the number printed below
+    lead = REF.sub(lambda m: 'Question %d is below.' % at[m[1]] if m[1] in at else m[0], section(body, 'Student') or '')
     sb = '<h1>%s</h1><p>Name ______________________ Date __________</p>%s%s%s' % (
-        html.escape(title), mdh(section(body, 'Student') or ''), ''.join(
+        html.escape(title), mdh(lead), ''.join(
             '<p>%d. %s</p>%s%s' % (k + 1, asked(i), figure(fig_view(i['figure'], 'student'), 0.5) if i.get('figure') else '', room(i))
             for k, i in enumerate(rs)), foot)
     put(out / (name + '-student.html'), page(title, sb, 'student'), encoding='utf-8')
