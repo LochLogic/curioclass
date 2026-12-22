@@ -560,3 +560,10 @@ from_day,to_day,what,where,minutes,error,note
 142,143,s10-X142,Warm-up,1,,Read after class. Hand back at the start of unit 11.
 142,143,s10-X142b,Warm-up,0,,Read after class. Hand back at the start of unit 11.
 136,142,s10-M136,Return,0,D,The teacher keeps the map for day 141. Hand back the score on day 142.
+86,87,s07-P86-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+87,88,s07-P87-2,own,0,,"Written feedback, returned with the exit. No class time of its own."
+88,89,s07-P88-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+89,90,s07-P89-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+90,91,s07-P90-2,own,0,,"Written feedback, returned with the exit. No class time of its own."
+91,92,s07-P91-3,own,0,,"Written feedback, returned with the exit. No class time of its own."
+92,93,s07-P92-3,own,0,,"Written feedback, returned with the exit. No class time of its own."

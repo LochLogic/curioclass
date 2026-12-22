@@ -25,9 +25,13 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P86-2** Genesis 12 helps, because it tells about the promise. The stone names David’s family and a war. It does not mention Abraham or his trip. Accept any true reason, such as the date of the stone. (M L)
 
+**s07-P86-3** An arrow that starts in the south, at the bottom, and points north to the sea at the top.
+
 **s07-X87** Babylon destroyed the first temple. Later, Rome destroyed the second temple. Accept the years 586 BCE and 70 CE as extra. Score two parts, the order and the temples. A line that only turns the order around earns the first part. (C)
 
 **s07-P87-1** No. The stone names the House of David, so it supports a ruling family. It does not give the size of the kingdom. Accept partly right, if the student says that the stone supports a family but not the size. (L)
+
+**s07-P87-2** 586 BCE. BCE numbers get smaller as time moves toward CE.
 
 **s07-X88** A ruler must keep the same law as everyone. The person who is robbed has worth, so stealing from them is wrong. Accept that a ruler answers for doing wrong, or that kings had to study the law. Accept worth told as made in God’s image or as a neighbor to love. (D W)
 
@@ -35,11 +39,15 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-P88-2** I would need a record of what the king really did, such as an account from someone who saw him. Accept any source about his actions. (L)
 
+**s07-P88-3** Osiris, who was believed to judge the dead. Accept any Egyptian god from Unit 5 with a fitting belief.
+
 **s07-X89** People already learned and gathered in synagogues before 70 CE. After the loss, rabbis still studied and taught. So Jewish learning did not end with the temple. Score two parts, use of both notes and what went on. Copying both notes without saying what went on earns the first part only. (E N)
 
 **s07-P89-1** They passed on the law by teaching it, and they had people say prayers each day in place of the offerings. For Account 1, accept that their teachings were gathered in the Mishnah. Accept any words that mean the same. A line copied word for word from an account earns no credit. (E)
 
 **s07-P89-2** The Middle East and North Africa, and North America. It cannot tell how often people go to services. Accept any thing that the question did not ask, such as what each person believes or how a family keeps a holiday. (AG)
+
+**s07-P89-3** People grew some of their food. People still fished or stored food. Accept any true change and any true thing that stayed.
 
 ## Sheets
 
