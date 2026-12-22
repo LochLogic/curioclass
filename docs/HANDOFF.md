@@ -140,10 +140,10 @@ The working plan is [pipeline/shared/plan-docs/2026-12-22-forward-plan.md](pipel
 (approved by Cory, 2026-12-21): its job queue, working rules and stop signs. Every course still runs by
 [COURSE-RUN.md](COURSE-RUN.md), lowest grade first.
 
-1. **At the Claude reset (2026-12-22, 13:00 MST):** start jobs J1 to J6 and the tools study. Check `gh pr list` first:
-   seven lane pull requests had merge conflicts on 2026-12-21, and the two held ones (ELD #1581, ELA #1652) still
-   had auto-merge on.
-2. **When kit 21 (J6) is in:** one pilot section each in science 7 and World Geography I, then widen. ELA 6 waits for
+1. **At the Claude reset (2026-12-22, 13:00 MST):** start the jobs by hand from
+   [their briefs](pipeline/shared/plan-docs/2026-12-22-job-briefs.md) ("Start order"). Seven lane pull requests have
+   merge conflicts; auto-merge is off on the two held ones (ELD #1581, ELA #1652).
+2. **Kit 21 is written** (pipeline/kit/voice.txt, `scripts/kit21.py`)**:** one pilot section each in science 7 and World Geography I, then widen. ELA 6 waits for
    the ELA lane to land; math 4 waits for the math lane to land and grade 3 to close.
 3. **Beside the writing:** the backlog's course fixes, one pass per course (later.csv L216, L217).
 4. **At the second pool:** close open work, write the one-page result, bring Cory the tools study.

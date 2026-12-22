@@ -49,6 +49,7 @@ data/plans/*.csv,source,lead,rows.py check,cross-course plan tables
 data/plans/README.md,source,lead,,plan table formats
 data/plans/instrument-demand.csv,generated-committed,scripts/instruments.py,instruments.py check,who asks for which instrument: course and lead skill and days
 data/plans/instrument-gaps.csv,generated-committed,scripts/instruments.py,instruments.py check,units whose tool asks look incomplete and why
+data/plans/*/hard-to-see.csv,source,course runs,kit21.py check,the hardest thing to picture in each day written under kit 21 (one row a day; never names a tool)
 data/plans/*/tool-asks.csv,source,course runs,instruments.py check,a tool a course needs that data/instruments.csv does not list yet (one row each)
 data/plans/*/day-marks.csv,generated-committed,scripts/day_version.py,index.py --status,what each day was built from at its last read (upstream hash; review change 6)
 data/plans/*/item-reads.csv,generated-committed,scripts/keyread.py,keyread.py status,each check item as it stood at its last blind read

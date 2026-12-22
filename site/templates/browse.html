@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% from "macros.html" import card, chip, crumbs %}
 {% block title %}{{ title }}: free interactive tools{% if subtitle %} {{ subtitle }}{% endif %} · Curio Class{% endblock %}
-{% block description %}{{ count }} interactive tools for {{ title | lower }}{% if subtitle %} {{ subtitle }}{% endif %}. Free, no sign-up, works offline.{% endblock %}
+{% block description %}Interactive tools for {{ title | lower }}{% if subtitle %} {{ subtitle }}{% endif %}: {{ count }}. Free, no sign-up, works offline.{% endblock %}
 {% block main %}
 <div class="wrap">
   {{ crumbs(trail) }}

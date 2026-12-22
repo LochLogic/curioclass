@@ -338,6 +338,7 @@ def build(course, day):
         w('- what the kind means: %s (%s). Keep it this kind: a teaching day is never quietly made an '
           'assessment, and a Fluency day teaches nothing new' % (r['kind'], KIND_MEANS[r['kind']]))
     w('- version: draft, not yet taught')
+    w('- kit: 21 (then prep_min, mark_min, new_print, drop_first and look_back; docs/pipeline/kit/voice.txt)')
     lo, hi = meta.get('minutes_min', ''), meta.get('minutes_max', '')
     w('- minutes: %s' % ((lo if lo == hi else '%s to %s' % (lo, hi)) if lo else '(frames.csv gives none)'))
     if unit is not None:

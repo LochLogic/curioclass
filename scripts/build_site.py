@@ -114,6 +114,17 @@ by_module = defaultdict(list)
 for t in tools:
     by_module[t['module_id']].append(t)
 built = [t for t in tools if t['built']]
+
+
+def tally(ts):
+    """The one way a page counts tools: what is live now, then what is only planned (public facts, 2026-12-21)."""
+    ts = {t['tool_id']: t for t in ts}.values()
+    live = sum(t['built'] for t in ts)
+    plan = len(ts) - live
+    ready = '%d tool%s ready' % (live, '' if live == 1 else 's')
+    return ready if live and not plan else '%s, %d planned' % (ready, plan) if live else '%d planned' % plan
+
+
 bench = [t for t in tools if not t['built']]
 
 families = defaultdict(list)
@@ -274,7 +285,7 @@ def browse_page(path, title, lede, trail, sections, nav_label, fit=(), **extra):
                     seen.add(t['tool_id'])
                     ready.append(t)
     ready += [t for t in built if t['tool_id'] not in seen and set(t['fit']) & set(fit)]
-    count = sum(len(m['tools']) for s in sections for m in s['mods'])
+    count = tally(t for s in sections for m in s['mods'] for t in m['tools'])
     render('browse.html', path, title=title, lede=lede.format(count=count, n=len(sections)), trail=trail,
            sections=sections, nav_label=nav_label, ready=ready, count=count, **extra)
 
@@ -303,16 +314,16 @@ for m in modules.values():
 mxb = {bid: {sid: sum(len(by_module[m['module_id']]) for m in modules.values() if m['subject'] == sid and set(m['grades']) & set(b['grade_list']))
               for sid in subjects} for bid, b in bands.items()}
 render('find.html', '/classrooms/', bands=bands, subjects=subjects, mx=mx, mxb=mxb,
-       subject_total={sid: sum(mx[g][sid] for g in GRADES) for sid in subjects}, grade_total={g: sum(mx[g].values()) for g in GRADES})
+       subject_total={sid: tally(t for t in tools if t['module']['subject'] == sid) for sid in subjects}, grade_total={g: sum(mx[g].values()) for g in GRADES})
 # grades and bands
 for g in GRADES:
-    lede = ('Teacher-led on the big screen. ' if grades[g]['band'] == 'k2' else '') + '{count} tools across {n} subjects.'
+    lede = ('Teacher-led on the big screen. ' if grades[g]['band'] == 'k2' else '') + '{count}, across {n} subjects.'
     browse_page(f'/grades/{g}/', grade_label(g), lede, [('Classrooms', '/classrooms/'), (grade_label(g), None)],
                 subject_sections([m for m in modules.values() if g in m['grades']]), 'Subjects',
                 fit=[g], subtitle='for every subject',
                 courses_here=[c for c in course_list if c['grade'].lower() == g])  # empty until courses are shown
 for bid, b in bands.items():
-    browse_page(f'/grades/{BAND_SLUG[bid]}/', b['label'], b['blurb'] + ' {count} tools across {n} subjects.',
+    browse_page(f'/grades/{BAND_SLUG[bid]}/', b['label'], b['blurb'] + ' {count}, across {n} subjects.',
                 [('Classrooms', '/classrooms/'), (b['label'], None)],
                 subject_sections([m for m in modules.values() if set(m['grades']) & set(b['grade_list'])]), 'Subjects',
                 fit=b['grade_list'], subtitle='for every subject', show_grade=True)
@@ -329,20 +340,22 @@ for sid, s in subjects.items():
     # World languages: one course per language (ASL, Spanish, ...), so the page gets a language picker
     used = {m['course_id'] for ms in by_grade.values() for m in ms}
     langs = [(c, courses[c]['title'].split(' (')[0]) for c in courses if c in used] if sid == 'world-languages' else []
-    browse_page(f'/subjects/{sid}/', s['label'], s['covers'] + '. Aligned to ' + s['primary_standards'] + '. {count} tools.',
+    browse_page(f'/subjects/{sid}/', s['label'], s['covers'] + '. Aligned to ' + s['primary_standards'] + '. {count}.',
                 [('Classrooms', '/classrooms/'), (s['label'], None)], sections, 'Grades', subtitle='K-12', color=s['color'],
                 langs=langs if len(langs) > 1 else [], courses_here=[c for c in course_list if c['subject'] == sid])
 
 # play styles and collections
-render('styles.html', '/styles/', counts={f: sum(1 for t in tools if t['format'] == f) for f in formats})
+render('styles.html', '/styles/', counts={f: tally(t for t in tools if t['format'] == f) for f in formats})
 for fid, f in formats.items():
     render('list.html', f'/styles/{fid}/', title=f['label'], lede=f['what_it_feels_like'] + '.',
-           items=[t for t in tools if t['format'] == fid], crumb=('Play styles', '/styles/'))
-render('collections.html', '/collections/', families=sorted(families.items(), key=lambda kv: -len(kv[1])))
+           items=[t for t in tools if t['format'] == fid], count=tally(t for t in tools if t['format'] == fid), crumb=('Play styles', '/styles/'))
+# a collection shows once one of its tools is live; its own page stays reachable from the tools that name it
+shown = [(f, ts) for f, ts in families.items() if any(t['built'] for t in ts)]
+render('collections.html', '/collections/', families=[(f, ts, tally(ts)) for f, ts in sorted(shown, key=lambda kv: -len(kv[1]))])
 for fam, items in families.items():
     render('list.html', f'/collections/{fam}/', title=fam.replace('-', ' ').title(),
            lede='A family of tools that share one engine and grow with students across grades.',
-           items=items, crumb=('Collections', '/collections/'))
+           items=items, count=tally(items), crumb=('Collections', '/collections/'))
 
 # Word Wall cards (docs/SUPPLY-CLOSET-PLAN.md, Phase C); a bad word list stops a closet build.
 # Loaded before the standard pages, which link each module to its cards

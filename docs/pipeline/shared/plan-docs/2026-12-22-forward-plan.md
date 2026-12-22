@@ -21,8 +21,9 @@ ready job in the queue, never to work that is not ready.
 
 ## Dates
 
-- **2026-12-22, 13:00 MST:** the weekly Claude pool resets and the push starts. It may use the whole pool.
-- **When the pool is empty:** Cory uses the manual reset in the app. Anthropic's help page says it refills the limit
+- **2026-12-22, 13:00 MST:** the weekly Claude pool resets and the push starts, by hand. It may use the whole pool.
+- **When the pool is empty, and by the end of 2026-12-24:** Cory uses the manual reset in the app (it expires on
+  2026-12-25). Anthropic's help page says it refills the limit
   and leaves the weekly reset day alone, so the second pool also ends on 2026-12-29 at 13:00 MST.
 - **2026-12-26, 15:17 MST:** the Codex pool resets and the lanes can restart, on Cory's word.
 
@@ -41,6 +42,8 @@ ready job in the queue, never to work that is not ready.
 8. **Hold math grade 2 unit 1.** Its pages wait for the second round of reader feedback (later.csv L213).
 
 ## The queue
+
+Each job has a ready brief in [2026-12-22-job-briefs.md](2026-12-22-job-briefs.md), with the start order.
 
 ### Phase 1: repair the base (first; J1 to J6 start together)
 
