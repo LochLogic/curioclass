@@ -1,0 +1,15 @@
+---
+piece: blank
+course: library-and-research-skills-grade-1
+unit: 1.1
+version: draft
+credit: Curio Class
+teacher_note: Read aloud. Keep later pages separate.
+---
+# The Sunflower Surprise
+
+<div><svg xmlns="http://www.w3.org/2000/svg" width="200" height="150" viewBox="0 0 200 150" style="width:100%;max-width:3.7in;height:auto" role="img" aria-label="The Sunflower Surprise"><g stroke="#17384a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="196" height="146" rx="3" fill="white"/><path d="M100 130V43M100 95Q50 96 59 66Q90 64 100 95M100 112Q142 110 143 86Q117 80 100 112" fill="#91c957"/><ellipse cx="122" cy="40" rx="10" ry="10" fill="#ffc452"/><ellipse cx="118" cy="53" rx="10" ry="10" fill="#ffc452"/><ellipse cx="107" cy="61" rx="10" ry="10" fill="#ffc452"/><ellipse cx="93" cy="61" rx="10" ry="10" fill="#ffc452"/><ellipse cx="82" cy="53" rx="10" ry="10" fill="#ffc452"/><ellipse cx="78" cy="40" rx="10" ry="10" fill="#ffc452"/><ellipse cx="82" cy="27" rx="10" ry="10" fill="#ffc452"/><ellipse cx="93" cy="19" rx="10" ry="10" fill="#ffc452"/><ellipse cx="107" cy="19" rx="10" ry="10" fill="#ffc452"/><ellipse cx="118" cy="27" rx="10" ry="10" fill="#ffc452"/><ellipse cx="100" cy="40" rx="18" ry="18" fill="#99623c"/><path d="M18 32L49 12L63 51Z" fill="#ef8868"/><ellipse cx="161" cy="37" rx="17" ry="23" fill="#73cfbf"/><path d="M161 60Q182 81 160 110" fill="none"/></g></svg></div>
+
+“I’ll throw a party!” said the sunflower. “I’ll hang up balloons.”
+
+Words and pictures by Curio Class.

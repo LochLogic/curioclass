@@ -1,0 +1,15 @@
+from_day,to_day,what,where,minutes,error,note
+1,2,s01-X1a,recall,5,C,Both papers together. Move a report to know and ask for the gap.
+1,2,s01-X1b,recall,0,C,Both papers together. Move a report to know and ask for the gap.
+2,3,s01-X2,repair,5,C,"Return at opening. Compare openings, reports and future taste during independent work."
+3,4,s01-X3,own,5,A,Trace the height evidence before checking the chosen page.
+4,6,s01-X4,repair,5,F,Return privately at setup. Shed comparison concurrent with assessment groups.
+4,6,inquiry drawing,share,2,,Trace evidence and review feedback privately.
+5,6,s01-E1a,repair,0,A,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E1b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E2a,repair,0,A,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E2b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E3a,repair,0,A,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E3b,repair,0,B,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E4,repair,0,C,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
+5,6,s01-E5,repair,0,D,Return at setup. Share the five minutes with map repair in concurrent groups. Fix one missed move.
