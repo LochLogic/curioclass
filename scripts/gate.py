@@ -61,7 +61,7 @@ SITE = ['build_site', 'check_site']
 SERIAL = {'board', 'course_status', 'desk_stats'}
 SELFTESTS = ('vocabulary', 'day_skeleton', 'section_skeleton', 'unit_skeleton', 'rows', 'safe_write', 'ledger', 'index',
              'plan_facts', 'homes', 'stamp', 'chain', 'page_length', 'itemcopy', 'printday', 'keyprep', 'lesson', 'kit', 'credits',
-             'skills', 'instruments')
+             'skills', 'instruments', 'kit21')
 
 sys.path.insert(0, str(ROOT / 'scripts'))
 
@@ -86,7 +86,8 @@ def subject_ledger(course):
 
 def course_gates(c):
     g = [('plan-' + c, ['scripts/plan.py', 'check', c]), ('lesson-' + c, ['scripts/lesson_course.py', c]),
-         ('unitplan-' + c, ['scripts/unitplan.py', 'check', c]), ('lint-' + c, ['scripts/lint.py', '--course', c])]
+         ('unitplan-' + c, ['scripts/unitplan.py', 'check', c]), ('lint-' + c, ['scripts/lint.py', '--course', c]),
+         ('kit21-' + c, ['scripts/kit21.py', 'check', c])]   # only days whose header says kit: 21
     s = subject_ledger(c)
     if s:
         g.append(('ledger-' + s, ['scripts/ledger.py', 'check', s]))

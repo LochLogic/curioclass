@@ -7,7 +7,9 @@ credit: ours
 ---
 # Number observation
 
-Use the same cues once per child, in this order. On day 126 hear children 1 to 15. On day 127 hear 16 to 30. Take one minute per child: about 22 seconds for the counts, 12 for the three cards, 8 for ten more and its reason, and 18 for moving and recording. Show the numeral cards one at a time, and no ten-strip. Leave an unfinished cue open.
+Child: ______ Day: ______
+
+Print one sheet for each child. Use the same cues once per child, in this order. On day 126 hear children 1 to 15. On day 127 hear 16 to 30. Take one minute per child: about 22 seconds for the counts, 12 for the three cards, 8 for ten more and its reason, and 18 for moving and recording. Show the numeral cards one at a time, and no ten-strip. Leave an unfinished cue open.
 
 | Cue | Actual words | Help and date |
 | --- | --- | --- |

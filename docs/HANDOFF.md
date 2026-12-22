@@ -64,8 +64,12 @@ The 2026-12-16 state is [reviews/handoff-history-2026-12-16.md](reviews/handoff-
   runner has exited and every last job is pushed; the retro and CurioUnits tasks stay disabled. Each lane's last job
   and wait: [pipeline/shared/pc-sd-lanes/END-STATE-20261221.md](pipeline/shared/pc-sd-lanes/END-STATE-20261221.md).
   The Codex pool resets Saturday 2026-12-26 at 15:17 MST. Lanes restart only on Lemay's word: delete the STOP file,
-  then `Start-ScheduledTask CurioSD-<lane>`. The 11 open lane pull requests (#1410, #1415, #1580, #1581, #1652,
-  #1828, #1833, #1839, #1840, #1859, #1865) hold the burn's work and land by later.csv L214. Lane costs and PC
+  then `Start-ScheduledTask CurioSD-<lane>`. Lane pull requests (close-out, evening of 2026-12-21): science #1865, CS
+  #1415 and CTE #1840 merged; library #1410, SEL #1859, social studies #1828, PE #1580, health #1839 and math #1833
+  went on auto-merge with fixes pushed (any that failed its gate waits for the next session: check `gh pr list`
+  first). Held on purpose: ELD #1581 (re-checks under its changed K to 2 scope, L222) and ELA #1652 (needs-text
+  items, L224). Cut out to land and kept on `hold/*-uncut-2026-12-21` branches: 8 unread PE and health sections
+  (L221) and unused math and ELA pieces (L223). Lane costs and PC
   gotchas: [pipeline/LANE-NOTES.md](pipeline/LANE-NOTES.md).
 - **The lesson day shape and engines** (Lemay, 2026-12-14; docs/courses/ENGINES.md, LESSON-DAY.md "The day
   shape"): a day is blocks (ELA K to 5 runs two); each block runs an engine (math `explicit`: Warm-up, Teach,
@@ -116,10 +120,10 @@ time, before more days are written.
   no rule 2 notes (social studies fixed 2026-11-15, later.csv L28).
 - **Unit plans**: all four core subjects green (2026-12-07 and 12-08, above). Brief templates: docs/pipeline/shared/curriculum/<subject>-unit-reads/BRIEF.md ([pipeline/FINAL-READS.md](pipeline/FINAL-READS.md)).
 - **Section plans and days**: the ladder runs wrote section plans and days for science K to 3 (328 days) and social studies and ELA K to 3 (1,056 days), all fixed and gated (above); the waterfall lanes (2026-12-11 and 12) wrote sections and days for math K, social studies grade 4 and the start of ELA K and science K, and sections up through the grades in the other subjects; the probe sections (US History I 5.2, World History I 3.4, science grade 5, Algebra II, ELA grade 11, science grade 7) have section plans only or a few days. Grade 4 math's older plans and 48 days, made under the retired pilot plan, are held for math's units (PRODUCTION-PATH; rework list in L13). The older Codex draft days (math kindergarten, science grades 4 and 5, social studies grades 4 and 5, part of ELA grade 4) were retired as drafts on 2026-12-08: each grade's section run writes its days fresh, and the drafts stay in git.
-- **The site**: live but not marketed (marketing starts when all curriculum is written and at least 75 percent of the instruments the written days name are built; Cory 2026-11-24, denominator restated 2026-12-13). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
+- **The site**: live but not marketed (two gates since 2026-12-21: tools once the tools study names them, courses by the older rule; ROADMAP Track 4). scripts/course_pages.py builds hidden course and unit pages for all 52 core courses
   (`SHOWN = False`); the design is [SITE-DESIGN.md](SITE-DESIGN.md). Day pages will be one source file per day,
   published as one page per section with each day as an anchor (settled 2026-11-15, see DESK-ANSWERS).
-- **Tools** (rebuilt around demand, Lemay 2026-12-09; ROADMAP Track 1): the old catalog is a parts bin, never a
+- **Tools** (on hold for the tools study since 2026-12-21, nothing built, removed or reshaped; before that rebuilt around demand, Lemay 2026-12-09; ROADMAP Track 1): the old catalog is a parts bin, never a
   queue. data/instruments.csv (129 instruments, scripts/instruments.py) is what days and plans may name; the gate's
   `instruments` step binds, and a writer brings in a new tool with one row in data/plans/<course>/tool-asks.csv. The
   demand table and the held "asks may be missing" units are data/plans/instrument-demand.csv and instrument-gaps.csv.
@@ -132,29 +136,30 @@ core electives and other subjects faint), node states in data/plans/flow-status.
 
 ## Next steps, in order
 
-Every course runs by [COURSE-RUN.md](COURSE-RUN.md); work goes serially up through the grades. The working list for
-steps 1 to 4 is [reviews/post-burn-backlog-2026-12-21.md](reviews/post-burn-backlog-2026-12-21.md).
+The working plan is [pipeline/shared/plan-docs/2026-12-22-forward-plan.md](pipeline/shared/plan-docs/2026-12-22-forward-plan.md)
+(approved by Cory, 2026-12-21): its job queue, working rules and stop signs. Every course still runs by
+[COURSE-RUN.md](COURSE-RUN.md), lowest grade first.
 
-1. **Land the burn's work** (later.csv L214): finish and merge the 11 lane pull requests; each lands when its gate shows
-   no new failures. Nothing new is written until this is done.
-2. **Owner calls** (L219): the ELA grade 5 unit 4 marking load, the social studies grade 5 assessment scale, the
-   checker rule for Respond days that close on a readiness check, and the others in the backlog's section A. Also
-   the grade 2 teacher's second look (R4, L213).
-3. **Fix before the lanes restart:** the runner and gate fixes (L215), then the rubric and brief rules the burn's
-   reads keep finding (L218: marking load, idle children during small groups, exit overflow, `shows` naming another
-   day's items, quote damage), so the next run stops making them.
-4. **Course data and plan fixes** (L216), one pass per course before its next job or read; plan edits get a delta read.
-   Unread and held work (L217) as Claude's read budget allows: math grade 2 section 6.5 first.
-5. **Restart the lanes, on purpose,** after the pool resets (2026-12-26, 15:17 MST) and on Lemay's word (COURSE-RUN.md,
-   "The lanes"): remove the STOP file, merge main into the worktree, start the task.
+1. **At the Claude reset (2026-12-22, 13:00 MST):** start the jobs by hand from
+   [their briefs](pipeline/shared/plan-docs/2026-12-22-job-briefs.md) ("Start order"). Seven lane pull requests have
+   merge conflicts; auto-merge is off on the two held ones (ELD #1581, ELA #1652).
+2. **Kit 21 is written** (pipeline/kit/voice.txt, `scripts/kit21.py`)**:** one pilot section each in science 7 and World Geography I, then widen. ELA 6 waits for
+   the ELA lane to land; math 4 waits for the math lane to land and grade 3 to close.
+3. **Beside the writing:** the backlog's course fixes, one pass per course (later.csv L216, L217).
+4. **At the second pool:** close open work, write the one-page result, bring Cory the tools study.
+5. **Codex lanes restart** after 2026-12-26, 15:17 MST, on Cory's word (COURSE-RUN.md, "The lanes"): remove the STOP
+   file, merge main into the worktree, start the task. Then the held pieces come back (L221, L223).
 6. **Key reads after days** (kit 18): a Codex contributor key read per unit, then Claude's key loop (COURSE-RUN.md
    stage 5) turns the unit green.
-7. **Science K to 3 to live:** every node read and stamped green (done, PR #1670); picture art made and checked (the
-   curriculum-wide image pass, L211); then the owner's word to add them to course_pages.SHOWN_COURSES. Live course
-   pages stay noindex until all curriculum is written.
-8. **Tools, steps 2 to 5 of Track 1:** on Lemay's go: one brief per instrument, then the parts bin, then one proven
-   tool per class. Until then new tools come in by a tool-asks.csv row whenever a plan needs one.
-9. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
+7. **Science K to 3 to live:** every node is green (PR #1670); picture art made and checked (the curriculum-wide image
+   pass, L211), then the owner's word to add them to course_pages.SHOWN_COURSES. Live course pages stay noindex until
+   all curriculum is written.
+8. **Before any course goes live:** the watch items in later.csv L101 and the course's stage 7 finish.
+
+**Lead's calls on the backlog's open questions** (section A, under the delegated owner calls): ELA grade 5 unit 4 is
+redesigned to one scored piece per child, with the rest checked in class; social studies grade 5 uses the three marks
+(shown, with help, not yet seen); a Respond day may close on its readiness check, and a rehearsal day needs no exit,
+marked in days.csv so the checker allows it; math grade 2 unit 1 stays as it is until the reader's feedback (L213).
 
 ## How to start
 

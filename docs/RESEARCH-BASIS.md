@@ -39,14 +39,14 @@ New learning is built on prior knowledge and constrained by a small working memo
 - Every section of a unit names the earlier learning it builds on and checks that learning before new teaching begins.
 - Each lesson states who holds the model, and each section names the lesson in which the model is withdrawn.
 - A lesson opens with a problem only when students have what they need to attempt it and the goal is conceptual. In grades 2 to 5, new content is taught first.
-- Earlier learning returns from memory on a planned schedule across lessons and units.
+- Lessons open with questions about earlier learning, and the plans bring key skills back in later units.
 - Concrete materials move to pictures and then to symbols on a named day.
 
 ## 3. Knowledge and Coherence
 
-What students already know about a topic shapes how well they read and reason about it. A curriculum must therefore build knowledge deliberately, in a sequence that accumulates across grades and subjects. Materials raise achievement only when they are taught as designed.
+What students already know about a topic shapes how well they read and reason about it. A curriculum must therefore build knowledge deliberately, in a sequence that accumulates across grades and subjects. Good materials help only when teachers can use them, and the evidence that following a program closely raises achievement is mixed.
 
-**Knowledge drives comprehension.** In a classic study, 64 students in grades 7 and 8 were grouped by reading ability and by knowledge of baseball. Strong readers with little baseball knowledge recalled and summarized a passage about baseball no better than weak readers with equally little knowledge ([Recht and Leslie, 1988](https://en.wikipedia.org/wiki/Baseball_Study)).
+**Knowledge drives comprehension.** In a classic study, 64 students in grades 7 and 8 were grouped by reading ability and by knowledge of baseball. Strong readers with little baseball knowledge recalled and summarized a passage about baseball no better than weak readers with equally little knowledge ([Recht and Leslie, 1988](https://doi.org/10.1037/0022-0663.80.1.16)).
 
 **A knowledge-building sequence raises reading achievement.** A lottery-based study of 2,310 students at nine charter schools using a cumulative, knowledge-rich sequence found a reading gain of 47 percent of a standard deviation by grades 3 to 6, "equivalent to a gain of 16 percentile points", and a science gain of 10 percentile points ([Grissmer et al., 2024](https://www.educationnext.org/how-building-knowledge-boosts-literacy-and-learning/)). The sample was predominantly middle and high income.
 
@@ -63,7 +63,7 @@ What students already know about a topic shapes how well they read and reason ab
 - Knowledge is sequenced deliberately within and across subjects, and English language arts units build knowledge in science, history and the arts.
 - Each grade owns a small set of ideas taught in depth, as set out in the learning progressions.
 - Every student works on grade-level content, with supports built into the lesson rather than easier work substituted for it.
-- Every lesson is complete and ready to teach as written, with its minutes, materials and teacher moves, so that the curriculum can be implemented as designed.
+- Every lesson is written out in full, with its minutes, materials and teacher moves, so that teachers spend less time preparing and can choose what to change.
 
 ## 4. Learning Progressions and Top-Down Design
 
@@ -83,7 +83,7 @@ A coherent K-12 curriculum is designed from the widest view downward: what stude
 - Each course is built in layers: progression, course frame, scope and sequence, unit plans, sections and lessons. No layer is written until the layers above it are settled.
 - The end-of-unit assessment is written before the unit's lessons.
 - Each layer is judged against itself and the layers above it. A lower layer that cannot faithfully serve the layer above reports the conflict upward for decision; no higher layer is altered to accommodate a lower one.
-- Links between subjects are timed: a skill that one subject relies on is taught at or before the point of use.
+- Links between subjects are planned, with the aim that a skill one subject relies on is taught at or before the point of use.
 
 ## 5. Subject Foundations
 
@@ -92,7 +92,7 @@ The United States has no federal content standards. Each subject in Curio Class 
 | Subject | Framework | Instructional evidence |
 | --- | --- | --- |
 | Mathematics | Common Core State Standards for Mathematics (2010) and their published [progressions](https://mathematicalmusings.org/wp-content/uploads/2023/05/Progressions.pdf) | Conceptual understanding, procedural fluency and application develop together ([National Research Council, 2001](https://www.nationalacademies.org/read/9822/chapter/6); [National Mathematics Advisory Panel, 2008](https://files.eric.ed.gov/fulltext/ED500486.pdf)). Visual representations and self-monitoring in problem solving are rated strong for grades 4 to 8 ([Woodward et al., 2012](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/MPS_PG_043012.pdf)); the number line as the central model for fractions is rated moderate ([Siegler et al., 2010](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/fractions_pg_093010.pdf)). |
-| Reading and English language arts | Common Core State Standards for English Language Arts (2010) | Reading comprehension is the product of decoding and language comprehension ([Gough and Tunmer, 1986](https://en.wikipedia.org/wiki/Simple_view_of_reading)). Teaching students in kindergarten through grade 3 to decode words and word parts is rated strong ([Foorman et al., 2016](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/wwc_foundationalreading_040717.pdf)). Text sets build the knowledge that comprehension depends on (Section 3). |
+| Reading and English language arts | Common Core State Standards for English Language Arts (2010) | Reading comprehension is the product of decoding and language comprehension ([Gough and Tunmer, 1986](https://doi.org/10.1177/074193258600700104)). Teaching students in kindergarten through grade 3 to decode words and word parts is rated strong ([Foorman et al., 2016](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/wwc_foundationalreading_040717.pdf)). Text sets build the knowledge that comprehension depends on (Section 3). |
 | Science | Next Generation Science Standards (2013), built on the [Framework for K-12 Science Education](https://www.nationalacademies.org/projects/DBASSE-CFE-09-16/publication/13165) (2012) | Practices, crosscutting concepts and core ideas are taught together. Units are driven by real phenomena that students cannot yet explain, in storylines that "start with real-world problems that spark students' questions" ([Northwestern University, 2020](https://sesp.northwestern.edu/news-events/sesp-news/2020/openscied-releases-free-science-teaching-materials.html)). |
 | Social studies | [College, Career, and Civic Life (C3) Framework](https://www.socialstudies.org/c3) (2013) | The inquiry arc runs through every unit: developing questions, applying disciplinary tools, evaluating sources, and communicating conclusions and taking informed action. Inquiry rests on taught content, since students cannot weigh evidence about what they do not know. |
 | Arts | [National Core Arts Standards](https://nationalartsstandards.org/) (2014) | Four artistic processes (creating; performing, presenting and producing; responding; connecting) and eleven anchor standards across dance, media arts, music, theater and visual arts. |
@@ -171,11 +171,11 @@ Assessment improves learning when its evidence changes what the teacher does nex
 
 ## 9. Quality Assurance
 
-Quality is assured by independent readers working from the top layer downward, supported by automated checks on every change. The reader who approves a piece of work is never its author.
+Work is checked from the top layer downward, supported by automated checks on every change. The final check on a piece of work is always separate from its writing.
 
 **Authors misjudge difficulty.** Preservice teachers with more advanced mathematics were more likely to treat symbolic equations as a prerequisite for story problems, "in contrast with students' actual performance patterns" ([Nathan and Petrosino, 2003](https://core.ac.uk/display/79899049)). An author's own sense of difficulty is not reliable evidence.
 
-**Authors cannot be their own final readers.** The blind spot that leads an author to misjudge difficulty also hides the author's errors from the author. A reader who did not write the work, and who judges it against the layer above rather than against the author's intent, catches what the author cannot. Separating the writer from the final reader follows directly.
+**Authors cannot be their own final readers.** The blind spot that leads an author to misjudge difficulty also hides the author's errors from the author. A separate check, made against the layer above rather than against the author's intent, is meant to catch what the author misses. The study above measured how teachers judge difficulty, not how well a second check works, so this step is our own design choice.
 
 **Review proceeds in gated order.** Independent review of instructional materials establishes alignment before it considers usability (Section 4), which anchors every quality judgment to the purpose the materials serve.
 
@@ -276,7 +276,7 @@ Fowler, M. (2024). [Continuous integration](https://martinfowler.com/articles/co
 
 Future of Sex Education Initiative. (2020). [National sex education standards: Core content and skills, K-12](https://shapeamerica.org/Common/Uploaded%20files/uploads/2021/standards/National-Sex-Education-Standards.pdf) (2nd ed.).
 
-Gough, P. B., and Tunmer, W. E. (1986). Decoding, reading, and reading disability. Remedial and Special Education, 7(1). [Secondary account](https://en.wikipedia.org/wiki/Simple_view_of_reading).
+Gough, P. B., and Tunmer, W. E. (1986). Decoding, reading, and reading disability. Remedial and Special Education, 7(1), 6-10. [Article](https://doi.org/10.1177/074193258600700104).
 
 Graham, S., et al. (2012, rev. 2018). [Teaching elementary school students to be effective writers](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC_Elem_Writing_PG_Dec182018.pdf). Institute of Education Sciences.
 
@@ -314,7 +314,7 @@ Northwestern University School of Education and Social Policy. (2020). [OpenSciE
 
 Pashler, H., et al. (2007). [Organizing instruction and study to improve student learning](https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/20072004.pdf). Institute of Education Sciences.
 
-Recht, D. R., and Leslie, L. (1988). Effect of prior knowledge on good and poor readers' memory of text. Journal of Educational Psychology, 80(1), 16-20. [Secondary account](https://en.wikipedia.org/wiki/Baseball_Study).
+Recht, D. R., and Leslie, L. (1988). Effect of prior knowledge on good and poor readers' memory of text. Journal of Educational Psychology, 80(1), 16-20. [Article](https://doi.org/10.1037/0022-0663.80.1.16).
 
 Rosenshine, B. (2012). [Principles of instruction](https://www.aft.org/sites/default/files/Rosenshine.pdf). American Educator, 36(1).
 

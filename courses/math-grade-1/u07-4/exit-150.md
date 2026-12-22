@@ -8,7 +8,7 @@ teacher_note: Cut the five slips apart and give each child the slip for their re
 ---
 # Transfer slips, day 150
 
-<style>body.student { font-size: 18pt; } .student pre { break-inside: avoid; }</style>
+<style>body.student { font-size: 18pt; } .student pre { break-inside: avoid; } .student h2, .student h2 + p { break-after: avoid; }</style>
 
 Invented for practice.
 
@@ -16,14 +16,9 @@ Invented for practice.
 
 Is this a square? Circle yes or no.
 
-<pre style="font: 16pt/1.1 monospace;">        ╱╲
-      ╱    ╲
-    ╱        ╲
-    ╲        ╱
-      ╲    ╱
-        ╲╱
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 200 200" role="img" aria-label="A shape with four sides standing on one corner" style="display:block;margin:0 0 6px 20px"><path d="M100 6 L194 100 L100 194 L6 100 Z" fill="white" stroke="black" stroke-width="3" /></svg>
 
-   yes      no</pre>
+<p style="margin:0 0 0 30px">yes &emsp;&emsp;&emsp; no</p>
 
 ## 2
 

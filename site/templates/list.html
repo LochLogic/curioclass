@@ -6,7 +6,7 @@
 <div class="wrap">
   {% if crumb %}{{ crumbs([crumb, (title, None)]) }}{% endif %}
   <div class="page-head"><h1>{{ title }}</h1><p>{{ lede }}</p></div>
-  <p class="count">{{ items | length }} tools</p>
+  <p class="count">{{ count or (items | length ~ ' tools') }}</p>
   {{ shelf(items) }}
 </div>
 {% endblock %}

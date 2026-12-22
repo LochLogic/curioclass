@@ -268,6 +268,12 @@ def anchor_for(node, files, hashes, result, kind, ripple):
     if kind == 'mechanical':
         old = stamp.latest().get(node) or {}
         return anchor, old.get('parents') or ''
+    if kind in ('carried', 'codex'):
+        # a carry files the same read again as final: it keeps that read's anchor and the parent it saw, so the
+        # layers below, read against that anchor, stay in step (a fresh anchor would leave them all out of date)
+        old = stamp.held_row(node) or {}
+        if old.get('anchor'):
+            return old['anchor'], old.get('parents') or (('%s=%s' % (p, latest_anchor(p))) if p else '')
     return anchor, ('%s=%s' % (p, latest_anchor(p))) if p else ''
 
 

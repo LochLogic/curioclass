@@ -15,9 +15,9 @@ Keep this key with the teacher. Use shown, shown with help, and not yet seen. Le
 
 **s07-X137c.** Where should the dashed line go? Midway between the two solid dividers. Keep both solid dividers. The repaired rectangle has four equal-width strips. Error E: Leaves the uneven dividers and calls the four strips equal.
 
-**s07-X138a.** Label one share of this rectangle. Half of the rectangle. Accept a half label on either horizontal band. Read labels aloud. Error E: Marks a narrow sliver and treats it and the rest as equal halves.
+**s07-X138a.** Label one share of this rectangle. Half of the rectangle. Accept a half label on either horizontal band. Read labels aloud. Not yet seen: labels a band a fourth. No error letter; give descriptive feedback on the label.
 
-**s07-X138b.** Label one share of this circle. A fourth of or a quarter of the circle. Mark one sector and accept either name. Error E: Labels three sectors as half and says they equal the remaining sector.
+**s07-X138b.** Label one share of this circle. A fourth of or a quarter of the circle. Mark one sector and accept either name. Not yet seen: labels one sector a half. No error letter; give descriptive feedback on the label.
 
 **s07-X138c.** How many like this make the rectangle? Two halves. Mark or write 2 beside the indicated half. A child can mark the chosen numeral.
 

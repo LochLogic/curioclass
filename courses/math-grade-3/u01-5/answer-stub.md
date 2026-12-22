@@ -10,9 +10,9 @@ teacher_note: Copy only the four answers during independent checking. Collect fi
 
 | Comparison | My answer |
 | :-- | :-- |
-| Chimes and bells | |
-| Drums and shakers | |
-| Shakers and drums, compared with chimes | |
-| Bells, compared with chimes and drums | |
+| Building and drawing | |
+| Puzzles and cards | |
+| Cards and puzzles compared with building | |
+| Drawing compared with building and puzzles | |
 
 Question to revisit _________________________________

@@ -154,3 +154,431 @@ s02-P23-2,Both say every resident lived better.,,,F,Converts evidence of proximi
 s02-P23-3,Fishing ended when herding began.,,,V,Loses a continuing task.
 s02-P23-4,Every person benefited because people lived close together.,,,F,Generalizes from one settlement to everyone.
 s02-P25-1,Both strips give the same number of years for a centimeter.,,,x,Recheck the two keys separately. Unit 1 error C applies only to the scale.
+s03-X26a,Use a narrow river ending inland.,,,I,Give a private cue for this error only. Accept other supported wording.
+s03-X26b,It's a natural strait.,,,I,Give a private cue for this error only. Accept other supported wording.
+s03-X27a,Jordan is the capital.,,,A,Give a private cue for this error only. Accept other supported wording.
+s03-X27b,Area lettering marks a capital.,,,A,Give a private cue for this error only. Accept other supported wording.
+s03-X28a,"6° W, 32° N for P.",,,P,Give a private cue for this error only. Accept other supported wording.
+s03-X28a,Both east.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-X28b,East and west mean the same place.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-X29,The drive is 210 km.,,,C,Give a private cue for this error only. Accept other supported wording.
+s03-X30a,Nobody can live there because it is dry.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-X30b,No work is possible in dry land.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-X31,July in A gets 31 millimeters.,,,E,Give a private cue for this error only. Accept other supported wording.
+s03-X32,Oil guarantees crowds without water.,,,J,Give a private cue for this error only. Accept other supported wording.
+s03-X32,New homes show the exact population increase.,,,G,Give a private cue for this error only. Accept other supported wording.
+s03-X33a,The map proves why every family moved.,,,F,Give a private cue for this error only. Accept other supported wording.
+s03-X33b,House marks give the exact population change.,,,G,Give a private cue for this error only. Accept other supported wording.
+s03-X33b,All motives are visible.,,,F,Give a private cue for this error only. Accept other supported wording.
+s03-X34a,The map alone describes supply everywhere.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X34b,The report covers every home.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X35a,Post a slogan because that proves savings.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X35b,Displaying a slogan proves water was saved.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X36a,Delivery proves better supply.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X36b,The delivery notice.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X38,The answer is different.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-X55a,Everyone now has service.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X55a,Our message proves we improved supply.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-X55b,Every gate has markers.,,,O,Give a private cue for this error only. Accept other supported wording.
+s03-X55b,The sign proves better service.,,,H,Give a private cue for this error only. Accept other supported wording.
+s03-E1-1,The dug link is the Bosporus.,,,I,Give a private cue for this error only. Accept other supported wording.
+s03-E1-2,Dry cells must all be empty.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-E2-1,Tunisia is a city.,,,A,Give a private cue for this error only. Accept other supported wording.
+s03-E2-2,Tunis is west of zero.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-E2-2,"10° E, 37° N.",,,P,Give a private cue for this error only. Accept other supported wording.
+s03-E2-3,7° E.,,,B,Give a private cue for this error only. Accept other supported wording.
+s03-E2-4,North.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E2-5,240 km by road.,,,C,Give a private cue for this error only. Accept other supported wording.
+s03-E3-1,0 °C from the bar.,,,E,Give a private cue for this error only. Accept other supported wording.
+s03-E3-2,39.6 millimeters.,,,E,Give a private cue for this error only. Accept other supported wording.
+s03-E3-3,Dry land has no residents.,,,D,Give a private cue for this error only. Accept other supported wording.
+s03-E3-4,The coast guarantees drinking water.,,,L,Give a private cue for this error only. Accept other supported wording.
+s03-E3-5,Oil explains every job.,,,J,Give a private cue for this error only. Accept other supported wording.
+s03-E3-6,Oil guarantees growth.,,,J,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-1,A private family album.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-2,Both 2011.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-3,On the Black Sea.,,,,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-4,Red means fire.,,,K,Give a private cue for this error only. Accept other supported wording.
+s03-E4a-4,Colors show why people moved.,,,F,Give a private cue for this error only. Accept other supported wording.
+s03-E4b-1,Rain made the islands.,,,M,Give a private cue for this error only. Accept other supported wording.
+s03-E4b-2,Water played no part.,,,N,Give a private cue for this error only. Accept other supported wording.
+s03-E4b-3,Buildings prove the population doubled.,,,G,Give a private cue for this error only. Accept other supported wording.
+s03-P26-1,Everyone chose this place for the same reason.,,,F,Separate what is visible from individual decisions.
+s03-P26-2,It tells what every resident wants.,,,F,A water line gives no motives.
+s03-P26-3,The Persian Gulf is land surrounded by water.,,,x,Check which side of the shore is land.
+s03-P27-1,Two identical lines with no distinction.,,,x,Use a separate line convention for each.
+s03-P27-2,A country outline alone locates the government office by city.,,,A,A boundary does not locate a seat.
+s03-P28-1,East points right.,,,x,Turn all four directions with north.
+s03-P28-2,Longitude stays fixed.,,,x,Follow the horizontal line to its side label.
+s03-P29-1,"9° E, 16° N.",,,P,Start at the side margin.
+s03-P29-2,Use the straight gap again.,,,C,Each turn adds a segment to measure.
+s03-P30-1,Equal rain forces the same settlement pattern.,,,x,Compare building space or access.
+s03-P30-2,One population count proves growth.,,,G,Growth needs comparable evidence over time.
+s03-P30-3,Either place must work equally well because rainfall matches.,,,x,Look for protection and access.
+s03-P31-1,A dark cell proves the population rose.,,,G,One estimate does not give a change.
+s03-P31-2,The high points show summer rain.,,,E,Check which unit belongs to a point.
+s03-P31-3,A dry month proves nobody lives there.,,,D,Distinguish a climate reading from evidence of residents.
+s03-P31-4,A river line proves all homes have drinking water.,,,L,Seek actual access evidence.
+s03-P32-1,Degrees Celsius.,,,E,Trace the bars to the rain label.
+s03-P32-2,Soil under both keys.,,,K,Read the local key for each view.
+s03-P32-3,The project says all residents have the same job.,,,x,A survey topic cannot describe every resident.
+s03-P32-4,Loss of water could never affect travel.,,,N,Check which paths depend on usable water.
+s03-P33-1,The image shows why every resident left.,,,F,A surface does not reveal motives.
+s03-P33-2,A dark patch proves every fisher returned to work.,,,F,Look for evidence of actual livelihoods.
+s03-P34-1,Every route would close.,,,O,Limit the effect to paths that depend on the stop.
+s03-P35-1,Nothing could interrupt it once we share.,,,H,Trace what needs to happen after sharing.
+s03-P36-1,Our audience got better water service because we shared.,,,H,Use the observed handoff or presentation.
+s03-P55-1,Stop because sharing proves access improved.,,,H,Compare the purpose with documented results.
+s03-P34-2,Supply can never affect movement.,,,N,Trace what happens to a trip when a stop disappears.
+s03-P35-2,Either plan guarantees savings once we share it.,,,H,Separate what people can do from what might follow.
+s03-P36-2,We already improved the supply.,,,H,Find the step the class can carry out.
+s03-P55-2,Sharing guaranteed the predicted result.,,,H,Recover what the result depended on.
+s04-X39,A river always feeds everyone.,,,A,Use the matching contrast. Correct the first unsupported step only.
+s04-X39b,All the land grows crops.,,,Z,Use the matching contrast. Correct the first unsupported step only.
+s04-X40,1200 comes first because it is smallest.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-X40,Ur began exactly then.,,,AD,Use the matching contrast. Correct the first unsupported step only.
+s04-X40,Assur belongs on the southern Euphrates.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,More crops always means more per worker.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,All these methods began together.,,,K,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,Copper occurs in every field.,,,W,Use the matching contrast. Correct the first unsupported step only.
+s04-X41a,The plow cannot help growth.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-X41b,They gave up nothing.,,,D,Use the matching contrast. Correct the first unsupported step only.
+s04-X41b,There is no cost without payment.,,,Y,Use the matching contrast. Correct the first unsupported step only.
+s04-X41c,Only rulers are affected.,,,X,Use the matching contrast. Correct the first unsupported step only.
+s04-X42a,Any increase in total output proves productivity.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-X42a,Everyone gains equally.,,,L,Use the matching contrast. Correct the first unsupported step only.
+s04-X42b,They gave up nothing.,,,D,Use the matching contrast. Correct the first unsupported step only.
+s04-X43,All farmers were enslaved.,,,E,Use the matching contrast. Correct the first unsupported step only.
+s04-X43,Only men did productive work.,,,M,Use the matching contrast. Correct the first unsupported step only.
+s04-X43,Occupations and the power to command labor have no connection.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-X44a,One god only.,,,P,Use the matching contrast. Correct the first unsupported step only.
+s04-X44b,The platform must be a tomb.,,,O,Use the matching contrast. Correct the first unsupported step only.
+s04-X44b,The rolled pattern must be writing.,,,S,Use the matching contrast. Correct the first unsupported step only.
+s04-X44c,All readily agreed.,,,AF,Use the matching contrast. Correct the first unsupported step only.
+s04-X45,Cuneiform was one language.,,,F,Use the matching contrast. Correct the first unsupported step only.
+s04-X45,All four just decorate the clay.,,,U,Use the matching contrast. Correct the first unsupported step only.
+s04-X46,The narrator watched it happen.,,,V,Use the matching contrast. Correct the first unsupported step only.
+s04-X47,All residents agreed the king helped them.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-X47,Royal praise has no value as evidence.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-X47,He personally saw every dispute.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-X48,Everyone gets the same injury.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-X48,The laws prove what every court did.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-X49,"I like planting, so I can ignore the fine.",,,I,Use the matching contrast. Correct the first unsupported step only.
+s04-X50,Fair because I say so.,,,AC,Use the matching contrast. Correct the first unsupported step only.
+s04-X50,Every judge enforced both.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-X50,Every injury brought identical retaliation.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-X51,Only a larger crew could make more.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-X51,Every household certainly received more cloth.,,,L,Use the matching contrast. Correct the first unsupported step only.
+s04-X52a,Umma began in 2037 BCE.,,,AD,Use the matching contrast. Correct the first unsupported step only.
+s04-X52a,It goes after 2000 because 2037 is larger.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-X52b,A seal proves a king was present.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-1,Tigris runs west of the Euphrates.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-2,Shade the whole desert.,,,Z,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-3,Cities needed no work.,,,A,Use the matching contrast. Correct the first unsupported step only.
+s04-E1a-4,All western land grew crops.,,,Z,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-1,650 belongs at the earliest end.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-1,These are founding dates.,,,AD,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-2,Nineveh was Sumerian.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-3,Uruk on northern Tigris.,,,AH,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-4,Smaller BCE always earlier.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-E1b-5,Earlier peoples vanished.,,,J,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-1,Mining finds copper in every field.,,,W,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-1,Wheels served no useful purpose.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2a-2,Transport cannot help settlements grow.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2b-1,Only rulers can benefit.,,,X,Use the matching contrast. Correct the first unsupported step only.
+s04-E2b-2,Nothing waits.,,,D,Use the matching contrast. Correct the first unsupported step only.
+s04-E2b-2,No coins means no cost.,,,Y,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-1,More workers alone proves productivity.,,,C,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-2,Surplus cannot support skilled work.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-3,More useful goods cannot improve life.,,,AI,Use the matching contrast. Correct the first unsupported step only.
+s04-E2c-4,Everyone gains equally.,,,L,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-1,Everyone has the same job.,,,AG,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-1,Only men produce goods.,,,M,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-2,Orders have no link to power.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3a-3,All farmers were enslaved.,,,E,Use the matching contrast. Correct the first unsupported step only.
+s04-E3b-1,Only one god.,,,P,Use the matching contrast. Correct the first unsupported step only.
+s04-E3b-1,Cuneiform is a god.,,,T,Use the matching contrast. Correct the first unsupported step only.
+s04-E3b-2,Worship and resources cannot connect.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-1,All are tombs.,,,O,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-1,Every mark is writing.,,,S,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-2,Forms cannot indicate power.,,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3c-2,Building proves everyone agreed.,,,AF,Use the matching contrast. Correct the first unsupported step only.
+s04-E3d-1,Cuneiform is a single language.,,,F,Use the matching contrast. Correct the first unsupported step only.
+s04-E3d-2,All are decoration.,,,U,Use the matching contrast. Correct the first unsupported step only.
+s04-E3d-3,No information survives.,,,U,Use the matching contrast. Correct the first unsupported step only.
+s04-E3e-1,"Farms, records and rulers are unrelated.",,,N,Use the matching contrast. Correct the first unsupported step only.
+s04-E3e-2,Monuments prove prosperity for all.,,,AE,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-1,Gilgamesh wrote the laws.,,,AA,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-2,Eyewitness building report.,,,V,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-2,Court witness statement.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-3,Always a fine.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-E4a-4,Identical retaliation for everyone.,,,R,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-1,An eyewitness tenant.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-2,The king recorded each case as witness.,,,AB,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-3,Eighteenth century CE.,,,B,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-4,No possible audience because biased.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-5,No purpose can be inferred.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-6,Royal interests make both useless.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-7,No perspective is missing.,,,Q,Use the matching contrast. Correct the first unsupported step only.
+s04-E4b-8,The promise proves every outcome.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-E4c-1,The king was bad and I need no evidence.,,,AC,Use the matching contrast. Correct the first unsupported step only.
+s04-E4c-1,The promise proves fair outcomes.,,,G,Use the matching contrast. Correct the first unsupported step only.
+s04-E4c-2,Replace it with a festival rule.,,,I,Use the matching contrast. Correct the first unsupported step only.
+s04-X54,I changed my answer because it was wrong.,,,AC,Use the matching contrast. Correct the first unsupported step only.
+s04-P39-1,The river did all the work.,,,A,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P39-2,The north arrow brings water.,,,AH,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P39-3,Clue 1 means nobody needed to manage water.,,,A,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P40-1,I marked the upper Tigris at the top.,,,AH,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P40-2,The end with larger BCE numbers.,,,B,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P40-3,The later reference means all earlier residents vanished.,,,J,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P41-1,"Only the total matters, even if hours changed.",,,C,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P41-2,They gave up nothing.,,,D,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P41-3,Only the ruler could be affected.,,,X,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P42-1,Extra grain automatically helps every household.,,,L,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P43-1,Everyone received equal shares.,,,L,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P43-2,A court appearance proves every farmer was owned.,,,E,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P43-3,Only men could direct production.,,,M,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P44-1,Both duties were patrolling the gate.,,,AG,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P44-2,Any scratch must spell the user's name.,,,S,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P45-1,A writer must have scratched each peak as a word.,,,S,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P45-2,The number just fills space in a pattern.,,,U,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P46-1,Both were just patterns for decoration.,,,U,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P46-2,The narrator must have watched everything the hero did.,,,V,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P47-1,I would just accept that everyone agreed with its message.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P47-2,Hammurabi's laws were the first because more survive.,,,H,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P48-1,He proved that every weak person was safe.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P48-2,The promise proves the injured person received justice.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P49-1,The rule proves everyone paid.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P49-2,My change is good so it cannot burden anyone.,,,I,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P50-1,My change automatically became part of the ancient collection.,,,I,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P50-2,The challenges prove every judge kept the royal promise.,,,G,Check the supporting detail before reteaching. Accept a clear indication with language support.
+s04-P48-3,It concerns irrigation.,,,x,Trace the relevant clause or motion before choosing a problem or task.
+s04-P41-4,A bigger total with more workers proves a higher rate.,,,C,Trace the relevant clause or motion before choosing a problem or task.
+s04-P40-4,The southern Euphrates.,,,AH,Trace the relevant clause or motion before choosing a problem or task.
+s04-P40-5,At the Gulf shore.,,,AH,Trace the relevant clause or motion before choosing a problem or task.
+s04-P40-6,The century with the largest BCE labels.,,,B,Trace the relevant clause or motion before choosing a problem or task.
+s04-P39-4,A river guarantees everyone plenty of food.,,,A,Ask for a possible recipient and leave actual distribution open.
+s04-P43-4,The second crew was more productive because it hauled twelve crates.,,,C,Review the matching comparison privately.
+s04-P43-5,Neither job has to wait.,,,D,Review the matching comparison privately.
+s04-P43-6,Everyone gets an equal share because there is extra stock.,,,L,Review the matching comparison privately.
+s04-P44-3,Yes. Everyone who cuts grain is enslaved.,,,E,Review the matching comparison privately.
+s04-P44-4,Only men could organize the spinning.,,,M,Review the matching comparison privately.
+s04-P44-5,Assigning dye has no connection to what workers produce.,,,N,Review the matching comparison privately.
+s04-P44-6,"Priests and soldiers have the same duties, so either group must patrol.",,,AG,Review the matching comparison privately.
+s04-P45-3,Yes. The one name proves people believed in only one god.,,,P,Review the matching comparison privately.
+s04-P45-4,Yes. Every large building was a tomb.,,,O,Review the matching comparison privately.
+s04-P45-5,Yes. Every mark must be writing.,,,S,Review the matching comparison privately.
+s04-P45-6,Yes. Everyone listed agreed to work.,,,AF,Review the matching comparison privately.
+s04-P46-3,Yes. Cuneiform is the name of a god.,,,T,Review the matching comparison privately.
+s04-P46-4,Yes. Cuneiform could record only Sumerian.,,,F,Review the matching comparison privately.
+s04-P46-5,Nothing. The total was just decoration.,,,U,Review the matching comparison privately.
+s04-P47-3,The hill really spoke because the story says so.,,,V,Separate what the storyteller imagines from what a witness observed.
+s04-P47-4,The governor's intention proves completion.,,,G,Check the crew record for work still to do.
+s04-P47-5,The plaque proves every builder agreed.,,,G,Ask whose views are missing from the plaque.
+s04-P47-6,Royal praise reveals nothing about purpose.,,,Q,"After the first attempt, trace what the king promises to prevent."
+s04-P48-4,The complete rule must be earlier.,,,H,Compare dates before comparing how much survives.
+s04-P48-5,The king must have composed the poem.,,,AA,Identify the writer and the person praised.
+s04-P48-6,The writer witnessed the theft.,,,AB,Look for testimony that a particular theft occurred.
+s04-P48-7,Praise makes the source useless.,,,Q,Point to the word describing the donor.
+s04-P48-8,The promise proves completion.,,,G,Ask what an inspection could confirm.
+s04-P48-9,The neighbor caused the drought.,,,x,Check whether weather or careless watering caused the loss.
+s04-P49-3,Everyone pays the same charge.,,,R,Mark who is exempt.
+s04-P49-4,Everyone complied because the order exists.,,,G,Ask what evidence would show whether people followed the order.
+s04-P49-5,"My proposal is good, so the existing rule needs no assessment.",,,I,Apply the same borrower protection test to both lines.
+s04-P50-3,Staggering wins because I prefer it.,,,I,Ask how easily people can use the path under each arrangement.
+s04-P50-4,The rule was fair because I say so.,,,AC,Connect the verdict to the condition and answer the objection with a reason.
+s04-P51-1,The repair rule proves every wall was fixed.,,,G,Check the cited clue and allow a supported alternative.
+s04-P51-2,The work entry shows everyone agreed.,,,G,Check the cited clue and allow a supported alternative.
+s04-P51-3,The toll protects them because it is good.,,,AC,Check the cited clue and allow a supported alternative.
+s04-P51-4,Everyone owes the same fee.,,,R,Check the cited clue and allow a supported alternative.
+s04-P51-5,Every refund was paid because it was promised.,,,G,Check the cited clue and allow a supported alternative.
+s04-P51-6,Officials gained most because I say so.,,,AC,Check the cited clue and allow a supported alternative.
+s04-P52-1,Nineveh on the lower Euphrates.,,,AH,Check the cited clue and allow a supported alternative.
+s04-P52-2,The first millennium BCE comes before the fourth.,,,B,Check the cited clue and allow a supported alternative.
+s04-P52-3,A platform establishes the population density.,,,N,Check the cited clue and allow a supported alternative.
+s04-P52-4,Equal loads prove equal productivity.,,,C,Check the cited clue and allow a supported alternative.
+s04-P52-5,Traders must get supplies from both.,,,L,Check the cited clue and allow a supported alternative.
+s04-P52-6,It stays the same because the box count stays the same.,,,C,Check the cited clue and allow a supported alternative.
+s04-P52-7,The whole town is assured extra supplies.,,,L,Check the cited clue and allow a supported alternative.
+s04-P52-8,The town began on the date of the list.,,,AD,Check the cited clue and allow a supported alternative.
+s04-P52-9,The count and the official have nothing to do with each other.,,,N,Check the cited clue and allow a supported alternative.
+s03-P55-3,"We displayed the guide, so everyone has better water access.",,,H,Separate sharing from observed use and service change.
+s05-X56,Upper belongs at the top edge,,,A,Use only for this misconception. Credit supported alternatives.
+s05-X57,No repairs are needed because the Nile does everything,,,B,Use only for this misconception. Credit supported alternatives.
+s05-X57,Nothing crosses desert,,,I,Use only for this misconception. Credit supported alternatives.
+s05-X57,The flood season has no bearing on planting,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X58,A height record,,,C,Use only for this misconception. Credit supported alternatives.
+s05-X58,A dynasty is a building,,,J,Use only for this misconception. Credit supported alternatives.
+s05-X58,Only a religious figure with no government role,,,X,Use only for this misconception. Credit supported alternatives.
+s05-X59,The builders must have welcomed it,,,K,Use only for this misconception. Credit supported alternatives.
+s05-X59,Hatshepsut left no known project,,,W,Use only for this misconception. Credit supported alternatives.
+s05-X60,Anyone making jars was enslaved,,,D,Use only for this misconception. Credit supported alternatives.
+s05-X60,A meal proves consent,,,L,Use only for this misconception. Credit supported alternatives.
+s05-X60,The store depends on nobody,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-X61,Everyone obeyed,,,M,Use only for this misconception. Credit supported alternatives.
+s05-X61,This proves events after death,,,E,Use only for this misconception. Credit supported alternatives.
+s05-X61,Just one god,,,N,Use only for this misconception. Credit supported alternatives.
+s05-X61,Both judged in the same role,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-X61,Only to show riches,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-X61,Conduct did not matter,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-X61,Costly burial guaranteed honesty,,,U,Use only for this misconception. Credit supported alternatives.
+s05-X62,Middle came first,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-X62,No measurement helps,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-X62,Irrigation changes nothing,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X62,Numbers began with this crew,,,F,Use only for this misconception. Credit supported alternatives.
+s05-X63,Papyrus is the language,,,O,Use only for this misconception. Credit supported alternatives.
+s05-X63,Hieroglyphs are the sheet,,,T,Use only for this misconception. Credit supported alternatives.
+s05-X63,Stars have no link to dates,,,AD,Use only for this misconception. Credit supported alternatives.
+s05-X63,Giza belongs in Middle,,,AF,Use only for this misconception. Credit supported alternatives.
+s05-X63,Everything began in one reign,,,F,Use only for this misconception. Credit supported alternatives.
+s05-X64,Nubian peoples vanished,,,P,Use only for this misconception. Credit supported alternatives.
+s05-X64,The organization witnessed ancient smelting.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X64,Meroe only copied Egypt,,,G,Use only for this misconception. Credit supported alternatives.
+s05-R65,Everyone agreed,,,V,Use only for this misconception. Credit supported alternatives.
+s05-R65,Praise tells us nothing,,,H,Use only for this misconception. Credit supported alternatives.
+s05-X65,Every Nubian woman served in this role,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X65,The ancient maker wrote the modern label,,,AG,Use only for this misconception. Credit supported alternatives.
+s05-X66,They prove the procession happened,,,S,Use only for this misconception. Credit supported alternatives.
+s05-X66,They give everyone's view,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X66,Only royal finds count,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-X67,Only imitation,,,G,Use only for this misconception. Credit supported alternatives.
+s05-X67,Kandake was a personal name,,,Q,Use only for this misconception. Credit supported alternatives.
+s05-X67,Every woman had equal power,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X67,Shared poses mean identical societies,,,AJ,Use only for this misconception. Credit supported alternatives.
+s05-W68,Water organized crews.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-W68,Only the palace matters.,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-X68,The river made all the choices,,,B,Use only for this misconception. Credit supported alternatives.
+s05-X68,Royal pictures show every household,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X68,Only another royal picture counts,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-E1-1,Upper Egypt is north because it is at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E1-2,Downstream points south away from the sea.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E1-3,Upper Egypt is north because it is at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-E2-1,A named Nile feature had no consequence for human life.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E2-1,Desert stopped all contact.,,,I,Use only for this misconception. Credit supported alternatives.
+s05-E2-2,The Nile built Egypt without human choices.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-E2-3,Even a flood too low to reach the fields cannot hurt crops.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E3-1,A pharaoh's sacred and governmental authority were unrelated.,,,X,Use only for this misconception. Credit supported alternatives.
+s05-E3-2,Bigger royal figures were physically taller.,,,C,Use only for this misconception. Credit supported alternatives.
+s05-E3-3,Royal art represents every subject.,,,K,Use only for this misconception. Credit supported alternatives.
+s05-E3-4,A dynasty is a monument.,,,J,Use only for this misconception. Credit supported alternatives.
+s05-E3-5,Hatshepsut left no identifiable achievement.,,,W,Use only for this misconception. Credit supported alternatives.
+s05-E4-1,Social groups worked without depending on one another.,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-E4-2,All manual workers were enslaved.,,,D,Use only for this misconception. Credit supported alternatives.
+s05-E4-3,Food rations prove freedom.,,,L,Use only for this misconception. Credit supported alternatives.
+s05-E5-1,Egyptian polytheism meant worship of one god.,,,N,Use only for this misconception. Credit supported alternatives.
+s05-E5-2,All Egyptian gods had the same role.,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-E5-3,Judgment after death was unrelated to conduct.,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-E5-4,Mummification served only to display wealth.,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Funerary texts prove what happened after death.,,,E,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Funerary declarations prove how everyone behaved.,,,M,Use only for this misconception. Credit supported alternatives.
+s05-E5-5,Wealth alone ensured moral conduct.,,,U,Use only for this misconception. Credit supported alternatives.
+s05-E6-1,The New Kingdom preceded the Old Kingdom.,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-E6-2,Any kingdom's achievement can be placed in any period.,,,AF,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,A named Nile feature had no consequence for human life.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Egyptian mathematics had no practical use.,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Star observations were unrelated to reckoning time.,,,AD,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Papyrus is a language.,,,O,Use only for this misconception. Credit supported alternatives.
+s05-E6-3,Hieroglyphs are the writing surface.,,,T,Use only for this misconception. Credit supported alternatives.
+s05-E6-4,All achievements were invented in one kingdom.,,,F,Use only for this misconception. Credit supported alternatives.
+s05-E7-1,A shared feature makes two societies identical.,,,AJ,Use only for this misconception. Credit supported alternatives.
+s05-E7-2,Kush merely copied Egypt.,,,G,Use only for this misconception. Credit supported alternatives.
+s05-E7-2,Huy served Egypt during the later period of Kushite rule over Egypt.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-E7-3,Only royal records count as historical evidence.,,,AI,Use only for this misconception. Credit supported alternatives.
+s05-E7-4,Kandake was one queen's personal name.,,,Q,Use only for this misconception. Credit supported alternatives.
+s05-E7-5,Selected representations prove everyone's status or experience.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-E8-1,A modern source record has the same maker as its ancient subject.,,,AG,Use only for this misconception. Credit supported alternatives.
+s05-E8-2,Insufficient evidence for a claim proves its opposite.,,,AH,Use only for this misconception. Credit supported alternatives.
+s05-E8-2,A biased source is useless.,,,H,Use only for this misconception. Credit supported alternatives.
+s05-E8-3,Selected representations prove everyone's status or experience.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-E8-4,Two pictures automatically prove an event.,,,R,Use only for this misconception. Credit supported alternatives.
+s05-E8-4,A later source is an eyewitness to an earlier event.,,,S,Use only for this misconception. Credit supported alternatives.
+s05-E8-5,There is nothing left to ask because Huy speaks for everyone.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-X70,I changed it because I got a mark.,,,AH,Use only for this misconception. Credit supported alternatives.
+s05-X70b,One order gives everyone’s views.,,,V,Use only for this misconception. Credit supported alternatives.
+s05-P56-1,Water built the offices by itself.,,,B,Link a find to a human task.
+s05-P56-2,The Nile now flows toward Aswan from the sea.,,,A,Check the mouth against the current.
+s05-P56-3,Nubia starts exactly at the modern line because that is where history starts.,,,A,Check the extent on both sides of the line.
+s05-P57-1,The river built every bank people needed.,,,B,Accept a supported mark for water management.
+s05-P57-2,No one could reach the market across dry land.,,,I,Trace a possible journey and a cost.
+s05-P57-3,Plant the whole dry field because the calendar says so.,,,AB,Accept other feasible choices linked to water level and timing.
+s05-P58-1,River level makes no difference to work.,,,AB,Look for a task that responds to a condition.
+s05-P58-2,The official must be twice as tall.,,,C,Compare the same two people across views.
+s05-P58-3,Kneeling proves that every visitor agreed with the ruler.,,,K,Accept interpretations grounded in the setting and a visible choice. Require a genuine unknown.
+s05-P59-1,A royal beard proves everyone supported the ruler.,,,K,Separate a symbol from public reaction.
+s05-P59-2,Only the statue tells us where the expedition went.,,,W,Require the account that names the expedition.
+s05-P59-3,Everyone on the journey chose the scene together.,,,K,Separate a plausible royal interest from knowledge of a particular decision.
+s05-P59-4,"The scene shows riches, so everyone at Punt was pleased.",,,K,"Check a claim, attributed detail, reasoning about selection and a specific unanswered viewpoint."
+s05-P60-1,The ruler spoke for every builder.,,,K,Accept a specific voice absent from the display.
+s05-P60-2,The order affects nobody else’s work.,,,Y,Listen for the displaced task.
+s05-P60-3,A bakery proves everyone volunteered.,,,L,"Require a find, its role in support and a particular unknown about choice."
+s05-P61-1,Anubis and every other god had exactly the same job.,,,Z,Check one attributed role against the description.
+s05-P61-2,The denial proves that nobody caused hunger.,,,M,Accept a marked purpose or denial with a plausible explanation.
+s05-P61-3,An expensive preparation proves a person was honest.,,,U,Check a plausible resource inference and a limit specific to conduct.
+s05-P62-1,1600 BCE is earlier because the number is smaller.,,,AE,Follow the direction toward the Common Era.
+s05-P62-2,That year must be when people invented canals.,,,F,Distinguish the dated example from the origin of a practice.
+s05-P62-3,Measurement cannot help anyone distribute water.,,,AC,Accept any relevant dimension tied to a decision and an explicit limit of this model.
+s05-P63-1,The season never affected planting.,,,AB,Check for a water change linked to timing.
+s05-P63-2,Reading the stone itself gives the meaning without comparing signs.,,,T,Look for comparison across versions of the same message.
+s05-P63-3,Once there is a date the flood must arrive exactly on schedule.,,,AD,Require a link between entries and scheduling with a plausible limit.
+s05-P64-1,A resource on a map proves that every nearby person made the same product.,,,V,Accept a specific feature linked to a plausible activity.
+s05-P64-2,A line for gold tells us everything about city life.,,,AI,"Require a settlement detail, its contribution beyond the route and a specific gap."
+s05-P65-1,The scene must express the wishes of every person shown.,,,V,Accept a plausible interest grounded in a particular choice.
+s05-P65-2,Davies chose the ancient procession and interviewed everyone in it.,,,AG,"Attribute the ancient selection, connect it to an inference and ask about an unrecorded experience."
+s05-P66-1,Two independent witnesses made separate reports of the scene.,,,R,Trace both back to one selection.
+s05-P66-2,Only a king’s words can establish a royal project.,,,AI,Accept a specific independently preserved trace and what it bears on.
+s05-P66-3,The royal names translate the entire message and settle every question about life there.,,,V,"Check attribution, an inference from local evidence and a question tied to language or time."
+s05-P67-1,We know every resident's view because we can read the signs.,,,V,Restrict the claim to recognized evidence.
+s05-P67-2,Egypt controlled Kush in both periods and Kush had no power of its own.,,,G,Match each direction with its period.
+s05-P67-3,One building site and one ironworking site reveal every job in both societies.,,,V,Check a date or period and evidence on both sides. Record the limit separately.
+s05-P57-4,The river ends at the first cataract.,,,A,Look for the branching coastal end before turning maps.
+s05-P56-4,North must be at the top.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-P57-5,Upper belongs at the top edge.,,,A,Use only for this misconception. Credit supported alternatives.
+s05-P58-4,The river will manage the closed gate by itself.,,,B,Use only for this misconception. Credit supported alternatives.
+s05-P58-5,No traveler can cross.,,,I,Use only for this misconception. Credit supported alternatives.
+s05-P58-6,Planting time cannot change.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P59-5,It establishes actual height.,,,C,Use only for this misconception. Credit supported alternatives.
+s05-P59-6,The palace must change for a dynasty to change.,,,J,Use only for this misconception. Credit supported alternatives.
+s05-P59-7,A religious claim means the ruler has no governmental authority.,,,X,Use only for this misconception. Credit supported alternatives.
+s05-P58-7,The river makes no difference to carrying grain.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P58-8,Every part of the field has the same planting conditions.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P58-9,Stronger floods always produce larger harvests.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-X57,Boats made no difference to moving goods.,,,AB,Use for a missed transport consequence. Credit supported alternatives.
+s05-P60-4,The praise tells us the builders agreed.,,,K,Use only for this misconception. Credit supported alternatives.
+s05-P60-5,Hatshepsut ordered no expedition.,,,W,Use only for this misconception. Credit supported alternatives.
+s05-P61-4,Making sandals establishes enslavement.,,,D,Use only for this misconception. Credit supported alternatives.
+s05-P61-5,Lunch establishes voluntary service.,,,L,Use only for this misconception. Credit supported alternatives.
+s05-P61-6,Each group works without relying on another.,,,Y,Use only for this misconception. Credit supported alternatives.
+s05-P62-4,The hope proves an afterlife event.,,,E,Use only for this misconception. Credit supported alternatives.
+s05-P62-5,Everyone followed the written ideal.,,,M,Use only for this misconception. Credit supported alternatives.
+s05-P62-6,One god.,,,N,Use only for this misconception. Credit supported alternatives.
+s05-P62-7,Both gods performed the same duty.,,,Z,Use only for this misconception. Credit supported alternatives.
+s05-P62-8,Preservation only displayed wealth.,,,AA,Use only for this misconception. Credit supported alternatives.
+s05-P62-9,Conduct had no bearing on judgment.,,,AK,Use only for this misconception. Credit supported alternatives.
+s05-P62-10,A modest burial proves poor conduct.,,,U,Use only for this misconception. Credit supported alternatives.
+s05-P63-4,Width cannot help a construction crew.,,,AC,Use only for this misconception. Credit supported alternatives.
+s05-P63-5,A canal makes no difference to a dry plot.,,,AB,Use only for this misconception. Credit supported alternatives.
+s05-P63-6,The plan establishes the first canal.,,,F,Use only for this misconception. Credit supported alternatives.
+s05-P63-7,New Kingdom comes first.,,,AE,Use only for this misconception. Credit supported alternatives.
+s05-P64-3,The Foundation speaks for every Nubian person.,,,V,Accept equivalent wording for the limit and the Foundation's own aim.
+s05-P65-3,Nubian peoples vanished long ago.,,,P,Connect the Foundation's support for artists to living communities without assuming practices never change.
+s05-P65-4,The club witnessed ancient weaving.,,,S,Separate a modern aim from evidence of ancient practice.
+s05-P65-5,Kush only copied Egypt and made nothing locally.,,,G,Connect the firing evidence to local production. The design's origin remains open.
+s05-P64-4,Papyrus is the language on the roll.,,,O,Identify papyrus as the writing surface.
+s05-P64-5,The hieroglyphs are the plant sheet.,,,T,Identify the ink signs as writing.
+s05-P64-6,A returning star tells us nothing about the seasons.,,,AD,Credit seasonal recurrence tracked by a recurring star observation.
+s05-P64-7,File 1400 BCE under the Middle Kingdom.,,,AF,Place the date in the New Kingdom band.
+s05-P64-8,Yes. Ink was invented when this roll was made.,,,F,Credit no. Evidence of use cannot establish first use.
+s05-P65-6,The plaque proves that all visitors loved the gift.,,,V,Identify the donor and guests. Attribute the praise and leave universal agreement unproved.
+s05-P65-6,"The praise is biased, so we learn nothing from the plaque.",,,H,Identify the donor and guests. Attribute the praise and leave universal agreement unproved.
+s05-P65-7,"The king speaks for both sides, so the stone records how everyone responded.",,,V,Identify the Egyptian royal voice and the absence of a reply from people facing conquest.
+s05-P65-8,The boast makes the sign useless even for identifying its sponsor and audience.,,,H,Identify the general as sponsor and arriving traders as audience.
+s05-P66-4,The collector painted the animal and labeled it a prize.,,,AG,Separate the artist who made the image from the collector who interpreted it.
+s05-P66-5,The label proves that every owner won the pot as a prize.,,,V,"Accept an unresolved question about the owners, their status or their use of the pot."
+s05-P66-6,"The collector could be wrong, so the label tells us nothing.",,,H,Credit the label as evidence of the later interpretation.
+s05-P66-7,The later buildings and stela confirm that Senwosret advanced the border.,,,S,"For each source require kind, period, independence and a question grounded in the evidence. The boundary claim stands alone. The buildings and stela are separate evidence of royal projects at other times. Neither verifies the border advance."
+s05-P66-7,Only the royal texts count. The burial buildings add no evidence.,,,AI,"For each source require kind, period, independence and a question grounded in the evidence. The boundary claim stands alone. The buildings and stela are separate evidence of royal projects at other times. Neither verifies the border advance."
+s05-P67-4,Two copies mean two independent drawings.,,,R,Count the shared original once.
+s05-P67-5,The later hearth confirms the feast in the drawing.,,,S,Credit no. The later hearth cannot verify a particular earlier meal.
+s05-P67-6,Only royal drawings can tell us about meals.,,,AI,Credit possible domestic cooking as an inference from the hearth.
+s05-P67-7,"If no meal is recorded, nobody ate.",,,AH,Credit no. Silence cannot establish the opposite claim.
+s05-P67-8,The royal feast shows what all families ate then.,,,V,Accept a specific missing perspective bounded by the royal scene and the later date of the house.
