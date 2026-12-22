@@ -646,7 +646,7 @@ s03-A122H,Names baseball without stating a main idea.,,,B,Use error B when this 
 s03-A122I,Attributes the outcome to fame alone.,,,C,Use error C when this is the pattern in the response.
 s03-A122J,Lists unrelated names without an explanation.,,,D,Use error D when this is the pattern in the response.
 s03-A122K,Insists that barrier always means a fence.,,,Y,Use error Y when this is the pattern in the response.
-s03-A122L1,The word means a school kept its records separate.,,,Y,Use error Y when this is the pattern in the response.
+s03-A122L1,Prospective spectators are already sitting at the game.,,,Y,Use error Y when this is the pattern in the response.
 s03-A122L2,Inter means after.,,,AL,Use error AL when this is the pattern in the response.
 s03-A122M,Keeps an approximate reading despite the printed letters.,,,Z,Use error Z when this is the pattern in the response.
 s03-A122N1,Offers only a topic label.,,,D,Use error D when this is the pattern in the response.
