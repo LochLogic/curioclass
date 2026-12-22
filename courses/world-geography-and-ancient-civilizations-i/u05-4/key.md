@@ -82,7 +82,7 @@ Teacher only. Score every part 2 when it is right without help, 1 when it is par
 
 **s05-E8-2** H portrays tribute at one moment. K documents later households. Neither establishes perpetual subjection and the gap alone cannot prove perpetual independence. Accept a supported challenge using known changes of rule. Credit each source’s use. (AH H)
 
-**s05-E8-3** For example, Card H is Egypt’s own picture, so we cannot learn what the people from Nubia thought. Or, Card K does not name the residents, so we cannot learn what they thought about their town. Accept any grounded limit of either card, tied to what it keeps us from knowing. A copied card sentence alone scores 1. (V)
+**s05-E8-3** For example, Card H is Egypt’s own picture, so we cannot learn what the people from Nubia thought. Or, Card K does not name the residents, so we cannot learn what they thought about their town. Accept any grounded limit of either card, tied to what it keeps us from knowing. A copied card sentence alone scores 1. Score 1 when the second half only repeats the first, such as names that are unknown and so cannot be learned. An answer that repeats 3.3 must also say what about the card causes the limit. (V)
 
 **s05-E8-4** No. The copy depends on the painting and the independent settlement material dates centuries later. It cannot confirm this procession. (R S)
 
