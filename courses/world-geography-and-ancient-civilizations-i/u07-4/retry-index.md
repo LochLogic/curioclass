@@ -13,7 +13,7 @@ This index is made up. Each line has a mistake.
 |---|---|
 | 1 | Letter to the Romans, written by Jesus |
 | 2 | Exodus, a Gospel |
-| 3 | Psalms, not used by Christians |
+| 3 | Genesis, not used by Christians |
 | 4 | Salvation, a book of the New Testament |
 | 5 | Death of Jesus, ordered by the Jewish people |
 

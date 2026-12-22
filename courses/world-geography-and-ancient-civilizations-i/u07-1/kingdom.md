@@ -18,7 +18,7 @@ credit: ours
 | 722 BCE | Assyria conquers Israel. |
 | 586 BCE | Babylon destroys the first temple and forces many people of Judah into exile. |
 | 538 BCE | Babylon has fallen to Persia. King Cyrus of Persia lets people go home and build again. Many stay in Babylonia. |
-| 63 BCE | A Roman army takes Jerusalem. Rome rules after that. |
+| 63 BCE | A Roman army takes Jerusalem. Rome has power over the land after that. |
 | 70 CE | Rome destroys the second temple. |
 
 *The gaps between dates are not equal.*

@@ -24,7 +24,7 @@ Name ______________________________
 | Event | Number |
 |---|---|
 | a. Rome destroys the temple. | |
-| b. In the Hebrew Bible’s account, Saul, David and Solomon rule. | |
+| b. In the Hebrew Bible’s account, the first three kings rule one kingdom. | |
 | c. Babylon destroys the temple. | |
 | d. The temple is built again. | |
 | e. Assyria conquers the northern kingdom. | |

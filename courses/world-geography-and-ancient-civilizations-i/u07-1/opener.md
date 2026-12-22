@@ -9,7 +9,7 @@ credit: ours
 
 These five days open unit 7. Students map the lands where Judaism, Christianity and Islam began, follow two journeys in the Hebrew Bible, and find out how Jewish life went on after the temple was lost.
 
-**Before day 85.** Hand back the slips from day 84 in the Warm-up, and put each student’s open question on the board if it fits the unit. Make the section 7.1 pack for each student and hand it out on day 85. It holds the six source sheets, printed once and stapled: Three accounts of Abraham, Places and dates, Two journeys, A kingdom and a stone, Laws for everyone, and After the temple. Hand out only the Genesis card at first. Students answer the exit box question about it before any talk. A letter that a student did not close on day 84 is still open, and this unit meets some of those letters again.
+**Before day 85.** Hand back the slips from day 84 in the Warm-up, and put each student’s open question on the board if it fits the unit. Make the section 7.1 pack for each student and hand it out on day 85. It holds the six source sheets, printed once and stapled: Three accounts of Abraham, Places and dates, Two journeys, A kingdom and a stone, Laws for everyone, and After the temple. Hand out the pack folded so that only Card 1 shows. Students answer the exit box question about it before any talk. A letter that a student did not close on day 84 is still open, and this unit meets some of those letters again.
 
 | Unit 6 letters still open | Where this unit meets them |
 |---|---|

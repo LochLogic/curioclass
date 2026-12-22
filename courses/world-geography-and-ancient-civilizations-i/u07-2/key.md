@@ -11,7 +11,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 ## Questions
 
-**s07-X90** The Hebrew Bible already taught people to love their neighbors, and Jesus was a Jewish teacher. The Romans crucified him. Accept Leviticus or the Ten Commandments as the older teaching. Accept other events in the Gospels, such as teaching in Galilee or answering a question about taxes. (F O)
+**s07-X90** The Hebrew Bible already taught people to love their neighbors, and Jesus was a Jewish teacher. The Romans crucified him. Accept Leviticus, the Hebrew Bible or Jewish law as the older teaching. Accept other events in the Gospels, such as teaching in Galilee or answering a question about taxes. (F O)
 
 **s07-P90-1** Caesar was the ruler of Rome, so Rome had power over the land and could collect taxes. Accept a question about Roman power that uses a detail from the note. A line copied from the note with no link to power earns no credit. (F)
 

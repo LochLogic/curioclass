@@ -26,7 +26,7 @@ These arrows show what the texts say. They do not come from things dug out of th
 | Person | What the text says |
 |---|---|
 | Isaac | Abraham’s son, born in Canaan |
-| Jacob | Isaac’s son. He took his whole family to Egypt. |
+| Jacob | Isaac’s son. He took his whole family to Egypt because there was no food. |
 
 The family grew into a people, the Israelites. **Exodus** says that a later king of Egypt forced them to work.
 

@@ -37,7 +37,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **s07-X89** People already learned and gathered in synagogues before 70 CE. After the loss, rabbis still studied and taught. So Jewish learning did not end with the temple. Score two parts, use of both notes and what went on. Copying both notes without saying what went on earns the first part only. (E N)
 
-**s07-P89-1** They taught the law to students, and they set times for daily prayer in words. (E)
+**s07-P89-1** They taught the law to students, and they set times for daily prayer in words. Accept any words that mean the same. A line copied word for word from an account earns no credit. (E)
 
 **s07-P89-2** The Middle East and North Africa, and North America. It cannot tell how often people go to services. Accept any thing that the question did not ask, such as what each person believes or how a family keeps a holiday. (AG)
 
@@ -49,7 +49,7 @@ Teacher only. Score every part that the question asks for, and nothing more. Giv
 
 **Two journeys.** Ur to Haran to Canaan, then Jacob’s family to Egypt, then Moses and the Israelites out of Egypt. No route or date is known from things found in the ground.
 
-**A kingdom and a stone.** The Hebrew Bible names David, tells which city was the capital and describes his rule. The stone names David’s house. It does not name the capital or the size. A name shows that people knew of a ruling family. It does not measure land. Scholars debate how large the early kingdom was.
+**A kingdom and a stone.** The Hebrew Bible names David, tells which city was the capital and describes his rule. The stone names David’s house. It does not name the capital or the size. A name shows that people knew of a ruling family. It does not measure land. Scholars debate how large the early kingdom was. The Hebrew Bible does describe how far Solomon ruled. This sheet does not show it, so accept ‘not on this sheet.’
 
 **Laws for everyone.** Rest is for the whole household and for strangers, so each of them matters. Honoring parents is for every child. The rule for kings puts the king under the same law. Jewish belief holds that there is one God.
 

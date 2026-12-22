@@ -33,6 +33,7 @@ Christianity began among Jewish people. Islam began later, in Arabia, where Jewi
 | People who named no religion | up by 270 million |
 | Hindus | up by 126 million |
 | Christians | up by 122 million |
+| Jewish people | up by nearly 1 million |
 
 *Estimates by Pew Research Center, 2025, from censuses, surveys and population registers. The question was “What is your religion, if any?”*
 
