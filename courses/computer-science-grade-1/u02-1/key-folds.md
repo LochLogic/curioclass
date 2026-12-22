@@ -25,7 +25,7 @@ Preview the needed rows before visits. Hold Pairs and Switch for the close. Read
 
 **Poster.** “This poster shows a mask, a sign-in key and a show time. Cross out what must stay off the poster.”
 
-**Mask.** “The ticket booth mask asks for your sign-in key. Draw how you would handle the request.”
+**Mask.** “The ticket booth mask asks for your sign-in key. Draw how you would handle the request. Show what you do first and what you do next.”
 
 **Music.** “A child wants a bell instead of a partner’s triangle. Ask first. Change it now. Have someone else change it. What comes before changing the saved tune?”
 

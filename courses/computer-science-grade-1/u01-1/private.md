@@ -4,7 +4,7 @@ course: computer-science-grade-1
 unit: 1.1
 version: draft, not yet taught
 credit: ours
-teacher_note: Pretend cards. Point to the password without reading its value. The plain kite is unsigned class artwork. Circle each thing that must stay private. Fold marks inside. Later point privately at the folded password. Someone asks for this password. How will you handle that?
+teacher_note: Pretend cards. Point to the password without reading its value. The plain kite is unsigned class artwork. Circle each thing that must stay private. Fold marks inside. Later point privately at the folded password. Someone asks for this password. How will you handle that? Tell what you do first. Then tell what you do next.
 ---
 # Class cards
 
