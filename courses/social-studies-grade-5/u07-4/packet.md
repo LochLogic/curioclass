@@ -16,7 +16,7 @@ teacher_note: Sealed until day 111. Curio Class renderings. Read originals from 
 
 **Routes** West ← Mississippi River ← Southeast, approximate phases
 
-Choctaw 1831 · Chickasaw 1837 · Muscogee 1836–37 · Cherokee 1838–39 · Seminole through 1842
+Choctaw 1831 · Chickasaw 1837 · Muscogee 1836–37 · Cherokee 1838–39 · Seminole through 1858
 
 **J** Jackson, 1830. Removal would enrich states.
 
