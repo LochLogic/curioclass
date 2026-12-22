@@ -9,7 +9,7 @@ credit: ours
 
 A writer drafts this opening for Tal in Cucumbers.
 
-“I’m Tal. I was still embarrassed at the foot of the hill.”
+“I’m Tal. I was still thinking about it at the foot of the hill.”
 
 Which note gives the writer a change that will help a new listener?
 

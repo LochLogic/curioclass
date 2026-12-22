@@ -7,7 +7,7 @@ credit: ours
 ---
 # A matched pair
 
-Look back at Ed’s offer in Broccoli. It begins “Ed rested the clipboard.”
+Look back at Ed’s offer in Broccoli. Read the two paragraphs that begin with “Ed rested the clipboard.”
 
 Fill the first blank from the chapter. Then choose the word that completes the pair.
 
