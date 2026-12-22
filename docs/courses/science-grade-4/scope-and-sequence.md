@@ -135,15 +135,15 @@ Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Usi
 
 | Unit | Q | M | I | D | Mth | E | A | O | Pat | CE | Sc | Sys | EM | SF | SC |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1. Faster and harder (days 1 to 15) | 1, 7, 11, 14 | 1, 10, 12, 15 | 2, 3, 8, 9 | 4 | none | 5, 6, 11, 13, 14 | 5, 10 | none | 4 | 2 to 6 | none | none | 5 to 14 | none | none |
+| 1. Faster and harder (days 1 to 15) | 1, 7, 11, 14 | 1, 10, 12, 15 | 2, 3, 8, 9 | 4 | 4 | 5, 6, 11, 13, 14 | 5, 10 | none | 4 | 2 to 6 | none | none | 5 to 14 | none | none |
 | 2. Energy on the move (days 16 to 38) | 16, 24 | 16, 19, 23, 35, 38 | 17 to 22, 36 | 26, 28, 34 | 34 | 23, 25 to 29, 32, 33, 36, 37 | 17, 28, 34 | 30 to 34, 37 | none | 22, 32, 33, 37 | none | none | 16 to 23, 25, 27, 29, 35, 36 | none | none |
 | 3. Waves and messages (days 42 to 56) | 42, 49 | 42, 44 to 47, 54 to 56 | 43, 51, 52 | 53 | none | 49, 50 | 47, 53 | 48 | 42 to 46, 48 to 50, 53 to 55 | none | none | none | 42, 45 | none | none |
-| 4. The changing land (days 57 to 73) | 57 | 57, 66 to 68, 70, 73 | 59 to 61, 65, 71 | 58, 62 | none | 62, 66, 69 to 72 | 63, 69 | 69 | 67 to 70, 72 | 58 to 65, 71 | 66, 70 | none | none | none | 66, 70 |
+| 4. The changing land (days 57 to 73) | 57 | 57, 66 to 68, 70, 73 | 59 to 61, 65, 71 | 58, 62 | 60, 62 | 62, 66, 69 to 72 | 63, 69 | 69 | 67 to 70, 72 | 58 to 65, 71 | 66, 70 | none | none | none | 66, 70 |
 | 5. Earth's patterns and hazards (days 77 to 93) | 77 | 77, 78, 81 | 85, 87, 88 | 79 to 82, 92 | 89 | 84, 86, 88, 91, 92 | 90 | 83 | 77, 79 to 82, 91, 92 | 83 to 85, 87 to 90, 92 | none | none | none | none | none |
 | 6. Senses and structures (days 94 to 117) | 94, 104 | 94, 96 to 99, 101 to 103, 113 to 115, 117 | 95, 100, 107 | 100 to 102, 106 | none | 98, 105 | 106, 107, 110 to 112, 114, 116, 117 | none | none | 95 to 97, 103, 115 | none | 99 to 103, 107, 109 to 113, 115 to 117 | none | 104 to 113, 116 | none |
 | Course checks and responses (days 39 to 41, 74 to 76, 118 to 120) | 39, 74 | 74, 118, 119 | 75 | 75, 118 | none | 39, 74, 75, 118 | 39, 40, 119 | 40 | 74, 75, 118 | 40, 75, 118 | none | 119 | 39 | 119 | none |
 
-Gaps: none; every practice and concept has at least one day. The thinnest: Using Mathematics and Computational Thinking (days 34, 89); Scale, Proportion, and Quantity (days 66, 70); Stability and Change (days 66, 70).
+Gaps: none; every practice and concept has at least one day. The thinnest: Scale, Proportion, and Quantity (days 66, 70); Stability and Change (days 66, 70).
 
 ## Course-level checks
 

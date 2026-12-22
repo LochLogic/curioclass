@@ -186,14 +186,14 @@ Key. Practices: Q, Asking Questions and Defining Problems; M, Developing and Usi
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1. Push, pull, bounce (days 1 to 18) | 1 | 1, 2, 8, 10, 14, 16 | 5, 6, 11 | 3, 5 to 7, 11, 15, 17 | 4, 9, 11 to 13, 16, 17 | 14, 16, 17 | 15 | none | none | 5 to 8, 17 | none | 10, 13, 16, 17 | none | none | none |
 | 2. Softer landings (days 19 to 30) | 19, 20, 29 | 19, 29 | 22, 24, 27 | 21, 24, 25, 27, 29 | 29 | 20, 23, 25, 26, 28, 29 | 28 | none | none | 21, 22, 25, 27, 29 | none | 29 | none | 26, 28, 29 | none |
-| 3. Where will the spacecraft be? (days 31 to 46) | 31 | 31, 35, 43, 44 | none | 36, 38, 41 | 33, 34, 39 to 42, 45, 46 | 38, 42, 43, 45 | none | none | 35, 37 to 39, 45 | 31 | 33 to 35, 39, 40, 45 | none | 36, 45 | none | none |
+| 3. Where will the spacecraft be? (days 31 to 46) | 31 | 31, 35, 43, 44 | none | 36, 38, 41 | 33, 34, 39 to 42, 45, 46 | 38, 42, 43, 45 | 44 | none | 35, 37 to 39, 45 | 42, 43 | 33 to 35, 39, 40, 45 | none | 36, 45 | none | none |
 | 4. The first hill (days 47 to 62) | 47 | 47, 51, 52, 54, 56 to 62 | 49, 53, 55 | 49, 53 | 50, 59, 61 | 60, 62 | 61 | none | none | 55, 57, 61 | none | 52, 56, 57, 60, 61 | 47, 49, 51 to 61 | none | none |
 | 5. Spin a wheel, light a lamp (days 66 to 76) | 66 | 66, 73, 75 | 68 to 71, 75 | 72, 75 | none | 73, 75, 76 | 72, 74 | 75 | none | 68 to 70, 72, 75 | none | none | 67, 73, 75 | none | none |
 | 6. Messages made of waves (days 77 to 92) | 77, 85, 91 | 77, 90 | 79 | 81, 91 | 79, 80, 91 | 82, 86 to 89, 91 | 82, 91 | 89 to 91 | none | 81, 82, 86, 87, 89, 91 | none | none | 87, 91 | none | 84, 91 |
-| 7. Light, two ways (days 93 to 106) | 93 | 93, 105 | 102 | 95, 96 | none | 100, 103 | 97, 98, 102 to 106 | 101, 102, 105, 106 | none | 99, 100, 102, 105 | none | 97, 98, 105 | 94, 99 | none | none |
-| 8. Where your atoms came from (days 110 to 127) | 110 | 113, 116, 118, 123, 126, 127 | none | 112, 114, 115, 120 to 122, 126 | 119, 126 | 110, 116, 117, 123 to 127 | none | 119 | 121 | 125 | 114 to 116, 126 | none | 113, 117 to 120, 122, 123, 126 | none | 115 |
+| 7. Light, two ways (days 93 to 106) | 93 | 93, 105 | 102 | 95, 96 | none | 100, 103 | 97, 98, 102 to 106 | 101, 102, 105, 106 | none | 99, 100, 102, 105 | none | 98, 105 | 94, 99 | none | none |
+| 8. Where your atoms came from (days 110 to 127) | 110 | 113, 116, 118, 123, 126, 127 | none | 112, 114, 115, 120 to 122, 126 | 119, 126 | 110, 116, 117, 123 to 127 | 125 | 119 | 121 | 125 | 114 to 116, 126 | none | 113, 117 to 120, 122, 123, 126 | none | 115 |
 | 9. The restless Earth (days 128 to 145) | 128 | 128, 130 to 133, 135, 137, 142 to 145 | none | 130, 131, 138, 139 | 138, 144 | 134, 141, 143 | 140, 144 | none | 138, 139, 144 | none | 136, 144 | none | 132, 133, 137, 143 | none | 135, 136, 144 |
-| 10. Older than Earth (days 146 to 155) | 146 | 146 | 151 | 149 to 151 | 154 | 146, 148, 150, 152 to 155 | 153, 154 | none | none | none | 147 | none | none | none | 148, 152 to 155 |
+| 10. Older than Earth (days 146 to 155) | 146 | 146 | 151 | 149 to 151 | 154 | 146, 148, 150, 152 to 155 | 153, 154 | none | 150 | none | 147 | none | none | none | 148, 152 to 155 |
 | Course checks and responses (days 63 to 65, 107 to 109, 156 to 160) | 107 | 64, 156, 157 | none | 63 | 63, 64, 107 | 156, 158, 159 | 157 | 108 | 157 | 63, 107, 108 | 64, 156 | 63 | 64, 156, 157 | none | 107, 158 |
 
 Gaps: none; every practice and concept has at least one day. The thinnest: Structure and Function (days 26, 28, 29).
