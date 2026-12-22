@@ -153,28 +153,28 @@ science-grade-7,s06,,term,water use,progression row s7-human-impact-design (MS-E
 science-grade-7,s06,,term,land use,progression row s7-human-impact-design (MS-ESS3-3),planned,
 science-grade-7,s06,,term,pollution,progression row s7-human-impact-design (MS-ESS3-3),planned,
 science-grade-7,s06,,term,solution,progression row s7-human-impact-design (MS-ESS3-3),planned,
-science-grade-7,u01-3,,case,"day 13 checkpoint: input U and output V, six-property profiles, invented for practice","s01 field 5; formative only, responded to on day 14",planned,
-science-grade-7,u01-3,,term,state change,"review of science-grade-6 s03 (state change, s6-state-change); planned only; here contrasted with reaction by the profile test",planned,no
-science-grade-7,u01-3,,term,reaction (new substance shown by a new property profile),taught days 14 to 17; the same idea as MS-PS1-2's before-and-after comparison,planned,yes
-science-grade-7,u01-3,,term,condense,review of science-grade-6 s03 (s6-state-change); planned only; day 16 retrieval,planned,yes
-science-grade-7,u01-3,,model,input-output model with new substances on the output side,day 14; revision of the class particle model from science-grade-7 u01-1 day 6 (boundary),planned,
-science-grade-7,u01-3,,model,"two competing particle accounts: move apart, and break and regroup",day 15; both labeled still being tested; neither withdrawn; atoms added day 18,planned,
-science-grade-7,u01-3,,routine,"claim-evidence-reasoning with qualified wording (is supported, is not ruled out)","written task day 17; the qualified wording comes from section 1.2 day 12, which has no ledger row yet",planned,
-science-grade-7,u01-3,,case,"heated water and electrically treated water, supplied records",days 15 to 17; invented except where the unit plan's day 16 and 17 source rows back a number; no apparatus run,planned,
-science-grade-7,u01-3,,case,"exit cases P, W, S (E14); liquid Q (E15); solid M (E16); liquid T and gas G (E17)","invented for practice; exits only, never practice",planned,
-science-grade-7,u01-4,,term,atom,day 18; labels on cards only; no atomic masses or symbols,planned,yes
-science-grade-7,u01-4,,term,molecule,day 19; a separate group of atoms,planned,yes
-science-grade-7,u01-4,,term,crystal (repeating arrangement),"day 19; starts MS-PS1-1, completed in unit 3",planned,yes
-science-grade-7,u01-4,,term,conservation of atoms,day 20; every kind of atom counted before and after,planned,yes
-science-grade-7,u01-4,,term,receptor,day 21; MS-LS1-8 share begun in grade 6 unit 6; review where the grade 6 row exists; planned only,planned,yes
-science-grade-7,u01-4,,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",day 20; replaces nothing; day 15 accounts relabeled with atoms on day 18,planned,
-science-grade-7,u01-4,,model,claim-evidence-reasoning,"review of science-grade-6 s04 (s6-geologic-time); planned only; day 18 adds evidence, not authority",planned,
-science-grade-7,u01-4,,text,day 18 reading on how evidence revised an early water model,checked source row in s01 field 10; water-model revision only,planned,
-science-grade-7,u01-4,,text,day 21 reading on how odors are detected,"checked source row in s01 field 10; evaporation, receptor combinations, brain signals",planned,
-science-grade-7,u01-4,,case,"peroxide closed and open apparatus (item 3, s01-E3)",kept product day 20; withheld until then; never practice,planned,
-science-grade-7,u01-4,,case,"stone weathering P, Q, R with scraped control (items 1 and 2)",day 22 end sitting; kept out of teaching examples,planned,
-science-grade-7,u01-4,,case,exit cases substance Z (E18); carbon-oxygen molecule and sodium-chlorine crystal (E19),invented for practice; exits only,planned,
-science-grade-7,u01-4,,routine,"four repair groups by error route, then a fresh recheck",day 23; review of science-grade-7 u01-3 day 14 response routine; planned only,planned,
+science-grade-7,u01-3,13,case,"day 13 checkpoint: input U and output V, six-property profiles, invented for practice","s01 field 5; formative only, responded to on day 14; First seen on the checkpoint.",written,
+science-grade-7,u01-3,16,term,state change,"review of science-grade-6 s03 (state change, s6-state-change); planned only; here contrasted with reaction by the profile test; review of science-grade-6 u03-3 day 66",written,no
+science-grade-7,u01-3,14,term,reaction (new substance shown by a new property profile),taught days 14 to 17; the same idea as MS-PS1-2's before-and-after comparison; Day 14 distinguishes making a new substance from mixing.,written,yes
+science-grade-7,u01-3,16,term,condense,"review of science-grade-6 u03-3 day 65 (evaporation and condensation, particle meanings); day 16 retrieval; review of science-grade-6 u03-3 day 65",written,yes
+science-grade-7,u01-3,14,model,input-output model with new substances on the output side,day 14; revision of the class particle model from science-grade-7 u01-1 day 6 (boundary); Compare an existing gas with a possible new product.,written,
+science-grade-7,u01-3,15,model,"two competing particle accounts: move apart, and break and regroup",day 15; both labeled still being tested; neither withdrawn; atoms added day 18; Keep both in use for different changes.,written,
+science-grade-7,u01-3,17,routine,"claim-evidence-reasoning with qualified wording (is supported, is not ruled out)","written task day 17; the qualified wording comes from section 1.2 day 12, which has no ledger row yet; review of science-grade-7 u01-2 day 12",written,
+science-grade-7,u01-3,15,case,"heated water and electrically treated water, supplied records",days 15 to 17; invented except where the unit plan's day 16 and 17 source rows back a number; no apparatus run; Day 15 invented observations.,written,
+science-grade-7,u01-3,17,case,"exit cases P, W, S (E14); liquid Q (E15); solid M (E16); liquid T and gas G (E17)","invented for practice; exits only, never practice; Held through the turn of each corresponding day.",written,
+science-grade-7,u01-4,18,term,atom,day 18; labels on cards only; no atomic masses or symbols; A unit retained through chemical regrouping.,written,yes
+science-grade-7,u01-4,19,term,molecule,day 19; a separate group of atoms; review of science-grade-6 u03-3 day 67,written,yes
+science-grade-7,u01-4,19,term,crystal (repeating arrangement),"day 19; starts MS-PS1-1, completed in unit 3; review of science-grade-6 u04-3 day 105",written,yes
+science-grade-7,u01-4,20,term,conservation of atoms,day 20; every kind of atom counted before and after; Count every kind separately.,written,yes
+science-grade-7,u01-4,21,term,receptor,day 21; MS-LS1-8 share begun in grade 6 unit 6; review where the grade 6 row exists; planned only; review of science-grade-6 u06-2 day 144,written,yes
+science-grade-7,u01-4,20,model,"atom-card consensus model: atoms regroup, none lost, boundary decides the reading",day 20; replaces nothing; day 15 accounts relabeled with atoms on day 18; Include gas within the total and show movement relative to the cup.,written,
+science-grade-7,u01-4,18,model,claim-evidence-reasoning,"review of science-grade-6 u02-5 day 43 (claim-evidence-reasoning); day 18 adds evidence, not authority; review of science-grade-6 u04-4 day 112",written,
+science-grade-7,u01-4,18,text,day 18 reading on how evidence revised an early water model,"checked source row in s01 field 10; water-model revision only; Water model, first paragraph for retrieval.",written,
+science-grade-7,u01-4,21,text,day 21 reading on how odors are detected,"checked source row in s01 field 10; evaporation, receptor combinations, brain signals; From liquid to nose and From nose to brain.",written,
+science-grade-7,u01-4,20,case,"peroxide closed and open apparatus (item 3, s01-E3)",kept product day 20; withheld until then; never practice; Released once on day 20.,written,
+science-grade-7,u01-4,22,case,"stone weathering P, Q, R with scraped control (items 1 and 2)",day 22 end sitting; kept out of teaching examples; Day 22 items 1 and 2 only.,written,
+science-grade-7,u01-4,19,case,exit cases substance Z (E18); carbon-oxygen molecule and sodium-chlorine crystal (E19),invented for practice; exits only; Days 18 and 19 reserved tickets.,written,
+science-grade-7,u01-4,23,routine,"four repair groups by error route, then a fresh recheck",day 23; review of science-grade-7 u01-3 day 14 response routine; planned only; review of science-grade-7 u01-3 day 14,written,
 science-grade-7,u04-1,,term,producer: makes food using environmental matter and light energy,review of science-grade-5 u02-3 day 28,planned,no
 science-grade-7,u04-1,,routine,"fair test: keep the same, change one thing, watch one thing",review of science-grade-5 u06-2 day 105; bean seed set-up day 72,planned,
 science-grade-7,u04-1,,term,food web: linked feeding routes from food to eater,review of science-grade-5 u02-4 day 32; day 70 repair,planned,no
@@ -230,33 +230,33 @@ science-grade-7,u03-4,,model,"atom account: each atom kind counted across food, 
 science-grade-7,u03-4,,case,"invented food-combustion mass and gas records (cracker, bread)","day 59; supplied, nothing burned",planned,
 science-grade-7,u03-5,,model,"consensus six-system model (digestive, circulatory, respiratory, excretory, muscular, nervous)",day 63; carried to unit 4,planned,
 science-grade-7,u03-5,,case,young fox simplified model records (item 4),day 64 assessment only,planned,
-science-grade-7,u02-1,,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control","review of science-grade-6 u02-3, planned only; extended to reaction systems day 27",planned,yes
-science-grade-7,u02-1,,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-6 u02-1, planned only; day 25",planned,yes
-science-grade-7,u02-1,,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-6 s02 (s6-insulator-design), planned only; set day 26, refined day 33",planned,yes
-science-grade-7,u02-1,,term,temperature: a reading of the average motion of a sample's particles,"review of science-grade-6 s02 (s6-particle-temperature), planned only; day 24 retrieval",planned,no
-science-grade-7,u02-1,,model,"class energy model: meal-heater system poster with boundary and energy arrows, revised day 28 (second color) and day 34 (third color, unwanted transfers)","begins day 25; review of science-grade-6 u02-1 class system model, planned only",planned,
-science-grade-7,u02-1,,case,"meal heater observation sequence and hand-warmer record, printed from the base records; heater never opened or run in class","days 24, 27, 28; hydrogen escape read from the base teacher record",planned,
-science-grade-7,u02-1,,case,"exit cases, invented for practice: self-warming soup can, glove warming pad, cocoa mug warmer sketch, printed-claim pouch, sealed process in a water cup",E24 to E28; keep out of later practice,planned,
-science-grade-7,u02-1,,routine,design question board: questions sorted into what it does and how could we design one,"starts day 24, returns days 28, 33, 41",planned,
-science-grade-7,u02-2,,investigation,"warming and cooling trials: 2 grams calcium chloride and 2 grams ammonium chloride each in 30 milliliters water, probe readings at minutes 0, 2, 4, 6, repeated day 30","days 29, 30; printed invented record is the fallback",planned,
-science-grade-7,u02-2,,investigation,"amount trials: 1, 2 and 3 grams calcium chloride in 30 milliliters, equal 2-minute intervals",day 31,planned,
-science-grade-7,u02-2,,material,"calcium chloride and ammonium chloride, teacher-portioned small amounts",first handled day 29 by the glove-wearer; goggles for all,planned,
-science-grade-7,u02-2,,material,"non-glass digital probe thermometer, 0.1 degree step",first handled day 29,planned,
-science-grade-7,u02-2,,routine,"lab roles in groups of three: glove-wearer, probe reader, recorder, rotated each trial day","days 29 to 31, 35, 39, 40",planned,
-science-grade-7,u02-2,,term,"constraint: a limit the design must stay within, such as most grams allowed",taught day 33,planned,yes
-science-grade-7,u02-2,,term,constant ratio: the same quotient (rise per gram) in every row of a table,"day 31 bridge from a worked grade 6 ratio table, practiced day 32; math 7 proportional tables end day 33",planned,yes
-science-grade-7,u02-2,,model,"data graph: target temperature against time, one line per group per process","begins day 29; review of science-grade-6 s02 data-graph, planned only",planned,
-science-grade-7,u02-2,,case,"exit cases, invented for practice: processes P and Q, processes R and S, water-amount cups, 1-2-4 gram table, model-heater user 21 to 26 degrees",E29 to E33,planned,
-science-grade-7,u02-3,,model,"input-output trial table: inputs (amount, sleeve, lid) and target temperature at set minutes, predicted and measured columns apart","begins day 35, used days 37, 38, 41",planned,
-science-grade-7,u02-3,,investigation,"insulated cup device: warming compartment of 30 milliliters around a separate 10-milliliter target cup, first timed trial",built day 35 by ten groups; unscored baseline for item 3,planned,
-science-grade-7,u02-3,,routine,"named participation record: each child's construction contribution and own reading, marked on the class list","day 35, again days 39 and 40",planned,
-science-grade-7,u02-3,,routine,"gallery critique: sticky-note marks of features against the criteria chart, failed trials kept on the wall",day 36,planned,
-science-grade-7,u02-3,,term,"trade-off: what a design change gains and what it costs in amount, time or temperature",taught day 38,planned,yes
-science-grade-7,u02-3,,term,"prototype: a first working version of a design, built to test",day 34,planned,yes
-science-grade-7,u02-3,,case,"exit cases, invented for practice: lunch-box warmer, felt-lined warming box, groups X and Y with and without a lid, sleeve around the target cup, 1.5 and 2.5 gram models",E34 to E38,planned,
-science-grade-7,u02-4,,routine,"partner instruction retest: groups swap numbered build instructions, build the partner's change and run one trial",day 40,planned,
-science-grade-7,u02-4,,case,"wax-model cooling compartment, ammonium chloride dissolution, invented for practice",day 41 items 1 and 2 only; never in teaching,planned,
-science-grade-7,u02-4,,case,"exit cases, invented for practice: device on a cloth pad, instructions missing the water amount","E39, E40",planned,
+science-grade-7,u02-1,25,term,"energy transfer: energy moving from one part of a system to another, seen as a change in readings over time against a matched control","review of science-grade-6 u02-3, planned only; extended to reaction systems day 27; review of science-grade-6 u02-3 day 31",written,yes
+science-grade-7,u02-1,25,term,"system boundary: the edge of the system you choose, where things can cross in or out","review of science-grade-6 u02-1, planned only; day 25; review of science-grade-6 u02-1 day 20",written,yes
+science-grade-7,u02-1,26,term,"criterion: a measurable thing the design must do, with a number and a unit","review of science-grade-6 u02-6 day 46; set day 26, refined day 33; review of science-grade-6 u02-6 day 46",written,yes
+science-grade-7,u02-1,24,term,temperature: a reading of the average motion of a sample's particles,review of science-grade-6 u02-4 day 39; day 24 retrieval; review of science-grade-6 u02-4 day 39,written,no
+science-grade-7,u02-1,25,model,"class energy model: meal-heater system poster with boundary and energy arrows, revised day 28 (second color) and day 34 (third color, unwanted transfers)","begins day 25; review of science-grade-6 u02-1 class system model, planned only; review of science-grade-6 u02-1 day 18",written,
+science-grade-7,u02-1,24,case,"meal heater observation sequence and hand-warmer record, printed from the base records; heater never opened or run in class","days 24, 27, 28; hydrogen escape read from the base teacher record; Day 24 sequence only. Grain comparisons follow on day 27.",written,
+science-grade-7,u02-1,28,case,"exit cases, invented for practice: self-warming soup can, glove warming pad, cocoa mug warmer sketch, printed-claim pouch, sealed process in a water cup",E24 to E28; keep out of later practice; Set complete day 28. Individual cases dated separately.,written,
+science-grade-7,u02-1,24,routine,design question board: questions sorted into what it does and how could we design one,"starts day 24, returns days 28, 33, 41; review of science-grade-7 u01-2 day 10",written,
+science-grade-7,u02-2,29,investigation,"warming and cooling trials: 2 grams calcium chloride and 2 grams ammonium chloride each in 30 milliliters water, probe readings at minutes 0, 2, 4, 6, repeated day 30","days 29, 30; printed invented record is the fallback; Read the separate 10 mL water target only.",written,
+science-grade-7,u02-2,31,investigation,"amount trials: 1, 2 and 3 grams calcium chloride in 30 milliliters, equal 2-minute intervals",day 31; Use separate target readings and vary only calcium chloride mass.,written,
+science-grade-7,u02-2,29,material,"calcium chloride and ammonium chloride, teacher-portioned small amounts",first handled day 29 by the glove-wearer; goggles for all; Separate stocks and waste.,written,
+science-grade-7,u02-2,29,material,"non-glass digital probe thermometer, 0.1 degree step",first handled day 29; Probe reads the target.,written,
+science-grade-7,u02-2,29,routine,"lab roles in groups of three: glove-wearer, probe reader, recorder, rotated each trial day","days 29 to 31, 35, 39, 40; Only one gloved handler per trio.",written,
+science-grade-7,u02-2,33,term,"constraint: a limit the design must stay within, such as most grams allowed",taught day 33; review of science-grade-6 u02-6 day 46,written,yes
+science-grade-7,u02-2,32,term,constant ratio: the same quotient (rise per gram) in every row of a table,"day 31 bridge from a worked grade 6 ratio table, practiced day 32; math 7 proportional tables end day 33; Compute rise before dividing by grams.",written,yes
+science-grade-7,u02-2,29,model,"data graph: target temperature against time, one line per group per process","begins day 29; review of science-grade-6 s02 data-graph, planned only; review of science-grade-6 u02-1 day 19",written,
+science-grade-7,u02-2,33,case,"exit cases, invented for practice: processes P and Q, processes R and S, water-amount cups, 1-2-4 gram table, model-heater user 21 to 26 degrees",E29 to E33; Set complete day 33. Individual cases dated separately.,written,
+science-grade-7,u02-3,35,model,"input-output trial table: inputs (amount, sleeve, lid) and target temperature at set minutes, predicted and measured columns apart","begins day 35, used days 37, 38, 41; Use open cups throughout live trials.",written,
+science-grade-7,u02-3,35,investigation,"insulated cup device: warming compartment of 30 milliliters around a separate 10-milliliter target cup, first timed trial",built day 35 by ten groups; unscored baseline for item 3; Loose wrap baseline.,written,
+science-grade-7,u02-3,35,routine,"named participation record: each child's construction contribution and own reading, marked on the class list","day 35, again days 39 and 40; Keep a witness for readings.",written,
+science-grade-7,u02-3,36,routine,"gallery critique: sticky-note marks of features against the criteria chart, failed trials kept on the wall",day 36; Four records per student.,written,
+science-grade-7,u02-3,38,term,"trade-off: what a design change gains and what it costs in amount, time or temperature","taught day 38; Use mass, time and temperature together.",written,yes
+science-grade-7,u02-3,34,term,"prototype: a first working version of a design, built to test",day 34; review of science-grade-7 u02-1 day 26,written,yes
+science-grade-7,u02-3,38,case,"exit cases, invented for practice: lunch-box warmer, felt-lined warming box, groups X and Y with and without a lid, sleeve around the target cup, 1.5 and 2.5 gram models",E34 to E38; Individual cases dated separately. Set complete day 38.,written,
+science-grade-7,u02-4,40,routine,"partner instruction retest: groups swap numbered build instructions, build the partner's change and run one trial",day 40; Return the full series and questions.,written,
+science-grade-7,u02-4,41,case,"wax-model cooling compartment, ammonium chloride dissolution, invented for practice",day 41 items 1 and 2 only; never in teaching; Assessment transfer only. Unit 3 readiness is separate.,written,
+science-grade-7,u02-4,40,case,"exit cases, invented for practice: device on a cloth pad, instructions missing the water amount","E39, E40; Set complete day 40. Missing compartment volume is the day 40 exit.",written,
 science-grade-7,u06-4,,term,fossil fuel: carbon from living things buried and pressed over millions of years (day 143),,planned,yes
 science-grade-7,u06-4,,term,deposit (day 143),,planned,yes
 science-grade-7,u06-4,,term,"per-person use: resource used by each person, beside population (day 144)",,planned,yes
@@ -380,15 +380,15 @@ science-grade-7,u01-2,10,investigation,"stirred water blank, each ingredient alo
 science-grade-7,u01-2,10,case,separated mixture and recovered solid with a different profile,day 10 invented readiness comparison,written,
 science-grade-7,u01-2,12,case,"coded bag gas and four candidates, then three runs against one candidate","days 11 and 12 invented records, one repeat disagrees",written,
 science-grade-7,u01-2,12,case,"exit cases M and N unknown powder test and half sample, W observations and recovery profile, R and T equal-volume controls and combination, X and Y fizz, S U V gas exclusions by density and flammability, K and L","days 7 to 12 invented for practice, tickets only",written,
-science-grade-7,u01-3,,model,"same particles vibrating in place, sliding close together or moving far apart","review of science-grade-6 u03-3 day 66, days 15 and 16 test the intact particle account",planned,
-science-grade-7,u01-3,,routine,trace water particles through evaporation and condensation,"review of science-grade-6 u03-3 day 65, day 16 retrieval and follow-up",planned,
-science-grade-7,u01-3,,case,two supplied liquids alongside water in the heating sort,"day 16 compare mass and volume under matching conditions, keep solid M off these records",planned,
-science-grade-7,u01-4,,model,separate molecules and an extended crystal grid,"review of science-grade-6 u04-3 day 105, day 19 extend the repeating pattern to a card model",planned,
-science-grade-7,u01-4,,case,"oxygen gas, water molecules and one-kind crystal grid",day 19 practice models only,planned,
-science-grade-7,u01-4,,case,"water splitting, water-output and residue-property records",day 20 practice before the independent product,planned,
-science-grade-7,u01-4,,model,"odor molecules, receptor combinations and signals to the brain","review of science-grade-6 u06-2 day 144, day 21 extend the receiving role to odor records",planned,
-science-grade-7,u01-4,,case,two new molecule arrangements with differing odor records,"E21 only, invented for practice, separate from the matching cards",planned,
-science-grade-7,u01-4,,case,"clear liquids with different boiling points, ice melt, XY regrouping and two new receptor records","day 23 independent rechecks only, one per route",planned,
+science-grade-7,u01-3,15,model,"same particles vibrating in place, sliding close together or moving far apart","review of science-grade-6 u03-3 day 66, days 15 and 16 test the intact particle account; review of science-grade-6 u03-3 day 66",written,
+science-grade-7,u01-3,16,routine,trace water particles through evaporation and condensation,"review of science-grade-6 u03-3 day 65, day 16 retrieval and follow-up; review of science-grade-6 u03-3 day 65",written,
+science-grade-7,u01-3,16,case,two supplied liquids alongside water in the heating sort,"day 16 compare mass and volume under matching conditions, keep solid M off these records; Juniper and Linen, invented practice.",written,
+science-grade-7,u01-4,19,model,separate molecules and an extended crystal grid,"review of science-grade-6 u04-3 day 105, day 19 extend the repeating pattern to a card model; review of science-grade-6 u04-3 day 105",written,
+science-grade-7,u01-4,19,case,"oxygen gas, water molecules and one-kind crystal grid",day 19 practice models only; One-kind grid only during teaching.,written,
+science-grade-7,u01-4,20,case,"water splitting, water-output and residue-property records",day 20 practice before the independent product; Trace two water groups and compare recovery evidence.,written,
+science-grade-7,u01-4,21,model,"odor molecules, receptor combinations and signals to the brain","review of science-grade-6 u06-2 day 144, day 21 extend the receiving role to odor records; review of science-grade-6 u06-2 day 144",written,
+science-grade-7,u01-4,21,case,two new molecule arrangements with differing odor records,"E21 only, invented for practice, separate from the matching cards; Grassy and spicy diagrams on ticket only.",written,
+science-grade-7,u01-4,23,case,"clear liquids with different boiling points, ice melt, XY regrouping and two new receptor records","day 23 independent rechecks only, one per route; One independent sheet per student.",written,
 science-grade-7,u03-1,,case,"Tomas's recovery: two broken foot bones, cast, walking months later","review of science-grade-6 u06-1 day 136, nested model from u06-4 day 154, day 42 support only",planned,
 science-grade-7,u03-1,,term,tissue: a group of similar cells,"review of science-grade-6 u06-2 day 143, days 42 and 55",planned,no
 science-grade-7,u03-1,,term,organ: a body part with tissues working together,"review of science-grade-6 u06-2 day 143, days 42 and 55",planned,no
@@ -525,3 +525,115 @@ science-grade-7,u01-2,12,case,F and G share a density direction but disagree on 
 science-grade-7,u01-2,12,case,two colorless burning gases with opposite relative densities,invented repair,written,
 science-grade-7,u01-2,12,skill,evaluate a discordant repeat with missing temperature,qualify support with two comparable records and propose a challenge,written,
 science-grade-7,u01-2,12,case,K and L tested against an unknown gas,invented day 12 exit only,written,
+science-grade-7,u01-3,13,none,Formative comparison of six properties,No new teaching.,written,
+science-grade-7,u01-3,14,routine,qualified claim,review of science-grade-7 u01-2 day 12,written,
+science-grade-7,u01-3,14,case,two nonburning liquids with different boiling points,Invented contrast for a single match.,written,
+science-grade-7,u01-3,14,case,powder P and liquid W with recovered S,Day 14 ticket only.,written,
+science-grade-7,u01-3,14,skill,separate supported output labels from open particle questions,Use the day 10 comparison and limits of day 12.,written,
+science-grade-7,u01-3,15,term,regroup,Put existing pieces together in different groups.,written,yes
+science-grade-7,u01-3,15,case,liquid Q with two paired particles,Day 15 ticket only.,written,
+science-grade-7,u01-3,15,skill,test particle accounts by their cooling predictions,Keep a predicted observation separate from an observed one.,written,
+science-grade-7,u01-3,16,term,condensate,Liquid collected as vapor condenses.,written,yes
+science-grade-7,u01-3,16,case,white solid M and heated residue,Ticket only.,written,
+science-grade-7,u01-3,16,skill,sort mass per equal volume records with an unknown temperature,review of science-grade-7 u01-2 day 7,written,
+science-grade-7,u01-3,17,term,electrolysis,Use electricity to split a substance in the water example.,written,yes
+science-grade-7,u01-3,17,skill,separate property evidence for identity from particle mechanisms,Compare the two electrical outputs separately.,written,
+science-grade-7,u01-3,17,case,water comparison with an invented flame supplement,Reported room-temperature states plus invented practice.,written,
+science-grade-7,u01-3,17,case,liquid T and gas G with matching flame results,Day 17 ticket only.,written,
+science-grade-7,u01-4,18,term,hydrogen and oxygen,Two atom labels in the water model.,written,no
+science-grade-7,u01-4,18,skill,use evidence to revise a model independently of authority,Separate gas volumes from atom counts.,written,
+science-grade-7,u01-4,18,model,atom labels on the two competing water accounts,review of science-grade-7 u01-3 day 15,written,
+science-grade-7,u01-4,18,case,pure Z splitting into a solid and gas,Day 18 exit only.,written,
+science-grade-7,u01-4,19,notation,loops for separate molecules and open edges for continuing arrays,Mark a repeat without implying a separate molecule.,written,
+science-grade-7,u01-4,20,skill,inventory all input kinds across combined products without guessing their distribution,One illustrative unit of each powder and one water molecule.,written,
+science-grade-7,u01-4,21,term,nerve,review of science-grade-6 u06-2 day 144,written,no
+science-grade-7,u01-4,21,term,evaporation,review of science-grade-6 u03-3 day 65,written,no
+science-grade-7,u01-4,21,case,Ring and Bar models matched to numbered response patterns,Invented card matching.,written,
+science-grade-7,u01-4,21,skill,match a complete molecular model to all responding receptor types,Trace a signal pattern through sensory cells and nerves.,written,
+science-grade-7,u01-4,22,none,Unit 1 end-of-unit assessment,No new teaching.,written,
+science-grade-7,u01-4,23,case,"white powders and closed samples, change records, water inventory and receptor pairs",Invented repair examples before the fresh sheets.,written,
+science-grade-7,u01-4,23,skill,integrate combination trials with bounded mass and qualified gas evidence,Close the bath-bomb question without claiming a direct gas identification.,written,
+science-grade-7,u02-1,24,text,Meal heater observations: separate meal and heater thermometer series,"Source U2A, two distinct records.",written,
+science-grade-7,u02-1,24,model,particle motion in a warming liquid,review of science-grade-7 u01-3 day 15,written,
+science-grade-7,u02-1,24,term,reaction evidence from substance properties,review of science-grade-7 u01-3 day 14,written,no
+science-grade-7,u02-1,24,term,design problem,review of science-grade-3 u02-2 day 25,written,no
+science-grade-7,u02-1,24,skill,turn a timed user need into a design problem question,Distinguish a proposal from a reading.,written,
+science-grade-7,u02-1,24,case,motion retrieval for a warming liquid without product data,Invented for practice.,written,
+science-grade-7,u02-1,24,case,self-warming soup can with delayed use,"Invented exit, day 24 only.",written,
+science-grade-7,u02-1,25,term,insulator,review of science-grade-6 u02-6 day 46,written,no
+science-grade-7,u02-1,25,notation,solid matter and dashed energy arrows,review of science-grade-6 u02-1 day 18,written,
+science-grade-7,u02-1,25,model,design inputs as chosen settings and outputs as measured results,Build a testable row linked to a need.,written,
+science-grade-7,u02-1,25,case,"First user need, short burst and steady predictions",Invented for practice.,written,
+science-grade-7,u02-1,25,case,warm cup retrieval with cooler air,review of science-grade-6 u02-6 day 46,written,
+science-grade-7,u02-1,25,case,"glove with warming pad, hand and outside air",Invented exit only.,written,
+science-grade-7,u02-1,25,skill,compare internal and crossing paths as a boundary moves,Keep the energy direction fixed.,written,
+science-grade-7,u02-1,26,term,prototype,review of science-grade-6 u02-6 day 46,written,no
+science-grade-7,u02-1,26,model,design cycle for a heater with a separate target,review of science-grade-6 u05-3 day 126,written,
+science-grade-7,u02-1,26,routine,"criteria chart for amount, time and target temperature",Keep proposals for day 33.,written,
+science-grade-7,u02-1,26,skill,link a proposed heater feature to a test on a personal mat,Plan a comparison before any testing.,written,
+science-grade-7,u02-1,26,case,"first water target proposal, 23 degrees at six minutes",Invented paper example.,written,
+science-grade-7,u02-1,26,case,cocoa mug warmer sketch and pack mass,Invented exit only.,written,
+science-grade-7,u02-1,27,routine,prediction and measurement sort,Separate expectations from probe readings.,written,
+science-grade-7,u02-1,27,term,control,review of science-grade-6 u02-1 day 21,written,no
+science-grade-7,u02-1,27,term,property profile,review of science-grade-7 u01-2 day 7,written,no
+science-grade-7,u02-1,27,model,claim-evidence-reasoning for possible reaction and transfer,review of science-grade-7 u01-4 day 18,written,
+science-grade-7,u02-1,27,text,Grain records for a water-activated heater and air-exposed hand warmer,"U2A, rounded readings and visible changes.",written,
+science-grade-7,u02-1,27,case,black hand-warmer grains changing to red-orange clumps,Compare with heater observations.,written,
+science-grade-7,u02-1,27,skill,separate thermal evidence over time from product identification,Compare changes with the evidence a matched control would supply.,written,
+science-grade-7,u02-1,27,case,advertised pouch with unchanged paired cup readings,Invented exit only.,written,
+science-grade-7,u02-1,28,text,Gas evidence identifying escaping hydrogen,"U2A, absent from starting materials as a gas.",written,
+science-grade-7,u02-1,28,term,hydrogen in a new gaseous product,review of science-grade-7 u01-4 day 18,written,no
+science-grade-7,u02-1,28,model,class energy model revised for the reacting heater and surroundings,review of science-grade-7 u02-1 day 25,written,
+science-grade-7,u02-1,28,notation,solid matter path for hydrogen alongside dashed energy paths,review of science-grade-6 u02-1 day 18,written,
+science-grade-7,u02-1,28,skill,use gas identity to justify a reaction while tracing energy separately,Temperature evidence alone remains insufficient.,written,
+science-grade-7,u02-1,28,case,sealed process warming surrounding water with matched cup,Invented exit only.,written,
+science-grade-7,u02-2,29,term,dissolution,review of science-grade-6 u04-5 day 113,written,no
+science-grade-7,u02-2,29,text,Dissolving evidence and recovered solid properties,Invented comparison with day 28 gas evidence.,written,
+science-grade-7,u02-2,29,text,Backup trials with separate target measurements simulated for practice,Mask future rows. Never record as observed.,written,
+science-grade-7,u02-2,29,skill,compare release and absorption of energy during physical dissolution,Use matched conditions and distinguish from reaction evidence.,written,
+science-grade-7,u02-2,29,case,two unfamiliar water samples with processes P and Q,Invented exit only.,written,
+science-grade-7,u02-2,30,investigation,repeat matched warming and cooling trials with rotated jobs,review of science-grade-7 u02-2 day 29,written,
+science-grade-7,u02-2,30,skill,rank processes by sustained target warming across repeated traces,Compare corresponding times and preserve discrepancies.,written,
+science-grade-7,u02-2,30,case,repeated R and S records with a late requirement,Invented exit only.,written,
+science-grade-7,u02-2,31,term,variable,review of science-grade-6 u05-2 day 120,written,no
+science-grade-7,u02-2,31,case,"Ratio bridge, unit cost of two lots of labels",Invented for practice.,written,
+science-grade-7,u02-2,31,skill,compare two costs per label with division in the same order,Worked bridge to rise per gram.,written,
+science-grade-7,u02-2,31,model,pooled graph of minute 4 rise against salt mass,Show repeated points and distinguish simulated rows.,written,
+science-grade-7,u02-2,31,routine,pool equal-interval records by assigned mass,Keep failures apart from substitutes.,written,
+science-grade-7,u02-2,31,case,three water volumes at fixed salt mass and matched stirring,Invented exit only.,written,
+science-grade-7,u02-2,32,notation,°C/g for degrees Celsius of rise per gram,Use one fixed comparison time.,written,
+science-grade-7,u02-2,32,text,"Rise comparisons, four invented series with two middle-row breaks",Sets A through D on paper.,written,
+science-grade-7,u02-2,32,case,"Single changes in mass, wrap fit and layers",Mark one varied setting per plan.,written,
+science-grade-7,u02-2,32,skill,justify a controlled next trial from timed evidence beyond the peak,Use the pooled table and a whole gram mass.,written,
+science-grade-7,u02-2,32,case,rise table with a final break at four grams,Invented paper exit only.,written,
+science-grade-7,u02-2,33,term,criterion for a separate target at the time of use,review of science-grade-7 u02-1 day 26,written,no
+science-grade-7,u02-2,33,text,User cards for demonstrator and supply manager sharing a device,Invented for practice.,written,
+science-grade-7,u02-2,33,model,"refined chart of timed target temperature, starting conditions, separation and mass cap",review of science-grade-7 u02-1 day 26,written,
+science-grade-7,u02-2,33,skill,check a proposed criterion against one trial without lowering the user requirement,Qualify unmatched starts.,written,
+science-grade-7,u02-2,33,case,heater user with a five-minute deadline and two masses,Invented exit only.,written,
+science-grade-7,u02-3,34,term,insulator,review of science-grade-6 u02-6 day 46,written,no
+science-grade-7,u02-3,34,model,class energy model with unwanted paths to the room and table,review of science-grade-7 u02-1 day 28,written,
+science-grade-7,u02-3,34,notation,third color and labels for unwanted energy transfers,Keep dashed arrows for energy.,written,
+science-grade-7,u02-3,34,skill,predict a timed target reading from a trial and a path through the outer wrap,Use the refined chart.,written,
+science-grade-7,u02-3,34,case,lunch-box warmer with a survey of outward losses,Invented exit only.,written,
+science-grade-7,u02-3,35,routine,"rotating handler, probe reader and recorder",review of science-grade-7 u02-2 day 29,written,
+science-grade-7,u02-3,35,text,"Device backups with bare, loose, snug and repeat traces",Invented for practice. Reveal only the assigned trial.,written,
+science-grade-7,u02-3,35,skill,explain agreement or a gap between prediction and first reading using energy paths,Individual unscored baseline.,written,
+science-grade-7,u02-3,35,case,felt-lined warming box trial sorted by model roles,Invented exit only.,written,
+science-grade-7,u02-3,36,skill,compare feature evidence at the deadline across groups,Separate repeated trials from duplicate copies.,written,
+science-grade-7,u02-3,36,case,groups X and Y with an early peak and lid comparison,Invented exit only.,written,
+science-grade-7,u02-3,37,model,two branches from a loose wrap baseline with one input changed in each,review of science-grade-7 u02-3 day 35,written,
+science-grade-7,u02-3,37,skill,use an outer path or a mass change to predict the minute 6 effect,Hold other inputs fixed.,written,
+science-grade-7,u02-3,37,case,extra sleeve between the target cup and warming compartment,Invented exit only.,written,
+science-grade-7,u02-3,38,text,Trade-off tables with constant wrap and constant mass views,"Invented model rows for minutes 2, 4 and 6.",written,
+science-grade-7,u02-3,38,skill,generate predicted traces and compare gains and costs to choose one test,Do not count model differences as observed.,written,
+science-grade-7,u02-3,38,case,early and late predictions at three and seven minutes under a mass cap,Invented exit only.,written,
+science-grade-7,u02-4,39,investigation,rebuild a named component and physically retest one changed input,Preserve observed construction and timed conditions individually.,written,
+science-grade-7,u02-4,39,model,pair baseline and modified trials against the same limits,review of science-grade-7 u02-3 day 35,written,
+science-grade-7,u02-4,39,skill,write reproducible numbered instructions backed by the retest,Keep measured evidence apart from invented rows.,written,
+science-grade-7,u02-4,39,routine,witness a named fitting and timed reading during modification,review of science-grade-7 u02-3 day 35,written,
+science-grade-7,u02-4,39,case,device raised on a folded cloth pad with repeated readings,Invented exit only.,written,
+science-grade-7,u02-4,40,investigation,replicate the partner team's single modification under matched conditions,Formative only.,written,
+science-grade-7,u02-4,40,skill,revise an instruction and design claim from returned trial evidence,Treat differences under 0.3 degrees as unclear here.,written,
+science-grade-7,u02-4,40,model,"connect particle motion, energy paths, system inputs, graph and design revision",review of science-grade-7 u02-1 day 25,written,
+science-grade-7,u02-4,40,text,heater grain changes and hydrogen evidence,review of science-grade-7 u02-1 day 28,written,
