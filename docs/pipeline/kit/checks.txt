@@ -14,6 +14,8 @@ Same rules as a day job: new cases only (never reuse a taught case as a check it
 
 Gates: {GATE}. Fix every failure in the whole course you can without rewriting a day's content (missing rows, headers, minutes, hand-back slots). Leave a gate rule that does not fit this grade as one failure and name it a template point.
 
+{VOICE}
+
 {COMMON}
 
 Edit only: these days' files, data/plans/{COURSE}/, that directions file, and the ledger through ledger.py; small header or row fixes in other days of this course to clear gate failures.

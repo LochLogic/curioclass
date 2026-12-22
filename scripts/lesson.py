@@ -582,11 +582,15 @@ def check_day(d, items, days):
                 if re.search(r'(?<![\w-])%s(?![\w-])' % re.escape(k), d['teacher'] + d['student']):
                     f.append('%s: names "%s" from reserved source %s (day %d) before its day; keep it out of teaching'
                              % (lab, k, s['source_id'], min(sd)))
+    k21 = h.get('kit') == '21'                       # kit 21 caps steps, not words (scripts/kit21.py); this is a ceiling
+    if k21:
+        cap = cap * 24 // 15
     if tw > cap:
         f.append('%s: teacher page is %d words of prose; the cap is %d' % (lab, tw, cap))
     bw = words(d['secs'].get('Before class', ''))
-    if bw > CAP_BEFORE:
-        f.append('%s: "Before class" is %d words; the cap is %d' % (lab, bw, CAP_BEFORE))
+    bcap = 150 if k21 else CAP_BEFORE
+    if bw > bcap:
+        f.append('%s: "Before class" is %d words; the cap is %d' % (lab, bw, bcap))
     byid = {i['item_id']: i for i in items}
     sw = words(d['student']) + stem_words(d, byid)
     scap = defaults_cap(h.get('course', ''))
