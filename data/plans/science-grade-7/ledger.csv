@@ -397,8 +397,8 @@ science-grade-7,u03-1,,term,new substance: material with different properties su
 science-grade-7,u03-1,,term,property profile,"review of science-grade-7 u01-2, planned only, provide the corrected tables on day 43",planned,no
 science-grade-7,u03-1,,routine,"claim-evidence-reasoning: claim, supporting observation and why they connect","review of science-grade-6 u02-5 day 43, days 44, 58 and 63",planned,
 science-grade-7,u03-1,,model,structure and function: the shape fits the job,"review of science-grade-6 u06-2 day 144, days 45 and 56",planned,
-science-grade-7,u03-1,,case,"wilting plant route, paper filters, paired intestine drawings and meal quantity series","invented practice only, days 42, 45 and 46",planned,
-science-grade-7,u03-1,,case,"Sam on stairs, glucose and cellulose cards, meal comparison, stomach pair and three-stage digestive record","invented for practice, E42 to E46 only",planned,
+science-grade-7,u03-1,,case,"wilting plant route, folded paper strips, paired intestine drawings and meal quantity series","invented practice only, days 42, 45 and 46",planned,
+science-grade-7,u03-1,,case,"Sam on stairs, fructose and inulin models, lunch size record, large-intestine pair and digestive quantity record","invented for practice, E42 to E46 only",planned,
 science-grade-7,u03-2,,term,"fair test: keep the same, change one thing, watch one thing","review of science-grade-6 u02-1 day 18, day 47",planned,no
 science-grade-7,u03-2,,term,control: a matched comparison that leaves out the tested change,"review of science-grade-6 u02-1 day 21, days 47 and 48",planned,no
 science-grade-7,u03-2,,case,"plant pots differing in light, protein and fat along the gut, cracker and pasta indicator records","invented practice, days 47, 49 and 50, iodine results on paper only",planned,
@@ -637,3 +637,14 @@ science-grade-7,u02-4,40,investigation,replicate the partner team's single modif
 science-grade-7,u02-4,40,skill,revise an instruction and design claim from returned trial evidence,Treat differences under 0.3 degrees as unclear here.,written,
 science-grade-7,u02-4,40,model,"connect particle motion, energy paths, system inputs, graph and design revision",review of science-grade-7 u02-1 day 25,written,
 science-grade-7,u02-4,40,text,heater grain changes and hydrogen evidence,review of science-grade-7 u02-1 day 28,written,
+science-grade-7,u03-1,42,case,"Ari: invented student with stomach pain, tiredness and weight loss, eats regular meals, no illness named",anchor for unit 3,written,
+science-grade-7,u03-1,42,model,"first model of Ari, drawn by each student with labeled arrows",kept in the unit folder,written,
+science-grade-7,u03-1,42,case,wilting plant with a water arrow; Sam short of breath on stairs (exit only),invented for practice,written,
+science-grade-7,u03-1,43,model,linked-unit molecule model with arrows where the pattern keeps going; paper clip chain,"starch, protein, fat, water and table salt",written,
+science-grade-7,u03-1,43,case,unknown matched to H by melting temperature; gray solid to white powder as a new substance; fructose and inulin (exit only),invented property tables,written,
+science-grade-7,u03-1,44,routine,"Ari question board: mouth, stomach, small intestine, large intestine, blood, rest of the body",sticky notes at a place,written,
+science-grade-7,u03-1,44,case,"three explanations: not enough in, not broken up, not taken in; four invented records of Ari",school lunch record is exit only,written,
+science-grade-7,u03-1,45,model,"folded paper strip: 28 cm folded onto a 10 cm base, more surface in the same length",small intestine lining,written,
+science-grade-7,u03-1,45,case,"healthy and damaged small-intestine lining, 20 sugar units in, 2 and 11 still inside; large-intestine pair (exit only)",invented for practice,written,
+science-grade-7,u03-1,46,term,absorb: small molecules cross the intestine lining into the blood,defined on the student page,written,yes
+science-grade-7,u03-1,46,case,"meal record in grams at four places: starch, small sugars, protein, small protein pieces","invented for practice, water that joins in is left out",written,
